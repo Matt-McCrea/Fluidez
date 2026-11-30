@@ -170,6 +170,7 @@
   D.screen('grammar', function (host, args) {
     var course = D.course().chapters || [], want = args && args.id;
     if (want) {
+      var al = window.DESK_ALIASES && window.DESK_ALIASES[want]; if (al) want = al.split('/').slice(1).join('/');
       var hit = null; course.forEach(function (c) { (c.lessons || []).forEach(function (l) { if (!hit && l.id === want) hit = c; }); });
       if (hit) { location.replace('#/ch/' + hit.id + '/lesson/' + encodeURIComponent(want)); return; }
     }

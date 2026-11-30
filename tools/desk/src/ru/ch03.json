@@ -15,7 +15,7 @@
    "id": "a1-03-l1",
    "title": "Letters 3",
    "canDo": "read every letter of the alphabet, including the soft and hard signs, and spot the stressed vowel",
-   "intro": "Seven letters finish the alphabet: ы, э, ю, я, ё and two signs that make no sound of their own, ь and ъ. The vowels come in hard and soft pairs, and the soft one either adds a y or softens the consonant before it. You will also learn what happens to е and я when they are not stressed. After this lesson you can read every Russian letter, aloud, with the stress in the right place.",
+   "intro": "Seven letters finish the alphabet: ы, э, ю, я, ё and two signs that make no sound of their own, ь and ъ. The vowels come in hard and soft pairs, and the soft one either adds a y or softens the consonant before it. You will also hear what happens to е and я without the stress. After this you can read any Russian line aloud when its stress is marked.",
    "words": [
     {
      "x": "ты",
@@ -148,7 +148,7 @@
     },
     {
      "t": "p",
-     "html": "Five vowel sounds each have two letters: a hard one and a soft one. The soft one adds a y sound at the start of a word, or after a vowel, or softens the consonant before it."
+     "html": "Five vowel sounds each have two letters, a hard one and a soft one. At the start of a word, after a vowel, or after ь or ъ, the soft one begins with a y sound: <b>моя́</b>, <b>юг</b>. After a consonant it adds no full y; it softens the consonant: <b>тётя</b>. <b>И</b> never adds a y."
     },
     {
      "t": "table",
@@ -187,15 +187,15 @@
     },
     {
      "t": "p",
-     "html": "<b>Ь</b> softens the consonant before it: <b>мать</b>, <b>день</b>, <b>соль</b>. <b>Ъ</b> is rare. It marks a break between a consonant and a soft vowel: <b>подъе́зд</b> is said <i>padyést</i>."
+     "html": "<b>Ь</b> softens the consonant before it. Leave it out and you may say another word: <b>мать</b> is mother, but without its ь it is checkmate. <b>Ъ</b> is rare. It marks a break before a soft vowel, so the y is heard: <b>подъе́зд</b> is <i>padyést</i>."
     },
     {
      "t": "h",
-     "text": "Unstressed е and я"
+     "text": "Unstressed е and я, and a voice that spreads"
     },
     {
      "t": "p",
-     "html": "Out of the stress, <b>е</b> and <b>я</b> are said <i>i</i>: <b>язы́к</b> is <i>yizýk</i>, <b>сестра́</b> is <i>sistrá</i> and <b>семья́</b> is <i>simyá</i>. Some consonants change their voice before another: <b>вокза́л</b> is said <i>vagzál</i>, because the к is voiced by the з."
+     "html": "Without the stress, <b>е</b> and <b>я</b> weaken to a short <i>i</i>: <b>язы́к</b> is <i>yizýk</i>, <b>сестра́</b> is <i>sistrá</i> and <b>семья́</b> is <i>simyá</i>. At the end of a word я stays a weak <i>ya</i>: <b>тётя</b>. Consonants copy the voice of the next one: the к of <b>вокза́л</b> becomes g before з, <i>vagzál</i>, and the в of <b>вто́рник</b> (Tuesday) becomes f before т, <i>ftórnik</i>."
     },
     {
      "t": "ex",
@@ -224,12 +224,17 @@
        "x": "Э́то мой язы́к.",
        "en": "This is my language.",
        "tr": "Éta moy yizýk."
+      },
+      {
+       "x": "Вот наш подъе́зд и наш эта́ж.",
+       "en": "Here are our entrance and our floor.",
+       "tr": "Vot nash padyést i nash etásh."
       }
      ]
     },
     {
      "t": "note",
-     "html": "In handwriting, some letters change shape: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. Do not worry about them yet; read print first. Print <b>ё</b> with its dots here, because it is always stressed."
+     "html": "In italics and handwriting some letters change shape: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. You will see this on menus and signs. Russians usually print <b>ё</b> as plain е; this course keeps the dots, because ё carries the stress."
     }
    ],
    "rules": [
@@ -297,9 +302,9 @@
       {
        "q": "What does the hard sign Ъ do?",
        "options": [
-        "Softens the consonant",
-        "Is said like ee",
-        "Separates consonant and vowel"
+        "Softens the consonant before it",
+        "Is said like a short ee",
+        "Separates a consonant and a vowel"
        ],
        "answer": 2,
        "why": "Ъ marks a break."
@@ -432,8 +437,8 @@
       {
        "q": "эта́___ (floor)",
        "x": "ж",
-       "why": "эта́ж ends in ж.",
-       "tr": "sh"
+       "why": "эта́ж ends in ж, said sh.",
+       "tr": "zh"
       },
       {
        "q": "ёл___а (fir tree)",
@@ -469,7 +474,7 @@
        "q": "ю___ (south)",
        "x": "г",
        "why": "юг ends in г, said k.",
-       "tr": "k"
+       "tr": "g"
       }
      ]
     }
@@ -559,7 +564,7 @@
     },
     {
      "t": "p",
-     "html": "Put <b>где</b> at the start and name what you are looking for: <b>Где ключ?</b> Answer with a place word, or with <b>Вот он.</b> for a thing in front of you. Never say где есть: there is no verb to be."
+     "html": "Put <b>где</b> first and name what you are looking for: <b>Где ключ?</b> Answer with a place word, or with <b>Вот он</b> for something you can point at. There is no verb to be here, so never <b>где есть</b>. If someone is at home, say <b>до́ма</b>, not здесь."
     },
     {
      "t": "table",
@@ -612,7 +617,7 @@
     },
     {
      "t": "p",
-     "html": "Things are he, she or it, so the answer matches the thing: <b>Где ключ? Вот он.</b> <b>Где ко́мната? Вот она́.</b> <b>Где окно́? Вот оно́.</b> Do not answer a где question about a thing with э́то."
+     "html": "Things are he, she or it, so the answer matches the thing: <b>Где ключ? Вот он.</b> <b>Где ко́мната? Вот она́.</b> <b>Где окно́? Вот оно́.</b> After где, э́то is no answer."
     },
     {
      "t": "ex",
@@ -684,12 +689,12 @@
     },
     {
      "t": "p",
-     "html": "<b>И</b> joins things of one kind. <b>А</b> sets two points of view next to each other, <i>I am here, and he is there</i>. <b>Но</b> says <i>but</i> when something is unexpected. Question words so far: <b>кто</b>, <b>что</b>, <b>чей</b>, <b>где</b>."
+     "html": "Where English has one <i>and</i>, Russian has two. <b>И</b> adds: both things are true together. <b>А</b> compares: I am here, and he is there. If you could say <i>while</i> or <i>whereas</i>, use <b>а</b>. <b>Но</b> is <i>but</i>, for something you did not expect. Question words so far: <b>кто</b>, <b>что</b>, <b>чей</b>, <b>где</b>."
     },
     {
      "t": "model",
      "title": "Where is everything?",
-     "html": "<b>Э́мма:</b> Ве́ра, где ключ?<br><b>Ве́ра:</b> Вот он, здесь, на столе́.<br><b>Э́мма:</b> А где ча́йник?<br><b>Ве́ра:</b> Ча́йник на ку́хне, спра́ва. Я до́ма, а Ти́ма на рабо́те."
+     "html": "<b>Э́мма:</b> Ве́ра, где ключ?<br><b>Ве́ра:</b> Вот он, спра́ва.<br><b>Э́мма:</b> А где ча́йник?<br><b>Ве́ра:</b> Он там, сле́ва. Ти́ма, а где Кекс? Он до́ма?<br><b>Ти́ма:</b> Кекс до́ма, но не здесь.<br><b>Э́мма:</b> Вот он, ря́дом. А вот и моя́ ша́пка!"
     }
    ],
    "rules": [
@@ -715,7 +720,7 @@
        "why": "Где is where."
       },
       {
-       "q": "Which answer fits Где ключ?",
+       "q": "Which answer fits this question?",
        "options": [
         "Вот он.",
         "Вот она́.",
@@ -727,7 +732,7 @@
        "tr": "Gde klyuch?"
       },
       {
-       "q": "Which answer fits Где окно́?",
+       "q": "Which answer fits this question?",
        "options": [
         "Вот он.",
         "Вот оно́.",
@@ -766,7 +771,7 @@
         "то́же"
        ],
        "answer": 1,
-       "why": "А sets the two points of view side by side."
+       "why": "А compares two people or places."
       },
       {
        "q": "Э́то ключ, ___ э́то не мой ключ.",
@@ -801,7 +806,7 @@
        "tr": "Gde klyuch?"
       },
       {
-       "en": "Here it is.",
+       "en": "Here it is. (the key)",
        "x": "Вот он.",
        "tr": "Vot on."
       },
@@ -829,9 +834,7 @@
        "en": "I am here and he is there.",
        "x": "Я здесь, а он там.",
        "alts": [
-        "Я тут, а он там.",
-        "Я здесь, он там.",
-        "Я тут, он там."
+        "Я тут, а он там."
        ],
        "tr": "Ya zdesʹ, a on tam."
       },
@@ -866,7 +869,7 @@
        "tr": "sléva"
       },
       {
-       "q": "Где ключ? ___ он. (here it is)",
+       "q": "Где ключ? ___ он. (Here it is.)",
        "x": "Вот",
        "why": "Вот points at it.",
        "tr": "Vot"
@@ -878,13 +881,13 @@
        "tr": "Gde"
       },
       {
-       "q": "Я здесь, ___ он там. (while)",
+       "q": "Я здесь, ___ он там. (and, comparing)",
        "x": "а",
-       "why": "А sets the two side by side.",
+       "why": "А compares two people or places.",
        "tr": "a"
       },
       {
-       "q": "Э́мма до́ма и Ве́ра ___ до́ма. (too)",
+       "q": "Э́мма до́ма, и Ве́ра ___ до́ма. (too)",
        "x": "то́же",
        "why": "То́же is too.",
        "tr": "tózhy"
@@ -944,12 +947,12 @@
    "id": "a1-03-l3",
    "title": "In and on",
    "canDo": "say where things and people are, with в and на and the prepositional case, and say where you live",
-   "intro": "The first case you learn has one job: it says where. Put в (in) or на (on, at) before a noun, and change the end of the noun, usually to е: на столе́, в ко́мнате. Two other endings are common, и and у, and you learn them with the words they go with. You will also meet я живу́, I live, a phrase you can use before the verb lesson.",
+   "intro": "The first case you learn has one job: it says where. Put в (in) or на (on, at) before a noun, and change the end of the noun, usually to е: на столе́, в ко́мнате. Some nouns take и instead, and a few short words take у. You will also meet я живу́, I live, as a ready phrase.",
    "words": [
     {
      "x": "в",
      "en": "in",
-     "tr": "f"
+     "tr": "v"
     },
     {
      "x": "на",
@@ -1024,7 +1027,7 @@
     },
     {
      "t": "p",
-     "html": "After <b>в</b> (in) and <b>на</b> (on, at) the noun takes the <b>prepositional</b> ending. It always answers <b>где?</b>. Most nouns get <b>-е</b>. Feminine nouns in <b>ь</b>, and nouns like <b>Росси́я</b> and <b>зда́ние</b> (<i>building</i>), get <b>-и</b>."
+     "html": "After <b>в</b> (in) and <b>на</b> (on, at) the noun changes its ending. The new form is called the <b>prepositional</b> case, and here it answers <b>где?</b> Most nouns take <b>-е</b>. Feminine nouns in <b>ь</b>, like <b>тетра́дь</b> (exercise book), and nouns in <b>ия</b> and <b>ие</b>, like <b>Росси́я</b> and <b>зда́ние</b> (building), take <b>-и</b>."
     },
     {
      "t": "table",
@@ -1092,9 +1095,9 @@
        "в Москве́, на вокза́ле"
       ],
       [
-       "ь (feminine), or я and е after и",
+       "ь (feminine), ия, ие",
        "-и",
-       "в тетра́ди, в Росси́и, в Ирла́ндии"
+       "в тетра́ди, в Росси́и, в зда́нии"
       ]
      ]
     },
@@ -1104,7 +1107,7 @@
     },
     {
      "t": "p",
-     "html": "Two words take <b>-у</b> and you just learn them: <b>в саду́</b> (in the garden) and <b>в шкафу́</b> (in the cupboard). With <b>на</b> some places are fixed: <b>на рабо́те</b> (at work), <b>на у́лице</b> (outside), <b>на ку́хне</b>, <b>на вокза́ле</b>, <b>на этаже́</b>. Words like <b>кафе́</b>, <b>метро́</b> and <b>фо́то</b> never change: <b>в кафе́</b>, <b>в метро́</b>."
+     "html": "Two words take a stressed <b>у</b>: <b>в саду́</b> (in the garden) and <b>в шкафу́</b> (in the cupboard). Some places always go with <b>на</b>: <b>на рабо́те</b> (at work), <b>на у́лице</b> (outside, in the street), <b>на вокза́ле</b> (at the station), <b>на этаже́</b> (on the floor). Words like <b>кафе́</b>, <b>метро́</b> and <b>фо́то</b> never change: <b>в кафе́</b>, <b>в метро́</b>."
     },
     {
      "t": "ex",
@@ -1142,11 +1145,11 @@
     },
     {
      "t": "p",
-     "html": "For now take <b>Я живу́</b> and <b>Вы живёте</b> as phrases. <b>Где вы живёте?</b> asks politely where you live. Chapter 4 explains how verbs work."
+     "html": "For now take <b>я живу́</b> and <b>вы живёте</b> as ready phrases. <b>Где вы живёте?</b> asks politely where someone lives. Chapter 4 shows how verbs work."
     },
     {
      "t": "note",
-     "html": "Do not leave the noun unchanged after в: <b>в дом</b> is wrong. And write <b>Ирла́ндии</b>, not Ирла́ндие. <b>В ку́хне</b> is also heard, but <b>на ку́хне</b> is the safe choice."
+     "html": "Do not leave the noun unchanged: for <i>in the house</i>, в дом is wrong and <b>в до́ме</b> is right. Write <b>в Ирла́ндии</b>, not в Ирла́ндие. You will also hear <b>в ку́хне</b>, but <b>на ку́хне</b> is the safe choice."
     }
    ],
    "rules": [
@@ -1251,9 +1254,6 @@
       {
        "en": "The key is on the table.",
        "x": "Ключ на столе́.",
-       "alts": [
-        "На столе́ ключ."
-       ],
        "tr": "Klyuch na stalé."
       },
       {
@@ -1275,7 +1275,10 @@
       {
        "en": "She is in the kitchen.",
        "x": "Она́ на ку́хне.",
-       "tr": "Aná na kúkhni."
+       "tr": "Aná na kúkhni.",
+       "alts": [
+        "Она́ в ку́хне."
+       ]
       },
       {
        "en": "The cat is in the cupboard.",
@@ -1305,49 +1308,49 @@
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Type the missing word or ending.",
+     "help": "Type the missing word or the missing ending.",
      "items": [
       {
-       "q": "Ча́йник ___ ку́хне. (on)",
+       "q": "Ча́йник ___ столе́. (on)",
        "x": "на",
-       "why": "На ку́хне is the safe choice.",
+       "why": "На is on: на столе́.",
        "tr": "na"
       },
       {
        "q": "Ключ ___ шкафу́. (in)",
        "x": "в",
-       "why": "В plus шкафу́.",
+       "why": "В is in. Before ш it is said f.",
        "tr": "f"
       },
       {
        "q": "Я живу́ в То́мск___. (the ending)",
        "x": "е",
        "why": "The ending is -е.",
-       "tr": "ye"
+       "tr": "i"
       },
       {
        "q": "Я живу́ в Росси́___. (in Russia: the ending)",
        "x": "и",
-       "why": "Росси́я ends in -я, so the ending is -и.",
+       "why": "Росси́я ends in ия, so the ending is -и.",
        "tr": "i"
       },
       {
        "q": "Ве́ра на рабо́т___. (the ending)",
        "x": "е",
-       "why": "Рабо́та ends in -а, so the ending is -е.",
-       "tr": "ye"
+       "why": "Рабо́та ends in а, so the ending is -е.",
+       "tr": "i"
       },
       {
        "q": "Фо́то на стен___. (the ending)",
-       "x": "е",
+       "x": "е́",
        "why": "Стена́ becomes стене́.",
-       "tr": "ye"
+       "tr": "é"
       },
       {
        "q": "Я живу́ в го́род___. (the ending)",
        "x": "е",
        "why": "Го́род becomes го́роде.",
-       "tr": "ye"
+       "tr": "i"
       }
      ]
     },
@@ -1399,72 +1402,141 @@
    "paras": [
     [
      {
-      "x": "То́мск. Ку́хня. Стол.",
-      "en": "Tomsk. A kitchen. A table.",
-      "tr": "Tomsk. Kúkhnya. Stol."
+      "x": "Томск. У́тро. Э́мма на ку́хне. Ключ на столе́, и запи́ска то́же на столе́.",
+      "en": "Tomsk. Morning. Emma is in the kitchen. The key is on the table, and the note is on the table too.",
+      "tr": "Tomsk. Útra. Émma na kúkhni. Klyuch na stalé, i zapíska tózhy na stalé."
      }
     ],
     [
      {
-      "x": "Ключ здесь. Запи́ска здесь. Вот стол, вот шкаф, вот окно́. Но где сад?",
-      "en": "The key is here. The note is here. Here is the table, here is the cupboard, here is the window. But where is the garden?",
-      "s": "Э́мма",
-      "tr": "Klyuch zdesʹ. Zapíska zdesʹ. Vot stol, vot shkaf, vot aknó. No gde sat?"
-     }
-    ],
-    [
-     {
-      "x": "«Всё в саду́.» Но где сад?",
-      "en": "“Everything is in the garden.” But where is the garden?",
-      "s": "Э́мма",
-      "tr": "«Fsyo f sadú.» No gde sat?"
-     }
-    ],
-    [
-     {
-      "x": "Приве́т, Э́мма! Сад? Ты бота́ник, твоя́ рабо́та в саду́!",
-      "en": "Hi, Emma! The garden? You are a botanist, your work is in the garden!",
+      "x": "Приве́т! Где ты?",
+      "en": "Hi! Where are you?",
       "s": "Ве́ра",
-      "tr": "Privét, Émma! Sat? Ty batánik, tvayá rabóta f sadú!"
+      "tr": "Privét! Gde ty?"
      }
     ],
     [
      {
-      "x": "Да! Сад в го́роде. Спаси́бо, Ве́ра! Пока́!",
-      "en": "Yes! The garden is in town. Thank you, Vera! Bye!",
+      "x": "Я тут, на ку́хне. Ве́ра, вот запи́ска: «Всё в саду́». Но где сад?",
+      "en": "I am here, in the kitchen. Vera, here is the note: “Everything is in the garden”. But where is the garden?",
       "s": "Э́мма",
-      "tr": "Da! Sat v góradi. Spasíba, Véra! Paká!"
+      "tr": "Ya tut, na kúkhni. Véra, vot zapíska: «Fsyo f sadú». No gde sat?"
      }
     ],
     [
      {
-      "x": "Ботани́ческий сад. У́тро.",
-      "en": "The botanical garden. Morning.",
-      "tr": "Bataníchiskiy sat. Útra."
+      "x": "Где сад? Э́мма, ты бота́ник! Где твоя́ рабо́та?",
+      "en": "Where is the garden? Emma, you are a botanist! Where is your work?",
+      "s": "Ве́ра",
+      "tr": "Gde sat? Émma, ty batánik! Gde tvayá rabóta?"
      }
     ],
     [
      {
-      "x": "Здра́вствуйте. Я Э́мма. Я бота́ник.",
-      "en": "Hello. I am Emma. I am a botanist.",
+      "x": "Моя́ рабо́та в саду́!",
+      "en": "My work is in the garden!",
       "s": "Э́мма",
-      "tr": "Zdrástvuytye. Ya Émma. Ya batánik."
+      "tr": "Mayá rabóta f sadú!"
      }
     ],
     [
      {
-      "x": "Здра́вствуйте. Я Ива́н Серге́евич. Вот ва́ша ко́мната, здесь, спра́ва.",
-      "en": "Hello. I am Ivan Sergeyevich. Here is your room, here, on the right.",
+      "x": "Ботани́ческий сад. Дом. О́фис.",
+      "en": "The botanical garden. A house. The office.",
+      "tr": "Bataníchiskiy sat. Dom. Ófis."
+     }
+    ],
+    [
+     {
+      "x": "Здра́вствуйте! Я Э́мма, бота́ник. А вы Ива́н Серге́евич?",
+      "en": "Hello! I am Emma, the botanist. And are you Ivan Sergeyevich?",
+      "s": "Э́мма",
+      "tr": "Zdrástvuytye! Ya Émma, batánik. A vy Iván Sirgéyivich?"
+     }
+    ],
+    [
+     {
+      "x": "Да. Здра́вствуйте. Вот ваш стол. Шкаф сле́ва.",
+      "en": "Yes. Hello. Here is your table. The cupboard is on the left.",
       "s": "Ива́н Серге́евич",
-      "tr": "Zdrástvuytye. Ya Iván Sirgéyivich. Vot vásha kómnata, zdesʹ, správa."
+      "tr": "Da. Zdrástvuytye. Vot vash stol. Shkaf sléva."
      }
     ],
     [
      {
-      "x": "Спаси́бо. Вот дверь. Но́мер 1. А вот дверь, но́мер 2. Где но́мер 7?",
-      "en": "Thank you. Here is a door. Number 1. And here is a door, number 2. Where is number 7?",
+      "x": "Спаси́бо. А где сад?",
+      "en": "Thank you. And where is the garden?",
       "s": "Э́мма",
-      "tr": "Spasíba. Vot dverʹ. Nómir 1. A vot dverʹ, nómir 2. Gde nómir 7?"
+      "tr": "Spasíba. A gde sat?"
+     }
+    ],
+    [
+     {
+      "x": "Там, ря́дом. Дверь спра́ва.",
+      "en": "There, close by. The door is on the right.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Tam, ryádam. Dverʹ správa."
+     }
+    ],
+    [
+     {
+      "x": "Э́мма в саду́. Вот дверь: но́мер 5. Вот но́мер 6. А где но́мер 7?",
+      "en": "Emma is in the garden. Here is a door: number 5. Here is number 6. And where is number 7?",
+      "tr": "Émma f sadú. Vot dverʹ: nómir 5. Vot nómir 6. A gde nómir 7?"
+     }
+    ],
+    [
+     {
+      "x": "Ива́н Серге́евич, где дверь но́мер 7?",
+      "en": "Ivan Sergeyevich, where is door number 7?",
+      "s": "Э́мма",
+      "tr": "Iván Sirgéyivich, gde dverʹ nómir 7?"
+     }
+    ],
+    [
+     {
+      "x": "Но́мер 7? Здесь? Не зна́ю.",
+      "en": "Number 7? Here? I do not know.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Nómir 7? Zdesʹ? Ni znáyu."
+     }
+    ],
+    [
+     {
+      "x": "Э́мма в о́фисе. Вот её стол, вот шкаф, а сле́ва стена́.",
+      "en": "Emma is in the office. Here is her table, here is the cupboard, and on the left is a wall.",
+      "tr": "Émma v ófisi. Vot yiyó stol, vot shkaf, a sléva stiná."
+     }
+    ],
+    [
+     {
+      "x": "А что там, на стене́? Э́то фо́то?",
+      "en": "And what is that there, on the wall? Is it a photo?",
+      "s": "Э́мма",
+      "tr": "A shto tam, na stiné? Éta fóta?"
+     }
+    ],
+    [
+     {
+      "x": "Да. Ста́рое фо́то.",
+      "en": "Yes. An old photo.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Da. Stáraye fóta."
+     }
+    ],
+    [
+     {
+      "x": "На фо́то де́вушка. Она́ в саду́. А вот и бу́ква: Л.",
+      "en": "In the photo is a young woman. She is in the garden. And there is the letter: Л.",
+      "tr": "Na fóta dévushka. Aná f sadú. A vot i búkva: L."
+     }
+    ],
+    [
+     {
+      "x": "Кто э́то? Где она́?",
+      "en": "Who is this? Where is she?",
+      "s": "Э́мма",
+      "tr": "Kto éta? Gde aná?"
      }
     ],
     [
@@ -1476,58 +1548,23 @@
     ],
     [
      {
-      "x": "Дверь 1: здесь стол и шкаф. Дверь 2: здесь стол и окно́. А где дверь 7?",
-      "en": "Door 1: here are a table and a cupboard. Door 2: here are a table and a window. And where is door 7?",
-      "s": "Э́мма",
-      "tr": "Dverʹ 1: zdesʹ stol i shkaf. Dverʹ 2: zdesʹ stol i aknó. A gde dverʹ 7?"
-     }
-    ],
-    [
-     {
-      "x": "Не зна́ю.",
-      "en": "I do not know.",
+      "x": "Извини́те. Моя́ рабо́та там, в саду́. До свида́ния.",
+      "en": "Excuse me. My work is out there, in the garden. Goodbye.",
       "s": "Ива́н Серге́евич",
-      "tr": "Ni znáyu."
-     }
-    ],
-    [
-     {
-      "x": "Что э́то на стене́, сле́ва? Э́то фо́то?",
-      "en": "What is this on the wall, on the left? Is this a photo?",
-      "s": "Э́мма",
-      "tr": "Shto éta na stiné, sléva? Éta fóta?"
-     }
-    ],
-    [
-     {
-      "x": "Да. Э́то ста́рое фо́то.",
-      "en": "Yes. It is an old photo.",
-      "s": "Ива́н Серге́евич",
-      "tr": "Da. Éta stáraye fóta."
-     }
-    ],
-    [
-     {
-      "x": "Там де́вушка. Она́ в саду́. А там что? Э́то Л!",
-      "en": "There is a young woman. She is in the garden. And what is there? It is L!",
-      "s": "Э́мма",
-      "tr": "Tam dévushka. Aná f sadú. A tam shto? Éta L!"
-     }
-    ],
-    [
-     {
-      "x": "Ключ здесь, запи́ска здесь, а де́вушка? Где она́? Кто э́то Л?",
-      "en": "The key is here, the note is here, but the young woman? Where is she? Who is this L?",
-      "s": "Э́мма",
-      "tr": "Klyuch zdesʹ, zapíska zdesʹ, a dévushka? Gde aná? Kto éta L?"
+      "tr": "Izviníti. Mayá rabóta tam, f sadú. Da svidániya."
      }
     ]
    ],
    "gloss": [
     {
-     "x": "Не зна́ю.",
-     "en": "I do not know.",
-     "tr": "Ni znáyu."
+     "x": "запи́ска",
+     "en": "note",
+     "tr": "zapíska"
+    },
+    {
+     "x": "Всё в саду́.",
+     "en": "Everything is in the garden.",
+     "tr": "Fsyo f sadú."
     },
     {
      "x": "ботани́ческий сад",
@@ -1535,9 +1572,19 @@
      "tr": "bataníchiskiy sat"
     },
     {
-     "x": "до́лго смо́трит",
-     "en": "looks for a long time",
-     "tr": "dólga smótrit"
+     "x": "о́фис",
+     "en": "office",
+     "tr": "ófis"
+    },
+    {
+     "x": "но́мер",
+     "en": "number",
+     "tr": "nómir"
+    },
+    {
+     "x": "Не зна́ю.",
+     "en": "I do not know.",
+     "tr": "Ni znáyu."
     },
     {
      "x": "ста́рое фо́то",
@@ -1545,62 +1592,81 @@
      "tr": "stáraye fóta"
     },
     {
+     "x": "на фо́то",
+     "en": "in the photo",
+     "tr": "na fóta"
+    },
+    {
      "x": "де́вушка",
      "en": "young woman",
      "tr": "dévushka"
     },
     {
-     "x": "Всё в саду́.",
-     "en": "Everything is in the garden.",
-     "tr": "Fsyo f sadú."
+     "x": "бу́ква",
+     "en": "letter (of the alphabet)",
+     "tr": "búkva"
+    },
+    {
+     "x": "до́лго смо́трит",
+     "en": "looks for a long time",
+     "tr": "dólga smótrit"
+    },
+    {
+     "x": "извини́те",
+     "en": "excuse me, sorry",
+     "tr": "izviníti"
     }
    ],
    "questions": [
     {
-     "q": "Where is Emma's work?",
+     "q": "What makes Emma think of the botanical garden?",
      "options": [
-      "In the botanical garden",
-      "In the cafe",
-      "At the station"
+      "Vera reminds her where she works",
+      "She finds a map on the wall",
+      "Ivan Sergeyevich invites her"
      ],
      "answer": 0
     },
     {
-     "q": "Who shows Emma her room at the garden?",
+     "q": "What does Emma look for at the garden and not find?",
      "options": [
-      "Vera",
-      "Ivan Sergeyevich",
-      "Lev"
+      "Her own table",
+      "Door number 7",
+      "The exit"
      ],
      "answer": 1
     },
     {
-     "q": "What is Emma looking for among the doors?",
+     "q": "Where is the photo?",
+     "accept": [
+      "On the wall",
+      "On the wall, on the left",
+      "On the left",
+      "On the wall in the office",
+      "In the office",
+      "On the left wall"
+     ]
+    },
+    {
+     "q": "Who is in the photo?",
      "options": [
-      "Number 1",
-      "The exit",
-      "Number 7"
+      "Ivan Sergeyevich",
+      "Vera",
+      "A young woman"
      ],
      "answer": 2
     },
     {
-     "q": "What does Emma see on the wall, on the left?",
+     "q": "What does Ivan Sergeyevich do when Emma asks who it is?",
      "options": [
-      "An old photo of a young woman in a garden",
-      "A map of Tomsk",
-      "A key"
+      "He goes back to work without an answer",
+      "He says her name",
+      "He says he does not know"
      ],
      "answer": 0
-    },
-    {
-     "q": "Why does Emma shout Э́то Л?",
-     "accept": [
-      "Because there is an L under the photo",
-      "She sees the letter L"
-     ]
     }
    ],
-   "recap": "The note in the teapot says everything is in the garden, and Emma's job is in a botanical garden. There she finds her room, doors numbered 1 and 2, and no number 7. On the wall is an old photo of a young woman in a garden, with the letter Л."
+   "recap": "The note says that everything is in the garden, and Emma works in the botanical garden. There she meets Ivan Sergeyevich, who says little. She finds doors 5 and 6, but no number 7. On the office wall is an old photo of a young woman in the garden, with the letter Л. Emma asks who she is, and Ivan Sergeyevich goes back to work without answering."
   }
  ],
  "texts": [
@@ -1611,111 +1677,113 @@
    "paras": [
     [
      {
-      "x": "Приве́т, Э́мма!",
-      "en": "Hi, Emma!",
+      "x": "Приве́т, Э́мма! Я на рабо́те, а Ти́ма до́ма.",
+      "en": "Hi, Emma! I am at work, and Tima is at home.",
       "s": "Ве́ра",
-      "tr": "Privét, Émma!"
+      "tr": "Privét, Émma! Ya na rabóti, a Tíma dóma."
      }
     ],
     [
      {
-      "x": "Я на рабо́те, а ты до́ма.",
-      "en": "I am at work and you are at home.",
+      "x": "Вот где всё: чай, ко́фе и са́хар на ку́хне, в шкафу́.",
+      "en": "Here is where everything is: tea, coffee and sugar are in the kitchen, in the cupboard.",
       "s": "Ве́ра",
-      "tr": "Ya na rabóti, a ty dóma."
+      "tr": "Vot gde fsyo: chay, kófi i sákhar na kúkhni, f shkafú."
      }
     ],
     [
      {
-      "x": "Ча́йник на ку́хне, на столе́.",
-      "en": "The teapot is in the kitchen, on the table.",
+      "x": "Хлеб и соль на столе́, а борщ в холоди́льнике.",
+      "en": "Bread and salt are on the table, and the borshch is in the fridge.",
       "s": "Ве́ра",
-      "tr": "Cháynik na kúkhni, na stalé."
+      "tr": "Khlep i solʹ na stalé, a borshch f khaladílʹniki."
      }
     ],
     [
      {
-      "x": "Чай и ко́фе в шкафу́, сле́ва. Хлеб тут, спра́ва.",
-      "en": "Tea and coffee are in the cupboard, on the left. The bread is here, on the right.",
+      "x": "Окно́ на ку́хне сле́ва, а ча́йник спра́ва.",
+      "en": "The window in the kitchen is on the left, and the teapot is on the right.",
       "s": "Ве́ра",
-      "tr": "Chay i kófi f shkafú, sléva. Khlep tut, správa."
+      "tr": "Aknó na kúkhni sléva, a cháynik správa."
      }
     ],
     [
      {
-      "x": "Суп и борщ на ку́хне, спра́ва. Где соль? Соль на столе́.",
-      "en": "Soup and borshch are in the kitchen, on the right. Where is the salt? The salt is on the table.",
+      "x": "Ти́ма в ко́мнате. Его́ ша́пка то́же в шкафу́, но не на ку́хне!",
+      "en": "Tima is in the room. His woolly hat is in the cupboard too, but not in the kitchen!",
       "s": "Ве́ра",
-      "tr": "Sup i borshch na kúkhni, správa. Gde solʹ? Solʹ na stalé."
+      "tr": "Tíma f kómnati. Yivó shápka tózhy f shkafú, no ni na kúkhni!"
      }
     ],
     [
      {
-      "x": "Ти́ма в ко́мнате, а Кекс в шкафу́!",
-      "en": "Tima is in the room, and Keks is in the cupboard!",
+      "x": "А где Кекс? Не зна́ю. Он не на у́лице, он до́ма.",
+      "en": "And where is Keks? I do not know. He is not outside, he is at home.",
       "s": "Ве́ра",
-      "tr": "Tíma f kómnati, a Keks f shkafú!"
+      "tr": "A gde Keks? Ni znáyu. On ni na úlitsy, on dóma."
      }
     ],
     [
      {
-      "x": "Моя́ ко́мната ря́дом. Я живу́ ря́дом, на этаже́ 2. Где ты, Э́мма? На ку́хне?",
-      "en": "My room is next door. I live nearby, on floor 2. Where are you, Emma? In the kitchen?",
+      "x": "Ключ на стене́, ря́дом дверь. Спаси́бо! Пока́!",
+      "en": "The key is on the wall, the door is next to it. Thank you! Bye!",
       "s": "Ве́ра",
-      "tr": "Mayá kómnata ryádam. Ya zhyvú ryádam, na etazhé 2. Gde ty, Émma? Na kúkhni?"
-     }
-    ],
-    [
-     {
-      "x": "Всё здесь. Ключ тут, на столе́. Хорошо́?",
-      "en": "Everything is here. The key is here, on the table. All right?",
-      "s": "Ве́ра",
-      "tr": "Fsyo zdesʹ. Klyuch tut, na stalé. Kharashó?"
-     }
-    ],
-    [
-     {
-      "x": "Пока́!",
-      "en": "Bye!",
-      "s": "Ве́ра",
-      "tr": "Paká!"
+      "tr": "Klyuch na stiné, ryádam dverʹ. Spasíba! Paká!"
      }
     ]
    ],
-   "gloss": [],
+   "gloss": [
+    {
+     "x": "всё",
+     "en": "everything",
+     "tr": "fsyo"
+    },
+    {
+     "x": "в холоди́льнике",
+     "en": "in the fridge",
+     "tr": "f khaladílʹniki"
+    },
+    {
+     "x": "Не зна́ю.",
+     "en": "I do not know.",
+     "tr": "Ni znáyu."
+    }
+   ],
    "questions": [
     {
-     "q": "Where is the teapot?",
+     "q": "Where is the sugar?",
      "options": [
-      "On the table in the kitchen",
-      "In the cupboard",
-      "In Tima's room"
+      "In the kitchen cupboard",
+      "On the kitchen table",
+      "In the fridge"
      ],
      "answer": 0
     },
     {
-     "q": "Where are tea and coffee?",
+     "q": "Where is the salt?",
      "options": [
+      "In the fridge",
       "On the table",
-      "In the cupboard, on the left",
-      "On the right"
+      "In the cupboard"
      ],
      "answer": 1
     },
     {
-     "q": "Where is Keks?",
+     "q": "What does Vera not know?",
      "options": [
-      "In the kitchen",
-      "At work",
-      "In the cupboard"
+      "Where the key is",
+      "Where Tima's hat is",
+      "Where Keks is"
      ],
      "answer": 2
     },
     {
-     "q": "Where does Vera live?",
+     "q": "Where is the key?",
      "accept": [
-      "Nearby",
-      "Next door"
+      "On the wall",
+      "On the wall, by the door",
+      "On the wall next to the door",
+      "By the door"
      ]
     }
    ]
@@ -1727,46 +1795,62 @@
    "paras": [
     [
      {
-      "x": "Я А́нна. Я живу́ в Москве́. Я студе́нтка. Моя́ сестра́ то́же в Москве́. Мой дом на у́лице.",
-      "en": "I am Anna. I live in Moscow. I am a student. My sister is in Moscow too. My house is on the street.",
-      "tr": "Ya Ánna. Ya zhyvú v Maskvé. Ya studéntka. Mayá sistrá tózhy v Maskvé. Moy dom na úlitsy."
+      "x": "Я А́нна, студе́нтка. Я живу́ в Москве́, в це́нтре. Моя́ сестра́ то́же в Москве́, но не в це́нтре. Ря́дом метро́ и кафе́.",
+      "en": "I am Anna, a student. I live in Moscow, in the centre. My sister is in Moscow too, but not in the centre. The metro and a cafe are nearby.",
+      "tr": "Ya Ánna, studéntka. Ya zhyvú v Maskvé, f tséntri. Mayá sistrá tózhy v Maskvé, no ni f tséntri. Ryádam mitró i kafé."
      }
     ],
     [
      {
-      "x": "Меня́ зову́т Сэм. Я живу́ в Ду́блине, в Ирла́ндии. Я учи́тель. Моя́ ма́ма до́ма.",
-      "en": "My name is Sam. I live in Dublin, in Ireland. I am a teacher. My mum is at home.",
-      "tr": "Minyá zavút Sem. Ya zhyvú v Dúblini, v Irlándii. Ya uchítilʹ. Mayá máma dóma."
+      "x": "Меня́ зову́т Сэм. Я учи́тель. Я живу́ в Ду́блине, а мои́ роди́тели живу́т на ю́ге.",
+      "en": "My name is Sam. I am a teacher. I live in Dublin, and my parents live in the south.",
+      "tr": "Minyá zavút Sem. Ya uchítilʹ. Ya zhyvú v Dúblini, a maí radítili zhyvút na yúgi."
      }
     ],
     [
      {
-      "x": "Я Пётр. Я врач. Я живу́ в То́мске, в до́ме спра́ва. Моя́ жена́ на рабо́те.",
-      "en": "I am Pyotr. I am a doctor. I live in Tomsk, in the house on the right. My wife is at work.",
-      "tr": "Ya Pyotr. Ya vrach. Ya zhyvú f Tómski, v dómi správa. Mayá zhyná na rabóti."
+      "x": "Я Пётр, врач. Я живу́ в То́мске. Я на рабо́те, а моя́ жена́ и мой сын до́ма. Наш дом ря́дом, сле́ва сад, а спра́ва у́лица.",
+      "en": "I am Pyotr, a doctor. I live in Tomsk. I am at work, and my wife and my son are at home. Our house is nearby, on the left is a garden and on the right is the street.",
+      "tr": "Ya Pyotr, vrach. Ya zhyvú f Tómski. Ya na rabóti, a mayá zhyná i moy syn dóma. Nash dom ryádam, sléva sat, a správa úlitsa."
      }
     ],
     [
      {
-      "x": "Я О́льга, я ру́сская, но я живу́ в Ирла́ндии. Мой муж ирла́ндец, а мой друг в Росси́и.",
-      "en": "I am Olga, I am Russian, but I live in Ireland. My husband is Irish and my friend is in Russia.",
-      "tr": "Ya Ólʹga, ya rússkaya, no ya zhyvú v Irlándii. Moy mush irlándits, a moy druk v Rassíi."
+      "x": "Я О́льга. Я ру́сская, но я живу́ в Ло́ндоне. Мой муж англича́нин. Моя́ ма́ма живёт в Росси́и, и мой брат то́же там.",
+      "en": "I am Olga. I am Russian, but I live in London. My husband is English. My mum lives in Russia, and my brother is there too.",
+      "tr": "Ya Ólʹga. Ya rússkaya, no ya zhyvú v Lóndani. Moy mush anglichánin. Mayá máma zhyvyót v Rassíi, i moy brat tózhy tam."
      }
     ]
    ],
-   "gloss": [],
+   "gloss": [
+    {
+     "x": "живу́т на ю́ге",
+     "en": "live in the south",
+     "tr": "zhyvút na yúgi"
+    },
+    {
+     "x": "в Ло́ндоне",
+     "en": "in London",
+     "tr": "v Lóndani"
+    },
+    {
+     "x": "живёт",
+     "en": "lives",
+     "tr": "zhyvyót"
+    }
+   ],
    "questions": [
     {
-     "q": "Who lives in Dublin?",
+     "q": "Whose parents live in the south?",
      "options": [
-      "Sam",
-      "Anna",
-      "Pyotr"
+      "Sam's",
+      "Anna's",
+      "Pyotr's"
      ],
      "answer": 0
     },
     {
-     "q": "Who is a doctor?",
+     "q": "Who is at work now?",
      "options": [
       "Sam",
       "Pyotr",
@@ -1775,7 +1859,7 @@
      "answer": 1
     },
     {
-     "q": "Who is Russian but lives in Ireland?",
+     "q": "Who lives in a country that is not their own?",
      "options": [
       "Anna",
       "Pyotr",
@@ -1787,7 +1871,8 @@
      "q": "Where is Anna's sister?",
      "accept": [
       "In Moscow",
-      "Moscow"
+      "Moscow",
+      "In Moscow, but not in the centre"
      ]
     }
    ]
@@ -1836,7 +1921,7 @@
     },
     {
      "x": "Где вы живёте?",
-     "en": "Where do you live?",
+     "en": "Where do you live? (polite)",
      "s": "Ни́на Па́вловна",
      "tr": "Gde vy zhyvyóti?"
     },
@@ -1847,10 +1932,10 @@
      "tr": "Kot f shkafú, a cháynik na stalé."
     },
     {
-     "x": "Фо́то на стене́ сле́ва.",
-     "en": "The photo is on the wall on the left.",
+     "x": "Фо́то на стене́, сле́ва.",
+     "en": "The photo is on the wall, on the left.",
      "s": "Ива́н Серге́евич",
-     "tr": "Fóta na stiné sléva."
+     "tr": "Fóta na stiné, sléva."
     },
     {
      "x": "Мы здесь, а они́ там.",
@@ -1878,7 +1963,9 @@
      "en": "The key is here, but where is the garden?",
      "x": "Ключ здесь, но где сад?",
      "alts": [
-      "Ключ тут, но где сад?"
+      "Ключ тут, но где сад?",
+      "Ключ здесь, а где сад?",
+      "Ключ тут, а где сад?"
      ],
      "tr": "Klyuch zdesʹ, no gde sat?"
     },
@@ -1886,24 +1973,31 @@
      "en": "The garden is in town and my work is there.",
      "x": "Сад в го́роде, и там моя́ рабо́та.",
      "alts": [
-      "Сад в го́роде, а там моя́ рабо́та."
+      "Сад в го́роде, и моя́ рабо́та там."
      ],
      "tr": "Sat v góradi, i tam mayá rabóta."
     },
     {
-     "en": "My room at work is on the right.",
-     "x": "Моя́ ко́мната на рабо́те спра́ва.",
-     "tr": "Mayá kómnata na rabóti správa."
+     "en": "My table is on the right and the cupboard is on the left.",
+     "x": "Мой стол спра́ва, а шкаф сле́ва.",
+     "tr": "Moy stol správa, a shkaf sléva."
     },
     {
+     "x": "Фо́то на стене́, сле́ва.",
      "en": "The photo is on the wall, on the left.",
-     "x": "Фо́то на стене́ сле́ва.",
-     "tr": "Fóta na stiné sléva."
+     "tr": "Fóta na stiné, sléva.",
+     "alts": [
+      "Фо́то сле́ва, на стене́."
+     ]
     },
     {
      "en": "Who is this? I do not know.",
      "x": "Кто э́то? Не зна́ю.",
-     "tr": "Kto éta? Ni znáyu."
+     "tr": "Kto éta? Ni znáyu.",
+     "alts": [
+      "Э́то кто? Не зна́ю.",
+      "Кто э́то? Я не зна́ю."
+     ]
     },
     {
      "en": "Where is number 7?",
@@ -1919,64 +2013,52 @@
    "title": "Back into Russian: at the garden",
    "sents": [
     {
-     "x": "Здра́вствуйте! Я Ива́н Серге́евич.",
-     "en": "Hello! I am Ivan Sergeyevich.",
+     "x": "Здра́вствуйте! Я Э́мма, бота́ник. А вы Ива́н Серге́евич?",
+     "en": "Hello! I am Emma, the botanist. And are you Ivan Sergeyevich?",
+     "s": "Э́мма",
+     "tr": "Zdrástvuytye! Ya Émma, batánik. A vy Iván Sirgéyivich?"
+    },
+    {
+     "x": "Да. Здра́вствуйте. Вот ваш стол. Шкаф сле́ва.",
+     "en": "Yes. Hello. Here is your table. The cupboard is on the left.",
      "s": "Ива́н Серге́евич",
-     "tr": "Zdrástvuytye! Ya Iván Sirgéyivich."
+     "tr": "Da. Zdrástvuytye. Vot vash stol. Shkaf sléva."
     },
     {
-     "x": "О́чень прия́тно. Я Э́мма. Я живу́ в То́мске.",
-     "en": "Pleased to meet you. I am Emma. I live in Tomsk.",
+     "x": "Спаси́бо. А где сад?",
+     "en": "Thank you. And where is the garden?",
      "s": "Э́мма",
-     "tr": "Óchinʹ priyátna. Ya Émma. Ya zhyvú f Tómski."
+     "tr": "Spasíba. A gde sat?"
     },
     {
-     "x": "Здра́вствуйте! Где моя́ ко́мната?",
-     "en": "Hello! Where is my room?",
-     "s": "Э́мма",
-     "tr": "Zdrástvuytye! Gde mayá kómnata?"
-    },
-    {
-     "x": "Она́ здесь, спра́ва.",
-     "en": "It is here, on the right.",
+     "x": "Там, ря́дом. Дверь спра́ва.",
+     "en": "There, close by. The door is on the right.",
      "s": "Ива́н Серге́евич",
-     "tr": "Aná zdesʹ, správa."
+     "tr": "Tam, ryádam. Dverʹ správa."
     },
     {
-     "x": "Спаси́бо. Где но́мер 7?",
-     "en": "Thank you. Where is number 7?",
+     "x": "Ива́н Серге́евич, где дверь но́мер 7?",
+     "en": "Ivan Sergeyevich, where is door number 7?",
      "s": "Э́мма",
-     "tr": "Spasíba. Gde nómir 7?"
+     "tr": "Iván Sirgéyivich, gde dverʹ nómir 7?"
     },
     {
-     "x": "Не зна́ю.",
-     "en": "I do not know.",
+     "x": "Но́мер 7? Здесь? Не зна́ю.",
+     "en": "Number 7? Here? I do not know.",
      "s": "Ива́н Серге́евич",
-     "tr": "Ni znáyu."
+     "tr": "Nómir 7? Zdesʹ? Ni znáyu."
     },
     {
-     "x": "Что э́то на стене́? Э́то фо́то?",
-     "en": "What is this on the wall? Is it a photo?",
+     "x": "А что там, на стене́? Э́то фо́то?",
+     "en": "And what is that there, on the wall? Is it a photo?",
      "s": "Э́мма",
-     "tr": "Shto éta na stiné? Éta fóta?"
+     "tr": "A shto tam, na stiné? Éta fóta?"
     },
     {
-     "x": "Да, э́то фо́то.",
-     "en": "Yes, it is a photo.",
-     "s": "Ива́н Серге́евич",
-     "tr": "Da, éta fóta."
-    },
-    {
-     "x": "Там сад, а там Л.",
-     "en": "There is a garden and there is L.",
+     "x": "Кто э́то? Где она́?",
+     "en": "Who is this? Where is she?",
      "s": "Э́мма",
-     "tr": "Tam sat, a tam L."
-    },
-    {
-     "x": "Кто э́то Л?",
-     "en": "Who is this L?",
-     "s": "Э́мма",
-     "tr": "Kto éta L?"
+     "tr": "Kto éta? Gde aná?"
     }
    ]
   }
@@ -1988,15 +2070,15 @@
    "brief": "You are Emma, at the reception desk of the botanical garden. You want to find your office (о́фис, office) and Ivan Sergeyevich. Use the polite вы.",
    "turns": [
     {
-     "npc": "Здра́вствуйте! Кто вы?",
-     "npcEn": "Hello! Who are you?",
+     "npc": "Здра́вствуйте! Как вас зову́т?",
+     "npcEn": "Hello! What is your name?",
      "intent": "say hello (polite), give your name and say you are a botanist",
      "accept": [
       "Здра́вствуйте. Я Э́мма. Я бота́ник.",
       "Здра́вствуйте! Меня́ зову́т Э́мма, я бота́ник.",
       "До́брый день! Я Э́мма. Я бота́ник."
      ],
-     "tr": "Zdrástvuytye! Kto vy?"
+     "tr": "Zdrástvuytye! Kak vas zavút?"
     },
     {
      "npc": "О́чень прия́тно. Где вы живёте?",
@@ -2005,20 +2087,20 @@
      "accept": [
       "Я живу́ в То́мске.",
       "Я живу́ здесь, в То́мске.",
-      "В То́мске. Я живу́ в до́ме на у́лице."
+      "Здесь, в То́мске."
      ],
      "tr": "Óchinʹ priyátna. Gde vy zhyvyóti?"
     },
     {
-     "npc": "Хорошо́. Вот сад, а вот дом.",
-     "npcEn": "Good. Here is the garden and here is the house.",
+     "npc": "Хорошо́. Вот сад, а вот наш дом.",
+     "npcEn": "Good. Here is the garden, and here is our house.",
      "intent": "ask where the office is",
      "accept": [
       "Где о́фис?",
-      "Где о́фис, пожа́луйста?",
-      "Здра́вствуйте. Где о́фис?"
+      "А где о́фис?",
+      "Спаси́бо. Где о́фис?"
      ],
-     "tr": "Kharashó. Vot sat, a vot dom."
+     "tr": "Kharashó. Vot sat, a vot nash dom."
     },
     {
      "npc": "О́фис там, спра́ва.",
@@ -2026,7 +2108,7 @@
      "intent": "ask where Ivan Sergeyevich is",
      "accept": [
       "Где Ива́н Серге́евич?",
-      "Где Ива́н Серге́евич, пожа́луйста?",
+      "А где Ива́н Серге́евич?",
       "Спаси́бо. Где Ива́н Серге́евич?"
      ],
      "tr": "Ófis tam, správa."
@@ -2065,7 +2147,7 @@
     {
      "label": "a phrase with в or на and the new ending",
      "type": "regex",
-     "pattern": "(^|\\s)(в|на)\\s+[а-яё]+[еиу]\\u0301?(\\s|[.,!?]|$)"
+     "pattern": "(^|\\s)(в|на)\\s+[а-яё\\u0301]+[еиу]\\u0301?(\\s|[.,!?]|$)"
     },
     {
      "label": "a place word (спра́ва, сле́ва, ря́дом, здесь, тут, там)",
@@ -2085,7 +2167,7 @@
      "n": 18
     }
    ],
-   "model": "Э́то моя́ ко́мната. Стол спра́ва, а шкаф сле́ва. Окно́ ря́дом. Кни́га на столе́. Ключ в шкафу́. Фо́то на стене́. Я до́ма."
+   "model": "Э́то моя́ ко́мната. Стол спра́ва, а шкаф сле́ва. Моя́ кни́га на столе́. Ша́пка в шкафу́. Фо́то на стене́. Ча́йник не здесь, он на ку́хне. Кот то́же на ку́хне."
   },
   {
    "id": "a1-03-w2",
@@ -2125,7 +2207,7 @@
      "type": "question"
     }
    ],
-   "model": "Приве́т! Я здесь, в То́мске. Я живу́ в до́ме на у́лице. Ря́дом кафе́. А ты где?"
+   "model": "Приве́т! Я в То́мске, на рабо́те. Я живу́ здесь, в це́нтре. Ря́дом сад и кафе́. А где ты?"
   }
  ],
  "test": [
@@ -2166,7 +2248,7 @@
    "lesson": "a1-03-l1"
   },
   {
-   "q": "Which answer fits Где окно́?",
+   "q": "Which answer fits this question?",
    "options": [
     "Вот оно́.",
     "Вот он.",
@@ -2211,7 +2293,7 @@
     "а"
    ],
    "answer": 0,
-   "why": "И joins two things.",
+   "why": "И adds one thing to another.",
    "kind": "choose",
    "lesson": "a1-03-l2"
   },
@@ -2225,9 +2307,9 @@
   },
   {
    "kind": "gap",
-   "q": "Я здесь, ___ он там. (while)",
+   "q": "Я здесь, ___ он там. (and, comparing)",
    "x": "а",
-   "why": "А sets the two side by side.",
+   "why": "А compares two people or places.",
    "lesson": "a1-03-l2",
    "tr": "a"
   },
@@ -2241,9 +2323,9 @@
   },
   {
    "kind": "gap",
-   "q": "Ча́йник ___ ку́хне. (on)",
+   "q": "Фо́то ___ стене́. (on)",
    "x": "на",
-   "why": "На ку́хне is the safe choice.",
+   "why": "На is on: на стене́.",
    "lesson": "a1-03-l3",
    "tr": "na"
   },
@@ -2251,7 +2333,7 @@
    "kind": "gap",
    "q": "Я живу́ в Росси́___. (the ending)",
    "x": "и",
-   "why": "Росси́я ends in -я, so the ending is -и.",
+   "why": "Росси́я ends in ия, so the ending is -и.",
    "lesson": "a1-03-l3",
    "tr": "i"
   },
@@ -2259,9 +2341,6 @@
    "kind": "type",
    "en": "The key is on the table.",
    "x": "Ключ на столе́.",
-   "alts": [
-    "На столе́ ключ."
-   ],
    "lesson": "a1-03-l3",
    "tr": "Klyuch na stalé."
   },

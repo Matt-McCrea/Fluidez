@@ -35,7 +35,7 @@
 document.addEventListener('DOMContentLoaded', function () {
   /* deferred scripts have all run by now; the language goes in, then the desk starts */
   window.Desk.lang = window.ES_LANG;
-  window.Desk.start();
+  var mig = document.createElement('script'); mig.src = 'migrate.js'; mig.onload = mig.onerror = function () { window.Desk.start(); }; document.head.appendChild(mig);
   if ('serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js').catch(function () {}); } catch (e) { /* offline copy is optional */ } }
 });
 </script>

@@ -36,7 +36,7 @@ window.TenseCheck = (function () {
   function lessonFor(tense) { return LESSON[tense] || null; }
   function lessonUrl(tense) {
     var id = lessonFor(tense);
-    return id ? '../index.html?lesson=' + encodeURIComponent(id) : null;
+    return id ? '../desk/es/index.html#/grammar/' + encodeURIComponent(id) : null;
   }
 
   function now() { return Date.now(); }

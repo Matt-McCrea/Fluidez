@@ -15,7 +15,7 @@
    "id": "a1-02-l1",
    "title": "Letters 2",
    "canDo": "read fourteen more letters, including the hushing sounds, and say a word that ends in a voiced letter",
-   "intro": "You know twelve letters. Fourteen more give you twenty-six, and then you can read almost every word. Nine of the new ones are shapes you have not seen, for sounds you already know. The other five are the hushing letters and ts: sh, zh, ch and so on. You will also learn that the last letter of a word can lose its voice, so друг is said druk.",
+   "intro": "You know twelve letters. Fourteen more give you twenty-six of the thirty-three. Nine of the new ones are new shapes for sounds you already know. The other five are the hushing letters, sh, zh, ch and shch, and the letter for ts. You will also see why a word is not always said as it is written: the last letter can lose its voice, so друг is said druk.",
    "words": [
     {
      "x": "друг",
@@ -95,7 +95,7 @@
     },
     {
      "t": "p",
-     "html": "The first nine letters below have shapes that are new, for sounds you already know. The last five are the hushing letters: they make the sounds English spells with sh, zh, ch and ts. Together with chapter 1 that is 26 of the 33 letters."
+     "html": "The first nine letters below are new shapes for familiar sounds; the last five are the hushing letters and ts. Small marks matter: <b>Й</b> is <b>И</b> with a hook, <b>Щ</b> is <b>Ш</b> with a tail, and <b>Ц</b> has a tail and square corners."
     },
     {
      "t": "table",
@@ -187,15 +187,15 @@
     },
     {
      "t": "p",
-     "html": "A voiced consonant at the end of a word is said as its unvoiced partner: б as p, в as f, г as k, д as t, ж as sh, з as s. So <b>хлеб</b> is said <i>khlep</i>, <b>друг</b> is <i>druk</i> and <b>Лев</b> is <i>lyef</i>. English does the same with the s in <i>dogs</i>. Read the letters, then say the sound."
+     "html": "A voiced consonant at the end of a word is said as its voiceless partner: б as p, в as f, г as k, д as t, ж as sh, з as s. So <b>хлеб</b> is <i>khlep</i>, <b>друг</b> is <i>druk</i> and the name <b>Лев</b> is <i>lef</i>. English does not do this: the g of <i>dog</i> stays a g. Only the sound changes; you still write хлеб with б."
     },
     {
      "t": "h",
-     "text": "The spelling rules"
+     "text": "Hard letters and a spelling rule"
     },
     {
      "t": "p",
-     "html": "The letters <b>ж</b>, <b>ш</b> and <b>ц</b> are always hard, so <b>и</b> after them is said like the vowel in <i>bit</i>, said further back: <b>жить</b> (to live) is <i>zhyt</i>. After <b>г к х ж ш щ ч</b> Russian writes <b>и</b> and never ы: <b>кни́ги</b>. And <b>что</b> is said <i>shto</i>, although it is written with ч."
+     "html": "<b>Ж</b>, <b>ш</b> and <b>ц</b> are always hard, so <b>и</b> after them is said further back, like the vowel in <i>bit</i> with the tongue pulled in: <b>маши́на</b> (car) is <i>mashýna</i>. Russian has a separate letter for that sound, ы, which you meet in chapter 3, but after <b>г к х ж ш щ ч</b> it always writes <b>и</b>: <b>кни́ги</b> (books), <b>маши́на</b>. One word to remember: <b>что</b> is written with ч and said <i>shto</i>."
     },
     {
      "t": "ex",
@@ -226,15 +226,15 @@
        "tr": "Éta moy pápa."
       },
       {
-       "x": "Э́то у́лица, э́то центр.",
-       "en": "This is the street, this is the centre.",
-       "tr": "Éta úlitsa, éta tsentr."
+       "x": "Э́то у́лица, а э́то центр.",
+       "en": "This is the street, and this is the centre.",
+       "tr": "Éta úlitsa, a éta tsentr."
       }
      ]
     },
     {
      "t": "note",
-     "html": "The letters that look familiar but are not: <b>Н</b> is n, <b>Р</b> is r, <b>В</b> is v, <b>С</b> is s, <b>У</b> is oo, <b>Х</b> is kh. Mixing б and в, и and н, ш and щ, ц and щ is the usual slip; look at each shape carefully."
+     "html": "Pairs that are easy to mix: <b>б</b> and <b>в</b>, <b>и</b> and <b>н</b>, <b>ш</b> and <b>щ</b>, <b>ц</b> and <b>щ</b>. And <b>й</b> is never a full ee: <b>мой</b> is one short syllable, like English <i>boy</i> with m."
     }
    ],
    "rules": [
@@ -446,19 +446,19 @@
        "q": "___ена́ (wife)",
        "x": "ж",
        "why": "жена́ begins with ж: zh.",
-       "tr": "sh"
+       "tr": "zh"
       },
       {
        "q": "хле___ (bread)",
        "x": "б",
        "why": "хлеб ends in б, said p.",
-       "tr": "p"
+       "tr": "b"
       },
       {
        "q": "кни́___а (book)",
        "x": "г",
        "why": "кни́га has г in the middle.",
-       "tr": "k"
+       "tr": "g"
       },
       {
        "q": "ша́п___а (woolly hat)",
@@ -486,7 +486,7 @@
    "id": "a1-02-l2",
    "title": "He, she, it",
    "canDo": "say who someone is and what they do, and tell whether a thing is он, она́ or оно́",
-   "intro": "Russian has no verb for is, so to say who someone is, you just put the pronoun and the word together: Она́ врач means she is a doctor. Every noun is he, she or it, and you can tell which from its last letter. This lesson gives you the pronouns, the first jobs and nationalities, and the short rule for he, she and it. Nobody is a or an: врач is simply врач.",
+   "intro": "Russian has no verb for is in the present, so to say who someone is you put the pronoun and the word together: Она́ врач means she is a doctor. There is no a or an either. Every noun is he, she or it, even a key or a window, and the last letter nearly always tells you which. You will learn the pronouns, some jobs and nationalities, and how to read the last letter.",
    "words": [
     {
      "x": "он",
@@ -605,7 +605,7 @@
     },
     {
      "t": "p",
-     "html": "With no verb and no article, a sentence about who someone is takes two words: <b>Я бота́ник.</b> <b>Она́ врач.</b> <b>Вы студе́нтка?</b> To say that someone is not, put <b>не</b> before: <b>Я не врач.</b> Jobs and nationalities start with a small letter; names have a capital."
+     "html": "A sentence about who someone is takes two words: <b>Я бота́ник.</b> <b>Она́ врач.</b> <b>Вы студе́нтка?</b> To say that someone is not, put <b>не</b> before the word: <b>Я не врач.</b> Jobs and nationalities start with a small letter, names with a capital."
     },
     {
      "t": "ex",
@@ -631,9 +631,9 @@
        "tr": "Vy irlántka? Net, ya ni irlántka."
       },
       {
-       "x": "Он ру́сский, она́ ирла́ндка.",
+       "x": "Он ру́сский, а она́ ирла́ндка.",
        "en": "He is Russian and she is Irish.",
-       "tr": "On rússkiy, aná irlántka."
+       "tr": "On rússkiy, a aná irlántka."
       }
      ]
     },
@@ -680,7 +680,7 @@
     },
     {
      "t": "p",
-     "html": "Most words for people add <b>-ка</b> for a woman. Some, like <b>врач</b> and <b>учи́тель</b>, are the same for both. Other nationality pairs: <b>ру́сский / ру́сская</b>, <b>англича́нин / англича́нка</b>."
+     "html": "Many words for women end in <b>-ка</b>. Some jobs, like <b>врач</b>, are the same for a man and a woman. <b>Учи́тель</b> can be either too, though a woman teacher is often called <b>учи́тельница</b>. One more pair: <b>англича́нин</b> and <b>англича́нка</b>, Englishman and Englishwoman."
     },
     {
      "t": "h",
@@ -688,7 +688,7 @@
     },
     {
      "t": "p",
-     "html": "Every noun has a gender, and the last letter tells you which. English calls a table it; Russian says he. Use <b>Вот он, Вот она́, Вот оно́</b> to point at it."
+     "html": "Every noun has a gender, and the last letter tells you which. English calls a key it; Russian says he. Point at it with <b>Вот он</b>, <b>Вот она́</b> or <b>Вот оно́</b>. In the table, <b>мо́ре</b> is sea."
     },
     {
      "t": "table",
@@ -704,7 +704,7 @@
       [
        "a consonant or й",
        "он",
-       "стол, чай, ключ"
+       "дом, чай, ключ"
       ],
       [
        "а or я",
@@ -725,7 +725,7 @@
     },
     {
      "t": "note",
-     "html": "Words for men or boys are he by sense even when they end in а or я: <b>па́па</b> and <b>Ти́ма</b> are он. <b>Ко́фе</b> is он in careful speech, not оно́."
+     "html": "Words for men and boys are he by sense, even when they end in а or я: <b>па́па</b> and <b>Ти́ма</b> are он. <b>Ко́фе</b> ends in е, but in careful speech it is он. Do not say оно́ for every thing because English says it."
     }
    ],
    "rules": [
@@ -748,9 +748,7 @@
         "он"
        ],
        "answer": 2,
-       "why": "Ключ ends in a consonant: он.",
-       "x": "Вот ключ. Вот...",
-       "tr": "Vot klyuch. Vot..."
+       "why": "Ключ ends in a consonant: он."
       },
       {
        "q": "Вот ко́мната. Вот ___.",
@@ -760,9 +758,7 @@
         "оно́"
        ],
        "answer": 0,
-       "why": "Ко́мната ends in а: она́.",
-       "x": "Вот ко́мната. Вот...",
-       "tr": "Vot kómnata. Vot..."
+       "why": "Ко́мната ends in а: она́."
       },
       {
        "q": "Вот окно́. Вот ___.",
@@ -772,9 +768,7 @@
         "она́"
        ],
        "answer": 1,
-       "why": "Окно́ ends in о: оно́.",
-       "x": "Вот окно́. Вот...",
-       "tr": "Vot aknó. Vot..."
+       "why": "Окно́ ends in о: оно́."
       },
       {
        "q": "Вот чай. Вот ___.",
@@ -784,9 +778,7 @@
         "он"
        ],
        "answer": 2,
-       "why": "Чай ends in й: он.",
-       "x": "Вот чай. Вот...",
-       "tr": "Vot chay. Vot..."
+       "why": "Чай ends in й: он."
       },
       {
        "q": "Вот ку́хня. Вот ___.",
@@ -796,9 +788,7 @@
         "оно́"
        ],
        "answer": 0,
-       "why": "Ку́хня ends in я: она́.",
-       "x": "Вот ку́хня. Вот...",
-       "tr": "Vot kúkhnya. Vot..."
+       "why": "Ку́хня ends in я: она́."
       },
       {
        "q": "Вот па́па. Вот ___.",
@@ -808,9 +798,7 @@
         "оно́"
        ],
        "answer": 1,
-       "why": "Па́па is a man, so он.",
-       "x": "Вот па́па. Вот...",
-       "tr": "Vot pápa. Vot..."
+       "why": "Па́па is a man, so он."
       },
       {
        "q": "Вот дверь. Вот ___.",
@@ -820,9 +808,7 @@
         "она́"
        ],
        "answer": 2,
-       "why": "Дверь is она́: you learn it with the word.",
-       "x": "Вот дверь. Вот...",
-       "tr": "Vot dverʹ. Vot..."
+       "why": "Дверь is она́: you learn it with the word."
       },
       {
        "q": "Which sentence says she is a doctor?",
@@ -1065,7 +1051,7 @@
     },
     {
      "t": "p",
-     "html": "The question is <b>Чей э́то ключ?</b>, <i>whose key is this?</i> The word чей agrees with the thing: <b>чей</b> with он words, <b>чья</b> with она́ words, <b>чьё</b> with оно́ words, <b>чьи</b> with plurals. The answer follows the same pattern: <b>Э́то мой ключ.</b>"
+     "html": "The question is <b>Чей э́то ключ?</b>, <i>whose key is this?</i> Like the words for my and your, <b>чей</b> agrees with the thing: <b>чей</b> with он words, <b>чья</b> with она́ words, <b>чьё</b> with оно́ words, <b>чьи</b> with plurals."
     },
     {
      "t": "table",
@@ -1109,7 +1095,7 @@
        "ва́ша",
        "ва́ше",
        "ва́ши",
-       "your (polite)"
+       "your (polite, or several)"
       ],
       [
        "чей",
@@ -1122,7 +1108,7 @@
     },
     {
      "t": "p",
-     "html": "Look at the thing owned, not at the owner. A man says <b>моя́ ко́мната</b> because ко́мната is она́. The plural forms are for several things: <b>мои́ роди́тели</b>."
+     "html": "Look at the thing owned, not at the owner. A man says <b>моя́ ко́мната</b>, because ко́мната is она́, and a woman says <b>мой ключ</b>. The plural column is for several things or people: <b>мои́ роди́тели</b>."
     },
     {
      "t": "ex",
@@ -1143,9 +1129,9 @@
        "tr": "Éta ni tvayó aknó."
       },
       {
-       "x": "Э́то ваш дом? Нет, э́то наш дом.",
-       "en": "Is this your house? No, this is our house.",
-       "tr": "Éta vash dom? Net, éta nash dom."
+       "x": "Э́то ваш дом? Да, э́то наш дом.",
+       "en": "Is this your house? Yes, this is our house.",
+       "tr": "Éta vash dom? Da, éta nash dom."
       },
       {
        "x": "Э́то мои́ роди́тели.",
@@ -1160,7 +1146,7 @@
     },
     {
      "t": "p",
-     "html": "<b>Его́</b>, <b>её</b> and <b>их</b> never change, whatever follows: <b>его́ ключ</b>, <b>его́ ко́мната</b>, <b>её ключ</b>, <b>их дом</b>. <b>Его́</b> is said <i>yivó</i>, with the г as a v. With names: <b>Его́ зову́т Лев. Её зову́т Ве́ра.</b>"
+     "html": "<b>Его́</b>, <b>её</b> and <b>их</b> never change, whatever follows: <b>его́ ключ</b>, <b>его́ ко́мната</b>, <b>её ключ</b>, <b>их дом</b>. <b>Его́</b> is said <i>yivó</i>, with the г as a v. The same words give names: <b>Его́ зову́т Лев. Её зову́т Ве́ра.</b>"
     },
     {
      "t": "h",
@@ -1194,14 +1180,14 @@
        "жена́"
       ],
       [
-       "",
+       "де́душка",
        "ба́бушка"
       ]
      ]
     },
     {
      "t": "note",
-     "html": "<b>Дочь</b> and <b>мать</b> (mother) end in ь, yet they are она́. <b>Роди́тели</b> is the plural for parents. Do not make его́, её and их agree: they are fixed. Do not decline them either: <b>Э́то её ключ</b> and <b>Э́то её ко́мната</b> use the same её."
+     "html": "<b>Дочь</b> and <b>мать</b> (mother, more formal than ма́ма) end in ь, yet they are она́: <b>моя́ дочь</b>. <b>Де́душка</b> (grandfather) ends in а, yet he is он: <b>мой де́душка</b>. <b>Роди́тели</b> is a ready plural: <b>мои́ роди́тели</b>."
     }
    ],
    "rules": [
@@ -1224,9 +1210,7 @@
         "моё"
        ],
        "answer": 1,
-       "why": "Ключ is он: мой.",
-       "x": "Э́то ... ключ.",
-       "tr": "Éta ... klyuch."
+       "why": "Ключ is он: мой."
       },
       {
        "q": "Э́то ___ ко́мната. (my)",
@@ -1236,9 +1220,7 @@
         "моя́"
        ],
        "answer": 2,
-       "why": "Ко́мната is она́: моя́.",
-       "x": "Э́то ... ко́мната.",
-       "tr": "Éta ... kómnata."
+       "why": "Ко́мната is она́: моя́."
       },
       {
        "q": "Э́то ___ окно́. (my)",
@@ -1248,9 +1230,7 @@
         "моя́"
        ],
        "answer": 0,
-       "why": "Окно́ is оно́: моё.",
-       "x": "Э́то ... окно́.",
-       "tr": "Éta ... aknó."
+       "why": "Окно́ is оно́: моё."
       },
       {
        "q": "Э́то ___ ча́йник. (your, friend)",
@@ -1260,9 +1240,7 @@
         "твоё"
        ],
        "answer": 1,
-       "why": "Ча́йник is он: твой.",
-       "x": "Э́то ... ча́йник.",
-       "tr": "Éta ... cháynik."
+       "why": "Ча́йник is он: твой."
       },
       {
        "q": "Э́то ___ ку́хня. (our)",
@@ -1272,9 +1250,7 @@
         "на́ша"
        ],
        "answer": 2,
-       "why": "Ку́хня is она́: на́ша.",
-       "x": "Э́то ... ку́хня.",
-       "tr": "Éta ... kúkhnya."
+       "why": "Ку́хня is она́: на́ша."
       },
       {
        "q": "___ э́то дом? (whose)",
@@ -1284,9 +1260,7 @@
         "Чьё"
        ],
        "answer": 0,
-       "why": "Дом is он: чей.",
-       "x": "... э́то дом?",
-       "tr": "... éta dom?"
+       "why": "Дом is он: чей."
       },
       {
        "q": "___ э́то сестра́? (whose)",
@@ -1296,19 +1270,17 @@
         "Чьё"
        ],
        "answer": 1,
-       "why": "Сестра́ is она́: чья.",
-       "x": "... э́то сестра́?",
-       "tr": "... éta sistrá?"
+       "why": "Сестра́ is она́: чья."
       },
       {
        "q": "Which phrase means her room?",
        "options": [
-        "твой ко́мната",
-        "наш ко́мната",
+        "его́ ко́мната",
+        "их ко́мната",
         "её ко́мната"
        ],
        "answer": 2,
-       "why": "Её never changes, but твой and наш would need to be твоя́ and на́ша."
+       "why": "Её is her, его́ is his and их is their. None of them changes."
       }
      ]
     },
@@ -1385,7 +1357,7 @@
        "tr": "mayá"
       },
       {
-       "q": "Чей э́то ключ? Э́то ___ ключ. (your, friend)",
+       "q": "Э́то ___ ключ? (your, friend)",
        "x": "твой",
        "why": "Ключ is он: твой.",
        "tr": "tvoy"
@@ -1397,9 +1369,9 @@
        "tr": "násha"
       },
       {
-       "q": "___ зову́т Ве́ра. (her)",
+       "q": "___ зову́т Ве́ра. (Her name is Vera.)",
        "x": "Её",
-       "why": "Её never changes.",
+       "why": "Её зову́т is her name is.",
        "tr": "Yiyó"
       },
       {
@@ -1474,105 +1446,119 @@
    "paras": [
     [
      {
-      "x": "Ключ. Но́мер 7. И Л.",
-      "en": "A key. Number 7. And L.",
-      "tr": "Klyuch. Nómir 7. I L."
+      "x": "Вот ключ, вот запи́ска, а вот си́ний ча́йник.",
+      "en": "Here is the key, here is the note, and here is the blue teapot.",
+      "tr": "Vot klyuch, vot zapíska, a vot síniy cháynik."
      }
     ],
     [
      {
-      "x": "Чей э́то ключ? Чья э́то запи́ска?",
-      "en": "Whose key is this? Whose note is this?",
+      "x": "Приве́т, Ве́ра! Чей э́то ключ? Твой?",
+      "en": "Hi, Vera! Whose key is this? Yours?",
       "s": "Э́мма",
-      "tr": "Chey éta klyuch? Chya éta zapíska?"
+      "tr": "Privét, Véra! Chey éta klyuch? Tvoy?"
      }
     ],
     [
      {
-      "x": "Ве́ра, э́то твой ключ?",
-      "en": "Vera, is this your key?",
-      "s": "Э́мма",
-      "tr": "Véra, éta tvoy klyuch?"
-     }
-    ],
-    [
-     {
-      "x": "Нет, э́то не мой ключ. Я врач, я не Л. Не зна́ю.",
-      "en": "No, this is not my key. I am a doctor, I am not L. I do not know.",
+      "x": "Нет, не мой. Вот мой ключ. А чья э́то запи́ска?",
+      "en": "No, not mine. Here is my key. And whose note is this?",
       "s": "Ве́ра",
-      "tr": "Net, éta ni moy klyuch. Ya vrach, ya ni L. Ni znáyu."
+      "tr": "Net, ni moy. Vot moy klyuch. A chya éta zapíska?"
      }
     ],
     [
      {
-      "x": "Вот моя́ коро́бка. Вот мои́ ключи́. Э́то не мой ключ.",
-      "en": "Here is my box. Here are my keys. This is not my key.",
-      "s": "Ти́ма",
-      "tr": "Vot mayá karópka. Vot maí klyuchí. Éta ni moy klyuch."
-     }
-    ],
-    [
-     {
-      "x": "Ни́на Па́вловна, э́то ваш ключ?",
-      "en": "Nina Pavlovna, is this your key?",
+      "x": "Не зна́ю. Вот бу́ква Л.",
+      "en": "I do not know. Here is the letter Л.",
       "s": "Э́мма",
-      "tr": "Nína Pávlavna, éta vash klyuch?"
+      "tr": "Ni znáyu. Vot búkva L."
      }
     ],
     [
      {
-      "x": "Нет, э́то не мой ключ и не моя́ запи́ска. Я учи́тель. Я не Л.",
-      "en": "No, this is not my key and not my note. I am a teacher. I am not L.",
+      "x": "Я не Л. Меня́ зову́т Ве́ра! Ти́ма, э́то твой ключ?",
+      "en": "I am not Л. My name is Vera! Tima, is this your key?",
+      "s": "Ве́ра",
+      "tr": "Ya ni L. Minyá zavút Véra! Tíma, éta tvoy klyuch?"
+     }
+    ],
+    [
+     {
+      "x": "Вот Ти́ма, а вот его́ коро́бка. Там ключи́, ключи́, ключи́!",
+      "en": "Here is Tima, and here is his box. In it are keys, keys, keys!",
+      "tr": "Vot Tíma, a vot yivó karópka. Tam klyuchí, klyuchí, klyuchí!"
+     }
+    ],
+    [
+     {
+      "x": "Нет. Вот мои́ ключи́. А э́то не мой ключ.",
+      "en": "No. Here are my keys. But this is not my key.",
+      "s": "Ти́ма",
+      "tr": "Net. Vot maí klyuchí. A éta ni moy klyuch."
+     }
+    ],
+    [
+     {
+      "x": "Здра́вствуйте, Ни́на Па́вловна! Э́то ваш ключ?",
+      "en": "Hello, Nina Pavlovna! Is this your key?",
+      "s": "Э́мма",
+      "tr": "Zdrástvuytye, Nína Pávlavna! Éta vash klyuch?"
+     }
+    ],
+    [
+     {
+      "x": "Нет, не мой. И бу́ква не моя́. Моя́ бу́ква Н!",
+      "en": "No, not mine. And the letter is not mine. My letter is Н!",
       "s": "Ни́на Па́вловна",
-      "tr": "Net, éta ni moy klyuch i ni mayá zapíska. Ya uchítilʹ. Ya ni L."
+      "tr": "Net, ni moy. I búkva ni mayá. Mayá búkva N!"
      }
     ],
     [
      {
-      "x": "Л? Кто э́то Л?",
-      "en": "L? Who is this L?",
-      "s": "Ве́ра",
-      "tr": "L? Kto éta L?"
+      "x": "А чья э́то бу́ква?",
+      "en": "And whose letter is it?",
+      "s": "Э́мма",
+      "tr": "A chya éta búkva?"
      }
     ],
     [
      {
-      "x": "Лев! Лев и кафе́! Э́то Л!",
-      "en": "Lev! Lev and the cafe! This is L!",
+      "x": "Я зна́ю! Лев! Его́ кафе́ там!",
+      "en": "I know! Lev! His cafe is over there!",
       "s": "Ти́ма",
-      "tr": "Lef! Lef i kafé! Éta L!"
+      "tr": "Ya znáyu! Lef! Yivó kafé tam!"
      }
     ],
     [
      {
-      "x": "Ти́ма, э́то твоя́ коро́бка? Да? Хорошо́. Вот кафе́. Лев там.",
-      "en": "Tima, is this your box? Yes? Good. Here is the cafe. Lev is there.",
-      "s": "Ве́ра",
-      "tr": "Tíma, éta tvayá karópka? Da? Kharashó. Vot kafé. Lef tam."
+      "x": "Э́то кафе́. Вот Лев, вот хлеб, суп и ко́фе.",
+      "en": "This is the cafe. Here is Lev, here are bread, soup and coffee.",
+      "tr": "Éta kafé. Vot Lef, vot khlep, sup i kófi."
      }
     ],
     [
      {
-      "x": "Э́то кафе́. Вот дверь. Здра́вствуйте! Вы Лев?",
-      "en": "This is the cafe. Here is the door. Hello! Are you Lev?",
+      "x": "Здра́вствуйте! Вы Лев?",
+      "en": "Hello! Are you Lev?",
       "s": "Э́мма",
-      "tr": "Éta kafé. Vot dverʹ. Zdrástvuytye! Vy Lef?"
+      "tr": "Zdrástvuytye! Vy Lef?"
      }
     ],
     [
      {
-      "x": "Здра́вствуйте. Да, я Лев. О́чень прия́тно.",
-      "en": "Hello. Yes, I am Lev. Pleased to meet you.",
+      "x": "Да, э́то я. А вы на́ша сосе́дка? О́чень прия́тно!",
+      "en": "Yes, that is me. And are you our neighbour? Pleased to meet you!",
       "s": "Лев",
-      "tr": "Zdrástvuytye. Da, ya Lef. Óchinʹ priyátna."
+      "tr": "Da, éta ya. A vy násha sasétka? Óchinʹ priyátna!"
      }
     ],
     [
      {
-      "x": "Лев, э́то ваш ключ? Э́то ва́ша запи́ска?",
-      "en": "Lev, is this your key? Is this your note?",
+      "x": "О́чень прия́тно. Я Э́мма. Лев, э́то ваш ключ? И ва́ша запи́ска?",
+      "en": "Pleased to meet you. I am Emma. Lev, is this your key? And your note?",
       "s": "Э́мма",
-      "tr": "Lef, éta vash klyuch? Éta vásha zapíska?"
+      "tr": "Óchinʹ priyátna. Ya Émma. Lef, éta vash klyuch? I vásha zapíska?"
      }
     ],
     [
@@ -1584,30 +1570,53 @@
     ],
     [
      {
-      "x": "Нет. Э́то не мой ключ. И э́то не моя́ запи́ска.",
-      "en": "No. This is not my key. And this is not my note.",
+      "x": "Нет. Ключ не мой, и запи́ска не моя́.",
+      "en": "No. The key is not mine, and the note is not mine.",
       "s": "Лев",
-      "tr": "Net. Éta ni moy klyuch. I éta ni mayá zapíska."
+      "tr": "Net. Klyuch ni moy, i zapíska ni mayá."
      }
     ],
     [
      {
-      "x": "Я зна́ю э́тот ча́йник.",
-      "en": "I know this teapot.",
-      "s": "Лев",
-      "tr": "Ya znáyu état cháynik."
-     }
-    ],
-    [
-     {
-      "x": "Э́то не мой ча́йник. Чей э́то ча́йник?",
-      "en": "This is not my teapot. Whose teapot is this?",
+      "x": "А чей э́то ключ?",
+      "en": "Then whose key is it?",
       "s": "Э́мма",
-      "tr": "Éta ni moy cháynik. Chey éta cháynik?"
+      "tr": "A chey éta klyuch?"
+     }
+    ],
+    [
+     {
+      "x": "Не зна́ю. А вот ча́йник я зна́ю.",
+      "en": "I do not know. But the teapot, that I know.",
+      "s": "Лев",
+      "tr": "Ni znáyu. A vot cháynik ya znáyu."
+     }
+    ],
+    [
+     {
+      "x": "Ча́йник? А чей э́то ча́йник?",
+      "en": "The teapot? And whose teapot is it?",
+      "s": "Э́мма",
+      "tr": "Cháynik? A chey éta cháynik?"
      }
     ]
    ],
    "gloss": [
+    {
+     "x": "си́ний",
+     "en": "blue",
+     "tr": "síniy"
+    },
+    {
+     "x": "бу́ква",
+     "en": "letter (of the alphabet)",
+     "tr": "búkva"
+    },
+    {
+     "x": "запи́ска",
+     "en": "note",
+     "tr": "zapíska"
+    },
     {
      "x": "коро́бка",
      "en": "box",
@@ -1619,14 +1628,14 @@
      "tr": "klyuchí"
     },
     {
-     "x": "запи́ска",
-     "en": "note",
-     "tr": "zapíska"
-    },
-    {
      "x": "Не зна́ю.",
      "en": "I do not know.",
      "tr": "Ni znáyu."
+    },
+    {
+     "x": "я зна́ю",
+     "en": "I know",
+     "tr": "ya znáyu"
     },
     {
      "x": "до́лго смо́трит",
@@ -1634,57 +1643,60 @@
      "tr": "dólga smótrit"
     },
     {
-     "x": "Я зна́ю э́тот ча́йник.",
-     "en": "I know this teapot.",
-     "tr": "Ya znáyu état cháynik."
+     "x": "а",
+     "en": "and, but, then",
+     "tr": "a"
     }
    ],
    "questions": [
     {
-     "q": "Who is not Л, and says she is a doctor?",
+     "q": "What does Tima keep in his box?",
      "options": [
-      "Nina Pavlovna",
-      "Vera",
-      "Lev"
+      "Notes",
+      "Keys",
+      "Letters"
      ],
      "answer": 1
     },
     {
-     "q": "What does Tima bring out?",
+     "q": "How does Nina Pavlovna show that the note is not hers?",
      "options": [
-      "A box of keys",
-      "A teapot",
-      "A note"
+      "Her letter is Н",
+      "She does not know the house",
+      "She has her own key"
      ],
      "answer": 0
     },
     {
-     "q": "Why do Tima and Vera think of Lev?",
+     "q": "Why does Tima think of Lev?",
      "options": [
-      "His name begins with Л",
-      "He is a neighbour",
-      "He is a doctor"
+      "Lev has a box of keys",
+      "The teapot is in his cafe",
+      "His name begins with Л"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
      "q": "What does Lev say about the key?",
      "accept": [
+      "It is not his",
       "It is not his key",
-      "Not his"
+      "Not his",
+      "The key is not his",
+      "That it is not his"
      ]
     },
     {
-     "q": "What does Lev know?",
+     "q": "Which of the things does Lev know?",
      "options": [
       "The teapot",
-      "The key's number",
-      "Who Л is"
+      "The key",
+      "The note"
      ],
      "answer": 0
     }
    ],
-   "recap": "Nobody in the house owns the key. Nina Pavlovna, Vera and Tima all say no, and Tima thinks of Lev, whose name begins with Л. Lev says the key is not his, but he knows the teapot."
+   "recap": "Emma asks everyone in the house whose key it is. Vera, Tima and Nina Pavlovna all say it is not theirs. Tima thinks of Lev, who runs the cafe downstairs and whose name begins with Л. Lev looks for a long time. The key and the note are not his, but he knows the teapot."
   }
  ],
  "texts": [
@@ -1711,18 +1723,18 @@
     ],
     [
      {
-      "x": "Э́то наш дом. Э́то на́ша ку́хня и на́ша ко́мната.",
-      "en": "This is our house. This is our kitchen and our room.",
+      "x": "Э́то наш дом. А э́то на́ша ку́хня и моя́ ко́мната.",
+      "en": "This is our house. And this is our kitchen and my room.",
       "s": "Ти́ма",
-      "tr": "Éta nash dom. Éta násha kúkhnya i násha kómnata."
+      "tr": "Éta nash dom. A éta násha kúkhnya i mayá kómnata."
      }
     ],
     [
      {
-      "x": "Вот моя́ сосе́дка. Её зову́т Ни́на Па́вловна. Она́ учи́тель.",
-      "en": "Here is my neighbour. Her name is Nina Pavlovna. She is a teacher.",
+      "x": "Вот на́ша сосе́дка. Её зову́т Ни́на Па́вловна. Она́ учи́тель, но не мой!",
+      "en": "Here is our neighbour. Her name is Nina Pavlovna. She is a teacher, but not mine!",
       "s": "Ти́ма",
-      "tr": "Vot mayá sasétka. Yiyó zavút Nína Pávlavna. Aná uchítilʹ."
+      "tr": "Vot násha sasétka. Yiyó zavút Nína Pávlavna. Aná uchítilʹ, no ni moy!"
      }
     ],
     [
@@ -1735,18 +1747,18 @@
     ],
     [
      {
-      "x": "А э́то Э́мма. Она́ на́ша сосе́дка. Она́ ирла́ндка и бота́ник.",
-      "en": "And this is Emma. She is our neighbour. She is Irish and a botanist.",
+      "x": "А э́то Э́мма. Она́ то́же на́ша сосе́дка. Она́ бота́ник.",
+      "en": "And this is Emma. She is our neighbour too. She is a botanist.",
       "s": "Ти́ма",
-      "tr": "A éta Émma. Aná násha sasétka. Aná irlántka i batánik."
+      "tr": "A éta Émma. Aná tózhy násha sasétka. Aná batánik."
      }
     ],
     [
      {
-      "x": "Вот моя́ ша́пка. Э́то зима́! А вот мой душ и моя́ кни́га.",
-      "en": "Here is my woolly hat. It is winter! And here is my shower and my book.",
+      "x": "А э́то я. Вот моя́ ша́пка, а вот моя́ коро́бка. Там мои́ ключи́!",
+      "en": "And this is me. Here is my woolly hat, and here is my box. My keys are in it!",
       "s": "Ти́ма",
-      "tr": "Vot mayá shápka. Éta zimá! A vot moy dush i mayá kníga."
+      "tr": "A éta ya. Vot mayá shápka, a vot mayá karópka. Tam maí klyuchí!"
      }
     ]
    ],
@@ -1755,32 +1767,53 @@
      "x": "страни́ца",
      "en": "page",
      "tr": "stranítsa"
+    },
+    {
+     "x": "но",
+     "en": "but",
+     "tr": "no"
+    },
+    {
+     "x": "то́же",
+     "en": "too",
+     "tr": "tózhy"
+    },
+    {
+     "x": "коро́бка",
+     "en": "box",
+     "tr": "karópka"
+    },
+    {
+     "x": "ключи́",
+     "en": "keys",
+     "tr": "klyuchí"
     }
    ],
    "questions": [
     {
-     "q": "What is Tima's mother's job?",
+     "q": "What does Tima say about Nina Pavlovna?",
      "options": [
-      "Doctor",
-      "Teacher",
-      "Botanist"
+      "She is a teacher, but not his",
+      "She is his teacher",
+      "She is a doctor, like his mum"
      ],
      "answer": 0
     },
     {
      "q": "Who is Tima's friend, according to his page?",
      "options": [
+      "Emma",
       "Keks the cat",
-      "Nina Pavlovna",
-      "Emma"
+      "Nina Pavlovna"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "Where is Emma from, and what does she do?",
+     "q": "What is in Tima's box?",
      "accept": [
-      "She is Irish and a botanist",
-      "Irish, botanist"
+      "Keys",
+      "His keys",
+      "Tima's keys"
      ]
     }
    ]
@@ -1792,30 +1825,37 @@
    "paras": [
     [
      {
-      "x": "Она́ врач. Её сын Ти́ма. Её кот Кекс. Её сосе́дка Э́мма. Она́ не учи́тель. Кто э́то?",
-      "en": "She is a doctor. Her son is Tima. Her cat is Keks. Her neighbour is Emma. She is not a teacher. Who is it?",
-      "tr": "Aná vrach. Yiyó syn Tíma. Yiyó kot Keks. Yiyó sasétka Émma. Aná ni uchítilʹ. Kto éta?"
+      "x": "Она́ врач. Её сын не студе́нт, а её кот не кекс. Кто э́то?",
+      "en": "She is a doctor. Her son is not a student, and her cat is not a cupcake. Who is it?",
+      "tr": "Aná vrach. Yiyó syn ni studént, a yiyó kot ni keks. Kto éta?"
      }
     ],
     [
      {
-      "x": "Она́ учи́тель. Она́ ру́сская. Её сосе́дка Э́мма. Её сосе́дка Ве́ра. Она́ не врач. Кто э́то?",
-      "en": "She is a teacher. She is Russian. Her neighbours are Emma and Vera. She is not a doctor. Who is it?",
-      "tr": "Aná uchítilʹ. Aná rússkaya. Yiyó sasétka Émma. Yiyó sasétka Véra. Aná ni vrach. Kto éta?"
+      "x": "Она́ ру́сская. Она́ не врач, она́ учи́тель. Её бу́ква не Л, её бу́ква Н. Кто э́то?",
+      "en": "She is Russian. She is not a doctor, she is a teacher. Her letter is not Л, her letter is Н. Who is it?",
+      "tr": "Aná rússkaya. Aná ni vrach, aná uchítilʹ. Yiyó búkva ni L, yiyó búkva N. Kto éta?"
      }
     ],
     [
      {
-      "x": "Она́ ирла́ндка. Она́ бота́ник. Она́ не ру́сская. Её сосе́дка Ве́ра. Её сосе́д Ти́ма. Кто э́то?",
-      "en": "She is Irish. She is a botanist. She is not Russian. Her neighbour is Vera. Her neighbour is Tima. Who is it?",
-      "tr": "Aná irlántka. Aná batánik. Aná ni rússkaya. Yiyó sasétka Véra. Yiyó sasét Tíma. Kto éta?"
+      "x": "Она́ не ру́сская, она́ ирла́ндка. Она́ бота́ник. Ча́йник её, а ключ не её. Кто э́то?",
+      "en": "She is not Russian, she is Irish. She is a botanist. The teapot is hers, but the key is not hers. Who is it?",
+      "tr": "Aná ni rússkaya, aná irlántka. Aná batánik. Cháynik yiyó, a klyuch ni yiyó. Kto éta?"
      }
     ],
     [
      {
-      "x": "Он не студе́нт. Он не врач. Его́ ма́ма врач. Его́ друг Кекс. Его́ сосе́дка Ни́на Па́вловна. Кто э́то?",
-      "en": "He is not a student. He is not a doctor. His mother is a doctor. His friend is Keks. His neighbour is Nina Pavlovna. Who is it?",
-      "tr": "On ni studént. On ni vrach. Yivó máma vrach. Yivó druk Keks. Yivó sasétka Nína Pávlavna. Kto éta?"
+      "x": "Он не студе́нт и не врач. Его́ друг кот. Вот его́ ша́пка, а вот его́ ключи́. Кто э́то?",
+      "en": "He is not a student and not a doctor. His friend is a cat. Here is his woolly hat, and here are his keys. Who is it?",
+      "tr": "On ni studént i ni vrach. Yivó druk kot. Vot yivó shápka, a vot yivó klyuchí. Kto éta?"
+     }
+    ],
+    [
+     {
+      "x": "Его́ бу́ква Л. Он не врач. Вот его́ кафе́, вот его́ суп и ко́фе. Кто э́то?",
+      "en": "His letter is Л. He is not a doctor. Here is his cafe, here are his soup and coffee. Who is it?",
+      "tr": "Yivó búkva L. On ni vrach. Vot yivó kafé, vot yivó sup i kófi. Kto éta?"
      }
     ]
    ],
@@ -1824,6 +1864,21 @@
      "x": "ру́сская",
      "en": "Russian (woman)",
      "tr": "rússkaya"
+    },
+    {
+     "x": "бу́ква",
+     "en": "letter (of the alphabet)",
+     "tr": "búkva"
+    },
+    {
+     "x": "кекс",
+     "en": "cupcake",
+     "tr": "keks"
+    },
+    {
+     "x": "ключи́",
+     "en": "keys",
+     "tr": "klyuchí"
     }
    ],
    "questions": [
@@ -1859,9 +1914,18 @@
      "options": [
       "Tima",
       "Lev",
-      "Keks"
+      "Anton"
      ],
      "answer": 0
+    },
+    {
+     "q": "Who is the fifth person?",
+     "options": [
+      "Anton",
+      "Lev",
+      "Tima"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -1878,10 +1942,10 @@
      "tr": "Éta moy druk Lef."
     },
     {
-     "x": "Она́ врач, он учи́тель.",
-     "en": "She is a doctor, he is a teacher.",
+     "x": "Она́ врач, а он учи́тель.",
+     "en": "She is a doctor and he is a teacher.",
      "s": "Ве́ра",
-     "tr": "Aná vrach, on uchítilʹ."
+     "tr": "Aná vrach, a on uchítilʹ."
     },
     {
      "x": "Чей э́то ключ?",
@@ -1914,10 +1978,10 @@
      "tr": "Mayá sistrá studéntka."
     },
     {
-     "x": "Вот мой муж и мой брат.",
-     "en": "Here is my husband and my brother.",
-     "s": "Э́мма",
-     "tr": "Vot moy mush i moy brat."
+     "x": "Э́то её муж и её брат.",
+     "en": "These are her husband and her brother.",
+     "s": "Лев",
+     "tr": "Éta yiyó mush i yiyó brat."
     },
     {
      "x": "Я не ру́сская, я ирла́ндка.",
@@ -1930,6 +1994,12 @@
      "en": "Is this your dad? No, this is my brother.",
      "s": "Лев",
      "tr": "Éta vash pápa? Net, éta moy brat."
+    },
+    {
+     "x": "Вот ваш хлеб и ваш суп.",
+     "en": "Here are your bread and your soup.",
+     "s": "Лев",
+     "tr": "Vot vash khlep i vash sup."
     }
    ]
   }
@@ -1947,13 +2017,16 @@
     {
      "en": "This is her son. His name is Tima.",
      "x": "Э́то её сын. Его́ зову́т Ти́ма.",
-     "tr": "Éta yiyó syn. Yivó zavút Tíma."
+     "tr": "Éta yiyó syn. Yivó zavút Tíma.",
+     "alts": [
+      "Э́то её сын, его́ зову́т Ти́ма."
+     ]
     },
     {
      "en": "Nina Pavlovna is our neighbour. She is a teacher.",
      "x": "Ни́на Па́вловна на́ша сосе́дка. Она́ учи́тель.",
      "alts": [
-      "Ни́на Па́вловна наш сосе́д. Она́ учи́тель."
+      "Ни́на Па́вловна на́ша сосе́дка. Она́ учи́тельница."
      ],
      "tr": "Nína Pávlavna násha sasétka. Aná uchítilʹ."
     },
@@ -1961,24 +2034,36 @@
      "en": "I am Emma. I am Irish and I am a botanist.",
      "x": "Я Э́мма. Я ирла́ндка и бота́ник.",
      "alts": [
-      "Меня́ зову́т Э́мма. Я ирла́ндка и бота́ник."
+      "Меня́ зову́т Э́мма. Я ирла́ндка и бота́ник.",
+      "Я Э́мма. Я ирла́ндка, и я бота́ник.",
+      "Я Э́мма. Я ирла́ндка, бота́ник."
      ],
      "tr": "Ya Émma. Ya irlántka i batánik."
     },
     {
      "en": "Whose key is this? It is not my key.",
      "x": "Чей э́то ключ? Э́то не мой ключ.",
-     "tr": "Chey éta klyuch? Éta ni moy klyuch."
+     "tr": "Chey éta klyuch? Éta ni moy klyuch.",
+     "alts": [
+      "Э́то чей ключ? Э́то не мой ключ.",
+      "Чей э́то ключ? Он не мой."
+     ]
     },
     {
-     "en": "Lev is not a doctor. He is Russian.",
-     "x": "Лев не врач. Он ру́сский.",
-     "tr": "Lef ni vrach. On rússkiy."
+     "en": "This is Lev. This is his cafe.",
+     "x": "Э́то Лев. Э́то его́ кафе́.",
+     "alts": [
+      "Э́то Лев. А э́то его́ кафе́."
+     ],
+     "tr": "Éta Lef. Éta yivó kafé."
     },
     {
      "en": "This is my friend Keks. He is a cat.",
      "x": "Э́то мой друг Кекс. Он кот.",
-     "tr": "Éta moy druk Keks. On kot."
+     "tr": "Éta moy druk Keks. On kot.",
+     "alts": [
+      "Э́то мой друг Кекс. Э́то кот."
+     ]
     }
    ]
   }
@@ -1989,58 +2074,46 @@
    "title": "Back into Russian: whose key?",
    "sents": [
     {
-     "x": "Чей э́то ключ?",
-     "en": "Whose key is this?",
+     "x": "Приве́т, Ве́ра! Чей э́то ключ? Твой?",
+     "en": "Hi, Vera! Whose key is this? Yours?",
      "s": "Э́мма",
-     "tr": "Chey éta klyuch?"
+     "tr": "Privét, Véra! Chey éta klyuch? Tvoy?"
     },
     {
-     "x": "Э́то не мой ключ. Я врач.",
-     "en": "This is not my key. I am a doctor.",
+     "x": "Нет, не мой. Вот мой ключ. А чья э́то запи́ска?",
+     "en": "No, not mine. Here is my key. And whose note is this?",
      "s": "Ве́ра",
-     "tr": "Éta ni moy klyuch. Ya vrach."
+     "tr": "Net, ni moy. Vot moy klyuch. A chya éta zapíska?"
     },
     {
-     "x": "Э́то не мой ключ. Вот мои́ ключи́.",
-     "en": "This is not my key. Here are my keys.",
-     "s": "Ти́ма",
-     "tr": "Éta ni moy klyuch. Vot maí klyuchí."
-    },
-    {
-     "x": "Э́то ваш ключ?",
-     "en": "Is this your key?",
+     "x": "Здра́вствуйте, Ни́на Па́вловна! Э́то ваш ключ?",
+     "en": "Hello, Nina Pavlovna! Is this your key?",
      "s": "Э́мма",
-     "tr": "Éta vash klyuch?"
+     "tr": "Zdrástvuytye, Nína Pávlavna! Éta vash klyuch?"
     },
     {
-     "x": "Нет, э́то не мой ключ. Я учи́тель.",
-     "en": "No, this is not my key. I am a teacher.",
+     "x": "Нет, не мой. И бу́ква не моя́. Моя́ бу́ква Н!",
+     "en": "No, not mine. And the letter is not mine. My letter is Н!",
      "s": "Ни́на Па́вловна",
-     "tr": "Net, éta ni moy klyuch. Ya uchítilʹ."
+     "tr": "Net, ni moy. I búkva ni mayá. Mayá búkva N!"
     },
     {
-     "x": "Кто э́то Л?",
-     "en": "Who is this L?",
-     "s": "Ве́ра",
-     "tr": "Kto éta L?"
-    },
-    {
-     "x": "Лев! Э́то Л!",
-     "en": "Lev! This is L!",
-     "s": "Ти́ма",
-     "tr": "Lef! Éta L!"
-    },
-    {
-     "x": "Лев, э́то ваш ключ?",
-     "en": "Lev, is this your key?",
+     "x": "Здра́вствуйте! Вы Лев?",
+     "en": "Hello! Are you Lev?",
      "s": "Э́мма",
-     "tr": "Lef, éta vash klyuch?"
+     "tr": "Zdrástvuytye! Vy Lef?"
     },
     {
-     "x": "Нет, э́то не мой ключ. Я зна́ю э́тот ча́йник.",
-     "en": "No, this is not my key. I know this teapot.",
+     "x": "Да, э́то я. А вы на́ша сосе́дка? О́чень прия́тно!",
+     "en": "Yes, that is me. And are you our neighbour? Pleased to meet you!",
      "s": "Лев",
-     "tr": "Net, éta ni moy klyuch. Ya znáyu état cháynik."
+     "tr": "Da, éta ya. A vy násha sasétka? Óchinʹ priyátna!"
+    },
+    {
+     "x": "Не зна́ю. А вот ча́йник я зна́ю.",
+     "en": "I do not know. But the teapot, that I know.",
+     "s": "Лев",
+     "tr": "Ni znáyu. A vot cháynik ya znáyu."
     }
    ]
   }
@@ -2058,7 +2131,7 @@
      "accept": [
       "Здра́вствуйте. Меня́ зову́т Э́мма.",
       "Здра́вствуйте, я Э́мма.",
-      "Приве́т! Меня́ зову́т Э́мма."
+      "До́брый день! Меня́ зову́т Э́мма."
      ],
      "tr": "Zdrástvuytye! Ya Lef. Kak vas zavút?"
     },
@@ -2087,11 +2160,11 @@
     {
      "npc": "Вот чай. А э́то что?",
      "npcEn": "Here is tea. And what is this?",
-     "intent": "show the key and ask whose it is",
+     "intent": "say it is a key and ask whose key it is",
      "accept": [
       "Э́то ключ. Чей э́то ключ?",
       "Вот ключ. Чей э́то ключ?",
-      "Э́то ключ. Э́то ваш ключ?"
+      "Э́то ключ. А чей э́то ключ?"
      ],
      "tr": "Vot chay. A éta shto?"
     },
@@ -2117,7 +2190,7 @@
    "minWords": 20,
    "plan": [
     "Say who you are.",
-    "Name two or three people with Э́то мой, Э́то моя́ or Э́то моё.",
+    "Name two or three people with Э́то мой, Э́то моя́ or Э́то мои́.",
     "Say what at least two of them do.",
     "Use его́ зову́т or её зову́т."
    ],
@@ -2128,7 +2201,7 @@
      "n": 6
     },
     {
-     "label": "Э́то мой or Э́то моя́",
+     "label": "Э́то мой, Э́то моя́ or Э́то мои́",
      "type": "regex",
      "pattern": "то\\s+(мой|моя\\u0301?|мои\\u0301?)\\s"
     },
@@ -2138,20 +2211,25 @@
      "pattern": "зову\\u0301?т"
     },
     {
-     "label": "a job or nationality (врач, студе́нт, учи́тель, бота́ник)",
+     "label": "a job or nationality (врач, студе́нтка, ирла́ндка and so on)",
      "type": "contains",
      "any": [
       "врач",
       "студент",
       "студентка",
       "учитель",
+      "учительница",
       "ботаник",
       "русский",
-      "ирландка"
+      "русская",
+      "ирландец",
+      "ирландка",
+      "англичанин",
+      "англичанка"
      ]
     }
    ],
-   "model": "Меня́ зову́т Э́мма. Э́то моя́ сестра́. Её зову́т Ли́за. Она́ студе́нтка. Э́то мой брат. Его́ зову́т То́м. Он врач. Э́то мои́ роди́тели."
+   "model": "Меня́ зову́т Э́мма. Э́то моя́ сестра́. Её зову́т Ли́за. Она́ студе́нтка. Э́то мой брат. Его́ зову́т Том. Он врач. Э́то мои́ роди́тели."
   },
   {
    "id": "a1-02-w2",
@@ -2209,7 +2287,7 @@
     "b"
    ],
    "answer": 1,
-   "why": "A final в loses its voice: Лев is said lyef.",
+   "why": "A final в loses its voice: Лев is said lef.",
    "x": "Лев",
    "kind": "choose",
    "lesson": "a1-02-l1",
@@ -2301,9 +2379,9 @@
   },
   {
    "kind": "gap",
-   "q": "___ зову́т Ти́ма. (his)",
+   "q": "___ зову́т Ти́ма. (His name is Tima.)",
    "x": "Его́",
-   "why": "Его́ never changes.",
+   "why": "Его́ зову́т is his name is.",
    "lesson": "a1-02-l3",
    "tr": "Yivó"
   },
@@ -2331,7 +2409,10 @@
    "en": "I am a teacher.",
    "x": "Я учи́тель.",
    "lesson": "a1-02-l2",
-   "tr": "Ya uchítilʹ."
+   "tr": "Ya uchítilʹ.",
+   "alts": [
+    "Я учи́тельница."
+   ]
   },
   {
    "kind": "type",

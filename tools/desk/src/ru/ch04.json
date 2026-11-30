@@ -15,7 +15,7 @@
    "id": "a1-04-l1",
    "title": "I work, you work",
    "canDo": "I can say what I do, know and read, and where I live.",
-   "intro": "Russian has one present tense, and the ending of the verb tells you who is acting. In this lesson you learn the endings of the biggest verb pattern. With them you can say what you do, what you know, what you read and where you live: Я рабо́таю в саду́. Я живу́ в То́мске. Because the ending already says who, Russians often drop я and ты.",
+   "intro": "Russian has one present tense, and the ending of the verb tells you who is acting. In this lesson you learn the endings of the biggest verb pattern. With them you can say what you do, what you know, what you read and where you live: Я рабо́таю в саду́. Я живу́ в То́мске. Because the ending already says who, Russians sometimes drop я and ты.",
    "words": [
     {
      "x": "рабо́тать",
@@ -90,7 +90,7 @@
     },
     {
      "t": "p",
-     "html": "Russian has one present tense. <b>Я рабо́таю</b> means I work, I am working and I do work. To build it, take the infinitive <b>рабо́тать</b>, drop <b>ть</b> and add an ending that says who is acting. Because the ending says who, the pronoun is often dropped: <b>Рабо́таю в саду́</b> is a complete sentence."
+     "html": "Russian has one present tense. <b>Я рабо́таю</b> means I work, I am working and I do work. To build it, take the infinitive <b>рабо́тать</b>, drop <b>ть</b> and add an ending that says who is acting. Because the ending says who, the pronoun can be dropped in conversation: <b>Рабо́таю в саду́</b> is a complete sentence."
     },
     {
      "t": "table",
@@ -216,7 +216,7 @@
     },
     {
      "t": "note",
-     "html": "<b>жить</b> keeps the stress on the ending in every form. After a consonant the я and они́ endings are spelled <b>у</b> and <b>ут</b>, not ю and ют."
+     "html": "<b>жить</b> keeps the stress on the ending in every form. In this pattern, after a consonant, the я and они́ endings are spelled <b>у</b> and <b>ут</b>, not ю and ют, and under stress <b>е</b> becomes <b>ё</b>."
     },
     {
      "t": "h",
@@ -376,7 +376,8 @@
        "en": "I work in the garden.",
        "x": "Я рабо́таю в саду́.",
        "alts": [
-        "Рабо́таю в саду́."
+        "Рабо́таю в саду́.",
+        "Я в саду́ рабо́таю."
        ],
        "tr": "Ya rabótayu f sadú."
       },
@@ -384,7 +385,9 @@
        "en": "Do you (friend) know this?",
        "x": "Ты зна́ешь э́то?",
        "alts": [
-        "Зна́ешь э́то?"
+        "Зна́ешь э́то?",
+        "Ты э́то зна́ешь?",
+        "Э́то зна́ешь?"
        ],
        "tr": "Ty znáyishʹ éta?"
       },
@@ -394,24 +397,29 @@
        "alts": [
         "Ве́ра живёт тут.",
         "Здесь живёт Ве́ра.",
-        "Тут живёт Ве́ра."
+        "Тут живёт Ве́ра.",
+        "Ве́ра здесь живёт.",
+        "Ве́ра тут живёт."
        ],
        "tr": "Véra zhyvyót zdesʹ."
       },
       {
        "en": "We understand everything.",
-       "x": "Мы понима́ем всё.",
+       "x": "Мы всё понима́ем.",
        "alts": [
         "Понима́ем всё.",
-        "Всё мы понима́ем."
+        "Всё мы понима́ем.",
+        "Мы понима́ем всё."
        ],
-       "tr": "My panimáyim fsyo."
+       "tr": "My fsyo panimáyim."
       },
       {
        "en": "They are walking in the garden.",
        "x": "Они́ гуля́ют в саду́.",
        "alts": [
-        "Гуля́ют в саду́."
+        "Гуля́ют в саду́.",
+        "Они́ в саду́ гуля́ют.",
+        "В саду́ они́ гуля́ют."
        ],
        "tr": "Aní gulyáyut f sadú."
       },
@@ -420,7 +428,9 @@
        "x": "Что вы де́лаете сейча́с?",
        "alts": [
         "Что вы сейча́с де́лаете?",
-        "Сейча́с что вы де́лаете?"
+        "Сейча́с что вы де́лаете?",
+        "Что сейча́с де́лаете?",
+        "Что де́лаете сейча́с?"
        ],
        "tr": "Shto vy délayiti sichás?"
       },
@@ -428,7 +438,8 @@
        "en": "Emma is resting at home.",
        "x": "Э́мма отдыха́ет до́ма.",
        "alts": [
-        "До́ма Э́мма отдыха́ет."
+        "До́ма Э́мма отдыха́ет.",
+        "Э́мма до́ма отдыха́ет."
        ],
        "tr": "Émma addykháyit dóma."
       },
@@ -450,32 +461,49 @@
       {
        "en": "We live in Tomsk.",
        "x": "Мы живём в То́мске.",
-       "tr": "My zhyvyóm f Tómski."
+       "tr": "My zhyvyóm f Tómski.",
+       "alts": [
+        "В То́мске мы живём."
+       ]
       },
       {
-       "en": "You do not understand this.",
-       "x": "Ты не понима́ешь э́то.",
-       "tr": "Ty ni panimáyishʹ éta."
+       "en": "You do not understand what this is.",
+       "x": "Ты не понима́ешь, что э́то.",
+       "tr": "Ty ni panimáyishʹ, shto éta."
       },
       {
        "en": "What are you doing now?",
        "x": "Что вы де́лаете сейча́с?",
-       "tr": "Shto vy délayiti sichás?"
+       "tr": "Shto vy délayiti sichás?",
+       "alts": [
+        "Что вы сейча́с де́лаете?",
+        "Что сейча́с де́лаете?",
+        "Что де́лаете сейча́с?"
+       ]
       },
       {
        "en": "Vera usually works at home.",
        "x": "Ве́ра обы́чно рабо́тает до́ма.",
-       "tr": "Véra abýchna rabótayit dóma."
+       "tr": "Véra abýchna rabótayit dóma.",
+       "alts": [
+        "Обы́чно Ве́ра рабо́тает до́ма.",
+        "Ве́ра рабо́тает обы́чно до́ма.",
+        "Ве́ра обы́чно до́ма рабо́тает."
+       ]
       },
       {
-       "en": "Emma reads, and I write.",
-       "x": "Э́мма чита́ет, а я пишу́.",
-       "tr": "Émma chitáyit, a ya pishú."
+       "en": "Emma is reading, and I am working.",
+       "x": "Э́мма чита́ет, а я рабо́таю.",
+       "tr": "Émma chitáyit, a ya rabótayu."
       },
       {
        "en": "They live here.",
        "x": "Они́ живу́т здесь.",
-       "tr": "Aní zhyvút zdesʹ."
+       "tr": "Aní zhyvút zdesʹ.",
+       "alts": [
+        "Они́ здесь живу́т.",
+        "Здесь они́ живу́т."
+       ]
       }
      ],
      "help": "Tap the words in the right order."
@@ -566,7 +594,7 @@
     },
     {
      "t": "p",
-     "html": "A second group of verbs ends in <b>ить</b> or <b>еть</b>, and its endings use <b>и</b> where the first pattern used <b>е</b>. Compare <b>рабо́таешь</b> and <b>говори́шь</b>. Listen for the vowel: е or и."
+     "html": "A second group of verbs usually ends in <b>ить</b>, with a few in <b>еть</b>, and its endings use <b>и</b> where the first pattern used <b>е</b>. Compare <b>рабо́таешь</b> and <b>говори́шь</b>. Listen for the vowel: е or и."
     },
     {
      "t": "table",
@@ -614,7 +642,7 @@
     },
     {
      "t": "p",
-     "html": "To say which language you speak, use <b>по-</b> and the language, written as one word. There is no word for <i>language</i>: say <b>Я говорю́ по-ру́сски</b>, never <i>я говорю́ ру́сский</i>. The same words follow <b>чита́ть</b>, <b>писа́ть</b> and <b>понима́ть</b>."
+     "html": "To say which language you speak, use <b>по-</b> and the language, joined by a hyphen. There is no word for <i>language</i>: say <b>Я говорю́ по-ру́сски</b>, never <i>я говорю́ ру́сский</i>. The same words follow <b>чита́ть</b>, <b>писа́ть</b> and <b>понима́ть</b>."
     },
     {
      "t": "table",
@@ -661,9 +689,9 @@
      "t": "ex",
      "items": [
       {
-       "x": "Э́мма говори́т по-ру́сски немно́го.",
+       "x": "Э́мма немно́го говори́т по-ру́сски.",
        "en": "Emma speaks a little Russian.",
-       "tr": "Émma gavarít pa-rússki nimnóga."
+       "tr": "Émma nimnóga gavarít pa-rússki."
       },
       {
        "x": "Ты хорошо́ говори́шь по-англи́йски.",
@@ -718,16 +746,16 @@
        "tr": "Pachimú ty gavaríshʹ médlinna?"
       },
       {
-       "x": "Потому́ что я говорю́ немно́го.",
-       "en": "Because I speak a little.",
-       "tr": "Patamú shto ya gavaryú nimnóga."
+       "x": "Потому́ что я пло́хо говорю́ по-ру́сски.",
+       "en": "Because I speak Russian badly.",
+       "tr": "Patamú shto ya plókha gavaryú pa-rússki."
       }
      ]
     }
    ],
    "rules": [
     "Second pattern: я говорю́, ты говори́шь, он говори́т, мы говори́м, вы говори́те, они́ говоря́т.",
-    "по-ру́сски, по-англи́йски: one word, no word for language.",
+    "по-ру́сски, по-англи́йски: written with a hyphen, no word for language.",
     "о + the where form: о рабо́те, о Ве́ре. Before а э и о у write об: об Э́мме.",
     "почему́? asks why; потому́ что answers."
    ],
@@ -773,7 +801,7 @@
        "why": "вы takes ите."
       },
       {
-       "q": "Я ___ немно́го.",
+       "q": "Я немно́го ___ по-ру́сски.",
        "options": [
         "говори́т",
         "говори́м",
@@ -781,7 +809,7 @@
         "говорю́"
        ],
        "answer": 3,
-       "en": "I speak a little.",
+       "en": "I speak a little Russian.",
        "why": "я takes ю: говорю́."
       },
       {
@@ -841,15 +869,16 @@
      "items": [
       {
        "en": "I speak a little Russian.",
-       "x": "Я говорю́ немно́го по-ру́сски.",
+       "x": "Я немно́го говорю́ по-ру́сски.",
        "alts": [
         "Говорю́ немно́го по-ру́сски.",
         "Я говорю́ по-ру́сски немно́го.",
         "Говорю́ по-ру́сски немно́го.",
-        "Я немно́го говорю́ по-ру́сски.",
-        "Немно́го говорю́ по-ру́сски."
+        "Я говорю́ немно́го по-ру́сски.",
+        "Немно́го говорю́ по-ру́сски.",
+        "Я немно́го по-ру́сски говорю́."
        ],
-       "tr": "Ya gavaryú nimnóga pa-rússki."
+       "tr": "Ya nimnóga gavaryú pa-rússki."
       },
       {
        "en": "Emma speaks English and Russian.",
@@ -871,17 +900,21 @@
        "en": "Why are you (friend) speaking slowly?",
        "x": "Почему́ ты говори́шь ме́дленно?",
        "alts": [
-        "Почему́ ты ме́дленно говори́шь?"
+        "Почему́ ты ме́дленно говори́шь?",
+        "Почему́ говори́шь ме́дленно?",
+        "Почему́ ме́дленно говори́шь?"
        ],
        "tr": "Pachimú ty gavaríshʹ médlinna?"
       },
       {
-       "en": "Because I speak a little.",
-       "x": "Потому́ что я говорю́ немно́го.",
+       "en": "Because I speak Russian badly.",
+       "x": "Потому́ что я пло́хо говорю́ по-ру́сски.",
        "alts": [
-        "Потому́ что я немно́го говорю́."
+        "Потому́ что я говорю́ по-ру́сски пло́хо.",
+        "Потому́ что я пло́хо по-ру́сски говорю́.",
+        "Потому́ что пло́хо говорю́ по-ру́сски."
        ],
-       "tr": "Patamú shto ya gavaryú nimnóga."
+       "tr": "Patamú shto ya plókha gavaryú pa-rússki."
       },
       {
        "en": "Vera writes fast.",
@@ -896,14 +929,18 @@
        "x": "Они́ говоря́т о рабо́те.",
        "alts": [
         "Говоря́т о рабо́те.",
-        "О рабо́те они́ говоря́т."
+        "О рабо́те они́ говоря́т.",
+        "О рабо́те говоря́т."
        ],
        "tr": "Aní gavaryát a rabóti."
       },
       {
        "en": "What are you (friend) thinking about?",
        "x": "О чём ты ду́маешь?",
-       "tr": "A chom ty dúmayishʹ?"
+       "tr": "A chom ty dúmayishʹ?",
+       "alts": [
+        "О чём ду́маешь?"
+       ]
       }
      ],
      "help": "Type the Russian. Word order may vary."
@@ -1107,7 +1144,7 @@
     },
     {
      "t": "p",
-     "html": "Most nouns need one small change at the end. A hard consonant or <b>а</b> takes <b>ы</b>. After <b>г к х ж ш щ ч</b>, and for <b>ь, й, я</b>, the ending is <b>и</b>. Neuter words take <b>а</b>."
+     "html": "Most nouns need one small change at the end. A hard consonant or <b>а</b> takes <b>ы</b>. After <b>г к х ж ш щ ч</b>, and for <b>ь, й, я</b>, the ending is <b>и</b>. It-words change <b>о</b> to <b>а</b> and <b>е</b> to <b>я</b> (<b>мо́ре, моря́</b>)."
     },
     {
      "t": "table",
@@ -1195,7 +1232,7 @@
     },
     {
      "t": "p",
-     "html": "<b>лю́ди</b> (people) and <b>де́ти</b> (children) are the everyday plurals you will use, and <b>часы́</b> (watch, clock), <b>де́ньги</b> (money) and <b>роди́тели</b> (parents) exist only in the plural."
+     "html": "<b>лю́ди</b> (people) and <b>де́ти</b> (children) are the everyday plurals you will use. <b>часы́</b> (watch, clock) and <b>де́ньги</b> (money) exist only in the plural, and <b>роди́тели</b> (parents) is nearly always plural."
     },
     {
      "t": "h",
@@ -1246,7 +1283,7 @@
     }
    ],
    "rules": [
-    "Plural: hard consonant or а takes ы; after г к х ж ш щ ч and for ь й я take и; о becomes а.",
+    "Plural: hard consonant or а takes ы; after г к х ж ш щ ч and for ь й я take и; о becomes а, е becomes я.",
     "Learn: дом, дома́; го́род, города́; друг, друзья́; сестра́, сёстры; лю́ди; де́ти.",
     "Э́то never changes: Э́то мои́ кни́ги. Plural subject takes the они́ form.",
     "мои́, твои́, на́ши, ва́ши go with more than one thing."
@@ -1273,19 +1310,22 @@
        "en": "The children are walking in the garden.",
        "x": "Де́ти гуля́ют в саду́.",
        "alts": [
-        "В саду́ де́ти гуля́ют."
+        "В саду́ де́ти гуля́ют.",
+        "Де́ти в саду́ гуля́ют."
        ],
        "tr": "Déti gulyáyut f sadú."
       },
       {
        "en": "People live here.",
-       "x": "Лю́ди живу́т здесь.",
+       "x": "Здесь живу́т лю́ди.",
        "alts": [
+        "Лю́ди живу́т здесь.",
         "Лю́ди живу́т тут.",
-        "Здесь живу́т лю́ди.",
-        "Тут живу́т лю́ди."
+        "Тут живу́т лю́ди.",
+        "Лю́ди здесь живу́т.",
+        "Лю́ди тут живу́т."
        ],
-       "tr": "Lyúdi zhyvút zdesʹ."
+       "tr": "Zdesʹ zhyvút lyúdi."
       },
       {
        "en": "My sisters work in Tomsk.",
@@ -1303,9 +1343,6 @@
       {
        "en": "The flowers are in the garden.",
        "x": "Цветы́ в саду́.",
-       "alts": [
-        "В саду́ цветы́."
-       ],
        "tr": "Tsvitý f sadú."
       },
       {
@@ -1325,7 +1362,7 @@
        "options": [
         "ключы́",
         "ключи́",
-        "клю́чи",
+        "ключе́",
         "ключа́"
        ],
        "answer": 1,
@@ -1335,9 +1372,9 @@
        "q": "Which is the plural of окно́?",
        "options": [
         "о́кны",
-        "о́кни",
+        "окне́",
         "о́кна",
-        "окна́"
+        "о́кни"
        ],
        "answer": 2,
        "why": "Neuter о becomes а, and the stress moves to the front."
@@ -1346,7 +1383,7 @@
        "q": "Which is the plural of стол?",
        "options": [
         "столы́",
-        "сто́лы",
+        "столе́",
         "столи́",
         "стола́"
        ],
@@ -1356,8 +1393,8 @@
       {
        "q": "Which is the plural of дом?",
        "options": [
-        "до́мы",
         "домы́",
+        "до́ме",
         "доми́",
         "дома́"
        ],
@@ -1369,8 +1406,8 @@
        "options": [
         "ко́мнати",
         "ко́мнаты",
-        "комнаты́",
-        "ко́мната"
+        "ко́мнате",
+        "ко́мнату"
        ],
        "answer": 1,
        "why": "а becomes ы, and the stress stays."
@@ -1378,10 +1415,10 @@
       {
        "q": "Which is the plural of дверь?",
        "options": [
-        "дверы́",
+        "две́ря",
         "две́ры",
         "две́ри",
-        "двери́"
+        "две́ра"
        ],
        "answer": 2,
        "why": "ь becomes и."
@@ -1390,9 +1427,9 @@
        "q": "Which is the plural of друг?",
        "options": [
         "друзья́",
-        "дру́зи",
-        "други́",
-        "друга́"
+        "дру́га",
+        "дру́ге",
+        "дру́гы"
        ],
        "answer": 0,
        "why": "друг, друзья́ is a plural to learn whole."
@@ -1402,14 +1439,14 @@
        "options": [
         "кни́гы",
         "кни́гу",
-        "кни́гои",
+        "кни́ге",
         "кни́ги"
        ],
        "answer": 3,
        "why": "After г write и, never ы."
       }
      ],
-     "help": "Pick the correct plural, with the stress in the right place."
+     "help": "Pick the correct plural."
     },
     {
      "kind": "gap",
@@ -1430,7 +1467,7 @@
        "tr": "kómnaty"
       },
       {
-       "q": "В шкафу́ твои́ ___ (кни́га)?",
+       "q": "Твои́ ___ (кни́га) в шкафу́?",
        "x": "кни́ги",
        "en": "Are your books in the cupboard?",
        "why": "After г write и.",
@@ -1548,7 +1585,7 @@
      },
      {
       "x": "Он зна́ет всё, но говори́т немно́го.",
-      "en": "He knows everything, but he speaks little.",
+      "en": "He knows everything, but he does not say much.",
       "tr": "On znáyit fsyo, no gavarít nimnóga."
      },
      {
@@ -1616,10 +1653,10 @@
       "tr": "Émma dúmayit a klyuché."
      },
      {
-      "x": "Ива́н Серге́евич, вот ключ. Вы зна́ете э́то?",
-      "en": "Ivan Sergeyevich, here is a key. Do you know this?",
+      "x": "Ива́н Серге́евич, вот ключ. Вы зна́ете, чей он?",
+      "en": "Ivan Sergeyevich, here is a key. Do you know whose it is?",
       "s": "Э́мма",
-      "tr": "Iván Sirgéyivich, vot klyuch. Vy znáyiti éta?"
+      "tr": "Iván Sirgéyivich, vot klyuch. Vy znáyiti, chey on?"
      },
      {
       "x": "Ива́н Серге́евич ду́мает.",
@@ -1721,7 +1758,7 @@
  "texts": [
   {
    "id": "a1-04-t1",
-   "title": "Who does what in the garden",
+   "title": "Who does what",
    "band": "A1",
    "paras": [
     [
@@ -1732,7 +1769,7 @@
      },
      {
       "x": "Э́мма сейча́с рабо́тает в ко́мнате: она́ чита́ет и пи́шет.",
-      "en": "Emma is working in the room now: she reads and writes.",
+      "en": "Emma is working in the room now: she is reading and writing.",
       "tr": "Émma sichás rabótayit f kómnati: aná chitáyit i píshyt."
      }
     ],
@@ -1773,7 +1810,7 @@
      },
      {
       "x": "Ива́н Серге́евич и Анто́н говоря́т немно́го, а Лев говори́т мно́го.",
-      "en": "Ivan Sergeyevich and Anton speak little, but Lev speaks a lot.",
+      "en": "Ivan Sergeyevich and Anton do not say much, while Lev talks a lot.",
       "tr": "Iván Sirgéyivich i Antón gavaryát nimnóga, a Lef gavarít mnóga."
      }
     ]
@@ -1927,7 +1964,7 @@
     },
     {
      "x": "Лю́ди говоря́т по-ру́сски.",
-     "en": "The people speak Russian.",
+     "en": "People speak Russian.",
      "tr": "Lyúdi gavaryát pa-rússki."
     },
     {
@@ -1956,9 +1993,9 @@
      "tr": "Aní zhyvút f Tómski."
     },
     {
-     "x": "Ни́на Па́вловна гуля́ет сейча́с.",
+     "x": "Ни́на Па́вловна сейча́с гуля́ет.",
      "en": "Nina Pavlovna is walking now.",
-     "tr": "Nína Pávlavna gulyáyit sichás."
+     "tr": "Nína Pávlavna sichás gulyáyit."
     }
    ]
   }
@@ -1997,18 +2034,23 @@
     },
     {
      "en": "Emma speaks Russian slowly, and Vera understands everything.",
-     "x": "Э́мма говори́т по-ру́сски ме́дленно, и Ве́ра понима́ет всё.",
+     "x": "Э́мма говори́т по-ру́сски ме́дленно, и Ве́ра всё понима́ет.",
      "alts": [
       "Э́мма ме́дленно говори́т по-ру́сски, и Ве́ра всё понима́ет.",
-      "Э́мма говори́т по-ру́сски ме́дленно, и Ве́ра всё понима́ет."
+      "Э́мма говори́т по-ру́сски ме́дленно, и Ве́ра понима́ет всё.",
+      "Э́мма ме́дленно говори́т по-ру́сски, и Ве́ра понима́ет всё.",
+      "Э́мма говори́т ме́дленно по-ру́сски, и Ве́ра всё понима́ет.",
+      "Э́мма говори́т по-ру́сски ме́дленно, а Ве́ра всё понима́ет."
      ],
-     "tr": "Émma gavarít pa-rússki médlinna, i Véra panimáyit fsyo."
+     "tr": "Émma gavarít pa-rússki médlinna, i Véra fsyo panimáyit."
     },
     {
      "en": "Why does Emma think about the key? Because she does not know whose it is.",
      "x": "Почему́ Э́мма ду́мает о ключе́? Потому́ что она́ не зна́ет, чей он.",
      "alts": [
-      "Почему́ Э́мма ду́мает о ключе́? Потому́ что она́ не зна́ет, чей э́то ключ."
+      "Почему́ Э́мма ду́мает о ключе́? Потому́ что она́ не зна́ет, чей э́то ключ.",
+      "Почему́ Э́мма ду́мает о ключе́? Потому́ что она́ не зна́ет, чей э́то.",
+      "Почему́ Э́мма ду́мает о ключе́? Потому́ что не зна́ет, чей он."
      ],
      "tr": "Pachimú Émma dúmayit a klyuché? Patamú shto aná ni znáyit, chey on."
     }
@@ -2032,7 +2074,7 @@
     },
     {
      "x": "Он зна́ет всё, но говори́т немно́го.",
-     "en": "He knows everything, but he speaks little.",
+     "en": "He knows everything, but he does not say much.",
      "tr": "On znáyit fsyo, no gavarít nimnóga."
     },
     {
@@ -2061,9 +2103,9 @@
      "tr": "Émma dúmayit a klyuché."
     },
     {
-     "x": "Он зна́ет э́то.",
-     "en": "He knows this.",
-     "tr": "On znáyit éta."
+     "x": "Он зна́ет, чей э́то ключ.",
+     "en": "He knows whose key this is.",
+     "tr": "On znáyit, chey éta klyuch."
     },
     {
      "x": "Почему́ он не говори́т?",
@@ -2077,7 +2119,7 @@
   {
    "id": "a1-04-sc1",
    "title": "Tea break at the garden",
-   "brief": "It is a tea break at the botanical garden. Anton, a new colleague, asks what you do and which languages you speak. You are Emma and you use вы with him.",
+   "brief": "It is a tea break at the botanical garden. A new colleague asks what you do and which languages you speak. You are Emma and you use вы with your colleague.",
    "turns": [
     {
      "npc": "Здра́вствуйте! Как вас зову́т?",
@@ -2097,7 +2139,9 @@
      "accept": [
       "Я рабо́таю в саду́.",
       "Я бота́ник и рабо́таю в саду́.",
-      "Я бота́ник."
+      "Я бота́ник.",
+      "Я здесь рабо́таю.",
+      "Я бота́ник, я рабо́таю в саду́."
      ],
      "tr": "Shto vy délayiti f sadú?"
     },
@@ -2108,7 +2152,10 @@
      "accept": [
       "Да, я говорю́ немно́го по-ру́сски.",
       "Да, я немно́го говорю́ по-ру́сски.",
-      "Я говорю́ по-ру́сски немно́го."
+      "Я говорю́ по-ру́сски немно́го.",
+      "Да, немно́го.",
+      "Да, я говорю́ по-ру́сски немно́го.",
+      "Я немно́го говорю́ по-ру́сски."
      ],
      "tr": "Vy gavaríti pa-rússki?"
     },
@@ -2119,7 +2166,9 @@
      "accept": [
       "Да, я живу́ в То́мске.",
       "Да, я живу́ здесь.",
-      "Да, живу́ в То́мске."
+      "Да, живу́ в То́мске.",
+      "Да, я здесь живу́.",
+      "Я живу́ в То́мске."
      ],
      "tr": "Vy zhyvyóti f Tómski?"
     },
@@ -2130,7 +2179,9 @@
      "accept": [
       "Потому́ что я рабо́таю здесь.",
       "Потому́ что я рабо́таю в саду́.",
-      "Потому́ что я бота́ник."
+      "Потому́ что я бота́ник.",
+      "Потому́ что я здесь рабо́таю.",
+      "Потому́ что я рабо́таю в То́мске."
      ],
      "tr": "A pachimú vy zdesʹ, f Tómski?"
     }
@@ -2244,7 +2295,7 @@
      ]
     }
    ],
-   "model": "Ве́ра врач. Она́ живёт в То́мске и мно́го рабо́тает. Сейча́с она́ до́ма и отдыха́ет. Ти́ма гуля́ет в саду́. Ве́ра чита́ет, а Э́мма пи́шет. Они́ говоря́т по-ру́сски ме́дленно. Ве́ра зна́ет всё о до́ме."
+   "model": "Ве́ра врач. Она́ живёт в То́мске и мно́го рабо́тает. Сейча́с она́ до́ма и отдыха́ет. Ти́ма гуля́ет в саду́. Ве́ра чита́ет, а Э́мма пи́шет. Они́ говоря́т по-ру́сски ме́дленно. Ве́ра ду́мает о рабо́те."
   }
  ],
  "test": [
@@ -2281,11 +2332,11 @@
    "tr": "Vy panimáyiti?"
   },
   {
-   "en": "I do not know this.",
-   "x": "Я не зна́ю э́то.",
+   "en": "I do not know what this is.",
+   "x": "Я не зна́ю, что э́то.",
    "kind": "order",
    "lesson": "a1-04-l1",
-   "tr": "Ya ni znáyu éta."
+   "tr": "Ya ni znáyu, shto éta."
   },
   {
    "q": "Они́ ___ (чита́ть) сейча́с.",
@@ -2324,17 +2375,17 @@
   },
   {
    "en": "I speak a little English.",
-   "x": "Я говорю́ немно́го по-англи́йски.",
+   "x": "Я немно́го говорю́ по-англи́йски.",
    "alts": [
     "Говорю́ немно́го по-англи́йски.",
     "Я говорю́ по-англи́йски немно́го.",
     "Говорю́ по-англи́йски немно́го.",
-    "Я немно́го говорю́ по-англи́йски.",
+    "Я говорю́ немно́го по-англи́йски.",
     "Немно́го говорю́ по-англи́йски."
    ],
    "kind": "type",
    "lesson": "a1-04-l2",
-   "tr": "Ya gavaryú nimnóga pa-anglíyski."
+   "tr": "Ya nimnóga gavaryú pa-anglíyski."
   },
   {
    "q": "Ти́ма ду́мает ___ ключе́.",
@@ -2369,14 +2420,17 @@
    "x": "Она́ пи́шет бы́стро.",
    "kind": "order",
    "lesson": "a1-04-l2",
-   "tr": "Aná píshyt býstra."
+   "tr": "Aná píshyt býstra.",
+   "alts": [
+    "Она́ бы́стро пи́шет."
+   ]
   },
   {
    "q": "Which is the plural of ключ?",
    "options": [
     "ключы́",
     "ключи́",
-    "клю́чи",
+    "ключе́",
     "ключа́"
    ],
    "answer": 1,
@@ -2403,7 +2457,7 @@
   {
    "q": "Which is the plural of окно́?",
    "options": [
-    "окна́",
+    "окне́",
     "о́кны",
     "о́кни",
     "о́кна"

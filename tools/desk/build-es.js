@@ -125,6 +125,20 @@ function pick(arr, k) {   // k evenly spaced items
   const out = []; for (let i = 0; i < k; i++) out.push(arr[Math.floor((i + 0.5) * arr.length / k)]);
   return out;
 }
+const KEEPCAPS = /^(?:[IVXLC]+|ADN|ARN|GPS|VIH|FDI|DIY|CRISPR|DNI|USB|ONU|EPS|IVA|IPC|PIB|ONG|UCI|SMS|PDF|CEO|RAE|NASA|OMS|UNESCO|OTAN|FARC|DANE|ICBF|SENA|TLC|VPN|LED|MAYÚSCULAS|FM|AM|TV|PC|WC|BBC|USA|EEUU)$/;
+function uncap(t) {
+  return String(t).replace(/(?<![\p{L}\d])\p{Lu}{3,}(?![\p{L}\d])/gu, (w, at, all) => {
+    if (KEEPCAPS.test(w) || /\p{Lu}{3,}[ .,]+$/u.test(all.slice(Math.max(0, at - 25), at)) || /^[ .,]+\p{Lu}{3,}(?!\p{Ll})/u.test(all.slice(at + w.length))) return w;
+    const l = w.toLowerCase(), before = all.slice(0, at).replace(/<[^>]+>/g, '').trim();
+    return !before || /[.!?:]$/.test(before) && !/:$/.test(before) ? l[0].toUpperCase() + l.slice(1) : l;
+  });
+}
+function uncapLesson(l) {
+  l.intro = uncap(l.intro); l.rules = (l.rules || []).map(uncap); l.canDo = uncap(l.canDo || '');
+  l.blocks.forEach(b => { if (b.html && b.t !== 'model') b.html = uncap(b.html); if (b.text) b.text = uncap(b.text); if (b.t === 'list') b.items = b.items.map(uncap); });
+  (l.sets || []).forEach(s => s.items.forEach(i => { if (i.why) i.why = uncap(i.why); }));
+  return l;
+}
 function deepClean(o, key) {
   if (typeof o === 'string') return (key === 'pattern' || key === 'flags' || key === 'id') ? o : nodash(o);
   if (Array.isArray(o)) return o.map(v => deepClean(v, key));
@@ -578,7 +592,7 @@ Object.keys(OPEN).forEach(k => { OPEN[k].intro = String(OPEN[k].intro).replace(/
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {
-  const lessons = c.lessonObjs.map(L => { const l = buildLesson(c, L); lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
+  const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
   const stories = c.story.map(storyText);
   const texts = chooseTexts(c).map(p => passageText(p, c.band));
   // writing

@@ -95,7 +95,7 @@
     },
     {
      "t": "p",
-     "html": "An adjective changes its ending to agree with the thing it describes. A he-word takes <b>ый</b>, a she-word <b>ая</b>, an it-word <b>ое</b>, and more than one thing takes <b>ые</b>. You can put the adjective before the noun (<b>Э́то но́вый дом.</b>) or after it, with no verb (<b>Дом но́вый.</b>)."
+     "html": "An adjective changes its ending to agree with the thing it describes. A he-word takes <b>ый</b> (<b>ий</b> after к and ш: <b>ма́ленький</b>, <b>хоро́ший</b>), a she-word <b>ая</b>, an it-word <b>ое</b>, and more than one thing takes <b>ые</b>. You can put the adjective before the noun (<b>Э́то но́вый дом.</b>) or after it, with no verb (<b>Дом но́вый.</b>)."
     },
     {
      "t": "table",
@@ -166,7 +166,7 @@
     },
     {
      "t": "p",
-     "html": "Stressed <b>ой</b> in <b>большо́й</b>, <b>плохо́й</b> and <b>молодо́й</b> keeps the stress on the ending. After <b>г к х ж ш щ ч</b> write <b>и</b>, never ы: <b>ма́ленькие</b>, <b>хоро́шие</b>. After <b>ш</b> an it-word ends in <b>ее</b>: <b>хоро́шее</b>. <b>си́ний</b> has soft endings, so learn it as one word. <b>голубо́й</b> is light blue."
+     "html": "Stressed <b>ой</b> in <b>большо́й</b>, <b>плохо́й</b> and <b>молодо́й</b> keeps the stress on the ending. After <b>г к х ж ш щ ч</b> write <b>и</b>, never ы: <b>ма́ленькие</b>, <b>хоро́шие</b>. After <b>ш</b> an unstressed it-word ending is <b>ее</b>: <b>хоро́шее</b>, but <b>большо́е</b>. <b>си́ний</b> has soft endings, so learn it as one word. <b>голубо́й</b> is light blue."
     },
     {
      "t": "ex",
@@ -213,7 +213,7 @@
     },
     {
      "t": "note",
-     "html": "For now adjectives appear only as the subject or after <b>Э́то</b>. After a verb they change again, and that waits for later. Say <b>Я ви́жу кни́гу</b> and keep the description in a separate sentence: <b>Кни́га но́вая.</b>"
+     "html": "After a verb the adjective of a thing stays the same for he-words, it-words and plurals (<b>Я ви́жу но́вый дом</b>), but the she-form changes, and that waits for later. For now say <b>Я ви́жу кни́гу</b> and keep the description in a separate sentence: <b>Кни́га но́вая.</b>"
     }
    ],
    "rules": [
@@ -283,15 +283,15 @@
        "why": "ку́хня is a she-word, so ая."
       },
       {
-       "q": "Пла́тье ___. (white)",
+       "q": "Я́блоко ___. (red)",
        "options": [
-        "бе́лый",
-        "бе́лая",
-        "бе́лое",
-        "бе́лые"
+        "кра́сный",
+        "кра́сная",
+        "кра́сное",
+        "кра́сные"
        ],
        "answer": 2,
-       "why": "пла́тье is an it-word, so ое."
+       "why": "я́блоко is an it-word, so ое."
       },
       {
        "q": "Э́то ___ чай. (good)",
@@ -344,30 +344,30 @@
        "tr": "stáryye"
       },
       {
-       "q": "Дверь ___ (ма́ленький).",
+       "q": "Ко́мната ___ (ма́ленький).",
        "x": "ма́ленькая",
-       "en": "The door is small.",
-       "why": "дверь is a she-word, so ая.",
+       "en": "The room is small.",
+       "why": "ко́мната is a she-word, so ая.",
        "tr": "málinʹkaya"
       },
       {
-       "q": "Чемода́н ___ (си́ний).",
-       "x": "си́ний",
-       "en": "The suitcase is dark blue.",
-       "why": "чемода́н is a he-word.",
-       "tr": "síniy"
+       "q": "Дверь ___ (си́ний).",
+       "x": "си́няя",
+       "en": "The door is dark blue.",
+       "why": "дверь is a she-word, so си́няя.",
+       "tr": "síniya"
       },
       {
-       "q": "Пла́тье ___ (бе́лый).",
-       "x": "бе́лое",
-       "en": "The dress is white.",
-       "why": "пла́тье is an it-word.",
-       "tr": "bélaye"
+       "q": "Фо́то ___ (ста́рый).",
+       "x": "ста́рое",
+       "en": "The photo is old.",
+       "why": "фо́то is an it-word.",
+       "tr": "stáraye"
       },
       {
        "q": "Э́то ___ (хоро́ший) чай.",
        "x": "хоро́ший",
-       "en": "This is a good tea.",
+       "en": "This is good tea.",
        "why": "чай is a he-word.",
        "tr": "kharóshyy"
       },
@@ -686,7 +686,7 @@
     },
     {
      "t": "p",
-     "html": "Ask <b>Како́й цвет?</b> to find out a colour. <b>о́чень</b> means very and goes before the adjective: <b>о́чень краси́вый</b>. <b>не о́чень</b> means not very, and <b>сли́шком</b> means too: <b>сли́шком большо́й</b>."
+     "html": "Ask <b>Како́й э́то цвет?</b> to find out a colour. <b>о́чень</b> means very and goes before the adjective: <b>о́чень краси́вый</b>. <b>не о́чень</b> means not very, and <b>сли́шком</b> means too: <b>сли́шком большо́й</b>."
     },
     {
      "t": "note",
@@ -871,7 +871,10 @@
       {
        "en": "This door is old, and that one is new.",
        "x": "Э́та дверь ста́рая, а та но́вая.",
-       "tr": "Éta dverʹ stáraya, a ta nóvaya."
+       "tr": "Éta dverʹ stáraya, a ta nóvaya.",
+       "alts": [
+        "Э́та дверь ста́рая, а та дверь но́вая."
+       ]
       },
       {
        "en": "I want this book.",
@@ -884,7 +887,10 @@
       {
        "en": "Which tea do you (polite) want? This one or that one?",
        "x": "Како́й чай вы хоти́те? Э́тот и́ли тот?",
-       "tr": "Kakóy chay vy khatíti? État íli tot?"
+       "tr": "Kakóy chay vy khatíti? État íli tot?",
+       "alts": [
+        "Како́й чай хоти́те? Э́тот и́ли тот?"
+       ]
       },
       {
        "en": "The dress is white and very beautiful.",
@@ -1167,7 +1173,7 @@
     },
     {
      "t": "p",
-     "html": "An adjective describes a thing and agrees with it: <b>Э́то хоро́ший чай.</b> An adverb says how something is done and never changes: <b>Она́ хорошо́ говори́т.</b> Most adverbs end in <b>о</b>."
+     "html": "An adjective describes a thing and agrees with it: <b>Э́то хоро́ший чай.</b> An adverb says how something is done and never changes: <b>Она́ хорошо́ говори́т.</b> Most adverbs made from adjectives end in <b>о</b>."
     },
     {
      "t": "table",
@@ -1376,7 +1382,9 @@
        "en": "It is snowing now.",
        "x": "Сейча́с идёт снег.",
        "alts": [
-        "Идёт снег сейча́с."
+        "Идёт снег сейча́с.",
+        "Сейча́с снег идёт.",
+        "Идёт сейча́с снег."
        ],
        "tr": "Sichás idyót snek."
       },
@@ -1407,7 +1415,7 @@
        "tr": "Aná kharashó gavarít."
       },
       {
-       "en": "This is a good tea.",
+       "en": "This is good tea.",
        "x": "Э́то хоро́ший чай.",
        "tr": "Éta kharóshyy chay."
       },
@@ -1457,7 +1465,7 @@
       {
        "q": "Э́то ___ чай. (good)",
        "x": "хоро́ший",
-       "en": "This is a good tea.",
+       "en": "This is good tea.",
        "why": "чай is a thing, so the adjective хоро́ший.",
        "tr": "kharóshyy"
       },
@@ -1519,9 +1527,10 @@
       "tr": "Vot Antón."
      },
      {
-      "x": "Ве́ра говори́т: Сего́дня в до́ме сли́шком хо́лодно.",
-      "en": "Vera says: Today it is too cold in the house.",
-      "tr": "Véra gavarít: Sivódnya v dómi slíshkam khóladna."
+      "x": "Сего́дня в до́ме сли́шком хо́лодно.",
+      "en": "Today it is too cold in the house.",
+      "tr": "Sivódnya v dómi slíshkam khóladna.",
+      "s": "Ве́ра"
      }
     ],
     [
@@ -1529,7 +1538,7 @@
       "x": "Вот ма́ленькая дверь под ле́стницей.",
       "en": "Here is a little door under the stairs.",
       "s": "Анто́н",
-      "tr": "Vot málinʹkaya dverʹ pot léstnitsyy."
+      "tr": "Vot málinʹkaya dverʹ pad lésnitsyy."
      },
      {
       "x": "Кака́я ста́рая дверь!",
@@ -1562,9 +1571,9 @@
       "tr": "Ya znáyu état dom, no étu dverʹ ni znáyu."
      },
      {
-      "x": "Анто́н не говори́т мно́го.",
+      "x": "Анто́н говори́т немно́го.",
       "en": "Anton does not say much.",
-      "tr": "Antón ni gavarít mnóga."
+      "tr": "Antón gavarít nimnóga."
      }
     ],
     [
@@ -1618,6 +1627,12 @@
       "tr": "Na atkrýtki síniy tsvitók."
      },
      {
+      "x": "Како́й краси́вый!",
+      "en": "How beautiful!",
+      "s": "Э́мма",
+      "tr": "Kakóy krasívyy!"
+     },
+     {
       "x": "И на фо́то то́же си́ний цвето́к.",
       "en": "And in the photo there is a blue flower too.",
       "tr": "I na fóta tózhy síniy tsvitók."
@@ -1645,7 +1660,7 @@
     {
      "x": "под ле́стницей",
      "en": "under the stairs",
-     "tr": "pot léstnitsyy"
+     "tr": "pad lésnitsyy"
     },
     {
      "x": "стра́нно",
@@ -1679,7 +1694,7 @@
     },
     {
      "x": "ждёт",
-     "en": "waits",
+     "en": "is waiting",
      "tr": "zhdyot"
     }
    ],
@@ -1705,7 +1720,7 @@
     {
      "q": "What is in the cupboard?",
      "options": [
-      "A white dress",
+      "An old teapot",
       "A big blue suitcase",
       "A small black lamp"
      ],
@@ -1787,9 +1802,9 @@
       "tr": "Zimóy v dómi tipló, a létam ni zhárka."
      },
      {
-      "x": "Зимо́й там не сли́шком хо́лодно.",
-      "en": "In winter it is not too cold there.",
-      "tr": "Zimóy tam ni slíshkam khóladna."
+      "x": "На у́лице хо́лодно, а до́ма хорошо́.",
+      "en": "It is cold outside, but it is nice at home.",
+      "tr": "Na úlitsy khóladna, a dóma kharashó."
      }
     ],
     [
@@ -1800,7 +1815,7 @@
      },
      {
       "x": "Ря́дом кафе́ и сад.",
-      "en": "The cafe and the garden are nearby.",
+      "en": "There is a cafe and a garden nearby.",
       "tr": "Ryádam kafé i sat."
      },
      {
@@ -1828,7 +1843,7 @@
     },
     {
      "x": "ждёт",
-     "en": "waits",
+     "en": "is waiting",
      "tr": "zhdyot"
     }
    ],
@@ -1843,7 +1858,7 @@
      "answer": 1
     },
     {
-     "q": "What is new in the room?",
+     "q": "What is new?",
      "options": [
       "The table",
       "The cupboard",
@@ -1891,9 +1906,9 @@
       "tr": "Visnóy tipló, no idyót doshtʹ."
      },
      {
-      "x": "Ле́том жа́рко, и но́чью светло́.",
-      "en": "In summer it is hot, and at night it is light.",
-      "tr": "Létam zhárka, i nóchyu svitló."
+      "x": "Ле́том жа́рко, и ве́чером светло́.",
+      "en": "In summer it is hot, and in the evening it is light.",
+      "tr": "Létam zhárka, i véchiram svitló."
      },
      {
       "x": "О́сенью хо́лодно, и ве́чером темно́.",
@@ -1960,7 +1975,7 @@
      "answer": 1
     },
     {
-     "q": "What is it like at night in summer?",
+     "q": "What is it like in the evening in summer?",
      "options": [
       "Dark",
       "Cold",
@@ -2013,7 +2028,7 @@
     },
     {
      "x": "Э́то хоро́ший чай.",
-     "en": "This is a good tea.",
+     "en": "This is good tea.",
      "tr": "Éta kharóshyy chay."
     },
     {
@@ -2038,30 +2053,44 @@
     {
      "en": "Under the stairs there is a small old door.",
      "x": "Под ле́стницей ма́ленькая ста́рая дверь.",
-     "tr": "Pot léstnitsyy málinʹkaya stáraya dverʹ."
+     "tr": "Pad lésnitsyy málinʹkaya stáraya dverʹ.",
+     "alts": [
+      "Под ле́стницей ста́рая ма́ленькая дверь.",
+      "Под ле́стницей есть ма́ленькая ста́рая дверь."
+     ]
     },
     {
      "en": "It is dark there, and there is a big blue suitcase.",
      "x": "Там темно́, и там большо́й си́ний чемода́н.",
      "alts": [
-      "Там темно́, и там си́ний большо́й чемода́н."
+      "Там темно́, и там си́ний большо́й чемода́н.",
+      "Там темно́, и там есть большо́й си́ний чемода́н."
      ],
      "tr": "Tam timnó, i tam balʹshóy síniy chimadán."
     },
     {
      "en": "In the suitcase there is a white dress and a book.",
      "x": "В чемода́не бе́лое пла́тье и кни́га.",
-     "tr": "F chimadáni bélaye plátye i kníga."
+     "tr": "F chimadáni bélaye plátye i kníga.",
+     "alts": [
+      "В чемода́не есть бе́лое пла́тье и кни́га."
+     ]
     },
     {
      "en": "The book is old and interesting.",
      "x": "Кни́га ста́рая и интере́сная.",
-     "tr": "Kníga stáraya i intirésnaya."
+     "tr": "Kníga stáraya i intirésnaya.",
+     "alts": [
+      "Кни́га интере́сная и ста́рая."
+     ]
     },
     {
      "en": "On the postcard there is a blue flower.",
      "x": "На откры́тке си́ний цвето́к.",
-     "tr": "Na atkrýtki síniy tsvitók."
+     "tr": "Na atkrýtki síniy tsvitók.",
+     "alts": [
+      "На откры́тке есть си́ний цвето́к."
+     ]
     },
     {
      "en": "Whose suitcase is this? Vera does not know.",
@@ -2152,24 +2181,28 @@
      "tr": "Zdrástvuytye! Shto vy khatíti?"
     },
     {
-     "npc": "Вот э́та ла́мпа и вот та. Э́ту и́ли ту?",
-     "npcEn": "Here is this lamp and here is that one. This one or that one?",
+     "npc": "Вот э́та ла́мпа, а вот та. Э́ту и́ли ту?",
+     "npcEn": "Here is this lamp, and here is that one. This one or that one?",
      "intent": "Choose one of the two.",
      "accept": [
       "Э́ту, пожа́луйста.",
       "Я хочу́ э́ту ла́мпу.",
-      "Я хочу́ ту ла́мпу."
+      "Я хочу́ ту ла́мпу.",
+      "Ту, пожа́луйста."
      ],
-     "tr": "Vot éta lámpa i vot ta. Étu íli tu?"
+     "tr": "Vot éta lámpa, a vot ta. Étu íli tu?"
     },
     {
      "npc": "Э́та ла́мпа си́няя, а та бе́лая. Како́й цвет вы хоти́те?",
-     "npcEn": "This lamp is blue, and that one is white. Which colour do you want?",
+     "npcEn": "This lamp is dark blue, and that one is white. Which colour do you want?",
      "intent": "Say a colour.",
      "accept": [
       "Я хочу́ си́ний цвет.",
       "Бе́лый цвет, пожа́луйста.",
-      "Си́ний, пожа́луйста."
+      "Си́ний, пожа́луйста.",
+      "Бе́лый, пожа́луйста.",
+      "Си́ний цвет, пожа́луйста.",
+      "Я хочу́ бе́лый цвет."
      ],
      "tr": "Éta lámpa síniya, a ta bélaya. Kakóy tsvet vy khatíti?"
     },
@@ -2180,7 +2213,8 @@
      "accept": [
       "Да, она́ о́чень краси́вая!",
       "Да, она́ краси́вая.",
-      "Да, она́ хоро́шая."
+      "Да, она́ хоро́шая.",
+      "Да, о́чень краси́вая!"
      ],
      "tr": "Aná stáraya, no óchinʹ krasívaya."
     },
@@ -2191,7 +2225,7 @@
      "accept": [
       "Да, всё хорошо́, спаси́бо. До свида́ния!",
       "Да, спаси́бо! До свида́ния!",
-      "Всё хорошо́, спаси́бо!"
+      "Всё хорошо́, спаси́бо! До свида́ния!"
      ],
      "tr": "Vot lámpa. Fsyo kharashó?"
     }
@@ -2249,7 +2283,15 @@
       "ма́ленькая",
       "маленькая",
       "ма́ленькое",
-      "маленькое"
+      "маленькое",
+      "но́вые",
+      "новые",
+      "ста́рые",
+      "старые",
+      "больши́е",
+      "большие",
+      "ма́ленькие",
+      "маленькие"
      ]
     },
     {
@@ -2288,11 +2330,22 @@
       "се́рая",
       "серая",
       "се́рое",
-      "серое"
+      "серое",
+      "бе́лые",
+      "белые",
+      "си́ние",
+      "синие",
+      "чёрные",
+      "кра́сные",
+      "красные",
+      "зелёные",
+      "жёлтые",
+      "се́рые",
+      "серые"
      ]
     }
    ],
-   "model": "Моя́ ко́мната больша́я и ста́рая. Окно́ ма́ленькое, но краси́вое. Стол но́вый и бе́лый. Шкаф си́ний и ста́рый. Я люблю́ мою́ ко́мнату, потому́ что там тепло́ и интере́сные кни́ги."
+   "model": "Моя́ ко́мната больша́я и ста́рая. Окно́ ма́ленькое, но краси́вое. Стол но́вый и бе́лый. Шкаф си́ний и ста́рый. Я люблю́ э́ту ко́мнату, потому́ что там тепло́ и светло́."
   },
   {
    "id": "a1-06-w2",
@@ -2398,7 +2451,7 @@
   {
    "q": "Э́то ___ (хоро́ший) чай.",
    "x": "хоро́ший",
-   "en": "This is a good tea.",
+   "en": "This is good tea.",
    "why": "чай is a he-word.",
    "kind": "gap",
    "lesson": "a1-06-l1",
@@ -2527,11 +2580,11 @@
    "lesson": "a1-06-l3"
   },
   {
-   "en": "In winter it is cold.",
-   "x": "Зимо́й хо́лодно.",
+   "en": "In winter it is cold, and it snows.",
+   "x": "Зимо́й хо́лодно, и идёт снег.",
    "kind": "order",
    "lesson": "a1-06-l3",
-   "tr": "Zimóy khóladna."
+   "tr": "Zimóy khóladna, i idyót snek."
   }
  ]
 }

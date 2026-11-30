@@ -89,7 +89,7 @@ def ok(fn):
 
 async def main():
     os.makedirs(AUD, exist_ok=True)
-    raw = json.loads(subprocess.check_output(['node', '-e', NODE, ROOT, LANG] if False else ['node', '-e', NODE, '--', ROOT, LANG]))
+    raw = json.loads(subprocess.check_output(['node', '-e', NODE, '--', ROOT, LANG]))
     keys, seen = [], set()
     for t in raw:
         k = key_of(t)

@@ -17,8 +17,8 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 
 function list() {
-  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  const out = ['./', './index.html'];
+  const html = fs.readFileSync(path.join(ROOT, 'clasico.html'), 'utf8');
+  const out = ['./clasico.html'];
   const add = f => { f = './' + f.replace(/^\.\//, ''); if (!/^\.\/(https?:|\/)/.test(f) && out.indexOf(f) === -1) out.push(f); };
   const attr = (tag, name) => (tag.match(new RegExp('\\b' + name + '="([^"]*)"')) || [])[1];
   (html.match(/<link\b[^>]*>/g) || []).forEach(t => {

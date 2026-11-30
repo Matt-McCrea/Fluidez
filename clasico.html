@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fluidez — Spanish, every day</title>
+
+  <!-- PWA / installable -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0e7c86">
+
+  <!-- iOS home-screen app (iOS ignores the manifest icons/display mode) -->
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fluidez">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/games.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">🌊 <span>Fluidez</span> <span class="tagline">Spanish, every day</span></div>
+    <div class="session-progress"><div id="session-progress-fill"></div></div>
+    <button id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+  </header>
+
+  <main class="app-main">
+    <div id="tab-host"></div>
+    <div id="stage-host" class="hidden"></div>
+  </main>
+
+  <!-- data. The index and the boot script are not deferred: js/bands-boot.js writes the tags for the learner's own bands. -->
+  <script src="data/lessons/index.js"></script>
+  <script src="js/bands-boot.js"></script>
+  <script defer src="js/perf.js"></script>
+  <script defer src="data/taxonomy.js"></script>
+  <script defer src="data/connectors.js"></script>
+  <script defer src="data/rubrics.js"></script>
+  <script defer src="data/verbs.js"></script>
+  <script defer src="data/vocab.js"></script>
+  <script defer src="data/idioms.js"></script>
+  <script defer src="data/grammar-docs.js"></script>
+  <script defer src="data/grammar.js"></script>
+  <script defer src="data/passages.js"></script>
+  <script defer src="data/apply.js"></script>
+  <script defer src="data/writing.js"></script>
+  <script defer src="data/topics.js"></script>
+  <script defer src="data/natural.js"></script>
+  <script defer src="data/lessons/a1.js"></script>
+  <script defer src="data/course.js"></script>
+  <script defer src="data/lesson-aliases.js"></script>
+  <script defer src="data/story/index.js"></script>
+  <script defer src="data/graph.js"></script>
+  <script defer src="data/requires/a1.js"></script>
+  <script defer src="data/lesson-nodes.js"></script>
+  <script defer src="data/resources.js"></script>
+  <!-- engine + core (stores must precede the stages/views that read them) -->
+  <script defer src="js/lib.bundle.js"></script>
+  <script defer src="js/engine.js"></script>
+  <script defer src="js/lessons.js"></script>
+  <script defer src="js/checker.js"></script>
+  <script defer src="js/srs.js"></script>
+  <script defer src="js/profile.js"></script>
+  <script defer src="js/curriculum.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/speak.js"></script>
+  <script defer src="js/vetoed.js"></script>
+  <script defer src="js/accepted.js"></script>
+  <script defer src="js/focus.js"></script>
+  <script defer src="js/lexmatch.js"></script>
+  <script defer src="js/errorlog.js"></script>
+  <script defer src="js/capture.js"></script>
+  <script defer src="js/userwords.js"></script>
+  <script defer src="js/gloss.js"></script>
+  <script defer src="js/phrases.js"></script>
+  <script defer src="js/deck.js"></script>
+  <script defer src="js/essay.js"></script>
+  <!-- session stages -->
+  <script defer src="js/views/review.js"></script>
+  <script defer src="js/views/learn.js"></script>
+  <script defer src="js/views/comprehend.js"></script>
+  <script defer src="js/views/apply.js"></script>
+  <script defer src="js/views/produce.js"></script>
+  <!-- hub views -->
+  <script defer src="js/hub.js"></script>
+  <script defer src="js/progress.js"></script>
+  <script defer src="js/resources.js"></script>
+  <script defer src="js/write.js"></script>
+  <script defer src="js/writer.js"></script>
+  <script defer src="js/grammar.js"></script>
+  <script defer src="js/deepdive.js"></script>
+  <script defer src="js/suggest.js"></script>
+  <script defer src="js/report.js"></script>
+  <script defer src="js/lessonrun.js"></script>
+  <script defer src="js/unitcheck.js"></script>
+  <script defer src="js/selector.js"></script>
+  <script defer src="js/drills.js"></script>
+  <script defer src="js/library.js"></script>
+  <script defer src="js/natural.js"></script>
+  <script defer src="js/practice.js"></script>
+  <script defer src="js/settings.js"></script>
+  <!-- games: score, then items, then the round engine, then the section -->
+  <script defer src="js/gamescore.js"></script>
+  <script defer src="js/gameitems.js"></script>
+  <script defer src="js/gameround.js"></script>
+  <script defer src="js/games.js"></script>
+  <script defer src="js/quickplay.js"></script>
+  <!-- orchestrator + router (last) -->
+  <script defer src="js/known.js"></script>
+  <script defer src="js/bankitems.js"></script>
+  <script defer src="js/scenes.js"></script>
+  <script defer src="js/buildit.js"></script>
+  <script defer src="js/contrasts.js"></script>
+  <script defer src="js/session.js"></script>
+  <script defer src="js/onboarding.js"></script>
+  <script defer src="js/shell.js"></script>
+  <script defer src="js/app.js"></script>
+  <!-- PWA install/update (independent of the app's own view stack) -->
+  <script defer src="js/pwa.js"></script>
+</body>
+</html>

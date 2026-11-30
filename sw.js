@@ -19,12 +19,11 @@
  * when offline. The hash in CACHE_VERSION covers those files too (see
  * tools/bump-cache.js), so changing one retires the cached copy.
  * ========================================================================== */
-var CACHE_VERSION = 'c7f6697d6';
+var CACHE_VERSION = 'cf3e0e2f2';
 var CACHE_NAME = 'fluidez-' + CACHE_VERSION;
 
 var ASSETS = [
-  './',
-  './index.html',
+  './clasico.html',
   './manifest.json',
   './apple-touch-icon.png',
   './css/styles.css',
@@ -128,7 +127,7 @@ self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches.keys().then(function (names) {
       return Promise.all(
-        names.filter(function (n) { return n !== CACHE_NAME; })
+        names.filter(function (n) { return /^fluidez-(?!juegos-)/.test(n) && n !== CACHE_NAME; })
              .map(function (n) { return caches.delete(n); })
       );
     }).then(function () { return self.clients.claim(); })
@@ -155,6 +154,12 @@ self.addEventListener('fetch', function (event) {
    * never sees them. Before that, the referrer is what distinguishes them —
    * but a navigation to juegos/ is enough to break the cycle. */
   if (event.request.url.indexOf('/juegos/') !== -1) return;
+
+  /* HANDS OFF THE DESK, THE OTHER APPS AND THE FRONT PAGE. This worker now only
+   * serves the classic app (clasico.html); everything else has its own. */
+  var path0 = new URL(event.request.url).pathname;
+  if (/\/(desk|shared|francais|nederlands|gaeilge|russkiy|arabiya)\//.test(path0)) return;
+  if (event.request.mode === 'navigate' && !/clasico\.html$/.test(path0)) return;
 
   /* HANDS OFF OTHER ORIGINS. A cache-first worker would answer every later
    * cross-origin read with the first one. */

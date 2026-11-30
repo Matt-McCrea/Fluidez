@@ -925,7 +925,7 @@ function checkProbes(l, tag) {
  * the app with no profiles at all while every gate stayed green. */
 {
   const read = f => { try { return fs.readFileSync(path.join(__dirname, '..', f), 'utf8'); } catch (e) { return ''; } };
-  const html = read('index.html'), sw = read('sw.js');
+  const html = read('clasico.html'), sw = read('sw.js');
   const scripts = (html.match(/src="([^"]+\.js)"/g) || []).map(m => m.slice(5, -1));
 
   const onDisk = [];
@@ -941,7 +941,7 @@ function checkProbes(l, tag) {
    * corpus for the lessons, so loading a second copy of it would cost 2.2 MB
    * to save a walk it can afford. js/arcade.js is that build's boot. Both are
    * checked below against the arcade's own page and worker instead. */
-  const ARCADE_ONLY = new Set(['data/packs.js', 'data/convo-audio.js', 'js/convo-audio.js', 'data/game-index.js', 'data/word-rank.js', 'data/verb-gaps.js', 'data/phrases.js', 'data/conversations.js', 'js/convo.js', 'data/tense-cards.js', 'js/arcade.js', 'js/study.js', 'js/tensecheck.js',
+  const ARCADE_ONLY = new Set(['data/packs.js', 'data/word-audio.js', 'data/convo-audio.js', 'js/convo-audio.js', 'data/game-index.js', 'data/word-rank.js', 'data/verb-gaps.js', 'data/phrases.js', 'data/conversations.js', 'js/convo.js', 'data/tense-cards.js', 'js/arcade.js', 'js/study.js', 'js/tensecheck.js',
     'data/grammar-cards.js', 'data/gaps-serestar.js', 'data/gaps-pasados.js', 'data/gaps-pronombres.js', 'data/gaps-subj.js', 'data/gaps-porpara.js']);
 
   /* The two whole-corpus files are SOURCES, not page scripts: node tools and
@@ -1232,7 +1232,7 @@ function checkProbes(l, tag) {
     e.isDirectory() ? walk(path.join(d, e.name)) : (/\.js$/.test(e.name) ? [path.join(d, e.name)] : []));
   const root = path.join(__dirname, '..');
   const jsFiles = walk(path.join(root, 'js')).filter(f => !/lib\.bundle\.js$/.test(f));
-  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const html = fs.readFileSync(path.join(root, 'clasico.html'), 'utf8');
   const loaded = new Set((html.match(/src="([^"]+\.js)"/g) || []).map(m => m.slice(5, -1)));
   const injected = new Set();
   jsFiles.forEach(f => (fs.readFileSync(f, 'utf8').match(/['"](data\/[A-Za-z0-9_\/.-]+\.js)['"]/g) || [])

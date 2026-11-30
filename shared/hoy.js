@@ -275,11 +275,13 @@ window.Hoy = (function () {
     }
     add(ans);
     if (it.k === 'choose' && Array.isArray(it.o)) shuffle(it.o).forEach(function (o) { if (opts.length < 4) add(o); });
-    if (opts.length < 4) {
-      var banned = [ans].concat(it.alts || []).map(normOpt);
+    if (it.k !== 'choose' && opts.length < 4) {
+      var n0 = ans.split(/\s+/).length, banned = [ans].concat(it.alts || []).map(normOpt);
       var pools = [row.e.lesson.items, [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }))];
       pools.forEach(function (pool) {
-        shuffle(pool || []).forEach(function (o) {
+        /* the same kind of answer, the nearest in length: a word among words, a sentence among sentences */
+        function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6) + (/[?？؟]/.test(v) === /[?？؟]/.test(ans) ? 0 : 6); }
+        shuffle((pool || []).filter(function (o) { return o.k !== 'choose' && Math.abs(answerOf(o).split(/\s+/).length - n0) <= 2; })).sort(function (a, b) { return far(a) - far(b); }).forEach(function (o) {
           if (opts.length >= 4 || o === it) return;
           var v = answerOf(o);
           if (!v || banned.indexOf(normOpt(v)) !== -1) return;
@@ -288,7 +290,7 @@ window.Hoy = (function () {
         });
       });
     }
-    return opts.length >= 3 ? shuffle(opts) : null;
+    return opts.length >= (it.k === 'choose' ? 2 : 3) ? shuffle(opts) : null;
   }
   function judge(row, given) {
     var it = row.it, ans = answerOf(it);

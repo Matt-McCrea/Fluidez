@@ -1746,7 +1746,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       const id = TCk.lessonFor(t);
       ok(!!id, `no lesson mapped for ${t}`);
       ok(tenseLessons.indexOf(id) !== -1 || !!W.LESSONS_INDEX.ids[id], `${t} maps to "${id}", which is not a lesson`);
-      ok(TCk.lessonUrl(t) === '../index.html?lesson=' + encodeURIComponent(id), `lessonUrl(${t}) is malformed`);
+      ok(TCk.lessonUrl(t) === '../desk/es/index.html#/grammar/' + encodeURIComponent(id), `lessonUrl(${t}) is malformed`);
     });
     ok(W.ENGINE.TENSES.every(t => !!TCk.lessonFor(t.key)), 'an engine tense has no lesson mapping');
     ok(JSON.stringify(TCk.LADDER) === JSON.stringify(['presente', 'preterito', 'imperfecto', 'perfecto', 'futuro', 'imperativo', 'condicional',
@@ -1987,7 +1987,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(has('arc-ex-en').length === 3 && /Ella habla bien|She talks well/.test(card), 'examples lack their English');
     ok(/Ojo: tengo/.test(card) && /No lo confundas con otro/.test(card), 'irregular or contrast missing');
     const lesson = has('arc-lesson')[0];
-    ok(!!lesson && lesson.getAttribute('href') === '../index.html?lesson=preterito', 'the lesson link is missing or wrong');
+    ok(!!lesson && lesson.getAttribute('href') === '../desk/es/index.html#/grammar/preterito', 'the lesson link is missing or wrong');
     ok(!!btn(/^Practicar Nombre preterito · 10 preguntas/), 'the practice button is missing');
     btn(/^EN$/).click();
     ok(/Name preterito/.test(STAGE.textContent) && JSON.parse(localStorage.getItem('fluidez.arcade')).cl === 'en', 'the language toggle did not switch to English');
