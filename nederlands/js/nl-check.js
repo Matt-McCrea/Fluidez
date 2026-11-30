@@ -45,7 +45,17 @@ window.NLCheck = (function () {
     { id: 'geen:meer', k: 'geen', t: 'meer', card: 'geen', label: { nl: 'Niet meer, nog niet', en: 'No more, not yet' } },
     { id: 'mv:pl', k: 'mv', t: 'pl', card: 'mv', label: { nl: 'Meervoud', en: 'Plurals' } },
     { id: 'mv:dim', k: 'mv', t: 'dim', card: 'dim', label: { nl: 'Verkleinwoorden', en: 'Diminutives (-je)' } },
-    { id: 'mv:dimpl', k: 'mv', t: 'dimpl', card: 'dim', label: { nl: 'Verkleinwoord, meervoud', en: 'Diminutive plurals' } }
+    { id: 'mv:dimpl', k: 'mv', t: 'dimpl', card: 'dim', label: { nl: 'Verkleinwoord, meervoud', en: 'Diminutive plurals' } },
+    { id: 'er:ref', k: 'er', t: 'ref', card: 'ref', label: { nl: 'Hij, het, ze', en: 'it and they for things' } },
+    { id: 'er:dd', k: 'er', t: 'dd', card: 'ref', label: { nl: 'Die of dat', en: 'that one: die or dat' } },
+    { id: 'er:pers', k: 'er', t: 'pers', card: 'pron', label: { nl: 'Hem, haar, hen, hun', en: 'him, her, them' } },
+    { id: 'er:ons', k: 'er', t: 'ons', card: 'pron', label: { nl: 'Ons of onze', en: 'our: ons or onze' } },
+    { id: 'er:er', k: 'er', t: 'er', card: 'er', label: { nl: 'Het woordje er', en: 'The little word er' } },
+    { id: 'er:prep', k: 'er', t: 'prep', card: 'er', label: { nl: 'Ermee, erover, erop', en: 'er plus a preposition' } },
+    { id: 'verg:comp', k: 'verg', t: 'comp', card: 'verg', label: { nl: 'Groter dan', en: 'Bigger than' } },
+    { id: 'verg:dan', k: 'verg', t: 'dan', card: 'verg', label: { nl: 'Dan of als', en: 'than or as' } },
+    { id: 'verg:sup', k: 'verg', t: 'sup', card: 'verg', label: { nl: 'Het grootst', en: 'The biggest' } },
+    { id: 'verg:irr', k: 'verg', t: 'irr', card: 'verg', label: { nl: 'Beter, meer, liever', en: 'better, more, rather' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
@@ -93,7 +103,7 @@ window.NLCheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['speel', 'ww', 'woorden', 'zinnen', 'dehet', 'volg', 'geen', 'mv'];
+  var GAME_KEYS = ['speel', 'ww', 'woorden', 'zinnen', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'];
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;

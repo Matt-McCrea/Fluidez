@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const cards = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'cards.json'), 'utf8'));
-const KEYS = 'ott ovt vtt hz toek cond imp kofschip scheid modaal wederkerend dehet adj volgorde bijzin te geen mv dim pron er getallen'.split(' ');
+const KEYS = 'ott ovt vtt hz toek cond imp kofschip scheid modaal wederkerend dehet adj volgorde bijzin te geen mv dim pron er getallen ref verg'.split(' ');
 const TENSES = KEYS.slice(0, 7);
 const bad = [];
 KEYS.forEach(k => { if (!cards[k]) bad.push(k + ': missing'); });

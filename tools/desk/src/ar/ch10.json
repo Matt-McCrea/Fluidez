@@ -1,0 +1,3338 @@
+{
+ "id": "a1-10",
+ "band": "A1",
+ "n": 10,
+ "title": "What happened",
+ "goal": "Tell what you did yesterday and how it was.",
+ "canDo": [
+  "Say what you did and where you went",
+  "Say how something was",
+  "Put events in order",
+  "Give a reason"
+ ],
+ "lessons": [
+  {
+   "id": "a1-10-1",
+   "title": "I went, you went, he went",
+   "canDo": "Say what one person did and where they went.",
+   "intro": "By the end of this lesson you can say what you did yesterday, ask someone what they did, and tell what he or she did. The past is the plainest form of an Arabic verb: the word you find in the dictionary, ذَهَبَ, already means he went. For the others you change the end, not the beginning. The end says who, so you need no word for I or you.",
+   "words": [
+    {
+     "x": "أَمْسِ",
+     "en": "yesterday",
+     "tr": "amsi"
+    },
+    {
+     "x": "ذَهَبَ",
+     "en": "he went",
+     "tr": "dhahaba"
+    },
+    {
+     "x": "رَجَعَ",
+     "en": "he came back",
+     "tr": "rajaʿa"
+    },
+    {
+     "x": "رَكِبَ",
+     "en": "he got on, rode",
+     "tr": "rakiba"
+    },
+    {
+     "x": "دَخَلَ",
+     "en": "he went in",
+     "tr": "dakhala"
+    },
+    {
+     "x": "رَأَى",
+     "en": "he saw",
+     "tr": "raʾā"
+    },
+    {
+     "x": "جَاءَ",
+     "en": "he came",
+     "tr": "jāʾa"
+    },
+    {
+     "x": "سَمِعَ",
+     "en": "he heard",
+     "tr": "samiʿa"
+    },
+    {
+     "x": "ضَحِكَ",
+     "en": "he laughed",
+     "tr": "ḍaḥika"
+    },
+    {
+     "x": "بَدَأَ",
+     "en": "he began",
+     "tr": "badaʾa"
+    },
+    {
+     "x": "مَحَطَّة",
+     "en": "station",
+     "tr": "maḥaṭṭa"
+    },
+    {
+     "x": "طَرِيق",
+     "en": "road, way",
+     "tr": "ṭarīq"
+    },
+    {
+     "x": "الْمَاضِي",
+     "en": "past, last (الْأُسْبُوعَ الْمَاضِيَ last week)",
+     "tr": "al-māḍī"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "One verb, five endings"
+    },
+    {
+     "t": "p",
+     "html": "Take ذَهَبَ and keep its three letters. The present put a letter in front (أَذْهَبُ, تَذْهَبُ). The past puts the person at the end. The small words I, you and he are already inside."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Past",
+      "Said",
+      "English"
+     ],
+     "rows": [
+      [
+       "I",
+       "ذَهَبْتُ",
+       "dhahabtu",
+       "I went"
+      ],
+      [
+       "you (man)",
+       "ذَهَبْتَ",
+       "dhahabta",
+       "you went"
+      ],
+      [
+       "you (woman)",
+       "ذَهَبْتِ",
+       "dhahabti",
+       "you went"
+      ],
+      [
+       "he",
+       "ذَهَبَ",
+       "dhahaba",
+       "he went"
+      ],
+      [
+       "she",
+       "ذَهَبَتْ",
+       "dhahabat",
+       "she went"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "He has no ending, only a final <b>a</b>. She adds <b>at</b>. The other three close the third letter and add <b>tu</b>, <b>ta</b> or <b>ti</b>. These last vowels are part of the verb, so careful speakers keep them even at a pause."
+    },
+    {
+     "t": "h",
+     "text": "Asking and answering"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "أَيْنَ ذَهَبْتَ أَمْسِ؟",
+       "en": "Where did you go yesterday? (to a man)",
+       "tr": "ayna dhahabta amsi?"
+      },
+      {
+       "x": "ذَهَبْتُ إِلَى الْمَحَطَّةِ.",
+       "en": "I went to the station.",
+       "tr": "dhahabtu ilā l-maḥaṭṭa."
+      },
+      {
+       "x": "هَلْ سَمِعْتِ الْبَابَ؟",
+       "en": "Did you hear the door? (to a woman)",
+       "tr": "hal samiʿti l-bāb?"
+      },
+      {
+       "x": "نَعَمْ، سَمِعْتُ الْبَابَ.",
+       "en": "Yes, I heard the door.",
+       "tr": "naʿam, samiʿtu l-bāb."
+      },
+      {
+       "x": "رَكِبَ سَامِي الْحَافِلَةَ.",
+       "en": "Sami got on the bus.",
+       "tr": "rakiba Sāmī l-ḥāfila."
+      },
+      {
+       "x": "رَجَعَتْ سَلْمَى مِنَ الْمَدْرَسَةِ.",
+       "en": "Salma came back from school.",
+       "tr": "rajaʿat Salmā mina l-madrasa."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A past verb likes to stand first: <b>got on</b> Sami, came back Salma. There is no word for did. Before الْ, she has a helping <b>i</b>: ذَهَبَتِ الْبِنْتُ (dhahabati l-bint)."
+    },
+    {
+     "t": "h",
+     "text": "Two verbs to learn whole"
+    },
+    {
+     "t": "p",
+     "html": "رَأَى (he saw) and جَاءَ (he came) have a weak letter inside, so their shape moves. Learn these forms as words."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "saw",
+      "came"
+     ],
+     "rows": [
+      [
+       "I",
+       "رَأَيْتُ",
+       "جِئْتُ"
+      ],
+      [
+       "you (man)",
+       "رَأَيْتَ",
+       "جِئْتَ"
+      ],
+      [
+       "you (woman)",
+       "رَأَيْتِ",
+       "جِئْتِ"
+      ],
+      [
+       "he",
+       "رَأَى",
+       "جَاءَ"
+      ],
+      [
+       "she",
+       "رَأَتْ",
+       "جَاءَتْ"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When it happened"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "رَجَعْتُ الْأُسْبُوعَ الْمَاضِيَ.",
+       "en": "I came back last week.",
+       "tr": "rajaʿtu l-usbūʿa l-māḍī."
+      },
+      {
+       "x": "رَأَيْتُ هُدَى قَبْلَ يَوْمَيْنِ.",
+       "en": "I saw Huda two days ago.",
+       "tr": "raʾaytu Hudā qabla yawmayni."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "قَبْلَ means before, and with a length of time it means ago: قَبْلَ يَوْمَيْنِ, two days ago."
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Without vowel marks ذهبت can be I went, you went or she went. The sentence tells you which. And ذَهَبَ أَنَا is never right, and أَذْهَبْتُ mixes two tenses: in the past nothing stands in front."
+    },
+    {
+     "t": "h",
+     "text": "In three voices"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "Yesterday",
+       "أَمْسِ",
+       "مْبارِح",
+       "إمْبارِح"
+      ],
+      [
+       "What happened?",
+       "مَاذَا حَدَثَ؟",
+       "شُو صار؟",
+       "إيه اللي حَصَل؟"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "The past puts the person at the end: ذَهَبْتُ, ذَهَبْتَ, ذَهَبْتِ, ذَهَبَ, ذَهَبَتْ.",
+    "The dictionary form is he: ذَهَبَ, he went.",
+    "She before الْ takes a helping i: ذَهَبَتِ الْبِنْتُ.",
+    "قَبْلَ with a length of time means ago: قَبْلَ يَوْمَيْنِ."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Who did it?",
+     "help": "Read the last mark and pick.",
+     "items": [
+      {
+       "q": "Which one means: I went to the station?",
+       "options": [
+        "ذَهَبْتَ إِلَى الْمَحَطَّةِ",
+        "ذَهَبَتْ إِلَى الْمَحَطَّةِ",
+        "ذَهَبْتُ إِلَى الْمَحَطَّةِ",
+        "ذَهَبْتِ إِلَى الْمَحَطَّةِ"
+       ],
+       "answer": 2,
+       "why": "I is ـْتُ, said tu."
+      },
+      {
+       "q": "You ask a woman: did you hear? Which one?",
+       "options": [
+        "هَلْ سَمِعْتِ؟",
+        "هَلْ سَمِعْتَ؟",
+        "هَلْ سَمِعْتُ؟",
+        "هَلْ سَمِعَتْ؟"
+       ],
+       "answer": 0,
+       "why": "To a woman the ending is ـْتِ, said ti."
+      },
+      {
+       "q": "Who came back?",
+       "x": "رَجَعَتْ أَمْسِ.",
+       "options": [
+        "I",
+        "you (to a man)",
+        "he",
+        "she"
+       ],
+       "answer": 3,
+       "why": "ـَتْ, said at, is she."
+      },
+      {
+       "q": "Who laughed?",
+       "x": "ضَحِكْتَ.",
+       "options": [
+        "I",
+        "you (to a man)",
+        "you (to a woman)",
+        "she"
+       ],
+       "answer": 1,
+       "why": "ـْتَ, said ta, is you to a man."
+      },
+      {
+       "q": "Which one is right for: the girl went in?",
+       "options": [
+        "دَخَلَ الْبِنْتُ",
+        "دَخَلْتَ الْبِنْتُ",
+        "دَخَلَتِ الْبِنْتُ",
+        "تَدْخُلَتِ الْبِنْتُ"
+       ],
+       "answer": 2,
+       "why": "She is ـَتْ, and before الْ the helping vowel i joins them."
+      },
+      {
+       "q": "Which one means: he saw the station?",
+       "options": [
+        "رَأَيْتُ الْمَحَطَّةَ",
+        "رَأَى الْمَحَطَّةَ",
+        "رَأَتِ الْمَحَطَّةَ",
+        "رَأَيْتَ الْمَحَطَّةَ"
+       ],
+       "answer": 1,
+       "why": "رَأَى is he saw."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Put it in the past",
+     "help": "The verb in brackets is the he form. Write the form the English asks for. Marks are not needed.",
+     "items": [
+      {
+       "q": "___ إِلَى السَّلْطِ أَمْسِ. (ذَهَبَ)",
+       "x": "ذَهَبْتُ",
+       "alts": [
+        "dhahabtu"
+       ],
+       "en": "I went to as-Salt yesterday.",
+       "why": "I adds ت, said tu.",
+       "tr": "dhahabtu"
+      },
+      {
+       "q": "هَلْ ___ الْحَافِلَةَ؟ (رَكِبَ)",
+       "x": "رَكِبْتِ",
+       "alts": [
+        "rakibti"
+       ],
+       "en": "Did you get on the bus? (to a woman)",
+       "why": "You to a woman adds ت, said ti.",
+       "tr": "rakibti"
+      },
+      {
+       "q": "___ سَلْمَى مِنَ الْمَدْرَسَةِ. (رَجَعَ)",
+       "x": "رَجَعَتْ",
+       "alts": [
+        "rajaʿat"
+       ],
+       "en": "Salma came back from school.",
+       "why": "She adds ت, said at.",
+       "tr": "rajaʿat"
+      },
+      {
+       "q": "___ سَامِي إِلَى الْغُرْفَةِ. (دَخَلَ)",
+       "x": "دَخَلَ",
+       "alts": [
+        "dakhala"
+       ],
+       "en": "Sami went into the room.",
+       "why": "He is the dictionary form, with no ending.",
+       "tr": "dakhala"
+      },
+      {
+       "q": "___ الْبَحْرَ فِي الْإِسْكَنْدَرِيَّةِ. (رَأَى)",
+       "x": "رَأَيْتُ",
+       "alts": [
+        "raʾaytu"
+       ],
+       "en": "I saw the sea in Alexandria.",
+       "why": "I saw is رَأَيْتُ: the weak letter turns into ي.",
+       "tr": "raʾaytu"
+      },
+      {
+       "q": "___ دِينَا قَبْلَ يَوْمَيْنِ. (جَاءَ)",
+       "x": "جَاءَتْ",
+       "alts": [
+        "jāʾat"
+       ],
+       "en": "Dina came two days ago.",
+       "why": "She came is جَاءَتْ.",
+       "tr": "jāʾat"
+      },
+      {
+       "q": "يَا هَانِي، مَتَى ___ إِلَى هُنَا؟ (جَاءَ)",
+       "x": "جِئْتَ",
+       "alts": [
+        "jiʾta"
+       ],
+       "en": "Hani, when did you come here?",
+       "why": "You came is جِئْتَ: جَا turns into جِئْ.",
+       "tr": "jiʾta"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type the sentence. Vowel marks are never needed.",
+     "items": [
+      {
+       "en": "I went to the station yesterday.",
+       "x": "ذَهَبْتُ إِلَى الْمَحَطَّةِ أَمْسِ.",
+       "alts": [
+        "أَمْسِ ذَهَبْتُ إِلَى الْمَحَطَّةِ.",
+        "ذَهَبْتُ أَمْسِ إِلَى الْمَحَطَّةِ.",
+        "أَنَا ذَهَبْتُ إِلَى الْمَحَطَّةِ أَمْسِ.",
+        "dhahabtu ilā l-maḥaṭṭati amsi",
+        "dhahabtu ila l-mahatta amsi",
+        "dhahabtu ila al-mahatta amsi",
+        "amsi dhahabtu ila l-mahatta",
+        "amsi dhahabtu ila l-mahattati",
+        "amsi dhahabtu ila al-mahatta",
+        "dhahabtu amsi ila l-mahatta",
+        "dhahabtu amsi ila l-mahattati",
+        "dhahabtu amsi ila al-mahatta",
+        "ana dhahabtu ila l-mahattati amsi",
+        "ana dhahabtu ila l-mahatta amsi",
+        "ana dhahabtu ila al-mahatta amsi"
+       ],
+       "why": "The verb comes first, with no word for I.",
+       "tr": "dhahabtu ilā l-maḥaṭṭati amsi."
+      },
+      {
+       "en": "Did you hear the door? (to a man)",
+       "x": "هَلْ سَمِعْتَ الْبَابَ؟",
+       "alts": [
+        "سَمِعْتَ الْبَابَ؟",
+        "هَلْ أَنْتَ سَمِعْتَ الْبَابَ؟",
+        "hal samiʿta l-bāb",
+        "hal samita l-baba",
+        "hal samita al-bab",
+        "samita l-bab",
+        "samita l-baba",
+        "samita al-bab",
+        "hal anta samita l-bab",
+        "hal anta samita l-baba",
+        "hal anta samita al-bab"
+       ],
+       "why": "هَلْ asks, and there is no word for did.",
+       "tr": "hal samiʿta l-bāb?"
+      },
+      {
+       "en": "Huda laughed.",
+       "x": "ضَحِكَتْ هُدَى.",
+       "alts": [
+        "هُدَى ضَحِكَتْ.",
+        "ḍaḥikat Hudā",
+        "huda dahikat"
+       ],
+       "why": "Huda is a woman, so the verb ends in ت.",
+       "tr": "ḍaḥikat Hudā."
+      },
+      {
+       "en": "I saw Sami two days ago.",
+       "x": "رَأَيْتُ سَامِي قَبْلَ يَوْمَيْنِ.",
+       "alts": [
+        "قَبْلَ يَوْمَيْنِ رَأَيْتُ سَامِي.",
+        "أَنَا رَأَيْتُ سَامِي قَبْلَ يَوْمَيْنِ.",
+        "رَأَيْتُ سَامِي مُنْذُ يَوْمَيْنِ.",
+        "raʾaytu Sāmī qabla yawmayni",
+        "qabla yawmayni raaytu sami",
+        "ana raaytu sami qabla yawmayni",
+        "raaytu sami mundhu yawmayni"
+       ],
+       "why": "قَبْلَ يَوْمَيْنِ is two days ago.",
+       "tr": "raʾaytu Sāmī qabla yawmayni."
+      },
+      {
+       "en": "He came back from work.",
+       "x": "رَجَعَ مِنَ الْعَمَلِ.",
+       "alts": [
+        "هُوَ رَجَعَ مِنَ الْعَمَلِ.",
+        "rajaʿa mina l-ʿamal",
+        "rajaa mina l-amali",
+        "rajaa min al-amal",
+        "huwa rajaa mina l-amal",
+        "huwa rajaa mina l-amali",
+        "huwa rajaa min al-amal"
+       ],
+       "why": "The he form has no ending.",
+       "tr": "rajaʿa mina l-ʿamal."
+      },
+      {
+       "en": "The girl got on the bus.",
+       "x": "رَكِبَتِ الْبِنْتُ الْحَافِلَةَ.",
+       "alts": [
+        "الْبِنْتُ رَكِبَتِ الْحَافِلَةَ.",
+        "rakibati l-bintu l-ḥāfila",
+        "rakibati l-bintu l-hafilata",
+        "rakibat al-bint al-hafila",
+        "al-bintu rakibati l-hafila",
+        "al-bintu rakibati l-hafilata",
+        "al-bint rakibat al-hafila"
+       ],
+       "why": "The verb first, with ت for she.",
+       "tr": "rakibati l-bintu l-ḥāfila."
+      },
+      {
+       "en": "The lesson began.",
+       "x": "بَدَأَ الدَّرْسُ.",
+       "alts": [
+        "الدَّرْسُ بَدَأَ.",
+        "badaʾa d-dars",
+        "badaa d-darsu",
+        "badaa ad-dars",
+        "ad-darsu badaa",
+        "ad-dars badaa"
+       ],
+       "why": "دَرْس is masculine, so the he form.",
+       "tr": "badaʾa d-dars."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Build the sentence",
+     "help": "Put the words in order, with the verb first.",
+     "items": [
+      {
+       "en": "The girl went to the station.",
+       "x": "ذَهَبَتِ الْبِنْتُ إِلَى الْمَحَطَّةِ.",
+       "alts": [],
+       "chips": [
+        "ذَهَبَتِ",
+        "الْبِنْتُ",
+        "إِلَى",
+        "الْمَحَطَّةِ"
+       ],
+       "tr": "dhahabati l-bintu ilā l-maḥaṭṭa."
+      },
+      {
+       "en": "Sami came back last week.",
+       "x": "رَجَعَ سَامِي الْأُسْبُوعَ الْمَاضِيَ.",
+       "alts": [
+        "رَجَعَ الْأُسْبُوعَ الْمَاضِيَ سَامِي."
+       ],
+       "chips": [
+        "رَجَعَ",
+        "سَامِي",
+        "الْأُسْبُوعَ",
+        "الْمَاضِيَ"
+       ],
+       "tr": "rajaʿa Sāmī l-usbūʿa l-māḍī."
+      },
+      {
+       "en": "Did you see the old road? (to a man)",
+       "x": "هَلْ رَأَيْتَ الطَّرِيقَ الْقَدِيمَ؟",
+       "alts": [],
+       "chips": [
+        "هَلْ",
+        "رَأَيْتَ",
+        "الطَّرِيقَ",
+        "الْقَدِيمَ"
+       ],
+       "tr": "hal raʾayta ṭ-ṭarīqa l-qadīm?"
+      },
+      {
+       "en": "Nora went into the big room.",
+       "x": "دَخَلَتْ نُورَا إِلَى الْغُرْفَةِ الْكَبِيرَةِ.",
+       "alts": [],
+       "chips": [
+        "دَخَلَتْ",
+        "نُورَا",
+        "إِلَى",
+        "الْغُرْفَةِ",
+        "الْكَبِيرَةِ"
+       ],
+       "tr": "dakhalat Nūrā ilā l-ghurfati l-kabīra."
+      },
+      {
+       "en": "I heard the door and laughed.",
+       "x": "سَمِعْتُ الْبَابَ وَضَحِكْتُ.",
+       "alts": [],
+       "chips": [
+        "سَمِعْتُ",
+        "الْبَابَ",
+        "وَضَحِكْتُ"
+       ],
+       "tr": "samiʿtu l-bāba wa ḍaḥiktu."
+      },
+      {
+       "en": "Dina came with her sister.",
+       "x": "جَاءَتْ دِينَا مَعَ أُخْتِهَا.",
+       "alts": [
+        "جَاءَتْ مَعَ أُخْتِهَا دِينَا."
+       ],
+       "chips": [
+        "جَاءَتْ",
+        "دِينَا",
+        "مَعَ",
+        "أُخْتِهَا"
+       ],
+       "tr": "jāʾat Dīnā maʿa ukhtihā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-2",
+   "title": "We were, they were",
+   "canDo": "Say what we and they did, and how something was.",
+   "intro": "Now you can tell a story with more than one person in it, and say how things were. First come the endings for we, you all and they. Then comes كَانَ, was. Arabic has no word for is, but it does have a word for was, and it does one thing to the word that describes: that word takes ـًا, so كَانَ الطَّقْسُ حَارًّا, the weather was hot.",
+   "words": [
+    {
+     "x": "كَانَ",
+     "en": "he was",
+     "tr": "kāna"
+    },
+    {
+     "x": "كُنْتُ",
+     "en": "I was",
+     "tr": "kuntu"
+    },
+    {
+     "x": "قُلْتُ",
+     "en": "I said",
+     "tr": "qultu"
+    },
+    {
+     "x": "زُرْتُ",
+     "en": "I visited",
+     "tr": "zurtu"
+    },
+    {
+     "x": "رِحْلَة",
+     "en": "trip",
+     "tr": "riḥla"
+    },
+    {
+     "x": "مَكَان",
+     "en": "place",
+     "tr": "makān"
+    },
+    {
+     "x": "طَقْس",
+     "en": "weather",
+     "tr": "ṭaqs"
+    },
+    {
+     "x": "حَارّ",
+     "en": "hot",
+     "tr": "ḥārr"
+    },
+    {
+     "x": "مَطَر",
+     "en": "rain",
+     "tr": "maṭar"
+    },
+    {
+     "x": "مُتْعَب",
+     "en": "tired",
+     "tr": "mutʿab"
+    },
+    {
+     "x": "رَائِع",
+     "en": "wonderful",
+     "tr": "rāʾiʿ"
+    },
+    {
+     "x": "حَيَاة",
+     "en": "life",
+     "tr": "ḥayā"
+    },
+    {
+     "x": "صَوْت",
+     "en": "voice, sound",
+     "tr": "ṣawt"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "We, you all, they"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Past",
+      "English"
+     ],
+     "rows": [
+      [
+       "we",
+       "ذَهَبْنَا",
+       "we went"
+      ],
+      [
+       "you all",
+       "ذَهَبْتُمْ",
+       "you went"
+      ],
+      [
+       "they (people)",
+       "ذَهَبُوا",
+       "they went"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The alif at the end of ذَهَبُوا is written and never said: dhahabū. When the verb stands before its subject it stays single, just as in the present: ذَهَبَ الْجِيرَانُ, the neighbours went. After the subject it is plural: الْجِيرَانُ ذَهَبُوا."
+    },
+    {
+     "t": "h",
+     "text": "Was and were"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "was, were",
+      "Said"
+     ],
+     "rows": [
+      [
+       "I",
+       "كُنْتُ",
+       "kuntu"
+      ],
+      [
+       "you (man, woman)",
+       "كُنْتَ / كُنْتِ",
+       "kunta / kunti"
+      ],
+      [
+       "he",
+       "كَانَ",
+       "kāna"
+      ],
+      [
+       "she",
+       "كَانَتْ",
+       "kānat"
+      ],
+      [
+       "we",
+       "كُنَّا",
+       "kunnā"
+      ],
+      [
+       "you all",
+       "كُنْتُمْ",
+       "kuntum"
+      ],
+      [
+       "they (people)",
+       "كَانُوا",
+       "kānū"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The long <b>ā</b> lives in he, she and they. With I, you and we it shrinks to <b>u</b>. The describing word takes ـًا, with its alif; a feminine word in ة takes ـً and no alif, and people in the plural take ـِينَ: كُنَّا مُتْعَبِينَ."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "الْبَيْتُ كَبِيرٌ.",
+       "en": "The house is big.",
+       "tr": "al-baytu kabīr."
+      },
+      {
+       "x": "كَانَ الْبَيْتُ كَبِيرًا.",
+       "en": "The house was big.",
+       "tr": "kāna l-baytu kabīran."
+      },
+      {
+       "x": "كَانَتِ الرِّحْلَةُ رَائِعَةً.",
+       "en": "The trip was wonderful.",
+       "tr": "kānati r-riḥlatu rāʾiʿa."
+      },
+      {
+       "x": "كُنْتُ مُتْعَبًا.",
+       "en": "I was tired. (a man)",
+       "tr": "kuntu mutʿaban."
+      },
+      {
+       "x": "كُنْتُ مُتْعَبَةً.",
+       "en": "I was tired. (a woman)",
+       "tr": "kuntu mutʿaba."
+      },
+      {
+       "x": "كُنَّا فِي السَّلْطِ.",
+       "en": "We were in as-Salt.",
+       "tr": "kunnā fī s-Salṭ."
+      },
+      {
+       "x": "كَانَ عِنْدِي وَقْتٌ.",
+       "en": "I had time.",
+       "tr": "kāna ʿindī waqt."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A place needs no change: كُنَّا فِي الْبَيْتِ. For I had, put كَانَ before عِنْدِي. The thing you had keeps ـٌ, because it is what there was."
+    },
+    {
+     "t": "h",
+     "text": "Verbs like كَانَ"
+    },
+    {
+     "t": "p",
+     "html": "Verbs with a long ā in the middle all shrink in the same places. Verbs with و inside, like قَالَ and زَارَ, shrink to u; نَامَ shrinks to i."
+    },
+    {
+     "t": "table",
+     "head": [
+      "he",
+      "I",
+      "she",
+      "we"
+     ],
+     "rows": [
+      [
+       "قَالَ",
+       "قُلْتُ",
+       "قَالَتْ",
+       "قُلْنَا"
+      ],
+      [
+       "زَارَ",
+       "زُرْتُ",
+       "زَارَتْ",
+       "زُرْنَا"
+      ],
+      [
+       "نَامَ",
+       "نِمْتُ",
+       "نَامَتْ",
+       "نِمْنَا"
+      ],
+      [
+       "ذَهَبَ (strong)",
+       "ذَهَبْتُ",
+       "ذَهَبَتْ",
+       "ذَهَبْنَا"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Traps.</b> Not كَانْتُ: the long ā is gone, كُنْتُ. Not كَانَ الْبَيْتُ كَبِيرٌ: after was you need the alif, كَبِيرًا. Say it once: كَانَ الطَّقْسُ حَارًّا has one was and nothing for is."
+    },
+    {
+     "t": "h",
+     "text": "In three voices"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "How was the trip?",
+       "كَيْفَ كَانَتِ الرِّحْلَةُ؟",
+       "كيف كانِت الرِّحْلة؟",
+       "الرِّحْلَة كانِت إزّاي؟"
+      ],
+      [
+       "It's really hot today",
+       "الْجَوُّ حَارٌّ جِدًّا الْيَوْمَ",
+       "الجَوّ شوب كْتير اليَوْم",
+       "الجَوّ حَرّ أوي النَّهارْدَه"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "We ـنَا, you all ـتُمْ, they ـُوا (the last alif is silent).",
+    "كُنْتُ, كُنْتَ, كُنْتِ, كَانَ, كَانَتْ, كُنَّا, كُنْتُمْ, كَانُوا.",
+    "After كَانَ the describing word takes ـًا: كَانَ الْبَيْتُ كَبِيرًا.",
+    "I had: كَانَ عِنْدِي.",
+    "A verb before its subject stays single: ذَهَبَ الْجِيرَانُ."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "help": "Look at the ending of the verb and of the describing word.",
+     "items": [
+      {
+       "q": "Which one means: the weather was hot?",
+       "options": [
+        "كَانَ الطَّقْسُ حَارٌّ",
+        "كَانَ الطَّقْسُ حَارًّا",
+        "كَانَتِ الطَّقْسُ حَارًّا",
+        "الطَّقْسُ حَارًّا"
+       ],
+       "answer": 1,
+       "why": "After كَانَ the describing word takes ـًا, and طَقْس is masculine."
+      },
+      {
+       "q": "Which one means: the neighbours came back?",
+       "options": [
+        "رَجَعُوا الْجِيرَانُ",
+        "رَجَعْنَا الْجِيرَانُ",
+        "رَجَعْتُمُ الْجِيرَانُ",
+        "رَجَعَ الْجِيرَانُ"
+       ],
+       "answer": 3,
+       "why": "Before its subject the verb stays single."
+      },
+      {
+       "q": "Who were in the garden?",
+       "x": "كُنَّا فِي الْحَدِيقَةِ.",
+       "options": [
+        "we",
+        "they",
+        "you all",
+        "she"
+       ],
+       "answer": 0,
+       "why": "كُنَّا is we were."
+      },
+      {
+       "q": "Nora says she was tired. Which one?",
+       "options": [
+        "كُنْتُ مُتْعَبًا",
+        "كَانْتُ مُتْعَبَةً",
+        "كُنْتُ مُتْعَبَةً",
+        "كَانَتْ أَنَا مُتْعَبَةً"
+       ],
+       "answer": 2,
+       "why": "I was is كُنْتُ, and Nora uses the feminine word."
+      },
+      {
+       "q": "Which one means: I had a question?",
+       "options": [
+        "كَانَ عِنْدِي سُؤَالٌ",
+        "كُنْتُ عِنْدِي سُؤَالٌ",
+        "كَانَ لَيْسَ سُؤَالٌ",
+        "كُنْتُ سُؤَالًا"
+       ],
+       "answer": 0,
+       "why": "I had is كَانَ عِنْدِي, and the thing keeps ـٌ."
+      },
+      {
+       "q": "What did they do?",
+       "x": "زَارُوا الْمَكَانَ.",
+       "options": [
+        "They left the place.",
+        "They found the place.",
+        "They looked for the place.",
+        "They visited the place."
+       ],
+       "answer": 3,
+       "why": "زَارَ is he visited, زَارُوا they visited."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Write one word. Marks are not needed, but an alif that is written counts.",
+     "items": [
+      {
+       "q": "___ إِلَى السَّلْطِ يَوْمَ الْجُمُعَةِ. (ذَهَبَ)",
+       "x": "ذَهَبْنَا",
+       "alts": [
+        "dhahabnā"
+       ],
+       "en": "We went to as-Salt on Friday.",
+       "why": "We is ـنَا.",
+       "tr": "dhahabnā"
+      },
+      {
+       "q": "الْجِيرَانُ ___ مَعًا. (رَجَعَ)",
+       "x": "رَجَعُوا",
+       "alts": [
+        "rajaʿū"
+       ],
+       "en": "The neighbours came back together.",
+       "why": "After its subject the verb is plural, with the silent alif.",
+       "tr": "rajaʿū"
+      },
+      {
+       "q": "كَانَتِ الرِّحْلَةُ ___. (جَمِيل)",
+       "x": "جَمِيلَةً",
+       "alts": [
+        "jamīla",
+        "jamilatan"
+       ],
+       "en": "The trip was beautiful.",
+       "why": "رِحْلَة is feminine, so the word has ة.",
+       "tr": "jamīla"
+      },
+      {
+       "q": "كَانَ الْمَكَانُ ___. (هَادِئ)",
+       "x": "هَادِئًا",
+       "alts": [
+        "hādiʾan"
+       ],
+       "en": "The place was quiet.",
+       "why": "After كَانَ the word takes ـًا, and the alif is written.",
+       "tr": "hādiʾan"
+      },
+      {
+       "q": "___ فِي الْمَدْرَسَةِ أَمْسِ. (كَانَ)",
+       "x": "كُنْتُ",
+       "alts": [
+        "kuntu"
+       ],
+       "en": "I was at school yesterday.",
+       "why": "The long ā shrinks: كُنْتُ.",
+       "tr": "kuntu"
+      },
+      {
+       "q": "___ مَدِينَةً قَدِيمَةً الْأُسْبُوعَ الْمَاضِيَ. (زَارَ)",
+       "x": "زُرْنَا",
+       "alts": [
+        "zurnā"
+       ],
+       "en": "We visited an old city last week.",
+       "why": "زَارَ shrinks to زُرْ before ـنَا.",
+       "tr": "zurnā"
+      },
+      {
+       "q": "هَلْ ___ مَعًا فِي الْبَيْتِ؟ (كَانَ)",
+       "x": "كُنْتُمْ",
+       "alts": [
+        "kuntum"
+       ],
+       "en": "Were you all at home together?",
+       "why": "You all is ـتُمْ, so كُنْتُمْ.",
+       "tr": "kuntum"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type the sentence. Remember the alif of ـًا.",
+     "items": [
+      {
+       "en": "The house was big.",
+       "x": "كَانَ الْبَيْتُ كَبِيرًا.",
+       "alts": [
+        "الْبَيْتُ كَانَ كَبِيرًا.",
+        "kāna l-baytu kabīran",
+        "kana l-bayt kabiran",
+        "kana al-bayt kabiran",
+        "al-baytu kana kabiran",
+        "al-bayt kana kabiran"
+       ],
+       "why": "After كَانَ: كَبِيرًا with an alif.",
+       "tr": "kāna l-baytu kabīran."
+      },
+      {
+       "en": "The trip was wonderful.",
+       "x": "كَانَتِ الرِّحْلَةُ رَائِعَةً.",
+       "alts": [
+        "الرِّحْلَةُ كَانَتْ رَائِعَةً.",
+        "kānati r-riḥlatu rāʾiʿa",
+        "kanati r-rihlatu raiatan",
+        "kanat ar-rihla raia",
+        "ar-rihlatu kanat raia",
+        "ar-rihlatu kanat raiatan",
+        "ar-rihla kanat raia"
+       ],
+       "why": "رِحْلَة is feminine: كَانَتْ and رَائِعَةً.",
+       "tr": "kānati r-riḥlatu rāʾiʿa."
+      },
+      {
+       "en": "We were tired.",
+       "x": "كُنَّا مُتْعَبِينَ.",
+       "alts": [
+        "نَحْنُ كُنَّا مُتْعَبِينَ.",
+        "كُنَّا مُتْعَبَاتٍ.",
+        "kunnā mutʿabīna",
+        "nahnu kunna mutabina",
+        "kunna mutabat",
+        "kunna mutabatin"
+       ],
+       "why": "More than one person: the plural after كَانَ is ـِينَ.",
+       "tr": "kunnā mutʿabīna."
+      },
+      {
+       "en": "I said good morning to Huda.",
+       "x": "قُلْتُ صَبَاحُ الْخَيْرِ لِهُدَى.",
+       "alts": [
+        "قُلْتُ لِهُدَى صَبَاحُ الْخَيْرِ.",
+        "قُلْتُ لِهُدَى: صَبَاحُ الْخَيْرِ.",
+        "qultu ṣabāḥu l-khayri li-Hudā",
+        "qultu sabah al-khayr li-huda",
+        "qultu li-huda sabahu l-khayr",
+        "qultu li-huda sabahu l-khayri",
+        "qultu li-huda sabah al-khayr"
+       ],
+       "why": "قَالَ becomes قُلْتُ, and to is لِ.",
+       "tr": "qultu ṣabāḥu l-khayri li-Hudā."
+      },
+      {
+       "en": "I had a question.",
+       "x": "كَانَ عِنْدِي سُؤَالٌ.",
+       "alts": [
+        "كَانَ لَدَيَّ سُؤَالٌ.",
+        "kāna ʿindī suʾāl",
+        "kana indi sualun",
+        "kana ladayya sual",
+        "kana ladayya sualun"
+       ],
+       "why": "I had is كَانَ عِنْدِي.",
+       "tr": "kāna ʿindī suʾāl."
+      },
+      {
+       "en": "They went to the station together.",
+       "x": "ذَهَبُوا إِلَى الْمَحَطَّةِ مَعًا.",
+       "alts": [
+        "ذَهَبُوا مَعًا إِلَى الْمَحَطَّةِ.",
+        "هُمْ ذَهَبُوا إِلَى الْمَحَطَّةِ مَعًا.",
+        "مَعًا ذَهَبُوا إِلَى الْمَحَطَّةِ.",
+        "dhahabū ilā l-maḥaṭṭati maʿan",
+        "dhahabu ila l-mahatta maan",
+        "dhahabu ila al-mahatta maan",
+        "dhahabu maan ila l-mahatta",
+        "dhahabu maan ila l-mahattati",
+        "dhahabu maan ila al-mahatta",
+        "hum dhahabu ila l-mahattati maan",
+        "hum dhahabu ila l-mahatta maan",
+        "hum dhahabu ila al-mahatta maan",
+        "maan dhahabu ila l-mahatta",
+        "maan dhahabu ila l-mahattati",
+        "maan dhahabu ila al-mahatta"
+       ],
+       "why": "They is ـُوا with a silent alif.",
+       "tr": "dhahabū ilā l-maḥaṭṭati maʿan."
+      },
+      {
+       "en": "The weather was hot yesterday.",
+       "x": "كَانَ الطَّقْسُ حَارًّا أَمْسِ.",
+       "alts": [
+        "أَمْسِ كَانَ الطَّقْسُ حَارًّا.",
+        "كَانَ الطَّقْسُ أَمْسِ حَارًّا.",
+        "كَانَ الْجَوُّ حَارًّا أَمْسِ.",
+        "الطَّقْسُ كَانَ حَارًّا أَمْسِ.",
+        "kāna ṭ-ṭaqsu ḥārran amsi",
+        "kana t-taqs harran amsi",
+        "kana at-taqs harran amsi",
+        "amsi kana t-taqsu harran",
+        "amsi kana t-taqs harran",
+        "amsi kana at-taqs harran",
+        "kana t-taqsu amsi harran",
+        "kana t-taqs amsi harran",
+        "kana at-taqs amsi harran",
+        "kana l-jawwu harran amsi",
+        "kana l-jaww harran amsi",
+        "kana al-jaww harran amsi",
+        "at-taqsu kana harran amsi",
+        "at-taqs kana harran amsi"
+       ],
+       "why": "طَقْس is masculine, and حَارّ takes ـًا.",
+       "tr": "kāna ṭ-ṭaqsu ḥārran amsi."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Find the pair",
+     "help": "Match each verb with its meaning.",
+     "items": [
+      {
+       "x": "كُنَّا",
+       "en": "we were",
+       "tr": "kunnā"
+      },
+      {
+       "x": "كَانُوا",
+       "en": "they were",
+       "tr": "kānū"
+      },
+      {
+       "x": "قُلْتُ",
+       "en": "I said",
+       "tr": "qultu"
+      },
+      {
+       "x": "زُرْنَا",
+       "en": "we visited",
+       "tr": "zurnā"
+      },
+      {
+       "x": "نِمْتُ",
+       "en": "I slept",
+       "tr": "nimtu"
+      },
+      {
+       "x": "ذَهَبُوا",
+       "en": "they went",
+       "tr": "dhahabū"
+      },
+      {
+       "x": "كُنْتُمْ",
+       "en": "you all were",
+       "tr": "kuntum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-3",
+   "title": "Because, before, after",
+   "canDo": "Give a reason and tell events in order.",
+   "intro": "A list of past verbs is not yet a story. In this lesson you learn the words that tie it together: why and because, so, when, after that, finally, suddenly. You will be able to say not only what happened but in what order and for what reason. The one that needs care is لِأَنَّ, because: it never stands straight before a verb.",
+   "words": [
+    {
+     "x": "لِمَاذَا",
+     "en": "why",
+     "tr": "limādhā"
+    },
+    {
+     "x": "لِأَنَّ",
+     "en": "because",
+     "tr": "li-anna"
+    },
+    {
+     "x": "لِذٰلِكَ",
+     "en": "so, therefore",
+     "tr": "li-dhālika"
+    },
+    {
+     "x": "عِنْدَمَا",
+     "en": "when (not a question)",
+     "tr": "ʿindamā"
+    },
+    {
+     "x": "بَعْدَ ذٰلِكَ",
+     "en": "after that",
+     "tr": "baʿda dhālika"
+    },
+    {
+     "x": "أَخِيرًا",
+     "en": "finally",
+     "tr": "akhīran"
+    },
+    {
+     "x": "فَجْأَةً",
+     "en": "suddenly",
+     "tr": "fajʾatan"
+    },
+    {
+     "x": "مُنْذُ",
+     "en": "since, for",
+     "tr": "mundhu"
+    },
+    {
+     "x": "وَقَعَ، يَقَعُ",
+     "en": "to fall",
+     "tr": "waqaʿa, yaqaʿu"
+    },
+    {
+     "x": "عَاشَ، يَعِيشُ",
+     "en": "to live (be alive)",
+     "tr": "ʿāsha, yaʿīshu"
+    },
+    {
+     "x": "كُلّ شَيْء",
+     "en": "everything",
+     "tr": "kull shayʾ"
+    },
+    {
+     "x": "أَوَّل",
+     "en": "first",
+     "tr": "awwal"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Why? Because"
+    },
+    {
+     "t": "p",
+     "html": "لِمَاذَا asks why. The answer starts with لِأَنَّ, which must be followed by a person: a name, or an ending. The endings are nearly the ones you know from أَعْرِفُهُ."
+    },
+    {
+     "t": "table",
+     "head": [
+      "because...",
+      "Arabic",
+      "Said"
+     ],
+     "rows": [
+      [
+       "because I",
+       "لِأَنَّنِي",
+       "li-annanī"
+      ],
+      [
+       "because you (man, woman)",
+       "لِأَنَّكَ / لِأَنَّكِ",
+       "li-annaka / li-annaki"
+      ],
+      [
+       "because he",
+       "لِأَنَّهُ",
+       "li-annahu"
+      ],
+      [
+       "because she",
+       "لِأَنَّهَا",
+       "li-annahā"
+      ],
+      [
+       "because we",
+       "لِأَنَّنَا",
+       "li-annanā"
+      ],
+      [
+       "because they",
+       "لِأَنَّهُمْ",
+       "li-annahum"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "لِمَاذَا ضَحِكْتَ؟",
+       "en": "Why did you laugh? (to a man)",
+       "tr": "limādhā ḍaḥikta?"
+      },
+      {
+       "x": "ضَحِكْتُ لِأَنَّنِي سَعِيدٌ.",
+       "en": "I laughed because I am happy. (a man)",
+       "tr": "ḍaḥiktu li-annanī saʿīd."
+      },
+      {
+       "x": "نَامَ لِأَنَّهُ كَانَ مُتْعَبًا.",
+       "en": "He slept because he was tired.",
+       "tr": "nāma li-annahu kāna mutʿaban."
+      },
+      {
+       "x": "ضَحِكَتْ سَلْمَى لِأَنَّ سَامِي نَامَ.",
+       "en": "Salma laughed because Sami slept.",
+       "tr": "ḍaḥikat Salmā li-anna Sāmī nāma."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "لِذٰلِكَ looks the other way, from the reason to the result: كَانَ مُتْعَبًا، لِذٰلِكَ نَامَ, he was tired, so he slept."
+    },
+    {
+     "t": "h",
+     "text": "When, without a question"
+    },
+    {
+     "t": "p",
+     "html": "مَتَى only asks. In the middle of a story, when is عِنْدَمَا with a past verb."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "عِنْدَمَا وَصَلْنَا، كَانَ الْبَابُ مَفْتُوحًا.",
+       "en": "When we arrived, the door was open.",
+       "tr": "ʿindamā waṣalnā, kāna l-bābu maftūḥan."
+      },
+      {
+       "x": "مَتَى وَصَلْتُمْ؟",
+       "en": "When did you arrive? (to a group)",
+       "tr": "matā waṣaltum?"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Telling it in order"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Step",
+      "Arabic",
+      "Said"
+     ],
+     "rows": [
+      [
+       "first",
+       "أَوَّلًا",
+       "awwalan"
+      ],
+      [
+       "then",
+       "ثُمَّ",
+       "thumma"
+      ],
+      [
+       "after that",
+       "بَعْدَ ذٰلِكَ",
+       "baʿda dhālika"
+      ],
+      [
+       "suddenly",
+       "فَجْأَةً",
+       "fajʾatan"
+      ],
+      [
+       "finally",
+       "أَخِيرًا",
+       "akhīran"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "أَوَّلًا أَكَلْنَا، ثُمَّ شَرِبْنَا الشَّايَ.",
+       "en": "First we ate, then we drank tea.",
+       "tr": "awwalan akalnā, thumma sharibnā sh-shāy."
+      },
+      {
+       "x": "فَجْأَةً سَمِعْنَا صَوْتًا.",
+       "en": "Suddenly we heard a sound.",
+       "tr": "fajʾatan samiʿnā ṣawtan."
+      },
+      {
+       "x": "أَخِيرًا رَجَعَ كُلُّ النَّاسِ.",
+       "en": "Finally everyone came back.",
+       "tr": "akhīran rajaʿa kullu n-nās."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ago and since"
+    },
+    {
+     "t": "p",
+     "html": "قَبْلَ سَنَةٍ is a year ago: the thing is over. مُنْذُ سَنَةٍ is for a year now: the thing still goes on, so Arabic uses the present where English says have lived."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "وَقَعَ مُوسَى قَبْلَ سَنَتَيْنِ.",
+       "en": "Musa fell two years ago.",
+       "tr": "waqaʿa Mūsā qabla sanatayni."
+      },
+      {
+       "x": "يَسْكُنُ فِي السَّلْطِ مُنْذُ سَنَتَيْنِ.",
+       "en": "He has lived in as-Salt for two years.",
+       "tr": "yaskunu fī s-Salṭi mundhu sanatayni."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Traps.</b> Not لِأَنَّ ذَهَبْتُ but لِأَنَّنِي ذَهَبْتُ. Not لِأَنَّ أَنَا: the ending is already I. After بَعْدَ and قَبْلَ you put a noun or ذٰلِكَ, not a verb: بَعْدَ الدَّرْسِ, after the lesson."
+    },
+    {
+     "t": "h",
+     "text": "In three voices"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "Why?",
+       "لِمَاذَا؟",
+       "لَيْش؟",
+       "لِيه؟"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "لِأَنَّ needs a person after it: لِأَنَّنِي, لِأَنَّهُ, لِأَنَّ سَامِي.",
+    "لِأَنَّ gives the reason, لِذٰلِكَ gives the result.",
+    "مَتَى asks; عِنْدَمَا is when inside a story.",
+    "قَبْلَ سَنَةٍ a year ago; مُنْذُ سَنَةٍ for a year now, with the present."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Reason, result or time?",
+     "help": "Pick the word or sentence that fits.",
+     "items": [
+      {
+       "q": "Which one means: because I was tired? (a man)",
+       "options": [
+        "لِأَنَّ كُنْتُ مُتْعَبًا",
+        "لِأَنَّ أَنَا كُنْتُ مُتْعَبًا",
+        "لِأَنَّنِي كُنْتُ مُتْعَبًا",
+        "لِأَنَّهُ كُنْتُ مُتْعَبًا"
+       ],
+       "answer": 2,
+       "why": "لِأَنَّ takes the ending ـنِي for I, and never stands straight before the verb."
+      },
+      {
+       "q": "كَانَ الطَّقْسُ حَارًّا، ___ ذَهَبْنَا إِلَى الْبَحْرِ.",
+       "options": [
+        "لِأَنَّ",
+        "لِذٰلِكَ",
+        "لِمَاذَا",
+        "مَتَى"
+       ],
+       "answer": 1,
+       "why": "The heat is the reason and the sea is the result, so لِذٰلِكَ."
+      },
+      {
+       "q": "___ دَخَلْنَا، ضَحِكَ سَامِي.",
+       "options": [
+        "عِنْدَمَا",
+        "مَتَى",
+        "لِذٰلِكَ",
+        "لِأَنَّ"
+       ],
+       "answer": 0,
+       "why": "Not a question, so when is عِنْدَمَا."
+      },
+      {
+       "q": "Which one still goes on?",
+       "options": [
+        "سَكَنَ هُنَا قَبْلَ سَنَةٍ",
+        "زَارَ عَمَّانَ أَمْسِ",
+        "رَجَعَ بَعْدَ سَنَةٍ",
+        "يَسْكُنُ هُنَا مُنْذُ سَنَةٍ"
+       ],
+       "answer": 3,
+       "why": "مُنْذُ with the present is for a year, until now."
+      },
+      {
+       "q": "Which word says it was a surprise?",
+       "options": [
+        "أَخِيرًا",
+        "عَادَةً",
+        "فَجْأَةً",
+        "أَوَّلًا"
+       ],
+       "answer": 2,
+       "why": "فَجْأَةً is suddenly."
+      },
+      {
+       "q": "Which one means: two years ago?",
+       "options": [
+        "قَبْلَ سَنَتَيْنِ",
+        "مُنْذُ السَّنَةِ",
+        "بَعْدَ سَنَتَيْنِ",
+        "فِي سَنَتَيْنِ"
+       ],
+       "answer": 0,
+       "why": "قَبْلَ with a length of time is ago, and سَنَتَيْنِ is two years."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "One word each. Use the English.",
+     "items": [
+      {
+       "q": "ضَحِكْتُ ___ سَمِعْتُ صَوْتَهُ. (لِأَنَّ + أَنَا)",
+       "x": "لِأَنَّنِي",
+       "alts": [
+        "لِأَنِّي",
+        "li-annanī",
+        "li-anni"
+       ],
+       "en": "I laughed because I heard his voice.",
+       "why": "Because I is لِأَنَّنِي.",
+       "tr": "li-annanī"
+      },
+      {
+       "q": "لَا يَعْمَلُ الْيَوْمَ ___ مُتْعَبٌ. (لِأَنَّ + هُوَ)",
+       "x": "لِأَنَّهُ",
+       "alts": [
+        "li-annahu"
+       ],
+       "en": "He is not working today because he is tired.",
+       "why": "Because he is لِأَنَّهُ.",
+       "tr": "li-annahu"
+      },
+      {
+       "q": "كَانَتِ الْحَافِلَةُ قَدِيمَةً، ___ رَكِبْنَا سَيَّارَةً.",
+       "x": "لِذٰلِكَ",
+       "alts": [
+        "وَلِذٰلِكَ",
+        "لِهٰذَا",
+        "li-dhālika",
+        "wa li-dhalika",
+        "li-hadha"
+       ],
+       "en": "The bus was old, so we got in a car.",
+       "why": "The second part is the result: لِذٰلِكَ.",
+       "tr": "li-dhālika"
+      },
+      {
+       "q": "___ رَأَيْتُ الْمَكَانَ، قُلْتُ: رَائِعٌ!",
+       "x": "عِنْدَمَا",
+       "alts": [
+        "حِينَ",
+        "لَمَّا",
+        "ʿindamā",
+        "hina",
+        "lamma"
+       ],
+       "en": "When I saw the place, I said: wonderful!",
+       "why": "When inside a story is عِنْدَمَا.",
+       "tr": "ʿindamā"
+      },
+      {
+       "q": "يَسْكُنُ هُنَا ___ سَنَةٍ.",
+       "x": "مُنْذُ",
+       "alts": [
+        "mundhu"
+       ],
+       "en": "He has lived here for a year.",
+       "why": "It still goes on, so مُنْذُ.",
+       "tr": "mundhu"
+      },
+      {
+       "q": "أَكَلْنَا، وَبَعْدَ ___ لَعِبْنَا الشِّطْرَنْجَ.",
+       "x": "ذٰلِكَ",
+       "alts": [
+        "dhālika"
+       ],
+       "en": "We ate, and after that we played chess.",
+       "why": "After that is بَعْدَ ذٰلِكَ.",
+       "tr": "dhālika"
+      },
+      {
+       "q": "___ ذَهَبْتَ إِلَى السَّلْطِ؟",
+       "x": "لِمَاذَا",
+       "alts": [
+        "limādhā"
+       ],
+       "en": "Why did you go to as-Salt? (to a man)",
+       "why": "Why is لِمَاذَا.",
+       "tr": "limādhā"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "Why did you laugh? (to a woman)",
+       "x": "لِمَاذَا ضَحِكْتِ؟",
+       "alts": [
+        "limādhā ḍaḥikti"
+       ],
+       "why": "Why is لِمَاذَا, then the past verb.",
+       "tr": "limādhā ḍaḥikti?"
+      },
+      {
+       "en": "I slept because I was tired. (a man)",
+       "x": "نِمْتُ لِأَنَّنِي كُنْتُ مُتْعَبًا.",
+       "alts": [
+        "نِمْتُ لِأَنِّي كُنْتُ مُتْعَبًا.",
+        "nimtu li-annanī kuntu mutʿaban",
+        "nimtu li-anni kuntu mutaban"
+       ],
+       "why": "لِأَنَّ takes the ending for I.",
+       "tr": "nimtu li-annanī kuntu mutʿaban."
+      },
+      {
+       "en": "When we arrived, we saw the sea.",
+       "x": "عِنْدَمَا وَصَلْنَا، رَأَيْنَا الْبَحْرَ.",
+       "alts": [
+        "رَأَيْنَا الْبَحْرَ عِنْدَمَا وَصَلْنَا.",
+        "حِينَ وَصَلْنَا، رَأَيْنَا الْبَحْرَ.",
+        "لَمَّا وَصَلْنَا، رَأَيْنَا الْبَحْرَ.",
+        "ʿindamā waṣalnā raʾaynā l-baḥr",
+        "indama wasalna raayna l-bahra",
+        "indama wasalna raayna al-bahr",
+        "raayna l-bahra indama wasalna",
+        "raayna l-bahr indama wasalna",
+        "raayna al-bahr indama wasalna",
+        "hina wasalna raayna l-bahr",
+        "hina wasalna raayna l-bahra",
+        "hina wasalna raayna al-bahr",
+        "lamma wasalna raayna l-bahr",
+        "lamma wasalna raayna l-bahra",
+        "lamma wasalna raayna al-bahr"
+       ],
+       "why": "When inside a story is عِنْدَمَا.",
+       "tr": "ʿindamā waṣalnā, raʾaynā l-baḥr."
+      },
+      {
+       "en": "After that we went back to Amman.",
+       "x": "بَعْدَ ذٰلِكَ رَجَعْنَا إِلَى عَمَّانَ.",
+       "alts": [
+        "رَجَعْنَا إِلَى عَمَّانَ بَعْدَ ذٰلِكَ.",
+        "رَجَعْنَا بَعْدَ ذٰلِكَ إِلَى عَمَّانَ.",
+        "baʿda dhālika rajaʿnā ilā ʿAmmān",
+        "bada dhalika rajana ila ammana",
+        "rajana ila ammana bada dhalika",
+        "rajana ila amman bada dhalika",
+        "rajana bada dhalika ila amman",
+        "rajana bada dhalika ila ammana"
+       ],
+       "why": "After that is بَعْدَ ذٰلِكَ.",
+       "tr": "baʿda dhālika rajaʿnā ilā ʿAmmān."
+      },
+      {
+       "en": "Musa fell two years ago.",
+       "x": "وَقَعَ مُوسَى قَبْلَ سَنَتَيْنِ.",
+       "alts": [
+        "مُوسَى وَقَعَ قَبْلَ سَنَتَيْنِ.",
+        "قَبْلَ سَنَتَيْنِ وَقَعَ مُوسَى.",
+        "وَقَعَ مُوسَى مُنْذُ سَنَتَيْنِ.",
+        "وَقَعَ مُوسَى قَبْلَ عَامَيْنِ.",
+        "waqaʿa Mūsā qabla sanatayni",
+        "musa waqaa qabla sanatayni",
+        "qabla sanatayni waqaa musa",
+        "waqaa musa mundhu sanatayni",
+        "waqaa musa qabla amayni"
+       ],
+       "why": "Ago is قَبْلَ, two years is سَنَتَيْنِ.",
+       "tr": "waqaʿa Mūsā qabla sanatayni."
+      },
+      {
+       "en": "Everything was beautiful.",
+       "x": "كَانَ كُلُّ شَيْءٍ جَمِيلًا.",
+       "alts": [
+        "كُلُّ شَيْءٍ كَانَ جَمِيلًا.",
+        "kāna kullu shayʾin jamīlan",
+        "kana kull shay jamilan",
+        "kullu shayin kana jamilan",
+        "kull shay kana jamilan"
+       ],
+       "why": "كُلُّ شَيْءٍ is masculine: كَانَ ... جَمِيلًا.",
+       "tr": "kāna kullu shayʾin jamīlan."
+      },
+      {
+       "en": "Suddenly we heard a sound.",
+       "x": "فَجْأَةً سَمِعْنَا صَوْتًا.",
+       "alts": [
+        "سَمِعْنَا صَوْتًا فَجْأَةً.",
+        "سَمِعْنَا فَجْأَةً صَوْتًا.",
+        "fajʾatan samiʿnā ṣawtan",
+        "faja samina sawtan",
+        "samina sawtan fajatan",
+        "samina sawtan faja",
+        "samina fajatan sawtan",
+        "samina faja sawtan"
+       ],
+       "why": "The object takes ـًا, with its alif.",
+       "tr": "fajʾatan samiʿnā ṣawtan."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "Say it your way",
+     "help": "Write your own answer and read the model.",
+     "items": [
+      {
+       "prompt": "Write three sentences about something you did last week, one after the other. Use ثُمَّ and لِأَنَّ with an ending.",
+       "checks": [
+        {
+         "label": "at least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "uses ثُمَّ",
+         "type": "contains",
+         "any": [
+          "ثُمَّ",
+          "وَثُمَّ",
+          "thumma"
+         ]
+        },
+        {
+         "label": "uses لِأَنَّ with a person",
+         "type": "regex",
+         "pattern": "ل[ً-ْ]*أ[ً-ْ]*ن|(^|\\s)li[-ʾ']?ann",
+         "flags": ""
+        }
+       ],
+       "model": "يَوْمَ السَّبْتِ ذَهَبْتُ إِلَى الْمَكْتَبَةِ. وَجَدْتُ كِتَابًا جَمِيلًا، ثُمَّ جَلَسْتُ فِي الْمَقْهَى. رَجَعْتُ مَسَاءً لِأَنَّنِي كُنْتُ مُتْعَبًا."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-10-story",
+   "title": "In the garden",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "كَتَبَتْ نُورَا فِي دَفْتَرِهَا:",
+      "en": "Nora wrote in her notebook:",
+      "tr": "katabat Nūrā fī daftarihā:"
+     },
+     {
+      "x": "أَمْسِ ذَهَبْنَا إِلَى السَّلْطِ: سَلْمَى وَسَامِي وَأَنَا.",
+      "en": "Yesterday we went to as-Salt: Salma, Sami and I.",
+      "tr": "amsi dhahabnā ilā s-Salṭ: Salmā wa Sāmī wa anā."
+     },
+     {
+      "x": "رَكِبْنَا الْحَافِلَةَ فِي السَّاعَةِ الثَّامِنَةِ.",
+      "en": "We got on the bus at eight o'clock.",
+      "tr": "rakibnā l-ḥāfilata fī s-sāʿati th-thāmina."
+     },
+     {
+      "x": "كَانَ الطَّرِيقُ طَوِيلًا، وَكَانَ الطَّقْسُ رَائِعًا.",
+      "en": "The road was long, and the weather was wonderful.",
+      "tr": "kāna ṭ-ṭarīqu ṭawīlan, wa kāna ṭ-ṭaqsu rāʾiʿan."
+     },
+     {
+      "x": "ضَحِكَتْ سَلْمَى لِأَنَّ سَامِي نَامَ فِي الْحَافِلَةِ.",
+      "en": "Salma laughed because Sami slept on the bus.",
+      "tr": "ḍaḥikat Salmā li-anna Sāmī nāma fī l-ḥāfila."
+     },
+     {
+      "x": "أَخِيرًا رَأَيْنَا الْمَدِينَةَ: كَانَتِ الْبُيُوتُ قَدِيمَةً وَصَفْرَاءَ وَجَمِيلَةً.",
+      "en": "Finally we saw the town: the houses were old, yellow and beautiful.",
+      "tr": "akhīran raʾaynā l-madīna: kānati l-buyūtu qadīmatan wa ṣafrāʾa wa jamīla."
+     }
+    ],
+    [
+     {
+      "x": "بَحَثْنَا عَنِ الْعُنْوَانِ، وَوَجَدْنَا الْبَيْتَ بِجَانِبِ الْمَدْرَسَةِ.",
+      "en": "We looked for the address, and found the house next to the school.",
+      "tr": "baḥathnā ʿani l-ʿunwān, wa wajadnā l-bayta bi-jānibi l-madrasa."
+     },
+     {
+      "x": "كَانَ الْبَابُ أَزْرَقَ وَقَدِيمًا.",
+      "en": "The door was blue and old.",
+      "tr": "kāna l-bābu azraqa wa qadīman."
+     },
+     {
+      "x": "فَتَحَتِ الْبَابَ سَيِّدَةٌ كَبِيرَةٌ.",
+      "en": "An elderly lady opened the door.",
+      "tr": "fataḥati l-bāba sayyidatun kabīra."
+     },
+     {
+      "x": "صَبَاحُ الْخَيْرِ، هَلْ أَنْتِ السَّيِّدَةُ لَيْلَى؟",
+      "en": "Good morning, are you Mrs Layla?",
+      "s": "Nora",
+      "tr": "ṣabāḥu l-khayr, hal anti s-sayyidatu Laylā?"
+     },
+     {
+      "x": "نَعَمْ، أَنَا لَيْلَى.",
+      "en": "Yes, I am Layla.",
+      "s": "Layla",
+      "tr": "naʿam, anā Laylā."
+     },
+     {
+      "x": "ثُمَّ رَأَتِ الْبِطَاقَاتِ فِي يَدِي، وَلَمْ تَقُلْ شَيْئًا.",
+      "en": "Then she saw the cards in my hand, and said nothing.",
+      "tr": "thumma raʾati l-biṭāqāti fī yadī, wa lam taqul shayʾan."
+     },
+     {
+      "x": "بَعْدَ ذٰلِكَ دَخَلَتْ وَقَالَتْ:",
+      "en": "After that she went in and said:",
+      "tr": "baʿda dhālika dakhalat wa qālat:"
+     },
+     {
+      "x": "يَا مُوسَى! جَاءَ بَرِيدٌ لَكَ.",
+      "en": "Musa! There is post for you.",
+      "s": "Layla",
+      "tr": "yā Mūsā! jāʾa barīdun laka."
+     }
+    ],
+    [
+     {
+      "x": "كَانَ مُوسَى فِي الْحَدِيقَةِ، وَكَانَ مَعَهُ قَلَمٌ وَدَفْتَرٌ صَغِيرٌ.",
+      "en": "Musa was in the garden, and he had a pen and a small notebook with him.",
+      "tr": "kāna Mūsā fī l-ḥadīqa, wa kāna maʿahu qalamun wa daftarun ṣaghīr."
+     },
+     {
+      "x": "أَهْلًا وَسَهْلًا! عِنْدَنَا شَايٌ وَفَاكِهَةٌ.",
+      "en": "Welcome! We have tea and fruit.",
+      "s": "Musa",
+      "tr": "ahlan wa sahlan! ʿindanā shāyun wa fākiha."
+     },
+     {
+      "x": "جَلَسْنَا مَعًا، وَشَرِبْنَا الشَّايَ.",
+      "en": "We sat together and drank tea.",
+      "tr": "jalasnā maʿan, wa sharibnā sh-shāy."
+     },
+     {
+      "x": "لِمَاذَا جِئْتَ إِلَى السَّلْطِ يَا أُسْتَاذُ مُوسَى؟",
+      "en": "Why did you come to as-Salt, Mr Musa?",
+      "s": "Sami",
+      "tr": "limādhā jiʾta ilā s-Salṭi yā ustādhu Mūsā?"
+     },
+     {
+      "x": "قَبْلَ سَنَتَيْنِ وَقَعْتُ عَلَى سُلَّمِ الْبِنَايَةِ.",
+      "en": "Two years ago I fell on the stairs of the building.",
+      "s": "Musa",
+      "tr": "qabla sanatayni waqaʿtu ʿalā sullami l-bināya."
+     },
+     {
+      "x": "غُرْفَتِي كَانَتْ عَلَى السَّطْحِ، وَأَنَا لَا أَسْتَطِيعُ أَنْ أَصْعَدَ إِلَى هُنَاكَ.",
+      "en": "My room was on the roof, and I cannot go up there.",
+      "s": "Musa",
+      "tr": "ghurfatī kānat ʿalā s-saṭḥ, wa anā lā astaṭīʿu an aṣʿada ilā hunāka."
+     },
+     {
+      "x": "لِذٰلِكَ أَسْكُنُ الْآنَ مَعَ أُخْتِي.",
+      "en": "So now I live with my sister.",
+      "s": "Musa",
+      "tr": "li-dhālika askunu l-āna maʿa ukhtī."
+     }
+    ],
+    [
+     {
+      "x": "أَكَلَتْ سَلْمَى تُفَّاحًا، وَنَظَرَتْ إِلَى سَامِي.",
+      "en": "Salma ate apples, and looked at Sami.",
+      "tr": "akalat Salmā tuffāḥan, wa naẓarat ilā Sāmī."
+     },
+     {
+      "x": "بَعْدَ دَقِيقَةٍ فَتَحْتُ الْحَقِيبَةَ.",
+      "en": "After a minute I opened the bag.",
+      "tr": "baʿda daqīqatin fataḥtu l-ḥaqība."
+     },
+     {
+      "x": "عِنْدَمَا رَأَى مُوسَى الْبِطَاقَةَ الْأُولَى، ضَحِكَ.",
+      "en": "When Musa saw the first card, he laughed.",
+      "tr": "ʿindamā raʾā Mūsā l-biṭāqata l-ūlā, ḍaḥika."
+     },
+     {
+      "x": "هَاءٌ أَرْبَعَةٌ! هٰذَا رَمْزِي!",
+      "en": "H four! This is Ramzi!",
+      "s": "Musa",
+      "tr": "hāʾun arbaʿa! hādhā Ramzī!"
+     },
+     {
+      "x": "سَأَلَتْ سَلْمَى: مَنْ رَمْزِي؟",
+      "en": "Salma asked: who is Ramzi?",
+      "tr": "saʾalat Salmā: man Ramzī?"
+     },
+     {
+      "x": "صَدِيقِي مِنَ الْإِسْكَنْدَرِيَّةِ، صَدِيقِي مُنْذُ خَمْسِينَ سَنَةً.",
+      "en": "My friend from Alexandria, my friend for fifty years.",
+      "s": "Musa",
+      "tr": "ṣadīqī mina l-Iskandariyya, ṣadīqī mundhu khamsīna sana."
+     },
+     {
+      "x": "وَقَرَأَ مُوسَى الْبِطَاقَاتِ، بِطَاقَةً بَعْدَ بِطَاقَةٍ.",
+      "en": "And Musa read the cards, card after card.",
+      "tr": "wa qaraʾa Mūsā l-biṭāqāt, biṭāqatan baʿda biṭāqa."
+     },
+     {
+      "x": "ثُمَّ كَانَ هَادِئًا، وَنَظَرَ إِلَى الْبَحْرِ فِي الصُّورَةِ وَقْتًا طَوِيلًا.",
+      "en": "Then he was quiet, and he looked at the sea in the picture for a long time.",
+      "tr": "thumma kāna hādiʾan, wa naẓara ilā l-baḥri fī ṣ-ṣūrati waqtan ṭawīlan."
+     },
+     {
+      "x": "رَمْزِي، لِمَاذَا بَدَأْتَ مِنَ الْبِدَايَةِ؟",
+      "en": "Ramzi, why did you begin from the beginning?",
+      "s": "Musa",
+      "tr": "Ramzī, limādhā badaʾta mina l-bidāya?"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "يَد",
+     "en": "hand"
+    },
+    {
+     "x": "سَيِّدَةٌ كَبِيرَةٌ",
+     "en": "an elderly lady (said of people, كَبِير can be old)"
+    },
+    {
+     "x": "لَمْ تَقُلْ شَيْئًا",
+     "en": "she said nothing (the form لَمْ comes in chapter 11)"
+    },
+    {
+     "x": "لَكَ",
+     "en": "for you (to a man)"
+    },
+    {
+     "x": "صَعِدَ، يَصْعَدُ",
+     "en": "to go up"
+    },
+    {
+     "x": "هـ ٤ (هَاءٌ أَرْبَعَةٌ)",
+     "en": "the letter h and the number 4, a square on the chessboard"
+    },
+    {
+     "x": "خَمْسِينَ سَنَةً",
+     "en": "for fifty years (the tens are followed by one year, in the singular)"
+    },
+    {
+     "x": "وَقْتًا طَوِيلًا",
+     "en": "for a long time"
+    },
+    {
+     "x": "الْبِدَايَة",
+     "en": "the beginning"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Salma laugh on the bus?",
+     "options": [
+      "Sami told her a story",
+      "Sami was asleep",
+      "The bus was too slow",
+      "She saw a yellow house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Layla do when she saw the cards?",
+     "options": [
+      "She asked for the address",
+      "She laughed at them",
+      "She took them from Nora",
+      "She was silent at first"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Why does Musa live with his sister?",
+     "options": [
+      "He cannot climb to his old room",
+      "He does not like Amman",
+      "He found work in as-Salt",
+      "He lost the key of his room"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Musa know who sent the first card?",
+     "options": [
+      "From the name on it",
+      "From the voice of Salma",
+      "From the letter and number",
+      "From the photo on the wall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What puzzles Musa at the end?",
+     "options": [
+      "That the cards have the sea on them",
+      "That Ramzi started over again",
+      "That Nora speaks Arabic",
+      "That the cards came to as-Salt"
+     ],
+     "answer": 1
+    }
+   ],
+   "recap": "Nora, Sami and Salma find Musa in as-Salt. He moved there after a fall, and he knows at once who sends the cards: Ramzi."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-10-t1",
+   "title": "A postcard from as-Salt",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "مَرْحَبًا يَا جَدَّتِي.",
+      "en": "Hello, Grandmother.",
+      "tr": "marḥaban yā jaddatī."
+     },
+     {
+      "x": "أَنَا فِي السَّلْطِ مَعَ نُورَا وَسَامِي.",
+      "en": "I am in as-Salt with Nora and Sami.",
+      "tr": "anā fī s-Salṭi maʿa Nūrā wa Sāmī."
+     },
+     {
+      "x": "وَصَلْنَا فِي السَّاعَةِ الْعَاشِرَةِ، وَكَانَ الطَّقْسُ حَارًّا.",
+      "en": "We arrived at ten o'clock, and the weather was hot.",
+      "tr": "waṣalnā fī s-sāʿati l-ʿāshira, wa kāna ṭ-ṭaqsu ḥārran."
+     },
+     {
+      "x": "فِي الْحَافِلَةِ جَلَسْتُ بِجَانِبِ النَّافِذَةِ وَقَرَأْتُ كِتَابًا.",
+      "en": "On the bus I sat next to the window and read a book.",
+      "tr": "fī l-ḥāfilati jalastu bi-jānibi n-nāfidhati wa qaraʾtu kitāban."
+     }
+    ],
+    [
+     {
+      "x": "الْمَدِينَةُ أَصْغَرُ مِنْ عَمَّانَ، لٰكِنْ شَوَارِعُهَا جَمِيلَةٌ جِدًّا.",
+      "en": "The town is smaller than Amman, but its streets are very beautiful.",
+      "tr": "al-madīnatu aṣgharu min ʿAmmān, lākin shawāriʿuhā jamīlatun jiddan."
+     },
+     {
+      "x": "أَكَلْنَا خُبْزًا وَجُبْنًا فِي حَدِيقَةِ لَيْلَى، وَشَرِبْتُ عَصِيرًا لَذِيذًا.",
+      "en": "We ate bread and cheese in Layla's garden, and I drank a delicious juice.",
+      "tr": "akalnā khubzan wa jubnan fī ḥadīqati Laylā, wa sharibtu ʿaṣīran ladhīdhan."
+     }
+    ],
+    [
+     {
+      "x": "بَعْدَ ذٰلِكَ لَعِبْتُ الشِّطْرَنْجَ مَعَ الْأُسْتَاذِ مُوسَى مَرَّتَيْنِ.",
+      "en": "After that I played chess with Mr Musa twice.",
+      "tr": "baʿda dhālika laʿibtu sh-shiṭranja maʿa l-ustādhi Mūsā marratayni."
+     },
+     {
+      "x": "اللُّعْبَةُ الْأُولَى كَانَتْ قَصِيرَةً، لِأَنَّهُ لَاعِبٌ رَائِعٌ.",
+      "en": "The first game was short, because he is a wonderful player.",
+      "tr": "al-luʿbatu l-ūlā kānat qaṣīra, li-annahu lāʿibun rāʾiʿ."
+     },
+     {
+      "x": "اللُّعْبَةُ الثَّانِيَةُ كَانَتْ طَوِيلَةً جِدًّا.",
+      "en": "The second game was very long.",
+      "tr": "al-luʿbatu th-thāniyatu kānat ṭawīlatan jiddan."
+     },
+     {
+      "x": "أَخِيرًا ضَحِكَ وَقَالَ: أَنْتِ أَحْسَنُ مِنْ سَامِي!",
+      "en": "Finally he laughed and said: you are better than Sami!",
+      "tr": "akhīran ḍaḥika wa qāla: anti aḥsanu min Sāmī!"
+     },
+     {
+      "x": "سَامِي ضَحِكَ أَيْضًا، لٰكِنْ بَعْدَ دَقِيقَةٍ.",
+      "en": "Sami laughed too, but after a minute.",
+      "tr": "Sāmī ḍaḥika ayḍan, lākin baʿda daqīqa."
+     }
+    ],
+    [
+     {
+      "x": "سَنَرْجِعُ فِي الْمَسَاءِ.",
+      "en": "We will come back in the evening.",
+      "tr": "sa-narjiʿu fī l-masāʾ."
+     },
+     {
+      "x": "مَعَ السَّلَامَةِ، سَلْمَى.",
+      "en": "Goodbye, Salma.",
+      "tr": "maʿa s-salāma, Salmā."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "يَا جَدَّتِي",
+     "en": "Grandmother (speaking to her)"
+    },
+    {
+     "x": "الْأُولَى",
+     "en": "the first (f)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did Salma do on the bus?",
+     "options": [
+      "She played chess",
+      "She read",
+      "She slept",
+      "She wrote the card"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why was the first game short?",
+     "options": [
+      "Musa plays very well",
+      "Musa was tired",
+      "Salma was hungry",
+      "The weather was hot"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Sami take what Musa says?",
+     "options": [
+      "He is angry and goes out",
+      "He does not hear it",
+      "He needs a moment, then laughs",
+      "He asks for another game"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "a1-10-t2",
+   "title": "Musa, map maker",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "مُوسَى رَجُلٌ مِنَ السَّلْطِ، وَعُمْرُهُ ثَلَاثَةٌ وَسَبْعُونَ عَامًا.",
+      "en": "Musa is a man from as-Salt, and he is seventy three years old.",
+      "tr": "Mūsā rajulun mina s-Salṭ, wa ʿumruhu thalāthatun wa sabʿūna ʿāman."
+     },
+     {
+      "x": "عِنْدَمَا كَانَ شَابًّا، سَافَرَ إِلَى مِصْرَ وَدَرَسَ فِي جَامِعَةِ الْإِسْكَنْدَرِيَّةِ.",
+      "en": "When he was a young man, he travelled to Egypt and studied at the University of Alexandria.",
+      "tr": "ʿindamā kāna shābban, sāfara ilā Miṣra wa darasa fī jāmiʿati l-Iskandariyya."
+     },
+     {
+      "x": "كَانَ رَمْزِي صَدِيقَهُ هُنَاكَ.",
+      "en": "Ramzi was his friend there.",
+      "tr": "kāna Ramzī ṣadīqahu hunāka."
+     }
+    ],
+    [
+     {
+      "x": "بَعْدَ الْجَامِعَةِ رَجَعَ مُوسَى إِلَى عَمَّانَ، لِأَنَّهُ وَجَدَ عَمَلًا فِي مَكْتَبٍ كَبِيرٍ.",
+      "en": "After university Musa came back to Amman, because he found work in a big office.",
+      "tr": "baʿda l-jāmiʿati rajaʿa Mūsā ilā ʿAmmān, li-annahu wajada ʿamalan fī maktabin kabīr."
+     },
+     {
+      "x": "كَتَبَ أَسْمَاءَ الشَّوَارِعِ عَلَى الْخَرَائِطِ.",
+      "en": "He wrote the names of the streets on the maps.",
+      "tr": "kataba asmāʾa sh-shawāriʿi ʿalā l-kharāʾiṭ."
+     },
+     {
+      "x": "سَافَرَ إِلَى مُدُنٍ كَثِيرَةٍ، وَكَانَ مَعَهُ دَائِمًا قَلَمٌ وَدَفْتَرٌ.",
+      "en": "He travelled to many towns, and he always had a pen and a notebook with him.",
+      "tr": "sāfara ilā mudunin kathīra, wa kāna maʿahu dāʾiman qalamun wa daftar."
+     }
+    ],
+    [
+     {
+      "x": "بَعْدَ ذٰلِكَ سَكَنَ فِي غُرْفَةٍ صَغِيرَةٍ عَلَى سَطْحِ بِنَايَةٍ قَدِيمَةٍ.",
+      "en": "After that he lived in a small room on the roof of an old building.",
+      "tr": "baʿda dhālika sakana fī ghurfatin ṣaghīratin ʿalā saṭḥi bināyatin qadīma."
+     },
+     {
+      "x": "مِنَ النَّافِذَةِ رَأَى كُلَّ شَوَارِعِ الْمَدِينَةِ.",
+      "en": "From the window he saw all the streets of the city.",
+      "tr": "mina n-nāfidhati raʾā kulla shawāriʿi l-madīna."
+     },
+     {
+      "x": "كَانَتْ حَيَاتُهُ هَادِئَةً وَسَعِيدَةً.",
+      "en": "His life was quiet and happy.",
+      "tr": "kānat ḥayātuhu hādiʾatan wa saʿīda."
+     }
+    ],
+    [
+     {
+      "x": "قَبْلَ سَنَتَيْنِ وَقَعَ عَلَى السُّلَّمِ، وَلِذٰلِكَ يَعِيشُ الْآنَ مَعَ أُخْتِهِ فِي السَّلْطِ.",
+      "en": "Two years ago he fell on the stairs, and so he lives now with his sister in as-Salt.",
+      "tr": "qabla sanatayni waqaʿa ʿalā s-sullam, wa li-dhālika yaʿīshu l-āna maʿa ukhtihi fī s-Salṭ."
+     },
+     {
+      "x": "كُلُّ شَيْءٍ جَمِيلٌ هُنَاكَ، لٰكِنْ مُوسَى يُحِبُّ صَوْتَ عَمَّانَ فِي الصَّبَاحِ.",
+      "en": "Everything is beautiful there, but Musa loves the sound of Amman in the morning.",
+      "tr": "kullu shayʾin jamīlun hunāka, lākin Mūsā yuḥibbu ṣawta ʿAmmāna fī ṣ-ṣabāḥ."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "أَسْمَاء",
+     "en": "names (plural of اِسْم)"
+    },
+    {
+     "x": "خَرَائِط",
+     "en": "maps (plural of خَرِيطَة)"
+    },
+    {
+     "x": "مُدُن",
+     "en": "towns, cities (plural of مَدِينَة)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Musa come back to Amman?",
+     "options": [
+      "He was ill",
+      "He had a job there",
+      "His sister called him",
+      "He had no friends in Egypt"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did he put on the maps?",
+     "options": [
+      "The names of streets",
+      "The houses of friends",
+      "The colours of the sea",
+      "The stations of the bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he miss now?",
+     "options": [
+      "His old job",
+      "The room of his sister",
+      "The trips to Egypt",
+      "The sound of the city"
+     ],
+     "answer": 3
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-10-d1",
+   "title": "Past verbs, was and because",
+   "lines": [
+    {
+     "x": "أَمْسِ ذَهَبْنَا إِلَى السَّلْطِ.",
+     "en": "Yesterday we went to as-Salt.",
+     "tr": "amsi dhahabnā ilā s-Salṭ."
+    },
+    {
+     "x": "رَكِبْنَا الْحَافِلَةَ فِي السَّاعَةِ الثَّامِنَةِ.",
+     "en": "We got on the bus at eight o'clock.",
+     "tr": "rakibnā l-ḥāfilata fī s-sāʿati th-thāmina."
+    },
+    {
+     "x": "كَانَ الطَّرِيقُ طَوِيلًا، وَكَانَ الطَّقْسُ رَائِعًا.",
+     "en": "The road was long, and the weather was wonderful.",
+     "tr": "kāna ṭ-ṭarīqu ṭawīlan, wa kāna ṭ-ṭaqsu rāʾiʿan."
+    },
+    {
+     "x": "فَتَحَتِ الْبَابَ سَيِّدَةٌ كَبِيرَةٌ.",
+     "en": "An elderly lady opened the door.",
+     "tr": "fataḥati l-bāba sayyidatun kabīra."
+    },
+    {
+     "x": "هَلْ سَمِعْتِ صَوْتَهُ؟",
+     "en": "Did you hear his voice? (to a woman)",
+     "tr": "hal samiʿti ṣawtahu?"
+    },
+    {
+     "x": "قُلْتُ: لَا، كُنْتُ فِي الْحَدِيقَةِ.",
+     "en": "I said: no, I was in the garden.",
+     "tr": "qultu: lā, kuntu fī l-ḥadīqa."
+    },
+    {
+     "x": "جَلَسْنَا مَعًا، وَشَرِبْنَا الشَّايَ.",
+     "en": "We sat together and drank tea.",
+     "tr": "jalasnā maʿan, wa sharibnā sh-shāy."
+    },
+    {
+     "x": "نَامَ سَامِي لِأَنَّهُ كَانَ مُتْعَبًا.",
+     "en": "Sami slept because he was tired.",
+     "tr": "nāma Sāmī li-annahu kāna mutʿaban."
+    },
+    {
+     "x": "قَبْلَ سَنَتَيْنِ وَقَعْتُ عَلَى سُلَّمِ الْبِنَايَةِ.",
+     "en": "Two years ago I fell on the stairs of the building.",
+     "tr": "qabla sanatayni waqaʿtu ʿalā sullami l-bināya."
+    },
+    {
+     "x": "لِمَاذَا بَدَأْتَ مِنَ الْبِدَايَةِ؟",
+     "en": "Why did you begin from the beginning? (to a man)",
+     "tr": "limādhā badaʾta mina l-bidāya?"
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-10-tr1",
+   "title": "The day in as-Salt",
+   "intro": "One day, from the bus to the evening. The past verbs carry the person.",
+   "lines": [
+    {
+     "en": "We took the bus to as-Salt yesterday.",
+     "x": "رَكِبْنَا الْحَافِلَةَ إِلَى السَّلْطِ أَمْسِ.",
+     "alts": [
+      "أَمْسِ رَكِبْنَا الْحَافِلَةَ إِلَى السَّلْطِ.",
+      "رَكِبْنَا أَمْسِ الْحَافِلَةَ إِلَى السَّلْطِ.",
+      "ذَهَبْنَا إِلَى السَّلْطِ بِالْحَافِلَةِ أَمْسِ.",
+      "أَمْسِ ذَهَبْنَا إِلَى السَّلْطِ بِالْحَافِلَةِ.",
+      "ذَهَبْنَا أَمْسِ إِلَى السَّلْطِ بِالْحَافِلَةِ.",
+      "رَكِبْنَا الْحَافِلَةَ أَمْسِ إِلَى السَّلْطِ.",
+      "rakibnā l-ḥāfilata ilā s-Salṭi amsi",
+      "rakibna l-hafila ila s-salt amsi",
+      "rakibna al-hafila ila as-salt amsi",
+      "amsi rakibna l-hafilata ila s-salt",
+      "amsi rakibna l-hafilata ila s-salti",
+      "amsi rakibna l-hafila ila s-salt",
+      "amsi rakibna al-hafila ila as-salt",
+      "rakibna amsi l-hafilata ila s-salt",
+      "rakibna amsi l-hafilata ila s-salti",
+      "rakibna amsi l-hafila ila s-salt",
+      "rakibna amsi al-hafila ila as-salt",
+      "dhahabna ila s-salti bi-l-hafilati amsi",
+      "dhahabna ila s-salt bi-l-hafila amsi",
+      "dhahabna ila as-salt bi-l-hafila amsi",
+      "amsi dhahabna ila s-salti bi-l-hafila",
+      "amsi dhahabna ila s-salti bi-l-hafilati",
+      "amsi dhahabna ila s-salt bi-l-hafila",
+      "amsi dhahabna ila as-salt bi-l-hafila",
+      "dhahabna amsi ila s-salti bi-l-hafila",
+      "dhahabna amsi ila s-salti bi-l-hafilati",
+      "dhahabna amsi ila s-salt bi-l-hafila",
+      "dhahabna amsi ila as-salt bi-l-hafila",
+      "rakibna l-hafilata amsi ila s-salt",
+      "rakibna l-hafilata amsi ila s-salti",
+      "rakibna l-hafila amsi ila s-salt",
+      "rakibna al-hafila amsi ila as-salt"
+     ],
+     "tr": "rakibnā l-ḥāfilata ilā s-Salṭi amsi."
+    },
+    {
+     "en": "The weather was hot and the road was long.",
+     "x": "كَانَ الطَّقْسُ حَارًّا وَكَانَ الطَّرِيقُ طَوِيلًا.",
+     "alts": [
+      "كَانَ الطَّقْسُ حَارًّا وَالطَّرِيقُ طَوِيلًا.",
+      "كَانَ الطَّقْسُ حَارًّا وَكَانَتِ الطَّرِيقُ طَوِيلَةً.",
+      "كَانَ الْجَوُّ حَارًّا وَكَانَ الطَّرِيقُ طَوِيلًا.",
+      "كَانَ الْجَوُّ حَارًّا وَالطَّرِيقُ طَوِيلًا.",
+      "kāna ṭ-ṭaqsu ḥārran wa kāna ṭ-ṭarīqu ṭawīlan",
+      "kana t-taqs harran wa kana t-tariq tawilan",
+      "kana at-taqs harran wa kana at-tariq tawilan",
+      "kana t-taqsu harran wa t-tariqu tawilan",
+      "kana t-taqs harran wa t-tariq tawilan",
+      "kana at-taqs harran wa at-tariq tawilan",
+      "kana at-taqs harran wa t-tariq tawilan",
+      "kana at-taqs harran wat-tariq tawilan",
+      "kana t-taqsu harran wa kanati t-tariqu tawila",
+      "kana t-taqsu harran wa kanati t-tariqu tawilatan",
+      "kana t-taqs harran wa kanat at-tariq tawila",
+      "kana at-taqs harran wa kanat at-tariq tawila",
+      "kana l-jawwu harran wa kana t-tariqu tawilan",
+      "kana l-jaww harran wa kana t-tariq tawilan",
+      "kana al-jaww harran wa kana at-tariq tawilan",
+      "kana l-jawwu harran wa t-tariqu tawilan",
+      "kana l-jaww harran wa t-tariq tawilan",
+      "kana al-jaww harran wa at-tariq tawilan",
+      "kana al-jaww harran wa t-tariq tawilan",
+      "kana al-jaww harran wat-tariq tawilan"
+     ],
+     "tr": "kāna ṭ-ṭaqsu ḥārran wa kāna ṭ-ṭarīqu ṭawīlan."
+    },
+    {
+     "en": "Sami slept because he was tired.",
+     "x": "نَامَ سَامِي لِأَنَّهُ كَانَ مُتْعَبًا.",
+     "alts": [
+      "سَامِي نَامَ لِأَنَّهُ كَانَ مُتْعَبًا.",
+      "كَانَ سَامِي مُتْعَبًا، لِذٰلِكَ نَامَ.",
+      "nāma Sāmī li-annahu kāna mutʿaban",
+      "sami nama li-annahu kana mutaban",
+      "kana sami mutaban li-dhalika nama"
+     ],
+     "tr": "nāma Sāmī li-annahu kāna mutʿaban."
+    },
+    {
+     "en": "When we arrived, we saw Layla in front of the house.",
+     "x": "عِنْدَمَا وَصَلْنَا، رَأَيْنَا لَيْلَى أَمَامَ الْبَيْتِ.",
+     "alts": [
+      "رَأَيْنَا لَيْلَى أَمَامَ الْبَيْتِ عِنْدَمَا وَصَلْنَا.",
+      "عِنْدَمَا وَصَلْنَا، رَأَيْنَا لَيْلَى أَمَامَ الْمَنْزِلِ.",
+      "ʿindamā waṣalnā raʾaynā Laylā amāma l-bayt",
+      "indama wasalna raayna layla amama l-bayti",
+      "indama wasalna raayna layla amama al-bayt",
+      "raayna layla amama l-bayti indama wasalna",
+      "raayna layla amama l-bayt indama wasalna",
+      "raayna layla amama al-bayt indama wasalna",
+      "indama wasalna raayna layla amama l-manzil",
+      "indama wasalna raayna layla amama l-manzili",
+      "indama wasalna raayna layla amama al-manzil"
+     ],
+     "tr": "ʿindamā waṣalnā, raʾaynā Laylā amāma l-bayt."
+    },
+    {
+     "en": "Musa was in the garden.",
+     "x": "كَانَ مُوسَى فِي الْحَدِيقَةِ.",
+     "alts": [
+      "مُوسَى كَانَ فِي الْحَدِيقَةِ.",
+      "kāna Mūsā fī l-ḥadīqa",
+      "kana musa fi l-hadiqati",
+      "kana musa fi al-hadiqa",
+      "musa kana fi l-hadiqa",
+      "musa kana fi l-hadiqati",
+      "musa kana fi al-hadiqa"
+     ],
+     "tr": "kāna Mūsā fī l-ḥadīqa."
+    },
+    {
+     "en": "After that we ate and drank tea.",
+     "x": "بَعْدَ ذٰلِكَ أَكَلْنَا وَشَرِبْنَا الشَّايَ.",
+     "alts": [
+      "بَعْدَ ذٰلِكَ أَكَلْنَا وَشَرِبْنَا شَايًا.",
+      "أَكَلْنَا وَشَرِبْنَا الشَّايَ بَعْدَ ذٰلِكَ.",
+      "أَكَلْنَا بَعْدَ ذٰلِكَ وَشَرِبْنَا الشَّايَ.",
+      "baʿda dhālika akalnā wa sharibnā sh-shāy",
+      "bada dhalika akalna wa sharibna sh-shaya",
+      "bada dhalika akalna wa sharibna ash-shay",
+      "bada dhalika akalna wa sharibna shayan",
+      "akalna wa sharibna sh-shaya bada dhalika",
+      "akalna wa sharibna sh-shay bada dhalika",
+      "akalna wa sharibna ash-shay bada dhalika",
+      "akalna bada dhalika wa sharibna sh-shay",
+      "akalna bada dhalika wa sharibna sh-shaya",
+      "akalna bada dhalika wa sharibna ash-shay"
+     ],
+     "tr": "baʿda dhālika akalnā wa sharibnā sh-shāy."
+    },
+    {
+     "en": "Finally we came back to Amman in the evening.",
+     "x": "أَخِيرًا رَجَعْنَا إِلَى عَمَّانَ فِي الْمَسَاءِ.",
+     "alts": [
+      "أَخِيرًا رَجَعْنَا إِلَى عَمَّانَ مَسَاءً.",
+      "رَجَعْنَا أَخِيرًا إِلَى عَمَّانَ فِي الْمَسَاءِ.",
+      "أَخِيرًا رَجَعْنَا فِي الْمَسَاءِ إِلَى عَمَّانَ.",
+      "فِي الْمَسَاءِ رَجَعْنَا أَخِيرًا إِلَى عَمَّانَ.",
+      "akhīran rajaʿnā ilā ʿAmmāna fī l-masāʾ",
+      "akhiran rajana ila ammana fi l-masai",
+      "akhiran rajana ila amman fi l-masa",
+      "akhiran rajana ila amman fi al-masa",
+      "akhiran rajana ila ammana masaan",
+      "akhiran rajana ila amman masaan",
+      "rajana akhiran ila ammana fi l-masa",
+      "rajana akhiran ila ammana fi l-masai",
+      "rajana akhiran ila amman fi l-masa",
+      "rajana akhiran ila amman fi al-masa",
+      "akhiran rajana fi l-masai ila amman",
+      "akhiran rajana fi l-masai ila ammana",
+      "akhiran rajana fi l-masa ila amman",
+      "akhiran rajana fi al-masa ila amman",
+      "fi l-masai rajana akhiran ila amman",
+      "fi l-masai rajana akhiran ila ammana",
+      "fi l-masa rajana akhiran ila amman",
+      "fi al-masa rajana akhiran ila amman"
+     ],
+     "tr": "akhīran rajaʿnā ilā ʿAmmāna fī l-masāʾ."
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-10-b1",
+   "title": "What Sami tells Dina",
+   "sents": [
+    {
+     "x": "يَوْمَ الْجُمُعَةِ ذَهَبْتُ مَعَ نُورَا وَسَلْمَى إِلَى السَّلْطِ.",
+     "en": "On Friday I went with Nora and Salma to as-Salt.",
+     "tr": "yawma l-jumuʿati dhahabtu maʿa Nūrā wa Salmā ilā s-Salṭ."
+    },
+    {
+     "x": "كُنْتُ مُتْعَبًا، لِذٰلِكَ نِمْتُ فِي الْحَافِلَةِ.",
+     "en": "I was tired, so I slept on the bus.",
+     "tr": "kuntu mutʿaban, li-dhālika nimtu fī l-ḥāfila."
+    },
+    {
+     "x": "عِنْدَمَا وَصَلْنَا، كَانَ الطَّقْسُ حَارًّا.",
+     "en": "When we arrived, the weather was hot.",
+     "tr": "ʿindamā waṣalnā, kāna ṭ-ṭaqsu ḥārran."
+    },
+    {
+     "x": "كَانَ بَيْتُ لَيْلَى قَدِيمًا، لٰكِنْ كَانَتِ الْحَدِيقَةُ رَائِعَةً.",
+     "en": "Layla's house was old, but the garden was wonderful.",
+     "tr": "kāna baytu Laylā qadīman, lākin kānati l-ḥadīqatu rāʾiʿa."
+    },
+    {
+     "x": "لَعِبْتُ الشِّطْرَنْجَ مَعَ مُوسَى.",
+     "en": "I played chess with Musa.",
+     "tr": "laʿibtu sh-shiṭranja maʿa Mūsā."
+    },
+    {
+     "x": "بَعْدَ خَمْسِ دَقَائِقَ قَالَ: شُكْرًا يَا أُسْتَاذُ!",
+     "en": "After five minutes he said: thank you, sir!",
+     "tr": "baʿda khamsi daqāʾiqa qāla: shukran yā ustādh!"
+    },
+    {
+     "x": "ضَحِكْنَا، ثُمَّ شَرِبْنَا الشَّايَ مَعَ لَيْلَى.",
+     "en": "We laughed, then we drank tea with Layla.",
+     "tr": "ḍaḥiknā, thumma sharibnā sh-shāya maʿa Laylā."
+    },
+    {
+     "x": "رَجَعْنَا فِي الْمَسَاءِ، وَكَانَتْ سَلْمَى سَعِيدَةً جِدًّا.",
+     "en": "We came back in the evening, and Salma was very happy.",
+     "tr": "rajaʿnā fī l-masāʾ, wa kānat Salmā saʿīdatan jiddan."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-10-s1",
+   "title": "How was the trip?",
+   "speaker": "Dina",
+   "brief": "You are Nora. Dina, your neighbour and friend, was at work on Friday. She asks you about the trip to as-Salt. Answer in the past.",
+   "turns": [
+    {
+     "npc": "كَيْفَ كَانَتِ الرِّحْلَةُ؟",
+     "npcEn": "How was the trip?",
+     "intent": "Say it was wonderful.",
+     "accept": [
+      "كَانَتْ رَائِعَةً، شُكْرًا.",
+      "كَانَتِ الرِّحْلَةُ رَائِعَةً.",
+      "كَانَتْ رَائِعَةً وَجَمِيلَةً جِدًّا.",
+      "kanat raia shukran",
+      "kanat raiatan shukran",
+      "kanati r-rihlatu raia",
+      "kanati r-rihlatu raiatan",
+      "kanat ar-rihla raia",
+      "kanat raiatan wa jamilatan jiddan",
+      "kanat raia wa jamila jiddan"
+     ],
+     "require": [
+      {
+       "label": "says كَانَتْ",
+       "type": "contains",
+       "any": [
+        "كَانَتْ",
+        "وَكَانَتْ",
+        "kānat",
+        "kanat",
+        "kānati",
+        "kanati"
+       ]
+      }
+     ],
+     "tr": "kayfa kānati r-riḥla?"
+    },
+    {
+     "npc": "مَاذَا رَأَيْتُمْ هُنَاكَ؟",
+     "npcEn": "What did you see there?",
+     "intent": "Say that we saw old houses.",
+     "accept": [
+      "رَأَيْنَا بُيُوتًا قَدِيمَةً.",
+      "رَأَيْنَا الْبُيُوتَ الْقَدِيمَةَ.",
+      "رَأَيْنَا بُيُوتًا قَدِيمَةً وَشَوَارِعَ جَمِيلَةً.",
+      "raayna buyutan qadima",
+      "raayna buyutan qadimatan",
+      "raayna l-buyuta l-qadima",
+      "raayna l-buyuta l-qadimata",
+      "raayna l-buyut al-qadima",
+      "raayna al-buyut al-qadima",
+      "raayna buyutan qadimatan wa shawaria jamila",
+      "raayna buyutan qadimatan wa shawaria jamilatan",
+      "raayna buyutan qadima wa shawari jamila"
+     ],
+     "require": [
+      {
+       "label": "says we saw",
+       "type": "contains",
+       "any": [
+        "رَأَيْنَا",
+        "وَرَأَيْنَا",
+        "raʾaynā",
+        "raayna",
+        "ra'ayna"
+       ]
+      }
+     ],
+     "tr": "mādhā raʾaytum hunāka?"
+    },
+    {
+     "npc": "وَكَيْفَ كَانَ الطَّقْسُ؟",
+     "npcEn": "And how was the weather?",
+     "intent": "Say it was hot.",
+     "accept": [
+      "كَانَ الطَّقْسُ حَارًّا.",
+      "كَانَ حَارًّا جِدًّا.",
+      "كَانَ الطَّقْسُ حَارًّا، لٰكِنْ كَانَ رَائِعًا.",
+      "kana t-taqsu harran",
+      "kana t-taqs harran",
+      "kana at-taqs harran",
+      "kana harran jiddan",
+      "kana t-taqsu harran lakin kana raian",
+      "kana t-taqs harran lakin kana raian",
+      "kana at-taqs harran lakin kana raian"
+     ],
+     "require": [
+      {
+       "label": "says كَانَ",
+       "type": "contains",
+       "any": [
+        "كَانَ",
+        "وَكَانَ",
+        "kāna",
+        "kana"
+       ]
+      },
+      {
+       "label": "says hot",
+       "type": "contains",
+       "any": [
+        "حَارًّا",
+        "وَحَارًّا",
+        "ḥārran",
+        "harran"
+       ]
+      }
+     ],
+     "tr": "wa kayfa kāna ṭ-ṭaqs?"
+    },
+    {
+     "npc": "لِمَاذَا يَسْكُنُ مُوسَى فِي السَّلْطِ الْآنَ؟",
+     "npcEn": "Why does Musa live in as-Salt now?",
+     "intent": "Say: because he fell on the stairs.",
+     "accept": [
+      "لِأَنَّهُ وَقَعَ عَلَى السُّلَّمِ.",
+      "لِأَنَّهُ وَقَعَ عَلَى السُّلَّمِ قَبْلَ سَنَتَيْنِ.",
+      "يَسْكُنُ فِي السَّلْطِ لِأَنَّهُ وَقَعَ عَلَى السُّلَّمِ.",
+      "li-annahu waqaa ala s-sullam",
+      "li-annahu waqaa ala s-sullami",
+      "li-annahu waqaa ala as-sullam",
+      "li-annahu waqaa ala s-sullami qabla sanatayni",
+      "li-annahu waqaa ala s-sullam qabla sanatayni",
+      "li-annahu waqaa ala as-sullam qabla sanatayni",
+      "yaskunu fi s-salti li-annahu waqaa ala s-sullam",
+      "yaskunu fi s-salti li-annahu waqaa ala s-sullami",
+      "yaskun fi s-salt li-annahu waqaa ala s-sullam",
+      "yaskun fi as-salt li-annahu waqaa ala as-sullam"
+     ],
+     "require": [
+      {
+       "label": "says because he",
+       "type": "contains",
+       "any": [
+        "لِأَنَّهُ",
+        "وَلِأَنَّهُ",
+        "li-annahu",
+        "liannahu",
+        "li'annahu"
+       ]
+      },
+      {
+       "label": "says he fell",
+       "type": "contains",
+       "any": [
+        "وَقَعَ",
+        "وَوَقَعَ",
+        "waqaʿa",
+        "waqaa",
+        "waqa'a"
+       ]
+      }
+     ],
+     "tr": "limādhā yaskunu Mūsā fī s-Salṭi l-ān?"
+    },
+    {
+     "npc": "وَمَتَى رَجَعْتُمْ؟",
+     "npcEn": "And when did you come back?",
+     "intent": "Say we came back in the evening, and ask how her day was.",
+     "accept": [
+      "رَجَعْنَا فِي الْمَسَاءِ. وَكَيْفَ كَانَ يَوْمُكِ؟",
+      "رَجَعْنَا مَسَاءً. كَيْفَ كَانَ يَوْمُكِ؟",
+      "رَجَعْنَا فِي الْمَسَاءِ. وَأَنْتِ، كَيْفَ كَانَ يَوْمُكِ؟",
+      "rajana fi l-masa wa kayfa kana yawmuki",
+      "rajana fi l-masai wa kayfa kana yawmuki",
+      "rajana fi al-masa wa kayfa kana yawmuki",
+      "rajana masaan kayfa kana yawmuki",
+      "rajana fi l-masa wa anti kayfa kana yawmuki",
+      "rajana fi l-masai wa anti kayfa kana yawmuki",
+      "rajana fi al-masa wa anti kayfa kana yawmuki"
+     ],
+     "require": [
+      {
+       "label": "says we came back",
+       "type": "contains",
+       "any": [
+        "رَجَعْنَا",
+        "وَرَجَعْنَا",
+        "rajaʿnā",
+        "rajana",
+        "raja'na"
+       ]
+      },
+      {
+       "label": "asks how it was",
+       "type": "contains",
+       "any": [
+        "كَيْفَ",
+        "وَكَيْفَ",
+        "kayfa"
+       ]
+      }
+     ],
+     "tr": "wa matā rajaʿtum?"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-10-w1",
+   "title": "Last weekend",
+   "prompt": "Tell what you did last weekend, in nine short sentences or more. Say where you went, with whom, how it was, and put the events in order.",
+   "minWords": 40,
+   "maxWords": 120,
+   "plan": [
+    "When and where: يَوْمَ الْجُمُعَةِ ذَهَبْتُ إِلَى...",
+    "What you did, in order: ثُمَّ, بَعْدَ ذٰلِكَ, أَخِيرًا",
+    "How it was: كَانَ ... ـًا, كَانَتْ ... ـَةً"
+   ],
+   "checks": [
+    {
+     "label": "at least 40 words",
+     "type": "minWords",
+     "n": 40
+    },
+    {
+     "label": "at least 9 sentences",
+     "type": "minSentences",
+     "n": 9
+    },
+    {
+     "label": "says when",
+     "type": "contains",
+     "any": [
+      "الْجُمُعَةِ",
+      "السَّبْتِ",
+      "الْأَحَدِ",
+      "أَمْسِ",
+      "الْمَاضِيَ",
+      "وَالْجُمُعَةِ",
+      "jumuʿa",
+      "jumua",
+      "jumu'a",
+      "jumuʿati",
+      "jumuati",
+      "jumu'ati",
+      "وَالسَّبْتِ",
+      "sabti",
+      "وَالْأَحَدِ",
+      "aḥad",
+      "ahad",
+      "aḥadi",
+      "ahadi",
+      "وَأَمْسِ",
+      "amsi",
+      "وَالْمَاضِيَ",
+      "māḍī",
+      "madi",
+      "māḍiya",
+      "madiya"
+     ]
+    },
+    {
+     "label": "puts events in order",
+     "type": "contains",
+     "any": [
+      "ثُمَّ",
+      "بَعْدَ ذٰلِكَ",
+      "وَبَعْدَ ذٰلِكَ",
+      "أَخِيرًا",
+      "وَثُمَّ",
+      "thumma",
+      "baʿda dhālika",
+      "bada dhalika",
+      "ba'da dhalika",
+      "وَأَخِيرًا",
+      "akhīran",
+      "akhiran"
+     ]
+    },
+    {
+     "label": "says how it was",
+     "type": "contains",
+     "any": [
+      "كَانَ",
+      "كَانَتْ",
+      "وَكَانَ",
+      "وَكَانَتْ",
+      "كُنْتُ",
+      "كُنَّا",
+      "وَكُنْتُ",
+      "وَكُنَّا",
+      "kāna",
+      "kana",
+      "kānat",
+      "kanat",
+      "kuntu",
+      "kunnā",
+      "kunna",
+      "kānati",
+      "kanati"
+     ]
+    }
+   ],
+   "model": "يَوْمَ الْجُمُعَةِ ذَهَبْتُ إِلَى الْبَحْرِ مَعَ أُخْتِي. رَكِبْنَا الْحَافِلَةَ فِي الصَّبَاحِ. كَانَ الطَّرِيقُ طَوِيلًا. عِنْدَمَا وَصَلْنَا، كَانَ الطَّقْسُ حَارًّا. أَكَلْنَا خُبْزًا وَسَلَطَةً أَمَامَ الْبَحْرِ. ثُمَّ لَعِبْنَا مَعَ الْأَوْلَادِ. بَعْدَ ذٰلِكَ شَرِبْتُ قَهْوَةً وَقَرَأْتُ كِتَابًا. رَجَعْنَا فِي الْمَسَاءِ. كُنْتُ مُتْعَبَةً، لٰكِنْ كَانَ الْيَوْمُ رَائِعًا."
+  },
+  {
+   "id": "a1-10-w2",
+   "title": "A place I visited",
+   "prompt": "Write about a place you visited: when you went, how it was, what you saw, and why you like it. Use كَانَ with ـًا and لِأَنَّ.",
+   "minWords": 35,
+   "maxWords": 110,
+   "plan": [
+    "When: قَبْلَ سَنَةٍ زُرْتُ...",
+    "How it was: كَانَتِ الْمَدِينَةُ...",
+    "Why: أُحِبُّ هٰذَا الْمَكَانَ لِأَنَّهُ..."
+   ],
+   "checks": [
+    {
+     "label": "at least 35 words",
+     "type": "minWords",
+     "n": 35
+    },
+    {
+     "label": "at least 6 sentences",
+     "type": "minSentences",
+     "n": 6
+    },
+    {
+     "label": "says you visited or went",
+     "type": "contains",
+     "any": [
+      "زُرْتُ",
+      "زُرْنَا",
+      "ذَهَبْتُ",
+      "ذَهَبْنَا",
+      "سَافَرْتُ",
+      "سَافَرْنَا",
+      "وَزُرْتُ",
+      "zurtu",
+      "وَزُرْنَا",
+      "zurnā",
+      "zurna",
+      "وَذَهَبْتُ",
+      "dhahabtu",
+      "وَذَهَبْنَا",
+      "dhahabnā",
+      "dhahabna",
+      "وَسَافَرْتُ",
+      "sāfartu",
+      "safartu",
+      "وَسَافَرْنَا",
+      "sāfarnā",
+      "safarna"
+     ]
+    },
+    {
+     "label": "says how it was",
+     "type": "contains",
+     "any": [
+      "كَانَ",
+      "كَانَتْ",
+      "وَكَانَ",
+      "وَكَانَتْ",
+      "kāna",
+      "kana",
+      "kānat",
+      "kanat",
+      "kānati",
+      "kanati"
+     ]
+    },
+    {
+     "label": "gives a reason",
+     "type": "contains",
+     "any": [
+      "لِأَنَّ",
+      "لِأَنَّهُ",
+      "لِأَنَّهَا",
+      "لِأَنَّنِي",
+      "لِأَنَّنَا",
+      "لِأَنِّي",
+      "وَلِأَنَّ",
+      "li-anna",
+      "lianna",
+      "li'anna",
+      "وَلِأَنَّهُ",
+      "li-annahu",
+      "liannahu",
+      "li'annahu",
+      "وَلِأَنَّهَا",
+      "li-annahā",
+      "li-annaha",
+      "liannahā",
+      "liannaha",
+      "li'annaha",
+      "وَلِأَنَّنِي",
+      "li-annanī",
+      "li-annani",
+      "liannanī",
+      "liannani",
+      "li'annani",
+      "وَلِأَنَّنَا",
+      "li-annanā",
+      "li-annana",
+      "liannanā",
+      "liannana",
+      "li'annana",
+      "وَلِأَنِّي",
+      "li-annī",
+      "li-anni",
+      "liannī",
+      "lianni",
+      "li'anni"
+     ]
+    }
+   ],
+   "model": "قَبْلَ سَنَةٍ زُرْتُ مَدِينَةً صَغِيرَةً فِي الْأُرْدُنِّ. كَانَتِ الْمَدِينَةُ قَدِيمَةً، وَكَانَتْ شَوَارِعُهَا جَمِيلَةً. سَكَنْتُ أُسْبُوعًا فِي بَيْتِ صَدِيقَتِي. رَأَيْتُ الْبُيُوتَ الصَّفْرَاءَ وَالْحَدِيقَةَ الْكَبِيرَةَ. كُلَّ يَوْمٍ شَرِبْنَا الشَّايَ مَعَ الْجِيرَانِ. أُحِبُّ هٰذَا الْمَكَانَ لِأَنَّهُ هَادِئٌ. سَأَرْجِعُ قَرِيبًا."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-10-1",
+   "q": "Which one means: I saw the road?",
+   "options": [
+    "رَأَى الطَّرِيقَ",
+    "رَأَتِ الطَّرِيقَ",
+    "رَأَيْتِ الطَّرِيقَ",
+    "رَأَيْتُ الطَّرِيقَ"
+   ],
+   "answer": 3,
+   "why": "I is ـْتُ: رَأَيْتُ."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-1",
+   "q": "Who got on the bus?",
+   "x": "رَكِبَتِ الْحَافِلَةَ.",
+   "options": [
+    "I",
+    "you (to a woman)",
+    "she",
+    "he"
+   ],
+   "answer": 2,
+   "why": "ـَتْ is she, with a helping i before الْ."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-2",
+   "q": "Which one means: the place was wonderful?",
+   "options": [
+    "كَانَ الْمَكَانُ رَائِعًا",
+    "كَانَ الْمَكَانُ رَائِعٌ",
+    "كَانَتِ الْمَكَانُ رَائِعَةً",
+    "الْمَكَانُ رَائِعًا"
+   ],
+   "answer": 0,
+   "why": "مَكَان is masculine, and the word after كَانَ takes ـًا."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-2",
+   "q": "Which one means: the students went out?",
+   "options": [
+    "خَرَجُوا الطُّلَّابُ",
+    "خَرَجَ الطُّلَّابُ",
+    "خَرَجْتُمُ الطُّلَّابُ",
+    "خَرَجْنَا الطُّلَّابُ"
+   ],
+   "answer": 1,
+   "why": "Before its subject the verb stays single."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-3",
+   "q": "وَصَلَ سَامِي أَخِيرًا، ___ بَدَأَ الدَّرْسُ.",
+   "options": [
+    "لِأَنَّ",
+    "مَتَى",
+    "لِمَاذَا",
+    "لِذٰلِكَ"
+   ],
+   "answer": 3,
+   "why": "The lesson is the result, so لِذٰلِكَ."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-3",
+   "q": "Which one means: because we were in the house?",
+   "options": [
+    "لِأَنَّ كُنَّا فِي الْبَيْتِ",
+    "لِأَنَّ نَحْنُ فِي الْبَيْتِ",
+    "لِأَنَّنَا كُنَّا فِي الْبَيْتِ",
+    "لِأَنَّهُمْ كُنَّا فِي الْبَيْتِ"
+   ],
+   "answer": 2,
+   "why": "Because we is لِأَنَّنَا."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-1",
+   "q": "___ سَلْمَى إِلَى الْمَكْتَبَةِ. (ذَهَبَ)",
+   "x": "ذَهَبَتْ",
+   "alts": [
+    "dhahabat"
+   ],
+   "en": "Salma went to the library.",
+   "why": "She adds ت.",
+   "tr": "dhahabat"
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-1",
+   "q": "مَتَى ___ إِلَى عَمَّانَ يَا سَامِي؟ (جَاءَ)",
+   "x": "جِئْتَ",
+   "alts": [
+    "jiʾta"
+   ],
+   "en": "When did you come to Amman, Sami?",
+   "why": "You came is جِئْتَ.",
+   "tr": "jiʾta"
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-2",
+   "q": "كَانَ الْبَيْتُ ___. (صَغِير)",
+   "x": "صَغِيرًا",
+   "alts": [
+    "ṣaghīran"
+   ],
+   "en": "The house was small.",
+   "why": "After كَانَ: ـًا, with the alif.",
+   "tr": "ṣaghīran"
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-2",
+   "q": "الْجِيرَانُ ___ فِي الْحَدِيقَةِ. (كَانَ)",
+   "x": "كَانُوا",
+   "alts": [
+    "kānū"
+   ],
+   "en": "The neighbours were in the garden.",
+   "why": "After its subject the verb is plural: كَانُوا.",
+   "tr": "kānū"
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-3",
+   "q": "___ وَصَلْتُ، كَانَ الْمَحَلُّ مَفْتُوحًا.",
+   "x": "عِنْدَمَا",
+   "alts": [
+    "حِينَ",
+    "لَمَّا",
+    "ʿindamā",
+    "hina",
+    "lamma"
+   ],
+   "en": "When I arrived, the shop was open.",
+   "why": "When inside a story is عِنْدَمَا.",
+   "tr": "ʿindamā"
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-1",
+   "en": "I heard a voice.",
+   "x": "سَمِعْتُ صَوْتًا.",
+   "alts": [
+    "أَنَا سَمِعْتُ صَوْتًا.",
+    "samiʿtu ṣawtan",
+    "ana samitu sawtan"
+   ],
+   "why": "The object takes ـًا, with the alif.",
+   "tr": "samiʿtu ṣawtan."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-2",
+   "en": "I was at home yesterday.",
+   "x": "كُنْتُ فِي الْبَيْتِ أَمْسِ.",
+   "alts": [
+    "أَمْسِ كُنْتُ فِي الْبَيْتِ.",
+    "كُنْتُ أَمْسِ فِي الْبَيْتِ.",
+    "kuntu fī l-bayti amsi",
+    "kuntu fi l-bayt amsi",
+    "kuntu fi al-bayt amsi",
+    "amsi kuntu fi l-bayt",
+    "amsi kuntu fi l-bayti",
+    "amsi kuntu fi al-bayt",
+    "kuntu amsi fi l-bayt",
+    "kuntu amsi fi l-bayti",
+    "kuntu amsi fi al-bayt"
+   ],
+   "why": "I was is كُنْتُ.",
+   "tr": "kuntu fī l-bayti amsi."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-2",
+   "en": "We visited Huda.",
+   "x": "زُرْنَا هُدَى.",
+   "alts": [
+    "نَحْنُ زُرْنَا هُدَى.",
+    "zurnā Hudā",
+    "nahnu zurna huda"
+   ],
+   "why": "زَارَ shrinks to زُرْ.",
+   "tr": "zurnā Hudā."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-3",
+   "en": "Why did you come back? (to a man)",
+   "x": "لِمَاذَا رَجَعْتَ؟",
+   "alts": [
+    "limādhā rajaʿta"
+   ],
+   "why": "Why is لِمَاذَا, then the past verb.",
+   "tr": "limādhā rajaʿta?"
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-3",
+   "en": "She laughed because she was happy.",
+   "x": "ضَحِكَتْ لِأَنَّهَا كَانَتْ سَعِيدَةً.",
+   "alts": [
+    "هِيَ ضَحِكَتْ لِأَنَّهَا كَانَتْ سَعِيدَةً.",
+    "ḍaḥikat li-annahā kānat saʿīda",
+    "dahikat li-annaha kanat saidatan",
+    "hiya dahikat li-annaha kanat saida",
+    "hiya dahikat li-annaha kanat saidatan"
+   ],
+   "why": "Because she is لِأَنَّهَا.",
+   "tr": "ḍaḥikat li-annahā kānat saʿīda."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-2",
+   "en": "The weather was beautiful in the evening.",
+   "x": "كَانَ الطَّقْسُ جَمِيلًا فِي الْمَسَاءِ.",
+   "alts": [
+    "كَانَ الطَّقْسُ فِي الْمَسَاءِ جَمِيلًا.",
+    "فِي الْمَسَاءِ كَانَ الطَّقْسُ جَمِيلًا."
+   ],
+   "chips": [
+    "كَانَ",
+    "الطَّقْسُ",
+    "جَمِيلًا",
+    "فِي",
+    "الْمَسَاءِ"
+   ],
+   "tr": "kāna ṭ-ṭaqsu jamīlan fī l-masāʾ."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-3",
+   "en": "After that we went into the room.",
+   "x": "بَعْدَ ذٰلِكَ دَخَلْنَا إِلَى الْغُرْفَةِ.",
+   "alts": [
+    "دَخَلْنَا إِلَى الْغُرْفَةِ بَعْدَ ذٰلِكَ."
+   ],
+   "chips": [
+    "بَعْدَ",
+    "ذٰلِكَ",
+    "دَخَلْنَا",
+    "إِلَى",
+    "الْغُرْفَةِ"
+   ],
+   "tr": "baʿda dhālika dakhalnā ilā l-ghurfa."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 /* ============================================================================
  * AR ITEMS: the item source for the round engine (js/gameround.js).
  *
- * Kinds: afal, harakat, jidhr, jumu, damair (the GAP banks, one array
+ * Kinds: afal, harakat, jidhr, jumu, damair, mutabaqa (the GAP banks, one array
  * window.AR_BANK filtered by k), kalimat (the word grind over window.AR_WORDS),
  * ibarat (window.AR_PHRASES, in a chosen variety), imir (the mix). The rule that
  * runs through all of them: TAP FIRST, TYPE ONCE KNOWN. An item answered right
@@ -15,8 +15,8 @@
 window.ARItems = (function () {
   var AR = window.AR, GC = window.ARCore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['afal', 'harakat', 'jidhr', 'jumu', 'damair'];
-  var GRAMMAR_KINDS = ['harakat', 'jidhr', 'jumu', 'damair'];
+  var GAP_KINDS = ['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa'];
+  var GRAMMAR_KINDS = ['harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa'];
   var VARIETIES = ['msa', 'lev', 'egy'];
   var RECENT_KEY = 'talaqa.recent', RECENT_KEEP = 80;
 
@@ -52,7 +52,10 @@ window.ARItems = (function () {
     BANK_N = all.length;
     return BANK;
   }
-  function gapId(g) { return 'g:' + g.k + ':' + g.q; }
+  /* Two items can share a sentence (a bare gap, "this is ..."): the later ones carry i, their
+   * answer, so each has its own card and its own place in the recent list. */
+  function gapKey(g) { return g.i ? g.q + '|' + g.i : g.q; }
+  function gapId(g) { return 'g:' + g.k + ':' + gapKey(g); }
   function bank(kind) { return bankIndex().by[kind] || []; }
 
   function bankCount(kind) {
@@ -81,11 +84,11 @@ window.ARItems = (function () {
   }
 
   // ---- the gap items -------------------------------------------------------------
-  /* Jumu and Jidhr follow the word rule (their options are words); harakat items
+  /* Jumu words and Jidhr follow the word rule (their options are words); harakat items
    * always show every mark; the rest follow the sentence rule by band. */
   function gapLevel(g, id) {
     if (g.k === 'harakat' || g.t === 'majhul') return 'full';   // passive and active differ only by vowels
-    if (g.k === 'jidhr' || g.k === 'jumu') return GC.wordLevel(id);
+    if (g.k === 'jidhr' || (g.k === 'jumu' && g.q.indexOf('←') !== -1)) return GC.wordLevel(id);
     return GC.sentenceLevel(g.b || 'A1');
   }
   /* What plays after the answer: the whole sentence with the answer in it where
@@ -122,9 +125,9 @@ window.ARItems = (function () {
     var live = cands.filter(function (g) { return !(window.SRS && window.SRS.isLearnt(gapId(g))); });
     if (live.length) cands = live;
     var rec = recent();
-    var fresh = cands.filter(function (g) { return rec.indexOf(g.q) === -1; });
+    var fresh = cands.filter(function (g) { return rec.indexOf(gapKey(g)) === -1; });
     if (!fresh.length) {                 // everything is recent: the one dealt longest ago
-      fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(a.q) - rec.lastIndexOf(b.q); })[0]];
+      fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(gapKey(a)) - rec.lastIndexOf(gapKey(b)); })[0]];
     }
     var td = today();
     // the player's band first, one band up half as likely, below it a little less; a miss or a due card first of all
@@ -136,7 +139,7 @@ window.ARItems = (function () {
     };
     var total = fresh.reduce(function (s, g) { return s + wOf(g); }, 0), at = rnd(rng) * total, g0 = fresh[0];
     for (var i = 0; i < fresh.length; i++) { at -= wOf(fresh[i]); if (at < 0) { g0 = fresh[i]; break; } }
-    remember(g0.q);
+    remember(gapKey(g0));
     return gapItem(g0);
   }
 
@@ -460,11 +463,11 @@ window.ARItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% afal, 35% kalimat, 10% ibarat, 20% the four grammar tiles (5% each).
+  /* 35% afal, 35% kalimat, 10% ibarat, 20% the five grammar tiles (4% each).
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
   function mixItem(rung, rng, opts) {
     var table = [['afal', 35], ['kalimat', 35], ['ibarat', 10]];
-    GRAMMAR_KINDS.forEach(function (k) { table.push([k, 5]); });
+    GRAMMAR_KINDS.forEach(function (k) { table.push([k, 4]); });
     var live = table.filter(function (r) { return bankCount(r[0]) > 0; });
     var order = [];
     while (live.length) {

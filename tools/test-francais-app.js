@@ -169,16 +169,16 @@ W.FR_BANK = []; W.FR_WORDS = []; W.FR_PHRASES = []; W.FRItems.reset();
 W.FRArcade.board();
 {
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 8 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 7 game tiles and Conversations, got ${tiles.length}`);
+  ok(tiles.length === 10 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 9 game tiles and Conversations, got ${tiles.length}`);
   ok(tiles.filter(t => !t.cls().includes('arc-convo-tile')).every(t => t.disabled), 'empty banks: every game tile must be disabled');
-  ok(soon.length === 7 && soon.every(s => text(s) === 'bientôt'), 'empty banks: tiles must say "bientôt"');
+  ok(soon.length === 9 && soon.every(s => text(s) === 'bientôt'), 'empty banks: tiles must say "bientôt"');
   ok(allText().indexOf('Couramment') !== -1 && allText().indexOf('Jouer') !== -1, 'empty banks: brand and Jouer are missing');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Jouer must be disabled');
   ok(allText().indexOf('Progrès') !== -1, 'empty banks: the progress panel did not render');
   ok(byCls('arc-fail').length === 0, 'empty banks: the board fell into the failure screen');
-  const labels = ['Verbes', 'Mots', 'Phrases', 'Le ou la', 'Pronoms', 'Négation', 'Prépositions'];
+  const labels = ['Verbes', 'Mots', 'Phrases', 'Le ou la', 'Pronoms', 'Négation', 'Prépositions', 'Questions', 'Comparer'];
   labels.forEach(l => ok(tiles.some(t => text(t).indexOf(l) !== -1), 'no tile for ' + l));
-  ok(['Verbs', 'Words', 'Phrases', 'Le or la', 'Pronouns', 'Negation', 'Prepositions']
+  ok(['Verbs', 'Words', 'Phrases', 'Le or la', 'Pronouns', 'Negation', 'Prepositions', 'Questions', 'Comparing']
     .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their small English line');
   ok(W.FRItems.next('jouer', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   ok(W.FRItems.coverage(null).of === 0 && W.FRItems.phraseCoverage().of === 0, 'empty coverage');
@@ -204,7 +204,7 @@ W.FRArcade.board();
 // ---- fixtures (test data, not content) -------------------------------------------------------------
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TOPICS = { vb: ['pres', 'imp', 'fut'], genre: ['art', 'adj', 'poss'], pron: ['cod', 'coi'],
-  neg: ['pas', 'pasde'], prep: ['lieu', 'verbe'] };
+  neg: ['pas', 'pasde'], prep: ['lieu', 'verbe'], ques: ['esk', 'quel'], comp: ['degre', 'bon'] };
 const ROWS = [];
 let n = 0;
 Object.keys(TOPICS).forEach(k => TOPICS[k].forEach(t => BANDS.forEach(b => {
@@ -242,7 +242,7 @@ const GI = W.FRItems, GS = W.GameScore, SRS = W.SRS;
 W.Profile.set('B2');                                  // widest pool
 
 // ---- every kind deals an item that scores ------------------------------------------------------------
-['vb', 'genre', 'pron', 'neg', 'prep', 'mots', 'phrases', 'jouer'].forEach(kind => {
+['vb', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp', 'mots', 'phrases', 'jouer'].forEach(kind => {
   let dealt = 0, scored = 0;
   for (let i = 0; i < 20; i++) {
     const it = GI.next(kind, 1 + (i % 8), rng, { grind: { asked: 0, newN: 0, used: {} } });
@@ -278,7 +278,7 @@ W.Profile.set('B2');                                  // widest pool
   }
   const seen = {};
   for (let i = 0; i < 120; i++) { const it = GI.next('jouer', 3, rng, {}); seen[it.kind] = 1; }
-  ok(['vb', 'mots', 'phrases', 'genre', 'pron', 'neg', 'prep'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
+  ok(['vb', 'mots', 'phrases', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
 }
 { // recent memory is kept under couramment.recent and options are shuffled per deal
   ok(JSON.parse(store['couramment.recent']).length > 0, 'nothing in couramment.recent');
@@ -653,7 +653,7 @@ async function playRound(cfg, plan) {
     ok(text(byCls('arc-place-band')[0]) === 'B2' && W.Profile.current() === 'B2' && W.Profile.placed(), 'all right must place at B2, got ' + W.Profile.current());
     ok(JSON.parse(store['couramment.profile']).band === 'B2', 'the band is kept in couramment.profile');
     W.FRArcade.board();
-    ok(byCls('arc-tile').length === 8 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all seven tiles and Conversations play');
+    ok(byCls('arc-tile').length === 10 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all nine tiles and Conversations play');
     ok(allText().indexOf('bientôt') === -1, 'no tile should say "bientôt" once the banks are there');
   }
 
@@ -674,7 +674,7 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(!!byCls('g-shell')[0] && LAST.topic === 'vb:imp', 'the round honours the chosen tense');
     byCls('g-exit')[0].click();
-    ok(byCls('arc-tile').length === 8, 'leaving a round returns to the board');
+    ok(byCls('arc-tile').length === 10, 'leaving a round returns to the board');
     // mots sheet: word test button and coverage
     byCls('arc-tile').filter(t => text(t).indexOf('Mots') !== -1)[0].click();
     ok(allText().indexOf('commonest words') !== -1 && allText().indexOf('Test de mots') !== -1, 'Mots sheet: coverage and the word test');
@@ -838,7 +838,7 @@ async function playRound(cfg, plan) {
     byCls('arc-level')[0].click();
     ok(byCls('arc-pick').length === 4, 'the level picker lists A1 to B2');
     byCls('arc-pick')[0].click();                          // goBack -> history.back -> popstate -> board
-    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 8, 'picking a level sets it and goes home');
+    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 10, 'picking a level sets it and goes home');
   }
 
   // ---- Phrases: the topic focus and the conversations (js/fr-convo.js). The real phrases and conversations. ----------------------------------------

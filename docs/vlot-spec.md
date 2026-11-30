@@ -89,7 +89,7 @@ Authors write frames; the build computes what it can and the gate checks the res
 - **volg** and **geen**: fully authored `{ q, a, o, x?, e, w, wn?, t, b }`.
 
 ## Build and check (state 14 Nov 2026)
-Banks: ww 1,480, dehet 659, volg 391, geen 316, mv 374; words 2,800; phrases 651; 12 voiced conversations; 22 cards (ovt and vtt carry strong-verb tabs).
+Banks: ww 1,480, dehet 659, volg 391, geen 316, mv 374, er 292 (tile "Er, hem, ze": topics ref, dd, ons, prep computed from words.js gender and the preposition; pers, er authored), verg 124 (tile "Vergelijken": comp, sup, irr computed from adjective forms in words.js; dan authored); words 2,800; phrases 651; 12 voiced conversations; 24 cards (ovt and vtt carry strong-verb tabs; ref and verg are the new ones).
 - Data: `sh tools/nl/vendor-get.sh`, then `node tools/nl/build-verbs.js`, `build-words.js` (fixes: src/word-fix*.json, merged), `build-phrases.js`, `build-gaps.js` (tools/nl/gaps-lib.js holds the rules; src/drop.json drops by q), `build-cards.js`, `node tools/build-convos.js nl`, `tools/ar/vendor/venv/bin/python tools/build-convo-audio.py nl`.
 - After any change under nederlands/: `node tools/nl/bump-cache.js`, then `node tools/test-nederlands.js && node tools/test-nederlands-app.js`.
 - Blind judge: `node tools/nl/make-blind.js`, judges write tools/nl/judge/*.verdict.json, `node tools/nl/score-blind.js`. First pass: 3,230 judged, 99.7% agreed; 10 ambiguous items dropped, zal/kan/wil accepted beside zult/kunt/wilt for jij and u.

@@ -18,6 +18,8 @@
  * freagair  { q, v?, t?, p?, pol, a?, o?, e, w?, b } question; yes/no echo
  * tais      { q, a, o, e, w, wg?, b, t }            authored answers
  * seimhiu   { q, base, r, e, w, wg?, b, t }         q has "___ (base)"; r = len ecl t ts h none
+ *           { q, base, e, b, t: 'gin' }             genitive, computed from words.js
+ * ceist     see tools/ga/ceist-lib.js               question words, time, days, dates
  * ========================================================================== */
 'use strict';
 const fs = require('fs');
@@ -27,7 +29,7 @@ const GA = require(path.join(ROOT, 'gaeilge/js/ga-text.js'));
 const VERBS = require(path.join(ROOT, 'gaeilge/data/verbs.js'));
 const byV = {}; VERBS.forEach(v => { byV[v.v] = v; });
 
-const KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu'];
+const KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu', 'ceist'];
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TENSES = ['lait', 'gnathlait', 'caite', 'fhaist', 'coinn', 'gnath', 'ord'];
 const PERSONS = ['me', 'tu', 'se', 'si', 'muid', 'sibh', 'siad', 'saor'];
@@ -307,7 +309,7 @@ function ginideach(it, why) {
   if (o.length < 3) return why('only ' + o.length + ' shapes');
   const prep = GEN_PREP.find(p => (' ' + before.toLowerCase() + ' ').indexOf(' ' + p + ' ') !== -1);
   const vn = /(^| )ag \S+( an| na)?$/.test(before.toLowerCase()) && !/ag (bun|barr|geata|deireadh)/.test(before);
-  const lead = prep ? prep.charAt(0).toUpperCase() + prep.slice(1) + ' takes the genitive' : vn ? 'The object of ag + verbal noun is genitive' : art === 'an' || art === 'na' ? 'Of the: genitive' : 'Of: genitive';
+  const lead = prep ? prep.charAt(0).toUpperCase() + prep.slice(1) + ' takes the genitive' : vn ? 'The object of ag + verbal noun is genitive' : art === 'an' || art === 'na' ? 'Of the: genitive' : 'After a noun or a quantity: genitive';
   const ch = a === nom ? nom + ' keeps its form' : nom + ' becomes ' + a;
   const how = art === 'an' ? ', masculine' : art === 'na' ? ', feminine' : '';
   return { k: 'seimhiu', q: it.q, a, o, e: it.e, w: it.w || lead + how + '. ' + ch.charAt(0).toUpperCase() + ch.slice(1) + '.', wg: 'An tuiseal ginideach: ' + a + '.', b: it.b, t: 'gin', base: it.base };
@@ -333,7 +335,8 @@ function seimhiu(it, why) {
   if (o.length < 2) return why('the word has only one shape');
   return { k: 'seimhiu', q: it.q, a, x: alt && alt !== it.base ? [alt] : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b, t: it.t, base: it.base, r: it.r };
 }
-const MAKERS = { briathra, forainm, freagair, tais: authored('tais'), seimhiu };
+const CEIST = require('./ceist-lib.js')({ GA, byV, uniq, shuffleSeed, words, genderOf });
+const MAKERS = { briathra, forainm, freagair, tais: authored('tais'), seimhiu, ceist: CEIST.make };
 
 const DROP = (function () {
   const f = path.join(__dirname, 'src', 'drop.json');
@@ -346,12 +349,15 @@ function buildKind(kind) {
   fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().forEach(f => {
     let arr;
     try { arr = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { rejected.push(`${f}: bad JSON ${e.message}`); return; }
-    arr.forEach((it, i) => {
+    (kind === 'ceist' ? [].concat(...arr.map(CEIST.expand)) : arr).forEach((it, i) => {
       if (DROP.has(it.q)) return;
       let msg = null;
       const why = m => { msg = m; return null; };
-      const okc = common(it, why);
-      const r = okc === true ? MAKERS[kind](it, why) : null;
+      // ceist items are written by their maker (a question word or a value fills them in), so they are checked after
+      const r0 = kind === 'ceist' || it.t === 'gin' ? MAKERS[kind](it, why) : it;
+      const okc = r0 ? common(r0, why) : null;
+      const r = okc === true ? (r0 === it ? MAKERS[kind](it, why) : r0) : null;
+      if (r && DROP.has(r.q)) return;
       if (!r) { rejected.push(`${f}#${i} ${it.q}: ${msg}`); return; }
       if (seen.has(r.q)) { rejected.push(`${f}#${i} duplicate: ${r.q}`); return; }
       seen.add(r.q);
@@ -392,4 +398,4 @@ if (require.main === module) {
     bad += rejected.length;
   });
 }
-module.exports = { buildKind, PREP, PREP_PERSONS, MAKERS };
+module.exports = { buildKind, PREP, PREP_PERSONS, MAKERS, CEIST };

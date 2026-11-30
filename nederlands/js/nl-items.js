@@ -1,7 +1,7 @@
 /* ============================================================================
  * NL ITEMS: the item source for the round engine (js/gameround.js).
  *
- * Kinds: ww, dehet, volg, geen, mv (the GAP banks, one array
+ * Kinds: ww, dehet, volg, geen, mv, er, verg (the GAP banks, one array
  * window.NL_BANK filtered by k), woorden (the word grind over window.NL_WORDS),
  * zinnen (window.NL_PHRASES), speel (the mix). The rule that runs through all of
  * them: TAP FIRST, TYPE ONCE KNOWN. An item answered right once (and not missed
@@ -13,8 +13,8 @@
 window.NLItems = (function () {
   var NL = window.NL, GC = window.NLCore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['ww', 'dehet', 'volg', 'geen', 'mv'];
-  var GRAMMAR_KINDS = ['dehet', 'volg', 'geen', 'mv'];
+  var GAP_KINDS = ['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'];
+  var GRAMMAR_KINDS = ['dehet', 'volg', 'geen', 'mv', 'er', 'verg'];
   var RECENT_KEY = 'vlot.recent', RECENT_KEEP = 80;
 
   function rnd(rng) { return (rng || Math.random)(); }
@@ -357,10 +357,10 @@ window.NLItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% ww, 35% woorden, 10% zinnen, 20% the four grammar tiles (5% each).
+  /* 30% ww, 30% woorden, 10% zinnen, 30% the six grammar tiles (5% each).
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
   function mixItem(rung, rng, opts) {
-    var table = [['ww', 35], ['woorden', 35], ['zinnen', 10]];
+    var table = [['ww', 30], ['woorden', 30], ['zinnen', 10]];
     GRAMMAR_KINDS.forEach(function (k) { table.push([k, 5]); });
     var live = table.filter(function (r) { return bankCount(r[0]) > 0; });
     var order = [];

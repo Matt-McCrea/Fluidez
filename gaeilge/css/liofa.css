@@ -708,6 +708,10 @@ a.arc-mode { text-decoration:none; }
 .arc-grid.arc-row3 { grid-template-columns:repeat(3,1fr); gap:10px; }
 .arc-grid.arc-row3.arc-main4 { grid-template-columns:1fr 1fr; }   /* with Conversations: two by two */
 .arc-grid.arc-row4 { grid-template-columns:repeat(4,1fr); gap:8px; }
+/* five grammar tiles: three, then two; on a phone two by two and the last one wide */
+.arc-grid.arc-row5 { grid-template-columns:repeat(6,1fr); }
+.arc-row5 .arc-tile { grid-column:span 2; }
+.arc-row5 .arc-tile:nth-child(n+4) { grid-column:span 3; }
 .arc-row3 .arc-tile, .arc-row4 .arc-tile { padding:13px 10px 11px 14px; min-height:112px; }
 .arc-row4 .arc-tile { padding:12px 6px 10px 12px; }
 .arc-row3 .arc-name { font-size:1.02rem; }
@@ -722,6 +726,8 @@ a.arc-mode { text-decoration:none; }
 .arc-data { min-height:26px; }
 @media (max-width:440px) {
   .arc-grid.arc-row4 { grid-template-columns:1fr 1fr; gap:10px; }
+  .arc-row5 .arc-tile, .arc-row5 .arc-tile:nth-child(n+4) { grid-column:auto; }
+  .arc-row5 .arc-tile:last-child { grid-column:1 / -1; }
   .arc-row4 .arc-name { font-size:.95rem; }
   .arc-row4 .arc-en { font-size:.7rem; }
 }

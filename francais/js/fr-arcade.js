@@ -2,8 +2,8 @@
  * FR ARCADE: Couramment's whole application layer (ported from Fluidez js/arcade.js).
  *
  *   1. THE BOARD. A big Jouer (the mix), a row of three (Verbes, Mots, Phrases)
- *      and a row of four grammar tiles (Le ou la, Pronoms, Négation,
- *      Prépositions). French labels with a small English line. A tile whose bank is
+ *      and six grammar tiles (Le ou la, Pronoms, Négation,
+ *      Prépositions, Questions, Comparer). French labels with a small English line. A tile whose bank is
  *      empty says "bientôt" and is not tappable: a missing bank never crashes.
  *   2. THE SHEET: Tranquille (10 questions, no clock) or Contre la montre (60 s),
  *      and a tense / topic picker.
@@ -109,7 +109,9 @@
     { key: 'genre', kind: 'genre', hue: '#b84a6e', fr: 'Le ou la', en: 'Le or la', rule: 'le or la, ce or cette, grand or grande: the small word changes with the noun' },
     { key: 'pron', kind: 'pron', hue: '#a86b12', fr: 'Pronoms', en: 'Pronouns', rule: 'je le vois, je lui parle, j\'y vais, j\'en veux: which little word, and where it goes' },
     { key: 'neg', kind: 'neg', hue: '#4a5a6a', fr: 'Négation', en: 'Negation', rule: 'ne ... pas goes round the verb; after a negative, du becomes de' },
-    { key: 'prep', kind: 'prep', hue: '#21706b', fr: 'Prépositions', en: 'Prepositions', rule: 'à Paris, en France, au Japon: the small word before a place or a verb' }
+    { key: 'prep', kind: 'prep', hue: '#21706b', fr: 'Prépositions', en: 'Prepositions', rule: 'à Paris, en France, au Japon: the small word before a place or a verb' },
+    { key: 'ques', kind: 'ques', hue: '#7a4a8a', fr: 'Questions', en: 'Questions', rule: 'est-ce que, parlez-vous, quel, où, qui ou que: asking, and joining with a relative word' },
+    { key: 'comp', kind: 'comp', hue: '#8a5a2a', fr: 'Comparer', en: 'Comparing', rule: 'plus grand que, aussi grand que, meilleur, le plus grand: more, less and the most' }
   ];
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -172,11 +174,12 @@
     var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
+    wrap.appendChild(tileRow('arc-grid arc-row4 arc-row6', GAMES.slice(4, 10)));
     wrap.appendChild(progressPanel());
 
     wrap.appendChild(el('div', 'arc-foot',
       'Forms and glosses: English Wiktionary via kaikki.org (CC BY-SA 4.0). Word order: FrequencyWords fr, OpenSubtitles (CC BY-SA 4.0).'));
+    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
     var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
@@ -458,7 +461,7 @@
     VIEW = 'wtest';
     var arc = loadArc(), wt = arc.wordTest || {};
     var pos = wt.pos || 0, marked = wt.marked || 0, session = 0;
-    var cur = null, locked = false, timer = null;
+    var cur = null, locked = false, timer = null, vbtn = null;
     var persist = function () { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); };
     clear(h);
     var wrap = el('div', 'arc-stats arc-wt');
@@ -488,6 +491,8 @@
       clearTimeout(timer);
       if (VIEW !== 'wtest') return;                // left by the back gesture
       locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
+      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
+      vbtn = null;
       input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
       var n = GI.wordTestNext(pos);
       paintCount();
@@ -503,6 +508,7 @@
       GI.wordTestRight(cur.e);
       marked++; session++; pos = cur.pos + 1;
       input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
+      if (window.Voice) window.Voice.auto(cur.e.full);
       sfx('good'); persist(); paintCount();
       timer = setTimeout(next, 350);
     }
@@ -512,6 +518,7 @@
       pos = cur.pos + 1;
       input.classList.add('wrong'); input.disabled = true;
       fb.textContent = cur.e.full; fb.className = 'arc-wt-fb bad';
+      if (window.Voice) { window.Voice.auto(cur.e.full); vbtn = window.Voice.button(cur.e.full); wrap.appendChild(vbtn); }
       sfx('wrong'); persist();
       timer = setTimeout(next, 1600);
       fb.onclick = function () { fb.onclick = null; next(); };
@@ -918,6 +925,7 @@
         txt.appendChild(el('span', 'arc-known-en', e.en));
         txt.appendChild(el('span', 'arc-known-tx', e.fr));
         row.appendChild(cb); row.appendChild(txt);
+        if (window.Voice) row.appendChild(window.Voice.button(e.fr));
         cb.addEventListener('change', function () {
           setOn(e.id, cb.checked);
           paint();
@@ -1229,6 +1237,7 @@
              '. Press Clear and reload to start again.');
         return;
       }
+      if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'FR_WORD_AUDIO', ns: 'couramment.', kinds: ['mots', 'phrases'] });
       board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1242,7 +1251,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'couramment.', lang: 'fr', htmlLang: 'fr', label: 'Aujourd\'hui', host: host,
+        voice: true, ns: 'couramment.', lang: 'fr', htmlLang: 'fr', label: 'Aujourd\'hui', host: host,
         check: function (given, o) { return window.FR.check(given, [o.x].concat(o.alts || [])); },
         onOpen: function () { pushView('hoy'); }, onExit: goBack,
         top: function (t) { return topBar(t); }

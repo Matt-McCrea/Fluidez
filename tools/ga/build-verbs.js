@@ -69,7 +69,7 @@ const BI_PLAN = {
 };
 
 // BuNaMo slips found in review: [verb, BuNaMo tense, person] -> corrected form
-const OVERRIDES = { 'léigh|Cond|Pl1': 'léifimis' };
+const OVERRIDES = { 'léigh|Cond|Pl1': 'léifimis', 'pléigh|Cond|Pl1': 'pléifimis' };
 function find(forms, t, dep, p, v) {
   if (v && OVERRIDES[v + '|' + t + '|' + p]) return OVERRIDES[v + '|' + t + '|' + p];
   const x = forms.find(f => f.t === t && f.dep === dep && f.p === p);

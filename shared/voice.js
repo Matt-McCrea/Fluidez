@@ -60,7 +60,7 @@ window.Voice = (function () {
     s.src = CFG.map;
     s.onload = function () { loading = false; ready(CFG.global && window[CFG.global]); };
     s.onerror = function () { loading = false; };
-    document.head.appendChild(s);
+    (document.head || document.documentElement).appendChild(s);
   }
   function init(cfg) {
     for (var k in cfg) CFG[k] = cfg[k];
@@ -160,6 +160,7 @@ window.Voice = (function () {
     b.type = 'button';
     b.className = 'voice-mute';
     b.addEventListener('click', function () { setMuted(!muted()); });
+    controls = controls.filter(function (x) { return x.isConnected !== false; });   // the board redraws
     controls.push(b);
     paint(b);
     return b;
@@ -169,10 +170,13 @@ window.Voice = (function () {
     b.textContent = off ? 'Voice: off' : 'Voice: on';
     b.setAttribute('aria-pressed', off ? 'true' : 'false');
   }
-  function refreshControls() { controls.forEach(paint); }
+  function refreshControls() {
+    controls = controls.filter(function (b) { return b.isConnected !== false; });
+    controls.forEach(paint);
+  }
 
   function injectStyle() {
-    if (document.getElementById('voice-style')) return;
+    if (!document.getElementById || document.getElementById('voice-style')) return;
     var s = document.createElement('style');
     s.id = 'voice-style';
     s.textContent =
@@ -182,7 +186,7 @@ window.Voice = (function () {
       '.voice-btn[hidden]{display:none}.voice-btn:active{transform:scale(.92)}' +
       '.voice-mute{font:inherit;font-size:.9em;padding:6px 10px;border:1px solid var(--border,#8884);border-radius:8px;' +
       'background:var(--panel,transparent);color:var(--text,inherit);cursor:pointer}';
-    document.head.appendChild(s);
+    (document.head || document.documentElement).appendChild(s);
   }
 
   /* Run fn once the map is loaded (now when it is). */

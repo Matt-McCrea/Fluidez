@@ -171,12 +171,12 @@ W.ARHuruf._reset();
 {
   W.ARArcade.board();
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 8 && byCls('arc-seg').length === 1, `empty banks: expected 8 tiles and the toggle, got ${tiles.length}`);
-  ok(soon.length === 7 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: seven tiles say coming soon');
-  ok(tiles.filter(t => t.disabled).length === 7, 'empty banks: only Huruf is tappable');
+  ok(tiles.length === 9 && byCls('arc-seg').length === 1, `empty banks: expected 9 tiles and the toggle, got ${tiles.length}`);
+  ok(soon.length === 8 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: eight tiles say coming soon');
+  ok(tiles.filter(t => t.disabled).length === 8, 'empty banks: only Huruf is tappable');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Ilab must be disabled');
-  ['Afʿāl', 'Kalimāt', 'ʿIbārāt', 'Ḥarakāt', 'Jidhr', 'Jumūʿ', 'Ḍamāʾir', 'Ḥurūf'].forEach(l => ok(tiles.some(t => t.textContent.indexOf(l) !== -1), 'no tile for ' + l));
-  ['Verbs', 'Words', 'Phrases', 'Vowels', 'Root and pattern', 'Plurals', 'Pronouns', 'The script'].forEach(e => ok(tiles.some(t => t.textContent.indexOf(e) !== -1), 'tile lacks English ' + e));
+  ['Afʿāl', 'Kalimāt', 'ʿIbārāt', 'Ḥarakāt', 'Jidhr', 'Jumūʿ', 'Ḍamāʾir', 'Muṭābaqa', 'Ḥurūf'].forEach(l => ok(tiles.some(t => t.textContent.indexOf(l) !== -1), 'no tile for ' + l));
+  ['Verbs', 'Words', 'Phrases', 'Vowels', 'Root and pattern', 'Plurals', 'Pronouns', 'Agreement', 'The script'].forEach(e => ok(tiles.some(t => t.textContent.indexOf(e) !== -1), 'tile lacks English ' + e));
   ok(tiles.every(t => t.all(n => n.cls().includes('ar') && n.attrs.dir === 'rtl').length === 1), 'every tile label is an .ar node');
   ok(byCls('arc-fail').length === 0 && allText().indexOf('Your progress') !== -1, 'the board fell into the failure screen or lacks progress');
   ok(W.ARItems.next('imir', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
@@ -203,7 +203,8 @@ W.AR_BANK = [
   P('harakat', 'majhul', 'A2', '___ الرِّسَالَةُ.', 'was written', 'كُتِبَتْ', ['كُتِبَتْ', 'كَتَبَتْ', 'كَتَبْتُ', 'كُتِبْتُ'], 'The letter was written.', 'The passive.'),
   P('jidhr', 'pattern', 'A2', 'ك ت ب ← ___', 'a place with books', 'مَكْتَبَة', ['مَكْتَبَة', 'كَاتِب', 'كِتَاب', 'مَكْتُوب'], 'library', 'Root *ك ت ب*.'),
   P('jumu', 'broken', 'A1', 'كِتَاب ← ___', 'plural', 'كُتُب', ['كُتُب', 'كِتَابَات', 'كَاتِبُون', 'مَكَاتِب'], 'books', 'Broken plural.'),
-  P('damair', 'prep', 'A1', 'الْكِتَابُ ___.', 'with me', 'مَعِي', ['مَعِي', 'مَعَكَ', 'مَعَهُ', 'مَعَنَا'], 'The book is with me.', '*مَعَ* plus *ي*.')
+  P('damair', 'prep', 'A1', 'الْكِتَابُ ___.', 'with me', 'مَعِي', ['مَعِي', 'مَعَكَ', 'مَعَهُ', 'مَعَنَا'], 'The book is with me.', '*مَعَ* plus *ي*.'),
+  P('mutabaqa', 'adj', 'A1', 'عِنْدِي سَيَّارَةٌ ___.', 'new', 'جَدِيدَةٌ', ['جَدِيدَةٌ', 'جَدِيدٌ', 'جَدِيدَاتٌ', 'الْجَدِيدَةُ'], 'I have a new car.', '*سَيَّارَة* is feminine.')
 ];
 const WD = (ar, en, g, th, r, pl) => ({ ar, en, g, pl, pos: 'n', th, b: 'A1', r });
 W.AR_WORDS = [WD('كِتَاب', 'book', 'm', 'school', 1, 'كُتُب'), WD('قَلَم', 'pen', 'm', 'school', 2), WD('مَدْرَسَة', 'school', 'f', 'school', 3),
@@ -225,7 +226,7 @@ W.Profile.markPlaced();
 W.Profile.set('B2');                                   // widest pool
 
 // ---- every kind deals an item that scores (the fixtures first, then the repository's own banks) -------------------------------------------------------------------------------
-['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'kalimat', 'ibarat', 'imir'].forEach(kind => {
+['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa', 'kalimat', 'ibarat', 'imir'].forEach(kind => {
   let dealt = 0, scored = 0;
   const live = GI.bankCount(kind) > 0;
   for (let i = 0; i < 20; i++) {
@@ -444,13 +445,28 @@ W.Profile.set('B2');                                   // widest pool
 {
   const fx = { b: W.AR_BANK, w: W.AR_WORDS, p: W.AR_PHRASES };
   W.AR_BANK = REAL.b || []; W.AR_WORDS = REAL.w || []; W.AR_PHRASES = REAL.p || []; GI.reset(); wipeSrs();
-  ['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'kalimat', 'ibarat', 'imir'].forEach(kind => {
+  ['afal', 'harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa', 'kalimat', 'ibarat', 'imir'].forEach(kind => {
     for (let i = 0; i < 25; i++) {
       const it = GI.next(kind, 3, rng, { grind: { asked: 0, newN: 0, used: {} }, pv: 'all' });
       if (!it) continue;
       ok(it.play !== 'choose' || it.hear || (it.options.length === 4 && it.options.indexOf(it.answer) !== -1 && (it.kind === 'harakat' || new Set(it.options.map(AR.strip)).size === 4)), `real ${kind}: four options, distinct once faded`);
     }
   });
+  { // every gap item has its own card, though many share a sentence; the mix deals the new tile; its topics have units and cards
+    const ids = new Set(), all = REAL.b || [];
+    all.forEach(g => ids.add(GI.gapId(g)));
+    ok(ids.size === all.length, 'gap ids repeat: ' + (all.length - ids.size));
+    const seen = {};
+    for (let i = 0; i < 300; i++) { const it = GI.next('imir', 3, rng, { grind: { asked: 0, newN: 0, used: {} }, pv: 'all' }); if (it) seen[it.kind] = 1; }
+    GI.GRAMMAR_KINDS.forEach(k => ok(seen[k], 'the mix never dealt ' + k));
+    GI.topicsOf('mutabaqa').concat(['article', 'person']).forEach(t => {
+      const u = W.ARCheck.UNITS.filter(x => (x.k === 'mutabaqa' || x.k === 'harakat') && x.t === t)[0];
+      ok(u && W.AR_CARDS[u.card], 'no unit or card for the topic ' + t);
+    });
+    W.Profile.set('A1');
+    ['jumu', 'harakat', 'mutabaqa'].forEach(k => { const it = GI.next(k, 1, rng, {}); ok(it && it.level === 'full', k + ': an A1 item deals with every vowel'); });
+    W.Profile.set('B2');
+  }
   W.AR_BANK = fx.b; W.AR_WORDS = fx.w; W.AR_PHRASES = fx.p; GI.reset(); wipeSrs();
 }
 
@@ -746,7 +762,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     W.ARArcade.board();
     ok(byCls('arc-pick').length === 10 && byCls('arc-tile').length === 0 && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no board');
     byCls('arc-seg-b')[1].click();
-    ok(byCls('arc-tile').length === 8 && !byCls('arc-tile').some(t => /Takallam/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
+    ok(byCls('arc-tile').length === 9 && !byCls('arc-tile').some(t => /Takallam/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
     byCls('arc-seg-b')[0].click();
     ok(S.mode() === 'talk' && byCls('arc-pick').length === 10 && JSON.parse(JSON.stringify(store['talaqa.mode'])) === 'talk', 'switching back to Talk works any time');
     store['talaqa.mode'] = 'script';

@@ -29,6 +29,8 @@ window.ARCheck = (function () {
     { id: 'la',        k: 'afal', t: 'la',        card: 'la',        label: { ar: 'لَا', en: 'lā, the present negative' } },
     { id: 'kana',      k: 'afal', t: 'kana',      card: 'kana',      label: { ar: 'كَانَ', en: 'kāna' } },
     { id: 'majhul',    k: 'afal', t: 'majhul',    card: 'majhul',    label: { ar: 'الْمَجْهُول', en: 'The passive' } },
+    { id: 'harakat:article', k: 'harakat', t: 'article', card: 'article', label: { ar: 'اَلْ', en: 'Sun and moon letters' } },
+    { id: 'harakat:person',  k: 'harakat', t: 'person',  card: 'persons', label: { ar: 'مَنْ؟', en: 'The last vowel: who did it' } },
     { id: 'harakat:wasl',   k: 'harakat', t: 'wasl',   card: 'harakat', label: { ar: 'الْوَصْل', en: 'Joining words' } },
     { id: 'harakat:shadda', k: 'harakat', t: 'shadda', card: 'harakat', label: { ar: 'الشَّدَّة', en: 'Shadda' } },
     { id: 'harakat:tanwin', k: 'harakat', t: 'tanwin', card: 'harakat', label: { ar: 'التَّنْوِين', en: 'Tanwīn' } },
@@ -41,7 +43,16 @@ window.ARCheck = (function () {
     { id: 'jumu:dual',   k: 'jumu', t: 'dual',   card: 'plural', label: { ar: 'الْمُثَنَّى', en: 'The dual' } },
     { id: 'damair:poss', k: 'damair', t: 'poss', card: 'damair', label: { ar: 'ضَمَائِر الْمِلْك', en: 'On nouns' } },
     { id: 'damair:obj',  k: 'damair', t: 'obj',  card: 'damair', label: { ar: 'ضَمَائِر الْمَفْعُول', en: 'On verbs' } },
-    { id: 'damair:prep', k: 'damair', t: 'prep', card: 'damair', label: { ar: 'مَعَ الْحُرُوف', en: 'On prepositions' } }
+    { id: 'damair:prep', k: 'damair', t: 'prep', card: 'damair', label: { ar: 'مَعَ الْحُرُوف', en: 'On prepositions' } },
+    { id: 'mutabaqa:adj',    k: 'mutabaqa', t: 'adj',    card: 'mutabaqa', label: { ar: 'الصِّفَة', en: 'Adjective beside its noun' } },
+    { id: 'mutabaqa:pred',   k: 'mutabaqa', t: 'pred',   card: 'mutabaqa', label: { ar: 'الْخَبَر', en: 'The house is big' } },
+    { id: 'mutabaqa:def',    k: 'mutabaqa', t: 'def',    card: 'mutabaqa', label: { ar: 'الْبَيْتُ الْكَبِير', en: 'The big house' } },
+    { id: 'mutabaqa:colour', k: 'mutabaqa', t: 'colour', card: 'mutabaqa', label: { ar: 'الْأَلْوَان', en: 'Colours' } },
+    { id: 'mutabaqa:things', k: 'mutabaqa', t: 'things', card: 'things',   label: { ar: 'جَمْع الْأَشْيَاء', en: 'Plurals of things' } },
+    { id: 'mutabaqa:people', k: 'mutabaqa', t: 'people', card: 'things',   label: { ar: 'جَمْع النَّاس', en: 'Plurals of people' } },
+    { id: 'mutabaqa:verb',   k: 'mutabaqa', t: 'verb',   card: 'subject',  label: { ar: 'الْفِعْل وَالْفَاعِل', en: 'Verb and subject' } },
+    { id: 'mutabaqa:first',  k: 'mutabaqa', t: 'first',  card: 'subject',  label: { ar: 'الْفِعْل أَوَّلًا', en: 'The verb first' } },
+    { id: 'mutabaqa:dual',   k: 'mutabaqa', t: 'dual',   card: 'subject',  label: { ar: 'الْمُثَنَّى', en: 'Two' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
@@ -89,7 +100,7 @@ window.ARCheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['imir', 'afal', 'kalimat', 'ibarat', 'harakat', 'jidhr', 'jumu', 'damair'];
+  var GAME_KEYS = ['imir', 'afal', 'kalimat', 'ibarat', 'harakat', 'jidhr', 'jumu', 'damair', 'mutabaqa'];
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;
@@ -129,8 +140,8 @@ window.ARCheck = (function () {
     var recent = recentQs(), ub = Math.max(unitBand(u), playerIx());
     function shuffle(a) { return window.ARCore.shuffle(a, rng); }
     var tiers = [
-      all.filter(function (x) { return bandIx(x.b) <= ub && recent.indexOf(x.q) === -1; }),
-      all.filter(function (x) { return recent.indexOf(x.q) === -1; }),
+      all.filter(function (x) { return bandIx(x.b) <= ub && recent.indexOf(x.i ? x.q + '|' + x.i : x.q) === -1; }),
+      all.filter(function (x) { return recent.indexOf(x.i ? x.q + '|' + x.i : x.q) === -1; }),
       all
     ];
     var out = [], seen = {};

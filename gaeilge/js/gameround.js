@@ -459,6 +459,7 @@ window.GameRound = (function () {
         }
       }
       writeBack(item, result);
+      if (window.Voice) window.Voice.afterAnswer(item);
       if (cfg.onResolve) cfg.onResolve(item, result);
       rung = GS.nextRung(rung, result, rungCap, item && item.play);
       bestRung = Math.max(bestRung, rung);
@@ -557,6 +558,7 @@ window.GameRound = (function () {
         answerRow.appendChild(el('span', 'g-fb-answer', headline));
         box.appendChild(answerRow);
       }
+      if (window.Voice && window.Voice.wants(item)) answerRow.appendChild(window.Voice.button(item.answer));
       var why = item.note || (item.reveal && item.reveal !== item.answer ? item.reveal : null);
       var whyEl = null;
       if (why) { whyEl = el('span', 'g-fb-note', why); box.appendChild(whyEl); }

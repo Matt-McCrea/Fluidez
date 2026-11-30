@@ -141,7 +141,7 @@ eq(wd('heureux').fpl, 'heureuses', 'heureux fpl'); eq(wd('beau').mpl, 'beaux', '
 
 // ---- data: gap banks (re-run the build gate on every built item) --------------------
 const LIB = require(path.join(ROOT, 'tools/fr/gaps-lib.js'));
-['vb', 'genre', 'pron', 'neg', 'prep'].forEach(k => {
+['vb', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'].forEach(k => {
   const items = require(path.join(ROOT, 'francais/data/gaps-' + k + '.js'));
   const seenQ = {};
   items.forEach((it, i) => {

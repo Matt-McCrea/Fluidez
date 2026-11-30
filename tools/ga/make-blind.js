@@ -8,7 +8,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 global.window = global;
-const kinds = process.argv.slice(2).length ? process.argv.slice(2) : ['briathra', 'seimhiu', 'tais', 'freagair', 'forainm'];
+const kinds = process.argv.slice(2).length ? process.argv.slice(2) : ['briathra', 'seimhiu', 'tais', 'freagair', 'forainm', 'ceist'];
 const out = path.join(__dirname, 'judge');
 kinds.forEach(k => {
   window.GA_BANK = [];

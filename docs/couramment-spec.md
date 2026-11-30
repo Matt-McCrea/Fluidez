@@ -46,6 +46,8 @@ Vlot's shape (`k q a x o e w wf b t`, `wf` the why in French). Topic keys:
 - **genre** (computed from words.js): `art` (le, la, l', les, un, une), `part` (du, de la, de l', des), `contr` (au, aux, du, des after à and de), `adj` (agreement and position: grand, grande, grands, grandes; beau, bel, belle), `dem` (ce, cet, cette, ces), `poss` (mon, ma, mes; mon before a feminine vowel noun).
 - **pron** (authored): `cod` (le, la, les, l'), `coi` (lui, leur), `y`, `en`, `ordre` (je le lui donne, donne-le-moi), `ton` (moi, toi, lui, eux), `rel` (qui, que, dont, où).
 - **neg** (authored): `pas` (ne ... pas round the verb, round the auxiliary, ne pas + infinitive), `pasde` (pas de after a negative), `autres` (jamais, plus, rien, personne, aucun, ni ... ni), `que` (ne ... que), `familier` recognised only (spoken French drops ne; typed answers accept it, never taught as the answer).
+- **ques** (authored, 259): `esk` (est-ce que, qu'est-ce que), `inv` (inversion, t between vowels), `quel` (quel, lequel, exclamations), `mots` (où, quand, comment, qui, quoi), `relatif` (qui, que, dont, où, ce qui, ce dont, lequel).
+- **comp** (116, answers computed from words.js agreement where possible): `degre` (plus, moins, aussi, autant, de, que), `accord` (adjective after plus), `bon` (meilleur, mieux, pire), `sup` (le plus, la moins).
 - **prep** (authored): `lieu` (à Paris, en France, au Japon, aux États-Unis, chez), `verbe` (commencer à, finir de, essayer de, penser à), `temps` (depuis, pendant, il y a, dans, en), `moyen` (en voiture, à pied, à vélo).
 
 ### Frames (tools/fr/src/<kind>/*.json, built by tools/fr/build-gaps.js)

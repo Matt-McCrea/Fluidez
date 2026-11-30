@@ -548,7 +548,7 @@
     },
     {
      "t": "p",
-     "html": "Euro, kilo and the other measures stay singular after a number: <em>drie euro</em>, <em>twee kilo</em>, <em>vijf liter</em> (liter). A <b>pond</b> is half a kilo. Between the amount and the thing there is no word for of: <em>twee kilo appels</em>, <em>een pond kaas</em>, <em>een liter melk</em>. Food and drink in general take no article: <em>Ik wil graag kaas.</em>"
+     "html": "Euro, kilo, gram, pond and liter stay singular after a number: <em>drie euro</em>, <em>twee kilo</em>, <em>vijf liter</em> (five litres). Other words take their plural: <em>twee stukjes kaas</em>. A <b>pond</b> is half a kilo. Between the amount and the thing there is no word for of: <em>twee kilo appels</em>, <em>een pond kaas</em>, <em>een liter melk</em>. Food and drink in general take no article: <em>Ik wil graag kaas.</em>"
     },
     {
      "t": "h",
@@ -1130,7 +1130,8 @@
        "en": "Today I buy cheese.",
        "x": "Vandaag koop ik kaas.",
        "alts": [
-        "Ik koop vandaag kaas."
+        "Ik koop vandaag kaas.",
+        "Kaas koop ik vandaag."
        ]
       },
       {
@@ -1138,7 +1139,8 @@
        "x": "Op vrijdag eet ik vis.",
        "alts": [
         "Ik eet op vrijdag vis.",
-        "Ik eet vis op vrijdag."
+        "Ik eet vis op vrijdag.",
+        "Vis eet ik op vrijdag."
        ]
       },
       {
@@ -1160,7 +1162,10 @@
       },
       {
        "en": "Then Samir drinks tea.",
-       "x": "Dan drinkt Samir thee."
+       "x": "Dan drinkt Samir thee.",
+       "alts": [
+        "Samir drinkt dan thee."
+       ]
       },
       {
        "en": "Tomorrow we buy bread at the market.",
@@ -1180,7 +1185,12 @@
         "Vis lust ik niet, maar ik vind kaas lekker.",
         "Ik lust geen vis, maar kaas vind ik lekker.",
         "Ik vind vis niet lekker, maar ik vind kaas lekker.",
-        "Ik vind vis niet lekker, maar kaas vind ik lekker."
+        "Ik vind vis niet lekker, maar kaas vind ik lekker.",
+        "Vis lust ik niet, maar kaas vind ik lekker.",
+        "Ik lust geen vis, maar ik lust wel kaas.",
+        "Ik lust geen vis, maar wel kaas.",
+        "Ik hou niet van vis, maar ik hou wel van kaas.",
+        "Ik hou niet van vis, maar wel van kaas."
        ]
       },
       {
@@ -1773,7 +1783,9 @@
      "en": "Then she drinks coffee on the Brink.",
      "x": "Dan drinkt ze koffie op de Brink.",
      "alts": [
-      "Dan drinkt zij koffie op de Brink."
+      "Dan drinkt zij koffie op de Brink.",
+      "Ze drinkt dan koffie op de Brink.",
+      "Daarna drinkt ze koffie op de Brink."
      ]
     },
     {
@@ -1876,12 +1888,12 @@
      ]
     },
     {
-     "npc": "Dat is dan negen euro.",
-     "npcEn": "That comes to nine euros.",
+     "npc": "Dat is dan tien euro twintig.",
+     "npcEn": "That comes to ten euros twenty.",
      "intent": "Hand over the money and thank him.",
      "accept": [
       "Alstublieft. Dank u wel.",
-      "Alstublieft, negen euro. Dank u wel.",
+      "Alstublieft, tien euro twintig. Dank u wel.",
       "Dank u wel. Alstublieft."
      ]
     }
@@ -1937,7 +1949,7 @@
      "type": "question"
     }
    ],
-   "model": "Hoi Samir! Vandaag koop ik brood, kaas en appels op de markt. Ik wil graag twee kilo appels en een stukje kaas. Melk koop ik niet, want wij hebben melk. Wil je ook eieren? Dan koop ik zes eieren."
+   "model": "Hoi Samir! Vandaag koop ik brood, kaas en appels op de markt. Ik wil graag twee kilo appels en een stukje kaas. Melk koop ik niet, want wij hebben nog melk. Wil je ook eieren? Dan koop ik zes eieren."
   },
   {
    "id": "a1-05-w2",
@@ -2145,7 +2157,12 @@
     "Vis lust ik niet, maar ik vind kaas lekker.",
     "Ik lust geen vis, maar kaas vind ik lekker.",
     "Ik vind vis niet lekker, maar ik vind kaas lekker.",
-    "Ik vind vis niet lekker, maar kaas vind ik lekker."
+    "Ik vind vis niet lekker, maar kaas vind ik lekker.",
+    "Vis lust ik niet, maar kaas vind ik lekker.",
+    "Ik lust geen vis, maar ik lust wel kaas.",
+    "Ik lust geen vis, maar wel kaas.",
+    "Ik hou niet van vis, maar ik hou wel van kaas.",
+    "Ik hou niet van vis, maar wel van kaas."
    ],
    "why": "Lusten for food, lekker vinden for liking.",
    "lesson": "a1-05-l3"

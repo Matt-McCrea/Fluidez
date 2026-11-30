@@ -111,7 +111,8 @@
     { key: 'seimhiu', kind: 'seimhiu', hue: '#e89a3c', ga: 'Séimhiú agus urú', en: 'Lenition and eclipsis', rule: 'The first letter changes: bh, mb, t-, h' },
     { key: 'forainm', kind: 'forainm', hue: '#ea7a60', ga: 'Forainmneacha', en: 'Prepositional pronouns', rule: 'agam, leis, uaim: a preposition and a pronoun in one' },
     { key: 'tais', kind: 'tais', hue: '#4cc2d0', ga: 'Tá nó Is', en: 'Tá or Is', rule: 'Which verb says "is": tá or is' },
-    { key: 'freagair', kind: 'freagair', hue: '#e08fb0', ga: 'Freagair', en: 'Answer', rule: 'Answer the question the way Irish does: no yes or no' }
+    { key: 'freagair', kind: 'freagair', hue: '#e08fb0', ga: 'Freagair', en: 'Answer', rule: 'Answer the question the way Irish does: no yes or no' },
+    { key: 'ceist', kind: 'ceist', hue: '#8fb84e', ga: 'Ceisteanna', en: 'Questions, time and dates', rule: 'Question words, the clock, days, dates and how long' }
   ];
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -174,11 +175,12 @@
     var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
+    wrap.appendChild(tileRow('arc-grid arc-row4 arc-row5', GAMES.slice(4, 9)));
     wrap.appendChild(progressPanel());
 
     wrap.appendChild(el('div', 'arc-foot',
       'Verb forms: BuNaMo, Foras na Gaeilge (ODbL). Word order: Irish Word Frequency List, Michal Měchura (ODbL).'));
+    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
     var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
@@ -460,7 +462,7 @@
     VIEW = 'wtest';
     var arc = loadArc(), wt = arc.wordTest || {};
     var pos = wt.pos || 0, marked = wt.marked || 0, session = 0;
-    var cur = null, locked = false, timer = null;
+    var cur = null, locked = false, timer = null, vbtn = null;
     var persist = function () { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); };
     clear(h);
     var wrap = el('div', 'arc-stats arc-wt');
@@ -490,6 +492,8 @@
       clearTimeout(timer);
       if (VIEW !== 'wtest') return;                // left by the back gesture
       locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
+      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
+      vbtn = null;
       input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
       var n = GI.wordTestNext(pos);
       paintCount();
@@ -505,6 +509,7 @@
       GI.wordTestRight(cur.e);
       marked++; session++; pos = cur.pos + 1;
       input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
+      if (window.Voice) window.Voice.auto(cur.e.ga);
       sfx('good'); persist(); paintCount();
       timer = setTimeout(next, 350);
     }
@@ -514,6 +519,7 @@
       pos = cur.pos + 1;
       input.classList.add('wrong'); input.disabled = true;
       fb.textContent = cur.e.ga; fb.className = 'arc-wt-fb bad';
+      if (window.Voice) { window.Voice.auto(cur.e.ga); vbtn = window.Voice.button(cur.e.ga); wrap.appendChild(vbtn); }
       sfx('wrong'); persist();
       timer = setTimeout(next, 1600);
       fb.onclick = function () { fb.onclick = null; next(); };
@@ -927,6 +933,7 @@
         txt.appendChild(el('span', 'arc-known-en', e.en));
         txt.appendChild(el('span', 'arc-known-tx', e.ga));
         row.appendChild(cb); row.appendChild(txt);
+        if (window.Voice) row.appendChild(window.Voice.button(e.ga));
         cb.addEventListener('change', function () {
           setOn(e.id, cb.checked);
           paint();
@@ -1239,6 +1246,7 @@
              '. Press Clear and reload to start again.');
         return;
       }
+      if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'GA_WORD_AUDIO', ns: 'liofa.', kinds: ['focail', 'frasai'] });
       board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1252,7 +1260,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'liofa.', lang: 'ga', htmlLang: 'ga', label: 'Inniu', host: host,
+        voice: true, ns: 'liofa.', lang: 'ga', htmlLang: 'ga', label: 'Inniu', host: host,
         check: function (given, o) { return window.GA.check(given, [o.x].concat(o.alts || [])); },
         onOpen: function () { pushView('hoy'); }, onExit: goBack,
         top: function (t) { return topBar(t); }

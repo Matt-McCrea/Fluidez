@@ -710,10 +710,12 @@ a.arc-mode { text-decoration:none; }
 .arc-grid.arc-row3 { grid-template-columns:repeat(3,1fr); gap:10px; }
 .arc-grid.arc-row3.arc-main4 { grid-template-columns:1fr 1fr; }   /* with Conversations: two by two */
 .arc-grid.arc-row4 { grid-template-columns:repeat(4,1fr); gap:8px; }
+.arc-grid.arc-row4.arc-row6 { grid-template-columns:repeat(3,1fr); gap:8px; }
 .arc-row3 .arc-tile, .arc-row4 .arc-tile { padding:13px 10px 11px 14px; min-height:112px; }
 .arc-row4 .arc-tile { padding:12px 6px 10px 12px; }
 .arc-row3 .arc-name { font-size:1.02rem; }
 .arc-row4 .arc-name { font-size:.84rem; line-height:1.15; }
+.arc-row6 .arc-name { font-size:.92rem; }
 .arc-en { font-size:.72rem; color:var(--muted); line-height:1.25; min-height:1.8em; }
 .arc-row4 .arc-en { font-size:.64rem; }
 .arc-row3 .arc-pb { font-size:1.3rem; }
@@ -723,7 +725,7 @@ a.arc-mode { text-decoration:none; }
 .arc-row4 .arc-data { top:6px; right:5px; width:22px; height:22px; min-height:22px; }
 .arc-data { min-height:26px; }
 @media (max-width:440px) {
-  .arc-grid.arc-row4 { grid-template-columns:1fr 1fr; gap:10px; }
+  .arc-grid.arc-row4, .arc-grid.arc-row4.arc-row6 { grid-template-columns:1fr 1fr; gap:10px; }
   .arc-row4 .arc-name { font-size:.95rem; }
   .arc-row4 .arc-en { font-size:.7rem; }
 }

@@ -2,8 +2,8 @@
  * NL ARCADE: Vlot's whole application layer (ported from Fluidez js/arcade.js).
  *
  *   1. THE BOARD. A big Speel (the mix), a row of three (Werkwoorden, Woorden, Zinnen)
- *      and a row of four grammar tiles (De of het, Woordvolgorde, Niet of geen,
- *      Meervoud en -je). Dutch labels with a small English line. A tile whose bank is
+ *      and two rows of three grammar tiles (De of het, Woordvolgorde, Niet of geen,
+ *      Meervoud en -je, Er hem ze, Vergelijken). Dutch labels with a small English line. A tile whose bank is
  *      empty says "binnenkort" and is not tappable: a missing bank never crashes.
  *   2. THE SHEET: Rustig (10 questions, no clock) or Tegen de klok (60 s),
  *      and a tense / topic picker.
@@ -109,7 +109,9 @@
     { key: 'dehet', kind: 'dehet', hue: '#111111', nl: 'De of het', en: 'De or het', rule: 'de or het, deze or dit, grote or groot: the small word changes' },
     { key: 'volg', kind: 'volg', hue: '#0f0f0f', nl: 'Woordvolgorde', en: 'Word order', rule: 'The verb comes second, or last after dat and omdat' },
     { key: 'geen', kind: 'geen', hue: '#1d4fa8', nl: 'Niet of geen', en: 'Niet or geen', rule: 'geen goes before a noun with een or none, niet goes anywhere else' },
-    { key: 'mv', kind: 'mv', hue: '#d1291f', nl: 'Meervoud en -je', en: 'Plurals and -je', rule: 'boek, boeken, boekje: the ending of more than one, and of small' }
+    { key: 'mv', kind: 'mv', hue: '#d1291f', nl: 'Meervoud en -je', en: 'Plurals and -je', rule: 'boek, boeken, boekje: the ending of more than one, and of small' },
+    { key: 'er', kind: 'er', hue: '#f2c318', nl: 'Er, hem, ze', en: 'Er, him, them', rule: 'er for a place or a number, hem, het and ze for things, die or dat for that one' },
+    { key: 'verg', kind: 'verg', hue: '#111111', nl: 'Vergelijken', en: 'Comparing', rule: 'groot, groter dan, het grootst: bigger than and as big as' }
   ];
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -172,11 +174,13 @@
     var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
+    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(4, 7)));
+    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(7, 10)));
     wrap.appendChild(progressPanel());
 
     wrap.appendChild(el('div', 'arc-foot',
       'Forms and glosses: English Wiktionary via kaikki.org (CC BY-SA 4.0). Word order: FrequencyWords nl, OpenSubtitles (CC BY-SA 4.0).'));
+    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
     var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
@@ -458,7 +462,7 @@
     VIEW = 'wtest';
     var arc = loadArc(), wt = arc.wordTest || {};
     var pos = wt.pos || 0, marked = wt.marked || 0, session = 0;
-    var cur = null, locked = false, timer = null;
+    var cur = null, locked = false, timer = null, vbtn = null;
     var persist = function () { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); };
     clear(h);
     var wrap = el('div', 'arc-stats arc-wt');
@@ -488,6 +492,8 @@
       clearTimeout(timer);
       if (VIEW !== 'wtest') return;                // left by the back gesture
       locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
+      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
+      vbtn = null;
       input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
       var n = GI.wordTestNext(pos);
       paintCount();
@@ -503,6 +509,7 @@
       GI.wordTestRight(cur.e);
       marked++; session++; pos = cur.pos + 1;
       input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
+      if (window.Voice) window.Voice.auto(cur.e.full);
       sfx('good'); persist(); paintCount();
       timer = setTimeout(next, 350);
     }
@@ -512,6 +519,7 @@
       pos = cur.pos + 1;
       input.classList.add('wrong'); input.disabled = true;
       fb.textContent = cur.e.full; fb.className = 'arc-wt-fb bad';
+      if (window.Voice) { window.Voice.auto(cur.e.full); vbtn = window.Voice.button(cur.e.full); wrap.appendChild(vbtn); }
       sfx('wrong'); persist();
       timer = setTimeout(next, 1600);
       fb.onclick = function () { fb.onclick = null; next(); };
@@ -917,6 +925,7 @@
         txt.appendChild(el('span', 'arc-known-en', e.en));
         txt.appendChild(el('span', 'arc-known-tx', e.nl));
         row.appendChild(cb); row.appendChild(txt);
+        if (window.Voice) row.appendChild(window.Voice.button(e.nl));
         cb.addEventListener('change', function () {
           setOn(e.id, cb.checked);
           paint();
@@ -1227,6 +1236,7 @@
              '. Press Clear and reload to start again.');
         return;
       }
+      if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'NL_WORD_AUDIO', ns: 'vlot.', kinds: ['woorden', 'zinnen'] });
       board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1240,7 +1250,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'vlot.', lang: 'nl', htmlLang: 'nl', label: 'Vandaag', host: host,
+        voice: true, ns: 'vlot.', lang: 'nl', htmlLang: 'nl', label: 'Vandaag', host: host,
         check: function (given, o) { return window.NL.check(given, [o.x].concat(o.alts || [])); },
         onOpen: function () { pushView('hoy'); }, onExit: goBack,
         top: function (t) { return topBar(t); }

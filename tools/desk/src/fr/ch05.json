@@ -208,7 +208,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Trap:</b> <i>en pied</i> is not French and neither is <i>je vais à Samia</i>. Also <i>vient</i> (one person) ends in a nasal vowel and <i>viennent</i> (several) ends in a heard n. Write nn in <i>viennent</i> and <i>prennent</i>, but one n in <i>venons</i> and <i>prenons</i>."
+     "html": "<b>Trap:</b> say <i>à pied</i>, never <i>en pied</i>, for on foot, and never <i>je vais à Samia</i>. Also <i>vient</i> (one person) ends in a nasal vowel and <i>viennent</i> (several) ends in a heard n. Write nn in <i>viennent</i> and <i>prennent</i>, but one n in <i>venons</i> and <i>prenons</i>."
     }
    ],
    "rules": [
@@ -733,7 +733,10 @@
       {
        "q": "Le musée est ___ du pont. (near)",
        "x": "près",
-       "why": "près de + du."
+       "why": "près de + du.",
+       "alts": [
+        "proche"
+       ]
       },
       {
        "q": "La poste est ___ la gare. (opposite)",
@@ -805,7 +808,11 @@
       },
       {
        "en": "Excuse me, I am looking for the museum.",
-       "x": "Excusez-moi, je cherche le musée."
+       "x": "Excusez-moi, je cherche le musée.",
+       "alts": [
+        "Excuse-moi, je cherche le musée.",
+        "Pardon, je cherche le musée."
+       ]
       }
      ]
     },
@@ -834,8 +841,8 @@
        "x": "Samia est en face du musée."
       },
       {
-       "en": "Don't take the tram, go on foot (to a friend).",
-       "x": "Ne prends pas le tram, va à pied."
+       "en": "Don't take the tram, go to the museum on foot (to a friend).",
+       "x": "Ne prends pas le tram, va au musée à pied."
       }
      ]
     }
@@ -951,7 +958,7 @@
     },
     {
      "t": "p",
-     "html": "Only <i>une heure</i> is singular. Everything else has <i>heures</i> with an s. To say <i>at</i> a time, use <b>à</b>: <i>à quelle heure ?</i> and <i>à huit heures</i>. From and to are <i>de huit heures à midi</i>. Trains and timetables use the 24 hour clock, written 16 h 10 and said <i>seize heures dix</i>."
+     "html": "Only <i>une heure</i> is singular. From two on, write <i>heures</i> with an s. <i>Midi</i> and <i>minuit</i> stand alone. To say <i>at</i> a time, use <b>à</b>: <i>à quelle heure ?</i> and <i>à huit heures</i>. From and to are <i>de huit heures à midi</i>. Trains and timetables use the 24 hour clock, written 16 h 10 and said <i>seize heures dix</i>."
     },
     {
      "t": "h",
@@ -1179,21 +1186,24 @@
        "x": "Il est quelle heure ?",
        "alts": [
         "Quelle heure est-il ?",
-        "Quelle heure il est ?"
+        "Quelle heure il est ?",
+        "Quelle heure est-ce qu'il est ?"
        ]
       },
       {
        "en": "It is half past six.",
        "x": "Il est six heures et demie.",
        "alts": [
-        "Il est six heures trente."
+        "Il est six heures trente.",
+        "Il est dix-huit heures trente."
        ]
       },
       {
        "en": "It is quarter to nine.",
        "x": "Il est neuf heures moins le quart.",
        "alts": [
-        "Il est huit heures quarante-cinq."
+        "Il est huit heures quarante-cinq.",
+        "Il est vingt heures quarante-cinq."
        ]
       },
       {
@@ -1213,7 +1223,9 @@
        "en": "Today is Monday, tomorrow is Tuesday.",
        "x": "Aujourd'hui, c'est lundi, demain, c'est mardi.",
        "alts": [
-        "Aujourd'hui, c'est lundi. Demain, c'est mardi."
+        "Aujourd'hui, c'est lundi. Demain, c'est mardi.",
+        "Aujourd'hui, c'est lundi et demain, c'est mardi.",
+        "Aujourd'hui, on est lundi, demain, on est mardi."
        ]
       },
       {
@@ -1266,8 +1278,8 @@
    "paras": [
     [
      {
-      "x": "Lundi matin, Nina prend le tram pour le lycée. Mais ce n'est pas le bon tram !",
-      "en": "On Monday morning, Nina takes the tram to the school. But it is not the right tram!"
+      "x": "Mardi matin, Nina prend le tram pour le lycée. Mais ce n'est pas le bon tram !",
+      "en": "On Tuesday morning, Nina takes the tram to the school. But it is not the right tram!"
      },
      {
       "x": "Elle est en retard, très en retard.",
@@ -1786,7 +1798,7 @@
      "npcEn": "Is it far from here?",
      "intent": "Say it is not far.",
      "accept": [
-      "Non, il est près.",
+      "Non, il est tout près.",
       "Non, ce n'est pas loin.",
       "Non, il n'est pas loin, c'est à dix minutes à pied.",
       "Non, il est près d'ici.",
@@ -1884,7 +1896,7 @@
    "minWords": 35,
    "maxWords": 100,
    "plan": [
-    "Start with Mardi.",
+    "Start with Le mardi.",
     "Say when you take the tram, with à plus the time.",
     "Say where you go.",
     "Use et demie, et quart or moins le quart once."
@@ -1909,7 +1921,7 @@
      "flags": "i"
     }
    ],
-   "model": "Mardi, je prends le tram à huit heures moins le quart. J'arrive au lycée à huit heures. Je travaille de huit heures à midi. À une heure et demie, je vais chez Samia à pied. À quatre heures, je suis à la maison. À huit heures, je reste dans ma chambre et je dessine."
+   "model": "Le mardi, je prends le tram à sept heures et demie. J'arrive au lycée à huit heures. Je travaille de huit heures à midi. À une heure et demie, je vais chez Samia à pied. À quatre heures, je suis à la maison. Le soir, à huit heures et quart, je reste dans ma chambre et je dessine."
   }
  ],
  "test": [
@@ -1947,7 +1959,7 @@
    ],
    "answer": 2,
    "why": "A quarter past is et quart.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l3"
   },
   {
    "kind": "choose",
@@ -1959,7 +1971,7 @@
    ],
    "answer": 1,
    "why": "A friend is tu: tourne.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l2"
   },
   {
    "kind": "choose",
@@ -1971,7 +1983,7 @@
    ],
    "answer": 2,
    "why": "près de + le = près du.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l2"
   },
   {
    "kind": "choose",
@@ -1983,7 +1995,7 @@
    ],
    "answer": 0,
    "why": "After dimanche comes lundi.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l3"
   },
   {
    "kind": "type",
@@ -1992,13 +2004,13 @@
    "alts": [
     "On prend le tram."
    ],
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l1"
   },
   {
    "kind": "type",
    "en": "Nina is going to Claire's.",
    "x": "Nina va chez Claire.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l1"
   },
   {
    "kind": "type",
@@ -2010,41 +2022,44 @@
    "kind": "type",
    "en": "Make it plural: Le voisin va à la gare.",
    "x": "Les voisins vont à la gare.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l1"
   },
   {
    "kind": "type",
    "en": "It is five o'clock.",
    "x": "Il est cinq heures.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l3",
+   "alts": [
+    "Il est dix-sept heures."
+   ]
   },
   {
    "kind": "gap",
    "q": "Théo et Nina ___ chez Samia. (come)",
    "x": "viennent",
    "why": "Two people: viennent.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l1"
   },
   {
    "kind": "gap",
    "q": "Je ___ au musée à pied. (go)",
    "x": "vais",
    "why": "je vais.",
-   "lesson": "a1-05-l3"
+   "lesson": "a1-05-l1"
   },
   {
    "kind": "gap",
    "q": "Excusez-moi, la gare est ___ ? (far)",
    "x": "loin",
    "why": "loin means far.",
-   "lesson": "a1-05-l3"
+   "lesson": "a1-05-l2"
   },
   {
    "kind": "gap",
    "q": "Prends la première rue à ___. (left)",
    "x": "gauche",
    "why": "gauche is left.",
-   "lesson": "a1-05-l3"
+   "lesson": "a1-05-l2"
   },
   {
    "kind": "gap",
@@ -2057,13 +2072,13 @@
    "kind": "order",
    "en": "Go straight on, then turn left (to a friend).",
    "x": "Va tout droit, puis tourne à gauche.",
-   "lesson": "a1-05-l3"
+   "lesson": "a1-05-l2"
   },
   {
    "kind": "order",
    "en": "They come from the station on foot.",
    "x": "Ils viennent de la gare à pied.",
-   "lesson": "a1-05-l3",
+   "lesson": "a1-05-l1",
    "alts": [
     "Ils viennent à pied de la gare."
    ]

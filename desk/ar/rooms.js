@@ -3,27 +3,16 @@
   'use strict';
   var D = window.Desk, R = D.R, ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
   function AR() { return window.AR; }
-  function wk(s) { return AR().strip(s).replace(/[آأإٱ]/g, 'ا').replace(/[وياىءؤئ]/g, 'w'); }
-  /* the root of a verb, worked out from its form, written with weak letters as w */
-  function verbRoot(v) {
-    var s = AR().strip(v.v).replace(/[آأإٱ]/g, 'ا'), f = v.form;
-    if (f === 2) return s.length === 4 ? s[0] + s[1] + s[3] : s;
-    if (f === 3) return s[0] + s.slice(2);
-    if (f === 4) return s.slice(1);
-    if (f === 5) return s.length === 5 ? s[1] + s[2] + s[4] : s.slice(1);
-    if (f === 6) return s[1] + s.slice(3);
-    if (f === 7) return s.slice(2);
-    if (f === 8) return s[1] + s.slice(3);
-    if (f === 10) return s.slice(3);
-    return s;
-  }
+  /* roots come from data-roots.js: every verb, and the words whose own root needs correcting */
+  function verbRoot(v) { return (window.AR_ROOTS || {})[v.v] || ''; }
+  function wordRoot(w) { var o = window.AR_WORD_ROOTS || {}; return o.hasOwnProperty(w.ar) ? o[w.ar] : w.root; }
 
   /* ---- Root and pattern ---- */
   function rootRoom(host) {
     return R.ready().then(function () {
       var V = window.AR_VERBS || [], W = window.AR_WORDS || [], fam = {};
-      W.forEach(function (w) { if (!w.root) return; var k = wk(w.root), f = fam[k] = fam[k] || { k: k, root: w.root, words: [], verbs: [] }; f.words.push(w); });
-      V.forEach(function (v) { var k = wk(verbRoot(v)); if (fam[k]) fam[k].verbs.push(v); });
+      W.forEach(function (w) { var k = wordRoot(w); if (!k) return; var f = fam[k] = fam[k] || { k: k, root: k, words: [], verbs: [] }; f.words.push(w); });
+      V.forEach(function (v) { var k = verbRoot(v); if (fam[k]) fam[k].verbs.push(v); });
       var list = Object.keys(fam).map(function (k) { return fam[k]; }).filter(function (f) { return f.verbs.length >= 1 && f.verbs.length + f.words.length >= 4; });
       list.sort(function (a, b) { return Math.min.apply(null, a.words.map(function (w) { return w.r; })) - Math.min.apply(null, b.words.map(function (w) { return w.r; })); });
       var cur = list[0];
@@ -49,7 +38,7 @@
         chk.hidden = rev.hidden = true;
         tools.appendChild(R.seg([['show', 'Read it'], ['fill', 'Fill it in']], 'show', function (m) { tbs.forEach(function (t) { t.mode(m); }); chk.hidden = rev.hidden = m !== 'fill'; }));
         tools.appendChild(chk); tools.appendChild(rev); s.insertBefore(tools, s.children[1]);
-        s.appendChild(D.el('p', 'small muted', 'Vowel marks do not have to be typed. Verbs are grouped to their root by the pattern of their form, so a verb with a weak letter may sit with a close cousin.'));
+        s.appendChild(D.el('p', 'small muted', 'Vowel marks do not have to be typed.'));
       }
       draw();
     });

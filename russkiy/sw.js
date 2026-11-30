@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 't63109f59';
+var CACHE_VERSION = 't12573af8';
 var CACHE_NAME = 'svobodno-' + CACHE_VERSION;
 /* Audio bundles are named by their content hash, so they never go stale: they live
  * in their own cache that a new version keeps, and nothing is downloaded twice. */
@@ -50,6 +50,7 @@ var ASSETS = [
   './data/gaps-vid.js',
   './data/gaps-dvizhenie.js',
   './data/gaps-chisla.js',
+  './data/gaps-prilag.js',
 
   './js/ru-items.js',
   './js/gameround.js',

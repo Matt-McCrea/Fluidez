@@ -1,7 +1,7 @@
 /* ============================================================================
  * FR ITEMS: the item source for the round engine (js/gameround.js).
  *
- * Kinds: vb, genre, pron, neg, prep (the GAP banks, one array
+ * Kinds: vb, genre, pron, neg, prep, ques, comp (the GAP banks, one array
  * window.FR_BANK filtered by k), mots (the word grind over window.FR_WORDS),
  * phrases (window.FR_PHRASES), jouer (the mix). The rule that runs through all of
  * them: TAP FIRST, TYPE ONCE KNOWN. An item answered right once (and not missed
@@ -13,8 +13,8 @@
 window.FRItems = (function () {
   var FR = window.FR, GC = window.FRCore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['vb', 'genre', 'pron', 'neg', 'prep'];
-  var GRAMMAR_KINDS = ['genre', 'pron', 'neg', 'prep'];
+  var GAP_KINDS = ['vb', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'];
+  var GRAMMAR_KINDS = ['genre', 'pron', 'neg', 'prep', 'ques', 'comp'];
   var RECENT_KEY = 'couramment.recent', RECENT_KEEP = 80;
 
   function rnd(rng) { return (rng || Math.random)(); }
@@ -366,7 +366,7 @@ window.FRItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% vb, 35% mots, 10% phrases, 20% the four grammar tiles (5% each).
+  /* Weights 35 vb, 35 mots, 10 phrases, and 5 for each of the six grammar tiles.
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
   function mixItem(rung, rng, opts) {
     var table = [['vb', 35], ['mots', 35], ['phrases', 10]];

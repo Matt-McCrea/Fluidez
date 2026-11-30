@@ -199,9 +199,9 @@ W.RUBukvy._reset();
 {
   W.RUArcade.board();
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 8 && byCls('arc-seg').length === 1, `empty banks: expected 8 tiles and the toggle, got ${tiles.length}`);
-  ok(soon.length === 7 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: seven tiles say coming soon');
-  ok(tiles.filter(t => t.disabled).length === 7, 'empty banks: only Letters is tappable');
+  ok(tiles.length === 9 && byCls('arc-seg').length === 1, `empty banks: expected 9 tiles and the toggle, got ${tiles.length}`);
+  ok(soon.length === 8 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: eight tiles say coming soon');
+  ok(tiles.filter(t => t.disabled).length === 8, 'empty banks: only Letters is tappable');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Играть must be disabled');
   ['Glagóly', 'Slová', 'Frázy', 'Padezhí', 'Vid', 'Dvizhéniye', 'Chislá', 'Búkvy'].forEach(l => ok(tiles.some(t => t.textContent.indexOf(l) !== -1), 'no tile for ' + l));
   ['Verbs', 'Words', 'Phrases', 'Cases', 'Aspect', 'Going', 'Numbers', 'Letters'].forEach(e => ok(tiles.some(t => t.textContent.indexOf(e) !== -1), 'tile lacks English ' + e));
@@ -232,7 +232,11 @@ W.RU_BANK = [
   P('padezhi', 'prep', 'A1', "Я живу' в ___.", 'Moscow', "Москве'", ["Москве'", "Москва'", "Москву'", "Москво'й"], 'I live in Moscow.', 'After в, where: the prepositional.'),
   P('vid', 'past', 'A2', "Вчера' я весь ве'чер ___ кни'гу.", 'read · I', "чита'л", ["чита'л", "прочита'л", "чита'ла", "прочита'ла"], 'Yesterday I read a book all evening.', 'Imperfective.'),
   P('dvizhenie', 'pres', 'A1', "Сейча'с я ___ на рабо'ту.", 'I', "иду'", ["иду'", "хожу'", "е'ду", "е'зжу"], "I'm walking to work now.", 'One trip on foot.'),
-  P('chisla', '2', 'A2', "Всего' 50 ___.", 'рубль', "рубле'й", ["рубле'й", "рубль", "рубля'", "рубли'"], '50 roubles in all.', 'After 5 and up: genitive plural.')
+  P('chisla', '2', 'A2', "Всего' 50 ___.", 'рубль', "рубле'й", ["рубле'й", "рубль", "рубля'", "рубли'"], '50 roubles in all.', 'After 5 and up: genitive plural.'),
+  P('prilag', 'adj', 'A1', "Я ви'жу ___ кни'гу.", 'new', "но'вую", ["но'вую", "но'вая", "но'вой", "но'вый"], 'I can see the new book.', 'Agrees with the noun: feminine singular, accusative.'),
+  P('prilag', 'adj', 'A2', "Мы говори'м о ___ до'ме.", 'big', "большо'м", ["большо'м", "большо'й", "большо'е", "больши'м"], "We're talking about the big house.", 'Agrees with the noun: masculine singular, prepositional.'),
+  P('prilag', 'poss', 'A1', "Где ___ ключ?", 'my', "мой", ["мой", "моя'", "моё", "мои'"], 'Where is my key?', 'Agrees with the noun: masculine singular, nominative.'),
+  P('prilag', 'poss', 'A2', "Я о'чень люблю' ___ сестру'.", 'our', "на'шу", ["на'шу", "на'ша", "на'шей", "на'ши"], 'I really love our sister.', 'Agrees with the noun: feminine singular, accusative.')
 ];
 const WD = (ru, en, g, th, r, pos) => ({ ru: A(ru), en, g, pos: pos || 'n', th, b: 'A1', r });
 W.RU_WORDS = [WD('мать', 'mother', 'f', 'people', 1), WD("кни'га", 'book', 'f', 'school', 2), WD("вода'", 'water', 'f', 'home', 3), WD("окно'", 'window', 'n', 'home', 4),
@@ -254,7 +258,7 @@ W.Profile.set('B2');                                   // widest pool
   W.RUArcade.board();
   ok(byCls('arc-soon').length === 0 && byCls('arc-tile').filter(t => t.disabled).length === 0 && !byCls('arc-jugar')[0].disabled, 'with data every tile is live');
   const G = W.RUArcade.GAMES;
-  ok(G.map(g => g.hue).join() === '#1f45b5,#c8202f,#a05800,#a8326a,#0f7a74,#5b4fc0,#1b62a8,#66740f,#1f45b5', 'tile hues follow the palette');
+  ok(G.map(g => g.hue).join() === '#1f45b5,#c8202f,#a05800,#a8326a,#0f7a74,#5b4fc0,#1b62a8,#66740f,#2a6b36,#1f45b5', 'tile hues follow the palette');
   W.RUArcade.sheet(G[1]);                              // Глаголы: a card per tense
   ok(byCls('arc-chip').length >= 4 && byCls('arc-chipq').length === 3, 'Verbs: topic chips for pres, past, fut, each with a ? card link');
   byCls('arc-chipq')[0].click();
@@ -265,6 +269,23 @@ W.Profile.set('B2');                                   // widest pool
     ok(!!rc, k + ': the tile offers its topic card');
     if (rc) { rc.click(); ok(re.test(allText()) && byCls('arc-fail').length === 0, k + ': the card renders'); }
   });
+  { // Adjectives: two topics (adjectives, possessives), each with its card, and the который card
+    const pg = G.filter(g => g.key === 'prilag')[0];
+    ok(!!pg && pg.kind === 'prilag', 'the Adjectives tile is on the board');
+    W.RUArcade.sheet(pg);
+    ok(byCls('arc-chip').length >= 3 && byCls('arc-chipq').length === 2, 'Adjectives: topic chips for adjectives and possessives, each with a ? card link');
+    const kb = byCls('arc-wtbtn').filter(b => /который/.test(b.textContent))[0];
+    ok(!!kb, 'Adjectives: a card for который');
+    if (kb) { kb.click(); ok(/Кото|Who, which/.test(allText()) && byCls('arc-fail').length === 0, 'the который card renders'); }
+    // cards with no bank of their own hang off the tile they belong to
+    [['padezhi', /Pronouns|Местоим/, /я, ты, он/], ['padezhi', /No, none|Нет/, /нет, у меня/], ['padezhi', /genitive plural|книг/, /genitive plural/],
+     ['glagoly', /I like, I need|нра/, /мне нравится/], ['glagoly', /-ся/, /Verbs ending/], ['chisla', /Saying when|Когда/, /Saying when/]].forEach(([k, re, label]) => {
+      W.RUArcade.sheet(G.filter(g => g.key === k)[0]);
+      const b = byCls('arc-wtbtn').filter(x => label.test(x.textContent))[0];
+      ok(!!b, k + ': a card button ' + label);
+      if (b) { b.click(); ok(re.test(allText()) && byCls('arc-fail').length === 0, k + ': the card ' + label + ' renders'); }
+    });
+  }
   W.RUArcade.sheet(G[3]);
   ok(byCls('arc-wtbtn').some(b => b.textContent === 'Tick the phrases you know'), 'Phrases: tick the phrases you know');
   W.RUArcade.sheet(G[2]);
@@ -273,7 +294,7 @@ W.Profile.set('B2');                                   // widest pool
 }
 
 // ---- every kind deals an item that scores --------------------------------------------------------------------
-['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'slova', 'frazy', 'igrat'].forEach(kind => {
+['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'prilag', 'slova', 'frazy', 'igrat'].forEach(kind => {
   let dealt = 0, scored = 0;
   const live = GI.bankCount(kind) > 0;
   for (let i = 0; i < 20; i++) {
@@ -483,7 +504,7 @@ W.Profile.set('B2');                                   // widest pool
   const fx = { b: W.RU_BANK, w: W.RU_WORDS, p: W.RU_PHRASES };
   W.RU_BANK = REAL.b || []; W.RU_WORDS = REAL.w || []; W.RU_PHRASES = REAL.p || []; GI.reset(); wipeSrs();
   let n = 0;
-  ['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'slova', 'frazy', 'igrat'].forEach(kind => {
+  ['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'prilag', 'slova', 'frazy', 'igrat'].forEach(kind => {
     for (let i = 0; i < 25; i++) {
       const it = GI.next(kind, 3, rng, { grind: { asked: 0, newN: 0, used: {} } });
       if (!it) continue;
@@ -784,7 +805,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     W.RUArcade.board();
     ok(byCls('arc-pick').length === 10 && byCls('arc-tile').length === 0 && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no board');
     byCls('arc-seg-b')[1].click();
-    ok(byCls('arc-tile').length === 8 && !byCls('arc-tile').some(t => /Govorít/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
+    ok(byCls('arc-tile').length === 9 && !byCls('arc-tile').some(t => /Govorít/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
     byCls('arc-seg-b')[0].click();
     ok(S.mode() === 'talk' && byCls('arc-pick').length === 10 && store['svobodno.mode'] === 'talk', 'switching back to Talk works any time');
     store['svobodno.mode'] = 'script';

@@ -1,7 +1,7 @@
 /* ============================================================================
  * GA ITEMS: the item source for the round engine (js/gameround.js).
  *
- * Kinds: briathra, seimhiu, forainm, tais, freagair (the GAP banks, one array
+ * Kinds: briathra, seimhiu, forainm, tais, freagair, ceist (the GAP banks, one array
  * window.GA_BANK filtered by k), focail (the word grind over window.GA_WORDS),
  * frasai (window.GA_PHRASES), imir (the mix). The rule that runs through all of
  * them: TAP FIRST, TYPE ONCE KNOWN. An item answered right once (and not missed
@@ -13,8 +13,8 @@
 window.GAItems = (function () {
   var GA = window.GA, GC = window.GACore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['briathra', 'seimhiu', 'forainm', 'tais', 'freagair'];
-  var GRAMMAR_KINDS = ['seimhiu', 'forainm', 'tais', 'freagair'];
+  var GAP_KINDS = ['briathra', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
+  var GRAMMAR_KINDS = ['seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
   var RECENT_KEY = 'liofa.recent', RECENT_KEEP = 80;
 
   function rnd(rng) { return (rng || Math.random)(); }
@@ -357,11 +357,11 @@ window.GAItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% briathra, 35% focail, 10% frasai, 20% the four grammar tiles (5% each).
+  /* 35% briathra, 35% focail, 10% frasai, 20% the five grammar tiles (4% each).
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
   function mixItem(rung, rng, opts) {
     var table = [['briathra', 35], ['focail', 35], ['frasai', 10]];
-    GRAMMAR_KINDS.forEach(function (k) { table.push([k, 5]); });
+    GRAMMAR_KINDS.forEach(function (k) { table.push([k, 4]); });
     var live = table.filter(function (r) { return bankCount(r[0]) > 0; });
     var order = [];
     while (live.length) {

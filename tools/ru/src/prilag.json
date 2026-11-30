@@ -1,0 +1,782 @@
+{
+ "_about": "Прилагательные: the answer is computed. A noun (nouns.js) and an adjective or possessive (OpenRussian adjectives.csv, or the regular paradigm for наш and ваш) are put into a frame; the form is read off the table by the noun's gender, number, case and animacy. kinds: P person or animal, T thing, H home or place you live in, L other place, F food and drink.",
+ "nouns": [
+  {
+   "n": "друг",
+   "k": "P",
+   "en": "friend",
+   "pl": "friends",
+   "t": "P"
+  },
+  {
+   "n": "брат",
+   "k": "P",
+   "en": "brother",
+   "pl": "brothers",
+   "t": "P"
+  },
+  {
+   "n": "сестра",
+   "k": "P",
+   "en": "sister",
+   "pl": "sisters",
+   "t": "P"
+  },
+  {
+   "n": "учитель",
+   "k": "P",
+   "en": "teacher",
+   "pl": "teachers",
+   "t": "P"
+  },
+  {
+   "n": "врач",
+   "k": "P",
+   "en": "doctor",
+   "pl": "doctors",
+   "t": "P"
+  },
+  {
+   "n": "студент",
+   "k": "P",
+   "en": "student",
+   "pl": "students",
+   "t": "P"
+  },
+  {
+   "n": "мальчик",
+   "k": "P",
+   "en": "boy",
+   "pl": "boys",
+   "t": "P"
+  },
+  {
+   "n": "девочка",
+   "k": "P",
+   "en": "girl",
+   "pl": "girls",
+   "t": "P"
+  },
+  {
+   "n": "женщина",
+   "k": "P",
+   "en": "woman",
+   "pl": "women",
+   "t": "P",
+   "noposs": true
+  },
+  {
+   "n": "мужчина",
+   "k": "P",
+   "en": "man",
+   "pl": "men",
+   "t": "P",
+   "noposs": true
+  },
+  {
+   "n": "ребёнок",
+   "k": "P",
+   "en": "child",
+   "pl": "children",
+   "t": "P"
+  },
+  {
+   "n": "сын",
+   "g": "m",
+   "k": "P",
+   "en": "son",
+   "pl": "sons",
+   "t": "P"
+  },
+  {
+   "n": "дочь",
+   "k": "P",
+   "en": "daughter",
+   "pl": "daughters",
+   "t": "P"
+  },
+  {
+   "n": "сосед",
+   "k": "P",
+   "en": "neighbour",
+   "pl": "neighbours",
+   "t": "P"
+  },
+  {
+   "n": "собака",
+   "k": "P",
+   "en": "dog",
+   "pl": "dogs",
+   "t": "P"
+  },
+  {
+   "n": "кошка",
+   "k": "P",
+   "en": "cat",
+   "pl": "cats",
+   "t": "P"
+  },
+  {
+   "n": "книга",
+   "k": "T",
+   "en": "book",
+   "pl": "books",
+   "t": "TQ"
+  },
+  {
+   "n": "сумка",
+   "k": "T",
+   "en": "bag",
+   "pl": "bags",
+   "t": "T"
+  },
+  {
+   "n": "машина",
+   "k": "T",
+   "en": "car",
+   "pl": "cars",
+   "t": "T"
+  },
+  {
+   "n": "ключ",
+   "k": "T",
+   "en": "key",
+   "pl": "keys",
+   "t": "T"
+  },
+  {
+   "n": "телефон",
+   "k": "T",
+   "en": "phone",
+   "pl": "phones",
+   "t": "T"
+  },
+  {
+   "n": "стол",
+   "k": "T",
+   "en": "table",
+   "pl": "tables",
+   "t": "T"
+  },
+  {
+   "n": "окно",
+   "k": "T",
+   "en": "window",
+   "pl": "windows",
+   "t": "T"
+  },
+  {
+   "n": "письмо",
+   "k": "T",
+   "en": "letter",
+   "pl": "letters",
+   "t": "Q"
+  },
+  {
+   "n": "платье",
+   "k": "T",
+   "en": "dress",
+   "pl": "dresses",
+   "t": "TW"
+  },
+  {
+   "n": "куртка",
+   "k": "T",
+   "en": "jacket",
+   "pl": "jackets",
+   "t": "TW"
+  },
+  {
+   "n": "шапка",
+   "k": "T",
+   "en": "hat",
+   "pl": "hats",
+   "t": "TW"
+  },
+  {
+   "n": "рубашка",
+   "k": "T",
+   "en": "shirt",
+   "pl": "shirts",
+   "t": "TW"
+  },
+  {
+   "n": "фильм",
+   "k": "T",
+   "en": "film",
+   "pl": "films",
+   "t": "Q"
+  },
+  {
+   "n": "песня",
+   "k": "T",
+   "en": "song",
+   "pl": "songs",
+   "t": "Q"
+  },
+  {
+   "n": "газета",
+   "k": "T",
+   "en": "newspaper",
+   "pl": "newspapers",
+   "t": "TQ"
+  },
+  {
+   "n": "билет",
+   "k": "T",
+   "en": "ticket",
+   "pl": "tickets",
+   "t": "T"
+  },
+  {
+   "n": "чемодан",
+   "k": "T",
+   "en": "suitcase",
+   "pl": "suitcases",
+   "t": "T"
+  },
+  {
+   "n": "стул",
+   "k": "T",
+   "en": "chair",
+   "pl": "chairs",
+   "t": "T"
+  },
+  {
+   "n": "кровать",
+   "k": "T",
+   "en": "bed",
+   "pl": "beds",
+   "t": "TW"
+  },
+  {
+   "n": "чашка",
+   "k": "T",
+   "en": "cup",
+   "pl": "cups",
+   "t": "T"
+  },
+  {
+   "n": "тарелка",
+   "k": "T",
+   "en": "plate",
+   "pl": "plates",
+   "t": "T"
+  },
+  {
+   "n": "дом",
+   "k": "H",
+   "en": "house",
+   "pl": "houses",
+   "t": "HDR"
+  },
+  {
+   "n": "город",
+   "k": "H",
+   "en": "city",
+   "pl": "cities",
+   "t": "H"
+  },
+  {
+   "n": "квартира",
+   "k": "H",
+   "en": "flat",
+   "pl": "flats",
+   "t": "HR"
+  },
+  {
+   "n": "страна",
+   "k": "H",
+   "en": "country",
+   "pl": "countries",
+   "t": "C"
+  },
+  {
+   "n": "комната",
+   "k": "H",
+   "en": "room",
+   "pl": "rooms",
+   "t": "HR"
+  },
+  {
+   "n": "деревня",
+   "k": "H",
+   "en": "village",
+   "pl": "villages",
+   "t": "H"
+  },
+  {
+   "n": "магазин",
+   "k": "L",
+   "en": "shop",
+   "pl": "shops",
+   "t": "L"
+  },
+  {
+   "n": "парк",
+   "k": "L",
+   "en": "park",
+   "pl": "parks",
+   "t": "L"
+  },
+  {
+   "n": "театр",
+   "k": "L",
+   "en": "theatre",
+   "pl": "theatres",
+   "t": "L"
+  },
+  {
+   "n": "музей",
+   "k": "L",
+   "en": "museum",
+   "pl": "museums",
+   "t": "L"
+  },
+  {
+   "n": "ресторан",
+   "k": "L",
+   "en": "restaurant",
+   "pl": "restaurants",
+   "t": "L"
+  },
+  {
+   "n": "вокзал",
+   "k": "L",
+   "en": "station",
+   "pl": "stations",
+   "t": "L"
+  },
+  {
+   "n": "банк",
+   "k": "L",
+   "en": "bank",
+   "pl": "banks",
+   "t": "L"
+  },
+  {
+   "n": "школа",
+   "k": "L",
+   "en": "school",
+   "pl": "schools",
+   "t": "L"
+  },
+  {
+   "n": "суп",
+   "k": "F",
+   "en": "soup",
+   "t": "F"
+  },
+  {
+   "n": "чай",
+   "k": "F",
+   "en": "tea",
+   "t": "A"
+  },
+  {
+   "n": "хлеб",
+   "k": "F",
+   "en": "bread",
+   "t": "M"
+  },
+  {
+   "n": "мясо",
+   "k": "F",
+   "en": "meat",
+   "t": "M"
+  },
+  {
+   "n": "молоко",
+   "k": "F",
+   "en": "milk",
+   "t": "M"
+  },
+  {
+   "n": "вода",
+   "k": "F",
+   "en": "water",
+   "t": "V"
+  },
+  {
+   "n": "рыба",
+   "g": "f",
+   "k": "F",
+   "en": "fish",
+   "t": "F"
+  },
+  {
+   "n": "яблоко",
+   "k": "F",
+   "en": "apple",
+   "pl": "apples",
+   "t": "FX"
+  }
+ ],
+ "adjectives": [
+  {
+   "a": "новый",
+   "en": "new",
+   "fits": "PTQHCL"
+  },
+  {
+   "a": "старый",
+   "en": "old",
+   "fits": "PTQHCL"
+  },
+  {
+   "a": "большой",
+   "en": "big",
+   "fits": "PTQHCLF"
+  },
+  {
+   "a": "маленький",
+   "en": "small",
+   "fits": "PTQHCLF"
+  },
+  {
+   "a": "красивый",
+   "en": "beautiful",
+   "fits": "PTQHCL"
+  },
+  {
+   "a": "хороший",
+   "en": "good",
+   "fits": "PTQHCLFMAV"
+  },
+  {
+   "a": "плохой",
+   "en": "bad",
+   "fits": "PTQHCLFMAV",
+   "only": [
+    "this",
+    "where",
+    "see",
+    "talk",
+    "live",
+    "none"
+   ]
+  },
+  {
+   "a": "интересный",
+   "en": "interesting",
+   "fits": "PQHCL"
+  },
+  {
+   "a": "дорогой",
+   "en": "expensive",
+   "fits": "TLHFMA",
+   "only": [
+    "this",
+    "where",
+    "see",
+    "buy",
+    "talk",
+    "live",
+    "none",
+    "haveno",
+    "goto"
+   ]
+  },
+  {
+   "a": "дешёвый",
+   "en": "cheap",
+   "fits": "TLHFMA"
+  },
+  {
+   "a": "вкусный",
+   "en": "tasty",
+   "fits": "FMA"
+  },
+  {
+   "a": "холодный",
+   "en": "cold",
+   "fits": "FMAVHC",
+   "only": [
+    "this",
+    "where",
+    "see",
+    "buy",
+    "talk",
+    "live",
+    "none",
+    "haveno"
+   ]
+  },
+  {
+   "a": "горячий",
+   "en": "hot",
+   "fits": "FAV",
+   "only": [
+    "this",
+    "where",
+    "see",
+    "buy",
+    "talk",
+    "live",
+    "none",
+    "haveno"
+   ]
+  },
+  {
+   "a": "тёплый",
+   "en": "warm",
+   "fits": "WRVHC"
+  },
+  {
+   "a": "светлый",
+   "en": "bright",
+   "fits": "R"
+  },
+  {
+   "a": "тёмный",
+   "en": "dark",
+   "fits": "RL",
+   "only": [
+    "this",
+    "where",
+    "see",
+    "talk",
+    "live",
+    "none",
+    "goto"
+   ]
+  },
+  {
+   "a": "длинный",
+   "en": "long",
+   "fits": "WQ"
+  },
+  {
+   "a": "высокий",
+   "en": "tall",
+   "fits": "PD"
+  },
+  {
+   "a": "молодой",
+   "en": "young",
+   "fits": "P"
+  },
+  {
+   "a": "добрый",
+   "en": "kind",
+   "fits": "P"
+  },
+  {
+   "a": "умный",
+   "en": "clever",
+   "fits": "P"
+  },
+  {
+   "a": "любимый",
+   "en": "favourite",
+   "fits": "PTQHCLFMAV",
+   "def": true,
+   "only": [
+    "where",
+    "see",
+    "love",
+    "talk",
+    "none",
+    "goto",
+    "pleased"
+   ]
+  },
+  {
+   "a": "английский",
+   "en": "English",
+   "fits": "PQHL"
+  },
+  {
+   "a": "русский",
+   "en": "Russian",
+   "fits": "PQHL"
+  },
+  {
+   "a": "красный",
+   "en": "red",
+   "fits": "TX"
+  },
+  {
+   "a": "синий",
+   "en": "blue",
+   "fits": "T"
+  },
+  {
+   "a": "белый",
+   "en": "white",
+   "fits": "TD"
+  },
+  {
+   "a": "чёрный",
+   "en": "black",
+   "fits": "T"
+  },
+  {
+   "a": "зелёный",
+   "en": "green",
+   "fits": "TX"
+  },
+  {
+   "a": "чистый",
+   "en": "clean",
+   "fits": "TRV"
+  },
+  {
+   "a": "свежий",
+   "en": "fresh",
+   "fits": "FMX"
+  },
+  {
+   "a": "сладкий",
+   "en": "sweet",
+   "fits": "AX"
+  }
+ ],
+ "poss": [
+  {
+   "a": "мой",
+   "en": "my",
+   "cue": "my",
+   "dem": false
+  },
+  {
+   "a": "твой",
+   "en": "your",
+   "cue": "your (ты)",
+   "dem": false
+  },
+  {
+   "a": "наш",
+   "en": "our",
+   "cue": "our",
+   "dem": false
+  },
+  {
+   "a": "ваш",
+   "en": "your",
+   "cue": "your (вы)",
+   "dem": false
+  },
+  {
+   "a": "этот",
+   "en": "this",
+   "en_pl": "these",
+   "cue": "this",
+   "dem": true
+  }
+ ],
+ "frames": [
+  {
+   "id": "this",
+   "c": "nom",
+   "kinds": "PTLHF",
+   "b": "A1",
+   "q": "Э'то ___ {n}.",
+   "e": "This is {Y}.",
+   "epl": "These are {Y}.",
+   "dem": false
+  },
+  {
+   "id": "where",
+   "c": "nom",
+   "kinds": "PTLHF",
+   "b": "A1",
+   "q": "Где ___ {n}?",
+   "e": "Where is {X}?",
+   "epl": "Where are {X}?"
+  },
+  {
+   "id": "see",
+   "c": "acc",
+   "kinds": "PTLHF",
+   "b": "A1",
+   "q": "Я ви'жу ___ {n}.",
+   "e": "I can see {X}."
+  },
+  {
+   "id": "buy",
+   "c": "acc",
+   "kinds": "TF",
+   "b": "A1",
+   "q": "Мы хоти'м купи'ть ___ {n}.",
+   "e": "We want to buy {Y}.",
+   "poss": false
+  },
+  {
+   "id": "love",
+   "c": "acc",
+   "kinds": "PTLHF",
+   "b": "A2",
+   "q": "Я о'чень люблю' ___ {n}.",
+   "e": "I really love {X}."
+  },
+  {
+   "id": "talk",
+   "c": "prep",
+   "kinds": "PTLHF",
+   "b": "A2",
+   "q": "Мы говори'м {o} ___ {n}.",
+   "e": "We're talking about {X}."
+  },
+  {
+   "id": "live",
+   "c": "prep",
+   "kinds": "H",
+   "b": "A2",
+   "q": "Я живу' в ___ {n}.",
+   "e": "I live in {Y}.",
+   "nopl": true
+  },
+  {
+   "id": "haveno",
+   "c": "gen",
+   "kinds": "TF",
+   "b": "A2",
+   "q": "У меня' нет ___ {n}.",
+   "e": "I don't have {Y}.",
+   "poss": false
+  },
+  {
+   "id": "none",
+   "c": "gen",
+   "kinds": "PTLHF",
+   "b": "A2",
+   "q": "Здесь нет ___ {n}.",
+   "e": "There is no {Z} here.",
+   "epl": "There are no {Z} here.",
+   "poss": false
+  },
+  {
+   "id": "goto",
+   "c": "dat",
+   "kinds": "PHL",
+   "b": "B1",
+   "q": "Мы идём к ___ {n}.",
+   "e": "We're going over to {X}."
+  },
+  {
+   "id": "call",
+   "c": "dat",
+   "kinds": "P",
+   "b": "B1",
+   "q": "Я звоню' ___ {n}.",
+   "e": "I'm calling {X}."
+  },
+  {
+   "id": "pleased",
+   "c": "inst",
+   "kinds": "PTLHF",
+   "b": "B1",
+   "q": "Мы дово'льны ___ {n}.",
+   "e": "We're pleased with {X}."
+  },
+  {
+   "id": "with",
+   "c": "inst",
+   "kinds": "P",
+   "b": "B1",
+   "q": "Я иду' {s} ___ {n}.",
+   "e": "I'm going with {X}."
+  }
+ ]
+}

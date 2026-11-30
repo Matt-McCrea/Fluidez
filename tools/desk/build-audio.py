@@ -2,7 +2,7 @@
 """Voices for the desk: tools/ar/vendor/venv/bin/python tools/desk/build-audio.py <lang> [--bands A1,A2]
 Clips once into tools/desk/vendor/<lang>/ (gitignored), one bundle per chapter in desk/<lang>/audio/<ch>-<hash>.bin,
 map in desk/<lang>/data/audio/<ch>.js (FNV-1a of the line -> [bundle, offset, length]). Rerun node build after, so course.audio lists them."""
-import asyncio, hashlib, json, os, re, subprocess, sys
+import asyncio, hashlib, json, os, re, subprocess, sys, unicodedata
 import edge_tts
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 L = sys.argv[1]
@@ -17,22 +17,25 @@ def fnv(x):
     return '%08x' % h
 def spoken(x):
     x = x.replace('*', '')
+    if L == 'ru': x = unicodedata.normalize('NFC', unicodedata.normalize('NFD', x).replace('\u0301', ''))   # the voice reads stress marks as noise
     return x
-def clip(x, v): return os.path.join(CL, hashlib.sha1((x + '|' + v + '|10').encode()).hexdigest()[:16] + '.mp3')
+def clip(x, v): return os.path.join(CL, hashlib.sha1((x + '|' + v + ('|11' if L == 'ru' else '|10')).encode()).hexdigest()[:16] + '.mp3')
 def good(f): return os.path.exists(f) and os.path.getsize(f) > 1000
 async def one(x, vs, sem, st):
     if good(clip(x, vs[0])): return
     async with sem:
-        for v in vs:                      # the other voice when one gives no audio
-            for a in range(3):
-                try:
-                    await asyncio.wait_for(edge_tts.Communicate(spoken(x), v, rate='-10%').save(clip(x, vs[0])), 40)
-                    if good(clip(x, vs[0])):
-                        st['n'] += 1
-                        if st['n'] % 200 == 0: print(st['n'], flush=True)
-                        return
-                except Exception: pass
-                await asyncio.sleep(1 + a * 3)
+        order = (vs[0], vs[1], vs[0], vs[1], vs[0]) if L == 'ru' else (vs[0], vs[0], vs[0], vs[1], vs[1], vs[1])
+        if L == 'ru' and st.get('down', {}).get(vs[0], 0) > 6 and st['n'] % 25: order = (vs[1], vs[0], vs[1], vs[0])   # a voice that keeps sending nothing is tried last, and again now and then
+        for a, v in enumerate(order):
+            try:
+                await asyncio.wait_for(edge_tts.Communicate(spoken(x), v, rate='-10%').save(clip(x, vs[0])), 40)
+                if good(clip(x, vs[0])):
+                    st.setdefault('down', {})[v] = 0; st['n'] += 1
+                    if st['n'] % 200 == 0: print(st['n'], flush=True)
+                    return
+            except Exception: pass
+            st.setdefault('down', {})[v] = st.get('down', {}).get(v, 0) + 1
+            await asyncio.sleep(1 + a)
         st['fail'].append(x)
 async def main():
     d = json.loads(subprocess.check_output(['node', os.path.join(ROOT, 'tools/desk/audio-list.js'), L]))

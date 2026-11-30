@@ -227,7 +227,8 @@ function ppOld(en) { const b = en.replace(/^to /, '').split(',')[0]; return { wr
 
 // ---- forms with their endings, for whole sentences --------------------------------
 // the adjective and noun endings below are the regular ones; words that need more are refused
-const wordOf = new Map(); W.forEach(w => { if ((w.pos === 'n' || w.pos === 'adj' || w.pos === 'num') && !wordOf.has(w.pos + w.ar)) wordOf.set(w.pos + w.ar, w); });
+const order = s => s && s.replace(/([ً-ِْ])ّ/g, 'ّ$1');   // shadda first, then its vowel
+const wordOf = new Map(); W.forEach(w0 => { const w = Object.assign({}, w0, { ar: order(w0.ar), pl: order(w0.pl) }); if ((w.pos === 'n' || w.pos === 'adj' || w.pos === 'num') && !wordOf.has(w.pos + w.ar)) wordOf.set(w.pos + w.ar, w); });
 const END = { nom: 'ُ', gen: 'ِ', acc: 'َ' }, TAN = { nom: 'ٌ', gen: 'ٍ', acc: 'ً' };
 function theOf(s) {                                  // the article, with the sun letter doubled
   if (/^اِ/.test(s)) return 'الِا' + s.slice(2);
@@ -254,6 +255,7 @@ function decline(stem, cas, def, kind) {            // kind: undefined (singular
   return base + TAN[cas];
 }
 const femStem = a => COLOUR[a] || hamza(a) + 'َة';
+const verbOf = new Map(V.map(v => [order(v.v), v]));
 const open_ = s => s.replace(/َ?ة$/, '');             // without the feminine ending
 function adjForm(w, g, num, cas, def) {
   const a = w.ar;
@@ -291,7 +293,7 @@ function sane(q, e, w, where, errs) {
 function mutabaqa() {
   const file = path.join(SRC, 'mutabaqa.json'), out = [], errs = [];
   if (!fs.existsSync(file)) return { out, errs };
-  const M = JSON.parse(fs.readFileSync(file, 'utf8')), EN = M.en;
+  const M = JSON.parse(order(fs.readFileSync(file, 'utf8'))), EN = M.en;
   M.adj.forEach(fr => fr.pairs.forEach(line => {
     const [two, whole] = line.split('|').map(s => s.trim()), [na, aa] = two.split(' '), where = `mutabaqa ${fr.q} ${two}`;
     const n = wordOf.get('n' + na), a = wordOf.get('adj' + aa);
@@ -330,11 +332,14 @@ function mutabaqa() {
     const ne = EN[na] || gloss(n.en), ae = EN[aa] || gloss(a.en), ns = M.enpl[na] || plEn(ne);
     const e = whole || fr.e.replace('{an a}', aAn(ae)).replace('{a}', ae).replace('{ns}', ns).replace('{n}', ne);
     sane(q, e, w, where, errs);
-    out.push({ k: 'mutabaqa', q, c: ae, a: ans, o: shuffle(o, q), e, w, b: fr.b, t: fr.t, n: na, j: aa });
+    const row = { k: 'mutabaqa', q, c: ae, a: ans, o: shuffle(o, q), e, w, b: fr.b, t: fr.t, n: na, j: aa };
+    // some broken plurals have a sound one beside them: taken when typed, never offered
+    if (fr.t === 'people' && g === 'm' && M.alsoSound.indexOf(aa) !== -1) row.x = [F('m', 'plS')];
+    out.push(row);
   }));
   const KIND = { huwa: 'The subject is one man or boy, or a masculine thing', hiya: 'The subject is one woman or girl, or a feminine thing' };
   M.verb.forEach(gr => gr.items.forEach(([q, vv, tense, p, e]) => {
-    const where = `mutabaqa ${q}`, v = verb.get(vv);
+    const where = `mutabaqa ${q}`, v = verbOf.get(vv);
     if (!v || !v.f[tense] || !v.f[tense][p]) return errs.push(`${where}: no ${vv} ${tense} ${p}`);
     const f = pp => elide(v.f[tense][pp], q), o = opts(f(p), VP[gr.t][p].map(f));
     if (!o) return errs.push(`${where}: could not find 3 distinct options`);
@@ -351,7 +356,7 @@ function mutabaqa() {
 function jumuA1(errs) {
   const file = path.join(SRC, 'jumu-a1.json'), out = [];
   if (!fs.existsSync(file)) return out;
-  JSON.parse(fs.readFileSync(file, 'utf8')).forEach(fr => fr.words.forEach(line => {
+  JSON.parse(order(fs.readFileSync(file, 'utf8'))).forEach(fr => fr.words.forEach(line => {
     const [na, over] = line.split('|').map(s => s.trim()), w = fr.adj ? wordOf.get('adj' + na) : wordOf.get('n' + na), where = `jumu-a1 ${na}`;
     if (!w || (!fr.adj && (!w.pl || !/(َات|ُونَ?)$/.test(w.pl)))) return errs.push(`${where}: no sound plural in words.js`);
     const g = fr.adj ? fr.g : w.g;
@@ -365,7 +370,7 @@ function jumuA1(errs) {
     const o = opts(a, pool);
     if (!o) return errs.push(`${where}: options`);
     const en = over || gloss(w.en);
-    const q = fr.q.replace('{N}', decline(sgStem, fr.ncas || 'nom')), e = fr.e.replace('{an n}', aAn(en)).replace('{n}', en).replace('{ns}', fr.adj ? en : plEn(en));
+    const q = fr.q.replace('{N}', decline(sgStem, fr.ncas || 'nom')), e = fr.e.replace('{an n}', aAn(en)).replace(/\{n\}/g, en).replace('{ns}', fr.adj ? en : plEn(en));
     const why = un ? 'The sound plural for men and mixed groups: *ـُونَ*.' : /ة$/.test(sgStem) ? 'The sound feminine plural: *ة* goes and *ـَات* comes.' : 'A masculine thing whose plural takes *ـَات*.';
     sane(q, e, why, where, errs);
     out.push({ k: 'jumu', q, c: 'plural: ' + en, a, o: shuffle(o, q), e, w: why, b: 'A1', t: 'sound' });
@@ -377,7 +382,7 @@ function jumuA1(errs) {
 function harakatA1(errs) {
   const file = path.join(SRC, 'harakat-a1.json'), out = [];
   if (!fs.existsSync(file)) return out;
-  const H = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const H = JSON.parse(order(fs.readFileSync(file, 'utf8')));
   const put = (q, c, a, pool, e, w, t) => {
     const o = opts(a, pool.filter(x => S(x) === S(a)), true);
     if (!o) return errs.push(`harakat-a1 ${q}: options for ${a}`);
@@ -403,7 +408,7 @@ function harakatA1(errs) {
     put(q, H.en[na] || gloss(w.en), a, pool, e, `*ّ* (shadda) doubles the letter: *${AR.translit(na)}*.`.replace(/\*([^*]*)\*\.$/, '$1.'), 'shadda');
   });
   H.person.forEach(([q, vv, p, e]) => {
-    const v = verb.get(vv); if (!v) return errs.push('harakat-a1: no ' + vv);
+    const v = verbOf.get(vv); if (!v) return errs.push('harakat-a1: no ' + vv);
     const F = v.f.madi, a = elide(F[p], q);
     put(q, `${v.en.replace(/^to /, '').split(',')[0]} · past`, a, ['ana', 'anta', 'anti', 'hiya'].filter(x => x !== p).map(x => elide(F[x], q)), e,
       'The last vowel says who: *ـْتُ* I, *ـْتَ* you (m), *ـْتِ* you (f), *ـَتْ* she.', 'person');
@@ -420,7 +425,7 @@ const banks = { afal: af.out, jidhr: jidhr(), jumu: jumu().concat(jumuA1(af.errs
 Object.keys(banks).forEach(k => {
   const seen = new Set(); let twins = 0;
   banks[k] = banks[k].filter(x => {
-    if (!seen.has(x.q)) { seen.add(x.q); return true; }
+    if (!seen.has(x.q)) { seen.add(x.q); seen.add(x.q + '|' + x.a); return true; }
     x.i = x.a; if (seen.has(x.q + '|' + x.a)) { twins++; return false; }
     seen.add(x.q + '|' + x.a); return true;
   });

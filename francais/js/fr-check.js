@@ -50,7 +50,16 @@ window.FRCheck = (function () {
     { id: 'prep:lieu', k: 'prep', t: 'lieu', card: 'prepositions', label: { fr: 'À, en, au, chez', en: 'Places' } },
     { id: 'prep:verbe', k: 'prep', t: 'verbe', card: 'prepositions', label: { fr: 'Verbes + à ou de', en: 'Verbs with à or de' } },
     { id: 'prep:temps', k: 'prep', t: 'temps', card: 'prepositions', label: { fr: 'Depuis, pendant, il y a', en: 'Time' } },
-    { id: 'prep:moyen', k: 'prep', t: 'moyen', card: 'prepositions', label: { fr: 'En voiture, à pied', en: 'How you travel' } }
+    { id: 'prep:moyen', k: 'prep', t: 'moyen', card: 'prepositions', label: { fr: 'En voiture, à pied', en: 'How you travel' } },
+    { id: 'ques:esk', k: 'ques', t: 'esk', card: 'questions', label: { fr: 'Est-ce que, qu\'est-ce que', en: 'Asking with est-ce que' } },
+    { id: 'ques:inv', k: 'ques', t: 'inv', card: 'questions', label: { fr: 'Parlez-vous ?', en: 'Asking by inversion' } },
+    { id: 'ques:quel', k: 'ques', t: 'quel', card: 'questions', label: { fr: 'Quel, quelle, lequel', en: 'Which and what' } },
+    { id: 'ques:mots', k: 'ques', t: 'mots', card: 'questions', label: { fr: 'Où, quand, comment, qui', en: 'Question words' } },
+    { id: 'ques:relatif', k: 'ques', t: 'relatif', card: 'questions', label: { fr: 'Qui, que, dont, où', en: 'Joining with who, which, whose' } },
+    { id: 'comp:degre', k: 'comp', t: 'degre', card: 'comparer', label: { fr: 'Plus, moins, aussi, autant', en: 'More, less, as much' } },
+    { id: 'comp:accord', k: 'comp', t: 'accord', card: 'comparer', label: { fr: 'Plus grand, plus grande', en: 'Agreeing after plus' } },
+    { id: 'comp:bon', k: 'comp', t: 'bon', card: 'comparer', label: { fr: 'Meilleur ou mieux', en: 'Better' } },
+    { id: 'comp:sup', k: 'comp', t: 'sup', card: 'comparer', label: { fr: 'Le plus, la plus, le moins', en: 'The most, the least' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
@@ -98,7 +107,7 @@ window.FRCheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['jouer', 'vb', 'mots', 'phrases', 'genre', 'pron', 'neg', 'prep'];
+  var GAME_KEYS = ['jouer', 'vb', 'mots', 'phrases', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'];
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;

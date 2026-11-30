@@ -103,13 +103,18 @@
   /* ---- the games --------------------------------------------------------------- */
   var GAMES = [
     { key: 'igrat', kind: 'igrat', hue: '#1f45b5', ru: 'Игра́ть', tr: 'Igrát', en: 'Play', rule: 'A bit of everything: verbs, words, phrases and grammar' },
-    { key: 'glagoly', kind: 'glagoly', hue: '#c8202f', ru: 'Глаго́лы', tr: 'Glagóly', en: 'Verbs', rule: 'The right form of the verb, in a sentence' },
+    { key: 'glagoly', kind: 'glagoly', hue: '#c8202f', ru: 'Глаго́лы', tr: 'Glagóly', en: 'Verbs', rule: 'The right form of the verb, in a sentence',
+      cards: [{ key: 'nravitsya', label: 'мне нравится and мне нужно' }, { key: 'sya', label: 'Verbs ending in -ся' }] },
     { key: 'slova', kind: 'slova', hue: '#a05800', ru: 'Слова́', tr: 'Slová', en: 'Words', rule: 'The commonest words first' },
     { key: 'frazy', kind: 'frazy', hue: '#a8326a', ru: 'Фра́зы', tr: 'Frázy', en: 'Phrases', rule: 'Everyday phrases, whole' },
-    { key: 'padezhi', kind: 'padezhi', hue: '#0f7a74', ru: 'Падежи́', tr: 'Padezhí', en: 'Cases', rule: 'The ending a word takes after a preposition or verb' },
+    { key: 'padezhi', kind: 'padezhi', hue: '#0f7a74', ru: 'Падежи́', tr: 'Padezhí', en: 'Cases', rule: 'The ending a word takes after a preposition or verb',
+      cards: [{ key: 'pronouns', label: 'я, ты, он: the pronouns in every case' }, { key: 'net', label: 'нет, у меня нет: no and not any' }, { key: 'genpl', label: 'The genitive plural' }] },
     { key: 'vid', kind: 'vid', hue: '#5b4fc0', ru: 'Вид', tr: 'Vid', en: 'Aspect', rule: 'Which of the two verbs fits: going on, or done' },
     { key: 'dvizhenie', kind: 'dvizhenie', hue: '#1b62a8', ru: 'Движе́ние', tr: 'Dvizhéniye', en: 'Going', rule: 'Verbs of going: on foot, by transport, one way or back and forth' },
-    { key: 'chisla', kind: 'chisla', hue: '#66740f', ru: 'Числа́', tr: 'Chislá', en: 'Numbers', rule: 'A number and the form of the word after it' },
+    { key: 'chisla', kind: 'chisla', hue: '#66740f', ru: 'Числа́', tr: 'Chislá', en: 'Numbers', rule: 'A number and the form of the word after it',
+      cards: [{ key: 'time', label: 'Saying when: days, hours, dates' }] },
+    { key: 'prilag', kind: 'prilag', hue: '#2a6b36', ru: 'Прилага́тельные', tr: 'Prilagátelnyye', en: 'Adjectives', rule: 'Adjectives and possessives take the gender, number and case of their noun',
+      cards: [{ key: 'kotoryy', label: 'который: who, which, that' }] },
     { key: 'bukvy', kind: 'bukvy', hue: '#1f45b5', ru: 'Бу́квы', tr: 'Búkvy', en: 'Letters', rule: 'The Cyrillic letters, and stress' }
   ];
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -180,8 +185,8 @@
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
     wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
-    var pair = el('div', 'arc-grid arc-row2');
-    pair.appendChild(bukvyTile(GAMES[8]));
+    var pair = tileRow('arc-grid arc-row2', [GAMES[8]]);
+    pair.appendChild(bukvyTile(GAMES[9]));
     wrap.appendChild(pair);
     wrap.appendChild(progressPanel());
 
@@ -322,6 +327,12 @@
       wrap.appendChild(chips);
     } else if (units.length === 1 && hasCard(units[0].card)) {
       wrap.appendChild(button('arc-wtbtn', 'Read the card', function () { cardScreen(units[0].card, units[0]); }));
+    }
+
+    if (g.cards && g.cards.length) {
+      g.cards.forEach(function (c) {
+        if (hasCard(c.key)) wrap.appendChild(button('arc-wtbtn', 'Card: ' + c.label, function () { cardScreen(c.key); }));
+      });
     }
 
     if (g.key === 'frazy') {
@@ -801,7 +812,7 @@
   /* ---- tick the phrases you know ---------------------------------------------------
    * One list of every phrase, grouped by theme in band order. Ticking calls SRS.learn (the
    * phrase is never dealt again); unticking calls SRS.unlearn (the record goes, so it is new). */
-  var KNOWN_THEMES = { greet: 'Greetings', intro: 'Introductions', ask: 'Asking questions', shop: 'Shopping', food: 'Food', time: 'Time', feel: 'Feelings', help: 'Asking for help', social: 'Socialising', travel: 'Travel' };
+  var KNOWN_THEMES = { greet: 'Greetings', intro: 'Introductions', ask: 'Asking questions', shop: 'Shopping', food: 'Food', time: 'Time', feel: 'Feelings', help: 'Asking for help', social: 'Socialising', travel: 'Travel', home: 'At home', work: 'Work', health: 'Health', weather: 'Weather', city: 'Around town', plans: 'Plans and stories', opinion: 'Opinions' };
   function knownThemeLabel(id) { return KNOWN_THEMES[id] || GI.prettyTheme(id); }
   function knownScreen(g, pick) {
     VIEW = 'known';            // keeps the sheet's history entry: back returns to the sheet

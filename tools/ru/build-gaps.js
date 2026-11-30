@@ -12,6 +12,7 @@
  *       g?: m|f (for ya/ty in the past), e, b, w? }
  *   src/padezhi/*.json: { q, n (noun, nominative, no stress), c: nom|gen|dat|acc|inst|prep,
  *       num?: sg|pl, e, b, w? }
+ * Computed: prilag (adjectives and possessives) from src/prilag.json, nouns.js and vendor/adjectives.csv.
  * Generated: chisla (a number and a noun: 1 рубль, 2 рубля, 5 рублей) from src/chisla.json. */
 'use strict';
 const fs = require('fs');
@@ -182,13 +183,142 @@ function chisla() {
   return out;
 }
 
+
+/* ---- adjectives and possessives: Прилагательные (computed) ----------------------------------------
+ * src/prilag.json: nouns (kind, English), adjectives and possessives (fits), frames (case, kinds, band).
+ * The adjective forms are read from vendor/adjectives.csv (наш and ваш are regular and made here);
+ * the answer is the form for the noun's gender, number and case, and an animate accusative takes the
+ * genitive form. Every item is {k:'prilag', t:'adj'|'poss', ...}. */
+const GEND = { m: 'masculine', f: 'feminine', n: 'neuter', pl: 'plural' };
+let ADJ = null;
+function adjTable() {
+  if (ADJ) return ADJ;
+  const L = fs.readFileSync(path.join(__dirname, 'vendor', 'adjectives.csv'), 'utf8').split(/\r?\n/).filter(Boolean);
+  const h = L[0].split('\t').map(x => x.trim());
+  ADJ = {};
+  L.slice(1).forEach(l => { const c = l.split('\t'), o = {}; h.forEach((k, i) => { o[k] = (c[i] || '').trim(); }); if (!ADJ[o.bare]) ADJ[o.bare] = o; });
+  return ADJ;
+}
+const clean1 = x => { x = RU.fromApostrophe(String(x || '').split(/[,;]/)[0].replace(/[()]/g, '').trim()); return (RU.strip(x).match(/[аеиоуыэюя]/g) || []).length < 2 && !/ё/.test(x) ? x.replace(/́/g, '') : x; };
+const CASE_AT = { nom: 0, gen: 1, dat: 2, acc: 3, inst: 4, prep: 5 };
+function adjParadigm(lemma) {
+  // { m:[6], f:[6], n:[6], pl:[6] }, index 3 (accusative) left '' for m, n and pl: it depends on animacy
+  if (lemma === 'наш' || lemma === 'ваш') {
+    const st = lemma === 'наш' ? 'на' : 'ва';
+    const E = { m: ['ш', "ше'го".replace("'", ''), 'шему', '', 'шим', 'шем'], f: ['ша', 'шей', 'шей', 'шу', 'шей', 'шей'], n: ['ше', 'шего', 'шему', '', 'шим', 'шем'], pl: ['ши', 'ших', 'шим', '', 'шими', 'ших'] };
+    const out = {};
+    Object.keys(E).forEach(g => { out[g] = E[g].map((e, i) => i === 3 && !e ? '' : e === '' ? '' : (e === 'ш' ? st + 'ш' : (st + "'" + e))); });
+    ['m', 'f', 'n', 'pl'].forEach(g => { out[g] = out[g].map(x => x.indexOf("'") === -1 ? x : RU.fromApostrophe(x)); });
+    return out;
+  }
+  const o = adjTable()[lemma]; if (!o) return null;
+  const out = {};
+  ['m', 'f', 'n', 'pl'].forEach(g => {
+    out[g] = ['nom', 'gen', 'dat', 'acc', 'inst', 'prep'].map(c => {
+      if (c === 'acc' && g !== 'f') return '';
+      return clean1(o['decl_' + g + '_' + c]);
+    });
+  });
+  return out;
+}
+function adjForm(par, g, c, an) {
+  const i = CASE_AT[c];
+  if (c === 'acc' && g !== 'f') return an && g !== 'n' ? par[g][1] : par[g][0];
+  return par[g][i];
+}
+const art = w => /^[aeiouAEIOU]/.test(w) ? 'an' : 'a';
+function prilag() {
+  let J; try { J = JSON.parse(fs.readFileSync(path.join(SRC, 'prilag.json'), 'utf8')); } catch (e) { return []; }
+  const out = [];
+  const BAND = ['A1', 'A2', 'B1', 'B2'];
+  const items = [];
+  const pars = {};
+  const parOf = l => (pars[l] = pars[l] || adjParadigm(l));
+  J.adjectives.concat(J.poss).forEach(a => {
+    const par = parOf(a.a); if (!par) { bad('prilag', 'no paradigm for ' + a.a); return; }
+    ['m', 'f', 'n', 'pl'].forEach(g => par[g].forEach((x, i) => { if (!x && i !== 3) bad('prilag ' + a.a, 'gap in ' + g + ' ' + i); if (!x && i === 3 && g === 'f') bad('prilag ' + a.a, 'gap in f acc'); }));
+  });
+  const frameKey = f => f.id;
+  J.nouns.forEach(nn => {
+    const N = nounForms(nn.n); const meta = NOUNS[nn.n];
+    if (!N || !meta) { bad('prilag ' + nn.n, 'noun not in nouns.js'); return; }
+    const mass = !nn.pl;
+    const apply = J.frames.filter(f => f.kinds.indexOf(nn.k) !== -1);
+    const sh = shuffle(apply.slice(), rng(hash('adj' + nn.n)));
+    const picks = sh.slice(0, 6);
+    const picksP = shuffle(apply.filter(f => f.poss !== false && !nn.noposs), rng(hash('poss' + nn.n))).slice(0, 3);
+    const mk = (f, lem, isPoss) => {
+      const par = parOf(lem.a); if (!par) return;
+      if (isPoss && lem.dem === false && f.dem === false) { /* fine */ }
+      if (isPoss && lem.dem && f.dem === false) return;
+      const pl = !mass && !f.nopl && hash(nn.n + f.id + lem.a) % 3 === 0;
+      const g = pl ? 'pl' : (nn.g || meta.g), forms = pl ? N.pl : N.sg;
+      const nform = forms[CASE_AT[f.c]];
+      const a = adjForm(par, g, f.c, meta.an);
+      if (!a || !nform) { bad('prilag ' + nn.n + ' ' + f.id, 'no form'); return; }
+      const ex = pl ? 'пл' : 'sg';
+      // the pool of wrong options: same case other gender, then same gender other case
+      const sameCase = ['m', 'f', 'n', 'pl'].filter(x => x !== g).map(x => adjForm(par, x, f.c, meta.an));
+      const sameGen = ['nom', 'gen', 'dat', 'acc', 'inst', 'prep'].filter(x => x !== f.c).map(x => adjForm(par, g, x, meta.an));
+      const r = rng(hash(f.id + nn.n + lem.a));
+      let wrong = uniq(shuffle(sameCase, r).slice(0, 2).concat(shuffle(sameGen, r)), a);
+      wrong = wrong.length < 3 ? uniq(wrong.concat(sameCase, sameGen), a) : wrong;
+      if (wrong.length < 3) { bad('prilag ' + nn.n + ' ' + f.id, 'too few wrong options'); return; }
+      const o = shuffle([a].concat(wrong.slice(0, 3)), r);
+      const first = RU.strip(a).charAt(0);
+      const q0 = f.q.replace('{o}', 'аоуэи'.indexOf(first) !== -1 ? 'об' : 'о')
+                    .replace('{s}', /^[сзшж][бвгджзклмнпрстфхцчшщ]/.test(RU.strip(a)) ? 'со' : 'с');
+      const q = RU.fromApostrophe(q0).replace('{n}', nform);
+      const enN = pl ? nn.pl : nn.en;
+      let X, Y, Z;
+      if (isPoss) {
+        const w = lem.dem ? (pl ? lem.en_pl : lem.en) : lem.en;
+        X = w + ' ' + enN; Y = X; Z = X;
+      } else {
+        const adj = lem.en;
+        X = 'the ' + adj + ' ' + enN;
+        Y = pl || mass ? adj + ' ' + enN : art(adj) + ' ' + adj + ' ' + enN;
+        Z = adj + ' ' + enN;
+      }
+      if (isPoss && f.e.indexOf('{Z}') !== -1) return;
+      const tmpl = pl && f.epl ? f.epl : f.e;
+      const e = tmpl.replace('{X}', X).replace('{Y}', Y).replace('{Z}', Z);
+      const bi = Math.min(3, BAND.indexOf(f.b) + (pl && f.b === 'A1' ? 1 : 0));
+      const numgen = pl ? 'plural' : GEND[g] + ' singular';
+      const accx = f.c === 'acc' && (g === 'm' || pl) ? (meta.an ? ', and as it is alive it takes the genitive form' : ', and as it is not alive it keeps the nominative form') : '';
+      const w = 'Agrees with the noun: ' + numgen + ', ' + CNAME[f.c] + accx + '.';
+      out.push({ f: f, k: 'prilag', q, c: isPoss ? lem.cue : lem.en, a, o, e: e.charAt(0).toUpperCase() + e.slice(1), w, b: BAND[bi], t: isPoss ? 'poss' : 'adj', v: parOf(lem.a).m[0], p: pl ? 'pl' : 'sg', _at: 'prilag ' + nn.n + ' ' + f.id });
+    };
+    picks.forEach(f => {
+      const fits = J.adjectives.filter(a => (nn.t || nn.k).split('').some(ch => a.fits.indexOf(ch) !== -1) && (!a.only || a.only.indexOf(f.id) !== -1) && !(a.def && f.e.indexOf('{Y}') !== -1));
+      if (!fits.length) return;
+      mk(f, fits[hash(nn.n + f.id) % fits.length], false);
+    });
+    picksP.forEach(f => {
+      const ps = J.poss.filter(p => !(p.dem && f.dem === false));
+      mk(f, ps[hash(nn.n + f.id + 'p') % ps.length], true);
+    });
+  });
+  out.forEach(x => {
+    const q = x.q;
+    if ((q.match(/___/g) || []).length !== 1) bad(x._at, 'needs exactly one ___');
+    const un = RU.unstressed(q.replace('___', ' ')); if (un.length) bad(x._at, 'no stress on ' + un.join(' '));
+    if (/[–—]|\s-\s/.test(x.e + x.w)) bad(x._at, 'dash');
+    if (q.replace(/[.?!,]/g, '').split(/\s+/).length > 12) bad(x._at, 'more than 12 words');
+    x.o.forEach(o => { if (RU.unstressed(o).length) bad(x._at, 'no stress on option ' + o); });
+    delete x.f; delete x._at;
+  });
+  return out;
+}
+
 /* ---- build ---------------------------------------------------------------------------- */
 const KINDS = {
   glagoly: () => frames('glagoly').map(f => verbItem(f, 'glagoly')),
   vid: () => frames('vid').map(f => verbItem(f, 'vid')),
   dvizhenie: () => frames('dvizhenie').map(f => verbItem(f, 'dvizhenie')),
   padezhi: () => frames('padezhi').map(caseItem),
-  chisla: chisla
+  chisla: chisla,
+  prilag: prilag
 };
 const built = {};
 Object.keys(KINDS).forEach(k => {

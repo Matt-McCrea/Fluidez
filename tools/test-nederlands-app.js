@@ -164,16 +164,16 @@ W.NL_BANK = []; W.NL_WORDS = []; W.NL_PHRASES = []; W.NLItems.reset();
 W.NLArcade.board();
 {
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 8 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 7 game tiles and Conversations, got ${tiles.length}`);
+  ok(tiles.length === 10 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 9 game tiles and Conversations, got ${tiles.length}`);
   ok(tiles.filter(t => !t.cls().includes('arc-convo-tile')).every(t => t.disabled), 'empty banks: every game tile must be disabled');
-  ok(soon.length === 7 && soon.every(s => text(s) === 'binnenkort'), 'empty banks: tiles must say "binnenkort"');
+  ok(soon.length === 9 && soon.every(s => text(s) === 'binnenkort'), 'empty banks: tiles must say "binnenkort"');
   ok(allText().indexOf('Vlot') !== -1 && allText().indexOf('Speel') !== -1, 'empty banks: brand and Speel are missing');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Speel must be disabled');
   ok(allText().indexOf('Voortgang') !== -1, 'empty banks: the progress panel did not render');
   ok(byCls('arc-fail').length === 0, 'empty banks: the board fell into the failure screen');
-  const labels = ['Werkwoorden', 'Woorden', 'Zinnen', 'De of het', 'Woordvolgorde', 'Niet of geen', 'Meervoud en -je'];
+  const labels = ['Werkwoorden', 'Woorden', 'Zinnen', 'De of het', 'Woordvolgorde', 'Niet of geen', 'Meervoud en -je', 'Er, hem, ze', 'Vergelijken'];
   labels.forEach(l => ok(tiles.some(t => text(t).indexOf(l) !== -1), 'no tile for ' + l));
-  ok(['Verbs', 'Words', 'Phrases', 'De or het', 'Word order', 'Niet or geen', 'Plurals and -je']
+  ok(['Verbs', 'Words', 'Phrases', 'De or het', 'Word order', 'Niet or geen', 'Plurals and -je', 'Er, him, them', 'Comparing']
     .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their small English line');
   ok(W.NLItems.next('speel', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   ok(W.NLItems.coverage(null).of === 0 && W.NLItems.phraseCoverage().of === 0, 'empty coverage');
@@ -199,7 +199,7 @@ W.NLArcade.board();
 // ---- fixtures (test data, not content) -------------------------------------------------------------
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TOPICS = { ww: ['ott', 'ovt', 'toek'], dehet: ['art', 'adj', 'bez'], volg: ['inv', 'bijzin'],
-  geen: ['geen', 'niet'], mv: ['pl', 'dim'] };
+  geen: ['geen', 'niet'], mv: ['pl', 'dim'], er: ['ref', 'er'], verg: ['comp', 'dan'] };
 const ROWS = [];
 let n = 0;
 Object.keys(TOPICS).forEach(k => TOPICS[k].forEach(t => BANDS.forEach(b => {
@@ -237,7 +237,7 @@ const GI = W.NLItems, GS = W.GameScore, SRS = W.SRS;
 W.Profile.set('B2');                                  // widest pool
 
 // ---- every kind deals an item that scores ------------------------------------------------------------
-['ww', 'dehet', 'volg', 'geen', 'mv', 'woorden', 'zinnen', 'speel'].forEach(kind => {
+['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg', 'woorden', 'zinnen', 'speel'].forEach(kind => {
   let dealt = 0, scored = 0;
   for (let i = 0; i < 20; i++) {
     const it = GI.next(kind, 1 + (i % 8), rng, { grind: { asked: 0, newN: 0, used: {} } });
@@ -273,7 +273,7 @@ W.Profile.set('B2');                                  // widest pool
   }
   const seen = {};
   for (let i = 0; i < 120; i++) { const it = GI.next('speel', 3, rng, {}); seen[it.kind] = 1; }
-  ok(['ww', 'woorden', 'zinnen', 'dehet', 'volg', 'geen', 'mv'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
+  ok(['ww', 'woorden', 'zinnen', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
 }
 { // recent memory is kept under vlot.recent and options are shuffled per deal
   ok(JSON.parse(store['vlot.recent']).length > 0, 'nothing in vlot.recent');
@@ -645,7 +645,7 @@ async function playRound(cfg, plan) {
     ok(text(byCls('arc-place-band')[0]) === 'B2' && W.Profile.current() === 'B2' && W.Profile.placed(), 'all right must place at B2, got ' + W.Profile.current());
     ok(JSON.parse(store['vlot.profile']).band === 'B2', 'the band is kept in vlot.profile');
     W.NLArcade.board();
-    ok(byCls('arc-tile').length === 8 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all seven tiles and Conversations play');
+    ok(byCls('arc-tile').length === 10 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all nine tiles and Conversations play');
     ok(allText().indexOf('binnenkort') === -1, 'no tile should say "binnenkort" once the banks are there');
   }
 
@@ -666,7 +666,7 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(!!byCls('g-shell')[0] && LAST.topic === 'ww:ovt', 'the round honours the chosen tense');
     byCls('g-exit')[0].click();
-    ok(byCls('arc-tile').length === 8, 'leaving a round returns to the board');
+    ok(byCls('arc-tile').length === 10, 'leaving a round returns to the board');
     // woorden sheet: word test button and coverage
     byCls('arc-tile').filter(t => text(t).indexOf('Woorden') !== -1)[0].click();
     ok(allText().indexOf('commonest words') !== -1 && allText().indexOf('Woordentest') !== -1, 'Focail sheet: coverage and the word test');
@@ -830,7 +830,7 @@ async function playRound(cfg, plan) {
     byCls('arc-level')[0].click();
     ok(byCls('arc-pick').length === 4, 'the level picker lists A1 to B2');
     byCls('arc-pick')[0].click();                          // goBack -> history.back -> popstate -> board
-    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 8, 'picking a level sets it and goes home');
+    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 10, 'picking a level sets it and goes home');
   }
 
   // ---- Zinnen: the topic focus and the conversations (js/nl-convo.js). The real phrases and conversations. ----------------------------------------

@@ -42,9 +42,17 @@ window.GACheck = (function () {
     { id: 'seimhiu:num',  k: 'seimhiu', t: 'num',  card: 'uimhreacha', label: { ga: 'Uimhreacha', en: 'Numbers' } },
     { id: 'seimhiu:adj',  k: 'seimhiu', t: 'adj',  card: 'seimhiu', label: { ga: 'Aidiachtaí', en: 'Adjectives' } },
     { id: 'seimhiu:h',    k: 'seimhiu', t: 'h',    card: 'prefix',  label: { ga: 'Réimír h', en: 'h-prefix' } },
+    { id: 'seimhiu:gin',  k: 'seimhiu', t: 'gin',  card: 'ginideach', label: { ga: 'Ginideach', en: 'Genitive (of)' } },
     { id: 'freagair:bi',   k: 'freagair', t: 'bi',   card: 'freagair', label: { ga: 'Freagair: bí', en: 'Answering: bí' } },
     { id: 'freagair:verb', k: 'freagair', t: 'verb', card: 'freagair', label: { ga: 'Freagair: briathra', en: 'Answering: verbs' } },
-    { id: 'freagair:cop',  k: 'freagair', t: 'cop',  card: 'freagair', label: { ga: 'Freagair: an chopail', en: 'Answering: the copula' } }
+    { id: 'freagair:cop',  k: 'freagair', t: 'cop',  card: 'freagair', label: { ga: 'Freagair: an chopail', en: 'Answering: the copula' } },
+    { id: 'ceist:qw',   k: 'ceist', t: 'qw',   card: 'ceist',     label: { ga: 'Focail cheisteacha', en: 'Question words' } },
+    { id: 'ceist:clog', k: 'ceist', t: 'clog', card: 'clog',      label: { ga: 'An t-am', en: 'The time' } },
+    { id: 'ceist:la',   k: 'ceist', t: 'la',   card: 'laethanta', label: { ga: 'Laethanta', en: 'Days' } },
+    { id: 'ceist:cen',  k: 'ceist', t: 'cen',  card: 'ceist',     label: { ga: 'Cén + ainmfhocal', en: 'cén + noun' } },
+    { id: 'ceist:fad',  k: 'ceist', t: 'fad',  card: 'fad',       label: { ga: 'Cá fhad, cén aois', en: 'How long, how old' } },
+    { id: 'ceist:data', k: 'ceist', t: 'data', card: 'laethanta', label: { ga: 'Dátaí', en: 'Dates' } },
+    { id: 'ceist:cbri', k: 'ceist', t: 'cbri', card: 'ceist',     label: { ga: 'Ceist + briathar', en: 'Question word + verb' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
@@ -92,7 +100,7 @@ window.GACheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['imir', 'briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair'];
+  var GAME_KEYS = ['imir', 'briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;

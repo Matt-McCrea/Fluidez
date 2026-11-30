@@ -3,7 +3,7 @@
  *
  *   0. FIRST OPEN. Until the exit test is passed the home is stage 0 (ar-huruf.js).
  *   1. THE BOARD. A big Ilab (the mix), a row of three (Afal, Kalimat, Ibarat),
- *      the grammar row (Harakat, Jidhr, Jumu, Damair) and a small Huruf tile.
+ *      the grammar row (Harakat, Jidhr, Jumu, Damair), then Mutabaqa and a small Huruf tile.
  *      Each label is Arabic, with its transliteration and English under it. A
  *      tile whose bank is empty says "coming soon" and is not tappable.
  *   2. THE SHEET: Hadi (10 questions, no clock) or Didd al-waqt (60 s), a topic
@@ -110,6 +110,7 @@
     { key: 'jidhr', kind: 'jidhr', hue: '#6cbf4a', ar: 'جِذْر', tr: 'Jidhr', en: 'Root and pattern', rule: 'Words that grow from one root' },
     { key: 'jumu', kind: 'jumu', hue: '#e05a7a', ar: 'جُمُوع', tr: 'Jumūʿ', en: 'Plurals', rule: 'Broken, sound and dual plurals' },
     { key: 'damair', kind: 'damair', hue: '#d9653b', ar: 'ضَمَائِر', tr: 'Ḍamāʾir', en: 'Pronouns', rule: 'My, your, with me: pronouns joined to words' },
+    { key: 'mutabaqa', kind: 'mutabaqa', hue: '#7f8cf0', ar: 'مُطَابَقَة', tr: 'Muṭābaqa', en: 'Agreement', rule: 'Adjectives and verbs that match their noun' },
     { key: 'huruf', kind: 'huruf', hue: '#c9a227', ar: 'حُرُوف', tr: 'Ḥurūf', en: 'The script', rule: 'The letters and their shapes' }
   ];
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -180,8 +181,8 @@
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
     wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
-    var pair = el('div', 'arc-grid arc-row2');
-    pair.appendChild(hurufTile(GAMES[8]));
+    var pair = tileRow('arc-grid arc-row2', GAMES.slice(8, 9));
+    pair.appendChild(hurufTile(GAMES[9]));
     wrap.appendChild(pair);
     wrap.appendChild(progressPanel());
 

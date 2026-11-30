@@ -62,7 +62,8 @@ eq(GA.check('nolann', ['n-ólann']), 'near', 'hyphen + fada slip');
 eq(GA.check('chara', ['cara']), 'wrong', 'wrong mutation');
 
 // ---- data hygiene ------------------------------------------------------------
-eq(V.length >= 150, true, 'verb count');
+eq(V.length >= 200, true, 'verb count');
+eq(by('pléigh').f.coinn.muid[0], 'pléifimis', 'pléifimis override');
 V.forEach(x => ['lait', 'caite', 'fhaist', 'coinn', 'gnath', 'ord'].forEach(t => {
   if (!x.f[t] || !Object.keys(x.f[t]).length) eq(t, null, x.v + ' has ' + t);
 }));
@@ -81,6 +82,28 @@ const six = W.find(w => w.ga === 'a sé'), he = W.find(w => w.ga === 'sé');
 eq(/counting/.test(six.en), true, 'a sé is glossed as counting');
 eq((six.alt || []).indexOf('sé'), 0, 'typed sé is accepted for six');
 eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
+
+// ---- Ceisteanna and Ginideach ---------------------------------------------------
+{
+  const C = require(path.join(ROOT, 'gaeilge/data/gaps-ceist.js'));
+  const S = require(path.join(ROOT, 'gaeilge/data/gaps-seimhiu.js')).filter(x => x.t === 'gin');
+  eq(C.length >= 250, true, 'Ceisteanna has 250 items (' + C.length + ')');
+  eq(S.length >= 150, true, 'Ginideach has 150 items (' + S.length + ')');
+  eq(new Set(C.map(x => x.t)).size, 7, 'Ceisteanna topics');
+  const n = q => q.replace(/\([^)]*\)/g, '').replace(/[.,;:!?]/g, ' ').trim().split(/\s+/).length;
+  C.concat(S).forEach(x => {
+    eq((x.q.match(/___/g) || []).length, 1, 'one gap: ' + x.q);
+    eq(n(x.q) <= 12, true, '12 words: ' + x.q);
+    eq(x.o.indexOf(x.a) !== -1 && x.o.length >= 3 && new Set(x.o).size === x.o.length, true, 'options: ' + x.q);
+    eq((x.x || []).some(z => x.o.indexOf(z) !== -1), false, 'an accepted answer is offered as wrong: ' + x.q);
+    eq(!!x.e && !!x.w && !/[–—]|\s-\s/.test(x.q + x.e + x.w), true, 'English, reason, no dash: ' + x.q);
+  });
+  const ans = q => (C.concat(S).find(x => x.q === q) || {}).a;
+  [['Tá sé ___ (9:45) anois.', 'ceathrú chun a deich'], ['Buailfimid le chéile Dé ___ (Friday).', 'hAoine'], ['Bíonn rang agam ar an ___ (Wednesday).', 'gCéadaoin'],
+   ["Tá mo mhac ___ (7, bliain) d'aois.", 'seacht mbliana'], ['Inniu an ___ (8th) lá de Mhárta.', 't-ochtú'], ['Inniu an chéad lá ___ (de + Aibreán).', "d'Aibreán"],
+   ['Cá ___ (téigh) tú inné?', 'ndeachaigh'], ['Cén ___ (sráid) a bhfuil an banc uirthi?', 'tsráid'], ['Tá eochair an ___ (carr) agam.', 'chairr'],
+   ['Tá eochair na ___ (oifig) caillte.', 'hoifige'], ['Chuala mé guth an ___ (sagart).', 'tsagairt']].forEach(([q, a]) => eq(ans(q), a, q));
+}
 
 // ---- the service worker version follows the content -------------------------
 const BC = require(path.join(__dirname, 'ga', 'bump-cache.js'));

@@ -78,9 +78,9 @@ How it plays:
 - **On the board.** After stage 0, Ḥurūf stays on the board as a small tile for review.
 
 ## Board
-- **Big tile:** **Ilʿab** (العب, play). Its mix is 35% afʿāl, 35% kalimāt, 10% ʿibārāt and 20% the grammar tiles; misses and due items come first.
+- **Big tile:** **Ilʿab** (العب, play). Its mix is 35% afʿāl, 35% kalimāt, 10% ʿibārāt and 20% the five grammar tiles (4% each); misses and due items come first.
 - **Row:** **Afʿāl** (verbs in sentences), **Kalimāt** (words), **ʿIbārāt** (phrases, with a variety chooser: Fuṣḥā, Shāmī, Maṣrī, or all three in turn).
-- **Grammar row:** **Ḥarakāt** (vowels), **Jidhr** (root and pattern), **Jumūʿ** (plurals), **Ḍamāʾir** (pronouns), then **Ḥurūf**.
+- **Grammar row:** **Ḥarakāt** (vowels), **Jidhr** (root and pattern), **Jumūʿ** (plurals), **Ḍamāʾir** (pronouns), then **Muṭābaqa** (agreement) beside **Ḥurūf**.
 - **Labels.** Each label is in Arabic with the transliteration and English in a small line under it.
 - **Hues:**
   - Ilʿab `#e9b44c`
@@ -91,6 +91,7 @@ How it plays:
   - Jidhr `#6cbf4a`
   - Jumūʿ `#e05a7a`
   - Ḍamāʾir `#d9653b`
+  - Muṭābaqa `#7f8cf0`
   - Ḥurūf `#c9a227`
 - **Palette** (lapis night): `--bg #0b0f1c --panel #141a2e --panel-2 #1c2440 --border #28324f --text #eef1f8 --muted #95a0bd --accent #2ec4b6 --gold #e9b44c --good #46d98a --bad #ff6b5e`.
 - **Icon:** ع in gold on `#12305a`.
@@ -117,7 +118,7 @@ Built by tools/ar/build-verbs.py with Qutrub (GPL, used at build time only) from
 
 ### The GAP banks: `window.AR_BANK` (one array, all grammar tiles and afʿāl)
 ```
-{ k:  'afal' | 'harakat' | 'jidhr' | 'jumu' | 'damair',
+{ k:  'afal' | 'harakat' | 'jidhr' | 'jumu' | 'damair' | 'mutabaqa',
   q:  "أَمْسِ ___ الرِّسَالَةَ.",      // fully vowelled Arabic, one ___ gap
   c:  "write · he",                 // the cue, English, shown under the sentence (LTR)
   a:  "كَتَبَ",                      // the answer, fully vowelled
@@ -126,15 +127,17 @@ Built by tools/ar/build-verbs.py with Qutrub (GPL, used at build time only) from
   e:  "Yesterday he wrote the letter.",
   w:  "أَمْسِ, yesterday: the past.",   // why, English with Arabic in it, under 110 chars
   b:  'A1', t: 'madi',              // band, topic
-  v, p                              // afal only: verb (past huwa form) and person
+  v, p                              // afal and mutabaqa verbs: verb (past huwa form) and person
+  i                                 // only where another item of the kind has the same q: the answer, which then joins the SRS id
 }
 ```
 - **Topic keys.**
   - afal: `madi mudari mustaqbal amr lam lan la kana majhul`.
-  - harakat: `wasl shadda tanwin majhul case`.
+  - harakat: `wasl shadda tanwin majhul case`, and at A1 `article` (sun and moon letters), `shadda` and `person` (the last vowel of the past) in sentences.
   - jidhr: `pattern` (pick the word for a meaning from one root) and `root` (which root).
   - jumu: `broken sound dual`.
   - damair: `poss` (on nouns), `obj` (on verbs) and `prep` (on prepositions).
+  - mutabaqa: `adj` (a new car), `pred` (the car is new), `def` (the new car), `colour`, `things` (plurals of things), `people`, `verb` (subject first), `first` (verb first) and `dual`. Source tools/ar/src/mutabaqa.json (noun and adjective pairs in frames, verb frames); genders, plurals and every form come from words.js and verbs.js. Not offered as wrong options: what grammar also allows (a feminine singular verb before a broken plural, a plural adjective for things).
 - **Display.** `q` and the options are faded by the sentence rule. The cue `c` is plain English.
 
 ### words.js: `window.AR_WORDS`
@@ -153,7 +156,7 @@ Built by tools/ar/build-verbs.py with Qutrub (GPL, used at build time only) from
 ### cards.js: `window.AR_CARDS` (the little pages)
 - **Shape:** `{ key: { kind, topic, name: {ar, en}, when: [{ar, en}], how: {ar, en}, table: { head, rows }, ex: [{ar, en}], tip: {ar, en} } }`.
 - **Marking Arabic:** card text uses `*word*` for Arabic inside English. The renderer wraps it in `.ar` spans.
-- **Cards:** one per afʿāl topic, then `persons`, `forms` (verb forms I to X), `weak`, `harakat`, `article` (sun and moon letters), `root`, `plural`, `gender`, `nominal` (no "is"), `idafa`, `damair`, `numbers`, `dialects`.
+- **Cards:** one per afʿāl topic, then `persons`, `forms` (verb forms I to X), `weak`, `harakat`, `article` (sun and moon letters), `root`, `plural`, `gender`, `mutabaqa`, `things`, `subject`, `nominal` (no "is"), `idafa`, `damair`, `numbers`, `dialects`.
 
 ## Gate (tools/ar/checks/*.js, run by node tools/test-arabiya.js)
 Every GAP item must pass all of these:

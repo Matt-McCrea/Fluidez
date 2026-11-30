@@ -356,7 +356,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', ui: 'es', label: 'Hoy', host: host,
+        voice: true, ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', ui: 'es', label: 'Hoy', host: host,
         packsUrl: '../data/packs.js',
         check: function (given, o) {
           return window.GameItems.grade({ answer: o.x, accept: [o.x].concat(o.alts || []) }, given);
@@ -522,6 +522,7 @@
     var foot = el('div', 'arc-foot');
     foot.textContent = 'Tu nivel y tu memoria son los mismos que en Fluidez: lo que aciertas aquí cuenta allí.';
     wrap.appendChild(foot);
+    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
     var bl = backupLink(); if (bl) wrap.appendChild(bl);
 
     h.appendChild(wrap);
@@ -791,7 +792,7 @@
     VIEW = 'wtest';                         // shares the sheet's history entry, as a round does
     var arc = loadArc(), wt = arc.wordTest || {};
     var pos = wt.pos || 0, marked = wt.marked || 0, session = 0, asked = 0;
-    var cur = null, locked = false, timer = null;
+    var cur = null, locked = false, timer = null, vbtn = null;
     function persist() { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); }
     clear(h);
     var wrap = el('div', 'arc-stats arc-wt');
@@ -823,6 +824,8 @@
       clearTimeout(timer);
       if (VIEW !== 'wtest') return;               // left by the back gesture
       locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
+      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
+      vbtn = null;
       input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
       var n = GI3.wordTestNext(pos);
       paintCount();
@@ -839,6 +842,7 @@
       GI3.wordTestRight(cur.e);
       marked++; session++; asked++; pos = cur.pos + 1;
       input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
+      if (window.Voice) window.Voice.auto(cur.e.es);
       sfx('good'); persist(); paintCount();
       timer = setTimeout(next, 350);
     }
@@ -848,6 +852,7 @@
       asked++; pos = cur.pos + 1;
       input.classList.add('wrong'); input.disabled = true;
       fb.textContent = cur.e.es; fb.className = 'arc-wt-fb bad';
+      if (window.Voice) { window.Voice.auto(cur.e.es); vbtn = window.Voice.button(cur.e.es); wrap.appendChild(vbtn); }
       sfx('wrong'); persist();
       timer = setTimeout(next, 1600);
       fb.onclick = function () { fb.onclick = null; next(); };
@@ -1701,6 +1706,7 @@
         txt.appendChild(el('span', 'arc-known-en', e.en));
         txt.appendChild(el('span', 'arc-known-tx', e.es));
         row.appendChild(cb); row.appendChild(txt);
+        if (window.Voice) row.appendChild(window.Voice.button(e.es));
         cb.addEventListener('change', function () {
           setOn(e.id, cb.checked);
           paint();
@@ -1889,6 +1895,7 @@
       applyFocus();
       // Leaving a round must come back to THIS board, not to the app's list.
       if (G && G.setListRenderer) G.setListRenderer(board);
+      if (window.Voice) window.Voice.init({ map: '../data/word-audio.js', global: 'ES_WORD_AUDIO', ns: 'fluidez' + '.', kinds: ['vocab', 'translate'] });
       board();
     } catch (e) {
       fail('Algo ha fallado al abrir', (e && e.message ? e.message : String(e)) +

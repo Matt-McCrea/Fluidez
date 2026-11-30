@@ -152,16 +152,16 @@ W.GA_BANK = []; W.GA_WORDS = []; W.GA_PHRASES = []; W.GAItems.reset();
 W.GAArcade.board();
 {
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 8 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 7 game tiles and Conversations, got ${tiles.length}`);
+  ok(tiles.length === 9 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 8 game tiles and Conversations, got ${tiles.length}`);
   ok(tiles.filter(t => !t.cls().includes('arc-convo-tile')).every(t => t.disabled), 'empty banks: every game tile must be disabled');
-  ok(soon.length === 7 && soon.every(s => text(s) === 'ag teacht'), 'empty banks: tiles must say "ag teacht"');
+  ok(soon.length === 8 && soon.every(s => text(s) === 'ag teacht'), 'empty banks: tiles must say "ag teacht"');
   ok(allText().indexOf('Líofa') !== -1 && allText().indexOf('Imir') !== -1, 'empty banks: brand and Imir are missing');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Imir must be disabled');
   ok(allText().indexOf('Do dhul chun cinn') !== -1, 'empty banks: the progress panel did not render');
   ok(byCls('arc-fail').length === 0, 'empty banks: the board fell into the failure screen');
-  const labels = ['Briathra', 'Focail', 'Frásaí', 'Séimhiú agus urú', 'Forainmneacha', 'Tá nó Is', 'Freagair'];
+  const labels = ['Briathra', 'Focail', 'Frásaí', 'Séimhiú agus urú', 'Forainmneacha', 'Tá nó Is', 'Freagair', 'Ceisteanna'];
   labels.forEach(l => ok(tiles.some(t => text(t).indexOf(l) !== -1), 'no tile for ' + l));
-  ok(['Verbs', 'Words', 'Phrases', 'Lenition and eclipsis', 'Prepositional pronouns', 'Tá or Is', 'Answer']
+  ok(['Verbs', 'Words', 'Phrases', 'Lenition and eclipsis', 'Prepositional pronouns', 'Tá or Is', 'Answer', 'Questions, time and dates']
     .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their small English line');
   ok(W.GAItems.next('imir', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   ok(W.GAItems.coverage(null).of === 0 && W.GAItems.phraseCoverage().of === 0, 'empty coverage');
@@ -187,7 +187,7 @@ W.GAArcade.board();
 // ---- fixtures (test data, not content) -------------------------------------------------------------
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TOPICS = { briathra: ['lait', 'caite', 'fhaist'], seimhiu: ['poss', 'art', 'prep'], forainm: ['ag', 'ar'],
-  tais: ['is', 'ta'], freagair: ['bi', 'verb'] };
+  tais: ['is', 'ta'], freagair: ['bi', 'verb'], ceist: ['qw', 'clog'] };
 const ROWS = [];
 let n = 0;
 Object.keys(TOPICS).forEach(k => TOPICS[k].forEach(t => BANDS.forEach(b => {
@@ -224,7 +224,7 @@ const GI = W.GAItems, GS = W.GameScore, SRS = W.SRS;
 W.Profile.set('B2');                                  // widest pool
 
 // ---- every kind deals an item that scores ------------------------------------------------------------
-['briathra', 'seimhiu', 'forainm', 'tais', 'freagair', 'focail', 'frasai', 'imir'].forEach(kind => {
+['briathra', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist', 'focail', 'frasai', 'imir'].forEach(kind => {
   let dealt = 0, scored = 0;
   for (let i = 0; i < 20; i++) {
     const it = GI.next(kind, 1 + (i % 8), rng, { grind: { asked: 0, newN: 0, used: {} } });
@@ -259,8 +259,8 @@ W.Profile.set('B2');                                  // widest pool
     ok(g.topic === 'seimhiu:art', 'topic picker leaked ' + g.topic);
   }
   const seen = {};
-  for (let i = 0; i < 120; i++) { const it = GI.next('imir', 3, rng, {}); seen[it.kind] = 1; }
-  ok(['briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
+  for (let i = 0; i < 240; i++) { const it = GI.next('imir', 3, rng, {}); seen[it.kind] = 1; }
+  ok(['briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'].every(k => seen[k]), 'the mix never dealt: ' + Object.keys(seen));
 }
 { // recent memory is kept under liofa.recent and options are shuffled per deal
   ok(JSON.parse(store['liofa.recent']).length > 0, 'nothing in liofa.recent');
@@ -632,7 +632,7 @@ async function playRound(cfg, plan) {
     ok(text(byCls('arc-place-band')[0]) === 'B2' && W.Profile.current() === 'B2' && W.Profile.placed(), 'all right must place at B2, got ' + W.Profile.current());
     ok(JSON.parse(store['liofa.profile']).band === 'B2', 'the band is kept in liofa.profile');
     W.GAArcade.board();
-    ok(byCls('arc-tile').length === 8 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all seven tiles and Conversations play');
+    ok(byCls('arc-tile').length === 9 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all eight tiles and Conversations play');
     ok(allText().indexOf('ag teacht') === -1, 'no tile should say "ag teacht" once the banks are there');
   }
 
@@ -653,7 +653,7 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(!!byCls('g-shell')[0] && LAST.topic === 'briathra:caite', 'the round honours the chosen tense');
     byCls('g-exit')[0].click();
-    ok(byCls('arc-tile').length === 8, 'leaving a round returns to the board');
+    ok(byCls('arc-tile').length === 9, 'leaving a round returns to the board');
     // focail sheet: word test button and coverage
     byCls('arc-tile').filter(t => text(t).indexOf('Focail') !== -1)[0].click();
     ok(allText().indexOf('commonest words') !== -1 && allText().indexOf('Triail focal') !== -1, 'Focail sheet: coverage and the word test');
@@ -817,7 +817,7 @@ async function playRound(cfg, plan) {
     byCls('arc-level')[0].click();
     ok(byCls('arc-pick').length === 4, 'the level picker lists A1 to B2');
     byCls('arc-pick')[0].click();                          // goBack -> history.back -> popstate -> board
-    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 8, 'picking a level sets it and goes home');
+    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 9, 'picking a level sets it and goes home');
   }
 
   // ---- Frásaí: the topic focus and the conversations (js/ga-convo.js). The real phrases and conversations. ----------------------------------------

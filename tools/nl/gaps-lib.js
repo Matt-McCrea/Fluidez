@@ -17,7 +17,9 @@ const TOPICS = {
   dehet: ['art', 'dem', 'adj', 'rel', 'bez'],
   volg: ['inv', 'bijzin', 'scheid', 'vraag', 'te', 'cluster'],
   geen: ['geen', 'niet', 'pos', 'neg', 'meer'],
-  mv: ['pl', 'dim', 'dimpl']
+  mv: ['pl', 'dim', 'dimpl'],
+  er: ['ref', 'pers', 'er', 'prep', 'dd', 'ons'],
+  verg: ['comp', 'sup', 'irr', 'dan']
 };
 const dash = s => /[–—]|\s-\s/.test(s);
 const toks = s => String(s).replace(/[.,;:!?"“”()]/g, ' ').trim().split(/\s+/).filter(Boolean);
@@ -157,6 +159,140 @@ function mvWrong(it, a, x) {
   return uniq(c.filter(z => z && !ban.has(z) && !/([^aeiou])\1$/.test(z) && !/(.)\1\1/.test(z)));
 }
 
+
+/* ---- er: hij/hem/ze for things, die/dat, ons/onze, er + preposition ---------------------- */
+const PREP_POOL = ['mee', 'over', 'aan', 'van', 'voor', 'naar', 'om', 'op'];
+function startsSentence(q) { return /^___/.test(q) || /[.!?] ___/.test(q); }
+function erAnswer(it) {
+  if (['ref', 'dd', 'ons'].indexOf(it.t) !== -1) {
+    if (!it.n) return { err: 'no noun n' };
+    const w = noun(it.n);
+    if (!w) return { err: `noun "${it.n}" not in words.js` };
+    if (w.g !== 'de' && w.g !== 'het') return { err: `"${it.n}" takes de or het, pronoun is ambiguous` };
+    const q = it.q.toLowerCase();
+    if (q.indexOf(w.nl) === -1 && q.indexOf(String(w.pl).toLowerCase()) === -1) return { err: `q does not contain the noun "${it.n}"` };
+    const pl = isPlural(it, w);
+    if (it.t === 'ref') {
+      if (it.r !== 's' && it.r !== 'o') return { err: 'ref needs r: s or o' };
+      if (pl) return { a: 'ze', x: it.r === 's' ? ['zij'] : [] };
+      return { a: w.g === 'het' ? 'het' : it.r === 's' ? 'hij' : 'hem', x: [] };
+    }
+    if (it.t === 'dd') return { a: pl || w.g === 'de' ? 'die' : 'dat', x: [] };
+    if (!/\(our\)/i.test(it.q)) return { err: 'ons needs the cue (our)' };
+    return { a: !pl && w.g === 'het' ? 'ons' : 'onze', x: [] };
+  }
+  if (it.t === 'prep') {
+    if (!it.p) return { err: 'no preposition p' };
+    return { a: 'er' + it.p, x: ['daar' + it.p] };
+  }
+  return { err: 'no rule for ' + it.t };
+}
+function erWrong(it, a, x) {
+  if (it.t === 'ref') return it.r === 's' ? ['hij', 'het', 'ze', 'hem'] : ['hem', 'het', 'ze', 'hij'];
+  if (it.t === 'dd') return ['die', 'dat'];
+  if (it.t === 'ons') return ['ons', 'onze'];
+  const ban = new Set([it.p].concat(it.v || []));
+  const pool = PREP_POOL.filter(p => !ban.has(p));
+  let s = 0; for (const c of it.q) s = (s * 31 + c.charCodeAt(0)) >>> 0;
+  const out = [];
+  for (let i = 0; i < 3 && pool.length; i++) { s = (s * 1103515245 + 12345) >>> 0; out.push('er' + pool.splice(s % pool.length, 1)[0]); }
+  return out;
+}
+function erTemplate(it, a, w) {
+  const N = cap(w ? w.nl : '');
+  if (it.t === 'ref') {
+    if (a === 'ze') return { w: `${N}: more than one is ze.`, wn: `${N}: meer dan een is ze.` };
+    if (a === 'het') return { w: `${N} is a het-word: it is het.`, wn: `${N} is een het-woord: het.` };
+    return { w: `${N} is a de-word: it is ${a}.`, wn: `${N} is een de-woord: ${a}.` };
+  }
+  if (it.t === 'dd') return a === 'dat' ? { w: `${N} is a het-word: dat.`, wn: `${N} is een het-woord: dat.` }
+    : { w: `${N} is a de-word or a plural: die.`, wn: `${N} is een de-woord of meervoud: die.` };
+  if (it.t === 'ons') return a === 'ons' ? { w: `${N} is a het-word: ons.`, wn: `${N} is een het-woord: ons.` }
+    : { w: `${N} is a de-word or a plural: onze.`, wn: `${N} is een de-woord of meervoud: onze.` };
+  return { w: `A thing plus a preposition joins er: ${a}, not "${it.p} het".`, wn: `Een ding met voorzetsel: ${a}, niet "${it.p} het".` };
+}
+
+/* ---- verg: comparing ------------------------------------------------------------------------ */
+const IRR = {
+  goed: { c: 'beter', s: 'best', a: 'beste', sx: ['beste'] },
+  veel: { c: 'meer', s: 'meest', a: 'meeste', sx: [] },
+  weinig: { c: 'minder', s: 'minst', a: 'minste', sx: ['minste'] },
+  graag: { c: 'liever', s: 'liefst', a: 'liefste', sx: [] }
+};
+function regComp(aw) {
+  if (/r$/.test(aw.nl)) return aw.nl + 'der';
+  return aw.ae && /e$/.test(aw.ae) ? aw.ae.slice(0, -1) + 'er' : aw.nl + 'er';
+}
+function regSup(aw) { return /s$/.test(aw.nl) ? aw.nl + 't' : aw.nl + 'st'; }
+function vergAnswer(it) {
+  const aw = adjective(it.adj);
+  if (it.t === 'irr') {
+    const r = IRR[it.adj];
+    if (!r) return { err: `no irregular entry for ${it.adj}` };
+    if (it.f === 'c') return { a: r.c, x: [] };
+    if (it.f === 's') return { a: r.s, x: r.sx };
+    if (it.f === 'a') return { a: r.a, x: [] };
+    return { err: 'irr needs f: c, s or a' };
+  }
+  if (!aw) return { err: `adjective "${it.adj}" not in words.js` };
+  if (!aw.ae || !/e$/.test(aw.ae)) return { err: `adjective "${it.adj}" has no regular -e form` };
+  if (it.t === 'sup') { const s = regSup(aw); return it.pr ? { a: s, x: [s + 'e'] } : { a: s + 'e', x: [] }; }
+  if (it.t === 'comp') {
+    const c = regComp(aw);
+    if (!it.n) return { a: c, x: [] };
+    const w = noun(it.n);
+    if (!w) return { err: `noun "${it.n}" not in words.js` };
+    if (w.g === 'dh') return { err: `"${it.n}" takes de or het, -e is ambiguous` };
+    const q = it.q.toLowerCase();
+    if (q.indexOf(w.nl) === -1) return { err: `q does not contain the noun "${it.n}"` };
+    const prev = adjDet(it);
+    if (isPlural(it, w) || w.g === 'de' || DET_E.indexOf(prev) !== -1) return { a: c + 'e', x: [] };
+    return { a: c, x: [] };
+  }
+  return { err: 'no rule for ' + it.t };
+}
+function dblVariants(a) {
+  const out = [];
+  const m = /^(.*?)([bdfgklmnprstz])\2(er|ere|st|ste)$/.exec(a);
+  if (m) out.push(m[1] + m[2] + m[3]);
+  else {
+    const m2 = /^(.*[^aeiou][aeiou])([bdfgklmnprstz])(er|ere|st|ste)$/.exec(a);
+    if (m2) out.push(m2[1] + m2[2] + m2[2] + m2[3]);
+    const m3 = /^(.*)([aeo])\2([bdfgklmnprstz])(er|ere|st|ste)$/.exec(a);
+    if (m3) out.push(m3[1] + m3[2] + m3[3] + m3[4]);
+    const m4 = /^(.*[^aeiou])([aeo])([bdfgklmnprstz])(er|ere|st|ste)$/.exec(a);
+    if (m4) out.push(m4[1] + m4[2] + m4[2] + m4[3] + m4[4]);
+  }
+  return out;
+}
+function vergWrong(it, a, x) {
+  const aw = adjective(it.adj) || { nl: it.adj, ae: it.adj + 'e' };
+  const base = aw.nl;
+  const ban = new Set([a].concat(x || [], [base]));
+  let c = [];
+  if (it.t === 'irr') {
+    const r = IRR[it.adj], rc = regComp(aw), rs = regSup(aw);
+    c = it.f === 'c' ? [base + 'er', rc, rs, r.s] : it.f === 's' ? [rs, rc, r.c, rs + 'e'] : [rs + 'e', rc + 'e', r.c + 'e', r.s];
+  } else if (it.t === 'comp') {
+    const rc = regComp(aw);
+    c = it.n ? [a === rc ? rc + 'e' : rc, aw.ae, base + 'er', regSup(aw)].concat(dblVariants(a))
+             : [base + 'er', regSup(aw), aw.ae].concat(dblVariants(a));
+  } else {
+    const rc = regComp(aw), rs = regSup(aw);
+    c = it.pr ? [rc, aw.ae, rc + 'e'].concat(dblVariants(a))
+              : [rc + 'e', rs, aw.ae, base + 'er'].concat(dblVariants(a));
+  }
+  return uniq(c.filter(z => z && !ban.has(z) && !/(.)\1\1/.test(z)));
+}
+function vergTemplate(it, a) {
+  const aw = adjective(it.adj);
+  if (it.t === 'irr') { const r = IRR[it.adj]; return { w: `${it.adj} is irregular: ${r.c}, ${r.s}, ${r.a}.`, wn: `${it.adj} is onregelmatig: ${r.c}, ${r.s}.` }; }
+  if (it.t === 'sup') return it.pr ? { w: `After het, add -st: ${a}.`, wn: `Na het: -st, dus ${a}.` } : { w: `Before a noun, add -ste: ${a}.`, wn: `Voor een zelfstandig naamwoord: -ste, dus ${a}.` };
+  if (it.n) return { w: `Before a noun the -e rule still holds: ${a}.`, wn: `Voor een zelfstandig naamwoord geldt de -e-regel: ${a}.` };
+  const r = /r$/.test(aw.nl) ? `after r add -der: ${a}.` : `add -er: ${a}.`;
+  return { w: `To compare, ${r}`, wn: `Vergelijken: ${/r$/.test(aw.nl) ? '-der' : '-er'}, dus ${a}.` };
+}
+
 /* ---- templates ---------------------------------------------------------------- */
 const MARK = {
   ovt: ['gisteren', 'toen', 'vroeger', 'eergisteren', 'laatst', 'vorige week', 'vorig jaar', 'afgelopen'],
@@ -288,7 +424,7 @@ function gate(it) {
   if (typeof it.a !== 'string' || !it.a) return 'no a';
   if (it.o.indexOf(it.a) === -1) return 'a not in o';
   if ((it.x || []).some(z => it.o.indexOf(z) !== -1 && z !== it.a && it.k !== 'dehet')) return 'an accepted alternative is also a wrong option';
-  const lc = s => (/^___/.test(it.q) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+  const lc = s => (startsSentence(it.q) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
   if (it.k === 'ww') {
     const v = byV[it.v];
     if (!v) return 'verb ' + it.v + ' not in verbs.js';
@@ -317,8 +453,19 @@ function gate(it) {
     if (r.err) return r.err;
     if (lc(it.a) !== r.a) return `a "${it.a}" but words.js gives "${r.a}"`;
   }
+  if (it.k === 'er' && ['ref', 'dd', 'ons', 'prep'].indexOf(it.t) !== -1) {
+    const r = erAnswer(it);
+    if (r.err) return r.err;
+    if (lc(it.a) !== r.a) return `a "${it.a}" but the rule gives "${r.a}"`;
+  }
+  if (it.k === 'verg' && it.t !== 'dan') {
+    const r = vergAnswer(it);
+    if (r.err) return r.err;
+    if (lc(it.a) !== r.a) return `a "${it.a}" but the rule gives "${r.a}"`;
+  }
   return null;
 }
 
 module.exports = { NL, VERBS, WORDS, byV, byW, noun, adjective, TOPICS, BANDS, dash, toks, uniq, cap, formsOf, realForms, wwOpts, wwAnswer,
-  dehetAnswer, adjDet, isPlural, mvAnswer, mvWrong, wwTemplate, dehetTemplate, mvTemplate, FALLBACK, gate };
+  dehetAnswer, adjDet, isPlural, mvAnswer, mvWrong, wwTemplate, dehetTemplate, mvTemplate, FALLBACK, gate,
+  erAnswer, erWrong, erTemplate, vergAnswer, vergWrong, vergTemplate, startsSentence, IRR };

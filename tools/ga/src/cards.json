@@ -1675,5 +1675,344 @@
    "en": "Ages use *bliain*: *aon bhliain déag*, *fiche bliain*, *tríocha bliain*.",
    "ga": "*Fiche bliain d'aois*."
   }
+ },
+ "ceist": {
+  "kind": "grammar",
+  "topic": "ceist",
+  "name": {
+   "en": "Question words",
+   "ga": "Focail cheisteacha"
+  },
+  "when": [
+   {
+    "en": "The question word comes first and the verb follows: *Cathain a thagann an bus?* (When does the bus come?)",
+    "ga": "*Cathain a thagann an bus?*"
+   },
+   {
+    "en": "*cé* who, *cad* what, *cá* where, *cathain* when, *conas* how, *cén fáth* why, *cé mhéad* how many, *cé leis* whose, *cá fhad* how long.",
+    "ga": "*Cé, cad, cá, cathain, conas, cén fáth, cé mhéad, cé leis, cá fhad.*"
+   },
+   {
+    "en": "*Cén* is *cé* + *an*, so the noun changes as it does after *an*: *cén t-am*, *cén bhliain*, *cén tsráid*, *cén áit*.",
+    "ga": "*Cén t-am, cén bhliain, cén tsráid, cén áit.*"
+   }
+  ],
+  "how": {
+   "en": "After *cé*, *cad*, *cathain*, *conas*, *cé mhéad*: *a* + séimhiú (*cad a dhéanann tú?*, *cad a rinne tú?*). After *cén fáth*, *cén áit*, *cén chaoi*: *a* + urú (*cén fáth a ndearna tú é?*), and *ar* + séimhiú in the regular past (*cén fáth ar dhún tú é?*). *Cá* takes urú (*cá bhfuil?*) and *cár* + séimhiú in the regular past (*cár fhág tú é?*).",
+   "ga": "*Cad a dhéanann tú? Cén fáth a ndearna tú é? Cá bhfuil sé? Cár fhág tú é?*"
+  },
+  "table": {
+   "head": [
+    "",
+    "present",
+    "past"
+   ],
+   "rows": [
+    [
+     "cad",
+     "cad a dhéanann tú?",
+     "cad a rinne tú?"
+    ],
+    [
+     "conas",
+     "conas a théann tú?",
+     "conas a chuaigh tú?"
+    ],
+    [
+     "cá",
+     "cá dtéann tú?",
+     "cá ndeachaigh tú?"
+    ],
+    [
+     "cá, regular",
+     "cá bhfanann tú?",
+     "cár fhan tú?"
+    ],
+    [
+     "cén fáth",
+     "cén fáth a bhfuil?",
+     "cén fáth a raibh?"
+    ],
+    [
+     "cén fáth, regular",
+     "cén fáth a ndúnann tú?",
+     "cén fáth ar dhún tú?"
+    ],
+    [
+     "cén fáth, not",
+     "cén fáth nach bhfuil?",
+     "cén fáth nár dhún tú?"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ga": "Cá bhfuil tú i do chónaí?",
+    "en": "Where do you live?"
+   },
+   {
+    "ga": "Cad a cheannaigh tú inné?",
+    "en": "What did you buy yesterday?"
+   },
+   {
+    "ga": "Cén fáth nach bhfuil tú ag ithe?",
+    "en": "Why are you not eating?"
+   }
+  ],
+  "tip": {
+   "en": "*Cad* is also said *céard* in Connacht and *cad é* in Ulster. All are accepted when typed.",
+   "ga": "*Céard* i gConnachta, *cad é* in Ultaibh."
+  }
+ },
+ "clog": {
+  "kind": "grammar",
+  "topic": "clog",
+  "name": {
+   "en": "Telling the time",
+   "ga": "An t-am"
+  },
+  "when": [
+   {
+    "en": "On the hour: *a* + number + *a chlog*: *Tá sé a trí a chlog.* (It is three o'clock.)",
+    "ga": "*Tá sé a trí a chlog.*"
+   },
+   {
+    "en": "Past the hour is *tar éis*: *ceathrú tar éis a dó* (a quarter past two).",
+    "ga": "*Ceathrú tar éis a dó.*"
+   },
+   {
+    "en": "To the hour is *chun*: *deich chun a hocht* (ten to eight).",
+    "ga": "*Deich chun a hocht.*"
+   }
+  ],
+  "how": {
+   "en": "The clock uses the counting numbers: *a haon*, *a dó*, *a ceathair*, *a dó dhéag*. Half past is *leathuair tar éis*. At a time is *ag*: *ag a naoi*.",
+   "ga": "Na huimhreacha comhairimh: *a haon*, *a dó*. *Leathuair tar éis*. *Ag a naoi*."
+  },
+  "table": {
+   "head": [
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "3:00",
+     "a trí a chlog"
+    ],
+    [
+     "3:05",
+     "cúig tar éis a trí"
+    ],
+    [
+     "3:15",
+     "ceathrú tar éis a trí"
+    ],
+    [
+     "3:30",
+     "leathuair tar éis a trí"
+    ],
+    [
+     "3:40",
+     "fiche chun a ceathair"
+    ],
+    [
+     "3:45",
+     "ceathrú chun a ceathair"
+    ],
+    [
+     "12:00",
+     "a dó dhéag a chlog"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ga": "Cén t-am é?",
+    "en": "What time is it?"
+   },
+   {
+    "ga": "Éirím ag leathuair tar éis a sé.",
+    "en": "I get up at half past six."
+   },
+   {
+    "ga": "Tagann an bus ag ceathrú chun a hocht.",
+    "en": "The bus comes at a quarter to eight."
+   }
+  ],
+  "tip": {
+   "en": "*i ndiaidh* for *tar éis* and *go dtí* for *chun* are also good Irish.",
+   "ga": "*I ndiaidh* agus *go dtí*: Gaeilge mhaith freisin."
+  }
+ },
+ "laethanta": {
+  "kind": "grammar",
+  "topic": "laethanta",
+  "name": {
+   "en": "Days and dates",
+   "ga": "Laethanta agus dátaí"
+  },
+  "when": [
+   {
+    "en": "On Monday is *Dé Luain*, with no word for on. Thursday is only *Déardaoin*.",
+    "ga": "*Dé Luain*, *Déardaoin*."
+   },
+   {
+    "en": "The name of the day takes *an*: *Inniu an Luan.* Every Monday is *ar an Luan* or *gach Luan*.",
+    "ga": "*Inniu an Luan. Ar an Luan. Gach Luan.*"
+   },
+   {
+    "en": "A date is an ordinal + *lá de* + month: *an cúigiú lá de Mhárta* (the fifth of March).",
+    "ga": "*An cúigiú lá de Mhárta.*"
+   }
+  ],
+  "how": {
+   "en": "*Dé* takes the genitive: *Dé Domhnaigh*, *Dé hAoine*. *De* lenites the month, and is *d'* before a vowel or *fh*: *de Mhárta*, *d'Aibreán*, *d'Fheabhra*. *Mí* takes the genitive: *i mí na Nollag*, *i mí an Mheithimh*. After *ar an* an ordinal takes urú: *ar an gcéad lá*.",
+   "ga": "*Dé Domhnaigh, Dé hAoine; de Mhárta, d'Aibreán; i mí na Nollag; ar an gcéad lá.*"
+  },
+  "table": {
+   "head": [
+    "day",
+    "on it",
+    "month"
+   ],
+   "rows": [
+    [
+     "an Luan",
+     "Dé Luain",
+     "mí Eanáir, mí Feabhra"
+    ],
+    [
+     "an Mháirt",
+     "Dé Máirt",
+     "mí an Mhárta, mí Aibreáin"
+    ],
+    [
+     "an Chéadaoin",
+     "Dé Céadaoin",
+     "mí na Bealtaine, mí an Mheithimh"
+    ],
+    [
+     "an Déardaoin",
+     "Déardaoin",
+     "mí Iúil, mí Lúnasa"
+    ],
+    [
+     "an Aoine",
+     "Dé hAoine",
+     "mí Mheán Fómhair"
+    ],
+    [
+     "an Satharn",
+     "Dé Sathairn",
+     "mí Dheireadh Fómhair"
+    ],
+    [
+     "an Domhnach",
+     "Dé Domhnaigh",
+     "mí na Samhna, mí na Nollag"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ga": "Tá scrúdú agam Dé hAoine.",
+    "en": "I have an exam on Friday."
+   },
+   {
+    "ga": "Rugadh í ar an ochtú lá de Bhealtaine.",
+    "en": "She was born on the eighth of May."
+   },
+   {
+    "ga": "Beidh mé ar saoire i mí Lúnasa.",
+    "en": "I will be on holiday in August."
+   }
+  ],
+  "tip": {
+   "en": "*An chéad* lenites: *an chéad lá*, *an chéad mhí*. *Ochtú* takes *t* after *an*: *an t-ochtú lá*.",
+   "ga": "*An chéad lá*, *an t-ochtú lá*."
+  }
+ },
+ "fad": {
+  "kind": "grammar",
+  "topic": "fad",
+  "name": {
+   "en": "How long, how old",
+   "ga": "Cá fhad, cén aois"
+  },
+  "when": [
+   {
+    "en": "A number comes straight before the unit of time: *trí lá*, *dhá mhí*.",
+    "ga": "*Trí lá, dhá mhí.*"
+   },
+   {
+    "en": "*Bliain*, *seachtain* and *uair* have special forms after three to ten.",
+    "ga": "*Bliana, seachtaine, uaire* tar éis trí go deich."
+   },
+   {
+    "en": "Age is years + *d'aois*: *Tá sé seacht mbliana d'aois.* (He is seven years old.)",
+    "ga": "*Tá sé seacht mbliana d'aois.*"
+   }
+  ],
+  "how": {
+   "en": "After *dhá*, séimhiú: *dhá bhliain*, *dhá sheachtain*. Three to six: *trí bliana*, *trí seachtaine*, *trí huaire*, *trí mhí*. Seven to ten: *seacht mbliana*, *seacht seachtaine*, *seacht n-uaire*, *seacht mí*. After *fiche*, *tríocha* and the rest the noun does not change: *fiche bliain*.",
+   "ga": "*Dhá bhliain, trí bliana, seacht mbliana, fiche bliain.*"
+  },
+  "table": {
+   "head": [
+    "",
+    "bliain",
+    "seachtain",
+    "uair",
+    "mí"
+   ],
+   "rows": [
+    [
+     "2",
+     "dhá bhliain",
+     "dhá sheachtain",
+     "dhá uair",
+     "dhá mhí"
+    ],
+    [
+     "3 to 6",
+     "trí bliana",
+     "trí seachtaine",
+     "trí huaire",
+     "trí mhí"
+    ],
+    [
+     "7 to 10",
+     "seacht mbliana",
+     "seacht seachtaine",
+     "seacht n-uaire",
+     "seacht mí"
+    ],
+    [
+     "20",
+     "fiche bliain",
+     "fiche seachtain",
+     "fiche uair",
+     "fiche mí"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ga": "Tá m'iníon cúig bliana d'aois.",
+    "en": "My daughter is five years old."
+   },
+   {
+    "ga": "D'fhan siad dhá sheachtain ann.",
+    "en": "They stayed there for two weeks."
+   },
+   {
+    "ga": "Thóg sé trí huaire an chloig.",
+    "en": "It took three hours."
+   }
+  ],
+  "tip": {
+   "en": "Hours on the clock face are *uair an chloig*; *uair* alone can mean a time, as in *trí huaire* (three times).",
+   "ga": "*Uair an chloig*: 60 nóiméad."
+  }
  }
 }

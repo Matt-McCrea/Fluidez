@@ -17,7 +17,7 @@ const path = require('path');
 const L = require('./gaps-lib.js');
 const ROOT = path.join(__dirname, '..', '..');
 const { NL, byV, uniq, cap } = L;
-const KINDS = ['ww', 'dehet', 'volg', 'geen', 'mv'];
+const KINDS = ['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'];
 
 function shuffleSeed(arr, seed) {
   const a = arr.slice(); let s = 0;
@@ -125,6 +125,31 @@ function mv(it, why) {
   return out;
 }
 
+
+/* ---- er, verg: computed where the data allows, authored (a, o) otherwise ---------------------- */
+const AUTH_TOPICS = { er: ['pers', 'er'], verg: ['dan'] };
+function computedKind(kind, answer, wrong, template) {
+  return function (it, why) {
+    if (TOPIC_OK[kind].indexOf(it.t) === -1) return why('topic ' + it.t);
+    if (AUTH_TOPICS[kind].indexOf(it.t) !== -1) {
+      if (!it.a || !Array.isArray(it.o)) return why('authored topic needs a and o');
+      return { k: kind, q: it.q, a: it.a, x: it.x && it.x.length ? it.x : undefined, o: it.o, e: it.e, w: it.w, wn: it.wn, b: it.b, t: it.t };
+    }
+    const w = it.n ? L.noun(it.n) : null;
+    const r = answer(it);
+    if (r.err) return why(r.err);
+    const a = r.a;
+    const x = uniq((r.x || []).concat(it.x || []));
+    const o = it.o || [a].concat(wrong(it, a, x).filter(z => z !== a && x.indexOf(z) === -1)).slice(0, 4);
+    if (o.length < 2) return why('fewer than 2 options');
+    if (it.t !== 'dd' && it.t !== 'ons' && o.length < 3) return why('fewer than 3 options');
+    const out = { k: kind, q: it.q, a, x: x.length ? x : undefined, o, e: it.e, w: it.w, wn: it.wn, b: it.b, t: it.t, n: it.n, adj: it.adj, p: it.p, r: it.r, f: it.f, pr: it.pr ? 1 : undefined };
+    if (!out.w) { const tpl = template(it, a, w); out.w = tpl.w; out.wn = out.wn || tpl.wn; }
+    return out;
+  };
+}
+const TOPIC_OK = { er: L.TOPICS.er, verg: L.TOPICS.verg };
+
 /* ---- authored: volg, geen ------------------------------------------------------------- */
 function authored(kind) {
   return function (it, why) {
@@ -133,7 +158,8 @@ function authored(kind) {
     return { k: kind, q: it.q, a: it.a, x: it.x, o: it.o, e: it.e, w: it.w || L.FALLBACK[it.t], wn: it.wn, b: it.b, t: it.t };
   };
 }
-const MAKERS = { ww, dehet, volg: authored('volg'), geen: authored('geen'), mv };
+const MAKERS = { ww, dehet, volg: authored('volg'), geen: authored('geen'), mv,
+  er: computedKind('er', L.erAnswer, L.erWrong, L.erTemplate), verg: computedKind('verg', L.vergAnswer, L.vergWrong, L.vergTemplate) };
 
 const DROP = (function () {
   const f = path.join(__dirname, 'src', 'drop.json');
@@ -154,9 +180,9 @@ function buildKind(kind) {
       let msg = null;
       const why = m => { msg = m; return null; };
       const r = MAKERS[kind](it, why);
-      if (r) ['w', 'wn'].forEach(k => { if (r[k]) r[k] = r[k].charAt(0).toUpperCase() + r[k].slice(1); });
+      if (r) ['w', 'wn'].forEach(k => { if (typeof r[k] === 'string' && r[k]) r[k] = r[k].charAt(0).toUpperCase() + r[k].slice(1); });
       if (!r) { rejected.push(`${f}#${i} ${it.q}: ${msg}`); return; }
-      if (/^___/.test(r.q)) {            // gap opens the sentence: capitalise answer, options, alternatives
+      if (/^___/.test(r.q) || ((kind === 'er' || kind === 'verg') && L.startsSentence(r.q))) {            // gap opens a sentence: capitalise answer, options, alternatives
         r.a = cap(r.a); r.o = r.o.map(cap); if (r.x) r.x = r.x.map(cap);
       }
       Object.keys(r).forEach(k => (r[k] === undefined || (Array.isArray(r[k]) && !r[k].length && k === 'x')) && delete r[k]);

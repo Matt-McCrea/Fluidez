@@ -1,7 +1,7 @@
 /* ============================================================================
  * RU ITEMS: the item source for the round engine (js/gameround.js).
  *
- * Kinds: glagoly, vid, dvizhenie, padezhi, chisla (the GAP banks, one array
+ * Kinds: glagoly, vid, dvizhenie, padezhi, chisla, prilag (the GAP banks, one array
  * window.RU_BANK filtered by k), slova (the word grind over window.RU_WORDS),
  * frazy (window.RU_PHRASES), igrat (the mix). The rule that runs through all of
  * them: TAP FIRST, TYPE ONCE KNOWN. An item answered right once (and not missed
@@ -15,8 +15,8 @@
 window.RUItems = (function () {
   var RU = window.RU, GC = window.RUCore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla'];
-  var GRAMMAR_KINDS = ['padezhi', 'vid', 'dvizhenie', 'chisla'];
+  var GAP_KINDS = ['glagoly', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'prilag'];
+  var GRAMMAR_KINDS = ['padezhi', 'vid', 'dvizhenie', 'chisla', 'prilag'];
   var RECENT_KEY = 'svobodno.recent', RECENT_KEEP = 80;
 
   function rnd(rng) { return (rng || Math.random)(); }
@@ -429,7 +429,7 @@ window.RUItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% glagoly, 35% slova, 10% frazy, 20% the four grammar tiles (5% each).
+  /* 35% glagoly, 35% slova, 10% frazy, then the grammar tiles at 5 each (about 22% in all).
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
   function mixItem(rung, rng, opts) {
     var table = [['glagoly', 35], ['slova', 35], ['frazy', 10]];

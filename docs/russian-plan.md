@@ -58,6 +58,7 @@ The script no longer stands between the learner and their first conversation.
 - Слова.
 - Фразы.
 - The grammar row: Падежи (cases after prepositions and verbs), Вид (aspect in context), Движение (идти/ходить, ехать/ездить and prefixes), Числа (number plus case: 2 рубля, 5 рублей, год/года/лет).
+- Прилагательные (added 30 Nov): adjectives and possessives (мой, твой, наш, ваш, этот) agreeing in gender, number and case. 525 items computed by tools/ru/build-gaps.js from src/prilag.json, nouns.js and vendor/adjectives.csv. Nine more cards (18 in all) hang off the tiles they belong to: который, pronouns, нет, genitive plural, мне нравится, -ся verbs, time. Phrases grow to 500 (A1 150, A2 220, B1 130) and verbs carry a level b from rank.
 
 ## Sources
 - OpenRussian.org dictionary data (github.com/Badestrand/russian-dictionary, CC BY-SA 4.0). Its rows are in frequency order and every form carries stress. It has 2,500 lemmas and the verb tables; the declensions feed Падежи.

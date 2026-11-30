@@ -31,9 +31,9 @@ const CV = load('conversations.js');
 if (CV) CV.forEach(c => c.lines.forEach(l => {
   add(l.msa, 'msa', 'phrase'); add(l.lev, 'lev', 'phrase'); add(l.egy, 'egy', 'phrase');
 }));
-// the verb sentences and pronoun sentences, read whole with the answer in place
+// the verb, pronoun and agreement sentences, read whole with the answer in place
 global.window = global.window || {};
-['afal', 'damair'].forEach(k => {
+['afal', 'damair', 'mutabaqa'].forEach(k => {
   const f = path.join(D, `gaps-${k}.js`);
   if (!fs.existsSync(f) || /PLACEHOLDER/.test(fs.readFileSync(f, 'utf8').slice(0, 60))) return;
   window.AR_BANK = []; delete require.cache[f]; require(f);

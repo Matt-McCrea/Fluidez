@@ -1,0 +1,12 @@
+/* node tools/desk/lessons-review.js export | apply : batches of Spanish lesson bodies for a truth review, and exact corrections back into data/strand-lessons.js */
+const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.resolve(__dirname,'../..')+'/';
+const IN=R+'tools/desk/src/es/review-in/',OUT=R+'tools/desk/src/es/corrections/';
+if(process.argv[2]==='export'){const c={window:{}};vm.createContext(c);vm.runInContext('var window=this.window;'+fs.readFileSync(R+'data/strand-lessons.js','utf8'),c);const L=c.window.STRAND_LESSONS,by={};L.forEach(l=>by[l.id]=l);
+ const cc={window:{}};vm.runInNewContext(fs.readFileSync(R+'desk/es/data/course.js','utf8'),cc);const ids=[].concat(...cc.window.DESK_COURSE.chapters.map(x=>x.lessons.map(l=>l.id))).filter(i=>by[i]);
+ fs.mkdirSync(IN,{recursive:true});fs.mkdirSync(OUT,{recursive:true});const keep=['id','cefr','title','canDo','summary','keywords','sections','exponents','moves','pitfalls','examples','checklist','upgrades','probes'];
+ const pick=l=>{const o={};keep.forEach(k=>{if(l[k]!=null)o[k]=l[k]});if(l.model)o.model=l.model;return o};const N=Math.ceil(ids.length/14);for(let i=0;i<14;i++)fs.writeFileSync(IN+String(i+1).padStart(2,'0')+'.json',JSON.stringify(ids.slice(i*N,i*N+N).map(i=>pick(by[i])),null,0).replace(/\},\{"id"/g,'},\n{"id"'));console.log(ids.length,'lessons')}
+else{let src=fs.readFileSync(R+'data/strand-lessons.js','utf8'),ok=0,miss=[];const esc=s=>s.replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\n/g,'\\n');
+ fs.readdirSync(OUT).filter(f=>/\.json$/.test(f)).sort().forEach(f=>JSON.parse(fs.readFileSync(OUT+f,'utf8')).forEach(k=>{const a=src.search(new RegExp("id: ?'"+k.id.replace(/[-]/g,'\\-')+"'"));if(a<0){miss.push(k.id+': no lesson');return}
+  let b=src.indexOf("\n{\n  id:",a+5);if(b<0)b=src.length;const reg=src.slice(a,b);let done=false;for(const [x,y] of [[k.find,k.replace],[esc(k.find),esc(k.replace)]]){const i=reg.indexOf(x);if(i>=0&&reg.indexOf(x,i+1)<0||i>=0&&k.all){src=src.slice(0,a)+(k.all?reg.split(x).join(x===k.find&&/'/.test(k.replace)?esc(k.replace):y):reg.slice(0,i)+(x===k.find&&/(^|[^\\])'/.test(k.replace)&&!/(^|[^\\])'/.test(k.find)?esc(k.replace):y)+reg.slice(i+x.length))+src.slice(b);done=true;break}}
+  if(done)ok++;else miss.push(k.id+': '+k.find.slice(0,70))}));
+ try{new vm.Script(src)}catch(e){console.log('SYNTAX',e.message);process.exit(1)}fs.writeFileSync(R+'data/strand-lessons.js',src);console.log('applied',ok,'missed',miss.length);miss.slice(0,40).forEach(m=>console.log('  ',m))}

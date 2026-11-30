@@ -96,7 +96,7 @@ eq(bandAt(700), 'A1', 'band 700'); eq(bandAt(701), 'A2', 'band 701'); eq(bandAt(
 
 // ---- data: gap banks (re-run the build gate on every built item) --------------------
 const GATE = require(path.join(ROOT, 'tools/nl/gaps-lib.js')).gate;
-['ww', 'dehet', 'volg', 'geen', 'mv'].forEach(k => {
+['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'].forEach(k => {
   const items = require(path.join(ROOT, 'nederlands/data/gaps-' + k + '.js'));
   const seenQ = {};
   items.forEach((it, i) => {

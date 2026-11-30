@@ -508,6 +508,7 @@ window.GameRound = (function () {
         }
       }
       writeBack(item, result);
+      if (window.Voice) window.Voice.afterAnswer(item);
       if (cfg.onResolve) cfg.onResolve(item, result);
       rung = GS.nextRung(rung, result, rungCap, item && item.play);
       bestRung = Math.max(bestRung, rung);
@@ -621,7 +622,9 @@ window.GameRound = (function () {
         answerRow.appendChild(el('span', 'g-fb-answer', headline));
         box.appendChild(answerRow);
       }
-      if (window.Speak && item.es && window.Speak.available()) {
+      if (window.Voice && window.Voice.wants(item) && window.Voice.has(item.answer)) {
+        answerRow.appendChild(window.Voice.button(item.answer));      // the recorded voice, where there is a clip
+      } else if (window.Speak && item.es && window.Speak.available()) {
         var sp = window.Speak.button(item.es);
         if (sp) answerRow.appendChild(sp);
       }

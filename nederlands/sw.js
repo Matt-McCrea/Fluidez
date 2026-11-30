@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v0e5d2274';
+var CACHE_VERSION = 'v7cb64e24';
 var CACHE_NAME = 'vlot-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -36,18 +36,22 @@ var ASSETS = [
   './data/phrases.js',
   './data/conversations.js',
   './data/convo-audio.js',
+  './data/word-audio.js',
   './data/cards.js',
   './data/gaps-ww.js',
   './data/gaps-dehet.js',
   './data/gaps-volg.js',
   './data/gaps-geen.js',
   './data/gaps-mv.js',
+  './data/gaps-er.js',
+  './data/gaps-verg.js',
 
   './js/nl-items.js',
   './js/gameround.js',
   './js/nl-check.js',
   './js/convo-audio.js',
   './js/nl-convo.js',
+  '../shared/voice.js',
   '../shared/backup.js',
   '../shared/hoy.js',
   './js/nl-arcade.js'

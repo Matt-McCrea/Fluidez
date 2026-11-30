@@ -109,6 +109,195 @@
   "table": { "head": [ "", "masculine", "feminine" ], "rows": [ [ "big", "بَيْت كَبِير", "سَيَّارَة كَبِيرَة" ], [ "teacher", "مُعَلِّم", "مُعَلِّمَة" ], [ "he went, she went", "ذَهَبَ", "ذَهَبَتْ" ] ] },
   "ex": [ { "ar": "الْمَدِينَةُ جَمِيلَةٌ.", "en": "The city is beautiful." } ],
   "tip": { "en": "The adjective comes after the noun, and takes *ال* too when the noun has it: *الْبَيْتُ الْكَبِيرُ* the big house." } },
+ "mutabaqa": {
+  "kind": "grammar",
+  "name": {
+   "ar": "الْمُطَابَقَة",
+   "en": "Adjective agreement"
+  },
+  "when": [
+   {
+    "en": "An adjective follows its noun and copies it: gender, number, the article and the case ending."
+   }
+  ],
+  "how": {
+   "en": "Feminine noun, feminine adjective: add *ة*. With *ال* on both you have a phrase, the big house: *الْبَيْتُ الْكَبِيرُ*. With *ال* on the noun alone you have a sentence, the house is big: *الْبَيْتُ كَبِيرٌ*. Colours have their own feminine: *أَحْمَر*, *حَمْرَاء*."
+  },
+  "table": {
+   "head": [
+    "",
+    "masculine",
+    "feminine"
+   ],
+   "rows": [
+    [
+     "a new ...",
+     "كِتَابٌ جَدِيدٌ",
+     "سَيَّارَةٌ جَدِيدَةٌ"
+    ],
+    [
+     "the new ...",
+     "الْكِتَابُ الْجَدِيدُ",
+     "السَّيَّارَةُ الْجَدِيدَةُ"
+    ],
+    [
+     "the ... is new",
+     "الْكِتَابُ جَدِيدٌ",
+     "السَّيَّارَةُ جَدِيدَةٌ"
+    ],
+    [
+     "a red ...",
+     "قَلَمٌ أَحْمَرُ",
+     "سَيَّارَةٌ حَمْرَاءُ"
+    ],
+    [
+     "two new ...",
+     "كِتَابَانِ جَدِيدَانِ",
+     "سَيَّارَتَانِ جَدِيدَتَانِ"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ar": "عِنْدِي سَيَّارَةٌ جَدِيدَةٌ.",
+    "en": "I have a new car."
+   },
+   {
+    "ar": "أَسْكُنُ فِي الْبَيْتِ الْقَدِيمِ.",
+    "en": "I live in the old house."
+   },
+   {
+    "ar": "الرِّيحُ قَوِيَّةٌ جِدًّا.",
+    "en": "The wind is very strong."
+   }
+  ],
+  "tip": {
+   "en": "Some feminine nouns have no *ة*: *شَمْس* sun, *رِيح* wind, *نَار* fire, *أَرْض* earth, *يَد* hand, *عَيْن* eye. Their adjectives still take it."
+  }
+ },
+ "things": {
+  "kind": "grammar",
+  "name": {
+   "ar": "جَمْعُ النَّاسِ وَالْأَشْيَاء",
+   "en": "Plurals of people and things"
+  },
+  "when": [
+   {
+    "en": "What the word after a plural looks like depends on one question: people or not?"
+   }
+  ],
+  "how": {
+   "en": "People: the adjective and the verb are plural. Men and mixed groups take *ـُونَ* or a broken plural (*مَشْغُولُونَ*, *أَذْكِيَاءُ*), women take *ـَات* (*ذَكِيَّات*). Things and animals: everything that agrees is feminine singular, as if the plural were one woman."
+  },
+  "table": {
+   "head": [
+    "",
+    "adjective",
+    "verb"
+   ],
+   "rows": [
+    [
+     "men",
+     "الطُّلَّابُ مَشْغُولُونَ",
+     "الطُّلَّابُ يَدْرُسُونَ"
+    ],
+    [
+     "women",
+     "الطَّالِبَاتُ مَشْغُولَاتٌ",
+     "الطَّالِبَاتُ يَدْرُسْنَ"
+    ],
+    [
+     "things",
+     "الْكُتُبُ جَدِيدَةٌ",
+     "الْقِطَارَاتُ تَصِلُ"
+    ],
+    [
+     "animals",
+     "الْقِطَطُ صَغِيرَةٌ",
+     "الْقِطَطُ تَشْرَبُ"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ar": "الشَّوَارِعُ طَوِيلَةٌ جِدًّا.",
+    "en": "The streets are very long."
+   },
+   {
+    "ar": "الْمُعَلِّمُونَ لُطَفَاءُ جِدًّا.",
+    "en": "The teachers are very nice."
+   },
+   {
+    "ar": "قَرَأْتُ عَنِ الْمُدُنِ الْقَدِيمَةِ.",
+    "en": "I read about the old cities."
+   }
+  ],
+  "tip": {
+   "en": "This and these follow the same rule: *هٰذِهِ الْكُتُبُ* these books, but *هٰؤُلَاءِ الطُّلَّابُ* these students."
+  }
+ },
+ "subject": {
+  "kind": "grammar",
+  "name": {
+   "ar": "الْفِعْل وَالْفَاعِل",
+   "en": "Verb and subject"
+  },
+  "when": [
+   {
+    "en": "The verb agrees with its subject, and how much depends on which comes first."
+   }
+  ],
+  "how": {
+   "en": "Subject first: the verb agrees in everything (*الطُّلَّابُ وَصَلُوا*). Verb first: the verb stays singular and agrees only in gender (*وَصَلَ الطُّلَّابُ*, *وَصَلَتِ الطَّالِبَاتُ*). For two, the subject first takes the dual: *الْوَلَدَانِ وَصَلَا*."
+  },
+  "table": {
+   "head": [
+    "",
+    "subject first",
+    "verb first"
+   ],
+   "rows": [
+    [
+     "the boy",
+     "الْوَلَدُ رَجَعَ",
+     "رَجَعَ الْوَلَدُ"
+    ],
+    [
+     "the girl",
+     "الْبِنْتُ رَجَعَتْ",
+     "رَجَعَتِ الْبِنْتُ"
+    ],
+    [
+     "the two boys",
+     "الْوَلَدَانِ رَجَعَا",
+     "رَجَعَ الْوَلَدَانِ"
+    ],
+    [
+     "the boys",
+     "الْأَوْلَادُ رَجَعُوا",
+     "رَجَعَ الْأَوْلَادُ"
+    ],
+    [
+     "the girls",
+     "الْبَنَاتُ رَجَعْنَ",
+     "رَجَعَتِ الْبَنَاتُ"
+    ]
+   ]
+  },
+  "ex": [
+   {
+    "ar": "وَصَلَ الْمُعَلِّمُونَ قَبْلَ سَاعَةٍ.",
+    "en": "The teachers arrived an hour ago."
+   },
+   {
+    "ar": "الْمُعَلِّمُونَ وَصَلُوا قَبْلَ سَاعَةٍ.",
+    "en": "The teachers arrived an hour ago."
+   }
+  ],
+  "tip": {
+   "en": "A silent *ت* at the end of the verb takes an i before *ال*: *رَجَعَتِ الْبِنْتُ*."
+  }
+ },
 "nominal": { "kind": "grammar", "name": { "ar": "الْجُمْلَة الِاسْمِيَّة", "en": "No word for is" },
   "when": [ { "en": "Saying what something is, now." } ],
   "how": { "en": "Put the two parts side by side: *أَنَا طَالِبٌ* I (am) a student, *الْبَيْتُ كَبِيرٌ* the house (is) big. The first part has *ال*, the second does not; that gap is the is. In the past use *كَانَ*, and for not, *لَيْسَ*." },

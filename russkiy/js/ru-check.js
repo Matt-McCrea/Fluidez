@@ -27,7 +27,9 @@ window.RUCheck = (function () {
     { id: 'padezhi',   k: 'padezhi',   t: null, card: 'padezhi',   label: { ru: 'Падежи́', en: 'Cases' } },
     { id: 'vid',       k: 'vid',       t: null, card: 'vid',       label: { ru: 'Вид', en: 'Aspect' } },
     { id: 'dvizhenie', k: 'dvizhenie', t: null, card: 'dvizhenie', label: { ru: 'Движе́ние', en: 'Going' } },
-    { id: 'chisla',    k: 'chisla',    t: null, card: 'chisla',    label: { ru: 'Числа́', en: 'Numbers' } }
+    { id: 'chisla',    k: 'chisla',    t: null, card: 'chisla',    label: { ru: 'Числа́', en: 'Numbers' } },
+    { id: 'adj',       k: 'prilag',    t: 'adj',  card: 'prilag',  label: { ru: 'Прилага́тельные', en: 'Adjectives' } },
+    { id: 'poss',      k: 'prilag',    t: 'poss', card: 'poss',    label: { ru: 'Мой, твой, наш', en: 'My, your, our' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
@@ -75,7 +77,7 @@ window.RUCheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['igrat', 'glagoly', 'slova', 'frazy', 'padezhi', 'vid', 'dvizhenie', 'chisla'];
+  var GAME_KEYS = ['igrat', 'glagoly', 'slova', 'frazy', 'padezhi', 'vid', 'dvizhenie', 'chisla', 'prilag'];
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;
