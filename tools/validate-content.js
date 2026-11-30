@@ -1006,8 +1006,12 @@ function checkProbes(l, tag) {
       const aScripts = (aHtml.match(/src="([^"]+\.js)"/g) || []).map(m => m.slice(5, -1));
       aScripts.forEach(f => ok(aSw.indexOf("'" + f + "'") !== -1,
         `juegos/sw.js does not cache ${f} — the arcade would break offline, which is the only mode it is for`));
-      ok(aScripts.indexOf('../data/game-index.js') !== -1,
-         'juegos/index.html does not load the precomputed index — it would deal no questions at all');
+      // The shelf games deal from the word ranking, phrases and verbs. The 2.3 MB game index, the dead league and the
+      // old study card are not shipped (they stay on disk for the buried games and their tests).
+      ['../data/game-index.js', '../js/liga.js', '../js/study.js'].forEach(f =>
+        ok(aScripts.indexOf(f) === -1, `juegos/index.html loads ${f}, which the arcade no longer ships`));
+      ['../shared/backup.js', '../shared/hoy.js'].forEach(f =>
+        ok(aScripts.indexOf(f) !== -1, `juegos/index.html does not load ${f}`));
       // The corpus must stay out, or the whole exercise was pointless.
       ['strand-lessons', 'passages', 'writing', 'apply', 'vocab', 'idioms'].forEach(f => {
         ok(aScripts.indexOf('../data/' + f + '.js') === -1,
@@ -1037,17 +1041,6 @@ function checkProbes(l, tag) {
           `juegos/sw.js CACHE_VERSION (${av}) is stale. Run: node tools/bump-cache.js   (expected ${awant})`);
       } catch (e) { ok(false, 'could not check the arcade cache version: ' + e.message); }
     }
-
-    /* The generated index must match the corpus it was generated from, or the
-     * arcade deals yesterday's questions — silently, and only for the people
-     * who installed it. */
-    try {
-      const out = require('child_process').spawnSync(process.execPath,
-        [path.join(__dirname, 'build-game-index.js'), '--check'], { encoding: 'utf8' });
-      ok(out.status === 0,
-         'data/game-index.js is stale — the corpus changed since it was generated. ' +
-         'Run: node tools/build-game-index.js');
-    } catch (e) { ok(false, 'could not check data/game-index.js: ' + e.message); }
 
     /* The frequency ranking is generated from the vocabulary, the graph, the
      * verbs and tools/freq/. If any of them moved, Palabras would rank
@@ -1217,8 +1210,8 @@ function checkProbes(l, tag) {
     const t = fs.readFileSync(f, 'utf8');
     for (const m of t.matchAll(/window\.([A-Z][A-Z0-9_]+)\b/g)) if (!reads.has(m[1])) reads.set(m[1], path.relative(root, f));
   });
-  /* Computed names (window.BANK_ + band) end in an underscore and are injected by band; GAME_INDEX belongs to the
-   * arcade page (juegos/), which loads data/game-index.js itself, and gameitems.js falls back without it. */
+  /* Computed names (window.BANK_ + band) end in an underscore and are injected by band; GAME_INDEX is read only by
+   * the buried arcade games (the page no longer loads data/game-index.js), and gameitems.js falls back without it. */
   const OPTIONAL = new Set(['GAME_INDEX', 'WORD_RANK', 'VERB_GAPS', 'PHRASES', 'ES_CONVOS', 'TENSE_CARDS']);
   for (const [name, from] of reads) {
     if (/_$/.test(name) || OPTIONAL.has(name)) continue;

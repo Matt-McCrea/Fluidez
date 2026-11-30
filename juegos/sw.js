@@ -15,7 +15,7 @@
  * ASSETS must mirror every <script>/<link> in juegos/index.html. It is
  * deliberately short — that shortness is the entire feature.
  * ========================================================================== */
-var CACHE_VERSION = 'jfc754528';
+var CACHE_VERSION = 'j00188f03';
 var CACHE_NAME = 'fluidez-juegos-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -31,8 +31,9 @@ var ASSETS = [
   './icons/icon-512-maskable.png',
 
   '../js/perf.js',
+  '../shared/backup.js',
+  '../shared/hoy.js',
   '../data/taxonomy.js',
-  '../data/game-index.js',
   '../data/verbs.js',
 
   '../js/engine.js',
@@ -54,8 +55,6 @@ var ASSETS = [
   '../js/gameitems.js',
   '../js/gameround.js',
   '../js/games.js',
-  '../js/liga.js',
-  '../js/study.js',
   '../js/tensecheck.js',
   '../js/convo-audio.js',
   '../js/convo.js',
@@ -102,7 +101,7 @@ self.addEventListener('fetch', function (event) {
     }));
     return;
   }
-  // The league's board comes from Supabase and must never be served from here.
+  // Other origins are never served from here.
   if (new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
     caches.match(event.request).then(function (cached) {

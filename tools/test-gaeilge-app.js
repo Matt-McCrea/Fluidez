@@ -36,17 +36,17 @@ ok(scripts.length > 10, 'few scripts in gaeilge/sw.js ASSETS');
 assets.forEach(a => { if (a !== './') ok(fs.existsSync(path.join(GE, a)), `sw.js lists ${a}, which does not exist`); });
 const htmlRefs = [...html.matchAll(/(?:src|href)="([^"#]+)"/g)].map(m => m[1]).filter(r => !/^https?:/.test(r));
 htmlRefs.forEach(r => {
-  ok(r.indexOf('../') === -1, `index.html reaches out of gaeilge/: ${r}`);
-  ok(assets.indexOf('./' + r) !== -1, `index.html uses ${r}, which sw.js does not precache`);
+  ok(r.indexOf('../') === -1 || r.indexOf('../shared/') === 0, `index.html reaches out of gaeilge/: ${r}`);
+  ok(assets.indexOf(r.indexOf('../shared/') === 0 ? r : './' + r) !== -1, `index.html uses ${r}, which sw.js does not precache`);
 });
-const scriptsInHtml = [...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => './' + m[1]);
+const scriptsInHtml = [...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => m[1].indexOf('../shared/') === 0 ? m[1] : './' + m[1]);
 ok(JSON.stringify(scriptsInHtml.filter(s => scripts.indexOf(s) !== -1)) === JSON.stringify(scripts.filter(s => scriptsInHtml.indexOf(s) !== -1)),
    'script order in index.html differs from sw.js ASSETS');
 ok(/<html lang="ga"/.test(html) && /<title>Líofa<\/title>/.test(html), 'index.html must be lang ga, titled Líofa');
 const manifest = JSON.parse(fs.readFileSync(path.join(GE, 'manifest.json'), 'utf8'));
 ok(manifest.name === 'Líofa' && manifest.short_name === 'Líofa' && manifest.lang === 'ga' &&
    manifest.theme_color === '#0f3a2a' && manifest.background_color === '#0f3a2a', 'manifest fields');
-ok(/CACHE_NAME = 'liofa-'/.test(swSrc) && !/\.\.\//.test(swSrc), 'sw.js: cache name liofa-, no ../');
+ok(/CACHE_NAME = 'liofa-'/.test(swSrc) && !/\.\.\/(?!shared\/)/.test(swSrc), 'sw.js: cache name liofa-, no ../');
 ok(/cache: 'reload'/.test(swSrc), 'sw.js must fetch past the HTTP cache');
 const cacheVer = /CACHE_VERSION = '([^']+)'/.exec(swSrc)[1];
 const perfSrc = fs.readFileSync(path.join(GE, 'js/perf.js'), 'utf8');

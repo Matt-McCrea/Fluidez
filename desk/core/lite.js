@@ -1,0 +1,70 @@
+/* DESK LITE: builds a Desk.lang adapter from a practice app's own text rules, verbs and words.
+ * Each desk/<lang>/lang.js calls Desk.lite({...}) and sets Desk.lang. */
+(function () {
+  'use strict';
+  var PUNCT = /[.,;:!?¿¡"“”„«»()…؟،؛]/g;
+  Desk.lite = function (o) {
+    var T = o.text, idx = null, base = '../../' + o.app + '/data/';
+    function bareW(s) { return o.bare ? o.bare(s) : T.bare ? T.bare(s) : T.loose ? T.loose(s) : String(s).toLowerCase(); }
+    function fold(s) { s = String(s == null ? '' : s).replace(PUNCT, ' ').replace(/\s+/g, ' ').trim(); return (T.strip ? T.strip(s) : T.fold ? T.fold(s) : s).toLowerCase().replace(/[’‘`´ʼ]/g, "'"); }
+    function looseAll(s) { return String(s).split(/\s+/).map(bareW).join(' '); }
+    function grade(given, it) {
+      var acc = [it.x].concat(it.alts || []).filter(Boolean), r = T.check(given, acc), g = fold(given);
+      if (r !== 'good' && r !== 'near' && acc.some(function (a) { return fold(a) === g; })) r = 'good';
+      if (r === 'good') return { ok: true, near: false, note: '' };
+      if (r === 'near') return { ok: true, near: true, note: (o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0]) };
+      return { ok: false, near: false, note: (T.slip && slip(given, acc)) || '' };
+    }
+    function slip(given, acc) { try { var s = T.slip(given, acc); return typeof s === 'string' ? s : s && s.note || ''; } catch (e) { return ''; } }
+    function words(text) {
+      var out = [], re = o.wordRe || /[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu, m; text = String(text || ''); re.lastIndex = 0;
+      while ((m = re.exec(text))) out.push({ w: m[0], start: m.index, end: m.index + m[0].length });
+      return out;
+    }
+    /* ---- look-up over the practice app's verbs and words, loaded when first needed ---- */
+    function load() {
+      if (load.p) return load.p;
+      load.p = Promise.all((o.data || ['verbs.js', 'words.js']).map(function (f) { return Desk.script(base + f); })).then(build).catch(function (e) { load.p = null; throw e; });
+      return load.p;
+    }
+    function build() {
+      idx = { form: {}, list: [] };
+      function add(form, ref) { if (!form) return; var k = bareW(fold(form)); (idx.form[k] = idx.form[k] || []).push(ref); }
+      (window[o.glob + '_VERBS'] || []).forEach(function (v) {
+        var head = v.v || v.inf, e = { x: head, en: /^to /.test(v.en) ? v.en : 'to ' + v.en, verb: v, r: v.r || v.rank || 9999 }; idx.list.push(e); add(head, { e: e });
+        (function walk(node, path) {
+          if (!node) return;
+          if (typeof node === 'string') { add(node.replace(/\{.*?\}/g, ''), { e: e, path: path }); return; }
+          if (Array.isArray(node)) { if (o.arrayForms) { node.forEach(function (n, i) { walk(n, path.concat(i)); }); } else walk(node[0], path); return; }
+          Object.keys(node).forEach(function (k) { walk(node[k], path.concat(k)); });
+        })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut }, []);
+      });
+      (window[o.glob + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
+      if (o.extra) o.extra(idx, add);
+      return idx;
+    }
+    function info(h) { return o.info ? o.info(h) : ''; }
+    function lookup(q) {
+      q = String(q || '').trim(); if (!q) return [];
+      return load().then(function () {
+        var out = [], seen = [], k = bareW(fold(q)), en = q.toLowerCase();
+        function push(e, path) { if (seen.indexOf(e) >= 0 || out.length >= 12) return; seen.push(e); out.push({ x: e.x, en: e.en, info: [info({ e: e, path: path }), path && o.path ? o.path(path, e) : ''].filter(Boolean).join('. '), table: o.table ? o.table(e, path) : null }); }
+        glossed(k).forEach(function (g) { out.push({ x: g.x, en: g.en, info: 'From this chapter' }); });
+        (idx.form[k] || []).slice().sort(function (a, b) { return a.e.r - b.e.r; }).forEach(function (h) { push(h.e, h.path); });
+        if (!out.length && o.prefixes) o.prefixes(k).forEach(function (kk) { (idx.form[kk] || []).forEach(function (h) { push(h.e, h.path); }); });
+        idx.list.filter(function (e) { return (' ' + String(e.en).toLowerCase().replace(/[(),;]/g, ' ') + ' ').indexOf(' ' + en + ' ') >= 0; }).sort(function (a, b) { return a.en.length - b.en.length || a.r - b.r; }).forEach(function (e) { push(e); });
+        if (!out.length && k.length > 2) Object.keys(idx.form).filter(function (f) { return f.indexOf(k) === 0; }).slice(0, 8).forEach(function (f) { push(idx.form[f][0].e, idx.form[f][0].path); });
+        return out;
+      });
+    }
+    /* words the open chapter itself glosses */
+    function glossed(k) {
+      var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return [];
+      var hits = [], seen = {}; function t(g) { var key = bareW(fold(g.x)); if ((key === k || key.split(' ').pop() === k) && !seen[key] && hits.length < 3) { seen[key] = 1; hits.push(g); } }
+      (c.lessons || []).forEach(function (l) { (l.words || []).forEach(t); }); (c.story || []).concat(c.texts || []).forEach(function (s) { (s.gloss || []).forEach(t); });
+      return hits;
+    }
+    return { code: o.code, name: o.name, dir: o.dir || 'ltr', bcp: o.bcp, practice: { url: '../../' + o.app + '/', name: o.appName }, accents: o.accents || [], fold: fold, grade: grade, words: words, lookup: lookup, ready: load,
+      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : (load().catch(function () {}), []); } : function () { return []; } };
+  };
+})();

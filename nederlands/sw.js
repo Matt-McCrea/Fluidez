@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v63dd8e18';
+var CACHE_VERSION = 'v0e5d2274';
 var CACHE_NAME = 'vlot-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -48,6 +48,8 @@ var ASSETS = [
   './js/nl-check.js',
   './js/convo-audio.js',
   './js/nl-convo.js',
+  '../shared/backup.js',
+  '../shared/hoy.js',
   './js/nl-arcade.js'
 ];
 

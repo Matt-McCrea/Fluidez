@@ -349,6 +349,36 @@
     });
   }
 
+  /* ---- Hoy (the desk's practice round) and Backup: both live in ../shared/ ---- */
+  var HOY_INIT = false;
+  function hoyCard() {
+    if (!window.Hoy || FULL()) return null;
+    if (!HOY_INIT) {
+      HOY_INIT = true;
+      window.Hoy.init({
+        ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', ui: 'es', label: 'Hoy', host: host,
+        packsUrl: '../data/packs.js',
+        check: function (given, o) {
+          return window.GameItems.grade({ answer: o.x, accept: [o.x].concat(o.alts || []) }, given);
+        },
+        onOpen: function () { pushView('hoy'); }, onExit: goBack,
+        top: function (t) { return topBar(t); }
+      });
+    }
+    return window.Hoy.card();
+  }
+  function backupOpen() {
+    pushView('backup');
+    window.Backup.open(host(), { ns: 'fluidez' + '.', name: 'Juegos', lang: 'es', top: function (t) { return topBar(t); } });
+  }
+  function backupLink() {
+    if (FULL() || !window.Backup) return null;
+    var b = el('button', 'bk-link', 'Copia de seguridad');
+    b.type = 'button';
+    b.addEventListener('click', backupOpen);
+    return b;
+  }
+
   function board() {
     if (UPDATE_READY) { location.reload(); return; }
     VIEW = 'board';
@@ -374,9 +404,7 @@
     if (streak > 0) top.appendChild(el('div', 'arc-streak', '🔥 ' + streak + (streak === 1 ? ' día' : ' días')));
     top.appendChild(lvl);
     wrap.appendChild(top);
-
-    // the league: the one number here that somebody else can beat
-    if (FULL() && window.Liga) wrap.appendChild(window.Liga.card({ before: function () { pushView('round'); } }));
+    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
 
     // today's challenge
     var dailyKey = GS.dailyKey();
@@ -485,6 +513,7 @@
     var foot = el('div', 'arc-foot');
     foot.textContent = 'Tu nivel y tu memoria son los mismos que en Fluidez: lo que aciertas aquí cuenta allí.';
     wrap.appendChild(foot);
+    var bl = backupLink(); if (bl) wrap.appendChild(bl);
 
     h.appendChild(wrap);
   }

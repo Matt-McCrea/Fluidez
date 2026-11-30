@@ -2018,10 +2018,6 @@ window.Session = (function () {
         var lessonDay = modeDef().keys.indexOf('learn') !== -1;
         // A lesson session that finished is what a focus is counted in — see js/focus.js. Five minutes is not.
         if (window.Focus && lessonDay) window.Focus.tick();
-        // ...and what the league's «días» column counts — see js/liga.js.
-        if (window.Liga && ctx.results) {
-          window.Liga.sessionDone(ctx.results.review ? ctx.results.review.correct : 0);
-        }
         // What "do it again" repeats: today's session as it was started.
         if (lessonDay) writeRec(LKEY, { startedDay: ctx.startedDay, mode: mode, snap: ctx.snap });
       }

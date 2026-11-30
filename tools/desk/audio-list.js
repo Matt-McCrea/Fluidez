@@ -1,0 +1,32 @@
+/* Lists the lines to voice for a language: node tools/desk/audio-list.js <lang> > json. Used by build-audio.py */
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const lang = process.argv[2], root = path.join(__dirname, '../..'), dir = path.join(root, 'desk', lang, 'data');
+const ctx = { window: {} }; ctx.window.window = ctx.window; vm.createContext(ctx);
+vm.runInContext('var window=this.window;var Desk={chapter:function(c){window.CH=c}};', ctx);
+vm.runInContext(fs.readFileSync(path.join(dir, 'course.js'), 'utf8'), ctx);
+const course = ctx.window.DESK_COURSE || vm.runInContext('typeof DESK_COURSE!=="undefined"?DESK_COURSE:null', ctx);
+const meta = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'tools/desk/src', lang, 'meta.json'))); } catch (e) { return {}; } })();
+const out = [];
+const strip = s => s;
+for (const c of course.chapters) {
+  if (c.library) continue;
+  vm.runInContext(fs.readFileSync(path.join(dir, 'ch', c.id + '.js'), 'utf8'), ctx);
+  const ch = ctx.window.CH, seen = new Set(), lines = [];
+  const add = (x, s) => { x = String(x || '').trim(); if (!x || x.length < 2 || seen.has(x) || /_{2,}|[\[\]…]{1}\s*$/.test(x) && /\[/.test(x)) return; seen.add(x); lines.push({ x, s: s || null }); };
+  const full = lang !== 'es' || ['A1', 'A2', 'B1'].includes(c.band);
+  if (full) {
+    (ch.story || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
+    (ch.texts || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
+    (ch.scenes || []).forEach(sc => sc.turns.forEach(t => add(t.npc, (sc.speaker) || null)));
+  }
+  (ch.dictation || []).forEach(d => d.lines.forEach(s => add(s.x, s.s)));
+  if (lang !== 'es') (ch.lessons || []).forEach(l => {
+    (l.words || []).forEach(w => add(w.x));
+    const walk = bs => (bs || []).forEach(b => { if (b.t === 'ex') b.items.forEach(i => add(i.x)); if (b.t === 'tabs') b.tabs.forEach(t => walk(t.blocks)); });
+    walk(l.blocks);
+    (l.sets || []).forEach(s => { if (s.kind === 'type') s.items.forEach(i => add(i.x)); });
+  });
+  out.push({ id: c.id, lines });
+}
+const esv = lang === 'es' ? (() => { const m = fs.readFileSync(path.join(root, 'desk/es/lang.js'), 'utf8'); const w = {}; try { const F = /var F = ([\s\S]*?);/.exec(m)[1], M = /var M = ([\s\S]*?);/.exec(m)[1]; vm.runInNewContext('F=' + F + ';M=' + M, w); (w.F || []).forEach(n => w['f'] = w['f']); } catch (e) {} const r = {}; (w.F || []).forEach(n => r[n.replace(/_/g, ' ')] = 'f'); (w.M || []).forEach(n => r[n.replace(/_/g, ' ')] = 'm'); return r; })() : {};
+process.stdout.write(JSON.stringify({ speakers: Object.assign({}, esv, meta.speakers || {}), chapters: out }));

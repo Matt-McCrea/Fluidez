@@ -130,6 +130,24 @@ scripts.filter(f => f.indexOf('arcade.js') === -1).forEach(rel => {
 });
 
 const W = global.window;
+ok(!W.GAME_INDEX && !W.Liga && !W.Study, 'the shipped arcade page must not load the game index, the league or the study card');
+/* The shelf games deal from the word ranking, the phrases and the verbs, never from the
+ * precomputed index. Prove it before the index is put back for the buried games below. */
+{
+  let sd = 77;
+  const r0 = () => { sd = (sd * 1103515245 + 12345) & 0x7fffffff; return sd / 0x7fffffff; };
+  W.Profile.set('B1');
+  ['smix', 'sverb', 'sword', 'sphrase'].forEach(kind => {
+    let n = 0;
+    for (let rung = 1; rung <= 10; rung++) if (W.GameItems.next(kind, rung, r0, { anyBand: true })) n++;
+    ok(n >= 8, `${kind} dealt only ${n} of 10 with no game index loaded`);
+  });
+  W.GameItems.reset();
+}
+/* The buried games (translate, listen, grammar, Uno u otro) and the old study card still read the
+ * index and js/study.js. The page does not ship them; they are loaded here so those tests keep running. */
+['data/game-index.js', 'js/study.js'].forEach(rel => (0, eval)(fs.readFileSync(path.join(ROOT, rel), 'utf8')));
+W.GameItems.reset();
 // data/conversations.js assigns to `this` (the page's window); in this shim that is the global object
 if (!W.ES_CONVOS && global.ES_CONVOS) W.ES_CONVOS = global.ES_CONVOS;
 if (!W.ES_CONVO_AUDIO && global.ES_CONVO_AUDIO) W.ES_CONVO_AUDIO = global.ES_CONVO_AUDIO;
@@ -1168,7 +1186,21 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     W.Profile.set('A1'); GI.reset();
     let vs = draws('sverb', 120, { tapFirst: true });
     ok(vs.length >= 100, `only ${vs.length} of 120 Verbos draws dealt`);
-    ok(vs.every(i => i.topic === 'tense:presente'), 'an A1 Verbos round dealt a tense above A1');
+    ok(vs.every(i => i.topic === 'tense:presente' || i.topic === 'tense:imperativo'), 'an A1 Verbos round dealt a tense above A1 (the present and commands only)');
+    vs = vs.filter(i => i.topic === 'tense:presente');
+    {
+      // with the sentence bank, A1 deals its imperative sentences, which the band list used to give only to A2
+      W.VERB_GAPS = REAL_VG; GI.reset();
+      const withBank = draws('sverb', 300, { tapFirst: true });
+      ok(withBank.some(i => i.topic === 'tense:imperativo' && i.id.indexOf('vt:') === 0), 'A1 Verbos never dealt an imperative sentence from the bank');
+      ok(withBank.every(i => i.topic === 'tense:presente' || i.topic === 'tense:imperativo'), 'A1 Verbos with the bank dealt a tense above A1');
+      W.VERB_GAPS = []; GI.reset();
+      // tenses taught up to the learner's place on the desk join the band's
+      W.Hoy = { taughtTenses: () => ['preterito'] };
+      const taught = draws('sverb', 300, {});
+      delete W.Hoy; GI.reset();
+      ok(taught.some(i => i.topic === 'tense:preterito'), 'a tense taught on the desk was not added to the A1 Verbos default');
+    }
     ok(vs.every(i => i.play === 'choose' && i.options.length === 4 && i.options.indexOf(i.answer) !== -1),
        'a Verbos item nobody has answered is not a four-way choice');
     ok(vs.every(i => /＿＿＿/.test(i.prompt) && i.sub), 'a Verbos item is not a gapped sentence with its English');
@@ -2236,92 +2268,6 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   console.log(`  frases focus and conversations: ${W.ES_CONVOS.length} real conversations, items checked in every kind`);
 }
 
-/* ---- the league (js/liga.js) ---------------------------------------------
- * The server half is tested against Postgres when server/league.sql changes;
- * what matters here is the half that has to agree across devices: the pools,
- * the seeded dealer, the week, and the pop-up rule. */
-{
-  const L = W.Liga;
-  ok(!!L, 'js/liga.js did not load in the arcade build');
-  global.fetch = () => Promise.reject(new Error('offline in tests'));
-
-  const pools = L._pools();
-  ok(pools.length === 10, 'the league should have ten steps, two per band');
-  pools.forEach((p, i) => {
-    ok(p.list.length > 300, `league step ${i + 1} has only ${p.list.length} sentences`);
-    // the upper step of a band is the longer half of it, or promotion within
-    // a band would deal exactly the same round
-    if (i % 2 === 1) {
-      const lowMax = Math.max(...pools[i - 1].list.map(x => x.n));
-      const highMin = Math.min(...p.list.map(x => x.n));
-      ok(highMin >= lowMax, `step ${i + 1} is not the longer half of ${p.cefr}`);
-    }
-  });
-
-  // Same seed, same sentences — on every device, every attempt.
-  const deal = (step, seedStr, n) => {
-    const r = W.UI.seededRandom(seedStr), d = L._dealer(step), out = [];
-    for (let i = 0; i < n; i++) out.push(d(r));
-    return out;
-  };
-  const a = deal(3, 'liga-2026-10-26-3', 40), b = deal(3, 'liga-2026-10-26-3', 40);
-  ok(a.map(x => x.prompt).join('|') === b.map(x => x.prompt).join('|'), 'the league dealer is not reproducible from its seed');
-  ok(deal(4, 'liga-2026-10-26-4', 40).map(x => x.prompt).join('|') !== a.map(x => x.prompt).join('|'),
-     'two steps dealt the same round');
-  const many = deal(3, 'liga-share', 2000);
-  const share = many.filter(x => x.ligaNext).length / many.length;
-  ok(share > 0.15 && share < 0.25, `next-step share is ${(share * 100).toFixed(1)}%, wanted about 20%`);
-  ok(many.every(x => x.ligaStep === (x.ligaNext ? 4 : 3)), 'a next-step item came from the wrong pool');
-  ok(deal(10, 'liga-top', 300).every(x => !x.ligaNext), 'the top step dealt from a step that does not exist');
-  ok(many.every(x => (x.play === 'type') === (x.n < 6)), 'league items are not typed/built on the games\' own line');
-  const typed = many.filter(x => x.play === 'type').slice(0, 50);
-  ok(typed.every(x => W.GameItems.grade(x, x.answer) === 'good'), 'a correct league answer did not grade as good');
-
-  // Words, not points.
-  const it = many.find(x => x.n >= 5);
-  ok(L._award(it, 'good').points === it.n && L._award(it, 'near').points === Math.floor(it.n / 2) &&
-     L._award(it, 'wrong').points === 0, 'league scoring is not words translated');
-
-  // The week ends at midnight on Sunday in London, summer time included.
-  ok(L.weekOf(new Date('2026-10-28T12:00:00Z')) === '2026-10-26', 'weekOf: a Wednesday');
-  ok(L.weekOf(new Date('2026-11-01T23:30:00Z')) === '2026-10-26', 'weekOf: Sunday night, GMT');
-  ok(L.weekOf(new Date('2026-11-02T00:30:00Z')) === '2026-11-02', 'weekOf: Monday, GMT');
-  ok(L.weekOf(new Date('2026-07-05T22:30:00Z')) === '2026-06-29', 'weekOf: Sunday 23:30 BST');
-  ok(L.weekOf(new Date('2026-07-05T23:30:00Z')) === '2026-07-06', 'weekOf: Monday 00:30 BST');
-
-  // The pop-up: only for somebody passing you, only against what you last saw.
-  const wk = '2026-10-26', row = (id, best) => ({ player_id: id, name: id, best: best, days: 0 });
-  const was = { week: wk, best: { me: 50, ana: 40, tom: 70 } };
-  const said = L._overtaken(was, [row('me', 50), row('ana', 60), row('tom', 70)], wk, 'me');
-  ok(said.length === 1 && /ana te ha adelantado/.test(said[0].text), 'overtaking did not raise exactly one pop-up');
-  ok(L._overtaken(was, [row('me', 55), row('ana', 52), row('tom', 70)], wk, 'me').length === 0,
-     'a pop-up for somebody who is still behind you');
-  ok(L._overtaken({ week: '2026-10-19', best: {} }, [row('me', 0), row('ana', 60)], wk, 'me').length === 0,
-     'a new week replayed every round as pop-ups');
-
-  // A league round deals the seeded sentences, not the ladder's.
-  store['fluidez.liga'] = JSON.stringify({
-    auth: { access: 'x', refresh: 'y', exp: Date.now() + 3600e3, uid: 'me' }, name: 'Yo', step: 3,
-    board: { week: L.weekOf(), at: Date.now(), rows: [row('me', 0), row('ana', 30)] }
-  });
-  STAGE.children.length = 0;
-  L.play();
-  const first = deal(3, 'liga-' + L.weekOf() + '-3', 1)[0];
-  const prompt = STAGE.all(n => n.cls().includes('g-prompt'))[0];
-  ok(!!prompt && prompt.textContent.indexOf(first.prompt.replace(/\s*\([^()]*\)\s*([.!?]?)$/, '$1')) === 0,
-     'the league round did not open on its seeded first sentence');
-  STAGE.children.length = 0;
-  const card = L.card();
-  ok(card.all(n => n.cls().includes('liga-row') && !n.cls().includes('liga-hdr')).length === 2,
-     'the league card did not draw one row per player');
-  ok(card.textContent.indexOf('A2') !== -1, 'the league card does not show the player\'s level');
-  delete store['fluidez.liga'];
-  ok(L.card().all(n => n.cls().includes('liga-join')).length === 1, 'an unjoined device is not offered the join form');
-
-  console.log('  league: 10 steps, seeded dealer reproducible, ~' + Math.round(share * 100) +
-              '% next-step, week in London time, pop-up rule holds');
-}
-
 console.log('\nChecks run: ' + checks);
 if (failures) { console.error('\n❌ ' + failures + ' failure(s).'); process.exit(1); }
-console.log('\n✅ Arcade OK — every game deals from the precomputed index, with no teaching corpus loaded.');
+console.log('\n✅ Arcade OK — the shelf deals with no game index and no teaching corpus loaded.');

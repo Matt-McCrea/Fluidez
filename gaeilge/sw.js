@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'l39e93795';
+var CACHE_VERSION = 'l2e1b7648';
 var CACHE_NAME = 'liofa-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -48,6 +48,8 @@ var ASSETS = [
   './js/ga-check.js',
   './js/convo-audio.js',
   './js/ga-convo.js',
+  '../shared/backup.js',
+  '../shared/hoy.js',
   './js/ga-arcade.js'
 ];
 

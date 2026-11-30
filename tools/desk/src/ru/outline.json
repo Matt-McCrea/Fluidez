@@ -1,0 +1,1180 @@
+{
+ "setting": "Tomsk (Томск), a Siberian university city on the river Tom (Томь), known for its carved wooden houses, its students and its botanical garden. The serial runs from early autumn to spring in an old wooden house at 8 Garden Street (Садо́вая у́лица, 8; an invented street) and at the botanical garden of the university. Cafe, library, market, tram, station: an ordinary town, no year given, no politics, no folklore.",
+ "cast": [
+  {
+   "name": "Э́мма",
+   "sex": "f",
+   "who": "Emma, 29, a botanist from Dublin, in Tomsk for a year to work at the botanical garden. Speaks a little Russian and asks about everything. Lives in flat 3. Declines: Э́мма, Э́мму, Э́ммы, Э́мме, Э́ммой."
+  },
+  {
+   "name": "Ве́ра",
+   "sex": "f",
+   "who": "Vera, 34, a doctor, the neighbour in flat 2. Practical and funny, tired after night shifts, becomes Emma's friend (ты from chapter 2)."
+  },
+  {
+   "name": "Ти́ма",
+   "sex": "m",
+   "who": "Tima, 9, Vera's son. Collects keys and notices things adults miss. Declines like ма́ма: Ти́му, Ти́мы, Ти́ме, Ти́мой. Always ты."
+  },
+  {
+   "name": "Ни́на Па́вловна",
+   "sex": "f",
+   "who": "Nina Pavlovna, 72, retired maths teacher in flat 1, looks after the house. Always вы, always name and patronymic. Both names decline: у Ни́ны Па́вловны."
+  },
+  {
+   "name": "Ива́н Серге́евич",
+   "sex": "m",
+   "who": "Ivan Sergeyevich, 66, the head gardener. Few words, careful hands. Always вы. He lived in the house as a young man."
+  },
+  {
+   "name": "Анто́н",
+   "sex": "m",
+   "who": "Anton, 32, a restorer who is repairing the wooden house. Calm, jokes with a straight face. Вы in chapter 5, ты from chapter 6."
+  },
+  {
+   "name": "Лев",
+   "sex": "m",
+   "who": "Lev, 45, runs the small cafe on the ground floor and knows everyone. His name is short and tempting: it begins with Л. Declines: Лев, Льва, Льву, Льва, со Львом, о Льве (gloss the first time)."
+  },
+  {
+   "name": "Людми́ла",
+   "sex": "f",
+   "who": "Lyudmila, 50, a librarian with an excellent memory. The other Л."
+  },
+  {
+   "name": "Ли́дия",
+   "sex": "f",
+   "who": "Lidiya, 64, a botanist in Omsk. Known only as Л. until chapter 10; speaks in chapters 11 and 12. Ivan calls her Ли́да."
+  },
+  {
+   "name": "Кекс",
+   "sex": "m",
+   "who": "Vera's grey cat (the name means cupcake). Does not speak, but is an animate noun and so is useful: вот Кекс, я ви́жу Ке́кса, у Ке́кса. Not in the voice list."
+  }
+ ],
+ "serial": "Emma moves into an old wooden house in Tomsk and finds a small key in a blue teapot in her kitchen, with the number 7 on it and a note: «Всё в саду́. Л.» (Everything is in the garden. L.) Whose key is it, and who is L.? It is not Lev's and not Lyudmila's. Each chapter's new question word moves the search on: who, whose, where, what, from where, how many, whom, where to, to whom, with whom. Ivan Sergeyevich, the gardener, goes silent when he sees the key. A postcard turns up with half a postmark, «...омск», which is not Tomsk but Omsk. Forty years ago Lida left for a job in Omsk while Ivan was away; she left the key and the note in the teapot for him and a letter in drawer 7 at the old greenhouse. The house was being repaired, things were packed away, and he never found them: he thought she had left without a word, she thought he had not answered. Emma and her neighbours open the drawer but not the letter, give it to Ivan, he rings Omsk, and in spring Lida comes to Tomsk on the train. She brings Emma another little key, number 8. Every instalment ends on one open question or one small discovery. Forty years is only ever said as мно́го лет наза́д (glossed); no years of birth.",
+ "style": [
+  "Variety: contemporary standard Russian as spoken in towns, neutral and friendly. Short natural sentences. Never textbook Soviet (no това́рищ, no граждани́н), no slang, no diminutives beyond real names (Ти́ма, Ли́да, Ва́ня).",
+  "Stress: U+0301 straight after the stressed vowel in every word of two or more vowels, in every field including options, alts and tables. None on one-vowel words and none on ё, which is always written with its dots. Check each text with RU.unstressed. One exception: не́ было is said as one word and marked on не (the only place a stress mark sits on a one-vowel word and an unmarked word follows; the gate must allow it); не был, не́ были likewise; she is не была́.",
+  "Transliteration: take tr from RU.translit in russkiy/js/ru-text.js, never by hand (хорошо́ kharashó, его́ yivó, что shto, -ого ova, final voiced letters devoiced). One fix by hand: по-ру́сски is pa-rússki, because the function misses the hyphen; не́ было is né byla. Two more slips of the function to correct: the adverbs in ого keep their g (мно́го mnóga, немно́го nimnóga, до́рого dóraga), and little prepositions follow the next word: в, из, без, с, от, к are v, iz, bez, s, at, k before a vowel, в, л, м, н, р and й (из О́мска iz Ómska), f, is, bes before voiceless (в саду́ f sadú), and voiced before б г д ж з (в го́роде v góradi, с днём z dnyom). From chapter 4 tr stays in the data but exercises lead with Cyrillic.",
+  "Punctuation: no dashes at all. Russian prints a dash for the missing verb to be and for dialogue; here write Э́мма бота́ник, or Э́то Э́мма, and give dialogue through the speaker field, which must match the cast name exactly, stress marks included. Quotation marks «...». The hyphen inside a word stays (по-ру́сски, како́й-то).",
+  "Address: вы with strangers, older people and anyone called by name and patronymic; ты with children, friends and family. вы takes a plural verb and plural short forms even for one person. Здра́вствуйте goes with вы, приве́т with ты. Never Mr or Mrs, never a bare surname.",
+  "Say where a thing is or that it exists with есть or nothing at all, never with a translated to be; do not use явля́ться. Having is у меня́ есть, never име́ть for things. Мо́жно...? is the everyday request. Да́йте, пожа́луйста is polite in a shop. Пожа́луйста is please, here you are and you are welcome.",
+  "Articles do not exist: never add оди́н or э́тот to stand for a or the. English learners also overuse э́то есть, forget the pronoun gender of things (стол is он, кни́га is она́), and say я э́мма with small letters; nationalities and days take a small letter, names a capital.",
+  "One case at a time, always with a job: prepositional for where (3), accusative for the thing you want or see (5), genitive for having, not having and from (7), numbers (8), accusative of people (9), accusative for where to (10), dative for to whom (11), instrumental for with whom (12). Until a case is taught its forms appear only as glossed chunks. Every lesson on a case asks its question (где? что? у кого́? куда́? кому́? с кем?), shows at most two endings at once, and gives a small table with the nominative beside the new form.",
+  "Verbs are always given with the infinitive, я, ты and они́ forms. Aspect is not named before chapter 9; perfectives before it only as chunks (да́йте, скажи́те). In chapter 9 show pairs side by side as process and result, two or three pairs per lesson, no lists. Verbs of motion start with one trip in one direction (идти́, е́хать), then habit and round trips, then при and у. No other prefixes at A1.",
+  "Exercises accept missing stress marks, е for ё, and natural word orders through alts. Accept both with and without the pronoun я or ты where Russians drop it, and both genders for I in the past tense. English lines say who is meant (you, friend / you, polite) when ты and вы would both fit. Spelling rules to enforce: after г к х ж ш щ ч write и, never ы; after ж ш щ ч ц no unstressed о; after ж ш щ ч no я and no ю."
+ ],
+ "chapters": [
+  {
+   "id": "a1-01",
+   "title": "Hello",
+   "goal": "Greet people, say who you are and ask what something is, and read your first twelve letters.",
+   "canDo": [
+    "read words made of twelve letters and find the stress",
+    "say hello and goodbye to a friend and to a stranger",
+    "say your name and ask for someone else's",
+    "ask and answer Who is this? and What is this?"
+   ],
+   "lessons": [
+    {
+     "id": "a1-01-l1",
+     "title": "Letters 1",
+     "teaches": "The letters А К М О Т Е (as in English) and В Н Р С У Х (false friends: v, n, r, s, u, kh). One stressed vowel per word, shown by an accent that Russians do not print. Unstressed о is said a: окно́ aknó, рука́ ruká. Capitals are bigger copies. Reading words aloud from script to sound and back.",
+     "words": [
+      "ма́ма (máma): mum",
+      "кот (kot): cat",
+      "там (tam): there",
+      "нет (net): no",
+      "вот (vot): here is, there it is",
+      "нос (nos): nose",
+      "сок (sok): juice",
+      "у́тро (útra): morning",
+      "рука́ (ruká): hand",
+      "сестра́ (sistrá): sister",
+      "са́хар (sákhar): sugar",
+      "мост (most): bridge",
+      "метро́ (mitró): metro",
+      "Москва́ (Maskvá): Moscow"
+     ],
+     "traps": "Reading в as b, н as h, р as p, с as k, у as y, х as x. Saying a full o where the stress is elsewhere. Reading with English stress on the first syllable."
+    },
+    {
+     "id": "a1-01-l2",
+     "title": "Hello and goodbye",
+     "teaches": "Приве́т and пока́ with ты people, здра́вствуйте, до́брый день and до свида́ния with вы people. Names: Меня́ зову́т Э́мма / Я Э́мма; Как тебя́ зову́т? / Как вас зову́т? as fixed phrases. Как дела́? Хорошо́. А у тебя́? / А у вас? as phrases. Спаси́бо, пожа́луйста. ты and вы explained as two words for you.",
+     "words": [
+      "приве́т (privét): hi",
+      "здра́вствуйте (zdrástvuytye): hello (polite)",
+      "до́брый день (dóbryy denʹ): good afternoon",
+      "пока́ (paká): bye",
+      "до свида́ния (da svidániya): goodbye",
+      "меня́ зову́т (minyá zavút): my name is",
+      "как вас зову́т? (kak vas zavút?): what is your name? (polite)",
+      "как тебя́ зову́т? (kak tibyá zavút?): what is your name? (friend)",
+      "о́чень прия́тно (óchinʹ priyátna): pleased to meet you",
+      "как дела́? (kak dilá?): how are things?",
+      "хорошо́ (kharashó): good, well",
+      "норма́льно (narmálʹna): fine, all right",
+      "спаси́бо (spasíba): thank you",
+      "пожа́луйста (pazhálsta): please, you are welcome"
+     ],
+     "traps": "Saying Мой и́мя or Меня́ Э́мма. Using приве́т with an older stranger. Pronouncing every letter of здра́вствуйте (the first в is silent). А у вас? asks back, it does not mean and."
+    },
+    {
+     "id": "a1-01-l3",
+     "title": "This is",
+     "teaches": "No verb to be in the present and no articles: Э́то дом is this is a house, this is the house, it is a house. Кто э́то? for people and animals, Что э́то? for things (что said shto). Э́то дом? is a question by the voice alone: the voice jumps up on the word you ask about. Да, э́то дом. Нет, э́то не дом, э́то кафе́. Вот for pointing.",
+     "words": [
+      "э́то (éta): this is, it is",
+      "кто (kto): who",
+      "что (shto): what",
+      "да (da): yes",
+      "не (ne): not",
+      "дом (dom): house",
+      "кафе́ (kafé): cafe",
+      "чай (chay): tea",
+      "ча́йник (cháynik): teapot",
+      "ключ (klyuch): key",
+      "окно́ (aknó): window",
+      "дверь (dverʹ): door",
+      "ко́мната (kómnata): room",
+      "и (i): and"
+     ],
+     "traps": "Adding есть for is. Mixing up не (not) and нет (no). Looking for a word for a or the. Raising the voice at the end as in English instead of on the key word."
+    }
+   ],
+   "story": "Emma stands at the door of 8 Garden Street with two bags. A boy opens: he is Tima, this is his mum Vera, and this is Keks. Keks is not a cake, Keks is a cat. Nina Pavlovna shows Emma the flat by pointing: this is the kitchen, this is the window, this is the blue teapot (gloss). Emma wants tea, opens the teapot, and something falls out. Что э́то? Э́то ключ.",
+   "texts": [
+    "Six name badges at a welcome evening for new staff, with greetings and names (short notes)",
+    "A tour of Emma's kitchen as Tima sees it: what is this, is it tea, no it is not tea (dialogue)"
+   ],
+   "dictation": "Greetings, names and Э́то sentences of three to five words; listening for не and нет, unstressed о.",
+   "translate": "Emma meets her neighbours at the door.",
+   "scene": "At the door of the house, you meet Nina Pavlovna for the first time. Polite, вы.",
+   "writing": [
+    "Write a short first message to a neighbour: hello, your name, pleased to meet you.",
+    "Write five lines about a photo or your room with Э́то and Вот, two of them saying what a thing is not."
+   ],
+   "recycle": "Nothing yet. Every sentence uses greetings, Э́то, кто, что, да, нет, не."
+  },
+  {
+   "id": "a1-02",
+   "title": "My people",
+   "goal": "Say who people are and what they do, whose something is, and read all the consonants.",
+   "canDo": [
+    "read words with twenty-six letters",
+    "say what people do and where they come from in one word",
+    "know whether a noun is he, she or it from its ending",
+    "say whose something is"
+   ],
+   "lessons": [
+    {
+     "id": "a1-02-l1",
+     "title": "Letters 2",
+     "teaches": "Б Г Д З И Й Л П Ф (new shapes for known sounds) and Ж Ц Ч Ш Щ (the hushing letters and ts). Final voiced letters lose their voice: хлеб khlep, друг druk. ж ш ц are always hard, so и after them is said like ы: жить zhyt. что is said shto. After г к х ж ш щ ч Russian writes и, never ы.",
+     "words": [
+      "друг (druk): friend",
+      "кни́га (kníga): book",
+      "хлеб (khlep): bread",
+      "зима́ (zimá): winter",
+      "па́па (pápa): dad",
+      "суп (sup): soup",
+      "ко́фе (kófi): coffee",
+      "мой (moy): my",
+      "жена́ (zhyná): wife",
+      "ша́пка (shápka): woolly hat",
+      "у́лица (úlitsa): street",
+      "душ (dush): shower",
+      "борщ (borshch): beetroot soup",
+      "центр (tsentr): centre"
+     ],
+     "traps": "Mixing б with в, и with н, ш with щ, ц with щ. Voicing the last letter of друг and хлеб. Reading й as a full ee."
+    },
+    {
+     "id": "a1-02-l2",
+     "title": "He, she, it",
+     "teaches": "я, ты, он, она́, оно́, мы, вы, они́ with jobs and nationalities and no verb: Она́ врач. Я не врач, я бота́ник. Gender by ending: consonant or й is он (стол, чай), а or я is она́ (ко́мната, ку́хня), о or е is оно́ (окно́, мо́ре); ь is learned with the word (день он, дверь она́); па́па, Ти́ма are men. Things are he, she or it: Где...? comes later, so Что э́то? Э́то ключ. Он но́вый is not used yet: use Вот он / Вот она́ / Вот оно́. Nationality pairs: ру́сский, ру́сская; ирла́ндец, ирла́ндка; англича́нин, англича́нка.",
+     "words": [
+      "он (on): he, it",
+      "она́ (aná): she, it",
+      "оно́ (anó): it",
+      "они́ (aní): they",
+      "мы (my): we",
+      "вы (vy): you (polite or several)",
+      "врач (vrach): doctor",
+      "бота́ник (batánik): botanist",
+      "учи́тель (uchítilʹ): teacher",
+      "студе́нт (studént): student (man)",
+      "студе́нтка (studéntka): student (woman)",
+      "ирла́ндка (irlántka): Irish woman",
+      "ру́сский (rússkiy): Russian (man)",
+      "сосе́дка (sasétka): neighbour (woman)"
+     ],
+     "traps": "Saying оно́ for every thing because English says it. Using a word for a before a job. Deciding the gender of па́па from its ending instead of from sense. Nationalities with a capital letter. ко́фе is он in careful speech."
+    },
+    {
+     "id": "a1-02-l3",
+     "title": "My and your",
+     "teaches": "Чей э́то ключ? with чей, чья, чьё, чьи as the question. мой, моя́, моё, мои́; твой, твоя́, твоё, твои́; наш, на́ша, на́ше, на́ши; ваш, ва́ша, ва́ше, ва́ши agree with the thing owned; его́ (yivó), её, их never change. Э́то мой ключ. Э́то не мой ключ. Его́ зову́т..., её зову́т... as phrases. Family words in the singular, plus роди́тели as a ready plural.",
+     "words": [
+      "мой, моя́, моё (moy, mayá, mayó): my",
+      "твой, твоя́, твоё (tvoy, tvayá, tvayó): your (friend)",
+      "наш, на́ша, на́ше (nash, násha, náshy): our",
+      "ваш, ва́ша, ва́ше (vash, vásha, váshy): your (polite)",
+      "его́ (yivó): his",
+      "её (yiyó): her",
+      "их (ikh): their",
+      "чей, чья, чьё (chey, chya, chyo): whose",
+      "сын (syn): son",
+      "дочь (dochʹ): daughter",
+      "брат (brat): brother",
+      "муж (mush): husband",
+      "ба́бушка (bábushka): grandmother",
+      "роди́тели (radítili): parents"
+     ],
+     "traps": "Making его́, её, их agree. Matching мой to the owner instead of to the thing. Saying ig-o for его́. Mother is мать or ма́ма, and дочь and мать are она́ although they end in ь."
+    }
+   ],
+   "story": "The key has a number, 7, and with it there is a note with one letter, Л. Whose key is it? Not Emma's, not Vera's. Tima has a box of keys (gloss), but it is not his. Nina Pavlovna is a teacher: not my key, she says, not my letter. Downstairs is a cafe and a man called Lev. Lev begins with Л! Emma goes in: is this your key? Lev looks at it for a long time. No. But he knows the teapot.",
+   "texts": [
+    "Tima's page about his family for school, with a labelled drawing",
+    "A little quiz: Who is it? Five people described by job, nationality and family"
+   ],
+   "dictation": "Jobs, family and possessives; hearing мой, моя́, моё and final devoicing in друг, муж, хлеб.",
+   "translate": "The people in the house and what they do.",
+   "scene": "Lev's cafe, you ask politely whose key this is and say who you are. Вы.",
+   "writing": [
+    "Introduce your family or your household in six lines.",
+    "Write a note for the hall: a key, whose is it? Say it is not yours and give your name."
+   ],
+   "recycle": "Greetings, names, Э́то, кто, что, не and нет; the twelve letters of chapter 1."
+  },
+  {
+   "id": "a1-03",
+   "title": "Where is it?",
+   "goal": "Ask and say where things and people are, with the first case, and read every letter.",
+   "canDo": [
+    "read the whole alphabet, with the soft and the hard sign",
+    "ask where something is and point to it",
+    "say where you live and where things are in a room",
+    "join two ideas with and, but and while"
+   ],
+   "lessons": [
+    {
+     "id": "a1-03-l1",
+     "title": "Letters 3",
+     "teaches": "Ы Э Ю Я Ё and the signs Ь Ъ. Vowel pairs а я, о ё, у ю, ы и, э е: the second adds y or softens the consonant. ь softens: мать, день; ъ keeps the y apart: подъе́зд. ё is always stressed. Unstressed е and я are said i: язы́к yizýk, сестра́ sistrá. Voicing: вто́рник is ftórnik, вокза́л vagzál. A first look at italics and handwriting: т looks like m, д like g, п like n, и like u. Reading whole lines aloud.",
+     "words": [
+      "ты (ty): you (friend)",
+      "вы́ход (výkhat): way out",
+      "язы́к (yizýk): language, tongue",
+      "эта́ж (etásh): floor, storey",
+      "юг (yuk): south",
+      "моя́ (mayá): my",
+      "ёлка (yólka): fir tree",
+      "тётя (tyótya): aunt",
+      "мать (matʹ): mother",
+      "день (denʹ): day",
+      "семья́ (simyá): family",
+      "подъе́зд (padyést): entrance to a block",
+      "соль (solʹ): salt",
+      "вокза́л (vagzál): station"
+     ],
+     "traps": "Saying ы as ee. Leaving ь out, so мать becomes мат. Adding a full y after every soft consonant. Reading unstressed е and я as full vowels. Printing е for ё and then stressing the wrong syllable."
+    },
+    {
+     "id": "a1-03-l2",
+     "title": "Here and there",
+     "teaches": "Где? with здесь, там, тут, спра́ва, сле́ва, до́ма, ря́дом: Где Э́мма? Она́ до́ма. Где ключ? Вот он. Pronoun choice он, она́, оно́ for things. и joins, а sets side by side (Я здесь, а он там), но goes against expectation. Too: то́же. Question words so far together: кто, что, чей, где.",
+     "words": [
+      "где (gde): where",
+      "здесь (zdesʹ): here",
+      "тут (tut): here (everyday)",
+      "до́ма (dóma): at home",
+      "спра́ва (správa): on the right",
+      "сле́ва (sléva): on the left",
+      "ря́дом (ryádam): nearby",
+      "а (a): and, while",
+      "но (no): but",
+      "то́же (tózhy): too",
+      "стол (stol): table",
+      "шкаф (shkaf): cupboard",
+      "стена́ (stiná): wall",
+      "фо́то (fóta): photo"
+     ],
+     "traps": "Using и for every and. Saying где есть. Putting здесь where до́ма is the natural answer. Answering a где question about a thing with э́то instead of он or она́."
+    },
+    {
+     "id": "a1-03-l3",
+     "title": "In and on",
+     "teaches": "The first case, the prepositional, with one job: where. в in, на on or at. Ending е for most nouns (в до́ме, на столе́, в ко́мнате, в окне́); и for feminine nouns in ь (в тетра́ди) and for ия, ие (в Ирла́ндии, в Росси́и, в зда́нии). в саду́ and в шкафу́ as two words to remember. Fixed на: на рабо́те, на у́лице, на ку́хне, на вокза́ле, на этаже́. Names of towns: в То́мске, в Ду́блине, в Москве́; indeclinable кафе́, метро́, фо́то never change. Я живу́ / Ты живёшь / Вы живёте given here as a phrase before the verb lesson.",
+     "words": [
+      "в (v): in",
+      "на (na): on, at",
+      "стол, на столе́ (stol, na stalé): table, on the table",
+      "сад, в саду́ (sat, f sadú): garden, in the garden",
+      "шкаф, в шкафу́ (shkaf, f shkafú): cupboard, in the cupboard",
+      "ку́хня, на ку́хне (kúkhnya, na kúkhni): kitchen, in the kitchen",
+      "рабо́та, на рабо́те (rabóta, na rabóti): work, at work",
+      "у́лица, на у́лице (úlitsa, na úlitsy): street, outside",
+      "го́род, в го́роде (górat, v góradi): town, in town",
+      "Томск, в То́мске (Tomsk, f Tómski): Tomsk, in Tomsk",
+      "Ирла́ндия, в Ирла́ндии (Irlándiya, v Irlándii): Ireland, in Ireland",
+      "Росси́я, в Росси́и (Rassíya, v Rassíi): Russia, in Russia",
+      "я живу́ (ya zhyvú): I live",
+      "вы живёте (vy zhyvyóti): you live (polite)"
+     ],
+     "traps": "Leaving the noun unchanged after в. Using в for every in and at (в ку́хне is also heard, but на ку́хне is the safe choice; на рабо́те, на вокза́ле only with на). Writing Ирла́ндие. Declining кафе́ and метро́."
+    }
+   ],
+   "story": "On the note there are more words, small and pale: «Всё в саду́.» Everything is in the garden. But which garden, and where? Here in town there is a botanical garden, and Emma's new job is there. On her first morning she looks: the key is here, the note is here, but the doors have no number 7. In the office, on the wall on the left, there is an old photo. A young woman stands in the garden; under the photo is one letter: Л.",
+   "texts": [
+    "A message from Vera saying where things are in the flat and in the house",
+    "Where do we live? Four people in four towns, one line of home each (short profiles)"
+   ],
+   "dictation": "Where sentences with в and на; hearing the unstressed е ending and voicing in в (f before к, п, т, с).",
+   "translate": "Emma's first day: where the garden, the office and the photo are.",
+   "scene": "Reception at the botanical garden, you ask where the office and Ivan Sergeyevich are. Вы.",
+   "writing": [
+    "Describe your room or kitchen in seven lines: what is where.",
+    "Send a short message to a friend: where you are, where you live, what is nearby."
+   ],
+   "recycle": "Possessives, gender with он, она́, оно́, jobs, Э́то questions."
+  },
+  {
+   "id": "a1-04",
+   "title": "What do you do?",
+   "goal": "Talk about what you do, what you know and which languages you speak.",
+   "canDo": [
+    "use the present of the two main verb patterns",
+    "say what languages you speak and how well",
+    "talk about more than one thing",
+    "ask what someone is doing and what they are talking about"
+   ],
+   "lessons": [
+    {
+     "id": "a1-04-l1",
+     "title": "I work, you work",
+     "teaches": "Present tense, first pattern: рабо́таю, рабо́таешь, рабо́тает, рабо́таем, рабо́таете, рабо́тают; the same for знать, чита́ть, де́лать, понима́ть, отдыха́ть, гуля́ть. жить: живу́, живёшь, живёт, живём, живёте, живу́т. One Russian present covers work, am working, do work. Questions by voice: Вы рабо́таете? Negative with не. Objects only as что, э́то, всё for now.",
+     "words": [
+      "рабо́тать (rabótatʹ): to work",
+      "знать (znatʹ): to know",
+      "чита́ть (chitátʹ): to read",
+      "де́лать (délatʹ): to do, make",
+      "понима́ть (panimátʹ): to understand",
+      "отдыха́ть (addykhátʹ): to rest",
+      "гуля́ть (gulyátʹ): to go for a walk",
+      "жить (zhytʹ): to live",
+      "что вы де́лаете? (shto vy délayiti?): what do you do, what are you doing?",
+      "всё (fsyo): everything",
+      "сейча́с (sichás): now",
+      "обы́чно (abýchna): usually",
+      "мно́го (mnóga): a lot"
+     ],
+     "traps": "Looking for am and do: я рабо́таю, never я есть рабо́таю. Double meaning of знать: to know a fact, not to be able. Stress: рабо́таю like рабо́тать, but живу́, живёт."
+    },
+    {
+     "id": "a1-04-l2",
+     "title": "I speak a little Russian",
+     "teaches": "Present, second pattern: говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т; смотре́ть (смотрю́, смо́тришь, смо́трят), учи́ть and слы́шать only as glossed items. писа́ть (пишу́, пи́шешь, пи́шут) as a first pattern verb with a changed stem. по-ру́сски, по-англи́йски, по-ирла́ндски with говори́ть, чита́ть, понима́ть; хорошо́, пло́хо, немно́го, бы́стро, ме́дленно. о + prepositional: о чём, о ком, о Ве́ре, о рабо́те, об Э́мме.",
+     "words": [
+      "говори́ть (gavarítʹ): to speak, say",
+      "смотре́ть (smatrétʹ): to watch, look",
+      "писа́ть (pisátʹ): to write",
+      "ду́мать (dúmatʹ): to think",
+      "по-ру́сски (pa-rússki): in Russian",
+      "по-англи́йски (pa-anglíyski): in English",
+      "немно́го (nimnóga): a little",
+      "по-ирла́ндски (pa-irlántski): in Irish",
+      "пло́хо (plókha): badly",
+      "бы́стро (býstra): fast",
+      "ме́дленно (médlinna): slowly",
+      "о, об (o, ob): about",
+      "почему́ (pachimú): why",
+      "потому́ что (patamú shto): because"
+     ],
+     "traps": "Saying Я говорю́ ру́сский: it is по-ру́сски with no word for language. Mixing ешь and ишь. о becomes об before а, э, и, о, у. Saying что for both what and about what."
+    },
+    {
+     "id": "a1-04-l3",
+     "title": "More than one",
+     "teaches": "Nominative plural: ы after hard consonants and а (столы́, ко́мнаты), и after г к х ж ш щ ч, ь, й, я (кни́ги, ключи́, две́ри, ку́хни), а or я for neuter (о́кна, моря́). Frequent irregulars: лю́ди, де́ти, друзья́, бра́тья, дома́, города́, сёстры. Мои́, твои́, на́ши, ва́ши, э́то stays: Э́то мои́ кни́ги. Only plural: часы́, очки́, де́ньги, роди́тели.",
+     "words": [
+      "столы́ (stalý): tables",
+      "ко́мнаты (kómnaty): rooms",
+      "кни́ги (knígi): books",
+      "ключи́ (klyuchí): keys",
+      "о́кна (ókna): windows",
+      "цветы́ (tsvitý): flowers",
+      "дома́ (damá): houses",
+      "города́ (garadá): towns",
+      "лю́ди (lyúdi): people",
+      "де́ти (déti): children",
+      "друзья́ (druzyá): friends",
+      "сёстры (syóstry): sisters",
+      "часы́ (chisý): watch, clock",
+      "де́ньги (dénʹgi): money"
+     ],
+     "traps": "Writing кни́гы or ключы́. Expecting э́то to become plural in Э́то кни́ги. Treating часы́ and де́ньги as singular. Stress that jumps: окно́, о́кна; дом, дома́; стол, столы́."
+    }
+   ],
+   "story": "Emma works in the garden now. Ivan Sergeyevich works there too; he knows everything about flowers but speaks little. Emma speaks Russian slowly and he waits. She reads the labels, he writes the numbers. She asks about the photo: who is the woman? He doesn't answer. Then Emma shows him the key. He stops, looks at the key, and says only: where is it from? (gloss) And he goes back to the flowers. He knows. Why does he not say?",
+   "texts": [
+    "The week at the botanical garden: who does what (staff notice)",
+    "A profile on a language exchange page: languages, work, free time"
+   ],
+   "dictation": "Present verbs in both patterns; hearing endings ет and ут, ит and ят.",
+   "translate": "What Emma and Vera do in an ordinary evening.",
+   "scene": "Tea break at the garden with a new colleague who asks what you do and which languages you speak. Вы.",
+   "writing": [
+    "Write a profile of yourself: where you live, what you do, which languages you speak and how well.",
+    "Describe an ordinary day of one person in the story in seven sentences."
+   ],
+   "recycle": "Where phrases with в and на, possessives now in the plural, и, а, но."
+  },
+  {
+   "id": "a1-05",
+   "title": "Something to eat",
+   "goal": "Say what you want, like and see, and order in a cafe.",
+   "canDo": [
+    "say what you read, see, want and drink",
+    "say what you like doing",
+    "order politely and pay",
+    "talk about your meals"
+   ],
+   "lessons": [
+    {
+     "id": "a1-05-l1",
+     "title": "What do you see?",
+     "teaches": "The accusative with one job: the thing the action goes to. Only а and я change: а to у, я to ю (кни́гу, ку́хню, Москву́, му́зыку); он nouns for things, оно́ nouns, ь nouns and plurals of things stay as they are (чай, окно́, дверь, цветы́). ви́деть: ви́жу, ви́дишь, ви́дят; слу́шать: слу́шаю. мою́, твою́, на́шу, ва́шу; э́то, что. Women's names change too: Ве́ру, Э́мму, Ни́ну Па́вловну. Men and animals are avoided here (chapter 9).",
+     "words": [
+      "ви́деть (víditʹ): to see",
+      "слу́шать (slúshatʹ): to listen to",
+      "вода́, во́ду (vadá, vódu): water",
+      "ры́ба, ры́бу (rýba, rýbu): fish",
+      "ка́ша, ка́шу (kásha, káshu): porridge",
+      "му́зыка, му́зыку (múzyka, múzyku): music",
+      "газе́та, газе́ту (gazéta, gazétu): newspaper",
+      "запи́ска, запи́ску (zapíska, zapísku): note",
+      "сыр (syr): cheese",
+      "мя́со (myása): meat",
+      "фильм (filʹm): film",
+      "я́блоко (yáblaka): apple",
+      "мою́ (mayú): my (with a she noun, after a verb)"
+     ],
+     "traps": "Leaving кни́га unchanged after чита́ть. Adding у to masculine nouns. слу́шать and смотре́ть take the thing directly, no preposition for to or at (смотре́ть фильм). Word order does not show the object, the ending does."
+    },
+    {
+     "id": "a1-05-l2",
+     "title": "I want, I love, I can",
+     "teaches": "хоте́ть (mixed): хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т. люби́ть: люблю́, лю́бишь, лю́бят. мочь: могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут. All with a thing in the accusative (not мочь) or an infinitive: Я хочу́ чай. Я люблю́ чита́ть. Вы мо́жете говори́ть ме́дленно? Я не хочу́. Мо́жно + infinitive or thing: Мо́жно чай?",
+     "words": [
+      "хоте́ть (khatétʹ): to want",
+      "люби́ть (lyubítʹ): to love, like",
+      "мочь (mochʹ): to be able",
+      "мо́жно (mózhna): may I, one may",
+      "гото́вить (gatóvitʹ): to cook",
+      "за́втрак (záftrak): breakfast",
+      "обе́д (abét): lunch",
+      "у́жин (úzhyn): dinner",
+      "ка́ждый день (kázhdyy denʹ): every day",
+      "всегда́ (fsigdá): always",
+      "никогда́ (nikagdá): never",
+      "вме́сте (vmésti): together",
+      "ещё (yishchó): still, more"
+     ],
+     "traps": "Saying хочу́ пью instead of хочу́ пить. Stress люблю́ but лю́бишь, могу́ but мо́жешь. мочь is ability on the occasion, not knowing how (уме́ть comes at A2). никогда́ needs не as well: я никогда́ не..."
+    },
+    {
+     "id": "a1-05-l3",
+     "title": "In the cafe",
+     "teaches": "есть (eat): ем, ешь, ест, еди́м, еди́те, едя́т; пить: пью, пьёшь, пьёт, пьём, пьёте, пьют. Ordering: Да́йте, пожа́луйста, + accusative; Мо́жно меню́? Мне, пожа́луйста, ко́фе. с молоко́м, без са́хара, с собо́й as chunks. Сэр or де́вушка are not needed: Извини́те. Ещё ча́шку. Счёт, пожа́луйста. Вку́сно! Прия́тного аппети́та.",
+     "words": [
+      "есть (yestʹ): to eat",
+      "пить (pitʹ): to drink",
+      "да́йте, пожа́луйста (dáyti, pazhálsta): give me, please",
+      "мо́жно меню́? (mózhna minyú?): may I see the menu?",
+      "мне, пожа́луйста (mne, pazhálsta): for me, please",
+      "счёт, пожа́луйста (shchot, pazhálsta): the bill, please",
+      "извини́те (izviníti): excuse me, sorry",
+      "ча́шка, ча́шку (cháshka, cháshku): cup",
+      "пиро́г (pirók): pie",
+      "сала́т (salát): salad",
+      "с молоко́м (s malakóm): with milk",
+      "без са́хара (bes sákhara): without sugar",
+      "вку́сно (fkúsna): tasty, it is good",
+      "прия́тного аппети́та (priyátnava appitíta): enjoy your meal"
+     ],
+     "traps": "есть means both to eat and there is: the sentence tells. Saying Я бу́ду име́ть ко́фе or Могу́ я име́ть. Pronouncing счёт letter by letter (it is shchot). Using пожа́луйста only as please."
+    }
+   ],
+   "story": "Lunch at Lev's. Emma wants soup and tea, Vera wants fish, Tima only wants pie. Emma puts the blue teapot on the table; Lev looks underneath, where there is a mark: «Сад». I know this teapot, he says, it lives in this house (gloss). A man at the next table listens: he is Anton, he works here, he is repairing the house. Then Ivan Sergeyevich comes in and orders two cups of tea, as always. He drinks one. Nobody drinks the other.",
+   "texts": [
+    "The menu and today's notice at Lev's cafe",
+    "What I eat: three people on a normal day (short interviews)"
+   ],
+   "dictation": "Ordering and liking; hearing а or у at the end (ры́ба, ры́бу) and the forms of хоте́ть.",
+   "translate": "A lunch for three with different tastes.",
+   "scene": "You order lunch at Lev's cafe, ask for something without sugar, and pay. Вы.",
+   "writing": [
+    "Write what you like and do not like to eat and drink, with two things you like doing.",
+    "Write a short cafe conversation between Emma and Lev."
+   ],
+   "recycle": "Present verbs, plurals, where phrases, whose."
+  },
+  {
+   "id": "a1-06",
+   "title": "What is it like?",
+   "goal": "Describe people, things, places and the weather.",
+   "canDo": [
+    "describe a thing with its colour, size and age",
+    "ask what something is like and choose between two",
+    "talk about the weather and the seasons",
+    "say how something is done"
+   ],
+   "lessons": [
+    {
+     "id": "a1-06-l1",
+     "title": "Big, old, blue",
+     "teaches": "Adjectives agree in gender and number in the nominative: но́вый, но́вая, но́вое, но́вые; stressed ending большо́й, больша́я, большо́е, больши́е; after г к х ж ш write и (ма́ленький, ру́сский, хоро́шие), soft си́ний, си́няя, си́нее, си́ние as one word learned whole. Adjective before the noun or after with no verb: Э́то но́вый дом. Дом но́вый. Како́й? кака́я? како́е? каки́е? The other cases of adjectives wait for A2.",
+     "words": [
+      "но́вый (nóvyy): new",
+      "ста́рый (stáryy): old (things, people)",
+      "большо́й (balʹshóy): big",
+      "ма́ленький (málinʹkiy): small",
+      "хоро́ший (kharóshyy): good",
+      "плохо́й (plakhóy): bad",
+      "краси́вый (krasívyy): beautiful",
+      "интере́сный (intirésnyy): interesting",
+      "молодо́й (maladóy): young",
+      "си́ний (síniy): dark blue",
+      "бе́лый (bélyy): white",
+      "чёрный (chórnyy): black",
+      "кра́сный (krásnyy): red",
+      "како́й (kakóy): what kind of, which"
+     ],
+     "traps": "Saying но́вый кни́га. Writing ма́ленькый or хоро́шое (it is хоро́шее). Two blues: си́ний dark, голубо́й light. Using како́й where что is meant."
+    },
+    {
+     "id": "a1-06-l2",
+     "title": "This one or that one",
+     "teaches": "э́тот, э́та, э́то, э́ти with a noun against Э́то alone: Э́то дом (this is a house) and э́тот дом (this house). тот, та, то, те for the other one. Э́та дверь ста́рая, а та но́вая. Како́й чай вы хоти́те? Э́тот и́ли тот? о́чень, совсе́м не, сли́шком, доста́точно not yet: only о́чень, не о́чень, сли́шком. Only masculine things, neuter and plural after verbs (same form as nominative); э́ту кни́гу, ту кни́гу as the one new form.",
+     "words": [
+      "э́тот, э́та, э́то (état, éta, éta): this (with a noun)",
+      "тот, та, то (tot, ta, to): that",
+      "э́ти (éti): these",
+      "те (te): those",
+      "и́ли (íli): or",
+      "о́чень (óchinʹ): very",
+      "сли́шком (slíshkam): too",
+      "друго́й (drugóy): another, different",
+      "цвет (tsvet): colour",
+      "зелёный (zilyónyy): green",
+      "жёлтый (zhóltyy): yellow",
+      "се́рый (séryy): grey",
+      "чемода́н (chimadán): suitcase",
+      "пла́тье (plátye): dress"
+     ],
+     "traps": "Mixing Э́то ста́рый дом with Э́тот дом ста́рый. Using э́то with every noun. Confusing цвет (colour, цвета́) with цвето́к (flower, цветы́)."
+    },
+    {
+     "id": "a1-06-l3",
+     "title": "Cold today",
+     "teaches": "Weather with no subject: хо́лодно, тепло́, жа́рко, темно́, светло́. Сего́дня хо́лодно. На у́лице тепло́. Идёт снег, идёт дождь as chunks. Сейча́с зима́; зимо́й, весно́й, ле́том, о́сенью and у́тром, днём, ве́чером, но́чью as ready adverbs. Adverb against adjective: хоро́ший, хорошо́; бы́стрый, бы́стро; Она́ хорошо́ говори́т, э́то хоро́ший чай.",
+     "words": [
+      "пого́да (pagóda): weather",
+      "сего́дня (sivódnya): today",
+      "хо́лодно (khóladna): it is cold",
+      "тепло́ (tipló): it is warm",
+      "жа́рко (zhárka): it is hot",
+      "темно́ (timnó): it is dark",
+      "идёт снег (idyót snek): it is snowing",
+      "идёт дождь (idyót doshtʹ): it is raining",
+      "со́лнце (sóntse): sun",
+      "зимо́й (zimóy): in winter",
+      "весно́й (visnóy): in spring",
+      "ле́том (létam): in summer",
+      "о́сенью (ósinyu): in autumn",
+      "ве́чером (véchiram): in the evening"
+     ],
+     "traps": "Saying Э́то хо́лодно for it is cold. Using хоро́ший with a verb (говори́т хоро́ший). в зиме́ for in winter. Saying the г in сего́дня as g (it is sivódnya)."
+    }
+   ],
+   "story": "The first snow, and it is cold in the old house. Anton shows Emma and Vera a little door under the stairs: it is old, small and very strange. Behind it there is a dark cupboard and a big blue suitcase. Inside: a white dress, a book about flowers, and a postcard with a blue flower. The flower on the postcard and the flower in the garden photo are the same (gloss). Who is the suitcase for? It is not locked. It is waiting.",
+   "texts": [
+    "A small advert: room to rent in a wooden house (description)",
+    "Four seasons in Tomsk, as Vera writes to a friend"
+   ],
+   "dictation": "Adjective endings in all genders; weather lines; хорошо́ against хоро́ший.",
+   "translate": "The suitcase under the stairs and what is in it.",
+   "scene": "A shop for old things on the corner; you choose between two lamps and describe what you want. Вы.",
+   "writing": [
+    "Describe your home or a room: size, age, colours, what you like in it.",
+    "Write a weather message from where you are, with one line about another season."
+   ],
+   "recycle": "Accusative with хоте́ть and ви́деть, plurals, prepositional, possessives."
+  },
+  {
+   "id": "a1-07",
+   "title": "Have and have not",
+   "goal": "Say what you have and lack, where people are from, and whose things are.",
+   "canDo": [
+    "say what you and other people have",
+    "say what is missing or not there",
+    "say where someone or something is from",
+    "link two nouns with of"
+   ],
+   "lessons": [
+    {
+     "id": "a1-07-l1",
+     "title": "I have",
+     "teaches": "У меня́ есть + nominative: у меня́, у тебя́, у него́, у неё, у нас, у вас, у них (н after у). есть when the news is that you have it; dropped when the thing is known and the news is what kind (У неё но́вая кварти́ра). Questions: У вас есть ключ? Да, есть. Illness and family: У меня́ боли́т голова́ as a chunk; У меня́ два бра́та waits for chapter 8.",
+     "words": [
+      "у меня́ есть (u minyá yestʹ): I have",
+      "у тебя́ есть (u tibyá yestʹ): you have (friend)",
+      "у него́ есть (u nivó yestʹ): he has",
+      "у неё есть (u niyó yestʹ): she has",
+      "у нас есть (u nas yestʹ): we have",
+      "у вас есть (u vas yestʹ): you have (polite)",
+      "у них есть (u nikh yestʹ): they have",
+      "вре́мя (vrémya): time",
+      "биле́т (bilét): ticket",
+      "телефо́н (tilifón): phone",
+      "а́дрес (ádris): address",
+      "фами́лия (famíliya): surname",
+      "голова́ (galavá): head",
+      "у меня́ боли́т голова́ (u minyá balít galavá): I have a headache"
+     ],
+     "traps": "Using име́ть. Saying у его́ instead of у него́. Saying Я есть for I have. Keeping есть in У неё есть краси́вые глаза́, where Russian leaves it out."
+    },
+    {
+     "id": "a1-07-l2",
+     "title": "There is none",
+     "teaches": "The genitive, first job: what is not there. нет + genitive singular: masculine and neuter а or я (нет ключа́, нет окна́, нет а́дреса, нет ча́я), feminine ы or и (нет воды́, нет кни́ги, нет ку́хни, нет две́ри). нет вре́мени as one word. Нет меня́, тебя́, его́, её, нас, вас, их: Её нет до́ма. Spelling rule after г к х ж ш щ ч again. Adjectives are kept out; моего́ and моей only as glossed chunks.",
+     "words": [
+      "нет (net): there is no, I have no (with the genitive)",
+      "нет ключа́ (net klyuchá): there is no key",
+      "нет а́дреса (net ádrisa): there is no address",
+      "нет воды́ (net vadý): there is no water",
+      "нет телефо́на (net tilifóna): there is no phone",
+      "нет вре́мени (net vrémini): there is no time",
+      "нет рабо́ты (net rabóty): there is no work",
+      "её нет до́ма (yiyó net dóma): she is not at home",
+      "пробле́ма (prabléma): problem",
+      "молоко́ (malakó): milk",
+      "ма́рка (márka): postage stamp",
+      "откры́тка (atkrýtka): postcard",
+      "уже́ (uzhé): already",
+      "ещё нет (yishchó net): not yet"
+     ],
+     "traps": "У меня́ не есть for I do not have. Leaving the noun in the nominative after нет. Using не where нет is needed. Forgetting that in нет Ве́ры the verb part does not change for who is missing."
+    },
+    {
+     "id": "a1-07-l3",
+     "title": "From, of, at someone's",
+     "teaches": "Second job, with prepositions: из out of, from (из То́мска, из Ирла́ндии, из шко́лы), от from a person (письмо́ от Ве́ры), до as far as, без without, для for, у at someone's place or owned by (у Ве́ры, у Ни́ны Па́вловны, У Анто́на есть чемода́н). Third job, of: день рожде́ния, окно́ ку́хни, дом Ве́ры, а́дрес кафе́. Отку́да вы? Я из Ду́блина. Same endings as after нет.",
+     "words": [
+      "отку́да (atkúda): where from",
+      "из (iz): from, out of",
+      "от (ot): from (a person)",
+      "без (bez): without",
+      "для (dlya): for",
+      "до (do): until, as far as",
+      "у Ве́ры (u Véry): at Vera's, Vera has",
+      "день рожде́ния (denʹ razhdéniya): birthday",
+      "письмо́ (pisʹmó): letter",
+      "и́мя (ímya): first name",
+      "центр го́рода (tsentr górada): town centre",
+      "страна́ (straná): country",
+      "Омск (Omsk): Omsk",
+      "из О́мска (iz Ómska): from Omsk"
+     ],
+     "traps": "Saying от То́мска for from Tomsk. Using 's word order: Ве́ры дом instead of дом Ве́ры. Forgetting that приве́т от... needs a genitive name. для is for a person or a purpose, not for a length of time."
+    }
+   ],
+   "story": "The postcard has no address, no surname and only half a stamp mark: «...омск». From Tomsk, says Vera. Lyudmila at the library has a good lamp and good eyes; her name begins with Л too, but it is not her postcard. She reads the text: «У меня́ тут нет телефо́на. А у тебя́ есть ключ?» It is from Л. to И. Then Tima says a thing nobody has noticed (gloss): in front of омск there is no room for a Т. The postcard isn't from Tomsk. It is from Omsk.",
+   "texts": [
+    "Lost and found board at the library (notices: what is there, whose, what is missing)",
+    "A birthday message and a short note from a friend in another town"
+   ],
+   "dictation": "Have and have not; hearing а and ы endings after нет, из and from phrases.",
+   "translate": "What is in the suitcase and what is not.",
+   "scene": "The library desk: you ask Lyudmila for help with an old postcard and say what you have and what is missing. Вы.",
+   "writing": [
+    "Write what you have and do not have in your bag, your kitchen or your town.",
+    "Write a postcard: where you are from, where you are, what is there and what is not."
+   ],
+   "recycle": "Adjectives with у неё..., prepositional, accusative, weather for the postcard."
+  },
+  {
+   "id": "a1-08",
+   "title": "How many, what time",
+   "goal": "Count, shop, tell the time and make an arrangement.",
+   "canDo": [
+    "count to a thousand",
+    "ask for prices and quantities",
+    "ask and say the time and the day",
+    "arrange when to meet"
+   ],
+   "lessons": [
+    {
+     "id": "a1-08-l1",
+     "title": "One, two, five",
+     "teaches": "Numbers 0 to 100 then 200, 300, 500, 1000 as needed. After 1 nominative singular (оди́н ключ, одна́ кни́га, одно́ окно́); after 2, 3, 4 genitive singular (два ключа́, две кни́ги, три окна́); after 5 to 20 the genitive plural, at A1 only of these counted words: рубле́й, часо́в, мину́т, дней, лет, челове́к, ключе́й, книг, киломе́тров. 21, 22, 25 follow the last word. Ско́лько? мно́го with the same short list. The whole genitive plural is for A2.",
+     "words": [
+      "оди́н, одна́, одно́ (adín, adná, adnó): one",
+      "два, две (dva, dve): two",
+      "три (tri): three",
+      "четы́ре (chitýri): four",
+      "пять (pyatʹ): five",
+      "семь (semʹ): seven",
+      "де́сять (désitʹ): ten",
+      "два́дцать (dváttsatʹ): twenty",
+      "со́рок (sórak): forty",
+      "пятьдеся́т (pidʹdisyát): fifty",
+      "сто (sto): a hundred",
+      "ско́лько (skólʹka): how many, how much",
+      "два ключа́ (dva klyuchá): two keys",
+      "пять ключе́й (pyatʹ klyuchéy): five keys"
+     ],
+     "traps": "Plural after 2, 3, 4 (два столы́). Forgetting две with she nouns. Saying со́рок as a made up ten. Spelling ь in the middle of пятьдеся́т and at the end of пять, два́дцать. Counting people with лю́ди: пять челове́к, два челове́ка."
+    },
+    {
+     "id": "a1-08-l2",
+     "title": "What time?",
+     "teaches": "Кото́рый час? Ско́лько вре́мени? Час, два часа́, пять часо́в; half past as digits, два три́дцать; полови́на тре́тьего waits for A2; де́сять мину́т as digits. Когда́? Во ско́лько? в час, в два часа́, в семь часо́в. утра́, ве́чера, дня as chunks. Days with в and the accusative: в понеде́льник, во вто́рник, в сре́ду, в четве́рг, в пя́тницу, в суббо́ту, в воскресе́нье. с... до... with digits. Дава́йте в пять.",
+     "words": [
+      "когда́ (kagdá): when",
+      "час, часа́, часо́в (chas, chisá, chisóf): hour, o'clock",
+      "мину́та, мину́ты, мину́т (minúta, minúty, minút): minute",
+      "во ско́лько? (va skólʹka?): at what time?",
+      "в семь часо́в (f semʹ chisóf): at seven o'clock",
+      "понеде́льник (panidélʹnik): Monday",
+      "вто́рник (ftórnik): Tuesday",
+      "среда́, в сре́ду (sridá, f srédu): Wednesday, on Wednesday",
+      "четве́рг (chitvérk): Thursday",
+      "пя́тница, в пя́тницу (pyátnitsa, f pyátnitsu): Friday, on Friday",
+      "суббо́та, в суббо́ту (subbóta, f subbótu): Saturday, on Saturday",
+      "воскресе́нье (vaskrisénye): Sunday",
+      "за́втра (záftra): tomorrow",
+      "дава́йте в пять (daváyti f pyatʹ): let's say five"
+     ],
+     "traps": "на понеде́льник for on Monday. Forgetting the accusative in в сре́ду, в суббо́ту. Days with a capital letter. Saying в семь часа́. во before вто́рник."
+    },
+    {
+     "id": "a1-08-l3",
+     "title": "At the market",
+     "teaches": "Ско́лько сто́ит? Ско́лько сто́ят? Prices with рубль, рубля́, рубле́й. килогра́мм, литр, буты́лка, кусо́к + genitive: литр молока́, кусо́к сы́ра, буты́лка воды́, полкило́ as a chunk. Да́йте, пожа́луйста. Э́то всё. Мо́жно ка́ртой? as a chunk. до́рого, дёшево. Покупа́ть: покупа́ю with the accusative.",
+     "words": [
+      "ско́лько сто́ит? (skólʹka stóit?): how much is it?",
+      "рубль, рубля́, рубле́й (rublʹ, rublyá, rubléy): rouble",
+      "килогра́мм (kilagrámm): kilo",
+      "литр молока́ (litr malaká): a litre of milk",
+      "кусо́к сы́ра (kusók sýra): a piece of cheese",
+      "буты́лка воды́ (butýlka vadý): a bottle of water",
+      "до́рого (dóraga): expensive, it is expensive",
+      "дёшево (dyóshyva): cheap, it is cheap",
+      "магази́н (magazín): shop",
+      "ры́нок, на ры́нке (rýnak, na rýnki): market, at the market",
+      "мо́жно ка́ртой? (mózhna kártay?): can I pay by card?",
+      "покупа́ть (pakupátʹ): to buy",
+      "карто́шка (kartóshka): potatoes",
+      "э́то всё (éta fsyo): that is all"
+     ],
+     "traps": "Ско́лько сто́ит with several things (сто́ят). Plural potatoes: карто́шка is one she noun. Saying в ры́нке. Nominative after литр. Reading a price ending in 1, 2 or 5 with the same form of rouble."
+    }
+   ],
+   "story": "What has a number 7? Emma and Tima go through the town with a list: mailbox 7, tram 7 (gloss), locker 7 at the station. The locker costs two hundred roubles and holds one ski and five apples: not theirs. The market shuts at four, the garden at six. On Friday Emma stays late. At seven o'clock it is dark, the garden is closed, nobody is at work. But in the old greenhouse, (gloss) where there are twelve drawers and no heating, there is a light.",
+   "texts": [
+    "Opening hours and prices at the botanical garden (notice)",
+    "Vera's shopping list and her messages with Nina Pavlovna about Saturday's dinner"
+   ],
+   "dictation": "Numbers, prices, times and days; hearing рубль, рубля́, рубле́й.",
+   "translate": "A morning at the market with a list and a budget.",
+   "scene": "The market stall, you buy four things, ask prices and change your mind once. Вы.",
+   "writing": [
+    "Write a shopping list with amounts and a message asking a friend to meet at a time and on a day.",
+    "Write your week: what you do on which day and at what time, seven sentences."
+   ],
+   "recycle": "Genitive after нет, accusative, adjectives in prices and goods, present verbs."
+  },
+  {
+   "id": "a1-09",
+   "title": "Yesterday",
+   "goal": "Say what happened, what you were doing and what you finished, and whom you saw.",
+   "canDo": [
+    "talk about the past",
+    "tell the difference between doing something and getting it done",
+    "say whom you know, saw and waited for",
+    "ask what happened"
+   ],
+   "lessons": [
+    {
+     "id": "a1-09-l1",
+     "title": "What did you do?",
+     "teaches": "Past tense from the infinitive: drop ть, add л, ла, ло, ли: он рабо́тал, она́ рабо́тала, оно́ рабо́тало, они́ рабо́тали. Agrees with the subject's gender, so a woman says я была́, a man я был. быть: был, была́, бы́ло, бы́ли (не был, не была́). есть ел, е́ла; мочь мог, могла́; идти́ not yet. У меня́ был ключ, у меня́ была́ кни́га; не́ было + genitive (said as one word, stress on не). вчера́, неда́вно, давно́, пото́м, снача́ла.",
+     "words": [
+      "вчера́ (fchirá): yesterday",
+      "был, была́, бы́ло, бы́ли (byl, bylá, býla, býli): was, were",
+      "рабо́тал, рабо́тала (rabótal, rabótala): worked",
+      "жил, жила́ (zhyl, zhylá): lived",
+      "ви́дел, ви́дела (vídil, vídila): saw",
+      "пото́м (patóm): then, afterwards",
+      "снача́ла (snachála): first, at first",
+      "неда́вно (nidávna): recently",
+      "давно́ (davnó): long ago",
+      "не́ было (né byla): there was no, there were no",
+      "мно́го лет наза́д (mnóga let nazát): many years ago",
+      "неде́ля (nidélya): week",
+      "ве́чер (véchir): evening"
+     ],
+     "traps": "Adding a word for have or did. A woman using был. Stress была́, жила́, but бы́ло, жи́ли. вы takes ли even for one person: Вы бы́ли. У меня́ не́ было вре́мени, not не был."
+    },
+    {
+     "id": "a1-09-l2",
+     "title": "Doing and done",
+     "teaches": "First look at aspect, two columns. Imperfective: the action itself, going on, repeated, or simply named (Я чита́л кни́гу). Perfective: one finished result (Я прочита́л кни́гу). Pairs side by side: чита́ть прочита́ть, писа́ть написа́ть, де́лать сде́лать, смотре́ть посмотре́ть, покупа́ть купи́ть, говори́ть сказа́ть, открыва́ть откры́ть. Signals: до́лго, ча́сто, весь день with the first; уже́, наконе́ц, вдруг with the second. Что вы де́лали? asks for the action, Вы прочита́ли? asks for the result. Only past here; perfectives have no present.",
+     "words": [
+      "прочита́ть (prachitátʹ): to read (to the end)",
+      "написа́ть (napisátʹ): to write (finish)",
+      "сде́лать (zdélatʹ): to do (get done)",
+      "посмотре́ть (pasmatrétʹ): to have a look",
+      "купи́ть (kupítʹ): to buy (once, done)",
+      "сказа́ть (skazátʹ): to say, tell (once)",
+      "откры́ть (atkrýtʹ): to open (done)",
+      "найти́, нашёл, нашла́ (naytí, nashól, nashlá): to find, found",
+      "до́лго (dólga): for a long time",
+      "ча́сто (chásta): often",
+      "весь день (vesʹ denʹ): all day",
+      "вчера́ ве́чером (fchirá véchiram): yesterday evening",
+      "наконе́ц (nakanéts): at last"
+     ],
+     "traps": "Taking perfective for English perfect: have read can be either. Using the perfective with до́лго or ча́сто. Answering Что ты де́лал? with a result. Trying to make a present from прочита́ть."
+    },
+    {
+     "id": "a1-09-l3",
+     "title": "Whom did you see?",
+     "teaches": "Accusative of living he nouns equals the genitive: ви́дел Анто́на, Льва, Ива́на Серге́евича, бра́та, врача́, Ке́кса; she nouns as in chapter 5 (Ве́ру). Кого́? against Что? Pronouns: меня́, тебя́, его́, её, нас, вас, их (same forms as chapter 7, no н without a preposition). знать, ждать (жду, ждёшь, ждут), люби́ть, спра́шивать спроси́ть with a person. Explains Меня́ зову́т at last: they call me.",
+     "words": [
+      "кого́ (kavó): whom",
+      "меня́ (minyá): me",
+      "тебя́ (tibyá): you (friend)",
+      "его́ (yivó): him",
+      "её (yiyó): her",
+      "нас (nas): us",
+      "вас (vas): you (polite)",
+      "их (ikh): them",
+      "ждать (zhdatʹ): to wait for",
+      "спроси́ть (sprasítʹ): to ask (once)",
+      "друг, дру́га (druk, drúga): friend",
+      "челове́к, челове́ка (chilavék, chilavéka): person, man",
+      "же́нщина, же́нщину (zhénshchina, zhénshchinu): woman",
+      "вдруг (vdruk): suddenly"
+     ],
+     "traps": "я ви́дел Анто́н. Changing things as if alive (ви́дел стола́). ждать with a preposition for for. у него́ but ви́жу его́. Mixing Кто э́то? with Кого́ вы ви́дели?"
+    }
+   ],
+   "story": "On Saturday Emma tells Vera everything. Yesterday evening she saw Ivan Sergeyevich in the old greenhouse. First he stood for a long time, then he watered a blue flower and said one word: Ли́да. Emma heard it. He did not see her. Nina Pavlovna put down her cup. Many years ago, before she came, a young woman lived in flat 3, she says; everybody loved her, and one day she was not there. And the old greenhouse? There was a cupboard there with twelve drawers. Each one had a number.",
+   "texts": [
+    "A page from Emma's diary: what she did on Friday",
+    "An interview with Lyudmila about the old garden for the library newsletter"
+   ],
+   "dictation": "Past tense endings, gender of I, and finished against unfinished.",
+   "translate": "What Emma saw in the garden.",
+   "scene": "Nina Pavlovna's kitchen: you tell her what you saw yesterday and answer her questions. Вы.",
+   "writing": [
+    "Write what you did yesterday from morning to evening, at least ten sentences, with two things you finished.",
+    "Write about a person you met recently: where you were, whom you saw, what you said."
+   ],
+   "recycle": "Times and days, genitive with не́ было, prepositional, adverbs."
+  },
+  {
+   "id": "a1-10",
+   "title": "Going places",
+   "goal": "Say where you are going, how you get there and where you have been, and follow directions.",
+   "canDo": [
+    "say where you are going now, on foot or by transport",
+    "say where you go regularly and where you went",
+    "ask for and follow directions",
+    "tell the difference between where, where to and where from"
+   ],
+   "lessons": [
+    {
+     "id": "a1-10-l1",
+     "title": "On my way",
+     "teaches": "Куда́? against Где?: в and на + accusative for where to (в сад, на рабо́ту, в Москву́, на вокза́л), + prepositional for where. идти́ on foot: иду́, идёшь, идёт, идём, идёте, иду́т; е́хать by transport: е́ду, е́дешь, е́дет, е́дем, е́дете, е́дут. One direction, under way or arranged: Куда́ ты идёшь? Я иду́ домо́й. За́втра мы е́дем в Омск. на авто́бусе, на трамва́е, на по́езде, на маши́не, пешко́м. домо́й, сюда́, туда́.",
+     "words": [
+      "куда́ (kudá): where to",
+      "идти́, иду́, идёшь (ittí, idú, idyóshʹ): to go on foot (one way)",
+      "е́хать, е́ду, е́дешь (yékhatʹ, yédu, yédishʹ): to go by transport (one way)",
+      "домо́й (damóy): home (direction)",
+      "сюда́ (syudá): here (direction)",
+      "туда́ (tudá): there (direction)",
+      "пешко́м (pishkóm): on foot",
+      "трамва́й, на трамва́е (tramváy, na tramváye): tram, by tram",
+      "авто́бус, на авто́бусе (aftóbus, na aftóbusi): bus, by bus",
+      "по́езд, на по́езде (póyist, na póyizdi): train, by train",
+      "маши́на, на маши́не (mashýna, na mashýni): car, by car",
+      "остано́вка (astanófka): stop",
+      "на вокза́л (na vagzál): to the station",
+      "в центр (f tsentr): to the centre"
+     ],
+     "traps": "One verb for both walking and riding. Где ты идёшь? до́ма with motion (домо́й) and домо́й with living (до́ма). Saying идти́ на авто́бусе. The stress and spelling е́ду (go) against ем, еда́."
+    },
+    {
+     "id": "a1-10-l2",
+     "title": "Back and forth",
+     "teaches": "ходи́ть: хожу́, хо́дишь, хо́дят and е́здить: е́зжу, е́здишь, е́здят: habit (ка́ждый день, по суббо́там as a chunk) and no single direction. Past round trip: Вчера́ я ходи́л в теа́тр, она́ е́здила в Омск = was there and came back; the same as был, была́ + prepositional. Was on the way: шёл, шла, шли; е́хал, е́хала when something happened. Motion room: the one way and round trip pairs side by side.",
+     "words": [
+      "ходи́ть, хожу́, хо́дишь (khadítʹ, khazhú, khódishʹ): to go on foot (often, there and back)",
+      "е́здить, е́зжу, е́здишь (yézditʹ, yézzhu, yézdishʹ): to go by transport (often, there and back)",
+      "ходи́л, ходи́ла (khadíl, khadíla): went (and came back)",
+      "шёл, шла, шли (shol, shla, shli): was walking",
+      "е́хал, е́хала (yékhal, yékhala): was travelling",
+      "теа́тр (tiátr): theatre",
+      "музе́й (muzéy): museum",
+      "библиоте́ка (bibliatéka): library",
+      "шко́ла (shkóla): school",
+      "бассе́йн (basséyn): swimming pool",
+      "иногда́ (inagdá): sometimes",
+      "раз в неде́лю (ras v nidélyu): once a week",
+      "ско́ро (skóra): soon"
+     ],
+     "traps": "Using иду́ for a habit. Вчера́ я шёл в теа́тр for a completed visit. Saying хожу́ for a bus trip. Mixing up хожу́ and хочу́."
+    },
+    {
+     "id": "a1-10-l3",
+     "title": "Excuse me, how do I get there?",
+     "teaches": "Скажи́те, пожа́луйста, где...? Как дойти́ до + genitive and Как дое́хать до + genitive as chunks. Imperatives for directions, given as ready forms then the pattern: иди́те, скажи́те, посмотри́те, чита́йте, поезжа́йте (from е́хать); й or и, plus те for вы. пря́мо, напра́во, нале́во (direction) against спра́ва, сле́ва (place). до, от, о́коло + genitive. Ordinal floors and turns only as chunks.",
+     "words": [
+      "скажи́те, пожа́луйста (skazhýti, pazhálsta): tell me, please",
+      "как дойти́ до...? (kak daytí do...?): how do I get to... on foot?",
+      "как дое́хать до...? (kak dayékhatʹ do...?): how do I get to... by transport?",
+      "иди́те (idíti): go (polite)",
+      "посмотри́те (pasmatríti): look (polite)",
+      "пря́мо (pryáma): straight on",
+      "напра́во (napráva): to the right",
+      "нале́во (naléva): to the left",
+      "о́коло (ókala): near",
+      "далеко́ (dalikó): far",
+      "бли́зко (blíska): near, close",
+      "у́гол, на углу́ (úgal, na uglú): corner, on the corner",
+      "пло́щадь (plóshchitʹ): square",
+      "река́ (riká): river"
+     ],
+     "traps": "напра́во (where to) against спра́ва (where). до without the genitive. Translating take the second left word for word. Giving orders to a stranger without пожа́луйста or with ты forms."
+    }
+   ],
+   "story": "On Sunday they all go to the garden: Emma and Tima on foot, Vera and Nina Pavlovna by tram, Anton by car with his tools. (gloss) The path runs straight on, then left, past the river. The old greenhouse isn't locked. Here is the cupboard: one, two, three... seven. Emma tries the key and it turns. Inside there are a notebook, a paper bag of seeds (gloss) and a letter. On the letter is one name: Ива́ну. To Ivan. Nobody opens it. And then they hear someone coming in from the snow.",
+   "texts": [
+    "How to find us: directions to the botanical garden (web page)",
+    "Where do you go every week? Four people and their routes (short interviews)"
+   ],
+   "dictation": "Where, where to and where from; идти́ and е́хать, ходи́ть and е́здить.",
+   "translate": "A Sunday trip through the town to the garden.",
+   "scene": "You are lost near the river and ask a passer-by the way to the botanical garden. Вы.",
+   "writing": [
+    "Write directions from your home or station to a place you like.",
+    "Write about a trip you made: how you went, where you were, what you saw, what you did there."
+   ],
+   "recycle": "Past and finished results, accusative, genitive after до and из, times."
+  },
+  {
+   "id": "a1-11",
+   "title": "To me, to you",
+   "goal": "Say what you like, need and feel, how old you are, and give, tell and help people.",
+   "canDo": [
+    "say what you like and how you feel",
+    "say how old you and others are",
+    "say what you need to do, may do and must not do",
+    "say to whom you give, write, ring or explain something"
+   ],
+   "lessons": [
+    {
+     "id": "a1-11-l1",
+     "title": "It seems cold to me",
+     "teaches": "The dative of persons as the one who feels: мне, тебе́, ему́, ей, нам, вам, им. Мне хо́лодно, ему́ гру́стно, нам интере́сно. нра́виться: Мне нра́вится э́тот сад, Мне нра́вятся цветы́ (the thing liked is the subject), past понра́вился, понра́вилась. Age: Мне два́дцать де́вять лет, ему́ де́вять лет, ей три́дцать четы́ре го́да; Ско́лько вам лет? год, го́да, лет as with numbers in chapter 8. люби́ть for lasting love, нра́виться for liking.",
+     "words": [
+      "мне (mne): to me",
+      "тебе́ (tibé): to you (friend)",
+      "ему́ (yimú): to him",
+      "ей (yey): to her",
+      "нам (nam): to us",
+      "вам (vam): to you (polite)",
+      "им (im): to them",
+      "мне нра́вится (mne nrávitsa): I like",
+      "ско́лько вам лет? (skólʹka vam let?): how old are you?",
+      "год, го́да, лет (got, góda, let): year, years",
+      "гру́стно (grústna): sad, it feels sad",
+      "ве́село (vésila): fun, it feels fun",
+      "интере́сно (intirésna): interesting",
+      "ску́чно (skúshna): boring"
+     ],
+     "traps": "Я нра́влюсь чай. Я холо́дный for I feel cold. Я два́дцать лет or Я име́ю. нра́вится with several things (нра́вятся). ску́чно is said skúshna."
+    },
+    {
+     "id": "a1-11-l2",
+     "title": "To Vera, to Ivan",
+     "teaches": "Dative singular nouns: masculine and neuter у or ю (Ива́ну, бра́ту, Льву, учи́телю), feminine е or и (Ве́ре, ма́ме, до́чери not at A1, Ли́дии). Кому́? дать (past дал, дала́, да́ли), подари́ть, показа́ть, написа́ть, сказа́ть, звони́ть позвони́ть, помога́ть помо́чь (past помо́г, помогла́), отве́тить with the dative; к + dative to a person's place: Я иду́ к Ве́ре. по телефо́ну, по го́роду as chunks. Patronymics: Ни́не Па́вловне, Ива́ну Серге́евичу.",
+     "words": [
+      "кому́ (kamú): to whom",
+      "дать, дал, дала́ (datʹ, dal, dalá): to give",
+      "подари́ть (padarítʹ): to give as a present",
+      "показа́ть (pakazátʹ): to show",
+      "звони́ть, позвони́ть (zvanítʹ, pazvanítʹ): to ring, phone",
+      "помога́ть, помо́чь (pamagátʹ, pamóchʹ): to help",
+      "отве́тить (atvétitʹ): to answer",
+      "к Ве́ре (k Véri): to Vera's place",
+      "Ива́ну (Ivánu): to Ivan",
+      "ма́ме (mámi): to mum",
+      "пода́рок (padárak): present",
+      "но́мер (nómir): number",
+      "по телефо́ну (pa tilifónu): on the phone",
+      "го́лос (gólas): voice"
+     ],
+     "traps": "звони́ть and помога́ть with the accusative as in English. в Ве́ре or у Ве́ры for going to see her. Dative and prepositional look the same for she nouns: the question tells. Stress звони́т, never on the first syllable."
+    },
+    {
+     "id": "a1-11-l3",
+     "title": "Need, may, must not",
+     "teaches": "Мне ну́жно (or на́до) + infinitive; вам мо́жно, нельзя́ + infinitive; ему́ ну́жен ключ, нужна́ ча́шка, ну́жно вре́мя, нужны́ де́ньги (agrees with the thing needed). Past: мне ну́жно бы́ло, мо́жно бы́ло. Infinitive choice: for a single task a perfective (Мне ну́жно позвони́ть), for a habit or a ban an imperfective (Здесь нельзя́ кури́ть): as two model lines, not a rule to recite. до́лжен waits for A2.",
+     "words": [
+      "мне ну́жно (mne núzhna): I need to",
+      "на́до (náda): need to, must",
+      "нельзя́ (nilʹzyá): must not, it is not allowed",
+      "ну́жен, нужна́, ну́жно, нужны́ (núzhyn, nuzhná, núzhna, nuzhný): needed (he, she, it, they)",
+      "кури́ть (kurítʹ): to smoke",
+      "фотографи́ровать (fatagrafíravatʹ): to take photos",
+      "взять (vzyatʹ): to take",
+      "по́мощь (pómashchʹ): help",
+      "сове́т (savét): advice",
+      "пора́ (pará): it is time to",
+      "поня́тно (panyátna): I see, clear",
+      "коне́чно (kanyéshna): of course"
+     ],
+     "traps": "Я ну́жен чай for I need tea (that says the tea needs me). Adding быть in the present. мо́жно with не for a ban: it is нельзя́. коне́чно is said kanyéshna."
+    }
+   ],
+   "story": "It was Ivan Sergeyevich in the doorway. Emma gave him the letter. He did not open it there: he needed to sit down. That evening he came to Vera's; everyone was there. Lida had written to him many years ago, he said, and I never knew. You need to answer, said Nina Pavlovna. To a woman in Omsk? After so many years? Lyudmila found a number. He was afraid (gloss), Tima was not: he rang. A voice said: Алло́? Ivan Sergeyevich took the phone. Ли́да? Э́то Ва́ня.",
+   "texts": [
+    "Garden rules: what you may and must not do (notice)",
+    "Letters to a local advice page: what should I give to whom? (two letters and an answer)"
+   ],
+   "dictation": "Feelings, ages and needs; hearing мне, нам, ей, ему́; к with people.",
+   "translate": "Giving the letter to Ivan Sergeyevich.",
+   "scene": "On the phone with Lyudmila: you explain what you need, for whom, and thank her. Вы.",
+   "writing": [
+    "Write about five presents: to whom, what, and why that person will like it, using what they like and their age.",
+    "Write a message asking a friend for help: what you need to do, what you do not have, by when."
+   ],
+   "recycle": "Genitive with у and для, numbers with лет, past and results, motion with к."
+  },
+  {
+   "id": "a1-12",
+   "title": "Tomorrow, together",
+   "goal": "Make plans, say with whom you do things, and talk about coming and leaving.",
+   "canDo": [
+    "talk about the future in two ways",
+    "say with whom and with what",
+    "say who is arriving and leaving, and when",
+    "invite someone and accept or refuse"
+   ],
+   "lessons": [
+    {
+     "id": "a1-12-l1",
+     "title": "What will you do?",
+     "teaches": "Two futures. Imperfective: бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут + imperfective infinitive for doing (За́втра я бу́ду рабо́тать). Perfective: present endings on a perfective verb for getting done (Я прочита́ю, напишу́, напи́шешь, сде́лаю, куплю́, ку́пишь, скажу́, ска́жешь, позвоню́, позвони́шь, откро́ю, помогу́, помо́жешь). бу́ду alone is will be: За́втра бу́дет хо́лодно. бу́дет + genitive in не бу́дет вре́мени. Когда́ with a future in both halves (English uses a present). е́сли as a glossed word with the same use.",
+     "words": [
+      "бу́ду, бу́дешь, бу́дут (búdu, búdishʹ, búdut): will be, will",
+      "позвоню́, позвони́шь (pazvanyú, pazvaníshʹ): I will ring, you will ring",
+      "напишу́, напи́шешь (napishú, napíshyshʹ): I will write, you will write",
+      "сде́лаю (zdélayu): I will get it done",
+      "куплю́, ку́пишь (kuplyú, kúpishʹ): I will buy, you will buy",
+      "скажу́, ска́жешь (skazhú, skázhyshʹ): I will say, you will say",
+      "помогу́, помо́жешь (pamagú, pamózhyshʹ): I will help, you will help",
+      "е́сли (yésli): if",
+      "послеза́втра (paslizáftra): the day after tomorrow",
+      "че́рез неде́лю (chéris nidélyu): in a week",
+      "план (plan): plan",
+      "обяза́тельно (abizátilʹna): definitely, be sure to"
+     ],
+     "traps": "бу́ду with a perfective (бу́ду сказа́ть). Present after когда́ as in English. Taking куплю́ for a present. Saying Я бу́ду for I am going to without a verb in the right aspect."
+    },
+    {
+     "id": "a1-12-l2",
+     "title": "With whom?",
+     "teaches": "The instrumental with one job: с + instrumental, together with. Masculine and neuter ом, ем (с Анто́ном, с молоко́м, с учи́телем, с му́жем), feminine ой, ей (с Ве́рой, с ма́мой, с Ти́мой), ю after ь (с до́черью at A2). Pronouns: со мной, с тобо́й, с ним, с ней, с на́ми, с ва́ми, с ни́ми; С кем? с днём рожде́ния, с удово́льствием, чай с молоко́м now explained. Мы с Ве́рой = Vera and I. рабо́тать врачо́м and быть бота́ником as two model lines. Other uses wait for A2.",
+     "words": [
+      "с кем (s kem): with whom",
+      "со мной (sa mnoy): with me",
+      "с тобо́й (s tabóy): with you (friend)",
+      "с ним (s nim): with him",
+      "с ней (s ney): with her",
+      "с на́ми (s námi): with us",
+      "с ва́ми (s vámi): with you (polite)",
+      "с Ве́рой (s Véray): with Vera",
+      "с Анто́ном (s Antónam): with Anton",
+      "мы с Ве́рой (my s Véray): Vera and I",
+      "с удово́льствием (s udavólʹstviyim): with pleasure",
+      "с днём рожде́ния (z dnyom razhdéniya): happy birthday",
+      "рабо́тать врачо́м (rabótatʹ vrachóm): to work as a doctor"
+     ],
+     "traps": "с with the nominative. Saying я и Ве́ра where мы с Ве́рой is the natural choice. Using с for by (на авто́бусе, никогда́ с авто́бусом). со before мной and before clusters. ем, not ом, after ж ш щ ч ц when unstressed (с му́жем)."
+    },
+    {
+     "id": "a1-12-l3",
+     "title": "Coming and leaving",
+     "teaches": "Two prefixes. при: arrive, прийти́ приходи́ть on foot, прие́хать приезжа́ть by transport. у: leave, уйти́ уходи́ть, уе́хать уезжа́ть. Past пришёл, пришла́, пришли́; прие́хал; ушёл, ушла́; уе́хал. Future приду́, придёшь; прие́ду, прие́дешь; уе́ду; present for timetables: по́езд прихо́дит в семь. пойти́ and пое́хать as set off: пойдём! Отку́да: из, с (с рабо́ты, с вокза́ла) and от person; куда́: в, на, к. Invitations: Приходи́те! Приезжа́йте! Дава́йте пойдём. Motion room opens with arrive and leave.",
+     "words": [
+      "прийти́, приду́, пришёл (priytí, pridú, prishól): to arrive on foot",
+      "прие́хать, прие́ду, прие́хал (priyékhatʹ, priyédu, priyékhal): to arrive by transport",
+      "уйти́, уйду́, ушёл (uytí, uydú, ushól): to leave on foot",
+      "уе́хать, уе́ду, уе́хал (uyékhatʹ, uyédu, uyékhal): to leave by transport",
+      "пойдём (paydyóm): let's go",
+      "приходи́те в го́сти (prikhadíti v gósti): come and visit us",
+      "приезжа́йте (priyizzháyti): come (from far)",
+      "встре́тить (fstrétitʹ): to meet, pick up",
+      "с вокза́ла (s vagzála): from the station",
+      "с рабо́ты (s rabóty): from work",
+      "го́сти (gósti): guests",
+      "до встре́чи (da fstréchi): see you",
+      "жаль (zhalʹ): it is a pity"
+     ],
+     "traps": "прийти́ for someone who takes a train. в Ве́ру or из Ве́ры: people take к and от. из рабо́ты (с рабо́ты, because it is на рабо́те). Using пришёл for set off (пошёл). Spelling приду́, прийти́, not прийду́."
+    }
+   ],
+   "story": "Lida will come on Saturday; the train from Omsk arrives at seven in the morning. Everyone goes to the station with Ivan Sergeyevich, who is wearing a new coat and says nothing. The train comes, and a small woman with a blue suitcase gets down. For a while they simply stand. Later, at Vera's, they drink tea from the blue teapot and Lida tells them what she planted. Will it flower? It will, says Ivan, in spring. When Lida leaves the table, Emma finds something in her cup: a tiny key with the number 8.",
+   "texts": [
+    "An invitation and three answers: yes, no, perhaps (messages)",
+    "A timetable and a plan for the weekend with guests (notes)"
+   ],
+   "dictation": "Plans and company; the two futures, с кем, and arrivals at the station.",
+   "translate": "Everyone's plans for Saturday.",
+   "scene": "You invite Anton to Saturday's tea, agree on time and who comes with whom, and offer to meet him. Ты.",
+   "writing": [
+    "Write an invitation for a weekend: the plan, with whom, when people arrive and leave.",
+    "Write a letter to Lida after her visit: what you did together, what you liked, what you will do when she comes again."
+   ],
+   "recycle": "All six cases in their first jobs, past and finished results, motion, times, feelings and needs."
+  }
+ ],
+ "rooms": {
+  "cases": "The table room opens one column at a time: nominative 1, prepositional 3, accusative of things 5, genitive 7, numbers 8, accusative of living things 9, dative 11, instrumental 12. Columns not yet taught stay closed. Singular only; nominative plural opens in 4, the other plurals at A2.",
+  "aspect": "Opens in 9 with seven pairs in the past. In 11 pairs after ну́жно, нельзя́. In 12 the two futures side by side. Never more than three new pairs in one lesson set.",
+  "motion": "Opens in 10 with two columns, one way (идти́, е́хать) and there and back (ходи́ть, е́здить). In 12 adds arrive (при) and leave (у). Other prefixes, нести́, вести́, везти́ at A2."
+ },
+ "later": [
+  "Adjective and pronoun endings outside the nominative (моего́, но́вом, э́тому) beyond glossed chunks",
+  "Genitive plural as a whole, and the other plural cases",
+  "кото́рый, что and е́сли clauses as a system, что́бы",
+  "Comparison (бо́льше, интере́снее, са́мый)",
+  "Prefixed motion beyond при and у; нести́, вести́, везти́, лете́ть",
+  "Instrumental after стать, интересова́ться, быть; place with над, под, пе́ред, ме́жду",
+  "до́лжен, уме́ть, себя́, свой",
+  "Reflexive verbs as a system (учи́ться, встреча́ться, начина́ться)",
+  "Aspect in the imperative, negation and infinitive; imperfective for a cancelled result",
+  "Clock time in speech (полови́на тре́тьего), dates and ordinals in cases",
+  "Conditional бы, reported speech, participles (B1)"
+ ]
+}

@@ -1,0 +1,1175 @@
+{
+ "setting": "Besançon, in the east of France, an old watchmaking town inside a loop of the river Doubs. A tall house with a courtyard at 12, rue du Cadran (an invented street in the real Battant quarter). On the ground floor is a watchmaker's shop that has been shut for thirty years. The serial runs from early October to early May. Real places that may be named: le pont Battant, le Doubs, le tram, la Citadelle, le musée du Temps, la gare Viotte, and the towns on the cards.",
+ "cast": [
+  {
+   "name": "Nina",
+   "sex": "f",
+   "who": "Nina Walsh, 25, from Leeds, the English assistant at a lycée until June. Curious, draws maps and people, writes things down."
+  },
+  {
+   "name": "Samia",
+   "sex": "f",
+   "who": "Samia Haddad, 28, Nina's flatmate on the second floor, a nurse at the hospital, born in Besançon. Quick, funny, works odd hours."
+  },
+  {
+   "name": "Lucien",
+   "sex": "m",
+   "who": "Lucien Morel, 74, retired watchmaker, lives alone on the first floor. Correct, quiet, kinder than he sounds. Says vous to Nina until chapter 12."
+  },
+  {
+   "name": "Claire",
+   "sex": "f",
+   "who": "Claire Marchand, 45, third floor, runs a small bookshop on the next street. Théo's mother."
+  },
+  {
+   "name": "Théo",
+   "sex": "m",
+   "who": "Théo Marchand, 15, Claire's son, mad about cycling and maps. Says vous to Lucien, tu to Nina."
+  },
+  {
+   "name": "Karim",
+   "sex": "m",
+   "who": "Karim Meziane, 33, history teacher at the lycée, Nina's colleague. Knows every old wall in town."
+  },
+  {
+   "name": "Bruno",
+   "sex": "m",
+   "who": "Bruno Lacroix, 50, the postman. Notices everything, says little."
+  },
+  {
+   "name": "Jeanne",
+   "sex": "f",
+   "who": "Jeanne Roussel, 71, watchmaker, the J. of the cards. Seen only in chapter 12; before that only her cards are heard."
+  }
+ ],
+ "serial": "On the day Nina moves in, a postcard from Nantes lies on the floor of the hall, addressed to the dead shop downstairs and signed only J. Every month brings another: Nantes, Angers, Tours, Orléans, Nevers, Chalon-sur-Saône, Dole. Each has one short line, and from Angers on a time, 16 h 10, which is also the time on the stopped clock in Nina's room. Monsieur Morel says the cards are not for him, yet he never throws one away. Nina, Samia and Théo put the towns on a map and see that they follow the rivers: somebody is cycling slowly across France towards Besançon. Behind the shop door are a second name, a box of letters nobody opened and the story of two friends, the best watchmakers in the street, one of whom wanted to see the sea in May 1994. The last card has no stamp. Lucien has one afternoon to decide whether to be on the bridge at 16 h 10.",
+ "style": [
+  "Standard French of France, warm and everyday. Traditional spelling with every accent (connaître, août, s'il vous plaît), accents on capitals too (À, É, Ça).",
+  "Punctuation as in the phone app's phrases: one ordinary space before ? ! : ; and inside « », none before , or a full stop. Straight apostrophes. Dialogue uses the speaker field or « », never a dash. Times are 16 h 10, days and months have a small letter, languages too (le français), nationality nouns a capital (une Anglaise).",
+  "tu between Nina, Samia, Karim, Claire and Théo, and in families; vous with Lucien, Bruno, shops, strangers and any plural. Every English 'you' line in an exercise must make clear which one, or accept both.",
+  "on is the spoken we (on va, on est) and takes the il form; nous is for writing and more careful speech. Use both from chapter 3, never both for the same people in one sentence.",
+  "Speech keeps ne in everything the learner writes and reads. Dropped ne (je sais pas) is mentioned once in chapter 3 as something they will hear, never required. No slang beyond sympa, super, un truc.",
+  "Questions in the order the learner meets them: rising voice, then est-ce que, then a fixed polite inversion in chapter 11. Accept all taught shapes in typed answers.",
+  "Natives never say: je suis 25 ans, je suis chaud for feeling warm, je suis excité for looking forward, je visite mon ami (say je vais voir), le prochain jour for the next day, or s'il vous plaît for 'here you are'. They greet before asking anything: bonjour first, even in a shop.",
+  "Every noun is taught with un, une, le or la, or with l' plus the gender. Adjectives are shown in both forms. The feminine name of a job is used for a woman (une infirmière, une horlogère, une assistante).",
+  "English speaker traps to come back to: articles in general statements (j'aime le thé), a job without an article (je suis infirmière), avoir for age, hunger and cold, no stress or -ing form (je parle is also I am speaking), adjectives after the noun, agreement nobody hears, la / l'a / là and the other same-sounding pairs.",
+  "Sound is explained in plain English and compared with real words already taught. No phonetic alphabet. Say honestly when several spellings have one sound, because the dictation depends on it. Short sentences, one new thing at a time, no literary tense. A form not yet taught appears only as a glossed chunk."
+ ],
+ "rooms": {
+  "dictation": "Chapters 1, 2, 4, 6, 8, 10 and 12 hold a sound and spelling lesson; that chapter's dictation trains exactly that problem. The other dictations take the chapter's grammar and ask for the silent endings it brings.",
+  "agreement": "From chapter 4 every chapter has one set that changes a whole sentence (singular to plural, he to she, one thing to several) and makes the learner carry the change through article, noun, adjective, verb and participle. Chapter 1 to 3 prepare it with feminine forms, plurals and verb endings."
+ },
+ "chapters": [
+  {
+   "id": "a1-01",
+   "title": "Hello, I'm new here",
+   "goal": "Greet people, say who you are and where you come from, and read French words aloud without their silent letters.",
+   "canDo": [
+    "greet and take leave, with tu or vous",
+    "give your name and spell it",
+    "say where you are from, your nationality and your job",
+    "read a short message and know which letters are silent"
+   ],
+   "lessons": [
+    {
+     "id": "a1-01-l1",
+     "title": "Hello and goodbye",
+     "teaches": "Bonjour, bonsoir, salut, au revoir. tu (one friend, child) and vous (one stranger, or several). Je m'appelle, tu t'appelles, vous vous appelez as whole chunks. Ça va ? Ça va bien, et toi ? et vous ? Merci, s'il te plaît, s'il vous plaît.",
+     "words": [
+      "bonjour = hello, good morning",
+      "bonsoir = good evening",
+      "salut = hi, bye",
+      "au revoir = goodbye",
+      "je m'appelle = my name is",
+      "tu t'appelles comment ? = what is your name? (to a friend)",
+      "vous vous appelez comment ? = what is your name? (polite)",
+      "ça va ? = how are you?",
+      "ça va bien = I'm fine",
+      "et toi ? / et vous ? = and you?",
+      "merci = thank you",
+      "s'il vous plaît = please (polite)",
+      "madame / monsieur = madam / sir",
+      "enchanté / enchantée = pleased to meet you"
+     ],
+     "traps": "Salut to a shopkeeper; vous treated only as plural; bonjour left out before a question; s'il te plaît and s'il vous plaît mixed with the wrong you; writing enchanté for a woman."
+    },
+    {
+     "id": "a1-01-l2",
+     "title": "Letters you don't hear",
+     "teaches": "The alphabet, used to spell a name. Final consonants are usually silent (salut, français, vous), c, f, l and r are often heard (avec, neuf, bonjour) but not the r of -er. Final e is silent (Nina Walsh est anglaise). The accents é, è, ê, ç and what they do. u against ou (tu, vous). je and de lose e before a vowel: j', d'.",
+     "words": [
+      "un nom = a name",
+      "un prénom = a first name",
+      "une lettre = a letter",
+      "un accent = an accent",
+      "une carte = a card",
+      "pour = for",
+      "c'est = it is, this is",
+      "oui = yes",
+      "non = no",
+      "comment ça s'écrit ? = how do you spell it?",
+      "pardon = sorry, excuse me"
+     ],
+     "traps": "Sounding final s, t, d; u said like ou; é and e confused; leaving the cedilla off français; writing je habite instead of j'; thinking the accent shows stress.",
+     "room": "sound and spelling"
+    },
+    {
+     "id": "a1-01-l3",
+     "title": "I am",
+     "teaches": "être: je suis, tu es, il est, elle est, on est, vous êtes. Nationality and jobs, masculine and feminine: anglais / anglaise, français / française, irlandais / irlandaise, infirmier / infirmière, étudiant / étudiante. A job takes no article after être. être de / d' + town. Qui est-ce ? C'est Samia. c'est with a name, il / elle est with a description. ici.",
+     "words": [
+      "je suis = I am",
+      "vous êtes = you are",
+      "anglais / anglaise = English",
+      "français / française = French",
+      "un étudiant / une étudiante = a student",
+      "un infirmier / une infirmière = a nurse",
+      "un professeur / une professeure = a teacher",
+      "une assistante = an assistant (woman)",
+      "un horloger / une horlogère = a watchmaker",
+      "de = from, of",
+      "ici = here",
+      "qui = who",
+      "qui est-ce ? = who is it?",
+      "aussi = also"
+     ],
+     "traps": "Je suis une infirmière for I'm a nurse; capital on français as an adjective; il est Lucien for c'est Lucien; saying the s of vous êtes wrongly as s instead of z; forgetting the feminine."
+    }
+   ],
+   "story": "Nina arrives at 12, rue du Cadran with two bags, and Samia opens the door. They say who they are, where they come from and what they do. On the floor of the hall lies a postcard, and it is not for Nina and not for Samia: it is for L. Morel, horloger. Nina reads it aloud and spells the name; the message is only « Bonjour de Nantes. J. ». Who is J.? Samia does not know and puts the card on the stairs.",
+   "texts": [
+    "Four short messages in the group chat of the new staff at the lycée, each person saying who they are (chat messages)",
+    "The name labels beside the twelve bells of the house with Nina's notes on who is who (list with notes)"
+   ],
+   "dictation": "Greetings and introductions with silent final letters, é against e, and j' and d'.",
+   "translate": "Nina introduces herself in a first message to her landlady",
+   "scene": "First day in the staff room: a colleague greets you, polite vous, asks your name, has you spell it, asks where you are from and what you do.",
+   "writing": [
+    "Introduce yourself in five sentences to your new neighbours.",
+    "Write a short card from a town you know, with a greeting, your first initial and one fact."
+   ],
+   "recycle": "Nothing earlier. Build in greetings, accents and être from lesson 1 of every later chapter."
+  },
+  {
+   "id": "a1-02",
+   "title": "The house on rue du Cadran",
+   "goal": "Name and point at things and people in a house, say what there is, and say what you have and how old you are.",
+   "canDo": [
+    "say what something is and ask about it",
+    "use un, une, le, la, les with the right noun",
+    "say what there is in a room or a house",
+    "count to thirty and give your age"
+   ],
+   "lessons": [
+    {
+     "id": "a1-02-l1",
+     "title": "A, the and there is",
+     "teaches": "un, une, des; le, la, l', les. Gender is learnt with the noun. Plural -s is silent, so the article is what you hear: la clé, les clés. Qu'est-ce que c'est ? C'est un / une; ce sont des. Il y a. et, mais, dans, sur. Endings that suggest gender: -tion and -ette feminine, -age and -eau masculine, with a warning.",
+     "words": [
+      "une maison = a house",
+      "une rue = a street",
+      "une porte = a door",
+      "une fenêtre = a window",
+      "une chambre = a bedroom",
+      "une cour = a courtyard",
+      "un magasin = a shop",
+      "une horloge = a clock",
+      "une clé = a key",
+      "une table = a table",
+      "un étage = a floor, storey",
+      "il y a = there is, there are",
+      "dans = in",
+      "qu'est-ce que c'est ? = what is it?"
+     ],
+     "traps": "Dropping the article; le before a vowel; sounding the plural s; il y a made plural; c'est des where writing wants ce sont; guessing gender from the English idea of the thing."
+    },
+    {
+     "id": "a1-02-l2",
+     "title": "Through the nose, and joined up",
+     "teaches": "The nasal vowels an / en (chambre, dans), on (maison, bonjour), in / ain / un (cinq, demain, un); n or m is not said, and the vowel is ordinary again before another vowel or a double n (bon / bonne, américain / américaine). eau / au / o one sound; oi. Liaison after les, des, un, vous, nous, on: les étages, vous êtes, un ami.",
+     "words": [
+      "un ami / une amie = a friend",
+      "un oiseau = a bird",
+      "un bureau = a desk, an office",
+      "un mot = a word",
+      "un nombre = a number",
+      "bon / bonne = good",
+      "un voisin / une voisine = a neighbour",
+      "un immeuble = a block of flats",
+      "un escalier = a staircase",
+      "grand / grande = big, tall",
+      "un enfant = a child",
+      "trois = three"
+     ],
+     "traps": "Saying the n; chambre with a full m; on and an the same; no liaison in les amis, or liaison after et; writing o for eau; un ami and une amie sounding alike because the n is kept in both.",
+     "room": "sound and spelling"
+    },
+    {
+     "id": "a1-02-l3",
+     "title": "To have, to be, to count",
+     "teaches": "avoir: j'ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont. The rest of être: nous sommes, ils / elles sont. Numbers 0 to 30. Age with avoir: J'ai vingt-cinq ans. Quel âge as-tu ? as a chunk, with the everyday Tu as quel âge ? ils for a mixed group. Avoir faim, soif, froid, chaud.",
+     "words": [
+      "j'ai = I have",
+      "nous avons = we have",
+      "ils ont = they have",
+      "un an = a year",
+      "l'âge (m) = age",
+      "tu as quel âge ? = how old are you?",
+      "un frère = a brother",
+      "une sœur = a sister",
+      "un chat = a cat",
+      "un problème = a problem",
+      "avoir faim = to be hungry",
+      "avoir froid = to be cold",
+      "vingt = twenty",
+      "trente = thirty"
+     ],
+     "traps": "Je suis vingt-cinq ans; leaving off ans; ils ont said like ils sont (z against s); elles for a mixed group; vingt et un with hyphens: accept both spellings; je suis faim."
+    }
+   ],
+   "story": "Samia shows Nina the house: the courtyard, the stairs, the third floor where Claire and Théo are, and the closed shop with its grey door. In Nina's bedroom there is a bed, a desk and an old clock. The clock has a problem: it is stopped at ten past four (glossed chunk). In the desk there is a small key with an old label and one letter, R. It is not the key of the bedroom, and not the key of the street door.",
+   "texts": [
+    "A short flat advertisement with room list and a reply that asks two things (advert and message)",
+    "Théo, fifteen, presents the building, its floors and its neighbours for a school page (school text)"
+   ],
+   "dictation": "Plural and singular pairs where only the article is heard, nasal vowels, and liaison after les, des, vous.",
+   "translate": "Nina describes her bedroom and the strange clock to her brother",
+   "scene": "You ring at the third floor to say hello: Claire offers a seat, asks your age and whether you have brothers and sisters, and you ask about the closed shop.",
+   "writing": [
+    "Describe the room you are in: six sentences with il y a.",
+    "Present two people you know, with name, age, job and where they are from."
+   ],
+   "recycle": "être, greetings, c'est, jobs, silent endings, elision."
+  },
+  {
+   "id": "a1-03",
+   "title": "What I do and what I don't",
+   "goal": "Talk about what you do, like and don't do, and ask ordinary questions.",
+   "canDo": [
+    "say where you live and work and what languages you speak",
+    "say what you like and dislike",
+    "say no properly with ne and pas",
+    "ask who, where, when, why and what"
+   ],
+   "lessons": [
+    {
+     "id": "a1-03-l1",
+     "title": "Everyday verbs",
+     "teaches": "Present of -er verbs: je parle, tu parles, il / elle / on parle, nous parlons, vous parlez, ils / elles parlent. Four of the six forms sound the same. One present for I speak and I am speaking. j' before a vowel or silent h: j'habite, j'aime. habiter à + town, travailler, regarder, chercher (no preposition). on for we. ils aiment with a heard z.",
+     "words": [
+      "parler = to speak",
+      "habiter = to live (somewhere)",
+      "travailler = to work",
+      "regarder = to look at, watch",
+      "chercher = to look for",
+      "écouter = to listen to",
+      "trouver = to find",
+      "arriver = to arrive",
+      "rester = to stay",
+      "une école = a school",
+      "un lycée = a secondary school",
+      "le travail = work",
+      "l'anglais (m) = English",
+      "un peu = a little"
+     ],
+     "traps": "Je suis parler for I am speaking; sounding -ent; regarder à, chercher pour and écouter à; habite without j'; nous parle; forgetting that on takes the il form."
+    },
+    {
+     "id": "a1-03-l2",
+     "title": "Not, and not any",
+     "teaches": "ne ... pas round the verb, n' before a vowel. un, une, des become de / d' after pas: je n'ai pas de frère. After être they do not: ce n'est pas un problème. aimer, adorer, détester with le, la, les for things in general, and with a verb in the infinitive: j'aime marcher. si for yes after a negative question. Mention the dropped ne in speech.",
+     "words": [
+      "aimer = to like, love",
+      "adorer = to love",
+      "détester = to hate",
+      "ne ... pas = not",
+      "le café = coffee",
+      "le thé = tea",
+      "la musique = music",
+      "le cinéma = the cinema",
+      "marcher = to walk",
+      "dessiner = to draw",
+      "un timbre = a stamp",
+      "une carte postale = a postcard",
+      "si = yes (against a no)",
+      "beaucoup = a lot"
+     ],
+     "traps": "Je ne pas parle; je n'ai pas un frère; ce n'est pas de; j'aime café without le; je aime; beaucoup put before the verb; oui instead of si."
+    },
+    {
+     "id": "a1-03-l3",
+     "title": "Asking questions",
+     "teaches": "Three ways so far: rising voice, est-ce que / est-ce qu', question word at the end in speech. Qui, où, quand, comment, pourquoi, combien (de), qu'est-ce que + subject + verb. parce que / parce qu'. quel / quelle in set questions. Numbers 31 to 69.",
+     "words": [
+      "est-ce que = (opens a yes or no question)",
+      "qu'est-ce que = what",
+      "où = where",
+      "quand = when",
+      "comment = how",
+      "pourquoi = why",
+      "parce que = because",
+      "combien de = how many, how much",
+      "quel / quelle = which, what",
+      "une question = a question",
+      "une réponse = an answer",
+      "un numéro = a number (phone, house)",
+      "une adresse = an address",
+      "savoir: je ne sais pas = I don't know"
+     ],
+     "traps": "Qu'est-ce que est ta adresse; est-ce que followed by verb first; pourquoi and parce que swapped; où without its accent; que for what at the start of a spoken question; parce que il."
+    }
+   ],
+   "story": "Nina speaks French all day at the lycée and she is tired. In the courtyard she meets an old man, Lucien Morel, and gives him the card from Nantes. He looks at it for a long time, then says no: he has no friend in Nantes. So why does he not give the card back (glossed chunk)? From her window Nina sees him in the courtyard; he is reading the card again.",
+   "texts": [
+    "A language exchange page with two profiles: what each person likes, speaks and is looking for (profiles)",
+    "Interview for the school paper: five questions to the new English assistant (interview)"
+   ],
+   "dictation": "Verb endings nobody hears (parle, parles, parlent) after clear subjects, and ne or n'.",
+   "translate": "Nina tells Samia about the odd old neighbour and what he does not say",
+   "scene": "At a language café a stranger, friendly tu, asks what you do, what you like, what you don't like and why you are learning French.",
+   "writing": [
+    "Write a language exchange profile of six sentences, with two things you don't like.",
+    "Write six questions you would like to ask Monsieur Morel."
+   ],
+   "recycle": "être and avoir, articles, jobs, ages, il y a, tu and vous."
+  },
+  {
+   "id": "a1-04",
+   "title": "My people",
+   "goal": "Talk about family and friends, describe people and things, and make the describing word agree.",
+   "canDo": [
+    "name your family and say whose something is",
+    "describe a person and a thing",
+    "put common adjectives before or after the noun",
+    "hear which endings change the sound and which do not"
+   ],
+   "lessons": [
+    {
+     "id": "a1-04-l1",
+     "title": "My, your, his, her",
+     "teaches": "mon ma mes, ton ta tes, son sa ses, notre nos, votre vos, leur leurs. They agree with the thing, so son is both his and her. mon, ton, son before a feminine word with a vowel: mon amie, son adresse. Family words. de for the owner: la clé de Samia, le chat du voisin as a chunk.",
+     "words": [
+      "la famille = the family",
+      "un père = a father",
+      "une mère = a mother",
+      "les parents (m) = parents",
+      "un fils = a son",
+      "une fille = a daughter, girl",
+      "un mari = a husband",
+      "une femme = a wife, woman",
+      "un grand-père = a grandfather",
+      "une grand-mère = a grandmother",
+      "une photo = a photo",
+      "jeune = young",
+      "une amie: mon amie = my friend (woman)",
+      "leur = their"
+     ],
+     "traps": "Sa for his and son for her by owner; ma amie; leur with no s before plural things; Samia's key built as Samia clé; fils sounded like fil."
+    },
+    {
+     "id": "a1-04-l2",
+     "title": "Describing",
+     "teaches": "Adjective agreement: -e for feminine (silent or sounding the consonant), -s for plural. Already in -e: no change (jeune, rouge). Patterns: heureux / heureuse, gentil / gentille, blanc / blanche, vieux / vieil / vieille, beau / bel / belle, nouveau / nouvel / nouvelle. Usual place after the noun; before it: petit, grand, beau, bon, vieux, jeune, nouveau, joli. Colours. très, un peu, trop. des usually becomes de before such an adjective: accept both at this level.",
+     "words": [
+      "petit / petite = small",
+      "vieux / vieille = old",
+      "beau / belle = beautiful, handsome",
+      "nouveau / nouvelle = new",
+      "gentil / gentille = kind",
+      "heureux / heureuse = happy",
+      "triste = sad",
+      "blanc / blanche = white",
+      "noir / noire = black",
+      "rouge = red",
+      "gris / grise = grey",
+      "bleu / bleue = blue",
+      "une enseigne = a shop sign",
+      "très = very"
+     ],
+     "traps": "La maison blanc; une rouge porte; un beau homme; un vieux ami; adding s to the sound; agreement forgotten after elle est, elles sont; je suis très heureuse said by a man."
+    },
+    {
+     "id": "a1-04-l3",
+     "title": "Endings you hear and endings you don't",
+     "teaches": "When -e makes the last consonant speak (petit / petite, vert / verte, français / française, gris / grise) and when nothing changes (bleu / bleue, jolie). The silent verb endings e, es, ent. Pairs that sound alike and how to choose: a / à, et / est, son / sont, on / ont, ou / où, tes / t'es (recognise), mes / mais. The test: say it with nous. If nous avons or nous sommes fits, it is the verb (a, ont; est, sont).",
+     "words": [
+      "vert / verte = green",
+      "joli / jolie = pretty",
+      "ouvert / ouverte = open",
+      "fermé / fermée = closed",
+      "content / contente = pleased, happy",
+      "fatigué / fatiguée = tired",
+      "un chien = a dog",
+      "une couleur = a colour",
+      "là = there",
+      "mais = but",
+      "ensemble = together",
+      "tout / toute = all, whole"
+     ],
+     "traps": "a and à mixed; sont written son; consonant sounded in the masculine; adding -s or -e nowhere because it is not heard; ent added to a noun or adjective plural.",
+     "room": "sound and spelling"
+    }
+   ],
+   "story": "On Sunday Nina talks to her family on the screen and shows them photos of her new friends. Claire and Théo come down for coffee; Théo has a new green bicycle and a hundred questions. A second card is on the stairs, from Angers: « La Loire est belle. J. », with a little clock drawn in the corner. After a night of rain the grey paint on the old shop sign is coming off. Next to Morel there are other letters, et R, and Nina thinks of the label on her small key.",
+   "texts": [
+    "Claire describes her favourite bookshop customers without giving their names (short portrait page)",
+    "Nina's captions for nine family photos (photo album captions)"
+   ],
+   "dictation": "a / à, et / est, son / sont, on / ont, and adjectives in all four forms.",
+   "translate": "A description of Théo, his family and his new bicycle",
+   "scene": "Looking at a photo with a new friend, tu: they ask who each person is, what they are like and whose the dog is.",
+   "writing": [
+    "Describe a person you love: family, looks and character in seven sentences.",
+    "Rewrite a paragraph about Théo as one about two sisters, changing everything that must agree."
+   ],
+   "recycle": "-er verbs, negation with de, questions, ages and numbers, liaison."
+  },
+  {
+   "id": "a1-05",
+   "title": "Finding your way",
+   "goal": "Ask the way, say where things are, give simple instructions and tell the time.",
+   "canDo": [
+    "say where you are going and where you come from",
+    "ask and follow directions",
+    "say where something is",
+    "tell the time and the days of the week"
+   ],
+   "lessons": [
+    {
+     "id": "a1-05-l1",
+     "title": "Going and coming",
+     "teaches": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont. venir: je viens, tu viens, il vient, nous venons, vous venez, ils viennent. à + le = au, à + les = aux, à la, à l'; de + le = du, de + les = des, de la, de l'. chez + person. prendre le tram, en train, en bus, à pied, à vélo. prendre: je prends, il prend, nous prenons, ils prennent.",
+     "words": [
+      "aller = to go",
+      "venir = to come",
+      "prendre = to take",
+      "la gare = the station",
+      "le musée = the museum",
+      "un pont = a bridge",
+      "la poste = the post office",
+      "un hôpital = a hospital",
+      "le marché = the market",
+      "un tram = a tram",
+      "un vélo = a bicycle",
+      "à pied = on foot",
+      "chez = at or to someone's house",
+      "la ville = the town"
+     ],
+     "traps": "À le musée, de le pont; je vais à Samia for chez Samia; en pied; je vais à la maison for going home is right but je vais maison is not; vient / viennent spelt alike; prend written prends with il."
+    },
+    {
+     "id": "a1-05-l2",
+     "title": "Left, right, straight on",
+     "teaches": "devant, derrière, à côté de, entre, sous, en face de, près de, loin de, with du and des. Commands with vous and tu: tournez, prenez, allez tout droit; tourne, prends, va (no s on -er verbs and va in the tu form). Not: ne tournez pas. Excusez-moi, je cherche. Premier / première, deuxième.",
+     "words": [
+      "à gauche = to the left",
+      "à droite = to the right",
+      "tout droit = straight on",
+      "tourner = to turn",
+      "devant = in front of",
+      "derrière = behind",
+      "à côté de = next to",
+      "entre = between",
+      "en face de = opposite",
+      "près de = near",
+      "loin de = far from",
+      "la première rue = the first street",
+      "une place = a square, a seat",
+      "sous = under"
+     ],
+     "traps": "Droit and droite; tu tournes as a command with s; à côté le musée; près without de; premier for a feminine word; addressing a stranger with va."
+    },
+    {
+     "id": "a1-05-l3",
+     "title": "What time is it?",
+     "teaches": "Il est une heure, il est trois heures et quart, et demie, moins le quart, midi, minuit; the twenty-four hour clock in writing and timetables: 16 h 10. À quelle heure ? de ... à. Days without an article for this week, le lundi for every Monday. Numbers 70 to 100: soixante-dix, quatre-vingts, quatre-vingt-dix. en retard, à l'heure, tôt, tard.",
+     "words": [
+      "il est quelle heure ? = what time is it?",
+      "une heure = an hour, o'clock",
+      "une minute = a minute",
+      "midi = noon",
+      "minuit = midnight",
+      "et demie = half past",
+      "et quart = quarter past",
+      "moins le quart = quarter to",
+      "aujourd'hui = today",
+      "demain = tomorrow",
+      "lundi, mardi ... dimanche = Monday to Sunday",
+      "une semaine = a week",
+      "en retard = late",
+      "tôt / tard = early / late"
+     ],
+     "traps": "Heure left out; capital on lundi; sur lundi for on Monday; dans le matin for in the morning; quatre-vingts with s before another number; soixante et onze; temps for clock time."
+    }
+   ],
+   "story": "Nina takes the wrong tram and is late; a woman near the pont Battant sends her left, left again and straight on. After work Karim takes her to the musée du Temps. Between two big gold clocks there is a small plain one, and its label says Morel et Roussel, Besançon. So R. is Roussel. That evening the third card comes, from Tours, with only a time on it: 16 h 10. Nina looks at the clock on her wall, and it says ten past four.",
+   "texts": [
+    "Directions to a party, with one mistake the reader must find on a little plan (message)",
+    "The museum's opening hours and a short notice about the clocks (notice)"
+   ],
+   "dictation": "au, aux, du, des and the times of day, with gare, musée, place and the silent endings of prend, va, viennent.",
+   "translate": "How to get from the station to rue du Cadran",
+   "scene": "A tourist, polite vous, stops you near the bridge and asks the way to the museum, how far it is and when it opens.",
+   "writing": [
+    "Explain the way from your front door to a shop, with five instructions.",
+    "Write your timetable for an ordinary Tuesday."
+   ],
+   "recycle": "Questions, adjectives, possessives, il y a, numbers 0 to 69, -er verbs."
+  },
+  {
+   "id": "a1-06",
+   "title": "At the market and at the table",
+   "goal": "Buy food, order, say what you would like and talk about amounts.",
+   "canDo": [
+    "ask for food and drink and say how much",
+    "order politely in a café or shop",
+    "say what you want to do and can do",
+    "point out this one and that one"
+   ],
+   "lessons": [
+    {
+     "id": "a1-06-l1",
+     "title": "Some, any and how much",
+     "teaches": "Partitive du, de la, de l', des; pas de, beaucoup de, un peu de, un kilo de, assez de, trop de. le for liking, du for having or taking some. manger (nous mangeons), boire: je bois, il boit, nous buvons, ils boivent; prendre for food and drink, recycled. combien de.",
+     "words": [
+      "du pain = bread",
+      "de l'eau (f) = water",
+      "du fromage = cheese",
+      "de la soupe = soup",
+      "des légumes (m) = vegetables",
+      "une pomme = an apple",
+      "un œuf / des œufs = an egg / eggs",
+      "de la viande = meat",
+      "un gâteau = a cake",
+      "boire = to drink",
+      "manger = to eat",
+      "un kilo de = a kilo of",
+      "une bouteille de = a bottle of",
+      "assez de = enough"
+     ],
+     "traps": "Je mange pain; je bois le café for some coffee; pas du pain; beaucoup des; un kilo des pommes; the f of œuf gone in œufs; j'aime du fromage."
+    },
+    {
+     "id": "a1-06-l2",
+     "title": "I would like",
+     "teaches": "je voudrais as a whole; vouloir: je veux, il veut, nous voulons, ils veulent; pouvoir: je peux, il peut, nous pouvons, ils peuvent; both followed by an infinitive. Café and shop exchanges: Vous désirez ? C'est combien ? Ça fait. ce, cet, cette, ces with -là when needed. Numbers 100 to 1000 and prices. en for of it only in the chunks j'en prends deux, c'est tout.",
+     "words": [
+      "je voudrais = I would like",
+      "vouloir = to want",
+      "pouvoir = to be able to, can",
+      "payer = to pay",
+      "un euro = a euro",
+      "l'addition (f) = the bill",
+      "ça fait = that comes to",
+      "cher / chère = expensive, dear",
+      "ce / cet / cette / ces = this, these",
+      "une tasse de = a cup of",
+      "un verre = a glass",
+      "l'argent (m) = money",
+      "une tarte = a tart, pie",
+      "c'est tout = that's all"
+     ],
+     "traps": "Je veux to a waiter; ce homme; peux with a t for je; pouvoir followed by à; je voudrais de manger; ces and ses confused; cents with s before another number."
+    },
+    {
+     "id": "a1-06-l3",
+     "title": "One letter, two sounds",
+     "teaches": "c before e, i, y is s; before a, o, u it is k unless it has a cedilla: ce, cinéma, café, ça, garçon, commençons. g before e, i is soft: manger, gens; keep it soft with e: mangeons, and hard with u: guitare, longue. s between two vowels is z, ss is s: poison / poisson, maison, dessert / désert. qu is k, ch is English sh. The verbs in -ger and -cer.",
+     "words": [
+      "un poisson = a fish",
+      "un garçon = a boy, waiter (old use)",
+      "commencer = to begin",
+      "changer = to change",
+      "un dessert = a dessert",
+      "une leçon = a lesson",
+      "un citron = a lemon",
+      "une cuisine = a kitchen",
+      "un magazine = a magazine",
+      "gagner = to win, earn",
+      "long / longue = long",
+      "quelque chose = something",
+      "une galette = a flat round cake"
+     ],
+     "traps": "Poison for poisson; garcon; nous mangons, nous commencons; gu sounded as gw; ch as in church; quel with kw.",
+     "room": "sound and spelling"
+    }
+   ],
+   "story": "It is January and cold, and Nina and Samia buy vegetables, bread and a galette at the market to have Monsieur Morel to dinner. He comes at eight exactly with a bottle and a clean tie, and eats two plates of soup. Then he sees the clock through the open door and goes quiet. Nina shows him the small key; he looks at the R and says he does not want that key. The fourth card, from Orléans, is on the table. When he leaves, it is not there any more (glossed chunk).",
+   "texts": [
+    "A soup recipe from Samia's grandmother, in six steps with vous (recipe)",
+    "The menu of a small café and a customer's review (menu and review)"
+   ],
+   "dictation": "s / ss, c / ç, g / ge with food words, and du, de la, des against pas de.",
+   "translate": "A conversation summed up: what they buy at the market and what they can make with it",
+   "scene": "At a market stall, polite vous: you ask for vegetables and fruit, hear a price, find it dear, change your mind and pay.",
+   "writing": [
+    "Write a shopping list as sentences for a dinner with four friends, with amounts.",
+    "Write a review of a café in eight sentences: what there is, what you take, what you like, what is too dear."
+   ],
+   "recycle": "Directions, times, adjectives with food, negation with de, possessives, questions."
+  },
+  {
+   "id": "a1-07",
+   "title": "My days",
+   "goal": "Describe your day and your week and say what you have to do.",
+   "canDo": [
+    "describe a day from getting up to going to bed",
+    "say how often you do things",
+    "say what you must and can do",
+    "use the most common irregular verbs"
+   ],
+   "lessons": [
+    {
+     "id": "a1-07-l1",
+     "title": "Getting up, going to bed",
+     "teaches": "Reflexive verbs: je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent; m', t', s' before a vowel: je m'habille. Negative: je ne me lève pas tôt. With an infinitive: je veux me reposer. Recall je m'appelle: now the learner sees why. Time words: le matin, l'après-midi, le soir, d'abord, puis, ensuite, enfin.",
+     "words": [
+      "se lever = to get up",
+      "se coucher = to go to bed",
+      "s'habiller = to get dressed",
+      "se laver = to wash",
+      "se reposer = to rest",
+      "se réveiller = to wake up",
+      "se promener = to go for a walk",
+      "le matin = the morning",
+      "l'après-midi (m or f) = the afternoon",
+      "le soir = the evening",
+      "la nuit = the night",
+      "d'abord = first",
+      "ensuite = next",
+      "enfin = at last, finally"
+     ],
+     "traps": "Je lève for I get up; je me ne lève pas; je veux se reposer with the wrong pronoun; dans le matin; je me lave mes mains for je me lave les mains."
+    },
+    {
+     "id": "a1-07-l2",
+     "title": "Other verb families",
+     "teaches": "finir, choisir (-is, -it, -issons, -issent); partir, sortir, dormir (je pars, il part, nous partons, ils partent); attendre, entendre, répondre, vendre (j'attends, il attend, nous attendons); faire: je fais, il fait, nous faisons, vous faites, ils font; voir: je vois, nous voyons; lire: je lis, nous lisons; écrire. faire du sport, la cuisine, le ménage.",
+     "words": [
+      "faire = to do, make",
+      "finir = to finish",
+      "choisir = to choose",
+      "partir = to leave",
+      "sortir = to go out",
+      "dormir = to sleep",
+      "attendre = to wait for",
+      "entendre = to hear",
+      "répondre à = to answer",
+      "voir = to see",
+      "lire = to read",
+      "écrire = to write",
+      "faire la cuisine = to cook",
+      "faire du vélo = to cycle"
+     ],
+     "traps": "Attendre pour; vous faisez; je pars à la maison for going home; répondre without à; il attend with a t added; partir with -iss; faisons said with fai (it sounds like fe)."
+    },
+    {
+     "id": "a1-07-l3",
+     "title": "Must, may, always, never",
+     "teaches": "devoir: je dois, il doit, nous devons, ils doivent + infinitive; il faut + infinitive; il ne faut pas; on peut; je ne peux pas. toujours, souvent, parfois, d'habitude, rarement, ne ... jamais, ne ... plus, ne ... rien. Frequency place after the verb. chaque jour, tous les jours, une fois par semaine.",
+     "words": [
+      "devoir = to have to, must",
+      "il faut = it is necessary to, you must",
+      "toujours = always, still",
+      "souvent = often",
+      "parfois = sometimes",
+      "d'habitude = usually",
+      "ne ... jamais = never",
+      "ne ... plus = no longer",
+      "ne ... rien = nothing",
+      "tous les jours = every day",
+      "une fois = once, a time",
+      "chaque = each, every",
+      "avant de = before (doing)",
+      "attendre le facteur = to wait for the postman"
+     ],
+     "traps": "Je dois de; jamais with pas; often put before the verb; il faut pas to without ne in writing; il faut with a person as subject; tout les jours; ne plus and encore confused."
+    }
+   ],
+   "story": "Nina writes the days of the house in her notebook. Samia gets up at five or goes to bed at five, and Théo is always late. Monsieur Morel does not sleep much: his light is often on at two in the morning. On the first Monday of the month he waits for Bruno, the postman, at eight; and every day at four he puts on his hat, walks to the bridge, looks at the water until ten past and comes home. Nina asks Bruno, who must know something. Bruno smiles and says that she must wait too.",
+   "texts": [
+    "A nurse's week, told by Samia for the hospital newsletter (newsletter page)",
+    "Rules of the house on the door of the courtyard, with one note added by hand (notice)"
+   ],
+   "dictation": "Endings -s, -t, -d, -ent in present verbs and the reflexive me, te, se, s'.",
+   "translate": "Lucien's day, hour by hour, as Nina notes it",
+   "scene": "A colleague, tu, wants to fix a time to play music together: you compare your weeks, say what you must do and find an hour.",
+   "writing": [
+    "Describe your ordinary day in eight sentences with at least four reflexive verbs.",
+    "Write five rules for a shared flat: il faut, il ne faut pas, on peut."
+   ],
+   "recycle": "Times and days, aller and chez, partitives, vouloir and pouvoir, agreement of the subject."
+  },
+  {
+   "id": "a1-08",
+   "title": "Rain, snow and plans",
+   "goal": "Talk about weather, dates and seasons, make plans and say what is about to happen.",
+   "canDo": [
+    "describe the weather and give a date",
+    "say what you are going to do",
+    "say what you have just done",
+    "spell the verbs where the e changes"
+   ],
+   "lessons": [
+    {
+     "id": "a1-08-l1",
+     "title": "Going to and just done",
+     "teaches": "Near future: aller + infinitive (je vais partir), with pronouns and not: je ne vais pas sortir, je vais me reposer. Recent past: venir de + infinitive (je viens d'arriver). Time words: demain, la semaine prochaine, ce soir, dans deux jours, bientôt. Making plans: on va au cinéma ? ça te dit ? d'accord, je ne peux pas.",
+     "words": [
+      "la semaine prochaine = next week",
+      "bientôt = soon",
+      "ce soir = this evening",
+      "dans deux jours = in two days",
+      "venir de + verb = to have just done",
+      "un projet = a plan",
+      "d'accord = all right, agreed",
+      "ça te dit ? = do you fancy it?",
+      "visiter = to visit (a place)",
+      "inviter = to invite",
+      "ouvrir = to open",
+      "une idée = an idea",
+      "une surprise = a surprise",
+      "prochain / prochaine = next"
+     ],
+     "traps": "Je vais à partir; je vais ne pas; je viens d'arriver taken as I come from; dans deux jours for pendant; visiter a person; pronoun before aller; je vais aller refused."
+    },
+    {
+     "id": "a1-08-l2",
+     "title": "Weather, months and dates",
+     "teaches": "Il fait beau, chaud, froid, mauvais, il y a du soleil, du vent; il pleut, il neige; quel temps fait-il ? as a chunk. Months, seasons: en hiver, en été, en automne, au printemps. Dates: le premier mars, le deux mars. Saying a year: mille neuf cent quatre-vingt-quatorze, deux mille vingt-six. mettre: je mets, il met, nous mettons; porter; clothes. ouvrir: j'ouvre. Quand for when.",
+     "words": [
+      "il pleut = it is raining",
+      "il neige = it is snowing",
+      "il fait froid = it is cold",
+      "le vent = wind",
+      "le soleil = sun",
+      "un hiver / en hiver = winter / in winter",
+      "le printemps / au printemps = spring / in spring",
+      "un été / en été = summer / in summer",
+      "un automne / en automne = autumn / in autumn",
+      "un mois = a month",
+      "la neige = snow",
+      "un manteau = a coat",
+      "mettre = to put, put on",
+      "une chaussure = a shoe"
+     ],
+     "traps": "Il est froid for weather; je suis froid; dans janvier; on the deux mars with sur; le un mars; en printemps; saying on before the date; a capital on mars."
+    },
+    {
+     "id": "a1-08-l3",
+     "title": "The letter e",
+     "teaches": "e that disappears (samedi, acheter), é with a closed mouth, è and ê with an open one. Why the accent moves: préférer / je préfère, acheter / j'achète, se lever / je me lève, appeler / j'appelle; nous and vous keep the first spelling. Three spellings of one sound at the end of a word: -er (infinitive, after another verb or after à, de, pour), -ez (vous), -é (a finished action or a description, fermé). The test: put in finir or vendre.",
+     "words": [
+      "acheter = to buy",
+      "préférer = to prefer",
+      "appeler = to call",
+      "répéter = to repeat",
+      "espérer = to hope",
+      "un samedi = a Saturday",
+      "une fête = a party, holiday",
+      "une forêt = a forest",
+      "une bête = an animal",
+      "un élève / une élève = a pupil",
+      "fermer = to close",
+      "une carte (géographique) = a map",
+      "une route = a road",
+      "un fleuve = a river (that reaches the sea)"
+     ],
+     "traps": "J'achete without accent; nous achètons; je vais achetez; vous avez parler; fete without ê; -er sounded with r; appelle with one l; mistaking è for é in élève.",
+     "room": "sound and spelling"
+    }
+   ],
+   "story": "In February it snows and the fifth card arrives, from Nevers. Samia buys a big map of France and they mark the five towns: Nantes, Angers, Tours, Orléans, Nevers. Nina sees a line, and the line is a river. Théo understands: it is the long cycle route along the Loire, and after Nevers it goes on to Chalon, Dole and Besançon, so J. is coming here by bicycle and is going to arrive in May. But who is J.? On Saturday they go down to the grey door with the small key, and the key turns.",
+   "texts": [
+    "A weather report for five French towns, north and south, in February (weather report)",
+    "Théo's travel plan for a long weekend by bicycle, with dates and what to pack (plan)"
+   ],
+   "dictation": "-er, -ez, -é; je préfère and nous préférons; weather and date lines.",
+   "translate": "The plan for the weekend, with bad weather and a second plan",
+   "scene": "You ring a friend, tu, to plan Saturday: weather, time, what you are going to do, what they have just done, what to wear.",
+   "writing": [
+    "Write about your plans for next month, with dates and three things you are not going to do.",
+    "Describe the weather and your clothes in two seasons where you live."
+   ],
+   "recycle": "Reflexives, il faut, devoir, places with à and en, numbers to 1000, adjectives on clothes."
+  },
+  {
+   "id": "a1-09",
+   "title": "Behind the grey door",
+   "goal": "Say what happened, with the common past tense, and when.",
+   "canDo": [
+    "tell what you did yesterday",
+    "say that something did not happen",
+    "use the irregular past forms you need most",
+    "choose between have and be in the past"
+   ],
+   "lessons": [
+    {
+     "id": "a1-09-l1",
+     "title": "I did it yesterday",
+     "teaches": "Perfect tense with avoir + past participle: -er gives -é, -ir gives -i, -re gives -u. j'ai trouvé, il a fini, nous avons attendu. ne ... pas round avoir: je n'ai pas trouvé. hier, hier soir, la semaine dernière, ce matin. Meaning I found and I have found. Questions with est-ce que. No agreement with avoir yet.",
+     "words": [
+      "hier = yesterday",
+      "hier soir = last night, yesterday evening",
+      "la semaine dernière = last week",
+      "le mois dernier = last month",
+      "une étiquette = a label",
+      "oublier = to forget",
+      "perdre = to lose",
+      "toucher = to touch",
+      "une boîte = a box",
+      "un outil = a tool",
+      "un calendrier = a calendar",
+      "la poussière = dust",
+      "un tiroir = a drawer",
+      "déjà = already"
+     ],
+     "traps": "J'ai trouver; je suis trouvé; je n'ai trouvé pas; the infinitive in place of é; the English choice of do you did; le dernier mois for last month."
+    },
+    {
+     "id": "a1-09-l2",
+     "title": "Irregular forms and time past",
+     "teaches": "faire fait, voir vu, prendre pris, mettre mis, dire dit, écrire écrit, lire lu, avoir eu, être été, boire bu, pouvoir pu, devoir dû, vouloir voulu, ouvrir ouvert, recevoir reçu. il y a deux ans for ago; pendant deux heures for a length of time; en 1994. Contrast il y a there is. déjà, jamais, rien, encore with avoir: je n'ai rien dit.",
+     "words": [
+      "fait = done, made",
+      "vu = seen",
+      "pris = taken",
+      "mis = put",
+      "dit = said",
+      "écrit = written",
+      "lu = read",
+      "eu = had",
+      "été = been",
+      "ouvert = opened",
+      "reçu = received",
+      "il y a deux ans = two years ago",
+      "pendant = for, during",
+      "vrai / vraie = true"
+     ],
+     "traps": "J'ai faisé; j'ai lisé; pour deux heures; il y a with future sense; eu sounded as e-u instead of u; writing été as avoir's form; depuis for a finished time; rien after the participle."
+    },
+    {
+     "id": "a1-09-l3",
+     "title": "Gone, come, stayed, born",
+     "teaches": "Perfect with être: aller allé, venir venu, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, naître né, mourir mort, devenir, retourner. Agreement: elle est partie, ils sont partis, elles sont parties; je suis allé or allée. No -s or -e sound changes except mort / morte. Contrast j'ai perdu, je suis allé. né(e) en.",
+     "words": [
+      "entrer = to go in, come in",
+      "monter = to go up",
+      "descendre = to go down",
+      "revenir: revenu / revenue = to come back",
+      "tomber = to fall",
+      "rentrer = to go home",
+      "retourner = to go back",
+      "naître: né / née = to be born",
+      "mourir: mort / morte = to die",
+      "devenir: devenu / devenue = to become",
+      "partir: parti / partie = to leave",
+      "la mer = the sea",
+      "en colère = angry",
+      "seul / seule = alone"
+     ],
+     "traps": "J'ai allé; je suis travaillé; elle est parti without e; agreement with avoir here; ils sont arrivé; tomber with avoir."
+    }
+   ],
+   "story": "On Monday Nina tells Karim everything. They found dust, tools, two work tables and a calendar that stayed on May 1994. On a photo they saw a young Lucien and a young woman laughing, and on the back, J. et L.; in a drawer Théo found a box of letters in the same hand as the cards, all closed. Then Monsieur Morel came in, saw the box, said nothing and went out. Nina called him, but he did not answer. This morning the sixth card came, from Chalon-sur-Saône: « Tu as reçu mes lettres ? »",
+   "texts": [
+    "A small news item: a wallet found on the tram goes home after thirteen years (news in brief)",
+    "Nina's diary for one bad Monday (diary)"
+   ],
+   "dictation": "Past participles -é, -i, -u, -is, -t, and agreement after être in elle est, ils sont, elles sont.",
+   "translate": "What they found in the shop, told in order",
+   "scene": "The neighbour Claire, tu, has heard noises: you explain what you did on Saturday, what you saw and that you are sorry.",
+   "writing": [
+    "Write what you did last weekend in eight sentences, at least three with être.",
+    "Write the news item about an object that came home."
+   ],
+   "recycle": "Dates and months, near future, reflexives in the present, il y a in both senses, adjectives."
+  },
+  {
+   "id": "a1-10",
+   "title": "Two friends",
+   "goal": "Talk about people and things you have already named, compare them, and spell the pairs that sound the same.",
+   "canDo": [
+    "replace a noun by it, him, her or them",
+    "compare two people or things",
+    "say which is best",
+    "choose between spellings that sound alike"
+   ],
+   "lessons": [
+    {
+     "id": "a1-10-l1",
+     "title": "Him, her, it and them",
+     "teaches": "Direct object pronouns me, te, le, la, l', nous, vous, les, before the verb: je la connais, je ne le vois pas, je vais les lire, tu m'attends ? In commands only the chunks regarde-le, attends-moi. connaître: je connais, il connaît, nous connaissons (people, places) against savoir: je sais, nous savons (facts). In the past only the glossed chunk je l'ai vu.",
+     "words": [
+      "connaître = to know (a person, a place)",
+      "savoir = to know (a fact), to know how",
+      "comprendre = to understand",
+      "aider = to help",
+      "quitter = to leave (a person, a place)",
+      "garder = to keep",
+      "montrer = to show",
+      "rencontrer = to meet",
+      "le = him, it",
+      "la = her, it",
+      "les = them",
+      "une vérité = a truth",
+      "un métier = a trade, job",
+      "une main = a hand"
+     ],
+     "traps": "Je connais lui; je vois la; pronoun after the verb; je le sais for a person; attendre pour elle; l' forgotten; je vais le les; regarder and écouter needing a direct pronoun."
+    },
+    {
+     "id": "a1-10-l2",
+     "title": "More, less, as much",
+     "teaches": "plus / moins / aussi + adjective + que; plus de, moins de, autant de + noun; plus, moins, aussi, autant + adverb or verb. bon / meilleur(e), bien / mieux, mauvais / pire. Superlative: le plus petit, la plus belle, le meilleur; with de after it. Stressed pronouns after que: plus grand que moi, que lui, qu'elle.",
+     "words": [
+      "plus ... que = more ... than",
+      "moins ... que = less ... than",
+      "aussi ... que = as ... as",
+      "meilleur / meilleure = better (adjective)",
+      "mieux = better (adverb)",
+      "pire = worse",
+      "le plus = the most",
+      "autant de = as much, as many",
+      "rapide = fast",
+      "lent / lente = slow",
+      "calme = calm",
+      "fort / forte = strong, good at",
+      "moi / lui / elle / eux = me, him, her, them (after que)",
+      "un prix = a price, prize"
+     ],
+     "traps": "Plus bon; meilleur for mieux; plus que belle; que il for que lui; the best in the town put with dans in place of de; more than ten said with plus que for plus de; final s of plus sounded or not."
+    },
+    {
+     "id": "a1-10-l3",
+     "title": "Pairs that fool the ear",
+     "teaches": "ces / ses / c'est / s'est, ce / se, la / l'a / là, ma / m'a, mes / mais, on a / on n'a, quel / qu'elle, leur / leurs, sa / ça. And the silent agreement of participles after être: arrivé, arrivée, arrivés, arrivées sound the same; find the subject, then write the ending. A step by step way to write a dictation: mean, count, gender, person.",
+     "words": [
+      "se souvenir: je me souviens = to remember",
+      "le monde = the world, people",
+      "tout le monde = everyone",
+      "cette fois = this time",
+      "ces jours-là = those days",
+      "un secret = a secret",
+      "une histoire = a story",
+      "une voix = a voice",
+      "dire la vérité = to tell the truth",
+      "un retour = a return",
+      "une fin = an end",
+      "vouloir dire = to mean"
+     ],
+     "traps": "C'est for ses; se instead of ce before a noun; on a pas without n'; arrivés for one woman; l'a and la swapped; leur given an s before a verb; quel and qu'elle.",
+     "room": "sound and spelling"
+    }
+   ],
+   "story": "For ten days Monsieur Morel says nothing, then one evening he knocks on the door with a cake. The woman is Jeanne Roussel: they had (glossed chunk) the shop together, and she was (glossed chunk) faster and better than him. She wanted to see the sea, he preferred to stay, and on a Friday in May 1994, at ten past four, she left and he stopped the clock. He kept all her letters, but he never opened them. Nina asks if he wants to read them now; he is afraid to, so she reads the first one to him. The next morning the seventh card comes, from Dole: « Tu m'attends ? »",
+   "texts": [
+    "Two neighbours each describe the same house cat, and they do not agree (two opinions)",
+    "A short comparison of two ways to travel from Dole to Besançon: train and bicycle (advice column)"
+   ],
+   "dictation": "ces / ses / c'est, ce / se, la / l'a, and participle agreement in a short connected text about Jeanne and Lucien.",
+   "translate": "A portrait of the two friends and how they differ",
+   "scene": "You are choosing between two flats with a friend, tu: compare them, use it and them, decide which is better and why.",
+   "writing": [
+    "Compare two people you know well in eight sentences.",
+    "Write a letter of six sentences to somebody you have not seen for a long time."
+   ],
+   "recycle": "Perfect tense with both helpers, agreement, adjectives, il y a with a time, possessives."
+  },
+  {
+   "id": "a1-11",
+   "title": "How long?",
+   "goal": "Say how long things have lasted or lasted, talk about past routines of getting up and meeting, and ask politely.",
+   "canDo": [
+    "say since when and for how long",
+    "use reflexive verbs in the past",
+    "use moi, toi, lui after prepositions",
+    "ask polite questions of strangers"
+   ],
+   "lessons": [
+    {
+     "id": "a1-11-l1",
+     "title": "Since, for, ago",
+     "teaches": "depuis + present for what still goes on: j'habite ici depuis six mois; depuis quand ? depuis combien de temps ? pendant + perfect for a finished length; il y a + perfect for a moment; dans for a future moment. depuis que glossed as a chunk. ça fait deux ans que as a chunk.",
+     "words": [
+      "depuis = since, for (still going on)",
+      "depuis quand ? = since when?",
+      "combien de temps = how long",
+      "longtemps = a long time",
+      "un siècle = a century",
+      "une année = a year",
+      "réparer = to repair",
+      "marcher = to work (of a machine)",
+      "ça fait deux ans que = it has been two years that",
+      "une roue = a wheel",
+      "une aiguille = a needle, clock hand",
+      "propre = clean",
+      "un coup = a knock, blow",
+      "un instant = a moment"
+     ],
+     "traps": "J'ai habité ici depuis six mois; pour six mois; il y a six mois que je travaille; depuis with a finished time; année and an confused; attendre depuis as I waited."
+    },
+    {
+     "id": "a1-11-l2",
+     "title": "We met, we saw each other again",
+     "teaches": "Reflexive verbs in the perfect with être: je me suis levé, elle s'est levée, nous nous sommes rencontrés, ils se sont parlé (recognise: no agreement as the pronoun is not a direct object). Negative: je ne me suis pas levé. se before a vowel s'est. each other: se voir, se parler, se téléphoner. Stressed pronouns after avec, sans, chez, pour: avec lui, sans elle, chez eux.",
+     "words": [
+      "se rencontrer = to meet (each other)",
+      "se retrouver = to meet again, meet up",
+      "se parler = to talk to each other",
+      "se disputer = to quarrel",
+      "se quitter = to part",
+      "se dépêcher = to hurry",
+      "se tromper = to make a mistake",
+      "sans = without",
+      "avec lui / avec elle = with him / with her",
+      "chez eux = at their place",
+      "une dispute = a quarrel",
+      "une amitié = a friendship",
+      "encore = again, still"
+     ],
+     "traps": "Je m'ai levé; je me suis levé without e for a woman; adding s to ils se sont parlé; je ne me pas; avec il; sans ils; leaving out the reflexive in we met."
+    },
+    {
+     "id": "a1-11-l3",
+     "title": "Polite questions",
+     "teaches": "Inversion in fixed polite questions: Pouvez-vous ? Avez-vous ? Voulez-vous ? Quel âge avez-vous ? Où habitez-vous ? with -t- in y a-t-il ? a-t-il ? parle-t-elle ? Questions with a preposition first: à qui, avec qui, de quoi, pour combien de temps. Qui est-ce qui, recognise. Comparison with est-ce que. Writing a polite message: Madame, Monsieur, je vous remercie, cordialement.",
+     "words": [
+      "pouvez-vous ... ? = can you ... ?",
+      "avez-vous ... ? = do you have ... ?",
+      "à qui ... ? = to whom ... ? whose ... ?",
+      "avec qui ... ? = with whom ... ?",
+      "de quoi ... ? = about what ... ?",
+      "un renseignement = a piece of information",
+      "remercier = to thank",
+      "un accueil = a reception desk",
+      "un service = a favour, service",
+      "déranger = to disturb",
+      "un monsieur = a gentleman",
+      "une dame = a lady",
+      "une sacoche = a saddle bag",
+      "cordialement = kind regards"
+     ],
+     "traps": "Avez-vous est-ce que; inversion with je; a il without t; qui for whom with a preposition left at the end (English who with); as-tu in a stranger's message; cordialement to a friend; est-ce que after quel without a verb."
+    }
+   ],
+   "story": "Lucien has not repaired a clock for thirty years, but now he gets up early and works with Théo every Saturday. The old clock is clean, and only one thing is missing, a tiny spring that Jeanne always made herself. Then a card comes without a stamp: « Pouvez-vous être à l'heure, monsieur ? Demain, 16 h 10, au pont. » Bruno has seen a woman with grey hair, a red bicycle and two saddle bags. In the evening Lucien puts on his hat, takes it off and puts it on again. The next day his door is open and he is not there.",
+   "texts": [
+    "An interview with a retired watchmaker in the local paper, with careful polite questions (interview)",
+    "Théo's account of how he and Lucien met, quarrelled and started again (short memoir)"
+   ],
+   "dictation": "Reflexive past forms with agreement, depuis and pendant, and the hyphens in polite questions.",
+   "translate": "The story of the shop, with depuis, pendant and il y a",
+   "scene": "At the reception of a hotel, polite vous: you ask for a cyclist who may be staying there, how long she has been there and if you may leave a message.",
+   "writing": [
+    "Write an email to a hotel: ask four polite questions, thank them, sign off.",
+    "Write about a friendship: how you met, how long you have known each other, a quarrel or a reunion."
+   ],
+   "recycle": "Object pronouns, perfect with être, comparison, reflexives in the present."
+  },
+  {
+   "id": "a1-12",
+   "title": "Ten past four",
+   "goal": "Tell a whole story, link sentences, and write it down with every silent ending.",
+   "canDo": [
+    "talk to and about someone with lui and leur",
+    "join sentences with qui, quand, parce que and donc",
+    "tell a short story from start to finish",
+    "write a dictation of several sentences with agreement throughout"
+   ],
+   "lessons": [
+    {
+     "id": "a1-12-l1",
+     "title": "To him, to her, to them",
+     "teaches": "Indirect object pronouns me, te, lui, nous, vous, leur with verbs that take à: parler à, dire à, donner à, écrire à, téléphoner à, demander à, répondre à, plaire à. Same place as the other pronouns. lui is him or her. leur without s. Contrast je le vois with je lui parle. One pronoun at a time here. Phrases: ça me plaît, ça lui fait plaisir.",
+     "words": [
+      "donner à = to give to",
+      "demander à = to ask (someone)",
+      "dire à = to tell (someone)",
+      "téléphoner à = to phone",
+      "écrire à = to write to",
+      "plaire à: ça me plaît = I like it",
+      "lui = to him, to her",
+      "leur (before a verb) = to them",
+      "une raison = a reason",
+      "un silence = a silence",
+      "pardonner à = to forgive",
+      "un ressort = a spring",
+      "un message = a message",
+      "un paquet = a packet"
+     ],
+     "traps": "Je lui vois; je la téléphone; je demande lui; leurs before a verb; à lui used after the verb; je parle elle; the two pronouns together, left for later."
+    },
+    {
+     "id": "a1-12-l2",
+     "title": "Joining it up",
+     "teaches": "qui joining two sentences, subject only: la femme qui arrive, c'est lui qui a répondu. quand, parce que, mais, donc, alors, puis, d'abord, pendant que as a chunk. Story order words. C'est ... qui for insistence. Every present and past form met so far used together. que, dont and où joining words are left to A2, with où for a place noted as the same word as the question.",
+     "words": [
+      "qui (joining) = who, which",
+      "donc = so, therefore",
+      "alors = so, then",
+      "pendant que = while",
+      "soudain = suddenly",
+      "quelqu'un = someone",
+      "un rendez-vous = an appointment, date",
+      "un chapeau = a hat",
+      "un bruit = a noise",
+      "une vie = a life",
+      "sourire = to smile",
+      "recommencer = to start again",
+      "se taire: il se tait = to go quiet",
+      "de nouveau = again"
+     ],
+     "traps": "Qui for an object, l'homme que je vois (left for A2); qui omitted as in the English man I saw; parce que and donc reversed; verb agreeing with qui wrongly; c'est moi qui est for c'est moi qui suis; pendant que confused with pendant."
+    },
+    {
+     "id": "a1-12-l3",
+     "title": "Reading aloud and the whole dictation",
+     "teaches": "Speaking in groups: the voice goes up and comes down at the end. Linked consonants that must sound: un ami, mes amis, nous avons, ils ont, très utile, dans un; must not: after et, after a singular noun, before h aspiré (les héros, le haut). h mute against h aspirated. Then a whole-text agreement method: underline the subject, count, gender, then check article, noun, adjective, verb, participle. The final dictation of the course.",
+     "words": [
+      "le haut = the top",
+      "un héros = a hero",
+      "les hommes = men, people",
+      "utile = useful",
+      "une phrase = a sentence",
+      "un groupe = a group",
+      "respirer = to breathe",
+      "tout à coup = suddenly",
+      "l'eau (f) = water",
+      "un bord / au bord de = an edge / on the edge of",
+      "une virgule = a comma",
+      "un point = a full stop"
+     ],
+     "traps": "Liaison in et elle; liaison after a singular noun; h aspirated joined; every word stressed alike; -s left off a plural adjective; participle not checked; commas breathed as full stops.",
+     "room": "sound and spelling"
+    }
+   ],
+   "story": "They all look for Lucien, and Théo thinks of the bridge: he has been there since noon, with his hat and no words. At ten past four a red bicycle stops, and Jeanne tells him that for once he is early. She gives him a little paper packet with the spring in it, and he tells her that he has read all her letters. They go home, the clock starts again, and for the first time Lucien says tu to Nina. Then Jeanne turns the clock over and stops smiling. Inside, under Morel and under Roussel, there is a third name, and nobody knows it.",
+   "texts": [
+    "The letter Lucien read first: Jeanne by the sea in June 1994, eight plain sentences (letter)",
+    "A short article in the local paper about the shop that opens again (article)"
+   ],
+   "dictation": "A connected text of twelve sentences: liaison, silent plurals, participle agreement and homophones together.",
+   "translate": "The meeting on the bridge, told in the past",
+   "scene": "You meet somebody you have not seen for years, tu: greetings, how long it has been, what each of you has done, what you are going to do now.",
+   "writing": [
+    "Tell the story of the year in rue du Cadran in twelve sentences, with qui, quand, parce que, donc.",
+    "Write the reply Lucien puts in Jeanne's hand: six to ten sentences with lui, le, la or leur where natural."
+   ],
+   "recycle": "Everything: both past helpers, reflexives, object pronouns, depuis, comparison, near future, agreement in every sentence. The scenes and tests draw on all twelve chapters."
+  }
+ ],
+ "later": [
+  "relative que, dont and où",
+  "the si sentences (real, unreal)",
+  "the passive",
+  "reported speech",
+  "the imperfect and its contrast with the perfect",
+  "future, conditional and subjunctive",
+  "object pronouns with agreement of the participle, two pronouns together, y and en beyond set chunks",
+  "possessive and demonstrative pronouns (le mien, celui)",
+  "inversion beyond the fixed polite questions",
+  "ne ... que, ni ... ni, personne as subject",
+  "adverbs in -ment, gerund en + -ant"
+ ]
+}

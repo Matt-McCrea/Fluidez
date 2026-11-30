@@ -168,6 +168,7 @@
     top.appendChild(button('arc-gear', '⚙', settings, 'Settings'));
     wrap.appendChild(top);
     if (SK) wrap.appendChild(SK.modeToggle());
+    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
 
     // the one thing to do next, spotlit: a move up, else the weekly check
     var g0 = guideNode();
@@ -186,6 +187,7 @@
 
     wrap.appendChild(el('div', 'arc-foot',
       'Verb forms: Qutrub (Taha Zerrouki). Word order: CAMeL Arabic frequency lists. Noto Naskh Arabic (OFL).'));
+    var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
 
@@ -1040,6 +1042,7 @@
     wrap.appendChild(button('arc-chip', 'Show the Arabic keyboard guide again', function () {
       try { localStorage.removeItem('talaqa.kbd'); } catch (e) {}
     }));
+    var bl = backupLink(); if (bl) { wrap.appendChild(el('div', 'arc-group', 'Backup')); wrap.appendChild(bl); }
     h.appendChild(wrap);
   }
 
@@ -1146,7 +1149,28 @@
     }
   }
 
-  window.ARArcade = { board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
+  /* ---- Hoy (the desk's practice round) and Backup: both live in ../shared/ ---- */
+  var HOY_INIT = false;
+  function hoyCard() {
+    if (!window.Hoy) return null;
+    if (!HOY_INIT) {
+      HOY_INIT = true;
+      window.Hoy.init({
+        ns: 'talaqa.', lang: 'ar', htmlLang: 'ar', label: 'اليوم · Al-yawm', host: host,
+        check: function (given, o) { return window.AR.check(given, [o.x].concat(o.alts || [])); },
+        onOpen: function () { pushView('hoy'); }, onExit: goBack,
+        top: function (t) { return topBar(t); }
+      });
+    }
+    return window.Hoy.card();
+  }
+  function backupOpen() {
+    pushView('backup');
+    window.Backup.open(host(), { ns: 'talaqa.', name: 'Ṭalāqa', lang: 'en', top: function (t) { return topBar(t); } });
+  }
+  function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
+
+  window.ARArcade = { hoyCard: hoyCard, backupLink: backupLink, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
     GAMES: GAMES, checkCard: checkCard, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, levelPicker: levelPicker, settings: settings, startShelf: startShelf };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

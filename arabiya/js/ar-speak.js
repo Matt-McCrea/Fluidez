@@ -317,6 +317,8 @@ window.ARSpeak = (function () {
     var H = window.ARHuruf;
     var w = el('div', 'arc arc-first arc-talk');
     w.appendChild(modeToggle());
+    var hc = window.ARArcade && window.ARArcade.hoyCard ? window.ARArcade.hoyCard() : null;
+    if (hc) w.appendChild(hc);
     // the weekly check shows on Talk as well, since Talk is where the app opens
     var g0 = window.ARArcade && window.ARArcade.guideNode ? window.ARArcade.guideNode() : null;
     if (g0) { w.appendChild(g0); w.classList.add('arc-guided'); }
@@ -342,6 +344,8 @@ window.ARSpeak = (function () {
       row.appendChild(b);
       w.appendChild(row);
     }
+    var bl = window.ARArcade && window.ARArcade.backupLink ? window.ARArcade.backupLink() : null;
+    if (bl) w.appendChild(bl);
     show(w);
   }
 

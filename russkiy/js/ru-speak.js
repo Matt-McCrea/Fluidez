@@ -296,6 +296,8 @@ window.RUSpeak = (function () {
     var H = window.RUBukvy;
     var w = el('div', 'arc arc-first arc-talk');
     w.appendChild(modeToggle());
+    var hc = window.RUArcade && window.RUArcade.hoyCard ? window.RUArcade.hoyCard() : null;
+    if (hc) w.appendChild(hc);
     // the weekly check shows on Talk as well, since Talk is where the app opens
     var g0 = window.RUArcade && window.RUArcade.guideNode ? window.RUArcade.guideNode() : null;
     if (g0) { w.appendChild(g0); w.classList.add('arc-guided'); }
@@ -321,6 +323,8 @@ window.RUSpeak = (function () {
       row.appendChild(b);
       w.appendChild(row);
     }
+    var bl = window.RUArcade && window.RUArcade.backupLink ? window.RUArcade.backupLink() : null;
+    if (bl) w.appendChild(bl);
     show(w);
   }
 

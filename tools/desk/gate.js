@@ -1,0 +1,235 @@
+'use strict';
+// node tools/desk/gate.js <lang>: validates chapter data against docs/desktop/SPEC.md
+const fs = require('fs'), vm = require('vm');
+const { R } = require('./lib-out');
+const lang = process.argv[2];
+if (!lang) { console.error('usage: node tools/desk/gate.js <es|fr|nl|ru|ar|ga>'); process.exit(1); }
+const AUTHORED = lang !== 'es';
+const errs = [], warns = [];
+let curCh = '';
+const E = m => errs.push((curCh ? '[' + curCh + '] ' : '') + m), W = m => warns.push((curCh ? '[' + curCh + '] ' : '') + m);
+
+// ---- load
+let chapters = [], course = null, source = '';
+const srcDir = R + 'tools/desk/src/' + lang + '/';
+const hasSrc = fs.existsSync(srcDir) && fs.readdirSync(srcDir).some(f => /^ch\d+\.json$/.test(f));
+if (hasSrc) {
+  source = srcDir;
+  fs.readdirSync(srcDir).filter(f => /^ch\d+\.json$/.test(f)).sort().forEach(f => {
+    try { chapters.push(JSON.parse(fs.readFileSync(srcDir + f, 'utf8'))); } catch (e) { E(f + ' is not valid JSON: ' + e.message); }
+  });
+} else {
+  const dd = R + 'desk/' + lang + '/data/'; source = dd;
+  if (!fs.existsSync(dd + 'course.js')) { console.error('no data for ' + lang + ' (looked in ' + srcDir + ' and ' + dd + ')'); process.exit(1); }
+  const sb = { window: {} }; sb.window = sb; vm.createContext(sb);
+  vm.runInContext(fs.readFileSync(dd + 'course.js', 'utf8'), sb); course = sb.DESK_COURSE;
+  fs.readdirSync(dd + 'ch').filter(f => /\.js$/.test(f)).sort().forEach(f => {
+    const c = { Desk: { chapter(x) { chapters.push(x); } } }; c.window = c; vm.createContext(c);
+    try { vm.runInContext(fs.readFileSync(dd + 'ch/' + f, 'utf8'), c); } catch (e) { E(f + ': ' + e.message); }
+  });
+}
+
+const wc = s => String(s || '').split(/\s+/).filter(Boolean).length;
+const str = s => typeof s === 'string' && s.trim().length > 0;
+const DASH = /[—–―‒]|&mdash;|&ndash;|(^|\s)-(\s|$)/;
+const TAGS = { i: 1, b: 1, em: 1, strong: 1, br: 1, u: 1, span: 1 };
+function plain(h) { return String(h || '').replace(/<[^>]+>/g, ' '); }
+function html(h, where) {
+  String(h || '').replace(/<\/?([a-z0-9]+)([^>]*)>/gi, (m, t, a) => {
+    if (!TAGS[t.toLowerCase()]) E(where + ': disallowed tag <' + t + '>');
+    else if (t.toLowerCase() === 'span' && a && !/^\s*class="ok"\s*$/.test(a)) E(where + ': span with attributes');
+    return '';
+  });
+}
+function dashScan(o, key, where) {
+  if (typeof o === 'string') { if (key !== 'pattern' && key !== 'flags' && DASH.test(o)) E('dash in ' + where + ': ' + o.slice(0, 60)); return; }
+  if (Array.isArray(o)) { o.forEach((v, i) => dashScan(v, key, where)); return; }
+  if (o && typeof o === 'object') Object.keys(o).forEach(k => dashScan(o[k], k, where + '.' + k));
+}
+function sent(s, where, needEn, needTr) {
+  if (!s || !str(s.x)) { E(where + ': sentence has no x'); return; }
+  if (needEn && !str(s.en)) E(where + ': sentence has no en: ' + s.x.slice(0, 40));
+  if (needTr && !str(s.tr)) E(where + ': sentence has no tr: ' + s.x.slice(0, 40));
+}
+function textObj(t, where, ids) {
+  if (!str(t.id)) E(where + ': text has no id'); else { if (ids[t.id]) E(where + ': duplicate id ' + t.id); ids[t.id] = 1; }
+  if (!str(t.title)) E(where + ': no title');
+  if (!Array.isArray(t.paras) || !t.paras.length) E(where + ' ' + t.id + ': no paras');
+  (t.paras || []).forEach(p => { if (!Array.isArray(p)) E(where + ' ' + t.id + ': para is not an array'); else p.forEach(s => sent(s, where + ' ' + t.id, AUTHORED, AUTHORED && (lang === 'ar' || lang === 'ru'))); });
+  if (!Array.isArray(t.gloss)) E(where + ' ' + t.id + ': gloss missing'); else t.gloss.forEach(g => { if (!str(g.x) || !str(g.en)) E(where + ' ' + t.id + ': bad gloss'); });
+  if (!Array.isArray(t.questions)) E(where + ' ' + t.id + ': questions missing');
+  (t.questions || []).forEach((q, i) => {
+    if (!str(q.q)) E(where + ' ' + t.id + ' q' + i + ': no q');
+    if (q.options) { if (!Array.isArray(q.options) || q.options.length < 2) E(where + ' ' + t.id + ' q' + i + ': options'); else if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) E(where + ' ' + t.id + ' q' + i + ': answer out of range'); }
+    else if (!Array.isArray(q.accept) || !q.accept.length) E(where + ' ' + t.id + ' q' + i + ': needs options+answer or accept');
+  });
+  return (t.paras || []).reduce((n, p) => n + p.reduce((m, s) => m + wc(s.x), 0), 0);
+}
+function check(c, where) {
+  if (!c || !str(c.label) || !str(c.type)) E(where + ': check needs label and type');
+}
+const KINDS = { choose: 1, type: 1, gap: 1, order: 1, match: 1, personal: 1 };
+function item(kind, it, where, lessonIds) {
+  switch (kind) {
+    case 'choose': if (!str(it.q)) E(where + ': choose has no q'); if (!Array.isArray(it.options) || it.options.length < 2) E(where + ': choose needs options'); else if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer >= it.options.length) E(where + ': answer out of range'); else if (new Set(it.options).size !== it.options.length) E(where + ': duplicate options'); break;
+    case 'type': if (!str(it.en) || !str(it.x)) E(where + ': type needs en and x'); if (it.alts && !Array.isArray(it.alts)) E(where + ': alts not an array'); break;
+    case 'gap': if (!str(it.q) || !/___/.test(it.q)) E(where + ': gap q must contain ___'); if (!str(it.x)) E(where + ': gap has no x'); break;
+    case 'order': if (!str(it.en) || !str(it.x)) E(where + ': order needs en and x'); if (it.chips && !Array.isArray(it.chips)) E(where + ': chips'); break;
+    case 'match': if (!str(it.x) || !str(it.en)) E(where + ': match pair needs x and en'); break;
+    case 'personal': if (!str(it.prompt) || !str(it.model)) E(where + ': personal needs prompt and model'); if (!Array.isArray(it.checks) || !it.checks.length) E(where + ': personal needs checks'); else it.checks.forEach(c => check(c, where)); break;
+    default: E(where + ': unknown kind ' + kind);
+  }
+}
+function blockWords(b) {
+  switch (b.t) {
+    case 'h': return wc(b.text); case 'p': case 'note': return wc(plain(b.html)); case 'model': return wc(b.title) + wc(plain(b.html));
+    case 'list': return b.items.reduce((n, h) => n + wc(plain(h)), 0);
+    case 'table': return b.head.concat(...b.rows).reduce((n, c) => n + wc(plain(c)), 0);
+    case 'ex': return b.items.reduce((n, i) => n + wc(i.x) + wc(i.en), 0);
+    case 'tabs': return b.tabs.reduce((n, t) => n + t.blocks.reduce((m, x) => m + blockWords(x), 0), 0);
+  } return 0;
+}
+function hasBlock(bl, t) { return bl.some(b => b.t === t || (b.t === 'tabs' && b.tabs.some(x => hasBlock(x.blocks, t)))); }
+function checkBlock(b, where) {
+  if (!b || typeof b !== 'object') { E(where + ': bad block'); return; }
+  switch (b.t) {
+    case 'h': if (!str(b.text)) E(where + ': h text'); break;
+    case 'p': case 'note': if (!str(b.html)) E(where + ': empty ' + b.t); html(b.html, where); break;
+    case 'model': if (!str(b.html)) E(where + ': model html'); html(b.html, where); break;
+    case 'list': if (!Array.isArray(b.items) || !b.items.length) E(where + ': empty list'); else b.items.forEach(h => html(h, where)); break;
+    case 'table':
+      if (!Array.isArray(b.head) || !Array.isArray(b.rows) || !b.rows.length) { E(where + ': table needs head and rows'); break; }
+      b.rows.forEach((r, i) => { if (!Array.isArray(r) || r.length !== b.head.length) E(where + ': table row ' + i + ' has ' + (r && r.length) + ' cells, head has ' + b.head.length); else r.forEach(h => html(h, where)); });
+      b.head.forEach(h => html(h, where)); break;
+    case 'ex': if (!Array.isArray(b.items) || !b.items.length) E(where + ': empty ex'); else b.items.forEach(i => { if (!str(i.x) || !str(i.en)) E(where + ': ex item needs x and en'); }); break;
+    case 'tabs': if (!Array.isArray(b.tabs) || !b.tabs.length) E(where + ': empty tabs'); else b.tabs.forEach(t => { if (!str(t.label) || !Array.isArray(t.blocks)) E(where + ': tab shape'); else t.blocks.forEach(x => checkBlock(x, where)); }); break;
+    default: E(where + ': unknown block type ' + b.t);
+  }
+}
+const AR_LET = /[ء-يٱ-ۓ]/g, AR_HARAKA = /[ً-ْٰ]/;
+function arCheck(s, where, out) {
+  (String(s).match(/[ء-ْٰٱ-ۓ]+/g) || []).forEach(w => { const letters = (w.match(AR_LET) || []).length; if (letters >= 3 && !AR_HARAKA.test(w)) out.push(where + ': unvowelled ' + w); });
+}
+const RU_V = /[аеёиоуыэюяАЕЁИОУЫЭЮЯ]/g;
+function ruCheck(s, where, out) {
+  (String(s).match(/[Ѐ-ӿ́]+/g) || []).forEach(w => { const v = (w.match(RU_V) || []).length; if (v >= 2 && !/́/.test(w) && !/ё/i.test(w)) out.push(where + ': no stress on ' + w); });
+}
+function eachSent(ch, fn) {
+  ['story', 'texts'].forEach(k => (ch[k] || []).forEach(t => t.paras.forEach(p => p.forEach(s => fn(s, k + ' ' + t.id)))));
+  (ch.dictation || []).forEach(d => d.lines.forEach(s => fn(s, 'dictation ' + d.id)));
+  (ch.back || []).forEach(d => d.sents.forEach(s => fn(s, 'back ' + d.id)));
+}
+
+const seenCh = {}, seenLesson = {}, seenGlobal = {};
+const minmax = (n, lo, hi, what, hard) => { if (n < lo || n > hi) (hard ? E : W)(what + ' is ' + n + ', want ' + lo + ' to ' + hi); };
+const markIds = (arr, what) => { const s = {}; (arr || []).forEach(x => { if (s[x.id]) E('duplicate ' + what + ' id ' + x.id); s[x.id] = 1; if (seenGlobal[what + x.id]) E('duplicate ' + what + ' id across chapters ' + x.id); seenGlobal[what + x.id] = 1; }); };
+
+chapters.filter(ch => !ch.library).forEach(ch => {
+  curCh = ch.id;
+  if (!/^(a1|a2|b1|b2|c1)-\d\d$/.test(ch.id || '')) E('bad chapter id ' + ch.id);
+  if (seenCh[ch.id]) E('duplicate chapter id'); seenCh[ch.id] = 1;
+  if (!ch.id || ch.band !== ch.id.split('-')[0].toUpperCase()) E('band does not match id');
+  if (!Number.isInteger(ch.n) || ch.id.split('-')[1] !== String(ch.n).padStart(2, '0')) E('n does not match id');
+  if (!str(ch.title) || !str(ch.goal)) E('title and goal needed');
+  if (!Array.isArray(ch.canDo) || !ch.canDo.length) E('canDo needed');
+  const soft = ch.optional && !AUTHORED;   // optional deep chapters: quantities are warnings
+  dashScan(ch, '', 'chapter');
+  ['lessons', 'story', 'texts', 'dictation', 'translate', 'back', 'scenes', 'writing', 'test'].forEach(k => { if (!Array.isArray(ch[k])) E(k + ' must be an array'); });
+  if (!Array.isArray(ch.lessons) || !Array.isArray(ch.test)) return;
+  const lids = {};
+  ch.lessons.forEach(l => {
+    const w = 'lesson ' + l.id;
+    if (!str(l.id)) E('lesson without id'); else { if (seenLesson[l.id]) E('duplicate lesson id ' + l.id); seenLesson[l.id] = 1; lids[l.id] = 1; }
+    if (!str(l.title) || !str(l.intro)) E(w + ': title and intro needed');
+    if (typeof l.canDo !== 'string') E(w + ': canDo must be a string');
+    if (!Array.isArray(l.words) || !l.words.length) E(w + ': words needed'); else l.words.forEach(x => { if (!str(x.x) || !str(x.en)) E(w + ': word needs x and en'); });
+    if (!Array.isArray(l.blocks) || !l.blocks.length) E(w + ': blocks needed'); else l.blocks.forEach(b => checkBlock(b, w));
+    if (!Array.isArray(l.rules) || l.rules.length < 2 || l.rules.length > 5) E(w + ': rules must be 2 to 5 lines (' + (l.rules && l.rules.length) + ')');
+    (l.rules || []).forEach(r => { if (!str(r) || r.length > 200) E(w + ': rule too long or empty'); });
+    if (!Array.isArray(l.sets) || !l.sets.length) E(w + ': sets needed');
+    (l.sets || []).forEach((s, si) => {
+      const sw = w + ' set ' + si;
+      if (!KINDS[s.kind]) E(sw + ': unknown kind ' + s.kind);
+      if (!str(s.title)) E(sw + ': title');
+      if (!Array.isArray(s.items) || !s.items.length) { E(sw + ': items needed'); return; }
+      if (s.kind === 'match') minmax(s.items.length, 4, 8, sw + ' match pairs', true);
+      s.items.forEach((it, ii) => item(s.kind, it, sw + ' item ' + ii));
+    });
+    if (AUTHORED) {
+      const iw = wc(l.intro); minmax(iw, 40, 90, w + ' intro words', true);
+      minmax(l.words.length, 8, 14, w + ' words', true);
+      const bw = (l.blocks || []).reduce((n, b) => n + blockWords(b), 0); minmax(bw, 250, 450, w + ' block words', true);
+      if (!hasBlock(l.blocks, 'table')) E(w + ': needs a table'); if (!hasBlock(l.blocks, 'ex')) E(w + ': needs an ex block');
+      minmax(l.sets.length, 3, 4, w + ' sets', true);
+      l.sets.forEach((s, si) => { if (s.kind !== 'match' && s.kind !== 'personal') minmax(s.items.length, 6, 10, w + ' set ' + si + ' items', true); });
+      if (!l.sets.some(s => s.kind === 'type')) E(w + ': needs a type set');
+      if (!l.sets.some(s => s.kind === 'gap' || s.kind === 'order')) E(w + ': needs a gap or order set');
+    }
+  });
+  const tids = {};
+  const sw = {}; (ch.story || []).forEach(t => { sw[t.id] = textObj(t, 'story', tids); });
+  const xw = {}; (ch.texts || []).forEach(t => { xw[t.id] = textObj(t, 'text', tids); });
+  markIds(ch.story, 'story'); markIds(ch.texts, 'text'); markIds(ch.dictation, 'dictation'); markIds(ch.translate, 'translate'); markIds(ch.back, 'back'); markIds(ch.scenes, 'scene'); markIds(ch.writing, 'writing');
+  (ch.dictation || []).forEach(d => { if (!str(d.id) || !str(d.title) || !Array.isArray(d.lines)) E('dictation shape'); else { d.lines.forEach(s => sent(s, 'dictation ' + d.id, AUTHORED, false));
+    minmax(d.lines.length, AUTHORED ? 8 : 10, AUTHORED ? 12 : 14, 'dictation sentences', !soft);
+    d.lines.forEach(s => { const n = wc(s.x); if (n < 3 || n > (AUTHORED ? 9 : 12)) E('dictation sentence length ' + n + ': ' + s.x.slice(0, 40)); }); } });
+  (ch.translate || []).forEach(t => { if (!str(t.id) || !str(t.title) || !Array.isArray(t.lines)) E('translate shape'); else { minmax(t.lines.length, 5, AUTHORED ? 7 : 8, 'translate lines', true); t.lines.forEach(l => { if (!str(l.en) || !str(l.x)) E('translate line needs en and x'); if (l.alts && !Array.isArray(l.alts)) E('translate alts'); }); } });
+  (ch.back || []).forEach(b => { if (!str(b.id) || !str(b.title) || !Array.isArray(b.sents)) E('back shape'); else { b.sents.forEach(s => sent(s, 'back ' + b.id, AUTHORED, false)); const n = b.sents.reduce((m, s) => m + wc(s.x), 0); minmax(n, AUTHORED ? 40 : 50, AUTHORED ? 90 : 120, 'back words', true); } });
+  (ch.scenes || []).forEach(s => {
+    if (!str(s.id) || !str(s.title) || !str(s.brief) || !Array.isArray(s.turns) || !s.turns.length) { E('scene shape ' + s.id); return; }
+    s.turns.forEach((t, i) => { if (!str(t.npc) || !str(t.npcEn) || !str(t.intent) || !Array.isArray(t.accept) || !t.accept.length) E('scene ' + s.id + ' turn ' + i + ': needs npc, npcEn, intent, accept'); (t.require || []).forEach(c => check(c, 'scene ' + s.id)); });
+    if (AUTHORED) minmax(s.turns.length, 5, 5, 'scene turns', true);
+  });
+  (ch.writing || []).forEach(w => {
+    const ww = 'writing ' + w.id;
+    if (!str(w.id) || !str(w.prompt) || !str(w.model)) E(ww + ': id, prompt and model needed');
+    if (!Number.isInteger(w.minWords)) E(ww + ': minWords'); if (w.maxWords != null && w.maxWords < w.minWords) E(ww + ': maxWords below minWords');
+    if (!Array.isArray(w.checks)) E(ww + ': checks'); else w.checks.forEach(c => check(c, ww));
+    if (w.plan && !Array.isArray(w.plan)) E(ww + ': plan');
+  });
+  if (!AUTHORED && (ch.band === 'B2' || ch.band === 'C1') && !ch.optional && !(ch.writing || []).some(w => w.essay || w.minWords >= 120)) W('no essay task at ' + ch.band);
+  // test
+  (ch.test || []).forEach((it, i) => {
+    const tw = 'test ' + i;
+    if (!str(it.kind) || !KINDS[it.kind]) E(tw + ': kind'); else item(it.kind, it, tw);
+    if (!lids[it.lesson]) E(tw + ': lesson id "' + it.lesson + '" is not in this chapter');
+  });
+  if (AUTHORED) {
+    minmax(ch.lessons.length, 3, 3, 'lessons', true); minmax(ch.story.length, 1, 1, 'story instalments', true); minmax(ch.texts.length, 2, 2, 'texts', true);
+    minmax(ch.dictation.length, 1, 1, 'dictations', true); minmax(ch.translate.length, 1, 1, 'translate paragraphs', true); minmax(ch.back.length, 1, 1, 'back', true);
+    minmax(ch.scenes.length, 1, 1, 'scenes', true); minmax(ch.writing.length, 2, 2, 'writing tasks', true); minmax(ch.test.length, 18, 18, 'test items', true);
+    ch.story.forEach(t => minmax(sw[t.id], 120, 260, 'story words', true)); ch.texts.forEach(t => minmax(xw[t.id], 60, 160, 'text words', true));
+    if (lang === 'ar' || lang === 'ru') {
+      const bad = []; eachSent(ch, (s, w) => (lang === 'ar' ? arCheck : ruCheck)(s.x, w, bad));
+      ch.lessons.forEach(l => l.words.forEach(x => (lang === 'ar' ? arCheck : ruCheck)(x.x, 'lesson ' + l.id + ' word', bad)));
+      bad.slice(0, 15).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); if (bad.length > 15) E('... and ' + (bad.length - 15) + ' more ' + (lang === 'ar' ? 'vowel' : 'stress') + ' problems');
+    }
+  } else {
+    minmax(ch.test.length, 18, 24, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
+    minmax(ch.translate.length, 1, 2, 'translate paragraphs', !soft); minmax(ch.back.length, 1, 2, 'back excerpts', !soft); minmax(ch.writing.length, 3, 6, 'writing tasks', !soft);
+    if (!soft) { minmax(ch.story.length, 1, 12, 'story instalments', true); minmax(ch.dictation.length, 1, 1, 'dictations', true); }
+    minmax(ch.lessons.length, 1, 11, 'lessons', true);
+  }
+  const size = Buffer.byteLength(JSON.stringify(ch)); if (size > 400 * 1024) E('chapter data is ' + Math.round(size / 1024) + 'KB, over 400KB');
+});
+curCh = '';
+// course.js agrees with chapter data
+if (course) {
+  if (course.lang !== lang) E('course.lang is ' + course.lang);
+  if (!str(course.v)) E('course.v missing'); if (!Array.isArray(course.audio)) E('course.audio must be an array');
+  if (!Array.isArray(course.chapters) || course.chapters.length !== chapters.length) E('course.js lists ' + (course.chapters && course.chapters.length) + ' chapters, data has ' + chapters.length);
+  else course.chapters.forEach((cc, i) => {
+    const ch = chapters.find(c => c.id === cc.id); if (!ch) { E('course.js chapter ' + cc.id + ' has no data'); return; }
+    const want = { story: ch.story.length, texts: ch.texts.length, dictation: ch.dictation.length, translate: ch.translate.length, back: ch.back.length, scenes: ch.scenes.length, writing: ch.writing.length, test: ch.test.length };
+    Object.keys(want).forEach(k => { if (!cc.counts || cc.counts[k] !== want[k]) E('course.js counts.' + k + ' for ' + cc.id + ' is ' + (cc.counts && cc.counts[k]) + ', data has ' + want[k]); });
+    if (JSON.stringify(cc.lessons.map(l => l.id)) !== JSON.stringify(ch.lessons.map(l => l.id))) E('course.js lessons differ for ' + cc.id);
+  });
+  course.chapters.forEach(c => { if (!Array.isArray(c.storyIndex) || !Array.isArray(c.textIndex)) E('course chapter ' + c.id + ' has no index'); });
+}
+if (AUTHORED) { const want = 12; const a1 = chapters.filter(c => c.band === 'A1').length; if (chapters.length && a1 !== want) W('A1 has ' + a1 + ' chapters, spec says ' + want); }
+
+console.log('gate ' + lang + ': ' + chapters.length + ' chapters from ' + source.replace(R, ''));
+warns.slice(0, 40).forEach(w => console.log('  warn: ' + w)); if (warns.length > 40) console.log('  ... ' + (warns.length - 40) + ' more warnings');
+errs.slice(0, 60).forEach(e => console.log('  ERROR: ' + e)); if (errs.length > 60) console.log('  ... ' + (errs.length - 60) + ' more errors');
+console.log(errs.length ? 'FAIL: ' + errs.length + ' errors, ' + warns.length + ' warnings' : 'PASS (' + warns.length + ' warnings)');
+process.exit(errs.length ? 1 : 0);

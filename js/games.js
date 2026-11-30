@@ -331,9 +331,6 @@ window.Games = (function () {
     rt.appendChild(el('span', null, 'tu nivel · sube y baja con cada partida'));
     page.appendChild(rt);
 
-    // ---- the league, above everything you play alone ----
-    if (window.Liga) page.appendChild(window.Liga.card());
-
     // ---- today's challenge ----
     page.appendChild(dailyCard());
 

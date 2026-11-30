@@ -161,6 +161,7 @@
     top.appendChild(el('div', 'arc-brand', 'Vlot'));
     top.appendChild(button('arc-level', band() + ' ▾', levelPicker, T('Jouw niveau', 'Change level')));
     wrap.appendChild(top);
+    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
 
     // the one thing to do next, spotlit: a move up, else the weekly check
     var g0 = guideNode();
@@ -176,6 +177,7 @@
 
     wrap.appendChild(el('div', 'arc-foot',
       'Forms and glosses: English Wiktionary via kaikki.org (CC BY-SA 4.0). Word order: FrequencyWords nl, OpenSubtitles (CC BY-SA 4.0).'));
+    var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
 
@@ -1231,7 +1233,28 @@
     }
   }
 
-  window.NLArcade = { board: board, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
+  /* ---- Hoy (the desk's practice round) and Backup: both live in ../shared/ ---- */
+  var HOY_INIT = false;
+  function hoyCard() {
+    if (!window.Hoy) return null;
+    if (!HOY_INIT) {
+      HOY_INIT = true;
+      window.Hoy.init({
+        ns: 'vlot.', lang: 'nl', htmlLang: 'nl', label: 'Vandaag', host: host,
+        check: function (given, o) { return window.NL.check(given, [o.x].concat(o.alts || [])); },
+        onOpen: function () { pushView('hoy'); }, onExit: goBack,
+        top: function (t) { return topBar(t); }
+      });
+    }
+    return window.Hoy.card();
+  }
+  function backupOpen() {
+    pushView('backup');
+    window.Backup.open(host(), { ns: 'vlot.', name: 'Vlot', lang: 'en', top: function (t) { return topBar(t); } });
+  }
+  function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
+
+  window.NLArcade = { hoyCard: hoyCard, backupLink: backupLink, board: board, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
     wordTest: wordTest, sheet: sheet, GAMES: GAMES, levelPicker: levelPicker, guideNode: guideFor };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

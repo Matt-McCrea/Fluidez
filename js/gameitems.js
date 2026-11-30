@@ -1461,7 +1461,16 @@ window.GameItems = (function () {
 
   function sverbItem(rung, rng, opts) {
     var band = playerBand();
-    var base = tensesForBand(band);
+    var base = tensesForBand(band).slice();
+    /* Verbos' default tenses are the band's, plus the tenses the course has taught up to the learner's
+     * place (shared/hoy.js reads that from the desk, when there is one). A1 also takes the commands:
+     * its 52 imperative sentences were never dealt, because the band list gives them to A2. */
+    if (band === 'A1' && base.indexOf('imperativo') === -1) base.push('imperativo');
+    var taught = window.Hoy && window.Hoy.taughtTenses ? window.Hoy.taughtTenses() : null;
+    (taught || []).forEach(function (t) {
+      var real = vgFor(t).length || E.TENSES.some(function (x) { return x.key === t; });
+      if (real && base.indexOf(t) === -1) base.push(t);
+    });
     var chosen = opts && opts.tenses && opts.tenses.length ? opts.tenses : null;
     var tenses = (chosen || base).filter(function (t) { return t !== 'pluscsubj' || vgFor(t).length; });
     if (!tenses.length) tenses = base.filter(function (t) { return t !== 'pluscsubj'; });

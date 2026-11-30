@@ -19,7 +19,7 @@
  * when offline. The hash in CACHE_VERSION covers those files too (see
  * tools/bump-cache.js), so changing one retires the cached copy.
  * ========================================================================== */
-var CACHE_VERSION = 'c72b181c6';
+var CACHE_VERSION = 'cb166046f';
 var CACHE_NAME = 'fluidez-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -102,7 +102,6 @@ var ASSETS = [
   './js/gameitems.js',
   './js/gameround.js',
   './js/games.js',
-  './js/liga.js',
   './js/quickplay.js',
   './js/known.js',
   './js/bankitems.js',
@@ -157,9 +156,8 @@ self.addEventListener('fetch', function (event) {
    * but a navigation to juegos/ is enough to break the cycle. */
   if (event.request.url.indexOf('/juegos/') !== -1) return;
 
-  /* HANDS OFF OTHER ORIGINS. The league (js/liga.js) reads its board from
-   * Supabase, and a cache-first worker would answer every later read with
-   * the first one — a leaderboard frozen at the moment you joined. */
+  /* HANDS OFF OTHER ORIGINS. A cache-first worker would answer every later
+   * cross-origin read with the first one. */
   if (new URL(event.request.url).origin !== self.location.origin) return;
 
   /* ON-DEMAND DATA. Band files and the sentence bank are big and not
