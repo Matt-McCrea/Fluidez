@@ -1,0 +1,662 @@
+[
+ {
+  "id": "gr-gerundio-a2",
+  "find": "<i>-er/-ir → -iendo</i> (<i>comiendo, viviendo</i>).",
+  "replace": "<i>-er/-ir → -iendo</i> (<i>comiendo, viviendo</i>), with <i>-yendo</i> after a vowel (<i>leyendo</i>) and a vowel change in some <i>-ir</i> verbs (<i>durmiendo</i>).",
+  "why": "keywords break the rule as stated"
+ },
+ {
+  "id": "gr-gerundio-a2",
+  "find": "Object pronouns attach to the end, always adding a written accent to preserve the original stress:",
+  "replace": "Object pronouns go before <i>estar</i> (<i>la está escuchando</i>) or attach to the end, where a written accent keeps the original stress:",
+  "why": "attachment is optional; the lesson's own example goes before"
+ },
+ {
+  "id": "gr-gerundio-a2",
+  "find": "\"Ahora mismo\" in a sentence calls for:",
+  "replace": "To stress that an action is in progress right now, use:",
+  "why": "ahora mismo also takes the plain present"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "you should (tú)",
+  "replace": "you must, you should (tú)",
+  "why": "debes is also must"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "When you only want to advise, use <i>deber</i>: <i>Debes descansar</i>, you should rest.",
+  "replace": "For firm advice, use <i>deber</i>: <i>Debes descansar</i>, you must rest, you really should.",
+  "why": "debes is not merely advice"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "It is never \"you must not\".",
+  "replace": "It does not normally mean \"you must not\".",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>No tienes que</i> means you do not have to, never you must not.",
+  "replace": "<i>No tienes que</i> normally means you do not have to, not you must not.",
+  "why": "overclaim"
+ },
+ {
+  "id": "task-rutina",
+  "find": "to eat, to have lunch",
+  "replace": "to eat (to have lunch is <i>almorzar</i> in Colombia)",
+  "why": "comer for lunch is Spain and Mexico"
+ },
+ {
+  "id": "task-rutina",
+  "find": "A veces como con mis compañeros, pero muchos días como solo.",
+  "replace": "A veces almuerzo con mis compañeros, pero muchos días almuerzo solo.",
+  "why": "same"
+ },
+ {
+  "id": "task-rutina",
+  "find": "Ceno sobre las nueve.",
+  "replace": "Ceno a eso de las ocho.",
+  "why": "sobre for time is Spain"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "which is exactly what separates this tense from the indefinido's closed, dated past.",
+  "replace": "which separates it from the indefinido's closed, dated past. Latin America uses it less than Spain does.",
+  "why": "Spain usage given as the only one"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "hoy / esta semana",
+  "replace": "este año / alguna vez",
+  "why": "hoy takes the preterite in Colombia"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "today / this week",
+  "replace": "this year / ever",
+  "why": "match"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "A past action whose effect or relevance is still felt: <i>He estado en tu casa</i>, the fact of having been there still holds, whenever it happened.",
+  "replace": "A past action whose effect or relevance is still felt, above all experience up to now: <i>He estado en tu casa</i>, the fact of having been there still holds, whenever it happened.",
+  "why": "core Latin American value"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "It pairs naturally with a marker whose stretch of time has not yet closed, explicit (<i>hoy, este año, ya, todavía no</i>) or implicit (<i>esta mañana, alguna vez</i>, <i>estas Navidades</i>, <i>en septiembre</i>, of the current year).",
+  "replace": "It pairs naturally with a marker whose stretch of time has not yet closed: <i>este año, todavía no, alguna vez</i>. Spain also uses it for a finished event today (<i>hoy he comido tarde</i>, <i>esta mañana he ido</i>); Colombia uses the preterite there: <i>hoy comí tarde, esta mañana fui, ya llegó</i>.",
+  "why": "Spain rule taught as default"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "the homework",
+  "replace": "the homework (in Latin America: la tarea)",
+  "why": "deberes is Spain"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "confirms something has already happened: <i>Ya hemos visto esa exposición</i>.",
+  "replace": "confirms something has already happened: <i>Ya vimos esa exposición</i> (in Spain, <i>ya hemos visto</i>).",
+  "why": "Latin America uses the preterite with ya"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "¿Ya has terminado los deberes?",
+  "replace": "¿Ya terminaste la tarea?",
+  "why": "Spain perfect and Spain word"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "¿___ has terminado los deberes? (already)",
+  "replace": "¿___ terminaste la tarea? (already)",
+  "why": "same"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "¿Cómo es tu nombre?",
+  "replace": "¿Quién es tu nombre?",
+  "why": "¿Cómo es tu nombre? is said in Latin America, a second right option"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "el coche",
+  "replace": "el carro",
+  "why": "Colombian default"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "¿Cuál de estos dos coches te gusta más?",
+  "replace": "¿Cuál de estos dos carros te gusta más?",
+  "why": "same"
+ },
+ {
+  "id": "gn-describir-persona-a1",
+  "find": "general to particular, never the reverse.",
+  "replace": "general to particular is the usual order.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-valor-precio-a1",
+  "find": "and only costar answers \"how much is it?\"",
+  "replace": "and the price question is ¿cuánto cuesta?, ¿cuánto es? or, very often in Colombia, ¿cuánto vale?",
+  "why": "false: ser and valer also ask it"
+ },
+ {
+  "id": "nt-valor-precio-a1",
+  "find": "and cannot be used to ask a price.",
+  "replace": "so it is not how you ask an item's price.",
+  "why": "¿Cuánto pago? exists at the till"
+ },
+ {
+  "id": "nt-valor-precio-a1",
+  "find": "Este mercado tiene precios baratos.",
+  "replace": "En este mercado todo es barato.",
+  "why": "prices are bajos; things are baratos"
+ },
+ {
+  "id": "nt-valor-precio-a1",
+  "find": "This market has cheap prices.",
+  "replace": "Everything is cheap at this market.",
+  "why": "match"
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "<i>Me, te, nos, os</i> work identically",
+  "replace": "<i>Me, te, nos</i> (and Spain's <i>os</i>) work identically",
+  "why": "label"
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "Me, te, nos and os do double duty",
+  "replace": "Me, te, nos (and Spain's os) do double duty",
+  "why": "label"
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "¿Me prestas el coche?\nSí, te lo presto.",
+  "replace": "¿Me prestas el carro?\nSí, te lo presto.",
+  "why": "Colombian default"
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "¿Me prestas el coche?\nSí, te ___ presto.",
+  "replace": "¿Me prestas el carro?\nSí, te ___ presto.",
+  "why": "same"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "but freeze into the plain masculine form the moment they modify a verb or adjective instead.",
+  "replace": "but freeze into one form when they modify a verb (trabaja mucho) or an adjective, where mucho becomes muy.",
+  "why": "mucho does not stand before a plain adjective"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "<i>mucho/poco</i> never changes: <i>Trabaja mucho</i> (he works a lot), <i>Está muy cansado</i>",
+  "replace": "<i>mucho/poco</i> never agrees: <i>Trabaja mucho</i> (he works a lot), <i>Está muy cansado</i>",
+  "why": "said never changes, then shows muy"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "directly before an adjective or adverb: <i>muy cansado</i>, not <i>*mucho cansado</i>.",
+  "replace": "directly before an adjective or adverb: <i>muy cansado</i>, not <i>*mucho cansado</i>. Comparatives are the exception: <i>mucho mejor</i>, <i>mucho más</i>.",
+  "why": "mucho mejor, mucho más"
+ },
+ {
+  "id": "task-cafe",
+  "find": "walk into any bar in Spain on your first day.",
+  "replace": "walk into any café in Colombia on your first day.",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-cafe",
+  "find": "un café solo",
+  "replace": "un tinto",
+  "why": "Colombian black coffee"
+ },
+ {
+  "id": "task-cafe",
+  "find": "<i>Me pone un café</i> and <i>¿Me pone un café?</i> are what you will actually hear in Spain.",
+  "replace": "<i>¿Me da un café?</i> and <i>¿Me regala un café?</i> are what you will actually hear in Colombia (in Spain, <i>¿Me pone un café?</i>).",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-cafe",
+  "find": "Which is the most natural way to order in a Spanish bar?",
+  "replace": "Which is the most natural way to order in a Colombian café?",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-cafe",
+  "find": "Me pone un café, por favor.",
+  "replace": "¿Me regala un café, por favor?",
+  "why": "Spain default keyed"
+ },
+ {
+  "id": "task-cafe",
+  "find": "¿Qué le pongo?",
+  "replace": "¿Qué desea?",
+  "why": "poner for serving is Spain"
+ },
+ {
+  "id": "task-cafe",
+  "find": "Sí, una tostada con tomate.",
+  "replace": "Sí, una empanada.",
+  "why": "Spain breakfast"
+ },
+ {
+  "id": "task-cafe",
+  "find": "Tres euros con cincuenta.",
+  "replace": "Nueve mil quinientos.",
+  "why": "Colombian setting"
+ },
+ {
+  "id": "task-cafe",
+  "find": "¿___ es?\nTres euros.",
+  "replace": "¿___ es?\nCinco mil pesos.",
+  "why": "same"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "el boli",
+  "replace": "el bolígrafo",
+  "why": "boli is Spain"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "<i>El boli es para escribir</i>: an object's",
+  "replace": "<i>El bolígrafo es para escribir</i>: an object's",
+  "why": "same"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "<i>El boli es para escribir</i> (the pen",
+  "replace": "<i>El bolígrafo es para escribir</i> (the pen",
+  "why": "same"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "El boli es para escribe.",
+  "replace": "El bolígrafo es para escribe.",
+  "why": "same"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "El boli es para escribir.",
+  "replace": "El bolígrafo es para escribir.",
+  "why": "same"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "El boli es para escribiendo.",
+  "replace": "El bolígrafo es para escribiendo.",
+  "why": "same"
+ },
+ {
+  "id": "fn-preguntar-deseos-b1",
+  "find": "through apetecer (an impersonal, gustar-type verb) and tener ganas de,",
+  "replace": "through apetecer (a gustar-type verb, mostly Spain; Colombia says provocar) and tener ganas de,",
+  "why": "not impersonal; Spain word as default"
+ },
+ {
+  "id": "fn-preguntar-deseos-b1",
+  "find": "The default way to ask about a want with no urgency: <i>¿Te apetece ver a tus padres?</i>",
+  "replace": "Two ways to ask about a want with no urgency: <i>¿Te apetece ver a tus padres?</i> is Spain's default, <i>¿Tienes ganas de ver a tus padres?</i> works everywhere, and Colombia also says <i>¿Te provoca un café?</i>",
+  "why": "apetecer is not the Latin American default"
+ },
+ {
+  "id": "fn-preguntar-deseos-b1",
+  "find": "<i>¿Qué famoso os gustaría ser?</i>",
+  "replace": "<i>¿Qué famoso te gustaría ser?</i>",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-deseos-b1",
+  "find": "que + subjuntivo: someone else's (your own, as agent for them) action",
+  "replace": "que + subjuntivo: the wish is theirs, the action is yours",
+  "why": "unreadable note"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b1",
+  "find": "<i>Me siento bastante mal</i>, <i>Me encuentro fatal</i>.",
+  "replace": "<i>Me siento bastante mal</i>, <i>Me encuentro fatal</i>. In Latin America <i>sentirse</i> is the usual one.",
+  "why": "encontrarse is mostly Spain"
+ },
+ {
+  "id": "task-quedar",
+  "find": "to arrange to meet",
+  "replace": "to arrange to meet (in Spain)",
+  "why": "quedar in this sense is Spain"
+ },
+ {
+  "id": "task-quedar",
+  "find": "Shall we meet up?",
+  "replace": "Shall we meet up? (Spain; in Colombia: ¿Nos vemos?)",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-quedar",
+  "find": "OK.",
+  "replace": "OK. (Spain; in Colombia: Listo)",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-quedar",
+  "find": "Suggesting you meet up, in one word",
+  "replace": "Suggesting you meet up, in one word, as they say it in Spain",
+  "why": "Colombia says ¿Nos vemos?"
+ },
+ {
+  "id": "task-quedar",
+  "find": "qué hora quedamos?",
+  "replace": "qué hora nos vemos?",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-quedar",
+  "find": "¿Quedamos el jueves?",
+  "replace": "¿Nos vemos el jueves?",
+  "why": "Spain default"
+ },
+ {
+  "id": "task-quedar",
+  "find": "Vale. ¿Dónde?",
+  "replace": "Listo. ¿Dónde?",
+  "why": "Spain default"
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "<i>Katrin no es austriaca.<br>Sí, es austriaca.</i>",
+  "replace": "<i>Katrin no es austriaca.<br>Sí, sí es austriaca.</i>",
+  "why": "contradicting a negative needs the stressed sí"
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "Katrin no es austriaca.\nSí, es austriaca.",
+  "replace": "Katrin no es austriaca.\nSí, sí es austriaca.",
+  "why": "same"
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "Katrin no es austriaca.\n___, es austriaca.",
+  "replace": "Katrin no es austriaca.\n___, sí es austriaca.",
+  "why": "same"
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "¿No tienes coche?",
+  "replace": "¿No tienes carro?",
+  "why": "Colombian default"
+ },
+ {
+  "id": "task-pedir",
+  "find": "Vale, gracias.",
+  "replace": "Listo, gracias.",
+  "why": "vale is Spain flavoured"
+ },
+ {
+  "id": "gr-indefinidos-negativos-b1",
+  "find": "<i>¿Tienes hermanos?<br>Sí, tengo alguno</i> (picking from the category \"brothers,\" second mention)",
+  "replace": "<i>¿Tienes novelas de García Márquez?<br>Sí, tengo alguna</i> (picking from the category \"novels,\" second mention)",
+  "why": "tengo alguno about brothers is unnatural"
+ },
+ {
+  "id": "gr-indefinidos-negativos-b1",
+  "find": "<i>alguno/ninguno</i> always agree in gender and number.",
+  "replace": "<i>alguno/ninguno</i> agree in gender, and <i>alguno</i> in number (<i>ninguno</i> is almost always singular).",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-localizacion-a1",
+  "find": "Placing something at a physical spot always takes estar, never ser, and aquí/allí",
+  "replace": "Placing a thing or a person at a physical spot takes estar, not ser (only events use ser: la fiesta es en mi casa), and aquí/allí",
+  "why": "false for events"
+ },
+ {
+  "id": "nt-localizacion-a1",
+  "find": "<i>allí</i> (there) marks anywhere else.",
+  "replace": "<i>ahí</i> (there) is near the listener, and <i>allí</i> (over there) is away from both.",
+  "why": "contradicted ahí in the keywords"
+ },
+ {
+  "id": "nt-localizacion-a1",
+  "find": "that job belongs to <i>estar</i>.",
+  "replace": "that job belongs to <i>estar</i>. Events are the exception: <i>La clase es en el segundo piso</i>.",
+  "why": "false for events"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "en coche / en tren / en metro",
+  "replace": "en carro / en tren / en metro",
+  "why": "Colombian default"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "Venir: toward here (or there)",
+  "replace": "Venir: toward the speaker",
+  "why": "not toward the listener"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>Venir</i> describes movement TOWARD the speaker's position, or toward the position of whoever you are imagining yourself with: <i>Ven a mi casa</i>, never <i>*Ve a mi casa</i>, which would mean \"go\" away from where you both are.",
+  "replace": "<i>Venir</i> describes movement TOWARD where the speaker is or will be: <i>Ven a mi casa</i> (<i>Ve a mi casa</i> is \"go to my house\", said when you are not there). English \"I'm coming!\" to someone calling you is <i>¡Ya voy!</i>",
+  "why": "English come logic; ve a mi casa is correct Spanish"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>en coche</i>, <i>en metro</i>",
+  "replace": "<i>en carro</i>, <i>en metro</i>",
+  "why": "same"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>en coche</i> by car",
+  "replace": "<i>en carro</i> by car",
+  "why": "same"
+ },
+ {
+  "id": "gr-imperativo-forma-a2",
+  "find": "<i>Vosotros</i> replaces the infinitive's final",
+  "replace": "In Spain, <i>vosotros</i> replaces the infinitive's final",
+  "why": "label"
+ },
+ {
+  "id": "gr-imperativo-forma-a2",
+  "find": "Tú and vosotros: regular",
+  "replace": "Tú (and Spain's vosotros): regular",
+  "why": "label"
+ },
+ {
+  "id": "gr-imperativo-forma-a2",
+  "find": "Take the <i>tú</i> command and flip its vowel: <i>-ar</i> verbs go to <i>-e</i> (<i>habla</i> → <i>hable usted</i>), <i>-er/-ir</i> verbs to <i>-a</i> (<i>come</i> → <i>coma usted</i>, <i>coman ustedes</i>). For <i>-ar</i> verbs the two look almost the same; for <i>-er/-ir</i> they clearly part company.",
+  "replace": "Take the <i>yo</i> present, drop the <i>-o</i> and flip the vowel: <i>-ar</i> verbs go to <i>-e</i> (<i>hablo</i> → <i>hable usted</i>), <i>-er/-ir</i> verbs to <i>-a</i> (<i>como</i> → <i>coma usted</i>, <i>coman ustedes</i>). That gives the irregular ones too: <i>digo</i> → <i>diga</i>, <i>hago</i> → <i>haga</i>.",
+  "why": "flipping haz, di, pon gives nothing"
+ },
+ {
+  "id": "gr-imperativo-forma-a2",
+  "find": "Do not assume usted always looks like tú with an -e: that only happens to coincide for -ar verbs; -er/-ir verbs make the difference obvious (<i>come</i> vs <i>coma</i>).",
+  "replace": "Do not assume usted always ends in -e: only -ar verbs do that (<i>hable</i>); -er/-ir verbs end in -a (<i>coma</i>, against tú <i>come</i>).",
+  "why": "misleading"
+ },
+ {
+  "id": "gn-describir-lugar-a1",
+  "find": "una cocina, un salón, un cuarto de estar y una habitación.",
+  "replace": "una cocina, una sala, un comedor y una habitación.",
+  "why": "salón and cuarto de estar are Spain"
+ },
+ {
+  "id": "gn-describir-lugar-a1",
+  "find": "una cocina y un salón.",
+  "replace": "una cocina y una sala.",
+  "why": "same"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "straight on",
+  "replace": "straight on (in Colombia: derecho)",
+  "why": "todo recto is Spain"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "Todo recto hasta el semáforo.",
+  "replace": "Siga derecho hasta el semáforo.",
+  "why": "same"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "Todo ___ hasta el semáforo.",
+  "replace": "Todo ___ hasta el semáforo. (straight on, as they say it in Spain)",
+  "why": "same"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "(<i>recto</i>, <i>derecha</i>,",
+  "replace": "(<i>derecho</i>, <i>derecha</i>,",
+  "why": "same"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "Mire: todo recto hasta",
+  "replace": "Mire: siga derecho hasta",
+  "why": "same"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "Vale.",
+  "replace": "Listo.",
+  "why": "vale is Spain flavoured"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>Quiero ir a España</i>, <i>Me gusta estudiar español</i>.",
+  "replace": "<i>Quiero ir a España</i>, and also <i>Me gusta estudiar español</i> (where the infinitive is really the subject).",
+  "why": "gustar takes a subject, not an object"
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "<i>*muy bonito</i> is right",
+  "replace": "<i>muy bonito</i> is right",
+  "why": "starred as wrong"
+ },
+ {
+  "id": "gn-generos-escritos-a1",
+  "find": "the main course",
+  "replace": "the main course (Spain; in Colombia: el plato fuerte)",
+  "why": "Spain menu word"
+ },
+ {
+  "id": "gn-generos-escritos-a1",
+  "find": "un billete de tren no se lee",
+  "replace": "un tiquete de tren no se lee",
+  "why": "billete is Spain"
+ },
+ {
+  "id": "gn-generos-escritos-a1",
+  "find": "He ido al supermercado.",
+  "replace": "Fui al supermercado.",
+  "why": "Spain perfect"
+ },
+ {
+  "id": "gn-generos-escritos-a1",
+  "find": "para la comida.",
+  "replace": "para el almuerzo.",
+  "why": "comida for lunch is Spain"
+ },
+ {
+  "id": "task-revisar",
+  "find": "Plural marked on BOTH the article and the noun and the adjective?",
+  "replace": "Plural marked on the article, the noun AND the adjective?",
+  "why": "both of three"
+ },
+ {
+  "id": "gr-atributo-a1",
+  "find": "whatever comes next (a noun or an adjective) must agree with the subject,",
+  "replace": "an adjective, or a noun that names a person, agrees with the subject,",
+  "why": "la comida es un problema: nouns need not agree"
+ },
+ {
+  "id": "gr-atributo-a1",
+  "find": "Whatever follows <i>ser</i> to characterize the subject (its <b>atributo</b>) agrees with it in gender and number:",
+  "replace": "An adjective or a person noun that follows <i>ser</i> to characterize the subject (its <b>atributo</b>) agrees with it in gender and number:",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-nucleo-verbal-a1",
+  "find": "take different verbs, and swapping them changes what you have said, not just how it sounds.",
+  "replace": "take different verbs, and swapping them (<i>*Soy en clase</i>) is an error.",
+  "why": "swap is ungrammatical, not a new meaning"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "This is the opposite of French or Italian, where the article often survives with a name.",
+  "replace": "French does the opposite with countries: <i>la France</i>.",
+  "why": "French takes no article with first names"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "The one country whose article is NEVER dropped",
+  "replace": "A country whose article is part of its name and is NEVER dropped",
+  "why": "not the only one"
+ },
+ {
+  "id": "gr-masculino-a2",
+  "find": "which most basic colors do not.",
+  "replace": "as rojo and blanco do, and verde and azul do not.",
+  "why": "most basic colours in -o do change"
+ },
+ {
+  "id": "gr-masculino-a2",
+  "find": "Do not confuse a color's gender AS A NOUN with its (usually invariable) behavior as an adjective: two separate questions.",
+  "replace": "Do not confuse a color's gender AS A NOUN with its behavior as an adjective (<i>rojo/roja</i> changes, <i>azul</i> does not): two separate questions.",
+  "why": "false: usually invariable"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "A handful of proper-noun classes carry their article as part of the name itself (a city, an institution, a subject), and one class",
+  "replace": "Some place names carry their article as part of the name itself (La Habana), and one class",
+  "why": "subjects and institutions carry no fixed article"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "Unlike an ordinary noun, you cannot strip the article off: <i>*Vivo en Coruña</i> names a different, wrong place.",
+  "replace": "The standard name keeps its article: <i>Vivo en La Habana</i>, not <i>*Vivo en Habana</i>.",
+  "why": "Coruña without article is heard and names the same city"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "is capitalized when it names the field of study (<i>Estudio Física</i>, <i>Estudio Medicina</i>).",
+  "replace": "is capitalized when it is the name of a course or degree (<i>Estudio Física</i>, <i>Estudio Medicina</i>); the field itself is lower case (<i>la medicina moderna</i>).",
+  "why": "disciplines are lower case"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "dropping it produces a wrong or at best strange place name, unlike",
+  "replace": "standard Spanish keeps it, unlike",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "<i>Nochevieja</i> and <i>Pascua</i> take no article, unlike an ordinary calendar noun: <i>en Nochevieja</i>, not <i>*en la Nochevieja</i>.",
+  "replace": "<i>Nochevieja</i>, <i>Nochebuena</i> and <i>Pascua</i> usually take no article after <i>en</i>: <i>en Nochebuena</i>. With a detail added they do: <i>la Nochevieja de 2020</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-nombres-propios-b1",
+  "find": "To refer to a whole family, the article pluralizes but the surname itself never does: <i>los Fernández</i>, <i>los González</i>, never <i>*los Fernándeces</i>.",
+  "replace": "To refer to a whole family, the article pluralizes but the surname normally does not: <i>los Fernández</i>, <i>los González</i>, never <i>*los Fernándeces</i>. Dynasties are the exception: <i>los Borbones</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-nombres-propios-b1",
+  "find": "A title's gender and number come from the words inside it, not from what it names:",
+  "replace": "A title's gender and number usually come from the words inside it, not from what it names:",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-nombres-propios-b1",
+  "find": "verbs agreeing with the title follow the TITLE's grammar: <i>Las Meninas está en el Prado</i> is also heard, but <i>Las Meninas es un cuadro...</i> treats the title as the name of a singular work.",
+  "replace": "so the verb can follow either one: <i>Las Meninas están en el Prado</i> goes with the title's words, <i>Las Meninas es un cuadro...</i> with the single work.",
+  "why": "example contradicted the rule"
+ }
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "id": "dc-negacion-c1",
+  "find": "<i>¡qué va!, todo lo contrario, es que..., no faltaba más</i>",
+  "replace": "<i>¡qué va!, todo lo contrario, es que..., ni más faltaba</i>",
+  "why": "no faltaba más contains \"no\" in a list said never to use it; ni más faltaba is the Colombian form"
+ },
+ {
+  "id": "dc-negacion-c1",
+  "find": "son de polaridad negativa estricta: exigen \"no\" delante del verbo, y sin él resultan agramaticales, no simplemente raras: <i>*Lo he visto en mi vida</i>.",
+  "replace": "son de polaridad negativa: necesitan una negación (<i>no, nunca, nadie, sin</i>) o ir antepuestas con valor negativo (<i>en mi vida lo he visto</i>); sin eso resultan agramaticales: <i>*Lo he visto en mi vida</i>.",
+  "why": "\"no\" is not required: other negatives license them and en mi vida preposed negates alone"
+ },
+ {
+  "id": "dc-negacion-c1",
+  "find": "y expresiones que exigen \"no\"",
+  "replace": "y expresiones que exigen negación",
+  "why": "any negative will do, not only \"no\""
+ },
+ {
+  "id": "dc-negacion-c1",
+  "find": "superlativo partitivo de polaridad negativa estricta: exige \"no\"",
+  "replace": "superlativo de polaridad negativa: pide una negación (\"no\", \"sin\", \"nadie\") o una pregunta",
+  "why": "sin la menor idea and ¿tienes la menor idea? are fine without \"no\""
+ },
+ {
+  "id": "dc-negacion-c1",
+  "find": "Las expresiones de polaridad negativa estricta (<i>en la vida, la menor idea, gran cosa</i>) son agramaticales sin \"no\" delante del verbo: no es una cuestión de estilo, sino de gramaticalidad.",
+  "replace": "Las expresiones de polaridad negativa (<i>en la vida, la menor idea, gran cosa</i>) no se usan en una afirmación corriente: piden \"no\" u otra negación, aunque <i>en la vida</i> antepuesta ya niega sola (<i>en la vida lo haría</i>).",
+  "why": "false that \"no\" before the verb is always required"
+ },
+ {
+  "id": "dc-estilo-indirecto-c1",
+  "find": "The shift is systematic: <i>vino</i> and <i>venga</i> both become <i>había venido</i> / <i>viniera</i> under a past announcing verb.",
+  "replace": "The usual shift under a past announcing verb: <i>vino</i> becomes <i>había venido</i> (or stays <i>vino</i>) and <i>venga</i> becomes <i>viniera</i>; what is still true may stay in the present.",
+  "why": "shift is not obligatory and the pairing was garbled"
+ },
+ {
+  "id": "dc-estilo-indirecto-c1",
+  "find": "Interjections do not survive intact: they are absorbed into the clause: <i>María dijo: «¡Ay, qué susto!»</i> reports as <i>María dijo que ay, qué susto</i>.",
+  "replace": "Interjections are normally dropped or paraphrased: <i>María dijo: «¡Ay, qué susto!»</i> reports as <i>María dijo que se había asustado</i>; <i>dijo que ay, qué susto</i> is only colloquial.",
+  "why": "the example kept the interjection intact, contradicting the rule"
+ },
+ {
+  "id": "dc-estilo-indirecto-c1",
+  "find": "An imperative reported becomes the subjunctive, not an infinitive:",
+  "replace": "An imperative reported with <i>decir</i> becomes the subjunctive, not an infinitive:",
+  "why": "ordenar, mandar, prohibir do allow the infinitive (me ordenó llamarlo)"
+ },
+ {
+  "id": "dc-estilo-indirecto-c1",
+  "find": "nada de valor en el coche.",
+  "replace": "nada de valor en el carro.",
+  "why": "coche is Spain; carro in Colombia"
+ },
+ {
+  "id": "dc-reformuladores-c1",
+  "find": "do something no English \"anyway\" quite does: they concede",
+  "replace": "do what English \"anyway\" or \"in any case\" does: they concede",
+  "why": "English anyway does exactly this, and the lesson translates it so"
+ },
+ {
+  "id": "dc-reformuladores-c1",
+  "find": "nadie le obligó a firmar",
+  "replace": "nadie lo obligó a firmar",
+  "why": "leísmo; obligar takes lo in Latin America"
+ },
+ {
+  "id": "fn-expresar-desacuerdo-c1",
+  "find": "en hora punta se oye",
+  "replace": "en hora pico se oye",
+  "why": "hora punta is Spain"
+ },
+ {
+  "id": "fn-expresar-desacuerdo-c1",
+  "find": "pagaremos lo que sea justo y ni un euro más",
+  "replace": "pagaremos lo que sea justo y ni un peso más",
+  "why": "Spain setting"
+ },
+ {
+  "id": "fn-expresar-desacuerdo-c1",
+  "find": "No pienso aceptar esas condiciones. (rechazo rotundo)",
+  "replace": "No pienso aceptar esas condiciones. (rechazo rotundo, dos palabras antes de \"nada\")",
+  "why": "\"¡Para nada!\" was a second right answer"
+ },
+ {
+  "id": "fn-pedir-confirmacion-c1",
+  "find": "son coletillas coloquiales muy frecuentes: <i>te equivocaste",
+  "replace": "son coletillas coloquiales; <i>¿a que sí?</i> se oye sobre todo en España, y en Colombia lo más común es <i>¿cierto?</i>: <i>te equivocaste",
+  "why": "Spain tag taught as the default"
+ },
+ {
+  "id": "fn-pedir-confirmacion-c1",
+  "find": "pero, ¿tú no tenías un SEAT 1200?",
+  "replace": "pero, ¿tú no tenías un Renault 4?",
+  "why": "Spain reference"
+ },
+ {
+  "id": "fn-pedir-confirmacion-c1",
+  "find": "que os mudáis el mes que viene.",
+  "replace": "que se mudan el mes que viene.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-c1",
+  "find": "<i>No tengo noticia</i> es su versión más neutra.",
+  "replace": "<i>No tengo noticia (de eso)</i> es su versión más formal.",
+  "why": "tener noticia de is formal, as the same lesson says"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-c1",
+  "find": "los motivos que le llevaron a tomar",
+  "replace": "los motivos que lo llevaron a tomar",
+  "why": "leísmo"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-c1",
+  "find": "es exclusivamente coloquial, casi siempre asociado a cotilleos o noticias informales, no conviene",
+  "replace": "es coloquial, muy asociado a chismes o noticias informales, y no conviene",
+  "why": "overclaim; cotilleo is Spain"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "Trailing off is the commonest marker.<br>",
+  "replace": "Trailing off is a common marker.<br>",
+  "why": "unsupported superlative"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "and the intonation falls away rather than closing",
+  "replace": "and the intonation hangs level rather than falling to a close",
+  "why": "a suspended tone does not fall"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "Spanish uses this far more readily than English, and among friends it is affectionate rather than cutting.",
+  "replace": "English sarcasm works the same way; among friends it can be affectionate rather than cutting.",
+  "why": "false contrast with English; not always affectionate"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "<i>vaya</i> plus a positive noun is reliably ironic.",
+  "replace": "<i>vaya</i> plus a positive noun is often ironic, though it can be sincere (<i>¡vaya golazo!</i>).",
+  "why": "vaya + noun is also sincere admiration"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "vaya + positive noun is reliably ironic",
+  "replace": "vaya + positive noun is often ironic, not always",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "praise nobody could mean; among friends this is affectionate",
+  "replace": "praise nobody could mean; among friends this can be affectionate",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "<i>¡Enhorabuena, eres un as para los negocios!</i>",
+  "replace": "<i>¡Felicitaciones, eres un as para los negocios!</i>",
+  "why": "enhorabuena is mainly Spain"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "Enhorabuena, eres un as para los negocios.",
+  "replace": "Felicitaciones, eres un as para los negocios.",
+  "why": "enhorabuena is mainly Spain"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "Irony is not signalled by any word you can look up.",
+  "replace": "Irony is rarely signalled by a word you can look up.",
+  "why": "vaya and menudo can signal it, as the lesson itself shows"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "The suspended sentence has no written equivalent in English punctuation habits. Trailing off mid-clause is normal and deliberate in Spanish speech, not a failure to finish.",
+  "replace": "The suspended sentence is written with suspension points, much as in English. Trailing off mid-clause is normal and deliberate in Spanish speech, not a failure to finish.",
+  "why": "English uses the ellipsis for exactly this"
+ },
+ {
+  "id": "dc-ironia-c1",
+  "find": "The written register marks irony chiefly by which device?",
+  "replace": "Which device of written irony does no deja de ser curioso que… show?",
+  "why": "\"chiefly\" is untrue; exaggerated praise is taught beside it"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "a criticism disguised entirely by intonation",
+  "replace": "a criticism marked mainly by intonation",
+  "why": "intonation marks it, it does not disguise it"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "None of these carries a single lexical marker: the same words",
+  "replace": "The grammar alone will not tell you which: the same words",
+  "why": "false: ¿que si...?, ¿cómo que...? and empeñarse are lexical markers"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "La pregunta-crítica: solo la entonación la marca",
+  "replace": "La pregunta-crítica: la entonación la marca",
+  "why": "not only intonation"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "Nada en el léxico lo señala: solo la voz.",
+  "replace": "El léxico (<i>empeñarse, siempre, tan</i>) ya lo insinúa; la voz lo confirma.",
+  "why": "empeñarse, siempre and tan are evaluative words"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "pregunta-crítica: marcada solo por entonación descendente e intensidad",
+  "replace": "pregunta-crítica: marcada sobre todo por entonación descendente e intensidad",
+  "why": "not only intonation"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "La pregunta-crítica no lleva ninguna marca léxica: se reconoce solo por la entonación descendente, la intensidad y la velocidad; leída en un texto, es indistinguible de una pregunta neutra.",
+  "replace": "La pregunta-crítica no lleva marca gramatical propia: se reconoce sobre todo por la entonación descendente, la intensidad y la velocidad; leída en un texto, puede pasar por una pregunta neutra.",
+  "why": "the example is loaded with evaluative words"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "¿Qué tal se te ha dado el examen?",
+  "replace": "¿Qué tal te fue en el examen?",
+  "why": "dársele a uno un examen is Spain usage"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "Is it that you don't find him likeable?",
+  "replace": "Don't you like him, is that it?",
+  "why": "unnatural English"
+ },
+ {
+  "id": "dc-valores-ilocutivos-c1",
+  "find": "Is it that you no longer trust him?",
+  "replace": "Don't you trust him any more, is that it?",
+  "why": "unnatural English"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "IS the judgment, and there is no neutral way to say it.",
+  "replace": "IS the judgment, with a bite that a plain adjective (es aburrida) does not have.",
+  "why": "there is an obvious neutral way"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "the article agrees with the person, not the noun.",
+  "replace": "here the article agrees with the person, but <i>plomo</i> and <i>lince</i> keep theirs (<i>Marta es un plomo</i>).",
+  "why": "the rule is contradicted by Marta es un plomo"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "The article in <i>ser un/una + noun</i> agrees with the PERSON, not the noun: a man is <i>un gallina</i>, a woman <i>una gallina</i>.",
+  "replace": "With <i>gallina</i> the article agrees with the PERSON: a man is <i>un gallina</i>, a woman <i>una gallina</i>. Most nouns keep their own gender: a man or a woman is <i>un plomo, un lince</i>.",
+  "why": "false general rule; Marta es un plomo"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "como si + imperfect subjunctive",
+  "replace": "como si + imperfect or pluperfect subjunctive",
+  "why": "the lesson's own example is pluperfect"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "como si takes the imperfect subjunctive, obligatorily",
+  "replace": "como si takes the imperfect or, as here, the pluperfect subjunctive",
+  "why": "hubiera roto is pluperfect"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "<i>Como si</i> is never followed by the indicative.",
+  "replace": "In comparisons <i>como si</i> is not followed by the indicative.",
+  "why": "dismissive como si + indicative exists"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "the imperfect subjunctive (como si no supiera)",
+  "replace": "the subjunctive, imperfect or pluperfect (como si no supiera, como si no hubiera roto un plato)",
+  "why": "pluperfect is equally right"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "package an evaluation with no verb at all. <i>Vaya</i> and <i>menudo</i> are almost always ironic in this frame: <i>¡menudo negocio!</i> means the deal was terrible.",
+  "replace": "package an evaluation with no verb at all. All three are above all Spain; in Colombia say <i>¡qué pereza!, ¡qué lío!</i> <i>Vaya</i> and <i>menudo</i> are often ironic here: <i>¡menudo negocio!</i> usually means a terrible deal.",
+  "why": "overclaim (¡menudo golazo! is sincere) and Spain forms unlabelled"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "menudo in this frame is ironic: it means the opposite of small",
+  "replace": "menudo here means the opposite of small; mainly Spain, elsewhere ¡qué lío!",
+  "why": "not ironic here (lío is already negative) and Spain-leaning"
+ },
+ {
+  "id": "dc-metaforas-c1",
+  "find": "La reforma ha costado un ojo de la cara",
+  "replace": "La remodelación ha costado un ojo de la cara",
+  "why": "reforma for refurbishment is Spain"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "left hanging with a rising tone reverses its own meaning",
+  "replace": "left hanging with a rising tone can reverse its own meaning",
+  "why": "the structure is often sincere"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "can insist on a claim that was never actually challenged",
+  "replace": "can insist on an answer the speaker feels was already given",
+  "why": "que sí insists because one feels doubted or nagged"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "invierte irónicamente su sentido literal: significa que NO lo es. Una consecutiva",
+  "replace": "puede invertir irónicamente su sentido literal y dar a entender que NO lo es; sin ironía, la misma estructura elogia de verdad (<i>¡es más lista...!</i>). Una consecutiva",
+  "why": "suspended comparatives are very often sincere"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "comparativa suspendida con tonema ascendente: invierte el sentido, implica que no lo es",
+  "replace": "comparativa suspendida con tonema ascendente, usada con ironía: implica que no lo es",
+  "why": "only ironic uses reverse"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "significa lo CONTRARIO de lo afirmado: leerla al pie de la letra invierte por completo la intención del hablante.",
+  "replace": "dicha con ironía significa lo CONTRARIO de lo afirmado: leerla entonces al pie de la letra invierte la intención del hablante. Sin ironía, intensifica de verdad.",
+  "why": "only ironic uses reverse"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "\"Javier es más gracioso ↑\" (tonema ascendente, sin completar). ¿Qué significa realmente?",
+  "replace": "\"Javier es más gracioso ↑\" (tonema ascendente, sin completar, dicho con ironía). ¿Qué significa realmente?",
+  "why": "without irony the first option is also right"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "repite una afirmación con más fuerza cuando nadie la ha puesto en duda:<br>",
+  "replace": "repite una respuesta con más fuerza cuando el hablante siente que le insisten o no le creen:<br>",
+  "why": "que sí reacts to felt doubt or nagging"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "\"que\" modalizador, repite una afirmación no cuestionada",
+  "replace": "\"que\" modalizador, insiste en algo que se da por ya dicho",
+  "why": "same point"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "lo + adjetivo + relativo, intensificador",
+  "replace": "lo + adverbio + que, intensificador",
+  "why": "mal is an adverb"
+ },
+ {
+  "id": "dc-intensificacion-c1",
+  "find": "condicional suspendido con \"como\", funciona como amenaza",
+  "replace": "condicional con \"como\" + subjuntivo, funciona como amenaza",
+  "why": "the sentence is not suspended"
+ },
+ {
+  "id": "fn-escepticismo-contraargumento-c1",
+  "find": "<i>No te falta razón, pero/sin embargo/ahora bien/por el contrario</i>",
+  "replace": "<i>No te falta razón, pero/sin embargo/ahora bien/no obstante</i>",
+  "why": "por el contrario opposes, it cannot follow a concession"
+ },
+ {
+  "id": "fn-escepticismo-contraargumento-c1",
+  "find": "hay que valorar el coste.",
+  "replace": "hay que valorar el costo.",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "fn-escepticismo-contraargumento-c1",
+  "find": "la excepción no debilita la afirmación, solo la condiciona.",
+  "replace": "la excepción no anula la afirmación, pero sí la condiciona.",
+  "why": "the section says the exception would invalidate it"
+ },
+ {
+  "id": "fn-sorpresa-admiracion-c1",
+  "find": "tienen doble construcción en C1, reflexiva (\"me sorprendo de\") y activa (\"me sorprende\"), según quién sea el sujeto gramatical",
+  "replace": "tienen doble construcción en C1, según el sujeto sea quien siente (\"me sorprendo de\", \"alucino con\") o lo que causa el efecto (\"me sorprende\", \"me alucina\")",
+  "why": "alucino con is not reflexive"
+ },
+ {
+  "id": "fn-sorpresa-admiracion-c1",
+  "find": "el sujeto gramatical es lo que sorprende, no la persona: <i>Jaime",
+  "replace": "el sujeto gramatical es quien o lo que sorprende, no quien lo siente: <i>Jaime",
+  "why": "the example's subject is a person"
+ },
+ {
+  "id": "fn-sorpresa-admiracion-c1",
+  "find": "<i>Alucinar</i> funciona igual: <i>alucino con los coches de bomberos</i> (yo reacciono) frente a <i>me alucinan los coches de bomberos</i>",
+  "replace": "<i>Alucinar</i> (coloquial, sobre todo en España) funciona igual: <i>alucino con los carros de bomberos</i> (yo reacciono) frente a <i>me alucinan los carros de bomberos</i>",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-sorpresa-admiracion-c1",
+  "find": "\"¡Alucina!\" en imperativo coloquial no es",
+  "replace": "\"¡Alucina!\" en imperativo coloquial (España) no es",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "¿Qué tal te fue la entrevista de ayer?",
+  "replace": "¿Qué tal te fue en la entrevista de ayer?",
+  "why": "irle a uno una cosa without en is Spain usage"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "pero seguimos tirando</i> lo confirma explícitamente, con el conformismo resignado de \"seguimos tirando\".",
+  "replace": "pero ahí vamos</i> lo confirma explícitamente, con el conformismo resignado de \"ahí vamos\" (en España, \"seguimos tirando\"; en Colombia \"tirar\" es vulgar).",
+  "why": "tirar is a sexual vulgarism in Colombia"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "pero seguimos tirando. Y lo tuyo, ¿qué tal?",
+  "replace": "pero ahí vamos. Y lo tuyo, ¿qué tal?",
+  "why": "tirar is a sexual vulgarism in Colombia"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "but we're getting by. And how about yours?",
+  "replace": "but we're getting by. And how are things with you?",
+  "why": "unnatural English"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "Y lo tuyo del piso nuevo",
+  "replace": "Y lo tuyo del apartamento nuevo",
+  "why": "piso for flat is Spain"
+ },
+ {
+  "id": "fn-estado-general-cosas-c1",
+  "find": "(pregunta por el bienestar de terceros)",
+  "replace": "(encontrarse: pregunta por el bienestar de terceros)",
+  "why": "siente was a second right answer"
+ },
+ {
+  "id": "task-c1-ironia",
+  "find": "with a suspended \"que\", with an adjective",
+  "replace": "with a suspended ending, with an adjective",
+  "why": "no suspended \"que\" exists in the lesson; it teaches the suspended ending"
+ },
+ {
+  "id": "task-c1-ironia",
+  "find": "Irony that is not marked is just a lie.",
+  "replace": "Irony that nothing marks is read as plain statement.",
+  "why": "unmarked irony is not a lie"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "Datos del remitente, datos del destinatario, fecha, asunto y saludo van siempre en ese orden:",
+  "replace": "Datos del remitente, fecha, datos del destinatario, asunto y saludo suelen ir en ese orden:",
+  "why": "not always; in Colombia the date comes before the addressee"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "El cierre, con anejo si procede",
+  "replace": "El cierre, con anexo si procede",
+  "why": "anejo is Spain; anexo in Latin America"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "se menciona explícitamente como anejo.",
+  "replace": "se menciona explícitamente como anexo.",
+  "why": "anexo"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "Mencionar el anejo si lo hay",
+  "replace": "Mencionar el anexo si lo hay",
+  "why": "anexo"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "cualquier anejo adjunto",
+  "replace": "cualquier anexo",
+  "why": "anexo, and anejo adjunto was redundant"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "Mencionarlo explícitamente como anejo",
+  "replace": "Mencionarlo explícitamente como anexo",
+  "why": "anexo"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "Anejo: catálogo",
+  "replace": "Anexo: catálogo",
+  "why": "anexo"
+ },
+ {
+  "id": "gn-carta-comercial-c1",
+  "find": "Estimados señores:\n\nAsunto: Nueva línea de embalaje sostenible",
+  "replace": "Asunto: Nueva línea de embalaje sostenible\n\nEstimados señores:",
+  "why": "model contradicted the rule that asunto precedes the greeting"
+ },
+ {
+  "id": "gn-trabajo-academico-c1",
+  "find": "El cierre formal: bibliografía y anejos",
+  "replace": "El cierre formal: bibliografía y anexos",
+  "why": "anejo is Spain"
+ },
+ {
+  "id": "gn-trabajo-academico-c1",
+  "find": "apéndices o anejos con material",
+  "replace": "apéndices o anexos con material",
+  "why": "anejo is Spain"
+ },
+ {
+  "id": "gn-trabajo-academico-c1",
+  "find": "si procede, los apéndices o anejos",
+  "replace": "si procede, los apéndices o anexos",
+  "why": "anejo is Spain"
+ },
+ {
+  "id": "gn-generos-escritos-c1",
+  "find": "Reducción de costes de oficina",
+  "replace": "Reducción de costos de oficina",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "fn-saludar-c1",
+  "find": "<i>¿Qué pasa?</i> y <i>¿qué hay?</i> son saludos coloquiales que",
+  "replace": "<i>¿Qué pasa?</i> (sobre todo en España), <i>¿qué hay?</i> y el colombiano <i>¿qué más?</i> son saludos coloquiales que",
+  "why": "¿qué pasa? as a greeting is Spain; ¿qué más? is the Colombian default"
+ },
+ {
+  "id": "fn-saludar-c1",
+  "find": "¿Qué pasa, tío? ¿Todo bien?",
+  "replace": "¿Qué más, hermano? ¿Todo bien?",
+  "why": "tío is Spain"
+ },
+ {
+  "id": "fn-felicitar-despedirse-c1",
+  "find": "<i>Creo que estás de enhorabuena</i> felicita",
+  "replace": "<i>Creo que estás de enhorabuena</i> (sobre todo España; en Colombia, <i>estás de felicitaciones</i>) felicita",
+  "why": "Spain formula unlabelled"
+ },
+ {
+  "id": "fn-felicitar-despedirse-c1",
+  "find": "¡menuda noticia!",
+  "replace": "¡qué noticia!",
+  "why": "menudo exclamative is Spain"
+ },
+ {
+  "id": "fn-felicitar-despedirse-c1",
+  "find": "la ocasión para saludarles atentamente",
+  "replace": "la ocasión para saludarlos atentamente",
+  "why": "leísmo; the greeting lesson teaches saludarlo"
+ },
+ {
+  "id": "fn-felicitar-despedirse-c1",
+  "find": "la ocasión para saludarle atentamente",
+  "replace": "la ocasión para saludarlo atentamente",
+  "why": "same"
+ },
+ {
+  "id": "fn-felicitar-despedirse-c1",
+  "find": "un placer conoceros.",
+  "replace": "un placer conocerlos.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-generos-orales-c1",
+  "find": "eclesiastical sermons",
+  "replace": "ecclesiastical sermons",
+  "why": "spelling"
+ },
+ {
+  "id": "gn-generos-orales-c1",
+  "find": "estarán de baja esa quincena",
+  "replace": "estarán de licencia esa quincena",
+  "why": "de baja is Spain"
+ },
+ {
+  "id": "gn-generos-orales-c1",
+  "find": "(proponer, condicional)",
+  "replace": "(proponer, yo, condicional)",
+  "why": "propondríamos was also right"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "el vestido del escaparate",
+  "replace": "el vestido de la vitrina",
+  "why": "vitrina in Colombia"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "\"¿A qué viene/se debe...?\" puede ser una pregunta neutra por la causa o, según la entonación y el contexto, una expresión de extrañeza o reproche: el mismo molde sirve para dos actos de habla distintos.",
+  "replace": "\"¿A qué se debe...?\" suele ser una pregunta neutra por la causa, aunque el tono puede darle extrañeza; \"¿a qué viene...?\" casi siempre expresa extrañeza o reproche.",
+  "why": "the two are not interchangeable"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "Esta fórmula pregunta por la causa de algo, a menudo con un matiz neutro:",
+  "replace": "<i>¿A qué se debe...?</i> pregunta por la causa de algo, a menudo con un matiz neutro:",
+  "why": "a qué viene is not neutral"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "Oye, ¿y eso? Te veo raro hoy.",
+  "replace": "¿Ya te vas? ¿Y eso?",
+  "why": "¿y eso? reacts to something just learnt"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "Hey, why is that? You seem odd today.",
+  "replace": "You're leaving already? How come?",
+  "why": "matches the corrected Spanish"
+ },
+ {
+  "id": "fn-pedir-informacion-c1",
+  "find": "(pregunta indirecta y cortés)",
+  "replace": "(pregunta indirecta y cortés, con tú)",
+  "why": "Tiene with usted was also right"
+ },
+ {
+  "id": "gn-carta-reclamacion-c1",
+  "find": "Muy Sr. mío:\n\nAsunto: Reclamación por pedido n.º 48213",
+  "replace": "Asunto: Reclamación por pedido n.º 48213\n\nEstimados señores:",
+  "why": "asunto precedes the greeting, and the body addresses ustedes"
+ },
+ {
+  "id": "gn-carta-reclamacion-c1",
+  "find": "(solicitar)",
+  "replace": "(solicitar, yo)",
+  "why": "solicitamos was also right"
+ },
+ {
+  "id": "gn-presentacion-publica-c2",
+  "find": "la mayoría de los presentes está familiarizado con...",
+  "replace": "la mayoría de los presentes están familiarizados con...",
+  "why": "agreement: la mayoría ... está familiarizado is wrong"
+ },
+ {
+  "id": "gn-presentacion-publica-c2",
+  "find": "que nos conducirán a las dos posturas principales.",
+  "replace": "que nos conducirá a las dos posturas principales.",
+  "why": "agreement: singular antecedent contexto"
+ },
+ {
+  "id": "gn-presentacion-publica-c2",
+  "find": "que nos conducirán a las dos posturas principales;",
+  "replace": "que nos conducirá a las dos posturas principales;",
+  "why": "agreement, in the model"
+ },
+ {
+  "id": "gn-presentacion-publica-c2",
+  "find": "(profundizar, subjuntivo)",
+  "replace": "(profundizar, nosotros, subjuntivo)",
+  "why": "profundizara and profundizaran also fit"
+ },
+ {
+  "id": "fn-agradecer-pesame-c1",
+  "find": "<i>faltaría más</i> y <i>no hay de qué</i>",
+  "replace": "<i>faltaría más</i> (en Colombia, <i>ni más faltaba</i>) y <i>no hay de qué</i>",
+  "why": "Spain formula unlabelled"
+ },
+ {
+  "id": "task-c1-formal",
+  "find": "the concessive built into a subordinate clause rather than added with <i>aunque</i>, and",
+  "replace": "the concessive built in with <i>si bien</i>, <i>pese a</i> or <i>por más que</i> rather than always with <i>aunque</i>, and",
+  "why": "aunque itself introduces a subordinate clause"
+ },
+ {
+  "id": "task-c1-formal",
+  "find": "At least one concession carried by a subordinate clause, not by aunque.",
+  "replace": "At least one concession carried by si bien, pese a or por más que, not by aunque.",
+  "why": "aunque is a subordinate clause"
+ },
+ {
+  "id": "gn-argumentativa-conectores-c1",
+  "find": "La constatación asertiva (\"asegurar\", \"considerar\", \"desde un punto de vista...\") afirma sin reservas",
+  "replace": "La constatación asertiva (\"asegurar\", \"afirmar\", \"es indudable que...\") afirma sin reservas",
+  "why": "considerar and desde un punto de vista limit the claim"
+ },
+ {
+  "id": "gn-argumentativa-conectores-c1",
+  "find": "\"Renunciar a\", \"rechazar\" retractan una postura previa;",
+  "replace": "\"Renunciar a\" y \"retirar\" abandonan una postura previa; \"rechazar\" niega una ajena;",
+  "why": "rechazar does not withdraw one's own position"
+ },
+ {
+  "id": "gn-expositiva-c1",
+  "find": "«Las patatas, me comí»",
+  "replace": "«Aunque llovía, salimos»",
+  "why": "ungrammatical and wrongly punctuated example of the comma"
+ },
+ {
+  "id": "gn-expositiva-c1",
+  "find": "Desarrollo: un recurso por sub-tema",
+  "replace": "Desarrollo: un recurso por subtema",
+  "why": "prefix is written joined"
+ },
+ {
+  "id": "gn-expositiva-c1",
+  "find": "Cada sub-tema se desarrolla",
+  "replace": "Cada subtema se desarrolla",
+  "why": "prefix is written joined"
+ },
+ {
+  "id": "gn-expositiva-c1",
+  "find": "Elegir, para cada sub-tema,",
+  "replace": "Elegir, para cada subtema,",
+  "why": "prefix is written joined"
+ },
+ {
+  "id": "gn-expositiva-c1",
+  "find": "según lo que necesite cada sub-tema",
+  "replace": "según lo que necesite cada subtema",
+  "why": "prefix is written joined"
+ },
+ {
+  "id": "fn-certeza-evidencia-c1",
+  "find": "juraría que dejé aquí el coche",
+  "replace": "juraría que dejé aquí el carro",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-c1",
+  "find": "<i>Haces bien/mal...</i> + gerundio valora directamente",
+  "replace": "<i>Haces bien/mal...</i> + gerundio (o <i>en</i> + infinitivo) valora directamente",
+  "why": "the exponent uses en + infinitive, the commoner form"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-c1",
+  "find": "\"Haces bien/mal\" + gerundio valora una acción concreta del interlocutor, no una idea abstracta o una tercera persona sin especificar.",
+  "replace": "\"Haces bien/mal\" + gerundio o \"en\" + infinitivo valora una acción concreta, no una idea abstracta; también sirve para terceros (\"Ana hizo bien en irse\").",
+  "why": "third persons are fine"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-c1",
+  "find": "I have nothing to object to in the proposal.",
+  "replace": "I have no objections to the proposal.",
+  "why": "unnatural English"
+ },
+ {
+  "id": "fn-proponer-ofrecer-confirmar-c1",
+  "find": "son invitaciones coloquiales muy directas.",
+  "replace": "son invitaciones coloquiales muy directas, más de España; en Colombia, <i>¿te animas a...?</i>",
+  "why": "Spain invitation unlabelled"
+ },
+ {
+  "id": "fn-proponer-ofrecer-confirmar-c1",
+  "find": "So, what's up? Do you know if you're coming or not yet?",
+  "replace": "So, what's it to be? Do you know yet if you're coming or not?",
+  "why": "bueno, ¿qué? is not what's up"
+ },
+ {
+  "id": "fn-proponer-ofrecer-confirmar-c1",
+  "find": "¿No estaríais mejor con",
+  "replace": "¿No estarían mejor con",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-proponer-ofrecer-confirmar-c1",
+  "find": "No sé qué planes tendréis, pero hay sitio de sobra en el coche si os apetece venir.",
+  "replace": "No sé qué planes tendrán, pero hay espacio de sobra en el carro si les provoca venir.",
+  "why": "vosotros, coche and apetecer as default"
+ },
+ {
+  "id": "fn-aconsejar-advertir-amenazar-c1",
+  "find": "al advertir (con preocupación genuina)",
+  "replace": "al advertir (con cierta preocupación)",
+  "why": "allá tú always has a note of washing one's hands"
+ },
+ {
+  "id": "fn-aconsejar-advertir-amenazar-c1",
+  "find": "expresan aquí una preocupación genuina, dejando la decisión final al otro: <i>allá tú, pero si no te llevas un jersey,",
+  "replace": "expresan aquí cierta preocupación, aunque el hablante se desentiende y deja la decisión al otro: <i>allá tú, pero si no te llevas un saco,",
+  "why": "allá tú is never pure concern; jersey is Spain"
+ },
+ {
+  "id": "fn-aconsejar-advertir-amenazar-c1",
+  "find": "puede expresar preocupación genuina al advertir",
+  "replace": "puede expresar cierta preocupación al advertir",
+  "why": "same"
+ },
+ {
+  "id": "task-c1-ensayo",
+  "find": "la del móvil en las aulas",
+  "replace": "la del celular en las aulas",
+  "why": "móvil is Spain"
+ },
+ {
+  "id": "task-c1-ensayo",
+  "find": "Prohibir el móvil en clase",
+  "replace": "Prohibir el celular en clase",
+  "why": "móvil is Spain"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "<i>Te amo</i> es la declaración más directa e intensa, reservada casi siempre para el amor romántico.",
+  "replace": "<i>Te amo</i> es la declaración más intensa: de pareja y, en Colombia y casi toda América, también entre familiares cercanos.",
+  "why": "in Latin America te amo is normal within the family"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "\"Te amo\" se reserva casi siempre para el amor romántico intenso: no es intercambiable",
+  "replace": "\"Te amo\" expresa un amor muy intenso (de pareja y, en América, también de familia): no es intercambiable",
+  "why": "same"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "¿Para qué tipo de afecto se reserva \"te amo\"?",
+  "replace": "¿Qué tipo de afecto expresa \"te amo\" en Colombia?",
+  "why": "keyed answer false for Latin America"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "El amor romántico intenso",
+  "replace": "Un amor muy intenso, de pareja o de familia",
+  "why": "keyed answer false for Latin America"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "<i>Estoy hecho polvo/muerto...</i> son hipérboles",
+  "replace": "<i>Estoy hecho polvo/muerto...</i> (en Colombia, también <i>vuelto nada</i>) son hipérboles",
+  "why": "hecho polvo leans Spain"
+ },
+ {
+  "id": "fn-afecto-sensaciones-c1",
+  "find": "mi madre se fatiga mucho al andar",
+  "replace": "mi madre se fatiga mucho al caminar",
+  "why": "andar for walk is Spain"
+ },
+ {
+  "id": "fn-hartazgo-enfado-c1",
+  "find": "son variantes coloquiales muy comunes para expresar hartazgo extremo,",
+  "replace": "son variantes coloquiales (<i>las narices</i>, sobre todo en España) para expresar hartazgo extremo,",
+  "why": "Spain idiom unlabelled"
+ },
+ {
+  "id": "fn-arrepentimiento-verguenza-c1",
+  "find": "el matiz específico de \"vergüenza ajena\": sentir vergüenza por",
+  "replace": "el matiz específico de \"vergüenza ajena\" (en Colombia, \"pena ajena\"): sentir vergüenza por",
+  "why": "Colombia says pena for embarrassment"
+ },
+ {
+  "id": "fn-arrepentimiento-verguenza-c1",
+  "find": "son exclamaciones que intensifican la vergüenza hasta la hipérbole.",
+  "replace": "son exclamaciones que intensifican la vergüenza hasta la hipérbole; en Colombia se dice más <i>¡qué pena!</i>",
+  "why": "pena is the Colombian word"
+ },
+ {
+  "id": "fn-tristeza-placer-c1",
+  "find": "<i>(Me) lo paso de maravilla...</i> describe pasarlo excepcionalmente bien: <i>se lo pasó de maravilla",
+  "replace": "<i>La paso de maravilla...</i> (en España, <i>me lo paso</i>) describe pasarla excepcionalmente bien: <i>la pasó de maravilla",
+  "why": "pasarlo is Spain, pasarla Latin America"
+ },
+ {
+  "id": "fn-tristeza-placer-c1",
+  "find": "Lo pasamos de maravilla en la excursión.",
+  "replace": "La pasamos de maravilla en la excursión.",
+  "why": "pasarla in Latin America"
+ },
+ {
+  "id": "fn-tristeza-placer-c1",
+  "find": "<i>Me muero/me parto de risa</i> son hipérboles físicas",
+  "replace": "<i>Me muero/me parto de risa</i> (la segunda, sobre todo en España) son hipérboles físicas",
+  "why": "Spain idiom unlabelled"
+ },
+ {
+  "id": "fn-tristeza-placer-c1",
+  "find": "Me parto de risa cada vez que veo ese vídeo.",
+  "replace": "Me parto de risa cada vez que veo ese video.",
+  "why": "video is the Latin American form"
+ },
+ {
+  "id": "fn-tristeza-placer-c1",
+  "find": "ese vídeo. (hipérbole coloquial de risa)",
+  "replace": "ese video. (hipérbole coloquial de risa, con \"partirse\")",
+  "why": "muero, taught beside it, was also right"
+ },
+ {
+  "id": "fn-miedo-nerviosismo-c1",
+  "find": "<i>Me pongo/pone de los nervios...</i> describe",
+  "replace": "<i>Me pongo/pone de los nervios...</i> (España; en América, <i>me pone los nervios de punta</i>) describe",
+  "why": "Spain idiom unlabelled"
+ },
+ {
+  "id": "fn-miedo-nerviosismo-c1",
+  "find": "<i>Estoy como un flan</i> es una imagen",
+  "replace": "<i>Estoy como un flan</i> (España; en América, <i>hecho un manojo de nervios</i>) es una imagen",
+  "why": "Spain idiom unlabelled"
+ },
+ {
+  "id": "fn-deseos-planes-c1",
+  "find": "¡qué ganas de que lleguéis!",
+  "replace": "¡qué ganas de que lleguen!",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-deseos-planes-c1",
+  "find": "cercana a decidirse pero sin comprometerse todavía.",
+  "replace": "cercana a decidirse pero sin comprometerse todavía. En buena parte de América, \"estoy por salir\" es además \"estoy a punto de salir\".",
+  "why": "the imminent reading is the usual American one"
+ }
+]

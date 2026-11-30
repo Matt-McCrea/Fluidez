@@ -1,0 +1,824 @@
+[
+ {
+  "id": "fn-posicionarse-b1",
+  "find": "you can be a favor of an idea",
+  "replace": "you can be in favor of an idea",
+  "why": "broken English"
+ },
+ {
+  "id": "fn-posicionarse-b1",
+  "find": "lo que has dicho",
+  "replace": "lo que dijiste",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "fn-posicionarse-b1",
+  "find": "tracks agreement with a specific claim or person, distinct from taking a broader side.",
+  "replace": "usually agrees with a specific claim, decision or person, though it can also take a side.",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-posicionarse-b1",
+  "find": "like most <i>que</i>-clauses expressing a stance.",
+  "replace": "like <i>que</i>-clauses that express a wish, a judgement or opposition.",
+  "why": "creo que is a stance and takes the indicative"
+ },
+ {
+  "id": "fn-contraargumento-b1",
+  "find": "separates a contraargument from",
+  "replace": "separates a counterargument from",
+  "why": "not an English word"
+ },
+ {
+  "id": "fn-contraargumento-b1",
+  "find": "A contraargument always CONCEDES first:",
+  "replace": "A counterargument of this kind CONCEDES first:",
+  "why": "overclaim, wrong word"
+ },
+ {
+  "id": "fn-contraargumento-b1",
+  "find": "What must a contraargument do",
+  "replace": "What must a counterargument of this kind do",
+  "why": "overclaim, wrong word"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "Dudo que is a hard subjunctive trigger (no exceptions) while",
+  "replace": "Dudo que takes the subjunctive, while",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "Dudo que: a hard subjunctive trigger",
+  "replace": "Dudo que + subjunctive",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "states doubt directly and ALWAYS takes the subjunctive, no exceptions:",
+  "replace": "states doubt directly, with the verb in the subjunctive:",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "que + subjuntivo, always",
+  "replace": "que + subjuntivo",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "takes the subjunctive with no exceptions, unlike <i>creo que</i>, its polarity does not change the rule.",
+  "replace": "takes the subjunctive. Negated, it changes: <i>no dudo que</i> usually takes the indicative (<i>no dudo que es verdad</i>).",
+  "why": "false: polarity does matter"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "Does dudo que ever take the indicative?",
+  "replace": "Which mood follows dudo que?",
+  "why": "overclaim in card"
+ },
+ {
+  "id": "fn-mostrar-escepticismo-b1",
+  "find": "no, always the subjunctive",
+  "replace": "the subjunctive",
+  "why": "overclaim in card"
+ },
+ {
+  "id": "fn-respuesta-afirmativa-b1",
+  "find": "Vale.",
+  "replace": "Listo.",
+  "why": "vale is Spain"
+ },
+ {
+  "id": "fn-respuesta-afirmativa-b1",
+  "find": "it was the day before.",
+  "replace": "it was the day before yesterday.",
+  "why": "anteayer mistranslated"
+ },
+ {
+  "id": "gr-pluscuamperfecto-b1",
+  "find": "and it never stands alone without that second past reference point.",
+  "replace": "and it leans on that second past point, stated or understood.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-pluscuamperfecto-b1",
+  "find": "/habíamos/habíais/habían",
+  "replace": "/habíamos/habían",
+  "why": "vosotros unlabelled"
+ },
+ {
+  "id": "gr-pluscuamperfecto-b1",
+  "find": "It always relates TWO past events, placing one before the other:",
+  "replace": "It places one event before another past point, stated or understood:",
+  "why": "nunca había visto has no second event"
+ },
+ {
+  "id": "gr-pluscuamperfecto-b1",
+  "find": "no: it always relates to another past event",
+  "replace": "no: it needs one, stated or understood",
+  "why": "overclaim"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "un bañador muy bonito.</i>",
+  "replace": "un vestido de baño muy bonito.</i>",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "un bañador muy bonito, de",
+  "replace": "un vestido de baño muy bonito, de",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "Un contexto tranquilo, con imperfecto para el fondo:",
+  "replace": "Un contexto tranquilo, en pretérito para los hechos y en imperfecto para el fondo:",
+  "why": "example shown is all preterite"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "me tumbé en la arena...",
+  "replace": "me acosté en la arena...",
+  "why": "tumbar is not lie down in Colombia"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "me tumbé en la arena porque",
+  "replace": "me acosté en la arena porque",
+  "why": "tumbar is not lie down in Colombia"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "Ella no estaba tumbada,",
+  "replace": "Ella no estaba acostada,",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "el chico estaba tumbado",
+  "replace": "el chico estaba acostado",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "le ayudó a salir.</i>",
+  "replace": "lo ayudó a salir.</i>",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "gn-narrar-estructura-b1",
+  "find": "le ayudó a salir. Era",
+  "replace": "lo ayudó a salir. Era",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "into twelve precise classes",
+  "replace": "into several classes",
+  "why": "unsupported count"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "a comment-opener that exists only in speech",
+  "replace": "a comment-opener that belongs mainly to speech",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "Pues ha tenido un accidente.",
+  "replace": "Pues tuvo un accidente.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "opens a spoken turn, only in speech",
+  "replace": "opens a spoken turn, mainly in speech",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "el piso es barato",
+  "replace": "el apartamento es barato",
+  "why": "Spain word"
+ },
+ {
+  "id": "dc-marcadores-discurso-b1",
+  "find": "me quedé en casa. (consecutivo)",
+  "replace": "me quedé en casa. (consecutivo, dos palabras, la segunda es que)",
+  "why": "por lo tanto and por eso also fit"
+ },
+ {
+  "id": "dc-estructuradores-a2",
+  "find": "Entonces, quedamos a las 10.",
+  "replace": "Entonces, nos vemos a las 10.",
+  "why": "quedar = meet is Spain"
+ },
+ {
+  "id": "dc-mantenimiento-referente-b1",
+  "find": "an unrelated noun still needs <i>un/una</i> on first mention.",
+  "replace": "an unrelated, unfamiliar noun normally needs <i>un/una</i> on first mention.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-ciclo-accion-b1",
+  "find": "a completely different verb from bare <i>dejar</i>",
+  "replace": "a different meaning from bare <i>dejar</i>",
+  "why": "it is the same verb"
+ },
+ {
+  "id": "nt-tiempo-referencias-futuro-pasado-presente-b1",
+  "find": "a construction with no direct English equivalent, built from a verb that everywhere else just means \"to carry.\"",
+  "replace": "where English uses \"have been doing\", built from a verb that elsewhere means \"to carry\", \"to take\" or \"to wear.\"",
+  "why": "false claims on both counts"
+ },
+ {
+  "id": "nt-tiempo-referencias-futuro-pasado-presente-b1",
+  "find": "needs the DURATION stated directly (<i>llevo un año</i>), not a starting-point construction grafted on top.",
+  "replace": "usually states the DURATION (<i>llevo un año trabajando</i>); a starting point with <i>desde</i> also works: <i>llevo trabajando aquí desde 2020</i>.",
+  "why": "llevar with desde is correct"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "Seguir/continuar/subir/bajar all take por before",
+  "replace": "Seguir/continuar/subir/bajar often take por before",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "Naming a specific route always needs <i>por</i>: <i>seguir POR la autopista</i>, not <i>*seguir la autopista</i>.",
+  "replace": "For moving along a route, <i>por</i> is the safe choice: <i>seguir POR la autopista</i>. A direct object is also possible: <i>subir la calle</i>, <i>seguir el camino</i>.",
+  "why": "false rule"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "Sube ___ esa calle.\"",
+  "replace": "Sube ___ esa calle.\" (a lo largo de ella)",
+  "why": "sube a esa calle is possible"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "(a queue);",
+  "replace": "(a queue; in Colombia usually <i>una fila</i>);",
+  "why": "regional default"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "Había una cola enorme",
+  "replace": "Había una fila enorme",
+  "why": "regional default"
+ },
+ {
+  "id": "nt-orientacion-orden-b1",
+  "find": "os explico",
+  "replace": "les explico",
+  "why": "vosotros"
+ },
+ {
+  "id": "task-b1-relato",
+  "find": "volver a por él",
+  "replace": "volver por él",
+  "why": "a por is Spain"
+ },
+ {
+  "id": "task-b1-relato",
+  "find": "se rió tanto",
+  "replace": "se rio tanto",
+  "why": "current spelling"
+ },
+ {
+  "id": "gr-condicionales-b1",
+  "find": "is always wrong; it must be",
+  "replace": "is wrong as a condition; it must be",
+  "why": "si = whether allows the future"
+ },
+ {
+  "id": "gr-condicionales-b1",
+  "find": "in any variant of a real condition. This rule has no exceptions.",
+  "replace": "in a real condition. (When <i>si</i> means \"whether\", the future is fine: <i>no sé si vendrá</i>.)",
+  "why": "no exceptions misleads"
+ },
+ {
+  "id": "gr-condicionales-b1",
+  "find": "the <i>si</i>-clause has exactly one (present indicative).",
+  "replace": "in these patterns the <i>si</i>-clause is in the present indicative.",
+  "why": "past real conditions exist"
+ },
+ {
+  "id": "gr-condicionales-b1",
+  "find": "Does the si-clause itself EVER take the future tense?",
+  "replace": "In a real condition, does the si-clause ever take the future tense?",
+  "why": "scope"
+ },
+ {
+  "id": "fn-aconsejar-b1",
+  "find": "the most distinctively Spanish move is stepping into",
+  "replace": "a very common move, like English \"if I were you\", is stepping into",
+  "why": "not distinctively Spanish"
+ },
+ {
+  "id": "fn-aconsejar-b1",
+  "find": "are the default advice verbs, in roughly rising strength:",
+  "replace": "are the default advice verbs; <i>podrías</i> is the softest, the other two are firmer:",
+  "why": "deberías is not above tendrías que"
+ },
+ {
+  "id": "fn-aconsejar-b1",
+  "find": "(same implied subject relationship)",
+  "replace": "(its subject is the person advised)",
+  "why": "wrong explanation"
+ },
+ {
+  "id": "gr-para-que-sin-que-b1",
+  "find": "Llámame antes de que salgas.",
+  "replace": "Llámame antes de salir.",
+  "why": "same person, breaks the lesson's own rule"
+ },
+ {
+  "id": "gr-para-que-sin-que-b1",
+  "find": "<i>Llámame <b>antes de que</b> salgas.</i> Call me before you leave.",
+  "replace": "<i>Te llamo <b>antes de que</b> salgas.</i> I will call you before you leave.",
+  "why": "same person, breaks the lesson's own rule"
+ },
+ {
+  "id": "gr-para-que-sin-que-b1",
+  "find": "Llámame antes de que ___.",
+  "replace": "Te llamo antes de que ___.",
+  "why": "same person, breaks the lesson's own rule"
+ },
+ {
+  "id": "dc-atenuacion-b1",
+  "find": "interchangeable with a future in meaning",
+  "replace": "interchangeable with a present in meaning",
+  "why": "podrías equals puedes"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "Valorar: hechos en indicativo, ajenos en subjuntivo",
+  "replace": "Valorar: nombre o infinitivo, o que + subjuntivo",
+  "why": "false rule in title"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "judge something, in indicative for facts and subjunctive for opinion",
+  "replace": "judge something with a noun or infinitive, or with que + subjunctive",
+  "why": "false rule"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "evaluating your OWN stated fact or action stays in the indicative, but evaluating something framed as someone else's action needs a \"que\" clause in the subjunctive, the same judgement, two different grammatical shapes depending on whose action it is.",
+  "replace": "judging a noun or an infinitive needs no extra clause, but judging what someone does in a \"que\" clause puts that clause in the subjunctive: the same judgement in two different grammatical shapes.",
+  "why": "indicative versus subjunctive is not about whose fact it is"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "when the evaluated thing is your own already-stated fact:",
+  "replace": "when the thing you judge is a noun:",
+  "why": "wrong reason"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "la acción de otra persona",
+  "replace": "la acción que se valora",
+  "why": "subjunctive is not limited to others' actions"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "el piso, lo veo",
+  "replace": "el apartamento, lo veo",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "La película ha sido un rollo.",
+  "replace": "La película fue aburridísima.",
+  "why": "Spain slang"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "que te enfades por esto",
+  "replace": "que te enojes por esto",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-valorar-b1",
+  "find": "no me ___ (ayudar)!",
+  "replace": "no me ___ (ayudar, tú)!",
+  "why": "person not given"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "¿Te apetece…?",
+  "replace": "¿Te provoca…?",
+  "why": "apetecer is Spain"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "quedar",
+  "replace": "quedar en",
+  "why": "quedar = meet is Spain"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "to arrange to meet",
+  "replace": "to agree on (a plan)",
+  "why": "matches quedar en"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "<i>¿Te apetece que + subjuntivo?</i>,",
+  "replace": "<i>¿Quieres que + subjuntivo?</i> (in Spain also <i>¿Te apetece que...?</i>),",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "¿Te apetece que vayamos a tomar algo?",
+  "replace": "¿Quieres que vayamos a tomar algo?",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "¿Te apetece que vayamos al cine?",
+  "replace": "¿Quieres que vayamos al cine?",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "fn-proponer-sugerir-b1",
+  "find": "¿Qué os parece",
+  "replace": "¿Qué les parece",
+  "why": "vosotros"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "and it never actually uses hay itself, a substitution beginners often reach for by mistake.",
+  "replace": "while hay introduces an event not yet mentioned (hay una reunión) and does not go with la reunión.",
+  "why": "false: hay works for events"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "Do not use <i>hay</i> to say an event takes place: <i>tener lugar</i>, <i>ser</i>, or <i>pasar</i> are the correct choices; <i>hay</i> simply does not fit here.",
+  "replace": "Use <i>hay</i> for an event not yet mentioned (<i>mañana hay una reunión</i>), but <i>ser</i> or <i>tener lugar</i> for a known one: <i>la reunión es el día 15</i>, not <i>*hay la reunión</i>.",
+  "why": "false: hay works for events"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "What verb NEVER works to say an event \"takes place\"?",
+  "replace": "Which is wrong for a known event: hay la reunión, la reunión es, or la reunión tiene lugar?",
+  "why": "false: hay works for events"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "Ser + lugar / tener lugar: formal register",
+  "replace": "Ser and tener lugar: where and when",
+  "why": "ser is not formal"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "both name where/when an event happened, in a formal, written register.",
+  "replace": "both name where or when an event happened; <i>ser</i> is everyday, <i>tener lugar</i> formal.",
+  "why": "ser is not formal"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "¿Qué ha pasado?</i>",
+  "replace": "¿Qué pasó?</i>",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "¿Qué ha pasado aquí?",
+  "replace": "¿Qué pasó aquí?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-acontecimiento-b1",
+  "find": "se ha cancelado",
+  "replace": "se canceló",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-puntualidad-retraso-b1",
+  "find": "always paired with <i>salir/llegar/venir con retraso</i>.",
+  "replace": "often used in <i>salir/llegar/venir con retraso</i>.",
+  "why": "own example: lamentamos el retraso"
+ },
+ {
+  "id": "nt-puntualidad-retraso-b1",
+  "find": "<i>Has tardado mucho</i> (\"you took a long time\")",
+  "replace": "<i>Tardaste mucho</i> (\"you took a long time\"; in Colombia usually <i>te demoraste mucho</i>)",
+  "why": "Colombian default is demorarse"
+ },
+ {
+  "id": "nt-puntualidad-retraso-b1",
+  "find": "A separate fact from <i>retraso</i>:",
+  "replace": "In Colombia usually <i>tener afán</i>. A separate fact from <i>retraso</i>:",
+  "why": "Colombian default"
+ },
+ {
+  "id": "nt-puntualidad-retraso-b1",
+  "find": "en llegar? (does it take)",
+  "replace": "en llegar? (does it take, tardar)",
+  "why": "demora also fits"
+ },
+ {
+  "id": "task-b1-hipotesis",
+  "find": "Learners mix the halves; the tenses have to match across the comma.",
+  "replace": "Each half keeps its own time, so a past condition can have a present result: <i>si hubiera aceptado, ahora hablaría alemán</i>.",
+  "why": "false, the model itself mixes them"
+ },
+ {
+  "id": "task-b1-hipotesis",
+  "find": "The tenses match across each comma.",
+  "replace": "Each half has the tense its own time needs.",
+  "why": "false rule"
+ },
+ {
+  "id": "fn-me-alegro-b1",
+  "find": "por vosotros",
+  "replace": "por ustedes",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-me-alegro-b1",
+  "find": "hayáis podido",
+  "replace": "hayan podido",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-me-alegro-b1",
+  "find": "cuando os veo",
+  "replace": "cuando los veo",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-me-alegro-b1",
+  "find": "The reason for the joy, as someone else's fact:",
+  "replace": "The reason for the joy (in Latin America also <i>me alegra que</i>):",
+  "why": "regional default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Expresar enfado e",
+  "replace": "Expresar enojo e",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Enfadadísimo already sits",
+  "replace": "Enojadísimo already sits",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "estar enfadado con",
+  "replace": "estar enojado con",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "enfadarse",
+  "replace": "enojarse",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "<i>Estoy enfadado</i>, <i>estoy furioso</i> (stronger), <i>estoy furiosísimo/enfadadísimo</i>",
+  "replace": "<i>Estoy enojado</i> (in Colombia also <i>bravo</i>, in Spain <i>enfadado</i>), <i>estoy furioso</i> (stronger), <i>estoy furiosísimo/enojadísimo</i>",
+  "why": "LatAm default, Spain form labelled"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "<i>me enfado cuando...</i>",
+  "replace": "<i>me enojo cuando...</i>",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "<i>furiosísimo, enfadadísimo</i>",
+  "replace": "<i>furiosísimo, enojadísimo</i>",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "<i>Me enfado/me pongo",
+  "replace": "<i>Me enojo/me pongo",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "<i>estoy enfadado</i> states",
+  "replace": "<i>estoy enojado</i> states",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Está bastante enfadado con Marta.",
+  "replace": "Está bastante enojado con Marta.",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Se enfada cuando",
+  "replace": "Se enoja cuando",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Estoy enfadado.",
+  "replace": "Estoy enojado.",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "Me enfado cuando me",
+  "replace": "Me enojo cuando me",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-enfado-indignacion-b1",
+  "find": "muy muy furioso",
+  "replace": "furiosísimo muy",
+  "why": "muy muy furioso is a second right option"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "Entiendo que estés enfadado is",
+  "replace": "Entiendo que estés enojado is",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "<i>Entiendo que estés enfadado.</i>",
+  "replace": "<i>Entiendo que estés enojado.</i>",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "Entiendo que estés enfadado con ellos.",
+  "replace": "Entiendo que estés enojado con ellos.",
+  "why": "LatAm default"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "I understand you're angry with them.",
+  "replace": "I can understand you being angry with them.",
+  "why": "English read as reporting a fact"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "Entiendo que ___ enfadado.\" (estar)",
+  "replace": "Entiendo que ___ enojado.\" (estar, tú: validas lo que siente)",
+  "why": "estás also possible without context"
+ },
+ {
+  "id": "fn-empatia-b1",
+  "find": "Entiendo que ___ (estar) triste.",
+  "replace": "Entiendo que ___ (estar, tú, subjuntivo) triste.",
+  "why": "estás also possible, person not given"
+ },
+ {
+  "id": "task-b1-enfado",
+  "find": "is more openly expressed than in English, and under-reacting reads as coldness",
+  "replace": "is often expressed more openly than in English, and under-reacting can read as coldness",
+  "why": "overclaim"
+ },
+ {
+  "id": "task-b1-enfado",
+  "find": "por un piso donde",
+  "replace": "por un apartamento donde",
+  "why": "Spain word"
+ },
+ {
+  "id": "task-b1-enfado",
+  "find": "puse una reclamación por",
+  "replace": "puse un reclamo por",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-preferencia-b1",
+  "find": "Prefiero X a Y needs a, never que",
+  "replace": "Prefiero X a Y takes a, not que",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-preferencia-b1",
+  "find": "The preposition here is always <i>a</i>, never <i>que</i>:",
+  "replace": "The standard preposition is <i>a</i>, not <i>que</i> (between two infinitives, <i>que</i> is also heard):",
+  "why": "que is admitted with infinitives"
+ },
+ {
+  "id": "fn-preferencia-b1",
+  "find": "compares with <i>a</i>, never <i>que</i>:",
+  "replace": "compares two nouns with <i>a</i>, not <i>que</i>:",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-evaluacion-valor-b1",
+  "find": "work the same way with a direct object instead:",
+  "replace": "work the other way round, with the person as subject and the thing as direct object:",
+  "why": "contradictory"
+ },
+ {
+  "id": "nt-evaluacion-valor-b1",
+  "find": "<i>¿A cuánto están las manzanas?</i> asks",
+  "replace": "<i>¿A cuánto están las manzanas?</i> (in Colombia <i>¿a cómo están?</i>) asks",
+  "why": "Colombian form"
+ },
+ {
+  "id": "nt-evaluacion-valor-b1",
+  "find": "<i>estar de rebajas/en oferta</i> marks",
+  "replace": "<i>estar en oferta/en promoción</i> (in Spain also <i>de rebajas</i>) marks",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "nt-evaluacion-valor-b1",
+  "find": "the price: the thing being judged",
+  "replace": "the subject: the thing being judged",
+  "why": "caro is not a price noun"
+ },
+ {
+  "id": "nt-exito-utilidad-importancia-b1",
+  "find": "all appear, each fixed to particular contexts.",
+  "replace": "all appear, with a good deal of overlap.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-exito-utilidad-importancia-b1",
+  "find": "but describe completely different kinds of subject.",
+  "replace": "but usually describe different kinds of subject; <i>servir</i> can also be about a person: <i>no sirvo para esto</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-pedir-ayuda-b1",
+  "find": "¿Puedes escribirla tú? does the SAME job as ¡Ayúdame! (asking someone to act), but by describing your OWN problem first and letting them offer, it never sounds like a request at all.",
+  "replace": "Tengo que terminar esto y no llego does the SAME job as ¡Ayúdame! (getting someone to act), but by describing your OWN problem and letting them offer, it barely sounds like a request.",
+  "why": "the quoted sentence is itself a direct request"
+ },
+ {
+  "id": "fn-pedir-ayuda-b1",
+  "find": "invites <i>¿Puedes escribirla tú?</i> without ever directly asking.",
+  "replace": "invites an offer such as <i>¿Te ayudo?</i> without ever directly asking.",
+  "why": "the quoted sentence is itself a direct request"
+ },
+ {
+  "id": "fn-responder-orden-b1",
+  "find": "Vale, voy.",
+  "replace": "Listo, voy.",
+  "why": "vale is Spain"
+ },
+ {
+  "id": "fn-responder-orden-b1",
+  "find": "<i>Bueno, venga...</i>",
+  "replace": "<i>Bueno, está bien...</i>",
+  "why": "venga is Spain"
+ },
+ {
+  "id": "fn-responder-orden-b1",
+  "find": "caveat: <i>Pero cuídala mucho, ¿vale?</i>",
+  "replace": "caveat: <i>Pero cuídala mucho, ¿sí?</i>",
+  "why": "vale is Spain"
+ },
+ {
+  "id": "fn-responder-orden-b1",
+  "find": "Bueno, venga... Pero cuídala mucho, ¿vale?",
+  "replace": "Bueno, está bien... Pero cuídala mucho, ¿sí?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "dc-atenuacion-1apersona-a2",
+  "find": "no se puede aparcar",
+  "replace": "no se puede estacionar",
+  "why": "aparcar is Spain"
+ },
+ {
+  "id": "fn-ordenar-directo-b1",
+  "find": "Debéis terminar",
+  "replace": "Deben terminar",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-ordenar-directo-b1",
+  "find": "Debéis entregar",
+  "replace": "Deben entregar",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-ordenar-directo-b1",
+  "find": "Pele las patatas, córtelas",
+  "replace": "Pele las papas, córtelas",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-ordenar-directo-b1",
+  "find": "Pele las patatas y córtelas",
+  "replace": "Pele las papas y córtelas",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-ordenar-directo-b1",
+  "find": "¿Qué forma es típica de recetas e instrucciones escritas?",
+  "replace": "¿Qué forma usa \"Añada la sal y remueva bien\"?",
+  "why": "tú is also used in recipes"
+ }
+]

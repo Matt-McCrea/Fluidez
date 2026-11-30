@@ -1,0 +1,692 @@
+[
+{
+"id": "fn-conocimiento-b2",
+"find": "me he enterado de que...",
+"replace": "me enteré de que...",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-conocimiento-b2",
+"find": "Me he enterado de que…",
+"replace": "Me enteré de que…",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-conocimiento-b2",
+"find": "Ya me he/había enterado",
+"replace": "Ya me enteré / ya me había enterado",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-conocimiento-b2",
+"find": "vs <i>ya me he enterado</i> (present perfect) differ",
+"replace": "vs <i>ya me enteré</i> (preterite; in Spain <i>ya me he enterado</i>) differ",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-conocimiento-b2",
+"find": "por casualidad. (enterar)",
+"replace": "por casualidad. (enterar, pretérito)",
+"why": "entero also fitted"
+},
+{
+"id": "nt-reflexion-conocimiento-b2",
+"find": "una idea buenísima. (ocurrir)",
+"replace": "una idea buenísima. (ocurrir, pretérito)",
+"why": "ocurre also fitted"
+},
+{
+"id": "task-b2-citar",
+"find": "\"Dijo que el calendario ___ inviable.\"",
+"replace": "\"Dijo que el calendario ___ inviable.\" (tense shifted back)",
+"why": "es was also grammatical"
+},
+{
+"id": "dc-rematizacion-tematizacion-b2",
+"find": "fronting the object now requires a doubled pronoun",
+"replace": "fronting a known object as topic requires a doubled pronoun",
+"why": "focus fronting and indefinites do not double"
+},
+{
+"id": "dc-rematizacion-tematizacion-b2",
+"find": "<i>El libro lo he visto encima de la mesa</i>: fronting the direct object (<i>el libro</i>) requires repeating it with a pronoun (<i>lo</i>); without it, <i>*El libro he visto encima de la mesa</i> is ungrammatical.",
+"replace": "<i>El libro lo vi encima de la mesa</i>: fronting a known direct object (<i>el libro</i>) as the topic requires repeating it with a pronoun (<i>lo</i>); without it, <i>*El libro vi encima de la mesa</i> is ungrammatical as a topic.",
+"why": "same, and Latin American tense"
+},
+{
+"id": "dc-rematizacion-tematizacion-b2",
+"find": "Anteponer el objeto directo sin doblar el pronombre (<i>*El libro he visto encima de la mesa</i>) es agramatical, salvo en exclamativas o interrogativas (<i>¡Qué regalo has comprado!</i>): ahí no se dobla.",
+"replace": "Un objeto directo conocido que se antepone como tema dobla el pronombre (<i>El libro lo vi</i>). No se dobla en exclamativas e interrogativas (<i>¡Qué regalo compraste!</i>), con indefinidos (<i>Dinero no tengo</i>) ni con énfasis de contraste (<i>EL LIBRO vi, no la revista</i>).",
+"why": "the exceptions listed were not the only ones"
+},
+{
+"id": "dc-rematizacion-tematizacion-b2",
+"find": "What's happening is that…",
+"replace": "The thing is that…",
+"why": "wrong English for lo que pasa es que"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "B2 sharpens focus with a genuinely new device: doubling the direct-object pronoun AND fronting the object at once (\"la carta se la di a María\"), plus an echo",
+"replace": "B2 sharpens focus with focusing adverbs and with fronting: the known object goes first with a doubled pronoun, leaving the weight on the end (\"la carta se la di a María\"), plus an echo",
+"why": "the doubled fronted object is the topic, not the focus, and not new"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "reduces the quality to the barely perceptible minimum, distinct from <i>un poco</i>, which doesn't necessarily minimize as much.",
+"replace": "plays the quality down to \"somewhat\". It is close to <i>un poco</i>, a little more formal.",
+"why": "invented contrast"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "\"Algo\" como minimizador no equivale a \"un poco\": reduce la cualidad al grado mínimo perceptible.",
+"replace": "\"Algo\" como minimizador equivale casi a \"un poco\", con un tono algo más formal: los dos rebajan la cualidad.",
+"why": "invented contrast"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "before the verb: a stronger focal reinforcement than plain tematización.",
+"replace": "before the verb: the object is the known topic, so the focus falls on what comes last, <i>a María</i>.",
+"why": "the fronted doubled object is topic, not focus"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "no es opcional cuando el objeto directo se antepone: es un refuerzo focal obligatorio.",
+"replace": "no es opcional cuando un objeto directo conocido se antepone como tema: el foco queda al final de la frase.",
+"why": "same"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "He visto a Carlos en el banco.",
+"replace": "Vi a Carlos en el banco.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "¿Que has visto a quién?",
+"replace": "¿Que viste a quién?",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "dc-focalizacion-b2",
+"find": "repeats the question, substituting",
+"replace": "repeats the statement, substituting",
+"why": "an echo question repeats a statement"
+},
+{
+"id": "dc-intensificacion-b2",
+"find": "superguapo y archimoderno",
+"replace": "superbonito y archimoderno",
+"why": "guapo for a hotel is Spain"
+},
+{
+"id": "dc-intensificacion-b2",
+"find": "el último céntimo",
+"replace": "el último centavo",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "dc-intensificacion-b2",
+"find": "todo el dinero. (verbo performativo, asegurar)",
+"replace": "todo el dinero. (asegurar, a un amigo)",
+"why": "le aseguro also fitted"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "an adverb of frequency can sit between subject and verb even in a question (<i>¿Quién <b>a menudo</b> hace ejercicio?</i>), a word order that would be unnatural in a statement.",
+"replace": "an adverb can sit between the question word and the verb (<i>¿Quién <b>normalmente</b> llega primero?</i>), though after the verb is more usual (<i>¿Quién hace ejercicio a menudo?</i>).",
+"why": "that order is perfectly natural in statements; a menudo there is the odd one"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "Once the interrogative and verb are placed, what follows can shuffle relatively freely without changing the core meaning: <i>¿De quién habla mal la gente?</i> and <i>¿Por qué Luis no dijo nada?</i> both front-load the wh-word and let the rest fall where it reads best.",
+"replace": "Once the interrogative and verb are placed, what follows can shuffle: <i>¿De quién habla mal la gente?</i> or <i>¿De quién habla la gente mal?</i> With <i>por qué</i> the subject can even go before the verb: <i>¿Por qué Luis no dijo nada?</i>",
+"why": "the example had the subject before the verb"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "the interrogative moves to the END instead of the front, an echo question: <i>¿Ella ha dicho <b>qué</b>?</i>",
+"replace": "the interrogative stays where the missing word was, usually at the END: an echo question, <i>¿Ella dijo <b>qué</b>?</i>",
+"why": "it replaces the missing word in place"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "Echo questions: interrogative LAST",
+"replace": "Echo questions: interrogative in place",
+"why": "same"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "with the interrogative in the position of the surprising word, at the end.",
+"replace": "with the interrogative in the position of the surprising word, usually at the end.",
+"why": "same"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "al final, no al principio",
+"replace": "en el lugar de la palabra que falta, normalmente al final",
+"why": "same"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "needs both words fronted together, not one fronted and one left in place.",
+"replace": "puts both words at the front. Adding one at the end (<i>¿Dónde se conocieron, y cuándo?</i>) is also possible, as an afterthought.",
+"why": "needs was false"
+},
+{
+"id": "gr-orden-interrogativos-b2",
+"find": "How and why did they change their mind?",
+"replace": "How and why did he change his mind?",
+"why": "cambió is singular"
+},
+{
+"id": "dc-negacion-b2",
+"find": "one carried by stress and exclamation alone",
+"replace": "one thrown out as an exclamation (¡claro que no!)",
+"why": "claro que is extra words"
+},
+{
+"id": "dc-negacion-b2",
+"find": "Negación enfática y estresada",
+"replace": "Negación enfática y exclamativa",
+"why": "estresada means stressed out"
+},
+{
+"id": "dc-negacion-b2",
+"find": "intensifies with a fixed phrase before the plain negation. A negation can also be carried by stress and exclamation alone:",
+"replace": "intensifies with a fixed phrase in place of the plain <i>no</i>. A negation can also be an exclamation reinforced with <i>claro</i> or <i>naturalmente</i>:",
+"why": "de ningún modo replaces no; claro que is extra words"
+},
+{
+"id": "dc-negacion-b2",
+"find": "negación enfática con fórmula fija antes del \"no\"",
+"replace": "negación enfática con fórmula fija en lugar del \"no\"",
+"why": "there is no no after it"
+},
+{
+"id": "dc-negacion-b2",
+"find": "La negación estresada (<i>¡Claro que no!</i>) se apoya en la entonación y la exclamación, no en palabras adicionales.",
+"replace": "La negación exclamativa (<i>¡Claro que no!</i>) se apoya en la entonación y en un refuerzo como <i>claro</i> o <i>naturalmente</i>.",
+"why": "wrong term and false"
+},
+{
+"id": "dc-negacion-b2",
+"find": "la negación \"estresada\" (¡Claro que no!)?",
+"replace": "la negación \"exclamativa\" (¡Claro que no!)?",
+"why": "wrong term"
+},
+{
+"id": "dc-negacion-b2",
+"find": "en la entonación y la exclamación, no en palabras adicionales",
+"replace": "en la entonación y en un refuerzo como claro o naturalmente",
+"why": "claro que is extra words",
+"all": true
+},
+{
+"id": "gr-exclamativos-b2",
+"find": "<i>¡Qué maravilla que estás aquí!</i>",
+"replace": "<i>¡Qué maravilla que hayas venido!</i>",
+"why": "evaluative que takes the subjunctive"
+},
+{
+"id": "gr-exclamativos-b2",
+"find": "reacts to how an ACTION is done, not a quality: <i>¡Cómo canta!</i> (\"how [well] he sings!\").",
+"replace": "reacts to how, or how much, an ACTION is done: <i>¡Cómo canta!</i> (\"how [well] he sings!\"), <i>¡Cómo llueve!</i>",
+"why": "¡Cómo llueve! is quantity"
+},
+{
+"id": "dc-entonacion-b2",
+"find": "No se lo deeejes",
+"replace": "No se lo preeestes",
+"why": "dejar for lend is Spain",
+"all": true
+},
+{
+"id": "task-b2-enfasis",
+"find": "What's happening is that…",
+"replace": "The thing is that…",
+"why": "wrong English"
+},
+{
+"id": "task-b2-enfasis",
+"find": "Lo que pasa es que el informe no llegó hasta el viernes.",
+"replace": "Fue el viernes cuando Marta envió el informe.",
+"why": "it stated a different fact and did not answer when"
+},
+{
+"id": "task-b2-enfasis",
+"find": "(<i>Lo que pasa es que…</i> / <i>Fue Marta quien…</i>)",
+"replace": "(<i>Fue Marta quien…</i> / <i>Fue el viernes cuando…</i>)",
+"why": "lo que pasa es que is not a focus cleft of an element"
+},
+{
+"id": "nt-sabor-olor-b2",
+"find": "taste and smell: bland, bittersweet, oler a",
+"replace": "taste and smell: bland, sweet and sour, oler a",
+"why": "agridulce of food is sweet and sour"
+},
+{
+"id": "nt-sabor-olor-b2",
+"find": "soso more colloquial)",
+"replace": "soso more everyday, often <i>simple</i> in Colombia)",
+"why": "soso is not marked; Colombian word"
+},
+{
+"id": "nt-sabor-olor-b2",
+"find": "<i>Soso</i> is markedly colloquial; <i>insípido</i> is the neutral/written equivalent.",
+"replace": "<i>Soso</i> is the everyday word, often <i>simple</i> in Colombia; <i>insípido</i> is more formal.",
+"why": "soso is neutral, not markedly colloquial"
+},
+{
+"id": "nt-sabor-olor-b2",
+"find": "¿Cuál es más COLOQUIAL para",
+"replace": "¿Cuál es más COTIDIANA para",
+"why": "soso is not marked"
+},
+{
+"id": "nt-sabor-olor-b2",
+"find": "¿has dejado algo en el fuego?",
+"replace": "¿dejaste algo en el fuego?",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "nt-edad-vejez-b2",
+"find": "Neither has a single-word English equivalent.",
+"replace": "English often needs a whole phrase for them.",
+"why": "newly, newborn, premiere"
+},
+{
+"id": "nt-edad-vejez-b2",
+"find": "has no single-word English translation. Do not try to force one; explain it as",
+"replace": "usually has no single-word English translation (a film can \"premiere\"). Think of it as",
+"why": "premiere exists"
+},
+{
+"id": "task-b2-precision",
+"find": "at first glance",
+"replace": "to the naked eye, at first glance",
+"why": "the probe keys to the naked eye"
+},
+{
+"id": "gn-carta-solicitud-trabajo-b2",
+"find": "Anejo",
+"replace": "Anexo",
+"why": "Latin American form",
+"all": true
+},
+{
+"id": "gn-carta-solicitud-trabajo-b2",
+"find": "anejo",
+"replace": "anexo",
+"why": "Latin American form",
+"all": true
+},
+{
+"id": "gn-carta-solicitud-trabajo-b2",
+"find": "(lo que se adjunta)",
+"replace": "(lo que se adjunta: empieza por «An»)",
+"why": "adjunto also fitted"
+},
+{
+"id": "gn-carta-solicitud-trabajo-b2",
+"find": "traductora autónoma",
+"replace": "traductora independiente",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-reclamacion-b2",
+"find": "(68,40 €)",
+"replace": "($186.400)",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-reclamacion-b2",
+"find": "a la Oficina Municipal de Información al Consumidor",
+"replace": "a la Superintendencia de Industria y Comercio",
+"why": "Colombian consumer authority"
+},
+{
+"id": "gn-generos-escritos-b2",
+"find": "Propongo que el ayuntamiento",
+"replace": "Propongo que la alcaldía",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gr-pronombre-personal-b2",
+"find": "el orden: se, me, te, le",
+"replace": "el orden: se, te, me, lo/le",
+"why": "contradicted the rule taught: te goes before me"
+},
+{
+"id": "gr-pronombre-personal-b2",
+"find": "¿Son española?",
+"replace": "¿Son españolas?",
+"why": "agreement error"
+},
+{
+"id": "fn-pedir-permiso-b2",
+"find": "<i>¿No te importaría cambiarme las vacaciones?</i>",
+"replace": "<i>¿Te importaría que saliera un poco antes?</i>",
+"why": "the example asked a favour, not permission"
+},
+{
+"id": "fn-pedir-permiso-b2",
+"find": "¿Le ___ que abra la ventana?",
+"replace": "¿Le ___ que abriera la ventana?",
+"why": "importaría needs abriera; with abra the answer is importa"
+},
+{
+"id": "fn-pedir-permiso-b2",
+"find": "\"¿Te importaría que fume?\"",
+"replace": "\"¿Te importaría que fumara?\"",
+"why": "sequence of tenses"
+},
+{
+"id": "fn-pedir-permiso-b2",
+"find": "¿Nos dais permiso",
+"replace": "¿Nos dan permiso",
+"why": "vosotros as default"
+},
+{
+"id": "fn-falta-obligacion-b2",
+"find": "always followed by subjunctive since it concerns a hypothetical action:",
+"replace": "with the subjunctive when someone is named; for people in general, the infinitive works (<i>no hace falta pagar</i>):",
+"why": "hace falta + infinitive is common"
+},
+{
+"id": "task-b2-formal",
+"find": "Impersonal <i>se</i> and passive throughout: a complaint in the first person singular reads as a tantrum.",
+"replace": "Impersonal <i>se</i> and passive for the facts; keep the first person for formulas (<i>me dirijo, solicito</i>), not for feelings.",
+"why": "the model and the formulas are first person"
+},
+{
+"id": "task-b2-formal",
+"find": "A complaint written in the first person singular reads as:",
+"replace": "A complaint built on first-person feelings reads as:",
+"why": "the model and the formulas are first person"
+},
+{
+"id": "task-b2-formal",
+"find": "not first-person complaint.",
+"replace": "not first-person feelings.",
+"why": "same"
+},
+{
+"id": "task-b2-formal",
+"find": "No contractions of register:",
+"replace": "No slips of register:",
+"why": "not English"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "introduces a topic that has NO logical connection to what came before (a pure conversational pivot)",
+"replace": "brings in a side topic that needs no connection to what came before (a conversational pivot)",
+"why": "por cierto may be connected"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "Introduces something with no logical link to what preceded: a fresh, often opportunistic topic change.",
+"replace": "Brings in something that need not follow from what preceded, often a thing just remembered. <i>A propósito</i> does tend to pick up what was said.",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "the first introduces something UNRELATED",
+"replace": "the first can bring in something UNRELATED",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "¿Cuál introduce un tema SIN relación",
+"replace": "¿Cuál puede introducir un tema SIN relación",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "no: introduce algo sin relación directa",
+"replace": "no necesariamente: puede introducir algo sin relación",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "¿\"Por cierto\" conecta lógicamente con",
+"replace": "¿\"Por cierto\" tiene que conectar lógicamente con",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "no logical link to what came before",
+"replace": "no link needed with what came before",
+"why": "same"
+},
+{
+"id": "fn-introducir-nuevo-tema-b2",
+"find": "adónde fuisteis",
+"replace": "adónde fueron",
+"why": "vosotros as default"
+},
+{
+"id": "fn-solicitar-comienzo-relato-b2",
+"find": "A very colloquial way to launch",
+"replace": "A very colloquial way (mainly Spain; in Colombia, <i>pues imagínate que…</i>) to launch",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-proponer-sugerir-b2",
+"find": "The classic soft proposal:",
+"replace": "The classic soft proposal (with the indicative, <i>¿y si vamos?</i>, it is more direct):",
+"why": "the indicative is correct"
+},
+{
+"id": "fn-proponer-sugerir-b2",
+"find": "\"¿Y si ___ (ir) a la playa?\"",
+"replace": "La propuesta más suave: \"¿Y si ___ (ir) a la playa?\"",
+"why": "vamos was also right"
+},
+{
+"id": "fn-proponer-sugerir-b2",
+"find": "¿Cómo veríais que",
+"replace": "¿Cómo verían que",
+"why": "vosotros as default"
+},
+{
+"id": "fn-aconsejar-b2",
+"find": "recommending something as generally effective, common for home remedies.",
+"replace": "recommending something as generally effective. In Colombia, more often <i>es muy buena para eso</i>.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-disculparse-b2",
+"find": "Perdone que le",
+"replace": "Perdone que lo",
+"why": "Latin American lo, not leísmo",
+"all": true
+},
+{
+"id": "fn-disculparse-b2",
+"find": "Lo siento, ha sido sin querer.",
+"replace": "Lo siento, fue sin querer.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-saludar-responder-b2",
+"find": "implies getting by rather than doing especially well.",
+"replace": "implies getting by. Mainly Spain; in Colombia, <i>ahí vamos</i>.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-saludar-responder-b2",
+"find": "¡Hombre, Pepe!",
+"replace": "¡Quiubo, Pepe!",
+"why": "Spain vocative; Colombian greeting"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "¿Me pone con…?",
+"replace": "¿Me comunica con…?",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "No le puede atender",
+"replace": "No lo puede atender",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "no le puede atender",
+"replace": "no lo puede atender",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "Ahora le pongo (con...)",
+"replace": "Ya lo comunico (con...)",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "<i>Un momento, ahora le pongo con el Sr. García.</i>",
+"replace": "<i>Un momento, ya lo comunico con el Sr. García.</i> Spain says <i>ahora le pongo</i>.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "ahora le pongo.",
+"replace": "ya lo comunico.",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "¿Me pone con el Sr. García?",
+"replace": "¿Me comunica con el Sr. García?",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-preguntar-persona-telefono-b2",
+"find": "Un momento, ahora le ___. (poner)",
+"replace": "Un momento, ahora le ___. (poner, en España)",
+"why": "label the Spain form"
+},
+{
+"id": "gn-llamada-transaccional-b2",
+"find": "Sí, todos los días.",
+"replace": "Sí, claro.",
+"why": "the next line asks whether it is every day"
+},
+{
+"id": "gn-llamada-transaccional-b2",
+"find": "Los dos son igual de rápidos y cómodos",
+"replace": "Los dos son igual de cómodos",
+"why": "five hours against three and a half"
+},
+{
+"id": "gn-descriptiva-lugares-b2",
+"find": "una chabola",
+"replace": "una choza",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "gn-descriptiva-lugares-b2",
+"find": "la chabola",
+"replace": "la choza",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-presentacion-publica-b2",
+"find": "preguntas, en definitiva, muchas gracias",
+"replace": "preguntas, muchas gracias",
+"why": "en definitiva misused"
+},
+{
+"id": "fn-agradecer-b2",
+"find": "Names specifically what you are grateful for:",
+"replace": "Names specifically what you are grateful for (the simple infinitive, <i>gracias por venir</i>, is just as correct):",
+"why": "the compound is not required"
+},
+{
+"id": "fn-agradecer-b2",
+"find": "tan rápido.\" (acción ya realizada)",
+"replace": "tan rápido.\" (infinitivo compuesto)",
+"why": "gracias por venir is right for a finished action too"
+},
+{
+"id": "fn-deseos-b2",
+"find": "me hace ilusión",
+"replace": "me ilusiona",
+"why": "Spain idiom",
+"all": true
+},
+{
+"id": "fn-deseos-b2",
+"find": "Me hace ilusión…",
+"replace": "Me ilusiona…",
+"why": "Spain idiom"
+},
+{
+"id": "fn-deseos-b2",
+"find": "Me hace ilusión / sueño con",
+"replace": "Me ilusiona / sueño con",
+"why": "Spain idiom"
+},
+{
+"id": "fn-deseos-b2",
+"find": "<i>Me hace ilusión</i> adds excited anticipation;",
+"replace": "<i>Me ilusiona</i> (Spain: <i>me hace ilusión</i>) adds excited anticipation;",
+"why": "label the Spain form"
+},
+{
+"id": "fn-deseos-b2",
+"find": "Me hace mucha ilusión ser abuela.",
+"replace": "Me ilusiona mucho ser abuela.",
+"why": "Spain idiom"
+},
+{
+"id": "fn-deseos-b2",
+"find": "I wish, if only",
+"replace": "I hope, I wish",
+"why": "ojalá + present is I hope"
+},
+{
+"id": "fn-deseos-b2",
+"find": "conocer el Norte de España",
+"replace": "conocer el norte de España",
+"why": "spelling"
+},
+{
+"id": "fn-deseos-b2",
+"find": "the North of Spain",
+"replace": "the north of Spain",
+"why": "spelling"
+},
+{
+"id": "fn-deseos-b2",
+"find": "Que te lo pases fenomenal.",
+"replace": "Que la pases muy bien.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-habilidad-b2",
+"find": "A colorful fixed idiom for complete lack of skill:",
+"replace": "A colorful idiom for complete lack of skill (Colombia also says <i>soy malísimo para</i>):",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-habilidad-b2",
+"find": "do not read the \"nada\" as a full negation; it softens rather than negates the claim.",
+"replace": "the \"nada\" means \"at all\" (not bad at all), and the understatement keeps the claim modest.",
+"why": "nada strengthens, it does not soften"
+},
+{
+"id": "fn-habilidad-b2",
+"find": "tartas",
+"replace": "tortas",
+"why": "Latin American usage, not Spain's",
+"all": true
+}
+]

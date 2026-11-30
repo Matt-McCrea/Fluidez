@@ -1,0 +1,864 @@
+[
+{
+"id": "nt-medidas-tamano-superficie-b1",
+"find": "Area is always stated in <i>metros cuadrados</i>, never bare <i>metros</i>: dropping \"cuadrados\" turns an area into a length.",
+"replace": "Write area as <i>metros cuadrados</i>: with <i>medir</i>, bare <i>metros</i> reads as a length. In speech, <i>un apartamento de ochenta metros</i> is common and means square metres.",
+"why": "always/never is false: bare metros for area is everyday speech"
+},
+{
+"id": "nt-medidas-tamano-superficie-b1",
+"find": "en un solo coche",
+"replace": "en un solo carro",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "Húmedo and mojado both mean roughly \"wet,\" but húmedo names a lasting condition (a humid climate) while mojado names a temporary, often accidental state (wet from rain), the same distinction estar/ser draws elsewhere in the language.",
+"replace": "Húmedo and mojado both mean roughly \"wet,\" but húmedo means damp or humid, holding some moisture (a humid climate, a damp towel), while mojado means properly wet with liquid (wet from rain): the difference is one of degree.",
+"why": "the contrast is degree, not lasting vs temporary; the lesson own towel example contradicted it"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "<i>Húmedo</i> describes a lasting condition: <i>un clima húmedo</i>. <i>Mojado</i> describes a temporary, often accidental state: <i>estoy mojado</i> after being caught in the rain.",
+"replace": "<i>Húmedo</i> is damp or humid: <i>un clima húmedo</i>, <i>la toalla está húmeda</i>. <i>Mojado</i> is properly wet: <i>estoy mojado</i> after being caught in the rain.",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "húmedo: a lasting condition",
+"replace": "húmedo: humid, damp",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "mojado/empapado: temporary, accidental",
+"replace": "mojado: wet; empapado: soaked through",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "<i>Húmedo</i> (lasting condition, like a climate) and <i>mojado</i> (temporary, accidental wetness) are not interchangeable",
+"replace": "<i>Húmedo</i> (damp, humid) and <i>mojado</i> (wet with liquid) are not interchangeable",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "\"un clima ___\" (lasting condition)",
+"replace": "\"un clima ___\" (humid)",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "húmedo vs mojado: which one names a temporary, accidental state?",
+"replace": "húmedo vs mojado: which one means properly wet, as after rain?",
+"why": "same"
+},
+{
+"id": "nt-textura-consistencia-b1",
+"find": "Esta almohada es muy ___. (soft)",
+"replace": "Esta almohada es muy ___. (soft when pressed)",
+"why": "suave was a second right answer"
+},
+{
+"id": "nt-sentidos-b1",
+"find": "Saber and oler both switch meaning entirely when followed by a: saber a almendra (\"to taste of almond\") and oler a gas (\"to smell of gas\") have nothing to do with \"to know\" or \"to smell (an action)\". The preposition changes the verb's whole job.",
+"replace": "Saber can mean \"to taste\", nothing to do with \"to know\", and oler means \"to smell\". To name the taste or smell, both take a where English says \"of\": saber a almendra (\"to taste of almond\"), oler a gas (\"to smell of gas\").",
+"why": "oler a is the ordinary oler; only saber has a separate sense, and it has it without a too (sabe bien)"
+},
+{
+"id": "nt-sentidos-b1",
+"find": "<i>En voz alta</i> (loudly) /",
+"replace": "<i>En voz alta</i> (aloud, loudly) /",
+"why": "en voz alta is first of all aloud"
+},
+{
+"id": "nt-sentidos-b1",
+"find": "<i>Saber a</i> and <i>oler a</i> switch these verbs to an entirely different meaning (taste/smell of something). Do not read them as the ordinary \"to know\" or bare \"to smell.\"",
+"replace": "<i>Saber a</i> is \"to taste of\", so do not read it as \"to know\". <i>Oler a</i> is the ordinary \"to smell\", with <i>a</i> for \"of\": never <i>*sabe de</i> or <i>*huele de</i>.",
+"why": "oler keeps its meaning"
+},
+{
+"id": "nt-sentidos-b1",
+"find": "What does \"a\" do to the meaning of saber and oler?",
+"replace": "Which preposition do saber (to taste) and oler (to smell) take, where English says \"of\"?",
+"why": "oler keeps its meaning"
+},
+{
+"id": "nt-sentidos-b1",
+"find": "switches them to \"taste/smell OF something\": an unrelated meaning",
+"replace": "a: sabe a ajo, huele a gas",
+"why": "oler keeps its meaning"
+},
+{
+"id": "nt-existencia-disponibilidad-b1",
+"find": "He perdido las llaves",
+"replace": "Perdí las llaves",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "task-b1-fisico",
+"find": "estar a for measurement",
+"replace": "medir for size",
+"why": "estar a gives temperature, price or distance, not size"
+},
+{
+"id": "task-b1-fisico",
+"find": "debajo de la encimera",
+"replace": "debajo del mesón",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-brindis-b1",
+"find": "The purely festive sound accompanying the clink of glasses: no content, just ritual.",
+"replace": "The festive sound of clinking glasses, heard mainly in Spain. In Colombia the usual word is <i>¡Salud!</i>",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-destacar-elemento-b1",
+"find": "works only in writing: it has no spoken equivalent, unlike <i>es importante</i> or <i>sobre todo</i>, which work in both.",
+"replace": "works only in writing; speech uses stress and tone instead. <i>Es importante</i> and <i>sobre todo</i> work in both.",
+"why": "stress is the spoken equivalent"
+},
+{
+"id": "fn-destacar-elemento-b1",
+"find": "SOLO por escrito, sin equivalente hablado?",
+"replace": "SOLO por escrito?",
+"why": "stress is the spoken equivalent"
+},
+{
+"id": "fn-acuerdo-b2",
+"find": "Saying <i>a mí también</i> there reverses your meaning.",
+"replace": "<i>A mí también</i> is wrong there, and <i>a mí sí</i> would mean you disagree.",
+"why": "también does not reverse the meaning, a mí sí does"
+},
+{
+"id": "fn-acuerdo-b2",
+"find": "Estoy de acuerdo ___ ti en ese punto.",
+"replace": "Estoy de acuerdo ___ en ese punto. (con + tú)",
+"why": "con ti is ungrammatical; the keyed contigo did not fit before ti"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "<i>Todos los chicos sois iguales</i>",
+"replace": "<i>Todos ustedes son iguales</i>",
+"why": "vosotros as default"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "que llegas y te tiras horas esperando",
+"replace": "que llegas y te pasas horas esperando",
+"why": "tirarse horas is Spain; vulgar echo in Colombia"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "\"Llegas y te tiras horas esperando\"",
+"replace": "\"Llegas y te pasas horas esperando\"",
+"why": "same"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "Se me ha roto el jarrón sin querer, no sé cómo ha pasado.",
+"replace": "Se me rompió el jarrón sin querer, no sé cómo pasó.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "<i>Se me ha roto el jarrón</i> sidesteps",
+"replace": "<i>Se me rompió el jarrón</i> sidesteps",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "\"Se me ha roto el jarrón\": ¿qué",
+"replace": "\"Se me rompió el jarrón\": ¿qué",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "se me ha roto",
+"replace": "se me rompió",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-atenuacion-b2",
+"find": "(<i>deberías/debías</i>) suavizan un consejo por igual: no son intercambiables con la intención real, solo con el grado de distancia social.",
+"replace": "(<i>deberías/debías</i>) suavizan un consejo, pero lo normal es <i>deberías</i>: <i>debías</i> también puede entenderse como una obligación pasada.",
+"why": "not equal, and the sentence made no sense"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "leans toward a conviction held despite pressure",
+"replace": "suggests a settled conviction, hard to shake",
+"why": "firmemente does not imply pressure"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "\"firmemente\": conviction under pressure",
+"replace": "\"firmemente\": a settled conviction",
+"why": "same"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "implies the conviction has withstood some challenge or doubt: using it for a casual, uncontested fact overstates the situation.",
+"replace": "goes with beliefs and serious convictions: used for a casual everyday fact, it sounds overblown.",
+"why": "same"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "sugiere que la certeza resistió alguna duda o presión?",
+"replace": "sugiere una convicción sólida, difícil de cambiar?",
+"why": "same"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "que estuve",
+"replace": "que haya estado",
+"why": "estoy seguro de que estuve was a second right answer"
+},
+{
+"id": "fn-expresar-certeza-b2",
+"find": "is more natural than a subjunctive clause: <i>seguro de haber estado</i>, not <i>*seguro de que haya estado</i>.",
+"replace": "and the indicative clause are both fine: <i>seguro de haber estado</i>, <i>seguro de que estuve</i>. What fails is the subjunctive, <i>*seguro de que haya estado</i>.",
+"why": "the indicative que clause is equally correct"
+},
+{
+"id": "fn-aprobacion-desaprobacion-b2",
+"find": "with the compound conditional: ",
+"replace": "with the conditional plus the compound infinitive: ",
+"why": "wrong term"
+},
+{
+"id": "fn-aprobacion-desaprobacion-b2",
+"find": "since they evaluate someone's past action.",
+"replace": "since they evaluate a fact instead of reporting it; the past tense comes from <i>pareció, estuvo</i>.",
+"why": "the past is not why it is subjunctive"
+},
+{
+"id": "fn-aprobacion-desaprobacion-b2",
+"find": "Disapproval of a FINISHED action needs the compound infinitive: <i>No deberías haberlo hecho</i>.",
+"replace": "After <i>deberías</i>, a FINISHED action needs the compound infinitive: <i>No deberías haberlo hecho</i>. (<i>No debiste hacerlo</i> is also correct.)",
+"why": "no debiste hacerlo also does it"
+},
+{
+"id": "fn-aprobacion-desaprobacion-b2",
+"find": "No tendríais que haber dicho nada.",
+"replace": "No tendrían que haber dicho nada.",
+"why": "vosotros as default"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "adds two moves a B1 one never needs",
+"replace": "adds two moves a B1 one only sketches",
+"why": "the B1 writing task already asks for a counter-argument"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "I'm going to argue that yes, for three main reasons.",
+"replace": "I'm going to argue in favour, for three main reasons.",
+"why": "not English"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "el coste",
+"replace": "el costo",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "al coste inicial",
+"replace": "al costo inicial",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "prohibirse los coches",
+"replace": "prohibirse los carros",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "clientes en coche",
+"replace": "clientes en carro",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gn-composicion-argumentativa-b2",
+"find": "(marcador de cierre B2)",
+"replace": "(marcador de cierre con «terminar»)",
+"why": "finalmente and en conclusión also fitted"
+},
+{
+"id": "gr-adverbios-evaluativos-b2",
+"find": "<i>inteligentemente, generosamente, correctamente</i>",
+"replace": "<i>inteligentemente, generosamente, acertadamente</i>",
+"why": "correctamente is a manner adverb; the keyword list says so"
+},
+{
+"id": "gr-adverbios-evaluativos-b2",
+"find": "<i>correctamente</i> can be either: \"she answered correctly\" (manner) vs, fronted and set off, \"Correctamente, decidió esperar\" (evaluative: waiting WAS the right call).",
+"replace": "<i>inteligentemente</i> can be either: <i>respondió inteligentemente</i> (manner) vs, fronted and set off, <i>Inteligentemente, decidió esperar</i> (evaluative: waiting WAS the clever move).",
+"why": "Correctamente, decidió is unnatural"
+},
+{
+"id": "gr-adverbios-evaluativos-b2",
+"find": "or at the end: position is a matter of emphasis, not grammar.",
+"replace": "or at the end after a pause. Without the pause, adverbs like <i>inteligentemente</i> read as plain manner.",
+"why": "position and pause do change the reading"
+},
+{
+"id": "gr-adverbios-evaluativos-b2",
+"find": "and can move almost anywhere without changing what they mean.",
+"replace": "and can move around it as long as a pause sets them off.",
+"why": "position and pause do change the reading"
+},
+{
+"id": "gr-adverbios-evaluativos-b2",
+"find": "tiene que terminarse hoy. (obligación ineludible)",
+"replace": "tiene que terminarse hoy. (necessarily)",
+"why": "inevitablemente and forzosamente also fitted"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "take the indicative and a postponed subject, verbs",
+"replace": "take the indicative, verbs",
+"why": "postponed subject is not a property of that class"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "Impersonal verbs of existence: postponed subject, indicative",
+"replace": "Impersonal verbs: postponed clause, mood by verb",
+"why": "false for faltar and bastar"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "as impersonal predicates take a postponed subject clause in the indicative: <i>Resulta que encontramos el dinero.</i> Some, like <i>faltar</i>, alternate with an infinitive:",
+"replace": "take a postponed clause. <i>Resultar</i> and <i>constar</i> state facts, so indicative: <i>Resulta que encontramos el dinero.</i> <i>Faltar</i> and <i>bastar</i> take the subjunctive, or an infinitive:",
+"why": "false rule: faltar and bastar take the subjunctive"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "<i>Decir/preguntar</i> negated allows either mood, with a meaning difference:",
+"replace": "<i>Decir</i> negated allows either mood, with a meaning difference:",
+"why": "preguntar takes si"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "Negating <i>decir/preguntar</i> genuinely",
+"replace": "Negating <i>decir</i> genuinely",
+"why": "same"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "Perception verbs: indicative in both polarities",
+"replace": "Perception verbs: negation usually brings the subjunctive",
+"why": "false; contradicted by the lesson example"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "Verbs like <i>notar, oír, imaginar</i> generally keep the indicative even when negated, treating the perceived event as still a fact: <i>Imagino que ya habrá vuelto.</i>",
+"replace": "Verbs like <i>notar, oír, ver</i> take the indicative when affirmed: <i>Noté que había cambiado algo.</i> Negated, they usually take the subjunctive (<i>No noté que hubiera cambiado</i>), or the indicative if the event is taken as a fact.",
+"why": "false; contradicted by the lesson example No noté que hubiera"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "<i>causar, provocar, determinar</i> (causation)",
+"replace": "<i>hacer, causar, provocar</i> (causation)",
+"why": "determinar que often takes the indicative"
+},
+{
+"id": "gr-subordinadas-sustantivas-b2",
+"find": "An impersonal existence verb like",
+"replace": "An impersonal verb like",
+"why": "wrong label"
+},
+{
+"id": "task-b2-argumento",
+"find": "un medio que usa menos de un tercio de los desplazamientos",
+"replace": "un medio que cubre menos de un tercio de los desplazamientos",
+"why": "unnatural: a medium does not use journeys"
+},
+{
+"id": "task-b2-argumento",
+"find": "del propio ayuntamiento",
+"replace": "de la propia alcaldía",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "task-b2-argumento",
+"find": "al coche privado",
+"replace": "al carro particular",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "task-b2-argumento",
+"find": "que le quiten el coche",
+"replace": "que le quiten el carro",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "gr-pluscuamsubj-b2",
+"find": "hubiéramos/hubierais/hubieran",
+"replace": "hubiéramos/hubieran",
+"why": "vosotros form in the default paradigm"
+},
+{
+"id": "gr-pluscuamsubj-b2",
+"find": "This tense always looks BACK from another past point, never from the present: do not use it where the pretérito perfecto de subjuntivo (<i>haya hablado</i>) is what the timeframe actually calls for.",
+"replace": "After a present trigger (<i>no creo que…</i>) a real past event takes <i>haya hablado</i>, not this tense. <i>Hubiera hablado</i> follows a past trigger, or an unreal wish or condition (<i>ojalá, si</i>).",
+"why": "ojalá and si use it from the present"
+},
+{
+"id": "gr-pluscuamsubj-b2",
+"find": "In spoken Spanish, <i>hubiera</i> sometimes replaces <i>habría</i> in the result clause of an unreal conditional (<i>si hubiera sabido, hubiera venido</i>): widespread, but the clause",
+"replace": "<i>Hubiera</i> often replaces <i>habría</i> in the result clause (<i>si hubiera sabido, hubiera venido</i>): very common in Latin America and fully correct. But the clause",
+"why": "it is standard, not just spoken"
+},
+{
+"id": "gr-impsubj-valores-b2",
+"find": "Forced by doubt-adverbs",
+"replace": "After doubt-adverbs",
+"why": "same"
+},
+{
+"id": "gr-impsubj-valores-b2",
+"find": "Note that <i>a lo mejor</i> and <i>igual</i> never do this:",
+"replace": "The subjunctive is optional (<i>Tal vez era ella</i> is also right). <i>A lo mejor</i>, and Spain's <i>igual</i> (\"maybe\"), never take it:",
+"why": "same; igual as maybe is Spain"
+},
+{
+"id": "gr-impsubj-valores-b2",
+"find": "Sequence of tense is automatic, not optional: a present-tense",
+"replace": "Sequence of tense is the norm: a present-tense",
+"why": "the present stays possible when the order is still pending"
+},
+{
+"id": "gr-impsubj-valores-b2",
+"find": "fully interchangeable in meaning.",
+"replace": "interchangeable in subordinate clauses.",
+"why": "quisiera of courtesy is not quisiese"
+},
+{
+"id": "gr-impsubj-valores-b2",
+"find": "¿Cuál NO exige subjuntivo?",
+"replace": "¿Cuál NUNCA lleva subjuntivo?",
+"why": "none of the three requires it, so all were right"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "guesses at a past event with the same confidence a plain statement would carry, no possibility word needed at all.",
+"replace": "guesses at a past event inside the verb form itself, no possibility word needed at all.",
+"why": "a conjecture is not as confident as a statement"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "Lo mismo…",
+"replace": "De pronto…",
+"why": "Spain; Colombian equivalent"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "Conditional for conjecture about a more distant past",
+"replace": "Conditional for conjecture about a past moment",
+"why": "distance is not the difference"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "guesses at a past event using the plain conditional.",
+"replace": "guesses at a past event using the plain conditional, where a statement would say <i>no te vio</i> or <i>no te veía</i>.",
+"why": "same"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "una pierna escayolada",
+"replace": "una pierna enyesada",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "She must have fallen off her bike.",
+"replace": "She must have fallen off her motorbike.",
+"why": "moto"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "adding one is redundant, though heard colloquially.",
+"replace": "you can still add one (<i>seguramente estaría</i>), and it is correct.",
+"why": "not redundant; the lesson examples do it"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "<i>Debe de</i> (conjecture) and <i>debe</i> (obligation, no \"de\") are distinguished by that one preposition: a common, gate-checkable slip.",
+"replace": "<i>Debe de</i> is only conjecture. Plain <i>debe</i> is obligation, and also conjecture in everyday Spanish (<i>debe estar en casa</i>); never use <i>debe de</i> for an obligation.",
+"why": "bare deber for conjecture is accepted by the RAE"
+},
+{
+"id": "fn-posibilidad-b2",
+"find": "se ___ (habrá) dormido. (dormir, conjetura)",
+"replace": "se ___. (dormir, conjetura: futuro perfecto)",
+"why": "the accepted answer gave habrá dormido dormido"
+},
+{
+"id": "task-b2-hipotesis",
+"find": "Puede que ___ razón. (tener, él)",
+"replace": "Puede que entonces ___ razón. (tener, él, imperfecto)",
+"why": "tenga was also right"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "tuvierais que venir corriendo",
+"replace": "tuvieran que venir corriendo",
+"why": "vosotros as default",
+"all": true
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "tuvierais que iros tan pronto",
+"replace": "tuvieran que irse tan pronto",
+"why": "vosotros as default",
+"all": true
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "lo paso fatal",
+"replace": "la paso muy mal",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "Lo paso fatal",
+"replace": "La paso muy mal",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "Lo pasé fatal",
+"replace": "La pasé muy mal",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "Lo paso mal/fatal",
+"replace": "La paso mal/muy mal",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "lo paso mal/fatal",
+"replace": "la paso mal/muy mal",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "not reacting to a single fact:",
+"replace": "not reacting to a single fact (Spain says <i>lo paso fatal</i>):",
+"why": "label the Spain form"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "Me da pena que…",
+"replace": "Me da lástima que…",
+"why": "in Colombia me da pena means I am embarrassed"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "Frame the sadness as a shame/waste:",
+"replace": "Frame the sadness as a shame/waste. In Colombia <i>me da pena</i> usually means \"I'm embarrassed\", so prefer <i>me da lástima</i>:",
+"why": "misleading for Colombia"
+},
+{
+"id": "fn-tristeza-afliccion-b2",
+"find": "<i>me da pena que</i> fits the latter better",
+"replace": "<i>me da lástima que</i> fits the latter better",
+"why": "same"
+},
+{
+"id": "fn-sorpresa-extraneza-b2",
+"find": "\"¡Anda!\" reacting to a surprising fact has drifted entirely from its literal meaning of walking, joining a whole set of fixed exclamations (¡No puede ser!, ¡No me digas!) that exist purely as surprise reactions with no compositional meaning left.",
+"replace": "Spanish has a set of fixed exclamations (¡No puede ser!, ¡No me digas!, and in Spain ¡Anda!) that work as surprise reactions, not as literal statements or orders.",
+"why": "¡Anda! is Spain; no puede ser is still literal enough"
+},
+{
+"id": "fn-sorpresa-extraneza-b2",
+"find": "none of them retain a literal, compositional meaning.",
+"replace": "none is meant as a real order or statement. <i>¡Anda!</i> belongs to Spain: recognise it, and say <i>¡Uy!</i> or <i>¿En serio?</i> in Colombia.",
+"why": "same"
+},
+{
+"id": "fn-sorpresa-extraneza-b2",
+"find": "¡Anda, te llamas como mi padre!",
+"replace": "¡Uy, te llamas como mi papá!",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-sorpresa-extraneza-b2",
+"find": "should never be translated compositionally: they function purely as reactions.",
+"replace": "should not be read as real orders or statements: they are reactions.",
+"why": "no puede ser does translate word for word"
+},
+{
+"id": "fn-sorpresa-extraneza-b2",
+"find": "Es alucinante lo que",
+"replace": "Es increíble lo que",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "nt-grado-b2",
+"find": "Muy + adjective + para: \"too X for\"",
+"replace": "Muy + adjective + para: \"very X for\"",
+"why": "muy is not too; that is demasiado"
+},
+{
+"id": "nt-grado-b2",
+"find": "frames a quality as excessive relative to something:",
+"replace": "judges a quality against what you would expect (\"too\" would be <i>demasiado</i>):",
+"why": "same"
+},
+{
+"id": "nt-grado-b2",
+"find": "implies a comparison (\"too X for Y's expectations\"), not just plain high degree.",
+"replace": "implies a comparison (\"very X, considering Y\"), not just plain high degree.",
+"why": "same"
+},
+{
+"id": "nt-grado-b2",
+"find": "¿Cuál admite un matiz parcial (\"un poco...\")?",
+"replace": "¿Cuál NO lleva la cualidad hasta el extremo absoluto?",
+"why": "un poco muy sencillo is impossible; the key was wrong"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "salirle/irle algo a alguien, valer la pena",
+"replace": "salirle algo a alguien, irle bien, valer la pena",
+"why": "irle takes en + event"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "\"Salirle/irle algo a alguien\" evaluates how something turned out for a specific person (a job interview, an exam) using the same grammatical shape as gustar",
+"replace": "\"Salirle algo a alguien\" and \"irle bien a alguien\" evaluate how something turned out for a specific person, with the indirect pronoun of gustar",
+"why": "same"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "Both describe how something turned out FOR a person, grammatically like <i>gustar</i>: <i>Les ha ido muy bien el examen</i> (\"the exam went well for them\").",
+"replace": "Both put the person in an indirect pronoun. With <i>salir</i> the thing is the subject (<i>le salió bien el examen</i>); with <i>ir</i> the event takes <i>en</i>: <i>Les fue muy bien en el examen</i>.",
+"why": "irle bien el examen is not how it is said"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "Les ha ido muy bien el examen.",
+"replace": "Les fue muy bien en el examen.",
+"why": "same"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "irle algo a alguien, gustar-pattern",
+"replace": "irle bien a alguien en algo",
+"why": "same"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "le fue fenomenal la entrevista",
+"replace": "le fue muy bien en la entrevista",
+"why": "same"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "<i>Salirle/irle algo a alguien</i> takes the same indirect-object structure as <i>gustar</i>: the person is not the grammatical subject: <i>me salió bien</i>, not <i>*yo salí bien</i> in this sense.",
+"replace": "<i>Salirle algo a alguien</i> works like <i>gustar</i>: the thing is the subject, <i>me salió bien el examen</i>. <i>Salí bien en el examen</i>, with the person as subject, is also said in Latin America.",
+"why": "salir bien en un examen exists"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "comparte \"irle algo a alguien\"?",
+"replace": "comparte \"salirle algo a alguien\"?",
+"why": "irle has no such subject"
+},
+{
+"id": "nt-evaluacion-general-b2",
+"find": "Nos lo pasamos genial",
+"replace": "La pasamos genial",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "task-b2-emocion",
+"find": "Me da pena que…",
+"replace": "Me da lástima que…",
+"why": "in Colombia me da pena means I am embarrassed"
+},
+{
+"id": "task-b2-emocion",
+"find": "Lo pasé fatal.",
+"replace": "La pasé muy mal.",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "task-b2-emocion",
+"find": "Pero según colgaba",
+"replace": "Pero mientras colgaba",
+"why": "según for while is Spain"
+},
+{
+"id": "gr-vosotros-espana-b2",
+"find": "In Latin America it survives only in solemn old texts:",
+"replace": "In Latin America it survives mainly in solemn texts and church language:",
+"why": "only was false"
+},
+{
+"id": "gr-vosotros-espana-b2",
+"find": "The giveaway is <b>-is</b> at the end with a vowel before it: <b>-áis, -éis, -ís</b>. When you see it, read \"you all\" and carry on.",
+"replace": "The giveaway is a final <b>-is</b>: <b>-áis, -éis, -ís, -steis, -bais</b>. When you see it, read \"you all\" and carry on (only <b>vos</b> shares <b>-ís</b>: <b>vos vivís</b>).",
+"why": "-ís has no vowel before -is, and vos shares it"
+},
+{
+"id": "gn-expositiva-b2",
+"find": "un asentamiento etrusco",
+"replace": "una colonia romana",
+"why": "Florence was a Roman foundation"
+},
+{
+"id": "gn-expositiva-b2",
+"find": "la circulación de los coches",
+"replace": "la circulación de los carros",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "nt-localizacion-tiempo-b2",
+"find": "(a uniquely Spanish way of measuring",
+"replace": "(a compact way of measuring",
+"why": "Portuguese and others have it"
+},
+{
+"id": "nt-localizacion-tiempo-b2",
+"find": "<i>a corto/a medio/a largo plazo</i>",
+"replace": "<i>a corto/a mediano/a largo plazo</i>",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "nt-localizacion-tiempo-b2",
+"find": "<i>A corto/medio/largo plazo</i>",
+"replace": "<i>A corto/mediano/largo plazo</i>",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "nt-localizacion-tiempo-b2",
+"find": "A medio plazo, esperamos",
+"replace": "A mediano plazo, esperamos",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "task-b2-noticia",
+"find": "El ayuntamiento atribuye",
+"replace": "La alcaldía atribuye",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-cita-b2",
+"find": "requires shifting three systems at once",
+"replace": "can shift three systems at once",
+"why": "the lesson itself shows no shift with dijo que + future"
+},
+{
+"id": "dc-cita-b2",
+"find": "with no reporting verb at all, just a bare \"que\" or \"según dicen\".",
+"replace": "with no main reporting verb, through a bare \"que\", \"parece que\" or \"según dicen\".",
+"why": "según dicen contains a verb of saying"
+},
+{
+"id": "dc-cita-b2",
+"find": "becomes <i>Dijo que vendría</i> (neutral shift, tense moved back) or <i>Dijo que vendrá</i> (information updated, no shift).",
+"replace": "becomes <i>Dijo que iría</i> (neutral shift, tense moved back) or <i>Dijo que irá</i> (still valid now, no shift).",
+"why": "iré becomes iría, not vendría"
+},
+{
+"id": "dc-cita-b2",
+"find": "Citas encubiertas: sin verbo ni conjunción",
+"replace": "Citas encubiertas: sin verbo anunciador",
+"why": "parece que has a verb and a conjunction"
+},
+{
+"id": "dc-cita-b2",
+"find": "and without a verb of saying: they",
+"replace": "and without a main verb of saying: they",
+"why": "según dicen contains one"
+},
+{
+"id": "dc-cita-b2",
+"find": "hay que desplazar",
+"replace": "hay que revisar",
+"why": "not all three always shift",
+"all": true
+},
+{
+"id": "dc-cita-b2",
+"find": "¿Qué ha dicho?",
+"replace": "¿Qué dijo?",
+"why": "Latin American usage, not Spain's",
+"all": true
+},
+{
+"id": "dc-perspectiva-temporal-b2",
+"find": "Se me ha ido el hilo",
+"replace": "Se me fue el hilo",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "dc-perspectiva-temporal-b2",
+"find": "expresses an intention that will not, after all, be fulfilled:",
+"replace": "usually expresses an intention that is not, after all, carried out:",
+"why": "implicature, not meaning"
+},
+{
+"id": "dc-perspectiva-temporal-b2",
+"find": "implica casi siempre que el plan NO se cumplió; para un plan que sí se realizó se usa el pretérito.",
+"replace": "suele dar a entender que el plan NO se cumplió, pero el contexto decide: <i>pensaba ir y fui</i> también es posible.",
+"why": "the preterite rule is false"
+},
+{
+"id": "dc-mantenimiento-referente-b2",
+"find": "The ones from home.",
+"replace": "The house keys.",
+"why": "las de casa are house keys"
+},
+{
+"id": "dc-mantenimiento-referente-b2",
+"find": "handed the ganadores the cup",
+"replace": "handed the winners the cup",
+"why": "Spanish word left in the English"
+},
+{
+"id": "dc-mantenimiento-referente-b2",
+"find": "es especialmente frecuente en Hispanoamérica cuando el nombre concreto se evita por tabú: no es un error de vocabulario, es una elección estilística.",
+"replace": "no es un error de vocabulario: es una elección estilística para no repetir la palabra, frecuente en los textos escritos.",
+"why": "false claim about Latin America"
+},
+{
+"id": "fn-dar-informacion-b2",
+"find": "\"Se lo conté para que ___ con él.\"",
+"replace": "\"Se lo cuento para que ___ con él.\"",
+"why": "after conté the normal form is hablara, not among the options"
+},
+{
+"id": "fn-dar-informacion-b2",
+"find": "I've taken some money",
+"replace": "I took out some money",
+"why": "matches the Spanish"
+},
+{
+"id": "fn-dar-informacion-b2",
+"find": "en su despacho",
+"replace": "en su oficina",
+"why": "Latin American usage, not Spain's"
+},
+{
+"id": "fn-dar-informacion-b2",
+"find": "el despacho",
+"replace": "la oficina",
+"why": "Latin American usage, not Spain's"
+}
+]

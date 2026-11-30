@@ -1,0 +1,746 @@
+[
+ {
+  "id": "nt-orden-b2",
+  "find": "<i>El primer puesto ha sido para él</i>",
+  "replace": "<i>El primer puesto fue para él</i>",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-orden-b2",
+  "find": "El primer puesto ha sido para él.",
+  "replace": "El primer puesto fue para él.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "<i>aparcado</i> a vehicle specifically.",
+  "replace": "<i>aparcado</i> a vehicle specifically (Spain; Latin America <i>estacionado</i>, Colombia <i>parqueado</i>).",
+  "why": "Spain word unlabelled"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "la cazadora",
+  "replace": "la chaqueta",
+  "why": "cazadora is Spain"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "Tu cazadora",
+  "replace": "Tu chaqueta",
+  "why": "cazadora is Spain"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "el polígono industrial",
+  "replace": "la zona industrial",
+  "why": "polígono is Spain"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "Quedar: a location as a fact, not a state",
+  "replace": "Quedar: where a fixed place is",
+  "why": "quedar locates fixed places"
+ },
+ {
+  "id": "nt-localizacion-b2",
+  "find": "<i>Quedar</i> for location often implies a relation to another point (distance, how far), not just a bare fact of being somewhere.",
+  "replace": "<i>Quedar</i> locates fixed places only (buildings, towns), never people or movable things. In Latin America it is the everyday choice: <i>¿Dónde queda el banco?</i>",
+  "why": "false: dónde queda is a plain location question"
+ },
+ {
+  "id": "nt-posicion-relativa-b2",
+  "find": "<i>Por</i> + place names a ROUTE of movement,",
+  "replace": "With a verb of movement, <i>por</i> + place names a ROUTE,",
+  "why": "está por el centro is static"
+ },
+ {
+  "id": "nt-posicion-relativa-b2",
+  "find": "Cruzaron a través del túnel.",
+  "replace": "Pasaron a través del túnel.",
+  "why": "cruzar a través is redundant"
+ },
+ {
+  "id": "nt-posicion-relativa-b2",
+  "find": "They crossed through the tunnel.",
+  "replace": "They went through the tunnel.",
+  "why": "match"
+ },
+ {
+  "id": "nt-posicion-absoluta-b2",
+  "find": "<b>Tumbado</b> (lying down),",
+  "replace": "<b>Tumbado</b> (lying down; Latin America usually says <b>acostado</b>),",
+  "why": "Spain preference unlabelled"
+ },
+ {
+  "id": "nt-posicion-absoluta-b2",
+  "find": "<b>del revés</b> (inside out / back to front) describe",
+  "replace": "<b>del revés</b> (inside out / back to front; Latin America <b>al derecho, al revés</b>) describe",
+  "why": "Spain form unlabelled"
+ },
+ {
+  "id": "nt-posicion-absoluta-b2",
+  "find": "Colócate recto, con la espalda derecha.",
+  "replace": "Párate derecho, con la espalda recta.",
+  "why": "unnatural; LatAm pararse derecho"
+ },
+ {
+  "id": "nt-posicion-absoluta-b2",
+  "find": "Llevas el jersey del revés.",
+  "replace": "Llevas el suéter al revés.",
+  "why": "jersey is Spain"
+ },
+ {
+  "id": "nt-distancia-b2",
+  "find": "(you acercar something TO a place, but you yourself acercarse)",
+  "replace": "(acercar moves something else, acercarse moves yourself)",
+  "why": "broken English"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-b2",
+  "find": "<i>circular</i> describes ongoing, cyclical movement:",
+  "replace": "<i>circular</i> describes ongoing movement along a route or circuit, like traffic or blood:",
+  "why": "traffic is not cyclical"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-b2",
+  "find": "describes the resulting STATE of stillness that follows.",
+  "replace": "describes the STILLNESS that follows (of a person, <i>parado</i> means standing in Latin America).",
+  "why": "LatAm parado means standing"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-b2",
+  "find": "El coche estaba parado",
+  "replace": "El carro estaba parado",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "nt-origen-b2",
+  "find": "as the neutral verb that covers both",
+  "replace": "as the formal verb that covers both",
+  "why": "contradicted its own pitfall"
+ },
+ {
+  "id": "nt-correccion-precision-b2",
+  "find": "with <i>fallo</i> especially common for a technical or system failure.",
+  "replace": "with <i>fallo</i> (in Latin America usually <i>falla</i>) for a technical or system failure.",
+  "why": "LatAm falla; fallo is a ruling"
+ },
+ {
+  "id": "nt-importancia-normalidad-b2",
+  "find": "and \"por norma\" states what USUALLY happens, leaving room for exceptions \"con normalidad\" does not.",
+  "replace": "and \"por norma\" states what USUALLY happens, while \"con normalidad\" says one event went ahead without problems.",
+  "why": "misleading contrast"
+ },
+ {
+  "id": "nt-generalidad-especificidad-b2",
+  "find": "Do not use it as a neutral synonym for simply \"to state broadly\".",
+  "replace": "It can also be neutral (\"to make general, to spread\"), so let the context decide.",
+  "why": "generalizar el uso is neutral"
+ },
+ {
+  "id": "nt-interes-b2",
+  "find": "the bored person takes the indirect object):",
+  "replace": "the bored person is the object, usually <i>le</i>, though <i>lo/la aburre</i> is also correct):",
+  "why": "aburrir also takes a direct object"
+ },
+ {
+  "id": "nt-interes-b2",
+  "find": "The bored PERSON is the indirect object, not the subject:",
+  "replace": "The bored PERSON is the object, not the subject:",
+  "why": "either object works"
+ },
+ {
+  "id": "nt-interes-b2",
+  "find": "el objeto indirecto la persona",
+  "replace": "el objeto la persona",
+  "why": "either object works"
+ },
+ {
+  "id": "nt-realidad-ficcion-b2",
+  "find": "<i>Cumplirse</i> specifically names a dream/wish becoming real: do not use it for ordinary tasks being completed, where <i>terminar/realizar</i> fits better.",
+  "replace": "<i>Cumplirse</i> is for dreams, wishes, promises, deadlines and anniversaries (<i>se cumplió el plazo</i>); for ordinary tasks being finished, <i>terminar/realizar</i> fits better.",
+  "why": "not only dreams"
+ },
+ {
+  "id": "nt-exito-logro-b2",
+  "find": "antes de volver a España",
+  "replace": "antes de volver a Colombia",
+  "why": "LatAm default"
+ },
+ {
+  "id": "nt-exito-logro-b2",
+  "find": "before coming back to Spain",
+  "replace": "before coming back to Colombia",
+  "why": "match"
+ },
+ {
+  "id": "nt-exito-logro-b2",
+  "find": "Suspendió el examen",
+  "replace": "Perdió el examen",
+  "why": "suspender is Spain; Colombia perder"
+ },
+ {
+  "id": "nt-exito-logro-b2",
+  "find": "¿Qué frase describe reaching the top rankings?",
+  "replace": "¿Qué frase describe llegar a lo más alto de una clasificación?",
+  "why": "mixed languages"
+ },
+ {
+  "id": "nt-valor-precio-b2",
+  "find": "el coste",
+  "replace": "el costo",
+  "why": "LatAm costo"
+ },
+ {
+  "id": "nt-valor-precio-b2",
+  "find": "El coche pierde",
+  "replace": "El carro pierde",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "nt-valor-precio-b2",
+  "find": "y mereció la pena",
+  "replace": "y valió la pena",
+  "why": "LatAm valer la pena"
+ },
+ {
+  "id": "nt-valor-precio-b2",
+  "find": "Compré la tele rebajada en las rebajas de enero.",
+  "replace": "Compré el televisor rebajado en los descuentos de enero.",
+  "why": "Spain phrasing"
+ },
+ {
+  "id": "nt-utilidad-uso-b2",
+  "find": "near-interchangeable, always specifying purpose with <i>para</i>:",
+  "replace": "near-interchangeable, with the purpose introduced by <i>para</i>:",
+  "why": "para is not always present"
+ },
+ {
+  "id": "nt-utilidad-uso-b2",
+  "find": "something that USED to work and does not anymore",
+  "replace": "something that USED to work and does not now, for good or just for a while",
+  "why": "fuera de servicio may be temporary"
+ },
+ {
+  "id": "nt-permanencia-b2",
+  "find": "<i>un contrato permanente</i>",
+  "replace": "<i>una exposición permanente</i>",
+  "why": "a contract is indefinido"
+ },
+ {
+  "id": "nt-existencia-b2",
+  "find": "El fuego borró cualquier huella del incendio.",
+  "replace": "La lluvia borró cualquier huella del incendio.",
+  "why": "fire cannot erase its own traces"
+ },
+ {
+  "id": "nt-existencia-b2",
+  "find": "The fire erased any trace of the blaze.",
+  "replace": "The rain erased any trace of the blaze.",
+  "why": "match"
+ },
+ {
+  "id": "nt-existencia-b2",
+  "find": "<i>provocar</i> carries more of a sense of deliberately stirring something up, while <i>ocasionar</i> stays neutral.",
+  "replace": "<i>provocar</i> can suggest stirring something up, while <i>ocasionar</i> stays neutral. In Colombia <i>me provoca</i> also means \"I feel like\".",
+  "why": "overclaim; Colombian sense missing"
+ },
+ {
+  "id": "nt-existencia-b2",
+  "find": "un gran atasco",
+  "replace": "un gran trancón",
+  "why": "Colombia trancón"
+ },
+ {
+  "id": "nt-existencia-b2",
+  "find": "¿Qué verbo usarías para \"dar a luz\"?",
+  "replace": "¿Qué expresión significa \"tener un bebé\"?",
+  "why": "card gave its own answer"
+ },
+ {
+  "id": "nt-acontecimiento-b2",
+  "find": "<i>Suspender</i> (to call off, postpone)",
+  "replace": "<i>Suspender</i> (to call off, to halt)",
+  "why": "postpone is aplazar"
+ },
+ {
+  "id": "nt-acontecimiento-b2",
+  "find": "here means to call off/postpone an event, not \"to fail\" (an exam sense also exists, but context disambiguates).",
+  "replace": "here means to call off or halt an event, not \"to fail\": failing an exam is <i>suspender</i> only in Spain (Colombia <i>perder</i>).",
+  "why": "Spain sense unlabelled"
+ },
+ {
+  "id": "nt-acontecimiento-b2",
+  "find": "They postponed the match due to bad weather.",
+  "replace": "They called off the match due to bad weather.",
+  "why": "suspender is not postpone"
+ },
+ {
+  "id": "nt-anticipacion-b2",
+  "find": "you move a clock, a meeting or a deadline to an earlier point. <i>He adelantado el reloj</i>,",
+  "replace": "you move a meeting or a deadline to an earlier point, or put a clock forward. <i>Adelanté el reloj</i>,",
+  "why": "a clock moved adelante shows a later time"
+ },
+ {
+  "id": "nt-anticipacion-b2",
+  "find": "Once something has been moved earlier, it IS ahead:",
+  "replace": "When a clock runs ahead, it is fast:",
+  "why": "a fast clock is not moved earlier"
+ },
+ {
+  "id": "nt-anticipacion-b2",
+  "find": "Hemos adelantado la reunión al lunes.",
+  "replace": "Adelantamos la reunión al lunes.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-anticipacion-b2",
+  "find": "\"___ la reunión al lunes.\"",
+  "replace": "\"Ayer ___ la reunión al lunes.\"",
+  "why": "adelanto was a second right option"
+ },
+ {
+  "id": "nt-simultaneidad-b2",
+  "find": "<i>A la vez</i> usually describes the SAME subject doing two things at once; <i>mientras tanto/entretanto</i> more often connect two DIFFERENT subjects' actions across two clauses.",
+  "replace": "<i>A la vez</i> works for one subject or several (<i>todos hablaban a la vez</i>); <i>mientras tanto/entretanto</i> connect two separate clauses, often with DIFFERENT subjects.",
+  "why": "todos hablaban a la vez"
+ },
+ {
+  "id": "nt-simultaneidad-b2",
+  "find": "¿Cuál describe a la MISMA persona haciendo dos cosas?",
+  "replace": "\"Estudia y trabaja ___\" (la MISMA persona, dos cosas): ¿cuál es natural?",
+  "why": "a la vez is not only same subject"
+ },
+ {
+  "id": "nt-repeticion-b2",
+  "find": "revisar el móvil",
+  "replace": "revisar el celular",
+  "why": "móvil is Spain"
+ },
+ {
+  "id": "nt-repeticion-b2",
+  "find": "El museo ha querido recrear",
+  "replace": "El museo quiso recrear",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-presencia-ausencia-b2",
+  "find": "Tu móvil está",
+  "replace": "Tu celular está",
+  "why": "móvil is Spain"
+ },
+ {
+  "id": "nt-disponibilidad-b2",
+  "find": "Se ha agotado la mercancía",
+  "replace": "Se agotó la mercancía",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-disponibilidad-b2",
+  "find": "El coche ya está listo",
+  "replace": "El carro ya está listo",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "nt-disponibilidad-b2",
+  "find": "El coche ya está ___",
+  "replace": "El carro ya está ___",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "nt-disponibilidad-b2",
+  "find": "La plaza de director",
+  "replace": "El cargo de director",
+  "why": "plaza for a post is Spain"
+ },
+ {
+  "id": "nt-disponibilidad-b2",
+  "find": "<i>Vacante</i> applies to a job/post, not a general \"available\": a hotel room is <i>desocupada</i> or <i>libre</i>, not <i>vacante</i>.",
+  "replace": "<i>Vacante</i> applies mainly to a job/post: a hotel room is usually <i>desocupada</i>, <i>libre</i> or <i>disponible</i>.",
+  "why": "habitación vacante exists"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "the future objects, the conditional refuses politely in the past, and",
+  "replace": "the future concedes a point before objecting, the conditional does the same in the past, and",
+  "why": "wrong description"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "y en el norte y sur de España, el indefinido",
+  "replace": "y en el noroeste de España y Canarias, el indefinido",
+  "why": "wrong regions"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "y el norte y sur de España",
+  "replace": "y el noroeste de España y Canarias",
+  "why": "wrong regions"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "sino algo que estuvo cerca de ocurrir y finalmente no ocurrió.",
+  "replace": "sino algo que estuvo cerca de ocurrir y, salvo que el contexto diga lo contrario, no ocurrió.",
+  "why": "había pensado does not entail failure"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "no implica que la acción llegara a completarse en ningún momento anterior: al contrario, implica precisamente que NO se completó.",
+  "replace": "no dice que la acción llegara a completarse: lo normal es entender que NO se completó, aunque el contexto puede corregirlo.",
+  "why": "implicature, not entailment"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "\"Había pensado dejar el trabajo.\" ¿Llegó a dejarlo?",
+  "replace": "\"Había pensado dejar el trabajo, pero...\" ¿Llegó a dejarlo?",
+  "why": "without pero the third option was defensible"
+ },
+ {
+  "id": "gr-tiempos-indicativo-c1",
+  "find": "He must have had his reasons, but",
+  "replace": "He may well have had his reasons, but",
+  "why": "concessive, not deduction"
+ },
+ {
+  "id": "dc-imperfecto-modal-c1",
+  "find": "Como + futuro perfecto",
+  "replace": "Como + perfecto de subjuntivo",
+  "why": "se haya olvidado is subjunctive, not future"
+ },
+ {
+  "id": "dc-imperfecto-modal-c1",
+  "find": "The compound future here is not future time at all: it guesses at something already done, and",
+  "replace": "The form is the perfect subjunctive, not a future: it imagines something already done, and",
+  "why": "wrong tense named"
+ },
+ {
+  "id": "dc-imperfecto-modal-c1",
+  "find": "como + futuro perfecto/subjunctive:",
+  "replace": "como + perfect subjunctive:",
+  "why": "wrong tense named"
+ },
+ {
+  "id": "dc-imperfecto-modal-c1",
+  "find": "Has puesto sal dos veces.",
+  "replace": "Le pusiste sal dos veces.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "gr-tiempos-subjuntivo-c1",
+  "find": "<i>Así tuviera que volver a hacerlo</i>",
+  "replace": "<i>Así se llevara un buen susto</i>",
+  "why": "así tuviera que is concessive, not desiderative"
+ },
+ {
+  "id": "gr-tiempos-subjuntivo-c1",
+  "find": "No trabaja los sábados porque se lo prohíban, sino porque no quiere.",
+  "replace": "No trabaja los sábados porque se lo exijan, sino porque quiere.",
+  "why": "with subjunctive the main action does happen"
+ },
+ {
+  "id": "gr-tiempos-subjuntivo-c1",
+  "find": "He doesn't work Saturdays because it's forbidden, but because he doesn't want to.",
+  "replace": "He works Saturdays not because they make him, but because he wants to.",
+  "why": "match"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "Cuando un verbo tiene dos participios, el irregular se usa",
+  "replace": "Con verbos como <i>maldecir, bendecir</i> o <i>despertar</i>, el irregular se usa",
+  "why": "not imprimir, freír, proveer"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "De gerundio + gerundio, con",
+  "replace": "De gerundio, con",
+  "why": "malformed term"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "De participio + participio, con",
+  "replace": "De participio, con",
+  "why": "malformed term"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "Cuando un verbo tiene participio regular e irregular, no son intercambiables: el irregular",
+  "replace": "Cuando un verbo tiene dos participios, no siempre son intercambiables (sí en <i>imprimido/impreso</i>): el irregular",
+  "why": "imprimido, impreso both work"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "<i>están por salir</i> (aún no han salido),",
+  "replace": "<i>están por salir</i> (aún no han salido; en América, \"a punto de salir\"),",
+  "why": "LatAm estar por is imminence"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "<i>estoy por darte una torta</i>",
+  "replace": "<i>estoy por darte una cachetada</i>",
+  "why": "torta is Spain"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "\"Estar por\" + infinitivo no significa lo mismo que \"estar para\" + infinitivo: el primero indica que la acción aún no se ha realizado (o apoyo/intención), el segundo indica inminencia inmediata.",
+  "replace": "En España, \"estar por\" + infinitivo indica acción aún no realizada o intención, y \"estar para\", inminencia. En América, \"estar por\" es la forma normal de la inminencia: <i>estoy por salir</i>.",
+  "why": "LatAm default was missing"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "¿Qué diferencia hay entre \"estar para salir\" y \"estar por salir\"?",
+  "replace": "En España, ¿qué diferencia hay entre \"estar para salir\" y \"estar por salir\"?",
+  "why": "peninsular contrast"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "\"estar para\" indica inminencia inmediata; \"estar por\" indica que la acción aún no se ha realizado (o apoyo/intención)",
+  "replace": "\"estar para\" indica inminencia; \"estar por\", que la acción aún no se ha realizado. En América, \"estar por\" también indica inminencia",
+  "why": "LatAm use"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "to be yet to be done",
+  "replace": "to be about to (Spain: to be yet to)",
+  "why": "LatAm default"
+ },
+ {
+  "id": "gr-nucleo-verbal-c1",
+  "find": "(perífrasis inceptiva)",
+  "replace": "(perífrasis inceptiva con romper)",
+  "why": "echó also fits"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "is the default, not the whole system.",
+  "replace": "is the default in Spain only, and not the whole system even there.",
+  "why": "peninsular norm taught as the default"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "the default: a period that includes now",
+  "replace": "default in Spain; Latin America says hoy comí fuera",
+  "why": "peninsular norm unlabelled"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "and in the north-west and parts of the south of Spain, the compound perfect is rare or absent and <i>fui</i> covers both.",
+  "replace": "and in the north-west of Spain and the Canaries, <i>fui</i> covers both, and the compound perfect is kept mainly for what continues up to now (<i>siempre he pensado</i>).",
+  "why": "rare or absent is false for LatAm"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "The distinction described here is a feature of central and southern peninsular usage.",
+  "replace": "The distinction described here belongs to most of peninsular Spain: in Colombia, say <i>hoy comí fuera</i>.",
+  "why": "LatAm default"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "In formal writing keep the default.",
+  "replace": "In formal writing from Spain the default is kept.",
+  "why": "peninsular only"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "the written register keeps the default strictly; deviations read as errors",
+  "replace": "formal writing in Spain keeps the default; Latin America also accepts resolvió",
+  "why": "peninsular only"
+ },
+ {
+  "id": "dc-indefinido-perfecto-c1",
+  "find": "What does using the perfect over a closed period achieve?",
+  "replace": "In Spain, what does using the perfect over a closed period achieve?",
+  "why": "peninsular only"
+ },
+ {
+  "id": "gr-formas-no-personales-c1",
+  "find": "no llevan \"cuando\" ni \"una vez que\": el conector está implícito en la propia construcción, añadirlo sería redundante y extraño.",
+  "replace": "no llevan \"cuando\" ni \"una vez que\": el valor temporal está implícito. Sí admiten \"una vez\" a secas: <i>una vez terminada la investigación</i>.",
+  "why": "una vez terminada is standard"
+ },
+ {
+  "id": "gr-formas-no-personales-c1",
+  "find": "¿Yo, pidiendo perdón a él? Ni hablar.",
+  "replace": "¿Yo, pidiéndole perdón a él? Ni hablar.",
+  "why": "clitic required"
+ },
+ {
+  "id": "fn-hipotesis-posibilidad-c1",
+  "find": "(con \"pudiera\", forma de subjuntivo poco frecuente pero correcta)",
+  "replace": "(con \"pudiera\", imperfecto de subjuntivo con valor de \"podría\")",
+  "why": "wrong description"
+ },
+ {
+  "id": "fn-hipotesis-posibilidad-c1",
+  "find": "usa una forma de subjuntivo poco frecuente en el habla cotidiana (\"pudiera\" en vez de \"pueda\"), suena",
+  "replace": "usa \"pudiera\" con el valor de \"podría\", poco frecuente en el habla cotidiana: suena",
+  "why": "the contrast is with puede or podría, not pueda"
+ },
+ {
+  "id": "fn-hipotesis-posibilidad-c1",
+  "find": "(existir la posibilidad)",
+  "replace": "(caber)",
+  "why": "existe was also right"
+ },
+ {
+  "id": "fn-hipotesis-posibilidad-c1",
+  "find": "Pudiera ser que llegue un poco",
+  "replace": "Pudiera ser que llegara un poco",
+  "why": "sequence of tenses as in the section"
+ },
+ {
+  "id": "fn-obligacion-necesidad-c1",
+  "find": "<i>Es mi obligación...</i> y <i>estoy obligado a...</i> presentan la obligación como algo asumido por el propio hablante:",
+  "replace": "<i>Es mi obligación...</i> presenta el deber como asumido por el propio hablante; <i>estoy obligado a...</i> solo constata que la obligación existe:",
+  "why": "estar obligado is not self imposed"
+ },
+ {
+  "id": "fn-obligacion-necesidad-c1",
+  "find": "rellenar el formulario",
+  "replace": "llenar el formulario",
+  "why": "LatAm llenar"
+ },
+ {
+  "id": "fn-obligacion-necesidad-c1",
+  "find": "rellenes este formulario",
+  "replace": "llenes este formulario",
+  "why": "LatAm llenar"
+ },
+ {
+  "id": "fn-orden-instruccion-c1",
+  "find": "communica",
+  "replace": "comunica",
+  "why": "spelling"
+ },
+ {
+  "id": "fn-orden-instruccion-c1",
+  "find": "confirmarais vuestra asistencia",
+  "replace": "confirmaran su asistencia",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-responder-orden-peticion-c1",
+  "find": "<i>Faltaría más</i> es la aceptación más entusiasta,",
+  "replace": "<i>Faltaría más</i> (en Colombia, <i>no faltaba más</i>) es la aceptación más entusiasta,",
+  "why": "Colombian form"
+ },
+ {
+  "id": "fn-responder-orden-peticion-c1",
+  "find": "prestarte el coche",
+  "replace": "prestarte el carro",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "fn-permiso-prohibicion-c1",
+  "find": "<i>Sí/vale, pero que...</i>",
+  "replace": "<i>Sí/bueno, pero que...</i>",
+  "why": "vale is Spain"
+ },
+ {
+  "id": "fn-permiso-prohibicion-c1",
+  "find": "¿Tendríais algún",
+  "replace": "¿Tendrían algún",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "task-c1-verbos",
+  "find": "(haberse, subj.)",
+  "replace": "(adelantarse, pluscuamperfecto de subj.)",
+  "why": "wrong verb named"
+ },
+ {
+  "id": "dc-citas-encubiertas-c1",
+  "find": "por lo visto / al parecer / según me dicen",
+  "replace": "por lo visto / al parecer / según parece",
+  "why": "según me dicen has a verb of saying"
+ },
+ {
+  "id": "dc-citas-encubiertas-c1",
+  "find": "El piso es una ganga.",
+  "replace": "El apartamento es una ganga.",
+  "why": "piso is Spain"
+ },
+ {
+  "id": "dc-citas-encubiertas-c1",
+  "find": "The flat is a bargain.",
+  "replace": "The apartment is a bargain.",
+  "why": "match"
+ },
+ {
+  "id": "dc-atenuacion-c1",
+  "find": "means <i>leave it</i>, but nobody",
+  "replace": "can mean <i>leave it</i>, but nobody",
+  "why": "often truly inclusive"
+ },
+ {
+  "id": "dc-atenuacion-c1",
+  "find": "plural sociativo: really means “you leave it”, but names no one",
+  "replace": "plural sociativo: can mean “you leave it”, but names no one",
+  "why": "often truly inclusive"
+ },
+ {
+  "id": "dc-atenuacion-c1",
+  "find": "merecer la pena",
+  "replace": "valer la pena",
+  "why": "LatAm valer la pena"
+ },
+ {
+  "id": "dc-atenuacion-c1",
+  "find": "que no merece la pena",
+  "replace": "que no vale la pena",
+  "why": "LatAm valer la pena"
+ },
+ {
+  "id": "dc-atenuacion-c1",
+  "find": "¿Y si ___ (dejar) el tabaco?",
+  "replace": "¿Y si ___ (dejar, presente) el tabaco?",
+  "why": "dejáramos also fits"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "Disagreement in Spanish is almost never delivered flat. It is prefaced",
+  "replace": "Disagreement in Spanish, above all in Colombia, is usually prefaced",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "Skipping it does not sound direct, it sounds hostile.",
+  "replace": "Skipping it can sound hostile rather than direct.",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "<i>No, no es eso exactamente, es que…</i>,",
+  "replace": "<i>Sí, en parte, lo que pasa es que…</i>,",
+  "why": "no es eso is not partial agreement"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "partial agreement as a preface to the real point",
+  "replace": "softened denial as a preface to the real point",
+  "why": "wrong label"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "partial agreement (no es eso exactamente)",
+  "replace": "partial agreement (sí, bueno, pero)",
+  "why": "wrong label"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "<i>Con todos mis respetos</i>",
+  "replace": "<i>Con todo respeto</i>",
+  "why": "LatAm form"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "it will be heard as a challenge",
+  "replace": "it may be heard as a challenge",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-atenuacion-dialogica-c1",
+  "find": "takes the <b>subjunctive</b>: <i>no digo que esté mal</i>, never <i>*no digo que está mal</i>.",
+  "replace": "takes the <b>subjunctive</b> in this frame: <i>no digo que esté mal</i>, not <i>no digo que está mal</i>.",
+  "why": "indicative exists when denying the words"
+ }
+]

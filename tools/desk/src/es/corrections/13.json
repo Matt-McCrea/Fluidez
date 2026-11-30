@@ -1,0 +1,770 @@
+[
+ {
+  "id": "gr-interrogativos-c1",
+  "find": "¿Quién de entre vosotros…?",
+  "replace": "¿Quién de entre ustedes…?",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-interrogativos-c1",
+  "find": "aunque con \"quién\" ese mismo patrón sin \"de\" a veces se tolera mejor.",
+  "replace": "y con \"quién\" ocurre lo mismo: el complemento separado también necesita preposición (<i>de entre los presentes</i>).",
+  "why": "false: quién does not tolerate a bare partitive"
+ },
+ {
+  "id": "gr-interrogativos-c1",
+  "find": "(<i>*quién y dónde</i>) es agramatical, aunque la pregunta compuesta tenga pleno sentido: hay que separarlas en dos preguntas o reordenar.",
+  "replace": "(<i>*quién y dónde</i>) suele rechazarse, aunque la pregunta compuesta tenga pleno sentido: lo natural es separarlas en dos preguntas o reordenar.",
+  "why": "overclaim; qué y cuándo types are attested"
+ },
+ {
+  "id": "gr-interrogativos-c1",
+  "find": "el adverbial va siempre al final, después de una pregunta ya completa: nunca al principio, delante del interrogativo de sujeto u objeto.",
+  "replace": "el orden natural deja el adverbial al final, después de una pregunta ya completa, y no delante del interrogativo de sujeto u objeto.",
+  "why": "overclaim always/never"
+ },
+ {
+  "id": "gr-interrogativos-c1",
+  "find": "¿Quién ha llegado tarde de todo el grupo?",
+  "replace": "¿Quién llegó tarde de todo el grupo?",
+  "why": "Colombian preterite, matches English"
+ },
+ {
+  "id": "gr-complementos-adjetival-c1",
+  "find": "Un lugar de lo más tranquilo / de lo más tranquila que existe.",
+  "replace": "Una casa de lo más tranquilo / de lo más tranquila.",
+  "why": "lugar is masculine, tranquila was an agreement error"
+ },
+ {
+  "id": "gr-complementos-adjetival-c1",
+  "find": "An exceptionally peaceful place.",
+  "replace": "An exceptionally peaceful house.",
+  "why": "matches corrected Spanish"
+ },
+ {
+  "id": "gr-complementos-adjetival-c1",
+  "find": "\"Una novela de lo más interesante/interesante.\" ¿Qué concordancias",
+  "replace": "\"Una novela de lo más divertido/divertida.\" ¿Qué concordancias",
+  "why": "interesante is invariable, so the question had no contrast"
+ },
+ {
+  "id": "gr-complementos-adjetival-c1",
+  "find": "<i>una casa lo más linda</i> (\"una casa muy linda\").",
+  "replace": "(en Colombia, más bien <i>lo más de bien</i>), <i>una casa lo más linda</i> (\"una casa muy linda\").",
+  "why": "Colombian form"
+ },
+ {
+  "id": "gr-complementos-adjetival-c1",
+  "find": "Expresiones como <i>la mar de</i> y <i>la tira de</i> cuantifican",
+  "replace": "Expresiones como <i>la mar de</i> y <i>la tira de</i>, propias sobre todo de España, cuantifican",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "gr-complementos-nominal-c1",
+  "find": "(infinitivo, mismo sujeto)",
+  "replace": "(infinitivo, mismo sujeto; la preposición que no es \"de\")",
+  "why": "temor de perderte is equally right"
+ },
+ {
+  "id": "gr-complementos-verbales-c1",
+  "find": "reservando \"la\" para cuando aparece un objeto directo explícito: <i>su padre le pegó una bofetada</i> (\"le\" = OI",
+  "replace": "porque el objeto directo es el golpe, expreso o sobrentendido: <i>su padre le pegó una bofetada</i> (\"le\" = OI",
+  "why": "rule contradicted its own example"
+ },
+ {
+  "id": "gr-complementos-verbales-c1",
+  "find": "la norma culta exige \"lo/la\" para el OD (persona o cosa) y \"le\" para el OI, sin excepción por género del referente del OI.",
+  "replace": "la norma culta usa \"lo/la\" para el OD y \"le\" para el OI de cualquier género. La única excepción admitida es \"le\" para un OD de persona masculino singular (<i>le vi</i>), propia de España.",
+  "why": "false: RAE accepts masculine singular person leísmo"
+ },
+ {
+  "id": "gr-complementos-verbales-c1",
+  "find": "Le regalaron un reloj a su jubilación.",
+  "replace": "Le regalaron un reloj por su jubilación.",
+  "why": "wrong preposition"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "take some (no pronoun: a part)",
+  "replace": "take some (vosotros form; no pronoun: a part)",
+  "why": "vosotros imperative unlabelled"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "take it (all of it)",
+  "replace": "take it (vosotros form; all of it)",
+  "why": "vosotros imperative unlabelled"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "con dos verbos transitivos coordinados, la presencia",
+  "replace": "cuando dos verbos transitivos comparten el objeto, la presencia",
+  "why": "the example is a conditional, not a coordination"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "(\"*este coche lo he elegido, no aquel\" también existe,",
+  "replace": "(\"este coche lo he elegido, no aquel\" también existe,",
+  "why": "asterisk marked a grammatical sentence as wrong"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "SOLO si es objeto de ambos: <i>Lo he visto hacer</i> / <i>He visto hacerlo</i>, ambas válidas. Si el clítico es objeto únicamente del verbo principal y no del infinitivo, la subida es obligatoria:",
+  "replace": "si es objeto del infinitivo: <i>Lo he visto hacer</i> / <i>He visto hacerlo</i>, ambas válidas. Si el clítico es quien realiza la acción, es objeto de \"ver\" y solo puede ir con él:",
+  "why": "false: lo is object of hacer, not of both verbs"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "nunca puede convertirse en <i>*he visto robarlo</i>.",
+  "replace": "no equivale a <i>he visto robarlo</i> (vi que alguien lo robaba).",
+  "why": "he visto robarlo is grammatical with another sense"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "El clítico de OD no siempre puede subir con verbos de percepción: solo cuando es objeto de los dos verbos a la vez; si es objeto exclusivo del verbo principal, la subida es agramatical (<i>*he visto robarlo</i>).",
+  "replace": "Con verbos de percepción el clítico solo elige lugar si es objeto del infinitivo; si nombra a quien actúa, va con \"ver\" (<i>lo he visto robar</i>), y <i>he visto robarlo</i> significa otra cosa.",
+  "why": "false rule, and it called the wrong movement ungrammatical"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "¿Por qué \"lo he visto robar\" NO puede convertirse en \"*he visto robarlo\"?",
+  "replace": "Si \"lo\" es el ladrón, ¿por qué \"lo he visto robar\" NO puede convertirse en \"he visto robarlo\"?",
+  "why": "true only on that reading"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "lo marca con \"a\", y ese paciente permanece invariable en número aunque sean varios:",
+  "replace": "lo marca con \"a\", y el verbo permanece en singular aunque sean varios:",
+  "why": "it is the verb that stays singular"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "confundirlo con una pasiva refleja concordada (<i>se saludaron los conferenciantes</i>, con otro sentido)",
+  "replace": "confundirlo con la forma concordada (<i>se saludaron los conferenciantes</i>, recíproca: unos a otros)",
+  "why": "that sentence is reciprocal, not passive"
+ },
+ {
+  "id": "gr-pronombre-personal-c1",
+  "find": "Shy people are noticed right away in an interview.",
+  "replace": "With shy people, it shows right away in an interview.",
+  "why": "se les nota means it shows on them"
+ },
+ {
+  "id": "gr-adverbios-conjuntivos-c1",
+  "find": "\"Tampoco\" does not always negate: in \"si tú sabes mucho, él tampoco se queda atrás\" it marks that he is keeping equal pace, not falling behind.",
+  "replace": "\"Tampoco\" can serve a positive comparison: in \"si tú sabes mucho, él tampoco se queda atrás\" it negates only falling behind, so the result is that he keeps equal pace.",
+  "why": "false: tampoco is the negation of that clause"
+ },
+ {
+  "id": "gr-adverbios-conjuntivos-c1",
+  "find": "aquí \"tampoco\" no niega nada, afirma que él está al mismo nivel.",
+  "replace": "aquí \"tampoco\" niega solo \"quedarse atrás\", y el resultado es afirmar que él está al mismo nivel.",
+  "why": "same"
+ },
+ {
+  "id": "gr-adverbios-conjuntivos-c1",
+  "find": "(<i>él tampoco se queda atrás</i>) no niega nada: afirma que el segundo término iguala al primero en intensidad.",
+  "replace": "(<i>él tampoco se queda atrás</i>) niega solo el predicado \"quedarse atrás\": el conjunto afirma que el segundo término iguala al primero.",
+  "why": "same"
+ },
+ {
+  "id": "gr-adverbios-conjuntivos-c1",
+  "find": "por consiguiente, suspendió el examen.",
+  "replace": "por consiguiente, perdió el examen.",
+  "why": "suspender = fail is Spain only; Colombia perder"
+ },
+ {
+  "id": "gr-adverbios-externos-c1",
+  "find": "(evidente para un observador)",
+  "replace": "(evidente para un observador; de \"visible\")",
+  "why": "evidentemente, notoriamente also fit"
+ },
+ {
+  "id": "gr-adverbios-nucleares-c1",
+  "find": "\"Repulsivamente\" placed right after the verb describes how the action LOOKED to the speaker, not how it was performed: the same adverb moved earlier would describe the manner of the action itself.",
+  "replace": "\"Repulsivamente\" set off by a pause gives how the action LOOKED to the speaker, not how it was performed: the same adverb with no pause, right after the verb, describes the manner of the action itself.",
+  "why": "had it backwards; gritó angustiosamente is manner"
+ },
+ {
+  "id": "gr-adverbios-nucleares-c1",
+  "find": "Colocado tras el verbo o al final, un adverbio de apreciación subjetiva",
+  "replace": "Separado por una pausa, normalmente al final, un adverbio de apreciación subjetiva",
+  "why": "postverbal position alone is manner"
+ },
+ {
+  "id": "gr-adverbios-nucleares-c1",
+  "find": "(posición postverbal o final, con pausa): la posición cambia qué se está evaluando.",
+  "replace": "(separado por una pausa): la posición y la pausa cambian qué se está evaluando.",
+  "why": "same"
+ },
+ {
+  "id": "gr-adverbios-nucleares-c1",
+  "find": "el adverbio agentivo describe la actitud del sujeto incluso",
+  "replace": "el adverbio agentivo describe el modo o la actitud del sujeto incluso",
+  "why": "rápidamente is not an attitude"
+ },
+ {
+  "id": "nt-temperatura-c1",
+  "find": "at boiling point (of a situation, not heat)",
+  "replace": "red hot; at boiling point (of a situation)",
+  "why": "literal sense exists and the lesson teaches it"
+ },
+ {
+  "id": "nt-textura-c1",
+  "find": "(suavizado/desgastado por el uso repetido)",
+  "replace": "(manoseado por el uso repetido; no \"gastado\")",
+  "why": "gastado, desgastado equally right"
+ },
+ {
+  "id": "nt-textura-c1",
+  "find": "El pomo de la puerta estaba pegajoso.",
+  "replace": "La perilla de la puerta estaba pegajosa.",
+  "why": "pomo is Spain usage"
+ },
+ {
+  "id": "nt-textura-c1",
+  "find": "el pomo",
+  "replace": "la perilla",
+  "why": "pomo is Spain usage"
+ },
+ {
+  "id": "nt-visibilidad-vision-c1",
+  "find": "La niebla oscureció por completo la carretera.",
+  "replace": "La niebla ocultó por completo la carretera.",
+  "why": "oscurecer is a calque of obscure"
+ },
+ {
+  "id": "nt-visibilidad-vision-c1",
+  "find": "No pudo perder de vista al sospechoso.",
+  "replace": "No podía perder de vista al sospechoso.",
+  "why": "preterite said he tried to lose him and failed"
+ },
+ {
+  "id": "nt-visibilidad-vision-c1",
+  "find": "He couldn't lose sight of the suspect.",
+  "replace": "He couldn't afford to lose sight of the suspect.",
+  "why": "clearer"
+ },
+ {
+  "id": "nt-audibilidad-audicion-c1",
+  "find": "to go off (an alarm)",
+  "replace": "to go off (an alarm; Spain)",
+  "why": "Spain sense; America dispararse, sonar"
+ },
+ {
+  "id": "nt-audibilidad-audicion-c1",
+  "find": "<i>saltar la sirena/la alarma</i>",
+  "replace": "<i>sonar la sirena/dispararse la alarma</i>",
+  "why": "saltar la alarma is Spain usage"
+ },
+ {
+  "id": "nt-audibilidad-audicion-c1",
+  "find": "La alarma saltó a medianoche",
+  "replace": "La alarma se disparó a medianoche",
+  "why": "saltar la alarma is Spain usage"
+ },
+ {
+  "id": "nt-audibilidad-audicion-c1",
+  "find": "no significa que el ruido haya desaparecido: significa que la persona se ha acostumbrado y ha dejado de percibirlo conscientemente.",
+  "replace": "no significa necesariamente que el ruido haya desaparecido: puede significar que la persona se acostumbró y dejó de percibirlo. En América \"sentir\" es a menudo, sin más, \"oír\".",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-audibilidad-audicion-c1",
+  "find": "\"Ya no siento el ruido.\" ¿Qué significa?",
+  "replace": "\"Llevo años aquí y ya no siento el ruido.\" ¿Qué significa?",
+  "why": "out of context the noise may simply have stopped"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "es eliminar deliberadamente el color de algo (el pelo, un tejido).",
+  "replace": "es quitar el color de algo, a menudo a propósito (el pelo, un tejido).",
+  "why": "contradicted by its own sun example"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "\"decolorar\" es una acción deliberada de eliminar color.",
+  "replace": "\"decolorar\" es quitar color, a menudo a propósito, aunque también decoloran el sol o el blanqueador.",
+  "why": "contradicted by El sol había decolorado las cortinas"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "Desteñir es una pérdida no deseada; decolorar es una acción deliberada",
+  "replace": "Desteñir es una pérdida no deseada; decolorar puede ser una acción deliberada",
+  "why": "same"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "El tinte decoloró más de lo esperado.",
+  "replace": "El producto le decoloró el pelo más de lo esperado.",
+  "why": "a dye does not bleach; object missing"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "The dye bleached more than expected.",
+  "replace": "The product bleached her hair more than expected.",
+  "why": "same"
+ },
+ {
+  "id": "nt-color-c1",
+  "find": "(ponerse rojo)",
+  "replace": "(ponerse rojo, con el verbo formado sobre \"rojo\")",
+  "why": "sonrojó, ruborizó also right"
+ },
+ {
+  "id": "nt-consistencia-resistencia-c1",
+  "find": "<i>quebradizo, (ir)rompible</i>, lo contrario, fragilidad",
+  "replace": "<i>quebradizo, rompible</i>, lo contrario, fragilidad (que <i>irrompible</i> niega)",
+  "why": "irrompible is not fragile"
+ },
+ {
+  "id": "nt-consistencia-resistencia-c1",
+  "find": "no se pueden sustituir el referente (roble, piedra) por otro sin perder el efecto idiomático establecido.",
+  "replace": "el referente no se cambia libremente, aunque existen variantes igual de fijas (fuerte como un toro, duro como una roca).",
+  "why": "overclaim and agreement error"
+ },
+ {
+  "id": "nt-consistencia-resistencia-c1",
+  "find": "el calor del coche",
+  "replace": "el calor del carro",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-humedad-sequedad-c1",
+  "find": "El grifo goteaba toda la noche.",
+  "replace": "La llave goteó toda la noche.",
+  "why": "Colombian llave; bounded period takes preterite"
+ },
+ {
+  "id": "nt-acabado-c1",
+  "find": "\"barnizar\" se aplica a madera, \"tapizar\" a muebles con tela, \"empapelar\" a paredes. Cada uno tiene su material propio.",
+  "replace": "\"barnizar\" se aplica sobre todo a madera, \"tapizar\" a muebles con tela, \"empapelar\" a paredes. Cada uno tiene su material típico.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-acabado-c1",
+  "find": "El coche tiene un acabado metalizado",
+  "replace": "El carro tiene un acabado metalizado",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-acabado-c1",
+  "find": "El coche tiene un acabado ___",
+  "replace": "El carro tiene un acabado ___",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-acabado-c1",
+  "find": "cada uno reservado para un material concreto, y con",
+  "replace": "cada uno típico de ciertos materiales, y con",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-accesibilidad-limpieza-c1",
+  "find": "They decided to fumigate and clean the property before selling it.",
+  "replace": "They decided to clean up and make the property sanitary before selling it.",
+  "why": "sanear is not fumigate"
+ },
+ {
+  "id": "nt-edad-vejez-c1",
+  "find": "<i>Crío, chaval</i> son formas coloquiales para niño o joven;",
+  "replace": "<i>Crío, chaval</i> son formas coloquiales de España para niño o joven (en Colombia, <i>pelado</i>);",
+  "why": "Spain words unlabelled"
+ },
+ {
+  "id": "nt-edad-vejez-c1",
+  "find": "El coche se conserva",
+  "replace": "El carro se conserva",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-edad-vejez-c1",
+  "find": "El coche se ___",
+  "replace": "El carro se ___",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-medidas-generales-tamano-c1",
+  "find": "(muy pequeño: <i>una letra minúscula</i>)",
+  "replace": "(muy pequeño: <i>un insecto minúsculo</i>)",
+  "why": "letra minúscula means lowercase letter"
+ },
+ {
+  "id": "nt-medidas-generales-tamano-c1",
+  "find": "<i>he lavado el jersey en la lavadora y ha encogido</i>",
+  "replace": "<i>lavé el suéter en la lavadora y se encogió</i>",
+  "why": "jersey is Spain"
+ },
+ {
+  "id": "nt-medidas-generales-tamano-c1",
+  "find": "El jersey encogió",
+  "replace": "El suéter encogió",
+  "why": "jersey is Spain"
+ },
+ {
+  "id": "nt-medidas-generales-tamano-c1",
+  "find": "El jersey ___",
+  "replace": "El suéter ___",
+  "why": "jersey is Spain"
+ },
+ {
+  "id": "nt-peso-superficie-c1",
+  "find": "(medida de superficie)",
+  "replace": "(medida de superficie; de \"extenso\")",
+  "why": "superficie equally right"
+ },
+ {
+  "id": "nt-volumen-capacidad-presion-c1",
+  "find": "<i>Estar a tope</i> describe la capacidad máxima ya alcanzada, sin espacio libre.",
+  "replace": "<i>Estar a tope</i>, propio de España (en Colombia, <i>estar a reventar</i>), describe la capacidad máxima ya alcanzada.",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-volumen-capacidad-presion-c1",
+  "find": "\"Estar a tope\" es coloquial y describe",
+  "replace": "\"Estar a tope\" es coloquial, sobre todo de España, y describe",
+  "why": "same"
+ },
+ {
+  "id": "nt-formas-figuras-c1",
+  "find": "<i>Silueta, cara</i> describen el contorno general de algo.",
+  "replace": "<i>Silueta</i> es el contorno general de algo; <i>cara</i>, cada superficie plana de un cuerpo.",
+  "why": "cara is not a contour"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "(terciopelo, corcho, caucho, granito, escayola)",
+  "replace": "(terciopelo, corcho, caucho, granito, yeso)",
+  "why": "escayola is Spain"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "<i>Granito, gres, yeso, escayola, cartón piedra</i> son",
+  "replace": "<i>Granito, gres, yeso (escayola en España), cartón piedra</i> son",
+  "why": "escayola is Spain"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "hecha de escayola pintada.",
+  "replace": "hecha de yeso pintado.",
+  "why": "escayola is Spain"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "\"caucho\" es más técnico/industrial (sellos, neumáticos) y \"goma\" más cotidiano (botas, gomas de borrar).",
+  "replace": "en España \"caucho\" es más técnico y \"goma\" más cotidiano (botas de goma). En Colombia \"caucho\" es la palabra diaria (botas de caucho).",
+  "why": "false for Colombia"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "es un material ligero hecho de papel y pegamento, usado por su bajo coste",
+  "replace": "es un material ligero hecho de pasta de papel o cartón con yeso y aceite, usado por su bajo costo",
+  "why": "wrong composition; coste is Spain"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "De papel y pegamento",
+  "replace": "De pasta de papel o cartón endurecida",
+  "why": "wrong composition"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "\"Descomponerse\" se aplica específicamente a materia orgánica, no se usa para el deterioro de materiales inorgánicos como el metal o la piedra.",
+  "replace": "\"Descomponerse\" es lo típico de la materia orgánica; para el metal conviene \"oxidarse\" o \"corroerse\". En América también se dice de un aparato que se daña.",
+  "why": "false exclusivity"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "¿A qué tipo de materia se aplica \"descomponerse\"?",
+  "replace": "¿De qué tipo de materia es típico \"descomponerse\", en el sentido de pudrirse?",
+  "why": "false exclusivity"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "Específicamente a la materia orgánica",
+  "replace": "De la materia orgánica",
+  "why": "same"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "A cualquier material",
+  "replace": "De cualquier material",
+  "why": "same"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "Solo a metales",
+  "replace": "Solo de los metales",
+  "why": "same"
+ },
+ {
+  "id": "nt-materia-c1",
+  "find": "(metal precioso)",
+  "replace": "(metal precioso; ni oro ni plata)",
+  "why": "oro, plata equally right"
+ },
+ {
+  "id": "task-c1-idiom",
+  "find": "\"Estoy hecho polvo\" is not a fancier way of saying estoy cansado; it is what a Spanish speaker actually says, and the neutral version is what marks you as foreign.",
+  "replace": "\"Estoy hecho polvo\" (in Colombia also \"estoy vuelto nada\") is what people reach for when they are truly exhausted. \"Estoy cansado\" is fine, but a story told only in neutral words sounds foreign.",
+  "why": "false: estoy cansado is entirely normal native Spanish"
+ },
+ {
+  "id": "task-c1-idiom",
+  "find": "el metro iba hasta arriba.",
+  "replace": "el metro iba a reventar.",
+  "why": "Spain only"
+ },
+ {
+  "id": "task-c1-idiom",
+  "find": "Comí un bocadillo que estaba para tirarlo: soso no, lo siguiente.",
+  "replace": "Almorcé un sándwich que estaba para botarlo: más insípido, imposible.",
+  "why": "Spain only"
+ },
+ {
+  "id": "nt-localizacion-c1",
+  "find": "\"En paradero desconocido\" pertenece a qué registro?",
+  "replace": "¿A qué registro pertenece \"en paradero desconocido\"?",
+  "why": "malformed question"
+ },
+ {
+  "id": "nt-posicion-absoluta-c1",
+  "find": "<i>(Des)nivelado</i> describe una superficie",
+  "replace": "<i>Desnivelado</i> describe una superficie",
+  "why": "nivelado is the opposite"
+ },
+ {
+  "id": "nt-posicion-relativa-c1",
+  "find": "Las preposiciones <i>ante, bajo, contra, tras</i> son de registro más formal o literario que sus equivalentes cotidianos: <i>ante el altar, bajo el árbol, tras la puerta, contra la pared</i>.",
+  "replace": "Las preposiciones <i>ante, bajo, tras</i> son de registro más formal o literario que sus equivalentes cotidianos: <i>ante el altar, bajo el árbol, tras la puerta</i>. <i>Contra</i> es neutra: <i>contra la pared</i>.",
+  "why": "contra is not formal"
+ },
+ {
+  "id": "nt-posicion-relativa-c1",
+  "find": "Las preposiciones \"ante, bajo, contra, tras\" pertenecen a un registro más formal o literario que \"delante de, debajo de, en contra de, detrás de\":",
+  "replace": "Las preposiciones \"ante, bajo, tras\" pertenecen a un registro más formal o literario que \"delante de, debajo de, detrás de\":",
+  "why": "contra is neutral and is not en contra de"
+ },
+ {
+  "id": "nt-posicion-relativa-c1",
+  "find": "¿Qué registro tienen las preposiciones \"ante, bajo, contra, tras\" frente a \"delante de, debajo de, en contra de, detrás de\"?",
+  "replace": "¿Qué registro tienen las preposiciones \"ante, bajo, tras\" frente a \"delante de, debajo de, detrás de\"?",
+  "why": "same"
+ },
+ {
+  "id": "nt-posicion-relativa-c1",
+  "find": "Prefiere quedarse al margen de los cotilleos.",
+  "replace": "Prefiere quedarse al margen de los chismes.",
+  "why": "cotilleo is Spain"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "Distancia en C1: de \"manzanas\" a \"acortar distancias\"",
+  "replace": "Distancia en C1: de \"cuadras\" a \"acortar distancias\"",
+  "why": "manzana as distance is Spain; America uses cuadra"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "idiomatically: manzanas, acortar distancias",
+  "replace": "idiomatically: cuadras, acortar distancias",
+  "why": "same"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "(\"cuatro manzanas más arriba\")",
+  "replace": "(\"cuatro cuadras más arriba\")",
+  "why": "same"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "the block (of buildings)",
+  "replace": "the block (of buildings); as a distance, la cuadra",
+  "why": "same"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "<i>Manzana(s)</i> es la unidad de distancia urbana por excelencia en el mundo hispanohablante: <i>cuatro manzanas más arriba está la biblioteca pública</i>.",
+  "replace": "<i>Cuadra(s)</i> es la unidad de distancia urbana en América: <i>cuatro cuadras más arriba está la biblioteca pública</i>. En España se dice <i>manzana(s)</i>, que en América es el bloque de casas.",
+  "why": "false for the whole Spanish speaking world"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "La tienda está a cuatro manzanas de aquí.",
+  "replace": "La tienda está a cuatro cuadras de aquí.",
+  "why": "same"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "\"Manzana\" como unidad de distancia urbana es específica del español y no se traduce literalmente al hablar de otras culturas urbanísticas sin ese concepto.",
+  "replace": "\"Manzana\" como unidad de distancia es de España; en América se cuenta en cuadras, y la manzana es el bloque entero de edificios. Ambas se traducen como \"block\".",
+  "why": "false: it translates as block"
+ },
+ {
+  "id": "nt-distancia-c1",
+  "find": "¿Qué mide \"manzana\" en el contexto de distancia urbana?",
+  "replace": "En España, ¿qué mide \"manzana\" al hablar de distancia urbana?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "nt-distancia-velocidad-c1",
+  "find": "talk about distance y velocidad idiomatically",
+  "replace": "talk about distance and speed idiomatically",
+  "why": "mixed language"
+ },
+ {
+  "id": "nt-distancia-velocidad-c1",
+  "find": "El coche cogió velocidad",
+  "replace": "El carro cogió velocidad",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-distancia-velocidad-c1",
+  "find": "Le multaron por exceso de velocidad.",
+  "replace": "Lo multaron por exceso de velocidad.",
+  "why": "leísmo"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-sustantivos-c1",
+  "find": "<i>lineal, pendular, circular, giratorio, rítmico, intermitente, irregular</i>: cada adjetivo describe una forma de trayectoria distinta, esencial en descripciones técnicas o científicas.",
+  "replace": "<i>lineal, pendular, circular, giratorio</i> (forma de la trayectoria) o <i>rítmico, intermitente, irregular</i> (regularidad en el tiempo): distinción esencial en descripciones técnicas.",
+  "why": "rítmico, intermitente, irregular are not trajectories"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-sustantivos-c1",
+  "find": "Calificar el movimiento por su trayectoria",
+  "replace": "Calificar el movimiento por su trayectoria y regularidad",
+  "why": "same"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-sustantivos-c1",
+  "find": "se reserva para movimientos de población entre regiones o países.",
+  "replace": "se reserva para movimientos de población o de animales entre regiones o países.",
+  "why": "contradicted the section"
+ },
+ {
+  "id": "nt-orientacion-direccion-c1",
+  "find": "<i>Carril derecho/bici/contrario</i> son los distintos tipos de carril en una vía.",
+  "replace": "<i>Carril derecho/bici/contrario</i> son los distintos tipos de carril en una vía (en Colombia, el carril bici es la <i>ciclorruta</i>).",
+  "why": "Spain term"
+ },
+ {
+  "id": "nt-orientacion-direccion-c1",
+  "find": "(cartas, mercancías).",
+  "replace": "(cartas, mercancías); <i>facturar</i> el equipaje es de España (en América se <i>despacha</i>).",
+  "why": "facturar in Colombia is to invoice"
+ },
+ {
+  "id": "nt-orientacion-direccion-c1",
+  "find": "<i>Ponerse mirando al Norte/al frente</i>",
+  "replace": "<i>Ponerse mirando al norte/al frente</i>",
+  "why": "points of the compass take lower case"
+ },
+ {
+  "id": "nt-orientacion-direccion-c1",
+  "find": "<i>la habitación está orientada al Sur</i>",
+  "replace": "<i>la habitación está orientada al sur</i>",
+  "why": "same"
+ },
+ {
+  "id": "nt-orientacion-direccion-c1",
+  "find": "(destino de un trayecto)",
+  "replace": "(dirección de un trayecto; no \"destino\")",
+  "why": "con destino a equally right"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "\"Al tiempo que\": simultaneidad con contraste",
+  "replace": "\"Al tiempo que\": simultaneidad, a veces con contraste",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "a menudo con un matiz de contraste entre ellos:",
+  "replace": "a veces con un matiz de contraste entre ellos:",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "\"Al tiempo que\" suele introducir un matiz de contraste entre los dos hechos simultáneos, no una simple coincidencia neutra.",
+  "replace": "\"Al tiempo que\" equivale a \"al mismo tiempo que\": puede señalar una coincidencia neutra o, según el contexto, un contraste entre los dos hechos.",
+  "why": "false: it is often neutral, as in the lesson's own examples"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "\"Al tiempo que\" suele introducir...",
+  "replace": "Además de la simultaneidad, \"al tiempo que\" puede sugerir...",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "Aplaudieron a coro al terminar la actuación.",
+  "replace": "Gritaron \"¡bravo!\" a coro al terminar la actuación.",
+  "why": "a coro is for voices"
+ },
+ {
+  "id": "nt-simultaneidad-c1",
+  "find": "They applauded in unison when the performance ended.",
+  "replace": "They shouted \"bravo!\" in unison when the performance ended.",
+  "why": "same"
+ },
+ {
+  "id": "nt-anterioridad-c1",
+  "find": "<i>Con anterioridad, con antelación</i> son más formales y describen una acción realizada con suficiente margen antes de un plazo: <i>el pago deberá efectuarse con antelación</i>.",
+  "replace": "<i>Con antelación</i> describe una acción realizada con margen antes de un plazo: <i>el pago deberá efectuarse con antelación</i>. <i>Con anterioridad</i> es, en registro formal, simplemente \"antes\".",
+  "why": "con anterioridad has no margin sense"
+ },
+ {
+  "id": "nt-anterioridad-c1",
+  "find": "(margen suficiente antes de un plazo)",
+  "replace": "(margen suficiente antes de un plazo; no \"anticipación\" ni \"tiempo\")",
+  "why": "both equally right"
+ },
+ {
+  "id": "nt-posterioridad-c1",
+  "find": "<i>Apenas, nada más</i> señalan que algo ocurre inmediatamente después de otra cosa:",
+  "replace": "<i>Apenas</i> y <i>nada más</i> + infinitivo (este, sobre todo en España) señalan que algo ocurre inmediatamente después:",
+  "why": "nada más + infinitive is mainly Spain"
+ },
+ {
+  "id": "nt-puntualidad-singularidad-c1",
+  "find": "<i>Llegar por los pelos</i> es llegar a tiempo, pero con un margen mínimo, casi tarde.",
+  "replace": "<i>Llegar por los pelos</i> (en América también <i>por un pelo</i>) es llegar a tiempo, pero con un margen mínimo.",
+  "why": "American form missing"
+ },
+ {
+  "id": "nt-puntualidad-singularidad-c1",
+  "find": "<i>En hora</i> describe que algo ocurre en el momento correcto, sin retraso.",
+  "replace": "<i>En hora</i>, propio de España (en América, <i>a tiempo</i>), describe que algo ocurre en el momento correcto.",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-puntualidad-singularidad-c1",
+  "find": "(sin tardanza)",
+  "replace": "(sin tardanza; de \"demorar\")",
+  "why": "dilación, retraso also right"
+ },
+ {
+  "id": "nt-anticipacion-c1",
+  "find": "(antes de lo esperado)",
+  "replace": "(antes del momento debido; no \"adelantado\")",
+  "why": "por adelantado equally right"
+ },
+ {
+  "id": "nt-retraso-c1",
+  "find": "<i>Atraso</i> describe un retraso estructural o de desarrollo: <i>atraso económico</i>.",
+  "replace": "<i>Atraso</i> puede describir un retraso estructural o de desarrollo: <i>atraso económico</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-retraso-c1",
+  "find": "\"Atraso\" y \"demora\" no son intercambiables: \"atraso\" describe algo estructural y prolongado, \"demora\" un retraso puntual en un proceso concreto.",
+  "replace": "\"Atraso\" y \"demora\" no siempre coinciden: solo \"atraso\" describe algo estructural; \"demora\" es un retraso concreto, aunque en América \"atraso\" también se usa para eso.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-retraso-c1",
+  "find": "Atraso es estructural/prolongado; demora es puntual en un proceso",
+  "replace": "Atraso puede ser estructural/prolongado; demora es puntual en un proceso",
+  "why": "overclaim"
+ }
+]

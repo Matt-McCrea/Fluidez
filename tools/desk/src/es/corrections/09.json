@@ -1,0 +1,1160 @@
+[
+ {
+  "id": "fn-expresar-recordar-b2",
+  "find": "is transitive, no preposition: <i>Recuerdo aquel verano.</i>",
+  "replace": "is transitive and takes no <i>de</i>, only the personal <i>a</i> before people: <i>Recuerdo aquel verano.</i>",
+  "why": "personal a: recuerdo a mi abuela"
+ },
+ {
+  "id": "fn-expresar-recordar-b2",
+  "find": "recordar: transitive, no preposition",
+  "replace": "recordar: transitive, no de",
+  "why": "personal a exists"
+ },
+ {
+  "id": "fn-expresar-recordar-b2",
+  "find": "¿\"Recordar\" lleva preposición?",
+  "replace": "¿\"Recordar\" lleva \"de\"?",
+  "why": "it takes personal a"
+ },
+ {
+  "id": "fn-expresar-recordar-b2",
+  "find": "no: es transitivo directo",
+  "replace": "no: es transitivo (recuerdo aquel verano, recuerdo a Ana)",
+  "why": "personal a"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "distinct from the punctual \"tener hambre\", the same durative/punctual split met with narrative tenses, here applied to bodily sensation.",
+  "replace": "distinct from the neutral \"tener hambre\", which only reports the state: pasar adds the idea of going through it.",
+  "why": "tener hambre is a state, not punctual"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "the noun takes an adjective for extra intensity, unusual since these nouns rarely take adjectives elsewhere.",
+  "replace": "the noun takes <i>un/una</i> plus an adjective for extra intensity (<i>mucha hambre</i> is the plain version).",
+  "why": "these nouns freely take adjectives"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "Gustar-pattern for what causes fatigue: <i>Estos",
+  "replace": "What causes the fatigue is the subject and the tired person is the object, as with <i>molestar</i>: <i>Estos",
+  "why": "agotar is transitive (la agota), not gustar type"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "<i>Me cansa/agota</i> follows the gustar-pattern: the tiring thing is the subject, not the tired person.",
+  "replace": "In <i>me cansa/agota</i> the tiring thing is the subject, not the tired person. Unlike <i>gustar</i>, the object is direct: <i>la agota</i>, <i>los cansa</i>.",
+  "why": "direct object, not indirect"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "¿Qué estructura sigue \"me agota\"?",
+  "replace": "¿Cuál es el sujeto en \"me agota correr\"?",
+  "why": "key claimed gustar over transitive; agotar is transitive"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "La de un verbo transitivo normal",
+  "replace": "yo",
+  "why": "new options for the repaired question"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "La de \"gustar\"",
+  "replace": "correr",
+  "why": "new options"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "Ninguna en particular",
+  "replace": "me",
+  "why": "new options"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "Aquella noche ___ mucho frío. (pasar)",
+  "replace": "Aquella noche ___ mucho frío. (pasar, nosotros)",
+  "why": "any person would fit"
+ },
+ {
+  "id": "fn-sensaciones-fisicas-b2",
+  "find": "pasar implica un periodo extendido, no un momento puntual",
+  "replace": "pasar implica soportarla durante un tiempo; tener solo describe el estado",
+  "why": "tener is not punctual"
+ },
+ {
+  "id": "fn-identificar-b2",
+  "find": "It's about a very important figure in the country's history.",
+  "replace": "This is a very important figure in the country's history.",
+  "why": "se trata de identifies here"
+ },
+ {
+  "id": "fn-identificar-b2",
+  "find": "Nombraliza",
+  "replace": "Nominaliza",
+  "why": "wrong term"
+ },
+ {
+  "id": "task-b2-repaso",
+  "find": "pagar un piso en el centro",
+  "replace": "pagar un apartamento en el centro",
+  "why": "piso is Spain"
+ },
+ {
+  "id": "task-b2-repaso",
+  "find": "un proceso que los datos municipales confirman y que",
+  "replace": "un proceso que se observa en los datos municipales y que",
+  "why": "model lacked the impersonal construction its checklist demands"
+ },
+ {
+  "id": "gr-complementos-sa-b2",
+  "find": "The preposition is not optional and",
+  "replace": "The preposition is not optional here (<i>es difícil leerlo</i>, where the infinitive is the subject, has none) and",
+  "why": "es difícil leerlo takes no de"
+ },
+ {
+  "id": "gr-complementos-sa-b2",
+  "find": "the subjunctive is normal (<i>interesado en que vengas</i>: someone else's coming).",
+  "replace": "adjectives of wish, interest or feeling take the subjunctive (<i>interesado en que vengas</i>: someone else's coming), while those of knowledge take the indicative (<i>consciente de que viene</i>).",
+  "why": "overclaim: seguro/consciente de que + indicative"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "A possessive-like prepositional phrase after a noun can be read",
+  "replace": "A possessive (tus informes, los informes de Ana) can be read",
+  "why": "tus is not a prepositional phrase"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "meanwhile stacking too many prepositional complements onto one noun quickly becomes ungrammatical, even when each one alone is fine.",
+  "replace": "meanwhile stacking prepositional complements in the wrong order on one noun can wreck the meaning, even when each one alone is fine.",
+  "why": "bolsos de plástico para mujeres is fine: it is order"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "Three readings of one PP complement",
+  "replace": "Three readings of one possessive",
+  "why": "wrong term"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "Piling up more than one prepositional complement on the same noun, in the wrong combination or order, becomes ungrammatical: <i>*bolsos para mujeres de plástico</i> fails even though each phrase alone is fine.",
+  "replace": "When one noun has more than one prepositional complement, order matters: <i>*bolsos para mujeres de plástico</i> fails because <i>de plástico</i> attaches to the nearest noun; say <i>bolsos de plástico para mujeres</i>.",
+  "why": "it is order, not number"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "A possessive-flavored PP complement (<i>tus informes</i>)",
+  "replace": "A possessive (<i>tus informes</i>)",
+  "why": "wrong term"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "they are the only grammatical signal distinguishing",
+  "replace": "in writing they are the signal distinguishing",
+  "why": "speech uses intonation"
+ },
+ {
+  "id": "gr-complementos-nominales-b2",
+  "find": "Stacking prepositional complements on one noun has real combinatorial limits: <i>*bolsos para mujeres de plástico</i> is out even though <i>bolsos para mujeres</i> and <i>bolsos de plástico</i> are both fine alone.",
+  "replace": "Put the closest complement first when you stack them: <i>*bolsos para mujeres de plástico</i> is out, but <i>bolsos de plástico para mujeres</i> is perfectly fine.",
+  "why": "order, not a ban"
+ },
+ {
+  "id": "gr-complementos-modificadores-b1",
+  "find": "A \"de + body part\" phrase needs a restrictive adjective to mean anything specific:",
+  "replace": "A \"de + body part\" phrase needs a restrictive adjective when everyone has that part (<i>el hombre de la barba</i> works alone, since not everyone has a beard):",
+  "why": "el hombre de la barba is fine"
+ },
+ {
+  "id": "gr-complementos-modificadores-b1",
+  "find": "built on a body-part or inherent-feature noun is not optional",
+  "replace": "built on a feature everyone has is not optional",
+  "why": "el hombre del bigote is fine"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "words ending in a stressed vowel can go either way",
+  "replace": "words ending in a stressed í or ú can go either way",
+  "why": "words in á take only s"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "and a plural form can name a completely different thing than its singular (\"las escaleras\" is one staircase, not several).",
+  "replace": "and some plurals can name a single thing (\"las escaleras\" is often one staircase).",
+  "why": "la escalera also means staircase"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "Words ending in a stressed <i>á, í, ú</i> accept both",
+  "replace": "Words ending in a stressed <i>í, ú</i> accept both",
+  "why": "á takes s: sofás"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "Lexical plurals: a different thing entirely",
+  "replace": "Lexical plurals: plural form, one thing",
+  "why": "false claim"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "Some plurals name something the singular cannot: <i>las escaleras</i> (a single staircase, not several stairs), <i>los intestinos</i> (the intestines as one organ system).",
+  "replace": "Some plurals can name a single thing: <i>las escaleras</i> (often one staircase, the same as <i>la escalera</i>), <i>los intestinos</i> (the intestines as one organ system).",
+  "why": "the singular can name the same thing"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "<i>*viruses, *crisis</i> is wrong",
+  "replace": "<i>*viruses, *crisises</i> is wrong",
+  "why": "crisis is the correct plural"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "does not imply \"more than one\": treating it as a true countable plural is a common learner error.",
+  "replace": "does not have to imply \"more than one\": check the context before reading it as several.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "Se pintó las uñas con dos rubíes falsos.",
+  "replace": "Se decoró las uñas con dos rubíes falsos.",
+  "why": "you cannot paint with rubies"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "She painted her nails with two fake rubies.",
+  "replace": "She decorated her nails with two fake rubies.",
+  "why": "match"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "\"Las escaleras\" en singular sería...",
+  "replace": "\"Bajó las escaleras\" puede referirse a...",
+  "why": "keyed answer false: la escalera exists with this meaning"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "varias escaleras pequeñas",
+  "replace": "varias escaleras, nunca una",
+  "why": "option for repaired question"
+ },
+ {
+  "id": "gr-numero-sustantivos-b2",
+  "find": "no existe en singular con este significado",
+  "replace": "una sola escalera",
+  "why": "keyed answer was false"
+ },
+ {
+  "id": "gr-posesivos-b2",
+  "find": "survives mainly in fixed slots at B2: after \"ser\" for a slightly more formal identification, in fossilized",
+  "replace": "has its own slots: after a noun for \"one of mine\" (un amigo mío), in fossilized",
+  "why": "un amigo mío is everyday, not formal"
+ },
+ {
+  "id": "gr-posesivos-b2",
+  "find": "Both forms work after <i>ser</i>, with a register shift: <i>Es mi sobrino</i> (neutral) vs <i>Es sobrino mío</i> (slightly more formal/literary, the tonic form standing alone after the noun).",
+  "replace": "Both forms work after <i>ser</i>, with a shift in focus: <i>Es mi sobrino</i> (identifies him) vs <i>Es sobrino mío</i> (says how he is related, perhaps one nephew of several).",
+  "why": "sobrino mío is not formal"
+ },
+ {
+  "id": "gr-posesivos-b2",
+  "find": "It is also what stacks with numerals and quantifiers:",
+  "replace": "Before numerals and quantifiers, though, only the atonic form works:",
+  "why": "mis, tus are atonic"
+ },
+ {
+  "id": "gr-posesivos-b2",
+  "find": "it shifts register slightly and cannot",
+  "replace": "it often means \"one of mine\" and cannot",
+  "why": "not register"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "a collective noun that can take either number",
+  "replace": "a collective plus \"de\" and a plural noun, which can take either number",
+  "why": "bare collectives are singular"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "A word like <i>grupo</i> or <i>gente</i> names many people but is grammatically singular, yet Spanish tolerates the verb agreeing with the sense (plural) as well as the form (singular): <i>Vino / vinieron un grupo de estudiantes.</i> Both are used; the plural feels more colloquial.",
+  "replace": "A word like <i>equipo</i> or <i>gente</i> names many people but takes a singular verb: <i>la gente vino</i>. Only when <i>de</i> + plural noun follows (<i>un grupo de estudiantes</i>) is the plural accepted too: <i>Vino / vinieron un grupo de estudiantes.</i>",
+  "why": "la gente vinieron is nonstandard"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "Enumerations default to singular",
+  "replace": "Lists after the verb: singular is possible",
+  "why": "plural is equally right"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "When several things are listed and the sentence generalises over all of them together, the verb often stays singular even though there is more than one referent:",
+  "replace": "When a list follows the verb and its first item is singular, the verb can agree with just that item (the plural <i>me dan</i> is correct too):",
+  "why": "real reason is agreement with the nearest"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": " (one shared feeling, so one verb).",
+  "replace": ".",
+  "why": "wrong reason"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "Neither option is \"wrong\" for collectives and for",
+  "replace": "Neither option is \"wrong\" for <i>un grupo de</i> + plural and for",
+  "why": "bare collectives are singular"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "El equipo llegó tarde. / El equipo llegaron tarde.",
+  "replace": "Un grupo de alumnos llegó tarde. / Un grupo de alumnos llegaron tarde.",
+  "why": "el equipo llegaron is nonstandard"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "The team arrived late.",
+  "replace": "A group of students arrived late.",
+  "why": "match"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "¿Cuál es aceptable para \"el equipo\" como sujeto?",
+  "replace": "Cambia \"El equipo\" por \"Un grupo de alumnos\": ¿cuál es aceptable entonces?",
+  "why": "el equipo llegaron is wrong, so keyed Ambas was false"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "El sentimiento es uno solo, aunque haya varios elementos",
+  "replace": "La lista va detrás y el verbo concuerda con el primer elemento",
+  "why": "true reason"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "(plural or singular verb both fine: fill the noun)",
+  "replace": "(mother; a plural verb is fine too)",
+  "why": "any noun would fit"
+ },
+ {
+  "id": "gr-concordancia-sn-verbo-b2",
+  "find": "Con un sustantivo colectivo (grupo, gente), ¿el verbo",
+  "replace": "Con un colectivo + de + plural (un grupo de alumnos), ¿el verbo",
+  "why": "gente takes the singular"
+ },
+ {
+  "id": "gr-que-explicativo-b2",
+  "find": "un nombre propio",
+  "replace": "un sustantivo plural",
+  "why": "proper name was a second right answer"
+ },
+ {
+  "id": "gr-subordinadas-relativas-tipos-b2",
+  "find": "B2 maps out exactly where relatives refuse to go: they resist an infinitive, resist the subjunctive when explicative, and refuse a non-specific antecedent when specifying. Three separate restrictions, not one.",
+  "replace": "B2 maps out where explicative relatives refuse to go: they reject an infinitive, the subjunctive and a non-specific antecedent, all of which specifying relatives accept.",
+  "why": "restrictions belong to explicatives"
+ },
+ {
+  "id": "gr-subordinadas-relativas-tipos-b2",
+  "find": "Relatives resist an infinitive (<i>*con la que casarme</i> is not standard), resist the subjunctive when explicative (<i>*Mis amigos, que no quieran venir,...</i> is wrong), and refuse a non-specific antecedent when specificative without licensing context (<i>*No conozco a nadie que habla así</i> needs the subjunctive instead, or fails with a non-specific reading in the indicative).",
+  "replace": "Explicatives reject an infinitive (<i>*Ana, con la que casarme,...</i>), the subjunctive (<i>*Mis amigos, que no quieran venir,...</i>) and a non-specific antecedent (<i>*Nadie, que habla así,...</i>). Specificatives accept all three: <i>Busco a alguien con quien casarme</i>; <i>No conozco a nadie que hable así</i>.",
+  "why": "una mujer con la que casarme is standard; rule was misassigned"
+ },
+ {
+  "id": "gr-subordinadas-relativas-tipos-b2",
+  "find": "<i>Haber</i> can license a predicative relative that is otherwise ungrammatical alone:",
+  "replace": "After <i>haber</i> the relative carries the real message:",
+  "why": "false: not a licensing matter"
+ },
+ {
+  "id": "gr-subordinadas-relativas-tipos-b2",
+  "find": "(but not <i>*Hay decisiones</i> meaning the same)",
+  "replace": "(<i>Hay decisiones</i> alone would say almost nothing)",
+  "why": "Hay decisiones is grammatical"
+ },
+ {
+  "id": "gr-quien-quienes-b2",
+  "find": "does everything \"el que\" does when",
+  "replace": "does most of what \"el que\" does when",
+  "why": "not a subject in specifying clauses"
+ },
+ {
+  "id": "gr-quien-quienes-b2",
+  "find": "para <b>quien</b> le interese",
+  "replace": "para <b>quien</b> la necesite",
+  "why": "le interese would need a quien"
+ },
+ {
+  "id": "gr-quien-quienes-b2",
+  "find": "As a subject with no preposition, <i>quien</i> needs nothing extra; the mistake is adding an unnecessary <i>el</i> or <i>que</i> in front of it.",
+  "replace": "After an antecedent with no comma, <i>quien</i> cannot be the subject: <i>el chico que vino</i>, never <i>*el chico quien vino</i>. Without an antecedent it can: <i>quien vino</i>.",
+  "why": "the real English speaker error was missing"
+ },
+ {
+  "id": "gr-relativo-donde-b2",
+  "find": "it is the one relative that survives with no antecedent at all",
+  "replace": "it is one of the few relatives that survive with no antecedent at all",
+  "why": "quien, cuando, como, el que too"
+ },
+ {
+  "id": "gr-relativo-donde-b2",
+  "find": "<i>Quedamos <b>donde</b> la última vez</i>",
+  "replace": "<i>Nos vemos <b>donde</b> la última vez</i>",
+  "why": "quedar to meet is Spain"
+ },
+ {
+  "id": "gr-relativo-donde-b2",
+  "find": "It only ever refers to a PLACE.",
+  "replace": "It refers to a PLACE, real or figurative.",
+  "why": "situación donde is accepted"
+ },
+ {
+  "id": "gr-relativo-donde-b2",
+  "find": "¿Cuál NO necesita antecedente expreso?",
+  "replace": "¿Cuál indica LUGAR sin antecedente expreso?",
+  "why": "el que also needs no antecedent"
+ },
+ {
+  "id": "gr-subordinadas-lugar-b2",
+  "find": "Aparca donde puedas.",
+  "replace": "Parquea donde puedas.",
+  "why": "aparcar is Spain; Colombia parquear"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "quantifiers like \"muy\" attach to some adverbs and not others with no obvious pattern",
+  "replace": "quantifiers like \"muy\" attach only to adverbs that can be graded",
+  "why": "there is a pattern: gradability"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "Quantifier compatibility is not predictable",
+  "replace": "Quantifiers need a gradable adverb",
+  "why": "there is a rule"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "<i>*muy encimísima</i> does not: some place/time adverbs accept degree words or a superlative ending and others flatly refuse it, with no general rule to derive it from.",
+  "replace": "<i>*muy aquí</i> does not: adverbs that can be more or less so (<i>lejos, cerca, tarde</i>) accept degree words, and those that fix one point (<i>aquí, hoy, ayer</i>) refuse them.",
+  "why": "there is a rule"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "Quantifier compatibility with place/time adverbs has no reliable general rule: <i>muy lejos</i> is fine, many others are not, so treat each adverb's compatibility as something to check rather than assume.",
+  "replace": "Before adding <i>muy</i> to a place/time adverb, ask whether it can be more or less so: <i>muy lejos</i>, <i>muy tarde</i> are fine, <i>*muy aquí</i>, <i>*muy hoy</i> are not.",
+  "why": "there is a rule"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "Me miró sorprendido. / Me miró sorprendidamente.",
+  "replace": "Vivieron felices. / Vivieron felizmente.",
+  "why": "sorprendidamente is unnatural"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "He looked at me, surprised. / He looked at me in surprise.",
+  "replace": "They lived happy. / They lived happily.",
+  "why": "match"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "¿Es predecible qué adverbios de lugar aceptan \"muy\"?",
+  "replace": "¿Qué adverbios de lugar aceptan \"muy\"?",
+  "why": "answer was false"
+ },
+ {
+  "id": "gr-adverbios-nucleares-b2",
+  "find": "no, hay que aprenderlo caso por caso",
+  "replace": "los graduables (lejos, cerca); no los que fijan un punto (aquí, allí)",
+  "why": "answer was false"
+ },
+ {
+  "id": "gr-adverbios-frecuencia-topico-b2",
+  "find": "<i>Personalmente</i> is not commenting",
+  "replace": "At the head of a sentence, <i>personalmente</i> is not commenting",
+  "why": "lo entregó personalmente is manner"
+ },
+ {
+  "id": "gr-cuantificadores-numerales-cualquier-b2",
+  "find": "Cualquiera: invariable, never before a noun",
+  "replace": "Cualquiera: never before a noun",
+  "why": "plural cualesquiera exists"
+ },
+ {
+  "id": "gr-cuantificadores-numerales-cualquier-b2",
+  "find": "<i>Cualquiera</i> stands alone or with <i>de</i>: <i>cualquiera de ellos</i>. It combines with <i>otro</i> in either order:",
+  "replace": "<i>Cualquiera</i> stands alone, with <i>de</i> (<i>cualquiera de ellos</i>) or after a noun (<i>un día cualquiera</i>). With <i>otro</i> both exist:",
+  "why": "un día cualquiera omitted; cualquier otro is not cualquiera"
+ },
+ {
+  "id": "gr-cuantificadores-numerales-cualquier-b2",
+  "find": "the final -a form only appears when standing alone.",
+  "replace": "the final -a form appears after the noun or standing alone.",
+  "why": "un día cualquiera"
+ },
+ {
+  "id": "gr-nucleo-verbal-copulativos-b2",
+  "find": "Mixing them up is a classic, gate-checkable slip.",
+  "replace": "Mixing them up is a classic slip.",
+  "why": "internal jargon"
+ },
+ {
+  "id": "gr-nucleo-verbal-copulativos-b2",
+  "find": "reads very differently from <i>se volvió rico</i>, which would sound like an odd, sudden transformation for wealth.",
+  "replace": "stresses the effort, while <i>se volvió rico</i>, common in Latin America, presents it as something that simply happened.",
+  "why": "se volvió rico is normal in LatAm"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "<i>El profesor le regañó por",
+  "replace": "<i>El profesor lo regañó por",
+  "why": "leísmo"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "but never a LATER event, however tempting that reading feels in English).",
+  "replace": "but careful Spanish avoids it for a LATER event, however tempting that reading feels in English).",
+  "why": "RAE accepts immediate result"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "Gerund: simultaneity or manner, never later",
+  "replace": "Gerund: simultaneity or manner, not a later event",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "but NEVER a subsequent event:",
+  "replace": "but not an unconnected later event:",
+  "why": "RAE accepts immediate result"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "is wrong precisely because",
+  "replace": "is rejected precisely because",
+  "why": "tone"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "is a real, gate-checkable error: a gerund can never describe something that happens AFTER the main verb's action.",
+  "replace": "is an error in careful Spanish: a gerund should not describe something that happens well AFTER the main verb's action (only an immediate result is tolerated).",
+  "why": "jargon and overclaim"
+ },
+ {
+  "id": "gr-formas-no-personales-b2",
+  "find": "no, nunca, solo simultaneidad o modo",
+  "replace": "no en la norma culta, salvo un resultado inmediato",
+  "why": "overclaim; gerund also marks cause, condition"
+ },
+ {
+  "id": "gr-imperativo-valores-b1",
+  "find": "Softened almost always by <i>por favor</i>",
+  "replace": "Often softened by <i>por favor</i>",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-imperativo-valores-b1",
+  "find": "Venga",
+  "replace": "Dale",
+  "why": "venga as interjection is Spain"
+ },
+ {
+  "id": "gr-imperativo-valores-b1",
+  "find": "Go on / oh come on",
+  "replace": "Go on / oh come on (mainly Spain)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "act (\"¡Si yo no he sido!\")",
+  "replace": "act (\"¡Si yo no fui!\")",
+  "why": "Spain perfect; LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "<i>¡Si yo no he sido!, ¡ha sido él!</i>",
+  "replace": "<i>¡Si yo no fui!, ¡fue él!</i>",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "¡Si yo no he sido, ha sido él!",
+  "replace": "¡Si yo no fui, fue él!",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "\"¡Si yo no he sido!\": ¿por",
+  "replace": "\"¡Si yo no fui!\": ¿por",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "no sé cómo ha pasado",
+  "replace": "no sé cómo pasó",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "Se me ha roto el jarrón",
+  "replace": "Se me rompió el jarrón",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "___ me ha roto el jarrón",
+  "replace": "___ me rompió el jarrón",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "<i>¿Te hago la cama?</i>",
+  "replace": "<i>¿Te tiendo la cama?</i>",
+  "why": "Colombia: tender la cama"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "¿Te hago la cama o prefieres hacerla tú?",
+  "replace": "¿Te tiendo la cama o prefieres tenderla tú?",
+  "why": "Colombia: tender la cama"
+ },
+ {
+  "id": "dc-deixis-b2",
+  "find": "casi siempre añade énfasis, no solo información.",
+  "replace": "suele añadir énfasis, contraste o claridad.",
+  "why": "also contrast and disambiguation"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "the enfatic <i>",
+  "replace": "the emphatic <i>",
+  "why": "English"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "Este verano he comprado un caftán.<br>¿Que has comprado qué?",
+  "replace": "Este verano compré un caftán.<br>¿Que compraste qué?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "Me he comprado un abrigo carísimo.",
+  "replace": "Me compré un abrigo carísimo.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "¿Que te has comprado qué?",
+  "replace": "¿Que te compraste qué?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "He comprado un caftán.",
+  "replace": "Compré un caftán.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "¿Que has comprado ___?",
+  "replace": "¿Que compraste ___?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "He suspendido el examen.",
+  "replace": "Perdí el examen.",
+  "why": "suspender is Spain; Colombia perder"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "¿Que has hecho qué?",
+  "replace": "¿Que hiciste qué?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "¿Tienes hora?",
+  "replace": "¿Tienes la hora?",
+  "why": "Spain phrasing"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "Me caso el mes que viene.",
+  "replace": "¿Cuándo te casas?",
+  "why": "key wrong: a statement echo is explicativa"
+ },
+ {
+  "id": "dc-valores-ilocutivos-b2",
+  "find": "¿Que te casas cuándo?",
+  "replace": "¿Que cuándo me caso con quién?",
+  "why": "now a true especificativa, as keyed"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "carry meanings no learner can derive from the words alone: they have to be learned",
+  "replace": "carry meanings that are hard to guess from the words alone: they are best learned",
+  "why": "fuerte como un toro is transparent"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "the same animal in the \"estar\" structure communicates something different.",
+  "replace": "\"estar\" presents the behaviour as a state, and the animal alone carries the meaning, with no adjective.",
+  "why": "no same animal pair exists"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "El mismo animal puede significar cosas distintas con \"ser\" (cualidad permanente) que con \"estar\" (estado pasajero): no son intercambiables solo porque ambos usan animales.",
+  "replace": "La comparación con \"ser\" presenta una cualidad y la comparación con \"estar\" presenta un estado: no son intercambiables solo porque ambas usan animales.",
+  "why": "unsupported claim"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "En estas fechas la gente se vuelve loca comprando regalos.",
+  "replace": "Con los años mi tío se volvió muy desconfiado.",
+  "why": "example contradicted its own note: lasting change"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "At this time of year people go crazy buying presents.",
+  "replace": "Over the years my uncle became very distrustful.",
+  "why": "match"
+ },
+ {
+  "id": "dc-significados-interpretados-b2",
+  "find": "\"quedarse\" una inmovilización puntual.",
+  "replace": "\"quedarse\" el estado en que uno acaba (aquí, inmóvil por la sorpresa).",
+  "why": "quedarse marks a resulting state"
+ },
+ {
+  "id": "dc-deixis-personal-a2",
+  "find": "Possession instead of \"the\"",
+  "replace": "Possession without \"my\"",
+  "why": "heading was backwards"
+ },
+ {
+  "id": "dc-deixis-personal-a2",
+  "find": "Yo he hecho la cena.",
+  "replace": "Yo hice la cena.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-personal-a2",
+  "find": "___ he hecho la cena, no tú.",
+  "replace": "___ hice la cena, no tú.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-deixis-personal-a2",
+  "find": "Spanish uses no possessive with body parts:",
+  "replace": "Spanish normally uses no possessive with body parts:",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "a story set decades ago still say \"en aquellos años\".",
+  "replace": "a story set decades ago still say \"ahora\" or \"mañana\".",
+  "why": "aquellos points from now, not from inside"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "<i>fuera, detrás</i>",
+  "replace": "<i>afuera, atrás</i>",
+  "why": "LatAm adverbs"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "¡Quédate fuera!",
+  "replace": "¡Quédate afuera!",
+  "why": "LatAm afuera"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "¡Siéntate detrás, por favor!",
+  "replace": "¡Siéntate atrás, por favor!",
+  "why": "LatAm atrás"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "<i>En aquellos años yo todavía vivía con mis padres</i> (\"aquellos\" points from inside that remembered time, not from now).",
+  "replace": "<i>Era 1990 y ahora vivíamos lejos de mis padres</i> (\"ahora\" points from inside that remembered time, not from today).",
+  "why": "aquellos is anchored in the present"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "En aquellos años yo todavía vivía con mis padres.",
+  "replace": "Era 1990 y ahora vivíamos lejos de mis padres.",
+  "why": "true example"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "In those years I was still living with my parents.",
+  "replace": "It was 1990 and now we lived far from my parents.",
+  "why": "match"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "(<i>aquellos, entonces</i>)",
+  "replace": "(<i>ahora, aquí, mañana</i>)",
+  "why": "aquellos, entonces are anchored in today"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "\"En aquellos años yo vivía con mis padres.\" ¿Desde dónde se sitúa \"aquellos\"?",
+  "replace": "\"Era 1990 y ahora vivíamos solos.\" ¿Desde dónde se sitúa \"ahora\"?",
+  "why": "keyed answer was false for aquellos"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "(cataphoric: \"le\" comes before \"Luis\" is named) vs <i>Le doy el libro a Luis</i> (anaphoric order)",
+  "replace": "(anaphoric: \"le\" looks back to \"Luis\") vs <i>Le doy el libro a Luis</i> (cataphoric: \"le\" comes before \"Luis\" is named)",
+  "why": "terms reversed"
+ },
+ {
+  "id": "dc-deixis-b1",
+  "find": "is not optional decoration: dropping it in favor of a possessive (<i>preparo mi desayuno</i>) is grammatical but noticeably less natural in everyday Spanish for body parts, meals and personal routines.",
+  "replace": "is the everyday habit, but a possessive (<i>preparo mi desayuno</i>) is also correct with meals and belongings; with body parts the dative is the normal choice (<i>me lavo las manos</i>).",
+  "why": "preparo mi desayuno is natural in LatAm"
+ },
+ {
+  "id": "gr-articulo-definido-valores-b2",
+  "find": "turning an adjective, an adverb or even a whole question word into a noun phrase with nothing else needed.",
+  "replace": "turning an adjective or an adverb into a noun phrase, while \"el\" does the same for question words.",
+  "why": "question words take el"
+ },
+ {
+  "id": "gr-articulo-definido-valores-b2",
+  "find": "barely a difference:",
+  "replace": "little difference in definitions:",
+  "why": "not free elsewhere"
+ },
+ {
+  "id": "gr-articulo-definido-valores-b2",
+  "find": "The same trick works on a wh-word:",
+  "replace": "With <i>el</i>, a similar trick works on a question word:",
+  "why": "not lo"
+ },
+ {
+  "id": "gr-articulo-definido-valores-b2",
+  "find": "The accent and spacing both change once it becomes a noun.",
+  "replace": "The noun is one word and keeps the accent.",
+  "why": "accent does not change"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "lets it vanish for emphasis",
+  "replace": "lets that modifier vanish for emphasis",
+  "why": "it is the adjective that drops"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "A mass noun cannot take <i>un/una</i> alone (<i>*un agua</i> is wrong) but",
+  "replace": "A mass noun naming a substance does not take <i>un/una</i> alone (<i>un agua</i> only works as a serving) but",
+  "why": "un agua, por favor is correct"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "In an exclamation, the article can drop out entirely without losing its emphatic force: <i>¡Hacía un calor horrible!</i> and <i>¡Hacía calor horrible!</i> both work, the second slightly more elliptical/emphatic.",
+  "replace": "In an exclamation, the adjective can drop out and the article keeps the emphatic force: <i>¡Hacía un calor horrible!</i> and <i>¡Hacía un calor!</i> both work, the second left hanging for effect.",
+  "why": "hacía calor horrible is unnatural; the adjective drops"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "sounds wrong the way the underlying verb <i>descubrir</i> would with a strange object.",
+  "replace": "sounds wrong because the complement points to one specific event, so it needs <i>el</i>.",
+  "why": "explanation was empty"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "\"someone (whoever it turns out to be) who is from another country\".",
+  "replace": "\"one (whichever it turns out to be) who is from another country\".",
+  "why": "uno is one of a set"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "cannot take <i>un/una</i> without a restrictive modifier attached: the modifier",
+  "replace": "does not take <i>un/una</i> without a restrictive modifier, unless you mean a serving (<i>un agua, un café</i>): the modifier",
+  "why": "servings"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "Rephrase around the verb instead (<i>descubrir al culpable</i>).",
+  "replace": "Use <i>el descubrimiento del culpable</i> or the verb (<i>descubrir al culpable</i>).",
+  "why": "el is the direct fix"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "This is a different job from <i>alguien que</i>, which can refer to someone the speaker has in mind.",
+  "replace": "The mood does that job, not the pronoun: <i>alguien que sea</i> is just as hypothetical, while <i>uno que es</i> is a known person.",
+  "why": "alguien que + subj is hypothetical too"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "¿Cuál es correcta?",
+  "replace": "Hablando de la sustancia, no de un vaso o una botella, ¿cuál es correcta?",
+  "why": "bebí un agua is fine as a serving"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-b2",
+  "find": "(un, opcional pero típico)",
+  "replace": "(artículo)",
+  "why": "not optional with an adjective"
+ },
+ {
+  "id": "gr-nombres-escuetos-b2",
+  "find": "or fossilized combinations with semi-auxiliary verbs that behave almost like a single compound verb.",
+  "replace": "and as an object it survives in combinations with semi-auxiliary verbs that behave almost like a single verb.",
+  "why": "those nouns are objects, not subjects"
+ },
+ {
+  "id": "gr-nombres-escuetos-b2",
+  "find": "buscar piso",
+  "replace": "buscar apartamento",
+  "why": "piso is Spain"
+ },
+ {
+  "id": "gr-nombres-escuetos-b2",
+  "find": "Se necesita camarero.",
+  "replace": "Se necesita mesero.",
+  "why": "camarero is Spain"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "\"resistencia AL agua/AL calor\" always takes a preposition naming what is being withstood",
+  "replace": "\"resistencia AL agua/AL calor\" uses \"a\" to name what is being withstood",
+  "why": "not always present"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "<i>Resistencia</i> always specifies what is being resisted with <i>a</i>: <i>resistencia al agua, al calor, al peso</i>, never a bare \"resistencia\" with no object.",
+  "replace": "<i>Resistencia</i> names what is being resisted with <i>a</i>: <i>resistencia al agua, al calor, al peso</i>. On its own it just means general toughness.",
+  "why": "es muy resistente is fine"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "<i>Resistencia/resistente</i> almost always needs its object specified with <i>a</i>: a bare claim of resistance is incomplete information.",
+  "replace": "Name the object of <i>resistencia/resistente</i> with <i>a</i>, not <i>de</i>; with no object (<i>es muy resistente</i>) it means tough, hard-wearing.",
+  "why": "false"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "¿Qué preposición sigue siempre a \"resistencia/resistente\"?",
+  "replace": "¿Qué preposición introduce lo que se resiste tras \"resistencia/resistente\"?",
+  "why": "not always"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "¿Qué necesita siempre \"resistencia\" para estar completa?",
+  "replace": "¿Cómo se precisa a qué se refiere la \"resistencia\" de un material?",
+  "why": "not always needed"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "especificar a qué resiste, con \"a\"",
+  "replace": "con \"a\": resistencia al agua, al calor",
+  "why": "match"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "the glass",
+  "replace": "the crystal, fine glass",
+  "why": "LatAm cristal is crystal; glass is vidrio"
+ },
+ {
+  "id": "nt-consistencia-resistencia-b2",
+  "find": "Glass is beautiful but very fragile.",
+  "replace": "Crystal is beautiful but very fragile.",
+  "why": "LatAm"
+ },
+ {
+  "id": "nt-materia-b2",
+  "find": "not interchangeable, since a jacket is not \"contained\" and a shampoo is not \"manufactured with\" its ingredients in the same sense.",
+  "replace": "not usually interchangeable: a jacket is normally fabricada con or hecha de its fabric, while a shampoo contiene its ingredients.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-materia-b2",
+  "find": "Naming raw materials",
+  "replace": "Naming materials",
+  "why": "bronze, brick, cement are not raw"
+ },
+ {
+  "id": "nt-materia-b2",
+  "find": "The standard way to state a manufactured object's material(s):",
+  "replace": "The product-description way to state an object's material(s); everyday speech uses <i>estar hecho de</i>:",
+  "why": "hecho de is the everyday default"
+ },
+ {
+  "id": "nt-materia-b2",
+  "find": "Do not say <i>*la chaqueta contiene poliéster</i>: a manufactured solid object is <i>fabricado con</i>, not described as \"containing\" its material.",
+  "replace": "<i>La chaqueta contiene poliéster</i> only lists one fibre, as on a label; to say what it is made of, use <i>está fabricada con</i> or <i>está hecha de</i>.",
+  "why": "contiene poliéster is correct on labels"
+ },
+ {
+  "id": "nt-materia-b2",
+  "find": "¿Cuál es correcta para una prenda de ropa?",
+  "replace": "¿Cuál es la más natural para decir de qué es una prenda?",
+  "why": "both are grammatical"
+ },
+ {
+  "id": "nt-formas-figuras-b2",
+  "find": "el bajo",
+  "replace": "el dobladillo",
+  "why": "bajo for hem is Spain"
+ },
+ {
+  "id": "nt-formas-figuras-b2",
+  "find": "El bajo de la falda",
+  "replace": "El dobladillo de la falda",
+  "why": "bajo for hem is Spain"
+ },
+ {
+  "id": "nt-peso-b2",
+  "find": "Plain <i>pesar</i> is transitive (<i>pesar la maleta</i>, to weigh the suitcase);",
+  "replace": "Plain <i>pesar</i> can be transitive (<i>pesar la maleta</i>, to weigh the suitcase) or state a weight (<i>la maleta pesa mucho</i>);",
+  "why": "pesa 20 kilos"
+ },
+ {
+  "id": "nt-peso-b2",
+  "find": "<i>Pesar</i> without <i>se</i> always needs an object (you weigh something); with",
+  "replace": "<i>Pesar</i> without <i>se</i> means to weigh something or to have a weight (<i>pesa diez kilos</i>); with",
+  "why": "false always"
+ },
+ {
+  "id": "nt-peso-b2",
+  "find": "<i>Carga</i> is the load itself, not the act of loading: the act is <i>cargar</i> (or the noun <i>la carga</i> used differently in context, usually clear from what follows it).",
+  "replace": "<i>Carga</i> is usually the load itself, and the act of loading is <i>cargar</i>; the noun can also name the act, as in <i>zona de carga y descarga</i>.",
+  "why": "self contradictory"
+ },
+ {
+  "id": "nt-humedad-sequedad-b2",
+  "find": "(\"dry cleaning\") is the fixed phrase for any process done without water.",
+  "replace": "(\"dry cleaning\", also <i>lavado en seco</i>) uses <i>en seco</i> for a process done without water.",
+  "why": "any is an overclaim: frenar en seco"
+ },
+ {
+  "id": "nt-humedad-sequedad-b2",
+  "find": "<i>En seco</i> as a fixed phrase means \"without water/liquid\" as a method: do not read it literally as just \"dry\".",
+  "replace": "With cleaning, <i>en seco</i> means \"without water\" as a method; with <i>parar</i> or <i>frenar</i> it means \"dead, abruptly\": <i>frenó en seco</i>.",
+  "why": "second fixed meaning"
+ },
+ {
+  "id": "nt-humedad-sequedad-b2",
+  "find": "Hay que llevarlo a limpieza en seco.",
+  "replace": "Hay que mandarlo a lavar en seco.",
+  "why": "unnatural; LatAm lavar en seco"
+ },
+ {
+  "id": "nt-humedad-sequedad-b2",
+  "find": "It needs to go to the dry cleaner.",
+  "replace": "It needs to be dry-cleaned.",
+  "why": "match"
+ },
+ {
+  "id": "nt-humedad-sequedad-b2",
+  "find": "El agua se ___ con el calor. (evaporar)",
+  "replace": "El agua se ___ con el calor. (evaporar, presente)",
+  "why": "evaporó also fits"
+ },
+ {
+  "id": "nt-color-b2",
+  "find": "<i>en color</i> vs",
+  "replace": "<i>a color</i> (Spain: <i>en color</i>) vs",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "nt-color-b2",
+  "find": "para el salón",
+  "replace": "para la sala",
+  "why": "salón is Spain"
+ },
+ {
+  "id": "nt-color-b2",
+  "find": "Combina bien estos dos tonos.",
+  "replace": "Combinan bien estos dos tonos.",
+  "why": "agreement error for the given English"
+ },
+ {
+  "id": "nt-limpieza-b2",
+  "find": "limpiamos el piso en profundidad",
+  "replace": "limpiamos el apartamento en profundidad",
+  "why": "in Colombia el piso is the floor"
+ },
+ {
+  "id": "nt-visibilidad-vision-b2",
+  "find": "flags an unaided, quick look that might be wrong",
+  "replace": "means an unaided look, with the naked eye or at first glance",
+  "why": "naked eye facts are certain"
+ },
+ {
+  "id": "nt-visibilidad-vision-b2",
+  "find": "This phrase flags a judgment made quickly, without close inspection, and often implies it could be wrong:",
+  "replace": "This phrase marks a look with no instruments or close inspection. With <i>parece</i> it hints that the first impression could be wrong:",
+  "why": "not inherently doubtful"
+ },
+ {
+  "id": "nt-visibilidad-vision-b2",
+  "find": "<i>A simple vista</i> flags an UNVERIFIED first impression: using it to state a confirmed fact undersells your own certainty.",
+  "replace": "<i>A simple vista</i> is not always doubtful: <i>se ve a simple vista</i> means it is plainly visible to the naked eye, a confident claim.",
+  "why": "pitfall was false"
+ },
+ {
+  "id": "nt-visibilidad-vision-b2",
+  "find": "Está completamente ciego de nacimiento.",
+  "replace": "Es completamente ciego de nacimiento.",
+  "why": "ser ciego de nacimiento"
+ },
+ {
+  "id": "nt-audibilidad-audicion-b2",
+  "find": "en vídeo",
+  "replace": "en video",
+  "why": "Spain spelling"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "dirigirse a, empujar/tirar, a domicilio",
+  "replace": "dirigirse a, empujar/halar, a domicilio",
+  "why": "tirar is throw (and vulgar) in Colombia"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "empujar / tirar",
+  "replace": "empujar / halar",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "Empujar vs tirar",
+  "replace": "Empujar vs halar",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "vs <i>tirar</i> (pull).",
+  "replace": "vs <i>halar</i> (pull; Spain <i>tirar</i>, which in Colombia means to throw).",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "hay que tirar.",
+  "replace": "hay que halar.",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "<i>empujar/tirar</i> are",
+  "replace": "<i>empujar/halar</i> (Spain <i>tirar</i>) are",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "(empujar/tirar, el opuesto de abrir con tirar)",
+  "replace": "(lo contrario de halar)",
+  "why": "Colombia halar"
+ },
+ {
+  "id": "nt-orientacion-direccion-b2",
+  "find": "Nos guió por",
+  "replace": "Nos guio por",
+  "why": "spelling since 2010"
+ }
+]

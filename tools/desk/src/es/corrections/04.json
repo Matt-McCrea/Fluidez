@@ -1,0 +1,968 @@
+[
+ {
+  "id": "task-a2-gestion",
+  "find": "rellenar",
+  "replace": "llenar",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "<i>¿Dígame?</i> · say who",
+  "replace": "<i>¿Aló?</i> (Spain: <i>¿Dígame?</i>) · say who",
+  "why": "Spain opener taught as the default"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "I'm calling about the ad for the flat.",
+  "replace": "I'm calling about the ad for the flat. (Colombia: del apartamento)",
+  "why": "piso is Spain usage"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "¿Dígame?<br>Hola, buenos días. Llamo por el anuncio del piso.",
+  "replace": "¿Aló?<br>Hola, buenos días. Llamo por el anuncio del apartamento.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "¿Tiene el ticket?",
+  "replace": "¿Tiene la factura?",
+  "why": "Colombian word for the receipt"
+ },
+ {
+  "id": "fn-preguntar-estado-animo-a2",
+  "find": "Three near-identical ways to ask how someone is doing. The differences are so small that any one works almost everywhere, which itself is worth knowing: you rarely need to overthink this greeting.",
+  "replace": "Two near-identical ways to ask how someone is doing, either of which works almost everywhere, and a third question, ¿Estás bien?, with a different job: checking whether something is wrong.",
+  "why": "summary contradicted the lesson"
+ },
+ {
+  "id": "fn-preguntar-estado-animo-a2",
+  "find": "the standard sympathy line",
+  "replace": "sympathy; in Colombia also \"how embarrassing\", \"I'm so sorry\"",
+  "why": "Colombian meaning differs"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "Felicidades and enhorabuena are not fully interchangeable: felicidades marks a date (a birthday, a holiday), while enhorabuena marks an achievement someone earned.",
+  "replace": "Felicitaciones is the Latin American word for an achievement or good news. Felicidades marks a date (a birthday, a holiday) and also works for good news. Enhorabuena, for achievements, is mainly Spain.",
+  "why": "Spain usage as the default; felicidades also marks achievements"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "<i>Felicidades</i> marks an occasion on the calendar (a birthday, a holiday); <i>Enhorabuena</i> marks something someone achieved (passing an exam, a promotion, a new baby).",
+  "replace": "<i>Felicidades</i> marks an occasion (a birthday, a holiday) and also good news; <i>Felicitaciones</i> marks something achieved (an exam, a promotion, a new baby). Spain uses <i>Enhorabuena</i> for that.",
+  "why": "Spain usage as the default"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "Both take <b>por</b> + the thing: <i>Enhorabuena por el ascenso</i>",
+  "replace": "All take <b>por</b> + the thing: <i>Felicitaciones por el ascenso</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "<i>Enhorabuena por haber aprobado</i>",
+  "replace": "<i>Felicitaciones por haber aprobado</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "<i>Felicidades</i> and <i>felicitaciones</i> exist only in the plural: there is no <i>*felicidad</i> as a greeting",
+  "replace": "As greetings, <i>felicidades</i> and <i>felicitaciones</i> are always plural: there is no <i>*felicidad</i> as a greeting",
+  "why": "the noun felicitación exists"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "a date: a birthday, a holiday",
+  "replace": "a birthday or holiday, and good news too",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "marks an achievement: earned, not just a date",
+  "replace": "Spain's word for an achievement; Colombia says ¡Felicitaciones!",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "Saying <i>Felicidades</i> for someone's new job undersells it. That is an achievement, so <i>Enhorabuena</i> fits better.",
+  "replace": "<i>Enhorabuena</i> sounds Spanish from Spain. For someone's new job in Colombia say <i>¡Felicitaciones!</i>; <i>¡Felicidades!</i> is fine too.",
+  "why": "false: felicidades is fine for a job"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "He aprobado el examen.\n¡Enhorabuena!",
+  "replace": "Aprobé el examen.\n¡Felicitaciones!",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "¡Enhorabuena por el bebé!",
+  "replace": "¡Felicitaciones por el bebé!",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "A friend has been promoted at work. What do you say?",
+  "replace": "A friend in Spain has been promoted. Which word is kept there for achievements?",
+  "why": "Felicidades was also right"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "Word for congratulating an ACHIEVEMENT, not a date",
+  "replace": "Spain's word for an ACHIEVEMENT (Colombia: felicitaciones)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "take <i>gustaría</i>, <i>encantaría</i> and <i>apetecería</i> as set phrases here.",
+  "replace": "take <i>gustaría</i> and <i>encantaría</i> as set phrases here.",
+  "why": "apetecería is Spain usage"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "The verb follows what is wanted, while <i>te</i> never changes.",
+  "replace": "The verb follows what is wanted, while <i>te</i> shows who wants it.",
+  "why": "te does change with the person"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "<i>La verdad es que no me apetece mucho</i>",
+  "replace": "<i>La verdad es que no tengo muchas ganas</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "¿Os gustaría tener una casa más grande?",
+  "replace": "¿Les gustaría tener una casa más grande?",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "¿Te ___ tener una casa más grande?",
+  "replace": "¿Te ___ tener una casa más grande? (gustar)",
+  "why": "encantaría also fitted"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "<i>¡No me digas!</i> or <i>¡Qué fuerte!</i>",
+  "replace": "<i>¡No me digas!</i> or <i>¡No lo puedo creer!</i>",
+  "why": "qué fuerte is Spain usage"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "Me han dado el trabajo.<br>¡Enhorabuena! ¿Cuándo empiezas?</i>",
+  "replace": "Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "Me han dado el trabajo.\n¡Enhorabuena!",
+  "replace": "Me dieron el trabajo.\n¡Felicitaciones!",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "Congratulating someone on an achievement, one word",
+  "replace": "Spain's word for congratulating an achievement (Colombia: ¡Felicitaciones!)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "<p>Me han dado el trabajo.<br>¡Enhorabuena! ¿Cuándo empiezas?</p>",
+  "replace": "<p>Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?</p>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "He suspendido el examen.",
+  "replace": "Perdí el examen.",
+  "why": "suspender is Spain usage"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "Me han subido el sueldo",
+  "replace": "Me subieron el sueldo",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "Hombre, algo es algo.",
+  "replace": "Bueno, algo es algo.",
+  "why": "Spain filler"
+ },
+ {
+  "id": "gr-relativas-b1",
+  "find": "<i>El coche que compré es rojo</i>",
+  "replace": "<i>El carro que compré es rojo</i>",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-relativas-b1",
+  "find": "<i>Mi coche, que es rojo, está en el garaje</i>: the referent is already fully identified (<i>mi coche</i>)",
+  "replace": "<i>Mi carro, que es rojo, está en el garaje</i>: the referent is already fully identified (<i>mi carro</i>)",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-relativas-b1",
+  "find": "\"El coche que compré es rojo\" (sin comas)",
+  "replace": "\"El carro que compré es rojo\" (sin comas)",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-relativas-b1",
+  "find": "<i>Donde</i> replaces <i>que</i> for places.",
+  "replace": "<i>Donde</i> replaces <i>en que</i> for places: <i>la casa donde vivo</i>, but <i>la casa que compré</i>.",
+  "why": "que stays when the place is an object"
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "and <i>estar/ir de pie</i> (standing)",
+  "replace": "and <i>estar/ir de pie</i> (standing; <i>estar parado</i> in Latin America)",
+  "why": "LatAm parado missing"
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "using only one without the other leaves the distance half-stated.",
+  "replace": "one can be left out when that end is clear: <i>Desde aquí hay dos kilómetros</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "What two words does \"desde…hasta\" require?",
+  "replace": "What two points does \"desde…hasta\" name?",
+  "why": "the answer is points, not words"
+ },
+ {
+  "id": "gn-describir-lugar-a2",
+  "find": "mi piso anterior",
+  "replace": "mi apartamento anterior",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-describir-lugar-a2",
+  "find": "el dormitorio y el cuarto de estar.</i>",
+  "replace": "el dormitorio y la sala.</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-describir-lugar-a2",
+  "find": "el dormitorio y el cuarto de estar. En el cuarto de estar como",
+  "replace": "el dormitorio y la sala. En la sala como",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "to drop, to fall",
+  "replace": "to fall (se le cayó: you dropped it)",
+  "why": "caerse alone is to fall"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "Siete euros, por favor.",
+  "replace": "Siete mil pesos, por favor.",
+  "why": "Latin American setting"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "Seven euros, please.",
+  "replace": "Seven thousand pesos, please.",
+  "why": "matches"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "Oiga, se le ha caído esto.",
+  "replace": "Oiga, se le cayó esto.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "Dos cafés, por favor.\nMarchando.",
+  "replace": "Dos cafés, por favor.\nCon mucho gusto.",
+  "why": "Marchando is Spain usage"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "Two coffees, please.\nComing right up.",
+  "replace": "Two coffees, please.\nCertainly.",
+  "why": "matches"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "___, ¿sabe dónde está la estación?",
+  "replace": "___, ¿sabe dónde está la estación? (perdonar, usted)",
+  "why": "Disculpe, Oiga, Perdón also fitted"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "a cinco minutos andando",
+  "replace": "a cinco minutos caminando",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "two blocks away",
+  "replace": "two blocks away (Spain; a dos cuadras in Latin America)",
+  "why": "manzanas is Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "<i>A cinco minutos andando</i>, <i>a dos manzanas</i>",
+  "replace": "<i>A cinco minutos caminando</i>, <i>a dos cuadras</i> (Spain: <i>manzanas</i>)",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "in minutes far more than in metres.",
+  "replace": "in minutes or blocks far more than in metres.",
+  "why": "blocks are the Latin American measure"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "A diez minutos andando, a lo largo",
+  "replace": "A diez minutos caminando, a lo largo",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "in streets",
+  "replace": "in kilometres",
+  "why": "counting blocks is also usual"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "a diez minutos andando",
+  "replace": "a diez minutos caminando",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "unos diez minutos andando",
+  "replace": "unos diez minutos caminando",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "a dos manzanas, está el parque",
+  "replace": "a dos cuadras, está el parque",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "Merece la pena subir.",
+  "replace": "Vale la pena subir.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-expresar-planes-b1",
+  "find": "<i>Estoy pensando en cambiar de coche.</i>",
+  "replace": "<i>Estoy pensando en cambiar de carro.</i>",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "fn-expresar-planes-b1",
+  "find": "the plain preterite there would misleadingly suggest it happened.",
+  "replace": "the preterite <i>pensé quedarme</i> reports a thought you had, not a plan you were holding.",
+  "why": "pensé does not suggest it happened"
+ },
+ {
+  "id": "gr-modalidad-b1",
+  "find": "and, like a lo mejor, several of them can take EITHER mood",
+  "replace": "and, unlike a lo mejor, they can take EITHER mood when they come before the verb,",
+  "why": "a lo mejor takes only the indicative; after the verb only the indicative"
+ },
+ {
+  "id": "task-b1-planes",
+  "find": "Ir a is what you have decided; the simple future is prediction, and the same form, oddly, is how Spanish guesses about right now.",
+  "replace": "Ir a covers plans and, in everyday Latin American speech, most predictions; the simple future is for more careful predictions and promises, and it is also how Spanish guesses about right now.",
+  "why": "ir a also predicts; overclaim"
+ },
+ {
+  "id": "task-b1-planes",
+  "find": "Cuando ___ , te llamo. (llegar, yo)",
+  "replace": "Cuando ___ , te voy a llamar. (llegar, yo)",
+  "why": "habitual llego was also right"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-b1",
+  "find": "It is a GENERAL rule for any clause functioning as a subject or object: same subject → infinitive; different subject, with the right kind of trigger verb → que + subjunctive.",
+  "replace": "After verbs of wish, feeling and judgment: same subject → infinitive; different subject → que + subjunctive. Verbs of belief keep <i>que</i> + indicative: <i>Creo que tengo razón</i>.",
+  "why": "false for creer, saber, decir"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-b1",
+  "find": "Apply it to ANY clause acting as a subject or object, not only after <i>querer</i>.",
+  "replace": "Apply it after other verbs of wish, feeling and judgment, not only after <i>querer</i>.",
+  "why": "false for creer, saber, decir"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-b1",
+  "find": "When the subject of both clauses is the SAME, do you",
+  "replace": "After a wish or a feeling, when the subject of both clauses is the SAME, do you",
+  "why": "false for creer, saber"
+ },
+ {
+  "id": "task-b1-deseos",
+  "find": "con que llegues sobre las once me vale",
+  "replace": "con que llegues a eso de las once está bien",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-b1-deseos",
+  "find": "Quiero que veas el piso antes",
+  "replace": "Quiero que veas el apartamento antes",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-b1-deseos",
+  "find": "la furgoneta de tu hermano",
+  "replace": "la camioneta de tu hermano",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-b1-deseos",
+  "find": "Ojalá podamos acabar antes de comer y luego",
+  "replace": "Ojalá podamos terminar antes del almuerzo y luego",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-generos-escritos-a2",
+  "find": "No hace falta leer género por género.",
+  "replace": "No hace falta leerlo todo.",
+  "why": "género por género makes no sense here"
+ },
+ {
+  "id": "gn-generos-escritos-a2",
+  "find": "Se busca camarero con experiencia.",
+  "replace": "Se busca mesero con experiencia.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-generos-escritos-a2",
+  "find": "Añade la cebolla y ___ cinco minutos.",
+  "replace": "Añade la cebolla y ___ cinco minutos. (sofreír)",
+  "why": "fríe, espera also fitted"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "\"Hoy os voy a hablar de...\"",
+  "replace": "\"Hoy les voy a hablar de...\"",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "cierra: \"Y esto es todo lo que quería contaros.\"",
+  "replace": "cierra: \"Y esto es todo lo que quería contarles.\"",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "Hoy os voy a hablar de mi familia.",
+  "replace": "Hoy les voy a hablar de mi familia.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "And that's all I wanted to tell you.",
+  "replace": "And that's all I wanted to tell you. (contaros in Spain; contarles in Latin America)",
+  "why": "labels vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "Hoy os voy a ___ de mi ciudad.",
+  "replace": "Hoy les voy a ___ de mi ciudad.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "Hoy os voy a hablar de mi ciudad, Valencia.",
+  "replace": "Hoy les voy a hablar de mi ciudad, Valencia.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gn-presentacion-publica-a2",
+  "find": "contaros sobre mi ciudad",
+  "replace": "contarles sobre mi ciudad",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "Obligatory with leisure activities",
+  "replace": "Jugar al tenis, jugar tenis",
+  "why": "not obligatory in Latin America"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "Naming a sport or game as what you play always keeps the article: <i>Juego al tenis</i> (I play tennis), never <i>*Juego tenis</i>.",
+  "replace": "The full form of <i>jugar</i> with a sport or game is <i>a</i> + article: <i>Juego al tenis</i> (I play tennis). In Colombia and much of Latin America <i>Juego tenis</i> is just as normal.",
+  "why": "false: jugar tenis is standard in Latin America"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "Naming a sport/game after <i>jugar a</i> drops the article only informally in some regions: the neutral, taught form keeps it: <i>jugar al tenis</i>.",
+  "replace": "Either keep both words (<i>jugar al tenis</i>) or drop both (<i>jugar tenis</i>, Latin America): never <i>*jugar a tenis</i>.",
+  "why": "the short form is not merely informal"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "jugar takes a + the article before a sport. Which one?",
+  "replace": "The full form of jugar, with a + the article before a sport. Which one?",
+  "why": "both forms are right"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "Juego tenis.",
+  "replace": "Juego a tenis.",
+  "why": "Juego tenis is right in Latin America"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "Todo needs a determiner riding along with it (todos LOS días, never a bare \"todo días\"), while otro flatly refuses one, because otro already does the determiner's job by itself.",
+  "replace": "Todo usually needs a determiner riding along with it (todos LOS días, never a bare \"todo días\"), while otro refuses un, because it already means \"another\" by itself; the other is el otro.",
+  "why": "el otro, la otra are correct"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>Todo/toda/todos/todas</i> must combine with",
+  "replace": "In everyday Spanish <i>todo/toda/todos/todas</i> combine with",
+  "why": "toda persona is also correct"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "Otro: never takes an article",
+  "replace": "Otro: never after un",
+  "why": "el otro is correct"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>Otro</i> already carries the indefinite sense that <i>un</i> would add.",
+  "replace": "<i>Otro</i> already carries the sense of <i>un</i>. With the definite article it is fine: <i>el otro día</i>.",
+  "why": "el otro is correct"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "Never put an article before <i>otro</i>: this is",
+  "replace": "Never put <i>un</i> or <i>una</i> before <i>otro</i>: this is",
+  "why": "el otro is correct"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>Todo</i> before a countable noun needs",
+  "replace": "<i>Todos</i> before a noun needs",
+  "why": "todo + singular noun exists (todo estudiante)"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "Does \"otro\" ever take an article in Spanish?",
+  "replace": "Does \"otro\" ever take un in Spanish?",
+  "why": "el otro is correct"
+ },
+ {
+  "id": "task-a2-escribir",
+  "find": "esperando el segundo plato), aunque el camarero fue",
+  "replace": "esperando el plato fuerte), aunque el mesero fue",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gr-articulo-definido-valores-a2",
+  "find": "<i>El curso es interesante</i> can mean \"courses (in general) are interesting\" as much as \"the course is.\"",
+  "replace": "<i>El perro es un animal leal</i> means \"dogs (in general) are loyal\" rather than one dog.",
+  "why": "El curso es interesante is not read as generic"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "¿Tienes coche?",
+  "replace": "¿Tienes carro?",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "Once the noun has been named, <i>un/una</i> can carry",
+  "replace": "Once the noun has been named, <i>uno/una</i> can carry",
+  "why": "un cannot stand alone"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "Cuesta unos treinta euros.",
+  "replace": "Cuesta unos treinta mil pesos.",
+  "why": "Latin American setting"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "It costs around thirty euros.",
+  "replace": "It costs around thirty thousand pesos.",
+  "why": "matches"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "Me ha salido una mancha en la camisa.",
+  "replace": "Se me hizo una mancha en la camisa.",
+  "why": "salir una mancha is for skin; LatAm preterite"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "Cuesta ___ treinta euros. (around)",
+  "replace": "Cuesta ___ treinta mil pesos. (around: unos or unas)",
+  "why": "como, casi also fitted"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "Some verbs need a properly \"delimited\" subject and reject a fully bare noun there: <i>*Gente llegó tarde</i> sounds off",
+  "replace": "A bare noun rarely works as a subject in front of its verb: <i>*Gente llegó tarde</i> sounds off",
+  "why": "it is about position, not some verbs"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "can sound odd with certain verbs. Spanish",
+  "replace": "usually sounds odd. Spanish",
+  "why": "not limited to certain verbs"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "Spanish will not put a bare noun in front of the verb.",
+  "replace": "Spanish does not normally put a bare subject in front of the verb.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "No tengo ___ esta semana. (money, unspecified amount)",
+  "replace": "No tengo ___ esta semana. (money, the neutral word, not plata)",
+  "why": "plata was also right"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "needs no preposition between them: <i>mi hermano Juan</i>, <i>calle Alcalá</i>,",
+  "replace": "can go with no preposition between them: <i>mi hermano Juan</i>, <i>la calle Alcalá</i>,",
+  "why": "street names also take de"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "Apposition (a common noun + a proper name that identifies it) takes no linking preposition: <i>calle Alcalá</i>, not <i>*la calle de Alcalá</i> in this naming sense (that phrase with <i>de</i> would mean something else: a street connected to a person named Alcalá).",
+  "replace": "A person's name never takes <i>de</i> here: <i>mi hermano Juan</i>. Place names vary: <i>la calle Alcalá</i> and <i>la calle de Alcalá</i> are the same street, but always <i>la ciudad de Cali</i>.",
+  "why": "false: calle de Alcalá is its official name"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "Ese coche no es mío; el coche mío es el azul.",
+  "replace": "Ese carro no es mío; el carro mío es el azul.",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "Vive en ___ Goya. (calle: sin preposición)",
+  "replace": "Vive en la ___ Goya. (street)",
+  "why": "Vive en calle Goya lacks the article"
+ },
+ {
+  "id": "gr-articulo-anaforico-escuetos-b1",
+  "find": "<i>Cogió un libro y miró el índice</i>: <i>el índice</i> is definite because every book has one; the article points back to a PART of what was just introduced.",
+  "replace": "<i>Compró un libro y una revista. El libro era caro</i>: <i>el libro</i> is definite because it was just named; the article points back to it.",
+  "why": "índice was associative, not named before; cogió"
+ },
+ {
+  "id": "gr-articulo-anaforico-escuetos-b1",
+  "find": "El camarero fue encantador.",
+  "replace": "El mesero fue encantador.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gr-articulo-anaforico-escuetos-b1",
+  "find": "Compramos una casa; ___ jardín es enorme.",
+  "replace": "Compramos una casa; ___ jardín es enorme. (artículo)",
+  "why": "su was also right"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "Una vez, yo comí las semillas y tuve mucho dolor de estómago, nunca he comido semillas otra vez.</i>",
+  "replace": "Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i>",
+  "why": "unnatural Spanish, comma splice"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "Una vez, yo comí las semillas y tuve mucho dolor de estómago.</i>",
+  "replace": "Una vez comí las semillas y tuve mucho dolor de estómago.</i>",
+  "why": "needless yo"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "Una vez, yo comí las semillas y tuve mucho dolor de estómago, nunca he comido semillas otra vez. La gente",
+  "replace": "Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer. La gente",
+  "why": "unnatural Spanish, comma splice"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "zumo de tomate",
+  "replace": "jugo de tomate",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "Lo trajo Colón.</i>",
+  "replace": "Los españoles lo llevaron a Europa.</i>",
+  "why": "Columbus did not bring the tomato"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "Lo trajo Colón en sus viajes.",
+  "replace": "Los españoles lo llevaron a Europa en el siglo XVI.",
+  "why": "Columbus did not bring the tomato"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "Cuando era pequeña yo cogí un tomate con mucha fuerza...",
+  "replace": "Cuando era pequeña agarré un tomate con mucha fuerza...",
+  "why": "coger is avoided in much of Latin America"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "era zumo de tomate.</i>",
+  "replace": "era jugo de tomate.</i>",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "asado y en zumo.",
+  "replace": "asado y en jugo.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "si coges la bola roja con fuerza",
+  "replace": "si aprietas la bola roja con fuerza",
+  "why": "coger is avoided in much of Latin America"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "Cuando era pequeña yo cogí un tomate con mucha fuerza entre",
+  "replace": "Cuando era pequeña agarré un tomate con mucha fuerza entre",
+  "why": "coger is avoided in much of Latin America"
+ },
+ {
+  "id": "gn-describir-objeto-b1",
+  "find": "era zumo de tomate. Es una bola",
+  "replace": "era jugo de tomate. Es una bola",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "find": "\"Ana tiene un coche\"",
+  "replace": "\"Ana tiene un carro\"",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "find": "and typically take a direct object: <i>escribir una carta, trabajar</i>.",
+  "replace": "with a direct object (<i>escribir una carta</i>) or without one (<i>trabajar</i>).",
+  "why": "trabajar takes no direct object"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "Four new sentence types this level: a question offering a choice, an exclamation, an instruction dressed as a statement, a verb",
+  "replace": "Five sentence types this level: a question offering a choice, an exclamation, an instruction, a verb",
+  "why": "five are listed; a command is not a statement"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "Exhortativas: an instruction, not really a question",
+  "replace": "Exhortativas: an instruction",
+  "why": "questions are beside the point"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>Habla con él</i> looks like a plain statement in the imperative but functions as an instruction. This is the same form as a command, so tone of voice, not grammar, marks it apart from other declaratives.",
+  "replace": "<i>Habla con él</i> is a <i>tú</i> command: talk to him. The regular <i>tú</i> command has the same form as the present of <i>él/ella</i>, so out of context it could also mean she talks to him.",
+  "why": "wrong account: commands are not declaratives"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>Habla con él</i> is only recognizably an instruction from context and tone, so written text needs other cues (an exclamation mark, a preceding request) to signal it.",
+  "replace": "<i>Habla con él</i> can be talk to him or she talks to him. With usted there is no doubt: <i>Hable con él</i>.",
+  "why": "clearer and true"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "¿Vienes en tren o en coche?",
+  "replace": "¿Vienes en bus o en carro?",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "Are you coming by train or by car?",
+  "replace": "Are you coming by bus or by car?",
+  "why": "matches"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "El comienzo del curso ha sido difícil.",
+  "replace": "El comienzo del curso fue difícil.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "The start of the course has been hard.",
+  "replace": "The start of the course was hard.",
+  "why": "matches"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "¿Has visto mi bolso?",
+  "replace": "¿Viste mi bolso?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "¿Dónde has dejado las llaves?",
+  "replace": "¿Dónde dejaste las llaves?",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "fn-dar-opinion-b1",
+  "find": "is what triggers it, the same mechanism that turns dudo que into a fixed subjunctive trigger.",
+  "replace": "is what triggers it. Dudo que, by contrast, triggers it without any negative.",
+  "why": "dudo que is not negated, so not the same mechanism"
+ },
+ {
+  "id": "fn-dar-opinion-b1",
+  "find": "Pensamos que es mejor quedar mañana.",
+  "replace": "Pensamos que es mejor vernos mañana.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "Every expression of certainty here takes the indicative (está claro que es así, no dudo que lo hará)",
+  "replace": "Expressions of certainty take the indicative (está claro que es así, no dudo que lo hará)",
+  "why": "negated ones do not"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "<i>(No) es cierto/verdad que...</i>",
+  "replace": "<i>Es cierto/verdad que...</i>",
+  "why": "the negated form takes the subjunctive"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "a strong affirmation through the negative of doubt itself.",
+  "replace": "a strong affirmation through the negative of doubt itself, usually with the indicative.",
+  "why": "the subjunctive is also possible"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "Every one of these takes the INDICATIVE after <i>que</i>, because certainty presents its content as fact.",
+  "replace": "In the affirmative these take the INDICATIVE after <i>que</i>. Negate them and the subjunctive follows: <i>No es verdad que sea así</i>.",
+  "why": "contradicted the lesson's own example"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "Every certainty expression here takes the INDICATIVE",
+  "replace": "Every affirmative certainty expression here takes the INDICATIVE",
+  "why": "negated ones take the subjunctive"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "<i>*seguro de que que...</i>",
+  "replace": "<i>*Seguro de que vuelve</i>",
+  "why": "garbled form"
+ },
+ {
+  "id": "fn-certeza-evidencia-b1",
+  "find": "What mood follows every certainty expression in this lesson?",
+  "replace": "What mood follows an affirmative certainty expression?",
+  "why": "negated ones take the subjunctive"
+ },
+ {
+  "id": "gr-ser-impersonal-b1",
+  "find": "both modify the plain <i>ser/estar</i> pattern with a preposition.",
+  "replace": "both mark something temporary with a preposition: compare <i>es camarero</i>, his profession (<i>mesero</i> in Colombia).",
+  "why": "trabajar de is not a ser/estar pattern; camarero unlabelled"
+ },
+ {
+  "id": "gr-ser-impersonal-b1",
+  "find": "De joven trabajó de camarero varios veranos.",
+  "replace": "De joven trabajó de mesero varios veranos.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gr-ser-impersonal-b1",
+  "find": "Trabaja ___ camarero los veranos. (as, eventual profession)",
+  "replace": "Trabaja ___ mesero los veranos. (as: not como)",
+  "why": "como was also right; camarero"
+ },
+ {
+  "id": "fn-estoy-de-acuerdo-b1",
+  "find": "the same con/en split that runs through the whole family of agreement expressions, and mixing them up is the single most common preposition slip at this level.",
+  "replace": "a con/en split worth learning early, though <i>con que</i> + clause is also heard.",
+  "why": "unsupported claims; con que is accepted"
+ },
+ {
+  "id": "fn-estoy-de-acuerdo-b1",
+  "find": "Never say <i>*de acuerdo a</i>: that preposition is a calque from English, not standard Spanish.",
+  "replace": "For agreeing, do not use <i>*de acuerdo a</i>: <i>de acuerdo a la ley</i> means according to the law.",
+  "why": "false: de acuerdo a is standard for according to"
+ },
+ {
+  "id": "fn-estoy-de-acuerdo-b1",
+  "find": "Estoy de acuerdo con vosotros en casi todo.",
+  "replace": "Estoy de acuerdo con ustedes en casi todo.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-estoy-de-acuerdo-b1",
+  "find": "Estoy de acuerdo ___ ti. (contigo)",
+  "replace": "Estoy de acuerdo ___ Ana. (una persona)",
+  "why": "the key made con ti, which is wrong"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "while a lo mejor, seguramente, seguro que and posiblemente keep the indicative, and",
+  "replace": "while a lo mejor and seguro que keep the indicative, seguramente and posiblemente allow either, and",
+  "why": "posiblemente and seguramente take both moods"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "The indicative camp: a lo mejor, seguramente, seguro que, posiblemente",
+  "replace": "No subjunctive required: a lo mejor, seguramente, seguro que, posiblemente",
+  "why": "posiblemente takes both moods"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "Despite meaning something close to \"maybe\" or \"probably\", these keep the indicative:",
+  "replace": "<i>A lo mejor</i> and <i>seguro que</i> take only the indicative; <i>seguramente</i> and <i>posiblemente</i> can take it too, or the subjunctive:",
+  "why": "posiblemente takes both moods"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "<i>a lo mejor</i>, <i>seguramente</i> and <i>seguro que</i> take the indicative despite",
+  "replace": "<i>a lo mejor</i> and <i>seguro que</i> take the indicative, and <i>seguramente</i> usually does, despite",
+  "why": "seguramente also takes the subjunctive"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "Adding one on top (<i>*a lo mejor estará</i>) is redundant, though heard colloquially.",
+  "replace": "Adding one on top (<i>a lo mejor estará</i>) is redundant but correct.",
+  "why": "not ungrammatical"
+ },
+ {
+  "id": "fn-posibilidad-b1",
+  "find": "a lo mejor + indicativo, the exception",
+  "replace": "a lo mejor + indicativo, always",
+  "why": "seguro que does the same, so not the exception"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-b1",
+  "find": "(subjunctive: a clause, not a simple fact).",
+  "replace": "(subjunctive: the <i>que</i> clause is being judged).",
+  "why": "facts being judged also take the subjunctive"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-b1",
+  "find": "¡Qué mal lo has hecho!",
+  "replace": "¡Qué mal lo hiciste!",
+  "why": "LatAm preterite, as in the section"
+ },
+ {
+  "id": "fn-aprobacion-desaprobacion-b1",
+  "find": "¡Qué bien que por fin lo hayáis conseguido!",
+  "replace": "¡Qué bien que por fin lo hayan conseguido!",
+  "why": "vosotros as default"
+ }
+]

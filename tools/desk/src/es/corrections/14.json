@@ -1,0 +1,722 @@
+[
+ {
+  "id": "nt-duracion-transcurso-c1",
+  "find": "<i>Estancia</i> es el tiempo que se pasa en un lugar.",
+  "replace": "<i>Estancia</i> (en América, sobre todo <i>estadía</i>) es el tiempo que se pasa en un lugar.",
+  "why": "Spain word as default"
+ },
+ {
+  "id": "nt-duracion-transcurso-c1",
+  "find": "<i>En un tiempo medio/récord</i> especifica",
+  "replace": "<i>En un tiempo medio</i> (en América, <i>promedio</i>) o <i>récord</i> especifica",
+  "why": "American form missing"
+ },
+ {
+  "id": "nt-frecuencia-c1",
+  "find": "<i>Bimensual, trimestral, cuatrimestral, semestral</i> especifican",
+  "replace": "<i>Bimensual</i> (dos veces al mes, frente a <i>bimestral</i>, cada dos meses), <i>trimestral, cuatrimestral, semestral</i> especifican",
+  "why": "bimensual in the series misreads as every two months"
+ },
+ {
+  "id": "nt-frecuencia-c1",
+  "find": "___ vamos a la ópera, solo un par de veces al año.",
+  "replace": "___ vez vamos a la ópera, solo un par de veces al año.",
+  "why": "keyed Rara gave the impossible Rara vamos"
+ },
+ {
+  "id": "nt-inicio-c1",
+  "find": "id andando, que ya os alcanzo",
+  "replace": "vayan andando, que ya los alcanzo",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "nt-inicio-c1",
+  "find": "<i>¡Anda!</i> y <i>¡Adelante!</i> son",
+  "replace": "<i>¡Anda!</i> (en Colombia, más bien <i>¡dale!</i>) y <i>¡Adelante!</i> son",
+  "why": "Spain leaning exclamation"
+ },
+ {
+  "id": "nt-inicio-c1",
+  "find": "se reservan para inicios bruscos y de cierta gravedad (crisis, escándalos, conflictos), no se usan para inicios tranquilos o planificados.",
+  "replace": "describen inicios bruscos, casi siempre graves (crisis, escándalos, conflictos; pero también \"estallar en aplausos\"), no inicios tranquilos o planificados.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-finalizacion-c1",
+  "find": "<i>fecha de caducidad</i>",
+  "replace": "<i>fecha de caducidad</i> (en América, <i>de vencimiento</i>)",
+  "why": "Spain label as default"
+ },
+ {
+  "id": "nt-finalizacion-c1",
+  "find": "\"Caducar\" se aplica a la pérdida de validez tras una fecha (documentos, productos, medicamentos), no es sinónimo de \"vencer\", que se aplica más a plazos y compromisos financieros.",
+  "replace": "\"Caducar\" se aplica a la pérdida de validez tras una fecha (documentos, productos); \"vencer\", a plazos y deudas. Pero en Colombia lo normal es que también los productos y documentos se venzan.",
+  "why": "false for America, where productos se vencen"
+ },
+ {
+  "id": "nt-finalizacion-c1",
+  "find": "Este yogur ya ha caducado, no lo comas.",
+  "replace": "Este yogur ya caducó, no te lo comas.",
+  "why": "American preterite"
+ },
+ {
+  "id": "nt-proporcion-c1",
+  "find": "(un pago periódico proporcional)",
+  "replace": "(una parte que se paga periódicamente)",
+  "why": "a cuota need not be proportional"
+ },
+ {
+  "id": "nt-proporcion-c1",
+  "find": "<i>un décimo de lotería</i> (una parte específica de un billete)",
+  "replace": "<i>un décimo de lotería</i> (en España, una parte específica de un billete)",
+  "why": "Spain only"
+ },
+ {
+  "id": "nt-proporcion-c1",
+  "find": "Dos de cada tres estudiantes aprobó el examen.",
+  "replace": "Dos de cada tres estudiantes aprobaron el examen.",
+  "why": "plural subject needs plural verb"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "to round up",
+  "replace": "to estimate on the high side",
+  "why": "it is an estimate, not rounding"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "to round down",
+  "replace": "to estimate on the low side",
+  "why": "same"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "Rounding up, we'd be about a hundred people.",
+  "replace": "At a high estimate, we'd be about a hundred people.",
+  "why": "same"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "<i>Calcular por lo alto</i> es redondear hacia un número mayor del real; <i>calcular por lo bajo</i>, hacia uno menor:",
+  "replace": "<i>Calcular por lo alto</i> es estimar hacia la cifra mayor probable; <i>calcular por lo bajo</i>, hacia la menor:",
+  "why": "the real number is unknown; not rounding"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "útil quando se prefiere",
+  "replace": "útil cuando se prefiere",
+  "why": "typo"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "El presupuesto se calculó por lo bajo, para no llevarnos sorpresas.",
+  "replace": "El presupuesto se calculó por lo alto, para no llevarnos sorpresas.",
+  "why": "a low estimate would cause surprises"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "The budget was estimated conservatively, to avoid surprises.",
+  "replace": "The budget was estimated on the high side, to avoid surprises.",
+  "why": "same"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "del coste total.",
+  "replace": "del costo total.",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "del coste, sin poder",
+  "replace": "del costo, sin poder",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "redondear hacia un número mayor del real, frente a redondear hacia uno menor",
+  "replace": "estimar hacia la cifra mayor probable, frente a estimar hacia la menor",
+  "why": "not rounding"
+ },
+ {
+  "id": "nt-cantidad-numerica-c1",
+  "find": "Es una estimación redondeada hacia un número mayor",
+  "replace": "Es una estimación hacia la cifra mayor probable",
+  "why": "not rounding"
+ },
+ {
+  "id": "nt-cantidad-relativa-c1",
+  "find": "Ese coche le costó una millonada.",
+  "replace": "Ese carro le costó una millonada.",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "to plummet",
+  "replace": "to plummet (Spain; en picada in America)",
+  "why": "picado is Spain only"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "o \"caiga en picado\".",
+  "replace": "o \"caiga en picada\".",
+  "why": "picado is Spain only"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "y <i>caer en picado</i> (bajada brusca y fuerte)",
+  "replace": "y <i>caer en picada</i> (bajada brusca y fuerte; en España, <i>en picado</i>)",
+  "why": "same"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "Las ventas cayeron en picado el último",
+  "replace": "Las ventas cayeron en picada el último",
+  "why": "same"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "\"Dispararse\" y \"caer en picado\" describen",
+  "replace": "\"Dispararse\" y \"caer en picada\" describen",
+  "why": "same"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "(bajada brusca)",
+  "replace": "(bajada brusca; la forma de España, con o final)",
+  "why": "picada is the American answer"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "<i>dispararse los costes</i>",
+  "replace": "<i>dispararse los costos</i>",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "El paro experimentó un descenso",
+  "replace": "El desempleo experimentó un descenso",
+  "why": "paro is Spain; in Colombia a strike"
+ },
+ {
+  "id": "nt-aumento-disminucion-c1",
+  "find": "Su interés por la música fue creciente con los años.",
+  "replace": "Su interés por la música fue creciendo con los años.",
+  "why": "unnatural"
+ },
+ {
+  "id": "nt-grado-c1",
+  "find": "(\"¡lo que nos hemos reído!\")",
+  "replace": "(\"¡lo que nos reímos!\")",
+  "why": "Spain perfect"
+ },
+ {
+  "id": "nt-grado-c1",
+  "find": "<i>¡lo que nos hemos reído!</i>",
+  "replace": "<i>¡lo que nos reímos!</i>",
+  "why": "Spain perfect"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "in the first days of the month",
+  "replace": "in the first days of the month (Spain; a principios de in America)",
+  "why": "Spain usage as default"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "towards the end of the month",
+  "replace": "towards the end of the month (Spain; a fines de in America)",
+  "why": "Spain usage as default"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "sitúa algo al principio o al final de un periodo: <i>estamos a primeros de mes y ya no tengo un duro</i>.",
+  "replace": "(en América, <i>a principios/a fines</i>) sitúa algo al principio o al final de un periodo: <i>estamos a primeros de mes y ya no tengo un peso</i>.",
+  "why": "Spain usage; duro is Spain slang"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "<i>Entre horas</i> describe algo que ocurre",
+  "replace": "<i>Entre horas</i> (en América, <i>entre comidas</i>) describe algo que ocurre",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "(principio del periodo)",
+  "replace": "(principio del periodo; la forma de España, no \"principios\")",
+  "why": "a principios equally right"
+ },
+ {
+  "id": "nt-referencias-generales-c1",
+  "find": "The clock showed it was almost midnight.",
+  "replace": "The clock showed it was almost twelve.",
+  "why": "las doce may be noon"
+ },
+ {
+  "id": "nt-existencia-inexistencia-c1",
+  "find": "Ese rumor no tiene ni pizca de existencia real.",
+  "replace": "Ese rumor no tiene ni pizca de verdad.",
+  "why": "unnatural"
+ },
+ {
+  "id": "nt-existencia-inexistencia-c1",
+  "find": "That rumor has no basis in reality whatsoever.",
+  "replace": "There isn't a shred of truth in that rumor.",
+  "why": "matches"
+ },
+ {
+  "id": "nt-presencia-ausencia-c1",
+  "find": "to be packed with",
+  "replace": "to be packed with (Spain)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-presencia-ausencia-c1",
+  "find": "<i>el estadio estaba hasta arriba</i>.",
+  "replace": "<i>el estadio estaba hasta arriba</i> (en Colombia, <i>a reventar</i>).",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-disponibilidad-c1",
+  "find": "\"Carecer de\" exige un sustantivo abstracto o necesario (educación, recursos), y no se usa con la misma naturalidad para objetos concretos disponibles simplemente \"no tener\".",
+  "replace": "\"Carecer de\" va sobre todo con sustantivos que nombran algo necesario (educación, recursos); para objetos concretos del día a día lo natural es simplemente \"no tener\".",
+  "why": "overclaim and garbled sentence"
+ },
+ {
+  "id": "nt-acontecimiento-c1",
+  "find": "quite an ordyssey",
+  "replace": "quite an odyssey",
+  "why": "typo"
+ },
+ {
+  "id": "nt-certeza-incertidumbre-c1",
+  "find": "hasta la afirmación que \"no cabe la menor duda\":",
+  "replace": "hasta la afirmación de la que \"no cabe la menor duda\":",
+  "why": "missing de la"
+ },
+ {
+  "id": "nt-realidad-ficcion-c1",
+  "find": "\"En apariencia\" no es un simple sinónimo de \"aparentemente\" sin más matiz: introduce explícitamente la posibilidad de que la realidad sea distinta.",
+  "replace": "\"En apariencia\", como suele hacer también \"aparentemente\", deja abierta la posibilidad de que la realidad sea distinta: no afirma que las cosas sean así.",
+  "why": "false contrast"
+ },
+ {
+  "id": "nt-necesidad-obligacion-c1",
+  "find": "<i>preciso</i> (necesario, en registro más formal), <i>oportuno, indispensable, vital</i> (necesidad creciente, hasta lo absolutamente esencial).",
+  "replace": "<i>oportuno</i> (conveniente, no obligatorio), <i>preciso</i> (necesario, en registro formal), <i>indispensable, vital</i> (hasta lo absolutamente esencial).",
+  "why": "oportuno is weaker than preciso"
+ },
+ {
+  "id": "nt-atractivo-calidad-c1",
+  "find": "<i>Satisfactorio, pasable</i> son valoraciones intermedias, apenas aceptables.",
+  "replace": "<i>Satisfactorio</i> es una valoración positiva sin más brillo; <i>pasable</i>, apenas aceptable.",
+  "why": "satisfactorio is not barely acceptable"
+ },
+ {
+  "id": "nt-interes-c1",
+  "find": "Me aburrí tanto que me moría de aburrimiento.",
+  "replace": "La charla fue tan larga que me moría de aburrimiento.",
+  "why": "tautology"
+ },
+ {
+  "id": "nt-interes-c1",
+  "find": "I got so bored I was dying of boredom.",
+  "replace": "The talk was so long that I was dying of boredom.",
+  "why": "tautology"
+ },
+ {
+  "id": "nt-importancia-c1",
+  "find": "Esta locución coloquial expresa desinterés absoluto",
+  "replace": "Esta locución coloquial, sobre todo de España (en América, <i>un comino</i> o <i>un pepino</i>), expresa desinterés absoluto",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-importancia-c1",
+  "find": "not to give a damn",
+  "replace": "not to give a damn (un comino in America)",
+  "why": "same"
+ },
+ {
+  "id": "nt-importancia-c1",
+  "find": "Este dato es primario para entender",
+  "replace": "Este dato es primordial para entender",
+  "why": "primario para is a calque"
+ },
+ {
+  "id": "nt-importancia-c1",
+  "find": "This piece of data is primary to understanding",
+  "replace": "This piece of data is essential to understanding",
+  "why": "same"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "to keep up appearances",
+  "replace": "to observe the proprieties",
+  "why": "that is guardar las apariencias"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "un enfado desproporcionado</i>",
+  "replace": "un enojo desproporcionado</i>",
+  "why": "American enojo"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "pese a estar muy enfadado.",
+  "replace": "pese a estar muy enojado.",
+  "why": "American enojado"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "Su enfado fue completamente",
+  "replace": "Su enojo fue completamente",
+  "why": "American enojo"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "<i>(Contra)indicado para</i> es el vocabulario técnico, especialmente médico, de recomendación o desaconsejo:",
+  "replace": "<i>Indicado para</i> es recomendable; <i>contraindicado para</i> es vocabulario técnico, sobre todo médico, para desaconsejar:",
+  "why": "indicado para is everyday Spanish"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "\"(Contra)indicado para\" es vocabulario técnico, sobre todo médico: usarlo fuera de ese contexto (por ejemplo, para gustos personales) suena forzado.",
+  "replace": "\"Contraindicado para\" es vocabulario técnico, sobre todo médico: fuera de ese contexto suena forzado. \"Indicado para\", en cambio, es de uso general (la persona indicada para el puesto).",
+  "why": "same"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "¿En qué contexto es más habitual \"(contra)indicado para\"?",
+  "replace": "¿En qué contexto es más habitual \"contraindicado para\"?",
+  "why": "same"
+ },
+ {
+  "id": "nt-adecuacion-c1",
+  "find": "Se enfadó abiertamente",
+  "replace": "Se enojó abiertamente",
+  "why": "American enojarse"
+ },
+ {
+  "id": "nt-aceptabilidad-c1",
+  "find": "\"Barbaridad\" no describe simplemente algo grande o intenso: implica un juicio fuerte de indignación ante algo considerado excesivo o injusto.",
+  "replace": "\"Ser una barbaridad\" implica un juicio fuerte de indignación ante algo excesivo o injusto. Es distinto de \"una barbaridad (de)\", que solo significa muchísimo.",
+  "why": "false: it can simply mean a huge amount"
+ },
+ {
+  "id": "nt-aceptabilidad-c1",
+  "find": "un disparate es apenas aceptable, casi ilógico o absurdo",
+  "replace": "un disparate es algo absurdo, que no se puede aceptar",
+  "why": "wrong answer"
+ },
+ {
+  "id": "nt-conformidad-c1",
+  "find": "\"El sí\"/\"el no\" como sustantivos requieren el artículo determinado; sin él, pierden ese uso nominal y vuelven a ser simples adverbios de afirmación/negación.",
+  "replace": "\"El sí\"/\"el no\" como sustantivos suelen llevar determinante (\"el sí\", \"un no rotundo\"); sin él, normalmente son simples adverbios de afirmación/negación.",
+  "why": "false: un no rotundo"
+ },
+ {
+  "id": "nt-conformidad-c1",
+  "find": "con el móvil en clase.",
+  "replace": "con el celular en clase.",
+  "why": "móvil is Spain"
+ },
+ {
+  "id": "nt-correccion-c1",
+  "find": "Reconoció el error nada más darse cuenta.",
+  "replace": "Reconoció el error apenas se dio cuenta.",
+  "why": "nada más + infinitive is Spain"
+ },
+ {
+  "id": "nt-correccion-c1",
+  "find": "reparar arregla defectos físicos.",
+  "replace": "reparar arregla defectos físicos o, en sentido figurado, daños y ofensas.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-correccion-c1",
+  "find": "El detallista revisor no dejó pasar",
+  "replace": "El revisor, muy detallista, no dejó pasar",
+  "why": "unnatural adjective order"
+ },
+ {
+  "id": "nt-generalidad-especificidad-c1",
+  "find": "(dirigir la atención hacia un aspecto concreto)",
+  "replace": "(dirigir la atención; de \"centro\")",
+  "why": "enfoca, concentra equally right"
+ },
+ {
+  "id": "nt-evaluacion-general-c1",
+  "find": "<i>pasable, notable, sobresaliente</i>, y en el grado máximo, <i>satisfactorio, extraordinario, óptimo, insuperable, admirable, recomendable, brillante</i>.",
+  "replace": "<i>pasable, satisfactorio, notable, sobresaliente</i>, y en el grado máximo, <i>extraordinario, óptimo, insuperable</i>. También elogian <i>admirable, recomendable, brillante</i>.",
+  "why": "satisfactorio and recomendable are not the maximum"
+ },
+ {
+  "id": "nt-evaluacion-general-c1",
+  "find": "y del fracaso leve (\"lamentable\") al desastre absoluto",
+  "replace": "y de lo que da pena (\"lamentable\") al desastre absoluto",
+  "why": "lamentable is not mild"
+ },
+ {
+  "id": "nt-evaluacion-general-c1",
+  "find": "(desastre extremo)",
+  "replace": "(desastre extremo; de \"catástrofe\")",
+  "why": "desastroso, pésimo also fit"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "de \"estar tirado\" a \"precio de coste\"",
+  "replace": "de \"estar tirado\" a \"precio de costo\"",
+  "why": "coste is Spain"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "idiomatically: estar tirado, precio de coste",
+  "replace": "idiomatically: estar tirado, precio de costo",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "(simbólico, módico, de coste, de fábrica)",
+  "replace": "(simbólico, módico, de costo, de fábrica)",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "a precio de coste",
+  "replace": "a precio de costo",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "Sustantivos de coste",
+  "replace": "Sustantivos de costo",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "<i>Importe, coste, tarifa, tasa</i>",
+  "replace": "<i>Importe, costo, tarifa, tasa</i>",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "es asumir económicamente un coste.",
+  "replace": "es asumir económicamente un costo.",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "<i>A precio de coste/de fábrica</i> describe",
+  "replace": "<i>A precio de costo/de fábrica</i> describe",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "El coste total del proyecto",
+  "replace": "El costo total del proyecto",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "¿Qué diferencia hay entre \"importe/coste\" y \"valor\"?",
+  "replace": "¿Qué diferencia hay entre \"importe/costo\" y \"valor\"?",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "importe/coste es la cifra",
+  "replace": "importe/costo es la cifra",
+  "why": "same"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "<i>el retrato fue valorado en 5.000</i>",
+  "replace": "<i>el retrato fue valorado en 5.000 dólares</i>",
+  "why": "currency missing"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "<i>Estar tirado (de precio)</i> es una hipérbole coloquial para algo muy barato.",
+  "replace": "<i>Estar tirado (de precio)</i> es una hipérbole coloquial para algo muy barato, propia de España (en Colombia, <i>estar regalado</i>).",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "Ese piso está tirado",
+  "replace": "Ese apartamento está tirado",
+  "why": "piso is Spain"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "Ese piso está ___",
+  "replace": "Ese apartamento está ___",
+  "why": "piso is Spain"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "el precio del coche de segunda mano.",
+  "replace": "el precio del carro de segunda mano.",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "en el mercadillo.",
+  "replace": "en el mercado de las pulgas.",
+  "why": "mercadillo is Spain"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "simbólico de un euro.",
+  "replace": "simbólico de mil pesos.",
+  "why": "Colombian setting"
+ },
+ {
+  "id": "nt-valor-precio-c1",
+  "find": "symbolic price of one euro.",
+  "replace": "symbolic price of a thousand pesos.",
+  "why": "same"
+ },
+ {
+  "id": "nt-exito-logro-c1",
+  "find": "<i>Aprobar/vencer/ganar por los pelos</i> es lograr",
+  "replace": "<i>Aprobar/vencer/ganar por los pelos</i> (en América también <i>por un pelo</i>) es lograr",
+  "why": "American form missing"
+ },
+ {
+  "id": "nt-exito-logro-c1",
+  "find": "\"Rival\" y \"adversario\" tienen un matiz más personal que \"competidor\", no son intercambiables en contextos puramente deportivos o comerciales neutros.",
+  "replace": "\"Rival\" y \"adversario\" pueden tener un matiz más personal que \"competidor\", aunque en el deporte los tres se usan con normalidad.",
+  "why": "false: rival and adversario are standard in sport"
+ },
+ {
+  "id": "nt-exito-logro-c1",
+  "find": "rival/adversario tienen un matiz más personal; competidor es más neutro, propio de contextos formales",
+  "replace": "rival/adversario pueden tener un matiz más personal; competidor es más neutro, típico del comercio",
+  "why": "same"
+ },
+ {
+  "id": "nt-utilidad-uso-c1",
+  "find": "explotar un recurso hasta agotarlo, malgastar",
+  "replace": "explotar un recurso hasta agotarlo (aunque explotar también puede ser neutro: sacarle partido), malgastar",
+  "why": "explotar is not inherently negative"
+ },
+ {
+  "id": "nt-utilidad-uso-c1",
+  "find": "Prescindieron del coche",
+  "replace": "Prescindieron del carro",
+  "why": "Colombian carro"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "to be all thumbs",
+  "replace": "to be all thumbs (Spain)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "to be handy",
+  "replace": "to be handy (Spain)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "\"un hacha\" para lo intelectual",
+  "replace": "\"un hacha\" para cualquier destreza",
+  "why": "hacha is not limited to intellect"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "<i>Ser un manitas</i> (hábil con las manos) frente a <i>un manazas</i> (torpe, todo lo contrario).",
+  "replace": "Son propias sobre todo de España (en Colombia, <i>ser un duro</i>). <i>Ser un manitas</i> (hábil con las manos) frente a <i>un manazas</i> (torpe, todo lo contrario).",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "no confundir uno con otro cambia completamente el sentido.",
+  "replace": "confundir uno con otro cambia completamente el sentido.",
+  "why": "stray no reversed the sense"
+ },
+ {
+  "id": "nt-capacidad-competencia-c1",
+  "find": "(extraordinariamente hábil, coloquial)",
+  "replace": "(extraordinariamente hábil, coloquial; nombre de una herramienta)",
+  "why": "as, genio, duro also fit"
+ },
+ {
+  "id": "fn-habilidad-c1",
+  "find": "expresar habilidad at C1: from soy un hacha to soy patoso para...",
+  "replace": "express ability at C1: from soy un hacha to soy patoso para...",
+  "why": "mixed language"
+ },
+ {
+  "id": "fn-habilidad-c1",
+  "find": "I'm clumsy at…",
+  "replace": "I'm clumsy at… (Spain; torpe in America)",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-habilidad-c1",
+  "find": "Esta expresión es el reverso exacto de la habilidad",
+  "replace": "Esta expresión, propia de España (en América, <i>torpe para</i>), es el reverso exacto de la habilidad",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "fn-habilidad-c1",
+  "find": "son comparaciones muy vivas para una habilidad sobresaliente:",
+  "replace": "son comparaciones muy vivas, sobre todo de España (en Colombia, <i>soy un duro</i>), para una habilidad sobresaliente:",
+  "why": "Spain usage unlabelled"
+ },
+ {
+  "id": "nt-reflexion-conocimiento-c1",
+  "find": "<i>Distraerse, despistarse, alucinar</i> son perder el hilo del pensamiento; <i>concentrarse en</i>, lo contrario.",
+  "replace": "<i>Distraerse, despistarse</i> son perder el hilo del pensamiento; <i>concentrarse en</i>, lo contrario. <i>Alucinar</i> es percibir lo que no existe.",
+  "why": "alucinar is not losing the thread"
+ },
+ {
+  "id": "nt-reflexion-conocimiento-c1",
+  "find": "(pensar intensamente, con esfuerzo)",
+  "replace": "(pensar intensamente; el verbo de \"roto\")",
+  "why": "calentó, taught in the same lesson, equally right"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "\"sostener\" una opinión no es lo mismo que \"mantenerla\", \"dejar caer\" es insinuar sin comprometerse, y \"reñir/reprochar/regañar\" gradúan la reprimenda de más severa a más suave.",
+  "replace": "\"sostener\" una opinión no es lo mismo que simplemente \"tenerla\", \"dejar caer\" es insinuar sin comprometerse, y \"reñir/reprochar/regañar\" matizan la reprimenda.",
+  "why": "sostener and mantener are synonyms here; severity scale is invented"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "<i>sostener una opinión, mantener una conversación</i>",
+  "replace": "<i>sostener una opinión, mantener una postura</i>",
+  "why": "mantener una conversación is not defending a position"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "<i>Reñir, reprochar, regañar</i> gradúan la reprimenda: reñir es más severo y formal, regañar más cotidiano y a menudo hacia niños, reprochar se centra en señalar una falta concreta.",
+  "replace": "<i>Reñir, reprochar, regañar</i> nombran la reprimenda: regañar es lo cotidiano en América; reñir, así usado, es de España (en América es más bien \"pelear\"); reprochar es echar en cara una falta concreta.",
+  "why": "false scale; reñir in America means to quarrel"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "\"Reñir\", \"reprochar\" y \"regañar\" no son intercambiables: reñir es la reprimenda más severa, regañar la más cotidiana (frecuente con niños), reprochar se centra en señalar una falta concreta más que en el tono de la reprimenda.",
+  "replace": "\"Reñir\", \"reprochar\" y \"regañar\" no son intercambiables: regañar es lo cotidiano, reñir por \"regañar\" es propio de España, y reprochar toma como objeto la falta misma (\"le reprochó su silencio\").",
+  "why": "false severity ranking"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "¿Cuál de estos verbos es el más severo?",
+  "replace": "¿Cuál de estos verbos se usa en España para una reprimenda, pero en América suele ser \"pelear\"?",
+  "why": "keyed answer rested on a false scale"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "El profesor le regañó por llegar tarde otra vez.",
+  "replace": "El profesor lo regañó por llegar tarde otra vez.",
+  "why": "leísmo"
+ },
+ {
+  "id": "nt-expresion-verbal-c1",
+  "find": "He hinted in advance that there would be changes in management.",
+  "replace": "He revealed in advance that there would be changes in management.",
+  "why": "adelantar is not hint"
+ }
+]

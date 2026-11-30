@@ -1,0 +1,644 @@
+[
+ {
+  "id": "dlg-presentarse",
+  "find": "every line is built from the same eleven chunks",
+  "replace": "almost every line is built from the same dozen chunks",
+  "why": "twelve chunks listed, and not every line uses them"
+ },
+ {
+  "id": "gr-cognados-a1",
+  "find": "Every <b>-ción</b> word carries that written accent, and",
+  "replace": "Every <b>-ción</b> word carries that written accent in the singular (it goes in the plural: <i>naciones</i>), and",
+  "why": "plural has no accent"
+ },
+ {
+  "id": "fn-responder-saludo-a2",
+  "find": "<i>Bien</i> on its own is enough.",
+  "replace": "<i>Bien</i> on its own is enough as an answer; then send the question back.",
+  "why": "contradicted the next section"
+ },
+ {
+  "id": "nt-origen-a1",
+  "find": "must agree in gender with the person: <i>es cubana</i> for a woman.",
+  "replace": "must agree in gender with the person: <i>es cubana</i> for a woman. Those in <i>-ense</i> have one form for both: <i>canadiense</i>.",
+  "why": "overclaim: canadiense, costarricense do not change"
+ },
+ {
+  "id": "nt-origen-a1",
+  "find": "Which construction works for a CITY with no adjective form?",
+  "replace": "Which construction works for ANY place, even when you do not know the adjective?",
+  "why": "La Habana does have an adjective (habanero)"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "Spanish has words that only work with a gesture:",
+  "replace": "Spanish has words that usually lean on a gesture:",
+  "why": "they also point within a text"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "Esto es mi teléfono: 699 705 388.",
+  "replace": "Este es mi teléfono: 310 705 3880.",
+  "why": "esto is wrong with a named noun; Spain number format"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "This is my phone: 699 705 388.",
+  "replace": "This is my phone number: 310 705 3880.",
+  "why": "match the Spanish"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "Confirming identity is <i>soy yo</i>, not just <i>yo</i>: the verb carries the confirmation.",
+  "replace": "Confirming identity is <i>soy yo</i>, with the pronoun last: <i>yo soy</i> on its own sounds unfinished.",
+  "why": "bare Yo is a normal answer to a name being called"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "Yo.",
+  "replace": "Yo soy.",
+  "why": "bare Yo was a second right option"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "In Spain you will also hear <i>a ti</i> (\"no, thank <i>you</i>\"), when the thanks should really run the other way.",
+  "replace": "In Colombia <i>con gusto</i> is the everyday reply. You will also hear <i>a ti</i> or <i>a usted</i> (\"no, thank <i>you</i>\"), when the thanks should really run the other way.",
+  "why": "a ti is not Spain only; Colombian default was missing"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "¿Dime?",
+  "replace": "Dime.",
+  "why": "dime is a command, not a question"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "¿Sí, dime?",
+  "replace": "¿Sí? Dime.",
+  "why": "same"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "¿Tiene hora?",
+  "replace": "¿Tiene la hora?",
+  "why": "Spain wording; Colombia says tiene la hora"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "Por favor, ¿tiene hora?",
+  "replace": "Por favor, ¿tiene la hora?",
+  "why": "same"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "a stranger on the street, casual but not rude",
+  "replace": "a stranger on the street: very casual, so perdón is safer",
+  "why": "bare Eh is rough in Colombia"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "Calling a stranger with a bare <i>¡Eh!</i> is fine in the street but too abrupt indoors or with anyone older. Add <i>Perdón</i> or <i>Por favor</i>.",
+  "replace": "Calling a stranger with a bare <i>¡Eh!</i> sounds rough in most of Latin America. Say <i>Perdón</i> or <i>Disculpe</i> instead.",
+  "why": "untrue for Colombia"
+ },
+ {
+  "id": "fn-establecer-comunicacion-a1",
+  "find": "Perdón, por favor.",
+  "replace": "Perdón, señora.",
+  "why": "unnatural key"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "Five words open almost every question in Spanish, and each one",
+  "replace": "These five words open a great many Spanish questions, and each one",
+  "why": "overclaim: yes/no questions, cuándo, cuál, por qué"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "A question that can be answered <i>sí/no</i> ends <b>rising</b> (↑), whatever the register:",
+  "replace": "In most accents, Bogotá's included, a question that can be answered <i>sí/no</i> ends <b>rising</b> (↑), whatever the register:",
+  "why": "Caribbean accents often fall"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "Without that rise, either is heard as a statement, not a question.",
+  "replace": "Without that rise, the first one can be heard as a statement, not a question.",
+  "why": "es usted inverts, so it is still a question"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "you (more than one, informal)",
+  "replace": "you (more than one, informal, Spain only)",
+  "why": "vosotros is not Latin American"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "<i>yo, tú, él/ella/usted, nosotros/nosotras, vosotros/vosotras, ellos/ellas/ustedes</i>. Only the first person has no gender split; every other has one, or a formal/informal split (<i>tú</i> vs <i>usted</i>).",
+  "replace": "<i>yo, tú, él/ella/usted, nosotros/nosotras, vosotros/vosotras</i> (Spain only)<i>, ellos/ellas/ustedes</i>. <i>Yo, tú, usted</i> and <i>ustedes</i> have one form for both sexes; the rest mark gender. Latin America uses <i>ustedes</i> for every \"you all\".",
+  "why": "nosotros is first person and has a gender split; tú and ustedes have none"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "not <i>*Yo trabajo en un hospital</i> as the neutral, unmarked version.",
+  "replace": "while <i>Yo trabajo en un hospital</i> is correct but puts weight on <i>yo</i>.",
+  "why": "starred as ungrammatical when it is correct"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "Without that contrast, adding it sounds like",
+  "replace": "It also clears up who is meant (<i>él</i>, <i>ella</i> or <i>usted</i>). With neither reason, adding it sounds like",
+  "why": "pronouns also disambiguate"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "¿y vosotros?",
+  "replace": "¿y ustedes?",
+  "why": "Spain form as default"
+ },
+ {
+  "id": "fn-pedir-informacion-a1",
+  "find": "Perdona, no te he entendido.",
+  "replace": "Perdón, no te entendí.",
+  "why": "Spain perfect for a just finished event"
+ },
+ {
+  "id": "fn-pedir-informacion-a1",
+  "find": "The ¿...o...? question needs no verb. Do not add one unless you actually mean it: <i>¿Té o café?</i>, not <i>¿Quieres té o quieres café?</i>.",
+  "replace": "The ¿...o...? question needs no verb: <i>¿Té o café?</i> is complete. <i>¿Quieres té o café?</i> is just as good, but there is no need to say <i>quieres</i> twice.",
+  "why": "read as banning a normal question"
+ },
+ {
+  "id": "task-preguntar",
+  "find": "Ah, vale. Gracias.",
+  "replace": "Ah, listo. Gracias.",
+  "why": "vale is Spain flavoured; Colombia says listo"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "Only the yo form is odd. Every other person takes the endings you already know, so this is one short pattern, not a list of exceptions.",
+  "replace": "In most of them only the yo form is odd, and all of them keep the endings you already know, so this is one short pattern, not a list of exceptions.",
+  "why": "tener, venir and decir also change their vowel"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "These everyday verbs add a <b>g</b> in the <i>yo</i> form:",
+  "replace": "These everyday verbs have a <b>g</b> in the <i>yo</i> form:",
+  "why": "hago and digo replace the c"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "Verbs ending in a vowel plus <i>-cer</i> add a <b>z</b>:",
+  "replace": "Most verbs ending in a vowel plus <i>-cer</i> (not <i>hacer</i>) add a <b>z</b>:",
+  "why": "hacer is a counterexample in the same lesson"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "and a word already stressed on its last syllable needs both -es and a spelling adjustment.",
+  "replace": "and a few words also need a spelling change: autobús loses its accent, lápiz turns its z into c.",
+  "why": "hotel and ciudad are stressed last and need no change"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "A word ending in a stressed vowel + consonant, or a one-syllable word ending in a consonant, still takes <i>-es</i> and drops its written accent because the stress no longer falls on the last syllable:",
+  "replace": "A word with a written accent on its last syllable before <i>-n</i> or <i>-s</i> takes <i>-es</i> and drops the accent, because the stress no longer falls on the last syllable:",
+  "why": "rule as stated applied to hotel and to mes"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "A consonant-final noun always takes the full <i>-es</i>, never a bare <i>-s</i>: <i>hoteles</i>, not <i>*hotels</i>.",
+  "replace": "A consonant-final noun takes the full <i>-es</i>, never a bare <i>-s</i>: <i>hoteles</i>, not <i>*hotels</i>. Words ending in an unstressed <i>-s</i> do not change: <i>el lunes, los lunes</i>.",
+  "why": "lunes is in the keywords and breaks always"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "Compré dos billetes de autobús",
+  "replace": "Compré dos tiquetes de autobús",
+  "why": "billete is Spain; Colombia tiquete"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "Necesito dos lápices y una goma.",
+  "replace": "Necesito dos lápices y un borrador.",
+  "why": "goma is Spain; Colombia borrador"
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "is normally invariable, except a nationality adjective, which always marks feminine even starting from a consonant.",
+  "replace": "is normally invariable, with one big exception: nationality adjectives, which add -a for the feminine.",
+  "why": "other exceptions exist"
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "and add <i>-a</i> for feminine even from a consonant: <i>español → española</i>, <i>alemán → alemana</i>, <i>francés → francesa</i>.",
+  "replace": "and add <i>-a</i> for feminine even from a consonant: <i>español → española</i>, <i>alemán → alemana</i>, <i>francés → francesa</i>. So do adjectives in <i>-dor</i>: <i>trabajador → trabajadora</i>.",
+  "why": "trabajador, hablador missing"
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "This is the one systematic exception.",
+  "replace": "Adjectives in <i>-dor</i> do the same: <i>trabajadora</i>.",
+  "why": "false: not the only one"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "because \"cuatro\" (four) and \"cuarto\" (fourth) differ by a single letter.",
+  "replace": "because \"cuatro\" (four) and \"cuarto\" (fourth) have the same letters in a different order.",
+  "why": "they do not differ by a letter"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "the floor, the flat",
+  "replace": "the floor (in Spain also the flat)",
+  "why": "Colombia says apartamento"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "Spanish marks thousands with a period, not a comma: <i>150.000 habitantes</i> (150,000 inhabitants).",
+  "replace": "Colombia and most of South America mark thousands with a period, not a comma: <i>150.000 habitantes</i> (150,000 inhabitants).",
+  "why": "Mexico and Central America use the comma"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "Not <i>*el cuatro piso</i>, which counts four floors instead of naming the fourth one.",
+  "replace": "Not <i>*el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>). After the noun it is fine: <i>el piso cuatro</i>.",
+  "why": "el cuatro piso is ungrammatical, not a count"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "period marks thousands in Spanish, not a comma",
+  "replace": "in Colombia a period marks thousands",
+  "why": "regional"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "Do not say <i>*el cuatro piso</i> for \"the fourth floor\": that names four floors, not the fourth one. Use the ordinal <i>cuarto</i>.",
+  "replace": "Do not say <i>*el cuatro piso</i> for \"the fourth floor\". Use the ordinal, <i>el cuarto piso</i>, or put the number after the noun, <i>el piso cuatro</i>.",
+  "why": "false explanation"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "Spanish uses a period for thousands and a comma for decimals, the reverse of English:",
+  "replace": "Colombia uses a period for thousands and a comma for decimals, the reverse of English (Mexico writes them the English way):",
+  "why": "regional"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "(the mark Spanish puts between thousands)",
+  "replace": "(the mark Colombia puts between thousands)",
+  "why": "regional"
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "but <i>no</i> also has a second, non-negating role as filler before a question tag: <i>No soy alemán</i> (negation) vs <i>No, no soy alemán</i> (the first <i>no</i> is the actual negative answer, spoken as its own beat).",
+  "replace": "and a negative answer often says <i>no</i> twice: <i>No, no soy alemán</i> (No, I'm not German). The first <i>no</i> answers the question; the second one negates the verb.",
+  "why": "no such filler role; example did not show it"
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "Do not add a second <i>no</i> before the verb when tampoco follows it: <i>Yo tampoco</i> (me neither), or <i>No fumo tampoco</i> (I don't smoke either).",
+  "replace": "In front of the verb it needs no <i>no</i>: <i>Yo tampoco fumo</i>. After the verb it does: <i>No fumo tampoco</i> (I don't smoke either).",
+  "why": "rule contradicted its own example"
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "el coche",
+  "replace": "el carro",
+  "why": "Colombian default"
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "No tengo coche.",
+  "replace": "No tengo carro.",
+  "why": "same"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "Mi/tu/su only ever mark whether there is one owned thing or several: for the NUMBER OF OWNERS you need nuestro/vuestro's fuller forms, and su alone cannot tell you if the owner is one person or a crowd.",
+  "replace": "Mi/tu/su change only for one owned thing or several, while nuestro changes for gender too, and su alone cannot tell you if the owner is one person or a crowd.",
+  "why": "mi and tu do mark the owner; garbled claim"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "your (vosotros)",
+  "replace": "your (vosotros, Spain only)",
+  "why": "label"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "They stay the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted), or theirs.",
+  "replace": "<i>Su</i> stays the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted or ustedes), or theirs.",
+  "why": "true only of su"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "These mark that the OWNER is \"we\" or \"you-all,\" and they agree",
+  "replace": "These mark that the OWNER is \"we\" or, in Spain only, \"you all\" (<i>vuestro</i>; Latin America says <i>su</i>), and they agree",
+  "why": "label Spain form"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "¿Es tu coche?",
+  "replace": "¿Es tu carro?",
+  "why": "Colombian default"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "¿Tienes tus llaves y tu cartera?",
+  "replace": "¿Tienes tus llaves y tu billetera?",
+  "why": "in Colombia cartera is a handbag"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>Más grande</i> would be about size. <i>Pequeño</i> is used affectionately for a much younger sibling (<i>mi hermano pequeño</i>), but <i>menor</i> is the neutral word.",
+  "replace": "<i>Más grande</i> is mainly about size. <i>Pequeño</i> is common in Spain for a younger sibling (<i>mi hermano pequeño</i>), but <i>menor</i> is the neutral word in Latin America.",
+  "why": "pequeño is not affectionate only; grande is used for age in places"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>Mis padres</i> is my parents. My fathers, in the plural-of-father sense, is not a thing the word does, and <i>parientes</i> means relatives, not parents.",
+  "replace": "<i>Mis padres</i> is normally my parents, not my fathers. And <i>parientes</i> means relatives, not parents.",
+  "why": "padres can mean fathers"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "it is always followed by an indefinite (<i>un</i>, <i>dos</i>, <i>mucha</i>) or nothing at all.",
+  "replace": "it is followed by an indefinite (<i>un</i>, <i>dos</i>, <i>mucha</i>) or by a noun with no article (<i>hay pan</i>).",
+  "why": "nothing at all misreads"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "Saying <i>*han dos farmacias</i> is a common and very audible error.",
+  "replace": "Giving it a plural, <i>*han dos farmacias</i>, is an error.",
+  "why": "not a common error"
+ },
+ {
+  "id": "gr-presente-irregular-a2",
+  "find": "and never in <b>nosotros</b> or <b>vosotros</b>.",
+  "replace": "and never in <b>nosotros</b> or <b>vosotros</b> (Spain's \"you all\", for recognition).",
+  "why": "label"
+ },
+ {
+  "id": "gr-presente-irregular-a2",
+  "find": "<i>tengo, pongo, salgo, hago, digo, vengo, oigo</i>. Verbs ending in a vowel + <i>-cer/-cir</i> add",
+  "replace": "<i>pongo, salgo, hago, traigo, valgo</i>. Most verbs ending in a vowel + <i>-cer/-cir</i> (not <i>hacer</i> or <i>decir</i>) add",
+  "why": "tener, decir, venir, oír are not regular elsewhere; hacer and decir break the rule"
+ },
+ {
+  "id": "gr-presente-irregular-a2",
+  "find": "<i>coger</i> → <b>cojo</b>, <i>seguir</i> → <b>sigo</b>, <i>vencer</i> → <b>venzo</b>.",
+  "replace": "<i>recoger</i> → <b>recojo</b>, <i>distinguir</i> → <b>distingo</b>, <i>vencer</i> → <b>venzo</b>.",
+  "why": "seguir is stem changing, not regular; coger is vulgar in much of Latin America"
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "<i>¿Qué haces?<br>Estudiar.</i> (\"Studying.\" / \"I'm studying.\")",
+  "replace": "<i>¿Qué quieres hacer?<br>Estudiar.</i> (\"What do you want to do?\" \"Study.\")",
+  "why": "¿Qué haces? is answered estudio or estudiando"
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "as direct object after another verb, <i>Me gusta estudiar español</i>, <i>Quiero ir a España</i> (I want to go to Spain).",
+  "replace": "as direct object after another verb, <i>Prefiero estudiar en casa</i> (I prefer to study at home), <i>Quiero ir a España</i> (I want to go to Spain).",
+  "why": "with gustar the infinitive is the subject"
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "never conjugates: only the first verb agrees with the subject.",
+  "replace": "never conjugates: only the first verb does.",
+  "why": "with gusta the infinitive is the subject"
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "¿Qué haces?\n___. (Studying: a one-word answer)",
+  "replace": "¿Qué quieres hacer?\n___. (Study: a one-word answer)",
+  "why": "unnatural answer keyed"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "title plus surname, never the first name, for strangers, officials, anyone older you don't know.",
+  "replace": "title plus surname, for strangers, officials, anyone older you don't know. With a first name, the respectful title is <i>don</i> or <i>doña</i>: <i>don Antonio</i>.",
+  "why": "overclaim; don/doña missing"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "title + surname, never the first name: shops",
+  "replace": "title + surname: shops",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "<i>Señor/Señora</i> + surname never takes the first name. <i>*Señor Antonio</i> is wrong; it is <i>Antonio</i> alone or <i>Señor López</i>.",
+  "replace": "<i>Señor/Señora</i> goes with the surname: <i>señor López</i>. With a first name the standard title is <i>don</i> or <i>doña</i>, though you will hear <i>señor Antonio</i> in Colombia.",
+  "why": "señor Antonio is common in Colombia, not wrong"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "Time-of-day greetings agree in gender/number with the noun they hide:",
+  "replace": "In time-of-day greetings, <i>bueno</i> agrees with the noun after it:",
+  "why": "the noun is not hidden"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "¿Buenas tardes, está la señora López?",
+  "replace": "Buenas tardes, ¿está la señora López?",
+  "why": "question mark misplaced"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "¿tiene hora?",
+  "replace": "¿tiene la hora?",
+  "why": "Spain wording"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "Which one is the right way to address a man formally?",
+  "replace": "Which one is the standard formal way to address Antonio López?",
+  "why": "señor Antonio is also heard"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "Formal address to a stranger uses title + ___, never the first name",
+  "replace": "Standard formal address to a stranger uses señor or señora + ___",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Había</i> is \"there was\" or \"there were\", never \"I had\". For \"I had\", use <i>tenía</i>:",
+  "replace": "<i>Había</i> on its own is \"there was\" or \"there were\". For \"I had\" something, use <i>tenía</i>:",
+  "why": "había comido is I had eaten"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "Denying existence needs haber together with ningún, nadie or nada (all built the same negative way),",
+  "replace": "Denying existence flatly pairs no hay with ningún, nadie or nada (all built the same negative way),",
+  "why": "no hay pan denies existence without them"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "<i>Ningún/ninguna</i> stays singular even when denying something you would count in the plural in English.",
+  "replace": "<i>Ningún/ninguna</i> stays singular even when denying something you would count in the plural in English. The plural survives only with words used in the plural: <i>ningunas ganas</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "Is \"ningún/ninguna\" ever plural?",
+  "replace": "With an ordinary noun (farmacia, problema), is \"ningún/ninguna\" singular or plural?",
+  "why": "ningunos and ningunas exist"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "no, always singular, even for \"not any\"",
+  "replace": "singular, even for \"not any\"",
+  "why": "same"
+ },
+ {
+  "id": "task-a2-ayer",
+  "find": "Por la tarde quedé con Lucía y tomamos",
+  "replace": "Por la tarde me encontré con Lucía y tomamos",
+  "why": "quedar con is Spain"
+ },
+ {
+  "id": "task-a2-ayer",
+  "find": "Volví a casa sobre la una",
+  "replace": "Volví a casa como a la una",
+  "why": "sobre for time is Spain"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "Estos zapatos nuevos me duelen mucho.",
+  "replace": "Me duelen mucho los pies con estos zapatos.",
+  "why": "shoes cannot doler"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "These new shoes hurt me a lot.",
+  "replace": "My feet hurt a lot in these shoes.",
+  "why": "match"
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "El/la/los/las sits at the very front of its noun phrase, which is exactly why it can never appear next to a possessive or demonstrative: Spanish allows only one \"pointer\" at the front at a time.",
+  "replace": "El/la/los/las opens its noun phrase (only todo goes before it: todos los días), which is why it cannot stand in front of mi, tu, su or este: Spanish allows only one \"pointer\" at the front at a time.",
+  "why": "todos los días; el libro mío, el libro este"
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "<i>de + el → del</i>, with no exception:",
+  "replace": "<i>de + el → del</i>, and it is not optional:",
+  "why": "next sentence gives the exception"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "A demonstrative always sits in front of its noun, never after, and it never shares that noun with an article.",
+  "replace": "A demonstrative normally sits in front of its noun, and there it never takes an article.",
+  "why": "el libro este exists, as the pitfall says"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "never <i>*libro este</i> as a neutral statement (that order exists only as an emphatic, spoken aside, not the default).",
+  "replace": "never <i>*libro este</i>. (With an article, <i>el libro este</i> exists as a spoken, often dismissive aside, not the default.)",
+  "why": "libro este without article is never right"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "Can a demonstrative combine with an article on the same noun?",
+  "replace": "Can a demonstrative in front of its noun take an article too?",
+  "why": "el libro este does combine"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "no: never; the demonstrative already identifies the noun",
+  "replace": "no: the demonstrative already identifies the noun",
+  "why": "same"
+ },
+ {
+  "id": "fn-acuerdo-a1",
+  "find": "Disagreement repeats it negated: <i>El español no es difícil.",
+  "replace": "To agree with a negative, repeat the negative: <i>El español no es difícil.",
+  "why": "the example is agreement, not disagreement"
+ },
+ {
+  "id": "fn-acuerdo-a1",
+  "find": "They are not interchangeable: using the wrong one reverses your meaning.",
+  "replace": "They are not interchangeable: after a negative, only <i>tampoco</i> agrees.",
+  "why": "it is ungrammatical, it does not reverse"
+ },
+ {
+  "id": "fn-acuerdo-a1",
+  "find": "Yo, también.",
+  "replace": "Yo también.",
+  "why": "comma wrong"
+ },
+ {
+  "id": "fn-acuerdo-a1",
+  "find": "Saying <i>también</i> after a negative statement reverses your meaning.",
+  "replace": "Saying <i>también</i> after a negative statement is a mistake and confuses your listener.",
+  "why": "does not reverse"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "(<i>...el zumo de naranja o el zumo de limón?</i>)",
+  "replace": "(<i>...el jugo de naranja o el jugo de limón?</i>)",
+  "why": "zumo is Spain"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "¿Cuál prefieres: el zumo de naranja o el zumo de limón?",
+  "replace": "¿Cuál prefieres: el jugo de naranja o el jugo de limón?",
+  "why": "zumo is Spain"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "¿Qué preferís: ver la tele o ir al cine?",
+  "replace": "¿Qué prefieren: ver la tele o ir al cine?",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "the juice",
+  "replace": "the juice (in Colombia: el jugo)",
+  "why": "zumo is Spain"
+ },
+ {
+  "id": "task-gustos",
+  "find": "Saying <i>a mí también</i> there means the opposite of what you meant.",
+  "replace": "Saying <i>a mí también</i> there is a mistake: it only echoes something positive.",
+  "why": "does not mean the opposite"
+ },
+ {
+  "id": "task-gustos",
+  "find": "and picking the wrong one reverses your meaning.",
+  "replace": "and <i>también</i> cannot answer a negative.",
+  "why": "same"
+ },
+ {
+  "id": "nt-referencias-generales-a1",
+  "find": "but Spanish counts the last twenty minutes of the hour DOWN toward the next one, a habit English speakers never expect.",
+  "replace": "but in the second half of the hour Spanish often counts DOWN toward the next one, like English twenty to ten.",
+  "why": "false: half hour, and English has the same habit"
+ },
+ {
+  "id": "nt-referencias-generales-a1",
+  "find": "(<i>las diez menos veinte</i> = 9:40, not 10:20).",
+  "replace": "(<i>las diez menos veinte</i> = 9:40, not 10:20). In Colombia you will more often hear <i>veinte para las diez</i> or <i>las nueve y cuarenta</i>.",
+  "why": "menos is not the Latin American default"
+ },
+ {
+  "id": "nt-referencias-generales-a1",
+  "find": "is the peninsular pattern; Spanish America commonly says <i>en la mañana/tarde/noche</i> instead. Both are correct, just regionally split.",
+  "replace": "works everywhere; Spanish America also says <i>en la mañana/tarde/noche</i>. Both are correct.",
+  "why": "por la mañana is not only peninsular"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "The days, Monday first, as calendars in Latin America print them:",
+  "replace": "The days, starting from Monday:",
+  "why": "many Latin American calendars start on Sunday"
+ },
+ {
+  "id": "gr-pronombre-se-a1",
+  "find": "se levanta, nos levantamos, os levantáis, se levantan</i>.",
+  "replace": "se levanta, nos levantamos, se levantan</i> (Spain adds <i>os levantáis</i> for <i>vosotros</i>).",
+  "why": "label"
+ }
+]

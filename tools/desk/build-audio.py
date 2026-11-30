@@ -24,18 +24,16 @@ def good(f): return os.path.exists(f) and os.path.getsize(f) > 1000
 async def one(x, vs, sem, st):
     if good(clip(x, vs[0])): return
     async with sem:
-        order = (vs[0], vs[1], vs[0], vs[1], vs[0]) if L == 'ru' else (vs[0], vs[0], vs[0], vs[1], vs[1], vs[1])
-        if L == 'ru' and st.get('down', {}).get(vs[0], 0) > 6 and st['n'] % 25: order = (vs[1], vs[0], vs[1], vs[0])   # a voice that keeps sending nothing is tried last, and again now and then
+        order = (vs[0],) * 6 + (vs[1], vs[0]) * 4 if L == 'ru' else (vs[0],) * 3 + (vs[1],) * 3
         for a, v in enumerate(order):
             try:
                 await asyncio.wait_for(edge_tts.Communicate(spoken(x), v, rate='-10%').save(clip(x, vs[0])), 40)
                 if good(clip(x, vs[0])):
-                    st.setdefault('down', {})[v] = 0; st['n'] += 1
+                    st['n'] += 1
                     if st['n'] % 200 == 0: print(st['n'], flush=True)
                     return
             except Exception: pass
-            st.setdefault('down', {})[v] = st.get('down', {}).get(v, 0) + 1
-            await asyncio.sleep(1 + a)
+            await asyncio.sleep(0.4 if L == 'ru' else 1 + a)
         st['fail'].append(x)
 async def main():
     d = json.loads(subprocess.check_output(['node', os.path.join(ROOT, 'tools/desk/audio-list.js'), L]))
@@ -47,7 +45,7 @@ async def main():
             g = 'f' if first.endswith('a') and first not in ('Garcia',) or first in ('Carmen', 'Luz', 'Isabel', 'Raquel', 'Beatriz', 'Doña', 'Mujer', 'Vale') else 'm'
         if g is None: g = 'f'
         return V if g == 'f' else (V[1], V[0])
-    sem, st = asyncio.Semaphore(4), {'n': 0, 'fail': []}
+    sem, st = asyncio.Semaphore(8 if L == 'ru' else 4), {'n': 0, 'fail': []}
     jobs = {}
     for c in d['chapters']:
         for l in c['lines']: jobs.setdefault(l['x'], voices(l['s']))

@@ -1,0 +1,842 @@
+[
+ {
+  "id": "gr-genero-especial-b1",
+  "find": "Do not invent a feminine <i>*persona/personoa</i> pair to match a male referent",
+  "replace": "Do not invent a masculine <i>*persono</i> or <i>*víctimo</i> to match a male referent",
+  "why": "persona is already feminine; nonsense pair"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "sed and salud never pluralize, ganas and ojeras never appear alone in the singular, and",
+  "replace": "sed and salud are not normally made plural, ganas and ojeras are nearly always plural, and",
+  "why": "overclaim: ojera and gana exist"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "<i>Norte, Sur, Este, Oeste</i>",
+  "replace": "<i>norte, sur, este, oeste</i>",
+  "why": "directions are lower case"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "Some nouns exist only in the plural, even",
+  "replace": "Some nouns are used almost only in the plural, even",
+  "why": "ojera, facción exist in the singular"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "There is no <i>*una gana</i> in this sense.",
+  "replace": "You do not say <i>*tengo una gana</i>, though <i>no me da la gana</i> is a set phrase.",
+  "why": "gana does exist in the singular"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "Nouns ending in a consonantal -y add -es and the y becomes part of a full syllable",
+  "replace": "Traditional nouns ending in vowel + -y add -es, and the y becomes a consonant that starts the new syllable",
+  "why": "the y is a glide in the singular"
+ },
+ {
+  "id": "gr-numero-sustantivos-b1",
+  "find": "Nouns ending in -y take a full extra syllable in the plural (<i>-es</i>), not just <i>-s</i>: <i>leyes</i>, not <i>*leys</i>.",
+  "replace": "Traditional nouns in -y take a full extra syllable in the plural: <i>leyes</i>, not <i>*leys</i>. Recent loans change instead: <i>espray, espráis</i>.",
+  "why": "recent loans do not follow the rule"
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "almost entirely with punctuation and word order rather",
+  "replace": "with <i>no</i>, intonation, punctuation and word order rather",
+  "why": "denial is marked by no"
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>No</i> goes directly before the verb.",
+  "replace": "<i>No</i> goes before the verb, and before any pronoun: <i>No me llamo Ana</i>.",
+  "why": "pronouns come between no and verb"
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "and that word moves to the very front of the sentence.",
+  "replace": "and that word moves to the front, after only its preposition if it has one: <i>¿De dónde eres?</i>",
+  "why": "preposition precedes the question word"
+ },
+ {
+  "id": "dc-deixis-temporal-a2",
+  "find": "<i>Antes, después, entonces, ayer, anoche</i> only mean something once you know WHEN they were said: \"ayer\" said on a Tuesday means Monday, said on a Friday means Thursday.",
+  "replace": "<i>Ahora, ayer, anoche</i> depend on WHEN they are said: \"ayer\" said on a Tuesday means Monday. <i>Antes, después, entonces</i> depend on whatever moment you are talking about.",
+  "why": "antes, después and entonces are not tied to the speech moment"
+ },
+ {
+  "id": "dc-deixis-temporal-a2",
+  "find": "Time words like antes/después/ayer are anchored to what?",
+  "replace": "Time words like ahora/ayer/anoche are anchored to what?",
+  "why": "antes/después can be anchored elsewhere"
+ },
+ {
+  "id": "dc-deixis-temporal-a2",
+  "find": "___ te llamo.",
+  "replace": "___ te llamo. (afterwards; not luego or entonces)",
+  "why": "Luego, Entonces and Ahora also fitted"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "English switches to \"have\" for today and for \"yet\"; Latin American Spanish does not need to.",
+  "replace": "English uses \"have\" with \"yet\"; Latin American Spanish does not need to.",
+  "why": "English also says today I went, as translated above"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "Even here many speakers use the preterite (<i>todavía no terminé</i>)",
+  "replace": "Even here some speakers, above all in Argentina, use the preterite (<i>todavía no terminé</i>)",
+  "why": "not the Colombian norm"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "\"hace\" alone marks a point back in the past, but \"desde hace\" marks a stretch that is STILL GOING, a distinction English does not make the same way.",
+  "replace": "with a preterite, \"hace\" marks a point back in the past (ago), while with a present, \"desde hace\" marks a stretch that is STILL GOING, a split English makes with ago and for.",
+  "why": "hace also works for a continuing stretch with a present verb"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "<i>Hace cinco minutos</i> marks a completed point in the past",
+  "replace": "<i>Llegó hace cinco minutos</i> marks a completed point in the past",
+  "why": "the verb tense decides"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "Ha llegado hace cinco minutos.",
+  "replace": "Llegó hace cinco minutos.",
+  "why": "LatAm preterite, and the perfect clashes with hace"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "hace = a completed point back in the past",
+  "replace": "preterite + hace = a completed point back in the past",
+  "why": "precision"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "Do not use bare <i>hace</i> where the situation is still true now: <i>*Vivo en Madrid hace cinco años</i> should be <i>desde hace cinco años</i> or <i>Vivo en Madrid hace cinco años</i> reworded as <i>Hace cinco años que vivo en Madrid</i> (I've been living in Madrid for five years).",
+  "replace": "For something still true now, keep the verb in the present: <i>Vivo en Cali desde hace cinco años</i> or <i>Hace cinco años que vivo en Cali</i> (I've been living in Cali for five years). In Latin America you also hear <i>Vivo en Cali hace cinco años</i>.",
+  "why": "false: present + hace is standard; entry also contradicted itself"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "You still live there now: \"Vivo aquí ___ tres años.\"",
+  "replace": "You still live there now. Use the full form, with the word for since: \"Vivo aquí ___ tres años.\"",
+  "why": "hace was also right"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "hace + time = finished and over; ___ hace + time = still going on",
+  "replace": "Preterite + hace + time means ago. Which two words show that something is still going on?",
+  "why": "hace alone does not mean finished"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "Latin American usage sometimes personalizes",
+  "replace": "Everyday usage, especially in Latin America, sometimes personalizes",
+  "why": "also heard in Spain"
+ },
+ {
+  "id": "gr-perifrasis-verbales-b1",
+  "find": "Solemos cenar sobre las nueve.",
+  "replace": "Solemos cenar a eso de las nueve.",
+  "why": "sobre las nueve is Spain usage"
+ },
+ {
+  "id": "task-a2-antes",
+  "find": "Iba al colegio andando.",
+  "replace": "Iba al colegio a pie.",
+  "why": "andando is Spain usage"
+ },
+ {
+  "id": "task-a2-antes",
+  "find": "Fui al colegio andando.",
+  "replace": "Fui al colegio a pie.",
+  "why": "andando is Spain usage"
+ },
+ {
+  "id": "task-a2-antes",
+  "find": "He ido al colegio andando.",
+  "replace": "He ido al colegio a pie.",
+  "why": "andando is Spain usage"
+ },
+ {
+  "id": "task-a2-antes",
+  "find": "Iba al colegio andando porque estaba muy cerca.",
+  "replace": "Iba al colegio a pie porque estaba muy cerca.",
+  "why": "andando is Spain usage"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "All in imperfecto (plus scene-setting present, if the anecdote opens by placing you in your life now)",
+  "replace": "The background goes in imperfecto (plus a present or an opening preterite that places the story)",
+  "why": "the example itself uses fui"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>Llamamos al socorrista, vino",
+  "replace": "<i>Llamamos al salvavidas, vino",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "llamamos al socorrista, vino y sacó a la persona del agua. Total",
+  "replace": "llamamos al salvavidas, vino y sacó a la persona del agua. Total",
+  "why": "Spain word"
+ },
+ {
+  "id": "task-a2-anecdota",
+  "find": "se había dejado las llaves dentro",
+  "replace": "había dejado las llaves adentro",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-a2-anecdota",
+  "find": "le cobró ochenta euros",
+  "replace": "le cobró ochenta mil pesos",
+  "why": "Latin American setting"
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "Juan es ___ alto ___ yo. (as tall as)",
+  "replace": "Juan es ___ yo. (as tall as)",
+  "why": "key tan alto como did not fit two gaps"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "Unlike mi/tu/su, which only ever track what is owned, the tónico forms mío/tuyo/suyo agree in BOTH gender and number",
+  "replace": "Unlike mi/tu/su, which agree with the thing owned only in number, the tónico forms mío/tuyo/suyo agree in BOTH gender and number",
+  "why": "mi/tu/su agree in number; both sets follow the thing owned"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": ": one owner, agreeing in gender and number",
+  "replace": ": these agree in gender and number",
+  "why": "suyo also covers several owners"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "the article drops only in a short answer to a direct question.",
+  "replace": "the article drops after <i>ser</i> (<i>son mías</i>) and in a short answer to <i>¿de quién?</i>",
+  "why": "overclaim; the lesson's own example is son mías"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "Mi coche es azul; el tuyo es rojo.",
+  "replace": "Mi carro es azul; el tuyo es rojo.",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "Mi coche es azul; ___ es rojo. (yours)",
+  "replace": "Mi carro es azul; ___ es rojo. (yours, tú)",
+  "why": "el suyo was also right"
+ },
+ {
+  "id": "gr-modificadores-adverbios-b1",
+  "find": "When two <i>-mente</i> adverbs are coordinated, only the LAST one keeps the suffix: <i>Habló clara y directamente</i>, not <i>*claramente y directamente</i>.",
+  "replace": "When two <i>-mente</i> adverbs are coordinated, normally only the LAST one keeps the suffix: <i>Habló clara y directamente</i>, rather than <i>claramente y directamente</i>.",
+  "why": "repeating -mente is heavy, not ungrammatical"
+ },
+ {
+  "id": "gr-modificadores-adverbios-b1",
+  "find": "drop the suffix from all but the last one: <i>clara y directamente</i>, never <i>*claramente y directamente</i>.",
+  "replace": "drop the suffix from all but the last one: <i>clara y directamente</i>. Repeating it is heavy, not ungrammatical.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-modificadores-adverbios-b1",
+  "find": "\"Slowly and clearly\" (coordinando dos -mente):",
+  "replace": "\"Slowly and clearly\" (dos adverbios en -mente, la forma preferida):",
+  "why": "lentamente y claramente is also grammatical"
+ },
+ {
+  "id": "gr-modificadores-adverbios-b1",
+  "find": "El nuevo modelo cuesta el doble de caro.",
+  "replace": "El nuevo modelo cuesta el doble.",
+  "why": "cuesta el doble de caro is not Spanish"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "states an object's composition, with no article and no exception.",
+  "replace": "states an object's composition, with no article before the bare material.",
+  "why": "article appears when qualified: del mejor cuero"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "<i>Fuerte, seco, limpio, sucio</i> describe how something feels",
+  "replace": "<i>Suave, duro, seco, mojado</i> describe how something feels",
+  "why": "limpio, sucio are not textures"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "He oído un ruido extraño.",
+  "replace": "Oí un ruido extraño.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "I've heard a strange noise.",
+  "replace": "I heard a strange noise.",
+  "why": "matches the preterite"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "texture (<i>seco, limpio</i>)",
+  "replace": "texture (<i>seco, suave</i>)",
+  "why": "limpio is not a texture"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "mis compañeros de piso me regalaron una chaqueta.</i>",
+  "replace": "mis compañeros de apartamento me regalaron una chaqueta.</i>",
+  "why": "Spain piso"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "mis compañeros de piso me regalaron una chaqueta muy bonita).</i>",
+  "replace": "mis compañeros de apartamento me regalaron una chaqueta muy bonita).</i>",
+  "why": "Spain piso"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "mis compañeros de piso me regalaron una chaqueta muy bonita). Me parezco",
+  "replace": "mis compañeros de apartamento me regalaron una chaqueta muy bonita). Me parezco",
+  "why": "Spain piso"
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "Never <i>más bueno</i> for quality: that is a different meaning, about someone being kind.",
+  "replace": "For quality say <i>mejor</i>, not <i>más bueno</i>, which is about kindness. For size, <i>más grande</i> and <i>más pequeño</i> are normal; <i>mayor</i> and <i>menor</i> are mostly about age.",
+  "why": "mayor/menor do not replace más grande/pequeño for size"
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "Está igual de luminoso que el otro.",
+  "replace": "Es igual de luminoso que el otro.",
+  "why": "a lasting quality takes ser, as in the model"
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "El piso del centro es",
+  "replace": "El apartamento del centro es",
+  "why": "Spain piso"
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "necesitas coche. Yo",
+  "replace": "necesitas carro. Yo",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "but only their position is interchangeable: como must open the sentence, porque almost always follows the result it explains.",
+  "replace": "but their positions are not interchangeable: como comes before the result, porque almost always after it.",
+  "why": "said the opposite of the rule"
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "<i>No he venido porque estaba enfermo</i>",
+  "replace": "<i>No vine porque estaba enfermo</i>",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "<i>Como estaba enfermo, no he venido</i>",
+  "replace": "<i>Como estaba enfermo, no vine</i>",
+  "why": "LatAm preterite, and matches didn't come"
+ },
+ {
+  "id": "gr-concesivas-b1",
+  "find": "and it stays firmly in the indicative, because the conceded fact is presented as real and known, not merely possible.",
+  "replace": "and here it takes the indicative, because the conceded fact is presented as real and known. Aunque also takes the subjunctive, met later.",
+  "why": "aunque also takes the subjunctive"
+ },
+ {
+  "id": "gr-concesivas-b1",
+  "find": "Indicative after <i>aunque</i> at this level always means the conceded fact is treated as TRUE. A separate subjunctive use for merely possible facts belongs",
+  "replace": "Indicative after <i>aunque</i> means the conceded fact is asserted as TRUE. The subjunctive use, for what is only possible or already taken as known, belongs",
+  "why": "the subjunctive is not only for possible facts"
+ },
+ {
+  "id": "gr-concesivas-b1",
+  "find": "<i>aunque</i> can open the sentence or interrupt it mid-way, with no restriction.",
+  "replace": "<i>aunque</i> can come before or after the main clause.",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-aconsejar-a2",
+  "find": "___ que descansar.",
+  "replace": "___ que descansar. (advice to no one in particular)",
+  "why": "Tienes, Tengo also fitted"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "¿Quedamos…?",
+  "replace": "¿Nos vemos…?",
+  "why": "quedar for meeting up is Spain usage"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "(<i>vamos, quedamos, tomamos</i>)",
+  "replace": "(<i>vamos, nos vemos, tomamos</i>)",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "¿Quedamos el viernes?",
+  "replace": "¿Nos vemos el viernes?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "quedar: the standard verb for arranging to meet",
+  "replace": "vernos: the everyday way to arrange to meet; Spain says ¿Quedamos?",
+  "why": "quedar is Spain's standard, not Latin America's"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "¿Quedamos en tu casa a las ocho?",
+  "replace": "¿Nos vemos en tu casa a las ocho?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "Which verb is standard for arranging to meet someone?",
+  "replace": "Which verb is everyday in Latin America for arranging to meet up?",
+  "why": "Spain-only key"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "Ver",
+  "replace": "Buscar",
+  "why": "clashes with the new key Verse"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "Quedar",
+  "replace": "Verse",
+  "why": "Spain-only key"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "Encontrar",
+  "replace": "Mirar",
+  "why": "clearer distractor beside Verse"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "Robaron la cartera a muchas personas treats",
+  "replace": "Les robaron la cartera a muchas personas treats",
+  "why": "doubling is the normal form"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>He escrito una postal a mis padres → Les he escrito una postal</i>",
+  "replace": "<i>Escribí una postal a mis padres → Les escribí una postal</i>",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Robaron la cartera a muchas personas</i> (the",
+  "replace": "<i>Les robaron la cartera a muchas personas</i> (the",
+  "why": "doubling is the normal form"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "\"Robaron la cartera a muchas personas.\" What",
+  "replace": "\"Les robaron la cartera a muchas personas.\" What",
+  "why": "doubling is the normal form"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Me duele la cabeza</i>, <i>Me preparo el desayuno</i> (reflexive: done for oneself).",
+  "replace": "<i>Me duele la cabeza</i>. A different use: <i>Me preparo el desayuno</i> (reflexive, done for oneself).",
+  "why": "Me preparo is not a possessive dative"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "to us / to you / to them, you (ustedes)",
+  "replace": "to us / to you (vosotros, Spain) / to them, you (ustedes)",
+  "why": "os needs the Spain label"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "Se me han perdido las llaves.",
+  "replace": "Se me perdieron las llaves.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "No puedo vivir sin ___. (you)",
+  "replace": "No puedo vivir sin ___. (you, tú)",
+  "why": "usted, ustedes also fitted"
+ },
+ {
+  "id": "gr-pronombres-combinados-b1",
+  "find": "¿Me prestas tu coche?\nSí, te lo",
+  "replace": "¿Me prestas tu carro?\nSí, te lo",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-pronombres-combinados-b1",
+  "find": "¿Me prestas tu coche?\nSí, te ___",
+  "replace": "¿Me prestas tu carro?\nSí, te ___",
+  "why": "LatAm carro"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "le cortaron el pelo, never cortaron su pelo, because",
+  "replace": "le cortaron el pelo rather than cortaron su pelo, because",
+  "why": "the possessive is unidiomatic, not impossible"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "<i>Le cortaron el pelo al cero</i>, never <i>*Cortaron su pelo al cero</i>.",
+  "replace": "<i>Le cortaron el pelo al cero</i>, not <i>Cortaron su pelo al cero</i>, which sounds foreign.",
+  "why": "grammatical but unnatural"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "<i>Me han reparado el coche</i>",
+  "replace": "<i>Me arreglaron el carro</i>",
+  "why": "LatAm"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "A possessive still appears in its full, tonic form specifically for CONTRAST",
+  "replace": "To CONTRAST owners, Spanish uses the full, tonic possessive",
+  "why": "overclaim: tonic forms have other uses"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "survives specifically for CONTRAST between owners, a",
+  "replace": "is what you use to CONTRAST owners, a",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "¿Cuál es correcto?",
+  "replace": "¿Cuál es la forma natural?",
+  "why": "Cortaron su pelo is grammatical"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "(contraste: hers)",
+  "replace": "(con artículo, como \"el mío\": hers)",
+  "why": "es suyo was also right"
+ },
+ {
+  "id": "gr-posesivo-dativo-b1",
+  "find": "¿___ reviso el motor? (shall I [check] your...)",
+  "replace": "¿___ reviso el motor? (shall I check your engine? tú)",
+  "why": "Le was also right"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "the same short words (vale, bueno) shift",
+  "replace": "the same short words (listo, bueno, Spain's vale) shift",
+  "why": "vale is Spain's word"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "and a bare <i>Vale</i> agree cleanly, no hesitation implied.",
+  "replace": "and a bare <i>Listo</i> (Colombia) or <i>Vale</i> (Spain) agree cleanly.",
+  "why": "vale needs the Spain label"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "<i>Bueno, vale</i> (with a heavier, slower \"bueno\") signals",
+  "replace": "<i>Bueno, está bien</i> (Spain: <i>Bueno, vale</i>) signals",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "Ordena el despacho antes de irte, por favor.\nVale.",
+  "replace": "Ordena la oficina antes de irte, por favor.\nListo.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "bare vale: clean agreement",
+  "replace": "bare listo: clean agreement",
+  "why": "matches the new line"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "Tienes que limpiar la cocina.\nBueno, vale.",
+  "replace": "Tienes que limpiar la cocina.\nBueno, está bien.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "the slower \"bueno\" signals reluctance",
+  "replace": "the added \"bueno\" signals reluctance",
+  "why": "avoids a claim about tone"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "<i>Bueno, vale</i> and a bare <i>Vale</i> are not the same commitment",
+  "replace": "<i>Bueno, está bien</i> and a bare <i>Listo</i> are not the same commitment",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "Bueno, vale, pero llegaré tarde.",
+  "replace": "Bueno, está bien, pero voy a llegar tarde.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "Tienes que limpiar la cocina.\n___, vale.",
+  "replace": "Tienes que limpiar la cocina.\n___, está bien. (reluctantly)",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "Adding this word before \"vale\" turns",
+  "replace": "Adding this word before \"está bien\" turns",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "¿Te apetece…?",
+  "replace": "¿Te provoca…?",
+  "why": "apetece is Spain usage; provoca is Colombian"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "¿Te apetece + noun/infinitivo?",
+  "replace": "¿Quieres / ¿Te provoca + noun/infinitivo?",
+  "why": "apetece is Spain usage"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "The standard offer question: <i>¿Te apetece un café?</i>, <i>¿Te apetece tomar algo?</i>",
+  "replace": "The standard offer questions: <i>¿Quieres un café?</i>, <i>¿Te provoca tomar algo?</i> (Colombia). Spain says <i>¿Te apetece un café?</i>",
+  "why": "Spain usage was taught as the default"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "Do you feel like a coffee?",
+  "replace": "Do you feel like a coffee? (Spain; in Colombia, ¿Te provoca un café?)",
+  "why": "labels Spain usage"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "¿Le apetecería acompañarnos a cenar?",
+  "replace": "¿Le gustaría acompañarnos a cenar?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "¿Os apetece salir esta noche?",
+  "replace": "¿Quieren salir esta noche?",
+  "why": "vosotros and apetece"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "Coge lo que quieras",
+  "replace": "Toma lo que quieras",
+  "why": "coger is taboo in much of Latin America"
+ },
+ {
+  "id": "fn-ofrecer-invitar-b1",
+  "find": "¿Te ___ un café? (apetece)",
+  "replace": "En España: ¿Te ___ un café? (apetecer)",
+  "why": "labels Spain usage"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "Every one of these declines leans on es que: the excuse is not decoration, it is the part",
+  "replace": "Most polite declines give a reason, often with es que: the excuse is not decoration, it is the part",
+  "why": "several exponents have no es que"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "Es que...: the obligatory excuse",
+  "replace": "Es que...: the expected excuse",
+  "why": "not obligatory"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "es que: the obligatory excuse",
+  "replace": "es que: the expected excuse",
+  "why": "not obligatory"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "¡Qué pena! No puedo, lo siento de verdad, ya he quedado.",
+  "replace": "¡Qué lástima! No puedo, lo siento de verdad, ya tengo planes.",
+  "why": "he quedado is Spain; qué pena means embarrassment in Colombia"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "it is almost never optional in a polite decline.",
+  "replace": "a reason is expected in most polite declines.",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-rechazar-b1",
+  "find": "No puedo, ___ ya he quedado. (es que)",
+  "replace": "No puedo, ___ ya tengo planes. (es que)",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-instrucciones-a2",
+  "find": "instructions have exactly one correct order",
+  "replace": "instructions usually have one order that works",
+  "why": "overclaim"
+ },
+ {
+  "id": "gn-instrucciones-a2",
+  "find": "consistent throughout, not mixed mid-text.",
+  "replace": "consistent throughout. Written ones also use the infinitive (<i>Añadir sal</i>).",
+  "why": "the infinitive is also standard"
+ },
+ {
+  "id": "task-a2-pedir",
+  "find": "A flat <i>no</i> is much harsher in Spanish than its English equivalent.",
+  "replace": "A flat <i>no</i> can sound harsh, so give a reason.",
+  "why": "unsupported claim"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Quería…",
+  "replace": "Quisiera…",
+  "why": "LatAm default"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Quería un jersey.</i>",
+  "replace": "Busco un suéter.</i>",
+  "why": "jersey is Spain usage"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "90 euros.</i>",
+  "replace": "90.000 pesos.</i>",
+  "why": "Latin American setting"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "¿Cuánto ___? (preguntar el precio)",
+  "replace": "¿Cuánto ___? (costar)",
+  "why": "es and vale were also right"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Comprando un jersey",
+  "replace": "Comprando un suéter",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Quería un jersey.\n",
+  "replace": "Busco un suéter.\n",
+  "why": "Spain usage"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Los dos son bonitos. ¿Cómo le quedan?\n",
+  "replace": "Los dos son bonitos.\n",
+  "why": "asked how they fit before they were tried on"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Sí, es la talla 40. ¿Cuánto cuesta?\n90 euros.\nMuy bien. Aquí tiene, 90 euros.",
+  "replace": "Sí, es la talla 40.\n¿Cuánto cuesta?\n90.000 pesos.\nMuy bien. Aquí tiene, 90.000 pesos.",
+  "why": "two speakers were run together"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "¿Sí?",
+  "replace": "¿Aló?",
+  "why": "the Colombian opener was missing"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "<i>¿Dígame?</i> opens a call.",
+  "replace": "<i>¿Aló?</i> opens a call in Colombia; <i>¿Dígame?</i> is Spain's opener.",
+  "why": "Spain opener taught as the default"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "the standard, slightly formal way to pick up",
+  "replace": "Spain's standard way to pick up; in Colombia, ¿Aló?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "Se ha equivocado.",
+  "replace": "Se equivocó.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "On behalf of… / Who's calling?",
+  "replace": "It's … calling / on behalf of…",
+  "why": "De parte de… answers; only ¿De parte de quién? asks"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "(<i>Ahora no puede ponerse</i>)",
+  "replace": "(<i>Ahora no puede contestar</i>; in Spain, <i>no puede ponerse</i>)",
+  "why": "ponerse on the phone is Spain usage"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "Ahora no puede ponerse.",
+  "replace": "Ahora no puede contestar.",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "Ahora no puede ponerse, ¿quiere",
+  "replace": "Ahora no puede contestar, ¿quiere",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "Ahora no puede ___.",
+  "replace": "En España: Ahora no puede ___. (come to the phone)",
+  "why": "labels Spain usage; contestar and hablar also fitted"
+ },
+ {
+  "id": "gr-se-multiuso-b1",
+  "find": "Se: recíproco, impersonal, meteorológico",
+  "replace": "Se recíproco e impersonal; verbos meteorológicos",
+  "why": "weather verbs take no se"
+ },
+ {
+  "id": "gr-se-multiuso-b1",
+  "find": "The verb agrees with a following noun if there is one: <i>Se venden pisos</i> (plural verb, plural subject).",
+  "replace": "The verb agrees with a noun for a thing: <i>Se venden apartamentos</i>. With personal <i>a</i> it stays singular: <i>Se busca a los dueños</i>.",
+  "why": "no agreement with personal a; piso"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "¿No sabéis bien los verbos?",
+  "replace": "¿No saben bien los verbos?",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "sabéis: vosotros, casual classroom register",
+  "replace": "saben: ustedes; Spain says sabéis (vosotros) to friends",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "(<i>¿No sabéis...?</i>)",
+  "replace": "(<i>¿No saben...?</i>)",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "¿No ___ estudiado latín?",
+  "replace": "¿No ___ estudiado latín? (haber, tú)",
+  "why": "ha, han, hemos also fitted"
+ }
+]

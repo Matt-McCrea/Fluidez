@@ -1,0 +1,1118 @@
+[
+ {
+  "id": "fn-recordar-olvidar-c1",
+  "find": "<i>¿Recuerdas/te acuerdas de + infinitivo compuesto?</i>",
+  "replace": "<i>¿Recuerdas + infinitivo compuesto?</i> o <i>¿te acuerdas de + infinitivo compuesto?</i>",
+  "why": "recordar takes no de"
+ },
+ {
+  "id": "fn-recordar-olvidar-c1",
+  "find": "<i>No/casi/por poco se me olvida...</i> describe",
+  "replace": "<i>Casi/por poco se me olvida...</i> describe",
+  "why": "no se me olvida is not an averted lapse"
+ },
+ {
+  "id": "fn-recordar-olvidar-c1",
+  "find": "That name rings absolutely no bell for me.",
+  "replace": "That name doesn't ring any bells at all.",
+  "why": "unnatural English"
+ },
+ {
+  "id": "fn-reprochar-ofrecerse-c1",
+  "find": "(apelar al pudor)",
+  "replace": "(apelar al pudor, la palabra que no es \"pena\")",
+  "why": "in Colombia pena was a second right answer"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "Arrepentimiento with a touch of relief.",
+  "replace": "Regret with a touch of relief.",
+  "why": "Spanish word left in English prose"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "(<i>no me hizo especial ilusión</i>)",
+  "replace": "(<i>no me entusiasmó demasiado</i>)",
+  "why": "hacer ilusión is Spain"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "No me hizo especial ilusión.",
+  "replace": "No me entusiasmó demasiado.",
+  "why": "hacer ilusión is Spain"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "\"No me hizo especial ilusión\" is:",
+  "replace": "\"No me entusiasmó demasiado\" is:",
+  "why": "hacer ilusión is Spain"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "(encoger)",
+  "replace": "(encoger, pretérito)",
+  "why": "encoge and encogía also fit"
+ },
+ {
+  "id": "task-c1-emocion",
+  "find": "No es que la echara de menos:",
+  "replace": "No es que la extrañara:",
+  "why": "echar de menos is mainly Spain"
+ },
+ {
+  "id": "nt-precision-claridad-c1",
+  "find": "<i>Incierto, ambiguo, (in)determinado</i> describen falta",
+  "replace": "<i>Incierto, ambiguo, indeterminado</i> describen falta",
+  "why": "determinado means the opposite"
+ },
+ {
+  "id": "nt-precision-claridad-c1",
+  "find": "<i>Liar(se)</i> es enredar algo",
+  "replace": "<i>Liar(se)</i> (sobre todo en España; en Colombia, <i>enredar(se)</i>) es enredar algo",
+  "why": "Spain verb unlabelled"
+ },
+ {
+  "id": "nt-precision-claridad-c1",
+  "find": "Me lié con tantas fechas y acabé confundiendo todo.",
+  "replace": "Me lie con tantas fechas y acabé confundiendo todo.",
+  "why": "RAE 2010: lie has no accent"
+ },
+ {
+  "id": "nt-precision-claridad-c1",
+  "find": "(enredarse explicando o entendiendo algo)",
+  "replace": "(liarse, pretérito; hoy se escribe sin tilde)",
+  "why": "the old hint keyed enredé; accept should also list lie"
+ },
+ {
+  "id": "nt-localizacion-presente-c1",
+  "find": "(tener la información más reciente)",
+  "replace": "(tener la información más reciente, tres letras)",
+  "why": "corriente was a second right answer"
+ },
+ {
+  "id": "nt-cambio-c1",
+  "find": "<i>Evolucionar, progresar</i> describen un cambio gradual hacia algo mejor o más desarrollado.",
+  "replace": "<i>Progresar</i> es un cambio gradual hacia algo mejor; <i>evolucionar</i> es cambiar por etapas, no siempre a mejor.",
+  "why": "evolucionar can be for the worse"
+ },
+ {
+  "id": "nt-cambio-c1",
+  "find": "Reconocer el patrón permite entender y formar verbos nuevos a partir de adjetivos conocidos.",
+  "replace": "Reconocer el patrón permite entender verbos nuevos, pero no inventarlos: de <i>sucio</i> se dice <i>ensuciar</i> y de <i>gordo</i>, <i>engordar</i>.",
+  "why": "the patterns are not freely usable"
+ },
+ {
+  "id": "nt-cambio-c1",
+  "find": "(hacer más duro, de \"duro\")",
+  "replace": "(hacer más duro, de \"duro\", pretérito)",
+  "why": "endurece and endurecía also fit"
+ },
+ {
+  "id": "task-c1-precision",
+  "find": "oliendo a lejía",
+  "replace": "oliendo a cloro",
+  "why": "lejía is Spain"
+ },
+ {
+  "id": "task-c1-precision",
+  "find": "corta una loncha y me la da",
+  "replace": "corta una tajada y me la da",
+  "why": "loncha is Spain"
+ },
+ {
+  "id": "task-c1-precision",
+  "find": "<i>cuatro gatos</i>, <i>hasta arriba</i>.",
+  "replace": "<i>cuatro gatos</i>, <i>hasta el tope</i>.",
+  "why": "hasta arriba for packed is Spain"
+ },
+ {
+  "id": "gn-resena-c1",
+  "find": "(revelar de antemano)",
+  "replace": "(revelar de antemano; empieza por \"ad\")",
+  "why": "anticipar and revelar were also right"
+ },
+ {
+  "id": "gn-resena-c1",
+  "find": "Resumen brevísimo, sin destripar el final",
+  "replace": "Resumen brevísimo, sin revelar el final",
+  "why": "destripar for spoil is Spain"
+ },
+ {
+  "id": "gn-resena-c1",
+  "find": "si le merece la pena acercarse a una obra",
+  "replace": "si vale la pena acercarse a una obra",
+  "why": "merecer la pena is mainly Spain"
+ },
+ {
+  "id": "gn-resena-c1",
+  "find": "decidir si la obra le merece la pena, no",
+  "replace": "decidir si la obra vale la pena, no",
+  "why": "merecer la pena is mainly Spain"
+ },
+ {
+  "id": "gn-narrativa-c1",
+  "find": "(empezar)",
+  "replace": "(empezar, presente)",
+  "why": "empezó was also right"
+ },
+ {
+  "id": "gn-narrativa-c1",
+  "find": "gracias a que los socorristas actuaron",
+  "replace": "gracias a que los salvavidas actuaron",
+  "why": "socorrista is Spain"
+ },
+ {
+  "id": "gn-descriptiva-personas-c1",
+  "find": "but a bit old-fashioned.",
+  "replace": "but a bit twee.",
+  "why": "cursi is affected or twee, not old-fashioned"
+ },
+ {
+  "id": "gn-descriptiva-personas-c1",
+  "find": "that old film duo: the fat one and the thin one.",
+  "replace": "that old film duo, Laurel and Hardy.",
+  "why": "el gordo y el flaco is the Spanish name of Laurel and Hardy"
+ },
+ {
+  "id": "gn-descriptiva-personas-c1",
+  "find": "él llevaba pajarita a todas horas",
+  "replace": "él llevaba corbatín a todas horas",
+  "why": "pajarita is Spain"
+ },
+ {
+  "id": "gn-descriptiva-personas-c1",
+  "find": "Rara vez recibían visitas. [puesta en relación]",
+  "replace": "Había quien los comparaba con el gordo y el flaco. [puesta en relación]",
+  "why": "the model related the pair to nothing external, against its own rule"
+ },
+ {
+  "id": "gn-descriptiva-objetos-c1",
+  "find": "El cultivo más extenso se encuentra en el Mediterráneo.",
+  "replace": "El cultivo más extenso se encuentra en Asia.",
+  "why": "false fact: China and India grow most tomatoes"
+ },
+ {
+  "id": "gn-descriptiva-objetos-c1",
+  "find": "The largest cultivation is found in the Mediterranean.",
+  "replace": "The largest area under cultivation is in Asia.",
+  "why": "same"
+ },
+ {
+  "id": "gn-descriptiva-objetos-c1",
+  "find": "part of basic human diet.",
+  "replace": "part of the basic human diet.",
+  "why": "English article"
+ },
+ {
+  "id": "gn-descriptiva-objetos-c1",
+  "find": "me daba zumos de tomate para merendar",
+  "replace": "me daba jugos de tomate para merendar",
+  "why": "zumo is Spain"
+ },
+ {
+  "id": "gn-presentacion-publica-c1",
+  "find": "Usar conectores como \"sin embargo\", \"no obstante\" o resúmenes parciales",
+  "replace": "Usar fórmulas como \"pasemos ahora a...\", \"en cuanto a...\" o resúmenes parciales",
+  "why": "sin embargo marks contrast, not a move to the next point"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "Un demostrativo antepuesto puede cargarse",
+  "replace": "Un demostrativo usado como pronombre puede cargarse",
+  "why": "ese here is a pronoun, nothing is preposed"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "Un demostrativo antepuesto como \"ese\" no es",
+  "replace": "Un demostrativo como \"ese\" no es",
+  "why": "same"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "ese es el coche que me gustaría tener",
+  "replace": "ese es el carro que me gustaría tener",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "Con una cláusula completa, se usa <i>lo que... fue que...</i>:",
+  "replace": "Con una cláusula completa se añade <i>que</i> (<i>es que</i>, <i>fue que</i>, según el tiempo):",
+  "why": "es que also takes a clause: lo que me molesta es que no avises"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "La construcción hendida \"lo que... fue que...\" exige una cláusula completa después, no funciona con un simple sintagma nominal, que requiere en cambio \"lo que... es...\"",
+  "replace": "Tras \"lo que... es/fue\" va un sintagma nominal, un infinitivo o una cláusula con \"que\"; elegir \"es\" o \"fue\" depende del tiempo, no de lo que sigue.",
+  "why": "false rule, contradicted by the lesson's own examples"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "la primera va seguida de un sintagma nominal o infinitivo; la segunda exige una cláusula completa",
+  "replace": "el tiempo (es o fue) y lo que sigue: sin \"que\", un sintagma nominal o infinitivo; con \"que\", una cláusula completa",
+  "why": "same"
+ },
+ {
+  "id": "fn-identificar-c1",
+  "find": "es fichar por las mañanas</i>.",
+  "replace": "es fichar por las mañanas</i> (en Colombia, <i>marcar tarjeta</i>).",
+  "why": "fichar is Spain"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "<i>Lamento tener que interrumpirle, pero (es que)...</i>",
+  "replace": "<i>Lamento tener que interrumpirlo, pero (es que)...</i>",
+  "why": "leísmo"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "<i>lamento tener que interrumpirle, pero tengo",
+  "replace": "<i>lamento tener que interrumpirlo, pero tengo",
+  "why": "leísmo"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "Lamento tener que interrumpirle, pero necesito",
+  "replace": "Lamento tener que interrumpirlo, pero necesito",
+  "why": "leísmo"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "\"Lamento tener que interrumpirle\" es cortés pero funcional: pospone el relato del otro sin rechazarlo, dando siempre una razón concreta.",
+  "replace": "\"Lamento tener que interrumpirlo\" es cortés pero funcional: pospone el relato del otro sin rechazarlo, normalmente dando una razón.",
+  "why": "leísmo; \"siempre\" is an overclaim"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "\"Lamento tener que interrumpirle, pero...\"",
+  "replace": "\"Lamento tener que interrumpirlo, pero...\"",
+  "why": "leísmo"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "<i>¡Hala!</i> es una interjección coloquial de asombro",
+  "replace": "<i>¡Hala!</i> (España; en Colombia, <i>¡uy!</i>) es una interjección coloquial de asombro",
+  "why": "Spain interjection unlabelled"
+ },
+ {
+  "id": "fn-introducir-relato-atencion-c1",
+  "find": "<i>No te he liado, ¿no?</i> comprueba",
+  "replace": "<i>No te he liado, ¿no?</i> (España; en Colombia, <i>no te enredé, ¿no?</i>) comprueba",
+  "why": "Spain verb unlabelled"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "el que despecia",
+  "replace": "el que desprecia",
+  "why": "typo in the title"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "<i>Luis limpia el coche él</i>",
+  "replace": "<i>Luis limpia el carro él</i>",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "Luis limpia el coche él, no",
+  "replace": "Luis limpia el carro él, no",
+  "why": "coche is Spain"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "para desdeñar a alguien, un uso posible solo con referentes humanos.",
+  "replace": "para desdeñar a alguien, un uso típico con personas.",
+  "why": "also with things: el cacharro ese"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "demostrativo despectivo, solo con referente humano",
+  "replace": "demostrativo despectivo, típico con personas",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "con puro valor localizador, sin matiz despectivo",
+  "replace": "aquí con valor localizador, sin matiz despectivo",
+  "why": "postposed demonstratives are often scornful"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "El demostrativo pospuesto (<i>la casa esa</i>) no es despectivo con referentes no humanos: solo lo es aplicado a personas (<i>ese</i>, hablando de alguien).",
+  "replace": "El demostrativo pospuesto (<i>la casa esa</i>) no siempre es despectivo: puede solo localizar, pero con personas o cosas (<i>el cacharro ese</i>) a menudo desdeña.",
+  "why": "false that things cannot be scorned with ese"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "exige un objeto delimitado y contable: con un sustantivo no contable o genérico (<i>*me comí pollo</i>)",
+  "replace": "exige un objeto delimitado (también <i>me comí la sopa</i>): con un sustantivo sin determinante (<i>*me comí pollo</i>)",
+  "why": "countability is not required: se bebió el café"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "¿Con qué tipo de referente puede ser despectivo el demostrativo \"ese\"?",
+  "replace": "¿Con qué tipo de referente puede ser despectivo \"ese\" como pronombre, sin nombre al lado (\"no quiero saber nada de ese\")?",
+  "why": "with a noun it scorns things too (el cacharro ese); back \"solo con referentes humanos\" now true"
+ },
+ {
+  "id": "dc-deixis-c1",
+  "find": "saber nada de ___; es una mala persona. (demostrativo despectivo)",
+  "replace": "saber nada de ___; es un mal hombre. (demostrativo despectivo)",
+  "why": "esa was also right with una mala persona"
+ },
+ {
+  "id": "dc-focalizacion-c1",
+  "find": "a purely spoken device with no equivalent punctuation in writing.",
+  "replace": "a spoken device that writing can only approximate with a comma.",
+  "why": "the lesson itself writes it with a comma"
+ },
+ {
+  "id": "dc-focalizacion-c1",
+  "find": "Tiene una cara que es de impresión.",
+  "replace": "Tiene una cara que impresiona.",
+  "why": "que es de impresión is not natural"
+ },
+ {
+  "id": "dc-focalizacion-c1",
+  "find": "However many fools must have believed that story of his!",
+  "replace": "How many fools must have believed that story of his!",
+  "why": "wrong English"
+ },
+ {
+  "id": "dc-rematizacion-tematizacion-c1",
+  "find": "Both depend on the object being indefinite or generic, which is exactly what B2's tematización required to be definite.",
+  "replace": "The first depends on the object being indefinite or generic, where B2's tematización required a definite one.",
+  "why": "subject inversion does not depend on the object"
+ },
+ {
+  "id": "dc-rematizacion-tematizacion-c1",
+  "find": "En interrogativas indirectas el sujeto se pospone de forma casi obligatoria: <i>No sé a quién ha llamado Antonio</i>, nunca <i>*no sé a quién Antonio ha llamado</i>.",
+  "replace": "En interrogativas indirectas con <i>qué</i> o <i>(a) quién</i> el sujeto se pospone casi siempre: <i>No sé a quién ha llamado Antonio</i>; con <i>por qué</i> puede ir delante: <i>no sé por qué Antonio llamó</i>.",
+  "why": "depends on the interrogative; also Caribbean order"
+ },
+ {
+  "id": "dc-rematizacion-tematizacion-c1",
+  "find": "posposición obligatoria del sujeto en interrogativa indirecta",
+  "replace": "posposición casi obligatoria del sujeto en interrogativa indirecta",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-rematizacion-tematizacion-c1",
+  "find": "La posposición del sujeto en interrogativas indirectas no es estilística sino casi obligatoria: <i>*no sé a quién Antonio ha llamado</i> suena claramente agramatical, no solo marcado.",
+  "replace": "La posposición del sujeto en interrogativas indirectas con <i>qué</i> o <i>quién</i> es casi obligatoria: <i>no sé a quién Antonio ha llamado</i> suena muy forzado fuera del Caribe. Con <i>por qué</i> es libre.",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-rematizacion-tematizacion-c1",
+  "find": "¿Cuál es la posición obligatoria del sujeto",
+  "replace": "¿Cuál es la posición normal del sujeto",
+  "why": "overclaim"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "\"estos/aquellos\" split a single earlier sentence into two separate referents, assigning",
+  "replace": "\"estos\" takes the nearer noun (ancianos) and \"aquellos\" the farther one (jóvenes), assigning",
+  "why": "the rule was never stated and the English had it backwards"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "The former seemed helpless and the latter disillusioned.",
+  "replace": "The latter seemed helpless and the former disillusioned.",
+  "why": "estos is the latter, aquellos the former"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "<i>Paro, delincuencia, drogas: todo ello inquieta a la sociedad</i>",
+  "replace": "<i>Desempleo, delincuencia, drogas: todo ello inquieta a la sociedad</i>",
+  "why": "paro for unemployment is Spain; in Colombia it is a strike"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "<i>Esto es lo que ocurre: el paro aumenta",
+  "replace": "<i>Esto es lo que ocurre: el desempleo aumenta",
+  "why": "same"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "Paro, delincuencia, drogas: todo ello inquieta a la sociedad.",
+  "replace": "Desempleo, delincuencia, drogas: todo ello inquieta a la sociedad.",
+  "why": "same"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "\"Paro, delincuencia, drogas: todo ello inquieta.\" ¿A qué",
+  "replace": "\"Desempleo, delincuencia, drogas: todo ello inquieta.\" ¿A qué",
+  "why": "paro is Spain"
+ },
+ {
+  "id": "dc-mantenimiento-referente-c1",
+  "find": "Paro, delincuencia, drogas: todo ___ inquieta",
+  "replace": "Desempleo, delincuencia, drogas: todo ___ inquieta",
+  "why": "paro is Spain"
+ },
+ {
+  "id": "gr-sub-adv-causales-c1",
+  "find": "<i>gracias a que conduce muy bien, el coche no volcó</i>",
+  "replace": "<i>gracias a que maneja muy bien, el carro no se volcó</i>",
+  "why": "Spain vocabulary"
+ },
+ {
+  "id": "gr-sub-adv-concesivas-c1",
+  "find": "Con <i>aun si, aun cuando, incluso cuando</i>, la concesiva puede",
+  "replace": "Con <i>aun cuando, incluso cuando</i> (no <i>aun si</i>, que pide subjuntivo), la concesiva puede",
+  "why": "aun si does not take factual indicative"
+ },
+ {
+  "id": "gr-sub-adv-concesivas-c1",
+  "find": "<i>con el frío que hace y vas en tirantes</i>",
+  "replace": "<i>con el frío que hace y sales sin saco</i>",
+  "why": "ir en tirantes is Spain usage"
+ },
+ {
+  "id": "gr-sub-adv-concesivas-c1",
+  "find": "<i>ni siquiera si se pusiera de rodillas le perdonaría</i>",
+  "replace": "<i>ni siquiera si se pusiera de rodillas lo perdonaría</i>",
+  "why": "leísmo"
+ },
+ {
+  "id": "gr-sub-adv-concesivas-c1",
+  "find": "\"Ni siquiera si se pusiera de rodillas le perdonaría.\"",
+  "replace": "\"Ni siquiera si se pusiera de rodillas lo perdonaría.\"",
+  "why": "leísmo"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "el habla informal sustituye el imperfecto y el pluscuamperfecto de subjuntivo por el presente de indicativo",
+  "replace": "el habla informal sustituye el pluscuamperfecto de subjuntivo por el presente de indicativo",
+  "why": "a present protasis about the future is ordinary, not a substitution"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "puede sustituir tanto al imperfecto como al pluscuamperfecto de subjuntivo en la prótasis condicional: <i>si por casualidad mañana estoy bien, te aviso</i> (en vez de \"estuviera\"), <i>si hubieras llegado un minuto antes, habrías visto toda la escena</i> puede oírse también como <i>si llegas un minuto antes, habrías visto toda la escena</i>.",
+  "replace": "puede sustituir al pluscuamperfecto de subjuntivo (y al condicional compuesto) al hablar de un pasado que no ocurrió: <i>si lo sé, no vengo</i> (por \"si lo hubiera sabido, no habría venido\"); <i>si llegas un minuto antes, ves toda la escena</i> (por \"si hubieras llegado..., habrías visto...\").",
+  "why": "si mañana estoy bien is a normal open condition; llegas + habrías visto is not the colloquial pattern"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "Sustituir el imperfecto o el pluscuamperfecto de subjuntivo por el presente de indicativo en la prótasis (<i>si llegas un minuto antes, habrías visto...</i>) es",
+  "replace": "Sustituir el pluscuamperfecto de subjuntivo por el presente de indicativo (<i>si llegas un minuto antes, ves...</i>) es",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "tanto al imperfecto como al pluscuamperfecto de subjuntivo (si llegas... por si llegaras.../si hubieras llegado...)",
+  "replace": "al pluscuamperfecto de subjuntivo: si lo sé, no vengo, por si lo hubiera sabido, no habría venido",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "<i>como me dé plantón, se va a enterar</i>",
+  "replace": "<i>como me deje plantado, se va a enterar</i>",
+  "why": "dar plantón is Spain-leaning"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "<i>como me dé plantón...</i>",
+  "replace": "<i>como me deje plantado...</i>",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-condicionales-c1",
+  "find": "In case it rains, the ceremony moves indoors.",
+  "replace": "If it should rain, the ceremony will move indoors.",
+  "why": "en caso de que is if, not in case"
+ },
+ {
+  "id": "gr-sub-adv-consecutivas-c1",
+  "find": "que no hay quien le aguante",
+  "replace": "que no hay quien lo aguante",
+  "why": "leísmo"
+ },
+ {
+  "id": "gr-sub-adv-consecutivas-c1",
+  "find": "<i>es de un patoso...</i>",
+  "replace": "<i>es de un torpe...</i>",
+  "why": "patoso is Spain"
+ },
+ {
+  "id": "gr-sub-adv-consecutivas-c1",
+  "find": "ahora está sin blanca!",
+  "replace": "ahora está sin un peso!",
+  "why": "sin blanca is Spain"
+ },
+ {
+  "id": "gr-sub-adv-lugar-modo-c1",
+  "find": "y siempre exige subjuntivo, nunca indicativo.",
+  "replace": "y en este uso exige subjuntivo.",
+  "why": "dismissive como si takes the indicative"
+ },
+ {
+  "id": "gr-sub-adv-finales-c1",
+  "find": "para que te dejen pasar, llevar DNI",
+  "replace": "para que te dejen pasar, llevar la cédula",
+  "why": "DNI is Spain"
+ },
+ {
+  "id": "gr-sub-adv-finales-c1",
+  "find": "\"Para\" + infinitivo o adjetivo no siempre",
+  "replace": "\"Para\" + infinitivo no siempre",
+  "why": "para does not take an adjective here"
+ },
+ {
+  "id": "gr-sub-adv-finales-c1",
+  "find": "(locución final)",
+  "replace": "(locución final, tres letras)",
+  "why": "propósito and objetivo were also right"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "<i>Antes de sacar el carné de conducir me saldrán canas</i>",
+  "replace": "<i>Antes de sacar la licencia de conducir me saldrán canas</i>",
+  "why": "carné de conducir is Spain"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "\"Antes de sacar el carné de conducir me saldrán canas.\"",
+  "replace": "\"Antes de sacar la licencia de conducir me saldrán canas.\"",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "Que sacar el carné es tan improbable",
+  "replace": "Que sacar la licencia es tan improbable",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "Que ya sacó el carné",
+  "replace": "Que ya sacó la licencia",
+  "why": "same"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "este proyecto presentaré mi dimisión",
+  "replace": "este proyecto presentaré mi renuncia",
+  "why": "dimisión is Spain"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "de delimitación como <i>desde que, hasta que</i>, aparece",
+  "replace": "de delimitación como <i>hasta que</i>, aparece",
+  "why": "the negation after desde que is real"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "(negación expletiva, sin valor negativo real)",
+  "replace": "(confirmar, tú; negación expletiva, sin valor negativo real)",
+  "why": "no verb was given, many answers fitted"
+ },
+ {
+  "id": "gr-sub-adv-temporales-c1",
+  "find": "we will keep informing.",
+  "replace": "we will keep you informed.",
+  "why": "wrong English"
+ },
+ {
+  "id": "gr-sub-sustantivas-c1",
+  "find": "la sustantiva-sujeto también pide subjuntivo, pero el orden queda fijo, preverbal.",
+  "replace": "la sustantiva-sujeto también pide subjuntivo, y lo normal es que vaya detrás: <i>me da pena que te vayas</i>.",
+  "why": "false: the normal order is postverbal"
+ },
+ {
+  "id": "gr-sub-sustantivas-c1",
+  "find": "el modo es indicativo y el orden también fijo: <i>que no hayas",
+  "replace": "la sustantiva-objeto va en indicativo, la sustantiva-sujeto en subjuntivo y delante: <i>que no hayas",
+  "why": "the example's subject clause is subjunctive (hayas)"
+ },
+ {
+  "id": "gr-sub-sustantivas-c1",
+  "find": "(implicativo, modo indicativo)",
+  "replace": "(entregar, tú, imperfecto de subjuntivo)",
+  "why": "the hint said indicative and the key is subjunctive"
+ },
+ {
+  "id": "gr-sub-sustantivas-c1",
+  "find": "indicativo, con orden fijo (sujeto preverbal)",
+  "replace": "subjuntivo y delante (que no hayas aprobado implica...); la sustantiva-objeto va en indicativo",
+  "why": "keyed answer false"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "al comparar \"yo, el que te apoyé\" con \"vosotros, los que os portasteis\"",
+  "replace": "al comparar \"yo, el que te apoyé\" con \"nosotros, los que nos portamos\"",
+  "why": "vosotros taught as the default"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "Una relativa especificativa no admite un posesivo antepuesto al nombre, aunque sí",
+  "replace": "Una relativa especificativa normalmente rechaza un posesivo antepuesto al nombre (salvo para distinguir entre varios: <i>mi hermano que vive en Cali</i>), aunque sí admite",
+  "why": "not absolute"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "Pero con 2.ª persona del plural, solo la concordancia directa funciona: <i>vosotros, los que os portasteis tan bien</i> es correcto, y <i>*vosotros, los que se portaron tan bien</i>, con 3.ª persona, no lo es.",
+  "replace": "Pero con <i>nosotros</i> (y, en España, <i>vosotros</i>) solo la concordancia directa funciona: <i>nosotros, los que nos portamos tan bien</i> es correcto, y <i>*nosotros, los que se portaron tan bien</i>, con 3.ª persona, no lo es.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "<i>come cuanto te apetezca</i>",
+  "replace": "<i>come cuanto te provoque</i>",
+  "why": "apetecer is Spain, provocar Colombia"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "introducidas en una oración aparte por \"con el/la/lo cual\"",
+  "replace": "introducidas en una oración aparte por \"el/la/lo cual\"",
+  "why": "stray con: the example is a la cual"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "la han expedientado por eso",
+  "replace": "la han sancionado por eso",
+  "why": "expedientar is Spain"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "El posesivo prenominal bloquea la relativa restrictiva (<i>*mi frase que acabas de leer</i>): para combinarlos, el posesivo debe ir",
+  "replace": "El posesivo prenominal casi siempre bloquea la relativa restrictiva (<i>*mi frase que acabas de leer</i>): para combinarlos, lo normal es que el posesivo vaya",
+  "why": "not absolute"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "con 2.ª persona del plural, solo vale la concordancia directa (<i>vosotros, los que os portasteis</i>), nunca la de 3.ª persona.",
+  "replace": "con <i>nosotros</i> solo vale la concordancia directa (<i>nosotros, los que nos portamos</i>), nunca la de 3.ª persona.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "cosa que me pareció muy raro.",
+  "replace": "cosa que me pareció muy rara.",
+  "why": "agreement with cosa"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "Vosotros, los que os portasteis tan bien.",
+  "replace": "Nosotros, los que nos portamos tan bien.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-sub-adjetivas-relativo-c1",
+  "find": "Vosotros, los que se portaron tan bien.",
+  "replace": "Nosotros, los que se portaron tan bien.",
+  "why": "vosotros as default"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "Only \"lo que\" can. \"El cual\"",
+  "replace": "Only \"lo que\" or \"lo cual\" can. \"El cual\"",
+  "why": "lo cual does too, as the lesson shows"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "también puede funcionar como complemento del propio sustantivo: <i>es",
+  "replace": "introduce una oración que modifica al propio sustantivo: <i>es",
+  "why": "que is the object of recomendó, not a noun complement"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "un uso que ningún otro relativo cubre de la misma manera.",
+  "replace": "un uso en el que solo compite <i>cuanto</i>, más culto.",
+  "why": "cuanto and quien also head free relatives"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "Restricción clave: antecedente oracional exige \"lo que\"",
+  "replace": "Restricción clave: antecedente oracional exige \"lo que\" o \"lo cual\"",
+  "why": "lo cual omitted"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "el relativo con artículo SOLO puede aparecer como \"lo que\", nunca como \"el que\":",
+  "replace": "el relativo con artículo SOLO puede aparecer en neutro, \"lo que\" o \"lo cual\", nunca como \"el que\":",
+  "why": "lo cual omitted"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "tiene que ser <i>El lugar estaba lejos, lo que era un problema</i>.",
+  "replace": "tiene que ser <i>El lugar estaba lejos, lo que (o lo cual) era un problema</i>.",
+  "why": "lo cual omitted"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "Sin preposición, en una explicativa, resulta agramatical: <i>*la chica la cual me encontré</i> (tiene que ser \"que\" o \"a la que\").",
+  "replace": "Sin preposición solo cabe en una explicativa, entre comas (<i>mis tíos, los cuales viven en Cali</i>); en una especificativa es agramatical: <i>*la chica la cual me encontré</i> (tiene que ser \"que\" o \"a la que\").",
+  "why": "backwards: bare el cual is fine in explicativas and bad in especificativas"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "exige \"lo que\": el relativo con artículo definido",
+  "replace": "exige \"lo que\" o \"lo cual\": el relativo con artículo definido",
+  "why": "lo cual omitted"
+ },
+ {
+  "id": "gr-relativos-c1",
+  "find": "\"El cual\" sin preposición en una relativa explicativa resulta agramatical o, como mínimo, muy forzado: casi siempre necesita ir precedido de una preposición para sonar natural.",
+  "replace": "\"El cual\" sin preposición es agramatical en una especificativa (<i>*la chica la cual vi</i>); en una explicativa, entre comas, es correcto pero formal.",
+  "why": "backwards"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "La mayoría de los imperativos en C1 no son órdenes en absoluto: son",
+  "replace": "Muchos imperativos en C1 no son órdenes: son",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "que casi nunca es \"mandar\".",
+  "replace": "que a menudo no es \"mandar\".",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "<i>¡Dale!</i> expresa molestia o irritación ante",
+  "replace": "<i>¡Dale!</i> (en España; en Colombia suele ser \"listo, de acuerdo\") expresa molestia o irritación ante",
+  "why": "in Latin America dale means OK"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "\"¡Dale!\" dicho ante la insistencia de alguien expresa...",
+  "replace": "En España, \"¡Dale!\" dicho ante la insistencia de alguien expresa...",
+  "why": "same"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "solo funciona con \"y\" + futuro: no es",
+  "replace": "suele llevar \"y\" + futuro, o presente (<i>ven y te cuento</i>): no es",
+  "why": "not only the future"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "Ándale, que se hace tarde, he dicho.",
+  "replace": "Vete ya, que se hace tarde, he dicho.",
+  "why": "ándale is Mexican and clashes with he dicho"
+ },
+ {
+  "id": "gr-imperativo-c1",
+  "find": "Come on, it's getting late, I said so.",
+  "replace": "Go now, it's getting late, and that's final.",
+  "why": "he dicho closes the matter"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "Obligatorio ante una oración con verbo conjugado",
+  "replace": "Opcional ante una oración con verbo conjugado",
+  "why": "me preocupa que no me lo haya dicho is normal"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "el artículo es obligatorio: <i>Me preocupa el que no me lo haya dicho todavía</i>, <i>El que sea listo lo conseguirá</i>. Sin el artículo, estas oraciones no pueden funcionar como sujeto nominal.",
+  "replace": "el artículo es opcional y da un tono más formal: <i>Me preocupa (el) que no me lo haya dicho todavía</i>, <i>(El) que sea listo no basta</i>. Solo es obligatorio en <i>el hecho de que</i>.",
+  "why": "false rule; el que sea listo lo conseguirá is a relative"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "¿Cuándo es obligatorio el artículo ante una oración con \"que\" como sujeto?",
+  "replace": "¿Qué hace el artículo en \"me preocupa el que no me lo haya dicho\"?",
+  "why": "keyed answer false"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "Nunca es obligatorio",
+  "replace": "Es obligatorio siempre",
+  "why": "rebuilt options"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "Siempre que esa oración funcione como sujeto nominal",
+  "replace": "Es opcional y da un tono más formal",
+  "why": "keyed answer false"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "Solo en registro coloquial",
+  "replace": "Lo vuelve coloquial",
+  "why": "rebuilt options"
+ },
+ {
+  "id": "gr-articulo-definido-c1",
+  "find": "(neutro + adjetivo)",
+  "replace": "(neutro + adverbio)",
+  "why": "mal is an adverb"
+ },
+ {
+  "id": "gr-articulo-indefinido-c1",
+  "find": "<i>Tiene una cara que es de impresión</i>",
+  "replace": "<i>Tiene una cara que impresiona</i>",
+  "why": "not natural"
+ },
+ {
+  "id": "gr-articulo-indefinido-c1",
+  "find": "Un sujeto indefinido de lectura genérica es incompatible con un predicado que asigna una propiedad definitoria: <i>*un gato es cruce de siamés y gato común</i> no funciona como definición (haría falta \"el gato\").",
+  "replace": "Un sujeto indefinido genérico sirve para definir (<i>un gato es un felino</i>), pero no con lo que solo vale para la especie entera: <i>*un dinosaurio se extinguió</i> (haría falta \"el dinosaurio\").",
+  "why": "false: un gato es un felino is a normal definition"
+ },
+ {
+  "id": "gr-articulo-indefinido-c1",
+  "find": "Un sujeto indefinido con lectura genérica no funciona bien en definiciones de propiedad: para definir qué es un gato, el español prefiere el artículo definido genérico (<i>el gato es...</i>), no el indefinido.",
+  "replace": "Un sujeto indefinido genérico define (<i>un gato es un felino</i>), pero no admite predicados de especie: se dice <i>el dinosaurio se extinguió</i>, no <i>un dinosaurio</i>.",
+  "why": "same"
+ },
+ {
+  "id": "gr-articulo-indefinido-c1",
+  "find": "\"Un tal\" siempre marca que el nombre que sigue es desconocido para el oyente",
+  "replace": "\"Un tal\" suele marcar que el nombre que sigue es desconocido para quien habla o para el oyente",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "(the abstract result: <i>el fruto de su trabajo</i>)",
+  "replace": "(the result, <i>el fruto de su trabajo</i>, or the fruit of a plant in botany)",
+  "why": "fruto is also concrete"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "el fruto es un resultado abstracto; la fruta",
+  "replace": "el fruto es un resultado (o el fruto de una planta); la fruta",
+  "why": "fruto is also concrete"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "(a whole cultivated region);",
+  "replace": "(a larger plot or cultivated region; in Colombia also the home plot);",
+  "why": "in Colombia huerta is the ordinary vegetable plot"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "Con \"el azúcar/la azúcar\", ¿cómo debe concordar el adjetivo?",
+  "replace": "Con \"la azúcar\", ¿cómo debe concordar el adjetivo?",
+  "why": "el azúcar blanca is also accepted by RAE"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "<i>la azúcar blanca</i>, nunca <i>*la azúcar blanco</i>.",
+  "replace": "<i>la azúcar blanca</i>, nunca <i>*la azúcar blanco</i> (la RAE admite, eso sí, <i>el azúcar blanca</i>).",
+  "why": "known exception"
+ },
+ {
+  "id": "gr-genero-sustantivos-c1",
+  "find": "(lo que se come)",
+  "replace": "(lo que se come, de la familia de \"fruto\")",
+  "why": "verdura and carne also fitted"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "<i>régimen</i> (acento en \"gi\")",
+  "replace": "<i>régimen</i> (acento en \"ré\")",
+  "why": "wrong syllable"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "plural obligatorio para un solo objeto",
+  "replace": "plural habitual para un solo objeto",
+  "why": "the singular exists"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "y son gramaticalmente plurales sin que exista una forma singular equivalente de uso normal.",
+  "replace": "y suelen ir en plural, aunque el singular (<i>la tenaza, el alicate</i>) también se usa, sobre todo en América.",
+  "why": "el alicate is normal in Colombia"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "no tienen un singular de uso normal para referirse al mismo objeto: tratarlos como si \"una tenaza\" nombrara el objeto completo es un error de número, no solo de estilo.",
+  "replace": "suelen ir en plural aunque nombren un solo objeto; el singular (<i>el alicate, la tenaza</i>) también es correcto y común en América.",
+  "why": "false error"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "\"los restos\" casi siempre implica algo que quedó tras una destrucción o una muerte, no simplemente \"lo que sobra\".",
+  "replace": "\"los restos\" suele ser lo que quedó tras una destrucción, una muerte o una comida, no la parte que falta de un todo.",
+  "why": "restos de comida"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "El especímen recogido",
+  "replace": "El espécimen recogido",
+  "why": "misspelled"
+ },
+ {
+  "id": "gr-numero-sustantivos-c1",
+  "find": "celos: envidia sentimental",
+  "replace": "celos: temor de perder a quien se quiere",
+  "why": "jealousy is not envy"
+ },
+ {
+  "id": "gr-demostrativos-c1",
+  "find": "con un matiz added de sorpresa",
+  "replace": "con un matiz añadido de sorpresa",
+  "why": "English word left in"
+ },
+ {
+  "id": "gr-demostrativos-c1",
+  "find": "un orden imposible fuera de la exclamación.",
+  "replace": "un orden que, fuera de la exclamación, pide artículo: <i>el hombre este</i>.",
+  "why": "false: el hombre este is common"
+ },
+ {
+  "id": "gr-demostrativos-c1",
+  "find": "lo dicho en segundo lugar es \"esto\", lo dicho en primer lugar es \"aquello\".",
+  "replace": "lo dicho en segundo lugar es \"este\", lo dicho en primer lugar es \"aquel\".",
+  "why": "not neuters"
+ },
+ {
+  "id": "gr-posesivos-c1",
+  "find": "que no admite otro orden: <i>*mía hija</i> no existe.",
+  "replace": "que no se invierte (<i>*mía hija</i> no existe); en Colombia se oye más <i>mi amor, mija</i>.",
+  "why": "preposed vocatives are the Latin American norm"
+ },
+ {
+  "id": "gr-posesivos-c1",
+  "find": "son fijas: no se pueden invertir ni sustituir por la forma prenominal habitual (<i>mi hija</i>) sin perder el matiz afectivo.",
+  "replace": "no se pueden invertir (<i>*mía hija</i>); en América la forma antepuesta como vocativo (<i>mi amor, mijo</i>) es igual de afectuosa.",
+  "why": "false for Latin America"
+ },
+ {
+  "id": "gr-posesivos-c1",
+  "find": "Este proyecto tiene su miga",
+  "replace": "Este proyecto tiene su ciencia",
+  "why": "tener miga is Spain"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "what separates fluent registration from",
+  "replace": "what separates fluent Spanish from",
+  "why": "wrong English"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "exigen un objeto delimitado, contable: <i>",
+  "replace": "exigen un objeto delimitado: <i>",
+  "why": "countability not required: se bebió el café"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "si se le añadiera un artículo (<i>*Valencia, la tierra de naranjos</i>), sonaría",
+  "replace": "con artículo (<i>Valencia, la tierra de los naranjos</i>) sonaría",
+  "why": "not ungrammatical"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "no con ordenador.",
+  "replace": "no en computador.",
+  "why": "ordenador is Spain"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "Segovia, ciudad de acueductos romanos, recibe",
+  "replace": "Segovia, ciudad de iglesias románicas, recibe",
+  "why": "Segovia has one aqueduct"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "Segovia, city of Roman aqueducts, receives",
+  "replace": "Segovia, city of Romanesque churches, receives",
+  "why": "same"
+ },
+ {
+  "id": "gr-nombres-escuetos-c1",
+  "find": "(sin artículo, complemento predicativo)",
+  "replace": "(director, en femenino; sin artículo, complemento predicativo)",
+  "why": "jefa and coordinadora also fitted"
+ },
+ {
+  "id": "gr-clases-adjetivos-c1",
+  "find": "a detail that trips up even careful speakers, since every other possessive in Spanish agrees with the possessor.",
+  "replace": "as <i>nuestro</i> does, a detail that trips up English speakers used to an unchanging whose.",
+  "why": "false: Spanish possessives agree with the thing possessed"
+ },
+ {
+  "id": "gr-clases-adjetivos-c1",
+  "find": "verde botella para el salón.",
+  "replace": "verde botella para la sala.",
+  "why": "salón for living room is Spain"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "which is precisely why the verb stays plural.",
+  "replace": "while the verb agrees with the unspoken \"nosotras\".",
+  "why": "distribution is not why the verb is plural"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "pero la acción conjunta lleva el verbo en plural. Con valor",
+  "replace": "y el verbo concuerda con el \"nosotras\" callado; también es correcto <i>cada una se fue por su lado</i>. Con valor",
+  "why": "the singular is equally right"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "queda invariable: <i>come cuanto quieras</i>.",
+  "replace": "puede ser neutro (<i>come cuanto quieras</i>) o concordar (<i>vengan cuantos quieran</i>).",
+  "why": "not invariable"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "\"Cualquiera\": invariable, nunca antepuesto a un sustantivo",
+  "replace": "\"Cualquiera\": con \"-a\" detrás del sustantivo, \"cualquier\" delante",
+  "why": "false: cualquier libro is the normal form"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "Con sustantivo, pierde la \"-a\" y va SIEMPRE detrás: <i>un libro cualquiera</i>, nunca <i>*el libro cualquiera</i> ni <i>*cualquiera libro</i>.",
+  "replace": "Delante del sustantivo pierde la \"-a\" (<i>cualquier libro</i>); detrás la conserva (<i>un libro cualquiera</i>): nunca <i>*cualquiera libro</i>.",
+  "why": "backwards: it loses -a before the noun and keeps it after"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "\"Cualquiera\" nunca precede a un sustantivo en su forma plena, pierde la \"a\" final y se pospone: <i>un libro cualquiera</i>, jamás <i>*cualquiera libro</i> ni <i>*el libro cualquiera</i>.",
+  "replace": "\"Cualquiera\" nunca precede a un sustantivo en su forma plena: delante es <i>cualquier libro</i>, detrás <i>un libro cualquiera</i>, jamás <i>*cualquiera libro</i>.",
+  "why": "backwards"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "(invariable, pospuesto)",
+  "replace": "(forma plena, pospuesta)",
+  "why": "plural is cualesquiera"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "En comparativas de cantidad, el término de comparación se introduce con <i>de lo que</i> (no \"que\")",
+  "replace": "En comparativas de cantidad, si el término es una oración se introduce con <i>de lo que</i> (no \"que\")",
+  "why": "sabe más que yo is right"
+ },
+ {
+  "id": "gr-cuantificadores-propios-c1",
+  "find": "sugiere justo el punto adecuado, no un exceso.",
+  "replace": "sugiere el punto adecuado; en América suele valer \"muy\" (<i>bien caro</i>).",
+  "why": "in Latin America bien means very"
+ },
+ {
+  "id": "gr-exclamativos-c1",
+  "find": "the whole construction depends on an inflected evaluative adjective agreeing with the noun it quantifies.",
+  "replace": "\"cuántos\" agrees with an evaluative adjective used as a noun.",
+  "why": "there is no separate noun"
+ },
+ {
+  "id": "gr-exclamativos-c1",
+  "find": "con un adjetivo evaluativo que concuerda en género y número (\"inocentes\"), y con",
+  "replace": "con un adjetivo valorativo usado como nombre (\"inocentes\"), con el que concuerda \"cuántos\", y con",
+  "why": "cuántos agrees, not the adjective"
+ },
+ {
+  "id": "gr-exclamativos-c1",
+  "find": "El adjetivo evaluativo tras \"cuántos/as\" debe concordar en género y número con el sustantivo: <i>",
+  "replace": "\"Cuántos/as\" debe concordar en género y número con el nombre que sigue: <i>",
+  "why": "same"
+ },
+ {
+  "id": "gr-exclamativos-c1",
+  "find": "¿Con qué debe concordar el adjetivo evaluativo tras \"cuántos/as\"?",
+  "replace": "¿Con qué debe concordar \"cuántos/as\" en \"¡cuántos inocentes!\"?",
+  "why": "same"
+ },
+ {
+  "id": "gr-exclamativos-c1",
+  "find": "However many problems this decision must have spared us!",
+  "replace": "How many problems this decision must have spared us!",
+  "why": "wrong English"
+ }
+]

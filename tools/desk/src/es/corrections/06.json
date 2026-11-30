@@ -1,0 +1,926 @@
+[
+ {
+  "id": "fn-prohibir-b1",
+  "find": "Se prohíbe aparcar en",
+  "replace": "Se prohíbe estacionar en",
+  "why": "aparcar is Spain"
+ },
+ {
+  "id": "fn-prohibir-b1",
+  "find": "prohíbe aparcar aquí",
+  "replace": "prohíbe estacionar aquí",
+  "why": "aparcar is Spain"
+ },
+ {
+  "id": "fn-prohibir-b1",
+  "find": "hacer fotografías",
+  "replace": "tomar fotografías",
+  "why": "LatAm collocation"
+ },
+ {
+  "id": "fn-prohibir-b1",
+  "find": "The sign-only extremes",
+  "replace": "Two extremes: a sign, one person",
+  "why": "no + subjunctive is not sign only"
+ },
+ {
+  "id": "nt-necesidad-obligacion-b1",
+  "find": "hinge on something entirely outside your control,",
+  "replace": "hinge on something else,",
+  "why": "depende de ti is possible"
+ },
+ {
+  "id": "nt-necesidad-obligacion-b1",
+  "find": "Todo ___ del tiempo.",
+  "replace": "Todo ___ la suerte.",
+  "why": "keyed \"depende de\" gave \"depende de del tiempo\""
+ },
+ {
+  "id": "nt-necesidad-obligacion-b1",
+  "find": "consigo el visado",
+  "replace": "consigo la visa",
+  "why": "Spain word"
+ },
+ {
+  "id": "nt-necesidad-obligacion-b1",
+  "find": "encontramos aparcamiento",
+  "replace": "encontramos parqueadero",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-habilidad-b1",
+  "find": "are both correct; <i>para</i> is slightly more common with skills/subjects, <i>en</i> with activities.",
+  "replace": "are both correct and largely interchangeable with subjects, skills and activities.",
+  "why": "unsupported distinction"
+ },
+ {
+  "id": "task-b1-pedir",
+  "find": "¿Te vale el domingo?",
+  "replace": "¿Te sirve el domingo?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "task-b1-pedir",
+  "find": "¿Me prestas el coche este finde?",
+  "replace": "¿Me prestas el carro este fin de semana?",
+  "why": "Spain usage"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "estropearse",
+  "replace": "dañarse",
+  "why": "Colombian default"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "Se estropeó el coche.\nVaya",
+  "replace": "Se dañó el carro.\nVaya",
+  "why": "Colombian default"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "Se estropeó el coche.\n___",
+  "replace": "Se dañó el carro.\n___",
+  "why": "Colombian default"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "with no opinion of its own: deliberately empty",
+  "replace": "with little beyond mild surprise or sympathy: deliberately light",
+  "why": "vaya does carry a reaction"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "Yeah, I know, keep going.",
+  "replace": "Yeah, right, keep going.",
+  "why": "ya is not I know here"
+ },
+ {
+  "id": "fn-seguir-relato-interes-b1",
+  "find": "compromiso con el relato",
+  "replace": "interés por el relato",
+  "why": "calque of engagement"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Perdona, pero, ¿puedo...? apologizes",
+  "replace": "Perdona, pero ¿puedo...? apologizes",
+  "why": "no comma after pero"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "because interrupting is the one social move that needs permission asked in advance, not forgiveness sought afterward.",
+  "replace": "because an interruption lands better with permission asked in advance than with forgiveness sought afterward.",
+  "why": "overclaim"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Perdona/Lo siento, pero, ¿puedo",
+  "replace": "Perdona/Lo siento, pero ¿puedo",
+  "why": "no comma after pero"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Lo siento, pero, ¿puedo añadir",
+  "replace": "Lo siento, pero ¿puedo añadir",
+  "why": "no comma after pero"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Perdona, ___, ¿puedo",
+  "replace": "Perdona, ___ ¿puedo",
+  "why": "no comma after pero"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Disculpe que le interrumpa.",
+  "replace": "Disculpe que lo interrumpa.",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "fn-interrumpir-b1",
+  "find": "Disculpe que le interrumpa, pero",
+  "replace": "Disculpe que lo interrumpa, pero",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-b1",
+  "find": "Cervantes murió el 23 de abril",
+  "replace": "Cervantes murió en 1616",
+  "why": "he died on the 22nd"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-b1",
+  "find": "Cervantes died on 23 April",
+  "replace": "Cervantes died in 1616",
+  "why": "he died on the 22nd"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-b1",
+  "find": "(past ignorance of a fact) stays indicative.",
+  "replace": "(past ignorance of a fact) normally stays indicative, though the subjunctive is also heard.",
+  "why": "no sabía que + subjunctive is accepted"
+ },
+ {
+  "id": "fn-conocimiento-desconocimiento-b1",
+  "find": "vendrá",
+  "replace": "viniera",
+  "why": "vendrá was a second right option"
+ },
+ {
+  "id": "fn-pedir-informacion-b1",
+  "find": "Once the question is embedded, word order becomes statement order, not question order: <i>¿Sabes dónde está?</i>, never <i>*¿Sabes dónde es?</i>-style question inversion inside the embedding.",
+  "replace": "Unlike English, Spanish keeps the question's word order when it is embedded: <i>¿Dónde está la estación?</i>, <i>¿Sabes dónde está la estación?</i>, not <i>*¿Sabes dónde la estación está?</i>",
+  "why": "false rule, contradicts own quiz"
+ },
+ {
+  "id": "fn-pedir-informacion-b1",
+  "find": "The same embedded pattern covers person",
+  "replace": "Any of these direct questions can go inside the frame: person",
+  "why": "examples are not embedded"
+ },
+ {
+  "id": "fn-pedir-informacion-b1",
+  "find": "fuisteis",
+  "replace": "fueron",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-llamada-transaccional-b1",
+  "find": "¿Dígame?",
+  "replace": "¿Aló?",
+  "why": "dígame is Spain"
+ },
+ {
+  "id": "gn-llamada-transaccional-b1",
+  "find": "Vale, de acuerdo.",
+  "replace": "Bueno, de acuerdo.",
+  "why": "vale is Spain"
+ },
+ {
+  "id": "nt-reflexion-expresion-b1",
+  "find": "and it is reflexive: you cannot simply \"cuenta\" something the way you might expect from the bare verb contar, which instead means \"to tell/count.\"",
+  "replace": "and it is reflexive: it is built on dar and the noun cuenta, not on the verb contar, which means \"to tell/count.\"",
+  "why": "wrong derivation"
+ },
+ {
+  "id": "nt-reflexion-expresion-b1",
+  "find": "<i>conocer</i> (A1) contrasts with both: knowing a fact is different from knowing a person or place.",
+  "replace": "<i>saber</i> (a fact) contrasts with <i>conocer</i> (a person or place).",
+  "why": "the contrast is saber and conocer"
+ },
+ {
+  "id": "nt-reflexion-expresion-b1",
+  "find": "does \"darse cuenta\" always need?",
+  "replace": "does \"darse cuenta\" need before what was realised?",
+  "why": "me di cuenta can stand alone"
+ },
+ {
+  "id": "gn-generos-orales-b1",
+  "find": "Le esperamos",
+  "replace": "Lo esperamos",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "task-b1-conversar",
+  "find": "Spanish expects these roughly every three or four sentences. Their absence reads as boredom.",
+  "replace": "As a rule of thumb, give one every three or four sentences. Their absence can read as boredom.",
+  "why": "invented figure stated as fact"
+ },
+ {
+  "id": "task-b1-conversar",
+  "find": "Roughly how often does Spanish expect a listening signal?",
+  "replace": "As a rule of thumb, how often should you give a listening signal?",
+  "why": "invented figure stated as fact"
+ },
+ {
+  "id": "task-b1-conversar",
+  "find": "¿Bicicletas? Anda ya.",
+  "replace": "¿Bicicletas? No te creo.",
+  "why": "Spain idiom"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "Plain \"que\" cannot follow a preposition in careful Spanish: \"la persona que hablé\" is not standard for \"the person I spoke to\". Once a preposition is involved, the article has to reappear and agree with what it points back to:",
+  "replace": "After a preposition, plain \"que\" is not used for people: \"the person I spoke to\" is \"la persona con la que hablé\". For things, bare que survives in formal style (la casa en que vivo). The safe choice is the article, agreeing with what it points back to:",
+  "why": "false: en que, con que are correct with things"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "Bare <i>que</i> after a preposition sounds foreign:",
+  "replace": "With people, bare <i>que</i> after a preposition sounds foreign:",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "A bare <i>que</i> right after a preposition (<i>*la chica de que te hablé</i>)",
+  "replace": "For a person, a bare <i>que</i> right after a preposition (<i>*la chica de que te hablé</i>)",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "Tras preposición, ¿",
+  "replace": "Con personas, tras preposición, ¿",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "para el que le interese",
+  "replace": "para el que esté interesado",
+  "why": "ungrammatical: interesar needs al que"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "<b>el que</b> le interese</i>",
+  "replace": "<b>el que</b> esté interesado</i>",
+  "why": "ungrammatical: interesar needs al que"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "without it, slightly less careful)",
+  "replace": "without it, equally correct)",
+  "why": "plain que is fully correct"
+ },
+ {
+  "id": "gr-el-que-relativos-b2",
+  "find": "te hablé es enorme. (fem.)",
+  "replace": "te hablé es enorme. (artículo + que)",
+  "why": "la cual and que also fit"
+ },
+ {
+  "id": "gn-describir-persona-b1",
+  "find": "él se enfadó muchísimo...",
+  "replace": "él se enojó muchísimo...",
+  "why": "LatAm default"
+ },
+ {
+  "id": "gn-describir-persona-b1",
+  "find": "él se enfadó muchísimo. La",
+  "replace": "él se enojó muchísimo. La",
+  "why": "LatAm default"
+ },
+ {
+  "id": "gn-describir-persona-b1",
+  "find": "(cambiar mucho, pretérito perfecto)",
+  "replace": "(cambiar, pretérito perfecto)",
+  "why": "key omits mucho"
+ },
+ {
+  "id": "gn-describir-lugar-b1",
+  "find": "Es un piso ruidoso",
+  "replace": "Es un apartamento ruidoso",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-describir-lugar-b1",
+  "find": "está el aseo y",
+  "replace": "está el baño y",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-describir-lugar-b1",
+  "find": "la cocina y el salón.",
+  "replace": "la cocina y la sala.",
+  "why": "Spain word"
+ },
+ {
+  "id": "nt-cualidad-generalidad-b1",
+  "find": "the other is a physical LIKENESS to something else), and mixing them up is a common, gate-checkable slip.",
+  "replace": "the other is a LIKENESS to something else), and mixing them up is a common slip.",
+  "why": "not only physical; internal jargon"
+ },
+ {
+  "id": "nt-cualidad-generalidad-b1",
+  "find": "Parece su madre.",
+  "replace": "Se parece su madre.",
+  "why": "parece + noun can mean looks like"
+ },
+ {
+  "id": "dc-intensificacion-discurso-b1",
+  "find": "¡Esta tarta está",
+  "replace": "¡Esta torta está",
+  "why": "Spain word"
+ },
+ {
+  "id": "dc-intensificacion-discurso-b1",
+  "find": "Fue, con diferencia, el",
+  "replace": "Fue, de lejos, el",
+  "why": "Spain idiom"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "(right next to, closer than <i>al lado de</i>)",
+  "replace": "(right next to, like <i>al lado de</i>)",
+  "why": "no closeness difference"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "(in the surrounding area): all still take <i>de</i> before their landmark, following the A1/A2 rule.",
+  "replace": "(in the surrounding area): <i>junto</i> takes <i>a</i>, the others take <i>de</i> before their landmark.",
+  "why": "junto a takes a"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "Every fine-grained position word here still takes <i>de</i> before its landmark, exactly as at A1/A2. The rule never relaxes as the vocabulary grows.",
+  "replace": "Most position words take <i>de</i> before their landmark (<i>al fondo del pasillo</i>), but <i>junto</i> and <i>frente</i> take <i>a</i>: <i>junto a la ventana</i>, <i>frente al banco</i>.",
+  "why": "false: junto a, frente a"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "<i>Junto a</i> implies closer proximity than <i>al lado de</i>. They are near-synonyms, not identical.",
+  "replace": "<i>Junto a</i> and <i>al lado de</i> mean the same; watch the preposition, <i>a</i> or <i>de</i>.",
+  "why": "no closeness difference"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "un piso céntrico",
+  "replace": "un apartamento céntrico",
+  "why": "Spain word"
+ },
+ {
+  "id": "nt-localizacion-posicion-b1",
+  "find": "on the outskirts of downtown",
+  "replace": "in the area around downtown",
+  "why": "alrededores mistranslated"
+ },
+ {
+  "id": "nt-distancia-movimiento-b1",
+  "find": "(move/stop),",
+  "replace": "(move/stop; in Latin America <i>pararse</i> is usually stand up, and <i>parar</i> or <i>detenerse</i> is stop),",
+  "why": "Spain meaning as default"
+ },
+ {
+  "id": "nt-distancia-movimiento-b1",
+  "find": "but <i>a</i> for an animal (<i>a caballo</i>), a small but real exception.",
+  "replace": "but <i>a caballo</i> is a set phrase; other animals usually take <i>en</i>: <i>en burro</i>.",
+  "why": "false generalisation"
+ },
+ {
+  "id": "nt-distancia-movimiento-b1",
+  "find": "El coche se acercaba",
+  "replace": "El carro se acercaba",
+  "why": "Colombian default"
+ },
+ {
+  "id": "nt-distancia-movimiento-b1",
+  "find": "El coche se ___",
+  "replace": "El carro se ___",
+  "why": "Colombian default"
+ },
+ {
+  "id": "nt-edad-vejez-b1",
+  "find": "Marks a yearly recurrence of any event, not only birthdays:",
+  "replace": "Marks the yearly return of an event such as a wedding; a person's birthday is <i>cumpleaños</i>:",
+  "why": "aniversario is not the word for birthday"
+ },
+ {
+  "id": "nt-edad-vejez-b1",
+  "find": "can mark any yearly recurrence, not only birthdays. Do not assume it always means \"birthday.\"",
+  "replace": "is for weddings, foundings and other events. For a person's birthday, say <i>cumpleaños</i>.",
+  "why": "aniversario is not the word for birthday"
+ },
+ {
+  "id": "task-b1-describir",
+  "find": "Es de esos que hay que dar cuerda",
+  "replace": "Es de esos a los que hay que dar cuerda",
+  "why": "missing preposition"
+ },
+ {
+  "id": "task-b1-describir",
+  "find": "es un incordio",
+  "replace": "es un fastidio",
+  "why": "Spain word"
+ },
+ {
+  "id": "gr-causales-b1",
+  "find": "packs an entire cause clause into three words:",
+  "replace": "packs an entire cause clause into a short phrase:",
+  "why": "it is not three words"
+ },
+ {
+  "id": "gr-causales-b1",
+  "find": "Every causal connector here (<i>como, porque, por</i>) takes the indicative; none of them triggers the subjunctive.",
+  "replace": "<i>Como</i> and <i>porque</i> take the indicative when they state a real cause; <i>por</i> takes the infinitive. A denied cause does take the subjunctive: <i>no porque sea caro</i>.",
+  "why": "por takes the infinitive; no porque + subjunctive"
+ },
+ {
+  "id": "gr-causales-b1",
+  "find": "Always indicative",
+  "replace": "The mood: indicative for a real cause",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-causales-b1",
+  "find": "requires that the subject of the cause is the SAME as the main clause's subject; otherwise use a full <i>porque</i>-clause.",
+  "replace": "needs its subject to be clear from the main clause, as subject or as object (<i>lo castigaron por mentir</i>: he lied); otherwise use a full <i>porque</i>-clause.",
+  "why": "own example breaks the rule"
+ },
+ {
+  "id": "gr-causales-b1",
+  "find": "Le castigaron",
+  "replace": "Lo castigaron",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "gr-consecutivas-b1",
+  "find": "causales (porque/como) can state either order. Do not assume the connector always fixes the sentence order.",
+  "replace": "with causales it depends on the connector: <i>como</i> opens the sentence, <i>porque</i> usually follows the effect.",
+  "why": "como is fixed first"
+ },
+ {
+  "id": "gr-consecutivas-b1",
+  "find": "These connectors always take the indicative. Nothing here triggers the subjunctive.",
+  "replace": "These connectors state a result in the indicative; a command can also follow: <i>así que no te levantes</i>.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-consecutivas-b1",
+  "find": "no: always indicative",
+  "replace": "no: the result goes in the indicative",
+  "why": "overclaim"
+ },
+ {
+  "id": "gr-consecutivas-b1",
+  "find": "so that",
+  "replace": "so, in such a way that",
+  "why": "so that reads as purpose"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "from más DE (a numeric ceiling), a difference",
+  "replace": "from más DE (before a number), a difference",
+  "why": "more than is not a ceiling"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "mixing the two up is a real, gate-checkable error.",
+  "replace": "mixing the two up is a real error.",
+  "why": "internal jargon"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "a slightly stronger claim than plain <i>tan listo como</i>.",
+  "replace": "much the same as <i>tan listo como</i>.",
+  "why": "unsupported"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "Más de: a numeric ceiling",
+  "replace": "Más de: before a number",
+  "why": "more than is not a ceiling"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "caps it as an exclusive limit.",
+  "replace": "sets the limit: 20 at most.",
+  "why": "limit is inclusive"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "Never use <i>más que</i> directly before a bare number. <i>*más que 20 euros</i> is wrong; that is exclusively <i>más de</i>'s job.",
+  "replace": "\"More than 20\" is <i>más de 20</i>. <i>Más que</i> before a number appears only in <i>no… más que</i>, meaning \"only\": <i>no tengo más que 20 euros</i>.",
+  "why": "no más que + number is correct"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "(a number, ceiling)",
+  "replace": "(a number)",
+  "why": "more than is not a ceiling"
+ },
+ {
+  "id": "gr-comparativas-b1",
+  "find": "Este piso es igual",
+  "replace": "Este apartamento es igual",
+  "why": "Spain word"
+ },
+ {
+  "id": "gr-formas-no-personales-b1",
+  "find": "(\"you'll come out to the cafeteria on the right\")",
+  "replace": "(\"the cafeteria is on the right as you go out\")",
+  "why": "mistranslated"
+ },
+ {
+  "id": "gr-formas-no-personales-b1",
+  "find": "(agrees with the subject, \"he/she\")",
+  "replace": "(agrees with the subject, \"he\")",
+  "why": "satisfecho is masculine"
+ },
+ {
+  "id": "gr-formas-no-personales-b1",
+  "find": "Dropping the accent on the gerund form is a common spelling error once two pronouns are attached.",
+  "replace": "The infinitive needs it with two pronouns, the gerund already with one: <i>haciéndolo</i>.",
+  "why": "misleading condition"
+ },
+ {
+  "id": "nt-cantidad-numerica-relativa-b1",
+  "find": "la mayoría de chilenos",
+  "replace": "la mayoría los chilenos",
+  "why": "de chilenos is used and defensible"
+ },
+ {
+  "id": "nt-cantidad-numerica-relativa-b1",
+  "find": "restricts to exactly one case.",
+  "replace": "restricts: only this, no more.",
+  "why": "solo vinieron diez is not one case"
+ },
+ {
+  "id": "nt-cantidad-numerica-relativa-b1",
+  "find": "Modern spelling drops it in almost all contexts, but be aware both spellings exist in older texts.",
+  "replace": "Modern spelling normally drops it, though the RAE allows it where the sentence would be ambiguous.",
+  "why": "outdated"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "name a CHANGE as a noun where aumentar/disminuir name it as a verb",
+  "replace": "name a CHANGE as a noun where subir/bajar name it as a verb",
+  "why": "wrong verb and noun pair"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "<i>Aumentar/disminuir</i> (verbs) pair with <i>subida/bajada</i> (nouns):",
+  "replace": "<i>Subir/bajar</i> (verbs) pair with <i>subida/bajada</i> (nouns), <i>aumentar/disminuir</i> with <i>aumento/disminución</i>:",
+  "why": "wrong verb and noun pair"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "subida: the noun form of aumentar",
+  "replace": "subida: the noun form of subir",
+  "why": "wrong verb and noun pair"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "La forma NOMINAL de \"aumentar\":",
+  "replace": "La forma NOMINAL de \"subir\":",
+  "why": "noun of aumentar is aumento"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "and the suffixes <i>-ísimo/-ito</i> intensify from the other direction.",
+  "replace": "and the suffix <i>-ísimo</i> intensify in another way.",
+  "why": "-ito is not an intensifier"
+ },
+ {
+  "id": "nt-aumento-proporcion-grado-b1",
+  "find": "la mitad de adultos",
+  "replace": "la mitad los adultos",
+  "why": "de adultos is defensible"
+ },
+ {
+  "id": "task-b1-unir",
+  "find": "Indicative for what is true, subjunctive for what is merely possible: the same word, two meanings.",
+  "replace": "Indicative to inform of a fact, subjunctive for what may or may not be so, or for a fact both already know: <i>aunque sea caro</i>.",
+  "why": "aunque + subjunctive also takes known facts"
+ },
+ {
+  "id": "fn-felicitar-b1",
+  "find": "¡Enhorabuena!",
+  "replace": "¡Felicitaciones!",
+  "why": "enhorabuena is Spain"
+ },
+ {
+  "id": "fn-felicitar-b1",
+  "find": "Each holiday has its own unchanging phrase, not built compositionally:",
+  "replace": "Each big holiday has a set phrase, most built on <i>feliz</i>:",
+  "why": "feliz is productive"
+ },
+ {
+  "id": "fn-felicitar-b1",
+  "find": "are fixed phrases, not built from a general rule: do not try to construct a parallel one for a date that has no traditional formula.",
+  "replace": "are set phrases, but <i>feliz</i> extends to other dates: <i>Feliz Día de la Madre</i>, <i>feliz aniversario</i>.",
+  "why": "false: feliz is productive"
+ },
+ {
+  "id": "fn-felicitar-b1",
+  "find": "¿Se puede construir una fórmula de felicitación nueva por analogía?",
+  "replace": "¿Con qué palabra empiezan casi todas las fórmulas de fechas señaladas?",
+  "why": "false: feliz is productive"
+ },
+ {
+  "id": "fn-felicitar-b1",
+  "find": "no, son frases fijas, memorizadas una por una",
+  "replace": "feliz (felices en plural)",
+  "why": "false: feliz is productive"
+ },
+ {
+  "id": "fn-buenos-deseos-b1",
+  "find": "te echamos de menos en",
+  "replace": "te extrañamos en",
+  "why": "LatAm verb"
+ },
+ {
+  "id": "fn-saludar-responder-b1",
+  "find": "a letter or email opens with its own fixed formulas",
+  "replace": "a formal letter or email opens with its own fixed formulas",
+  "why": "personal letters open with hola, ¿qué tal?"
+ },
+ {
+  "id": "fn-saludar-responder-b1",
+  "find": "A letter or email never opens with",
+  "replace": "A formal letter or email never opens with",
+  "why": "personal letters open with hola, ¿qué tal?"
+ },
+ {
+  "id": "fn-saludar-responder-b1",
+  "find": "Never open a written letter or email with",
+  "replace": "Never open a formal letter or email with",
+  "why": "personal letters open with hola, ¿qué tal?"
+ },
+ {
+  "id": "fn-saludar-responder-b1",
+  "find": "¿Se puede abrir una carta con",
+  "replace": "¿Se puede abrir una carta formal con",
+  "why": "personal letters open with hola, ¿qué tal?"
+ },
+ {
+  "id": "fn-disculparse-b1",
+  "find": "Ha sido culpa mía.",
+  "replace": "Fue culpa mía.",
+  "why": "LatAm preterite"
+ },
+ {
+  "id": "fn-disculparse-b1",
+  "find": "no le había visto",
+  "replace": "no lo había visto",
+  "why": "LatAm direct object"
+ },
+ {
+  "id": "fn-disculparse-b1",
+  "find": "el móvil en silencio",
+  "replace": "el celular en silencio",
+  "why": "Spain word"
+ },
+ {
+  "id": "fn-responder-disculpa-b1",
+  "find": "but tiene importancia works with the impersonal usted-friendly SE-less form while the whole family shares one job:",
+  "replace": "the first a little more formally, and the whole family shares one job:",
+  "why": "meaningless grammar claim"
+ },
+ {
+  "id": "fn-reprochar-b1",
+  "find": "on a specific person's specific habit,",
+  "replace": "on a specific person's act or habit,",
+  "why": "single acts count too"
+ },
+ {
+  "id": "fn-reprochar-b1",
+  "find": "Aimed at a specific recurring behavior:",
+  "replace": "Aimed at a specific act or habit:",
+  "why": "no me hayas avisado is one act"
+ },
+ {
+  "id": "fn-reprochar-b1",
+  "find": "targets a specific, recurring behavior of the LISTENER:",
+  "replace": "targets a specific act or habit of the LISTENER:",
+  "why": "single acts count too"
+ },
+ {
+  "id": "fn-reprochar-b1",
+  "find": "they target a specific, recurring behavior of the listener",
+  "replace": "they target a specific act or habit of the listener",
+  "why": "single acts count too"
+ },
+ {
+  "id": "fn-reprochar-b1",
+  "find": "que ___ (llegar) siempre",
+  "replace": "que ___ (llegar, tú) siempre",
+  "why": "person not given"
+ },
+ {
+  "id": "task-b1-cortesia",
+  "find": "¡Enhorabuena!",
+  "replace": "¡Felicitaciones!",
+  "why": "enhorabuena is Spain"
+ },
+ {
+  "id": "task-b1-cortesia",
+  "find": "¡Enhorabuena por",
+  "replace": "¡Felicitaciones por",
+  "why": "enhorabuena is Spain"
+ },
+ {
+  "id": "task-b1-cortesia",
+  "find": "The conditional perfect is the standard way to say",
+  "replace": "The conditional of <i>poder</i> or <i>deber</i> with <i>haber</i> + participle is a standard way to say",
+  "why": "podrías haber is not the conditional perfect"
+ },
+ {
+  "id": "task-b1-cortesia",
+  "find": "The reproach uses the conditional perfect.",
+  "replace": "The reproach uses <i>podrías haber</i> or <i>deberías haber</i> + participle.",
+  "why": "podrías haber is not the conditional perfect"
+ },
+ {
+  "id": "gn-composicion-escrita-b1",
+  "find": "write a composition with a thesis, development and conclusion",
+  "replace": "write a short composition that tells or describes, with a clear close",
+  "why": "contradicts the lesson"
+ },
+ {
+  "id": "gn-exponer-tema-b1",
+  "find": "Copenhague, como sabéis, es la capital de Dinamarca...</i>",
+  "replace": "Copenhague, como saben, es la capital de Dinamarca...</i>",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-exponer-tema-b1",
+  "find": "como sabéis, es la capital de Dinamarca y",
+  "replace": "como saben, es la capital de Dinamarca y",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "followed by a comma or two question marks)",
+  "replace": "followed by a colon in careful writing)",
+  "why": "dos puntos mistranslated"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "<i>Hola Marta, ¿qué",
+  "replace": "<i>Hola, Marta, ¿qué",
+  "why": "vocative comma"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "Querida Marta,\n",
+  "replace": "Querida Marta:\n",
+  "why": "Spanish letters use a colon"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "___ Marta, ¿qué tal estás? (saludo informal + coma)",
+  "replace": "___ Marta: (saludo afectuoso de carta, femenino)",
+  "why": "Hola also fits; colon"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "un saludo y un breve check-in antes",
+  "replace": "un saludo y una pregunta por el otro antes",
+  "why": "check-in is not Spanish"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "el saludo y el check-in",
+  "replace": "el saludo y el interés por el otro",
+  "why": "check-in is not Spanish"
+ },
+ {
+  "id": "gn-carta-personal-b1",
+  "find": "un piso pequeño",
+  "replace": "un apartamento pequeño",
+  "why": "Spain word"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "¿Sabíais que…?",
+  "replace": "¿Sabían que…?",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "Gracias por vuestra atención.",
+  "replace": "Gracias por su atención.",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "¿Sabíais que...?",
+  "replace": "¿Sabían que...?",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "Como sabéis, el tema",
+  "replace": "Como saben, el tema",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "¿Sabíais que el treinta por ciento",
+  "replace": "¿Sabían que solo el treinta por ciento",
+  "why": "vosotros; English says only"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "¿Sabíais que solo se recicla",
+  "replace": "¿Sabían que solo se recicla",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "¿Sabíais que solo el treinta",
+  "replace": "¿Sabían que solo el treinta",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "quiero hablaros",
+  "replace": "quiero hablarles",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "tres ideas sencillas que podemos cambiar",
+  "replace": "tres ideas sencillas que podemos aplicar",
+  "why": "one does not change the ideas"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "Os animo a",
+  "replace": "Los animo a",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "Si no tenéis ninguna",
+  "replace": "Si no tienen ninguna",
+  "why": "vosotros"
+ },
+ {
+  "id": "gn-presentacion-publica-b1",
+  "find": "muchas gracias por vuestra",
+  "replace": "muchas gracias por su",
+  "why": "vosotros"
+ },
+ {
+  "id": "fn-despedida-escrita-b1",
+  "find": "always followed by a comma.",
+  "replace": "usually followed by a comma.",
+  "why": "¡Hasta pronto! takes none"
+ },
+ {
+  "id": "fn-despedida-escrita-b1",
+  "find": "echar de menos",
+  "replace": "extrañar",
+  "why": "LatAm verb"
+ },
+ {
+  "id": "fn-despedida-escrita-b1",
+  "find": "te echo de menos",
+  "replace": "te extraño",
+  "why": "LatAm verb"
+ },
+ {
+  "id": "gn-generos-escritos-b1",
+  "find": "is always formal and argumentative, a \"nota\" is always brief and informal.",
+  "replace": "is normally formal and argumentative, a \"nota\" is normally brief and informal.",
+  "why": "overclaim"
+ },
+ {
+  "id": "gn-generos-escritos-b1",
+  "find": "is always formal and usually argues a position:",
+  "replace": "is formal and often argues a position:",
+  "why": "overclaim"
+ },
+ {
+  "id": "gn-generos-escritos-b1",
+  "find": "expect <i>tú</i>, first person, everyday vocabulary.",
+  "replace": "expect first person, everyday vocabulary, and <i>tú</i> for the reader of a letter.",
+  "why": "a diary has no tú"
+ },
+ {
+  "id": "gn-generos-escritos-b1",
+  "find": "tío, qué pasada",
+  "replace": "oye, qué chévere",
+  "why": "Spain slang"
+ }
+]
