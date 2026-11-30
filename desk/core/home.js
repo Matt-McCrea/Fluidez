@@ -65,13 +65,13 @@
   }
   function welcome(host) {
     host.appendChild(D.el('h1', null, 'Learn ' + D.lang.name + ' at your desk'));
-    host.appendChild(D.el('p', 'lead', 'The course is a row of units. Each unit has a few lessons, then a story, reading, dictation, translation, a conversation and writing on the same theme. Do a step, tick it off, and the next one is waiting here when you come back.'));
+    host.appendChild(D.el('p', 'lead', 'The course is a row of units. Each unit has a few lessons, then a story, reading, dictation, translation and writing, and in most units a conversation, on the same theme. Do a step, tick it off, and the next one is waiting here when you come back.'));
     host.appendChild(D.el('h2', null, 'Where would you like to start?'));
     var bands = bandsOf(), g = D.el('div', 'stack');
-    var b0 = D.el('button', 'levelcard'); b0.type = 'button'; b0.appendChild(D.el('b', null, 'I am new to ' + D.lang.name)); b0.appendChild(D.el('span', 'muted', 'Begin at the very first lesson.')); b0.addEventListener('click', function () { startLevel(bands[0]); var n = D.nextStep(); if (n) D.go(D.stepHash(n.c.id, n.st)); else D.reroute(); }); g.appendChild(b0);
+    var b0 = D.el('button', 'levelcard'); b0.type = 'button'; b0.appendChild(D.el('b', null, 'I am new to ' + D.lang.name)); b0.className += ' first'; b0.appendChild(D.el('span', 'muted', 'Begin at the very first lesson.')); b0.addEventListener('click', function () { startLevel(bands[0]); var n = D.nextStep(); if (n) D.go(D.stepHash(n.c.id, n.st)); else D.reroute(); }); g.appendChild(b0);
     if (bands.length > 1) {
-      g.appendChild(D.el('p', 'muted', 'Or choose your level. You can change it whenever you like, and nothing is locked.'));
-      bands.forEach(function (b) { var c = D.el('button', 'levelcard'); c.type = 'button'; c.appendChild(D.el('b', null, D.levelName(b))); c.appendChild(D.el('span', 'muted', (D.LEVELS[b] || ['', ''])[1])); c.addEventListener('click', function () { startLevel(b); D.reroute(); }); g.appendChild(c); });
+      g.appendChild(D.el('p', 'muted', 'I know some already. Choose the level that sounds like you; you can change it later, and nothing is locked.'));
+      bands.slice(bands[0] === 'A1' ? 1 : 0).forEach(function (b) { var c = D.el('button', 'levelcard'); c.type = 'button'; c.appendChild(D.el('b', null, D.levelName(b))); c.appendChild(D.el('span', 'muted', (D.LEVELS[b] || ['', ''])[1])); c.addEventListener('click', function () { startLevel(b); D.reroute(); }); g.appendChild(c); });
     } else { var l = D.el('a', 'btn', 'I know some already: let me choose a lesson'); l.href = '#/lessons'; l.addEventListener('click', function () { startLevel(bands[0]); }); g.appendChild(l); }
     host.appendChild(g);
   }

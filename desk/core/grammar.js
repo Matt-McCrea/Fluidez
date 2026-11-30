@@ -1,5 +1,6 @@
 /* DESK grammar: the contents page, one page per question, and the old lesson links.
- * Data: window.DESK_GRAMMAR = {groups:[{title, pages:[{id,title,te,short,level,keywords,blocks,lessons,see}]}]}
+ * Data: window.DESK_GRAMMAR = {groups:[{title, pages:[{id,aliases,title,te,short,level,keywords,blocks,lessons,see,tense,tenses}]}]}
+ * aliases: ids of older pages that this page replaces; links to them open this page. tenses: ids of the conjugation tables it covers.
  * Load after dock.js (this screen replaces the old grammar index). Also offers D.gram for the Verbs screen. */
 (function () {
   'use strict';
@@ -12,6 +13,7 @@
     if (pageIndex && pageIndex.src === window.DESK_GRAMMAR) return pageIndex;
     var ix = { src: window.DESK_GRAMMAR, byId: {}, list: [] };
     data().groups.forEach(function (g) { (g.pages || []).forEach(function (p) { p._group = g.title; ix.byId[p.id] = p; ix.list.push(p); }); });
+    ix.list.forEach(function (p) { (p.aliases || []).forEach(function (a) { if (!ix.byId[a]) ix.byId[a] = p; }); });
     return (pageIndex = ix);
   }
   function load() {
@@ -26,12 +28,13 @@
   function tgt(text, cls) { var s = D.el('span', cls || 'tx', text); s.lang = D.lang.bcp; s.dir = D.lang.dir; return s; }
 
   /* the page for a conjugation table: a page in the first group whose title holds the tense name, the shortest such title */
+  function covers(p, id) { return p.tense === id || (p.tenses || []).indexOf(id) >= 0; }
   function forTense(t) {
-    var ix = index(), want = norm(t.name).replace(/ \(.*$/, ''), te = norm(t.te || ''), best = null, byId = ix.byId[t.id];
-    if (byId) return byId;
+    var ix = index(), want = norm(t.name).replace(/ \(.*$/, ''), te = norm(t.te || ''), best = null, byId = ix.byId[t.id], own = ix.list.filter(function (p) { return covers(p, t.id); })[0];
+    if (own || byId) return own || byId;
     ix.list.forEach(function (p) {
-      var ti = ' ' + norm(p.title) + ' ', ok = ti.indexOf(' ' + want + ' ') >= 0 || (te && norm(p.te || '') === te) || (p.tense && p.tense === t.id);
-      if (ok && (!best || norm(p.title).length < norm(best.title).length) && ((data().groups[0] && p._group === data().groups[0].title) || p.tense === t.id)) best = p;
+      var ti = ' ' + norm(p.title) + ' ', ok = ti.indexOf(' ' + want + ' ') >= 0 || (te && norm(p.te || '') === te);
+      if (ok && (!best || norm(p.title).length < norm(best.title).length) && ((data().groups[0] && p._group === data().groups[0].title))) best = p;
     });
     return best;
   }
@@ -72,6 +75,25 @@
   }
 
   /* ---- one page ---- */
+  /* blocks of a page; a links block {t:'links', items:[page ids]} is a row of links to other grammar pages */
+  function blocksOf(bs) {
+    var out = D.el('div', 'blocks'), run = [];
+    function flush() { if (!run.length) return; var n = D.renderBlocks(run); while (n.firstChild) out.appendChild(n.firstChild); run = []; }
+    bs.forEach(function (b) {
+      if (b.t !== 'links') { run.push(b); return; }
+      flush(); var ul = D.el('ul', 'glinks');
+      (b.items || []).forEach(function (id) { var o = index().byId[id]; if (!o) return; var li = D.el('li'), a = D.el('a', null, o.title); a.href = '#/grammar/' + encodeURIComponent(o.id); li.appendChild(a); ul.appendChild(li); });
+      out.appendChild(ul);
+    });
+    flush(); return out;
+  }
+  /* "On this page": one jump per heading */
+  function jumps(heads) {
+    var nav = D.el('nav', 'gjump'); nav.setAttribute('aria-label', 'On this page'); nav.appendChild(D.el('b', 'small muted', 'On this page'));
+    var row = D.el('div', 'chipsbar');
+    heads.forEach(function (h) { h.tabIndex = -1; row.appendChild(D.btn(h.textContent, 'chip2', function () { window.scrollTo(0, h.getBoundingClientRect().top + window.scrollY - 80); try { h.focus({ preventScroll: true }); } catch (e) { /* old browser */ } })); });
+    nav.appendChild(row); return nav;
+  }
   function page(host, p) {
     var back = D.el('a', 'small', 'All grammar'); back.href = '#/grammar'; host.appendChild(back);
     var h = D.el('h1', null, p.title);
@@ -79,8 +101,8 @@
     if (p.level) { h.appendChild(document.createTextNode(' ')); h.appendChild(D.el('span', 'tag', p.level)); }
     host.appendChild(h);
     if (p.short) { var box = D.el('div', 'panel gshortbox'); box.appendChild(D.el('p', null, p.short)); host.appendChild(box); }
-    if (D.renderBlocks) host.appendChild(D.renderBlocks(p.blocks || [])); else (p.blocks || []).forEach(function (b) { if (b.html) host.appendChild(D.html('p', null, b.html)); else if (b.text) host.appendChild(D.el('h2', null, b.text)); });
-    if (p.tense || /tense/i.test(p._group || '')) miniBox(host, p);
+    if (D.renderBlocks) { var body = blocksOf(p.blocks || []), heads = Array.prototype.filter.call(body.children, function (n) { return n.tagName === 'H2'; }); if (heads.length > 3) host.appendChild(jumps(heads)); host.appendChild(body); } else (p.blocks || []).forEach(function (b) { if (b.html) host.appendChild(D.html('p', null, b.html)); else if (b.text) host.appendChild(D.el('h2', null, b.text)); });
+    if (p.tense || p.tenses || /tense/i.test(p._group || '')) miniBox(host, p);
     var ls = (p.lessons || []).map(chapterOf).filter(Boolean);
     if (ls.length) {
       var s = D.el('section', 'glessons'); s.appendChild(D.el('h2', null, 'Lessons on this')); var ul = D.el('ul', 'glist');
@@ -109,18 +131,22 @@
     var row = D.el('div', 'row'), inp = D.input ? D.input({ label: 'A verb' }) : D.el('input', 'field'); inp.placeholder = 'A verb, such as ' + ((C.list()[0] || {}).inf || '');
     var go = D.btn('Show', 'btn primary'), out = D.el('div', 'gminiout', ''); row.appendChild(inp); row.appendChild(go); box.appendChild(row); box.appendChild(out);
     function pick(tables) {
+      var own = tables.filter(function (t) { return covers(p, t.id); }); if (own.length) return own;
       var w = norm(p.title), best = null;
       tables.forEach(function (t) { if (t.id === 'nonfinite') return; var n = norm(t.name).replace(/ \(.*$/, ''); if ((p.tense === t.id || (' ' + w + ' ').indexOf(' ' + n + ' ') >= 0 || (t.te && norm(t.te) === norm(p.te || '#'))) && (!best || n.length > norm(best.name).length)) best = t; });
-      return best;
+      return best ? [best] : [];
     }
     function run() {
       D.clear(out); var q = inp.value.trim(); if (!q) return;
       (D.lang.ready ? D.lang.ready() : Promise.resolve()).then(function () {
         var hits = C.find(q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'That verb is not in the list.')); return; }
-        var t = pick(C.tables(hits[0].inf)); if (!t) { out.appendChild(D.el('p', 'muted', 'This page has no table for that verb.')); var l0 = D.el('a', null, 'Open every tense of ' + hits[0].inf); l0.href = '#/verbs/' + encodeURIComponent(hits[0].inf); out.appendChild(l0); return; }
+        var ts = pick(C.tables(hits[0].inf)); if (!ts.length) { out.appendChild(D.el('p', 'muted', 'This page has no table for that verb.')); var l0 = D.el('a', null, 'Open every tense of ' + hits[0].inf); l0.href = '#/verbs/' + encodeURIComponent(hits[0].inf); out.appendChild(l0); return; }
         out.appendChild(D.el('h3', null, hits[0].inf + ' (' + hits[0].en + ')'));
+        ts.forEach(function (t) {
+        if (ts.length > 1) out.appendChild(D.el('h4', null, t.name));
         var tb = D.el('table', 't'); t.rows.forEach(function (r) { var tr = D.el('tr'); tr.appendChild(D.el('th', null, r[0])); var td = D.el('td'); if (r[2]) { var sp = D.el('span', 'tx'); sp.lang = D.lang.bcp; sp.dir = D.lang.dir; sp.innerHTML = r[2]; td.appendChild(sp); } else td.appendChild(tgt(r[1])); var sb = D.sayBtn && D.sayBtn(r[1]); if (sb) { td.appendChild(document.createTextNode(' ')); td.appendChild(sb); } tr.appendChild(td); tb.appendChild(tr); });
         var wrap = D.el('div', 'tablewrap'); wrap.appendChild(tb); out.appendChild(wrap);
+        });
         var a = D.el('a', 'small', 'Every tense of ' + hits[0].inf); a.href = '#/verbs/' + encodeURIComponent(hits[0].inf); out.appendChild(a);
       });
     }

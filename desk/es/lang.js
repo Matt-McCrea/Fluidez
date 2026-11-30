@@ -54,7 +54,7 @@
     }
     return { ok: false, near: false, note: '' };
   }
-  function grade(given, it) {
+  function grade0(given, it) {
     it = it || {}; given = String(given == null ? '' : given);
     var x = it.x == null ? '' : String(it.x), alts = it.alts || [], M = LIB().match;
     var plain = expand(x).concat(alts.reduce(function (a, p) { return a.concat(expand(p)); }, []));
@@ -66,6 +66,31 @@
     var say = function (h) { return String(h || '').replace(/\*([^*]+)\*/g, '"$1"'); };
     if (res.pass) return { ok: true, near: !!res.near, note: say(res.note || (res.near && res.hint ? res.hint : '')) };
     return { ok: false, near: false, note: say(res.hint) };
+  }
+
+  /* a missing ñ is a typing slip like a missing accent: accepted with a note that names it, unless the plain spelling is itself another word */
+  function grade(given, it) {
+    var r = grade0(given, it); if (r.ok) return r;
+    it = it || {}; var model = [it.x].concat(it.alts || []).reduce(function (a, p) { return a.concat(expand(p)); }, []).join(' ');
+    var mw = words(model).filter(function (w) { return /ñ/.test(w.w); }); if (!mw.length) return r;
+    var nf = function (w) { return fold(w).replace(/ñ/g, 'n'); }, fixedWords = [];
+    var fixed = String(given).replace(/[\p{L}\p{M}]+/gu, function (w) {
+      var lw = w.toLowerCase(); if (/ñ/.test(lw) || isWordAsTyped(lw)) return w;
+      var m = mw.filter(function (x) { return nf(x.w) === nf(lw); })[0]; if (!m) return w;
+      fixedWords.push(m.w); return w[0] !== lw[0] ? m.w[0].toUpperCase() + m.w.slice(1) : m.w;
+    });
+    if (!fixedWords.length) return r;
+    var r2 = grade0(fixed, it); if (!r2.ok) return r;
+    return { ok: true, near: true, note: 'Right, but mind the \u00f1: ' + fixedWords.filter(function (w, i, a) { return a.indexOf(w) === i; }).join(', ') + '.' };
+  }
+
+  /* ---- hints for a wrong typed line (used by the lesson page) ---- */
+  var KIND = {};
+  [['an article', 'el la los las un una unos unas'], ['a preposition', 'a de en con por para sin sobre entre hasta desde hacia al del'], ['a small pronoun', 'me te se lo le les nos os'], ['the word "que"', 'que'], ['a negative', 'no nunca'], ['a linking word', 'y e o u pero'], ['a possessive', 'mi tu su mis tus sus']].forEach(function (k) { k[1].split(' ').forEach(function (w) { if (!KIND[w]) KIND[w] = k[0]; }); });
+  function smallKind(w) { return KIND[fold(w)] || ''; }
+  function isVerb(w) {
+    if (window.EsProof) window.EsProof.build(); var P = window.EsProof && window.EsProof._, x = String(w).toLowerCase().replace(/[¿?¡!.,;:"“”«»()]/g, '');
+    return !!(P && P.FORMS[x] && !P.NOUN[x] && !P.ADJ[x]);
   }
 
   /* ---- look-up ---- */
@@ -220,7 +245,7 @@
     code: 'es', name: 'Spanish', dir: 'ltr', bcp: 'es-CO',
     practice: { url: '../../juegos/', name: 'Juegos', audio: { js: '../../data/word-audio.js', glob: 'ES_WORD_AUDIO', base: '../../juegos/', suffix: '' } },
     accents: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'],
-    conj: conj, fold: fold, strip: strip, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
+    conj: conj, fold: fold, strip: strip, expand: expand, smallKind: smallKind, isVerb: isVerb, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
     proof: function (text) { return window.EsProof ? window.EsProof.proof(text) : []; }
   };
 })();

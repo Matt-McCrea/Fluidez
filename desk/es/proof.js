@@ -42,6 +42,11 @@
   var CLITIC = { me: 1, te: 1, se: 1, nos: 1, os: 1, lo: 1, la: 1, le: 1, les: 1, los: 1, las: 1 };
   var ADVSKIP = { no: 1, nunca: 1, ya: 1, siempre: 1, también: 1, tambien: 1, tampoco: 1, casi: 1, jamás: 1, todavía: 1, aún: 1 };
   var CONJ = { y: 1, e: 1, o: 1, u: 1, ni: 1 };
+  /* capital place names that carry an accent or tilde */
+  var PLACES = {};
+  ('Medellín Bogotá Perú Panamá México Japón Haití Berlín París Moscú Túnez Canadá Cúcuta Popayán Mompós Chocó Quindío Boyacá Atlántico Bolívar Nariño Córdoba Támesis Ibagué Apartadó Caquetá Cádiz Málaga Almería Jaén León España Cataluña Bélgica Hungría Turquía Moldavia Panamá Sudán Yemen Tolú Ecuador').split(' ').forEach(function (n) { var k = n.toLowerCase().normalize('NFD').replace(/[̀-̂̄-ͯ]/g, '').normalize('NFC').replace(/ñ/g, 'n'); if (k !== n.toLowerCase()) PLACES[k] = n; });
+  /* English words that are surely not Spanish ("he", "has", "me", "a", "do" are Spanish too, so left out) */
+  var ENG = setOf('the is are was were she they you we it and of to with have my your his her this that nice good very what where when who how with from but not just like really'.split(' '));
 
   var PROFESSIONS = ('profesor profesora profesores profesoras médico médica médicos médicas doctor doctora ingeniero ingeniera abogado abogada estudiante estudiantes maestro maestra enfermero enfermera cocinero cocinera ' +
     'mesero mesera secretario secretaria arquitecto arquitecta dentista cantante periodista escritor escritora actor actriz policía vendedor vendedora programador programadora mecánico mecánica panadero panadera ' +
@@ -272,8 +277,27 @@
       }
     })();
 
+    /* 0. English inside Spanish: a run of two or more English words is one flag */
+    var inEng = {};
+    (function () {
+      var a = 0;
+      while (a < T.length) {
+        if (!(ENG[T[a].lw] && !WORDS[T[a].lw] && !FORMS[T[a].lw])) { a++; continue; }
+        var b = a; while (T[b + 1] && T[b + 1].adj && ENG[T[b + 1].lw] && !WORDS[T[b + 1].lw] && !FORMS[T[b + 1].lw]) b++;
+        if (b > a) {
+          var e0 = b; while (T[e0 + 1] && T[e0 + 1].adj && !T[e0 + 1].cap && /^[a-z]+$/.test(T[e0 + 1].lw) && !known(T[e0 + 1].lw) && !ENG[T[e0 + 1].lw]) e0++;
+          add(T[a].s, T[e0].e, 'This looks like English. Is it meant to be in Spanish? Look again.');
+          for (var q = a; q <= e0; q++) inEng[q] = 1;
+        }
+        a = b + 1;
+      }
+    })();
+
     for (i = 0; i < T.length; i++) {
       var t = T[i], n1 = T[i + 1], n2 = T[i + 2], p1 = T[i - 1];
+      if (inEng[i]) continue;
+      /* capital place names written without their accent */
+      if (t.cap && !t.allcap && PLACES[fold(t.lw)] && PLACES[fold(t.lw)].toLowerCase() !== t.lw) { add(t.s, t.e, 'Does the name "' + t.w + '" need an accent or a tilde? Look again.'); continue; }
       if (isName(t)) continue;
       var w = t.lw;
       var nextAdj = n1 && n1.adj && !isName(n1);
@@ -295,6 +319,15 @@
           if (wrongG && wrongN) add(t.s, n1.e, '"' + t.w + ' ' + n1.w + '" does not match in gender and number. Which article does "' + n1.w + '" take? Look again.');
           else if (wrongG) add(t.s, n1.e, 'Does "' + t.w + '" match the gender of "' + n1.w + '"? Look again.');
           else if (wrongN) add(t.s, n1.e, 'Does "' + t.w + '" match the number of "' + n1.w + '" (one or many)? Look again.');
+        }
+      }
+
+      /* 3b. article with a noun missing its accent: "una cafe" (café is masculine) */
+      if (DETS[w] && nextAdj && !NOUN[n1.lw] && !known(n1.lw) && !ADJ[n1.lw]) {
+        var ac = accentCandidates(n1.lw);
+        if (ac.length === 1 && NOUN[ac[0]] && NOUN[ac[0]].g && NOUN[ac[0]].n && (DETS[w][0] !== NOUN[ac[0]].g || DETS[w][1] !== NOUN[ac[0]].n)) {
+          var gname = NOUN[ac[0]].g === 'm' ? 'masculine' : 'feminine';
+          add(t.s, n1.e, '"' + ac[0] + '" needs its accent, and it is ' + (NOUN[ac[0]].n === 'p' ? 'plural' : gname) + '. Does "' + t.w + '" match it? Look again.');
         }
       }
 
@@ -330,6 +363,15 @@
               if (!ok) add(t.s, verb.e, 'Does the verb "' + verb.w + '" go with "' + t.w + '"? Look again.');
             }
           }
+        }
+      }
+
+      /* 5b. "tu me pidió": tu before an object pronoun and a verb is tú, the subject */
+      if (w === 'tu' && n1 && n1.adj && /^(me|te|nos|se|le|lo|les)$/.test(n1.lw) && n2 && n2.adj && FORMS[n2.lw] && !NOUN[n2.lw] && !ADJ[n2.lw] && !NONVERB[n2.lw] && prevOk(T, i)) {
+        var fin = FORMS[n2.lw].filter(function (r) { return r[0] !== 'gerundio' && r[0] !== 'participio'; });
+        if (fin.length && fin.length === FORMS[n2.lw].length) {
+          if (fin.some(function (r) { return r[1] === 'tú'; })) add(t.s, t.e, 'Does "tu" need an accent here? Before "' + n1.w + ' ' + n2.w + '" it means "you" (tú). Look again.');
+          else add(t.s, n2.e, 'If "tu" means "you" (tú), does the verb "' + n2.w + '" go with it? Look again.');
         }
       }
 
@@ -378,6 +420,10 @@
         if (!known(w)) {
           var cands = accentCandidates(w);
           if (cands.length === 1) add(t.s, t.e, 'Does "' + t.w + '" need an accent or a tilde? Look again.');
+          else if (!cands.length && /[áéíóúü]/.test(w)) {
+            var wa = Object.keys(FOLD[fold(w)] || {}).filter(function (x) { return x !== w && FORMS[x] && !WORDS[x] && (FREQ[x] || 0) - (FREQ[w] || 0) >= 11; });
+            if (wa.length === 1) add(t.s, t.e, 'Is the accent on "' + t.w + '" in the right place? Look again.');
+          }
           else if (!cands.length && w.length >= 5 && !t.cap && !FREQ[w]) {
             var sp = spellCandidates(w);
             if (sp.length === 1) add(t.s, t.e, 'Is "' + t.w + '" spelled right? Look again.');

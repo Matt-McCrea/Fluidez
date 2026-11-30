@@ -1186,7 +1186,7 @@ window.SCRIPTS_C1 = {
       why: "The concession opens; what follows *ahora bien* is the real point." },
     { q: "Is he calling it a bad idea?", es: "Yo no digo que sea mala idea, pero faltan datos.",
       options: ["Yes, clearly", "Yes, but kindly", "No, he rules that out"], answer: 2,
-      why: "*No digo que sea*: he rules out the extreme reading, then turns." },
+      why: "*No digo que sea*: first he says what he does not mean, then what he does." },
     { q: "What could undo the claim?", es: "No hay duda de que fue un éxito, a no ser que los datos estén manipulados.",
       options: ["A bad press review", "Fake data", "A change of boss"], answer: 1,
       why: "*A no ser que* opens one exception, and it takes the subjunctive." },
@@ -1512,20 +1512,20 @@ window.SCRIPTS_C1 = {
     { es: "Por lo visto, la reunión con los clientes se aplazó otra vez, aunque nadie nos avisó oficialmente.", en: "Apparently the meeting with the clients was postponed again, though nobody told us officially." },
     { es: "Será muy buena con los números, pero en dos semanas no ha aprendido el nombre de nadie.", en: "She may well be good with numbers, but in two weeks she hasn't learned anyone's name." }
   ],
-  rule: "Three ways to pass something on without vouching for it.\nA past form about the future: *La gerente llegaba el lunes.* The *-aba* form next to *el lunes* says: I was told this, and I don't guarantee it. *Llegará el lunes* would be your own claim.\nA tag that names no source: *por lo visto*, *al parecer*, *según me dicen*, and *supuestamente*, which raises an eyebrow. The press lives on *al parecer*.\nThe future that grants a point before a *pero*: *Será muy preparada, pero...* is not about tomorrow. It means: she may well be, and so what.\nFor your own plans the *-aba* form sounds evasive. Keep it for other people's news.",
+  rule: "Three ways to pass something on without saying it is true.\nA past form about the future: *La gerente llegaba el lunes.* The *-aba* form next to *el lunes* says: I was told this, and I don't guarantee it. *Llegará el lunes* would be your own claim.\nA tag that names no source: *por lo visto*, *al parecer*, *según me dicen*, and *supuestamente*, which raises an eyebrow. The press lives on *al parecer*.\nThe future that grants a point before a *pero*: *Será muy preparada, pero...* is not about tomorrow. It means: she may well be, and so what.\nFor your own plans the *-aba* form sounds evasive. Keep it for other people's news.",
   readAndPick: [
     { q: "When is the manager starting?", es: "La gerente llegaba el lunes, según me dicen.",
       options: ["She already started last Monday", "Next Monday, from what I hear", "Monday, and I can promise it"], answer: 1,
       why: "*Llegaba* next to *el lunes* is about the future, passed on and not promised." },
     { q: "Is the speaker sure the meeting moved?", es: "Por lo visto, la reunión se aplazó.",
       options: ["No, she heard it somewhere", "Yes, she changed it herself", "Yes, she read the memo"], answer: 0,
-      why: "*Por lo visto* passes on what she heard without vouching for it." },
+      why: "*Por lo visto* passes on what she heard without saying it is true." },
     { q: "What does *será* do here?", es: "Será muy preparada, pero no conoce a los clientes.",
       options: ["Predicts what she'll become", "Asks whether it's true", "Grants it, then objects"], answer: 2,
       why: "This future grants the point; the *pero* that follows is the real message." },
     { q: "How does the writer feel about the claim?", es: "Supuestamente, el nuevo sistema nos va a ahorrar tiempo.",
       options: ["Fully convinced of it", "A little doubtful", "Openly furious"], answer: 1,
-      why: "*Supuestamente* passes the claim on with a raised eyebrow." },
+      why: "*Supuestamente* passes on what people say and shows that you doubt it." },
     { q: "Where does the newspaper stand?", es: "Al parecer, no se informó a los vecinos antes de la obra.",
       options: ["It confirms the fact as true", "It names the source openly", "It reports it, unconfirmed"], answer: 2,
       why: "*Al parecer* is the press tag for a claim nobody has confirmed yet." }
@@ -1551,7 +1551,7 @@ window.SCRIPTS_C1 = {
     { es: "Al parecer, la gerente asumirá el cargo el lunes.", en: "It appears the manager will take up the post on Monday.", when: "in a news report or a formal email" }
   ],
   personal: {
-    prompt: "Pass on a piece of news about someone at work or in your building without vouching for it, then grant them one point before your *pero*.",
+    prompt: "Pass on a piece of news about someone at work or in your building without saying it is true, then grant them one point before your *pero*.",
     constraints: [
       { type: "containsAny", words: ["por lo visto", "al parecer", "según me dicen", "según dicen", "supuestamente", "dizque"], label: "a tag that passes it on: *por lo visto*, *al parecer*, *dizque*" },
       { type: "regex", pattern: "(será|serán|tendrá|tendrán|sabrá|sabrán)\\s[^.!?]*,\\s*pero\\b", label: "the future that grants a point: *será..., pero*" }
@@ -1587,7 +1587,7 @@ window.SCRIPTS_C1 = {
       why: "*Habría que* has no person at all: the job stays, the finger goes." },
     { q: "Whose complaint is this really?", es: "Uno se esfuerza y nadie lo nota.",
       options: ["Everyone's in general", "The speaker's own", "The boss's"], answer: 1,
-      why: "*Uno* dresses a personal complaint as a general truth." },
+      why: "*Uno* makes a personal complaint sound like a general truth." },
     { q: "Why might this adult patient be annoyed?", es: "¿Cómo estamos hoy? ¿Ya nos tomamos la pastilla?",
       options: ["It sounds patronising", "It's far too formal for her", "It's openly rude"], answer: 0,
       why: "From a stranger, the caring *we* to an adult often grates." },
@@ -1647,10 +1647,10 @@ window.SCRIPTS_C1 = {
   readAndPick: [
     { q: "Is she agreeing?", es: "Sí, bueno, pero eso no resuelve lo de los permisos.",
       options: ["Yes, completely", "No, and she's furious", "Only on the surface"], answer: 2,
-      why: "*Sí, bueno, pero* grants a little only to turn." },
+      why: "*Sí, bueno, pero* agrees a little and then disagrees." },
     { q: "What does *no creas* do here?", es: "¿La carretera es mala? Bueno, no creas, está bastante bien.",
       options: ["Calls him a liar", "Asks him for proof", "Softens his claim"], answer: 2,
-      why: "*No creas* shrinks the other person's claim instead of contradicting it." },
+      why: "*No creas* makes what the other person said sound smaller instead of contradicting it." },
     { q: "What usually comes after this opening?", es: "Con todo respeto, doctor Ruiz...",
       options: ["A disagreement", "A compliment on his work", "A thank you"], answer: 0,
       why: "*Con todo respeto* announces that a disagreement is on its way." },
@@ -1991,7 +1991,7 @@ window.SCRIPTS_C1 = {
       why: "*En lo de* plus the verb agrees about an action." },
     { q: "Is he agreeing or disagreeing?", es: "No, yo tampoco diría que sea fácil.",
       options: ["Disagreeing politely", "Agreeing with a negative", "Changing the subject"], answer: 1,
-      why: "*Yo tampoco* agrees with a negative claim: I wouldn't either." }
+      why: "*Yo tampoco* agrees with a negative: I wouldn't either." }
   ],
   yourTurn: [
     { en: "I agree with you that the farm is the best place.", es: "Coincido contigo en que la finca es el mejor sitio.", accept: ["[Coincido contigo|Estoy de acuerdo contigo] en que la finca es el mejor [sitio|lugar]."] },
@@ -2385,7 +2385,7 @@ window.SCRIPTS_C1 = {
       why: "Wrapped in *cabría valorar si*, the request is plain: change the deadlines." },
     { q: "What does the concession do here?", es: "Puede que el equipo haya hecho lo posible, pero el resultado no es aceptable.",
       options: ["Excuses the team completely", "Softens before the cut", "Blames the client"], answer: 1,
-      why: "Granting the effort first makes the *pero* land without an attack." }
+      why: "Praising the effort first makes the *pero* sound less like an attack." }
   ],
   yourTurn: [
     { en: "It has been suggested that the schedule should be reviewed.", es: "Se ha planteado la conveniencia de revisar el calendario.", accept: ["Se ha planteado la conveniencia de revisar el calendario.", "Se ha planteado que [convendría|conviene|habría que] revisar el calendario."] },
@@ -2581,7 +2581,7 @@ window.SCRIPTS_C1 = {
       why: "*De un tirón*: in one go, because you can't put it down." },
     { q: "What does *pese a* do here?", es: "Pese a un final apresurado, la novela convence.",
       options: ["Grants a flaw, then praises", "Blames the ending and nothing else", "Recommends the ending"], answer: 0,
-      why: "*Pese a* carries the concession inside the sentence." },
+      why: "*Pese a* is despite: what follows is the obstacle." },
     { q: "Where would you find this sentence?", es: "Se recomienda una implantación gradual, comenzando por un piloto de tres meses.",
       options: ["In a novel review", "In a work report", "In a love letter"], answer: 1,
       why: "*Se recomienda* and *implantación* belong to a report's recommendations." },
@@ -2849,7 +2849,7 @@ window.SCRIPTS_C1 = {
       why: "*Dado* plus a thing gives the reason in a phrase, without a *porque*." },
     { q: "What does he concede?", es: "Aun reconociendo el esfuerzo del equipo, el plazo es demasiado ajustado.",
       options: ["The team has worked hard", "The deadline is perfectly fine", "The team has failed"], answer: 0,
-      why: "*Aun reconociendo* grants the effort inside the sentence before the objection." },
+      why: "*Aun reconociendo* accepts the effort before the objection." },
     { q: "What did the debate centre on?", es: "El debate giró en torno a la seguridad del barrio.",
       options: ["A walk around the block", "Safety in the area", "The annual budget"], answer: 1,
       why: "*Girar en torno a*: to revolve around a topic." }
@@ -3502,20 +3502,20 @@ window.SCRIPTS_C1 = {
     { es: "No niego que llegué tarde varias veces, pero nunca dejé un proyecto sin terminar.", en: "I don't deny I was late several times, but I never left a project unfinished." },
     { es: "Yo no dije que el cliente fuera difícil; dije que pedía cambios todos los días.", en: "I didn't say the client was difficult; I said he asked for changes every day." }
   ],
-  rule: "After a *no*, the mood is a choice, and the choice says what you vouch for.\n*No niego que llegué tarde*: the indicative, so you admit it happened. *No dije que fuera difícil*: the subjunctive, so nobody claims it, not even you.\nWith *porque*, the subjunctive denies the reason, not the act: *No me voy porque me paguen poco* means I am leaving, for another reason, and *sino porque* gives it. *No me voy porque me pagan bien* means I'm staying.\nA guess moves too: *se habrá enterado* becomes *no creo que se haya enterado*.\nAnd *¡Quién tuviera tus años!* wishes for what cannot be.",
+  rule: "After a *no*, indicative or subjunctive is a choice: the indicative states a fact, the subjunctive does not.\n*No niego que llegué tarde*: the indicative, so you admit it happened. *No dije que fuera difícil*: the subjunctive, so nobody claims it, not even you.\nWith *porque*, the subjunctive denies the reason, not the act: *No me voy porque me paguen poco* means I am leaving, for another reason, and *sino porque* gives it. *No me voy porque me pagan bien* means I'm staying.\nA guess moves too: *se habrá enterado* becomes *no creo que se haya enterado*.\nAnd *¡Quién tuviera tus años!* wishes for what cannot be.",
   readAndPick: [
     { q: "Is the speaker leaving?", es: "No me voy porque me paguen poco.",
       options: ["Yes, but not for the pay", "No, he is staying where he is", "Yes, because of the money"], answer: 0,
       why: "*Paguen* denies the reason, not the leaving: he goes, and the real reason comes next." },
     { q: "And this time?", es: "No me voy porque me pagan bien.",
       options: ["He's leaving, pay aside", "He stays, the pay is good", "He leaves for a new job"], answer: 1,
-      why: "With the plain *pagan*, the *no* falls on leaving: he stays, and the pay is why." },
+      why: "With the plain *pagan*, the *no* goes with leaving: he stays, because the pay is good." },
     { q: "Does she admit she was late?", es: "No niego que llegué tarde varias veces.",
       options: ["No, she denies it firmly", "She isn't sure herself", "Yes, it really happened"], answer: 2,
-      why: "*Llegué*, the plain past, means she vouches for it." },
+      why: "*Llegué*, the plain past, states it as a fact: she was late." },
     { q: "Did he say the client was difficult?", es: "Yo no dije que el cliente fuera difícil.",
       options: ["No, he never claimed that", "Yes, and he still thinks so", "Yes, but only the one time"], answer: 0,
-      why: "*Fuera* says nobody vouches for it: he never made that claim." },
+      why: "*Fuera*, the subjunctive, means it is not stated as a fact: he never said it." },
     { q: "What does the speaker think about Carlos?", es: "No creo que Carlos se haya enterado todavía.",
       options: ["He knew all along", "He probably hasn't heard", "He'll hear tomorrow"], answer: 1,
       why: "*Se haya enterado* is the guess *se habrá enterado*, moved under *no creo*." },
@@ -4120,7 +4120,7 @@ window.SCRIPTS_C1 = {
       why: "*Necesitaría que* turns an order into the speaker's own need, which softens it." },
     { q: "Which fits a request to the general manager?", es: "Le pide que revise el informe.",
       options: ["Revíseme esto ya, ¿oyó?", "¿Sería tan amable de revisarlo?", "¿Me lo revisas, porfa?"], answer: 1,
-      why: "*¿Sería tan amable de...?* is the ceremonious rung, for rank and distance." }
+      why: "*¿Sería tan amable de...?* is the most formal way, for people of higher rank or strangers." }
   ],
   yourTurn: [
     { en: "Would you print this for me, please. (to a colleague you call usted)", es: "Me hace el favor y me imprime esto.", accept: ["Me hace el favor y me imprime esto.", "¿Me hace el favor de imprimirme esto?"] },
@@ -4441,7 +4441,7 @@ window.SCRIPTS_C1 = {
   rule: "The task: about 250 words on something that got complicated, then one line per verb: why this form and not the nearest other.\n*It is the past* is not a reason; the preterite and the imperfect are both past. A reason says what you are doing with the event:\nclosing it off, *llegué*;\ndescribing around it, *se quedaba*;\nplacing it before another, *habían decidido*;\ndeclining to assert it, *que se hubiera adelantado*, after a *no*;\nguessing about it, *lo habría intentado*;\nimagining it otherwise, *si me lo hubieran dicho, habría cambiado*.\nThen read it aloud: every verb should be a choice you could defend.",
   readAndPick: [
     { q: "Why *hubiera adelantado* and not *había adelantado*?", es: "Nadie me dijo que la reunión se hubiera adelantado.",
-      options: ["It happened long ago", "Nobody vouches for it", "It is a polite form"], answer: 1,
+      options: ["It happened long ago", "It is not confirmed", "It is a polite form"], answer: 1,
       why: "After a denied verb of saying, the subjunctive declines to assert it." },
     { q: "What does *habían decidido* do?", es: "Cuando llegué, ya habían decidido.",
       options: ["It puts the decision first", "It shows it is still open", "It is only a guess"], answer: 0,
@@ -7709,7 +7709,7 @@ window.SCRIPTS_C1 = {
       why: "The hook builds curiosity before anything has happened." },
     { q: "Why the imperfect here?", es: "Estábamos lo más tranquilos viendo el desfile.",
       options: ["It sets the calm scene first", "It tells the main event", "It ends the story"], answer: 0,
-      why: "The imperfect paints the background, so the complication can break it." },
+      why: "The imperfect describes the background, before the complication happens." },
     { q: "Why does she switch to the present?", es: "Y de repente veo que el niño no está.",
       options: ["Because it's still happening", "To speed the moment up", "Because it's a habit"], answer: 1,
       why: "The present inside a past story makes the key moment feel immediate." },
@@ -7718,7 +7718,7 @@ window.SCRIPTS_C1 = {
       why: "*Me dijo que había visto* reports his words, moved one step into the past." },
     { q: "What does *Total, que...* signal?", es: "Total, que el niño terminó en la foto del periódico.",
       options: ["The start of the story", "Another character arriving", "The wrap-up, and then the twist"], answer: 2,
-      why: "*Total, que* sums up and lands the ending." },
+      why: "*Total, que* sums up and gives the ending." },
     { q: "What happened at the stage?", es: "Cuando llegamos a la tarima, se armó tremendo lío.",
       options: ["Everything went quiet", "The show ended early", "Chaos broke out"], answer: 2,
       why: "*Se armó tremendo lío* is the Colombian way to say chaos broke out." }

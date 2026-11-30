@@ -8212,7 +8212,7 @@ var LIB = (() => {
   };
   var waits = (why) => ({ ships: false, waits: why, text: "" });
   var RULES = [
-    { n: 1, id: "mood-hard", tier: "assert", ships: true, text: "Right verb. Nothing is said as fact after this opening, so it needs the form that holds an idea up." },
+    { n: 1, id: "mood-hard", tier: "assert", ships: true, text: "Right verb. After this phrase you are not stating a fact, so Spanish uses the subjunctive." },
     { n: 2, id: "aspect-locked", tier: "assert", ships: true, text: "Both are in the past. Was it going on, or did it happen?" },
     { n: 3, id: "exp-agree", tier: "assert", ships: true, text: "With gustar, the verb agrees with the thing you like: one or more than one?" },
     { n: 4, id: "exp-subject", tier: "assert", ships: true, text: 'With verbs like gustar, the little word (me, te, le) already says who it is for. Leave the pronoun out, or start it with "a".' },

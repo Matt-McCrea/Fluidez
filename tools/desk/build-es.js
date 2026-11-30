@@ -423,6 +423,7 @@ const EXTRA_WORDS = {
 const vosRows = bl => bl.map(b => b.t === 'table' ? Object.assign({}, b, { rows: b.rows.map(r => r.map((c, i) => i === 0 && /^vosotros$/i.test(plain(c)) ? 'vosotros (Spain)' : c)) }) : b);
 // Plain words for text that comes from the openings, the scripts and the grammar notes: [what it says, what it should say]
 const PLAIN_WORDS = [
+  ['the ordinary form', 'the indicative'], ['The ordinary form', 'The indicative'], ['the ordinary verb', 'the indicative'],   // the phone scripts call the indicative the ordinary form
   ['Test: if you can ask what and answer with lo, it is a real object, not a periphrasis.', 'Test: if you can ask what and answer with lo, it is a real object, so the verbs are separate.'],
   ['a tonic pronoun used for emphasis', 'a pronoun such as a mí used for emphasis'],
   ['Use a dative pronoun and the article, not a possessive: Le cortaron', 'Use le or another indirect object pronoun and the article, not a possessive: Le cortaron'],
@@ -659,6 +660,8 @@ function backFor(c, stories, texts) {
   [stories[0], texts[0], stories[1], texts[1]].forEach(t => { if (t && out.length < 2) { const s = excerpt(t); if (s) out.push({ id: c.id + '-b' + (out.length + 1), title: 'Back into Spanish: ' + t.title, sents: s }); } });
   return out;
 }
+const trUsed = {}, trRow = new Set();
+const TR_SKIP = new Set(['nt-existencia-inexistencia-a2', 'nt-evaluacion-general-a1', 'nt-duracion-transcurso-a1', 'nt-conformidad-correccion-precision-b1', 'dc-valores-ilocutivos-c1', 'fn-estado-general-cosas-c1', 'fn-enfado-indignacion-b2', 'fn-miedo-nerviosismo-c1', 'gn-descriptiva-objetos-c1']);   // their bank rows train something else
 const TR_INTRO = 'Write each sentence in Spanish, then check them all together. More than one wording can be right.';
 function translateFor(c) {
   const seenR = new Set(); let all = []; c.lessonObjs.forEach(L => lessonRows(c, L).forEach(r => { if (!seenR.has(r.id)) { seenR.add(r.id); all.push(r); } }));
@@ -673,18 +676,35 @@ function translateFor(c) {
     return rs.slice(bestI, bestI + size);
   }
   const used = new Set();
+  // first the rows that train what a lesson of this unit teaches, the rarest pattern first; the set is named after that lesson
+  const idx = bankIdx[c.band], cand = [];
+  c.lessonObjs.forEach(L => {
+    const teach = (nodesOfLesson(L.id).teaches || []).filter(n => !/^l:/.test(n)); if (!teach.length || TR_SKIP.has(L.id)) return;
+    const val = r => (r.t || []).reduce((m, n) => teach.indexOf(n) >= 0 ? Math.max(m, 1 / Math.log(3 + (idx[n] || []).length)) : m, 0);
+    gl.forEach(g => {
+      const rs = g.rows.filter(r => val(r) > 0); if (rs.length < 5) return;
+      cand.push({ L: L, g: g, rows: rs, s: rs.reduce((a, r) => a + val(r), 0) / rs.length * (1 + Math.min(rs.length, 7) / 7) - (trUsed[g.k] || 0) * 0.15 });
+    });
+  });
+  const doneL = new Set();
+  cand.sort((a, b) => b.s - a.s).forEach(x => {
+    if (paras.length >= 2 || doneL.has(x.L.id)) return;
+    const rs = x.rows.filter(r => !used.has(r.id) && !trRow.has(r.id)); if (rs.length < 5) return;
+    const w = window_(rs, rs.length >= 7 ? 7 : 5); w.forEach(r => { used.add(r.id); trRow.add(r.id); }); doneL.add(x.L.id); trUsed[x.g.k] = (trUsed[x.g.k] || 0) + 1;
+    paras.push({ id: c.id + '-t' + (paras.length + 1), title: 'Sentences: ' + ((TITLES[x.L.id] || {}).t || plain(x.L.title)), intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
+  });
   for (const g of gl) {
     if (paras.length >= 2) break;
-    const rs = g.rows.filter(r => !used.has(r.id)); if (rs.length < 5) continue;
+    const rs = g.rows.filter(r => !used.has(r.id) && !trRow.has(r.id)); if (rs.length < 5) continue;
     const w = window_(rs, rs.length >= 7 ? 7 : 5); w.forEach(r => used.add(r.id));
-    paras.push({ id: c.id + '-t' + (paras.length + 1), title: 'Sentences: ' + g.k.split('|')[1], intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
+    paras.push({ id: c.id + '-t' + (paras.length + 1), title: 'Sentences: mixed practice', intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
   }
   if (!paras.length && rows.length >= 5) {   // fall back: the closest run of consecutive rows from one source unit
     const byU = {}; rows.forEach(r => { (byU[unitOf(r)] = byU[unitOf(r)] || []).push(r); });
     const u = Object.keys(byU).sort((x, y) => byU[y].length - byU[x].length)[0];
     const rs = byU[u].sort((x, y) => seqOf(x) - seqOf(y)).concat(rows.filter(r => unitOf(r) !== u));
     const w = rs.length > 6 ? window_(byU[u].length >= 5 ? byU[u].sort((x, y) => seqOf(x) - seqOf(y)) : rs, 6) : rs;
-    paras.push({ id: c.id + '-t1', title: 'Sentences: ' + (w[0].th || c.title), intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
+    paras.push({ id: c.id + '-t1', title: 'Sentences: mixed practice', intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
   }
   return paras;
 }
@@ -746,10 +766,12 @@ const LONG = {}; try { fs.readdirSync(R + 'tools/desk/src/es/long').filter(f => 
 const jread = f => { try { return JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/' + f, 'utf8')); } catch (e) { return null; } };
 const TITLES = {}; [1, 2, 3, 4].forEach(i => Object.assign(TITLES, jread('titles-' + i + '.json') || {}));
 const WTITLE = jread('writing-titles.json') || {};
+const HEAD = jread('headings.json') || {}, TE = jread('te.json') || {};   // plain English headings; Spanish names for lessons whose own title is English
+const plainHead = t => HEAD[t] || t;
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {
-  const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); if (TITLES[L.id]) { l.te = l.title; l.title = TITLES[L.id].t; } lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
+  const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); l.blocks.forEach(b => { if (b.t === 'h') b.text = plainHead(b.text); }); l.rules = l.rules.map(plainHead); if (TITLES[L.id]) { l.te = TE[L.id] || l.title; l.title = TITLES[L.id].t; } lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
   const stories = c.story.map(storyText);
   const texts = (LONG[c.id] || []).concat(chooseTexts(c).map(p => passageText(p, c.band)));
   // writing

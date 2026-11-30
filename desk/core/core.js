@@ -23,7 +23,15 @@ window.Desk = (function () {
   };
   D.update = function (k, def, fn) { var v = D.get(k, def); var r = fn(v); D.set(k, r === undefined ? v : r); return r === undefined ? v : r; };
   D.now = function () { return Date.now(); };
-  D.error = function (e) { D.update('errs', [], function (a) { e.ts = D.now(); a.unshift(e); return a.slice(0, 400); }); };
+  /* Desk.errorItem: one entry of the 'errs' store, enough to ask the question again as it was.
+   *   { ref, q, x, given, rule, ts,
+   *     kind: 'choose' | 'gap' | 'type' | 'order'   (the exercise kind; absent for pages that only keep text),
+   *     item: the ORIGINAL item object of that kind, exactly as D.sets[kind] takes it (choose: {q,x?,en?,options,answer,why?}, gap: {q,x,en?,why?},
+   *           type: {en,x,alts?,why?}, order: {en,x,chips?,why?}), plus _ref: the ref to clear when it is later answered right }
+   * One entry per question: the same ref + q replaces the old one. Desk.errorClear(ref, q) removes it (answered right, shown or self-accepted). */
+  function sameQ(a, b) { return a.ref === b.ref && a.q && a.q === b.q && !/: $/.test(a.q); }
+  D.error = function (e) { D.update('errs', [], function (a) { e.ts = D.now(); a = a.filter(function (z) { return !sameQ(z, e); }); a.unshift(e); return a.slice(0, 400); }); };
+  D.errorClear = function (ref, q) { if (!ref || !q) return; D.update('errs', [], function (a) { var b = a.filter(function (z) { return !(z.ref === ref && z.q === q); }); return b.length === a.length ? undefined : b; }); };
 
   D.done = function (ch, part, id) {
     D.update('prog', { done: {} }, function (p) {
@@ -177,14 +185,22 @@ window.Desk = (function () {
     return i;
   };
   var lastField = null, bar = null;
+  /* the letters bar sits just under the field being typed in (above it when there is no room), never over it */
+  function placeBar() {
+    if (!bar || !lastField || !bar.classList.contains('on') || !lastField.isConnected) return;
+    var r = lastField.getBoundingClientRect(), h = bar.offsetHeight || 44, below = r.bottom + 6, top = below + h > window.innerHeight - 4 ? Math.max(4, r.top - h - 6) : below;
+    if (r.bottom < 0 || r.top > window.innerHeight) { top = Math.min(Math.max(4, top), window.innerHeight - h - 4); }
+    bar.style.top = top + 'px'; bar.style.left = Math.max(8, Math.min(r.left, window.innerWidth - bar.offsetWidth - 8)) + 'px';
+  }
   function accentBar() {
     if (!D.lang.accents || !D.lang.accents.length) return;
     if (!bar) {
       bar = D.el('div', 'accentbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp;
       D.lang.accents.forEach(function (a) { var b = D.btn(a, 'acc'); b.tabIndex = -1; b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); }); bar.appendChild(b); });
       document.body.appendChild(bar);
+      window.addEventListener('scroll', placeBar, true); window.addEventListener('resize', placeBar); document.addEventListener('input', function (e) { if (e.target === lastField) placeBar(); });
     }
-    bar.classList.add('on');
+    bar.classList.add('on'); placeBar();
   }
   document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && !(a && a.classList && a.classList.contains('field'))) bar.classList.remove('on'); }, 50); });
   function insert(a) {
@@ -297,6 +313,7 @@ window.Desk = (function () {
     bar.appendChild(left); bar.appendChild(nav); host.appendChild(bar);
     var h = D.el('h1', null, item.title || pn); host.appendChild(h);
     if (item.te && item.te !== item.title) { var t = D.el('div', 'te big', item.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; host.appendChild(t); }
+    if (part === 'lesson') { var gl = D.el('p', 'topiclinks'); host.appendChild(gl); D.script('data/grammar.js' + ver()).then(function () { var ps = []; (window.DESK_GRAMMAR || { groups: [] }).groups.forEach(function (g) { g.pages.forEach(function (p) { if ((p.lessons || []).indexOf(item.id) >= 0) ps.push(p); }); }); if (!ps.length) return; gl.appendChild(document.createTextNode('The whole topic on one page: ')); ps.slice(0, 3).forEach(function (p, i) { if (i) gl.appendChild(document.createTextNode(', ')); var a = D.el('a', null, p.title); a.href = '#/grammar/' + p.id; gl.appendChild(a); }); }, function () {}); }
     return h;
   };
   D.footer = function (c, part, id, opts) {
@@ -328,7 +345,7 @@ window.Desk = (function () {
     if (!railNode) return; D.clear(railNode); var p = D.parts();
     var brand = D.el('a', 'brand'); brand.href = '#/'; brand.appendChild(D.el('b', null, D.brand())); brand.appendChild(D.el('span', null, D.lang.name + ' at your desk')); railNode.appendChild(brand);
     var nav = D.el('nav', 'nav'); nav.setAttribute('aria-label', 'Main');
-    NAV.forEach(function (n) { if (n[2] === 'practice' && !(D.rooms && D.rooms.length)) return; if (n[2] === 'verbs' && !D.lang.conj) return; var on = (p[0] || '') === n[2] || (n[2] === 'lessons' && p[0] === 'ch'); var a = D.el('a', on ? 'on' : '', n[1]); a.href = n[0]; if (n[3]) { a.title = n[3]; a.appendChild(D.el('small', null, n[3])); } nav.appendChild(a); });
+    NAV.forEach(function (n) { if (n[2] === 'practice' && !(D.rooms && D.rooms.length)) return; if (n[2] === 'verbs' && !D.lang.conj) return; var lib = p[0] === 'ch' && (D.courseChapter(p[1]) || {}).library, on = (p[0] || '') === n[2] || (n[2] === 'lessons' && p[0] === 'ch' && !lib) || (n[2] === 'reading' && lib); var a = D.el('a', on ? 'on' : '', n[1]); a.href = n[0]; if (n[3]) { a.title = n[3]; a.appendChild(D.el('small', null, n[3])); } nav.appendChild(a); });
     railNode.appendChild(nav);
     if (p[0] === 'ch') {
       var c = D.courseChapter(p[1]); if (c && !c.library) {

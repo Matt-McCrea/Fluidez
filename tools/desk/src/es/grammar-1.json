@@ -27,7 +27,13 @@
       "I would do",
       "list of tenses",
       "tiempos verbales",
-      "what tense"
+      "what tense",
+      "I have been doing",
+      "I am going to",
+      "I used to",
+      "I had to",
+      "he must be",
+      "what tense do I use"
      ],
      "blocks": [
       {
@@ -66,6 +72,12 @@
          "present with hace or llevar",
          "Trabajo aquí hace años.",
          "I have worked here for years."
+        ],
+        [
+         "I have been working for an hour",
+         "llevar + time + gerund",
+         "Llevo una hora trabajando.",
+         "I have been working for an hour."
         ]
        ],
        "targetCols": [
@@ -114,6 +126,12 @@
          "pluperfect",
          "Ya había trabajado allí.",
          "I had already worked there."
+        ],
+        [
+         "I had to work",
+         "preterite or imperfect of tener que",
+         "Tuve que trabajar.",
+         "I had to work."
         ],
         [
          "I just worked out",
@@ -254,7 +272,15 @@
       "present-perfect",
       "going-to",
       "conditional",
-      "subjunctive-or-not"
+      "subjunctive",
+      "preterite",
+      "imperfect",
+      "present-continuous",
+      "pluperfect",
+      "future",
+      "if-sentences",
+      "for-and-since",
+      "when-while"
      ]
     },
     {
@@ -262,8 +288,18 @@
      "title": "Present tense",
      "te": "El presente",
      "level": "A1",
-     "short": "Use it for what you do now, what you do in general and what you are doing tomorrow. It covers both \"I work\" and \"I am working\".",
+     "short": "Use it for what you do now, what you do in general and what you are doing tomorrow. It covers both \"I work\" and \"I am working\". Many common verbs change a vowel (pienso, puedo, pido) or are irregular only in yo (hago, conozco, sé).",
      "keywords": [
+      "irregular present",
+      "irregular verbs",
+      "stem changing",
+      "boot verb",
+      "present tense irregular verbs",
+      "I have",
+      "I go",
+      "I am",
+      "I can",
+      "I want",
       "present tense",
       "simple present",
       "present simple",
@@ -281,7 +317,63 @@
       "vivo",
       "don't",
       "does not",
-      "how long have you lived"
+      "how long have you lived",
+      "irregular yo",
+      "irregular yo form",
+      "first person irregular",
+      "go verbs",
+      "yo go",
+      "hago",
+      "pongo",
+      "salgo",
+      "traigo",
+      "tengo",
+      "vengo",
+      "digo",
+      "oigo",
+      "caigo",
+      "conozco",
+      "traduzco",
+      "sé",
+      "veo",
+      "doy",
+      "quepo",
+      "cojo",
+      "zco verbs",
+      "I do",
+      "I know",
+      "I put",
+      "I go out",
+      "stem changing verbs",
+      "stem change",
+      "boot verbs",
+      "shoe verbs",
+      "e to ie",
+      "o to ue",
+      "e to i",
+      "u to ue",
+      "radical changing",
+      "pensar",
+      "querer",
+      "poder",
+      "dormir",
+      "pedir",
+      "jugar",
+      "volver",
+      "empezar",
+      "pienso",
+      "puedo",
+      "pido",
+      "juego",
+      "duermo",
+      "verbos irregulares"
+     ],
+     "aliases": [
+      "irregular-yo",
+      "stem-changing-verbs"
+     ],
+     "tenses": [
+      "presente"
      ],
      "blocks": [
       {
@@ -364,7 +456,32 @@
       },
       {
        "t": "h",
-       "text": "Irregular verbs: four to know first"
+       "text": "Questions and no"
+      },
+      {
+       "t": "p",
+       "html": "There is no word for \"do\" or \"does\". Put <b>no</b> before the verb, and ask with your voice or a question mark."
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "¿Hablas inglés?",
+         "en": "Do you speak English?"
+        },
+        {
+         "x": "No como carne.",
+         "en": "I do not eat meat."
+        },
+        {
+         "x": "¿Dónde viven tus papás?",
+         "en": "Where do your parents live?"
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "text": "Irregular verbs: eight to know first"
       },
       {
        "t": "table",
@@ -488,41 +605,232 @@
       },
       {
        "t": "h",
+       "text": "Stem changing verbs"
+      },
+      {
+       "t": "p",
+       "html": "The last vowel of the stem changes when it is stressed, so not in nosotros. The four persons that change make the shape of a boot, so they are called boot verbs."
+      },
+      {
+       "t": "table",
+       "head": [
+        "Who",
+        "pensar (e to ie)",
+        "volver (o to ue)",
+        "pedir (e to i)"
+       ],
+       "rows": [
+        [
+         "yo",
+         "pienso",
+         "vuelvo",
+         "pido"
+        ],
+        [
+         "tú",
+         "piensas",
+         "vuelves",
+         "pides"
+        ],
+        [
+         "él / ella / usted",
+         "piensa",
+         "vuelve",
+         "pide"
+        ],
+        [
+         "nosotros",
+         "pensamos",
+         "volvemos",
+         "pedimos"
+        ],
+        [
+         "ellos / ellas / ustedes",
+         "piensan",
+         "vuelven",
+         "piden"
+        ],
+        [
+         "vosotros (Spain)",
+         "pensáis",
+         "volvéis",
+         "pedís"
+        ]
+       ],
+       "targetCols": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "t": "table",
+       "head": [
+        "Pattern",
+        "Verbs"
+       ],
+       "rows": [
+        [
+         "e to ie",
+         "pensar, empezar, comenzar, cerrar, despertar, sentar, calentar, recomendar, negar, nevar (nieva), querer, perder, entender, encender, defender, sentir, preferir, mentir, divertir, convertir, sugerir"
+        ],
+        [
+         "o to ue",
+         "contar, costar, encontrar, mostrar, recordar, probar, soñar, acostar, almorzar, volar, colgar, sonar, poder, volver, devolver, mover, resolver, doler, llover (llueve), dormir, morir"
+        ],
+        [
+         "e to i, -ir only",
+         "pedir, servir, seguir, conseguir, repetir, vestir, despedir, medir, corregir, elegir, reír, sonreír"
+        ],
+        [
+         "others",
+         "jugar (juego), adquirir (adquiero), oler (huelo)"
+        ]
+       ],
+       "targetCols": [
+        1
+       ]
+      },
+      {
+       "t": "h",
+       "text": "Where else the stem changes"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Form",
+        "-ar and -er verbs",
+        "-ir verbs"
+       ],
+       "rows": [
+        [
+         "present",
+         "boot: pienso, pensamos",
+         "boot: duermo, dormimos"
+        ],
+        [
+         "present subjunctive",
+         "boot: piense, pensemos",
+         "all persons: duerma, durmamos"
+        ],
+        [
+         "tú command",
+         "piensa",
+         "duerme"
+        ],
+        [
+         "preterite",
+         "no change: pensé, pensó",
+         "third person: dormí, durmió, durmieron"
+        ],
+        [
+         "gerund",
+         "no change: pensando",
+         "durmiendo"
+        ],
+        [
+         "imperfect subjunctive",
+         "no change: pensara",
+         "durmiera"
+        ],
+        [
+         "imperfect, future, conditional",
+         "no change",
+         "no change"
+        ]
+       ]
+      },
+      {
+       "t": "p",
+       "html": "In the weaker change of -ir verbs e becomes <b>i</b> and o becomes <b>u</b>: <i>sintió, sintiendo, sintamos</i>; <i>murió, muriendo, muramos</i>."
+      },
+      {
+       "t": "h",
+       "text": "Irregular only in yo"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Pattern",
+        "Verbs: yo, tú"
+       ],
+       "rows": [
+        [
+         "-go",
+         "hago, haces; pongo, pones; salgo, sales; traigo, traes; caigo, caes; valgo, vales"
+        ],
+        [
+         "-go with another change",
+         "tengo, tienes; vengo, vienes; digo, dices; oigo, oyes"
+        ],
+        [
+         "-zco (vowel + cer, cir)",
+         "conozco, conoces; parezco, pareces; ofrezco, ofreces; agradezco, agradeces; crezco, creces; traduzco, traduces; conduzco, conduces"
+        ],
+        [
+         "-oy",
+         "doy, das; voy, vas; soy, eres; estoy, estás"
+        ],
+        [
+         "others",
+         "sé, sabes; veo, ves; quepo, cabes"
+        ]
+       ],
+       "targetCols": [
+        1
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Compounds follow their base: <i>mantengo, obtengo, propongo, supongo, atraigo</i>. Exceptions to -zco: <i>hago, digo, cuezo</i> (<i>cocer</i>, to cook), <i>mezo</i> (<i>mecer</i>, to rock). The yo stem runs through the whole present subjunctive and the usted command: <i>hago, haga; conozco, conozca</i>. Not with the -oy verbs or <i>saber</i>: <i>dé, vaya, sea, esté, sepa</i>."
+      },
+      {
+       "t": "h",
+       "text": "Spelling changes in yo"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Ending",
+        "Change",
+        "Infinitive",
+        "yo"
+       ],
+       "rows": [
+        [
+         "-ger, -gir",
+         "g to j",
+         "coger, dirigir, elegir",
+         "cojo, dirijo, elijo"
+        ],
+        [
+         "-guir",
+         "gu to g",
+         "seguir, distinguir",
+         "sigo, distingo"
+        ],
+        [
+         "consonant + -cer",
+         "c to z",
+         "vencer, convencer",
+         "venzo, convenzo"
+        ]
+       ],
+       "targetCols": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "h",
        "text": "Other patterns"
       },
       {
        "t": "list",
        "items": [
-        "<b>The vowel changes</b> in four persons, as in <i>pienso</i>, <i>puedo</i>, <i>pido</i>. See the page on stem changing verbs.",
-        "<b>Only yo is irregular</b>, as in <i>salgo</i>, <i>conozco</i>, <i>sé</i>. See the page on verbs irregular in yo.",
-        "<b>Verbs in -uir add y</b>, except in nosotros: <i>construyo, construyes, construye, construimos, construyen</i>. So do <i>incluir</i>, <i>huir</i>, <i>distribuir</i>.",
-        "<b>Some verbs in -iar and -uar take an accent</b>, except in nosotros: <i>envío, envías, envía, enviamos, envían</i>; <i>continúo</i>, <i>continúas</i>. But <i>cambio</i>, <i>estudio</i> and <i>limpio</i> have none.",
+        "<b>Verbs in -uir add y</b>, except in nosotros and vosotros: <i>construyo, construyes, construye, construimos, construyen</i>. So do <i>incluir</i>, <i>huir</i>, <i>distribuir</i>.",
+        "<b>Some verbs in -iar and -uar take an accent</b>, except in nosotros and vosotros: <i>envío, envías, envía, enviamos, envían</i>; <i>continúo</i>, <i>continúas</i>. But <i>cambio</i>, <i>estudio</i> and <i>limpio</i> have none.",
         "<b>Oír</b> and <b>oler</b>: <i>oigo, oyes, oye, oímos, oyen</i>; <i>huelo, hueles, huele, olemos, huelen</i>."
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Questions and no"
-      },
-      {
-       "t": "p",
-       "html": "There is no word for \"do\" or \"does\". Put <b>no</b> before the verb, and ask with your voice or a question mark."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "¿Hablas inglés?",
-         "en": "Do you speak English?"
-        },
-        {
-         "x": "No como carne.",
-         "en": "I do not eat meat."
-        },
-        {
-         "x": "¿Dónde viven tus papás?",
-         "en": "Where do your parents live?"
-        }
        ]
       },
       {
@@ -533,23 +841,34 @@
        "t": "list",
        "items": [
         "Do not say <i>soy trabajo</i> or <i>estoy trabajo</i> for \"I am working\". Say <i>trabajo</i> or <i>estoy trabajando</i>.",
-        "\"I have lived here for two years\" is not <i>he vivido</i> if you still live here. Say <i>Vivo aquí hace dos años.</i>",
-        "<i>usted</i> takes the same ending as él and ella: <i>¿Usted vive aquí?</i> Do you live here?"
+        "\"I have lived here for two years\" is not normally <i>he vivido</i> if you still live here. Say <i>Vivo aquí hace dos años.</i>",
+        "<i>usted</i> takes the same ending as él and ella: <i>¿Usted vive aquí?</i> Do you live here?",
+        "No stem change in nosotros: <i>podemos</i>, not <i>puedemos</i>. You cannot tell from the infinitive: <i>comer</i> and <i>cenar</i> do not change.",
+        "Only yo changes: <i>él conoce</i>, not <i>él conozce</i>. <i>Sé</i> (I know) has an accent; <i>se</i> has none."
        ]
       }
      ],
      "lessons": [
       "presente",
+      "gr-pronombre-sujeto-a1",
       "gr-presente-yo-irregular-a1",
       "gr-presente-irregular-a2",
-      "gr-pronombre-sujeto-a1"
+      "task-rutina",
+      "gr-presente-subjuntivo-b1",
+      "gr-tiempos-indicativo-c1"
      ],
      "see": [
       "present-continuous",
-      "stem-changing-verbs",
-      "irregular-yo",
       "ser-or-estar",
-      "llevar-and-hace"
+      "for-and-since",
+      "asking-questions",
+      "negatives",
+      "subject-pronouns",
+      "tu-usted-vos",
+      "present-subjunctive",
+      "commands",
+      "saber-or-conocer",
+      "preterite"
      ]
     },
     {
@@ -573,7 +892,11 @@
       "gerund",
       "gerundio",
       "ando iendo",
-      "what are you doing"
+      "what are you doing",
+      "I will be doing",
+      "I have been doing",
+      "the man singing",
+      "not for future"
      ],
      "blocks": [
       {
@@ -586,7 +909,8 @@
         "<b>Right now.</b> <i>Estoy cocinando; te llamo luego.</i> I am cooking; I will call you later.",
         "<b>These days, for a time.</b> <i>Está viviendo con su hermana.</i> She is living with her sister.",
         "<b>Again and again, often with annoyance.</b> <i>Siempre estás mirando el celular.</i> You are always looking at your phone.",
-        "<b>In the past, with estaba.</b> <i>Estaba durmiendo cuando llegaste.</i> I was sleeping when you arrived."
+        "<b>In the past, with estaba.</b> <i>Estaba durmiendo cuando llegaste.</i> I was sleeping when you arrived.",
+        "<b>In other tenses.</b> <i>Mañana a esta hora estaré volando.</i> This time tomorrow I will be flying. <i>He estado pensando en ti.</i> I have been thinking about you. <i>Estuve trabajando todo el día.</i> I was working all day (and it is over)."
        ]
       },
       {
@@ -683,7 +1007,7 @@
        "rows": [
         [
          "-ir verbs, e becomes i",
-         "pedir, pidiendo; decir, diciendo; sentir, sintiendo; servir, sirviendo; seguir, siguiendo; vestir, vistiendo; venir, viniendo; reír, riendo"
+         "pedir, pidiendo; decir, diciendo; sentir, sintiendo; servir, sirviendo; seguir, siguiendo; vestir, vistiendo; mentir, mintiendo; preferir, prefiriendo; repetir, repitiendo; venir, viniendo; reír, riendo"
         ],
         [
          "-ir verbs, o becomes u",
@@ -781,6 +1105,7 @@
        "t": "list",
        "items": [
         "The -ing form as a noun is the infinitive: <i>Nadar es bueno.</i> Swimming is good.",
+        "An -ing word that describes a noun is <i>que</i> + a verb: <i>la mujer que canta</i>, the woman singing. <i>La mujer cantando</i> is right only in captions.",
         "After a preposition, use the infinitive: <i>antes de comer</i>, before eating.",
         "Use <i>estar</i>, never <i>ser</i>: <i>soy trabajando</i> is wrong.",
         "Verbs of knowing, wanting and owning stay in the present: <i>Quiero ir</i>, I want to go; <i>No entiendo</i>, I do not understand."
@@ -794,10 +1119,10 @@
      ],
      "see": [
       "present",
-      "verb-patterns-infinitive-gerund",
+      "infinitive-or-gerund",
       "imperfect",
-      "llevar-and-hace",
-      "infinitive-after-prepositions"
+      "for-and-since",
+      "object-pronouns"
      ]
     },
     {
@@ -805,8 +1130,19 @@
      "title": "Preterite (simple past)",
      "te": "El pretérito",
      "level": "A1",
-     "short": "Use the preterite for something that happened and finished: one event, a series of events, or something that lasted a stated time.",
+     "short": "Use the preterite for something that happened and finished: one event, a series of events, or something that lasted a stated time. Regular: hablé, comí, viví. About twenty common verbs are irregular: fui, tuve, hice, dije.",
      "keywords": [
+      "irregular past",
+      "irregular verbs",
+      "past tense spanish",
+      "regular preterite",
+      "I did it",
+      "I said",
+      "I came",
+      "I saw",
+      "I gave",
+      "I was",
+      "I wanted",
       "preterite",
       "past tense",
       "simple past",
@@ -826,7 +1162,58 @@
       "yesterday",
       "last year",
       "ayer",
-      "anoche"
+      "anoche",
+      "the past",
+      "in the past",
+      "did not",
+      "didn't",
+      "preterite endings",
+      "irregular preterite",
+      "irregular past tense",
+      "past tense irregular verbs",
+      "tuve",
+      "tener preterite",
+      "poder preterite",
+      "estar preterite",
+      "hacer preterite",
+      "ser ir preterite",
+      "fui",
+      "hice",
+      "dije",
+      "puse",
+      "traje",
+      "supe",
+      "quise",
+      "pude",
+      "vine",
+      "anduve",
+      "conduje",
+      "pidió",
+      "durmió",
+      "leyó",
+      "went",
+      "was",
+      "had",
+      "made",
+      "said",
+      "could",
+      "I had",
+      "I put",
+      "I brought",
+      "I found out",
+      "I managed",
+      "I met",
+      "gave",
+      "saw",
+      "knew",
+      "came",
+      "brought"
+     ],
+     "aliases": [
+      "preterite-irregular"
+     ],
+     "tenses": [
+      "preterito"
      ],
      "blocks": [
       {
@@ -839,9 +1226,19 @@
         "<b>A finished event.</b> <i>Ayer compré un celular.</i> I bought a phone yesterday.",
         "<b>Events in order.</b> <i>Llegué, comí y me acosté.</i> I arrived, ate and went to bed.",
         "<b>A whole stretch of time with an end.</b> <i>Viví en Lima tres años.</i> I lived in Lima for three years.",
-        "<b>The start or end of something.</b> <i>De pronto llovió.</i> Suddenly it rained.",
+        "<b>The start or end of something.</b> <i>De repente empezó a llover.</i> Suddenly it started to rain.",
         "<b>A change or a reaction.</b> <i>Se enojó.</i> He got angry.",
         "<b>Your verdict on something finished.</b> <i>La película fue larga.</i> The film was long."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "To choose between this tense and the imperfect:"
+      },
+      {
+       "t": "links",
+       "items": [
+        "preterite-or-imperfect"
        ]
       },
       {
@@ -973,87 +1370,6 @@
         3
        ]
       },
-      {
-       "t": "h",
-       "text": "Stem changes"
-      },
-      {
-       "t": "p",
-       "html": "-ar and -er verbs that change their vowel in the present do not change here: <i>pienso</i>, <i>pensé</i>; <i>vuelvo</i>, <i>volví</i>. -ir verbs change only in the third person: <i>pedí</i>, <i>pidió</i>, <i>pidieron</i>; <i>dormí</i>, <i>durmió</i>, <i>durmieron</i>."
-      },
-      {
-       "t": "h",
-       "text": "Time words that go with it"
-      },
-      {
-       "t": "p",
-       "html": "<i>ayer</i> (yesterday), <i>anoche</i> (last night), <i>anteayer</i> (the day before yesterday), <i>el lunes</i> (on Monday), <i>la semana pasada</i> (last week), <i>hace dos días</i> (two days ago), <i>en 2019</i> (in 2019), <i>de repente</i> (suddenly), <i>una vez</i> (once)."
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "There is no word for \"did\": <i>¿Comiste?</i> Did you eat? <i>No comí.</i> I did not eat.",
-        "The tú form has no final s: <i>hablaste</i>, not <i>hablastes</i>.",
-        "\"Today\" and \"this week\" take the preterite in Colombia: <i>Hoy desayuné tarde.</i> I had breakfast late today.",
-        "For \"used to\" or \"was doing\" you need the imperfect."
-       ]
-      }
-     ],
-     "lessons": [
-      "preterito",
-      "gr-indefinido-irregular-a2",
-      "preterite-imperfect",
-      "gr-perfecto-vs-indefinido-a2"
-     ],
-     "see": [
-      "preterite-irregular",
-      "imperfect",
-      "preterite-or-imperfect",
-      "present-perfect"
-     ]
-    },
-    {
-     "id": "preterite-irregular",
-     "title": "Irregular preterite verbs",
-     "te": "Verbos irregulares en pretérito",
-     "level": "A2",
-     "short": "About twenty common verbs have an irregular stem and one shared set of endings with no accents. A few more change only in the third person.",
-     "keywords": [
-      "irregular preterite",
-      "irregular past tense",
-      "past tense irregular verbs",
-      "tuve",
-      "tener preterite",
-      "poder preterite",
-      "estar preterite",
-      "hacer preterite",
-      "ser ir preterite",
-      "fui",
-      "hice",
-      "dije",
-      "puse",
-      "traje",
-      "supe",
-      "quise",
-      "pude",
-      "vine",
-      "anduve",
-      "conduje",
-      "pidió",
-      "durmió",
-      "leyó",
-      "went",
-      "was",
-      "had",
-      "made",
-      "said",
-      "could"
-     ],
-     "blocks": [
       {
        "t": "h",
        "text": "Ser, ir, dar and ver"
@@ -1315,7 +1631,11 @@
       },
       {
        "t": "h",
-       "text": "-ir verbs that change in the third person"
+       "text": "Stem changes: only -ir verbs, only the third person"
+      },
+      {
+       "t": "p",
+       "html": "-ar and -er verbs that change their vowel in the present do not change here: <i>pienso</i>, <i>pensé</i>; <i>vuelvo</i>, <i>volví</i>. -ir verbs that change there change here too, but only in <i>él</i> and <i>ellos</i>. (<i>Adquirir</i> does not: <i>adquirió</i>.)"
       },
       {
        "t": "p",
@@ -1375,7 +1695,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Reír</i> and <i>sonreír</i> drop one i: <i>reí, reíste, rió, reímos, rieron</i>. The spelling <i>rio</i> without an accent is now the official one."
+       "html": "<i>Reír</i> and <i>sonreír</i> drop one i: <i>reí, reíste, rio (or rió), reímos, rieron</i>. The official spelling since 2010 is <i>rio</i>, with no accent; <i>rió</i> is the older one, still common. <i>Sonrió</i> always keeps its accent."
       },
       {
        "t": "h",
@@ -1442,6 +1762,10 @@
        "text": "Verbs whose meaning shifts"
       },
       {
+       "t": "p",
+       "html": "In the preterite these verbs tell of an event, so English often needs another word. These are the usual translations, not fixed ones: <i>Siempre quise viajar</i> is still \"I always wanted to travel\"."
+      },
+      {
        "t": "table",
        "head": [
         "Verb",
@@ -1467,22 +1791,22 @@
         [
          "no poder",
          "no podía: I was not able to",
-         "no pude: I tried and failed"
+         "no pude: I could not (and did not)"
         ],
         [
          "querer",
          "quería: I wanted to",
-         "quise: I tried to"
+         "quise: I tried to, I felt the wish"
         ],
         [
          "no querer",
          "no quería: I did not want to",
-         "no quise: I refused to"
+         "no quise: I refused, would not"
         ],
         [
          "tener",
          "tenía: I had",
-         "tuve: I got, I received"
+         "tuve: I had (and it is over); I got"
         ]
        ]
       },
@@ -1504,20 +1828,54 @@
        ]
       },
       {
-       "t": "note",
-       "html": "<b>Trap:</b> no accent on <i>tuve, tuvo, hice, hizo, dije, dijo, fui, fue, di, dio, vi, vio</i>."
+       "t": "h",
+       "text": "Time words that go with it"
+      },
+      {
+       "t": "p",
+       "html": "<i>ayer</i> (yesterday), <i>anoche</i> (last night), <i>antier</i> or <i>anteayer</i> (the day before yesterday), <i>el lunes</i> (on Monday), <i>la semana pasada</i> (last week), <i>hace dos días</i> (two days ago), <i>en 2019</i> (in 2019), <i>de repente</i> (suddenly), <i>una vez</i> (once)."
+      },
+      {
+       "t": "h",
+       "text": "Traps"
+      },
+      {
+       "t": "list",
+       "items": [
+        "There is no word for \"did\": <i>¿Comiste?</i> Did you eat? <i>No comí.</i> I did not eat.",
+        "The tú form has no final s: <i>hablaste</i>, not <i>hablastes</i>.",
+        "\"Today\" and \"this week\" usually take the preterite in Colombia: <i>Hoy desayuné tarde.</i> I had breakfast late today.",
+        "No accent on <i>tuve, tuvo, hice, hizo, dije, dijo, fui, fue, di, dio, vi, vio</i>.",
+        "It is <i>dijeron</i> and <i>trajeron</i>, never <i>dijieron</i>.",
+        "For \"used to\" or \"was doing\" you need the imperfect."
+       ]
       }
      ],
      "lessons": [
-      "gr-indefinido-irregular-a2",
       "preterito",
-      "preterite-imperfect"
+      "task-a2-ayer",
+      "gr-indefinido-irregular-a2",
+      "dc-deixis-temporal-a2",
+      "gr-perfecto-vs-indefinido-a2",
+      "task-a2-hoy-ayer",
+      "preterite-imperfect",
+      "gn-narrar-anecdota-a2",
+      "task-a2-anecdota",
+      "gn-narrar-estructura-b1",
+      "gr-pasados-repaso-b1",
+      "dc-perspectiva-temporal-b2",
+      "dc-indefinido-perfecto-c1"
      ],
      "see": [
-      "preterite",
+      "imperfect",
       "preterite-or-imperfect",
+      "present-perfect",
+      "for-and-since",
+      "dates",
+      "which-tense",
       "saber-or-conocer",
-      "imperfect-subjunctive"
+      "imperfect-subjunctive",
+      "written-accents"
      ]
     },
     {
@@ -1737,7 +2095,13 @@
       "preterite-or-imperfect",
       "used-to-and-would",
       "present-continuous",
-      "preterite"
+      "preterite",
+      "frequency",
+      "telling-time",
+      "reported-speech"
+     ],
+     "tenses": [
+      "imperfecto"
      ]
     },
     {
@@ -1928,9 +2292,10 @@
      "see": [
       "preterite",
       "imperfect",
-      "preterite-irregular",
       "pluperfect",
-      "used-to-and-would"
+      "used-to-and-would",
+      "when-while",
+      "which-tense"
      ]
     },
     {
@@ -1958,7 +2323,12 @@
       "ever",
       "I have just",
       "since",
-      "past participle"
+      "past participle",
+      "have gone",
+      "have been to",
+      "I've",
+      "just",
+      "preterite or present perfect"
      ],
      "blocks": [
       {
@@ -2166,9 +2536,15 @@
       "past-participles",
       "preterite",
       "pluperfect",
-      "llevar-and-hace",
+      "for-and-since",
       "acabar-volver-seguir",
-      "perfect-subjunctive"
+      "perfect-subjunctive",
+      "adverbs-mente",
+      "frequency",
+      "preterite-or-imperfect"
+     ],
+     "tenses": [
+      "perfecto"
      ]
     },
     {
@@ -2190,7 +2566,17 @@
       "before that",
       "reported speech",
       "he said he had",
-      "had been doing"
+      "had been doing",
+      "I had been working",
+      "had been working",
+      "I had been living",
+      "past perfect continuous",
+      "past perfect progressive",
+      "had been",
+      "llevaba",
+      "había estado",
+      "had just",
+      "I had just"
      ],
      "blocks": [
       {
@@ -2338,13 +2724,41 @@
       },
       {
        "t": "h",
+       "text": "Had been doing: I had been working"
+      },
+      {
+       "t": "p",
+       "html": "With a length of time, use the <b>imperfect</b> of <i>llevar</i> + time + gerund, or <i>hacía</i> + time + <i>que</i> + imperfect. With no length of time, use <i>había estado</i> + gerund, or the plain imperfect."
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "Llevaba dos años trabajando allí cuando cerró la fábrica.",
+         "en": "I had been working there for two years when the factory closed."
+        },
+        {
+         "x": "Hacía dos años que vivía allí.",
+         "en": "I had been living there for two years."
+        },
+        {
+         "x": "Estaba cansada porque había estado trabajando.",
+         "en": "I was tired because I had been working."
+        },
+        {
+         "x": "Llevábamos una hora esperando.",
+         "en": "We had been waiting for an hour."
+        }
+       ]
+      },
+      {
+       "t": "h",
        "text": "Where English and Spanish differ"
       },
       {
        "t": "list",
        "items": [
-        "With <i>antes de que</i>, <i>después de</i> and a clear order, Spanish can use the simple past, as English can: <i>Después de que salió, llamé.</i> After he left, I called.",
-        "\"Had been doing\" for a length of time is the <b>imperfect</b> of <i>llevar</i> or <i>hacía</i>: <i>Llevaba dos años estudiando.</i> I had been studying for two years. <i>Hacía dos años que vivía allí.</i> I had been living there for two years.",
+        "With <i>después de que</i> the order is clear, so Spanish can use the preterite, as English can: <i>Después de que salió, llamé.</i> After he left, I called. But <i>antes de que</i> always takes the subjunctive: <i>Me fui antes de que llegara.</i> I left before he arrived.",
         "\"Had just done\" is the imperfect of <i>acabar de</i>: <i>Acababa de salir.</i> I had just gone out.",
         "\"Had to\" is not the pluperfect: <i>Tuve que salir.</i> I had to go out.",
         "\"If I had known\" needs the subjunctive: <i>Si lo hubiera sabido.</i>"
@@ -2365,7 +2779,15 @@
       "preterite-or-imperfect",
       "present-perfect",
       "pluperfect-subjunctive",
-      "conditional-perfect"
+      "conditional-perfect",
+      "reported-speech",
+      "when-while",
+      "subjunctive",
+      "for-and-since",
+      "acabar-volver-seguir"
+     ],
+     "tenses": [
+      "plusc"
      ]
     },
     {
@@ -2385,9 +2807,7 @@
       "voy a",
       "vas a",
       "plans",
-      "about to",
       "was going to",
-      "let's",
       "vamos a",
       "ir a infinitivo",
       "what are you going to do"
@@ -2590,7 +3010,9 @@
       "future",
       "present",
       "acabar-volver-seguir",
-      "imperfect"
+      "imperfect",
+      "object-pronouns",
+      "when-while"
      ]
     },
     {
@@ -2792,7 +3214,7 @@
       },
       {
        "t": "p",
-       "html": "Compounds follow them: <i>mantendré</i>, <i>propondré</i>, <i>desharé</i>, <i>satisfaré</i>. Verbs in -ír lose the accent: <i>oiré</i>, <i>reiré</i>."
+       "html": "Compounds follow them: <i>mantendré</i>, <i>propondré</i>, <i>desharé</i>, <i>satisfaré</i>. But <i>bendecir</i> and <i>maldecir</i> are regular: <i>bendeciré</i>. Verbs in -ír lose the accent: <i>oiré</i>, <i>reiré</i>."
       },
       {
        "t": "h",
@@ -2852,7 +3274,11 @@
       "future-perfect",
       "conditional",
       "if-sentences",
-      "after-cuando-para-que-aunque"
+      "subjunctive",
+      "when-while"
+     ],
+     "tenses": [
+      "futuro"
      ]
     },
     {
@@ -2880,7 +3306,12 @@
       "podría",
       "me gustaría",
       "debería",
-      "potencial"
+      "potencial",
+      "could have",
+      "might",
+      "would you",
+      "couldn't",
+      "would not"
      ],
      "blocks": [
       {
@@ -3054,7 +3485,7 @@
         [
          "I could swim at five (ability)",
          "imperfect of poder or saber",
-         "A los cinco sabía nadar.",
+         "A los cinco años sabía nadar.",
          "I could swim at five."
         ],
         [
@@ -3106,7 +3537,13 @@
       "future",
       "used-to-and-would",
       "imperfect-subjunctive",
-      "deber-tener-que-hay-que"
+      "deber-tener-que-hay-que",
+      "softening",
+      "reported-speech",
+      "saber-or-conocer"
+     ],
+     "tenses": [
+      "condicional"
      ]
     },
     {
@@ -3309,7 +3746,12 @@
       "future",
       "present-perfect",
       "conditional-perfect",
-      "past-participles"
+      "past-participles",
+      "when-while",
+      "deber-tener-que-hay-que"
+     ],
+     "tenses": [
+      "futperf"
      ]
     },
     {
@@ -3418,7 +3860,7 @@
       },
       {
        "t": "p",
-       "html": "In this use, <i>hubiera</i> can replace <i>habría</i> everywhere, and in speech it is very common: <i>Yo hubiera dicho que no.</i> But the reverse is wrong: after <i>si</i> you can only say <i>hubiera</i>."
+       "html": "For a result that did not happen, <i>hubiera</i> can replace <i>habría</i>, and in speech it is very common: <i>Yo hubiera dicho que no.</i> (For guesses and reported speech, keep <i>habría</i>.) The reverse is wrong: after <i>si</i> you can only say <i>hubiera</i>."
       },
       {
        "t": "table",
@@ -3537,21 +3979,46 @@
       "pluperfect-subjunctive",
       "conditional",
       "future-perfect",
-      "past-participles"
+      "past-participles",
+      "deber-tener-que-hay-que",
+      "reported-speech"
+     ],
+     "tenses": [
+      "condperf"
      ]
     }
    ]
   },
   {
-   "title": "The subjunctive",
+   "title": "The subjunctive and commands",
    "pages": [
     {
-     "id": "subjunctive-or-not",
-     "title": "Subjunctive or not?",
-     "te": "¿Subjuntivo o indicativo?",
-     "level": "B1",
-     "short": "Use the subjunctive after que when the first part says you want it, feel something about it, doubt it, or it has not happened yet. Use the normal (indicative) tenses to state facts.",
+     "id": "subjunctive",
+     "title": "The subjunctive: when to use it",
+     "te": "El subjuntivo",
+     "level": "A2",
+     "short": "Use the subjunctive, nearly always after que or another linking word, when the first part says you want it, feel something about it, doubt it, or when it has not happened yet or may not exist. Facts take the normal (indicative) tenses.",
      "keywords": [
+      "the subjunctive",
+      "when do I use the subjunctive",
+      "all subjunctive triggers",
+      "subjunctive guide",
+      "I wish",
+      "i wish I could",
+      "i wish I knew",
+      "i wish I had",
+      "I wish you were here",
+      "wish that",
+      "if only",
+      "quisiera que",
+      "me gustaría que",
+      "ojalá que",
+      "I hope",
+      "as if",
+      "like it was",
+      "whoever",
+      "even if",
+      "want someone to do something",
       "subjunctive",
       "when to use the subjunctive",
       "subjunctive or indicative",
@@ -3571,62 +4038,152 @@
       "no creo que",
       "espero que",
       "es importante que",
-      "weirdo"
+      "weirdo",
+      "may",
+      "might",
+      "maybe",
+      "perhaps",
+      "unless",
+      "before",
+      "so that",
+      "I want you to",
+      "it's possible that",
+      "I'm glad that",
+      "someone who",
+      "nobody who",
+      "tal vez",
+      "puede que",
+      "a lo mejor",
+      "me parece bien que",
+      "want someone to",
+      "want you to",
+      "i want him to",
+      "would like you to",
+      "ask someone to",
+      "tell someone to",
+      "tell him to",
+      "expect you to",
+      "need you to",
+      "let someone",
+      "make someone",
+      "advise",
+      "querer que",
+      "quiero que",
+      "pedir que",
+      "decir que",
+      "dejar",
+      "hacer",
+      "mandar",
+      "prefer",
+      "hope",
+      "would rather",
+      "I'd rather",
+      "would like someone to",
+      "make me laugh",
+      "let me",
+      "that they",
+      "quiero tú",
+      "suggest",
+      "insist",
+      "when you arrive",
+      "when I grow up",
+      "cuando subjunctive",
+      "in order that",
+      "para que",
+      "aunque",
+      "although",
+      "even though",
+      "until",
+      "hasta que",
+      "as soon as",
+      "en cuanto",
+      "antes de que",
+      "without",
+      "sin que",
+      "a menos que",
+      "mientras",
+      "while",
+      "as long as",
+      "conjunctions",
+      "linking words",
+      "apenas",
+      "tan pronto como",
+      "whatever",
+      "wherever",
+      "provided that",
+      "in case",
+      "con tal de que",
+      "como quieras"
+     ],
+     "aliases": [
+      "subjunctive-or-not",
+      "wanting-someone-to",
+      "after-cuando-para-que-aunque"
      ],
      "blocks": [
       {
        "t": "p",
-       "html": "The <b>subjunctive</b> is a set of verb forms for what is not being stated as a fact. The <b>indicative</b> is the normal set. The subjunctive nearly always follows <b>que</b> or another linking word."
+       "html": "The <b>subjunctive</b> is a set of verb forms for what is not being stated as a fact. The <b>indicative</b> is the normal set. <i>Vienes</i> (you are coming) states it; <i>Quiero que vengas</i> (I want you to come) only wants it."
       },
       {
        "t": "h",
-       "text": "Subjunctive after que"
+       "text": "At a glance"
       },
       {
        "t": "table",
        "head": [
-        "Trigger",
+        "Group",
         "Example",
         "English"
        ],
        "rows": [
         [
-         "wanting: querer, preferir, esperar",
+         "wanting, asking, advising",
          "Quiero que vengas.",
          "I want you to come."
         ],
         [
-         "asking, ordering, advising: pedir, decir, recomendar",
-         "Te pido que me escuches.",
-         "I am asking you to listen to me."
-        ],
-        [
-         "letting, forbidding: dejar, permitir, prohibir",
+         "letting and forbidding",
          "No dejan que entremos.",
          "They do not let us go in."
         ],
         [
-         "feelings: alegrarse de, sentir, temer, gustar",
+         "feelings",
          "Me alegra que estés aquí.",
          "I am glad you are here."
         ],
         [
-         "judgements: es importante, es mejor, es raro",
+         "judgements",
          "Es mejor que esperes.",
          "You had better wait."
         ],
         [
-         "doubt and denial: dudar, no creer, no es verdad",
+         "doubt and denial",
          "No creo que sea cierto.",
          "I do not think it is true."
         ],
         [
-         "possibility: es posible, puede",
+         "possibility",
          "Puede que llueva.",
          "It may rain."
         ],
         [
-         "hopes: ojalá, que",
+         "purpose and condition",
+         "Te lo digo para que sepas.",
+         "I am telling you so that you know."
+        ],
+        [
+         "a time still to come",
+         "Cuando llegues, llámame.",
+         "Call me when you arrive."
+        ],
+        [
+         "someone unknown or nonexistent",
+         "Busco a alguien que hable ruso.",
+         "I am looking for someone who speaks Russian."
+        ],
+        [
+         "wishes",
          "Ojalá ganen. ¡Que te mejores!",
          "I hope they win. Get well soon!"
         ]
@@ -3637,12 +4194,305 @@
       },
       {
        "t": "h",
-       "text": "Indicative after que"
+       "text": "1. Wanting someone to do something"
+      },
+      {
+       "t": "p",
+       "html": "Same person: infinitive. Someone else: verb + <b>que</b> + subjunctive. Spanish has no \"want you to come\"."
       },
       {
        "t": "table",
        "head": [
-        "Trigger",
+        "Verb",
+        "Example",
+        "English"
+       ],
+       "rows": [
+        [
+         "querer",
+         "Quiero comer. Quiero que comas.",
+         "I want to eat. I want you to eat."
+        ],
+        [
+         "preferir",
+         "Prefiero que vayas tú.",
+         "I would rather you went."
+        ],
+        [
+         "necesitar",
+         "Necesito que firmes aquí.",
+         "I need you to sign here."
+        ],
+        [
+         "pedir",
+         "Le pedí que esperara.",
+         "I asked him to wait."
+        ],
+        [
+         "decir",
+         "Dile que venga.",
+         "Tell her to come."
+        ],
+        [
+         "recomendar, aconsejar",
+         "Te recomiendo que reserves.",
+         "I recommend that you book."
+        ],
+        [
+         "sugerir, proponer",
+         "Sugiero que salgamos ya.",
+         "I suggest we leave now."
+        ],
+        [
+         "insistir en",
+         "Insiste en que paguemos.",
+         "He insists that we pay."
+        ],
+        [
+         "dejar, permitir, prohibir",
+         "Me prohíben que salga.",
+         "They forbid me to go out."
+        ],
+        [
+         "hacer, lograr",
+         "Hizo que todos rieran.",
+         "He made everyone laugh."
+        ],
+        [
+         "esperar a",
+         "Espera a que llegue.",
+         "Wait for him to arrive."
+        ]
+       ],
+       "targetCols": [
+        1
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<i>Dejar, permitir, prohibir, mandar, hacer, aconsejar, recomendar</i> also take a pronoun + infinitive: <i>No me deja salir.</i> She does not let me go out. <i>Nos hicieron esperar.</i> They made us wait. <i>Querer, pedir, esperar</i> and <i>necesitar</i> do not: they need <i>que</i>."
+      },
+      {
+       "t": "p",
+       "html": "<i>Decir</i> both ways: <i>Dice que vienes</i> (he says you are coming); <i>Dice que vengas</i> (he says you are to come)."
+      },
+      {
+       "t": "h",
+       "text": "2. Feelings and judgements"
+      },
+      {
+       "t": "list",
+       "items": [
+        "Feelings: <i>me alegra, siento, temo, me molesta, me gusta, me sorprende, tengo miedo de</i>. <i>Siento que estés enfermo.</i> I am sorry you are ill. <i>Me gusta que cocines.</i> I like you cooking.",
+        "Judgements, <i>es</i> + adjective or noun: <i>es importante, es normal, es raro, es una pena, más vale</i>. <i>Es raro que no llame.</i> It is odd that he does not call.",
+        "Opinions on it: <i>Me parece bien que vayas.</i> I think it is fine for you to go."
+       ]
+      },
+      {
+       "t": "h",
+       "text": "3. Doubt, denial and possibility"
+      },
+      {
+       "t": "list",
+       "items": [
+        "<i>No creo, no pienso, dudo, niego, no es verdad, no es que</i>: <i>Dudo que venga.</i> I doubt he will come. <i>No es que no quiera.</i> It is not that I do not want to.",
+        "<i>Es posible, es probable, puede que</i>: <i>Es posible que llueva.</i> It is possible that it will rain.",
+        "<i>Quizás</i> and <i>tal vez</i> (perhaps) take either when they come before the verb: <i>Tal vez venga. Tal vez viene.</i> After it, the indicative: <i>Viene, tal vez.</i> <i>A lo mejor</i> takes the indicative: <i>A lo mejor viene.</i>"
+       ]
+      },
+      {
+       "t": "h",
+       "text": "4. Linking words: cuando, para que, aunque"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Linking words",
+        "Indicative",
+        "Subjunctive"
+       ],
+       "rows": [
+        [
+         "cuando, en cuanto, tan pronto como, apenas, hasta que, mientras, después de que",
+         "habit or past",
+         "future"
+        ],
+        [
+         "para que, sin que, antes de que, a menos que, con tal de que, en caso de que",
+         "never",
+         "always"
+        ],
+        [
+         "aunque",
+         "although (a fact)",
+         "even if; or a fact you brush aside"
+        ],
+        [
+         "como, donde, lo que",
+         "known",
+         "whatever, unknown"
+        ],
+        [
+         "porque, ya que, así que",
+         "always",
+         "never (except \"no porque\")"
+        ]
+       ],
+       "targetCols": [
+        0
+       ]
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "Cuando llego a casa, como.",
+         "en": "When I get home, I eat. (habit)"
+        },
+        {
+         "x": "Cuando llegue a casa, voy a comer.",
+         "en": "When I get home, I am going to eat. (future)"
+        },
+        {
+         "x": "Cuando sea grande, quiero ser piloto.",
+         "en": "When I grow up, I want to be a pilot."
+        },
+        {
+         "x": "Apenas llegue, te llamo.",
+         "en": "As soon as I arrive, I will call you."
+        },
+        {
+         "x": "Espera hasta que lleguen.",
+         "en": "Wait until they arrive."
+        },
+        {
+         "x": "Salgo antes de que llueva.",
+         "en": "I am leaving before it rains."
+        },
+        {
+         "x": "Salió sin que nadie lo viera.",
+         "en": "He left without anyone seeing him."
+        },
+        {
+         "x": "Aunque llueve, voy a salir.",
+         "en": "Although it is raining, I am going out."
+        },
+        {
+         "x": "Aunque llueva, voy a salir.",
+         "en": "Even if it rains, I am going out."
+        },
+        {
+         "x": "Haz lo que quieras.",
+         "en": "Do whatever you want."
+        }
+       ]
+      },
+      {
+       "t": "list",
+       "items": [
+        "Same person, after <i>para, sin, antes de, después de, hasta, en caso de</i>: infinitive, without <i>que</i>. <i>Trabajo para vivir bien.</i> I work to live well. <i>Come antes de salir.</i> Eat before you go out.",
+        "<i>Como si</i> (as if) always takes the imperfect or pluperfect subjunctive: <i>Habla como si supiera todo.</i> He talks as if he knew everything.",
+        "In a question, <i>cuándo</i> takes the normal future: <i>¿Cuándo vas a venir?</i>"
+       ]
+      },
+      {
+       "t": "h",
+       "text": "5. Someone or something unknown"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Subjunctive: not known to exist",
+        "Indicative: known"
+       ],
+       "rows": [
+        [
+         "Busco a alguien que hable ruso.",
+         "Conozco a alguien que habla ruso."
+        ],
+        [
+         "No hay nadie que sepa.",
+         "Hay gente que sabe."
+        ],
+        [
+         "Quiero una casa que tenga patio.",
+         "Tengo una casa que tiene patio."
+        ]
+       ],
+       "targetCols": [
+        0,
+        1
+       ]
+      },
+      {
+       "t": "h",
+       "text": "6. Wishes: I hope, I wish, if only"
+      },
+      {
+       "t": "table",
+       "head": [
+        "English",
+        "Spanish",
+        "Form"
+       ],
+       "rows": [
+        [
+         "I hope it rains.",
+         "Ojalá llueva. Espero que llueva.",
+         "present: it may happen"
+        ],
+        [
+         "I hope they arrived safely.",
+         "Espero que hayan llegado bien.",
+         "perfect: it may have happened"
+        ],
+        [
+         "I wish you were here.",
+         "Ojalá estuvieras aquí.",
+         "imperfect: not true now"
+        ],
+        [
+         "I wish I could go.",
+         "Ojalá pudiera ir. Me gustaría poder ir.",
+         "imperfect, or same person + infinitive"
+        ],
+        [
+         "I wish you would help me.",
+         "Quisiera que me ayudaras.",
+         "imperfect"
+        ],
+        [
+         "I wish I had known.",
+         "Ojalá lo hubiera sabido.",
+         "pluperfect: too late"
+        ],
+        [
+         "If only I had listened!",
+         "¡Ojalá hubiera escuchado!",
+         "pluperfect: too late"
+        ],
+        [
+         "Get well soon! Let him come in.",
+         "¡Que te mejores! Que pase.",
+         "que + present"
+        ]
+       ],
+       "targetCols": [
+        1
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Do not use <i>deseo</i> for \"I wish\" about your own life: it is a formal \"I desire\". It is right for wishing someone something: <i>Te deseo suerte.</i> I wish you luck. Unreal <i>if</i> sentences (<i>Si tuviera plata, viajaría</i>) have a page of their own."
+      },
+      {
+       "t": "h",
+       "text": "When not to use it"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Indicative after",
         "Example",
         "English"
        ],
@@ -3666,6 +4516,11 @@
          "not doubting: no dudo, no niego",
          "No dudo que es difícil.",
          "I do not doubt that it is difficult."
+        ],
+        [
+         "porque, ya que, así que",
+         "No voy porque estoy cansado.",
+         "I am not going because I am tired."
         ]
        ],
        "targetCols": [
@@ -3674,56 +4529,17 @@
       },
       {
        "t": "p",
-       "html": "After <i>no dudo que</i> you will also meet the subjunctive. With <i>decir</i> and <i>insistir en</i>, the meaning decides: <i>Dice que vienes</i> (he says you are coming), <i>Dice que vengas</i> (he says to come)."
+       "html": "<i>Que</i> alone triggers nothing: <i>Sé que vienes.</i> After <i>no dudo que</i> and <i>no niego que</i> you will also meet the subjunctive."
       },
       {
        "t": "h",
-       "text": "After other linking words"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<b>Always subjunctive:</b> <i>para que, sin que, antes de que, a menos que, con tal de que, en caso de que</i>. <i>Salgo antes de que llueva.</i> I am leaving before it rains.",
-        "<b>Subjunctive only for the future:</b> <i>cuando, en cuanto, hasta que, mientras</i>. <i>Cuando llegues, llámame.</i> Call me when you arrive.",
-        "<b>Unknown or non existent thing:</b> <i>Busco a alguien que hable ruso.</i> I am looking for someone who speaks Russian. <i>No hay nadie que sepa.</i> There is nobody who knows. But: <i>Conozco a alguien que habla ruso.</i> I know someone who speaks Russian.",
-        "<b>Perhaps:</b> <i>quizás</i> and <i>tal vez</i> take either. <i>Tal vez venga.</i> Perhaps he will come. <i>A lo mejor</i> takes the indicative: <i>A lo mejor viene.</i>",
-        "<b>como si</b> (as if): always imperfect or pluperfect subjunctive. <i>Habla como si supiera todo.</i> He talks as if he knew everything."
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Same person: use the infinitive"
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Quiero ir.",
-         "en": "I want to go."
-        },
-        {
-         "x": "Quiero que vayas.",
-         "en": "I want you to go."
-        },
-        {
-         "x": "Espero verte.",
-         "en": "I hope to see you."
-        },
-        {
-         "x": "Espero que me veas.",
-         "en": "I hope you see me."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Which subjunctive tense?"
+       "text": "Which of the four forms?"
       },
       {
        "t": "table",
        "head": [
         "First part",
-        "Second part",
+        "Form",
         "Example",
         "English"
        ],
@@ -3758,23 +4574,137 @@
        ]
       },
       {
+       "t": "h",
+       "text": "The four forms in short"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Form",
+        "How it is made",
+        "hablar",
+        "comer",
+        "tener"
+       ],
+       "rows": [
+        [
+         "present",
+         "yo form, drop o, opposite vowel",
+         "hable",
+         "coma",
+         "tenga"
+        ],
+        [
+         "imperfect",
+         "ellos preterite, -ron to -ra",
+         "hablara",
+         "comiera",
+         "tuviera"
+        ],
+        [
+         "perfect",
+         "haya + participle",
+         "haya hablado",
+         "haya comido",
+         "haya tenido"
+        ],
+        [
+         "pluperfect",
+         "hubiera + participle",
+         "hubiera hablado",
+         "hubiera comido",
+         "hubiera tenido"
+        ]
+       ],
+       "targetCols": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "t": "links",
+       "items": [
+        "present-subjunctive",
+        "imperfect-subjunctive",
+        "perfect-subjunctive",
+        "pluperfect-subjunctive",
+        "if-sentences"
+       ]
+      },
+      {
        "t": "note",
-       "html": "<b>Trap:</b> <i>que</i> alone does not trigger the subjunctive. <i>Sé que vienes</i> (I know you are coming) is a fact. And <i>espero que</i>, unlike English \"I hope\", always takes the subjunctive."
+       "html": "<b>Watch out.</b> <i>Quiero tú comer</i> is wrong, and <i>te quiero comer</i> means \"I want to eat you\". You cannot leave out <i>que</i>. <i>Espero que</i>, unlike \"I hope\", takes the subjunctive. Never the future after <i>cuando</i> as \"when\": <i>cuando llegaré</i> is wrong. \"So\" with a result is <i>así que</i> + indicative; \"so that\" is <i>para que</i> + subjunctive."
       }
      ],
      "lessons": [
-      "gr-presente-subjuntivo-b1",
-      "gr-subordinadas-sustantivas-b2",
+      "fn-preguntar-deseos-b1",
+      "gr-concesivas-b1",
       "gr-formulas-subjuntivo-a2",
+      "gr-modalidad-b1",
+      "gr-presente-subjuntivo-b1",
+      "gr-subordinadas-sustantivas-b1",
+      "fn-espero-esperanza-b1",
+      "task-b1-deseos",
       "fn-certeza-evidencia-b1",
-      "gr-tiempos-subjuntivo-c1"
+      "gr-ser-impersonal-b1",
+      "fn-posibilidad-b1",
+      "fn-aprobacion-desaprobacion-b1",
+      "fn-mostrar-escepticismo-b1",
+      "gr-temporales-b1",
+      "gr-para-que-sin-que-b1",
+      "fn-valorar-b1",
+      "impsubj",
+      "perfsubj",
+      "task-b1-hipotesis",
+      "fn-me-alegro-b1",
+      "fn-miedo-ansiedad-preocupacion-b1",
+      "fn-enfado-indignacion-b1",
+      "fn-expresar-gustos-b1",
+      "fn-buenos-deseos-b1",
+      "fn-expresar-certeza-b2",
+      "gr-subordinadas-sustantivas-b2",
+      "gr-pluscuamsubj-b2",
+      "gr-impsubj-valores-b2",
+      "task-b2-hipotesis",
+      "fn-tristeza-afliccion-b2",
+      "fn-enfado-indignacion-b2",
+      "fn-sorpresa-extraneza-b2",
+      "fn-dar-informacion-b2",
+      "fn-falta-obligacion-b2",
+      "fn-deseos-b2",
+      "gr-subordinadas-lugar-b2",
+      "gr-subordinadas-modo-b2",
+      "gr-tiempos-subjuntivo-c1",
+      "fn-hipotesis-posibilidad-c1",
+      "task-c1-verbos",
+      "fn-sorpresa-admiracion-c1",
+      "fn-miedo-nerviosismo-c1",
+      "fn-deseos-planes-c1",
+      "gr-sub-adv-concesivas-c1",
+      "gr-sub-adv-condicionales-c1",
+      "gr-sub-adv-lugar-modo-c1",
+      "gr-sub-adv-finales-c1",
+      "gr-sub-adv-temporales-c1",
+      "gr-sub-sustantivas-c1"
      ],
      "see": [
       "present-subjunctive",
-      "wanting-someone-to",
-      "after-cuando-para-que-aunque",
+      "imperfect-subjunctive",
+      "perfect-subjunctive",
+      "pluperfect-subjunctive",
       "if-sentences",
-      "imperfect-subjunctive"
+      "relative-pronouns",
+      "when-while",
+      "asking-questions",
+      "softening",
+      "commands",
+      "pedir-or-preguntar",
+      "gustar",
+      "reported-speech",
+      "object-pronouns",
+      "infinitive-or-gerund",
+      "linking-words"
      ]
     },
     {
@@ -3782,7 +4712,7 @@
      "title": "Present subjunctive",
      "te": "El presente de subjuntivo",
      "level": "B1",
-     "short": "Take the yo form of the present, drop the o, and add the opposite vowel: hable, coma, viva. It also gives you every command except the affirmative tú.",
+     "short": "Take the yo form of the present, drop the o, and add the opposite vowel: hable, coma, viva. It also gives you every command except the positive tú (and vos, and Spain's vosotros).",
      "keywords": [
       "present subjunctive",
       "subjunctive forms",
@@ -4186,7 +5116,7 @@
       },
       {
        "t": "p",
-       "html": "So too <i>prefiramos, mintamos, nos divirtamos, sirvamos, sigamos, repitamos, muramos</i>."
+       "html": "<i>Jugar</i> changes like <i>volver</i>, with a spelling change too: <i>juegue, juegues, juegue, juguemos, jueguen</i>. Like <i>sentir, dormir, pedir</i>: <i>prefiramos, mintamos, nos divirtamos, sirvamos, sigamos, repitamos, muramos</i>."
       },
       {
        "t": "h",
@@ -4274,13 +5204,13 @@
       "impneg"
      ],
      "see": [
-      "subjunctive-or-not",
-      "wanting-someone-to",
-      "commands-usted-ustedes",
-      "commands-negative",
+      "subjunctive",
+      "commands",
       "perfect-subjunctive",
-      "stem-changing-verbs",
-      "irregular-yo"
+      "present"
+     ],
+     "tenses": [
+      "presubj"
      ]
     },
     {
@@ -4309,7 +5239,13 @@
       "imperfecto de subjuntivo",
       "si tuviera",
       "ra se forms",
-      "I wish I had"
+      "I wish I had",
+      "wish",
+      "I wish",
+      "if only",
+      "as though",
+      "he wanted me to",
+      "second conditional"
      ],
      "blocks": [
       {
@@ -4564,11 +5500,16 @@
      ],
      "see": [
       "if-sentences",
-      "subjunctive-or-not",
-      "preterite-irregular",
+      "subjunctive",
+      "preterite",
       "pluperfect-subjunctive",
       "conditional",
-      "wanting-someone-to"
+      "reported-speech",
+      "exclamations",
+      "softening"
+     ],
+     "tenses": [
+      "impsubj"
      ]
     },
     {
@@ -4764,11 +5705,14 @@
       "fn-sorpresa-extraneza-b2"
      ],
      "see": [
-      "subjunctive-or-not",
+      "subjunctive",
       "present-perfect",
       "pluperfect-subjunctive",
       "past-participles",
-      "after-cuando-para-que-aunque"
+      "relative-pronouns"
+     ],
+     "tenses": [
+      "perfsubj"
      ]
     },
     {
@@ -4792,7 +5736,11 @@
       "as if he had",
       "pluscuamperfecto de subjuntivo",
       "third conditional",
-      "would have"
+      "would have",
+      "if I hadn't",
+      "I wish I hadn't",
+      "had I known",
+      "I should have"
      ],
      "blocks": [
       {
@@ -4970,7 +5918,8 @@
       "conditional-perfect",
       "imperfect-subjunctive",
       "perfect-subjunctive",
-      "past-participles"
+      "past-participles",
+      "exclamations"
      ]
     },
     {
@@ -5000,7 +5949,17 @@
       "even if",
       "condicionales",
       "what if",
-      "provided"
+      "provided",
+      "otherwise",
+      "if not",
+      "if only",
+      "as long as",
+      "in case",
+      "si llueve",
+      "si llueva",
+      "y si",
+      "zero conditional",
+      "would have"
      ],
      "blocks": [
       {
@@ -5177,6 +6136,16 @@
          "subjunctive"
         ],
         [
+         "¿y si...?",
+         "what if",
+         "present (open) or imperfect subjunctive (less likely)"
+        ],
+        [
+         "si no",
+         "otherwise, if not",
+         "as after si"
+        ],
+        [
          "como si",
          "as if",
          "imperfect or pluperfect subjunctive"
@@ -5201,6 +6170,14 @@
         {
          "x": "Lleva una chaqueta por si hace frío.",
          "en": "Take a jacket in case it is cold."
+        },
+        {
+         "x": "¿Y si vamos mañana?",
+         "en": "What if we go tomorrow?"
+        },
+        {
+         "x": "Ven ya; si no, me voy.",
+         "en": "Come now; otherwise I am leaving."
         }
        ]
       },
@@ -5232,292 +6209,43 @@
       "conditional",
       "conditional-perfect",
       "future",
-      "after-cuando-para-que-aunque"
+      "subjunctive",
+      "reported-speech",
+      "linking-words"
      ]
     },
     {
-     "id": "after-cuando-para-que-aunque",
-     "title": "After cuando, para que, aunque",
-     "te": "Cuando, para que, aunque",
-     "level": "B1",
-     "short": "cuando takes the subjunctive only about the future. para que always does. aunque takes it for \"even if\", the indicative for \"although\".",
-     "keywords": [
-      "when you arrive",
-      "when I grow up",
-      "cuando subjunctive",
-      "so that",
-      "in order that",
-      "para que",
-      "aunque",
-      "although",
-      "even if",
-      "even though",
-      "until",
-      "hasta que",
-      "as soon as",
-      "en cuanto",
-      "before",
-      "antes de que",
-      "without",
-      "sin que",
-      "unless",
-      "a menos que",
-      "mientras",
-      "while",
-      "as long as",
-      "conjunctions",
-      "linking words"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "In a nutshell"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Linking words",
-        "Indicative",
-        "Subjunctive"
-       ],
-       "rows": [
-        [
-         "cuando, en cuanto, hasta que, mientras, después de que",
-         "habit or past",
-         "future"
-        ],
-        [
-         "para que, sin que, antes de que, a menos que, con tal de que, en caso de que",
-         "never",
-         "always"
-        ],
-        [
-         "aunque",
-         "although (a fact)",
-         "even if"
-        ],
-        [
-         "como, donde, lo que",
-         "known",
-         "whatever, unknown"
-        ],
-        [
-         "porque, ya que, así que",
-         "always",
-         "never (except \"no porque\")"
-        ]
-       ],
-       "targetCols": [
-        0
-       ]
-      },
-      {
-       "t": "h",
-       "text": "cuando and other time words"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Meaning",
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "habit",
-         "Cuando llego a casa, como.",
-         "When I get home, I eat."
-        ],
-        [
-         "past",
-         "Cuando llegué, comí.",
-         "When I got home, I ate."
-        ],
-        [
-         "future",
-         "Cuando llegue, voy a comer.",
-         "When I get home, I am going to eat."
-        ],
-        [
-         "future",
-         "Cuando sea grande, quiero ser piloto.",
-         "When I grow up, I want to be a pilot."
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "En cuanto termine, te aviso.",
-         "en": "As soon as I finish, I will let you know."
-        },
-        {
-         "x": "Esperamos hasta que llegaron.",
-         "en": "We waited until they arrived."
-        },
-        {
-         "x": "Espera hasta que lleguen.",
-         "en": "Wait until they arrive."
-        },
-        {
-         "x": "Mientras vivas aquí, sigue las reglas.",
-         "en": "As long as you live here, follow the rules."
-        }
-       ]
-      },
-      {
-       "t": "p",
-       "html": "In questions, <i>cuándo</i> about the future takes the normal future: <i>¿Cuándo vas a venir?</i> When are you going to come?"
-      },
-      {
-       "t": "h",
-       "text": "para que and others: always subjunctive"
-      },
-      {
-       "t": "p",
-       "html": "They bring in a second person. If the person stays the same, use the preposition with the infinitive."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Same person: infinitive",
-        "Different person: que + subjunctive"
-       ],
-       "rows": [
-        [
-         "Trabajo para vivir bien.",
-         "Trabajo para que mis hijos vivan bien."
-        ],
-        [
-         "Salió sin decir nada.",
-         "Salió sin que nadie lo viera."
-        ],
-        [
-         "Come antes de salir.",
-         "Come antes de que salgamos."
-        ],
-        [
-         "En caso de tener dudas, llama.",
-         "En caso de que tengas dudas, llama."
-        ]
-       ],
-       "targetCols": [
-        0,
-        1
-       ]
-      },
-      {
-       "t": "p",
-       "html": "After a past verb, use the imperfect subjunctive: <i>Hablé despacio para que me entendieran.</i> I spoke slowly so that they would understand me."
-      },
-      {
-       "t": "h",
-       "text": "aunque"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Meaning",
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "although, it is a fact",
-         "Aunque llueve, voy a salir.",
-         "Although it is raining, I am going out."
-        ],
-        [
-         "even if, it may happen",
-         "Aunque llueva, voy a salir.",
-         "Even if it rains, I am going out."
-        ],
-        [
-         "even if, unlikely",
-         "Aunque me pagaran, no iría.",
-         "Even if they paid me, I would not go."
-        ],
-        [
-         "even if, too late",
-         "Aunque lo hubiera sabido, habría ido.",
-         "Even if I had known, I would have gone."
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "p",
-       "html": "The subjunctive can also treat a known fact as unimportant: <i>Aunque sea mi jefe, no tiene razón.</i> He may be my boss, but he is wrong."
-      },
-      {
-       "t": "h",
-       "text": "Known or whatever"
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Haz lo que dice.",
-         "en": "Do what he says."
-        },
-        {
-         "x": "Haz lo que quieras.",
-         "en": "Do whatever you want."
-        },
-        {
-         "x": "Come donde quieras.",
-         "en": "Eat wherever you like."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Never the future after <i>cuando</i> as \"when\": <i>cuando llegaré</i> is wrong.",
-        "<i>después de que</i> in the past usually takes the indicative; <i>antes de que</i> is always subjunctive.",
-        "\"So that\" with a purpose is <i>para que</i>. \"So\" with a result is <i>así que</i> + indicative: <i>Estaba enfermo, así que no fui.</i> I was ill, so I did not go."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-temporales-b1",
-      "gr-para-que-sin-que-b1",
-      "gr-concesivas-b1",
-      "gr-sub-adv-temporales-c1",
-      "gr-sub-adv-concesivas-c1"
-     ],
-     "see": [
-      "subjunctive-or-not",
-      "present-subjunctive",
-      "infinitive-after-prepositions",
-      "if-sentences",
-      "imperfect-subjunctive"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Commands",
-   "pages": [
-    {
-     "id": "commands-tu",
-     "title": "Commands with tú",
-     "te": "El imperativo: tú",
+     "id": "commands",
+     "title": "Commands: do, don't, let's (the imperative)",
+     "te": "El imperativo",
      "level": "A1",
-     "short": "For tú, use the \"he or she\" form of the present: habla, come, abre. Eight verbs have a short form of their own: di, haz, ve, pon, sal, sé, ten, ven.",
+     "short": "Tú: the \"he or she\" form of the present (habla, come), plus eight short forms. Usted, ustedes, \"let's\" and every negative command: the present subjunctive (hable, hablen, hablemos, no hables). Pronouns go on the end when you say do (dímelo), in front when you say do not (no me lo digas).",
      "keywords": [
       "commands",
+      "let us go",
+      "the imperative",
       "imperative",
+      "let's",
+      "let us",
+      "lets go",
+      "let's eat",
+      "let's not",
+      "don't",
+      "telling people what to do",
+      "giving orders",
+      "affirmative commands",
+      "all commands",
+      "command forms",
+      "do this",
+      "vamos a",
+      "tuteo commands",
+      "polite commands",
+      "bring me",
+      "go away",
+      "come on",
+      "leave me alone",
+      "shut up",
+      "mandatos con pronombres",
       "tell someone to",
       "tú commands",
       "informal commands",
@@ -5539,14 +6267,82 @@
       "ten",
       "ven",
       "instructions",
-      "let's",
       "mandatos",
-      "order"
+      "order",
+      "vos commands",
+      "tell me",
+      "give me",
+      "be quiet",
+      "mandato",
+      "irregular commands",
+      "formal commands",
+      "usted commands",
+      "ustedes commands",
+      "plural commands",
+      "imperative usted",
+      "hable",
+      "coma",
+      "venga",
+      "vaya",
+      "diga",
+      "hablemos",
+      "vamos",
+      "nosotros commands",
+      "imperativo formal",
+      "siga",
+      "disculpe",
+      "mire",
+      "negative commands",
+      "do not",
+      "don't do that",
+      "don't worry",
+      "don't touch",
+      "tell someone not to",
+      "negative imperative",
+      "no hables",
+      "no comas",
+      "no vayas",
+      "no seas",
+      "no te preocupes",
+      "no me digas",
+      "imperativo negativo",
+      "don't go",
+      "don't say",
+      "don't forget",
+      "never do",
+      "no smoking",
+      "commands with pronouns",
+      "attached pronouns",
+      "give it to me",
+      "sit down",
+      "dámelo",
+      "dímelo",
+      "siéntate",
+      "levántate",
+      "póngaselo",
+      "cómpralo",
+      "accent on commands",
+      "where does the pronoun go",
+      "imperativo con pronombres",
+      "vámonos",
+      "let's go",
+      "reflexive commands",
+      "help me"
+     ],
+     "aliases": [
+      "commands-tu",
+      "commands-usted-ustedes",
+      "commands-negative",
+      "commands-with-pronouns"
+     ],
+     "tenses": [
+      "imperativo",
+      "impneg"
      ],
      "blocks": [
       {
        "t": "p",
-       "html": "The <b>imperative</b> is the form for telling someone what to do. Use these forms with one person you call <i>tú</i>. For telling someone not to do something, see negative commands."
+       "html": "The <b>imperative</b> is the form for telling someone to do something, or not to. <b>Tú</b> is for one friend, <b>usted</b> for one person you address politely (and, in much of Colombia, for friends and family too), <b>ustedes</b> for any group, <b>nosotros</b> for \"let's\"."
       },
       {
        "t": "h",
@@ -5563,84 +6359,91 @@
       },
       {
        "t": "h",
-       "text": "Regular verbs"
-      },
-      {
-       "t": "p",
-       "html": "It is the present with <i>él</i>. Stem changes stay."
+       "text": "All the persons, yes and no"
       },
       {
        "t": "table",
        "head": [
-        "Infinitive",
-        "Command",
-        "English"
+        "Who",
+        "hablar",
+        "no",
+        "comer",
+        "no",
+        "vivir",
+        "no"
        ],
        "rows": [
         [
-         "hablar",
+         "tú",
          "habla",
-         "speak"
-        ],
-        [
-         "comer",
+         "no hables",
          "come",
-         "eat"
+         "no comas",
+         "vive",
+         "no vivas"
         ],
         [
-         "abrir",
-         "abre",
-         "open"
+         "usted",
+         "hable",
+         "no hable",
+         "coma",
+         "no coma",
+         "viva",
+         "no viva"
         ],
         [
-         "pensar",
-         "piensa",
-         "think"
+         "ustedes",
+         "hablen",
+         "no hablen",
+         "coman",
+         "no coman",
+         "vivan",
+         "no vivan"
         ],
         [
-         "volver",
-         "vuelve",
-         "come back"
+         "nosotros (let's)",
+         "hablemos",
+         "no hablemos",
+         "comamos",
+         "no comamos",
+         "vivamos",
+         "no vivamos"
         ],
         [
-         "pedir",
-         "pide",
-         "ask for"
+         "vos",
+         "hablá",
+         "no hables",
+         "comé",
+         "no comas",
+         "viví",
+         "no vivas"
         ],
         [
-         "dormir",
-         "duerme",
-         "sleep"
-        ],
-        [
-         "seguir",
-         "sigue",
-         "carry on"
-        ],
-        [
-         "oír",
-         "oye",
-         "listen, hey"
-        ],
-        [
-         "traer",
-         "trae",
-         "bring"
-        ],
-        [
-         "dar",
-         "da",
-         "give"
+         "vosotros (Spain)",
+         "hablad",
+         "no habléis",
+         "comed",
+         "no comáis",
+         "vivid",
+         "no viváis"
         ]
        ],
        "targetCols": [
-        0,
-        1
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
        ]
       },
       {
        "t": "h",
-       "text": "Eight irregular forms"
+       "text": "Tú: say do"
+      },
+      {
+       "t": "p",
+       "html": "Use the present with <i>él</i>. Stem changes stay: <i>pensar</i>, <b>piensa</b>; <i>volver</i>, <b>vuelve</b>; <i>pedir</i>, <b>pide</b>; <i>dormir</i>, <b>duerme</b>; <i>seguir</i>, <b>sigue</b>. Also <i>oye</i> (listen, hey), <i>trae</i> (bring), <i>da</i> (give). Eight verbs have a short form:"
       },
       {
        "t": "table",
@@ -5708,137 +6511,15 @@
       },
       {
        "t": "p",
-       "html": "Compounds of <i>tener</i>, <i>poner</i> and <i>venir</i> follow them with an accent: <i>mantén</i>, <i>propón</i>, <i>prevén</i> (from <i>prevenir</i>). <i>Deshacer</i> gives <i>deshaz</i>."
+       "html": "Compounds of <i>tener</i>, <i>poner</i> and <i>venir</i> follow them with an accent: <i>mantén</i>, <i>propón</i>, <i>prevén</i> (from <i>prevenir</i>). <i>Deshacer</i> gives <i>deshaz</i>. But compounds of <i>decir</i> are regular: <i>contradice, predice</i>."
       },
       {
        "t": "h",
-       "text": "With and without tú"
+       "text": "Usted and ustedes: say do"
       },
       {
        "t": "p",
-       "html": "The pronoun is left out. Add it after the verb for contrast: <i>Habla tú.</i> You speak."
-      },
-      {
-       "t": "h",
-       "text": "Softening it"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Add <i>por favor</i> or a question: <i>Ayúdame, ¿sí?</i> Help me, will you?",
-        "Use a question instead: <i>¿Me ayudas?</i> Will you help me? <i>¿Podrías ayudarme?</i> Could you help me?"
-       ]
-      },
-      {
-       "t": "h",
-       "text": "In a nutshell: all the persons"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Person",
-        "Yes",
-        "No"
-       ],
-       "rows": [
-        [
-         "tú",
-         "habla",
-         "no hables"
-        ],
-        [
-         "usted",
-         "hable",
-         "no hable"
-        ],
-        [
-         "ustedes",
-         "hablen",
-         "no hablen"
-        ],
-        [
-         "nosotros (let us)",
-         "hablemos",
-         "no hablemos"
-        ],
-        [
-         "vosotros (Spain)",
-         "hablad",
-         "no habléis"
-        ]
-       ],
-       "targetCols": [
-        1,
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Do not use the infinitive to a person: <i>¡Venir!</i> is wrong; say <i>¡Ven!</i> Notices do use it: <i>No fumar.</i> No smoking.",
-        "<i>Ve</i> is \"go\" (ir) and also \"see\" (ver). <i>Sé</i> is \"be\" and also \"I know\".",
-        "The negative is different: <i>habla</i>, but <i>no hables</i>.",
-        "In much of Colombia friends and family use <i>usted</i> with each other, so you will hear <i>venga</i> and <i>mire</i> from people close to you."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-imperativo-forma-a2",
-      "gn-instrucciones-a2",
-      "gr-imperativo-valores-b1"
-     ],
-     "see": [
-      "commands-usted-ustedes",
-      "commands-negative",
-      "commands-with-pronouns",
-      "present",
-      "wanting-someone-to"
-     ]
-    },
-    {
-     "id": "commands-usted-ustedes",
-     "title": "Commands with usted and ustedes",
-     "te": "El imperativo: usted y ustedes",
-     "level": "A2",
-     "short": "Use the present subjunctive: hable, coma, abra for one person; add n for several: hablen, coman, abran.",
-     "keywords": [
-      "formal commands",
-      "polite commands",
-      "usted commands",
-      "ustedes commands",
-      "plural commands",
-      "imperative usted",
-      "hable",
-      "coma",
-      "venga",
-      "vaya",
-      "diga",
-      "let's",
-      "let us",
-      "hablemos",
-      "vamos",
-      "nosotros commands",
-      "imperativo formal",
-      "siga",
-      "disculpe",
-      "mire"
-     ],
-     "blocks": [
-      {
-       "t": "p",
-       "html": "Use <b>usted</b> commands with one person you address politely, and in much of Colombia with friends and family too. Use <b>ustedes</b> commands with any group of people: Latin America has no other plural \"you\"."
-      },
-      {
-       "t": "h",
-       "text": "How they are formed"
-      },
-      {
-       "t": "p",
-       "html": "Take the yo form of the present, drop the o, and change the vowel: -ar verbs take <b>e</b>, -er and -ir verbs take <b>a</b>."
+       "html": "Take the yo form of the present, drop the o, and change the vowel: -ar verbs take <b>e</b>, -er and -ir verbs take <b>a</b>. Five verbs do not follow yo: <i>ir</i>, <b>vaya</b>; <i>ser</i>, <b>sea</b>; <i>estar</i>, <b>esté</b>; <i>dar</i>, <b>dé</b>; <i>saber</i>, <b>sepa</b>."
       },
       {
        "t": "table",
@@ -5900,48 +6581,6 @@
          "sleep"
         ],
         [
-         "tener",
-         "tengo",
-         "tenga",
-         "tengan",
-         "have"
-        ],
-        [
-         "hacer",
-         "hago",
-         "haga",
-         "hagan",
-         "do, make"
-        ],
-        [
-         "decir",
-         "digo",
-         "diga",
-         "digan",
-         "say, tell"
-        ],
-        [
-         "poner",
-         "pongo",
-         "ponga",
-         "pongan",
-         "put"
-        ],
-        [
-         "salir",
-         "salgo",
-         "salga",
-         "salgan",
-         "go out"
-        ],
-        [
-         "venir",
-         "vengo",
-         "venga",
-         "vengan",
-         "come"
-        ],
-        [
          "traer",
          "traigo",
          "traiga",
@@ -5971,102 +6610,76 @@
        ]
       },
       {
-       "t": "h",
-       "text": "Five irregular verbs"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "usted",
-        "ustedes",
-        "English"
-       ],
-       "rows": [
-        [
-         "ir",
-         "vaya",
-         "vayan",
-         "go"
-        ],
-        [
-         "ser",
-         "sea",
-         "sean",
-         "be"
-        ],
-        [
-         "estar",
-         "esté",
-         "estén",
-         "be"
-        ],
-        [
-         "dar",
-         "dé",
-         "den",
-         "give"
-        ],
-        [
-         "saber",
-         "sepa",
-         "sepan",
-         "know"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Spelling changes"
+       "t": "p",
+       "html": "To keep the sound, some verbs change their spelling in every form except the tú, vos and vosotros forms of do:"
       },
       {
        "t": "table",
        "head": [
         "Ending",
+        "Change",
         "Infinitive",
+        "tú",
         "usted",
-        "ustedes"
+        "no, tú",
+        "let's"
        ],
        "rows": [
         [
          "-car",
+         "c to qu",
          "buscar",
+         "busca",
          "busque",
-         "busquen"
+         "no busques",
+         "busquemos"
         ],
         [
          "-gar",
+         "g to gu",
          "pagar",
+         "paga",
          "pague",
-         "paguen"
+         "no pagues",
+         "paguemos"
         ],
         [
          "-zar",
+         "z to c",
          "cruzar",
+         "cruza",
          "cruce",
-         "crucen"
+         "no cruces",
+         "crucemos"
         ],
         [
          "-ger, -gir",
+         "g to j",
          "recoger",
+         "recoge",
          "recoja",
-         "recojan"
+         "no recojas",
+         "recojamos"
+        ],
+        [
+         "-guir",
+         "gu to g",
+         "seguir",
+         "sigue",
+         "siga",
+         "no sigas",
+         "sigamos"
+        ],
+        [
+         "consonant + -cer",
+         "c to z",
+         "convencer",
+         "convence",
+         "convenza",
+         "no convenzas",
+         "convenzamos"
         ]
-       ],
-       "targetCols": [
-        1,
-        2,
-        3
        ]
-      },
-      {
-       "t": "h",
-       "text": "In use"
       },
       {
        "t": "ex",
@@ -6084,10 +6697,6 @@
          "en": "Wait a moment."
         },
         {
-         "x": "Disculpe, ¿dónde queda el baño?",
-         "en": "Excuse me, where is the toilet?"
-        },
-        {
          "x": "¡Siga, siga!",
          "en": "Come in, come in!"
         }
@@ -6095,19 +6704,15 @@
       },
       {
        "t": "h",
-       "text": "Let's: the nosotros form"
+       "text": "Let's"
       },
       {
        "t": "p",
-       "html": "Use the present subjunctive, or <i>vamos a</i> + infinitive, which is more common in speech."
+       "html": "Use the present subjunctive, or <i>vamos a</i> + infinitive, which is more common in speech. Verbs in -ar and -er lose their stem change here: <i>pensemos, volvamos</i>. Stem changing -ir verbs have i or u: <i>pidamos, sintamos, durmamos</i>. <i>Ir</i> is <i>vamos</i>, but <i>no vayamos</i>."
       },
       {
        "t": "ex",
        "items": [
-        {
-         "x": "Hablemos de otra cosa.",
-         "en": "Let's talk about something else."
-        },
         {
          "x": "Vamos a comer.",
          "en": "Let's eat."
@@ -6117,317 +6722,30 @@
          "en": "Let's go!"
         },
         {
+         "x": "Vámonos, que es tarde.",
+         "en": "Let's go, it is late."
+        },
+        {
+         "x": "Hablemos de otra cosa.",
+         "en": "Let's talk about something else."
+        },
+        {
          "x": "No vayamos hoy.",
          "en": "Let's not go today."
         }
        ]
       },
       {
+       "t": "p",
+       "html": "\"Let him come in\" is <i>que</i> + subjunctive: <i>Que pase.</i>"
+      },
+      {
        "t": "h",
-       "text": "Vosotros (Spain)"
+       "text": "Say do not"
       },
       {
        "t": "p",
-       "html": "Change the final r of the infinitive to d: <i>hablad, comed, abrid</i>. You only need to recognise it."
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Keep to one form with each person: <i>ven</i> goes with <i>tú</i>, <i>venga</i> with <i>usted</i>. Some Colombians do switch between them with the same person.",
-        "<i>Dé</i> has an accent to tell it from <i>de</i> (of). With a pronoun it loses it: <i>deme</i>.",
-        "The same form is used for yes and no: <i>hable</i>, <i>no hable</i>."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-imperativo-forma-a2",
-      "fn-atenuar-orden-a2",
-      "gn-instrucciones-a2",
-      "gr-presente-subjuntivo-b1"
-     ],
-     "see": [
-      "commands-tu",
-      "commands-negative",
-      "commands-with-pronouns",
-      "present-subjunctive"
-     ]
-    },
-    {
-     "id": "commands-negative",
-     "title": "Negative commands",
-     "te": "El imperativo negativo",
-     "level": "A2",
-     "short": "To tell someone not to do something, use no + the present subjunctive in every person: no hables, no hable, no hablen. Pronouns go before the verb.",
-     "keywords": [
-      "negative commands",
-      "don't",
-      "do not",
-      "don't do that",
-      "don't worry",
-      "don't touch",
-      "tell someone not to",
-      "negative imperative",
-      "no hables",
-      "no comas",
-      "no vayas",
-      "no seas",
-      "no te preocupes",
-      "no me digas",
-      "imperativo negativo",
-      "let's not"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "How they are formed"
-      },
-      {
-       "t": "p",
-       "html": "Put <b>no</b> before the present subjunctive (the form of the usted command). For tú, add s."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "tú",
-        "usted",
-        "ustedes",
-        "English"
-       ],
-       "rows": [
-        [
-         "hablar",
-         "no hables",
-         "no hable",
-         "no hablen",
-         "do not speak"
-        ],
-        [
-         "comer",
-         "no comas",
-         "no coma",
-         "no coman",
-         "do not eat"
-        ],
-        [
-         "abrir",
-         "no abras",
-         "no abra",
-         "no abran",
-         "do not open"
-        ],
-        [
-         "decir",
-         "no digas",
-         "no diga",
-         "no digan",
-         "do not say"
-        ],
-        [
-         "hacer",
-         "no hagas",
-         "no haga",
-         "no hagan",
-         "do not do"
-        ],
-        [
-         "poner",
-         "no pongas",
-         "no ponga",
-         "no pongan",
-         "do not put"
-        ],
-        [
-         "salir",
-         "no salgas",
-         "no salga",
-         "no salgan",
-         "do not go out"
-        ],
-        [
-         "tener",
-         "no tengas",
-         "no tenga",
-         "no tengan",
-         "do not have"
-        ],
-        [
-         "venir",
-         "no vengas",
-         "no venga",
-         "no vengan",
-         "do not come"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2,
-        3
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Irregular verbs"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "tú",
-        "usted",
-        "ustedes",
-        "English"
-       ],
-       "rows": [
-        [
-         "ir",
-         "no vayas",
-         "no vaya",
-         "no vayan",
-         "do not go"
-        ],
-        [
-         "ser",
-         "no seas",
-         "no sea",
-         "no sean",
-         "do not be"
-        ],
-        [
-         "estar",
-         "no estés",
-         "no esté",
-         "no estén",
-         "do not be"
-        ],
-        [
-         "dar",
-         "no des",
-         "no dé",
-         "no den",
-         "do not give"
-        ],
-        [
-         "saber",
-         "no sepas",
-         "no sepa",
-         "no sepan",
-         "do not know"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2,
-        3
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Stem and spelling changes"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "tú",
-        "Infinitive",
-        "tú"
-       ],
-       "rows": [
-        [
-         "pensar",
-         "no pienses",
-         "buscar",
-         "no busques"
-        ],
-        [
-         "volver",
-         "no vuelvas",
-         "llegar",
-         "no llegues"
-        ],
-        [
-         "pedir",
-         "no pidas",
-         "empezar",
-         "no empieces"
-        ],
-        [
-         "dormir",
-         "no duermas",
-         "coger",
-         "no cojas"
-        ],
-        [
-         "jugar",
-         "no juegues",
-         "seguir",
-         "no sigas"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2,
-        3
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Where the pronouns go"
-      },
-      {
-       "t": "p",
-       "html": "Before the verb, after <i>no</i>. With a positive command they are joined to the end."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Yes",
-        "No",
-        "English of no"
-       ],
-       "rows": [
-        [
-         "Dímelo.",
-         "No me lo digas.",
-         "Do not tell me."
-        ],
-        [
-         "Siéntate.",
-         "No te sientes.",
-         "Do not sit down."
-        ],
-        [
-         "Hazlo.",
-         "No lo hagas.",
-         "Do not do it."
-        ],
-        [
-         "Póngaselo.",
-         "No se lo ponga.",
-         "Do not put it on."
-        ],
-        [
-         "Vete.",
-         "No te vayas.",
-         "Do not leave."
-        ]
-       ],
-       "targetCols": [
-        0,
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Everyday phrases"
+       "html": "Put <b>no</b> before the present subjunctive, in every person. For tú that is the usted form plus s: <i>hable</i>, <b>no hables</b>. Any change in the stem or the spelling is the same: <i>no pienses, no vuelvas, no pidas, no duermas, no llegues, no empieces</i>."
       },
       {
        "t": "ex",
@@ -6451,280 +6769,99 @@
         {
          "x": "No hagan ruido.",
          "en": "Do not make any noise."
-        },
-        {
-         "x": "No vayamos todavía.",
-         "en": "Let's not go yet."
         }
        ]
       },
       {
        "t": "h",
-       "text": "Other ways to say do not"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Notices use <i>no</i> + infinitive or <i>se prohíbe</i>: <i>No pisar el césped.</i> Keep off the grass. <i>Se prohíbe fumar.</i> No smoking.",
-        "To reassure, <i>tranquilo</i> or <i>tranquila</i> is common in Colombia: <i>Tranquila, no pasa nada.</i> Don't worry, it is fine.",
-        "To stop something going on: <i>Deja de gritar.</i> Stop shouting."
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Vosotros (Spain)"
-      },
-      {
-       "t": "p",
-       "html": "<i>no habléis, no comáis, no abráis, no vayáis</i>."
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "The short forms <i>di, haz, ve, pon, sal, sé, ten, ven</i> exist only without <i>no</i>. <i>No haz</i> and <i>no ve</i> are wrong.",
-        "<i>No hablas</i> is a statement (you do not speak). <i>No hables</i> is the command.",
-        "A second negative word keeps the first: <i>No digas nada.</i> Do not say anything."
-       ]
-      }
-     ],
-     "lessons": [
-      "impneg",
-      "fn-prohibir-b1",
-      "gr-formulas-subjuntivo-a2"
-     ],
-     "see": [
-      "commands-tu",
-      "commands-usted-ustedes",
-      "commands-with-pronouns",
-      "present-subjunctive"
-     ]
-    },
-    {
-     "id": "commands-with-pronouns",
-     "title": "Commands with pronouns attached",
-     "te": "El imperativo con pronombres",
-     "level": "A2",
-     "short": "Join me, te, lo, le, nos, se to the end of a positive command, and usually add an accent: dámelo, siéntate. In a negative command they go in front.",
-     "keywords": [
-      "commands with pronouns",
-      "attached pronouns",
-      "give it to me",
-      "tell me",
-      "sit down",
-      "get up",
-      "dámelo",
-      "dímelo",
-      "siéntate",
-      "levántate",
-      "póngaselo",
-      "cómpralo",
-      "accent on commands",
-      "where does the pronoun go",
-      "imperativo con pronombres",
-      "vámonos",
-      "let's go",
-      "reflexive commands",
-      "help me"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "The rule"
+       "text": "Irregular verbs in every person"
       },
       {
        "t": "table",
        "head": [
-        "Command",
-        "Position",
-        "Example",
-        "English"
-       ],
-       "rows": [
-        [
-         "positive",
-         "joined to the end",
-         "Cómpralo.",
-         "Buy it."
-        ],
-        [
-         "negative",
-         "in front of the verb",
-         "No lo compres.",
-         "Do not buy it."
-        ]
-       ],
-       "targetCols": [
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "One pronoun"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Command",
-        "With pronoun",
-        "English"
-       ],
-       "rows": [
-        [
-         "ayuda",
-         "ayúdame",
-         "help me"
-        ],
-        [
-         "espera",
-         "espérame",
-         "wait for me"
-        ],
-        [
-         "llama",
-         "llámala",
-         "call her"
-        ],
-        [
-         "di",
-         "dime",
-         "tell me"
-        ],
-        [
-         "haz",
-         "hazlo",
-         "do it"
-        ],
-        [
-         "pon",
-         "ponlo",
-         "put it"
-        ],
-        [
-         "siga",
-         "sígame",
-         "follow me (usted)"
-        ],
-        [
-         "abran",
-         "ábranla",
-         "open it (ustedes)"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Two pronouns"
-      },
-      {
-       "t": "p",
-       "html": "The person comes first, the thing second. <i>Le</i> and <i>les</i> become <b>se</b> before <i>lo, la, los, las</i>."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Command",
-        "With pronouns",
-        "English"
-       ],
-       "rows": [
-        [
-         "da + me + lo",
-         "dámelo",
-         "give it to me"
-        ],
-        [
-         "di + me + lo",
-         "dímelo",
-         "tell me (it)"
-        ],
-        [
-         "muestra + nos + la",
-         "muéstranosla",
-         "show it to us"
-        ],
-        [
-         "da + se + lo",
-         "dáselo",
-         "give it to him, her or them"
-        ],
-        [
-         "lleve + se + los",
-         "lléveselos",
-         "take them away (usted)"
-        ],
-        [
-         "traiga + me + la",
-         "tráigamela",
-         "bring it to me (usted)"
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Reflexive verbs"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
+        "Verb",
         "tú",
+        "no, tú",
         "usted",
-        "ustedes",
-        "no, tú"
+        "no, usted"
        ],
        "rows": [
         [
-         "levantarse",
-         "levántate",
-         "levántese",
-         "levántense",
-         "no te levantes"
+         "decir",
+         "di",
+         "no digas",
+         "diga",
+         "no diga"
         ],
         [
-         "sentarse",
-         "siéntate",
-         "siéntese",
-         "siéntense",
-         "no te sientes"
+         "hacer",
+         "haz",
+         "no hagas",
+         "haga",
+         "no haga"
         ],
         [
-         "acostarse",
-         "acuéstate",
-         "acuéstese",
-         "acuéstense",
-         "no te acuestes"
+         "ir",
+         "ve",
+         "no vayas",
+         "vaya",
+         "no vaya"
         ],
         [
-         "vestirse",
-         "vístete",
-         "vístase",
-         "vístanse",
-         "no te vistas"
+         "poner",
+         "pon",
+         "no pongas",
+         "ponga",
+         "no ponga"
         ],
         [
-         "ponerse",
-         "ponte",
-         "póngase",
-         "pónganse",
-         "no te pongas"
+         "salir",
+         "sal",
+         "no salgas",
+         "salga",
+         "no salga"
         ],
         [
-         "irse",
-         "vete",
-         "váyase",
-         "váyanse",
-         "no te vayas"
+         "ser",
+         "sé",
+         "no seas",
+         "sea",
+         "no sea"
+        ],
+        [
+         "tener",
+         "ten",
+         "no tengas",
+         "tenga",
+         "no tenga"
+        ],
+        [
+         "venir",
+         "ven",
+         "no vengas",
+         "venga",
+         "no venga"
+        ],
+        [
+         "estar",
+         "está",
+         "no estés",
+         "esté",
+         "no esté"
+        ],
+        [
+         "dar",
+         "da",
+         "no des",
+         "dé",
+         "no dé"
+        ],
+        [
+         "saber",
+         "sabe",
+         "no sepas",
+         "sepa",
+         "no sepa"
         ]
        ],
        "targetCols": [
@@ -6736,86 +6873,291 @@
        ]
       },
       {
+       "t": "table",
+       "head": [
+        "Verb",
+        "ustedes",
+        "no, ustedes",
+        "let's",
+        "let's not"
+       ],
+       "rows": [
+        [
+         "decir",
+         "digan",
+         "no digan",
+         "digamos",
+         "no digamos"
+        ],
+        [
+         "hacer",
+         "hagan",
+         "no hagan",
+         "hagamos",
+         "no hagamos"
+        ],
+        [
+         "ir",
+         "vayan",
+         "no vayan",
+         "vamos",
+         "no vayamos"
+        ],
+        [
+         "poner",
+         "pongan",
+         "no pongan",
+         "pongamos",
+         "no pongamos"
+        ],
+        [
+         "salir",
+         "salgan",
+         "no salgan",
+         "salgamos",
+         "no salgamos"
+        ],
+        [
+         "ser",
+         "sean",
+         "no sean",
+         "seamos",
+         "no seamos"
+        ],
+        [
+         "tener",
+         "tengan",
+         "no tengan",
+         "tengamos",
+         "no tengamos"
+        ],
+        [
+         "venir",
+         "vengan",
+         "no vengan",
+         "vengamos",
+         "no vengamos"
+        ],
+        [
+         "estar",
+         "estén",
+         "no estén",
+         "estemos",
+         "no estemos"
+        ],
+        [
+         "dar",
+         "den",
+         "no den",
+         "demos",
+         "no demos"
+        ],
+        [
+         "saber",
+         "sepan",
+         "no sepan",
+         "sepamos",
+         "no sepamos"
+        ]
+       ],
+       "targetCols": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Two of these are rare as tú commands: <i>sabe</i>, and <i>está</i>, which people say with a pronoun, <i>estate quieto</i> (keep still)."
+      },
+      {
+       "t": "h",
+       "text": "With pronouns"
+      },
+      {
+       "t": "p",
+       "html": "When you say <b>do</b>, join <i>me, te, lo, la, los, las, le, les, nos, se</i> to the end. When you say <b>do not</b>, put them before the verb. Person first, thing second; <i>le</i> and <i>les</i> become <b>se</b> before <i>lo, la, los, las</i>."
+      },
+      {
+       "t": "table",
+       "head": [
+        "Do",
+        "Do not",
+        "English of do"
+       ],
+       "rows": [
+        [
+         "Cómpralo.",
+         "No lo compres.",
+         "Buy it."
+        ],
+        [
+         "Dime.",
+         "No me digas.",
+         "Tell me."
+        ],
+        [
+         "Dímelo.",
+         "No me lo digas.",
+         "Tell me (it)."
+        ],
+        [
+         "Dáselo.",
+         "No se lo des.",
+         "Give it to him, her or them."
+        ],
+        [
+         "Sígame.",
+         "No me siga.",
+         "Follow me. (usted)"
+        ],
+        [
+         "Tráigamela.",
+         "No me la traiga.",
+         "Bring it to me. (usted)"
+        ],
+        [
+         "Ábranla.",
+         "No la abran.",
+         "Open it. (ustedes)"
+        ],
+        [
+         "Hagámoslo.",
+         "No lo hagamos.",
+         "Let's do it."
+        ]
+       ],
+       "targetCols": [
+        0,
+        1
+       ]
+      },
+      {
+       "t": "table",
+       "head": [
+        "Infinitive",
+        "tú",
+        "usted",
+        "ustedes",
+        "let's"
+       ],
+       "rows": [
+        [
+         "levantarse",
+         "levántate",
+         "levántese",
+         "levántense",
+         "levantémonos"
+        ],
+        [
+         "sentarse",
+         "siéntate",
+         "siéntese",
+         "siéntense",
+         "sentémonos"
+        ],
+        [
+         "vestirse",
+         "vístete",
+         "vístase",
+         "vístanse",
+         "vistámonos"
+        ],
+        [
+         "irse",
+         "vete",
+         "váyase",
+         "váyanse",
+         "vámonos"
+        ]
+       ]
+      },
+      {
+       "t": "table",
+       "head": [
+        "Infinitive",
+        "no, tú",
+        "no, usted",
+        "no, ustedes",
+        "let's not"
+       ],
+       "rows": [
+        [
+         "levantarse",
+         "no te levantes",
+         "no se levante",
+         "no se levanten",
+         "no nos levantemos"
+        ],
+        [
+         "sentarse",
+         "no te sientes",
+         "no se siente",
+         "no se sienten",
+         "no nos sentemos"
+        ],
+        [
+         "vestirse",
+         "no te vistas",
+         "no se vista",
+         "no se vistan",
+         "no nos vistamos"
+        ],
+        [
+         "irse",
+         "no te vayas",
+         "no se vaya",
+         "no se vayan",
+         "no nos vayamos"
+        ]
+       ]
+      },
+      {
        "t": "h",
        "text": "When to write the accent"
       },
       {
        "t": "p",
-       "html": "The stress stays on the same vowel as before. When the added pronouns push it to the third syllable from the end or further, you must write it."
+       "html": "The stress stays where it was. One syllable plus one pronoun has no accent (<i>dame, dime, hazlo, vete</i>, also <i>deme</i>); a longer verb plus one pronoun has one (<i>cómpralo, sígame, hagámoslo</i>); any verb plus two pronouns has one (<i>dámelo, póngaselo</i>). But verbs stressed on the last syllable take none with one pronoun: <i>mantenlo</i>, <i>estate</i>, and the vos forms."
+      },
+      {
+       "t": "p",
+       "html": "The nosotros form drops its final s before <i>nos</i> and <i>se</i>: <i>vámonos</i> (let us leave), <i>sentémonos</i> (let us sit down), <i>digámoselo</i> (let us tell him). Nothing drops in <i>comprémoslo</i> (let us buy it)."
+      },
+      {
+       "t": "h",
+       "text": "Vos and vosotros"
+      },
+      {
+       "t": "p",
+       "html": "In Medellín and Cali you will hear <b>vos</b>: take the r off the infinitive and stress the end, <i>hablá, comé, decí, vení</i> (but <i>andá</i> for <i>ir</i>); with a pronoun the accent goes, <i>decime, sentate</i>. <i>No hables</i> is the usual negative. <b>Vosotros</b> (Spain) changes r to d, <i>hablad, comed</i>; before <i>os</i> the d drops, <i>sentaos</i> (but <i>idos</i>, from <i>irse</i>)."
+      },
+      {
+       "t": "h",
+       "text": "Softer ways"
       },
       {
        "t": "list",
        "items": [
-        "Verb stressed on the syllable before the last + one pronoun: accent. <i>compra</i>, <i>cómpralo</i>; <i>siga</i>, <i>sígame</i>.",
-        "One syllable + one pronoun: no accent. <i>dame, dime, hazlo, ponte, vete</i>. Also <i>deme</i> and <i>dele</i>.",
-        "Any verb + two pronouns: accent. <i>dámelo, dímelo, póngaselo, cómpramelo</i>.",
-        "A command with a written accent loses it if the rules no longer ask for it: <i>esté</i>, <i>estese</i>; <i>dé</i>, <i>dele</i>."
+        "Ask: <i>¿Me ayudas?</i> Will you help me? <i>¿Me ayuda, por favor?</i> (usted) <i>¿Podrías ayudarme?</i> Could you help me?",
+        "Add a word: <i>Ayúdame, ¿sí?</i> Help me, will you? <i>Espéreme un momentico.</i> Wait for me a moment. (Colombia)",
+        "In Colombia, <i>¿Me regala...?</i> asks for something politely: <i>¿Me regala un vaso de agua?</i> Could you give me a glass of water?",
+        "Say what you would like: <i>Quisiera que me ayudara.</i> I would like you to help me.",
+        "To reassure: <i>Tranquila, no pasa nada.</i> Don't worry, it is fine."
        ]
       },
       {
        "t": "h",
-       "text": "Let's: one letter drops"
+       "text": "Signs, rules and stopping something"
       },
       {
-       "t": "p",
-       "html": "The nosotros form loses its final s before <i>nos</i>, and before <i>se</i>."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Command",
-        "With pronouns",
-        "English"
-       ],
-       "rows": [
-        [
-         "vamos + nos",
-         "vámonos",
-         "let us leave"
-        ],
-        [
-         "sentemos + nos",
-         "sentémonos",
-         "let us sit down"
-        ],
-        [
-         "digamos + se + lo",
-         "digámoselo",
-         "let us tell him"
-        ],
-        [
-         "compremos + lo (nothing drops)",
-         "comprémoslo",
-         "let us buy it"
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "ex",
+       "t": "list",
        "items": [
-        {
-         "x": "Dame un momento.",
-         "en": "Give me a moment."
-        },
-        {
-         "x": "Pásame la sal, por favor.",
-         "en": "Pass me the salt, please."
-        },
-        {
-         "x": "Cuéntamelo todo.",
-         "en": "Tell me all about it."
-        },
-        {
-         "x": "No me lo cuentes.",
-         "en": "Do not tell me about it."
-        },
-        {
-         "x": "Vámonos, que es tarde.",
-         "en": "Let's go, it is late."
-        }
+        "Notices use the infinitive, <i>prohibido</i> or <i>se prohíbe</i>: <i>No fumar. Prohibido fumar.</i> No smoking. <i>Se prohíbe el paso.</i> No entry.",
+        "To stop something going on, <i>dejar de</i> + infinitive: <i>Deja de gritar.</i> Stop shouting.",
+        "Never: <i>Nunca digas eso.</i> Never say that. <i>No digas nada.</i> Do not say anything."
        ]
       },
       {
@@ -6825,24 +7167,48 @@
       {
        "t": "list",
        "items": [
-        "Never in front of a positive command: <i>lo compra</i> means \"he buys it\".",
-        "Never joined in a negative: <i>no cómpralo</i> is wrong.",
-        "<i>Dáselo a ella</i> and <i>dáselo a él</i>: <i>se</i> does not show who, so add <i>a ella</i> if needed.",
-        "ustedes: the n stays on the verb. <i>Siéntense</i>, not <i>siéntesen</i>."
+        "The eight short forms are only for yes: <i>no haz</i> and <i>no ve</i> are wrong. <i>No hagas, no vayas.</i>",
+        "<i>No hablas</i> is a statement (you do not speak). <i>No hables</i> is the command.",
+        "<i>Lo compra</i> means \"he buys it\"; \"buy it\" is <i>cómpralo</i>. And <i>no cómpralo</i> is wrong: <i>no lo compres</i>.",
+        "Do not use the infinitive to a person: <i>¡Ven!</i>, not <i>¡Venir!</i>",
+        "<i>Ve</i> is \"go\" (<i>ir</i>) and also \"see\" (<i>ver</i>). <i>Sé</i> is \"be\" and also \"I know\". <i>Dé</i> has an accent to tell it from <i>de</i>.",
+        "Keep to one form with each person: <i>ven</i> goes with <i>tú</i>, <i>venga</i> with <i>usted</i>. Some Colombians do switch.",
+        "<i>Siéntense</i>, never <i>siéntesen</i>: the n stays on the verb."
        ]
       }
      ],
      "lessons": [
-      "gr-pronombres-posicion-a2",
-      "gr-pronombres-combinados-b1",
       "gr-imperativo-forma-a2",
-      "impneg"
+      "task-direcciones",
+      "fn-silencio-a1",
+      "fn-aconsejar-a2",
+      "gr-pronombres-combinados-b1",
+      "gr-pronombres-posicion-a2",
+      "fn-atenuar-orden-a2",
+      "fn-ofrecer-invitar-b1",
+      "gn-instrucciones-a2",
+      "gr-formulas-subjuntivo-a2",
+      "gr-presente-subjuntivo-b1",
+      "impneg",
+      "fn-proponer-sugerir-b1",
+      "fn-ordenar-directo-b1",
+      "fn-prohibir-b1",
+      "fn-advertir-b1",
+      "gr-vosotros-espana-b2",
+      "gr-imperativo-valores-b1",
+      "fn-orden-instruccion-c1",
+      "gr-imperativo-c1"
      ],
      "see": [
-      "commands-tu",
-      "commands-negative",
-      "commands-usted-ustedes",
-      "reflexive-verbs"
+      "object-pronouns",
+      "reflexive-verbs",
+      "tu-usted-vos",
+      "softening",
+      "present",
+      "subjunctive",
+      "present-subjunctive",
+      "negatives",
+      "written-accents"
      ]
     }
    ]
@@ -6877,7 +7243,23 @@
       "rico",
       "location",
       "permanent or temporary",
-      "adjectives that change meaning"
+      "adjectives that change meaning",
+      "ser",
+      "estar",
+      "soy",
+      "eres",
+      "somos",
+      "son",
+      "estoy",
+      "estás",
+      "is at",
+      "is in",
+      "be",
+      "I am",
+      "estoy or soy",
+      "quedar",
+      "es casado",
+      "está casado"
      ],
      "blocks": [
       {
@@ -6996,9 +7378,14 @@
          "both"
         ],
         [
-         "Es joven. Es viejo.",
-         "He is young. He is old.",
+         "Es joven. Es vieja.",
+         "He is young. She is old.",
          "ser"
+        ],
+        [
+         "Está vieja.",
+         "She looks old (now).",
+         "estar: an impression or a change"
         ],
         [
          "Está embarazada.",
@@ -7064,8 +7451,8 @@
         ],
         [
          "seguro",
-         "safe",
-         "sure"
+         "safe, reliable; certain to happen",
+         "sure; safe, out of danger"
         ],
         [
          "despierto",
@@ -7129,7 +7516,7 @@
         "Age, hunger, heat and fear use <i>tener</i>: <i>Tengo veinte años</i>, I am twenty; <i>Tengo hambre</i>, I am hungry.",
         "Weather uses <i>hacer</i> or <i>estar</i>: <i>Hace frío</i>, it is cold; <i>Está nublado</i>, it is cloudy.",
         "<i>Bien</i> and <i>mal</i> go with <i>estar</i>: <i>Está bien</i>, it is fine. <i>Es bien</i> is wrong.",
-        "A noun after \"to be\" needs <i>ser</i>: <i>Es un problema.</i>"
+        "A noun straight after \"to be\" needs <i>ser</i>: <i>Es un problema.</i> For a job done for a time, <i>estar de</i>: <i>Está de mesero.</i> He is working as a waiter."
        ]
       }
      ],
@@ -7146,7 +7533,11 @@
       "present-continuous",
       "past-participles",
       "tener-expressions",
-      "preterite-or-imperfect"
+      "preterite-or-imperfect",
+      "telling-time",
+      "ages-measures",
+      "adjectives",
+      "articles"
      ]
     },
     {
@@ -7174,7 +7565,13 @@
       "exist",
       "haber",
       "there has been",
-      "hay que"
+      "hay que",
+      "are there",
+      "there used to be",
+      "haber impersonal",
+      "habían",
+      "hubieron",
+      "how many are there"
      ],
      "blocks": [
       {
@@ -7388,738 +7785,27 @@
      "see": [
       "ser-or-estar",
       "deber-tener-que-hay-que",
-      "preterite-or-imperfect"
-     ]
-    },
-    {
-     "id": "stem-changing-verbs",
-     "title": "Stem changing verbs",
-     "te": "Verbos con cambio de vocal",
-     "level": "A1",
-     "short": "In some verbs the last vowel of the stem changes when it is stressed: e to ie, o to ue, e to i. It does not change in nosotros.",
-     "keywords": [
-      "stem changing verbs",
-      "stem change",
-      "boot verbs",
-      "shoe verbs",
-      "e to ie",
-      "o to ue",
-      "e to i",
-      "u to ue",
-      "radical changing",
-      "pensar",
-      "querer",
-      "poder",
-      "dormir",
-      "pedir",
-      "jugar",
-      "volver",
-      "empezar",
-      "pienso",
-      "puedo",
-      "pido",
-      "juego",
-      "duermo",
-      "durmió",
-      "verbos irregulares",
-      "present subjunctive dormir"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "The three patterns in the present"
-      },
-      {
-       "t": "p",
-       "html": "The change is in yo, tú, él and ellos. These persons form the shape of a boot in a two column table, so they are called boot verbs. The endings are regular."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Who",
-        "pensar (e to ie)",
-        "volver (o to ue)",
-        "pedir (e to i)"
-       ],
-       "rows": [
-        [
-         "yo",
-         "pienso",
-         "vuelvo",
-         "pido"
-        ],
-        [
-         "tú",
-         "piensas",
-         "vuelves",
-         "pides"
-        ],
-        [
-         "él / ella / usted",
-         "piensa",
-         "vuelve",
-         "pide"
-        ],
-        [
-         "nosotros",
-         "pensamos",
-         "volvemos",
-         "pedimos"
-        ],
-        [
-         "ellos / ellas / ustedes",
-         "piensan",
-         "vuelven",
-         "piden"
-        ],
-        [
-         "vosotros (Spain)",
-         "pensáis",
-         "volvéis",
-         "pedís"
-        ]
-       ],
-       "targetCols": [
-        1,
-        2,
-        3
-       ]
-      },
-      {
-       "t": "h",
-       "text": "The common verbs, by pattern"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Pattern",
-        "Verbs"
-       ],
-       "rows": [
-        [
-         "e to ie, -ar",
-         "pensar, empezar, comenzar, cerrar, despertar, sentar, calentar, recomendar, negar, regar, apretar, confesar, gobernar, atravesar, temblar, nevar (nieva), helar"
-        ],
-        [
-         "e to ie, -er",
-         "querer, perder, entender, encender, defender, atender, tender, descender"
-        ],
-        [
-         "e to ie, -ir",
-         "sentir, preferir, mentir, divertir, convertir, sugerir, herir, hervir, advertir, referir, arrepentirse"
-        ],
-        [
-         "i to ie",
-         "adquirir (adquiero)"
-        ],
-        [
-         "o to ue, -ar",
-         "contar, costar, encontrar, mostrar, recordar, probar, soñar, acostar, almorzar, volar, colgar, rogar, sonar, soltar, apostar, aprobar, comprobar, demostrar, renovar"
-        ],
-        [
-         "o to ue, -er",
-         "poder, volver, devolver, mover, morder, resolver, doler, llover (llueve), cocer, envolver, promover"
-        ],
-        [
-         "o to ue, -ir",
-         "dormir, morir"
-        ],
-        [
-         "u to ue",
-         "jugar (juego)"
-        ],
-        [
-         "o to hue",
-         "oler (huelo)"
-        ],
-        [
-         "e to i, -ir only",
-         "pedir, servir, seguir, conseguir, repetir, vestir, despedir, medir, impedir, competir, corregir, elegir, reír, sonreír"
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "p",
-       "html": "<i>Tener</i> and <i>venir</i> change too, but yo is irregular: <i>tengo, tienes, tiene</i>; <i>vengo, vienes, viene</i>. <i>Decir</i> has <i>digo, dices, dice</i>."
-      },
-      {
-       "t": "h",
-       "text": "Where else it changes"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Form",
-        "-ar and -er verbs",
-        "-ir verbs"
-       ],
-       "rows": [
-        [
-         "present",
-         "boot: pienso, pensamos",
-         "boot: duermo, dormimos"
-        ],
-        [
-         "present subjunctive",
-         "boot: piense, pensemos",
-         "all persons: duerma, durmamos"
-        ],
-        [
-         "tú command",
-         "piensa",
-         "duerme"
-        ],
-        [
-         "preterite",
-         "no change: pensé, pensó",
-         "third person: dormí, durmió, durmieron"
-        ],
-        [
-         "gerund",
-         "no change: pensando",
-         "durmiendo"
-        ],
-        [
-         "imperfect subjunctive",
-         "no change: pensara",
-         "durmiera"
-        ],
-        [
-         "imperfect, future, conditional",
-         "no change",
-         "no change"
-        ]
-       ]
-      },
-      {
-       "t": "p",
-       "html": "In the weaker change of -ir verbs e becomes <b>i</b> and o becomes <b>u</b>: <i>sintió, sintiendo, sintamos</i>; <i>murió, muriendo, muramos</i>."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Duermo ocho horas.",
-         "en": "I sleep eight hours."
-        },
-        {
-         "x": "Mi hijo duerme mal.",
-         "en": "My son sleeps badly."
-        },
-        {
-         "x": "Anoche durmió bien.",
-         "en": "He slept well last night."
-        },
-        {
-         "x": "Espero que durmamos bien.",
-         "en": "I hope we sleep well."
-        },
-        {
-         "x": "¿Cuánto cuestan?",
-         "en": "How much are they?"
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "With spelling changes"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<i>seguir</i>: <i>sigo, sigues</i>; <i>conseguir</i>: <i>consigo</i>. <i>elegir</i>: <i>elijo, eliges</i>. <i>corregir</i>: <i>corrijo</i>.",
-        "<i>empezar</i>: <i>empecé</i>, <i>empiece</i>. <i>jugar</i>: <i>jugué</i>, <i>juegue</i>. <i>almorzar</i>: <i>almorcé</i>, <i>almuerce</i>."
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "You cannot tell from the infinitive: <i>comer</i>, <i>beber</i>, <i>vender</i> and <i>cenar</i> do not change. Learn the yo form with the verb.",
-        "No change in nosotros: <i>podemos</i>, not <i>puedemos</i>; <i>queremos</i>, not <i>quieremos</i>.",
-        "The noun often shows it: <i>el cuento</i> and <i>contar</i>, <i>el juego</i> and <i>jugar</i>, <i>el comienzo</i> and <i>comenzar</i>."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-presente-irregular-a2",
-      "presente",
-      "gr-presente-yo-irregular-a1",
-      "gr-presente-subjuntivo-b1"
-     ],
-     "see": [
-      "present",
-      "irregular-yo",
-      "present-subjunctive",
-      "preterite-irregular",
-      "present-continuous"
-     ]
-    },
-    {
-     "id": "irregular-yo",
-     "title": "Verbs irregular in yo",
-     "te": "Verbos irregulares en yo",
-     "level": "A1",
-     "short": "Many verbs are irregular in the present only in the I form: hago, salgo, conozco, sé. The same stem then runs through the whole present subjunctive.",
-     "keywords": [
-      "irregular yo",
-      "irregular yo form",
-      "first person irregular",
-      "go verbs",
-      "yo go",
-      "hago",
-      "pongo",
-      "salgo",
-      "traigo",
-      "tengo",
-      "vengo",
-      "digo",
-      "oigo",
-      "caigo",
-      "conozco",
-      "traduzco",
-      "sé",
-      "veo",
-      "doy",
-      "quepo",
-      "cojo",
-      "zco verbs",
-      "I do",
-      "I know",
-      "I put",
-      "I go out"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "-go verbs"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "yo",
-        "tú",
-        "English"
-       ],
-       "rows": [
-        [
-         "hacer",
-         "hago",
-         "haces",
-         "do, make"
-        ],
-        [
-         "poner",
-         "pongo",
-         "pones",
-         "put"
-        ],
-        [
-         "salir",
-         "salgo",
-         "sales",
-         "go out, leave"
-        ],
-        [
-         "traer",
-         "traigo",
-         "traes",
-         "bring"
-        ],
-        [
-         "caer",
-         "caigo",
-         "caes",
-         "fall"
-        ],
-        [
-         "valer",
-         "valgo",
-         "vales",
-         "be worth"
-        ],
-        [
-         "tener",
-         "tengo",
-         "tienes",
-         "have (also e to ie)"
-        ],
-        [
-         "venir",
-         "vengo",
-         "vienes",
-         "come (also e to ie)"
-        ],
-        [
-         "decir",
-         "digo",
-         "dices",
-         "say, tell (also e to i)"
-        ],
-        [
-         "oír",
-         "oigo",
-         "oyes",
-         "hear (also adds y)"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2
-       ]
-      },
-      {
-       "t": "p",
-       "html": "Compounds follow their base: <i>mantener</i>, mantengo; <i>obtener</i>, obtengo; <i>proponer</i>, propongo; <i>suponer</i>, supongo; <i>atraer</i>, atraigo; <i>convenir</i>, convengo."
-      },
-      {
-       "t": "h",
-       "text": "-zco verbs"
-      },
-      {
-       "t": "p",
-       "html": "Verbs ending in a vowel plus <b>-cer</b> or <b>-cir</b> add z before the c in yo."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "yo",
-        "tú",
-        "English"
-       ],
-       "rows": [
-        [
-         "conocer",
-         "conozco",
-         "conoces",
-         "know, meet"
-        ],
-        [
-         "parecer",
-         "parezco",
-         "pareces",
-         "seem"
-        ],
-        [
-         "ofrecer",
-         "ofrezco",
-         "ofreces",
-         "offer"
-        ],
-        [
-         "agradecer",
-         "agradezco",
-         "agradeces",
-         "thank"
-        ],
-        [
-         "crecer",
-         "crezco",
-         "creces",
-         "grow"
-        ],
-        [
-         "nacer",
-         "nazco",
-         "naces",
-         "be born"
-        ],
-        [
-         "obedecer",
-         "obedezco",
-         "obedeces",
-         "obey"
-        ],
-        [
-         "aparecer",
-         "aparezco",
-         "apareces",
-         "appear"
-        ],
-        [
-         "merecer",
-         "merezco",
-         "mereces",
-         "deserve"
-        ],
-        [
-         "conducir",
-         "conduzco",
-         "conduces",
-         "drive"
-        ],
-        [
-         "traducir",
-         "traduzco",
-         "traduces",
-         "translate"
-        ],
-        [
-         "producir",
-         "produzco",
-         "produces",
-         "produce"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2
-       ]
-      },
-      {
-       "t": "p",
-       "html": "Main exceptions: <i>hacer</i> (hago), <i>decir</i> (digo), <i>cocer</i> (cuezo)."
-      },
-      {
-       "t": "h",
-       "text": "Others"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Infinitive",
-        "yo",
-        "tú",
-        "English"
-       ],
-       "rows": [
-        [
-         "saber",
-         "sé",
-         "sabes",
-         "know"
-        ],
-        [
-         "ver",
-         "veo",
-         "ves",
-         "see"
-        ],
-        [
-         "dar",
-         "doy",
-         "das",
-         "give"
-        ],
-        [
-         "estar",
-         "estoy",
-         "estás",
-         "be"
-        ],
-        [
-         "ser",
-         "soy",
-         "eres",
-         "be"
-        ],
-        [
-         "ir",
-         "voy",
-         "vas",
-         "go"
-        ],
-        [
-         "caber",
-         "quepo",
-         "cabes",
-         "fit"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Only the spelling changes"
-      },
-      {
-       "t": "p",
-       "html": "The sound stays the same, so the letter must change before o."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Ending",
-        "Change",
-        "Infinitive",
-        "yo"
-       ],
-       "rows": [
-        [
-         "-ger, -gir",
-         "g to j",
-         "coger",
-         "cojo"
-        ],
-        [
-         "-ger, -gir",
-         "g to j",
-         "proteger",
-         "protejo"
-        ],
-        [
-         "-ger, -gir",
-         "g to j",
-         "dirigir",
-         "dirijo"
-        ],
-        [
-         "-ger, -gir",
-         "g to j",
-         "elegir",
-         "elijo"
-        ],
-        [
-         "-guir",
-         "gu to g",
-         "seguir",
-         "sigo"
-        ],
-        [
-         "-guir",
-         "gu to g",
-         "distinguir",
-         "distingo"
-        ],
-        [
-         "consonant + -cer",
-         "c to z",
-         "vencer",
-         "venzo"
-        ],
-        [
-         "consonant + -cer",
-         "c to z",
-         "convencer",
-         "convenzo"
-        ]
-       ],
-       "targetCols": [
-        2,
-        3
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Why it matters: subjunctive and commands"
-      },
-      {
-       "t": "p",
-       "html": "Drop the o and add a. This gives the present subjunctive and the usted command."
-      },
-      {
-       "t": "table",
-       "head": [
-        "yo",
-        "Subjunctive",
-        "usted command"
-       ],
-       "rows": [
-        [
-         "hago",
-         "que haga",
-         "haga"
-        ],
-        [
-         "salgo",
-         "que salga",
-         "salga"
-        ],
-        [
-         "digo",
-         "que diga",
-         "diga"
-        ],
-        [
-         "conozco",
-         "que conozca",
-         "conozca"
-        ],
-        [
-         "sigo",
-         "que siga",
-         "siga"
-        ]
-       ],
-       "targetCols": [
-        0,
-        1,
-        2
-       ]
-      },
-      {
-       "t": "p",
-       "html": "<i>Sé, doy, estoy, soy</i> and <i>voy</i> do not end in o, so their subjunctives are built differently: <i>sepa, dé, esté, sea, vaya</i>."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Salgo a las seis.",
-         "en": "I leave at six."
-        },
-        {
-         "x": "No conozco a nadie aquí.",
-         "en": "I do not know anybody here."
-        },
-        {
-         "x": "Siempre traigo mi almuerzo.",
-         "en": "I always bring my lunch."
-        },
-        {
-         "x": "No sé.",
-         "en": "I do not know."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "Only yo changes: <i>él conoce</i>, not <i>él conozce</i>.",
-        "The accent on <i>sé</i> tells it from <i>se</i>.",
-        "<i>Doy, voy, soy, estoy</i> are the only four yo forms in -oy."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-presente-yo-irregular-a1",
-      "gr-presente-irregular-a2",
-      "presente"
-     ],
-     "see": [
-      "present",
-      "stem-changing-verbs",
-      "present-subjunctive",
-      "commands-usted-ustedes",
-      "saber-or-conocer"
+      "preterite-or-imperfect",
+      "articles",
+      "prepositions"
      ]
     },
     {
      "id": "reflexive-verbs",
-     "title": "Reflexive verbs",
+     "title": "Reflexive verbs: me levanto, ir or irse, become",
      "te": "Verbos reflexivos",
      "level": "A1",
-     "short": "A reflexive verb carries me, te, se, nos, se to show that the action comes back to the subject: me levanto, \"I get up\". Many are just how Spanish says \"get\" or \"become\".",
+     "short": "A reflexive verb carries me, te, se, nos, se to show that the action comes back to the subject: me levanto, \"I get up\". Many are just how Spanish says \"get\", \"become\" or \"each other\".",
      "keywords": [
       "reflexive verbs",
+      "reflexive",
+      "myself yourself himself",
+      "one another",
+      "me levanto",
+      "to get",
+      "oneself",
+      "reflexive pronoun position",
+      "reflexive commands",
       "reflexive pronouns",
       "me te se nos",
       "myself",
@@ -8142,7 +7828,16 @@
       "become",
       "ir or irse",
       "dormir or dormirse",
-      "verbos pronominales"
+      "verbos pronominales",
+      "themselves",
+      "to become",
+      "turn into",
+      "convertirse en",
+      "volverse",
+      "get tired",
+      "wash my hands",
+      "reflexivo",
+      "quedarse"
      ],
      "blocks": [
       {
@@ -8206,32 +7901,74 @@
        ]
       },
       {
-       "t": "p",
-       "html": "With an infinitive, a gerund or a positive command, the pronoun may or must go on the end."
+       "t": "h",
+       "text": "Where the pronoun goes"
       },
       {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Me voy a acostar.",
-         "en": "I am going to go to bed."
-        },
-        {
-         "x": "Voy a acostarme.",
-         "en": "I am going to go to bed."
-        },
-        {
-         "x": "Se está bañando.",
-         "en": "She is having a shower."
-        },
-        {
-         "x": "¡Levántate!",
-         "en": "Get up!"
-        },
-        {
-         "x": "Antes de acostarme, leo.",
-         "en": "Before I go to bed, I read."
-        }
+       "t": "p",
+       "html": "Before a verb with a person ending; on the end of an infinitive, a gerund or a positive command. With two verbs, either place."
+      },
+      {
+       "t": "table",
+       "head": [
+        "Form",
+        "Example",
+        "English"
+       ],
+       "rows": [
+        [
+         "present",
+         "Me acuesto tarde.",
+         "I go to bed late."
+        ],
+        [
+         "preterite",
+         "Me acosté tarde.",
+         "I went to bed late."
+        ],
+        [
+         "perfect",
+         "Me he acostado tarde.",
+         "I have gone to bed late."
+        ],
+        [
+         "two verbs",
+         "Me voy a acostar. Voy a acostarme.",
+         "I am going to go to bed."
+        ],
+        [
+         "gerund",
+         "Se está bañando. Está bañándose.",
+         "She is having a shower."
+        ],
+        [
+         "after a preposition",
+         "Antes de acostarme, leo.",
+         "Before I go to bed, I read."
+        ],
+        [
+         "command, tú",
+         "Levántate. No te levantes.",
+         "Get up. Do not get up."
+        ],
+        [
+         "command, usted",
+         "Siéntese. No se siente.",
+         "Sit down. Do not sit down."
+        ],
+        [
+         "command, ustedes",
+         "Siéntense. No se sienten.",
+         "Sit down. Do not sit down."
+        ],
+        [
+         "let's",
+         "Sentémonos. Vámonos.",
+         "Let's sit down. Let's go."
+        ]
+       ],
+       "targetCols": [
+        1
        ]
       },
       {
@@ -8248,6 +7985,10 @@
         "<b>Change of mood or state: get, become.</b> <i>Se enojó.</i> He got angry. <i>Nos casamos.</i> We got married.",
         "<b>Verbs that are always reflexive.</b> <i>quejarse</i> (complain), <i>arrepentirse</i> (regret), <i>atreverse</i> (dare), <i>darse cuenta</i> (realise)."
        ]
+      },
+      {
+       "t": "p",
+       "html": "For \"each other\" you can add <i>el uno al otro</i>: <i>Se ayudan el uno al otro.</i> They help each other. For \"myself\" with emphasis, <i>a mí mismo, a mí misma</i>: <i>Me lo digo a mí misma.</i> I tell myself so."
       },
       {
        "t": "h",
@@ -8367,7 +8108,7 @@
         ],
         [
          "quedar",
-         "be located, arrange to meet",
+         "be located, be left over",
          "quedarse",
          "stay"
         ],
@@ -8400,6 +8141,48 @@
          "return",
          "volverse",
          "become"
+        ],
+        [
+         "caer",
+         "fall",
+         "caerse",
+         "fall down, over"
+        ],
+        [
+         "acordar",
+         "agree",
+         "acordarse de",
+         "remember"
+        ],
+        [
+         "levantar",
+         "lift",
+         "levantarse",
+         "get up"
+        ],
+        [
+         "despedir",
+         "fire, see off",
+         "despedirse de",
+         "say goodbye"
+        ],
+        [
+         "comer",
+         "eat",
+         "comerse",
+         "eat up"
+        ],
+        [
+         "negar",
+         "deny",
+         "negarse a",
+         "refuse"
+        ],
+        [
+         "probar",
+         "try, taste",
+         "probarse",
+         "try on"
         ]
        ],
        "targetCols": [
@@ -8408,8 +8191,12 @@
        ]
       },
       {
+       "t": "p",
+       "html": "<i>Se</i> can also add force: <i>Me comí toda la pizza.</i> I ate the whole pizza. <i>Me voy.</i> I am leaving."
+      },
+      {
        "t": "h",
-       "text": "Four ways to say become"
+       "text": "How to say become"
       },
       {
        "t": "list",
@@ -8417,7 +8204,9 @@
         "<i>ponerse</i> + adjective, for a mood or a short change: <i>Se puso rojo.</i> He went red.",
         "<i>volverse</i> + adjective or noun, for a lasting change: <i>Se volvió loco.</i> He went mad.",
         "<i>hacerse</i> + noun or adjective, by choice or effort: <i>Se hizo médico.</i> He became a doctor.",
-        "<i>quedarse</i> + adjective, left in a state: <i>Se quedó solo.</i> He was left alone."
+        "<i>quedarse</i> + adjective, left in a state: <i>Se quedó solo.</i> He was left alone.",
+        "<i>convertirse en</i> + noun, to turn into: <i>El pueblo se convirtió en una ciudad.</i> The town became a city.",
+        "<i>llegar a ser</i> + noun, after a long road: <i>Llegó a ser presidenta.</i> She became president. No <i>se</i> here."
        ]
       },
       {
@@ -8428,22 +8217,35 @@
        "t": "list",
        "items": [
         "<i>Lavo mis manos</i> sounds foreign: <i>Me lavo las manos.</i>",
+        "English hides it: \"I get up\", \"I sit down\", \"I stay\" are <i>me levanto, me siento, me quedo</i>.",
+        "The pronoun must match: <i>tenemos que irnos</i>, not <i>tenemos que irse</i>.",
         "Not every \"get\" is reflexive: \"get a letter\" is <i>recibir</i>, \"get to\" is <i>llegar a</i>.",
-        "The pronoun must match: <i>tenemos que irnos</i>, not <i>tenemos que irse</i>."
+        "After a preposition \"himself, herself\" is <i>sí</i>: <i>Habla de sí mismo.</i> He talks about himself.",
+        "<i>Se</i> with no person in mind (<i>se habla inglés</i>) and accidents (<i>se me cayó</i>) are another question, on the page about <i>se</i> and the passive."
        ]
       }
      ],
      "lessons": [
       "gr-pronombre-se-a1",
+      "task-rutina",
+      "gr-posesivo-dativo-b1",
       "gr-se-multiuso-b1",
       "gr-se-cambio-significado-b1",
-      "nt-cambio-c1"
+      "nt-reflexion-conocimiento-b2",
+      "gr-nucleo-verbal-copulativos-b2",
+      "nt-exito-logro-b2",
+      "nt-cambio-c1",
+      "gr-pronombre-personal-c1"
      ],
      "see": [
-      "commands-with-pronouns",
       "passive-and-se",
+      "commands",
       "gustar",
-      "present-continuous"
+      "present-continuous",
+      "object-pronouns",
+      "articles",
+      "possessives",
+      "verbs-with-prepositions"
      ]
     },
     {
@@ -8478,7 +8280,19 @@
       "backwards verbs",
       "i like you",
       "favourite",
-      "gusto"
+      "gusto",
+      "me too",
+      "me neither",
+      "I love",
+      "I don't like",
+      "he likes",
+      "she likes",
+      "a mí me gusta",
+      "a Juan le gusta",
+      "I'm interested in",
+      "fits me",
+      "quedar",
+      "I need"
      ],
      "blocks": [
       {
@@ -8749,8 +8563,12 @@
      ],
      "see": [
       "reflexive-verbs",
-      "wanting-someone-to",
-      "tener-expressions"
+      "subjunctive",
+      "tener-expressions",
+      "object-pronouns",
+      "pronouns-after-prepositions",
+      "articles",
+      "word-order"
      ]
     },
     {
@@ -9012,343 +8830,86 @@
       "imperfect",
       "conditional",
       "preterite-or-imperfect",
-      "acabar-volver-seguir"
+      "acabar-volver-seguir",
+      "frequency"
      ]
     },
     {
-     "id": "wanting-someone-to",
-     "title": "Wanting someone to do something",
-     "te": "Querer que + subjuntivo",
-     "level": "B1",
-     "short": "\"I want you to come\" is quiero que vengas: verb + que + subjunctive. Spanish has no \"want you to come\" pattern with the infinitive.",
+     "id": "infinitive-or-gerund",
+     "title": "Infinitive or -ing: to do, doing",
+     "te": "El infinitivo y el gerundio",
+     "level": "A1",
+     "short": "After another verb, after a preposition and as a noun Spanish uses the infinitive, where English often has -ing: quiero ir, antes de comer, fumar es malo. The -ando, -iendo form follows only a few verbs and says how something is done.",
      "keywords": [
-      "want someone to",
-      "want you to",
-      "I want you to",
-      "i want him to",
-      "would like you to",
-      "ask someone to",
-      "tell someone to",
-      "tell him to",
-      "expect you to",
-      "need you to",
-      "let someone",
-      "make someone",
-      "advise",
-      "querer que",
-      "quiero que",
-      "pedir que",
-      "decir que",
-      "dejar",
-      "hacer",
-      "mandar",
-      "prefer",
-      "hope"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "The rule"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Who does the second action?",
-        "Pattern",
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "the same person",
-         "verb + infinitive",
-         "Quiero comer.",
-         "I want to eat."
-        ],
-        [
-         "someone else",
-         "verb + que + subjunctive",
-         "Quiero que comas.",
-         "I want you to eat."
-        ]
-       ],
-       "targetCols": [
-        2
-       ]
-      },
-      {
-       "t": "p",
-       "html": "The <b>subjunctive</b> is the verb form for things that are wanted, not stated as facts."
-      },
-      {
-       "t": "h",
-       "text": "Verbs that work this way"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Verb",
-        "Example",
-        "English"
-       ],
-       "rows": [
-        [
-         "querer",
-         "Quiero que me ayudes.",
-         "I want you to help me."
-        ],
-        [
-         "preferir",
-         "Prefiero que vayas tú.",
-         "I would rather you went."
-        ],
-        [
-         "esperar",
-         "Espero que se mejore.",
-         "I hope she gets better."
-        ],
-        [
-         "necesitar",
-         "Necesito que firmes aquí.",
-         "I need you to sign here."
-        ],
-        [
-         "pedir",
-         "Le pedí que esperara.",
-         "I asked him to wait."
-        ],
-        [
-         "decir (order)",
-         "Dile que venga.",
-         "Tell her to come."
-        ],
-        [
-         "aconsejar, recomendar",
-         "Te recomiendo que reserves.",
-         "I recommend that you book."
-        ],
-        [
-         "sugerir, proponer",
-         "Sugiero que salgamos ya.",
-         "I suggest we leave now."
-        ],
-        [
-         "insistir en",
-         "Insiste en que paguemos.",
-         "He insists that we pay."
-        ],
-        [
-         "gustar",
-         "Me gustaría que vinieras.",
-         "I would like you to come."
-        ],
-        [
-         "prohibir",
-         "Me prohíben que salga.",
-         "They forbid me to go out."
-        ],
-        [
-         "dejar, permitir",
-         "No dejan que entremos.",
-         "They do not let us go in."
-        ],
-        [
-         "hacer, lograr",
-         "Hizo que todos rieran.",
-         "He made everyone laugh."
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "In the past and the conditional"
-      },
-      {
-       "t": "table",
-       "head": [
-        "First verb",
-        "Second verb",
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "present",
-         "present subjunctive",
-         "Quiere que estudie.",
-         "She wants me to study."
-        ],
-        [
-         "command",
-         "present subjunctive",
-         "Pídele que venga.",
-         "Ask him to come."
-        ],
-        [
-         "imperfect",
-         "imperfect subjunctive",
-         "Quería que estudiara.",
-         "She wanted me to study."
-        ],
-        [
-         "preterite",
-         "imperfect subjunctive",
-         "Me pidió que estudiara.",
-         "She asked me to study."
-        ],
-        [
-         "conditional",
-         "imperfect subjunctive",
-         "Querría que estudiara.",
-         "She would like me to study."
-        ]
-       ],
-       "targetCols": [
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Verbs that also take the infinitive"
-      },
-      {
-       "t": "p",
-       "html": "With <i>dejar, permitir, prohibir, mandar, hacer, aconsejar</i> and <i>recomendar</i>, you can use a pronoun for the person and an infinitive."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "No me deja salir.",
-         "en": "She does not let me go out."
-        },
-        {
-         "x": "Nos hicieron esperar.",
-         "en": "They made us wait."
-        },
-        {
-         "x": "Te aconsejo descansar.",
-         "en": "I advise you to rest."
-        },
-        {
-         "x": "Me mandó limpiar la cocina.",
-         "en": "She told me to clean the kitchen."
-        }
-       ]
-      },
-      {
-       "t": "p",
-       "html": "This is not possible with <i>querer, pedir, decir, esperar</i> or <i>necesitar</i> for another person."
-      },
-      {
-       "t": "h",
-       "text": "decir: tell that or tell to"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "Dice que vienes.",
-         "He says you are coming."
-        ],
-        [
-         "Dice que vengas.",
-         "He says you are to come."
-        ],
-        [
-         "Dijo que venías.",
-         "He said you were coming."
-        ],
-        [
-         "Dijo que vinieras.",
-         "He told you to come."
-        ]
-       ],
-       "targetCols": [
-        0
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Shorter ways"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<i>Que</i> + subjunctive: <i>Que pase.</i> Let him come in. <i>¡Que descanses!</i> Have a good rest!",
-        "Asking what to do: <i>¿Quieres que te ayude?</i> Do you want me to help you? <i>¿Qué quieres que haga?</i> What do you want me to do?"
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<i>Quiero tú comer</i> and <i>te quiero comer</i> are wrong. The second means \"I want to eat you\".",
-        "You cannot leave out <i>que</i>: <i>quiero que vengas</i>.",
-        "<i>Esperar que</i> is hope or expect; <i>esperar a que</i> is wait for: <i>Espera a que llegue.</i> Wait for him to arrive."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-presente-subjuntivo-b1",
-      "fn-espero-esperanza-b1",
-      "gr-subordinadas-sustantivas-b2",
-      "impsubj",
-      "fn-preguntar-deseos-b1"
-     ],
-     "see": [
-      "subjunctive-or-not",
-      "present-subjunctive",
-      "imperfect-subjunctive",
-      "pedir-or-preguntar",
-      "gustar"
-     ]
-    },
-    {
-     "id": "verb-patterns-infinitive-gerund",
-     "title": "Verb + infinitive, -ing or preposition",
-     "te": "Verbo + infinitivo, gerundio o preposición",
-     "level": "A2",
-     "short": "After another verb Spanish normally uses the infinitive: quiero ir. Some verbs need a, de, en, con or que first. The -ando, -iendo form follows only a few verbs.",
-     "keywords": [
+      "infinitive",
+      "gerund",
+      "infinitive or ing",
+      "verb after verb",
+      "to do or doing",
+      "ando iendo",
       "verb plus infinitive",
       "verb plus ing",
       "verb patterns",
       "two verbs together",
       "gerund or infinitive",
-      "verbs with prepositions",
       "a de en con",
       "empezar a",
       "dejar de",
-      "pensar en",
       "tratar de",
       "aprender a",
       "stop doing",
       "start doing",
       "enjoy doing",
       "like doing",
-      "dream of",
-      "depend on",
-      "listen to",
-      "look for",
-      "wait for",
       "infinitivo o gerundio",
-      "to or ing"
+      "to or ing",
+      "I enjoy swimming",
+      "stop to",
+      "stop smoking",
+      "start to",
+      "try to",
+      "would like to",
+      "seguir gerundio",
+      "infinitive after preposition",
+      "preposition plus verb",
+      "before doing",
+      "after doing",
+      "without doing",
+      "by doing",
+      "instead of",
+      "in order to",
+      "on arriving",
+      "upon",
+      "for doing",
+      "antes de",
+      "después de",
+      "sin",
+      "para",
+      "al",
+      "en vez de",
+      "por",
+      "hasta",
+      "ing after preposition",
+      "infinitive as noun",
+      "smoking",
+      "swimming",
+      "before eating",
+      "after eating",
+      "instead of doing",
+      "as well as",
+      "in spite of",
+      "-ing as a noun",
+      "thank you for doing",
+      "gerund as noun"
+     ],
+     "aliases": [
+      "verb-patterns-infinitive-gerund",
+      "infinitive-after-prepositions"
      ],
      "blocks": [
       {
        "t": "h",
-       "text": "Straight to the infinitive"
+       "text": "Verb + infinitive"
       },
       {
        "t": "p",
@@ -9565,51 +9126,205 @@
       },
       {
        "t": "h",
-       "text": "English preposition, none in Spanish"
+       "text": "After a preposition: always the infinitive"
+      },
+      {
+       "t": "p",
+       "html": "The <b>infinitive</b> is the form in -ar, -er or -ir. It is the only verb form that can follow a preposition such as <i>de, sin, para, por, a, en, con, hasta</i>."
       },
       {
        "t": "table",
        "head": [
+        "Spanish",
         "English",
-        "Spanish"
+        "Example",
+        "Meaning"
        ],
        "rows": [
         [
-         "look for",
-         "buscar: Busco mis llaves."
+         "antes de",
+         "before doing",
+         "Lávate antes de comer.",
+         "Wash before eating."
         ],
         [
-         "wait for",
-         "esperar: Espero el bus."
+         "después de",
+         "after doing",
+         "Después de comer, duermo.",
+         "After eating, I sleep."
         ],
         [
-         "listen to",
-         "escuchar: Escucho música."
+         "sin",
+         "without doing",
+         "Salió sin pagar.",
+         "He left without paying."
         ],
         [
-         "look at",
-         "mirar: Mira la foto."
+         "para",
+         "to, in order to",
+         "Vine para verte.",
+         "I came to see you."
         ],
         [
-         "ask for",
-         "pedir: Pide la cuenta."
+         "por",
+         "for, because of doing",
+         "Lo multaron por parquear mal.",
+         "He was fined for parking badly."
         ],
         [
-         "pay for",
-         "pagar: Pago el almuerzo."
+         "al",
+         "on doing, when",
+         "Al llegar, llamé.",
+         "On arriving, I called."
+        ],
+        [
+         "hasta",
+         "until",
+         "Trabajó hasta caer.",
+         "He worked until he dropped."
+        ],
+        [
+         "en vez de, en lugar de",
+         "instead of doing",
+         "Lee en vez de jugar.",
+         "Read instead of playing."
+        ],
+        [
+         "además de",
+         "as well as doing",
+         "Además de cantar, baila.",
+         "As well as singing, he dances."
+        ],
+        [
+         "a pesar de",
+         "in spite of doing",
+         "Fui a pesar de estar enfermo.",
+         "I went in spite of being ill."
+        ],
+        [
+         "de",
+         "if (formal)",
+         "De saberlo, iría.",
+         "If I knew, I would go."
+        ],
+        [
+         "a punto de",
+         "about to",
+         "Estoy a punto de salir.",
+         "I am about to leave."
         ]
        ],
        "targetCols": [
-        1
+        0,
+        2
        ]
       },
       {
        "t": "h",
-       "text": "Spanish preposition, different in English"
+       "text": "Pronouns go on the end"
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "Antes de irme, te llamo.",
+         "en": "Before I leave, I will call you."
+        },
+        {
+         "x": "Se fue sin decirme nada.",
+         "en": "She left without telling me anything."
+        },
+        {
+         "x": "Compré un libro para leerlo en el avión.",
+         "en": "I bought a book to read on the plane."
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "text": "Another person: que + a verb with its own ending"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Same person",
+        "Different person"
+       ],
+       "rows": [
+        [
+         "antes de salir (before leaving)",
+         "antes de que salgas (before you leave)"
+        ],
+        [
+         "sin hablar (without speaking)",
+         "sin que hables (without you speaking)"
+        ],
+        [
+         "para entender (in order to understand)",
+         "para que entiendas (so that you understand)"
+        ],
+        [
+         "hasta terminar (until I finish)",
+         "hasta que termines (until you finish)"
+        ]
+       ]
+      },
+      {
+       "t": "h",
+       "text": "para or por + infinitive"
+      },
+      {
+       "t": "list",
+       "items": [
+        "<b>para</b> looks forward to a purpose: <i>Estudio para aprender.</i> I study in order to learn.",
+        "<b>por</b> looks back to a cause: <i>Me castigaron por llegar tarde.</i> I was punished for arriving late.",
+        "<b>por</b> also means \"still to be done\": <i>Quedan dos cartas por escribir.</i> There are two letters left to write."
+       ]
+      },
+      {
+       "t": "h",
+       "text": "The infinitive as a noun"
       },
       {
        "t": "p",
-       "html": "<i>depender de</i> (depend on), <i>enamorarse de</i> (fall in love with), <i>casarse con</i> (marry), <i>parecerse a</i> (look like), <i>entrar en</i> or <i>entrar a</i> (go into), <i>contar con</i> (count on), <i>jugar a</i> (play a game), <i>reírse de</i> (laugh at), <i>despedirse de</i> (say goodbye to), <i>fijarse en</i> (notice), <i>darse cuenta de</i> (realise)."
+       "html": "Where English starts with -ing, Spanish uses the infinitive, sometimes with <i>el</i>."
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "Fumar es malo.",
+         "en": "Smoking is bad."
+        },
+        {
+         "x": "Viajar cuesta mucho.",
+         "en": "Travelling costs a lot."
+        },
+        {
+         "x": "Me encanta caminar.",
+         "en": "I love walking."
+        },
+        {
+         "x": "El comer bien es importante.",
+         "en": "Eating well is important."
+        }
+       ]
+      },
+      {
+       "t": "h",
+       "text": "by doing: the gerund alone"
+      },
+      {
+       "t": "p",
+       "html": "For the way you do something, use the gerund with <b>no</b> preposition: <i>Aprendí escuchando la radio.</i> I learnt by listening to the radio."
+      },
+      {
+       "t": "h",
+       "text": "What to do, how to do it"
+      },
+      {
+       "t": "p",
+       "html": "The infinitive follows a question word, and <i>que</i> after <i>mucho, algo, nada</i> and the like: <i>No sé qué hacer.</i> I do not know what to do. <i>¿Sabes cómo llegar?</i> Do you know how to get there? <i>Tengo mucho que hacer.</i> I have a lot to do."
       },
       {
        "t": "h",
@@ -9618,300 +9333,46 @@
       {
        "t": "list",
        "items": [
+        "<i>Antes de comiendo</i> and <i>sin hablando</i> are wrong.",
+        "\"I came to see you\" needs <i>para</i> or <i>a</i>: <i>Vine a verte.</i> But \"I want to see you\" needs nothing: <i>Quiero verte.</i>",
+        "\"It is easy to learn\" has no preposition before the infinitive when it starts with <i>es</i>: <i>Es fácil aprender español.</i> But <i>El español es fácil de aprender.</i>",
+        "<i>Al</i> here is not \"to the\": <i>al salir</i> means \"on leaving\".",
         "\"I enjoy swimming\": <i>Disfruto nadar</i> or <i>Me gusta nadar</i>, infinitive. After <i>disfrutar</i> you also hear the gerund.",
-        "\"I stopped to eat\" is <i>Paré a comer</i>; \"I stopped eating\" is <i>Dejé de comer</i>.",
-        "A person as direct object needs <i>a</i>: <i>Espero a Ana.</i> I am waiting for Ana."
+        "\"I stopped to eat\" is <i>Paré a comer</i>; \"I stopped eating\" is <i>Dejé de comer</i>."
        ]
       }
      ],
      "lessons": [
       "gr-infinitivo-usos-a1",
-      "gr-complemento-preposicional-regido-b2",
-      "gr-formas-no-personales-b1",
+      "gr-oraciones-finales-a1",
       "gr-subordinadas-sustantivas-a1",
-      "gr-perifrasis-verbales-b1"
+      "gr-perifrasis-verbales-b1",
+      "gr-causales-b1",
+      "gr-formas-no-personales-b1",
+      "gr-complemento-preposicional-regido-b2",
+      "gr-formas-no-personales-c1",
+      "gr-sub-sustantivas-c1"
      ],
      "see": [
-      "infinitive-after-prepositions",
+      "verbs-with-prepositions",
       "acabar-volver-seguir",
       "present-continuous",
       "deber-tener-que-hay-que",
-      "wanting-someone-to"
-     ]
-    },
-    {
-     "id": "llevar-and-hace",
-     "title": "Llevar and hace: for how long",
-     "te": "Llevar y hace con tiempo",
-     "level": "A2",
-     "short": "\"I have been living here for two years\" is Llevo dos años viviendo aquí or Vivo aquí hace dos años. \"Two years ago\" is hace dos años with the past.",
-     "keywords": [
-      "llevar",
-      "hace",
-      "ago",
-      "for",
-      "since",
-      "how long",
-      "have been doing",
-      "have been living",
-      "for two years",
-      "two years ago",
-      "present perfect continuous",
-      "desde hace",
-      "desde",
-      "hace que",
-      "llevo",
-      "llevaba",
-      "llevar sin",
-      "how long have you",
-      "had been doing",
-      "cuánto tiempo",
-      "for a long time"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "Still going on: four ways"
-      },
-      {
-       "t": "p",
-       "html": "English uses \"have been doing\". Spanish uses the <b>present</b>, because it is still true."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Pattern",
-        "Example",
-        "English"
-       ],
-       "rows": [
-        [
-         "llevar + time + gerund",
-         "Llevo dos años viviendo aquí.",
-         "I have been living here for two years."
-        ],
-        [
-         "present + hace + time",
-         "Vivo aquí hace dos años.",
-         "I have lived here for two years."
-        ],
-        [
-         "hace + time + que + present",
-         "Hace dos años que vivo aquí.",
-         "I have lived here for two years."
-        ],
-        [
-         "present + desde hace + time",
-         "Vivo aquí desde hace dos años.",
-         "I have lived here for two years."
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "p",
-       "html": "With a starting point (since), use <b>desde</b>: <i>Vivo aquí desde 2020.</i> I have lived here since 2020. <i>desde que</i> goes before a verb: <i>Desde que llegué, estoy feliz.</i> Since I arrived, I have been happy."
-      },
-      {
-       "t": "h",
-       "text": "llevar without a gerund"
-      },
-      {
-       "t": "p",
-       "html": "The gerund is left out with a place, a job or a state. <i>estando</i> is not used."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Llevo una hora aquí.",
-         "en": "I have been here for an hour."
-        },
-        {
-         "x": "Llevan diez años casados.",
-         "en": "They have been married for ten years."
-        },
-        {
-         "x": "Lleva dos meses de profesora.",
-         "en": "She has been a teacher for two months."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Not for a long time: llevar sin"
-      },
-      {
-       "t": "p",
-       "html": "<i>llevar</i> + time + <i>sin</i> + infinitive says how long something has not happened. <i>Hace</i> + time + <i>que no</i> means the same."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Llevo tres días sin dormir.",
-         "en": "I have not slept for three days."
-        },
-        {
-         "x": "Hace tres días que no duermo.",
-         "en": "I have not slept for three days."
-        },
-        {
-         "x": "Hace mucho que no te veo.",
-         "en": "I have not seen you for a long time."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Ago: hace + a past tense"
-      },
-      {
-       "t": "table",
-       "head": [
-        "English",
-        "Spanish"
-       ],
-       "rows": [
-        [
-         "I arrived two hours ago.",
-         "Llegué hace dos horas."
-        ],
-        [
-         "I arrived two hours ago. (also)",
-         "Hace dos horas que llegué."
-        ],
-        [
-         "A long time ago there was a king.",
-         "Hace mucho tiempo había un rey."
-        ],
-        [
-         "How long ago did you get married?",
-         "¿Hace cuánto se casaron?"
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "In the past: had been doing"
-      },
-      {
-       "t": "p",
-       "html": "Move both to the imperfect."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Llevaba dos años viviendo allí cuando la conocí.",
-         "en": "I had been living there for two years when I met her."
-        },
-        {
-         "x": "Hacía dos años que vivía allí.",
-         "en": "I had been living there for two years."
-        },
-        {
-         "x": "Hacía mucho que no comía arepas.",
-         "en": "I had not eaten arepas for a long time."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Asking how long"
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "¿Cuánto tiempo llevas aquí?",
-         "en": "How long have you been here?"
-        },
-        {
-         "x": "¿Hace cuánto estudias español?",
-         "en": "How long have you been studying Spanish?"
-        },
-        {
-         "x": "¿Desde cuándo trabajas allí?",
-         "en": "Since when have you worked there?"
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "for: which word?"
-      },
-      {
-       "t": "table",
-       "head": [
-        "for means",
-        "Spanish",
-        "English"
-       ],
-       "rows": [
-        [
-         "still going on",
-         "Llevo un mes aquí.",
-         "I have been here for a month."
-        ],
-        [
-         "finished stretch",
-         "Viví allí dos años. Viví allí durante dos años.",
-         "I lived there for two years."
-        ],
-        [
-         "planned stay",
-         "Vengo por dos días.",
-         "I am coming for two days."
-        ],
-        [
-         "deadline",
-         "Es para el lunes.",
-         "It is for Monday."
-        ]
-       ],
-       "targetCols": [
-        1
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<i>He vivido aquí por dos años</i> is a copy of English. If you still live there, use one of the four ways.",
-        "<i>Vivo aquí hace dos años</i> is \"for two years\"; <i>Viví aquí hace dos años</i> is \"two years ago\". The tense decides.",
-        "Never <i>dos años hace</i> or <i>dos años atrás hace</i>. <i>Dos años atrás</i> alone is fine for \"two years ago\".",
-        "<i>llevar</i> takes no <i>por</i>: <i>Llevo dos años</i>, not <i>Llevo por dos años</i>."
-       ]
-      }
-     ],
-     "lessons": [
-      "nt-localizacion-tiempo-a2",
-      "nt-tiempo-referencias-futuro-pasado-presente-b1",
-      "nt-duracion-transcurso-a1",
-      "nt-localizacion-tiempo-b2"
-     ],
-     "see": [
-      "present-perfect",
-      "present",
-      "pluperfect",
-      "verb-patterns-infinitive-gerund"
+      "subjunctive",
+      "object-pronouns",
+      "personal-a",
+      "prepositions",
+      "por-para",
+      "articles",
+      "when-while"
      ]
     },
     {
      "id": "acabar-volver-seguir",
-     "title": "Just, again, still, stop",
-     "te": "Acabar de, volver a, seguir",
+     "title": "Have just, about to, again, still, stop",
+     "te": "Acabar de, estar a punto de, volver a, seguir",
      "level": "A2",
-     "short": "acabar de + infinitive is \"have just done\", volver a + infinitive is \"do again\", seguir + gerund is \"still do, keep doing\".",
+     "short": "acabar de + infinitive is \"have just done\", estar a punto de or estar por is \"be about to\", volver a + infinitive is \"do again\", seguir + gerund is \"still do, keep doing\".",
      "keywords": [
       "just",
       "have just",
@@ -9937,7 +9398,30 @@
       "ir gerundio",
       "verbal phrases",
       "perífrasis",
-      "no longer"
+      "no longer",
+      "yet",
+      "already",
+      "gradually",
+      "once more",
+      "another time",
+      "recién",
+      "to have just",
+      "tell me again",
+      "had just",
+      "had just done",
+      "stop",
+      "again",
+      "still",
+      "have just done",
+      "I have just",
+      "has just",
+      "about to",
+      "be about to",
+      "I was about to",
+      "on the point of",
+      "just about to",
+      "estar a punto de",
+      "going to any minute"
      ],
      "blocks": [
       {
@@ -10073,6 +9557,35 @@
       },
       {
        "t": "h",
+       "text": "About to: estar a punto de, estar por"
+      },
+      {
+       "t": "p",
+       "html": "Both take the infinitive. <i>Estar por</i> is common in speech; with a person it can also mean \"feel like\": <i>Estoy por irme.</i> I have half a mind to leave. \"Was about to\" is the imperfect, <i>estaba</i>. The preterite is \"nearly did\": <i>Estuve a punto de caerme.</i> I nearly fell."
+      },
+      {
+       "t": "ex",
+       "items": [
+        {
+         "x": "Estoy a punto de salir.",
+         "en": "I am about to go out."
+        },
+        {
+         "x": "El avión está por despegar.",
+         "en": "The plane is about to take off."
+        },
+        {
+         "x": "Estaba a punto de llamarte.",
+         "en": "I was about to call you."
+        },
+        {
+         "x": "Ya casi llego.",
+         "en": "I am almost there. (very common in Colombia)"
+        }
+       ]
+      },
+      {
+       "t": "h",
        "text": "volver a"
       },
       {
@@ -10191,22 +9704,36 @@
       "gr-nucleo-verbal-c1"
      ],
      "see": [
-      "verb-patterns-infinitive-gerund",
+      "infinitive-or-gerund",
       "present-perfect",
       "used-to-and-would",
-      "pluperfect"
+      "pluperfect",
+      "adverbs-mente",
+      "frequency",
+      "verbs-with-prepositions",
+      "negatives"
      ]
     },
     {
      "id": "passive-and-se",
-     "title": "Passive and se",
-     "te": "La pasiva y el se",
+     "title": "Se and the passive: it is done, they say, I dropped it",
+     "te": "Los usos de se y la pasiva",
      "level": "A2",
-     "short": "Spanish avoids \"was done by\". Use se + verb when nobody is named (Se habla inglés), or \"they\": Me robaron. Use ser + participle mainly in writing.",
+     "short": "Spanish avoids \"was done by\". Use se + verb when nobody is named (Se habla inglés), se + me, te, le for accidents (Se me cayó), or \"they\" (Me robaron). Use ser + participle mainly in writing. Se can also be reflexive, \"each other\" or \"to him\".",
      "keywords": [
+      "se",
+      "the passive",
+      "passive voice in spanish",
+      "all the uses of se",
+      "was done",
+      "impersonal",
+      "people say",
+      "you can't",
+      "is sold",
+      "I forgot",
+      "se me olvidó",
       "passive",
       "passive voice",
-      "was done",
       "is spoken",
       "was written by",
       "se habla",
@@ -10224,15 +9751,103 @@
       "se me cayó",
       "accidental se",
       "I dropped",
-      "i forgot",
       "by",
       "estar participle",
-      "ser participle"
+      "ser participle",
+      "each other",
+      "se habla español",
+      "passive se",
+      "se cayó",
+      "irse",
+      "dormirse",
+      "one another",
+      "you can't smoke",
+      "se puede",
+      "what does se mean",
+      "himself",
+      "herself",
+      "themselves",
+      "I lost",
+      "one does",
+      "people do",
+      "ir or irse",
+      "kinds of se"
+     ],
+     "aliases": [
+      "uses-of-se"
      ],
      "blocks": [
       {
        "t": "h",
-       "text": "In a nutshell"
+       "text": "Which se is it?"
+      },
+      {
+       "t": "table",
+       "head": [
+        "Sentence",
+        "English",
+        "Kind"
+       ],
+       "rows": [
+        [
+         "Se peina.",
+         "She combs her hair.",
+         "reflexive"
+        ],
+        [
+         "Se escriben.",
+         "They write to each other.",
+         "each other"
+        ],
+        [
+         "Se lo escribe.",
+         "She writes it to him.",
+         "in place of le, before lo"
+        ],
+        [
+         "Se rompió el vaso.",
+         "The glass broke.",
+         "it happened on its own"
+        ],
+        [
+         "Se me rompió el vaso.",
+         "I broke the glass (by accident).",
+         "accidental"
+        ],
+        [
+         "Se escribe con hache.",
+         "It is spelt with h.",
+         "people in general"
+        ],
+        [
+         "Se escriben muchas cartas.",
+         "Many letters are written.",
+         "passive"
+        ],
+        [
+         "Se vende casa.",
+         "House for sale.",
+         "passive"
+        ]
+       ],
+       "targetCols": [
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Reflexive verbs, \"each other\" and verbs like <i>irse</i> have their own page:"
+      },
+      {
+       "t": "links",
+       "items": [
+        "reflexive-verbs",
+        "object-pronouns"
+       ]
+      },
+      {
+       "t": "h",
+       "text": "Six ways to avoid \"was done\""
       },
       {
        "t": "table",
@@ -10391,6 +10006,18 @@
        ]
       },
       {
+       "t": "p",
+       "html": "The thing is the subject, so you do not take the blame: <i>Se me olvidaron las llaves</i>, plural because of <i>llaves</i>. Use it with <i>olvidar, caer, perder, romper, acabar, dañar, quedar, ocurrir</i>: <i>Se me quedó el celular en casa.</i> I left my phone at home. <i>Se me ocurrió una idea.</i> I had an idea."
+      },
+      {
+       "t": "h",
+       "text": "They: somebody, I do not know who"
+      },
+      {
+       "t": "p",
+       "html": "The <i>ellos</i> form with no subject: <i>Llamaron de la oficina.</i> Someone called from the office. <i>Llaman a la puerta.</i> Someone is at the door. <i>Me dijeron que sí.</i> I was told yes."
+      },
+      {
        "t": "h",
        "text": "ser + participle"
       },
@@ -10452,22 +10079,32 @@
        "items": [
         "\"I was given a book\" cannot be passive in Spanish. Say <i>Me dieron un libro.</i> So too <i>Me dijeron que</i>, I was told that.",
         "\"I was born\" is a normal verb: <i>Nací en Cali.</i>",
-        "\"By\" with the passive is <i>por</i>, never <i>de</i> or <i>para</i> here.",
+        "\"By\" the doer is <i>por</i>: <i>escrito por ella</i>, written by her. Some states take <i>de</i>: <i>rodeado de gente</i>, surrounded by people.",
         "A named person does not go with <i>se</i>: not <i>se escribió por él</i>, but <i>lo escribió él</i> or <i>fue escrito por él</i>.",
         "To stress the thing, put it first with a pronoun: <i>El libro lo escribió mi tía.</i> The book was written by my aunt."
        ]
       }
      ],
      "lessons": [
+      "gr-pronombre-se-a1",
       "gr-se-multiuso-b1",
+      "gr-se-cambio-significado-b1",
+      "dc-atenuacion-1apersona-a2",
       "gr-pronombre-personal-b2",
+      "fn-expresar-recordar-b2",
+      "dc-deixis-b2",
       "gr-nucleo-verbal-c1",
+      "dc-atenuacion-c1",
       "gr-pronombre-personal-c1"
      ],
      "see": [
       "past-participles",
       "reflexive-verbs",
-      "ser-or-estar"
+      "ser-or-estar",
+      "por-para",
+      "object-pronouns",
+      "word-order",
+      "softening"
      ]
     },
     {
@@ -10500,7 +10137,17 @@
       "participio",
       "agreement of participle",
       "bored boring",
-      "participle as adjective"
+      "participle as adjective",
+      "been",
+      "gone",
+      "given",
+      "taken",
+      "eaten",
+      "made",
+      "haber participle",
+      "-ed adjectives",
+      "interested interesting",
+      "excited exciting"
      ],
      "blocks": [
       {
@@ -10650,7 +10297,7 @@
          "resolver",
          "resuelto",
          "solved",
-         ""
+         "also absolver, disolver: absuelto, disuelto"
         ],
         [
          "ver",
@@ -10669,6 +10316,12 @@
          "provisto",
          "provided",
          "also proveído"
+        ],
+        [
+         "pudrir",
+         "podrido",
+         "rotted, rotten",
+         ""
         ]
        ],
        "targetCols": [
@@ -10854,294 +10507,9 @@
       "present-perfect",
       "pluperfect",
       "passive-and-se",
-      "ser-or-estar"
-     ]
-    },
-    {
-     "id": "infinitive-after-prepositions",
-     "title": "Infinitive after prepositions",
-     "te": "Preposición + infinitivo",
-     "level": "A1",
-     "short": "After a preposition Spanish uses the infinitive, where English uses -ing: antes de comer, \"before eating\"; sin hablar, \"without speaking\".",
-     "keywords": [
-      "infinitive after preposition",
-      "preposition plus verb",
-      "before doing",
-      "after doing",
-      "without doing",
-      "by doing",
-      "instead of",
-      "in order to",
-      "on arriving",
-      "upon",
-      "for doing",
-      "antes de",
-      "después de",
-      "sin",
-      "para",
-      "al",
-      "en vez de",
-      "por",
-      "hasta",
-      "ing after preposition",
-      "infinitive as noun",
-      "smoking",
-      "swimming",
-      "to or ing"
-     ],
-     "blocks": [
-      {
-       "t": "h",
-       "text": "The rule"
-      },
-      {
-       "t": "p",
-       "html": "The <b>infinitive</b> is the form in -ar, -er or -ir. It is the only verb form that can follow a preposition such as <i>de, sin, para, por, a, en, con, hasta</i>."
-      },
-      {
-       "t": "table",
-       "head": [
-        "Spanish",
-        "English",
-        "Example",
-        "Meaning"
-       ],
-       "rows": [
-        [
-         "antes de",
-         "before doing",
-         "Lávate antes de comer.",
-         "Wash before eating."
-        ],
-        [
-         "después de",
-         "after doing",
-         "Después de comer, duermo.",
-         "After eating, I sleep."
-        ],
-        [
-         "sin",
-         "without doing",
-         "Salió sin pagar.",
-         "He left without paying."
-        ],
-        [
-         "para",
-         "to, in order to",
-         "Vine para verte.",
-         "I came to see you."
-        ],
-        [
-         "por",
-         "for, because of doing",
-         "Lo multaron por correr.",
-         "He was fined for speeding."
-        ],
-        [
-         "al",
-         "on doing, when",
-         "Al llegar, llamé.",
-         "On arriving, I called."
-        ],
-        [
-         "hasta",
-         "until",
-         "Trabajó hasta caer.",
-         "He worked until he dropped."
-        ],
-        [
-         "en vez de, en lugar de",
-         "instead of doing",
-         "Lee en vez de jugar.",
-         "Read instead of playing."
-        ],
-        [
-         "además de",
-         "as well as doing",
-         "Además de cantar, baila.",
-         "As well as singing, he dances."
-        ],
-        [
-         "a pesar de",
-         "in spite of doing",
-         "Fui a pesar de estar enfermo.",
-         "I went in spite of being ill."
-        ],
-        [
-         "con",
-         "by just doing",
-         "Con llorar no ganas nada.",
-         "You gain nothing by crying."
-        ],
-        [
-         "de",
-         "if (formal)",
-         "De saberlo, iría.",
-         "If I knew, I would go."
-        ],
-        [
-         "a punto de",
-         "about to",
-         "Estoy a punto de salir.",
-         "I am about to leave."
-        ],
-        [
-         "con ganas de",
-         "keen to",
-         "Vengo con ganas de bailar.",
-         "I have come keen to dance."
-        ]
-       ],
-       "targetCols": [
-        0,
-        2
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Pronouns go on the end"
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Antes de irme, te llamo.",
-         "en": "Before I leave, I will call you."
-        },
-        {
-         "x": "Se fue sin decirme nada.",
-         "en": "She left without telling me anything."
-        },
-        {
-         "x": "Compré un libro para leerlo en el avión.",
-         "en": "I bought a book to read on the plane."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "A different person: que + a conjugated verb"
-      },
-      {
-       "t": "table",
-       "head": [
-        "Same person",
-        "Different person"
-       ],
-       "rows": [
-        [
-         "antes de salir (before leaving)",
-         "antes de que salgas (before you leave)"
-        ],
-        [
-         "sin hablar (without speaking)",
-         "sin que hables (without you speaking)"
-        ],
-        [
-         "para entender (in order to understand)",
-         "para que entiendas (so that you understand)"
-        ],
-        [
-         "hasta terminar (until I finish)",
-         "hasta que termines (until you finish)"
-        ]
-       ]
-      },
-      {
-       "t": "h",
-       "text": "para or por + infinitive"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<b>para</b> looks forward to a purpose: <i>Estudio para aprender.</i> I study in order to learn.",
-        "<b>por</b> looks back to a cause: <i>Me castigaron por llegar tarde.</i> I was punished for arriving late.",
-        "<b>por</b> also means \"still to be done\": <i>Quedan dos cartas por escribir.</i> There are two letters left to write."
-       ]
-      },
-      {
-       "t": "h",
-       "text": "The infinitive as a noun"
-      },
-      {
-       "t": "p",
-       "html": "Where English starts with -ing, Spanish uses the infinitive, sometimes with <i>el</i>."
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "Fumar es malo.",
-         "en": "Smoking is bad."
-        },
-        {
-         "x": "Viajar cuesta mucho.",
-         "en": "Travelling costs a lot."
-        },
-        {
-         "x": "Me encanta caminar.",
-         "en": "I love walking."
-        },
-        {
-         "x": "El comer bien es importante.",
-         "en": "Eating well is important."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "by doing: the gerund alone"
-      },
-      {
-       "t": "p",
-       "html": "For the way you do something, use the gerund with <b>no</b> preposition: <i>Aprendí escuchando la radio.</i> I learnt by listening to the radio."
-      },
-      {
-       "t": "h",
-       "text": "After a question word, or que"
-      },
-      {
-       "t": "ex",
-       "items": [
-        {
-         "x": "No sé qué hacer.",
-         "en": "I do not know what to do."
-        },
-        {
-         "x": "¿Sabes cómo llegar?",
-         "en": "Do you know how to get there?"
-        },
-        {
-         "x": "Tengo mucho que hacer.",
-         "en": "I have a lot to do."
-        }
-       ]
-      },
-      {
-       "t": "h",
-       "text": "Traps"
-      },
-      {
-       "t": "list",
-       "items": [
-        "<i>Antes de comiendo</i> and <i>sin hablando</i> are wrong.",
-        "\"I came to see you\" needs <i>para</i> or <i>a</i>: <i>Vine a verte.</i> But \"I want to see you\" needs nothing: <i>Quiero verte.</i>",
-        "\"It is easy to learn\" has no preposition before the infinitive when it starts with <i>es</i>: <i>Es fácil aprender español.</i> But <i>El español es fácil de aprender.</i>",
-        "<i>Al</i> here is not \"to the\": <i>al salir</i> means \"on leaving\"."
-       ]
-      }
-     ],
-     "lessons": [
-      "gr-infinitivo-usos-a1",
-      "gr-oraciones-finales-a1",
-      "gr-causales-b1",
-      "gr-formas-no-personales-b1",
-      "gr-sub-sustantivas-c1"
-     ],
-     "see": [
-      "after-cuando-para-que-aunque",
-      "verb-patterns-infinitive-gerund",
-      "present-continuous"
+      "ser-or-estar",
+      "adjectives",
+      "adverbs-mente"
      ]
     },
     {
@@ -11171,7 +10539,19 @@
       "find out",
       "get to know",
       "can swim",
-      "have been to"
+      "have been to",
+      "could",
+      "may",
+      "might",
+      "be able to",
+      "poder",
+      "sé or puedo",
+      "can you",
+      "can I",
+      "saber or poder",
+      "I could",
+      "I couldn't",
+      "visit"
      ],
      "blocks": [
       {
@@ -11392,7 +10772,7 @@
       },
       {
        "t": "h",
-       "text": "can: saber or poder?"
+       "text": "can, could, may: saber or poder?"
       },
       {
        "t": "table",
@@ -11411,6 +10791,31 @@
          "No puedo nadar hoy.",
          "I cannot swim today.",
          "it is not possible today"
+        ],
+        [
+         "¿Puedo entrar?",
+         "May I come in?",
+         "permission"
+        ],
+        [
+         "Puede llover.",
+         "It may rain.",
+         "possibility"
+        ],
+        [
+         "No pude ir.",
+         "I could not go.",
+         "past, one occasion: it did not happen"
+        ],
+        [
+         "No podía dormir.",
+         "I could not sleep.",
+         "past, a state: imperfect"
+        ],
+        [
+         "Podría ayudarte.",
+         "I could help you.",
+         "an offer or possibility: conditional"
         ]
        ],
        "targetCols": [
@@ -11450,10 +10855,13 @@
       "fn-habilidad-b1"
      ],
      "see": [
-      "irregular-yo",
-      "preterite-irregular",
+      "present",
+      "preterite",
       "pedir-or-preguntar",
-      "deber-tener-que-hay-que"
+      "deber-tener-que-hay-que",
+      "personal-a",
+      "conditional",
+      "asking-questions"
      ]
     },
     {
@@ -11483,7 +10891,15 @@
       "pidió",
       "pregunta",
       "ask about",
-      "ask out"
+      "ask out",
+      "lend",
+      "order",
+      "ask him",
+      "ask her",
+      "wonder",
+      "question",
+      "i asked for",
+      "cuestión"
      ],
      "blocks": [
       {
@@ -11751,9 +11167,13 @@
       "dc-cita-b2"
      ],
      "see": [
-      "wanting-someone-to",
+      "subjunctive",
       "saber-or-conocer",
-      "stem-changing-verbs"
+      "present",
+      "object-pronouns",
+      "reported-speech",
+      "softening",
+      "verbs-with-prepositions"
      ]
     },
     {
@@ -11786,7 +11206,18 @@
       "feel like",
       "tener cuidado",
       "be careful",
-      "years old"
+      "years old",
+      "I am 20",
+      "I am wrong",
+      "I am jealous",
+      "I am successful",
+      "have a headache",
+      "tengo calor",
+      "tengo hambre",
+      "estoy hambre",
+      "in a hurry",
+      "afán",
+      "pena"
      ],
      "blocks": [
       {
@@ -12133,7 +11564,11 @@
       "deber-tener-que-hay-que",
       "ser-or-estar",
       "gustar",
-      "irregular-yo"
+      "present",
+      "muy-mucho",
+      "ages-measures",
+      "articles",
+      "colombian-usage"
      ]
     },
     {
@@ -12166,7 +11601,16 @@
       "one must",
       "you have to",
       "deber vs tener que",
-      "should have"
+      "should have",
+      "toca",
+      "me toca",
+      "may not",
+      "it must be",
+      "should not",
+      "had better",
+      "debe de",
+      "was supposed to",
+      "I need"
      ],
      "blocks": [
       {
@@ -12480,8 +11924,12 @@
       "tener-expressions",
       "conditional",
       "hay-or-esta",
-      "verb-patterns-infinitive-gerund",
-      "future-perfect"
+      "infinitive-or-gerund",
+      "future-perfect",
+      "softening",
+      "negatives",
+      "colombian-usage",
+      "saber-or-conocer"
      ]
     }
    ]

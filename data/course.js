@@ -1457,8 +1457,8 @@ window.COURSE = [
 
   { unit: 'b2-w105', band: 'B2', title: 'Reporting what people said (2 of 3)',
     seq: 'b2-n45', week: '2/3',
-    goal: 'I can keep the referent with ellipsis, synonyms and hypernyms',
-    canDo: ['keep the referent with ellipsis, synonyms and hypernyms',
+    goal: 'I can keep talking about the same thing without repeating the word',
+    canDo: ['keep talking about the same thing without repeating the word',
             'give information and correct it with nuance, manner and purpose'],
     days: [
       { lesson: 'dc-mantenimiento-referente-b2', kind: 'introduce' },
@@ -1481,10 +1481,10 @@ window.COURSE = [
 
   { unit: 'b2-w107', band: 'B2', title: 'Putting the weight where you want it (1 of 3)',
     seq: 'b2-n46', week: '1/3',
-    goal: 'I can move the weight of a sentence with clefts and lo de',
-    canDo: ['move the weight of a sentence with clefts and lo de',
+    goal: 'I can move the weight of a sentence by splitting it and with lo de',
+    canDo: ['move the weight of a sentence by splitting it and with lo de',
             'focus an element by doubling its pronoun or echoing it',
-            'intensify with prefixes, performative verbs and lengthening'],
+            'make what you say stronger with super-, te juro que and drawn out sounds'],
     days: [
       { lesson: 'dc-rematizacion-tematizacion-b2', kind: 'introduce' },
       { lesson: 'dc-focalizacion-b2', kind: 'input' },
@@ -2055,9 +2055,9 @@ window.COURSE = [
     ] },
 
   { unit: 'deep-adverbios', band: 'B2', optional: true, triggers: ['lesson:gr-adverbios-modo-cantidad-b1', 'lesson:gr-adverbios-lugar-tiempo-cantidad-a1'], title: 'Adverbs, quantifiers and where they sit',
-    goal: 'I can place an adverb so it modifies what I intend, and use the quantifier系 precisely.',
+    goal: 'I can place an adverb so it modifies what I intend, and say exactly how much.',
     canDo: ['place an adverb by what it modifies',
-            'use partitive and multiplicative numerals',
+            'say parts and multiples: la mitad, un tercio, el doble',
             'handle cualquier/cualquiera'],
     days: [
       { lesson: 'gr-adverbios-nucleares-b2' },
@@ -2177,7 +2177,7 @@ window.COURSE = [
 
   { unit: 'deep-a1-oraciones', band: 'A1', optional: true, triggers: [], title: 'Sentence types and asking for quiet',
     goal: 'I can tell a statement from a question, a command and a wish, and ask for quiet politely.',
-    canDo: ['read about the same fact (Ana llama por teléfono) can be stated, denied or questioned, and Spanish marks the difference almost entirely with punctuation and wor'],
+    canDo: ['state, deny or question the same fact, and ask for quiet'],
     days: [
       { lesson: 'gr-oraciones-actitud-hablante-a1' },
       { lesson: 'fn-silencio-a1' },
@@ -2185,7 +2185,7 @@ window.COURSE = [
 
   { unit: 'deep-a2-oraciones', band: 'A2', optional: true, triggers: [], title: 'The shape of a sentence: verb types, sentence kinds and topic',
     goal: 'I can name the kind of verb and the kind of sentence I am reading, and say what a sentence is about.',
-    canDo: ['read about a copulative verb like ser or estar never takes a direct object (it takes an ATTRIBUTE instead), which is the single fact that explains why "Ana es s'],
+    canDo: ['tell linking verbs (ser, estar, parecer) from other verbs, and say what a sentence is about'],
     days: [
       { lesson: 'gr-nucleo-verbal-tipos-a2' },
       { lesson: 'gr-oraciones-simples-a2' },
@@ -2194,7 +2194,7 @@ window.COURSE = [
 
   { unit: 'deep-el-articulo-b2', band: 'B2', optional: true, triggers: ['lesson:gr-articulo-definido-distribucion-a2'], title: 'The article, where English has none: the B2 part',
     goal: 'I can use the article for the values a B2 text relies on.',
-    canDo: ['read about the definite article can speak for a whole category rather than one thing ("el bolígrafo se usa para escribir" means pens in general) and the neuter '],
+    canDo: ['use el and la for a whole kind of thing, and lo for a quality: lo mejor'],
     days: [
       { lesson: 'gr-articulo-definido-valores-b2' },
       { lesson: 'gr-articulo-indefinido-valores-b2' },

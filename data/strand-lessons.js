@@ -237,13 +237,13 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a commercial letter following the attention-interest-desire-action structure, and a short academic abstract on something you know. 200 words each.' },
-    { h: 'What makes it formal', html: 'Nominalisation (<i>la revisión del calendario</i> rather than <i>revisar el calendario</i>), the concessive built in with <i>si bien</i>, <i>pese a</i> or <i>por más que</i> rather than always with <i>aunque</i>, and a register that stays consistent for a whole page.' }
+    { h: 'What makes it formal', html: 'Nouns in place of verbs (<i>la revisión del calendario</i> rather than <i>revisar el calendario</i>), the concessive built in with <i>si bien</i>, <i>pese a</i> or <i>por más que</i> rather than always with <i>aunque</i>, and a register that stays consistent for a whole page.' }
   ],
   model: { title: 'a commercial letter', text: '<p>Estimada Sra. Iriarte:</p><p>Pocas decisiones comprometen tanto el resultado de un proyecto editorial como la elección del proveedor de impresión, y pocas se toman con tan poca información comparada.</p><p>Nuestro catálogo reúne, por primera vez en el sector, los datos de rendimiento reales de once acabados distintos sobre seis gramajes, medidos en condiciones idénticas. No es un folleto comercial: es el resultado de dieciocho meses de pruebas, y se lo enviamos sin compromiso alguno.</p><p>Si considera que puede resultarle de utilidad, basta con que responda a este correo indicando una dirección de envío. Si no, no volveremos a molestarla.</p><p>Atentamente,<br>Dirección Comercial</p>' },
   checklist: [
     'Both texts, 200 words each.',
     'Register is consistent for the whole of each.',
-    'At least three nominalisations.',
+    'At least three nouns in place of verbs (<i>la revisión</i>, <i>el aumento</i>).',
     'At least one concession carried by si bien, pese a or por más que, not by aunque.',
     'Neither reads like a template.'
   ],
@@ -254,7 +254,7 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:task-c1-formal-1', kind: 'mcq',
-      q: 'Which is the nominalised version?',
+      q: 'Which one uses a noun in place of the verb?',
       options: ['la revisión del calendario', 'revisar el calendario', 'que revisemos el calendario'], answer: 0 },
     { id: 'p:task-c1-formal-2', kind: 'mcq',
       q: 'The failure mode of formal writing is:',
@@ -9960,15 +9960,15 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Especificativa: no comma, restricts', html: '<i>El carro que compré es rojo</i>: the clause tells you WHICH car; removing it changes which car is meant.' },
     { h: 'Explicativa: comma, adds extra', html: '<i>Mi carro, que es rojo, está en el garaje</i>: the car is already fully identified (<i>mi carro</i>); the clause just adds a fact about it and could be dropped without any doubt about which car.' },
-    { h: 'Que, quien, donde', html: '<i>Que</i> is the all-purpose relative, for things and people alike. <i>Quien/quienes</i> is reserved for people, mainly after a preposition or inside an explicative clause. It does not open a plain specificative clause the way <i>que</i> does. <i>Donde</i> replaces <i>en que</i> for places: <i>la casa donde vivo</i>, but <i>la casa que compré</i>.' }
+    { h: 'Que, quien, donde', html: '<i>Que</i> is the all-purpose relative, for things and people alike. <i>Quien/quienes</i> is reserved for people, mainly after a preposition or between commas. With no comma and no preposition, use <i>que</i>. <i>Donde</i> replaces <i>en que</i> for places: <i>la casa donde vivo</i>, but <i>la casa que compré</i>.' }
   ],
     contrasts: [
     { es: 'El coche que compré es rojo.', en: 'The car I bought is red.', note: 'no commas: restricts which car is meant' },
     { es: 'Mi coche, que es rojo, está en el garaje.', en: 'My car, which is red, is in the garage.', note: 'commas: the car is already identified, this is just extra' }
   ],
   pitfalls: [
-    '<i>Quien/quienes</i> does not normally open a plain, comma-free specificative clause: prefer <i>que</i> even for people: <i>el chico que vive aquí</i>, not <i>*el chico quien vive aquí</i>.',
-    'Dropping the commas around an explicative clause turns it into a specificative one and can change what the sentence actually claims.'
+    '<i>Quien/quienes</i> does not normally come straight after the noun with no comma: use <i>que</i> even for people: <i>el chico que vive aquí</i>, not <i>*el chico quien vive aquí</i>.',
+    'With commas the clause only adds information; without them it says which one you mean, so dropping them can change what the sentence says.'
   ],
   examples: [
     { es: 'Los libros que me prestaste son excelentes.', en: 'The books you lent me are excellent.' },
@@ -11552,7 +11552,7 @@ window.STRAND_LESSONS = [
   summary: 'An elative adjective like enorme or gigantesco already sits at the top of its own scale: piling muy in front of it (*muy enorme) is exactly as redundant as English "very gigantic," since the word has nowhere higher left to climb.',
   sections: [
     { h: 'Multiplicativos', html: '<i>El doble de, el triple de</i> are words of proportion: <i>Cuesta el doble de lo que pensaba</i>.' },
-    { h: 'Elativos: incompatible with muy', html: '<i>Enorme, gigantesco, precioso, magnífico</i> already carry a built-in superlative force: <i>*muy enorme</i> is redundant, exactly like the <i>-ísimo</i> forms cannot combine with <i>muy</i> either.' },
+    { h: 'Elativos: incompatible with muy', html: '<i>Enorme, gigantesco, precioso, magnífico</i> already mean very big or very beautiful: <i>*muy enorme</i> is redundant, exactly like the <i>-ísimo</i> forms cannot combine with <i>muy</i> either.' },
     { h: '-mente adverbs', html: 'Built from the FEMININE form of the adjective + <i>-mente</i>: <i>rápida → rápidamente</i>, <i>cuidadosa → cuidadosamente</i>. When two <i>-mente</i> adverbs are coordinated, normally only the LAST one keeps the suffix: <i>Habló clara y directamente</i>, rather than <i>claramente y directamente</i>.' }
   ],
   contrasts: [
@@ -11902,18 +11902,18 @@ window.STRAND_LESSONS = [
     { es: 'los padres', en: 'the parents' }
   ],
   sections: [
-    { h: 'The attribute agrees with the subject', html: 'An adjective or a person noun that follows <i>ser</i> to characterize the subject (its <b>atributo</b>) agrees with it in gender and number: <i>Mis compañeras son alemanas</i> (feminine plural subject, feminine plural attribute).' },
-    { h: 'A noun as attribute', html: 'The attribute can be a profession, nationality or category noun: <i>Mario es cocinero</i>: Mario is a cook. No article is needed with an unmodified profession or nationality noun after <i>ser</i>.' },
+    { h: 'The attribute agrees with the subject', html: 'An adjective or a person noun that follows <i>ser</i> to say what the subject is like agrees with it in gender and number: <i>Mis compañeras son alemanas</i> (feminine plural subject, so <i>alemanas</i> is feminine plural).' },
+    { h: 'A noun as attribute', html: 'What comes after <i>ser</i> can be a profession, nationality or category noun: <i>Mario es cocinero</i>: Mario is a cook. No article is needed with an unmodified profession or nationality noun after <i>ser</i>.' },
     { h: 'An adjective as attribute', html: 'Or it can be a describing adjective: <i>El hijo de Marta es rubio</i>. Same agreement rule either way: noun or adjective, it tracks the subject.' }
   ],
   contrasts: [
     { es: 'Mario es cocinero.', en: 'Mario is a cook.', note: 'attribute is a profession noun, no article' },
-    { es: 'Mis compañeras son alemanas.', en: 'My colleagues are German.', note: 'feminine plural noun subject, feminine plural attribute' },
+    { es: 'Mis compañeras son alemanas.', en: 'My colleagues are German.', note: 'feminine plural subject, so alemanas' },
     { es: 'El hijo de Marta es rubio.', en: "Marta's son is blond.", note: 'attribute is an adjective, agrees with the subject' }
   ],
   pitfalls: [
     'Do not add an article before an unmodified profession or nationality noun after <i>ser</i>: <i>Mario es cocinero</i>, not <i>*Mario es un cocinero</i> (the article appears only when the noun is modified: <i>Mario es un cocinero excelente</i>).',
-    'The attribute must agree with the SUBJECT, not with the nearest noun: in <i>El hijo de Marta es rubio</i>, <i>rubio</i> agrees with <i>el hijo</i> (masculine), not with <i>Marta</i> (feminine).'
+    'What comes after <i>ser</i> agrees with the SUBJECT, not with the nearest noun: in <i>El hijo de Marta es rubio</i>, <i>rubio</i> agrees with <i>el hijo</i> (masculine), not with <i>Marta</i> (feminine).'
   ],
   examples: [
     { es: 'Somos profesores de español.', en: 'We are Spanish teachers.' },
@@ -12046,7 +12046,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Purpose: utility', html: '<i>Para + infinitivo</i> answers "what for?": <i>El bolígrafo es para escribir</i>: an object\'s purpose or utility.' },
     { h: 'Same-subject purpose: agentive', html: 'When the person doing the main action is also the one who will do the purpose-action, use <i>para + infinitivo</i> directly, no separate subject needed: <i>Estudio español para trabajar en México</i> (I study, and I will work; same "I").' },
-    { h: 'Non-agentive purpose', html: '<i>Para + infinitivo</i> also covers a thing\'s function without any agent doing the second action, purely descriptive: <i>El bolígrafo es para escribir</i> (the pen doesn\'t "do" the writing itself, but its purpose is defined this way).' }
+    { h: 'Non-agentive purpose', html: '<i>Para + infinitivo</i> also says what a thing is for: <i>El bolígrafo es para escribir</i> (the pen is for writing).' }
   ],
   contrasts: [
     { es: 'Estudio español para trabajar en México.', en: 'I study Spanish (in order) to work in Mexico.', note: 'same subject for both verbs: para + infinitivo' },
@@ -12443,7 +12443,7 @@ window.STRAND_LESSONS = [
     { h: 'Form: regular endings', html: '<i>-ar</i>: <i>hablé, hablaste, habló, hablamos, hablasteis, hablaron</i>. <i>-er/-ir</i> share endings: <i>comí, comiste, comió...</i> / <i>viví, viviste, vivió...</i>' },
     { h: 'Root-changing irregulars', html: 'A group of common verbs keeps a special stem and a shared set of endings (<i>-e, -iste, -o, -imos, -isteis, -ieron</i>): <i>tener → tuve</i>, <i>estar → estuve</i>, <i>hacer → hice</i> (but <i>hizo</i>, with a spelling change <i>c→z</i> before <i>o</i>, to keep the "s" sound).' },
     { h: 'Fully irregular verbs', html: '<i>Ser</i> and <i>ir</i> share EXACTLY the same forms (<i>fui, fuiste, fue, fuimos, fuisteis, fueron</i>): only context tells them apart. <i>Ver</i> (<i>vi, viste, vio...</i>) and <i>dar</i> (<i>di, diste, dio...</i>) take no written accent despite feeling like they should.' },
-    { h: 'Value', html: 'A perfective action: complete, viewed as a whole, framed at one specific point in the past: <i>Fui a su casa ayer</i>.' }
+    { h: 'Value', html: 'A finished action, seen as a whole, at one point in the past: <i>Fui a su casa ayer</i>.' }
   ],
   contrasts: [
     { es: 'Fui a Roma en 2019.', en: 'I went to Rome in 2019.', note: 'a completed, bounded event' },
@@ -12657,8 +12657,8 @@ window.STRAND_LESSONS = [
   summary: 'A copulative verb like ser or estar never takes a direct object (it takes an ATTRIBUTE instead), which is the single fact that explains why "Ana es simpática" cannot be reshaped the way "Ana tiene un carro" can.',
   sections: [
     { h: 'Predicativos: carry their own meaning', html: 'Most verbs are predicativos. They mean something on their own with a direct object (<i>escribir una carta</i>) or without one (<i>trabajar</i>).' },
-    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with a non-finite form to build a compound: <i>haber + participio</i> (<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>).' },
-    { h: 'Copulativos: link, they do not act', html: '<i>Ser, estar</i> and <i>parecer</i> connect the subject to an ATTRIBUTE describing it, not to a direct object: <i>Ana es simpática</i>, never <i>*Ana tiene simpática</i>.' }
+    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with another verb form: <i>haber + participio</i> (<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>).' },
+    { h: 'Copulativos: link, they do not act', html: '<i>Ser, estar</i> and <i>parecer</i> link the subject to a word that describes it, not to a direct object: <i>Ana es simpática</i>, never <i>*Ana tiene simpática</i>.' }
   ],
   contrasts: [
     { es: 'Escribo una carta.', en: 'I write a letter.', note: 'predicativo + direct object' },
@@ -12666,8 +12666,8 @@ window.STRAND_LESSONS = [
     { es: 'Ana es simpática.', en: 'Ana is nice.', note: 'copulativo + attribute, never a direct object' }
   ],
   pitfalls: [
-    'A linking verb (<i>ser, estar, parecer</i>) never takes a direct object: only an attribute agreeing with the subject.',
-    'An auxiliary verb never stands alone as the whole predicate; it always needs its non-finite partner (a participle, gerund, or infinitive).'
+    'A linking verb (<i>ser, estar, parecer</i>) never takes a direct object: what follows describes the subject and agrees with it.',
+    'A helping verb never stands alone; it always needs its partner: -ado or -ido, -ando or -iendo, or an infinitive.'
   ],
   examples: [
     { es: 'Mi hermana trabaja en un banco.', en: 'My sister works at a bank.' },
@@ -15038,7 +15038,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'A current state, at different intensities', html: '<i>Estoy enojado</i>, <i>estoy furioso</i> (stronger), <i>estoy furiosísimo/enojadísimo</i> (maximum, via -ísimo: never combine with <i>muy</i>), <i>estoy de mal humor</i> (a mood, not aimed at anyone specific).' },
     { h: 'A change of state', html: '<i>Me pongo furioso/de mal humor cuando...</i>, <i>me enojo cuando...</i>: a recurring reaction, the same <i>ponerse</i> pattern already met for sadness.' },
-    { h: 'Gustar-type and absolute rejection', html: '<i>Me molesta</i> (gradable, "backwards" grammar), <i>no soporto</i> (absolute, no grading) both extend to anger, not just annoyance.' }
+    { h: 'Gustar-type and absolute rejection', html: '<i>Me molesta</i> (works like <i>gustar</i>, and takes <i>un poco</i> or <i>mucho</i>), <i>no soporto</i> (does not take them) both extend to anger, not just annoyance.' }
   ],
   exponents: [
     { es: 'Está bastante enojado con Marta.', en: "He's quite angry with Marta.", register: 'coloquial' },
@@ -15083,7 +15083,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Tengo miedo: you as the owner of the fear', html: '<i>Tengo (mucho) miedo</i>, <i>Tengo miedo a las alturas / de que pase algo</i> (subjunctive with a clause).' },
     { h: 'Me da miedo: the cause as subject', html: 'The reversed pattern: <i>Me da miedo la oscuridad</i>, <i>Me da miedo que conduzcas tan rápido</i> (subjunctive).' },
-    { h: 'Estoy preocupado/asustado', html: 'A state, gradable with intensifiers: <i>Está preocupadísimo</i>, <i>Estaban un poco asustadas.</i>' },
+    { h: 'Estoy preocupado/asustado', html: 'A state, made stronger or weaker with <i>muy</i>, <i>un poco</i> or <i>-ísimo</i>: <i>Está preocupadísimo</i>, <i>Estaban un poco asustadas.</i>' },
     { h: 'Me preocupa', html: 'The gustar-type pattern for worry specifically: <i>Me preocupa su salud</i>, <i>me preocupa que no llame.</i>' }
   ],
   exponents: [
@@ -16604,7 +16604,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Specificative vs explicative', html: 'Without commas, <i>que</i> narrows down which one you mean: <i>los amigos que vinieron</i> (only the ones who came, as opposed to others). With commas, it adds a side comment about someone or something already identified: <i>mis amigos, que vinieron todos,…</i> (you already know who "mis amigos" are).' },
-    { h: 'It can follow a pronoun', html: '<i>Que</i> between commas is the one construction where the word before it can be a stressed personal pronoun: <i>Yo, <b>que</b> soy su mejor amigo, lo sé.</i> A specificative clause cannot attach to <i>yo</i> this way: there is only one "yo".' },
+    { h: 'It can follow a pronoun', html: '<i>Que</i> between commas is the one construction where the word before it can be a stressed personal pronoun: <i>Yo, <b>que</b> soy su mejor amigo, lo sé.</i> A clause without commas cannot attach to <i>yo</i> this way: there is only one "yo".' },
     { h: 'What explicative que cannot do', html: 'It resists dropping the noun before it and resists standing alone the way <i>el que</i> can: it always leans on something already named, set off by commas on one or both sides.' }
   ],
   contrasts: [
@@ -16613,7 +16613,7 @@ window.STRAND_LESSONS = [
     { es: 'Yo, que soy su mejor amigo, lo sé.', en: 'I, who am his best friend, know it.', note: 'explicative que with a stressed pronoun antecedent' }
   ],
   pitfalls: [
-    'The comma is not decoration: removing it from an explicative clause can change who you are talking about, or make the sentence read as picking one out of several.',
+    'The comma is not decoration: removing it can change who you are talking about, or make the sentence read as picking one out of several.',
     '<i>Que</i> between commas needs a noun right before it: it cannot be used the way <i>el que</i> is, to mean "whoever".'
   ],
   examples: [
@@ -16659,7 +16659,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     '<i>Quien</i> never refers to a thing. For an object, use <i>el que/la que</i> or plain <i>que</i>.',
     'It has no feminine form: do not reach for a nonexistent <i>*quiena</i>.',
-    'After an antecedent with no comma, <i>quien</i> cannot be the subject: <i>el chico que vino</i>, never <i>*el chico quien vino</i>. Without an antecedent it can: <i>quien vino</i>.'
+    'Right after a noun, with no comma, <i>quien</i> cannot be the subject: <i>el chico que vino</i>, never <i>*el chico quien vino</i>. With no noun before it, it can: <i>quien vino</i>.'
   ],
   examples: [
     { es: 'Quienes hayan terminado pueden salir.', en: 'Those who have finished may leave.' },
@@ -17179,7 +17179,7 @@ window.STRAND_LESSONS = [
     { es: '*Estoy interesado de asistir.', en: '(wrong)', note: 'wrong preposition: "interesado" takes "en", not "de"' }
   ],
   pitfalls: [
-    'The preposition is lexical, not predictable from English. Learn it with the adjective: <i>difícil de</i>, <i>partidario de</i>, <i>interesado en</i>, <i>capaz de</i>.',
+    'You cannot guess the preposition from English. Learn it with the adjective: <i>difícil de</i>, <i>partidario de</i>, <i>interesado en</i>, <i>capaz de</i>.',
     'Reaching for a subjunctive clause when the subject is the same on both sides (<i>*interesado en que yo asista</i>, said by the same "yo") is unnatural: use the infinitive instead.'
   ],
   examples: [
@@ -18935,12 +18935,12 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Recordar vs acordarse de', html: '<i>Recordar</i> is transitive and takes no <i>de</i>, only the personal <i>a</i> before people: <i>Recuerdo aquel verano.</i> <i>Acordarse</i> is reflexive and needs <i>de</i>: <i>Me acuerdo de aquel verano.</i> Both are fully standard and interchangeable in meaning.' },
-    { h: 'The everyday baseline', html: 'Where <i>me suena</i> signals vague recognition and <i>no he olvidado</i> insists emphatically, <i>recuerdo/me acuerdo de</i> is the plain, unmarked way to state a clear memory.' }
+    { h: 'The everyday baseline', html: 'Where <i>me suena</i> signals vague recognition and <i>no he olvidado</i> insists emphatically, <i>recuerdo/me acuerdo de</i> is the plain way to state a clear memory.' }
   ],
   exponents: [
     { es: 'Recuerdo perfectamente aquella tarde.', en: 'I remember that afternoon perfectly.', register: 'neutral', note: 'recordar: transitive, no de' },
     { es: 'Me acuerdo de todo lo que pasó.', en: 'I remember everything that happened.', register: 'coloquial', note: 'acordarse de: reflexive, everyday' },
-    { es: 'Recuerdo bien su nombre.', en: 'I remember his name well.', register: 'formal', note: 'works equally in formal contexts, unmarked' }
+    { es: 'Recuerdo bien su nombre.', en: 'I remember his name well.', register: 'formal', note: 'works everywhere, formal or not' }
   ],
   contrasts: [
     { es: 'Recuerdo su cara.', en: 'I remember his face.', note: 'recordar: no preposition' },
@@ -19015,7 +19015,7 @@ window.STRAND_LESSONS = [
     { es: 'Nunca olvidaré cómo nos ayudaron aquel día.', en: 'I will never forget how they helped us that day.', register: 'formal', note: 'emotionally weighty, works in a formal speech or toast' }
   ],
   contrasts: [
-    { es: 'Recuerdo la fecha.', en: 'I remember the date.', note: 'plain, unmarked' },
+    { es: 'Recuerdo la fecha.', en: 'I remember the date.', note: 'plain' },
     { es: 'No he olvidado la fecha.', en: "I haven't forgotten the date.", note: 'emphatic: implies someone doubted you would remember' }
   ],
   pitfalls: [
@@ -20197,7 +20197,7 @@ window.STRAND_LESSONS = [
   summary: 'Each non-finite form has a use that stands entirely on its own, without a conjugated verb anywhere nearby: the infinitive as a public instruction, the gerund as a one-word answer, the participle describing the state something was found or seen in. Recognizing these keeps a learner from hunting for a missing main verb that was never going to be there.',
   sections: [
     { h: 'Infinitive: whose action is it, and standing alone', html: 'When the same person wants and does something, the infinitive needs no separate subject: <i>Yo quiero ver una película</i> ("yo" controls both verbs). On signs and instructions, the infinitive gives a generalized command to anyone reading: <i>No fumar</i>, <i>Introducir 1 euro en la ranura</i>. It also fills an indirect question: <i>No sé si ir</i>, <i>No sé qué hacer</i>.' },
-    { h: 'Gerund: a complete answer, and giving directions', html: 'A gerund alone answers a question with no verb repeated:<br><i>¿Qué haces?<br>Estudiando.</i><br>An unusual but real use gives directions with <i>estar</i>: <i>La cafetería está saliendo a la derecha</i> ("the cafeteria is on the right as you go out"). Postposed, it can give the method: <i>Aprende leyendo</i> ("by reading").' },
+    { h: 'Gerund: a complete answer, and giving directions', html: 'A gerund alone answers a question with no verb repeated:<br><i>¿Qué haces?<br>Estudiando.</i><br>An unusual but real use gives directions with <i>estar</i>: <i>La cafetería está saliendo a la derecha</i> ("the cafeteria is on the right as you go out"). After the verb, it can give the method: <i>Aprende leyendo</i> ("by reading").' },
     { h: 'Participle: describing the state something was found in', html: 'A participle can complement a subject or an object with no other verb machinery: <i>Me miró satisfecho</i> (agrees with the subject, "he"), <i>Encontré la tienda cerrada</i> (agrees with the object, "la tienda").' }
   ],
   contrasts: [
@@ -20750,7 +20750,7 @@ window.STRAND_LESSONS = [
     { es: 'encontrarse', en: 'to feel, to be doing' }
   ],
   sections: [
-    { h: 'Tengo + sustantivo', html: 'The classic physical sensations use <i>tener</i> with a noun, gradable with a quantifier: <i>Tengo muchísima hambre</i>, <i>Teníamos un poco de frío</i>.' },
+    { h: 'Tengo + sustantivo', html: 'The classic physical sensations use <i>tener</i> with a noun, and <i>mucho</i>, <i>un poco</i> for how much: <i>Tengo muchísima hambre</i>, <i>Teníamos un poco de frío</i>.' },
     { h: 'Estoy cansado (de + infinitivo)', html: 'Fatigue uses <i>estar</i> + adjective, optionally with its cause: <i>Últimamente estoy bastante cansado</i>, <i>Estamos cansados de andar</i>.' },
     { h: 'Me duele: the subject is the body part', html: '<i>Doler</i> works like <i>gustar</i>: the body part is the grammatical subject, and the person takes an indirect object pronoun: <i>Me duelen muchísimo los oídos</i> (plural verb, because "los oídos" is plural).' },
     { h: 'Sentirse / encontrarse: overall state', html: 'For how you are doing in general, not one specific sensation: <i>Me siento bastante mal</i>, <i>Me encuentro fatal</i>. In Latin America <i>sentirse</i> is the usual one.' }
@@ -21281,7 +21281,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'This use of the article only works when the new noun is tied in meaning to something already mentioned: <i>la barra</i> after <i>cafetería</i> works because a café predictably has a bar; an unrelated, unfamiliar noun normally needs <i>un/una</i> on first mention.',
-    'Nominalized repetition (<i>intervino → la intervención</i>) is more typical of written/formal register than casual speech, where plain repetition or a pronoun is more natural.'
+    'Saying the verb again as a noun (<i>intervino → la intervención</i>) is more typical of written/formal register than casual speech, where plain repetition or a pronoun is more natural.'
   ],
   examples: [
     { es: 'Entramos en el hotel y preguntamos por la recepción.', en: 'We went into the hotel and asked for reception.' },
@@ -21531,14 +21531,14 @@ window.STRAND_LESSONS = [
     { h: 'The courtesy imperfect: no past meaning at all', html: '<i>¿Qué deseaba?</i>, <i>¿Cómo te llamabas?</i> use the imperfect with a PRESENT meaning: the past tense itself is the softening device, distancing the request from a blunt present-tense demand.' },
     { h: 'The courtesy conditional', html: '<i>¿Podrías abrir la ventana?</i>, <i>¿Te importaría cerrar la puerta?</i> use the conditional for the same softening job, interchangeable with a present in meaning but much gentler in effect.' },
     { h: 'The conditional of modesty', html: 'When your view might clash with the listener\'s, the conditional frames it as tentative rather than asserted: <i>Yo diría que eso no es así</i> (softer than a flat "eso no es así").' },
-    { h: 'Delaying with "ir a" + infinitivo, and performative softening', html: '<i>Pues va a ser imposible</i> uses the near-future to delay or soften a refusal. Performative verbs like <i>creo que</i>, <i>me parece que</i> soften an opinion into something explicitly personal rather than an assertion of fact.' }
+    { h: 'Delaying with "ir a" + infinitivo, and performative softening', html: '<i>Pues va a ser imposible</i> uses the near-future to delay or soften a refusal. <i>Creo que</i> and <i>me parece que</i> present it as your own opinion, not as a fact.' }
   ],
   exponents: [
     { es: '¿Qué deseaba?\nVenía por lo del anuncio.', en: 'What did you need?\nI\'ve come about the advert.', register: 'formal', note: 'imperfecto de cortesía: no past meaning, purely softening' },
     { es: '¿Podrías abrir la ventana?', en: 'Could you open the window?', register: 'neutral', note: 'condicional de cortesía' },
     { es: 'Yo diría que eso no es así.', en: "I would say that isn't so.", register: 'neutral', note: 'condicional de modestia: a tentative, not asserted, view' },
     { es: 'Pues va a ser imposible.', en: "Well, it's going to be impossible.", register: 'coloquial', note: 'ir a + infinitivo to soften/delay a refusal' },
-    { es: 'Creo que debes estudiar más.', en: 'I think you should study more.', register: 'neutral', note: 'performative verb softening an opinion' }
+    { es: 'Creo que debes estudiar más.', en: 'I think you should study more.', register: 'neutral', note: 'creo que: your opinion, not a fact' }
   ],
   pitfalls: [
     'The courtesy imperfect (<i>¿qué deseaba?</i>) is not really about the past: using it correctly requires recognizing it softens a PRESENT request, unlike its normal use for past habitual or ongoing actions.',
@@ -21571,7 +21571,7 @@ window.STRAND_LESSONS = [
   title: 'Reconocer géneros orales: qué exige entender, qué exige producir',
   summary: 'The Plan Curricular tags every genre with (R) for reception or (P) for production, and at B1 that distinction starts to matter practically: you are expected to UNDERSTAND a fast radio news bulletin, but only PRODUCE a short, prepared presentation on a familiar topic. Conflating the two sets an unrealistic bar for yourself.',
   sections: [
-    { h: 'Reception-only genres: understand, do not attempt to match', html: 'Radio weather bulletins, simple news broadcasts and formal discourse are for understanding only. You are expected to extract the gist, not produce anything as dense or fast yourself.' },
+    { h: 'Reception-only genres: understand, do not attempt to match', html: 'Radio weather bulletins, simple news broadcasts and formal speeches are for understanding only. You are expected to extract the gist, not produce anything as dense or fast yourself.' },
     { h: 'Production genres: shorter, more predictable', html: 'A brief prepared public presentation on a familiar topic, or a short informal telephone call about predictable matters, is something you should be able to do yourself, in a simple and predictable form.' },
     { h: 'Both at once: the transactional call', html: 'A short transactional phone call (a booking, an appointment, a query) is both: you must follow it AND be able to carry it out yourself, which is why it gets the most practice time.' }
   ],
@@ -21888,7 +21888,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Do not force an <i>-es</i> onto <i>virus/crisis/tesis</i>: <i>*viruses, *crisises</i> is wrong; these nouns are simply invariable.',
-    'A lexical plural like <i>las escaleras</i> or <i>los intestinos</i> does not have to imply "more than one": check the context before reading it as several.',
+    'A plural like <i>las escaleras</i> or <i>los intestinos</i> does not have to imply "more than one": check the context before reading it as several.',
     'Vowel names and consonant names pluralize differently: <i>las íes</i> (the letter i\'s) but <i>las kas</i> (the letter k\'s). Do not apply one rule to both.'
   ],
   examples: [
@@ -21922,7 +21922,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Generic value: alternates with the indefinite', html: 'To generalize about a whole category, Spanish can use either article with little difference in definitions: <i>El bolígrafo se usa para escribir</i> and <i>Un bolígrafo se usa para escribir</i> both generalize, not refer to one specific pen.' },
-    { h: 'Lo + adjective/adverb: making a quality into a noun', html: '<i>Lo</i> + adjective nominalizes a quality: <i>lo interesante</i> ("the interesting part/thing"), <i>lo mejor, lo peor</i>. With <i>de</i>, it points at a whole topic: <i>lo de ayer</i> ("that thing about yesterday").' },
+    { h: 'Lo + adjective/adverb: making a quality into a noun', html: '<i>Lo</i> + adjective turns a quality into a noun: <i>lo interesante</i> ("the interesting part/thing"), <i>lo mejor, lo peor</i>. With <i>de</i>, it points at a whole topic: <i>lo de ayer</i> ("that thing about yesterday").' },
     { h: 'Nominalizing other categories entirely', html: 'With <i>el</i>, a similar trick works on a question word: <i>No comprendo el porqué de tu decisión</i>, <i>No sabemos el cuándo ni el dónde</i>. Question words themselves become nouns.' }
   ],
   contrasts: [
@@ -21932,8 +21932,8 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'The generic alternation (<i>el/un bolígrafo</i>) only works with a truly general, timeless statement: it disappears once you anchor the sentence to a specific moment or instance.',
-    '<i>Lo</i> nominalizing an adjective is neuter and abstract. It does not refer to one countable object, so it takes no plural: <i>lo interesante</i>, never <i>*los interesantes</i> in this sense.',
-    'Do not confuse nominalized <i>el porqué</i> (the reason, a noun) with the question word <i>por qué</i> (why). The noun is one word and keeps the accent.'
+    '<i>Lo</i> with an adjective is neuter and abstract. It does not refer to one countable object, so it takes no plural: <i>lo interesante</i>, never <i>*los interesantes</i> in this sense.',
+    'Do not confuse <i>el porqué</i> (the reason, a noun) with the question word <i>por qué</i> (why). The noun is one word and keeps the accent.'
   ],
   examples: [
     { es: 'Lo peor fue tener que madrugar tanto.', en: 'The worst part was having to get up so early.' },
@@ -22011,21 +22011,21 @@ window.STRAND_LESSONS = [
     { es: 'el ruido', en: 'the noise' }
   ],
   sections: [
-    { h: 'Bare subject before the verb: adjective or coordination', html: 'A bare plural noun works as a preverbal subject when it carries a prenominal adjective or is coordinated: <i>Fuertes tempestades asolaron la comarca</i>, <i>Agua y vino se combinan mal</i>.' },
-    { h: 'Alguno/ninguno postposed to a bare noun', html: 'Postposed <i>alguno</i> or <i>ninguno</i> licenses a bare singular noun with an emphatic negative reading: <i>No tiene pudor alguno</i> ("not the slightest shame").' },
+    { h: 'Bare subject before the verb: adjective or coordination', html: 'A plural noun with no article can be the subject before the verb when it has an adjective in front of it, or when two nouns are joined: <i>Fuertes tempestades asolaron la comarca</i>, <i>Agua y vino se combinan mal</i>.' },
+    { h: 'Alguno/ninguno postposed to a bare noun', html: '<i>Alguno</i> or <i>ninguno</i> after a noun with no article makes a strong no: <i>No tiene pudor alguno</i> ("not the slightest shame").' },
     { h: 'Semi-auxiliary + bare noun: fossilized predicates', html: '<i>Hacer, tener, dar, poner</i> combine with a bare noun to form a near-compound verb: <i>hacer noche</i> (to stay overnight), <i>tener lugar</i> (to take place), <i>dar clase</i>, <i>poner fecha</i>.' },
     { h: 'Bare singular for a profession', html: 'A want-ad or notice can name a profession as a bare singular noun: <i>Se necesita mesero.</i>' }
   ],
   contrasts: [
     { es: 'Tempestades asolaron la comarca.', en: 'Storms devastated the region.', note: 'sounds incomplete without the adjective' },
-    { es: 'Fuertes tempestades asolaron la comarca.', en: 'Strong storms devastated the region.', note: 'the prenominal adjective licenses the bare preverbal subject' },
+    { es: 'Fuertes tempestades asolaron la comarca.', en: 'Strong storms devastated the region.', note: 'the adjective in front lets the noun go before the verb with no article' },
     { es: 'No tiene pudor.', en: 'He has no shame.', note: 'plain, neutral' },
     { es: 'No tiene pudor alguno.', en: 'He has not the slightest shame.', note: 'postposed "alguno": emphatic negative' }
   ],
   pitfalls: [
-    'A bare plural noun rarely works alone as a preverbal subject. It typically needs a prenominal adjective or coordination to license it: <i>*Tempestades asolaron</i> sounds incomplete; <i>Fuertes tempestades asolaron</i> does not.',
+    'A plural noun with no article rarely works alone before the verb. It needs an adjective in front, or a second noun joined to it: <i>*Tempestades asolaron</i> sounds incomplete; <i>Fuertes tempestades asolaron</i> does not.',
     'The semi-auxiliary combinations (<i>hacer noche, tener lugar, dar clase</i>) are fixed: you cannot freely substitute the noun or the verb and keep the same idiomatic meaning.',
-    '<i>Alguno</i> postposed to a bare noun is NOT the same as <i>algún</i> preposed: <i>pudor alguno</i> (emphatic negative, needs a negated context) works differently from <i>algún pudor</i> (some measure of shame, affirmative).'
+    '<i>Alguno</i> after a noun with no article is NOT the same as <i>algún</i> preposed: <i>pudor alguno</i> (emphatic negative, needs a negated context) works differently from <i>algún pudor</i> (some measure of shame, affirmative).'
   ],
   examples: [
     { es: 'Grandes cambios se avecinan en la empresa.', en: 'Big changes are coming at the company.' },
@@ -22034,7 +22034,7 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:nombresescB2:licencia', kind: 'mcq', q: '¿Qué licencia el sujeto preverbal escueto en "Fuertes tempestades asolaron la comarca"?',
-      options: ['Nada en especial', 'El adjetivo prenominal', 'El verbo en pasado'], answer: 1 },
+      options: ['Nada en especial', 'El adjetivo delante del nombre', 'El verbo en pasado'], answer: 1 },
     { id: 'p:nombresescB2:semiauxiliar', kind: 'mcq', q: '¿Cuál es una combinación fija con verbo semiauxiliar?',
       options: ['tener lugar', 'tener una casa', 'tener miedo mucho'], answer: 0 },
     { id: 'p:nombresescB2:cloze', kind: 'cloze', text: 'No tiene pudor ___. (alguno, énfasis negativo)', accept: ['alguno'] },
@@ -22150,7 +22150,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Subject pronoun presence disambiguating', html: 'With verbs of doubt or speech, including or omitting the subject pronoun can change who is meant: <i>Dudo que lo haga</i> (ambiguous: could be anyone) vs <i>Dudo que ella lo haga</i> (specifically "she").' },
-    { h: 'Neuter lo replacing an attribute', html: '<i>Lo</i> can stand in for a whole predicate adjective already mentioned: <i>¿Eres española?<br>Lo soy.</i> ("I am [that]").' },
+    { h: 'Neuter lo replacing an attribute', html: '<i>Lo</i> can stand in for an adjective already mentioned: <i>¿Eres española?<br>Lo soy.</i> ("I am [that]").' },
     { h: '"Se" for the unplanned/accidental', html: 'Se + an indirect object pronoun plays down the blame for something that happened TO someone, as if it happened on its own: <i>Se me perdió tu dinero</i> ("your money got lost on me") reads as much less blameworthy than <i>Perdí tu dinero</i>.' },
     { h: 'The order of the pronouns', html: 'When these pronouns combine, the order is fixed: <i>se</i> + 2nd person + 1st person + 3rd person. <i>Se me perdió</i> is correct; <i>*Me se perdió</i> reverses the mandatory order and is simply wrong.' }
   ],
@@ -22163,7 +22163,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'The order of the pronouns is NOT negotiable: <i>se</i> always comes first, then 2nd person, then 1st, then 3rd. <i>*me se</i> and similar reversals are simply ungrammatical, not just informal.',
     'The accidental "se" construction genuinely softens blame: using the plain transitive instead (<i>Perdí tu dinero</i>) reads as owning the fault directly, a real difference, not just a stylistic one.',
-    'Neuter <i>lo</i> replacing an attribute agrees with nothing. It stays <i>lo</i> regardless of the gender/number of what it replaces: <i>¿Son españolas?<br>Lo somos</i> (not *las somos).'
+    '<i>Lo</i> after <i>ser</i> agrees with nothing. It stays <i>lo</i> regardless of the gender/number of what it replaces: <i>¿Son españolas?<br>Lo somos</i> (not *las somos).'
   ],
   examples: [
     { es: '¿Estás cansada?\nLo estoy, la verdad.', en: 'Are you tired?\nI am, actually.' },
@@ -22437,8 +22437,8 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Do not use <i>estar</i> to locate an event (<i>*El concierto está en el auditorio</i>): an event, unlike a physical object, is located with <i>ser</i>.',
-    '<i>Listo</i> and <i>verde</i> genuinely change meaning with ser/estar, unlike most adjectives, where the choice is between type and state. Treat these as lexical exceptions to learn individually.',
-    'The four change-verbs are not interchangeable: <i>se hizo rico</i> (a gradual, agentive process) stresses the effort, while <i>se volvió rico</i>, common in Latin America, presents it as something that simply happened.'
+    '<i>Listo</i> and <i>verde</i> genuinely change meaning with ser/estar, unlike most adjectives, where the choice is between type and state. Learn these one by one.',
+    'The four change-verbs are not interchangeable: <i>se hizo rico</i> (little by little, by working at it) stresses the effort, while <i>se volvió rico</i>, common in Latin America, presents it as something that simply happened.'
   ],
   examples: [
     { es: 'El examen es en el aula 12.', en: 'The exam is in room 12.' },
@@ -22475,7 +22475,7 @@ window.STRAND_LESSONS = [
     { h: 'Impersonal verbs: postponed clause, mood by verb', html: '<i>Resultar, faltar, bastar, constar</i> take a postponed clause. <i>Resultar</i> and <i>constar</i> state facts, so indicative: <i>Resulta que encontramos el dinero.</i> <i>Faltar</i> and <i>bastar</i> take the subjunctive, or an infinitive: <i>Falta que terminemos esto</i> / <i>Falta terminar esto</i>.' },
     { h: 'Negating a verb of saying can flip the mood', html: '<i>Decir</i> negated allows either mood, with a meaning difference: <i>No me dijo que Luis hubiera venido</i> (subjunctive: casts doubt on whether it happened) vs <i>No me dijo que Luis había venido</i> (indicative: the fact is not in question, only whether he told you).' },
     { h: 'Perception verbs: negation usually brings the subjunctive', html: 'Verbs like <i>notar, oír, ver</i> take the indicative when affirmed: <i>Noté que había cambiado algo.</i> Negated, they usually take the subjunctive (<i>No noté que hubiera cambiado</i>), or the indicative if the event is taken as a fact.' },
-    { h: 'Influence, desire, causation: always subjunctive', html: '<i>Aconsejar, sugerir, pedir</i> (influence), <i>querer, desear</i> (desire) and <i>hacer, causar, provocar</i> (causation) all require the subjunctive in their noun clause, regardless of affirmation or negation.' }
+    { h: 'Influence, desire, causation: always subjunctive', html: '<i>Aconsejar, sugerir, pedir, insistir en</i> (influence: <i>Insistió en que pagáramos</i>), <i>querer, desear</i> (desire) and <i>hacer, causar, provocar</i> (causation) all require the subjunctive in their noun clause, regardless of affirmation or negation.' }
   ],
   contrasts: [
     { es: 'Resulta que encontramos el dinero.', en: 'It turns out we found the money.', note: 'impersonal existence verb: indicative, postponed subject' },
@@ -22520,19 +22520,19 @@ window.STRAND_LESSONS = [
     { es: 'la próxima semana', en: 'next week' }
   ],
   sections: [
-    { h: 'Specificative vs explicative', html: 'Clauses without commas narrow down who or what: <i>La chica de la que te hablé vendrá.</i> Explicative clauses add non-defining information, set off by commas: <i>La profesora, que es argentina, es muy buena.</i>' },
-    { h: 'Three restrictions', html: 'Relatives take an infinitive only after an indefinite antecedent (<i>Busco a alguien con quien hablar</i>, not <i>*la chica con quien hablar</i>), resist the subjunctive when explicative (<i>*Mis amigos, que no quieran venir,...</i> is wrong), and refuse a non-specific antecedent when specificative without licensing context (<i>*No conozco a nadie que habla así</i> needs the subjunctive instead, or fails with a non-specific reading in the indicative).' },
-    { h: 'Predicative relatives with haber and perception verbs', html: 'After <i>haber</i> the relative carries the real message: <i>Hay decisiones con las que no estoy de acuerdo</i> (<i>Hay decisiones</i> alone would say almost nothing). Perception verbs allow a similar predicative use: <i>La oí que venía por el pasillo.</i>' },
+    { h: 'Specificative vs explicative', html: 'Clauses without commas narrow down who or what: <i>La chica de la que te hablé vendrá.</i> Clauses between commas only add information: <i>La profesora, que es argentina, es muy buena.</i>' },
+    { h: 'Three restrictions', html: '<i>Que</i> and <i>quien</i> take an infinitive only after a noun you have not identified (<i>Busco a alguien con quien hablar</i>, not <i>*la chica con quien hablar</i>), do not take the subjunctive between commas (<i>*Mis amigos, que no quieran venir,...</i> is wrong), and do not work, without commas, after a noun that may not exist (<i>*No conozco a nadie que habla así</i> needs the subjunctive: <i>No conozco a nadie que hable así</i>).' },
+    { h: 'Predicative relatives with haber and perception verbs', html: 'After <i>haber</i> the relative carries the real message: <i>Hay decisiones con las que no estoy de acuerdo</i> (<i>Hay decisiones</i> alone would say almost nothing). Perception verbs work in the same way: <i>La oí que venía por el pasillo.</i>' },
     { h: 'Tonic pronoun before an explicative, and person agreement', html: 'A subject pronoun can come before its own clause with commas: <i>Yo, que no sé nada...</i> The relative clause\'s verb then agrees with that pronoun\'s person: <i>Tú, que te crees tan listo...</i>' }
   ],
   contrasts: [
     { es: 'La chica de la que te hablé vendrá la próxima semana.', en: 'The girl I told you about will come next week.', note: 'specificative: no commas, narrows down which girl' },
     { es: 'La profesora, que es argentina, es muy buena.', en: 'The teacher, who is Argentine, is very good.', note: 'explicative: commas, adds extra information' },
-    { es: 'Hay decisiones con las que no estoy de acuerdo.', en: "There are decisions I don't agree with.", note: 'predicative relative, licensed by haber' },
+    { es: 'Hay decisiones con las que no estoy de acuerdo.', en: "There are decisions I don't agree with.", note: 'after haber, the que clause carries the message' },
     { es: 'Tú, que te crees tan listo, deberías saberlo.', en: 'You, who think you\'re so clever, should know that.', note: 'the relative verb agrees with "tú", not third person' }
   ],
   pitfalls: [
-    'An explicative relative clause resists the subjunctive: <i>*Mis amigos, que no quieran venir, están enojados</i> is wrong. Clauses between commas describe someone or something known, which is incompatible with the uncertainty the subjunctive signals.',
+    'A clause between commas does not take the subjunctive: <i>*Mis amigos, que no quieran venir, están enojados</i> is wrong. Clauses between commas describe someone or something known, which is incompatible with the uncertainty the subjunctive signals.',
     'A clause without commas needs a specific noun before it to stay indicative: <i>*No conozco a nadie que habla así</i> fails because "nadie" is inherently non-specific. The subjunctive (<i>que hable así</i>) is what that context requires.',
     'When a pronoun comes before its own relative clause (<i>Tú, que...</i>), the verb inside the relative must agree with THAT person, not default to third person: <i>Tú, que te crees</i>, never <i>*Tú, que se cree</i>.'
   ],
@@ -24682,9 +24682,9 @@ window.STRAND_LESSONS = [
     { es: 'negar', en: 'to deny' }
   ],
   sections: [
-    { h: 'Suggesting and proposing', html: '<i>Sugerir, proponer</i> both suggest, with <i>proponer</i> slightly more formal/concrete, often with a specific plan attached.' },
-    { h: 'Insisting and confirming', html: '<i>Insistir (en)</i> implies repetition, often against resistance; <i>confirmar</i> removes doubt about something already suggested.' },
-    { h: 'Affirming, denying, confessing', html: '<i>Afirmar</i> (to state as fact), <i>negar</i> (to deny), <i>confesar</i> (to admit, often reluctantly) each carry a different relationship to the truth being reported.' },
+    { h: 'Suggesting and proposing', html: '<i>Sugerir, proponer</i> both suggest, with <i>proponer</i> slightly more formal/concrete, often with a specific plan attached. Both take <i>que</i> + the subjunctive for what someone else should do: <i>Sugirió que lo dejáramos para otro día.</i>' },
+    { h: 'Insisting and confirming', html: '<i>Insistir en</i> implies repetition, often against resistance. To press someone to act, use <i>insistir en que</i> + the subjunctive: <i>Insiste en que vayamos</i>, and in the past <i>Insistió en que la acompañáramos</i>. When it only repeats a fact, use the indicative: <i>Insiste en que no vio a nadie</i>. <i>Confirmar</i> removes doubt about something already suggested.' },
+    { h: 'Affirming, denying, confessing', html: '<i>Afirmar</i> (to state as fact), <i>negar</i> (to deny), <i>confesar</i> (to admit, often reluctantly) each carry a different relationship to the truth being reported. After <i>negar que</i>, use the subjunctive: <i>Negó que fuera su culpa</i>; about yourself, the infinitive: <i>Negó haber estado allí</i>.' },
     { h: 'Structuring a longer piece of speech or writing', html: '<i>Introducir, concluir, resumir, subrayar, destacar</i> are the verbs for shaping an argument, not just reporting one utterance.' }
   ],
   exponents: [
@@ -25492,7 +25492,7 @@ window.STRAND_LESSONS = [
   ],
   exponents: [
     { es: '¿Dónde te habría apetecido vivir?', en: 'Where would you have liked to live?', register: 'neutral', note: 'an unrealized past wish' },
-    { es: '¿Hay algo que te apetezca especialmente?', en: 'Is there anything you especially feel like?', register: 'neutral', note: 'subjunctive: indefinite antecedent' },
+    { es: '¿Hay algo que te apetezca especialmente?', en: 'Is there anything you especially feel like?', register: 'neutral', note: 'subjunctive: something not yet known' },
     { es: 'Si pudierais, ¿compraríais uno más grande?', en: 'If you could, would you buy a bigger one?', register: 'coloquial' },
     { es: '¿Querrías que te regalaran una cámara digital?', en: 'Would you like to be given a digital camera?', register: 'coloquial' },
     { es: '¿Desearías no haber ido a la fiesta?', en: 'Do you wish you hadn\'t gone to the party?', register: 'formal' }
@@ -27574,7 +27574,7 @@ window.STRAND_LESSONS = [
     { es: 'Pues verás, llovió todo el día...', en: 'Well, you see, it rained all day...', note: 'announces before narrating: a beat of preparation' }
   ],
   pitfalls: [
-    '<i>Pues verás</i> and <i>te cuento</i> are pure discourse markers with almost no independent content: they exist to signal a narrative is starting, not to convey information themselves.',
+    '<i>Pues verás</i> and <i>te cuento</i> carry almost no meaning of their own: they only say that a story is starting.',
     'These openers are markedly colloquial and spoken: a written narrative would typically launch directly, without this announcing step.'
   ],
   examples: [
@@ -27945,7 +27945,7 @@ window.STRAND_LESSONS = [
     { es: 'la pata', en: 'the paw, the leg' }
   ],
   sections: [
-    { h: 'Elipsis del núcleo nominal', html: '<i>¿Has visto mis llaves? Las de casa.</i> omits the noun entirely, leaving only the prepositional complement to identify it; a partitive works the same way, <i>tres de los cuatro firmantes</i> can shrink to just <i>tres</i>.' },
+    { h: 'Elipsis del núcleo nominal', html: '<i>¿Has visto mis llaves? Las de casa.</i> omits the noun entirely, and <i>de casa</i> says which; a fraction works the same way, <i>tres de los cuatro firmantes</i> can shrink to just <i>tres</i>.' },
     { h: 'El artículo indefinido anafórico', html: '<i>Isidro nos contó todos los detalles. No lo esperábamos de un hombre tan discreto.</i>: "un hombre" already refers back to Isidro; the indefinite article can look back here only because <i>tan discreto</i> makes it possible.' },
     { h: 'Sinónimos e hiperónimos', html: '<i>El presidente entregó la copa... El premio era de plata</i> substitutes a synonym; <i>Juan llevó su perro al veterinario. El animal tenía una pata rota</i> substitutes a broader hyperonym (<i>animal</i> for <i>perro</i>) instead of repeating it.' }
   ],
@@ -28321,7 +28321,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-intensificacion-b2', canDo: 'intensify with prefixes, performative verbs and lengthening', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
+  id: 'dc-intensificacion-b2', canDo: 'make what you say stronger with super-, te juro que and drawn out sounds', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
   pcic: ['tacticas_pragmaticas:B2:160', 'tacticas_pragmaticas:B2:161', 'tacticas_pragmaticas:B2:162', 'tacticas_pragmaticas:B2:163',
          'tacticas_pragmaticas:B2:164', 'tacticas_pragmaticas:B2:165', 'tacticas_pragmaticas:B2:166', 'tacticas_pragmaticas:B2:167',
          'tacticas_pragmaticas:B2:168', 'tacticas_pragmaticas:B2:169', 'tacticas_pragmaticas:B2:170', 'tacticas_pragmaticas:B2:171',
@@ -29068,10 +29068,10 @@ window.STRAND_LESSONS = [
     { es: 'desvalido', en: 'helpless' }
   ],
   sections: [
-    { h: 'Anáfora que reparte: estos... aquellos...', html: '<i>Vi jóvenes y ancianos. Estos parecían desvalidos y aquellos desilusionados.</i>: "estos" takes the nearer noun (ancianos) and "aquellos" the farther one (jóvenes), assigning one predicate to each without repeating either noun.' },
+    { h: 'Anáfora que reparte: estos... aquellos...', html: '<i>Vi jóvenes y ancianos. Estos parecían desvalidos y aquellos desilusionados.</i>: "estos" takes the nearer noun (ancianos) and "aquellos" the farther one (jóvenes), saying one thing about each without repeating either noun.' },
     { h: 'Proformas globalizadoras: recoger todo un enunciado', html: '<i>Desempleo, delincuencia, drogas: todo ello inquieta a la sociedad</i> gathers three separate nouns into one neuter word. Used to point forward, the same move announces a claim before stating it: <i>Esto es lo que ocurre: el desempleo aumenta, la vivienda sube.</i>' },
-    { h: 'Elipsis catafórica en oraciones atributivas', html: '<i>El de Carmen es un buen coche</i> omits the noun ("coche") entirely, recoverable only from the attribute that follows; the noun need not have been mentioned before.' },
-    { h: 'Sustitución léxica: valoración o conocimiento enciclopédico', html: '<i>Un devastador terremoto azotó El Salvador... La catástrofe causó miles de víctimas</i> substitutes an evaluative noun for the original one. <i>Cervantes nació en 1547... El insigne escritor...</i> substitutes an attribute drawn from shared world knowledge: it works only if the reader already knows who Cervantes was.' }
+    { h: 'Elipsis catafórica en oraciones atributivas', html: '<i>El de Carmen es un buen coche</i> leaves out the noun ("coche"); the words after <i>es</i> say what it is, so it need not have been named before.' },
+    { h: 'Sustitución léxica: valoración o conocimiento enciclopédico', html: '<i>Un devastador terremoto azotó El Salvador... La catástrofe causó miles de víctimas</i> substitutes an evaluative noun for the original one. <i>Cervantes nació en 1547... El insigne escritor...</i> uses something everyone knows about him: it works only if the reader already knows who Cervantes was.' }
   ],
   exponents: [
     { es: 'Vi jóvenes y ancianos. Estos parecían desvalidos y aquellos desilusionados.', en: 'I saw young people and old people. The latter seemed helpless and the former disillusioned.', register: 'escrito', note: 'estos/aquellos reparten un referente colectivo anterior en dos' },

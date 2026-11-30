@@ -3,6 +3,8 @@
  * es: merges tools/desk/src/es/grammar-*.json ({groups:[{title,pages}]}), validates ids, see links, lesson ids, block types.
  * fr nl ru ar ga: one page per card of the phone app (<app>/data/cards.js), plus tools/desk/src/<lang>/grammar-links.json
  *   {cardId:{keywords:[],lessons:[],level,group,see:[]}} when present.
+ *   Authored pages in tools/desk/src/<lang>/grammar.json replace the card pages they name in replaces:[cardIds]; {t:'card',id,part} pulls card tables.
+ * A page may carry aliases:[old ids] (links to them open it), tenses:[conjugation table ids] and links blocks {t:'links',items:[page ids]}.
  * Errors stop the write unless --lenient. */
 'use strict';
 const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
@@ -11,7 +13,7 @@ const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 
 if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|ga> [--lenient]'); process.exit(2); }
 const src = R + 'tools/desk/src/' + lang + '/', outFile = R + 'desk/' + lang + '/data/grammar.js';
 const errs = [], warns = [];
-const BLOCKS = new Set(['h', 'p', 'table', 'ex', 'note', 'tabs', 'model', 'list']);
+const BLOCKS = new Set(['h', 'p', 'table', 'ex', 'note', 'tabs', 'model', 'list', 'links']);
 const FIRST = 'Verb tenses';
 const readJson = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 
@@ -64,20 +66,53 @@ if (lang === 'es') {
     (byTitle[g] = byTitle[g] || { title: g, pages: [] }).pages.push(page);
   });
   groups = [tenses].concat(Object.keys(MAP).filter(n => byTitle[n]).map(n => byTitle[n]), Object.keys(byTitle).filter(n => !MAP[n]).map(n => byTitle[n]));
-  groups.forEach(g => g.pages.sort((a, b) => 0));
+  /* authored pages: tools/desk/src/<lang>/grammar.json {groups:[{title,pages}]}, the same page shape as Spanish plus replaces:[cardIds].
+   * A replaced card loses its own page: its id becomes an alias, its keywords and lessons are added to the new page.
+   * {t:'card',id,part:'irr'|'table'} inside blocks pulls the irregular verb tabs or the table from a phone card, so forms are never typed twice. */
+  let own = { groups: [] }; if (fs.existsSync(src + 'grammar.json')) try { own = readJson(src + 'grammar.json'); } catch (e) { errs.push('grammar.json: invalid JSON: ' + e.message); }
+  const pull = bs => [].concat(...(bs || []).map(b => {
+    if (b.t === 'tabs') return [Object.assign({}, b, { tabs: (b.tabs || []).map(t => Object.assign({}, t, { blocks: pull(t.blocks) })) })];
+    if (b.t !== 'card') return [b];
+    const k = cards[b.id]; if (!k) { errs.push('card block: no card ' + b.id); return []; }
+    if (b.part === 'irr' && k.irr && k.irr.length) return [{ t: 'tabs', tabs: k.irr.map(v => ({ label: plain(v.v) + (v.en ? ' (' + plain(v.en) + ')' : ''), blocks: [tbl(v)] })) }];
+    if (b.part === 'table' && k.tables && k.tables.length) return [].concat(...k.tables.map(t => (t.title && t.title.en ? [{ t: 'h', text: t.title.en }] : []).concat([tbl(t)])));
+    if (b.part === 'table' && k.table) return [tbl(k.table)];
+    errs.push('card block: ' + b.id + ' has no ' + b.part); return [];
+  }));
+  const gone = {};
+  (own.groups || []).forEach(g => (g.pages || []).forEach(p => {
+    let at = null; p.aliases = [...(p.aliases || [])];
+    (p.replaces || []).forEach(c => {
+      if (!cards[c]) { errs.push(p.id + ': replaces unknown card ' + c); return; }
+      if (gone[c]) { errs.push(c + ': replaced by ' + gone[c] + ' and ' + p.id); return; } gone[c] = p.id;
+      groups.forEach(x => { const i = x.pages.findIndex(q => q.id === c && q !== p); if (i < 0) return; const q = x.pages[i]; if (!at || (x.title === g.title && at.g.title !== g.title)) at = { g: x, i }; x.pages.splice(i, 1);
+        p.keywords = [...new Set([].concat(p.keywords || [], q.keywords))]; p.lessons = [...new Set([].concat(p.lessons || [], q.lessons))]; });
+      if (c !== p.id && !p.aliases.includes(c)) p.aliases.push(c);
+    });
+    delete p.replaces; p.blocks = pull(p.blocks);
+    let t = groups.find(x => x.title === g.title); if (!t) groups.push(t = { title: g.title, pages: [] });
+    t.pages.splice(at && at.g === t ? at.i : t.pages.length, 0, p);
+  }));
+  groups = groups.filter(g => g.pages.length);
 }
 /* tenses first */
 groups.sort((a, b) => (b.title === FIRST) - (a.title === FIRST));
 
 /* ---- validation ---- */
-const ids = new Set(), DASH = /—|–| - /;
+const ids = new Set(), alias = {}, DASH = /—|–| - /;
 const all = groups.reduce((a, g) => a.concat(g.pages), []);
 all.forEach(p => { if (p.id) { if (ids.has(p.id)) errs.push('duplicate id ' + p.id); ids.add(p.id); } });
+/* aliases: older ids that now open a merged page; see links to them are pointed at the page itself */
+all.forEach(p => (p.aliases || []).forEach(a => {
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(a)) errs.push(p.id + ': alias ' + a + ' is not kebab case');
+  if (ids.has(a)) errs.push(p.id + ': alias ' + a + ' is also a page id'); else if (alias[a] && alias[a] !== p.id) errs.push(a + ': alias of ' + alias[a] + ' and ' + p.id); else alias[a] = p.id;
+}));
 function checkBlock(p, b, where) {
   if (!b || !BLOCKS.has(b.t)) { errs.push(p.id + ': ' + where + ' unknown block type ' + (b && b.t)); return; }
   if (b.t === 'tabs') (b.tabs || []).forEach(t => (t.blocks || []).forEach(bb => checkBlock(p, bb, where + '/tabs')));
   if (b.t === 'table' && !(Array.isArray(b.rows) && b.rows.every(Array.isArray))) errs.push(p.id + ': ' + where + ' table without rows');
   if (b.t === 'ex' && !(b.items || []).every(i => i.x && i.en)) errs.push(p.id + ': ex item without x and en');
+  if (b.t === 'links') { if (!Array.isArray(b.items)) errs.push(p.id + ': links without items'); else b.items.forEach(s => { if (!ids.has(s) && !alias[s]) errs.push(p.id + ': link to missing page ' + s); }); }
   if (b.t === 'list' && !Array.isArray(b.items)) errs.push(p.id + ': list without items');
 }
 all.forEach(p => {
@@ -86,6 +121,7 @@ all.forEach(p => {
   if (!/^(A1|A2|B1|B2|C1)$/.test(p.level || '')) errs.push(p.id + ': bad level ' + p.level);
   if (!Array.isArray(p.blocks) || !p.blocks.length) errs.push(p.id + ': no blocks');
   (p.blocks || []).forEach((b, i) => checkBlock(p, b, 'block ' + i));
+  if (p.see) p.see = [...new Set(p.see.map(s => alias[s] || s))].filter(s => s !== p.id);
   (p.see || []).forEach(s => { if (!ids.has(s)) errs.push(p.id + ': see link to missing page ' + s); });
   if (lessonIds.size) p.lessons = (p.lessons || []).filter(l => { if (lessonIds.has(l)) return true; errs.push(p.id + ': unknown lesson id ' + l); return false; });
   if (!Array.isArray(p.keywords)) p.keywords = [];

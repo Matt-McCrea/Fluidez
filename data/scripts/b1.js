@@ -102,7 +102,7 @@ window.SCRIPTS_B1 = {
     { es: "Dudo que llegue a tiempo con este trancón.", en: "I doubt she'll make it on time in this traffic jam." },
     { es: "Es normal que estés nerviosa.", en: "It's normal for you to be nervous." }
   ],
-  rule: "Cover the opening and read what is left: *me llames*, *llegue a tiempo*, *estés nerviosa*. Nobody claims any of it: you want it, doubt it or judge it.\nThat verb shape is the subjunctive: it holds an idea up without saying it is so. It is your *usted* command: from the I form, *-ar* verbs take *e*, *-er* and *-ir* verbs take *a*:\n*llamar*: *llame, llames, llamen*\n*tener*: *tenga, tengas, tengan*\nSix to learn by heart: *sea, esté, vaya, sepa, dé, haya*.\nThree openings bring it: wanting (*quiero que, espero que*), doubting (*no creo que, dudo que*), judging (*es normal que*). A judgement takes it even when it is true.\nFor your own action, no *que*: *Quiero ir.*",
+  rule: "In *me llames*, *llegue a tiempo*, *estés nerviosa* you are not stating facts: you want it, doubt it or judge it.\nThat verb shape is the subjunctive: Spanish uses it when you are not stating a fact. It is your *usted* command: from the I form, *-ar* verbs take *e*, *-er* and *-ir* verbs take *a*:\n*llamar*: *llame, llames, llamen*\n*tener*: *tenga, tengas, tengan*\nSix to learn by heart: *sea, esté, vaya, sepa, dé, haya*.\nThree openings bring it: wanting (*quiero que, espero que*), doubting (*no creo que, dudo que*), judging (*es normal que*). A judgement takes it even when it is true.\nFor your own action, no *que*: *Quiero ir.*",
   readAndPick: [
     { q: "Who will do the calling?", es: "Quiero que me llames mañana.",
       options: ["You will call", "She will call", "They will call"], answer: 0,
@@ -112,7 +112,7 @@ window.SCRIPTS_B1 = {
       why: "*Vaya* is one of the six to learn by heart: *ir* becomes *vaya*." },
     { q: "Is the speaker saying the job is hard?", es: "No creo que el trabajo sea tan duro.",
       options: ["Yes, she is sure of it", "No, she doubts it", "Yes, but just a bit"], answer: 1,
-      why: "Cover *no creo que*: *el trabajo sea tan duro* is held up, not claimed." },
+      why: "*No creo que* means she is not stating that the job is hard, so Spanish uses the subjunctive: *sea*." },
     { q: "She can see you really are nervous. Why does the verb still change?", es: "Es normal que estés nerviosa.",
       options: ["She doubts you are", "It is about later", "She is judging it"], answer: 2,
       why: "A judgement like *es normal que* takes the subjunctive even when the rest is true." },
@@ -152,7 +152,7 @@ window.SCRIPTS_B1 = {
   },
   pitfalls: [
     "*No creo que tienes razón* is the slip everyone makes: a *no* in front of *creo* changes the verb to *tengas*.",
-    "*Creo que no viene* keeps the ordinary form: the *no* sits after *que*, inside what you claim.",
+    "*Creo que no viene* keeps the ordinary form: the *no* comes after *que*, so you are saying what you think is true.",
     "For your own action, drop *que*: *Quiero ir*, never *quiero que yo vaya*."
   ]
 },
@@ -169,20 +169,20 @@ window.SCRIPTS_B1 = {
     { es: "A mí no me parece que eso sea tan grave.", en: "I don't think that's so serious." },
     { es: "Pensamos que es mejor vernos mañana.", en: "We think it's better to meet tomorrow." }
   ],
-  rule: "When you think something, the verb after *que* stays ordinary, because you are saying it is so:\n*Creo que tienes razón.* *Me parece que es caro.* *Pienso que es mejor.*\nPut a *no* in front of the opinion and the next verb takes the subjunctive, because now you hold the idea up without claiming it:\n*No creo que tengas razón.* *No me parece que sea caro.*\nA *no* after *que* changes nothing: *Creo que no es caro.*\nTo lead with your view: *Para mí*, *En mi opinión* or *Desde mi punto de vista*, each followed by a comma.\n*Te equivocas* on its own is blunt; *Creo que te equivocas* softens it.\nThen ask for theirs: *¿Y tú qué piensas?*",
+  rule: "When you think something, the verb after *que* stays ordinary, because you are saying it is so:\n*Creo que tienes razón.* *Me parece que es caro.* *Pienso que es mejor.*\nPut a *no* in front of the opinion and the next verb takes the subjunctive, because now you are not stating a fact:\n*No creo que tengas razón.* *No me parece que sea caro.*\nA *no* after *que* changes nothing: *Creo que no es caro.*\nTo lead with your view: *Para mí*, *En mi opinión* or *Desde mi punto de vista*, each followed by a comma.\n*Te equivocas* on its own is blunt; *Creo que te equivocas* softens it.\nThen ask for theirs: *¿Y tú qué piensas?*",
   readAndPick: [
     { q: "Does she think you're right?", es: "No me parece que tengas razón.",
       options: ["Yes, she says so", "No, she doubts it", "She hasn't decided"], answer: 1,
-      why: "A *no* in front of *me parece* holds the idea up: *tengas*, not *tienes*." },
+      why: "After *no me parece que* you are not stating a fact, so Spanish uses the subjunctive: *tengas*, not *tienes*." },
     { q: "What is the speaker doing?", es: "Creo que es caro.",
       options: ["Asking if it is expensive", "Saying it is expensive", "Doubting it is expensive"], answer: 1,
-      why: "*Creo que* with the ordinary *es* puts the claim on the table." },
+      why: "*Creo que* states what she thinks is true, so the ordinary form: *es*." },
     { q: "What is her view?", es: "Creo que no viene.",
       options: ["She thinks he won't come", "She doubts he will come", "She hopes he won't come"], answer: 0,
-      why: "The *no* is after *que*: she claims he isn't coming, so *viene* stays." },
+      why: "The *no* comes after *que*, not before *creo*: she thinks he isn't coming, so the ordinary form: *viene*." },
     { q: "How does this sound to the other person?", es: "Te equivocas.",
       options: ["Soft", "Polite", "Blunt"], answer: 2,
-      why: "*Te equivocas* alone is a verdict. *Creo que te equivocas* makes it a view." },
+      why: "*Te equivocas* alone tells the person they are wrong. *Creo que te equivocas* makes it your opinion." },
     { q: "Where does this opening sound most at home?", es: "Desde mi punto de vista, la decisión fue acertada.",
       options: ["In a measured written piece", "In a quick text to a friend", "Shouting at a football match"], answer: 0,
       why: "*Desde mi punto de vista* sounds measured. With friends, *para mí* or *me parece que*." }
@@ -237,16 +237,16 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "How sure is he?", es: "Seguro que llega tarde.",
       options: ["He doubts she'll be late", "He bets she'll be late", "He hopes she won't be late"], answer: 1,
-      why: "*Seguro que* is the casual bet, and the ordinary *llega* says it is so." },
+      why: "*Seguro que* is a casual I bet. He is fairly sure, so the ordinary form: *llega*." },
     { q: "Is the speaker saying it's possible?", es: "No estoy seguro de que sea posible.",
       options: ["Yes, and he has proof", "Yes, he is sure it is", "No, he isn't sure it is"], answer: 2,
-      why: "Denying the certainty holds the idea up, so *sea*, not *es*." },
+      why: "After *no estoy seguro de que* you are not stating a fact, so Spanish uses the subjunctive: *sea*, not *es*." },
     { q: "Why is it *es* here, not *sea*?", es: "Es evidente que es así.",
       options: ["She presents it as fact", "She is judging it", "She hopes it is so"], answer: 0,
-      why: "Cover *es evidente que*: *es así* is claimed outright." },
+      why: "*Es evidente que* states a fact, so the ordinary form: *es*." },
     { q: "What is she saying about the flight?", es: "No es verdad que cancelen el vuelo.",
       options: ["It was cancelled today", "It might be cancelled", "It is not cancelled"], answer: 2,
-      why: "She denies the rumour. Nobody claims the cancelling, so *cancelen*." },
+      why: "She says the rumour is not true, so the subjunctive: *cancelen*." },
     { q: "How does this opening sound?", es: "Está demostrado que el ejercicio mejora el ánimo.",
       options: ["Like a casual bet", "Like there is proof", "Like a wish for later"], answer: 1,
       why: "*Está demostrado* leans on evidence, so it suits work and writing." }
@@ -298,7 +298,7 @@ window.SCRIPTS_B1 = {
     { es: "Tal vez llueva esta tarde.", en: "It might rain this afternoon." },
     { es: "Es imposible que lo sepa.", en: "It's impossible for her to know." }
   ],
-  rule: "Sure things keep the ordinary form: *Es evidente que estudió.* *Está claro que no viene.*\nFor maybe, the word you pick decides the verb.\n*A lo mejor* and, in Colombia, *de pronto* keep the ordinary form: *A lo mejor viene.* *De pronto llueve.*\n*Tal vez* and *quizás* usually take the subjunctive: *Tal vez llueva.*\n*Es posible que*, *puede que* and *es imposible que* always do: *Es posible que cierren temprano.* Cover the opening: nobody says it is so.\n*A lo mejor viene* and *tal vez venga* mean the same thing. That pair is one to memorise, not to reason out.\nFor what is real: *real* is real, *realista* is sensible, *imaginario* is made up.",
+  rule: "Sure things keep the ordinary form: *Es evidente que estudió.* *Está claro que no viene.*\nFor maybe, the word you pick decides the verb.\n*A lo mejor* and, in Colombia, *de pronto* keep the ordinary form: *A lo mejor viene.* *De pronto llueve.*\n*Tal vez* and *quizás* usually take the subjunctive: *Tal vez llueva.*\n*Es posible que*, *puede que* and *es imposible que* always do: *Es posible que cierren temprano.* You are not stating a fact.\n*A lo mejor viene* and *tal vez venga* mean the same thing. That pair is one to memorise, not to reason out.\nFor what is real: *real* is real, *realista* is sensible, *imaginario* is made up.",
   readAndPick: [
     { q: "What does *de pronto* mean here?", es: "De pronto llueve más tarde.",
       options: ["Suddenly it rained", "It rains every afternoon", "Maybe it'll rain later"], answer: 2,
@@ -314,7 +314,7 @@ window.SCRIPTS_B1 = {
       why: "*Realista* is sensible; *real* is real. They are different words." },
     { q: "Is the speaker sure she studied?", es: "Es evidente que estudió mucho.",
       options: ["Yes, it's obvious", "No, she doubts it", "She only hopes so"], answer: 0,
-      why: "*Es evidente que* claims it, so the ordinary *estudió*." }
+      why: "*Es evidente que* states a fact, so the ordinary form: *estudió*." }
   ],
   yourTurn: [
     { en: "Maybe it'll rain this afternoon.", es: "Tal vez llueva esta tarde.", accept: ["[Tal vez|Quizás|Quizá] llueva esta tarde.", "[A lo mejor|De pronto] llueve esta tarde."] },
@@ -489,11 +489,11 @@ window.SCRIPTS_B1 = {
     { es: "No digo que no haya problemas, pero las ventajas pesan más.", en: "I'm not saying there are no problems, but the advantages count for more." },
     { es: "Lo que sí está claro es que ahorra tiempo.", en: "What is clear is that it saves time." }
   ],
-  rule: "A piece that argues makes five moves, and you have the Spanish for each one.\nState your position early, with *En mi opinión* or *A mí me parece que*.\nGive three reasons and join them with *por un lado*, *por otro* and *además*.\nSay two things you do not think: *No creo que sea la solución.* *No pienso que funcione para todos.*\nGrant something before you turn: *No digo que no haya problemas, pero...*\nClose it with *En conclusión* or *Por eso*.\nThe contrast to get right is one verb. *Creo que funciona* claims it; *No creo que funcione* holds it up without claiming it.",
+  rule: "A piece that argues makes five moves, and you have the Spanish for each one.\nState your position early, with *En mi opinión* or *A mí me parece que*.\nGive three reasons and join them with *por un lado*, *por otro* and *además*.\nSay two things you do not think: *No creo que sea la solución.* *No pienso que funcione para todos.*\nGrant something before you turn: *No digo que no haya problemas, pero...*\nClose it with *En conclusión* or *Por eso*.\nThe contrast to get right is one verb. *Creo que funciona* says what you think is true; *No creo que funcione* says you doubt it, so the subjunctive.",
   readAndPick: [
     { q: "What is the writer saying about new teams?", es: "No creo que funcione en equipos nuevos.",
       options: ["She's sure it works there", "She doubts it works there", "She wants it to work there"], answer: 1,
-      why: "*No creo que* plus *funcione*: held up, not claimed." },
+      why: "After *no creo que* you are not stating a fact, so Spanish uses the subjunctive: *funcione*." },
     { q: "What is she admitting?", es: "No digo que no haya problemas.",
       options: ["That everything is fine", "That there are problems", "That she has no doubts"], answer: 1,
       why: "*No digo que no haya*: two negatives, so she grants there are problems." },
@@ -620,7 +620,7 @@ window.SCRIPTS_B1 = {
     { es: "Estoy en contra de que cierren la biblioteca.", en: "I'm against them closing the library." },
     { es: "No estoy de acuerdo con lo que dijiste, pero estoy a favor de la idea.", en: "I don't agree with what you said, but I'm in favour of the idea." }
   ],
-  rule: "To take a side on an issue, use *estar a favor de* or *estar en contra de*, always with *estar*. After *de* comes one of three things:\na thing: *a favor del parque* (*de* and *el* make *del*)\nan action: *en contra de vender*\n*que* and what others would do, in the subjunctive: *en contra de que cierren*. Nobody has closed anything yet; you hold the idea up and take a side on it.\n*Estar de acuerdo* is narrower: it answers one claim or one person. You can be in favour of an idea and still not agree with how someone put it.\nPraise is short: *¡Bien dicho!* for what someone said, *¡Bien hecho!* for what they did.",
+  rule: "To take a side on an issue, use *estar a favor de* or *estar en contra de*, always with *estar*. After *de* comes one of three things:\na thing: *a favor del parque* (*de* and *el* make *del*)\nan action: *en contra de vender*\n*que* and what others would do, in the subjunctive: *en contra de que cierren*. Nobody has closed anything yet; you take a side on the idea.\n*Estar de acuerdo* is narrower: it answers one claim or one person. You can be in favour of an idea and still not agree with how someone put it.\nPraise is short: *¡Bien dicho!* for what someone said, *¡Bien hecho!* for what they did.",
   readAndPick: [
     { q: "Who would close the park?", es: "Estoy en contra de que cierren el parque.",
       options: ["I would", "You would, my friend", "They would"], answer: 2,
@@ -685,10 +685,10 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "Does she accept your point?", es: "Tienes razón, pero es muy caro.",
       options: ["Yes, and then she objects", "No, she rejects it outright", "Yes, and she agrees fully"], answer: 0,
-      why: "*Tienes razón* grants it; *pero* turns it." },
+      why: "*Tienes razón* agrees with part of it; *pero* brings the disagreement." },
     { q: "What kind of reply is this?", es: "No, eso no es así.",
       options: ["A point given first", "A question back to you", "Flat disagreement"], answer: 2,
-      why: "Nothing is granted before the no, so it lands as a flat contradiction." },
+      why: "She agrees with nothing before saying no, so it sounds like a flat contradiction." },
     { q: "What is he granting?", es: "Tienes razón en que es lejos, pero el arriendo es más barato.",
       options: ["That it is far away", "That rent is cheap", "That he was wrong"], answer: 0,
       why: "*Tienes razón en que* names the point granted: it is far." },
@@ -750,7 +750,7 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "What has the speaker already done?", es: "¿Piensas lo mismo que yo?",
       options: ["Given her own view", "Asked for the facts", "Changed the subject"], answer: 0,
-      why: "*Lo mismo que yo* only works once her view is on the table." },
+      why: "*Lo mismo que yo* only works once she has said what she thinks." },
     { q: "Who is being asked?", es: "¿Usted qué opina?",
       options: ["A friend she calls tú", "Everyone in the room", "Someone she calls usted"], answer: 2,
       why: "*Usted* and *opina*: one person she speaks to formally." },
@@ -762,7 +762,7 @@ window.SCRIPTS_B1 = {
       why: "*Del* is *de* and *el*: of the new schedule." },
     { q: "What does this question do?", es: "¿Tú qué opinas?",
       options: ["It asks for a view", "It checks agreement", "It closes the topic"], answer: 0,
-      why: "It opens the floor: nothing has to be on the table yet." }
+      why: "It asks for opinions in general: nobody has to have said anything yet." }
   ],
   yourTurn: [
     { en: "What do you think? (to a friend)", es: "¿Tú qué piensas?", accept: ["¿Tú qué [piensas|opinas|crees]?", "¿Qué [piensas|opinas|crees] (tú)?"] },
@@ -811,23 +811,23 @@ window.SCRIPTS_B1 = {
     { es: "Dudo que haya una solución tan sencilla.", en: "I doubt there's such a simple solution." },
     { es: "Nadie se va a dar cuenta.\n¿Tú crees?", en: "Nobody is going to notice.\nYou think so?" }
   ],
-  rule: "Doubt comes in steps, from soft to strong:\n*Bueno, depende.* You hesitate.\n*Puede ser, pero...* You half grant it.\n*¿Tú crees?* You throw the claim back.\n*No me convence.* The idea does not win you over.\n*Lo dudo.* *Dudo que...* You say it.\n*No me lo creo.* Flat disbelief.\n*Dudo que* always takes the subjunctive: *Dudo que sea verdad.* Cover the opening and nobody is claiming the rest.\n*No dudo que* says you are sure, so the ordinary form is natural: *No dudo que tienes razón.*\n*Me extraña que* (I find it odd that) reacts, so it takes the subjunctive too: *Me extraña que no llame.*",
+  rule: "Doubt comes in steps, from soft to strong:\n*Bueno, depende.* You hesitate.\n*Puede ser, pero...* You half grant it.\n*¿Tú crees?* You throw the claim back.\n*No me convence.* The idea does not win you over.\n*Lo dudo.* *Dudo que...* You say it.\n*No me lo creo.* Flat disbelief.\n*Dudo que* always takes the subjunctive: *Dudo que sea verdad.* You are not stating a fact.\n*No dudo que* says you are sure, so the ordinary form is natural: *No dudo que tienes razón.*\n*Me extraña que* (I find it odd that) reacts, so it takes the subjunctive too: *Me extraña que no llame.*",
   readAndPick: [
     { q: "She doubts that someone knows. Who?", es: "Dudo que lo sepan.",
       options: ["You do", "They do", "He does"], answer: 1,
       why: "*Sepan* ends in *-n*: they. After *dudo que*, always the subjunctive." },
     { q: "How sure is he that you're right?", es: "No dudo que tienes razón.",
       options: ["He doubts it", "He is sure", "He hopes so"], answer: 1,
-      why: "*No dudo que* is certainty, so the ordinary *tienes*." },
+      why: "*No dudo que* means you are sure, so the ordinary form: *tienes*." },
     { q: "How does she take the idea?", es: "Puede ser, pero no me convence.",
       options: ["She isn't persuaded", "She loves it", "She's angry about it"], answer: 0,
-      why: "*Puede ser* half grants it; *no me convence* says it does not win her over." },
+      why: "*Puede ser* agrees a little; *no me convence* says she is still not convinced." },
     { q: "What does she find odd?", es: "Me extraña que no llame.",
       options: ["That he called twice", "That she can't call him", "That he doesn't call"], answer: 2,
       why: "*Me extraña que* reacts to it, so *llame*, though it is true." },
     { q: "Your friend says nobody will notice. What are you doing?", es: "¿Tú crees?",
       options: ["Doubting it", "Asking for facts", "Agreeing"], answer: 0,
-      why: "*¿Tú crees?* throws the claim back: you doubt it, without saying so." }
+      why: "*¿Tú crees?* asks if they really think so: you doubt it, politely." }
   ],
   yourTurn: [
     { en: "I doubt there's such a simple solution.", es: "Dudo que haya una solución tan sencilla.", accept: ["Dudo que haya una solución tan [sencilla|fácil]."] },
@@ -1146,7 +1146,7 @@ window.SCRIPTS_B1 = {
       why: "*Estoy pensando en* is a plan still being weighed. A firm one is *pienso vender*." },
     { q: "Did she call?", es: "Iba a llamarte, pero se me hizo tarde.",
       options: ["Yes, but much later", "Yes, she called twice", "No, she ran out of time"], answer: 2,
-      why: "*Iba a* leaves the call hanging; *se me hizo tarde* is what got in the way." },
+      why: "*Iba a* says the call never happened; *se me hizo tarde* is the reason." },
     { q: "What is he saying?", es: "No pienso firmar nada.",
       options: ["He won't sign anything", "He doesn't think he signed", "He isn't sure he'll sign"], answer: 0,
       why: "*No pienso* plus a verb is a flat refusal, not a doubt." },
@@ -1205,11 +1205,11 @@ window.SCRIPTS_B1 = {
     { es: "Cuando llegue a la casa, te escribo.", en: "When I get home, I'll text you." },
     { es: "Cuando llegué, ya estaban comiendo.", en: "When I arrived, they were already eating." }
   ],
-  rule: "Ask one question: has it happened yet?\nA habit, or something that already happened, keeps the ordinary verb: *Cuando llego, me quito los zapatos.* *Cuando llegué, ya estaban comiendo.*\nA moment still to come takes the subjunctive: *Cuando llegue, te escribo.* Cover *cuando* and nobody claims *llegue*: it hasn't happened.\nThe same goes for *en cuanto* and *apenas* (as soon as) and *hasta que* (until): *Espera hasta que vuelva.*\nNever the *-ré* form after *cuando*: *cuando llegue*, not *cuando llegaré*. English agrees: nobody says when I will arrive.\nThe other half can be the plain present, *voy a*, a *-ré* form or a request.",
+  rule: "Ask one question: has it happened yet?\nA habit, or something that already happened, keeps the ordinary verb: *Cuando llego, me quito los zapatos.* *Cuando llegué, ya estaban comiendo.*\nA moment still to come takes the subjunctive: *Cuando llegue, te escribo.* *Llegue* hasn't happened yet, so you are not stating a fact.\nThe same goes for *en cuanto* and *apenas* (as soon as) and *hasta que* (until): *Espera hasta que vuelva.*\nNever the *-ré* form after *cuando*: *cuando llegue*, not *cuando llegaré*. English agrees: nobody says when I will arrive.\nThe other half can be the plain present, *voy a*, a *-ré* form or a request.",
   readAndPick: [
     { q: "Is this a habit or one time to come?", es: "Cuando salgo del trabajo, paso por el parque.",
       options: ["One time, still to come", "A habit", "One time, last week"], answer: 1,
-      why: "*Salgo* is the ordinary verb: every time I leave work." },
+      why: "*Salgo* is the ordinary form: a habit, every time I leave work." },
     { q: "When will she call?", es: "Te llamo en cuanto sepa algo.",
       options: ["Now, she already knows", "Every time she hears", "As soon as she knows"], answer: 2,
       why: "*Sepa* is the subjunctive of *saber*: the knowing hasn't happened yet." },
@@ -1405,7 +1405,7 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "How hard is she pushing?", es: "Podríamos ir a la montaña este fin de semana.",
       options: ["Hard: it's an order", "Not much: it's an option", "Not at all: she refuses"], answer: 1,
-      why: "*Podríamos* puts an option on the table and leaves the choice open." },
+      why: "*Podríamos* suggests an option and leaves the choice open." },
     { q: "How does this land?", es: "Tenemos que salir ya.",
       options: ["Close to an order", "As a gentle option", "As friendly advice"], answer: 0,
       why: "*Tenemos que* is the firmest: there is no real choice." },
@@ -1999,7 +1999,7 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "When does he want to ask?", es: "Quería preguntar por el precio.",
       options: ["Yesterday, but he forgot", "Right now", "Every week"], answer: 1,
-      why: "*Quería* is a polite step back: the question is being asked now." },
+      why: "*Quería* is only there to be polite: the question is being asked now." },
     { q: "What is the clerk asking?", es: "¿Qué necesitaba?",
       options: ["What you needed last week", "Why you came so late", "What she can do for you now"], answer: 2,
       why: "The past form softens a question about right now." },
@@ -2008,7 +2008,7 @@ window.SCRIPTS_B1 = {
       why: "*Me temo que* is sorry to say, not fear." },
     { q: "How does this answer land?", es: "Va a ser difícil, la verdad.",
       options: ["Like a flat no", "Like a firm yes", "Like a soft no"], answer: 2,
-      why: "*Va a ser difícil* says no without slamming the door." },
+      why: "*Va a ser difícil* says no gently." },
     { q: "Why *diría* and not *digo*?", es: "Yo diría que no es buena idea.",
       options: ["To talk about later", "To sound less blunt", "To talk about yesterday"], answer: 1,
       why: "The *-ría* form makes a view that might clash sound tentative." }
@@ -2076,7 +2076,7 @@ window.SCRIPTS_B1 = {
       why: "*Pésimo* is the bottom: terrible." },
     { q: "When is she judging the movie?", es: "La película me pareció aburrida.",
       options: ["After seeing it", "Before seeing it", "While buying tickets"], answer: 0,
-      why: "*Me pareció* is the plain past: a verdict on something over." }
+      why: "*Me pareció* is the plain past: an opinion of something that is over." }
   ],
   yourTurn: [
     { en: "The party was really good.", es: "La fiesta estuvo buenísima.", accept: ["La fiesta estuvo [buenísima|muy buena]."] },
@@ -2127,7 +2127,7 @@ window.SCRIPTS_B1 = {
     { es: "¿Cómo lo ves?", en: "How do you see it?" },
     { es: "¿Les parece bien que empecemos ya?", en: "Is it OK with you all if we start now?" }
   ],
-  rule: "For a verdict on something over, use the plain past: *¿Qué te pareció la película?* *¿Qué tal estuvo el viaje?* *¿Te gustó?*\nFor something now: *¿Qué tal está la sopa?* *¿Cómo lo ves?*\nIn context, *¿Qué tal?* alone is enough: you hold out the dish and they know what you mean.\nTo check that a plan is OK with them, use *¿Te parece bien que...?* and the subjunctive, because you hold your idea up for approval: *¿Te parece bien que empecemos?*\nFor an action in general, the dictionary form: *¿Te parece bien empezar ya?*\nFor *usted*, *¿Le parece bien...?*; for a group, *¿Les parece bien...?*",
+  rule: "For a verdict on something over, use the plain past: *¿Qué te pareció la película?* *¿Qué tal estuvo el viaje?* *¿Te gustó?*\nFor something now: *¿Qué tal está la sopa?* *¿Cómo lo ves?*\nIn context, *¿Qué tal?* alone is enough: you hold out the dish and they know what you mean.\nTo check that a plan is OK with them, use *¿Te parece bien que...?* and the subjunctive, because it is only an idea until they agree: *¿Te parece bien que empecemos?*\nFor an action in general, the dictionary form: *¿Te parece bien empezar ya?*\nFor *usted*, *¿Le parece bien...?*; for a group, *¿Les parece bien...?*",
   readAndPick: [
     { q: "When was the meeting?", es: "¿Qué tal estuvo la reunión?",
       options: ["It's tomorrow", "It's over", "It's going on now"], answer: 1,
@@ -2140,7 +2140,7 @@ window.SCRIPTS_B1 = {
       why: "*Le* is the *usted* form; a friend would get *¿te parece bien?*" },
     { q: "What is she asking about?", es: "Te traje un postre. ¿Qué tal?",
       options: ["How you are feeling", "When you want to eat", "What you think of the dessert"], answer: 2,
-      why: "With the dessert in front of you, *¿Qué tal?* alone asks for a verdict." },
+      why: "With the dessert in front of you, *¿Qué tal?* alone asks what you think of it." },
     { q: "What does *¿Cómo lo ves?* ask for?", es: "Este es el plan. ¿Cómo lo ves?",
       options: ["Whether you can see it", "Your view of the plan", "Where the plan is"], answer: 1,
       why: "*¿Cómo lo ves?* asks how it looks to you: your view." }
@@ -2175,7 +2175,7 @@ window.SCRIPTS_B1 = {
     model: "¿Qué te pareció el concierto del sábado? ¿Te parece bien que nos veamos el jueves para almorzar?"
   },
   pitfalls: [
-    "*¿Te parece bien que nos vemos?* is the slip: a plan held up for approval takes *veamos*.",
+    "*¿Te parece bien que nos vemos?* is the slip: a plan they have not agreed to yet takes *veamos*.",
     "*¿Qué te ha parecido?* is what you hear in Spain; in Colombia, *¿qué te pareció?*",
     "Bare *¿Qué tal?* needs the thing in front of them; in a message, name it."
   ]
@@ -2258,7 +2258,7 @@ window.SCRIPTS_B1 = {
     { es: "Me da miedo hablar en público.", en: "I'm scared of speaking in public." },
     { es: "Es probable que llueva esta tarde.", en: "It's likely to rain this afternoon." }
   ],
-  rule: "After any wanting, feeling or judging, ask one question: who does the second thing?\nThe same person, or nobody in particular: the dictionary form. *Me encanta ir al cine.* *Leer ayuda mucho.*\nSomeone else: *que* and the subjunctive. *Me encanta que me llames.* *Me preocupa que no duermas.*\nIt is the rule you know from *quiero que*, and it reaches every feeling: *me gusta que*, *me molesta que*, *me da miedo que*. Feelings work like *gustar*: *me*, *te*, *le* say who feels it.\nJudgements split the same way: *es posible que llueva*. But a claim keeps the ordinary form: *es verdad que llueve*.",
+  rule: "After any wanting, feeling or judging, ask one question: who does the second thing?\nThe same person, or nobody in particular: the dictionary form. *Me encanta ir al cine.* *Leer ayuda mucho.*\nSomeone else: *que* and the subjunctive. *Me encanta que me llames.* *Me preocupa que no duermas.*\nIt is the rule you know from *quiero que*, and it reaches every feeling: *me gusta que*, *me molesta que*, *me da miedo que*. Feelings work like *gustar*: *me*, *te*, *le* say who feels it.\nJudgements split the same way: *es posible que llueva*. But a fact keeps the ordinary form: *es verdad que llueve*.",
   readAndPick: [
     { q: "Who is coming back?", es: "Me encanta que vuelvas.",
       options: ["The speaker is", "You are", "Her parents are"], answer: 1,
@@ -2268,10 +2268,10 @@ window.SCRIPTS_B1 = {
       why: "No *que*, just *manejar*: the one who is scared is the one who would drive." },
     { q: "Is the speaker saying it will rain?", es: "Es posible que llueva esta tarde.",
       options: ["Yes, she's quite certain", "Yes, but not this afternoon", "No, only that it might"], answer: 2,
-      why: "Cover *es posible que*: *llueva esta tarde* is held up, not claimed." },
+      why: "After *es posible que* you are not stating a fact, so Spanish uses the subjunctive: *llueva*." },
     { q: "Why does *llueve* stay ordinary here?", es: "Es verdad que llueve mucho en Bogotá.",
       options: ["It's a wish", "It's a claim of fact", "It's about the past"], answer: 1,
-      why: "*Es verdad que* says it is so, so the ordinary form stays." },
+      why: "*Es verdad que* states a fact, so Spanish keeps the ordinary form." },
     { q: "What bothers him?", es: "Le molesta que los vecinos pongan la música tan alta.",
       options: ["Playing loud music himself", "Hearing no music in the building", "The neighbours' loud music"], answer: 2,
       why: "*Que los vecinos pongan*: someone else's action, so *que* and the subjunctive." }
@@ -2310,7 +2310,7 @@ window.SCRIPTS_B1 = {
   pitfalls: [
     "*Me encanta que me llamas* is the slip: after a feeling about someone else, the subjunctive, *llames*.",
     "*Me da miedo que hable en público* means someone else will speak. For your own fear: *me da miedo hablar*.",
-    "*Es verdad que* and *es seguro que* claim it, so the ordinary form stays: *es verdad que llueve*."
+    "*Es verdad que* and *es seguro que* state a fact, so the ordinary form stays: *es verdad que llueve*."
   ]
 },
 
@@ -2528,11 +2528,11 @@ window.SCRIPTS_B1 = {
     { es: "Seguro que todavía está en la casa de su mamá.", en: "I bet he's still at his mom's." },
     { es: "¿Qué hora es?\nNo sé, serán las cinco.", en: "What time is it?\nI don't know, it must be about five." }
   ],
-  rule: "Say how possible something is, from top to bottom:\n*Seguro que* is I bet, with the ordinary form: *Seguro que llega tarde.*\n*A lo mejor* and *de pronto* are maybe, with the ordinary form: *A lo mejor llueve.*\n*Puede que*, *es posible que* and *es probable que* take the subjunctive: *Puede que llueva.*\nSo do *no estoy seguro de que* and *es imposible que*: *Es imposible que lleguemos.*\nThe test you know: cover the opening. If nobody claims what is left, it is the subjunctive.\nA guess about now needs no word at all: *Serán las cinco.* *Estará en la ducha.*\nOn their own, as answers: *Puede ser.* *Lo dudo.* *Imposible.*",
+  rule: "Say how possible something is, from top to bottom:\n*Seguro que* is I bet, with the ordinary form: *Seguro que llega tarde.*\n*A lo mejor* and *de pronto* are maybe, with the ordinary form: *A lo mejor llueve.*\n*Puede que*, *es posible que* and *es probable que* take the subjunctive: *Puede que llueva.*\nSo do *no estoy seguro de que* and *es imposible que*: *Es imposible que lleguemos.*\nIf you are not stating a fact, it is the subjunctive.\nA guess about now needs no word at all: *Serán las cinco.* *Estará en la ducha.*\nOn their own, as answers: *Puede ser.* *Lo dudo.* *Imposible.*",
   readAndPick: [
     { q: "Does the speaker think it will rain?", es: "Puede que llueva más tarde.",
       options: ["She's sure it will", "She thinks it might", "She's quite sure it won't"], answer: 1,
-      why: "*Puede que* holds the rain up as a maybe, so *llueva*." },
+      why: "After *puede que* the rain is only a maybe, so Spanish uses the subjunctive: *llueva*." },
     { q: "Why does *funciona* keep the ordinary form?", es: "A lo mejor no funciona el teléfono.",
       options: ["*A lo mejor* takes it", "It's about the past", "It's a command"], answer: 0,
       why: "*A lo mejor* means maybe, but it keeps the ordinary form. It is one to learn." },
@@ -4120,7 +4120,7 @@ window.SCRIPTS_B1 = {
       why: "*Que lleguen*: their arrival, so *que* and the subjunctive." },
     { q: "Why *llueve* and not *llueva*?", es: "Me da igual si llueve o no.",
       options: ["It's about the past", "*Si* takes the ordinary form", "It's a command, not a statement"], answer: 1,
-      why: "After *si*, whether, the verb stays ordinary." },
+      why: "After *si*, whether, the verb keeps the ordinary form." },
     { q: "How does this sound?", es: "Me importa un comino lo que dice.",
       options: ["Kind and patient", "Worried about it", "Cold: not at all"], answer: 2,
       why: "*Un comino* is a tiny seed: I couldn't care less." },
@@ -4175,14 +4175,14 @@ window.SCRIPTS_B1 = {
     { es: "Es raro que no conteste.", en: "It's strange that he isn't answering." },
     { es: "Renunció al trabajo.\n¿De verdad?", en: "He quit his job.\nReally?" }
   ],
-  rule: "Quick reactions need no verb: *¡Qué sorpresa!* *¡Qué raro!* *¡No me digas!* *¡No me lo puedo creer!*\nTo ask if it's true: *¿En serio?* or *¿De verdad?* *¿Ah, sí?* is milder, and said flat it can sound doubtful.\nFor the surprising fact, *me sorprende que*, *me extraña que* or *es raro que*, and the subjunctive: *Me sorprende que se vaya.* *Es raro que no conteste.* Even when it's true, it is held up as surprising.\nYour own experience takes the dictionary form: *¡Qué sorpresa verte!*\n*Me extraña* is surprise with a hint that something is off.",
+  rule: "Quick reactions need no verb: *¡Qué sorpresa!* *¡Qué raro!* *¡No me digas!* *¡No me lo puedo creer!*\nTo ask if it's true: *¿En serio?* or *¿De verdad?* *¿Ah, sí?* is milder, and said flat it can sound doubtful.\nFor the surprising fact, *me sorprende que*, *me extraña que* or *es raro que*, and the subjunctive: *Me sorprende que se vaya.* *Es raro que no conteste.* Even when it's true, you are judging it as surprising.\nYour own experience takes the dictionary form: *¡Qué sorpresa verte!*\n*Me extraña* is surprise with a hint that something is off.",
   readAndPick: [
     { q: "What does she want?", es: "¿En serio?",
       options: ["Confirmation", "To end the chat", "To hear it again"], answer: 0,
       why: "*¿En serio?* asks if it's really true, the way seriously? does." },
     { q: "Is he really not answering?", es: "Es raro que no conteste.",
       options: ["No, he just did", "Yes, oddly", "Nobody has called"], answer: 1,
-      why: "It's true, but *es raro que* holds it up as strange: *conteste*." },
+      why: "It's true, but *es raro que* judges it as strange, and a judgement takes the subjunctive: *conteste*." },
     { q: "What does *me extraña* add?", es: "Me extraña que no haya nadie.",
       options: ["She's delighted", "She's bored with the party", "Something seems wrong"], answer: 2,
       why: "*Me extraña* is surprise with a hint that something is off." },
@@ -4223,7 +4223,7 @@ window.SCRIPTS_B1 = {
     model: "¿En serio? ¡No me digas! Me sorprende que Laura se case tan pronto."
   },
   pitfalls: [
-    "*Me sorprende que se va* keeps the ordinary form: a surprising fact is held up, *se vaya*.",
+    "*Me sorprende que se va* keeps the ordinary form: a surprise takes the subjunctive, *se vaya*.",
     "News from yesterday takes the plain past in Colombia: *Renunció ayer*, not *ha renunciado*.",
     "*¿Ah, sí?* said flat can sound doubtful: for warm surprise, *¡No me digas!*"
   ]
@@ -4248,7 +4248,7 @@ window.SCRIPTS_B1 = {
       why: "*Estés*, the subjunctive, says the feeling is reasonable." },
     { q: "And here?", es: "Entiendo que llegas el lunes.",
       options: ["She's taken in a fact", "Arriving makes sense", "She hopes you arrive"], answer: 0,
-      why: "With the ordinary *llegas*, *entiendo que* only reports news: I gather." },
+      why: "With the ordinary form, *llegas*, *entiendo que* only passes on news: I gather." },
     { q: "What is *me imagino* doing?", es: "Ay, me imagino.",
       options: ["Changing the subject", "Asking a question", "Showing she's with you"], answer: 2,
       why: "*Me imagino*: I can imagine. A small signal that she's listening." },
@@ -4503,7 +4503,7 @@ window.SCRIPTS_B1 = {
     { es: "Me gusta que haya silencio.", en: "I like it when it's quiet." },
     { es: "Me encanta cocinar, pero no me gusta que me miren mientras cocino.", en: "I love cooking, but I don't like people watching me while I cook." }
   ],
-  rule: "A thing you like: *me gusta* and the thing. *Me gusta el silencio.*\nSomething you do yourself: the dictionary form. *Me encanta cocinar.*\nSomething someone else does: *que* and the subjunctive. *Me gusta que haya silencio.* *Me encanta que me llames.*\nCover *me gusta que* and read what is left: *haya silencio*, *me llames*. You aren't reporting it, you're saying how you feel about it.\n*Me interesa que*, *me molesta que* and *no me gusta que* work the same way.\n*No me importa* and a thing needs no *que*: *No me importa el precio.*\nBefore *que*, *gusta* stays singular: *Me gustan las flores*, but *Me gusta que me regalen flores*.",
+  rule: "A thing you like: *me gusta* and the thing. *Me gusta el silencio.*\nSomething you do yourself: the dictionary form. *Me encanta cocinar.*\nSomething someone else does: *que* and the subjunctive. *Me gusta que haya silencio.* *Me encanta que me llames.*\nIn *haya silencio*, *me llames*, you aren't reporting it, you're saying how you feel about it.\n*Me interesa que*, *me molesta que* and *no me gusta que* work the same way.\n*No me importa* and a thing needs no *que*: *No me importa el precio.*\nBefore *que*, *gusta* stays singular: *Me gustan las flores*, but *Me gusta que me regalen flores*.",
   readAndPick: [
     { q: "Who does the calling?", es: "Me encanta que me llames los domingos.",
       options: ["I call you", "You call me", "We call each other"], answer: 1,
@@ -4513,7 +4513,7 @@ window.SCRIPTS_B1 = {
       why: "*No me importa el precio*: a thing, so no *que* and no change in the verb." },
     { q: "Why *haya* and not *hay*?", es: "Me gusta que haya flores en la mesa.",
       options: ["Because it happened last week", "It's how she feels about it", "Because there are many flowers"], answer: 1,
-      why: "Cover *me gusta que*: *haya flores* isn't reported, it's what she likes." },
+      why: "After *me gusta que* she is saying how she feels, so Spanish uses the subjunctive: *haya*." },
     { q: "Who gets home late?", es: "A mi mamá no le gusta que lleguemos tarde.",
       options: ["My mom does", "They do", "We do"], answer: 2,
       why: "*Lleguemos* ends in *-emos*: we do. *Le gusta* is my mom's feeling about it." },
@@ -4581,7 +4581,7 @@ window.SCRIPTS_B1 = {
       why: "*Les* asks several people; *abra* is the speaker, who wants to open it." },
     { q: "When did the film happen?", es: "¿Qué te pareció la película?",
       options: ["It's on tonight", "You're choosing one", "You already saw it"], answer: 2,
-      why: "*Pareció*, the past: the film is over, and she wants your verdict." },
+      why: "*Pareció*, the past: the film is over, and she wants your opinion." },
     { q: "What is being checked?", es: "¿Te parece bien que nos veamos a las ocho?",
       options: ["Where you live", "That eight works for you", "Whether you've had dinner yet"], answer: 1,
       why: "*¿Te parece bien que...?* checks a plan: meeting at eight." }
@@ -5182,7 +5182,7 @@ window.SCRIPTS_B1 = {
       why: "*Nunca había visto*: up to that moment in the past, never." },
     { q: "When did he make the mistake?", es: "Se dio cuenta de que había cometido un error.",
       options: ["After he noticed it", "Before he noticed", "While he was asleep"], answer: 1,
-      why: "*Había cometido* steps back: the mistake came before the realising." },
+      why: "*Había cometido* is the earlier past: the mistake came before the realising." },
     { q: "Had they eaten when he called?", es: "Ya habíamos cenado cuando llamó.",
       options: ["No, not yet", "They ate together", "Yes, already"], answer: 2,
       why: "*Ya habíamos cenado*: dinner was over before the call." }
@@ -5245,7 +5245,7 @@ window.SCRIPTS_B1 = {
       why: "*De pronto* and the plain past *oí*: something breaks the calm." },
     { q: "What were her own words?", es: "Me dijo que estaba de vacaciones.",
       options: ["I'm on holiday", "I was on holiday", "I'll be on holiday"], answer: 0,
-      why: "She said *estoy de vacaciones*; told from the past, it steps back to *estaba*." },
+      why: "She said *estoy de vacaciones*; reported in the past, it becomes *estaba*." },
     { q: "What had happened to him?", es: "Me contó que había perdido el vuelo.",
       options: ["He'll miss it tomorrow", "He missed it earlier", "He's on the plane"], answer: 1,
       why: "*Había perdido*: the missing came before he told me about it." },
@@ -5835,7 +5835,7 @@ window.SCRIPTS_B1 = {
   readAndPick: [
     { q: "What does *ajá* add?", es: "Ajá, sí, sigue.",
       options: ["Just that you're listening", "A strong opinion of her own", "A polite correction"], answer: 0,
-      why: "*Ajá* carries no view of its own, so it never takes the floor." },
+      why: "*Ajá* only shows you are listening: it gives no opinion and does not interrupt." },
     { q: "How does she mean *¿En serio?* here?", es: "¿En serio? ¿Y qué pasó después?",
       options: ["She doesn't believe a word", "She wants to hear more", "She's bored"], answer: 1,
       why: "Followed by *¿Y qué pasó después?*, it's interest, not doubt." },
@@ -6102,7 +6102,7 @@ window.SCRIPTS_B1 = {
       why: "*Que yo sepa*: as far as he knows, with room to be wrong." },
     { q: "What didn't she know?", es: "No sabía que tus papás vivían en Pereira.",
       options: ["Who your parents are", "That your parents had left", "Where your parents live"], answer: 2,
-      why: "*No sabía que* and the ordinary *vivían*: the fact is true, she just didn't know." },
+      why: "After *no sabía que* the fact is true, so the ordinary form, *vivían*: she just didn't know." },
     { q: "Where did the news come from?", es: "Me dijeron que el jefe nuevo es de Cali.",
       options: ["Someone told her", "She read it somewhere", "She's only guessing"], answer: 0,
       why: "*Me dijeron que*: somebody told her, and she passes it on as it is." },
@@ -7302,7 +7302,7 @@ window.SCRIPTS_B1 = {
       why: "*Que era de mi abuelo*: it belonged to her grandfather." },
     { q: "Which word links to a place?", es: "Es el parque donde aprendí a montar en bicicleta.",
       options: ["quien", "donde", "cual"], answer: 1,
-      why: "*Donde* hangs the detail on *el parque*." },
+      why: "*Donde* adds a detail about *el parque*." },
     { q: "What does *lo que* sum up?", es: "Lo que más me gusta de ella es su risa.",
       options: ["Her laugh, the best thing", "Her house and garden", "Her job at the bank"], answer: 0,
       why: "*Lo que más me gusta*: the thing I like most, her laugh." }
@@ -8989,7 +8989,7 @@ window.SCRIPTS_B1 = {
       why: "*Es cierto que* grants the objection; *sin embargo* answers it." },
     { q: "Why *sea* here?", es: "No creo que prohibirlo sea la solución.",
       options: ["The doubt before it asks for it", "It's a past event", "It's a question to the reader"], answer: 0,
-      why: "*No creo que* holds the idea up: the subjunctive, *sea*." },
+      why: "After *no creo que* you are not stating a fact, so Spanish uses the subjunctive: *sea*." },
     { q: "What should the close avoid?", es: "En definitiva, no creo que el problema sea la tecnología.",
       options: ["Repeating the view", "A new argument", "A full stop"], answer: 1,
       why: "The close restates and says what follows. New ideas belong in the middle." },
@@ -9190,10 +9190,10 @@ window.SCRIPTS_B1 = {
       why: "*Habría ido* is what would have been; *pero estaba enferma* says why it wasn't." },
     { q: "Did they arrive on time?", es: "Sin el trancón, habríamos llegado a tiempo.",
       options: ["No, they got there late", "Yes, right on time", "They didn't go"], answer: 0,
-      why: "*Sin el trancón* imagines it away: in fact there was traffic, so they were late." },
+      why: "*Sin el trancón* imagines no traffic: in fact there was traffic, so they were late." },
     { q: "What does *había llegado* mean here?", es: "Ya había llegado cuando llamaste.",
       options: ["Would have arrived", "Will have arrived", "Had arrived"], answer: 2,
-      why: "*Había* is had, the step back in a story. *Habría* is would have." },
+      why: "*Había* is had, for what came earlier in a story. *Habría* is would have." },
     { q: "What is she saying?", es: "Me habrías podido avisar.",
       options: ["You told me too late", "You could have told me", "I'll tell you next time"], answer: 1,
       why: "*Habrías podido*: you could have, a soft reproach for something you didn't do." },
@@ -9844,20 +9844,20 @@ window.SCRIPTS_B1 = {
     { es: "Es una pena que no puedas venir el sábado.", en: "It's a shame you can't come on Saturday." },
     { es: "Es verdad que el trancón está terrible hoy.", en: "It's true the traffic is terrible today." }
   ],
-  rule: "*Ser* can work with nobody in front of it. For the hour and the light: *es tarde*, *es temprano*, *es de noche*, *es de día*. There is nothing to find before *es*: it is just the time.\nAdd *que* and a whole idea, and *es* passes a verdict on it. A verdict takes the subjunctive, even when the fact is true: *Es una pena que no vengan.* *Es normal que estés cansado.* *Es mejor que salgamos ya.*\nA fact you vouch for keeps the ordinary form: *Es verdad que no vienen.* *Es cierto que está lloviendo.* *Es obvio que miente.*\nWith no person in it, no *que*: *Es mejor salir ya.*",
+  rule: "*Ser* can work with nobody in front of it. For the hour and the light: *es tarde*, *es temprano*, *es de noche*, *es de día*. There is nothing to find before *es*: it is just the time.\nAdd *que* and a whole idea, and *es* passes a verdict on it. A verdict takes the subjunctive, even when the fact is true: *Es una pena que no vengan.* *Es normal que estés cansado.* *Es mejor que salgamos ya.*\nA fact you state as true keeps the ordinary form: *Es verdad que no vienen.* *Es cierto que está lloviendo.* *Es obvio que miente.*\nWith no person in it, no *que*: *Es mejor salir ya.*",
   readAndPick: [
     { q: "Who or what is late here?", es: "Ya es tarde, me voy a dormir.",
       options: ["The person who is speaking", "Nobody, it's the hour", "The last bus home"], answer: 1,
       why: "*Es tarde* says what time it is. Nothing sits in front of *es*." },
     { q: "Is she sure they aren't coming?", es: "Es verdad que no vienen.",
-      options: ["No, she's only guessing", "Yes, she vouches for it", "No, she doubts it a lot"], answer: 1,
-      why: "*Es verdad que* vouches for the fact, so *vienen* keeps the ordinary form." },
+      options: ["No, she's only guessing", "Yes, she says it's true", "No, she doubts it a lot"], answer: 1,
+      why: "*Es verdad que* states a fact, so *vienen* keeps the ordinary form." },
     { q: "Why *vengan* and not *vienen*?", es: "Es una pena que no vengan.",
       options: ["It's a verdict on the news", "They might still come later on", "It happened last week"], answer: 0,
-      why: "*Es una pena que* judges the news, and a verdict takes the subjunctive even when it's true." },
+      why: "*Es una pena que* says how you feel about the news, and that takes the subjunctive even when it's true." },
     { q: "What is she saying?", es: "Es mejor que salgamos antes de las seis.",
       options: ["We always leave at six on the dot", "We'd better leave before six", "Six o'clock is too early"], answer: 1,
-      why: "*Es mejor que* plus *salgamos*: her verdict on a plan for all of you." },
+      why: "*Es mejor que* judges a plan for all of you, so the subjunctive: *salgamos*." },
     { q: "What does *es de día* tell you?", es: "Todavía es de día, aprovechemos.",
       options: ["It's a weekday", "It's somebody's birthday", "There's still daylight"], answer: 2,
       why: "*Es de día*: it's still light out. *Es de noche* is when it's dark." }
@@ -9884,11 +9884,11 @@ window.SCRIPTS_B1 = {
     { es: "Es una lástima, de verdad.", en: "It's a real shame, honestly.", when: "answering bad news, with no que" }
   ],
   personal: {
-    prompt: "Write two lines about your week: one verdict with *Es una pena que*, *Es normal que* or *Es mejor que*, and one fact you vouch for with *Es verdad que*.",
+    prompt: "Write two lines about your week: one verdict with *Es una pena que*, *Es normal que* or *Es mejor que*, and one fact you state with *Es verdad que*.",
     constraints: [
       { type: "regex", pattern: "es (una pena|una lástima|normal|mejor|importante|raro|lógico|apenas normal) que", label: "a verdict: *es una pena que*" },
       { type: "anyVerbInTense", tense: "presubj", label: "the subjunctive after the verdict: *que no pueda*" },
-      { type: "containsAny", words: ["es verdad que", "es cierto que", "es obvio que", "es claro que", "está claro que"], label: "a fact you vouch for: *es verdad que*" }
+      { type: "containsAny", words: ["es verdad que", "es cierto que", "es obvio que", "es claro que", "está claro que"], label: "a fact stated as true: *es verdad que*" }
     ],
     model: "Es una pena que mi hermano no pueda venir a Bogotá este mes. Pero es verdad que tiene mucho trabajo."
   },
@@ -10390,7 +10390,7 @@ window.SCRIPTS_B1 = {
       why: "The dictionary form on a sign speaks to everyone at once." },
     { q: "Who was walking?", es: "Caminando por la Séptima, vi a mi profesor.",
       options: ["The teacher", "Both of them together", "The speaker"], answer: 2,
-      why: "The *-ando* form leans on the one who saw: the speaker was walking." },
+      why: "The *-ando* form goes with the one who saw: the speaker was walking." },
     { q: "When did they go for coffee?", es: "Terminada la caminata, nos tomamos un tinto.",
       options: ["Before the walk", "Halfway through the walk", "Once the walk was over"], answer: 2,
       why: "*Terminada la caminata*: the walk was already done." },

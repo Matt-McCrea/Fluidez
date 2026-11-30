@@ -32,7 +32,8 @@ const lines = [];
 let nSent = 0, flaggedSent = 0; const byRule = {}; const examples = {};
 function ruleOf(msg) {
   if (/starts with ¿|starts with ¡/.test(msg)) return 'opening mark';
-  if (/accent or a tilde/.test(msg)) return 'accent';
+  if (/accent or a tilde|accent on|needs its accent/.test(msg)) return 'accent';
+  if (/looks like English/.test(msg)) return 'english';
   if (/spelled right/.test(msg)) return 'spelling';
   if (/Two articles/.test(msg)) return 'double article';
   if (/joins into/.test(msg)) return 'del/al';
@@ -76,6 +77,8 @@ const SEEDED = [
   ['Estoy muy mucho cansado.', 'muy mucho'], ['Él cocina más mejor que yo.', 'muy mucho'],
   ['Mañana voy a la camara con mi hermano.', 'accent'], ['Tambien quiero un café.', 'accent'], ['Hablo ingles y espanol.', 'accent'], ['El telefono no funciona.', 'accent'], ['La musica es muy alta.', 'accent'],
   ['Necesito un lapiz y un papel.', 'accent'], ['Mi cumpleanos es en mayo.', 'accent'], ['Quiero un cafe con leche.', 'accent'], ['Es un problema dificil.', 'accent'], ['Mañana viajo al aeropuerto en autobus.', 'accent'],
+  ['Ayer dijé la verdad.', 'accent'], ['Yo fuí al mercado.', 'accent'], ['Hicé la tarea.', 'accent'], ['Tu me pidió un favor.', 'pronoun+verb'], ['Yo le dijo la verdad.', 'pronoun+verb'], ['Quiero una cafe.', 'accent'],
+  ['Vivo en Medellin.', 'accent'], ['Viajo a Bogota mañana.', 'accent'], ['She is nice y simpática.', 'english'],
   ['Quiero ablar con usted.', 'spelling'], ['Mi ermano vive en Cali.', 'spelling'], ['Me gusta la comida mexicnao.', 'spelling'], ['Voy a travajar toda la semana.', 'spelling'],
 ];
 let hits = 0; const misses = [];
@@ -88,7 +91,7 @@ ok(hits >= 50, 'seeded errors flagged: ' + hits);
 /* ---- clean sentences must stay quiet ---- */
 const CLEAN = ['¿Cómo estás? Muy bien, gracias.', 'Yo tengo un perro grande y él tiene un gato.', 'Tú y yo somos amigos.', 'El agua fría está en la mesa.', 'Quiero que vengas mañana.', 'Me gustan los gatos y los perros.',
   'Me gusta el café.', 'Es importante que estudies todos los días.', 'Ella es profesora y está muy cansada.', 'Vale: ¿Y mi tinto?', '¡Qué bonito!', 'Mi hermano Carlos vive en El Salvador.', 'Voy al parque con la profesora Gómez.',
-  'La casa de campo es grande.', 'Ojalá que llueva mañana.', 'No creo que tenga tiempo.', 'Hablamos mañana, ¿vale?', 'El señor Ruiz está en casa.'];
+  'La casa de campo es grande.', 'Ojalá que llueva mañana.', 'No creo que tenga tiempo.', 'Hablamos mañana, ¿vale?', 'El señor Ruiz está en casa.', 'Yo le dije que sí.', 'Tú me pediste un favor.', 'Tu madre me llamó.', 'Quiero un café.', 'Vivo en Medellín y viajo a Bogotá.', 'Ayer dije la verdad y fui al mercado.'];
 CLEAN.forEach(t => { const f = window.EsProof.proof(t); ok(!f.length, 'false flag on clean text "' + t + '": ' + JSON.stringify(f)); });
 
 /* ---- lang.js ---- */

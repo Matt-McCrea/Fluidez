@@ -93,7 +93,7 @@ window.SCRIPTS_B2 = {
       why: "*¡En absoluto!* alone means not at all, and *no pienso firmar* is I've no intention of signing." },
     { q: "What is Pedro doing?", es: "Puede que tengan razón, pero sin ascensor la gente mayor no puede salir.",
       options: ["Giving ground first, then pushing back", "Agreeing with every word they said", "Changing the subject to the stairs"], answer: 0,
-      why: "*Puede que tengan razón* gives ground first; the *pero* brings his own reason." },
+      why: "*Puede que tengan razón* accepts their point first; the *pero* brings his own reason." },
     { q: "Who is this aimed at?", es: "Estás muy equivocado si piensas que voy a pagar más.",
       options: ["The idea only", "The other person", "Nobody in particular"], answer: 1,
       why: "*Estás equivocado* tells the person they are wrong. *No estoy de acuerdo* would aim at the idea." }
@@ -227,7 +227,7 @@ window.SCRIPTS_B2 = {
       why: "*Uno* turns your own case into anyone's, so nobody can say you are complaining." },
     { q: "Why *quería* and not *quiero*?", es: "Quería pedirte un favor.",
       options: ["He no longer wants it", "It happened before", "It sounds softer and gentler"], answer: 2,
-      why: "The step back in time softens the request. He still wants the favour now." },
+      why: "The past form softens the request. He still wants the favour now." },
     { q: "What is she really asking?", es: "Le agradecería que no volviera a llegar tarde.",
       options: ["Not to be late ever again", "To thank her later on", "To come back tomorrow"], answer: 0,
       why: "*Le agradecería que* wraps an order in thanks given in advance. It is still an order." },
@@ -287,7 +287,7 @@ window.SCRIPTS_B2 = {
   readAndPick: [
     { q: "Does Andrés believe the rumour?", es: "Ya. A mí me dijeron lo mismo el año pasado.",
       options: ["Yes, completely", "Not really, doubtful", "He spread it"], answer: 1,
-      why: "A bare *Ya* and a deflating line: he heard the claim and does not buy it." },
+      why: "A bare *Ya* and a dry comment: he heard it and does not believe it." },
     { q: "Who did the locking?", es: "Estoy segura de haber cerrado la puerta con llave.",
       options: ["She did, herself", "Someone else did", "Nobody, it's open"], answer: 0,
       why: "*Segura de haber cerrado*: the same person is sure and acted, so no *que*, just *haber cerrado*." },
@@ -299,10 +299,10 @@ window.SCRIPTS_B2 = {
       why: "*Tengo la impresión de que* disclaims proof: it is a hunch." },
     { q: "Is she agreeing with him?", es: "Si tú lo dices.",
       options: ["Yes, fully", "She's asking", "Not really"], answer: 2,
-      why: "*Si tú lo dices* hands the claim back without signing it. It is doubt, kept polite." },
+      why: "*Si tú lo dices* neither agrees nor disagrees. It is polite doubt." },
     { q: "Why *oyeran* and not *oyeron*?", es: "No estoy del todo seguro de que oyeran el timbre.",
       options: ["He isn't sure it happened", "It happened very long ago", "Many people heard it"], answer: 0,
-      why: "Not sure holds the idea up, so the past takes the subjunctive: *oyeran*." }
+      why: "He isn't sure, so he is not stating a fact, and Spanish uses the past subjunctive: *oyeran*." }
   ],
   yourTurn: [
     { en: "I'm absolutely sure it's true. (a woman speaking)", es: "Estoy absolutamente segura de que es verdad.", accept: ["Estoy [absolutamente|totalmente|completamente] segura de que es [verdad|cierto]."] },
@@ -366,7 +366,7 @@ window.SCRIPTS_B2 = {
       why: "With a present verb, *de pronto* is maybe. Suddenly needs a past: *de pronto se fue*." },
     { q: "Is the flight cancelled?", es: "Existe la posibilidad de que cancelen el vuelo.",
       options: ["It might be", "Yes, it already is", "No, never"], answer: 0,
-      why: "*Existe la posibilidad de que* holds it up as possible, so the subjunctive *cancelen*." },
+      why: "After *existe la posibilidad de que* it is only possible, not a fact, so the subjunctive: *cancelen*." },
     { q: "What is she convinced of?", es: "Está convencida de ganar el concurso.",
       options: ["That her friend will win", "That she will win the contest", "That it is a fair contest"], answer: 1,
       why: "*Convencida de ganar*: the dictionary form means the same person is convinced and wins." }
@@ -687,10 +687,10 @@ window.SCRIPTS_B2 = {
   readAndPick: [
     { q: "What is the writer doing with *es cierto que*?", es: "Es cierto que muchos llegan tarde, pero el aire mejora.",
       options: ["Admitting a point first", "Agreeing with everything", "Ending the whole letter"], answer: 0,
-      why: "*Es cierto que* grants the other side's point; the *pero* turns it." },
+      why: "*Es cierto que* accepts the other side's point; the *pero* answers it." },
     { q: "What does *de hecho* add?", es: "De hecho, ese día hay menos accidentes.",
       options: ["A doubt", "A piece of proof", "A change of topic"], answer: 1,
-      why: "*De hecho* backs the claim up with something real: in fact." },
+      why: "*De hecho* supports what she said with something real: in fact." },
     { q: "What does *actualmente* mean?", es: "Actualmente, la ciudad tiene más de quinientos kilómetros de ciclorrutas.",
       options: ["Actually", "Officially", "Nowadays"], answer: 2,
       why: "*Actualmente* is nowadays. For actually, say *de hecho* or *en realidad*." },
@@ -820,7 +820,7 @@ window.SCRIPTS_B2 = {
   readAndPick: [
     { q: "Is anything being given up here?", es: "Juan quiere ir en bus, mientras que yo prefiero alquilar un carro.",
       options: ["Yes, she gives way", "No, it's a contrast", "Yes, Juan gives way to her"], answer: 1,
-      why: "*Mientras que* only sets two things side by side. It grants nothing." },
+      why: "*Mientras que* only sets two things side by side. It accepts no objection." },
     { q: "Which day is the house free?", es: "El sábado, mejor dicho, el domingo, está libre la casa.",
       options: ["Sunday, correcting Saturday", "Saturday", "Both Saturday and Sunday"], answer: 0,
       why: "*Mejor dicho* corrects what came just before: Sunday, not Saturday." },
@@ -896,7 +896,7 @@ window.SCRIPTS_B2 = {
       why: "At the front, *inteligentemente* judges the choice she made, not her in general." },
     { q: "How did he speak?", es: "Tomás habló sinceramente con su jefe.",
       options: ["Honestly, directly", "Very briefly", "Quite angrily"], answer: 0,
-      why: "After the verb, *sinceramente* says how he spoke. At the front, it would be the speaker's verdict." },
+      why: "After the verb, *sinceramente* says how he spoke. At the front, it would be the speaker's opinion." },
     { q: "How does she feel about the flight?", es: "Lamentablemente, el vuelo se canceló.",
       options: ["Sorry about it", "Glad about it", "She doesn't care"], answer: 0,
       why: "*Lamentablemente* is the speaker's regret about the whole fact." }
@@ -1210,17 +1210,17 @@ window.SCRIPTS_B2 = {
     { es: "Te recomiendo que hables con un abogado antes de firmar cualquier documento con esa empresa.", en: "I recommend that you talk to a lawyer before signing any document with that company." },
     { es: "No vi que estuviera enojada; si no, le habría preguntado qué le pasaba.", en: "I saw no sign that she was angry; otherwise, I would have asked her what was wrong." }
   ],
-  rule: "The verb in front decides the verb after *que*.\nPassing on a fact keeps the ordinary form: *Me dijo que era leve.* *Resulta que tenía lo mismo.*\nPushing someone to act takes the subjunctive: *Te recomiendo que descanses.* *Me pidió que no fuera.* After a past verb, the *-ra* form.\n*Decir*, *advertir*, *recordar* and *insistir en* do both: *Me dijo que era leve*, a fact; *Me dijo que tomara agua*, an instruction.\nAfter *no dije*, *no vi* or *no oí*, the subjunctive means nobody vouches for it: *No dije que fuera grave.* Keep the ordinary form if it was true and someone missed it.\n*Falta que* and *basta con que* take the subjunctive: *Basta con que lo intentes.*",
+  rule: "The verb in front decides the verb after *que*.\nPassing on a fact keeps the ordinary form: *Me dijo que era leve.* *Resulta que tenía lo mismo.*\nPushing someone to act takes the subjunctive: *Te recomiendo que descanses.* *Me pidió que no fuera.* After a past verb, the *-ra* form.\n*Decir*, *advertir*, *recordar* and *insistir en* do both: *Me dijo que era leve*, a fact; *Me dijo que tomara agua*, an instruction.\nAfter *no dije*, *no vi* or *no oí*, the subjunctive means you are not stating it as a fact: *No dije que fuera grave.* Keep the ordinary form if it was true and someone missed it.\n*Falta que* and *basta con que* take the subjunctive: *Basta con que lo intentes.*",
   readAndPick: [
     { q: "Was this a fact or an instruction?", es: "La doctora me dijo que tomara mucha agua.",
       options: ["A fact about her", "An instruction", "A question to her"], answer: 1,
-      why: "*Tomara* is the subjunctive: *dijo que* pushes her to act, it does not report a fact." },
+      why: "*Tomara* is the subjunctive: here *dijo que* gives an instruction, it does not report a fact." },
     { q: "Was it dangerous?", es: "Me advirtió que era peligroso.",
       options: ["Yes, he said so", "He told me not to go", "He didn't know"], answer: 0,
-      why: "The ordinary *era* passes on a fact: it was dangerous." },
+      why: "The ordinary form, *era*, passes on a fact: it was dangerous." },
     { q: "Did the doctor say it was serious?", es: "No dijo que fuera grave.",
       options: ["Yes, but quietly", "She said it twice", "No, she never did"], answer: 2,
-      why: "With *no dijo*, the subjunctive *fuera* means nobody claimed it." },
+      why: "With *no dijo*, the subjunctive *fuera* means nobody said it was true." },
     { q: "Who will rest?", es: "Te recomiendo que descanses más.",
       options: ["I will", "You will", "She will"], answer: 1,
       why: "*Descanses* ends in *-s*: you. The advice is about the other person's action." },
@@ -1229,7 +1229,7 @@ window.SCRIPTS_B2 = {
       why: "*Basta con que* takes the subjunctive: trying is all it takes." },
     { q: "What does *resulta que* bring in?", es: "Resulta que tu tía tenía lo mismo.",
       options: ["A fact that turned up", "A hope for the future", "A polite instruction"], answer: 0,
-      why: "*Resulta que* brings in a fact, so the ordinary *tenía*." }
+      why: "*Resulta que* brings in a fact, so the ordinary form: *tenía*." }
   ],
   yourTurn: [
     { en: "He warned me not to go.", es: "Me advirtió que no fuera.", accept: [] },
@@ -2032,7 +2032,7 @@ window.SCRIPTS_B2 = {
   readAndPick: [
     { q: "How angry is Sofía?", es: "Me molesta un poco el ruido, pero bueno.",
       options: ["Furious about it", "Mildly bothered", "Truly outraged"], answer: 1,
-      why: "*Me molesta un poco* is the bottom rung, and *pero bueno* lets it go." },
+      why: "*Me molesta un poco* is the mildest way, and *pero bueno* lets it go." },
     { q: "What has Marta reached?", es: "Estoy harta de que nadie haga nada. ¡No aguanto más!",
       options: ["The end of her patience", "A deal with the neighbours", "A mild annoyance"], answer: 0,
       why: "*Harta de que* and *no aguanto más*: her patience has run out." },
@@ -2394,7 +2394,7 @@ window.SCRIPTS_B2 = {
       why: "*Vas a encontrar* looks ahead; *ya pasó* would close something already over." },
     { q: "Why does he name the fear?", es: "No tengas miedo de buscar en otra ciudad.",
       options: ["To scare her a little more", "To make the push land", "To blame her"], answer: 1,
-      why: "Naming the fear, *miedo de buscar*, lands better than a bare *tú puedes*." },
+      why: "Naming the fear, *miedo de buscar*, helps more than *tú puedes* alone." },
     { q: "Who is this said to?", es: "No se preocupe, todo se va a arreglar.",
       options: ["A close friend of yours", "Someone you call usted", "Your little brother"], answer: 1,
       why: "*No se preocupe* is the *usted* form; to a friend, *no te preocupes*." },
@@ -3612,7 +3612,7 @@ window.SCRIPTS_B2 = {
 "dc-cita-b2": {
   source: "merged",
   hook: {
-    line: "Sofía has just spoken to her landlord, and her mother wants the whole conversation. Sofía passes on what he said, what he asked, a message for her mother, and a rumour she can't vouch for.",
+    line: "Sofía has just spoken to her landlord, and her mother wants the whole conversation. Sofía passes on what he said, what he asked, a message for her mother, and a rumour she is not sure of.",
     es: "Mamá: ¿Qué te dijo el dueño del apartamento?\nSofía: Que el arriendo sube en enero.\nSofía: Me dijo que ya había hablado con los otros inquilinos y que al día siguiente me mandaría el contrato.\nSofía: Y me preguntó si pensaba quedarme otro año.\nSofía: Ah, y dice que si le puedes devolver el taladro.\nSofía: Por lo visto, piensa vender el edificio, según dicen los vecinos.",
     en: "Mom: What did the landlord say to you?\nSofía: That the rent goes up in January.\nSofía: He told me he had already spoken to the other tenants and that he'd send me the contract the next day.\nSofía: And he asked me if I was planning to stay another year.\nSofía: Oh, and he's asking whether you can give him back the drill.\nSofía: Apparently, he's planning to sell the building, or so the neighbours say."
   },
@@ -3707,7 +3707,7 @@ window.SCRIPTS_B2 = {
       why: "*Negar que* rejects the idea, so the verb after it takes the subjunctive: *fuera*." },
     { q: "What does *propuso* bring?", es: "La administradora propuso cambiar la empresa de vigilancia.",
       options: ["A complaint", "A threat to leave the building", "A concrete plan"], answer: 2,
-      why: "*Proponer* puts a concrete plan on the table; *sugerir* is gentler." },
+      why: "*Proponer* offers a concrete plan; *sugerir* is gentler." },
     { q: "What does the report do with three problems?", es: "El informe destaca tres problemas principales.",
       options: ["Hides them", "Highlights them as the main ones", "Solves them all at once"], answer: 1,
       why: "*Destacar* makes them stand out, the way a text points at what matters." }
@@ -3772,10 +3772,10 @@ window.SCRIPTS_B2 = {
       why: "The future perfect guesses about the past: he must have overslept." },
     { q: "Did she say something to him?", es: "Pensaba decirle algo, pero al final me quedé callada.",
       options: ["No, she kept quiet in the end", "Yes, she told him off", "She wrote to him"], answer: 0,
-      why: "*Pensaba* leaves the plan hanging; *me quedé callada* is what happened." },
+      why: "*Pensaba* says the plan did not happen; *me quedé callada* is what did." },
     { q: "What is she doing with *¿en qué íbamos?*", es: "Bueno, ¿en qué íbamos? Ah, sí, te estaba contando lo del regalo.",
       options: ["Ending the chat now", "Picking the story back up", "Asking for directions to the house"], answer: 1,
-      why: "The imperfect picks up a thread that was cut: where were we?" },
+      why: "The imperfect goes back to something that was interrupted: where were we?" },
     { q: "Where is he, probably?", es: "No contesta el teléfono; estará todavía en la reunión.",
       options: ["On his way home", "At the meeting tomorrow", "Probably still in the meeting"], answer: 2,
       why: "*Estará* guesses about now: he's probably still there." }
@@ -6518,7 +6518,7 @@ window.SCRIPTS_B2 = {
   readAndPick: [
     { q: "Can you bring wine if you want to?", es: "No hace falta que traigas nada.",
       options: ["No, it's forbidden", "Yes, it's just not needed", "Only a dessert"], answer: 1,
-      why: "*No hace falta* lifts the duty and leaves the door open; it bans nothing." },
+      why: "*No hace falta* says it isn't necessary; it does not forbid it." },
     { q: "What is Carolina doing here?", es: "No tienes por qué sentirte mal.",
       options: ["Reassuring you", "Telling you off for it", "Asking how you feel"], answer: 0,
       why: "*No tienes por qué* removes an obligation you feel, here a guilty one." },
@@ -6530,7 +6530,7 @@ window.SCRIPTS_B2 = {
       why: "With nobody named, the dictionary form follows; name the person and it becomes *que traigas*." },
     { q: "Where would you read this?", es: "No es imprescindible tener experiencia previa.",
       options: ["In a text to a friend", "On a café menu", "In a job advert"], answer: 2,
-      why: "*No es imprescindible* is the formal rung, at home in job ads and official notices." }
+      why: "*No es imprescindible* is the formal version, used in job ads and official notices." }
   ],
   yourTurn: [
     { en: "You don't need to bring anything. (to a friend)", es: "No hace falta que traigas nada.", accept: ["No tienes que traer nada.", "No es necesario que traigas nada."] },
@@ -7660,7 +7660,7 @@ window.SCRIPTS_B2 = {
       why: "*¿Cómo así que...?* is the Colombian what do you mean...?: surprise that asks for the reason." },
     { q: "What is Laura doing here?", es: "Lo sé, y entiendo perfectamente el problema que eso te crea.",
       options: ["Withdrawing the bad news entirely", "Promising to meet the date", "Showing she sees his side"], answer: 2,
-      why: "Naming the other person's problem keeps them talking; it concedes nothing about the date." },
+      why: "Naming the other person's problem keeps them talking; it does not give way on the date." },
     { q: "Who concedes what?", es: "Diez días no los tengo. ¿Y si quitáramos algo?",
       options: ["Andrés gives up nothing", "Andrés offers to cut the scope", "Laura drops her request"], answer: 1,
       why: "He can't give time, so he offers scope: *¿Y si quitáramos algo?* is his concession." },
@@ -7736,7 +7736,7 @@ window.SCRIPTS_B2 = {
       why: "The imperfect stops the action to describe: what the boy was doing, not what happened next." },
     { q: "Why does the story end this way?", es: "Al final todo salió bien: solo fue un susto.",
       options: ["It closes the arc for the reader", "It starts a second problem, a worse one", "It describes him"], answer: 0,
-      why: "A final situation tells the reader the arc is over; ending on the rescue would leave it hanging." }
+      why: "A final situation tells the reader the story is over; stopping at the rescue would leave it unfinished." }
   ],
   yourTurn: [
     { en: "As a girl, every December we went to the beach.", es: "De niña, todos los diciembres íbamos a la playa.", accept: ["Cuando era niña, todos los diciembres íbamos a la playa."] },
@@ -8199,7 +8199,7 @@ window.SCRIPTS_B2 = {
       why: "*Me suena* is partial recognition: familiar, but she can't place him." },
     { q: "What is Ana doing here?", es: "No recuerdo que llevara nada especial.",
       options: ["Agreeing about the dress", "Describing the dress", "Gently doubting her sister"], answer: 2,
-      why: "*No recuerdo que* + the subjunctive asserts nothing; it quietly disputes a claim." },
+      why: "*No recuerdo que* + the subjunctive states nothing as fact; it politely says it may not be true." },
     { q: "What did Ana forget?", es: "¿Te acordaste de traer las fotos del matrimonio? Uy, se me olvidaron.",
       options: ["To bring the photos along", "Her sister's name", "The wedding day itself, completely"], answer: 0,
       why: "*¿Te acordaste de* + the dictionary form asks about a task; *se me olvidaron* agrees with the photos." },
@@ -8735,7 +8735,7 @@ window.SCRIPTS_B2 = {
       why: "Rents went up, people left the centre: every version keeps those facts." },
     { q: "When has the formal version gone too far?", es: "Acaeció un incremento sustancial del canon arrendaticio, en detrimento de los moradores.",
       options: ["When it sounds pompous", "When it uses the impersonal *se*", "If it cites"], answer: 0,
-      why: "*Acaeció* and *canon arrendaticio* are a rung too high: formal is not the same as pompous." }
+      why: "*Acaeció* and *canon arrendaticio* are too formal: formal is not the same as pompous." }
   ],
   yourTurn: [
     { en: "It's just got impossible. (to a friend)", es: "Es que se puso imposible.", accept: ["Es que se volvió imposible."] },

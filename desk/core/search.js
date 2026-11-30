@@ -8,15 +8,26 @@
     if (!loaded) loaded = Promise.all(['search', 'grammar'].map(function (n) { return D.script('data/' + n + '.js' + (D.course().v ? '?v=' + D.course().v : '')).catch(function () {}); }));
     return loaded;
   }
-  function score(doc, q, toks) {
-    /* every word must be there as a whole word (the last may be unfinished); titles count most, then search words */
-    var t = ' ' + f(doc.t) + ' ', te = ' ' + f(doc.te) + ' ', kw = (doc.kw || []).map(f), body = ' ' + kw.join(' | ') + ' ' + f(doc.k) + ' ', s = 0;
-    var ok = toks.every(function (w, i) {
-      var last = i === toks.length - 1 && w.length > 2, a = function (h) { return h.indexOf(' ' + w + ' ') >= 0 ? 2 : last && h.indexOf(' ' + w) >= 0 ? 1 : 0; }, x = a(t) * 6 + a(te) * 4 + a(body) * 2; s += x; return x > 0;
+  function st(w) { return w.length > 3 ? w.replace(/ies$/, 'y').replace(/([^s])s$/, '$1') : w; }
+  function stems(x) { return ' ' + f(x).split(' ').map(st).join(' ') + ' '; }
+  var DF = null, DN = 1;
+  function prep(doc) { if (!doc._) doc._ = { t: stems(doc.t), te: stems(doc.te), b: ' ' + (doc.kw || []).map(function (k) { return stems(k).trim(); }).join(' | ') + ' ' + stems(doc.k).trim() + ' ', kw: (doc.kw || []).map(function (k) { return stems(k).trim(); }) }; return doc._; }
+  function weigh(docs) { DF = {}; DN = docs.length || 1; docs.forEach(function (d) { var p = prep(d), seen = {}; (p.t + p.te + p.b).split(' ').forEach(function (w) { if (w && !seen[w]) { seen[w] = 1; DF[w] = (DF[w] || 0) + 1; } }); }); }
+  function idf(w) { return DF && DF[w] ? Math.max(0.15, Math.log(DN / DF[w]) / 4) : 1; }
+  function score(doc, q, toks, loose) {
+    /* whole words in any order (the last may be unfinished); titles count most, then search words; rare words count more than common ones */
+    var p = prep(doc), qs = stems(q).trim(), s = 0, got = 0, all = 0, miss = 0, seen = {};
+    toks.forEach(function (w0, i) {
+      var w = st(w0); if (seen[w]) return; seen[w] = 1; var wt = idf(w), last = i === toks.length - 1 && w.length > 2;
+      function has(h) { return h.indexOf(' ' + w + ' ') >= 0 ? 2 : last && h.indexOf(' ' + w) >= 0 ? 1 : 0; }
+      var x = has(p.t) * 6 + has(p.te) * 4 + has(p.b) * 2; all += wt; if (x) { got += wt; s += x * wt; } else miss++;
     });
-    if (kw.indexOf(q) >= 0) s += 40; if (f(doc.t) === q || f(doc.te) === q) s += 40; else if (t.indexOf(' ' + q + ' ') >= 0) s += 14; else if (kw.some(function (k) { return (' ' + k + ' ').indexOf(' ' + q + ' ') >= 0; })) s += 12;
-    return ok || s >= 40 ? s : 0;
+    if (p.kw.indexOf(qs) >= 0) s += 40; if (p.t.trim() === qs || p.te.trim() === qs) s += 40; else if (p.t.indexOf(' ' + qs + ' ') >= 0) s += 14; else if (p.kw.some(function (k) { return (' ' + k + ' ').indexOf(' ' + qs + ' ') >= 0 || (k.split(' ').length > 2 && (' ' + qs + ' ').indexOf(' ' + k + ' ') >= 0); })) s += 18;
+    if (!miss || s >= 40) return s;
+    return loose && all && got / all >= 0.5 ? s : s >= 18 && loose ? s : 0;
   }
+  var IRR = { went: 'go', gone: 'go', was: 'be', were: 'be', been: 'be', had: 'have', did: 'do', done: 'do', said: 'say', made: 'make', took: 'take', taken: 'take', came: 'come', saw: 'see', seen: 'see', knew: 'know', known: 'know', got: 'get', gave: 'give', given: 'give', found: 'find', thought: 'think', told: 'tell', became: 'become', left: 'leave', felt: 'feel', put: 'put', brought: 'bring', began: 'begin', begun: 'begin', kept: 'keep', held: 'hold', wrote: 'write', written: 'write', stood: 'stand', heard: 'hear', meant: 'mean', met: 'meet', ran: 'run', paid: 'pay', sat: 'sit', spoke: 'speak', spoken: 'speak', lay: 'lie', led: 'lead', read: 'read', grew: 'grow', lost: 'lose', fell: 'fall', sent: 'send', built: 'build', understood: 'understand', drew: 'draw', broke: 'break', broken: 'break', spent: 'spend', rose: 'rise', drove: 'drive', bought: 'buy', wore: 'wear', chose: 'choose', chosen: 'choose', ate: 'eat', eaten: 'eat', drank: 'drink', slept: 'sleep', forgot: 'forget', forgotten: 'forget', sold: 'sell', taught: 'teach', caught: 'catch', flew: 'fly', won: 'win', woke: 'wake', sang: 'sing', swam: 'swim', threw: 'throw', hid: 'hide', rode: 'ride', stole: 'steal', lent: 'lend', hurt: 'hurt', cut: 'cut', shut: 'shut' };
+  function lemma(w) { if (IRR[w]) return IRR[w]; if (/ied$/.test(w)) return w.slice(0, -3) + 'y'; if (/[^aeiou]ed$/.test(w)) return w.replace(/([b-df-hj-np-tv-z])\1ed$/, '$1').replace(/ed$/, ''); if (/ing$/.test(w) && w.length > 5) return w.slice(0, -3); return w; }
   var ORDER = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
   function run(raw) {
     var q = f(raw), my = ++turn; if (!q) { close(); return; }
@@ -24,18 +35,20 @@
       if (my !== turn) return;
       var all = q.split(' '), toks = all.filter(function (w) { return !STOP[w]; }); if (!toks.length) toks = all;
       var groups = [], G = window.DESK_GRAMMAR, S = window.DESK_SEARCH, g = [], l = [];
-      if (G) G.groups.forEach(function (gr) { gr.pages.forEach(function (p) { var s = score({ t: p.title, te: p.te, kw: p.keywords, k: p.short }, q, toks); if (s) g.push({ s: s, label: p.title, sub: [p.te, p.short].filter(Boolean).join('. '), tag: p.level, go: '#/grammar/' + p.id }); }); });
-      (S && S.lessons || D.course().chapters.reduce(function (o, c) { return o.concat(c.lessons.map(function (x) { return { id: x.id, ch: c.id, t: x.title, te: x.te }; })); }, [])).forEach(function (d) {
-        var c = D.courseChapter(d.ch); if (!c) return; var s = score(d, q, toks); if (s) l.push({ s: s - (ORDER[c.band] || 0) * 1.5, label: d.t, sub: d.te, tag: c.band + ' ' + D.unitName(c), go: '#/ch/' + d.ch + '/lesson/' + encodeURIComponent(d.id) });
-      });
+      if (!run.docs) { run.gd = []; if (G) G.groups.forEach(function (gr) { gr.pages.forEach(function (p) { run.gd.push({ t: p.title, te: p.te, kw: p.keywords, k: p.short, p: p }); }); }); run.ld = (S && S.lessons || D.course().chapters.reduce(function (o, c) { return o.concat(c.lessons.map(function (x) { return { id: x.id, ch: c.id, t: x.title, te: x.te }; })); }, [])); run.docs = run.gd.concat(run.ld); weigh(run.docs); }
+      function gather(loose) {
+        if (!g.length) run.gd.forEach(function (d) { var p = d.p, s = score(d, q, toks, loose); if (s) g.push({ s: s, label: p.title, sub: [p.te, p.short].filter(Boolean).join('. '), tag: p.level, go: '#/grammar/' + p.id }); });
+        if (!l.length) run.ld.forEach(function (d) { var c = D.courseChapter(d.ch); if (!c) return; var s = score(d, q, toks, loose); if (s) l.push({ s: s - (ORDER[c.band] || 0) * 1.2, label: d.t, sub: d.te, tag: c.band + ' ' + D.unitName(c), go: '#/ch/' + d.ch + '/lesson/' + encodeURIComponent(d.id) }); });
+      }
+      gather(false); if (!g.length || !l.length) gather(true);
       function top(a, n) { return a.sort(function (x, y) { return y.s - x.s; }).slice(0, n); }
       groups.push(['Grammar', top(g, 5)]); groups.push(['Lessons', top(l, 6)]);
       var v = [], d = [];
       if (D.lang.conj) try { var seen = {}; [raw.trim()].concat(all.length > 1 ? all : []).forEach(function (w) { (D.lang.conj.find(w) || []).slice(0, 3).forEach(function (r) { if (w !== raw.trim() && !(r.form || f(r.inf) === f(w))) return; if (!seen[r.inf] && v.length < 3) { seen[r.inf] = 1; v.push({ label: r.inf, sub: r.en + (r.form ? '. ' + r.form : ''), go: '#/verbs/' + encodeURIComponent(r.inf) }); } }); }); } catch (e) {}
       groups.push(['Verbs: all the forms', v]);
-      Promise.resolve(D.lang.lookup(raw.trim())).catch(function () { return []; }).then(function (r) {
+      Promise.resolve(D.lang.lookup(raw.trim())).catch(function () { return []; }).then(function (r) { if (!(r || []).length && all.length === 1 && lemma(q) !== q) return D.lang.lookup('to ' + lemma(q)); return r; }).catch(function () { return []; }).then(function (r) {
         if (my !== turn) return; d = (r || []).slice(0, 6).map(function (e) { return { label: e.x, sub: [e.en, e.info].filter(Boolean).join('. '), card: e, tl: 1 }; });
-        var dict = ['Dictionary', d], verbs = groups[2], gram = groups[0], less = groups[1], isTerm = g[0] && g[0].s > 40, oneWord = all.length === 1 && d.length;
+        var dict = ['Dictionary', d], verbs = groups[2], gram = groups[0], less = groups[1], inTitle = g.some(function (h) { return (' ' + f(h.label) + ' ').indexOf(' ' + q + ' ') >= 0; }), exact = d[0] && (f(d[0].card.en).split(' ').join(' ') === q || f(String(d[0].card.en).split(/[;,(]/)[0]).replace(/^to /, '') === q.replace(/^to /, '') || f(d[0].label).replace(/^(el|la|los|las|un|una) /, '') === q), oneWord = (all.length === 1 || exact) && d.length, isTerm = inTitle;
         if (oneWord && !isTerm) { d.length = Math.min(d.length, 4); less[1] = less[1].slice(0, 3); draw([dict, verbs, gram, less], raw); }
         else draw([gram, less, verbs, dict], raw);
       });
@@ -46,8 +59,8 @@
     groups.forEach(function (g) {
       if (!g[1].length) return; box.appendChild(D.el('div', 'sgroup', g[0]));
       g[1].forEach(function (h) {
-        var b = D.el('button', 'shit'); b.type = 'button'; var tt = D.el('span', 'sl', h.label); if (h.tl) { tt.lang = D.lang.bcp; tt.className += ' tx'; } b.appendChild(tt); if (h.sub) b.appendChild(D.el('span', 'ss', h.sub)); if (h.tag) b.appendChild(D.el('span', 'st', h.tag));
-        b.addEventListener('mousedown', function (e) { e.preventDefault(); }); b.addEventListener('click', function () { pick(h); }); hits.push([b, h]); box.appendChild(b);
+        var b = D.el('button', 'shit'); b.type = 'button'; var sb = h.tl && D.sayBtn ? D.sayBtn(h.label) : null; if (sb) { sb.addEventListener('mousedown', function (e) { e.preventDefault(); }); } var tt = D.el('span', 'sl', h.label); if (h.tl) { tt.lang = D.lang.bcp; tt.className += ' tx'; } b.appendChild(tt); if (h.sub) b.appendChild(D.el('span', 'ss', h.sub)); if (h.tag) b.appendChild(D.el('span', 'st', h.tag));
+        b.addEventListener('mousedown', function (e) { e.preventDefault(); }); b.addEventListener('click', function () { pick(h); }); hits.push([b, h]); if (sb) { var rw = D.el('div', 'srow'); rw.appendChild(sb); rw.appendChild(b); box.appendChild(rw); } else box.appendChild(b);
       });
     });
     if (!hits.length) { box.appendChild(D.el('p', 'muted', 'Nothing found for "' + raw + '". Try fewer words, or the English name of the thing.')); var a = D.el('a', null, 'See the grammar contents'); a.href = '#/grammar'; a.addEventListener('click', close); box.appendChild(a); }

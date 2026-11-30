@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var D = window.Desk;
-  var node, results, rulesBox, notesBox, notesTa, notesStatus, tabBtn, closeBtn, curRef = '', seq = 0, saveTimer = 0, pending = null;
+  var node, titleEl, results, rulesBox, notesBox, notesTa, notesStatus, tabBtn, closeBtn, curRef = '', seq = 0, saveTimer = 0, pending = null;
 
   function narrow() { return window.matchMedia && window.matchMedia('(max-width:1180px)').matches; }
   function open(on) { if (!node) return; node.classList.toggle('open', on !== false); }
@@ -14,9 +14,10 @@
   function savedWord(x) { return D.get('words', []).some(function (w) { return w.x === x; }); }
   function drawResults(q, list) {
     D.clear(results);
-    if (!list || !list.length) { results.appendChild(D.el('p', 'muted small', 'Nothing found for "' + q + '".')); return; }
-    list.slice(0, 12).forEach(drawCard);
+    if (!list || !list.length) { results.appendChild(D.el('p', 'muted small', 'Nothing found for "' + q + '".')); syncTitle(); return; }
+    list.slice(0, 12).forEach(drawCard); syncTitle();
   }
+  function syncTitle() { if (titleEl) titleEl.hidden = !(results && results.firstChild) && !(rulesBox && rulesBox.firstChild); }
   function drawCard(r) {
     {
       var e = D.el('div', 'entry'), h = D.el('div', 'row');
@@ -37,13 +38,15 @@
         sv.textContent = 'Saved'; sv.disabled = true; D.toast('Saved to My work.');
       });
       if (savedWord(r.x)) sv.disabled = true;
-      var act = D.el('div', 'row'); act.style.marginTop = '6px'; act.appendChild(sv); e.appendChild(act);
+      var act = D.el('div', 'row'); act.style.marginTop = '6px'; act.appendChild(sv);
+      act.appendChild(D.btn('Close', 'btn small ghost', function () { seq++; D.clear(results); syncTitle(); if (narrow() && !rulesBox.firstChild) open(false); }));
+      e.appendChild(act);
       results.appendChild(e);
     }
   }
   function lookup(q) {
     q = String(q || '').trim(); var my = ++seq;
-    if (!q) { D.clear(results); return; }
+    if (!q) { D.clear(results); syncTitle(); return; }
     var r; try { r = D.lang.lookup ? D.lang.lookup(q) : []; } catch (e) { r = []; }
     Promise.resolve(r).then(function (list) { if (my === seq) drawResults(q, list); }, function () { if (my === seq) { D.clear(results); results.appendChild(D.el('p', 'muted small', 'The look-up could not run just now.')); } });
   }
@@ -71,7 +74,7 @@
 
   D.dock.mount = function (n) {
     node = n; D.clear(node);
-    var top = D.el('div', 'row between'); top.appendChild(D.el('b', null, 'Word, rules and notes'));
+    var top = D.el('div', 'row between'); titleEl = D.el('b', null, 'Word, rules and notes'); titleEl.hidden = true; top.appendChild(titleEl);
     closeBtn = D.btn('Close', 'btn small ghost', function () { open(false); }); top.appendChild(closeBtn); node.appendChild(top);
     results = D.el('div'); results.setAttribute('aria-live', 'polite'); node.appendChild(results);
     rulesBox = D.el('div'); node.appendChild(rulesBox);
@@ -82,13 +85,13 @@
     window.addEventListener('resize', fit); fit(); drawNotes();
   };
   D.dock.focus = function () { if (window.Desk && Desk.search && Desk.search.focus) Desk.search.focus(); };
-  D.dock.card = function (entry) { if (!results || !entry) return; document.body.classList.remove('nodock'); if (narrow()) open(true); D.clear(results); drawCard(entry); };
+  D.dock.card = function (entry) { if (!results || !entry) return; document.body.classList.remove('nodock'); if (narrow()) open(true); D.clear(results); drawCard(entry); syncTitle(); };
   D.dock.show = function (q) { if (!results) return; document.body.classList.remove('nodock'); if (narrow()) open(true); lookup(q); };
   D.dock.rules = function (list) {
-    if (!rulesBox) return; D.clear(rulesBox); if (!list || !list.length) return;
+    if (!rulesBox) return; D.clear(rulesBox); if (!list || !list.length) { syncTitle(); return; }
     rulesBox.appendChild(D.el('h3', null, 'Rules for this page'));
-    var ul = D.el('ul', 'rules'); list.forEach(function (r) { ul.appendChild(D.html('li', null, clean(r))); }); rulesBox.appendChild(ul);
+    var ul = D.el('ul', 'rules'); list.forEach(function (r) { ul.appendChild(D.html('li', null, clean(r))); }); rulesBox.appendChild(ul); syncTitle();
   };
   D.dock.flush = flush;
-  D.dock.ref = function (r) { flush(); curRef = r || 'home'; if (notesBox) drawNotes(); };
+  D.dock.ref = function (r) { flush(); if (r && r !== curRef && results) { seq++; D.clear(results); syncTitle(); } curRef = r || 'home'; if (notesBox) drawNotes(); };
 })();
