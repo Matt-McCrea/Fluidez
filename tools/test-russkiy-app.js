@@ -1103,6 +1103,98 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     W.Profile.set('B2');
   }
 
+
+  // ---- the Verbs tile's "Which verbs" row: all, irregular, regular ---------------------------------------------------------------------------------------------
+  {
+    const keepB = W.RU_BANK, keepI = W.RU_IRREGULAR;
+    const G = W.RUArcade.GAMES, gl = G.filter(g => g.key === 'glagoly')[0], mix = G.filter(g => g.key === 'igrat')[0];
+    W.RU_BANK = [
+      P('glagoly', 'pres', 'A1', "Сейча'с я ___ кни'гу.", 'read · I', "чита'ю", ["чита'ю", "чита'ешь", "прочита'ю", "бу'ду чита'ть"], 'I read.', 'Present.', { v: "чита'ть", p: 'ya' }),
+      P('glagoly', 'pres', 'A1', "Я ___ дру'га.", 'see · I', "ви'жу", ["ви'жу", "ви'дишь", "уви'жу", "ви'дел"], 'I see a friend.', 'Present.', { v: "ви'деть", p: 'ya' }),
+      P('glagoly', 'past', 'A1', "Вчера' она' ___ письмо'.", 'write · she', "писа'ла", ["писа'ла", "писа'л", "пи'шет", "напи'шет"], 'She wrote.', 'Past.', { v: "писа'ть", p: 'ona' }),
+      P('glagoly', 'past', 'A1', "Вчера' он ___ дом.", 'see · he', "ви'дел", ["ви'дел", "ви'дела", "ви'жу", "уви'дел"], 'He saw.', 'Past.', { v: "ви'деть", p: 'on' }),
+      P('glagoly', 'fut', 'A1', "За'втра мы ___ в Москву'.", 'go · we', "пое'дем", ["пое'дем", "е'дем", "пое'хали", "е'здили"], 'We will go.', 'Future.', { v: "пое'хать", p: 'my' }),
+      P('padezhi', 'prep', 'A1', "Я живу' в ___.", 'Moscow', "Москве'", ["Москве'", "Москва'", "Москву'", "Москво'й"], 'I live in Moscow.', 'Prepositional.')
+    ];
+    // irregular per verb AND tense: видеть is irregular in the present only, писать in the past only
+    W.RU_IRREGULAR = { pres: ["ви'деть"], past: ["писа'ть"], fut: ["пое'хать"], imp: [] };
+    GI.reset(); delete store['svobodno.arcade']; wipeSrs();
+    const chipsT = () => byCls('arc-chip');
+    const chipBy = re => chipsT().filter(c => re.test(c.textContent))[0];
+    const vchips = () => byCls('arc-vchip');
+    const count = () => (byCls('arc-irrcount')[0] || { textContent: '' }).textContent;
+    const prefs = () => JSON.parse(store['svobodno.arcade'] || '{}').irr;
+    const startBtns = () => byCls('arc-mode');
+    const dealtVerbs = (irr, topics) => { const out = new Set(); for (let i = 0; i < 60; i++) { const it = GI.next('glagoly', 2, rng, { irr, topics }); if (it) out.add(it.id); } return out; };
+    const rowOf = id => W.RU_BANK.filter(r => GI.gapId(r) === id)[0];
+
+    W.RUArcade.sheet(gl);
+    ok(!!chipBy(/^All$/) && !!chipBy(/^Irregular and changing$/) && !!chipBy(/^Regular$/), 'Verbs: a "Which verbs" row with All, Irregular and changing, Regular');
+    ok(/^5 sentences$/.test(count()) && chipBy(/^All$/).cls().includes('on') && vchips().length === 0, 'Which verbs defaults to All, no verb chips, five sentences');
+    ok(startBtns().every(b => !b.disabled), 'the start buttons are live');
+    chipBy(/^Irregular and changing$/).click();
+    ok(prefs().mode === 'irr' && vchips().length === 3 && /^3 sentences to practise\. Practice round, no record\.$/.test(count()), 'Irregular: three verb chips (one per verb, any tense) and the count with the no-record note: ' + count());
+    ok(count().indexOf('3 sentences') === 0, 'the irregular count is per verb and tense (писать past, видеть present, поехать future)');
+    chipBy(/Past/).click();
+    ok(vchips().length === 1 && /^1 sentence to practise/.test(count()), 'a tense chip narrows the verb chips to the verbs irregular in that tense');
+    chipBy(/Present/).click();
+    ok(vchips().length === 2 && /^2 sentences/.test(count()), 'both tenses chosen: the verbs of both');
+    // pick a verb, then drop its tense: the pick goes
+    vchips().filter(c => /писа/.test(strip(c.textContent)))[0].click();
+    ok(prefs().verbs.length === 1, 'tapping a verb chip selects it (saved in svobodno.arcade)');
+    ok(/^1 sentence to practise/.test(count()) && vchips().filter(c => c.cls().includes('on')).length === 1, 'one verb chosen: just its sentences');
+    chipBy(/Past/).click();
+    ok(prefs().verbs.length === 0 && vchips().length === 1, 'a verb that no longer applies is dropped when the tenses change');
+    chipBy(/Present/).click(); chipBy(/Future/).click();
+    ok(vchips().length === 1 && /^1 sentence/.test(count()), 'future only: поехать');
+    chipBy(/Future/).click();
+    // a remembered choice survives the sheet being rebuilt
+    W.RUArcade.sheet(gl);
+    ok(chipBy(/^Irregular and changing$/).cls().includes('on') && vchips().length === 3, 'the choice is remembered');
+    // the round config
+    { let got = null; const run = W.GameRound.run; W.GameRound.run = (h, cfg) => { got = cfg; };
+      W.RUArcade.startShelf(gl, 't');
+      ok(got && got.irr && got.irr.mode === 'irr' && got.noRecord === true, 'an irregular round carries the filter and is a practice round');
+      const ids = dealtVerbs(got.irr, got.topics);
+      ok(ids.size === 3 && [...ids].every(id => W.RU_IRREGULAR[rowOf(id).t].indexOf(rowOf(id).v) !== -1), 'an irregular round deals only irregular items, repeating only after all are dealt');
+      chipBy(/^Regular$/).click();
+      W.RUArcade.startShelf(gl, 't');
+      ok(got.irr.mode === 'reg' && got.noRecord === true, 'a regular round is a practice round too');
+      const rids = dealtVerbs(got.irr, got.topics);
+      ok(rids.size === 2 && [...rids].every(id => W.RU_IRREGULAR[rowOf(id).t].indexOf(rowOf(id).v) === -1), 'a regular round deals only the regular items (видеть past is regular)');
+      chipBy(/^All$/).click();
+      W.RUArcade.startShelf(gl, 't');
+      ok(got.irr === undefined && !got.noRecord, 'All: no filter, and the round keeps its record');
+      chipBy(/^Irregular and changing$/).click();
+      W.RUArcade.startShelf(mix, 't');
+      ok(got.irr === undefined && !got.noRecord, 'the mix never gets the filter');
+      const all = new Set(); for (let i = 0; i < 120; i++) { const it = GI.next('igrat', 2, rng, {}); if (it) all.add(it.kind + (it.id || '')); }
+      ok([...all].some(k => k.indexOf('padezhi') === 0) && all.size >= 5, 'the mix still deals every item');
+      W.RUArcade.startShelf(gl, 'c');
+      ok(got.irr.mode === 'irr' && got.duration === 60000, 'the timed mode carries it as well');
+      W.GameRound.run = run;
+    }
+    // nothing available: a plain message and the start buttons off
+    W.RU_IRREGULAR = { pres: [], past: [], fut: [], imp: [] };
+    W.RUArcade.sheet(gl);
+    ok(/No sentences match/.test(count()) && startBtns().every(b => b.disabled), 'no irregular sentences: a plain message, the start buttons are disabled');
+    ok(!/[–—]/.test(count()), 'no dashes in the line');
+    W.RU_IRREGULAR = { pres: ["ви'деть"], past: ["писа'ть"], fut: ["пое'хать"], imp: [] };
+    W.RUArcade.sheet(gl);
+    ok(startBtns().every(b => !b.disabled), 'and live again when there are some');
+    // a practice round does not touch the tile's record, plays or rating
+    { const key = 'glagoly:t', before = JSON.stringify([GS.stats(key), GS.pb(key)]);
+      chipBy(/^Irregular and changing$/).click();
+      W.GameRound.run(STAGE, { key, title: 'Verbs', kind: 'glagoly', count: 1, duration: null, irr: { mode: 'irr', verbs: [] }, noRecord: true, onExit() {} });
+      await sleep(30);
+      ok(/Practice, no record/.test(byCls('g-pb')[0].textContent), 'the round says practice, no record in the record\'s place');
+      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !/Practice round, no record/.test(allText()); i++) await sleep(50);
+      ok(/Practice round, no record/.test(allText()), 'the end screen says practice round, no record: ' + allText().slice(0, 160));
+      ok(JSON.stringify([GS.stats(key), GS.pb(key)]) === before && !GS.pb(key), 'a practice round records nothing');
+    }
+    W.RU_BANK = keepB; W.RU_IRREGULAR = keepI; GI.reset(); wipeSrs(); delete store['svobodno.arcade'];
+  }
+
   // ---- storage: nothing foreign -------------------------------------------------------------------------------------------------------------------------------------
   const keys = [...new Set(written)];
   ok(keys.length > 5 && keys.every(k => k.indexOf('svobodno.') === 0), 'every key written starts svobodno.: ' + keys.filter(k => k.indexOf('svobodno.') !== 0));

@@ -265,6 +265,27 @@
     return out;
   }
 
+  /* WHICH VERBS: the verbs tile only. { m: 'all' | 'irr' | 'reg', v: [verbs] } in the arcade store (so it is
+   * in the backup). It narrows rounds started from this sheet, and nothing else: not Jouer,
+   * Hoy, the weekly check, placement or the word test. */
+  function loadVF() {
+    var v = loadArc().vf || {};
+    return { m: v.m === 'irr' || v.m === 'reg' ? v.m : 'all', v: Array.isArray(v.v) ? v.v.slice() : [] };
+  }
+  function saveVF(vf) { var a = loadArc(); a.vf = { m: vf.m, v: vf.v }; saveArc(a); }
+  // the filter a round starts with (null for All), its verbs trimmed to those that have sentences now
+  function activeVF(g) {
+    if (g.kind !== 'briathra') return null;
+    var vf = loadVF();
+    if (vf.m === 'all') return null;
+    var sel = chosen(g.key), out = { mode: vf.m };
+    if (vf.m === 'irr') {
+      var ok = GI.irregVerbs(sel).map(function (x) { return x.v; });
+      out.verbs = vf.v.filter(function (v) { return ok.indexOf(v) !== -1; });
+    }
+    return out;
+  }
+
   // units of this tile that have sentences: the picker offers these
   function unitsFor(g) {
     if (!window.GACheck) return [];
@@ -283,7 +304,7 @@
     wrap.appendChild(topBar(g.ga));
     wrap.appendChild(el('p', 'arc-sub', g.en + '. ' + g.rule));
 
-    var units = unitsFor(g);
+    var units = unitsFor(g), vfPaint = null, modeBtns = [];
     if (units.length > 1) {
       wrap.appendChild(el('div', 'arc-group', g.kind === 'briathra' ? T('Aimsirí', 'Tenses') : T('Ábhair', 'Topics')));
       var chips = el('div', 'arc-chips');
@@ -292,6 +313,7 @@
       var paint = function () {
         all.classList.toggle('on', !sel.length);
         Object.keys(byKey).forEach(function (k) { byKey[k].classList.toggle('on', sel.indexOf(k) !== -1); });
+        if (vfPaint) vfPaint();
       };
       all.addEventListener('click', function () { sel = []; saveChosen(g.key, sel); paint(); });
       chips.appendChild(all);
@@ -314,6 +336,54 @@
       wrap.appendChild(chips);
     } else if (units.length === 1 && hasCard(units[0].card)) {
       wrap.appendChild(button('arc-wtbtn', T('Léigh an cárta', 'Read the card'), function () { cardScreen(units[0].card, units[0]); }));
+    }
+
+    if (g.kind === 'briathra' && window.GA_IRREG) {
+      wrap.appendChild(el('div', 'arc-group', T('Cé na briathra', 'Which verbs')));
+      var vf = loadVF(), showAll = false;
+      var mrow = el('div', 'arc-chips arc-vf-modes'), mby = {};
+      [['all', 'Uile', 'All'],['irr', 'Neamhrialta', 'Irregular'],['reg', 'Rialta', 'Regular']].forEach(function (m) {
+        mby[m[0]] = button('arc-chip', T(m[1], m[2]), function () { vf.m = m[0]; saveVF(vf); vfPaint(); });
+        mrow.appendChild(mby[m[0]]);
+      });
+      wrap.appendChild(mrow);
+      var vrow = el('div', 'arc-chips arc-vf-verbs'), vnote = el('p', 'arc-sub arc-vf-note');
+      wrap.appendChild(vrow); wrap.appendChild(vnote);
+      vfPaint = function () {
+        var tn = chosen(g.key), avail = GI.irregVerbs(tn), names = avail.map(function (x) { return x.v; });
+        // a verb that no longer has a sentence in the chosen tenses drops out of the choice
+        var kept = vf.v.filter(function (v) { return names.indexOf(v) !== -1; });
+        if (kept.length !== vf.v.length) { vf.v = kept; saveVF(vf); }
+        Object.keys(mby).forEach(function (k) { mby[k].classList.toggle('on', vf.m === k); mby[k].setAttribute('aria-pressed', vf.m === k ? 'true' : 'false'); });
+        clear(vrow);
+        vrow.hidden = vf.m !== 'irr';
+        if (vf.m === 'irr') {
+          var shown = showAll ? avail : avail.slice(0, 12);
+          // a chosen verb is always visible, even beyond the first twelve
+          avail.slice(12).forEach(function (x) { if (!showAll && vf.v.indexOf(x.v) !== -1) shown.push(x); });
+          shown.forEach(function (x) {
+            var b = button('arc-chip arc-vchip' + (vf.v.indexOf(x.v) !== -1 ? ' on' : ''), null, function () {
+              var i = vf.v.indexOf(x.v);
+              if (i === -1) vf.v.push(x.v); else vf.v.splice(i, 1);
+              saveVF(vf); vfPaint();
+            });
+            b.setAttribute('aria-pressed', vf.v.indexOf(x.v) !== -1 ? 'true' : 'false');
+            b.appendChild(el('b', null, x.v));
+            if (x.en) b.appendChild(el('span', 'arc-vchip-en', x.en));
+            vrow.appendChild(b);
+          });
+          if (avail.length > 12) {
+            vrow.appendChild(button('arc-chip arc-vchip-more', showAll ? 'show fewer' : 'show all (' + avail.length + ')', function () { showAll = !showAll; vfPaint(); }));
+          }
+        }
+        var n = vf.m === 'all' ? null : GI.vfRows(tn, { mode: vf.m, verbs: vf.m === 'irr' ? vf.v : [] }).length;
+        var none = n === 0;
+        vnote.hidden = n === null;
+        vnote.textContent = n === null ? '' : none
+          ? 'No sentences for this choice. Pick other tenses or verbs, or choose All.'
+          : n + (n === 1 ? ' sentence' : ' sentences') + ' available' + (vf.m === 'irr' && !vf.v.length ? ': all the irregular verbs' : '') + '. Practice round, no record.';
+        modeBtns.forEach(function (b) { b.disabled = !!none; });
+      };
     }
 
     if (g.key === 'frasai') {
@@ -397,12 +467,13 @@
       b.appendChild(el('b', null, ga));
       b.appendChild(el('span', null, en + ' · ' + note));
       b.addEventListener('click', function () { startShelf(g, m); });
-      modes.appendChild(b);
+      modes.appendChild(b); modeBtns.push(b);
     };
     mode('t', 'Go réidh', '10 questions', 'no clock; speed only adds points');
     mode('c', 'In aghaidh an chloig', '60 s', 'the clock stops when you lock the phone');
     wrap.appendChild(modes);
     h.appendChild(wrap);
+    if (vfPaint) vfPaint();
   }
   /* Conversations: the fourth tile on the top row. Every example conversation, with its voices. */
   var CONVO_HUE = '#ea7a60';
@@ -437,6 +508,8 @@
     if (m === 't') { cfg.count = 10; cfg.duration = null; } else cfg.duration = 60000;
     var sel = chosen(g.key);
     if (sel.length) { if (g.kind === 'briathra') cfg.tenses = sel; else cfg.topics = sel; }
+    var vfa = activeVF(g);
+    if (vfa) { cfg.vf = vfa; cfg.practice = true; }           // Which verbs: a practice round, never a record
     if (g.key === 'focail') { var wth = chosenWordTheme(); if (wth) cfg.theme = wth; }
     if (g.key === 'frasai' && focusThemes(chosenFocus()).length) cfg.themes = focusThemes(chosenFocus());     // the Imir mix ignores the focus
     if (extra) Object.keys(extra).forEach(function (k) { cfg[k] = extra[k]; });

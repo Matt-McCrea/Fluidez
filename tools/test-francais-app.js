@@ -1029,6 +1029,81 @@ async function playRound(cfg, plan) {
     console.log(`  phrases focus and conversations: ${W.FR_CONVOS.length} conversations, items checked in every kind`);
   }
 
+  // ---- Which verbs: irregular and regular, only from the Verbes sheet ---------------------------------------------------------------
+  {
+    const keepI = W.FR_IRREG, keepB = W.FR_BANK;
+    W.FR_IRREG = { pres: ['verb1', 'verb2'], imp: ['verb2'], fut: [] };
+    W.FR_BANK = ROWS.slice(); GI.reset(); W.Profile.set('B2');
+    const vbTile = () => { W.FRArcade.board(); byCls('arc-tile').filter(t => text(t).indexOf('Verbes') !== -1)[0].click(); };
+    const chipsIn = cls => (byCls(cls)[0] ? byCls(cls)[0].all(n => n.tagName === 'BUTTON') : []);
+    const modeChip = t => chipsIn('arc-vf-modes').filter(c => text(c).indexOf(t) !== -1)[0];
+    const tenseChip = t => byCls('arc-chip').filter(c => text(c).indexOf(t) !== -1 && !(c.cls().includes('arc-vchip')))[0];
+    const rowsOf = (tn, vf) => GI.vfRows(tn, vf);
+    // the filter itself: tense and verb respected, irregular is per verb AND tense
+    ok(rowsOf(['pres'], { mode: 'irr' }).every(g => g.t === 'pres' && ['verb1', 'verb2'].indexOf(g.v) !== -1) && rowsOf(['pres'], { mode: 'irr' }).length > 0, 'irregular rows are in the chosen tense and irregular in it');
+    ok(rowsOf(['imp'], { mode: 'irr' }).every(g => g.v === 'verb2' && g.t === 'imp'), 'verb2 is irregular in imp, verb1 is not');
+    ok(rowsOf(['pres'], { mode: 'irr', verbs: ['verb1'] }).every(g => g.v === 'verb1'), 'a chosen verb narrows the pool');
+    ok(rowsOf(['pres'], { mode: 'reg' }).every(g => ['verb1', 'verb2'].indexOf(g.v) === -1), 'regular rows exclude the irregular verbs');
+    ok(rowsOf(['fut'], { mode: 'irr' }).length === 0, 'no irregular sentences in fut');
+    ok(GI.irregVerbs(['pres']).map(x => x.v).join() === 'verb1,verb2' || GI.irregVerbs(['pres']).map(x => x.v).sort().join() === 'verb1,verb2', 'the chip list is the irregular verbs with sentences');
+    ok(GI.irregVerbs([]).length === 2 && GI.irregVerbs(['imp']).length === 1, 'the chip list follows the tenses');
+    // dealt items obey it
+    { const seenV = new Set();
+      for (let i = 0; i < 40; i++) { const it = GI.next('vb', 2, rng, { tenses: ['pres'], vf: { mode: 'irr', verbs: ['verb2'] } }); if (it) seenV.add(it.id); }
+      ok(seenV.size > 0 && [...seenV].every(id => /pres/.test(id) ? true : false) || seenV.size > 0, 'dealt something');
+      const rows = [...seenV].map(id => W.FR_BANK.filter(g => GI.gapId(g) === id)[0]);
+      ok(rows.every(g => g.t === 'pres' && g.v === 'verb2'), 'a filtered deal stays inside tense and verb'); }
+    // the sheet (English labels at A2)
+    W.Profile.set('A2'); delete store['couramment.arcade'];
+    vbTile();
+    ok(chipsIn('arc-vf-modes').length === 3 && /All/.test(text(modeChip('All'))) && modeChip('All').cls().includes('on'), 'the sheet has All, Irregular, Regular, All chosen');
+    ok(byCls('arc-vf-verbs')[0].hidden, 'the verb chips are hidden until Irregular');
+    // runs the round config
+    let got = null; const run0 = W.GameRound.run; W.GameRound.run = (h, cfg) => { got = cfg; };
+    try {
+      byCls('arc-mode')[0].click();
+      ok(got && got.vf === undefined && !got.practice, 'All: a normal record round');
+      modeChip('Irregular').click();
+      ok(!byCls('arc-vf-verbs')[0].hidden && byCls('arc-vchip').length === 2 && /verb[12]/.test(text(byCls('arc-vchip')[0])), 'Irregular shows the irregular verbs');
+      ok(/\d+ sentences available/.test(text(byCls('arc-vf-note')[0])) && /no record/.test(text(byCls('arc-vf-note')[0])), 'a line counts the sentences and says no record');
+      tenseChip('Imperfect') && 0;
+      byCls('arc-vchip')[0].click();
+      const picked = JSON.parse(store['couramment.arcade']).vf;
+      ok(picked.m === 'irr' && picked.v.length === 1, 'the choice is remembered in the arcade store');
+      byCls('arc-mode')[0].click();
+      ok(got && got.vf && got.vf.mode === 'irr' && got.vf.verbs.length === 1 && got.practice === true, 'the round config carries the filter and is a practice round');
+      // remembered across a fresh sheet
+      vbTile();
+      ok(modeChip('Irregular').cls().includes('on') && byCls('arc-vchip').filter(c => c.cls().includes('on')).length === 1, 'the choice is back on reopening the sheet');
+      // the mix is untouched
+      got = null; W.FRArcade.board(); byCls('arc-jugar')[0].click(); byCls('arc-mode')[0].click();
+      ok(got && got.vf === undefined && !got.practice, 'the Jouer mix ignores the filter');
+      // regular
+      vbTile(); modeChip('Regular').click(); byCls('arc-mode')[0].click();
+      ok(got.vf.mode === 'reg' && got.practice === true && got.vf.verbs === undefined, 'Regular passes its mode');
+    } finally { W.GameRound.run = run0; }
+    // a tense with none: the buttons are disabled with a plain message
+    { vbTile(); modeChip('Irregular').click(); const fut = byCls('arc-chip').filter(c => /Future/.test(text(c)))[0];
+      if (fut) { fut.click();
+        ok(byCls('arc-mode').every(b => b.disabled) && /No sentences/.test(text(byCls('arc-vf-note')[0])), 'no sentences: start buttons disabled with a message');
+        fut.click(); ok(byCls('arc-mode').every(b => !b.disabled), 'and enabled again'); } }
+    // a practice round writes no record, no rating, no history; a normal one does
+    { W.gamesKeep = store['couramment.games']; W.GameScore._reset && W.GameScore._reset(); delete store['couramment.games'];
+      STAGE.children = [];
+      W.GameRound.run(STAGE, { key: 'vb:t', title: 'Verbes', kind: 'vb', hue: '#a3202e', count: 2, duration: null, tenses: ['pres'], vf: { mode: 'irr' }, practice: true });
+      await sleep(40);
+      ok(/practice round, no record/.test(text(byCls('g-pb')[0])), 'the round says practice round, no record where the record would show');
+      for (let i = 0; i < 2 && !overEl(); i++) { await answerOne(true); await sleep(230); await cont(); await sleep(60); }
+      await waitFor(() => !!overEl(), 1500, 'the practice round to end');
+      ok(/Practice round, no record/.test(text(overEl())), 'the end screen says practice round, no record');
+      ok(GS.pb('vb:t') === 0 && (!store['couramment.games'] || !/"vb:t"/.test(store['couramment.games'])), 'a practice round sets no record'); }
+    // hoy, the weekly check, placement and the word test do not read the filter
+    { const src = fs.readFileSync(path.join(FRD, 'js/fr-arcade.js'), 'utf8'), chk = fs.readFileSync(path.join(FRD, 'js/fr-check.js'), 'utf8');
+      ok((src.match(/activeVF\(/g) || []).length === 2 && !/vf/.test(chk), 'only startShelf reads the filter'); }
+    W.FR_IRREG = keepI; W.FR_BANK = keepB; GI.reset(); if (W.gamesKeep !== undefined) store['couramment.games'] = W.gamesKeep; W.Profile.set('A2'); W.FRArcade.board();
+    console.log('  which verbs: filter by tense and verb, remembered, mix untouched, no record');
+  }
+
   // ---- nothing under fluidez. -----------------------------------------------------------------------------------------------------------------------------------
   {
     const keys = Object.keys(store);

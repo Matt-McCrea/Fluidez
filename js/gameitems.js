@@ -1435,10 +1435,11 @@ window.GameItems = (function () {
   }
   function bandIx(b) { var i = BANDS.indexOf(b); return i < 0 ? 0 : i; }
 
-  function bankItem(tk, rng) {
+  function bankItem(tk, rng, pred) {
     var pb = bandIx(playerBand());
-    var cands = vgFor(tk).filter(function (x) { return bandIx(x.b) <= pb + 1; });
-    if (!cands.length) cands = vgFor(tk);
+    var all = pred ? vgFor(tk).filter(pred) : vgFor(tk);
+    var cands = all.filter(function (x) { return bandIx(x.b) <= pb + 1; });
+    if (!cands.length) cands = all;
     if (!cands.length) return null;
     var recent = vgRecent();
     var fresh = cands.filter(function (x) { return recent.indexOf(x.q) === -1; });
@@ -1460,7 +1461,92 @@ window.GameItems = (function () {
       bonus: 20 + (TENSE_BONUS[g.t] || 0) / 2 };
   }
 
+  /* ---- WHICH VERBS (Verbos sheet) -------------------------------------------
+   * irregularIn(inf, tense): is this verb irregular IN THIS TENSE? The rule, in
+   * one place: conjugate the verb as the engine really has it, and again as a
+   * plain regular verb of the same ending (no stem change, no special forms); if
+   * any form differs, it is irregular there. The engine's regular rule already
+   * does the pure spelling changes (busqué, llegué, cojo, leyó), so those are
+   * NOT irregular; stem changers (pienso, duermo), new stems (tendré, hice) and
+   * special forms (soy, fui) are. Compound tenses (haber + participle) differ
+   * only in the participle: hecho, dicho, abierto count, leído and creído do not.
+   * The imperfect subjunctive hangs on the preterite, the commands on the
+   * present subjunctive and the tú form. Pluscuamperfecto de subjuntivo is
+   * compound. Reflexives are judged by their base verb. Judgement calls:
+   * -zco verbs (conozco, parezco, traduzco: a vowel before -cer or -cir) count as
+   * irregular in the present and present subjunctive, where the engine treats them as a rule, because every learner meets them as irregular; and
+   * pure stress marks (envío, continúo) never count. */
+  var ZCO = /[aeiou](cer|cir)$/, ZCO_NOT = /^(hacer|cocer|mecer|decir)$|(hacer|decir)$/;
+  var IRR_NO = 'enviar continuar actuar guiar reunir graduar situar evaluar efectuar';
+  var IRR_COMPOUND = { perfecto: 1, plusc: 1, futperf: 1, condperf: 1, perfsubj: 1, pluscsubj: 1 };
+  var irrMemo = {};
+  function irregularIn(inf, tk) {
+    var key = inf + '|' + tk;
+    if (irrMemo.hasOwnProperty(key)) return irrMemo[key];
+    var r = false, b = /(arse|erse|irse)$/.test(inf) ? inf.slice(0, -2) : inf;
+    var v = E.verbByInf(b);
+    if (v && (' ' + IRR_NO + ' ').indexOf(' ' + b + ' ') === -1) {
+      var tkk = tk === 'impsubj' ? 'preterito' : tk;
+      if (IRR_COMPOUND[tk]) r = E.participle(v) !== E.participle({ inf: v.inf });
+      else if (tk === 'imperativo' || tk === 'impneg') r = !!v.tuCmd && tk === 'imperativo' || irregularIn(b, 'presubj');
+      else {
+        var plain = E.conjugate({ inf: v.inf, en: v.en, type: v.type }, tkk).join('|');
+        r = plain !== E.conjugate(v, tkk).join('|');
+        if (!r && (tkk === 'presente' || tkk === 'presubj') && ZCO.test(b) && !ZCO_NOT.test(b)) r = true;
+      }
+    }
+    return (irrMemo[key] = r);
+  }
+  /* The tenses a Verbos round draws from: the chosen ones, else the band's plus what the course has taught. */
+  function verbosTensesFor(chosen) {
+    var band = playerBand(), base = tensesForBand(band).slice();
+    if (band === 'A1' && base.indexOf('imperativo') === -1) base.push('imperativo');
+    var taught = window.Hoy && window.Hoy.taughtTenses ? window.Hoy.taughtTenses() : null;
+    (taught || []).forEach(function (t) {
+      var real = vgFor(t).length || E.TENSES.some(function (x) { return x.key === t; });
+      if (real && base.indexOf(t) === -1) base.push(t);
+    });
+    var t = chosen && chosen.length ? chosen : base;
+    return t.filter(function (x) { return vgFor(x).length; });
+  }
+  /* A Verbos filter {mode:'irr'|'reg', verbs:[inf]} becomes a test on a sentence row. */
+  function verbPred(f) {
+    if (!f || (f.mode !== 'irr' && f.mode !== 'reg')) return null;
+    var set = null;
+    if (f.mode === 'irr' && f.verbs && f.verbs.length) { set = {}; f.verbs.forEach(function (v) { set[v] = 1; }); }
+    return function (x) {
+      if (set && !set[x.i]) return false;
+      var irr = irregularIn(x.i, x.t);
+      return f.mode === 'irr' ? irr : !irr;
+    };
+  }
+  /* The irregular verbs with sentences in these tenses, commonest first (by the word ranking, else by sentences). */
+  function irregularVerbList(chosen) {
+    var tenses = verbosTensesFor(chosen), count = {}, en = {};
+    tenses.forEach(function (t) {
+      vgFor(t).forEach(function (x) { if (irregularIn(x.i, t)) { count[x.i] = (count[x.i] || 0) + 1; } });
+    });
+    var rank = {};
+    ((window.WORD_RANK && window.WORD_RANK.verbs) || []).forEach(function (w) { if (w && w.es && !rank[w.es]) { rank[w.es] = w.r || 9999; en[w.es] = w.en; } });
+    return Object.keys(count).map(function (i) {
+      var v = E.verbByInf(/(arse|erse|irse)$/.test(i) ? i.slice(0, -2) : i);
+      return { inf: i, n: count[i], r: rank[i] || 99999, en: (en[i] || (v && v.en) || '').replace(/^to /, '').split(/[;,]/)[0] };
+    }).sort(function (a, b) { return a.r - b.r || b.n - a.n; });
+  }
+  function verbSentenceCount(chosen, f) {
+    var p = verbPred(f), n = 0;
+    verbosTensesFor(chosen).forEach(function (t) { vgFor(t).forEach(function (x) { if (!p || p(x)) n++; }); });
+    return n;
+  }
+  /* Filtered round: deal only sentences that pass, from a tense picked among those that have any. */
+  function filteredVerbItem(opts, rng) {
+    var p = verbPred(opts.vfilter), tenses = verbosTensesFor(opts.tenses).filter(function (t) { return vgFor(t).some(p); });
+    if (!tenses.length) return null;
+    return bankItem(pick(tenses, rng), rng, p);
+  }
+
   function sverbItem(rung, rng, opts) {
+    if (opts && opts.vfilter && verbPred(opts.vfilter)) return filteredVerbItem(opts, rng);
     var band = playerBand();
     var base = tensesForBand(band).slice();
     /* Verbos' default tenses are the band's, plus the tenses the course has taught up to the learner's
@@ -2291,6 +2377,7 @@ window.GameItems = (function () {
     answeredRight: answeredRight, tensesForBand: tensesForBand,
     listenRate: listenRate, bandForLevel: bandForLevel,
     enKey: enKey, altsFor: altsFor,
+    irregularIn: irregularIn, irregularVerbList: irregularVerbList, verbSentenceCount: verbSentenceCount,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, phraseList: phraseList, grindThemes: grindThemes, grindList: grindList, wordTestNext: wordTestNext, wordTestGrade: wordTestGrade, wordTestRight: wordTestRight, wordTestMiss: wordTestMiss, owned: owned, relampagoItem: relampagoItem, OWN_MIN: OWN_MIN,
     gramTiles: GR_TILES, gramHas: grHas, gramAvailable: grAvailable, gramInfo: gramInfo, gramKnown: gramKnown, gramPool: grPool, gramId: grIdOf,
     contrastDecks: contrastDecks, contrastRound: contrastRound, bothRight: bothRight, bothRightCount: bothRightCount

@@ -54,13 +54,11 @@ window.Desk = (function () {
   D.levelName = function (b) { return b + (D.LEVELS[b] ? ' ' + D.LEVELS[b][0] : ''); };
   D.unitName = function (c) { c = D.courseChapter(c.id) || c; if (c.library) return 'More reading'; if (!c.optional) return 'Unit ' + c.n; var k = 0; D.course().chapters.some(function (x) { if (x.optional && x.band === c.band) k++; return x.id === c.id; }); return 'Extra unit ' + k; };
   D.units = function (band) { return D.course().chapters.filter(function (c) { return !c.library && (!band || c.band === band); }); };
-  D.steps = function (chId) { var c = D.courseChapter(chId); return c && c.steps ? c.steps.map(function (s) { return { part: s[0], id: s[1], title: s[2], te: s[3] || '', m: s[4] || 0 }; }) : []; };
+  D.steps = function (chId) { var c = D.courseChapter(chId); return c && c.steps ? c.steps.map(function (s) { return { part: s[0], id: s[1], title: s[2], te: s[3] || '' }; }) : []; };
   D.stepHash = function (chId, st) { return '#/ch/' + chId + '/' + st.part + '/' + encodeURIComponent(st.id); };
   D.stepState = function (chId, st) { var p = D.get('prog', {}), k = chId + '/' + st.part + '/' + st.id; return p.done && p.done[k] ? 'done' : p.half && p.half[k] ? 'half' : ''; };
   D.half = function (ch, part, id) { D.update('prog', { done: {} }, function (p) { p.half = p.half || {}; p.half[ch + '/' + part + '/' + id] = D.now(); lastLesson(p, ch, part, id); }); renderRail(); };
-  D.mins = function (part, item) { var c = D.courseChapter(D.parts()[1]), st = c && D.steps(c.id).filter(function (s) { return s.part === part && s.id === (item && item.id); })[0]; return st ? st.m : 0; };
   D.setting = function (k) { return D.get('set', {})[k]; };
-  D.hours = function (m) { return m < 55 ? 'about ' + Math.max(5, Math.round(m / 5) * 5) + ' minutes' : 'about ' + (Math.round(m / 30) / 2) + (m < 75 ? ' hour' : ' hours'); };
   D.lessonTitle = function (l) { var n = D.el('span', 'ltitle'); n.appendChild(D.el('span', null, l.title)); if (l.te) { var t = D.el('span', 'te', l.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; n.appendChild(t); } return n; };
   /* what comes next: the first step not done of the unit last worked in, else of the first unit at the chosen level */
   D.nextStep = function () {
@@ -306,9 +304,9 @@ window.Desk = (function () {
     var seq = D.steps(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }); return at > 0 ? D.stepHash(c.id, seq[at - 1]) : '#/ch/' + c.id;
   };
   D.stepHeader = function (host, c, part, item) {
-    var its = D.items(c, part), at = its.map(function (i) { return i.id; }).indexOf(item.id) + 1, pn = D.PARTS.filter(function (p) { return p[0] === part; })[0][1], m = D.mins(part, item);
+    var its = D.items(c, part), at = its.map(function (i) { return i.id; }).indexOf(item.id) + 1, pn = D.PARTS.filter(function (p) { return p[0] === part; })[0][1];
     var bar = D.el('div', 'stepbar'), left = D.el('div', 'kicker'), u = D.el('a', null, c.band + ' ' + D.unitName(c) + ', ' + c.title); u.href = '#/ch/' + c.id; left.appendChild(u);
-    left.appendChild(document.createTextNode(' · ' + (part === 'lesson' ? 'Lesson' : pn) + (its.length > 1 ? ' ' + at + ' of ' + its.length : '') + (m ? ' · about ' + m + ' min' : '')));
+    left.appendChild(document.createTextNode(' · ' + (part === 'lesson' ? 'Lesson' : pn) + (its.length > 1 ? ' ' + at + ' of ' + its.length : '')));
     var nav = D.el('div', 'row'), pv = D.el('a', 'btn small', 'Previous'), nx = D.el('a', 'btn small', 'Next'); pv.href = D.prevHash(c, part, item.id); nx.href = D.nextHash(c, part, item.id); nav.appendChild(pv); nav.appendChild(nx);
     bar.appendChild(left); bar.appendChild(nav); host.appendChild(bar);
     var h = D.el('h1', null, item.title || pn); host.appendChild(h);
@@ -332,7 +330,7 @@ window.Desk = (function () {
       D.done(c.id, part, id);
       var ok = D.el('div', 'panel'); ok.appendChild(D.el('b', null, 'Finished.')); if (sum) ok.appendChild(sum);
       var left = D.steps(c.id).filter(function (s) { return D.stepState(c.id, s) !== 'done'; }).length; ok.appendChild(D.el('p', 'muted', left ? left + (left === 1 ? ' step' : ' steps') + ' left in this unit.' : 'That was the last step of this unit.'));
-      var r2 = D.el('div', 'row'); r2.appendChild(D.btn(label() + (nst && nst.m ? ', about ' + nst.m + ' min' : ''), 'btn primary', leave)); r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); ok.appendChild(r2); ask.appendChild(ok); main.hidden = true; ok.scrollIntoView({ block: 'nearest' });
+      var r2 = D.el('div', 'row'); r2.appendChild(D.btn(label(), 'btn primary', leave)); r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); ok.appendChild(r2); ask.appendChild(ok); main.hidden = true; ok.scrollIntoView({ block: 'nearest' });
     });
     f.appendChild(main); f.appendChild(D.btn('Back to the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); }));
     var w = D.el('div'); w.appendChild(f); w.appendChild(ask); return w;

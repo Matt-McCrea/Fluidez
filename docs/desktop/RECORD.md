@@ -27,7 +27,7 @@ Lesson bodies: about 2,130 corrections. Every opening and side rule was rewritte
 - After phone app or classic changes run the app's bump-cache.
 
 ## Redesign, 1 Dec 2026 (`REDESIGN.md`)
-Two fresh testers, then two more, then one, walked Fluidez with real errands; every blocking point was fixed between rounds. Home says the one next step; Lessons is a numbered contents page with English titles, counts and minutes; a unit page is a path with "x of y"; one search box finds words, verbs, tenses, grammar questions and lessons; Grammar is a reference book with one complete page per topic (74 Spanish pages; the other languages built from their cards plus 38 authored pages); Verbs shows every form. A step gets a full tick only when every answer is right, shown or self-accepted. Every lesson links to "the whole topic on one page".
+Two fresh testers, then two more, then one, walked Fluidez with real errands; every blocking point was fixed between rounds. Home says the one next step; Lessons is a numbered contents page with English titles and counts (no time estimates: Matthew's ruling); a unit page is a path with "x of y"; one search box finds words, verbs, tenses, grammar questions and lessons; Grammar is a reference book with one complete page per topic (74 Spanish pages; the other languages built from their cards plus 38 authored pages); Verbs shows every form. A step gets a full tick only when every answer is right, shown or self-accepted. Every lesson links to "the whole topic on one page".
 Builds added: `tools/desk/build-grammar.js <lang>`, `tools/desk/build-search.js <lang>` (run after build-es / build). Sound falls back to the phone app's recordings, then the browser's voice. Desk audio is 32 kbit.
 
 ## Open

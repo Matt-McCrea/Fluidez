@@ -89,8 +89,31 @@ window.NLItems = (function () {
       sub: null, peek: g.e || null, note: n.note, noteAlt: n.noteAlt, noteAltLabel: n.noteAltLabel,
       bonus: 20 };
   }
+  /* WHICH VERBS (Werkwoorden sheet). data/irregular.js lists, per tense, the verbs whose forms
+   * are irregular in it (rule in tools/nl/build-irregular.js). vf = { mode: 'irr' | 'reg',
+   * verbs: [] } narrows a round to those sentences; no verbs listed means every irregular verb.
+   * A filtered pool is never widened: the sheet disables the start buttons when it is empty. */
+  function isIrreg(g) { var l = (window.NL_IRREG || {})[g.t]; return !!l && l.indexOf(g.v) !== -1; }
+  function vfRows(tenses, vf) {
+    var mode = vf && vf.mode;
+    return bank('ww').filter(function (g) {
+      if (tenses && tenses.length && tenses.indexOf(g.t) === -1) return false;
+      if (mode === 'irr') return isIrreg(g) && (!vf.verbs || !vf.verbs.length || vf.verbs.indexOf(g.v) !== -1);
+      if (mode === 'reg') return !isIrreg(g);
+      return true;
+    });
+  }
+  // irregular verbs with a sentence in these tenses (or any), commonest first: [{ v, en, n }]
+  function irregVerbs(tenses) {
+    var by = {}, rank = {}, en = {};
+    (window.NL_VERBS || []).forEach(function (x) { rank[x.v] = x.r; en[x.v] = x.en; });
+    vfRows(tenses, { mode: 'irr' }).forEach(function (g) { by[g.v] = (by[g.v] || 0) + 1; });
+    return Object.keys(by).sort(function (a, b) { return (rank[a] || 9999) - (rank[b] || 9999); })
+      .map(function (v) { return { v: v, en: en[v] || '', n: by[v] }; });
+  }
   // opts.tenses (ww) / opts.topics (the others): t values to keep
   function gapPool(kind, opts) {
+    if (kind === 'ww' && opts && opts.vf && opts.vf.mode) return vfRows(opts.tenses, opts.vf);
     var pool = bank(kind);
     var only = kind === 'ww' ? (opts && opts.tenses) : (opts && opts.topics);
     if (only && only.length) {
@@ -587,6 +610,7 @@ window.NLItems = (function () {
     GAP_KINDS: GAP_KINDS, GRAMMAR_KINDS: GRAMMAR_KINDS,
     draw: draw, next: next, grade: grade, reset: reset, words: words,
     deckItem: deckItem, missDeck: missDeck, knownCard: knownCard, answeredRight: answeredRight,
+    vfRows: vfRows, irregVerbs: irregVerbs, isIrreg: isIrreg,
     bankCount: bankCount, bank: bank, topicsOf: topicsOf, lowestBand: lowestBand, gapId: gapId,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, verbsKnown: verbsKnown, gapCoverage: gapCoverage,
     grindThemes: grindThemes, grindList: wordList, phraseList: phraseList, prettyTheme: prettyTheme, thousands: thousands,

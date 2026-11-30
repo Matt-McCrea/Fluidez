@@ -1084,6 +1084,92 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     W.Profile.set('B2');
   }
 
+
+  // ---- the Verbs tile's "Which verbs" row: all, irregular (weak), regular ----------------------------------------------------------------------------------------
+  {
+    const keepB = W.AR_BANK, keepI = W.AR_IRREGULAR;
+    const G = W.ARArcade.GAMES, gl = G.filter(g => g.key === 'afal')[0], mix = G.filter(g => g.key === 'imir')[0];
+    const R = (t, q, a, v) => P('afal', t, 'A1', q, 'x', a, [a, 'أ', 'ب', 'ج'], 'e', 'w', { v, p: 'huwa' });
+    W.AR_BANK = [
+      R('madi', 'أَمْسِ ___ الرِّسَالَةَ.', 'كَتَبَ', 'كَتَبَ'),
+      R('madi', 'أَمْسِ ___ كَلِمَةً.', 'قَالَ', 'قَالَ'),
+      R('mudari', 'هُوَ ___ الرِّسَالَةَ الْآنَ.', 'يَكْتُبُ', 'كَتَبَ'),
+      R('mudari', 'هُوَ ___ الْحَقِيقَةَ الْآنَ.', 'يَقُولُ', 'قَالَ'),
+      R('mustaqbal', 'غَدًا ___ إِلَى الْبَيْتِ.', 'سَيَرْمِي', 'رَمَى'),
+      P('jumu', 'broken', 'A1', 'كِتَاب ← ___', 'plural', 'كُتُب', ['كُتُب', 'كِتَابَات', 'كَاتِبُون', 'مَكَاتِب'], 'books', 'Broken plural.')
+    ];
+    // irregular per verb AND tense: قَالَ in the past and present, رَمَى in the future; كَتَبَ never
+    W.AR_IRREGULAR = { madi: ['قَالَ'], mudari: ['قَالَ'], mustaqbal: ['رَمَى'], amr: [] };
+    GI.reset(); delete store['talaqa.arcade']; wipeSrs();
+    const chipBy = re => byCls('arc-chip').filter(c => re.test(c.textContent))[0];
+    const vchips = () => byCls('arc-vchip');
+    const count = () => (byCls('arc-irrcount')[0] || { textContent: '' }).textContent;
+    const prefs = () => JSON.parse(store['talaqa.arcade'] || '{}').irr;
+    const startBtns = () => byCls('arc-mode');
+    const rowOf = id => W.AR_BANK.filter(r => GI.gapId(r) === id)[0];
+    const dealt = (irr, topics) => { const out = new Set(); for (let i = 0; i < 80; i++) { const it = GI.next('afal', 2, rng, { irr, topics }); if (it) out.add(it.id); } return out; };
+
+    W.ARArcade.sheet(gl);
+    ok(!!chipBy(/^All$/) && !!chipBy(/^Irregular \(weak\)$/) && !!chipBy(/^Regular$/), 'Verbs: a "Which verbs" row with All, Irregular (weak), Regular');
+    ok(/^5 sentences$/.test(count()) && chipBy(/^All$/).cls().includes('on') && vchips().length === 0, 'Which verbs defaults to All, no verb chips, five sentences: ' + count());
+    ok(startBtns().every(b => !b.disabled), 'the start buttons are live');
+    chipBy(/^Irregular \(weak\)$/).click();
+    ok(prefs().mode === 'irr' && vchips().length === 2 && /^3 sentences to practise\. Practice round, no record\.$/.test(count()), 'Irregular: two verb chips and the count with the no-record note: ' + count());
+    const ch = vchips()[0];
+    ok(ch.all(n => n.cls().includes('ar') && n.attrs.dir === 'rtl').length === 1 && ch.all(n => n.cls().includes('arc-vchip-tr')).length === 1 && /^[a-zāīūʿʾ ]+$/i.test(ch.all(n => n.cls().includes('arc-vchip-tr'))[0].textContent) && ch.all(n => n.cls().includes('arc-vchip-en')).length === 1, 'a verb chip is vowelled Arabic (rtl), its transliteration and its English');
+    chipBy(/Past/).click();
+    ok(vchips().length === 1 && /^1 sentence to practise/.test(count()), 'a tense chip narrows the verb chips to the verbs irregular in that tense');
+    chipBy(/Present/).click();
+    ok(vchips().length === 1 && /^2 sentences/.test(count()), 'two tenses: قَالَ in both');
+    vchips()[0].click();
+    ok(prefs().verbs.length === 1 && vchips()[0].cls().includes('on'), 'tapping a verb chip selects it (saved in talaqa.arcade)');
+    chipBy(/Past/).click(); chipBy(/Present/).click(); chipBy(/Future/).click();
+    ok(prefs().verbs.length === 0 && vchips().length === 1 && /^1 sentence/.test(count()), 'a verb that no longer applies is dropped when the tenses change');
+    chipBy(/Future/).click();
+    W.ARArcade.sheet(gl);
+    ok(chipBy(/^Irregular \(weak\)$/).cls().includes('on') && vchips().length === 2, 'the choice is remembered');
+    { let got = null; const run = W.GameRound.run; W.GameRound.run = (h, cfg) => { got = cfg; };
+      W.ARArcade.startShelf(gl, 't');
+      ok(got && got.irr && got.irr.mode === 'irr' && got.noRecord === true, 'an irregular round carries the filter and is a practice round');
+      const ids = dealt(got.irr, got.topics);
+      ok(ids.size === 3 && [...ids].every(id => W.AR_IRREGULAR[rowOf(id).t].indexOf(rowOf(id).v) !== -1), 'an irregular round deals only irregular items, all of them');
+      chipBy(/^Regular$/).click();
+      W.ARArcade.startShelf(gl, 't');
+      ok(got.irr.mode === 'reg' && got.noRecord === true, 'a regular round is a practice round too');
+      const rids = dealt(got.irr, got.topics);
+      ok(rids.size === 2 && [...rids].every(id => (W.AR_IRREGULAR[rowOf(id).t] || []).indexOf(rowOf(id).v) === -1), 'a regular round deals only the regular items');
+      chipBy(/^All$/).click();
+      W.ARArcade.startShelf(gl, 't');
+      ok(got.irr === undefined && !got.noRecord, 'All: no filter, and the round keeps its record');
+      chipBy(/^Irregular \(weak\)$/).click();
+      ok(!!mix, 'the mix tile exists');
+      W.ARArcade.startShelf(mix, 't');
+      ok(got.irr === undefined && !got.noRecord, 'the mix never gets the filter');
+      const all = new Set(); for (let i = 0; i < 120; i++) { const it = GI.next('imir', 2, rng, {}); if (it) all.add(it.kind + ':' + (it.topic || '')); }
+      ok(all.size >= 2, 'the mix still deals every kind');
+      W.ARArcade.startShelf(gl, 'c');
+      ok(got.irr.mode === 'irr' && got.duration === 60000, 'the timed mode carries it as well');
+      W.GameRound.run = run;
+    }
+    W.AR_IRREGULAR = { madi: [], mudari: [], mustaqbal: [], amr: [] };
+    W.ARArcade.sheet(gl);
+    ok(/No sentences match/.test(count()) && startBtns().every(b => b.disabled), 'no irregular sentences: a plain message, the start buttons are disabled');
+    ok(!/[–—]/.test(count()), 'no dashes in the line');
+    W.AR_IRREGULAR = { madi: ['قَالَ'], mudari: ['قَالَ'], mustaqbal: ['رَمَى'], amr: [] };
+    W.ARArcade.sheet(gl);
+    ok(startBtns().every(b => !b.disabled), 'and live again when there are some');
+    { const key = 'afal:t', before = JSON.stringify([GS.stats(key), GS.pb(key)]);
+      chipBy(/^Irregular \(weak\)$/).click();
+      W.GameRound.run(STAGE, { key, title: 'Afʿāl', kind: 'afal', count: 1, duration: null, irr: { mode: 'irr', verbs: [] }, noRecord: true, onExit() {} });
+      await sleep(30);
+      ok(/Practice, no record/.test(byCls('g-pb')[0].textContent), 'the round says practice, no record in the record\'s place');
+      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !/Practice round, no record/.test(allText()); i++) await sleep(50);
+      ok(/Practice round, no record/.test(allText()), 'the end screen says practice round, no record: ' + allText().slice(0, 160));
+      ok(JSON.stringify([GS.stats(key), GS.pb(key)]) === before && !GS.pb(key), 'a practice round records nothing');
+    }
+    W.AR_BANK = keepB; W.AR_IRREGULAR = keepI; GI.reset(); wipeSrs(); delete store['talaqa.arcade'];
+  }
+
   // ---- storage: nothing foreign -------------------------------------------------------------------------------------------------------------------------------------
   const keys = [...new Set(written)];
   ok(keys.length > 5 && keys.every(k => k.indexOf('talaqa.') === 0), 'every key written starts talaqa.: ' + keys.filter(k => k.indexOf('talaqa.') !== 0));

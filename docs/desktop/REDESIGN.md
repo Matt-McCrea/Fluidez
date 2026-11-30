@@ -1,5 +1,7 @@
 # Desk redesign after the learner walks (1 Dec 2026)
 
+**Later ruling (Matthew, 1 Dec): no time estimates anywhere.** They were far off. Every mention of minutes or hours below is void; show counts of lessons and steps only.
+
 Matthew: the apps must be separate, not one front page; how to reach the first lesson, a particular lesson, a tense or a grammar question is not intuitive; names hide things; it is not clear how many lessons a unit has. Two fresh testers (a beginner and a B1 returner) walked Fluidez and agreed. This file overrides SPEC.md where they differ. House rules of SPEC.md still hold (plain browser JS, no dashes in learner text, no timers, streaks, scores).
 
 ## Words on screen

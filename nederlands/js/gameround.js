@@ -55,7 +55,7 @@ window.GameRound = (function () {
        can be raced by the next one. Only timed rounds carry a ghost: in sudden
        death the thing you are chasing is how FAR you got, and there is no
        shared clock to line two runs up against. */
-    var curve = [], ghost = !!(cfg.duration && (cfg.ghostAt || GS.hasGhost(cfg.key)));
+    var curve = [], ghost = !!(cfg.duration && !cfg.practice && (cfg.ghostAt || GS.hasGhost(cfg.key)));
     /* Whose round the ghost is. Your own record by default; js/liga.js passes
      * a friend's curve, and names them, because "▼ 12" against an unnamed
      * opponent is a number and "Ana ▼ 12" is a race. */
@@ -159,8 +159,10 @@ window.GameRound = (function () {
       resolve(r);
     });
 
-    var pb = cfg.pb != null ? cfg.pb : GS.pb(cfg.key);
-    pbEl.textContent = pb ? (cfg.pbLabel || 'PB') + ' ' + GS.fmt(pb) : '';
+    /* cfg.practice: a round with a "Which verbs" filter. It is not a record round: nothing is
+     * written to the tile's record, rating or history, and no record is chased. */
+    var pb = cfg.practice ? 0 : cfg.pb != null ? cfg.pb : GS.pb(cfg.key);
+    pbEl.textContent = cfg.practice ? UI.t('oefenronde, geen record', 'practice round, no record') : pb ? (cfg.pbLabel || 'PB') + ' ' + GS.fmt(pb) : '';
     if (perItemClock) { secsEl.classList.add('g-run'); }
     function drawLives() {
       if (!lives) return;
@@ -383,7 +385,7 @@ window.GameRound = (function () {
       /* Not in Palabras or Frases: their grind already deals a missed item
        * first, tapped, and this would ask it a second time, typed. */
       var grinds = cfg.kind === 'woorden' || cfg.kind === 'zinnen';
-      if (!cfg.deck && !cfg.draw && !grinds && seen > 0 && seen % 4 === 3 && GI.missDeck) {
+      if (!cfg.deck && !cfg.draw && !grinds && !cfg.vf && seen > 0 && seen % 4 === 3 && GI.missDeck) {
         /* Checked AFTER building the item, not before: usedPrompts is keyed by
          * keyOf(), which is the prompt as it ends up on screen, and a deck
          * entry does not know yet whether it will be asked typed or tapped. */
@@ -403,7 +405,7 @@ window.GameRound = (function () {
         var got = cfg.draw ? cfg.draw(rng)
                 : cfg.deck ? GI.deckItem(cfg.deck, rng)
                             : GI.next(cfg.kind, rung, rng,
-                                { tenses: cfg.tenses, topics: cfg.topics, theme: cfg.theme, themes: cfg.themes,
+                                { tenses: cfg.tenses, topics: cfg.topics, vf: cfg.vf, theme: cfg.theme, themes: cfg.themes,
                                   grind: grindState, count: cfg.count || 0, gkind: cfg.kind });
         if (!got) continue;
         fallback = got;
@@ -795,14 +797,14 @@ window.GameRound = (function () {
       /* Everything the round already knew and used to throw away: how many
        * items were dealt, how many were right, and how long it actually ran
        * (the clock, or the wall time for a sudden-death round with no clock). */
-      var res = GS.record(cfg.key, {
+      var res = cfg.practice ? { isPb: false, pb: 0, prevPb: 0, gap: 0, todayBest: 0 } : GS.record(cfg.key, {
         score: score, combo: bestCombo, band: band0, run: bestRun,
         seen: seen, right: right,
         ms: cfg.duration || (startedAt ? Date.now() - startedAt : 0),
         curve: curve
       });
       // a Rustig round has no clock, so it is not rated
-      var rated = cfg.award || counted ? null : GS.rate(cfg.key, score);
+      var rated = cfg.award || counted || cfg.practice ? null : GS.rate(cfg.key, score);
       /* A round that answers to somebody else says so here, in place of the
        * personal-best line: js/liga.js files the round and returns where it
        * leaves you in the week. */
@@ -821,6 +823,8 @@ window.GameRound = (function () {
 
       if (said) {
         over.appendChild(said);
+      } else if (cfg.practice) {
+        over.appendChild(el('div', 'g-over-verdict', UI.t('Oefenronde, geen record', 'Practice round, no record')));
       } else if (res.isPb) {
         over.appendChild(el('div', 'g-over-verdict pb',
           res.prevPb ? UI.t('Nieuw record! ', 'New record! ') + GS.fmt(res.gap) + UI.t(' meer dan eerder', ' more than before') : UI.t('Je eerste record', 'Your first record')));
@@ -875,7 +879,7 @@ window.GameRound = (function () {
       // dealer has no ladder to have climbed (js/liga.js has both).
       if (!cfg.award) stat('×' + (1 + Math.min(bestCombo, 10) * 0.1).toFixed(1), 'best combo');
       if (!cfg.draw) stat(band0, 'reached');
-      stat(String(res.todayBest ? GS.fmt(res.todayBest) : '0'), 'best today');
+      if (!cfg.practice) stat(String(res.todayBest ? GS.fmt(res.todayBest) : '0'), 'best today');
       over.appendChild(stats);
 
       if (misses.length) {
@@ -895,6 +899,7 @@ window.GameRound = (function () {
         over.appendChild(el('p', 'g-over-note',
           cfg.kind === 'woorden' || cfg.kind === 'zinnen'
             ? 'These come first in your next round.'
+            : cfg.vf ? 'These come back in your other rounds.'
             : 'These come back: one question in four is one you missed.'));
       }
 

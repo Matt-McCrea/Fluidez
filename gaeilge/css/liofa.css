@@ -886,3 +886,11 @@ h2, .arc-stats-top h2, .arc-top {
 .arc-ct-title { margin:16px 0 0; font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--accent-2); }
 .arc-ct-title + .arc-ctable { margin-top:6px; }
 .arc-ct-h { overflow-wrap:break-word; }
+
+/* Which verbs: the irregular-verb chips show the verb with its English underneath */
+.arc-vchip { display:inline-flex; flex-direction:column; align-items:flex-start; gap:1px; line-height:1.2; max-width:100%; text-align:left; }
+.arc-vchip b { font-weight:650; }
+.arc-vchip-en { font-size:.7rem; font-weight:400; overflow-wrap:anywhere; }
+.arc-vf-verbs { margin-top:10px; }
+.arc-vf-note { margin:10px 0 0; }
+.arc-mode:disabled { opacity:.45; cursor:not-allowed; }

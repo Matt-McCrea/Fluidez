@@ -295,6 +295,80 @@
     return s;
   }
 
+  /* ---- the Verbs tile's "Which verbs" row: all, irregular (weak) or regular ------------------- */
+  function irrPref() {
+    var v = loadArc().irr || {};
+    return { mode: v.mode === 'irr' || v.mode === 'reg' ? v.mode : 'all', verbs: Array.isArray(v.verbs) ? v.verbs.slice() : [] };
+  }
+  function saveIrr(p) { var a = loadArc(); a.irr = { mode: p.mode, verbs: p.verbs }; saveArc(a); }
+  /* The filter a round starts with, or null when every verb is wanted. Only the Verbs tile asks. */
+  function irrFilter(g) {
+    if (g.key !== 'afal') return null;
+    var p = irrPref();
+    return p.mode === 'all' ? null : { mode: p.mode, verbs: p.mode === 'irr' ? p.verbs : [] };
+  }
+  function verbInfo(v) { return (window.AR_VERBS || []).filter(function (x) { return x.v === v; })[0] || null; }
+  function verbEn(v) { var x = verbInfo(v); return x ? String(x.en).replace(/^to /, '').split(/[,;]/)[0] : ''; }
+  function verbRank(v) { var x = verbInfo(v); return x ? x.r : 1e9; }
+  /* Irregular verbs with sentences in the chosen tenses (any tense when none is chosen), commonest first. */
+  function irrVerbList(topics) {
+    var seen = {}, out = [];
+    GI.gapPool('afal', { topics: topics }).forEach(function (r) {
+      if (GI.isIrr(r) && !seen[r.v]) { seen[r.v] = 1; out.push(r.v); }
+    });
+    return out.sort(function (a, b) { return verbRank(a) - verbRank(b); });
+  }
+  /* Builds the row into wrap and returns its paint(), which re-reads the tense chips. onCount(n): how many sentences a round could ask. */
+  function irrSection(wrap, g, onCount) {
+    var box = el('div', 'arc-irrsel');
+    var modes = el('div', 'arc-chips'), verbsBox = el('div', 'arc-chips arc-vchips'), count = el('p', 'arc-sub arc-irrcount');
+    var pref = irrPref(), showAll = false, mby = {};
+    var LABEL = [['all', 'All'], ['irr', 'Irregular (weak)'], ['reg', 'Regular']];
+    function paint() {
+      var topics = chosen(g.key), list = irrVerbList(topics);
+      var keep = pref.verbs.filter(function (v) { return list.indexOf(v) !== -1; });
+      if (keep.length !== pref.verbs.length) { pref.verbs = keep; saveIrr(pref); }
+      Object.keys(mby).forEach(function (k) { mby[k].classList.toggle('on', k === pref.mode); mby[k].setAttribute('aria-pressed', k === pref.mode ? 'true' : 'false'); });
+      clear(verbsBox);
+      verbsBox.hidden = pref.mode !== 'irr';
+      if (pref.mode === 'irr') {
+        var shown = showAll ? list : list.slice(0, 12);
+        pref.verbs.forEach(function (v) { if (shown.indexOf(v) === -1) shown.push(v); });
+        shown.forEach(function (v) {
+          var b = button('arc-chip arc-vchip' + (pref.verbs.indexOf(v) !== -1 ? ' on' : ''), null, function () {
+            var i = pref.verbs.indexOf(v);
+            if (i === -1) pref.verbs.push(v); else pref.verbs.splice(i, 1);
+            saveIrr(pref); paint();
+          });
+          b.setAttribute('aria-pressed', pref.verbs.indexOf(v) !== -1 ? 'true' : 'false');
+          b.appendChild(UI.ar(v, 'arc-vchip-ar'));
+          b.appendChild(el('span', 'arc-vchip-tr', window.AR && AR.translit ? AR.translit(v) : ''));
+          b.appendChild(el('span', 'arc-vchip-en', verbEn(v)));
+          verbsBox.appendChild(b);
+        });
+        if (list.length > 12) {
+          verbsBox.appendChild(button('arc-chip arc-vchip-more', showAll ? 'Show fewer' : 'Show all (' + list.length + ')', function () { showAll = !showAll; paint(); }));
+        }
+      }
+      var f = irrFilter(g);
+      var n = GI.gapPool('afal', { topics: topics, irr: f || undefined }).length;
+      count.textContent = !n ? 'No sentences match these choices. Choose other tenses or verbs.'
+        : n + (n === 1 ? ' sentence' : ' sentences') + (f ? ' to practise. Practice round, no record.' : '');
+      count.classList.toggle('none', !n);
+      onCount(n);
+    }
+    LABEL.forEach(function (m) {
+      mby[m[0]] = button('arc-chip', m[1], function () { pref.mode = m[0]; saveIrr(pref); paint(); });
+      modes.appendChild(mby[m[0]]);
+    });
+    box.appendChild(el('div', 'arc-group', 'Which verbs'));
+    box.appendChild(modes);
+    box.appendChild(verbsBox);
+    box.appendChild(count);
+    wrap.appendChild(box);
+    return paint;
+  }
+
   function sheet(g, noPush) {
     if (g.key === 'huruf') { pushView('huruf'); window.ARHuruf.path(); return; }
     if (noPush) VIEW = 'sheet'; else pushView('sheet');
@@ -307,7 +381,7 @@
     wrap.appendChild(tb);
     wrap.appendChild(el('p', 'arc-sub', g.en + '. ' + g.rule));
 
-    var units = unitsFor(g);
+    var units = unitsFor(g), onTense = null, startBtns = [], irrOpen = true;
     if (units.length > 1) {
       wrap.appendChild(el('div', 'arc-group', 'Topics'));
       var chips = el('div', 'arc-chips');
@@ -316,6 +390,7 @@
       var paint = function () {
         all.classList.toggle('on', !sel.length);
         Object.keys(byKey).forEach(function (k) { byKey[k].classList.toggle('on', sel.indexOf(k) !== -1); });
+        if (onTense) onTense();
       };
       all.addEventListener('click', function () { sel = []; saveChosen(g.key, sel); paint(); });
       chips.appendChild(all);
@@ -335,8 +410,14 @@
           chips.appendChild(cw);
         } else chips.appendChild(b);
       });
-      paint();
       wrap.appendChild(chips);
+      if (g.key === 'afal' && window.AR_IRREGULAR) {
+        onTense = irrSection(wrap, g, function (n) {
+          irrOpen = n > 0;
+          startBtns.forEach(function (b) { b.disabled = !irrOpen; });
+        });
+      }
+      paint();
     } else if (units.length === 1 && hasCard(units[0].card)) {
       wrap.appendChild(button('arc-wtbtn', 'Read the card', function () { cardScreen(units[0].card, units[0]); }));
     }
@@ -433,7 +514,9 @@
       t.appendChild(document.createTextNode(' ' + tr));
       b.appendChild(t);
       b.appendChild(el('span', null, note));
-      b.addEventListener('click', function () { startShelf(g, m); });
+      b.addEventListener('click', function () { if (!b.disabled) startShelf(g, m); });
+      b.disabled = !irrOpen;
+      startBtns.push(b);
       modes.appendChild(b);
     };
     mode('t', 'هَادِئ', 'Hādiʾ', '10 questions, no clock; speed only adds points');
@@ -474,6 +557,8 @@
     if (m === 't') { cfg.count = 10; cfg.duration = null; } else cfg.duration = 60000;
     var sel = chosen(g.key);
     if (sel.length) cfg.topics = sel;
+    var irf = irrFilter(g);
+    if (irf) { cfg.irr = irf; cfg.noRecord = true; }       // practice round: never sets or beats the tile's record
     if (g.key === 'kalimat') { var wth = chosenWordTheme(); if (wth) cfg.theme = wth; }
     if (g.key === 'ibarat' || g.key === 'imir') cfg.pv = chosenVariety();
     if (g.key === 'ibarat' && focusThemes(chosenFocus()).length) cfg.themes = focusThemes(chosenFocus());     // the Play mix ignores the focus

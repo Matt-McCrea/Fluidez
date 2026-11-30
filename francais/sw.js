@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v482670e2';
+var CACHE_VERSION = 'v7fbf8e99';
 var CACHE_NAME = 'couramment-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -39,6 +39,7 @@ var ASSETS = [
   './data/word-audio.js',
   './data/cards.js',
   './data/gaps-vb.js',
+  './data/irregular.js',
   './data/gaps-genre.js',
   './data/gaps-pron.js',
   './data/gaps-neg.js',

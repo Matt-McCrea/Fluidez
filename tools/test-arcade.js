@@ -1044,7 +1044,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const modes = has('arc-mode');
     ok(modes.length === 2 && /Tranquilo · 10 preguntas/.test(textOf(modes[0])) &&
        /Contrarreloj · 60 s/.test(textOf(modes[1])), 'the sheet does not offer Tranquilo and Contrarreloj');
-    const chips = has('arc-chip');
+    const chips = has('arc-chip').filter(n => !n.parentNode.cls().includes('arc-vmode'));
     ok(chips.length === 2 + W.ENGINE.TENSES.length && /Todos los de tu nivel/.test(textOf(chips[0])),
        `the tense picker has ${chips.length} chips`);
     ok(chips[0].cls().includes('on'), '"Todos los de tu nivel" is not the default');
@@ -2439,6 +2439,88 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.grrecent'].forEach(k => localStorage.removeItem(k));
   W.SRS._reset(); GI.reset();
   console.log('  grammar tiles: banks gated, dealing, levels, tags, Jugar mix, misses, board, sheets, cards, progress');
+}
+
+/* ---- Verbos: "Qué verbos" (all / irregular / regular, and which irregular verbs) ------------- */
+{
+  const GI = W.GameItems, has = cls => STAGE.all(n => n.cls().includes(cls));
+  const textOf2 = n => n.textContent;
+  ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.vgrecent'].forEach(k => localStorage.removeItem(k));
+  W.SRS._reset(); W.arcadeFull = false; W.Profile.set('B1'); GI.reset();
+  const rounds = [], realRun = W.GameRound.run;
+  W.GameRound.run = (h, cfg) => { rounds.push(cfg); };
+  try {
+    W.Games.setListRenderer(function () { W.Shell.go(); });
+    W.Shell.go();
+    has('arc-tile')[0].click();                                   // the Verbos sheet
+    ok(has('arc-group').some(n => textOf2(n) === 'Qué verbos'), 'the Verbos sheet has no "Qué verbos" row');
+    const modeBtn = lab => has('arc-chip').filter(n => textOf2(n) === lab)[0];
+    ok(['Todos', 'Irregulares', 'Regulares'].every(l => modeBtn(l)), 'the three choices are not there');
+    ok(modeBtn('Todos').cls().includes('on'), 'All is not the default');
+    ok(!has('arc-vchip').length, 'verb chips are showing under All');
+    // irregular: chips of verbs, each irregular in some chosen tense, commonest first, about 12
+    modeBtn('Irregulares').click();
+    let chips = has('arc-vchip');
+    ok(chips.length >= 10 && chips.length <= 13, `${chips.length} irregular verb chips, wanted about 12`);
+    ok(chips.every(c => c.all(n => n.tagName === 'SMALL').length === 1), 'a verb chip has no English');
+    ok(has('arc-vmore').length === 1 && /^ver todos \(\d+\)$/.test(textOf2(has('arc-vmore')[0])), 'no "show all (N)"');
+    ok(/frases con esta mezcla/.test(textOf2(has('arc-vline')[0])) && /sin récord/.test(textOf2(has('arc-vline')[0])), 'no sentence count line');
+    // the filter respects the tense: in the imperfect only ir, ser, ver
+    const tenseChip = lab => has('arc-chip').filter(n => textOf2(n) === lab)[0];
+    tenseChip('Imperfecto').click();
+    const names = () => has('arc-vchip').map(c => c.children[0].textContent).sort().join(' ');
+    ok(names() === 'ir ser ver', `imperfect irregular chips: ${names()}`);
+    // tap one: selected, remembered, and a tense change drops what no longer applies
+    has('arc-vchip').filter(c => c.children[0].textContent === 'ser')[0].click();
+    ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vverbs.join() === 'ser', 'the verb pick was not remembered');
+    ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vmode === 'irr', 'the mode was not remembered');
+    tenseChip('Futuro').click(); tenseChip('Imperfecto').click();
+    ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vverbs.length === 0, 'a verb that no longer applies stayed selected');
+    tenseChip('Imperfecto').click();
+    // sentences: only those of the chosen verbs and tenses; a practice round carrying the filter
+    has('arc-vchip').filter(c => c.children[0].textContent === 'ser')[0].click();
+    has('arc-mode')[0].click();
+    const cfg = rounds[rounds.length - 1];
+    ok(cfg && cfg.key === 'verbos2:t' && cfg.practice === true && cfg.vfilter && cfg.vfilter.mode === 'irr' && cfg.vfilter.verbs.join() === 'ser', 'the round did not carry the filter as a practice round');
+    for (let i = 0; i < 40; i++) {
+      const it = GI.draw('sverb', 3, Math.random, { tenses: ['imperfecto'], vfilter: cfg.vfilter });
+      ok(it && it.id === 'vt:ser:imperfecto', `filtered draw gave ${it && it.id}`);
+    }
+    // regular: no irregular verb ever
+    for (let i = 0; i < 60; i++) {
+      const it = GI.draw('sverb', 3, Math.random, { tenses: ['presente', 'preterito'], vfilter: { mode: 'reg', verbs: [] } });
+      const m = it && /^vt:([^:]+):(.+)$/.exec(it.id);
+      ok(m && !GI.irregularIn(m[1], m[2]), `regular round dealt ${it && it.id}`);
+    }
+    // none available: start buttons off, with a plain message
+    {
+      const keepGaps = W.VERB_GAPS.slice(); W.VERB_GAPS.length = 0; GI.reset();
+      W.Shell.go(); has('arc-tile')[0].click();
+      ok(has('arc-mode').length === 2 && has('arc-mode').every(b => b.disabled), 'the start buttons are not off with no sentences');
+      ok(/No hay frases/.test(textOf2(has('arc-vline')[0])), 'no plain message with no sentences');
+      keepGaps.forEach(x => W.VERB_GAPS.push(x)); GI.reset();
+    }
+    GI.reset();
+    const rounds0 = rounds.length;
+    // the mix, Hoy and the weekly check never see the filter
+    const mix = GI.draw('smix', 3, Math.random, { tenses: null });
+    ok(mix !== undefined, 'the mix still deals');
+    // count and the disabled state: imperfect + regular has sentences; a made-up empty case is checked on the function
+    ok(GI.verbSentenceCount(['imperfecto'], { mode: 'irr', verbs: ['hablar'] }) === 0, 'a regular verb has irregular sentences');
+    ok(rounds.length === rounds0, 'a round started on its own');
+    // no record: a practice round neither files nor shows a record
+    W.GameRound.run = realRun;
+    const host = new El('div'); const before = JSON.stringify(W.GameScore.profileOf('verbos2:t'));
+    const savedT = global.setTimeout; global.setTimeout = fn => 0;
+    try { W.GameRound.run(host, { key: 'verbos2:t', title: 'Verbos', kind: 'sverb', count: 10, duration: null, tapFirst: true, practice: true,
+      vfilter: { mode: 'irr', verbs: [] }, hue: '#b5711a', onExit() {} }); } catch (e) { ok(false, 'practice round threw ' + e.message); }
+    global.setTimeout = savedT;
+    ok(JSON.stringify(W.GameScore.profileOf('verbos2:t')) === before, 'a practice round filed a record');
+    ok(host.all(n => n.cls().includes('g-pb')).every(n => /sin récord/.test(textOf2(n))), 'the record spot does not say practice round, no record');
+  } finally { W.GameRound.run = realRun; }
+  ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.vgrecent'].forEach(k => localStorage.removeItem(k));
+  W.SRS._reset(); GI.reset();
+  console.log('  verbos filter: modes, chips by tense, remembered, regular and irregular rounds, practice, no record');
 }
 
 console.log('\nChecks run: ' + checks);

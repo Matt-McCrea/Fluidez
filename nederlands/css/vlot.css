@@ -931,3 +931,11 @@ h2, .g-prompt, .g-over-score, .arc-stats-top h2, .arc-jugar-k, .arc-name, .arc-m
 /* the Today round keeps De Stijl's square corners (hoy.js injects its styles later, hence the doubled class) */
 .hoy-card.hoy-card, .hoy-btn.hoy-btn, .hoy-opt.hoy-opt, .hoy-in.hoy-in, .hoy-fb.hoy-fb, .hoy-miss.hoy-miss, .hoy-sel.hoy-sel, .hoy-back.hoy-back { border-radius:0; border-width:2px; }
 .voice-mute.voice-mute { border-radius:0; border-width:2px; }
+
+/* Which verbs: the irregular-verb chips show the verb with its English underneath */
+.arc-vchip { display:inline-flex; flex-direction:column; align-items:flex-start; gap:1px; line-height:1.2; max-width:100%; text-align:left; }
+.arc-vchip b { font-weight:650; }
+.arc-vchip-en { font-size:.7rem; font-weight:400; overflow-wrap:anywhere; }
+.arc-vf-verbs { margin-top:10px; }
+.arc-vf-note { margin:10px 0 0; }
+.arc-mode:disabled { opacity:.45; cursor:not-allowed; }

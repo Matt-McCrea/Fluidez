@@ -659,3 +659,14 @@ a.arc-mode { text-decoration:none; }
 .arc-gram { margin-bottom:6px; }
 .arc-gram .arc-rule { font-size:.82rem; }
 .arc-tcard .arc-conj td.arc-conj-p { color:var(--text); font-size:.86rem; font-weight:700; }
+
+/* Verbos: "Qué verbos" (all, irregular, regular) and the irregular verb chips */
+.arc-vverbs { margin:10px 0 0; }
+.arc-vchip { display:inline-flex; flex-direction:column; align-items:flex-start; gap:1px; text-align:left; padding:7px 12px; line-height:1.15; }
+.arc-vchip b { font-weight:900; font-size:.9rem; }
+.arc-vchip small { font-size:.74rem; font-weight:600; color:var(--muted); max-width:11em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.arc-vchip.on small { color:#fff; }
+.arc-vmore { align-self:center; background:var(--chiva-yellow, #ffc20e); }
+.arc-vline { margin:8px 0 12px; font-size:.86rem; font-weight:700; color:var(--muted); min-height:1.2em; }
+.arc-vline:empty { display:none; }
+.arc-mode:disabled, .arc-mode.off { opacity:.45; cursor:not-allowed; box-shadow:none; }

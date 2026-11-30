@@ -912,3 +912,11 @@ h2, .arc-brand, .arc-jugar-k, .arc-stats-top h2, .g-over-eyebrow {
 
 /* the little page sits on one solid panel, so no background pattern runs behind its text */
 .arc-tcard { background:var(--bg); border:1px solid var(--border); border-radius:var(--radius, 14px); padding:20px 12px 30px; margin:12px auto 24px; max-width:min(560px, calc(100% - 16px)); box-sizing:border-box; }
+
+/* Which verbs (Verbes sheet): the irregular-verb chips show the verb with its English underneath */
+.arc-vchip { display:inline-flex; flex-direction:column; align-items:flex-start; gap:1px; line-height:1.2; max-width:100%; text-align:left; }
+.arc-vchip b { font-weight:650; }
+.arc-vchip-en { font-size:.7rem; font-weight:400; overflow-wrap:anywhere; }
+.arc-vf-verbs { margin-top:10px; }
+.arc-vf-note { margin:10px 0 0; }
+.arc-mode:disabled { opacity:.45; cursor:not-allowed; }

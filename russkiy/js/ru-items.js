@@ -106,7 +106,17 @@ window.RUItems = (function () {
       var f = pool.filter(function (g) { return only.indexOf(g.t) !== -1; });
       if (f.length) pool = f;
     }
+    if (opts && opts.irr) pool = pool.filter(function (g) { return irrMatch(g, opts.irr); });
     return pool;
+  }
+  /* The Verbs tile's "Which verbs" filter: opts.irr = { mode: 'irr' | 'reg', verbs: [infinitives] }.
+   * Irregular is per verb AND tense (data/irregular.js, built by tools/ru/build-irregular.js). */
+  function isIrr(g) { var l = (window.RU_IRREGULAR || {})[g.t]; return !!(l && l.indexOf(g.v) !== -1); }
+  function irrMatch(g, irr) {
+    var i = isIrr(g);
+    if (irr.mode === 'reg') return !i;
+    if (irr.mode === 'irr') return i && (!irr.verbs || !irr.verbs.length || irr.verbs.indexOf(g.v) !== -1);
+    return true;
   }
   function dealGap(kind, rng, opts) {
     var pool = gapPool(kind, opts);
@@ -564,7 +574,7 @@ window.RUItems = (function () {
     GAP_KINDS: GAP_KINDS, GRAMMAR_KINDS: GRAMMAR_KINDS,
     draw: draw, next: next, grade: grade, reset: reset, words: words, phraseWords: phraseWords,
     deckItem: deckItem, missDeck: missDeck, knownCard: knownCard, answeredRight: answeredRight,
-    bankCount: bankCount, bank: bank, topicsOf: topicsOf, gapId: gapId,
+    bankCount: bankCount, bank: bank, gapPool: gapPool, isIrr: isIrr, topicsOf: topicsOf, gapId: gapId,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, verbsKnown: verbsKnown, gapCoverage: gapCoverage,
     grindThemes: grindThemes, grindList: wordList, phraseList: phraseList, prettyTheme: prettyTheme, thousands: thousands,
     textOf: textOf, trOf: trOf

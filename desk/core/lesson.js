@@ -598,7 +598,6 @@
     });
     return ul;
   }
-  function minsOf(part, it) { return D.mins ? D.mins(part, it) : (it && it.m) || 0; }
   D.screen('part:lesson', function (host, args) {
     var c = args.ch, L = args.item; if (!L) { host.appendChild(D.el('p', 'muted', 'There are no lessons in this unit yet.')); return; }
     var list = args.list || c.lessons || [], at = list.indexOf(L) + 1;

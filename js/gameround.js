@@ -72,7 +72,7 @@ window.GameRound = (function () {
        can be raced by the next one. Only timed rounds carry a ghost: in sudden
        death the thing you are chasing is how FAR you got, and there is no
        shared clock to line two runs up against. */
-    var curve = [], ghost = !!(cfg.duration && (cfg.ghostAt || GS.hasGhost(cfg.key)));
+    var curve = [], ghost = !!(cfg.duration && (cfg.ghostAt || (!cfg.practice && GS.hasGhost(cfg.key))));
     /* Whose round the ghost is. Your own record by default; js/liga.js passes
      * a friend's curve, and names them, because "▼ 12" against an unnamed
      * opponent is a number and "Ana ▼ 12" is a race. */
@@ -186,8 +186,9 @@ window.GameRound = (function () {
       resolve(r);
     });
 
-    var pb = cfg.pb != null ? cfg.pb : GS.pb(cfg.key);
-    pbEl.textContent = pb ? (cfg.pbLabel || 'PB') + ' ' + GS.fmt(pb) : '';
+    /* cfg.practice: a round on a chosen set (Verbos with a verb filter) neither shows nor sets a record. */
+    var pb = cfg.practice ? 0 : cfg.pb != null ? cfg.pb : GS.pb(cfg.key);
+    pbEl.textContent = cfg.practice ? 'práctica, sin récord' : pb ? (cfg.pbLabel || 'PB') + ' ' + GS.fmt(pb) : '';
     if (perItemClock) { secsEl.classList.add('g-run'); }
     function drawLives() {
       if (!lives) return;
@@ -453,7 +454,7 @@ window.GameRound = (function () {
                                 { silent: cfg.silent, tense: cfg.lockTense, tenses: cfg.tenses,
                                   anyBand: cfg.anyBand, theme: cfg.theme, only: cfg.only,
                                   tapFirst: cfg.tapFirst, grind: grindState, themes: cfg.themes,
-                                  count: cfg.count || 0, gkind: cfg.kind, tile: cfg.tile, tags: cfg.tags });
+                                  count: cfg.count || 0, gkind: cfg.kind, tile: cfg.tile, tags: cfg.tags, vfilter: cfg.vfilter });
         if (!got) continue;
         fallback = got;
         if (!usedPrompts[keyOf(got)]) { item = got; break; }
@@ -949,7 +950,7 @@ window.GameRound = (function () {
       /* Everything the round already knew and used to throw away: how many
        * items were dealt, how many were right, and how long it actually ran
        * (the clock, or the wall time for a sudden-death round with no clock). */
-      var res = GS.record(cfg.key, {
+      var res = cfg.practice ? { isPb: false, pb: 0, todayBest: 0 } : GS.record(cfg.key, {
         score: score, combo: bestCombo, band: band0, run: bestRun,
         seen: seen, right: right,
         ms: cfg.duration || (startedAt ? Date.now() - startedAt : 0),
@@ -957,7 +958,7 @@ window.GameRound = (function () {
       });
       // the daily challenge is one shared round; rating it would mean rating
       // everyone against the same draw, which is a different thing
-      var rated = cfg.key === GS.dailyKey() || cfg.award || counted ? null : GS.rate(cfg.key, score);
+      var rated = cfg.practice || cfg.key === GS.dailyKey() || cfg.award || counted ? null : GS.rate(cfg.key, score);
       /* A round that answers to somebody else says so here, in place of the
        * personal-best line: js/liga.js files the round and returns where it
        * leaves you in the week. */
@@ -976,6 +977,8 @@ window.GameRound = (function () {
 
       if (said) {
         over.appendChild(said);
+      } else if (cfg.practice) {
+        over.appendChild(el('div', 'g-over-verdict', 'Ronda de práctica, sin récord'));
       } else if (res.isPb) {
         over.appendChild(el('div', 'g-over-verdict pb',
           res.prevPb ? '¡Récord! ' + GS.fmt(res.gap) + ' más que antes' : 'Tu primer récord'));
@@ -1030,7 +1033,7 @@ window.GameRound = (function () {
       // dealer has no ladder to have climbed (js/liga.js has both).
       if (!cfg.award) stat('×' + (1 + Math.min(bestCombo, 10) * 0.1).toFixed(1), 'mejor combo');
       if (!cfg.draw) stat(band0, 'llegaste a');
-      stat(String(res.todayBest ? GS.fmt(res.todayBest) : '0'), 'mejor de hoy');
+      if (!cfg.practice) stat(String(res.todayBest ? GS.fmt(res.todayBest) : '0'), 'mejor de hoy');
       over.appendChild(stats);
 
       if (misses.length) {

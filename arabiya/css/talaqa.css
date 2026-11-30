@@ -1022,3 +1022,14 @@ body {
 
 /* the little page sits on one solid panel, so no background pattern runs behind its text */
 .arc-tcard { background:var(--bg); border:1px solid var(--border); border-radius:var(--radius, 14px); padding:20px 12px 30px; margin:12px auto 24px; max-width:min(560px, calc(100% - 16px)); box-sizing:border-box; }
+
+/* "Which verbs" on the Verbs sheet: each verb chip is Arabic, its transliteration and its English */
+.arc-irrsel .arc-chips { margin-bottom:8px; }
+.arc-vchip { display:inline-flex; flex-direction:column; align-items:center; gap:1px; border-radius:6px; padding:6px 12px; min-height:56px; }
+.arc-vchip .arc-vchip-ar { font-size:1.15rem; line-height:1.5; }
+.arc-vchip-tr { font-size:.72rem; line-height:1.2; direction:ltr; }
+.arc-vchip-en { font-size:.7rem; opacity:.85; line-height:1.2; }
+.arc-vchip-more { align-self:center; }
+.arc-irrcount { margin:6px 0 16px; }
+.arc-irrcount.none { color:var(--text); font-weight:650; }
+.arc-mode:disabled { opacity:.45; cursor:default; }

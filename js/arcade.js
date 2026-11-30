@@ -570,6 +570,14 @@
     return ts.filter(function (t) { return known.indexOf(t) !== -1; });
   }
   function saveTenses(ts) { var a = loadArc(); a.tenses = ts; saveArc(a); }
+  /* Verbos, "Qué verbos": all, irregular or regular, and which irregular verbs (none picked = all of them). */
+  function chosenVerbMode() { var m = loadArc().vmode; return m === 'irr' || m === 'reg' ? m : 'all'; }
+  function chosenVerbs() { var v = loadArc().vverbs; return Array.isArray(v) ? v.slice() : []; }
+  function saveVerbPick(mode, verbs) { var a = loadArc(); a.vmode = mode; a.vverbs = verbs; saveArc(a); }
+  function verbFilter() {
+    var m = chosenVerbMode();
+    return m === 'all' ? null : { mode: m, verbs: m === 'irr' ? chosenVerbs() : [] };
+  }
   /* Palabras: "" is the whole ranked list, otherwise one theme that has words. */
   function chosenWordTheme() {
     var a = loadArc(), id = a.wtheme;
@@ -613,6 +621,7 @@
     wrap.appendChild(top);
     wrap.appendChild(el('p', 'arc-sub', g.blurb || g.rule));
 
+    var refreshVerbs = function () {}, modesEl = null;
     if (g.key === 'verbos2' && window.ENGINE && window.ENGINE.TENSES) {
       wrap.appendChild(el('div', 'arc-group', 'Tiempos'));
       var chips = el('div', 'arc-chips');
@@ -624,7 +633,7 @@
         all.classList.toggle('on', !sel.length);
         Object.keys(byKey).forEach(function (k) { byKey[k].classList.toggle('on', sel.indexOf(k) !== -1); });
       }
-      all.addEventListener('click', function () { sel = []; saveTenses(sel); paint(); });
+      all.addEventListener('click', function () { sel = []; saveTenses(sel); paint(); refreshVerbs(); });
       chips.appendChild(all);
       verbosTenses().forEach(function (tkey) {
         var b = el('button', 'arc-chip', tenseLabel(tkey));
@@ -632,7 +641,7 @@
         b.addEventListener('click', function () {
           var i = sel.indexOf(tkey);
           if (i === -1) sel.push(tkey); else sel.splice(i, 1);
-          saveTenses(sel); paint();
+          saveTenses(sel); paint(); refreshVerbs();
         });
         byKey[tkey] = b;
         if (hasCard(tkey)) {
@@ -647,6 +656,58 @@
       });
       paint();
       wrap.appendChild(chips);
+
+      if (window.GameItems && window.GameItems.irregularVerbList) {
+        wrap.appendChild(el('div', 'arc-group', 'Qué verbos'));
+        var vm = el('div', 'arc-chips arc-vmode'), vmode = chosenVerbMode(), vpick = chosenVerbs(), vall = false, vby = {};
+        var vbox = el('div', 'arc-vverbs'), vline = el('p', 'arc-vline');
+        [['all', 'Todos'], ['irr', 'Irregulares'], ['reg', 'Regulares']].forEach(function (m) {
+          var b = el('button', 'arc-chip', m[1]); b.type = 'button';
+          b.addEventListener('click', function () { vmode = m[0]; saveVerbPick(vmode, vpick); refreshVerbs(); });
+          vby[m[0]] = b; vm.appendChild(b);
+        });
+        wrap.appendChild(vm); wrap.appendChild(vbox); wrap.appendChild(vline);
+        refreshVerbs = function () {
+          var GI = window.GameItems, ts = chosenTenses();
+          Object.keys(vby).forEach(function (k) { vby[k].classList.toggle('on', k === vmode); vby[k].setAttribute('aria-pressed', k === vmode ? 'true' : 'false'); });
+          clear(vbox);
+          var list = vmode === 'irr' ? GI.irregularVerbList(ts) : [];
+          if (vmode === 'irr') {
+            var have = {}; list.forEach(function (x) { have[x.inf] = 1; });
+            var kept = vpick.filter(function (v) { return have[v]; });
+            if (kept.length !== vpick.length) { vpick = kept; saveVerbPick(vmode, vpick); }
+            var shown = vall ? list : list.slice(0, 12);
+            vpick.forEach(function (v) { if (!shown.some(function (x) { return x.inf === v; })) shown = shown.concat(list.filter(function (x) { return x.inf === v; })); });
+            var row = el('div', 'arc-chips arc-vchips');
+            shown.forEach(function (x) {
+              var c = el('button', 'arc-chip arc-vchip' + (vpick.indexOf(x.inf) !== -1 ? ' on' : ''));
+              c.type = 'button'; c.setAttribute('aria-pressed', vpick.indexOf(x.inf) !== -1 ? 'true' : 'false');
+              c.appendChild(el('b', null, x.inf)); if (x.en) c.appendChild(el('small', null, x.en));
+              c.addEventListener('click', function () {
+                var i = vpick.indexOf(x.inf);
+                if (i === -1) vpick.push(x.inf); else vpick.splice(i, 1);
+                saveVerbPick(vmode, vpick); refreshVerbs();
+              });
+              row.appendChild(c);
+            });
+            if (list.length > 12) {
+              var more = el('button', 'arc-chip arc-vmore', vall ? 'ver menos' : 'ver todos (' + list.length + ')');
+              more.type = 'button';
+              more.addEventListener('click', function () { vall = !vall; refreshVerbs(); });
+              row.appendChild(more);
+            }
+            vbox.appendChild(row);
+          }
+          var n = GI.verbSentenceCount(ts, vmode === 'all' ? null : { mode: vmode, verbs: vmode === 'irr' ? vpick : [] });
+          vline.textContent = vmode === 'all' ? ''
+            : n ? n + (n === 1 ? ' frase' : ' frases') + ' con esta mezcla. Ronda de práctica, sin récord.'
+                : 'No hay frases con esta mezcla. Cambia los tiempos o los verbos.';
+          if (modesEl) {
+            var off = vmode !== 'all' && !n;
+            Array.prototype.forEach.call(modesEl.children, function (b) { b.disabled = off; b.classList.toggle('off', off); });
+          }
+        };
+      }
     }
 
     if (g.key === 'frases' && window.GameItems && window.GameItems.phraseCoverage) {
@@ -752,6 +813,7 @@
     mode('t', 'Tranquilo · 10 preguntas', 'sin reloj; la rapidez solo suma puntos');
     mode('c', 'Contrarreloj · 60 s', 'el reloj se para si bloqueas el celular');
     wrap.appendChild(modes);
+    modesEl = modes; refreshVerbs();
     h.appendChild(wrap);
   }
   /* CONVERSACIONES: the fourth tile. Every example conversation, with its voices. */
@@ -892,7 +954,10 @@
     VIEW = 'round';
     var extra = m === 't' ? { key: modeKey(g, 't'), count: 10, duration: null }
                           : { key: modeKey(g, 'c'), duration: 60000 };
-    if (g.key === 'verbos2') { var ts = chosenTenses(); if (ts.length) extra.tenses = ts; }
+    if (g.key === 'verbos2') {
+      var ts = chosenTenses(); if (ts.length) extra.tenses = ts;
+      var vf = verbFilter(); if (vf) { extra.vfilter = vf; extra.practice = true; }   // a practice round: no record set or beaten
+    }
     if (g.key === 'palabras') { var wth = chosenWordTheme(); if (wth) extra.theme = wth; }
     if (g.key === 'frases' && focusThemes(chosenFocus()).length) extra.themes = focusThemes(chosenFocus());     // the Jugar mix ignores the focus
     if (g.gram) { var gt = chosenGramTags(g.key); if (gt.length) extra.tags = gt; }
