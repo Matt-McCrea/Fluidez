@@ -155,16 +155,18 @@ function labelFor(c) {
   if (t === 'containsWord') return 'Use the word ' + (c.word || c.w || '');
   if (t === 'question') return 'Ask a question';
   if (t === 'negation') return 'Use a negative';
-  if (t === 'verbForm') return 'Use ' + (c.inf || 'the verb') + ' in the ' + (c.tense || '') + ' form';
-  if (t === 'anyVerbInTense') return 'Use a verb in the ' + (c.tense || '') + ' tense';
+  const TN = { presente: 'present', preterito: 'preterite', imperfecto: 'imperfect', futuro: 'future', condicional: 'conditional', perfecto: 'present perfect', plusc: 'past perfect', presubj: 'present subjunctive', impsubj: 'past subjunctive', impaf: 'command form', impneg: 'negative command', condperf: 'conditional perfect', futperf: 'future perfect', perfsubj: 'present perfect subjunctive', pluscsubj: 'past perfect subjunctive' };
+  const TX = { presente: 'hablo, como, vivo', preterito: 'hablé, comió, fui', imperfecto: 'hablaba, comía, era', futuro: 'hablaré, será', condicional: 'hablaría, sería', perfecto: 'he hablado, ha comido', plusc: 'había hablado, había ido', presubj: 'hable, coma, sea', impsubj: 'hablara, comiera, fuera' };
+  const tname = x => TN[x] || x || 'right';
+  const forms = () => { try { const f = E.conjugate(E.verbByInf(c.inf), c.tense), ps = E.personsFor(c.tense); const u = []; ps.forEach((p, i) => { const v = f[i]; if (v && !/vosotr/.test(p) && u.indexOf(v) < 0) u.push(v); }); return u.length ? ': ' + u.slice(0, 3).join(', ') : ''; } catch (e) { return ''; } };
+  if (t === 'verbForm' || t === 'verbFormAny') return 'Use a form of ' + (c.inf || 'the verb') + ' in the ' + tname(c.tense) + forms();
+  if (t === 'anyVerbInTense') return 'Use a verb in the ' + tname(c.tense) + (TX[c.tense] ? ', like ' + TX[c.tense] : '');
   if (t === 'avoidsAny') return 'Avoid: ' + (c.words || []).slice(0, 4).join(', ');
-  const TN = { presente: 'present', preterito: 'preterite', imperfecto: 'imperfect', futuro: 'future', condicional: 'conditional', perfecto: 'perfect', presubj: 'present subjunctive', impsubj: 'imperfect subjunctive' };
-  if (t === 'person') return 'Write it about ' + c.person;
+  if (t === 'person') return 'Use a verb for ' + c.person;
   if (t === 'avoidsPerson') return 'Do not use ' + c.person;
   if (t === 'verbType') return 'Use a verb that ends in -' + c.ending;
-  if (t === 'verbFormAny') return 'Use ' + c.inf + ' in the ' + (TN[c.tense] || c.tense);
   if (t === 'distinctTenses') return 'Use at least ' + c.n + ' different tenses';
-  if (t === 'connectorFrom') return ({ contraargumentativo: 'Use a linking phrase of contrast (sin embargo, no obstante, ahora bien)', consecutivo: 'Use a linking phrase of result (por lo tanto, así que, de ahí que)', aditivo: 'Use a linking phrase that adds (además, asimismo)', reformulador: 'Use a linking phrase that rephrases (es decir, o sea, en otras palabras)', estructurador: 'Use a linking phrase that orders your points (en primer lugar, por otra parte)', causal: 'Use a linking phrase of cause (ya que, puesto que, dado que)', conclusivo: 'Use a linking phrase that concludes (en conclusión, en definitiva)', atenuador: 'Soften a claim (en cierto modo, hasta cierto punto, al parecer)', comentador: 'Use a linking phrase that moves the topic on (pues bien, ahora bien, así las cosas)', focalizador: 'Put the weight on one thing (sobre todo, en particular, precisamente)', justificativo: 'Use a linking phrase of reason (ya que, puesto que, dado que)', concesivo: 'Use a linking phrase of concession (aunque, a pesar de que)' })[c.class] || 'Use a linking phrase (' + String(c.class || 'any kind') + ')';
+  if (t === 'connectorFrom') return ({ contraargumentativo: 'Use a linking phrase of contrast (sin embargo, no obstante, ahora bien)', consecutivo: 'Use a linking phrase of result (por lo tanto, así que, de ahí que)', aditivo: 'Use a linking phrase that adds (además, asimismo)', reformulador: 'Use a linking phrase that rephrases (es decir, o sea, en otras palabras)', estructurador: 'Use a linking phrase that orders your points (en primer lugar, por otra parte)', causal: 'Use a linking phrase of cause (ya que, puesto que, dado que)', conclusivo: 'Use a linking phrase that concludes (en conclusión, en definitiva)', atenuador: 'Soften a claim (en cierto modo, hasta cierto punto, al parecer)', comentador: 'Use a linking phrase that moves the topic on (pues bien, ahora bien, así las cosas)', focalizador: 'Put the weight on one thing (sobre todo, en particular, precisamente)', justificativo: 'Use a linking phrase of reason (ya que, puesto que, dado que)', concesivo: 'Use a linking phrase of concession (aunque, a pesar de que)', 'ordenador-inicio': 'Open with a phrase that starts the order (en primer lugar, para empezar)', 'ordenador-continuidad': 'Use a phrase that carries the order on (en segundo lugar, por otra parte)', 'ordenador-cierre': 'Close with a phrase that ends the order (por último, para terminar)', 'reformulador-explicativo': 'Use a phrase that rephrases (es decir, o sea)', 'reformulador-recapitulativo': 'Use a phrase that sums up (en resumen, en definitiva)', 'reformulador-rectificativo': 'Use a phrase that corrects (mejor dicho, más bien)', 'reformulador-distanciamiento': 'Use a phrase that brushes a detail aside (de todos modos, en cualquier caso)' })[c.class] || 'Use a linking phrase (sin embargo, además, por eso)';
   if (t === 'subjunctiveAfter') return 'Use the subjunctive after ' + (c.trigger || 'a phrase that asks for it');
   if (t === 'sePassive') return 'Use se for what is done (se venden, se habla)';
   return '';
@@ -322,7 +324,7 @@ function shortTitle(prompt) {
   return t + '…';
 }
 const WDROP = { 'w-u08-02': /nunca he probado/, 'w-u08-16': /he montado/, 'w-u09-08': /soler/, 'w-u43-11': /hubiera/, 'w-u43-04': /hubiera/ };   // checks the checker cannot see in the model answer
-function writingItem(w, c) { const o = writingItem0(w, c); if (WDROP[o.id]) o.checks = o.checks.filter(k => !WDROP[o.id].test(k.label)); return o; }
+function writingItem(w, c) { const o = writingItem0(w, c); if (WDROP[o.id]) o.checks = o.checks.filter(k => !WDROP[o.id].test(k.label)); if (WFACT[o.id]) o.prompt += ' ' + WFACT[o.id]; return plainer(o); }
 function writingItem0(w, c) {
   const t = w.t;
   if (w.src === 'rebuild') {
@@ -384,15 +386,153 @@ const CONJ = n => n;
 function conjTable(inf, tk) {
   const v = E.verbByInf(inf); if (!v) return null;
   const persons = E.personsFor(tk), forms = E.conjugate(v, tk);
-  return { t: 'table', head: ['', inf], rows: persons.map((p, i) => [p, forms[i]]), targetCols: [1] };
+  return { t: 'table', head: ['', inf], rows: persons.map((p, i) => [/^vosotr/.test(p) ? 'vosotros (Spain)' : p, forms[i]]), targetCols: [1] };
 }
 const SCRIPTS = {}; B.forEach(b => Object.assign(SCRIPTS, sb['SCRIPTS_' + b.toUpperCase()]));
+// ---- what a lesson says must be on its page, in plain words
+const momentLines = m => [].concat(...m.map(x => { const a = String(x.es).split('\n'), b = String(x.en || '').split('\n'); return a.map((l, i) => ({ x: plain(l), en: plain(b[i] || '') })); })).filter(o => o.x);
+// The note after a phrase is kept when it says when, where or to whom the phrase is said. Register labels and grammar remarks are not.
+const USE_NOTE = /(?:^|\s)tú(?![a-záéíóúñ])|\b(when|with (?:anyone|someone|an? (?:friend|stranger|person|group|child|customer|teacher|boss|doctor|waiter|colleague|woman|man|superior|neighbour|relative|letter|speech)|people|friends|strangers|older)|to (?:an? (?:friend|stranger|person|group|child|customer|teacher|boss|doctor|waiter|colleague|woman|man|superior|neighbour|relative|letter|speech)|anyone|someone|people|friends|strangers|your)|usted|ustedes|among|friends?|strangers?|older|after you|until|Spain|Colombia|Latin America|blunt|softer|softest|warmer|gentle|safe|rude|written|spoken|letters?|emails?|phone|at the (?:door|table|counter)|writing|speech|polite(?:ly)?|politer|formal|informal|casual|colloquial|standard|everyday|sympathetic|reluctance|reluctant|warm|intimate|firm|firmer|neutral|safest|sincere|joking|ironic|sarcastic)\b/i;
+const NOT_NOTE = /[()]|\b(?:SN|[ABC][12])\b|subjun|indicat|infinit|particip|clause|clausula|antecedent|anaphor|cataphor|deic|clitic|imperfec|condicional|conditional|noun|adjective|verb\b|pronoun|agree|apposit|singular|plural|superlat|negation|nominal|lexical|ativo|ador\b|comentador|gustar.type|register|\+ /i;
+const EN_WORD = /\b(?:the|an?|to|of|with|and|for|is|you|your|as|or|in|when|at|before|after|said|used|among|only)\b/i, ES_WORD = /[ñ¿¡]|\b(?:que|para|por|los|las|una|del|con|de|el|la|se|sin|como|sobre)\b/i;
+const LABEL_WORD = /^(?:very|fairly|semi|more|the|standard|everyday|form|formal|informal|casual|neutral|written|spoken|polite|colloquial|and|or|usted|tú|ustedes)$/;
+function withNote(en, note) {
+  const n = plain(note || '').replace(/[.;]$/, '');
+  if (!n || n.length > 95 || !USE_NOTE.test(n) || NOT_NOTE.test(n) || (ES_WORD.test(n) && !EN_WORD.test(n)) || n.toLowerCase().split(/[^a-záéíóúñ]+/).every(w => !w || LABEL_WORD.test(w))) return en;
+  return en + ' (' + n + ')';
+}
+// Comparison tables stay out, except false friends and forms the lesson shows nowhere else.
+const KEEP_TABLE = {
+  'gr-cognados-a1': { after: 'Ten false friends', head: ['Spanish', 'What it means', 'Careful'] },
+  'gr-numero-sustantivos-a1': { h: 'One and more than one', head: ['One / more than one', 'English', 'How'] },
+  'gr-genero-adjetivo-a1': { h: 'The forms side by side', head: ['Masculine / feminine', 'English', 'How'] },
+  'gr-posesivos-forma-a1': { h: 'The forms side by side', head: ['Spanish', 'English', 'Remember'], only: /^(?:mi libro \/|su casa|nuestra casa)/ },
+  'gr-presente-irregular-a2': { h: 'The verbs in full', head: ['yo, tú, él or usted, nosotros, ellos or ustedes', 'English', 'What changes'] }
+};
+function keepTable(L, k) {
+  return { t: 'table', head: k.head, rows: (L.contrasts || []).filter(c => !/^\s*\*/.test(c.es) && (!k.only || k.only.test(plain(c.es)))).map(c => [plain(c.es).replace(/\b\w*(?:éis|áis|ís), /g, ''), plain(c.en), inline(c.note || '')]), targetCols: [0] };
+}
+const EXTRA_TABLE = { 'gr-pronombre-sujeto-a1': { after: 'The forms', table: { t: 'table', head: ['English', 'Spanish'], rows: [['I', 'yo'], ['you (a friend)', 'tú'], ['he, she, you (polite)', 'él, ella, usted'], ['we', 'nosotros, nosotras'], ['they, you (all)', 'ellos, ellas, ustedes'], ['you (all), only in Spain', 'vosotros, vosotras']], targetCols: [1] } } };
+const EXTRA_WORDS = {
+  'dlg-presentarse': [['sí', 'yes'], ['por favor', 'please'], ['gracias', 'thank you'], ['el azúcar', 'the sugar'], ['aquí', 'here'], ['¡Qué bien!', 'Great!'], ['claro', 'of course'], ['perfecto', 'perfect'], ['aprender español', 'to learn Spanish'], ['practicar inglés', 'to practise English'], ['yo', 'I'], ['Canadá', 'Canada']],
+  'gr-cognados-a1': [['el restaurante', 'the restaurant'], ['el café', 'the coffee; the café'], ['fantástico', 'fantastic'], ['es verdad', "that's true"], ['muy', 'very'], ['popular', 'popular'], ['y', 'and']],
+  'nt-origen-a1': [['Irlanda', 'Ireland']],
+  'fn-establecer-comunicacion-a1': [['Son las tres.', "It's three o'clock."], ['gracias', 'thank you']],
+  'nt-familia-a1': [['la hermana mayor', 'the older sister'], ['el hermano pequeño', 'the little brother']]
+};
+const vosRows = bl => bl.map(b => b.t === 'table' ? Object.assign({}, b, { rows: b.rows.map(r => r.map((c, i) => i === 0 && /^vosotros$/i.test(plain(c)) ? 'vosotros (Spain)' : c)) }) : b);
+// Plain words for text that comes from the openings, the scripts and the grammar notes: [what it says, what it should say]
+const PLAIN_WORDS = [
+  ['Test: if you can ask what and answer with lo, it is a real object, not a periphrasis.', 'Test: if you can ask what and answer with lo, it is a real object, so the verbs are separate.'],
+  ['a tonic pronoun used for emphasis', 'a pronoun such as a mí used for emphasis'],
+  ['Use a dative pronoun and the article, not a possessive: Le cortaron', 'Use le or another indirect object pronoun and the article, not a possessive: Le cortaron'],
+  ['A cleft such as A María fue a quien Juan vio ayer isolates one element as the new information.', 'A split sentence such as A María fue a quien Juan vio ayer picks out one part as the new information.'],
+  ['A cleft isolates the new information', 'A split sentence picks out the new information'],
+  ['Fronting, clefts, lo de and a doubled pronoun', 'Moving a word to the front, splitting the sentence, lo de and a doubled pronoun'],
+  ['when several clitics stack up', 'when several pronouns stack up'], ['Clitic order is fixed', 'The order of the pronouns is fixed'],
+  ['Explicative apposition sits between commas', 'An extra noun that only adds information sits between commas'], ['Without commas, apposition narrows the noun', 'Without commas, the second noun says which one'],
+  ['In a past narrative use anaphoric time', 'In a story about the past, count from the story'],
+  ['take the article and a dative pronoun: Me duele', 'take the article and me, te or le: Me duele'],
+  ['This is deixis, and it depends on your position and your moment.', 'They depend on your position and your moment.'],
+  ['a catalogue of periphrases with precise aspect', 'verb phrases that say exactly how an action goes'],
+  ['Formal Spanish at C1 is not B2 politeness in longer words.', 'Formal Spanish is more than politeness in longer words.'], ['It has its own syntax', 'It has its own sentence patterns'],
+  ['B2 argues to win. C1 argues to be right', 'An ordinary argument tries to win. This one tries to be right'], ['the concession built into the syntax', 'the concession built into the sentence'],
+  ['Only clitics such as le may come between', 'Only small pronouns such as le may come between'], ['only clitics may intervene', 'only small pronouns may come between'],
+  ['A predicative can hide behind the object', 'A second noun can describe the object'], ['The dative of interest asks for a delimited direct object', 'The extra me, te or se asks for a definite amount'],
+  ['With a dative of interest the object must be delimited', 'With the extra me, te or se the object must be a definite amount'],
+  ['A clitic can change meaning', 'A small pronoun can change meaning'], ['Sometimes the clitic is optional', 'Sometimes the pronoun is optional'],
+  ['Deixis moves with the tense', 'Words of time and place move with the tense'], ['Deixis moves with it', 'Words of time and place move with it'], ['Deixis has to move with the tense', 'Words of time and place have to move with the tense'], ['Deictics shift too', 'Words of time, place and person shift too'],
+  ['Deictic adverbs (', 'Adverbs of place ('], ['The definite article, deictic', 'The article'], ['Deictic: obvious from the situation', 'Obvious from the situation'],
+  ['Deixis espacial (A2)', 'Aquí, ahí, allí'], ['Rematización (A2): posesión', 'Lo nuevo al final: posesión'], ['"Deixis am phantasma": narrating', 'Narrating'],
+  ['precise words from the unit', 'precise words'], ['earlier in B2', 'in an earlier unit'],
+  ['Nuestro and vuestro agree in gender and number: nuestra casa, nuestros libros.', 'Nuestro agrees in gender and number: nuestra casa, nuestros libros.'], ['nuestro (Spain: vuestro): agree for gender and number', 'nuestro agrees in gender and number'], ['(and Spain only <i>vuestro</i>) ', ''], ['(and Spain only vuestro) ', ''],
+  ['In quiero, quieres, quiere, queremos, queréis, quieren, the vowel changes everywhere except nosotros and vosotros.', 'In quiero, quieres, quiere, queremos, quieren, the vowel changes everywhere except nosotros.'], ['in four of the six persons', 'in every person but nosotros'],
+  ['never in nosotros or vosotros', 'never in nosotros'], ['(or in <i>vosotros</i>, used only in Spain)', ''], [' (or in vosotros, used only in Spain)', ''],
+  ['In quiero/quieres/queremos, which two forms keep the vowel unchanged?', 'In quiero/quieres/queremos, which form keeps the vowel unchanged?'], ['nosotros and vosotros (Spain)', 'nosotros'], ['tener → tengo, tienes, tiene, tenemos, tenéis, tienen', 'tener → tengo, tienes, tiene, tenemos, tienen'],
+  ['hemos, habéis, han', 'hemos, han'], ['hemos / habéis / han', 'hemos / han'], ['we have / you have / they have', 'we have / they, you (ustedes) have'], ['hablaremos / hablaréis / hablarán', 'hablaremos / hablarán'], ['we / you / they will speak', 'we / they, you (ustedes) will speak'],
+  ['queremos, queréis, quieren', 'queremos, quieren'], ['those four make a boot shape around the two that stay regular', 'the forms that change make a boot shape around the one that stays regular'], ['nosotros untouched, and vosotros in Spain', 'nosotros untouched'],
+  ['quiero, quieres, quiere, queremos, queréis, quieren', 'quiero, quieres, quiere, queremos, quieren'], ['<b>queremos</b>, <b>queréis</b>', '<b>queremos</b>'], ['queremos, queréis, ', 'queremos, '], ['gentilicio breaks the invariable-consonant rule', 'nationalities ending in a consonant add -a'], ['consonant ending: invariable', 'ends in a consonant: no change'], ['same exception, and loses', 'the same, and loses'], ['genuinely ambiguous without context', 'the context says which'], ['conozco, conoces, conoce, conocemos', 'conozco, conoces, conoce, conocemos, conocen'], ['No vayáis solos.', 'No vayan solos.'], ['(hemos, habéis, han)', '(hemos, han)'], ['(he, has, ha, hemos, habéis, han)', '(he, has, ha, hemos, han)'], ['in Spain formal writing in Spain keeps', 'formal writing in Spain keeps'],
+  ['NO es una perífrasis?', 'NO es una unidad de dos verbos?'], ['in your own A2 writing', 'in your own writing'], ['check your own A2 writing', 'check your own writing'], ['likes and preferences at B1 depth', 'likes and preferences in some depth'], ['tastes, at B1 depth', 'tastes, in some depth'],
+  ['Vosotros drops the r of the infinitive and adds d: hablad, comed.', 'Ustedes uses the same swap as usted, with n: hablen, coman.'], [' (Spain also has <i>hablad, comed</i>.)', ''], [' Vosotros = infinitive with -r → -d (hablad).', ''],
+  ['no hablemos, no habléis, no hablen', 'no hablemos, no hablen'], ['(usted, nosotros, vosotros, ustedes)', '(usted, nosotros, ustedes)'], ['Group instructions: <i>No lleguéis tarde.</i>', 'Group instructions: <i>No lleguen tarde.</i>'],
+  ['us / to you (vosotros, Spain) / to them', 'us / to them']
+];
+function plainer(o, key) {
+  if (typeof o === 'string') { if (key === 'id' || key === 'pattern' || key === 'model' || key === 'flags') return o; PLAIN_WORDS.forEach(w => { if (o.indexOf(w[0]) >= 0) o = o.split(w[0]).join(w[1]); }); return o; }
+  if (Array.isArray(o)) return o.map(v => plainer(v, key));
+  if (o && typeof o === 'object') { const r = {}; Object.keys(o).forEach(k => { r[k] = plainer(o[k], k); }); return r; }
+  return o;
+}
+// Facts a writing task needs that are told elsewhere in the story
+const WFACT = {
+  'w-u01-02': 'Vale is from Medellín and works in a café in La Candelaria.',
+  'w-u03-11': "Vale's plan: thirty days and two million pesos. Don Hernando wants to watch football there on Sundays. You open on Saturday.",
+  'w-u06-02': 'It was small, with a radio and four tables.',
+  'w-u06-05': 'It had a jukebox (una máquina de discos), and your grandmother was thirty.',
+  'w-u06-08': 'You told Mr Ruiz the truth, and Don Hernando was here too.',
+  'w-u06-14': 'He was a happy man, and he had a new radio.',
+  'w-u06-17': 'You wanted to change the record but could not, and you left the radio on the table.',
+  'w-u20-02': 'Tomorrow: cloudy, rain in the afternoon. Sunday: sun, but a lot of wind.',
+  'w-u29-08': 'Altamira wants to put up a big, expensive hotel where the old houses are.',
+  'w-u30-06': 'Before, he was friendly and made jokes; now he is serious and hardly talks to anyone.',
+  'w-u31-05': 'The story: a cold, rainy night in 1985, he was driving his taxi in the centre, the lights went out, and he stopped at the café, where Rosa had a candle and gave coffee to the taxi drivers.',
+  'w-u31-07': 'He said that Rosa wrote to Joaquín every year, that she was afraid to send the letters, and that Joaquín left one night and never came back.',
+  'w-u33-08': 'One place has an excellent kitchen, but it is far from the centre. Another is near, but has no kitchen.',
+  'w-u38-02': 'The two old houses on Calle 11 were knocked down at night, and the man who signed the permits was suspended yesterday.',
+  'w-u38-08': 'The case: two old houses in your neighbourhood were knocked down at night, and the man who gave the permits has been suspended.',
+  'w-u39-08': 'The statement explains why the café matters: its history, the neighbours and the people who come every day.',
+  'w-u41-10': 'They sent the whole block a letter with no explanation and want everyone to sign within a week.',
+  'w-u41-12': 'She told you that Joaquín asked her that the family make peace. She asked you to come without a lawyer and to take good care of his blue notebook.',
+  'w-u44-10': 'The facts: a National University study says the building went up in 1920 and keeps most of its design; the city archive says only three houses of that time are left on the street.',
+  'w-u46-06': 'He denied signing any document and taking the offer. He admitted that he met someone from Altamira, that the offer was generous and that he hesitated for some days.',
+  'w-u46-08': 'The rumours: the company has been talking to the owners for months; a spokesman says every offer is fair; a neighbour says the visits were not friendly; another was offered money to say nothing.',
+  'w-u46-13': 'About forty people came, most around seven. Yesid missed the first part, came around eight and explained what had happened. Vale did not believe him. Don Hernando remembered the visit from Altamira, but not the date. The next meeting is at six.',
+  'w-u46-02': 'The facts: it began at seven and over sixty people came; Altamira has bought two buildings on the block and people think it will soon make an offer for the others; everyone agreed not to talk to the buyers alone, and to ask a lawyer for help.',
+  'w-u53-01': 'What you have heard: Altamira has bought almost the whole block; the owner of the hardware shop sold last week; Vale says the corner bakery has had a very good offer.',
+  'w-u59-05': "The offer is for the corner building, almost double the last one, and the neighbours are divided.",
+  'w-u60-09': 'The chapter about the taxi on the rainy night is exactly right; the best thing is his calm, teasing voice; the chapter about politicians is the weakest.'
+};
+const CH_TITLE = {
+  'b2-11': 'Stories, people and places, again', 'b2-12': 'What you can do, remember and feel', 'b2-17': 'Pointing, hinting and set expressions', 'b2-18': 'The article, where English has none, part 2',
+  'c1-04': 'Irony and what goes unsaid', 'c1-11': 'Holding a long text together', 'c1-12': 'Every kind of clause, part 1', 'c1-13': 'Every kind of clause, part 2', 'c1-14': 'Articles, gender and number for effect', 'c1-15': 'Nouns, adjectives and question words for effect', 'c1-16': 'Objects, pronouns and agreement',
+  'c1-17': 'The senses, in a writer’s words', 'c1-18': 'Shape, size and state, in a writer’s words', 'c1-19': 'Space and movement, in depth', 'c1-20': 'When things happen', 'c1-21': 'How often and how long', 'c1-22': 'Quantity and degree', 'c1-23': 'Existence, certainty and events', 'c1-24': 'Judging well, part 1', 'c1-25': 'Judging well, part 2', 'c1-26': 'Verbs of thinking and saying'
+};
+// Each unit's goal, from its own lessons, where the course unit has none of its own or one goal served two units
+const CH_GOAL = {
+  'a1-03': 'I can use el and la, make plurals, make adjectives agree, and count.', 'a1-04': 'I can talk about my family, say what there is somewhere, and say what I want, can do and am going to do.',
+  'a1-05': 'I can say what happened and when, and set the scene for it.', 'a1-06': 'I can say what I like and prefer, and agree or disagree with someone.', 'a1-07': 'I can tell the time, give a date, and describe my day from morning to night.',
+  'a1-10': 'I can order food and drink, buy something, ask what it costs and pay.', 'a1-11': 'I can make plans to meet, and say what I need and how I feel.', 'a1-13': 'I can join short sentences with que and say where, when and how much.',
+  'a2-01': 'I can tell what happened with the irregular pasts (tuve, pude, hice) and keep the order of events clear.', 'a2-02': 'I can describe how things were and what I used to do.', 'a2-04': 'I can compare people and things and say which I would pick.', 'a2-05': 'I can give reasons and conditions, advise someone, and propose something.',
+  'a2-06': 'I can say who something is done to or for, and use two pronouns together: se lo.', 'a2-07': 'I can ask for something politely, and accept or turn down a request.', 'a2-08': 'I can shop for clothes, deal with a phone call and get something done.', 'a2-09': 'I can ask how someone is, and react to good and bad news.',
+  'a2-10': 'I can describe a place and the people in it, and introduce someone.', 'a2-11': 'I can talk about my plans and the future, and say what I would do.', 'a2-12': 'I can say what I want someone else to do and what I hope will happen.', 'a2-13': 'I can write everyday texts a paragraph long and find my own mistakes.',
+  'b1-01': 'I can give an opinion, say how sure I am, and agree or disagree with a reason.', 'b1-02': 'I can come down for or against something and put the other side.', 'b1-03': 'I can tell a longer story that reaches back before its own beginning.', 'b1-04': 'I can give advice, make plans, and say what will happen if something else does.',
+  'b1-05': 'I can talk about what is not the case, and about what would have been.', 'b1-06': 'I can say how I feel and show that I know how someone else feels.', 'b1-07': 'I can say what I like other people to do, what I prefer, and what something is worth.', 'b1-08': 'I can ask for help, refuse without offence, give an order and forbid something.',
+  'b1-09': 'I can keep a conversation going, interrupt politely, and handle a phone call.', 'b1-10': 'I can describe a person, a place and an object for a whole paragraph.', 'b1-11': 'I can join ideas with cause, result, concession and comparison.', 'b1-12': 'I can congratulate, wish well, apologise, warn and reproach gently.',
+  'b1-13': 'I can write a letter and a composition, and give a talk.', 'b1-14': 'I can say how big something is, what it feels like, and what state it is in.',
+  'b2-01': 'I can agree, disagree and judge at the right strength for the place I am in.', 'b2-02': 'I can build an argument with a thesis, a source, the other side and a reservation.', 'b2-03': 'I can talk about what would have happened, and guess at what probably did.', 'b2-04': 'I can express sadness, anger, surprise and relief with the right word rather than a loud one.',
+  'b2-05': 'I can follow the news in Spanish, including Spanish from Spain, and say what I make of it.', 'b2-06': 'I can report what people said, and keep my distance from it.', 'b2-07': 'I can move the emphasis in a sentence without changing its words.', 'b2-08': 'I can describe objects, tastes and quantities exactly.',
+  'b2-09': 'I can write a job application, a complaint and a formal request.', 'b2-10': 'I can manage a conversation where the other person and I want different things.', 'b2-11': 'I can tell a story in five stages, describe a person and a place, and give a talk.', 'b2-12': 'I can say what I am good at and what I remember, pick something out, and rewrite my work for another reader.',
+  'b2-15': 'I can place an adverb so that it goes with the right word, and say how much exactly.', 'b2-18': 'I can use or leave out the article where it changes the meaning.', 'b2-21': 'I can say whether something is right, fitting, important or interesting.', 'b2-22': 'I can talk about success, value, usefulness, and what is real or pretended.',
+  'c1-01': 'I can choose between the past, present and subjunctive tenses for effect.', 'c1-02': 'I can make guesses, say what must be done, give orders, and give or refuse permission.', 'c1-03': 'I can soften a claim, report it, or make it without owning it.', 'c1-04': 'I can recognise irony, doubt a claim, and hear what a question is really doing.',
+  'c1-05': 'I can write a business letter and an academic text, and greet and take leave formally.', 'c1-06': 'I can write a complaint and a long composition, speak in public, and thank people formally.', 'c1-07': 'I can write an argumentative essay and link its steps.', 'c1-08': 'I can talk about feelings in the idioms Spanish speakers use.',
+  'c1-09': 'I can be precise about a place, a moment and a change.', 'c1-10': 'I can write a review, describe people and places, and keep a listener with me.', 'c1-11': 'I can choose what a sentence puts first, and keep a long text clear about who or what it means.', 'c1-12': 'I can use every kind of clause of cause, comparison, concession, condition, result and place.',
+  'c1-13': 'I can use clauses of purpose and time, noun clauses, and every relative pronoun.', 'c1-14': 'I can use articles, gender, plurals, demonstratives and possessives for effect.', 'c1-15': 'I can use nouns without an article, choose the right kind of adjective, and exclaim and ask in more ways.', 'c1-16': 'I can choose le or lo, make verbs agree in hard cases, and place adverbs well.',
+  'c1-17': 'I can describe taste, smell, touch, sight and sound in the words a writer would choose.', 'c1-18': 'I can describe the state, age, size, shape and material of things in the words a writer would choose.', 'c1-20': 'I can say exactly when things happen, before, after, at once or late.', 'c1-21': 'I can say how often things happen, and how they begin, go on and end.',
+  'c1-23': 'I can say what exists, what is certain, what is real and what is required.', 'c1-24': 'I can grade quality, interest, importance and correctness with the precise adjective.', 'c1-25': 'I can talk about value, success, usefulness, ability and ease with the precise word.', 'c1-26': 'I can report thought and speech with the verb that says how it was thought or said.'
+};
 function lessonBlocks(L) {
   const bl = [];
-  (L.sections || []).forEach(s => { if (s.h) bl.push({ t: 'h', text: plain(s.h) }); htmlBlocks(s.html).forEach(b => bl.push(b)); });
+  if (L.moment && L.moment.length) { bl.push({ t: 'h', text: 'The conversation' }); bl.push({ t: 'ex', items: momentLines(L.moment) }); }
+  const KT = KEEP_TABLE[L.id];
+  (L.sections || []).forEach(s => {
+    if (s.h) bl.push({ t: 'h', text: plain(s.h) }); htmlBlocks(s.html).forEach(b => bl.push(b));
+    if (KT && KT.after && plain(s.h) === KT.after) bl.push(keepTable(L, KT));
+    if (EXTRA_TABLE[L.id] && EXTRA_TABLE[L.id].after === plain(s.h)) bl.push(EXTRA_TABLE[L.id].table);
+  });
+  if (KT && !KT.after) { bl.push({ t: 'h', text: KT.h }); bl.push(keepTable(L, KT)); }
   if (L.exponents && L.exponents.length) {
     bl.push({ t: 'h', text: 'Ways to say it' });
-    bl.push({ t: 'ex', items: L.exponents.map(e => ({ x: plain(e.es), en: plain(e.en) })) });
+    bl.push({ t: 'ex', items: L.exponents.map(e => ({ x: plain(e.es), en: withNote(plain(e.en), e.note) })) });
   }
   if (L.moves && L.moves.length) {
     bl.push({ t: 'h', text: 'How the text is built' });
@@ -406,7 +546,7 @@ function lessonBlocks(L) {
     const tabs = L.conjTabs.verbs.map(inf => { const t = conjTable(inf, L.conjTabs.tense); return t ? { label: inf, blocks: [t] } : null; }).filter(Boolean);
     if (tabs.length) { bl.push({ t: 'h', text: 'Irregular verbs in this tense' }); bl.push({ t: 'tabs', tabs: tabs }); }
   }
-  return bl;
+  return vosRows(bl);
 }
 function rulesFor(L, sc) {
   const out = [], push = t => { t = plain(t); if (!t) return; if (t.length > 150) { const cut = t.slice(0, 150); t = cut.replace(/[^.!?]*$/, '') || cut.replace(/\s\S*$/, '') + '...'; } if (t.length > 4 && out.indexOf(t) < 0 && out.length < 5) out.push(t); };
@@ -447,10 +587,11 @@ function buildLesson(c, L) {
   if (sets.filter(s => s.kind !== 'personal').length < 3) bankSets(c, L, 8).forEach(s => { if (sets.length < 6) sets.push(s); });
   const keys = []; const seenK = {};
   (L.keywords || []).forEach(k => { if (k.spain) return; const x = plain(k.es); if (!x || seenK[x]) return; seenK[x] = 1; keys.push({ x: x, en: plain(k.en) }); });
+  (EXTRA_WORDS[L.id] || []).forEach(k => { if (!seenK[k[0]]) { seenK[k[0]] = 1; keys.push({ x: k[0], en: k[1] }); } });
   if (!keys.length) (L.examples || []).slice(0, 8).forEach(e => { const x = plain(e.es); if (x && !seenK[x]) { seenK[x] = 1; keys.push({ x: x, en: plain(e.en) }); } });
   if (!keys.length) (L.exponents || []).slice(0, 8).forEach(e => { const x = plain(e.es); if (x && !seenK[x]) { seenK[x] = 1; keys.push({ x: x, en: plain(e.en) }); } });
   const ov = OPEN[L.id] || {};   // rewritten openings and side rules: tools/desk/src/es/openings/*.json
-  return { id: L.id, title: plain(L.title), canDo: plain(L.canDo || ''), intro: ov.intro || plain(L.summary), words: keys.slice(0, 30), blocks: lessonBlocks(L), rules: ov.rules || rulesFor(L, sc).filter(r => !/[:…]$/.test(r)), sets: sets.filter(s => s.items.length) };
+  return plainer({ id: L.id, title: plain(L.title), canDo: plain(L.canDo || ''), intro: ov.intro || plain(L.summary), words: keys.slice(0, 30), blocks: lessonBlocks(L), rules: ov.rules || rulesFor(L, sc).filter(r => !/[:…]$/.test(r)), sets: sets.filter(s => s.items.length) });
 }
 
 // ---------------------------------------------------------------- texts
@@ -518,6 +659,7 @@ function backFor(c, stories, texts) {
   [stories[0], texts[0], stories[1], texts[1]].forEach(t => { if (t && out.length < 2) { const s = excerpt(t); if (s) out.push({ id: c.id + '-b' + (out.length + 1), title: 'Back into Spanish: ' + t.title, sents: s }); } });
   return out;
 }
+const TR_INTRO = 'Write each sentence in Spanish, then check them all together. More than one wording can be right.';
 function translateFor(c) {
   const seenR = new Set(); let all = []; c.lessonObjs.forEach(L => lessonRows(c, L).forEach(r => { if (!seenR.has(r.id)) { seenR.add(r.id); all.push(r); } }));
   const rows = all.filter(r => r.k !== 'question' && wc(r.es) >= 4 && wc(r.es) <= 16 && wc(r.en) >= 3);
@@ -535,14 +677,14 @@ function translateFor(c) {
     if (paras.length >= 2) break;
     const rs = g.rows.filter(r => !used.has(r.id)); if (rs.length < 5) continue;
     const w = window_(rs, rs.length >= 7 ? 7 : 5); w.forEach(r => used.add(r.id));
-    paras.push({ id: c.id + '-t' + (paras.length + 1), title: 'Sentences: ' + g.k.split('|')[1], lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
+    paras.push({ id: c.id + '-t' + (paras.length + 1), title: 'Sentences: ' + g.k.split('|')[1], intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
   }
   if (!paras.length && rows.length >= 5) {   // fall back: the closest run of consecutive rows from one source unit
     const byU = {}; rows.forEach(r => { (byU[unitOf(r)] = byU[unitOf(r)] || []).push(r); });
     const u = Object.keys(byU).sort((x, y) => byU[y].length - byU[x].length)[0];
     const rs = byU[u].sort((x, y) => seqOf(x) - seqOf(y)).concat(rows.filter(r => unitOf(r) !== u));
     const w = rs.length > 6 ? window_(byU[u].length >= 5 ? byU[u].sort((x, y) => seqOf(x) - seqOf(y)) : rs, 6) : rs;
-    paras.push({ id: c.id + '-t1', title: 'Sentences: ' + (w[0].th || c.title), lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
+    paras.push({ id: c.id + '-t1', title: 'Sentences: ' + (w[0].th || c.title), intro: TR_INTRO, lines: w.map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
   }
   return paras;
 }
@@ -559,7 +701,7 @@ function sceneItem(s) {
 function norm(s) { return String(s).toLowerCase().replace(/[^a-záéíóúñü ]/g, '').replace(/\s+/g, ' ').trim(); }
 function testFor(c, lessons, built) {
   const items = [], seen = new Set();
-  const add = (it, lesson) => { const k = norm(it.q || it.x || it.en || ''); if (!k || seen.has(k)) return false; seen.add(k); it.lesson = lesson; items.push(it); return true; };
+  const add = (it, lesson) => { const k = norm(it.q || it.x || it.en || ''); if (!k || seen.has(k)) return false; seen.add(k); it.lesson = lesson; items.push(plainer(it)); return true; };
   // probes: up to 2 per lesson
   c.lessonObjs.forEach(L => {
     let k = 0;
@@ -570,7 +712,7 @@ function testFor(c, lessons, built) {
   let ck = 0;
   c.lessonObjs.forEach(L => {
     const nd = nodesOfLesson(L.id), xs = (nd.teaches || []).concat(nd.uses || []).filter(n => /^x:/.test(n));
-    xs.forEach(x => (contrastBy[x] || []).filter(i => i.options && i.answer >= 0 && i.answer < i.options.length && i.gap && new Set(i.options).size === i.options.length).slice(0, 2).forEach(i => {
+    xs.forEach(x => (contrastBy[x] || []).filter(i => i.options && i.answer >= 0 && i.answer < i.options.length && i.gap && !i.options.some(x => /vosotr/i.test(x)) && new Set(i.options).size === i.options.length).slice(0, 2).forEach(i => {
       if (ck >= 6) return; const q = i.es.slice(0, i.gap[0]) + '___' + i.es.slice(i.gap[1]);
       if (add({ kind: 'choose', q: plain(q), en: plain(i.en), options: i.options.map(plain), answer: i.answer, why: plain(i.why) }, L.id)) ck++;
     }));
@@ -601,10 +743,13 @@ function testFor(c, lessons, built) {
 const OPEN = {}; try { fs.readdirSync(R + 'tools/desk/src/es/openings').filter(f => /\.json$/.test(f)).forEach(f => Object.assign(OPEN, JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/openings/' + f, 'utf8')))); } catch (e) { /* none yet */ }
 Object.keys(OPEN).forEach(k => { OPEN[k].intro = String(OPEN[k].intro).replace(/(?:Hold on to (?:this|one idea|this one idea|one thing)|The (?:one|key) (?:idea|thing)(?: to hold on to| to keep)?(?: is)?|Keep (?:this|one idea)(?: in mind)?|Remember|Remember this):\s+(\S)/g, (m, c) => c.toUpperCase()); });
 const LONG = {}; try { fs.readdirSync(R + 'tools/desk/src/es/long').filter(f => /\.json$/.test(f)).forEach(f => JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/long/' + f, 'utf8')).forEach(t => { const b = t.ch.slice(0, 2).toUpperCase(); (LONG[t.ch] = LONG[t.ch] || []).push({ id: t.id, title: t.title, band: b, paras: t.paras, gloss: t.gloss || [], questions: t.questions }); })); } catch (e) { /* none yet */ }
+const jread = f => { try { return JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/' + f, 'utf8')); } catch (e) { return null; } };
+const TITLES = {}; [1, 2, 3, 4].forEach(i => Object.assign(TITLES, jread('titles-' + i + '.json') || {}));
+const WTITLE = jread('writing-titles.json') || {};
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {
-  const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
+  const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); if (TITLES[L.id]) { l.te = l.title; l.title = TITLES[L.id].t; } lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
   const stories = c.story.map(storyText);
   const texts = (LONG[c.id] || []).concat(chooseTexts(c).map(p => passageText(p, c.band)));
   // writing
@@ -615,13 +760,14 @@ ordered.forEach(c => {
     const es = oldTasks.filter(t => t.type === 'essay' && !usedOld[t.id] && LEVELBAND[t.level] === c.band).sort((a, b) => (c.themes.has(b.theme) ? 1 : 0) - (c.themes.has(a.theme) ? 1 : 0))[0];
     if (es) { usedOld[es.id] = 1; if (wr.length >= 6) wr.pop(); wr.push({ src: 'old', t: es }); }
   }
-  const writing = wr.map(w => writingItem(w, c));
+  const writing = wr.map(w => { const o = writingItem(w, c); if (WTITLE[o.id]) o.title = WTITLE[o.id]; return o; });
   const unitCanDo = []; c.units.forEach(u => (u.canDo || []).forEach(x => { if (unitCanDo.indexOf(x) < 0) unitCanDo.push(x); }));
-  let canDo = c.split || unitCanDo.length > 8 ? c.lessonObjs.map(l => l.canDo).filter(Boolean).slice(0, 6) : unitCanDo;
+  let canDo = c.split || c.band === 'C1' || unitCanDo.length > 8 ? c.lessonObjs.map(l => l.canDo).filter(Boolean).slice(0, 6) : unitCanDo;
   if (!canDo.length) canDo = c.lessonObjs.map(l => l.canDo).filter(Boolean).slice(0, 6);
+  if (!canDo.length && CH_GOAL[c.id]) canDo = [CH_GOAL[c.id].replace(/^I can /, '').replace(/\.$/, '').replace(/\bmy\b/g, 'your')];
   if (!canDo.length) canDo = c.lessonObjs.map(l => 'work with ' + plain(l.title).toLowerCase()).slice(0, 6);
   const ch = {
-    id: c.id, band: c.band, n: c.n, title: plain(c.title), goal: plain(c.units[0].goal || ''), canDo: canDo.map(plain),
+    id: c.id, band: c.band, n: c.n, title: CH_TITLE[c.id] || plain(c.title), goal: CH_GOAL[c.id] || plain(c.units[0].goal || ''), canDo: plainer(canDo.map(plain)),
     lessons: lessons, story: stories, texts: texts, dictation: dictationFor(c, stories, texts), translate: translateFor(c), back: backFor(c, stories, texts),
     scenes: c.scenes.sort((a, b) => (a.id < b.id ? -1 : 1)).map(sceneItem), writing: writing, test: testFor(c, lessons)
   };
@@ -635,7 +781,7 @@ ordered.forEach(c => {
   const shelf = {}, gateBand = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B1', 5: 'B2', 6: 'B2', 7: 'B2', 8: 'C1', 9: 'C1', 10: 'C1' };
   sb.PASSAGES.forEach(p => { if (used.has('p-' + p.id)) return; const b = p.cefr || gateBand[p.level] || 'B1', k = b + '|' + (p.theme || 'general'); (shelf[k] = shelf[k] || []).push(p); });
   Object.keys(shelf).sort().forEach(k => { const [b, th] = k.split('|');
-    chapterOut.push(deepClean({ id: 'lib-' + b.toLowerCase() + '-' + th.replace(/[^a-z0-9]+/gi, '-').toLowerCase(), band: b, n: 0, library: true, title: TH[th] || th, goal: '', canDo: [], lessons: [], story: [], texts: shelf[k].map(p => passageText(p, b)), dictation: [], translate: [], back: [], scenes: [], writing: [], test: [] })); });
+    chapterOut.push(deepClean({ id: 'lib-' + b.toLowerCase() + '-' + th.replace(/[^a-z0-9]+/gi, '-').toLowerCase(), band: b, n: 0, library: true, title: TH[th] || (th === 'general' ? 'General' : th), goal: '', canDo: [], lessons: [], story: [], texts: shelf[k].map(p => passageText(p, b)), dictation: [], translate: [], back: [], scenes: [], writing: [], test: [] })); });
 })();
 // aliases
 Object.keys(lessonOwner).forEach(id => { Lessons.idsOf(id).forEach(o => { if (o !== id) aliases[o] = lessonOwner[id]; }); });
@@ -643,7 +789,7 @@ Object.keys(sb.LESSON_ALIASES || {}).forEach(o => { const t = Lessons.canon(o); 
 // ids that days name but are aliases
 sb.COURSE_DAYS.forEach(d => { if (d.lesson) { const L = Lessons.byId(d.lesson); if (L && lessonOwner[L.id] && d.lesson !== L.id) aliases[d.lesson] = lessonOwner[L.id]; } });
 
-const sizes = writeAll('es', 'Fluidez', chapterOut, { aliases: aliases });
+const sizes = writeAll('es', 'Fluidez', chapterOut, { aliases: aliases, course: { people: jread('people.json') || [] } });
 
 // ---------------------------------------------------------------- report
 const med = a => { const s = a.slice().sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };

@@ -1,5 +1,11 @@
 /* DESK Arabic adapter */
-Desk.lang = Desk.lite({ code: 'ar', latin: true, name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
+Desk.lang = Desk.lite({ conj: { tenses: function (v) {
+    var f = v.f || {}, P = [['ana', 'I'], ['nahnu', 'we'], ['anta', 'you (man)'], ['anti', 'you (woman)'], ['antum', 'you all (men)'], ['antunna', 'you all (women)'], ['antuma', 'you two'], ['huwa', 'he'], ['hiya', 'she'], ['hum', 'they (men)'], ['hunna', 'they (women)'], ['huma', 'they two (men)'], ['humaf', 'they two (women)']];
+    function rows(t) { var o = f[t]; return o ? P.filter(function (p) { return o[p[0]]; }).map(function (p) { return [p[1], o[p[0]]]; }) : []; }
+    return [{ id: 'madi', name: 'Past', te: 'الماضي', rows: rows('madi') }, { id: 'mudari', name: 'Present', te: 'المضارع', rows: rows('mudari') },
+      { id: 'amr', name: 'Command', te: 'الأمر', rows: rows('amr') }, { id: 'mansub', name: 'After أَن and لَن (subjunctive)', te: 'المنصوب', rows: rows('mansub') }, { id: 'majzum', name: 'After لَم (jussive)', te: 'المجزوم', rows: rows('majzum') },
+      { id: 'nonfinite', name: 'Other forms', te: 'صيغ أخرى', rows: [['verbal noun', v.ms]] }];
+  } }, code: 'ar', latin: true, audioFile: 'audio.js', audioSuffix: '|msa', name: 'Arabic', bcp: 'ar', dir: 'rtl', app: 'arabiya', appName: 'Ṭalāqa', glob: 'AR', text: window.AR,
   accents: 'ء آ أ إ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه ة و ؤ ي ئ ى ؟ ،'.split(' '), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return window.AR.loose ? window.AR.loose(s) : window.AR.strip(s); },
   prefixes: function (k) { var out = []; [/^(?:و|ف)/, /^(?:ال)/, /^(?:وال|فال|بال|كال)/, /^(?:لل)/, /^(?:ب|ل|ك)/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) out.push(k.replace(r, '')); }); [/(?:ي|ك|ه|ها|نا|كم|هم)$/].forEach(function (r) { if (r.test(k) && k.replace(r, '').length > 1) { out.push(k.replace(r, '')); out.push(k.replace(r, '') + 'ة'); if (/تي$|تك$|ته$|تها$|تنا$/.test(k)) out.push(k.replace(/ت(?:ي|ك|ه|ها|نا)$/, 'ة')); } }); return out; },

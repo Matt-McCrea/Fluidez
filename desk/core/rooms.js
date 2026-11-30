@@ -1,4 +1,4 @@
-/* DESK workbench: the shared screen and small helpers for the rooms.
+/* DESK extra practice (was the workbench): the shared screen and small helpers for the rooms.
  * Each desk/<lang>/rooms.js sets Desk.rooms = [{ id, title, blurb, render(host) }]. */
 (function () {
   'use strict';
@@ -129,23 +129,25 @@
     return R.select(label, list.map(function (c) { return [c.id, c.band + ' ' + c.n + ': ' + c.title]; }), value, fn);
   };
 
-  /* ---- the screen ---- */
-  D.screen('workbench', function (host, a) {
+  /* ---- the screen: Extra practice. #/practice, #/practice/<room>; the old #/workbench still works ---- */
+  D.screen('workbench', function (host, a) { location.replace('#/practice' + (a && a.id ? '/' + encodeURIComponent(a.id) : '')); });
+  D.screen('practice', function (host, a) {
     var rooms = D.rooms || [];
-    if (!rooms.length) { host.appendChild(D.el('p', 'muted', 'There are no workbench rooms yet.')); return; }
+    if (!rooms.length) { host.appendChild(D.el('h1', null, 'Extra practice')); host.appendChild(D.el('p', 'muted', 'There is no extra practice for this language yet.')); return; }
     var room = a && a.id ? rooms.filter(function (r) { return r.id === a.id; })[0] : null;
     if (!room) {
-      host.appendChild(D.el('h1', null, 'Workbench'));
-      host.appendChild(D.el('p', 'lead', 'Rooms where you work a pattern out yourself, then check it. Nothing here is scored.'));
+      host.appendChild(D.el('h1', null, 'Extra practice'));
+      host.appendChild(D.el('p', 'lead', 'Places where you work a pattern out yourself, then check it. Nothing here is scored.'));
       var g = D.el('div', 'chgrid');
-      rooms.forEach(function (r) { var c = D.el('a', 'chcard room-card'); c.href = '#/workbench/' + encodeURIComponent(r.id); c.appendChild(D.el('b', null, r.title)); c.appendChild(D.el('span', 'muted small', r.blurb)); g.appendChild(c); });
+      rooms.forEach(function (r) { var c = D.el('a', 'chcard room-card'); c.href = '#/practice/' + encodeURIComponent(r.id); c.appendChild(D.el('b', null, r.title)); c.appendChild(D.el('span', 'muted small', r.blurb)); g.appendChild(c); });
+      [['#/mywork/mistakes', 'Your mistakes', 'The answers you got wrong, with the right ones, to try again.'], ['#/verbs', 'Verb tables to fill in', 'Pick a verb and a tense, then write the forms yourself.'], ['#/lessons', 'Unit tests', 'Every unit ends with a test. Open a unit and take it whenever you like.']].forEach(function (x) { if (x[0] === '#/verbs' && !D.lang.conj) return; var c = D.el('a', 'chcard room-card'); c.href = x[0]; c.appendChild(D.el('b', null, x[1])); c.appendChild(D.el('span', 'muted small', x[2])); g.appendChild(c); });
       host.appendChild(g); return;
     }
     host.classList.add('wide');
-    var back = D.el('a', 'small', 'All rooms'); back.href = '#/workbench'; host.appendChild(back);
+    var back = D.el('a', 'small', 'All extra practice'); back.href = '#/practice'; host.appendChild(back);
     host.appendChild(D.el('h1', null, room.title)); host.appendChild(D.el('p', 'muted', room.blurb));
     var body = D.el('div', 'roombody'); host.appendChild(body);
-    var p = null; try { p = room.render(body); } catch (e) { console.error(e); body.appendChild(D.el('p', 'muted', 'This room did not open: ' + e.message)); }
-    if (p && p.catch) p.catch(function (e) { console.error(e); D.clear(body); body.appendChild(D.el('p', 'muted', 'This room could not load its data: ' + (e && e.message || e))); });
+    var p = null; try { p = room.render(body); } catch (e) { console.error(e); body.appendChild(D.el('p', 'muted', 'This did not open: ' + e.message)); }
+    if (p && p.catch) p.catch(function (e) { console.error(e); D.clear(body); body.appendChild(D.el('p', 'muted', 'This could not load its data: ' + (e && e.message || e))); });
   });
 })();

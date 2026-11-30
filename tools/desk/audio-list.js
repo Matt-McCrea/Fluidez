@@ -20,11 +20,11 @@ for (const c of course.chapters) {
     (ch.scenes || []).forEach(sc => sc.turns.forEach(t => add(t.npc, (sc.speaker) || null)));
   }
   (ch.dictation || []).forEach(d => d.lines.forEach(s => add(s.x, s.s)));
-  if (lang !== 'es') (ch.lessons || []).forEach(l => {
-    (l.words || []).forEach(w => add(w.x));
-    const walk = bs => (bs || []).forEach(b => { if (b.t === 'ex') b.items.forEach(i => add(i.x)); if (b.t === 'tabs') b.tabs.forEach(t => walk(t.blocks)); });
+  if (lang !== 'es' || (['A1', 'A2'].includes(c.band) && !c.optional)) (ch.lessons || []).forEach(l => {
+    if (lang !== 'es') (l.words || []).forEach(w => add(w.x));
+    const walk = bs => (bs || []).forEach(b => { if (b.t === 'ex') b.items.forEach(i => { const m = /^([A-ZÁÉÍÓÚÑ][\wáéíóúñ ]{1,18}): (.+)$/.exec(i.x); if (m && lang === 'es') add(m[2], m[1]); else add(i.x, i.s); }); if (b.t === 'tabs') b.tabs.forEach(t => walk(t.blocks)); });
     walk(l.blocks);
-    (l.sets || []).forEach(s => { if (s.kind === 'type') s.items.forEach(i => add(i.x)); });
+    (l.sets || []).forEach(s => { if (s.kind === 'type' && (lang !== 'es' || c.band === 'A1')) s.items.forEach(i => add(i.x)); });
   });
   out.push({ id: c.id, lines });
 }

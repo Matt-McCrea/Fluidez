@@ -79,6 +79,7 @@
     (wr.words || []).forEach(function (v) { if (v.es && v.en) entries.push({ es: [v.es], en: [v.en], x: v.es, enT: v.en }); });
     (wr.phrases || []).forEach(function (v) { if (v.es && v.en) entries.push({ es: [v.es], en: [v.en], x: v.es, enT: v.en, phrase: true }); });
     (window.VERBS || []).forEach(function (v) { if (v.inf && v.en) entries.push({ es: [v.inf], en: [v.en], x: v.inf, enT: v.en, verb: v }); });
+    (window.DICT_EXTRA || []).forEach(function (v, i) { entries.push({ es: [v.x], en: [v.en], x: v.x, enT: v.en, note: v.note || '', extra: 1 }); });
     return entries;
   }
   var lexemes = null;
@@ -138,16 +139,20 @@
         out.unshift({ x: base, en: g.en, info: info });
       }
     }
-    if (S && S.searchEntries && out.length < 12) {
-      var found = S.searchEntries(entryList().filter(function (e) { return true; }), q);
-      for (var i = 0; i < found.length && out.length < 12; i++) {
-        var f = found[i], k = String(f.x).replace(/^(el|la|los|las|un|una)\s+/i, '');
-        if (seen[k] || (f.verb && seen[f.verb.inf])) continue; seen[k] = true;
-        var item = { x: f.x, en: f.enT, info: /^(el|un)\s/i.test(f.x) ? 'masculine noun' : (/^(la|una)\s/i.test(f.x) ? 'feminine noun' : (f.phrase ? 'phrase' : (f.verb ? 'verb' : ''))) };
-        if (f.verb) { var tb = verbTable(f.verb.inf, 'presente'); if (tb) item.table = tb; }
-        out.push(item);
-      }
-      /* searchEntries keeps the query out of an empty list; a query that matches nothing returns [] */
+    /* exact meanings first, then whole words, never letters inside words */
+    var nq = fold(q).replace(/^to /, ''), scored = [];
+    if (nq.length > 1) entryList().forEach(function (e) {
+      var raw = String(e.enT).toLowerCase(), list = raw.replace(/\([^)]*\)/g, '').split(/[;,/]/).map(function (t) { return fold(t).replace(/^(to|a|an|the) /, ''); }), es = fold(e.x).replace(/^(el|la|los|las|un|una) /, ''), sc = 0;
+      if (es === nq) sc = 120; else if (list[0] === nq) sc = 100; else if (list.indexOf(nq) >= 0) sc = 90; else if ((' ' + fold(raw) + ' ').indexOf(' ' + nq + ' ') >= 0) sc = 45 - Math.min(30, raw.length / 3); else if ((' ' + es + ' ').indexOf(' ' + nq + ' ') >= 0) sc = 40 - Math.min(30, es.length / 2); else if (nq.length > 3 && es.indexOf(nq) === 0) sc = 20 - Math.min(15, es.length - nq.length);
+      if (sc > 0) scored.push({ s: sc + (e.phrase ? -3 : 0), e: e });
+    });
+    scored.sort(function (x, y) { return y.s - x.s; });
+    for (var i = 0; i < scored.length && out.length < 12; i++) {
+      var f = scored[i].e, k = String(f.x).replace(/^(el|la|los|las|un|una)\s+/i, '');
+      if (seen[k] || (f.verb && seen[f.verb.inf])) continue; seen[k] = true;
+      var item = { x: f.x, en: f.enT, info: f.note || (/^(el|un)\s/i.test(f.x) ? 'masculine noun' : (/^(la|una)\s/i.test(f.x) ? 'feminine noun' : (f.phrase ? 'phrase' : (f.verb ? 'verb' : '')))) };
+      if (f.verb) { var tb = verbTable(f.verb.inf, 'presente'); if (tb) item.table = tb; }
+      out.push(item);
     }
     return out.slice(0, 12);
   }
@@ -169,11 +174,53 @@
   M.forEach(function (n) { voices[n.replace(/_/g, ' ')] = 'm'; });
   voices['Una señora'] = 'f'; voices['Un señor'] = 'm'; voices['Un estudiante'] = 'm'; voices['Un vendedor de tintos'] = 'm';
 
+
+  /* ---- verbs: the conjugation tables the Verbs screen shows ---- */
+  var T_EN = { presente: ['Present', 'presente'], preterito: ['Preterite', 'pretérito'], imperfecto: ['Imperfect', 'imperfecto'], futuro: ['Future', 'futuro'], condicional: ['Conditional', 'condicional'],
+    perfecto: ['Present perfect', 'pretérito perfecto'], plusc: ['Past perfect', 'pluscuamperfecto'], futperf: ['Future perfect', 'futuro perfecto'], condperf: ['Conditional perfect', 'condicional perfecto'],
+    presubj: ['Present subjunctive', 'presente de subjuntivo'], impsubj: ['Imperfect subjunctive', 'imperfecto de subjuntivo'], perfsubj: ['Present perfect subjunctive', 'pretérito perfecto de subjuntivo'],
+    imperativo: ['Command, affirmative', 'imperativo afirmativo'], impneg: ['Command, negative', 'imperativo negativo'] };
+  var P_LABEL = ['yo', 'tú', 'él, ella, usted', 'nosotros', 'vosotros (Spain)', 'ellos, ellas, ustedes'], IP_LABEL = ['tú', 'usted', 'nosotros', 'vosotros (Spain)', 'ustedes'];
+  function cj(v, t) { try { return E.conjugate(v, t) || []; } catch (e) { return []; } }
+  function hlForm(form, base) {
+    form = String(form || ''); base = String(base || ''); if (!form || form === base) return null;
+    var a = 0; while (a < form.length && a < base.length && form[a] === base[a]) a++;
+    var b = 0; while (b < form.length - a && b < base.length - a && form[form.length - 1 - b] === base[base.length - 1 - b]) b++;
+    function esc(s) { return s.replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
+    return esc(form.slice(0, a)) + '<mark class="hl">' + esc(form.slice(a, form.length - b)) + '</mark>' + esc(form.slice(form.length - b));
+  }
+  function plain(s) { return E.deaccent ? E.deaccent(String(s).toLowerCase()) : fold(s); }
+  var conj = {
+    list: function () { return (window.VERBS || []).map(function (v) { return { inf: v.inf, en: v.en }; }); },
+    find: function (q) {
+      q = String(q || '').trim().toLowerCase(); if (!q) return [];
+      var out = [], seen = {}, pq = plain(q).replace(/^to /, ''), V = window.VERBS || [];
+      function add(v, form) { if (!seen[v.inf] && out.length < 30) { seen[v.inf] = 1; var o = { inf: v.inf, en: v.en }; if (form) o.form = form; out.push(o); } }
+      V.forEach(function (v) { if (plain(v.inf) === pq) add(v); });
+      try { (E.analyzeToken(q) || []).forEach(function (a) { var v = E.verbByInf(a.inf); if (v) add(v, a.form); }); } catch (e) { /* none */ }
+      V.forEach(function (v) { if (plain(v.inf).indexOf(pq) === 0) add(v); });
+      var re = new RegExp('(^|[^a-z])' + pq.replace(/[^a-z ]/g, '') + '([^a-z]|$)');
+      if (/^[a-z ]+$/.test(pq) && pq.length > 1) V.forEach(function (v) { if (re.test(String(v.en).toLowerCase())) add(v); });
+      return out;
+    },
+    tables: function (inf) {
+      var v = E.verbByInf(inf); if (!v) return [];
+      var reg = { inf: v.inf, en: v.en || '', type: v.type }, out = [];
+      Object.keys(T_EN).forEach(function (t) {
+        var f = cj(v, t), b = cj(reg, t), labels = (t === 'imperativo' || t === 'impneg') ? IP_LABEL : P_LABEL, rows = [];
+        labels.forEach(function (p, i) { if (f[i]) rows.push([p, f[i], hlForm(f[i], b[i])]); });
+        if (rows.length) out.push({ id: t, name: T_EN[t][0], te: T_EN[t][1], rows: rows });
+      });
+      try { var g = E.gerund(v), pp = E.participle(v); out.push({ id: 'nonfinite', name: 'Other forms', te: 'formas no personales', rows: [['infinitive', v.inf], ['gerund (-ing)', g], ['past participle', pp]].filter(function (r) { return r[1]; }) }); } catch (e) { /* none */ }
+      return out;
+    }
+  };
+
   window.ES_LANG = {
     code: 'es', name: 'Spanish', dir: 'ltr', bcp: 'es-CO',
-    practice: { url: '../../juegos/', name: 'Juegos' },
+    practice: { url: '../../juegos/', name: 'Juegos', audio: { js: '../../data/word-audio.js', glob: 'ES_WORD_AUDIO', base: '../../juegos/', suffix: '' } },
     accents: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'],
-    fold: fold, strip: strip, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
+    conj: conj, fold: fold, strip: strip, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
     proof: function (text) { return window.EsProof ? window.EsProof.proof(text) : []; }
   };
 })();

@@ -1,5 +1,12 @@
 /* DESK French adapter */
-Desk.lang = Desk.lite({ code: 'fr', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
+Desk.lang = Desk.lite({ conj: { tenses: function (v) {
+    var f = v.f || {}, P = [['je', 'je'], ['tu', 'tu'], ['il / elle / on', 'il'], ['nous', 'nous'], ['vous', 'vous'], ['ils / elles', 'ils']];
+    function rows(t, pre) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { return [(pre ? { je: 'que je', tu: 'que tu', il: 'qu’il / elle / on', nous: 'que nous', vous: 'que vous', ils: 'qu’ils / elles' }[p[1]] : p[0]), String(o[p[1]])]; }) : []; }
+    var be = v.aux === 'e' || v.aux === 'ae', AUX = be ? ['suis', 'es', 'est', 'sommes', 'êtes', 'sont'] : ['ai', 'as', 'a', 'avons', 'avez', 'ont'];
+    var pc = f.pp ? P.map(function (p, i) { return [p[0], AUX[i] + ' ' + f.pp + (be ? '(e)' + (i > 2 ? 's' : '') : '')]; }) : [];
+    return [{ id: 'pres', name: 'Present', te: 'présent', rows: rows('pres') }, { id: 'pc', name: 'Perfect (did, have done)', te: 'passé composé', rows: pc }, { id: 'imp', name: 'Imperfect', te: 'imparfait', rows: rows('imp') }, { id: 'fut', name: 'Future', te: 'futur simple', rows: rows('fut') }, { id: 'cond', name: 'Conditional', te: 'conditionnel', rows: rows('cond') }, { id: 'subj', name: 'Present subjunctive', te: 'subjonctif présent', rows: rows('subj', true) }, { id: 'imper', name: 'Command', te: 'impératif', rows: f.imper ? [['tu', f.imper.tu], ['nous', f.imper.nous], ['vous', f.imper.vous]] : [] },
+      { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: [['infinitive', f.inf || v.v], ['present participle (-ing)', f.ppr], ['past participle', f.pp]] }];
+  } }, code: 'fr', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
   accents: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'œ', '«', '»'],
   wordRe: /[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu,
   path: function (p) { var t = { pres: 'present', imp: 'imperfect', fut: 'future', cond: 'conditional', subj: 'subjunctive', imper: 'command', pp: 'past participle' }; return (t[p[0]] || '') + (p[1] ? ', ' + p[1] : ''); },

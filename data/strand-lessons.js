@@ -109,7 +109,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Tell the story of a genuinely bad day in eighteen to twenty-five sentences. Every state, reaction and judgement must be idiomatic. No <i>estoy cansado</i>, no <i>hace frío</i>, no <i>está bien</i>.' },
-    { h: 'The test', html: 'Read it to yourself and ask of each sentence: would a Spanish speaker say this, or is it correct Spanish that nobody says? The second is the C1 trap, and it never shows up as an error.' }
+    { h: 'The test', html: 'Read it to yourself and ask of each sentence: would a Spanish speaker say this, or is it correct Spanish that nobody says? The second is the trap at this stage, and it never shows up as an error.' }
   ],
   model: { title: 'a bad day, idiomatically', text: '<p>Me desperté con un frío que pelaba y la calefacción sin dar señales de vida. Salí sin desayunar y, para colmo, el metro iba a reventar. Llegué por los pelos a una reunión en la que no pintaba nada. El jefe estaba de un humor de perros y se dedicó a mirarnos por encima del hombro toda la mañana. A mediodía ya estaba hasta la coronilla. Comí un sándwich que estaba para tirarlo: soso no, lo siguiente. Por la tarde se me fue el santo al cielo en plena presentación y me quedé en blanco delante de treinta personas. Volví a casa hecho polvo. Mi vecina, que es un cielo, me había dejado una nota. Eso sí que me salvó el día.</p>' },
   checklist: [
@@ -237,7 +237,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a commercial letter following the attention-interest-desire-action structure, and a short academic abstract on something you know. 200 words each.' },
-    { h: 'What makes it C1 rather than B2', html: 'Nominalisation (<i>la revisión del calendario</i> rather than <i>revisar el calendario</i>), the concessive built in with <i>si bien</i>, <i>pese a</i> or <i>por más que</i> rather than always with <i>aunque</i>, and a register that stays consistent for a whole page.' }
+    { h: 'What makes it formal', html: 'Nominalisation (<i>la revisión del calendario</i> rather than <i>revisar el calendario</i>), the concessive built in with <i>si bien</i>, <i>pese a</i> or <i>por más que</i> rather than always with <i>aunque</i>, and a register that stays consistent for a whole page.' }
   ],
   model: { title: 'a commercial letter', text: '<p>Estimada Sra. Iriarte:</p><p>Pocas decisiones comprometen tanto el resultado de un proyecto editorial como la elección del proveedor de impresión, y pocas se toman con tan poca información comparada.</p><p>Nuestro catálogo reúne, por primera vez en el sector, los datos de rendimiento reales de once acabados distintos sobre seis gramajes, medidos en condiciones idénticas. No es un folleto comercial: es el resultado de dieciocho meses de pruebas, y se lo enviamos sin compromiso alguno.</p><p>Si considera que puede resultarle de utilidad, basta con que responda a este correo indicando una dirección de envío. Si no, no volveremos a molestarla.</p><p>Atentamente,<br>Dirección Comercial</p>' },
   checklist: [
@@ -257,7 +257,7 @@ window.STRAND_LESSONS = [
       q: 'Which is the nominalised version?',
       options: ['la revisión del calendario', 'revisar el calendario', 'que revisemos el calendario'], answer: 0 },
     { id: 'p:task-c1-formal-2', kind: 'mcq',
-      q: 'The failure mode of C1 formal writing is:',
+      q: 'The failure mode of formal writing is:',
       options: ['sounding like a machine', 'being too short', 'using usted'], answer: 0 },
     { id: 'p:task-c1-formal-3', kind: 'cloze',
       text: 'Basta ___ que responda a este correo.', accept: ['con'] }
@@ -321,7 +321,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write about a relationship or a decision where what you felt was genuinely mixed and hard to name. Twenty sentences or more.' },
-    { h: 'The C1 moves', html: 'Emotion through understatement (<i>no me entusiasmó demasiado</i>), through its opposite (<i>no sabes cómo me alegro</i> for something small), through the body (<i>se me encogió el estómago</i>), and the fixed expressions of regret: <i>si volviera a nacer</i>, <i>me arrepiento de no haber…</i>' }
+    { h: 'Three things to do', html: 'Emotion through understatement (<i>no me entusiasmó demasiado</i>), through its opposite (<i>no sabes cómo me alegro</i> for something small), through the body (<i>se me encogió el estómago</i>), and the fixed expressions of regret: <i>si volviera a nacer</i>, <i>me arrepiento de no haber…</i>' }
   ],
   model: { title: 'something mixed', text: '<p>Cuando por fin vendimos la casa, no sentí lo que esperaba sentir. Durante meses había dicho que me quitaría un peso de encima, y en parte fue así: el día que firmamos dormí de un tirón por primera vez en un año. Pero al salir de la notaría se me encogió el estómago de una forma que no supe explicar entonces y que ahora entiendo perfectamente. No es que la extrañara: nunca fue una casa especialmente cómoda ni especialmente nuestra. Es que era el último sitio donde mi padre había estado bien. Me arrepiento de no haberle sacado una foto al jardín antes de vaciarlo. Es una tontería, ya lo sé. Pero si volviera a nacer, esa foto la sacaba.</p>' },
   checklist: [
@@ -363,8 +363,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: '800 to 1,200 words on a genuinely contested question in a field you know. Open on the controversy rather than on your position.' },
-    { h: 'The structure C1 expects', html: 'The polemical question · the state of the debate, attributed · your position, arrived at rather than announced · the strongest counter-case, answered without dismissiveness · a final reservation that is real.' },
-    { h: 'What separates it from B2', html: 'B2 argues to win. C1 argues to be right, which means the counter-case is presented as its own advocates would present it, and the reservation genuinely qualifies your conclusion rather than decorating it.' }
+    { h: 'The structure to follow', html: 'The polemical question · the state of the debate, attributed · your position, arrived at rather than announced · the strongest counter-case, answered without dismissiveness · a final reservation that is real.' },
+    { h: 'What makes it more than an argument', html: 'An ordinary argument tries to win. This one tries to be right, which means the counter-case is presented as its own advocates would present it, and the reservation genuinely qualifies your conclusion rather than decorating it.' }
   ],
   model: { title: 'an opening and a close', text: '<p><b>Apertura:</b> Pocas cuestiones educativas generan tanto consenso aparente y tan poco acuerdo real como la del celular en las aulas. Nadie defiende que un adolescente deba pasar la clase mirando una pantalla; casi todos discrepan sobre qué hacer al respecto, y la discusión lleva años atascada en ese punto.</p><p><b>Cierre:</b> Conviene, en todo caso, no exagerar lo que una prohibición puede lograr. El aula es seis horas de un día que tiene veinticuatro, y el problema (si es que lo hay) no nace en ella. Prohibir el celular en clase es una medida razonable y probablemente útil; confundirla con una política educativa sería el verdadero error.</p>' },
   checklist: [
@@ -381,10 +381,10 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:task-c1-ensayo-1', kind: 'mcq',
-      q: 'A C1 essay opens on:',
+      q: 'This essay opens on:',
       options: ['the controversy', 'your conclusion', 'a definition'], answer: 0 },
     { id: 'p:task-c1-ensayo-2', kind: 'mcq',
-      q: 'The counter-case at C1 should be:',
+      q: 'The case against you should be:',
       options: ['put as its advocates would put it', 'put at its weakest', 'omitted'], answer: 0 },
     { id: 'p:task-c1-ensayo-3', kind: 'cloze',
       text: '___ , en todo caso, no exagerar. (it is advisable)', accept: ['Conviene'] }
@@ -448,7 +448,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Review something you have genuinely read, seen or eaten. 500 to 700 words. It must contain at least one criticism and at least one thing you admired, and it must not be balanced for the sake of balance.' },
-    { h: 'Voice is the point', html: 'At C1 the question stops being whether the Spanish is correct and becomes whether it sounds like somebody. Use the register deliberately, be ironic where irony is earned, and let one sentence be longer than it strictly needs to be.' }
+    { h: 'Voice is the point', html: 'By now the question stops being whether the Spanish is correct and becomes whether it sounds like somebody. Use the register deliberately, be ironic where irony is earned, and let one sentence be longer than it strictly needs to be.' }
   ],
   model: { title: 'the shape of a review', text: '<p><b>Entrada:</b> the thing, placed (what it is, and what it is up against).<br><b>Descripción:</b> enough that a reader who has not seen it can follow, and no more.<br><b>El juicio:</b> arrived at with evidence from the thing itself.<br><b>La objeción:</b> what its defenders would say, taken seriously.<br><b>El cierre:</b> a verdict, not a summary.</p><p><i>Ejemplo de cierre:</i> Nada de esto la convierte en una mala película; la convierte en una película que se conforma. Y de un director que ha demostrado de sobra que puede hacer otra cosa, conformarse es lo único que no se le puede perdonar del todo.</p>' },
   checklist: [
@@ -465,11 +465,11 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:task-c1-final-1', kind: 'mcq',
-      q: 'A C1 review closes with:',
+      q: 'A good review closes with:',
       options: ['a verdict', 'a summary', 'a plot description'], answer: 0 },
     { id: 'p:task-c1-final-2', kind: 'mcq',
       q: 'Balance for the sake of balance is:',
-      options: ['a way of avoiding a verdict', 'always correct', 'required at C1'], answer: 0 },
+      options: ['a way of avoiding a verdict', 'always correct', 'always required'], answer: 0 },
     { id: 'p:task-c1-final-3', kind: 'cloze',
       text: 'Es una película que se ___. (settles)', accept: ['conforma'] }
   ]
@@ -536,7 +536,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: '350 to 450 words on a contested question. Four moves: thesis, evidence with a source, the strongest counter-argument answered, and a reservation you genuinely hold.' },
-    { h: 'The reservation is the B2 move', html: 'Ending with a qualification (<i>dicho esto</i>, <i>ahora bien</i>, <i>si bien es cierto que</i>) signals that you have thought past your own conclusion. A conclusion with no reservation reads as a leaflet.' }
+    { h: 'The reservation comes last', html: 'Ending with a qualification (<i>dicho esto</i>, <i>ahora bien</i>, <i>si bien es cierto que</i>) signals that you have thought past your own conclusion. A conclusion with no reservation reads as a leaflet.' }
   ],
   model: { title: 'the four moves', text: '<p><b>Tesis:</b> Las ciudades deberían reducir drásticamente el espacio dedicado al carro particular.</p><p><b>Evidencia:</b> Según los datos de la propia alcaldía, el 60% del suelo urbano está dedicado a un medio que cubre menos de un tercio de los desplazamientos.</p><p><b>Contraargumento:</b> Se objeta, con razón, que esto penaliza a quien vive en la periferia y no tiene alternativa. Es un problema real, y cualquier plan que lo ignore fracasará.</p><p><b>Reserva:</b> Ahora bien, conviene no confundir la causa con el síntoma: el problema de la periferia no es que le quiten el carro, sino que nunca tuvo transporte público digno.</p>' },
   checklist: [
@@ -622,7 +622,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write about something that provoked a strong mixed reaction: relief and anger, pride and embarrassment. Fourteen to eighteen sentences, and no emotion word may be repeated.' },
-    { h: 'Precision beats intensity', html: '<i>Me molesta</i> (mild, ongoing) · <i>me fastidia</i> (colloquial, irritated) · <i>estoy harto de</i> (fed up, accumulated) · <i>me indigna</i> (moral outrage). Reaching straight for the strongest is a B1 habit; choosing correctly is B2.' }
+    { h: 'Precision beats intensity', html: '<i>Me molesta</i> (mild, ongoing) · <i>me fastidia</i> (colloquial, irritated) · <i>estoy harto de</i> (fed up, accumulated) · <i>me indigna</i> (moral outrage). Reaching straight for the strongest is a habit of learners; choosing correctly is the skill here.' }
   ],
   model: { title: 'a mixed reaction', text: '<p>Cuando por fin me llamaron para decirme que había plaza, sentí sobre todo alivio: llevaba cinco meses esperando y ya daba el asunto por perdido. Pero mientras colgaba me fue subiendo una especie de fastidio. Porque la plaza estaba desde julio, y a mí me habían dicho en julio que no había nada. No es que me indigne, tampoco es para tanto, pero sí me deja un poco de mal sabor. Me da rabia sobre todo por la gente que se rindió antes que yo y que habría entrado igual. En fin, no merece la pena darle más vueltas.</p>' },
   checklist: [
@@ -751,13 +751,13 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Take six plain sentences you have written. Rewrite each three ways, moving the emphasis to a different element, and say in one line what each version is answering.' },
-    { h: 'The devices', html: 'Fronting (<i>A Marta no la he visto</i>) · cleft (<i>Fue Marta quien…</i> / <i>Fue el viernes cuando…</i>) · <i>lo de</i> (<i>lo de Marta</i>) · doubling the pronoun. Each answers a different implicit question.' }
+    { h: 'The devices', html: 'Fronting (<i>A Marta no la he visto</i>) · splitting the sentence (<i>Fue Marta quien…</i> / <i>Fue el viernes cuando…</i>) · <i>lo de</i> (<i>lo de Marta</i>) · doubling the pronoun. Each answers a different implicit question.' }
   ],
   model: { title: 'one fact, three weightings', text: '<p><b>Neutro:</b> Marta envió el informe el viernes.</p><p><b>¿Quién lo envió?</b> Fue Marta quien envió el informe el viernes.</p><p><b>¿Y el informe?</b> El informe lo envió Marta el viernes.</p><p><b>¿Cuándo?</b> Fue el viernes cuando Marta envió el informe.</p><p><b>Sobre el asunto Marta:</b> Lo de Marta se resolvió el viernes.</p>' },
   checklist: [
     'Six sentences, three rewrites each.',
     'Each rewrite says what question it answers.',
-    'At least one cleft with <i>fue … quien</i>.',
+    'At least one sentence split with <i>fue … quien</i>.',
     'At least one fronting with a doubled pronoun.',
     'At least one <i>lo de</i> or <i>lo que pasa es que</i>.'
   ],
@@ -880,7 +880,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a twenty-five turn conversation in which you have to tell someone something they do not want to hear, and reach an outcome.' },
-    { h: 'What makes it B2', html: 'Both people must move. Softening before the bad news, a concession from each side, at least one interruption handled, and an ending that is agreed rather than imposed.' }
+    { h: 'What makes it natural', html: 'Both people must move. Softening before the bad news, a concession from each side, at least one interruption handled, and an ending that is agreed rather than imposed.' }
   ],
   model: { title: 'a difficult conversation', text: '<p>¿Tienes un momento?<br>Claro, dime.<br>Es sobre el proyecto. No sé muy bien cómo decirlo, así que lo digo directamente: no vamos a llegar al quince.<br>¿Cómo que no vamos a llegar?<br>Faltan las pruebas y la integración. Si forzamos, sale mal.<br>Ya, pero es que la fecha está comunicada.<br>Lo sé, y entiendo perfectamente el problema que eso te crea.<br>A ver, espera, ¿qué falta exactamente?<br>Tres días de pruebas y dos de integración, siendo optimistas.<br>O sea, una semana.<br>Una semana si todo va bien. Yo pediría diez días.<br>Diez días no los tengo.<br>Entonces habría que quitar algo del alcance. ¿Qué preferirías, retrasar o recortar?<br>… Recortar, supongo. ¿Qué se puede quitar sin que se note?<br>El módulo de informes. Nadie lo ha pedido todavía.<br>Eso puedo defenderlo. Hazme una lista y la llevo yo al comité.<br>Te la mando esta tarde.<br>Listo. Y gracias por decírmelo ahora y no el catorce.</p>' },
   checklist: [
@@ -897,7 +897,7 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:task-b2-conversar-1', kind: 'mcq',
-      q: 'What comes BEFORE bad news in a B2 conversation?',
+      q: 'What comes BEFORE bad news in a difficult conversation?',
       options: ['a softener', 'the conclusion', 'an apology for existing'], answer: 0 },
     { id: 'p:task-b2-conversar-2', kind: 'mcq',
       q: 'An outcome that both sides shaped is:',
@@ -922,7 +922,7 @@ window.STRAND_LESSONS = [
     { es: 'en resumen', en: 'in short' }
   ],
   sections: [
-    { h: 'What to do', html: 'Take a piece you wrote earlier in B2. Rewrite it twice: once for a friend, once for publication. Keep all three versions side by side.' },
+    { h: 'What to do', html: 'Take a piece you wrote in an earlier unit. Rewrite it twice: once for a friend, once for publication. Keep all three versions side by side.' },
     { h: 'What to check', html: 'Did the facts survive intact? Did you change more than vocabulary (word order, hedging, impersonality)? Read the formal one aloud: if it sounds pompous rather than formal, you have gone one rung too far.' }
   ],
   model: { title: 'three versions of one paragraph', text: '<p><b>Original:</b> El alquiler ha subido mucho y la gente ya no puede vivir en el centro.</p><p><b>Para un amigo:</b> Es que se ha puesto imposible. Yo ya no conozco a nadie que pueda pagar un apartamento en el centro, en serio.</p><p><b>Para publicar:</b> El encarecimiento del alquiler ha expulsado del centro urbano a buena parte de quienes lo habitaban, un proceso que se observa en los datos municipales y que no parece haber tocado techo.</p>' },
@@ -1442,7 +1442,7 @@ window.STRAND_LESSONS = [
 {
   id: 'task-b1-gustos', strand: 'task', cefr: 'B1', level: 4, theme: 'ocio',
   title: 'Habla de lo que te gusta hacer',
-  canDo: 'talk about likes and preferences at B1 depth, including other people\'s',
+  canDo: 'talk about likes and preferences in some depth, including other people\'s',
   summary: 'A1 said me gusta el café. B1 says me gusta que la gente llegue puntual: liking an action, and someone else\'s action at that, which needs the subjunctive.',
   keywords: [
     { es: 'Me gusta que…', en: 'I like it when… (+ subjunctive)' },
@@ -1454,7 +1454,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write about your tastes in something you care about, ten to fourteen sentences, including at least three things you like OTHER people to do.' },
-    { h: 'The B1 move', html: '<i>Me gusta que + subjuntivo</i>. <i>Me gusta que me llamen antes de venir.</i> The thing you like is someone else\'s behaviour, and that clause goes into the subjunctive every time.' }
+    { h: 'Give a reason and a comparison', html: '<i>Me gusta que + subjuntivo</i>. <i>Me gusta que me llamen antes de venir.</i> The thing you like is someone else\'s behaviour, and that clause goes into the subjunctive every time.' }
   ],
   model: { title: 'tastes, at B1 depth', text: '<p>Me gusta cocinar, pero solo cuando tengo tiempo. Lo que no soporto es cocinar con prisa. Prefiero pasarme dos horas un domingo a hacer algo rápido cada noche. Me gusta que la gente venga a casa a comer, aunque me pone un poco nervioso que lleguen antes de que esté todo listo. Me da igual lo que traigan; lo que me molesta es que traigan postre sin avisar, porque yo ya he hecho uno. De todo lo que hago, lo que más me gusta es el arroz. Mi padre lo hacía mejor, pero eso no se lo digo a nadie.</p>' },
   checklist: [
@@ -1497,7 +1497,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Tell a story in sixteen to twenty sentences with a proper five-part shape: orientation, complication, development, resolution, coda.' },
-    { h: 'The reaching back', html: '<i>Cuando llegué, ya se habían ido.</i> Two past moments, one earlier than the other. This is the whole job of <i>había</i> + participle, and it is what makes a B1 story sound structured rather than sequential.' }
+    { h: 'The reaching back', html: '<i>Cuando llegué, ya se habían ido.</i> Two past moments, one earlier than the other. This is the whole job of <i>había</i> + participle, and it is what makes a story sound structured rather than sequential.' }
   ],
   model: { title: 'a story with a before', text: '<p>El verano pasado fui a un pueblo de Teruel a la boda de un primo. Había estado allí una vez de niño, pero no me acordaba de nada. Salí tarde de Madrid porque me había dejado el traje en casa de mi madre y tuve que volver por él. Cuando llegué, la ceremonia ya había empezado. Entré por detrás intentando no hacer ruido y me senté al lado de una señora que no conocía. A los diez minutos me di cuenta de que me había equivocado de boda. Estaba en la iglesia del pueblo de al lado. La señora se rio tanto que tuvieron que mirarnos. Al final me llevó ella misma en coche, y llegué justo para los postres. Todavía me lo recuerdan.</p>' },
   checklist: [
@@ -1624,7 +1624,7 @@ window.STRAND_LESSONS = [
     { es: 'mientras que', en: 'whereas' }
   ],
   sections: [
-    { h: 'What to do', html: 'Take something you wrote earlier in B1 and rewrite it so that every paragraph has at least one cause, one result and one concession.' },
+    { h: 'What to do', html: 'Take something you wrote in an earlier unit and rewrite it so that every paragraph has at least one cause, one result and one concession.' },
     { h: 'Aunque is the useful one', html: '<i>Aunque llueve, salimos</i> (it IS raining, a fact) versus <i>aunque llueva, salimos</i> (it might, hypothetical). Indicative to inform of a fact, subjunctive for what may or may not be so, or for a fact both already know: <i>aunque sea caro</i>.' }
   ],
   model: { title: 'before and after', text: '<p><b>Antes:</b> El proyecto se retrasó. No había presupuesto. Al final lo entregamos. Fue en marzo.</p><p><b>Después:</b> El proyecto se retrasó porque no había presupuesto, así que tuvimos que parar dos meses. Aunque al principio parecía que no saldría adelante, al final lo entregamos en marzo, más tarde de lo previsto, pero mejor de lo que esperábamos.</p>' },
@@ -1940,7 +1940,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write an interview of eight exchanges about experience. Every question uses <i>¿Has…?</i> or <i>¿Alguna vez has…?</i>; every answer uses <i>he</i>, <i>nunca he</i>, <i>ya</i> or <i>todavía no</i>.' },
-    { h: 'Then break out of it', html: 'Once an answer is yes, the follow-up question almost always switches to the preterite, because now you are asking WHEN and WHERE.<br><i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>That switch is the point of the unit.' },
+    { h: 'Then break out of it', html: 'Once an answer is yes, the follow-up question almost always switches to the preterite, because now you are asking WHEN and WHERE.<br><i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>That switch is the thing to practise here.' },
     { h: 'The participles that break', html: '<i>Hacer→hecho, ver→visto, escribir→escrito, volver→vuelto, decir→dicho, poner→puesto</i>. There are about a dozen and they are all common.' }
   ],
   model: { title: 'one way of doing it', text: '<p>¿Has estado alguna vez en Latinoamérica?<br>Sí, he estado en México dos veces.<br>¿Cuándo fuiste la última vez?<br>Fui en 2019, justo antes de la pandemia.<br>¿Y has probado los chapulines?<br>No, eso no lo he probado nunca. ¿Tú sí?<br>Yo tampoco. ¿Has visto la película que ganó el premio?<br>Todavía no la he visto, pero quiero.<br>Yo ya la he visto dos veces.</p>' },
@@ -2345,7 +2345,7 @@ window.STRAND_LESSONS = [
 {
   id: 'task-a2-repaso', strand: 'task', cefr: 'A2', level: 2, theme: 'educacion',
   title: 'Revisa lo que has escrito en A2',
-  canDo: 'find the agreement, tense and pronoun errors in your own A2 writing',
+  canDo: 'find the agreement, tense and pronoun errors in your own writing',
   summary: 'You have written a weekend, a childhood, an anecdote, an interview, a comparison, a decision and a review. This unit explained the machinery under all of it. Now use it on your own work.',
   keywords: [
     { es: 'ser / estar', en: 'to be (what it is / where or how it is)' },
@@ -2357,14 +2357,14 @@ window.STRAND_LESSONS = [
     { es: 'el error', en: 'the mistake' }
   ],
   sections: [
-    { h: 'What to do', html: 'Open three things you wrote earlier in A2. Read each one three times, looking for one thing only on each pass.' },
-    { h: 'Pass one: tense', html: 'Is every preterite an event and every imperfect a description? A scene set in the preterite is the commonest A2 error, and it makes a story read like a police report.' },
+    { h: 'What to do', html: 'Open three things you wrote in earlier units. Read each one three times, looking for one thing only on each pass.' },
+    { h: 'Pass one: tense', html: 'Is every preterite an event and every imperfect a description? A scene set in the preterite is a very common error, and it makes a story read like a police report.' },
     { h: 'Pass two: pronouns', html: 'Any noun repeated three times in a paragraph? Any <i>le lo</i> that should be <i>se lo</i>?' },
-    { h: 'Pass three: agreement', html: 'Articles, adjectives, plurals. The A1 check, now on longer texts where it is easier to lose track.' }
+    { h: 'Pass three: agreement', html: 'Articles, adjectives, plurals. The same check as before, now on longer texts where it is easier to lose track.' }
   ],
   model: { title: 'one paragraph, three passes', text: '<p><b>Antes:</b> Fue sábado y llovió mucho. Estuve solo en casa. Compré el libro y leí el libro. Mi hermana quería el libro, así que le lo di. Las casa eran pequeño.</p><p><b>Después:</b> <b>Era</b> sábado y <b>llovía</b> mucho. <b>Estaba</b> solo en casa. Compré el libro y <b>lo</b> leí. Mi hermana lo quería, así que <b>se lo</b> di. <b>La casa era pequeña.</b></p>' },
   checklist: [
-    'Three of your own A2 texts, not new ones.',
+    'Three of your own texts, not new ones.',
     'At least one preterite/imperfect correction.',
     'At least one noun replaced by a pronoun.',
     'At least one agreement correction.',
@@ -2407,7 +2407,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a short interview: five questions and five answers. At least one question must use <i>qué</i>, one <i>dónde</i>, one <i>cuántos</i>, and one must be a yes/no question with no question word at all, just the voice.' },
-    { h: 'Include the repair', html: 'One exchange must go wrong: the other person answers something you do not catch, and you ask them to repeat or slow down. That is the most useful line in this unit and the one learners skip.' }
+    { h: 'Include the repair', html: 'One exchange must go wrong: the other person answers something you do not catch, and you ask them to repeat or slow down. That is the most useful line here and the one learners skip.' }
   ],
   model: { title: 'one way of doing it', text: '<p>¿Cómo te llamas?<br>Paula.<br>¿Dónde vives, Paula?<br>En Zaragoza.<br>¿Cuántos hermanos tienes?<br>Tres.<br>¿Trabajas aquí?<br>No, estudio.<br>Perdona, ¿puedes repetir? Más despacio, por favor.<br>Es-tu-dio. Soy estudiante.<br>Ah, bueno. Gracias.</p>' },
   checklist: [
@@ -2827,7 +2827,7 @@ window.STRAND_LESSONS = [
     { es: 'contar', en: 'to tell (a story)' }
   ],
   sections: [
-    { h: 'What to do', html: 'Take a short description you have already written in this course and rewrite it, joining sentences with <i>y</i>, <i>pero</i>, <i>porque</i>, <i>también</i> and <i>que</i>. It should get shorter, not longer.' },
+    { h: 'What to do', html: 'Take a short description you have already written and rewrite it, joining sentences with <i>y</i>, <i>pero</i>, <i>porque</i>, <i>también</i> and <i>que</i>. It should get shorter, not longer.' },
     { h: 'The one that matters most', html: '<i>Que</i> joins a noun to a whole clause: <i>la chica que trabaja aquí</i> (the girl who works here), <i>el libro que quiero</i> (the book I want). English often drops it; Spanish never does.' }
   ],
   model: { title: 'before and after', text: '<p><b>Antes:</b> Tengo una hermana. Vive en Bilbao. Es profesora. No la veo mucho. Trabaja mucho.</p><p><b>Después:</b> Tengo una hermana que vive en Bilbao y es profesora. No la veo mucho porque trabaja muchísimo, pero hablamos por teléfono casi todos los días.</p>' },
@@ -2872,7 +2872,7 @@ window.STRAND_LESSONS = [
     { es: 'corregir', en: 'to correct' }
   ],
   sections: [
-    { h: 'What to do', html: 'Open two or three things you wrote earlier in this course. Read them looking for one thing only: does every article and adjective match its noun?' },
+    { h: 'What to do', html: 'Open two or three things you wrote in earlier lessons. Read them looking for one thing only: does every article and adjective match its noun?' },
     { h: 'What to look for', html: '<i>El</i> or <i>la</i> right? Plural marked on the article, the noun AND the adjective? Any <i>-o</i> ending sitting next to a feminine noun?' },
     { h: 'Then fix them', html: 'Rewrite the corrected version. Keep the original next to it: seeing the two side by side is the part that makes it stick.' }
   ],
@@ -3213,7 +3213,7 @@ window.STRAND_LESSONS = [
  * without the sentence pointing at anybody.
  * ------------------------------------------------------------------------ */
 {
-  id: 'dc-atenuacion-c1', canDo: 'handle atenuación at C1', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
+  id: 'dc-atenuacion-c1', canDo: 'soften a claim so that it sounds reasonable', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
   pcic: ['tacticas_pragmaticas:C1:288', 'tacticas_pragmaticas:C1:289',
          'tacticas_pragmaticas:C1:291', 'tacticas_pragmaticas:C1:295'],
   title: 'Atenuación: decirlo sin señalar a nadie',
@@ -6101,7 +6101,7 @@ window.STRAND_LESSONS = [
   id: 'dc-deixis-espacial-a2', strand: 'discourse', cefr: 'A2', level: 2, theme: null,
   pcic: ['tacticas_pragmaticas:A2:28', 'tacticas_pragmaticas:A2:29', 'tacticas_pragmaticas:A2:30'],
   title: 'Deixis espacial (A2)',
-  summary: "Beyond aquí/ahí/allí, A2 adds a direction-pair that's easy to get backwards (llevar vs traer), and demonstratives used mid-conversation to sort out exactly which object someone means.",
+  summary: "Beyond aquí/ahí/allí, there is a direction pair that's easy to get backwards (llevar vs traer), and demonstratives used mid-conversation to sort out exactly which object someone means.",
   sections: [
     { h: 'Llevar vs traer', html: '<i>Traer</i> moves something TOWARD the speaker\'s here (<i>tráeme eso</i>); <i>llevar</i> moves it AWAY, same logic as the ir/venir split. Mixing them up points the object the wrong direction.' },
     { h: 'Sorting out "which one"', html: 'A quick este/ese exchange resolves ambiguity live: the listener\'s <i>¿Este?</i> checks their guess against the speaker\'s original <i>ese</i>.' }
@@ -6141,7 +6141,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Bringing yourself into focus', html: 'Spanish normally drops subject pronouns; letting <i>yo</i> reappear does real work, usually resolving who exactly did something, sometimes pointedly ("it was ME, not you").' },
     { h: 'Doubling to spotlight', html: '<i>A ti te doy...</i> repeats the same person twice (<i>a ti</i> and <i>te</i>), redundant information-wise, but it puts weight on WHO receives the action.' },
-    { h: 'Possession without "my"', html: '<i>Me duele la cabeza</i> uses <i>me</i>, not <i>mi cabeza duele</i>: the dative pronoun carries the possession that English puts on the noun itself.' }
+    { h: 'Possession without "my"', html: '<i>Me duele la cabeza</i> uses <i>me</i>, not <i>mi cabeza duele</i>: the little pronoun <i>me</i> carries the possession that English puts on the noun itself.' }
   ],
   exponents: [
     { es: 'Yo hice la cena.', en: 'I made dinner (and not someone else).', register: 'coloquial', note: 'the subject pronoun reappears to resolve ambiguity or point at yourself specifically' },
@@ -6150,7 +6150,7 @@ window.STRAND_LESSONS = [
     { es: '¿Dónde está mi bolso?', en: 'Where is my bag?', register: 'coloquial', note: 'mi assumes the listener already knows which bag' }
   ],
   pitfalls: [
-    'The dative-of-possession pattern (<i>me duele la cabeza</i>) never adds a possessive too: <i>*me duele mi cabeza</i> doubles up on the same information.'
+    'This pattern (<i>me duele la cabeza</i>) never adds a possessive too: <i>*me duele mi cabeza</i> doubles up on the same information.'
   ],
   examples: [
     { es: 'A mí me gusta el jazz, a él no.', en: "I like jazz, he doesn't." },
@@ -6223,7 +6223,7 @@ window.STRAND_LESSONS = [
   id: 'dc-rematizacion-a2', strand: 'discourse', cefr: 'A2', level: 2, theme: null,
   pcic: ['tacticas_pragmaticas:A2:49', 'tacticas_pragmaticas:A2:50', 'tacticas_pragmaticas:A2:51'],
   title: 'Rematización (A2): posesión, cantidad y preguntas',
-  summary: 'The A1 rule (new information last) extends to two more cases: stating whose something is, and giving a quantity. Both put the actual answer, not the topic, at the end of the sentence.',
+  summary: 'The rule you know (new information last) extends to two more cases: stating whose something is, and giving a quantity. Both put the actual answer, not the topic, at the end of the sentence.',
   sections: [
     { h: 'Whose and how many', html: 'Asked "¿de quién es esto?", the natural answer is <i>Es mi libro</i>, not <i>Mi libro es esto</i>: the possessor is the new information, so it comes after the verb.' },
     { h: 'Questions keep the pattern', html: 'Even in a question, the subject often follows the verb once a question word is fronted: <i>¿Cuándo llega María?</i>, not <i>¿Cuándo María llega?</i>' }
@@ -6382,7 +6382,7 @@ window.STRAND_LESSONS = [
     { es: 'el programa', en: 'the programme' }
   ],
   sections: [
-    { h: 'Negative-only expressions', html: '<i>*Juan ha llegado todavía</i> and <i>*Ha venido por aquí en toda la semana</i> are simply ungrammatical: these expressions require a negative verb, unlike English "still" or "all week", which work in either polarity.' },
+    { h: 'Negative-only expressions', html: '<i>*Juan ha llegado todavía</i> and <i>*Ha venido por aquí en toda la semana</i> are simply ungrammatical: these expressions require a negative verb, unlike English "still" or "all week", which work with or without a negative.' },
     { h: 'The same class', html: '<i>nunca</i>, <i>jamás</i>, <i>en mi vida</i>, <i>en absoluto</i> and <i>ni siquiera</i> behave the same way: they reinforce a negative and cannot stand in an affirmative sentence.' },
     { h: 'Two negatives are required, not forbidden', html: 'When the reinforcing word comes AFTER the verb, Spanish needs <i>no</i> as well: <i>No he visto nunca ese programa</i>. Move it in front and the <i>no</i> disappears: <i>Nunca he visto ese programa</i>. Both are correct; <i>*He visto nunca</i> is not.' }
   ],
@@ -6532,7 +6532,7 @@ window.STRAND_LESSONS = [
     { es: 'la nota', en: 'the note' }
   ],
   sections: [
-    { h: 'More prose, same shape', html: "A2 texts (horóscopos, recetas, noticias) have more connected sentences than A1's bare lists and forms, but they still follow a predictable shape you can exploit: a recipe lists ingredients then steps, a horoscope is one paragraph per sign, a weather report follows the days of the week." },
+    { h: 'More prose, same shape', html: "Everyday texts (horóscopos, recetas, noticias) have more connected sentences than bare lists and forms, but they still follow a predictable shape you can exploit: a recipe lists ingredients then steps, a horoscope is one paragraph per sign, a weather report follows the days of the week." },
     { h: 'Predictable, not surprising', html: 'These genres are chosen specifically because they are predictable: you already know roughly what a job advert or a weather forecast will say before you read it, which is what lets you read fast.' }
   ],
   moves: [
@@ -7167,7 +7167,6 @@ window.STRAND_LESSONS = [
     { es: 'tu / tus', en: 'your (tú)' },
     { es: 'su / sus', en: 'his, her, your (usted), their' },
     { es: 'nuestro / nuestra', en: 'our' },
-    { es: 'vuestro / vuestra', en: 'your (plural, Spain only)' },
     { es: 'de él / de ella', en: 'his / hers (literally: of him / of her)' },
     { es: 'la casa', en: 'the house' },
     { es: 'el libro', en: 'the book' }
@@ -7183,7 +7182,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'mi, tu, su: agree only with what is owned', html: 'These change for the number of the thing owned, never for gender: <i>mi libro / mis libros</i>, <i>tu casa / tus casas</i>. <i>Su</i> stays the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted or ustedes), or theirs.' },
-    { h: 'nuestro (Spain: vuestro): agree for gender AND number', html: 'These mark that the OWNER is "we" (or, in Spain, "you-all"), and they agree fully with the thing owned: <i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i>.' },
+    { h: 'nuestro: agrees in gender and number', html: 'These mark that the OWNER is "we" (or, in Spain, "you-all"), and they agree fully with the thing owned: <i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i>.' },
     { h: 'Resolving su\'s ambiguity', html: 'When context does not make the owner clear, replace <i>su</i> with <i>de él / de ella / de usted / de ellos / de ellas / de ustedes</i>: <i>la casa de ella</i> (her house) instead of <i>su casa</i>, which could be anyone\'s.' }
   ],
   contrasts: [
@@ -7233,7 +7232,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Before a noun: full agreement', html: '<i>poco/poca/pocos/pocas</i> and <i>mucho/mucha/muchos/muchas</i> agree in gender and number with the noun that follows: <i>poco tiempo</i> (little time), <i>pocas ganas</i> (little enthusiasm), <i>muchos amigos</i> (many friends), <i>mucha suerte</i> (a lot of luck).' },
     { h: 'Before a verb or adjective: frozen', html: 'Used adverbially, modifying a verb or an adjective rather than a noun, <i>mucho/poco</i> never agrees: <i>Trabaja mucho</i> (he works a lot), <i>Está muy cansado</i> (he\'s very tired) (here <i>mucho</i> shortens to <i>muy</i> before an adjective).' },
-    { h: 'Muy vs mucho', html: '<i>Muy</i> goes before an adjective or adverb (<i>muy cansado, muy rápido</i>); <i>mucho</i> goes before a noun or after a verb (<i>mucho trabajo, trabaja mucho</i>). Mixing them up (<i>*muy trabajo</i>, <i>*mucho cansado</i>) is one of the most common A1 errors.' }
+    { h: 'Muy vs mucho', html: '<i>Muy</i> goes before an adjective or adverb (<i>muy cansado, muy rápido</i>); <i>mucho</i> goes before a noun or after a verb (<i>mucho trabajo, trabaja mucho</i>). Mixing them up (<i>*muy trabajo</i>, <i>*mucho cansado</i>) is a very common error.' }
   ],
   contrasts: [
     { es: 'Tengo pocos amigos aquí.', en: 'I have few friends here.', note: 'agrees with the plural masculine noun' },
@@ -7374,7 +7373,7 @@ window.STRAND_LESSONS = [
     { es: 'Tiene razón.', en: 'You\'re right / He\'s right.' }
   ],
   sections: [
-    { h: 'The forms', html: '<i>yo, tú, él/ella/usted, nosotros/nosotras, ellos/ellas/ustedes</i>. <i>Yo, tú, usted</i> and <i>ustedes</i> are the same for men and women; the others change. <i>Tú</i> is informal and <i>usted</i> polite, while <i>ustedes</i> is the plural of both. (<i>Vosotros/vosotras</i> is used only in Spain.)' },
+    { h: 'The forms', html: '<i>yo, tú, él/ella/usted, nosotros/nosotras, ellos/ellas/ustedes</i>. <i>Yo, tú, usted</i> and <i>ustedes</i> are the same for men and women; the others change. <i>Tú</i> is informal and <i>usted</i> polite, while <i>ustedes</i> is the plural of both.' },
     { h: 'Usted means "you" but takes the él/ella endings', html: 'This is the single most useful thing to know about <i>usted</i>, and it is why it is listed beside <i>él/ella</i> above rather than beside <i>tú</i>. <i>Usted</i> is the polite word for one person you are speaking TO, but the verb after it is conjugated exactly as if you were talking ABOUT someone: <i>usted trabaja</i> (you work), <i>usted vive</i> (you live), <i>usted es</i> (you are), the same forms as <i>él trabaja</i> (he works), <i>él vive</i>, <i>él es</i>. The plural <i>ustedes</i> works the same way, borrowing the <i>ellos</i> forms: <i>ustedes trabajan</i>.<br>So learning one set of endings gets you two things at once: talking about a third person, and addressing someone politely. Nothing new to memorise: you just have to remember which one you mean.' },
     { h: 'Omission is the default', html: 'Because the verb ending already identifies the person (<i>trabajo</i> can only be "I work"), the subject pronoun is usually left out: <i>Trabajo en un hospital</i>, while <i>Yo trabajo en un hospital</i> is correct but puts weight on <i>yo</i>.' },
     { h: 'When you DO keep it: contrast', html: 'The pronoun reappears to contrast one person with another: <i>Yo prefiero café, ella prefiere té.</i> It also clears up who is meant (<i>él</i>, <i>ella</i> or <i>usted</i>). With neither reason, adding it sounds like unnecessary emphasis, the classic "foreign accent" of over-translating English.' }
@@ -7582,7 +7581,7 @@ window.STRAND_LESSONS = [
     { es: 'la estación', en: 'the station' }
   ],
   sections: [
-    { h: 'Estar, not ser', html: 'Locating a known place or thing uses <i>estar</i>: <i>Tikal está en Guatemala</i>, never <i>*Tikal es en Guatemala</i>. Confusing this with <i>ser</i> is one of the most persistent A1 errors.' },
+    { h: 'Estar, not ser', html: 'Locating a known place or thing uses <i>estar</i>: <i>Tikal está en Guatemala</i>, never <i>*Tikal es en Guatemala</i>. Confusing this with <i>ser</i> is a very persistent error.' },
     { h: 'Aquí and allí are relative to the speaker', html: '<i>Aquí</i> (here) marks the speaker\'s own position; <i>ahí</i> (there) is near the listener, and <i>allí</i> (over there) is away from both. In Spanish America, <i>acá/allá</i> often replace them, with a looser, less exact sense of place.' },
     { h: 'Cerca and lejos', html: 'Distance is relative too: <i>cerca</i> (near) and <i>lejos</i> (far) say nothing exact. They only make sense compared to some reference point.' }
   ],
@@ -7914,7 +7913,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Do not expect <i>el + día</i> or <i>en + mes</i> to tell you the tense: they do not. Watch the verb.',
     'Only <i>hoy, mañana, ayer</i> fix a time frame on their own; everything else depends on the surrounding verb.',
-    'At A1, the near future is very often expressed with the plain present tense (<i>El jueves voy…</i>), not a special future form.'
+    'In everyday speech the near future is very often expressed with the plain present tense (<i>El jueves voy…</i>), not a special future form.'
   ],
   examples: [
     { es: 'Hoy no tenemos clase, pero mañana sí.', en: "We don't have class today, but we do tomorrow." },
@@ -8481,7 +8480,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Qué: open-ended', html: '<i>¿Qué es esto?</i> asks what something IS, with no assumed set of options: it wants a definition or description.' },
     { h: 'Cuál: pick from a set', html: '<i>¿Cuál prefieres, el rojo o el azul?</i> (Which do you prefer, the red one or the blue one?) asks you to choose among known options. Famously, <i>¿Cuál es tu nombre?</i> (not <i>*¿Qué es tu nombre?</i>) is how Spanish asks your name, treating it as one answer selected from all possible names.' },
-    { h: 'The same words, exclamative', html: 'Drop the question and add feeling, and <i>qué</i> becomes an exclamation with no change of form: <i>¡Qué bonito!</i>, <i>¡Qué bien!</i>, <i>¡Qué bonito es!</i> (with an adjective, an adverb, or a full copular clause).' }
+    { h: 'The same words, exclamative', html: 'Drop the question and add feeling, and <i>qué</i> becomes an exclamation with no change of form: <i>¡Qué bonito!</i>, <i>¡Qué bien!</i>, <i>¡Qué bonito es!</i> (with an adjective, an adverb, or a full sentence with <i>ser</i>).' }
   ],
     contrasts: [
     { es: '¿Qué es Luis?', en: 'What does Luis do (profession)?', note: 'open definition: asking what category he falls into' },
@@ -8565,7 +8564,7 @@ window.STRAND_LESSONS = [
     { es: 'el coche', en: 'the car' }
   ],
   sections: [
-    { h: 'Shared forms: 1st and 2nd person', html: '<i>Me, te, nos</i> work identically whether the pronoun is a direct or an indirect object: <i>me ve</i> (sees me, OD), <i>me da el libro</i> (gives me the book, OI).' },
+    { h: 'Shared forms: 1st and 2nd person', html: '<i>Me, te, nos</i> work identically whether the pronoun is a direct or an indirect object: <i>me ve</i> (sees me, direct object), <i>me da el libro</i> (gives me the book, indirect object).' },
     { h: 'Third person splits', html: 'Direct object: <i>lo/la/los/las</i>, agreeing in gender and number with what they replace. Indirect object: <i>le/les</i>, with no gender distinction at all.' },
     { h: 'Le becomes se before lo/la/los/las', html: 'When both an indirect and a direct object pronoun combine in the third person, <i>le/les</i> is replaced by <i>se</i>: <i>Le doy el libro → Se lo doy</i>, never <i>*Le lo doy</i>.' }
   ],
@@ -8608,9 +8607,9 @@ window.STRAND_LESSONS = [
     { es: 'el mensaje', en: 'the message' }
   ],
   sections: [
-    { h: 'Mí and ti after a preposition', html: 'Most prepositions take the tonic forms <i>mí</i> and <i>ti</i> instead of <i>yo/tú</i>: <i>para mí</i>, <i>sin ti</i>, <i>de mí</i>. Every other person keeps its subject-pronoun shape (<i>para él</i>, <i>para nosotros</i>).' },
+    { h: 'Mí and ti after a preposition', html: 'Most prepositions take the stressed forms <i>mí</i> and <i>ti</i> instead of <i>yo/tú</i>: <i>para mí</i>, <i>sin ti</i>, <i>de mí</i>. Every other person keeps its subject-pronoun shape (<i>para él</i>, <i>para nosotros</i>).' },
     { h: 'Con + mí/ti: irregular fusion', html: '<i>Con</i> does not combine normally: it fuses into <i>conmigo</i> and <i>contigo</i>, single irregular words. <i>*con mí</i> and <i>*con ti</i> simply do not exist.' },
-    { h: 'Doubling for emphasis', html: 'A tonic pronoun after <i>a</i> often accompanies the unstressed one for contrast or clarity, rather than replacing it: <i>A mí me gusta el café, a ti te gusta el té</i>. Both pronouns appear together.' }
+    { h: 'Doubling for emphasis', html: 'A stressed pronoun after <i>a</i> often accompanies the unstressed one for contrast or clarity, rather than replacing it: <i>A mí me gusta el café, a ti te gusta el té</i>. Both pronouns appear together.' }
   ],
     contrasts: [
     { es: '¿Vienes conmigo?', en: 'Are you coming with me?', note: 'correct: the fused irregular form' },
@@ -8618,7 +8617,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Conmigo/contigo</i> are irregular, fused words: never write or say <i>*con mí</i>, <i>*con ti</i>.',
-    'When you use the tonic pronoun for emphasis (<i>a mí, a ti</i>), the unstressed pronoun (<i>me, te</i>) still has to appear too: the tonic form does not replace it.'
+    'When you use the stressed pronoun for emphasis (<i>a mí, a ti</i>), the unstressed pronoun (<i>me, te</i>) still has to appear too: the stressed form does not replace it.'
   ],
   examples: [
     { es: '¿Hay algún mensaje para mí?', en: 'Is there any message for me?' },
@@ -8998,7 +8997,7 @@ window.STRAND_LESSONS = [
     { es: 'cerca / lejos', en: 'near / far' }
   ],
   sections: [
-    { h: 'More position pairs, same pattern', html: '<i>Dentro (de)</i>, <i>fuera (de)</i>, <i>debajo (de)</i>, <i>encima (de)</i> (or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i>, <i>detrás (de)</i>, <i>alrededor (de)</i>. Every one of these follows the A1 rule: <i>de</i> links it to its landmark.' },
+    { h: 'More position pairs, same pattern', html: '<i>Dentro (de)</i>, <i>fuera (de)</i>, <i>debajo (de)</i>, <i>encima (de)</i> (or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i>, <i>detrás (de)</i>, <i>alrededor (de)</i>. Every one of these follows the same rule: <i>de</i> links it to its landmark.' },
     { h: 'Desde…hasta: a distance with two ends', html: '<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i> names both endpoints of the distance explicitly.' },
     { h: 'Posture as position', html: '<i>Estar sentado</i> (sitting) and <i>estar/ir de pie</i> (standing; <i>estar parado</i> in Latin America) describe a person\'s position by their posture.' }
   ],
@@ -9013,7 +9012,7 @@ window.STRAND_LESSONS = [
     { es: '¿Qué distancia hay entre el hotel y el aeropuerto?', en: 'How far is it between the hotel and the airport?', note: 'entre X y Y: an equivalent way to frame the same span' }
   ],
   pitfalls: [
-    'Every position word in this set still needs <i>de</i> before its landmark: the A1 rule never relaxes.',
+    'Every position word in this set still needs <i>de</i> before its landmark: this rule has no exceptions.',
     '<i>Desde</i> needs a starting point and <i>hasta</i> an ending point; one can be left out when that end is clear: <i>Desde aquí hay dos kilómetros</i>.'
   ],
   examples: [
@@ -9151,7 +9150,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Time chunks', html: '<i>Cuarto de hora</i> (quarter of an hour), <i>media hora</i> (half an hour) chunk time the same way container words chunk quantity.' },
     { h: 'Desde, hasta, durante', html: '<i>Trabajo desde las nueve hasta las cinco</i> names both ends of a span. <i>Trabajé durante ocho horas</i> states the LENGTH of the span with no endpoints mentioned at all.' },
-    { h: 'Named occasions', html: '<i>En vacaciones</i>, <i>en Semana Santa</i>, <i>en Navidad</i> reuse the A1 <i>en + [período]</i> pattern for specific festivities.' }
+    { h: 'Named occasions', html: '<i>En vacaciones</i>, <i>en Semana Santa</i>, <i>en Navidad</i> reuse the <i>en + [período]</i> pattern for specific festivities.' }
   ],
   exponents: [
     { es: 'Esperé un cuarto de hora pero no vino.', en: "I waited a quarter of an hour but she didn't come.", register: 'neutral' },
@@ -9254,7 +9253,7 @@ window.STRAND_LESSONS = [
     { es: 'llover', en: 'to rain' }
   ],
   sections: [
-    { h: 'Inicio: empezar a', html: '<i>Empiezo a trabajar a las nueve</i>: the same <i>empezar a</i> + infinitive from the A1 duración lesson, now paired with its opposite number.' },
+    { h: 'Inicio: empezar a', html: '<i>Empiezo a trabajar a las nueve</i>: the same <i>empezar a</i> + infinitive you already know, now paired with its opposite.' },
     { h: 'Duración: durar', html: '<i>Durar</i> takes the length DIRECTLY, no preposition: <i>La película dura casi tres horas</i>, not <i>*dura de tres horas</i> or <i>*dura por tres horas</i>.' },
     { h: 'Fin: terminar de, hasta, morir', html: '<i>Termino de trabajar a las cinco</i> closes an activity; <i>hasta</i> marks an endpoint (<i>Estará en Londres hasta el verano</i>); <i>morir</i> is the specific, final end of a life.' }
   ],
@@ -9270,7 +9269,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Durar</i> attaches the length directly, with no preposition: <i>dura tres horas</i>, never <i>*dura de/por tres horas</i>.',
-    '<i>Terminar</i> still takes <i>de</i> before an infinitive, exactly as at A1: <i>terminar DE trabajar</i>.'
+    '<i>Terminar</i> still takes <i>de</i> before an infinitive, as you have seen: <i>terminar DE trabajar</i>.'
   ],
   examples: [
     { es: '¿Cuánto dura el viaje en tren?', en: 'How long does the train journey take?' },
@@ -9356,7 +9355,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Vistas: the view', html: '<i>Una habitación con vistas al mar</i>: <i>vistas</i> (plural) names the panorama itself, not the act of seeing it.' },
     { h: 'Luz: how much light', html: '<i>El apartamento tiene mucha luz</i>: quantity of natural light, distinct from a view.' },
-    { h: 'The fixed exception: vino tinto', html: 'Red wine is <i>vino tinto</i>, never <i>*vino rojo</i>, one of Spanish\'s few lexicalized colour exceptions, learned as a fixed phrase.' }
+    { h: 'The fixed exception: vino tinto', html: 'Red wine is <i>vino tinto</i>, never <i>*vino rojo</i>, one of the few fixed colour phrases, to be learned whole.' }
   ],
   exponents: [
     { es: 'Hemos reservado una habitación con vistas al mar.', en: "We've booked a room with sea views.", register: 'neutral' },
@@ -9404,7 +9403,7 @@ window.STRAND_LESSONS = [
     { es: 'el centro histórico', en: 'the old town' }
   ],
   sections: [
-    { h: 'People: joven, mayor', html: '<i>Joven</i> (young) and <i>mayor</i> (older, the A1-established polite alternative to <i>viejo</i>) describe people\'s age directly.' },
+    { h: 'People: joven, mayor', html: '<i>Joven</i> (young) and <i>mayor</i> (older, the polite alternative to <i>viejo</i>) describe people\'s age directly.' },
     { h: 'Things: antiguo, moderno', html: '<i>Antiguo</i> can mean simply "old" but often carries a positive, "vintage" or "antique" connotation an object can wear with pride: <i>un coche antiguo</i> is admired, not dismissed the way <i>un hombre viejo</i> might sound.' },
     { h: 'Adulto: a life stage', html: '<i>Adulto</i> names a stage of life (adulthood), not a comparison. It does not pair with <i>más/menos</i> the way <i>joven/mayor</i> can.' }
   ],
@@ -9574,7 +9573,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'When both clauses share the same subject, use the infinitive, not <i>que</i> + subjunctive: <i>Quiero venir</i>, never <i>*Quiero que venga yo</i>.',
-    'Negating an opinion verb (<i>creer, pensar, ser verdad</i>) flips its complement clause from indicative to subjunctive. This affirm/negate flip is the single most common thing B1 learners get wrong.',
+    'Negating an opinion verb (<i>creer, pensar, ser verdad</i>) flips its complement clause from indicative to subjunctive. This affirm/negate flip is the single most common thing learners get wrong.',
     'An impersonal value judgment (<i>es importante, es una pena, es normal</i>) + <i>que</i> always takes the subjunctive, regardless of how certain the underlying fact is.'
   ],
   examples: [
@@ -9649,9 +9648,9 @@ window.STRAND_LESSONS = [
     { es: 'primero el OI, luego el OD', en: 'indirect object first, then direct' }
   ],
   sections: [
-    { h: 'Fixed order: OI before OD', html: '<i>Te las di</i>, <i>Me lo dio</i>: the indirect-object clitic always precedes the direct-object one; the reverse order is simply ungrammatical.' },
-    { h: 'Se lo, generalized', html: 'The A2 rule (<i>le/les → se</i> before <i>lo/la/los/las</i>) applies throughout: <i>Se lo di a Juan</i>, never <i>*Le lo di</i>, and often the clitic <i>se lo</i> is required even when "a Juan" is already stated.' },
-    { h: 'The pair never splits', html: 'With a periphrasis (infinitive or gerund attached to a conjugated verb), both clitics move together, either both before the conjugated verb or both attached to the end: <i>Se lo voy a decir</i> / <i>Voy a decírselo</i>, never <i>*Le voy a decirlo</i>, splitting the pair across the two verbs.' }
+    { h: 'Fixed order: Indirect before direct', html: '<i>Te las di</i>, <i>Me lo dio</i>: the indirect object pronoun always comes before the direct one; the reverse order is simply ungrammatical.' },
+    { h: 'Se lo, generalized', html: 'The rule you know (<i>le/les → se</i> before <i>lo/la/los/las</i>) applies throughout: <i>Se lo di a Juan</i>, never <i>*Le lo di</i>, and often <i>se lo</i> is required even when "a Juan" is already stated.' },
+    { h: 'The pair never splits', html: 'With a verb plus infinitive or gerund (<i>voy a decir</i>, <i>estoy diciendo</i>), both pronouns move together, either both before the conjugated verb or both attached to the end: <i>Se lo voy a decir</i> / <i>Voy a decírselo</i>, never <i>*Le voy a decirlo</i>, splitting the pair across the two verbs.' }
   ],
   contrasts: [
     { es: 'Se lo voy a decir.', en: "I'm going to tell it to him.", note: 'both clitics before the conjugated verb' },
@@ -9659,7 +9658,7 @@ window.STRAND_LESSONS = [
     { es: '*Le voy a decirlo.', en: '(wrong)', note: 'the pair has been split across the two verbs: never allowed' }
   ],
   pitfalls: [
-    'OI and OD clitics form an inseparable pair once combined. They must move together, never split across a periphrasis.',
+    'Once combined, the two object pronouns form an inseparable pair. They must move together, never split across two verbs.',
     '<i>Le/les</i> becomes <i>se</i> immediately before <i>lo/la/los/las</i>, with no exceptions, even when the indirect object is already named elsewhere in the sentence.'
   ],
   examples: [
@@ -9693,7 +9692,7 @@ window.STRAND_LESSONS = [
     { es: 'preguntar', en: 'to ask' }
   ],
   sections: [
-    { h: 'Extending the A2 pattern', html: 'Beyond <i>si + presente, presente</i> (A2), the main clause can now be in the future (<i>Si tengo tiempo, iré</i>) or an imperative (<i>Si puedes, ayúdame</i>).' },
+    { h: 'Extending the pattern you know', html: 'Beyond <i>si</i> + present, present, the main clause can now be in the future (<i>Si tengo tiempo, iré</i>) or an imperative (<i>Si puedes, ayúdame</i>).' },
     { h: 'The one rule that never changes', html: 'Whatever tense the main clause takes, the <i>si</i>-clause itself STAYS in the present indicative: <i>*Si vendrá Carlota</i> is wrong as a condition; it must be <i>Si viene Carlota</i>.' }
   ],
   contrasts: [
@@ -9916,7 +9915,7 @@ window.STRAND_LESSONS = [
     { es: 'la manera', en: 'the way' }
   ],
   sections: [
-    { h: 'Como: reprised from A2', html: '<i>Como no venías, empecé a cenar</i>: still opens the sentence, still indicative.' },
+    { h: 'Como: cause first', html: '<i>Como no venías, empecé a cenar</i>: still opens the sentence, still indicative.' },
     { h: 'Por + infinitivo: a compact cause', html: '<i>Lo hizo así por no saber otra manera</i>: no full clause, no conjugated verb, just <i>por</i> + infinitive standing in for an entire <i>porque</i>-clause.' },
     { h: 'The mood: indicative for a real cause', html: '<i>Como</i> and <i>porque</i> take the indicative when they state a real cause; <i>por</i> takes the infinitive. A denied cause does take the subjunctive: <i>no porque sea caro</i>.' }
   ],
@@ -9925,7 +9924,7 @@ window.STRAND_LESSONS = [
     { es: 'Lo hizo porque no sabía otra manera.', en: "He did it because he didn't know any other way.", note: 'the same meaning, spelled out as a full clause' }
   ],
   pitfalls: [
-    'Do not confuse causal <i>por + infinitivo</i> (a REASON) with <i>para + infinitivo</i> (a PURPOSE, from A1/A2): <i>por</i> looks backward to a cause, <i>para</i> looks forward to a goal.',
+    'Do not confuse causal <i>por + infinitivo</i> (a REASON) with <i>para + infinitivo</i> (a PURPOSE): <i>por</i> looks backward to a cause, <i>para</i> looks forward to a goal.',
     '<i>Por</i> + infinitive needs its subject to be clear from the main clause, as subject or as object (<i>lo castigaron por mentir</i>: he lied); otherwise use a full <i>porque</i>-clause.'
   ],
   examples: [
@@ -9960,7 +9959,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Especificativa: no comma, restricts', html: '<i>El carro que compré es rojo</i>: the clause tells you WHICH car; removing it changes which car is meant.' },
-    { h: 'Explicativa: comma, adds extra', html: '<i>Mi carro, que es rojo, está en el garaje</i>: the referent is already fully identified (<i>mi carro</i>); the clause just adds a fact about it and could be dropped without losing the reference.' },
+    { h: 'Explicativa: comma, adds extra', html: '<i>Mi carro, que es rojo, está en el garaje</i>: the car is already fully identified (<i>mi carro</i>); the clause just adds a fact about it and could be dropped without any doubt about which car.' },
     { h: 'Que, quien, donde', html: '<i>Que</i> is the all-purpose relative, for things and people alike. <i>Quien/quienes</i> is reserved for people, mainly after a preposition or inside an explicative clause. It does not open a plain specificative clause the way <i>que</i> does. <i>Donde</i> replaces <i>en que</i> for places: <i>la casa donde vivo</i>, but <i>la casa que compré</i>.' }
   ],
     contrasts: [
@@ -10346,7 +10345,7 @@ window.STRAND_LESSONS = [
     { es: '*la mayoría chilenos', en: '(wrong)', note: 'exactly the same error as *una botella agua' }
   ],
   pitfalls: [
-    '<i>La mayoría</i> always needs <i>de</i> before the group, just like the A2 container words. Never attach it directly to a bare plural noun.',
+    '<i>La mayoría</i> always needs <i>de</i> before the group, just like the words for containers (<i>una botella de agua</i>). Never attach it directly to a bare plural noun.',
     '<i>Solo</i> (only, adverb) has traditionally carried an accent to distinguish it from <i>solo</i> (alone, adjective). Modern spelling normally drops it, though the RAE allows it where the sentence would be ambiguous.'
   ],
   examples: [
@@ -10579,7 +10578,7 @@ window.STRAND_LESSONS = [
     { es: 'cerca / lejos', en: 'near / far' }
   ],
   sections: [
-    { h: 'Distancia: estar a + number', html: 'Reprising the A2 pattern: <i>Está a 300 metros</i>, <i>¿A cuánto está Sevilla de Madrid?</i>' },
+    { h: 'Distancia: estar a + number', html: 'The pattern you know: <i>Está a 300 metros</i>, <i>¿A cuánto está Sevilla de Madrid?</i>' },
     { h: 'Acercarse a / alejarse de', html: 'A matched opposite pair, each with its own fixed preposition: <i>acercarse A</i> algo, <i>alejarse DE</i> algo. Swapping the prepositions is ungrammatical, not just unusual.' },
     { h: 'The movement-verb toolkit', html: '<i>Moverse/pararse</i> (move/stop; in Latin America <i>pararse</i> is usually stand up, and <i>parar</i> or <i>detenerse</i> is stop), <i>caerse/levantarse</i> (fall/get up), <i>saltar</i> (jump), <i>montar en bicicleta/en moto/a caballo</i> (ride: note the change from <i>en</i> to <i>a</i> for horses), <i>dar una vuelta</i> (go for a stroll/spin).' }
   ],
@@ -10681,7 +10680,7 @@ window.STRAND_LESSONS = [
     { es: 'a partir de', en: 'from (a point) on' }
   ],
   sections: [
-    { h: 'Bigger units of time', html: '<i>Segundo, década, siglo</i> extend the A1/A2 calendar vocabulary: <i>Fue en el siglo XX</i>, <i>la década de los cincuenta</i>.' },
+    { h: 'Bigger units of time', html: '<i>Segundo, década, siglo</i> extend the calendar words you know: <i>Fue en el siglo XX</i>, <i>la década de los cincuenta</i>.' },
     { h: 'Pushing mañana/ayer one step further', html: '<i>Pasado mañana</i> (the day after tomorrow), <i>anteayer</i> (the day before yesterday), extending <i>mañana/ayer</i> one more day out in either direction.' },
     { h: 'Llevar + gerundio: ongoing duration', html: '<i>Llevo un año trabajando aquí</i> states that a situation started in the past and is STILL true now, genuinely different from <i>Trabajé un año aquí</i>, which is closed and finished.' },
     { h: 'Actualmente, últimamente', html: '<i>Actualmente</i> means "currently/nowadays": a false friend, NOT "actually." <i>Últimamente</i> means "lately."' }
@@ -10969,7 +10968,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Cumplir años: the event of turning a year older', html: '<i>Cumple treinta años el sábado</i>: <i>cumplir</i> marks the moment of reaching that age, not just having it.' },
     { h: 'Aniversario', html: 'Marks the yearly return of an event such as a wedding; a person\'s birthday is <i>cumpleaños</i>: <i>su aniversario de boda</i>.' },
-    { h: 'Parecer + age category', html: '<i>Parece un adolescente</i> ("he looks like a teenager") reprises B1\'s <i>parecer</i> for an impression, now applied to apparent age.' }
+    { h: 'Parecer + age category', html: '<i>Parece un adolescente</i> ("he looks like a teenager") is <i>parecer</i> for an impression, here about how old someone looks.' }
   ],
   exponents: [
     { es: 'Mi hermana cumple veinte años mañana.', en: 'My sister turns twenty tomorrow.', register: 'neutral', note: 'cumplir: the event of turning a year older' },
@@ -11066,7 +11065,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Conformidad: closing politely', html: '<i>Está bien así, gracias</i> and <i>nada más, gracias</i> are fixed ways to say "that\'s enough / that\'s all," declining further help without rejecting what was offered.' },
     { h: 'Corrección: error, corregir, repasar', html: '<i>Corregir un error</i> names the act of fixing a mistake; <i>repasar</i> is the broader check-over that catches errors in the first place.' },
-    { h: 'Precisión y claridad', html: '<i>Claro/sencillo/complicado</i> judge how easy something is to follow; <i>(des)orden/(des)organización</i> reprise B1\'s <i>ordenado/organizado</i> pair for how well-structured something is.' }
+    { h: 'Precisión y claridad', html: '<i>Claro/sencillo/complicado</i> judge how easy something is to follow; <i>(des)orden/(des)organización</i> go with <i>ordenado/organizado</i> and say how well-structured something is.' }
   ],
   exponents: [
     { es: '¿Algo más?\nNo, está bien así, gracias.', en: 'Anything else?\nNo, that\'s fine, thanks.', register: 'neutral', note: 'closing politely, declining further help' },
@@ -11165,7 +11164,7 @@ window.STRAND_LESSONS = [
     { h: 'Cognitive verbs', html: '<i>Entender/comprender</i> (to understand) are close synonyms; <i>saber</i> (a fact) contrasts with <i>conocer</i> (a person or place). <i>Adivinar</i> (to guess correctly), <i>suponer</i> (to assume) fill out the family.' },
     { h: 'Darse cuenta de: realizing', html: 'Reflexive and fixed: <i>Me di cuenta de mi error demasiado tarde</i> ("de" is obligatory before what was realized).' },
     { h: 'Verbal expression: contar, gritar, callado', html: '<i>Contar un chiste/un cuento/una historia</i>: "to tell" a joke, story; <i>gritar</i> (to shout) and <i>callado</i> (quiet, silent) sit at opposite ends of volume.' },
-    { h: 'Written/sent communication', html: '<i>Escribir/mandar/enviar un correo</i>; <i>dejar un mensaje/un recado</i> reprise and extend the A2/B1 communication vocabulary.' }
+    { h: 'Written/sent communication', html: '<i>Escribir/mandar/enviar un correo</i>; <i>dejar un mensaje/un recado</i> extend the communication words you know.' }
   ],
   exponents: [
     { es: 'No entiendo bien esta explicación.', en: "I don't understand this explanation well.", register: 'neutral' },
@@ -11219,17 +11218,17 @@ window.STRAND_LESSONS = [
     { es: 'tener que + infinitivo', en: 'to have to do' }
   ],
   sections: [
-    { h: 'The test: can you ask "what"?', html: '<i>Tengo que viajar</i> cannot answer <i>¿Qué tengo?</i>: the infinitive is not an object, it is part of a single verbal unit with <i>tener que</i>. Compare <i>Deseo viajar</i>, which genuinely CAN be replaced by <i>Lo deseo</i>: a real object, not a periphrasis.' },
+    { h: 'The test: can you ask "what"?', html: '<i>Tengo que viajar</i> cannot answer <i>¿Qué tengo?</i>: the infinitive is not an object, it is part of a single verbal unit with <i>tener que</i>. Compare <i>Deseo viajar</i>, which genuinely CAN be replaced by <i>Lo deseo</i>: a real object, not one of these pairs.' },
     { h: 'Soler: habitual action', html: '<i>Suelo desayunar temprano</i>: states what you usually do, with no equivalent single verb in English.' },
     { h: 'Volver a: repetition', html: '<i>Volvió a llamar</i>: "he called again," repeating an action from scratch.' },
-    { h: 'Dejar de: interruption', html: '<i>Dejó de fumar</i>: "he stopped smoking," reprising the B1 notion lesson\'s same construction from the grammar side.' }
+    { h: 'Dejar de: interruption', html: '<i>Dejó de fumar</i>: "he stopped smoking."' }
   ],
   contrasts: [
     { es: 'Tengo que viajar por trabajo.', en: 'I have to travel for work.', note: 'periphrasis: cannot ask *¿Qué tengo?' },
     { es: 'Deseo viajar por trabajo.', en: 'I wish to travel for work.', note: 'NOT a periphrasis: "Lo deseo" genuinely works, viajar is a real object here' }
   ],
   pitfalls: [
-    'Not every verb + infinitive pair is a periphrasis: the test is whether the first verb keeps its full, independent meaning (not a periphrasis) or has bleached into a pure grammatical marker (a periphrasis).',
+    'Not every verb + infinitive pair works as one unit: the test is whether the first verb keeps its full, independent meaning (two separate verbs) or has become only a grammatical marker (one unit).',
     '<i>Soler</i> only really works in the present and imperfect. It sounds odd in most other tenses.'
   ],
   examples: [
@@ -11440,7 +11439,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Anaphoric: pointing back to what was named', html: '<i>Tomó un libro y miró el índice</i>: <i>el índice</i> is definite because every book has one; the article points back to a PART of what was just introduced.' },
     { h: 'Associative: pointing back to what is implied', html: '<i>Viajaremos a Marruecos. El viaje será en barco</i>: <i>el viaje</i> was never named as a noun before, but it is clearly implied by "viajaremos."' },
-    { h: 'Nombres escuetos: syntactic limits', html: 'A bare noun (no article, no quantifier) cannot normally stand as the PREVERBAL subject: <i>*Niños juegan en el patio</i> is odd; Spanish prefers <i>En el patio juegan niños</i>, with the bare noun AFTER the verb instead.' }
+    { h: 'Nouns with no article: where they can go', html: 'A bare noun (no article, no quantifier) cannot normally stand as the PREVERBAL subject: <i>*Niños juegan en el patio</i> is odd; Spanish prefers <i>En el patio juegan niños</i>, with the bare noun AFTER the verb instead.' }
   ],
   contrasts: [
     { es: 'Tomó un libro y miró el índice.', en: 'She picked up a book and looked at the index.', note: 'anaphoric: el índice, a part of what was just named' },
@@ -11448,7 +11447,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'A bare noun (no article/quantifier) resists standing as the subject BEFORE its verb. Move the verb first instead: <i>Llegó gente</i>, not <i>*Gente llegó</i>.',
-    'The associative article requires only that the referent be inferable from what was said, not literally pre-named. This is subtler than the ordinary "second mention" rule.'
+    'The associative article requires only that the thing can be worked out from what was said, not literally pre-named. This is subtler than the ordinary "second mention" rule.'
   ],
   examples: [
     { es: 'Compramos una casa; el jardín es enorme.', en: 'We bought a house; the garden is huge.' },
@@ -11519,17 +11518,17 @@ window.STRAND_LESSONS = [
   title: 'El dativo posesivo: le cortaron el pelo',
   summary: 'With inalienable possession (body parts, close belongings someone else is handling), Spanish routinely swaps a possessive adjective for an indirect-object pronoun: le cortaron el pelo rather than cortaron su pelo, because the "owner" is grammatically the person AFFECTED by the action.',
   sections: [
-    { h: 'The substitution', html: '<i>Le cortaron el pelo al cero</i>, not <i>Cortaron su pelo al cero</i>, which sounds foreign. The bare article (<i>el pelo</i>) plus a dative pronoun (<i>le</i>) replaces what a possessive would do in English.' },
-    { h: 'Generalizing the A2 rule', html: 'This extends A2\'s <i>me duele la cabeza</i> pattern to any verb where someone acts on another person\'s body or belongings: <i>¿Te hago la cama?</i>, <i>Me arreglaron el carro</i>.' },
-    { h: 'When the tonic possessive survives: contrast', html: 'To CONTRAST owners, Spanish uses the full, tonic possessive: <i>Este cuadro no es el tuyo, es el mío</i>, distinguishing one owner from another, a different job than inalienable possession.' }
+    { h: 'The substitution', html: '<i>Le cortaron el pelo al cero</i>, not <i>Cortaron su pelo al cero</i>, which sounds foreign. The bare article (<i>el pelo</i>) plus an indirect object pronoun (<i>le</i>) replaces what a possessive would do in English.' },
+    { h: 'More than your own body', html: 'This extends the pattern of <i>me duele la cabeza</i> to any verb where someone acts on another person\'s body or belongings: <i>¿Te hago la cama?</i>, <i>Me arreglaron el carro</i>.' },
+    { h: 'When the long possessive stays: contrast', html: 'To CONTRAST owners, Spanish uses the long possessive (<i>el mío, el tuyo</i>): <i>Este cuadro no es el tuyo, es el mío</i>, distinguishing one owner from another, a different job than inalienable possession.' }
   ],
   contrasts: [
     { es: 'Le cortaron el pelo al cero.', en: 'They shaved his head.', note: 'correct: dative pronoun + bare article' },
     { es: '*Cortaron su pelo al cero.', en: '(sounds foreign)', note: 'a possessive here reads as a direct, unnatural translation from English' }
   ],
   pitfalls: [
-    'Whenever someone else acts ON a body part or closely-held possession, reach for the dative pronoun (<i>me/te/le/nos/les</i>) + bare article, not a possessive adjective.',
-    'The tonic possessive (<i>el mío, el tuyo</i>) is what you use to CONTRAST owners, a different function from the inalienable-possession rule.'
+    'Whenever someone else acts ON a body part or closely-held possession, reach for the indirect object pronoun (<i>me/te/le/nos/les</i>) + bare article, not a possessive adjective.',
+    'The long possessive (<i>el mío, el tuyo</i>) is what you use to CONTRAST owners, which is a different job.'
   ],
   examples: [
     { es: '¿Te reviso el motor mientras esperas?', en: 'Shall I check your engine while you wait?' },
@@ -11552,7 +11551,7 @@ window.STRAND_LESSONS = [
   title: 'Modificadores: el doble de, -mente, elativos',
   summary: 'An elative adjective like enorme or gigantesco already sits at the top of its own scale: piling muy in front of it (*muy enorme) is exactly as redundant as English "very gigantic," since the word has nowhere higher left to climb.',
   sections: [
-    { h: 'Multiplicativos', html: '<i>El doble de, el triple de</i> reprise B1\'s proportion vocabulary: <i>Cuesta el doble de lo que pensaba</i>.' },
+    { h: 'Multiplicativos', html: '<i>El doble de, el triple de</i> are words of proportion: <i>Cuesta el doble de lo que pensaba</i>.' },
     { h: 'Elativos: incompatible with muy', html: '<i>Enorme, gigantesco, precioso, magnífico</i> already carry a built-in superlative force: <i>*muy enorme</i> is redundant, exactly like the <i>-ísimo</i> forms cannot combine with <i>muy</i> either.' },
     { h: '-mente adverbs', html: 'Built from the FEMININE form of the adjective + <i>-mente</i>: <i>rápida → rápidamente</i>, <i>cuidadosa → cuidadosamente</i>. When two <i>-mente</i> adverbs are coordinated, normally only the LAST one keeps the suffix: <i>Habló clara y directamente</i>, rather than <i>claramente y directamente</i>.' }
   ],
@@ -11642,7 +11641,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'One word, no agreement', html: '<i>Que</i> never changes for gender or number, unlike English "who/which/that": <i>el libro que leo</i> (the book I\'m reading), <i>la profesora que tengo</i> (the teacher I have), <i>las casas que veo</i> (the houses I see): same word every time.' },
     { h: 'Identifying the noun', html: 'It introduces a clause that tells you WHICH one: <i>la profesora que tengo</i> singles out a specific teacher, distinguishing her from others. Without the clause, <i>la profesora</i> alone would not say which.' },
-    { h: 'Subject or direct object', html: '<i>Que</i> can be the subject of its clause (<i>el libro que <b>está</b> en la mesa</i>: the book, and it is on the table) or the direct object (<i>el libro que <b>lee</b></i>: the book, and she reads it). Its antecedent (the noun it refers back to) is always required.' }
+    { h: 'Subject or direct object', html: '<i>Que</i> can be the subject of its clause (<i>el libro que <b>está</b> en la mesa</i>: the book, and it is on the table) or the direct object (<i>el libro que <b>lee</b></i>: the book, and she reads it). The noun it refers back to is always required.' }
   ],
   contrasts: [
     { es: 'la casa que tiene tres habitaciones', en: 'the house that has three rooms', note: 'que as subject of tiene' },
@@ -11651,7 +11650,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'English often drops "that/which" (<i>the book I read</i>); Spanish never drops <i>que</i>: <i>*el libro leo</i> is not a sentence.',
-    '<i>Que</i> needs a stated antecedent right before it. It cannot start a clause with nothing to point back to.',
+    '<i>Que</i> needs a noun right before it. It cannot start a clause with nothing to point back to.',
     'Do not confuse this relative <i>que</i> with the conjunction <i>que</i> after verbs like <i>creo que...</i> Same word, different job.'
   ],
   examples: [
@@ -11733,7 +11732,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Place: aquí, ahí, allí', html: 'These track the same three-way distance as <i>este/ese/aquel</i>: <i>aquí</i> = where I am, <i>ahí</i> = where you are, <i>allí</i> = away from both. <i>Cerca</i>/<i>lejos</i> intensify with <i>muy</i>: <i>muy cerca</i>, <i>muy lejos</i>.' },
-    { h: 'Time: ahora, hoy, mañana', html: '<i>Ahora</i> (now), <i>hoy</i> (today) and <i>mañana</i> (tomorrow) are the basic deictic time words, anchored to the moment of speaking.' },
+    { h: 'Time: ahora, hoy, mañana', html: '<i>Ahora</i> (now), <i>hoy</i> (today) and <i>mañana</i> (tomorrow) are the basic time words counted from the moment of speaking.' },
     { h: 'Quantity: poco, mucho, bastante, and mucho vs muy', html: '<i>Poco/mucho/bastante</i> modify a VERB and go after it: <i>duermo poco</i>, <i>estudio mucho</i>. The trap is <b>mucho vs muy</b>: <i>mucho</i> modifies a verb or stands with a noun (<i>estudio mucho</i>, <i>mucho café</i>); <i>muy</i> modifies an adjective or another adverb (<i>muy bonito</i>, <i>muy bien</i>) and can never stand alone before a verb.' },
     { h: 'Manner: bien, mal', html: '<i>Bien</i> and <i>mal</i> describe HOW an action is done or how something turns out, and go after the verb: <i>Está bien</i> (it\'s fine/she\'s well), <i>Canta mal</i> (he sings badly). They never describe what a thing IS: that job belongs to adjectives (<i>bueno/malo</i>).' }
   ],
@@ -12537,7 +12536,7 @@ window.STRAND_LESSONS = [
     { h: 'Tú: regular', html: '<i>Tú</i> takes the 3rd-person singular of the present indicative: <i>habla, come, escribe</i>. For a group use the <i>ustedes</i> form below. (Spain also has <i>hablad, comed</i>.)' },
     { h: 'Common irregular tú forms', html: 'A short, memorized list: <i>di</i> (decir), <i>haz</i> (hacer), <i>pon</i> (poner), <i>sal</i> (salir), <i>ve</i> (ir), <i>ven</i> (venir), <i>sé</i> (ser), <i>ten</i> (tener).' },
     { h: 'Usted/ustedes: swap the vowel', html: 'Take the <i>yo</i> present, drop the <i>-o</i> and flip the vowel: <i>-ar</i> verbs go to <i>-e</i> (<i>hablo</i> → <i>hable usted</i>), <i>-er/-ir</i> verbs to <i>-a</i> (<i>como</i> → <i>coma usted</i>, <i>coman ustedes</i>). That gives the irregular ones too: <i>digo</i> → <i>diga</i>, <i>hago</i> → <i>haga</i>. These forms turn up again later as a mood in their own right. Here they are simply the polite command.' },
-    { h: 'Enclitic pronouns', html: 'Object pronouns attach to the END of an affirmative imperative, adding a written accent if the stress would otherwise move: <i>Cómpralo, Dale el libro, Levántate</i>.' }
+    { h: 'Pronouns on the end', html: 'Object pronouns attach to the END of an affirmative imperative, adding a written accent if the stress would otherwise move: <i>Cómpralo, Dale el libro, Levántate</i>.' }
   ],
   contrasts: [
     { es: 'Habla más despacio. (tú)', en: 'Speak more slowly.', note: '3rd-person present indicative shape' },
@@ -12581,8 +12580,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Form', html: 'Invariable: never agrees with anything. <i>-ar → -ando</i> (<i>hablando</i>); <i>-er/-ir → -iendo</i> (<i>comiendo, viviendo</i>), with <i>-yendo</i> after a vowel (<i>leyendo</i>) and a vowel change in some <i>-ir</i> verbs (<i>durmiendo</i>).' },
-    { h: 'Estar + gerundio: in progress right now', html: 'This periphrasis sharpens the present into "happening right now": <i>Está escuchando música</i> (he\'s listening to music) is stronger than the plain <i>escucha música</i>, which could describe a general habit instead.' },
-    { h: 'Enclitic pronouns need an accent', html: 'Object pronouns go before <i>estar</i> (<i>la está escuchando</i>) or attach to the end, where a written accent keeps the original stress: <i>Está escuchándola</i>, <i>Está escribiéndole una carta</i> (she\'s writing him a letter).' }
+    { h: 'Estar + gerundio: in progress right now', html: 'This form sharpens the present into "happening right now": <i>Está escuchando música</i> (he\'s listening to music) is stronger than the plain <i>escucha música</i>, which could describe a general habit instead.' },
+    { h: 'Pronouns on the end need an accent', html: 'Object pronouns go before <i>estar</i> (<i>la está escuchando</i>) or attach to the end, where a written accent keeps the original stress: <i>Está escuchándola</i>, <i>Está escribiéndole una carta</i> (she\'s writing him a letter).' }
   ],
   contrasts: [
     { es: 'Escucho música los domingos.', en: 'I listen to music on Sundays.', note: 'plain present: could be habitual' },
@@ -12658,7 +12657,7 @@ window.STRAND_LESSONS = [
   summary: 'A copulative verb like ser or estar never takes a direct object (it takes an ATTRIBUTE instead), which is the single fact that explains why "Ana es simpática" cannot be reshaped the way "Ana tiene un carro" can.',
   sections: [
     { h: 'Predicativos: carry their own meaning', html: 'Most verbs are predicativos. They mean something on their own with a direct object (<i>escribir una carta</i>) or without one (<i>trabajar</i>).' },
-    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with a non-finite form to build a periphrasis: <i>haber + participio</i> (<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>).' },
+    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with a non-finite form to build a compound: <i>haber + participio</i> (<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>).' },
     { h: 'Copulativos: link, they do not act', html: '<i>Ser, estar</i> and <i>parecer</i> connect the subject to an ATTRIBUTE describing it, not to a direct object: <i>Ana es simpática</i>, never <i>*Ana tiene simpática</i>.' }
   ],
   contrasts: [
@@ -12667,7 +12666,7 @@ window.STRAND_LESSONS = [
     { es: 'Ana es simpática.', en: 'Ana is nice.', note: 'copulativo + attribute, never a direct object' }
   ],
   pitfalls: [
-    'A copulative verb (<i>ser, estar, parecer</i>) never takes a direct object: only an attribute agreeing with the subject.',
+    'A linking verb (<i>ser, estar, parecer</i>) never takes a direct object: only an attribute agreeing with the subject.',
     'An auxiliary verb never stands alone as the whole predicate; it always needs its non-finite partner (a participle, gerund, or infinitive).'
   ],
   examples: [
@@ -12910,7 +12909,7 @@ window.STRAND_LESSONS = [
   ],
   moves: [
     { h: 'Situación inicial', html: 'Set the scene: who, where, when, what the background was. The background goes in imperfecto (plus a present or an opening preterite that places the story): <i>Vivo en Barcelona. El lunes pasado fui a la playa... Era muy temprano.</i>' },
-    { h: 'Complicación', html: 'Something disrupts the calm: this is where indefinido or an <i>empezar a</i> periphrasis usually appears: <i>De repente, una persona empezó a mover los brazos dentro del agua.</i>' },
+    { h: 'Complicación', html: 'Something disrupts the calm: this is where indefinido or an <i>empezar a</i> + infinitive usually appears: <i>De repente, una persona empezó a mover los brazos dentro del agua.</i>' },
     { h: 'Acción', html: 'What you (or someone) did in response: <i>Entonces, nos levantamos la mujer y yo y fuimos cerca del agua para ayudar.</i>' },
     { h: 'Resolución', html: 'How it was resolved: <i>Llamamos al salvavidas, vino y sacó a la persona del agua.</i>' },
     { h: 'Situación final', html: 'A closing comment, often summing up or reflecting: <i>Total, que no pasó nada, pero ¡qué susto!</i>' }
@@ -13086,7 +13085,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Restrictive PP with inalienable possession', html: 'A prepositional phrase built on a feature everyone has is not optional the way a normal modifier is: <i>la chica de los ojos azules</i> needs its adjective; <i>*la chica de los ojos</i> alone is incomplete, because merely having eyes distinguishes no one.' },
     { h: 'Complementos argumentales', html: 'Some nouns derived from verbs need their own prepositional phrase to complete their meaning, echoing the verb\'s object: <i>la construcción del edificio</i> ("building the building"); <i>del edificio</i> is not possession, it is the argument construir would have taken.' },
-    { h: 'Aposición explicativa: set off by commas', html: 'Unlike the specificative apposition already met (<i>mi hermano Juan</i>, no commas, narrows down WHICH brother), an EXPLICATIVE apposition adds non-essential information and is set off by commas: <i>Juan, mi hermano, es ingeniero</i>. Juan already identifies who; "mi hermano" just adds a fact about him.' }
+    { h: 'Aposición explicativa: set off by commas', html: 'In <i>mi hermano Juan</i> (no commas) the name narrows down which brother. A second noun can also add non-essential information and is set off by commas: <i>Juan, mi hermano, es ingeniero</i>. Juan already identifies who; "mi hermano" just adds a fact about him.' }
   ],
   contrasts: [
     { es: 'la chica de los ojos azules', en: 'the girl with blue eyes', note: 'correct: the adjective is required with an inalienable-possession noun' },
@@ -13095,7 +13094,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'A "de + body part" phrase needs a restrictive adjective when everyone has that part (<i>el hombre de la barba</i> works alone, since not everyone has a beard): <i>de los ojos azules</i>, not a bare <i>de los ojos</i>.',
-    'Explicative apposition (extra, droppable information) takes commas; specificative apposition (which narrows down who/what) does not. Compare <i>mi hermano Juan</i> (no commas, tells you WHICH brother) with <i>Juan, mi hermano,</i> (commas, just adds a fact).'
+    'A noun added as extra, droppable information takes commas; one that narrows down who or what does not. Compare <i>mi hermano Juan</i> (no commas, tells you WHICH brother) with <i>Juan, mi hermano,</i> (commas, just adds a fact).'
   ],
   examples: [
     { es: 'El hombre del sombrero negro es mi tío.', en: 'The man in the black hat is my uncle.' },
@@ -13343,7 +13342,7 @@ window.STRAND_LESSONS = [
     { es: 'la cita', en: 'the appointment' }
   ],
   sections: [
-    { h: 'A longer shape than a quick question', html: 'Unlike a short informational call, a transactional B1 call compares OPTIONS: it asks and gives information, weighs advantages and disadvantages, asks for and gives advice, then asks for and states a preference, a small negotiation, not just a lookup.' },
+    { h: 'A longer shape than a quick question', html: 'Unlike a short informational call, a call to arrange something compares OPTIONS: it asks and gives information, weighs advantages and disadvantages, asks for and gives advice, then asks for and states a preference, a small negotiation, not just a lookup.' },
     { h: 'The closing ritual', html: 'Closing runs through several small moves: mutual satisfaction (<i>Perfecto, muchas gracias</i>), a turn-passing word (<i>pues</i>, <i>de acuerdo</i>), a topic-boundary phrase signaling nothing more is needed (<i>nada más, lo dicho</i>), a last chance to reopen something forgotten, and only then the actual goodbye.' }
   ],
   moves: [
@@ -13437,7 +13436,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-presentacion-publica-b2', canDo: 'give a public talk at B2 length', strand: 'genre', cefr: 'B2', level: 6, theme: null,
+  id: 'gn-presentacion-publica-b2', canDo: 'give a full public talk', strand: 'genre', cefr: 'B2', level: 6, theme: null,
   pcic: ['generos_discursivos:B1:357', 'generos_discursivos:B1:368', 'generos_discursivos:B1:371', 'generos_discursivos:B1:383',
          'generos_discursivos:B1:390', 'generos_discursivos:B1:406', 'generos_discursivos:B1:409', 'generos_discursivos:B1:418',
          'generos_discursivos:B1:421', 'generos_discursivos:B1:425', 'generos_discursivos:B1:429', 'generos_discursivos:B1:458',
@@ -13454,13 +13453,13 @@ window.STRAND_LESSONS = [
     { es: 'para concluir', en: 'to conclude' }
   ],
   sections: [
-    { h: 'A richer opening toolkit', html: 'Beyond the B1 hooks, a B2 presentation can use a physical OBJECT as an attention-getter (<i>utilizar un objeto</i>), and its contextualization is more elaborate: <i>Muchos de ustedes seguramente conocerán... Sin embargo, quisiera presentar algunos datos que, tal vez, sean una novedad.</i>' },
-    { h: 'Argumentación, not just exposición-narración', html: 'Where a B1 talk mainly exposes or narrates, a B2 one can build an actual ARGUMENT (a claim supported by reasoning) and check its own reasoning aloud with a rhetorical question: <i>¿Podríamos añadir algo más?</i>' },
-    { h: 'Signposting the visual support', html: 'A B2 talk explicitly points the audience to slides or documents: <i>Como pueden ver en la pantalla / transparencia / sus documentos...</i> Something a B1 talk rarely does out loud.' },
-    { h: 'A more varied closing register', html: 'Where B1 closes with <i>en conclusión, en resumen</i>, B2 has a wider set: <i>resumiendo, en definitiva, en suma</i>.' }
+    { h: 'A richer opening toolkit', html: 'Beyond the usual openings, a longer presentation can use a physical OBJECT as an attention-getter (<i>utilizar un objeto</i>), and its contextualization is more elaborate: <i>Muchos de ustedes seguramente conocerán... Sin embargo, quisiera presentar algunos datos que, tal vez, sean una novedad.</i>' },
+    { h: 'Argumentación, not just exposición-narración', html: 'Where a short talk mainly explains or tells, a longer one can build an actual ARGUMENT (a claim supported by reasoning) and check its own reasoning aloud with a rhetorical question: <i>¿Podríamos añadir algo más?</i>' },
+    { h: 'Signposting the visual support', html: 'A good talk explicitly points the audience to slides or documents: <i>Como pueden ver en la pantalla / transparencia / sus documentos...</i> Short talks rarely do this out loud.' },
+    { h: 'A more varied closing register', html: 'Besides <i>en conclusión, en resumen</i>, there is a wider set of closings: <i>resumiendo, en definitiva, en suma</i>.' }
   ],
   moves: [
-    { h: 'Saludos, agradecimiento, control de la comunicación', html: 'Igual que en B1, pero con más detalle sobre el apoyo documental disponible.' },
+    { h: 'Saludos, agradecimiento, control de la comunicación', html: 'Como en una presentación breve, pero con más detalle sobre el apoyo documental disponible.' },
     { h: 'Gancho ampliado', html: 'Un objeto, una cita, un dato de actualidad, con una contextualización que reconoce lo que la audiencia ya sabe antes de añadir algo nuevo.' },
     { h: 'Desarrollo: exposición-narración y argumentación', html: 'El cuerpo puede incluir un tramo puramente argumentativo, con una pregunta retórica de control: <i>¿Podríamos añadir algo más?</i>' },
     { h: 'Cierre variado', html: 'Resumen con un marcador más formal (<i>resumiendo, en definitiva, en suma</i>), turno de preguntas, y una salida memorable.' }
@@ -13481,7 +13480,7 @@ window.STRAND_LESSONS = [
     { es: 'Resumiendo, el teletrabajo trajo libertad, pero también un coste.', en: 'To sum up, remote work brought freedom, but also a cost.' }
   ],
   probes: [
-    { id: 'p:presb2:argumentacion', kind: 'mcq', q: '¿Qué movimiento distingue a una presentación B2 de una B1?',
+    { id: 'p:presb2:argumentacion', kind: 'mcq', q: '¿Qué movimiento distingue a una presentación larga de una breve?',
       options: ['el saludo inicial', 'la argumentación', 'la despedida'], answer: 1 },
     { id: 'p:presb2:pregunta', kind: 'mcq', q: '"¿Podríamos añadir algo más?" es:',
       options: ['una pregunta retórica de control', 'una despedida', 'un saludo'], answer: 0 },
@@ -13641,9 +13640,9 @@ window.STRAND_LESSONS = [
     { es: 'En fin, no salió como habíamos planeado.', en: "Well, it didn't turn out as planned." }
   ],
   probes: [
-    { id: 'p:compb1:desarrollo', kind: 'mcq', q: '¿Cuáles son las dos opciones de desarrollo en una composición B1?',
+    { id: 'p:compb1:desarrollo', kind: 'mcq', q: '¿Cuáles son las dos opciones de desarrollo en una composición?',
       options: ['narración o descripción', 'tesis y argumentos', 'diálogo y monólogo'], answer: 0 },
-    { id: 'p:compb1:cierre', kind: 'mcq', q: '¿Cuál es un marcador de conclusión B1?',
+    { id: 'p:compb1:cierre', kind: 'mcq', q: '¿Cuál es un marcador de conclusión?',
       options: ['en fin', 'por ejemplo', 'sin embargo'], answer: 0 },
     { id: 'p:compb1:cloze', kind: 'cloze', text: '___, no salió como habíamos planeado. (marcador de cierre)', accept: ['En fin', 'en fin'] },
     { id: 'p:compb1:recall', kind: 'recall', front: 'Should a B1 composition title be a full sentence or a short phrase?', back: 'a short, specific phrase, not a full sentence' }
@@ -13670,7 +13669,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'A thesis, defended with structure', html: 'After title and contextualization, the composition anticipates its own shape (<i>Voy a defender que..., por tres razones</i>), states a clear <b>tesis</b>, then develops it through numbered arguments: <i>argumento 1.º, 2.º, 3.º</i>.' },
-    { h: 'Contraargumento and refutación: the B2 addition', html: 'Where a B1 text just narrates or describes, this one must acknowledge the strongest objection to its own thesis (<i>contraargumento</i>) and then answer it (<i>refutación</i>), conceding a real point before showing why the thesis still holds.' },
+    { h: 'The other side: contraargumento and refutación', html: 'Where a simpler text just narrates or describes, this one must acknowledge the strongest objection to its own thesis (<i>contraargumento</i>) and then answer it (<i>refutación</i>), conceding a real point before showing why the thesis still holds.' },
     { h: 'Closing register', html: '<i>Finalmente, en conclusión, para terminar</i>.' }
   ],
   moves: [
@@ -13688,7 +13687,7 @@ window.STRAND_LESSONS = [
     '¿Planteaste una tesis clara y la anticipaste antes de desarrollarla?',
     '¿Desarrollaste al menos dos o tres argumentos numerados?',
     '¿Reconociste honestamente el contraargumento más fuerte antes de refutarlo?',
-    '¿Cerraste con un marcador B2 (finalmente, en conclusión, para terminar)?'
+    '¿Cerraste con un marcador (finalmente, en conclusión, para terminar)?'
   ],
   examples: [
     { es: 'Voy a defender que sí, por tres razones fundamentales.', en: "I'm going to argue in favour, for three main reasons." },
@@ -14119,7 +14118,7 @@ window.STRAND_LESSONS = [
   id: 'fn-no-estoy-de-acuerdo-b1', strand: 'function', cefr: 'B1', level: 3, theme: null,
   pcic: ['funciones:B1:295', 'funciones:B1:296', 'funciones:B1:297', 'funciones:B1:298'],
   title: '(Yo) no estoy de acuerdo',
-  summary: 'The same con/en split from agreeing carries straight over to disagreeing: negating estar de acuerdo does not change which preposition goes where, it just flips the polarity of the whole phrase.',
+  summary: 'The same con/en split from agreeing carries straight over to disagreeing: negating estar de acuerdo does not change which preposition goes where, it just makes the whole phrase negative.',
   keywords: [
     { es: 'No estoy de acuerdo.', en: 'I don\'t agree.' },
     { es: 'No creo que…', en: 'I don\'t think (that)… (+ subjunctive)' },
@@ -14130,7 +14129,7 @@ window.STRAND_LESSONS = [
     { es: 'en absoluto', en: 'not at all' }
   ],
   sections: [
-    { h: 'Same prepositions, negated', html: '<i>No estoy de acuerdo con + persona/SN</i>, <i>no estoy de acuerdo en + infinitivo/que + cláusula</i>: the con/en split is unchanged by the negation; only <i>no</i> is added.' }
+    { h: 'Same prepositions, negated', html: '<i>No estoy de acuerdo con + persona o sustantivo</i>, <i>no estoy de acuerdo en + infinitivo/que + cláusula</i>: the con/en split is unchanged by the negation; only <i>no</i> is added.' }
   ],
   exponents: [
     { es: 'No estoy de acuerdo contigo en esto.', en: "I don't agree with you on this.", register: 'coloquial' },
@@ -16558,10 +16557,10 @@ window.STRAND_LESSONS = [
     { es: 'la dirección', en: 'the address' }
   ],
   sections: [
-    { h: 'Why the article comes back', html: 'With people, bare <i>que</i> after a preposition sounds foreign: <b>*la chica de que te hablé</b>. Spanish reinserts an article that agrees with the antecedent in gender and number: <i>la chica de <b>la que</b> te hablé</i>, <i>los amigos con <b>los que</b> viajé</i>.' },
-    { h: 'With no antecedent at all', html: 'When nothing precedes it, <i>el que</i> works like "whoever/the one who": <i>He dejado mi dirección para <b>el que</b> esté interesado</i>. Here the gender defaults to masculine unless context specifies otherwise.' },
+    { h: 'Why the article comes back', html: 'With people, bare <i>que</i> after a preposition sounds foreign: <b>*la chica de que te hablé</b>. Spanish reinserts an article that agrees with the noun it refers to in gender and number: <i>la chica de <b>la que</b> te hablé</i>, <i>los amigos con <b>los que</b> viajé</i>.' },
+    { h: 'With no noun before it', html: 'When nothing precedes it, <i>el que</i> works like "whoever/the one who": <i>He dejado mi dirección para <b>el que</b> esté interesado</i>. Here the gender defaults to masculine unless context specifies otherwise.' },
     { h: 'As a plain subject or object, no preposition', html: '<i>El que</i> can also open a sentence on its own, standing for a person or thing already understood: <i><b>El que</b> asistió ayer a la cena fue el menos indicado.</i> This "the one who" reading needs no preposition at all.' },
-    { h: 'Object of a person: a la que vs que', html: 'When the antecedent is a person and the relative is a direct object, the personal <i>a</i> triggers <i>a la que</i> (or plain <i>que</i> without it, equally correct): <i>La chica <b>a la que</b> he visto</i> / <i>La chica que he visto</i> (both current, the first more explicit about who did what to whom).' }
+    { h: 'Object of a person: a la que vs que', html: 'When the noun before it is a person and the relative is a direct object, the personal <i>a</i> triggers <i>a la que</i> (or plain <i>que</i> without it, equally correct): <i>La chica <b>a la que</b> he visto</i> / <i>La chica que he visto</i> (both current, the first more explicit about who did what to whom).' }
   ],
   contrasts: [
     { es: 'La casa de la que te hablé está en venta.', en: 'The house I told you about is for sale.', note: 'preposition + article + que, agreeing with "casa" (fem.)' },
@@ -16572,7 +16571,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'For a person, a bare <i>que</i> right after a preposition (<i>*la chica de que te hablé</i>) is a very common learner error. The article must return: <i>de la que</i>.',
     'The article in <i>el/la/los/las que</i> agrees with the ANTECEDENT, not with the preposition or with any other noun nearby.',
-    'Without an antecedent, <i>el que</i> defaults masculine (<i>el que quiera, que hable</i>) even when the eventual referent could be anyone.'
+    'Without a noun before it, <i>el que</i> defaults masculine (<i>el que quiera, que hable</i>) even when the person could be anyone.'
   ],
   examples: [
     { es: 'El lápiz con el que escribo fue un regalo de mi abuela.', en: 'The pencil I write with was a gift from my grandmother.' },
@@ -16604,9 +16603,9 @@ window.STRAND_LESSONS = [
     { es: 'explicativo', en: 'adding information' }
   ],
   sections: [
-    { h: 'Specificative vs explicative', html: 'Without commas, <i>que</i> narrows down which referent you mean: <i>los amigos que vinieron</i> (only the ones who came, as opposed to others). With commas, it adds a side comment about a referent already fully identified: <i>mis amigos, que vinieron todos,…</i> (you already know who "mis amigos" are).' },
-    { h: 'The antecedent can be a pronoun', html: 'Explicative <i>que</i> is the one construction where the antecedent can be a stressed personal pronoun: <i>Yo, <b>que</b> soy su mejor amigo, lo sé.</i> A specificative clause cannot attach to <i>yo</i> this way: there is only one "yo".' },
-    { h: 'What explicative que cannot do', html: 'It resists dropping its antecedent and resists standing alone the way <i>el que</i> can: it always leans on something already named, set off by commas on one or both sides.' }
+    { h: 'Specificative vs explicative', html: 'Without commas, <i>que</i> narrows down which one you mean: <i>los amigos que vinieron</i> (only the ones who came, as opposed to others). With commas, it adds a side comment about someone or something already identified: <i>mis amigos, que vinieron todos,…</i> (you already know who "mis amigos" are).' },
+    { h: 'It can follow a pronoun', html: '<i>Que</i> between commas is the one construction where the word before it can be a stressed personal pronoun: <i>Yo, <b>que</b> soy su mejor amigo, lo sé.</i> A specificative clause cannot attach to <i>yo</i> this way: there is only one "yo".' },
+    { h: 'What explicative que cannot do', html: 'It resists dropping the noun before it and resists standing alone the way <i>el que</i> can: it always leans on something already named, set off by commas on one or both sides.' }
   ],
   contrasts: [
     { es: 'Esa chica, que es mi vecina, es muy simpática.', en: 'That girl, who is my neighbor, is very nice.', note: 'a comment about a girl already identified' },
@@ -16615,7 +16614,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'The comma is not decoration: removing it from an explicative clause can change who you are talking about, or make the sentence read as picking one out of several.',
-    'Explicative <i>que</i> needs an antecedent already named right before it: it cannot be used the way <i>el que</i> is, to mean "whoever".'
+    '<i>Que</i> between commas needs a noun right before it: it cannot be used the way <i>el que</i> is, to mean "whoever".'
   ],
   examples: [
     { es: 'Mi hermano, que vive en Bogotá, viene a visitarnos en verano.', en: 'My brother, who lives in Bogotá, is coming to visit us in summer.' },
@@ -17257,7 +17256,7 @@ window.STRAND_LESSONS = [
     { h: 'Known place: indicative', html: 'When the place is identified or already known to the speaker, the verb after <i>donde</i> stays indicative: <i>Sigue hasta <b>donde hay</b> una torre alta</i> (a specific, known tower).' },
     { h: 'Unknown or unspecified place: subjunctive', html: 'When the place is not yet identified (whichever it turns out to be), the subjunctive marks that uncertainty: <i>Sigue hasta <b>donde veas</b> una torre alta</i> (wherever you happen to see one).' },
     { h: 'Prepositions narrow down the kind of place', html: '<i>De/desde donde</i> marks origin, <i>a donde/adonde</i> marks destination, <i>hacia donde</i> marks direction, <i>por donde</i> marks the route passed through: <i>Vengo <b>de donde</b> imaginas</i>, <i>Gira <b>hacia donde</b> te indique la señal</i>, <i>Pasa <b>por donde</b> están ellos</i>.' },
-    { h: 'Generalising: "wherever, no matter where"', html: 'With no antecedent, indicative gives a universal truth (<i><b>Donde hay</b> bondad no hay injusticias</i>) while subjunctive gives an open possibility for any future case (<i><b>Donde haya</b> bondad habrá justicia</i>).' }
+    { h: 'Generalising: "wherever, no matter where"', html: 'With no noun before it, the indicative gives a universal truth (<i><b>Donde hay</b> bondad no hay injusticias</i>) while the subjunctive gives an open possibility for any future case (<i><b>Donde haya</b> bondad habrá justicia</i>).' }
   ],
   contrasts: [
     { es: 'Voy donde tú dices.', en: "I'm going where you say.", note: 'known destination: indicative' },
@@ -17845,7 +17844,7 @@ window.STRAND_LESSONS = [
  * ========================================================================== */
 
 {
-  id: 'dc-reformuladores-c1', canDo: 'handle reformuladores at C1', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
+  id: 'dc-reformuladores-c1', canDo: 'rephrase, correct and sum up with es decir, o sea and en cualquier caso', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
   pcic: ['tacticas_pragmaticas:C1:22', 'tacticas_pragmaticas:C1:23',
          'tacticas_pragmaticas:C1:24', 'tacticas_pragmaticas:C1:25'],
   title: 'Reformuladores: volver a decirlo mejor',
@@ -17861,7 +17860,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Four jobs, not one', html: 'Spanish separates what English blurs into "I mean". <b>Explicativos</b> (<i>es decir</i>, <i>o sea</i>, <i>dicho de otro modo</i>) restate the same content more clearly. <b>Recapitulativos</b> (<i>en resumidas cuentas</i>, <i>al fin y al cabo</i>) compress several points into a conclusion. <b>Rectificativos</b> (<i>mejor dicho</i>, <i>más bien</i>) withdraw what you just said and replace it. <b>De distanciamiento</b> (<i>en todo caso</i>, <i>de cualquier modo</i>) declare the preceding argument beside the point.' },
-    { h: 'The distancing ones are the C1 move', html: '<i>De todos modos</i> and <i>en cualquier caso</i> do what English "anyway" or "in any case" does: they concede that everything said so far may be true and rule it irrelevant to the conclusion.<br><i>Es caro, y además está lejos.<br>En cualquier caso, es la única opción que tenemos.</i><br>The objections are not answered; they are set aside.' },
+    { h: 'The ones that brush the detail aside', html: '<i>De todos modos</i> and <i>en cualquier caso</i> do what English "anyway" or "in any case" does: they concede that everything said so far may be true and rule it irrelevant to the conclusion.<br><i>Es caro, y además está lejos.<br>En cualquier caso, es la única opción que tenemos.</i><br>The objections are not answered; they are set aside.' },
     { h: 'Rectifying is not hedging', html: '<i>Mejor dicho</i> replaces; it does not soften. <i>Llegó tarde, mejor dicho, no llegó</i> withdraws "late" and asserts something stronger. Learners often reach for it when they mean <i>bueno</i> or <i>en realidad</i>, which weaken rather than replace.' },
     { h: 'Register spread', html: '<i>O sea</i> is heavily colloquial and, overused, marks a speaker as vague. <i>Es decir</i> is neutral and safe anywhere. <i>Dicho de otro modo</i> and <i>en otras palabras</i> belong to writing and prepared speech. <i>Esto es</i> is markedly formal and almost only written.' }
   ],
@@ -17914,7 +17913,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-estilo-indirecto-c1', canDo: 'handle estilo indirecto at C1', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
+  id: 'dc-estilo-indirecto-c1', canDo: 'report what someone said and change tense, person and place to match', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
   pcic: ['tacticas_pragmaticas:C1:79', 'tacticas_pragmaticas:C1:80', 'tacticas_pragmaticas:C1:81',
          'tacticas_pragmaticas:C1:83', 'tacticas_pragmaticas:C1:84', 'tacticas_pragmaticas:C1:85'],
   title: 'Estilo indirecto: el verbo que interpreta',
@@ -17979,7 +17978,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-citas-encubiertas-c1', canDo: 'handle citas encubiertas at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-citas-encubiertas-c1', canDo: 'hear and use words that quietly belong to someone else', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:86', 'tacticas_pragmaticas:C1:87', 'tacticas_pragmaticas:C1:88',
          'tacticas_pragmaticas:C1:89', 'tacticas_pragmaticas:C1:90', 'tacticas_pragmaticas:C1:91'],
   title: 'Citas encubiertas: decirlo sin responder de ello',
@@ -18041,7 +18040,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-atenuacion-dialogica-c1', canDo: 'handle atenuación dialógica at C1', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
+  id: 'dc-atenuacion-dialogica-c1', canDo: 'disagree gently by doubting yourself', strand: 'discourse', cefr: 'C1', level: 8, theme: null,
   pcic: ['tacticas_pragmaticas:C1:313', 'tacticas_pragmaticas:C1:314',
          'tacticas_pragmaticas:C1:315', 'tacticas_pragmaticas:C1:316'],
   title: 'Atenuación dialógica: discrepar sin romper nada',
@@ -18057,7 +18056,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Agree partially, then turn', html: 'The standard move grants something before withdrawing it: <i>Sí, en parte, lo que pasa es que…</i>, <i>Sí, bueno, pero…</i>, <i>Yo no digo que esté mal, pero yo no lo haría.</i> That last frame is worth learning whole: <i>no digo que</i> + subjunctive denies an accusation you have not been given, then states the objection.' },
-    { h: 'Plead ignorance rather than assert error', html: 'Instead of "you are wrong", C1 Spanish reaches for <i>No sé, la verdad es que yo no diría eso</i> or <i>Puede que me equivoque, pero…</i>. The speaker relocates the disagreement into their own uncertainty. It is a fiction and everyone knows it; declining to use it is what gets noticed.' },
+    { h: 'Plead ignorance rather than assert error', html: 'Instead of "you are wrong", Spanish reaches for <i>No sé, la verdad es que yo no diría eso</i> or <i>Puede que me equivoque, pero…</i>. The speaker relocates the disagreement into their own uncertainty. It is a fiction and everyone knows it; declining to use it is what gets noticed.' },
     { h: 'Minimising the other person\'s claim', html: '<i>Bueno, no creas</i>, <i>hombre, tanto como eso no</i> and <i>no es para tanto</i> shrink a claim rather than contradicting it.<br><i>La carretera estará sin asfaltar.<br>Bueno, no creas, está bastante bien.</i>' },
     { h: 'Apologising in advance', html: 'Formal registers preface the disagreement outright: <i>Sin ánimo de contradecirle, creo que se equivoca</i>, <i>Con todo respeto</i>, <i>Si me permite la observación</i>. These are stronger than they look: they announce that disagreement is coming and make it impossible to take as an accident.' }
   ],
@@ -18077,7 +18076,7 @@ window.STRAND_LESSONS = [
     { es: 'Si me permite la observación, el cálculo no es correcto.', en: 'If I may make an observation, the calculation is not correct.', register: 'formal' }
   ],
   pitfalls: [
-    'A bare <i>no estoy de acuerdo</i> is grammatically perfect and pragmatically abrupt. In a meeting it may be heard as a challenge to the person, not the claim.',
+    'A bare <i>no estoy de acuerdo</i> is grammatically perfect and abrupt in conversation. In a meeting it may be heard as a challenge to the person, not the claim.',
     '<i>No digo que</i> takes the <b>subjunctive</b> in this frame: <i>no digo que esté mal</i>, not <i>no digo que está mal</i>.',
     '<i>Sin ánimo de contradecirle</i> is not neutral politeness: it is a formal flag that disagreement follows. Used among friends it sounds sarcastic, which may be the point, but know that it will land that way.'
   ],
@@ -18102,7 +18101,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-metaforas-c1', canDo: 'handle metáforas at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-metaforas-c1', canDo: 'understand and use everyday metaphors', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:147', 'tacticas_pragmaticas:C1:148',
          'tacticas_pragmaticas:C1:149', 'tacticas_pragmaticas:C1:150', 'tacticas_pragmaticas:C1:151'],
   title: 'Metáforas: el juicio escondido en la gramática',
@@ -18119,7 +18118,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'un + evaluative noun', html: 'The frame <b>ser + un/una + noun</b> converts a noun into a verdict on a person: <i>es un plomo</i> (a bore), <i>es un lince</i> (sharp), <i>es una fiera</i> (formidable), <i>es un gallina</i> (a coward). Note <i>un gallina</i> keeps the masculine article for a man even though <i>gallina</i> is feminine: here the article agrees with the person, but <i>plomo</i> and <i>lince</i> keep theirs (<i>Marta es un plomo</i>).' },
     { h: 'como si + imperfect or pluperfect subjunctive', html: 'Comparative metaphor takes the subjunctive obligatorily: <i>Estaba tan modosita como si nunca hubiera roto un plato.</i> The construction asserts that the comparison is counterfactual: <i>como si</i> + indicative is not an option, and getting it wrong destroys the irony the frame exists to carry.' },
-    { h: 'Frozen metaphors', html: 'A large part of everyday Spanish is metaphor that has stopped being felt as such: <i>morirse de risa</i>, <i>llover a mares</i>, <i>tomar el pelo</i>, <i>tener los pies en la tierra</i>, <i>costar un ojo de la cara</i>. These are not optional colour; a C1 speaker who avoids them sounds translated.' },
+    { h: 'Frozen metaphors', html: 'A large part of everyday Spanish is metaphor that has stopped being felt as such: <i>morirse de risa</i>, <i>llover a mares</i>, <i>tomar el pelo</i>, <i>tener los pies en la tierra</i>, <i>costar un ojo de la cara</i>. These are not optional colour; a speaker who avoids them sounds translated.' },
     { h: 'Exclamative frames', html: '<i>¡Qué rollo!</i>, <i>¡vaya tela!</i>, <i>¡menudo lío!</i> package an evaluation with no verb at all. All three are above all Spain; in Colombia say <i>¡qué pereza!, ¡qué lío!</i> <i>Vaya</i> and <i>menudo</i> are often ironic here: <i>¡menudo negocio!</i> usually means a terrible deal.' }
   ],
   exponents: [
@@ -18162,7 +18161,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-ironia-c1', canDo: 'handle indicadores de ironía at C1', strand: 'discourse', cefr: 'C1', level: 10, theme: null,
+  id: 'dc-ironia-c1', canDo: 'recognise irony and the words that signal it', strand: 'discourse', cefr: 'C1', level: 10, theme: null,
   pcic: ['tacticas_pragmaticas:C1:152', 'tacticas_pragmaticas:C1:153', 'tacticas_pragmaticas:C1:154',
          'tacticas_pragmaticas:C1:155', 'tacticas_pragmaticas:C1:156', 'tacticas_pragmaticas:C1:158'],
   title: 'Indicadores de ironía: cómo se marca que no lo dices en serio',
@@ -18226,7 +18225,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-imperfecto-modal-c1', canDo: 'handle imperfecto que no habla del pasado at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-imperfecto-modal-c1', canDo: 'use the imperfect for things that are not past: politeness, excuses and plans', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:271', 'tacticas_pragmaticas:C1:272',
          'tacticas_pragmaticas:C1:273', 'tacticas_pragmaticas:C1:274'],
   title: 'El imperfecto que no habla del pasado',
@@ -18287,7 +18286,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-indefinido-perfecto-c1', canDo: 'handle indefinido o perfecto at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-indefinido-perfecto-c1', canDo: 'hear why a speaker in Spain says fui or he ido', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:275', 'tacticas_pragmaticas:C1:276',
          'tacticas_pragmaticas:C1:277', 'tacticas_pragmaticas:C1:278'],
   title: 'Indefinido o perfecto: acercar y alejar lo ocurrido',
@@ -18549,7 +18548,7 @@ window.STRAND_LESSONS = [
   id: 'fn-expresar-acuerdo-parcial-general-b2', strand: 'function', cefr: 'B2', level: 6, theme: null,
   pcic: ['funciones:B2:263', 'funciones:B2:264', 'funciones:B2:265', 'funciones:B2:279', 'funciones:B2:280', 'funciones:B2:281', 'funciones:B2:282'],
   title: 'Estar de acuerdo con matices: parcial, en general, con eso',
-  summary: 'Full agreement is rarely the whole truth of a conversation. B2 adds the vocabulary for agreeing with PART of an idea, or in general terms, without signing off on every detail.',
+  summary: 'Full agreement is rarely the whole truth of a conversation. Here is the vocabulary for agreeing with PART of an idea, or in general terms, without signing off on every detail.',
   sections: [
     { h: 'Estoy de acuerdo con/en + lo específico', html: '<i>Estoy de acuerdo con eso</i> points at one particular claim, not the whole conversation; <i>de acuerdo en lo de que + indic./subj.</i> attaches agreement to one clause specifically.' },
     { h: 'En líneas generales: broad but not total', html: '<i>En líneas generales estoy de acuerdo</i> signals overall agreement while leaving room for reservations about details, a common, diplomatic opener before a "pero".' },
@@ -18970,7 +18969,7 @@ window.STRAND_LESSONS = [
   title: 'Me suena: reconocimiento parcial',
   summary: '"Me suena" works like "gustar" (the familiar thing is the grammatical subject), and it can attach to a noun, a past infinitive, or a whole clause, always meaning partial, uncertain recognition rather than full recall.',
   sections: [
-    { h: '+ SN: a noun rings a bell', html: 'The simplest form: <i>Me suena su cara.</i>, <i>Esta película me suena.</i> The noun is the subject, agreeing with "suena/suenan".' },
+    { h: '+ noun: something rings a bell', html: 'The simplest form: <i>Me suena su cara.</i>, <i>Esta película me suena.</i> The noun is the subject, agreeing with "suena/suenan".' },
     { h: '+ infinitivo compuesto: a vague memory of doing something', html: '<i>Me suena haber estado aquí antes</i>: a fuzzy sense of having done something, without full certainty.' },
     { h: '+ que: a vague memory of a fact', html: '<i>Me suena que ese tema lo lleva alguien del departamento de Lucía</i>: reports a half-remembered fact, hedged, not asserted with confidence.' }
   ],
@@ -19006,7 +19005,7 @@ window.STRAND_LESSONS = [
   title: 'No he olvidado: insistir en que se recuerda',
   summary: 'A more emphatic and assertive way to claim memory than plain "recuerdo", often used specifically to counter a suggestion that you might have forgotten, or to promise you never will.',
   sections: [
-    { h: '+ SN/infinitivo: a specific thing not forgotten', html: '<i>No me he olvidado en absoluto de ella.</i> The negation carries the emphasis, reinforced by <i>en absoluto</i>.' },
+    { h: '+ noun or infinitive: a specific thing not forgotten', html: '<i>No me he olvidado en absoluto de ella.</i> The negation carries the emphasis, reinforced by <i>en absoluto</i>.' },
     { h: '+ que: a fact not forgotten', html: '<i>No me he olvidado de que el informe tiene que estar terminado la semana que viene</i>: reassures that a deadline or obligation is still in mind.' },
     { h: '+ qué/cómo/cuándo: never forgetting the details', html: '<i>Nunca olvidaré cómo se portaron tus padres conmigo</i>: often carries emotional weight, promising a memory will last.' }
   ],
@@ -19479,7 +19478,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Do not insert <i>que</i> after <i>querer</i> or <i>gustar</i> when the subject does not change: <i>*Quiero que voy a España</i> is wrong when nobody else is involved. It should be <i>Quiero ir a España</i>.',
     'An infinitive subject stays singular in agreement even if it sounds like a plural idea: <i>Hablar idiomas es útil</i>, never <i>*son útiles</i>.',
-    '<i>Creer que</i> needs the indicative at A1 (<i>creo que es</i>), not the subjunctive. That contrast comes later, with doubt and negation.'
+    '<i>Creer que</i> needs the indicative (<i>creo que es</i>), not the subjunctive. That contrast comes later, with doubt and negation.'
   ],
   examples: [
     { es: 'Estudiar por la mañana es mejor para mí.', en: 'Studying in the morning is better for me.' },
@@ -19523,7 +19522,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Que</i> never changes for gender or number, even though the noun it refers to does: <i>el libro que</i>, <i>la casa que</i>, <i>los libros que</i>, always just "que".',
-    'At A1 these clauses point at something real and specific, so the verb is indicative: <i>la profesora que tengo es</i>, not a subjunctive. That shift only happens once the referent is unknown or hypothetical.',
+    'These clauses point at something real and specific here, so the verb is indicative: <i>la profesora que tengo es</i>, not a subjunctive. That shift only happens once the person or thing is unknown or hypothetical.',
   ],
   examples: [
     { es: 'El chico que vive al lado es simpático.', en: 'The boy who lives next door is nice.' },
@@ -19855,7 +19854,7 @@ window.STRAND_LESSONS = [
     { es: 'la talla', en: 'the size' }
   ],
   sections: [
-    { h: 'A middle with real choices', html: 'Unlike A1, the seller does not just answer your question. They show options and ask for your reaction: <i>Tenemos estos modelos. ¿Le gustan?</i>, <i>¿Cómo le quedan?</i> You are expected to compare, not just accept the first thing shown.' },
+    { h: 'A middle with real choices', html: 'In a shop the seller does not just answer your question. They show options and ask for your reaction: <i>Tenemos estos modelos. ¿Le gustan?</i>, <i>¿Cómo le quedan?</i> You are expected to compare, not just accept the first thing shown.' },
     { h: 'Trying on and confirming', html: '<i>¿Puedo probármelos?</i> asks permission; after trying, a size or fit is confirmed factually: <i>Sí, es la talla 40.</i>' },
     { h: 'Small talk before goodbye', html: 'The transaction does not end the instant money changes hands. A short exchange unrelated to the purchase (usually the weather) closes it before the final goodbye: <i>A ver si se pasa este frío.<br>Sí, porque ¡vaya invierno!</i>' }
   ],
@@ -19909,7 +19908,7 @@ window.STRAND_LESSONS = [
     { es: 'simpático', en: 'nice' }
   ],
   sections: [
-    { h: 'A third move: relating', html: 'After the general and the specific, A2 adds comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i> This closes the description by placing the person against something the reader already knows.' },
+    { h: 'A third move: relating', html: 'After the general and the specific, add a comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i> This closes the description by placing the person against something the reader already knows.' },
     { h: 'A narrative dropped inside', html: 'A single past anecdote can interrupt the present-tense description without derailing it, using the imperfect for background and the preterite for the one-off event: <i>cuando llegué hacía frío y mis compañeros de apartamento me regalaron una chaqueta.</i>' },
     { h: 'Habitual present, descriptive imperfect', html: 'The present describes what is generally true now (<i>tengo muchos amigos</i>); the imperfect, when it appears, describes how things WERE at the moment the anecdote is set (<i>hacía frío</i>), not a habit.' }
   ],
@@ -19958,7 +19957,7 @@ window.STRAND_LESSONS = [
     { es: 'servir para', en: 'to be used for' }
   ],
   sections: [
-    { h: 'From one quality to its parts', html: 'A1 named a single quality (<i>El tomate es rojo</i>); A2 breaks the object down: <i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i>' },
+    { h: 'From one quality to its parts', html: 'You can name a single quality (<i>El tomate es rojo</i>); now break the object down: <i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i>' },
     { h: 'A narrated exception', html: 'A brief personal anecdote, in the past, can justify a claim: <i>Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i> Preterite for the one-off events, in sequence.' },
     { h: 'Relating to a category', html: 'Close by placing the object within a wider group it belongs to: <i>Es tan sano como las frutas con azúcar y tiene muchas vitaminas.</i>' }
   ],
@@ -20007,13 +20006,13 @@ window.STRAND_LESSONS = [
     { es: 'anterior', en: 'previous' }
   ],
   sections: [
-    { h: 'A guided walk, not just a list', html: 'Instead of just listing rooms, A2 walks the reader through the space using position words: <i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i>' },
+    { h: 'A guided walk, not just a list', html: 'Instead of just listing rooms, walk the reader through the space using position words: <i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i>' },
     { h: 'A memory of first arriving', html: 'A brief past narrative (how the place felt on first seeing it) sits naturally at the anchor: <i>Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta.</i> (When I first saw it I didn\'t like it because there was no light, but now I do.) Imperfect for the ongoing state, contrast for how things changed.' },
     { h: 'Comparing to other places', html: 'Close by relating the place to others: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i>' }
   ],
   moves: [
     { h: 'Anclaje con memoria', html: 'Qué es y su cualidad principal, con una nota de cómo era al llegar: <i>Vivo en un apartamento en la calle Cádiz. Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta.</i>' },
-    { h: 'Aspectualización: recorrido', html: 'Guía al lector por el espacio con deixis espacial: <i>Todo recto y a la derecha está, primero, el baño y, después, la cocina. A la izquierda están el dormitorio y la sala.</i>' },
+    { h: 'Aspectualización: recorrido', html: 'Guía al lector por el espacio con palabras de lugar: <i>Todo recto y a la derecha está, primero, el baño y, después, la cocina. A la izquierda están el dormitorio y la sala.</i>' },
     { h: 'Puesta en relación', html: 'Compara con otros lugares conocidos: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i>' }
   ],
   model: {
@@ -20085,7 +20084,7 @@ window.STRAND_LESSONS = [
   title: 'Nombres epicenos y cambio de género con cambio de significado',
   summary: 'Two ways gender behaves unlike the simple masculine/feminine pairs learned so far: an epiceno noun keeps one fixed gender no matter who or what it refers to, and a handful of nouns change MEANING, not just gender, when you swap el for la, the same root naming a tree in one gender and its fruit in the other.',
   sections: [
-    { h: 'Epicenos: one fixed gender, any referent', html: '<i>La persona</i>, <i>la víctima</i> are always grammatically feminine even naming a man. To specify the real sex when it matters, add a word: <i>el delfín macho</i>, <i>el delfín hembra</i>. The noun itself never changes.' },
+    { h: 'One fixed gender, any person', html: '<i>La persona</i>, <i>la víctima</i> are always grammatically feminine even naming a man. To specify the real sex when it matters, add a word: <i>el delfín macho</i>, <i>el delfín hembra</i>. The noun itself never changes.' },
     { h: 'Gender change = meaning change', html: 'A small family of tree/fruit pairs uses masculine for the TREE and feminine for the FRUIT: <i>el manzano</i> (apple tree) / <i>la manzana</i> (the apple), <i>el naranjo</i> (orange tree) / <i>la naranja</i> (the orange). This is not free variation: the two words name different things.' },
     { h: 'Invariable nouns: gender only visible on the article', html: 'A few nouns have one ending for both genders, so only <i>el/la</i> shows which: <i>el/la guía</i>, <i>el/la colega</i>, <i>el/la testigo</i>.' }
   ],
@@ -20095,9 +20094,9 @@ window.STRAND_LESSONS = [
     { es: 'Mi colega es muy simpática. / Mi colega es muy simpático.', en: 'My colleague is very nice.', note: 'same word, gender shown only by article and agreement' }
   ],
   pitfalls: [
-    'Do not invent a masculine <i>*persono</i> or <i>*víctimo</i> to match a male referent: epicenos are simply exceptions to "gender agrees with sex".',
+    'Do not invent a masculine <i>*persono</i> or <i>*víctimo</i> to match a man: these words are simply exceptions to "gender agrees with sex".',
     '<i>El naranjo</i> and <i>la naranja</i> are not interchangeable stylistic variants; asking for <i>un naranjo</i> at a fruit stand asks for a tree, not fruit.',
-    'With <i>el/la testigo</i>, <i>el/la guía</i>, the ending gives no clue: only the article and any adjective agreement tell you the referent\'s gender.'
+    'With <i>el/la testigo</i>, <i>el/la guía</i>, the ending gives no clue: only the article and any adjective agreement tell you whether it is a man or a woman.'
   ],
   examples: [
     { es: 'La persona que llamó no dejó su nombre.', en: 'The person who called didn\'t leave their name.' },
@@ -20158,7 +20157,7 @@ window.STRAND_LESSONS = [
   title: 'Adverbios de tiempo, cantidad y modo: posición y matiz',
   summary: 'The interesting fact about these adverbs is not their meaning but their BEHAVIOUR: some can move freely inside the verb phrase, some are pinned to one position, and poco vs un poco is a genuine choice between a complaint and a neutral fact, not two ways of saying the same thing.',
   sections: [
-    { h: 'Deictic vs anaphoric time', html: '<i>Dentro de dos días</i> is deictic: measured from NOW, the moment of speaking. <i>La semana anterior</i>, <i>un día antes</i>, <i>dos días después</i> are anaphoric: measured from a reference point already set in the story, not from today. A narrative in the past uses the anaphoric set; a plan for the future uses the deictic one.' },
+    { h: 'Counting from now and counting from the story', html: '<i>Dentro de dos días</i> is measured from NOW, the moment of speaking. <i>La semana anterior</i>, <i>un día antes</i>, <i>dos días después</i> are measured from a reference point already set in the story, not from today. A narrative in the past uses the second set; a plan for the future uses the first.' },
     { h: 'Poco vs un poco: a real semantic choice', html: '<i>He estudiado poco</i> is a mild complaint: not enough. <i>He estudiado un poco</i> is neutral: some, a bit. Same activity, opposite framing.' },
     { h: 'Position rules for manner adverbs', html: 'Plain <i>-mente</i> adverbs of action move fairly freely (<i>fácilmente lo hizo / lo hizo fácilmente</i>). Subjective ones like <i>estupendamente</i> sit after the verb or at the end. Resultative ones like <i>totalmente</i> are PINNED after the verb: <i>*Totalmente lo arruinó</i> is wrong.' }
   ],
@@ -20169,7 +20168,7 @@ window.STRAND_LESSONS = [
     { es: 'He estudiado un poco para el examen.', en: "I've studied a bit for the exam.", note: 'neutral: just states an amount' }
   ],
   pitfalls: [
-    'Do not use <i>dentro de dos días</i> inside a story set in the past to mean "two days later": that meaning needs the anaphoric <i>dos días después</i>; <i>dentro de</i> only counts from the moment of speaking.',
+    'Do not use <i>dentro de dos días</i> inside a story set in the past to mean "two days later": that meaning needs <i>dos días después</i>; <i>dentro de</i> only counts from the moment of speaking.',
     'Resultative adverbs like <i>totalmente</i> cannot move to the front: <i>Lo arruinó totalmente</i>, never <i>*Totalmente lo arruinó</i>.',
     '<i>Poco</i> and <i>un poco</i> are not free variants: swapping them changes whether the sentence reads as a complaint or a neutral report.'
   ],
@@ -20210,7 +20209,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'The independent infinitive on signs (<i>No fumar</i>) is impersonal and general: it is not simply a shortened imperative aimed at "tú"; it applies to anyone reading it.',
     'A participle used this way must agree in gender and number with whatever it describes: <i>Me miró satisfecho</i> (masc. subject) vs <i>Me miró satisfecha</i> (fem. subject) vs <i>Encontré la puerta cerrada</i> (fem. object). Check which noun it is attached to.',
-    'Enclitic pronouns on an infinitive or gerund attach to the END and can require a written accent: <i>decírselo</i>, <i>explicándomelo</i>. The infinitive needs it with two pronouns, the gerund already with one: <i>haciéndolo</i>.'
+    'Pronouns on an infinitive or gerund attach to the END and can require a written accent: <i>decírselo</i>, <i>explicándomelo</i>. The infinitive needs it with two pronouns, the gerund already with one: <i>haciéndolo</i>.'
   ],
   examples: [
     { es: 'No sé qué hacer con tanto tiempo libre.', en: 'I don\'t know what to do with so much free time.' },
@@ -20455,7 +20454,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Claiming knowledge', html: '<i>Sé algo de economía</i> claims partial knowledge of a topic; <i>sé perfectamente que...</i> claims full, confident knowledge of a fact, both indicative, since you are asserting something as true.' },
     { h: 'Reported knowledge: he oído/leído/visto que', html: 'Something learned second-hand, affirmed: <i>He oído que en algunas universidades te ayudan a buscar trabajo</i>, indicative, because you are reporting it as a fact you now hold.' },
-    { h: 'Denying knowledge flips the mood', html: 'The same verb, negated, switches to subjunctive: <i>No he oído que esté enfermo</i>. You are not asserting a fact, you are denying ever having been told one. Compare with a flat denial of general knowledge: <i>No sé nada de cine</i>, <i>No tengo ni idea</i> (introduced here, developed further at B2).' }
+    { h: 'Denying knowledge flips the mood', html: 'The same verb, negated, switches to subjunctive: <i>No he oído que esté enfermo</i>. You are not asserting a fact, you are denying ever having been told one. Compare with a flat denial of general knowledge: <i>No sé nada de cine</i>, <i>No tengo ni idea</i>.' }
   ],
   exponents: [
     { es: 'Sé algo de música clásica.', en: 'I know a bit about classical music.', register: 'neutral', note: 'partial knowledge of a topic' },
@@ -20470,9 +20469,9 @@ window.STRAND_LESSONS = [
     { es: 'No he oído que esté enfermo.', en: "I haven't heard that he's ill.", note: 'negated: subjunctive, you deny having been told' }
   ],
   pitfalls: [
-    'Negating a perception verb (<i>oír, leer, ver</i>) followed by <i>que</i> pulls the subjunctive. <i>*No he oído que está enfermo</i> is the kind of slip a B1 learner makes by treating the negation as cosmetic.',
+    'Negating a perception verb (<i>oír, leer, ver</i>) followed by <i>que</i> pulls the subjunctive. <i>*No he oído que está enfermo</i> is the kind of slip learners make by treating the negation as cosmetic.',
     '<i>No sabía que...</i> (past ignorance of a fact) normally stays indicative, though the subjunctive is also heard. Do not confuse it with the negated-perception pattern above; the fact itself is not being denied, only your past awareness of it.',
-    '<i>No tengo ni idea</i> is markedly colloquial and more emphatic than plain <i>no sé</i>. Save it for informal speech; it is developed further, with its full range of uses, at B2.'
+    '<i>No tengo ni idea</i> is markedly colloquial and more emphatic than plain <i>no sé</i>. Save it for informal speech.'
   ],
   examples: [
     { es: 'Sé dónde están las llaves.', en: 'I know where the keys are.' },
@@ -20556,7 +20555,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Me gusta/encanta que + subjuntivo', html: 'When what pleases you is someone else\'s action, the subjunctive is required: <i>Me encanta que me llames</i>, <i>No les gusta que lleguemos tarde a cenar</i>.' },
     { h: 'Me interesa que + subjuntivo', html: 'The same pattern with interesar: <i>Me interesa que nos sigas contando cosas de tus viajes.</i>' },
-    { h: 'No me importa + SN', html: 'When what does not matter is a thing rather than an action, no clause or subjunctive is needed: <i>A mí nunca me ha importado la política.</i>' }
+    { h: 'No me importa + noun', html: 'When what does not matter is a thing rather than an action, no clause or subjunctive is needed: <i>A mí nunca me ha importado la política.</i>' }
   ],
   exponents: [
     { es: 'Me encanta que me llames.', en: 'I love it when you call me.', register: 'coloquial', note: 'gustar-type verb + que + subjuntivo' },
@@ -20570,7 +20569,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'This is the same fork as the question form: liking a THING needs no clause, liking an ACTION (someone else\'s) needs <i>que</i> + subjunctive. Do not mix the two patterns.',
-    '<i>No me importa + SN</i> takes no subjunctive because nothing follows <i>que</i>. Do not force one in: <i>No me importa el precio</i>, not <i>*no me importa que el precio</i>.'
+    '<i>No me importa + noun</i> takes no subjunctive because nothing follows <i>que</i>. Do not force one in: <i>No me importa el precio</i>, not <i>*no me importa que el precio</i>.'
   ],
   examples: [
     { es: 'Me encanta que vengas a visitarme.', en: 'I love that you come to visit me.' },
@@ -20648,7 +20647,7 @@ window.STRAND_LESSONS = [
     { es: 'el plan', en: 'the plan' }
   ],
   sections: [
-    { h: '¿Te apetece/Tienes ganas de + SN/infinitivo?', html: 'Two ways to ask about a want with no urgency: <i>¿Te apetece ver a tus padres?</i> is Spain\'s default, <i>¿Tienes ganas de ver a tus padres?</i> works everywhere, and Colombia also says <i>¿Te provoca un café?</i>' },
+    { h: '¿Te apetece/Tienes ganas de + noun or infinitive?', html: 'Two ways to ask about a want with no urgency: <i>¿Te apetece ver a tus padres?</i> is Spain\'s default, <i>¿Tienes ganas de ver a tus padres?</i> works everywhere, and Colombia also says <i>¿Te provoca un café?</i>' },
     { h: 'Adding "que": someone else\'s action', html: 'The moment the wanted thing is an action performed by someone else, <i>que</i> + subjunctive appears: <i>¿Tienes ganas de que vuelva Roberto?</i>, <i>¿Quieres que te presente a mis amigos?</i>' },
     { h: 'One question word, many verbs of desire', html: 'A single interrogative can combine with several desire verbs: <i>¿Qué te apetece hacer mañana?</i>, <i>¿Qué famoso les gustaría ser?</i>, <i>¿Cuál tienes ganas de leer?</i>' }
   ],
@@ -21068,7 +21067,7 @@ window.STRAND_LESSONS = [
     { es: 'Ya ves.', en: 'You know how it is.' }
   ],
   sections: [
-    { h: 'Spoken: the familiar questions', html: '<i>¿Qué tal?</i>, <i>¿Cómo estás?</i> remain the everyday spoken greeting: nothing new in form, but expected fluently by B1.' },
+    { h: 'Spoken: the familiar questions', html: '<i>¿Qué tal?</i>, <i>¿Cómo estás?</i> remain the everyday spoken greeting: nothing new in form, but it should now come without thinking.' },
     { h: 'Written: a fixed, separate register', html: 'A formal letter or email never opens with <i>¿Qué tal?</i>. It opens with a name + colon: <i>Estimado Pedro:</i> (semi-formal, first name), <i>Estimado Sr. Antúnez:</i> (formal, surname), <i>Señor López:</i> (very formal, no "Estimado").' },
     { h: 'Responding: matching the question\'s scale', html: 'Replies scale with the greeting: <i>Bien, gracias, como siempre, ¿y tú?</i> (good), <i>Regular, ¿y tú?</i> (so-so), <i>Mucho mejor, gracias, ¿y tú?</i> (specifically better than before), always handing the question back.' }
   ],
@@ -21118,7 +21117,7 @@ window.STRAND_LESSONS = [
     { es: 'disculparse', en: 'to apologise' }
   ],
   sections: [
-    { h: 'The A2 words, now paired with a reason', html: '<i>Lo siento, de verdad, es que...</i>, <i>Disculpa/e, es que...</i>, <i>Perdóname/Perdóneme, es que...</i>: the apology word alone is still correct, but B1 expects the reason attached with <i>es que</i>.' },
+    { h: 'The words you know, now with a reason', html: '<i>Lo siento, de verdad, es que...</i>, <i>Disculpa/e, es que...</i>, <i>Perdóname/Perdóneme, es que...</i>: the apology word alone is still correct, but add the reason with <i>es que</i>.' },
     { h: 'Tú vs usted forms', html: '<i>Disculpa/Perdóname</i> (tú) and <i>Disculpe/Perdóneme</i> (usted) are the informal/formal pair: the choice of form matters as much as the word itself.' }
   ],
   exponents: [
@@ -21131,7 +21130,7 @@ window.STRAND_LESSONS = [
     { es: 'Perdóname, es que se me olvidó.', en: "Forgive me, I forgot.", note: 'B1 adds the reason: reads as more sincere' }
   ],
   pitfalls: [
-    'A bare apology word with no reason at all (<i>Disculpa</i> and nothing else) can read as perfunctory for anything beyond a trivial bump: B1 expects the <i>es que</i> reason attached.',
+    'A bare apology word with no reason at all (<i>Disculpa</i> and nothing else) can read as perfunctory for anything beyond a trivial bump: Add a reason with <i>es que</i>.',
     'Match tú/usted consistently: <i>Disculpa/Perdóname</i> with tú, <i>Disculpe/Perdóneme</i> with usted. Mixing them mid-apology is a common register slip.'
   ],
   examples: [
@@ -21140,7 +21139,7 @@ window.STRAND_LESSONS = [
     { es: 'Lo siento, de verdad, es que no encontraba las llaves.', en: "I'm really sorry, I couldn't find my keys." }
   ],
   probes: [
-    { id: 'p:disculparseB1:razon', kind: 'mcq', q: '¿Qué añade B1 a la disculpa de A2?',
+    { id: 'p:disculparseB1:razon', kind: 'mcq', q: '¿Qué se añade aquí a una disculpa simple?',
       options: ['Nada nuevo', 'Una razón introducida con "es que"', 'Un gesto'], answer: 1 },
     { id: 'p:disculparseB1:forma', kind: 'mcq', q: '¿Cuál es la forma de USTED?',
       options: ['Perdóname', 'Perdóneme', 'Perdona'], answer: 1 },
@@ -21271,7 +21270,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Proformas: pronouns and verbs standing in', html: 'A pronoun refers back to a previous statement (<i>Tú crees que se equivoca, pero yo no pienso eso</i>) and a verb like <i>hacer</i> can stand in for a whole earlier action: <i>Le he dicho que vuelva mañana. Seguro que lo hará</i> ("lo hará" = "volverá mañana").' },
-    { h: 'The anaphoric definite article', html: 'The definite article can introduce a noun that was never named before, purely because it is semantically linked to something that was: <i>Fuimos a una cafetería y nos sentamos en la barra</i> ("la barra" is new, but licensed by "cafetería").' },
+    { h: 'The article for something already in play', html: 'The definite article can introduce a noun that was never named before, purely because it is linked in meaning to something that was: <i>Fuimos a una cafetería y nos sentamos en la barra</i> ("la barra" is new, but licensed by "cafetería").' },
     { h: 'Nominalized repetition', html: 'A repeated idea can resurface as a related noun instead of the same word: <i>La policía intervino en la pelea. La intervención policial fue muy eficaz</i> ("la intervención" nominalizes "intervino").' }
   ],
   exponents: [
@@ -21281,7 +21280,7 @@ window.STRAND_LESSONS = [
     { es: 'La policía intervino en la pelea. La intervención policial fue muy eficaz.', en: 'The police intervened in the fight. The police intervention was very effective.', register: 'formal', note: 'nominalized repetition, typical of written/news register' }
   ],
   pitfalls: [
-    'The anaphoric definite article only works when the new noun is semantically tied to something already mentioned: <i>la barra</i> after <i>cafetería</i> works because a café predictably has a bar; an unrelated, unfamiliar noun normally needs <i>un/una</i> on first mention.',
+    'This use of the article only works when the new noun is tied in meaning to something already mentioned: <i>la barra</i> after <i>cafetería</i> works because a café predictably has a bar; an unrelated, unfamiliar noun normally needs <i>un/una</i> on first mention.',
     'Nominalized repetition (<i>intervino → la intervención</i>) is more typical of written/formal register than casual speech, where plain repetition or a pronoun is more natural.'
   ],
   examples: [
@@ -21357,10 +21356,10 @@ window.STRAND_LESSONS = [
   title: 'La deixis: espacial, temporal y personal',
   summary: 'Deixis is language that only makes sense anchored to a speaker\'s "here and now", but B1 adds a fourth, stranger anchor: narrating from INSIDE a remembered past, as though that earlier moment were the new "now", which is what lets a story set decades ago still say "ahora" or "mañana".',
   sections: [
-    { h: 'Spatial deixis: adverbs, verbs, gesture', html: 'Deictic adverbs (<i>afuera, atrás</i>) and verbs of direction (<i>acercarse, alejarse</i>) anchor to the speaker\'s position. Spoken Spanish can even point at an accompanying gesture: <i>Mi perro es así de pequeño</i> (hands showing the size).' },
-    { h: 'Temporal deixis: definite vs indefinite distance', html: '<i>Dentro de dos días</i> gives a DEFINITE distance from now; <i>anteriormente, últimamente</i> give an INDEFINITE one, with no preposition. The neuter <i>esto</i> can point at a whole action just performed: <i>Esto no me gusta nada</i>.' },
-    { h: '"Deixis am phantasma": narrating from inside the past', html: 'A narrator can relocate the deictic centre into a remembered past, describing it as if it were the present of that moment: <i>Era 1990 y ahora vivíamos lejos de mis padres</i> ("ahora" points from inside that remembered time, not from today).' },
-    { h: 'Personal deixis: anaphoric/cataphoric OI, dative of possession', html: 'An indirect-object pronoun can point back or forward to a person: <i>A Luis le doy el libro</i> (anaphoric: "le" looks back to "Luis") vs <i>Le doy el libro a Luis</i> (cataphoric: "le" comes before "Luis" is named). The "dative of possession" replaces a possessive: <i>Me preparo el desayuno</i> ("my" breakfast, without saying <i>mi</i>).' }
+    { h: 'Space: adverbs, verbs, gesture', html: 'Deictic adverbs (<i>afuera, atrás</i>) and verbs of direction (<i>acercarse, alejarse</i>) anchor to the speaker\'s position. Spoken Spanish can even point at an accompanying gesture: <i>Mi perro es así de pequeño</i> (hands showing the size).' },
+    { h: 'Time: definite and indefinite distance', html: '<i>Dentro de dos días</i> gives a DEFINITE distance from now; <i>anteriormente, últimamente</i> give an INDEFINITE one, with no preposition. The neuter <i>esto</i> can point at a whole action just performed: <i>Esto no me gusta nada</i>.' },
+    { h: '"Deixis am phantasma": narrating from inside the past', html: 'A narrator can step into a remembered past, describing it as if it were the present of that moment: <i>Era 1990 y ahora vivíamos lejos de mis padres</i> ("ahora" points from inside that remembered time, not from today).' },
+    { h: 'People: le, and owning with a pronoun', html: 'An indirect-object pronoun can point back or forward to a person: <i>A Luis le doy el libro</i> (looking back: "le" repeats "Luis") vs <i>Le doy el libro a Luis</i> (looking forward: "le" comes before "Luis" is named). This pronoun replaces a possessive: <i>Me preparo el desayuno</i> ("my" breakfast, without saying <i>mi</i>).' }
   ],
   exponents: [
     { es: '¡Quédate afuera!', en: 'Stay outside!', register: 'coloquial', note: 'spatial deictic adverb' },
@@ -21370,8 +21369,8 @@ window.STRAND_LESSONS = [
     { es: 'Me preparo el desayuno todos los días.', en: 'I make my own breakfast every day.', register: 'coloquial', note: 'dative of possession, replaces "mi desayuno"' }
   ],
   pitfalls: [
-    '"Deixis am phantasma" is not simply the past tense: it specifically uses a deictic word (<i>ahora, aquí, mañana</i>) as though the narrator were standing inside that earlier moment, not describing it from today\'s vantage point.',
-    'The dative of possession (<i>me preparo el desayuno</i>) is the everyday habit, but a possessive (<i>preparo mi desayuno</i>) is also correct with meals and belongings; with body parts the dative is the normal choice (<i>me lavo las manos</i>).',
+    'Telling a story from inside is not simply the past tense: it specifically uses a word like (<i>ahora, aquí, mañana</i>) as though the narrator were standing inside that earlier moment, not describing it from today\'s point of view.',
+    'The pronoun (<i>me preparo el desayuno</i>) is the everyday habit, but a possessive (<i>preparo mi desayuno</i>) is also correct with meals and belongings; with body parts the pronoun is the normal choice (<i>me lavo las manos</i>).',
     'Do not confuse the definite distance of <i>dentro de + tiempo</i> with the vague, preposition-less <i>anteriormente/últimamente</i>: one measures exactly, the other gestures loosely.'
   ],
   examples: [
@@ -21572,22 +21571,22 @@ window.STRAND_LESSONS = [
   title: 'Reconocer géneros orales: qué exige entender, qué exige producir',
   summary: 'The Plan Curricular tags every genre with (R) for reception or (P) for production, and at B1 that distinction starts to matter practically: you are expected to UNDERSTAND a fast radio news bulletin, but only PRODUCE a short, prepared presentation on a familiar topic. Conflating the two sets an unrealistic bar for yourself.',
   sections: [
-    { h: 'Reception-only genres: understand, do not attempt to match', html: 'Radio weather bulletins, simple news broadcasts and formal discourse are (R): reception only at B1. You are expected to extract the gist, not produce anything as dense or fast yourself.' },
-    { h: 'Production genres: shorter, more predictable', html: 'A brief prepared public presentation on a familiar topic, or a short informal telephone call about predictable matters, is (P): you are expected to produce these, but only in their B1-scaled, predictable form.' },
-    { h: 'Both at once: the transactional call', html: 'A short transactional phone call (a booking, an appointment, a query) is tagged both (R) and (P): you must follow it AND be able to carry it out yourself, which is why it gets the most practice time.' }
+    { h: 'Reception-only genres: understand, do not attempt to match', html: 'Radio weather bulletins, simple news broadcasts and formal discourse are for understanding only. You are expected to extract the gist, not produce anything as dense or fast yourself.' },
+    { h: 'Production genres: shorter, more predictable', html: 'A brief prepared public presentation on a familiar topic, or a short informal telephone call about predictable matters, is something you should be able to do yourself, in a simple and predictable form.' },
+    { h: 'Both at once: the transactional call', html: 'A short transactional phone call (a booking, an appointment, a query) is both: you must follow it AND be able to carry it out yourself, which is why it gets the most practice time.' }
   ],
   moves: [
-    { h: 'Identificar la etiqueta R/P', html: 'Antes de practicar un género, pregúntate: ¿es algo que debo entender (R), producir (P), o ambas cosas? Un boletín meteorológico es (R): escúchalo para extraer el dato clave, no intentes replicar su velocidad.' },
-    { h: 'Ajustar el objetivo al género', html: 'Para un género (P) como una presentación breve, el objetivo es la claridad con vocabulario conocido, no la fluidez nativa. Para uno (R) como una entrevista médica, el objetivo es seguir el hilo, no memorizar cada palabra.' }
+    { h: 'Identificar la etiqueta R/P', html: 'Antes de practicar un género, pregúntate: ¿es algo que debo entender, producir, o ambas cosas? Un boletín meteorológico es para entender: escúchalo para extraer el dato clave, no intentes replicar su velocidad.' },
+    { h: 'Ajustar el objetivo al género', html: 'Para un género que vas a producir, como una presentación breve, el objetivo es la claridad con vocabulario conocido, no la fluidez nativa. Para uno que solo vas a entender, como una entrevista médica, el objetivo es seguir el hilo, no memorizar cada palabra.' }
   ],
   model: {
     title: 'Ejemplo: una llamada transaccional breve',
     text: 'Buenos días, quería reservar una mesa para dos personas esta noche, por favor.\nSí, claro. ¿A qué hora?\nSobre las nueve, si es posible.\nPerfecto, mesa para dos a las nueve. ¿A nombre de quién?\nA nombre de Marín.\nMuy bien, señor Marín. Lo esperamos esta noche.\nMuchas gracias, hasta luego.'
   },
   checklist: [
-    '¿Sabes si el género que estás practicando es (R), (P) o ambos?',
+    '¿Sabes si el género que estás practicando es para entender, para producir o ambos?',
     'Para un género de recepción, ¿te centras en el dato clave, no en cada palabra?',
-    'Para un género de producción, ¿mantienes el objetivo dentro de lo que B1 puede producir?'
+    'Para un género de producción, ¿mantienes el objetivo dentro de lo que puedes producir?'
   ],
   examples: [
     { es: 'Buenas tardes, ¿podría confirmarme la reserva para el sábado?', en: 'Good afternoon, could you confirm my booking for Saturday?' },
@@ -21595,9 +21594,9 @@ window.STRAND_LESSONS = [
     { es: 'Hoy quiero hablarles brevemente de mi experiencia como voluntario.', en: 'Today I want to talk to you briefly about my experience as a volunteer.' }
   ],
   probes: [
-    { id: 'p:generosoralesB1:rp', kind: 'mcq', q: 'Un informativo radiofónico rápido sobre noticias: ¿qué exige a B1?',
-      options: ['Producirlo tú mismo', 'Solo entenderlo (R)', 'Nada, está fuera de nivel'], answer: 1 },
-    { id: 'p:generosoralesB1:ambos', kind: 'mcq', q: '¿Qué género está etiquetado (R) Y (P) a la vez?',
+    { id: 'p:generosoralesB1:rp', kind: 'mcq', q: 'Un informativo radiofónico rápido sobre noticias: ¿qué te exige?',
+      options: ['Producirlo tú mismo', 'Solo entenderlo', 'Nada, está fuera de nivel'], answer: 1 },
+    { id: 'p:generosoralesB1:ambos', kind: 'mcq', q: '¿Qué género hay que entender y también producir?',
       options: ['Un discurso formal', 'Una llamada transaccional breve', 'Un informativo radiofónico'], answer: 1 },
     { id: 'p:generosoralesB1:cloze', kind: 'cloze', text: 'Quería ___ una mesa para esta noche. (reservar)', accept: ['reservar'] },
     { id: 'p:generosoralesB1:recall', kind: 'recall', front: '¿Qué marca (R) y (P) en la lista de géneros?', back: 'recepción (entender) y producción (producir)' }
@@ -21673,7 +21672,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Objective viewpoint: facts, no judgment', html: 'An objective description anchors and lists traits factually: <i>Pedro tenía veinte años, era rubio y alto, tenía los ojos oscuros.</i> Comparison stays factual too: <i>No se parecía a otros chicos que yo conocía.</i>' },
     { h: 'Subjective viewpoint: judgment and change over time', html: 'A subjective description openly judges appearance (<i>Tenía un aspecto horrible</i>) and can track how someone CHANGED: <i>Ahora Pedro ha cambiado: ha engordado, se ha cortado el pelo... Yo creo que, a pesar de todo, antes estaba mejor.</i>' },
-    { h: 'A fully narrated anecdote, not just a detail', html: 'B1 inserts a complete narrated scene, with its own preterite-driven mini-plot: <i>Un día, llegó una señora con unas tijeras. Quería cortarle el pelo, él se enojó muchísimo... luego ella se fue (era su madre).</i>' }
+    { h: 'A fully narrated anecdote, not just a detail', html: 'You can insert a complete narrated scene, with its own preterite-driven mini-plot: <i>Un día, llegó una señora con unas tijeras. Quería cortarle el pelo, él se enojó muchísimo... luego ella se fue (era su madre).</i>' }
   ],
   moves: [
     { h: 'Anclaje (objetivo o subjetivo)', html: 'Decide el punto de vista antes de empezar: objetivo (<i>El año pasado conocí a Pedro en una librería</i>) o subjetivo (<i>Tenía un aspecto horrible</i>).' },
@@ -21795,7 +21794,7 @@ window.STRAND_LESSONS = [
     { es: 'El día que colgué las cortinas nuevas, por fin sentí que era mi casa.', en: 'The day I hung the new curtains, I finally felt it was my home.' }
   ],
   probes: [
-    { id: 'p:desclugarB1:causal', kind: 'mcq', q: '¿Qué estructura da el anclaje objetivo en B1?',
+    { id: 'p:desclugarB1:causal', kind: 'mcq', q: '¿Qué estructura da la presentación objetiva?',
       options: ['Solo una lista', 'Una razón explícita (por una parte... por otra...)', 'Ninguna estructura'], answer: 1 },
     { id: 'p:desclugarB1:reencuadre', kind: 'mcq', q: '¿Qué hace la puesta en relación subjetiva con los posibles defectos?',
       options: ['Los oculta', 'Los reencuadra como parte de lo que hace el lugar perfecto', 'Los exagera para quejarse'], answer: 1 },
@@ -21848,7 +21847,7 @@ window.STRAND_LESSONS = [
   probes: [
     { id: 'p:narrestructB1:partes', kind: 'mcq', q: '¿Qué parte interrumpe la calma inicial?',
       options: ['Situación inicial', 'Complicación', 'Situación final'], answer: 1 },
-    { id: 'p:narrestructB1:estiloindirecto', kind: 'mcq', q: '¿Cómo se incorpora un diálogo dentro de la anécdota en B1?',
+    { id: 'p:narrestructB1:estiloindirecto', kind: 'mcq', q: '¿Cómo se incorpora un diálogo dentro de la anécdota?',
       options: ['Como cita literal con comillas', 'En estilo indirecto (me dijo que...)', 'No se incorpora'], answer: 1 },
     { id: 'p:narrestructB1:cloze', kind: 'cloze', text: 'Me dijo que ___ (llevar) poco tiempo en España. (estilo indirecto)', accept: ['llevaba'] },
     { id: 'p:narrestructB1:recall', kind: 'recall', front: 'Las cinco partes de la estructura narrativa B1, en orden', back: 'situación inicial, complicación, acción, resolución, situación final' }
@@ -21969,7 +21968,7 @@ window.STRAND_LESSONS = [
     { h: 'Mass nouns need a restrictive modifier', html: 'A mass noun naming a substance does not take <i>un/una</i> alone (<i>un agua</i> only works as a serving) but adding a restrictive modifier fixes it: <i>un agua muy clara</i> now names a specific type or instance.' },
     { h: 'Emphatic elision in exclamations', html: 'In an exclamation, the adjective can drop out and the article keeps the emphatic force: <i>¡Hacía un calor horrible!</i> and <i>¡Hacía un calor!</i> both work, the second left hanging for effect.' },
     { h: 'Blocked with certain event nouns', html: 'A noun naming an event, combined with an argument the underlying verb requires, resists the indefinite article: <i>*un descubrimiento del culpable</i> sounds wrong because the complement points to one specific event, so it needs <i>el</i>.' },
-    { h: 'Nominalizing a relative clause', html: '<i>Uno</i> before a relative clause creates a hypothetical referent: <i>uno que sea de otro país</i>, "one (whichever it turns out to be) who is from another country".' }
+    { h: 'Nominalizing a relative clause', html: '<i>Uno</i> before a relative clause creates a hypothetical person or thing: <i>uno que sea de otro país</i>, "one (whichever it turns out to be) who is from another country".' }
   ],
   contrasts: [
     { es: '*Un agua.', en: '(wrong)', note: 'mass noun, no restrictive modifier: blocked' },
@@ -21980,7 +21979,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'A bare mass noun (<i>agua, arroz, paciencia</i>) does not take <i>un/una</i> without a restrictive modifier, unless you mean a serving (<i>un agua, un café</i>): the modifier is what licenses the article, not decoration.',
     'Do not force the indefinite article onto an eventive noun with its verb\'s argument still attached: <i>*un descubrimiento del culpable</i>. Use <i>el descubrimiento del culpable</i> or the verb (<i>descubrir al culpable</i>).',
-    '<i>Uno que + subjuntivo</i> creates a hypothetical, not-yet-identified referent. The mood does that job, not the pronoun: <i>alguien que sea</i> is just as hypothetical, while <i>uno que es</i> is a known person.'
+    '<i>Uno que + subjuntivo</i> creates a hypothetical, not yet identified person or thing. The mood does that job, not the pronoun: <i>alguien que sea</i> is just as hypothetical, while <i>uno que es</i> is a known person.'
   ],
   examples: [
     { es: 'Buscamos a alguien que hable alemán, uno que ya haya vivido allí.', en: 'We\'re looking for someone who speaks German, one who has already lived there.' },
@@ -22059,9 +22058,9 @@ window.STRAND_LESSONS = [
     { es: 'Muy señor mío', en: 'Dear Sir (in a formal letter)' }
   ],
   sections: [
-    { h: 'Tonic vs atonic with ser', html: 'Both forms work after <i>ser</i>, with a shift in focus: <i>Es mi sobrino</i> (identifies him) vs <i>Es sobrino mío</i> (says how he is related, perhaps one nephew of several).' },
-    { h: 'Fixed exclamations and formulas', html: 'The tonic possessive survives in fossilized exclamations (<i>¡Madre mía!, ¡Dios mío!</i>) and a now old-fashioned formal letter opening: <i>Muy señor mío</i>.' },
-    { h: 'Combining with article + relative, and with quantifiers', html: 'The tonic form is what combines with an article and a following relative clause: <i>El libro tuyo que acabo de leer</i>. Before numerals and quantifiers, though, only the atonic form works: <i>mis cuatro hijos, tus muchas obligaciones</i>.' }
+    { h: 'Long and short possessives with ser', html: 'Both forms work after <i>ser</i>, with a shift in focus: <i>Es mi sobrino</i> (identifies him) vs <i>Es sobrino mío</i> (says how he is related, perhaps one nephew of several).' },
+    { h: 'Fixed exclamations and formulas', html: 'The long possessive survives in fossilized exclamations (<i>¡Madre mía!, ¡Dios mío!</i>) and a now old-fashioned formal letter opening: <i>Muy señor mío</i>.' },
+    { h: 'Combining with article + relative, and with quantifiers', html: 'The long form is what combines with an article and a following relative clause: <i>El libro tuyo que acabo de leer</i>. Before numerals and quantifiers, though, only the short form works: <i>mis cuatro hijos, tus muchas obligaciones</i>.' }
   ],
   contrasts: [
     { es: 'Es mi sobrino.', en: "He's my nephew.", note: 'atonic, neutral, the default' },
@@ -22069,9 +22068,9 @@ window.STRAND_LESSONS = [
     { es: '¡Madre mía, qué susto!', en: 'Good grief, what a fright!', note: 'fossilized exclamation, tonic possessive only' }
   ],
   pitfalls: [
-    'The tonic possessive after a noun (<i>sobrino mío</i>) is not simply a stylistic swap for the atonic: it often means "one of mine" and cannot be freely used everywhere the atonic form goes.',
+    'The long possessive after a noun (<i>sobrino mío</i>) is not simply a stylistic swap for the short one: it often means "one of mine" and cannot be freely used everywhere the short form goes.',
     '<i>Muy señor mío</i> is a fixed, now old-fashioned formal opening: do not build new phrases on this pattern; it survives only as a set formula.',
-    'When a relative clause follows, the tonic possessive is what attaches with an article: <i>el libro tuyo que...</i>, not <i>*tu libro que...</i> in this exact combined structure.'
+    'When a relative clause follows, the long possessive is what attaches with an article: <i>el libro tuyo que...</i>, not <i>*tu libro que...</i> in this exact combined structure.'
   ],
   examples: [
     { es: 'Un amigo mío trabaja en esa empresa.', en: 'A friend of mine works at that company.' },
@@ -22135,7 +22134,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gr-pronombre-personal-b2', canDo: 'use the accidental se and order clitics correctly', strand: 'grammar', cefr: 'B2', level: 6, theme: null,
+  id: 'gr-pronombre-personal-b2', canDo: 'use the accidental se and put several pronouns in the right order', strand: 'grammar', cefr: 'B2', level: 6, theme: null,
   pcic: ['gramatica:B2:214', 'gramatica:B2:215', 'gramatica:B2:217', 'gramatica:B2:220', 'gramatica:B2:236',
          'gramatica:B2:237', 'gramatica:B2:238'],
   title: 'El pronombre personal: se accidental y la jerarquía de clíticos',
@@ -22145,15 +22144,15 @@ window.STRAND_LESSONS = [
     { es: 'Se me cayó.', en: 'I dropped it. (it fell on me)' },
     { es: 'Se me olvidó.', en: 'I forgot. (it slipped my mind)' },
     { es: 'se + me/te/le + verbo', en: 'the accidental se' },
-    { es: 'el orden: se, te, me, lo/le', en: 'the clitic order' },
+    { es: 'el orden: se, te, me, lo/le', en: 'the pronoun order' },
     { es: 'romperse', en: 'to break (by itself)' },
     { es: 'la culpa', en: 'the blame' }
   ],
   sections: [
     { h: 'Subject pronoun presence disambiguating', html: 'With verbs of doubt or speech, including or omitting the subject pronoun can change who is meant: <i>Dudo que lo haga</i> (ambiguous: could be anyone) vs <i>Dudo que ella lo haga</i> (specifically "she").' },
     { h: 'Neuter lo replacing an attribute', html: '<i>Lo</i> can stand in for a whole predicate adjective already mentioned: <i>¿Eres española?<br>Lo soy.</i> ("I am [that]").' },
-    { h: '"Se" for the unplanned/accidental', html: 'Se + an indirect-object clitic mitigates responsibility for something that happened TO someone, as if it happened on its own: <i>Se me perdió tu dinero</i> ("your money got lost on me") reads as much less blameworthy than <i>Perdí tu dinero</i>.' },
-    { h: 'The clitic ordering hierarchy', html: 'When clitics combine, the order is fixed: <i>se</i> + 2nd person + 1st person + 3rd person. <i>Se me perdió</i> is correct; <i>*Me se perdió</i> reverses the mandatory order and is simply wrong.' }
+    { h: '"Se" for the unplanned/accidental', html: 'Se + an indirect object pronoun plays down the blame for something that happened TO someone, as if it happened on its own: <i>Se me perdió tu dinero</i> ("your money got lost on me") reads as much less blameworthy than <i>Perdí tu dinero</i>.' },
+    { h: 'The order of the pronouns', html: 'When these pronouns combine, the order is fixed: <i>se</i> + 2nd person + 1st person + 3rd person. <i>Se me perdió</i> is correct; <i>*Me se perdió</i> reverses the mandatory order and is simply wrong.' }
   ],
   contrasts: [
     { es: 'Perdí las llaves.', en: 'I lost the keys.', note: 'direct responsibility' },
@@ -22162,8 +22161,8 @@ window.STRAND_LESSONS = [
     { es: '*Me se perdió el dinero.', en: '(wrong)', note: 'violates the fixed order: "se" must precede "me"' }
   ],
   pitfalls: [
-    'The clitic order is NOT negotiable: <i>se</i> always comes first, then 2nd person, then 1st, then 3rd. <i>*me se</i> and similar reversals are simply ungrammatical, not just informal.',
-    'The accidental "se" construction genuinely softens blame: using the plain transitive instead (<i>Perdí tu dinero</i>) reads as owning the fault directly, a real pragmatic difference, not just a stylistic one.',
+    'The order of the pronouns is NOT negotiable: <i>se</i> always comes first, then 2nd person, then 1st, then 3rd. <i>*me se</i> and similar reversals are simply ungrammatical, not just informal.',
+    'The accidental "se" construction genuinely softens blame: using the plain transitive instead (<i>Perdí tu dinero</i>) reads as owning the fault directly, a real difference, not just a stylistic one.',
     'Neuter <i>lo</i> replacing an attribute agrees with nothing. It stays <i>lo</i> regardless of the gender/number of what it replaces: <i>¿Son españolas?<br>Lo somos</i> (not *las somos).'
   ],
   examples: [
@@ -22198,7 +22197,7 @@ window.STRAND_LESSONS = [
     { h: 'Qué + noun/adverb/adjective + que + clause', html: 'The basic exclamation can extend with a subordinate clause: <i>¡Qué bien que estés aquí!</i>, <i>¡Qué maravilla que hayas venido!</i>: reacting not just to a quality but to the whole fact.' },
     { h: 'Cómo + verb', html: '<i>Cómo</i> reacts to how, or how much, an ACTION is done: <i>¡Cómo canta!</i> ("how [well] he sings!"), <i>¡Cómo llueve!</i>' },
     { h: 'Cuánto: invariable with a verb, agreeing with a noun', html: 'Before a verb, <i>cuánto</i> stays invariable: <i>¡Cuánto sabe!</i> Before a noun, it agrees: <i>¡Cuántos amigos tiene!</i>' },
-    { h: 'Quién: preference for the invariable form', html: 'Even where a plural referent might be implied, <i>quién</i> (not <i>quiénes</i>) is preferred in fixed exclamatory patterns: <i>¡Quién podía imaginarlo!</i>' }
+    { h: 'Quién: preference for the invariable form', html: 'Even where several people might be implied, <i>quién</i> (not <i>quiénes</i>) is preferred in fixed exclamatory patterns: <i>¡Quién podía imaginarlo!</i>' }
   ],
   contrasts: [
     { es: '¡Qué bien!', en: 'How great!', note: 'basic exclamation, a quality' },
@@ -22240,10 +22239,10 @@ window.STRAND_LESSONS = [
     { es: 'la manera', en: 'the manner' }
   ],
   sections: [
-    { h: 'Combining two adverbs of place', html: 'A prepositional adverb can stack with a deictic one: <i>allí encima</i>, but not every combination is natural or grammatical, so this has to be learned case by case.' },
+    { h: 'Combining two adverbs of place', html: 'A prepositional adverb can stack with a word like <i>allí</i>: <i>allí encima</i>, but not every combination is natural or grammatical, so this has to be learned case by case.' },
     { h: 'Quantifiers need a gradable adverb', html: '<i>Muy lejos</i> works; <i>*muy aquí</i> does not: adverbs that can be more or less so (<i>lejos, cerca, tarde</i>) accept degree words, and those that fix one point (<i>aquí, hoy, ayer</i>) refuse them.' },
     { h: 'A -mente adverb ≈ an adjective on the subject', html: 'A negative-prefixed or "-mente" manner adverb can often be swapped for an adjective agreeing with the subject, with the same import: <i>Me llamó desesperadamente</i> ≈ <i>Me llamó desesperado</i> ("he called me, desperate").' },
-    { h: 'Así: cataphoric, pointing forward', html: '<i>Así</i> can point FORWARD to something about to be said: <i>Pienso así: no es justo</i> (the adverb sets up the claim that follows).' }
+    { h: 'Así: pointing forward', html: '<i>Así</i> can point FORWARD to something about to be said: <i>Pienso así: no es justo</i> (the adverb sets up the claim that follows).' }
   ],
   contrasts: [
     { es: 'El libro está allí encima.', en: "The book is up there.", note: 'two adverbs combined: natural' },
@@ -22254,7 +22253,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Before adding <i>muy</i> to a place/time adverb, ask whether it can be more or less so: <i>muy lejos</i>, <i>muy tarde</i> are fine, <i>*muy aquí</i>, <i>*muy hoy</i> are not.',
     'The adverb-adjective swap (<i>desesperadamente ≈ desesperado</i>) only works when the adverb describes the SUBJECT\'s state while acting, not a purely manner-of-action adverb like <i>rápidamente</i>.',
-    '<i>Así</i> pointing forward (cataphoric) is a distinct use from its usual backward-pointing (anaphoric) one. Check which direction it points before translating.'
+    '<i>Así</i> pointing forward is a distinct use from its usual backward-pointing one. Check which direction it points before translating.'
   ],
   examples: [
     { es: 'El gato estaba allí debajo, escondido.', en: 'The cat was under there, hiding.' },
@@ -22426,9 +22425,9 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Ser for events, estar for places', html: 'An event is located with <i>ser</i>: <i>La cita es en el cine Callao.</i> The physical building is located with <i>estar</i>: <i>El cine está en la plaza de Callao.</i> Mixing them up is a classic slip.' },
-    { h: 'Adjectives that flip meaning with ser/estar', html: 'Most descriptive adjectives take either verb with only an aspectual difference (<i>es delgado / está delgado</i>), but a handful genuinely change MEANING: <i>listo</i> (ser = clever; estar = ready), <i>verde</i> (ser = green; estar = unripe/inexperienced).' },
+    { h: 'Adjectives that flip meaning with ser/estar', html: 'Most descriptive adjectives take either verb with only a difference between type and state (<i>es delgado / está delgado</i>), but a handful genuinely change MEANING: <i>listo</i> (ser = clever; estar = ready), <i>verde</i> (ser = green; estar = unripe/inexperienced).' },
     { h: 'Perífrasis: deber de and ponerse a', html: '<i>Deber de + infinitivo</i> marks a guess (<i>Debe de estar al llegar</i>: "must be about to arrive"), distinct from obligation <i>deber</i>. <i>Ponerse a + infinitivo</i> marks the sudden start of an action (<i>Se puso a llorar</i>).' },
-    { h: 'Pseudocopulative change verbs', html: '<i>Ponerse, quedarse, hacerse, volverse</i> all mean "to become" but restrict the kind of change: <i>ponerse</i> for a temporary state (<i>se puso rojo</i>), <i>quedarse</i> for a resulting state (<i>se quedó calvo</i>), <i>hacerse</i> for a gradual, often voluntary change (<i>se hizo médico</i>), <i>volverse</i> for a more sudden or involuntary one (<i>se volvió loco</i>).' }
+    { h: 'Other verbs of change', html: '<i>Ponerse, quedarse, hacerse, volverse</i> all mean "to become" but restrict the kind of change: <i>ponerse</i> for a temporary state (<i>se puso rojo</i>), <i>quedarse</i> for a resulting state (<i>se quedó calvo</i>), <i>hacerse</i> for a gradual, often voluntary change (<i>se hizo médico</i>), <i>volverse</i> for a more sudden or involuntary one (<i>se volvió loco</i>).' }
   ],
   contrasts: [
     { es: 'La reunión es en la sala 3.', en: 'The meeting is in room 3.', note: 'ser: locating an EVENT' },
@@ -22438,7 +22437,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Do not use <i>estar</i> to locate an event (<i>*El concierto está en el auditorio</i>): an event, unlike a physical object, is located with <i>ser</i>.',
-    '<i>Listo</i> and <i>verde</i> genuinely change meaning with ser/estar, unlike most adjectives, where the choice is aspectual. Treat these as lexical exceptions to learn individually.',
+    '<i>Listo</i> and <i>verde</i> genuinely change meaning with ser/estar, unlike most adjectives, where the choice is between type and state. Treat these as lexical exceptions to learn individually.',
     'The four change-verbs are not interchangeable: <i>se hizo rico</i> (a gradual, agentive process) stresses the effort, while <i>se volvió rico</i>, common in Latin America, presents it as something that simply happened.'
   ],
   examples: [
@@ -22486,7 +22485,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Negating <i>decir</i> genuinely offers a choice of mood with a real meaning difference: do not assume the subjunctive is simply "more correct" once negation appears.',
-    'Verbs of influence, desire and causation take the subjunctive REGARDLESS of polarity: unlike <i>decir</i>, negating <i>querer/pedir</i> does not flip them to indicative.',
+    'Verbs of influence, desire and causation take the subjunctive whether negative or not: unlike <i>decir</i>, negating <i>querer/pedir</i> does not flip them to indicative.',
     'An impersonal verb like <i>faltar</i> alternates between a subjunctive clause and a plain infinitive with the same meaning when there is no separate subject: <i>falta que terminemos</i> = <i>falta terminar</i>.'
   ],
   examples: [
@@ -22521,10 +22520,10 @@ window.STRAND_LESSONS = [
     { es: 'la próxima semana', en: 'next week' }
   ],
   sections: [
-    { h: 'Specificative vs explicative', html: 'Specificative clauses narrow down a referent, no commas: <i>La chica de la que te hablé vendrá.</i> Explicative clauses add non-defining information, set off by commas: <i>La profesora, que es argentina, es muy buena.</i>' },
+    { h: 'Specificative vs explicative', html: 'Clauses without commas narrow down who or what: <i>La chica de la que te hablé vendrá.</i> Explicative clauses add non-defining information, set off by commas: <i>La profesora, que es argentina, es muy buena.</i>' },
     { h: 'Three restrictions', html: 'Relatives take an infinitive only after an indefinite antecedent (<i>Busco a alguien con quien hablar</i>, not <i>*la chica con quien hablar</i>), resist the subjunctive when explicative (<i>*Mis amigos, que no quieran venir,...</i> is wrong), and refuse a non-specific antecedent when specificative without licensing context (<i>*No conozco a nadie que habla así</i> needs the subjunctive instead, or fails with a non-specific reading in the indicative).' },
     { h: 'Predicative relatives with haber and perception verbs', html: 'After <i>haber</i> the relative carries the real message: <i>Hay decisiones con las que no estoy de acuerdo</i> (<i>Hay decisiones</i> alone would say almost nothing). Perception verbs allow a similar predicative use: <i>La oí que venía por el pasillo.</i>' },
-    { h: 'Tonic pronoun before an explicative, and person agreement', html: 'A tonic subject pronoun can precede its own explicative relative: <i>Yo, que no sé nada...</i> The relative clause\'s verb then agrees with that pronoun\'s person: <i>Tú, que te crees tan listo...</i>' }
+    { h: 'Tonic pronoun before an explicative, and person agreement', html: 'A subject pronoun can come before its own clause with commas: <i>Yo, que no sé nada...</i> The relative clause\'s verb then agrees with that pronoun\'s person: <i>Tú, que te crees tan listo...</i>' }
   ],
   contrasts: [
     { es: 'La chica de la que te hablé vendrá la próxima semana.', en: 'The girl I told you about will come next week.', note: 'specificative: no commas, narrows down which girl' },
@@ -22533,9 +22532,9 @@ window.STRAND_LESSONS = [
     { es: 'Tú, que te crees tan listo, deberías saberlo.', en: 'You, who think you\'re so clever, should know that.', note: 'the relative verb agrees with "tú", not third person' }
   ],
   pitfalls: [
-    'An explicative relative clause resists the subjunctive: <i>*Mis amigos, que no quieran venir, están enojados</i> is wrong. Explicative clauses describe a known referent, which is incompatible with the uncertainty subjunctive signals.',
-    'A specificative relative needs a genuinely specific antecedent to stay indicative: <i>*No conozco a nadie que habla así</i> fails because "nadie" is inherently non-specific. The subjunctive (<i>que hable así</i>) is what that context requires.',
-    'When a tonic pronoun precedes its own relative clause (<i>Tú, que...</i>), the verb inside the relative must agree with THAT person, not default to third person: <i>Tú, que te crees</i>, never <i>*Tú, que se cree</i>.'
+    'An explicative relative clause resists the subjunctive: <i>*Mis amigos, que no quieran venir, están enojados</i> is wrong. Clauses between commas describe someone or something known, which is incompatible with the uncertainty the subjunctive signals.',
+    'A clause without commas needs a specific noun before it to stay indicative: <i>*No conozco a nadie que habla así</i> fails because "nadie" is inherently non-specific. The subjunctive (<i>que hable así</i>) is what that context requires.',
+    'When a pronoun comes before its own relative clause (<i>Tú, que...</i>), the verb inside the relative must agree with THAT person, not default to third person: <i>Tú, que te crees</i>, never <i>*Tú, que se cree</i>.'
   ],
   examples: [
     { es: 'El chico de quien te hablé llega mañana.', en: "The guy I told you about arrives tomorrow." },
@@ -24736,9 +24735,9 @@ window.STRAND_LESSONS = [
     { es: 'el cuero', en: 'the leather' }
   ],
   sections: [
-    { h: 'El/los + de + SN: identifying by an attached detail', html: '<i>Los de la camiseta roja</i> identifies people by one visible detail, dropping the noun ("los [chicos] de la camiseta roja"). Very productive in speech.' },
+    { h: 'El/los + de + noun: identifying by an attached detail', html: '<i>Los de la camiseta roja</i> identifies people by one visible detail, dropping the noun ("los [chicos] de la camiseta roja"). Very productive in speech.' },
     { h: 'Lo/eso de + [topic]: nominalizing a whole matter', html: '<i>Lo de ir a ese restaurante</i> turns a whole plan/topic into a noun phrase you can then comment on: <i>Lo de ir a ese restaurante me parece estupendo.</i>' },
-    { h: 'Se trata de: formally introducing what something is', html: '<i>Se trata de una figura muy importante</i> is the standard, slightly formal way to identify or explain what a referent is.' }
+    { h: 'Se trata de: formally introducing what something is', html: '<i>Se trata de una figura muy importante</i> is the standard, slightly formal way to identify or explain who or what something is.' }
   ],
   exponents: [
     { es: 'Los de la camiseta roja están jugando mejor.', en: "The ones in the red shirts are playing better.", register: 'coloquial' },
@@ -24956,7 +24955,7 @@ window.STRAND_LESSONS = [
   id: 'fn-valorar-b2', strand: 'function', cefr: 'B2', level: 6, theme: null,
   pcic: ['funciones:B2:190', 'funciones:B2:191', 'funciones:B2:192', 'funciones:B2:193', 'funciones:B2:194'],
   title: 'Valorar: lo veo/lo encuentro + adjetivo',
-  summary: '"Lo veo/lo encuentro + adjective" evaluates something already mentioned without repeating it, and the fuller frame "es/me parece/me resulta + adjective + que + subjuntivo" is the single most productive B2 evaluation pattern, accepting six different verbs before the same subjunctive clause.',
+  summary: '"Lo veo/lo encuentro + adjective" evaluates something already mentioned without repeating it, and the fuller frame "es/me parece/me resulta + adjective + que + subjuntivo" is the most useful pattern for judging, accepting six different verbs before the same subjunctive clause.',
   sections: [
     { h: 'Lo veo / lo encuentro + adjetivo', html: 'A compact way to evaluate something already named: <i>Lo encuentro una estupidez</i>, <i>Lo veo un problema</i>. "Lo" stands in for the thing.' },
     { h: 'Es/me parece/veo/encuentro/considero/me resulta + que + subjuntivo', html: 'Six near-synonymous verbs all take the same shape when what follows is someone else\'s action: <i>Me parecería muy bien que aprovecharas esa oportunidad.</i>' },
@@ -24975,7 +24974,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'All six verbs (<i>ser, parecer, ver, encontrar, considerar, resultar</i>) share the SAME grammar in this frame: do not treat any as an exception needing a different construction.',
-    '<i>Lo encuentro/lo veo</i> needs an antecedent already established: do not open a conversation with it with nothing for "lo" to refer to.'
+    '<i>Lo encuentro/lo veo</i> needs something already mentioned: do not open a conversation with it with nothing for "lo" to refer to.'
   ],
   examples: [
     { es: 'La parte teórica le salió fatal, pero aprobó igual.', en: 'The theory part went terribly for him, but he passed anyway.' },
@@ -25223,7 +25222,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Assuming ignorance: ¿te has enterado de/has oído algo de?', html: 'These assume the listener may not know yet, often used to introduce news: <i>¿No os habéis enterado de que se ha muerto el Presidente?</i>' },
     { h: 'Assuming knowledge: sabes que..., imagino', html: 'A trailing <i>imagino/supongo</i> after a statement assumes the listener already knows: <i>Sabes que tenemos una reunión en cinco minutos, imagino.</i>' },
-    { h: '¿Qué sabes de + SN? / ¿Estás informado de...?', html: 'Direct requests for what someone knows, the second more formal, appropriate in professional contexts.' }
+    { h: '¿Qué sabes de + noun? / ¿Estás informado de...?', html: 'Direct requests for what someone knows, the second more formal, appropriate in professional contexts.' }
   ],
   exponents: [
     { es: '¿No os habéis enterado de que se ha muerto el Presidente?', en: "Haven't you heard that the President has died?", register: 'coloquial' },
@@ -25270,7 +25269,7 @@ window.STRAND_LESSONS = [
     { es: 'la noticia', en: 'the news' }
   ],
   sections: [
-    { h: 'Enterarse de + SN/que', html: 'The key verb here: <i>Me enteré de la noticia</i>, <i>Se enteró el sábado de que su hijo tenía novia</i>, always the MOMENT of finding out.' },
+    { h: 'Enterarse de + noun/que', html: 'The key verb here: <i>Me enteré de la noticia</i>, <i>Se enteró el sábado de que su hijo tenía novia</i>, always the MOMENT of finding out.' },
     { h: 'Ya me enteré / ya me había enterado', html: 'Confirms you already know, often anticipating and forestalling someone about to tell you news.' },
     { h: 'Estoy informado de', html: 'More formal, institutional: <i>Estamos informados de que se está negociando la compra.</i>' },
     { h: 'Tengo nociones/conocimientos de', html: 'States a modest, non-expert level of knowledge on a topic.' }
@@ -25365,7 +25364,7 @@ window.STRAND_LESSONS = [
   id: 'fn-gustos-intereses-b2', strand: 'function', cefr: 'B2', level: 6, theme: null,
   pcic: ['funciones:B2:542', 'funciones:B2:543', 'funciones:B2:546', 'funciones:B2:548', 'funciones:B2:549'],
   title: 'Expresar gustos e intereses: entusiasmar, fascinar, apasionar',
-  summary: 'B2 replaces plain "gustar" with a family of stronger gustar-pattern verbs graded by intensity (entusiasmar, fascinar, apasionar, volver loco), each still needing "que + subjuntivo" the moment what pleases you is someone else\'s action.',
+  summary: 'Beyond plain "gustar" there is a family of stronger gustar-pattern verbs graded by intensity (entusiasmar, fascinar, apasionar, volver loco), each still needing "que + subjuntivo" the moment what pleases you is someone else\'s action.',
   sections: [
     { h: 'A stronger gustar family', html: '<i>Entusiasmar, fascinar, apasionar, volver loco</i> intensify "gustar" while keeping its exact grammar: the pleasing thing is the subject.' },
     { h: 'Still que + subjuntivo for an action', html: '<i>Le entusiasmaba que le llevaran de paseo</i>: the action of being taken for a walk, not a thing, so the subjunctive appears exactly as with plain <i>gustar</i>.' },
@@ -25485,10 +25484,10 @@ window.STRAND_LESSONS = [
   id: 'fn-preguntar-deseos-b2', strand: 'function', cefr: 'B2', level: 6, theme: null,
   pcic: ['funciones:B2:596', 'funciones:B2:597', 'funciones:B2:598', 'funciones:B2:599', 'funciones:B2:600'],
   title: 'Preguntar por deseos: ¿te habría gustado que...?',
-  summary: 'B2 asks about desire across every timeframe at once: the compound conditional asks about an unrealized past wish ("¿te hubiera gustado que...?"), something A1/A2 could never reach with their present-tense-only questions.',
+  summary: 'You can ask about desire across every timeframe at once: the compound conditional asks about an unrealized past wish ("¿te hubiera gustado que...?").',
   sections: [
-    { h: 'A full tense range', html: '<i>¿Te gustaría...?</i> (now/future), <i>¿Te habría gustado...?</i> (an unrealized past wish). B2 can ask about desire at any point in time.' },
-    { h: '¿Hay algo que + subjuntivo?', html: 'A relative clause with an indefinite antecedent ("something", not yet identified) requires the subjunctive: <i>¿Hay algo que te apetezca especialmente?</i>' },
+    { h: 'A full tense range', html: '<i>¿Te gustaría...?</i> (now/future), <i>¿Te habría gustado...?</i> (an unrealized past wish). You can ask about desire at any point in time.' },
+    { h: '¿Hay algo que + subjuntivo?', html: 'A relative clause with an indefinite word before it ("something", not yet identified) requires the subjunctive: <i>¿Hay algo que te apetezca especialmente?</i>' },
     { h: 'A conditional question alone', html: '<i>Si pudieras, ¿comprarías uno más grande?</i> The conditional itself, with no separate desire verb, asks about a hypothetical want.' }
   ],
   exponents: [
@@ -25504,7 +25503,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'The compound conditional (<i>habría/hubiera gustado</i>) is what reaches into an unrealized PAST wish: the simple conditional alone only asks about now or the future.',
-    '<i>Algo que + subjuntivo</i> is required because the antecedent is not yet identified: using the indicative here implies you already know what that "something" is.'
+    '<i>Algo que + subjuntivo</i> is required because the thing is not yet identified: using the indicative here implies you already know what that "something" is.'
   ],
   examples: [
     { es: '¿Con qué vestido preferirías que fuera a la fiesta?', en: 'Which dress would you prefer I wore to the party?' },
@@ -25799,7 +25798,7 @@ window.STRAND_LESSONS = [
   title: 'Expresar aburrimiento: me aburre que, qué rollo',
   summary: '"Rollo" is the workhorse of colloquial boredom (a fixed, very common noun for anything tedious), while "me aburre que + subjuntivo" keeps the gustar-pattern for boredom caused specifically by someone else\'s repeated action.',
   sections: [
-    { h: 'Aburrirse de + SN/infinitivo', html: 'The reflexive verb for the person getting bored: <i>Me aburro de cocinar todos los días lo mismo.</i>' },
+    { h: 'Aburrirse de + noun or infinitive', html: 'The reflexive verb for the person getting bored: <i>Me aburro de cocinar todos los días lo mismo.</i>' },
     { h: 'Me aburre que + subjuntivo', html: 'Gustar-pattern: the boring thing is the subject, boredom caused by someone else\'s repeated action needs the subjunctive.' },
     { h: '¡Qué rollo/aburrimiento!', html: '<i>Rollo</i> is the very common colloquial noun for anything tedious: appears constantly in speech.' }
   ],
@@ -26213,7 +26212,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Tener + sensación + adjetivo intensificador', html: '<i>Tengo un hambre horrible</i>, <i>una sed espantosa</i>: the noun takes <i>un/una</i> plus an adjective for extra intensity (<i>mucha hambre</i> is the plain version).' },
     { h: 'Pasar hambre/frío/calor/sueño: enduring, not momentary', html: '<i>Aquella noche pasamos muchísimo calor</i> reports living through an extended period of the sensation, not a single moment of it.' },
-    { h: 'Me cansa/agota + SN/infinitivo', html: 'What causes the fatigue is the subject and the tired person is the object, as with <i>molestar</i>: <i>Estos entrenamientos nos agotan.</i>' }
+    { h: 'Me cansa/agota + noun or infinitive', html: 'What causes the fatigue is the subject and the tired person is the object, as with <i>molestar</i>: <i>Estos entrenamientos nos agotan.</i>' }
   ],
   exponents: [
     { es: 'Tengo un hambre horrible, no he comido nada.', en: "I'm starving, I haven't eaten anything.", register: 'coloquial' },
@@ -26257,7 +26256,7 @@ window.STRAND_LESSONS = [
   title: 'Dar una orden: primera persona del plural para suavizar',
   summary: 'A present-tense statement in the first-person plural ("encendemos la máquina y esperamos") gives an instruction without a single imperative verb, folding the speaker into the action so it reads as a shared procedure rather than a command aimed at one person.',
   sections: [
-    { h: 'Direct: imperative + intensifier', html: '<i>Sal de aquí ahora mismo</i> reinforces urgency; lexicalized imperatives like <i>¡Basta ya!</i> function as fixed commands.' },
+    { h: 'Direct: imperative + intensifier', html: '<i>Sal de aquí ahora mismo</i> reinforces urgency; fixed commands like <i>¡Basta ya!</i> work as set phrases.' },
     { h: 'Attenuated: present tense standing in for imperative', html: 'A plain present-tense statement, first or second person, can BE the instruction: <i>Encendemos la máquina y esperamos unos minutos</i>: no imperative form at all, but functions as one.' },
     { h: '¿Present tense as a question?', html: '¿Nos tomamos la medicina? uses first-person plural to soften an instruction into something collaborative, even directed at just one person (a nurse to a patient, say).' },
     { h: 'Formal softening: agradecería/ruego que', html: '<i>Te agradecería que no tomaras ninguna decisión</i>, <i>Le ruego que no me pase ninguna llamada</i>: formal, indirect instructions via subjunctive.' }
@@ -26312,7 +26311,7 @@ window.STRAND_LESSONS = [
     { es: 'Necesito que alguien revise esto.', en: 'I need someone to review this.', note: 'covert: leaves it open for a volunteer' }
   ],
   pitfalls: [
-    'A covert request only works pragmatically if the listener is willing to pick up the implicit ask: in a context where nobody feels responsible, it can simply go unanswered.',
+    'A covert request only works if the listener is willing to pick up the implicit ask: in a context where nobody feels responsible, it can simply go unanswered.',
     'The conditional (<i>agradecería, necesitaría</i>) is what makes the direct requests feel like a favor rather than a demand: swapping to the present indicative (<i>agradezco, necesito</i>) reads more assertive.'
   ],
   examples: [
@@ -26336,7 +26335,7 @@ window.STRAND_LESSONS = [
   title: 'Pedir objetos: tengo que pedirte una cosa...',
   summary: '"Tengo que pedirte una cosa..." is a two-step request that announces itself before making the actual ask, buying a beat of preparation that a direct "¿me prestas...?" skips entirely.',
   sections: [
-    { h: 'Direct: alcánzame + SN (+ atenuador)', html: '<i>Alcánzame la sal, anda</i>: a bare imperative, softened only by a trailing filler word.' },
+    { h: 'Direct: alcánzame + noun (+ a softener)', html: '<i>Alcánzame la sal, anda</i>: a bare imperative, softened only by a trailing filler word.' },
     { h: 'Announcing the request before making it', html: '<i>Tengo que pedirte una cosa... ¿Podrías dejarme tu coche?</i> A two-step move that prepares the listener before the actual ask.' },
     { h: 'Covert: stating the problem', html: '<i>Necesito que alguien revise lo que he escrito</i> works here too, exactly as with favors.' }
   ],
@@ -27205,7 +27204,7 @@ window.STRAND_LESSONS = [
     { es: 'disculpar', en: 'to forgive' }
   ],
   sections: [
-    { h: 'Siento/lamento + lo de + SN/infinitivo', html: 'Apologizes for a known, already-referenced topic: <i>Lamento lo del otro día.</i>' },
+    { h: 'Siento/lamento + lo de + noun or infinitive', html: 'Apologizes for a known, already-referenced topic: <i>Lamento lo del otro día.</i>' },
     { h: 'Siento/lamento + infinitivo compuesto', html: 'For your OWN finished action: <i>Lamento mucho haber perdido el control.</i>' },
     { h: 'Siento/lamento + que + subjuntivo', html: 'For a situation involving someone else or a state of affairs: <i>Siento muchísimo que no vengas.</i>' },
     { h: 'Le ruego que me disculpe', html: 'The most formal frame, common in written apologies: <i>Les ruego que me disculpen; es que he estado muy ocupado.</i>' }
@@ -27294,7 +27293,7 @@ window.STRAND_LESSONS = [
     { es: 'sinceramente', en: 'sincerely' }
   ],
   sections: [
-    { h: 'Gracias por + SN/infinitivo compuesto', html: 'Names specifically what you are grateful for (the simple infinitive, <i>gracias por venir</i>, is just as correct): <i>Muchísimas gracias por haber venido tan rápido.</i>' },
+    { h: 'Gracias por + noun or compound infinitive', html: 'Names specifically what you are grateful for (the simple infinitive, <i>gracias por venir</i>, is just as correct): <i>Muchísimas gracias por haber venido tan rápido.</i>' },
     { h: 'Te lo agradezco sinceramente/muchísimo', html: 'A direct, sincere statement of gratitude, works well in both speech and writing.' },
     { h: 'No sé cómo agradecértelo: gratitude beyond words', html: 'A hyperbolic move: claims the gratitude is too large for ordinary thanks to capture.' }
   ],
@@ -27510,7 +27509,7 @@ window.STRAND_LESSONS = [
   title: 'Preguntar por el estado general: ¿cómo va lo de...?',
   summary: '"¿Cómo va lo de...?" asks specifically about the progress of a known, ongoing situation (a new job, a project), distinct from the more generic "¿qué tal todo?", which asks about everything at once with no particular focus.',
   sections: [
-    { h: '¿Cómo va + SN? / ¿Cómo va lo de...?', html: 'Asks about the progress of something specific: <i>¿Cómo va lo del nuevo trabajo?</i>' },
+    { h: '¿Cómo va + noun? / ¿Cómo va lo de...?', html: 'Asks about the progress of something specific: <i>¿Cómo va lo del nuevo trabajo?</i>' },
     { h: '¿Qué tal todo?: the generic version', html: 'Asks about everything at once, with no particular focus.' },
     { h: 'Replying, then pivoting to a new topic', html: '<i>Bien, gracias, todo bien. Por cierto, ¿sabes...?</i>: a common conversational move that answers briefly, then launches something new.' }
   ],
@@ -27682,7 +27681,7 @@ window.STRAND_LESSONS = [
   summary: '"Hay que tener en cuenta que" flags a fact as something the listener must factor into their reasoning, distinct from the plainer focusing adverbs (especialmente, concretamente), which simply zoom in on one part of a bigger statement.',
   sections: [
     { h: 'Focusing adverbs', html: '<i>Especialmente, particularmente, concretamente, precisamente</i> zoom in on one part of a larger statement.' },
-    { h: 'Hay que tener en cuenta + SN/O.', html: 'Flags a fact as something that MUST factor into the listener\'s reasoning, not just an aside: <i>Hay que tener en cuenta las limitaciones de nuestro presupuesto.</i>' }
+    { h: 'Hay que tener en cuenta + noun or clause', html: 'Flags a fact as something that MUST factor into the listener\'s reasoning, not just an aside: <i>Hay que tener en cuenta las limitaciones de nuestro presupuesto.</i>' }
   ],
   exponents: [
     { es: 'Yo iré, especialmente, el lunes.', en: "I'll go, especially on Monday.", register: 'neutral' },
@@ -27929,7 +27928,7 @@ window.STRAND_LESSONS = [
  * completes B2 · discourse (13/13)
  * ========================================================================== */
 {
-  id: 'dc-mantenimiento-referente-b2', canDo: 'keep the referent with ellipsis, synonyms and hypernyms', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
+  id: 'dc-mantenimiento-referente-b2', canDo: 'keep track of who or what you mean without repeating the noun', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
   pcic: ['tacticas_pragmaticas:B2:8', 'tacticas_pragmaticas:B2:9', 'tacticas_pragmaticas:B2:10', 'tacticas_pragmaticas:B2:11',
          'tacticas_pragmaticas:B2:12', 'tacticas_pragmaticas:B2:13', 'tacticas_pragmaticas:B2:14', 'tacticas_pragmaticas:B2:15',
          'tacticas_pragmaticas:B2:16', 'tacticas_pragmaticas:B2:17'],
@@ -27947,7 +27946,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Elipsis del núcleo nominal', html: '<i>¿Has visto mis llaves? Las de casa.</i> omits the noun entirely, leaving only the prepositional complement to identify it; a partitive works the same way, <i>tres de los cuatro firmantes</i> can shrink to just <i>tres</i>.' },
-    { h: 'El artículo indefinido anafórico', html: '<i>Isidro nos contó todos los detalles. No lo esperábamos de un hombre tan discreto.</i>: "un hombre" already refers back to Isidro; the indefinite article works anaphorically here only because a restrictive modifier (<i>tan discreto</i>) licenses it.' },
+    { h: 'El artículo indefinido anafórico', html: '<i>Isidro nos contó todos los detalles. No lo esperábamos de un hombre tan discreto.</i>: "un hombre" already refers back to Isidro; the indefinite article can look back here only because <i>tan discreto</i> makes it possible.' },
     { h: 'Sinónimos e hiperónimos', html: '<i>El presidente entregó la copa... El premio era de plata</i> substitutes a synonym; <i>Juan llevó su perro al veterinario. El animal tenía una pata rota</i> substitutes a broader hyperonym (<i>animal</i> for <i>perro</i>) instead of repeating it.' }
   ],
   exponents: [
@@ -28000,7 +27999,7 @@ window.STRAND_LESSONS = [
     { h: 'Contraargumentativos: tres matices distintos', html: '<i>A pesar de</i> concedes an obstacle and continues regardless; <i>mientras que</i> simply contrasts two elements without conceding anything; <i>de todos modos</i> qualifies the first part of an argument, not quite conceding, not quite contrasting.' },
     { h: 'Ordenadores: inicio, continuidad, cierre', html: '<i>Para empezar</i> (inicio), <i>por su parte</i> (continuidad), <i>para finalizar, en suma</i> (cierre) structure a whole argument into stages.' },
     { h: 'Reformuladores: cada uno hace un trabajo distinto', html: '<i>En otras palabras</i> (explicativo, aclara) vs <i>resumiendo</i> (recapitulativo, condensa) vs <i>mejor dicho</i> (rectificativo, corrige) vs <i>por cierto</i> (digresor, se desvía) vs <i>en cualquier caso</i> (distanciamiento, resta relevancia a lo anterior).' },
-    { h: 'Operadores: focalizador, concreción, refuerzo', html: '<i>Respecto a...</i> (focalizador) vs <i>en especial</i> (concreción) vs <i>por supuesto</i> (refuerzo argumentativo) each narrow or reinforce a different part of the argument.' }
+    { h: 'Para destacar, concretar o reforzar', html: '<i>Respecto a...</i> (enfoque) vs <i>en especial</i> (concreción) vs <i>por supuesto</i> (refuerzo argumentativo) each narrow or reinforce a different part of the argument.' }
   ],
   exponents: [
     { es: 'No tenemos ni pan ni leche.', en: "We don't have bread or milk.", register: 'coloquial', note: 'aditivo: ni...ni' },
@@ -28049,7 +28048,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Pronombre sujeto explícito: énfasis en el yo/tú', html: '<i>¡Si yo no fui!, ¡fue él!</i>: the overt "yo" is not grammatically required; it maximizes the speaker\'s role, especially when denying blame. <i>Tú hazme caso</i> similarly emphasizes the addressee\'s part in the action.' },
     { h: '"Se" mitigador de responsabilidad', html: '<i>Se me perdió tu dinero</i> reframes losing the money as something that happened TO the speaker, not something the speaker did, compare the blunt <i>Perdí tu dinero</i>, which assigns direct agency.' },
-    { h: 'Dativo posesivo y adverbios combinados', html: '<i>¿Te tiendo la cama?</i> personalizes whose bed without a possessive. <i>Allí encima</i> combines two deictic adverbs to pinpoint a location more precisely than either alone.' },
+    { h: 'Dativo posesivo y adverbios combinados', html: '<i>¿Te tiendo la cama?</i> personalizes whose bed without a possessive. <i>Allí encima</i> combines two place adverbs to pinpoint a location more precisely than either alone.' },
     { h: 'Demostrativo + relativo para terceros no próximos', html: '<i>Aquellos que no hagan el examen en junio deberán presentarse en septiembre</i> uses "aquellos" to point at unspecified people, not physically distant ones.' }
   ],
   exponents: [
@@ -28062,7 +28061,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'El pronombre sujeto explícito (<i>yo, tú</i>) no es obligatorio en español: cuando aparece sin necesidad gramatical, suele añadir énfasis, contraste o claridad.',
     '<i>Se me perdió</i> no es un simple sinónimo elegante de <i>lo perdí</i>: mitiga la responsabilidad del hablante, presentando el hecho como algo que sucedió, no como algo que él hizo.',
-    'El "aquel" deíctico con relativo en subjuntivo señala personas no identificadas, no necesariamente lejanas en el espacio: no confundir con su uso puramente espacial.'
+    '"Aquel" con relativo en subjuntivo señala personas no identificadas, no necesariamente lejanas en el espacio: no confundir con su uso puramente espacial.'
   ],
   examples: [
     { es: 'Se me rompió el jarrón sin querer.', en: "The vase broke on me, I didn't mean to." },
@@ -28080,7 +28079,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-rematizacion-tematizacion-b2', deeper: ['dc-rematizacion-tematizacion-b1'], canDo: 'move the weight of a sentence with clefts and lo de', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
+  id: 'dc-rematizacion-tematizacion-b2', deeper: ['dc-rematizacion-tematizacion-b1'], canDo: 'move the weight of a sentence with es… lo que and lo de', strand: 'discourse', cefr: 'B2', level: 6, theme: null,
   pcic: ['tacticas_pragmaticas:B2:78', 'tacticas_pragmaticas:B2:79', 'tacticas_pragmaticas:B2:80', 'tacticas_pragmaticas:B2:81',
          'tacticas_pragmaticas:B2:82', 'tacticas_pragmaticas:B2:83', 'tacticas_pragmaticas:B2:84', 'tacticas_pragmaticas:B2:85',
          'tacticas_pragmaticas:B2:86', 'tacticas_pragmaticas:B2:87', 'tacticas_pragmaticas:B2:88', 'tacticas_pragmaticas:B2:89',
@@ -28149,7 +28148,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Omitir el verbo anunciador', html: '<i>¿Qué dijo?<br>Que no.</i> repeats what was said with a bare "que" + the quote, no introductory verb.' },
     { h: 'Reproducir preguntas: si / interrogativo + que', html: '<i>Le preguntó si le había gustado el regalo</i> (total) vs <i>Le preguntó cuándo llegaría su padre</i> (parcial). With <i>decir</i>, "si" is obligatory to signal a question: <i>María dice que si puede ayudarte</i> (a question) vs <i>María dice que puede ayudarte</i> (a statement), the same words mean different things with and without "si".' },
-    { h: 'Correlación de marcas: tiempo verbal y deixis', html: '<i>Dijo: «Iré mañana»</i> becomes <i>Dijo que iría</i> (neutral shift, tense moved back) or <i>Dijo que irá</i> (still valid now, no shift). Deictics shift too: yo→él, aquí/ahí→allí, este/ese→aquel, mañana→al día siguiente.' },
+    { h: 'Qué cambia: tiempo verbal, persona y lugar', html: '<i>Dijo: «Iré mañana»</i> becomes <i>Dijo que iría</i> (neutral shift, tense moved back) or <i>Dijo que irá</i> (still valid now, no shift). Deictics shift too: yo→él, aquí/ahí→allí, este/ese→aquel, mañana→al día siguiente.' },
     { h: 'Citas encubiertas: sin verbo anunciador', html: '<i>Parece que ya han terminado</i> or <i>Ya han terminado, según dicen</i> attribute information to others without naming who, and without a main verb of saying: they sidestep responsibility for what is claimed.' }
   ],
   exponents: [
@@ -28161,7 +28160,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Con el verbo <i>decir</i>, la presencia o ausencia de "si" cambia el significado entero: "dice que puede ayudarte" es una afirmación; "dice que si puede ayudarte" es una pregunta transmitida.',
-    'Al reproducir una cita hay que revisar TRES sistemas a la vez (tiempo verbal, persona y deixis de lugar/tiempo): no basta con cambiar solo el verbo.',
+    'Al reproducir una cita hay que revisar TRES sistemas a la vez (tiempo verbal, persona y palabras de lugar y tiempo): no basta con cambiar solo el verbo.',
     'Las citas encubiertas (<i>parece que, según dicen</i>) existen precisamente para no asumir responsabilidad sobre la fuente: usarlas cuando sí conoces la fuente puede sonar evasivo.'
   ],
   examples: [
@@ -28173,7 +28172,7 @@ window.STRAND_LESSONS = [
     { id: 'p:citaB2:si', kind: 'mcq', q: '"María dice que puede ayudarte" vs "María dice que si puede ayudarte": ¿qué cambia?',
       options: ['Nada, son iguales', 'La segunda transmite una pregunta, no una afirmación', 'La primera es más formal'], answer: 1 },
     { id: 'p:citaB2:sistemas', kind: 'mcq', q: 'Al reproducir una cita, ¿cuántos sistemas hay que revisar a la vez?',
-      options: ['Uno: solo el verbo', 'Tres: tiempo verbal, persona y deixis de lugar/tiempo', 'Ninguno'], answer: 1 },
+      options: ['Uno: solo el verbo', 'Tres: tiempo verbal, persona y palabras de lugar y tiempo', 'Ninguno'], answer: 1 },
     { id: 'p:citaB2:cloze', kind: 'cloze', text: 'Dijo: «Mañana me voy». > Dijo que ___ día siguiente se iba. (al)', accept: ['al'] },
     { id: 'p:citaB2:recall', kind: 'recall', front: '¿Qué logra una cita encubierta como "parece que" o "según dicen"?', back: 'atribuir la información a otros sin nombrar la fuente ni asumir responsabilidad' }
   ]
@@ -28340,7 +28339,7 @@ window.STRAND_LESSONS = [
     { es: '¡Que te calles!', en: 'Will you be quiet!' }
   ],
   sections: [
-    { h: 'Prefijos superlativos y repetición del mismo adjetivo', html: '<i>super-, archi-, ultra-, extra-</i> attach directly to the adjective: <i>superguapo, extrafino</i>. Immediately repeating the same adjective does the same job with no morphology at all: <i>Es listo listo</i>; <i>En este bar ponen café café</i> (the real thing, not the cheap version).' },
+    { h: 'Prefijos superlativos y repetición del mismo adjetivo', html: '<i>super-, archi-, ultra-, extra-</i> attach directly to the adjective: <i>superguapo, extrafino</i>. Immediately repeating the same adjective does the same job with no change of form: <i>Es listo listo</i>; <i>En este bar ponen café café</i> (the real thing, not the cheap version).' },
     { h: 'Verbos performativos de refuerzo', html: '<i>Te aseguro que, te juro que, está claro que</i> reinforce a claim by appealing to the speaker\'s own word as the guarantee: they don\'t describe a fact, they certify it.' },
     { h: 'El "que" modalizador de recriminación', html: '<i>¡Que te calles!</i> puts "que" before an order already given, raising the level of reproach, distinct from a plain imperative.' },
     { h: 'Alargamiento fónico y pronunciación silabeada', html: '<i>Estaba bueníiisimo</i> stretches the stressed vowel to intensify a value judgment; <i>YO-NO-LO-TEN-GO</i>, said syllable by syllable, intensifies a denial already stated before.' },
@@ -28392,7 +28391,7 @@ window.STRAND_LESSONS = [
     { es: 'pesado', en: 'tedious, heavy going' }
   ],
   sections: [
-    { h: 'Marcadores discursivos focalizadores', html: '<i>incluso</i> (incluyente) adds an extreme case within what was expected: <i>Es un hotel impresionante, incluso tiene televisor en el baño</i>. <i>Especialmente/particularmente</i> single out without excluding; <i>justamente/precisamente</i> reinforce, signaling something fits exactly.' },
+    { h: 'Marcadores para destacar', html: '<i>incluso</i> (incluyente) adds an extreme case within what was expected: <i>Es un hotel impresionante, incluso tiene televisor en el baño</i>. <i>Especialmente/particularmente</i> single out without excluding; <i>justamente/precisamente</i> reinforce, signaling something fits exactly.' },
     { h: '"Algo" como minimizador', html: '<i>Es algo pesado</i> plays the quality down to "somewhat". It is close to <i>un poco</i>, a little more formal.' },
     { h: 'Reduplicación del pronombre con anticipación del objeto directo', html: '<i>La carta se la di a María</i> fronts the object (<i>la carta</i>) AND doubles it with a pronoun (<i>la</i>) before the verb: the object is the known topic, so the focus falls on what comes last, <i>a María</i>.' },
     { h: 'Interrogativas de eco y exclamativas con "cuánto"', html: '<i>¿Que viste a quién?</i> repeats the statement, substituting the element to be confirmed. <i>¡Cuántos amigos tiene!</i> converts a statement (tiene muchos amigos) into an exclamation focused on the quantity.' }
@@ -28610,7 +28609,7 @@ window.STRAND_LESSONS = [
     { es: 'confirmar', en: 'to confirm' }
   ],
   sections: [
-    { h: 'Una cadena más larga de preguntas y respuestas', html: 'A B1 call typically compares one pair of options; a B2 call chains several: schedule, then price, then differences between options, then a personal preference, then a follow-up about payment, each answer opening a new question rather than closing the exchange.' },
+    { h: 'Una cadena más larga de preguntas y respuestas', html: 'A simple call compares one pair of options; a longer call chains several: schedule, then price, then differences between options, then a personal preference, then a follow-up about payment, each answer opening a new question rather than closing the exchange.' },
     { h: 'Registro "usted" sostenido de principio a fin', html: 'A transactional call at this level keeps a consistently formal register throughout (<i>dígame, ¿usted cuál me recomienda?, es usted muy amable</i>), never sliding into a more casual tone even as the exchange gets longer and friendlier.' },
     { h: 'Un giro final, después de cerrar el asunto principal', html: 'Even after the main booking is settled and thanks exchanged, a genuinely transactional call often reopens with one more practical question (<i>Perdone, ¿puedo pagar el tiquete con tarjeta?</i>) before the real goodbye.' }
   ],
@@ -28636,7 +28635,7 @@ window.STRAND_LESSONS = [
     { es: 'Perdone, una cosa más: ¿puedo pagar con tarjeta?', en: 'Sorry, one more thing: can I pay by card?' }
   ],
   probes: [
-    { id: 'p:llamadatransb2:cadena', kind: 'mcq', q: '¿Qué distingue la cadena de preguntas de una llamada B2 frente a una B1 más simple?',
+    { id: 'p:llamadatransb2:cadena', kind: 'mcq', q: '¿Qué distingue la cadena de preguntas de una llamada larga frente a una más simple?',
       options: ['Es más corta', 'Cada respuesta abre una nueva pregunta, en una cadena más larga', 'No hay preguntas'], answer: 1 },
     { id: 'p:llamadatransb2:registro', kind: 'mcq', q: '¿Qué registro se mantiene de principio a fin en esta llamada?',
       options: ['Coloquial con tú', 'Formal con usted', 'Cambia constantemente'], answer: 1 },
@@ -28663,21 +28662,21 @@ window.STRAND_LESSONS = [
     { es: 'comprensión / producción', en: 'understanding / producing' }
   ],
   sections: [
-    { h: 'Solo recepción: lo denso y lo especializado', html: 'Documentales de televisión, discursos y conferencias sobre temas abstractos y entrevistas periodísticas quedan en (R): se espera que extraigas la idea, no que produzcas nada tan denso tú mismo.' },
-    { h: 'Producción de alto riesgo: la entrevista de trabajo', html: 'Por primera vez aparece una producción exigente y personal: la entrevista de trabajo como entrevistado (P). Debes sostener un intercambio formal e improvisado sobre ti mismo.' },
-    { h: 'Recepción y producción a la vez', html: 'Los debates públicos, las conversaciones telefónicas de extensión media y las conversaciones transaccionales cara a cara (mantenimiento de bienes, alquiler, reclamaciones) son (R)(P): debes seguirlas Y ser capaz de participar tú mismo.' }
+    { h: 'Solo recepción: lo denso y lo especializado', html: 'Documentales de televisión, discursos y conferencias sobre temas abstractos y entrevistas periodísticas quedan para entender: se espera que extraigas la idea, no que produzcas nada tan denso tú mismo.' },
+    { h: 'Producción de alto riesgo: la entrevista de trabajo', html: 'Por primera vez aparece una producción exigente y personal: la entrevista de trabajo como entrevistado. Debes sostener un intercambio formal e improvisado sobre ti mismo.' },
+    { h: 'Recepción y producción a la vez', html: 'Los debates públicos, las conversaciones telefónicas de extensión media y las conversaciones transaccionales cara a cara (mantenimiento de bienes, alquiler, reclamaciones) son para ambas cosas: debes seguirlas Y ser capaz de participar tú mismo.' }
   ],
   moves: [
-    { h: 'Clasificar antes de practicar', html: 'Antes de preparar un género, decide: ¿es (R) (me basta con entender) o (P) (tengo que poder producirlo yo)? Un documental es (R): no te compares con su ritmo. Una entrevista de trabajo es (P): tienes que poder sostenerla.' },
-    { h: 'Dar más peso a lo que exige producción real', html: 'Los géneros marcados (R)(P) (conversaciones transaccionales, debates, llamadas de extensión media) merecen más tiempo de práctica activa que los puramente receptivos.' }
+    { h: 'Clasificar antes de practicar', html: 'Antes de preparar un género, decide: ¿me basta con entenderlo o tengo que poder producirlo yo? Un documental es para entender: no te compares con su ritmo. Una entrevista de trabajo es para producir: tienes que poder sostenerla.' },
+    { h: 'Dar más peso a lo que exige producción real', html: 'Los géneros que pertenecen a los dos grupos (conversaciones transaccionales, debates, llamadas de extensión media) merecen más tiempo de práctica activa que los puramente receptivos.' }
   ],
   model: {
     title: 'Fragmento de una entrevista de trabajo (P)',
     text: 'Cuéntenos brevemente su experiencia en este campo.\nLlevo cinco años trabajando en atención al cliente, los últimos dos como responsable de un pequeño equipo.\n¿Y por qué le interesa este puesto en concreto?\nPorque combina justo lo que más me gusta: el trato directo con la gente y la posibilidad de organizar procesos, que es donde creo que puedo aportar más.\n¿Tiene alguna pregunta para nosotros?\nSí, ¿cómo es un día normal de trabajo en este equipo?'
   },
   checklist: [
-    '¿Sabes si el género que practicas es (R), (P) o ambos, antes de empezar?',
-    '¿Dedicas más tiempo a los géneros (R)(P), que exigen producción real?',
+    '¿Sabes si el género que practicas es para entender, para producir o ambos, antes de empezar?',
+    '¿Dedicas más tiempo a los géneros que exigen producción real?',
     'En una entrevista de trabajo, ¿respondes con datos concretos, no solo generalidades?'
   ],
   examples: [
@@ -28686,10 +28685,10 @@ window.STRAND_LESSONS = [
     { es: 'El debate se centró en si debía subir el precio del transporte público.', en: 'The debate focused on whether public transport prices should rise.' }
   ],
   probes: [
-    { id: 'p:generalesoralesB2:entrevista', kind: 'mcq', q: '¿Es la entrevista de trabajo como entrevistado (R) o (P)?',
-      options: ['(R), solo comprensión', '(P), producción real y personal', 'Ninguna de las dos'], answer: 1 },
+    { id: 'p:generalesoralesB2:entrevista', kind: 'mcq', q: 'La entrevista de trabajo, cuando el entrevistado eres tú, ¿es para entender o para producir?',
+      options: ['Solo comprensión', 'Producción real y personal', 'Ninguna de las dos'], answer: 1 },
     { id: 'p:generalesoralesB2:documental', kind: 'mcq', q: 'Un documental de televisión es:',
-      options: ['(R), solo recepción', '(P), hay que producir uno igual', '(R)(P) por igual'], answer: 0 },
+      options: ['Solo comprensión', 'Hay que producir uno igual', 'Las dos cosas por igual'], answer: 0 },
     { id: 'p:generalesoralesB2:cloze', kind: 'cloze', text: 'Llevo cinco años ___ en atención al cliente. (trabajar)', accept: ['trabajando'] },
     { id: 'p:generalesoralesB2:recall', kind: 'recall', front: '¿Qué género nuevo en B2 exige producción de alto riesgo y personal?', back: 'la entrevista de trabajo como entrevistado' }
   ]
@@ -28712,9 +28711,9 @@ window.STRAND_LESSONS = [
     { es: 'el artículo', en: 'the article' }
   ],
   sections: [
-    { h: 'Tomar postura en público, por escrito', html: 'Las cartas al director y los artículos de opinión (R)(P para las cartas) exponen un punto de vista personal sobre un tema de actualidad, destinado a lectores desconocidos, no a un destinatario concreto.' },
-    { h: 'El informe breve: la primera producción profesional', html: 'Un informe breve de carácter expositivo o argumentativo (ventajas y desventajas de una opción, razones a favor o en contra) es (P): la primera vez que se pide producir un texto genuinamente profesional, no personal.' },
-    { h: 'Referencia, no producción: diccionarios y guías', html: 'Diccionarios monolingües y guías de viaje quedan en (R): se consultan para resolver una duda concreta, no se toman como modelo de producción propia.' }
+    { h: 'Tomar postura en público, por escrito', html: 'Las cartas al director y los artículos de opinión exponen un punto de vista personal sobre un tema de actualidad, destinado a lectores desconocidos, no a un destinatario concreto.' },
+    { h: 'El informe breve: la primera producción profesional', html: 'Un informe breve de carácter expositivo o argumentativo (ventajas y desventajas de una opción, razones a favor o en contra) es para producir: la primera vez que se pide producir un texto genuinamente profesional, no personal.' },
+    { h: 'Referencia, no producción: diccionarios y guías', html: 'Diccionarios monolingües y guías de viaje quedan para leer: se consultan para resolver una duda concreta, no se toman como modelo de producción propia.' }
   ],
   moves: [
     { h: 'Identificar el destinatario', html: 'Una carta al director se dirige a lectores desconocidos y debe defenderse sola, sin el contexto compartido de una carta personal.' },
@@ -28738,14 +28737,14 @@ window.STRAND_LESSONS = [
     { id: 'p:generalesescritosB2:informe', kind: 'mcq', q: 'Un informe breve expositivo-argumentativo debe:',
       options: ['solo describir, sin evaluar', 'pesar ventajas y desventajas antes de concluir', 'evitar cualquier conclusión'], answer: 1 },
     { id: 'p:generalesescritosB2:diccionario', kind: 'mcq', q: 'Un diccionario monolingüe es un género de:',
-      options: ['producción (P)', 'recepción (R), solo consulta', 'ambos por igual'], answer: 1 },
+      options: ['producción', 'recepción, solo consulta', 'ambos por igual'], answer: 1 },
     { id: 'p:generalesescritosB2:cloze', kind: 'cloze', text: 'Le ___ en relación con su reciente carta. (escribir)', accept: ['escribo'] },
     { id: 'p:generalesescritosB2:recall', kind: 'recall', front: '¿A quién se dirige una carta al director, a diferencia de una carta personal?', back: 'a lectores desconocidos, no a un destinatario concreto' }
   ]
 },
 
 {
-  id: 'gn-descriptiva-personas-b2', canDo: 'describe a person with anchoring and aspectualisation', strand: 'genre', cefr: 'B2', level: 6, theme: null,
+  id: 'gn-descriptiva-personas-b2', canDo: 'describe a person by presenting them and then going into detail', strand: 'genre', cefr: 'B2', level: 6, theme: null,
   pcic: ['generos_discursivos:B2:748', 'generos_discursivos:B2:749', 'generos_discursivos:B2:750', 'generos_discursivos:B2:751',
          'generos_discursivos:B2:752', 'generos_discursivos:B2:753', 'generos_discursivos:B2:754', 'generos_discursivos:B2:755',
          'generos_discursivos:B2:756', 'generos_discursivos:B2:757'],
@@ -28761,7 +28760,7 @@ window.STRAND_LESSONS = [
     { es: 'acabar de', en: 'to have just' }
   ],
   sections: [
-    { h: 'El proceso prototípico: tres pasos', html: 'Anclaje fija de quién se habla (<i>Ángel es un chico celoso y posesivo</i>); aspectualización detalla rasgos concretos (<i>aparece con un pijama que le queda flojo...</i>); puesta en relación compara o evalúa (<i>Es como tener un vigilante fantasma</i>).' },
+    { h: 'El proceso prototípico: tres pasos', html: 'Anclaje fija de quién se habla (<i>Ángel es un chico celoso y posesivo</i>); los detalles dan rasgos concretos (<i>aparece con un pijama que le queda flojo...</i>); puesta en relación compara o evalúa (<i>Es como tener un vigilante fantasma</i>).' },
     { h: 'Objetivo vs. subjetivo: el mismo proceso, dos voces', html: 'El mismo proceso de tres pasos puede hacerse desde un punto de vista objetivo (describe sin juzgar) o subjetivo, con comparaciones que revelan una actitud: <i>Está delgada como un esqueleto... Parece un palo.</i>' },
     { h: 'Insertar la descripción en una narración', html: 'Una descripción de personas rara vez existe sola: se inserta dentro de una narración (<i>Ayer me encontré con Eva, que...</i>) o, en textos formales, dentro de una exposición sobre un tema general.' }
   ],
@@ -28775,7 +28774,7 @@ window.STRAND_LESSONS = [
   },
   checklist: [
     '¿Ancla primero quién es la persona, antes de dar detalles?',
-    '¿Incluye rasgos concretos (aspectualización), no solo una valoración genérica?',
+    '¿Incluye rasgos concretos (los detalles), no solo una valoración genérica?',
     '¿Cierra con una puesta en relación: una comparación o un efecto?',
     '¿Es consistente el punto de vista, objetivo o subjetivo, durante todo el fragmento?'
   ],
@@ -28811,7 +28810,7 @@ window.STRAND_LESSONS = [
     { es: 'el aspecto', en: 'the appearance' }
   ],
   sections: [
-    { h: 'El proceso, aplicado a un objeto', html: 'Anclaje fija qué es (<i>El tomate es un alimento característico de las zonas cálidas...</i>); aspectualización detalla su composición (<i>compuesto por la piel, la pulpa y las semillas</i>); puesta en relación compara variedades (<i>puede ser redondo... o alargado...</i>).' },
+    { h: 'El proceso, aplicado a un objeto', html: 'Anclaje fija qué es (<i>El tomate es un alimento característico de las zonas cálidas...</i>); los detalles dan su composición (<i>compuesto por la piel, la pulpa y las semillas</i>); puesta en relación compara variedades (<i>puede ser redondo... o alargado...</i>).' },
     { h: 'Subjetivo: el objeto como protagonista de una anécdota', html: 'Una descripción subjetiva puede anclar el objeto en una situación personal (<i>Hay un plato característico del verano: la ensalada... el tomate es fundamental</i>) y desembocar en una narración real.' },
     { h: 'Secuencia expositiva insertada: solo en lo formal', html: 'Un texto formal puede insertar un dato expositivo puro (origen, etimología) que una descripción subjetiva normalmente omite: <i>El tomate es una planta nativa de la zona de los Andes... su nombre viene del náhuatl «tomatl»</i>.' }
   ],
@@ -28861,7 +28860,7 @@ window.STRAND_LESSONS = [
     { es: 'la choza', en: 'the shack' }
   ],
   sections: [
-    { h: 'El proceso, room by room', html: 'Anclaje da la impresión general (<i>La casa de mi familia resulta muy acogedora</i>); aspectualización recorre las partes (<i>se compone de dos pisos y un sótano...</i>); puesta en relación compara con otro lugar (<i>en comparación con mi casa, parece una choza</i>).' },
+    { h: 'El proceso, room by room', html: 'Anclaje da la impresión general (<i>La casa de mi familia resulta muy acogedora</i>); los detalles recorren las partes (<i>se compone de dos pisos y un sótano...</i>); puesta en relación compara con otro lugar (<i>en comparación con mi casa, parece una choza</i>).' },
     { h: 'Subjetivo: el lugar como escenario de un recuerdo', html: 'Anclado en la infancia (<i>Recuerdo aquella casa como un lugar mágico</i>), el recorrido puede detenerse en un solo rincón cargado de significado (el desván, no toda la casa) y desembocar en una anécdota real.' },
     { h: 'La secuencia narrativa insertada', html: 'Una descripción subjetiva de un lugar querido casi siempre termina insertando una pequeña historia ocurrida allí, como prueba de por qué ese lugar importa.' }
   ],
@@ -29016,8 +29015,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Cuestión polémica, tesis, regla general', html: 'The argument opens by naming a live controversy (<i>Se ha dicho que la formación musical no es una asignatura imprescindible...</i>), states a thesis (<i>La música es fundamental para el ser humano...</i>), then a general rule that supports it.' },
-    { h: 'Argumento con fuente citada', html: 'A B2 argument backs a claim with an actual cited source, reference included: <i>Un estudio del Departamento Federal de Educación de Estados Unidos muestra que... (FDI, 2000, p. 234)</i>.' },
-    { h: 'Contraargumentación: dar la vuelta a la objeción más obvia', html: 'Rather than ignore the opposing view, a B2 argument names it fairly (<i>no se puede afirmar que la carrera musical lleve al éxito rápido</i>) and then turns it: <i>Sin embargo, ¿quién podría negar que su música produce mayor placer?</i>' },
+    { h: 'Argumento con fuente citada', html: 'A good argument backs a claim with an actual cited source, reference included: <i>Un estudio del Departamento Federal de Educación de Estados Unidos muestra que... (FDI, 2000, p. 234)</i>.' },
+    { h: 'Contraargumentación: dar la vuelta a la objeción más obvia', html: 'Rather than ignore the opposing view, a good argument names it fairly (<i>no se puede afirmar que la carrera musical lleve al éxito rápido</i>) and then turns it: <i>Sin embargo, ¿quién podría negar que su música produce mayor placer?</i>' },
     { h: 'Reserva: concediendo un límite antes de concluir', html: 'A "reserva" admits the thesis is not unconditional (<i>aunque habría que convencer a la sociedad de que es útil</i>) before the final conclusion restates the claim\'s real-world stakes.' }
   ],
   moves: [
@@ -29040,7 +29039,7 @@ window.STRAND_LESSONS = [
     { es: 'Aunque habría que matizar esta conclusión, los datos apuntan claramente en esa dirección.', en: 'Although this conclusion needs some nuance, the data clearly point in that direction.' }
   ],
   probes: [
-    { id: 'p:argumentativaB2:fuente', kind: 'mcq', q: '¿Qué añade un argumento B2 que un argumento B1 simple no suele tener?',
+    { id: 'p:argumentativaB2:fuente', kind: 'mcq', q: '¿Qué añade un buen argumento que un argumento simple no suele tener?',
       options: ['Una opinión personal', 'Una fuente citada con referencia', 'Un ejemplo cualquiera'], answer: 1 },
     { id: 'p:argumentativaB2:reserva', kind: 'mcq', q: '¿Qué hace la "reserva" antes de la conclusión?',
       options: ['Refuerza la tesis sin matices', 'Concede honestamente un límite de la propia tesis', 'Introduce un tema nuevo'], answer: 1 },
@@ -29070,8 +29069,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Anáfora que reparte: estos... aquellos...', html: '<i>Vi jóvenes y ancianos. Estos parecían desvalidos y aquellos desilusionados.</i>: "estos" takes the nearer noun (ancianos) and "aquellos" the farther one (jóvenes), assigning one predicate to each without repeating either noun.' },
-    { h: 'Proformas globalizadoras: recoger todo un enunciado', html: '<i>Desempleo, delincuencia, drogas: todo ello inquieta a la sociedad</i> gathers three separate nouns into one neuter referent. Used cataphorically, the same move announces a claim before stating it: <i>Esto es lo que ocurre: el desempleo aumenta, la vivienda sube.</i>' },
-    { h: 'Elipsis catafórica en oraciones atributivas', html: '<i>El de Carmen es un buen coche</i> omits the noun ("coche") entirely, recoverable only from the attribute that follows, a construction with no B2 equivalent, since B2\'s ellipsis always needed the noun already mentioned nearby.' },
+    { h: 'Proformas globalizadoras: recoger todo un enunciado', html: '<i>Desempleo, delincuencia, drogas: todo ello inquieta a la sociedad</i> gathers three separate nouns into one neuter word. Used to point forward, the same move announces a claim before stating it: <i>Esto es lo que ocurre: el desempleo aumenta, la vivienda sube.</i>' },
+    { h: 'Elipsis catafórica en oraciones atributivas', html: '<i>El de Carmen es un buen coche</i> omits the noun ("coche") entirely, recoverable only from the attribute that follows; the noun need not have been mentioned before.' },
     { h: 'Sustitución léxica: valoración o conocimiento enciclopédico', html: '<i>Un devastador terremoto azotó El Salvador... La catástrofe causó miles de víctimas</i> substitutes an evaluative noun for the original one. <i>Cervantes nació en 1547... El insigne escritor...</i> substitutes an attribute drawn from shared world knowledge: it works only if the reader already knows who Cervantes was.' }
   ],
   exponents: [
@@ -29083,7 +29082,7 @@ window.STRAND_LESSONS = [
     { es: 'Cervantes nació en Alcalá de Henares. El insigne escritor marcó toda una época.', en: 'Cervantes was born in Alcalá de Henares. The illustrious writer defined an entire era.', register: 'escrito', note: 'sustitución basada en conocimiento enciclopédico compartido con el lector' }
   ],
   pitfalls: [
-    'Las proformas globalizadoras (<i>esto, eso, ello</i>) no sustituyen a un solo nombre: recogen todo un enunciado o una lista entera, y usarlas para un referente simple y único suena forzado.',
+    'Las palabras que resumen (<i>esto, eso, ello</i>) no sustituyen a un solo nombre: recogen todo un enunciado o una lista entera, y usarlas para una sola cosa suena forzado.',
     'La elipsis catafórica en oraciones atributivas (<i>el de Carmen</i>) exige que el atributo que sigue identifique sin ambigüedad qué se ha omitido; sin ese atributo, la frase queda incompleta.',
     'La sustitución por conocimiento enciclopédico (<i>el insigne escritor</i> por Cervantes) presupone que el lector comparte ese conocimiento: usada con un referente menos conocido, simplemente no se entiende.'
   ],
@@ -29095,7 +29094,7 @@ window.STRAND_LESSONS = [
   probes: [
     { id: 'p:mantrefC1:global', kind: 'mcq', q: '"Desempleo, delincuencia, drogas: todo ello inquieta." ¿A qué se refiere "ello"?', options: ['Solo a "drogas"', 'A los tres sustantivos anteriores juntos', 'A nada en concreto'], answer: 1 },
     { id: 'p:mantrefC1:elipsis', kind: 'mcq', q: '"El de Carmen es un buen coche." ¿Qué permite recuperar el sustantivo omitido?', options: ['El nombre "Carmen"', 'El atributo "buen coche" que sigue', 'El contexto de la conversación anterior'], answer: 1 },
-    { id: 'p:mantrefC1:cloze', kind: 'cloze', text: 'Desempleo, delincuencia, drogas: todo ___ inquieta a la sociedad. (proforma globalizadora)', accept: ['ello'] },
+    { id: 'p:mantrefC1:cloze', kind: 'cloze', text: 'Desempleo, delincuencia, drogas: todo ___ inquieta a la sociedad. (palabra que resume)', accept: ['ello'] },
     { id: 'p:mantrefC1:recall', kind: 'recall', front: '¿Qué presupone la sustitución por conocimiento enciclopédico ("el insigne escritor")?', back: 'que el lector ya sabe de quién se habla, sin que el texto lo repita' }
   ]
 },
@@ -29117,9 +29116,9 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'El pronombre que desambigua', html: 'En una construcción absoluta de infinitivo o gerundio, el sujeto suele omitirse, pero si se omitiera aquí, la frase sería ambigua: <i>Al llegar él, todos se callaron</i> deja claro que quien llega no es el propio hablante ni el oyente, algo que <i>al llegar, todos se callaron</i> no garantiza.' },
-    { h: 'El pronombre que enfatiza: reduplicación', html: '<i>Luis limpia el carro él</i> añade el pronombre tras el verbo, ya conjugado para "él", precisamente para subrayar que lo hace él mismo, sin ayuda, una estructura que no existe en B2 y que suena redundante si no se conoce su función enfática.' },
+    { h: 'El pronombre que enfatiza: reduplicación', html: '<i>Luis limpia el carro él</i> añade el pronombre tras el verbo, ya conjugado para "él", precisamente para subrayar que lo hace él mismo, sin ayuda, una estructura que suena redundante si no se conoce su función enfática.' },
     { h: 'El dativo de interés y el aspecto', html: '<i>Me comí un pollo</i> funciona; <i>*Me comí pollo</i> no. El dativo aquí no marca solo quién se beneficia: exige un objeto delimitado (un pollo entero, no la sustancia "pollo"), porque describe una acción completada de principio a fin, no un proceso genérico.' },
-    { h: 'El demostrativo despectivo, y la deixis textual', html: '<i>No quiero saber nada de ese; es una mala persona</i> usa "ese" para desdeñar a alguien, un uso típico con personas. La deixis textual, por su parte, señala partes del propio texto: <i>más abajo, hasta aquí, más adelante</i>, y fórmulas fijas como <i>el que suscribe, los abajo firmantes</i> se autoidentifican sin usar "yo" ni "nosotros".' }
+    { h: 'El demostrativo despectivo, y señalar dentro del texto', html: '<i>No quiero saber nada de ese; es una mala persona</i> usa "ese" para desdeñar a alguien, un uso típico con personas. Otras palabras señalan partes del propio texto: <i>más abajo, hasta aquí, más adelante</i>, y fórmulas fijas como <i>el que suscribe, los abajo firmantes</i> se autoidentifican sin usar "yo" ni "nosotros".' }
   ],
   exponents: [
     { es: 'Al llegar él, todos se callaron.', en: 'When he arrived, everyone fell silent.', register: 'neutral', note: 'pronombre sujeto en construcción absoluta, mecanismo desambiguador' },
@@ -29165,9 +29164,9 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Posposición del sujeto: tema-rema-tema', html: 'La misma información se puede organizar de dos formas: <i>Llamó Elena esta mañana</i> (rema-tema) o <i>Elena llamó esta mañana</i> (tema-rema). La primera responde implícitamente a "¿quién llamó?", la segunda a "¿qué hizo Elena?". En interrogativas indirectas con <i>qué</i> o <i>(a) quién</i> el sujeto se pospone casi siempre: <i>No sé a quién ha llamado Antonio</i>; con <i>por qué</i> puede ir delante: <i>no sé por qué Antonio llamó</i>.' },
     { h: '"Ni siquiera" y los marcadores excluyentes', html: '<i>Ni siquiera él vino</i> / <i>No vino ni siquiera él</i>: el marcador incluyente puede preceder o seguir al elemento que resalta. Los excluyentes (<i>sencillamente, simplemente, verdaderamente</i>) hacen lo contrario: <i>Vendrán simplemente Marta y Pepe</i> descarta a cualquier otro asistente posible.' },
-    { h: 'Estructuras ecuacionales condicionales', html: 'Una variante más elaborada que la ecuacional simple de B2 usa <i>si... fue</i>: <i>Juan compró un libro a María</i> se reescribe como <i>Si algo compró Juan a María fue un libro</i>, aislando el objeto como la única información nueva sin necesidad de "quien" ni "cuando".' },
-    { h: 'Anteposición SIN doblado: objetos indefinidos', html: '<i>Café no bebo</i>, <i>Discos tienen a montones</i>: a diferencia de la tematización de B2, que exigía doblar el pronombre con un objeto definido (<i>el libro lo compré</i>), un objeto indefinido o genérico antepuesto NO se dobla. Doblar aquí (<i>*café no lo bebo</i>, con ese valor genérico) suena forzado.' },
-    { h: 'Relativas topicalizadas, y el adjetivo aislado', html: '<i>Lo que le dijiste ayer a Vega estuvo genial</i> y <i>eso que dices es una tontería</i> convierten toda una proposición en el tema de la frase. Un adjetivo puede aislarse igual, al principio, como comentario topicalizado: <i>Orgullosa, respondió al interrogatorio</i>, distinto de la posición neutra <i>respondió orgullosa al interrogatorio</i>.' }
+    { h: 'Estructuras ecuacionales condicionales', html: 'Una variante más elaborada que <i>el que… fue</i> usa <i>si... fue</i>: <i>Juan compró un libro a María</i> se reescribe como <i>Si algo compró Juan a María fue un libro</i>, aislando el objeto como la única información nueva sin necesidad de "quien" ni "cuando".' },
+    { h: 'Anteposición SIN doblado: objetos indefinidos', html: '<i>Café no bebo</i>, <i>Discos tienen a montones</i>: al contrario que con un objeto definido (<i>el libro lo compré</i>), un objeto indefinido o genérico antepuesto NO se dobla. Doblar aquí (<i>*café no lo bebo</i>, con ese valor genérico) suena forzado.' },
+    { h: 'Relativas antepuestas, y el adjetivo aislado', html: '<i>Lo que le dijiste ayer a Vega estuvo genial</i> y <i>eso que dices es una tontería</i> convierten toda una proposición en el tema de la frase. Un adjetivo puede aislarse igual, al principio, como comentario: <i>Orgullosa, respondió al interrogatorio</i>, distinto de la posición neutra <i>respondió orgullosa al interrogatorio</i>.' }
   ],
   exponents: [
     { es: 'Llamó Elena esta mañana, no hace falta que te preocupes más.', en: 'Elena called this morning, you don\'t need to worry anymore.', register: 'neutral', note: 'posposición del sujeto: responde implícitamente a "¿quién llamó?"' },
@@ -29181,7 +29180,7 @@ window.STRAND_LESSONS = [
     { es: 'Orgullosa, respondió al interrogatorio sin dudar un segundo.', en: 'Proudly, she answered the questioning without hesitating for a second.', register: 'escrito', note: 'adjetivo topicalizado, aislado al principio de la frase' }
   ],
   pitfalls: [
-    'La anteposición sin doblado (<i>café no bebo</i>) solo funciona con objetos indefinidos o genéricos: con un objeto definido, el pronombre doblado sigue siendo obligatorio, como en B2 (<i>el café, no me lo bebo frío</i>).',
+    'La anteposición sin doblado (<i>café no bebo</i>) solo funciona con objetos indefinidos o genéricos: con un objeto definido, el pronombre doblado sigue siendo obligatorio (<i>el café, no me lo bebo frío</i>).',
     'La posposición del sujeto en interrogativas indirectas con <i>qué</i> o <i>quién</i> es casi obligatoria: <i>no sé a quién Antonio ha llamado</i> suena muy forzado fuera del Caribe. Con <i>por qué</i> es libre.',
     'La estructura ecuacional condicional (<i>si algo... fue...</i>) presupone que ya se sabe que Juan compró algo a María: no introduce esa información, solo aísla cuál fue el objeto exacto.'
   ],
@@ -29199,7 +29198,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'dc-valores-ilocutivos-c1', canDo: 'handle lo que hace una pregunta at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-valores-ilocutivos-c1', canDo: 'hear what a question is doing besides asking', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:103', 'tacticas_pragmaticas:C1:104', 'tacticas_pragmaticas:C1:105', 'tacticas_pragmaticas:C1:106',
          'tacticas_pragmaticas:C1:107', 'tacticas_pragmaticas:C1:108', 'tacticas_pragmaticas:C1:109', 'tacticas_pragmaticas:C1:110',
          'tacticas_pragmaticas:C1:111', 'tacticas_pragmaticas:C1:112', 'tacticas_pragmaticas:C1:113'],
@@ -29216,7 +29215,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Preguntas neutras: saludo, permiso, ofrecimiento', html: '<i>¿Cómo andamos?</i> no pregunta información: es un saludo con "nosotros" sociativo. <i>¿Molesto mucho si abro la ventana?</i> pide permiso; <i>¿Te echo una mano?</i> ofrece ayuda. Ninguna espera una respuesta literal a la pregunta gramatical.' },
     { h: 'La pregunta-crítica: la entonación la marca', html: '<i>¿Por qué te empeñas siempre en ser tan pesimista?</i>, dicha con tonema descendente, intensidad elevada y más velocidad de lo normal, deja de ser una pregunta genuina y se convierte en un reproche. El léxico (<i>empeñarse, siempre, tan</i>) ya lo insinúa; la voz lo confirma.' },
-    { h: 'Ecos recapitulativos: intensificar, no aclarar', html: 'A diferencia del eco de B2, que pedía aclarar algo no entendido, el eco recapitulativo de C1 repite una pregunta ya entendida perfectamente, como paso previo a una respuesta enfática:<br><i>¿Te gusta la comida china?<br>¿Que si me gusta? ¡Me encanta!</i><br>El eco también puede mostrar desacuerdo con una orden:<br><i>¡Vete!<br>¿Cómo que me vaya?</i>' },
+    { h: 'Ecos recapitulativos: intensificar, no aclarar', html: 'Un eco puede pedir que te aclaren algo no entendido; el eco recapitulativo repite una pregunta ya entendida perfectamente, como paso previo a una respuesta enfática:<br><i>¿Te gusta la comida china?<br>¿Que si me gusta? ¡Me encanta!</i><br>El eco también puede mostrar desacuerdo con una orden:<br><i>¡Vete!<br>¿Cómo que me vaya?</i>' },
     { h: 'Confirmativas rituales y anticipativas', html: 'En ciertos guiones sociales fijos, una pregunta retórica espera una respuesta ritual predecible:<br><i>¿No me receta nada, doctor?<br>Sí, claro, tome este jarabe.</i><br>Una interrogativa anticipativa, en cambio, adelanta y cuestiona el razonamiento implícito del oyente: tras <i>Has estado un poco duro con él</i>, la pregunta <i>¿Es que no te resulta simpático?</i> no pide información, propone una explicación y la pone en duda a la vez.' }
   ],
   exponents: [
@@ -29231,7 +29230,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'La pregunta-crítica no lleva marca gramatical propia: se reconoce sobre todo por la entonación descendente, la intensidad y la velocidad; leída en un texto, puede pasar por una pregunta neutra.',
-    'El eco recapitulativo de C1 no busca aclaración, al contrario que el eco de B2: repite algo ya entendido, precisamente para tomar impulso antes de una respuesta enfática o de un desacuerdo.',
+    'El eco recapitulativo no busca aclaración, al contrario que el eco simple: repite algo ya entendido, precisamente para tomar impulso antes de una respuesta enfática o de un desacuerdo.',
     'Las confirmativas rituales (<i>¿no me receta nada, doctor?</i>) solo funcionan dentro de guiones sociales muy fijos: fuera de ese contexto, sonarían como una queja genuina, no como un ritual esperado.'
   ],
   examples: [
@@ -29241,14 +29240,14 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:ilocutivosC1:critica', kind: 'mcq', q: '¿Qué marca que una pregunta como "¿por qué te empeñas en...?" sea una crítica y no información real?', options: ['Una palabra concreta en la frase', 'La entonación descendente, la intensidad y la velocidad', 'El uso del subjuntivo'], answer: 1 },
-    { id: 'p:ilocutivosC1:eco', kind: 'mcq', q: '¿Qué busca el eco recapitulativo de C1, a diferencia del eco de B2?', options: ['Aclarar algo que no se entendió', 'Intensificar una respuesta o mostrar desacuerdo con algo ya entendido', 'Pedir que se repita la pregunta'], answer: 1 },
+    { id: 'p:ilocutivosC1:eco', kind: 'mcq', q: '¿Qué busca el eco recapitulativo, a diferencia del eco simple?', options: ['Aclarar algo que no se entendió', 'Intensificar una respuesta o mostrar desacuerdo con algo ya entendido', 'Pedir que se repita la pregunta'], answer: 1 },
     { id: 'p:ilocutivosC1:cloze', kind: 'cloze', text: '¡Vete!\n¿___ que me vaya? (eco de desacuerdo)', accept: ['Cómo', 'cómo'] },
     { id: 'p:ilocutivosC1:recall', kind: 'recall', front: '¿Qué hace una interrogativa anticipativa como "¿es que no te resulta simpático?"?', back: 'propone una explicación del comportamiento del oyente y la cuestiona a la vez' }
   ]
 },
 
 {
-  id: 'dc-negacion-c1', canDo: 'handle negación at C1', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
+  id: 'dc-negacion-c1', canDo: 'use no and the other negatives for emphasis and to concede a point', strand: 'discourse', cefr: 'C1', level: 9, theme: null,
   pcic: ['tacticas_pragmaticas:C1:125', 'tacticas_pragmaticas:C1:126', 'tacticas_pragmaticas:C1:127', 'tacticas_pragmaticas:C1:129',
          'tacticas_pragmaticas:C1:130', 'tacticas_pragmaticas:C1:131', 'tacticas_pragmaticas:C1:132', 'tacticas_pragmaticas:C1:134',
          'tacticas_pragmaticas:C1:135', 'tacticas_pragmaticas:C1:136', 'tacticas_pragmaticas:C1:137'],
@@ -29264,7 +29263,7 @@ window.STRAND_LESSONS = [
     { es: 'ni hablar', en: 'out of the question' }
   ],
   sections: [
-    { h: 'Negación velada: el preludio concesivo', html: '<i>¿No te gusta esta novela con lo buena que es?<br>No, si yo no digo que sea mala, pero me parece demasiado pesada.</i><br>El "no, si yo no digo que..." pospone el verdadero desacuerdo tras un preludio que concede parcialmente, exactamente el mismo movimiento que la atenuación dialógica de B2, ahora fijado en una fórmula reconocible.' },
+    { h: 'Negación velada: el preludio concesivo', html: '<i>¿No te gusta esta novela con lo buena que es?<br>No, si yo no digo que sea mala, pero me parece demasiado pesada.</i><br>El "no, si yo no digo que..." pospone el verdadero desacuerdo tras un preludio que concede parcialmente, exactamente el mismo movimiento que la atenuación dialógica, ahora fijado en una fórmula reconocible.' },
     { h: 'Negación diluida: sin la palabra "no"', html: '<i>En parte alguna he visto cosa parecida</i> equivale a <i>No he visto nada parecido en ninguna parte</i>, pero reparte la negación sobre una frase indefinida antepuesta, sin que aparezca "no" en ningún punto, un registro marcadamente literario o formal.' },
     { h: 'Negación obviada: negar sin decir "no"', html: '<i>¿Te han dado el trabajo?<br>¡Qué va!</i><br>Toda una familia de exclamaciones fijas (<i>¡qué va!, todo lo contrario, es que..., ni más faltaba</i>) niega sin usar jamás la palabra "no", y a menudo reorienta la conversación hacia lo que sí ocurrió.' },
     { h: 'Refuerzo: también/tampoco, y expresiones que exigen negación', html: '<i>Yo no compré el periódico tampoco</i> hace eco de una negación anterior ni siquiera enunciada, solo supuesta. Ciertas expresiones (<i>en la/mi vida, mucho menos, gran cosa, la menor idea, el más mínimo error</i>) son de polaridad negativa estricta: pospuestas al verbo exigen "no" u otra negación, y sin ella resultan agramaticales, no simplemente raras: <i>*Lo he visto en mi vida</i>. Antepuestas, <i>en la vida</i> y <i>en mi vida</i> niegan por sí solas: <i>En mi vida lo he visto</i>.' },
@@ -29871,7 +29870,7 @@ window.STRAND_LESSONS = [
     { es: '¡Qué susto nos ha dado esta noticia!', en: 'What a scare this news gave us!', note: 'exclamativo pegado al verbo, sin nada interpuesto' }
   ],
   pitfalls: [
-    'El futuro perfecto en estas exclamaciones (<i>habrán creído, habrá contado</i>) no habla del futuro: es un valor conjetural sobre algo ya ocurrido, igual que en otros usos de C1 del futuro perfecto.',
+    'El futuro perfecto en estas exclamaciones (<i>habrán creído, habrá contado</i>) no habla del futuro: es un valor conjetural sobre algo ya ocurrido, como en otros usos del futuro perfecto.',
     '"Cuántos/as" debe concordar en género y número con el nombre que sigue: <i>¡cuántos inocentes!</i> (masculino plural), nunca una forma invariable.',
     'Entre el exclamativo y el verbo no puede interponerse el sujeto ni ningún complemento: <i>*¡qué él golpe le dio!</i> es agramatical; los clíticos sí pueden preceder al verbo, como es habitual.'
   ],
@@ -29911,7 +29910,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'El sujeto que desambigua y el que enfatiza', html: 'El condicional y el subjuntivo no distinguen 1.ª y 3.ª persona en su forma: <i>¡Más quisiera él/yo/usted!</i>, sin el pronombre, la frase sería ambigua. En reduplicación con <i>mismo/solo</i>, el pronombre en cambio no desambigua nada, solo enfatiza: <i>Luis limpia el coche él mismo.</i>' },
     { h: 'Personificación con el pronombre de 3.ª persona', html: 'Un concepto abstracto puede retomarse con un pronombre personal como si fuera alguien: <i>La paz lo es todo. Ella debe dirigir nuestra vida</i>, "ella" no se refiere a una persona, sino que personifica "la paz".' },
-    { h: 'El clítico de OD: presencia que cambia el sentido, y presencia que no cambia nada', html: '<i>Si te apetece, toma</i> (una cantidad no especificada) frente a <i>si te apetece, tómalos</i> (todos, un conjunto definido): aquí SÍ cambia el significado. En cambio, cuando dos verbos transitivos comparten el objeto, la presencia o ausencia del clítico no altera nada: <i>trae papel si lo tienen</i> / <i>trae papel si tienen</i>, ambas correctas y equivalentes.' },
+    { h: 'El pronombre de objeto directo: cuándo cambia el sentido y cuándo no', html: '<i>Si te apetece, toma</i> (una cantidad no especificada) frente a <i>si te apetece, tómalos</i> (todos, un conjunto definido): aquí SÍ cambia el significado. En cambio, cuando dos verbos transitivos comparten el objeto, la presencia o ausencia del clítico no altera nada: <i>trae papel si lo tienen</i> / <i>trae papel si tienen</i>, ambas correctas y equivalentes.' },
     { h: 'Dislocación rectificadora: objeto antepuesto SIN clítico', html: 'Frente a la tematización habitual, que exige doblar el pronombre, una anticipación claramente rectificadora puede prescindir de él: <i>Este coche he elegido, no aquel</i>, sin "lo" ("este coche lo he elegido, no aquel" también existe, pero la versión sin clítico es más marcadamente contrastiva).' },
     { h: 'El clítico con verbos de percepción física', html: 'Con <i>ver/oír</i> + infinitivo, el clítico puede subir al primer verbo o quedarse en el segundo si es objeto del infinitivo: <i>Lo he visto hacer</i> / <i>He visto hacerlo</i>, ambas válidas. Si el clítico es quien realiza la acción, es objeto de "ver" y solo puede ir con él: <i>Lo he visto robar</i> (lo vi a él, robando algo) no equivale a <i>he visto robarlo</i> (vi que alguien lo robaba).' },
     { h: 'Los valores de "se": impersonal, medio-impersonal, voz media', html: 'El "se" impersonal con paciente humano lo marca con "a", y el verbo permanece en singular aunque sean varios: <i>Se saludó a los conferenciantes</i> (nunca "se saludaron"). Con verbos psicológicos de influencia, "se" se combina con un dativo (<i>me, te, le</i>) para una construcción medio-impersonal: <i>A los miedosos se les asusta enseguida</i>. Y "se" + dativo puede describir una reacción corporal involuntaria, la voz media: <i>Se me abre la boca</i>, no es "alguien me abre la boca", es que me pasa a mí, sin agente.' },
@@ -30130,7 +30129,7 @@ window.STRAND_LESSONS = [
  * surveys the tense system itself, tense by tense.
  * ========================================================================== */
 {
-  id: 'gr-tiempos-indicativo-c1', canDo: 'use tiempos verbales de indicativo as C1 uses it', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
+  id: 'gr-tiempos-indicativo-c1', canDo: 'choose the past, present and future tenses for effect, not only for time', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
   pcic: ['gramatica:C1:390', 'gramatica:C1:392', 'gramatica:C1:393', 'gramatica:C1:394', 'gramatica:C1:395', 'gramatica:C1:397',
          'gramatica:C1:398', 'gramatica:C1:400', 'gramatica:C1:402', 'gramatica:C1:404', 'gramatica:C1:406', 'gramatica:C1:407',
          'gramatica:C1:409'],
@@ -30176,7 +30175,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gr-tiempos-subjuntivo-c1', canDo: 'use tiempos verbales de subjuntivo as C1 uses it', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
+  id: 'gr-tiempos-subjuntivo-c1', canDo: 'choose between the four subjunctive tenses', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
   pcic: ['gramatica:C1:451', 'gramatica:C1:452', 'gramatica:C1:454', 'gramatica:C1:455', 'gramatica:C1:456',
          'gramatica:C1:458', 'gramatica:C1:461', 'gramatica:C1:462', 'gramatica:C1:467', 'gramatica:C1:471'],
   title: 'Tiempos verbales de subjuntivo en C1: lo que decide la negación',
@@ -30221,7 +30220,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gr-imperativo-c1', status: 'reference', canDo: 'use imperativo as C1 uses it', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
+  id: 'gr-imperativo-c1', status: 'reference', canDo: 'use commands for irony, insistence and set phrases', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
   pcic: ['gramatica:C1:496', 'gramatica:C1:498', 'gramatica:C1:499', 'gramatica:C1:501', 'gramatica:C1:502', 'gramatica:C1:503'],
   title: 'El imperativo en C1: cuando no manda nada',
   summary: 'Muchos imperativos en C1 no son órdenes: son fórmulas fijas que reprochan, ironizan, ruegan o plantean una condición. Reconocerlos exige separar la forma (imperativo) del acto de habla real, que a menudo no es "mandar".',
@@ -30235,9 +30234,9 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Refuerzo del imperativo', html: 'El imperativo puede reforzarse añadiendo una coletilla que lo hace inapelable: <i>Vete ya, he dicho.</i> El "he dicho" no aporta información nueva, cierra la negociación.' },
-    { h: 'Imperativos lexicalizados con matiz irónico', html: 'Fórmulas fijas como <i>¡Mira qué bien!, ¡Vaya, vaya!, ¡Mira tú!</i> tienen forma de imperativo pero no piden que nadie mire nada: expresan sorpresa, desdén o ironía ante algo que se acaba de decir u observar.' },
+    { h: 'Imperativos fijos con matiz irónico', html: 'Fórmulas fijas como <i>¡Mira qué bien!, ¡Vaya, vaya!, ¡Mira tú!</i> tienen forma de imperativo pero no piden que nadie mire nada: expresan sorpresa, desdén o ironía ante algo que se acaba de decir u observar.' },
     { h: 'Valor condicional: el imperativo como "si..."', html: '<i>Abre la caja y verás qué sorpresa</i> no es una orden seguida de una promesa: equivale a <i>Si abres la caja, verás qué sorpresa.</i> El imperativo hace aquí el trabajo de una prótasis condicional.' },
-    { h: 'Imperativos ponderativos: cualidad, hartazgo, ruego', html: 'Tres usos lexicalizados más, ninguno imperativo en sentido estricto: <i>Mira que eres egoísta</i> pondera una cualidad del oyente (no le pide que mire); <i>¡Dale!</i> (en España; en Colombia suele ser "listo, de acuerdo") expresa molestia o irritación ante la insistencia de alguien (no le pide que "le dé" nada); <i>Anda... ve tú</i> es un ruego suavizado, donde "anda" solo introduce la petición real que sigue.' }
+    { h: 'Imperativos ponderativos: cualidad, hartazgo, ruego', html: 'Tres usos fijos más, ninguno imperativo en sentido estricto: <i>Mira que eres egoísta</i> pondera una cualidad del oyente (no le pide que mire); <i>¡Dale!</i> (en España; en Colombia suele ser "listo, de acuerdo") expresa molestia o irritación ante la insistencia de alguien (no le pide que "le dé" nada); <i>Anda... ve tú</i> es un ruego suavizado, donde "anda" solo introduce la petición real que sigue.' }
   ],
   contrasts: [
     { es: 'Cállate ya, te lo he dicho tres veces.', en: "Be quiet already, I've told you three times.", note: 'refuerzo del imperativo, cierra la discusión' },
@@ -30264,7 +30263,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gr-formas-no-personales-c1', canDo: 'use formas no personales as C1 uses it', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
+  id: 'gr-formas-no-personales-c1', canDo: 'use the infinitive, gerund and participle as freely as a careful writer', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
   pcic: ['gramatica:C1:517', 'gramatica:C1:518', 'gramatica:C1:519', 'gramatica:C1:520', 'gramatica:C1:523',
          'gramatica:C1:524', 'gramatica:C1:525', 'gramatica:C1:526', 'gramatica:C1:528', 'gramatica:C1:529', 'gramatica:C1:530'],
   title: 'Formas no personales en C1: infinitivo, gerundio y participio fuera del verbo',
@@ -30293,7 +30292,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'El infinitivo en relativas exige antecedente indefinido: <i>un problema que resolver</i> es correcto, pero <i>*el problema que resolver</i>, con artículo definido, no lo es.',
     'Las construcciones absolutas de participio (<i>terminada la investigación...</i>) no llevan "cuando" ni "una vez que": el valor temporal está implícito. Sí admiten "una vez" a secas: <i>una vez terminada la investigación</i>.',
-    'El gerundio predicativo dentro de un SN (<i>sus ojos mirándome...</i>) es más literario y menos frecuente que el gerundio como adjunto: no debe generalizarse a cualquier contexto.'
+    'El gerundio predicativo dentro de un grupo nominal (<i>sus ojos mirándome...</i>) es más literario y menos frecuente que el gerundio como adjunto: no debe generalizarse a cualquier contexto.'
   ],
   examples: [
     { es: 'No tengo nada que añadir.', en: "I don't have anything to add." },
@@ -30394,7 +30393,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gr-nucleo-verbal-c1', canDo: 'use núcleo del sintagma verbal as C1 uses it', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
+  id: 'gr-nucleo-verbal-c1', canDo: 'choose between the passives and use verb phrases such as romper a and llevar leído', strand: 'grammar', cefr: 'C1', level: 9, theme: null,
   pcic: ['gramatica:C1:583', 'gramatica:C1:586', 'gramatica:C1:587', 'gramatica:C1:588', 'gramatica:C1:589',
          'gramatica:C1:591', 'gramatica:C1:592', 'gramatica:C1:593', 'gramatica:C1:594',
          'gramatica:C1:596', 'gramatica:C1:598', 'gramatica:C1:600', 'gramatica:C1:601', 'gramatica:C1:602', 'gramatica:C1:603', 'gramatica:C1:604'],
@@ -30407,13 +30406,13 @@ window.STRAND_LESSONS = [
     { es: 'estar por + infinitivo', en: 'to be about to (Spain: to be yet to)' },
     { es: 'ser generoso / estar generoso', en: 'to be generous (by nature / on that occasion)' },
     { es: 'la pasiva', en: 'the passive' },
-    { es: 'la perífrasis', en: 'the verb periphrasis' }
+    { es: 'la perífrasis', en: 'the verb + infinitive or gerund phrase' }
   ],
   sections: [
     { h: 'Pasiva de resultado: qué participio y cuándo hay agente', html: 'La pasiva de resultado (con "estar") no admite normalmente complemento agente: <i>*Las puertas estarán abiertas por el portero a las 10</i> es agramatical, porque "estar" describe un estado, no una acción con agente. No todos los transitivos se pasivizan igual: <i>*El libro fue tenido por mí</i> falla porque "tener" resiste la pasivización pese a ser transitivo. Con verbos como <i>maldecir, bendecir</i> o <i>despertar</i>, el irregular se usa en la pasiva de resultado (adjetival) y el regular en la pasiva de acción: <i>Este pueblo está maldito</i> (resultado) frente a <i>Este pueblo ha sido maldecido</i> (acción). Y a veces un simple adjetivo sustituye al participio en la de resultado: <i>Ha sido limpiado</i> (acción) frente a <i>Está limpio</i> (resultado, con adjetivo en vez de "limpiado").' },
-    { h: 'Perífrasis verbales: un catálogo de matices aspectuales', html: 'De infinitivo, perfectivas (la acción se consuma o no del todo): <i>llegar a</i>, <i>acabar por</i>, <i>no alcanzar a</i>; inceptivas (inicio brusco): <i>echar a</i>, <i>echarse a</i>, <i>romper a</i> (<i>rompió a llorar</i>). De gerundio, con <i>ir, venir, andar, terminar</i>, para procesos graduales o iterativos. De infinitivo con valor dubitativo-aproximativo, <i>venir a</i>: <i>viene a costar unos cien euros</i> (aproximadamente). De participio, con <i>tener, llevar, dejar</i>: <i>tengo escritas tres cartas</i>, <i>llevo leídas cien páginas</i>.' },
+    { h: 'Perífrasis verbales: un catálogo de matices', html: 'De infinitivo, perfectivas (la acción se consuma o no del todo): <i>llegar a</i>, <i>acabar por</i>, <i>no alcanzar a</i>; inceptivas (inicio brusco): <i>echar a</i>, <i>echarse a</i>, <i>romper a</i> (<i>rompió a llorar</i>). De gerundio, con <i>ir, venir, andar, terminar</i>, para procesos graduales o iterativos. De infinitivo con valor dubitativo-aproximativo, <i>venir a</i>: <i>viene a costar unos cien euros</i> (aproximadamente). De participio, con <i>tener, llevar, dejar</i>: <i>tengo escritas tres cartas</i>, <i>llevo leídas cien páginas</i>.' },
     { h: 'Ser y estar: comportamiento episódico frente a cualidad atribuida', html: 'Con adjetivos valorativos que definen un comportamiento, "estar" se usa cuando la cualidad se atribuye como episódica, ligada a una ocasión concreta: <i>ayer estuviste muy amable</i>. Pero cuando el comportamiento valorado es el acto mismo que se está describiendo (no una ocasión aparte) se usa "ser": <i>ha sido muy amable al invitarme</i> (la amabilidad ES el acto de invitar, no algo aparte de él).' },
-    { h: 'Estar sin adjetivo, y los seudocopulativos', html: '"Estar para" + infinitivo expresa inminencia (<i>está para salir</i>, a punto de salir); "estar por" + infinitivo señala una acción todavía no realizada, apoyo a algo, o intención: <i>están por salir</i> (aún no han salido; en América suele indicar inminencia: <i>está por llover</i>), <i>estoy por tu moción</i> (a favor), <i>estoy por darte una cachetada</i> (con ganas de). "Estar que" + verbo intensifica un estado: <i>está que arde</i>. Coloquialmente, "estar" + adjetivo puede sustituir a "ser" para señalar que algo resulta interesante en el momento: <i>está interesante</i>. Y verbos seudocopulativos como <i>mantenerse, mostrarse</i> funcionan como "ser/estar" pero añaden matiz de continuidad o manifestación.' }
+    { h: 'Estar sin adjetivo, y otros verbos parecidos', html: '"Estar para" + infinitivo expresa inminencia (<i>está para salir</i>, a punto de salir); "estar por" + infinitivo señala una acción todavía no realizada, apoyo a algo, o intención: <i>están por salir</i> (aún no han salido; en América suele indicar inminencia: <i>está por llover</i>), <i>estoy por tu moción</i> (a favor), <i>estoy por darte una cachetada</i> (con ganas de). "Estar que" + verbo intensifica un estado: <i>está que arde</i>. Coloquialmente, "estar" + adjetivo puede sustituir a "ser" para señalar que algo resulta interesante en el momento: <i>está interesante</i>. Y verbos como <i>mantenerse, mostrarse</i> funcionan como "ser/estar" pero añaden matiz de continuidad o manifestación.' }
   ],
   contrasts: [
     { es: 'El puente fue construido por los romanos. / El puente está construido con piedra.', en: 'The bridge was built by the Romans. / The bridge is built of stone.', note: 'pasiva de acción con agente frente a pasiva de resultado, sin agente' },
@@ -30434,7 +30433,7 @@ window.STRAND_LESSONS = [
   probes: [
     { id: 'p:nucleoverbalC1:pasiva', kind: 'mcq', q: '¿Cuál de estas frases es agramatical?', options: ['El libro fue escrito por ella.', 'Las puertas estarán abiertas por el portero.', 'El pueblo ha sido maldecido por la bruja.'], answer: 1 },
     { id: 'p:nucleoverbalC1:serestar', kind: 'mcq', q: '"Ha sido muy amable al invitarme." ¿Por qué se usa "ser" y no "estar"?', options: ['Porque la amabilidad es una cualidad permanente', 'Porque la amabilidad ES el acto mismo que se describe, no una ocasión aparte', 'Es indiferente, ambos son correctos'], answer: 1 },
-    { id: 'p:nucleoverbalC1:cloze', kind: 'cloze', text: 'Al final ___ a llorar sin motivo aparente. (perífrasis inceptiva con romper)', accept: ['rompió'] },
+    { id: 'p:nucleoverbalC1:cloze', kind: 'cloze', text: 'Al final ___ a llorar sin motivo aparente. (con romper)', accept: ['rompió'] },
     { id: 'p:nucleoverbalC1:recall', kind: 'recall', front: 'En España, ¿qué diferencia hay entre "estar para salir" y "estar por salir"?', back: '"estar para" indica inminencia; "estar por", que la acción aún no se ha realizado. En América, "estar por" también indica inminencia' }
   ]
 },
@@ -30454,11 +30453,11 @@ window.STRAND_LESSONS = [
     { es: 'el bofetón', en: 'the slap' }
   ],
   sections: [
-    { h: 'Objeto directo confuso con indirecto', html: 'Con verbos como "pegar", confundir OD y OI produce un uso no normativo: <i>*Su padre la pegó</i> debería ser <i>su padre le pegó</i>, porque la persona es el OI y el golpe, dicho o no, es el OD: <i>su padre le pegó una bofetada</i> ("le" = OI, la persona; "una bofetada" = OD, lo que recibió).' },
-    { h: 'El objeto directo aumentado por un predicativo', html: 'En cláusulas reducidas, el OD puede llevar un elemento predicativo que lo completa: <i>eligieron a Luis presidente</i>, <i>considero a Luis poco preparado para ese trabajo</i>, "presidente" y "poco preparado" no son complementos aparte, sino que predican algo del propio objeto directo.' },
-    { h: 'Leísmo, laísmo y loísmo: qué es y qué no es normativo', html: 'El leísmo de cosa (usar "le" por un OD que no es persona) no es normativo: <i>*el libro que me dejaste le leí en vacaciones</i> debería llevar "lo". El laísmo (usar "la/las" para el OI femenino) tampoco lo es: <i>*la dije que viniera</i> debería ser <i>le dije</i>. Y el loísmo (usar "lo/los" para el OI) es el menos aceptado de los tres: <i>*lo dije que viniera</i> debería ser, igualmente, <i>le dije</i>.' },
-    { h: 'El dativo de interés y su exigencia de un OD delimitado', html: 'Cuando el dativo de interés está presente (la forma pronominal "me, te, se..."), el objeto directo debe estar delimitado, cuantificado: <i>me comí un pollo</i> es correcto, pero <i>*me comí pollo</i>, con OD no delimitado, no lo es. Sin el pronombre, ambas opciones son válidas: <i>comí un pollo</i> / <i>comí pollo</i>.' },
-    { h: 'Complemento preposicional regido y predicativo de subordinada', html: 'Algunos verbos alternan libremente entre OD y complemento regido con preposición: <i>cuida a Ana</i> / <i>cuida de Ana</i>. Otros, en su forma pronominal, exigen preposición donde su casi-sinónimo no la exige: <i>acordarse de</i> frente a <i>recordar</i>, <i>atreverse a</i> frente a <i>osar</i>. El complemento predicativo puede ser una subordinada: de infinitivo, sin ambigüedad (<i>la vi bajar del autobús</i>, ella baja); de gerundio, ambigua entre predicar del OD o del sujeto (<i>la vi bajando del autobús</i>, ¿quién bajaba?); de participio (<i>el corredor llegó a la meta aclamado por el público</i>).' }
+    { h: 'Objeto directo confuso con indirecto', html: 'Con verbos como "pegar", confundir el objeto directo y el indirecto produce un uso no normativo: <i>*Su padre la pegó</i> debería ser <i>su padre le pegó</i>, porque la persona es el objeto indirecto y el golpe, dicho o no, es el directo: <i>su padre le pegó una bofetada</i> ("le" = indirecto, la persona; "una bofetada" = directo, lo que recibió).' },
+    { h: 'El objeto directo aumentado por un predicativo', html: 'En cláusulas reducidas, el objeto directo puede llevar un elemento predicativo que lo completa: <i>eligieron a Luis presidente</i>, <i>considero a Luis poco preparado para ese trabajo</i>, "presidente" y "poco preparado" no son complementos aparte, sino que predican algo del propio objeto directo.' },
+    { h: 'Leísmo, laísmo y loísmo: qué es y qué no es normativo', html: 'El leísmo de cosa (usar "le" por un objeto directo que no es persona) no es normativo: <i>*el libro que me dejaste le leí en vacaciones</i> debería llevar "lo". El laísmo (usar "la/las" para el objeto indirecto femenino) tampoco lo es: <i>*la dije que viniera</i> debería ser <i>le dije</i>. Y el loísmo (usar "lo/los" para el objeto indirecto) es el menos aceptado de los tres: <i>*lo dije que viniera</i> debería ser, igualmente, <i>le dije</i>.' },
+    { h: 'Me comí un pollo: el objeto tiene que ser concreto', html: 'Cuando el dativo de interés está presente (la forma pronominal "me, te, se..."), el objeto directo debe estar delimitado, cuantificado: <i>me comí un pollo</i> es correcto, pero <i>*me comí pollo</i>, sin decir cuánto, no lo es. Sin el pronombre, ambas opciones son válidas: <i>comí un pollo</i> / <i>comí pollo</i>.' },
+    { h: 'Complemento preposicional regido y predicativo de subordinada', html: 'Algunos verbos alternan libremente entre objeto directo y complemento con preposición: <i>cuida a Ana</i> / <i>cuida de Ana</i>. Otros, en su forma pronominal, exigen preposición donde su casi-sinónimo no la exige: <i>acordarse de</i> frente a <i>recordar</i>, <i>atreverse a</i> frente a <i>osar</i>. El complemento predicativo puede ser una subordinada: de infinitivo, sin ambigüedad (<i>la vi bajar del autobús</i>, ella baja); de gerundio, ambigua entre referirse al objeto o al sujeto (<i>la vi bajando del autobús</i>, ¿quién bajaba?); de participio (<i>el corredor llegó a la meta aclamado por el público</i>).' }
   ],
   contrasts: [
     { es: 'Le pegó un bofetón. / *La pegó un bofetón.', en: 'He slapped her.', note: '"le" (OI) + "un bofetón" (OD explícito) es lo normativo' },
@@ -30467,8 +30466,8 @@ window.STRAND_LESSONS = [
     { es: 'Se comió toda la torta. / *Se comió torta.', en: 'She ate the whole cake.', note: 'dativo de interés exige OD delimitado' }
   ],
   pitfalls: [
-    'El leísmo de cosa, el laísmo y el loísmo no son variantes libres: la norma culta usa "lo/la" para el OD y "le" para el OI de cualquier género. La única excepción admitida es "le" para un OD de persona masculino singular (<i>le vi</i>), propia de España. Solo se admite, sobre todo en España, "le" para un OD de persona masculino singular; en América lo general es "lo".',
-    'El dativo de interés ("me, te, se" + comer/beber/leer...) no admite un OD sin determinante o cuantificador: <i>me comí pollo</i> es tan agramatical como <i>me bebí agua</i> sin artículo. Hace falta "un/el/todo el pollo".',
+    'El leísmo de cosa, el laísmo y el loísmo no son variantes libres: la norma culta usa "lo/la" para el objeto directo y "le" para el indirecto de cualquier género. La única excepción admitida es "le" para un objeto directo de persona masculino singular (<i>le vi</i>), propia de España. Solo se admite, sobre todo en España, "le" para un objeto directo de persona masculino singular; en América lo general es "lo".',
+    'El dativo de interés ("me, te, se" + comer/beber/leer...) no admite un objeto directo sin determinante o cuantificador: <i>me comí pollo</i> es tan agramatical como <i>me bebí agua</i> sin artículo. Hace falta "un/el/todo el pollo".',
     'El predicativo de gerundio tras un verbo de percepción (<i>la vi bajando...</i>) es genuinamente ambiguo entre "ella bajaba" y "yo bajaba mientras la veía": el contexto, no la gramática, resuelve cuál es.'
   ],
   examples: [
@@ -30479,7 +30478,7 @@ window.STRAND_LESSONS = [
   probes: [
     { id: 'p:complementosverbalesC1:leismo', kind: 'mcq', q: '"El libro que me dejaste ___ leí en vacaciones." ¿Qué pronombre es normativo?', options: ['le', 'lo', 'la'], answer: 1 },
     { id: 'p:complementosverbalesC1:dativo', kind: 'mcq', q: '¿Cuál es agramatical?', options: ['Comí pollo.', 'Me comí pollo.', 'Me comí un pollo entero.'], answer: 1 },
-    { id: 'p:complementosverbalesC1:cloze', kind: 'cloze', text: 'La vi ___ del autobús, sin ninguna duda de que era ella quien bajaba. (infinitivo, predicativo del OD sin ambigüedad)', accept: ['bajar'] },
+    { id: 'p:complementosverbalesC1:cloze', kind: 'cloze', text: 'La vi ___ del autobús, sin ninguna duda de que era ella quien bajaba. (infinitivo, sin ambigüedad)', accept: ['bajar'] },
     { id: 'p:complementosverbalesC1:recall', kind: 'recall', front: '¿Por qué "la vi bajando del autobús" es ambigua y "la vi bajar del autobús" no lo es?', back: 'el gerundio como predicativo puede referirse al objeto o al sujeto; el infinitivo como predicativo del OD no deja esa ambigüedad' }
   ]
 },
@@ -30542,7 +30541,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Infinitivo como objeto directo: mismo sujeto', html: 'Con verbos de entendimiento y de lengua, el infinitivo alterna con una completiva conjugada cuando el sujeto de ambos verbos coincide: <i>creí morirme / creí que me moría</i>, <i>dijo vivir en Zaragoza / dijo que vivía en Zaragoza</i>. Con verbos de ruego y petición como <i>pedir, suplicar, rogar</i>, ambas construcciones también compiten, pero el reparto de argumentos varía: <i>pidió salir</i> (él pide para sí mismo) frente a <i>pidió que saliera</i> (pide que otro salga); con un destinatario explícito, ambas formas conviven sin cambiar quién actúa: <i>rogó al público guardar calma / rogó al público que guardara calma</i>.' },
-    { h: 'Infinitivo como complemento del nombre, incluso sin origen verbal', html: 'Los nombres deverbales admiten con naturalidad un infinitivo tras "de": <i>el deseo de volver</i>. Lo más notable en C1 es que algunos nombres que NO derivan de un verbo también lo admiten: <i>la idea de habernos reunido</i>, "idea" no viene de ningún verbo, y aun así introduce un infinitivo compuesto como complemento.' },
+    { h: 'Infinitivo como complemento del nombre, incluso sin origen verbal', html: 'Los nombres que vienen de un verbo admiten con naturalidad un infinitivo tras "de": <i>el deseo de volver</i>. Lo más notable es que algunos nombres que NO derivan de un verbo también lo admiten: <i>la idea de habernos reunido</i>, "idea" no viene de ningún verbo, y aun así introduce un infinitivo compuesto como complemento.' },
     { h: 'Infinitivo como complemento de adjetivo o participio', html: 'Adjetivos y participios con régimen preposicional también toman un infinitivo como complemento: <i>difícil de resolver</i>, <i>decidido a contarlo</i>, la preposición exigida por el adjetivo (de, a...) introduce el infinitivo igual que introduciría un sustantivo.' },
     { h: 'Sustantivas flexionadas como sujeto: orden y modo según el verbo', html: 'Con verbos de régimen preposicional (<i>acabar con, atentar contra</i>), la sustantiva-sujeto exige subjuntivo y puede colocarse antes o al final de la frase: <i>que dijeras eso acabó con su resistencia</i>, <i>que te desentiendas ahora del asunto atenta contra nuestros intereses</i>. Con verbos que llevan un sustantivo incorporado como si fuera su propio objeto directo (<i>dar pena, hacer falta</i>), la sustantiva-sujeto también pide subjuntivo y lo habitual es que vaya detrás: <i>me da pena que te vayas, hace falta que vengas</i>. Con verbos implicativos o evidenciales (<i>implicar, evidenciar, destacar, probar, reflejar</i>), que toman dos argumentos (sujeto como causa, objeto directo como consecuencia), el verbo de la consecuencia va en indicativo, con el orden sujeto-verbo-objeto: <i>que no hayas aprobado esa asignatura implica que no podrás pasar de curso</i>.' }
   ],
@@ -30553,8 +30552,8 @@ window.STRAND_LESSONS = [
     { es: 'Que no llamaras en todo el día evidencia que no te importó.', en: "The fact that you didn't call all day shows that you didn't care.", note: 'verbo evidencial: modo indicativo, orden fijo' }
   ],
   pitfalls: [
-    'El infinitivo como OD solo alterna libremente con la completiva conjugada cuando el sujeto de ambos verbos es el mismo. Con sujetos distintos, el infinitivo no es posible sin más (no se dice *"pidió salir" queriendo decir que otra persona salga).',
-    'Que un nombre no derive de ningún verbo (como "idea") no le impide tomar un infinitivo como complemento: la deverbalidad no es un requisito absoluto en C1.',
+    'El infinitivo como objeto directo solo alterna libremente con la completiva conjugada cuando el sujeto de ambos verbos es el mismo. Con sujetos distintos, el infinitivo no es posible sin más (no se dice *"pidió salir" queriendo decir que otra persona salga).',
+    'Que un nombre no derive de ningún verbo (como "idea") no le impide tomar un infinitivo como complemento: venir de un verbo no es un requisito absoluto.',
     'El modo de la sustantiva-sujeto no depende solo de si el verbo principal es "de opinión" o no, sino del tipo de verbo (régimen preposicional, incorporación de objeto, o implicativo/evidencial): cada grupo exige su propio modo y orden.'
   ],
   examples: [
@@ -30564,7 +30563,7 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:subsustantivasC1:od', kind: 'mcq', q: '¿Cuándo alterna libremente el infinitivo con "que + verbo conjugado" como objeto directo?', options: ['Siempre, sin condición', 'Solo cuando el sujeto de ambos verbos coincide', 'Nunca, son formas excluyentes'], answer: 1 },
-    { id: 'p:subsustantivasC1:noverbal', kind: 'mcq', q: '"La idea de habernos reunido": ¿qué tiene de particular "idea" aquí?', options: ['Es un nombre deverbal típico', 'No deriva de ningún verbo y aun así admite infinitivo', 'No puede llevar infinitivo, solo "que"'], answer: 1 },
+    { id: 'p:subsustantivasC1:noverbal', kind: 'mcq', q: '"La idea de habernos reunido": ¿qué tiene de particular "idea" aquí?', options: ['Es un nombre que viene de un verbo', 'No deriva de ningún verbo y aun así admite infinitivo', 'No puede llevar infinitivo, solo "que"'], answer: 1 },
     { id: 'p:subsustantivasC1:cloze', kind: 'cloze', text: 'Que no ___ el informe a tiempo implica que tendremos problemas. (entregar, tú, imperfecto de subjuntivo)', accept: ['entregaras', 'entregases'] },
     { id: 'p:subsustantivasC1:recall', kind: 'recall', front: '¿Qué modo exige la sustantiva-sujeto con verbos implicativos o evidenciales como "implicar, probar, reflejar"?', back: 'subjuntivo y delante (que no hayas aprobado implica...); la sustantiva-objeto va en indicativo' }
   ]
@@ -30968,7 +30967,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-existencia-inexistencia-c1', status: 'reference', canDo: 'talk about existence and absence at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-existencia-inexistencia-c1', status: 'reference', canDo: 'talk about existence and absence with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:1', 'nociones_generales:C1:2', 'nociones_generales:C1:3', 'nociones_generales:C1:4',
          'nociones_generales:C1:5', 'nociones_generales:C1:6', 'nociones_generales:C1:7', 'nociones_generales:C1:8',
          'nociones_generales:C1:9', 'nociones_generales:C1:10', 'nociones_generales:C1:11', 'nociones_generales:C1:12',
@@ -31119,7 +31118,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-cualidad-general-c1', status: 'reference', canDo: 'talk about general qualities at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-cualidad-general-c1', status: 'reference', canDo: 'talk about general qualities with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:84', 'nociones_generales:C1:85', 'nociones_generales:C1:86', 'nociones_generales:C1:87',
          'nociones_generales:C1:88', 'nociones_generales:C1:89', 'nociones_generales:C1:90', 'nociones_generales:C1:91', 'nociones_generales:C1:92'],
   title: 'Cualidad general en C1: naturaleza, apariencia y composición',
@@ -31168,7 +31167,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-acontecimiento-c1', status: 'reference', canDo: 'talk about events at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-acontecimiento-c1', status: 'reference', canDo: 'talk about events with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:104', 'nociones_generales:C1:105', 'nociones_generales:C1:106', 'nociones_generales:C1:107', 'nociones_generales:C1:108'],
   title: 'Acontecimiento en C1: de la odisea al hecho aislado',
   summary: 'Describir un acontecimiento en C1 exige precisar de qué tipo es (¿aislado, decisivo, casual, anecdótico?) y disponer de verbos como "estallar" o "desencadenarse" para narrar su inicio con la fuerza que muchos sucesos históricos o dramáticos requieren.',
@@ -31267,7 +31266,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-realidad-ficcion-c1', status: 'reference', canDo: 'talk about the real and the invented at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-realidad-ficcion-c1', status: 'reference', canDo: 'talk about the real and the invented with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:146', 'nociones_generales:C1:147', 'nociones_generales:C1:148', 'nociones_generales:C1:149',
          'nociones_generales:C1:150', 'nociones_generales:C1:151', 'nociones_generales:C1:152', 'nociones_generales:C1:153',
          'nociones_generales:C1:154', 'nociones_generales:C1:155', 'nociones_generales:C1:156', 'nociones_generales:C1:157',
@@ -31461,7 +31460,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-cantidad-relativa-c1', status: 'reference', canDo: 'talk about approximate quantity at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-cantidad-relativa-c1', status: 'reference', canDo: 'talk about approximate amounts with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:236', 'nociones_generales:C1:237', 'nociones_generales:C1:238', 'nociones_generales:C1:239',
          'nociones_generales:C1:240', 'nociones_generales:C1:241', 'nociones_generales:C1:242', 'nociones_generales:C1:243',
          'nociones_generales:C1:244', 'nociones_generales:C1:245', 'nociones_generales:C1:246', 'nociones_generales:C1:247', 'nociones_generales:C1:248'],
@@ -31966,7 +31965,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-posicion-absoluta-c1', status: 'reference', canDo: 'talk about posture and orientation at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-posicion-absoluta-c1', status: 'reference', canDo: 'talk about posture and orientation with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:484', 'nociones_generales:C1:485', 'nociones_generales:C1:486', 'nociones_generales:C1:487',
          'nociones_generales:C1:488', 'nociones_generales:C1:489', 'nociones_generales:C1:490', 'nociones_generales:C1:491',
          'nociones_generales:C1:492', 'nociones_generales:C1:493', 'nociones_generales:C1:494', 'nociones_generales:C1:495'],
@@ -32117,7 +32116,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-movimiento-estabilidad-sustantivos-c1', status: 'reference', canDo: 'talk about kinds of movement at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-movimiento-estabilidad-sustantivos-c1', status: 'reference', canDo: 'talk about kinds of movement with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:559', 'nociones_generales:C1:560', 'nociones_generales:C1:561', 'nociones_generales:C1:562',
          'nociones_generales:C1:563', 'nociones_generales:C1:564', 'nociones_generales:C1:565', 'nociones_generales:C1:566',
          'nociones_generales:C1:567', 'nociones_generales:C1:568'],
@@ -32170,7 +32169,7 @@ window.STRAND_LESSONS = [
   pcic: ['nociones_generales:C1:569', 'nociones_generales:C1:570', 'nociones_generales:C1:571', 'nociones_generales:C1:572',
          'nociones_generales:C1:573', 'nociones_generales:C1:574', 'nociones_generales:C1:575', 'nociones_generales:C1:576',
          'nociones_generales:C1:577', 'nociones_generales:C1:578', 'nociones_generales:C1:579', 'nociones_generales:C1:580', 'nociones_generales:C1:581'],
-  title: 'Verbos de movimiento en C1: de "vagar" a "tambalearse"',
+  title: 'Verbos de movimiento: de "vagar" a "tambalearse"',
   summary: 'Un catálogo de verbos de movimiento muy específicos (vagar sin rumbo no es lo mismo que desfilar en formación, ni "zambullirse" es lo mismo que "deslizarse"), cada uno reservado para un tipo de desplazamiento reconocible.',
   keywords: [
     { es: 'vagar', en: 'to wander' },
@@ -32221,7 +32220,7 @@ window.STRAND_LESSONS = [
   pcic: ['nociones_generales:C1:582', 'nociones_generales:C1:583', 'nociones_generales:C1:584', 'nociones_generales:C1:585',
          'nociones_generales:C1:586', 'nociones_generales:C1:587', 'nociones_generales:C1:588', 'nociones_generales:C1:589',
          'nociones_generales:C1:590', 'nociones_generales:C1:591', 'nociones_generales:C1:592', 'nociones_generales:C1:593', 'nociones_generales:C1:594'],
-  title: 'Locuciones de movimiento en C1: de "dar marcha atrás" a "ir a la deriva"',
+  title: 'Locuciones de movimiento: de "dar marcha atrás" a "ir a la deriva"',
   summary: 'El movimiento se controla, se inicia y se detiene con locuciones muy visuales: "poner en marcha" arranca algo, "parar en seco" lo detiene de golpe, y entre ambos hay todo un vocabulario para andar de puntillas, dar un rodeo o ir sin rumbo fijo.',
   keywords: [
     { es: 'dar marcha atrás', en: 'to backtrack' },
@@ -32519,8 +32518,8 @@ window.STRAND_LESSONS = [
   pcic: ['nociones_generales:C1:697', 'nociones_generales:C1:698', 'nociones_generales:C1:699', 'nociones_generales:C1:700',
          'nociones_generales:C1:701', 'nociones_generales:C1:702', 'nociones_generales:C1:703', 'nociones_generales:C1:704',
          'nociones_generales:C1:705', 'nociones_generales:C1:706', 'nociones_generales:C1:707', 'nociones_generales:C1:708', 'nociones_generales:C1:709'],
-  title: 'Localizar en el pasado en C1: eras, herencia y "en tiempos de"',
-  summary: 'Situar algo en el pasado en C1 va desde lo remotísimo ("arcaico") hasta lo simplemente pasado de moda ("anticuado"), pasando por el presente histórico que narra hechos antiguos como si ocurrieran ahora mismo, un recurso narrativo muy distintivo del español.',
+  title: 'Localizar en el pasado: eras, herencia y "en tiempos de"',
+  summary: 'Situar algo en el pasado va desde lo remotísimo ("arcaico") hasta lo simplemente pasado de moda ("anticuado"), pasando por el presente histórico que narra hechos antiguos como si ocurrieran ahora mismo, un recurso narrativo muy distintivo del español.',
   keywords: [
     { es: 'en tiempos de', en: 'back in the days of' },
     { es: 'de origen remoto', en: 'of distant origin' },
@@ -32571,8 +32570,8 @@ window.STRAND_LESSONS = [
   pcic: ['nociones_generales:C1:710', 'nociones_generales:C1:711', 'nociones_generales:C1:712', 'nociones_generales:C1:713',
          'nociones_generales:C1:714', 'nociones_generales:C1:715', 'nociones_generales:C1:716', 'nociones_generales:C1:717',
          'nociones_generales:C1:718', 'nociones_generales:C1:719', 'nociones_generales:C1:720', 'nociones_generales:C1:721'],
-  title: 'Localizar en el futuro en C1: "de un momento a otro" y "a la larga"',
-  summary: 'El futuro se describe en C1 con matices de plazo muy distintos ("de un momento a otro" es inminente, "a la larga" es a muy largo plazo) y con locuciones que combinan la idea de tiempo con la de expectativa: "tener el futuro por delante", "lo mejor está por llegar".',
+  title: 'Localizar en el futuro: "de un momento a otro" y "a la larga"',
+  summary: 'El futuro se describe con matices de plazo muy distintos ("de un momento a otro" es inminente, "a la larga" es a muy largo plazo) y con locuciones que combinan la idea de tiempo con la de expectativa: "tener el futuro por delante", "lo mejor está por llegar".',
   keywords: [
     { es: 'de un momento a otro', en: 'any minute now' },
     { es: 'a la larga', en: 'in the long run' },
@@ -32863,7 +32862,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-retraso-c1', status: 'reference', canDo: 'talk about delay at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-retraso-c1', status: 'reference', canDo: 'talk about delay with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:804', 'nociones_generales:C1:805', 'nociones_generales:C1:806',
          'nociones_generales:C1:807', 'nociones_generales:C1:808', 'nociones_generales:C1:809'],
   title: 'Retraso en C1: atraso, demora y aplazamiento',
@@ -33219,7 +33218,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-cambio-c1', canDo: 'talk about change at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-cambio-c1', canDo: 'talk about change with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:887', 'nociones_generales:C1:888', 'nociones_generales:C1:889', 'nociones_generales:C1:890',
          'nociones_generales:C1:891', 'nociones_generales:C1:892', 'nociones_generales:C1:893', 'nociones_generales:C1:894',
          'nociones_generales:C1:896', 'nociones_generales:C1:897', 'nociones_generales:C1:898', 'nociones_generales:C1:899',
@@ -33579,7 +33578,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-materia-c1', status: 'reference', canDo: 'talk about materials at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-materia-c1', status: 'reference', canDo: 'talk about materials with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:1194', 'nociones_generales:C1:1195', 'nociones_generales:C1:1196', 'nociones_generales:C1:1197',
          'nociones_generales:C1:1198', 'nociones_generales:C1:1199', 'nociones_generales:C1:1200', 'nociones_generales:C1:1201'],
   title: 'Materia en C1: de la seda al cartón piedra',
@@ -33833,7 +33832,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'nt-color-c1', status: 'reference', canDo: 'talk about colour at C1 precision', strand: 'notion', cefr: 'C1', level: 9, theme: null,
+  id: 'nt-color-c1', status: 'reference', canDo: 'talk about colour with the exact word', strand: 'notion', cefr: 'C1', level: 9, theme: null,
   pcic: ['nociones_generales:C1:1314', 'nociones_generales:C1:1315', 'nociones_generales:C1:1316', 'nociones_generales:C1:1317',
          'nociones_generales:C1:1318', 'nociones_generales:C1:1319', 'nociones_generales:C1:1320'],
   title: 'Color en C1: matices, gamas y verbos que cambian el color',
@@ -34862,13 +34861,13 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-identificar-c1', canDo: 'identificar at C1: from el que suscribe to lo que... es...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-identificar-c1', canDo: 'say who or what something is, from el que suscribe to lo que... es...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1', 'funciones:C1:2', 'funciones:C1:3', 'funciones:C1:5', 'funciones:C1:6', 'funciones:C1:7', 'funciones:C1:8'],
   title: 'Identificar en C1: "el que suscribe" y las hendidas "lo que... es..."',
   summary: 'Identificar con precisión en C1 va desde el registro epistolar más formal ("el que suscribe") hasta el demostrativo cargado de desdén ("ese"), pasando por las construcciones hendidas ("lo que... es...") que aíslan justo el elemento que se quiere señalar.',
   keywords: [
     { es: 'el que suscribe', en: 'the undersigned (formal)' },
-    { es: 'Lo que… es…', en: 'What… is… (cleft sentence)' },
+    { es: 'Lo que… es…', en: 'What… is… (for emphasis)' },
     { es: '¿Y ese qué se ha creído?', en: 'And who does he think he is?' },
     { es: 'a saber', en: 'namely' },
     { es: 'el expediente', en: 'the file, the record' },
@@ -34911,7 +34910,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-pedir-informacion-c1', deeper: ['fn-dar-informacion-c1'], canDo: 'pedir información at C1: from ¿qué es lo que...? to ¿me permites...?', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-pedir-informacion-c1', deeper: ['fn-dar-informacion-c1'], canDo: 'ask for information, from ¿qué es lo que...? to ¿me permites...?', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:11', 'funciones:C1:12', 'funciones:C1:13', 'funciones:C1:14', 'funciones:C1:16', 'funciones:C1:18',
          'funciones:C1:20', 'funciones:C1:21', 'funciones:C1:22', 'funciones:C1:23', 'funciones:C1:24', 'funciones:C1:25',
          'funciones:C1:26', 'funciones:C1:27', 'funciones:C1:28'],
@@ -34962,7 +34961,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-dar-informacion-c1', status: 'reference', canDo: 'dar información at C1, including ¡¿Cómo que no?!', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-dar-informacion-c1', status: 'reference', canDo: 'give information, including ¡¿Cómo que no?!', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:39', 'funciones:C1:41', 'funciones:C1:43', 'funciones:C1:45', 'funciones:C1:47', 'funciones:C1:49',
          'funciones:C1:51', 'funciones:C1:52', 'funciones:C1:53', 'funciones:C1:54', 'funciones:C1:58', 'funciones:C1:59',
          'funciones:C1:60', 'funciones:C1:64', 'funciones:C1:65'],
@@ -35015,7 +35014,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-pedir-confirmacion-c1', deeper: ['fn-confirmar-informacion-previa-c1'], canDo: 'pedir confirmación at C1: from ¿a que sí? to tengo entendido que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-pedir-confirmacion-c1', deeper: ['fn-confirmar-informacion-previa-c1'], canDo: 'check that something is true, from ¿a que sí? to tengo entendido que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:96', 'funciones:C1:99', 'funciones:C1:100', 'funciones:C1:102', 'funciones:C1:103', 'funciones:C1:104',
          'funciones:C1:105', 'funciones:C1:106', 'funciones:C1:108', 'funciones:C1:109', 'funciones:C1:110', 'funciones:C1:112',
          'funciones:C1:113', 'funciones:C1:114'],
@@ -35116,7 +35115,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-pedir-dar-opinion-c1', canDo: 'pedir y dar opinión at C1: from a mi entender to en mi modesta opinión', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-pedir-dar-opinion-c1', canDo: 'ask for and give opinions, from a mi entender to en mi modesta opinión', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:137', 'funciones:C1:138', 'funciones:C1:139', 'funciones:C1:140',
          'funciones:C1:144', 'funciones:C1:145', 'funciones:C1:146', 'funciones:C1:147'],
   title: 'Pedir y dar opinión en C1: "a mi entender" y "en mi modesta opinión"',
@@ -35212,7 +35211,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-aprobacion-desaprobacion-c1', deeper: ['fn-valorar-c1'], canDo: 'expresar aprobación y desaprobación at C1: from apruebo to ¡así se hace!', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-aprobacion-desaprobacion-c1', deeper: ['fn-valorar-c1'], canDo: 'approve and disapprove, from apruebo to ¡así se hace!', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:159', 'funciones:C1:160', 'funciones:C1:161', 'funciones:C1:162', 'funciones:C1:163',
          'funciones:C1:164', 'funciones:C1:165', 'funciones:C1:166', 'funciones:C1:167'],
   title: 'Expresar aprobación y desaprobación en C1: de "apruebo" a "¡así se hace!"',
@@ -35313,7 +35312,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-expresar-desacuerdo-c1', deeper: ['fn-expresar-acuerdo-c1'], canDo: 'expresar desacuerdo at C1: from no me convence to ¡de eso nada!', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-expresar-desacuerdo-c1', deeper: ['fn-expresar-acuerdo-c1'], canDo: 'disagree, from no me convence to ¡de eso nada!', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:223', 'funciones:C1:225', 'funciones:C1:228', 'funciones:C1:229', 'funciones:C1:230', 'funciones:C1:231',
          'funciones:C1:232', 'funciones:C1:233', 'funciones:C1:234', 'funciones:C1:236', 'funciones:C1:237', 'funciones:C1:239',
          'funciones:C1:240', 'funciones:C1:241', 'funciones:C1:242'],
@@ -35363,7 +35362,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-escepticismo-contraargumento-c1', canDo: 'escepticismo y contraargumento at C1, including no te falta razón, pero...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-escepticismo-contraargumento-c1', canDo: 'doubt a claim and answer it, with no te falta razón, pero...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:260', 'funciones:C1:261', 'funciones:C1:262', 'funciones:C1:268', 'funciones:C1:269', 'funciones:C1:270', 'funciones:C1:271'],
   title: 'Escepticismo y contraargumento en C1: "no te falta razón, pero..."',
   summary: 'Mostrar escepticismo en C1 es dudar sin negar del todo ("tengo mis dudas"), y presentar un contraargumento exige primero conceder algo de razón al otro ("no te falta razón") antes de introducir el "pero" que realmente importa.',
@@ -35378,7 +35377,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Mostrar escepticismo', html: '<i>(Yo) tengo mis dudas (al respecto)</i> expresa duda sin rechazar del todo. <i>No sé qué decirte</i> muestra escepticismo mediante la propia indecisión: <i>pues no sé qué decirte, mi impresión no ha sido tan buena</i>. <i>No me convence del todo</i> añade un matiz parcial: no rechaza, pero tampoco acepta plenamente.' },
-    { h: 'Conceder antes de contraargumentar', html: 'La estructura típica del contraargumento en C1 concede un punto antes de introducir la objeción real. <i>No te falta razón, pero/sin embargo/ahora bien/no obstante</i> concede parcialmente: <i>no te falta razón, sin embargo es mejor hacerlo paso a paso</i>. <i>Yo no digo que (no)..., pero/sin embargo/ahora bien...</i> hace lo mismo negando primero una idea extrema: <i>yo no digo que no sea un gran científico, sin embargo hasta ahora no lo ha demostrado</i>. <i>En eso me has convencido, pero/sin embargo/ahora bien...</i> concede un punto concreto antes de introducir otro en contra: <i>en eso me has convencido, sin embargo cuenta con muy pocas sucursales</i>.' },
+    { h: 'Conceder antes de contraargumentar', html: 'La estructura típica del contraargumento concede un punto antes de introducir la objeción real. <i>No te falta razón, pero/sin embargo/ahora bien/no obstante</i> concede parcialmente: <i>no te falta razón, sin embargo es mejor hacerlo paso a paso</i>. <i>Yo no digo que (no)..., pero/sin embargo/ahora bien...</i> hace lo mismo negando primero una idea extrema: <i>yo no digo que no sea un gran científico, sin embargo hasta ahora no lo ha demostrado</i>. <i>En eso me has convencido, pero/sin embargo/ahora bien...</i> concede un punto concreto antes de introducir otro en contra: <i>en eso me has convencido, sin embargo cuenta con muy pocas sucursales</i>.' },
     { h: 'Contraargumentar con una excepción', html: '<i>No hay duda de que..., a no ser que...</i> afirma algo con fuerza pero deja abierta una excepción que lo invalidaría: <i>no hay duda de que él es el culpable, a no ser que alguien nos haya mentido</i>.' }
   ],
   exponents: [
@@ -35411,7 +35410,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-certeza-evidencia-c1', canDo: 'certeza y su ausencia at C1: from sin lugar a dudas to juraría que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-certeza-evidencia-c1', canDo: 'say how sure you are, from sin lugar a dudas to juraría que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:277', 'funciones:C1:278', 'funciones:C1:279', 'funciones:C1:281', 'funciones:C1:282', 'funciones:C1:283',
          'funciones:C1:284', 'funciones:C1:285', 'funciones:C1:286', 'funciones:C1:298', 'funciones:C1:299', 'funciones:C1:300',
          'funciones:C1:301', 'funciones:C1:302', 'funciones:C1:303', 'funciones:C1:304'],
@@ -35462,7 +35461,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-hipotesis-posibilidad-c1', canDo: 'formular hipótesis y expresar posibilidad at C1: from ¿y si...? to para mí que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-hipotesis-posibilidad-c1', canDo: 'make guesses and talk about possibilities, from ¿y si...? to para mí que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:311', 'funciones:C1:312', 'funciones:C1:313', 'funciones:C1:314', 'funciones:C1:317', 'funciones:C1:318', 'funciones:C1:319'],
   title: 'Formular hipótesis y expresar posibilidad en C1: "¿y si...?" y "para mí que..."',
   summary: 'Invitar a imaginar un escenario hipotético en C1 combina el condicional con distintos marcos ("si...", "en el caso de...", "¿y si...?"), mientras que expresar posibilidad va desde lo formal ("cabe la posibilidad de que...") hasta la intuición coloquial ("para mí que...").',
@@ -35509,7 +35508,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-obligacion-necesidad-c1', canDo: 'obligación y necesidad at C1: from es mi obligación to basta con que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-obligacion-necesidad-c1', canDo: 'say what must be done, from es mi obligación to basta con que...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:325', 'funciones:C1:326', 'funciones:C1:327', 'funciones:C1:328', 'funciones:C1:329', 'funciones:C1:330',
          'funciones:C1:335', 'funciones:C1:336', 'funciones:C1:337', 'funciones:C1:338'],
   title: 'Obligación y necesidad en C1: de "es mi obligación" a "basta con que..."',
@@ -35526,7 +35525,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Obligación propia', html: '<i>Es mi obligación...</i> presenta el deber como asumido por el propio hablante; <i>estoy obligado a...</i> solo constata que la obligación existe: <i>estoy obligada a pagar los recibos</i>. <i>Tengo (la) obligación/necesidad de...</i> distingue matices: obligación es un deber, necesidad es algo que surge de una carencia real: <i>el ser humano tiene la necesidad de dormir</i>.' },
     { h: 'Obligación impuesta desde fuera', html: '<i>...(me) obliga a...</i> presenta la obligación como impuesta por una fuerza externa (persona, circunstancia, institución): <i>la comunidad nos obliga a pagar la avería</i>.' },
-    { h: 'Obligación por cantidad de tareas', html: '<i>Hay/tienes + SN + que + infinitivo</i> expresa obligación derivada de una lista de tareas pendientes: <i>tenemos un montón de cosas que hacer</i>.' },
+    { h: 'Obligación por cantidad de tareas', html: '<i>Hay/tienes + sustantivo + que + infinitivo</i> expresa obligación derivada de una lista de tareas pendientes: <i>tenemos un montón de cosas que hacer</i>.' },
     { h: '"Basta con (que)...": el umbral mínimo', html: 'Esta fórmula no expresa una obligación plena, sino el mínimo suficiente para lograr algo: <i>basta con apretar el botón rojo</i>, <i>basta con que firmes aquí</i>. No hace falta nada más.' },
     { h: 'Negar la obligación', html: '<i>No es mi obligación...</i>, <i>no estoy obligado a...</i> y <i>no tengo (la) obligación/necesidad de...</i> niegan directamente cualquiera de las formas anteriores: <i>no tienes obligación de quedarte hasta el final</i>. <i>Nada/nadie (me) obliga a...</i> niega específicamente la existencia de una fuerza externa que imponga algo: <i>nada te obliga a leerlo</i>.' }
   ],
@@ -35560,7 +35559,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-conocimiento-desconocimiento-c1', canDo: 'conocimiento y desconocimiento at C1: from ¿te has enterado de...? to lo ignoro', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-conocimiento-desconocimiento-c1', canDo: 'say what you know and do not know, from ¿te has enterado de...? to lo ignoro', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:342', 'funciones:C1:343', 'funciones:C1:344', 'funciones:C1:346', 'funciones:C1:347', 'funciones:C1:354',
          'funciones:C1:355', 'funciones:C1:356', 'funciones:C1:357', 'funciones:C1:366', 'funciones:C1:369', 'funciones:C1:370'],
   title: 'Conocimiento y desconocimiento en C1: de "¿te has enterado de...?" a "lo ignoro"',
@@ -35610,7 +35609,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-habilidad-c1', status: 'reference', canDo: 'express ability at C1: from soy un hacha to soy patoso para...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-habilidad-c1', status: 'reference', canDo: 'say what you are good and bad at, from soy un hacha to soy patoso para...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:377', 'funciones:C1:378', 'funciones:C1:379', 'funciones:C1:380', 'funciones:C1:381'],
   title: 'Expresar habilidad en C1: de "soy un hacha" a "soy patoso para..."',
   summary: 'La habilidad se expresa en C1 desde el registro neutro ("soy competente") hasta las comparaciones coloquiales muy vivas ("no hay quien me gane", "soy un hacha"), con su reverso exacto para la torpeza: "soy patoso para..."',
@@ -35659,7 +35658,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-recordar-olvidar-c1', canDo: 'recordar y olvidar at C1, including lo tengo en la punta de la lengua', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-recordar-olvidar-c1', canDo: 'talk about remembering and forgetting, including lo tengo en la punta de la lengua', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:384', 'funciones:C1:385', 'funciones:C1:386', 'funciones:C1:390', 'funciones:C1:391', 'funciones:C1:392',
          'funciones:C1:393', 'funciones:C1:394', 'funciones:C1:404', 'funciones:C1:405', 'funciones:C1:406', 'funciones:C1:407',
          'funciones:C1:408', 'funciones:C1:409'],
@@ -35807,7 +35806,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-deseos-planes-c1', deeper: ['fn-preferencia-indiferencia-c1'], canDo: 'deseos y planes at C1: from ¡quién tuviera...! to estoy por...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-deseos-planes-c1', deeper: ['fn-preferencia-indiferencia-c1'], canDo: 'talk about wishes and plans, from ¡quién tuviera...! to estoy por...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:460', 'funciones:C1:461', 'funciones:C1:462', 'funciones:C1:463', 'funciones:C1:464', 'funciones:C1:465',
          'funciones:C1:466', 'funciones:C1:476', 'funciones:C1:477', 'funciones:C1:478', 'funciones:C1:479', 'funciones:C1:480'],
   title: 'Deseos y planes en C1: "¡quién tuviera...!" y "estoy por..."',
@@ -35908,7 +35907,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-tristeza-placer-c1', deeper: ['fn-estado-animo-alegria-c1', 'fn-gustos-aversion-c1'], canDo: 'tristeza y placer at C1: from se me rompe el corazón to me parto de risa', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-tristeza-placer-c1', deeper: ['fn-estado-animo-alegria-c1', 'fn-gustos-aversion-c1'], canDo: 'talk about sadness and delight, from se me rompe el corazón to me parto de risa', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:513', 'funciones:C1:514', 'funciones:C1:515', 'funciones:C1:516', 'funciones:C1:518', 'funciones:C1:519',
          'funciones:C1:520', 'funciones:C1:521', 'funciones:C1:530', 'funciones:C1:531', 'funciones:C1:532'],
   title: 'Tristeza y placer en C1: "se me rompe el corazón" y "me parto de risa"',
@@ -35958,7 +35957,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-hartazgo-enfado-c1', canDo: 'hartazgo y enojo at C1: from hasta la coronilla to de un humor de perros', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-hartazgo-enfado-c1', canDo: 'say you are fed up or angry, from hasta la coronilla to de un humor de perros', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:539', 'funciones:C1:540', 'funciones:C1:541', 'funciones:C1:545', 'funciones:C1:546', 'funciones:C1:547',
          'funciones:C1:548', 'funciones:C1:549', 'funciones:C1:550'],
   title: 'Hartazgo y enojo en C1: "hasta la coronilla" y "de un humor de perros"',
@@ -36008,7 +36007,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-miedo-nerviosismo-c1', deeper: ['fn-empatia-alivio-esperanza-c1', 'fn-tranquilizar-animar-c1'], canDo: 'miedo y nerviosismo at C1: from el corazón en un puño to los pelos de punta', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-miedo-nerviosismo-c1', deeper: ['fn-empatia-alivio-esperanza-c1', 'fn-tranquilizar-animar-c1'], canDo: 'talk about fear and nerves, from el corazón en un puño to los pelos de punta', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:564', 'funciones:C1:565', 'funciones:C1:566', 'funciones:C1:567', 'funciones:C1:568', 'funciones:C1:569',
          'funciones:C1:570', 'funciones:C1:571', 'funciones:C1:572', 'funciones:C1:573', 'funciones:C1:583', 'funciones:C1:584',
          'funciones:C1:585', 'funciones:C1:586', 'funciones:C1:587', 'funciones:C1:588', 'funciones:C1:589'],
@@ -36156,7 +36155,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-arrepentimiento-verguenza-c1', deeper: ['fn-decepcion-resignacion-c1'], canDo: 'arrepentimiento y vergüenza at C1: from si volviera a nacer... to vergüenza ajena', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-arrepentimiento-verguenza-c1', deeper: ['fn-decepcion-resignacion-c1'], canDo: 'talk about regret and shame, from si volviera a nacer... to vergüenza ajena', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:634', 'funciones:C1:635', 'funciones:C1:636', 'funciones:C1:637', 'funciones:C1:638', 'funciones:C1:639',
          'funciones:C1:640', 'funciones:C1:646', 'funciones:C1:647', 'funciones:C1:648', 'funciones:C1:649', 'funciones:C1:650',
          'funciones:C1:651', 'funciones:C1:652'],
@@ -36207,7 +36206,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-sorpresa-admiracion-c1', canDo: 'sorpresa y admiración at C1, including me quedo con la boca abierta', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-sorpresa-admiracion-c1', canDo: 'show surprise and admiration, with me quedo con la boca abierta', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:663', 'funciones:C1:664', 'funciones:C1:665', 'funciones:C1:666', 'funciones:C1:668', 'funciones:C1:669',
          'funciones:C1:670', 'funciones:C1:672', 'funciones:C1:673', 'funciones:C1:674', 'funciones:C1:675',
          'funciones:C1:685', 'funciones:C1:686', 'funciones:C1:687'],
@@ -36258,7 +36257,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-afecto-sensaciones-c1', canDo: 'afecto y sensaciones físicas at C1: from estoy hecho polvo to no puedo con mi alma', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-afecto-sensaciones-c1', canDo: 'say how you feel in body and mind, from estoy hecho polvo to no puedo con mi alma', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:691', 'funciones:C1:692', 'funciones:C1:693', 'funciones:C1:696', 'funciones:C1:697', 'funciones:C1:698',
          'funciones:C1:699', 'funciones:C1:701', 'funciones:C1:702', 'funciones:C1:703', 'funciones:C1:704', 'funciones:C1:705',
          'funciones:C1:706', 'funciones:C1:707', 'funciones:C1:708', 'funciones:C1:709', 'funciones:C1:710', 'funciones:C1:711'],
@@ -36310,7 +36309,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-orden-instruccion-c1', deeper: ['fn-repetir-orden-c1'], canDo: 'dar una orden at C1, including tú te callas', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-orden-instruccion-c1', deeper: ['fn-repetir-orden-c1'], canDo: 'give orders and instructions, including tú te callas', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:723', 'funciones:C1:724', 'funciones:C1:726', 'funciones:C1:727', 'funciones:C1:728', 'funciones:C1:729',
          'funciones:C1:730', 'funciones:C1:732', 'funciones:C1:733', 'funciones:C1:734', 'funciones:C1:735', 'funciones:C1:736',
          'funciones:C1:737', 'funciones:C1:738', 'funciones:C1:739', 'funciones:C1:740', 'funciones:C1:742'],
@@ -36459,7 +36458,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-responder-orden-peticion-c1', deeper: ['fn-favor-objetos-ayuda-c1'], canDo: 'responder a una petición at C1: from faltaría más to ¡ni lo sueñes!', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-responder-orden-peticion-c1', deeper: ['fn-favor-objetos-ayuda-c1'], canDo: 'answer a request, from faltaría más to ¡ni lo sueñes!', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:806', 'funciones:C1:807', 'funciones:C1:808', 'funciones:C1:809', 'funciones:C1:811', 'funciones:C1:812',
          'funciones:C1:813', 'funciones:C1:814', 'funciones:C1:816', 'funciones:C1:817', 'funciones:C1:819', 'funciones:C1:820',
          'funciones:C1:821', 'funciones:C1:822', 'funciones:C1:823'],
@@ -36511,7 +36510,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-permiso-prohibicion-c1', canDo: 'permiso y prohibición at C1: from eso ni se pregunta to digas lo que digas...', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-permiso-prohibicion-c1', canDo: 'give and refuse permission, from eso ni se pregunta to digas lo que digas...', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:858', 'funciones:C1:859', 'funciones:C1:860', 'funciones:C1:861', 'funciones:C1:866', 'funciones:C1:867',
          'funciones:C1:868', 'funciones:C1:869', 'funciones:C1:871', 'funciones:C1:872', 'funciones:C1:873', 'funciones:C1:874',
          'funciones:C1:896', 'funciones:C1:897', 'funciones:C1:898'],
@@ -36562,7 +36561,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-proponer-ofrecer-confirmar-c1', deeper: ['fn-aceptar-rechazar-propuesta-c1'], canDo: 'proponer, ofrecer y confirmar at C1: from no puedes faltar to ¿te apuntas?', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-proponer-ofrecer-confirmar-c1', deeper: ['fn-aceptar-rechazar-propuesta-c1'], canDo: 'suggest, offer and confirm, from no puedes faltar to ¿te apuntas?', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:900', 'funciones:C1:901', 'funciones:C1:902', 'funciones:C1:903', 'funciones:C1:904', 'funciones:C1:905',
          'funciones:C1:906', 'funciones:C1:910', 'funciones:C1:911', 'funciones:C1:915', 'funciones:C1:916', 'funciones:C1:918'],
   title: 'Proponer, ofrecer y confirmar en C1: "no puedes faltar" y "¿te apuntas?"',
@@ -36660,7 +36659,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-aconsejar-advertir-amenazar-c1', canDo: 'aconsejar, advertir y amenazar at C1, including allá tú', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-aconsejar-advertir-amenazar-c1', canDo: 'advise, warn and threaten, including allá tú', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:944', 'funciones:C1:945', 'funciones:C1:946', 'funciones:C1:947', 'funciones:C1:948', 'funciones:C1:949',
          'funciones:C1:953', 'funciones:C1:954', 'funciones:C1:955', 'funciones:C1:956',
          'funciones:C1:963', 'funciones:C1:964', 'funciones:C1:965', 'funciones:C1:966'],
@@ -36709,7 +36708,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-reprochar-ofrecerse-c1', canDo: 'reprochar y ofrecerse at C1: from ¿no te da vergüenza? to cuenta conmigo', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-reprochar-ofrecerse-c1', canDo: 'reproach someone and offer help, from ¿no te da vergüenza? to cuenta conmigo', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:975', 'funciones:C1:976', 'funciones:C1:977', 'funciones:C1:978', 'funciones:C1:979', 'funciones:C1:980',
          'funciones:C1:981', 'funciones:C1:993', 'funciones:C1:994', 'funciones:C1:995', 'funciones:C1:996', 'funciones:C1:997',
          'funciones:C1:998', 'funciones:C1:999', 'funciones:C1:1001', 'funciones:C1:1002'],
@@ -36813,7 +36812,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-saludar-c1', deeper: ['fn-responder-saludo-dirigirse-c1'], canDo: 'saludar at C1: from ¿qué es de tu vida? to señora ministra', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-saludar-c1', deeper: ['fn-responder-saludo-dirigirse-c1'], canDo: 'greet people, from ¿qué es de tu vida? to señora ministra', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1044', 'funciones:C1:1045', 'funciones:C1:1046', 'funciones:C1:1047', 'funciones:C1:1048', 'funciones:C1:1049'],
   title: 'Saludar en C1: de "¿qué es de tu vida?" a "señora ministra"',
   summary: 'Saludar en C1 va del saludo coloquial casi retórico ("¿qué pasa?") al tratamiento formal con cargo profesional ("señora ministra"), pasando por "¿qué es de tu vida?", reservado para un reencuentro tras mucho tiempo sin verse.',
@@ -36962,7 +36961,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-agradecer-pesame-c1', deeper: ['fn-disculparse-responder-c1'], canDo: 'agradecer y dar el pésame at C1: from ¿qué haría yo sin ti? to mi más sentido pésame', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-agradecer-pesame-c1', deeper: ['fn-disculparse-responder-c1'], canDo: 'thank people and offer condolences, from ¿qué haría yo sin ti? to mi más sentido pésame', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1128', 'funciones:C1:1129', 'funciones:C1:1131', 'funciones:C1:1132', 'funciones:C1:1133',
          'funciones:C1:1134', 'funciones:C1:1140', 'funciones:C1:1142', 'funciones:C1:1143', 'funciones:C1:1144',
          'funciones:C1:1151', 'funciones:C1:1152', 'funciones:C1:1153', 'funciones:C1:1154'],
@@ -37013,7 +37012,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-felicitar-despedirse-c1', canDo: 'felicitar y despedirse at C1: from estás de enhorabuena to sin otro particular', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-felicitar-despedirse-c1', canDo: 'congratulate and say goodbye, from estás de enhorabuena to sin otro particular', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1160', 'funciones:C1:1161', 'funciones:C1:1162', 'funciones:C1:1164', 'funciones:C1:1167',
          'funciones:C1:1169', 'funciones:C1:1182', 'funciones:C1:1183', 'funciones:C1:1184', 'funciones:C1:1186',
          'funciones:C1:1187', 'funciones:C1:1189'],
@@ -37064,7 +37063,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-estado-general-cosas-c1', canDo: 'preguntar por el estado general de las cosas at C1 register', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-estado-general-cosas-c1', canDo: 'ask how things are going, in speech and in writing', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1205', 'funciones:C1:1206', 'funciones:C1:1207', 'funciones:C1:1208', 'funciones:C1:1210',
          'funciones:C1:1211', 'funciones:C1:1213', 'funciones:C1:1214', 'funciones:C1:1215', 'funciones:C1:1216',
          'funciones:C1:1217', 'funciones:C1:1218'],
@@ -37084,7 +37083,7 @@ window.STRAND_LESSONS = [
     { h: 'Señalar que todo va bien', html: '<i>Sin novedad, gracias</i> es la respuesta neutra estándar cuando no hay nada que contar, en persona o por teléfono.' },
     { h: 'Señalar que algo no va bien', html: '<i>(Bueno), qué quieres que te diga/para qué te voy a contar</i> deja entrever, sin decirlo aún, que las cosas no van bien. <i>(Bueno), pues no demasiado bien, pero ahí vamos</i> lo confirma explícitamente, con el conformismo resignado de "ahí vamos" (en España, "seguimos tirando"; en Colombia "tirar" es vulgar).' },
     { h: 'Señalar que las cosas van mejor', html: '<i>Mucho mejor, gracias a Dios</i> marca una mejora con un matiz casi de alivio religioso o cultural, independientemente de la fe real del hablante. <i>Bueno, las cosas van mejorando, gracias</i> y <i>bien, parece que ha pasado la mala racha</i> describen una mejora más gradual, contrastando con un pasado peor.' },
-    { h: 'Iniciar la conversación y devolver la pregunta', html: 'Este ritual casi siempre se cierra con una estructura recíproca: <i>bien, gracias. Y lo tuyo (de + SN), ¿qué tal?</i> Tras responder, se devuelve la pregunta al interlocutor, a menudo con un sintagma nominal que precisa el tema: <i>y lo tuyo del trabajo, ¿qué tal?</i>' }
+    { h: 'Iniciar la conversación y devolver la pregunta', html: 'Este ritual casi siempre se cierra con una estructura recíproca: <i>bien, gracias. Y lo tuyo (de + sustantivo), ¿qué tal?</i> Tras responder, se devuelve la pregunta al interlocutor, a menudo con un sintagma nominal que precisa el tema: <i>y lo tuyo del trabajo, ¿qué tal?</i>' }
   ],
   exponents: [
     { es: '¿Qué tal te fue en la entrevista de ayer?', en: "How did yesterday's interview go for you?", register: 'neutral' },
@@ -37116,7 +37115,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'fn-introducir-relato-atencion-c1', deeper: ['fn-destacar-silencio-tema-cierre-c1'], canDo: 'introducir un relato y controlar la atención at C1: from ¿me sigues? to ¿no te he enredado?', strand: 'function', cefr: 'C1', level: 9, theme: null,
+  id: 'fn-introducir-relato-atencion-c1', deeper: ['fn-destacar-silencio-tema-cierre-c1'], canDo: 'start a story and keep your listener with you, from ¿me sigues? to ¿no te he enredado?', strand: 'function', cefr: 'C1', level: 9, theme: null,
   pcic: ['funciones:C1:1239', 'funciones:C1:1241', 'funciones:C1:1242', 'funciones:C1:1243', 'funciones:C1:1245',
          'funciones:C1:1247', 'funciones:C1:1264', 'funciones:C1:1265', 'funciones:C1:1266',
          'funciones:C1:1273', 'funciones:C1:1274', 'funciones:C1:1275', 'funciones:C1:1276'],
@@ -37217,7 +37216,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-generos-orales-c1', canDo: 'write or deliver géneros orales at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-generos-orales-c1', canDo: 'know what each kind of spoken event asks of a listener and a speaker', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:88', 'generos_discursivos:C1:90', 'generos_discursivos:C1:91', 'generos_discursivos:C1:96',
          'generos_discursivos:C1:102'],
   title: 'Géneros orales en C1: intervenir en tu especialidad',
@@ -37232,9 +37231,9 @@ window.STRAND_LESSONS = [
     { es: 'ampliar el plazo', en: 'to extend the deadline' }
   ],
   sections: [
-    { h: 'Solo recepción: lo abstracto y lo ritual', html: 'Los discursos y conferencias extensos sobre temas abstractos y los sermones eclesiásticos quedan en (R): se espera que sigas el hilo de un razonamiento largo, no que produzcas nada de esa densidad tú mismo.' },
-    { h: 'Producción nueva: el debate complejo', html: 'Por primera vez, participar en debates y discusiones públicas sobre asuntos de cierta complejidad (de interés personal, general, académico o profesional) pasa a ser (P): debes poder defender una postura, no solo escucharla.' },
-    { h: 'El terreno más exigente: tu propia especialidad, en formal', html: 'Intervenir en reuniones formales altamente estructuradas sobre temas de tu especialidad es (R)(P), el género más exigente de C1: entender Y aportar en un registro rígido, sobre contenido técnico.' }
+    { h: 'Solo recepción: lo abstracto y lo ritual', html: 'Los discursos y conferencias extensos sobre temas abstractos y los sermones eclesiásticos quedan para entender: se espera que sigas el hilo de un razonamiento largo, no que produzcas nada de esa densidad tú mismo.' },
+    { h: 'Producción nueva: el debate complejo', html: 'Por primera vez, participar en debates y discusiones públicas sobre asuntos de cierta complejidad (de interés personal, general, académico o profesional) pasa a ser algo que debes producir: debes poder defender una postura, no solo escucharla.' },
+    { h: 'El terreno más exigente: tu propia especialidad, en formal', html: 'Intervenir en reuniones formales altamente estructuradas sobre temas de tu especialidad es el género más exigente de todos: entender Y aportar en un registro rígido, sobre contenido técnico.' }
   ],
   moves: [
     { h: 'Distinguir seguir de argumentar', html: 'Seguir una conferencia abstracta y argumentar en un debate complejo exigen habilidades distintas; no confundas la comprensión pasiva de un razonamiento largo con la capacidad de sostener el tuyo propio en vivo.' },
@@ -37245,7 +37244,7 @@ window.STRAND_LESSONS = [
     text: 'Antes de pasar al siguiente punto, ¿alguien quiere añadir algo sobre la propuesta de calendario?\nSí, si me permite. Creo que el plazo de tres semanas es ajustado dado el volumen de revisiones pendientes; propondría ampliarlo a cuatro, sobre todo teniendo en cuenta que dos miembros del equipo estarán de licencia esa quincena.\nEntendido. ¿Alguna objeción a la propuesta de ampliación?\nNinguna por mi parte, me parece razonable.'
   },
   checklist: [
-    '¿Sabes distinguir seguir un razonamiento largo (R) de tener que defender el tuyo propio en vivo (P)?',
+    '¿Sabes distinguir seguir un razonamiento largo de tener que defender el tuyo propio en vivo?',
     'Antes de una reunión formal sobre tu especialidad, ¿llevas preparada una postura breve y justificada?',
     '¿Reservas el registro más rígido para las reuniones formales altamente estructuradas, no para un debate informal?'
   ],
@@ -37255,17 +37254,17 @@ window.STRAND_LESSONS = [
     { es: 'El debate giró en torno a si la medida beneficiaba realmente a la mayoría.', en: 'The debate revolved around whether the measure really benefited the majority.' }
   ],
   probes: [
-    { id: 'p:generalesoralesC1:reunion', kind: 'mcq', q: '¿Qué género es el más exigente en C1, combinando comprensión técnica y producción en registro rígido?',
+    { id: 'p:generalesoralesC1:reunion', kind: 'mcq', q: '¿Qué género es el más exigente, combinando comprensión técnica y producción en registro rígido?',
       options: ['El sermón eclesiástico', 'La intervención en una reunión formal altamente estructurada sobre tu especialidad', 'El documental radiofónico'], answer: 1 },
-    { id: 'p:generalesoralesC1:debate', kind: 'mcq', q: 'En C1, participar en un debate público sobre un asunto complejo es:',
-      options: ['(R), solo hay que seguirlo', '(P), hay que poder defender una postura', 'Ninguna de las dos'], answer: 1 },
+    { id: 'p:generalesoralesC1:debate', kind: 'mcq', q: 'Participar en un debate público sobre un asunto complejo es:',
+      options: ['Algo que solo hay que seguir', 'Algo en lo que hay que defender una postura', 'Ninguna de las dos'], answer: 1 },
     { id: 'p:generalesoralesC1:cloze', kind: 'cloze', text: '___ ampliar el plazo dado el volumen de trabajo. (proponer, yo, condicional)', accept: ['propondría'] },
     { id: 'p:generalesoralesC1:recall', kind: 'recall', front: '¿Qué dos géneros orales de C1 son puramente de recepción, por su carácter abstracto o ritual?', back: 'los discursos/conferencias extensos sobre temas abstractos y los sermones eclesiásticos' }
   ]
 },
 
 {
-  id: 'gn-generos-escritos-c1', canDo: 'write or deliver géneros escritos at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-generos-escritos-c1', canDo: 'know what each kind of written text asks of a reader and a writer', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:116', 'generos_discursivos:C1:118', 'generos_discursivos:C1:119', 'generos_discursivos:C1:120',
          'generos_discursivos:C1:127', 'generos_discursivos:C1:128'],
   title: 'Géneros escritos en C1: el informe extenso y la reseña propia',
@@ -37281,13 +37280,13 @@ window.STRAND_LESSONS = [
     { es: 'el tesauro', en: 'the thesaurus' }
   ],
   sections: [
-    { h: 'Solo consulta: tesauros y contratos simples', html: 'Los tesauros y los contratos sencillos (laborales, de alquiler) quedan en (R): se consultan para resolver una duda puntual de vocabulario o de cláusula, nunca se toman como modelo de tu propia escritura.' },
-    { h: 'El informe se vuelve extenso y especializado', html: 'Frente al informe breve de B2, C1 añade el informe extenso y complejo sobre un tema de tu propia especialidad (R) y el informe de extensión media sobre un proyecto profesional o una postura abstracta (P): más desarrollo, más matiz, más partes.' },
-    { h: 'De leer reseñas a escribir la tuya', html: 'Leer reseñas de películas, libros u obras de teatro sigue siendo (R), pero C1 añade la producción: una reseña de extensión media que tú mismo redactas (P), con un juicio propio, no solo un resumen.' }
+    { h: 'Solo consulta: tesauros y contratos simples', html: 'Los tesauros y los contratos sencillos (laborales, de alquiler) quedan para leer: se consultan para resolver una duda puntual de vocabulario o de cláusula, nunca se toman como modelo de tu propia escritura.' },
+    { h: 'El informe se vuelve extenso y especializado', html: 'Además del informe breve, existen el informe extenso y complejo sobre un tema de tu propia especialidad, que se lee, y el informe de extensión media sobre un proyecto profesional o una postura abstracta, que se escribe: más desarrollo, más matiz, más partes.' },
+    { h: 'De leer reseñas a escribir la tuya', html: 'Leer reseñas de películas, libros u obras de teatro sigue siendo lectura, pero ahora añades la escritura: una reseña de extensión media que tú mismo redactas, con un juicio propio, no solo un resumen.' }
   ],
   moves: [
     { h: 'No confundir consulta con modelo', html: 'Un tesauro o un contrato sencillo se lee para resolver una duda concreta; no imites su estilo ni lo tomes como referencia de cómo escribir tu propio texto.' },
-    { h: 'Dar más estructura al informe extenso', html: 'Un informe extenso y complejo sobre tu especialidad necesita secciones claramente delimitadas (introducción, desarrollo, conclusión) que un informe breve de B2 no requería.' },
+    { h: 'Dar más estructura al informe extenso', html: 'Un informe extenso y complejo sobre tu especialidad necesita secciones claramente delimitadas (introducción, desarrollo, conclusión) que un informe breve no requiere.' },
     { h: 'Redactar la reseña con juicio propio', html: 'Al escribir tu propia reseña de extensión media, no te limites a resumir la obra: añade una valoración razonada, como en la reseña crítica.' }
   ],
   model: {
@@ -37306,8 +37305,8 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:generalesescritosC1:tesauro', kind: 'mcq', q: 'Un tesauro es un género de:',
-      options: ['producción (P)', 'consulta (R), nunca modelo de estilo propio', 'ambos por igual'], answer: 1 },
-    { id: 'p:generalesescritosC1:informe', kind: 'mcq', q: 'Frente al informe breve de B2, el informe extenso de C1 exige sobre todo:',
+      options: ['producción', 'consulta, nunca modelo de estilo propio', 'ambos por igual'], answer: 1 },
+    { id: 'p:generalesescritosC1:informe', kind: 'mcq', q: 'Frente al informe breve, el informe extenso exige sobre todo:',
       options: ['menos secciones', 'secciones claramente delimitadas y más desarrollo', 'evitar toda recomendación final'], answer: 1 },
     { id: 'p:generalesescritosC1:cloze', kind: 'cloze', text: 'Se ___ una implantación gradual del nuevo modelo. (recomendar)', accept: ['recomienda'] },
     { id: 'p:generalesescritosC1:recall', kind: 'recall', front: '¿Qué género de producción escrita se añade en C1 respecto a la reseña, que en B1/B2 solo se leía?', back: 'escribir tu propia reseña de extensión media, con juicio propio, no solo resumen' }
@@ -37315,7 +37314,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-presentacion-publica-c1', canDo: 'write or deliver presentación pública at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-presentacion-publica-c1', canDo: 'open, develop and close a public talk', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:143', 'generos_discursivos:C1:147', 'generos_discursivos:C1:156', 'generos_discursivos:C1:159',
          'generos_discursivos:C1:161', 'generos_discursivos:C1:168', 'generos_discursivos:C1:178', 'generos_discursivos:C1:190',
          'generos_discursivos:C1:191', 'generos_discursivos:C1:192', 'generos_discursivos:C1:194', 'generos_discursivos:C1:203',
@@ -37366,7 +37365,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-presentacion-publica-c2', canDo: 'write or deliver presentación pública at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-presentacion-publica-c2', canDo: 'plan a talk and present it in public', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:253', 'generos_discursivos:C1:266', 'generos_discursivos:C1:300', 'generos_discursivos:C1:301',
          'generos_discursivos:C1:302', 'generos_discursivos:C1:304', 'generos_discursivos:C1:313', 'generos_discursivos:C1:325',
          'generos_discursivos:C1:354', 'generos_discursivos:C1:359', 'generos_discursivos:C1:363', 'generos_discursivos:C1:365',
@@ -37417,7 +37416,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-carta-comercial-c1', canDo: 'write or deliver carta comercial at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-carta-comercial-c1', canDo: 'write a business letter', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:402', 'generos_discursivos:C1:405', 'generos_discursivos:C1:415', 'generos_discursivos:C1:424',
          'generos_discursivos:C1:428', 'generos_discursivos:C1:430', 'generos_discursivos:C1:434', 'generos_discursivos:C1:439',
          'generos_discursivos:C1:442', 'generos_discursivos:C1:445', 'generos_discursivos:C1:449', 'generos_discursivos:C1:452',
@@ -37468,7 +37467,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-carta-reclamacion-c1', canDo: 'write or deliver carta de reclamación at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-carta-reclamacion-c1', canDo: 'write a letter of complaint', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:504', 'generos_discursivos:C1:509', 'generos_discursivos:C1:512', 'generos_discursivos:C1:517',
          'generos_discursivos:C1:520'],
   title: 'La carta de reclamación: motivo, argumento, solución',
@@ -37480,7 +37479,7 @@ window.STRAND_LESSONS = [
     { es: 'el embalaje', en: 'the packaging' },
     { es: 'Solicito la sustitución de…', en: 'I request the replacement of…' },
     { es: 'en un plazo máximo de', en: 'within a maximum of' },
-    { es: 'la unidad', en: 'the unit, the item' }
+    { es: 'la unidad', en: 'one unit of something, an item' }
   ],
   sections: [
     { h: 'Contextualizar antes de reclamar', html: 'Antes de exponer el problema, se sitúa el contexto: qué compra o servicio contratado motiva la carta, con referencia a fecha, número de pedido o contrato si es posible.' },
@@ -37516,7 +37515,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-composicion-escrita-c1', canDo: 'write or deliver composición escrita at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-composicion-escrita-c1', canDo: 'write a long, well built composition', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:526', 'generos_discursivos:C1:529', 'generos_discursivos:C1:537', 'generos_discursivos:C1:541',
          'generos_discursivos:C1:545', 'generos_discursivos:C1:550', 'generos_discursivos:C1:564', 'generos_discursivos:C1:567'],
   title: 'La composición escrita: título, hoja de ruta, síntesis',
@@ -37564,7 +37563,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-trabajo-academico-c1', canDo: 'write or deliver trabajo académico at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-trabajo-academico-c1', canDo: 'write an academic paper', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:571', 'generos_discursivos:C1:574', 'generos_discursivos:C1:582', 'generos_discursivos:C1:586',
          'generos_discursivos:C1:590', 'generos_discursivos:C1:594', 'generos_discursivos:C1:608', 'generos_discursivos:C1:611',
          'generos_discursivos:C1:614', 'generos_discursivos:C1:619', 'generos_discursivos:C1:624'],
@@ -37614,7 +37613,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-descriptiva-personas-c1', canDo: 'write or deliver describir a una persona at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-descriptiva-personas-c1', canDo: 'describe a person in writing', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:627', 'generos_discursivos:C1:628', 'generos_discursivos:C1:629', 'generos_discursivos:C1:630',
          'generos_discursivos:C1:631', 'generos_discursivos:C1:632', 'generos_discursivos:C1:633', 'generos_discursivos:C1:634',
          'generos_discursivos:C1:635', 'generos_discursivos:C1:636', 'generos_discursivos:C1:644', 'generos_discursivos:C1:645'],
@@ -37641,7 +37640,7 @@ window.STRAND_LESSONS = [
   ],
   model: {
     title: 'Descripción subjetiva de una persona',
-    text: 'Ángel y Ana habían vivido juntos durante treinta años y cada día que pasaba se parecían más el uno al otro. [anclaje]\n\nSu comportamiento con los demás era amable pero distante, casi antipático; sus hábitos eran siempre los mismos a las mismas horas, como dos máquinas programadas; su aspecto era muy cuidado, pero un poco cursi: él llevaba corbatín a todas horas, incluso en casa, y ella unas blusas con puntillas que le cubrían el cuello. [aspectualización]\n\nOtro aspecto que llamaba la atención de la pareja eran sus voces un tanto agudas y desagradables. Había quien los comparaba con el gordo y el flaco. [puesta en relación]'
+    text: 'Ángel y Ana habían vivido juntos durante treinta años y cada día que pasaba se parecían más el uno al otro. [presentación]\n\nSu comportamiento con los demás era amable pero distante, casi antipático; sus hábitos eran siempre los mismos a las mismas horas, como dos máquinas programadas; su aspecto era muy cuidado, pero un poco cursi: él llevaba corbatín a todas horas, incluso en casa, y ella unas blusas con puntillas que le cubrían el cuello. [detalles]\n\nOtro aspecto que llamaba la atención de la pareja eran sus voces un tanto agudas y desagradables. Había quien los comparaba con el gordo y el flaco. [puesta en relación]'
   },
   checklist: [
     '¿Sitúa el texto a la persona en un marco general antes de los detalles?',
@@ -37656,7 +37655,7 @@ window.STRAND_LESSONS = [
   ],
   probes: [
     { id: 'p:descpersonasC1:orden', kind: 'mcq', q: '¿Cuál es el orden habitual de una descripción de persona bien construida?',
-      options: ['Rasgos concretos, luego marco general', 'Anclaje general, aspectualización en rasgos, puesta en relación', 'Solo una lista de adjetivos, sin orden'], answer: 1 },
+      options: ['Rasgos concretos, luego marco general', 'Anclaje general, detalle de los rasgos, puesta en relación', 'Solo una lista de adjetivos, sin orden'], answer: 1 },
     { id: 'p:descpersonasC1:mezcla', kind: 'mcq', q: '¿Qué debilita una descripción de persona?',
       options: ['Mantener un único punto de vista', 'Mezclar el punto de vista objetivo y el subjetivo sin criterio', 'Relacionar la descripción con algo externo'], answer: 1 },
     { id: 'p:descpersonasC1:cloze', kind: 'cloze', text: 'Su aspecto ___ muy cuidado, pero un poco cursi. (ser, imperfecto)', accept: ['era'] },
@@ -37665,7 +37664,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-descriptiva-objetos-c1', canDo: 'write or deliver describir un objeto at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-descriptiva-objetos-c1', canDo: 'describe an object in writing', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:682', 'generos_discursivos:C1:683', 'generos_discursivos:C1:684', 'generos_discursivos:C1:685',
          'generos_discursivos:C1:686', 'generos_discursivos:C1:687', 'generos_discursivos:C1:688', 'generos_discursivos:C1:689',
          'generos_discursivos:C1:690', 'generos_discursivos:C1:691', 'generos_discursivos:C1:702'],
@@ -37691,11 +37690,11 @@ window.STRAND_LESSONS = [
   ],
   model: {
     title: 'Descripción subjetiva de un objeto',
-    text: 'Cuando era pequeña estuve enferma y mis padres me enviaron al pueblo. Mi tío tenía una huerta llena de tomates y, como tienen muchas vitaminas, me daban tomates a todas horas. [anclaje]\n\nAquellas bolas rojas llenas de agua me miraban desde la huerta como guerreros dispuestos a atacar con su pulpa asquerosa y las semillas que siempre me daban ganas de vomitar. [aspectualización]\n\nYo quería comer chocolate, como todos los niños. No obstante, mi tía me daba jugos de tomate para merendar. Nunca he vuelto a comer un tomate en mi vida. [puesta en relación]'
+    text: 'Cuando era pequeña estuve enferma y mis padres me enviaron al pueblo. Mi tío tenía una huerta llena de tomates y, como tienen muchas vitaminas, me daban tomates a todas horas. [presentación]\n\nAquellas bolas rojas llenas de agua me miraban desde la huerta como guerreros dispuestos a atacar con su pulpa asquerosa y las semillas que siempre me daban ganas de vomitar. [detalles]\n\nYo quería comer chocolate, como todos los niños. No obstante, mi tía me daba jugos de tomate para merendar. Nunca he vuelto a comer un tomate en mi vida. [puesta en relación]'
   },
   checklist: [
     '¿Distingue el texto claramente si el anclaje es un hecho verificable o una vivencia personal?',
-    '¿Detalla la aspectualización rasgos concretos del objeto, no solo impresiones vagas?',
+    '¿Detalla la descripción rasgos concretos del objeto, no solo impresiones vagas?',
     '¿Relaciona el final el objeto con algo externo: su importancia general o su efecto en quien lo describe?'
   ],
   examples: [
@@ -37714,7 +37713,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-descriptiva-lugares-c1', canDo: 'write or deliver describir un lugar at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-descriptiva-lugares-c1', canDo: 'describe a place in writing', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:732', 'generos_discursivos:C1:733', 'generos_discursivos:C1:734', 'generos_discursivos:C1:735',
          'generos_discursivos:C1:736', 'generos_discursivos:C1:737', 'generos_discursivos:C1:738', 'generos_discursivos:C1:739',
          'generos_discursivos:C1:740', 'generos_discursivos:C1:741', 'generos_discursivos:C1:749', 'generos_discursivos:C1:750'],
@@ -37740,11 +37739,11 @@ window.STRAND_LESSONS = [
   ],
   model: {
     title: 'Descripción subjetiva de un lugar',
-    text: 'Me gusta la montaña, por eso, cuando tengo que ir a la playa, nada me parece bien. Por ejemplo la casa que alquilaron mis padres el año pasado para veranear. [anclaje]\n\nEra uno de esos horribles chalets adosados que te obligan a compartir todo con los vecinos. El chalet no era muy espacioso: tenía dos plantas y una pequeña terraza, desde la que se podía ver el mar (muy lejos y muy poco). Los dormitorios estaban en la segunda planta, bajo la terraza, y por las noches hacía un calor espantoso. [aspectualización]\n\nRecordaba entonces el refugio de montaña en el que había estado el mes anterior: paredes de piedra, chimenea, muebles muy sencillos, pero de madera; sin ruidos, sin olores. Definitivamente, lo que me gusta es la montaña. [puesta en relación]'
+    text: 'Me gusta la montaña, por eso, cuando tengo que ir a la playa, nada me parece bien. Por ejemplo la casa que alquilaron mis padres el año pasado para veranear. [presentación]\n\nEra uno de esos horribles chalets adosados que te obligan a compartir todo con los vecinos. El chalet no era muy espacioso: tenía dos plantas y una pequeña terraza, desde la que se podía ver el mar (muy lejos y muy poco). Los dormitorios estaban en la segunda planta, bajo la terraza, y por las noches hacía un calor espantoso. [detalles]\n\nRecordaba entonces el refugio de montaña en el que había estado el mes anterior: paredes de piedra, chimenea, muebles muy sencillos, pero de madera; sin ruidos, sin olores. Definitivamente, lo que me gusta es la montaña. [puesta en relación]'
   },
   checklist: [
     '¿Sitúa el anclaje el contexto que lleva hasta el lugar, antes de describirlo?',
-    '¿Recorre la aspectualización el lugar de lo general a sus partes, como un desplazamiento?',
+    '¿Recorre la descripción el lugar de lo general a sus partes, como un desplazamiento?',
     '¿Cierra la puesta en relación conectando el lugar con algo externo, no solo con más datos?'
   ],
   examples: [
@@ -37753,7 +37752,7 @@ window.STRAND_LESSONS = [
     { es: 'Definitivamente, lo que me gusta es la montaña.', en: 'Definitely, what I like is the mountains.' }
   ],
   probes: [
-    { id: 'p:desclugaresC1:aspectualizacion', kind: 'mcq', q: '¿Cómo avanza la aspectualización al describir un lugar?',
+    { id: 'p:desclugaresC1:aspectualizacion', kind: 'mcq', q: '¿Cómo avanza la descripción al describir un lugar?',
       options: ['De las partes concretas al conjunto general', 'De lo general (el conjunto) a las partes concretas', 'Sin ningún orden particular'], answer: 1 },
     { id: 'p:desclugaresC1:relacion', kind: 'mcq', q: '¿Qué logra la puesta en relación al final de una descripción de lugar?',
       options: ['Añadir más datos físicos del lugar', 'Conectar el lugar con algo externo: otro lugar, otras personas, una conclusión', 'Repetir el anclaje inicial'], answer: 1 },
@@ -37763,7 +37762,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-narrativa-c1', canDo: 'write or deliver contar una anécdota at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-narrativa-c1', canDo: 'tell an anecdote in writing', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:784', 'generos_discursivos:C1:785', 'generos_discursivos:C1:786', 'generos_discursivos:C1:787',
          'generos_discursivos:C1:788', 'generos_discursivos:C1:789', 'generos_discursivos:C1:790', 'generos_discursivos:C1:791',
          'generos_discursivos:C1:792'],
@@ -37816,7 +37815,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-expositiva-c1', canDo: 'write or deliver exponer un tema at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-expositiva-c1', canDo: 'explain a subject in writing', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:837', 'generos_discursivos:C1:838', 'generos_discursivos:C1:852', 'generos_discursivos:C1:854',
          'generos_discursivos:C1:855', 'generos_discursivos:C1:856', 'generos_discursivos:C1:857', 'generos_discursivos:C1:860',
          'generos_discursivos:C1:861', 'generos_discursivos:C1:862', 'generos_discursivos:C1:863'],
@@ -37866,7 +37865,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-argumentativa-c1', canDo: 'write or deliver argumentar at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-argumentativa-c1', canDo: 'write an argument that treats the other side fairly', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:919', 'generos_discursivos:C1:920', 'generos_discursivos:C1:921', 'generos_discursivos:C1:922',
          'generos_discursivos:C1:923', 'generos_discursivos:C1:924', 'generos_discursivos:C1:925', 'generos_discursivos:C1:926',
          'generos_discursivos:C1:927', 'generos_discursivos:C1:956', 'generos_discursivos:C1:957', 'generos_discursivos:C1:958'],
@@ -37919,7 +37918,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-argumentativa-conectores-c1', canDo: 'write or deliver repertorio del ensayo argumentativo at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-argumentativa-conectores-c1', canDo: 'link the steps of an argumentative essay', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:929', 'generos_discursivos:C1:934', 'generos_discursivos:C1:937', 'generos_discursivos:C1:939',
          'generos_discursivos:C1:941', 'generos_discursivos:C1:944', 'generos_discursivos:C1:945', 'generos_discursivos:C1:949',
          'generos_discursivos:C1:950', 'generos_discursivos:C1:952'],
@@ -37971,7 +37970,7 @@ window.STRAND_LESSONS = [
 },
 
 {
-  id: 'gn-resena-c1', canDo: 'write or deliver reseña crítica at C1', strand: 'genre', cefr: 'C1', level: 9, theme: null,
+  id: 'gn-resena-c1', canDo: 'write a critical review', strand: 'genre', cefr: 'C1', level: 9, theme: null,
   pcic: ['generos_discursivos:C1:44'],
   title: 'La reseña crítica',
   summary: 'A review that only summarizes the plot has failed at its one job: judging. A C1 reseña states a clear verdict, backs it with specific evidence from the work itself, and closes with a recommendation that names who the work is (or isn\'t) for, not just whether it was "good".',
@@ -38044,10 +38043,10 @@ window.STRAND_LESSONS = [
     { es: 'decir → digo', en: 'to say → I say' }
   ],
   sections: [
-    { h: 'The boot', html: 'The vowel change happens in <b>yo, tú, él and ellos</b>, and never in <b>nosotros</b> (or in <b>vosotros</b>, used only in Spain). Written out in the usual order those four make a boot shape around the two that stay regular. <i>quiero, quieres, quiere, <b>queremos</b>, <b>queréis</b>, quieren.</i>' },
+    { h: 'The boot', html: 'The vowel change happens in <b>yo, tú, él and ellos</b>, and never in <b>nosotros</b>. Written out in the usual order those four make a boot shape around the two that stay regular. <i>quiero, quieres, quiere, <b>queremos</b>, quieren.</i>' },
     { h: 'Three vowel changes', html: '<b>e → ie</b>: <i>querer</i> → quiero, <i>preferir</i> → prefiero, <i>empezar</i> → empiezo, <i>pensar</i> → pienso.<br><b>o → ue</b>: <i>dormir</i> → duermo, <i>poder</i> → puedo, <i>volver</i> → vuelvo, <i>costar</i> → cuesta.<br><b>e → i</b> (only -ir verbs): <i>pedir</i> → pido, <i>servir</i> → sirvo, <i>repetir</i> → repito.<br>And one verb changes u → ue on its own: <i>jugar</i> → juego.' },
     { h: 'The odd yo', html: 'A second group is regular everywhere except the <b>yo</b> form. Some add a <b>-g-</b>: <i>pongo, salgo, hago, traigo, valgo</i>. Most verbs ending in a vowel + <i>-cer/-cir</i> (not <i>hacer</i> or <i>decir</i>) add <b>-zc-</b>: <i>conozco, parezco, conduzco, traduzco</i>. Everything else in the paradigm is normal: <i>conozco</i> but <i>conoces, conoce, conocemos</i>.' },
-    { h: 'Both at once', html: 'A few do both, so the yo form is doubly odd while the boot still applies to the rest: <i>tener</i> → <b>tengo</b>, tienes, tiene, tenemos, tenéis, tienen. <i>venir</i> and <i>decir</i> behave the same way.' },
+    { h: 'Both at once', html: 'A few do both, so the yo form is doubly odd while the boot still applies to the rest: <i>tener</i> → <b>tengo</b>, tienes, tiene, tenemos, tienen. <i>venir</i> and <i>decir</i> behave the same way.' },
     { h: 'Spelling that is not irregularity', html: 'Some changes only keep the sound: <i>recoger</i> → <b>recojo</b>, <i>seguir</i> → <b>sigo</b>, <i>vencer</i> → <b>venzo</b>. The verb is regular; Spanish spelling simply has no other way to write it.' }
   ],
   contrasts: [
@@ -38059,7 +38058,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Never carry the change into <b>nosotros</b>. <i>*Quieremos</i> and <i>*duermimos</i> are the commonest errors here; it is <i>queremos</i> and <i>dormimos</i>.',
     'The change is in the <b>stem vowel</b>, not the ending. The endings stay exactly the ones you already know: <i>-o, -es, -e, -emos, -éis, -en</i>.',
-    'You cannot tell from the infinitive whether a verb changes. <i>Contar</i> becomes <i>cuento</i> but <i>montar</i> stays <i>monto</i>; <i>querer</i> becomes <i>quiero</i> but <i>beber</i> stays <i>bebo</i>. It has to be learnt with the word, which is why the app teaches these verbs from A2 onwards rather than expecting you to guess.'
+    'You cannot tell from the infinitive whether a verb changes. <i>Contar</i> becomes <i>cuento</i> but <i>montar</i> stays <i>monto</i>; <i>querer</i> becomes <i>quiero</i> but <i>beber</i> stays <i>bebo</i>. It has to be learnt with the word, so never guess it from the spelling.'
   ],
   examples: [
     { es: 'Quiero un café, pero mi hermano prefiere un té.', en: 'I want a coffee, but my brother prefers a tea.' },
@@ -38072,8 +38071,8 @@ window.STRAND_LESSONS = [
       options: ['queremos', 'quieremos', 'quierimos'], answer: 0 },
     { id: 'p:presirr:cambio', kind: 'cloze', text: 'Yo ___ ocho horas cada noche. (dormir)', accept: ['duermo'] },
     { id: 'p:presirr:yo', kind: 'cloze', text: 'Yo no ___ a esa persona. (conocer)', accept: ['conozco'] },
-    { id: 'p:presirr:contraste', kind: 'mcq', q: 'In quiero/quieres/queremos, which two forms keep the vowel unchanged?',
-      options: ['yo and tú', 'nosotros and vosotros (Spain)', 'él and ellos'], answer: 1 },
+    { id: 'p:presirr:contraste', kind: 'mcq', q: 'In quiero/quieres/queremos, which form keeps the vowel unchanged?',
+      options: ['yo', 'nosotros', 'ellos'], answer: 1 },
     { id: 'p:presirr:jugar', kind: 'cloze', text: 'Los domingos yo ___ al tenis. (jugar)', accept: ['juego'] }
   ]
 },
@@ -38968,7 +38967,7 @@ window.STRAND_LESSONS = [
       'To someone you call <i>usted</i>, <i>te</i> becomes <i>le</i> or <i>se</i>: <i>¡Que le vaya bien!</i> <i>¡Que se mejore!</i>' },
     { h: 'Ojalá', html: '<i>Ojalá</i> means I hope so, or if only. On its own it answers a hope: <i>¿Crees que va a hacer sol?</i> <i>¡Ojalá!</i> With <i>que sí</i> or <i>que no</i> it makes a short answer: <i>Ojalá que sí</i>, let\'s hope so; <i>Ojalá que no</i>, let\'s hope not. A whole sentence after <i>ojalá</i> needs the new verb form, so for now keep it short, or borrow a phrase you know: <i>Ojalá que te mejores pronto.</i>' },
     { h: 'No te preocupes', html: 'The standard reassurance, to a friend: <i>No te preocupes.</i> To someone you call <i>usted</i>: <i>No se preocupe.</i> Two more from the same family: <i>No pasa nada</i> (it is fine, no harm done) and <i>Tranquilo</i> or <i>tranquila</i> (relax, it is all right), which you will hear in Colombia many times a day.' },
-    { h: 'Why they look odd', html: 'Compare <i>mejores</i> with <i>mejoras</i>, <i>descanses</i> with <i>descansas</i>, <i>cumplas</i> with <i>cumples</i>: the vowel of the ending has swapped. Verbs in <i>-ar</i> take an <i>e</i>, verbs in <i>-er</i> and <i>-ir</i> take an <i>a</i>. That is the subjunctive, the mood of wishes and doubts, and it gets its own lessons at B1. Saying these phrases now means that when you get there, the forms will already sound right.' }
+    { h: 'Why they look odd', html: 'Compare <i>mejores</i> with <i>mejoras</i>, <i>descanses</i> with <i>descansas</i>, <i>cumplas</i> with <i>cumples</i>: the vowel of the ending has swapped. Verbs in <i>-ar</i> take an <i>e</i>, verbs in <i>-er</i> and <i>-ir</i> take an <i>a</i>. That is the subjunctive, the mood of wishes and doubts, and it gets its own lessons later. Saying these phrases now means that when you get there, the forms will already sound right.' }
   ],
   contrasts: [
     { es: '¡Que te mejores!', en: 'Get well soon!', note: 'tú' },

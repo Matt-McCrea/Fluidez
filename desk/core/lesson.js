@@ -41,8 +41,44 @@
     for (k = 0; k < forms.length; k++) if (f(forms[k]) === g) return forms[k];
     return it.x;
   }
-  /* typed answer result shared by type, gap and order */
-  function typedResult(it, given, q) {
+  /* ---- generic hints for a wrong typed line: say what kind of mistake, never the answer ---- */
+  function toks(s) { return String(s == null ? '' : s).toLowerCase().replace(/[\u00bf\u00a1?!.,;:"\u201c\u201d\u00ab\u00bb()\u2026\u061f\u060c]/g, ' ').split(/\s+/).filter(Boolean); }
+  function fo(w) { return D.lang.fold ? D.lang.fold(w) : w; }
+  function dist(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    for (i = 0; i <= m; i++) { d[i] = [i]; } for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[m][n];
+  }
+  function lcs(a, b) {
+    var t = [], i, j; for (i = 0; i <= a.length; i++) { t[i] = []; for (j = 0; j <= b.length; j++) t[i][j] = 0; }
+    for (i = a.length - 1; i >= 0; i--) for (j = b.length - 1; j >= 0; j--) t[i][j] = a[i] === b[j] ? t[i + 1][j + 1] + 1 : Math.max(t[i + 1][j], t[i][j + 1]);
+    return t[0][0];
+  }
+  function prefix(a, b) { var k = 0; while (k < a.length && k < b.length && a[k] === b[k]) k++; return k; }
+  function hintFor(given, forms) {
+    var gt = toks(given), gf = gt.map(fo), best = null, bs = -1;
+    forms.forEach(function (x) { var tf = toks(x).map(fo), sc = lcs(gf, tf) * 100 - Math.abs(tf.length - gf.length); if (sc > bs) { bs = sc; best = { t: toks(x), f: tf }; } });
+    if (!best || !gf.length) return '';
+    var tf = best.f, tt = best.t, n = gf.length, m = tf.length, common = lcs(gf, tf), i;
+    if (gf.join(' ') === tf.join(' ')) return 'Only the accents are off. Look at each accented letter.';
+    if (n === m && gf.slice().sort().join(' ') === tf.slice().sort().join(' ')) return 'The words are right, but not in the right order.';
+    if (n < m) { var k = m - n; return (k === 1 ? 'A word is missing.' : k + ' words are missing.') + (common < n ? ' Another word is also different.' : ''); }
+    if (n > m) { var e = n - m; return (e === 1 ? 'One word too many.' : e + ' words too many.') + (common < m ? ' Another word is also different.' : ''); }
+    var diffs = []; for (i = 0; i < n; i++) if (gf[i] !== tf[i]) diffs.push(i);
+    function ending(i) { var p = prefix(gf[i], tf[i]); return p >= 3 && Math.min(gf[i].length, tf[i].length) - p <= 3 && gf[i] !== tf[i]; }
+    if (diffs.length === 1) {
+      var a = gf[diffs[0]], b = tf[diffs[0]], dd = dist(a, b);
+      if (dd === 1 && a.length === b.length && prefix(a, b) < a.length - 1) return 'One letter is off in one word. Check the spelling.';
+      if (ending(diffs[0])) return 'Right word, wrong ending. Check how the word ends.';
+      if (dd === 1) return 'One letter is off in one word. Check the spelling.';
+      return 'One word is not the one wanted.';
+    }
+    if (diffs.every(ending)) return 'The words are right, but ' + diffs.length + ' of the endings are wrong.';
+    return diffs.length + ' words are different.';
+  }
+  /* typed answer result shared by type, gap and order. attempt: 1 first check, 2 or more second check (tests count as 2) */
+  function typedResult(it, given, q, attempt) {
     var g = D.grade(given, { x: it.x, alts: it.alts, tr: it.tr }), why = it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : '';
     var r = { q: q, x: it.x, given: given, rule: it.why || g.note || '' };
     if (g.ok || g.near) {
@@ -50,7 +86,15 @@
       r.ok = true; r.say = form;
       r.fb = g.near ? 'Right. ' + (g.note ? D.esc(g.note) + ' ' : 'Mind the accents: ') + txh(form) : 'Right.';
     } else {
-      r.ok = false; r.fb = 'Not quite. ' + D.diff(given, it.x) + (g.note ? ' ' + D.esc(g.note) : '') + why;
+      r.ok = false;
+      var note = g.note ? ' ' + D.esc(g.note) : '';
+      if (attempt != null && attempt < 2) {
+        var h = hintFor(given, [it.x].concat(it.alts || []));
+        r.fb = 'Not quite.' + (h ? ' ' + D.esc(h) : '') + note;
+      } else {
+        var long = String(it.x).split(/\s+/).length >= 4;
+        r.fb = 'Not quite. ' + (long ? 'Compare with one good version: ' : '') + D.diff(given, it.x) + note + why;
+      }
     }
     return r;
   }
@@ -65,10 +109,12 @@
 
   function mkType(it, li) {
     li.appendChild(D.el('div', 'q', it.en));
-    var inp = D.input({ label: 'Your answer in ' + D.lang.name + ' for: ' + it.en }); li.appendChild(inp);
+    var long = String(it.x).split(/\s+/).length >= 6, inp = D.input(long ? { area: true, rows: 2, label: 'Your answer in ' + D.lang.name + ' for: ' + it.en } : { label: 'Your answer in ' + D.lang.name + ' for: ' + it.en }); li.appendChild(inp);
+    if (long) inp.addEventListener('input', function () { inp.style.height = 'auto'; inp.style.height = Math.min(inp.scrollHeight + 2, 240) + 'px'; });
     var fb = fbNode(li), u = {
       get: function () { return inp.value; }, put: function (v) { inp.value = v || ''; }, empty: function () { return !inp.value.trim(); },
-      grade: function () { return typedResult(it, inp.value, it.en); }, lock: function (on) { lockFields(u, [inp], on); },
+      grade: function (at) { return typedResult(it, inp.value, it.en, at); }, lock: function (on) { lockFields(u, [inp], on); },
+      x: it.x, fbEl: fb, canMine: String(it.x).split(/\s+/).filter(Boolean).length >= 4,
       mark: function (cls, html, say) { inp.classList.remove('good', 'bad'); if (cls) inp.classList.add(cls); fbSet(fb, cls, html, say); },
       reveal: function () { inp.value = it.x; inp.classList.remove('good', 'bad'); fbSet(fb, '', 'Answer: ' + txh(it.x) + (it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : ''), it.x); },
       answerHtml: function () { return ''; }
@@ -86,7 +132,7 @@
     var fb = fbNode(li), filled = String(it.q).indexOf('___') < 0 ? it.x : String(it.q).replace('___', it.x);
     var u = {
       get: function () { return inp.value; }, put: function (v) { inp.value = v || ''; }, empty: function () { return !inp.value.trim(); },
-      grade: function () { var r = typedResult(it, inp.value, it.q); if (r.ok) r.say = filled; return r; }, lock: function (on) { lockFields(u, [inp], on); },
+      grade: function (at) { var r = typedResult(it, inp.value, it.q, at); if (r.ok) r.say = filled; return r; }, lock: function (on) { lockFields(u, [inp], on); },
       mark: function (cls, html, say) { inp.classList.remove('good', 'bad'); if (cls) inp.classList.add(cls); fbSet(fb, cls, html, say); },
       reveal: function () { inp.value = it.x; inp.classList.remove('good', 'bad'); fbSet(fb, '', 'Answer: ' + txh(filled) + (it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : ''), filled); },
       answerHtml: function () { return ''; }
@@ -148,7 +194,7 @@
     draw();
     var u = {
       get: function () { return seq.slice(); }, put: function (v) { seq = (v || []).filter(function (i) { return words[i] != null; }); draw(); }, empty: function () { return !seq.length; },
-      grade: function () { return typedResult(it, text(), it.en); },
+      grade: function (at) { return typedResult(it, text(), it.en, at); },
       lock: function (on) { locked = on; u.locked = on; draw(); },
       mark: function (cls, html, say) { out.classList.remove('good', 'bad'); if (cls) out.classList.add(cls); fbSet(fb, cls, html, say); },
       reveal: function () {
@@ -221,14 +267,22 @@
 
   function mkPersonal(it, li) {
     var q = D.el('div', 'q', it.prompt); li.appendChild(q);
-    var ta = D.input({ area: true, rows: 5, label: it.prompt }), checks = it.checks || [], ul = D.el('ul', 'checks'), lis = [];
+    var ta = D.input({ area: true, rows: 5, label: it.prompt }), checks = it.checks || [], ul = D.el('div', 'checks'), lis = [];
     li.appendChild(ta);
-    checks.forEach(function (c) { var l = D.el('li', '', c.label || c.type); ul.appendChild(l); lis.push(l); });
-    if (checks.length) li.appendChild(ul);
+    checks.forEach(function (c) {
+      var l = D.el('div', 'chk'), mk = D.el('span', 'chkmark', '\u25cb'), tx = D.el('span', 'chktx', c.label || c.type);
+      l.style.cssText = 'display:flex;gap:8px;padding:4px 0;width:100%'; mk.style.cssText = 'flex:none;width:1.2em;color:var(--muted)'; tx.style.cssText = 'flex:1;min-width:0';
+      l.appendChild(mk); l.appendChild(tx); ul.appendChild(l); lis.push(l);
+    });
+    if (checks.length) { ul.style.cssText = 'display:block;width:100%'; li.appendChild(ul); }
     var fb = fbNode(li), model = D.el('div', 'model'), shown = false;
     model.hidden = true; model.style.whiteSpace = 'pre-wrap'; model.appendChild(D.el('b', 'small muted', 'A model to compare with')); model.appendChild(D.el('br'));
     model.appendChild(D.target(it.model || '')); li.appendChild(model);
-    function live() { var t = ta.value; checks.forEach(function (c, i) { var r = D.check(c, t); lis[i].classList.toggle('ok', !!(t.trim() && r.pass)); lis[i].textContent = (c.label || c.type) + (r.detail && !r.pass ? ' (' + r.detail + ')' : ''); }); }
+    function live() { var t = ta.value; checks.forEach(function (c, i) {
+        var r = D.check(c, t), on = !!(t.trim() && r.pass), l = lis[i];
+        l.classList.toggle('ok', on); l.firstChild.textContent = on ? '\u2713' : '\u25cb'; l.firstChild.style.color = on ? 'var(--good)' : 'var(--muted)';
+        l.lastChild.textContent = (c.label || c.type) + (r.detail && !r.pass ? ' (' + r.detail + ')' : '');
+      }); }
     function showModel() { model.hidden = false; shown = true; }
     var u = {
       get: function () { return ta.value; }, put: function (v) { ta.value = v || ''; live(); }, empty: function () { return !ta.value.trim(); },
@@ -256,7 +310,7 @@
 
   /* ---- persistence ---- */
   function loadAns(key) { var a = D.get('ans', {})[key]; return Array.isArray(a) ? a : []; }
-  function saveAns(key, st) { D.update('ans', {}, function (o) { o[key] = st.map(function (s) { return { a: s.a, s: s.s, t: s.t }; }); }); }
+  function saveAns(key, st) { D.update('ans', {}, function (o) { o[key] = st.map(function (s) { var r = { a: s.a, s: s.s, t: s.t }; if (s.m) r.m = 1; return r; }); }); }
 
   /* ---- keyboard: Enter to next field, Cmd/Ctrl+Enter to check, Esc to leave ---- */
   function keyNav(root, onCheck, finalBtn) {
@@ -279,10 +333,10 @@
     root.setAttribute('aria-label', set.title || KINDS[kind] || kind);
     if (set.title) root.appendChild(D.el('h3', null, set.title));
     if (set.help) root.appendChild(D.el('p', 'muted small', set.help));
-    if (!B) { root.appendChild(D.el('p', 'muted', 'This kind of exercise is not available here.')); return { node: root, units: [], st: [], check: function () { } }; }
+    if (!B) { root.appendChild(D.el('p', 'muted', 'This kind of exercise is not available here.')); return { node: root, units: [], st: [], check: function () { }, redo: function () { return 0; }, tally: function () { return { right: 0, look: 0, open: 0, total: 0 }; } }; }
     var built = B(set.items || [], { ch: ch, setKey: setKey }), units = built.units, saved = loadAns(setKey), wasDone = false;
     root.appendChild(built.node);
-    var st = units.map(function (u, i) { return { a: null, s: (saved[i] && saved[i].s) || '', t: (saved[i] && saved[i].t) || 0 }; });
+    var st = units.map(function (u, i) { return { a: null, s: (saved[i] && saved[i].s) || '', t: (saved[i] && saved[i].t) || 0, m: (saved[i] && saved[i].m) || 0 }; });
     var status = D.el('div', 'small muted'), checkBtn, showBtn;
     status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
 
@@ -295,6 +349,14 @@
       if (!opts.test) status.textContent = d ? 'Set done.' : bad ? (open ? 'Fix the marked lines and check again.' : 'These lines did not work out. Use Show answers to see them.') : '';
       if (d && !wasDone && onDone && !opts.quiet) onDone(set);
       wasDone = d;
+      if (opts.onState) opts.onState();
+    }
+    function addMine(u, i) {
+      if (!u.canMine || !u.fbEl || st[i].m) return;
+      var b = D.btn('Mine means the same', 'btn small ghost', function () {
+        st[i].s = 'ok'; st[i].m = 1; u.mark('good', 'Counted as right. One good version: ' + txh(u.x), null); u.lock(true); sync(); refresh();
+      });
+      u.fbEl.appendChild(document.createTextNode(' ')); u.fbEl.appendChild(b);
     }
     function ref(i) { return setKey + '#' + (i + 1); }
     function mark(u, i, g) {
@@ -304,7 +366,7 @@
         s.s = 'bad'; var extra = opts.test && u.answerHtml ? ' ' + u.answerHtml() : '';
         u.mark('bad', g.fb + extra, null);
         if (!g.noerr) D.error({ ref: ref(i), q: g.q, x: g.x, given: g.given, rule: g.rule });
-        if (s.t >= 2) u.lock(true);
+        if (s.t >= 2) { u.lock(true); addMine(u, i); }
       }
       if (opts.test && u.finalShow) u.finalShow();
     }
@@ -315,7 +377,7 @@
           s.s = 'bad'; if (opts.test) { s.t = 2; u.lock(true); }
           u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : 'Answer this one first.', null); return;
         }
-        s.t = opts.test ? 2 : s.t + 1; mark(u, i, u.grade());
+        s.t = opts.test ? 2 : s.t + 1; mark(u, i, u.grade(s.t));
       });
       sync(); refresh();
     }
@@ -328,12 +390,13 @@
     units.forEach(function (u, i) {
       var s = saved[i]; if (!s) return;
       if (s.a != null) u.put(s.a);
+      if (s.m && s.s === 'ok' && u.canMine) { u.mark('good', 'Counted as right. One good version: ' + txh(u.x), null); u.lock(true); st[i].m = 1; st[i].a = u.get(); return; }
       if (s.s === 'ok') { var g = u.grade(); if (g.ok) { u.mark('good', g.fb, g.say); u.lock(true); } else { st[i].s = ''; } }
       else if (s.s === 'shown') { u.reveal(); u.lock(true); }
       else if (s.s === 'bad') {
         if (u.empty()) { u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : 'Answer this one first.', null); }
-        else { var g2 = u.grade(); if (g2.ok) { st[i].s = ''; } else u.mark('bad', g2.fb + (opts.test && u.answerHtml ? ' ' + u.answerHtml() : ''), null); }
-        if (st[i].t >= 2) u.lock(true);
+        else { var g2 = u.grade(st[i].t); if (g2.ok) { st[i].s = ''; } else u.mark('bad', g2.fb + (opts.test && u.answerHtml ? ' ' + u.answerHtml() : ''), null); }
+        if (st[i].t >= 2) { u.lock(true); addMine(u, i); }
         if (opts.test && u.finalShow) u.finalShow();
       }
       st[i].a = u.get();
@@ -346,7 +409,21 @@
       keyNav(root, check, function () { return checkBtn.disabled ? null : checkBtn; });
       refresh(); wasDone = isDone() && st.length > 0;
     }
-    return { node: root, units: units, st: st, check: check, sync: sync, items: set.items || [] };
+    function firstTime(s) { return s.s === 'ok' && (s.t <= 1 || s.m); }
+    function redo() {
+      var n = 0, first = null;
+      units.forEach(function (u, i) {
+        var s = st[i]; if (!s.s || firstTime(s)) return;
+        u.lock(false); u.put(null); u.mark('', '', null); s.s = ''; s.t = 0; s.m = 0; n++; if (!first) first = root;
+      });
+      sync(); refresh(); return n;
+    }
+    function tally() {
+      var r = { right: 0, look: 0, open: 0, total: st.length };
+      st.forEach(function (s) { if (!s.s) r.open++; else if (firstTime(s)) r.right++; else r.look++; });
+      return r;
+    }
+    return { node: root, units: units, st: st, check: check, sync: sync, items: set.items || [], redo: redo, tally: tally };
   }
 
   D.setView = function (ch, set, setKey, onDone) { return makeSet(ch, set, setKey, {}, onDone).node; };
@@ -375,6 +452,37 @@
     wrap.appendChild(list); panels.forEach(function (p) { wrap.appendChild(p); }); if (btns.length) pick(0);
     return wrap;
   }
+  var VOS = /(^|[^\wáéíóúñ])vosotr[oa]s(?![\wáéíóúñ])/i;
+  function hideRow(r) { return D.lang.code === 'es' && !(D.setting && D.setting('vosotros')) && r.some(function (c) { return VOS.test(plain(c)); }); }
+  var SPK = /^\s*([^\s:][^:]{0,23}):\s+(\S[\s\S]*)$/;
+  function conversation(items) {
+    if (items.length < 2 || !items.every(function (it) { return SPK.test(it.x || ''); })) return null;
+    var wrap = D.el('div', 'conv'), lines = [], who = [], bars = [], play = null, live = null;
+    items.forEach(function (it) {
+      var m = SPK.exec(it.x), en = SPK.exec(it.en || ''), sp = m[1].trim(), side = who.indexOf(sp); if (side < 0) { who.push(sp); side = who.length - 1; }
+      var bub = D.el('div', 'bubble' + (side % 2 ? ' me' : '')), r = D.el('div');
+      bub.appendChild(D.el('b', 'small muted', sp)); bub.appendChild(D.el('br'));
+      r.appendChild(D.target(m[2])); say(r, m[2]); if (it.tr) { r.appendChild(D.el('br')); r.appendChild(D.el('span', 'tr', it.tr)); }
+      bub.appendChild(r); bub.appendChild(D.el('div', 'muted small', en ? en[2] : (it.en || '')));
+      wrap.appendChild(bub); lines.push(m[2]); bars.push(bub);
+    });
+    play = D.btn('Play the conversation', 'btn small', function () {
+      if (live) { live.stop = true; live = null; if (D.stopAudio) D.stopAudio(); play.textContent = 'Play the conversation'; bars.forEach(function (x) { x.style.outline = ''; }); return; }
+      var run = { stop: false }, i = 0; live = run; play.textContent = 'Stop';
+      function done() { if (live === run) live = null; play.textContent = 'Play the conversation'; bars.forEach(function (x) { x.style.outline = ''; }); }
+      (function next() {
+        bars.forEach(function (x) { x.style.outline = ''; });
+        if (run.stop || i >= lines.length) { done(); return; }
+        bars[i].style.outline = '2px solid var(--accent, currentColor)';
+        var p; try { p = D.say(lines[i++]); } catch (e) { p = null; }
+        Promise.resolve(p).then(next, next);
+      })();
+    });
+    wrap.insertBefore(play, wrap.firstChild); play.style.marginBottom = '8px';
+    return wrap;
+  }
+  /* any list of blocks -> one node (grammar pages use this) */
+  D.renderBlocks = function (blocks) { var n = D.el('div', 'blocks'); (blocks || []).forEach(function (b) { n.appendChild(block(b)); }); return n; };
   function block(b) {
     switch (b.t) {
       case 'h': return D.el('h2', null, b.text);
@@ -383,6 +491,7 @@
       case 'model': var m = D.el('div', 'model'); if (b.title) m.appendChild(D.el('h3', null, b.title)); m.appendChild(rich(b.html)); return m;
       case 'list': var ul = D.el('ul'); (b.items || []).forEach(function (h) { ul.appendChild(richEl('li', null, h)); }); return ul;
       case 'ex':
+        var conv = conversation(b.items || []); if (conv) return conv;
         var ex = D.el('ul', 'exs');
         (b.items || []).forEach(function (it) {
           var li = D.el('li'), l = D.el('div'); l.appendChild(D.target(it.x)); say(l, it.x);
@@ -395,6 +504,7 @@
         if (b.head && b.head.length) { var tr0 = D.el('tr'); b.head.forEach(function (h) { var th = D.el('th', null, plain(h)); th.scope = 'col'; tr0.appendChild(th); }); var th0 = D.el('thead'); th0.appendChild(tr0); tb.appendChild(th0); }
         var body = D.el('tbody');
         (b.rows || []).forEach(function (r) {
+          if (hideRow(r)) return;
           var tr = D.el('tr');
           r.forEach(function (cell, ci) {
             var td = D.el('td');
@@ -410,49 +520,80 @@
   }
 
   /* ---- lesson screen ---- */
-  function wordsTable(c, L) {
-    var ref = c.id + '/lesson/' + L.id, words = L.words || [], hasTr = words.some(function (w) { return w.tr; }), saved = {};
+  function wordsList(c, L) {
+    var ref = c.id + '/lesson/' + L.id, words = (L.words || []).filter(function (w) { return !hideRow([w.x]); }), saved = {};
     D.get('words', []).forEach(function (w) { saved[w.x] = 1; });
-    var wrap = D.el('div', 'tablewrap'), tb = D.el('table', 't'), head = D.el('tr');
-    ['Word', 'Meaning'].concat(hasTr ? ['Sounds like'] : []).concat(['']).forEach(function (h) { var th = D.el('th', null, h); th.scope = 'col'; head.appendChild(th); });
-    var th0 = D.el('thead'); th0.appendChild(head); tb.appendChild(th0);
-    var body = D.el('tbody');
+    var ul = D.el('ul', 'words2'); ul.style.cssText = 'list-style:none;padding:0;margin:8px 0 18px';
     words.forEach(function (w) {
-      var tr = D.el('tr'), a = D.el('td'), b = D.el('td'), act = D.el('td');
-      a.appendChild(D.target(w.x)); say(a, w.x); b.appendChild(D.el('span', null, w.en)); tr.appendChild(a); tr.appendChild(b);
-      if (hasTr) tr.appendChild(D.el('td', 'tr', w.tr || ''));
+      var li = D.el('li'), a = D.el('span', 'wx');
+      li.style.cssText = 'break-inside:avoid;padding:4px 0;border-bottom:1px dotted var(--line)';
+      a.appendChild(D.target(w.x)); say(a, w.x); li.appendChild(a);
+      if (w.tr) li.appendChild(D.el('span', 'tr', ' ' + w.tr));
+      li.appendChild(D.el('span', 'muted', ' ' + w.en));
       var btn = D.btn(saved[w.x] ? 'Saved' : 'Save', 'btn small ghost', function () {
         D.update('words', [], function (list) { if (!list.some(function (e) { return e.x === w.x; })) list.unshift({ x: w.x, en: w.en, ts: D.now(), ref: ref }); });
         btn.textContent = 'Saved'; btn.disabled = true;
       });
-      btn.setAttribute('aria-label', 'Save ' + w.x + ' to the notebook'); btn.disabled = !!saved[w.x]; act.appendChild(btn); tr.appendChild(act); body.appendChild(tr);
+      btn.setAttribute('aria-label', 'Save ' + w.x + ' to the notebook'); btn.disabled = !!saved[w.x]; btn.style.marginInlineStart = '8px'; li.appendChild(btn); ul.appendChild(li);
     });
-    tb.appendChild(body); wrap.appendChild(tb); return wrap;
+    return ul;
   }
+  function minsOf(part, it) { return D.mins ? D.mins(part, it) : (it && it.m) || 0; }
   D.screen('part:lesson', function (host, args) {
-    var c = args.ch, L = args.item; if (!L) { host.appendChild(D.el('p', 'muted', 'There are no lessons in this chapter yet.')); return; }
-    var at = (args.list || []).indexOf(L) + 1;
-    host.appendChild(D.el('div', 'tag', c.band + ' ' + c.n + (at ? ' · Lesson ' + at + ' of ' + args.list.length : '')));
-    host.appendChild(D.el('h1', null, L.title));
-    if (L.canDo) host.appendChild(D.el('p', 'muted', 'You will be able to: ' + L.canDo));
-    if (L.intro) host.appendChild(D.el('p', 'intro', L.intro));
-    if ((L.words || []).length) { host.appendChild(D.el('h2', null, 'Words')); host.appendChild(wordsTable(c, L)); }
-    (L.blocks || []).forEach(function (b) { host.appendChild(block(b)); });
-    var sets = L.sets || [];
-    if (sets.length) host.appendChild(D.el('h2', null, 'Practice'));
-    sets.forEach(function (s, i) { host.appendChild(D.setView(c, s, c.id + '/' + L.id + '/' + i)); });
+    var c = args.ch, L = args.item; if (!L) { host.appendChild(D.el('p', 'muted', 'There are no lessons in this unit yet.')); return; }
+    var list = args.list || c.lessons || [], at = list.indexOf(L) + 1;
+    if (D.stepHeader) D.stepHeader(host, c, 'lesson', L);
+    else { host.appendChild(D.el('div', 'tag', c.band + ' ' + c.n + (at ? ' · Lesson ' + at + ' of ' + list.length : ''))); host.appendChild(D.el('h1', null, L.title)); }
+    var nav = D.el('div', 'row'), secs = {};
+    function jump(label, key) { var b = D.btn(label, 'btn small', function () { if (secs[key]) secs[key].scrollIntoView({ block: 'start' }); }); nav.appendChild(b); }
+    host.appendChild(nav);
+    var exp = D.el('section'); secs.e = exp; host.appendChild(exp);
+    exp.appendChild(D.el('h2', null, 'Explanation'));
+    if (L.canDo) exp.appendChild(D.el('p', 'muted', 'You will be able to: ' + L.canDo));
+    if (L.intro) exp.appendChild(D.el('p', 'intro', L.intro));
+    exp.appendChild(D.renderBlocks(L.blocks));
+    jump('Explanation', 'e');
+    if ((L.words || []).length) { var ws = D.el('section'); secs.w = ws; ws.appendChild(D.el('h2', null, 'Words')); ws.appendChild(wordsList(c, L)); host.appendChild(ws); jump('Words', 'w'); }
+    var sets = L.sets || [], insts = [], ready = false, sumNode = D.el('div', 'panel');
+    sumNode.setAttribute('aria-live', 'polite');
+    var ps = D.el('section'); secs.p = ps; host.appendChild(ps);
+    if (sets.length) { ps.appendChild(D.el('h2', null, 'Practice')); jump('Practice', 'p'); }
+    function tally() { var t = { right: 0, look: 0, open: 0, total: 0 }; insts.forEach(function (x) { var r = x.tally(); t.right += r.right; t.look += r.look; t.open += r.open; t.total += r.total; }); return t; }
+    function summary() {
+      D.clear(sumNode); var t = tally(), nextL = at ? list[at] : null, p = D.el('p', 'lead');
+      sumNode.appendChild(D.el('h3', null, 'How this lesson went'));
+      if (!t.total) p.textContent = 'This lesson has no exercises.';
+      else p.textContent = t.right + ' of ' + t.total + ' right first time.';
+      sumNode.appendChild(p);
+      if (t.look) {
+        var r = D.el('p', null, t.look + ' to look at. '); r.appendChild(D.btn('Redo these', 'btn small', function () {
+          var first = null; insts.forEach(function (x) { if (x.redo() && !first) first = x.node; }); ready = true; summary(); if (first) first.scrollIntoView({ block: 'start' });
+        })); sumNode.appendChild(r);
+      }
+      if (t.open) sumNode.appendChild(D.el('p', 'muted', t.open + (t.open === 1 ? ' exercise is' : ' exercises are') + ' not answered yet.'));
+      var n = D.el('p'), a = D.el('a');
+      if (nextL) { a.href = '#/ch/' + c.id + '/lesson/' + encodeURIComponent(nextL.id); a.textContent = 'Next: Lesson ' + (at + 1) + ', ' + nextL.title + (minsOf('lesson', nextL) ? ', about ' + minsOf('lesson', nextL) + ' min' : ''); }
+      else { a.href = D.nextHash(c, 'lesson', L.id); a.textContent = 'Next: the following step in this unit'; }
+      n.appendChild(a); sumNode.appendChild(n);
+      return sumNode;
+    }
+    sets.forEach(function (s, i) {
+      var inst = makeSet(c, s, c.id + '/' + L.id + '/' + i, { onState: function () { if (ready) summary(); } }, null); insts.push(inst); ps.appendChild(inst.node);
+    });
+    ready = true; summary();
     D.dock.rules(L.rules || []); D.dock.ref(c.id + '/lesson/' + L.id);
-    host.appendChild(D.footer(c, 'lesson', L.id));
+    if (!D.stepHeader) { host.appendChild(sumNode); }
+    host.appendChild(D.footer(c, 'lesson', L.id, { check: function () { return { left: tally().open, what: 'exercises', panel: summary() }; }, summary: function () { return summary(); } }));
   });
 
   /* ---- chapter test ---- */
   D.screen('part:test', function (host, args) {
-    var c = args.ch, T = args.item; if (!T) { host.appendChild(D.el('p', 'muted', 'This chapter has no test yet.')); return; }
+    var c = args.ch, T = args.item; if (!T) { host.appendChild(D.el('p', 'muted', 'This unit has no test yet.')); return; }
     var markKey = c.id + '/test';
     function render() {
       D.clear(host); var H = D.el('div'); host.appendChild(H);
-      H.appendChild(D.el('div', 'tag', c.band + ' ' + c.n));
-      H.appendChild(D.el('h1', null, 'Chapter test'));
+      if (D.stepHeader) D.stepHeader(H, c, 'test', T);
+      else { H.appendChild(D.el('div', 'tag', c.band + ' ' + c.n)); H.appendChild(D.el('h1', null, 'Unit test')); }
       H.appendChild(D.el('p', 'muted', 'Answer what you can, then check everything once at the end. You see what was wrong and which lessons to look at again. You can take the test again afterwards.'));
       var order = [], by = {};
       T.items.forEach(function (it) { var k = it.kind || 'choose'; if (!by[k]) { by[k] = []; order.push(k); } by[k].push(it); });
@@ -500,7 +641,7 @@
       checkBtn = D.btn('Check my answers', 'btn primary', finish); bar.appendChild(checkBtn);
       keyNav(H, finish, function () { return bar.contains(checkBtn) ? checkBtn : null; });
       if (D.get('ans', {})[markKey]) { bar.removeChild(checkBtn); retakeBtn(); results(); }
-      H.appendChild(D.footer(c, 'test', T.id));
+      H.appendChild(D.footer(c, 'test', T.id, { check: function () { var left = 0; if (!D.get('ans', {})[markKey]) insts.forEach(function (x) { x.units.forEach(function (u) { if (u.empty()) left++; }); }); return { left: left, what: 'questions' }; } }));
     }
     render();
   });

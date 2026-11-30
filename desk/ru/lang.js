@@ -1,5 +1,15 @@
 /* DESK Russian adapter */
-Desk.lang = Desk.lite({ code: 'ru', latin: true, name: 'Russian', bcp: 'ru-RU', app: 'russkiy', appName: 'Svobodno', glob: 'RU', text: window.RU, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true,
+Desk.lang = Desk.lite({ conj: { tenses: function (v) {
+    var P = ['я', 'ты', 'он / она / оно', 'мы', 'вы', 'они'], inf = v.inf, pr = Array.isArray(v.pres) ? v.pres : null, fu = Array.isArray(v.fut) ? v.fut : null, pa = v.past || {}, im = v.imp || {};
+    function arr(a) { return a && a.some(Boolean) ? P.map(function (p, i) { return [p, a[i]]; }) : []; }
+    var BUD = ['бу́ду', 'бу́дешь', 'бу́дет', 'бу́дем', 'бу́дете', 'бу́дут'];
+    var asp = v.asp === 'p' ? 'perfective' : v.asp === 'i' ? 'imperfective' : 'both aspects';
+    return [{ id: 'pres', name: 'Present', te: 'настоящее время', rows: v.asp === 'p' ? [] : arr(pr) },
+      { id: 'past', name: 'Past (' + asp + ')', te: 'прошедшее время', rows: [['он (a man)', pa.m], ['она (a woman)', pa.f], ['оно (it)', pa.n], ['они, мы, вы (more than one)', pa.pl]] },
+      { id: 'fut', name: 'Future', te: 'будущее время', rows: fu ? arr(fu) : (v.asp === 'p' ? arr(pr) : P.map(function (p, i) { return [p, BUD[i] + ' ' + inf]; })) },
+      { id: 'imp', name: 'Command', te: 'повелительное наклонение', rows: [['ты', im.sg], ['вы', im.pl]] },
+      { id: 'nonfinite', name: 'Other forms', te: 'другие формы', rows: [['infinitive', inf]].concat(v.pair ? [['aspect partner', v.pair]] : []) }];
+  } }, code: 'ru', latin: true, audioFile: 'audio.js', audioSuffix: '|ru', name: 'Russian', bcp: 'ru-RU', app: 'russkiy', appName: 'Svobodno', glob: 'RU', text: window.RU, data: ['verbs.js', 'words.js', 'nouns.js'], arrayForms: true,
   accents: 'йцукенгшщзхъфывапролджэячсмитьбюё'.split(''), nearNote: 'Right, but look at the spelling',
   bare: function (s) { return String(s).normalize('NFC').replace(/\u0301/g, '').toLowerCase().replace(/ё/g, 'е'); },
   path: function (p, e) {

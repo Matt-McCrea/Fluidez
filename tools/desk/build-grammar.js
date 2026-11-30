@@ -1,0 +1,99 @@
+/* node tools/desk/build-grammar.js <lang> [--lenient]
+ * Writes desk/<lang>/data/grammar.js = window.DESK_GRAMMAR = {groups:[{title, pages:[...]}]}.
+ * es: merges tools/desk/src/es/grammar-*.json ({groups:[{title,pages}]}), validates ids, see links, lesson ids, block types.
+ * fr nl ru ar ga: one page per card of the phone app (<app>/data/cards.js), plus tools/desk/src/<lang>/grammar-links.json
+ *   {cardId:{keywords:[],lessons:[],level,group,see:[]}} when present.
+ * Errors stop the write unless --lenient. */
+'use strict';
+const fs = require('fs'), vm = require('vm'), path = require('path'), R = path.resolve(__dirname, '../..') + '/';
+const lang = process.argv[2], lenient = process.argv.includes('--lenient');
+const APP = { fr: ['francais', 'FR'], nl: ['nederlands', 'NL'], ru: ['russkiy', 'RU'], ar: ['arabiya', 'AR'], ga: ['gaeilge', 'GA'] };
+if (!lang || !(lang === 'es' || APP[lang])) { console.error('usage: node tools/desk/build-grammar.js <es|fr|nl|ru|ar|ga> [--lenient]'); process.exit(2); }
+const src = R + 'tools/desk/src/' + lang + '/', outFile = R + 'desk/' + lang + '/data/grammar.js';
+const errs = [], warns = [];
+const BLOCKS = new Set(['h', 'p', 'table', 'ex', 'note', 'tabs', 'model', 'list']);
+const FIRST = 'Verb tenses';
+const readJson = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+
+/* lesson ids of the course */
+const lessonIds = new Set();
+try { const cs = { window: {} }; vm.runInNewContext(fs.readFileSync(R + 'desk/' + lang + '/data/course.js', 'utf8'), cs); cs.window.DESK_COURSE.chapters.forEach(c => (c.lessons || []).forEach(l => lessonIds.add(l.id))); } catch (e) { warns.push('no course data: lesson ids not checked'); }
+
+let groups = [];
+if (lang === 'es') {
+  const files = fs.readdirSync(src).filter(f => /^grammar.*\.json$/.test(f) && f !== 'grammar-links.json').sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+  if (!files.length) { console.error('no tools/desk/src/es/grammar-*.json yet'); process.exit(1); }
+  files.forEach(f => {
+    let j; try { j = readJson(src + f); } catch (e) { errs.push(f + ': invalid JSON: ' + e.message); return; }
+    (j.groups || []).forEach(g => {
+      let t = groups.find(x => x.title === g.title); if (!t) groups.push(t = { title: g.title, pages: [] });
+      (g.pages || []).forEach(p => { p._file = f; t.pages.push(p); });
+    });
+  });
+} else {
+  const [app, G] = APP[lang], c = {}; c.window = c; vm.runInNewContext(fs.readFileSync(R + app + '/data/cards.js', 'utf8'), c);
+  const cards = c[G + '_CARDS']; if (!cards) { console.error('no ' + G + '_CARDS'); process.exit(1); }
+  let links = {}; try { links = readJson(src + 'grammar-links.json'); } catch (e) { /* none yet */ }
+  const MAP = {
+    fr: { 'Verbs': ['groupes', 'accord', 'pronominaux', 'subjonctif'], 'Nouns, articles and adjectives': ['genre', 'partitif', 'adj'], 'Pronouns': ['pronoms', 'y-en'], 'Sentences': ['negation', 'questions', 'comparer', 'prepositions'], 'Numbers': ['nombres'] },
+    nl: { 'Verbs': ['kofschip', 'scheid', 'modaal', 'wederkerend'], 'Nouns, adjectives and pronouns': ['dehet', 'adj', 'mv', 'dim', 'pron', 'ref', 'getallen'], 'Sentences': ['volgorde', 'bijzin', 'te', 'geen', 'er', 'verg'] },
+    ru: { 'Verbs': ['vid', 'dvizhenie', 'sya', 'nravitsya'], 'Nouns, adjectives and pronouns': ['padezhi', 'genpl', 'chisla', 'prilag', 'poss', 'pronouns', 'kotoryy'], 'Sentences': ['net', 'time'], 'Sounds and spelling': ['stress'] },
+    ar: { 'Verbs': ['persons', 'forms', 'weak', 'subject'], 'Sounds and script': ['harakat', 'article'], 'Words': ['root', 'plural', 'gender', 'mutabaqa', 'things', 'damair', 'numbers'], 'Sentences': ['nominal', 'idafa'], 'About the language': ['dialects'] },
+    ga: { 'Verbs': ['dep', 'copail'], 'Sounds and spelling': ['seimhiu', 'uru', 'prefix'], 'Sentences': ['freagair', 'ceist'], 'Nouns and prepositions': ['forainm', 'ginideach'], 'Numbers, time and dates': ['uimhreacha', 'clog', 'laethanta', 'fad'] }
+  }[lang];
+  const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const md = s => esc(s).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+  const cell = s => esc(s).replace(/\[([^\]]*)\]/g, '<b>$1</b>').replace(/\n/g, '<br>');
+  const plain = s => String(s == null ? '' : s).replace(/\*/g, '').replace(/\[|\]/g, '');
+  const tbl = t => ({ t: 'table', head: (t.head || []).map(cell), rows: (t.rows || []).map(r => r.map(cell)) });
+  const first = s => { s = plain(s).trim(); const m = s.match(/^.{20,170}?[.!?](\s|$)/); return m ? m[0].trim() : s.slice(0, 170); };
+  const tenses = { title: FIRST, pages: [] }, byTitle = {};
+  Object.keys(cards).forEach(id => {
+    const k = cards[id], l = links[id] || {}, blocks = [];
+    if ((k.when || []).length) { blocks.push({ t: 'h', text: 'When to use it' }); blocks.push({ t: 'list', items: k.when.map(w => md(w.en)) }); }
+    if (k.how && k.how.en) { blocks.push({ t: 'h', text: 'How it is formed' }); blocks.push({ t: 'p', html: md(k.how.en) }); }
+    if (k.tables && k.tables.length) k.tables.forEach(t => { if (t.title && t.title.en) blocks.push({ t: 'h', text: t.title.en }); blocks.push(tbl(t)); });
+    else if (k.table) blocks.push(tbl(k.table));
+    if ((k.ex || []).length) { blocks.push({ t: 'h', text: 'Examples' }); blocks.push({ t: 'ex', items: k.ex.map(e => ({ x: e[lang], en: e.en })).filter(e => e.x) }); }
+    if (k.irr && k.irr.length) { blocks.push({ t: 'h', text: 'Irregular verbs' }); blocks.push({ t: 'tabs', tabs: k.irr.map(v => ({ label: plain(v.v) + (v.en ? ' (' + plain(v.en) + ')' : ''), blocks: [tbl(v)] })) }); }
+    if (k.tip && k.tip.en) blocks.push({ t: 'note', html: md(k.tip.en) });
+    const kw = [...new Set([].concat(l.keywords || [], plain(k.name.en).toLowerCase().split(/[:,]\s*/), [plain(k.name[lang]).toLowerCase(), plain(k.name.en).toLowerCase()]).filter(Boolean))];
+    const page = { id, title: l.title || plain(k.name.en), te: plain(k.name[lang]), short: first((k.when && k.when[0] && k.when[0].en) || (k.how && k.how.en) || ''), level: l.level || 'A1', keywords: kw, blocks, lessons: l.lessons || [], see: l.see || [] };
+    if (k.kind === 'tense') { page.tense = id; tenses.pages.push(page); return; }
+    let g = l.group || Object.keys(MAP).find(n => MAP[n].includes(id)); if (!g) { g = 'More grammar'; warns.push(id + ' has no group'); }
+    (byTitle[g] = byTitle[g] || { title: g, pages: [] }).pages.push(page);
+  });
+  groups = [tenses].concat(Object.keys(MAP).filter(n => byTitle[n]).map(n => byTitle[n]), Object.keys(byTitle).filter(n => !MAP[n]).map(n => byTitle[n]));
+  groups.forEach(g => g.pages.sort((a, b) => 0));
+}
+/* tenses first */
+groups.sort((a, b) => (b.title === FIRST) - (a.title === FIRST));
+
+/* ---- validation ---- */
+const ids = new Set(), DASH = /—|–| - /;
+const all = groups.reduce((a, g) => a.concat(g.pages), []);
+all.forEach(p => { if (p.id) { if (ids.has(p.id)) errs.push('duplicate id ' + p.id); ids.add(p.id); } });
+function checkBlock(p, b, where) {
+  if (!b || !BLOCKS.has(b.t)) { errs.push(p.id + ': ' + where + ' unknown block type ' + (b && b.t)); return; }
+  if (b.t === 'tabs') (b.tabs || []).forEach(t => (t.blocks || []).forEach(bb => checkBlock(p, bb, where + '/tabs')));
+  if (b.t === 'table' && !(Array.isArray(b.rows) && b.rows.every(Array.isArray))) errs.push(p.id + ': ' + where + ' table without rows');
+  if (b.t === 'ex' && !(b.items || []).every(i => i.x && i.en)) errs.push(p.id + ': ex item without x and en');
+  if (b.t === 'list' && !Array.isArray(b.items)) errs.push(p.id + ': list without items');
+}
+all.forEach(p => {
+  ['id', 'title', 'short'].forEach(f => { if (!p[f]) errs.push((p.id || '?') + ': missing ' + f); });
+  if (p.id && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id)) errs.push(p.id + ': id is not kebab case');
+  if (!/^(A1|A2|B1|B2|C1)$/.test(p.level || '')) errs.push(p.id + ': bad level ' + p.level);
+  if (!Array.isArray(p.blocks) || !p.blocks.length) errs.push(p.id + ': no blocks');
+  (p.blocks || []).forEach((b, i) => checkBlock(p, b, 'block ' + i));
+  (p.see || []).forEach(s => { if (!ids.has(s)) errs.push(p.id + ': see link to missing page ' + s); });
+  if (lessonIds.size) p.lessons = (p.lessons || []).filter(l => { if (lessonIds.has(l)) return true; errs.push(p.id + ': unknown lesson id ' + l); return false; });
+  if (!Array.isArray(p.keywords)) p.keywords = [];
+  if (DASH.test(JSON.stringify([p.title, p.short, p.blocks]).replace(/<[^>]*>/g, ''))) warns.push(p.id + ': has a dash in learner text');
+  delete p._file;
+});
+if (errs.length) { console.error(errs.length + ' error(s):\n  ' + errs.slice(0, 80).join('\n  ')); if (!lenient) { console.error('nothing written (use --lenient to write anyway)'); process.exit(1); } }
+if (warns.length) console.warn(warns.length + ' warning(s):\n  ' + warns.slice(0, 40).join('\n  '));
+fs.mkdirSync(path.dirname(outFile), { recursive: true });
+fs.writeFileSync(outFile, '/* GENERATED by tools/desk/build-grammar.js. Do not edit. */\nwindow.DESK_GRAMMAR=' + JSON.stringify({ groups }) + ';\n');
+console.log(lang + ': ' + groups.length + ' groups, ' + all.length + ' pages -> desk/' + lang + '/data/grammar.js');

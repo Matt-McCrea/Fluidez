@@ -1,5 +1,11 @@
 /* DESK Irish adapter */
-Desk.lang = Desk.lite({ code: 'ga', name: 'Irish', bcp: 'ga-IE', app: 'gaeilge', appName: 'Líofa', glob: 'GA', text: window.GA,
+Desk.lang = Desk.lite({ conj: { tenses: function (v) {
+    var f = v.f || {}, P = [['mé', 'me'], ['tú', 'tu'], ['sé', 'se'], ['sí', 'si'], ['muid', 'muid'], ['sibh', 'sibh'], ['siad', 'siad'], ['saor (someone, autonomous)', 'saor']];
+    function rows(t) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { return [p[0], o[p[1]][0]]; }) : []; }
+    return [{ id: 'lait', name: 'Present', te: 'an aimsir láithreach', rows: rows('lait') }, { id: 'caite', name: 'Past', te: 'an aimsir chaite', rows: rows('caite') }, { id: 'fhaist', name: 'Future', te: 'an aimsir fháistineach', rows: rows('fhaist') },
+      { id: 'coinn', name: 'Conditional', te: 'an modh coinníollach', rows: rows('coinn') }, { id: 'gnath', name: 'Past habitual (used to)', te: 'an aimsir ghnáthchaite', rows: rows('gnath') }, { id: 'ord', name: 'Command', te: 'an modh ordaitheach', rows: rows('ord') },
+      { id: 'nonfinite', name: 'Other forms', te: 'foirmeacha eile', rows: [['verbal noun (-ing)', v.vn], ['verbal adjective (done)', v.va]] }];
+  } }, code: 'ga', name: 'Irish', bcp: 'ga-IE', app: 'gaeilge', appName: 'Líofa', glob: 'GA', text: window.GA,
   accents: ['á', 'é', 'í', 'ó', 'ú', 'Á', 'É', 'Í', 'Ó', 'Ú'], nearNote: 'Right, but look at the long marks',
   wordRe: /[\p{L}\p{M}]+(?:[-'’][\p{L}\p{M}]+)*/gu,
   prefixes: function (k) { var out = []; try { var d = window.GA.demutate(k); (Array.isArray(d) ? d : [d]).forEach(function (x) { if (x && x !== k) out.push(x); }); } catch (e) {} return out; },

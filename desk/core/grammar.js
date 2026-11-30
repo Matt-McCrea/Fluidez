@@ -1,0 +1,143 @@
+/* DESK grammar: the contents page, one page per question, and the old lesson links.
+ * Data: window.DESK_GRAMMAR = {groups:[{title, pages:[{id,title,te,short,level,keywords,blocks,lessons,see}]}]}
+ * Load after dock.js (this screen replaces the old grammar index). Also offers D.gram for the Verbs screen. */
+(function () {
+  'use strict';
+  var D = window.Desk, pageIndex = null;
+
+  function norm(s) { return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9Ѐ-ӿ؀-ۿ ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function words(s) { return norm(s).split(' ').filter(Boolean); }
+  function data() { return window.DESK_GRAMMAR || { groups: [] }; }
+  function index() {
+    if (pageIndex && pageIndex.src === window.DESK_GRAMMAR) return pageIndex;
+    var ix = { src: window.DESK_GRAMMAR, byId: {}, list: [] };
+    data().groups.forEach(function (g) { (g.pages || []).forEach(function (p) { p._group = g.title; ix.byId[p.id] = p; ix.list.push(p); }); });
+    return (pageIndex = ix);
+  }
+  function load() {
+    if (window.DESK_GRAMMAR) return Promise.resolve(); if (!D.script) return Promise.resolve();
+    return D.script('data/grammar.js').catch(function () { /* no grammar book for this language yet */ });
+  }
+  function has(q, p) {
+    var qs = words(q); if (!qs.length) return true;
+    var hay = ' ' + norm([p.title, p.te, p.short, (p.keywords || []).join(' ')].join(' ')) + ' ';
+    return qs.every(function (w) { return hay.indexOf(' ' + w) >= 0; });
+  }
+  function tgt(text, cls) { var s = D.el('span', cls || 'tx', text); s.lang = D.lang.bcp; s.dir = D.lang.dir; return s; }
+
+  /* the page for a conjugation table: a page in the first group whose title holds the tense name, the shortest such title */
+  function forTense(t) {
+    var ix = index(), want = norm(t.name).replace(/ \(.*$/, ''), te = norm(t.te || ''), best = null, byId = ix.byId[t.id];
+    if (byId) return byId;
+    ix.list.forEach(function (p) {
+      var ti = ' ' + norm(p.title) + ' ', ok = ti.indexOf(' ' + want + ' ') >= 0 || (te && norm(p.te || '') === te) || (p.tense && p.tense === t.id);
+      if (ok && (!best || norm(p.title).length < norm(best.title).length) && ((data().groups[0] && p._group === data().groups[0].title) || p.tense === t.id)) best = p;
+    });
+    return best;
+  }
+  D.gram = { data: data, index: index, load: load, forTense: forTense, norm: norm };
+
+  function chapterOf(lessonId) {
+    var hit = null; (D.course().chapters || []).forEach(function (c) { (c.lessons || []).forEach(function (l) { if (!hit && l.id === lessonId) hit = { c: c, l: l }; }); });
+    return hit;
+  }
+
+  /* ---- contents ---- */
+  function contents(host, missing) {
+    host.appendChild(D.el('h1', null, 'Grammar'));
+    host.appendChild(D.el('p', 'lead muted', missing ? 'There is no grammar page called "' + missing + '". Pick one below.' : 'Look up how something works. Each page gives the short answer, then the details, then the lessons that teach it.'));
+    var q = '', body = D.el('div', 'gcontents');
+    var f = D.el('input', 'field'); f.type = 'search'; f.placeholder = 'Filter these pages'; f.setAttribute('aria-label', 'Filter grammar pages'); f.addEventListener('input', function () { q = f.value; draw(); });
+    var bar = D.el('div', 'filterbar'); bar.appendChild(f); host.classList.add('wide'); host.appendChild(bar);
+    if (data().groups.length > 2) { var cb = D.el('div', 'chipsbar'); data().groups.forEach(function (g, i) { cb.appendChild(D.btn(g.title, 'chip2', function () { var t = body.querySelector('[data-g="' + i + '"]'); if (t) { var y = t.getBoundingClientRect().top + window.scrollY - 80; window.scrollTo(0, y); } })); }); host.appendChild(cb); }
+    host.appendChild(body);
+    function draw() {
+      D.clear(body); var shown = 0;
+      data().groups.forEach(function (g, gi) {
+        var ps = (g.pages || []).filter(function (p) { return has(q, p); }); if (!ps.length) return; shown += ps.length;
+        var sec = D.el('section', 'ggroup'); sec.dataset.g = gi; sec.appendChild(D.el('h2', null, g.title));
+        var ul = D.el('ul', 'glist');
+        ps.forEach(function (p) {
+          var li = D.el('li'), a = D.el('a', 'gitem'); a.href = '#/grammar/' + encodeURIComponent(p.id);
+          var top = D.el('span', 'gtop'); top.appendChild(D.el('b', null, p.title));
+          if (p.te) { top.appendChild(document.createTextNode(' ')); top.appendChild(tgt(p.te, 'tx te small muted')); }
+          if (p.level) { top.appendChild(document.createTextNode(' ')); top.appendChild(D.el('span', 'tag', p.level)); }
+          a.appendChild(top); if (p.short) a.appendChild(D.el('span', 'gshort muted', p.short)); li.appendChild(a); ul.appendChild(li);
+        });
+        sec.appendChild(ul); body.appendChild(sec);
+      });
+      if (!shown) body.appendChild(D.el('p', 'muted', data().groups.length ? 'No pages match. Try fewer words.' : 'The grammar pages for this language are not here yet.'));
+    }
+    draw();
+  }
+
+  /* ---- one page ---- */
+  function page(host, p) {
+    var back = D.el('a', 'small', 'All grammar'); back.href = '#/grammar'; host.appendChild(back);
+    var h = D.el('h1', null, p.title);
+    if (p.te) { h.appendChild(document.createTextNode(' ')); h.appendChild(tgt(p.te, 'tx te small muted')); }
+    if (p.level) { h.appendChild(document.createTextNode(' ')); h.appendChild(D.el('span', 'tag', p.level)); }
+    host.appendChild(h);
+    if (p.short) { var box = D.el('div', 'panel gshortbox'); box.appendChild(D.el('p', null, p.short)); host.appendChild(box); }
+    if (D.renderBlocks) host.appendChild(D.renderBlocks(p.blocks || [])); else (p.blocks || []).forEach(function (b) { if (b.html) host.appendChild(D.html('p', null, b.html)); else if (b.text) host.appendChild(D.el('h2', null, b.text)); });
+    if (p.tense || /tense/i.test(p._group || '')) miniBox(host, p);
+    var ls = (p.lessons || []).map(chapterOf).filter(Boolean);
+    if (ls.length) {
+      var s = D.el('section', 'glessons'); s.appendChild(D.el('h2', null, 'Lessons on this')); var ul = D.el('ul', 'glist');
+      ls.forEach(function (x) {
+        var li = D.el('li'), a = D.el('a', D.isDone && D.isDone(x.c.id, 'lesson', x.l.id) ? 'done' : '');
+        a.href = '#/ch/' + x.c.id + '/lesson/' + encodeURIComponent(x.l.id);
+        if (D.lessonTitle) a.appendChild(D.lessonTitle(x.l)); else a.textContent = x.l.title;
+        li.appendChild(a); li.appendChild(document.createTextNode(' '));
+        li.appendChild(D.el('span', 'small muted', (D.unitName ? D.unitName(x.c) : 'Unit ' + x.c.n) + ', ' + (D.levelName ? D.levelName(x.c.band) : x.c.band))); ul.appendChild(li);
+      });
+      s.appendChild(ul); host.appendChild(s);
+    }
+    var see = (p.see || []).map(function (id) { return index().byId[id]; }).filter(Boolean);
+    if (see.length) {
+      var s2 = D.el('section', 'gsee'); s2.appendChild(D.el('h2', null, 'See also')); var u2 = D.el('ul', 'glist');
+      see.forEach(function (o) { var li = D.el('li'), a = D.el('a', null, o.title); a.href = '#/grammar/' + encodeURIComponent(o.id); li.appendChild(a); if (o.short) li.appendChild(D.el('span', 'small muted', ' ' + o.short)); u2.appendChild(li); });
+      s2.appendChild(u2); host.appendChild(s2);
+    }
+    if (D.dock && D.dock.ref) D.dock.ref('grammar/' + p.id);
+  }
+
+  /* "Conjugate any verb in this tense" */
+  function miniBox(host, p) {
+    var C = D.lang && D.lang.conj; if (!C) return;
+    var box = D.el('section', 'panel gmini'); box.appendChild(D.el('h2', null, 'Conjugate any verb in this tense'));
+    var row = D.el('div', 'row'), inp = D.input ? D.input({ label: 'A verb' }) : D.el('input', 'field'); inp.placeholder = 'A verb, such as ' + ((C.list()[0] || {}).inf || '');
+    var go = D.btn('Show', 'btn primary'), out = D.el('div', 'gminiout', ''); row.appendChild(inp); row.appendChild(go); box.appendChild(row); box.appendChild(out);
+    function pick(tables) {
+      var w = norm(p.title), best = null;
+      tables.forEach(function (t) { if (t.id === 'nonfinite') return; var n = norm(t.name).replace(/ \(.*$/, ''); if ((p.tense === t.id || (' ' + w + ' ').indexOf(' ' + n + ' ') >= 0 || (t.te && norm(t.te) === norm(p.te || '#'))) && (!best || n.length > norm(best.name).length)) best = t; });
+      return best;
+    }
+    function run() {
+      D.clear(out); var q = inp.value.trim(); if (!q) return;
+      (D.lang.ready ? D.lang.ready() : Promise.resolve()).then(function () {
+        var hits = C.find(q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'That verb is not in the list.')); return; }
+        var t = pick(C.tables(hits[0].inf)); if (!t) { out.appendChild(D.el('p', 'muted', 'This page has no table for that verb.')); var l0 = D.el('a', null, 'Open every tense of ' + hits[0].inf); l0.href = '#/verbs/' + encodeURIComponent(hits[0].inf); out.appendChild(l0); return; }
+        out.appendChild(D.el('h3', null, hits[0].inf + ' (' + hits[0].en + ')'));
+        var tb = D.el('table', 't'); t.rows.forEach(function (r) { var tr = D.el('tr'); tr.appendChild(D.el('th', null, r[0])); var td = D.el('td'); if (r[2]) { var sp = D.el('span', 'tx'); sp.lang = D.lang.bcp; sp.dir = D.lang.dir; sp.innerHTML = r[2]; td.appendChild(sp); } else td.appendChild(tgt(r[1])); var sb = D.sayBtn && D.sayBtn(r[1]); if (sb) { td.appendChild(document.createTextNode(' ')); td.appendChild(sb); } tr.appendChild(td); tb.appendChild(tr); });
+        var wrap = D.el('div', 'tablewrap'); wrap.appendChild(tb); out.appendChild(wrap);
+        var a = D.el('a', 'small', 'Every tense of ' + hits[0].inf); a.href = '#/verbs/' + encodeURIComponent(hits[0].inf); out.appendChild(a);
+      });
+    }
+    go.addEventListener('click', run); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(); } });
+    host.appendChild(box);
+  }
+
+  D.screen('grammar', function (host, args) {
+    var want = args && args.id, at = location.hash; host.classList.add('wide');
+    load().then(function () {
+      if (location.hash !== at) return;
+      if (want) {
+        var p = index().byId[want]; if (p) { page(host, p); return; }
+        var id = want, al = window.DESK_ALIASES && window.DESK_ALIASES[id]; if (al) id = al.split('/').slice(1).join('/');
+        var hit = chapterOf(id); if (hit) { location.replace('#/ch/' + hit.c.id + '/lesson/' + encodeURIComponent(id)); return; }
+      }
+      contents(host, want);
+    });
+  });
+})();

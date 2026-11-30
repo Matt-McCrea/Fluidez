@@ -51,12 +51,21 @@ async def main():
         for l in c['lines']: jobs.setdefault(l['x'], voices(l['s']))
     print(L, len(jobs), 'lines', sum(len(j) for j in jobs), 'chars', flush=True)
     await asyncio.gather(*(one(x, v, sem, st) for x, v in jobs.items()))
+    # smaller files for the site: 32 kbit mono (the 48 kbit originals stay in vendor/)
+    from concurrent.futures import ThreadPoolExecutor
+    S32 = CL + '-32'; os.makedirs(S32, exist_ok=True)
+    def small(f): return os.path.join(S32, os.path.basename(f))
+    def enc(f):
+        if not os.path.exists(small(f)) or os.path.getsize(small(f)) < 500: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-ac', '1', '-ar', '24000', '-b:a', '32k', small(f)], check=False)
+    todo = [clip(x, vs[0]) for x, vs in jobs.items() if good(clip(x, vs[0]))]
+    with ThreadPoolExecutor(4) as ex: list(ex.map(enc, todo))
     keep = set(); total = 0
     for c in d['chapters']:
         blob, m = bytearray(), {}
         for l in c['lines']:
             f = clip(l['x'], jobs[l['x']][0])
             if not good(f): continue
+            f = small(f) if os.path.exists(small(f)) and os.path.getsize(small(f)) > 500 else f
             b = open(f, 'rb').read(); m[fnv(l['x'])] = [0, len(blob), len(b)]; blob += b
         if not m: continue
         name = c['id'] + '-' + hashlib.sha1(bytes(blob)).hexdigest()[:8] + '.bin'; keep.add(name); total += len(blob)

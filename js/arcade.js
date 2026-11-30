@@ -356,7 +356,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        voice: true, ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', ui: 'es', label: 'Hoy', host: host,
+        voice: true, ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', ui: (function () { try { return /^A/.test(window.Profile.current().cefr || 'A1') ? 'en' : 'es'; } catch (e) { return 'es'; } })(), label: 'Hoy', host: host,
         packsUrl: '../data/packs.js',
         check: function (given, o) {
           return window.GameItems.grade({ answer: o.x, accept: [o.x].concat(o.alts || []) }, given);
