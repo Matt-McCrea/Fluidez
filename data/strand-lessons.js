@@ -42,10 +42,10 @@ window.STRAND_LESSONS = [
     { es: 'hijo único', en: 'an only child' }
   ],
   sections: [
-    { h: 'The masculine plural covers the mixed group', html: 'One brother and one sister are <i>mis hermanos</i>. A mother and a father are <i>mis padres</i>. Grandparents of both sexes are <i>mis abuelos</i> (my grandparents). The feminine plural is reserved for an all-female group: <i>mis hermanas</i> means sisters only. So <i>tengo tres hermanos</i> tells you the number and nothing about who they are. A Spanish speaker asking for more will say <i>¿chicos o chicas?</i>: boys or girls?' },
-    { h: 'Tener, not ser', html: 'Family membership uses <i>tener</i>: <i>tengo dos hermanos</i>, <i>tiene tres hijos</i>. English says "there are four of us"; Spanish says <i>somos cuatro</i>, with <i>ser</i>, and with no word for "of us" at all. Both are worth learning as fixed shapes.' },
-    { h: 'Mayor and menor, not grande and pequeño', html: 'For siblings, age is <i>mayor</i> (older) and <i>menor</i> (younger): <i>mi hermana mayor</i> (my older sister). <i>Más grande</i> is mainly about size. <i>Pequeño</i> is common in Spain for a younger sibling (<i>mi hermano pequeño</i>), but <i>menor</i> is the neutral word in Latin America.' },
-    { h: 'The question you will be asked', html: '<i>¿Tienes hermanos?</i> is one of the first things anyone asks. The full answer has three parts and all three are short: how many, what they are, and roughly their age. <i>Sí, dos: una hermana mayor y un hermano pequeño.</i>' }
+    { h: 'The masculine plural covers the mixed group', html: 'One brother and one sister are <i>mis hermanos</i>. A mother and a father are <i>mis padres</i>. Grandparents of both sexes are <i>mis abuelos</i> (my grandparents). The feminine plural is reserved for an all-female group: <i>mis hermanas</i> means sisters only. So <i>tengo tres hermanos</i> (I have three siblings) tells you the number and nothing about who they are. A Spanish speaker asking for more will say <i>¿chicos o chicas?</i>: boys or girls?' },
+    { h: 'Tener, not ser', html: 'Family membership uses <i>tener</i>: <i>tengo dos hermanos</i> (I have two siblings), <i>tiene tres hijos</i> (he or she has three children). English says "there are four of us"; Spanish says <i>somos cuatro</i>, with <i>ser</i>, and with no word for "of us" at all. Both are worth learning as fixed shapes.' },
+    { h: 'Mayor and menor, not grande and pequeño', html: 'For siblings, age is <i>mayor</i> (older) and <i>menor</i> (younger): <i>mi hermana mayor</i> (my older sister). <i>Más grande</i> is mainly about size. <i>Pequeño</i> is common in Spain for a younger sibling (<i>mi hermano pequeño</i>, my younger brother), but <i>menor</i> is the neutral word in Latin America.' },
+    { h: 'The question you will be asked', html: '<i>¿Tienes hermanos?</i> (Do you have siblings?) is one of the first things anyone asks. The full answer has three parts and all three are short: how many, what they are, and roughly their age. <i>Sí, dos: una hermana mayor y un hermano pequeño.</i> (Yes, two: an older sister and a younger brother.)' }
   ],
   exponents: [
     { es: '¿Tienes hermanos?', en: 'Do you have brothers or sisters?', register: 'coloquial', note: 'the standard opener' },
@@ -63,7 +63,7 @@ window.STRAND_LESSONS = [
     { es: 'mi hermano grande', en: '(my big brother, by size)', note: 'not what you meant' }
   ],
   pitfalls: [
-    'Tengo 30 años, never <i>soy 30</i>: age is something you HAVE in Spanish.',
+    '<i>Tengo 30 años</i> (I\'m 30), never <i>soy 30</i>: age is something you HAVE in Spanish.',
     '<i>Somos cinco</i> for "there are five of us". Adding a word for "of us" is the commonest slip here.',
     '<i>Mis padres</i> is normally my parents, not my fathers. And <i>parientes</i> means relatives, not parents.'
   ],
@@ -1846,7 +1846,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Describe your life ten years ago, or your childhood, in eight to twelve sentences. Every verb in the imperfect. Deliberately nothing completed: no single events at all.' },
-    { h: 'What the imperfect is for', html: 'Habits (<i>iba todos los días</i>), descriptions (<i>la casa era pequeña</i>), age (<i>tenía diez años</i>), ongoing states (<i>no me gustaba</i>). None of these has a start or an end in view.' },
+    { h: 'What the imperfect is for', html: 'Habits (<i>iba todos los días</i>, I went every day), descriptions (<i>la casa era pequeña</i>, the house was small), age (<i>tenía diez años</i>, I was ten years old), ongoing states (<i>no me gustaba</i>, I did not like it). None of these has a start or an end in view.' },
     { h: 'Only three are irregular', html: '<i>Ser</i> (era), <i>ir</i> (iba), <i>ver</i> (veía). Everything else takes -aba or -ía with no exceptions at all: the easiest tense in Spanish to form.' }
   ],
   model: { title: 'one way of doing it', text: '<p>Hace diez años vivía en un pueblo pequeño con mis padres. La casa era vieja y siempre hacía frío en invierno. Iba al colegio caminando porque estaba muy cerca. Tenía un perro que se llamaba Toco y lo llevaba conmigo a todas partes. Los domingos comíamos en casa de mi abuela. No me gustaba el pescado, pero ella lo cocinaba todos los domingos igual. Veía mucho la televisión y leía poco. Quería ser piloto.</p>' },
@@ -1939,8 +1939,8 @@ window.STRAND_LESSONS = [
     { es: 'dos veces', en: 'twice' }
   ],
   sections: [
-    { h: 'What to do', html: 'Write an interview of eight exchanges about experience. Every question uses <i>¿Has…?</i> or <i>¿Alguna vez has…?</i>; every answer uses <i>he</i>, <i>nunca he</i>, <i>ya</i> or <i>todavía no</i>.' },
-    { h: 'Then break out of it', html: 'Once an answer is yes, the follow-up question almost always switches to the preterite, because now you are asking WHEN and WHERE.<br><i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>That switch is the thing to practise here.' },
+    { h: 'What to do', html: 'Write an interview of eight exchanges about experience. Every question uses <i>¿Has…?</i> (Have you…?) or <i>¿Alguna vez has…?</i> (Have you ever…?); every answer uses <i>he</i>, <i>nunca he</i>, <i>ya</i> or <i>todavía no</i>.' },
+    { h: 'Then break out of it', html: 'Once an answer is yes, the follow-up question almost always switches to the preterite, because now you are asking WHEN and WHERE.<br><i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>Have you been to Mexico?<br>Yes.<br>When did you go?<br>That switch is the thing to practise here.' },
     { h: 'The participles that break', html: '<i>Hacer→hecho, ver→visto, escribir→escrito, volver→vuelto, decir→dicho, poner→puesto</i>. There are about a dozen and they are all common.' }
   ],
   model: { title: 'one way of doing it', text: '<p>¿Has estado alguna vez en Latinoamérica?<br>Sí, he estado en México dos veces.<br>¿Cuándo fuiste la última vez?<br>Fui en 2019, justo antes de la pandemia.<br>¿Y has probado los chapulines?<br>No, eso no lo he probado nunca. ¿Tú sí?<br>Yo tampoco. ¿Has visto la película que ganó el premio?<br>Todavía no la he visto, pero quiero.<br>Yo ya la he visto dos veces.</p>' },
@@ -1986,8 +1986,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a short paragraph deliberately repeating one noun four or five times. Then rewrite it with pronouns. Keep both.' },
-    { h: 'Which pronoun', html: '<i>Lo, la, los, las</i> replace the thing the verb acts on. <i>Le, les</i> replace the person it goes TO. <i>Se lo di</i>: when both appear, <i>le</i> becomes <i>se</i>, which has no logic and simply has to be learned.' },
-    { h: 'Where they go', html: 'Before a conjugated verb (<i>lo compré</i>), or stuck onto an infinitive or gerund (<i>voy a comprarlo</i> / <i>lo voy a comprar</i>: both are correct).' }
+    { h: 'Which pronoun', html: '<i>Lo, la, los, las</i> replace the thing the verb acts on. <i>Le, les</i> replace the person it goes TO. <i>Se lo di</i> (I gave it to him or her): when both appear, <i>le</i> becomes <i>se</i>, which has no logic and simply has to be learned.' },
+    { h: 'Where they go', html: 'Before a conjugated verb (<i>lo compré</i>, I bought it), or stuck onto an infinitive or gerund (<i>voy a comprarlo</i> / <i>lo voy a comprar</i>, I am going to buy it: both are correct).' }
   ],
   model: { title: 'before and after', text: '<p><b>Antes:</b> Compré el libro el martes. Leí el libro en dos días. Después le di el libro a mi hermana porque mi hermana quería el libro.</p><p><b>Después:</b> Compré el libro el martes y lo leí en dos días. Después se lo di a mi hermana, porque lo quería.</p>' },
   checklist: [
@@ -2032,8 +2032,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Take one request (a window opened, a form explained, a day off). Write it five ways, from the bluntest to the most careful, and label each with who you would say it to.' },
-    { h: 'The rungs', html: 'Imperative (<i>Abre la ventana</i>) · present question (<i>¿Abres la ventana?</i>) · <i>poder</i> (<i>¿Puedes abrir…?</i>) · conditional (<i>¿Podrías…?</i>) · impersonal distance (<i>¿Se podría…?</i>). Each rung removes you a little further from ordering someone about.' },
-    { h: 'Softening the refusal too', html: 'Saying no needs the same care: <i>Es que…</i>, <i>Lo siento, pero…</i>, <i>Me temo que no va a poder ser</i>. A flat <i>no</i> can sound harsh, so give a reason.' }
+    { h: 'The rungs', html: 'Imperative (<i>Abre la ventana</i>, open the window) · present question (<i>¿Abres la ventana?</i>, are you opening the window?) · <i>poder</i> (<i>¿Puedes abrir…?</i>, can you open…?) · conditional (<i>¿Podrías…?</i>, could you…?) · impersonal distance (<i>¿Se podría…?</i>, would it be possible…?). Each rung removes you a little further from ordering someone about.' },
+    { h: 'Softening the refusal too', html: 'Saying no needs the same care: <i>Es que…</i> (The thing is…), <i>Lo siento, pero…</i> (I am sorry, but…), <i>Me temo que no va a poder ser</i> (I am afraid it will not be possible). A flat <i>no</i> can sound harsh, so give a reason.' }
   ],
   model: { title: 'one request, five ways', text: '<p><b>1.</b> Abre la ventana. <i>(a un hermano)</i><br><b>2.</b> ¿Abres la ventana? <i>(a un amigo)</i><br><b>3.</b> ¿Puedes abrir la ventana, por favor? <i>(a un compañero)</i><br><b>4.</b> ¿Podría abrir la ventana? <i>(a alguien mayor, o a un desconocido)</i><br><b>5.</b> Perdone, ¿sería posible abrir un poco la ventana? <i>(en una reunión formal)</i></p><p>Lo siento, es que hace mucho ruido fuera.<br>Ah, no pasa nada.</p>' },
   checklist: [
@@ -2078,8 +2078,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write five short exchanges. Somebody tells you something; you react. Two pieces of good news, two bad, one ambiguous.' },
-    { h: 'Match the size', html: 'Big news gets <i>¡No me digas!</i> or <i>¡No lo puedo creer!</i>. Small news gets <i>¡Ah, qué bien!</i>. Using the big one for small news sounds sarcastic, which is a mistake learners make constantly.' },
-    { h: 'Then ask', html: 'A reaction on its own closes the conversation. A reaction plus a question keeps it open:<br><i>Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?</i>' }
+    { h: 'Match the size', html: 'Big news gets <i>¡No me digas!</i> (You do not say!) or <i>¡No lo puedo creer!</i> (I cannot believe it!). Small news gets <i>¡Ah, qué bien!</i> (Oh, how nice!). Using the big one for small news sounds sarcastic, which is a mistake learners make constantly.' },
+    { h: 'Then ask', html: 'A reaction on its own closes the conversation. A reaction plus a question keeps it open:<br><i>Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?</i> (They gave me the job. Congratulations! When do you start?)' }
   ],
   model: { title: 'five reactions', text: '<p>Me dieron el trabajo.<br>¡Felicitaciones! ¿Cuándo empiezas?</p><p>Mi padre está en el hospital.<br>Vaya, lo siento mucho. ¿Está grave?</p><p>Me caso en junio.<br>¡No me digas! ¡Qué alegría! ¿Y dónde?</p><p>Perdí el examen.<br>Bueno, no pasa nada. Lo repites en septiembre y ya está.</p><p>Me subieron el sueldo, pero también las horas.<br>Bueno, algo es algo. ¿Muchas horas más?</p>' },
   checklist: [
@@ -2087,7 +2087,7 @@ window.STRAND_LESSONS = [
     'Every reaction is followed by a question or an offer.',
     'The size of the reaction matches the size of the news.',
     'At least one uses <i>¡Qué + noun/adjective!</i>',
-    'At least one sympathetic reaction (<i>vaya</i>, <i>lo siento</i>).'
+    'At least one sympathetic reaction (<i>vaya</i>, oh dear; <i>lo siento</i>, I am sorry).'
   ],
   examples: [
     { es: 'Me dieron el trabajo.\n¡Felicitaciones!', en: 'I got the job.\nCongratulations!' },
@@ -2124,7 +2124,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Pick two real things: two cities, two phones, two jobs. Compare them across four points, then choose one and say why.' },
-    { h: 'The three frames', html: 'More/less: <i>más caro que</i>, <i>menos caro que</i>. The same: <i>tan caro como</i>, <i>igual de caro que</i>. The most: <i>el más caro de todos</i>.' },
+    { h: 'The three frames', html: 'More/less: <i>más caro que</i> (more expensive than), <i>menos caro que</i> (less expensive than). The same: <i>tan caro como</i> (as expensive as), <i>igual de caro que</i> (just as expensive as). The most: <i>el más caro de todos</i> (the most expensive of all).' },
     { h: 'The four that break', html: '<i>Bueno→mejor</i>, <i>malo→peor</i>, <i>grande→mayor</i>, <i>pequeño→menor</i>. For quality say <i>mejor</i>, not <i>más bueno</i>, which is about kindness. For size, <i>más grande</i> and <i>más pequeño</i> are normal; <i>mayor</i> and <i>menor</i> are mostly about age.' }
   ],
   model: { title: 'one way of doing it', text: '<p>El apartamento del centro es más caro que el de las afueras, pero es mucho más pequeño. El de las afueras tiene dos habitaciones y una terraza; el del centro solo tiene una habitación. En cambio, el del centro está mejor comunicado: hay metro a dos minutos. El de las afueras es igual de luminoso, pero está peor comunicado: necesitas carro. Yo me quedaría con el del centro, aunque sea más caro, porque para mí el tiempo vale más que el espacio.</p>' },
@@ -2171,8 +2171,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write three short transactions: one phone call, one shop exchange where something is wrong with what you bought, and one where you ask for information you need.' },
-    { h: 'The phone shape', html: '<i>¿Aló?</i> (Spain: <i>¿Dígame?</i>) · say who you are · say what you want · arrange or thank · close. Spanish phone openings are fixed and sound abrupt in translation: that is normal.' },
-    { h: 'When something is wrong', html: '<i>Es que…</i> introduces the problem, and it is doing real work: it frames what follows as an explanation rather than a complaint. <i>Quería cambiar esto, es que me queda pequeño.</i>' }
+    { h: 'The phone shape', html: '<i>¿Aló?</i> (Hello?; Spain: <i>¿Dígame?</i>) · say who you are · say what you want · arrange or thank · close. Spanish phone openings are fixed and sound abrupt in translation: that is normal.' },
+    { h: 'When something is wrong', html: '<i>Es que…</i> (The thing is…) introduces the problem, and it is doing real work: it frames what follows as an explanation rather than a complaint. <i>Quería cambiar esto, es que me queda pequeño.</i> (I wanted to change this, the thing is it is too small for me.)' }
   ],
   model: { title: 'three gestiones', text: '<p><b>Al teléfono:</b> ¿Dígame?<br>Hola, buenos días. Llamo por el anuncio del apartamento. ¿Sigue disponible?<br>Sí, sigue.<br>¿Podría verlo esta semana?<br>¿Le viene bien el jueves a las seis?<br>Perfecto. Muchas gracias.</p><p><b>En la tienda:</b> Hola, quería cambiar esta camisa. Es que me queda pequeña.<br>¿Tiene la factura?<br>Sí, aquí está.<br>¿La quiere en otra talla o le devuelvo el dinero?<br>En la talla grande, si tiene.</p><p><b>En información:</b> Perdone, ¿sabe si hay algún autobús al aeropuerto?<br>Sí, el 200, desde la plaza.<br>¿Cada cuánto pasa?<br>Cada veinte minutos más o menos.<br>Muchas gracias.</p>' },
   checklist: [
@@ -2218,8 +2218,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Explain a real decision you made or are making, in ten to fourteen sentences. Give at least three reasons, and one condition that would have changed it.' },
-    { h: 'Why, and what for', html: '<i>Porque</i> gives a cause; <i>para</i> gives a purpose. <i>Estudio español porque me gusta</i> versus <i>Estudio español para trabajar en Madrid</i>: learners use <i>porque</i> for both and lose the difference.' },
-    { h: 'Advise someone', html: 'Close by advising someone in the same position: <i>Yo que tú…</i>, <i>Lo mejor es…</i>, <i>Si fuera tú…</i>' }
+    { h: 'Why, and what for', html: '<i>Porque</i> gives a cause; <i>para</i> gives a purpose. <i>Estudio español porque me gusta</i> (I study Spanish because I like it) versus <i>Estudio español para trabajar en Madrid</i> (I study Spanish to work in Madrid): learners use <i>porque</i> for both and lose the difference.' },
+    { h: 'Advise someone', html: 'Close by advising someone in the same position: <i>Yo que tú…</i> (If I were you…), <i>Lo mejor es…</i> (The best thing is…), <i>Si fuera tú…</i> (If I were you…)' }
   ],
   model: { title: 'one way of doing it', text: '<p>El año pasado dejé mi trabajo. Lo dejé porque estaba agotado y porque no aprendía nada nuevo desde hacía dos años. También lo dejé para tener tiempo de estudiar. Si me hubieran subido el sueldo, quizá me habría quedado, pero la verdad es que el problema no era el dinero. Ahora gano menos, pero duermo mejor. Si alguien me pregunta, yo siempre digo lo mismo: si no aprendes nada en un año, cambia. Yo que tú, lo pensaría seis meses y luego lo haría sin mirar atrás.</p>' },
   checklist: [
@@ -2265,8 +2265,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write a guided walk through somewhere you know well, ten to fourteen sentences. Include three places worth stopping and roughly how long it takes between them.' },
-    { h: 'Position words', html: '<i>Dentro, fuera, alrededor, al fondo, a lo largo de, enfrente</i>. These are what turn a list of places into a route somebody could follow.' },
-    { h: 'Distance and time', html: '<i>A cinco minutos caminando</i>, <i>a dos manzanas</i>, <i>justo al lado</i>, <i>un poco más allá</i>. Spanish measures short urban distances in minutes or blocks far more than in metres.' }
+    { h: 'Position words', html: '<i>Dentro, fuera, alrededor, al fondo, a lo largo de, enfrente</i> (inside, outside, around, at the back, along, opposite). These are what turn a list of places into a route somebody could follow.' },
+    { h: 'Distance and time', html: '<i>A cinco minutos caminando</i> (five minutes on foot), <i>a dos manzanas</i> (two blocks away), <i>justo al lado</i> (right next door), <i>un poco más allá</i> (a little further on). Spanish measures short urban distances in minutes or blocks far more than in metres.' }
   ],
   model: { title: 'one way of doing it', text: '<p>Empezamos en la plaza, que está justo enfrente del metro. Alrededor de la plaza hay tres o cuatro bares; el del fondo es el mejor para desayunar. Desde ahí bajamos por la calle principal, a lo largo del río, unos diez minutos caminando. A mano derecha verás un mercado pequeño que abre solo por las mañanas. Dentro hay un puesto de fruta buenísimo. Un poco más allá, a dos cuadras, está el parque. Si vas por la tarde, está lleno de gente. Al fondo del parque hay un mirador desde donde se ve toda la ciudad. Vale la pena subir.</p>' },
   checklist: [
@@ -2312,8 +2312,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write two things: a short review of something you have seen, eaten or visited, and a semi-formal email that makes a request and explains why.' },
-    { h: 'Use the gerund', html: '<i>Estaba comiendo</i>, <i>salí corriendo</i>, <i>siguió hablando</i>. The gerund is what lets two things happen at once in one sentence, and it is heavily under-used by learners at this level.' },
-    { h: 'Register in email', html: 'Semi-formal Spanish opens <i>Estimado/a</i> or <i>Buenos días</i>, uses <i>usted</i> throughout, and closes <i>Un cordial saludo</i>. Mixing <i>tú</i> into it halfway through is the commonest mistake.' }
+    { h: 'Use the gerund', html: '<i>Estaba comiendo</i> (I was eating), <i>salí corriendo</i> (I ran out), <i>siguió hablando</i> (he kept talking). The gerund is what lets two things happen at once in one sentence, and it is heavily under-used by learners at this level.' },
+    { h: 'Register in email', html: 'Semi-formal Spanish opens <i>Estimado/a</i> (Dear) or <i>Buenos días</i> (Good morning), uses <i>usted</i> throughout, and closes <i>Un cordial saludo</i> (Kind regards). Mixing <i>tú</i> into it halfway through is the commonest mistake.' }
   ],
   model: { title: 'a review and an email', text: '<p><b>Reseña:</b> Fuimos el viernes sin reservar y tuvimos suerte porque había una mesa libre al fondo. El sitio es pequeño y bastante ruidoso, pero se come muy bien. Pedimos el pulpo y unas croquetas que estaban buenísimas. El servicio fue lento (estuvimos casi veinte minutos esperando el segundo plato), aunque el mesero fue muy amable y nos invitó al postre. En conjunto, volvería, pero reservando.</p><p><b>Correo:</b> Estimada señora Ortiz:</p><p>Le escribo porque el jueves 14 no voy a poder asistir al curso. Estaré fuera de la ciudad por motivos de trabajo. ¿Sería posible recuperar esa sesión más adelante, o acceder al material?</p><p>Muchas gracias por su tiempo.</p><p>Un cordial saludo,<br>Tom Kelly</p>' },
   checklist: [
@@ -2545,7 +2545,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write five things you like and five you do not, then have a partner react to each. Vary the verb: <i>me gusta</i> (I like), <i>me encanta</i> (I love), <i>no me gusta nada</i> (I don\'t like at all), <i>odio</i> (I hate).' },
-    { h: 'The trap to get right', html: 'If what you are agreeing with is negative, <i>también</i> becomes <i>tampoco</i>.<br><i>No me gusta el frío.<br>A mí tampoco.</i><br>Saying <i>a mí también</i> there is a mistake: it only echoes something positive.' },
+    { h: 'The trap to get right', html: 'If what you are agreeing with is negative, <i>también</i> becomes <i>tampoco</i>.<br><i>No me gusta el frío.<br>A mí tampoco.</i><br>I don\'t like the cold.<br>Me neither.<br>Saying <i>a mí también</i> (me too) there is a mistake: it only echoes something positive.' },
     { h: 'Singular or plural', html: '<i>Me gusta el café</i> (I like coffee) but <i>me gustan los perros</i> (I like dogs): the verb agrees with the thing liked, not with you.' }
   ],
   model: { title: 'one way of doing it', text: '<p>Me encanta el café.<br>A mí también. ¿Y el té?<br>No me gusta nada.<br>A mí tampoco.<br>Me gustan mucho los perros.<br>¿Sí? A mí no. Prefiero los gatos.<br>¿No te gustan los perros?<br>No mucho, la verdad.</p>' },
@@ -2593,7 +2593,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write the whole thing, both sides: greeting, order, something extra, the bill. Eight to twelve lines.' },
-    { h: 'Two ways to order', html: '<i>Quiero un café</i> is understood everywhere and sounds slightly blunt. <i>¿Me da un café?</i> and <i>¿Me regala un café?</i> are what you will actually hear in Colombia (in Spain, <i>¿Me pone un café?</i>). <i>Quería</i>, the imperfect used as politeness, is softer still.' }
+    { h: 'Two ways to order', html: '<i>Quiero un café</i> (I want a coffee) is understood everywhere and sounds slightly blunt. <i>¿Me da un café?</i> (Can you give me a coffee?) and <i>¿Me regala un café?</i> (Would you give me a coffee, literally as a gift?) are what you will actually hear in Colombia (in Spain, <i>¿Me pone un café?</i> (Can you get me a coffee?)). <i>Quería</i>, the imperfect used as politeness, is softer still.' }
   ],
   model: { title: 'one way of doing it', text: '<p>Hola, buenos días.<br>Buenos días. ¿Qué desea?<br>Un café con leche, por favor.<br>¿Algo más?<br>Sí, una empanada.<br>Muy bien.<br>Perdone, ¿cuánto es?<br>Nueve mil quinientos.<br>Aquí tiene.<br>Gracias. Hasta luego.<br>Hasta luego.</p>' },
   checklist: [
@@ -2673,7 +2673,7 @@ window.STRAND_LESSONS = [
   id: 'task-direcciones', strand: 'task', cefr: 'A1', level: 1, theme: 'viajes',
   title: 'Lleva a alguien hasta allí',
   canDo: 'give and follow directions to a real place',
-  summary: 'Directions are the first time location words have to be exactly right: getting <i>a la derecha</i> and <i>a la izquierda</i> the wrong way round sends somebody into the wrong street.',
+  summary: 'Directions are the first time location words have to be exactly right: getting <i>a la derecha</i> (on the right) and <i>a la izquierda</i> (on the left) the wrong way round sends somebody into the wrong street.',
   keywords: [
     { es: '¿Hay… por aquí?', en: 'Is there a… near here?' },
     { es: '¿Dónde está…?', en: 'Where is…?' },
@@ -2687,7 +2687,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write directions from where you are to somewhere nearby, in five or six steps. Then write the same conversation with someone asking you for them.' },
-    { h: 'Hay or está', html: '<i>¿Hay un banco por aquí?</i> asks whether one exists at all. <i>¿Dónde está el banco?</i> assumes it does and asks where. Learners use <i>está</i> for both and sound like they are asking about a bank you have already discussed.' }
+    { h: 'Hay or está', html: '<i>¿Hay un banco por aquí?</i> (Is there a bank around here?) asks whether one exists at all. <i>¿Dónde está el banco?</i> (Where is the bank?) assumes it does and asks where. Learners use <i>está</i> for both and sound like they are asking about a bank you have already discussed.' }
   ],
   model: { title: 'one way of doing it', text: '<p>Perdone, ¿hay una farmacia por aquí?<br>Sí, hay una muy cerca. Mire: siga derecho hasta el semáforo.<br>Bueno.<br>En el semáforo, a la derecha. Es la segunda calle.<br>¿A la derecha en el semáforo?<br>Eso es. Está al lado del banco, enfrente del parque.<br>Muchas gracias.<br>De nada.</p>' },
   checklist: [
@@ -2720,7 +2720,7 @@ window.STRAND_LESSONS = [
   id: 'task-rutina', strand: 'task', cefr: 'A1', level: 1, theme: 'trabajo',
   title: 'Cuenta un día entero',
   canDo: 'describe your whole day from waking up to going to bed',
-  summary: 'Reflexive verbs are the spine of a daily routine and the thing that makes it sound Spanish rather than translated. <i>Me levanto</i>, not <i>levanto</i>.',
+  summary: 'Reflexive verbs are the spine of a daily routine and the thing that makes it sound Spanish rather than translated. <i>Me levanto</i> (I get up), not <i>levanto</i>.',
   keywords: [
     { es: 'levantarse', en: 'to get up' },
     { es: 'desayunar', en: 'to have breakfast' },
@@ -2990,8 +2990,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'The conversation, in Spanish only', html: 'You have read it once with the English beside it. Read it again here without the English, out loud if you can. Every line should now make sense on its own.<br><br><b>Sam:</b> <i>Hola, buenos días.</i><br><b>Laura:</b> <i>Buenos días.</i><br><b>Sam:</b> <i>¿Tienes el azúcar, por favor?</i><br><b>Laura:</b> <i>Sí, aquí tienes.</i><br><b>Sam:</b> <i>Gracias. Soy Sam. ¿Cómo te llamas?</i><br><b>Laura:</b> <i>Me llamo Laura. Mucho gusto.</i><br><b>Sam:</b> <i>Mucho gusto. ¿De dónde eres?</i><br><b>Laura:</b> <i>Soy de aquí, de Bogotá. ¿Y tú?</i><br><b>Sam:</b> <i>Soy de Canadá. Quiero aprender español.</i><br><b>Laura:</b> <i>¡Qué bien! ¿Tienes WhatsApp?</i><br><b>Sam:</b> <i>Sí, claro.</i><br><b>Laura:</b> <i>Perfecto. Yo quiero practicar inglés.</i>' },
-    { h: 'What each line does', html: '<ul><li><i>Hola, buenos días.</i> Opens the conversation. <i>Buenos días</i> works until about midday; <i>hola</i> works at any hour.</li><li><i>¿Tienes el azúcar, por favor?</i> Asks for something. <i>¿Tienes…?</i> plus the thing works for almost anything you need.</li><li><i>Sí, aquí tienes.</i> Hands it over: here you go.</li><li><i>Soy Sam.</i> Gives your name. <i>Me llamo Sam</i> does the same job, and both are always right.</li><li><i>¿Cómo te llamas?</i> Asks the other person for their name.</li><li><i>Mucho gusto.</i> Nice to meet you. Men and women say it the same way.</li><li><i>¿De dónde eres?</i> Asks where someone is from.</li><li><i>Soy de aquí, de Bogotá.</i> Says where you are from: <i>soy de</i> plus a city or a country.</li><li><i>¿Y tú?</i> Sends the same question back. Two words, and you will use them every day.</li><li><i>Quiero aprender español.</i> Says what you want: <i>quiero</i> plus a thing (<i>quiero un café</i>) or plus an action (<i>quiero aprender</i>).</li><li><i>¿Tienes WhatsApp?</i> The same <i>¿tienes…?</i> again, this time for a number.</li><li><i>¡Qué bien!</i>, <i>Sí, claro.</i>, <i>Perfecto.</i> Small reactions that keep a conversation warm: great, of course, perfect.</li><li><i>Yo quiero practicar inglés.</i> Laura says <i>yo</i> because she is setting herself against Sam: he wants Spanish, she wants English. With nothing to contrast, Spanish leaves <i>yo</i> out.</li></ul>' },
-    { h: 'Say it about yourself', html: 'Now your own three lines. Write them down with your own name and your own city or country, then say them out loud until they come without looking.<br><br><i>Hola, soy ___.</i><br><i>Soy de ___.</i><br><i>Quiero aprender español. ¿Y tú?</i><br><br>That is a complete introduction. Anyone you say it to will answer with the same chunks, and you now know all of them.' }
+    { h: 'What each line does', html: '<ul><li><i>Hola, buenos días.</i> (Hello, good morning.) Opens the conversation. <i>Buenos días</i> works until about midday; <i>hola</i> works at any hour.</li><li><i>¿Tienes el azúcar, por favor?</i> (Do you have the sugar, please?) Asks for something. <i>¿Tienes…?</i> plus the thing works for almost anything you need.</li><li><i>Sí, aquí tienes.</i> Hands it over: here you go.</li><li><i>Soy Sam.</i> (I\'m Sam.) Gives your name. <i>Me llamo Sam</i> (My name is Sam) does the same job, and both are always right.</li><li><i>¿Cómo te llamas?</i> (What\'s your name?) Asks the other person for their name.</li><li><i>Mucho gusto.</i> Nice to meet you. Men and women say it the same way.</li><li><i>¿De dónde eres?</i> (Where are you from?) Asks where someone is from.</li><li><i>Soy de aquí, de Bogotá.</i> (I\'m from here, from Bogotá.) Says where you are from: <i>soy de</i> plus a city or a country.</li><li><i>¿Y tú?</i> (And you?) Sends the same question back. Two words, and you will use them every day.</li><li><i>Quiero aprender español.</i> (I want to learn Spanish.) Says what you want: <i>quiero</i> plus a thing (<i>quiero un café</i>, I want a coffee) or plus an action (<i>quiero aprender</i>, I want to learn).</li><li><i>¿Tienes WhatsApp?</i> (Do you have WhatsApp?) The same <i>¿tienes…?</i> again, this time for a number.</li><li><i>¡Qué bien!</i>, <i>Sí, claro.</i>, <i>Perfecto.</i> Small reactions that keep a conversation warm: great, of course, perfect.</li><li><i>Yo quiero practicar inglés.</i> (I want to practise English.) Laura says <i>yo</i> because she is setting herself against Sam: he wants Spanish, she wants English. With nothing to contrast, Spanish leaves <i>yo</i> out.</li></ul>' },
+    { h: 'Say it about yourself', html: 'Now your own three lines. Write them down with your own name and your own city or country, then say them out loud until they come without looking.<br><br><i>Hola, soy ___.</i> (Hi, I\'m ___.)<br><i>Soy de ___.</i> (I\'m from ___.)<br><i>Quiero aprender español. ¿Y tú?</i> (I want to learn Spanish. And you?)<br><br>That is a complete introduction. Anyone you say it to will answer with the same chunks, and you now know all of them.' }
   ],
   exponents: [
     { es: 'Hola, buenos días.', en: 'Hello, good morning.', register: 'neutral', note: 'with anyone, until about midday' },
@@ -3047,8 +3047,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Saying it', html: '<i>Gracias</i> on its own is complete and always enough. <i>Muchas gracias</i> (thank you very much) raises it; <i>muchísimas gracias</i> (thank you so much) raises it again. You cannot say <i>muy gracias</i>: the word that intensifies a noun here is <i>mucho</i>, not <i>muy</i>.' },
-    { h: 'Naming what for', html: 'Add <i>por</i> plus the thing: <i>gracias por la ayuda</i>, <i>gracias por todo</i>. With a verb, <i>por</i> takes the infinitive: <i>gracias por venir</i>, not <i>por vienes</i>.' },
-    { h: 'Answering: the part to actually learn', html: '<i>De nada</i> is the neutral default and never wrong. <i>Nada, nada</i> waves it off between friends. <i>No hay de qué</i> is a shade more formal. In Colombia <i>con gusto</i> is the everyday reply. You will also hear <i>a ti</i> or <i>a usted</i> ("no, thank <i>you</i>"), when the thanks should really run the other way.' }
+    { h: 'Naming what for', html: 'Add <i>por</i> plus the thing: <i>gracias por la ayuda</i> (thanks for the help), <i>gracias por todo</i> (thanks for everything). With a verb, <i>por</i> takes the infinitive: <i>gracias por venir</i> (thanks for coming), not <i>por vienes</i>.' },
+    { h: 'Answering: the part to actually learn', html: '<i>De nada</i> (you\'re welcome) is the neutral default and never wrong. <i>Nada, nada</i> (it\'s nothing) waves it off between friends. <i>No hay de qué</i> (don\'t mention it) is a shade more formal. In Colombia <i>con gusto</i> (with pleasure) is the everyday reply. You will also hear <i>a ti</i> or <i>a usted</i> ("no, thank <i>you</i>"), when the thanks should really run the other way.' }
   ],
   exponents: [
     { es: 'Gracias.', en: 'Thanks.', register: 'neutral', note: 'complete on its own' },
@@ -3365,7 +3365,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Saying who you are', html: 'A full sentence identifies without help: <i>Yo soy Laura</i> (I\'m Laura), <i>Daniel trabaja en un hospital</i> (Daniel works in a hospital). These work on the phone or in writing: nobody needs to be looking at you.' },
     { h: 'Pointing things out', html: 'Spanish has words that usually lean on a gesture: <i>este/esta</i> (this), <i>ese/esa</i> (that), <i>aquel/aquella</i> (that one over there), and the neuter <i>esto</i> for something with no name yet. Say <i>Aquel diccionario, por favor</i> (That dictionary over there, please) and you must be pointing at one.' },
-    { h: 'Confirming it is you', html: 'When someone names you, you confirm with the pronoun after the verb:<br><i>¿María Sánchez?<br>Sí, soy yo.</i><br>Not <i>Yo soy</i> alone: that sounds like you are about to add something.' }
+    { h: 'Confirming it is you', html: 'When someone names you, you confirm with the pronoun after the verb:<br><i>¿María Sánchez?<br>Sí, soy yo.</i><br>María Sánchez?<br>Yes, it\'s me.<br>Not <i>Yo soy</i> alone: that sounds like you are about to add something.' }
   ],
   exponents: [
     { es: 'Yo soy Laura, ¿y tú?', en: "I'm Laura, and you?", register: 'neutral', note: 'a full sentence: works on the phone or in writing, no gesture needed' },
@@ -3377,7 +3377,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Pointing words (<i>este/ese/aquel</i>, <i>esto</i>) need a gesture or a shared view to mean anything. They do not work in writing without context.',
-    'Confirming identity is <i>soy yo</i>, with the pronoun last: <i>yo soy</i> on its own sounds unfinished.'
+    'Confirming identity is <i>soy yo</i> (it\'s me), with the pronoun last: <i>yo soy</i> on its own sounds unfinished.'
   ],
   examples: [
     { es: '¿Eres tú Daniel?\nSí, soy yo.', en: "Are you Daniel?\nYes, that's me." },
@@ -3464,7 +3464,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'The set', html: 'Question words cover almost everything you ask in the first weeks: <i>quién</i> (person), <i>dónde</i> (place), <i>de dónde</i> (origin), <i>cuántos/as</i> (quantity), <i>qué hora</i> (time), <i>por qué</i> (reason).' },
     { h: 'Accent marks the question', html: 'Every one of these carries a written accent when it asks a question: <i>qué, dónde, cuántos, por qué</i>. Drop the accent and it stops being a question word.' },
-    { h: 'Offering a choice', html: '<i>¿... o ...?</i> asks someone to pick: <i>¿Té o café?</i> needs no verb at all.' }
+    { h: 'Offering a choice', html: '<i>¿... o ...?</i> asks someone to pick: <i>¿Té o café?</i> (Tea or coffee?) needs no verb at all.' }
   ],
   exponents: [
     { es: 'Perdón, no te entendí.', en: "Sorry, I didn't catch that.", register: 'coloquial', note: 'the everyday repair line' },
@@ -3484,8 +3484,8 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Question words carry a written accent (<i>qué, dónde, cuántos, por qué</i>); without it they mean something else or nothing (<i>porque</i> = because, not a question).',
-    '<i>¿Cuántos años tienes?</i> uses <i>tener</i>, not <i>ser</i>: age is something you HAVE in Spanish, not something you ARE.',
-    'The ¿...o...? question needs no verb: <i>¿Té o café?</i> is complete. <i>¿Quieres té o café?</i> is just as good, but there is no need to say <i>quieres</i> twice.'
+    '<i>¿Cuántos años tienes?</i> (How old are you?) uses <i>tener</i>, not <i>ser</i>: age is something you HAVE in Spanish, not something you ARE.',
+    'The ¿...o...? question needs no verb: <i>¿Té o café?</i> (Tea or coffee?) is complete. <i>¿Quieres té o café?</i> (Do you want tea or coffee?) is just as good, but there is no need to say <i>quieres</i> twice.'
   ],
   examples: [
     { es: '¿De dónde eres?\nSoy de Perú.', en: "Where are you from?\nI'm from Peru." },
@@ -3522,8 +3522,8 @@ window.STRAND_LESSONS = [
     { es: 'cerrar', en: 'to close' }
   ],
   sections: [
-    { h: 'Against an affirmative statement', html: 'If they said something that is false, start with <i>No</i>, negate their sentence, then give the right one:<br><i>Katrin es alemana.<br>No, no es alemana, es austriaca.</i>' },
-    { h: 'Against a negative statement', html: 'If they denied something true, start with <i>Sí</i> and reassert it:<br><i>Katrin no es austriaca.<br>Sí, sí es austriaca.</i>' },
+    { h: 'Against an affirmative statement', html: 'If they said something that is false, start with <i>No</i>, negate their sentence, then give the right one:<br><i>Katrin es alemana.<br>No, no es alemana, es austriaca.</i><br>Katrin is German.<br>No, she isn\'t German, she\'s Austrian.' },
+    { h: 'Against a negative statement', html: 'If they denied something true, start with <i>Sí</i> and reassert it:<br><i>Katrin no es austriaca.<br>Sí, sí es austriaca.</i><br>Katrin isn\'t Austrian.<br>Yes, she is Austrian.' },
     { h: 'Two moves, not one', html: 'A bare <i>No</i> or <i>Sí</i> only registers disagreement; the correction is not complete until you add the accurate fact.' }
   ],
   exponents: [
@@ -3533,7 +3533,7 @@ window.STRAND_LESSONS = [
     { es: '¿No hablas inglés?\nSí, sí hablo.', en: "You don't speak English?\nYes, I do.", register: 'coloquial', note: 'the doubled sí (sí, sí hablo) is how speech reinforces the correction' }
   ],
   pitfalls: [
-    'A correction needs the new fact, not just <i>no</i>: <i>No, no es alemana</i> alone leaves the listener guessing what she actually is.',
+    'A correction needs the new fact, not just <i>no</i>: <i>No, no es alemana</i> (No, she isn\'t German) alone leaves the listener guessing what she actually is.',
     'Correcting a negative statement takes <i>Sí</i>, not <i>No</i>: you are contradicting a "no", so your answer affirms.'
   ],
   examples: [
@@ -3634,7 +3634,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>También</i> agrees with something positive; <i>tampoco</i> agrees with something negative. Saying <i>también</i> after a negative statement is a mistake and confuses your listener.',
-    'Repeating the adjective (<i>Sí, muy bonito</i>) is quick and spoken. In writing, a full sentence reads better.'
+    'Repeating the adjective (<i>Sí, muy bonito</i>: Yes, very nice) is quick and spoken. In writing, a full sentence reads better.'
   ],
   examples: [
     { es: 'Esta película me gusta mucho.\nA mí también.', en: 'I really like this film.\nMe too.' },
@@ -3773,7 +3773,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'By name, casually', html: '<i>Hola, Maite</i>: first name, no title, friends and everyday encounters.' },
     { h: 'By title and surname, formally', html: '<i>Señor López</i>, <i>Señora García</i>: title plus surname, for strangers, officials, anyone older you don\'t know. With a first name, the respectful title is <i>don</i> or <i>doña</i>: <i>don Antonio</i>.' },
-    { h: 'By time of day', html: '<i>Buenos días / buenas tardes / buenas noches</i> works at any register and is the safest default when you are unsure.' }
+    { h: 'By time of day', html: '<i>Buenos días / buenas tardes / buenas noches</i> (good morning / good afternoon / good evening or night) works at any register and is the safest default when you are unsure.' }
   ],
   exponents: [
     { es: 'Hola, Maite.', en: 'Hi, Maite.', register: 'coloquial', note: 'first name: friends, people your own age' },
@@ -3976,7 +3976,7 @@ window.STRAND_LESSONS = [
   summary: 'Asking for quiet ranges from a wordless "shh" to a polite fixed phrase: the choice signals how much authority or courtesy the moment calls for.',
   sections: [
     { h: 'The bare minimum', html: '<i>¡Shhh!</i> is not really a word: it is a sound, understood everywhere, and blunt. Fine among friends, risky with strangers or superiors.' },
-    { h: 'Adding courtesy', html: '<i>Silencio, por favor</i> turns the same request into something you could say to a room of strangers: a teacher, a librarian, a guide.' }
+    { h: 'Adding courtesy', html: '<i>Silencio, por favor</i> (Quiet, please) turns the same request into something you could say to a room of strangers: a teacher, a librarian, a guide.' }
   ],
   exponents: [
     { es: '¡Shhh!', en: 'Shh!', register: 'coloquial', note: 'a sound, not a word: blunt, among friends' },
@@ -4040,7 +4040,7 @@ window.STRAND_LESSONS = [
     { es: 'Hace frío hoy, ¿no?', en: "It's cold today, isn't it?", register: 'coloquial', note: '¿no?: checking the listener agrees' }
   ],
   pitfalls: [
-    '<i>También</i> pairs with something positive; its negative twin is <i>tampoco</i>, not <i>*no también</i>.',
+    '<i>También</i> pairs with something positive; its negative twin is <i>tampoco</i>, not <i>no también</i>.',
     '¿no?/¿eh? do not expect a real answer. They are a nod, asking the listener to stay with you.'
   ],
   examples: [
@@ -4336,7 +4336,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Why it has a shape', html: 'A transaction is a genre of its own, spoken not written, but with the same predictable moves every time, which is exactly what lets both people move fast without confusion.' },
-    { h: 'The middle: options and preferences', html: 'Between asking and paying, most transactions have a middle where you compare: <i>¿Cuál me recomienda?</i>, <i>Prefiero el más pequeño</i>. Skipping this and just pointing at the first thing works, but sounds rushed.' },
+    { h: 'The middle: options and preferences', html: 'Between asking and paying, most transactions have a middle where you compare: <i>¿Cuál me recomienda?</i> (Which do you recommend?), <i>Prefiero el más pequeño</i> (I prefer the smallest one). Skipping this and just pointing at the first thing works, but sounds rushed.' },
     { h: 'Closing, not just paying', html: 'The transaction is not over at the payment. A short close (thanks both ways, a goodbye) is expected. Silence after paying reads as cold.' }
   ],
   moves: [
@@ -4395,9 +4395,9 @@ window.STRAND_LESSONS = [
     { es: 'la chaqueta', en: 'the jacket' }
   ],
   sections: [
-    { h: 'Anchor first, then zoom in', html: 'Start general: who they are and where they fit (<i>Carlinhos es un estudiante brasileño</i>). Only then move to specific, visible detail (<i>Es moreno, alto y tiene ojos negros</i>): general to particular is the usual order.' },
+    { h: 'Anchor first, then zoom in', html: 'Start general: who they are and where they fit (<i>Carlinhos es un estudiante brasileño</i>, Carlinhos is a Brazilian student). Only then move to specific, visible detail (<i>Es moreno, alto y tiene ojos negros</i>, He is dark-haired, tall and has black eyes): general to particular is the usual order.' },
     { h: 'Three verbs, three jobs', html: '<b>Ser</b> for lasting qualities: <i>es alto</i> (he\'s tall), <i>es simpático</i> (he\'s nice). <b>Tener</b> for a feature named as a possession: <i>tiene ojos negros</i> (he has dark eyes). <b>Llevar</b> for what they have on today, which could change tomorrow: <i>lleva una camiseta roja</i> (he\'s wearing a red T-shirt).' },
-    { h: 'Adjective position', html: 'Descriptive adjectives normally follow the noun in this kind of text: <i>una camiseta roja</i> (a red T-shirt), not <i>*una roja camiseta</i>.' }
+    { h: 'Adjective position', html: 'Descriptive adjectives normally follow the noun in this kind of text: <i>una camiseta roja</i> (a red T-shirt), not <i>una roja camiseta</i>.' }
   ],
   moves: [
     { h: 'Anclaje', html: 'Nombra a la persona y su lugar: quién es y de dónde, en una frase simple con <i>ser</i>.' },
@@ -4448,8 +4448,8 @@ window.STRAND_LESSONS = [
     { es: 'el teléfono', en: 'the phone' }
   ],
   sections: [
-    { h: 'Anchor, then add detail', html: 'Name what it is and its most defining quality first (<i>El tomate es rojo</i>), then add a concrete, checkable detail (<i>1 kg cuesta 2 euros</i>).' },
-    { h: 'Existence and quality', html: 'Two small verb jobs cover almost everything: <i>hay</i> for something existing (<i>Hay tomates en el mercado</i>) and <i>ser/estar</i> for what it is like (<i>Es rojo</i>, <i>Está maduro</i>).' }
+    { h: 'Anchor, then add detail', html: 'Name what it is and its most defining quality first (<i>El tomate es rojo</i>, The tomato is red), then add a concrete, checkable detail (<i>1 kg cuesta 2 euros</i>, 1 kg costs 2 euros).' },
+    { h: 'Existence and quality', html: 'Two small verb jobs cover almost everything: <i>hay</i> for something existing (<i>Hay tomates en el mercado</i>, There are tomatoes at the market) and <i>ser/estar</i> for what it is like (<i>Es rojo</i>, It is red; <i>Está maduro</i>, It is ripe).' }
   ],
   moves: [
     { h: 'Anclaje', html: 'Nombra el objeto y su rasgo más definitorio, normalmente con ser.' },
@@ -4501,8 +4501,8 @@ window.STRAND_LESSONS = [
     { es: 'grande / pequeño', en: 'big / small' }
   ],
   sections: [
-    { h: 'Anchor, then inventory', html: 'Start with what the place is and its main quality (<i>La casa de Andrea es grande</i>), then use <i>hay</i> to list what is in it (<i>Hay un baño, una cocina...</i>).' },
-    { h: 'Locating within the place', html: 'Once a room or object has been introduced with <i>hay</i>, you can say more about it using <i>ser/estar</i>: <i>La habitación es un poco pequeña, pero hay una cama...</i>' }
+    { h: 'Anchor, then inventory', html: 'Start with what the place is and its main quality (<i>La casa de Andrea es grande</i>, Andrea\'s house is big), then use <i>hay</i> to list what is in it (<i>Hay un baño, una cocina...</i>, There is a bathroom, a kitchen...).' },
+    { h: 'Locating within the place', html: 'Once a room or object has been introduced with <i>hay</i>, you can say more about it using <i>ser/estar</i>: <i>La habitación es un poco pequeña, pero hay una cama...</i> (The room is a bit small, but there is a bed...)' }
   ],
   moves: [
     { h: 'Anclaje', html: 'Nombra el lugar y su cualidad principal, con ser.' },
@@ -4779,8 +4779,8 @@ window.STRAND_LESSONS = [
     { es: 'un poco', en: 'a little' }
   ],
   sections: [
-    { h: 'Same split as saber/conocer', html: 'The question mirrors the statement: <i>¿sabes...?</i> for facts/skills, <i>¿conoces...?</i> for people/places.' },
-    { h: 'A third option: formal study', html: '<i>¿Has aprendido/estudiado...?</i> asks specifically about something learned through study, distinct from general familiarity.' }
+    { h: 'Same split as saber/conocer', html: 'The question mirrors the statement: <i>¿sabes...?</i> (do you know...?) for facts/skills, <i>¿conoces...?</i> (do you know...?) for people/places.' },
+    { h: 'A third option: formal study', html: '<i>¿Has aprendido/estudiado...?</i> (Have you learned/studied...?) asks specifically about something learned through study, distinct from general familiarity.' }
   ],
   exponents: [
     { es: 'No estoy seguro.', en: "I'm not sure.", register: 'neutral', note: 'segura if you are a woman' },
@@ -4794,7 +4794,7 @@ window.STRAND_LESSONS = [
     { es: '¿No has estudiado latín?', en: "Haven't you studied Latin?", register: 'neutral', note: 'formal learning, present perfect' }
   ],
   pitfalls: [
-    'A negative question here (<i>¿No saben...?</i>) is not really hostile. It often signals mild surprise, not accusation.'
+    'A negative question here (<i>¿No saben...?</i>, don\'t they know...?) is not really hostile. It often signals mild surprise, not accusation.'
   ],
   examples: [
     { es: '¿Sabes cocinar paella?', en: 'Do you know how to cook paella?' },
@@ -4990,8 +4990,8 @@ window.STRAND_LESSONS = [
     { es: 'la corbata', en: 'the tie' }
   ],
   sections: [
-    { h: 'Wide open vs narrowed', html: '<i>¿Qué libro prefieren?</i> leaves the field open; naming two options (<i>...el jugo de naranja o el jugo de limón?</i>) narrows the possible answers to those two.' },
-    { h: 'Favourite is not the same as preferred', html: '<i>¿Cuál es tu... favorito/preferido?</i> asks for the single best, without necessarily comparing two named things in the question.' }
+    { h: 'Wide open vs narrowed', html: '<i>¿Qué libro prefieren?</i> (Which book do you prefer?) leaves the field open; naming two options (<i>...el jugo de naranja o el jugo de limón?</i>, ...the orange juice or the lemon juice?) narrows the possible answers to those two.' },
+    { h: 'Favourite is not the same as preferred', html: '<i>¿Cuál es tu... favorito/preferido?</i> (What is your... favourite?) asks for the single best, without necessarily comparing two named things in the question.' }
   ],
   exponents: [
     { es: '¿Qué libro prefieren?', en: 'Which book do they/you (plural) prefer?', register: 'neutral', note: 'open: any book' },
@@ -5084,9 +5084,9 @@ window.STRAND_LESSONS = [
     { es: 'más grande', en: 'bigger' }
   ],
   sections: [
-    { h: 'Plain vs softened', html: '<i>¿Quieres...?</i> asks plainly. <i>¿Te gustaría...?</i> reads as more of an invitation than a demand for an answer right now. The <i>-ía</i> ending is doing the softening; take <i>gustaría</i> and <i>encantaría</i> as set phrases here. There is a whole tense behind them, and it gets its own lesson.' },
-    { h: 'gustaría agrees with the THING, not the person', html: '<i>Gustar</i> keeps its backwards grammar in the conditional: <i>¿Te gustaría un café?</i> but <i>¿Te gustarían unas vacaciones?</i> The verb follows what is wanted, while <i>te</i> shows who wants it.' },
-    { h: 'Answering', html: 'A bare <i>sí</i> can sound curt. <i>Sí, me encantaría</i> accepts warmly; <i>La verdad es que no tengo muchas ganas</i> declines without a flat no.' }
+    { h: 'Plain vs softened', html: '<i>¿Quieres...?</i> (Do you want...?) asks plainly. <i>¿Te gustaría...?</i> (Would you like...?) reads as more of an invitation than a demand for an answer right now. The <i>-ía</i> ending is doing the softening; take <i>gustaría</i> and <i>encantaría</i> as set phrases here. There is a whole tense behind them, and it gets its own lesson.' },
+    { h: 'gustaría agrees with the THING, not the person', html: '<i>Gustar</i> keeps its backwards grammar in the conditional: <i>¿Te gustaría un café?</i> (Would you like a coffee?) but <i>¿Te gustarían unas vacaciones?</i> (Would you like a holiday?) The verb follows what is wanted, while <i>te</i> shows who wants it.' },
+    { h: 'Answering', html: 'A bare <i>sí</i> can sound curt. <i>Sí, me encantaría</i> (Yes, I would love to) accepts warmly; <i>La verdad es que no tengo muchas ganas</i> (The truth is I do not really feel like it) declines without a flat no.' }
   ],
   exponents: [
     { es: '¿Quieres ir a París?', en: 'Do you want to go to Paris?', register: 'coloquial', note: 'direct, plain question' },
@@ -5131,8 +5131,8 @@ window.STRAND_LESSONS = [
     { es: 'un poco', en: 'a bit' }
   ],
   sections: [
-    { h: 'Nearly interchangeable', html: '<i>¿Qué tal estás?</i> and <i>¿Cómo estás?</i> ask the same thing; either works in almost any casual-to-neutral setting.' },
-    { h: 'One with a different job', html: '<i>¿Estás bien?</i> is not a general greeting: it checks for a specific problem, usually after noticing something (a face, a tone, an absence).' }
+    { h: 'Nearly interchangeable', html: '<i>¿Qué tal estás?</i> (How are you?) and <i>¿Cómo estás?</i> (How are you?) ask the same thing; either works in almost any casual-to-neutral setting.' },
+    { h: 'One with a different job', html: '<i>¿Estás bien?</i> (Are you OK?) is not a general greeting: it checks for a specific problem, usually after noticing something (a face, a tone, an absence).' }
   ],
   exponents: [
     { es: '¡Qué pena!', en: 'What a shame!', register: 'coloquial', note: 'sympathy; in Colombia also "how embarrassing", "I\'m so sorry"' },
@@ -5146,7 +5146,7 @@ window.STRAND_LESSONS = [
     { es: '¿Estás bien?', en: 'Are you OK?', register: 'coloquial', note: 'checks specifically for a problem, not a general update' }
   ],
   pitfalls: [
-    'Asking <i>¿Estás bien?</i> as a plain greeting can sound like you noticed something is wrong. Save it for when you actually did.'
+    'Asking <i>¿Estás bien?</i> (Are you OK?) as a plain greeting can sound like you noticed something is wrong. Save it for when you actually did.'
   ],
   examples: [
     { es: 'Hola, ¿qué tal estás?\nBien, ¿y tú?', en: 'Hi, how are you?\nGood, and you?' },
@@ -5342,8 +5342,8 @@ window.STRAND_LESSONS = [
     { es: 'la maleta', en: 'the suitcase' }
   ],
   sections: [
-    { h: 'Unreserved', html: '<i>Sí, claro</i> and a bare <i>Está bien</i> agree cleanly, no hesitation implied.' },
-    { h: 'With reservations, or evading', html: '<i>Bueno, está bien</i> (with a heavier, slower "bueno") signals reluctance even while agreeing. <i>Bueno, no sé...</i> avoids a real answer, technically not a refusal, but not agreement either.' }
+    { h: 'Unreserved', html: '<i>Sí, claro</i> (Yes, of course) and a bare <i>Está bien</i> (That is fine) agree cleanly, no hesitation implied.' },
+    { h: 'With reservations, or evading', html: '<i>Bueno, está bien</i> (Well, all right; with a heavier, slower "bueno") signals reluctance even while agreeing. <i>Bueno, no sé...</i> (Well, I do not know...) avoids a real answer, technically not a refusal, but not agreement either.' }
   ],
   exponents: [
     { es: '¿Puedo pedirte un favor?\nSí, sí, claro.', en: 'Can I ask you a favour?\nYes, of course.', register: 'neutral', note: 'unreserved, warm' },
@@ -5436,8 +5436,8 @@ window.STRAND_LESSONS = [
     { es: 'esta tarde', en: 'this afternoon' }
   ],
   sections: [
-    { h: 'A shared "we"', html: 'Most proposals use <i>nosotros</i> (<i>vamos, nos vemos, tomamos</i>): grammatically including yourself commits you too, which makes it a genuine proposal, not an order.' },
-    { h: 'Softer openers', html: '<i>¿Por qué no...?</i> and <i>¿Qué tal si...?</i> wrap the same idea in a frame that sounds like problem-solving or a casual thought, rather than a flat suggestion.' }
+    { h: 'A shared "we"', html: 'Most proposals use <i>nosotros</i> (<i>vamos, nos vemos, tomamos</i>: let us go, let us meet, let us have something): grammatically including yourself commits you too, which makes it a genuine proposal, not an order.' },
+    { h: 'Softer openers', html: '<i>¿Por qué no...?</i> (Why not...?) and <i>¿Qué tal si...?</i> (How about if...?) wrap the same idea in a frame that sounds like problem-solving or a casual thought, rather than a flat suggestion.' }
   ],
   exponents: [
     { es: '¿Vamos a bailar?', en: 'Shall we go dancing?', register: 'coloquial', note: 'nosotros: includes both of you' },
@@ -5447,7 +5447,7 @@ window.STRAND_LESSONS = [
     { es: '¿Qué tal si vamos al cine esta tarde?', en: 'How about we go to the cinema this afternoon?', register: 'neutral', note: 'qué tal si: softer opener' }
   ],
   pitfalls: [
-    '<i>¿Vienes a...?</i> proposes something that is already YOUR plan, inviting them to join. It is not neutral between the two of you the way <i>¿vamos?</i> is.'
+    '<i>¿Vienes a...?</i> (Are you coming to...?) proposes something that is already YOUR plan, inviting them to join. It is not neutral between the two of you the way <i>¿vamos?</i> (shall we go?) is.'
   ],
   examples: [
     { es: '¿Nos vemos en tu casa a las ocho?', en: 'Shall we meet at your place at eight?' },
@@ -5532,8 +5532,8 @@ window.STRAND_LESSONS = [
     { es: 'delgado', en: 'thin' }
   ],
   sections: [
-    { h: 'A scale of directness', html: '<i>Puedes</i> offers an option; <i>tienes que</i> pushes personally; <i>hay que</i> and <i>es necesario</i> state a general rule that names no one, useful when direct advice would feel like criticism.' },
-    { h: 'Imperative plus reason', html: 'A bare command (<i>Come más</i>) can sound blunt alone; adding the reason (<i>Estás muy delgado</i>) turns it into advice rather than an order.' }
+    { h: 'A scale of directness', html: '<i>Puedes</i> (you can) offers an option; <i>tienes que</i> (you have to) pushes personally; <i>hay que</i> (one has to) and <i>es necesario</i> (it is necessary) state a general rule that names no one, useful when direct advice would feel like criticism.' },
+    { h: 'Imperative plus reason', html: 'A bare command (<i>Come más</i>, eat more) can sound blunt alone; adding the reason (<i>Estás muy delgado</i>, you are very thin) turns it into advice rather than an order.' }
   ],
   exponents: [
     { es: 'Puedes escuchar la radio.', en: 'You could listen to the radio.', register: 'coloquial', note: 'puedes: a gentle option, not a push' },
@@ -5666,7 +5666,7 @@ window.STRAND_LESSONS = [
   canDo: 'greet someone, and answer properly when they greet you',
   moment: [{ es: 'Hola, ¿qué tal?', en: 'Hi, how are you?' },
            { es: 'Bien, ¿y tú?', en: "Good, and you?" }],
-  summary: 'Every "how are you" in Spanish comes straight back to you:<br><i>¿Qué tal?<br>Bien, ¿y tú?</i><br>The answer has a fixed shape (how you are, <i>gracias</i>, and the question returned), so you can give it without thinking and still sound natural.',
+  summary: 'Every "how are you" in Spanish comes straight back to you:<br><i>¿Qué tal?<br>Bien, ¿y tú?</i><br>How are you?<br>Fine, and you?<br>The answer has a fixed shape (how you are, <i>gracias</i>, and the question returned), so you can give it without thinking and still sound natural.',
   keywords: [
     { es: '¿Qué tal?', en: 'How are you?' },
     { es: '¿Cómo estás?', en: 'How are you? (tú)' },
@@ -5681,7 +5681,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Ask it, answer it', html: '<i>¿Qué tal?</i>: How are you?<br><i>¿Cómo estás?</i>: How are you?<br><i>Bien, ¿y tú?</i>: Fine, and you?<br><i>Muy bien, gracias, ¿y tú?</i>: Very well, thanks, and you?<br><i>Regular, la verdad.</i>: So-so, to be honest.<br>Any of the answers works with any of the questions. <i>Bien</i> on its own is enough as an answer; then send the question back.' },
     { h: 'Always bounce it back', html: 'The answer is not finished until you return the question: <i>¿y tú?</i> is expected, not extra politeness. Leaving it off can read as uninterested.' },
-    { h: 'If they say usted', html: '<i>Usted</i> is the polite "you", used with strangers, older people and anyone you are being formal with. It takes the same verb form as <i>él/ella</i>, which is why the question is <i>¿Cómo está usted?</i> and not <i>*¿Cómo estás usted?</i> Answer in kind, and bounce it back the same way: <i>¿Cómo está usted?<br>Muy bien. Y usted, ¿cómo está?</i><br>How are you?<br>Very well. And you, how are you? (You meet <i>usted</i> properly in a later unit; for now, match whichever one they use on you.)' }
+    { h: 'If they say usted', html: '<i>Usted</i> is the polite "you", used with strangers, older people and anyone you are being formal with. It takes the same verb form as <i>él/ella</i>, which is why the question is <i>¿Cómo está usted?</i> and not <i>¿Cómo estás usted?</i> Answer in kind, and bounce it back the same way: <i>¿Cómo está usted?<br>Muy bien. Y usted, ¿cómo está?</i><br>How are you?<br>Very well. And you, how are you? (You meet <i>usted</i> properly in a later unit; for now, match whichever one they use on you.)' }
   ],
   exponents: [
     { es: '¿Qué tal?\nMuy bien, gracias, ¿y tú?', en: 'How are you?\nVery well, thanks, and you?', register: 'coloquial', note: 'tú, bounces the question back' },
@@ -5736,7 +5736,7 @@ window.STRAND_LESSONS = [
     { es: 'Siete mil pesos, por favor.', en: 'Seven thousand pesos, please.', register: 'neutral', note: 'no attention-getter needed: the transaction itself opens the exchange' }
   ],
   pitfalls: [
-    '<i>Oye/oiga</i> alone can sound abrupt. Stacking it with <i>perdona/perdone</i> softens it, especially with a stranger.'
+    '<i>Oye/oiga</i> alone can sound abrupt. Stacking it with <i>perdona/perdone</i> (excuse me) softens it, especially with a stranger.'
   ],
   examples: [
     { es: 'Perdona, ¿te importa si me siento aquí?', en: 'Excuse me, do you mind if I sit here?' },
@@ -5820,8 +5820,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'A date vs an achievement', html: '<i>Felicidades</i> marks an occasion on the calendar (a birthday, a holiday); <i>Felicitaciones</i> marks something someone achieved (passing an exam, a promotion, a new baby).' },
-    { h: 'Naming what you are congratulating', html: 'Both take <b>por</b> + the thing: <i>Felicitaciones por el ascenso</i>, <i>Felicidades por tu santo</i>. With a verb it is <i>por</i> + infinitive: <i>Felicitaciones por haber aprobado</i>.' },
-    { h: 'Always plural', html: 'As greetings, <i>felicidades</i> and <i>felicitaciones</i> are always plural: there is no <i>*felicidad</i> as a greeting, though <i>la felicidad</i> is the ordinary noun for happiness.' }
+    { h: 'Naming what you are congratulating', html: 'Both take <b>por</b> + the thing: <i>Felicitaciones por el ascenso</i> (Congratulations on the promotion), <i>Felicidades por tu santo</i> (Congratulations on your saint\'s day). With a verb it is <i>por</i> + infinitive: <i>Felicitaciones por haber aprobado</i> (Congratulations on passing).' },
+    { h: 'Always plural', html: 'As greetings, <i>felicidades</i> and <i>felicitaciones</i> are always plural: there is no singular <i>felicidad</i> as a greeting, though <i>la felicidad</i> (happiness) is the ordinary noun for happiness.' }
   ],
   exponents: [
     { es: '¡Feliz cumpleaños!', en: 'Happy birthday!', register: 'coloquial', note: 'felicidades-family: marks a date' },
@@ -5914,9 +5914,9 @@ window.STRAND_LESSONS = [
     { es: 'llamar', en: 'to call' }
   ],
   sections: [
-    { h: 'Picking up and confirming', html: '<i>¿Aló?</i> opens a call in Colombia (in Mexico <i>¿Bueno?</i>, in Spain <i>¿Dígame?</i>). If they ask for you by name, confirm with <i>Sí, soy yo</i>.' },
+    { h: 'Picking up and confirming', html: '<i>¿Aló?</i> (Hello?) opens a call in Colombia (in Mexico <i>¿Bueno?</i>, in Spain <i>¿Dígame?</i>). If they ask for you by name, confirm with <i>Sí, soy yo</i> (Yes, it is me).' },
     { h: 'When you do not recognize the caller', html: '<i>¿De parte de quién?</i> asks who is calling, politely, once, not "who are you" bluntly, but "on behalf of whom".' },
-    { h: 'Redirecting the call', html: 'Four fixed outcomes: ask them to wait (<i>Un momento, por favor</i>), say it\'s the wrong number (<i>No, se equivoca</i>), say the person is unavailable (<i>Ahora no puede pasar al teléfono</i>), or offer to take a message (<i>¿Quiere dejar un mensaje?</i>).' }
+    { h: 'Redirecting the call', html: 'Four fixed outcomes: ask them to wait (<i>Un momento, por favor</i>, one moment, please), say it\'s the wrong number (<i>No, se equivoca</i>, no, you have the wrong number), say the person is unavailable (<i>Ahora no puede pasar al teléfono</i>, he or she cannot come to the phone now), or offer to take a message (<i>¿Quiere dejar un mensaje?</i>, would you like to leave a message?).' }
   ],
   exponents: [
     { es: '¿Aló?', en: 'Hello? (answering the phone)', register: 'formal', note: 'the usual way to pick up' },
@@ -5928,8 +5928,8 @@ window.STRAND_LESSONS = [
     { es: '¿Quiere dejar un mensaje?', en: 'Would you like to leave a message?', register: 'formal', note: 'usted: standard phone courtesy' }
   ],
   pitfalls: [
-    '<i>¿De parte de quién?</i> is the polite phrasing. A bare <i>¿Quién eres?</i> on the phone sounds unexpectedly blunt.',
-    'Confirming identity is <i>Sí, soy yo</i>, not <i>Sí, yo</i> alone: same rule as face to face.'
+    '<i>¿De parte de quién?</i> is the polite phrasing. A bare <i>¿Quién eres?</i> (Who are you?) on the phone sounds unexpectedly blunt.',
+    'Confirming identity is <i>Sí, soy yo</i> (Yes, it is me), not <i>Sí, yo</i> alone: same rule as face to face.'
   ],
   examples: [
     { es: '¿Puedo hablar con la señora Martínez, por favor?\nUn momento, por favor.', en: 'Could I speak with Mrs Martínez, please?\nOne moment, please.' },
@@ -6189,7 +6189,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Relative to the moment of speaking', html: '<i>Ahora, ayer, anoche</i> depend on WHEN they are said: "ayer" said on a Tuesday means Monday. <i>Antes, después, entonces</i> depend on whatever moment you are talking about.' },
-    { h: 'Locuciones: antes de / después de', html: '<i>Antes de</i> and <i>después de</i> + infinitive or noun sequence two events relative to each other, not to any fixed calendar date.' }
+    { h: 'Locuciones: antes de / después de', html: '<i>Antes de</i> (before) and <i>después de</i> (after) + infinitive or noun sequence two events relative to each other, not to any fixed calendar date.' }
   ],
   exponents: [
     { es: 'Después te llamo.', en: "I'll call you afterward.", register: 'coloquial', note: 'después: relative to now, the moment of speaking' },
@@ -6198,7 +6198,7 @@ window.STRAND_LESSONS = [
     { es: 'Desde este momento, quedas avisado.', en: 'From this moment on, consider yourself warned.', register: 'formal', note: 'desde + a point anchored to now' }
   ],
   pitfalls: [
-    'Reported speech later shifts these words: something said as <i>ayer</i> becomes <i>el día anterior</i> once you report it later. The anchor point moved.'
+    'Reported speech later shifts these words: something said as <i>ayer</i> (yesterday) becomes <i>el día anterior</i> (the day before) once you report it later. The anchor point moved.'
   ],
   examples: [
     { es: 'Antes vivía en Madrid; ahora vivo en Sevilla.', en: 'I used to live in Madrid; now I live in Seville.' },
@@ -6261,8 +6261,8 @@ window.STRAND_LESSONS = [
   title: 'Tematización',
   summary: 'Where rematización pushes new information to the end, tematización does the opposite: it moves something already known to the FRONT, and Spanish signals this fronting with a doubled pronoun or a shift from indefinite to definite article.',
   sections: [
-    { h: 'Fronting with a double', html: 'Moving <i>a mí</i> to the front is not enough alone: Spanish also keeps the pronoun (<i>me</i>) in its usual spot: <i>A mí me encanta</i>, never just <i>A mí encanta</i>.' },
-    { h: 'Definite because it is assumed known', html: '<i>El comienzo del curso</i> uses the definite article not because it was mentioned before in THIS conversation, but because a course starting is common shared knowledge: tematización can rest on what people generally know, not just what was just said.' }
+    { h: 'Fronting with a double', html: 'Moving <i>a mí</i> to the front is not enough alone: Spanish also keeps the pronoun (<i>me</i>) in its usual spot: <i>A mí me encanta</i> (I love it), never just <i>A mí encanta</i>.' },
+    { h: 'Definite because it is assumed known', html: '<i>El comienzo del curso</i> (the start of the course) uses the definite article not because it was mentioned before in THIS conversation, but because a course starting is common shared knowledge: tematización can rest on what people generally know, not just what was just said.' }
   ],
   exponents: [
     { es: 'A mí me encanta bailar.', en: 'I love dancing.', register: 'coloquial', note: 'a mí fronted, doubled by me: the topic moves up front' },
@@ -6270,7 +6270,7 @@ window.STRAND_LESSONS = [
     { es: '¿Viste mi bolso?', en: 'Have you seen my bag?', register: 'coloquial', note: 'mi assumes you both already know which bag exists' }
   ],
   pitfalls: [
-    'Dropping the doubled pronoun after fronting (<i>*A mí encanta bailar</i>) is a common error: the fronted phrase and the pronoun work together, not as alternatives.'
+    'Dropping the doubled pronoun after fronting (<i>A mí encanta bailar</i> instead of <i>A mí me encanta bailar</i>, I love dancing) is a common error: the fronted phrase and the pronoun work together, not as alternatives.'
   ],
   examples: [
     { es: 'A nosotros nos parece bien.', en: 'It seems fine to us.' },
@@ -6532,7 +6532,7 @@ window.STRAND_LESSONS = [
     { es: 'la nota', en: 'the note' }
   ],
   sections: [
-    { h: 'More prose, same shape', html: "Everyday texts (horóscopos, recetas, noticias) have more connected sentences than bare lists and forms, but they still follow a predictable shape you can exploit: a recipe lists ingredients then steps, a horoscope is one paragraph per sign, a weather report follows the days of the week." },
+    { h: 'More prose, same shape', html: "Everyday texts (horóscopos, recetas, noticias: horoscopes, recipes, news) have more connected sentences than bare lists and forms, but they still follow a predictable shape you can exploit: a recipe lists ingredients then steps, a horoscope is one paragraph per sign, a weather report follows the days of the week." },
     { h: 'Predictable, not surprising', html: 'These genres are chosen specifically because they are predictable: you already know roughly what a job advert or a weather forecast will say before you read it, which is what lets you read fast.' }
   ],
   moves: [
@@ -6583,8 +6583,8 @@ window.STRAND_LESSONS = [
     { es: 'el paso', en: 'the step' }
   ],
   sections: [
-    { h: 'Order is the content', html: 'Unlike a story, where you can often reorder events for effect, instructions usually have one order that works: the sequencing markers (primero, luego, después, por último) are not decoration, they carry the instruction itself.' },
-    { h: 'The imperative default', html: 'Instructions default to the imperative (<i>Aprieta, gira, añade</i>), tú or usted depending on who you are instructing, consistent throughout. Written ones also use the infinitive (<i>Añadir sal</i>).' }
+    { h: 'Order is the content', html: 'Unlike a story, where you can often reorder events for effect, instructions usually have one order that works: the sequencing markers (primero, luego, después, por último: first, then, afterwards, finally) are not decoration, they carry the instruction itself.' },
+    { h: 'The imperative default', html: 'Instructions default to the imperative (<i>Aprieta, gira, añade</i>: press, turn, add), tú or usted depending on who you are instructing, consistent throughout. Written ones also use the infinitive (<i>Añadir sal</i>, add salt).' }
   ],
   moves: [
     { h: 'Objetivo', html: 'Una frase breve que dice qué se va a conseguir: "Para encender la lavadora..."' },
@@ -6685,10 +6685,10 @@ window.STRAND_LESSONS = [
     { es: 'cerca', en: 'nearby' }
   ],
   sections: [
-    { h: 'The rule', html: '<b>hay</b> introduces something for the first time: it is followed by an indefinite (<i>un</i>, <i>dos</i>, <i>mucha</i>) or by a noun with no article (<i>hay pan</i>). <b>está</b> locates something already identified, so it follows <i>el</i>, <i>la</i>, a name or a possessive. New thing → <i>hay</i>. Known thing → <i>está</i>.' },
-    { h: 'Why "hay un" but never "hay el"', html: '<i>Hay</i> announces existence, and you cannot announce something the listener already knows about. <i>Hay una farmacia</i> ✓. <i>*Hay la farmacia</i> ✗: if the pharmacy is already known, you want <i>La farmacia está en esta calle</i>.' },
-    { h: 'tener for possession', html: 'Where the existence belongs to somebody, Spanish uses <b>tener</b>: <i>Mi barrio tiene dos farmacias</i> puts the neighbourhood in the subject, <i>En mi barrio hay dos farmacias</i> just reports the fact.' },
-    { h: 'con and sin', html: 'Presence and absence of an accompanying thing use <b>con</b> / <b>sin</b>, with no verb at all: <i>Sin azúcar, por favor.</i>' }
+    { h: 'The rule', html: '<b>hay</b> introduces something for the first time: it is followed by an indefinite (<i>un</i>, <i>dos</i>, <i>mucha</i>) or by a noun with no article (<i>hay pan</i>, there is bread). <b>está</b> locates something already identified, so it follows <i>el</i>, <i>la</i>, a name or a possessive. New thing → <i>hay</i>. Known thing → <i>está</i>.' },
+    { h: 'Why "hay un" but never "hay el"', html: '<i>Hay</i> announces existence, and you cannot announce something the listener already knows about. <i>Hay una farmacia</i> (There\'s a pharmacy) is right. Not <i>Hay la farmacia</i>: if the pharmacy is already known, you want <i>La farmacia está en esta calle</i> (The pharmacy is on this street).' },
+    { h: 'tener for possession', html: 'Where the existence belongs to somebody, Spanish uses <b>tener</b>: <i>Mi barrio tiene dos farmacias</i> (My neighbourhood has two pharmacies) puts the neighbourhood in the subject, <i>En mi barrio hay dos farmacias</i> (In my neighbourhood there are two pharmacies) just reports the fact.' },
+    { h: 'con and sin', html: 'Presence and absence of an accompanying thing use <b>con</b> / <b>sin</b>, with no verb at all: <i>Sin azúcar, por favor.</i> (Without sugar, please.)' }
   ],
   exponents: [
     { es: 'En mi barrio hay dos farmacias.', en: 'There are two pharmacies in my neighbourhood.', register: 'neutral', note: 'hay + a number: new information' },
@@ -6705,9 +6705,9 @@ window.STRAND_LESSONS = [
     { es: '*No hay Luisa aquí.', en: '(impossible)', note: 'a name is definite: use "Luisa no está aquí"' }
   ],
   pitfalls: [
-    '<i>Hay</i> never changes for number: <i>hay una farmacia</i>, <i>hay dos farmacias</i>. Giving it a plural, <i>*han dos farmacias</i>, is an error.',
+    '<i>Hay</i> never changes for number: <i>hay una farmacia</i> (there is a pharmacy), <i>hay dos farmacias</i> (there are two pharmacies). Giving it a plural, as in <i>han dos farmacias</i>, is an error.',
     'Never put a definite article, a name or a possessive after <i>hay</i>. If you can say "the" in English, you want <i>estar</i>.',
-    '<i>Hay</i> is impersonal: it has no subject. <i>*Mi barrio hay dos farmacias</i> is wrong; either <i>En mi barrio hay…</i> or <i>Mi barrio tiene…</i>.'
+    '<i>Hay</i> is impersonal: it has no subject. <i>Mi barrio hay dos farmacias</i> is wrong; either <i>En mi barrio hay…</i> (in my neighbourhood there are…) or <i>Mi barrio tiene…</i> (my neighbourhood has…).'
   ],
   examples: [
     { es: '¿Hay una farmacia por aquí?\nSí, la farmacia está al lado del banco.', en: 'Is there a pharmacy near here?\nYes, the pharmacy is next to the bank.' },
@@ -6796,9 +6796,9 @@ window.STRAND_LESSONS = [
     { es: 'trabajar con', en: 'to work with' }
   ],
   sections: [
-    { h: 'The default: no article', html: 'First names and surnames stand alone: <i>María vive en España</i> (María lives in Spain), never <i>*la María vive en *la España</i>. French does the opposite with countries: <i>la France</i>.' },
-    { h: 'The exception that never drops it', html: '<b>El Salvador</b> carries its article everywhere, even mid-sentence with a preposition: <i>Vengo de El Salvador</i> (I come from El Salvador), not <i>*Vengo de Salvador</i>. A handful of other countries traditionally take one too (<i>la India</i>, <i>el Perú</i>), though usage is loosening.' },
-    { h: 'Titles bring the article back', html: '<i>Señor/señora</i> + surname takes the article when you talk ABOUT someone in the third person (<i>El señor Fernández no está</i>), but not when you address them directly: <i>Buenos días, señor Fernández.</i>' }
+    { h: 'The default: no article', html: 'First names and surnames stand alone: <i>María vive en España</i> (María lives in Spain), never <i>la María vive en la España</i>. French does the opposite with countries: <i>la France</i>.' },
+    { h: 'The exception that never drops it', html: '<b>El Salvador</b> carries its article everywhere, even mid-sentence with a preposition: <i>Vengo de El Salvador</i> (I come from El Salvador), not <i>Vengo de Salvador</i>. A handful of other countries traditionally take one too (<i>la India</i>, <i>el Perú</i>), though usage is loosening.' },
+    { h: 'Titles bring the article back', html: '<i>Señor/señora</i> + surname takes the article when you talk ABOUT someone in the third person (<i>El señor Fernández no está</i> (Mr Fernández isn\'t in)), but not when you address them directly: <i>Buenos días, señor Fernández.</i> (Good morning, Mr Fernández.)' }
   ],
   contrasts: [
     { es: 'María es profesora.', en: 'María is a teacher.', note: 'no article with a first name' },
@@ -6807,7 +6807,7 @@ window.STRAND_LESSONS = [
     { es: 'El señor Fernández llegó tarde. / Buenos días, señor Fernández.', en: 'Mr Fernández arrived late. / Good morning, Mr Fernández.', note: 'article in third-person reference, none in direct address' }
   ],
   pitfalls: [
-    'Never put <i>el/la</i> in front of a bare first name or surname: <i>*la María</i>, <i>*el Fernández</i> are wrong in neutral Spanish.',
+    'Never put <i>el/la</i> in front of a bare first name or surname: <i>la María</i> and <i>el Fernández</i> are wrong in neutral Spanish.',
     '<i>El Salvador</i> is a name, not "Salvador with an article stuck on": drop the article and you have named something else entirely.',
     'Title + surname takes the article only when talking about the person, never when speaking to them directly.'
   ],
@@ -6891,7 +6891,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Vowel-final: add -s', html: '<i>mesa → mesas</i>, <i>libro → libros</i>, <i>café → cafés</i>. This is the large majority of Spanish nouns.' },
-    { h: 'Consonant-final: add -es', html: '<i>hotel → hoteles</i>, <i>ciudad → ciudades</i>, <i>reloj → relojes</i>. Adding a bare -s here (<i>*hotels</i>) is the commonest plural slip English speakers make.' },
+    { h: 'Consonant-final: add -es', html: '<i>hotel → hoteles</i>, <i>ciudad → ciudades</i>, <i>reloj → relojes</i>. Adding a bare -s here (<i>hotels</i>, not <i>hoteles</i>) is the commonest plural slip English speakers make.' },
     { h: 'Stressed on the last syllable: also -es', html: 'A word with a written accent on its last syllable before <i>-n</i> or <i>-s</i> takes <i>-es</i> and drops the accent, because the stress no longer falls on the last syllable: <i>autobús → autobuses</i>, <i>inglés → ingleses</i>, <i>francés → franceses</i>.' }
   ],
   contrasts: [
@@ -6901,7 +6901,7 @@ window.STRAND_LESSONS = [
     { es: 'el inglés / los ingleses', en: 'the English person / people', note: 'same pattern with a nationality' }
   ],
   pitfalls: [
-    'A noun ending in a consonant takes the full <i>-es</i>, not a bare <i>-s</i>: <i>hoteles</i>, not <i>*hotels</i>. Unstressed endings in <i>-s</i> do not change: <i>el lunes, los lunes</i>.',
+    'A noun ending in a consonant takes the full <i>-es</i>, not a bare <i>-s</i>: <i>hoteles</i>, not <i>hotels</i>. Unstressed endings in <i>-s</i> do not change: <i>el lunes, los lunes</i>.',
     'Words like <i>autobús</i> and <i>inglés</i> lose their written accent in the plural, because <i>-es</i> adds a syllable and the stress is no longer on the last one.',
     '<i>Lápiz → lápices</i>: a final <i>-z</i> becomes <i>-c</i> before adding <i>-es</i>, a spelling rule, not an exception to the pattern.'
   ],
@@ -6991,7 +6991,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'The -o/-a pattern', html: 'Adjectives ending in <i>-o</i> change to <i>-a</i> for feminine: <i>alto → alta</i>, <i>bonito → bonita</i>.' },
-    { h: 'Consonant endings: usually invariable', html: 'An adjective ending in a consonant is normally the SAME for both genders: <i>feliz</i>, <i>azul</i>, <i>joven</i> (<i>un hombre feliz</i>, <i>una mujer feliz</i>).' },
+    { h: 'Consonant endings: usually invariable', html: 'An adjective ending in a consonant is normally the SAME for both genders: <i>feliz</i>, <i>azul</i>, <i>joven</i> (<i>un hombre feliz</i>, a happy man; <i>una mujer feliz</i>, a happy woman).' },
     { h: 'The exception: nationality', html: 'Gentilicios (nationality/origin adjectives) break the invariable-consonant rule and add <i>-a</i> for feminine even from a consonant: <i>español → española</i>, <i>alemán → alemana</i>, <i>francés → francesa</i>. So do adjectives in <i>-dor</i>: <i>trabajador → trabajadora</i>.' }
   ],
   contrasts: [
@@ -7001,9 +7001,9 @@ window.STRAND_LESSONS = [
     { es: 'un profesor alemán / una profesora alemana', en: 'a German (male/female) teacher', note: 'same exception, and loses its accent once -a is added' }
   ],
   pitfalls: [
-    'Do not add <i>-a</i> to a regular consonant-ending adjective: <i>*feliza</i>, <i>*azula</i> are wrong.',
+    'Do not add <i>-a</i> to a regular consonant-ending adjective: <i>feliza</i> and <i>azula</i> are wrong.',
     'DO add <i>-a</i> to a nationality adjective from a consonant: <i>español/española</i>, <i>alemán/alemana</i>. Adjectives in <i>-or</i> and <i>-ón</i> do the same: <i>trabajador/trabajadora</i>.',
-    'Nationality adjectives ending in an accented vowel + consonant (<i>alemán, francés</i>) lose the written accent once <i>-a</i> is added: <i>alemana</i>, not <i>*alemána</i>.'
+    'Nationality adjectives ending in an accented vowel + consonant (<i>alemán, francés</i>) lose the written accent once <i>-a</i> is added: <i>alemana</i>, not <i>alemána</i>.'
   ],
   examples: [
     { es: 'Mi vecina es una mujer muy feliz.', en: 'My neighbour is a very happy woman.' },
@@ -7035,9 +7035,9 @@ window.STRAND_LESSONS = [
     { es: 'el chocolate', en: 'the chocolate' }
   ],
   sections: [
-    { h: 'Front of the phrase, and alone there', html: 'The definite article opens its noun phrase and cannot share that position with a possessive or demonstrative: <i>*el mi hermana</i>, <i>*la este libro</i> are both impossible. Spanish uses either the article or the possessive/demonstrative, never both.' },
-    { h: 'Contractions are obligatory', html: '<i>a + el → al</i>, <i>de + el → del</i>, and it is not optional: <i>Voy al banco</i> (I\'m going to the bank), <i>Vengo del trabajo</i> (I\'m coming from work). This does not apply when "El" is part of a proper name: <i>Voy a El Salvador</i>, not <i>*Voy al Salvador</i>.' },
-    { h: 'Required before gustar-type nouns', html: 'Where English uses a bare noun, Spanish keeps the article: <i>Me gusta LA paella</i>, not <i>*Me gusta paella</i>. Dropping the article here is a very visible learner error.' }
+    { h: 'Front of the phrase, and alone there', html: 'The definite article opens its noun phrase and cannot share that position with a possessive or demonstrative: <i>el mi hermana</i> and <i>la este libro</i> are both impossible. Spanish uses either the article or the possessive/demonstrative, never both.' },
+    { h: 'Contractions are obligatory', html: '<i>a + el → al</i>, <i>de + el → del</i>, and it is not optional: <i>Voy al banco</i> (I\'m going to the bank), <i>Vengo del trabajo</i> (I\'m coming from work). This does not apply when "El" is part of a proper name: <i>Voy a El Salvador</i> (I\'m going to El Salvador), not <i>Voy al Salvador</i>.' },
+    { h: 'Required before gustar-type nouns', html: 'Where English uses a bare noun, Spanish keeps the article: <i>Me gusta LA paella</i> (I like paella), not <i>Me gusta paella</i>. Dropping the article here is a very visible learner error.' }
   ],
   contrasts: [
     { es: 'mi hermana', en: 'my sister', note: 'possessive alone, no article' },
@@ -7048,7 +7048,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Never combine the definite article with a possessive or demonstrative: pick one pointer, not two.',
     '<i>a + el</i> and <i>de + el</i> ALWAYS contract to <i>al/del</i>, except when "El" opens a proper name like El Salvador or El Cairo.',
-    'Do not drop the article before a noun after <i>gustar</i>-type verbs just because English would: <i>me gusta el chocolate</i>, not <i>*me gusta chocolate</i>.'
+    'Do not drop the article before a noun after <i>gustar</i>-type verbs just because English would: <i>me gusta el chocolate</i> (I like chocolate), not <i>me gusta chocolate</i>.'
   ],
   examples: [
     { es: 'Vamos al cine y luego al restaurante.', en: 'We\'re going to the cinema and then to the restaurant.' },
@@ -7181,8 +7181,8 @@ window.STRAND_LESSONS = [
     { es: 'Es de mi hermana.', en: "It's my sister's.", register: 'coloquial', note: 'de + owner, where English uses an apostrophe' }
   ],
   sections: [
-    { h: 'mi, tu, su: agree only with what is owned', html: 'These change for the number of the thing owned, never for gender: <i>mi libro / mis libros</i>, <i>tu casa / tus casas</i>. <i>Su</i> stays the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted or ustedes), or theirs.' },
-    { h: 'nuestro: agrees in gender and number', html: 'These mark that the OWNER is "we" (or, in Spain, "you-all"), and they agree fully with the thing owned: <i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i>.' },
+    { h: 'mi, tu, su: agree only with what is owned', html: 'These change for the number of the thing owned, never for gender: <i>mi libro / mis libros</i> (my book / my books), <i>tu casa / tus casas</i> (your house / your houses). <i>Su</i> stays the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted or ustedes), or theirs.' },
+    { h: 'nuestro: agrees in gender and number', html: 'These mark that the OWNER is "we" (or, in Spain, "you-all"), and they agree fully with the thing owned: <i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i> (our book, our house, our books, our houses).' },
     { h: 'Resolving su\'s ambiguity', html: 'When context does not make the owner clear, replace <i>su</i> with <i>de él / de ella / de usted / de ellos / de ellas / de ustedes</i>: <i>la casa de ella</i> (her house) instead of <i>su casa</i>, which could be anyone\'s.' }
   ],
   contrasts: [
@@ -7192,7 +7192,7 @@ window.STRAND_LESSONS = [
     { es: 'la casa de ella (not su casa)', en: 'her house', note: 'used to resolve the ambiguity of su' }
   ],
   pitfalls: [
-    '<i>Mi/tu/su</i> never change for gender: <i>*mia libro</i> does not exist.',
+    '<i>Mi/tu/su</i> never change for gender: <i>mia libro</i> does not exist.',
     '<i>Su</i> is ambiguous between "his," "her," "your" (usted) and "their": use <i>de él/de ella/de ellos</i> etc. when it matters.',
     'Only <i>nuestro</i> (and Spain only <i>vuestro</i>) marks gender; do not extend that pattern to <i>mi/tu/su</i>.'
   ],
@@ -7232,7 +7232,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Before a noun: full agreement', html: '<i>poco/poca/pocos/pocas</i> and <i>mucho/mucha/muchos/muchas</i> agree in gender and number with the noun that follows: <i>poco tiempo</i> (little time), <i>pocas ganas</i> (little enthusiasm), <i>muchos amigos</i> (many friends), <i>mucha suerte</i> (a lot of luck).' },
     { h: 'Before a verb or adjective: frozen', html: 'Used adverbially, modifying a verb or an adjective rather than a noun, <i>mucho/poco</i> never agrees: <i>Trabaja mucho</i> (he works a lot), <i>Está muy cansado</i> (he\'s very tired) (here <i>mucho</i> shortens to <i>muy</i> before an adjective).' },
-    { h: 'Muy vs mucho', html: '<i>Muy</i> goes before an adjective or adverb (<i>muy cansado, muy rápido</i>); <i>mucho</i> goes before a noun or after a verb (<i>mucho trabajo, trabaja mucho</i>). Mixing them up (<i>*muy trabajo</i>, <i>*mucho cansado</i>) is a very common error.' }
+    { h: 'Muy vs mucho', html: '<i>Muy</i> goes before an adjective or adverb (<i>muy cansado, muy rápido</i>: very tired, very fast); <i>mucho</i> goes before a noun or after a verb (<i>mucho trabajo, trabaja mucho</i>: a lot of work, he works a lot). Mixing them up (<i>muy trabajo</i>, <i>mucho cansado</i>) is a very common error.' }
   ],
   contrasts: [
     { es: 'Tengo pocos amigos aquí.', en: 'I have few friends here.', note: 'agrees with the plural masculine noun' },
@@ -7242,8 +7242,8 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Mucho/poco</i> agree with a following NOUN but never change when modifying a verb or adjective.',
-    'Use <i>muy</i>, not <i>mucho</i>, directly before an adjective or adverb: <i>muy cansado</i>, not <i>*mucho cansado</i>. Comparatives are the exception: <i>mucho mejor</i>, <i>mucho más</i>.',
-    '<i>Mucho calor, mucha hambre, mucho tiempo</i>: these mass-noun idioms with <i>tener/hacer</i> still take the full agreeing form.'
+    'Use <i>muy</i>, not <i>mucho</i>, directly before an adjective or adverb: <i>muy cansado</i> (very tired), not <i>mucho cansado</i>. Comparatives are the exception: <i>mucho mejor</i> (much better), <i>mucho más</i> (much more).',
+    '<i>Mucho calor, mucha hambre, mucho tiempo</i> (very hot, very hungry, a lot of time): these mass-noun idioms with <i>tener/hacer</i> still take the full agreeing form.'
   ],
   examples: [
     { es: 'Hace mucho calor y tengo mucha sed.', en: 'It\'s very hot and I\'m very thirsty.' },
@@ -7326,7 +7326,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'One pronoun per person', html: 'A reflexive verb takes a pronoun matching its subject: <i>me levanto, te levantas, se levanta, nos levantamos, se levantan</i>. Only the third person uses the special form <i>se</i>; the others reuse the ordinary object pronouns <i>me/te/nos</i>.' },
-    { h: 'Se covers both singular and plural', html: 'Unlike <i>me/te/nos</i>, <i>se</i> does not change between <i>él se levanta</i> and <i>ellos se levantan</i>: the verb ending alone carries the number.' },
+    { h: 'Se covers both singular and plural', html: 'Unlike <i>me/te/nos</i>, <i>se</i> does not change between <i>él se levanta</i> (he gets up) and <i>ellos se levantan</i> (they get up): the verb ending alone carries the number.' },
     { h: 'Not always "-self" in English', html: 'Many Spanish reflexive verbs describe a daily routine where English uses no reflexive at all: <i>peinarse</i> (to comb one\'s hair), <i>dormirse</i> (to fall asleep), <i>quedarse</i> (to stay). The Spanish "self" is grammatical, not always a translated meaning.' }
   ],
   contrasts: [
@@ -7336,9 +7336,9 @@ window.STRAND_LESSONS = [
     { es: 'Me peino todas las mañanas.', en: 'I comb my hair every morning.', note: 'reflexive in Spanish, no "myself" needed in English' }
   ],
   pitfalls: [
-    '<i>Se</i> never changes for number: there is no <i>*ses</i> for plural subjects.',
+    '<i>Se</i> never changes for number: there is no <i>ses</i> for plural subjects.',
     'Do not expect every Spanish reflexive verb to translate with "-self" in English; many describe ordinary routines.',
-    'This reflexive <i>se</i> is a different thing from the impersonal/passive <i>se</i> (as in <i>se habla español</i>), a separate later topic.'
+    'This reflexive <i>se</i> is a different thing from the impersonal/passive <i>se</i> (as in <i>se habla español</i>, Spanish is spoken), a separate later topic.'
   ],
   examples: [
     { es: '¿A qué hora te acuestas normalmente?', en: 'What time do you normally go to bed?' },
@@ -7374,9 +7374,9 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'The forms', html: '<i>yo, tú, él/ella/usted, nosotros/nosotras, ellos/ellas/ustedes</i>. <i>Yo, tú, usted</i> and <i>ustedes</i> are the same for men and women; the others change. <i>Tú</i> is informal and <i>usted</i> polite, while <i>ustedes</i> is the plural of both.' },
-    { h: 'Usted means "you" but takes the él/ella endings', html: 'This is the single most useful thing to know about <i>usted</i>, and it is why it is listed beside <i>él/ella</i> above rather than beside <i>tú</i>. <i>Usted</i> is the polite word for one person you are speaking TO, but the verb after it is conjugated exactly as if you were talking ABOUT someone: <i>usted trabaja</i> (you work), <i>usted vive</i> (you live), <i>usted es</i> (you are), the same forms as <i>él trabaja</i> (he works), <i>él vive</i>, <i>él es</i>. The plural <i>ustedes</i> works the same way, borrowing the <i>ellos</i> forms: <i>ustedes trabajan</i>.<br>So learning one set of endings gets you two things at once: talking about a third person, and addressing someone politely. Nothing new to memorise: you just have to remember which one you mean.' },
-    { h: 'Omission is the default', html: 'Because the verb ending already identifies the person (<i>trabajo</i> can only be "I work"), the subject pronoun is usually left out: <i>Trabajo en un hospital</i>, while <i>Yo trabajo en un hospital</i> is correct but puts weight on <i>yo</i>.' },
-    { h: 'When you DO keep it: contrast', html: 'The pronoun reappears to contrast one person with another: <i>Yo prefiero café, ella prefiere té.</i> It also clears up who is meant (<i>él</i>, <i>ella</i> or <i>usted</i>). With neither reason, adding it sounds like unnecessary emphasis, the classic "foreign accent" of over-translating English.' }
+    { h: 'Usted means "you" but takes the él/ella endings', html: 'This is the single most useful thing to know about <i>usted</i>, and it is why it is listed beside <i>él/ella</i> above rather than beside <i>tú</i>. <i>Usted</i> is the polite word for one person you are speaking TO, but the verb after it is conjugated exactly as if you were talking ABOUT someone: <i>usted trabaja</i> (you work), <i>usted vive</i> (you live), <i>usted es</i> (you are), the same forms as <i>él trabaja</i> (he works), <i>él vive</i>, <i>él es</i>. The plural <i>ustedes</i> works the same way, borrowing the <i>ellos</i> forms: <i>ustedes trabajan</i> (you all work).<br>So learning one set of endings gets you two things at once: talking about a third person, and addressing someone politely. Nothing new to memorise: you just have to remember which one you mean.' },
+    { h: 'Omission is the default', html: 'Because the verb ending already identifies the person (<i>trabajo</i> can only be "I work"), the subject pronoun is usually left out: <i>Trabajo en un hospital</i> (I work in a hospital), while <i>Yo trabajo en un hospital</i> is correct but puts weight on <i>yo</i>.' },
+    { h: 'When you DO keep it: contrast', html: 'The pronoun reappears to contrast one person with another: <i>Yo prefiero café, ella prefiere té.</i> (I prefer coffee, she prefers tea.) It also clears up who is meant (<i>él</i>, <i>ella</i> or <i>usted</i>). With neither reason, adding it sounds like unnecessary emphasis, the classic "foreign accent" of over-translating English.' }
   ],
   contrasts: [
     { es: 'Trabajo en un hospital.', en: 'I work at a hospital.', note: 'neutral: no pronoun needed' },
@@ -7387,7 +7387,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Do not translate English\'s obligatory "I/you/he" word for word: constant subject pronouns are the most common tell of a non-native speaker.',
     'Impersonal expressions (<i>llueve</i>: it\'s raining, <i>hay</i>: there is/are, <i>es tarde</i>: it\'s late) have no subject pronoun to add, unlike English\'s empty "it."',
-    'Because <i>usted</i> means "you", the tú ending is the natural slip: <i>*usted trabajas</i>. It is <i>usted trabaja</i>.'
+    'Because <i>usted</i> means "you", the tú ending is the natural slip: not <i>usted trabajas</i>. It is <i>usted trabaja</i>.'
   ],
   examples: [
     { es: '¿De dónde eres? Soy de Chile.', en: 'Where are you from? I\'m from Chile.' },
@@ -7426,7 +7426,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Cardinals count', html: 'Cardinal numbers answer "how many": <i>Tengo 18 años</i> (I\'m 18), <i>Somos cinco</i> (there are five of us). Colombia and most of South America mark thousands with a period, not a comma: <i>150.000 habitantes</i> (150,000 inhabitants).' },
-    { h: 'Ordinals place', html: 'Ordinals answer "which one in order": <i>Vivimos en el cuarto piso</i>: We live on the fourth floor. Not <i>*el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>). After the noun it is fine: <i>el piso cuatro</i>.' },
+    { h: 'Ordinals place', html: 'Ordinals answer "which one in order": <i>Vivimos en el cuarto piso</i>: We live on the fourth floor. Not <i>el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>, four floors). After the noun it is fine: <i>el piso cuatro</i> (floor number four).' },
     { h: 'Comparing without a number', html: '<i>Muy</i> intensifies without counting anything: <i>muy alto</i> (very tall), <i>muy caro</i> (very expensive). The next part of the lesson takes this further with <i>más</i> and <i>menos</i>.' }
   ],
   exponents: [
@@ -7440,7 +7440,7 @@ window.STRAND_LESSONS = [
     { es: 'el cuarto piso', en: 'the fourth floor', note: 'ordinal: position; a single letter separates it from "cuatro"' }
   ],
   pitfalls: [
-    'Do not say <i>*el cuatro piso</i> for "the fourth floor". Use the ordinal, <i>el cuarto piso</i>, or put the number after the noun, <i>el piso cuatro</i>.',
+    'Do not say <i>el cuatro piso</i> for "the fourth floor". Use the ordinal, <i>el cuarto piso</i>, or put the number after the noun, <i>el piso cuatro</i>.',
     'Colombia uses a period for thousands and a comma for decimals, the reverse of English (Mexico writes them the English way): <i>1.500,50</i> means one thousand five hundred point five zero.'
   ],
   examples: [
@@ -7581,7 +7581,7 @@ window.STRAND_LESSONS = [
     { es: 'la estación', en: 'the station' }
   ],
   sections: [
-    { h: 'Estar, not ser', html: 'Locating a known place or thing uses <i>estar</i>: <i>Tikal está en Guatemala</i>, never <i>*Tikal es en Guatemala</i>. Confusing this with <i>ser</i> is a very persistent error.' },
+    { h: 'Estar, not ser', html: 'Locating a known place or thing uses <i>estar</i>: <i>Tikal está en Guatemala</i> (Tikal is in Guatemala), never <i>Tikal es en Guatemala</i>. Confusing this with <i>ser</i> is a very persistent error.' },
     { h: 'Aquí and allí are relative to the speaker', html: '<i>Aquí</i> (here) marks the speaker\'s own position; <i>ahí</i> (there) is near the listener, and <i>allí</i> (over there) is away from both. In Spanish America, <i>acá/allá</i> often replace them, with a looser, less exact sense of place.' },
     { h: 'Cerca and lejos', html: 'Distance is relative too: <i>cerca</i> (near) and <i>lejos</i> (far) say nothing exact. They only make sense compared to some reference point.' }
   ],
@@ -7596,7 +7596,7 @@ window.STRAND_LESSONS = [
     { es: '*Tikal es en Guatemala.', en: '(wrong)', note: 'ser cannot be used to physically locate something' }
   ],
   pitfalls: [
-    'Never use <i>ser</i> to say where a specific, known thing IS physically located: that job belongs to <i>estar</i>. Events are the exception: <i>La clase es en el segundo piso</i>.',
+    'Never use <i>ser</i> to say where a specific, known thing IS physically located: that job belongs to <i>estar</i>. Events are the exception: <i>La clase es en el segundo piso</i> (The class is on the second floor).',
     '<i>Aquí/allí</i> always mean "near me" / "not near me": they shift depending on who is speaking and where.'
   ],
   examples: [
@@ -7683,8 +7683,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Ir: away from here', html: '<i>Ir</i> describes movement away from where the speaker currently is: <i>Voy a tu casa</i> (said from my own house).' },
-    { h: 'Venir: toward the speaker', html: '<i>Venir</i> describes movement TOWARD the place where the speaker is or will be: <i>Ven a mi casa</i>, said at home. Said from anywhere else, <i>Ve a mi casa</i> ("go to my house") is right. And where English says "I am coming", Spanish says <i>Ya voy</i>: you are leaving the place where you are.' },
-    { h: 'Manner of movement', html: 'The way you travel is marked with <i>a/en</i>: <i>a pie</i>, <i>en carro</i>, <i>en metro</i>, <i>en tren</i>, <i>en avión</i>.' }
+    { h: 'Venir: toward the speaker', html: '<i>Venir</i> describes movement TOWARD the place where the speaker is or will be: <i>Ven a mi casa</i> (Come to my house), said at home. Said from anywhere else, <i>Ve a mi casa</i> ("go to my house") is right. And where English says "I am coming", Spanish says <i>Ya voy</i>: you are leaving the place where you are.' },
+    { h: 'Manner of movement', html: 'The way you travel is marked with <i>a/en</i>: <i>a pie</i> (on foot), <i>en carro</i> (by car), <i>en metro</i> (by metro), <i>en tren</i> (by train), <i>en avión</i> (by plane).' }
   ],
   exponents: [
     { es: 'Normalmente voy a pie al trabajo.', en: 'I normally walk to work.', register: 'neutral' },
@@ -7697,8 +7697,8 @@ window.STRAND_LESSONS = [
     { es: '¿Vas a la fiesta de Ana?', en: 'Are you going to Ana\'s party?', note: 'ir: a party the speaker is not hosting or attending from' }
   ],
   pitfalls: [
-    'Use <i>venir</i>, not <i>ir</i>, when inviting someone TO where you already are: <i>Ven aquí</i>, not <i>*Ve aquí</i>.',
-    'Manner of transport takes <i>en</i> for vehicles (<i>en carro</i> by car, <i>en tren</i> by train) but <i>a</i> for on foot (<i>a pie</i>), not <i>*en pie</i>.'
+    'Use <i>venir</i>, not <i>ir</i>, when inviting someone TO where you already are: <i>Ven aquí</i> (Come here), not <i>Ve aquí</i>.',
+    'Manner of transport takes <i>en</i> for vehicles (<i>en carro</i> by car, <i>en tren</i> by train) but <i>a</i> for on foot (<i>a pie</i>), not <i>en pie</i>.'
   ],
   examples: [
     { es: '¿Vienes conmigo al cine?\nSí, ahora voy.', en: "Are you coming with me to the cinema?\nYes, I'm coming now." },
@@ -7799,7 +7799,7 @@ window.STRAND_LESSONS = [
     { es: 'Es de La Habana.', en: "He's from Havana.", note: 'ser de, which works for any city with or without an adjective' }
   ],
   pitfalls: [
-    'Nationality adjectives are NOT capitalized in Spanish, unlike English: <i>es cubano</i>, not <i>*es Cubano</i>.',
+    'Nationality adjectives are NOT capitalized in Spanish, unlike English: <i>es cubano</i> (he is Cuban), not <i>es Cubano</i>.',
     'A nationality adjective must agree in gender with the person: <i>es cubana</i> for a woman. Those in <i>-ense</i> have one form for both: <i>canadiense</i>.',
     '<i>Ser de</i> + place always works, even where no adjective exists, so reach for it whenever you are unsure.'
   ],
@@ -7852,7 +7852,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Menos</i> + minutes counts toward the NEXT hour: <i>las diez menos veinte</i> is 9:40, not 10:20.',
-    'Do not add a preposition before <i>el</i> + day of the week: <i>el lunes</i> alone means "on Monday" (<i>*en el lunes</i> is wrong).',
+    'Do not add a preposition before <i>el</i> + day of the week: <i>el lunes</i> alone means "on Monday" (<i>en el lunes</i> is wrong).',
     'Only <i>una</i> takes the singular <i>es</i>; every other hour takes the plural <i>son</i>.'
   ],
   examples: [
@@ -7948,7 +7948,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Ordering two events', html: '<i>Antes</i> (before) and <i>después</i> (after) place one event relative to another: <i>Antes de cenar, me ducho</i> (before dinner, I have a shower).' },
-    { h: 'Marking the edges of one event', html: '<i>Empezar a</i> + infinitive marks the start; <i>terminar de</i> + infinitive marks the end. The prepositions are fixed and different: <i>Empiezo A trabajar a las nueve</i>, <i>Termino DE trabajar a las cinco</i>.' },
+    { h: 'Marking the edges of one event', html: '<i>Empezar a</i> + infinitive marks the start; <i>terminar de</i> + infinitive marks the end. The prepositions are fixed and different: <i>Empiezo A trabajar a las nueve</i> (I start work at nine), <i>Termino DE trabajar a las cinco</i> (I finish work at five).' },
     { h: 'How much time it takes', html: 'The quantifiers from cantidad relativa reapply to time: <i>mucho/poco/bastante tiempo</i>. <i>Tardo poco tiempo en llegar</i> (it doesn\'t take me long to get there).' }
   ],
   exponents: [
@@ -7962,8 +7962,8 @@ window.STRAND_LESSONS = [
     { es: 'Termino de trabajar a las cinco.', en: 'I finish working at five.', note: 'terminar takes DE: the opposite preposition' }
   ],
   pitfalls: [
-    '<i>Empezar</i> takes <i>a</i>; <i>terminar</i> takes <i>de</i>: they do not share a preposition, and swapping them (<i>*empezar de</i>, <i>*terminar a</i>) is a common slip.',
-    '<i>Antes</i> and <i>después</i> need <i>de</i> before a following infinitive or noun: <i>antes DE cenar</i>, not <i>*antes cenar</i>.'
+    '<i>Empezar</i> takes <i>a</i>; <i>terminar</i> takes <i>de</i>: they do not share a preposition, and swapping them (<i>empezar de</i>, <i>terminar a</i>) is a common slip.',
+    '<i>Antes</i> and <i>después</i> need <i>de</i> before a following infinitive or noun: <i>antes DE cenar</i> (before having dinner), not <i>antes cenar</i>.'
   ],
   examples: [
     { es: 'Antes de salir, cierro las ventanas.', en: 'Before going out, I close the windows.' },
@@ -7997,7 +7997,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'The scale', html: '<i>Siempre</i> (always) → <i>normalmente</i> (usually) → <i>a veces</i> (sometimes) → <i>nunca</i> (never), a descending order of how often something happens.' },
-    { h: 'Nunca and double negation', html: 'Placed BEFORE the verb, <i>nunca</i> needs nothing else: <i>Nunca como pescado</i>: I never eat fish. Placed AFTER the verb, Spanish adds <i>no</i> before it. This is not a contradiction, it is the normal Spanish double negative: <i>No como nunca pescado</i>.' },
+    { h: 'Nunca and double negation', html: 'Placed BEFORE the verb, <i>nunca</i> needs nothing else: <i>Nunca como pescado</i>: I never eat fish. Placed AFTER the verb, Spanish adds <i>no</i> before it. This is not a contradiction, it is the normal Spanish double negative: <i>No como nunca pescado</i> (I never eat fish).' },
     { h: 'Position', html: 'These adverbs usually sit right before the verb they describe: <i>Siempre desayuno cereales</i> (I always have cereal for breakfast), <i>A veces se levanta tarde</i> (sometimes he gets up late).' }
   ],
   exponents: [
@@ -8013,7 +8013,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Spanish doubles the negative when <i>nunca</i> follows the verb: this is correct grammar, not an error, unlike in English.',
     'Do not translate the English scale word for word; <i>normalmente</i> sits closer to "usually" than to "normally" in tone.',
-    '<i>Casi nunca</i> (hardly ever) behaves like <i>nunca</i>: before the verb it needs no <i>no</i>. <i>Casi nunca veo televisión.</i>'
+    '<i>Casi nunca</i> (hardly ever) behaves like <i>nunca</i>: before the verb it needs no <i>no</i>. <i>Casi nunca veo televisión.</i> (I hardly ever watch TV.)'
   ],
   examples: [
     { es: 'Normalmente me levanto a las siete.', en: 'I usually get up at seven.' },
@@ -8197,8 +8197,8 @@ window.STRAND_LESSONS = [
     { es: 'regular', en: 'so-so' }
   ],
   sections: [
-    { h: 'Bueno / malo: adjectives', html: 'They describe a noun and agree in gender and number: <i>un buen libro</i> (note the shortened <i>buen</i> before a masculine singular noun), <i>una película mala</i>.' },
-    { h: 'Bien / mal: adverbs', html: 'Invariable, they describe how you feel or how something is done: <i>Estoy bien</i>, <i>Canta muy bien</i>. They never agree with anything, because they are not describing a noun.' },
+    { h: 'Bueno / malo: adjectives', html: 'They describe a noun and agree in gender and number: <i>un buen libro</i> (a good book; note the shortened <i>buen</i> before a masculine singular noun), <i>una película mala</i> (a bad film).' },
+    { h: 'Bien / mal: adverbs', html: 'Invariable, they describe how you feel or how something is done: <i>Estoy bien</i> (I\'m well), <i>Canta muy bien</i> (He or she sings very well). They never agree with anything, because they are not describing a noun.' },
     { h: 'The trap: estar bueno vs estar bien', html: '<i>Estoy bien</i> means "I\'m well." <i>Estoy bueno</i>, said of oneself, colloquially means something closer to "I\'m good-looking/hot", not remotely the same message, and a classic beginner slip.' }
   ],
   exponents: [
@@ -8212,8 +8212,8 @@ window.STRAND_LESSONS = [
     { es: 'Estoy bueno.', en: '(colloquially: "I look good/hot")', note: 'a different, unintended message: not the way to say you feel well' }
   ],
   pitfalls: [
-    'Never use <i>bueno</i> where you mean "well": <i>estoy bien</i>, not <i>*estoy bueno</i>, unless you really do mean the colloquial sense.',
-    '<i>Bueno</i> shortens to <i>buen</i> only before a masculine singular noun: <i>un buen libro</i>, but <i>una buena idea</i> keeps its full form.'
+    'Never use <i>bueno</i> where you mean "well": <i>estoy bien</i> (I\'m well), not <i>estoy bueno</i>, unless you really do mean the colloquial sense.',
+    '<i>Bueno</i> shortens to <i>buen</i> only before a masculine singular noun: <i>un buen libro</i> (a good book), but <i>una buena idea</i> (a good idea) keeps its full form.'
   ],
   examples: [
     { es: 'Es una buena idea.', en: "It's a good idea." },
@@ -8262,7 +8262,7 @@ window.STRAND_LESSONS = [
     { es: '*¿Cuánto pagas?', en: '(does not ask a price)', note: 'pagar names the buyer\'s action, not the item\'s price' }
   ],
   pitfalls: [
-    'To ask a price, use <i>¿Cuánto cuesta/es?</i>, not a question built on <i>pagar</i>, which describes the buyer\'s action, not the item\'s price.',
+    'To ask a price, use <i>¿Cuánto cuesta/es?</i> (How much is it?), not a question built on <i>pagar</i>, which describes the buyer\'s action, not the item\'s price.',
     '<i>Caro/barato</i> judge a price as high or low; they do not state a figure themselves.'
   ],
   examples: [
@@ -8351,16 +8351,16 @@ window.STRAND_LESSONS = [
     { es: 'lavarse las manos', en: 'to wash your hands' }
   ],
   sections: [
-    { h: 'Deictic: obvious from the situation', html: 'A first mention can still take <i>el/la</i> if the thing is visibly present or contextually obvious: <i>¿Puedes cerrar la puerta?</i> Nobody had to mention the door first; it is simply there.' },
+    { h: 'Deictic: obvious from the situation', html: 'A first mention can still take <i>el/la</i> if the thing is visibly present or contextually obvious: <i>¿Puedes cerrar la puerta?</i> (Can you close the door?) Nobody had to mention the door first; it is simply there.' },
     { h: 'Generic value', html: 'The article states something about an ENTIRE category, not one specific member of it: <i>El perro es un animal leal</i> means "dogs (in general) are loyal" rather than one dog. English usually drops the article for this generic sense; Spanish keeps it.' },
-    { h: 'Standing in for a possessive', html: 'With body parts, Spanish typically uses the article where English uses a possessive: <i>Me duele la cabeza</i>, not <i>*Me duele mi cabeza</i>. The reflexive/object pronoun already shows whose head it is.' }
+    { h: 'Standing in for a possessive', html: 'With body parts, Spanish typically uses the article where English uses a possessive: <i>Me duele la cabeza</i> (My head hurts), not <i>Me duele mi cabeza</i>. The reflexive/object pronoun already shows whose head it is.' }
   ],
     contrasts: [
     { es: 'Me duele la cabeza.', en: 'My head hurts.', note: 'correct: article, not possessive' },
     { es: '*Me duele mi cabeza.', en: '(unnatural)', note: 'doubling the possession is redundant once "me" already marks whose head it is' }
   ],
   pitfalls: [
-    'Do not add a possessive to a body part already marked by a reflexive/object pronoun: <i>me lavo las manos</i>, not <i>*me lavo mis manos</i>.',
+    'Do not add a possessive to a body part already marked by a reflexive/object pronoun: <i>me lavo las manos</i> (I wash my hands), not <i>me lavo mis manos</i>.',
     'A generic statement about a whole category still takes the article in Spanish, where English often drops it: <i>Los perros son leales</i> ("Dogs are loyal"), not a bare noun.'
   ],
   examples: [
@@ -8394,8 +8394,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Approximation before a number', html: '<i>Unas veinte personas</i> means "around twenty people," not a random subset of some twenty people. This is the same indefinite article, doing an entirely different job than "a/an."' },
-    { h: 'Un/una with body parts', html: 'Parallel to the definite article, the indefinite one also replaces a possessive when the exact identity does not matter: <i>Me duele un dedo</i> ("one of my fingers hurts"), not <i>*me duele mi dedo</i>.' },
-    { h: 'Nominalizing ellipsis', html: 'Once the noun has been named, <i>uno/una</i> can carry the sentence alone: <i>Hay dos ventanas; una está rota</i> ("one [of them]" needs no repeated noun).' }
+    { h: 'Un/una with body parts', html: 'Parallel to the definite article, the indefinite one also replaces a possessive when the exact identity does not matter: <i>Me duele un dedo</i> ("one of my fingers hurts"), not <i>me duele mi dedo</i>.' },
+    { h: 'Nominalizing ellipsis', html: 'Once the noun has been named, <i>uno/una</i> can carry the sentence alone: <i>Hay dos ventanas; una está rota</i> (There are two windows; one is broken. "one [of them]" needs no repeated noun).' }
   ],
     contrasts: [
     { es: 'unas veinte personas', en: 'around twenty people', note: 'approximation: the real number is close to twenty' },
@@ -8403,7 +8403,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>Unos/unas</i> before a number always signals "approximately," never "some (but not all) of."',
-    'Like the definite article, the indefinite one also replaces a possessive with body parts when identity is not the point: <i>un dedo</i>, not <i>*mi dedo</i>, when it does not matter which finger.'
+    'Like the definite article, the indefinite one also replaces a possessive with body parts when identity is not the point: <i>un dedo</i> (a finger), not <i>mi dedo</i>, when it does not matter which finger.'
   ],
   examples: [
     { es: 'Cuesta unos treinta mil pesos.', en: 'It costs around thirty thousand pesos.' },
@@ -8437,14 +8437,14 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Bare singular: mass nouns', html: 'An uncountable noun with no determiner at all names an unspecified amount: <i>Bebe agua</i> ("she drinks water", no particular quantity in mind).' },
     { h: 'Bare plural: countable nouns', html: 'A countable noun in the bare plural means "more than one, number unspecified": <i>Escribe cartas</i> ("she writes letters", an unstated number of them).' },
-    { h: 'Where it breaks down', html: 'A bare noun rarely works as a subject in front of its verb: <i>*Gente llegó tarde</i> sounds off; Spanish prefers <i>Llegó gente tarde</i> (verb first) or adds a determiner.' }
+    { h: 'Where it breaks down', html: 'A bare noun rarely works as a subject in front of its verb: <i>Gente llegó tarde</i> sounds off; Spanish prefers <i>Llegó gente tarde</i> (People arrived late; verb first) or adds a determiner.' }
   ],
     contrasts: [
     { es: 'Bebe agua.', en: 'She drinks water.', note: 'bare singular: mass, unspecified amount' },
     { es: 'Bebe el agua.', en: 'She drinks the water.', note: 'specific, known water: a completely different claim' }
   ],
   pitfalls: [
-    'A bare noun opening a sentence as its subject usually sounds odd. Spanish often prefers to put the verb first instead: <i>Llegó gente</i>, not <i>*Gente llegó</i>.',
+    'A bare noun opening a sentence as its subject usually sounds odd. Spanish often prefers to put the verb first instead: <i>Llegó gente</i> (People arrived), not <i>Gente llegó</i>.',
     'Dropping the determiner changes the meaning from something specific to something unspecified: it is a real grammatical choice, not free variation.'
   ],
   examples: [
@@ -8478,16 +8478,16 @@ window.STRAND_LESSONS = [
     { es: 'el carro', en: 'the car' }
   ],
   sections: [
-    { h: 'Qué: open-ended', html: '<i>¿Qué es esto?</i> asks what something IS, with no assumed set of options: it wants a definition or description.' },
-    { h: 'Cuál: pick from a set', html: '<i>¿Cuál prefieres, el rojo o el azul?</i> (Which do you prefer, the red one or the blue one?) asks you to choose among known options. Famously, <i>¿Cuál es tu nombre?</i> (not <i>*¿Qué es tu nombre?</i>) is how Spanish asks your name, treating it as one answer selected from all possible names.' },
-    { h: 'The same words, exclamative', html: 'Drop the question and add feeling, and <i>qué</i> becomes an exclamation with no change of form: <i>¡Qué bonito!</i>, <i>¡Qué bien!</i>, <i>¡Qué bonito es!</i> (with an adjective, an adverb, or a full sentence with <i>ser</i>).' }
+    { h: 'Qué: open-ended', html: '<i>¿Qué es esto?</i> (What is this?) asks what something IS, with no assumed set of options: it wants a definition or description.' },
+    { h: 'Cuál: pick from a set', html: '<i>¿Cuál prefieres, el rojo o el azul?</i> (Which do you prefer, the red one or the blue one?) asks you to choose among known options. Famously, <i>¿Cuál es tu nombre?</i> (not <i>¿Qué es tu nombre?</i>) is how Spanish asks your name, treating it as one answer selected from all possible names.' },
+    { h: 'The same words, exclamative', html: 'Drop the question and add feeling, and <i>qué</i> becomes an exclamation with no change of form: <i>¡Qué bonito!</i> (How nice!), <i>¡Qué bien!</i> (How good!), <i>¡Qué bonito es!</i> (How nice it is!) (with an adjective, an adverb, or a full sentence with <i>ser</i>).' }
   ],
     contrasts: [
     { es: '¿Qué es Luis?', en: 'What does Luis do (profession)?', note: 'open definition: asking what category he falls into' },
     { es: '¿Cuál es tu nombre?', en: "What's your name?", note: 'cuál: selecting among possible names, not defining "name" itself' }
   ],
   pitfalls: [
-    '"What is your name?" is <i>¿Cuál es tu nombre?</i> in Spanish, never <i>*¿Qué es tu nombre?</i>',
+    '"What is your name?" is <i>¿Cuál es tu nombre?</i> in Spanish, never <i>¿Qué es tu nombre?</i>',
     'The exclamative <i>qué</i> never changes form for gender or number: <i>¡Qué bonitas!</i> (How lovely they are!) uses the plural adjective, not a plural qué.'
   ],
   examples: [
@@ -8521,9 +8521,9 @@ window.STRAND_LESSONS = [
     { es: 'bastante', en: 'quite, enough' }
   ],
   sections: [
-    { h: 'Todo: needs a companion determiner', html: 'In everyday Spanish <i>todo/toda/todos/todas</i> combine with an article, possessive or demonstrative before a noun: <i>todos los días</i>, <i>todos mis amigos</i>, never a bare <i>*todo días</i>. Alone, without a noun, it can answer a question directly:<br><i>¿Comiste algo?<br>Todo.</i>' },
-    { h: 'Otro: never after un', html: '<i>Otro café</i>, never <i>*un otro café</i>, a direct calque from English "another" that does not work in Spanish. <i>Otro</i> already carries the sense of <i>un</i>. With the definite article it is fine: <i>el otro día</i>.' },
-    { h: 'Demasiado and nada', html: '<i>Demasiado</i> agrees when it quantifies a noun (<i>demasiada gente</i>) but freezes when it modifies a verb or adjective (<i>habla demasiado</i>, <i>es demasiado caro</i>): the same agree/freeze split as <i>mucho/poco</i>. <i>Nada</i> sits at the negative pole and, like <i>nunca</i>, needs <i>no</i> before the verb if it follows it: <i>No sé nada</i> (I don\'t know anything).' }
+    { h: 'Todo: needs a companion determiner', html: 'In everyday Spanish <i>todo/toda/todos/todas</i> combine with an article, possessive or demonstrative before a noun: <i>todos los días</i> (every day), <i>todos mis amigos</i> (all my friends), never a bare <i>todo días</i>. Alone, without a noun, it can answer a question directly:<br><i>¿Comiste algo?<br>Todo.</i> (Did you eat anything? Everything.)' },
+    { h: 'Otro: never after un', html: '<i>Otro café</i> (another coffee), never <i>un otro café</i>, a direct calque from English "another" that does not work in Spanish. <i>Otro</i> already carries the sense of <i>un</i>. With the definite article it is fine: <i>el otro día</i> (the other day).' },
+    { h: 'Demasiado and nada', html: '<i>Demasiado</i> agrees when it quantifies a noun (<i>demasiada gente</i>, too many people) but freezes when it modifies a verb or adjective (<i>habla demasiado</i>, he talks too much; <i>es demasiado caro</i>, it is too expensive): the same agree/freeze split as <i>mucho/poco</i>. <i>Nada</i> sits at the negative pole and, like <i>nunca</i>, needs <i>no</i> before the verb if it follows it: <i>No sé nada</i> (I don\'t know anything).' }
   ],
     contrasts: [
     { es: '¿Me das otro café?', en: 'Can I have another coffee?', note: 'correct: otro alone' },
@@ -8566,14 +8566,14 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Shared forms: 1st and 2nd person', html: '<i>Me, te, nos</i> work identically whether the pronoun is a direct or an indirect object: <i>me ve</i> (sees me, direct object), <i>me da el libro</i> (gives me the book, indirect object).' },
     { h: 'Third person splits', html: 'Direct object: <i>lo/la/los/las</i>, agreeing in gender and number with what they replace. Indirect object: <i>le/les</i>, with no gender distinction at all.' },
-    { h: 'Le becomes se before lo/la/los/las', html: 'When both an indirect and a direct object pronoun combine in the third person, <i>le/les</i> is replaced by <i>se</i>: <i>Le doy el libro → Se lo doy</i>, never <i>*Le lo doy</i>.' }
+    { h: 'Le becomes se before lo/la/los/las', html: 'When both an indirect and a direct object pronoun combine in the third person, <i>le/les</i> is replaced by <i>se</i>: <i>Le doy el libro → Se lo doy</i> (I give him the book → I give it to him), never <i>Le lo doy</i>.' }
   ],
     contrasts: [
     { es: 'Le doy el libro.', en: 'I give him/her the book.', note: 'le alone: no direct object pronoun yet' },
     { es: 'Se lo doy.', en: 'I give it to him/her.', note: 'le → se, forced by the following lo' }
   ],
   pitfalls: [
-    '<i>*Le lo doy</i> is always wrong: <i>le/les</i> becomes <i>se</i> immediately before <i>lo/la/los/las</i>, with no exception.',
+    '<i>Le lo doy</i> is always wrong: <i>le/les</i> becomes <i>se</i> immediately before <i>lo/la/los/las</i>, with no exception.',
     'The direct-object pronoun must agree in gender with what it replaces (<i>lo</i> for masculine, <i>la</i> for feminine); the indirect-object <i>le/les</i> never changes for gender.'
   ],
   examples: [
@@ -8607,16 +8607,16 @@ window.STRAND_LESSONS = [
     { es: 'el mensaje', en: 'the message' }
   ],
   sections: [
-    { h: 'Mí and ti after a preposition', html: 'Most prepositions take the stressed forms <i>mí</i> and <i>ti</i> instead of <i>yo/tú</i>: <i>para mí</i>, <i>sin ti</i>, <i>de mí</i>. Every other person keeps its subject-pronoun shape (<i>para él</i>, <i>para nosotros</i>).' },
-    { h: 'Con + mí/ti: irregular fusion', html: '<i>Con</i> does not combine normally: it fuses into <i>conmigo</i> and <i>contigo</i>, single irregular words. <i>*con mí</i> and <i>*con ti</i> simply do not exist.' },
-    { h: 'Doubling for emphasis', html: 'A stressed pronoun after <i>a</i> often accompanies the unstressed one for contrast or clarity, rather than replacing it: <i>A mí me gusta el café, a ti te gusta el té</i>. Both pronouns appear together.' }
+    { h: 'Mí and ti after a preposition', html: 'Most prepositions take the stressed forms <i>mí</i> and <i>ti</i> instead of <i>yo/tú</i>: <i>para mí</i> (for me), <i>sin ti</i> (without you), <i>de mí</i> (about me). Every other person keeps its subject-pronoun shape (<i>para él</i>, for him; <i>para nosotros</i>, for us).' },
+    { h: 'Con + mí/ti: irregular fusion', html: '<i>Con</i> does not combine normally: it fuses into <i>conmigo</i> (with me) and <i>contigo</i> (with you), single irregular words. Forms such as <i>con mí</i> and <i>con ti</i> simply do not exist.' },
+    { h: 'Doubling for emphasis', html: 'A stressed pronoun after <i>a</i> often accompanies the unstressed one for contrast or clarity, rather than replacing it: <i>A mí me gusta el café, a ti te gusta el té</i> (I like coffee, you like tea). Both pronouns appear together.' }
   ],
     contrasts: [
     { es: '¿Vienes conmigo?', en: 'Are you coming with me?', note: 'correct: the fused irregular form' },
     { es: '*¿Vienes con mí?', en: '(does not exist)', note: 'con never combines with mí the ordinary way' }
   ],
   pitfalls: [
-    '<i>Conmigo/contigo</i> are irregular, fused words: never write or say <i>*con mí</i>, <i>*con ti</i>.',
+    '<i>Conmigo/contigo</i> are irregular, fused words: never write or say <i>con mí</i> or <i>con ti</i>.',
     'When you use the stressed pronoun for emphasis (<i>a mí, a ti</i>), the unstressed pronoun (<i>me, te</i>) still has to appear too: the stressed form does not replace it.'
   ],
   examples: [
@@ -8692,7 +8692,7 @@ window.STRAND_LESSONS = [
     { es: 'el mal tiempo', en: 'the bad weather' }
   ],
   sections: [
-    { h: 'Porque: after the result', html: '<i>No vine porque estaba enfermo</i>: the cause follows the effect it explains, and this is by far the most common order.' },
+    { h: 'Porque: after the result', html: '<i>No vine porque estaba enfermo</i> (I did not come because I was ill): the cause follows the effect it explains, and this is by far the most common order.' },
     { h: 'Como: before the result', html: '<i>Como estaba enfermo, no vine</i> (As I was ill, I didn\'t come) says exactly the same thing, but <i>como</i> must open the sentence: you cannot move it to the end the way <i>porque</i> stays at the end.' },
     { h: 'Por + noun/infinitive: no full clause needed', html: 'When the cause is short, <i>por</i> attaches directly to a noun or infinitive rather than a full clause: <i>Trabajo por dinero</i> (I work for money), <i>No vino por el mal tiempo</i> (He didn\'t come because of the bad weather).' }
   ],
@@ -8701,8 +8701,8 @@ window.STRAND_LESSONS = [
     { es: 'Voy a comer porque tengo hambre.', en: "I'm going to eat because I'm hungry.", note: 'porque: same logic, opposite order' }
   ],
   pitfalls: [
-    '<i>Como</i> (cause) MUST open the sentence: <i>*Voy a comer, como tengo hambre</i> does not work; switch to <i>porque</i> if the cause comes second.',
-    'Do not confuse causal <i>como</i> with <i>como</i> meaning "like/as" (<i>Habla como un experto</i>): same word, unrelated function, decided entirely by context.'
+    '<i>Como</i> (cause) MUST open the sentence: <i>Voy a comer, como tengo hambre</i> (I am going to eat, as I am hungry) does not work; switch to <i>porque</i> if the cause comes second.',
+    'Do not confuse causal <i>como</i> with <i>como</i> meaning "like/as" (<i>Habla como un experto</i>, he speaks like an expert): same word, unrelated function, decided entirely by context.'
   ],
   examples: [
     { es: 'Como no tenía dinero, no fui al concierto.', en: "Since I didn't have money, I didn't go to the concert." },
@@ -8742,7 +8742,7 @@ window.STRAND_LESSONS = [
     { es: 'la farmacia', en: 'the pharmacy' }
   ],
   sections: [
-    { h: 'Denying existence', html: '<i>No hay ningún/ninguna</i> + noun states flatly that nothing of that kind exists: <i>No hay ninguna farmacia en esta calle.</i> <i>Ningún/ninguna</i> stays SINGULAR even where English expects a plural ("there aren\'t any pharmacies").' },
+    { h: 'Denying existence', html: '<i>No hay ningún/ninguna</i> + noun states flatly that nothing of that kind exists: <i>No hay ninguna farmacia en esta calle.</i> (There isn\'t a single pharmacy on this street.) <i>Ningún/ninguna</i> stays SINGULAR even where English expects a plural ("there aren\'t any pharmacies").' },
     { h: 'No hay nadie / nada', html: 'The fully impersonal negatives follow the same <i>hay</i> pattern: <i>No hay nadie en casa</i> (there\'s nobody home), <i>No hay nada en la nevera</i> (there\'s nothing in the fridge).' },
     { h: 'The edges of existence', html: '<i>Nacer</i> (to be born) and <i>morir</i> (to die) frame existence itself, the beginning and the end that <i>hay</i> only ever describes in the middle.' }
   ],
@@ -8757,8 +8757,8 @@ window.STRAND_LESSONS = [
     { es: '*No hay ningunas farmacias.', en: '(wrong)', note: 'ningún/ninguna do not pluralize this way' }
   ],
   pitfalls: [
-    '<i>Ningún/ninguna</i> stays singular even when denying something you would count in the plural in English. The plural survives only with words used in the plural: <i>ningunas ganas</i>.',
-    'Like <i>nunca</i>, these negatives need <i>no</i> before the verb when they themselves come after it: <i>No hay nada</i>, but <i>Nada hay</i> (rare, literary) needs no extra <i>no</i>.'
+    '<i>Ningún/ninguna</i> stays singular even when denying something you would count in the plural in English. The plural survives only with words used in the plural: <i>ningunas ganas</i> (no desire at all).',
+    'Like <i>nunca</i>, these negatives need <i>no</i> before the verb when they themselves come after it: <i>No hay nada</i> (There is nothing), but <i>Nada hay</i> (rare, literary) needs no extra <i>no</i>.'
   ],
   examples: [
     { es: 'No hay ningún problema.', en: "There's no problem at all." },
@@ -8794,8 +8794,8 @@ window.STRAND_LESSONS = [
     { es: 'extraño', en: 'strange' }
   ],
   sections: [
-    { h: 'Ser de + material', html: '<i>La camisa es de algodón</i>: no article between <i>de</i> and the material, just like <i>ser de</i> + place for a person\'s origin.' },
-    { h: 'Shape', html: 'Basic shape description uses <i>ser</i> + adjective: <i>Es redondo</i>, <i>Es cuadrado</i>.' },
+    { h: 'Ser de + material', html: '<i>La camisa es de algodón</i> (The shirt is made of cotton): no article between <i>de</i> and the material, just like <i>ser de</i> + place for a person\'s origin.' },
+    { h: 'Shape', html: 'Basic shape description uses <i>ser</i> + adjective: <i>Es redondo</i> (It is round), <i>Es cuadrado</i> (It is square).' },
     { h: 'Texture and other senses', html: '<i>Suave, duro, seco, mojado</i> describe how something feels; <i>ruido</i> and <i>oír</i> cover what it sounds like: the description of an object is rarely just visual.' }
   ],
   exponents: [
@@ -8809,7 +8809,7 @@ window.STRAND_LESSONS = [
     { es: 'Soy de México.', en: "I'm from Mexico.", note: 'the identical construction, stating origin instead of material' }
   ],
   pitfalls: [
-    'Never insert an article between <i>de</i> and the material: <i>es de algodón</i>, not <i>*es de un algodón</i>.',
+    'Never insert an article between <i>de</i> and the material: <i>es de algodón</i> (it is made of cotton), not <i>es de un algodón</i>.',
     'Object description in Spanish routinely reaches beyond sight: texture (<i>seco, suave</i>) and sound (<i>ruido</i>) are just as natural as colour or shape.'
   ],
   examples: [
@@ -8997,8 +8997,8 @@ window.STRAND_LESSONS = [
     { es: 'cerca / lejos', en: 'near / far' }
   ],
   sections: [
-    { h: 'More position pairs, same pattern', html: '<i>Dentro (de)</i>, <i>fuera (de)</i>, <i>debajo (de)</i>, <i>encima (de)</i> (or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i>, <i>detrás (de)</i>, <i>alrededor (de)</i>. Every one of these follows the same rule: <i>de</i> links it to its landmark.' },
-    { h: 'Desde…hasta: a distance with two ends', html: '<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i> names both endpoints of the distance explicitly.' },
+    { h: 'More position pairs, same pattern', html: '<i>Dentro (de)</i> (inside), <i>fuera (de)</i> (outside), <i>debajo (de)</i> (under), <i>encima (de)</i> (on top of; or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i> (in front of), <i>detrás (de)</i> (behind), <i>alrededor (de)</i> (around). Every one of these follows the same rule: <i>de</i> links it to its landmark.' },
+    { h: 'Desde…hasta: a distance with two ends', html: '<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i> (How many kilometres is it from here to Valencia?) names both endpoints of the distance explicitly.' },
     { h: 'Posture as position', html: '<i>Estar sentado</i> (sitting) and <i>estar/ir de pie</i> (standing; <i>estar parado</i> in Latin America) describe a person\'s position by their posture.' }
   ],
   exponents: [
@@ -9013,7 +9013,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Every position word in this set still needs <i>de</i> before its landmark: this rule has no exceptions.',
-    '<i>Desde</i> needs a starting point and <i>hasta</i> an ending point; one can be left out when that end is clear: <i>Desde aquí hay dos kilómetros</i>.'
+    '<i>Desde</i> needs a starting point and <i>hasta</i> an ending point; one can be left out when that end is clear: <i>Desde aquí hay dos kilómetros</i> (From here it is two kilometres).'
   ],
   examples: [
     { es: 'Vive en las afueras de la ciudad, no en el centro.', en: 'She lives on the outskirts of the city, not downtown.' },
@@ -9204,7 +9204,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'Acabar de + infinitivo', html: 'Marks an action completed a moment ago, relative to now: <i>Tu jefa acaba de llamar</i> ("your boss has just called.")' },
-    { h: 'Ya vs todavía no', html: '<i>Ya</i> confirms something has already happened: <i>Ya vimos esa exposición</i> (in Spain, <i>ya hemos visto</i>). <i>Todavía no</i> says it is still pending: <i>Todavía no he probado la paella</i>.' },
+    { h: 'Ya vs todavía no', html: '<i>Ya</i> confirms something has already happened: <i>Ya vimos esa exposición</i> (We already saw that exhibition; in Spain, <i>ya hemos visto</i>). <i>Todavía no</i> says it is still pending: <i>Todavía no he probado la paella</i> (I haven\'t tried the paella yet).' },
     { h: 'Seguir + gerundio', html: 'Marks something still ongoing, unbroken since it started: <i>Sigue lloviendo</i> ("it\'s still raining.")' }
   ],
   exponents: [
@@ -11597,8 +11597,8 @@ window.STRAND_LESSONS = [
     { es: 'el edificio', en: 'the building' }
   ],
   sections: [
-    { h: 'Always before the noun', html: 'Spanish word order does not let the demonstrative float: <i>este libro</i>, never <i>*libro este</i>. (With an article, <i>el libro este</i> exists as a spoken, often dismissive aside, not the default.)' },
-    { h: 'Never with an article', html: 'A demonstrative already picks the noun out, so an article in front of it is redundant and wrong: <i>este libro</i>, never <i>*el este libro</i>. English speakers do not make this mistake, but learners coming from a language with double-marking sometimes do.' }
+    { h: 'Always before the noun', html: 'Spanish word order does not let the demonstrative float: <i>este libro</i> (this book), never <i>libro este</i>. (With an article, <i>el libro este</i> exists as a spoken, often dismissive aside, not the default.)' },
+    { h: 'Never with an article', html: 'A demonstrative already picks the noun out, so an article in front of it is redundant and wrong: <i>este libro</i>, never <i>el este libro</i>. English speakers do not make this mistake, but learners coming from a language with double-marking sometimes do.' }
   ],
   contrasts: [
     { es: 'este libro', en: 'this book', note: 'demonstrative immediately before the noun' },
@@ -11606,7 +11606,7 @@ window.STRAND_LESSONS = [
     { es: 'esa mesa', en: 'that table', note: 'same rule, no article needed' }
   ],
   pitfalls: [
-    'A demonstrative and an article never stack on the same noun: <i>*el este libro</i> is wrong, just <i>este libro</i>.',
+    'A demonstrative and an article never stack on the same noun: <i>el este libro</i> is wrong, just <i>este libro</i> (this book).',
     'Neutral spoken and written Spanish places the demonstrative before the noun; putting it after (<i>el libro este</i>) is a colloquial, slightly dismissive aside, not the default word order.'
   ],
   examples: [
@@ -11640,7 +11640,7 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'One word, no agreement', html: '<i>Que</i> never changes for gender or number, unlike English "who/which/that": <i>el libro que leo</i> (the book I\'m reading), <i>la profesora que tengo</i> (the teacher I have), <i>las casas que veo</i> (the houses I see): same word every time.' },
-    { h: 'Identifying the noun', html: 'It introduces a clause that tells you WHICH one: <i>la profesora que tengo</i> singles out a specific teacher, distinguishing her from others. Without the clause, <i>la profesora</i> alone would not say which.' },
+    { h: 'Identifying the noun', html: 'It introduces a clause that tells you WHICH one: <i>la profesora que tengo</i> (the teacher I have) singles out a specific teacher, distinguishing her from others. Without the clause, <i>la profesora</i> alone would not say which.' },
     { h: 'Subject or direct object', html: '<i>Que</i> can be the subject of its clause (<i>el libro que <b>está</b> en la mesa</i>: the book, and it is on the table) or the direct object (<i>el libro que <b>lee</b></i>: the book, and she reads it). The noun it refers back to is always required.' }
   ],
   contrasts: [
@@ -11649,9 +11649,9 @@ window.STRAND_LESSONS = [
     { es: 'el libro que lee es muy interesante', en: 'the book (that) he is reading is very interesting', note: 'que never optional in Spanish' }
   ],
   pitfalls: [
-    'English often drops "that/which" (<i>the book I read</i>); Spanish never drops <i>que</i>: <i>*el libro leo</i> is not a sentence.',
+    'English often drops "that/which" (<i>the book I read</i>); Spanish never drops <i>que</i>: <i>el libro leo</i> (the book I read) is not a sentence.',
     '<i>Que</i> needs a noun right before it. It cannot start a clause with nothing to point back to.',
-    'Do not confuse this relative <i>que</i> with the conjunction <i>que</i> after verbs like <i>creo que...</i> Same word, different job.'
+    'Do not confuse this relative <i>que</i> with the conjunction <i>que</i> after verbs like <i>creo que...</i> (I think that...). Same word, different job.'
   ],
   examples: [
     { es: 'La profesora que tengo me gusta mucho.', en: 'I really like the teacher I have.' },
@@ -11695,8 +11695,8 @@ window.STRAND_LESSONS = [
     { es: 'No tengo hermanos.', en: "I don't have any siblings.", note: 'plain negation' }
   ],
   pitfalls: [
-    'Do not agree with a negative statement using <i>también</i>: <i>*yo no también</i> is wrong; the word you want is <i>tampoco</i>.',
-    '<i>Tampoco</i> already carries the negation. In front of the verb it needs no <i>no</i>: <i>Yo tampoco fumo</i>. After the verb it does: <i>No fumo tampoco</i> (I don\'t smoke either).'
+    'Do not agree with a negative statement using <i>también</i>: <i>yo no también</i> is wrong; the word you want is <i>tampoco</i>.',
+    '<i>Tampoco</i> already carries the negation. In front of the verb it needs no <i>no</i>: <i>Yo tampoco fumo</i> (I don\'t smoke either). After the verb it does: <i>No fumo tampoco</i> (I don\'t smoke either).'
   ],
   examples: [
     { es: '¿Te gusta el café?\nSí, mucho.', en: '"Do you like coffee?" "Yes, a lot."' },
@@ -11731,9 +11731,9 @@ window.STRAND_LESSONS = [
     { es: 'descansar', en: 'to rest' }
   ],
   sections: [
-    { h: 'Place: aquí, ahí, allí', html: 'These track the same three-way distance as <i>este/ese/aquel</i>: <i>aquí</i> = where I am, <i>ahí</i> = where you are, <i>allí</i> = away from both. <i>Cerca</i>/<i>lejos</i> intensify with <i>muy</i>: <i>muy cerca</i>, <i>muy lejos</i>.' },
+    { h: 'Place: aquí, ahí, allí', html: 'These track the same three-way distance as <i>este/ese/aquel</i>: <i>aquí</i> = where I am, <i>ahí</i> = where you are, <i>allí</i> = away from both. <i>Cerca</i>/<i>lejos</i> intensify with <i>muy</i>: <i>muy cerca</i> (very near), <i>muy lejos</i> (very far).' },
     { h: 'Time: ahora, hoy, mañana', html: '<i>Ahora</i> (now), <i>hoy</i> (today) and <i>mañana</i> (tomorrow) are the basic time words counted from the moment of speaking.' },
-    { h: 'Quantity: poco, mucho, bastante, and mucho vs muy', html: '<i>Poco/mucho/bastante</i> modify a VERB and go after it: <i>duermo poco</i>, <i>estudio mucho</i>. The trap is <b>mucho vs muy</b>: <i>mucho</i> modifies a verb or stands with a noun (<i>estudio mucho</i>, <i>mucho café</i>); <i>muy</i> modifies an adjective or another adverb (<i>muy bonito</i>, <i>muy bien</i>) and can never stand alone before a verb.' },
+    { h: 'Quantity: poco, mucho, bastante, and mucho vs muy', html: '<i>Poco/mucho/bastante</i> modify a VERB and go after it: <i>duermo poco</i> (I sleep little), <i>estudio mucho</i> (I study a lot). The trap is <b>mucho vs muy</b>: <i>mucho</i> modifies a verb or stands with a noun (<i>estudio mucho</i>, <i>mucho café</i>: a lot of coffee); <i>muy</i> modifies an adjective or another adverb (<i>muy bonito</i>, <i>muy bien</i>: very pretty, very well) and can never stand alone before a verb.' },
     { h: 'Manner: bien, mal', html: '<i>Bien</i> and <i>mal</i> describe HOW an action is done or how something turns out, and go after the verb: <i>Está bien</i> (it\'s fine/she\'s well), <i>Canta mal</i> (he sings badly). They never describe what a thing IS: that job belongs to adjectives (<i>bueno/malo</i>).' }
   ],
   contrasts: [
@@ -11743,9 +11743,9 @@ window.STRAND_LESSONS = [
     { es: 'Estudio mucho. / Duermo poco.', en: 'I study a lot. / I sleep little.', note: 'mucho/poco modify the verb, placed after it' }
   ],
   pitfalls: [
-    '<i>Muy</i> modifies adjectives and adverbs; <i>mucho</i> modifies verbs and nouns. <i>muy bonito</i> is right, <i>*mucho bonito</i> is wrong.',
-    '<i>Bien/mal</i> describe an action or a state, never a noun\'s inherent quality: "a good book" is <i>un libro bueno</i>, not <i>*un libro bien</i>.',
-    'Quantity adverbs like <i>mucho, poco, bastante</i> normally follow the verb they modify: <i>trabajo mucho</i>, not <i>*mucho trabajo</i> as a verb modifier (that word order instead makes <i>mucho</i> describe a noun).'
+    '<i>Muy</i> modifies adjectives and adverbs; <i>mucho</i> modifies verbs and nouns. <i>muy bonito</i> (very pretty) is right, <i>mucho bonito</i> is wrong.',
+    '<i>Bien/mal</i> describe an action or a state, never a noun\'s inherent quality: "a good book" is <i>un libro bueno</i>, not <i>un libro bien</i>.',
+    'Quantity adverbs like <i>mucho, poco, bastante</i> normally follow the verb they modify: <i>trabajo mucho</i> (I work a lot), not <i>mucho trabajo</i> (a lot of work) as a verb modifier (that word order instead makes <i>mucho</i> describe a noun).'
   ],
   examples: [
     { es: 'Vivo muy cerca de aquí.', en: 'I live very close to here.' },
@@ -11834,8 +11834,8 @@ window.STRAND_LESSONS = [
     { es: '¿Qué haces los domingos?\nLeer.', en: '"What do you do on Sundays?" "Read."', note: 'bare infinitive as a standalone answer' }
   ],
   pitfalls: [
-    'Do not translate English "-ing" with a Spanish gerund when it is acting as a noun (subject or object). Spanish uses the infinitive there: <i>Estudiar es importante</i> (studying is important), not <i>*Estudiando es importante</i>.',
-    'The infinitive after another verb (<i>quiero ir, me gusta estudiar</i>) never conjugates: only the first verb does.'
+    'Do not translate English "-ing" with a Spanish gerund when it is acting as a noun (subject or object). Spanish uses the infinitive there: <i>Estudiar es importante</i> (studying is important), not <i>Estudiando es importante</i>.',
+    'The infinitive after another verb (<i>quiero ir, me gusta estudiar</i>: I want to go, I like to study) never conjugates: only the first verb does.'
   ],
   examples: [
     { es: 'Aprender un idioma nuevo requiere tiempo.', en: 'Learning a new language takes time.' },
@@ -11904,7 +11904,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'The attribute agrees with the subject', html: 'An adjective or a person noun that follows <i>ser</i> to say what the subject is like agrees with it in gender and number: <i>Mis compañeras son alemanas</i> (feminine plural subject, so <i>alemanas</i> is feminine plural).' },
     { h: 'A noun as attribute', html: 'What comes after <i>ser</i> can be a profession, nationality or category noun: <i>Mario es cocinero</i>: Mario is a cook. No article is needed with an unmodified profession or nationality noun after <i>ser</i>.' },
-    { h: 'An adjective as attribute', html: 'Or it can be a describing adjective: <i>El hijo de Marta es rubio</i>. Same agreement rule either way: noun or adjective, it tracks the subject.' }
+    { h: 'An adjective as attribute', html: 'Or it can be a describing adjective: <i>El hijo de Marta es rubio</i> (Marta\'s son is blond). Same agreement rule either way: noun or adjective, it tracks the subject.' }
   ],
   contrasts: [
     { es: 'Mario es cocinero.', en: 'Mario is a cook.', note: 'attribute is a profession noun, no article' },
@@ -11912,8 +11912,8 @@ window.STRAND_LESSONS = [
     { es: 'El hijo de Marta es rubio.', en: "Marta's son is blond.", note: 'attribute is an adjective, agrees with the subject' }
   ],
   pitfalls: [
-    'Do not add an article before an unmodified profession or nationality noun after <i>ser</i>: <i>Mario es cocinero</i>, not <i>*Mario es un cocinero</i> (the article appears only when the noun is modified: <i>Mario es un cocinero excelente</i>).',
-    'What comes after <i>ser</i> agrees with the SUBJECT, not with the nearest noun: in <i>El hijo de Marta es rubio</i>, <i>rubio</i> agrees with <i>el hijo</i> (masculine), not with <i>Marta</i> (feminine).'
+    'Do not add an article before an unmodified profession or nationality noun after <i>ser</i>: <i>Mario es cocinero</i> (Mario is a cook), not <i>Mario es un cocinero</i> (the article appears only when the noun is modified: <i>Mario es un cocinero excelente</i>, Mario is an excellent cook).',
+    'What comes after <i>ser</i> agrees with the SUBJECT, not with the nearest noun: in <i>El hijo de Marta es rubio</i> (Marta\'s son is blond), <i>rubio</i> agrees with <i>el hijo</i> (masculine), not with <i>Marta</i> (feminine).'
   ],
   examples: [
     { es: 'Somos profesores de español.', en: 'We are Spanish teachers.' },
@@ -11999,9 +11999,9 @@ window.STRAND_LESSONS = [
   title: 'Tipos de oración según la actitud del hablante',
   summary: 'The same fact (Ana llama por teléfono) can be stated, denied or questioned, and Spanish marks the difference with <i>no</i>, intonation, punctuation and word order rather than a different verb form, which is why the question marks at both ends of a Spanish question are not decorative.',
   sections: [
-    { h: 'Enunciativas: stating a fact', html: 'Declarative sentences state something as true (affirmative) or false (negative): <i>Soy español</i> / <i>No soy español</i>. <i>No</i> goes before the verb, and before any pronoun: <i>No me llamo Ana</i>.' },
-    { h: 'Interrogativas totales: yes/no questions', html: 'A "total" question asks for a yes/no answer and often just adds intonation and question marks to a statement\'s word order: <i>¿Te llamas Ana?</i>: literally the same words as a statement, marked as a question.' },
-    { h: 'Interrogativas parciales: wh-questions', html: 'A "partial" question asks about ONE piece of information using a question word (<i>qué, cuándo, dónde, quién...</i>), which moves to the front: <i>¿Cuándo vienes?</i>' }
+    { h: 'Enunciativas: stating a fact', html: 'Declarative sentences state something as true (affirmative) or false (negative): <i>Soy español</i> / <i>No soy español</i> (I am Spanish / I am not Spanish). <i>No</i> goes before the verb, and before any pronoun: <i>No me llamo Ana</i> (My name is not Ana).' },
+    { h: 'Interrogativas totales: yes/no questions', html: 'A "total" question asks for a yes/no answer and often just adds intonation and question marks to a statement\'s word order: <i>¿Te llamas Ana?</i> (Is your name Ana?): literally the same words as a statement, marked as a question.' },
+    { h: 'Interrogativas parciales: wh-questions', html: 'A "partial" question asks about ONE piece of information using a question word (<i>qué, cuándo, dónde, quién...</i>), which moves to the front: <i>¿Cuándo vienes?</i> (When are you coming?)' }
   ],
   contrasts: [
     { es: 'Soy español. / No soy español.', en: "I'm Spanish. / I'm not Spanish.", note: 'enunciativa afirmativa / negativa' },
@@ -12010,7 +12010,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'Spanish questions need the opening ¿ as well as the closing ?: omitting it is a spelling error, not a stylistic choice.',
-    'A "total" question (yes/no) does not need a question word; a "partial" question always has one, and that word moves to the front, after only its preposition if it has one: <i>¿De dónde eres?</i>'
+    'A "total" question (yes/no) does not need a question word; a "partial" question always has one, and that word moves to the front, after only its preposition if it has one: <i>¿De dónde eres?</i> (Where are you from?)'
   ],
   examples: [
     { es: '¿Hablas inglés?', en: 'Do you speak English?' },
@@ -12044,8 +12044,8 @@ window.STRAND_LESSONS = [
     { es: 'aprender', en: 'to learn' }
   ],
   sections: [
-    { h: 'Purpose: utility', html: '<i>Para + infinitivo</i> answers "what for?": <i>El bolígrafo es para escribir</i>: an object\'s purpose or utility.' },
-    { h: 'Same-subject purpose: agentive', html: 'When the person doing the main action is also the one who will do the purpose-action, use <i>para + infinitivo</i> directly, no separate subject needed: <i>Estudio español para trabajar en México</i> (I study, and I will work; same "I").' },
+    { h: 'Purpose: utility', html: '<i>Para + infinitivo</i> answers "what for?": <i>El bolígrafo es para escribir</i> (The pen is for writing): an object\'s purpose or utility.' },
+    { h: 'Same-subject purpose: agentive', html: 'When the person doing the main action is also the one who will do the purpose-action, use <i>para + infinitivo</i> directly, no separate subject needed: <i>Estudio español para trabajar en México</i> (I study Spanish in order to work in Mexico; same "I").' },
     { h: 'Non-agentive purpose', html: '<i>Para + infinitivo</i> also says what a thing is for: <i>El bolígrafo es para escribir</i> (the pen is for writing).' }
   ],
   contrasts: [
@@ -12054,8 +12054,8 @@ window.STRAND_LESSONS = [
     { es: 'El bolígrafo es para escribir.', en: 'The pen is for writing.', note: 'function/utility, no specific agent' }
   ],
   pitfalls: [
-    'When the subject of both actions is the same person, Spanish uses <i>para + infinitivo</i>, never a conjugated clause: <i>para trabajar</i>, not <i>*para que trabajo</i> (that pattern, with a different subject and the subjunctive, is a later, more advanced structure).',
-    'Do not confuse purpose <i>para</i> ("in order to") with the destination/deadline uses of <i>para</i> learned separately (<i>para Madrid, para el lunes</i>). This lesson is specifically about the "in order to" sense before an infinitive.'
+    'When the subject of both actions is the same person, Spanish uses <i>para + infinitivo</i>, never a conjugated clause: <i>para trabajar</i> (in order to work), not <i>para que trabajo</i> (that pattern, with a different subject and the subjunctive, is a later, more advanced structure).',
+    'Do not confuse purpose <i>para</i> ("in order to") with the destination/deadline uses of <i>para</i> learned separately (<i>para Madrid, para el lunes</i>: for Madrid, for Monday). This lesson is specifically about the "in order to" sense before an infinitive.'
   ],
   examples: [
     { es: 'Trabajo los fines de semana para ganar dinero extra.', en: 'I work weekends to earn extra money.' },
@@ -12260,9 +12260,9 @@ window.STRAND_LESSONS = [
     { es: 'invitar', en: 'to invite' }
   ],
   sections: [
-    { h: 'El before a stressed a-', html: 'A feminine noun starting with a STRESSED <i>a-</i> sound takes <i>el</i> in the singular purely to avoid the clash of <i>la agua</i>: <i>el agua, el aula</i>. It is still feminine: the plural reverts to <i>las</i> and any adjective stays feminine: <i>el agua fría, las aguas frías</i>.' },
-    { h: 'Jugar a + article', html: 'A sport or game after <i>jugar a</i> keeps the article: <i>Juego al tenis</i> (I play tennis). Much of Latin America, Colombia included, also drops both words: <i>Juego tenis</i>. What does not work is <i>*Juego a tenis</i>.' },
-    { h: 'Position with todo and a numeral', html: '<i>Todo</i> goes BEFORE the article, never after: <i>todos los libros</i>, not <i>*los todos libros</i>. A numeral can follow the article without trouble: <i>los dos amigos</i>.' }
+    { h: 'El before a stressed a-', html: 'A feminine noun starting with a STRESSED <i>a-</i> sound takes <i>el</i> in the singular purely to avoid the clash of <i>la agua</i>: <i>el agua, el aula</i> (the water, the classroom). It is still feminine: the plural reverts to <i>las</i> and any adjective stays feminine: <i>el agua fría, las aguas frías</i> (the cold water, the cold waters).' },
+    { h: 'Jugar a + article', html: 'A sport or game after <i>jugar a</i> keeps the article: <i>Juego al tenis</i> (I play tennis). Much of Latin America, Colombia included, also drops both words: <i>Juego tenis</i>. What does not work is <i>Juego a tenis</i>.' },
+    { h: 'Position with todo and a numeral', html: '<i>Todo</i> goes BEFORE the article, never after: <i>todos los libros</i> (all the books), not <i>los todos libros</i>. A numeral can follow the article without trouble: <i>los dos amigos</i> (the two friends).' }
   ],
   contrasts: [
     { es: 'el agua fría / las aguas frías', en: 'the cold water / the cold waters', note: 'still feminine: el is only there to avoid the a-a clash' },
@@ -12270,9 +12270,9 @@ window.STRAND_LESSONS = [
     { es: 'todos los libros', en: 'all the books', note: 'todo before the article, never after' }
   ],
   pitfalls: [
-    'El before a stressed a- does not make the noun masculine: check the plural or an adjective if you are unsure: <i>el águila negra</i>, not <i>*el águila negro</i>.',
-    '<i>Todo</i> can never follow the article it combines with: <i>*los todos libros</i> is always wrong.',
-    '<i>Jugar al tenis</i> and <i>jugar tenis</i> are both normal in Latin America, but keep the two words together or drop both: never <i>*jugar a tenis</i>.'
+    'El before a stressed a- does not make the noun masculine: check the plural or an adjective if you are unsure: <i>el águila negra</i> (the black eagle), not <i>el águila negro</i>.',
+    '<i>Todo</i> can never follow the article it combines with: <i>los todos libros</i> is always wrong.',
+    '<i>Jugar al tenis</i> and <i>jugar tenis</i> are both normal in Latin America, but keep the two words together or drop both: never <i>jugar a tenis</i>.'
   ],
   examples: [
     { es: 'El agua de este río está muy fría.', en: 'The water in this river is very cold.' },
@@ -12306,8 +12306,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'A second, fuller set of forms', html: '<i>Mío/a/os/as, tuyo/a/os/as, suyo/a/os/as</i>: these agree in gender and number with the thing owned, the way <i>nuestro</i> already did.' },
-    { h: 'Standing in for the noun', html: 'With the article and no noun, these replace a whole noun phrase: <i>Ese abrigo no está mal, pero prefiero el mío</i> ("mine"): <i>el mío</i> means "my [abrigo]" without repeating the word.' },
-    { h: 'Bare, as a one-word answer', html: 'Answering a direct question, the tónico form can stand completely alone, no article:<br><i>¿De quién es este libro?<br>Mío.</i>' }
+    { h: 'Standing in for the noun', html: 'With the article and no noun, these replace a whole noun phrase: <i>Ese abrigo no está mal, pero prefiero el mío</i> (That coat is not bad, but I prefer mine) ("mine"): <i>el mío</i> means "my [abrigo]" without repeating the word.' },
+    { h: 'Bare, as a one-word answer', html: 'Answering a direct question, the tónico form can stand completely alone, no article:<br><i>¿De quién es este libro?<br>Mío.</i> (Whose book is this? Mine.)' }
   ],
   contrasts: [
     { es: 'mi libro', en: 'my book', note: 'átono: before the noun, only agrees in number' },
@@ -12315,7 +12315,7 @@ window.STRAND_LESSONS = [
     { es: '¿De quién es esto?\nMío.', en: 'Whose is this?\nMine.', note: 'bare tónico, no article, as a short answer' }
   ],
   pitfalls: [
-    'To replace a noun entirely ("mine"), the tónico form needs its article: <i>el mío</i>, not a bare <i>mío</i>: the article drops after <i>ser</i> (<i>son mías</i>) and in a short answer to <i>¿de quién?</i>',
+    'To replace a noun entirely ("mine"), the tónico form needs its article: <i>el mío</i>, not a bare <i>mío</i>: the article drops after <i>ser</i> (<i>son mías</i>, they are mine) and in a short answer to <i>¿de quién?</i>',
     'Never combine the article with an átono possessive: <i>el mi libro</i> is always wrong: that combination belongs to the tónico system (<i>el mío</i>), not the átono one.'
   ],
   examples: [
@@ -12350,9 +12350,9 @@ window.STRAND_LESSONS = [
     { es: 'el dinero', en: 'the money' }
   ],
   sections: [
-    { h: 'Superiority and inferiority: más/menos... que', html: '<i>Más/menos</i> + adjective, adverb or noun + <i>que</i>: <i>Juan es más alto que yo</i>, <i>Tengo menos tiempo que tú</i>.' },
-    { h: 'Equality with an adjective or adverb: tan... como', html: '<i>Tan</i> + adjective/adverb + <i>como</i>, always invariable: <i>Juan es tan alto como yo</i>.' },
-    { h: 'Equality with a noun or a verb: tanto... como', html: 'As a determiner before a noun, <i>tanto</i> agrees: <i>tanto dinero, tanta gente, tantos libros, tantas casas</i> + <i>como</i>. Modifying a VERB instead, it stays invariable: <i>Juan corre tanto como yo</i>.' }
+    { h: 'Superiority and inferiority: más/menos... que', html: '<i>Más/menos</i> + adjective, adverb or noun + <i>que</i>: <i>Juan es más alto que yo</i> (Juan is taller than me), <i>Tengo menos tiempo que tú</i> (I have less time than you).' },
+    { h: 'Equality with an adjective or adverb: tan... como', html: '<i>Tan</i> + adjective/adverb + <i>como</i>, always invariable: <i>Juan es tan alto como yo</i> (Juan is as tall as me).' },
+    { h: 'Equality with a noun or a verb: tanto... como', html: 'As a determiner before a noun, <i>tanto</i> agrees: <i>tanto dinero, tanta gente, tantos libros, tantas casas</i> (so much money, so many people, so many books, so many houses) + <i>como</i>. Modifying a VERB instead, it stays invariable: <i>Juan corre tanto como yo</i> (Juan runs as much as I do).' }
   ],
   contrasts: [
     { es: 'Juan es más alto que yo.', en: "Juan is taller than me.", note: 'superiority, adjective' },
@@ -12361,8 +12361,8 @@ window.STRAND_LESSONS = [
     { es: 'Juan corre tanto como yo.', en: 'Juan runs as much as I do.', note: 'tanto modifying the verb correr: invariable here' }
   ],
   pitfalls: [
-    '<i>Tan</i> never goes directly before a noun: that is <i>tanto/a/os/as</i>\'s job: <i>tanta gente</i>, not <i>*tan gente</i>.',
-    '<i>Tanto</i> agrees only when it quantifies a noun (<i>tantos libros</i>); modifying a verb it never changes (<i>corre tanto</i>).'
+    '<i>Tan</i> never goes directly before a noun: that is <i>tanto/a/os/as</i>\'s job: <i>tanta gente</i> (so many people), not <i>tan gente</i>.',
+    '<i>Tanto</i> agrees only when it quantifies a noun (<i>tantos libros</i>, so many books); modifying a verb it never changes (<i>corre tanto</i>, he runs so much).'
   ],
   examples: [
     { es: 'Este examen es más difícil que el anterior.', en: 'This exam is harder than the previous one.' },
@@ -12488,9 +12488,9 @@ window.STRAND_LESSONS = [
     { es: 'vuelto', en: 'come back' }
   ],
   sections: [
-    { h: 'Form', html: 'Present of <i>haber</i> (<i>he, has, ha, hemos, han</i>) + past participle, which never agrees here and is never separated from <i>haber</i> by another word: <i>he trabajado, ha comido</i>. Regular participles: <i>-ado/-ido</i>. Strong irregulars: <i>hecho, escrito, visto</i> (and the others already met as adjectives: <i>dicho, puesto, vuelto, roto</i>).' },
-    { h: 'Value: relevance to now', html: 'A past action whose effect or relevance is still felt, above all experience up to now: <i>He estado en tu casa</i>, the fact of having been there still holds, whenever it happened.' },
-    { h: 'Time frame still open', html: 'It pairs naturally with <i>alguna vez, nunca, siempre, todavía no</i> and with a stretch that is still open (<i>este año</i>). For something finished today, Latin American Spanish uses the preterite: <i>hoy comí, esta mañana fui</i>. <i>Hoy he comido</i> is the usage of Spain.' }
+    { h: 'Form', html: 'Present of <i>haber</i> (<i>he, has, ha, hemos, han</i>) + past participle, which never agrees here and is never separated from <i>haber</i> by another word: <i>he trabajado, ha comido</i> (I have worked, he has eaten). Regular participles: <i>-ado/-ido</i>. Strong irregulars: <i>hecho, escrito, visto</i> (and the others already met as adjectives: <i>dicho, puesto, vuelto, roto</i>).' },
+    { h: 'Value: relevance to now', html: 'A past action whose effect or relevance is still felt, above all experience up to now: <i>He estado en tu casa</i> (I have been to your house), the fact of having been there still holds, whenever it happened.' },
+    { h: 'Time frame still open', html: 'It pairs naturally with <i>alguna vez, nunca, siempre, todavía no</i> and with a stretch that is still open (<i>este año</i>). For something finished today, Latin American Spanish uses the preterite: <i>hoy comí, esta mañana fui</i> (I ate today, I went this morning). <i>Hoy he comido</i> (I have eaten today) is the usage of Spain.' }
   ],
   contrasts: [
     { es: 'He comido en ese restaurante varias veces.', en: "I've eaten at that restaurant several times.", note: 'relevance now: no specific closed date' },
@@ -12498,8 +12498,8 @@ window.STRAND_LESSONS = [
     { es: 'Todavía no he terminado.', en: "I haven't finished yet.", note: 'todavía no: the time frame (now) is still open' }
   ],
   pitfalls: [
-    'No word ever comes between <i>haber</i> and its participle: <i>he trabajado</i>, never <i>*he ya trabajado</i>.',
-    'The participle after <i>haber</i> never agrees with anything, unlike the same participle used as an adjective (<i>estoy cansada</i> vs <i>he estado cansada</i>: <i>estado</i> itself does not change).'
+    'No word ever comes between <i>haber</i> and its participle: <i>he trabajado</i> (I have worked), never <i>he ya trabajado</i>.',
+    'The participle after <i>haber</i> never agrees with anything, unlike the same participle used as an adjective (<i>estoy cansada</i> (I am tired) vs <i>he estado cansada</i> (I have been tired): <i>estado</i> itself does not change).'
   ],
   examples: [
     { es: '¿Has estado alguna vez en Argentina?', en: 'Have you ever been to Argentina?' },
@@ -12536,7 +12536,7 @@ window.STRAND_LESSONS = [
     { h: 'Tú: regular', html: '<i>Tú</i> takes the 3rd-person singular of the present indicative: <i>habla, come, escribe</i>. For a group use the <i>ustedes</i> form below. (Spain also has <i>hablad, comed</i>.)' },
     { h: 'Common irregular tú forms', html: 'A short, memorized list: <i>di</i> (decir), <i>haz</i> (hacer), <i>pon</i> (poner), <i>sal</i> (salir), <i>ve</i> (ir), <i>ven</i> (venir), <i>sé</i> (ser), <i>ten</i> (tener).' },
     { h: 'Usted/ustedes: swap the vowel', html: 'Take the <i>yo</i> present, drop the <i>-o</i> and flip the vowel: <i>-ar</i> verbs go to <i>-e</i> (<i>hablo</i> → <i>hable usted</i>), <i>-er/-ir</i> verbs to <i>-a</i> (<i>como</i> → <i>coma usted</i>, <i>coman ustedes</i>). That gives the irregular ones too: <i>digo</i> → <i>diga</i>, <i>hago</i> → <i>haga</i>. These forms turn up again later as a mood in their own right. Here they are simply the polite command.' },
-    { h: 'Pronouns on the end', html: 'Object pronouns attach to the END of an affirmative imperative, adding a written accent if the stress would otherwise move: <i>Cómpralo, Dale el libro, Levántate</i>.' }
+    { h: 'Pronouns on the end', html: 'Object pronouns attach to the END of an affirmative imperative, adding a written accent if the stress would otherwise move: <i>Cómpralo, Dale el libro, Levántate</i> (Buy it, Give him the book, Get up).' }
   ],
   contrasts: [
     { es: 'Habla más despacio. (tú)', en: 'Speak more slowly.', note: '3rd-person present indicative shape' },
@@ -12581,7 +12581,7 @@ window.STRAND_LESSONS = [
   sections: [
     { h: 'Form', html: 'Invariable: never agrees with anything. <i>-ar → -ando</i> (<i>hablando</i>); <i>-er/-ir → -iendo</i> (<i>comiendo, viviendo</i>), with <i>-yendo</i> after a vowel (<i>leyendo</i>) and a vowel change in some <i>-ir</i> verbs (<i>durmiendo</i>).' },
     { h: 'Estar + gerundio: in progress right now', html: 'This form sharpens the present into "happening right now": <i>Está escuchando música</i> (he\'s listening to music) is stronger than the plain <i>escucha música</i>, which could describe a general habit instead.' },
-    { h: 'Pronouns on the end need an accent', html: 'Object pronouns go before <i>estar</i> (<i>la está escuchando</i>) or attach to the end, where a written accent keeps the original stress: <i>Está escuchándola</i>, <i>Está escribiéndole una carta</i> (she\'s writing him a letter).' }
+    { h: 'Pronouns on the end need an accent', html: 'Object pronouns go before <i>estar</i> (<i>la está escuchando</i>, he\'s listening to it) or attach to the end, where a written accent keeps the original stress: <i>Está escuchándola</i> (the same), <i>Está escribiéndole una carta</i> (she\'s writing him a letter).' }
   ],
   contrasts: [
     { es: 'Escucho música los domingos.', en: 'I listen to music on Sundays.', note: 'plain present: could be habitual' },
@@ -12622,9 +12622,9 @@ window.STRAND_LESSONS = [
     { es: 'azul', en: 'blue' }
   ],
   sections: [
-    { h: 'No "de + pronoun" for possession', html: 'Where you might expect <i>de mí/de ti</i> after a noun to mean possession, Spanish instead uses the tónico possessive: <i>la casa mía</i> (or simply <i>mi casa</i>), never <i>*la casa de mí</i>.' },
+    { h: 'No "de + pronoun" for possession', html: 'Where you might expect <i>de mí/de ti</i> after a noun to mean possession, Spanish instead uses the tónico possessive: <i>la casa mía</i> (my house; or simply <i>mi casa</i>), never <i>la casa de mí</i>.' },
     { h: 'Descriptive forms acting as ordinary adjectives', html: 'Some verb-derived descriptive forms behave exactly like any other adjective, agreeing, placed after the noun: <i>una película apasionante</i> (thrilling), <i>un actor conocido</i> (well-known), <i>unas películas apasionantes</i>.' },
-    { h: 'Apposition: no linking word at all', html: 'Identifying a common noun with a proper name can go with no preposition between them: <i>mi hermano Juan</i>, <i>la calle Alcalá</i>, <i>el teatro Albéniz</i>, not <i>*mi hermano de Juan</i>.' }
+    { h: 'Apposition: no linking word at all', html: 'Identifying a common noun with a proper name can go with no preposition between them: <i>mi hermano Juan</i> (my brother Juan), <i>la calle Alcalá</i> (Alcalá Street), <i>el teatro Albéniz</i> (the Albéniz Theatre), not <i>mi hermano de Juan</i>.' }
   ],
   contrasts: [
     { es: 'la casa mía', en: 'my house (emphatic/contrastive)', note: 'correct: tónico possessive' },
@@ -12656,9 +12656,9 @@ window.STRAND_LESSONS = [
   title: 'Tipos de verbo: predicativo, auxiliar, copulativo',
   summary: 'A copulative verb like ser or estar never takes a direct object (it takes an ATTRIBUTE instead), which is the single fact that explains why "Ana es simpática" cannot be reshaped the way "Ana tiene un carro" can.',
   sections: [
-    { h: 'Predicativos: carry their own meaning', html: 'Most verbs are predicativos. They mean something on their own with a direct object (<i>escribir una carta</i>) or without one (<i>trabajar</i>).' },
-    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with another verb form: <i>haber + participio</i> (<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>).' },
-    { h: 'Copulativos: link, they do not act', html: '<i>Ser, estar</i> and <i>parecer</i> link the subject to a word that describes it, not to a direct object: <i>Ana es simpática</i>, never <i>*Ana tiene simpática</i>.' }
+    { h: 'Predicativos: carry their own meaning', html: 'Most verbs are predicativos. They mean something on their own with a direct object (<i>escribir una carta</i>, to write a letter) or without one (<i>trabajar</i>, to work).' },
+    { h: 'Auxiliares: contribute grammar, not meaning', html: 'These add no meaning of their own; they combine with another verb form: <i>haber + participio</i> (<i>he trabajado</i>, I have worked), <i>estar + gerundio</i> (<i>estoy trabajando</i>, I am working), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>, I am going to work).' },
+    { h: 'Copulativos: link, they do not act', html: '<i>Ser, estar</i> and <i>parecer</i> link the subject to a word that describes it, not to a direct object: <i>Ana es simpática</i> (Ana is nice), never <i>Ana tiene simpática</i>.' }
   ],
   contrasts: [
     { es: 'Escribo una carta.', en: 'I write a letter.', note: 'predicativo + direct object' },
@@ -12710,8 +12710,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'The two shapes', html: 'One thing: <i>Me gusta el café</i>: I like coffee. More than one: <i>Me gustan los libros</i>: I like books. And to ask: <i>¿Qué te gusta?</i>: what do you like? Those three sentences carry the whole pattern, and swapping the noun is all it takes to use it.' },
-    { h: 'Change the little word at the front', html: 'The word in front says who: <i>me gusta</i> (I like), <i>te gusta</i> (you like), <i>le gusta</i> (he/she likes), <i>nos gusta</i> (we like). The verb itself does not move: <i>A mi hermano le gusta el fútbol</i>. The same shape carries <i>encantar</i> (to love) and <i>doler</i> (to hurt): <i>me encanta</i>, <i>me duele</i>.' },
-    { h: 'Why it looks backwards', html: 'The reason, worth having once the shapes are in place: in Spanish the THING is the subject. <i>Me encanta el chocolate</i> is nearer "chocolate delights me" than "I love chocolate". That is why the verb agrees with the chocolate rather than with me, and why <i>Me encantan los chocolates</i> goes plural when the chocolates do.' }
+    { h: 'Change the little word at the front', html: 'The word in front says who: <i>me gusta</i> (I like), <i>te gusta</i> (you like), <i>le gusta</i> (he/she likes), <i>nos gusta</i> (we like). The verb itself does not move: <i>A mi hermano le gusta el fútbol</i> (My brother likes football). The same shape carries <i>encantar</i> (to love) and <i>doler</i> (to hurt): <i>me encanta</i> (I love it), <i>me duele</i> (it hurts me).' },
+    { h: 'Why it looks backwards', html: 'The reason, worth having once the shapes are in place: in Spanish the THING is the subject. <i>Me encanta el chocolate</i> (I love chocolate) is nearer "chocolate delights me" than "I love chocolate". That is why the verb agrees with the chocolate rather than with me, and why <i>Me encantan los chocolates</i> (I love chocolates) goes plural when the chocolates do.' }
   ],
   contrasts: [
     { es: 'Como una manzana.', en: 'I eat an apple.', note: 'ordinary transitive: yo is the subject, manzana the object' },
@@ -12719,7 +12719,7 @@ window.STRAND_LESSONS = [
     { es: 'Me duelen los pies.', en: 'My feet hurt.', note: 'plural subject (los pies) forces the plural verb duelen' }
   ],
   pitfalls: [
-    'Never force <i>encantar/doler</i>-type verbs into an English subject-verb-object shape: <i>*Yo encanto el chocolate</i> is wrong.',
+    'Never force <i>encantar/doler</i>-type verbs into an English subject-verb-object shape: <i>Yo encanto el chocolate</i> (I love chocolate, in English word order) is wrong.',
     'The verb agrees with the thing causing the feeling, not with the person who feels it: check the NOUN\'s number, not the pronoun\'s.'
   ],
   examples: [
@@ -12754,11 +12754,11 @@ window.STRAND_LESSONS = [
     { es: 'la cartera', en: 'the wallet' }
   ],
   sections: [
-    { h: 'Marked by a, replaced by a pronoun', html: 'The indirect object is introduced by <i>a</i> and can be replaced or doubled by <i>me/te/le/nos/les</i>: <i>Escribí una postal a mis padres → Les escribí una postal</i>.' },
-    { h: 'Dativo de recepción', html: 'Who receives something: <i>Te doy los ejercicios a ti</i>.' },
-    { h: 'Dativo de separación', html: 'Who LOSES something (the victim of a theft or removal is grammatically the indirect object, not the direct one): <i>Les robaron la cartera a muchas personas</i> (the wallet is the direct object; the people robbed are indirect).' },
-    { h: 'Dativo posesivo', html: 'Replaces a possessive for something done to a body part or belonging: <i>Le rompieron las gafas a Ana</i>, <i>Me duele la cabeza</i>. A different use: <i>Me preparo el desayuno</i> (reflexive, done for oneself).' },
-    { h: 'Reduplication', html: 'With <i>gustar</i>-type verbs, the pronoun is required even when "a + person" is also stated (this is not redundancy, it is the rule): <i>A mí me encanta comer fuera</i>.' }
+    { h: 'Marked by a, replaced by a pronoun', html: 'The indirect object is introduced by <i>a</i> and can be replaced or doubled by <i>me/te/le/nos/les</i>: <i>Escribí una postal a mis padres → Les escribí una postal</i> (I wrote a postcard to my parents → I wrote them a postcard).' },
+    { h: 'Dativo de recepción', html: 'Who receives something: <i>Te doy los ejercicios a ti</i> (I give you the exercises).' },
+    { h: 'Dativo de separación', html: 'Who LOSES something (the victim of a theft or removal is grammatically the indirect object, not the direct one): <i>Les robaron la cartera a muchas personas</i> (They stole the wallet from many people; the wallet is the direct object; the people robbed are indirect).' },
+    { h: 'Dativo posesivo', html: 'Replaces a possessive for something done to a body part or belonging: <i>Le rompieron las gafas a Ana</i> (They broke Ana\'s glasses), <i>Me duele la cabeza</i> (My head hurts). A different use: <i>Me preparo el desayuno</i> (I make myself breakfast; reflexive, done for oneself).' },
+    { h: 'Reduplication', html: 'With <i>gustar</i>-type verbs, the pronoun is required even when "a + person" is also stated (this is not redundancy, it is the rule): <i>A mí me encanta comer fuera</i> (I love eating out).' }
   ],
   contrasts: [
     { es: 'Robaron la cartera a muchas personas.', en: 'They stole the wallet from many people.', note: 'the people robbed are indirect object: a mismatch with the English direct-object phrasing' },
@@ -12815,9 +12815,9 @@ window.STRAND_LESSONS = [
     { es: 'cerrar', en: 'to close' }
   ],
   sections: [
-    { h: 'Imperative + softener', html: 'The simplest move: keep the imperative, add <i>por favor</i>. It is still grammatically a direct command (the softening is entirely social, not structural): <i>Envía esto por fax, por favor</i>.' },
-    { h: '¿Puedes/podrías + infinitivo?', html: 'Reframing the instruction as a question about ability is the most common everyday softener: <i>¿Puedes venir un momento, por favor?</i> (<i>tú</i>) or, more formally, <i>¿Podría venir un momento?</i> (<i>usted</i>). <i>Podría</i> is one step politer again than <i>puede</i>. Learn the pair as a pair; the <i>-ía</i> form comes from a tense with its own lesson further on.' },
-    { h: 'Hay que + infinitivo: no one named', html: 'Stating a necessity with <i>hay que</i> names no one as responsible, softer than pointing at a specific person with <i>tienes que</i>: <i>Hay que comprar carne, fruta y verduras; no tenemos nada en casa</i>.' }
+    { h: 'Imperative + softener', html: 'The simplest move: keep the imperative, add <i>por favor</i>. It is still grammatically a direct command (the softening is entirely social, not structural): <i>Envía esto por fax, por favor</i> (Send this by fax, please).' },
+    { h: '¿Puedes/podrías + infinitivo?', html: 'Reframing the instruction as a question about ability is the most common everyday softener: <i>¿Puedes venir un momento, por favor?</i> (Can you come for a moment, please?; <i>tú</i>) or, more formally, <i>¿Podría venir un momento?</i> (Could you come for a moment?; <i>usted</i>). <i>Podría</i> is one step politer again than <i>puede</i>. Learn the pair as a pair; the <i>-ía</i> form comes from a tense with its own lesson further on.' },
+    { h: 'Hay que + infinitivo: no one named', html: 'Stating a necessity with <i>hay que</i> names no one as responsible, softer than pointing at a specific person with <i>tienes que</i>: <i>Hay que comprar carne, fruta y verduras; no tenemos nada en casa</i> (We need to buy meat, fruit and vegetables; we have nothing at home).' }
   ],
   exponents: [
     { es: 'Envía esto por fax, por favor.', en: 'Please send this by fax.', register: 'neutral', note: 'imperativo + atenuador: still a direct command, softened only in tone' },
@@ -12903,9 +12903,9 @@ window.STRAND_LESSONS = [
     { es: 'el brazo', en: 'the arm' }
   ],
   sections: [
-    { h: 'The tense contract', html: 'Imperfecto describes the unchanging backdrop (<i>era muy temprano, había una mujer, la señora era muy guapa</i>); indefinido reports the events that actually move the story forward (<i>fui, nadé, desperté, empezó, fuimos, llamamos, sacó</i>). Losing this contrast (using indefinido throughout) flattens a story into a list.' },
-    { h: 'Pausing to describe or quote', html: 'A narrative stops its forward motion twice: to DESCRIBE someone or something (<i>La señora era muy guapa. Era rubia, tenía el pelo largo...</i>) or to quote DIRECT SPEECH (<i>Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa»</i>). Both are insertions: the plot pauses, then resumes.' },
-    { h: 'Verbs and connectors that mark the turn', html: '<i>Empezar a + infinitivo</i> marks the start of a new action (<i>empezó a mover los brazos</i> (he started waving his arms)). <i>De repente</i> and <i>entonces</i> are the two workhorse connectors that mark the pivot from calm to complication and from complication to response.' }
+    { h: 'The tense contract', html: 'Imperfecto describes the unchanging backdrop (<i>era muy temprano, había una mujer, la señora era muy guapa</i>: it was very early, there was a woman, the lady was very pretty); indefinido reports the events that actually move the story forward (<i>fui, nadé, desperté, empezó, fuimos, llamamos, sacó</i>: I went, I swam, I woke up, it began, we went, we called, he took out). Losing this contrast (using indefinido throughout) flattens a story into a list.' },
+    { h: 'Pausing to describe or quote', html: 'A narrative stops its forward motion twice: to DESCRIBE someone or something (<i>La señora era muy guapa. Era rubia, tenía el pelo largo...</i> (The lady was very pretty. She was blonde, she had long hair...)) or to quote DIRECT SPEECH (<i>Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa»</i> (She said to me: "Are you Spanish?" I said: "No, I am English")). Both are insertions: the plot pauses, then resumes.' },
+    { h: 'Verbs and connectors that mark the turn', html: '<i>Empezar a + infinitivo</i> marks the start of a new action (<i>empezó a mover los brazos</i> (he started waving his arms)). <i>De repente</i> (suddenly) and <i>entonces</i> (then) are the two workhorse connectors that mark the pivot from calm to complication and from complication to response.' }
   ],
   moves: [
     { h: 'Situación inicial', html: 'Set the scene: who, where, when, what the background was. The background goes in imperfecto (plus a present or an opening preterite that places the story): <i>Vivo en Barcelona. El lunes pasado fui a la playa... Era muy temprano.</i>' },
@@ -16456,9 +16456,9 @@ window.STRAND_LESSONS = [
     { es: 'nuevo', en: 'new' }
   ],
   sections: [
-    { h: 'A statement falls', html: 'A plain statement ends on a <b>falling</b> pitch (↓): <i>Es alemán ↓.</i> The voice drops on the last syllable, the same way it does in English.' },
-    { h: 'A yes/no question rises', html: 'In most accents, Bogotá\'s included, a question that can be answered <i>sí/no</i> ends <b>rising</b> (↑), whatever the register: <i>¿Tienes hambre ↑?</i> between friends, <i>¿Es usted el nuevo director ↑?</i> with a stranger. Without that rise, the first one can be heard as a statement, not a question.' },
-    { h: 'A question word falls', html: 'A question that already carries <b>qué, dónde, cómo, cuándo</b> etc. does not need the rise, it falls again (↓): <i>¿Qué hora es ↓?</i> Adding a rise here is not wrong, but it signals extra interest or surprise, not plain information-seeking.' }
+    { h: 'A statement falls', html: 'A plain statement ends on a <b>falling</b> pitch (↓): <i>Es alemán ↓.</i> (He\'s German.) The voice drops on the last syllable, the same way it does in English.' },
+    { h: 'A yes/no question rises', html: 'In most accents, Bogotá\'s included, a question that can be answered <i>sí/no</i> ends <b>rising</b> (↑), whatever the register: <i>¿Tienes hambre ↑?</i> (Are you hungry?) between friends, <i>¿Es usted el nuevo director ↑?</i> (Are you the new director?) with a stranger. Without that rise, the first one can be heard as a statement, not a question.' },
+    { h: 'A question word falls', html: 'A question that already carries <b>qué, dónde, cómo, cuándo</b> etc. does not need the rise, it falls again (↓): <i>¿Qué hora es ↓?</i> (What time is it?) Adding a rise here is not wrong, but it signals extra interest or surprise, not plain information-seeking.' }
   ],
   exponents: [
     { es: 'Es alemán. ↓', en: "He's German. (statement)", register: 'neutral', note: 'falling: asserts a fact' },
@@ -16468,7 +16468,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'A yes/no question written with <i>¿…?</i> but read with a <b>falling</b> voice is heard as a statement read aloud, not a real question: the question mark on the page is not enough.',
-    'Rising a <b>question-word</b> question (<i>¿dónde vives ↑?</i>) does not make it wrong, but it adds a layer of surprise or particular interest that a flat information request (<i>¿dónde vives ↓?</i>) does not have.'
+    'Rising a <b>question-word</b> question (<i>¿dónde vives ↑?</i>, where do you live?) does not make it wrong, but it adds a layer of surprise or particular interest that a flat information request (<i>¿dónde vives ↓?</i>) does not have.'
   ],
   examples: [
     { es: 'Vive en Madrid. ↓', en: 'He lives in Madrid.' },
@@ -16570,7 +16570,7 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     'For a person, a bare <i>que</i> right after a preposition (<i>*la chica de que te hablé</i>) is a very common learner error. The article must return: <i>de la que</i>.',
-    'The article in <i>el/la/los/las que</i> agrees with the ANTECEDENT, not with the preposition or with any other noun nearby.',
+    'The article in <i>el/la/los/las que</i> agrees with the noun it points back to, not with the preposition or with any other noun nearby.',
     'Without a noun before it, <i>el que</i> defaults masculine (<i>el que quiera, que hable</i>) even when the person could be anyone.'
   ],
   examples: [
@@ -19379,9 +19379,9 @@ window.STRAND_LESSONS = [
       '<li><b>cuánto</b>: <i>how much</i>, or <i>how many</i> in the plural. <i>¿Cuánto cuesta?</i> "How much does it cost?"</li>' +
       '<li><b>cómo</b>: <i>how</i>. <i>¿Cómo te llamas?</i> literally "How do you call yourself?" (what Spanish uses for "What is your name?")</li></ul>' +
       'The last one is the only one that does not line up: asking someone\'s name uses <i>cómo</i>, not <i>qué</i>.' },
-    { h: 'Qué vs quién', html: '<b>Qué</b> never changes its ending, and asks about things or actions: <i>¿Qué es esto?</i>, <i>¿Qué estudias?</i>. <b>Quién</b> asks about people and has just one other form, the plural <i>quiénes</i>, never a feminine one: <i>¿Quién es esa chica?</i> (Who is that girl?), <i>¿Quiénes son ellos?</i> (Who are they?)' },
+    { h: 'Qué vs quién', html: '<b>Qué</b> never changes its ending, and asks about things or actions: <i>¿Qué es esto?</i> (What is this?), <i>¿Qué estudias?</i> (What do you study?). <b>Quién</b> asks about people and has just one other form, the plural <i>quiénes</i>, never a feminine one: <i>¿Quién es esa chica?</i> (Who is that girl?), <i>¿Quiénes son ellos?</i> (Who are they?)' },
     { h: 'Cuánto agrees with what follows', html: 'Unlike qué and quién, <b>cuánto</b> agrees in gender and number with the noun it introduces: <i>cuánto dinero</i> (how much money), <i>cuánta gente</i> (how many people), <i>cuántos años</i> (how many years), <i>cuántas hermanas</i> (how many sisters). Get the noun\'s gender first, then match the interrogative to it.' },
-    { h: 'Dónde and cómo: invariable adverbs', html: 'These never change form. <b>Dónde</b> asks about place (<i>¿Dónde vives?</i>), <b>cómo</b> about manner (<i>¿Cómo te llamas?</i>). They open direct questions, and they keep their accent inside a statement too: <i>No sé dónde vive.</i> (I don\'t know where he lives.)' }
+    { h: 'Dónde and cómo: invariable adverbs', html: 'These never change form. <b>Dónde</b> asks about place (<i>¿Dónde vives?</i>, where do you live?), <b>cómo</b> about manner (<i>¿Cómo te llamas?</i>, what\'s your name?). They open direct questions, and they keep their accent inside a statement too: <i>No sé dónde vive.</i> (I don\'t know where he lives.)' }
   ],
   contrasts: [
     { es: '¿Qué es esto?', en: 'What is this?', note: 'qué: thing, invariable' },
@@ -19390,9 +19390,9 @@ window.STRAND_LESSONS = [
     { es: '¿Cuántas hermanas tienes?', en: 'How many sisters do you have?', note: 'cuántas agrees with hermanas (fem. pl.)' }
   ],
   pitfalls: [
-    'Interrogatives always carry the written accent, even inside a longer sentence: <i>No sé dónde vive</i>, not <i>*donde</i>. This is what separates <i>qué</i> from the relative <i>que</i>, <i>quién</i> from <i>quien</i>, and the question word <i>cómo</i> from the conjunction <i>como</i> (<i>Como no vino, me fui</i>, "since").',
-    '<i>Cuánto</i> is not one fixed word: it agrees with the noun that follows it, so a beginner who defaults to <i>cuánto</i> for everything produces <i>*cuánto hermanas</i> instead of <i>cuántas hermanas</i>.',
-    '<i>Quién</i> only ever varies in number (<i>quién/quiénes</i>): there is no feminine form <i>*quiéna</i>.'
+    'Interrogatives always carry the written accent, even inside a longer sentence: <i>No sé dónde vive</i> (I don\'t know where he lives), not <i>donde</i>. This is what separates <i>qué</i> from the relative <i>que</i>, <i>quién</i> from <i>quien</i>, and the question word <i>cómo</i> from the conjunction <i>como</i> (<i>Como no vino, me fui</i> (Since he didn\'t come, I left)).',
+    '<i>Cuánto</i> is not one fixed word: it agrees with the noun that follows it, so a beginner who defaults to <i>cuánto</i> for everything produces the wrong <i>cuánto hermanas</i> instead of <i>cuántas hermanas</i> (how many sisters).',
+    '<i>Quién</i> only ever varies in number (<i>quién/quiénes</i>): there is no feminine form <i>quiéna</i>.'
   ],
   examples: [
     { es: '¿Qué estudias?', en: 'What do you study?' },
@@ -19439,9 +19439,9 @@ window.STRAND_LESSONS = [
     { es: 'Me gusta el café.', en: 'I like coffee.', note: 'the liked thing is the subject, not "yo"' }
   ],
   pitfalls: [
-    '<i>Ser</i> and <i>estar</i> are not only "verb + adjective". <i>Es lunes</i>, <i>Soy yo</i> and <i>Está aquí</i> have no adjective at all and are still complete sentences.',
-    'With <i>gustar</i>, do not conjugate for the person who likes something. Conjugate for the thing liked: <i>Me gusta el café</i> (singular thing) vs <i>Me gustan los cafés</i> (plural thing), never <i>*yo gusto el café</i>.',
-    'Identifying (<i>Soy Elena</i>: I\'m Elena) and locating (<i>Estoy en clase</i>: I\'m in class) take different verbs, and swapping them (<i>*Soy en clase</i>) is an error.'
+    '<i>Ser</i> and <i>estar</i> are not only "verb + adjective". <i>Es lunes</i> (It\'s Monday), <i>Soy yo</i> (It\'s me) and <i>Está aquí</i> (He or she is here) have no adjective at all and are still complete sentences.',
+    'With <i>gustar</i>, do not conjugate for the person who likes something. Conjugate for the thing liked: <i>Me gusta el café</i> (singular thing: I like coffee) vs <i>Me gustan los cafés</i> (plural thing: I like coffees), never <i>yo gusto el café</i>.',
+    'Identifying (<i>Soy Elena</i>: I\'m Elena) and locating (<i>Estoy en clase</i>: I\'m in class) take different verbs, and swapping them (<i>Soy en clase</i>) is an error.'
   ],
   examples: [
     { es: '¿Quién es?\nSoy yo, Elena.', en: 'Who is it?\nIt\'s me, Elena.' },
@@ -19465,9 +19465,9 @@ window.STRAND_LESSONS = [
   title: 'Oraciones subordinadas sustantivas: infinitivo y "que"',
   summary: 'A whole clause can act as the subject or object of another verb, and there are two shapes for it: an infinitive when there is no new subject, and "que" plus a conjugated verb when there is one. Choosing between them is the first step toward the subjunctive later, since this is the same slot it will occupy.',
   sections: [
-    { h: 'Infinitive as subject', html: 'An infinitive clause can BE the subject of another verb: <i>Hablar español es útil</i>: "speaking Spanish" is what is useful, not a person.' },
-    { h: 'Infinitive as object, same subject', html: 'When the person who wants/likes and the person who does the action are the SAME, use an infinitive: <i>Quiero ir a España</i>, and also <i>Me gusta estudiar español</i> (where the infinitive is really the subject). Do not add a second subject with "que" here.' },
-    { h: '"Que" + conjugated verb, different subject or opinion', html: 'When a new subject appears, or the verb reports a belief, switch to <i>que</i> and a conjugated verb: <i>Creo que es muy caro.</i> The infinitive alone cannot carry a stated opinion this way.' }
+    { h: 'Infinitive as subject', html: 'An infinitive clause can BE the subject of another verb: <i>Hablar español es útil</i> (Speaking Spanish is useful): "speaking Spanish" is what is useful, not a person.' },
+    { h: 'Infinitive as object, same subject', html: 'When the person who wants/likes and the person who does the action are the SAME, use an infinitive: <i>Quiero ir a España</i> (I want to go to Spain), and also <i>Me gusta estudiar español</i> (I like studying Spanish) (where the infinitive is really the subject). Do not add a second subject with "que" here.' },
+    { h: '"Que" + conjugated verb, different subject or opinion', html: 'When a new subject appears, or the verb reports a belief, switch to <i>que</i> and a conjugated verb: <i>Creo que es muy caro.</i> (I think it\'s very expensive.) The infinitive alone cannot carry a stated opinion this way.' }
   ],
   contrasts: [
     { es: 'Hablar español es útil.', en: 'Speaking Spanish is useful.', note: 'infinitive clause as subject' },
@@ -19476,9 +19476,9 @@ window.STRAND_LESSONS = [
     { es: 'Me gusta estudiar español.', en: 'I like studying Spanish.', note: 'gustar + infinitive, same experiencer' }
   ],
   pitfalls: [
-    'Do not insert <i>que</i> after <i>querer</i> or <i>gustar</i> when the subject does not change: <i>*Quiero que voy a España</i> is wrong when nobody else is involved. It should be <i>Quiero ir a España</i>.',
-    'An infinitive subject stays singular in agreement even if it sounds like a plural idea: <i>Hablar idiomas es útil</i>, never <i>*son útiles</i>.',
-    '<i>Creer que</i> needs the indicative (<i>creo que es</i>), not the subjunctive. That contrast comes later, with doubt and negation.'
+    'Do not insert <i>que</i> after <i>querer</i> or <i>gustar</i> when the subject does not change: <i>Quiero que voy a España</i> is wrong when nobody else is involved. It should be <i>Quiero ir a España</i> (I want to go to Spain).',
+    'An infinitive subject stays singular in agreement even if it sounds like a plural idea: <i>Hablar idiomas es útil</i> (Speaking languages is useful), never <i>son útiles</i>.',
+    '<i>Creer que</i> needs the indicative (<i>creo que es</i>, I think it is), not the subjunctive. That contrast comes later, with doubt and negation.'
   ],
   examples: [
     { es: 'Estudiar por la mañana es mejor para mí.', en: 'Studying in the morning is better for me.' },
@@ -19564,9 +19564,9 @@ window.STRAND_LESSONS = [
     { es: 'la sede', en: 'the branch, the headquarters' }
   ],
   sections: [
-    { h: 'Place names with a built-in article', html: 'Some place names include the article as part of the name and never drop it: <i>La Coruña</i>, <i>El Escorial</i>, <i>La Habana</i>. The standard name keeps its article: <i>Vivo en La Habana</i>, not <i>*Vivo en Habana</i>.' },
-    { h: 'Institutions, subjects, time periods', html: 'Institution names capitalize every key word (<i>Instituto Cervantes</i>, <i>Universidad Complutense</i>). A subject or discipline is capitalized when it is the name of a course or degree (<i>Estudio Física</i>, <i>Estudio Medicina</i>); the field itself is lower case (<i>la medicina moderna</i>). Named time periods behave like proper nouns too, usually with no article: <i>Pascua</i>, <i>Nochevieja</i>.' },
-    { h: 'Eventive common nouns', html: 'Nouns like <i>accidente</i> and <i>concierto</i> name something that HAPPENS at a point in time, not an object. They combine naturally with a date or <i>hubo/tuvo lugar</i>: <i>Hubo un accidente ayer</i>, <i>El concierto es el sábado</i>.' }
+    { h: 'Place names with a built-in article', html: 'Some place names include the article as part of the name and never drop it: <i>La Coruña</i>, <i>El Escorial</i>, <i>La Habana</i>. The standard name keeps its article: <i>Vivo en La Habana</i> (I live in Havana), not <i>Vivo en Habana</i>.' },
+    { h: 'Institutions, subjects, time periods', html: 'Institution names capitalize every key word (<i>Instituto Cervantes</i>, <i>Universidad Complutense</i>). A subject or discipline is capitalized when it is the name of a course or degree (<i>Estudio Física</i>, <i>Estudio Medicina</i>: I study Physics, I study Medicine); the field itself is lower case (<i>la medicina moderna</i>, modern medicine). Named time periods behave like proper nouns too, usually with no article: <i>Pascua</i>, <i>Nochevieja</i>.' },
+    { h: 'Eventive common nouns', html: 'Nouns like <i>accidente</i> and <i>concierto</i> name something that HAPPENS at a point in time, not an object. They combine naturally with a date or <i>hubo/tuvo lugar</i>: <i>Hubo un accidente ayer</i> (There was an accident yesterday), <i>El concierto es el sábado</i> (The concert is on Saturday).' }
   ],
   contrasts: [
     { es: 'Vivo en La Coruña.', en: 'I live in La Coruña.', note: 'the article is part of the name: never dropped' },
@@ -19576,7 +19576,7 @@ window.STRAND_LESSONS = [
   pitfalls: [
     'Do not treat <i>La Coruña</i> as "Coruña with an article stuck on": standard Spanish keeps it, unlike the optional article on ordinary countries.',
     'A subject name loses its capital and its special status once used generically: <i>Me gusta la física</i> (physics in general) vs <i>Estudio Física</i> (the subject as a named course).',
-    '<i>Nochevieja</i>, <i>Nochebuena</i> and <i>Pascua</i> usually take no article after <i>en</i>: <i>en Nochebuena</i>. With a detail added they do: <i>la Nochevieja de 2020</i>.'
+    '<i>Nochevieja</i>, <i>Nochebuena</i> and <i>Pascua</i> usually take no article after <i>en</i>: <i>en Nochebuena</i> (on Christmas Eve). With a detail added they do: <i>la Nochevieja de 2020</i> (New Year\'s Eve 2020).'
   ],
   examples: [
     { es: 'Nací en La Habana pero estudié en Madrid.', en: 'I was born in Havana but studied in Madrid.' },
@@ -19690,10 +19690,10 @@ window.STRAND_LESSONS = [
   title: 'Tipos de oraciones simples: disyuntivas, exclamativas, reflexivas, impersonales',
   summary: 'Five sentence types this level: a question offering a choice, an exclamation, an instruction, a verb whose action folds back on its own subject, and the strange case of "hacer" describing weather or elapsed time with no subject doing anything at all.',
   sections: [
-    { h: 'Disyuntivas and exclamativas', html: 'A <b>disyuntiva</b> question offers a choice with <i>o</i>: <i>¿Prefieres té o café?</i> An <b>exclamativa</b> expresses a reaction rather than asking or stating: <i>¡Estoy cansado!</i>, <i>¡Qué difícil!</i>' },
+    { h: 'Disyuntivas and exclamativas', html: 'A <b>disyuntiva</b> question offers a choice with <i>o</i>: <i>¿Prefieres té o café?</i> (Do you prefer tea or coffee?) An <b>exclamativa</b> expresses a reaction rather than asking or stating: <i>¡Estoy cansado!</i> (I am tired!), <i>¡Qué difícil!</i> (How difficult!)' },
     { h: 'Exhortativas: an instruction', html: '<i>Habla con él</i> is a <i>tú</i> command: talk to him. The regular <i>tú</i> command has the same form as the present of <i>él/ella</i>, so out of context it could also mean she talks to him.' },
-    { h: 'Reflexivas: the action returns to the subject', html: '<i>Me ducho por la mañana</i>: the subject showers ITSELF; the reflexive pronoun (<i>me, te, se...</i>) shows the action lands back on whoever did it.' },
-    { h: 'Impersonales with hacer', html: '<i>Hacer</i> for weather or elapsed time takes NO subject and stays fixed in the third person singular: <i>Hace frío</i>, <i>Hace dos días que estoy aquí</i>. Some Latin American varieties personalize it (<i>Hacen dos días</i>), but the neutral standard keeps it invariable.' }
+    { h: 'Reflexivas: the action returns to the subject', html: '<i>Me ducho por la mañana</i> (I shower in the morning): the subject showers ITSELF; the reflexive pronoun (<i>me, te, se...</i>) shows the action lands back on whoever did it.' },
+    { h: 'Impersonales with hacer', html: '<i>Hacer</i> for weather or elapsed time takes NO subject and stays fixed in the third person singular: <i>Hace frío</i> (It is cold), <i>Hace dos días que estoy aquí</i> (I have been here for two days). Some Latin American varieties personalize it (<i>Hacen dos días</i>), but the neutral standard keeps it invariable.' }
   ],
   contrasts: [
     { es: '¿Prefieres té o café?', en: 'Do you prefer tea or coffee?', note: 'disyuntiva: offers a choice' },
@@ -19702,9 +19702,9 @@ window.STRAND_LESSONS = [
     { es: 'Hace dos días que estoy aquí.', en: "I've been here for two days.", note: 'impersonal: hacer has no subject, stays singular' }
   ],
   pitfalls: [
-    '<i>Hacer</i> for elapsed time never agrees with the number that follows it: <i>*Hacen dos días</i> is a regional variant, not the neutral standard. Keep it <i>Hace dos días</i> regardless.',
+    '<i>Hacer</i> for elapsed time never agrees with the number that follows it: <i>Hacen dos días</i> is a regional variant, not the neutral standard. Keep it <i>Hace dos días</i> (two days ago) regardless.',
     'Do not confuse a reflexive verb with a passive one: <i>Me ducho</i> is "I shower myself", not "I am showered". The subject and the one acted on are the same person.',
-    'An exhortativa is grammatically identical to a plain statement in some forms: <i>Habla con él</i> can be talk to him or she talks to him. With usted there is no doubt: <i>Hable con él</i>.'
+    'An exhortativa is grammatically identical to a plain statement in some forms: <i>Habla con él</i> can be talk to him or she talks to him. With usted there is no doubt: <i>Hable con él</i> (Talk to him).'
   ],
   examples: [
     { es: '¿Vienes en bus o en carro?', en: 'Are you coming by bus or by car?' },
@@ -19741,10 +19741,10 @@ window.STRAND_LESSONS = [
     { es: 'el examen', en: 'the exam' }
   ],
   sections: [
-    { h: 'Present: this stretch of time, right now', html: '<i>Esta mañana/tarde/noche/semana, este mes/año</i> mark the current unit; <i>estar + gerundio</i> marks the action in progress at this instant (<i>Está hablando por teléfono</i> (he\'s on the phone)); <i>en este momento</i> is the more explicit version.' },
+    { h: 'Present: this stretch of time, right now', html: '<i>Esta mañana/tarde/noche/semana, este mes/año</i> (this morning/afternoon/evening/week, this month/year) mark the current unit; <i>estar + gerundio</i> marks the action in progress at this instant (<i>Está hablando por teléfono</i> (he\'s on the phone)); <i>en este momento</i> is the more explicit version.' },
     { h: '"Hace" vs "desde hace": a point vs a stretch still open', html: '<i>Llegó hace cinco minutos</i> marks a completed point in the past ("five minutes ago"). <i>Desde hace dos meses</i> marks a stretch that started then and is STILL TRUE now: <i>Estudio español desde hace dos meses</i> (I am still studying it).' },
-    { h: 'Past: exact and relative', html: 'Exact: a date (<i>el 15 de abril de 1998</i>) or a year (<i>en 1963</i>). Relative to now: <i>la semana/el mes/el año pasado</i>, <i>hace + [tiempo]</i> for how long ago, and plain <i>antes</i> for "previously", contrasting with how things are now.' },
-    { h: 'Near future: the same "this" words, redirected', html: 'The very same <i>esta tarde, este año</i> that marked the present can point to the near future instead: direction comes from context, not the words themselves. <i>La semana/el mes/el año que viene</i> and <i>ir a + infinitivo</i> mark it more explicitly.' }
+    { h: 'Past: exact and relative', html: 'Exact: a date (<i>el 15 de abril de 1998</i>) or a year (<i>en 1963</i>). Relative to now: <i>la semana/el mes/el año pasado</i> (last week/month/year), <i>hace + [tiempo]</i> for how long ago, and plain <i>antes</i> for "previously", contrasting with how things are now.' },
+    { h: 'Near future: the same "this" words, redirected', html: 'The very same <i>esta tarde, este año</i> that marked the present can point to the near future instead: direction comes from context, not the words themselves. <i>La semana/el mes/el año que viene</i> (next week/month/year) and <i>ir a + infinitivo</i> mark it more explicitly.' }
   ],
   exponents: [
     { es: 'Esta mañana estoy muy cansada.', en: "This morning I'm very tired.", register: 'neutral', note: 'present: current unit of time' },
@@ -19761,9 +19761,9 @@ window.STRAND_LESSONS = [
     { es: 'Esta tarde voy a tomar un café.', en: "This afternoon I'm going to have a coffee.", note: '"esta tarde" said in the morning: points to the near future' }
   ],
   pitfalls: [
-    'For a situation that is still true, use the present with <i>desde hace</i>: <i>Vivo en Bogotá desde hace cinco años</i>, or <i>Hace cinco años que vivo en Bogotá</i>. Latin America also says <i>Vivo en Bogotá hace cinco años</i> (I\'ve been living in Bogotá for five years).',
+    'For a situation that is still true, use the present with <i>desde hace</i>: <i>Vivo en Bogotá desde hace cinco años</i> (I have lived in Bogotá for five years), or <i>Hace cinco años que vivo en Bogotá</i> (same meaning). Latin America also says <i>Vivo en Bogotá hace cinco años</i> (I\'ve been living in Bogotá for five years).',
     '<i>Esta tarde</i> and its family point at present OR near future depending only on when you say them: there is no separate future word, so context (what else is in the sentence) must disambiguate.',
-    'Everyday usage, especially in Latin America, sometimes personalizes <i>hacer</i> for elapsed time (<i>hacen dos años</i>); the neutral standard keeps it invariable: <i>hace dos años</i>.'
+    'Everyday usage, especially in Latin America, sometimes personalizes <i>hacer</i> for elapsed time (<i>hacen dos años</i>); the neutral standard keeps it invariable: <i>hace dos años</i> (two years ago).'
   ],
   examples: [
     { es: 'En este momento no tengo trabajo.', en: "Right now I don't have a job." },
@@ -19854,9 +19854,9 @@ window.STRAND_LESSONS = [
     { es: 'la talla', en: 'the size' }
   ],
   sections: [
-    { h: 'A middle with real choices', html: 'In a shop the seller does not just answer your question. They show options and ask for your reaction: <i>Tenemos estos modelos. ¿Le gustan?</i>, <i>¿Cómo le quedan?</i> You are expected to compare, not just accept the first thing shown.' },
-    { h: 'Trying on and confirming', html: '<i>¿Puedo probármelos?</i> asks permission; after trying, a size or fit is confirmed factually: <i>Sí, es la talla 40.</i>' },
-    { h: 'Small talk before goodbye', html: 'The transaction does not end the instant money changes hands. A short exchange unrelated to the purchase (usually the weather) closes it before the final goodbye: <i>A ver si se pasa este frío.<br>Sí, porque ¡vaya invierno!</i>' }
+    { h: 'A middle with real choices', html: 'In a shop the seller does not just answer your question. They show options and ask for your reaction: <i>Tenemos estos modelos. ¿Le gustan?</i> (We have these models. Do you like them?), <i>¿Cómo le quedan?</i> (How do they fit you?) You are expected to compare, not just accept the first thing shown.' },
+    { h: 'Trying on and confirming', html: '<i>¿Puedo probármelos?</i> (Can I try them on?) asks permission; after trying, a size or fit is confirmed factually: <i>Sí, es la talla 40.</i> (Yes, it is size 40.)' },
+    { h: 'Small talk before goodbye', html: 'The transaction does not end the instant money changes hands. A short exchange unrelated to the purchase (usually the weather) closes it before the final goodbye: <i>A ver si se pasa este frío.<br>Sí, porque ¡vaya invierno!</i> (Let us hope this cold passes. Yes, what a winter!)' }
   ],
   moves: [
     { h: 'Saludo y petición inicial', html: '<i>Buenos días.<br>Buenos días, ¿qué desea?<br>Busco un suéter.</i>' },
@@ -19908,9 +19908,9 @@ window.STRAND_LESSONS = [
     { es: 'simpático', en: 'nice' }
   ],
   sections: [
-    { h: 'A third move: relating', html: 'After the general and the specific, add a comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i> This closes the description by placing the person against something the reader already knows.' },
-    { h: 'A narrative dropped inside', html: 'A single past anecdote can interrupt the present-tense description without derailing it, using the imperfect for background and the preterite for the one-off event: <i>cuando llegué hacía frío y mis compañeros de apartamento me regalaron una chaqueta.</i>' },
-    { h: 'Habitual present, descriptive imperfect', html: 'The present describes what is generally true now (<i>tengo muchos amigos</i>); the imperfect, when it appears, describes how things WERE at the moment the anecdote is set (<i>hacía frío</i>), not a habit.' }
+    { h: 'A third move: relating', html: 'After the general and the specific, add a comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i> (I look a bit like Shakira, but she is prettier.) This closes the description by placing the person against something the reader already knows.' },
+    { h: 'A narrative dropped inside', html: 'A single past anecdote can interrupt the present-tense description without derailing it, using the imperfect for background and the preterite for the one-off event: <i>cuando llegué hacía frío y mis compañeros de apartamento me regalaron una chaqueta.</i> (when I arrived it was cold and my flatmates gave me a jacket.)' },
+    { h: 'Habitual present, descriptive imperfect', html: 'The present describes what is generally true now (<i>tengo muchos amigos</i>, I have many friends); the imperfect, when it appears, describes how things WERE at the moment the anecdote is set (<i>hacía frío</i>, it was cold), not a habit.' }
   ],
   moves: [
     { h: 'Anclaje', html: 'Nombre, nacionalidad y una frase de ubicación: <i>Me llamo Carla, soy italiana y estudio español en La Coruña.</i>' },
@@ -19957,9 +19957,9 @@ window.STRAND_LESSONS = [
     { es: 'servir para', en: 'to be used for' }
   ],
   sections: [
-    { h: 'From one quality to its parts', html: 'You can name a single quality (<i>El tomate es rojo</i>); now break the object down: <i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i>' },
-    { h: 'A narrated exception', html: 'A brief personal anecdote, in the past, can justify a claim: <i>Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i> Preterite for the one-off events, in sequence.' },
-    { h: 'Relating to a category', html: 'Close by placing the object within a wider group it belongs to: <i>Es tan sano como las frutas con azúcar y tiene muchas vitaminas.</i>' }
+    { h: 'From one quality to its parts', html: 'You can name a single quality (<i>El tomate es rojo</i>, the tomato is red); now break the object down: <i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i> (It has skin, flesh and seeds. The skin is smooth and the flesh is soft.)' },
+    { h: 'A narrated exception', html: 'A brief personal anecdote, in the past, can justify a claim: <i>Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i> (Once I ate the seeds and had a bad stomach ache; I never ate them again.) Preterite for the one-off events, in sequence.' },
+    { h: 'Relating to a category', html: 'Close by placing the object within a wider group it belongs to: <i>Es tan sano como las frutas con azúcar y tiene muchas vitaminas.</i> (It is as healthy as fruit with sugar and has lots of vitamins.)' }
   ],
   moves: [
     { h: 'Anclaje', html: 'Qué es y su rasgo principal: <i>El tomate es una fruta sin azúcar. Tiene forma redonda y es rojo oscuro.</i>' },
@@ -20006,9 +20006,9 @@ window.STRAND_LESSONS = [
     { es: 'anterior', en: 'previous' }
   ],
   sections: [
-    { h: 'A guided walk, not just a list', html: 'Instead of just listing rooms, walk the reader through the space using position words: <i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i>' },
+    { h: 'A guided walk, not just a list', html: 'Instead of just listing rooms, walk the reader through the space using position words: <i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i> (Straight on and to the right is the bathroom... On the left are the bedroom... At the back there is a chair.)' },
     { h: 'A memory of first arriving', html: 'A brief past narrative (how the place felt on first seeing it) sits naturally at the anchor: <i>Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta.</i> (When I first saw it I didn\'t like it because there was no light, but now I do.) Imperfect for the ongoing state, contrast for how things changed.' },
-    { h: 'Comparing to other places', html: 'Close by relating the place to others: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i>' }
+    { h: 'Comparing to other places', html: 'Close by relating the place to others: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i> (My friends\' houses are bigger, but they do not live alone. I like living alone.)' }
   ],
   moves: [
     { h: 'Anclaje con memoria', html: 'Qué es y su cualidad principal, con una nota de cómo era al llegar: <i>Vivo en un apartamento en la calle Cádiz. Cuando lo vi por primera vez no me gustó porque no había luz, pero ahora me gusta.</i>' },
@@ -38056,7 +38056,7 @@ window.STRAND_LESSONS = [
     { es: 'tengo, tienes, tiene, tenemos, tenéis, tienen', en: 'I have, you have…', note: 'both at once: -g- in yo, e→ie in the rest of the boot' }
   ],
   pitfalls: [
-    'Never carry the change into <b>nosotros</b>. <i>*Quieremos</i> and <i>*duermimos</i> are the commonest errors here; it is <i>queremos</i> and <i>dormimos</i>.',
+    'Never carry the change into <b>nosotros</b>. <i>Quieremos</i> and <i>duermimos</i> are the commonest errors here; it is <i>queremos</i> (we want) and <i>dormimos</i> (we sleep).',
     'The change is in the <b>stem vowel</b>, not the ending. The endings stay exactly the ones you already know: <i>-o, -es, -e, -emos, -éis, -en</i>.',
     'You cannot tell from the infinitive whether a verb changes. <i>Contar</i> becomes <i>cuento</i> but <i>montar</i> stays <i>monto</i>; <i>querer</i> becomes <i>quiero</i> but <i>beber</i> stays <i>bebo</i>. It has to be learnt with the word, so never guess it from the spelling.'
   ],
@@ -38127,7 +38127,7 @@ window.STRAND_LESSONS = [
     { es: 'molestar', en: 'to bother, to annoy', note: 'nothing stronger than that: <i>¿Te molesta?</i> is "does it bother you?"' }
   ],
   pitfalls: [
-    'The rule gives you the word, not its gender. Words ending in <i>-ción</i> and <i>-dad</i> are feminine: <i>la nación</i>, <i>la ciudad</i>. Learn the <i>la</i> with them.',
+    'The rule gives you the word, not its gender. Words ending in <i>-ción</i> and <i>-dad</i> are feminine: <i>la nación</i> (the nation), <i>la ciudad</i> (the city). Learn the <i>la</i> with them.',
     'A cognate still sounds Spanish: <i>hospital</i> has a silent <b>h</b> and its stress on the last syllable, os-pi-TAL.'
   ],
   examples: [
@@ -38178,9 +38178,9 @@ window.STRAND_LESSONS = [
       '<li><b>vamos a</b> <i>comer</i>: we are going to eat</li>' +
       '<li><b>van a</b> <i>comer</i>: they are going to eat, or you all are (<i>ustedes</i>)</li></ul>' +
       'The <i>a</i> always stays. It does the job of the <i>to</i> in going to.' },
-    { h: 'The second verb never changes', html: 'Only <i>ir</i> changes for the person. The verb after <i>a</i> stays exactly as the dictionary gives it, ending in <i>-ar</i>, <i>-er</i> or <i>-ir</i>: <i>Voy a trabajar. Laura va a trabajar. Mis amigos van a trabajar.</i> To say no, put <i>no</i> in front of <i>ir</i>: <i>No voy a trabajar mañana.</i> And <i>vamos a</i> has a second meaning you will hear every day: <i>¡Vamos a comer!</i> is also "let\'s eat!"' },
-    { h: 'Words that say when', html: 'A plan usually comes with a time word, at the start or at the end of the sentence: <i>mañana</i> (tomorrow), <i>esta noche</i> (tonight), <i>más tarde</i> (later), <i>el fin de semana</i> (at the weekend, with no word for at). <i>Esta noche vamos a cocinar en casa.</i> <i>Voy a estudiar más tarde.</i> With no time word at all, it often means any minute now: <i>¡Uy, va a llover!</i> Oh no, it is going to rain!' },
-    { h: 'Asking about plans', html: 'The question puts <i>qué</i> in front and <i>hacer</i> (to do) at the end: <i>¿Qué vas a hacer el fin de semana?</i> To someone you call <i>usted</i>: <i>¿Qué va a hacer?</i> To a group: <i>¿Qué van a hacer?</i> The answer keeps <i>ir</i> and swaps <i>hacer</i> for your own verb: <i>Voy a descansar.</i>' }
+    { h: 'The second verb never changes', html: 'Only <i>ir</i> changes for the person. The verb after <i>a</i> stays exactly as the dictionary gives it, ending in <i>-ar</i>, <i>-er</i> or <i>-ir</i>: <i>Voy a trabajar. Laura va a trabajar. Mis amigos van a trabajar.</i> (I\'m going to work. Laura is going to work. My friends are going to work.) To say no, put <i>no</i> in front of <i>ir</i>: <i>No voy a trabajar mañana.</i> (I\'m not going to work tomorrow.) And <i>vamos a</i> has a second meaning you will hear every day: <i>¡Vamos a comer!</i> is also "let\'s eat!"' },
+    { h: 'Words that say when', html: 'A plan usually comes with a time word, at the start or at the end of the sentence: <i>mañana</i> (tomorrow), <i>esta noche</i> (tonight), <i>más tarde</i> (later), <i>el fin de semana</i> (at the weekend, with no word for at). <i>Esta noche vamos a cocinar en casa.</i> (Tonight we\'re going to cook at home.) <i>Voy a estudiar más tarde.</i> (I\'m going to study later.) With no time word at all, it often means any minute now: <i>¡Uy, va a llover!</i> Oh no, it is going to rain!' },
+    { h: 'Asking about plans', html: 'The question puts <i>qué</i> in front and <i>hacer</i> (to do) at the end: <i>¿Qué vas a hacer el fin de semana?</i> (What are you going to do at the weekend?) To someone you call <i>usted</i>: <i>¿Qué va a hacer?</i> (What are you going to do?) To a group: <i>¿Qué van a hacer?</i> (What are you all going to do?) The answer keeps <i>ir</i> and swaps <i>hacer</i> for your own verb: <i>Voy a descansar.</i> (I\'m going to rest.)' }
   ],
   contrasts: [
     { es: 'Voy al cine.', en: 'I am going to the cinema.', note: 'a place: <i>a</i> plus <i>el</i> becomes <i>al</i>' },
@@ -38189,8 +38189,8 @@ window.STRAND_LESSONS = [
     { es: 'Voy a ir a la playa.', en: 'I am going to go to the beach.', note: 'both at once: the plan is to go somewhere' }
   ],
   pitfalls: [
-    '<i>*Voy comer</i> drops the <i>a</i>. English needs the <i>to</i> of going to, and Spanish needs its <i>a</i> just the same: <i>voy a comer</i>.',
-    '<i>Vamos a ir</i> looks like one go too many, but it is correct and very common: it is the plan to go somewhere. <i>Mañana vamos a ir al centro.</i>',
+    '<i>Voy comer</i> drops the <i>a</i>. English needs the <i>to</i> of going to, and Spanish needs its <i>a</i> just the same: <i>voy a comer</i> (I\'m going to eat).',
+    '<i>Vamos a ir</i> (We\'re going to go) looks like one go too many, but it is correct and very common: it is the plan to go somewhere. <i>Mañana vamos a ir al centro.</i> (Tomorrow we\'re going to go downtown.)',
     'You do not need a new set of endings for the future yet. Spanish has a one-word future too, and you will meet it much later. For plans, everyday Latin American Spanish uses <i>voy a</i> plus a verb, and it is never the wrong choice.'
   ],
   examples: [
@@ -38268,8 +38268,8 @@ window.STRAND_LESSONS = [
       '<li><i>¿Puede repetir, por favor?</i> Can you repeat that, please? To a stranger, someone you call <i>usted</i>.</li>' +
       '<li><i>¿Podría hablar más despacio?</i> Could you speak more slowly? The politest of all.</li></ul>' +
       'You do not need to know yet why <i>podría</i> ends in <i>-ía</i>. Learn it as a polite package; the tense behind it has its own lesson much later.' },
-    { h: 'Asking about a word', html: '<i>¿Cómo se dice "receipt" en español?</i> asks for the Spanish word. <i>¿Qué significa "chévere"?</i> asks what a Spanish word means. When you need to write it down, ask <i>¿Cómo se escribe?</i>, how do you spell it? In Colombia you will hear <i>chévere</i> all the time: it means great, really good.' },
-    { h: 'When nothing works', html: '<i>¿Habla inglés?</i> (Do you speak English?) is not a defeat; in any city with visitors it is a normal question. But try one round in Spanish first: <i>Perdón, no entiendo. ¿Más despacio, por favor?</i> Most people slow down and choose simpler words the moment you ask, and that slower Spanish is exactly the Spanish you can learn from.' }
+    { h: 'Asking about a word', html: '<i>¿Cómo se dice "receipt" en español?</i> (How do you say "receipt" in Spanish?) asks for the Spanish word. <i>¿Qué significa "chévere"?</i> (What does "chévere" mean?) asks what a Spanish word means. When you need to write it down, ask <i>¿Cómo se escribe?</i>, how do you spell it? In Colombia you will hear <i>chévere</i> all the time: it means great, really good.' },
+    { h: 'When nothing works', html: '<i>¿Habla inglés?</i> (Do you speak English?) is not a defeat; in any city with visitors it is a normal question. But try one round in Spanish first: <i>Perdón, no entiendo. ¿Más despacio, por favor?</i> (Sorry, I don\'t understand. Slower, please?) Most people slow down and choose simpler words the moment you ask, and that slower Spanish is exactly the Spanish you can learn from.' }
   ],
   exponents: [
     { es: 'Perdón, no entiendo.', en: "Sorry, I don't understand.", register: 'neutral', note: 'the polite core phrase' },
@@ -38287,8 +38287,8 @@ window.STRAND_LESSONS = [
   ],
   pitfalls: [
     '<i>¿Qué?</i> on its own can sound abrupt to a stranger. <i>¿Cómo?</i> or <i>Perdón, ¿cómo?</i> is the polite way to say "sorry, what?"',
-    '<i>No entiendo</i> and <i>no sé</i> are different. <i>No sé</i> means you understood the question and do not know the answer; mixing them up makes people repeat a question you understood perfectly well.',
-    '<i>¿Cómo se dice…?</i> asks for the Spanish word; <i>¿Qué significa…?</i> asks what a Spanish word means. Swap them and <i>¿Qué significa "receipt"?</i> asks a Spanish speaker to explain an English word to you.'
+    '<i>No entiendo</i> (I don\'t understand) and <i>no sé</i> (I don\'t know) are different. <i>No sé</i> means you understood the question and do not know the answer; mixing them up makes people repeat a question you understood perfectly well.',
+    '<i>¿Cómo se dice…?</i> (How do you say…?) asks for the Spanish word; <i>¿Qué significa…?</i> (What does… mean?) asks what a Spanish word means. Swap them and <i>¿Qué significa "receipt"?</i> (What does "receipt" mean?) asks a Spanish speaker to explain an English word to you.'
   ],
   examples: [
     { es: 'Perdón, no entiendo. ¿Puede hablar más despacio?', en: "Sorry, I don't understand. Can you speak more slowly?" },
@@ -38339,7 +38339,7 @@ window.STRAND_LESSONS = [
       '<li><i>tener</i>: <b>tengo</b>; <i>venir</i>: <b>vengo</b>; <i>decir</i>: <b>digo</b></li></ul>' +
       'The last three also change their vowel in some other persons, and you can learn those forms as they come: <i>tienes, tiene, tienen</i>; <i>vienes, viene, vienen</i>; <i>dices, dice, dicen</i>. Their <i>nosotros</i> forms stay plain: <i>tenemos, venimos, decimos</i>.' },
     { h: 'Conozco, sé, doy', html: 'Most verbs ending in a vowel plus <i>-cer</i> (not <i>hacer</i>) add a <b>z</b>: <i>conocer</i> gives <b>conozco</b> (I know a person or a place) and <i>parecer</i> gives <b>parezco</b>. Four short verbs end in <b>-oy</b>: <b>soy, estoy, voy, doy</b>. <i>Saber</i> gives <b>sé</b> (I know a fact), with an accent that keeps it apart from the <i>se</i> of <i>se llama</i>. And <i>ver</i> gives <b>veo</b>, which keeps its <i>e</i>.' },
-    { h: 'Talking about your day', html: 'These are the verbs of a routine, so they come up as soon as you describe your day: <i>Salgo de casa a las siete. Hago ejercicio por la mañana. Pongo música en el carro.</i> When someone asks <i>¿Qué haces los sábados?</i>, the answer starts with <i>hago</i>, not <i>haces</i>: the question is about <i>tú</i>, the answer about <i>yo</i>.' }
+    { h: 'Talking about your day', html: 'These are the verbs of a routine, so they come up as soon as you describe your day: <i>Salgo de casa a las siete. Hago ejercicio por la mañana. Pongo música en el carro.</i> (I leave home at seven. I exercise in the morning. I put music on in the car.) When someone asks <i>¿Qué haces los sábados?</i> (What do you do on Saturdays?), the answer starts with <i>hago</i>, not <i>haces</i>: the question is about <i>tú</i>, the answer about <i>yo</i>.' }
   ],
   contrasts: [
     { es: 'Hago la cena.', en: 'I make dinner.', note: 'yo: the g form' },
@@ -38348,8 +38348,8 @@ window.STRAND_LESSONS = [
     { es: 'Sé dónde vive.', en: 'I know where she lives.', note: 'saber: facts' }
   ],
   pitfalls: [
-    '<i>*Teno</i>, <i>*hazo</i> and <i>*salo</i> are what the regular pattern predicts, and for these verbs the regular pattern is wrong. It is <i>tengo, hago, salgo</i>.',
-    'The g belongs to the <i>yo</i> form only. <i>*Salges</i> and <i>*pongen</i> carry it into other persons; the right forms are <i>sales</i> and <i>ponen</i>.',
+    '<i>Teno</i>, <i>hazo</i> and <i>salo</i> are not Spanish: they are what the regular pattern predicts, and for these verbs the regular pattern is wrong. It is <i>tengo, hago, salgo</i>.',
+    'The g belongs to the <i>yo</i> form only. Not <i>salges</i> or <i>pongen</i>: they carry it into other persons; the right forms are <i>sales</i> and <i>ponen</i>.',
     '<i>Sé</i> (I know) needs its accent. Without it, <i>se</i> is a different word: the one in <i>se llama</i>.'
   ],
   examples: [
@@ -38383,15 +38383,15 @@ window.STRAND_LESSONS = [
     { es: 'cansado', en: 'tired' }
   ],
   sections: [
-    { h: 'Events and background', html: 'A story has two layers. The events are what happened, one after another: <i>Llegué a las ocho. Pedí un café.</i> You know that past already. The background is what things were like while it happened: <i>Era tarde. Había mucha gente.</i> Spanish keeps a separate past for the background, and its four most useful pieces are in this lesson. You do not need the rest of that tense yet.' },
+    { h: 'Events and background', html: 'A story has two layers. The events are what happened, one after another: <i>Llegué a las ocho. Pedí un café.</i> (I arrived at eight. I ordered a coffee.) You know that past already. The background is what things were like while it happened: <i>Era tarde. Había mucha gente.</i> (It was late. There were lots of people.) Spanish keeps a separate past for the background, and its four most useful pieces are in this lesson. You do not need the rest of that tense yet.' },
     { h: 'The four pieces', html: '<ul>' +
-      '<li><b>era</b>: it was, he or she was (from <i>ser</i>). <i>Era tarde.</i> <i>Era muy simpática.</i></li>' +
-      '<li><b>estaba</b>: it was, he or she was (from <i>estar</i>). <i>El banco estaba cerrado.</i> <i>Estaba cansado.</i></li>' +
-      '<li><b>tenía</b>: I had, he or she had (from <i>tener</i>). <i>Tenía hambre.</i> <i>Tenía veinte años.</i></li>' +
-      '<li><b>había</b>: there was, there were (from <i>hay</i>). <i>Había mucha gente.</i> <i>No había taxis.</i></li></ul>' +
+      '<li><b>era</b>: it was, he or she was (from <i>ser</i>). <i>Era tarde.</i> (It was late.) <i>Era muy simpática.</i> (She was very nice.)</li>' +
+      '<li><b>estaba</b>: it was, he or she was (from <i>estar</i>). <i>El banco estaba cerrado.</i> (The bank was closed.) <i>Estaba cansado.</i> (He was tired.)</li>' +
+      '<li><b>tenía</b>: I had, he or she had (from <i>tener</i>). <i>Tenía hambre.</i> (I was hungry.) <i>Tenía veinte años.</i> (I was twenty.)</li>' +
+      '<li><b>había</b>: there was, there were (from <i>hay</i>). <i>Había mucha gente.</i> (There were lots of people.) <i>No había taxis.</i> (There were no taxis.)</li></ul>' +
       'The same form serves <i>yo</i> and <i>él</i> or <i>ella</i>, so <i>estaba cansado</i> is I was tired or he was tired; the story makes it clear which.' },
-    { h: 'Había and the weather', html: '<i>Hay</i> is the same for one thing or for many, and so is <i>había</i>: <i>Había un perro en la puerta. Había tres perros en la puerta.</i> The weather in the past uses <i>hacía</i>: <i>hacía frío</i> (it was cold), <i>hacía calor</i> (it was hot), <i>hacía sol</i> (it was sunny).' },
-    { h: 'Putting the layers together', html: 'Start with the background, then tell what happened: <i>Era sábado y hacía calor. Fuimos a la playa.</i> Or put the background in the middle, to explain: <i>Llegué tarde al trabajo porque había mucho tráfico.</i> The events move the story forward; the background stops it for a moment so the listener can see the scene.' }
+    { h: 'Había and the weather', html: '<i>Hay</i> is the same for one thing or for many, and so is <i>había</i>: <i>Había un perro en la puerta. Había tres perros en la puerta.</i> (There was a dog at the door. There were three dogs at the door.) The weather in the past uses <i>hacía</i>: <i>hacía frío</i> (it was cold), <i>hacía calor</i> (it was hot), <i>hacía sol</i> (it was sunny).' },
+    { h: 'Putting the layers together', html: 'Start with the background, then tell what happened: <i>Era sábado y hacía calor. Fuimos a la playa.</i> (It was Saturday and it was hot. We went to the beach.) Or put the background in the middle, to explain: <i>Llegué tarde al trabajo porque había mucho tráfico.</i> (I got to work late because there was a lot of traffic.) The events move the story forward; the background stops it for a moment so the listener can see the scene.' }
   ],
   contrasts: [
     { es: 'Fui a la tienda.', en: 'I went to the shop.', note: 'an event: it happened, then the next thing' },
@@ -38400,9 +38400,9 @@ window.STRAND_LESSONS = [
     { es: 'Tenía mucha hambre.', en: 'I was very hungry.', note: 'background: how you were' }
   ],
   pitfalls: [
-    '<i>Había</i> on its own is "there was" or "there were". For "I had" something, use <i>tenía</i>: <i>Tenía un perro.</i>',
+    '<i>Había</i> on its own is "there was" or "there were". For "I had" something, use <i>tenía</i>: <i>Tenía un perro.</i> (I had a dog.)',
     '<i>Hacía frío</i> is the weather: it was cold. <i>Tenía frío</i> is you: I was cold. English says "was" for both, Spanish does not.',
-    '<i>Estaba</i> and <i>era</i> split like <i>está</i> and <i>es</i> in the present: <i>la tienda estaba cerrada</i> is a state at that moment, <i>la tienda era pequeña</i> is what it was like.'
+    '<i>Estaba</i> and <i>era</i> split like <i>está</i> and <i>es</i> in the present: <i>la tienda estaba cerrada</i> (the shop was closed) is a state at that moment, <i>la tienda era pequeña</i> (the shop was small) is what it was like.'
   ],
   examples: [
     { es: 'Era sábado y hacía mucho calor, así que fuimos a la piscina.', en: 'It was Saturday and it was very hot, so we went to the pool.' },
@@ -38441,12 +38441,12 @@ window.STRAND_LESSONS = [
       '<li><b>te</b>: you, to you, for you (someone you call <i>tú</i>)</li>' +
       '<li><b>nos</b>: us, to us, for us</li></ul>' +
       'Spanish uses one word where English needs "me" or "to me": <i>Ana me ayuda</i> is Ana helps me; <i>Ana me escribe</i> is Ana writes to me.' },
-    { h: 'Before the verb', html: 'English puts "me" after the verb: she calls me. Spanish puts it in front: <i>Ella me llama.</i><ul>' +
+    { h: 'Before the verb', html: 'English puts "me" after the verb: she calls me. Spanish puts it in front: <i>Ella me llama.</i> (She calls me.)<ul>' +
       '<li><i>Te llamo mañana.</i> I will call you tomorrow.</li>' +
       '<li><i>¿Me ayudas?</i> Will you help me?</li>' +
       '<li><i>Nos invitan a cenar.</i> They are inviting us to dinner.</li></ul>' +
-      'With <i>no</i>, the order is <i>no</i>, then the little word, then the verb: <i>No te entiendo.</i> <i>No me gusta.</i>' },
-    { h: 'Asking for things', html: 'A question with <i>me</i> is the friendly way to ask for something: <i>¿Me pasas la sal?</i> (Can you pass me the salt?), <i>¿Me prestas tu lápiz?</i> (Can you lend me your pencil?), <i>¿Me ayudas con esto?</i> In a shop in Colombia you will hear <i>¿Me regala un tinto?</i>, literally "will you give me a coffee as a present". It is simply how people ask to buy one, and they pay for it.' },
+      'With <i>no</i>, the order is <i>no</i>, then the little word, then the verb: <i>No te entiendo.</i> (I don\'t understand you.) <i>No me gusta.</i> (I don\'t like it.)' },
+    { h: 'Asking for things', html: 'A question with <i>me</i> is the friendly way to ask for something: <i>¿Me pasas la sal?</i> (Can you pass me the salt?), <i>¿Me prestas tu lápiz?</i> (Can you lend me your pencil?), <i>¿Me ayudas con esto?</i> (Can you help me with this?) In a shop in Colombia you will hear <i>¿Me regala un tinto?</i>, literally "will you give me a coffee as a present". It is simply how people ask to buy one, and they pay for it.' },
     { h: 'Hearing who did what', html: 'Because the little word comes first, listen for it: it tells you who receives the action before you hear the verb. <i>Te llamo</i> is I call you; <i>me llamas</i> is you call me. The verb ending says who acts; <i>me, te</i> and <i>nos</i> say who it happens to. <i>Nos vemos</i>, the everyday goodbye, is literally "we see each other".' }
   ],
   contrasts: [
@@ -38456,9 +38456,9 @@ window.STRAND_LESSONS = [
     { es: 'Nos vemos mañana.', en: 'See you tomorrow.', note: 'nos: literally "we see each other"' }
   ],
   pitfalls: [
-    '<i>*Llamo te</i> follows English word order. The little word goes before the verb: <i>te llamo</i>.',
-    'With <i>no</i>, nothing comes between the little word and the verb: <i>no te entiendo</i>, never <i>*te no entiendo</i>.',
-    '<i>Te</i> is only for someone you call <i>tú</i>. Someone you call <i>usted</i> takes another word, which comes with <i>lo, la</i> and <i>le</i> in a later lesson. For now, with a stranger, ask with a whole phrase: <i>¿Me puede ayudar?</i>'
+    '<i>Llamo te</i> follows English word order. The little word goes before the verb: <i>te llamo</i> (I call you).',
+    'With <i>no</i>, nothing comes between the little word and the verb: <i>no te entiendo</i> (I don\'t understand you), never <i>te no entiendo</i>.',
+    '<i>Te</i> is only for someone you call <i>tú</i>. Someone you call <i>usted</i> takes another word, which comes with <i>lo, la</i> and <i>le</i> in a later lesson. For now, with a stranger, ask with a whole phrase: <i>¿Me puede ayudar?</i> (Can you help me?)'
   ],
   examples: [
     { es: '¿Me ayudas con las maletas?\nClaro, ya voy.', en: 'Will you help me with the suitcases?\nSure, coming.' },
@@ -38491,10 +38491,10 @@ window.STRAND_LESSONS = [
     { es: 'con gusto', en: 'with pleasure; you are welcome' }
   ],
   sections: [
-    { h: 'Quiero is not rude, but it is direct', html: '<i>Quiero un café</i> says exactly what you want, and with friends or family that is fine. With a stranger it can sound like an order. English softens "I want" into "I would like"; Spanish has three ways to do the same, and you can use them today:<ul>' +
-      '<li><b>Me gustaría</b> + a thing or a verb: <i>Me gustaría un café.</i> <i>Me gustaría reservar una mesa.</i></li>' +
-      '<li><b>Quería</b> + a thing or a verb: <i>Quería un jugo de mango.</i> <i>Quería preguntar una cosa.</i></li>' +
-      '<li><b>¿Podría…?</b> + a verb: <i>¿Podría traerme la cuenta?</i></li></ul>' },
+    { h: 'Quiero is not rude, but it is direct', html: '<i>Quiero un café</i> (I want a coffee) says exactly what you want, and with friends or family that is fine. With a stranger it can sound like an order. English softens "I want" into "I would like"; Spanish has three ways to do the same, and you can use them today:<ul>' +
+      '<li><b>Me gustaría</b> + a thing or a verb: <i>Me gustaría un café.</i> (I would like a coffee.) <i>Me gustaría reservar una mesa.</i> (I would like to reserve a table.)</li>' +
+      '<li><b>Quería</b> + a thing or a verb: <i>Quería un jugo de mango.</i> (I would like a mango juice.) <i>Quería preguntar una cosa.</i> (I would like to ask something.)</li>' +
+      '<li><b>¿Podría…?</b> + a verb: <i>¿Podría traerme la cuenta?</i> (Could you bring me the bill?)</li></ul>' },
     { h: 'Me gustaría: me gusta, made polite', html: '<i>Me gusta</i> is what you like; <i>me gustaría</i> is what you would like, now. It works the same way, with <i>me</i> in front: <i>me gustaría ir</i> (I would like to go), <i>¿te gustaría venir?</i> (would you like to come?). The <i>-ía</i> ending is the polite part. The tense it comes from has its own lesson much later, but these two forms are yours from today.' },
     { h: 'Quería: a past that means now', html: 'At a counter, <i>quería</i> does not mean you wanted something yesterday. <i>Quería dos empanadas</i> means I would like two empanadas, said gently. Spanish uses a past form to step back from the request, the same trick as English "I was wondering if…". The answer is usually <i>¡Claro!</i> or <i>Con gusto</i>, which in Colombia is also the normal reply to <i>gracias</i>.' },
     { h: 'Podría and podrías', html: '<i>¿Puede…?</i> (can you?) becomes more polite as <i>¿Podría…?</i> (could you?), followed by a verb as the dictionary gives it:<ul>' +
@@ -38517,9 +38517,9 @@ window.STRAND_LESSONS = [
     { es: '¿Podría repetir?', en: 'Could you repeat that?', note: 'one step more polite' }
   ],
   pitfalls: [
-    '<i>Me gustaría</i> keeps its <i>me</i>. <i>*Gustaría un café</i> has lost the person who would like it, just as <i>*gusta el café</i> would.',
+    '<i>Me gustaría</i> keeps its <i>me</i>. <i>Gustaría un café</i> has lost the person who would like it, just as <i>gusta el café</i> would.',
     '<i>Quería</i> at a counter is not a past: nobody will think you have changed your mind. It is simply the polite way to ask.',
-    'After <i>¿Podría…?</i> the verb stays as the dictionary gives it: <i>¿Podría traer…?</i>, never <i>*¿Podría trae…?</i>'
+    'After <i>¿Podría…?</i> the verb stays as the dictionary gives it: <i>¿Podría traer…?</i> (Could you bring…?), never <i>¿Podría trae…?</i>'
   ],
   examples: [
     { es: 'Buenas tardes. Me gustaría una mesa para dos, por favor.', en: "Good afternoon. I'd like a table for two, please." },
@@ -38557,10 +38557,10 @@ window.STRAND_LESSONS = [
       '<li><b>el lunes</b>: on Monday, this coming one</li>' +
       '<li><b>los lunes</b>: on Mondays, every week</li>' +
       '<li><b>el fin de semana</b>: at the weekend</li></ul>' +
-      '<i>El lunes tengo clase</i> is about next Monday; <i>los lunes tengo clase</i> is a habit. But to say what day it is, there is no article at all: <i>Hoy es martes.</i>' },
+      '<i>El lunes tengo clase</i> (I have class on Monday) is about next Monday; <i>los lunes tengo clase</i> (I have class on Mondays) is a habit. But to say what day it is, there is no article at all: <i>Hoy es martes.</i> (Today is Tuesday.)' },
     { h: 'The week and the year', html: 'The days, starting from Monday: <i>lunes, martes, miércoles, jueves, viernes, sábado, domingo</i>. The months: <i>enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre</i>. All of them take a small letter, and the days that end in <i>-s</i> stay the same in the plural: <i>el martes, los martes</i>. This list is for looking up; learn the two or three you need this week, and the rest will come with use.' },
-    { h: 'Dates: small to large', html: 'A date goes day, month, year, joined by <i>de</i>: <i>el 5 de mayo de 2024</i>. Ask <i>¿Qué fecha es hoy?</i> and answer <i>Hoy es 3 de junio</i>. The first of the month is usually <i>el primero</i> in Latin America: <i>el primero de enero</i>. A year is read as an ordinary number: <i>2024</i> is <i>dos mil veinticuatro</i>.' },
-    { h: 'Birthdays and when you were born', html: '<i>¿Cuándo es tu cumpleaños?</i> When is your birthday? <i>Es el 12 de octubre.</i> To say when you were born, use <i>nací</i> (I was born), a past like <i>comí</i> and <i>salí</i>: <i>Nací el 3 de marzo de 1990.</i> <i>Nací en 1995.</i> With a full date, use <i>el</i>; with a year on its own, use <i>en</i>.' }
+    { h: 'Dates: small to large', html: 'A date goes day, month, year, joined by <i>de</i>: <i>el 5 de mayo de 2024</i> (5 May 2024). Ask <i>¿Qué fecha es hoy?</i> (What\'s the date today?) and answer <i>Hoy es 3 de junio</i> (Today is 3 June). The first of the month is usually <i>el primero</i> in Latin America: <i>el primero de enero</i> (the first of January). A year is read as an ordinary number: <i>2024</i> is <i>dos mil veinticuatro</i>.' },
+    { h: 'Birthdays and when you were born', html: '<i>¿Cuándo es tu cumpleaños?</i> When is your birthday? <i>Es el 12 de octubre.</i> (It\'s 12 October.) To say when you were born, use <i>nací</i> (I was born), a past like <i>comí</i> and <i>salí</i>: <i>Nací el 3 de marzo de 1990.</i> (I was born on 3 March 1990.) <i>Nací en 1995.</i> (I was born in 1995.) With a full date, use <i>el</i>; with a year on its own, use <i>en</i>.' }
   ],
   exponents: [
     { es: 'Hoy es lunes.', en: 'Today is Monday.', register: 'neutral', note: 'no article after es' },
@@ -38576,8 +38576,8 @@ window.STRAND_LESSONS = [
     { es: 'Nací el 3 de marzo.', en: 'I was born on 3 March.', note: 'a date: el' }
   ],
   pitfalls: [
-    '<i>*En lunes</i> and <i>*en el lunes</i> translate "on Monday" word for word. Spanish uses the article alone: <i>el lunes</i>.',
-    'Days and months take a small letter: <i>el martes</i>, <i>en mayo</i>. The English capitals do not carry over.',
+    '<i>En lunes</i> and <i>en el lunes</i> translate "on Monday" word for word. Spanish uses the article alone: <i>el lunes</i>.',
+    'Days and months take a small letter: <i>el martes</i> (on Tuesday), <i>en mayo</i> (in May). The English capitals do not carry over.',
     'The order is day, month, year, so <i>4/7</i> on a form or a ticket is the fourth of July, not the seventh of April.'
   ],
   examples: [
@@ -38618,13 +38618,13 @@ window.STRAND_LESSONS = [
       '<li><b>tiene que</b> <i>trabajar</i>: he or she has to work; you have to work (<i>usted</i>)</li>' +
       '<li><b>tenemos que</b> <i>trabajar</i>: we have to work</li>' +
       '<li><b>tienen que</b> <i>trabajar</i>: they have to work; you all have to work (<i>ustedes</i>)</li></ul>' +
-      'The <i>que</i> never drops, and the second verb never changes: <i>Mañana tengo que salir temprano.</i>' },
+      'The <i>que</i> never drops, and the second verb never changes: <i>Mañana tengo que salir temprano.</i> (Tomorrow I have to leave early.)' },
     { h: 'Hay que: a rule for everyone', html: '<i>Hay que</i> + verb says something must be done without saying who must do it. It is the voice of signs, instructions and general advice:<ul>' +
       '<li><i>Hay que pagar antes de entrar.</i> You have to pay before going in.</li>' +
       '<li><i>Hay que llevar el pasaporte.</i> You need to bring your passport.</li>' +
       '<li><i>Para aprender, hay que practicar.</i> To learn, you have to practise.</li></ul>' +
-      '<i>Hay que</i> never changes. It is the same <i>hay</i> as in <i>hay un banco</i>, and it never takes a person in front of it.' },
-    { h: 'Necesitar, and deber for advice', html: '<i>Necesitar</i> is a regular verb and takes either a thing or a verb: <i>Necesito un taxi.</i> <i>Necesito hablar con usted.</i> Compare <i>tengo que hablar con usted</i>: almost the same, but <i>tengo que</i> sounds like a duty and <i>necesito</i> like a need. For firm advice, use <i>deber</i>: <i>Debes descansar</i>, you must rest, you really should.' },
+      '<i>Hay que</i> never changes. It is the same <i>hay</i> as in <i>hay un banco</i> (there is a bank), and it never takes a person in front of it.' },
+    { h: 'Necesitar, and deber for advice', html: '<i>Necesitar</i> is a regular verb and takes either a thing or a verb: <i>Necesito un taxi.</i> (I need a taxi.) <i>Necesito hablar con usted.</i> (I need to talk to you.) Compare <i>tengo que hablar con usted</i> (I have to talk to you): almost the same, but <i>tengo que</i> sounds like a duty and <i>necesito</i> like a need. For firm advice, use <i>deber</i>: <i>Debes descansar</i>, you must rest, you really should.' },
     { h: 'Not having to', html: 'Put <i>no</i> in front of <i>tener</i> and the meaning becomes "there is no need": <i>No tienes que venir mañana.</i> You do not have to come tomorrow. It does not normally mean "you must not". For a real ban, Spanish says <i>no se puede</i>: <i>Aquí no se puede fumar.</i> You cannot smoke here.' }
   ],
   contrasts: [
@@ -38634,8 +38634,8 @@ window.STRAND_LESSONS = [
     { es: 'No se puede entrar.', en: "You can't go in.", note: 'a ban: it is not allowed' }
   ],
   pitfalls: [
-    '<i>*Tengo trabajar</i> drops the <i>que</i>. It is always <i>tener que</i> + verb: <i>tengo que trabajar</i>.',
-    '<i>Hay que</i> takes no person: <i>*Yo hay que estudiar</i> mixes two structures. Say <i>tengo que estudiar</i> for yourself and <i>hay que estudiar</i> for everyone.',
+    '<i>Tengo trabajar</i> drops the <i>que</i>. It is always <i>tener que</i> + verb: <i>tengo que trabajar</i> (I have to work).',
+    '<i>Hay que</i> takes no person: <i>Yo hay que estudiar</i> mixes two structures. Say <i>tengo que estudiar</i> (I have to study) for yourself and <i>hay que estudiar</i> (one has to study) for everyone.',
     '<i>No tienes que</i> normally means you do not have to, not you must not. For "you must not", use <i>no puedes</i> or <i>no se puede</i>.'
   ],
   examples: [
@@ -38699,9 +38699,9 @@ window.STRAND_LESSONS = [
     { es: 'Ella pidió un té.', en: 'She ordered a tea.', note: 'ella: the vowel changes, e to i' }
   ],
   pitfalls: [
-    '<i>*Tení</i>, <i>*hací</i> and <i>*poní</i> follow the regular pattern, and for these verbs the regular pattern is wrong. It is <i>tuve, hice, puse</i>.',
-    'No accent on the strong forms: <i>tuve, pudo, hizo</i>, never <i>*tuvé</i> or <i>*pudó</i>. The stress is on the stem.',
-    '<i>Dijeron</i> and <i>trajeron</i> have no <i>i</i> after the <i>j</i>. <i>*Dijieron</i> is the commonest slip in this lesson.'
+    'Not <i>tení</i>, <i>hací</i> or <i>poní</i>: they follow the regular pattern, and for these verbs the regular pattern is wrong. It is <i>tuve, hice, puse</i>.',
+    'No accent on the strong forms: <i>tuve, pudo, hizo</i>, never <i>tuvé</i> or <i>pudó</i>. The stress is on the stem.',
+    '<i>Dijeron</i> and <i>trajeron</i> have no <i>i</i> after the <i>j</i>. Writing <i>dijieron</i> is the commonest slip in this lesson.'
   ],
   examples: [
     { es: 'El sábado tuve que trabajar, pero el domingo pude descansar.', en: 'On Saturday I had to work, but on Sunday I managed to rest.' },
@@ -38744,13 +38744,13 @@ window.STRAND_LESSONS = [
       '<li><i>¿Has ido alguna vez a Cartagena?</i> Have you ever been to Cartagena?</li>' +
       '<li><i>Nunca he probado el ajiaco.</i> I have never tried ajiaco.</li>' +
       '<li><i>He estado dos veces en México.</i> I have been to Mexico twice.</li></ul>' +
-      'The moment you say when it happened, you are back to the preterite: <i>Fui a Cartagena en 2019.</i>' },
+      'The moment you say when it happened, you are back to the preterite: <i>Fui a Cartagena en 2019.</i> I went to Cartagena in 2019.' },
     { h: 'Not yet, and still true', html: 'The perfect also covers what has not happened yet, and situations that reach up to now:<ul>' +
       '<li><i>Todavía no he terminado.</i> I have not finished yet.</li>' +
       '<li><i>Siempre he vivido en Cali.</i> I have always lived in Cali.</li>' +
       '<li><i>Este año ha llovido mucho.</i> It has rained a lot this year.</li></ul>' +
-      'Even here some speakers, above all in Argentina, use the preterite (<i>todavía no terminé</i>), so do not worry about getting it wrong: for something finished, the preterite is never the strange choice.' },
-    { h: 'How to choose', html: 'Ask one question. Is it a finished event, at a moment you could name? Then the preterite. Is it about ever, never, not yet, or something that is still true? Then the perfect. <i>¿Has visto la película?</i> asks whether you have ever seen it; <i>¿Viste la película anoche?</i> asks about last night. In Spain you will hear <i>hoy he ido</i> for things done today. That is Spain\'s system, not the Latin American one, and you only need to understand it.' }
+      'Even here some speakers, above all in Argentina, use the preterite (<i>todavía no terminé</i>, I have not finished yet), so do not worry about getting it wrong: for something finished, the preterite is never the strange choice.' },
+    { h: 'How to choose', html: 'Ask one question. Is it a finished event, at a moment you could name? Then the preterite. Is it about ever, never, not yet, or something that is still true? Then the perfect. <i>¿Has visto la película?</i> (Have you seen the film?) asks whether you have ever seen it; <i>¿Viste la película anoche?</i> (Did you see the film last night?) asks about last night. In Spain you will hear <i>hoy he ido</i> (today I have gone) for things done today. That is Spain\'s system, not the Latin American one, and you only need to understand it.' }
   ],
   contrasts: [
     { es: 'Hoy fui al médico.', en: 'Today I went to the doctor.', note: 'finished: preterite, even with hoy' },
@@ -38759,8 +38759,8 @@ window.STRAND_LESSONS = [
     { es: 'Todavía no he almorzado.', en: "I haven't had lunch yet.", note: 'not yet: perfect' }
   ],
   pitfalls: [
-    'Do not copy the English "have" into every sentence with today, this week or <i>ya</i>. <i>¿Ya comiste?</i> and <i>hoy fui</i> are the normal Latin American forms.',
-    'A date or a named moment pushes you to the preterite: <i>*He ido a Bogotá en 2020</i> sounds wrong. Say <i>Fui a Bogotá en 2020</i>.',
+    'Do not copy the English "have" into every sentence with today, this week or <i>ya</i>. <i>¿Ya comiste?</i> (Have you eaten yet?) and <i>hoy fui</i> (today I went) are the normal Latin American forms.',
+    'A date or a named moment pushes you to the preterite: <i>He ido a Bogotá en 2020</i> (I have been to Bogotá in 2020) sounds wrong. Say <i>Fui a Bogotá en 2020</i> (I went to Bogotá in 2020).',
     'In the perfect only <i>haber</i> changes for the person, never the participle: <i>he ido, has ido, ha ido, hemos ido, han ido</i>.'
   ],
   examples: [
@@ -38795,8 +38795,8 @@ window.STRAND_LESSONS = [
   ],
   sections: [
     { h: 'What to do', html: 'Write eight to ten sentences about your week, from Monday to today. Say what you did on most days, one or two things you have not done yet, and one thing you have never done or did for the first time.' },
-    { h: 'Choose by meaning', html: 'For every verb, ask: is it finished, at a moment I could name? Then the preterite, even if it was today: <i>Hoy fui al supermercado.</i> Is it about not yet, ever or never? Then the perfect: <i>Todavía no he llamado a mi mamá.</i> <i>Nunca he ido a un partido de fútbol.</i> The word <i>hoy</i> decides nothing on its own.' },
-    { h: 'Keep it moving', html: 'Open each sentence with a time word, then the event: <i>El lunes trabajé hasta tarde. El miércoles, por fin, fui al gimnasio. Anoche cené con unos amigos.</i> The irregular pasts will come up often: <i>tuve, hice, fui, pude, vine</i>. If a sentence needs background, add it with <i>estaba</i> or <i>había</i>: <i>Estaba cansada, pero fui.</i>' }
+    { h: 'Choose by meaning', html: 'For every verb, ask: is it finished, at a moment I could name? Then the preterite, even if it was today: <i>Hoy fui al supermercado.</i> (Today I went to the supermarket.) Is it about not yet, ever or never? Then the perfect: <i>Todavía no he llamado a mi mamá.</i> (I have not called my mum yet.) <i>Nunca he ido a un partido de fútbol.</i> (I have never been to a football match.) The word <i>hoy</i> decides nothing on its own.' },
+    { h: 'Keep it moving', html: 'Open each sentence with a time word, then the event: <i>El lunes trabajé hasta tarde. El miércoles, por fin, fui al gimnasio. Anoche cené con unos amigos.</i> (On Monday I worked late. On Wednesday, at last, I went to the gym. Last night I had dinner with some friends.) The irregular pasts will come up often: <i>tuve, hice, fui, pude, vine</i>. If a sentence needs background, add it with <i>estaba</i> or <i>había</i>: <i>Estaba cansada, pero fui.</i> (I was tired, but I went.)' }
   ],
   model: { title: 'one way of doing it', text: '<p>Esta semana fue muy larga. El lunes trabajé hasta las ocho de la noche y llegué a casa muy cansada. El martes tuve una reunión importante y salió bien. El miércoles, por fin, fui al gimnasio. El jueves mi hermano vino a cenar y cocinamos juntos. Anoche vi una película con unos amigos. Hoy hice mercado y limpié la casa. Todavía no he terminado el libro que empecé en enero, y todavía no he llamado a mi abuela. Y esta semana probé el ceviche por primera vez: me encantó.</p>' },
   checklist: [
@@ -38850,9 +38850,9 @@ window.STRAND_LESSONS = [
       '<li><b>rico</b>: <i>es rico</i>, rich; <i>está rico</i>, it tastes good</li>' +
       '<li><b>malo</b>: <i>es malo</i>, bad; <i>está malo</i>, it has gone off (food)</li>' +
       '<li><b>verde</b>: <i>es verde</i>, green; <i>está verde</i>, not ripe yet</li></ul>' +
-      'In Colombia <i>¿Estás listo?</i> is the everyday "ready?", and <i>listo</i> on its own means OK, fine, done.' },
-    { h: 'How things strike you now', html: '<i>Estar</i> also gives your impression of something at this moment, often as a compliment: <i>¡Qué bonita está la casa!</i> (the house looks lovely), <i>Estás muy elegante hoy</i> (you look very smart today), <i>La sopa está deliciosa.</i> Saying <i>la sopa es deliciosa</i> describes the dish in general, as a menu would; <i>está deliciosa</i> is about the bowl in front of you.' },
-    { h: 'What still holds', html: 'The rest of what you know does not change. <i>Ser</i> for who and what someone is, and where they are from: <i>Es profesora. Es de Pasto.</i> <i>Estar</i> for where someone or something is: <i>Está en la oficina.</i> And events take <i>ser</i> even though they happen in a place: <i>La fiesta es en mi casa.</i>' }
+      'In Colombia <i>¿Estás listo?</i> (Are you ready?) is the everyday "ready?", and <i>listo</i> on its own means OK, fine, done.' },
+    { h: 'How things strike you now', html: '<i>Estar</i> also gives your impression of something at this moment, often as a compliment: <i>¡Qué bonita está la casa!</i> (the house looks lovely), <i>Estás muy elegante hoy</i> (you look very smart today), <i>La sopa está deliciosa.</i> (The soup is delicious.) Saying <i>la sopa es deliciosa</i> describes the dish in general, as a menu would; <i>está deliciosa</i> is about the bowl in front of you.' },
+    { h: 'What still holds', html: 'The rest of what you know does not change. <i>Ser</i> for who and what someone is, and where they are from: <i>Es profesora. Es de Pasto.</i> (She is a teacher. She is from Pasto.) <i>Estar</i> for where someone or something is: <i>Está en la oficina.</i> (He is in the office.) And events take <i>ser</i> even though they happen in a place: <i>La fiesta es en mi casa.</i> (The party is at my house.)' }
   ],
   contrasts: [
     { es: 'Es aburrido.', en: "He's boring.", note: 'ser: what he is like' },
@@ -38861,9 +38861,9 @@ window.STRAND_LESSONS = [
     { es: 'Está listo.', en: "He's ready.", note: 'estar: a state at this moment' }
   ],
   pitfalls: [
-    '<i>Estoy aburrido</i> means you are bored. <i>*Soy aburrido</i> tells people you are a boring person, which is rarely what you mean.',
-    '<i>Está rico</i> is about how food tastes now: <i>la sopa está rica</i>. <i>Es rico</i>, said of a person, means he has money.',
-    'Events take <i>ser</i>, not <i>estar</i>, even with a place: <i>La reunión es en la sala 3</i>, not <i>*la reunión está en la sala 3</i>.'
+    '<i>Estoy aburrido</i> means you are bored. <i>Soy aburrido</i> tells people you are a boring person, which is rarely what you mean.',
+    '<i>Está rico</i> is about how food tastes now: <i>la sopa está rica</i> (the soup tastes good). <i>Es rico</i>, said of a person, means he has money.',
+    'Events take <i>ser</i>, not <i>estar</i>, even with a place: <i>La reunión es en la sala 3</i> (The meeting is in room 3), not <i>la reunión está en la sala 3</i>.'
   ],
   examples: [
     { es: 'Mi hermana es muy tranquila, pero hoy está nerviosa por el examen.', en: 'My sister is very calm, but today she is nervous about the exam.' },
@@ -38922,9 +38922,9 @@ window.STRAND_LESSONS = [
     { es: 'Hay que llamarlo.', en: 'Someone has to call him.', note: 'hay que: only on the end' }
   ],
   pitfalls: [
-    '<i>*Voy lo a ver</i> puts the pronoun in the middle. It goes at one end or the other: <i>lo voy a ver</i> or <i>voy a verlo</i>.',
+    'Writing <i>voy lo a ver</i> puts the pronoun in the middle. It goes at one end or the other: <i>lo voy a ver</i> or <i>voy a verlo</i>.',
     'On the end, the pronoun is written as part of the verb, with no space: <i>verlo</i>, <i>llámame</i>. Check the accent too: <i>llama</i> plus <i>me</i> is <i>llámame</i>.',
-    '<i>*Lo hay que hacer</i> is wrong even though <i>lo tengo que hacer</i> is fine. With <i>hay que</i>, the pronoun only goes on the end: <i>hay que hacerlo</i>.'
+    '<i>Lo hay que hacer</i> is wrong even though <i>lo tengo que hacer</i> (I have to do it) is fine. With <i>hay que</i>, the pronoun only goes on the end: <i>hay que hacerlo</i> (it has to be done).'
   ],
   examples: [
     { es: 'Tengo que llamar a mi mamá. La voy a llamar esta noche.', en: "I have to call my mother. I'm going to call her tonight." },
@@ -38964,9 +38964,9 @@ window.STRAND_LESSONS = [
       '<li><i>¡Que la pases bien!</i> Have a good time! Before a party or a trip.</li>' +
       '<li><i>¡Que descanses!</i> Rest well! At night, or to someone tired.</li>' +
       '<li><i>¡Que cumplas muchos más!</i> Many happy returns! On a birthday.</li></ul>' +
-      'To someone you call <i>usted</i>, <i>te</i> becomes <i>le</i> or <i>se</i>: <i>¡Que le vaya bien!</i> <i>¡Que se mejore!</i>' },
-    { h: 'Ojalá', html: '<i>Ojalá</i> means I hope so, or if only. On its own it answers a hope: <i>¿Crees que va a hacer sol?</i> <i>¡Ojalá!</i> With <i>que sí</i> or <i>que no</i> it makes a short answer: <i>Ojalá que sí</i>, let\'s hope so; <i>Ojalá que no</i>, let\'s hope not. A whole sentence after <i>ojalá</i> needs the new verb form, so for now keep it short, or borrow a phrase you know: <i>Ojalá que te mejores pronto.</i>' },
-    { h: 'No te preocupes', html: 'The standard reassurance, to a friend: <i>No te preocupes.</i> To someone you call <i>usted</i>: <i>No se preocupe.</i> Two more from the same family: <i>No pasa nada</i> (it is fine, no harm done) and <i>Tranquilo</i> or <i>tranquila</i> (relax, it is all right), which you will hear in Colombia many times a day.' },
+      'To someone you call <i>usted</i>, <i>te</i> becomes <i>le</i> or <i>se</i>: <i>¡Que le vaya bien!</i> (All the best!) <i>¡Que se mejore!</i> (Get well soon!)' },
+    { h: 'Ojalá', html: '<i>Ojalá</i> means I hope so, or if only. On its own it answers a hope: <i>¿Crees que va a hacer sol?</i> (Do you think it will be sunny?) <i>¡Ojalá!</i> (I hope so!) With <i>que sí</i> or <i>que no</i> it makes a short answer: <i>Ojalá que sí</i>, let\'s hope so; <i>Ojalá que no</i>, let\'s hope not. A whole sentence after <i>ojalá</i> needs the new verb form, so for now keep it short, or borrow a phrase you know: <i>Ojalá que te mejores pronto.</i> (I hope you get better soon.)' },
+    { h: 'No te preocupes', html: 'The standard reassurance, to a friend: <i>No te preocupes.</i> (Do not worry.) To someone you call <i>usted</i>: <i>No se preocupe.</i> (Do not worry.) Two more from the same family: <i>No pasa nada</i> (it is fine, no harm done) and <i>Tranquilo</i> or <i>tranquila</i> (relax, it is all right), which you will hear in Colombia many times a day.' },
     { h: 'Why they look odd', html: 'Compare <i>mejores</i> with <i>mejoras</i>, <i>descanses</i> with <i>descansas</i>, <i>cumplas</i> with <i>cumples</i>: the vowel of the ending has swapped. Verbs in <i>-ar</i> take an <i>e</i>, verbs in <i>-er</i> and <i>-ir</i> take an <i>a</i>. That is the subjunctive, the mood of wishes and doubts, and it gets its own lessons later. Saying these phrases now means that when you get there, the forms will already sound right.' }
   ],
   contrasts: [
@@ -38976,7 +38976,7 @@ window.STRAND_LESSONS = [
     { es: 'Ojalá que no.', en: "Let's hope not.", note: 'a hopeful no' }
   ],
   pitfalls: [
-    '<i>*¡Que te mejoras!</i> uses the ordinary present. The wish needs the other form: <i>¡Que te mejores!</i>',
+    'Not <i>¡Que te mejoras!</i>, which uses the ordinary present. The wish needs the other form: <i>¡Que te mejores!</i>',
     '<i>No te preocupes</i> is for <i>tú</i>. To your boss or an older stranger, say <i>No se preocupe</i>.',
     'Write <i>ojalá</i> with an accent on the last <i>a</i>: the stress falls on the final syllable.'
   ],

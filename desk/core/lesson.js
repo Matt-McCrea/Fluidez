@@ -465,12 +465,12 @@
       keyNav(root, check, function () { return checkBtn.disabled ? null : checkBtn; });
       refresh(); wasDone = isDone() && st.length > 0;
     }
-    function firstTime(s) { return s.s === 'ok' && (s.t <= 1 || s.m); }
+    function firstTime(s) { return !s.rd && s.s === 'ok' && (s.t <= 1 || s.m); }
     function redo() {
       var n = 0, first = null;
       units.forEach(function (u, i) {
         var s = st[i]; if (!s.s || firstTime(s)) return;
-        u.lock(false); u.put(null); u.mark('', '', null); s.s = ''; s.t = 0; s.m = 0; n++; if (!first) first = u.el || root;
+        u.lock(false); u.put(null); u.mark('', '', null); s.s = ''; s.t = 0; s.m = 0; s.rd = 1; n++; if (!first) first = u.el || root;
       });
       sync(); refresh(); return { n: n, first: first };
     }
@@ -489,7 +489,7 @@
   D.setView = function (ch, set, setKey, onDone) { return makeSet(ch, set, setKey, {}, onDone).node; };
 
   /* ---- blocks ---- */
-  function say(parent, x) { var b = D.sayBtn(x); if (b) { parent.appendChild(document.createTextNode(' ')); parent.appendChild(b); } }
+  function say(parent, x) { var b = D.sayBtn(x); if (b) { if (parent.tagName === 'TD' && String(x).length < 24) parent.style.whiteSpace = 'nowrap'; parent.appendChild(document.createTextNode(' ')); parent.appendChild(b); } }
   function tabs(b) {
     var id = 'tb' + (++uid), wrap = D.el('div', 'tabset'), list = D.el('div', 'tabs'), panels = [], btns = [];
     list.setAttribute('role', 'tablist');

@@ -24,10 +24,10 @@
   function partName(p) { var r = D.PARTS.filter(function (x) { return x[0] === p; })[0]; return r ? r[1] : p; }
   function stepKind(s, c) { if (s.part !== 'lesson') return partName(s.part); var i = c.lessons.map(function (l) { return l.id; }).indexOf(s.id) + 1; return 'Lesson ' + i + ' of ' + c.lessons.length; }
   function tick(state) { var t = D.el('span', state === 'done' ? 'tick' : state === 'half' ? 'halftick' : 'notick', state === 'done' ? '✓' : state === 'half' ? '◐' : ''); t.setAttribute('aria-label', state === 'done' ? 'done' : state === 'half' ? 'started, not finished' : 'not done'); return t; }
-  function stepRow(c, s, i, isNext) {
+  function stepRow(c, s, i, isNext, kind) {
     var li = D.el('li', 'step ' + D.stepState(c.id, s) + (isNext ? ' next' : '')), a = D.el('a'); a.href = D.stepHash(c.id, s);
     a.appendChild(tick(D.stepState(c.id, s))); a.appendChild(D.el('span', 'no', String(i)));
-    a.appendChild(D.lessonTitle({ title: s.title, te: s.part === 'lesson' ? s.te : '' })); if (isNext) a.appendChild(D.el('span', 'nexttag', 'next'));
+    var lt = D.lessonTitle({ title: s.title, te: s.part === 'lesson' ? s.te : '' }); if (kind && s.part !== 'lesson') lt.insertBefore(D.el('span', 'kindtag', partName(s.part)), lt.firstChild); a.appendChild(lt); if (isNext) a.appendChild(D.el('span', 'nexttag', 'next'));
     if (s.m) a.appendChild(D.el('span', 'min', s.m + ' min')); li.appendChild(a); return li;
   }
   function startLevel(b) { D.update('set', {}, function (o) { o.startBand = b; }); applyLook(); }
@@ -40,15 +40,16 @@
     host.appendChild(D.el('h1', null, 'What to do next'));
     if (nx) {
       var card = D.el('div', 'continue'), left = D.el('div'), go = D.el('a', 'btn primary big', Object.keys(D.get('prog', {}).done || {}).length ? 'Continue' : 'Start'); go.href = D.stepHash(nx.c.id, nx.st);
-      left.appendChild(D.el('div', 'tag', nx.c.band + ' ' + D.unitName(nx.c) + ', ' + nx.c.title)); left.appendChild(D.el('b', 'ctitle', nx.st.title)); left.appendChild(D.el('div', 'muted', stepKind(nx.st, nx.c) + (nx.st.m ? ' · about ' + nx.st.m + ' minutes' : '')));
+      left.appendChild(D.el('div', 'tag', nx.c.band + ' ' + D.unitName(nx.c) + ', ' + nx.c.title)); left.appendChild(D.el('b', 'ctitle', (nx.st.part === 'lesson' ? '' : partName(nx.st.part) + ': ') + nx.st.title)); left.appendChild(D.el('div', 'muted', stepKind(nx.st, nx.c) + (nx.st.m ? ' · about ' + nx.st.m + ' minutes' : '')));
       card.appendChild(left); card.appendChild(go); host.appendChild(card);
       var last = D.get('prog', {}).last, m = last && /^#\/ch\/([^\/]+)\/([^\/]+)\/(.+)$/.exec(last);
       if (m && last !== D.stepHash(nx.c.id, nx.st)) { var lc = D.courseChapter(m[1]), ls = lc && D.steps(lc.id).filter(function (s) { return s.part === m[2] && s.id === decodeURIComponent(m[3]); })[0]; if (ls && D.stepState(lc.id, ls) !== 'done') { var lp = D.el('p', 'small muted', 'You were last looking at: '), la = D.el('a', null, ls.title + ' (' + lc.band + ' ' + D.unitName(lc) + ')'); la.href = last; lp.appendChild(la); host.appendChild(lp); } }
       var t = tally(nx.c), un = D.units(nx.c.band).filter(function (c) { return !c.optional; }), ud = un.filter(function (c) { var y = tally(c); return y.t && y.d === y.t; }).length, ln = 0, ld = 0;
       un.forEach(function (c) { c.lessons.forEach(function (l) { ln++; if (D.isDone(c.id, 'lesson', l.id)) ld++; }); });
       host.appendChild(D.el('h2', null, D.unitName(nx.c) + ' of ' + un.length + ': ' + nx.c.title));
-      host.appendChild(D.el('p', 'muted', t.d + ' of ' + t.t + ' steps done. The whole unit takes ' + D.hours(t.m) + '.')); host.appendChild(bar(t.d, t.t));
-      var ol = D.el('ol', 'steps'), n = 0, all = D.steps(nx.c.id); all.forEach(function (s, i) { if (D.stepState(nx.c.id, s) !== 'done' && n < 6) { n++; ol.appendChild(stepRow(nx.c, s, i + 1, s.id === nx.st.id && s.part === nx.st.part)); } }); host.appendChild(ol);
+      var halfs = D.steps(nx.c.id).filter(function (s) { return D.stepState(nx.c.id, s) === 'half'; }); if (halfs.length) { var hp = D.el('p', null, 'Started, not finished: '); halfs.slice(0, 3).forEach(function (s, i) { if (i) hp.appendChild(document.createTextNode(', ')); var a = D.el('a', null, s.title); a.href = D.stepHash(nx.c.id, s); hp.appendChild(a); }); host.appendChild(hp); }
+      host.appendChild(D.el('p', 'muted', t.d + ' of ' + t.t + ' steps done' + (halfs.length ? ', ' + halfs.length + ' started' : '') + '. The whole unit takes ' + D.hours(t.m) + '.')); host.appendChild(bar(t.d, t.t));
+      var ol = D.el('ol', 'steps'), n = 0, all = D.steps(nx.c.id); all.forEach(function (s, i) { if (D.stepState(nx.c.id, s) !== 'done' && n < 6) { n++; ol.appendChild(stepRow(nx.c, s, i + 1, s.id === nx.st.id && s.part === nx.st.part, true)); } }); host.appendChild(ol);
       var more = D.el('div', 'row'), ua = D.el('a', 'btn', 'See all ' + t.t + ' steps of this unit'); ua.href = '#/ch/' + nx.c.id; more.appendChild(ua); var la2 = D.el('a', 'btn ghost', 'Choose another lesson'); la2.href = '#/lessons/' + nx.c.band; more.appendChild(la2); host.appendChild(more);
       host.appendChild(D.el('p', 'small muted', 'Level ' + D.levelName(nx.c.band) + ': ' + ld + ' of ' + ln + ' lessons done.'));
     } else host.appendChild(D.el('p', 'lead', 'You have done every step of the course. Pick any lesson to go back to.'));

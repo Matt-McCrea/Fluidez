@@ -1,0 +1,498 @@
+dlg-presentarse [s0] 
+  You have read it once with the English beside it. Read it again here without the English, out loud if you can. Every line should now make sense on its own.<br><br><b>Sam:</b> <i>Hola, buenos días.</i><br><b>Laura:</b> <i>Buenos días.</i><br><b>Sam:</b> <i>¿Tienes el azúcar, por favor?</i><br><b>Laura:</b> <i>Sí, aquí tienes.</i><br><b>Sam:</b> <i>Gracias. Soy Sam. ¿Cómo te llamas?</i><br><b>Laura:</b> <i>Me llamo Laura. Mucho gusto.</i><br><b>Sam:</b> <i>Mucho gusto. ¿De dónde eres?</i><br><b>Laura:</b> <i>Soy de aquí, de Bogotá. ¿Y tú?</i><br><b>Sam:</b> <i>Soy de Canadá. Quiero aprender español.</i><br><b>Laura:</b> <i>¡Qué bien! ¿Tienes WhatsApp?</i><br><b>Sam:</b> <i>Sí, claro.</i><br><b>Laura:</b> <i>Perfecto. Yo quiero practicar inglés.</i>
+
+dlg-presentarse [s1] 
+  <ul><li><i>Hola, buenos días.</i> Opens the conversation. <i>Buenos días</i> works until about midday; <i>hola</i> works at any hour.</li><li><i>¿Tienes el azúcar, por favor?</i> Asks for something. <i>¿Tienes…?</i> plus the thing works for almost anything you need.</li><li><i>Sí, aquí tienes.</i> Hands it over: here you go.</li><li><i>Soy Sam.</i> Gives your name. <i>Me llamo Sam</i> does the same job, and both are always right.</li><li><i>¿Cómo te llamas?</i> Asks the other person for their name.</li><li><i>Mucho gusto.</i> Nice to meet you. Men and women say it the same way.</li><li><i>¿De dónde eres?</i> Asks where someone is from.</li><li><i>Soy de aquí, de Bogotá.</i> Says where you are from: <i>soy de</i> plus a city or a country.</li><li><i>¿Y tú?</i> Sends the same question back. Two words, and you will use them every day.</li><li><i>Quiero aprender español.</i> Says what you want: <i>quiero</i> plus a thing (<i>quiero un café</i>) or plus an action (<i>quiero aprender</i>).</li><li><i>¿Tienes WhatsApp?</i> The same <i>¿tienes…?</i> again, this time for a number.</li><li><i>¡Qué bien!</i>, <i>Sí, claro.</i>, <i>Perfecto.</i> Small reactions that keep a conversation warm: great, of course, perfect.</li><li><i>Yo quiero practicar inglés.</i> Laura says <i>yo</i> because she is setting herself against Sam: he wants Spanish, she wants English. With nothing to contrast, Spanish leaves <i>yo</i> out.</li></ul>
+
+dlg-presentarse [s2] 
+  Now your own three lines. Write them down with your own name and your own city or country, then say them out loud until they come without looking.<br><br><i>Hola, soy ___.</i><br><i>Soy de ___.</i><br><i>Quiero aprender español. ¿Y tú?</i><br><br>That is a complete introduction. Anyone you say it to will answer with the same chunks, and you now know all of them.
+
+gr-cognados-a1 [p0] 
+  The rule gives you the word, not its gender. Words ending in <i>-ción</i> and <i>-dad</i> are feminine: <i>la nación</i>, <i>la ciudad</i>. Learn the <i>la</i> with them.
+
+fn-responder-saludo-a2 [summary] 
+  Every "how are you" in Spanish comes straight back to you:<br><i>¿Qué tal?<br>Bien, ¿y tú?</i><br>The answer has a fixed shape (how you are, <i>gracias</i>, and the question returned), so you can give it without thinking and still sound natural.
+
+fn-responder-saludo-a2 [s0] 
+  <i>¿Qué tal?</i>: How are you?<br><i>¿Cómo estás?</i>: How are you?<br><i>Bien, ¿y tú?</i>: Fine, and you?<br><i>Muy bien, gracias, ¿y tú?</i>: Very well, thanks, and you?<br><i>Regular, la verdad.</i>: So-so, to be honest.<br>Any of the answers works with any of the questions. <i>Bien</i> on its own is enough as an answer; then send the question back.
+
+fn-responder-saludo-a2 [s1] 
+  The answer is not finished until you return the question: <i>¿y tú?</i> is expected, not extra politeness. Leaving it off can read as uninterested.
+
+fn-responder-saludo-a2 [s2] AST
+  <i>Usted</i> is the polite "you", used with strangers, older people and anyone you are being formal with. It takes the same verb form as <i>él/ella</i>, which is why the question is <i>¿Cómo está usted?</i> and not <i>*¿Cómo estás usted?</i> Answer in kind, and bounce it back the same way: <i>¿Cómo está usted?<br>Muy bien. Y usted, ¿cómo está?</i><br>How are you?<br>Very well. And you, how are you? (You meet <i>usted</i> properly in a later unit; for now, match whichever one they use on you.)
+
+fn-responder-saludo-a2 [p0] 
+  Skipping <i>¿y tú?</i> can read as uninterested: the question is a two-way ritual, not really information-seeking.
+
+nt-origen-a1 [s0] 
+  <i>Es cubano</i>: he is Cuban. The nationality behaves like any other describing word, so it changes with the person: <i>es cubana</i> (she is Cuban), <i>son cubanos</i> (they are Cuban). And it is written in lower case, unlike English.
+
+nt-origen-a1 [s1] 
+  <i>Soy de Cali</i>: I'm from Cali. This names the place directly, and it always works, city or country, including every place whose adjective you do not know. <i>Es de Cali</i> is as good as <i>es caleño</i>, and easier.
+
+nt-origen-a1 [s2] 
+  <i>¿De dónde eres?</i>: where are you from? It is the standard question, and the answer is either of the two shapes above. <i>Dónde</i> carries an accent whenever it is doing the asking.
+
+nt-origen-a1 [p0] AST
+  Nationality adjectives are NOT capitalized in Spanish, unlike English: <i>es cubano</i>, not <i>*es Cubano</i>.
+
+nt-origen-a1 [p1] 
+  A nationality adjective must agree in gender with the person: <i>es cubana</i> for a woman. Those in <i>-ense</i> have one form for both: <i>canadiense</i>.
+
+nt-origen-a1 [p2] 
+  <i>Ser de</i> + place always works, even where no adjective exists, so reach for it whenever you are unsure.
+
+fn-identificar-a1 [s2] 
+  When someone names you, you confirm with the pronoun after the verb:<br><i>¿María Sánchez?<br>Sí, soy yo.</i><br>Not <i>Yo soy</i> alone: that sounds like you are about to add something.
+
+fn-identificar-a1 [p1] 
+  Confirming identity is <i>soy yo</i>, with the pronoun last: <i>yo soy</i> on its own sounds unfinished.
+
+fn-agradecer-a1 [s0] 
+  <i>Gracias</i> on its own is complete and always enough. <i>Muchas gracias</i> (thank you very much) raises it; <i>muchísimas gracias</i> (thank you so much) raises it again. You cannot say <i>muy gracias</i>: the word that intensifies a noun here is <i>mucho</i>, not <i>muy</i>.
+
+fn-agradecer-a1 [s1] 
+  Add <i>por</i> plus the thing: <i>gracias por la ayuda</i>, <i>gracias por todo</i>. With a verb, <i>por</i> takes the infinitive: <i>gracias por venir</i>, not <i>por vienes</i>.
+
+fn-agradecer-a1 [s2] 
+  <i>De nada</i> is the neutral default and never wrong. <i>Nada, nada</i> waves it off between friends. <i>No hay de qué</i> is a shade more formal. In Colombia <i>con gusto</i> is the everyday reply. You will also hear <i>a ti</i> or <i>a usted</i> ("no, thank <i>you</i>"), when the thanks should really run the other way.
+
+fn-establecer-comunicacion-a1 [s0] 
+  Say the name (<i>¡María!</i>) or a bare attention-getter (<i>¡Eh!</i>, <i>Perdón</i>, <i>Por favor</i>) to open a channel before your actual message. Eye contact and a small wave do the same job with no words at all.
+
+task-presentarse [s2] 
+  Go back to <i>Hola, soy…</i> from day one. Most of the moves this task asks for are in that conversation, and rereading it is not cheating.
+
+gr-interrogativos-a1 [s0] 
+  Each one replaces an English question word, and the translation is almost always the obvious one:<ul><li><b>qué</b>: <i>what</i>. <i>¿Qué es esto?</i> "What is this?"</li><li><b>quién</b>: <i>who</i>. <i>¿Quién es esa chica?</i> "Who is that girl?"</li><li><b>dónde</b>: <i>where</i>. <i>¿Dónde vives?</i> "Where do you live?"</li><li><b>cuánto</b>: <i>how much</i>, or <i>how many</i> in the plural. <i>¿Cuánto cuesta?</i> "How much does it cost?"</li><li><b>cómo</b>: <i>how</i>. <i>¿Cómo te llamas?</i> literally "How do you call yourself?" (what Spanish uses for "What is your name?")</li></ul>The last one is the only one that does not line up: asking someone's name uses <i>cómo</i>, not <i>qué</i>.
+
+gr-interrogativos-a1 [s1] 
+  <b>Qué</b> never changes its ending, and asks about things or actions: <i>¿Qué es esto?</i>, <i>¿Qué estudias?</i>. <b>Quién</b> asks about people and has just one other form, the plural <i>quiénes</i>, never a feminine one: <i>¿Quién es esa chica?</i> (Who is that girl?), <i>¿Quiénes son ellos?</i> (Who are they?)
+
+gr-interrogativos-a1 [s3] 
+  These never change form. <b>Dónde</b> asks about place (<i>¿Dónde vives?</i>), <b>cómo</b> about manner (<i>¿Cómo te llamas?</i>). They open direct questions, and they keep their accent inside a statement too: <i>No sé dónde vive.</i> (I don't know where he lives.)
+
+gr-interrogativos-a1 [p0] AST
+  Interrogatives always carry the written accent, even inside a longer sentence: <i>No sé dónde vive</i>, not <i>*donde</i>. This is what separates <i>qué</i> from the relative <i>que</i>, <i>quién</i> from <i>quien</i>, and the question word <i>cómo</i> from the conjunction <i>como</i> (<i>Como no vino, me fui</i>, "since").
+
+gr-interrogativos-a1 [p1] AST
+  <i>Cuánto</i> is not one fixed word: it agrees with the noun that follows it, so a beginner who defaults to <i>cuánto</i> for everything produces <i>*cuánto hermanas</i> instead of <i>cuántas hermanas</i>.
+
+gr-interrogativos-a1 [p2] AST
+  <i>Quién</i> only ever varies in number (<i>quién/quiénes</i>): there is no feminine form <i>*quiéna</i>.
+
+dc-entonacion-a1 [s0] 
+  A plain statement ends on a <b>falling</b> pitch (↓): <i>Es alemán ↓.</i> The voice drops on the last syllable, the same way it does in English.
+
+dc-entonacion-a1 [s1] 
+  In most accents, Bogotá's included, a question that can be answered <i>sí/no</i> ends <b>rising</b> (↑), whatever the register: <i>¿Tienes hambre ↑?</i> between friends, <i>¿Es usted el nuevo director ↑?</i> with a stranger. Without that rise, the first one can be heard as a statement, not a question.
+
+dc-entonacion-a1 [s2] 
+  A question that already carries <b>qué, dónde, cómo, cuándo</b> etc. does not need the rise, it falls again (↓): <i>¿Qué hora es ↓?</i> Adding a rise here is not wrong, but it signals extra interest or surprise, not plain information-seeking.
+
+dc-entonacion-a1 [p1] 
+  Rising a <b>question-word</b> question (<i>¿dónde vives ↑?</i>) does not make it wrong, but it adds a layer of surprise or particular interest that a flat information request (<i>¿dónde vives ↓?</i>) does not have.
+
+gr-pronombre-sujeto-a1 [s0] 
+  <i>yo, tú, él/ella/usted, nosotros/nosotras, ellos/ellas/ustedes</i>. <i>Yo, tú, usted</i> and <i>ustedes</i> are the same for men and women; the others change. <i>Tú</i> is informal and <i>usted</i> polite, while <i>ustedes</i> is the plural of both.
+
+gr-pronombre-sujeto-a1 [s1] 
+  This is the single most useful thing to know about <i>usted</i>, and it is why it is listed beside <i>él/ella</i> above rather than beside <i>tú</i>. <i>Usted</i> is the polite word for one person you are speaking TO, but the verb after it is conjugated exactly as if you were talking ABOUT someone: <i>usted trabaja</i> (you work), <i>usted vive</i> (you live), <i>usted es</i> (you are), the same forms as <i>él trabaja</i> (he works), <i>él vive</i>, <i>él es</i>. The plural <i>ustedes</i> works the same way, borrowing the <i>ellos</i> forms: <i>ustedes trabajan</i>.<br>So learning one set of endings gets you two things at once: talking about a third person, and addressing someone politely. Nothing new to memorise: you just have to remember which one you mean.
+
+gr-pronombre-sujeto-a1 [s2] 
+  Because the verb ending already identifies the person (<i>trabajo</i> can only be "I work"), the subject pronoun is usually left out: <i>Trabajo en un hospital</i>, while <i>Yo trabajo en un hospital</i> is correct but puts weight on <i>yo</i>.
+
+gr-pronombre-sujeto-a1 [s3] 
+  The pronoun reappears to contrast one person with another: <i>Yo prefiero café, ella prefiere té.</i> It also clears up who is meant (<i>él</i>, <i>ella</i> or <i>usted</i>). With neither reason, adding it sounds like unnecessary emphasis, the classic "foreign accent" of over-translating English.
+
+gr-pronombre-sujeto-a1 [p1] 
+  Impersonal expressions (<i>llueve</i>: it's raining, <i>hay</i>: there is/are, <i>es tarde</i>: it's late) have no subject pronoun to add, unlike English's empty "it."
+
+gr-pronombre-sujeto-a1 [p2] AST
+  Because <i>usted</i> means "you", the tú ending is the natural slip: <i>*usted trabajas</i>. It is <i>usted trabaja</i>.
+
+fn-pedir-informacion-a1 [s1] 
+  Every one of these carries a written accent when it asks a question: <i>qué, dónde, cuántos, por qué</i>. Drop the accent and it stops being a question word.
+
+fn-pedir-informacion-a1 [s2] 
+  <i>¿... o ...?</i> asks someone to pick: <i>¿Té o café?</i> needs no verb at all.
+
+fn-pedir-informacion-a1 [p0] 
+  Question words carry a written accent (<i>qué, dónde, cuántos, por qué</i>); without it they mean something else or nothing (<i>porque</i> = because, not a question).
+
+fn-pedir-informacion-a1 [p1] 
+  <i>¿Cuántos años tienes?</i> uses <i>tener</i>, not <i>ser</i>: age is something you HAVE in Spanish, not something you ARE.
+
+fn-pedir-informacion-a1 [p2] 
+  The ¿...o...? question needs no verb: <i>¿Té o café?</i> is complete. <i>¿Quieres té o café?</i> is just as good, but there is no need to say <i>quieres</i> twice.
+
+fn-no-entiendo-a1 [s0] 
+  The core phrase is <i>No entiendo</i>: I don't understand. Three ways to use it:<ul><li><b>No entiendo.</b> I don't understand.</li><li><b>Perdón, no entiendo.</b> Sorry, I don't understand. With <i>perdón</i> in front it sounds friendly rather than blunt.</li><li><b>No entiendo la última palabra.</b> I don't understand the last word. Say which part you missed and people repeat just that.</li></ul>And a quick <i>¿Cómo?</i> with a rising voice is the everyday way to say "sorry, what?" when you simply did not catch it.
+
+fn-no-entiendo-a1 [s1] 
+  Each request comes in a version for a friend and a version for a stranger:<ul><li><i>Más despacio, por favor.</i> Slower, please. This one works with anyone.</li><li><i>¿Me repites?</i> Can you say that again? To a friend, someone you call <i>tú</i>.</li><li><i>¿Puede repetir, por favor?</i> Can you repeat that, please? To a stranger, someone you call <i>usted</i>.</li><li><i>¿Podría hablar más despacio?</i> Could you speak more slowly? The politest of all.</li></ul>You do not need to know yet why <i>podría</i> ends in <i>-ía</i>. Learn it as a polite package; the tense behind it has its own lesson much later.
+
+fn-no-entiendo-a1 [s2] 
+  <i>¿Cómo se dice "receipt" en español?</i> asks for the Spanish word. <i>¿Qué significa "chévere"?</i> asks what a Spanish word means. When you need to write it down, ask <i>¿Cómo se escribe?</i>, how do you spell it? In Colombia you will hear <i>chévere</i> all the time: it means great, really good.
+
+fn-no-entiendo-a1 [s3] 
+  <i>¿Habla inglés?</i> (Do you speak English?) is not a defeat; in any city with visitors it is a normal question. But try one round in Spanish first: <i>Perdón, no entiendo. ¿Más despacio, por favor?</i> Most people slow down and choose simpler words the moment you ask, and that slower Spanish is exactly the Spanish you can learn from.
+
+fn-no-entiendo-a1 [p0] 
+  <i>¿Qué?</i> on its own can sound abrupt to a stranger. <i>¿Cómo?</i> or <i>Perdón, ¿cómo?</i> is the polite way to say "sorry, what?"
+
+fn-no-entiendo-a1 [p1] 
+  <i>No entiendo</i> and <i>no sé</i> are different. <i>No sé</i> means you understood the question and do not know the answer; mixing them up makes people repeat a question you understood perfectly well.
+
+fn-no-entiendo-a1 [p2] 
+  <i>¿Cómo se dice…?</i> asks for the Spanish word; <i>¿Qué significa…?</i> asks what a Spanish word means. Swap them and <i>¿Qué significa "receipt"?</i> asks a Spanish speaker to explain an English word to you.
+
+gr-presente-yo-irregular-a1 [s1] 
+  These everyday verbs have a <b>g</b> in the <i>yo</i> form:<ul><li><i>hacer</i>: <b>hago</b> (I do, I make)</li><li><i>poner</i>: <b>pongo</b> (I put)</li><li><i>salir</i>: <b>salgo</b> (I go out)</li><li><i>traer</i>: <b>traigo</b> (I bring)</li><li><i>tener</i>: <b>tengo</b>; <i>venir</i>: <b>vengo</b>; <i>decir</i>: <b>digo</b></li></ul>The last three also change their vowel in some other persons, and you can learn those forms as they come: <i>tienes, tiene, tienen</i>; <i>vienes, viene, vienen</i>; <i>dices, dice, dicen</i>. Their <i>nosotros</i> forms stay plain: <i>tenemos, venimos, decimos</i>.
+
+gr-presente-yo-irregular-a1 [s2] 
+  Most verbs ending in a vowel plus <i>-cer</i> (not <i>hacer</i>) add a <b>z</b>: <i>conocer</i> gives <b>conozco</b> (I know a person or a place) and <i>parecer</i> gives <b>parezco</b>. Four short verbs end in <b>-oy</b>: <b>soy, estoy, voy, doy</b>. <i>Saber</i> gives <b>sé</b> (I know a fact), with an accent that keeps it apart from the <i>se</i> of <i>se llama</i>. And <i>ver</i> gives <b>veo</b>, which keeps its <i>e</i>.
+
+gr-presente-yo-irregular-a1 [s3] 
+  These are the verbs of a routine, so they come up as soon as you describe your day: <i>Salgo de casa a las siete. Hago ejercicio por la mañana. Pongo música en el carro.</i> When someone asks <i>¿Qué haces los sábados?</i>, the answer starts with <i>hago</i>, not <i>haces</i>: the question is about <i>tú</i>, the answer about <i>yo</i>.
+
+gr-presente-yo-irregular-a1 [p0] AST
+  <i>*Teno</i>, <i>*hazo</i> and <i>*salo</i> are what the regular pattern predicts, and for these verbs the regular pattern is wrong. It is <i>tengo, hago, salgo</i>.
+
+gr-presente-yo-irregular-a1 [p1] AST
+  The g belongs to the <i>yo</i> form only. <i>*Salges</i> and <i>*pongen</i> carry it into other persons; the right forms are <i>sales</i> and <i>ponen</i>.
+
+gr-presente-yo-irregular-a1 [p2] 
+  <i>Sé</i> (I know) needs its accent. Without it, <i>se</i> is a different word: the one in <i>se llama</i>.
+
+gr-numero-sustantivos-a1 [s0] 
+  <i>mesa → mesas</i>, <i>libro → libros</i>, <i>café → cafés</i>. This is the large majority of Spanish nouns.
+
+gr-numero-sustantivos-a1 [s1] AST
+  <i>hotel → hoteles</i>, <i>ciudad → ciudades</i>, <i>reloj → relojes</i>. Adding a bare -s here (<i>*hotels</i>) is the commonest plural slip English speakers make.
+
+gr-numero-sustantivos-a1 [s2] 
+  A word with a written accent on its last syllable before <i>-n</i> or <i>-s</i> takes <i>-es</i> and drops the accent, because the stress no longer falls on the last syllable: <i>autobús → autobuses</i>, <i>inglés → ingleses</i>, <i>francés → franceses</i>.
+
+gr-numero-sustantivos-a1 [p0] AST
+  A noun ending in a consonant takes the full <i>-es</i>, not a bare <i>-s</i>: <i>hoteles</i>, not <i>*hotels</i>. Unstressed endings in <i>-s</i> do not change: <i>el lunes, los lunes</i>.
+
+gr-numero-sustantivos-a1 [p2] 
+  <i>Lápiz → lápices</i>: a final <i>-z</i> becomes <i>-c</i> before adding <i>-es</i>, a spelling rule, not an exception to the pattern.
+
+gr-genero-adjetivo-a1 [s0] 
+  Adjectives ending in <i>-o</i> change to <i>-a</i> for feminine: <i>alto → alta</i>, <i>bonito → bonita</i>.
+
+gr-genero-adjetivo-a1 [s1] 
+  An adjective ending in a consonant is normally the SAME for both genders: <i>feliz</i>, <i>azul</i>, <i>joven</i> (<i>un hombre feliz</i>, <i>una mujer feliz</i>).
+
+gr-genero-adjetivo-a1 [s2] 
+  Gentilicios (nationality/origin adjectives) break the invariable-consonant rule and add <i>-a</i> for feminine even from a consonant: <i>español → española</i>, <i>alemán → alemana</i>, <i>francés → francesa</i>. So do adjectives in <i>-dor</i>: <i>trabajador → trabajadora</i>.
+
+gr-genero-adjetivo-a1 [p0] AST
+  Do not add <i>-a</i> to a regular consonant-ending adjective: <i>*feliza</i>, <i>*azula</i> are wrong.
+
+gr-genero-adjetivo-a1 [p2] AST
+  Nationality adjectives ending in an accented vowel + consonant (<i>alemán, francés</i>) lose the written accent once <i>-a</i> is added: <i>alemana</i>, not <i>*alemána</i>.
+
+nt-cantidad-numerica-a1 [s1] AST
+  Ordinals answer "which one in order": <i>Vivimos en el cuarto piso</i>: We live on the fourth floor. Not <i>*el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>). After the noun it is fine: <i>el piso cuatro</i>.
+
+nt-cantidad-numerica-a1 [p0] AST
+  Do not say <i>*el cuatro piso</i> for "the fourth floor". Use the ordinal, <i>el cuarto piso</i>, or put the number after the noun, <i>el piso cuatro</i>.
+
+gr-adverbios-afirmacion-negacion-a1 [p0] AST
+  Do not agree with a negative statement using <i>también</i>: <i>*yo no también</i> is wrong; the word you want is <i>tampoco</i>.
+
+gr-adverbios-afirmacion-negacion-a1 [p1] 
+  <i>Tampoco</i> already carries the negation. In front of the verb it needs no <i>no</i>: <i>Yo tampoco fumo</i>. After the verb it does: <i>No fumo tampoco</i> (I don't smoke either).
+
+gr-posesivos-forma-a1 [s0] 
+  These change for the number of the thing owned, never for gender: <i>mi libro / mis libros</i>, <i>tu casa / tus casas</i>. <i>Su</i> stays the same whether one person owns it or several: <i>su casa</i> could be his, hers, yours (usted or ustedes), or theirs.
+
+gr-posesivos-forma-a1 [s1] 
+  These mark that the OWNER is "we" (or, in Spain, "you-all"), and they agree fully with the thing owned: <i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i>.
+
+gr-posesivos-forma-a1 [s2] 
+  When context does not make the owner clear, replace <i>su</i> with <i>de él / de ella / de usted / de ellos / de ellas / de ustedes</i>: <i>la casa de ella</i> (her house) instead of <i>su casa</i>, which could be anyone's.
+
+gr-posesivos-forma-a1 [p0] AST
+  <i>Mi/tu/su</i> never change for gender: <i>*mia libro</i> does not exist.
+
+gr-posesivos-forma-a1 [p1] 
+  <i>Su</i> is ambiguous between "his," "her," "your" (usted) and "their": use <i>de él/de ella/de ellos</i> etc. when it matters.
+
+nt-familia-a1 [s0] 
+  One brother and one sister are <i>mis hermanos</i>. A mother and a father are <i>mis padres</i>. Grandparents of both sexes are <i>mis abuelos</i> (my grandparents). The feminine plural is reserved for an all-female group: <i>mis hermanas</i> means sisters only. So <i>tengo tres hermanos</i> tells you the number and nothing about who they are. A Spanish speaker asking for more will say <i>¿chicos o chicas?</i>: boys or girls?
+
+nt-familia-a1 [s1] 
+  Family membership uses <i>tener</i>: <i>tengo dos hermanos</i>, <i>tiene tres hijos</i>. English says "there are four of us"; Spanish says <i>somos cuatro</i>, with <i>ser</i>, and with no word for "of us" at all. Both are worth learning as fixed shapes.
+
+nt-familia-a1 [s2] 
+  For siblings, age is <i>mayor</i> (older) and <i>menor</i> (younger): <i>mi hermana mayor</i> (my older sister). <i>Más grande</i> is mainly about size. <i>Pequeño</i> is common in Spain for a younger sibling (<i>mi hermano pequeño</i>), but <i>menor</i> is the neutral word in Latin America.
+
+nt-familia-a1 [s3] 
+  <i>¿Tienes hermanos?</i> is one of the first things anyone asks. The full answer has three parts and all three are short: how many, what they are, and roughly their age. <i>Sí, dos: una hermana mayor y un hermano pequeño.</i>
+
+nt-familia-a1 [p0] 
+  Tengo 30 años, never <i>soy 30</i>: age is something you HAVE in Spanish.
+
+nt-familia-a1 [p1] 
+  <i>Somos cinco</i> for "there are five of us". Adding a word for "of us" is the commonest slip here.
+
+nt-familia-a1 [p2] 
+  <i>Mis padres</i> is normally my parents, not my fathers. And <i>parientes</i> means relatives, not parents.
+
+nt-existencia-a1 [s0] 
+  <b>hay</b> introduces something for the first time: it is followed by an indefinite (<i>un</i>, <i>dos</i>, <i>mucha</i>) or by a noun with no article (<i>hay pan</i>). <b>está</b> locates something already identified, so it follows <i>el</i>, <i>la</i>, a name or a possessive. New thing → <i>hay</i>. Known thing → <i>está</i>.
+
+nt-existencia-a1 [s1] AST
+  <i>Hay</i> announces existence, and you cannot announce something the listener already knows about. <i>Hay una farmacia</i> ✓. <i>*Hay la farmacia</i> ✗: if the pharmacy is already known, you want <i>La farmacia está en esta calle</i>.
+
+nt-existencia-a1 [s2] 
+  Where the existence belongs to somebody, Spanish uses <b>tener</b>: <i>Mi barrio tiene dos farmacias</i> puts the neighbourhood in the subject, <i>En mi barrio hay dos farmacias</i> just reports the fact.
+
+nt-existencia-a1 [s3] 
+  Presence and absence of an accompanying thing use <b>con</b> / <b>sin</b>, with no verb at all: <i>Sin azúcar, por favor.</i>
+
+nt-existencia-a1 [p0] AST
+  <i>Hay</i> never changes for number: <i>hay una farmacia</i>, <i>hay dos farmacias</i>. Giving it a plural, <i>*han dos farmacias</i>, is an error.
+
+nt-existencia-a1 [p2] AST
+  <i>Hay</i> is impersonal: it has no subject. <i>*Mi barrio hay dos farmacias</i> is wrong; either <i>En mi barrio hay…</i> or <i>Mi barrio tiene…</i>.
+
+gr-presente-irregular-a2 [s0] 
+  The vowel change happens in <b>yo, tú, él and ellos</b>, and never in <b>nosotros</b>. Written out in the usual order those four make a boot shape around the two that stay regular. <i>quiero, quieres, quiere, <b>queremos</b>, quieren.</i>
+
+gr-presente-irregular-a2 [s2] 
+  A second group is regular everywhere except the <b>yo</b> form. Some add a <b>-g-</b>: <i>pongo, salgo, hago, traigo, valgo</i>. Most verbs ending in a vowel + <i>-cer/-cir</i> (not <i>hacer</i> or <i>decir</i>) add <b>-zc-</b>: <i>conozco, parezco, conduzco, traduzco</i>. Everything else in the paradigm is normal: <i>conozco</i> but <i>conoces, conoce, conocemos</i>.
+
+gr-presente-irregular-a2 [p0] AST
+  Never carry the change into <b>nosotros</b>. <i>*Quieremos</i> and <i>*duermimos</i> are the commonest errors here; it is <i>queremos</i> and <i>dormimos</i>.
+
+gr-presente-irregular-a2 [p1] 
+  The change is in the <b>stem vowel</b>, not the ending. The endings stay exactly the ones you already know: <i>-o, -es, -e, -emos, -éis, -en</i>.
+
+gr-infinitivo-usos-a1 [p0] AST
+  Do not translate English "-ing" with a Spanish gerund when it is acting as a noun (subject or object). Spanish uses the infinitive there: <i>Estudiar es importante</i> (studying is important), not <i>*Estudiando es importante</i>.
+
+gr-infinitivo-usos-a1 [p1] 
+  The infinitive after another verb (<i>quiero ir, me gusta estudiar</i>) never conjugates: only the first verb does.
+
+gr-ir-a-infinitivo-a1 [s1] 
+  Only <i>ir</i> changes for the person. The verb after <i>a</i> stays exactly as the dictionary gives it, ending in <i>-ar</i>, <i>-er</i> or <i>-ir</i>: <i>Voy a trabajar. Laura va a trabajar. Mis amigos van a trabajar.</i> To say no, put <i>no</i> in front of <i>ir</i>: <i>No voy a trabajar mañana.</i> And <i>vamos a</i> has a second meaning you will hear every day: <i>¡Vamos a comer!</i> is also "let's eat!"
+
+gr-ir-a-infinitivo-a1 [s2] 
+  A plan usually comes with a time word, at the start or at the end of the sentence: <i>mañana</i> (tomorrow), <i>esta noche</i> (tonight), <i>más tarde</i> (later), <i>el fin de semana</i> (at the weekend, with no word for at). <i>Esta noche vamos a cocinar en casa.</i> <i>Voy a estudiar más tarde.</i> With no time word at all, it often means any minute now: <i>¡Uy, va a llover!</i> Oh no, it is going to rain!
+
+gr-ir-a-infinitivo-a1 [s3] 
+  The question puts <i>qué</i> in front and <i>hacer</i> (to do) at the end: <i>¿Qué vas a hacer el fin de semana?</i> To someone you call <i>usted</i>: <i>¿Qué va a hacer?</i> To a group: <i>¿Qué van a hacer?</i> The answer keeps <i>ir</i> and swaps <i>hacer</i> for your own verb: <i>Voy a descansar.</i>
+
+gr-ir-a-infinitivo-a1 [p0] AST
+  <i>*Voy comer</i> drops the <i>a</i>. English needs the <i>to</i> of going to, and Spanish needs its <i>a</i> just the same: <i>voy a comer</i>.
+
+gr-ir-a-infinitivo-a1 [p1] 
+  <i>Vamos a ir</i> looks like one go too many, but it is correct and very common: it is the plan to go somewhere. <i>Mañana vamos a ir al centro.</i>
+
+gr-ir-a-infinitivo-a1 [p2] 
+  You do not need a new set of endings for the future yet. Spanish has a one-word future too, and you will meet it much later. For plans, everyday Latin American Spanish uses <i>voy a</i> plus a verb, and it is never the wrong choice.
+
+fn-dirigirse-a1 [s0] 
+  <i>Hola, Maite</i>: first name, no title, friends and everyday encounters.
+
+fn-dirigirse-a1 [s1] 
+  <i>Señor López</i>, <i>Señora García</i>: title plus surname, for strangers, officials, anyone older you don't know. With a first name, the respectful title is <i>don</i> or <i>doña</i>: <i>don Antonio</i>.
+
+fn-dirigirse-a1 [s2] 
+  <i>Buenos días / buenas tardes / buenas noches</i> works at any register and is the safest default when you are unsure.
+
+fn-dirigirse-a1 [p0] 
+  <i>Señor/Señora</i> goes with the surname: <i>señor López</i>. With a first name the standard title is <i>don</i> or <i>doña</i>, though you will hear <i>señor Antonio</i> in Colombia.
+
+fn-dirigirse-a1 [p1] 
+  In time-of-day greetings, <i>bueno</i> agrees with the noun after it: <i>buenos días</i> but <i>buenas tardes/noches</i>.
+
+gr-imperfecto-estados-a1 [s0] 
+  A story has two layers. The events are what happened, one after another: <i>Llegué a las ocho. Pedí un café.</i> You know that past already. The background is what things were like while it happened: <i>Era tarde. Había mucha gente.</i> Spanish keeps a separate past for the background, and its four most useful pieces are in this lesson. You do not need the rest of that tense yet.
+
+gr-imperfecto-estados-a1 [s1] 
+  <ul><li><b>era</b>: it was, he or she was (from <i>ser</i>). <i>Era tarde.</i> <i>Era muy simpática.</i></li><li><b>estaba</b>: it was, he or she was (from <i>estar</i>). <i>El banco estaba cerrado.</i> <i>Estaba cansado.</i></li><li><b>tenía</b>: I had, he or she had (from <i>tener</i>). <i>Tenía hambre.</i> <i>Tenía veinte años.</i></li><li><b>había</b>: there was, there were (from <i>hay</i>). <i>Había mucha gente.</i> <i>No había taxis.</i></li></ul>The same form serves <i>yo</i> and <i>él</i> or <i>ella</i>, so <i>estaba cansado</i> is I was tired or he was tired; the story makes it clear which.
+
+gr-imperfecto-estados-a1 [s2] 
+  <i>Hay</i> is the same for one thing or for many, and so is <i>había</i>: <i>Había un perro en la puerta. Había tres perros en la puerta.</i> The weather in the past uses <i>hacía</i>: <i>hacía frío</i> (it was cold), <i>hacía calor</i> (it was hot), <i>hacía sol</i> (it was sunny).
+
+gr-imperfecto-estados-a1 [s3] 
+  Start with the background, then tell what happened: <i>Era sábado y hacía calor. Fuimos a la playa.</i> Or put the background in the middle, to explain: <i>Llegué tarde al trabajo porque había mucho tráfico.</i> The events move the story forward; the background stops it for a moment so the listener can see the scene.
+
+gr-imperfecto-estados-a1 [p0] 
+  <i>Había</i> on its own is "there was" or "there were". For "I had" something, use <i>tenía</i>: <i>Tenía un perro.</i>
+
+gr-imperfecto-estados-a1 [p1] 
+  <i>Hacía frío</i> is the weather: it was cold. <i>Tenía frío</i> is you: I was cold. English says "was" for both, Spanish does not.
+
+gr-imperfecto-estados-a1 [p2] 
+  <i>Estaba</i> and <i>era</i> split like <i>está</i> and <i>es</i> in the present: <i>la tienda estaba cerrada</i> is a state at that moment, <i>la tienda era pequeña</i> is what it was like.
+
+nt-existencia-inexistencia-a2 [s0] 
+  <i>No hay ningún/ninguna</i> + noun states flatly that nothing of that kind exists: <i>No hay ninguna farmacia en esta calle.</i> <i>Ningún/ninguna</i> stays SINGULAR even where English expects a plural ("there aren't any pharmacies").
+
+nt-existencia-inexistencia-a2 [p0] 
+  <i>Ningún/ninguna</i> stays singular even when denying something you would count in the plural in English. The plural survives only with words used in the plural: <i>ningunas ganas</i>.
+
+nt-existencia-inexistencia-a2 [p1] 
+  Like <i>nunca</i>, these negatives need <i>no</i> before the verb when they themselves come after it: <i>No hay nada</i>, but <i>Nada hay</i> (rare, literary) needs no extra <i>no</i>.
+
+task-a2-ayer [s1] 
+  <i>Primero, luego, después, más tarde, al final</i>. Without them a sequence reads as a list; with them it reads as a story. At least four of your sentences should start with one.
+
+gr-verbos-predicativos-tipos-a2 [s0] 
+  One thing: <i>Me gusta el café</i>: I like coffee. More than one: <i>Me gustan los libros</i>: I like books. And to ask: <i>¿Qué te gusta?</i>: what do you like? Those three sentences carry the whole pattern, and swapping the noun is all it takes to use it.
+
+gr-verbos-predicativos-tipos-a2 [s1] 
+  The word in front says who: <i>me gusta</i> (I like), <i>te gusta</i> (you like), <i>le gusta</i> (he/she likes), <i>nos gusta</i> (we like). The verb itself does not move: <i>A mi hermano le gusta el fútbol</i>. The same shape carries <i>encantar</i> (to love) and <i>doler</i> (to hurt): <i>me encanta</i>, <i>me duele</i>.
+
+gr-verbos-predicativos-tipos-a2 [s2] 
+  The reason, worth having once the shapes are in place: in Spanish the THING is the subject. <i>Me encanta el chocolate</i> is nearer "chocolate delights me" than "I love chocolate". That is why the verb agrees with the chocolate rather than with me, and why <i>Me encantan los chocolates</i> goes plural when the chocolates do.
+
+gr-verbos-predicativos-tipos-a2 [p0] AST
+  Never force <i>encantar/doler</i>-type verbs into an English subject-verb-object shape: <i>*Yo encanto el chocolate</i> is wrong.
+
+gr-pronombres-me-te-nos-a1 [s0] 
+  The <i>me</i> of <i>me llamo</i> and <i>me gusta</i> is the same little word you use for "me" with any verb. It has two partners:<ul><li><b>me</b>: me, to me, for me</li><li><b>te</b>: you, to you, for you (someone you call <i>tú</i>)</li><li><b>nos</b>: us, to us, for us</li></ul>Spanish uses one word where English needs "me" or "to me": <i>Ana me ayuda</i> is Ana helps me; <i>Ana me escribe</i> is Ana writes to me.
+
+gr-pronombres-me-te-nos-a1 [s1] 
+  English puts "me" after the verb: she calls me. Spanish puts it in front: <i>Ella me llama.</i><ul><li><i>Te llamo mañana.</i> I will call you tomorrow.</li><li><i>¿Me ayudas?</i> Will you help me?</li><li><i>Nos invitan a cenar.</i> They are inviting us to dinner.</li></ul>With <i>no</i>, the order is <i>no</i>, then the little word, then the verb: <i>No te entiendo.</i> <i>No me gusta.</i>
+
+gr-pronombres-me-te-nos-a1 [s2] 
+  A question with <i>me</i> is the friendly way to ask for something: <i>¿Me pasas la sal?</i> (Can you pass me the salt?), <i>¿Me prestas tu lápiz?</i> (Can you lend me your pencil?), <i>¿Me ayudas con esto?</i> In a shop in Colombia you will hear <i>¿Me regala un tinto?</i>, literally "will you give me a coffee as a present". It is simply how people ask to buy one, and they pay for it.
+
+gr-pronombres-me-te-nos-a1 [s3] 
+  Because the little word comes first, listen for it: it tells you who receives the action before you hear the verb. <i>Te llamo</i> is I call you; <i>me llamas</i> is you call me. The verb ending says who acts; <i>me, te</i> and <i>nos</i> say who it happens to. <i>Nos vemos</i>, the everyday goodbye, is literally "we see each other".
+
+gr-pronombres-me-te-nos-a1 [p0] AST
+  <i>*Llamo te</i> follows English word order. The little word goes before the verb: <i>te llamo</i>.
+
+gr-pronombres-me-te-nos-a1 [p1] AST
+  With <i>no</i>, nothing comes between the little word and the verb: <i>no te entiendo</i>, never <i>*te no entiendo</i>.
+
+gr-pronombres-me-te-nos-a1 [p2] 
+  <i>Te</i> is only for someone you call <i>tú</i>. Someone you call <i>usted</i> takes another word, which comes with <i>lo, la</i> and <i>le</i> in a later lesson. For now, with a stranger, ask with a whole phrase: <i>¿Me puede ayudar?</i>
+
+gr-articulo-definido-a1 [s0] AST
+  The definite article opens its noun phrase and cannot share that position with a possessive or demonstrative: <i>*el mi hermana</i>, <i>*la este libro</i> are both impossible. Spanish uses either the article or the possessive/demonstrative, never both.
+
+gr-articulo-definido-a1 [s1] AST
+  <i>a + el → al</i>, <i>de + el → del</i>, and it is not optional: <i>Voy al banco</i> (I'm going to the bank), <i>Vengo del trabajo</i> (I'm coming from work). This does not apply when "El" is part of a proper name: <i>Voy a El Salvador</i>, not <i>*Voy al Salvador</i>.
+
+gr-articulo-definido-a1 [s2] AST
+  Where English uses a bare noun, Spanish keeps the article: <i>Me gusta LA paella</i>, not <i>*Me gusta paella</i>. Dropping the article here is a very visible learner error.
+
+gr-articulo-definido-a1 [p1] 
+  <i>a + el</i> and <i>de + el</i> ALWAYS contract to <i>al/del</i>, except when "El" opens a proper name like El Salvador or El Cairo.
+
+gr-articulo-definido-a1 [p2] AST
+  Do not drop the article before a noun after <i>gustar</i>-type verbs just because English would: <i>me gusta el chocolate</i>, not <i>*me gusta chocolate</i>.
+
+dc-conectores-a1 [p0] AST
+  <i>También</i> pairs with something positive; its negative twin is <i>tampoco</i>, not <i>*no también</i>.
+
+gr-demostrativos-distribucion-a1 [s0] AST
+  Spanish word order does not let the demonstrative float: <i>este libro</i>, never <i>*libro este</i>. (With an article, <i>el libro este</i> exists as a spoken, often dismissive aside, not the default.)
+
+gr-demostrativos-distribucion-a1 [s1] AST
+  A demonstrative already picks the noun out, so an article in front of it is redundant and wrong: <i>este libro</i>, never <i>*el este libro</i>. English speakers do not make this mistake, but learners coming from a language with double-marking sometimes do.
+
+gr-demostrativos-distribucion-a1 [p0] AST
+  A demonstrative and an article never stack on the same noun: <i>*el este libro</i> is wrong, just <i>este libro</i>.
+
+gr-demostrativos-distribucion-a1 [p1] 
+  Neutral spoken and written Spanish places the demonstrative before the noun; putting it after (<i>el libro este</i>) is a colloquial, slightly dismissive aside, not the default word order.
+
+nt-evaluacion-general-a1 [s0] 
+  They describe a noun and agree in gender and number: <i>un buen libro</i> (note the shortened <i>buen</i> before a masculine singular noun), <i>una película mala</i>.
+
+nt-evaluacion-general-a1 [s1] 
+  Invariable, they describe how you feel or how something is done: <i>Estoy bien</i>, <i>Canta muy bien</i>. They never agree with anything, because they are not describing a noun.
+
+nt-evaluacion-general-a1 [s2] 
+  <i>Estoy bien</i> means "I'm well." <i>Estoy bueno</i>, said of oneself, colloquially means something closer to "I'm good-looking/hot", not remotely the same message, and a classic beginner slip.
+
+nt-evaluacion-general-a1 [p0] AST
+  Never use <i>bueno</i> where you mean "well": <i>estoy bien</i>, not <i>*estoy bueno</i>, unless you really do mean the colloquial sense.
+
+nt-evaluacion-general-a1 [p1] 
+  <i>Bueno</i> shortens to <i>buen</i> only before a masculine singular noun: <i>un buen libro</i>, but <i>una buena idea</i> keeps its full form.
+
+fn-acuerdo-a1 [p1] 
+  Repeating the adjective (<i>Sí, muy bonito</i>) is quick and spoken. In writing, a full sentence reads better.
+
+fn-cortesia-condicional-a1 [s0] 
+  <i>Quiero un café</i> says exactly what you want, and with friends or family that is fine. With a stranger it can sound like an order. English softens "I want" into "I would like"; Spanish has three ways to do the same, and you can use them today:<ul><li><b>Me gustaría</b> + a thing or a verb: <i>Me gustaría un café.</i> <i>Me gustaría reservar una mesa.</i></li><li><b>Quería</b> + a thing or a verb: <i>Quería un jugo de mango.</i> <i>Quería preguntar una cosa.</i></li><li><b>¿Podría…?</b> + a verb: <i>¿Podría traerme la cuenta?</i></li></ul>
+
+fn-cortesia-condicional-a1 [s1] 
+  <i>Me gusta</i> is what you like; <i>me gustaría</i> is what you would like, now. It works the same way, with <i>me</i> in front: <i>me gustaría ir</i> (I would like to go), <i>¿te gustaría venir?</i> (would you like to come?). The <i>-ía</i> ending is the polite part. The tense it comes from has its own lesson much later, but these two forms are yours from today.
+
+fn-cortesia-condicional-a1 [s2] 
+  At a counter, <i>quería</i> does not mean you wanted something yesterday. <i>Quería dos empanadas</i> means I would like two empanadas, said gently. Spanish uses a past form to step back from the request, the same trick as English "I was wondering if…". The answer is usually <i>¡Claro!</i> or <i>Con gusto</i>, which in Colombia is also the normal reply to <i>gracias</i>.
+
+fn-cortesia-condicional-a1 [s3] 
+  <i>¿Puede…?</i> (can you?) becomes more polite as <i>¿Podría…?</i> (could you?), followed by a verb as the dictionary gives it:<ul><li><i>¿Podría repetir?</i> Could you repeat that? (<i>usted</i>)</li><li><i>¿Podría traerme un vaso de agua?</i> Could you bring me a glass of water? (<i>usted</i>)</li><li><i>¿Podrías ayudarme?</i> Could you help me? (<i>tú</i>)</li></ul>The final <i>-s</i> is the only difference between the <i>usted</i> and the <i>tú</i> version.
+
+fn-cortesia-condicional-a1 [p0] AST
+  <i>Me gustaría</i> keeps its <i>me</i>. <i>*Gustaría un café</i> has lost the person who would like it, just as <i>*gusta el café</i> would.
+
+fn-cortesia-condicional-a1 [p2] AST
+  After <i>¿Podría…?</i> the verb stays as the dictionary gives it: <i>¿Podría traer…?</i>, never <i>*¿Podría trae…?</i>
+
+fn-preguntar-preferencias-a2 [s0] 
+  <i>¿Qué libro prefieren?</i> leaves the field open; naming two options (<i>...el jugo de naranja o el jugo de limón?</i>) narrows the possible answers to those two.
+
+fn-preguntar-preferencias-a2 [s1] 
+  <i>¿Cuál es tu... favorito/preferido?</i> asks for the single best, without necessarily comparing two named things in the question.
+
+task-gustos [s1] 
+  If what you are agreeing with is negative, <i>también</i> becomes <i>tampoco</i>.<br><i>No me gusta el frío.<br>A mí tampoco.</i><br>Saying <i>a mí también</i> there is a mistake: it only echoes something positive.
+
+nt-referencias-generales-a1 [s0] 
+  <i>Es la una</i> (it's one o'clock) is the one exception, because it is singular; every other hour is plural: <i>Son las dos</i> (it's two o'clock). Quarters and halves use <i>y</i> going up (<i>y cuarto, y media</i>) and <i>menos</i> going down toward the next hour (<i>las diez menos veinte</i> = 9:40, not 10:20). In Colombia you will more often hear <i>veinte para las diez</i> or <i>las nueve y cuarenta</i>.
+
+nt-referencias-generales-a1 [s2] 
+  <i>Por la mañana/tarde/noche</i> (in the morning/afternoon/evening) works everywhere; Spanish America also says <i>en la mañana/tarde/noche</i>. Both are correct.
+
+nt-referencias-generales-a1 [p0] 
+  <i>Menos</i> + minutes counts toward the NEXT hour: <i>las diez menos veinte</i> is 9:40, not 10:20.
+
+nt-referencias-generales-a1 [p1] AST
+  Do not add a preposition before <i>el</i> + day of the week: <i>el lunes</i> alone means "on Monday" (<i>*en el lunes</i> is wrong).
+
+nt-dias-fechas-a1 [s0] 
+  English says "on Monday"; Spanish says "the Monday":<ul><li><b>el lunes</b>: on Monday, this coming one</li><li><b>los lunes</b>: on Mondays, every week</li><li><b>el fin de semana</b>: at the weekend</li></ul><i>El lunes tengo clase</i> is about next Monday; <i>los lunes tengo clase</i> is a habit. But to say what day it is, there is no article at all: <i>Hoy es martes.</i>
+
+nt-dias-fechas-a1 [s1] 
+  The days, starting from Monday: <i>lunes, martes, miércoles, jueves, viernes, sábado, domingo</i>. The months: <i>enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre</i>. All of them take a small letter, and the days that end in <i>-s</i> stay the same in the plural: <i>el martes, los martes</i>. This list is for looking up; learn the two or three you need this week, and the rest will come with use.
+
+nt-dias-fechas-a1 [s2] 
+  A date goes day, month, year, joined by <i>de</i>: <i>el 5 de mayo de 2024</i>. Ask <i>¿Qué fecha es hoy?</i> and answer <i>Hoy es 3 de junio</i>. The first of the month is usually <i>el primero</i> in Latin America: <i>el primero de enero</i>. A year is read as an ordinary number: <i>2024</i> is <i>dos mil veinticuatro</i>.
+
+nt-dias-fechas-a1 [s3] 
+  <i>¿Cuándo es tu cumpleaños?</i> When is your birthday? <i>Es el 12 de octubre.</i> To say when you were born, use <i>nací</i> (I was born), a past like <i>comí</i> and <i>salí</i>: <i>Nací el 3 de marzo de 1990.</i> <i>Nací en 1995.</i> With a full date, use <i>el</i>; with a year on its own, use <i>en</i>.
+
+nt-dias-fechas-a1 [p0] AST
+  <i>*En lunes</i> and <i>*en el lunes</i> translate "on Monday" word for word. Spanish uses the article alone: <i>el lunes</i>.
+
+nt-dias-fechas-a1 [p1] 
+  Days and months take a small letter: <i>el martes</i>, <i>en mayo</i>. The English capitals do not carry over.
+
+gr-pronombre-se-a1 [s0] 
+  A reflexive verb takes a pronoun matching its subject: <i>me levanto, te levantas, se levanta, nos levantamos, se levantan</i>. Only the third person uses the special form <i>se</i>; the others reuse the ordinary object pronouns <i>me/te/nos</i>.
+
+gr-pronombre-se-a1 [s1] 
+  Unlike <i>me/te/nos</i>, <i>se</i> does not change between <i>él se levanta</i> and <i>ellos se levantan</i>: the verb ending alone carries the number.
+
+gr-pronombre-se-a1 [p0] AST
+  <i>Se</i> never changes for number: there is no <i>*ses</i> for plural subjects.
+
+gr-pronombre-se-a1 [p2] 
+  This reflexive <i>se</i> is a different thing from the impersonal/passive <i>se</i> (as in <i>se habla español</i>), a separate later topic.
+

@@ -1,0 +1,517 @@
+[
+ {
+  "id": "nt-frecuencia-a1",
+  "find": "<i>No como nunca pescado</i>.",
+  "replace": "<i>No como nunca pescado</i> (I never eat fish)."
+ },
+ {
+  "id": "nt-frecuencia-a1",
+  "find": "<i>Casi nunca veo televisión.</i>",
+  "replace": "<i>Casi nunca veo televisión.</i> (I hardly ever watch TV.)"
+ },
+ {
+  "id": "gr-gerundio-a2",
+  "find": "(<i>la está escuchando</i>)",
+  "replace": "(<i>la está escuchando</i>, he's listening to it)"
+ },
+ {
+  "id": "gr-gerundio-a2",
+  "find": "<i>Está escuchándola</i>,",
+  "replace": "<i>Está escuchándola</i> (the same),"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>Mañana tengo que salir temprano.</i>",
+  "replace": "<i>Mañana tengo que salir temprano.</i> (Tomorrow I have to leave early.)"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>hay un banco</i>",
+  "replace": "<i>hay un banco</i> (there is a bank)"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>Necesito un taxi.</i> <i>Necesito hablar con usted.</i>",
+  "replace": "<i>Necesito un taxi.</i> (I need a taxi.) <i>Necesito hablar con usted.</i> (I need to talk to you.)"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>tengo que hablar con usted</i>:",
+  "replace": "<i>tengo que hablar con usted</i> (I have to talk to you):"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>*Tengo trabajar</i> drops",
+  "replace": "<i>Tengo trabajar</i> drops"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "+ verb: <i>tengo que trabajar</i>.",
+  "replace": "+ verb: <i>tengo que trabajar</i> (I have to work)."
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>*Yo hay que estudiar</i> mixes",
+  "replace": "<i>Yo hay que estudiar</i> mixes"
+ },
+ {
+  "id": "gr-tener-que-hay-que-a1",
+  "find": "<i>tengo que estudiar</i> for yourself and <i>hay que estudiar</i> for everyone",
+  "replace": "<i>tengo que estudiar</i> (I have to study) for yourself and <i>hay que estudiar</i> (one has to study) for everyone"
+ },
+ {
+  "id": "nt-duracion-transcurso-a1",
+  "find": "<i>Empiezo A trabajar a las nueve</i>, <i>Termino DE trabajar a las cinco</i>.",
+  "replace": "<i>Empiezo A trabajar a las nueve</i> (I start work at nine), <i>Termino DE trabajar a las cinco</i> (I finish work at five)."
+ },
+ {
+  "id": "nt-duracion-transcurso-a1",
+  "find": "(<i>*empezar de</i>, <i>*terminar a</i>)",
+  "replace": "(<i>empezar de</i>, <i>terminar a</i>)"
+ },
+ {
+  "id": "nt-duracion-transcurso-a1",
+  "find": "<i>antes DE cenar</i>, not <i>*antes cenar</i>",
+  "replace": "<i>antes DE cenar</i> (before having dinner), not <i>antes cenar</i>"
+ },
+ {
+  "id": "task-rutina",
+  "find": "<i>Me levanto</i>, not <i>levanto</i>.",
+  "replace": "<i>Me levanto</i> (I get up), not <i>levanto</i>."
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "<i>he trabajado, ha comido</i>.",
+  "replace": "<i>he trabajado, ha comido</i> (I have worked, he has eaten)."
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "<i>He estado en tu casa</i>,",
+  "replace": "<i>He estado en tu casa</i> (I have been to your house),"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "<i>hoy comí, esta mañana fui</i>.",
+  "replace": "<i>hoy comí, esta mañana fui</i> (I ate today, I went this morning)."
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "<i>Hoy he comido</i> is",
+  "replace": "<i>Hoy he comido</i> (I have eaten today) is"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "<i>he trabajado</i>, never <i>*he ya trabajado</i>",
+  "replace": "<i>he trabajado</i> (I have worked), never <i>he ya trabajado</i>"
+ },
+ {
+  "id": "gr-preterito-perfecto-a2",
+  "find": "(<i>estoy cansada</i> vs <i>he estado cansada</i>:",
+  "replace": "(<i>estoy cansada</i> (I am tired) vs <i>he estado cansada</i> (I have been tired):"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "<i>Ya vimos esa exposición</i> (in Spain,",
+  "replace": "<i>Ya vimos esa exposición</i> (We already saw that exhibition; in Spain,"
+ },
+ {
+  "id": "nt-anterioridad-a2",
+  "find": "<i>Todavía no he probado la paella</i>.",
+  "replace": "<i>Todavía no he probado la paella</i> (I haven't tried the paella yet)."
+ },
+ {
+  "id": "task-a2-experiencia",
+  "find": "<i>¿Has…?</i> or <i>¿Alguna vez has…?</i>",
+  "replace": "<i>¿Has…?</i> (Have you…?) or <i>¿Alguna vez has…?</i> (Have you ever…?)"
+ },
+ {
+  "id": "task-a2-experiencia",
+  "find": "<i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>That",
+  "replace": "<i>¿Has estado en México?<br>Sí.<br>¿Cuándo fuiste?</i><br>Have you been to Mexico?<br>Yes.<br>When did you go?<br>That"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "<i>¿Qué es esto?</i> asks",
+  "replace": "<i>¿Qué es esto?</i> (What is this?) asks"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "(not <i>*¿Qué es tu nombre?</i>)",
+  "replace": "(not <i>¿Qué es tu nombre?</i>)"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "<i>¡Qué bonito!</i>, <i>¡Qué bien!</i>, <i>¡Qué bonito es!</i>",
+  "replace": "<i>¡Qué bonito!</i> (How nice!), <i>¡Qué bien!</i> (How good!), <i>¡Qué bonito es!</i> (How nice it is!)"
+ },
+ {
+  "id": "gr-interrogativos-exclamativos-a2",
+  "find": "never <i>*¿Qué es tu nombre?</i>",
+  "replace": "never <i>¿Qué es tu nombre?</i>"
+ },
+ {
+  "id": "gn-describir-persona-a1",
+  "find": "(<i>Carlinhos es un estudiante brasileño</i>)",
+  "replace": "(<i>Carlinhos es un estudiante brasileño</i>, Carlinhos is a Brazilian student)"
+ },
+ {
+  "id": "gn-describir-persona-a1",
+  "find": "(<i>Es moreno, alto y tiene ojos negros</i>)",
+  "replace": "(<i>Es moreno, alto y tiene ojos negros</i>, He is dark-haired, tall and has black eyes)"
+ },
+ {
+  "id": "gn-describir-persona-a1",
+  "find": "not <i>*una roja camiseta</i>",
+  "replace": "not <i>una roja camiseta</i>"
+ },
+ {
+  "id": "gn-describir-objeto-a1",
+  "find": "(<i>El tomate es rojo</i>)",
+  "replace": "(<i>El tomate es rojo</i>, The tomato is red)"
+ },
+ {
+  "id": "gn-describir-objeto-a1",
+  "find": "(<i>1 kg cuesta 2 euros</i>)",
+  "replace": "(<i>1 kg cuesta 2 euros</i>, 1 kg costs 2 euros)"
+ },
+ {
+  "id": "gn-describir-objeto-a1",
+  "find": "(<i>Hay tomates en el mercado</i>)",
+  "replace": "(<i>Hay tomates en el mercado</i>, There are tomatoes at the market)"
+ },
+ {
+  "id": "gn-describir-objeto-a1",
+  "find": "(<i>Es rojo</i>, <i>Está maduro</i>)",
+  "replace": "(<i>Es rojo</i>, It is red; <i>Está maduro</i>, It is ripe)"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a1",
+  "find": "<i>¿Cuál me recomienda?</i>, <i>Prefiero el más pequeño</i>.",
+  "replace": "<i>¿Cuál me recomienda?</i> (Which do you recommend?), <i>Prefiero el más pequeño</i> (I prefer the smallest one)."
+ },
+ {
+  "id": "nt-valor-precio-a1",
+  "find": "<i>¿Cuánto cuesta/es?</i>,",
+  "replace": "<i>¿Cuánto cuesta/es?</i> (How much is it?),"
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "<i>Le doy el libro → Se lo doy</i>, never <i>*Le lo doy</i>.",
+  "replace": "<i>Le doy el libro → Se lo doy</i> (I give him the book → I give it to him), never <i>Le lo doy</i>."
+ },
+ {
+  "id": "gr-pronombres-atonos-a2",
+  "find": "<i>*Le lo doy</i> is always wrong",
+  "replace": "<i>Le lo doy</i> is always wrong"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "(<i>muy cansado, muy rápido</i>)",
+  "replace": "(<i>muy cansado, muy rápido</i>: very tired, very fast)"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "(<i>mucho trabajo, trabaja mucho</i>)",
+  "replace": "(<i>mucho trabajo, trabaja mucho</i>: a lot of work, he works a lot)"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "(<i>*muy trabajo</i>, <i>*mucho cansado</i>)",
+  "replace": "(<i>muy trabajo</i>, <i>mucho cansado</i>)"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "<i>muy cansado</i>, not <i>*mucho cansado</i>.",
+  "replace": "<i>muy cansado</i> (very tired), not <i>mucho cansado</i>."
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "<i>mucho mejor</i>, <i>mucho más</i>",
+  "replace": "<i>mucho mejor</i> (much better), <i>mucho más</i> (much more)"
+ },
+ {
+  "id": "gr-cuantificadores-no-universales-a1",
+  "find": "<i>Mucho calor, mucha hambre, mucho tiempo</i>:",
+  "replace": "<i>Mucho calor, mucha hambre, mucho tiempo</i> (very hot, very hungry, a lot of time):"
+ },
+ {
+  "id": "task-cafe",
+  "find": "<i>Quiero un café</i> is understood",
+  "replace": "<i>Quiero un café</i> (I want a coffee) is understood"
+ },
+ {
+  "id": "task-cafe",
+  "find": "<i>¿Me da un café?</i> and <i>¿Me regala un café?</i>",
+  "replace": "<i>¿Me da un café?</i> (Can you give me a coffee?) and <i>¿Me regala un café?</i> (Would you give me a coffee, literally as a gift?)"
+ },
+ {
+  "id": "task-cafe",
+  "find": "<i>¿Me pone un café?</i>",
+  "replace": "<i>¿Me pone un café?</i> (Can you get me a coffee?)"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "<i>El bolígrafo es para escribir</i>: an object's",
+  "replace": "<i>El bolígrafo es para escribir</i> (The pen is for writing): an object's"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "(I study, and I will work; same \"I\")",
+  "replace": "(I study Spanish in order to work in Mexico; same \"I\")"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "<i>para trabajar</i>, not <i>*para que trabajo</i>",
+  "replace": "<i>para trabajar</i> (in order to work), not <i>para que trabajo</i>"
+ },
+ {
+  "id": "gr-oraciones-finales-a1",
+  "find": "(<i>para Madrid, para el lunes</i>)",
+  "replace": "(<i>para Madrid, para el lunes</i>: for Madrid, for Monday)"
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "No, no es alemana, es austriaca.</i>",
+  "replace": "No, no es alemana, es austriaca.</i><br>Katrin is German.<br>No, she isn't German, she's Austrian."
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "Sí, sí es austriaca.</i>",
+  "replace": "Sí, sí es austriaca.</i><br>Katrin isn't Austrian.<br>Yes, she is Austrian."
+ },
+ {
+  "id": "fn-corregir-informacion-a1",
+  "find": "<i>No, no es alemana</i> alone",
+  "replace": "<i>No, no es alemana</i> (No, she isn't German) alone"
+ },
+ {
+  "id": "nt-localizacion-a1",
+  "find": "<i>Tikal está en Guatemala</i>, never <i>*Tikal es en Guatemala</i>",
+  "replace": "<i>Tikal está en Guatemala</i> (Tikal is in Guatemala), never <i>Tikal es en Guatemala</i>"
+ },
+ {
+  "id": "nt-localizacion-a1",
+  "find": "<i>La clase es en el segundo piso</i>.",
+  "replace": "<i>La clase es en el segundo piso</i> (The class is on the second floor)."
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>Ven a mi casa</i>, said",
+  "replace": "<i>Ven a mi casa</i> (Come to my house), said"
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>a pie</i>, <i>en carro</i>, <i>en metro</i>, <i>en tren</i>, <i>en avión</i>.",
+  "replace": "<i>a pie</i> (on foot), <i>en carro</i> (by car), <i>en metro</i> (by metro), <i>en tren</i> (by train), <i>en avión</i> (by plane)."
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "<i>Ven aquí</i>, not <i>*Ve aquí</i>.",
+  "replace": "<i>Ven aquí</i> (Come here), not <i>Ve aquí</i>."
+ },
+ {
+  "id": "nt-movimiento-estabilidad-a1",
+  "find": "not <i>*en pie</i>",
+  "replace": "not <i>en pie</i>"
+ },
+ {
+  "id": "gr-imperativo-forma-a2",
+  "find": "<i>Cómpralo, Dale el libro, Levántate</i>.",
+  "replace": "<i>Cómpralo, Dale el libro, Levántate</i> (Buy it, Give him the book, Get up)."
+ },
+ {
+  "id": "gn-describir-lugar-a1",
+  "find": "(<i>La casa de Andrea es grande</i>)",
+  "replace": "(<i>La casa de Andrea es grande</i>, Andrea's house is big)"
+ },
+ {
+  "id": "gn-describir-lugar-a1",
+  "find": "(<i>Hay un baño, una cocina...</i>)",
+  "replace": "(<i>Hay un baño, una cocina...</i>, There is a bathroom, a kitchen...)"
+ },
+ {
+  "id": "gn-describir-lugar-a1",
+  "find": "<i>La habitación es un poco pequeña, pero hay una cama...</i>",
+  "replace": "<i>La habitación es un poco pequeña, pero hay una cama...</i> (The room is a bit small, but there is a bed...)"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "<i>a la derecha</i> and <i>a la izquierda</i>",
+  "replace": "<i>a la derecha</i> (on the right) and <i>a la izquierda</i> (on the left)"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "<i>¿Hay un banco por aquí?</i> asks",
+  "replace": "<i>¿Hay un banco por aquí?</i> (Is there a bank around here?) asks"
+ },
+ {
+  "id": "task-direcciones",
+  "find": "<i>¿Dónde está el banco?</i> assumes",
+  "replace": "<i>¿Dónde está el banco?</i> (Where is the bank?) assumes"
+ },
+ {
+  "id": "gr-relativo-que-a1",
+  "find": "<i>la profesora que tengo</i> singles",
+  "replace": "<i>la profesora que tengo</i> (the teacher I have) singles"
+ },
+ {
+  "id": "gr-relativo-que-a1",
+  "find": "<i>*el libro leo</i> is not a sentence",
+  "replace": "<i>el libro leo</i> (the book I read) is not a sentence"
+ },
+ {
+  "id": "gr-relativo-que-a1",
+  "find": "like <i>creo que...</i> Same",
+  "replace": "like <i>creo que...</i> (I think that...). Same"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>Hablar español es útil</i>:",
+  "replace": "<i>Hablar español es útil</i> (Speaking Spanish is useful):"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>Quiero ir a España</i>, and also <i>Me gusta estudiar español</i>",
+  "replace": "<i>Quiero ir a España</i> (I want to go to Spain), and also <i>Me gusta estudiar español</i> (I like studying Spanish)"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>Creo que es muy caro.</i>",
+  "replace": "<i>Creo que es muy caro.</i> (I think it's very expensive.)"
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>*Quiero que voy a España</i> is wrong when nobody else is involved. It should be <i>Quiero ir a España</i>.",
+  "replace": "<i>Quiero que voy a España</i> is wrong when nobody else is involved. It should be <i>Quiero ir a España</i> (I want to go to Spain)."
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "<i>Hablar idiomas es útil</i>, never <i>*son útiles</i>.",
+  "replace": "<i>Hablar idiomas es útil</i> (Speaking languages is useful), never <i>son útiles</i>."
+ },
+ {
+  "id": "gr-subordinadas-sustantivas-a1",
+  "find": "(<i>creo que es</i>)",
+  "replace": "(<i>creo que es</i>, I think it is)"
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "<i>muy cerca</i>, <i>muy lejos</i>.",
+  "replace": "<i>muy cerca</i> (very near), <i>muy lejos</i> (very far)."
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "<i>duermo poco</i>, <i>estudio mucho</i>.",
+  "replace": "<i>duermo poco</i> (I sleep little), <i>estudio mucho</i> (I study a lot)."
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "(<i>estudio mucho</i>, <i>mucho café</i>)",
+  "replace": "(<i>estudio mucho</i>, <i>mucho café</i>: a lot of coffee)"
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "(<i>muy bonito</i>, <i>muy bien</i>)",
+  "replace": "(<i>muy bonito</i>, <i>muy bien</i>: very pretty, very well)"
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "<i>muy bonito</i> is right, <i>*mucho bonito</i> is wrong.",
+  "replace": "<i>muy bonito</i> (very pretty) is right, <i>mucho bonito</i> is wrong."
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "not <i>*un libro bien</i>.",
+  "replace": "not <i>un libro bien</i>."
+ },
+ {
+  "id": "gr-adverbios-lugar-tiempo-cantidad-a1",
+  "find": "<i>trabajo mucho</i>, not <i>*mucho trabajo</i> as",
+  "replace": "<i>trabajo mucho</i> (I work a lot), not <i>mucho trabajo</i> (a lot of work) as"
+ },
+ {
+  "id": "gr-atributo-a1",
+  "find": "<i>El hijo de Marta es rubio</i>. Same",
+  "replace": "<i>El hijo de Marta es rubio</i> (Marta's son is blond). Same"
+ },
+ {
+  "id": "gr-atributo-a1",
+  "find": "<i>Mario es cocinero</i>, not <i>*Mario es un cocinero</i> (the article appears only when the noun is modified: <i>Mario es un cocinero excelente</i>)",
+  "replace": "<i>Mario es cocinero</i> (Mario is a cook), not <i>Mario es un cocinero</i> (the article appears only when the noun is modified: <i>Mario es un cocinero excelente</i>, Mario is an excellent cook)"
+ },
+ {
+  "id": "gr-atributo-a1",
+  "find": "in <i>El hijo de Marta es rubio</i>, <i>rubio</i>",
+  "replace": "in <i>El hijo de Marta es rubio</i> (Marta's son is blond), <i>rubio</i>"
+ },
+ {
+  "id": "gr-nucleo-verbal-a1",
+  "find": "<i>Es lunes</i>, <i>Soy yo</i> and <i>Está aquí</i> have",
+  "replace": "<i>Es lunes</i> (It's Monday), <i>Soy yo</i> (It's me) and <i>Está aquí</i> (He or she is here) have"
+ },
+ {
+  "id": "gr-nucleo-verbal-a1",
+  "find": "<i>Me gusta el café</i> (singular thing) vs <i>Me gustan los cafés</i> (plural thing), never <i>*yo gusto el café</i>.",
+  "replace": "<i>Me gusta el café</i> (singular thing: I like coffee) vs <i>Me gustan los cafés</i> (plural thing: I like coffees), never <i>yo gusto el café</i>."
+ },
+ {
+  "id": "gr-nucleo-verbal-a1",
+  "find": "(<i>*Soy en clase</i>)",
+  "replace": "(<i>Soy en clase</i>)"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "never <i>*la María vive en *la España</i>.",
+  "replace": "never <i>la María vive en la España</i>."
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "not <i>*Vengo de Salvador</i>",
+  "replace": "not <i>Vengo de Salvador</i>"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "<i>El señor Fernández no está</i>",
+  "replace": "<i>El señor Fernández no está</i> (Mr Fernández isn't in)"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "<i>Buenos días, señor Fernández.</i>",
+  "replace": "<i>Buenos días, señor Fernández.</i> (Good morning, Mr Fernández.)"
+ },
+ {
+  "id": "gr-nombres-propios-a1",
+  "find": "<i>*la María</i>, <i>*el Fernández</i> are wrong",
+  "replace": "<i>la María</i> and <i>el Fernández</i> are wrong"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "<i>Vivo en La Habana</i>, not <i>*Vivo en Habana</i>.",
+  "replace": "<i>Vivo en La Habana</i> (I live in Havana), not <i>Vivo en Habana</i>."
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "(<i>Estudio Física</i>, <i>Estudio Medicina</i>)",
+  "replace": "(<i>Estudio Física</i>, <i>Estudio Medicina</i>: I study Physics, I study Medicine)"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "(<i>la medicina moderna</i>)",
+  "replace": "(<i>la medicina moderna</i>, modern medicine)"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "<i>Hubo un accidente ayer</i>, <i>El concierto es el sábado</i>",
+  "replace": "<i>Hubo un accidente ayer</i> (There was an accident yesterday), <i>El concierto es el sábado</i> (The concert is on Saturday)"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "<i>en Nochebuena</i>",
+  "replace": "<i>en Nochebuena</i> (on Christmas Eve)"
+ },
+ {
+  "id": "gr-sustantivos-especiales-a2",
+  "find": "<i>la Nochevieja de 2020</i>",
+  "replace": "<i>la Nochevieja de 2020</i> (New Year's Eve 2020)"
+ }
+]

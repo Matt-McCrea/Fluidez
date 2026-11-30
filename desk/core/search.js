@@ -3,7 +3,7 @@
   'use strict';
   var D = window.Desk, input, box, wrap, loaded = null, timer = 0, turn = 0, hits = [], cur = -1;
   function f(s) { return String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim(); }
-  var STOP = { the: 1, a: 1, an: 1, to: 1, of: 1, 'in': 1, how: 1, 'do': 1, i: 1, is: 1, what: 1, when: 1, vs: 1, versus: 1, or: 1, and: 1, spanish: 1, french: 1, dutch: 1, russian: 1, arabic: 1, irish: 1, say: 1, use: 1, 'for': 1 };
+  var STOP = { thing: 1, things: 1, lesson: 1, grammar: 1, the: 1, a: 1, an: 1, to: 1, of: 1, 'in': 1, how: 1, 'do': 1, i: 1, is: 1, what: 1, when: 1, vs: 1, versus: 1, or: 1, and: 1, spanish: 1, french: 1, dutch: 1, russian: 1, arabic: 1, irish: 1, say: 1, use: 1, 'for': 1 };
   function load() {
     if (!loaded) loaded = Promise.all(['search', 'grammar'].map(function (n) { return D.script('data/' + n + '.js' + (D.course().v ? '?v=' + D.course().v : '')).catch(function () {}); }));
     return loaded;
@@ -12,14 +12,14 @@
   function stems(x) { return ' ' + f(x).split(' ').map(st).join(' ') + ' '; }
   var DF = null, DN = 1;
   function prep(doc) { if (!doc._) doc._ = { t: stems(doc.t), te: stems(doc.te), b: ' ' + (doc.kw || []).map(function (k) { return stems(k).trim(); }).join(' | ') + ' ' + stems(doc.k).trim() + ' ', kw: (doc.kw || []).map(function (k) { return stems(k).trim(); }) }; return doc._; }
-  function weigh(docs) { DF = {}; DN = docs.length || 1; docs.forEach(function (d) { var p = prep(d), seen = {}; (p.t + p.te + p.b).split(' ').forEach(function (w) { if (w && !seen[w]) { seen[w] = 1; DF[w] = (DF[w] || 0) + 1; } }); }); }
+  function weigh(docs) { DF = Object.create(null); DN = docs.length || 1; docs.forEach(function (d) { var p = prep(d), seen = Object.create(null); (p.t + p.te + p.b).split(' ').forEach(function (w) { if (w && !seen[w]) { seen[w] = 1; DF[w] = (DF[w] || 0) + 1; } }); }); }
   function idf(w) { return DF && DF[w] ? Math.max(0.15, Math.log(DN / DF[w]) / 4) : 1; }
   function score(doc, q, toks, loose) {
     /* whole words in any order (the last may be unfinished); titles count most, then search words; rare words count more than common ones */
-    var p = prep(doc), qs = stems(q).trim(), s = 0, got = 0, all = 0, miss = 0, seen = {};
+    var p = prep(doc), qs = stems(q).trim(), s = 0, got = 0, all = 0, miss = 0, seen = Object.create(null);
     toks.forEach(function (w0, i) {
       var w = st(w0); if (seen[w]) return; seen[w] = 1; var wt = idf(w), last = i === toks.length - 1 && w.length > 2;
-      function has(h) { return h.indexOf(' ' + w + ' ') >= 0 ? 2 : last && h.indexOf(' ' + w) >= 0 ? 1 : 0; }
+      function has(h) { return h.indexOf(' ' + w + ' ') >= 0 ? 2 : last && h.indexOf(' ' + w) >= 0 ? 1 : w.length > 6 && h.indexOf(' ' + w.slice(0, 6)) >= 0 ? 0.8 : 0; }
       var x = has(p.t) * 6 + has(p.te) * 4 + has(p.b) * 2; all += wt; if (x) { got += wt; s += x * wt; } else miss++;
     });
     if (p.kw.indexOf(qs) >= 0) s += 40; if (p.t.trim() === qs || p.te.trim() === qs) s += 40; else if (p.t.indexOf(' ' + qs + ' ') >= 0) s += 14; else if (p.kw.some(function (k) { return (' ' + k + ' ').indexOf(' ' + qs + ' ') >= 0 || (k.split(' ').length > 2 && (' ' + qs + ' ').indexOf(' ' + k + ' ') >= 0); })) s += 18;
@@ -44,7 +44,7 @@
       function top(a, n) { return a.sort(function (x, y) { return y.s - x.s; }).slice(0, n); }
       groups.push(['Grammar', top(g, 5)]); groups.push(['Lessons', top(l, 6)]);
       var v = [], d = [];
-      if (D.lang.conj) try { var seen = {}; [raw.trim()].concat(all.length > 1 ? all : []).forEach(function (w) { (D.lang.conj.find(w) || []).slice(0, 3).forEach(function (r) { if (w !== raw.trim() && !(r.form || f(r.inf) === f(w))) return; if (!seen[r.inf] && v.length < 3) { seen[r.inf] = 1; v.push({ label: r.inf, sub: r.en + (r.form ? '. ' + r.form : ''), go: '#/verbs/' + encodeURIComponent(r.inf) }); } }); }); } catch (e) {}
+      if (D.lang.conj) try { var seen = Object.create(null); [raw.trim()].concat(all.length > 1 ? all : []).forEach(function (w) { (D.lang.conj.find(w) || []).slice(0, 3).forEach(function (r) { if (w !== raw.trim() && !(r.form || f(r.inf) === f(w))) return; if (!seen[r.inf] && v.length < 3) { seen[r.inf] = 1; v.push({ label: r.inf, sub: r.en + (r.form ? '. ' + r.form : ''), go: '#/verbs/' + encodeURIComponent(r.inf) }); } }); }); } catch (e) {}
       groups.push(['Verbs: all the forms', v]);
       Promise.resolve(D.lang.lookup(raw.trim())).catch(function () { return []; }).then(function (r) { if (!(r || []).length && all.length === 1 && lemma(q) !== q) return D.lang.lookup('to ' + lemma(q)); return r; }).catch(function () { return []; }).then(function (r) {
         if (my !== turn) return; d = (r || []).slice(0, 6).map(function (e) { return { label: e.x, sub: [e.en, e.info].filter(Boolean).join('. '), card: e, tl: 1 }; });

@@ -277,7 +277,7 @@ window.Desk = (function () {
   var routeTurn = 0;
   function route() {
     var p = D.parts(), turn = ++routeTurn; D.stopAudio(); D.clear(host); host.className = 'page'; window.scrollTo(0, 0); D.dock.rules([]); D.dock.ref(p.join('/'));
-    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !(p[0] === 'ch' && p[2]) && !(p[0] === 'grammar' && p[1])); renderRail();
+    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !(p[0] === 'ch' && p[2]) && !(p[0] === 'grammar' && p[1] && D.get('notes', []).some(function (n) { return n.ref === p.join('/'); }))); renderRail();
     function run(name, args) { if (turn !== routeTurn) return; try { if (screens[name]) screens[name](host, args || {}); else host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); } catch (e) { console.error(e); fail(e); } }
     function fail(e) { if (turn !== routeTurn) return; D.clear(host); host.appendChild(D.el('h1', null, 'That page did not open')); host.appendChild(D.el('p', 'muted', String(e && e.message || e))); host.appendChild(D.btn('Try again', 'btn', route)); }
     if (!p.length) return run('home');
@@ -366,7 +366,7 @@ window.Desk = (function () {
   D.start = function () {
     host = document.getElementById('page'); var mid = D.el('div', 'mid'), top = D.el('header', 'topbar'); host.parentNode.insertBefore(mid, host); mid.appendChild(top); mid.appendChild(host); D.topNode = top; railNode = document.getElementById('rail'); dockNode = document.getElementById('dock');
     document.documentElement.dataset.theme = (D.get('set', {}).theme) || 'light'; document.documentElement.lang = 'en';
-    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); document.title = D.brand() + ': ' + D.lang.name;
+    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { document.body.classList.toggle('nodock'); }); nb.title = 'Show or hide the side column'; top.appendChild(nb); document.title = D.brand() + ': ' + D.lang.name;
     window.addEventListener('hashchange', route);
     document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (D.search) D.search.focus(); else if (D.dock.focus) D.dock.focus(); } });
     route();

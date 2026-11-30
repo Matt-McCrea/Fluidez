@@ -1,0 +1,547 @@
+[
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>Soy español</i> / <i>No soy español</i>.",
+  "replace": "<i>Soy español</i> / <i>No soy español</i> (I am Spanish / I am not Spanish)."
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>No me llamo Ana</i>.",
+  "replace": "<i>No me llamo Ana</i> (My name is not Ana)."
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>¿Te llamas Ana?</i>: literally",
+  "replace": "<i>¿Te llamas Ana?</i> (Is your name Ana?): literally"
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>¿Cuándo vienes?</i>",
+  "replace": "<i>¿Cuándo vienes?</i> (When are you coming?)"
+ },
+ {
+  "id": "gr-oraciones-actitud-hablante-a1",
+  "find": "<i>¿De dónde eres?</i>",
+  "replace": "<i>¿De dónde eres?</i> (Where are you from?)"
+ },
+ {
+  "id": "fn-silencio-a1",
+  "find": "<i>Silencio, por favor</i> turns",
+  "replace": "<i>Silencio, por favor</i> (Quiet, please) turns"
+ },
+ {
+  "id": "gr-indefinido-irregular-a2",
+  "find": "<i>*Tení</i>, <i>*hací</i> and <i>*poní</i> follow the regular pattern",
+  "replace": "Not <i>tení</i>, <i>hací</i> or <i>poní</i>: they follow the regular pattern"
+ },
+ {
+  "id": "gr-indefinido-irregular-a2",
+  "find": "never <i>*tuvé</i> or <i>*pudó</i>",
+  "replace": "never <i>tuvé</i> or <i>pudó</i>"
+ },
+ {
+  "id": "gr-indefinido-irregular-a2",
+  "find": "<i>*Dijieron</i> is the commonest slip",
+  "replace": "Writing <i>dijieron</i> is the commonest slip"
+ },
+ {
+  "id": "dc-deixis-temporal-a2",
+  "find": "<i>Antes de</i> and <i>después de</i> + infinitive",
+  "replace": "<i>Antes de</i> (before) and <i>después de</i> (after) + infinitive"
+ },
+ {
+  "id": "dc-deixis-temporal-a2",
+  "find": "something said as <i>ayer</i> becomes <i>el día anterior</i> once",
+  "replace": "something said as <i>ayer</i> (yesterday) becomes <i>el día anterior</i> (the day before) once"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "you are back to the preterite: <i>Fui a Cartagena en 2019.</i>",
+  "replace": "you are back to the preterite: <i>Fui a Cartagena en 2019.</i> I went to Cartagena in 2019."
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "(<i>todavía no terminé</i>)",
+  "replace": "(<i>todavía no terminé</i>, I have not finished yet)"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "<i>¿Has visto la película?</i> asks whether you have ever seen it; <i>¿Viste la película anoche?</i> asks about last night. In Spain you will hear <i>hoy he ido</i> for",
+  "replace": "<i>¿Has visto la película?</i> (Have you seen the film?) asks whether you have ever seen it; <i>¿Viste la película anoche?</i> (Did you see the film last night?) asks about last night. In Spain you will hear <i>hoy he ido</i> (today I have gone) for"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "<i>¿Ya comiste?</i> and <i>hoy fui</i> are the normal",
+  "replace": "<i>¿Ya comiste?</i> (Have you eaten yet?) and <i>hoy fui</i> (today I went) are the normal"
+ },
+ {
+  "id": "gr-perfecto-vs-indefinido-a2",
+  "find": "<i>*He ido a Bogotá en 2020</i> sounds wrong. Say <i>Fui a Bogotá en 2020</i>.",
+  "replace": "<i>He ido a Bogotá en 2020</i> (I have been to Bogotá in 2020) sounds wrong. Say <i>Fui a Bogotá en 2020</i> (I went to Bogotá in 2020)."
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "<i>Esta mañana/tarde/noche/semana, este mes/año</i> mark",
+  "replace": "<i>Esta mañana/tarde/noche/semana, este mes/año</i> (this morning/afternoon/evening/week, this month/year) mark"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "<i>la semana/el mes/el año pasado</i>,",
+  "replace": "<i>la semana/el mes/el año pasado</i> (last week/month/year),"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "<i>La semana/el mes/el año que viene</i> and",
+  "replace": "<i>La semana/el mes/el año que viene</i> (next week/month/year) and"
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "<i>Vivo en Bogotá desde hace cinco años</i>, or <i>Hace cinco años que vivo en Bogotá</i>.",
+  "replace": "<i>Vivo en Bogotá desde hace cinco años</i> (I have lived in Bogotá for five years), or <i>Hace cinco años que vivo en Bogotá</i> (same meaning)."
+ },
+ {
+  "id": "nt-localizacion-tiempo-a2",
+  "find": "(<i>hacen dos años</i>); the neutral standard keeps it invariable: <i>hace dos años</i>.",
+  "replace": "(<i>hacen dos años</i>); the neutral standard keeps it invariable: <i>hace dos años</i> (two years ago)."
+ },
+ {
+  "id": "task-a2-hoy-ayer",
+  "find": "<i>Hoy fui al supermercado.</i>",
+  "replace": "<i>Hoy fui al supermercado.</i> (Today I went to the supermarket.)"
+ },
+ {
+  "id": "task-a2-hoy-ayer",
+  "find": "<i>Todavía no he llamado a mi mamá.</i> <i>Nunca he ido a un partido de fútbol.</i>",
+  "replace": "<i>Todavía no he llamado a mi mamá.</i> (I have not called my mum yet.) <i>Nunca he ido a un partido de fútbol.</i> (I have never been to a football match.)"
+ },
+ {
+  "id": "task-a2-hoy-ayer",
+  "find": "Anoche cené con unos amigos.</i>",
+  "replace": "Anoche cené con unos amigos.</i> (On Monday I worked late. On Wednesday, at last, I went to the gym. Last night I had dinner with some friends.)"
+ },
+ {
+  "id": "task-a2-hoy-ayer",
+  "find": "<i>Estaba cansada, pero fui.</i>",
+  "replace": "<i>Estaba cansada, pero fui.</i> (I was tired, but I went.)"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>¿Estás listo?</i> is the everyday",
+  "replace": "<i>¿Estás listo?</i> (Are you ready?) is the everyday"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>La sopa está deliciosa.</i> Saying",
+  "replace": "<i>La sopa está deliciosa.</i> (The soup is delicious.) Saying"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>Es profesora. Es de Pasto.</i>",
+  "replace": "<i>Es profesora. Es de Pasto.</i> (She is a teacher. She is from Pasto.)"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>Está en la oficina.</i>",
+  "replace": "<i>Está en la oficina.</i> (He is in the office.)"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>La fiesta es en mi casa.</i>",
+  "replace": "<i>La fiesta es en mi casa.</i> (The party is at my house.)"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>*Soy aburrido</i> tells",
+  "replace": "<i>Soy aburrido</i> tells"
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>la sopa está rica</i>.",
+  "replace": "<i>la sopa está rica</i> (the soup tastes good)."
+ },
+ {
+  "id": "gr-ser-estar-adjetivos-a2",
+  "find": "<i>La reunión es en la sala 3</i>, not <i>*la reunión está en la sala 3</i>",
+  "replace": "<i>La reunión es en la sala 3</i> (The meeting is in room 3), not <i>la reunión está en la sala 3</i>"
+ },
+ {
+  "id": "task-a2-antes",
+  "find": "Habits (<i>iba todos los días</i>), descriptions (<i>la casa era pequeña</i>), age (<i>tenía diez años</i>), ongoing states (<i>no me gustaba</i>).",
+  "replace": "Habits (<i>iba todos los días</i>, I went every day), descriptions (<i>la casa era pequeña</i>, the house was small), age (<i>tenía diez años</i>, I was ten years old), ongoing states (<i>no me gustaba</i>, I did not like it)."
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>era muy temprano, había una mujer, la señora era muy guapa</i>)",
+  "replace": "<i>era muy temprano, había una mujer, la señora era muy guapa</i>: it was very early, there was a woman, the lady was very pretty)"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>fui, nadé, desperté, empezó, fuimos, llamamos, sacó</i>)",
+  "replace": "<i>fui, nadé, desperté, empezó, fuimos, llamamos, sacó</i>: I went, I swam, I woke up, it began, we went, we called, he took out)"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>La señora era muy guapa. Era rubia, tenía el pelo largo...</i>)",
+  "replace": "<i>La señora era muy guapa. Era rubia, tenía el pelo largo...</i> (The lady was very pretty. She was blonde, she had long hair...))"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa»</i>)",
+  "replace": "<i>Me dijo: «¿Eres española?». Yo dije: «No, soy inglesa»</i> (She said to me: \"Are you Spanish?\" I said: \"No, I am English\"))"
+ },
+ {
+  "id": "gn-narrar-anecdota-a2",
+  "find": "<i>De repente</i> and <i>entonces</i> are",
+  "replace": "<i>De repente</i> (suddenly) and <i>entonces</i> (then) are"
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "<i>Juan es más alto que yo</i>, <i>Tengo menos tiempo que tú</i>.",
+  "replace": "<i>Juan es más alto que yo</i> (Juan is taller than me), <i>Tengo menos tiempo que tú</i> (I have less time than you)."
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "<i>Juan es tan alto como yo</i>.",
+  "replace": "<i>Juan es tan alto como yo</i> (Juan is as tall as me)."
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "<i>tanto dinero, tanta gente, tantos libros, tantas casas</i> + <i>como</i>",
+  "replace": "<i>tanto dinero, tanta gente, tantos libros, tantas casas</i> (so much money, so many people, so many books, so many houses) + <i>como</i>"
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "<i>Juan corre tanto como yo</i>.",
+  "replace": "<i>Juan corre tanto como yo</i> (Juan runs as much as I do)."
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "<i>tanta gente</i>, not <i>*tan gente</i>",
+  "replace": "<i>tanta gente</i> (so many people), not <i>tan gente</i>"
+ },
+ {
+  "id": "gr-comparativos-a2",
+  "find": "(<i>tantos libros</i>); modifying a verb it never changes (<i>corre tanto</i>)",
+  "replace": "(<i>tantos libros</i>, so many books); modifying a verb it never changes (<i>corre tanto</i>, he runs so much)"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "<i>Ese abrigo no está mal, pero prefiero el mío</i> (\"mine\")",
+  "replace": "<i>Ese abrigo no está mal, pero prefiero el mío</i> (That coat is not bad, but I prefer mine) (\"mine\")"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "<i>¿De quién es este libro?<br>Mío.</i>",
+  "replace": "<i>¿De quién es este libro?<br>Mío.</i> (Whose book is this? Mine.)"
+ },
+ {
+  "id": "gr-posesivos-tonicos-a2",
+  "find": "(<i>son mías</i>)",
+  "replace": "(<i>son mías</i>, they are mine)"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "<i>La camisa es de algodón</i>:",
+  "replace": "<i>La camisa es de algodón</i> (The shirt is made of cotton):"
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "<i>Es redondo</i>, <i>Es cuadrado</i>.",
+  "replace": "<i>Es redondo</i> (It is round), <i>Es cuadrado</i> (It is square)."
+ },
+ {
+  "id": "nt-cualidad-material-a2",
+  "find": "<i>es de algodón</i>, not <i>*es de un algodón</i>",
+  "replace": "<i>es de algodón</i> (it is made of cotton), not <i>es de un algodón</i>"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "add a comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i>",
+  "replace": "add a comparison: <i>Me parezco un poco a Shakira, pero ella es más guapa.</i> (I look a bit like Shakira, but she is prettier.)"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "me regalaron una chaqueta.</i>",
+  "replace": "me regalaron una chaqueta.</i> (when I arrived it was cold and my flatmates gave me a jacket.)"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "(<i>tengo muchos amigos</i>)",
+  "replace": "(<i>tengo muchos amigos</i>, I have many friends)"
+ },
+ {
+  "id": "gn-describir-persona-a2",
+  "find": "(<i>hacía frío</i>)",
+  "replace": "(<i>hacía frío</i>, it was cold)"
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "<i>más caro que</i>, <i>menos caro que</i>.",
+  "replace": "<i>más caro que</i> (more expensive than), <i>menos caro que</i> (less expensive than)."
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "<i>tan caro como</i>, <i>igual de caro que</i>.",
+  "replace": "<i>tan caro como</i> (as expensive as), <i>igual de caro que</i> (just as expensive as)."
+ },
+ {
+  "id": "task-a2-comparar",
+  "find": "<i>el más caro de todos</i>.",
+  "replace": "<i>el más caro de todos</i> (the most expensive of all)."
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "<i>No vine porque estaba enfermo</i>:",
+  "replace": "<i>No vine porque estaba enfermo</i> (I did not come because I was ill):"
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "<i>*Voy a comer, como tengo hambre</i> does not work",
+  "replace": "<i>Voy a comer, como tengo hambre</i> (I am going to eat, as I am hungry) does not work"
+ },
+ {
+  "id": "gr-causales-a2",
+  "find": "(<i>Habla como un experto</i>)",
+  "replace": "(<i>Habla como un experto</i>, he speaks like an expert)"
+ },
+ {
+  "id": "fn-aconsejar-a2",
+  "find": "<i>Puedes</i> offers an option; <i>tienes que</i> pushes personally; <i>hay que</i> and <i>es necesario</i> state",
+  "replace": "<i>Puedes</i> (you can) offers an option; <i>tienes que</i> (you have to) pushes personally; <i>hay que</i> (one has to) and <i>es necesario</i> (it is necessary) state"
+ },
+ {
+  "id": "fn-aconsejar-a2",
+  "find": "(<i>Come más</i>)",
+  "replace": "(<i>Come más</i>, eat more)"
+ },
+ {
+  "id": "fn-aconsejar-a2",
+  "find": "(<i>Estás muy delgado</i>)",
+  "replace": "(<i>Estás muy delgado</i>, you are very thin)"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "(<i>vamos, nos vemos, tomamos</i>)",
+  "replace": "(<i>vamos, nos vemos, tomamos</i>: let us go, let us meet, let us have something)"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "<i>¿Por qué no...?</i> and <i>¿Qué tal si...?</i> wrap",
+  "replace": "<i>¿Por qué no...?</i> (Why not...?) and <i>¿Qué tal si...?</i> (How about if...?) wrap"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "<i>¿Vienes a...?</i> proposes",
+  "replace": "<i>¿Vienes a...?</i> (Are you coming to...?) proposes"
+ },
+ {
+  "id": "fn-proponer-sugerir-a2",
+  "find": "the way <i>¿vamos?</i> is.",
+  "replace": "the way <i>¿vamos?</i> (shall we go?) is."
+ },
+ {
+  "id": "task-a2-razones",
+  "find": "<i>Estudio español porque me gusta</i> versus <i>Estudio español para trabajar en Madrid</i>:",
+  "replace": "<i>Estudio español porque me gusta</i> (I study Spanish because I like it) versus <i>Estudio español para trabajar en Madrid</i> (I study Spanish to work in Madrid):"
+ },
+ {
+  "id": "task-a2-razones",
+  "find": "<i>Yo que tú…</i>, <i>Lo mejor es…</i>, <i>Si fuera tú…</i>",
+  "replace": "<i>Yo que tú…</i> (If I were you…), <i>Lo mejor es…</i> (The best thing is…), <i>Si fuera tú…</i> (If I were you…)"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Escribí una postal a mis padres → Les escribí una postal</i>",
+  "replace": "<i>Escribí una postal a mis padres → Les escribí una postal</i> (I wrote a postcard to my parents → I wrote them a postcard)"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Te doy los ejercicios a ti</i>.",
+  "replace": "<i>Te doy los ejercicios a ti</i> (I give you the exercises)."
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Les robaron la cartera a muchas personas</i> (the wallet is the direct object;",
+  "replace": "<i>Les robaron la cartera a muchas personas</i> (They stole the wallet from many people; the wallet is the direct object;"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Le rompieron las gafas a Ana</i>, <i>Me duele la cabeza</i>.",
+  "replace": "<i>Le rompieron las gafas a Ana</i> (They broke Ana's glasses), <i>Me duele la cabeza</i> (My head hurts)."
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>Me preparo el desayuno</i> (reflexive,",
+  "replace": "<i>Me preparo el desayuno</i> (I make myself breakfast; reflexive,"
+ },
+ {
+  "id": "gr-objeto-indirecto-a2",
+  "find": "<i>A mí me encanta comer fuera</i>.",
+  "replace": "<i>A mí me encanta comer fuera</i> (I love eating out)."
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "<i>para mí</i>, <i>sin ti</i>, <i>de mí</i>.",
+  "replace": "<i>para mí</i> (for me), <i>sin ti</i> (without you), <i>de mí</i> (about me)."
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "(<i>para él</i>, <i>para nosotros</i>)",
+  "replace": "(<i>para él</i>, for him; <i>para nosotros</i>, for us)"
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "it fuses into <i>conmigo</i> and <i>contigo</i>, single",
+  "replace": "it fuses into <i>conmigo</i> (with me) and <i>contigo</i> (with you), single"
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "<i>*con mí</i> and <i>*con ti</i> simply do not exist",
+  "replace": "Forms such as <i>con mí</i> and <i>con ti</i> simply do not exist"
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "<i>A mí me gusta el café, a ti te gusta el té</i>.",
+  "replace": "<i>A mí me gusta el café, a ti te gusta el té</i> (I like coffee, you like tea)."
+ },
+ {
+  "id": "gr-pronombres-tonicos-a2",
+  "find": "never write or say <i>*con mí</i>, <i>*con ti</i>.",
+  "replace": "never write or say <i>con mí</i> or <i>con ti</i>."
+ },
+ {
+  "id": "task-a2-pronombres",
+  "find": "<i>Se lo di</i>: when both",
+  "replace": "<i>Se lo di</i> (I gave it to him or her): when both"
+ },
+ {
+  "id": "task-a2-pronombres",
+  "find": "Before a conjugated verb (<i>lo compré</i>), or stuck onto an infinitive or gerund (<i>voy a comprarlo</i> / <i>lo voy a comprar</i>:",
+  "replace": "Before a conjugated verb (<i>lo compré</i>, I bought it), or stuck onto an infinitive or gerund (<i>voy a comprarlo</i> / <i>lo voy a comprar</i>, I am going to buy it:"
+ },
+ {
+  "id": "gr-pronombres-posicion-a2",
+  "find": "<i>*Voy lo a ver</i> puts the pronoun in the middle.",
+  "replace": "Writing <i>voy lo a ver</i> puts the pronoun in the middle."
+ },
+ {
+  "id": "gr-pronombres-posicion-a2",
+  "find": "<i>*Lo hay que hacer</i> is wrong even though <i>lo tengo que hacer</i> is fine. With <i>hay que</i>, the pronoun only goes on the end: <i>hay que hacerlo</i>.",
+  "replace": "<i>Lo hay que hacer</i> is wrong even though <i>lo tengo que hacer</i> (I have to do it) is fine. With <i>hay que</i>, the pronoun only goes on the end: <i>hay que hacerlo</i> (it has to be done)."
+ },
+ {
+  "id": "fn-atenuar-orden-a2",
+  "find": "<i>Envía esto por fax, por favor</i>.",
+  "replace": "<i>Envía esto por fax, por favor</i> (Send this by fax, please)."
+ },
+ {
+  "id": "fn-atenuar-orden-a2",
+  "find": "<i>¿Puedes venir un momento, por favor?</i> (<i>tú</i>) or, more formally, <i>¿Podría venir un momento?</i> (<i>usted</i>).",
+  "replace": "<i>¿Puedes venir un momento, por favor?</i> (Can you come for a moment, please?; <i>tú</i>) or, more formally, <i>¿Podría venir un momento?</i> (Could you come for a moment?; <i>usted</i>)."
+ },
+ {
+  "id": "fn-atenuar-orden-a2",
+  "find": "<i>Hay que comprar carne, fruta y verduras; no tenemos nada en casa</i>.",
+  "replace": "<i>Hay que comprar carne, fruta y verduras; no tenemos nada en casa</i> (We need to buy meat, fruit and vegetables; we have nothing at home)."
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "<i>Sí, claro</i> and a bare <i>Está bien</i> agree",
+  "replace": "<i>Sí, claro</i> (Yes, of course) and a bare <i>Está bien</i> (That is fine) agree"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "<i>Bueno, está bien</i> (with a heavier",
+  "replace": "<i>Bueno, está bien</i> (Well, all right; with a heavier"
+ },
+ {
+  "id": "fn-acceder-peticion-a2",
+  "find": "<i>Bueno, no sé...</i> avoids",
+  "replace": "<i>Bueno, no sé...</i> (Well, I do not know...) avoids"
+ },
+ {
+  "id": "gn-instrucciones-a2",
+  "find": "(<i>Aprieta, gira, añade</i>)",
+  "replace": "(<i>Aprieta, gira, añade</i>: press, turn, add)"
+ },
+ {
+  "id": "gn-instrucciones-a2",
+  "find": "(<i>Añadir sal</i>)",
+  "replace": "(<i>Añadir sal</i>, add salt)"
+ },
+ {
+  "id": "gn-instrucciones-a2",
+  "find": "(primero, luego, después, por último)",
+  "replace": "(primero, luego, después, por último: first, then, afterwards, finally)"
+ },
+ {
+  "id": "task-a2-pedir",
+  "find": "Imperative (<i>Abre la ventana</i>) · present question (<i>¿Abres la ventana?</i>) · <i>poder</i> (<i>¿Puedes abrir…?</i>) · conditional (<i>¿Podrías…?</i>) · impersonal distance (<i>¿Se podría…?</i>)",
+  "replace": "Imperative (<i>Abre la ventana</i>, open the window) · present question (<i>¿Abres la ventana?</i>, are you opening the window?) · <i>poder</i> (<i>¿Puedes abrir…?</i>, can you open…?) · conditional (<i>¿Podrías…?</i>, could you…?) · impersonal distance (<i>¿Se podría…?</i>, would it be possible…?)"
+ },
+ {
+  "id": "task-a2-pedir",
+  "find": "<i>Es que…</i>, <i>Lo siento, pero…</i>, <i>Me temo que no va a poder ser</i>.",
+  "replace": "<i>Es que…</i> (The thing is…), <i>Lo siento, pero…</i> (I am sorry, but…), <i>Me temo que no va a poder ser</i> (I am afraid it will not be possible)."
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "<i>Tenemos estos modelos. ¿Le gustan?</i>, <i>¿Cómo le quedan?</i>",
+  "replace": "<i>Tenemos estos modelos. ¿Le gustan?</i> (We have these models. Do you like them?), <i>¿Cómo le quedan?</i> (How do they fit you?)"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "<i>¿Puedo probármelos?</i> asks",
+  "replace": "<i>¿Puedo probármelos?</i> (Can I try them on?) asks"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "<i>Sí, es la talla 40.</i>",
+  "replace": "<i>Sí, es la talla 40.</i> (Yes, it is size 40.)"
+ },
+ {
+  "id": "gn-conversacion-transaccional-a2",
+  "find": "Sí, porque ¡vaya invierno!</i>",
+  "replace": "Sí, porque ¡vaya invierno!</i> (Let us hope this cold passes. Yes, what a winter!)"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "<i>¿Aló?</i> opens",
+  "replace": "<i>¿Aló?</i> (Hello?) opens"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "confirm with <i>Sí, soy yo</i>.",
+  "replace": "confirm with <i>Sí, soy yo</i> (Yes, it is me)."
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "(<i>Un momento, por favor</i>), say it's the wrong number (<i>No, se equivoca</i>), say the person is unavailable (<i>Ahora no puede pasar al teléfono</i>), or offer to take a message (<i>¿Quiere dejar un mensaje?</i>)",
+  "replace": "(<i>Un momento, por favor</i>, one moment, please), say it's the wrong number (<i>No, se equivoca</i>, no, you have the wrong number), say the person is unavailable (<i>Ahora no puede pasar al teléfono</i>, he or she cannot come to the phone now), or offer to take a message (<i>¿Quiere dejar un mensaje?</i>, would you like to leave a message?)"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "A bare <i>¿Quién eres?</i> on",
+  "replace": "A bare <i>¿Quién eres?</i> (Who are you?) on"
+ },
+ {
+  "id": "fn-responder-telefono-a2",
+  "find": "Confirming identity is <i>Sí, soy yo</i>, not",
+  "replace": "Confirming identity is <i>Sí, soy yo</i> (Yes, it is me), not"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "<i>¿sabes...?</i> for facts/skills, <i>¿conoces...?</i> for",
+  "replace": "<i>¿sabes...?</i> (do you know...?) for facts/skills, <i>¿conoces...?</i> (do you know...?) for"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "<i>¿Has aprendido/estudiado...?</i> asks",
+  "replace": "<i>¿Has aprendido/estudiado...?</i> (Have you learned/studied...?) asks"
+ },
+ {
+  "id": "fn-preguntar-conocimiento-a2",
+  "find": "(<i>¿No saben...?</i>)",
+  "replace": "(<i>¿No saben...?</i>, don't they know...?)"
+ }
+]

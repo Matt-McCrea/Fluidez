@@ -3,7 +3,7 @@
 Matthew approved everything in `PLAN.md` except the sync server (wanted, not yet) and asked for it end to end. All work is on branch `next`.
 
 ## The shape
-- `index.html` is a front page: six languages, Learn (desk) and Practise (phone app). The earlier Spanish app is `clasico.html`, unchanged apart from the Liga being removed. Old `?lesson=` links go to the desk.
+- Each desk is an app of its own (name, icon, manifest, address): `desk/es/` Fluidez, `desk/fr/` Couramment, `desk/nl/` Vlot, `desk/ru/` Svobodno, `desk/ar/` Ṭalāqa, `desk/ga/` Líofa. No page lists languages; `index.html` opens Fluidez. The earlier Spanish app is `clasico.html`. Old `?lesson=` links go to the desk.
 - `desk/` is the desktop shell (contract: `SPEC.md`). `desk/core` is language-neutral; `desk/<lang>` holds the adapter, theme, data, audio and workbench rooms.
 - Classic progress, starting band and journal are copied into the Spanish desk on first open (`desk/es/migrate.js`); nothing old is changed.
 
@@ -25,6 +25,10 @@ Lesson bodies: about 2,130 corrections. Every opening and side rule was rewritte
 - Voices: `tools/ar/vendor/venv/bin/python tools/desk/build-audio.py <lang>` then the build again; phone words: `tools/build-word-audio.py <es|ga|nl|fr>`. Russian requests fail about 60% of the time; the script retries.
 - Checks: `node tools/desk/crawl.mjs` opens every page of every desk (3,321); `tools/test-*.js`.
 - After phone app or classic changes run the app's bump-cache.
+
+## Redesign, 1 Dec 2026 (`REDESIGN.md`)
+Two fresh testers, then two more, then one, walked Fluidez with real errands; every blocking point was fixed between rounds. Home says the one next step; Lessons is a numbered contents page with English titles, counts and minutes; a unit page is a path with "x of y"; one search box finds words, verbs, tenses, grammar questions and lessons; Grammar is a reference book with one complete page per topic (74 Spanish pages; the other languages built from their cards plus 38 authored pages); Verbs shows every form. A step gets a full tick only when every answer is right, shown or self-accepted. Every lesson links to "the whole topic on one page".
+Builds added: `tools/desk/build-grammar.js <lang>`, `tools/desk/build-search.js <lang>` (run after build-es / build). Sound falls back to the phone app's recordings, then the browser's voice. Desk audio is 32 kbit.
 
 ## Open
 - Sync between devices (plan stage 5 B): not built, as asked. Until then each browser keeps its own work; the code and the backup file are the bridge.

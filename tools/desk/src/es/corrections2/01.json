@@ -1,0 +1,777 @@
+[
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Hola, buenos días.</i> Opens",
+  "replace": "<i>Hola, buenos días.</i> (Hello, good morning.) Opens"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>¿Tienes el azúcar, por favor?</i> Asks",
+  "replace": "<i>¿Tienes el azúcar, por favor?</i> (Do you have the sugar, please?) Asks"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Soy Sam.</i> Gives",
+  "replace": "<i>Soy Sam.</i> (I'm Sam.) Gives"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Me llamo Sam</i> does",
+  "replace": "<i>Me llamo Sam</i> (My name is Sam) does"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>¿Cómo te llamas?</i> Asks",
+  "replace": "<i>¿Cómo te llamas?</i> (What's your name?) Asks"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>¿De dónde eres?</i> Asks",
+  "replace": "<i>¿De dónde eres?</i> (Where are you from?) Asks"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Soy de aquí, de Bogotá.</i> Says",
+  "replace": "<i>Soy de aquí, de Bogotá.</i> (I'm from here, from Bogotá.) Says"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>¿Y tú?</i> Sends",
+  "replace": "<i>¿Y tú?</i> (And you?) Sends"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Quiero aprender español.</i> Says",
+  "replace": "<i>Quiero aprender español.</i> (I want to learn Spanish.) Says"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "(<i>quiero un café</i>) or plus an action (<i>quiero aprender</i>)",
+  "replace": "(<i>quiero un café</i>, I want a coffee) or plus an action (<i>quiero aprender</i>, I want to learn)"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>¿Tienes WhatsApp?</i> The same",
+  "replace": "<i>¿Tienes WhatsApp?</i> (Do you have WhatsApp?) The same"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Yo quiero practicar inglés.</i> Laura",
+  "replace": "<i>Yo quiero practicar inglés.</i> (I want to practise English.) Laura"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Hola, soy ___.</i>",
+  "replace": "<i>Hola, soy ___.</i> (Hi, I'm ___.)"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Soy de ___.</i>",
+  "replace": "<i>Soy de ___.</i> (I'm from ___.)"
+ },
+ {
+  "id": "dlg-presentarse",
+  "find": "<i>Quiero aprender español. ¿Y tú?</i><br><br>",
+  "replace": "<i>Quiero aprender español. ¿Y tú?</i> (I want to learn Spanish. And you?)<br><br>"
+ },
+ {
+  "id": "gr-cognados-a1",
+  "find": "<i>la nación</i>, <i>la ciudad</i>",
+  "replace": "<i>la nación</i> (the nation), <i>la ciudad</i> (the city)"
+ },
+ {
+  "id": "fn-responder-saludo-a2",
+  "find": "<i>¿Qué tal?<br>Bien, ¿y tú?</i><br>The answer",
+  "replace": "<i>¿Qué tal?<br>Bien, ¿y tú?</i><br>How are you?<br>Fine, and you?<br>The answer"
+ },
+ {
+  "id": "fn-responder-saludo-a2",
+  "find": "and not <i>*¿Cómo estás usted?</i>",
+  "replace": "and not <i>¿Cómo estás usted?</i>"
+ },
+ {
+  "id": "nt-origen-a1",
+  "find": "<i>es cubano</i>, not <i>*es Cubano</i>",
+  "replace": "<i>es cubano</i> (he is Cuban), not <i>es Cubano</i>"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "<i>¿María Sánchez?<br>Sí, soy yo.</i><br>Not",
+  "replace": "<i>¿María Sánchez?<br>Sí, soy yo.</i><br>María Sánchez?<br>Yes, it's me.<br>Not"
+ },
+ {
+  "id": "fn-identificar-a1",
+  "find": "Confirming identity is <i>soy yo</i>,",
+  "replace": "Confirming identity is <i>soy yo</i> (it's me),"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>gracias por la ayuda</i>, <i>gracias por todo</i>",
+  "replace": "<i>gracias por la ayuda</i> (thanks for the help), <i>gracias por todo</i> (thanks for everything)"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>gracias por venir</i>, not",
+  "replace": "<i>gracias por venir</i> (thanks for coming), not"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>De nada</i> is the neutral",
+  "replace": "<i>De nada</i> (you're welcome) is the neutral"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>Nada, nada</i> waves",
+  "replace": "<i>Nada, nada</i> (it's nothing) waves"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>No hay de qué</i> is",
+  "replace": "<i>No hay de qué</i> (don't mention it) is"
+ },
+ {
+  "id": "fn-agradecer-a1",
+  "find": "<i>con gusto</i> is",
+  "replace": "<i>con gusto</i> (with pleasure) is"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "<i>¿Qué es esto?</i>, <i>¿Qué estudias?</i>.",
+  "replace": "<i>¿Qué es esto?</i> (What is this?), <i>¿Qué estudias?</i> (What do you study?)."
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "(<i>¿Dónde vives?</i>)",
+  "replace": "(<i>¿Dónde vives?</i>, where do you live?)"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "(<i>¿Cómo te llamas?</i>)",
+  "replace": "(<i>¿Cómo te llamas?</i>, what's your name?)"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "<i>No sé dónde vive</i>, not <i>*donde</i>",
+  "replace": "<i>No sé dónde vive</i> (I don't know where he lives), not <i>donde</i>"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "<i>Como no vino, me fui</i>, \"since\"",
+  "replace": "<i>Como no vino, me fui</i> (Since he didn't come, I left)"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "produces <i>*cuánto hermanas</i> instead of <i>cuántas hermanas</i>",
+  "replace": "produces the wrong <i>cuánto hermanas</i> instead of <i>cuántas hermanas</i> (how many sisters)"
+ },
+ {
+  "id": "gr-interrogativos-a1",
+  "find": "there is no feminine form <i>*quiéna</i>",
+  "replace": "there is no feminine form <i>quiéna</i>"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "<i>Es alemán ↓.</i>",
+  "replace": "<i>Es alemán ↓.</i> (He's German.)"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "<i>¿Tienes hambre ↑?</i> between friends, <i>¿Es usted el nuevo director ↑?</i> with a stranger",
+  "replace": "<i>¿Tienes hambre ↑?</i> (Are you hungry?) between friends, <i>¿Es usted el nuevo director ↑?</i> (Are you the new director?) with a stranger"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "<i>¿Qué hora es ↓?</i>",
+  "replace": "<i>¿Qué hora es ↓?</i> (What time is it?)"
+ },
+ {
+  "id": "dc-entonacion-a1",
+  "find": "(<i>¿dónde vives ↑?</i>)",
+  "replace": "(<i>¿dónde vives ↑?</i>, where do you live?)"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "<i>ustedes trabajan</i>.",
+  "replace": "<i>ustedes trabajan</i> (you all work)."
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "<i>Trabajo en un hospital</i>, while",
+  "replace": "<i>Trabajo en un hospital</i> (I work in a hospital), while"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "<i>Yo prefiero café, ella prefiere té.</i>",
+  "replace": "<i>Yo prefiero café, ella prefiere té.</i> (I prefer coffee, she prefers tea.)"
+ },
+ {
+  "id": "gr-pronombre-sujeto-a1",
+  "find": "the natural slip: <i>*usted trabajas</i>.",
+  "replace": "the natural slip: not <i>usted trabajas</i>."
+ },
+ {
+  "id": "fn-pedir-informacion-a1",
+  "find": "<i>¿Té o café?</i> needs",
+  "replace": "<i>¿Té o café?</i> (Tea or coffee?) needs"
+ },
+ {
+  "id": "fn-pedir-informacion-a1",
+  "find": "<i>¿Té o café?</i> is complete. <i>¿Quieres té o café?</i> is just",
+  "replace": "<i>¿Té o café?</i> (Tea or coffee?) is complete. <i>¿Quieres té o café?</i> (Do you want tea or coffee?) is just"
+ },
+ {
+  "id": "fn-pedir-informacion-a1",
+  "find": "<i>¿Cuántos años tienes?</i> uses",
+  "replace": "<i>¿Cuántos años tienes?</i> (How old are you?) uses"
+ },
+ {
+  "id": "fn-no-entiendo-a1",
+  "find": "<i>¿Cómo se dice \"receipt\" en español?</i> asks",
+  "replace": "<i>¿Cómo se dice \"receipt\" en español?</i> (How do you say \"receipt\" in Spanish?) asks"
+ },
+ {
+  "id": "fn-no-entiendo-a1",
+  "find": "<i>¿Qué significa \"chévere\"?</i> asks",
+  "replace": "<i>¿Qué significa \"chévere\"?</i> (What does \"chévere\" mean?) asks"
+ },
+ {
+  "id": "fn-no-entiendo-a1",
+  "find": "<i>Perdón, no entiendo. ¿Más despacio, por favor?</i> Most",
+  "replace": "<i>Perdón, no entiendo. ¿Más despacio, por favor?</i> (Sorry, I don't understand. Slower, please?) Most"
+ },
+ {
+  "id": "fn-no-entiendo-a1",
+  "find": "<i>No entiendo</i> and <i>no sé</i> are different.",
+  "replace": "<i>No entiendo</i> (I don't understand) and <i>no sé</i> (I don't know) are different."
+ },
+ {
+  "id": "fn-no-entiendo-a1",
+  "find": "<i>¿Cómo se dice…?</i> asks for the Spanish word; <i>¿Qué significa…?</i> asks what a Spanish word means. Swap them and <i>¿Qué significa \"receipt\"?</i> asks",
+  "replace": "<i>¿Cómo se dice…?</i> (How do you say…?) asks for the Spanish word; <i>¿Qué significa…?</i> (What does… mean?) asks what a Spanish word means. Swap them and <i>¿Qué significa \"receipt\"?</i> (What does \"receipt\" mean?) asks"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "<i>Salgo de casa a las siete. Hago ejercicio por la mañana. Pongo música en el carro.</i>",
+  "replace": "<i>Salgo de casa a las siete. Hago ejercicio por la mañana. Pongo música en el carro.</i> (I leave home at seven. I exercise in the morning. I put music on in the car.)"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "<i>¿Qué haces los sábados?</i>",
+  "replace": "<i>¿Qué haces los sábados?</i> (What do you do on Saturdays?)"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "<i>*Teno</i>, <i>*hazo</i> and <i>*salo</i> are what",
+  "replace": "<i>Teno</i>, <i>hazo</i> and <i>salo</i> are not Spanish: they are what"
+ },
+ {
+  "id": "gr-presente-yo-irregular-a1",
+  "find": "<i>*Salges</i> and <i>*pongen</i> carry it",
+  "replace": "Not <i>salges</i> or <i>pongen</i>: they carry it"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "(<i>*hotels</i>)",
+  "replace": "(<i>hotels</i>, not <i>hoteles</i>)"
+ },
+ {
+  "id": "gr-numero-sustantivos-a1",
+  "find": "<i>hoteles</i>, not <i>*hotels</i>.",
+  "replace": "<i>hoteles</i>, not <i>hotels</i>."
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "(<i>un hombre feliz</i>, <i>una mujer feliz</i>)",
+  "replace": "(<i>un hombre feliz</i>, a happy man; <i>una mujer feliz</i>, a happy woman)"
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "<i>*feliza</i>, <i>*azula</i> are wrong",
+  "replace": "<i>feliza</i> and <i>azula</i> are wrong"
+ },
+ {
+  "id": "gr-genero-adjetivo-a1",
+  "find": "not <i>*alemána</i>",
+  "replace": "not <i>alemána</i>"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "Not <i>*el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>)",
+  "replace": "Not <i>el cuatro piso</i>: a cardinal in front counts (<i>cuatro pisos</i>, four floors)"
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "it is fine: <i>el piso cuatro</i>.",
+  "replace": "it is fine: <i>el piso cuatro</i> (floor number four)."
+ },
+ {
+  "id": "nt-cantidad-numerica-a1",
+  "find": "<i>*el cuatro piso</i> for \"the fourth floor\"",
+  "replace": "<i>el cuatro piso</i> for \"the fourth floor\""
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "<i>*yo no también</i> is wrong",
+  "replace": "<i>yo no también</i> is wrong"
+ },
+ {
+  "id": "gr-adverbios-afirmacion-negacion-a1",
+  "find": "<i>Yo tampoco fumo</i>.",
+  "replace": "<i>Yo tampoco fumo</i> (I don't smoke either)."
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "<i>mi libro / mis libros</i>, <i>tu casa / tus casas</i>",
+  "replace": "<i>mi libro / mis libros</i> (my book / my books), <i>tu casa / tus casas</i> (your house / your houses)"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "<i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i>",
+  "replace": "<i>nuestro libro, nuestra casa, nuestros libros, nuestras casas</i> (our book, our house, our books, our houses)"
+ },
+ {
+  "id": "gr-posesivos-forma-a1",
+  "find": "<i>*mia libro</i> does not exist",
+  "replace": "<i>mia libro</i> does not exist"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>tengo tres hermanos</i> tells",
+  "replace": "<i>tengo tres hermanos</i> (I have three siblings) tells"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>tengo dos hermanos</i>, <i>tiene tres hijos</i>",
+  "replace": "<i>tengo dos hermanos</i> (I have two siblings), <i>tiene tres hijos</i> (he or she has three children)"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "(<i>mi hermano pequeño</i>)",
+  "replace": "(<i>mi hermano pequeño</i>, my younger brother)"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>¿Tienes hermanos?</i> is one",
+  "replace": "<i>¿Tienes hermanos?</i> (Do you have siblings?) is one"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "<i>Sí, dos: una hermana mayor y un hermano pequeño.</i>",
+  "replace": "<i>Sí, dos: una hermana mayor y un hermano pequeño.</i> (Yes, two: an older sister and a younger brother.)"
+ },
+ {
+  "id": "nt-familia-a1",
+  "find": "Tengo 30 años, never <i>soy 30</i>",
+  "replace": "<i>Tengo 30 años</i> (I'm 30), never <i>soy 30</i>"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "(<i>hay pan</i>)",
+  "replace": "(<i>hay pan</i>, there is bread)"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>Hay una farmacia</i> ✓. <i>*Hay la farmacia</i> ✗: if the pharmacy is already known, you want <i>La farmacia está en esta calle</i>.",
+  "replace": "<i>Hay una farmacia</i> (There's a pharmacy) is right. Not <i>Hay la farmacia</i>: if the pharmacy is already known, you want <i>La farmacia está en esta calle</i> (The pharmacy is on this street)."
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>Mi barrio tiene dos farmacias</i> puts",
+  "replace": "<i>Mi barrio tiene dos farmacias</i> (My neighbourhood has two pharmacies) puts"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>En mi barrio hay dos farmacias</i> just",
+  "replace": "<i>En mi barrio hay dos farmacias</i> (In my neighbourhood there are two pharmacies) just"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>Sin azúcar, por favor.</i>",
+  "replace": "<i>Sin azúcar, por favor.</i> (Without sugar, please.)"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>hay una farmacia</i>, <i>hay dos farmacias</i>. Giving it a plural, <i>*han dos farmacias</i>,",
+  "replace": "<i>hay una farmacia</i> (there is a pharmacy), <i>hay dos farmacias</i> (there are two pharmacies). Giving it a plural, as in <i>han dos farmacias</i>,"
+ },
+ {
+  "id": "nt-existencia-a1",
+  "find": "<i>*Mi barrio hay dos farmacias</i> is wrong; either <i>En mi barrio hay…</i> or <i>Mi barrio tiene…</i>.",
+  "replace": "<i>Mi barrio hay dos farmacias</i> is wrong; either <i>En mi barrio hay…</i> (in my neighbourhood there are…) or <i>Mi barrio tiene…</i> (my neighbourhood has…)."
+ },
+ {
+  "id": "gr-presente-irregular-a2",
+  "find": "<i>*Quieremos</i> and <i>*duermimos</i> are the commonest errors here; it is <i>queremos</i> and <i>dormimos</i>.",
+  "replace": "<i>Quieremos</i> and <i>duermimos</i> are the commonest errors here; it is <i>queremos</i> (we want) and <i>dormimos</i> (we sleep)."
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "not <i>*Estudiando es importante</i>",
+  "replace": "not <i>Estudiando es importante</i>"
+ },
+ {
+  "id": "gr-infinitivo-usos-a1",
+  "find": "(<i>quiero ir, me gusta estudiar</i>)",
+  "replace": "(<i>quiero ir, me gusta estudiar</i>: I want to go, I like to study)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>Voy a trabajar. Laura va a trabajar. Mis amigos van a trabajar.</i>",
+  "replace": "<i>Voy a trabajar. Laura va a trabajar. Mis amigos van a trabajar.</i> (I'm going to work. Laura is going to work. My friends are going to work.)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>No voy a trabajar mañana.</i>",
+  "replace": "<i>No voy a trabajar mañana.</i> (I'm not going to work tomorrow.)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>Esta noche vamos a cocinar en casa.</i> <i>Voy a estudiar más tarde.</i>",
+  "replace": "<i>Esta noche vamos a cocinar en casa.</i> (Tonight we're going to cook at home.) <i>Voy a estudiar más tarde.</i> (I'm going to study later.)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>¿Qué vas a hacer el fin de semana?</i> To someone you call <i>usted</i>: <i>¿Qué va a hacer?</i> To a group: <i>¿Qué van a hacer?</i>",
+  "replace": "<i>¿Qué vas a hacer el fin de semana?</i> (What are you going to do at the weekend?) To someone you call <i>usted</i>: <i>¿Qué va a hacer?</i> (What are you going to do?) To a group: <i>¿Qué van a hacer?</i> (What are you all going to do?)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>Voy a descansar.</i>",
+  "replace": "<i>Voy a descansar.</i> (I'm going to rest.)"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>*Voy comer</i> drops",
+  "replace": "<i>Voy comer</i> drops"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "just the same: <i>voy a comer</i>.",
+  "replace": "just the same: <i>voy a comer</i> (I'm going to eat)."
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>Vamos a ir</i> looks",
+  "replace": "<i>Vamos a ir</i> (We're going to go) looks"
+ },
+ {
+  "id": "gr-ir-a-infinitivo-a1",
+  "find": "<i>Mañana vamos a ir al centro.</i>",
+  "replace": "<i>Mañana vamos a ir al centro.</i> (Tomorrow we're going to go downtown.)"
+ },
+ {
+  "id": "fn-dirigirse-a1",
+  "find": "<i>Buenos días / buenas tardes / buenas noches</i> works",
+  "replace": "<i>Buenos días / buenas tardes / buenas noches</i> (good morning / good afternoon / good evening or night) works"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Llegué a las ocho. Pedí un café.</i>",
+  "replace": "<i>Llegué a las ocho. Pedí un café.</i> (I arrived at eight. I ordered a coffee.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Era tarde. Había mucha gente.</i> Spanish",
+  "replace": "<i>Era tarde. Había mucha gente.</i> (It was late. There were lots of people.) Spanish"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Era tarde.</i> <i>Era muy simpática.</i>",
+  "replace": "<i>Era tarde.</i> (It was late.) <i>Era muy simpática.</i> (She was very nice.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>El banco estaba cerrado.</i> <i>Estaba cansado.</i>",
+  "replace": "<i>El banco estaba cerrado.</i> (The bank was closed.) <i>Estaba cansado.</i> (He was tired.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Tenía hambre.</i> <i>Tenía veinte años.</i>",
+  "replace": "<i>Tenía hambre.</i> (I was hungry.) <i>Tenía veinte años.</i> (I was twenty.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Había mucha gente.</i> <i>No había taxis.</i>",
+  "replace": "<i>Había mucha gente.</i> (There were lots of people.) <i>No había taxis.</i> (There were no taxis.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Había un perro en la puerta. Había tres perros en la puerta.</i>",
+  "replace": "<i>Había un perro en la puerta. Había tres perros en la puerta.</i> (There was a dog at the door. There were three dogs at the door.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Era sábado y hacía calor. Fuimos a la playa.</i>",
+  "replace": "<i>Era sábado y hacía calor. Fuimos a la playa.</i> (It was Saturday and it was hot. We went to the beach.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Llegué tarde al trabajo porque había mucho tráfico.</i>",
+  "replace": "<i>Llegué tarde al trabajo porque había mucho tráfico.</i> (I got to work late because there was a lot of traffic.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>Tenía un perro.</i>",
+  "replace": "<i>Tenía un perro.</i> (I had a dog.)"
+ },
+ {
+  "id": "gr-imperfecto-estados-a1",
+  "find": "<i>la tienda estaba cerrada</i> is a state at that moment, <i>la tienda era pequeña</i> is",
+  "replace": "<i>la tienda estaba cerrada</i> (the shop was closed) is a state at that moment, <i>la tienda era pequeña</i> (the shop was small) is"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "<i>No hay ninguna farmacia en esta calle.</i>",
+  "replace": "<i>No hay ninguna farmacia en esta calle.</i> (There isn't a single pharmacy on this street.)"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "<i>ningunas ganas</i>",
+  "replace": "<i>ningunas ganas</i> (no desire at all)"
+ },
+ {
+  "id": "nt-existencia-inexistencia-a2",
+  "find": "<i>No hay nada</i>, but",
+  "replace": "<i>No hay nada</i> (There is nothing), but"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "<i>A mi hermano le gusta el fútbol</i>",
+  "replace": "<i>A mi hermano le gusta el fútbol</i> (My brother likes football)"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "<i>me encanta</i>, <i>me duele</i>",
+  "replace": "<i>me encanta</i> (I love it), <i>me duele</i> (it hurts me)"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "<i>Me encanta el chocolate</i> is nearer",
+  "replace": "<i>Me encanta el chocolate</i> (I love chocolate) is nearer"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "<i>Me encantan los chocolates</i> goes",
+  "replace": "<i>Me encantan los chocolates</i> (I love chocolates) goes"
+ },
+ {
+  "id": "gr-verbos-predicativos-tipos-a2",
+  "find": "<i>*Yo encanto el chocolate</i> is wrong.",
+  "replace": "<i>Yo encanto el chocolate</i> (I love chocolate, in English word order) is wrong."
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>Ella me llama.</i>",
+  "replace": "<i>Ella me llama.</i> (She calls me.)"
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>No te entiendo.</i> <i>No me gusta.</i>",
+  "replace": "<i>No te entiendo.</i> (I don't understand you.) <i>No me gusta.</i> (I don't like it.)"
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>¿Me ayudas con esto?</i>",
+  "replace": "<i>¿Me ayudas con esto?</i> (Can you help me with this?)"
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>*Llamo te</i> follows English word order. The little word goes before the verb: <i>te llamo</i>.",
+  "replace": "<i>Llamo te</i> follows English word order. The little word goes before the verb: <i>te llamo</i> (I call you)."
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>no te entiendo</i>, never <i>*te no entiendo</i>.",
+  "replace": "<i>no te entiendo</i> (I don't understand you), never <i>te no entiendo</i>."
+ },
+ {
+  "id": "gr-pronombres-me-te-nos-a1",
+  "find": "<i>¿Me puede ayudar?</i>",
+  "replace": "<i>¿Me puede ayudar?</i> (Can you help me?)"
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "<i>*el mi hermana</i>, <i>*la este libro</i> are both impossible",
+  "replace": "<i>el mi hermana</i> and <i>la este libro</i> are both impossible"
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "<i>Voy a El Salvador</i>, not <i>*Voy al Salvador</i>.",
+  "replace": "<i>Voy a El Salvador</i> (I'm going to El Salvador), not <i>Voy al Salvador</i>."
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "<i>Me gusta LA paella</i>, not <i>*Me gusta paella</i>.",
+  "replace": "<i>Me gusta LA paella</i> (I like paella), not <i>Me gusta paella</i>."
+ },
+ {
+  "id": "gr-articulo-definido-a1",
+  "find": "<i>me gusta el chocolate</i>, not <i>*me gusta chocolate</i>.",
+  "replace": "<i>me gusta el chocolate</i> (I like chocolate), not <i>me gusta chocolate</i>."
+ },
+ {
+  "id": "dc-conectores-a1",
+  "find": "not <i>*no también</i>",
+  "replace": "not <i>no también</i>"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "<i>este libro</i>, never <i>*libro este</i>.",
+  "replace": "<i>este libro</i> (this book), never <i>libro este</i>."
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "never <i>*el este libro</i>. English",
+  "replace": "never <i>el este libro</i>. English"
+ },
+ {
+  "id": "gr-demostrativos-distribucion-a1",
+  "find": "<i>*el este libro</i> is wrong, just <i>este libro</i>.",
+  "replace": "<i>el este libro</i> is wrong, just <i>este libro</i> (this book)."
+ },
+ {
+  "id": "nt-evaluacion-general-a1",
+  "find": "<i>un buen libro</i> (note",
+  "replace": "<i>un buen libro</i> (a good book; note"
+ },
+ {
+  "id": "nt-evaluacion-general-a1",
+  "find": "<i>una película mala</i>.",
+  "replace": "<i>una película mala</i> (a bad film)."
+ },
+ {
+  "id": "nt-evaluacion-general-a1",
+  "find": "<i>Estoy bien</i>, <i>Canta muy bien</i>.",
+  "replace": "<i>Estoy bien</i> (I'm well), <i>Canta muy bien</i> (He or she sings very well)."
+ },
+ {
+  "id": "nt-evaluacion-general-a1",
+  "find": "<i>estoy bien</i>, not <i>*estoy bueno</i>",
+  "replace": "<i>estoy bien</i> (I'm well), not <i>estoy bueno</i>"
+ },
+ {
+  "id": "nt-evaluacion-general-a1",
+  "find": "<i>un buen libro</i>, but <i>una buena idea</i> keeps",
+  "replace": "<i>un buen libro</i> (a good book), but <i>una buena idea</i> (a good idea) keeps"
+ },
+ {
+  "id": "fn-acuerdo-a1",
+  "find": "(<i>Sí, muy bonito</i>)",
+  "replace": "(<i>Sí, muy bonito</i>: Yes, very nice)"
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>Quiero un café</i> says",
+  "replace": "<i>Quiero un café</i> (I want a coffee) says"
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>Me gustaría un café.</i> <i>Me gustaría reservar una mesa.</i>",
+  "replace": "<i>Me gustaría un café.</i> (I would like a coffee.) <i>Me gustaría reservar una mesa.</i> (I would like to reserve a table.)"
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>Quería un jugo de mango.</i> <i>Quería preguntar una cosa.</i>",
+  "replace": "<i>Quería un jugo de mango.</i> (I would like a mango juice.) <i>Quería preguntar una cosa.</i> (I would like to ask something.)"
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>¿Podría traerme la cuenta?</i>",
+  "replace": "<i>¿Podría traerme la cuenta?</i> (Could you bring me the bill?)"
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>*Gustaría un café</i> has lost the person who would like it, just as <i>*gusta el café</i> would.",
+  "replace": "<i>Gustaría un café</i> has lost the person who would like it, just as <i>gusta el café</i> would."
+ },
+ {
+  "id": "fn-cortesia-condicional-a1",
+  "find": "<i>¿Podría traer…?</i>, never <i>*¿Podría trae…?</i>",
+  "replace": "<i>¿Podría traer…?</i> (Could you bring…?), never <i>¿Podría trae…?</i>"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "<i>¿Qué libro prefieren?</i> leaves",
+  "replace": "<i>¿Qué libro prefieren?</i> (Which book do you prefer?) leaves"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "(<i>...el jugo de naranja o el jugo de limón?</i>)",
+  "replace": "(<i>...el jugo de naranja o el jugo de limón?</i>, ...the orange juice or the lemon juice?)"
+ },
+ {
+  "id": "fn-preguntar-preferencias-a2",
+  "find": "<i>¿Cuál es tu... favorito/preferido?</i> asks",
+  "replace": "<i>¿Cuál es tu... favorito/preferido?</i> (What is your... favourite?) asks"
+ },
+ {
+  "id": "task-gustos",
+  "find": "<i>No me gusta el frío.<br>A mí tampoco.</i><br>Saying <i>a mí también</i> there",
+  "replace": "<i>No me gusta el frío.<br>A mí tampoco.</i><br>I don't like the cold.<br>Me neither.<br>Saying <i>a mí también</i> (me too) there"
+ },
+ {
+  "id": "nt-referencias-generales-a1",
+  "find": "(<i>*en el lunes</i> is wrong)",
+  "replace": "(<i>en el lunes</i> is wrong)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>El lunes tengo clase</i> is about next Monday; <i>los lunes tengo clase</i> is a habit.",
+  "replace": "<i>El lunes tengo clase</i> (I have class on Monday) is about next Monday; <i>los lunes tengo clase</i> (I have class on Mondays) is a habit."
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>Hoy es martes.</i>",
+  "replace": "<i>Hoy es martes.</i> (Today is Tuesday.)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>el 5 de mayo de 2024</i>",
+  "replace": "<i>el 5 de mayo de 2024</i> (5 May 2024)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>¿Qué fecha es hoy?</i> and answer <i>Hoy es 3 de junio</i>.",
+  "replace": "<i>¿Qué fecha es hoy?</i> (What's the date today?) and answer <i>Hoy es 3 de junio</i> (Today is 3 June)."
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>el primero de enero</i>",
+  "replace": "<i>el primero de enero</i> (the first of January)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>Es el 12 de octubre.</i>",
+  "replace": "<i>Es el 12 de octubre.</i> (It's 12 October.)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>Nací el 3 de marzo de 1990.</i> <i>Nací en 1995.</i>",
+  "replace": "<i>Nací el 3 de marzo de 1990.</i> (I was born on 3 March 1990.) <i>Nací en 1995.</i> (I was born in 1995.)"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>*En lunes</i> and <i>*en el lunes</i> translate",
+  "replace": "<i>En lunes</i> and <i>en el lunes</i> translate"
+ },
+ {
+  "id": "nt-dias-fechas-a1",
+  "find": "<i>el martes</i>, <i>en mayo</i>. The English",
+  "replace": "<i>el martes</i> (on Tuesday), <i>en mayo</i> (in May). The English"
+ },
+ {
+  "id": "gr-pronombre-se-a1",
+  "find": "<i>él se levanta</i> and <i>ellos se levantan</i>",
+  "replace": "<i>él se levanta</i> (he gets up) and <i>ellos se levantan</i> (they get up)"
+ },
+ {
+  "id": "gr-pronombre-se-a1",
+  "find": "there is no <i>*ses</i>",
+  "replace": "there is no <i>ses</i>"
+ },
+ {
+  "id": "gr-pronombre-se-a1",
+  "find": "<i>se habla español</i>",
+  "replace": "<i>se habla español</i>, Spanish is spoken"
+ }
+]

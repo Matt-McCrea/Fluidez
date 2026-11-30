@@ -3041,7 +3041,7 @@ window.SCRIPTS_A1 = {
     { q: "Who can't go on Friday?", es: "No podemos ir el viernes.",
       options: ["We can't", "I can't", "They can't"], answer: 0,
       why: "*Podemos*: we. For *nosotros* the vowel stays plain; I would be *puedo*." },
-    { q: "When do they play football?", es: "Los martes jugamos fútbol.",
+    { q: "When do the speakers play football?", es: "Los martes jugamos fútbol.",
       options: ["Every Tuesday", "This Tuesday", "Last Tuesday"], answer: 0,
       why: "*Los martes*: every Tuesday, a habit." }
   ],
@@ -4198,7 +4198,7 @@ window.SCRIPTS_A1 = {
     { q: "What was the party like?", es: "Había mucha gente y la música era muy buena.",
       options: ["Packed, with good music", "Quiet, with no music at all", "Small, with bad music"], answer: 0,
       why: "*Había mucha gente*: there were lots of people. *Era muy buena*: it was very good." },
-    { q: "What did they do?", es: "Era domingo. Hacía sol. Salimos a caminar.",
+    { q: "What did the speaker and friends do?", es: "Era domingo. Hacía sol. Salimos a caminar.",
       options: ["They went for a walk", "They sat in the sun", "They slept all Sunday"], answer: 0,
       why: "*Salimos* tells what happened. *Era domingo* and *hacía sol* only set the scene." },
     { q: "How old was Laura when she came to Bogotá?", es: "Cuando llegué a Bogotá, tenía veinte años.",

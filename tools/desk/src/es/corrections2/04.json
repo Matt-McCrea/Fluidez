@@ -1,0 +1,362 @@
+[
+ {
+  "id": "task-a2-gestion",
+  "find": "<i>¿Aló?</i> (Spain:",
+  "replace": "<i>¿Aló?</i> (Hello?; Spain:"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "<i>Es que…</i> introduces",
+  "replace": "<i>Es que…</i> (The thing is…) introduces"
+ },
+ {
+  "id": "task-a2-gestion",
+  "find": "<i>Quería cambiar esto, es que me queda pequeño.</i>",
+  "replace": "<i>Quería cambiar esto, es que me queda pequeño.</i> (I wanted to change this, the thing is it is too small for me.)"
+ },
+ {
+  "id": "fn-preguntar-estado-animo-a2",
+  "find": "<i>¿Qué tal estás?</i> and <i>¿Cómo estás?</i> ask",
+  "replace": "<i>¿Qué tal estás?</i> (How are you?) and <i>¿Cómo estás?</i> (How are you?) ask"
+ },
+ {
+  "id": "fn-preguntar-estado-animo-a2",
+  "find": "<i>¿Estás bien?</i> is not a general",
+  "replace": "<i>¿Estás bien?</i> (Are you OK?) is not a general"
+ },
+ {
+  "id": "fn-preguntar-estado-animo-a2",
+  "find": "Asking <i>¿Estás bien?</i> as a plain",
+  "replace": "Asking <i>¿Estás bien?</i> (Are you OK?) as a plain"
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "<i>Felicitaciones por el ascenso</i>, <i>Felicidades por tu santo</i>.",
+  "replace": "<i>Felicitaciones por el ascenso</i> (Congratulations on the promotion), <i>Felicidades por tu santo</i> (Congratulations on your saint's day)."
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "<i>Felicitaciones por haber aprobado</i>.",
+  "replace": "<i>Felicitaciones por haber aprobado</i> (Congratulations on passing)."
+ },
+ {
+  "id": "fn-felicitar-a2",
+  "find": "there is no <i>*felicidad</i> as a greeting, though <i>la felicidad</i> is",
+  "replace": "there is no singular <i>felicidad</i> as a greeting, though <i>la felicidad</i> (happiness) is"
+ },
+ {
+  "id": "gr-formulas-subjuntivo-a2",
+  "find": "<i>¡Que le vaya bien!</i> <i>¡Que se mejore!</i>",
+  "replace": "<i>¡Que le vaya bien!</i> (All the best!) <i>¡Que se mejore!</i> (Get well soon!)"
+ },
+ {
+  "id": "gr-formulas-subjuntivo-a2",
+  "find": "<i>¿Crees que va a hacer sol?</i> <i>¡Ojalá!</i>",
+  "replace": "<i>¿Crees que va a hacer sol?</i> (Do you think it will be sunny?) <i>¡Ojalá!</i> (I hope so!)"
+ },
+ {
+  "id": "gr-formulas-subjuntivo-a2",
+  "find": "<i>Ojalá que te mejores pronto.</i>",
+  "replace": "<i>Ojalá que te mejores pronto.</i> (I hope you get better soon.)"
+ },
+ {
+  "id": "gr-formulas-subjuntivo-a2",
+  "find": "to a friend: <i>No te preocupes.</i> To someone you call <i>usted</i>: <i>No se preocupe.</i>",
+  "replace": "to a friend: <i>No te preocupes.</i> (Do not worry.) To someone you call <i>usted</i>: <i>No se preocupe.</i> (Do not worry.)"
+ },
+ {
+  "id": "gr-formulas-subjuntivo-a2",
+  "find": "<i>*¡Que te mejoras!</i> uses the ordinary present.",
+  "replace": "Not <i>¡Que te mejoras!</i>, which uses the ordinary present."
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "<i>¿Quieres...?</i> asks plainly. <i>¿Te gustaría...?</i> reads",
+  "replace": "<i>¿Quieres...?</i> (Do you want...?) asks plainly. <i>¿Te gustaría...?</i> (Would you like...?) reads"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "<i>¿Te gustaría un café?</i> but <i>¿Te gustarían unas vacaciones?</i>",
+  "replace": "<i>¿Te gustaría un café?</i> (Would you like a coffee?) but <i>¿Te gustarían unas vacaciones?</i> (Would you like a holiday?)"
+ },
+ {
+  "id": "fn-preguntar-deseos-a2",
+  "find": "<i>Sí, me encantaría</i> accepts warmly; <i>La verdad es que no tengo muchas ganas</i> declines",
+  "replace": "<i>Sí, me encantaría</i> (Yes, I would love to) accepts warmly; <i>La verdad es que no tengo muchas ganas</i> (The truth is I do not really feel like it) declines"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "<i>¡No me digas!</i> or <i>¡No lo puedo creer!</i>. Small news gets <i>¡Ah, qué bien!</i>.",
+  "replace": "<i>¡No me digas!</i> (You do not say!) or <i>¡No lo puedo creer!</i> (I cannot believe it!). Small news gets <i>¡Ah, qué bien!</i> (Oh, how nice!)."
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "¿Cuándo empiezas?</i>",
+  "replace": "¿Cuándo empiezas?</i> (They gave me the job. Congratulations! When do you start?)"
+ },
+ {
+  "id": "task-a2-animo",
+  "find": "(<i>vaya</i>, <i>lo siento</i>)",
+  "replace": "(<i>vaya</i>, oh dear; <i>lo siento</i>, I am sorry)"
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "<i>Dentro (de)</i>, <i>fuera (de)</i>, <i>debajo (de)</i>, <i>encima (de)</i> (or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i>, <i>detrás (de)</i>, <i>alrededor (de)</i>.",
+  "replace": "<i>Dentro (de)</i> (inside), <i>fuera (de)</i> (outside), <i>debajo (de)</i> (under), <i>encima (de)</i> (on top of; or <i>arriba de</i> in much of Spanish America), <i>delante (de)</i> (in front of), <i>detrás (de)</i> (behind), <i>alrededor (de)</i> (around)."
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i> names",
+  "replace": "<i>¿Cuántos kilómetros hay desde aquí hasta Valencia?</i> (How many kilometres is it from here to Valencia?) names"
+ },
+ {
+  "id": "nt-posicion-relativa-distancia-a2",
+  "find": "<i>Desde aquí hay dos kilómetros</i>",
+  "replace": "<i>Desde aquí hay dos kilómetros</i> (From here it is two kilometres)"
+ },
+ {
+  "id": "gn-describir-lugar-a2",
+  "find": "<i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i>",
+  "replace": "<i>Todo recto y a la derecha está el baño... A la izquierda están el dormitorio... Al fondo hay una silla.</i> (Straight on and to the right is the bathroom... On the left are the bedroom... At the back there is a chair.)"
+ },
+ {
+  "id": "gn-describir-lugar-a2",
+  "find": "others: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i>",
+  "replace": "others: <i>Las casas de mis amigos son más grandes, pero no viven solos. A mí me gusta vivir solo.</i> (My friends' houses are bigger, but they do not live alone. I like living alone.)"
+ },
+ {
+  "id": "fn-dirigirse-a2",
+  "find": "with <i>perdona/perdone</i> softens",
+  "replace": "with <i>perdona/perdone</i> (excuse me) softens"
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "<i>Dentro, fuera, alrededor, al fondo, a lo largo de, enfrente</i>.",
+  "replace": "<i>Dentro, fuera, alrededor, al fondo, a lo largo de, enfrente</i> (inside, outside, around, at the back, along, opposite)."
+ },
+ {
+  "id": "task-a2-sitio",
+  "find": "<i>A cinco minutos caminando</i>, <i>a dos manzanas</i>, <i>justo al lado</i>, <i>un poco más allá</i>.",
+  "replace": "<i>A cinco minutos caminando</i> (five minutes on foot), <i>a dos manzanas</i> (two blocks away), <i>justo al lado</i> (right next door), <i>un poco más allá</i> (a little further on)."
+ },
+ {
+  "id": "gn-generos-escritos-a2",
+  "find": "(horóscopos, recetas, noticias)",
+  "replace": "(horóscopos, recetas, noticias: horoscopes, recipes, news)"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>el agua, el aula</i>.",
+  "replace": "<i>el agua, el aula</i> (the water, the classroom)."
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>el agua fría, las aguas frías</i>.",
+  "replace": "<i>el agua fría, las aguas frías</i> (the cold water, the cold waters)."
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "What does not work is <i>*Juego a tenis</i>.",
+  "replace": "What does not work is <i>Juego a tenis</i>."
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>todos los libros</i>, not <i>*los todos libros</i>",
+  "replace": "<i>todos los libros</i> (all the books), not <i>los todos libros</i>"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>los dos amigos</i>.",
+  "replace": "<i>los dos amigos</i> (the two friends)."
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>el águila negra</i>, not <i>*el águila negro</i>",
+  "replace": "<i>el águila negra</i> (the black eagle), not <i>el águila negro</i>"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "<i>*los todos libros</i> is always wrong",
+  "replace": "<i>los todos libros</i> is always wrong"
+ },
+ {
+  "id": "gr-articulo-definido-distribucion-a2",
+  "find": "never <i>*jugar a tenis</i>",
+  "replace": "never <i>jugar a tenis</i>"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>todos los días</i>, <i>todos mis amigos</i>, never a bare <i>*todo días</i>",
+  "replace": "<i>todos los días</i> (every day), <i>todos mis amigos</i> (all my friends), never a bare <i>todo días</i>"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>¿Comiste algo?<br>Todo.</i>",
+  "replace": "<i>¿Comiste algo?<br>Todo.</i> (Did you eat anything? Everything.)"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>Otro café</i>, never <i>*un otro café</i>",
+  "replace": "<i>Otro café</i> (another coffee), never <i>un otro café</i>"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "<i>el otro día</i>.",
+  "replace": "<i>el otro día</i> (the other day)."
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "(<i>demasiada gente</i>)",
+  "replace": "(<i>demasiada gente</i>, too many people)"
+ },
+ {
+  "id": "gr-cuantificadores-a2",
+  "find": "(<i>habla demasiado</i>, <i>es demasiado caro</i>)",
+  "replace": "(<i>habla demasiado</i>, he talks too much; <i>es demasiado caro</i>, it is too expensive)"
+ },
+ {
+  "id": "task-a2-escribir",
+  "find": "<i>Estaba comiendo</i>, <i>salí corriendo</i>, <i>siguió hablando</i>.",
+  "replace": "<i>Estaba comiendo</i> (I was eating), <i>salí corriendo</i> (I ran out), <i>siguió hablando</i> (he kept talking)."
+ },
+ {
+  "id": "task-a2-escribir",
+  "find": "opens <i>Estimado/a</i> or <i>Buenos días</i>, uses <i>usted</i> throughout, and closes <i>Un cordial saludo</i>.",
+  "replace": "opens <i>Estimado/a</i> (Dear) or <i>Buenos días</i> (Good morning), uses <i>usted</i> throughout, and closes <i>Un cordial saludo</i> (Kind regards)."
+ },
+ {
+  "id": "gr-articulo-definido-valores-a2",
+  "find": "<i>¿Puedes cerrar la puerta?</i>",
+  "replace": "<i>¿Puedes cerrar la puerta?</i> (Can you close the door?)"
+ },
+ {
+  "id": "gr-articulo-definido-valores-a2",
+  "find": "<i>Me duele la cabeza</i>, not <i>*Me duele mi cabeza</i>",
+  "replace": "<i>Me duele la cabeza</i> (My head hurts), not <i>Me duele mi cabeza</i>"
+ },
+ {
+  "id": "gr-articulo-definido-valores-a2",
+  "find": "<i>me lavo las manos</i>, not <i>*me lavo mis manos</i>",
+  "replace": "<i>me lavo las manos</i> (I wash my hands), not <i>me lavo mis manos</i>"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "not <i>*me duele mi dedo</i>",
+  "replace": "not <i>me duele mi dedo</i>"
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "<i>Hay dos ventanas; una está rota</i> (\"one [of them]\"",
+  "replace": "<i>Hay dos ventanas; una está rota</i> (There are two windows; one is broken. \"one [of them]\""
+ },
+ {
+  "id": "gr-articulo-indefinido-valores-a2",
+  "find": "<i>un dedo</i>, not <i>*mi dedo</i>,",
+  "replace": "<i>un dedo</i> (a finger), not <i>mi dedo</i>,"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "<i>*Gente llegó tarde</i> sounds off; Spanish prefers <i>Llegó gente tarde</i> (verb first)",
+  "replace": "<i>Gente llegó tarde</i> sounds off; Spanish prefers <i>Llegó gente tarde</i> (People arrived late; verb first)"
+ },
+ {
+  "id": "gr-nombres-escuetos-a2",
+  "find": "<i>Llegó gente</i>, not <i>*Gente llegó</i>",
+  "replace": "<i>Llegó gente</i> (People arrived), not <i>Gente llegó</i>"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "<i>la casa mía</i> (or simply <i>mi casa</i>), never <i>*la casa de mí</i>",
+  "replace": "<i>la casa mía</i> (my house; or simply <i>mi casa</i>), never <i>la casa de mí</i>"
+ },
+ {
+  "id": "gr-restrictivos-nominales-a2",
+  "find": "<i>mi hermano Juan</i>, <i>la calle Alcalá</i>, <i>el teatro Albéniz</i>, not <i>*mi hermano de Juan</i>",
+  "replace": "<i>mi hermano Juan</i> (my brother Juan), <i>la calle Alcalá</i> (Alcalá Street), <i>el teatro Albéniz</i> (the Albéniz Theatre), not <i>mi hermano de Juan</i>"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "(<i>El tomate es rojo</i>)",
+  "replace": "(<i>El tomate es rojo</i>, the tomato is red)"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "<i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i>",
+  "replace": "<i>Tiene piel, carne y semillas. La piel es suave y la carne es blanda.</i> (It has skin, flesh and seeds. The skin is smooth and the flesh is soft.)"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "<i>Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i>",
+  "replace": "<i>Una vez comí las semillas y tuve mucho dolor de estómago; nunca las volví a comer.</i> (Once I ate the seeds and had a bad stomach ache; I never ate them again.)"
+ },
+ {
+  "id": "gn-describir-objeto-a2",
+  "find": "belongs to: <i>Es tan sano como las frutas con azúcar y tiene muchas vitaminas.</i>",
+  "replace": "belongs to: <i>Es tan sano como las frutas con azúcar y tiene muchas vitaminas.</i> (It is as healthy as fruit with sugar and has lots of vitamins.)"
+ },
+ {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "find": "(<i>escribir una carta</i>) or without one (<i>trabajar</i>)",
+  "replace": "(<i>escribir una carta</i>, to write a letter) or without one (<i>trabajar</i>, to work)"
+ },
+ {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "find": "(<i>he trabajado</i>), <i>estar + gerundio</i> (<i>estoy trabajando</i>), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>)",
+  "replace": "(<i>he trabajado</i>, I have worked), <i>estar + gerundio</i> (<i>estoy trabajando</i>, I am working), <i>ir a + infinitivo</i> (<i>voy a trabajar</i>, I am going to work)"
+ },
+ {
+  "id": "gr-nucleo-verbal-tipos-a2",
+  "find": "<i>Ana es simpática</i>, never <i>*Ana tiene simpática</i>",
+  "replace": "<i>Ana es simpática</i> (Ana is nice), never <i>Ana tiene simpática</i>"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>¿Prefieres té o café?</i>",
+  "replace": "<i>¿Prefieres té o café?</i> (Do you prefer tea or coffee?)"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>¡Estoy cansado!</i>, <i>¡Qué difícil!</i>",
+  "replace": "<i>¡Estoy cansado!</i> (I am tired!), <i>¡Qué difícil!</i> (How difficult!)"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>Me ducho por la mañana</i>:",
+  "replace": "<i>Me ducho por la mañana</i> (I shower in the morning):"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>Hace frío</i>, <i>Hace dos días que estoy aquí</i>.",
+  "replace": "<i>Hace frío</i> (It is cold), <i>Hace dos días que estoy aquí</i> (I have been here for two days)."
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>*Hacen dos días</i> is a regional variant",
+  "replace": "<i>Hacen dos días</i> is a regional variant"
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "Keep it <i>Hace dos días</i> regardless.",
+  "replace": "Keep it <i>Hace dos días</i> (two days ago) regardless."
+ },
+ {
+  "id": "gr-oraciones-simples-a2",
+  "find": "<i>Hable con él</i>.",
+  "replace": "<i>Hable con él</i> (Talk to him)."
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "<i>A mí me encanta</i>, never just <i>A mí encanta</i>",
+  "replace": "<i>A mí me encanta</i> (I love it), never just <i>A mí encanta</i>"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "<i>El comienzo del curso</i> uses",
+  "replace": "<i>El comienzo del curso</i> (the start of the course) uses"
+ },
+ {
+  "id": "dc-tematizacion-a2",
+  "find": "(<i>*A mí encanta bailar</i>)",
+  "replace": "(<i>A mí encanta bailar</i> instead of <i>A mí me encanta bailar</i>, I love dancing)"
+ }
+]

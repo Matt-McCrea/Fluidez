@@ -64,11 +64,28 @@
     try { res = M.matchTranslation(given, { es: all[0], en: it.en || '', accept: more }, { accents: 'lenient' }); }
     catch (e) { return gradeWord(given, plain); }
     var say = function (h) { return String(h || '').replace(/\*([^*]+)\*/g, '"$1"'); };
+    if (!res.pass) { var syn = synonyms(given, plain); if (syn) return { ok: true, near: true, note: syn }; }
     if (res.pass) return { ok: true, near: !!res.near, note: say(res.note || (res.near && res.hint ? res.hint : '')) };
     return { ok: false, near: false, note: say(res.hint) };
   }
 
   /* a missing ñ is a typing slip like a missing accent: accepted with a note that names it, unless the plain spelling is itself another word */
+  /* a word with the same meaning in the same place is right too: autobús for bus, entero for completo */
+  var gloss = null;
+  function glossOf(w) {
+    if (!gloss) { gloss = Object.create(null); entryList().forEach(function (e) { if (e.verb || e.phrase) return; var k = fold(e.x).replace(/^(el|la|los|las|un|una) /, ''); if (k.indexOf(' ') >= 0) return; String(e.enT).toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,/]/).forEach(function (g) { g = g.trim().replace(/^(a|an|the|to) /, ''); if (g.length > 2) (gloss[k] = gloss[k] || []).push(g); }); }); }
+    var k0 = fold(w); return gloss[k0] || gloss[k0.replace(/s$/, '')] || gloss[k0.replace(/es$/, '')] || gloss[k0.replace(/a$/, 'o')] || gloss[k0.replace(/as$/, 'o')] || null;
+  }
+  function synonyms(given, list) {
+    var g = fold(given).split(' '); if (g.length < 3) return '';
+    for (var i = 0; i < list.length; i++) {
+      var m = fold(list[i]).split(' '); if (m.length !== g.length) continue; var diff = []; for (var j = 0; j < m.length; j++) if (m[j] !== g[j]) diff.push(j);
+      if (diff.length !== 1) continue; var a = glossOf(g[diff[0]]), b = glossOf(m[diff[0]]); if (!a || !b) continue;
+      var ea = /as?$/.test(g[diff[0]]) === /as?$/.test(m[diff[0]]), pa = /s$/.test(g[diff[0]]) === /s$/.test(m[diff[0]]);
+      if (pa && (ea || diff[0] === m.length - 1) && a.some(function (x) { return b.indexOf(x) >= 0; })) return 'Right. The model has "' + m[diff[0]] + '", which means the same here.';
+    }
+    return '';
+  }
   function grade(given, it) {
     var r = grade0(given, it); if (r.ok) return r;
     it = it || {}; var model = [it.x].concat(it.alts || []).reduce(function (a, p) { return a.concat(expand(p)); }, []).join(' ');

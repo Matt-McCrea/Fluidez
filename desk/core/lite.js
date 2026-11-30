@@ -31,7 +31,7 @@
       return load.p;
     }
     function build() {
-      idx = { form: {}, list: [] };
+      idx = { form: Object.create(null), list: [] };
       function add(form, ref) { if (!form) return; var k = bareW(fold(form)); (idx.form[k] = idx.form[k] || []).push(ref); }
       (window[o.glob + '_VERBS'] || []).forEach(function (v) {
         var head = v.v || v.inf, e = { x: head, en: /^to /.test(v.en) ? v.en : 'to ' + v.en, verb: v, r: v.r || v.rank || 9999 }; idx.list.push(e); add(head, { e: e });
@@ -63,7 +63,7 @@
     /* words the open chapter itself glosses */
     function glossed(k) {
       var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return [];
-      var hits = [], seen = {}; function t(g) { var key = bareW(fold(g.x)); if ((key === k || key.split(' ').pop() === k) && !seen[key] && hits.length < 3) { seen[key] = 1; hits.push(g); } }
+      var hits = [], seen = Object.create(null); function t(g) { var key = bareW(fold(g.x)); if ((key === k || key.split(' ').pop() === k) && !seen[key] && hits.length < 3) { seen[key] = 1; hits.push(g); } }
       (c.lessons || []).forEach(function (l) { (l.words || []).forEach(t); }); (c.story || []).concat(c.texts || []).forEach(function (s) { (s.gloss || []).forEach(t); });
       return hits;
     }

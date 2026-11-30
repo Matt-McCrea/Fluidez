@@ -1,6 +1,6 @@
 /* node tools/desk/lessons-review.js export | apply : batches of Spanish lesson bodies for a truth review, and exact corrections back into data/strand-lessons.js */
 const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.resolve(__dirname,'../..')+'/';
-const IN=R+'tools/desk/src/es/review-in/',OUT=R+'tools/desk/src/es/corrections/';
+const IN=R+'tools/desk/src/es/review-in/',OUT=R+'tools/desk/src/es/'+(process.argv[3]||'corrections')+'/';
 if(process.argv[2]==='export'){const c={window:{}};vm.createContext(c);vm.runInContext('var window=this.window;'+fs.readFileSync(R+'data/strand-lessons.js','utf8'),c);const L=c.window.STRAND_LESSONS,by={};L.forEach(l=>by[l.id]=l);
  const cc={window:{}};vm.runInNewContext(fs.readFileSync(R+'desk/es/data/course.js','utf8'),cc);const ids=[].concat(...cc.window.DESK_COURSE.chapters.map(x=>x.lessons.map(l=>l.id))).filter(i=>by[i]);
  fs.mkdirSync(IN,{recursive:true});fs.mkdirSync(OUT,{recursive:true});const keep=['id','cefr','title','canDo','summary','keywords','sections','exponents','moves','pitfalls','examples','checklist','upgrades','probes'];
