@@ -112,7 +112,7 @@ function arCheck(s, where, out) {
 }
 const RU_V = /[аеёиоуыэюяАЕЁИОУЫЭЮЯ]/g;
 function ruCheck(s, where, out) {
-  (String(s).match(/[Ѐ-ӿ́]+/g) || []).forEach(w => { const v = (w.match(RU_V) || []).length; if (v >= 2 && !/́/.test(w) && !/ё/i.test(w)) out.push(where + ': no stress on ' + w); });
+  (String(s).replace(/(не́) (был[оаи]?)(?![Ѐ-ӿ])/gi, '$1').match(/[Ѐ-ӿ́]+/g) || []).forEach(w => { const v = (w.match(RU_V) || []).length; if (v >= 2 && !/́/.test(w) && !/ё/i.test(w)) out.push(where + ': no stress on ' + w); });
 }
 function eachSent(ch, fn) {
   ['story', 'texts'].forEach(k => (ch[k] || []).forEach(t => t.paras.forEach(p => p.forEach(s => fn(s, k + ' ' + t.id)))));

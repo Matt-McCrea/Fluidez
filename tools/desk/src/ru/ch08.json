@@ -1,0 +1,2609 @@
+{
+ "lessonMap": [
+  "a1-08-l1",
+  "a1-08-l1",
+  "a1-08-l2",
+  "a1-08-l2",
+  "a1-08-l3",
+  "a1-08-l3",
+  "a1-08-l1",
+  "a1-08-l3",
+  "a1-08-l2",
+  "a1-08-l3",
+  "a1-08-l2",
+  "a1-08-l1",
+  "a1-08-l3",
+  "a1-08-l2",
+  "a1-08-l3",
+  "a1-08-l3",
+  "a1-08-l2",
+  "a1-08-l3"
+ ],
+ "id": "a1-08",
+ "band": "A1",
+ "n": 8,
+ "title": "How many, what time",
+ "goal": "Count, shop, tell the time and make an arrangement.",
+ "canDo": [
+  "count to a thousand",
+  "ask for prices and quantities",
+  "ask and say the time and the day",
+  "arrange when to meet"
+ ],
+ "lessons": [
+  {
+   "id": "a1-08-l1",
+   "title": "One, two, five",
+   "canDo": "count to a hundred and beyond; say how many of something there are; ask how many",
+   "intro": "In Russian the noun changes with the number. After one it stays as it is. After two, three and four it takes the form you know from нет. After five and up it takes a plural form, and for now you learn that form for a short list of words only (рубле́й, часо́в, мину́т and a few more). You will count and ask ско́лько?",
+   "words": [
+    {
+     "x": "оди́н, одна́, одно́",
+     "en": "one",
+     "tr": "adín, adná, adnó"
+    },
+    {
+     "x": "два, две",
+     "en": "two",
+     "tr": "dva, dve"
+    },
+    {
+     "x": "три",
+     "en": "three",
+     "tr": "tri"
+    },
+    {
+     "x": "четы́ре",
+     "en": "four",
+     "tr": "chitýri"
+    },
+    {
+     "x": "пять",
+     "en": "five",
+     "tr": "pyatʹ"
+    },
+    {
+     "x": "семь",
+     "en": "seven",
+     "tr": "semʹ"
+    },
+    {
+     "x": "де́сять",
+     "en": "ten",
+     "tr": "désitʹ"
+    },
+    {
+     "x": "два́дцать",
+     "en": "twenty",
+     "tr": "dváttsatʹ"
+    },
+    {
+     "x": "со́рок",
+     "en": "forty",
+     "tr": "sórak"
+    },
+    {
+     "x": "пятьдеся́т",
+     "en": "fifty",
+     "tr": "pidʹdisyát"
+    },
+    {
+     "x": "сто",
+     "en": "a hundred",
+     "tr": "sto"
+    },
+    {
+     "x": "ско́лько",
+     "en": "how many, how much",
+     "tr": "skólʹka"
+    },
+    {
+     "x": "два ключа́",
+     "en": "two keys",
+     "tr": "dva klyuchá"
+    },
+    {
+     "x": "пять ключе́й",
+     "en": "five keys",
+     "tr": "pyatʹ klyuchéy"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Counting"
+    },
+    {
+     "t": "tabs",
+     "tabs": [
+      {
+       "label": "1 to 10",
+       "blocks": [
+        {
+         "t": "table",
+         "head": [
+          "Number",
+          "Russian"
+         ],
+         "rows": [
+          [
+           "0",
+           "ноль"
+          ],
+          [
+           "1",
+           "оди́н, одна́, одно́"
+          ],
+          [
+           "2",
+           "два, две"
+          ],
+          [
+           "3",
+           "три"
+          ],
+          [
+           "4",
+           "четы́ре"
+          ],
+          [
+           "5",
+           "пять"
+          ],
+          [
+           "6",
+           "шесть"
+          ],
+          [
+           "7",
+           "семь"
+          ],
+          [
+           "8",
+           "во́семь"
+          ],
+          [
+           "9",
+           "де́вять"
+          ],
+          [
+           "10",
+           "де́сять"
+          ]
+         ],
+         "targetCols": [
+          1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "11 to 20",
+       "blocks": [
+        {
+         "t": "table",
+         "head": [
+          "Number",
+          "Russian"
+         ],
+         "rows": [
+          [
+           "11",
+           "оди́ннадцать"
+          ],
+          [
+           "12",
+           "двена́дцать"
+          ],
+          [
+           "13",
+           "трина́дцать"
+          ],
+          [
+           "14",
+           "четы́рнадцать"
+          ],
+          [
+           "15",
+           "пятна́дцать"
+          ],
+          [
+           "16",
+           "шестна́дцать"
+          ],
+          [
+           "19",
+           "девятна́дцать"
+          ],
+          [
+           "20",
+           "два́дцать"
+          ]
+         ],
+         "targetCols": [
+          1
+         ]
+        },
+        {
+         "t": "p",
+         "html": "From 13 to 19 the number is the small number plus на́дцать, with the last letter of the small number dropped."
+        }
+       ]
+      },
+      {
+       "label": "Tens and hundreds",
+       "blocks": [
+        {
+         "t": "table",
+         "head": [
+          "Number",
+          "Russian"
+         ],
+         "rows": [
+          [
+           "30",
+           "три́дцать"
+          ],
+          [
+           "40",
+           "со́рок"
+          ],
+          [
+           "50",
+           "пятьдеся́т"
+          ],
+          [
+           "60",
+           "шестьдеся́т"
+          ],
+          [
+           "70",
+           "се́мьдесят"
+          ],
+          [
+           "80",
+           "во́семьдесят"
+          ],
+          [
+           "90",
+           "девяно́сто"
+          ],
+          [
+           "100",
+           "сто"
+          ],
+          [
+           "200",
+           "две́сти"
+          ],
+          [
+           "300",
+           "три́ста"
+          ],
+          [
+           "500",
+           "пятьсо́т"
+          ],
+          [
+           "1000",
+           "ты́сяча"
+          ]
+         ],
+         "targetCols": [
+          1
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Bigger numbers are built in order: 21 is два́дцать оди́н, 45 is со́рок пять."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The noun after a number"
+    },
+    {
+     "t": "p",
+     "html": "The noun depends on the last number word. Look at the three groups."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Number",
+      "The noun is...",
+      "Example"
+     ],
+     "rows": [
+      [
+       "1",
+       "as it is",
+       "оди́н ключ, одна́ кни́га, одно́ окно́"
+      ],
+      [
+       "2, 3, 4",
+       "in the form after нет",
+       "два ключа́, две кни́ги, три окна́"
+      ],
+      [
+       "5 to 20",
+       "in a plural form",
+       "пять ключе́й, пять рубле́й"
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Оди́н and два have she forms: одна́ кни́га, две кни́ги. Bigger numbers follow their last word: два́дцать оди́н ключ, два́дцать два ключа́, два́дцать пять ключе́й. The plural form after five and up is the hard part of Russian, so for now learn it for these words only: рубле́й, часо́в, мину́т, дней, лет, челове́к, ключе́й, кни́г, киломе́тров."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Оди́н ключ.",
+       "en": "One key.",
+       "tr": "Adín klyuch."
+      },
+      {
+       "x": "Две кни́ги.",
+       "en": "Two books.",
+       "tr": "Dve knígi."
+      },
+      {
+       "x": "Три окна́.",
+       "en": "Three windows.",
+       "tr": "Tri akná."
+      },
+      {
+       "x": "Пять ключе́й.",
+       "en": "Five keys.",
+       "tr": "Pyatʹ klyuchéy."
+      },
+      {
+       "x": "Пять рубле́й.",
+       "en": "Five roubles.",
+       "tr": "Pyatʹ rubléy."
+      },
+      {
+       "x": "Два́дцать два ключа́.",
+       "en": "Twenty-two keys.",
+       "tr": "Dváttsatʹ dva klyuchá."
+      },
+      {
+       "x": "Пять челове́к.",
+       "en": "Five people.",
+       "tr": "Pyatʹ chilavék."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How many?"
+    },
+    {
+     "t": "p",
+     "html": "Ско́лько asks how many or how much. The noun after it, and after мно́го (a lot), takes the same form as after пять."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ско́лько ключе́й?",
+       "en": "How many keys?",
+       "tr": "Skólʹka klyuchéy?"
+      },
+      {
+       "x": "Мно́го ключе́й.",
+       "en": "A lot of keys.",
+       "tr": "Mnóga klyuchéy."
+      },
+      {
+       "x": "Ско́лько у вас кни́г?",
+       "en": "How many books do you have? (polite)",
+       "tr": "Skólʹka u vas knik?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Write пять, два́дцать and пятьдеся́т with the soft sign. Say со́рок for forty. People are counted with челове́к, not лю́ди: пять челове́к, два челове́ка."
+    }
+   ],
+   "rules": [
+    "After 1 the noun stays as it is: оди́н ключ, одна́ кни́га.",
+    "After 2, 3, 4: the form after нет: два ключа́, три окна́.",
+    "After 5 and up: a plural form, learned for рубле́й, часо́в, мину́т, дней, лет, челове́к, ключе́й, кни́г.",
+    "Bigger numbers follow their last word: 22 ключа́, 25 ключе́й."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Choose the right noun form for the number.",
+     "items": [
+      {
+       "q": "Two keys.",
+       "options": [
+        "два ключ",
+        "два ключа́",
+        "два ключи́",
+        "два ключе́й"
+       ],
+       "answer": 1,
+       "why": "After два the noun takes the form you know from нет."
+      },
+      {
+       "q": "Five keys.",
+       "options": [
+        "пять ключе́й",
+        "пять ключа́",
+        "пять ключи́",
+        "пять ключ"
+       ],
+       "answer": 0,
+       "why": "After пять comes the plural form ключе́й."
+      },
+      {
+       "q": "Three books.",
+       "options": [
+        "три кни́га",
+        "три кни́г",
+        "три кни́гу",
+        "три кни́ги"
+       ],
+       "answer": 3,
+       "why": "After три comes the form after нет: кни́ги."
+      },
+      {
+       "q": "One window.",
+       "options": [
+        "оди́н окно́",
+        "одна́ окно́",
+        "одно́ окно́",
+        "одно́ окна́"
+       ],
+       "answer": 2,
+       "why": "Окно́ is an it word, so одно́."
+      },
+      {
+       "q": "Forty.",
+       "options": [
+        "пятьдеся́т",
+        "со́рок",
+        "четы́рнадцать",
+        "де́сять"
+       ],
+       "answer": 1,
+       "why": "Со́рок is the odd one for forty."
+      },
+      {
+       "q": "How many keys?",
+       "options": [
+        "Ско́лько ключе́й?",
+        "Ско́лько ключа́?",
+        "Ско́лько ключи́?",
+        "Ско́лько ключ?"
+       ],
+       "answer": 0,
+       "why": "After ско́лько comes the plural form."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word in brackets into the right form.",
+     "items": [
+      {
+       "q": "У меня́ одна́ ___. (кни́га)",
+       "x": "кни́га",
+       "alts": [],
+       "en": "I have one book.",
+       "why": "After one the noun stays as it is."
+      },
+      {
+       "q": "У вас три ___? (окно́)",
+       "x": "окна́",
+       "alts": [],
+       "en": "Do you have three windows? (polite)",
+       "why": "After три comes the form after нет."
+      },
+      {
+       "q": "Здесь две ___. (ко́мната)",
+       "x": "ко́мнаты",
+       "alts": [],
+       "en": "There are two rooms here.",
+       "why": "After две: а becomes ы."
+      },
+      {
+       "q": "У Ти́мы пять ___. (ключ)",
+       "x": "ключе́й",
+       "alts": [],
+       "en": "Tima has five keys.",
+       "why": "After five: ключе́й."
+      },
+      {
+       "q": "Э́то сто́ит пять ___. (рубль)",
+       "x": "рубле́й",
+       "alts": [],
+       "en": "This costs five roubles.",
+       "why": "After five: рубле́й."
+      },
+      {
+       "q": "Сейча́с пять ___. (час)",
+       "x": "часо́в",
+       "alts": [],
+       "en": "It is five o'clock now.",
+       "why": "After five: часо́в."
+      },
+      {
+       "q": "Два́дцать два ___. (ключ)",
+       "x": "ключа́",
+       "alts": [],
+       "en": "Twenty-two keys.",
+       "why": "The last word is два, so ключа́."
+      },
+      {
+       "q": "Ско́лько у вас ___? (кни́га)",
+       "x": "кни́г",
+       "alts": [],
+       "en": "How many books do you have? (polite)",
+       "why": "After ско́лько: кни́г."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "Three keys.",
+       "x": "Три ключа́.",
+       "alts": [],
+       "why": "After три: the form after нет.",
+       "tr": "Tri klyuchá."
+      },
+      {
+       "en": "Five books.",
+       "x": "Пять кни́г.",
+       "alts": [],
+       "why": "After пять comes кни́г.",
+       "tr": "Pyatʹ knik."
+      },
+      {
+       "en": "Two rooms.",
+       "x": "Две ко́мнаты.",
+       "alts": [],
+       "why": "Две, because ко́мната is a she word.",
+       "tr": "Dve kómnaty."
+      },
+      {
+       "en": "One key, two keys, five keys.",
+       "x": "Оди́н ключ, два ключа́, пять ключе́й.",
+       "alts": [],
+       "why": "The noun changes at 1, 2 and 5.",
+       "tr": "Adín klyuch, dva klyuchá, pyatʹ klyuchéy."
+      },
+      {
+       "en": "How many keys do you have? (polite)",
+       "x": "Ско́лько у вас ключе́й?",
+       "alts": [
+        "У вас ско́лько ключе́й?"
+       ],
+       "why": "After ско́лько: ключе́й.",
+       "tr": "Skólʹka u vas klyuchéy?"
+      },
+      {
+       "en": "I have twenty-one keys.",
+       "x": "У меня́ два́дцать оди́н ключ.",
+       "alts": [],
+       "why": "Follow the last word: оди́н ключ.",
+       "tr": "U minyá dváttsatʹ adín klyuch."
+      },
+      {
+       "en": "Fifty roubles.",
+       "x": "Пятьдеся́т рубле́й.",
+       "alts": [],
+       "why": "After пятьдеся́т: рубле́й.",
+       "tr": "Pidʹdisyát rubléy."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the numbers",
+     "help": "Match each number word with its digits.",
+     "items": [
+      {
+       "x": "семь",
+       "en": "7"
+      },
+      {
+       "x": "де́сять",
+       "en": "10"
+      },
+      {
+       "x": "два́дцать",
+       "en": "20"
+      },
+      {
+       "x": "со́рок",
+       "en": "40"
+      },
+      {
+       "x": "пятьдеся́т",
+       "en": "50"
+      },
+      {
+       "x": "сто",
+       "en": "100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-08-l2",
+   "title": "What time?",
+   "canDo": "ask and say the time; say when something happens; say the day of the week; suggest a time to meet",
+   "intro": "Telling the time is easier than you might expect. You say the hour with a number and the word час (hour), and you can say minutes as plain numbers. To say when, Russian uses в: в семь часо́в is at seven o'clock, and the days of the week take в too, in a slightly changed form. You will ask the time, say when things happen and suggest a time to meet.",
+   "words": [
+    {
+     "x": "когда́",
+     "en": "when",
+     "tr": "kagdá"
+    },
+    {
+     "x": "час, часа́, часо́в",
+     "en": "hour, o'clock",
+     "tr": "chas, chisá, chisóf"
+    },
+    {
+     "x": "мину́та, мину́ты, мину́т",
+     "en": "minute",
+     "tr": "minúta, minúty, minút"
+    },
+    {
+     "x": "во ско́лько?",
+     "en": "at what time?",
+     "tr": "va skólʹka?"
+    },
+    {
+     "x": "в семь часо́в",
+     "en": "at seven o'clock",
+     "tr": "f semʹ chisóf"
+    },
+    {
+     "x": "понеде́льник",
+     "en": "Monday",
+     "tr": "panidélʹnik"
+    },
+    {
+     "x": "вто́рник",
+     "en": "Tuesday",
+     "tr": "ftórnik"
+    },
+    {
+     "x": "среда́, в сре́ду",
+     "en": "Wednesday, on Wednesday",
+     "tr": "sridá, f srédu"
+    },
+    {
+     "x": "четве́рг",
+     "en": "Thursday",
+     "tr": "chitvérk"
+    },
+    {
+     "x": "пя́тница, в пя́тницу",
+     "en": "Friday, on Friday",
+     "tr": "pyátnitsa, f pyátnitsu"
+    },
+    {
+     "x": "суббо́та, в суббо́ту",
+     "en": "Saturday, on Saturday",
+     "tr": "subbóta, f subbótu"
+    },
+    {
+     "x": "воскресе́нье",
+     "en": "Sunday",
+     "tr": "vaskrisénye"
+    },
+    {
+     "x": "за́втра",
+     "en": "tomorrow",
+     "tr": "záftra"
+    },
+    {
+     "x": "дава́йте в пять",
+     "en": "let's say five",
+     "tr": "daváyti f pyatʹ"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "What time is it?"
+    },
+    {
+     "t": "p",
+     "html": "There are two questions: Кото́рый час? and Ско́лько вре́мени? You answer Сейча́с and the hour. Час follows the number rules from the last lesson: час, два часа́, пять часо́в."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Time",
+      "Russian"
+     ],
+     "rows": [
+      [
+       "1:00",
+       "Сейча́с час."
+      ],
+      [
+       "2:00",
+       "Сейча́с два часа́."
+      ],
+      [
+       "5:00",
+       "Сейча́с пять часо́в."
+      ],
+      [
+       "7:00",
+       "Сейча́с семь часо́в."
+      ],
+      [
+       "12:00",
+       "Сейча́с двена́дцать часо́в."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For minutes you add the number after the hour: 2:30 is Сейча́с два три́дцать. A length of time follows the same rules: одна́ мину́та, две мину́ты, пять мину́т."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Кото́рый час?",
+       "en": "What time is it?",
+       "tr": "Katóryy chas?"
+      },
+      {
+       "x": "Сейча́с семь часо́в.",
+       "en": "It is seven o'clock now.",
+       "tr": "Sichás semʹ chisóf."
+      },
+      {
+       "x": "Сейча́с два три́дцать.",
+       "en": "It is two thirty now.",
+       "tr": "Sichás dva tríttsatʹ."
+      },
+      {
+       "x": "Де́сять мину́т.",
+       "en": "Ten minutes.",
+       "tr": "Désitʹ minút."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When? At what time?"
+    },
+    {
+     "t": "p",
+     "html": "Когда́? asks when, and Во ско́лько? asks at what time. For a time you say в and the hour: в три часа́, в семь часо́в. To tell morning from evening put a little word after the hour: утра́ for morning, дня for afternoon, ве́чера for evening, но́чи for night. Learn them as they are."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Во ско́лько?",
+       "en": "At what time?",
+       "tr": "Va skólʹka?"
+      },
+      {
+       "x": "В семь часо́в утра́.",
+       "en": "At seven in the morning.",
+       "tr": "F semʹ chisóf utrá."
+      },
+      {
+       "x": "В три часа́ дня.",
+       "en": "At three in the afternoon.",
+       "tr": "F tri chisá dnya."
+      },
+      {
+       "x": "В де́вять ве́чера.",
+       "en": "At nine in the evening.",
+       "tr": "V dévitʹ véchira."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "From... to... is с девяти́ до шести́ in words. The numbers change after с and до, so learn it as a chunk. In digits it is с 9 до 18."
+    },
+    {
+     "t": "h",
+     "text": "Days of the week"
+    },
+    {
+     "t": "p",
+     "html": "Days have no capital letter. On a day is в plus the day. Words in а change to у, as with the things you see: в сре́ду, в пя́тницу, в суббо́ту. The others stay as they are. Вто́рник takes во."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Day",
+      "On that day"
+     ],
+     "rows": [
+      [
+       "понеде́льник",
+       "в понеде́льник"
+      ],
+      [
+       "вто́рник",
+       "во вто́рник"
+      ],
+      [
+       "среда́",
+       "в сре́ду"
+      ],
+      [
+       "четве́рг",
+       "в четве́рг"
+      ],
+      [
+       "пя́тница",
+       "в пя́тницу"
+      ],
+      [
+       "суббо́та",
+       "в суббо́ту"
+      ],
+      [
+       "воскресе́нье",
+       "в воскресе́нье"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Let us say five"
+    },
+    {
+     "t": "p",
+     "html": "To suggest a time say Дава́йте в пять, let us say five. Дава́йте also works with a day."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Дава́йте в пять.",
+       "en": "Let's say five.",
+       "tr": "Daváyti f pyatʹ."
+      },
+      {
+       "x": "Дава́йте в суббо́ту.",
+       "en": "Let's say Saturday.",
+       "tr": "Daváyti f subbótu."
+      },
+      {
+       "x": "За́втра в семь часо́в.",
+       "en": "Tomorrow at seven o'clock.",
+       "tr": "Záftra f semʹ chisóf."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Кото́рый час? Сейча́с пять часо́в. Час, два часа́, пять часо́в.",
+    "At a time: в семь часо́в; add утра́, дня, ве́чера, но́чи.",
+    "On a day: в понеде́льник, во вто́рник, в сре́ду, в пя́тницу, в суббо́ту.",
+    "Дава́йте в пять: let us say five."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which is right?",
+     "help": "Choose the sentence a Russian would say.",
+     "items": [
+      {
+       "q": "It is five o'clock.",
+       "options": [
+        "Сейча́с пять час.",
+        "Сейча́с пять часа́.",
+        "Сейча́с пять часы́.",
+        "Сейча́с пять часо́в."
+       ],
+       "answer": 3,
+       "why": "After пять comes часо́в."
+      },
+      {
+       "q": "On Wednesday.",
+       "options": [
+        "в среда́",
+        "в сре́де",
+        "в сре́ду",
+        "на сре́ду"
+       ],
+       "answer": 2,
+       "why": "Words in а change to у after в."
+      },
+      {
+       "q": "On Tuesday.",
+       "options": [
+        "в вто́рник",
+        "во вто́рник",
+        "на вто́рник",
+        "со вто́рника"
+       ],
+       "answer": 1,
+       "why": "Вто́рник takes во."
+      },
+      {
+       "q": "What time is it?",
+       "options": [
+        "Кото́рый час?",
+        "Во ско́лько?",
+        "Когда́?",
+        "Ско́лько сто́ит?"
+       ],
+       "answer": 0,
+       "why": "Кото́рый час? asks the time now."
+      },
+      {
+       "q": "At three in the afternoon.",
+       "options": [
+        "в три часо́в дня",
+        "в три час дня",
+        "в три часы́ дня",
+        "в три часа́ дня"
+       ],
+       "answer": 3,
+       "why": "After три comes часа́."
+      },
+      {
+       "q": "On Saturday.",
+       "options": [
+        "в суббо́та",
+        "в суббо́те",
+        "в суббо́ту",
+        "в суббо́ты"
+       ],
+       "answer": 2,
+       "why": "After в the а changes to у."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Write the word that fits.",
+     "items": [
+      {
+       "q": "Сейча́с два ___. (час)",
+       "x": "часа́",
+       "alts": [],
+       "en": "It is two o'clock now.",
+       "why": "After два: часа́."
+      },
+      {
+       "q": "Сейча́с пять ___. (час)",
+       "x": "часо́в",
+       "alts": [],
+       "en": "It is five o'clock now.",
+       "why": "After пять: часо́в."
+      },
+      {
+       "q": "Дава́йте в ___. (пя́тница)",
+       "x": "пя́тницу",
+       "alts": [],
+       "en": "Let's say Friday.",
+       "why": "А becomes у after в."
+      },
+      {
+       "q": "Дава́йте в ___. (понеде́льник)",
+       "x": "понеде́льник",
+       "alts": [],
+       "en": "Let's say Monday.",
+       "why": "Понеде́льник does not change."
+      },
+      {
+       "q": "Он до́ма в ___. (воскресе́нье)",
+       "x": "воскресе́нье",
+       "alts": [],
+       "en": "He is at home on Sunday.",
+       "why": "Воскресе́нье does not change."
+      },
+      {
+       "q": "___ ско́лько? (at what time)",
+       "x": "Во",
+       "alts": [],
+       "en": "At what time?",
+       "why": "Во ско́лько is the question for a time."
+      },
+      {
+       "q": "В семь часо́в ___. (evening)",
+       "x": "ве́чера",
+       "alts": [],
+       "en": "At seven in the evening.",
+       "why": "Ве́чера goes after the hour."
+      },
+      {
+       "q": "У нас есть пять ___. (мину́та)",
+       "x": "мину́т",
+       "alts": [],
+       "en": "We have five minutes.",
+       "why": "After пять: мину́т."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "What time is it?",
+       "x": "Кото́рый час?",
+       "alts": [
+        "Ско́лько вре́мени?"
+       ],
+       "why": "Two questions mean the same.",
+       "tr": "Katóryy chas?"
+      },
+      {
+       "en": "It is seven o'clock.",
+       "x": "Сейча́с семь часо́в.",
+       "alts": [
+        "Семь часо́в."
+       ],
+       "why": "After семь: часо́в.",
+       "tr": "Sichás semʹ chisóf."
+      },
+      {
+       "en": "It is two thirty.",
+       "x": "Сейча́с два три́дцать.",
+       "alts": [
+        "Два три́дцать."
+       ],
+       "why": "Hour, then minutes as numbers.",
+       "tr": "Sichás dva tríttsatʹ."
+      },
+      {
+       "en": "At what time?",
+       "x": "Во ско́лько?",
+       "alts": [],
+       "why": "The question for a time.",
+       "tr": "Va skólʹka?"
+      },
+      {
+       "en": "At nine in the evening.",
+       "x": "В де́вять ве́чера.",
+       "alts": [
+        "В де́вять часо́в ве́чера."
+       ],
+       "why": "В and the hour, then ве́чера.",
+       "tr": "V dévitʹ véchira."
+      },
+      {
+       "en": "On Friday at five.",
+       "x": "В пя́тницу в пять.",
+       "alts": [
+        "В пя́тницу в пять часо́в.",
+        "В пять часо́в в пя́тницу.",
+        "В пять в пя́тницу."
+       ],
+       "why": "В пя́тницу: а becomes у.",
+       "tr": "F pyátnitsu f pyatʹ."
+      },
+      {
+       "en": "Let's say Saturday.",
+       "x": "Дава́йте в суббо́ту.",
+       "alts": [],
+       "why": "Дава́йте plus в and the day.",
+       "tr": "Daváyti f subbótu."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "help": "Tap the words in the right order.",
+     "items": [
+      {
+       "en": "It is five o'clock now.",
+       "x": "Сейча́с пять часо́в.",
+       "tr": "Sichás pyatʹ chisóf."
+      },
+      {
+       "en": "At seven in the morning.",
+       "x": "В семь часо́в утра́.",
+       "tr": "F semʹ chisóf utrá."
+      },
+      {
+       "en": "At four in the afternoon.",
+       "x": "В четы́ре часа́ дня.",
+       "tr": "F chitýri chisá dnya."
+      },
+      {
+       "en": "Let's say Monday.",
+       "x": "Дава́йте в понеде́льник.",
+       "tr": "Daváyti f panidélʹnik."
+      },
+      {
+       "en": "Tomorrow at seven o'clock.",
+       "x": "За́втра в семь часо́в.",
+       "tr": "Záftra f semʹ chisóf."
+      },
+      {
+       "en": "What time is it?",
+       "x": "Кото́рый час?",
+       "tr": "Katóryy chas?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-08-l3",
+   "title": "At the market",
+   "canDo": "ask the price of things; ask for amounts of food; say that something is expensive or cheap; pay by card",
+   "intro": "At a market you ask the price, say how much you want and pay. Ско́лько сто́ит? asks how much it is. For amounts Russian puts the thing in the form you know from нет, so литр молока́ is a litre of milk. The word for rouble changes with the number, like the words in the last lesson. By the end you can shop, say what is expensive and pay by card.",
+   "words": [
+    {
+     "x": "ско́лько сто́ит?",
+     "en": "how much is it?",
+     "tr": "skólʹka stóit?"
+    },
+    {
+     "x": "рубль, рубля́, рубле́й",
+     "en": "rouble",
+     "tr": "rublʹ, rublyá, rubléy"
+    },
+    {
+     "x": "килогра́мм",
+     "en": "kilo",
+     "tr": "kilagrámm"
+    },
+    {
+     "x": "литр молока́",
+     "en": "a litre of milk",
+     "tr": "litr malaká"
+    },
+    {
+     "x": "кусо́к сы́ра",
+     "en": "a piece of cheese",
+     "tr": "kusók sýra"
+    },
+    {
+     "x": "буты́лка воды́",
+     "en": "a bottle of water",
+     "tr": "butýlka vadý"
+    },
+    {
+     "x": "до́рого",
+     "en": "expensive, it is expensive",
+     "tr": "dóraga"
+    },
+    {
+     "x": "дёшево",
+     "en": "cheap, it is cheap",
+     "tr": "dyóshyva"
+    },
+    {
+     "x": "магази́н",
+     "en": "shop",
+     "tr": "magazín"
+    },
+    {
+     "x": "ры́нок, на ры́нке",
+     "en": "market, at the market",
+     "tr": "rýnak, na rýnki"
+    },
+    {
+     "x": "мо́жно ка́ртой?",
+     "en": "can I pay by card?",
+     "tr": "mózhna kártay?"
+    },
+    {
+     "x": "покупа́ть",
+     "en": "to buy",
+     "tr": "pakupátʹ"
+    },
+    {
+     "x": "карто́шка",
+     "en": "potatoes",
+     "tr": "kartóshka"
+    },
+    {
+     "x": "э́то всё",
+     "en": "that is all",
+     "tr": "éta fsyo"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "How much is it?"
+    },
+    {
+     "t": "p",
+     "html": "Ско́лько сто́ит? asks the price of one thing and ско́лько сто́ят? asks the price of several. The answer is the price with рубль, which follows the number rules: оди́н рубль, два рубля́, пять рубле́й. For 21, 31 and so on use the last word."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Price",
+      "Russian"
+     ],
+     "rows": [
+      [
+       "1",
+       "оди́н рубль"
+      ],
+      [
+       "2",
+       "два рубля́"
+      ],
+      [
+       "4",
+       "четы́ре рубля́"
+      ],
+      [
+       "5",
+       "пять рубле́й"
+      ],
+      [
+       "21",
+       "два́дцать оди́н рубль"
+      ],
+      [
+       "100",
+       "сто рубле́й"
+      ],
+      [
+       "250",
+       "две́сти пятьдеся́т рубле́й"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ско́лько сто́ит чай?",
+       "en": "How much is the tea?",
+       "tr": "Skólʹka stóit chay?"
+      },
+      {
+       "x": "Чай сто́ит пятьдеся́т рубле́й.",
+       "en": "The tea costs fifty roubles.",
+       "tr": "Chay stóit pidʹdisyát rubléy."
+      },
+      {
+       "x": "Ско́лько сто́ят я́блоки?",
+       "en": "How much are the apples?",
+       "tr": "Skólʹka stóyit yáblaki?"
+      },
+      {
+       "x": "Они́ сто́ят сто рубле́й.",
+       "en": "They cost a hundred roubles.",
+       "tr": "Aní stóyit sto rubléy."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How much of it?"
+    },
+    {
+     "t": "p",
+     "html": "An amount is the measure first and then the thing in the form after нет. A litre of milk is литр молока́, word for word a litre of milk. Half a kilo is полкило́, one word."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Measure",
+      "Thing",
+      "Russian"
+     ],
+     "rows": [
+      [
+       "литр",
+       "молоко́",
+       "литр молока́"
+      ],
+      [
+       "килогра́мм",
+       "сыр",
+       "килогра́мм сы́ра"
+      ],
+      [
+       "кусо́к",
+       "сыр",
+       "кусо́к сы́ра"
+      ],
+      [
+       "буты́лка",
+       "вода́",
+       "буты́лка воды́"
+      ],
+      [
+       "килогра́мм",
+       "карто́шка",
+       "килогра́мм карто́шки"
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In a shop"
+    },
+    {
+     "t": "p",
+     "html": "Да́йте, пожа́луйста, is the polite way to ask for something. When you have everything, say Э́то всё and ask how to pay: Мо́жно ка́ртой? is can I pay by card, to be learned whole. До́рого means expensive and дёшево means cheap. To say you buy something use покупа́ть: я покупа́ю, ты покупа́ешь, они́ покупа́ют. It works like рабо́тать."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Да́йте, пожа́луйста, литр молока́.",
+       "en": "A litre of milk, please.",
+       "tr": "Dáyti, pazhálsta, litr malaká."
+      },
+      {
+       "x": "Э́то всё.",
+       "en": "That is all.",
+       "tr": "Éta fsyo."
+      },
+      {
+       "x": "Мо́жно ка́ртой?",
+       "en": "Can I pay by card?",
+       "tr": "Mózhna kártay?"
+      },
+      {
+       "x": "Э́то до́рого.",
+       "en": "That is expensive.",
+       "tr": "Éta dóraga."
+      },
+      {
+       "x": "Я покупа́ю карто́шку.",
+       "en": "I am buying potatoes.",
+       "tr": "Ya pakupáyu kartóshku."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Карто́шка is a she word in the singular, and it means potatoes as a whole. Do not use a plural for it."
+    }
+   ],
+   "rules": [
+    "Ско́лько сто́ит? one thing; ско́лько сто́ят? several.",
+    "Рубль: оди́н рубль, два рубля́, пять рубле́й.",
+    "Amount: measure + the form after нет: литр молока́, кусо́к сы́ра.",
+    "Да́йте, пожа́луйста; Э́то всё; Мо́жно ка́ртой?"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Choose the right form.",
+     "items": [
+      {
+       "q": "A litre of milk.",
+       "options": [
+        "литр молоко́",
+        "литр молока́",
+        "литр молоку́",
+        "литр молоки́"
+       ],
+       "answer": 1,
+       "why": "After a measure the thing takes the form after нет."
+      },
+      {
+       "q": "Five roubles.",
+       "options": [
+        "пять рубле́й",
+        "пять рубля́",
+        "пять рубли́",
+        "пять рубль"
+       ],
+       "answer": 0,
+       "why": "After пять: рубле́й."
+      },
+      {
+       "q": "Two roubles.",
+       "options": [
+        "два рубле́й",
+        "два рубль",
+        "два рубли́",
+        "два рубля́"
+       ],
+       "answer": 3,
+       "why": "After два: рубля́."
+      },
+      {
+       "q": "A bottle of water.",
+       "options": [
+        "буты́лка вода́",
+        "буты́лка во́ду",
+        "буты́лка воды́",
+        "буты́лка воде́"
+       ],
+       "answer": 2,
+       "why": "After a measure: воды́."
+      },
+      {
+       "q": "Which one asks the price?",
+       "options": [
+        "Кото́рый час?",
+        "Ско́лько сто́ит?",
+        "Во ско́лько?",
+        "Ско́лько у вас?"
+       ],
+       "answer": 1,
+       "why": "Сто́ит is costs."
+      },
+      {
+       "q": "Which one means: Can I pay by card?",
+       "options": [
+        "Мо́жно ка́ртой?",
+        "Э́то всё?",
+        "Э́то до́рого?",
+        "Мо́жно меню́?"
+       ],
+       "answer": 0,
+       "why": "Learn Мо́жно ка́ртой? whole."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word into the right form.",
+     "items": [
+      {
+       "q": "Литр ___. (молоко́)",
+       "x": "молока́",
+       "alts": [],
+       "en": "A litre of milk.",
+       "why": "After a measure: молока́."
+      },
+      {
+       "q": "Кусо́к ___. (сыр)",
+       "x": "сы́ра",
+       "alts": [],
+       "en": "A piece of cheese.",
+       "why": "After a measure: сы́ра."
+      },
+      {
+       "q": "Килогра́мм ___. (карто́шка)",
+       "x": "карто́шки",
+       "alts": [],
+       "en": "A kilo of potatoes.",
+       "why": "After ш write и: карто́шки."
+      },
+      {
+       "q": "Буты́лка ___. (вода́)",
+       "x": "воды́",
+       "alts": [],
+       "en": "A bottle of water.",
+       "why": "А becomes ы."
+      },
+      {
+       "q": "Э́то сто́ит два ___. (рубль)",
+       "x": "рубля́",
+       "alts": [],
+       "en": "This costs two roubles.",
+       "why": "After два: рубля́."
+      },
+      {
+       "q": "Э́то сто́ит пять ___. (рубль)",
+       "x": "рубле́й",
+       "alts": [],
+       "en": "This costs five roubles.",
+       "why": "After пять: рубле́й."
+      },
+      {
+       "q": "Я ___ карто́шку. (покупа́ть)",
+       "x": "покупа́ю",
+       "alts": [],
+       "en": "I am buying potatoes.",
+       "why": "Like рабо́тать: я покупа́ю."
+      },
+      {
+       "q": "Вы ___ сыр? (покупа́ть)",
+       "x": "покупа́ете",
+       "alts": [],
+       "en": "Are you buying cheese? (polite)",
+       "why": "Вы: покупа́ете."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "How much is the tea?",
+       "x": "Ско́лько сто́ит чай?",
+       "alts": [],
+       "why": "Ско́лько сто́ит? asks the price.",
+       "tr": "Skólʹka stóit chay?"
+      },
+      {
+       "en": "It is expensive.",
+       "x": "Э́то до́рого.",
+       "alts": [
+        "До́рого."
+       ],
+       "why": "До́рого is expensive.",
+       "tr": "Éta dóraga."
+      },
+      {
+       "en": "A litre of milk, please.",
+       "x": "Литр молока́, пожа́луйста.",
+       "alts": [
+        "Да́йте, пожа́луйста, литр молока́.",
+        "Пожа́луйста, литр молока́."
+       ],
+       "why": "Measure, then the form after нет.",
+       "tr": "Litr malaká, pazhálsta."
+      },
+      {
+       "en": "A kilo of cheese costs a hundred roubles.",
+       "x": "Килогра́мм сы́ра сто́ит сто рубле́й.",
+       "alts": [],
+       "why": "After сто: рубле́й.",
+       "tr": "Kilagrámm sýra stóit sto rubléy."
+      },
+      {
+       "en": "Can I pay by card?",
+       "x": "Мо́жно ка́ртой?",
+       "alts": [],
+       "why": "Learn it whole.",
+       "tr": "Mózhna kártay?"
+      },
+      {
+       "en": "That is all.",
+       "x": "Э́то всё.",
+       "alts": [],
+       "why": "Э́то всё is that is all.",
+       "tr": "Éta fsyo."
+      },
+      {
+       "en": "I am buying two bottles of water.",
+       "x": "Я покупа́ю две буты́лки воды́.",
+       "alts": [],
+       "why": "After две: буты́лки.",
+       "tr": "Ya pakupáyu dve butýlki vadý."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "help": "Tap the words in the right order.",
+     "items": [
+      {
+       "en": "How much is the cheese?",
+       "x": "Ско́лько сто́ит сыр?",
+       "tr": "Skólʹka stóit syr?"
+      },
+      {
+       "en": "A piece of cheese, please.",
+       "x": "Кусо́к сы́ра, пожа́луйста.",
+       "tr": "Kusók sýra, pazhálsta."
+      },
+      {
+       "en": "It costs fifty roubles.",
+       "x": "Э́то сто́ит пятьдеся́т рубле́й.",
+       "tr": "Éta stóit pidʹdisyát rubléy."
+      },
+      {
+       "en": "I am buying potatoes.",
+       "x": "Я покупа́ю карто́шку.",
+       "tr": "Ya pakupáyu kartóshku."
+      },
+      {
+       "en": "A bottle of water costs twenty roubles.",
+       "x": "Буты́лка воды́ сто́ит два́дцать рубле́й.",
+       "tr": "Butýlka vadý stóit dváttsatʹ rubléy."
+      },
+      {
+       "en": "Can I pay by card?",
+       "x": "Мо́жно ка́ртой?",
+       "tr": "Mózhna kártay?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-08-story",
+   "title": "Семь",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Сего́дня пя́тница.",
+      "en": "Today is Friday.",
+      "tr": "Sivódnya pyátnitsa."
+     },
+     {
+      "x": "У Э́ммы есть ключ, а на ключе́ ци́фра 7.",
+      "en": "Emma has a key, and there is a digit 7 on the key.",
+      "tr": "U Émmy yestʹ klyuch, a na klyuché tsýfra 7."
+     },
+     {
+      "x": "«Что в го́роде есть семь?»",
+      "en": "\"What in town is seven?\"",
+      "s": "Ти́ма",
+      "tr": "«Shto v góradi yestʹ semʹ?»"
+     },
+     {
+      "x": "«Трамва́й семь. И ка́мера хране́ния семь на вокза́ле.»",
+      "en": "\"Tram seven. And left-luggage locker seven at the station.\"",
+      "s": "Э́мма",
+      "tr": "«Tramváy semʹ. I kámira khranéniya semʹ na vagzáli.»"
+     }
+    ],
+    [
+     {
+      "x": "Э́мма и Ти́ма на вокза́ле.",
+      "en": "Emma and Tima are at the station.",
+      "tr": "Émma i Tíma na vagzáli."
+     },
+     {
+      "x": "«Ско́лько сто́ит ка́мера?»",
+      "en": "\"How much is the locker?\"",
+      "s": "Ти́ма",
+      "tr": "«Skólʹka stóit kámira?»"
+     },
+     {
+      "x": "«Две́сти рубле́й. Э́то не о́чень до́рого.»",
+      "en": "\"Two hundred roubles. That is not very expensive.\"",
+      "s": "Э́мма",
+      "tr": "«Dvésti rubléy. Éta ni óchinʹ dóraga.»"
+     },
+     {
+      "x": "«Мо́жно ка́ртой?»",
+      "en": "\"Can I pay by card?\"",
+      "s": "Э́мма",
+      "tr": "«Mózhna kártay?»"
+     },
+     {
+      "x": "Да, мо́жно.",
+      "en": "Yes, you can.",
+      "tr": "Da, mózhna."
+     },
+     {
+      "x": "В ка́мере одна́ лы́жа и три я́блока.",
+      "en": "In the locker there is one ski and three apples.",
+      "tr": "F kámiri adná lýzha i tri yáblaka."
+     },
+     {
+      "x": "«Э́то не на́ши!»",
+      "en": "\"These are not ours!\"",
+      "s": "Ти́ма",
+      "tr": "«Éta ni náshy!»"
+     },
+     {
+      "x": "«Ключ не для ка́меры. Где ещё есть семь?»",
+      "en": "\"The key is not for the locker. Where else is there a seven?\"",
+      "s": "Э́мма",
+      "tr": "«Klyuch ni dlya kámiry. Gde yishchó yestʹ semʹ?»"
+     },
+     {
+      "x": "«На ры́нке есть стол семь!»",
+      "en": "\"At the market there is table seven!\"",
+      "s": "Ти́ма",
+      "tr": "«Na rýnki yestʹ stol semʹ!»"
+     },
+     {
+      "x": "«Ры́нок уже́ не рабо́тает.»",
+      "en": "\"The market is not open any more.\"",
+      "s": "Э́мма",
+      "tr": "«Rýnak uzhé ni rabótayit.»"
+     }
+    ],
+    [
+     {
+      "x": "Ры́нок рабо́тает с 8 до 16, а сад с 9 до 18.",
+      "en": "The market is open from 8 to 16, and the garden from 9 to 18.",
+      "tr": "Rýnak rabótayit s 8 do 16, a sat s 9 do 18."
+     },
+     {
+      "x": "В пя́тницу в семь часо́в Э́мма ещё в саду́.",
+      "en": "On Friday at seven o'clock Emma is still in the garden.",
+      "tr": "F pyátnitsu f semʹ chisóf Émma yishchó f sadú."
+     },
+     {
+      "x": "Уже́ темно́. Сад не рабо́тает.",
+      "en": "It is already dark. The garden is closed.",
+      "tr": "Uzhé timnó. Sat ni rabótayit."
+     },
+     {
+      "x": "У Э́ммы нет ключа́ от сада́.",
+      "en": "Emma has no key to the garden.",
+      "tr": "U Émmy net klyuchá at sadá."
+     },
+     {
+      "x": "Но у неё есть ключ семь.",
+      "en": "But she has key seven.",
+      "tr": "No u niyó yestʹ klyuch semʹ."
+     },
+     {
+      "x": "Ти́ма до́ма, а Ве́ра на рабо́те.",
+      "en": "Tima is at home, and Vera is at work.",
+      "tr": "Tíma dóma, a Véra na rabóti."
+     },
+     {
+      "x": "Там ста́рая тепли́ца. В тепли́це есть свет!",
+      "en": "There is an old greenhouse there. There is a light in the greenhouse!",
+      "tr": "Tam stáraya tiplítsa. F tiplítsy yestʹ svet!"
+     },
+     {
+      "x": "«Кто там?»",
+      "en": "\"Who is there?\"",
+      "s": "Э́мма",
+      "tr": "«Kto tam?»"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ци́фра",
+     "en": "digit"
+    },
+    {
+     "x": "трамва́й",
+     "en": "tram"
+    },
+    {
+     "x": "ка́мера хране́ния",
+     "en": "left-luggage locker"
+    },
+    {
+     "x": "лы́жа",
+     "en": "ski"
+    },
+    {
+     "x": "тепли́ца",
+     "en": "greenhouse"
+    },
+    {
+     "x": "свет",
+     "en": "light"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the digit on the key?",
+     "options": [
+      "5",
+      "7",
+      "9",
+      "1"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much does the locker cost?",
+     "options": [
+      "Two hundred roubles",
+      "Fifty roubles",
+      "A hundred roubles",
+      "Twenty roubles"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is in the locker?",
+     "options": [
+      "A key and a book",
+      "A white dress",
+      "Nothing",
+      "One ski and three apples"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Where is there a light on Friday evening?",
+     "accept": [
+      "В тепли́це",
+      "тепли́ца",
+      "in the greenhouse",
+      "в тепли́це"
+     ]
+    }
+   ],
+   "recap": "The locker holds a ski and apples, not the answer. At seven in the evening there is a light in the old greenhouse."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-08-t1",
+   "title": "Сад: когда́ и ско́лько",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Сад большо́й и краси́вый.",
+      "en": "The garden is big and beautiful.",
+      "tr": "Sat balʹshóy i krasívyy."
+     },
+     {
+      "x": "Э́то сад Ива́на Серге́евича и Э́ммы.",
+      "en": "This is the garden of Ivan Sergeyevich and Emma.",
+      "tr": "Éta sat Ivána Sirgéyivichi i Émmy."
+     },
+     {
+      "x": "В понеде́льник, во вто́рник, в сре́ду, в четве́рг и в пя́тницу: с 9 до 18.",
+      "en": "Monday, Tuesday, Wednesday, Thursday and Friday: from 9 to 18.",
+      "tr": "F panidélʹnik, va ftórnik, f srédu, f chitvérk i f pyátnitsu: s 9 do 18."
+     },
+     {
+      "x": "В суббо́ту и в воскресе́нье: с 10 до 16.",
+      "en": "Saturday and Sunday: from 10 to 16.",
+      "tr": "F subbótu i v vaskrisénye: s 10 do 16."
+     }
+    ],
+    [
+     {
+      "x": "Биле́т: 100 рубле́й. Де́ти: 50 рубле́й.",
+      "en": "Ticket: 100 roubles. Children: 50 roubles.",
+      "tr": "Bilét: 100 rubléy. Déti: 50 rubléy."
+     },
+     {
+      "x": "Мо́жно ка́ртой.",
+      "en": "You can pay by card.",
+      "tr": "Mózhna kártay."
+     }
+    ],
+    [
+     {
+      "x": "Здесь есть кафе́. Чай, ко́фе и пиро́г.",
+      "en": "There is a cafe here. Tea, coffee and pie.",
+      "tr": "Zdesʹ yestʹ kafé. Chay, kófi i pirók."
+     },
+     {
+      "x": "Чай 80 рубле́й, а пиро́г 120 рубле́й.",
+      "en": "Tea is 80 roubles and pie is 120 roubles.",
+      "tr": "Chay 80 rubléy, a pirók 120 rubléy."
+     },
+     {
+      "x": "Телефо́н: 22 33 44.",
+      "en": "Phone: 22 33 44.",
+      "tr": "Tilifón: 22 33 44."
+     }
+    ]
+   ],
+   "gloss": [],
+   "questions": [
+    {
+     "q": "On which days does the garden close earliest?",
+     "options": [
+      "On Monday and Tuesday",
+      "On Friday",
+      "On Saturday and Sunday",
+      "Every day the same"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much is a child's ticket?",
+     "options": [
+      "80 roubles",
+      "50 roubles",
+      "100 roubles",
+      "10 roubles"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Can you pay by card?",
+     "options": [
+      "Yes",
+      "No",
+      "Only for tea",
+      "Only on Sunday"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "a1-08-t2",
+   "title": "У́жин в суббо́ту",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "«Ни́на Па́вловна, вы до́ма?»",
+      "en": "\"Nina Pavlovna, are you at home?\"",
+      "s": "Ве́ра",
+      "tr": "«Nína Pávlavna, vy dóma?»"
+     },
+     {
+      "x": "«Да, я до́ма. Что у вас?»",
+      "en": "\"Yes, I am at home. What is it?\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«Da, ya dóma. Shto u vas?»"
+     },
+     {
+      "x": "«Ни́на Па́вловна, в суббо́ту в семь часо́в у нас у́жин. Вы мо́жете?»",
+      "en": "\"Nina Pavlovna, on Saturday at seven we have dinner. Can you come?\"",
+      "s": "Ве́ра",
+      "tr": "«Nína Pávlavna, f subbótu f semʹ chisóf u nas úzhyn. Vy mózhyti?»"
+     },
+     {
+      "x": "«Да, спаси́бо. Что покупа́ть?»",
+      "en": "\"Yes, thank you. What shall I buy?\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«Da, spasíba. Shto pakupátʹ?»"
+     }
+    ],
+    [
+     {
+      "x": "«Хлеб и молоко́. Молока́ нет.»",
+      "en": "\"Bread and milk. We have no milk.\"",
+      "s": "Ве́ра",
+      "tr": "«Khlep i malakó. Malaká net.»"
+     },
+     {
+      "x": "«Ско́лько?»",
+      "en": "\"How much?\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«Skólʹka?»"
+     },
+     {
+      "x": "«Два ли́тра. И ещё кусо́к сы́ра.»",
+      "en": "\"Two litres. And a piece of cheese too.\"",
+      "s": "Ве́ра",
+      "tr": "«Dva lítra. I yishchó kusók sýra.»"
+     }
+    ],
+    [
+     {
+      "x": "«Хорошо́. Три буты́лки воды́ то́же?»",
+      "en": "\"Good. Three bottles of water too?\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«Kharashó. Tri butýlki vadý tózhy?»"
+     },
+     {
+      "x": "«Нет, вода́ есть. Спаси́бо!»",
+      "en": "\"No, we have water. Thank you!\"",
+      "s": "Ве́ра",
+      "tr": "«Net, vadá yestʹ. Spasíba!»"
+     },
+     {
+      "x": "«В четы́ре часа́ я на ры́нке.»",
+      "en": "\"At four o'clock I am at the market.\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«F chitýri chisá ya na rýnki.»"
+     },
+     {
+      "x": "«Хорошо́!»",
+      "en": "\"Good!\"",
+      "s": "Ве́ра",
+      "tr": "«Kharashó!»"
+     }
+    ],
+    [
+     {
+      "x": "«До свида́ния, Ве́ра!»",
+      "en": "\"Goodbye, Vera!\"",
+      "s": "Ни́на Па́вловна",
+      "tr": "«Da svidániya, Véra!»"
+     },
+     {
+      "x": "«До свида́ния, Ни́на Па́вловна!»",
+      "en": "\"Goodbye, Nina Pavlovna!\"",
+      "s": "Ве́ра",
+      "tr": "«Da svidániya, Nína Pávlavna!»"
+     }
+    ]
+   ],
+   "gloss": [],
+   "questions": [
+    {
+     "q": "When is the dinner?",
+     "options": [
+      "On Friday at seven",
+      "On Saturday at five",
+      "On Sunday at seven",
+      "On Saturday at seven"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What do they not have at home?",
+     "options": [
+      "Water",
+      "Bread",
+      "Milk",
+      "Cheese"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much milk does Vera ask for?",
+     "accept": [
+      "два ли́тра",
+      "2 ли́тра",
+      "two litres",
+      "Два ли́тра"
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-08-d1",
+   "title": "Numbers, prices, times",
+   "lines": [
+    {
+     "x": "Ско́лько сто́ит чай?",
+     "en": "How much is the tea?",
+     "tr": "Skólʹka stóit chay?"
+    },
+    {
+     "x": "У меня́ два ключа́.",
+     "en": "I have two keys.",
+     "tr": "U minyá dva klyuchá."
+    },
+    {
+     "x": "Хлеб сто́ит со́рок рубле́й.",
+     "en": "The bread costs forty roubles.",
+     "tr": "Khlep stóit sórak rubléy."
+    },
+    {
+     "x": "Кото́рый час? Сейча́с семь часо́в.",
+     "en": "What time is it? It is seven o'clock.",
+     "tr": "Katóryy chas? Sichás semʹ chisóf."
+    },
+    {
+     "x": "В понеде́льник в де́вять часо́в.",
+     "en": "On Monday at nine o'clock.",
+     "tr": "F panidélʹnik v dévitʹ chisóf."
+    },
+    {
+     "x": "Да́йте, пожа́луйста, литр молока́.",
+     "en": "A litre of milk, please.",
+     "tr": "Dáyti, pazhálsta, litr malaká."
+    },
+    {
+     "x": "У нас три ча́шки и пять ключе́й.",
+     "en": "We have three cups and five keys.",
+     "tr": "U nas tri cháshki i pyatʹ klyuchéy."
+    },
+    {
+     "x": "Буты́лка воды́ сто́ит два́дцать рубле́й.",
+     "en": "A bottle of water costs twenty roubles.",
+     "tr": "Butýlka vadý stóit dváttsatʹ rubléy."
+    },
+    {
+     "x": "Сыр сто́ит до́рого, а карто́шка сто́ит дёшево.",
+     "en": "Cheese costs a lot, but potatoes cost little.",
+     "tr": "Syr stóit dóraga, a kartóshka stóit dyóshyva."
+    },
+    {
+     "x": "Дава́йте в суббо́ту в пять.",
+     "en": "Let's say Saturday at five.",
+     "tr": "Daváyti f subbótu f pyatʹ."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-08-tr1",
+   "title": "A morning at the market",
+   "intro": "Emma goes to the market with a little money.",
+   "lines": [
+    {
+     "en": "Emma has a hundred roubles.",
+     "x": "У Э́ммы есть сто рубле́й.",
+     "alts": [
+      "У Э́ммы сто рубле́й."
+     ],
+     "tr": "U Émmy yestʹ sto rubléy."
+    },
+    {
+     "en": "At the market a kilo of potatoes costs forty roubles.",
+     "x": "На ры́нке килогра́мм карто́шки сто́ит со́рок рубле́й.",
+     "alts": [
+      "Килогра́мм карто́шки на ры́нке сто́ит со́рок рубле́й."
+     ],
+     "tr": "Na rýnki kilagrámm kartóshki stóit sórak rubléy."
+    },
+    {
+     "en": "Emma buys a kilo of potatoes and a litre of milk.",
+     "x": "Э́мма покупа́ет килогра́мм карто́шки и литр молока́.",
+     "alts": [],
+     "tr": "Émma pakupáyit kilagrámm kartóshki i litr malaká."
+    },
+    {
+     "en": "A piece of cheese costs eighty roubles. That is expensive.",
+     "x": "Кусо́к сы́ра сто́ит во́семьдесят рубле́й. Э́то до́рого.",
+     "alts": [
+      "Кусо́к сы́ра сто́ит во́семьдесят рубле́й, э́то до́рого."
+     ],
+     "tr": "Kusók sýra stóit vósimʹdisit rubléy. Éta dóraga."
+    },
+    {
+     "en": "She also buys two bottles of water.",
+     "x": "Она́ то́же покупа́ет две буты́лки воды́.",
+     "alts": [
+      "Ещё она́ покупа́ет две буты́лки воды́.",
+      "Она́ покупа́ет ещё две буты́лки воды́."
+     ],
+     "tr": "Aná tózhy pakupáyit dve butýlki vadý."
+    },
+    {
+     "en": "That is all. Can I pay by card?",
+     "x": "Э́то всё. Мо́жно ка́ртой?",
+     "alts": [],
+     "tr": "Éta fsyo. Mózhna kártay?"
+    },
+    {
+     "en": "How much is it? Sixty-five roubles.",
+     "x": "Ско́лько э́то сто́ит? Шестьдеся́т пять рубле́й.",
+     "alts": [],
+     "tr": "Skólʹka éta stóit? Shyzdisyát pyatʹ rubléy."
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-08-b1",
+   "title": "At the market",
+   "sents": [
+    {
+     "x": "Сего́дня пя́тница, и сейча́с семь часо́в.",
+     "en": "Today is Friday, and it is seven o'clock now.",
+     "tr": "Sivódnya pyátnitsa, i sichás semʹ chisóf."
+    },
+    {
+     "x": "Я на ры́нке.",
+     "en": "I am at the market.",
+     "tr": "Ya na rýnki."
+    },
+    {
+     "x": "Да́йте, пожа́луйста, килогра́мм карто́шки и литр молока́.",
+     "en": "A kilo of potatoes and a litre of milk, please.",
+     "tr": "Dáyti, pazhálsta, kilagrámm kartóshki i litr malaká."
+    },
+    {
+     "x": "Ско́лько э́то сто́ит?",
+     "en": "How much is that?",
+     "tr": "Skólʹka éta stóit?"
+    },
+    {
+     "x": "Литр молока́ сто́ит шестьдеся́т рубле́й.",
+     "en": "A litre of milk costs sixty roubles.",
+     "tr": "Litr malaká stóit shyzdisyát rubléy."
+    },
+    {
+     "x": "Э́то не о́чень до́рого.",
+     "en": "That is not very expensive.",
+     "tr": "Éta ni óchinʹ dóraga."
+    },
+    {
+     "x": "Пятьдеся́т рубле́й.",
+     "en": "Fifty roubles.",
+     "tr": "Pidʹdisyát rubléy."
+    },
+    {
+     "x": "Мо́жно ка́ртой?",
+     "en": "Can I pay by card?",
+     "tr": "Mózhna kártay?"
+    },
+    {
+     "x": "Да. Спаси́бо!",
+     "en": "Yes. Thank you!",
+     "tr": "Da. Spasíba!"
+    },
+    {
+     "x": "В суббо́ту у нас у́жин в шесть часо́в.",
+     "en": "On Saturday we have dinner at six o'clock.",
+     "tr": "F subbótu u nas úzhyn f shestʹ chisóf."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-08-s1",
+   "title": "The market stall",
+   "brief": "You are at a stall in the market. You buy four things, ask a price and change your mind once. Use вы.",
+   "turns": [
+    {
+     "npc": "До́брый день! Что вы хоти́те?",
+     "npcEn": "Good afternoon! What would you like?",
+     "intent": "Greet the seller and ask for a kilo of potatoes.",
+     "accept": [
+      "Здра́вствуйте. Да́йте, пожа́луйста, килогра́мм карто́шки.",
+      "До́брый день! Килогра́мм карто́шки, пожа́луйста.",
+      "Здра́вствуйте! Мне, пожа́луйста, килогра́мм карто́шки."
+     ],
+     "require": [
+      {
+       "label": "asks for potatoes",
+       "type": "contains",
+       "any": [
+        "карто́шки"
+       ]
+      }
+     ],
+     "tr": "Dóbryy denʹ! Shto vy khatíti?"
+    },
+    {
+     "npc": "Хорошо́. Ещё?",
+     "npcEn": "Good. Anything else?",
+     "intent": "Ask for a litre of milk and ask how much it costs.",
+     "accept": [
+      "Литр молока́. Ско́лько сто́ит?",
+      "Да́йте литр молока́. Ско́лько э́то сто́ит?",
+      "Ещё литр молока́, пожа́луйста. Ско́лько сто́ит молоко́?"
+     ],
+     "require": [
+      {
+       "label": "asks the price",
+       "type": "contains",
+       "any": [
+        "сто́ит"
+       ]
+      }
+     ],
+     "tr": "Kharashó. Yishchó?"
+    },
+    {
+     "npc": "Литр молока́ сто́ит шестьдеся́т рубле́й.",
+     "npcEn": "A litre of milk costs sixty roubles.",
+     "intent": "Say it is expensive and ask for a bottle of water instead.",
+     "accept": [
+      "Э́то до́рого. Да́йте, пожа́луйста, буты́лку воды́.",
+      "До́рого. Мне, пожа́луйста, буты́лку воды́.",
+      "Нет, э́то до́рого. Да́йте во́ду, пожа́луйста."
+     ],
+     "require": [
+      {
+       "label": "says it is expensive",
+       "type": "contains",
+       "any": [
+        "до́рого"
+       ]
+      }
+     ],
+     "tr": "Litr malaká stóit shyzdisyát rubléy."
+    },
+    {
+     "npc": "Хорошо́. Что ещё?",
+     "npcEn": "Good. What else?",
+     "intent": "Ask for a piece of cheese.",
+     "accept": [
+      "Кусо́к сы́ра, пожа́луйста.",
+      "Да́йте, пожа́луйста, кусо́к сы́ра.",
+      "И кусо́к сы́ра, пожа́луйста."
+     ],
+     "tr": "Kharashó. Shto yishchó?"
+    },
+    {
+     "npc": "Э́то всё?",
+     "npcEn": "Is that all?",
+     "intent": "Say that is all and ask to pay by card.",
+     "accept": [
+      "Да, э́то всё. Мо́жно ка́ртой?",
+      "Э́то всё, спаси́бо. Мо́жно ка́ртой?",
+      "Да, всё. Мо́жно ка́ртой?"
+     ],
+     "require": [
+      {
+       "label": "asks about the card",
+       "type": "contains",
+       "any": [
+        "ка́ртой"
+       ]
+      }
+     ],
+     "tr": "Éta fsyo?"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-08-w1",
+   "title": "Market and a message",
+   "prompt": "Write what you buy at the market, with amounts. Then write a short message to a friend asking to meet on a day at a time.",
+   "minWords": 25,
+   "maxWords": 80,
+   "plan": [
+    "Say what you buy: Я покупа́ю...",
+    "Give amounts: литр, килогра́мм, кусо́к, буты́лка.",
+    "Ask a friend to meet: Дава́йте в суббо́ту в пять часо́в."
+   ],
+   "checks": [
+    {
+     "label": "at least 25 words",
+     "type": "minWords",
+     "n": 25
+    },
+    {
+     "label": "names an amount (литр, килогра́мм, кусо́к)",
+     "type": "contains",
+     "any": [
+      "литр",
+      "килогра́мм",
+      "кусо́к"
+     ]
+    },
+    {
+     "label": "names a day",
+     "type": "contains",
+     "any": [
+      "понеде́льник",
+      "вто́рник",
+      "сре́ду",
+      "четве́рг",
+      "пя́тницу",
+      "суббо́ту",
+      "воскресе́нье"
+     ]
+    }
+   ],
+   "model": "Я на ры́нке. Я покупа́ю килогра́мм карто́шки, литр молока́, два кусо́ка сы́ра и три буты́лки воды́. Э́то до́рого! Приве́т, Ве́ра! Дава́йте в суббо́ту в пять часо́в. Пока́!"
+  },
+  {
+   "id": "a1-08-w2",
+   "title": "My week",
+   "prompt": "Write your week: what you do on which day and at what time. Write seven sentences, one for each day.",
+   "minWords": 30,
+   "maxWords": 90,
+   "plan": [
+    "Start each sentence with the day: В понеде́льник...",
+    "Add a time: в семь часо́в.",
+    "Say what you do: я рабо́таю, я чита́ю, я отдыха́ю."
+   ],
+   "checks": [
+    {
+     "label": "at least 30 words",
+     "type": "minWords",
+     "n": 30
+    },
+    {
+     "label": "at least seven sentences",
+     "type": "minSentences",
+     "n": 7
+    },
+    {
+     "label": "names a time (часо́в)",
+     "type": "contains",
+     "any": [
+      "часо́в",
+      "часа́"
+     ]
+    }
+   ],
+   "model": "В понеде́льник в во́семь часо́в я рабо́таю. Во вто́рник я до́ма. В сре́ду в пять часо́в я чита́ю. В четве́рг я рабо́таю. В пя́тницу в семь часо́в я в кафе́. В суббо́ту я гуля́ю. В воскресе́нье я отдыха́ю."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "q": "Two keys.",
+   "options": [
+    "два ключ",
+    "два ключи́",
+    "два ключе́й",
+    "два ключа́"
+   ],
+   "answer": 3,
+   "why": "After два the form after нет.",
+   "lesson": "a1-08-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Five keys.",
+   "options": [
+    "пять ключа́",
+    "пять ключи́",
+    "пять ключе́й",
+    "пять ключ"
+   ],
+   "answer": 2,
+   "why": "After пять: ключе́й.",
+   "lesson": "a1-08-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "It is five o'clock.",
+   "options": [
+    "Сейча́с пять час.",
+    "Сейча́с пять часо́в.",
+    "Сейча́с пять часа́.",
+    "Сейча́с пять часы́."
+   ],
+   "answer": 1,
+   "why": "After пять: часо́в.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "On Wednesday.",
+   "options": [
+    "в сре́ду",
+    "в среда́",
+    "в сре́де",
+    "на сре́ду"
+   ],
+   "answer": 0,
+   "why": "А becomes у after в.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "Three roubles.",
+   "options": [
+    "три рубле́й",
+    "три рубль",
+    "три рубли́",
+    "три рубля́"
+   ],
+   "answer": 3,
+   "why": "After три: рубля́.",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Which one asks the price?",
+   "options": [
+    "Ско́лько вре́мени?",
+    "Во ско́лько?",
+    "Ско́лько сто́ит?",
+    "Когда́ э́то?"
+   ],
+   "answer": 2,
+   "why": "Сто́ит is costs.",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "У нас два ___. (ключ)",
+   "x": "ключа́",
+   "alts": [],
+   "en": "We have two keys.",
+   "why": "After два: ключа́.",
+   "lesson": "a1-08-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Э́то сто́ит со́рок ___. (рубль)",
+   "x": "рубле́й",
+   "alts": [],
+   "en": "This costs forty roubles.",
+   "why": "After со́рок: рубле́й.",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Дава́йте в ___. (суббо́та)",
+   "x": "суббо́ту",
+   "alts": [],
+   "en": "Let's say Saturday.",
+   "why": "А becomes у.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Литр ___. (молоко́)",
+   "x": "молока́",
+   "alts": [],
+   "en": "A litre of milk.",
+   "why": "After a measure: молока́.",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "___ вре́мени? Сейча́с семь часо́в. (how much)",
+   "x": "Ско́лько",
+   "alts": [],
+   "en": "What time is it?",
+   "why": "Ско́лько вре́мени? asks the time.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Three books.",
+   "x": "Три кни́ги.",
+   "alts": [],
+   "why": "After три: кни́ги.",
+   "tr": "Tri knígi.",
+   "lesson": "a1-08-l1"
+  },
+  {
+   "kind": "type",
+   "en": "How much is the cheese?",
+   "x": "Ско́лько сто́ит сыр?",
+   "alts": [],
+   "why": "Ско́лько сто́ит? asks the price.",
+   "tr": "Skólʹka stóit syr?",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "type",
+   "en": "On Monday at seven o'clock.",
+   "x": "В понеде́льник в семь часо́в.",
+   "alts": [
+    "В семь часо́в в понеде́льник."
+   ],
+   "why": "В and the day, в and the hour.",
+   "tr": "F panidélʹnik f semʹ chisóf.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Can I pay by card?",
+   "x": "Мо́жно ка́ртой?",
+   "alts": [],
+   "why": "Learn it whole.",
+   "tr": "Mózhna kártay?",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "type",
+   "en": "A kilo of potatoes and a litre of milk, please.",
+   "x": "Да́йте, пожа́луйста, килогра́мм карто́шки и литр молока́.",
+   "alts": [
+    "Килогра́мм карто́шки и литр молока́, пожа́луйста."
+   ],
+   "why": "Measure, then the form after нет.",
+   "tr": "Dáyti, pazhálsta, kilagrámm kartóshki i litr malaká.",
+   "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "order",
+   "en": "It is five o'clock now.",
+   "x": "Сейча́с пять часо́в.",
+   "tr": "Sichás pyatʹ chisóf.",
+   "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "order",
+   "en": "A bottle of water costs twenty roubles.",
+   "x": "Буты́лка воды́ сто́ит два́дцать рубле́й.",
+   "tr": "Butýlka vadý stóit dváttsatʹ rubléy.",
+   "lesson": "a1-08-l3"
+  }
+ ]
+}

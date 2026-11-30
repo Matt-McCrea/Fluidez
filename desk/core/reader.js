@@ -24,7 +24,7 @@
         para.forEach(function (s) {
           if (!p || (s.s || '') !== (last || '')) {
             p = D.el('p'); block.appendChild(p);
-            if (s.s) { var l = D.el('span', 'spk', s.s); p.appendChild(l); p.appendChild(document.createTextNode(' ')); }
+            if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { var l = D.el('span', 'spk', s.s); p.appendChild(l); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
           }
           var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x)); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
@@ -104,8 +104,8 @@
               if (k === q.answer) { b.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; keep(i, { ok: true }); lock(); }
               else { b.classList.add('bad'); b.disabled = true; fb.className = 'fb bad'; fb.textContent = 'Not that one. Try another.'; wrong++; D.error({ ref: ref, q: q.q, x: q.options[q.answer], given: o, rule: '' }); if (wrong === 1) opts.appendChild(D.btn('Show answer', 'btn small ghost', function () { bs[q.answer].classList.add('good'); fb.textContent = ''; keep(i, { ok: false, shown: true }); lock(); })); }
             });
-            opts.appendChild(b);
           });
+          bs.slice().sort(function (a, b) { var h = D.hash; return h(q.q + a.textContent) < h(q.q + b.textContent) ? -1 : 1; }).forEach(function (b) { opts.appendChild(b); });
           function lock() { bs.forEach(function (b) { b.disabled = true; }); var sh = opts.querySelector('.btn'); if (sh) sh.remove(); }
           box.appendChild(opts);
           if (saved[i]) { bs[q.answer].classList.add('good'); lock(); if (saved[i].ok) { fb.className = 'fb good'; fb.textContent = 'Right.'; } }

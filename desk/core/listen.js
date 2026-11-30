@@ -112,7 +112,7 @@
       row.appendChild(bNext); card2.appendChild(row); if (line.en) card2.appendChild(en);
       f.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } });
       function check() {
-        var g = D.grade(f.value, { x: line.x }); if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write what you heard first.'; return; }
+        var g = D.grade(f.value, { x: line.x, tr: line.tr }); if (!f.value.trim()) { fb.className = 'fb'; fb.textContent = 'Write what you heard first.'; return; }
         var prev = st.got[i], rec = { given: f.value, ok: g.ok, err: !!(prev && prev.err) };
         if (!g.ok && !rec.err) { rec.err = true; D.error({ ref: ref, q: 'Dictation, line ' + (i + 1), x: line.x, given: f.value, rule: '' }); }
         st.got[i] = rec; tried = true; save();

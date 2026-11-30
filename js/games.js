@@ -210,7 +210,16 @@ window.Games = (function () {
     { key: 'frases', name: 'Frases', rule: 'frases cortas', icon: '💬', shelf: true,
       hue: '#1d7f8c', secs: 60, kind: 'sphrase', tapFirst: true,
       blurb: 'Frases cortas del inglés al español.' }
-  ];
+  ].concat(gramGames());
+  /* The Gramática group: six tiles under Frases (js/arcade.js draws them as their own grid). Their names,
+   * rules and blurbs are data/grammar-cards.js (GRAMMAR_TILES); kind 'sgram' deals from the tile's bank. */
+  function gramGames() {
+    var T = window.GRAMMAR_TILES || {};
+    return ['serestar', 'pasados', 'pronombres', 'subj', 'porpara', 'genero'].filter(function (k) { return T[k]; }).map(function (k) {
+      return { key: k, name: T[k].name, rule: T[k].rule, icon: T[k].icon, shelf: true, gram: true, tile: k,
+        hue: '#0f4fbf', secs: 60, kind: 'sgram', tapFirst: true, blurb: T[k].blurb };
+    });
+  }
   function byKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
 
   function playable(g) {
@@ -240,6 +249,7 @@ window.Games = (function () {
       maxRung: g.maxRung || 0,
       anyBand: !!g.anyBand,
       tapFirst: !!g.tapFirst,
+      tile: g.tile || null,
       silent: GS.silent() || !hasVoice(),
       onExit: backToList
     };

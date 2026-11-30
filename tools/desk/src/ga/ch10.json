@@ -1,0 +1,2568 @@
+{
+ "id": "a1-10",
+ "band": "A1",
+ "n": 10,
+ "title": "Yesterday",
+ "goal": "Say what you did and where you were.",
+ "canDo": [
+  "say where you were and how it was",
+  "tell what happened yesterday",
+  "ask and answer about the past",
+  "say how long ago"
+ ],
+ "lessons": [
+  {
+   "id": "a1-10-l1",
+   "title": "I was: bhí",
+   "canDo": "say where you were and how it was",
+   "intro": "To talk about the past, start with one word: bhí, which means was or were. It stands exactly where tá stands, so everything you can already say with tá (how you are, where you are, what you have, what you feel, what you are doing) moves into the past at once. Only the negative and the question have a different shape, raibh. A few time words tell people when.",
+   "words": [
+    {
+     "x": "bhí",
+     "en": "was, were"
+    },
+    {
+     "x": "ní raibh",
+     "en": "was not, were not"
+    },
+    {
+     "x": "an raibh?",
+     "en": "was? were?"
+    },
+    {
+     "x": "inné",
+     "en": "yesterday"
+    },
+    {
+     "x": "aréir",
+     "en": "last night"
+    },
+    {
+     "x": "anuraidh",
+     "en": "last year"
+    },
+    {
+     "x": "dhá lá ó shin",
+     "en": "two days ago"
+    },
+    {
+     "x": "an tseachtain seo caite",
+     "en": "last week"
+    },
+    {
+     "x": "Cá raibh tú?",
+     "en": "where were you?"
+    },
+    {
+     "x": "an aimsir",
+     "en": "the weather (f)"
+    },
+    {
+     "x": "fliuch",
+     "en": "wet"
+    },
+    {
+     "x": "te",
+     "en": "hot"
+    },
+    {
+     "x": "bhí mé ag obair",
+     "en": "I was working"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Bhí takes the place of tá"
+    },
+    {
+     "t": "p",
+     "html": "Take any sentence with <b>tá</b>, put <b>bhí</b> in its place, and you have the past. Nothing else moves: the verb still comes first and the person second. <b>Bhí</b> sounds like <i>vee</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Now",
+      "Then",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Tá mé tuirseach.",
+       "Bhí mé tuirseach.",
+       "I was tired."
+      ],
+      [
+       "Tá tú sa bhaile.",
+       "Bhí tú sa bhaile.",
+       "You were at home."
+      ],
+      [
+       "Tá sé fliuch.",
+       "Bhí sé fliuch.",
+       "It was wet."
+      ],
+      [
+       "Táimid anseo.",
+       "Bhíomar anseo.",
+       "We were here."
+      ],
+      [
+       "Tá sibh gnóthach.",
+       "Bhí sibh gnóthach.",
+       "You (several) were busy."
+      ],
+      [
+       "Tá siad ciúin.",
+       "Bhí siad ciúin.",
+       "They were quiet."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Only <i>we</i> has an ending of its own, <b>bhíomar</b>. Many speakers say <b>bhí muid</b> instead, and that is accepted here too."
+    },
+    {
+     "t": "h",
+     "text": "Everything tá does, bhí does"
+    },
+    {
+     "t": "p",
+     "html": "There is still no verb for <i>have</i>: what you had was <b>agat</b>, and what you felt was <b>ort</b>. Add <b>ag</b> and a verb for what was going on."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí carr agam anuraidh.",
+       "en": "I had a car last year."
+      },
+      {
+       "x": "Bhí ocras orm aréir.",
+       "en": "I was hungry last night."
+      },
+      {
+       "x": "Bhí mé ag obair inné.",
+       "en": "I was working yesterday."
+      },
+      {
+       "x": "Bhí an aimsir te.",
+       "en": "The weather was hot."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Not, and questions: raibh"
+    },
+    {
+     "t": "p",
+     "html": "After <b>ní</b>, <b>an?</b> and <b>cá?</b> the word changes completely, just as <b>tá</b> becomes <b>bhfuil</b>. The answer repeats the verb: there is no word for yes or no."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Irish",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "statement",
+       "Bhí sé te.",
+       "It was hot."
+      ],
+      [
+       "not",
+       "Ní raibh sé te.",
+       "It was not hot."
+      ],
+      [
+       "question",
+       "An raibh sé te?",
+       "Was it hot?"
+      ],
+      [
+       "yes / no",
+       "Bhí. / Ní raibh.",
+       "Yes. / No."
+      ],
+      [
+       "where",
+       "Cá raibh tú?",
+       "Where were you?"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For <i>we were not</i>, say <b>ní rabhamar</b> or <b>ní raibh muid</b>."
+    },
+    {
+     "t": "h",
+     "text": "When"
+    },
+    {
+     "t": "p",
+     "html": "Time words usually come at the end. <b>Ó shin</b> means <i>ago</i> and follows the time, as in English. <b>Inné</b> covers yesterday; for last night there is a word of its own, <b>aréir</b>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí Nina tinn dhá lá ó shin.",
+       "en": "Nina was sick two days ago."
+      },
+      {
+       "x": "Ní raibh mé anseo an tseachtain seo caite.",
+       "en": "I was not here last week."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Two traps. <b>Ní</b> and <b>an</b> never stand before <b>bhí</b>: it is <b>ní raibh</b> and <b>an raibh</b>. And with <b>inné</b> or <b>aréir</b> you need <b>bhí</b>: <b>Bhí mé sa bhaile inné</b>, never <i>Tá mé sa bhaile inné</i>."
+    }
+   ],
+   "rules": [
+    "bhí = was, were; it stands where tá stands.",
+    "we were = bhíomar (or bhí muid).",
+    "After ní, an and cá: raibh. Ní raibh, An raibh?, Cá raibh?",
+    "Answer with the verb: Bhí. / Ní raibh.",
+    "... ó shin = ... ago, after the time."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Bhí or raibh",
+     "items": [
+      {
+       "q": "Which word fits?",
+       "x": "Ní ___ mé ag obair inné.",
+       "options": [
+        "bhí",
+        "raibh",
+        "níl"
+       ],
+       "answer": 1,
+       "why": "Ní is followed by raibh in the past."
+      },
+      {
+       "q": "Which word fits?",
+       "x": "___ an aimsir fliuch aréir.",
+       "options": [
+        "Bhí",
+        "Raibh",
+        "Tá"
+       ],
+       "answer": 0,
+       "why": "A plain statement about last night takes bhí."
+      },
+      {
+       "q": "Which word fits?",
+       "x": "An ___ tú sa leabharlann dhá lá ó shin?",
+       "options": [
+        "bhí",
+        "bhfuil",
+        "raibh"
+       ],
+       "answer": 2,
+       "why": "An takes raibh, and dhá lá ó shin makes it past."
+      },
+      {
+       "q": "Which answer means yes?",
+       "x": "An raibh ocras ort?",
+       "options": [
+        "Tá.",
+        "Is ea.",
+        "Bhí."
+       ],
+       "answer": 2,
+       "why": "Repeat the verb of the question: raibh in the question, bhí in the answer."
+      },
+      {
+       "q": "Which answer means no?",
+       "x": "An raibh Seán sa chaife aréir?",
+       "options": [
+        "Níl.",
+        "Ní raibh.",
+        "Ní hea."
+       ],
+       "answer": 1,
+       "why": "The question is in the past, so the no is ní raibh."
+      },
+      {
+       "q": "How do you say: We were at home?",
+       "options": [
+        "Bhíomar sa bhaile.",
+        "Bhí mé sa bhaile.",
+        "Táimid sa bhaile."
+       ],
+       "answer": 0,
+       "why": "Bhíomar is we were; bhí mé is I was."
+      },
+      {
+       "q": "How do you ask one person: Where were you?",
+       "options": [
+        "Cá bhí tú?",
+        "Cá raibh tú?",
+        "Cá bhfuil tú?"
+       ],
+       "answer": 1,
+       "why": "Cá takes raibh in the past; cá bhfuil is where are you."
+      },
+      {
+       "q": "Which sentence can end with the word aréir?",
+       "options": [
+        "Tá mé tinn",
+        "Bím tinn",
+        "Bhí mé tinn"
+       ],
+       "answer": 2,
+       "why": "Aréir is last night, so the verb must be past."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "___ mé tinn inné.",
+       "x": "Bhí",
+       "en": "I was sick yesterday.",
+       "why": "Bhí opens a statement in the past."
+      },
+      {
+       "q": "Ní ___ sé te anuraidh.",
+       "x": "raibh",
+       "en": "It was not hot last year.",
+       "why": "Ní plus the past of tá is ní raibh."
+      },
+      {
+       "q": "Cá ___ tú Dé hAoine?",
+       "x": "raibh",
+       "en": "Where were you on Friday?",
+       "why": "Cá is followed by raibh in the past."
+      },
+      {
+       "q": "Bhí carr ___ anuraidh.",
+       "x": "agam",
+       "en": "I had a car last year.",
+       "why": "Having is agam (at me), in the past too."
+      },
+      {
+       "q": "Bhí eagla ___ aréir.",
+       "x": "orthu",
+       "en": "They were afraid last night.",
+       "why": "A feeling is on you: orthu is on them."
+      },
+      {
+       "q": "Bhí Eoin ag ___ Dé Sathairn.",
+       "x": "obair",
+       "en": "Eoin was working on Saturday.",
+       "why": "Bhí plus ag obair is was working."
+      },
+      {
+       "q": "___ sa chaife aréir.",
+       "x": "Bhíomar",
+       "en": "We were in the café last night.",
+       "alts": [
+        "Bhí muid"
+       ],
+       "why": "Bhíomar has we inside it."
+      },
+      {
+       "q": "Bhí an aimsir go dona dhá lá ó ___.",
+       "x": "shin",
+       "en": "The weather was bad two days ago.",
+       "why": "Ó shin is ago."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I was at home last night.",
+       "x": "Bhí mé sa bhaile aréir.",
+       "alts": [
+        "Aréir bhí mé sa bhaile.",
+        "Bhí mé ag baile aréir.",
+        "Aréir bhí mé ag baile."
+       ],
+       "why": "Bhí, then the person, then the place."
+      },
+      {
+       "en": "The weather was wet yesterday.",
+       "x": "Bhí an aimsir fliuch inné.",
+       "alts": [
+        "Inné bhí an aimsir fliuch."
+       ],
+       "why": "The adjective after bhí does not change."
+      },
+      {
+       "en": "Were you working last week? (one person)",
+       "x": "An raibh tú ag obair an tseachtain seo caite?",
+       "why": "An raibh opens the question."
+      },
+      {
+       "en": "She was not here two days ago.",
+       "x": "Ní raibh sí anseo dhá lá ó shin.",
+       "alts": [
+        "Dhá lá ó shin ní raibh sí anseo."
+       ],
+       "why": "Not in the past is ní raibh."
+      },
+      {
+       "en": "We were tired.",
+       "x": "Bhíomar tuirseach.",
+       "alts": [
+        "Bhí muid tuirseach.",
+        "Bhí tuirse orainn."
+       ],
+       "why": "Bhíomar is we were."
+      },
+      {
+       "en": "I had a car last year.",
+       "x": "Bhí carr agam anuraidh.",
+       "alts": [
+        "Anuraidh bhí carr agam."
+       ],
+       "why": "Having is agam; bhí makes it past."
+      },
+      {
+       "en": "Where were you last night? (one person)",
+       "x": "Cá raibh tú aréir?",
+       "why": "Cá raibh asks where in the past."
+      },
+      {
+       "en": "Seán was hungry.",
+       "x": "Bhí ocras ar Sheán.",
+       "alts": [
+        "Bhí Seán ocrach."
+       ],
+       "why": "Hunger is on him, and ar puts a séimhiú on Seán."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I had a headache yesterday.",
+       "x": "Bhí tinneas cinn orm inné.",
+       "alts": [
+        "Inné bhí tinneas cinn orm."
+       ],
+       "why": "The verb first, then the pain, then on me."
+      },
+      {
+       "en": "Was Nóra in the library last night?",
+       "x": "An raibh Nóra sa leabharlann aréir?",
+       "why": "An raibh, then the person, then the place."
+      },
+      {
+       "en": "They were not at home on Saturday.",
+       "x": "Ní raibh siad sa bhaile Dé Sathairn.",
+       "alts": [
+        "Dé Sathairn ní raibh siad sa bhaile."
+       ],
+       "why": "Ní raibh opens the sentence."
+      },
+      {
+       "en": "Máire was talking to Eoin yesterday.",
+       "x": "Bhí Máire ag caint le hEoin inné.",
+       "alts": [
+        "Inné bhí Máire ag caint le hEoin."
+       ],
+       "why": "Bhí, the person, then ag and the action."
+      },
+      {
+       "en": "Where were you last week? (one person)",
+       "x": "Cá raibh tú an tseachtain seo caite?",
+       "why": "Cá raibh, the person, then the time."
+      },
+      {
+       "en": "It was cold two days ago.",
+       "x": "Bhí sé fuar dhá lá ó shin.",
+       "alts": [
+        "Dhá lá ó shin bhí sé fuar."
+       ],
+       "why": "Sé is it for the weather."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-l2",
+   "title": "The past of regular verbs",
+   "canDo": "tell what happened yesterday",
+   "intro": "Now you can say what you did: I bought, she drank, we walked. The past of a regular verb is the shortest form of the verb, the one you use to tell somebody to do it, with a change at the front instead of an ending. A consonant takes a séimhiú; a vowel or f takes d'. The form is the same for every person except we.",
+   "words": [
+    {
+     "x": "dhún mé",
+     "en": "I closed"
+    },
+    {
+     "x": "cheannaigh mé",
+     "en": "I bought"
+    },
+    {
+     "x": "chuir mé",
+     "en": "I put"
+    },
+    {
+     "x": "shiúil mé",
+     "en": "I walked"
+    },
+    {
+     "x": "thosaigh mé",
+     "en": "I started"
+    },
+    {
+     "x": "labhair mé",
+     "en": "I spoke"
+    },
+    {
+     "x": "scríobh mé",
+     "en": "I wrote"
+    },
+    {
+     "x": "bhuail mé le",
+     "en": "I met"
+    },
+    {
+     "x": "d'ól mé",
+     "en": "I drank"
+    },
+    {
+     "x": "d'fhan mé",
+     "en": "I stayed, I waited"
+    },
+    {
+     "x": "d'fhág mé",
+     "en": "I left"
+    },
+    {
+     "x": "d'oscail mé",
+     "en": "I opened"
+    },
+    {
+     "x": "léigh mé",
+     "en": "I read (past)"
+    },
+    {
+     "x": "chríochnaigh mé",
+     "en": "I finished"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "A consonant: add a séimhiú"
+    },
+    {
+     "t": "p",
+     "html": "Start from the short form, such as <b>dún</b> (close). Put <b>h</b> after the first letter and add the person. There is no ending, so <i>I, you, he, she</i> and <i>they</i> all share one form."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Short form",
+      "Past",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "dún",
+       "dhún mé",
+       "I closed"
+      ],
+      [
+       "cuir",
+       "chuir tú",
+       "you put"
+      ],
+      [
+       "glan",
+       "ghlan sé",
+       "he cleaned"
+      ],
+      [
+       "siúil",
+       "shiúil sí",
+       "she walked"
+      ],
+      [
+       "ceannaigh",
+       "cheannaigh sibh",
+       "you (several) bought"
+      ],
+      [
+       "tosaigh",
+       "thosaigh siad",
+       "they started"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>L, n, r</b> never change, and neither do <b>sc, sm, sp, st</b>. There the past looks like the short form: <b>labhair sé</b> (he spoke), <b>léigh sí</b> (she read), <b>scríobh mé</b> (I wrote)."
+    },
+    {
+     "t": "h",
+     "text": "A vowel or f: add d'"
+    },
+    {
+     "t": "p",
+     "html": "A vowel cannot take a séimhiú, so <b>d'</b> goes in front. <b>F</b> takes both. The <b>fh</b> is silent, so <b>d'fhan</b> sounds like <i>dan</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Short form",
+      "Past",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "ól",
+       "d'ól mé",
+       "I drank"
+      ],
+      [
+       "éist",
+       "d'éist sí le ceol",
+       "she listened to music"
+      ],
+      [
+       "oscail",
+       "d'oscail sé",
+       "he opened"
+      ],
+      [
+       "fan",
+       "d'fhan siad",
+       "they stayed"
+      ],
+      [
+       "fág",
+       "d'fhág tú",
+       "you left"
+      ],
+      [
+       "féach",
+       "d'fhéach mé ar",
+       "I looked at"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "We: an ending"
+    },
+    {
+     "t": "p",
+     "html": "Short verbs add <b>amar</b> (or <b>eamar</b> beside e or i). Longer verbs in <b>aigh</b> or <b>igh</b>, such as <b>ceannaigh</b>, and a few like <b>oscail</b> and <b>labhair</b>, end in <b>íomar</b>. <i>We</i> is inside the ending. <b>Cheannaigh muid</b> is also heard."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Dhúnamar an doras.",
+       "en": "We closed the door."
+      },
+      {
+       "x": "Chuireamar na boscaí ar an mbord.",
+       "en": "We put the boxes on the table."
+      },
+      {
+       "x": "D'fhanamar sa bhaile.",
+       "en": "We stayed at home."
+      },
+      {
+       "x": "Cheannaíomar arán agus im.",
+       "en": "We bought bread and butter."
+      },
+      {
+       "x": "D'osclaíomar an fhuinneog.",
+       "en": "We opened the window."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In use"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Shiúil mé go dtí an trá inné.",
+       "en": "I walked to the beach yesterday."
+      },
+      {
+       "x": "Bhuail Nina le Seán Dé hAoine.",
+       "en": "Nina met Seán on Friday."
+      },
+      {
+       "x": "D'fhág an bus ag a hocht a chlog.",
+       "en": "The bus left at eight o'clock."
+      },
+      {
+       "x": "Chríochnaigh Róisín an leabhar aréir.",
+       "en": "Róisín finished the book last night."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Three traps. The change at the front is the past: <i>Ceannaigh mé</i> is wrong, <b>Cheannaigh mé</b> is right. Keep the apostrophe: <b>d'ól</b>, not <i>dól</i>. And f needs both marks: <b>d'fhan</b>, not <i>fhan</i> or <i>d'fan</i>. Remember too that <b>buail</b> needs <b>le</b>: <b>Bhuail mé le Nóra</b>."
+    }
+   ],
+   "rules": [
+    "Past = short form + séimhiú: dún, dhún mé.",
+    "l, n, r, sc, sm, sp, st do not change: labhair, scríobh.",
+    "Vowel: d'. F: d' + fh. D'ól, d'fhan.",
+    "we: dhúnamar, chuireamar, cheannaíomar.",
+    "Every other person shares one form."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form is right",
+     "items": [
+      {
+       "q": "I bought bread.",
+       "options": [
+        "Cheannaigh mé arán.",
+        "Ceannaigh mé arán.",
+        "Ceannaím arán."
+       ],
+       "answer": 0,
+       "why": "C takes a séimhiú in the past: cheannaigh."
+      },
+      {
+       "q": "She drank tea.",
+       "options": [
+        "Dól sí tae.",
+        "Dh'ól sí tae.",
+        "D'ól sí tae."
+       ],
+       "answer": 2,
+       "why": "Before a vowel the past has d and an apostrophe."
+      },
+      {
+       "q": "They stayed at home.",
+       "options": [
+        "D'fhan siad sa bhaile.",
+        "Fhan siad sa bhaile.",
+        "D'fan siad sa bhaile."
+       ],
+       "answer": 0,
+       "why": "F takes d' and a séimhiú together."
+      },
+      {
+       "q": "We closed the door.",
+       "options": [
+        "Dúnaimid an doras.",
+        "Dhúnamar an doras.",
+        "Dhún siad an doras."
+       ],
+       "answer": 1,
+       "why": "Amar is we in the past; dúnaimid is we close."
+      },
+      {
+       "q": "What does it say?",
+       "x": "Labhair mé le Nóra.",
+       "options": [
+        "I speak to Nóra.",
+        "I spoke to Nóra.",
+        "I am speaking to Nóra."
+       ],
+       "answer": 1,
+       "why": "L never changes, but with mé after it labhair is the past; I speak is labhraím."
+      },
+      {
+       "q": "What does it say?",
+       "x": "Shiúil siad abhaile.",
+       "options": [
+        "They walked home.",
+        "They walk home.",
+        "They are walking home."
+       ],
+       "answer": 0,
+       "why": "The séimhiú on siúil makes it past."
+      },
+      {
+       "q": "Which of these looks the same in the past?",
+       "options": [
+        "siúil",
+        "tosaigh",
+        "scríobh"
+       ],
+       "answer": 2,
+       "why": "Sc never takes a séimhiú; siúil becomes shiúil and tosaigh becomes thosaigh."
+      },
+      {
+       "q": "Which of these takes d' in the past?",
+       "options": [
+        "buail",
+        "léigh",
+        "fág"
+       ],
+       "answer": 2,
+       "why": "Verbs in f take d': d'fhág."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Make the past",
+     "items": [
+      {
+       "q": "___ sí an fhuinneog.",
+       "x": "Dhún",
+       "en": "She closed the window. (dún)",
+       "why": "D takes a séimhiú."
+      },
+      {
+       "q": "___ mé im agus cáis.",
+       "x": "Cheannaigh",
+       "en": "I bought butter and cheese. (ceannaigh)",
+       "why": "C takes a séimhiú."
+      },
+      {
+       "q": "___ siad le ceol aréir.",
+       "x": "D'éist",
+       "en": "They listened to music last night. (éist)",
+       "why": "A vowel takes d'."
+      },
+      {
+       "q": "___ sé cárta Dé Luain.",
+       "x": "Scríobh",
+       "en": "He wrote a card on Monday. (scríobh)",
+       "why": "Sc does not change."
+      },
+      {
+       "q": "___ mé le Seán ag an droichead.",
+       "x": "Bhuail",
+       "en": "I met Seán at the bridge. (buail)",
+       "why": "B takes a séimhiú."
+      },
+      {
+       "q": "___ tae sa chaife.",
+       "x": "D'ólamar",
+       "en": "We drank tea in the café. (ól)",
+       "alts": [
+        "D'ól muid"
+       ],
+       "why": "We is in the ending amar."
+      },
+      {
+       "q": "___ siad an teach ag a hocht a chlog.",
+       "x": "D'fhág",
+       "en": "They left the house at eight o'clock. (fág)",
+       "why": "F takes d' and a séimhiú."
+      },
+      {
+       "q": "___ an siopa ag a naoi a chlog.",
+       "x": "D'oscail",
+       "en": "The shop opened at nine o'clock. (oscail)",
+       "why": "A vowel takes d'."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "Eoin finished at six o'clock.",
+       "x": "Chríochnaigh Eoin ag a sé a chlog.",
+       "why": "The verb comes first, then the person."
+      },
+      {
+       "en": "Róisín read the card yesterday.",
+       "x": "Léigh Róisín an cárta inné.",
+       "alts": [
+        "Inné léigh Róisín an cárta."
+       ],
+       "why": "Verb, person, thing, time."
+      },
+      {
+       "en": "They looked at the picture.",
+       "x": "D'fhéach siad ar an bpictiúr.",
+       "why": "Féach goes with ar, and ar an puts an urú on pictiúr."
+      },
+      {
+       "en": "I cleaned the car on Sunday.",
+       "x": "Ghlan mé an carr Dé Domhnaigh.",
+       "alts": [
+        "Dé Domhnaigh ghlan mé an carr."
+       ],
+       "why": "Verb, person, thing, time."
+      },
+      {
+       "en": "We started at nine o'clock.",
+       "x": "Thosaíomar ag a naoi a chlog.",
+       "why": "We is inside thosaíomar."
+      },
+      {
+       "en": "Nina put the book in the box.",
+       "x": "Chuir Nina an leabhar sa bhosca.",
+       "why": "Verb, person, thing, place."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I bought a cake yesterday.",
+       "x": "Cheannaigh mé cáca inné.",
+       "alts": [
+        "Inné cheannaigh mé cáca."
+       ],
+       "why": "Séimhiú on ceannaigh."
+      },
+      {
+       "en": "He put the book on the table.",
+       "x": "Chuir sé an leabhar ar an mbord.",
+       "alts": [
+        "Chuir sé an leabhar ar an bhord."
+       ],
+       "why": "Chuir, the person, the thing, the place."
+      },
+      {
+       "en": "She walked to the beach.",
+       "x": "Shiúil sí go dtí an trá.",
+       "alts": [
+        "Shiúil sí chuig an trá."
+       ],
+       "why": "Séimhiú on siúil."
+      },
+      {
+       "en": "I stayed at home last night.",
+       "x": "D'fhan mé sa bhaile aréir.",
+       "alts": [
+        "Aréir d'fhan mé sa bhaile.",
+        "D'fhan mé ag baile aréir.",
+        "Aréir d'fhan mé ag baile."
+       ],
+       "why": "F takes d' and a séimhiú."
+      },
+      {
+       "en": "They opened the window.",
+       "x": "D'oscail siad an fhuinneog.",
+       "why": "A vowel takes d'."
+      },
+      {
+       "en": "We walked home.",
+       "x": "Shiúlamar abhaile.",
+       "alts": [
+        "Shiúil muid abhaile."
+       ],
+       "why": "Siúil becomes shiúlamar for we."
+      },
+      {
+       "en": "I met Nóra on Saturday.",
+       "x": "Bhuail mé le Nóra Dé Sathairn.",
+       "alts": [
+        "Dé Sathairn bhuail mé le Nóra."
+       ],
+       "why": "To meet is buail le."
+      },
+      {
+       "en": "You spoke Irish. (one person)",
+       "x": "Labhair tú Gaeilge.",
+       "alts": [
+        "Labhair tú i nGaeilge.",
+        "Labhair tú as Gaeilge."
+       ],
+       "why": "L does not change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-l3",
+   "title": "Did you? I did not",
+   "canDo": "ask and answer about the past",
+   "intro": "Now you can ask did you? and say I did not. Both use one short word in front of the verb: níor for not and ar for a question, and each puts a séimhiú on the verb. There is still no word for yes or no, so you repeat the verb. With first, then, at last and ago you can tell a whole story in order.",
+   "words": [
+    {
+     "x": "níor",
+     "en": "did not (before a verb)"
+    },
+    {
+     "x": "ar?",
+     "en": "did? (before a verb)"
+    },
+    {
+     "x": "ar dtús",
+     "en": "at first, first"
+    },
+    {
+     "x": "ansin",
+     "en": "then"
+    },
+    {
+     "x": "faoi dheireadh",
+     "en": "at last"
+    },
+    {
+     "x": "daichead bliain ó shin",
+     "en": "forty years ago"
+    },
+    {
+     "x": "litir",
+     "en": "letter (f)"
+    },
+    {
+     "x": "mála",
+     "en": "bag (m)"
+    },
+    {
+     "x": "scéal",
+     "en": "story (m)"
+    },
+    {
+     "x": "fear óg",
+     "en": "a young man"
+    },
+    {
+     "x": "le chéile",
+     "en": "together"
+    },
+    {
+     "x": "an oíche sin",
+     "en": "that night"
+    },
+    {
+     "x": "Cad a cheannaigh tú?",
+     "en": "what did you buy?"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Not: níor. Question: ar"
+    },
+    {
+     "t": "p",
+     "html": "Put <b>níor</b> or <b>ar</b> in front and a séimhiú on the verb. A vowel stays plain. The <b>d'</b> is only for statements: after <b>níor</b> and <b>ar</b> it goes away, while the <b>fh</b> stays."
+    },
+    {
+     "t": "table",
+     "head": [
+      "I did",
+      "I did not",
+      "Did you?"
+     ],
+     "rows": [
+      [
+       "cheannaigh mé",
+       "níor cheannaigh mé",
+       "ar cheannaigh tú?"
+      ],
+      [
+       "dhún mé",
+       "níor dhún mé",
+       "ar dhún tú?"
+      ],
+      [
+       "labhair mé",
+       "níor labhair mé",
+       "ar labhair tú?"
+      ],
+      [
+       "d'ól mé",
+       "níor ól mé",
+       "ar ól tú?"
+      ],
+      [
+       "d'fhan mé",
+       "níor fhan mé",
+       "ar fhan tú?"
+      ],
+      [
+       "bhí mé",
+       "ní raibh mé",
+       "an raibh tú?"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>Bhí</b> is the odd one out: it keeps <b>ní</b> and <b>an</b>, because it has its own form, <b>raibh</b>."
+    },
+    {
+     "t": "h",
+     "text": "Yes and no"
+    },
+    {
+     "t": "p",
+     "html": "The answer is the same verb, with <b>níor</b> for no. A positive answer takes the <b>d'</b> back."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ar cheannaigh tú bainne? Cheannaigh.",
+       "en": "Did you buy milk? Yes."
+      },
+      {
+       "x": "Ar ól sí an tae? Níor ól.",
+       "en": "Did she drink the tea? No."
+      },
+      {
+       "x": "Ar fhan siad? D'fhan.",
+       "en": "Did they stay? Yes."
+      },
+      {
+       "x": "Ar shiúil sibh abhaile? Shiúlamar.",
+       "en": "Did you (several) walk home? Yes, we did."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "What and when"
+    },
+    {
+     "t": "p",
+     "html": "<b>Cad a</b> and <b>cathain a</b> are followed by the ordinary past. Here the <b>d'</b> stays: the little <b>a</b> changes nothing more."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Cad a cheannaigh tú?",
+       "en": "What did you buy?"
+      },
+      {
+       "x": "Cad a d'ól sé?",
+       "en": "What did he drink?"
+      },
+      {
+       "x": "Cathain a thosaigh sé?",
+       "en": "When did it start?"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Telling a story"
+    },
+    {
+     "t": "p",
+     "html": "Four phrases keep the order clear. Each may open the sentence, with the verb straight after it."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "ar dtús",
+       "first, at first"
+      ],
+      [
+       "ansin",
+       "then"
+      ],
+      [
+       "an oíche sin",
+       "that night"
+      ],
+      [
+       "faoi dheireadh",
+       "at last"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ar dtús scríobh sé litir.",
+       "en": "First he wrote a letter."
+      },
+      {
+       "x": "Ansin dhún sé an mála.",
+       "en": "Then he closed the bag."
+      },
+      {
+       "x": "An oíche sin d'fhág sé an baile.",
+       "en": "That night he left the town."
+      },
+      {
+       "x": "Bhí fear óg anseo daichead bliain ó shin.",
+       "en": "There was a young man here forty years ago."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Three traps. Never <i>níor d'ól</i> or <i>ar d'fhan</i>: the d' goes. Answer with the verb of the question: <b>Ar cheannaigh tú?</b> wants <b>Cheannaigh</b>, not <i>Bhí</i>. And <b>ansin</b> has two meanings: <i>then</i> in a story, <i>there</i> for a place."
+    }
+   ],
+   "rules": [
+    "níor + séimhiú = did not: níor cheannaigh mé.",
+    "ar + séimhiú = did?: ar cheannaigh tú?",
+    "No d' after níor or ar: d'ól, níor ól, ar ól?",
+    "d' stays after cad a and cathain a: Cad a d'ól tú?",
+    "Answer with the same verb: Cheannaigh. / Níor cheannaigh."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which is right",
+     "items": [
+      {
+       "q": "She did not drink the tea.",
+       "options": [
+        "Níor d'ól sí an tae.",
+        "Níor ól sí an tae.",
+        "Ní d'ól sí an tae."
+       ],
+       "answer": 1,
+       "why": "After níor the d' goes."
+      },
+      {
+       "q": "Did they stay?",
+       "options": [
+        "Ar fhan siad?",
+        "Ar d'fhan siad?",
+        "Ar fan siad?"
+       ],
+       "answer": 0,
+       "why": "Ar takes a séimhiú and no d'."
+      },
+      {
+       "q": "Which answer means yes?",
+       "x": "Ar cheannaigh tú arán?",
+       "options": [
+        "Bhí.",
+        "Cheannaigh.",
+        "Ar cheannaigh."
+       ],
+       "answer": 1,
+       "why": "Repeat the verb, without ar."
+      },
+      {
+       "q": "Which answer means no?",
+       "x": "Ar fhan Nóra sa bhaile?",
+       "options": [
+        "Ní raibh.",
+        "Níor d'fhan.",
+        "Níor fhan."
+       ],
+       "answer": 2,
+       "why": "Níor plus the same verb, with no d'."
+      },
+      {
+       "q": "Which word fits?",
+       "x": "___ dhún mé an doras aréir.",
+       "options": [
+        "Níor",
+        "Ní",
+        "Ar"
+       ],
+       "answer": 0,
+       "why": "A statement of what did not happen takes níor."
+      },
+      {
+       "q": "Which word fits?",
+       "x": "___ raibh tú ag obair inné?",
+       "options": [
+        "Ar",
+        "Cad",
+        "An"
+       ],
+       "answer": 2,
+       "why": "Bhí keeps an in a question: an raibh."
+      },
+      {
+       "q": "What did he drink?",
+       "options": [
+        "Cad a d'ól sé?",
+        "Cad d'ól sé?",
+        "Ar ól sé?"
+       ],
+       "answer": 0,
+       "why": "Cad needs a, and d' stays after it."
+      },
+      {
+       "q": "What does ansin mean here?",
+       "x": "Léigh sí an litir. Ansin dhún sí an doras.",
+       "options": [
+        "there",
+        "then",
+        "that"
+       ],
+       "answer": 1,
+       "why": "In a story ansin puts events in order."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Níor ___ mé an leabhar.",
+       "x": "cheannaigh",
+       "en": "I did not buy the book. (ceannaigh)",
+       "why": "Níor puts a séimhiú on the verb."
+      },
+      {
+       "q": "Ar ___ tú le ceol aréir?",
+       "x": "éist",
+       "en": "Did you listen to music last night? (éist)",
+       "why": "A vowel stays plain after ar."
+      },
+      {
+       "q": "Níor ___ siad anseo.",
+       "x": "fhan",
+       "en": "They did not stay here. (fan)",
+       "why": "F takes a séimhiú and no d'."
+      },
+      {
+       "q": "Cathain ___ thosaigh an scéal?",
+       "x": "a",
+       "en": "When did the story start?",
+       "why": "Cathain needs a before the verb."
+      },
+      {
+       "q": "Bhí fear óg anseo daichead bliain ó ___.",
+       "x": "shin",
+       "en": "There was a young man here forty years ago.",
+       "why": "Ó shin is ago."
+      },
+      {
+       "q": "Ar dtús d'oscail sí an mála. ___ léigh sí an litir.",
+       "x": "Ansin",
+       "en": "First she opened the bag. Then she read the letter.",
+       "why": "Ansin is then."
+      },
+      {
+       "q": "Ar shiúil sí abhaile? ___ shiúil.",
+       "x": "Níor",
+       "en": "Did she walk home? No.",
+       "why": "No is níor and the same verb."
+      },
+      {
+       "q": "D'ól Nina agus Seán tae le ___.",
+       "x": "chéile",
+       "en": "Nina and Seán drank tea together.",
+       "why": "Le chéile is together."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "Did you buy milk? (one person)",
+       "x": "Ar cheannaigh tú bainne?",
+       "why": "Ar and a séimhiú."
+      },
+      {
+       "en": "I did not write the letter.",
+       "x": "Níor scríobh mé an litir.",
+       "why": "Níor, and sc does not change."
+      },
+      {
+       "en": "Did she close the door?",
+       "x": "Ar dhún sí an doras?",
+       "why": "Ar and a séimhiú."
+      },
+      {
+       "en": "They did not stay.",
+       "x": "Níor fhan siad.",
+       "why": "Níor, with fh and no d'."
+      },
+      {
+       "en": "What did you drink? (one person)",
+       "x": "Cad a d'ól tú?",
+       "why": "Cad a, and the d' stays.",
+       "alts": [
+        "Céard a d'ól tú?"
+       ]
+      },
+      {
+       "en": "That night he left the town.",
+       "x": "An oíche sin d'fhág sé an baile.",
+       "alts": [
+        "D'fhág sé an baile an oíche sin."
+       ],
+       "why": "The time may open the sentence."
+      },
+      {
+       "en": "When did the story start?",
+       "x": "Cathain a thosaigh an scéal?",
+       "why": "Cathain a, then the past.",
+       "alts": [
+        "Cén uair a thosaigh an scéal?"
+       ]
+      },
+      {
+       "en": "At last we opened the bag.",
+       "x": "Faoi dheireadh d'osclaíomar an mála.",
+       "alts": [
+        "Faoi dheireadh d'oscail muid an mála.",
+        "D'osclaíomar an mála faoi dheireadh.",
+        "D'oscail muid an mála faoi dheireadh."
+       ],
+       "why": "Faoi dheireadh is at last."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about yesterday: one thing you did, one thing you did not do, and where you were. Use níor once.",
+       "checks": [
+        {
+         "label": "Uses níor",
+         "type": "contains",
+         "any": [
+          "níor"
+         ]
+        },
+        {
+         "label": "Says where you were with bhí or bhíomar",
+         "type": "contains",
+         "any": [
+          "bhí",
+          "bhíomar"
+         ]
+        },
+        {
+         "label": "At least three sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Bhí mé sa bhaile inné. Léigh mé leabhar. Níor oibrigh mé."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-10-s1",
+   "title": "An oíche sin",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Bhí an aimsir fliuch Dé Sathairn.",
+      "en": "The weather was wet on Saturday."
+     },
+     {
+      "x": "Bhí Nóra sa chistin le Nina, Eoin agus Róisín.",
+      "en": "Nóra was in the kitchen with Nina, Eoin and Róisín."
+     },
+     {
+      "x": "Chuir sí an pictiúr ar an mbord.",
+      "en": "She put the picture on the table."
+     }
+    ],
+    [
+     {
+      "x": "Bhí deartháir agam.",
+      "en": "I had a brother.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Liam is ainm dó.",
+      "en": "His name is Liam.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Bhí bád againn le chéile, An Réalta.",
+      "en": "We had a boat together, An Réalta.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "An raibh an bád mór?",
+      "en": "Was the boat big?",
+      "s": "Róisín"
+     }
+    ],
+    [
+     {
+      "x": "Ní raibh, ach bhí áthas orainn.",
+      "en": "No, but we were happy.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Daichead bliain ó shin bhí argóint againn anseo sa chistin.",
+      "en": "Forty years ago we had an argument here in the kitchen.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Bhí fearg orm.",
+      "en": "I was angry.",
+      "s": "Nóra"
+     },
+     {
+      "x": "D'fhág Liam an teach agus dhún mé an doras.",
+      "en": "Liam left the house and I closed the door.",
+      "s": "Nóra"
+     },
+     {
+      "x": "An oíche sin d'fhág sé Éire.",
+      "en": "That night he left Ireland.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Cá raibh sé ansin?",
+      "en": "Where was he then?",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
+      "x": "I Meiriceá.",
+      "en": "In America.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Scríobh mé litir amháin, ach níor chuir mé sa phost í.",
+      "en": "I wrote one letter, but I did not post it.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Ar labhair tú leis?",
+      "en": "Did you speak to him?",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Níor labhair.",
+      "en": "No.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "D'éist Nina agus Eoin, agus bhí siad ciúin.",
+      "en": "Nina and Eoin listened, and they were quiet."
+     },
+     {
+      "x": "Ansin d'fhéach Róisín ar an bpictiúr.",
+      "en": "Then Róisín looked at the picture."
+     }
+    ],
+    [
+     {
+      "x": "An é Liam an buachaill seo?",
+      "en": "Is this boy Liam?",
+      "s": "Róisín"
+     }
+    ],
+    [
+     {
+      "x": "Is é.",
+      "en": "Yes.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Agus an seanfhear ag an droichead?",
+      "en": "And the old man at the bridge?",
+      "s": "Róisín"
+     }
+    ],
+    [
+     {
+      "x": "Sin é Liam freisin, is dóigh liom.",
+      "en": "That is Liam too, I think.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "An bhfuil fearg ort anois?",
+      "en": "Are you angry now?",
+      "s": "Róisín"
+     }
+    ],
+    [
+     {
+      "x": "Níl.",
+      "en": "No.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Tá eagla orm.",
+      "en": "I am afraid.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Chuir Nina cárta beag ar an mbord.",
+      "en": "Nina put a little card on the table."
+     },
+     {
+      "x": "Bhí sé sa bhosca inné.",
+      "en": "It was in the box yesterday.",
+      "s": "Nina"
+     },
+     {
+      "x": "Léigh Nóra an cárta:",
+      "en": "Nóra read the card:"
+     },
+     {
+      "x": "D'fhág mé an bád anseo.",
+      "en": "I left the boat here."
+     }
+    ],
+    [
+     {
+      "x": "Cá bhfuil An Réalta anois?",
+      "en": "Where is An Réalta now?",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Níor fhreagair Nina, ach d'oscail Róisín a mála.",
+      "en": "Nina did not answer, but Róisín opened her bag."
+     },
+     {
+      "x": "Tá a fhios agam!",
+      "en": "I know!",
+      "s": "Róisín"
+     },
+     {
+      "x": "Shiúil mé go dtí an teach ag an droichead Dé Máirt, agus bhí rud mór in aice leis an doras buí!",
+      "en": "I walked to the house at the bridge on Tuesday, and there was a big thing beside the yellow door!",
+      "s": "Róisín"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "an chistin",
+     "en": "the kitchen"
+    },
+    {
+     "x": "an réalta",
+     "en": "the star; here the name of a boat"
+    },
+    {
+     "x": "argóint",
+     "en": "argument"
+    },
+    {
+     "x": "cuir sa phost",
+     "en": "post, put in the post"
+    },
+    {
+     "x": "buachaill",
+     "en": "boy"
+    },
+    {
+     "x": "seanfhear",
+     "en": "old man"
+    },
+    {
+     "x": "freagair",
+     "en": "answer"
+    },
+    {
+     "x": "rud",
+     "en": "thing"
+    },
+    {
+     "x": "Tá a fhios agam",
+     "en": "I know"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What happened in the kitchen forty years ago?",
+     "options": [
+      "Liam and Nóra sold their boat.",
+      "Nóra and Liam had an argument.",
+      "Nóra got a letter from Liam."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Nóra do with her letter?",
+     "options": [
+      "She wrote it but did not post it.",
+      "She posted it to America.",
+      "She gave it to Liam at the door."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Nóra feel now?",
+     "options": [
+      "She is angry.",
+      "She is tired.",
+      "She is afraid."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Cá raibh Liam? Answer in Irish.",
+     "accept": [
+      "I Meiriceá.",
+      "Bhí sé i Meiriceá.",
+      "Bhí Liam i Meiriceá."
+     ]
+    },
+    {
+     "q": "Why does Róisín say Tá a fhios agam?",
+     "options": [
+      "She heard the name of the boat at school.",
+      "She found another card in the box.",
+      "She saw something big at the house."
+     ],
+     "answer": 2
+    }
+   ],
+   "recap": "Nóra tells the story of her brother Liam and their boat. The new card says he left the boat here, and Róisín may know where."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-10-x1",
+   "title": "An caife ar dtús",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Dhá bhliain ó shin bhí mé ag obair i mBaile Átha Cliath.",
+      "en": "Two years ago I was working in Dublin.",
+      "s": "Seán"
+     },
+     {
+      "x": "Bhí mé tuirseach agus ní raibh áthas orm.",
+      "en": "I was tired and I was not happy.",
+      "s": "Seán"
+     },
+     {
+      "x": "D'fhág mé an chathair agus cheannaigh mé siopa beag in aice leis an bhfarraige.",
+      "en": "I left the city and I bought a small shop beside the sea.",
+      "s": "Seán"
+     }
+    ],
+    [
+     {
+      "x": "Ar dtús bhí an siopa fuar.",
+      "en": "At first the shop was cold.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ghlan mé na fuinneoga agus cheannaigh mé cupáin nua.",
+      "en": "I cleaned the windows and I bought new cups.",
+      "s": "Seán"
+     },
+     {
+      "x": "Faoi dheireadh d'oscail mé an doras Dé Sathairn ag a naoi a chlog.",
+      "en": "At last I opened the door on a Saturday at nine o'clock.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ag a deich a chlog bhí an caife ciúin agus bhí eagla orm.",
+      "en": "At ten o'clock the café was quiet and I was afraid.",
+      "s": "Seán"
+     }
+    ],
+    [
+     {
+      "x": "Ansin d'oscail bean an doras.",
+      "en": "Then a woman opened the door.",
+      "s": "Seán"
+     },
+     {
+      "x": "Shuigh sí síos agus d'ól sí cupán tae.",
+      "en": "She sat down and drank a cup of tea.",
+      "s": "Seán"
+     },
+     {
+      "x": "Máire is ainm di.",
+      "en": "Her name is Máire.",
+      "s": "Seán"
+     },
+     {
+      "x": "An oíche sin labhair sí le daoine eile, agus Dé Domhnaigh bhí an caife lán!",
+      "en": "That night she spoke to other people, and on Sunday the café was full!",
+      "s": "Seán"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "shuigh sí síos",
+     "en": "she sat down"
+    },
+    {
+     "x": "eile",
+     "en": "other"
+    },
+    {
+     "x": "lán",
+     "en": "full"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where was Seán two years ago?",
+     "options": [
+      "at home by the sea",
+      "at work in Dublin",
+      "at school in Galway"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How did he feel at ten o'clock on the first day?",
+     "options": [
+      "afraid",
+      "tired",
+      "angry"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why was the café full on Sunday?",
+     "options": [
+      "The weather was cold and wet.",
+      "Máire told other people about it.",
+      "Seán gave everyone free tea."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cad a d'ól Máire? Answer in Irish.",
+     "accept": [
+      "Cupán tae.",
+      "D'ól sí cupán tae.",
+      "D'ól Máire cupán tae.",
+      "Tae."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-x2",
+   "title": "Lá ar an trá",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Inné bhí mé ar an trá le hEoin, le Róisín agus le Seán.",
+      "en": "Yesterday I was at the beach with Eoin, Róisín and Seán.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ar maidin bhí an aimsir go breá.",
+      "en": "In the morning the weather was lovely.",
+      "s": "Nina"
+     },
+     {
+      "x": "D'fhág Róisín na bróga ar an trá agus shiúil sí san fharraige.",
+      "en": "Róisín left the shoes on the beach and walked in the sea.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí an t-uisce an-fhuar!",
+      "en": "The water was very cold!",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "D'imir Eoin agus Róisín peil.",
+      "en": "Eoin and Róisín played football.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ar imir Seán?",
+      "en": "Did Seán play?",
+      "s": "Nina"
+     },
+     {
+      "x": "Níor imir.",
+      "en": "No.",
+      "s": "Nina"
+     },
+     {
+      "x": "Chodail sé!",
+      "en": "He slept!",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Tráthnóna bhí an aimsir fliuch.",
+      "en": "In the afternoon the weather was wet.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí na ceapairí fliuch freisin.",
+      "en": "The sandwiches were wet too.",
+      "s": "Nina"
+     },
+     {
+      "x": "Shuíomar sa charr agus d'éisteamar le ceol.",
+      "en": "We sat in the car and listened to music.",
+      "s": "Nina"
+     },
+     {
+      "x": "Faoi dheireadh shiúlamar go dtí an caife agus d'ólamar anraith te.",
+      "en": "At last we walked to the café and had hot soup.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhíomar fliuch agus fuar, ach bhí lá maith againn.",
+      "en": "We were wet and cold, but we had a good day.",
+      "s": "Nina"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "d'imir (imir)",
+     "en": "played"
+    },
+    {
+     "x": "peil",
+     "en": "football"
+    },
+    {
+     "x": "chodail (codail)",
+     "en": "slept"
+    },
+    {
+     "x": "shuíomar",
+     "en": "we sat"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the water like?",
+     "options": [
+      "very dirty",
+      "very deep",
+      "very cold"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Seán do while the others played?",
+     "options": [
+      "He slept.",
+      "He swam.",
+      "He read."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where did they go in the rain first?",
+     "options": [
+      "to the café",
+      "to the house",
+      "to the car"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "An raibh lá maith acu? Answer in Irish, in one or two words.",
+     "accept": [
+      "Bhí.",
+      "Bhí, bhí lá maith acu.",
+      "Bhí lá maith acu."
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-10-d1",
+   "title": "An oíche sin",
+   "lines": [
+    {
+     "x": "Bhí an aimsir fliuch Dé Sathairn.",
+     "en": "The weather was wet on Saturday."
+    },
+    {
+     "x": "Chuir sí an pictiúr ar an mbord.",
+     "en": "She put the picture on the table."
+    },
+    {
+     "x": "Bhí deartháir agam.",
+     "en": "I had a brother.",
+     "s": "Nóra"
+    },
+    {
+     "x": "An raibh an bád mór?",
+     "en": "Was the boat big?",
+     "s": "Róisín"
+    },
+    {
+     "x": "Ní raibh, ach bhí áthas orainn.",
+     "en": "No, but we were happy.",
+     "s": "Nóra"
+    },
+    {
+     "x": "D'fhág Liam an teach agus dhún mé an doras.",
+     "en": "Liam left the house and I closed the door.",
+     "s": "Nóra"
+    },
+    {
+     "x": "An oíche sin d'fhág sé Éire.",
+     "en": "That night he left Ireland.",
+     "s": "Nóra"
+    },
+    {
+     "x": "Ar labhair tú leis?",
+     "en": "Did you speak to him?",
+     "s": "Nina"
+    },
+    {
+     "x": "Ansin d'fhéach Róisín ar an bpictiúr.",
+     "en": "Then Róisín looked at the picture."
+    },
+    {
+     "x": "D'fhág mé an bád anseo.",
+     "en": "I left the boat here."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-10-t1",
+   "title": "Nina's week",
+   "intro": "Nina writes to a friend about last week. The you in the last line is one person.",
+   "lines": [
+    {
+     "en": "Last week I was busy.",
+     "x": "Bhí mé gnóthach an tseachtain seo caite.",
+     "alts": [
+      "An tseachtain seo caite bhí mé gnóthach."
+     ]
+    },
+    {
+     "en": "I was working in the library and I wrote cards.",
+     "x": "Bhí mé ag obair sa leabharlann agus scríobh mé cártaí."
+    },
+    {
+     "en": "On Friday I met Seán and we drank tea together.",
+     "x": "Dé hAoine bhuail mé le Seán agus d'ólamar tae le chéile.",
+     "alts": [
+      "Bhuail mé le Seán Dé hAoine agus d'ólamar tae le chéile.",
+      "Dé hAoine bhuail mé le Seán agus d'ól muid tae le chéile.",
+      "Bhuail mé le Seán Dé hAoine agus d'ól muid tae le chéile."
+     ]
+    },
+    {
+     "en": "I did not buy cake.",
+     "x": "Níor cheannaigh mé cáca."
+    },
+    {
+     "en": "The weather was wet, but I walked home.",
+     "x": "Bhí an aimsir fliuch, ach shiúil mé abhaile.",
+     "alts": [
+      "Bhí an aimsir fliuch ach shiúil mé abhaile."
+     ]
+    },
+    {
+     "en": "Where were you last night?",
+     "x": "Cá raibh tú aréir?"
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-10-b1",
+   "title": "Eoin's day",
+   "sents": [
+    {
+     "x": "Inné bhí mé ag obair.",
+     "en": "Yesterday I was working.",
+     "s": "Eoin"
+    },
+    {
+     "x": "D'fhág mé an teach ag a sé a chlog agus bhí sé fuar.",
+     "en": "I left the house at six o'clock and it was cold.",
+     "s": "Eoin"
+    },
+    {
+     "x": "Ghlan mé an bus agus thosaigh mé ag a seacht a chlog.",
+     "en": "I cleaned the bus and I started at seven o'clock.",
+     "s": "Eoin"
+    },
+    {
+     "x": "Labhair mé le Nina ag an stad bus.",
+     "en": "I spoke to Nina at the bus stop.",
+     "s": "Eoin"
+    },
+    {
+     "x": "Chríochnaigh mé ag a ceathair a chlog agus shiúil mé abhaile le Róisín.",
+     "en": "I finished at four o'clock and I walked home with Róisín.",
+     "s": "Eoin"
+    },
+    {
+     "x": "An oíche sin d'éisteamar le ceol.",
+     "en": "That night we listened to music.",
+     "s": "Eoin"
+    },
+    {
+     "x": "Bhí tuirse orm, ach ní raibh tuirse ar Róisín!",
+     "en": "I was tired, but Róisín was not tired!",
+     "s": "Eoin"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-10-sc1",
+   "title": "At the kitchen table",
+   "brief": "You are at Nóra's kitchen table. She asks about yesterday. Answer in short full sentences.",
+   "turns": [
+    {
+     "npc": "Cá raibh tú inné?",
+     "npcEn": "Where were you yesterday?",
+     "intent": "say where you were yesterday",
+     "accept": [
+      "Bhí mé sa bhaile.",
+      "Bhí mé sa leabharlann inné.",
+      "Bhí mé ar an trá le cara."
+     ],
+     "require": [
+      {
+       "label": "Use bhí mé or bhíomar",
+       "type": "contains",
+       "any": [
+        "bhí mé",
+        "bhíomar",
+        "bhí muid"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "An raibh an aimsir go maith?",
+     "npcEn": "Was the weather good?",
+     "intent": "say no, it was wet",
+     "accept": [
+      "Ní raibh, bhí sé fliuch.",
+      "Ní raibh. Bhí an aimsir fliuch.",
+      "Ní raibh, bhí sí fliuch."
+     ],
+     "require": [
+      {
+       "label": "Say no with ní raibh",
+       "type": "contains",
+       "any": [
+        "ní raibh"
+       ]
+      },
+      {
+       "label": "Use fliuch",
+       "type": "contains",
+       "any": [
+        "fliuch"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ar bhuail tú le Seán?",
+     "npcEn": "Did you meet Seán?",
+     "intent": "say yes and say where",
+     "accept": [
+      "Bhuail, sa chaife.",
+      "Bhuail. Bhuail mé leis ag an stad bus.",
+      "Bhuail mé le Seán ag an droichead."
+     ],
+     "require": [
+      {
+       "label": "Repeat the verb: bhuail",
+       "type": "contains",
+       "any": [
+        "bhuail",
+        "bhuaileamar"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Cad a cheannaigh tú?",
+     "npcEn": "What did you buy?",
+     "intent": "say one thing you bought",
+     "accept": [
+      "Cheannaigh mé arán.",
+      "Cheannaigh mé leabhar agus mála.",
+      "Cheannaigh mé píosa cáca."
+     ],
+     "require": [
+      {
+       "label": "Use cheannaigh mé",
+       "type": "contains",
+       "any": [
+        "cheannaigh mé",
+        "cheannaíomar",
+        "cheannaigh muid"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Agus aréir? Ar fhan tú sa bhaile?",
+     "npcEn": "And last night? Did you stay at home?",
+     "intent": "say yes or no with the verb and add one thing you did",
+     "accept": [
+      "D'fhan, agus léigh mé leabhar.",
+      "D'fhan. D'éist mé le ceol.",
+      "Níor fhan. Shiúil mé go dtí an trá."
+     ],
+     "require": [
+      {
+       "label": "Answer with d'fhan or níor fhan",
+       "type": "contains",
+       "any": [
+        "d'fhan",
+        "níor fhan",
+        "d'fhanamar"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-10-w1",
+   "title": "Last weekend",
+   "prompt": "Write about your last weekend: where you were, what you did, and how it was.",
+   "minWords": 35,
+   "maxWords": 90,
+   "plan": [
+    "Where were you? Bhí mé ...",
+    "Two or three things you did",
+    "One thing you did not do",
+    "How was the weather, and how did you feel?"
+   ],
+   "checks": [
+    {
+     "label": "Uses bhí mé or bhíomar",
+     "type": "contains",
+     "any": [
+      "bhí mé",
+      "bhíomar",
+      "bhí muid"
+     ]
+    },
+    {
+     "label": "Has a verb with d'",
+     "type": "regex",
+     "pattern": "d['’][aeiouáéíóúf]",
+     "flags": "i"
+    },
+    {
+     "label": "Says what you did not do",
+     "type": "contains",
+     "any": [
+      "níor",
+      "ní raibh"
+     ]
+    },
+    {
+     "label": "At least five sentences",
+     "type": "minSentences",
+     "n": 5
+    }
+   ],
+   "model": "Dé Sathairn bhí mé sa bhaile. Ghlan mé an teach agus d'éist mé le ceol. Dé Domhnaigh bhí an aimsir go breá. Shiúil mé go dtí an trá le cara. D'ólamar tae sa chaife, ach níor cheannaigh mé cáca. Bhí tuirse orm, ach bhí áthas orm freisin."
+  },
+  {
+   "id": "a1-10-w2",
+   "title": "A long time ago",
+   "prompt": "Write a short story of something that happened a long time ago, true or invented. Put it in order with ar dtús, ansin and faoi dheireadh.",
+   "minWords": 35,
+   "maxWords": 90,
+   "plan": [
+    "When? ... ó shin",
+    "Who was there, and how were they?",
+    "What happened first, then, at last?"
+   ],
+   "checks": [
+    {
+     "label": "Says how long ago",
+     "type": "contains",
+     "any": [
+      "ó shin"
+     ]
+    },
+    {
+     "label": "Uses two of ar dtús, ansin, faoi dheireadh",
+     "type": "regex",
+     "pattern": "(ar dt[úu]s[\\s\\S]*(ansin|faoi dheireadh))|(ansin[\\s\\S]*faoi dheireadh)",
+     "flags": "i"
+    },
+    {
+     "label": "Uses bhí",
+     "type": "contains",
+     "any": [
+      "bhí",
+      "bhíomar"
+     ]
+    },
+    {
+     "label": "At least five sentences",
+     "type": "minSentences",
+     "n": 5
+    }
+   ],
+   "model": "Fiche bliain ó shin bhí fear óg sa bhaile seo. Bhí bád beag aige. Ar dtús bhí sé ina chónaí anseo, ach ní raibh áthas air. Ansin scríobh sé litir agus dhún sé an doras. D'fhág sé Éire an oíche sin. Faoi dheireadh cheannaigh sé teach i Meiriceá."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l1",
+   "q": "Which word fits?",
+   "x": "Ní ___ Nóra sa leabharlann inné.",
+   "options": [
+    "raibh",
+    "bhí",
+    "bhfuil"
+   ],
+   "answer": 0,
+   "why": "Ní takes raibh in the past."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l1",
+   "q": "Which answer means yes?",
+   "x": "An raibh tú tinn aréir?",
+   "options": [
+    "Tá.",
+    "Bhí.",
+    "Is é."
+   ],
+   "answer": 1,
+   "why": "Repeat the verb in the past."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-l1",
+   "q": "Cá ___ sibh aréir?",
+   "x": "raibh",
+   "en": "Where were you (several) last night?",
+   "why": "Cá takes raibh in the past."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-l1",
+   "q": "Bhí ocras ___ inné.",
+   "x": "uirthi",
+   "en": "She was hungry yesterday.",
+   "why": "A feeling is on you: uirthi is on her."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-l1",
+   "en": "We were at home last year.",
+   "x": "Bhíomar sa bhaile anuraidh.",
+   "alts": [
+    "Anuraidh bhíomar sa bhaile.",
+    "Bhí muid sa bhaile anuraidh.",
+    "Anuraidh bhí muid sa bhaile."
+   ],
+   "why": "Bhíomar is we were."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-l1",
+   "en": "The weather was not hot yesterday.",
+   "x": "Ní raibh an aimsir te inné.",
+   "alts": [
+    "Inné ní raibh an aimsir te."
+   ],
+   "why": "Not in the past is ní raibh."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l2",
+   "q": "He left the house.",
+   "options": [
+    "Fhág sé an teach.",
+    "D'fhág sé an teach.",
+    "D'fág sé an teach."
+   ],
+   "answer": 1,
+   "why": "F takes d' and a séimhiú."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l2",
+   "q": "What does it say?",
+   "x": "Cheannaíomar arán.",
+   "options": [
+    "We bought bread.",
+    "We buy bread.",
+    "They bought bread."
+   ],
+   "answer": 0,
+   "why": "Séimhiú for the past, íomar for we."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-l2",
+   "q": "___ Seán an caife ag a seacht a chlog.",
+   "x": "Dhún",
+   "en": "Seán closed the café at seven o'clock. (dún)",
+   "why": "D takes a séimhiú."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-l2",
+   "q": "___ Eoin cupán tae.",
+   "x": "D'ól",
+   "en": "Eoin drank a cup of tea. (ól)",
+   "why": "A vowel takes d'."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-l2",
+   "en": "I walked home on Friday.",
+   "x": "Shiúil mé abhaile Dé hAoine.",
+   "alts": [
+    "Dé hAoine shiúil mé abhaile."
+   ],
+   "why": "Séimhiú on siúil."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-l2",
+   "en": "Róisín met Nina at the bridge.",
+   "x": "Bhuail Róisín le Nina ag an droichead.",
+   "alts": [
+    "Bhuail Nina le Róisín ag an droichead."
+   ],
+   "why": "Verb, person, le, then the place."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l3",
+   "q": "Did he open the window?",
+   "options": [
+    "Ar d'oscail sé an fhuinneog?",
+    "An oscail sé an fhuinneog?",
+    "Ar oscail sé an fhuinneog?"
+   ],
+   "answer": 2,
+   "why": "Ar asks did, and there is no d' after it."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-10-l3",
+   "q": "Which answer means no?",
+   "x": "Ar scríobh Nóra litir eile?",
+   "en": "Did Nóra write another letter?",
+   "options": [
+    "Ní scríobh.",
+    "Ní raibh.",
+    "Níor scríobh."
+   ],
+   "answer": 2,
+   "why": "Níor and the same verb."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-10-l3",
+   "q": "Cad a ___ tú sa siopa?",
+   "x": "cheannaigh",
+   "en": "What did you buy in the shop? (ceannaigh)",
+   "why": "The ordinary past follows cad a."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-l3",
+   "en": "She did not drink the milk.",
+   "x": "Níor ól sí an bainne.",
+   "why": "Níor, and no d'."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-10-l3",
+   "en": "Did you read the story? (one person)",
+   "x": "Ar léigh tú an scéal?",
+   "why": "Ar, and l does not change."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-10-l3",
+   "en": "At last he wrote a letter.",
+   "x": "Faoi dheireadh scríobh sé litir.",
+   "alts": [
+    "Scríobh sé litir faoi dheireadh."
+   ],
+   "why": "Faoi dheireadh opens, the verb follows."
+  }
+ ]
+}

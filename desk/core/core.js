@@ -236,12 +236,12 @@ window.Desk = (function () {
   };
 
   /* ---- left rail ---- */
-  var NAV = [['#/', 'Course', ''], ['#/library', 'Library', 'library'], ['#/write', 'My writing', 'write'], ['#/grammar', 'Grammar', 'grammar'], ['#/notes', 'Notebook', 'notes'], ['#/settings', 'Settings', 'settings']];
+  var NAV = [['#/', 'Course', ''], ['#/library', 'Library', 'library'], ['#/write', 'My writing', 'write'], ['#/grammar', 'Grammar', 'grammar'], ['#/workbench', 'Workbench', 'workbench'], ['#/notes', 'Notebook', 'notes'], ['#/settings', 'Settings', 'settings']];
   function renderRail() {
     if (!railNode) return; D.clear(railNode); var p = D.parts();
     var brand = D.el('a', 'brand'); brand.href = '#/'; brand.appendChild(D.el('b', null, D.course().name || 'Fluidez')); brand.appendChild(D.el('span', null, D.lang.name)); railNode.appendChild(brand);
     var nav = D.el('nav', 'nav'); nav.setAttribute('aria-label', 'Main');
-    NAV.forEach(function (n) { var a = D.el('a', (p[0] || '') === n[2] || (n[2] === '' && p[0] === 'ch') ? 'on' : '', n[1]); a.href = n[0]; nav.appendChild(a); });
+    NAV.forEach(function (n) { if (n[2] === 'workbench' && !(D.rooms && D.rooms.length)) return; var a = D.el('a', (p[0] || '') === n[2] || (n[2] === '' && p[0] === 'ch') ? 'on' : '', n[1]); a.href = n[0]; nav.appendChild(a); });
     railNode.appendChild(nav);
     if (p[0] === 'ch' && chapters[p[1]]) {
       var c = chapters[p[1]], box = D.el('div', 'chnav'); var h = D.el('a', 'chtitle'); h.href = '#/ch/' + c.id; h.appendChild(D.el('span', 'tag', c.band + ' · ' + c.n)); h.appendChild(D.el('b', null, c.title)); box.appendChild(h);

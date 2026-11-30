@@ -11,10 +11,13 @@
     function grade(given, it) {
       var acc = [it.x].concat(it.alts || []).filter(Boolean), r = T.check(given, acc), g = fold(given);
       if (r !== 'good' && r !== 'near' && acc.some(function (a) { return fold(a) === g; })) r = 'good';
+      if (r !== 'good' && o.latin && /[a-z]/i.test(given)) { var lg = latin(given); if (acc.concat(it.tr || []).some(function (a) { return /[a-z]/i.test(a) && latin(a) === lg; })) r = 'good'; }
       if (r === 'good') return { ok: true, near: false, note: '' };
       if (r === 'near') return { ok: true, near: true, note: (o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0]) };
       return { ok: false, near: false, note: (T.slip && slip(given, acc)) || '' };
     }
+    /* a learner who does not have the script yet may type the sounds */
+    function latin(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim(); }
     function slip(given, acc) { try { var s = T.slip(given, acc); return typeof s === 'string' ? s : s && s.note || ''; } catch (e) { return ''; } }
     function words(text) {
       var out = [], re = o.wordRe || /[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)*/gu, m; text = String(text || ''); re.lastIndex = 0;

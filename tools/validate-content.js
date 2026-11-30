@@ -941,7 +941,8 @@ function checkProbes(l, tag) {
    * corpus for the lessons, so loading a second copy of it would cost 2.2 MB
    * to save a walk it can afford. js/arcade.js is that build's boot. Both are
    * checked below against the arcade's own page and worker instead. */
-  const ARCADE_ONLY = new Set(['data/game-index.js', 'data/word-rank.js', 'data/verb-gaps.js', 'data/phrases.js', 'data/conversations.js', 'js/convo.js', 'data/tense-cards.js', 'js/arcade.js', 'js/study.js', 'js/tensecheck.js']);
+  const ARCADE_ONLY = new Set(['data/packs.js', 'data/convo-audio.js', 'js/convo-audio.js', 'data/game-index.js', 'data/word-rank.js', 'data/verb-gaps.js', 'data/phrases.js', 'data/conversations.js', 'js/convo.js', 'data/tense-cards.js', 'js/arcade.js', 'js/study.js', 'js/tensecheck.js',
+    'data/grammar-cards.js', 'data/gaps-serestar.js', 'data/gaps-pasados.js', 'data/gaps-pronombres.js', 'data/gaps-subj.js', 'data/gaps-porpara.js']);
 
   /* The two whole-corpus files are SOURCES, not page scripts: node tools and
    * the content gate read them, tools/split-data.ts cuts them into
@@ -1107,6 +1108,40 @@ function checkProbes(l, tag) {
     /* The Frases bank is compiled from tools/phrases/phrases.json. */
     ok(aHtml && aHtml.indexOf('../data/phrases.js') !== -1 && aHtml.indexOf('../data/phrases.js') < aHtml.indexOf('../js/gameitems.js'),
        'juegos/index.html must load ../data/phrases.js before ../js/gameitems.js');
+    /* The grammar tiles (Gramática): five gap banks built by tools/es/build-gaps.js, the tile list and cards in
+     * data/grammar-cards.js, all loaded before gameitems.js and games.js. Every item is re-gated here. */
+    {
+      const GR = ['serestar', 'pasados', 'pronombres', 'subj', 'porpara'];
+      ['../data/grammar-cards.js'].concat(GR.map(t => '../data/gaps-' + t + '.js')).forEach(f => {
+        ok(aHtml && aHtml.indexOf(f) !== -1 && aHtml.indexOf(f) < aHtml.indexOf('../js/gameitems.js'), `juegos/index.html must load ${f} before ../js/gameitems.js`);
+        ok(fs.existsSync(path.join(__dirname, '..', f.slice(3))), `${f.slice(3)} is missing`);
+      });
+      try {
+        const out = require('child_process').spawnSync(process.execPath, [path.join(__dirname, 'es', 'build-gaps.js'), '--check'], { encoding: 'utf8' });
+        ok(out.status === 0, 'a data/gaps-*.js file is stale: ' + ((out.stdout || '') + (out.stderr || '')).trim().slice(0, 200) + ' Run: node tools/es/build-gaps.js');
+      } catch (e) { ok(false, 'could not check the grammar banks: ' + e.message); }
+      try {
+        const w3 = {};
+        new Function('window', read('data/grammar-cards.js'))(w3);
+        const dash = s => /[–—]|\s-\s/.test(String(s));
+        ['serestar', 'pasados', 'pronombres', 'subj', 'porpara', 'genero'].forEach(t => {
+          const T = w3.GRAMMAR_TILES && w3.GRAMMAR_TILES[t], C = w3.GRAMMAR_CARDS && w3.GRAMMAR_CARDS[t];
+          ok(T && T.name && T.rule && T.tags && Object.keys(T.tags).length, `data/grammar-cards.js has no tile for ${t}`);
+          ok(C && C.when && C.when.length && C.table && C.examples && C.examples.length === 3 && C.trap, `data/grammar-cards.js has no complete card for ${t} (when, table, three examples, trap)`);
+          if (C) ok(![].concat(C.when, C.examples.map(x => x.es + ' ' + x.en), [C.trap]).some(dash), `data/grammar-cards.js card ${t} has a dash in its text`);
+        });
+        const items = [];
+        GR.forEach(t => { const w4 = {}; new Function('window', read('data/gaps-' + t + '.js'))(w4); (w4.ES_GAPS || []).forEach(x => items.push(x)); ok((w4.ES_GAPS || []).length >= 50, `data/gaps-${t}.js has under 50 items`); });
+        items.forEach(g => {
+          const bad = (g.q.match(/___/g) || []).length !== 1 || g.o.indexOf(g.a) === -1 || new Set(g.o.map(x => x.toLowerCase())).size !== g.o.length ||
+            g.o.length < 2 || g.o.length > 4 || g.q.split(/\s+/).length > 14 || ['A1', 'A2', 'B1', 'B2', 'C1'].indexOf(g.b) === -1 || !g.e || !g.w || !g.t ||
+            [g.q, g.e, g.w].concat(g.o).some(dash);
+          if (bad) ok(false, `data/gaps-${g.k}.js: item fails the gate: ${g.q}`);
+        });
+        ok(items.length > 0, 'the grammar banks are empty');
+      } catch (e) { ok(false, 'could not check the grammar data: ' + e.message); }
+    }
+
     try {
       const out = require('child_process').spawnSync(process.execPath,
         [path.join(__dirname, 'build-phrases.js'), '--check'], { encoding: 'utf8' });
@@ -1212,7 +1247,7 @@ function checkProbes(l, tag) {
   });
   /* Computed names (window.BANK_ + band) end in an underscore and are injected by band; GAME_INDEX is read only by
    * the buried arcade games (the page no longer loads data/game-index.js), and gameitems.js falls back without it. */
-  const OPTIONAL = new Set(['GAME_INDEX', 'WORD_RANK', 'VERB_GAPS', 'PHRASES', 'ES_CONVOS', 'TENSE_CARDS']);
+  const OPTIONAL = new Set(['GAME_INDEX', 'WORD_RANK', 'VERB_GAPS', 'PHRASES', 'ES_CONVOS', 'TENSE_CARDS', 'ES_GAPS', 'GRAMMAR_TILES', 'GRAMMAR_CARDS']);
   for (const [name, from] of reads) {
     if (/_$/.test(name) || OPTIONAL.has(name)) continue;
     const def = new RegExp('(?:window\\.|^|[\\s;,(])' + name + '\\s*=(?!=)|window\\[[^\\]]*\\]\\s*=', 'm');

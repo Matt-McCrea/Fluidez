@@ -1,0 +1,2009 @@
+{
+ "id": "a1-09",
+ "band": "A1",
+ "n": 9,
+ "title": "Behind the grey door",
+ "goal": "Say what happened, with the common past tense, and when.",
+ "canDo": [
+  "tell what you did yesterday",
+  "say that something did not happen",
+  "use the irregular past forms you need most",
+  "choose between have and be in the past"
+ ],
+ "lessons": [
+  {
+   "id": "a1-09-l1",
+   "title": "I did it yesterday",
+   "canDo": "Tell what you did, with the perfect tense and avoir.",
+   "intro": "French has one everyday past tense for what happened: the perfect tense, le passé composé. It has two parts, the present of avoir and a form of the verb called the past participle. So j'ai trouvé means both \"I found\" and \"I have found\". For regular verbs the participle is easy to make: -er gives -é, -ir gives -i and -re gives -u. By the end you can say what you did yesterday, last week or this morning.",
+   "words": [
+    {
+     "x": "hier",
+     "en": "yesterday"
+    },
+    {
+     "x": "hier soir",
+     "en": "last night, yesterday evening"
+    },
+    {
+     "x": "la semaine dernière",
+     "en": "last week"
+    },
+    {
+     "x": "le mois dernier",
+     "en": "last month"
+    },
+    {
+     "x": "une étiquette",
+     "en": "a label"
+    },
+    {
+     "x": "oublier",
+     "en": "to forget"
+    },
+    {
+     "x": "perdre",
+     "en": "to lose"
+    },
+    {
+     "x": "toucher",
+     "en": "to touch"
+    },
+    {
+     "x": "une boîte",
+     "en": "a box"
+    },
+    {
+     "x": "un outil",
+     "en": "a tool"
+    },
+    {
+     "x": "un calendrier",
+     "en": "a calendar"
+    },
+    {
+     "x": "la poussière",
+     "en": "dust"
+    },
+    {
+     "x": "un tiroir",
+     "en": "a drawer"
+    },
+    {
+     "x": "déjà",
+     "en": "already"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Two parts"
+    },
+    {
+     "t": "p",
+     "html": "Take the present of <b>avoir</b> (<i>j'ai, tu as, il a, nous avons, vous avez, ils ont</i>) and add the participle. Both parts are always there. The participle is made from the infinitive."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Infinitive",
+      "Participle",
+      "Example"
+     ],
+     "rows": [
+      [
+       "trouver (-er)",
+       "trouvé",
+       "J'ai trouvé la clé."
+      ],
+      [
+       "finir (-ir)",
+       "fini",
+       "Il a fini son travail."
+      ],
+      [
+       "attendre (-re)",
+       "attendu",
+       "Nous avons attendu le tram."
+      ],
+      [
+       "perdre (-re)",
+       "perdu",
+       "Tu as perdu ton calendrier."
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In the sentences of this course the participle does not change after <b>avoir</b>. <i>Parler, parlé</i> and <i>parlez</i> sound the same, so use the test from chapter 8: if <i>vendu</i> fits, write -é."
+    },
+    {
+     "t": "h",
+     "text": "Not, when and have you already"
+    },
+    {
+     "t": "p",
+     "html": "In the negative <i>ne</i> and <i>pas</i> go round <b>avoir</b>, and the participle comes after: <i>je n'ai pas trouvé</i>. For a question use rising voice or <i>est-ce que</i>: <i>est-ce que tu as trouvé la clé ?</i> <i>déjà</i> goes between avoir and the participle: <i>tu as déjà fini ?</i>"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Word",
+      "Means",
+      "Example"
+     ],
+     "rows": [
+      [
+       "hier",
+       "yesterday",
+       "Hier, j'ai attendu."
+      ],
+      [
+       "hier soir",
+       "last night",
+       "Hier soir, nous avons mangé."
+      ],
+      [
+       "ce matin",
+       "this morning",
+       "Ce matin, il a oublié."
+      ],
+      [
+       "la semaine dernière",
+       "last week",
+       "Elle a perdu la clé la semaine dernière."
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "J'ai trouvé une boîte hier.",
+       "en": "I found a box yesterday."
+      },
+      {
+       "x": "Elle n'a pas oublié la clé.",
+       "en": "She did not forget the key."
+      },
+      {
+       "x": "Il a perdu son calendrier le mois dernier.",
+       "en": "He lost his calendar last month."
+      },
+      {
+       "x": "Tu as déjà touché ces outils ?",
+       "en": "Have you already touched these tools?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> There is no \"did\" in French: <i>tu as trouvé ?</i> means both \"did you find?\" and \"have you found?\". And never <i>je suis trouvé</i> or <i>j'ai trouver</i>: the helper is avoir, and the participle ends in -é."
+    }
+   ],
+   "rules": [
+    "Perfect = present of avoir + participle: j'ai trouvé.",
+    "-er gives -é, -ir gives -i, -re gives -u.",
+    "Negative: je n'ai pas trouvé. déjà between the two parts.",
+    "Test: if vendu fits, write -é; if vendre fits, -er.",
+    "hier, hier soir, ce matin, la semaine dernière, le mois dernier."
+   ],
+   "sets": [
+    {
+     "kind": "type",
+     "title": "What happened",
+     "items": [
+      {
+       "en": "I found a key.",
+       "x": "J'ai trouvé une clé.",
+       "why": "avoir + the participle -é."
+      },
+      {
+       "en": "She finished the work.",
+       "x": "Elle a fini le travail.",
+       "why": "finir gives fini."
+      },
+      {
+       "en": "We waited an hour.",
+       "x": "Nous avons attendu une heure.",
+       "alts": [
+        "On a attendu une heure.",
+        "Nous avons attendu pendant une heure.",
+        "On a attendu pendant une heure."
+       ],
+       "why": "attendre gives attendu."
+      },
+      {
+       "en": "They (the men) lost a box.",
+       "x": "Ils ont perdu une boîte.",
+       "why": "perdre gives perdu."
+      },
+      {
+       "en": "I did not find the label.",
+       "x": "Je n'ai pas trouvé l'étiquette.",
+       "why": "ne ... pas round avoir."
+      },
+      {
+       "en": "Did you (polite) forget the key?",
+       "x": "Vous avez oublié la clé ?",
+       "alts": [
+        "Est-ce que vous avez oublié la clé ?"
+       ],
+       "why": "rising voice or est-ce que."
+      },
+      {
+       "en": "Last night we looked at the calendar.",
+       "x": "Hier soir, nous avons regardé le calendrier.",
+       "alts": [
+        "Hier soir, on a regardé le calendrier.",
+        "Nous avons regardé le calendrier hier soir.",
+        "On a regardé le calendrier hier soir."
+       ],
+       "why": "regarder gives regardé."
+      },
+      {
+       "en": "I have already finished.",
+       "x": "J'ai déjà fini.",
+       "why": "déjà goes between avoir and the participle."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Make the participle",
+     "items": [
+      {
+       "q": "J'ai ___ (chercher) la clé.",
+       "x": "cherché",
+       "why": "-er gives -é."
+      },
+      {
+       "q": "Il a ___ (finir) son café.",
+       "x": "fini",
+       "why": "-ir gives -i."
+      },
+      {
+       "q": "Nous avons ___ (attendre) le tram.",
+       "x": "attendu",
+       "why": "-re gives -u."
+      },
+      {
+       "q": "Tu as ___ (oublier) ton sac ?",
+       "x": "oublié",
+       "why": "-er gives -é."
+      },
+      {
+       "q": "Elle a ___ (perdre) son calendrier.",
+       "x": "perdu",
+       "why": "-re gives -u."
+      },
+      {
+       "q": "Ils ont ___ (choisir) un gâteau.",
+       "x": "choisi",
+       "why": "-ir gives -i."
+      },
+      {
+       "q": "Vous avez ___ (trouver) l'étiquette ?",
+       "x": "trouvé",
+       "why": "-er gives -é."
+      },
+      {
+       "q": "Je n'ai pas ___ (toucher) la boîte.",
+       "x": "touché",
+       "why": "-er gives -é."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Spot the right one",
+     "items": [
+      {
+       "q": "I have found the box.",
+       "options": [
+        "J'ai trouver la boîte.",
+        "Je suis trouvé la boîte.",
+        "J'ai trouvé la boîte.",
+        "J'ai trouvée la boîte."
+       ],
+       "answer": 2,
+       "why": "avoir + -é, and no agreement with avoir."
+      },
+      {
+       "q": "He did not find the label.",
+       "options": [
+        "Il n'a pas trouvé l'étiquette.",
+        "Il n'a trouvé pas l'étiquette.",
+        "Il ne pas a trouvé l'étiquette.",
+        "Il n'a pas trouver l'étiquette."
+       ],
+       "answer": 0,
+       "why": "ne ... pas go round avoir."
+      },
+      {
+       "q": "Last week.",
+       "options": [
+        "Le semaine dernier",
+        "La semaine dernier",
+        "Semaine la dernière",
+        "La semaine dernière"
+       ],
+       "answer": 3,
+       "why": "semaine is feminine, so dernière, after the noun."
+      },
+      {
+       "q": "We lost the calendar.",
+       "options": [
+        "Nous avons perdé le calendrier.",
+        "Nous avons perdu le calendrier.",
+        "Nous avons perdre le calendrier.",
+        "Nous sommes perdu le calendrier."
+       ],
+       "answer": 1,
+       "why": "perdre is a -re verb, so perdu, with avoir."
+      },
+      {
+       "q": "She forgot the key.",
+       "options": [
+        "Elle a oublier la clé.",
+        "Elle a oublie la clé.",
+        "Elle a oubli la clé.",
+        "Elle a oublié la clé."
+       ],
+       "answer": 3,
+       "why": "oublier gives oublié."
+      },
+      {
+       "q": "They finished.",
+       "options": [
+        "Ils ont finis.",
+        "Ils ont fini.",
+        "Ils ont finit.",
+        "Ils ont finir."
+       ],
+       "answer": 1,
+       "why": "finir gives fini, with no s."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I found a box yesterday.",
+       "x": "J'ai trouvé une boîte hier.",
+       "alts": [
+        "Hier j'ai trouvé une boîte."
+       ]
+      },
+      {
+       "en": "She has not forgotten the label.",
+       "x": "Elle n'a pas oublié l'étiquette."
+      },
+      {
+       "en": "We waited for the tram.",
+       "x": "Nous avons attendu le tram."
+      },
+      {
+       "en": "Have you already finished?",
+       "x": "Tu as déjà fini ?"
+      },
+      {
+       "en": "He lost his tool last week.",
+       "x": "Il a perdu son outil la semaine dernière.",
+       "alts": [
+        "La semaine dernière il a perdu son outil."
+       ]
+      },
+      {
+       "en": "They did not touch the tools.",
+       "x": "Ils n'ont pas touché les outils."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-09-l2",
+   "title": "Irregular forms and time past",
+   "canDo": "Use the fifteen common irregular participles and say how long ago and for how long.",
+   "intro": "Not every participle is regular. About fifteen of the commonest verbs have one you must simply learn, but they are short and you will meet them again and again: j'ai fait, j'ai vu, j'ai pris. Some end in -s or -t, some in -u. You will also learn to say \"two years ago\" and \"for two hours\", and how to use déjà, jamais and rien in the past.",
+   "words": [
+    {
+     "x": "fait",
+     "en": "done, made"
+    },
+    {
+     "x": "vu",
+     "en": "seen"
+    },
+    {
+     "x": "pris",
+     "en": "taken"
+    },
+    {
+     "x": "mis",
+     "en": "put"
+    },
+    {
+     "x": "dit",
+     "en": "said"
+    },
+    {
+     "x": "écrit",
+     "en": "written"
+    },
+    {
+     "x": "lu",
+     "en": "read"
+    },
+    {
+     "x": "eu",
+     "en": "had"
+    },
+    {
+     "x": "été",
+     "en": "been"
+    },
+    {
+     "x": "ouvert",
+     "en": "opened"
+    },
+    {
+     "x": "reçu",
+     "en": "received"
+    },
+    {
+     "x": "il y a deux ans",
+     "en": "two years ago"
+    },
+    {
+     "x": "pendant",
+     "en": "for, during"
+    },
+    {
+     "x": "vrai / vraie",
+     "en": "true"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fifteen to learn"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Infinitive",
+      "Participle",
+      "Example"
+     ],
+     "rows": [
+      [
+       "faire",
+       "fait",
+       "j'ai fait"
+      ],
+      [
+       "voir",
+       "vu",
+       "j'ai vu"
+      ],
+      [
+       "prendre",
+       "pris",
+       "j'ai pris"
+      ],
+      [
+       "mettre",
+       "mis",
+       "j'ai mis"
+      ],
+      [
+       "dire",
+       "dit",
+       "j'ai dit"
+      ],
+      [
+       "écrire",
+       "écrit",
+       "j'ai écrit"
+      ],
+      [
+       "lire",
+       "lu",
+       "j'ai lu"
+      ],
+      [
+       "avoir",
+       "eu",
+       "j'ai eu"
+      ],
+      [
+       "être",
+       "été",
+       "j'ai été"
+      ],
+      [
+       "boire",
+       "bu",
+       "j'ai bu"
+      ],
+      [
+       "pouvoir",
+       "pu",
+       "j'ai pu"
+      ],
+      [
+       "devoir",
+       "dû",
+       "j'ai dû"
+      ],
+      [
+       "vouloir",
+       "voulu",
+       "j'ai voulu"
+      ],
+      [
+       "ouvrir",
+       "ouvert",
+       "j'ai ouvert"
+      ],
+      [
+       "recevoir",
+       "reçu",
+       "j'ai reçu"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>eu</b> sounds like the letter u alone. <b>été</b> is the same word as the noun \"summer\". Forms like <i>j'ai faisé</i> or <i>j'ai lisé</i> do not exist."
+    },
+    {
+     "t": "h",
+     "text": "Ago, for and in"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Say",
+      "Means",
+      "Example"
+     ],
+     "rows": [
+      [
+       "il y a deux ans",
+       "two years ago",
+       "J'ai écrit une lettre il y a deux ans."
+      ],
+      [
+       "pendant deux heures",
+       "for two hours",
+       "Nous avons attendu pendant deux heures."
+      ],
+      [
+       "en 1994",
+       "in 1994",
+       "Il a fermé le magasin en 1994."
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>il y a</b> followed by a length of time and a past verb means \"ago\". Followed by a thing it still means \"there is\". <i>déjà, jamais</i> and <i>rien</i> sit between avoir and the participle: <i>tu as déjà lu</i>, <i>il n'a jamais ouvert</i>, <i>je n'ai rien dit</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Elle a reçu une carte hier.",
+       "en": "She received a card yesterday."
+      },
+      {
+       "x": "Je n'ai rien dit.",
+       "en": "I said nothing."
+      },
+      {
+       "x": "Il n'a jamais ouvert la boîte.",
+       "en": "He never opened the box."
+      },
+      {
+       "x": "Tu as déjà lu cette lettre ?",
+       "en": "Have you already read this letter?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Use <i>pendant</i>, not <i>pour</i>, for a length of time: <i>pendant deux heures</i>. And <i>rien</i> goes before the participle: <i>je n'ai rien dit</i>, never <i>je n'ai dit rien</i>."
+    }
+   ],
+   "rules": [
+    "faire fait, voir vu, prendre pris, mettre mis, dire dit.",
+    "écrire écrit, lire lu, avoir eu, être été, boire bu.",
+    "pouvoir pu, devoir dû, vouloir voulu, ouvrir ouvert, recevoir reçu.",
+    "il y a deux ans = ago. pendant deux heures = for. en 1994 = in.",
+    "je n'ai rien dit, il n'a jamais vu, tu as déjà lu."
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the participle",
+     "items": [
+      {
+       "x": "pris",
+       "en": "taken"
+      },
+      {
+       "x": "vu",
+       "en": "seen"
+      },
+      {
+       "x": "mis",
+       "en": "put"
+      },
+      {
+       "x": "dit",
+       "en": "said"
+      },
+      {
+       "x": "écrit",
+       "en": "written"
+      },
+      {
+       "x": "lu",
+       "en": "read"
+      },
+      {
+       "x": "reçu",
+       "en": "received"
+      },
+      {
+       "x": "ouvert",
+       "en": "opened"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "What did you do?",
+     "items": [
+      {
+       "en": "I made a cake.",
+       "x": "J'ai fait un gâteau.",
+       "why": "faire gives fait."
+      },
+      {
+       "en": "We saw the bridge.",
+       "x": "Nous avons vu le pont.",
+       "alts": [
+        "On a vu le pont."
+       ],
+       "why": "voir gives vu."
+      },
+      {
+       "en": "She took the tram.",
+       "x": "Elle a pris le tram.",
+       "why": "prendre gives pris."
+      },
+      {
+       "en": "He wrote a card.",
+       "x": "Il a écrit une carte.",
+       "alts": [
+        "Il a écrit une carte postale."
+       ],
+       "why": "écrire gives écrit."
+      },
+      {
+       "en": "I put the key in the drawer.",
+       "x": "J'ai mis la clé dans le tiroir.",
+       "why": "mettre gives mis."
+      },
+      {
+       "en": "They (the men) read the letter.",
+       "x": "Ils ont lu la lettre.",
+       "why": "lire gives lu."
+      },
+      {
+       "en": "You (polite) received a card.",
+       "x": "Vous avez reçu une carte.",
+       "why": "recevoir gives reçu, with a cedilla."
+      },
+      {
+       "en": "I said nothing.",
+       "x": "Je n'ai rien dit.",
+       "why": "rien goes before the participle."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Complete with the participle",
+     "items": [
+      {
+       "q": "J'ai ___ (voir) Samia hier.",
+       "x": "vu",
+       "why": "voir gives vu."
+      },
+      {
+       "q": "Il a ___ (prendre) un café.",
+       "x": "pris",
+       "why": "prendre gives pris."
+      },
+      {
+       "q": "Nous avons ___ (faire) la cuisine.",
+       "x": "fait",
+       "why": "faire gives fait."
+      },
+      {
+       "q": "Tu as ___ (lire) la carte ?",
+       "x": "lu",
+       "why": "lire gives lu."
+      },
+      {
+       "q": "Elle a ___ (écrire) une lettre.",
+       "x": "écrit",
+       "why": "écrire gives écrit."
+      },
+      {
+       "q": "Ils ont ___ (mettre) la boîte ici.",
+       "x": "mis",
+       "why": "mettre gives mis."
+      },
+      {
+       "q": "J'ai ___ (avoir) froid.",
+       "x": "eu",
+       "why": "avoir gives eu."
+      },
+      {
+       "q": "Vous avez ___ (recevoir) une surprise.",
+       "x": "reçu",
+       "why": "recevoir gives reçu."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Time words",
+     "items": [
+      {
+       "q": "Two years ago.",
+       "options": [
+        "Pendant deux ans.",
+        "Dans deux ans.",
+        "Il y a deux ans.",
+        "Pour deux ans."
+       ],
+       "answer": 2,
+       "why": "il y a + time = ago."
+      },
+      {
+       "q": "I waited for two hours.",
+       "options": [
+        "J'ai attendu pour deux heures.",
+        "J'ai attendu pendant deux heures.",
+        "J'ai attendu il y a deux heures.",
+        "J'ai attendu dans deux heures."
+       ],
+       "answer": 1,
+       "why": "pendant = for a length of time."
+      },
+      {
+       "q": "I never saw the box.",
+       "options": [
+        "Je n'ai jamais vu la boîte.",
+        "Je n'ai pas jamais vu la boîte.",
+        "Je n'ai vu jamais la boîte.",
+        "Je jamais ai vu la boîte."
+       ],
+       "answer": 0,
+       "why": "jamais goes between avoir and the participle, with no pas."
+      },
+      {
+       "q": "She said nothing.",
+       "options": [
+        "Elle n'a dit rien.",
+        "Elle a rien dit.",
+        "Elle n'a pas rien dit.",
+        "Elle n'a rien dit."
+       ],
+       "answer": 3,
+       "why": "ne ... rien round avoir, rien before the participle, and ne stays when you write."
+      },
+      {
+       "q": "In 1994.",
+       "options": [
+        "En 1994",
+        "Dans 1994",
+        "À 1994",
+        "Pendant 1994"
+       ],
+       "answer": 0,
+       "why": "en + a year."
+      },
+      {
+       "q": "He has already read the letter.",
+       "options": [
+        "Il a lu déjà la lettre.",
+        "Il déjà a lu la lettre.",
+        "Il a déjà lu la lettre.",
+        "Il a lire déjà la lettre."
+       ],
+       "answer": 2,
+       "why": "déjà goes between avoir and the participle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-09-l3",
+   "title": "Gone, come, stayed, born",
+   "canDo": "Use the perfect tense with être and make the participle agree.",
+   "intro": "A small group of verbs, mostly about movement, make the perfect tense with être instead of avoir: je suis allé, elle est partie. With être the participle behaves like an adjective and agrees with the subject: an extra -e for a woman, an extra -s for several people. Most of these differences cannot be heard, so you have to see them. This lesson shows which verbs, and how the agreement works.",
+   "words": [
+    {
+     "x": "entrer",
+     "en": "to go in, come in"
+    },
+    {
+     "x": "monter",
+     "en": "to go up"
+    },
+    {
+     "x": "descendre",
+     "en": "to go down"
+    },
+    {
+     "x": "revenir : revenu / revenue",
+     "en": "to come back"
+    },
+    {
+     "x": "tomber",
+     "en": "to fall"
+    },
+    {
+     "x": "rentrer",
+     "en": "to go home"
+    },
+    {
+     "x": "retourner",
+     "en": "to go back"
+    },
+    {
+     "x": "naître : né / née",
+     "en": "to be born"
+    },
+    {
+     "x": "mourir : mort / morte",
+     "en": "to die"
+    },
+    {
+     "x": "devenir : devenu / devenue",
+     "en": "to become"
+    },
+    {
+     "x": "partir : parti / partie",
+     "en": "to leave"
+    },
+    {
+     "x": "la mer",
+     "en": "the sea"
+    },
+    {
+     "x": "en colère",
+     "en": "angry"
+    },
+    {
+     "x": "seul / seule",
+     "en": "alone"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Which verbs use être"
+    },
+    {
+     "t": "p",
+     "html": "Mostly verbs of going, coming and changing: <b>aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, retourner, revenir, devenir, naître, mourir</b>. Almost every other verb, including all those in lessons 1 and 2, uses avoir."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Infinitive",
+      "Participle",
+      "Example"
+     ],
+     "rows": [
+      [
+       "aller",
+       "allé",
+       "Il est allé à la gare."
+      ],
+      [
+       "venir",
+       "venu",
+       "Elle est venue hier."
+      ],
+      [
+       "partir",
+       "parti",
+       "Je suis parti à huit heures."
+      ],
+      [
+       "descendre",
+       "descendu",
+       "Nous sommes descendus."
+      ],
+      [
+       "naître",
+       "né",
+       "Elle est née en 1994."
+      ],
+      [
+       "mourir",
+       "mort",
+       "Il est mort en mai."
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The participle agrees"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Perfect with être"
+     ],
+     "rows": [
+      [
+       "one man",
+       "il est parti"
+      ],
+      [
+       "one woman",
+       "elle est partie"
+      ],
+      [
+       "several men, or men and women",
+       "ils sont partis"
+      ],
+      [
+       "several women",
+       "elles sont parties"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>je suis allé</b> if you are a man, <b>je suis allée</b> if you are a woman. <b>vous</b> agrees with the people you mean: one woman is <i>vous êtes partie</i>. You hear the agreement only when the participle ends in a consonant: <i>mort / morte</i>. Otherwise nothing changes: <i>parti / partie</i> sound the same, and so do <i>arrivé, arrivée, arrivés, arrivées</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Samia est rentrée à minuit.",
+       "en": "Samia went home at midnight."
+      },
+      {
+       "x": "Nous sommes restés une heure.",
+       "en": "We stayed an hour."
+      },
+      {
+       "x": "Les voisins sont sortis.",
+       "en": "The neighbours went out."
+      },
+      {
+       "x": "Elles ne sont pas descendues.",
+       "en": "They (the women) did not come down."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Verbs with avoir never agree with the subject: <i>elle a perdu</i>, not <i>elle a perdue</i>. And you cannot say <i>j'ai allé</i> or <i>je suis travaillé</i>: aller takes être, travailler takes avoir. Reflexive verbs also take être; you will meet them in chapter 11."
+    }
+   ],
+   "rules": [
+    "être + participle: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, naître, mourir.",
+    "Participle agrees: -e woman, -s several.",
+    "il est parti, elle est partie, ils sont partis, elles sont parties.",
+    "Men and women together: masculine plural.",
+    "Verbs with avoir do not agree."
+   ],
+   "sets": [
+    {
+     "kind": "gap",
+     "title": "Avoir or être?",
+     "items": [
+      {
+       "q": "Nous ___ allés au musée.",
+       "x": "sommes",
+       "why": "aller takes être: nous sommes."
+      },
+      {
+       "q": "Elle ___ perdu la clé.",
+       "x": "a",
+       "why": "perdre takes avoir."
+      },
+      {
+       "q": "Ils ___ arrivés à midi.",
+       "x": "sont",
+       "why": "arriver takes être: ils sont."
+      },
+      {
+       "q": "Samia ___ descendue dans la cour.",
+       "x": "est",
+       "why": "descendre takes être."
+      },
+      {
+       "q": "J'___ trouvé une boîte.",
+       "x": "ai",
+       "why": "trouver takes avoir."
+      },
+      {
+       "q": "Vous ___ partis hier soir ?",
+       "x": "êtes",
+       "why": "partir takes être: vous êtes."
+      },
+      {
+       "q": "Théo ___ tombé dans l'escalier.",
+       "x": "est",
+       "why": "tomber takes être."
+      },
+      {
+       "q": "Elles ___ attendu le tram.",
+       "x": "ont",
+       "why": "attendre takes avoir."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Which ending?",
+     "help": "Write only the missing letters.",
+     "items": [
+      {
+       "q": "Elle est parti___ à huit heures.",
+       "x": "e",
+       "why": "a woman: add -e."
+      },
+      {
+       "q": "Ils sont arrivé___ hier.",
+       "x": "s",
+       "why": "several people: add -s."
+      },
+      {
+       "q": "Nina est rentré___ hier soir.",
+       "x": "e",
+       "why": "Nina is a woman: add -e."
+      },
+      {
+       "q": "Samia et Nina sont resté___ à la maison.",
+       "x": "es",
+       "why": "several women: -es."
+      },
+      {
+       "q": "Théo et Samia sont parti___.",
+       "x": "s",
+       "why": "a man and a woman: masculine plural -s."
+      },
+      {
+       "q": "Claire est descendu___ dans la cour.",
+       "x": "e",
+       "why": "Claire is a woman: add -e."
+      },
+      {
+       "q": "Les voisins sont sorti___.",
+       "x": "s",
+       "why": "plural: add -s."
+      },
+      {
+       "q": "Claire et sa mère sont entré___.",
+       "x": "es",
+       "why": "two women: -es."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Where did you go?",
+     "items": [
+      {
+       "en": "I went to the station. (a man)",
+       "x": "Je suis allé à la gare.",
+       "why": "aller takes être; the participle agrees with the speaker."
+      },
+      {
+       "en": "She arrived at noon.",
+       "x": "Elle est arrivée à midi.",
+       "why": "arrivée: a woman, so -e."
+      },
+      {
+       "en": "They (the men) came back.",
+       "x": "Ils sont revenus.",
+       "why": "revenir takes être; plural: -s."
+      },
+      {
+       "en": "We (Nina and Samia) went up to the bedroom.",
+       "x": "Nous sommes montées dans la chambre.",
+       "alts": [
+        "On est montées dans la chambre."
+       ],
+       "why": "two women: -ées."
+      },
+      {
+       "en": "He did not stay.",
+       "x": "Il n'est pas resté.",
+       "why": "ne ... pas round être."
+      },
+      {
+       "en": "I did not go out last night. (a woman)",
+       "x": "Je ne suis pas sortie hier soir.",
+       "why": "a woman: sortie."
+      },
+      {
+       "en": "Théo fell.",
+       "x": "Théo est tombé.",
+       "why": "tomber takes être."
+      },
+      {
+       "en": "She went home.",
+       "x": "Elle est rentrée à la maison.",
+       "alts": [
+        "Elle est rentrée chez elle.",
+        "Elle est rentrée."
+       ],
+       "why": "rentrer takes être; she is a woman, so -ée."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "She left yesterday evening.",
+       "x": "Elle est partie hier soir.",
+       "alts": [
+        "Hier soir elle est partie."
+       ]
+      },
+      {
+       "en": "They (the men) arrived at noon.",
+       "x": "Ils sont arrivés à midi."
+      },
+      {
+       "en": "We did not go out.",
+       "x": "Nous ne sommes pas sortis."
+      },
+      {
+       "en": "Samia went down to the courtyard.",
+       "x": "Samia est descendue dans la cour."
+      },
+      {
+       "en": "He came back last week.",
+       "x": "Il est revenu la semaine dernière.",
+       "alts": [
+        "La semaine dernière il est revenu."
+       ]
+      },
+      {
+       "en": "They (the women) stayed at home.",
+       "x": "Elles sont restées à la maison."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-09-story",
+   "title": "The box of letters",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Lundi, Nina parle à Karim au lycée.",
+      "en": "On Monday Nina talks to Karim at the lycée."
+     },
+     {
+      "x": "Elle raconte tout.",
+      "en": "She tells him everything."
+     }
+    ],
+    [
+     {
+      "x": "« Samedi, nous avons ouvert la porte grise. J'ai trouvé de la poussière, des outils, deux tables de travail et un calendrier. Il est resté sur la page de mai 1994. »",
+      "en": "\"On Saturday we opened the grey door. I found dust, tools, two work tables and a calendar. It stayed on the page for May 1994.\""
+     }
+    ],
+    [
+     {
+      "x": "« Sur une photo, Samia a vu Lucien, très jeune, et une jeune femme. Ils sont contents. Sur la photo, il y a deux lettres : J. et L. »",
+      "en": "\"On a photo, Samia saw Lucien, very young, and a young woman. They are happy. On the photo there are two letters: J. and L.\""
+     }
+    ],
+    [
+     {
+      "x": "« Dans un tiroir, Théo a trouvé une boîte de lettres. Elles sont toutes fermées. C'est la même écriture que sur les cartes ! »",
+      "en": "\"In a drawer Théo found a box of letters. They are all closed. It is the same handwriting as on the cards!\""
+     }
+    ],
+    [
+     {
+      "x": "Karim demande : « Et Monsieur Morel ? »",
+      "en": "Karim asks: \"And Monsieur Morel?\""
+     },
+     {
+      "x": "« Il est entré dans le magasin, il a vu la boîte, il n'a rien dit et il est sorti. J'ai appelé Monsieur Morel, mais il n'a pas répondu. »",
+      "en": "\"He came into the shop, he saw the box, he said nothing and went out. I called Monsieur Morel, but he did not answer.\""
+     }
+    ],
+    [
+     {
+      "x": "Ce matin, une nouvelle carte est arrivée, de Chalon-sur-Saône.",
+      "en": "This morning a new card arrived, from Chalon-sur-Saône."
+     },
+     {
+      "x": "Il y a une seule phrase :",
+      "en": "There is only one sentence:"
+     },
+     {
+      "x": "« Tu as reçu mes lettres ? »",
+      "en": "\"Did you receive my letters?\""
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "une écriture",
+     "en": "handwriting"
+    },
+    {
+     "x": "la même écriture que sur",
+     "en": "the same handwriting as on"
+    },
+    {
+     "x": "demander",
+     "en": "to ask"
+    },
+    {
+     "x": "tout",
+     "en": "everything"
+    },
+    {
+     "x": "toutes",
+     "en": "all (women, things)"
+    },
+    {
+     "x": "raconter",
+     "en": "to tell"
+    },
+    {
+     "x": "une page",
+     "en": "a page"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did Nina find in the shop with Samia and Théo?",
+     "options": [
+      "Only dust",
+      "Dust, tools, two tables and a calendar",
+      "A map and a key",
+      "Two clocks and a hat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Théo find in a drawer?",
+     "options": [
+      "A photo",
+      "A calendar",
+      "A box of closed letters",
+      "A key"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Monsieur Morel do when he saw the box?",
+     "accept": [
+      "He said nothing and went out.",
+      "He left without a word.",
+      "He saw it, said nothing and left."
+     ]
+    },
+    {
+     "q": "What does the new card ask?",
+     "options": [
+      "Did you open the door?",
+      "Are you waiting for me?",
+      "Did you receive my letters?",
+      "Where is the key?"
+     ],
+     "answer": 2
+    }
+   ],
+   "recap": "Behind the grey door are dust, two work tables, a photo and a box of letters Lucien does not want to see."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-09-t1",
+   "title": "A wallet goes home",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Il y a treize ans, Monsieur Petit a perdu son portefeuille dans le tram.",
+      "en": "Thirteen years ago, Monsieur Petit lost his wallet on the tram."
+     }
+    ],
+    [
+     {
+      "x": "Hier, un employé du tram a trouvé un vieux portefeuille sous un siège.",
+      "en": "Yesterday a tram employee found an old wallet under a seat."
+     },
+     {
+      "x": "Dans le portefeuille, il y a une photo, vingt euros et une carte avec une adresse.",
+      "en": "In the wallet there is a photo, twenty euros and a card with an address."
+     }
+    ],
+    [
+     {
+      "x": "L'employé a cherché un numéro et il a appelé Monsieur Petit.",
+      "en": "The employee looked for a number and called Monsieur Petit."
+     },
+     {
+      "x": "Ce matin, Monsieur Petit est venu à la gare.",
+      "en": "This morning Monsieur Petit came to the station."
+     }
+    ],
+    [
+     {
+      "x": "Il a ouvert le portefeuille et il a vu la photo.",
+      "en": "He opened the wallet and saw the photo."
+     },
+     {
+      "x": "Il a dit : « Merci ! Je n'ai pas oublié cette photo. »",
+      "en": "He said: \"Thank you! I have not forgotten this photo.\""
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "un portefeuille",
+     "en": "a wallet"
+    },
+    {
+     "x": "un employé",
+     "en": "an employee"
+    },
+    {
+     "x": "un siège",
+     "en": "a seat"
+    },
+    {
+     "x": "treize",
+     "en": "thirteen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where did Monsieur Petit lose his wallet?",
+     "options": [
+      "At the station",
+      "In the courtyard",
+      "On the tram",
+      "At the market"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long ago was that?",
+     "options": [
+      "Three years",
+      "Thirty years",
+      "Thirteen years",
+      "Two years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Monsieur Petit say when he saw the photo?",
+     "accept": [
+      "Thank you, he had not forgotten the photo.",
+      "He said thank you and that he had not forgotten the photo.",
+      "Merci, he did not forget the photo.",
+      "Thank you! I have not forgotten this photo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-09-t2",
+   "title": "A bad Monday",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Lundi, 7 h 30. Je n'ai pas bien dormi.",
+      "en": "Monday, 7:30. I did not sleep well."
+     }
+    ],
+    [
+     {
+      "x": "J'ai pris le mauvais tram.",
+      "en": "I took the wrong tram."
+     },
+     {
+      "x": "Je suis descendue à la gare et j'ai attendu vingt minutes.",
+      "en": "I got off at the station and waited twenty minutes."
+     }
+    ],
+    [
+     {
+      "x": "Je suis arrivée au lycée à neuf heures et demie.",
+      "en": "I arrived at the lycée at half past nine."
+     },
+     {
+      "x": "Karim a vu ma tête et il a dit : « Ça va ? »",
+      "en": "Karim saw my face and said: \"Are you all right?\""
+     }
+    ],
+    [
+     {
+      "x": "À midi, j'ai perdu ma clé.",
+      "en": "At noon I lost my key."
+     },
+     {
+      "x": "J'ai cherché dans mon sac, j'ai cherché dans la cour, et enfin j'ai trouvé la clé : elle est restée sur la porte !",
+      "en": "I looked in my bag, I looked in the courtyard, and at last I found the key: it had stayed in the door!"
+     }
+    ],
+    [
+     {
+      "x": "Le soir, je suis rentrée et j'ai mangé un peu de soupe.",
+      "en": "In the evening I went home and ate a little soup."
+     },
+     {
+      "x": "Demain, je vais bien dormir.",
+      "en": "Tomorrow I am going to sleep well."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ma tête",
+     "en": "my face, my head"
+    },
+    {
+     "x": "mauvais",
+     "en": "wrong, bad"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why was Nina late?",
+     "options": [
+      "She lost her key.",
+      "She took the wrong tram.",
+      "She slept badly.",
+      "She forgot her bag."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where was the key in the end?",
+     "options": [
+      "In her bag",
+      "In the courtyard",
+      "At the lycée",
+      "In the door"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "What does Nina plan for tomorrow?",
+     "accept": [
+      "To sleep well.",
+      "She is going to sleep well.",
+      "Sleep well."
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-09-d1",
+   "title": "Participles and agreement",
+   "lines": [
+    {
+     "x": "J'ai trouvé une boîte dans le tiroir.",
+     "en": "I found a box in the drawer."
+    },
+    {
+     "x": "Nous avons fini le travail hier soir.",
+     "en": "We finished the work last night."
+    },
+    {
+     "x": "Il a attendu Nina devant la gare.",
+     "en": "He waited for Nina in front of the station."
+    },
+    {
+     "x": "Samia a pris le tram ce matin.",
+     "en": "Samia took the tram this morning."
+    },
+    {
+     "x": "Elle est partie à huit heures.",
+     "en": "She left at eight."
+    },
+    {
+     "x": "Ils sont arrivés à midi.",
+     "en": "They arrived at noon."
+    },
+    {
+     "x": "Elles sont rentrées à la maison.",
+     "en": "They (the women) went home."
+    },
+    {
+     "x": "Théo a ouvert la porte du magasin.",
+     "en": "Théo opened the shop door."
+    },
+    {
+     "x": "Tu n'as rien dit à Lucien ?",
+     "en": "Did you say nothing to Lucien?"
+    },
+    {
+     "x": "Nous sommes restés une heure dans le magasin.",
+     "en": "We stayed an hour in the shop."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-09-tr1",
+   "title": "What we found in the shop",
+   "intro": "Nina tells it in the order it happened. Use nous for Nina and her friends.",
+   "lines": [
+    {
+     "en": "On Saturday we opened the grey door.",
+     "x": "Samedi, nous avons ouvert la porte grise.",
+     "alts": [
+      "Samedi, on a ouvert la porte grise.",
+      "Nous avons ouvert la porte grise samedi."
+     ]
+    },
+    {
+     "en": "We found dust and a lot of tools.",
+     "x": "Nous avons trouvé de la poussière et beaucoup d'outils.",
+     "alts": [
+      "On a trouvé de la poussière et beaucoup d'outils."
+     ]
+    },
+    {
+     "en": "Théo opened a drawer.",
+     "x": "Théo a ouvert un tiroir."
+    },
+    {
+     "en": "He found a box of letters.",
+     "x": "Il a trouvé une boîte de lettres.",
+     "alts": [
+      "Il a trouvé une boîte avec des lettres."
+     ]
+    },
+    {
+     "en": "Monsieur Morel came in and saw the box.",
+     "x": "Monsieur Morel est entré et il a vu la boîte.",
+     "alts": [
+      "Monsieur Morel est entré et a vu la boîte.",
+      "M. Morel est entré et il a vu la boîte.",
+      "M. Morel est entré et a vu la boîte."
+     ]
+    },
+    {
+     "en": "He said nothing and went out.",
+     "x": "Il n'a rien dit et il est sorti.",
+     "alts": [
+      "Il n'a rien dit et est sorti."
+     ]
+    },
+    {
+     "en": "Nina called Monsieur Morel, but he did not answer.",
+     "x": "Nina a appelé Monsieur Morel, mais il n'a pas répondu.",
+     "alts": [
+      "Nina a appelé M. Morel, mais il n'a pas répondu."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-09-b1",
+   "title": "Yesterday in town",
+   "sents": [
+    {
+     "x": "Hier, j'ai pris le tram avec Samia.",
+     "en": "Yesterday I took the tram with Samia."
+    },
+    {
+     "x": "Nous sommes arrivées à la gare à midi.",
+     "en": "We arrived at the station at noon."
+    },
+    {
+     "x": "J'ai acheté une carte, et Samia a pris un café.",
+     "en": "I bought a map, and Samia had a coffee."
+    },
+    {
+     "x": "Ensuite, nous sommes allées au musée.",
+     "en": "Then we went to the museum."
+    },
+    {
+     "x": "Nous avons vu une petite horloge.",
+     "en": "We saw a small clock."
+    },
+    {
+     "x": "Le soir, nous sommes rentrées à la maison.",
+     "en": "In the evening we went home."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-09-sc1",
+   "title": "Noises in the night",
+   "brief": "Your neighbour Claire, friendly tu, has heard noises. Explain what you did on Saturday, what you saw, and say sorry.",
+   "turns": [
+    {
+     "npc": "Salut Nina ! Samedi, j'ai entendu du bruit dans la cour. Qu'est-ce que vous avez fait ?",
+     "npcEn": "Hi Nina! On Saturday I heard noise in the courtyard. What did you do?",
+     "intent": "Say you opened the grey door of the shop.",
+     "accept": [
+      "Nous avons ouvert la porte grise du magasin.",
+      "Nous avons ouvert le magasin avec la petite clé.",
+      "On a ouvert la porte grise avec une clé."
+     ]
+    },
+    {
+     "npc": "Avec quelle clé ?",
+     "npcEn": "With which key?",
+     "intent": "Say where you found the key.",
+     "accept": [
+      "J'ai trouvé une petite clé dans mon bureau.",
+      "J'ai trouvé la clé dans le bureau de ma chambre.",
+      "J'ai trouvé la petite clé dans le tiroir de mon bureau."
+     ]
+    },
+    {
+     "npc": "Et qu'est-ce que vous avez vu ?",
+     "npcEn": "And what did you see?",
+     "intent": "Say what you saw.",
+     "accept": [
+      "Nous avons vu de la poussière, des outils et une photo.",
+      "J'ai vu un calendrier, des outils et une boîte.",
+      "Il y a beaucoup de poussière. Nous avons vu des outils."
+     ]
+    },
+    {
+     "npc": "Et Théo ? Il est descendu avec vous ?",
+     "npcEn": "And Théo? Did he come down with you?",
+     "intent": "Say yes and what Théo found.",
+     "accept": [
+      "Oui, il est descendu avec nous. Il a trouvé une boîte.",
+      "Oui, Théo est venu avec nous.",
+      "Oui, il est descendu et il a ouvert un tiroir."
+     ]
+    },
+    {
+     "npc": "Je comprends. Mais il faut parler à Monsieur Morel !",
+     "npcEn": "I understand. But you must talk to Monsieur Morel!",
+     "intent": "Say sorry and what you are going to do.",
+     "accept": [
+      "Pardon, Claire. Nous n'allons plus faire de bruit.",
+      "Pardon ! Je vais parler à Monsieur Morel demain.",
+      "Pardon, Claire. Nous avons fait du bruit."
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-09-w1",
+   "title": "Last weekend",
+   "prompt": "Write what you did last weekend in eight sentences, with at least three sentences with être (je suis allé, nous sommes rentrés...).",
+   "minWords": 50,
+   "maxWords": 150,
+   "plan": [
+    "Say what you did on Saturday morning.",
+    "Say where you went.",
+    "Say what you ate or saw.",
+    "Say when you went home."
+   ],
+   "checks": [
+    {
+     "label": "at least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "at least 8 sentences",
+     "type": "minSentences",
+     "n": 8
+    },
+    {
+     "label": "a sentence with avoir in the past",
+     "type": "contains",
+     "any": [
+      "j'ai ",
+      "nous avons ",
+      "il a ",
+      "elle a "
+     ]
+    },
+    {
+     "label": "a sentence with être in the past",
+     "type": "regex",
+     "pattern": "(suis|sommes|est|sont) (allé|parti|arrivé|rentré|resté|sorti|entré|monté|descendu|venu|tombé)",
+     "flags": "i"
+    }
+   ],
+   "model": "Samedi matin, j'ai pris le tram avec Samia. Nous sommes allées au marché. J'ai acheté du pain et du fromage. Samia a pris un café. À midi, nous avons mangé chez Claire. L'après-midi, je suis restée à la maison et j'ai lu une lettre. Le soir, Théo est venu avec un gâteau. Nous sommes sortis à neuf heures, puis nous sommes rentrés à minuit."
+  },
+  {
+   "id": "a1-09-w2",
+   "title": "An object comes home",
+   "prompt": "Write a short news item of at least six sentences about an object that was lost and found again. Say how long ago, who found it and what happened.",
+   "minWords": 50,
+   "maxWords": 150,
+   "plan": [
+    "Say what was lost and where.",
+    "Say how long ago.",
+    "Say who found it and when.",
+    "End with what the person said."
+   ],
+   "checks": [
+    {
+     "label": "at least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "at least 6 sentences",
+     "type": "minSentences",
+     "n": 6
+    },
+    {
+     "label": "il y a with a time",
+     "type": "regex",
+     "pattern": "il y a [^ ]+ (ans?|jours?|mois|heures?|semaines?)",
+     "flags": "i"
+    },
+    {
+     "label": "a past form with trouvé or perdu",
+     "type": "contains",
+     "any": [
+      "a trouvé",
+      "a perdu",
+      "ont trouvé",
+      "ai trouvé",
+      "ai perdu"
+     ]
+    }
+   ],
+   "model": "Il y a vingt ans, Madame Blanc a perdu une petite clé dans la cour de la maison. Hier, un enfant a trouvé la clé sous une table. Il a cherché l'adresse pendant une heure. Il est arrivé chez Madame Blanc à midi. Elle a ouvert la porte et elle a vu la clé. Elle a dit : « Merci ! Je n'ai pas oublié cette clé. »"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "q": "I found a key yesterday.",
+   "options": [
+    "J'ai trouver une clé hier.",
+    "Je suis trouvé une clé hier.",
+    "J'ai trouvé une clé hier.",
+    "J'ai trouvée une clé hier."
+   ],
+   "answer": 2,
+   "why": "avoir + -é.",
+   "lesson": "a1-09-l1"
+  },
+  {
+   "kind": "type",
+   "en": "We waited for the tram.",
+   "x": "Nous avons attendu le tram.",
+   "alts": [
+    "On a attendu le tram."
+   ],
+   "why": "attendre gives attendu.",
+   "lesson": "a1-09-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Elle a ___ (finir) son travail.",
+   "x": "fini",
+   "why": "-ir gives -i.",
+   "lesson": "a1-09-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "He did not find the box.",
+   "options": [
+    "Il n'a pas trouvé la boîte.",
+    "Il n'a trouvé pas la boîte.",
+    "Il ne pas a trouvé la boîte.",
+    "Il n'a pas trouver la boîte."
+   ],
+   "answer": 0,
+   "why": "ne ... pas round avoir.",
+   "lesson": "a1-09-l1"
+  },
+  {
+   "kind": "order",
+   "en": "Have you already finished?",
+   "x": "Tu as déjà fini ?",
+   "lesson": "a1-09-l1"
+  },
+  {
+   "kind": "type",
+   "en": "I took the tram.",
+   "x": "J'ai pris le tram.",
+   "why": "prendre gives pris.",
+   "lesson": "a1-09-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Nous avons ___ (voir) la mer.",
+   "x": "vu",
+   "why": "voir gives vu.",
+   "lesson": "a1-09-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "I said nothing.",
+   "options": [
+    "Je n'ai dit rien.",
+    "Je n'ai pas rien dit.",
+    "Je ne dis rien dit.",
+    "Je n'ai rien dit."
+   ],
+   "answer": 3,
+   "why": "ne ... rien round avoir, rien before the participle, and ne stays when you write.",
+   "lesson": "a1-09-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Two years ago he wrote a letter.",
+   "x": "Il a écrit une lettre il y a deux ans.",
+   "alts": [
+    "Il y a deux ans, il a écrit une lettre."
+   ],
+   "why": "il y a deux ans = two years ago.",
+   "lesson": "a1-09-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Nous avons attendu ___ deux heures. (for)",
+   "x": "pendant",
+   "why": "pendant = for a length of time.",
+   "lesson": "a1-09-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "She arrived at noon.",
+   "options": [
+    "Elle a arrivé à midi.",
+    "Elle est arrivée à midi.",
+    "Elle est arrivé à midi.",
+    "Elle a arrivée à midi."
+   ],
+   "answer": 1,
+   "why": "arriver takes être, and the participle agrees: arrivée.",
+   "lesson": "a1-09-l3"
+  },
+  {
+   "kind": "type",
+   "en": "They (the men) went home.",
+   "x": "Ils sont rentrés à la maison.",
+   "why": "rentrer takes être; plural: rentrés.",
+   "lesson": "a1-09-l3",
+   "alts": [
+    "Ils sont rentrés.",
+    "Ils sont rentrés chez eux."
+   ]
+  },
+  {
+   "kind": "gap",
+   "q": "Samia et Nina sont resté___.",
+   "x": "es",
+   "why": "two women: -es.",
+   "lesson": "a1-09-l3"
+  },
+  {
+   "kind": "order",
+   "en": "She left yesterday evening.",
+   "x": "Elle est partie hier soir.",
+   "lesson": "a1-09-l3",
+   "alts": [
+    "Hier soir elle est partie."
+   ]
+  },
+  {
+   "kind": "choose",
+   "q": "He went to the station.",
+   "options": [
+    "Il est allé à la gare.",
+    "Il a allé à la gare.",
+    "Il est aller à la gare.",
+    "Il est allée à la gare."
+   ],
+   "answer": 0,
+   "why": "aller takes être.",
+   "lesson": "a1-09-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Elle ___ perdu sa clé.",
+   "x": "a",
+   "why": "perdre takes avoir.",
+   "lesson": "a1-09-l3"
+  },
+  {
+   "kind": "type",
+   "en": "We (Nina and Samia) did not go out.",
+   "x": "Nous ne sommes pas sorties.",
+   "alts": [
+    "On n'est pas sorties."
+   ],
+   "why": "sortir takes être; two women: -ies.",
+   "lesson": "a1-09-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Last week.",
+   "options": [
+    "Le semaine dernier",
+    "La semaine dernier",
+    "Le semaine dernière",
+    "La semaine dernière"
+   ],
+   "answer": 3,
+   "why": "semaine is feminine: dernière, after the noun.",
+   "lesson": "a1-09-l1"
+  }
+ ]
+}

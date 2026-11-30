@@ -1,0 +1,2090 @@
+{
+ "id": "a1-04",
+ "band": "A1",
+ "n": 4,
+ "title": "My people",
+ "goal": "Talk about family and friends, describe people and things, and make the describing word agree.",
+ "canDo": [
+  "name your family and say whose something is",
+  "describe a person and a thing",
+  "put common adjectives before or after the noun",
+  "hear which endings change the sound and which do not"
+ ],
+ "lessons": [
+  {
+   "id": "a1-04-l1",
+   "title": "My, your, his, her",
+   "canDo": "Say whose something is and name the people in a family.",
+   "intro": "You will name your family and say whose things are whose: my mother, your key, her brother, their house. In French these little words agree with the thing owned, not with the owner. So mon, ma and mes all mean my, and son and sa both mean his or her. The table below does the work, and the family words come with it.",
+   "words": [
+    {
+     "x": "la famille",
+     "en": "the family"
+    },
+    {
+     "x": "un père",
+     "en": "a father"
+    },
+    {
+     "x": "une mère",
+     "en": "a mother"
+    },
+    {
+     "x": "les parents (m)",
+     "en": "parents"
+    },
+    {
+     "x": "un fils",
+     "en": "a son"
+    },
+    {
+     "x": "une fille",
+     "en": "a daughter, girl"
+    },
+    {
+     "x": "un mari",
+     "en": "a husband"
+    },
+    {
+     "x": "une femme",
+     "en": "a wife, woman"
+    },
+    {
+     "x": "un grand-père",
+     "en": "a grandfather"
+    },
+    {
+     "x": "une grand-mère",
+     "en": "a grandmother"
+    },
+    {
+     "x": "une photo",
+     "en": "a photo"
+    },
+    {
+     "x": "jeune",
+     "en": "young"
+    },
+    {
+     "x": "leur",
+     "en": "their"
+    },
+    {
+     "x": "il s'appelle, elle s'appelle",
+     "en": "he is called, she is called"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Mon, ma, mes: the thing decides"
+    },
+    {
+     "t": "p",
+     "html": "In English <i>my</i> never changes. In French the word changes with the noun that follows it: a masculine noun, a feminine noun, or a plural. It does not matter who the owner is."
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "masculine",
+      "feminine",
+      "plural"
+     ],
+     "rows": [
+      [
+       "my",
+       "mon père",
+       "ma mère",
+       "mes parents"
+      ],
+      [
+       "your (tu)",
+       "ton père",
+       "ta mère",
+       "tes parents"
+      ],
+      [
+       "his, her",
+       "son père",
+       "sa mère",
+       "ses parents"
+      ],
+      [
+       "our",
+       "notre père",
+       "notre mère",
+       "nos parents"
+      ],
+      [
+       "your (vous)",
+       "votre père",
+       "votre mère",
+       "vos parents"
+      ],
+      [
+       "their",
+       "leur père",
+       "leur mère",
+       "leurs parents"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>Son père</b> can be his father or her father. Only the situation tells you which. Samia has a brother: <i>son frère</i> is her brother. Théo has a mother: <i>sa mère</i> is his mother, and <i>sa</i> is feminine because <i>mère</i> is."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Mon père est professeur.",
+       "en": "My father is a teacher."
+      },
+      {
+       "x": "Ta sœur habite à Leeds ?",
+       "en": "Does your sister live in Leeds?"
+      },
+      {
+       "x": "Sa mère est infirmière.",
+       "en": "His mother is a nurse. Her mother is a nurse."
+      },
+      {
+       "x": "Nos parents sont ici.",
+       "en": "Our parents are here."
+      },
+      {
+       "x": "Leur fille a douze ans.",
+       "en": "Their daughter is twelve."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap:</b> a feminine word that starts with a vowel takes <i>mon, ton, son</i>, because <i>ma amie</i> is hard to say: <i>mon amie, ton adresse, son école</i>. The word is still feminine. Also, <i>leur</i> has no s for one thing and <i>leurs</i> has an s for several: <i>leur chat, leurs chats</i>."
+    },
+    {
+     "t": "h",
+     "text": "Samia's key: use de"
+    },
+    {
+     "t": "p",
+     "html": "French has no <i>'s</i>. Say the thing first and the owner second, joined by <i>de</i>. Before a vowel it becomes <i>d'</i>. Never write <i>Samia clé</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "la clé de Samia",
+       "en": "Samia's key"
+      },
+      {
+       "x": "la mère de Théo",
+       "en": "Théo's mother"
+      },
+      {
+       "x": "la photo d'Amélie",
+       "en": "Amélie's photo"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap:</b> <i>fils</i> is said with a final s sound, unlike <i>fil</i> (a thread). It is the odd one out. And <i>mes parents</i> normally means my mother and father. For relatives in general, say <i>ma famille</i>."
+    }
+   ],
+   "rules": [
+    "mon, ma, mes follow the noun owned, not the owner",
+    "son, sa, ses = his or her",
+    "before a vowel use mon, ton, son: mon amie",
+    "owner after the thing: la clé de Samia"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right word",
+     "items": [
+      {
+       "q": "my mother",
+       "options": [
+        "mon mère",
+        "ma mère",
+        "mes mère"
+       ],
+       "answer": 1,
+       "why": "mère is feminine, so ma."
+      },
+      {
+       "q": "your (tu) parents",
+       "options": [
+        "ta parents",
+        "ton parents",
+        "tes parents"
+       ],
+       "answer": 2,
+       "why": "parents is plural, so tes."
+      },
+      {
+       "q": "her sister",
+       "options": [
+        "sa sœur",
+        "son sœur",
+        "ses sœur"
+       ],
+       "answer": 0,
+       "why": "sœur is feminine, so sa, whoever owns her."
+      },
+      {
+       "q": "our daughter",
+       "options": [
+        "nos fille",
+        "votre fille",
+        "notre fille"
+       ],
+       "answer": 2,
+       "why": "One daughter, so notre. Votre means your."
+      },
+      {
+       "q": "their photos",
+       "options": [
+        "leurs photos",
+        "leur photos",
+        "leurs photo"
+       ],
+       "answer": 0,
+       "why": "Several photos, so leurs and photos both take s."
+      },
+      {
+       "q": "my friend (a woman)",
+       "options": [
+        "ma amie",
+        "mon amie",
+        "mes amie"
+       ],
+       "answer": 1,
+       "why": "Before a vowel a feminine noun takes mon."
+      },
+      {
+       "q": "your (vous) son",
+       "options": [
+        "votre fils",
+        "vos fils",
+        "ton fils"
+       ],
+       "answer": 0,
+       "why": "One son and vous, so votre."
+      },
+      {
+       "q": "his grandmother",
+       "options": [
+        "son grand-mère",
+        "sa grand-mère",
+        "ses grand-mère"
+       ],
+       "answer": 1,
+       "why": "grand-mère is feminine, so sa."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Nina parle à ___ mère. (her)",
+       "x": "sa",
+       "why": "mère is feminine."
+      },
+      {
+       "q": "Samia est avec ___ frère. (her)",
+       "x": "son",
+       "why": "frère is masculine."
+      },
+      {
+       "q": "Tu as ___ photos ? (your, tu)",
+       "x": "tes",
+       "why": "photos is plural."
+      },
+      {
+       "q": "Nous aimons ___ maison. (our)",
+       "x": "notre",
+       "why": "One house, so notre."
+      },
+      {
+       "q": "Claire et Théo ont ___ clés. (their)",
+       "x": "leurs",
+       "why": "Several keys, so leurs."
+      },
+      {
+       "q": "Vous cherchez ___ clé ? (your, vous)",
+       "x": "votre",
+       "why": "One key, vous, so votre."
+      },
+      {
+       "q": "Léa est ___ amie. (my)",
+       "x": "mon",
+       "why": "amie starts with a vowel, so mon."
+      },
+      {
+       "q": "Ce sont ___ parents. (our)",
+       "x": "nos",
+       "why": "parents is plural, so nos."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "items": [
+      {
+       "en": "My father is a teacher.",
+       "x": "Mon père est professeur."
+      },
+      {
+       "en": "Her mother is a nurse.",
+       "x": "Sa mère est infirmière."
+      },
+      {
+       "en": "Our house is here.",
+       "x": "Notre maison est ici."
+      },
+      {
+       "en": "Samia's key is on the table.",
+       "x": "La clé de Samia est sur la table."
+      },
+      {
+       "en": "Their daughter is twenty.",
+       "x": "Leur fille a vingt ans.",
+       "alts": [
+        "Leur fille a 20 ans."
+       ]
+      },
+      {
+       "en": "Do you (tu) have your photos?",
+       "x": "Tu as tes photos ?",
+       "alts": [
+        "Est-ce que tu as tes photos ?",
+        "As-tu tes photos ?"
+       ]
+      },
+      {
+       "en": "Théo's mother is my friend.",
+       "x": "La mère de Théo est mon amie.",
+       "alts": [
+        "La mère de Théo, c'est mon amie."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "ma grand-mère",
+       "en": "my grandmother"
+      },
+      {
+       "x": "sa fille",
+       "en": "his or her daughter"
+      },
+      {
+       "x": "nos amis",
+       "en": "our friends"
+      },
+      {
+       "x": "ton mari",
+       "en": "your husband (tu)"
+      },
+      {
+       "x": "leur fils",
+       "en": "their son"
+      },
+      {
+       "x": "vos photos",
+       "en": "your photos (vous)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-04-l2",
+   "title": "Describing",
+   "canDo": "Describe people and things and make the adjective agree.",
+   "intro": "Now you can say what people and things are like: a small white house, a kind neighbour, happy children. In French the describing word, the adjective, changes to match the noun: feminine, plural, or both. Most adjectives come after the noun, but a short list of common ones come before it. You will also learn the colours and how to say very and too.",
+   "words": [
+    {
+     "x": "petit / petite",
+     "en": "small"
+    },
+    {
+     "x": "vieux / vieille",
+     "en": "old"
+    },
+    {
+     "x": "beau / belle",
+     "en": "beautiful, handsome"
+    },
+    {
+     "x": "nouveau / nouvelle",
+     "en": "new"
+    },
+    {
+     "x": "gentil / gentille",
+     "en": "kind"
+    },
+    {
+     "x": "heureux / heureuse",
+     "en": "happy"
+    },
+    {
+     "x": "triste",
+     "en": "sad"
+    },
+    {
+     "x": "blanc / blanche",
+     "en": "white"
+    },
+    {
+     "x": "noir / noire",
+     "en": "black"
+    },
+    {
+     "x": "rouge",
+     "en": "red"
+    },
+    {
+     "x": "gris / grise",
+     "en": "grey"
+    },
+    {
+     "x": "une enseigne",
+     "en": "a shop sign"
+    },
+    {
+     "x": "très",
+     "en": "very"
+    },
+    {
+     "x": "trop",
+     "en": "too, too much"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The adjective copies the noun"
+    },
+    {
+     "t": "p",
+     "html": "For a feminine noun add <b>-e</b>. For a plural add <b>-s</b>, unless it already ends in -s or -x. An adjective that already ends in <b>-e</b> does not take another one: <i>un magasin rouge, une porte rouge</i>. Some adjectives change a little more."
+    },
+    {
+     "t": "table",
+     "head": [
+      "masculine",
+      "feminine",
+      "masc. plural",
+      "fem. plural"
+     ],
+     "rows": [
+      [
+       "petit",
+       "petite",
+       "petits",
+       "petites"
+      ],
+      [
+       "gentil",
+       "gentille",
+       "gentils",
+       "gentilles"
+      ],
+      [
+       "heureux",
+       "heureuse",
+       "heureux",
+       "heureuses"
+      ],
+      [
+       "blanc",
+       "blanche",
+       "blancs",
+       "blanches"
+      ],
+      [
+       "rouge",
+       "rouge",
+       "rouges",
+       "rouges"
+      ],
+      [
+       "gris",
+       "grise",
+       "gris",
+       "grises"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "une petite maison blanche",
+       "en": "a small white house"
+      },
+      {
+       "x": "des chats noirs",
+       "en": "black cats"
+      },
+      {
+       "x": "Samia est très heureuse.",
+       "en": "Samia is very happy."
+      },
+      {
+       "x": "Mes amis sont gentils.",
+       "en": "My friends are kind."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap:</b> the adjective agrees even after <i>est</i> and <i>sont</i>. A man says <i>je suis heureux</i> and a woman says <i>je suis heureuse</i>. The same goes for <i>elle est grande</i>."
+    },
+    {
+     "t": "h",
+     "text": "Before or after the noun"
+    },
+    {
+     "t": "p",
+     "html": "The usual place is after the noun: <i>une porte rouge, une amie anglaise</i>. Colours and nationalities always go after. These short, very common ones go before: <b>petit, grand, beau, bon, vieux, jeune, nouveau, joli</b>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "masculine",
+      "before a vowel",
+      "feminine"
+     ],
+     "rows": [
+      [
+       "beautiful",
+       "un beau chat",
+       "un bel immeuble",
+       "une belle porte"
+      ],
+      [
+       "old",
+       "un vieux chat",
+       "un vieil ami",
+       "une vieille enseigne"
+      ],
+      [
+       "new",
+       "un nouveau voisin",
+       "un nouvel ami",
+       "une nouvelle clé"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The middle column is only for a masculine singular noun that starts with a vowel. Plurals are simple: <i>de beaux immeubles, de vieux amis, de nouvelles clés</i>. When <i>des</i> would stand before an adjective and a noun, careful French says <i>de</i>: <i>de vieux amis</i>. You will also hear <i>des</i>, and both are fine for now."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "C'est une très vieille maison.",
+       "en": "It is a very old house."
+      },
+      {
+       "x": "Il est un peu triste.",
+       "en": "He is a bit sad."
+      },
+      {
+       "x": "Le vieil escalier est trop petit.",
+       "en": "The old staircase is too small."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "feminine: add e; plural: add s",
+    "rouge, jeune, triste: no change for feminine",
+    "before the noun: petit, grand, beau, bon, vieux, jeune, nouveau, joli",
+    "bel, vieil, nouvel before a masculine vowel word"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right form",
+     "items": [
+      {
+       "q": "une maison ___ (white)",
+       "options": [
+        "blanc",
+        "blanches",
+        "blanche"
+       ],
+       "answer": 2,
+       "why": "One feminine house, so blanche."
+      },
+      {
+       "q": "des chats ___ (black)",
+       "options": [
+        "noir",
+        "noirs",
+        "noires"
+       ],
+       "answer": 1,
+       "why": "Masculine plural: noirs."
+      },
+      {
+       "q": "Samia est ___. (happy)",
+       "options": [
+        "heureux",
+        "heureuses",
+        "heureuse"
+       ],
+       "answer": 2,
+       "why": "One woman: heureuse."
+      },
+      {
+       "q": "un ___ ami (old)",
+       "options": [
+        "vieil",
+        "vieux",
+        "vieille"
+       ],
+       "answer": 0,
+       "why": "Masculine before a vowel: vieil."
+      },
+      {
+       "q": "la ___ porte (new)",
+       "options": [
+        "nouveau",
+        "nouvel",
+        "nouvelle"
+       ],
+       "answer": 2,
+       "why": "Feminine: nouvelle."
+      },
+      {
+       "q": "Mes amis sont ___. (kind)",
+       "options": [
+        "gentils",
+        "gentil",
+        "gentilles"
+       ],
+       "answer": 0,
+       "why": "Masculine plural: gentils."
+      },
+      {
+       "q": "un ___ immeuble (beautiful)",
+       "options": [
+        "beau",
+        "bel",
+        "belle"
+       ],
+       "answer": 1,
+       "why": "Masculine before a vowel: bel."
+      },
+      {
+       "q": "a red door",
+       "options": [
+        "une porte rouge",
+        "une rouge porte",
+        "la rouge porte"
+       ],
+       "answer": 0,
+       "why": "Colours go after the noun."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "La porte est ___. (red)",
+       "x": "rouge",
+       "why": "rouge stays the same."
+      },
+      {
+       "q": "Samia a un chat ___. (black)",
+       "x": "noir",
+       "why": "un chat is masculine."
+      },
+      {
+       "q": "Claire est très ___. (kind)",
+       "x": "gentille",
+       "why": "Claire is a woman."
+      },
+      {
+       "q": "Mes sœurs sont ___. (happy)",
+       "x": "heureuses",
+       "why": "Feminine plural.",
+       "alts": [
+        "contentes"
+       ]
+      },
+      {
+       "q": "Ce sont des clés ___. (grey)",
+       "x": "grises",
+       "why": "Feminine plural."
+      },
+      {
+       "q": "C'est une ___ maison. (small)",
+       "x": "petite",
+       "why": "petite comes before the noun here and is feminine."
+      },
+      {
+       "q": "Il y a un ___ escalier dans la cour. (old)",
+       "x": "vieil",
+       "why": "Masculine before a vowel."
+      },
+      {
+       "q": "Le chat de Samia est ___. (grey)",
+       "x": "gris",
+       "why": "Masculine singular."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Change the whole sentence",
+     "items": [
+      {
+       "en": "Make it plural: Le petit chat est noir.",
+       "x": "Les petits chats sont noirs.",
+       "why": "Article, noun, adjectives and verb all change."
+      },
+      {
+       "en": "Make it feminine: Mon ami est gentil.",
+       "x": "Mon amie est gentille."
+      },
+      {
+       "en": "Make it plural: La porte rouge est belle.",
+       "x": "Les portes rouges sont belles."
+      },
+      {
+       "en": "Make it plural: Mon voisin est vieux et gentil.",
+       "x": "Mes voisins sont vieux et gentils.",
+       "why": "vieux does not change in the plural."
+      },
+      {
+       "en": "Make it feminine: Il est étudiant et il est anglais.",
+       "x": "Elle est étudiante et elle est anglaise.",
+       "alts": [
+        "Elle est étudiante et anglaise."
+       ]
+      },
+      {
+       "en": "Make it singular: Ses sœurs sont petites et heureuses.",
+       "x": "Sa sœur est petite et heureuse."
+      },
+      {
+       "en": "Make it plural: Le nouvel immeuble est blanc.",
+       "x": "Les nouveaux immeubles sont blancs."
+      },
+      {
+       "en": "Make it feminine: Le nouveau professeur est gentil.",
+       "x": "La nouvelle professeure est gentille.",
+       "alts": [
+        "La nouvelle professeur est gentille."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "She has a beautiful red door.",
+       "x": "Elle a une belle porte rouge."
+      },
+      {
+       "en": "Nina's new friends are kind.",
+       "x": "Les nouveaux amis de Nina sont gentils."
+      },
+      {
+       "en": "It is a very old house.",
+       "x": "C'est une très vieille maison."
+      },
+      {
+       "en": "My sister is a little sad.",
+       "x": "Ma sœur est un peu triste."
+      },
+      {
+       "en": "They have a big grey cat.",
+       "x": "Ils ont un grand chat gris."
+      },
+      {
+       "en": "The old gentleman is very kind.",
+       "x": "Le vieux monsieur est très gentil."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-04-l3",
+   "title": "Endings you hear and endings you don't",
+   "canDo": "Hear which endings are said, and spell the words that sound alike.",
+   "intro": "Much of French spelling is silent. In this lesson you learn when an ending changes what you hear, as in petit and petite, and when it does not, as in bleu and bleue. You also meet the pairs of words that sound the same, like a and à, and a quick test to pick the right one when you write.",
+   "words": [
+    {
+     "x": "vert / verte",
+     "en": "green"
+    },
+    {
+     "x": "bleu / bleue",
+     "en": "blue"
+    },
+    {
+     "x": "joli / jolie",
+     "en": "pretty"
+    },
+    {
+     "x": "ouvert / ouverte",
+     "en": "open"
+    },
+    {
+     "x": "fermé / fermée",
+     "en": "closed"
+    },
+    {
+     "x": "content / contente",
+     "en": "pleased, happy"
+    },
+    {
+     "x": "fatigué / fatiguée",
+     "en": "tired"
+    },
+    {
+     "x": "un chien",
+     "en": "a dog"
+    },
+    {
+     "x": "une couleur",
+     "en": "a colour"
+    },
+    {
+     "x": "là",
+     "en": "there"
+    },
+    {
+     "x": "mais",
+     "en": "but"
+    },
+    {
+     "x": "ensemble",
+     "en": "together"
+    },
+    {
+     "x": "tout / toute",
+     "en": "all, whole"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "When the e makes you hear a consonant"
+    },
+    {
+     "t": "p",
+     "html": "In the masculine the last consonant is usually silent. The feminine <b>-e</b> wakes it up. So you hear a difference in <i>petit / petite, vert / verte, gris / grise, grand / grande</i>. When the masculine already ends in a vowel, adding <b>-e</b> changes nothing you can hear: <i>bleu / bleue, joli / jolie, fermé / fermée</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "you hear a change",
+      "you hear no change"
+     ],
+     "rows": [
+      [
+       "petit, petite",
+       "bleu, bleue"
+      ],
+      [
+       "vert, verte",
+       "joli, jolie"
+      ],
+      [
+       "content, contente",
+       "fermé, fermée"
+      ],
+      [
+       "gris, grise",
+       "fatigué, fatiguée"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Verbs have silent endings too: <i>parle, parles, parlent</i> sound identical, and so do the plural endings of nouns and adjectives. You write them because of the grammar, not because you hear them. Ask yourself who or what the sentence is about."
+    },
+    {
+     "t": "h",
+     "text": "Words that sound the same, or nearly"
+    },
+    {
+     "t": "table",
+     "head": [
+      "sound",
+      "one",
+      "other",
+      "how to choose"
+     ],
+     "rows": [
+      [
+       "a",
+       "a (has)",
+       "à (to, in, at)",
+       "say it with nous: nous avons fits a"
+      ],
+      [
+       "e",
+       "et (and)",
+       "est (is)",
+       "nous sommes fits est"
+      ],
+      [
+       "son",
+       "son (his, her)",
+       "sont (are)",
+       "nous sommes fits sont"
+      ],
+      [
+       "on",
+       "on (we, one)",
+       "ont (have)",
+       "nous avons fits ont"
+      ],
+      [
+       "ou",
+       "ou (or)",
+       "où (where)",
+       "où asks about a place"
+      ],
+      [
+       "mais",
+       "mes (my)",
+       "mais (but)",
+       "mais joins two ideas"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Samia a une sœur à Lyon.",
+       "en": "Samia has a sister in Lyon."
+      },
+      {
+       "x": "Il est petit et elle est grande.",
+       "en": "He is small and she is tall."
+      },
+      {
+       "x": "Ils ont leurs clés, mais ils sont fatigués.",
+       "en": "They have their keys, but they are tired."
+      },
+      {
+       "x": "Où est mon chien ? Ici ou là ?",
+       "en": "Where is my dog? Here or there?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap:</b> you will hear <i>t'es</i> for <i>tu es</i> in everyday speech. Know it when you hear it, but write <i>tu es</i>. And <i>à</i> and <i>où</i> keep their accents: without them you have written a different word."
+    }
+   ],
+   "rules": [
+    "a (has) / à (to, at): try nous avons",
+    "et (and) / est (is): try nous sommes",
+    "son (his) / sont (are): try nous sommes",
+    "on (we) / ont (have): try nous avons",
+    "ou (or) / où (where); feminine -e is heard after a consonant, not after a vowel"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right spelling",
+     "items": [
+      {
+       "q": "Samia ___ une sœur.",
+       "options": [
+        "à",
+        "a",
+        "as"
+       ],
+       "answer": 1,
+       "why": "Nous avons fits: a is the verb."
+      },
+      {
+       "q": "Nina est anglaise ___ Samia est française.",
+       "options": [
+        "est",
+        "es",
+        "et"
+       ],
+       "answer": 2,
+       "why": "It joins two sentences: and."
+      },
+      {
+       "q": "Ils ___ un chat gris.",
+       "options": [
+        "on",
+        "ont",
+        "sont"
+       ],
+       "answer": 1,
+       "why": "Nous avons fits: ont."
+      },
+      {
+       "q": "Samia est ___ Besançon.",
+       "options": [
+        "a",
+        "as",
+        "à"
+       ],
+       "answer": 2,
+       "why": "It is a place, so à."
+      },
+      {
+       "q": "Ce ___ mes parents.",
+       "options": [
+        "sont",
+        "son",
+        "ont"
+       ],
+       "answer": 0,
+       "why": "Nous sommes fits: sont."
+      },
+      {
+       "q": "___ est Samia ? Elle est ici.",
+       "options": [
+        "Ou",
+        "Et",
+        "Où"
+       ],
+       "answer": 2,
+       "why": "It asks about a place: où."
+      },
+      {
+       "q": "Tu parles français ___ anglais ? (or)",
+       "options": [
+        "ou",
+        "où",
+        "et"
+       ],
+       "answer": 0,
+       "why": "Or, without an accent: ou."
+      },
+      {
+       "q": "Ce sont ___ amis. (my)",
+       "options": [
+        "mais",
+        "mes",
+        "met"
+       ],
+       "answer": 1,
+       "why": "my: mes."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Samia ___ une amie anglaise. (has)",
+       "x": "a",
+       "why": "Nous avons fits."
+      },
+      {
+       "q": "Nina habite ___ Besançon.",
+       "x": "à",
+       "why": "A place: à."
+      },
+      {
+       "q": "Ils ___ une grande maison.",
+       "x": "ont",
+       "why": "Nous avons fits."
+      },
+      {
+       "q": "Ils ___ gentils.",
+       "x": "sont",
+       "why": "Nous sommes fits."
+      },
+      {
+       "q": "Mon père ___ ma mère sont jeunes.",
+       "x": "et",
+       "why": "It means and."
+      },
+      {
+       "q": "Il ___ petit.",
+       "x": "est",
+       "why": "Nous sommes fits."
+      },
+      {
+       "q": "Vous êtes à Paris ___ à Lyon ? (or)",
+       "x": "ou",
+       "why": "It means or."
+      },
+      {
+       "q": "___ sont mes clés ?",
+       "x": "Où",
+       "alts": [
+        "où"
+       ],
+       "why": "It asks where."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "items": [
+      {
+       "en": "The door is open.",
+       "x": "La porte est ouverte."
+      },
+      {
+       "en": "The shop is closed.",
+       "x": "Le magasin est fermé."
+      },
+      {
+       "en": "My sister is tired.",
+       "x": "Ma sœur est fatiguée."
+      },
+      {
+       "en": "The houses are green.",
+       "x": "Les maisons sont vertes."
+      },
+      {
+       "en": "Samia is pretty and happy.",
+       "x": "Samia est jolie et contente.",
+       "alts": [
+        "Samia est jolie et heureuse."
+       ]
+      },
+      {
+       "en": "The children are tired.",
+       "x": "Les enfants sont fatigués."
+      },
+      {
+       "en": "Théo has a dog and a cat.",
+       "x": "Théo a un chien et un chat."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "là",
+       "en": "there"
+      },
+      {
+       "x": "mais",
+       "en": "but"
+      },
+      {
+       "x": "ensemble",
+       "en": "together"
+      },
+      {
+       "x": "un chien",
+       "en": "a dog"
+      },
+      {
+       "x": "une couleur",
+       "en": "a colour"
+      },
+      {
+       "x": "tout",
+       "en": "all, whole"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-04-story",
+   "title": "Sunday, and a second card",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Dimanche, Nina parle avec sa famille en vidéo.",
+      "en": "On Sunday, Nina talks with her family on a video call."
+     },
+     {
+      "x": "Sa mère est contente, mais son père est un peu fatigué.",
+      "en": "Her mother is happy, but her father is a bit tired."
+     },
+     {
+      "x": "Nina montre des photos de ses nouveaux amis.",
+      "en": "Nina shows photos of her new friends."
+     }
+    ],
+    [
+     {
+      "x": "À quatre heures, Claire et Théo sont là pour le café.",
+      "en": "At four o'clock, Claire and Théo are there for coffee."
+     },
+     {
+      "x": "Théo a un nouveau vélo vert.",
+      "en": "Théo has a new green bicycle."
+     },
+     {
+      "x": "Il est très beau, ton vélo !",
+      "en": "Your bicycle is very beautiful!",
+      "s": "Nina"
+     },
+     {
+      "x": "Il est trop grand pour toi.",
+      "en": "It is too big for you.",
+      "s": "Claire"
+     },
+     {
+      "x": "Théo a beaucoup de questions : qui est J. ? Où est Angers ?",
+      "en": "Théo has a lot of questions: who is J.? Where is Angers?"
+     }
+    ],
+    [
+     {
+      "x": "Sur l'escalier, il y a une nouvelle carte postale.",
+      "en": "On the stairs there is a new postcard."
+     },
+     {
+      "x": "Elle est d'Angers. Elle est aussi pour monsieur Morel.",
+      "en": "It is from Angers. It is for Monsieur Morel too."
+     },
+     {
+      "x": "« La Loire est belle. J. »",
+      "en": "\"The Loire is beautiful. J.\""
+     },
+     {
+      "x": "Dans le coin de la carte, il y a une petite horloge.",
+      "en": "In the corner of the card there is a small clock."
+     },
+     {
+      "x": "Nina regarde la petite horloge et pense à sa chambre.",
+      "en": "Nina looks at the small clock and thinks of her room."
+     }
+    ],
+    [
+     {
+      "x": "Après une nuit de pluie, la peinture grise de l'enseigne tombe.",
+      "en": "After a night of rain, the grey paint of the shop sign is coming off."
+     },
+     {
+      "x": "Après MOREL, il y a d'autres lettres : ET R.",
+      "en": "After MOREL there are other letters: ET R."
+     },
+     {
+      "x": "Nina pense à sa petite clé et à l'étiquette avec la lettre R.",
+      "en": "Nina thinks of her small key and the label with the letter R."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "en vidéo",
+     "en": "on a video call"
+    },
+    {
+     "x": "montre",
+     "en": "shows"
+    },
+    {
+     "x": "un vélo",
+     "en": "a bicycle"
+    },
+    {
+     "x": "un coin",
+     "en": "a corner"
+    },
+    {
+     "x": "la peinture",
+     "en": "the paint"
+    },
+    {
+     "x": "tombe",
+     "en": "falls, comes off"
+    },
+    {
+     "x": "la pluie",
+     "en": "the rain"
+    },
+    {
+     "x": "après",
+     "en": "after"
+    },
+    {
+     "x": "d'autres",
+     "en": "other"
+    },
+    {
+     "x": "beaucoup de",
+     "en": "a lot of"
+    },
+    {
+     "x": "penser à",
+     "en": "to think of"
+    },
+    {
+     "x": "dimanche",
+     "en": "Sunday, on Sunday"
+    },
+    {
+     "x": "à quatre heures",
+     "en": "at four o'clock"
+    },
+    {
+     "x": "la nuit",
+     "en": "the night"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is tired?",
+     "options": [
+      "Nina's mother",
+      "Claire",
+      "Nina's father"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Théo have that is new?",
+     "options": [
+      "a green bicycle",
+      "a red bicycle",
+      "a grey dog"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does the second card come from?",
+     "options": [
+      "Nantes",
+      "Angers",
+      "Tours"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the card's small drawing?",
+     "options": [
+      "a small clock",
+      "a bridge",
+      "a river"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Nina notice on the shop sign?",
+     "options": [
+      "A new name",
+      "Letters after MOREL, ET R",
+      "Nothing at all"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nina think of her key at the end?",
+     "options": [
+      "The key is grey",
+      "The key is Théo's",
+      "The key has an R on its label"
+     ],
+     "answer": 2
+    }
+   ],
+   "recap": "The second card, from Angers, has a small clock on it, and the sign says MOREL ET R."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-04-t1",
+   "title": "The customers in my shop",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Ma librairie est petite, mais elle est belle.",
+      "en": "My bookshop is small, but it is beautiful."
+     },
+     {
+      "x": "Mes clients sont gentils.",
+      "en": "My customers are kind."
+     }
+    ],
+    [
+     {
+      "x": "Il y a un vieux monsieur très grand.",
+      "en": "There is a very tall old gentleman."
+     },
+     {
+      "x": "Il regarde les cartes postales, mais il n'achète pas.",
+      "en": "He looks at the postcards, but he does not buy."
+     }
+    ],
+    [
+     {
+      "x": "Il y a une jeune femme anglaise. Elle est assistante.",
+      "en": "There is a young English woman. She is an assistant."
+     },
+     {
+      "x": "Elle est un peu triste, mais très gentille.",
+      "en": "She is a bit sad, but very kind."
+     }
+    ],
+    [
+     {
+      "x": "Il y a aussi un garçon de quinze ans. Il adore son vélo vert.",
+      "en": "There is also a boy of fifteen. He loves his green bicycle."
+     },
+     {
+      "x": "Il a beaucoup de questions.",
+      "en": "He has a lot of questions."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "une librairie",
+     "en": "a bookshop"
+    },
+    {
+     "x": "un client",
+     "en": "a customer"
+    },
+    {
+     "x": "il n'achète pas",
+     "en": "he does not buy"
+    },
+    {
+     "x": "un garçon",
+     "en": "a boy"
+    },
+    {
+     "x": "un vélo",
+     "en": "a bicycle"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who looks at postcards without buying?",
+     "options": [
+      "The young woman",
+      "The old gentleman",
+      "The boy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the young woman like?",
+     "options": [
+      "Sad and unkind",
+      "Happy and tall",
+      "A little sad but very kind"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the boy love?",
+     "options": [
+      "His green bicycle",
+      "His shop",
+      "His old cat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What kind of person is the speaker?",
+     "options": [
+      "A teacher",
+      "A nurse",
+      "A bookshop owner"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "a1-04-t2",
+   "title": "Nina's photo captions",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Mes parents dans leur maison à Leeds.",
+      "en": "My parents in their house in Leeds."
+     },
+     {
+      "x": "Ma sœur Amy, très contente.",
+      "en": "My sister Amy, very happy."
+     },
+     {
+      "x": "Mon frère Tom et son chat gris.",
+      "en": "My brother Tom and his grey cat."
+     }
+    ],
+    [
+     {
+      "x": "Ma grand-mère à vingt ans : jeune et belle !",
+      "en": "My grandmother at twenty: young and beautiful!"
+     },
+     {
+      "x": "Mon grand-père : il est vieux, mais il est très gentil.",
+      "en": "My grandfather: he is old, but he is very kind."
+     }
+    ],
+    [
+     {
+      "x": "Moi et mes amies anglaises.",
+      "en": "Me and my English friends."
+     },
+     {
+      "x": "Mes nouveaux amis : Samia et Théo, très gentils.",
+      "en": "My new friends: Samia and Théo, very kind."
+     },
+     {
+      "x": "Ma chambre est petite, mais elle est jolie.",
+      "en": "My room is small, but it is pretty."
+     },
+     {
+      "x": "Ma nouvelle maison : 12, rue du Cadran.",
+      "en": "My new house: 12, rue du Cadran."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "moi",
+     "en": "me"
+    },
+    {
+     "x": "à vingt ans",
+     "en": "at twenty"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Whose grey cat is in a photo?",
+     "options": [
+      "Tom's",
+      "Amy's",
+      "Samia's"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How old is the grandmother in her photo?",
+     "options": [
+      "Sixty",
+      "Twenty",
+      "Forty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the grandfather like?",
+     "options": [
+      "Old but kind",
+      "Young and unhappy",
+      "Tired and sad"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is Nina's new house?",
+     "options": [
+      "In Leeds",
+      "12, rue du Cadran",
+      "In Angers"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-04-d1",
+   "title": "A or à, et or est, son or sont",
+   "lines": [
+    {
+     "x": "Samia a une sœur à Lyon.",
+     "en": "Samia has a sister in Lyon."
+    },
+    {
+     "x": "Nina est anglaise et Samia est française.",
+     "en": "Nina is English and Samia is French."
+    },
+    {
+     "x": "Ses parents sont à Leeds.",
+     "en": "Her parents are in Leeds."
+    },
+    {
+     "x": "Son frère est grand et gentil.",
+     "en": "Her brother is tall and kind."
+    },
+    {
+     "x": "Ils ont une petite maison.",
+     "en": "They have a small house."
+    },
+    {
+     "x": "On est ensemble dans la cour.",
+     "en": "We are together in the courtyard."
+    },
+    {
+     "x": "Est-ce qu'il est ici ou là ?",
+     "en": "Is he here or there?"
+    },
+    {
+     "x": "Où sont mes clés ?",
+     "en": "Where are my keys?"
+    },
+    {
+     "x": "Elle a une jolie porte verte.",
+     "en": "She has a pretty green door."
+    },
+    {
+     "x": "Mes amies sont gentilles mais fatiguées.",
+     "en": "My friends are kind but tired."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-04-tr1",
+   "title": "Théo and his new bicycle",
+   "intro": "Un vélo is a bicycle.",
+   "lines": [
+    {
+     "en": "Théo is fifteen.",
+     "x": "Théo a quinze ans."
+    },
+    {
+     "en": "His mother, Claire, is very kind.",
+     "x": "Sa mère, Claire, est très gentille."
+    },
+    {
+     "en": "His new bicycle is green.",
+     "x": "Son nouveau vélo est vert.",
+     "alts": [
+      "Son vélo neuf est vert."
+     ]
+    },
+    {
+     "en": "He loves his bicycle.",
+     "x": "Il adore son vélo.",
+     "alts": [
+      "Il aime beaucoup son vélo.",
+      "Il aime son vélo."
+     ]
+    },
+    {
+     "en": "His friends are not very happy: they have old bicycles.",
+     "x": "Ses amis ne sont pas très contents : ils ont de vieux vélos.",
+     "alts": [
+      "Ses amis ne sont pas très heureux : ils ont de vieux vélos.",
+      "Ses amis ne sont pas très contents : ils ont des vieux vélos.",
+      "Ses amis ne sont pas très heureux : ils ont des vieux vélos."
+     ]
+    },
+    {
+     "en": "Nina is his friend and she is English.",
+     "x": "Nina est son amie et elle est anglaise.",
+     "alts": [
+      "Nina est son amie, elle est anglaise."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-04-b1",
+   "title": "My family",
+   "sents": [
+    {
+     "x": "Ma famille est petite.",
+     "en": "My family is small."
+    },
+    {
+     "x": "J'ai un frère et une sœur.",
+     "en": "I have a brother and a sister."
+    },
+    {
+     "x": "Mon frère est grand et il est très gentil.",
+     "en": "My brother is tall and he is very kind."
+    },
+    {
+     "x": "Ma sœur a vingt ans.",
+     "en": "My sister is twenty."
+    },
+    {
+     "x": "Elle est étudiante et elle est jolie.",
+     "en": "She is a student and she is pretty."
+    },
+    {
+     "x": "Mes parents sont professeurs.",
+     "en": "My parents are teachers."
+    },
+    {
+     "x": "Ils sont un peu vieux, mais ils sont heureux.",
+     "en": "They are a little old, but they are happy."
+    },
+    {
+     "x": "Ma grand-mère a un chat gris.",
+     "en": "My grandmother has a grey cat."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-04-sc1",
+   "title": "A photo with a new friend",
+   "brief": "You are looking at a photo with Karim, a new friend. Use tu. He asks who each person is, what they are like and whose the dog is.",
+   "turns": [
+    {
+     "npc": "Qui est la femme sur la photo ?",
+     "npcEn": "Who is the woman in the photo?",
+     "intent": "Say she is your mother.",
+     "accept": [
+      "C'est ma mère.",
+      "La femme sur la photo, c'est ma mère.",
+      "C'est ma mère, elle est professeure."
+     ]
+    },
+    {
+     "npc": "Et le monsieur, c'est ton père ?",
+     "npcEn": "And the man, is that your father?",
+     "intent": "Say yes, it is your father.",
+     "accept": [
+      "Oui, c'est mon père.",
+      "Oui, c'est mon père, il est professeur.",
+      "Oui, c'est lui, c'est mon père."
+     ]
+    },
+    {
+     "npc": "Comment est ta mère ?",
+     "npcEn": "What is your mother like?",
+     "intent": "Say two things about her.",
+     "accept": [
+      "Elle est petite et très gentille.",
+      "Ma mère est jeune et gentille.",
+      "Elle est grande et très gentille.",
+      "Elle est grande et gentille.",
+      "Elle est petite et gentille.",
+      "Elle est jeune et très gentille."
+     ]
+    },
+    {
+     "npc": "C'est ton chien ?",
+     "npcEn": "Is it your dog?",
+     "intent": "Say no, it is your sister's dog.",
+     "accept": [
+      "Non, ce n'est pas mon chien, c'est le chien de ma sœur.",
+      "Non, c'est le chien de ma sœur.",
+      "Non, ce n'est pas mon chien, c'est celui de ma sœur."
+     ],
+     "require": [
+      {
+       "label": "uses de",
+       "type": "contains",
+       "any": [
+        "de ma",
+        "de mon",
+        "de mes"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Il est noir ou blanc, le chien ?",
+     "npcEn": "Is the dog black or white?",
+     "intent": "Say what colour it is.",
+     "accept": [
+      "Il est noir.",
+      "Il est blanc.",
+      "Il est noir et blanc."
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-04-w1",
+   "title": "Someone I love",
+   "prompt": "Describe a person you love: family, looks and character, in seven sentences. Use at least one of mon, ma, mes, son, sa, ses.",
+   "minWords": 45,
+   "maxWords": 110,
+   "plan": [
+    "Who is the person and how are they related to you?",
+    "How old are they?",
+    "What do they look like?",
+    "What are they like?",
+    "Name something that belongs to them, with de."
+   ],
+   "checks": [
+    {
+     "label": "At least seven sentences",
+     "type": "minSentences",
+     "n": 7
+    },
+    {
+     "label": "Uses a possessive",
+     "type": "contains",
+     "any": [
+      "mon ",
+      "ma ",
+      "mes ",
+      "son ",
+      "sa ",
+      "ses "
+     ]
+    },
+    {
+     "label": "Uses an adjective",
+     "type": "regex",
+     "pattern": "gentil|petit|grand|jeune|heureu|joli|beau|bel|vieux|vieil|content|triste",
+     "flags": "i"
+    }
+   ],
+   "model": "J'adore ma sœur, Amy. Elle a vingt-deux ans. Elle est petite, jolie et très gentille. Elle est étudiante à Londres. Elle a un petit chat gris. Mes parents aiment beaucoup leur fille. Elle aime beaucoup les chats. Amy est ma sœur, mais elle est aussi mon amie."
+  },
+  {
+   "id": "a1-04-w2",
+   "title": "Two sisters",
+   "prompt": "Rewrite this paragraph about Théo so that it is about his two sisters, who have an English friend (a woman) and a grey cat. Change everything that has to agree.\n\nThéo est jeune et content. Il est petit, mais très gentil. Son ami est anglais. Il est étudiant. Son chat est gris.",
+   "minWords": 25,
+   "maxWords": 60,
+   "plan": [
+    "Start with Les sœurs de Théo.",
+    "Put the verbs in the plural.",
+    "Make every adjective feminine and plural.",
+    "Change son ami and il est étudiant for a woman."
+   ],
+   "checks": [
+    {
+     "label": "Uses elles sont or elle est",
+     "type": "contains",
+     "any": [
+      "elles sont",
+      "elle est"
+     ]
+    },
+    {
+     "label": "Feminine plural adjective",
+     "type": "contains",
+     "any": [
+      "gentilles",
+      "contentes",
+      "petites",
+      "jeunes"
+     ]
+    },
+    {
+     "label": "At least four sentences",
+     "type": "minSentences",
+     "n": 4
+    }
+   ],
+   "model": "Les sœurs de Théo sont jeunes et contentes. Elles sont petites, mais très gentilles. Leur amie est anglaise. Elle est étudiante. Leur chat est gris."
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "q": "your (tu) sister",
+   "options": [
+    "ta sœur",
+    "ton sœur",
+    "tes sœur"
+   ],
+   "answer": 0,
+   "why": "sœur is feminine, so ta.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Théo has a mother. 'His mother' is",
+   "options": [
+    "son mère",
+    "sa mère",
+    "ses mère"
+   ],
+   "answer": 1,
+   "why": "mère is feminine, so sa.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "des maisons ___ (white)",
+   "options": [
+    "blanc",
+    "blanche",
+    "blanches"
+   ],
+   "answer": 2,
+   "why": "Feminine plural.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Ce ___ mes clés.",
+   "options": [
+    "son",
+    "sont",
+    "ont"
+   ],
+   "answer": 1,
+   "why": "Nous sommes fits: sont.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Samia ___ une amie à Lyon.",
+   "options": [
+    "à",
+    "as",
+    "a"
+   ],
+   "answer": 2,
+   "why": "Nous avons fits: a.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "un ___ immeuble (new)",
+   "options": [
+    "nouvel",
+    "nouveau",
+    "nouvelle"
+   ],
+   "answer": 0,
+   "why": "Masculine before a vowel.",
+   "lesson": "a1-04-l1"
+  },
+  {
+   "kind": "type",
+   "en": "Our parents are here.",
+   "x": "Nos parents sont ici.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Nina's key is on the table.",
+   "x": "La clé de Nina est sur la table.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Make it feminine: Il est heureux et gentil.",
+   "x": "Elle est heureuse et gentille.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Make it plural: La petite fille est jolie.",
+   "x": "Les petites filles sont jolies.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Her photo is very beautiful.",
+   "x": "Sa photo est très belle.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Nina a ___ frère et une sœur. (a)",
+   "x": "un",
+   "why": "frère is masculine: un.",
+   "lesson": "a1-04-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Mes amis ___ gentils. (are)",
+   "x": "sont",
+   "why": "Nous sommes fits.",
+   "lesson": "a1-04-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Théo ___ un chien. (has)",
+   "x": "a",
+   "why": "Nous avons fits.",
+   "lesson": "a1-04-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "La porte est ___. (open)",
+   "x": "ouverte",
+   "why": "A feminine door: ouverte.",
+   "lesson": "a1-04-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Claire et Théo habitent ici avec ___ chat. (their)",
+   "x": "leur",
+   "why": "One cat, so leur without s.",
+   "lesson": "a1-04-l3"
+  },
+  {
+   "kind": "order",
+   "en": "It is a very beautiful old house.",
+   "x": "C'est une très belle vieille maison.",
+   "lesson": "a1-04-l3"
+  },
+  {
+   "kind": "order",
+   "en": "My friends are not tired.",
+   "x": "Mes amis ne sont pas fatigués.",
+   "lesson": "a1-04-l3"
+  }
+ ]
+}

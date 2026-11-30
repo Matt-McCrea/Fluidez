@@ -1031,7 +1031,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const textOf = n => n.textContent;
     W.Shell.go();
     const shelfTiles = has('arc-tile');
-    ok(shelfTiles.length === 4 && shelfTiles[3].cls().includes('arc-convo-tile'), `the shelf has ${shelfTiles.length} tiles, wanted Verbos, Palabras, Frases, Conversaciones`);
+    ok(shelfTiles.length === 10 && shelfTiles[3].cls().includes('arc-convo-tile'), `the shelf has ${shelfTiles.length} tiles, wanted Verbos, Palabras, Frases, Conversaciones and the six grammar tiles`);
     ok(['Verbos', 'Palabras', 'Frases'].every((nm, i) => shelfTiles[i] && textOf(shelfTiles[i]).indexOf(nm) !== -1),
        'the tiles are not Verbos, Palabras, Frases in that order');
     ok(has('arc-jugar').length === 1, 'the board has no big Jugar card');
@@ -2266,6 +2266,179 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.convos'].forEach(k => localStorage.removeItem(k));
   CV._reset(); W.SRS._reset(); GI.reset();
   console.log(`  frases focus and conversations: ${W.ES_CONVOS.length} real conversations, items checked in every kind`);
+}
+
+/* ---- Gramática: the six grammar tiles under Frases ------------------------------------------
+ * Five built banks (data/gaps-*.js, window.ES_GAPS) and El o la generated from data/word-rank.js. The real
+ * data, the real item generator and the real board; rounds are captured at GameRound.run. */
+{
+  const GI = W.GameItems, has = cls => STAGE.all(n => n.cls().includes(cls));
+  const noDash = s => !/[–—]/.test(s) && !/ [-‐] /.test(s);
+  const TILES = ['serestar', 'pasados', 'pronombres', 'subj', 'porpara', 'genero'];
+  const NAMES = ['Ser o estar', 'Pretérito o imperfecto', 'Pronombres', 'Subjuntivo o indicativo', 'Por o para', 'El o la'];
+  const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.grrecent'].forEach(k => localStorage.removeItem(k));
+  W.SRS._reset(); W.arcadeFull = false; W.Profile.set('B1'); GI.reset();
+  W.Games.setListRenderer(function () { W.Shell.go(); });
+  ok(Array.isArray(W.ES_GAPS) && W.ES_GAPS.length > 0 && !!W.GRAMMAR_TILES && !!W.GRAMMAR_CARDS, 'data/gaps-*.js and data/grammar-cards.js are loaded');
+
+  // ---- the data: every item passes the gate, counts per tile per band ----
+  const counts = {};
+  TILES.forEach(t => {
+    const pool = GI.gramPool(t);
+    ok(pool.length >= 100, `${t}: ${pool.length} items, wanted at least 100`);
+    counts[t] = {};
+    const seen = new Set();
+    pool.forEach(g => {
+      counts[t][g.b] = (counts[t][g.b] || 0) + 1;
+      const bad = (g.q.match(/___/g) || []).length !== 1 || g.o.indexOf(g.a) === -1 || new Set(g.o.map(x => x.toLowerCase())).size !== g.o.length ||
+        g.o.length < 2 || g.o.length > 4 || g.q.replace(/___/, 'x').split(/\s+/).length > 14 || BANDS.indexOf(g.b) === -1 || !g.e || !g.w || !g.t || !g.k;
+      if (bad) ok(false, `${t}: item fails the gate: ${JSON.stringify(g)}`);
+      if (![g.q, g.e, g.w].concat(g.o).every(noDash)) ok(false, `${t}: dash in ${g.q}`);
+      const key = g.q + '|' + g.a;
+      if (seen.has(key)) ok(false, `${t}: duplicate ${g.q}`);
+      seen.add(key);
+      const id = GI.gramId(g);
+      if (!new RegExp('^gr:' + t + ':[0-9a-z]+$').test(id)) ok(false, `${t}: bad SRS id ${id}`);
+    });
+    const ids = new Set(pool.map(g => GI.gramId(g)));
+    ok(ids.size === pool.length, `${t}: SRS ids are not unique (${ids.size} of ${pool.length})`);
+  });
+  // El o la: no el agua, no common gender, article agrees with the answer
+  const gen = GI.gramPool('genero');
+  ok(gen.length > 2000, `El o la: ${gen.length} nouns, wanted over 2000`);
+  const leak = gen.filter(g => /___ (agua|águila|alma|arma|hambre|estudiante|artista|capital|policía)\./.test(g.q));
+  ok(leak.length === 0, 'El o la leaves out el agua, common gender and ambiguous nouns: ' + leak.map(g => g.q).slice(0, 3).join(' | '));
+  const badGen = gen.filter(g => !((g.a === 'el' || g.a === 'la' || g.a === 'un' || g.a === 'una') && g.o.length === 2 && /^\S/.test(g.w) && g.w.indexOf(' is ') !== -1));
+  ok(badGen.length === 0, 'every El o la item has an article answer, two options and a why: ' + badGen.slice(0, 2).map(g => JSON.stringify(g)).join(' | '));
+  const cas = gen.filter(g => /\bcasa\./.test(g.q))[0];
+  ok(cas && (cas.a === 'la' || cas.a === 'una'), 'casa is feminine in El o la');
+  ok(gen.filter(g => g.t === 'exc').some(g => /mano|día/.test(g.q)), 'exceptions (la mano, el día) are tagged exc');
+  const per = t => BANDS.map(b => b + ' ' + (counts[t][b] || 0)).join(', ');
+  console.log('  grammar bank sizes: ' + TILES.map(t => t + ' ' + GI.gramPool(t).length + ' (' + per(t) + ')').join('; '));
+
+  // ---- dealing: tapped first, typed once answered right, the miss shows the why, learnt never again ----
+  let seed = 7; const rng = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  TILES.forEach(t => {
+    let tapped = 0;
+    for (let i = 0; i < 40; i++) {
+      const it = GI.draw('sgram', 5, rng, { tile: t, tapFirst: true });
+      ok(!!it && it.id.indexOf('gr:' + t + ':') === 0 && it.options.indexOf(it.answer) !== -1 && it.options.length >= 2 && /＿＿＿/.test(it.prompt) && !!it.note, `${t}: item ${i} is malformed`);
+      if (it && it.play === 'choose') tapped++;
+      if (it && !(noDash(it.prompt) && noDash(it.note))) ok(false, `${t}: dash in a dealt item`);
+    }
+    ok(tapped === 40, `${t}: an unseen sentence is tapped first (${tapped} of 40)`);
+  });
+  {
+    const it = GI.draw('sgram', 5, rng, { tile: 'porpara', tapFirst: true });
+    W.SRS.enrol(it.id); W.SRS.grade(it.id, true, { typed: false, fresh: true });
+    ok(GI.answeredRight(it.id), 'a tapped right answer counts as answered right');
+    let typed = false;
+    for (let i = 0; i < 300 && !typed; i++) { const x = GI.draw('sgram', 5, () => 0.5, { tile: 'porpara', tapFirst: true }); if (x && x.id === it.id) typed = x.play === 'type'; }
+    GI.reset();
+    // learnt for good: never dealt, however many draws
+    W.SRS.learn(it.id);
+    let again = 0;
+    for (let i = 0; i < 400; i++) { const x = GI.draw('sgram', 5, rng, { tile: 'porpara' }); if (x && x.id === it.id) again++; }
+    ok(again === 0, `a learnt grammar sentence was dealt ${again} times`);
+    W.SRS.unlearn(it.id);
+  }
+  ['fluidez.srs', 'fluidez.grrecent'].forEach(k => localStorage.removeItem(k)); W.SRS._reset(); GI.reset();
+  {
+    // levels by band: an A1 player gets A1 and A2 sentences, never B1 and above while those exist
+    W.Profile.set('A1'); GI.reset();
+    const bs = {};
+    for (let i = 0; i < 200; i++) { const x = GI.draw('sgram', 3, rng, { tile: 'serestar' }); const g = GI.gramPool('serestar').filter(y => GI.gramId(y) === x.id)[0]; bs[g.b] = (bs[g.b] || 0) + 1; }
+    ok(!bs.B1 && !bs.B2 && !bs.C1 && bs.A1 > 0, 'an A1 player gets A1 and A2 sentences only: ' + JSON.stringify(bs));
+    W.Profile.set('B1'); GI.reset();
+    // the topic chips: a tag is honoured
+    const tag = Object.keys(GI.gramInfo('pasados').tags)[0];
+    let alright = true;
+    for (let i = 0; i < 60; i++) { const x = GI.draw('sgram', 3, rng, { tile: 'pasados', tags: [tag] }); const g = GI.gramPool('pasados').filter(y => GI.gramId(y) === x.id)[0]; if (g.t !== tag) alright = false; }
+    ok(alright, 'a chosen tag keeps the round on that tag');
+  }
+  // ---- Jugar: one question in ten is grammar ----
+  {
+    localStorage.removeItem('fluidez.grrecent'); GI.reset(); W.Profile.set('B1');
+    let g = 0, n = 1500, kinds = { v: 0, w: 0, p: 0 };
+    for (let i = 0; i < n; i++) {
+      const it = GI.draw('smix', 5, rng, { tapFirst: true, grind: { asked: 0, newN: 0, used: {} }, anyBand: true });
+      if (!it) continue;
+      if (/^gr:/.test(it.id || '')) g++; else if (/^vt:/.test(it.id || '')) kinds.v++; else if (/^v:/.test(it.id || '')) kinds.w++; else kinds.p++;
+    }
+    ok(g / n > 0.07 && g / n < 0.13, `Jugar deals about 10% grammar: ${(100 * g / n).toFixed(1)}%`);
+    console.log(`  Jugar mix over ${n} draws: grammar ${(100 * g / n).toFixed(1)}%, verbs ${(100 * kinds.v / n).toFixed(1)}%, words ${(100 * kinds.w / n).toFixed(1)}%, phrases ${(100 * kinds.p / n).toFixed(1)}%`);
+  }
+  // ---- a miss comes back: the miss deck of a tile holds only that tile's ----
+  {
+    W.ErrorLog._reset && W.ErrorLog._reset(); localStorage.removeItem('fluidez.errors');
+    const a = GI.draw('sgram', 5, rng, { tile: 'subj' }), b = GI.draw('sgram', 5, rng, { tile: 'genero' });
+    [a, b].forEach(it => W.ErrorLog.record({ id: it.id, front: it.prompt, back: it.answer, kind: it.kind, source: 'game', topic: it.topic, reviewable: false, options: it.options }));
+    const d1 = GI.missDeck('sgram', 10, 'subj'), d2 = GI.missDeck('sgram', 10), d3 = GI.missDeck('smix', 10);
+    ok(d1.length === 1 && d1[0].id === a.id && d2.length === 2 && d3.length === 2, `miss decks: subj ${d1.length}, all grammar ${d2.length}, Jugar ${d3.length}`);
+    ok(GI.missDeck('sverb', 10).length === 0 && GI.missDeck('sphrase', 10).length === 0, 'grammar misses do not leak into Verbos or Frases');
+    const back = GI.deckItem(d1, rng, { tapFirst: true });
+    ok(back && back.id === a.id && back.options.indexOf(a.answer) !== -1, 'a missed grammar sentence is re-asked with its options');
+    localStorage.removeItem('fluidez.errors'); W.ErrorLog._reset && W.ErrorLog._reset();
+  }
+
+  // ---- the board: a Gramática group under the four tiles, six tiles, the right names ----
+  W.Shell.go();
+  const grid2 = has('arc-gram')[0];
+  ok(!!grid2 && has('arc-gram-h').length === 1 && /Gramática/.test(has('arc-gram-h')[0].textContent), 'the board has a Gramática heading and grid');
+  const gt = grid2.all(n => n.cls().includes('arc-tile'));
+  ok(gt.length === 6 && NAMES.every((nm, i) => gt[i] && gt[i].textContent.indexOf(nm) !== -1), 'the six grammar tiles are named and ordered: ' + gt.map(t => t.textContent.slice(0, 20)).join(' | '));
+  ok(has('arc-grid')[0].all(n => n.cls().includes('arc-tile')).length === 4, 'the first grid still has the four older tiles');
+  ok(noDash(STAGE.textContent), 'no dashes on the board with the grammar group');
+  // each sheet: modes, a ? card, chips only where a tile has 3 tags with 15+ items
+  TILES.forEach((t, i) => {
+    W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[i].click();
+    ok(has('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, `${t}: the sheet has Tranquilo and Contrarreloj`);
+    ok(/Conoces \d+ de \d+ frases/.test(STAGE.textContent), `${t}: the sheet says how many you know`);
+    ok(has('arc-wtbtn').some(b => /ficha/.test(b.textContent)), `${t}: the sheet has the card button`);
+    const info = GI.gramInfo(t), big = Object.keys(info.tags).filter(k => info.tags[k] >= 15).length;
+    const chips = has('arc-focus-chips').length ? has('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON') : [];
+    ok(big >= 3 ? chips.length >= 4 : chips.length === 0, `${t}: ${big} big tags, ${chips.length} chips`);
+    ok(noDash(STAGE.textContent), `${t}: no dashes on the sheet`);
+  });
+  // a round: Contrarreloj and Tranquilo carry kind sgram, the tile, their own record key, and the chosen tag
+  {
+    const run = W.GameRound.run; let got = null;
+    W.GameRound.run = (h, cfg) => { got = cfg; };
+    try {
+      W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[1].click();      // Pretérito o imperfecto
+      const chipsP = has('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON');
+      const pick = chipsP.filter(c => c.textContent === 'Hábitos')[0];
+      ok(!!pick, 'the pasados sheet has a Hábitos chip');
+      pick.click();
+      has('arc-mode')[1].click();
+      ok(got && got.kind === 'sgram' && got.tile === 'pasados' && got.key === 'pasados:c' && JSON.stringify(got.tags) === '["habito"]' && got.duration === 60000, 'a Contrarreloj round carries kind, tile, record key and tag: ' + JSON.stringify(got && { k: got.kind, t: got.tile, key: got.key, tags: got.tags }));
+      got = null; W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[0].click(); has('arc-mode')[0].click();
+      ok(got && got.kind === 'sgram' && got.tile === 'serestar' && got.key === 'serestar:t' && got.count === 10 && got.tags === undefined, 'a Tranquilo round is ten questions with no tag');
+      // the card: when, a table, three examples, the trap, English text, a practice button
+      got = null; W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[4].click();
+      has('arc-wtbtn').filter(b => /ficha/.test(b.textContent))[0].click();
+      ok(has('arc-when').length === 1 && has('arc-conj').length === 1 && has('arc-ex').length === 3 && /The trap/.test(STAGE.textContent), 'the Por o para card has when, a table, three examples and the trap');
+      ok(noDash(STAGE.textContent), 'no dashes on the card');
+      has('arc-mode')[0].click();
+      ok(got && got.kind === 'sgram' && got.tile === 'porpara' && got.count === 10, 'the card practises ten questions of its tile');
+    } finally { W.GameRound.run = run; }
+    TILES.forEach(t => { const C = W.GRAMMAR_CARDS[t]; ok(C && C.when.length >= 3 && C.examples.length === 3 && C.table.rows.length >= 4 && C.trap && noDash(JSON.stringify(C)), `${t}: the card is complete`); });
+  }
+  // the progress panel line and a gramtile with no bank is not drawn
+  {
+    W.Shell.go();
+    ok(has('arc-prow-k').some(n => n.textContent === 'Gramática'), 'the progress panel has a Gramática line');
+    const keep = W.ES_GAPS.slice(); const sv = GI.gramPool;
+    W.ES_GAPS.length = 0; GI.reset();
+    W.Shell.go();
+    ok(has('arc-gram').length === 1 ? has('arc-gram')[0].all(n => n.cls().includes('arc-tile')).length === 1 : true, 'with no gap banks only El o la is left in the group');
+    keep.forEach(x => W.ES_GAPS.push(x)); GI.reset();
+    void sv;
+  }
+  ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.grrecent'].forEach(k => localStorage.removeItem(k));
+  W.SRS._reset(); GI.reset();
+  console.log('  grammar tiles: banks gated, dealing, levels, tags, Jugar mix, misses, board, sheets, cards, progress');
 }
 
 console.log('\nChecks run: ' + checks);

@@ -653,3 +653,9 @@ a.arc-mode { text-decoration:none; }
 .arc-tcard { background:var(--bg); border:1px solid var(--border); border-radius:var(--radius, 14px); padding:20px 12px 30px; margin:12px auto 24px; max-width:min(560px, calc(100% - 16px)); box-sizing:border-box; }
 .arc-tcard { border-width:2px; border-color:#1d1d1b; }
 .arc-tcard .arc-conj td b { color:#8a4b00; }
+
+/* ---- Gramática: six tiles under Frases, their own grid so the chiva colours run again from red ----- */
+.arc-gram-h { margin:22px 0 8px; }
+.arc-gram { margin-bottom:6px; }
+.arc-gram .arc-rule { font-size:.82rem; }
+.arc-tcard .arc-conj td.arc-conj-p { color:var(--text); font-size:.86rem; font-weight:700; }

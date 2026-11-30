@@ -1,0 +1,2564 @@
+{
+ "id": "a1-07",
+ "band": "A1",
+ "n": 7,
+ "title": "Food and what you like",
+ "goal": "Say what you like, order in a café and ask the price.",
+ "canDo": [
+  "say what you like, love and prefer",
+  "order and answer an offer",
+  "ask the price and pay",
+  "talk about more than one thing"
+ ],
+ "lessons": [
+  {
+   "id": "a1-07-l1",
+   "title": "Liking: is maith liom",
+   "canDo": "say what you like, love, prefer and hate, and say whose something is",
+   "intro": "You will be able to say what you like, what you love and what you prefer, and to ask other people. Irish has no verb for liking. It says that a thing is good with you: \"Is maith liom tae\", word for word is good with me tea. The small word \"liom\" means with me, and it changes for each person. The same word \"le\", with, also tells you who owns a thing.",
+   "words": [
+    {
+     "x": "Is maith liom",
+     "en": "I like"
+    },
+    {
+     "x": "Ní maith liom",
+     "en": "I do not like"
+    },
+    {
+     "x": "An maith leat?",
+     "en": "do you like?"
+    },
+    {
+     "x": "Is breá liom",
+     "en": "I love (a thing)"
+    },
+    {
+     "x": "Is fearr liom",
+     "en": "I prefer"
+    },
+    {
+     "x": "Is fuath liom",
+     "en": "I hate"
+    },
+    {
+     "x": "liom",
+     "en": "with me"
+    },
+    {
+     "x": "leat",
+     "en": "with you"
+    },
+    {
+     "x": "leis",
+     "en": "with him"
+    },
+    {
+     "x": "léi",
+     "en": "with her"
+    },
+    {
+     "x": "linn",
+     "en": "with us"
+    },
+    {
+     "x": "leo",
+     "en": "with them"
+    },
+    {
+     "x": "Cé leis é?",
+     "en": "whose is it?"
+    },
+    {
+     "x": "Is liomsa é",
+     "en": "it is mine"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Good with me"
+    },
+    {
+     "t": "p",
+     "html": "Start with <i>is</i>, then the feeling word, then <i>liom</i>, and the thing comes last. Change the feeling word and you have four useful sentences."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "Word for word",
+      "English"
+     ],
+     "rows": [
+      [
+       "Is maith liom tae.",
+       "is good with me tea",
+       "I like tea."
+      ],
+      [
+       "Is breá liom ceol.",
+       "is lovely with me music",
+       "I love music."
+      ],
+      [
+       "Is fearr liom caife.",
+       "is better with me coffee",
+       "I prefer coffee."
+      ],
+      [
+       "Is fuath liom bainne.",
+       "is hatred with me milk",
+       "I hate milk."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With each person"
+    },
+    {
+     "t": "table",
+     "head": [
+      "le + person",
+      "Meaning",
+      "Example"
+     ],
+     "rows": [
+      [
+       "liom",
+       "with me",
+       "Is maith liom ceol. (I like music.)"
+      ],
+      [
+       "leat",
+       "with you",
+       "An maith leat ceol? (Do you like music?)"
+      ],
+      [
+       "leis",
+       "with him",
+       "Is maith leis ceol. (He likes music.)"
+      ],
+      [
+       "léi",
+       "with her",
+       "Is maith léi ceol. (She likes music.)"
+      ],
+      [
+       "linn",
+       "with us",
+       "Is maith linn ceol. (We like music.)"
+      ],
+      [
+       "libh",
+       "with you (several)",
+       "An maith libh ceol? (Do you all like music?)"
+      ],
+      [
+       "leo",
+       "with them",
+       "Is maith leo ceol. (They like music.)"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With a name, use <i>le</i> and the name. <i>Le</i> changes no consonant: <i>le Nóra, le Seán, le Máire</i>. In front of a vowel it adds h: <i>le hEoin, le hÁine</i>."
+    },
+    {
+     "t": "h",
+     "text": "Asking and answering"
+    },
+    {
+     "t": "p",
+     "html": "Put <i>an</i> in place of <i>is</i> to ask, and <i>ní</i> to say no. The answer repeats the feeling word: <i>An maith leat tae? Is maith.</i> or <i>Ní maith.</i> To ask what somebody likes, say <i>Cad is maith leat?</i>, and for a choice use <i>nó</i> (or): <i>An fearr leat tae nó caife?</i> The answer uses <i>ná</i> (than): <i>Is fearr liom tae ná caife.</i>"
+    },
+    {
+     "t": "h",
+     "text": "Whose is it?"
+    },
+    {
+     "t": "p",
+     "html": "<i>Cé leis an leabhar seo?</i> means whose is this book? <i>Cé leis</i> is a fixed question, so the thing after it keeps its ordinary form, with no urú: <i>Cé leis an carr seo?</i> Answer with <i>is</i> and <i>le</i>. For stress on the person, <i>liom</i> becomes <i>liomsa</i> and <i>leat</i> becomes <i>leatsa</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Cé leis an leabhar seo?",
+       "en": "Whose is this book?"
+      },
+      {
+       "x": "Is liomsa é.",
+       "en": "It is mine."
+      },
+      {
+       "x": "Is le Nóra é.",
+       "en": "It is Nóra's."
+      },
+      {
+       "x": "An leatsa an carr seo? Is liom.",
+       "en": "Is this car yours? Yes."
+      },
+      {
+       "x": "Is breá le hEoin an fharraige.",
+       "en": "Eoin loves the sea."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "The trap: there is no <i>tá</i> here and no <i>mé</i>. <i>Is maith mé tae</i> and <i>Tá maith liom tae</i> are both wrong, and nobody answers <i>An maith leat?</i> with <i>Tá</i>."
+    }
+   ],
+   "rules": [
+    "Is maith + le + person + thing: Is maith liom tae.",
+    "le before a vowel adds h: le hEoin, le hÁine.",
+    "An maith leat? Is maith. / Ní maith.",
+    "nó = or, ná = than: Is fearr liom tae ná caife.",
+    "Cé leis é? Is liomsa é. Is le Nóra é."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I like music.",
+       "options": [
+        "Tá maith liom ceol.",
+        "Is maith liom ceol.",
+        "Is maith mé ceol."
+       ],
+       "why": "Liking is said with is and le: is good with me music.",
+       "answer": 1
+      },
+      {
+       "q": "Eoin likes tea.",
+       "options": [
+        "Is maith le Eoin tae.",
+        "Is maith ag Eoin tae.",
+        "Is maith le hEoin tae."
+       ],
+       "why": "After le a name that starts with a vowel takes h.",
+       "answer": 2
+      },
+      {
+       "q": "She loves the sea.",
+       "options": [
+        "Is breá léi an fharraige.",
+        "Is breá linn an fharraige.",
+        "Is breá leo an fharraige."
+       ],
+       "why": "With her is léi.",
+       "answer": 0
+      },
+      {
+       "q": "A friend asks: An maith leat caife? You do like it.",
+       "options": [
+        "Tá mé.",
+        "Is maith.",
+        "Is ea."
+       ],
+       "why": "The answer repeats the feeling word of the question.",
+       "answer": 1
+      },
+      {
+       "q": "I prefer tea to coffee.",
+       "options": [
+        "Is fearr liom tae ná caife.",
+        "Is fearr liom caife ná tae.",
+        "Is fearr liom tae nó caife."
+       ],
+       "why": "The thing you prefer comes first and ná is than; nó is or.",
+       "answer": 0
+      },
+      {
+       "q": "We like Irish.",
+       "options": [
+        "Is maith libh Gaeilge.",
+        "Is maith leo Gaeilge.",
+        "Is maith linn Gaeilge."
+       ],
+       "why": "With us is linn.",
+       "answer": 2
+      },
+      {
+       "q": "Whose is this book?",
+       "options": [
+        "Cé leis an leabhar seo?",
+        "Cé hé an leabhar seo?",
+        "Cad é an leabhar seo?"
+       ],
+       "why": "Who with is the question about an owner: cé leis.",
+       "answer": 0
+      },
+      {
+       "q": "It is Nóra's.",
+       "options": [
+        "Is í Nóra é.",
+        "Is le Nóra é.",
+        "Is as Nóra é."
+       ],
+       "why": "The owner comes after le.",
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Is maith ___ ceol.",
+       "x": "leis",
+       "en": "He likes music.",
+       "why": "With him is leis."
+      },
+      {
+       "q": "Is breá ___ an trá.",
+       "x": "leo",
+       "en": "They love the beach.",
+       "why": "With them is leo."
+      },
+      {
+       "q": "An maith ___ Gaeilge, a Nina?",
+       "x": "leat",
+       "en": "Do you like Irish, Nina?",
+       "why": "Nina is one person, so with you is leat."
+      },
+      {
+       "q": "___ maith liom caife.",
+       "x": "Ní",
+       "en": "I do not like coffee.",
+       "why": "Ní takes the place of is when you say no."
+      },
+      {
+       "q": "Is fearr liom tae ___ caife.",
+       "x": "ná",
+       "en": "I prefer tea to coffee.",
+       "why": "Than after fearr is ná."
+      },
+      {
+       "q": "An maith leat tae ___ caife?",
+       "x": "nó",
+       "en": "Do you like tea or coffee?",
+       "why": "Or is nó."
+      },
+      {
+       "q": "Is maith le ___ an trá.",
+       "x": "hÁine",
+       "en": "Áine likes the beach.",
+       "why": "Le puts h in front of a vowel."
+      },
+      {
+       "q": "Cé ___ an fón seo?",
+       "x": "leis",
+       "en": "Whose is this phone?",
+       "why": "Whose is cé leis, who with."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I like tea.",
+       "x": "Is maith liom tae.",
+       "alts": [
+        "Is maith liom an tae."
+       ],
+       "why": "Is maith, then liom, then the thing."
+      },
+      {
+       "en": "Do you like music?",
+       "x": "An maith leat ceol?",
+       "alts": [
+        "An maith libh ceol?"
+       ],
+       "why": "An takes the place of is in a question."
+      },
+      {
+       "en": "She prefers coffee.",
+       "x": "Is fearr léi caife.",
+       "why": "Prefer is fearr, with her is léi."
+      },
+      {
+       "en": "I hate milk.",
+       "x": "Is fuath liom bainne.",
+       "alts": [
+        "Is gráin liom bainne."
+       ],
+       "why": "Hate is fuath with le."
+      },
+      {
+       "en": "We love the sea.",
+       "x": "Is breá linn an fharraige.",
+       "alts": [
+        "Is aoibhinn linn an fharraige."
+       ],
+       "why": "Is breá is for a thing you love."
+      },
+      {
+       "en": "Nóra likes the beach.",
+       "x": "Is maith le Nóra an trá.",
+       "why": "With a name use le and nothing changes on n."
+      },
+      {
+       "en": "It is mine.",
+       "x": "Is liomsa é.",
+       "alts": [
+        "Is liom é."
+       ],
+       "why": "Liomsa puts the stress on me."
+      },
+      {
+       "en": "They do not like coffee.",
+       "x": "Ní maith leo caife.",
+       "why": "Ní in place of is, and leo for with them."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I prefer tea to coffee.",
+       "x": "Is fearr liom tae ná caife.",
+       "why": "What you prefer comes before ná."
+      },
+      {
+       "en": "Do you like the beach, Nina?",
+       "x": "An maith leat an trá, a Nina?",
+       "alts": [
+        "A Nina, an maith leat an trá?"
+       ],
+       "why": "The thing comes after leat."
+      },
+      {
+       "en": "Whose is this key?",
+       "x": "Cé leis an eochair seo?",
+       "why": "Cé leis, then the thing."
+      },
+      {
+       "en": "Seán does not like cats.",
+       "x": "Ní maith le Seán cait.",
+       "why": "Ní maith, then le and the name, then the thing."
+      },
+      {
+       "en": "This book is Eoin's.",
+       "x": "Is le hEoin an leabhar seo.",
+       "why": "Is, then the owner with le, then the thing."
+      },
+      {
+       "en": "He loves music and the sea.",
+       "x": "Is breá leis ceol agus an fharraige.",
+       "alts": [
+        "Is breá leis an fharraige agus ceol."
+       ],
+       "why": "The things he loves come last."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-07-l2",
+   "title": "In the café",
+   "canDo": "order food and drink, answer an offer and ask the price",
+   "intro": "You will be able to order in a café, accept or refuse politely, ask what a thing costs and pay. The main phrase is \"Ba mhaith liom\", I would like. It is the polite form of \"Is maith liom\": \"is\" turns into \"ba\", and \"maith\" becomes \"mhaith\", which starts with a v or w sound. Prices sit on the thing in Irish, so you ask how much is on it.",
+   "words": [
+    {
+     "x": "Ba mhaith liom",
+     "en": "I would like"
+    },
+    {
+     "x": "Ar mhaith leat?",
+     "en": "would you like?"
+    },
+    {
+     "x": "arán (m)",
+     "en": "bread"
+    },
+    {
+     "x": "im (m)",
+     "en": "butter"
+    },
+    {
+     "x": "cáis (f)",
+     "en": "cheese"
+    },
+    {
+     "x": "bainne (m)",
+     "en": "milk"
+    },
+    {
+     "x": "cáca (m)",
+     "en": "cake"
+    },
+    {
+     "x": "anraith (m)",
+     "en": "soup"
+    },
+    {
+     "x": "ceapaire (m)",
+     "en": "sandwich"
+    },
+    {
+     "x": "píosa cáca",
+     "en": "a piece of cake"
+    },
+    {
+     "x": "gloine uisce",
+     "en": "a glass of water"
+    },
+    {
+     "x": "Cé mhéad atá air?",
+     "en": "how much is it?"
+    },
+    {
+     "x": "Seo duit",
+     "en": "here you are"
+    },
+    {
+     "x": "An bille, le do thoil",
+     "en": "the bill, please"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "I would like"
+    },
+    {
+     "t": "p",
+     "html": "<i>Is maith liom</i> says what you like in general. <i>Ba mhaith liom</i> says what you would like now. The question is <i>Ar mhaith leat?</i>, and the waiter asks <i>Cad ba mhaith leat?</i> (what would you like?)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ba mhaith liom cupán tae, le do thoil.",
+       "I would like a cup of tea, please."
+      ],
+      [
+       "Níor mhaith liom cáca.",
+       "I would not like cake."
+      ],
+      [
+       "Ar mhaith leat anraith?",
+       "Would you like soup?"
+      ],
+      [
+       "Ba mhaith, go raibh maith agat.",
+       "Yes, thank you."
+      ],
+      [
+       "Níor mhaith, go raibh maith agat.",
+       "No, thank you."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Again the answer repeats the verb: <i>Ba mhaith</i> for yes and <i>Níor mhaith</i> for no."
+    },
+    {
+     "t": "h",
+     "text": "The food"
+    },
+    {
+     "t": "p",
+     "html": "Learn each food with <i>an</i>, the. A masculine word that starts with a vowel takes t-, and the one feminine word here, <i>cáis</i>, takes séimhiú, the added h."
+    },
+    {
+     "t": "table",
+     "head": [
+      "With an",
+      "English",
+      "With an and ar"
+     ],
+     "rows": [
+      [
+       "an t-arán",
+       "the bread",
+       "ar an arán"
+      ],
+      [
+       "an t-im",
+       "the butter",
+       "ar an im"
+      ],
+      [
+       "an cháis",
+       "the cheese",
+       "ar an gcáis"
+      ],
+      [
+       "an bainne",
+       "the milk",
+       "ar an mbainne"
+      ],
+      [
+       "an cáca",
+       "the cake",
+       "ar an gcáca"
+      ],
+      [
+       "an t-anraith",
+       "the soup",
+       "ar an anraith"
+      ],
+      [
+       "an ceapaire",
+       "the sandwich",
+       "ar an gceapaire"
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Three chunks are learned whole: <i>cupán tae</i> (a cup of tea), <i>gloine uisce</i> (a glass of water), <i>píosa cáca</i> (a piece of cake). There is no word for of. <i>Cupán caife</i> and <i>gloine bainne</i> work the same way."
+    },
+    {
+     "t": "h",
+     "text": "The price"
+    },
+    {
+     "t": "p",
+     "html": "<i>Cé mhéad atá air?</i> is how much is on it? Put a thing after <i>ar an</i>: <i>Cé mhéad atá ar an gcáca?</i> The answer can be the price alone, <i>trí euro</i>, or <i>Tá trí euro air</i>. Hand something over with <i>Seo duit</i>. <i>Tabhair dom</i> means give me, so add <i>le do thoil</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Cad ba mhaith leat?",
+       "en": "What would you like?"
+      },
+      {
+       "x": "Ba mhaith liom ceapaire agus gloine uisce.",
+       "en": "I would like a sandwich and a glass of water."
+      },
+      {
+       "x": "Cé mhéad atá ar an gceapaire?",
+       "en": "How much is the sandwich?"
+      },
+      {
+       "x": "Cúig euro. Seo duit.",
+       "en": "Five euro. Here you are."
+      },
+      {
+       "x": "Tabhair dom an bille, le do thoil.",
+       "en": "Give me the bill, please."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "The trap: <i>Is mhaith liom</i> mixes the two forms. It is <i>Is maith</i> or <i>Ba mhaith</i>. And do not answer <i>Ar mhaith leat?</i> with <i>Is ea</i>: say <i>Ba mhaith</i>."
+    }
+   ],
+   "rules": [
+    "Is maith liom = I like. Ba mhaith liom = I would like.",
+    "Ar mhaith leat? Ba mhaith. / Níor mhaith.",
+    "The price sits on the thing: Cé mhéad atá ar an gcáca?",
+    "ar an + urú: ar an mbainne, ar an gcáis; a vowel stays: ar an arán.",
+    "No word for of: cupán tae, gloine uisce, píosa cáca."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "What do you say?",
+     "items": [
+      {
+       "q": "You want soup in a café.",
+       "options": [
+        "Is mhaith liom anraith.",
+        "Is maith mé anraith.",
+        "Ba mhaith liom anraith."
+       ],
+       "why": "What you would like now is Ba mhaith liom.",
+       "answer": 2
+      },
+      {
+       "q": "Ar mhaith leat cupán tae? You would.",
+       "options": [
+        "Is maith, go raibh maith agat.",
+        "Is ea, go raibh maith agat.",
+        "Ba mhaith, go raibh maith agat."
+       ],
+       "why": "Answer Ar mhaith with Ba mhaith.",
+       "answer": 2
+      },
+      {
+       "q": "Ar mhaith leat cáca? You would not.",
+       "options": [
+        "Níor mhaith, go raibh maith agat.",
+        "Ní maith, go raibh maith agat.",
+        "Ní hea, go raibh maith agat."
+       ],
+       "why": "The no of Ba mhaith is Níor mhaith.",
+       "answer": 0
+      },
+      {
+       "q": "How much is the cake?",
+       "options": [
+        "Cé mhéad atá ag an gcáca?",
+        "Cé mhéad atá ar an gcáca?",
+        "Cé mhéad atá leis an gcáca?"
+       ],
+       "why": "The price is on the thing: ar.",
+       "answer": 1
+      },
+      {
+       "q": "You put the money on the table for Seán.",
+       "options": [
+        "Seo duit.",
+        "Seo mise.",
+        "Is liomsa."
+       ],
+       "why": "Seo duit is said when you hand something over.",
+       "answer": 0
+      },
+      {
+       "q": "How much is the milk?",
+       "options": [
+        "Cé mhéad atá ag an mbainne?",
+        "Cé mhéad atá ar an mbainne?",
+        "Cé mhéad atá ar an bainne?"
+       ],
+       "why": "The price is on the thing, ar, and after ar an b becomes mb.",
+       "answer": 1
+      },
+      {
+       "q": "A waiter asks what you want.",
+       "options": [
+        "Cad is ainm duit?",
+        "Cé leis an bille?",
+        "Cad ba mhaith leat?"
+       ],
+       "why": "Cad ba mhaith leat? is what would you like?",
+       "answer": 2
+      },
+      {
+       "q": "a glass of water",
+       "options": [
+        "gloine an t-uisce",
+        "gloine uisce",
+        "gloine le huisce"
+       ],
+       "why": "Two nouns side by side, with nothing for of.",
+       "answer": 1
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Ba ___ liom cupán tae.",
+       "x": "mhaith",
+       "en": "I would like a cup of tea.",
+       "why": "After ba, maith takes séimhiú."
+      },
+      {
+       "q": "Ar mhaith ___ píosa cáca, a Róisín?",
+       "x": "leat",
+       "en": "Would you like a piece of cake, Róisín?",
+       "why": "With you, one person, is leat."
+      },
+      {
+       "q": "___ mhaith liom anraith, go raibh maith agat.",
+       "x": "Níor",
+       "en": "I would not like soup, thank you.",
+       "why": "The no of ba is níor."
+      },
+      {
+       "q": "Cé mhéad atá ar an ___? (ceapaire)",
+       "x": "gceapaire",
+       "en": "How much is the sandwich?",
+       "why": "After ar an, c takes urú: gc.",
+       "alts": [
+        "cheapaire"
+       ]
+      },
+      {
+       "q": "Cé mhéad atá ar an ___? (arán)",
+       "x": "arán",
+       "en": "How much is the bread?",
+       "why": "A vowel does not change after ar an."
+      },
+      {
+       "q": "An ___, le do thoil.",
+       "x": "bille",
+       "en": "The bill, please.",
+       "why": "The bill is an bille."
+      },
+      {
+       "q": "Tá an ___ ar an mbord. (cáis)",
+       "x": "cháis",
+       "en": "The cheese is on the table.",
+       "why": "Cáis is feminine, so it takes séimhiú after an."
+      },
+      {
+       "q": "Tá an ___ ar an mbord. (arán)",
+       "x": "t-arán",
+       "en": "The bread is on the table.",
+       "why": "Arán is masculine and starts with a vowel, so t- comes in front."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I would like a glass of water, please.",
+       "x": "Ba mhaith liom gloine uisce, le do thoil.",
+       "alts": [
+        "Ba mhaith liom gloine uisce le do thoil.",
+        "Le do thoil, ba mhaith liom gloine uisce."
+       ],
+       "why": "Ba mhaith liom, then the chunk."
+      },
+      {
+       "en": "Would you like cheese?",
+       "x": "Ar mhaith leat cáis?",
+       "alts": [
+        "Ar mhaith libh cáis?"
+       ],
+       "why": "Ar mhaith asks would like."
+      },
+      {
+       "en": "What would you like?",
+       "x": "Cad ba mhaith leat?",
+       "alts": [
+        "Cad ba mhaith libh?",
+        "Céard ba mhaith leat?",
+        "Céard ba mhaith libh?"
+       ],
+       "why": "Cad, then ba mhaith leat."
+      },
+      {
+       "en": "How much is the soup?",
+       "x": "Cé mhéad atá ar an anraith?",
+       "alts": [
+        "Cá mhéad atá ar an anraith?"
+       ],
+       "why": "The price is on the thing and a vowel does not change."
+      },
+      {
+       "en": "The bill, please.",
+       "x": "An bille, le do thoil.",
+       "alts": [
+        "An bille le do thoil.",
+        "Le do thoil, an bille."
+       ],
+       "why": "Le do thoil is please."
+      },
+      {
+       "en": "Here you are.",
+       "x": "Seo duit.",
+       "alts": [
+        "Seo daoibh."
+       ],
+       "why": "This is for handing something over."
+      },
+      {
+       "en": "We would like bread and butter.",
+       "x": "Ba mhaith linn arán agus im.",
+       "why": "With us is linn."
+      },
+      {
+       "en": "She would like a piece of cake.",
+       "x": "Ba mhaith léi píosa cáca.",
+       "why": "With her is léi."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I would like a cup of coffee, please.",
+       "x": "Ba mhaith liom cupán caife, le do thoil.",
+       "alts": [
+        "Le do thoil, ba mhaith liom cupán caife."
+       ],
+       "why": "Ba mhaith liom comes first."
+      },
+      {
+       "en": "How much is the sandwich?",
+       "x": "Cé mhéad atá ar an gceapaire?",
+       "why": "How much is on the sandwich."
+      },
+      {
+       "en": "Would you like milk or water?",
+       "x": "Ar mhaith leat bainne nó uisce?",
+       "alts": [
+        "Ar mhaith leat uisce nó bainne?"
+       ],
+       "why": "Nó is or."
+      },
+      {
+       "en": "Eoin would like soup and bread.",
+       "x": "Ba mhaith le hEoin anraith agus arán.",
+       "alts": [
+        "Ba mhaith le hEoin arán agus anraith."
+       ],
+       "why": "Le and the name come before the food."
+      },
+      {
+       "en": "The cake is three euro.",
+       "x": "Tá trí euro ar an gcáca.",
+       "why": "Three euro is on the cake."
+      },
+      {
+       "en": "They would not like cheese.",
+       "x": "Níor mhaith leo cáis.",
+       "why": "Níor mhaith, then leo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-07-l3",
+   "title": "More than one",
+   "canDo": "talk about more than one thing and say the with a plural",
+   "intro": "You will be able to talk about books, boxes, eggs and people, not only one of each. English mostly adds s. Irish has several endings, so the plural is learned together with the word, like the gender. The good news is that \"the\" in the plural is always \"na\", for masculine and feminine words, and it changes very little: it only adds h in front of a vowel.",
+   "words": [
+    {
+     "x": "na",
+     "en": "the (plural)"
+    },
+    {
+     "x": "leabhair",
+     "en": "books"
+    },
+    {
+     "x": "cupáin",
+     "en": "cups"
+    },
+    {
+     "x": "boscaí",
+     "en": "boxes"
+    },
+    {
+     "x": "prátaí",
+     "en": "potatoes"
+    },
+    {
+     "x": "úlla",
+     "en": "apples"
+    },
+    {
+     "x": "na húlla",
+     "en": "the apples"
+    },
+    {
+     "x": "uibheacha",
+     "en": "eggs"
+    },
+    {
+     "x": "bróga",
+     "en": "shoes"
+    },
+    {
+     "x": "bláthanna",
+     "en": "flowers"
+    },
+    {
+     "x": "daoine",
+     "en": "people"
+    },
+    {
+     "x": "tithe",
+     "en": "houses"
+    },
+    {
+     "x": "mná",
+     "en": "women"
+    },
+    {
+     "x": "Cad iad seo?",
+     "en": "what are these?"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The common endings"
+    },
+    {
+     "t": "p",
+     "html": "Most plurals fall into four groups. Say each pair aloud. In the first group only the end of the word changes: an i comes before the last consonant and makes it slender, the kind that stands beside e or i."
+    },
+    {
+     "t": "table",
+     "head": [
+      "One",
+      "More than one",
+      "What happens"
+     ],
+     "rows": [
+      [
+       "leabhar, cupán, bád",
+       "leabhair, cupáin, báid",
+       "the end turns slender"
+      ],
+      [
+       "bosca, siopa, páiste, práta",
+       "boscaí, siopaí, páistí, prátaí",
+       "the last vowel gives way to í"
+      ],
+      [
+       "cailín, oifig",
+       "cailíní, oifigí",
+       "add í"
+      ],
+      [
+       "bróg, fuinneog, úll",
+       "bróga, fuinneoga, úlla",
+       "add a"
+      ],
+      [
+       "bláth, sráid",
+       "bláthanna, sráideanna",
+       "add anna or eanna"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The odd ones"
+    },
+    {
+     "t": "table",
+     "head": [
+      "One",
+      "More than one",
+      "English"
+     ],
+     "rows": [
+      [
+       "teach",
+       "tithe",
+       "houses"
+      ],
+      [
+       "duine",
+       "daoine",
+       "people"
+      ],
+      [
+       "bean",
+       "mná",
+       "women"
+      ],
+      [
+       "ubh",
+       "uibheacha",
+       "eggs"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The: na"
+    },
+    {
+     "t": "p",
+     "html": "<i>An</i> is for one, <i>na</i> is for more than one. After <i>na</i> a consonant never changes, even when <i>an</i> changed it: <i>an bhróg</i> but <i>na bróga</i>, <i>an tsráid</i> but <i>na sráideanna</i>. A vowel takes h: <i>na húlla, na hoifigí, na huibheacha</i>. After a preposition it is the same: <i>ar na boscaí, leis na páistí</i>."
+    },
+    {
+     "t": "p",
+     "html": "<i>In the</i> with a plural is <i>sna</i>: <i>sna boscaí</i>. To ask what things are, use <i>iad</i>, them: <i>Cad iad seo? Is úlla iad.</i>"
+    },
+    {
+     "t": "h",
+     "text": "After a number"
+    },
+    {
+     "t": "p",
+     "html": "Numbers and <i>cé mhéad</i> still take the singular: <i>trí úll</i>, three apples, and <i>Cé mhéad leabhar?</i>, how many books?"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Is maith liom na bláthanna seo.",
+       "en": "I like these flowers."
+      },
+      {
+       "x": "Tá na húlla ar an mbord.",
+       "en": "The apples are on the table."
+      },
+      {
+       "x": "Cad iad seo? Is prátaí iad.",
+       "en": "What are these? They are potatoes."
+      },
+      {
+       "x": "Tá na mná ag caint leis na páistí.",
+       "en": "The women are talking to the children."
+      },
+      {
+       "x": "Cé mhéad atá ar na huibheacha? Trí euro.",
+       "en": "How much are the eggs? Three euro."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "The trap: no séimhiú after <i>na</i> and no <i>an</i> with a plural. Say <i>na bróga</i>, not <i>na bhróga</i>, and <i>na húlla</i>, not <i>an úlla</i>. After a number say <i>trí úll</i>, not <i>trí úlla</i>."
+    }
+   ],
+   "rules": [
+    "na = the for more than one; consonants do not change after it.",
+    "na adds h to a vowel: na húlla, na hoifigí.",
+    "Learn each plural with its word: leabhar, leabhair; bróg, bróga.",
+    "Numbers and cé mhéad take the singular: trí úll.",
+    "Cad iad seo? Is úlla iad."
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "One and more than one",
+     "help": "Match each word with its plural.",
+     "items": [
+      {
+       "x": "leabhar",
+       "en": "leabhair"
+      },
+      {
+       "x": "bosca",
+       "en": "boscaí"
+      },
+      {
+       "x": "bláth",
+       "en": "bláthanna"
+      },
+      {
+       "x": "teach",
+       "en": "tithe"
+      },
+      {
+       "x": "duine",
+       "en": "daoine"
+      },
+      {
+       "x": "bean",
+       "en": "mná"
+      },
+      {
+       "x": "úll",
+       "en": "úlla"
+      },
+      {
+       "x": "ubh",
+       "en": "uibheacha"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "the apples",
+       "options": [
+        "na húlla",
+        "na úlla",
+        "an úlla"
+       ],
+       "why": "Na puts h in front of a vowel.",
+       "answer": 0
+      },
+      {
+       "q": "the shoes",
+       "options": [
+        "na bhróga",
+        "an bróga",
+        "na bróga"
+       ],
+       "why": "A consonant does not change after na.",
+       "answer": 2
+      },
+      {
+       "q": "three apples",
+       "options": [
+        "trí úll",
+        "trí úlla",
+        "trí húlla"
+       ],
+       "why": "After a number the noun stays singular.",
+       "answer": 0
+      },
+      {
+       "q": "What are these?",
+       "options": [
+        "Cad é seo?",
+        "Cá bhfuil siad?",
+        "Cad iad seo?"
+       ],
+       "why": "More than one thing is iad.",
+       "answer": 2
+      },
+      {
+       "q": "the streets",
+       "options": [
+        "na tsráideanna",
+        "na sráideanna",
+        "na shráideanna"
+       ],
+       "why": "The t of an tsráid goes away after na.",
+       "answer": 1
+      },
+      {
+       "q": "in the boxes",
+       "options": [
+        "sa boscaí",
+        "sa bhosca",
+        "sna boscaí"
+       ],
+       "why": "In the, with a plural, is sna.",
+       "answer": 2
+      },
+      {
+       "q": "They are eggs.",
+       "options": [
+        "Is uibheacha siad.",
+        "Is uibheacha iad.",
+        "Tá siad uibheacha."
+       ],
+       "why": "What things are takes is, and then iad.",
+       "answer": 1
+      },
+      {
+       "q": "How many books?",
+       "options": [
+        "Cé mhéad leabhar?",
+        "Cé mhéad leabhair?",
+        "Cé mhéad na leabhair?"
+       ],
+       "why": "Cé mhéad takes the singular.",
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Write the plural",
+     "items": [
+      {
+       "q": "Tá na ___ sa leabharlann. (leabhar)",
+       "x": "leabhair",
+       "en": "The books are in the library.",
+       "why": "The end of leabhar turns slender."
+      },
+      {
+       "q": "Is maith liom na ___ seo. (bróg)",
+       "x": "bróga",
+       "en": "I like these shoes.",
+       "why": "Bróg adds a."
+      },
+      {
+       "q": "Tá na ___ ar an mbord. (cupán)",
+       "x": "cupáin",
+       "en": "The cups are on the table.",
+       "why": "The end of cupán turns slender."
+      },
+      {
+       "q": "Is breá léi ___. (bláth)",
+       "x": "bláthanna",
+       "en": "She loves flowers.",
+       "why": "Bláth adds anna."
+      },
+      {
+       "q": "Cé mhéad atá ar na ___? (ubh)",
+       "x": "huibheacha",
+       "en": "How much are the eggs?",
+       "why": "The plural is uibheacha, and na adds h."
+      },
+      {
+       "q": "Tá na ___ ag caint. (bean)",
+       "x": "mná",
+       "en": "The women are talking.",
+       "why": "Bean has an odd plural: mná."
+      },
+      {
+       "q": "Is maith leis na ___ an trá. (páiste)",
+       "x": "páistí",
+       "en": "The children like the beach.",
+       "why": "The last vowel of páiste gives way to í."
+      },
+      {
+       "q": "Tá na ___ in aice leis an bhfarraige. (teach)",
+       "x": "tithe",
+       "en": "The houses are beside the sea.",
+       "why": "Teach has an odd plural: tithe."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I like apples.",
+       "x": "Is maith liom úlla.",
+       "why": "The plural of úll is úlla."
+      },
+      {
+       "en": "What are these?",
+       "x": "Cad iad seo?",
+       "alts": [
+        "Céard iad seo?",
+        "Cad iad sin?",
+        "Céard iad sin?"
+       ],
+       "why": "Use iad for more than one."
+      },
+      {
+       "en": "They are potatoes.",
+       "x": "Is prátaí iad.",
+       "why": "Is, then the noun, then iad."
+      },
+      {
+       "en": "The apples are on the table.",
+       "x": "Tá na húlla ar an mbord.",
+       "alts": [
+        "Tá na húlla ar an bhord."
+       ],
+       "why": "Na adds h to a vowel."
+      },
+      {
+       "en": "The people are at the bank.",
+       "x": "Tá na daoine ag an mbanc.",
+       "alts": [
+        "Tá na daoine ag an bhanc."
+       ],
+       "why": "The plural of duine is daoine."
+      },
+      {
+       "en": "I would like two eggs, please.",
+       "x": "Ba mhaith liom dhá ubh, le do thoil.",
+       "alts": [
+        "Ba mhaith liom dhá ubh le do thoil.",
+        "Le do thoil, ba mhaith liom dhá ubh."
+       ],
+       "why": "After a number the noun stays singular, and a vowel does not change."
+      },
+      {
+       "en": "The boxes are in the office.",
+       "x": "Tá na boscaí san oifig.",
+       "why": "Nothing changes after na on a consonant."
+      },
+      {
+       "en": "He does not like cats.",
+       "x": "Ní maith leis cait.",
+       "why": "The plural of cat is cait."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-07-s1",
+   "title": "Cáca úll",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Tá Nina, Eoin agus Róisín sa chaife.",
+      "en": "Nina, Eoin and Róisín are in the café."
+     },
+     {
+      "x": "Tá siad ag an mbord in aice leis an bhfuinneog.",
+      "en": "They are at the table beside the window."
+     }
+    ],
+    [
+     {
+      "x": "Dia daoibh!",
+      "en": "Hello!",
+      "s": "Seán"
+     },
+     {
+      "x": "Cad ba mhaith libh?",
+      "en": "What would you like?",
+      "s": "Seán"
+     },
+     {
+      "x": "Ba mhaith liom ceapaire agus cupán caife, le do thoil.",
+      "en": "I would like a sandwich and a cup of coffee, please.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ba mhaith liom píosa cáca úll.",
+      "en": "I would like a piece of apple cake.",
+      "s": "Róisín"
+     },
+     {
+      "x": "Is breá liom cáca úll!",
+      "en": "I love apple cake!",
+      "s": "Róisín"
+     },
+     {
+      "x": "Is fearr liom arán agus cáis.",
+      "en": "I prefer bread and cheese.",
+      "s": "Nina"
+     },
+     {
+      "x": "Cupán tae freisin, le do thoil.",
+      "en": "A cup of tea too, please.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Seo duit, a Róisín.",
+      "en": "Here you are, Róisín.",
+      "s": "Seán"
+     },
+     {
+      "x": "Sin é an píosa deireanach.",
+      "en": "That is the last piece.",
+      "s": "Seán"
+     },
+     {
+      "x": "Tá custaiméir nua agam, agus is breá leis cáca úll.",
+      "en": "I have a new customer, and he loves apple cake.",
+      "s": "Seán"
+     },
+     {
+      "x": "Cé hé?",
+      "en": "Who is he?",
+      "s": "Nina"
+     },
+     {
+      "x": "Níl a fhios agam.",
+      "en": "I do not know.",
+      "s": "Seán"
+     },
+     {
+      "x": "Tá sé sean agus ciúin.",
+      "en": "He is old and quiet.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ag ceathrú chun a sé, tá sé anseo.",
+      "en": "At a quarter to six, he is here.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ag a sé a chlog, tá an doras dúnta agus níl sé anseo.",
+      "en": "At six o'clock, the door is closed and he is not here.",
+      "s": "Seán"
+     },
+     {
+      "x": "An maith leis caint?",
+      "en": "Does he like talk?",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ní maith.",
+      "en": "No.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ach tá an t-airgead ceart aige i gcónaí.",
+      "en": "But he always has the exact money.",
+      "s": "Seán"
+     }
+    ],
+    [
+     {
+      "x": "Dé hAoine, tá leabhar eile sa bhosca.",
+      "en": "On Friday, another book is in the box."
+     },
+     {
+      "x": "Is leabhar do pháistí é.",
+      "en": "It is a book for children."
+     },
+     {
+      "x": "Tá ainm ar an gcéad leathanach: Nóra.",
+      "en": "There is a name on the first page: Nóra."
+     },
+     {
+      "x": "Tá cárta ann freisin.",
+      "en": "There is a card in it too."
+     },
+     {
+      "x": "\"Is breá liom cáca úll.\"",
+      "en": "\"I love apple cake.\""
+     },
+     {
+      "x": "\"Is breá le mo dheirfiúr cáca úll freisin.\"",
+      "en": "\"My sister loves apple cake too.\""
+     }
+    ],
+    [
+     {
+      "x": "San oíche, tá Nina agus Nóra sa bhaile.",
+      "en": "At night, Nina and Nóra are at home."
+     },
+     {
+      "x": "A Nóra, cé leis an leabhar seo?",
+      "en": "Nóra, whose is this book?",
+      "s": "Nina"
+     },
+     {
+      "x": "Is liomsa é.",
+      "en": "It is mine.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Níl Nóra crosta, ach tá sí ciúin.",
+      "en": "Nóra is not cross, but she is quiet."
+     },
+     {
+      "x": "Agus an cárta?",
+      "en": "And the card?",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní inniu, a Nina.",
+      "en": "Not today, Nina.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Ar mhaith leat cupán tae?",
+      "en": "Would you like a cup of tea?",
+      "s": "Nina"
+     },
+     {
+      "x": "Ba mhaith, go raibh maith agat.",
+      "en": "Yes, thank you.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Agus ba mhaith liom píosa cáca úll, le do thoil.",
+      "en": "And I would like a piece of apple cake, please.",
+      "s": "Nóra"
+     }
+    ],
+    [
+     {
+      "x": "Cáca úll!",
+      "en": "Apple cake!"
+     },
+     {
+      "x": "Tá Nina ag féachaint ar an gcárta.",
+      "en": "Nina is looking at the card."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "cáca úll",
+     "en": "apple cake"
+    },
+    {
+     "x": "an píosa deireanach",
+     "en": "the last piece"
+    },
+    {
+     "x": "custaiméir nua",
+     "en": "a new customer"
+    },
+    {
+     "x": "dúnta",
+     "en": "closed"
+    },
+    {
+     "x": "caint",
+     "en": "talk, talking"
+    },
+    {
+     "x": "an t-airgead ceart",
+     "en": "the exact money"
+    },
+    {
+     "x": "i gcónaí",
+     "en": "always"
+    },
+    {
+     "x": "eile",
+     "en": "other, another"
+    },
+    {
+     "x": "do pháistí",
+     "en": "for children"
+    },
+    {
+     "x": "ar an gcéad leathanach",
+     "en": "on the first page"
+    },
+    {
+     "x": "ann",
+     "en": "in it"
+    },
+    {
+     "x": "crosta",
+     "en": "cross"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Nina have?",
+     "options": [
+      "soup and a sandwich",
+      "bread and cheese",
+      "tea and apple cake"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Seán know about the new customer?",
+     "options": [
+      "what he likes",
+      "what his name is",
+      "where he lives"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When is the customer in the café?",
+     "options": [
+      "when the door opens",
+      "in the middle of the day",
+      "shortly before it closes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whose name is in the book?",
+     "options": [
+      "Róisín's",
+      "Nina's",
+      "Nóra's"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: who else loves apple cake, says the card?",
+     "accept": [
+      "his sister",
+      "my sister",
+      "the sister",
+      "the writer's sister",
+      "sister"
+     ]
+    },
+    {
+     "q": "Why does Nina look at the card at the end?",
+     "options": [
+      "Nóra has just asked for the cake on the card",
+      "Nóra has just told her who wrote the card",
+      "Nóra is angry because of the words on it"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-07-t1",
+   "title": "An biachlár",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Fáilte!",
+      "en": "Welcome!"
+     },
+     {
+      "x": "Seo é an biachlár.",
+      "en": "This is the menu."
+     },
+     {
+      "x": "Cupán tae: dhá euro.",
+      "en": "A cup of tea: two euro."
+     },
+     {
+      "x": "Cupán caife: trí euro.",
+      "en": "A cup of coffee: three euro."
+     },
+     {
+      "x": "Gloine bainne: dhá euro.",
+      "en": "A glass of milk: two euro."
+     },
+     {
+      "x": "Anraith agus arán: cúig euro.",
+      "en": "Soup and bread: five euro."
+     },
+     {
+      "x": "Ceapaire: sé euro.",
+      "en": "A sandwich: six euro."
+     },
+     {
+      "x": "Píosa cáca: ceithre euro.",
+      "en": "A piece of cake: four euro."
+     }
+    ],
+    [
+     {
+      "x": "Is maith liom an t-anraith anseo.",
+      "en": "I like the soup here.",
+      "s": "Máire"
+     },
+     {
+      "x": "Ní maith liom an caife, ach is breá liom an tae.",
+      "en": "I do not like the coffee, but I love the tea.",
+      "s": "Máire"
+     }
+    ],
+    [
+     {
+      "x": "Is breá liom na ceapairí.",
+      "en": "I love the sandwiches.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Tá siad mór, agus tá cáis agus im sna ceapairí.",
+      "en": "They are big, and there is cheese and butter in the sandwiches.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Is fearr le Róisín an cáca.",
+      "en": "Róisín prefers the cake.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
+      "x": "Is fuath liom cáis, agus mar sin ní maith liom na ceapairí.",
+      "en": "I hate cheese, and so I do not like the sandwiches.",
+      "s": "Áine"
+     },
+     {
+      "x": "Cé mhéad atá ar an gcáca?",
+      "en": "How much is the cake?",
+      "s": "Áine"
+     },
+     {
+      "x": "Ceithre euro!",
+      "en": "Four euro!",
+      "s": "Áine"
+     },
+     {
+      "x": "Tá sé daor, ach is cuma liom.",
+      "en": "It is expensive, but I do not mind.",
+      "s": "Áine"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "biachlár",
+     "en": "menu"
+    },
+    {
+     "x": "mar sin",
+     "en": "so"
+    },
+    {
+     "x": "daor",
+     "en": "expensive"
+    },
+    {
+     "x": "is cuma liom",
+     "en": "I do not mind"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which two things on the menu are the cheapest?",
+     "options": [
+      "coffee and cake",
+      "tea and milk",
+      "tea and coffee"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Máire not like?",
+     "options": [
+      "the soup",
+      "the tea",
+      "the coffee"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Áine not eat the sandwiches?",
+     "options": [
+      "because of the cheese",
+      "because of the price",
+      "because of the size"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Áine think of the price of the cake?",
+     "options": [
+      "it is low, and she is happy",
+      "it is high, but she does not mind",
+      "it is too high for her"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-07-t2",
+   "title": "Nóta ó Róisín",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Tá fiche páiste i mo rang.",
+      "en": "There are twenty children in my class."
+     },
+     {
+      "x": "Cad is maith leo?",
+      "en": "What do they like?"
+     },
+     {
+      "x": "Seo é mo nóta.",
+      "en": "This is my note."
+     }
+    ],
+    [
+     {
+      "x": "Is breá le ceathrar páistí cáca.",
+      "en": "Four children love cake."
+     },
+     {
+      "x": "Is fuath leo prátaí.",
+      "en": "They hate potatoes."
+     },
+     {
+      "x": "Is maith le triúr páistí uibheacha, ach is fearr le beirt pháistí úlla.",
+      "en": "Three children like eggs, but two children prefer apples."
+     },
+     {
+      "x": "An maith leo bainne?",
+      "en": "Do they like milk?"
+     },
+     {
+      "x": "Ní maith!",
+      "en": "No!"
+     },
+     {
+      "x": "Is fearr leo uisce.",
+      "en": "They prefer water."
+     },
+     {
+      "x": "Is maith leis na cailíní arán agus cáis.",
+      "en": "The girls like bread and cheese."
+     },
+     {
+      "x": "Is fearr leis na buachaillí arán agus im.",
+      "en": "The boys prefer bread and butter."
+     }
+    ],
+    [
+     {
+      "x": "Is maith leis an múinteoir na húlla, ach is fearr leis caife!",
+      "en": "The teacher likes the apples, but he prefers coffee!"
+     },
+     {
+      "x": "Agus mise?",
+      "en": "And me?"
+     },
+     {
+      "x": "Ní maith liom uibheacha.",
+      "en": "I do not like eggs."
+     },
+     {
+      "x": "Is breá liom cáca, agus is maith liom na bláthanna sa pháirc.",
+      "en": "I love cake, and I like the flowers in the park."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ó Róisín",
+     "en": "from Róisín"
+    },
+    {
+     "x": "rang",
+     "en": "class"
+    },
+    {
+     "x": "nóta",
+     "en": "note"
+    },
+    {
+     "x": "buachaillí",
+     "en": "boys"
+    },
+    {
+     "x": "mise",
+     "en": "me, I"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many children love cake?",
+     "options": [
+      "four",
+      "three",
+      "two"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do the girls have with their bread?",
+     "options": [
+      "butter",
+      "eggs",
+      "cheese"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What do the children who hate milk drink?",
+     "options": [
+      "coffee",
+      "water",
+      "tea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In English: what does the teacher prefer?",
+     "accept": [
+      "coffee"
+     ]
+    },
+    {
+     "q": "What does Róisín not like?",
+     "options": [
+      "eggs",
+      "flowers",
+      "potatoes"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-07-d1",
+   "title": "Orders, prices and what people like",
+   "lines": [
+    {
+     "x": "Ba mhaith liom cupán tae, le do thoil.",
+     "en": "I would like a cup of tea, please."
+    },
+    {
+     "x": "Cé mhéad atá ar an gcáca?",
+     "en": "How much is the cake?"
+    },
+    {
+     "x": "Tá ceithre euro ar an gceapaire.",
+     "en": "The sandwich is four euro."
+    },
+    {
+     "x": "Is maith le hEoin anraith.",
+     "en": "Eoin likes soup."
+    },
+    {
+     "x": "Is fearr le Nóra bainne.",
+     "en": "Nóra prefers milk."
+    },
+    {
+     "x": "Ní maith le Seán uibheacha.",
+     "en": "Seán does not like eggs."
+    },
+    {
+     "x": "Is breá le hÁine na bláthanna.",
+     "en": "Áine loves the flowers."
+    },
+    {
+     "x": "Tá na húlla ar an mbord.",
+     "en": "The apples are on the table."
+    },
+    {
+     "x": "Cé leis na bróga seo?",
+     "en": "Whose are these shoes?"
+    },
+    {
+     "x": "An bille, le do thoil.",
+     "en": "The bill, please."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-07-tr1",
+   "title": "A family in the café",
+   "intro": "A mother is ordering for her family.",
+   "lines": [
+    {
+     "en": "We would like a table beside the window, please.",
+     "x": "Ba mhaith linn bord in aice leis an bhfuinneog, le do thoil.",
+     "alts": [
+      "Ba mhaith linn bord in aice leis an bhfuinneog le do thoil.",
+      "Ba mhaith linn bord in aice leis an fhuinneog le do thoil.",
+      "Ba mhaith linn bord in aice leis an fhuinneog, le do thoil.",
+      "Le do thoil, ba mhaith linn bord in aice leis an bhfuinneog.",
+      "Le do thoil, ba mhaith linn bord in aice leis an fhuinneog."
+     ]
+    },
+    {
+     "en": "My son loves soup, but he hates potatoes.",
+     "x": "Is breá le mo mhac anraith, ach is fuath leis prátaí.",
+     "alts": [
+      "Is aoibhinn le mo mhac anraith, ach is fuath leis prátaí."
+     ]
+    },
+    {
+     "en": "My daughter prefers bread and cheese.",
+     "x": "Is fearr le m'iníon arán agus cáis."
+    },
+    {
+     "en": "I would like a piece of cake and a cup of coffee.",
+     "x": "Ba mhaith liom píosa cáca agus cupán caife.",
+     "alts": [
+      "Ba mhaith liom cupán caife agus píosa cáca."
+     ]
+    },
+    {
+     "en": "Would you like milk, Róisín, or a glass of water?",
+     "x": "Ar mhaith leat bainne, a Róisín, nó gloine uisce?",
+     "alts": [
+      "A Róisín, ar mhaith leat bainne nó gloine uisce?",
+      "Ar mhaith leat bainne nó gloine uisce, a Róisín?"
+     ]
+    },
+    {
+     "en": "How much is the cake?",
+     "x": "Cé mhéad atá ar an gcáca?",
+     "alts": [
+      "Cá mhéad atá ar an cháca?",
+      "Cá mhéad atá ar an gcáca?",
+      "Cé mhéad atá ar an cháca?"
+     ]
+    },
+    {
+     "en": "Here you are, and thank you.",
+     "x": "Seo duit, agus go raibh maith agat.",
+     "alts": [
+      "Seo duit, agus go raibh míle maith agat.",
+      "Seo daoibh, agus go raibh maith agaibh.",
+      "Seo daoibh, agus go raibh míle maith agaibh."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-07-b1",
+   "title": "The quiet customer",
+   "sents": [
+    {
+     "x": "Tá custaiméir nua sa chaife.",
+     "en": "There is a new customer in the café."
+    },
+    {
+     "x": "Tá sé ag an mbord in aice leis an doras.",
+     "en": "He is at the table beside the door."
+    },
+    {
+     "x": "Tá sé sean agus ciúin, agus ní maith leis caint.",
+     "en": "He is old and quiet, and he does not like talk."
+    },
+    {
+     "x": "Ba mhaith leis cupán tae agus píosa cáca.",
+     "en": "He would like a cup of tea and a piece of cake."
+    },
+    {
+     "x": "Cé mhéad atá air?",
+     "en": "How much is it?"
+    },
+    {
+     "x": "Sé euro.",
+     "en": "Six euro."
+    },
+    {
+     "x": "Tá an t-airgead ar an mbord.",
+     "en": "The money is on the table."
+    },
+    {
+     "x": "Cé hé?",
+     "en": "Who is he?"
+    },
+    {
+     "x": "Níl a fhios ag Seán.",
+     "en": "Seán does not know."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-07-sc1",
+   "title": "At the counter",
+   "brief": "You are in Seán's café. Be polite. You want a drink and something to eat, you do not want soup, and you need to know the price before you pay.",
+   "turns": [
+    {
+     "npc": "Dia duit! Cad ba mhaith leat?",
+     "npcEn": "Hello! What would you like?",
+     "intent": "Greet Seán and say you would like a cup of tea or coffee, please.",
+     "accept": [
+      "Dia is Muire duit. Ba mhaith liom cupán tae, le do thoil.",
+      "Ba mhaith liom cupán caife, le do thoil.",
+      "Dia is Muire duit. Cupán tae, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Say what you would like to drink (cupán tae or cupán caife)",
+       "type": "contains",
+       "any": [
+        "cupán tae",
+        "cupán caife"
+       ]
+      },
+      {
+       "label": "Say please",
+       "type": "contains",
+       "any": [
+        "le do thoil"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Agus ar mhaith leat anraith? Tá sé go breá inniu.",
+     "npcEn": "And would you like soup? It is fine today.",
+     "intent": "Say no politely and thank him.",
+     "accept": [
+      "Níor mhaith, go raibh maith agat.",
+      "Níor mhaith liom anraith, go raibh maith agat.",
+      "Níor mhaith, go raibh míle maith agat."
+     ],
+     "require": [
+      {
+       "label": "Refuse with Níor mhaith",
+       "type": "contains",
+       "any": [
+        "níor mhaith"
+       ]
+      },
+      {
+       "label": "Thank him",
+       "type": "regex",
+       "pattern": "go raibh (míle )?maith agat"
+      }
+     ]
+    },
+    {
+     "npc": "Tá ceapairí agus cáca agam. Cad is fearr leat?",
+     "npcEn": "I have sandwiches and cake. Which do you prefer?",
+     "intent": "Say which you prefer, or ask for a piece of cake or a sandwich.",
+     "accept": [
+      "Is fearr liom cáca. Píosa cáca, le do thoil.",
+      "Is fearr liom na ceapairí.",
+      "Ba mhaith liom píosa cáca, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Say Is fearr liom or Ba mhaith liom",
+       "type": "contains",
+       "any": [
+        "is fearr liom",
+        "ba mhaith liom"
+       ]
+      },
+      {
+       "label": "Name the cake or the sandwich",
+       "type": "regex",
+       "pattern": "cáca|g?ch?eapair"
+      }
+     ]
+    },
+    {
+     "npc": "Seo duit. Ar mhaith leat bainne freisin?",
+     "npcEn": "Here you are. Would you like milk too?",
+     "intent": "Say yes or no to the milk and ask how much it is.",
+     "accept": [
+      "Níor mhaith, go raibh maith agat. Cé mhéad atá air?",
+      "Ba mhaith, go raibh maith agat. Cé mhéad atá air?",
+      "Ba mhaith. Cé mhéad atá air, le do thoil?"
+     ],
+     "require": [
+      {
+       "label": "Answer Ba mhaith or Níor mhaith",
+       "type": "contains",
+       "any": [
+        "ba mhaith",
+        "níor mhaith"
+       ]
+      },
+      {
+       "label": "Ask the price with mhéad",
+       "type": "regex",
+       "pattern": "mhéad|mhéid"
+      }
+     ]
+    },
+    {
+     "npc": "Sé euro, le do thoil.",
+     "npcEn": "Six euro, please.",
+     "intent": "Hand over the money, thank him and say goodbye.",
+     "accept": [
+      "Seo duit. Go raibh maith agat. Slán!",
+      "Seo duit, go raibh maith agat. Slán.",
+      "Seo duit. Go raibh maith agat agus slán."
+     ],
+     "require": [
+      {
+       "label": "Hand it over: Seo duit",
+       "type": "contains",
+       "any": [
+        "seo duit"
+       ]
+      },
+      {
+       "label": "Say goodbye",
+       "type": "regex",
+       "pattern": "slán"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-07-w1",
+   "title": "What we like",
+   "prompt": "Write what you and two other people like, love and hate to eat or drink. Use names for the other two, and say what one of you prefers.",
+   "minWords": 30,
+   "maxWords": 80,
+   "plan": [
+    "What you like and do not like",
+    "What the second person loves and hates",
+    "What the third person prefers"
+   ],
+   "checks": [
+    {
+     "label": "At least 30 words",
+     "type": "minWords",
+     "n": 30
+    },
+    {
+     "label": "At least 5 sentences",
+     "type": "minSentences",
+     "n": 5
+    },
+    {
+     "label": "Say what you like with liom",
+     "type": "contains",
+     "any": [
+      "is maith liom",
+      "is breá liom"
+     ]
+    },
+    {
+     "label": "Say what someone hates or does not like",
+     "type": "regex",
+     "pattern": "(is fuath|ní maith) l"
+    },
+    {
+     "label": "Say what someone prefers",
+     "type": "contains",
+     "any": [
+      "is fearr"
+     ]
+    },
+    {
+     "label": "Use le with a name",
+     "type": "regex",
+     "pattern": "\\ble h?[A-ZÁÉÍÓÚ]",
+     "flags": "u"
+    }
+   ],
+   "model": "Is maith liom arán agus cáis, ach ní maith liom uibheacha. Is breá le Nóra tae. Is fuath léi caife. Is maith le hEoin anraith, ach is fearr leis ceapaire mór. Is breá liom cáca freisin. Cad is maith leat?"
+  },
+  {
+   "id": "a1-07-w2",
+   "title": "In a café",
+   "prompt": "Write a short conversation in a café: the waiter asks, you order food and a drink, you refuse one thing, you ask the price and pay.",
+   "minWords": 30,
+   "maxWords": 90,
+   "plan": [
+    "Greeting and question",
+    "Order",
+    "An offer and a no",
+    "The price"
+   ],
+   "checks": [
+    {
+     "label": "At least 30 words",
+     "type": "minWords",
+     "n": 30
+    },
+    {
+     "label": "Order with Ba mhaith liom",
+     "type": "contains",
+     "any": [
+      "ba mhaith liom"
+     ]
+    },
+    {
+     "label": "Refuse with Níor mhaith",
+     "type": "contains",
+     "any": [
+      "níor mhaith"
+     ]
+    },
+    {
+     "label": "Ask the price",
+     "type": "regex",
+     "pattern": "mhéad atá"
+    },
+    {
+     "label": "Give the price in euro",
+     "type": "contains",
+     "any": [
+      "euro"
+     ]
+    },
+    {
+     "label": "Ask at least one question",
+     "type": "regex",
+     "pattern": "\\?"
+    }
+   ],
+   "model": "Dia duit! Cad ba mhaith leat? Ba mhaith liom cupán tae agus ceapaire, le do thoil. Ar mhaith leat cáca freisin? Níor mhaith, go raibh maith agat. Cé mhéad atá air? Tá sé euro air. Seo duit. Go raibh maith agat. Slán!"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "q": "He likes cheese.",
+   "options": [
+    "Is maith léi cáis.",
+    "Tá maith aige cáis.",
+    "Is maith leis cáis."
+   ],
+   "why": "With him is leis.",
+   "answer": 2,
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "An maith leat uibheacha? You do not.",
+   "options": [
+    "Níor mhaith.",
+    "Ní maith.",
+    "Níl."
+   ],
+   "why": "The question has maith after an, so the no is Ní maith.",
+   "answer": 1,
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Ar mhaith leat bainne? You would.",
+   "options": [
+    "Is maith.",
+    "Is ea.",
+    "Ba mhaith."
+   ],
+   "why": "Ar mhaith is answered with Ba mhaith.",
+   "answer": 2,
+   "lesson": "a1-07-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "How much is the cheese?",
+   "options": [
+    "Cé mhéad atá ar an gcáis?",
+    "Cé mhéad atá ar an cáis?",
+    "Cé mhéad atá leis an gcáis?"
+   ],
+   "why": "The price is on the thing, with urú after ar an.",
+   "answer": 0,
+   "lesson": "a1-07-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "the eggs",
+   "options": [
+    "na uibheacha",
+    "na huibheacha",
+    "an uibheacha"
+   ],
+   "why": "Na puts h in front of a vowel.",
+   "answer": 1,
+   "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "four cups",
+   "options": [
+    "ceithre chupáin",
+    "ceithre chupán",
+    "ceithre cupáin"
+   ],
+   "why": "Numbers take the singular, and 2 to 6 bring séimhiú.",
+   "answer": 1,
+   "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Is maith le ___ an t-anraith. (Eoin)",
+   "x": "hEoin",
+   "en": "Eoin likes the soup.",
+   "why": "Le adds h to a vowel.",
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Is fearr linn caife ___ tae.",
+   "x": "ná",
+   "en": "We prefer coffee to tea.",
+   "why": "Than after fearr is ná.",
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Cé ___ na bróga seo?",
+   "x": "leis",
+   "en": "Whose are these shoes?",
+   "why": "Whose is cé leis.",
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Cé mhéad atá ar an ___? (ceapaire)",
+   "x": "gceapaire",
+   "en": "How much is the sandwich?",
+   "why": "After ar an, c becomes gc.",
+   "lesson": "a1-07-l2",
+   "alts": [
+    "cheapaire"
+   ]
+  },
+  {
+   "kind": "gap",
+   "q": "Tá na ___ sa pháirc. (bláth)",
+   "x": "bláthanna",
+   "en": "The flowers are in the park.",
+   "why": "Bláth adds anna.",
+   "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "type",
+   "en": "I would like a piece of cake, please.",
+   "x": "Ba mhaith liom píosa cáca, le do thoil.",
+   "alts": [
+    "Ba mhaith liom píosa cáca le do thoil.",
+    "Le do thoil, ba mhaith liom píosa cáca."
+   ],
+   "why": "Ba mhaith liom for what you would like now.",
+   "lesson": "a1-07-l2"
+  },
+  {
+   "kind": "type",
+   "en": "I hate coffee.",
+   "x": "Is fuath liom caife.",
+   "alts": [
+    "Is gráin liom caife."
+   ],
+   "why": "Hate is is fuath with le.",
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "type",
+   "en": "It is Nóra's.",
+   "x": "Is le Nóra é.",
+   "alts": [
+    "Is le Nóra í."
+   ],
+   "why": "The owner comes after le.",
+   "lesson": "a1-07-l1"
+  },
+  {
+   "kind": "type",
+   "en": "What are these? They are apples.",
+   "x": "Cad iad seo? Is úlla iad.",
+   "alts": [
+    "Céard iad seo? Is úlla iad."
+   ],
+   "why": "Iad is for more than one thing.",
+   "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "type",
+   "en": "Would you like a glass of water?",
+   "x": "Ar mhaith leat gloine uisce?",
+   "alts": [
+    "Ar mhaith libh gloine uisce?"
+   ],
+   "why": "Ar mhaith asks would like.",
+   "lesson": "a1-07-l2"
+  },
+  {
+   "kind": "order",
+   "en": "The women love the flowers.",
+   "x": "Is breá leis na mná na bláthanna.",
+   "why": "Is breá, then leis na mná, then the thing.",
+   "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "order",
+   "en": "The sandwiches are five euro.",
+   "x": "Tá cúig euro ar na ceapairí.",
+   "why": "The price comes first, on the sandwiches.",
+   "lesson": "a1-07-l2"
+  }
+ ]
+}

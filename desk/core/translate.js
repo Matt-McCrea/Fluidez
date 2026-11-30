@@ -54,7 +54,7 @@
       lines.forEach(function (l, i) {
         var f = fields[i], fb = fbs[i], v = f.value; if (st.shown[i] || st.ok[i]) return;
         if (!v.trim()) { fb.className = 'fb'; fb.textContent = ''; f.classList.remove('good', 'bad'); return; }
-        any = true; var g = D.grade(v, { x: l.x, alts: l.alts });
+        any = true; var g = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr });
         D.clear(fb);
         if (g.ok) { st.ok[i] = true; f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? (g.note || 'Right, but mind the accents.') : 'Right.'; f.readOnly = false; }
         else {

@@ -15,7 +15,7 @@
  * ASSETS must mirror every <script>/<link> in juegos/index.html. It is
  * deliberately short — that shortness is the entire feature.
  * ========================================================================== */
-var CACHE_VERSION = 'j00188f03';
+var CACHE_VERSION = 'j857d11bb';
 var CACHE_NAME = 'fluidez-juegos-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -52,6 +52,12 @@ var ASSETS = [
   '../data/conversations.js',
   '../data/convo-audio.js',
   '../data/tense-cards.js',
+  '../data/grammar-cards.js',
+  '../data/gaps-serestar.js',
+  '../data/gaps-pasados.js',
+  '../data/gaps-pronombres.js',
+  '../data/gaps-subj.js',
+  '../data/gaps-porpara.js',
   '../js/gameitems.js',
   '../js/gameround.js',
   '../js/games.js',

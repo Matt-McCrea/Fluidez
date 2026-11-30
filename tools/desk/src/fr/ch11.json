@@ -1,0 +1,2200 @@
+{
+ "id": "a1-11",
+ "band": "A1",
+ "n": 11,
+ "title": "How long?",
+ "goal": "Say how long things have lasted, tell what happened with reflexive verbs, and ask polite questions.",
+ "canDo": [
+  "say since when and for how long",
+  "use reflexive verbs in the past",
+  "use moi, toi, lui after prepositions",
+  "ask polite questions of strangers"
+ ],
+ "lessons": [
+  {
+   "id": "a1-11-l1",
+   "title": "Since, for, ago",
+   "canDo": "Say how long something has gone on, how long ago it happened and when it will happen.",
+   "intro": "You will be able to say how long something has lasted, how long ago it happened and when it will happen: J'habite ici depuis six mois. Il est parti il y a trois ans. Elle arrive dans deux jours. French has a different small word for each idea, and one of them takes the present tense where English says has been.",
+   "words": [
+    {
+     "x": "depuis",
+     "en": "since, for (still going on)"
+    },
+    {
+     "x": "depuis quand ?",
+     "en": "since when?"
+    },
+    {
+     "x": "combien de temps",
+     "en": "how long"
+    },
+    {
+     "x": "longtemps",
+     "en": "a long time"
+    },
+    {
+     "x": "un siècle",
+     "en": "a century"
+    },
+    {
+     "x": "une année",
+     "en": "a year"
+    },
+    {
+     "x": "réparer",
+     "en": "to repair"
+    },
+    {
+     "x": "marcher",
+     "en": "to work (of a machine)"
+    },
+    {
+     "x": "ça fait deux ans que",
+     "en": "for two years now (it makes two years that)"
+    },
+    {
+     "x": "une roue",
+     "en": "a wheel"
+    },
+    {
+     "x": "une aiguille",
+     "en": "a needle, clock hand"
+    },
+    {
+     "x": "propre",
+     "en": "clean"
+    },
+    {
+     "x": "un coup",
+     "en": "a knock, blow"
+    },
+    {
+     "x": "un instant",
+     "en": "a moment"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Still going on: depuis"
+    },
+    {
+     "t": "p",
+     "html": "English says <i>I have lived here for six months</i>. French says <i>I live here since six months</i>: the <b>present</b> with <b>depuis</b>. The thing began in the past and is still true now."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Use",
+      "Example",
+      "In English"
+     ],
+     "rows": [
+      [
+       "depuis + a date",
+       "J'habite ici depuis octobre.",
+       "I have lived here since October."
+      ],
+      [
+       "depuis + a length",
+       "Je travaille ici depuis six mois.",
+       "I have worked here for six months."
+      ],
+      [
+       "ça fait ... que",
+       "Ça fait deux ans que j'habite ici.",
+       "I have lived here for two years now."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "To ask, use <b>depuis quand</b> (since when) or <b>depuis combien de temps</b> (for how long). In speech the question word can come at the end: <b>Tu habites ici depuis quand ?</b>"
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Do not use the perfect for something that is still true. Not <i>j'ai habité ici depuis six mois</i>, but <b>j'habite ici depuis six mois</b>."
+    },
+    {
+     "t": "h",
+     "text": "Finished or still to come"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Word",
+      "Use",
+      "Example",
+      "In English"
+     ],
+     "rows": [
+      [
+       "pendant",
+       "how long something lasted",
+       "J'ai attendu pendant deux heures.",
+       "I waited for two hours."
+      ],
+      [
+       "il y a",
+       "how long ago",
+       "Il est parti il y a trois ans.",
+       "He left three years ago."
+      ],
+      [
+       "dans",
+       "how long from now",
+       "Elle arrive dans deux jours.",
+       "She arrives in two days."
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Le magasin est fermé depuis trente ans.",
+       "en": "The shop has been closed for thirty years."
+      },
+      {
+       "x": "Tu habites ici depuis quand ?",
+       "en": "Since when have you lived here?"
+      },
+      {
+       "x": "Nina est restée à Nantes pendant deux jours.",
+       "en": "Nina stayed in Nantes for two days."
+      },
+      {
+       "x": "Jeanne est partie il y a trente ans.",
+       "en": "Jeanne left thirty years ago."
+      },
+      {
+       "x": "La carte arrive dans deux jours.",
+       "en": "The card arrives in two days."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>il y a</b> here is the same group of words as <i>there is</i>. Look at what follows: a length of time and a past tense means <i>ago</i>."
+    },
+    {
+     "t": "note",
+     "html": "<b>an or année?</b> Use <b>an</b> after a number: deux ans. Use <b>année</b> for the year as a stretch of time: cette année."
+    }
+   ],
+   "rules": [
+    "depuis + present: still going on.",
+    "pendant + perfect: a finished length of time.",
+    "il y a + a time: ago. dans + a time: from now.",
+    "Not j'ai habité depuis. Say j'habite depuis."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which little word?",
+     "items": [
+      {
+       "q": "Lucien habite ici ___ quarante ans.",
+       "options": [
+        "pendant",
+        "il y a",
+        "depuis",
+        "dans"
+       ],
+       "answer": 2,
+       "why": "He still lives here: depuis with the present."
+      },
+      {
+       "q": "Jeanne est partie ___ trente ans. (thirty years ago)",
+       "options": [
+        "il y a",
+        "depuis",
+        "dans",
+        "pendant"
+       ],
+       "answer": 0,
+       "why": "Counting back from now: il y a."
+      },
+      {
+       "q": "Nina est restée à Nantes ___ deux jours.",
+       "options": [
+        "depuis",
+        "pendant",
+        "il y a",
+        "dans"
+       ],
+       "answer": 1,
+       "why": "A finished stay: pendant with the perfect."
+      },
+      {
+       "q": "La carte arrive ___ deux jours.",
+       "options": [
+        "depuis",
+        "pendant",
+        "il y a",
+        "dans"
+       ],
+       "answer": 3,
+       "why": "Counting forward from now: dans."
+      },
+      {
+       "q": "Tu travailles ici ___ quand ?",
+       "options": [
+        "pendant",
+        "depuis",
+        "dans",
+        "il y a"
+       ],
+       "answer": 1,
+       "why": "It is still true, so depuis quand."
+      },
+      {
+       "q": "J'ai dormi ___ dix heures. (for ten hours)",
+       "options": [
+        "pendant",
+        "depuis",
+        "dans",
+        "il y a"
+       ],
+       "answer": 0,
+       "why": "A finished length of time: pendant."
+      },
+      {
+       "q": "Samia est partie ___ une heure. (an hour ago)",
+       "options": [
+        "depuis",
+        "pendant",
+        "il y a",
+        "dans"
+       ],
+       "answer": 2,
+       "why": "An hour ago: il y a."
+      },
+      {
+       "q": "Il habite à Besançon ___ 1994.",
+       "options": [
+        "pendant",
+        "dans",
+        "il y a",
+        "depuis"
+       ],
+       "answer": 3,
+       "why": "Since a date and still true: depuis."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "J'habite à Besançon ___ octobre.",
+       "x": "depuis",
+       "en": "I have lived in Besançon since October.",
+       "why": "Since a date, still true."
+      },
+      {
+       "q": "Ils ont attendu ___ une heure.",
+       "x": "pendant",
+       "en": "They waited for an hour.",
+       "why": "A finished length of time."
+      },
+      {
+       "q": "Elle est arrivée ___ trois jours.",
+       "x": "il y a",
+       "en": "She arrived three days ago.",
+       "why": "Counting back from now."
+      },
+      {
+       "q": "Je pars ___ une semaine.",
+       "x": "dans",
+       "en": "I leave in a week.",
+       "why": "Counting forward from now."
+      },
+      {
+       "q": "___ combien de temps est-ce que tu habites ici ?",
+       "x": "Depuis",
+       "en": "How long have you lived here?",
+       "why": "Still going on."
+      },
+      {
+       "q": "Ça ___ trente ans que Lucien ne répare plus d'horloges.",
+       "x": "fait",
+       "en": "Lucien has not repaired clocks for thirty years now.",
+       "why": "The chunk is ça fait ... que."
+      },
+      {
+       "q": "Nous travaillons ensemble ___ un mois.",
+       "x": "depuis",
+       "en": "We have worked together for a month.",
+       "why": "The work is still going on."
+      },
+      {
+       "q": "Le magasin est fermé ___ trente ans.",
+       "x": "depuis",
+       "en": "The shop has been closed for thirty years.",
+       "why": "Still closed now."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "items": [
+      {
+       "en": "I have lived here for six months.",
+       "x": "J'habite ici depuis six mois.",
+       "alts": [
+        "Ça fait six mois que j'habite ici."
+       ],
+       "why": "Present with depuis."
+      },
+      {
+       "en": "Since when have you (a friend) lived here?",
+       "x": "Tu habites ici depuis quand ?",
+       "alts": [
+        "Depuis quand tu habites ici ?",
+        "Depuis quand est-ce que tu habites ici ?",
+        "Depuis quand habites-tu ici ?"
+       ],
+       "why": "Depuis quand asks since when."
+      },
+      {
+       "en": "She left three years ago.",
+       "x": "Elle est partie il y a trois ans.",
+       "alts": [
+        "Il y a trois ans, elle est partie."
+       ],
+       "why": "Il y a + time, with the perfect."
+      },
+      {
+       "en": "We waited for two hours.",
+       "x": "Nous avons attendu pendant deux heures.",
+       "alts": [
+        "Nous avons attendu deux heures.",
+        "On a attendu pendant deux heures.",
+        "On a attendu deux heures."
+       ],
+       "why": "A finished length of time."
+      },
+      {
+       "en": "He arrives in three days.",
+       "x": "Il arrive dans trois jours.",
+       "alts": [
+        "Il va arriver dans trois jours."
+       ],
+       "why": "Dans counts forward."
+      },
+      {
+       "en": "The shop has been closed for thirty years.",
+       "x": "Le magasin est fermé depuis trente ans.",
+       "alts": [
+        "Ça fait trente ans que le magasin est fermé."
+       ],
+       "why": "Still closed, so depuis."
+      },
+      {
+       "en": "I have known Samia for a year.",
+       "x": "Je connais Samia depuis un an.",
+       "alts": [
+        "Ça fait un an que je connais Samia."
+       ],
+       "why": "Still true, so present and depuis."
+      },
+      {
+       "en": "Lucien has not worked for thirty years.",
+       "x": "Lucien ne travaille plus depuis trente ans.",
+       "alts": [
+        "Ça fait trente ans que Lucien ne travaille plus.",
+        "Depuis trente ans, Lucien ne travaille plus.",
+        "Lucien n'a pas travaillé depuis trente ans."
+       ],
+       "why": "Still true, so present and depuis."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "He has lived here for ten years.",
+       "x": "Il habite ici depuis dix ans."
+      },
+      {
+       "en": "She left an hour ago.",
+       "x": "Elle est partie il y a une heure.",
+       "alts": [
+        "Il y a une heure elle est partie."
+       ]
+      },
+      {
+       "en": "I have worked here since October.",
+       "x": "Je travaille ici depuis octobre."
+      },
+      {
+       "en": "They arrive in a week.",
+       "x": "Ils arrivent dans une semaine."
+      },
+      {
+       "en": "Since when have you lived here?",
+       "x": "Tu habites ici depuis quand ?",
+       "alts": [
+        "Depuis quand habites-tu ici ?"
+       ]
+      },
+      {
+       "en": "I have worked here for two years now.",
+       "x": "Ça fait deux ans que je travaille ici."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l2",
+   "title": "We met, we saw each other again",
+   "canDo": "Tell what happened with reflexive verbs in the past, and use moi, toi, lui, elle after avec, sans, chez.",
+   "intro": "You will be able to tell what you did to yourself or with someone: Je me suis levée à six heures. Nous nous sommes retrouvés à la gare. Every reflexive verb takes être in the past. You will also use moi, toi, lui, elle, nous, vous and eux after words like avec, sans, chez and pour.",
+   "words": [
+    {
+     "x": "se rencontrer",
+     "en": "to meet (each other)"
+    },
+    {
+     "x": "se retrouver",
+     "en": "to meet again, meet up"
+    },
+    {
+     "x": "se parler",
+     "en": "to talk to each other"
+    },
+    {
+     "x": "se disputer",
+     "en": "to quarrel"
+    },
+    {
+     "x": "se quitter",
+     "en": "to part"
+    },
+    {
+     "x": "se dépêcher",
+     "en": "to hurry"
+    },
+    {
+     "x": "se tromper",
+     "en": "to make a mistake"
+    },
+    {
+     "x": "sans",
+     "en": "without"
+    },
+    {
+     "x": "avec lui / avec elle",
+     "en": "with him / with her"
+    },
+    {
+     "x": "chez eux",
+     "en": "at their place"
+    },
+    {
+     "x": "une dispute",
+     "en": "a quarrel"
+    },
+    {
+     "x": "une amitié",
+     "en": "a friendship"
+    },
+    {
+     "x": "encore",
+     "en": "again, still"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Reflexive verbs in the past"
+    },
+    {
+     "t": "p",
+     "html": "A reflexive verb has me, te, se, nous or vous before it: je me lève. In the past it <b>always</b> uses être, and the participle agrees with the subject, as with aller. Each time, me, te, se go before être."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "se lever in the perfect"
+     ],
+     "rows": [
+      [
+       "je (a man / a woman)",
+       "je me suis levé / levée"
+      ],
+      [
+       "tu (a man / a woman)",
+       "tu t'es levé / levée"
+      ],
+      [
+       "il / elle",
+       "il s'est levé / elle s'est levée"
+      ],
+      [
+       "nous",
+       "nous nous sommes levés / levées"
+      ],
+      [
+       "vous",
+       "vous vous êtes levé(e)(s)"
+      ],
+      [
+       "ils / elles",
+       "ils se sont levés / elles se sont levées"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Je me suis réveillée à six heures.",
+       "en": "I woke up at six. (a woman speaking)"
+      },
+      {
+       "x": "Il s'est dépêché.",
+       "en": "He hurried."
+      },
+      {
+       "x": "Elles se sont retrouvées à la gare.",
+       "en": "They met up at the station. (women)"
+      },
+      {
+       "x": "Nous ne nous sommes pas parlé.",
+       "en": "We did not speak to each other."
+      },
+      {
+       "x": "Je ne me suis pas trompé.",
+       "en": "I did not make a mistake. (a man speaking)"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Never use avoir: not <i>je m'ai levé</i>. And with <b>se parler</b> and <b>se téléphoner</b> the participle does not change: <b>ils se sont parlé</b>, <b>elles se sont parlé</b>. You say <i>parler à</i>, so there is no ending to add. You will see why in the next chapter."
+    },
+    {
+     "t": "p",
+     "html": "For each other, the same pronouns work: <b>se voir, se parler, se retrouver, se quitter</b>. Nous nous sommes rencontrés means we met. The negative goes round the pronoun and être: <b>ils ne se sont pas disputés</b>."
+    },
+    {
+     "t": "h",
+     "text": "With him, without her, at their place"
+    },
+    {
+     "t": "p",
+     "html": "After avec, sans, chez, pour and other prepositions the pronoun changes to a <b>stressed</b> form, the same one you used after que."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Pronoun",
+      "Example",
+      "In English"
+     ],
+     "rows": [
+      [
+       "moi",
+       "Tu viens avec moi ?",
+       "Are you coming with me?"
+      ],
+      [
+       "toi",
+       "Je pars sans toi.",
+       "I am leaving without you."
+      ],
+      [
+       "lui / elle",
+       "Elle est partie sans lui.",
+       "She left without him."
+      ],
+      [
+       "eux / elles",
+       "Nous allons chez eux.",
+       "We are going to their place."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Never <i>avec il</i>, <i>sans ils</i> or <i>chez ils</i>. After a preposition, always moi, toi, lui, elle, nous, vous, eux, elles. <b>chez moi</b> means at my place, at home."
+    }
+   ],
+   "rules": [
+    "Reflexive verbs: me, te, se + être + participle.",
+    "The participle agrees with the subject: elle s'est levée.",
+    "se parler, se téléphoner: no ending.",
+    "After avec, sans, chez, pour: moi, toi, lui, elle, nous, vous, eux, elles."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the right form",
+     "items": [
+      {
+       "q": "Samia ___ levée à six heures. (got up)",
+       "options": [
+        "se",
+        "s'est",
+        "est",
+        "a"
+       ],
+       "answer": 1,
+       "why": "A reflexive verb in the perfect: se + est, written s'est."
+      },
+      {
+       "q": "Je ___ suis dépêché.",
+       "options": [
+        "me",
+        "m'",
+        "te",
+        "se"
+       ],
+       "answer": 0,
+       "why": "Je goes with me, and suis begins with a consonant."
+      },
+      {
+       "q": "Nina et Samia se sont ___ à la gare.",
+       "options": [
+        "retrouvée",
+        "retrouvés",
+        "retrouvées",
+        "retrouvé"
+       ],
+       "answer": 2,
+       "why": "Two women: -es."
+      },
+      {
+       "q": "Théo et Lucien se sont ___ dans l'escalier.",
+       "options": [
+        "rencontré",
+        "rencontrée",
+        "rencontrés",
+        "rencontrées"
+       ],
+       "answer": 2,
+       "why": "Two men: -s."
+      },
+      {
+       "q": "Ils se sont ___ pendant une heure. (talked)",
+       "options": [
+        "parlé",
+        "parlés",
+        "parlée",
+        "parlées"
+       ],
+       "answer": 0,
+       "why": "Se parler: you say parler à, so no ending."
+      },
+      {
+       "q": "Elle est partie sans ___. (him)",
+       "options": [
+        "le",
+        "lui",
+        "il",
+        "eux"
+       ],
+       "answer": 1,
+       "why": "After a preposition, him is lui."
+      },
+      {
+       "q": "Nous habitons chez ___. (them)",
+       "options": [
+        "ils",
+        "les",
+        "eux",
+        "leur"
+       ],
+       "answer": 2,
+       "why": "After chez, them is eux."
+      },
+      {
+       "q": "Tu viens avec ___ ? (me)",
+       "options": [
+        "je",
+        "me",
+        "mon",
+        "moi"
+       ],
+       "answer": 3,
+       "why": "After avec, me is moi."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Je me ___ levée à six heures. (être)",
+       "x": "suis",
+       "en": "I got up at six.",
+       "why": "Reflexive verbs use être."
+      },
+      {
+       "q": "Elle ne s'est pas ___. (se dépêcher)",
+       "x": "dépêchée",
+       "en": "She did not hurry.",
+       "why": "One woman: -e."
+      },
+      {
+       "q": "Nous nous ___ retrouvés à la gare. (Théo et Lucien)",
+       "x": "sommes",
+       "en": "We met up at the station.",
+       "why": "Reflexive verbs use être."
+      },
+      {
+       "q": "Ils se sont ___ hier. (se disputer)",
+       "x": "disputés",
+       "en": "They quarrelled yesterday.",
+       "why": "Men or a mixed group: -s."
+      },
+      {
+       "q": "Tu t'___ trompé. (être)",
+       "x": "es",
+       "en": "You made a mistake.",
+       "why": "Tu goes with es."
+      },
+      {
+       "q": "Samia ne veut pas partir sans ___. (him)",
+       "x": "lui",
+       "en": "Samia does not want to leave without him.",
+       "why": "After sans, him is lui."
+      },
+      {
+       "q": "Nous allons chez ___ ce soir. (them)",
+       "x": "eux",
+       "en": "We are going to their place tonight.",
+       "why": "After chez, them is eux."
+      },
+      {
+       "q": "Elles se sont ___ pendant deux heures. (se parler)",
+       "x": "parlé",
+       "en": "They talked to each other for two hours.",
+       "why": "Se parler never agrees."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "items": [
+      {
+       "en": "I got up early. (a woman speaking)",
+       "x": "Je me suis levée tôt.",
+       "why": "A woman: levée."
+      },
+      {
+       "en": "He hurried.",
+       "x": "Il s'est dépêché.",
+       "why": "Il s'est, then the participle."
+      },
+      {
+       "en": "They (two women) met up at the station.",
+       "x": "Elles se sont retrouvées à la gare.",
+       "why": "Women only: -es."
+      },
+      {
+       "en": "We did not talk to each other. (Théo and Lucien)",
+       "x": "Nous ne nous sommes pas parlé.",
+       "alts": [
+        "On ne s'est pas parlé."
+       ],
+       "why": "Se parler never agrees."
+      },
+      {
+       "en": "I made a mistake. (a man speaking)",
+       "x": "Je me suis trompé.",
+       "why": "A man: no ending."
+      },
+      {
+       "en": "I am leaving with him.",
+       "x": "Je pars avec lui.",
+       "why": "After avec, him is lui.",
+       "alts": [
+        "Je vais partir avec lui."
+       ]
+      },
+      {
+       "en": "We are going to eat at their place.",
+       "x": "Nous allons manger chez eux.",
+       "alts": [
+        "On va manger chez eux."
+       ],
+       "why": "After chez, them is eux."
+      },
+      {
+       "en": "Nina and Théo quarrelled.",
+       "x": "Nina et Théo se sont disputés.",
+       "why": "A woman and a man: masculine plural."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "She got up at six.",
+       "x": "Elle s'est levée à six heures."
+      },
+      {
+       "en": "We met up here.",
+       "x": "Nous nous sommes retrouvés ici."
+      },
+      {
+       "en": "They did not quarrel.",
+       "x": "Ils ne se sont pas disputés."
+      },
+      {
+       "en": "I did not make a mistake. (a man)",
+       "x": "Je ne me suis pas trompé."
+      },
+      {
+       "en": "He left without her.",
+       "x": "Il est parti sans elle."
+      },
+      {
+       "en": "Are you coming to my place?",
+       "x": "Tu viens chez moi ?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l3",
+   "title": "Polite questions",
+   "canDo": "Ask polite questions with vous, and write a short polite message.",
+   "intro": "You will be able to ask a polite question to someone you say vous to: Avez-vous une chambre ? Pouvez-vous répéter ? This is how you speak at a desk, write an email or stop a stranger in the street. You will also ask questions that start with a preposition, such as avec qui and de quoi, and close a polite message.",
+   "words": [
+    {
+     "x": "pouvez-vous ... ?",
+     "en": "can you ... ?"
+    },
+    {
+     "x": "avez-vous ... ?",
+     "en": "do you have ... ?"
+    },
+    {
+     "x": "à qui ... ?",
+     "en": "to whom ... ? whose ... ?"
+    },
+    {
+     "x": "avec qui ... ?",
+     "en": "with whom ... ?"
+    },
+    {
+     "x": "de quoi ... ?",
+     "en": "about what ... ?"
+    },
+    {
+     "x": "un renseignement",
+     "en": "a piece of information"
+    },
+    {
+     "x": "remercier",
+     "en": "to thank"
+    },
+    {
+     "x": "un accueil",
+     "en": "a reception desk"
+    },
+    {
+     "x": "un service",
+     "en": "a favour, service"
+    },
+    {
+     "x": "déranger",
+     "en": "to disturb"
+    },
+    {
+     "x": "un monsieur",
+     "en": "a gentleman"
+    },
+    {
+     "x": "une dame",
+     "en": "a lady"
+    },
+    {
+     "x": "une sacoche",
+     "en": "a saddle bag"
+    },
+    {
+     "x": "cordialement",
+     "en": "kind regards"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Verb first, with a hyphen"
+    },
+    {
+     "t": "p",
+     "html": "Until now you asked with your voice or with est-ce que. A third way puts the verb first and joins it to the pronoun with a <b>hyphen</b>: <i>Vous avez une chambre ?</i> becomes <b>Avez-vous une chambre ?</b> It sounds formal, so use it with <b>vous</b>: at a desk, in an email, with a stranger."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Everyday",
+      "Polite",
+      "In English"
+     ],
+     "rows": [
+      [
+       "Vous pouvez répéter ?",
+       "Pouvez-vous répéter ?",
+       "Can you repeat?"
+      ],
+      [
+       "Vous avez une chambre ?",
+       "Avez-vous une chambre ?",
+       "Do you have a room?"
+      ],
+      [
+       "Vous voulez un café ?",
+       "Voulez-vous un café ?",
+       "Do you want a coffee?"
+      ],
+      [
+       "Vous habitez où ?",
+       "Où habitez-vous ?",
+       "Where do you live?"
+      ],
+      [
+       "Vous avez quel âge ?",
+       "Quel âge avez-vous ?",
+       "How old are you?"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With il, elle and on, if the verb ends in a vowel, add <b>-t-</b> so that two vowels do not meet: <b>parle-t-elle ?</b>, <b>a-t-il ?</b>, <b>y a-t-il ?</b> With je, do not use it: say est-ce que je peux ?"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Pouvez-vous m'aider, madame ?",
+       "en": "Can you help me, madam?"
+      },
+      {
+       "x": "Y a-t-il une poste près de la gare ?",
+       "en": "Is there a post office near the station?"
+      },
+      {
+       "x": "Parle-t-elle anglais ?",
+       "en": "Does she speak English?"
+      },
+      {
+       "x": "Où habitez-vous ?",
+       "en": "Where do you live?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Trap.</b> Choose one way, never two: not <i>Avez-vous est-ce que</i>. With a name, keep the plain order: <i>Est-ce que Nina parle français ?</i> Never <i>as-tu</i> in a message to a stranger."
+    },
+    {
+     "t": "h",
+     "text": "Questions that start with a preposition"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Question",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "À qui est cette sacoche ?",
+       "Whose saddle bag is this?"
+      ],
+      [
+       "Avec qui habitez-vous ?",
+       "Who do you live with?"
+      ],
+      [
+       "De quoi parlez-vous ?",
+       "What are you talking about?"
+      ],
+      [
+       "Pour combien de temps restez-vous ?",
+       "How long are you staying?"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "English can leave the little word at the end (<i>who with?</i>). French cannot: the preposition comes first, <b>avec qui</b>, never <i>qui avec</i>. If you see <b>Qui est-ce qui</b> at the start of a question, it means <i>who</i>."
+    },
+    {
+     "t": "h",
+     "text": "A polite message"
+    },
+    {
+     "t": "p",
+     "html": "Start with <b>Madame, Monsieur,</b>. Ask with vous. Then write <b>Je vous remercie.</b> and finish with <b>Cordialement,</b> and your name. Keep cordialement for people you do not know well, not for a friend."
+    }
+   ],
+   "rules": [
+    "Verb + hyphen + pronoun: Avez-vous ? Pouvez-vous ?",
+    "il, elle, on after a vowel: add -t-: parle-t-elle ? y a-t-il ?",
+    "Preposition first: avec qui, à qui, de quoi.",
+    "Message: Madame, Monsieur, ... Cordialement."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Pick the polite form",
+     "help": "Choose the question with the verb first.",
+     "items": [
+      {
+       "q": "___ une chambre ?",
+       "options": [
+        "Avez-vous",
+        "Vous avez",
+        "Avez-tu",
+        "Est-ce que avez"
+       ],
+       "answer": 0,
+       "why": "Verb first, hyphen, then vous."
+      },
+      {
+       "q": "Où ___ ?",
+       "options": [
+        "vous habitez",
+        "habitez-vous",
+        "habitez-t-vous",
+        "habitez vous"
+       ],
+       "answer": 1,
+       "why": "Verb, hyphen, vous."
+      },
+      {
+       "q": "Y ___ une poste près de la gare ?",
+       "options": [
+        "a-il",
+        "at-il",
+        "a-t-il",
+        "a il"
+       ],
+       "answer": 2,
+       "why": "After a vowel, add -t- between the words."
+      },
+      {
+       "q": "___ français, madame ? (Does she speak ...)",
+       "options": [
+        "Parle-elle",
+        "Parle-t-il",
+        "Elle parle-t-elle",
+        "Parle-t-elle"
+       ],
+       "answer": 3,
+       "why": "The verb ends in a vowel, so -t-."
+      },
+      {
+       "q": "___ est cette clé ? (Whose)",
+       "options": [
+        "À qui",
+        "Qui à",
+        "De quoi",
+        "Avec qui"
+       ],
+       "answer": 0,
+       "why": "The preposition comes first."
+      },
+      {
+       "q": "___ habitez-vous ? (With whom)",
+       "options": [
+        "Qui avec",
+        "Avec qui",
+        "Avec quoi",
+        "De qui"
+       ],
+       "answer": 1,
+       "why": "Avec comes first, then qui."
+      },
+      {
+       "q": "Pouvez-vous ___ ? (repeat)",
+       "options": [
+        "répétez",
+        "répété",
+        "répéter",
+        "répète"
+       ],
+       "answer": 2,
+       "why": "After pouvez-vous comes the infinitive."
+      },
+      {
+       "q": "Je vous remercie. ___ (to a stranger, ending an email)",
+       "options": [
+        "Salut",
+        "Ça va",
+        "Bonsoir",
+        "Cordialement"
+       ],
+       "answer": 3,
+       "why": "Cordialement is the polite ending."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "___-vous une carte de la ville ?",
+       "x": "Avez",
+       "en": "Do you have a map of the town?",
+       "why": "Avoir with vous: avez."
+      },
+      {
+       "q": "Quel âge ___-vous ?",
+       "x": "avez",
+       "en": "How old are you?",
+       "why": "Avoir with vous: avez."
+      },
+      {
+       "q": "Où ___-vous ? (habiter)",
+       "x": "habitez",
+       "en": "Where do you live?",
+       "why": "Habiter with vous: habitez."
+      },
+      {
+       "q": "Parle-___-elle anglais ?",
+       "x": "t",
+       "en": "Does she speak English?",
+       "why": "Between a vowel and elle, add -t-."
+      },
+      {
+       "q": "___ qui habitez-vous ?",
+       "x": "Avec",
+       "en": "Who do you live with?",
+       "why": "With whom: avec qui."
+      },
+      {
+       "q": "À qui ___-vous ? (parler)",
+       "x": "parlez",
+       "en": "Who are you talking to?",
+       "why": "Parler with vous: parlez."
+      },
+      {
+       "q": "___-vous venir demain ? (can you)",
+       "x": "Pouvez",
+       "en": "Can you come tomorrow?",
+       "why": "Pouvoir with vous: pouvez."
+      },
+      {
+       "q": "De ___ parlez-vous ?",
+       "x": "quoi",
+       "en": "What are you talking about?",
+       "why": "About what: de quoi."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it politely",
+     "help": "Use vous and put the verb first.",
+     "items": [
+      {
+       "en": "Can you help me, sir?",
+       "x": "Pouvez-vous m'aider, monsieur ?",
+       "alts": [
+        "Pouvez-vous m'aider ?",
+        "Vous pouvez m'aider, monsieur ?",
+        "Est-ce que vous pouvez m'aider, monsieur ?"
+       ],
+       "why": "Pouvez-vous, then the infinitive."
+      },
+      {
+       "en": "Where do you live? (polite)",
+       "x": "Où habitez-vous ?",
+       "alts": [
+        "Vous habitez où ?",
+        "Où est-ce que vous habitez ?"
+       ],
+       "why": "Question word, verb, hyphen, vous."
+      },
+      {
+       "en": "How old are you? (polite)",
+       "x": "Quel âge avez-vous ?",
+       "alts": [
+        "Vous avez quel âge ?",
+        "Quel âge est-ce que vous avez ?"
+       ],
+       "why": "Quel âge, avez, hyphen, vous."
+      },
+      {
+       "en": "Do you have a room?",
+       "x": "Avez-vous une chambre ?",
+       "alts": [
+        "Vous avez une chambre ?",
+        "Est-ce que vous avez une chambre ?"
+       ],
+       "why": "Verb first, hyphen, vous."
+      },
+      {
+       "en": "Is there a post office near the station?",
+       "x": "Y a-t-il une poste près de la gare ?",
+       "why": "Add -t- between a and il.",
+       "alts": [
+        "Est-ce qu'il y a une poste près de la gare ?",
+        "Il y a une poste près de la gare ?",
+        "Y a-t-il un bureau de poste près de la gare ?"
+       ]
+      },
+      {
+       "en": "Does she speak English?",
+       "x": "Parle-t-elle anglais ?",
+       "alts": [
+        "Elle parle anglais ?",
+        "Est-ce qu'elle parle anglais ?",
+        "Parle-t-elle l'anglais ?"
+       ],
+       "why": "Add -t- after a vowel."
+      },
+      {
+       "en": "Who do you live with? (polite)",
+       "x": "Avec qui habitez-vous ?",
+       "alts": [
+        "Vous habitez avec qui ?",
+        "Avec qui est-ce que vous habitez ?"
+       ],
+       "why": "The preposition comes first."
+      },
+      {
+       "en": "What are you talking about? (polite)",
+       "x": "De quoi parlez-vous ?",
+       "alts": [
+        "Vous parlez de quoi ?",
+        "De quoi est-ce que vous parlez ?"
+       ],
+       "why": "De quoi comes first."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I would like some information, please.",
+       "x": "Je voudrais un renseignement, s'il vous plaît.",
+       "alts": [
+        "S'il vous plaît, Je voudrais un renseignement."
+       ]
+      },
+      {
+       "en": "Can you repeat, madam?",
+       "x": "Pouvez-vous répéter, madame ?"
+      },
+      {
+       "en": "Does she speak French with you?",
+       "x": "Parle-t-elle français avec vous ?"
+      },
+      {
+       "en": "Whose saddle bag is this?",
+       "x": "À qui est cette sacoche ?"
+      },
+      {
+       "en": "Who do you work with?",
+       "x": "Avec qui travaillez-vous ?"
+      },
+      {
+       "en": "Thank you, madam.",
+       "x": "Je vous remercie, madame."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-11-story",
+   "title": "The card without a stamp",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Depuis trente ans, Lucien ne répare plus d'horloges.",
+      "en": "For thirty years Lucien has not repaired a clock."
+     },
+     {
+      "x": "Mais depuis un mois, il se lève tôt et il travaille avec Théo chaque samedi.",
+      "en": "But for a month he has got up early and worked with Théo every Saturday."
+     },
+     {
+      "x": "L'horloge de Nina est propre, mais elle ne marche pas : il n'y a pas de ressort.",
+      "en": "Nina's clock is clean, but it does not work: there is no spring."
+     },
+     {
+      "x": "Le ressort, c'est Jeanne. Moi, je ne sais pas le faire.",
+      "en": "The spring is Jeanne's job. I do not know how to make it.",
+      "s": "Lucien"
+     }
+    ],
+    [
+     {
+      "x": "Un matin, une carte arrive, sans timbre.",
+      "en": "One morning a card arrives, without a stamp."
+     },
+     {
+      "x": "Elle dit : « Pouvez-vous être à l'heure, monsieur ? Demain, 16 h 10, au pont. »",
+      "en": "It says: \"Can you be on time, sir? Tomorrow, 4:10 pm, at the bridge.\""
+     },
+     {
+      "x": "J'ai vu une femme avec un vélo rouge et deux sacoches.",
+      "en": "I saw a woman with a red bicycle and two saddle bags.",
+      "s": "Bruno"
+     },
+     {
+      "x": "Où ça ?",
+      "en": "Where?",
+      "s": "Nina"
+     },
+     {
+      "x": "Près de la gare, hier soir.",
+      "en": "Near the station, last night.",
+      "s": "Bruno"
+     }
+    ],
+    [
+     {
+      "x": "Le soir, Lucien prend son chapeau. Il le regarde longtemps. Il ne le met pas.",
+      "en": "In the evening Lucien takes his hat. He looks at it for a long time. He does not put it on."
+     },
+     {
+      "x": "Vous allez venir ?",
+      "en": "Are you going to come?",
+      "s": "Nina"
+     },
+     {
+      "x": "Je ne sais pas.",
+      "en": "I do not know.",
+      "s": "Lucien"
+     }
+    ],
+    [
+     {
+      "x": "Le lendemain matin, la porte de Lucien est ouverte. Il n'est pas là.",
+      "en": "The next morning Lucien's door is open. He is not there."
+     },
+     {
+      "x": "Il est sorti à six heures. Je me suis réveillée : j'ai entendu la porte.",
+      "en": "He went out at six. I woke up: I heard the door.",
+      "s": "Samia"
+     },
+     {
+      "x": "Nina regarde l'horloge, puis la carte, puis la porte ouverte.",
+      "en": "Nina looks at the clock, then the card, then the open door."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "un ressort",
+     "en": "a spring"
+    },
+    {
+     "x": "un chapeau",
+     "en": "a hat"
+    },
+    {
+     "x": "Pouvez-vous être à l'heure ?",
+     "en": "Can you be on time? (polite question: you will learn it in this chapter)"
+    },
+    {
+     "x": "où ça ?",
+     "en": "where exactly?"
+    },
+    {
+     "x": "le lendemain matin",
+     "en": "the next morning"
+    }
+   ],
+   "questions": [
+    {
+     "q": "For how long has Lucien not repaired a clock?",
+     "options": [
+      "Three years",
+      "Thirty years",
+      "One month",
+      "Forty years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is missing so that Nina's clock can work?",
+     "options": [
+      "A key",
+      "A wheel",
+      "A spring",
+      "A clock hand"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Bruno tell Nina?",
+     "options": [
+      "He saw a woman with a red bicycle near the station",
+      "He saw Jeanne at the post office",
+      "He wrote the card himself",
+      "He has a letter for Lucien"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Où est Lucien le matin ? Réponds en français.",
+     "accept": [
+      "Il n'est pas là",
+      "Il est sorti",
+      "Il est parti",
+      "Il n'est pas à la maison"
+     ]
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-11-t1",
+   "title": "An interview with Monsieur Morel",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Théo écrit pour le journal du lycée. Il pose des questions à Monsieur Morel.",
+      "en": "Théo writes for the school paper. He asks Monsieur Morel some questions."
+     }
+    ],
+    [
+     {
+      "x": "Monsieur Morel, quel âge avez-vous ?",
+      "en": "Monsieur Morel, how old are you?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'ai soixante-quatorze ans.",
+      "en": "I am seventy-four.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Où habitez-vous ?",
+      "en": "Where do you live?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'habite au premier étage, ici, rue du Cadran.",
+      "en": "I live on the first floor, here, rue du Cadran.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Depuis combien de temps habitez-vous dans cette maison ?",
+      "en": "How long have you lived in this house?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'habite ici depuis quarante ans.",
+      "en": "I have lived here for forty years.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Aimez-vous votre métier ?",
+      "en": "Do you like your trade?",
+      "s": "Théo"
+     },
+     {
+      "x": "Oui, je l'aime beaucoup.",
+      "en": "Yes, I like it very much.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Pouvez-vous réparer cette horloge ?",
+      "en": "Can you repair this clock?",
+      "s": "Théo"
+     },
+     {
+      "x": "Oui, mais pas seul. Je ne sais pas faire le petit ressort.",
+      "en": "Yes, but not alone. I do not know how to make the little spring.",
+      "s": "Lucien"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "poser des questions",
+     "en": "to ask questions"
+    },
+    {
+     "x": "un journal",
+     "en": "a newspaper"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long has Lucien lived in the house?",
+     "options": [
+      "Four years",
+      "Fourteen years",
+      "Forty years",
+      "Seventy years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the problem with the clock?",
+     "options": [
+      "He has no tools",
+      "He does not know how to make the spring, and needs help",
+      "He is too tired",
+      "There is no key"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Quel âge a Lucien ? Réponds en français.",
+     "accept": [
+      "Il a soixante-quatorze ans",
+      "Soixante-quatorze ans",
+      "74 ans",
+      "Il a 74 ans"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-t2",
+   "title": "Théo: how we met",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Lucien et moi, nous nous sommes rencontrés dans l'escalier il y a trois ans.",
+      "en": "Lucien and I met on the stairs three years ago."
+     },
+     {
+      "x": "Pendant un an, nous ne nous sommes pas parlé.",
+      "en": "For a year we did not speak to each other."
+     },
+     {
+      "x": "Moi, je n'ai rien dit, et lui, il n'a rien dit.",
+      "en": "I said nothing, and he said nothing."
+     }
+    ],
+    [
+     {
+      "x": "Un jour, nous nous sommes disputés devant la porte du magasin.",
+      "en": "One day we quarrelled in front of the shop door."
+     },
+     {
+      "x": "Je suis parti. Lui, il est rentré chez lui.",
+      "en": "I left. He went back to his place."
+     }
+    ],
+    [
+     {
+      "x": "Le samedi, je suis revenu. Il a ouvert la porte du magasin.",
+      "en": "On Saturday I came back. He opened the shop door."
+     },
+     {
+      "x": "Depuis ce jour-là, nous travaillons ensemble chaque samedi.",
+      "en": "Since that day we have worked together every Saturday."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ce jour-là",
+     "en": "that day"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How long did Théo and Lucien not speak to each other?",
+     "options": [
+      "A month",
+      "Three years",
+      "One year",
+      "One day"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did they quarrel?",
+     "options": [
+      "On the bridge",
+      "At the market",
+      "In the courtyard",
+      "In front of the shop door"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Depuis quand travaillent-ils ensemble ? Réponds en français.",
+     "accept": [
+      "Depuis ce jour-là",
+      "depuis ce jour-là",
+      "Depuis ce jour",
+      "Depuis la dispute",
+      "Depuis la dispute.",
+      "Depuis un samedi",
+      "Ils travaillent ensemble depuis ce jour-là",
+      "Depuis ce samedi"
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-11-d1",
+   "title": "Meetings and questions",
+   "lines": [
+    {
+     "x": "Nina s'est réveillée à six heures.",
+     "en": "Nina woke up at six."
+    },
+    {
+     "x": "Elle s'est dépêchée : elle est en retard.",
+     "en": "She hurried: she is late."
+    },
+    {
+     "x": "Samia et Nina se sont retrouvées à la gare.",
+     "en": "Samia and Nina met up at the station."
+    },
+    {
+     "x": "Lucien et Théo se sont disputés hier.",
+     "en": "Lucien and Théo quarrelled yesterday."
+    },
+    {
+     "x": "Ils ne se sont pas parlé pendant une heure.",
+     "en": "They did not speak to each other for an hour."
+    },
+    {
+     "x": "Pouvez-vous répéter, madame ?",
+     "en": "Can you repeat, madam?"
+    },
+    {
+     "x": "Depuis quand habitez-vous ici ?",
+     "en": "Since when have you lived here?"
+    },
+    {
+     "x": "Y a-t-il une poste près du pont ?",
+     "en": "Is there a post office near the bridge?"
+    },
+    {
+     "x": "Avez-vous une chambre pour deux nuits ?",
+     "en": "Do you have a room for two nights?"
+    },
+    {
+     "x": "Parle-t-elle français ?",
+     "en": "Does she speak French?"
+    },
+    {
+     "x": "Je travaille ici depuis dix ans.",
+     "en": "I have worked here for ten years."
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-11-tr1",
+   "title": "The story of the shop",
+   "intro": "Use depuis for what still goes on, il y a for how long ago, and dans for what is still to come.",
+   "lines": [
+    {
+     "en": "The shop has been closed for thirty years.",
+     "x": "Le magasin est fermé depuis trente ans.",
+     "alts": [
+      "Ça fait trente ans que le magasin est fermé."
+     ]
+    },
+    {
+     "en": "Lucien has lived in this house for forty years.",
+     "x": "Lucien habite dans cette maison depuis quarante ans.",
+     "alts": [
+      "Lucien habite dans la maison depuis quarante ans.",
+      "Ça fait quarante ans que Lucien habite dans cette maison."
+     ]
+    },
+    {
+     "en": "Jeanne left thirty years ago.",
+     "x": "Jeanne est partie il y a trente ans.",
+     "alts": [
+      "Il y a trente ans, Jeanne est partie."
+     ]
+    },
+    {
+     "en": "Since then, the clock has not worked.",
+     "x": "Depuis, l'horloge ne marche plus.",
+     "alts": [
+      "Depuis, l'horloge ne marche pas.",
+      "Depuis ce jour, l'horloge ne marche plus.",
+      "Depuis ce jour-là, l'horloge ne marche plus.",
+      "Depuis ce jour, l'horloge ne marche pas."
+     ]
+    },
+    {
+     "en": "Lucien has been working with Théo for a month.",
+     "x": "Lucien travaille avec Théo depuis un mois.",
+     "alts": [
+      "Ça fait un mois que Lucien travaille avec Théo."
+     ]
+    },
+    {
+     "en": "In two days Jeanne is going to arrive.",
+     "x": "Dans deux jours, Jeanne va arriver.",
+     "alts": [
+      "Jeanne va arriver dans deux jours."
+     ]
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-11-b1",
+   "title": "The old house",
+   "sents": [
+    {
+     "x": "Lucien habite dans la maison depuis quarante ans.",
+     "en": "Lucien has lived in the house for forty years."
+    },
+    {
+     "x": "Il ne répare plus d'horloges depuis trente ans.",
+     "en": "He has not repaired any clocks for thirty years."
+    },
+    {
+     "x": "Mais depuis un mois, il travaille avec Théo.",
+     "en": "But for a month he has worked with Théo."
+    },
+    {
+     "x": "Ils se sont rencontrés dans l'escalier il y a trois ans.",
+     "en": "They met on the stairs three years ago."
+    },
+    {
+     "x": "Ils se sont disputés, puis ils se sont retrouvés.",
+     "en": "They quarrelled, then they met again."
+    },
+    {
+     "x": "Aujourd'hui, une carte est arrivée : demain, 16 h 10, au pont.",
+     "en": "Today a card has arrived: tomorrow, 4:10 pm, at the bridge."
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-11-s1",
+   "title": "At the hotel desk",
+   "brief": "You are at the reception desk of a small hotel in Besançon, and you say vous. You are looking for a woman with a red bicycle who may be staying there. Ask politely, and use the verb-first questions where you can.",
+   "turns": [
+    {
+     "npc": "Bonjour. Je peux vous aider ?",
+     "npcEn": "Hello. Can I help you?",
+     "intent": "Greet, and ask if a woman with a red bicycle is staying here.",
+     "accept": [
+      "Bonjour. Y a-t-il une femme avec un vélo rouge ici ?",
+      "Bonjour. Je cherche une femme avec un vélo rouge. Est-elle ici ?",
+      "Bonjour. Est-ce qu'il y a une femme avec un vélo rouge à l'hôtel ?"
+     ],
+     "require": [
+      {
+       "label": "Greet first",
+       "type": "contains",
+       "any": [
+        "bonjour"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Oui, elle est ici depuis hier soir. Vous avez une question ?",
+     "npcEn": "Yes, she has been here since last night. Do you have a question?",
+     "intent": "Ask how long she is staying.",
+     "accept": [
+      "Combien de temps reste-t-elle ?",
+      "Reste-t-elle longtemps ?",
+      "Elle reste combien de temps ?"
+     ],
+     "require": [
+      {
+       "label": "Ask how long",
+       "type": "contains",
+       "any": [
+        "combien de temps",
+        "longtemps"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Elle reste deux jours. Voulez-vous la voir ?",
+     "npcEn": "She is staying two days. Do you want to see her?",
+     "intent": "Answer politely.",
+     "accept": [
+      "Non, merci. Je ne peux pas aujourd'hui.",
+      "Oui, je voudrais la voir, s'il vous plaît.",
+      "Non, pas ce soir. Merci."
+     ]
+    },
+    {
+     "npc": "Avez-vous un message pour elle ?",
+     "npcEn": "Do you have a message for her?",
+     "intent": "Give the message: tomorrow, 16 h 10, at the bridge.",
+     "accept": [
+      "Oui : demain, 16 h 10, au pont.",
+      "Oui, je voudrais dire : demain à 16 h 10, au pont.",
+      "Oui. Demain à 16 h 10, au pont, s'il vous plaît."
+     ],
+     "require": [
+      {
+       "label": "Give the time",
+       "type": "contains",
+       "any": [
+        "16 h 10",
+        "16h10",
+        "seize heures dix",
+        "quatre heures dix"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Très bien. Vous vous appelez comment ?",
+     "npcEn": "Very well. What is your name?",
+     "intent": "Give your name and thank them.",
+     "accept": [
+      "Je m'appelle Nina Walsh. Merci, madame.",
+      "Je m'appelle Théo Marchand, merci et au revoir.",
+      "Je m'appelle Nina. Merci beaucoup."
+     ],
+     "require": [
+      {
+       "label": "Say your name",
+       "type": "contains",
+       "any": [
+        "m'appelle"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-11-w1",
+   "title": "Email to a hotel",
+   "prompt": "Write an email to a hotel: ask four polite questions with vous, thank them and sign off.",
+   "minWords": 45,
+   "maxWords": 110,
+   "plan": [
+    "Start with Madame, Monsieur,.",
+    "Say what you want in one sentence.",
+    "Ask four questions with the verb first.",
+    "Thank them and close politely."
+   ],
+   "checks": [
+    {
+     "label": "At least 6 sentences",
+     "type": "minSentences",
+     "n": 6
+    },
+    {
+     "label": "Start with Madame, Monsieur",
+     "type": "containsAll",
+     "all": [
+      "Madame",
+      "Monsieur"
+     ]
+    },
+    {
+     "label": "Ask a question with the verb first",
+     "type": "contains",
+     "any": [
+      "Avez-vous",
+      "Pouvez-vous",
+      "Voulez-vous",
+      "Y a-t-il",
+      "Est-elle",
+      "Est-il"
+     ]
+    },
+    {
+     "label": "End with cordialement",
+     "type": "contains",
+     "any": [
+      "Cordialement"
+     ]
+    }
+   ],
+   "model": "Madame, Monsieur, je voudrais une chambre pour deux nuits en mai. Avez-vous une chambre avec une grande fenêtre ? Quel est le prix ? Y a-t-il une cour pour mon vélo ? Pouvez-vous répondre bientôt ? J'arrive le cinq mai. Je vous remercie. Cordialement, Nina Walsh"
+  },
+  {
+   "id": "a1-11-w2",
+   "title": "A friendship",
+   "prompt": "Write about a friendship: how you met, how long you have known each other, a quarrel or a reunion.",
+   "minWords": 50,
+   "maxWords": 130,
+   "plan": [
+    "Say who the friend is.",
+    "Say when and where you met, with il y a.",
+    "Say how long you have known each other, with depuis.",
+    "Tell a quarrel or a reunion in the perfect."
+   ],
+   "checks": [
+    {
+     "label": "At least 7 sentences",
+     "type": "minSentences",
+     "n": 7
+    },
+    {
+     "label": "Use depuis",
+     "type": "contains",
+     "any": [
+      "depuis"
+     ]
+    },
+    {
+     "label": "Use il y a or pendant",
+     "type": "contains",
+     "any": [
+      "il y a",
+      "pendant"
+     ]
+    },
+    {
+     "label": "Use a reflexive verb in the perfect",
+     "type": "contains",
+     "any": [
+      "nous nous sommes",
+      "se sont",
+      "s'est",
+      "je me suis"
+     ]
+    }
+   ],
+   "model": "Ma meilleure amie s'appelle Clara. Nous nous sommes rencontrées il y a dix ans, à l'école. Nous nous connaissons depuis dix ans. Un jour, nous nous sommes disputées, et nous ne nous sommes pas parlé pendant deux mois. Puis nous nous sommes retrouvées à la gare, et nous avons beaucoup parlé. Aujourd'hui, nous habitons près de la gare. Elle est plus calme que moi, mais je l'aime beaucoup. Je la vois tous les samedis."
+  }
+ ],
+ "test": [
+  {
+   "q": "Elle habite ici ___ deux ans.",
+   "options": [
+    "depuis",
+    "pendant",
+    "il y a",
+    "dans"
+   ],
+   "answer": 0,
+   "why": "Still true, so depuis.",
+   "kind": "choose",
+   "lesson": "a1-11-l1"
+  },
+  {
+   "q": "Jeanne est partie ___ trente ans. (thirty years ago)",
+   "options": [
+    "depuis",
+    "dans",
+    "il y a",
+    "pendant"
+   ],
+   "answer": 2,
+   "why": "Counting back: il y a.",
+   "kind": "choose",
+   "lesson": "a1-11-l1"
+  },
+  {
+   "q": "Samia s'___ réveillée tôt.",
+   "options": [
+    "a",
+    "est",
+    "es",
+    "ont"
+   ],
+   "answer": 1,
+   "why": "A reflexive verb in the perfect takes être.",
+   "kind": "choose",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "q": "Nina et Samia se sont ___.",
+   "options": [
+    "retrouvé",
+    "retrouvés",
+    "retrouvées",
+    "retrouvée"
+   ],
+   "answer": 2,
+   "why": "Two women: -es.",
+   "kind": "choose",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "q": "Il ne veut pas partir sans ___. (her)",
+   "options": [
+    "elle",
+    "la",
+    "lui",
+    "eux"
+   ],
+   "answer": 0,
+   "why": "After sans, her is elle.",
+   "kind": "choose",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "q": "___ avez-vous ? (How old)",
+   "options": [
+    "Quelle âge",
+    "Combien d'âge",
+    "Quel an",
+    "Quel âge"
+   ],
+   "answer": 3,
+   "why": "Quel âge avez-vous ?",
+   "kind": "choose",
+   "lesson": "a1-11-l3"
+  },
+  {
+   "q": "___ qui habitez-vous ? (With whom)",
+   "options": [
+    "Qui",
+    "Avec",
+    "Pour",
+    "Chez"
+   ],
+   "answer": 1,
+   "why": "With whom: avec qui.",
+   "kind": "choose",
+   "lesson": "a1-11-l3"
+  },
+  {
+   "q": "Tu t'___ trompée.",
+   "x": "es",
+   "en": "You made a mistake.",
+   "why": "Tu goes with es.",
+   "kind": "gap",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "q": "Ça ___ un an que j'habite ici.",
+   "x": "fait",
+   "en": "I have lived here for a year now.",
+   "why": "The chunk is ça fait ... que.",
+   "kind": "gap",
+   "lesson": "a1-11-l1"
+  },
+  {
+   "q": "Parle-___-il anglais ?",
+   "x": "t",
+   "en": "Does he speak English?",
+   "why": "Add -t- after a vowel.",
+   "kind": "gap",
+   "lesson": "a1-11-l3"
+  },
+  {
+   "q": "Nous nous ___ dépêchés.",
+   "x": "sommes",
+   "en": "We hurried.",
+   "why": "Reflexive verbs use être.",
+   "kind": "gap",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "q": "___-vous ouvrir la porte ? (can you)",
+   "x": "Pouvez",
+   "en": "Can you open the door?",
+   "why": "Pouvoir with vous.",
+   "kind": "gap",
+   "lesson": "a1-11-l3"
+  },
+  {
+   "en": "He has worked here for two years.",
+   "x": "Il travaille ici depuis deux ans.",
+   "alts": [
+    "Ça fait deux ans qu'il travaille ici."
+   ],
+   "why": "Still true, so present and depuis.",
+   "kind": "type",
+   "lesson": "a1-11-l1"
+  },
+  {
+   "en": "Where do you live? (polite)",
+   "x": "Où habitez-vous ?",
+   "alts": [
+    "Vous habitez où ?",
+    "Où est-ce que vous habitez ?"
+   ],
+   "why": "Question word, verb, hyphen, vous.",
+   "kind": "type",
+   "lesson": "a1-11-l3"
+  },
+  {
+   "en": "They (a man and a woman) quarrelled.",
+   "x": "Ils se sont disputés.",
+   "why": "A mixed group takes the masculine plural.",
+   "kind": "type",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "en": "We are going to her place.",
+   "x": "Nous allons chez elle.",
+   "alts": [
+    "On va chez elle."
+   ],
+   "why": "After chez, her is elle.",
+   "kind": "type",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "en": "They did not speak to each other.",
+   "x": "Ils ne se sont pas parlé.",
+   "kind": "order",
+   "lesson": "a1-11-l2"
+  },
+  {
+   "en": "Is there a post office near the bridge?",
+   "x": "Y a-t-il une poste près du pont ?",
+   "kind": "order",
+   "lesson": "a1-11-l3"
+  }
+ ]
+}

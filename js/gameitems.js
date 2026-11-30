@@ -381,7 +381,7 @@ window.GameItems = (function () {
     return idx;
   }
   function index() { return IDX || buildIndex(); }
-  function reset() { IDX = null; GRIND = null; PGRIND = null; }
+  function reset() { IDX = null; GRIND = null; PGRIND = null; GR = null; GR_N = -1; GEN = null; grMem = null; }
 
   // ---- what the round should lean towards ----------------------------------
   // Games are not a separate silo: given a few equally good candidates, take
@@ -1158,21 +1158,22 @@ window.GameItems = (function () {
    * spelled out. Verbos takes verb-in-a-sentence gaps (their SRS id is
    * vt:<inf>:<tense>, whatever kind they were filed under once replayed) and
    * form questions; Palabras takes words; Frases takes sentences. */
-  function missWants(kind, e) {
+  function missWants(kind, e, tile) {
     var id = String(e.id || '');
+    if (kind === 'sgram') return /^gr:/.test(id) && (!tile || id.indexOf('gr:' + tile + ':') === 0);
     if (kind === 'sverb') return /^vt:/.test(id) && (e.kind === 'grammar' || e.kind === 'verb' || e.kind === 'contrast');
     if (kind === 'sword') return e.kind === 'vocab' && /^v:/.test(id);
     if (kind === 'sphrase') return e.kind === 'translate';
-    if (kind === 'smix') return (/^vt:/.test(id) && e.kind !== 'vocab') || e.kind === 'vocab' || e.kind === 'translate';
+    if (kind === 'smix') return /^gr:/.test(id) || (/^vt:/.test(id) && e.kind !== 'vocab') || e.kind === 'vocab' || e.kind === 'translate';
     return kind === e.kind;
   }
-  function missDeck(kind, max) {
+  function missDeck(kind, max, tile) {
     if (!window.ErrorLog) return [];
     var out = [];
     window.ErrorLog.list().forEach(function (e) {
       if (out.length >= (max || 20)) return;
       if (!e.id) return;
-      if (kind && kind !== 'mixed' && !missWants(kind, e)) return;
+      if (kind && kind !== 'mixed' && !missWants(kind, e, tile)) return;
       if (e.es && e.en) {
         out.push({ id: e.id, es: String(e.es), en: String(e.en), cefr: e.cefr || 'B1' });
       } else if (e.front && e.back && e.options && e.options.length > 1) {
@@ -1848,11 +1849,180 @@ window.GameItems = (function () {
     return Object.keys(G.byTheme).map(function (id) { return { id: id, label: themeShort(id), count: G.byTheme[id].length }; });
   }
 
-  /* Jugar: forty-five parts verbs, forty words, fifteen phrases. */
+  /* ---- GRAMÁTICA: THE SIX GRAMMAR TILES ---------------------------------------
+   * Five banks of gap sentences (data/gaps-<tile>.js, tools/es/build-gaps.js: window.ES_GAPS, each
+   * item { k, q, a, o, e, w, b, t, x?, s? }) and a sixth, El o la, generated here from the article
+   * nouns of data/word-rank.js. One question is a sentence with ___ and two to four words to choose
+   * from (typed once it has been answered right, like Verbos). The miss shows `w`, one plain English
+   * line. SRS ids are gr:<tile>:<hash of the sentence>, so a sentence is one card for good; learnt is
+   * permanent, as everywhere. `s` marks a gap that has another answer elsewhere in the bank: the
+   * English then sits under the sentence, because it is what decides. A level is a band: the
+   * player's own band first, one up half as likely, below it a little less. Jugar deals one
+   * question in ten from here (smixItem). */
+  var GR_TILES = ['serestar', 'pasados', 'pronombres', 'subj', 'porpara', 'genero'];
+  var GR_KEY = 'fluidez.grrecent', GR_KEEP = 60, grMem = null, GR = null, GR_N = -1, GEN = null;
+  function grHash(s) {
+    var h = 5381;
+    s = String(s);
+    for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  function grIdOf(g) { return g._id || (g._id = 'gr:' + g.k + ':' + grHash(g.s ? g.q + '|' + g.a : g.q)); }
+  function grRecent() {
+    try { var r = JSON.parse(localStorage.getItem(GR_KEY)); grMem = Array.isArray(r) ? r : []; } catch (e) {}
+    return grMem || (grMem = []);
+  }
+  function grRemember(id) {
+    var r = grRecent().slice();
+    r.push(id);
+    if (r.length > GR_KEEP) r.splice(0, r.length - GR_KEEP);
+    grMem = r;
+    try { localStorage.setItem(GR_KEY, JSON.stringify(r)); } catch (e) {}
+  }
+  function grBank() {
+    var all = window.ES_GAPS || [];
+    if (GR && GR_N === all.length) return GR;
+    GR = {};
+    all.forEach(function (g) {
+      if (!g || !g.k || !g.q || !g.a || !g.o || g.o.length < 2) return;
+      (GR[g.k] = GR[g.k] || []).push(g);
+    });
+    GR_N = all.length;
+    return GR;
+  }
+
+  /* El o la, from the article nouns of the ranked list. Left out: common gender (el and la both
+   * listed for the word, or a word in -ista), feminine nouns that take el (el agua), words whose
+   * meaning changes with the article (el capital, la capital) and anything that is not one
+   * plain singular noun. The tag says what the ending predicts, and 'exc' where it is wrong. */
+  var EL_FEM = 'agua águila alma arma hambre hacha área aula ala ave asma alba ansia aura ancla álgebra hada habla hampa haya harpa ánima asta águilas'.split(' ');
+  var GEN_AMBIG = 'capital policía cura orden frente cometa pendiente guía corte radio margen mañana editorial final moral cólera vocal pie tema parte coma lente'.split(' ');
+  var GEN_COMMON = 'joven colega testigo intérprete líder mártir cónyuge atleta astronauta cineasta poeta profeta pirata monarca patriarca rival guardia fiscal bebé modelo piloto'.split(' ');
+  var GEN_ENTE_OK = 'gente mente fuente puente diente ambiente accidente incidente serpiente corriente oriente occidente continente'.split(' ');
+  var GEN_SUF_F = /(ción|sión|xión|dad|tad|tud|umbre|ie|itis)$/, GEN_SUF_M = /(aje|or|án|ambre)$/;
+  /* where the ending is wrong, only the well known exceptions are dealt (el día, la mano, el problema, la flor); any other mismatch is probably common gender and is left out */
+  var GEN_EXC = 'día mapa planeta tranvía pijama problema tema sistema idioma programa poema clima drama diploma esquema síntoma telegrama lema dilema fantasma trauma mano foto moto flor labor coliflor pie'.split(' ');
+  function genGloss(en) {
+    var g = String(en || '').split(/[;,\/]/)[0].replace(/\([^)]*\)/g, '').replace(/^\s*(the|a|an)\s+/i, '').replace(/\s+/g, ' ').trim();
+    return g && !/^to\s/.test(g) && g.length <= 26 ? g : null;
+  }
+  function genEntries() {
+    if (GEN) return GEN;
+    GEN = [];
+    var WR = window.WORD_RANK, arts = {}, rows = [];
+    if (!WR || !WR.words) return GEN;
+    WR.words.forEach(function (w) {
+      var m = /^(el|la)\s+([^\s\/\[\]*()]+)$/.exec(String(w.es || '').trim());
+      if (!m || w.g || w.sp) return;
+      (arts[m[2]] = arts[m[2]] || {})[m[1]] = 1;
+      rows.push({ art: m[1], n: m[2], w: w });
+    });
+    var seen = {};
+    rows.forEach(function (r) {
+      var n = r.n;
+      if (seen[n] || (arts[n].el && arts[n].la)) return;
+      if (/ista$/.test(n) || GEN_COMMON.indexOf(n) !== -1 || (/(ante|ente)$/.test(n) && GEN_ENTE_OK.indexOf(n) === -1) || GEN_AMBIG.indexOf(n) !== -1 || (r.art === 'el' && EL_FEM.indexOf(n) !== -1)) return;
+      var gl = genGloss(r.w.en);
+      if (!gl) return;
+      if (r.art !== (GEN_SUF_F.test(n) ? 'la' : GEN_SUF_M.test(n) ? 'el' : /o$/.test(n) ? 'el' : /a$/.test(n) ? 'la' : r.art) && GEN_EXC.indexOf(n) === -1) return;
+      seen[n] = 1;
+      var h = parseInt(grHash(n), 36), frame = h % 4, def = frame < 2, art = r.art;
+      var pred = GEN_SUF_F.test(n) ? 'la' : GEN_SUF_M.test(n) ? 'el' : /o$/.test(n) ? 'el' : /a$/.test(n) ? 'la' : null;
+      var tag = !pred ? 'otras' : pred !== art ? 'exc' : GEN_SUF_F.test(n) || GEN_SUF_M.test(n) ? 'suf' : /o$/.test(n) ? 'o' : 'a';
+      var q = [ 'Hablamos sobre ___ ' + n + '.', 'Me interesa ___ ' + n + '.', 'Aquí hay ___ ' + n + '.', 'Necesito ___ ' + n + '.' ][frame];
+      var un = art === 'el' ? 'un' : 'una', anEn = /^[aeiou]/i.test(gl) ? 'an ' : 'a ';
+      var cap = n.charAt(0).toUpperCase() + n.slice(1);
+      var why = cap + ' is ' + (art === 'el' ? 'masculine' : 'feminine') + ', so ' + (def ? art : un) + '.' +
+        (tag === 'exc' ? ' It is an exception: the ending suggests ' + (pred === 'el' ? 'masculine' : 'feminine') + '.' :
+         tag === 'suf' ? ' Nouns ending in -' + (GEN_SUF_F.exec(n) || GEN_SUF_M.exec(n))[1] + ' are usually ' + (art === 'el' ? 'masculine' : 'feminine') + '.' :
+         tag === 'o' ? ' Most nouns in -o are masculine.' : tag === 'a' ? ' Most nouns in -a are feminine.' : '');
+      GEN.push({ k: 'genero', q: q, a: def ? art : un, o: def ? ['el', 'la'] : ['un', 'una'], e: (def ? 'the ' : anEn) + gl,
+                 w: why, b: r.w.c || 'A1', t: tag, r: r.w.r || 0 });
+    });
+    GEN.sort(function (a, b) { return a.r - b.r; });
+    return GEN;
+  }
+  function grPool(tile) { return tile === 'genero' ? genEntries() : (grBank()[tile] || []); }
+  function grHas(tile) { return grPool(tile).length > 0; }
+  function grAvailable(tile) {
+    var pb = bandIx(playerBand());
+    return grPool(tile).some(function (g) { return bandIx(g.b) <= pb + 1; });
+  }
+  function grItem(g, forceChoose) {
+    var id = grIdOf(g), short = g.a.length <= 22 && g.a.split(/\s+/).length <= 3;
+    return { kind: 'grammar', play: (!forceChoose && short && answeredRight(id)) ? 'type' : 'choose', cefr: g.b || 'A1',
+      topic: 'gr:' + g.k, id: id, prompt: g.q.replace(/___+/g, '＿＿＿'), answer: g.a,
+      accept: [g.a].concat(g.x || []), options: E.shuffle(g.o.slice()),
+      sub: g.s ? g.e : null, peek: g.s ? null : g.e || null, note: g.w || null, noteAlt: null,
+      bonus: 20, tile: g.k };
+  }
+  /* opts.tags: the sheet's topic chips (t values to keep; ignored when none of them has an item). */
+  function grammarTileItem(tile, rng, opts) {
+    var pool = grPool(tile);
+    if (!pool.length) return null;
+    var only = opts && opts.tags;
+    if (only && only.length) {
+      var f = pool.filter(function (g) { return only.indexOf(g.t) !== -1; });
+      if (f.length) pool = f;
+    }
+    var pb = bandIx(playerBand());
+    var cands = pool.filter(function (g) { return bandIx(g.b) <= pb + 1; });
+    if (!cands.length) cands = pool;
+    var store = srsStore(), td = window.SRS && window.SRS.today ? window.SRS.today() : Math.floor(Date.now() / 864e5);
+    // learnt is permanent: never dealt again, unless that would leave nothing
+    var live = cands.filter(function (g) { var c = store[grIdOf(g)]; return !(c && c.learnt); });
+    if (live.length) cands = live;
+    var rec = grRecent();
+    var fresh = cands.filter(function (g) { return rec.indexOf(grIdOf(g)) === -1; });
+    if (!fresh.length) {
+      fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(grIdOf(a)) - rec.lastIndexOf(grIdOf(b)); })[0]];
+    }
+    /* the player's band first, one band up half as likely, below it a little less; a miss or a due card first of all */
+    var wOf = function (g) {
+      var d = bandIx(g.b) - pb, w = d === 0 ? 4 : d > 0 ? 2 : 1, c = store[grIdOf(g)];
+      if (c && typeof c === 'object' && !c.learnt) { if (c.consecMiss > 0) w *= 4; else if ((c.due == null ? 0 : c.due) <= td && c.reps > 0) w *= 3; }
+      return w;
+    };
+    var total = fresh.reduce(function (s, g) { return s + wOf(g); }, 0), at = rnd(rng) * total, g0 = fresh[0];
+    for (var i = 0; i < fresh.length; i++) { at -= wOf(fresh[i]); if (at < 0) { g0 = fresh[i]; break; } }
+    grRemember(grIdOf(g0));
+    return grItem(g0);
+  }
+  /* Of one tile: how many sentences, by band and by tag (the sheet's chips), and how many are known. */
+  function gramInfo(tile) {
+    var pool = grPool(tile), store = srsStore(), by = {}, tags = {}, bands = {}, n = 0;
+    pool.forEach(function (g) {
+      tags[g.t] = (tags[g.t] || 0) + 1; bands[g.b] = (bands[g.b] || 0) + 1;
+      if (knownCard(store[grIdOf(g)])) n++;
+    });
+    void by;
+    return { tile: tile, of: pool.length, n: n, tags: tags, bands: bands };
+  }
+  function gramKnown() {
+    var n = 0, of = 0;
+    GR_TILES.forEach(function (t) { var i = gramInfo(t); n += i.n; of += i.of; });
+    return { n: n, of: of };
+  }
+  function gramRound(rng, opts) {
+    var tiles = GR_TILES.filter(grAvailable);
+    for (var i = 0; tiles.length && i < 4; i++) {
+      var it = grammarTileItem(pick(tiles, rng), rng, opts && opts.noTags ? null : opts);
+      if (it) return it;
+    }
+    return null;
+  }
+
+  /* Jugar: forty parts verbs, thirty-five words, fifteen phrases, ten grammar (where a grammar bank has
+   * something at the player's level; otherwise the ten go to the other three in proportion). */
   function smixItem(rung, rng, opts) {
-    var r = rnd(rng);
-    var order = r < 0.45 ? ['sverb', 'sword', 'sphrase']
-              : r < 0.85 ? ['sword', 'sverb', 'sphrase'] : ['sphrase', 'sword', 'sverb'];
+    var r = rnd(rng), gram = GR_TILES.some(grAvailable);
+    if (gram && r < 0.10) {
+      var gi = gramRound(rng, { noTags: true });
+      if (gi) return gi;
+    }
+    r = gram ? (r < 0.10 ? rnd(rng) : (r - 0.10) / 0.90) : r;
+    var order = r < 0.444 ? ['sverb', 'sword', 'sphrase']
+              : r < 0.833 ? ['sword', 'sverb', 'sphrase'] : ['sphrase', 'sword', 'sverb'];
     for (var i = 0; i < order.length; i++) {
       var it = draw(order[i], rung, rng, opts);
       if (it) return it;
@@ -1912,6 +2082,7 @@ window.GameItems = (function () {
       case 'sverb':     return sverbItem(rung, rng, opts);
       case 'sword':     return swordItem(rung, rng, opts);
       case 'sphrase':   return sphraseItem(rung, rng, opts);
+      case 'sgram':     return opts && opts.tile ? grammarTileItem(opts.tile, rng, opts) : gramRound(rng, opts);
       case 'smix':      return smixItem(rung, rng, opts);
       case 'mixed':     return mixedItem(rung, rng, opts);
       default:          return mixedItem(rung, rng, opts);
@@ -2121,6 +2292,7 @@ window.GameItems = (function () {
     listenRate: listenRate, bandForLevel: bandForLevel,
     enKey: enKey, altsFor: altsFor,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, phraseList: phraseList, grindThemes: grindThemes, grindList: grindList, wordTestNext: wordTestNext, wordTestGrade: wordTestGrade, wordTestRight: wordTestRight, wordTestMiss: wordTestMiss, owned: owned, relampagoItem: relampagoItem, OWN_MIN: OWN_MIN,
+    gramTiles: GR_TILES, gramHas: grHas, gramAvailable: grAvailable, gramInfo: gramInfo, gramKnown: gramKnown, gramPool: grPool, gramId: grIdOf,
     contrastDecks: contrastDecks, contrastRound: contrastRound, bothRight: bothRight, bothRightCount: bothRightCount
   };
 })();

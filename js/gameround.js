@@ -433,7 +433,7 @@ window.GameRound = (function () {
         /* Checked AFTER building the item, not before: usedPrompts is keyed by
          * keyOf(), which is the prompt as it ends up on screen, and a deck
          * entry does not know yet whether it will be asked typed or tapped. */
-        var deck = GI.missDeck(cfg.kind, 20);
+        var deck = GI.missDeck(cfg.kind, 20, cfg.tile);
         for (var d = 0; d < 6 && deck.length; d++) {
           var cand = GI.deckItem(deck, rng, { tapFirst: cfg.tapFirst });
           if (cand && !usedPrompts[keyOf(cand)]) { revisit = cand; break; }
@@ -453,7 +453,7 @@ window.GameRound = (function () {
                                 { silent: cfg.silent, tense: cfg.lockTense, tenses: cfg.tenses,
                                   anyBand: cfg.anyBand, theme: cfg.theme, only: cfg.only,
                                   tapFirst: cfg.tapFirst, grind: grindState, themes: cfg.themes,
-                                  count: cfg.count || 0, gkind: cfg.kind });
+                                  count: cfg.count || 0, gkind: cfg.kind, tile: cfg.tile, tags: cfg.tags });
         if (!got) continue;
         fallback = got;
         if (!usedPrompts[keyOf(got)]) { item = got; break; }

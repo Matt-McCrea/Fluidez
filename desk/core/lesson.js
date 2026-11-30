@@ -43,7 +43,7 @@
   }
   /* typed answer result shared by type, gap and order */
   function typedResult(it, given, q) {
-    var g = D.grade(given, { x: it.x, alts: it.alts }), why = it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : '';
+    var g = D.grade(given, { x: it.x, alts: it.alts, tr: it.tr }), why = it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : '';
     var r = { q: q, x: it.x, given: given, rule: it.why || g.note || '' };
     if (g.ok || g.near) {
       var form = closest(it, given);
@@ -97,13 +97,15 @@
 
   function mkChoose(it, li) {
     var opts = it.options || [], ans = typeof it.answer === 'number' ? it.answer : opts.indexOf(it.answer), sel = null, btns = [];
-    if (it.x) { var xl = D.el('div', 'q'); xl.appendChild(D.target(it.x)); var sb = D.sayBtn(it.x); if (sb) { xl.appendChild(document.createTextNode(' ')); xl.appendChild(sb); } li.appendChild(xl); if (it.en) li.appendChild(D.el('div', 'muted small', it.en)); }
+    if (it.x) { var xl = D.el('div', 'q'); xl.appendChild(D.target(it.x)); var sb = D.sayBtn(it.x); if (sb) { xl.appendChild(document.createTextNode(' ')); xl.appendChild(sb); } li.appendChild(xl); }
     if (it.q) li.appendChild(D.el('div', 'q', it.q));
+    if (it.en) li.appendChild(D.el('div', 'muted small', it.en));
     var box = D.el('div', 'opts'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', it.q || it.x || 'Choices');
     opts.forEach(function (o, i) {
       var b = D.btn(o, 'opt', function () { if (u.locked) return; sel = i; paint(); if (u.changed) u.changed(); });
-      b.setAttribute('aria-pressed', 'false'); btns.push(b); box.appendChild(b);
+      b.setAttribute('aria-pressed', 'false'); btns.push(b);
     });
+    btns.map(function (b, k) { return [D.hash((it.q || '') + (it.x || '') + '|' + opts[k] + '|' + k), b]; }).sort(function (a, b) { return a[0] < b[0] ? -1 : 1; }).forEach(function (p) { box.appendChild(p[1]); });
     li.appendChild(box);
     var fb = fbNode(li), why = it.why ? ' <span class="muted">' + D.esc(it.why) + '</span>' : '';
     function paint() { btns.forEach(function (b, i) { b.setAttribute('aria-pressed', i === sel ? 'true' : 'false'); b.classList.remove('good', 'bad'); }); }

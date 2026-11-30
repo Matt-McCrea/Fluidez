@@ -463,9 +463,9 @@
 
     // the shelf
     var grid = el('div', 'arc-grid');
-    var shelf = G.GAMES.filter(function (g) { return FULL() ? !g.shelf : (g.shelf && g.key !== 'jugar'); });
+    var shelf = G.GAMES.filter(function (g) { return FULL() ? !g.shelf : (g.shelf && g.key !== 'jugar' && !g.gram); });
     // Verbos, Palabras, Frases, in that order, which is the order of the goal
-    shelf.forEach(function (g) {
+    var mkTile = function (g) {
       var mk = shelfStats(g);
       var p = mk.p;
       var tile = el('button', 'arc-tile');
@@ -504,10 +504,19 @@
         data.addEventListener('click', function (e) { e.stopPropagation(); stats(mk.g); });
         tile.appendChild(data);
       }
-      grid.appendChild(tile);
-    });
+      return tile;
+    };
+    shelf.forEach(function (g) { grid.appendChild(mkTile(g)); });
     if (!FULL() && window.ESConvo && window.ESConvo.all().length) grid.appendChild(convoTile());
     wrap.appendChild(grid);
+    /* GRAMÁTICA: six tiles under Frases, in their own two-column grid (the chiva colours run again from red). */
+    var gtiles = FULL() ? [] : G.GAMES.filter(function (g) { return g.gram && window.GameItems && window.GameItems.gramHas && window.GameItems.gramHas(g.tile); });
+    if (gtiles.length) {
+      wrap.appendChild(el('div', 'arc-group arc-gram-h', 'Gramática'));
+      var ggrid = el('div', 'arc-grid arc-gram');
+      gtiles.forEach(function (g) { ggrid.appendChild(mkTile(g)); });
+      wrap.appendChild(ggrid);
+    }
     if (!FULL() && window.TenseCheck) wrap.appendChild(progressPanel());
 
     var foot = el('div', 'arc-foot');
@@ -727,6 +736,8 @@
       wrap.appendChild(tchips);
     }
 
+    if (g.gram && window.GameItems && window.GameItems.gramInfo) gramSheet(g, wrap);
+
     var last = lastMode();
     var modes = el('div', 'arc-modes');
     function mode(m, title, note) {
@@ -879,6 +890,7 @@
     if (g.key === 'verbos2') { var ts = chosenTenses(); if (ts.length) extra.tenses = ts; }
     if (g.key === 'palabras') { var wth = chosenWordTheme(); if (wth) extra.theme = wth; }
     if (g.key === 'frases' && focusThemes(chosenFocus()).length) extra.themes = focusThemes(chosenFocus());     // the Jugar mix ignores the focus
+    if (g.gram) { var gt = chosenGramTags(g.key); if (gt.length) extra.tags = gt; }
     G.open(g.key, board, extra);
   }
 
@@ -1030,6 +1042,15 @@
     rf.appendChild(el('span', 'arc-prow-v', T.thousands(ph.n) + ' de ' + T.thousands(ph.of)));
     rf.appendChild(bar(ph.n, ph.of, '#1d7f8c'));
     panel.appendChild(rf);
+    var gk = window.GameItems && window.GameItems.gramKnown ? window.GameItems.gramKnown() : null;
+    if (gk && gk.of) {
+      var rg = el('div', 'arc-prow');
+      rg.appendChild(el('span', 'arc-prow-k', 'Gramática'));
+      rg.appendChild(el('span', 'arc-prow-v', T.thousands(gk.n) + ' de ' + T.thousands(gk.of)));
+      rg.appendChild(bar(gk.n, gk.of, '#0f4fbf'));
+      rg.appendChild(el('span', 'arc-prow-s', 'frases de gramática que ya sabes'));
+      panel.appendChild(rg);
+    }
     return panel;
   }
 
@@ -1296,6 +1317,113 @@
     done.type = 'button';
     done.addEventListener('click', board);
     wrap.appendChild(done);
+    h.appendChild(wrap);
+  }
+
+  /* ---- GRAMÁTICA: the sheet's extras and the "?" card ----------------------------------------
+   * The sheet of a grammar tile adds a level line, topic chips by tag (only when the tile has three
+   * or more tags with fifteen sentences or more, and then every tag with at least five) and the "?"
+   * card (data/grammar-cards.js: when, a table, three examples, the trap), English text with Spanish
+   * examples. Chosen tags are kept per tile under `gtags` in fluidez.arcade. */
+  function chosenGramTags(tile) {
+    var t = loadArc().gtags, a = t && t[tile];
+    return Array.isArray(a) ? a.slice() : [];
+  }
+  function saveGramTags(tile, a) { var o = loadArc(); o.gtags = o.gtags || {}; o.gtags[tile] = a; saveArc(o); }
+  function gramTagLabel(tile, t) {
+    var T = window.GRAMMAR_TILES && window.GRAMMAR_TILES[tile];
+    return (T && T.tags && T.tags[t]) || (t.charAt(0).toUpperCase() + t.slice(1));
+  }
+  function gramSheet(g, wrap) {
+    var GI = window.GameItems, info = GI.gramInfo(g.tile), band = window.Profile ? window.Profile.current() : 'A1';
+    var order = ['A1', 'A2', 'B1', 'B2', 'C1'], bi = Math.max(0, order.indexOf(band));
+    var here = 0;
+    order.forEach(function (b, i) { if (i <= bi + 1) here += info.bands[b] || 0; });
+    wrap.appendChild(el('div', 'arc-progress')).appendChild(el('div', 'arc-progress-all',
+      'Conoces ' + info.n + ' de ' + info.of + ' frases · ' + (here || info.of) + ' en tu nivel (' + band + ') y el siguiente'));
+    if (window.GRAMMAR_CARDS && window.GRAMMAR_CARDS[g.tile]) {
+      var cb = el('button', 'arc-wtbtn', '? Cuándo se usa: la ficha');
+      cb.type = 'button';
+      cb.addEventListener('click', function () { grammarCard(g.tile); });
+      wrap.appendChild(cb);
+    }
+    var tags = Object.keys(info.tags), big = tags.filter(function (t) { return info.tags[t] >= 15; });
+    if (big.length >= 3) {
+      wrap.appendChild(el('div', 'arc-group', 'Temas'));
+      var chips = el('div', 'arc-chips arc-focus-chips'), by = {}, sel = chosenGramTags(g.tile);
+      sel = sel.filter(function (t) { return tags.indexOf(t) !== -1; });
+      var all = el('button', 'arc-chip', 'Todos los temas');
+      all.type = 'button';
+      var paint = function () {
+        all.classList.toggle('on', !sel.length);
+        Object.keys(by).forEach(function (k) { by[k].classList.toggle('on', sel.indexOf(k) !== -1); });
+      };
+      all.addEventListener('click', function () { sel = []; saveGramTags(g.tile, sel); paint(); });
+      chips.appendChild(all);
+      tags.filter(function (t) { return info.tags[t] >= 5; })
+        .sort(function (a, b) { return info.tags[b] - info.tags[a]; }).forEach(function (t) {
+          var b = el('button', 'arc-chip', gramTagLabel(g.tile, t));
+          b.type = 'button';
+          b.addEventListener('click', function () {
+            var i = sel.indexOf(t);
+            if (i === -1) sel.push(t); else sel.splice(i, 1);
+            saveGramTags(g.tile, sel); paint();
+          });
+          by[t] = b; chips.appendChild(b);
+        });
+      paint();
+      wrap.appendChild(chips);
+    }
+  }
+  function practiceGram(tile) {
+    var g = G.GAMES.filter(function (x) { return x.key === tile; })[0];
+    if (!g) return;
+    VIEW = 'round';
+    G.open(g.key, board, { key: modeKey(g, 't'), count: 10, duration: null });
+  }
+  function grammarCard(tile) {
+    var C = window.GRAMMAR_CARDS && window.GRAMMAR_CARDS[tile];
+    if (!C) return;
+    pushView('card');
+    var h = host(); clear(h);
+    var wrap = el('div', 'arc-stats arc-tcard');
+    wrap.style.setProperty('--g', '#0f4fbf');
+    wrap.appendChild(topBar(C.name.es));
+    wrap.appendChild(el('div', 'arc-group', 'When it is used'));
+    var ul = el('ul', 'arc-when');
+    C.when.forEach(function (w) { ul.appendChild(rich(el('li'), w)); });
+    wrap.appendChild(ul);
+    if (C.table) {
+      var box = el('div', 'arc-conj-wrap'), tb = el('table', 'arc-conj'), hd = el('tr');
+      C.table.head.forEach(function (x) { hd.appendChild(el('th', null, x)); });
+      var thead = el('thead'); thead.appendChild(hd); tb.appendChild(thead);
+      var tbody = el('tbody');
+      C.table.rows.forEach(function (r) {
+        var tr = el('tr');
+        r.forEach(function (c, i) { var td = el('td', i === 0 ? 'arc-conj-p' : 'arc-conj-c'); rich(td, c); tr.appendChild(td); });
+        tbody.appendChild(tr);
+      });
+      tb.appendChild(tbody); box.appendChild(tb); wrap.appendChild(box);
+    }
+    wrap.appendChild(el('div', 'arc-group', 'Examples'));
+    C.examples.forEach(function (ex) {
+      var e = el('div', 'arc-ex');
+      e.appendChild(rich(el('div', 'arc-ex-es'), ex.es));
+      e.appendChild(el('div', 'arc-ex-en', ex.en));
+      wrap.appendChild(e);
+    });
+    if (C.trap) {
+      wrap.appendChild(el('div', 'arc-group', 'The trap'));
+      wrap.appendChild(rich(el('p', 'arc-how'), C.trap));
+    }
+    var btns = el('div', 'arc-modes');
+    var pb = el('button', 'arc-mode on');
+    pb.type = 'button';
+    pb.appendChild(el('b', null, 'Practicar · 10 preguntas'));
+    pb.appendChild(el('span', null, 'Tranquilo, sin reloj'));
+    pb.addEventListener('click', function () { practiceGram(tile); });
+    btns.appendChild(pb);
+    wrap.appendChild(btns);
     h.appendChild(wrap);
   }
 

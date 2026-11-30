@@ -574,6 +574,7 @@ function testFor(c, lessons, built) {
 
 // ---------------------------------------------------------------- assemble chapters
 const OPEN = {}; try { fs.readdirSync(R + 'tools/desk/src/es/openings').filter(f => /\.json$/.test(f)).forEach(f => Object.assign(OPEN, JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/openings/' + f, 'utf8')))); } catch (e) { /* none yet */ }
+Object.keys(OPEN).forEach(k => { OPEN[k].intro = String(OPEN[k].intro).replace(/(?:Hold on to (?:this|one idea|this one idea|one thing)|The (?:one|key) (?:idea|thing)(?: to hold on to| to keep)?(?: is)?|Keep (?:this|one idea)(?: in mind)?|Remember|Remember this):\s+(\S)/g, (m, c) => c.toUpperCase()); });
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {

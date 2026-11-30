@@ -1,0 +1,2402 @@
+{
+ "id": "a1-11",
+ "band": "A1",
+ "n": 11,
+ "title": "To me, to you",
+ "goal": "Say what you like, need and feel, how old you are, and give, tell and help people.",
+ "canDo": [
+  "say what you like and how you feel",
+  "say how old you and others are",
+  "say what you need to do, may do and must not do",
+  "say to whom you give, write, ring or explain something"
+ ],
+ "lessons": [
+  {
+   "id": "a1-11-l1",
+   "title": "It seems cold to me",
+   "canDo": "say what you feel and like, and how old someone is",
+   "intro": "In Russian you do not feel something, it is felt to you. Instead of I am cold you say to me cold: Мне хо́лодно. The words for me, you, him and so on are a new set, the dative. This lesson gives you that set, then uses it for feelings, for liking things, and for saying how old someone is. There is no verb and no I.",
+   "words": [
+    {
+     "x": "мне",
+     "en": "to me",
+     "tr": "mne"
+    },
+    {
+     "x": "тебе́",
+     "en": "to you (friend)",
+     "tr": "tibé"
+    },
+    {
+     "x": "ему́",
+     "en": "to him",
+     "tr": "yimú"
+    },
+    {
+     "x": "ей",
+     "en": "to her",
+     "tr": "yey"
+    },
+    {
+     "x": "нам",
+     "en": "to us",
+     "tr": "nam"
+    },
+    {
+     "x": "вам",
+     "en": "to you (polite)",
+     "tr": "vam"
+    },
+    {
+     "x": "им",
+     "en": "to them",
+     "tr": "im"
+    },
+    {
+     "x": "нра́виться, нра́вится, нра́вятся",
+     "en": "to be pleasing",
+     "tr": "nrávitsa, nrávitsa, nrávitsa"
+    },
+    {
+     "x": "ско́лько вам лет?",
+     "en": "how old are you?",
+     "tr": "skólʹka vam let?"
+    },
+    {
+     "x": "год, го́да, лет",
+     "en": "year, years",
+     "tr": "got, góda, let"
+    },
+    {
+     "x": "гру́стно",
+     "en": "sad, it feels sad",
+     "tr": "grústna"
+    },
+    {
+     "x": "ве́село",
+     "en": "fun, it feels fun",
+     "tr": "vésila"
+    },
+    {
+     "x": "интере́сно",
+     "en": "interesting",
+     "tr": "intirésna"
+    },
+    {
+     "x": "ску́чно",
+     "en": "boring",
+     "tr": "skúshna"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "To me, to you"
+    },
+    {
+     "t": "p",
+     "html": "A Russian says <b>Мне хо́лодно</b>, word for word <i>to me cold</i>. The person who feels is in a special form, the dative, the case that answers <b>кому́?</b> (to whom?). Here are the seven forms you need."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "To whom? (dative)"
+     ],
+     "rows": [
+      [
+       "я",
+       "мне"
+      ],
+      [
+       "ты",
+       "тебе́"
+      ],
+      [
+       "он, оно́",
+       "ему́"
+      ],
+      [
+       "она́",
+       "ей"
+      ],
+      [
+       "мы",
+       "нам"
+      ],
+      [
+       "вы",
+       "вам"
+      ],
+      [
+       "они́",
+       "им"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Feelings are short words you know from the weather: хо́лодно, жа́рко. Add <b>гру́стно</b> (sad), <b>ве́село</b> (fun), <b>интере́сно</b>, <b>ску́чно</b> (said skúshna)."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Мне хо́лодно.",
+       "en": "I am cold.",
+       "tr": "Mne khóladna."
+      },
+      {
+       "x": "Тебе́ жа́рко?",
+       "en": "Are you hot? (friend)",
+       "tr": "Tibé zhárka?"
+      },
+      {
+       "x": "Ему́ ску́чно.",
+       "en": "He is bored.",
+       "tr": "Yimú skúshna."
+      },
+      {
+       "x": "Ей интере́сно.",
+       "en": "She is interested.",
+       "tr": "Yey intirésna."
+      },
+      {
+       "x": "Нам ве́село.",
+       "en": "We are having fun.",
+       "tr": "Nam vésila."
+      },
+      {
+       "x": "Вам хо́лодно?",
+       "en": "Are you cold? (polite)",
+       "tr": "Vam khóladna?"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Liking: нра́виться"
+    },
+    {
+     "t": "p",
+     "html": "The thing you like is the subject, and you are the one it pleases. <b>Мне нра́вится сад</b> is the garden pleases me. So the verb agrees with the thing: one thing <b>нра́вится</b>, several things <b>нра́вятся</b>. In the past it is <b>нра́вился, нра́вилась, нра́вились</b>, and <b>понра́вился</b> means I saw it and liked it."
+    },
+    {
+     "t": "table",
+     "head": [
+      "One thing",
+      "Several things"
+     ],
+     "rows": [
+      [
+       "Мне нра́вится э́тот сад.",
+       "Мне нра́вятся цветы́."
+      ],
+      [
+       "Ей нра́вится чай.",
+       "Ей нра́вятся кни́ги."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Нам нра́вится Томск.",
+       "en": "We like Tomsk.",
+       "tr": "Nam nrávitsa Tomsk."
+      },
+      {
+       "x": "Мне понра́вился э́тот фильм.",
+       "en": "I liked this film.",
+       "tr": "Mne panrávilsya état filʹm."
+      },
+      {
+       "x": "Ей понра́вилась Москва́.",
+       "en": "She liked Moscow.",
+       "tr": "Yey panrávilasʹ Maskvá."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How old"
+    },
+    {
+     "t": "p",
+     "html": "Age uses the dative too: <b>Мне два́дцать де́вять лет</b>. To ask: <b>Ско́лько вам лет?</b> The word for year follows the rule from chapter 8: <b>год</b> after one, <b>го́да</b> after two to four, <b>лет</b> after five and more."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Number",
+      "Word",
+      "Example"
+     ],
+     "rows": [
+      [
+       "21",
+       "год",
+       "Мне два́дцать оди́н год."
+      ],
+      [
+       "2, 3, 4, 34",
+       "го́да",
+       "Ей три́дцать четы́ре го́да."
+      ],
+      [
+       "5 to 20, 29",
+       "лет",
+       "Ему́ де́вять лет."
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Use <b>люби́ть</b> for love that lasts (Я люблю́ Ти́му) and <b>нра́виться</b> for what pleases you now. Never say Я нра́влюсь чай, and never Я холо́дный for I am cold: that says what kind of person you are."
+    }
+   ],
+   "rules": [
+    "мне, тебе́, ему́, ей, нам, вам, им: to whom? The one who feels or is pleased.",
+    "Мне хо́лодно: no verb, no я.",
+    "Мне нра́вится one thing, мне нра́вятся several things. люби́ть is for deep love.",
+    "Age: мне два́дцать лет. год, го́да, лет as with numbers in chapter 8."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the word that fits.",
+     "items": [
+      {
+       "q": "___ хо́лодно.",
+       "en": "I am cold.",
+       "options": [
+        "Мне",
+        "Я",
+        "Меня́"
+       ],
+       "answer": 0,
+       "why": "The one who feels is in the dative: мне."
+      },
+      {
+       "q": "Ей ___ цветы́.",
+       "en": "She likes flowers.",
+       "options": [
+        "нра́вится",
+        "нра́вятся",
+        "нра́вишься"
+       ],
+       "answer": 1,
+       "why": "Цветы́ is several things: нра́вятся."
+      },
+      {
+       "q": "Ти́ма, ___ жа́рко?",
+       "en": "Tima, are you hot?",
+       "options": [
+        "ты",
+        "тебя́",
+        "тебе́"
+       ],
+       "answer": 2,
+       "why": "The one who feels is in the dative: тебе́."
+      },
+      {
+       "q": "Мне два́дцать де́вять ___.",
+       "en": "I am twenty-nine.",
+       "options": [
+        "лет",
+        "го́да",
+        "год"
+       ],
+       "answer": 0,
+       "why": "After five and more: лет."
+      },
+      {
+       "q": "Ей три́дцать четы́ре ___.",
+       "en": "She is thirty-four.",
+       "options": [
+        "лет",
+        "год",
+        "го́да"
+       ],
+       "answer": 2,
+       "why": "After two, three and four: го́да."
+      },
+      {
+       "q": "___ ску́чно?",
+       "en": "Are you bored? (polite)",
+       "options": [
+        "Вы",
+        "Вам",
+        "Вас"
+       ],
+       "answer": 1,
+       "why": "The one who feels is in the dative: вам."
+      },
+      {
+       "q": "Мне ___ чай.",
+       "en": "I like tea.",
+       "options": [
+        "нра́вится",
+        "нра́влюсь",
+        "нра́вятся"
+       ],
+       "answer": 0,
+       "why": "Чай is one thing: нра́вится."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Write the pronoun or word",
+     "help": "Write the word that fits.",
+     "items": [
+      {
+       "q": "___ гру́стно. (он)",
+       "x": "Ему́",
+       "alts": [],
+       "en": "He is sad.",
+       "why": "To him: ему́."
+      },
+      {
+       "q": "___ жа́рко? (вы)",
+       "x": "Вам",
+       "alts": [],
+       "en": "Are you hot? (polite)",
+       "why": "To you, polite: вам."
+      },
+      {
+       "q": "___ ве́село. (мы)",
+       "x": "Нам",
+       "alts": [],
+       "en": "We are having fun.",
+       "why": "To us: нам."
+      },
+      {
+       "q": "Ей ___ цветы́. (нра́виться)",
+       "x": "нра́вятся",
+       "alts": [],
+       "en": "She likes flowers.",
+       "why": "Several things: нра́вятся."
+      },
+      {
+       "q": "Ско́лько ___ лет? (ты)",
+       "x": "тебе́",
+       "alts": [],
+       "en": "How old are you? (friend)",
+       "why": "To you: тебе́."
+      },
+      {
+       "q": "Ему́ де́вять ___.",
+       "x": "лет",
+       "alts": [],
+       "en": "He is nine.",
+       "why": "After five and more: лет."
+      },
+      {
+       "q": "Мне два́дцать оди́н ___.",
+       "x": "год",
+       "alts": [],
+       "en": "I am twenty-one.",
+       "why": "After one: год."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Feelings and ages",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "I am cold.",
+       "x": "Мне хо́лодно.",
+       "alts": [],
+       "why": "To me cold: мне хо́лодно.",
+       "tr": "Mne khóladna."
+      },
+      {
+       "en": "Is she bored?",
+       "x": "Ей ску́чно?",
+       "alts": [],
+       "why": "To her bored: ей ску́чно.",
+       "tr": "Yey skúshna?"
+      },
+      {
+       "en": "We like this garden.",
+       "x": "Нам нра́вится э́тот сад.",
+       "alts": [],
+       "why": "Сад is one thing: нра́вится.",
+       "tr": "Nam nrávitsa état sat."
+      },
+      {
+       "en": "How old are you? (polite)",
+       "x": "Ско́лько вам лет?",
+       "alts": [],
+       "why": "To you, polite: вам.",
+       "tr": "Skólʹka vam let?"
+      },
+      {
+       "en": "He is nine years old.",
+       "x": "Ему́ де́вять лет.",
+       "alts": [
+        "Ему́ 9 лет."
+       ],
+       "why": "To him nine years: ему́ де́вять лет.",
+       "tr": "Yimú dévitʹ let."
+      },
+      {
+       "en": "I like flowers.",
+       "x": "Мне нра́вятся цветы́.",
+       "alts": [],
+       "why": "Several things: нра́вятся.",
+       "tr": "Mne nrávitsa tsvitý."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "help": "Match each Russian word with its English.",
+     "items": [
+      {
+       "x": "мне",
+       "en": "to me",
+       "tr": "mne"
+      },
+      {
+       "x": "ему́",
+       "en": "to him",
+       "tr": "yimú"
+      },
+      {
+       "x": "ей",
+       "en": "to her",
+       "tr": "yey"
+      },
+      {
+       "x": "нам",
+       "en": "to us",
+       "tr": "nam"
+      },
+      {
+       "x": "вам",
+       "en": "to you (polite)",
+       "tr": "vam"
+      },
+      {
+       "x": "им",
+       "en": "to them",
+       "tr": "im"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l2",
+   "title": "To Vera, to Ivan",
+   "canDo": "say to whom you give, write, ring or explain something",
+   "intro": "The dative is the case of the person who receives. You give a present to Vera, write to Ivan, ring Mum. In this lesson you learn the dative endings of names and nouns, a handful of verbs that take it, and the little word к for going to a person's place. The question to remember is кому́? to whom?",
+   "words": [
+    {
+     "x": "кому́",
+     "en": "to whom",
+     "tr": "kamú"
+    },
+    {
+     "x": "дать, дал, дала́",
+     "en": "to give",
+     "tr": "datʹ, dal, dalá"
+    },
+    {
+     "x": "подари́ть",
+     "en": "to give as a present",
+     "tr": "padarítʹ"
+    },
+    {
+     "x": "показа́ть",
+     "en": "to show",
+     "tr": "pakazátʹ"
+    },
+    {
+     "x": "звони́ть, звоню́, звони́шь, звоня́т",
+     "en": "to ring, phone",
+     "tr": "zvanítʹ, zvanyú, zvaníshʹ, zvanyát"
+    },
+    {
+     "x": "помога́ть, помога́ю, помога́ешь, помога́ют",
+     "en": "to help",
+     "tr": "pamagátʹ, pamagáyu, pamagáyishʹ, pamagáyut"
+    },
+    {
+     "x": "отве́тить",
+     "en": "to answer",
+     "tr": "atvétitʹ"
+    },
+    {
+     "x": "к Ве́ре",
+     "en": "to Vera's place",
+     "tr": "k Véri"
+    },
+    {
+     "x": "Ива́ну",
+     "en": "to Ivan",
+     "tr": "Ivánu"
+    },
+    {
+     "x": "ма́ме",
+     "en": "to mum",
+     "tr": "mámi"
+    },
+    {
+     "x": "пода́рок",
+     "en": "present",
+     "tr": "padárak"
+    },
+    {
+     "x": "но́мер",
+     "en": "number",
+     "tr": "nómir"
+    },
+    {
+     "x": "по телефо́ну",
+     "en": "on the phone",
+     "tr": "pa tilifónu"
+    },
+    {
+     "x": "го́лос",
+     "en": "voice",
+     "tr": "gólas"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Кому́? To whom?"
+    },
+    {
+     "t": "p",
+     "html": "Dative endings are short. Masculine and neuter nouns take <b>-у</b> or <b>-ю</b>. Feminine nouns take <b>-е</b> or <b>-и</b>. You have already seen one: <b>Ива́ну</b> on the letter in the greenhouse."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Basic form",
+      "To whom? (кому́?)"
+     ],
+     "rows": [
+      [
+       "brother",
+       "брат",
+       "бра́ту"
+      ],
+      [
+       "Lev",
+       "Лев",
+       "Льву"
+      ],
+      [
+       "teacher",
+       "учи́тель",
+       "учи́телю"
+      ],
+      [
+       "Ivan",
+       "Ива́н",
+       "Ива́ну"
+      ],
+      [
+       "Vera",
+       "Ве́ра",
+       "Ве́ре"
+      ],
+      [
+       "mum",
+       "ма́ма",
+       "ма́ме"
+      ],
+      [
+       "Lidiya",
+       "Ли́дия",
+       "Ли́дии"
+      ],
+      [
+       "Nina Pavlovna",
+       "Ни́на Па́вловна",
+       "Ни́не Па́вловне"
+      ],
+      [
+       "Ivan Sergeyevich",
+       "Ива́н Серге́евич",
+       "Ива́ну Серге́евичу"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Words in -а take -е, words in -ия take -и. For she-words the dative looks like the where-form (о Ве́ре): the question and the verb tell you which it is."
+    },
+    {
+     "t": "h",
+     "text": "Verbs that take the dative"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb",
+      "Past: he, she, they"
+     ],
+     "rows": [
+      [
+       "дать (give)",
+       "дал, дала́, да́ли"
+      ],
+      [
+       "подари́ть (give a present)",
+       "подари́л, подари́ла, подари́ли"
+      ],
+      [
+       "показа́ть (show)",
+       "показа́л, показа́ла, показа́ли"
+      ],
+      [
+       "написа́ть (write)",
+       "написа́л, написа́ла, написа́ли"
+      ],
+      [
+       "сказа́ть (say)",
+       "сказа́л, сказа́ла, сказа́ли"
+      ],
+      [
+       "отве́тить (answer)",
+       "отве́тил, отве́тила, отве́тили"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>звони́ть</b> (ring) and <b>помога́ть</b> (help) also take the dative, where English has a plain object: <b>Я звоню́ Ве́ре</b>, <b>Ти́ма помога́ет ма́ме</b>. They have present forms: звоню́, звони́шь, звоня́т and помога́ю, помога́ешь, помога́ют."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Я звоню́ Ве́ре.",
+       "en": "I am ringing Vera.",
+       "tr": "Ya zvanyú Véri."
+      },
+      {
+       "x": "Ти́ма помога́ет ма́ме.",
+       "en": "Tima helps Mum.",
+       "tr": "Tíma pamagáyit mámi."
+      },
+      {
+       "x": "Анто́н показа́л письмо́ Ни́не Па́вловне.",
+       "en": "Anton showed the letter to Nina Pavlovna.",
+       "tr": "Antón pakazál pisʹmó Níni Pávlavni."
+      },
+      {
+       "x": "Э́мма написа́ла письмо́ Ли́дии.",
+       "en": "Emma wrote a letter to Lidiya.",
+       "tr": "Émma napisála pisʹmó Lídii."
+      },
+      {
+       "x": "Ве́ра подари́ла Ти́ме кни́гу.",
+       "en": "Vera gave Tima a book as a present.",
+       "tr": "Véra padaríla Tími knígu."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "К: going to a person"
+    },
+    {
+     "t": "p",
+     "html": "To go to see a person, use <b>к</b> and the dative. It is the people version of в and на, and it has partners for where and from."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Where? (у)",
+      "Where to? (к)",
+      "From? (от)"
+     ],
+     "rows": [
+      [
+       "у Ве́ры",
+       "к Ве́ре",
+       "от Ве́ры"
+      ],
+      [
+       "у Анто́на",
+       "к Анто́ну",
+       "от Анто́на"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "note",
+     "html": "Do not say Я звоню́ Ве́ру or в Ве́ру for going to see her: it is Ве́ре and к Ве́ре. And звони́т has the stress on the last syllable, never зво́нит."
+    }
+   ],
+   "rules": [
+    "Dative, кому́?: he and it words take -у or -ю, she words take -е or -и.",
+    "Ли́дия becomes Ли́дии. Ни́на Па́вловна becomes Ни́не Па́вловне.",
+    "звони́ть, помога́ть, отве́тить, дать, показа́ть, написа́ть, сказа́ть: the person is in the dative.",
+    "к + dative: going to a person. у + genitive: at a person's. от + genitive: from a person."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Which form?",
+     "help": "Pick the form that fits.",
+     "items": [
+      {
+       "q": "Я звоню́ ___.",
+       "en": "I am ringing Vera.",
+       "options": [
+        "Ве́ру",
+        "Ве́ре",
+        "Ве́ры"
+       ],
+       "answer": 1,
+       "why": "Звони́ть takes the dative: Ве́ре."
+      },
+      {
+       "q": "Ти́ма идёт ___ Ве́ре.",
+       "en": "Tima is going to Vera's.",
+       "options": [
+        "к",
+        "в",
+        "у"
+       ],
+       "answer": 0,
+       "why": "Going to a person is к and the dative."
+      },
+      {
+       "q": "Ве́ра подари́ла ___ кни́гу.",
+       "en": "Vera gave Tima a book as a present.",
+       "options": [
+        "Ти́ме",
+        "Ти́му",
+        "Ти́мы"
+       ],
+       "answer": 0,
+       "why": "The person who receives is in the dative: Ти́ме."
+      },
+      {
+       "q": "Мы написа́ли письмо́ ___.",
+       "en": "We wrote a letter to Lidiya.",
+       "options": [
+        "Ли́дию",
+        "Ли́дия",
+        "Ли́дии"
+       ],
+       "answer": 2,
+       "why": "The person written to is in the dative: Ли́дии."
+      },
+      {
+       "q": "Э́то письмо́ ___.",
+       "en": "This letter is from Vera.",
+       "options": [
+        "к Ве́ре",
+        "от Ве́ры",
+        "Ве́ре"
+       ],
+       "answer": 1,
+       "why": "From a person is от and the genitive."
+      },
+      {
+       "q": "Ти́ма ___ ма́ме.",
+       "en": "Tima helps Mum.",
+       "options": [
+        "помога́ть",
+        "помога́ют",
+        "помога́ет"
+       ],
+       "answer": 2,
+       "why": "Tima is one person: помога́ет."
+      },
+      {
+       "q": "Анто́н ___ ключ Ни́не Па́вловне.",
+       "en": "Anton showed the key to Nina Pavlovna.",
+       "options": [
+        "показа́ла",
+        "показа́л",
+        "показа́ли"
+       ],
+       "answer": 1,
+       "why": "Anton is a man: показа́л."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Write the dative",
+     "help": "Write the name or noun in brackets in the form that answers кому́?",
+     "items": [
+      {
+       "q": "Я звоню́ ___. (Ве́ра)",
+       "x": "Ве́ре",
+       "alts": [],
+       "en": "I am ringing Vera.",
+       "why": "Ending а becomes е."
+      },
+      {
+       "q": "Ти́ма показа́л ключ ___. (Ива́н)",
+       "x": "Ива́ну",
+       "alts": [],
+       "en": "Tima showed the key to Ivan.",
+       "why": "A he-word takes у."
+      },
+      {
+       "q": "Ве́ра помога́ет ___. (ма́ма)",
+       "x": "ма́ме",
+       "alts": [],
+       "en": "Vera helps Mum.",
+       "why": "Ending а becomes е."
+      },
+      {
+       "q": "Мы идём к ___. (Анто́н)",
+       "x": "Анто́ну",
+       "alts": [],
+       "en": "We are going to Anton's.",
+       "why": "К takes the dative: у."
+      },
+      {
+       "q": "Я написа́ла письмо́ ___. (Ли́дия)",
+       "x": "Ли́дии",
+       "alts": [],
+       "en": "I wrote a letter to Lidiya.",
+       "why": "Ending ия becomes ии."
+      },
+      {
+       "q": "Э́мма отве́тила ___. (Ни́на Па́вловна)",
+       "x": "Ни́не Па́вловне",
+       "alts": [],
+       "en": "Emma answered Nina Pavlovna.",
+       "why": "Both names take е."
+      },
+      {
+       "q": "Ти́ма идёт к ___. (Лев)",
+       "x": "Льву",
+       "alts": [],
+       "en": "Tima is going to Lev's.",
+       "why": "Лев becomes Льву."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "To whom?",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "I am ringing Mum.",
+       "x": "Я звоню́ ма́ме.",
+       "alts": [],
+       "why": "Звони́ть takes the dative.",
+       "tr": "Ya zvanyú mámi."
+      },
+      {
+       "en": "Vera helps Tima.",
+       "x": "Ве́ра помога́ет Ти́ме.",
+       "alts": [],
+       "why": "Помога́ть takes the dative.",
+       "tr": "Véra pamagáyit Tími."
+      },
+      {
+       "en": "Emma wrote a letter to Ivan Sergeyevich.",
+       "x": "Э́мма написа́ла письмо́ Ива́ну Серге́евичу.",
+       "alts": [
+        "Э́мма написа́ла Ива́ну Серге́евичу письмо́."
+       ],
+       "why": "Both names take у.",
+       "tr": "Émma napisála pisʹmó Ivánu Sirgéyivichu."
+      },
+      {
+       "en": "We are going to Vera's.",
+       "x": "Мы идём к Ве́ре.",
+       "alts": [],
+       "why": "К and the dative for a person.",
+       "tr": "My idyóm k Véri."
+      },
+      {
+       "en": "Anton gave Lev a book as a present.",
+       "x": "Анто́н подари́л Льву кни́гу.",
+       "alts": [
+        "Анто́н подари́л кни́гу Льву."
+       ],
+       "why": "Лев becomes Льву.",
+       "tr": "Antón padaríl Lʹvu knígu."
+      },
+      {
+       "en": "Who are you ringing? (friend)",
+       "x": "Кому́ ты звони́шь?",
+       "alts": [
+        "Кому́ звони́шь?"
+       ],
+       "why": "Кому́ asks to whom.",
+       "tr": "Kamú ty zvaníshʹ?"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "help": "Match each Russian word with its English.",
+     "items": [
+      {
+       "x": "подари́ть",
+       "en": "to give as a present",
+       "tr": "padarítʹ"
+      },
+      {
+       "x": "показа́ть",
+       "en": "to show",
+       "tr": "pakazátʹ"
+      },
+      {
+       "x": "звони́ть",
+       "en": "to ring",
+       "tr": "zvanítʹ"
+      },
+      {
+       "x": "помога́ть",
+       "en": "to help",
+       "tr": "pamagátʹ"
+      },
+      {
+       "x": "отве́тить",
+       "en": "to answer",
+       "tr": "atvétitʹ"
+      },
+      {
+       "x": "пода́рок",
+       "en": "present",
+       "tr": "padárak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l3",
+   "title": "Need, may, must not",
+   "canDo": "say what you need, may do and must not do",
+   "intro": "How do you say what you must do, may do and must not do? Russian uses the same pattern as feelings: the person is in the dative, then a short word, then the infinitive. Мне ну́жно, вам мо́жно, ему́ нельзя́. You will also say what you need, a key, a cup, time, and learn that the word for needed agrees with the thing.",
+   "words": [
+    {
+     "x": "мне ну́жно",
+     "en": "I need to",
+     "tr": "mne núzhna"
+    },
+    {
+     "x": "на́до",
+     "en": "need to, must",
+     "tr": "náda"
+    },
+    {
+     "x": "мо́жно",
+     "en": "may, it is allowed",
+     "tr": "mózhna"
+    },
+    {
+     "x": "нельзя́",
+     "en": "must not, it is not allowed",
+     "tr": "nilʹzyá"
+    },
+    {
+     "x": "ну́жен, нужна́, ну́жно, нужны́",
+     "en": "needed (he, she, it, they)",
+     "tr": "núzhyn, nuzhná, núzhna, nuzhný"
+    },
+    {
+     "x": "кури́ть",
+     "en": "to smoke",
+     "tr": "kurítʹ"
+    },
+    {
+     "x": "фотографи́ровать",
+     "en": "to take photos",
+     "tr": "fatagrafíravatʹ"
+    },
+    {
+     "x": "взять",
+     "en": "to take",
+     "tr": "vzyatʹ"
+    },
+    {
+     "x": "по́мощь",
+     "en": "help",
+     "tr": "pómashchʹ"
+    },
+    {
+     "x": "сове́т",
+     "en": "advice",
+     "tr": "savét"
+    },
+    {
+     "x": "пора́",
+     "en": "it is time to",
+     "tr": "pará"
+    },
+    {
+     "x": "поня́тно",
+     "en": "I see, clear",
+     "tr": "panyátna"
+    },
+    {
+     "x": "коне́чно",
+     "en": "of course",
+     "tr": "kanyéshna"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Must, may, must not"
+    },
+    {
+     "t": "p",
+     "html": "Three short words, no verb and no I. The person goes in the dative, then comes the word, then the infinitive."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Word",
+      "Means",
+      "Example"
+     ],
+     "rows": [
+      [
+       "ну́жно, на́до",
+       "need to, have to",
+       "Мне ну́жно позвони́ть."
+      ],
+      [
+       "мо́жно",
+       "may, it is allowed",
+       "Вам мо́жно взять ключ."
+      ],
+      [
+       "нельзя́",
+       "must not, it is forbidden",
+       "Здесь нельзя́ кури́ть."
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Without a person it is general: <b>Здесь нельзя́ кури́ть</b> means smoking is not allowed here. <b>Мо́жно?</b> alone is May I? <b>Нельзя́</b> is the word for forbidden: do not say не мо́жно."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Мне ну́жно позвони́ть Ве́ре.",
+       "en": "I need to ring Vera.",
+       "tr": "Mne núzhna pazvanítʹ Véri."
+      },
+      {
+       "x": "Вам на́до отве́тить Ли́дии.",
+       "en": "You need to answer Lidiya. (polite)",
+       "tr": "Vam náda atvétitʹ Lídii."
+      },
+      {
+       "x": "Здесь нельзя́ фотографи́ровать.",
+       "en": "You must not take photos here.",
+       "tr": "Zdesʹ nilʹzyá fatagrafíravatʹ."
+      },
+      {
+       "x": "Мо́жно взять ключ?",
+       "en": "May I take the key?",
+       "tr": "Mózhna vzyatʹ klyuch?"
+      },
+      {
+       "x": "Ему́ ну́жно бы́ло идти́ домо́й.",
+       "en": "He needed to go home.",
+       "tr": "Yimú núzhna býla ittí damóy."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Needed things"
+    },
+    {
+     "t": "p",
+     "html": "To say you need a thing, use the short word for needed, and it agrees with the thing. The person who needs is in the dative: the thing is the subject, as with нра́виться."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Thing",
+      "Needed",
+      "Example"
+     ],
+     "rows": [
+      [
+       "ключ (he)",
+       "ну́жен",
+       "Ему́ ну́жен ключ."
+      ],
+      [
+       "ча́шка (she)",
+       "нужна́",
+       "Мне нужна́ ча́шка."
+      ],
+      [
+       "вре́мя (it)",
+       "ну́жно",
+       "Нам ну́жно вре́мя."
+      ],
+      [
+       "де́ньги (they)",
+       "нужны́",
+       "Им нужны́ де́ньги."
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For one task that must be done and finished, use the finished verb: <b>Мне ну́жно позвони́ть</b>. For a habit or a ban, use the unfinished verb: <b>Здесь нельзя́ кури́ть</b>. Learn them as model lines."
+    },
+    {
+     "t": "note",
+     "html": "Do not say Я ну́жен чай: that says the tea needs you. Do not add есть: it is Мне ну́жно, not Мне есть ну́жно. For the past add бы́ло: Мне ну́жно бы́ло позвони́ть. Say коне́чно as kanyéshna."
+    }
+   ],
+   "rules": [
+    "Мне ну́жно or на́до + infinitive: I need to.",
+    "Вам мо́жно + infinitive: you may. Здесь нельзя́ + infinitive: it is forbidden.",
+    "Мне нужна́ ча́шка: ну́жен (he), нужна́ (she), ну́жно (it), нужны́ (they).",
+    "Past: add бы́ло: Мне ну́жно бы́ло позвони́ть."
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Need, may or must not?",
+     "help": "Pick the word that fits.",
+     "items": [
+      {
+       "q": "Здесь ___ кури́ть.",
+       "en": "Smoking is not allowed here.",
+       "options": [
+        "ну́жно",
+        "нельзя́",
+        "не мо́жно"
+       ],
+       "answer": 1,
+       "why": "Forbidden is нельзя́."
+      },
+      {
+       "q": "Мне ___ позвони́ть Ве́ре.",
+       "en": "I need to ring Vera.",
+       "options": [
+        "нельзя́",
+        "нужны́",
+        "ну́жно"
+       ],
+       "answer": 2,
+       "why": "I need to: мне ну́жно."
+      },
+      {
+       "q": "Ему́ ___ ключ.",
+       "en": "He needs a key.",
+       "options": [
+        "ну́жно",
+        "нужна́",
+        "ну́жен"
+       ],
+       "answer": 2,
+       "why": "Ключ is he: ну́жен."
+      },
+      {
+       "q": "Нам ___ де́ньги.",
+       "en": "We need money.",
+       "options": [
+        "ну́жен",
+        "нужны́",
+        "нужна́"
+       ],
+       "answer": 1,
+       "why": "Де́ньги is plural: нужны́."
+      },
+      {
+       "q": "Мне ___ ча́шка.",
+       "en": "I need a cup.",
+       "options": [
+        "нужна́",
+        "ну́жно",
+        "ну́жен"
+       ],
+       "answer": 0,
+       "why": "Ча́шка is she: нужна́."
+      },
+      {
+       "q": "___ взять ключ?",
+       "en": "May I take the key?",
+       "options": [
+        "Мо́жно",
+        "Нельзя́",
+        "На́до"
+       ],
+       "answer": 0,
+       "why": "May I is мо́жно."
+      },
+      {
+       "q": "Вчера́ мне ___ бы́ло позвони́ть.",
+       "en": "Yesterday I needed to ring.",
+       "options": [
+        "нужна́",
+        "ну́жен",
+        "ну́жно"
+       ],
+       "answer": 2,
+       "why": "A task, not a thing: ну́жно бы́ло."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Write the word",
+     "help": "Write the word that fits.",
+     "items": [
+      {
+       "q": "Мне ___ позвони́ть Ли́де.",
+       "x": "ну́жно",
+       "alts": [
+        "на́до"
+       ],
+       "en": "I need to ring Lida.",
+       "why": "I need to: ну́жно or на́до."
+      },
+      {
+       "q": "Здесь ___ фотографи́ровать.",
+       "x": "нельзя́",
+       "alts": [],
+       "en": "You must not take photos here.",
+       "why": "Forbidden is нельзя́."
+      },
+      {
+       "q": "Ей ___ кни́га.",
+       "x": "нужна́",
+       "alts": [],
+       "en": "She needs a book.",
+       "why": "Кни́га is she: нужна́."
+      },
+      {
+       "q": "Им ___ вре́мя.",
+       "x": "ну́жно",
+       "alts": [],
+       "en": "They need time.",
+       "why": "Вре́мя is it: ну́жно."
+      },
+      {
+       "q": "Тебе́ ___ ключи́?",
+       "x": "нужны́",
+       "alts": [],
+       "en": "Do you need the keys? (friend)",
+       "why": "Ключи́ is plural: нужны́."
+      },
+      {
+       "q": "Вам ___ взять ключ.",
+       "x": "мо́жно",
+       "alts": [],
+       "en": "You may take the key. (polite)",
+       "why": "Allowed is мо́жно."
+      },
+      {
+       "q": "Анто́ну ___ по́мощь.",
+       "x": "нужна́",
+       "alts": [],
+       "en": "Anton needs help.",
+       "why": "По́мощь is she: нужна́."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "What you need and may do",
+     "help": "Type the Russian.",
+     "items": [
+      {
+       "en": "I need to go home.",
+       "x": "Мне ну́жно идти́ домо́й.",
+       "alts": [
+        "Мне на́до идти́ домо́й."
+       ],
+       "why": "Мне ну́жно and the infinitive.",
+       "tr": "Mne núzhna ittí damóy."
+      },
+      {
+       "en": "May I take the key?",
+       "x": "Мо́жно взять ключ?",
+       "alts": [],
+       "why": "Мо́жно and the infinitive.",
+       "tr": "Mózhna vzyatʹ klyuch?"
+      },
+      {
+       "en": "You must not smoke here.",
+       "x": "Здесь нельзя́ кури́ть.",
+       "alts": [
+        "Нельзя́ здесь кури́ть.",
+        "Кури́ть здесь нельзя́.",
+        "Здесь кури́ть нельзя́."
+       ],
+       "why": "Нельзя́ is forbidden.",
+       "tr": "Zdesʹ nilʹzyá kurítʹ."
+      },
+      {
+       "en": "He needs a cup.",
+       "x": "Ему́ нужна́ ча́шка.",
+       "alts": [],
+       "why": "Ча́шка is she: нужна́.",
+       "tr": "Yimú nuzhná cháshka."
+      },
+      {
+       "en": "We need time.",
+       "x": "Нам ну́жно вре́мя.",
+       "alts": [],
+       "why": "Вре́мя is it: ну́жно.",
+       "tr": "Nam núzhna vrémya."
+      },
+      {
+       "en": "Tima needed to answer Mum.",
+       "x": "Ти́ме ну́жно бы́ло отве́тить ма́ме.",
+       "alts": [
+        "Ти́ме на́до бы́ло отве́тить ма́ме."
+       ],
+       "why": "Past: add бы́ло.",
+       "tr": "Tími núzhna býla atvétitʹ mámi."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "help": "Put the words in the right order.",
+     "items": [
+      {
+       "en": "Smoking is not allowed here.",
+       "x": "Здесь нельзя́ кури́ть.",
+       "tr": "Zdesʹ nilʹzyá kurítʹ."
+      },
+      {
+       "en": "I need to ring Vera.",
+       "x": "Мне ну́жно позвони́ть Ве́ре.",
+       "tr": "Mne núzhna pazvanítʹ Véri."
+      },
+      {
+       "en": "She needs a cup.",
+       "x": "Ей нужна́ ча́шка.",
+       "tr": "Yey nuzhná cháshka."
+      },
+      {
+       "en": "May I take the key?",
+       "x": "Мо́жно взять ключ?",
+       "tr": "Mózhna vzyatʹ klyuch?"
+      },
+      {
+       "en": "They need money.",
+       "x": "Им нужны́ де́ньги.",
+       "tr": "Im nuzhný dénʹgi."
+      },
+      {
+       "en": "Tima needed to go home.",
+       "x": "Ти́ме ну́жно бы́ло идти́ домо́й.",
+       "tr": "Tími núzhna býla ittí damóy."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "a1-11-story",
+   "title": "Алло́?",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Э́то был Ива́н Серге́евич.",
+      "en": "It was Ivan Sergeyevich.",
+      "tr": "Éta byl Iván Sirgéyivich."
+     },
+     {
+      "x": "Он ви́дел письмо́ и до́лго не говори́л.",
+      "en": "He saw the letter and did not speak for a long time.",
+      "tr": "On vídil pisʹmó i dólga ni gavaríl."
+     },
+     {
+      "x": "Э́мма дала́ ему́ письмо́.",
+      "en": "Emma gave him the letter.",
+      "tr": "Émma dalá yimú pisʹmó."
+     },
+     {
+      "x": "Ива́н Серге́евич, вам нужна́ по́мощь?",
+      "en": "Ivan Sergeyevich, do you need help?",
+      "s": "Ве́ра",
+      "tr": "Iván Sirgéyivich, vam nuzhná pómashchʹ?"
+     },
+     {
+      "x": "Нет, спаси́бо. Мне ну́жно идти́ домо́й.",
+      "en": "No, thank you. I need to go home.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Net, spasíba. Mne núzhna ittí damóy."
+     }
+    ],
+    [
+     {
+      "x": "Ве́чером Ива́н Серге́евич был у Ве́ры.",
+      "en": "In the evening Ivan Sergeyevich was at Vera's.",
+      "tr": "Véchiram Iván Sirgéyivich byl u Véry."
+     },
+     {
+      "x": "Там бы́ли Э́мма, Ти́ма, Анто́н, Ни́на Па́вловна и Людми́ла.",
+      "en": "Emma, Tima, Anton, Nina Pavlovna and Lyudmila were there.",
+      "tr": "Tam býli Émma, Tíma, Antón, Nína Pávlavna i Lyudmíla."
+     },
+     {
+      "x": "Ве́ра дала́ Ива́ну Серге́евичу ча́шку ча́я.",
+      "en": "Vera gave Ivan Sergeyevich a cup of tea.",
+      "tr": "Véra dalá Ivánu Sirgéyivichu cháshku cháya."
+     },
+     {
+      "x": "Ти́ме бы́ло ску́чно, но сейча́с ему́ интере́сно.",
+      "en": "Tima had been bored, but now he is interested.",
+      "tr": "Tími býla skúshna, no sichás yimú intirésna."
+     },
+     {
+      "x": "Ни́не Па́вловне бы́ло хо́лодно, а Анто́ну жа́рко.",
+      "en": "Nina Pavlovna was cold, and Anton was hot.",
+      "tr": "Níni Pávlavni býla khóladna, a Antónu zhárka."
+     }
+    ],
+    [
+     {
+      "x": "Э́то от Ли́ды. Она́ написа́ла мне мно́го лет наза́д, а я не знал.",
+      "en": "This is from Lida. She wrote to me many years ago, and I did not know.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Éta at Lídy. Aná napisála mne mnóga let nazát, a ya ni znal."
+     },
+     {
+      "x": "Вам на́до позвони́ть ей.",
+      "en": "You need to ring her.",
+      "s": "Ни́на Па́вловна",
+      "tr": "Vam náda pazvanítʹ yey."
+     },
+     {
+      "x": "Ей? Мно́го лет наза́д! Что мне ей говори́ть?",
+      "en": "Her? Many years ago! What should I say to her?",
+      "s": "Ива́н Серге́евич",
+      "tr": "Yey? Mnóga let nazát! Shto mne yey gavarítʹ?"
+     },
+     {
+      "x": "Позвони́те ей сейча́с!",
+      "en": "Ring her now!",
+      "s": "Ти́ма",
+      "tr": "Pazvaníti yey sichás!"
+     }
+    ],
+    [
+     {
+      "x": "Людми́ла нашла́ но́мер телефо́на в тетра́ди.",
+      "en": "Lyudmila found a phone number in the notebook.",
+      "tr": "Lyudmíla nashlá nómir tilifóna f titrádi."
+     },
+     {
+      "x": "Ива́н Серге́евич боя́лся, а Ти́ма не боя́лся.",
+      "en": "Ivan Sergeyevich was afraid, but Tima was not.",
+      "tr": "Iván Sirgéyivich bayálsya, a Tíma ni bayálsya."
+     },
+     {
+      "x": "Ти́ма позвони́л по телефо́ну. Они́ слу́шали и жда́ли.",
+      "en": "Tima rang on the phone. They listened and waited.",
+      "tr": "Tíma pazvaníl pa tilifónu. Aní slúshali i zhdáli."
+     },
+     {
+      "x": "Алло́?",
+      "en": "Hello?",
+      "s": "Ли́дия",
+      "tr": "Alló?"
+     },
+     {
+      "x": "Ти́ма дал телефо́н Ива́ну Серге́евичу.",
+      "en": "Tima gave the phone to Ivan Sergeyevich.",
+      "tr": "Tíma dal tilifón Ivánu Sirgéyivichu."
+     },
+     {
+      "x": "Ли́да? Э́то Ва́ня.",
+      "en": "Lida? It is Vanya.",
+      "s": "Ива́н Серге́евич",
+      "tr": "Lída? Éta Ványa."
+     },
+     {
+      "x": "Ва́ня? Э́то ты?",
+      "en": "Vanya? Is it you?",
+      "s": "Ли́дия",
+      "tr": "Ványa? Éta ty?"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "боя́лся",
+     "en": "was afraid",
+     "tr": "bayálsya"
+    },
+    {
+     "x": "Ва́ня",
+     "en": "Vanya, the short name for Ivan",
+     "tr": "Ványa"
+    },
+    {
+     "x": "Алло́",
+     "en": "hello (on the phone)",
+     "tr": "Alló"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Nina Pavlovna advise?",
+     "options": [
+      "To ring Lidiya",
+      "To write to Lidiya",
+      "To forget the letter",
+      "To ask Vera"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who found the phone number?",
+     "options": [
+      "Vera",
+      "Anton",
+      "Emma",
+      "Lyudmila"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Who was not afraid to ring?",
+     "options": [
+      "Anton",
+      "Tima",
+      "Emma",
+      "Vera"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько лет наза́д Ли́да написа́ла письмо́?",
+     "accept": [
+      "мно́го лет наза́д",
+      "Мно́го лет наза́д.",
+      "мно́го лет",
+      "мно́го"
+     ]
+    }
+   ],
+   "recap": "Ivan Sergeyevich took the letter home. That evening his friends told him to ring Lida. Lyudmila found the number and Tima made the call."
+  }
+ ],
+ "texts": [
+  {
+   "id": "a1-11-t1",
+   "title": "Пра́вила са́да",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Сад рабо́тает ка́ждый день. Вре́мя рабо́ты с 9 до 17 часо́в.",
+      "en": "The garden is open every day. Working hours are from 9 to 17.",
+      "tr": "Sat rabótayit kázhdyy denʹ. Vrémya rabóty s 9 do 17 chisóf."
+     },
+     {
+      "x": "В саду́ мо́жно гуля́ть, чита́ть и отдыха́ть.",
+      "en": "In the garden you may walk, read and rest.",
+      "tr": "F sadú mózhna gulyátʹ, chitátʹ i addykhátʹ."
+     },
+     {
+      "x": "Мо́жно фотографи́ровать цветы́.",
+      "en": "You may photograph the flowers.",
+      "tr": "Mózhna fatagrafíravatʹ tsvitý."
+     }
+    ],
+    [
+     {
+      "x": "Здесь нельзя́ кури́ть.",
+      "en": "You must not smoke here.",
+      "tr": "Zdesʹ nilʹzyá kurítʹ."
+     },
+     {
+      "x": "Цветы́ нельзя́ взять с собо́й.",
+      "en": "You must not take the flowers with you.",
+      "tr": "Tsvitý nilʹzyá vzyatʹ s sabóy."
+     },
+     {
+      "x": "На маши́не в сад нельзя́.",
+      "en": "No cars in the garden.",
+      "tr": "Na mashýni f sat nilʹzyá."
+     },
+     {
+      "x": "Есть и пить мо́жно то́лько в кафе́.",
+      "en": "You may eat and drink only in the cafe.",
+      "tr": "Yestʹ i pitʹ mózhna tólʹka f kafé."
+     }
+    ],
+    [
+     {
+      "x": "Вам нужна́ по́мощь? Позвони́те Ива́ну Серге́евичу.",
+      "en": "Do you need help? Ring Ivan Sergeyevich.",
+      "tr": "Vam nuzhná pómashchʹ? Pazvaníti Ivánu Sirgéyivichu."
+     },
+     {
+      "x": "Его́ но́мер 33 18 40.",
+      "en": "His number is 33 18 40.",
+      "tr": "Yivó nómir 33 18 40."
+     },
+     {
+      "x": "Ве́чером сад не рабо́тает.",
+      "en": "In the evening the garden is closed.",
+      "tr": "Véchiram sat ni rabótayit."
+     },
+     {
+      "x": "Э́то на́до знать. Спаси́бо!",
+      "en": "You need to know this. Thank you!",
+      "tr": "Éta náda znatʹ. Spasíba!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "пра́вила",
+     "en": "rules",
+     "tr": "právila"
+    },
+    {
+     "x": "с собо́й",
+     "en": "with you",
+     "tr": "s sabóy"
+    },
+    {
+     "x": "позвони́те",
+     "en": "ring (polite command)",
+     "tr": "pazvaníti"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which of these is not allowed?",
+     "options": [
+      "Reading on a bench",
+      "Photographing the flowers",
+      "Taking flowers away",
+      "Resting in the garden"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should you do if you need help?",
+     "options": [
+      "Ask in the cafe",
+      "Ring Ivan Sergeyevich",
+      "Write a note",
+      "Wait at the gate"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "May you drive into the garden?",
+     "options": [
+      "Yes",
+      "Only at weekends",
+      "No",
+      "Only with a ticket"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Что мо́жно де́лать в саду́?",
+     "accept": [
+      "гуля́ть",
+      "чита́ть",
+      "отдыха́ть",
+      "гуля́ть, чита́ть и отдыха́ть"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-t2",
+   "title": "Что кому́ подари́ть?",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Здра́вствуйте! Меня́ зову́т Э́мма. Мне два́дцать де́вять лет.",
+      "en": "Hello! My name is Emma. I am twenty-nine.",
+      "s": "Э́мма",
+      "tr": "Zdrástvuytye! Minyá zavút Émma. Mne dváttsatʹ dévitʹ let."
+     },
+     {
+      "x": "У меня́ есть друг Анто́н. Ему́ три́дцать два го́да. Он лю́бит чай и ста́рые кни́ги.",
+      "en": "I have a friend, Anton. He is thirty-two. He loves tea and old books.",
+      "s": "Э́мма",
+      "tr": "U minyá yestʹ druk Antón. Yimú tríttsatʹ dva góda. On lyúbit chay i stáryye knígi."
+     },
+     {
+      "x": "Что мне ему́ подари́ть?",
+      "en": "What should I give him?",
+      "s": "Э́мма",
+      "tr": "Shto mne yimú padarítʹ?"
+     }
+    ],
+    [
+     {
+      "x": "Здра́вствуйте! Я Лев. Ма́ме шестьдеся́т лет.",
+      "en": "Hello! I am Lev. My mum is sixty.",
+      "s": "Лев",
+      "tr": "Zdrástvuytye! Ya Lef. Mámi shyzdʹdisyát let."
+     },
+     {
+      "x": "Ей нра́вятся цветы́ и му́зыка, но у неё нет вре́мени.",
+      "en": "She likes flowers and music, but she has no time.",
+      "s": "Лев",
+      "tr": "Yey nrávitsa tsvitý i múzyka, no u niyó net vrémini."
+     },
+     {
+      "x": "Что мне ей подари́ть?",
+      "en": "What should I give her?",
+      "s": "Лев",
+      "tr": "Shto mne yey padarítʹ?"
+     }
+    ],
+    [
+     {
+      "x": "Отве́т. Подари́те Анто́ну кни́гу о То́мске.",
+      "en": "Answer. Give Anton a book about Tomsk.",
+      "tr": "Atvét. Padaríti Antónu knígu a Tómski."
+     },
+     {
+      "x": "А ма́ме Льва подари́те цветы́ и позвони́те ей: она́ ждёт.",
+      "en": "And give Lev's mum flowers and ring her: she is waiting.",
+      "tr": "A mámi Lʹva padaríti tsvitý i pazvaníti yey: aná zhdyot."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ста́рые",
+     "en": "old (plural)",
+     "tr": "stáryye"
+    },
+    {
+     "x": "шестьдеся́т",
+     "en": "sixty",
+     "tr": "shyzdʹdisyát"
+    },
+    {
+     "x": "о То́мске",
+     "en": "about Tomsk",
+     "tr": "a Tómski"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Lev's mother like?",
+     "options": [
+      "Flowers and music",
+      "Tea and books",
+      "Films and cars",
+      "Fish and bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which present is suggested for Anton?",
+     "options": [
+      "Flowers",
+      "A cup",
+      "A book about Tomsk",
+      "A ticket"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What problem does Lev's mother have?",
+     "options": [
+      "She has no money",
+      "She has no time",
+      "She is ill",
+      "She is bored"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Ско́лько лет Э́мме?",
+     "accept": [
+      "два́дцать де́вять",
+      "29",
+      "Два́дцать де́вять лет.",
+      "Ей два́дцать де́вять лет."
+     ]
+    }
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "a1-11-d1",
+   "title": "Что кому́",
+   "lines": [
+    {
+     "x": "Мне хо́лодно, а тебе́ жа́рко?",
+     "en": "I am cold, and are you hot?",
+     "tr": "Mne khóladna, a tibé zhárka?"
+    },
+    {
+     "x": "Ему́ де́вять лет.",
+     "en": "He is nine.",
+     "tr": "Yimú dévitʹ let."
+    },
+    {
+     "x": "Ско́лько вам лет?",
+     "en": "How old are you?",
+     "tr": "Skólʹka vam let?"
+    },
+    {
+     "x": "Нам о́чень нра́вится э́тот сад.",
+     "en": "We like this garden very much.",
+     "tr": "Nam óchinʹ nrávitsa état sat."
+    },
+    {
+     "x": "Ти́ма звони́т ма́ме по телефо́ну.",
+     "en": "Tima rings Mum on the phone.",
+     "tr": "Tíma zvanít mámi pa tilifónu."
+    },
+    {
+     "x": "Э́мма дала́ письмо́ Ива́ну Серге́евичу.",
+     "en": "Emma gave the letter to Ivan Sergeyevich.",
+     "tr": "Émma dalá pisʹmó Ivánu Sirgéyivichu."
+    },
+    {
+     "x": "Мне ну́жно позвони́ть Ли́де.",
+     "en": "I need to ring Lida.",
+     "tr": "Mne núzhna pazvanítʹ Lídi."
+    },
+    {
+     "x": "Здесь нельзя́ кури́ть.",
+     "en": "You must not smoke here.",
+     "tr": "Zdesʹ nilʹzyá kurítʹ."
+    },
+    {
+     "x": "Ему́ нужна́ по́мощь.",
+     "en": "He needs help.",
+     "tr": "Yimú nuzhná pómashchʹ."
+    },
+    {
+     "x": "Мо́жно взять ключ?",
+     "en": "May I take the key?",
+     "tr": "Mózhna vzyatʹ klyuch?"
+    }
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "a1-11-tr1",
+   "title": "The letter for Ivan Sergeyevich",
+   "intro": "Afraid is боя́ться, and he was afraid is боя́лся. People who receive are in the dative.",
+   "lines": [
+    {
+     "en": "Emma gave the letter to Ivan Sergeyevich.",
+     "x": "Э́мма дала́ письмо́ Ива́ну Серге́евичу.",
+     "alts": [
+      "Э́мма дала́ Ива́ну Серге́евичу письмо́."
+     ],
+     "tr": "Émma dalá pisʹmó Ivánu Sirgéyivichu."
+    },
+    {
+     "en": "He did not open it. He needed to go home.",
+     "x": "Он не откры́л его́. Ему́ ну́жно бы́ло идти́ домо́й.",
+     "alts": [
+      "Он не откры́л письмо́. Ему́ ну́жно бы́ло идти́ домо́й.",
+      "Он не откры́л письмо́. Ему́ на́до бы́ло идти́ домо́й.",
+      "Он не откры́л его́. Ему́ на́до бы́ло идти́ домо́й."
+     ],
+     "tr": "On ni atkrýl yivó. Yimú núzhna býla ittí damóy."
+    },
+    {
+     "en": "In the evening he was at Vera's.",
+     "x": "Ве́чером он был у Ве́ры.",
+     "alts": [
+      "Он был у Ве́ры ве́чером.",
+      "Он ве́чером был у Ве́ры."
+     ],
+     "tr": "Véchiram on byl u Véry."
+    },
+    {
+     "en": "Nina Pavlovna said: you need to ring her.",
+     "x": "Ни́на Па́вловна сказа́ла: вам на́до позвони́ть ей.",
+     "alts": [
+      "Ни́на Па́вловна сказа́ла: вам ну́жно позвони́ть ей.",
+      "Ни́на Па́вловна сказа́ла: вам на́до ей позвони́ть.",
+      "Ни́на Па́вловна сказа́ла: вам ну́жно ей позвони́ть."
+     ],
+     "tr": "Nína Pávlavna skazála: vam náda pazvanítʹ yey."
+    },
+    {
+     "en": "Lyudmila found the number.",
+     "x": "Людми́ла нашла́ но́мер.",
+     "alts": [],
+     "tr": "Lyudmíla nashlá nómir."
+    },
+    {
+     "en": "Tima rang. He was not afraid.",
+     "x": "Ти́ма позвони́л. Он не боя́лся.",
+     "alts": [
+      "Ти́ма позвони́л, он не боя́лся."
+     ],
+     "tr": "Tíma pazvaníl. On ni bayálsya."
+    }
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "a1-11-b1",
+   "title": "Письмо́ для Ива́на",
+   "sents": [
+    {
+     "x": "Вчера́ Э́мма нашла́ письмо́ в саду́.",
+     "en": "Yesterday Emma found a letter in the garden.",
+     "tr": "Fchirá Émma nashlá pisʹmó f sadú."
+    },
+    {
+     "x": "На письме́ бы́ло и́мя: Ива́ну.",
+     "en": "On the letter there was a name: Ivanu.",
+     "tr": "Na pisʹmé býla ímya: Ivánu."
+    },
+    {
+     "x": "Э́мма дала́ письмо́ Ива́ну Серге́евичу.",
+     "en": "Emma gave the letter to Ivan Sergeyevich.",
+     "tr": "Émma dalá pisʹmó Ivánu Sirgéyivichu."
+    },
+    {
+     "x": "Ему́ ну́жно бы́ло идти́ домо́й.",
+     "en": "He needed to go home.",
+     "tr": "Yimú núzhna býla ittí damóy."
+    },
+    {
+     "x": "Ве́чером он был у Ве́ры.",
+     "en": "In the evening he was at Vera's.",
+     "tr": "Véchiram on byl u Véry."
+    },
+    {
+     "x": "Ни́на Па́вловна сказа́ла: вам на́до позвони́ть Ли́де.",
+     "en": "Nina Pavlovna said: you need to ring Lida.",
+     "tr": "Nína Pávlavna skazála: vam náda pazvanítʹ Lídi."
+    },
+    {
+     "x": "Ти́ма позвони́л по телефо́ну.",
+     "en": "Tima rang on the phone.",
+     "tr": "Tíma pazvaníl pa tilifónu."
+    },
+    {
+     "x": "Ли́да сказа́ла: Ва́ня, э́то ты?",
+     "en": "Lida said: Vanya, is it you?",
+     "tr": "Lída skazála: Ványa, éta ty?"
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a1-11-s1",
+   "title": "A call to the library",
+   "brief": "You ring Lyudmila at the library. Explain what you need, for whom, and thank her. Use вы.",
+   "turns": [
+    {
+     "npc": "Библиоте́ка, слу́шаю вас.",
+     "npcEn": "Library, I am listening.",
+     "intent": "Say hello and that it is Emma.",
+     "accept": [
+      "Здра́вствуйте! Э́то Э́мма.",
+      "Здра́вствуйте, Людми́ла! Э́то Э́мма.",
+      "До́брый день! Э́то Э́мма. Вы мо́жете мне помо́чь?"
+     ],
+     "tr": "Bibliatéka, slúshayu vas."
+    },
+    {
+     "npc": "Здра́вствуйте, Э́мма! Что вам ну́жно?",
+     "npcEn": "Hello, Emma! What do you need?",
+     "intent": "Say you need a book.",
+     "accept": [
+      "Мне нужна́ кни́га о То́мске.",
+      "Мне нужна́ кни́га.",
+      "Мне нужна́ кни́га для Анто́на."
+     ],
+     "tr": "Zdrástvuytye, Émma! Shto vam núzhna?"
+    },
+    {
+     "npc": "Для кого́ кни́га?",
+     "npcEn": "Who is the book for?",
+     "intent": "Say it is a present for Anton, who likes old books.",
+     "accept": [
+      "Э́то пода́рок для Анто́на.",
+      "Э́то для Анто́на. Ему́ нра́вятся ста́рые кни́ги.",
+      "Э́то пода́рок Анто́ну."
+     ],
+     "tr": "Dlya kavó kníga?"
+    },
+    {
+     "npc": "Хорошо́. У нас есть кни́га о То́мске.",
+     "npcEn": "Good. We have a book about Tomsk.",
+     "intent": "Thank her and ask when you may take it.",
+     "accept": [
+      "Спаси́бо! Когда́ мо́жно взять её?",
+      "Спаси́бо. Когда́ мо́жно взять кни́гу?",
+      "Хорошо́, спаси́бо. Когда́ мне мо́жно взять её?"
+     ],
+     "tr": "Kharashó. U nas yestʹ kníga a Tómski."
+    },
+    {
+     "npc": "Сего́дня с 9 до 17 часо́в.",
+     "npcEn": "Today from 9 to 17 hours.",
+     "intent": "Thank her and say goodbye.",
+     "accept": [
+      "Спаси́бо вам! До свида́ния!",
+      "Хорошо́, спаси́бо! До свида́ния!",
+      "Спаси́бо, Людми́ла! До свида́ния!"
+     ],
+     "tr": "Sivódnya s 9 do 17 chisóf."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "a1-11-w1",
+   "title": "Five presents",
+   "prompt": "Write about five presents: to whom, what, and why that person will like it. Use what they like, their age and нра́вится or нра́вятся.",
+   "minWords": 40,
+   "maxWords": 100,
+   "plan": [
+    "Name the person and say how old they are.",
+    "Say what they like.",
+    "Say what you want to give them."
+   ],
+   "checks": [
+    {
+     "label": "at least 40 words",
+     "type": "minWords",
+     "n": 40
+    },
+    {
+     "label": "uses нравится or нравятся",
+     "type": "contains",
+     "any": [
+      "нравится",
+      "нравятся"
+     ]
+    },
+    {
+     "label": "gives someone's age (лет or года)",
+     "type": "contains",
+     "any": [
+      "лет",
+      "года"
+     ]
+    },
+    {
+     "label": "uses a dative pronoun (ему, ей, им, нам)",
+     "type": "contains",
+     "any": [
+      "ему",
+      "ей",
+      "им",
+      "нам"
+     ]
+    }
+   ],
+   "model": "Вот мои́ пода́рки. Ти́ме де́вять лет, ему́ нра́вятся ключи́. Я хочу́ подари́ть ему́ ста́рый ключ. Ве́ре нужна́ ча́шка. Анто́ну я хочу́ подари́ть кни́гу: ему́ нра́вятся ста́рые кни́ги. Ни́не Па́вловне нра́вятся цветы́. Льву нра́вится хоро́ший ко́фе."
+  },
+  {
+   "id": "a1-11-w2",
+   "title": "A message for help",
+   "prompt": "Write a message asking a friend for help. Say what you need to do, what you do not have and by when.",
+   "minWords": 30,
+   "maxWords": 90,
+   "plan": [
+    "Greet your friend and say you need help.",
+    "Say what you need to do and when.",
+    "Say what you do not have.",
+    "Ask and thank."
+   ],
+   "checks": [
+    {
+     "label": "at least 30 words",
+     "type": "minWords",
+     "n": 30
+    },
+    {
+     "label": "uses нужно, надо, нужна or нужен",
+     "type": "contains",
+     "any": [
+      "нужно",
+      "надо",
+      "нужна",
+      "нужен",
+      "нужны"
+     ]
+    },
+    {
+     "label": "says what you do not have (нет)",
+     "type": "contains",
+     "any": [
+      "нет"
+     ]
+    },
+    {
+     "label": "asks for help (помощь or помочь)",
+     "type": "contains",
+     "any": [
+      "помощь",
+      "помочь"
+     ]
+    }
+   ],
+   "model": "Приве́т, Ве́ра! Мне нужна́ по́мощь. За́втра в семь часо́в мне ну́жно быть на вокза́ле, а у меня́ нет маши́ны. Ты мо́жешь мне помо́чь? Мо́жно взять твою́ маши́ну? Спаси́бо!"
+  }
+ ],
+ "test": [
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l1",
+   "q": "___ жа́рко.",
+   "en": "I am hot.",
+   "options": [
+    "Я",
+    "Мне",
+    "Меня́"
+   ],
+   "answer": 1,
+   "why": "The one who feels is in the dative: мне."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l1",
+   "q": "Им ___ кни́ги.",
+   "en": "They like the books.",
+   "options": [
+    "нра́вится",
+    "нра́вишься",
+    "нра́вятся"
+   ],
+   "answer": 2,
+   "why": "Кни́ги is several things: нра́вятся."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l1",
+   "q": "Ему́ три́дцать два ___.",
+   "en": "He is thirty-two.",
+   "options": [
+    "го́да",
+    "лет",
+    "год"
+   ],
+   "answer": 0,
+   "why": "After two: го́да."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-11-l1",
+   "q": "___ интере́сно? (ты)",
+   "x": "Тебе́",
+   "alts": [],
+   "en": "Are you interested? (friend)",
+   "why": "To you: тебе́."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-11-l2",
+   "q": "Я звоню́ ___. (Ве́ра)",
+   "x": "Ве́ре",
+   "alts": [],
+   "en": "I am ringing Vera.",
+   "why": "Ending а becomes е."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-11-l2",
+   "q": "Мы идём к ___. (Ли́дия)",
+   "x": "Ли́дии",
+   "alts": [],
+   "en": "We are going to Lidiya's.",
+   "why": "Ending ия becomes ии."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-11-l1",
+   "en": "How old are you? (friend)",
+   "x": "Ско́лько тебе́ лет?",
+   "alts": [],
+   "why": "To you, friend: тебе́.",
+   "tr": "Skólʹka tibé let?"
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-11-l3",
+   "en": "He needs a key.",
+   "x": "Ему́ ну́жен ключ.",
+   "alts": [],
+   "why": "Ключ is he: ну́жен.",
+   "tr": "Yimú núzhyn klyuch."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-11-l3",
+   "en": "You must not smoke here.",
+   "x": "Здесь нельзя́ кури́ть.",
+   "alts": [
+    "Нельзя́ здесь кури́ть.",
+    "Здесь кури́ть нельзя́.",
+    "Кури́ть здесь нельзя́."
+   ],
+   "why": "Нельзя́ is forbidden.",
+   "tr": "Zdesʹ nilʹzyá kurítʹ."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-11-l2",
+   "en": "Tima helps Mum.",
+   "x": "Ти́ма помога́ет ма́ме.",
+   "alts": [],
+   "why": "Помога́ть takes the dative.",
+   "tr": "Tíma pamagáyit mámi."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-11-l2",
+   "en": "Vera gave Tima a cup.",
+   "x": "Ве́ра дала́ Ти́ме ча́шку.",
+   "tr": "Véra dalá Tími cháshku."
+  },
+  {
+   "kind": "order",
+   "lesson": "a1-11-l3",
+   "en": "I need to ring Lidiya.",
+   "x": "Мне ну́жно позвони́ть Ли́дии.",
+   "tr": "Mne núzhna pazvanítʹ Lídii."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l3",
+   "q": "Ей ___ ча́шка.",
+   "en": "She needs a cup.",
+   "options": [
+    "ну́жно",
+    "нужна́",
+    "ну́жен"
+   ],
+   "answer": 1,
+   "why": "Ча́шка is she: нужна́."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l3",
+   "q": "What does Здесь нельзя́ кури́ть mean?",
+   "options": [
+    "Smoking is not allowed here",
+    "You may smoke here",
+    "You need to smoke",
+    "Someone is smoking"
+   ],
+   "answer": 0,
+   "why": "Нельзя́ is forbidden."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-11-l3",
+   "q": "Ти́ме ___ бы́ло идти́ домо́й.",
+   "x": "ну́жно",
+   "alts": [
+    "на́до"
+   ],
+   "en": "Tima needed to go home.",
+   "why": "A task: ну́жно бы́ло."
+  },
+  {
+   "kind": "gap",
+   "lesson": "a1-11-l3",
+   "q": "Им ___ де́ньги.",
+   "x": "нужны́",
+   "alts": [],
+   "en": "They need money.",
+   "why": "Де́ньги is plural: нужны́."
+  },
+  {
+   "kind": "choose",
+   "lesson": "a1-11-l2",
+   "q": "Я иду́ к ___.",
+   "en": "I am going to Vera's.",
+   "options": [
+    "Ве́ра",
+    "Ве́ры",
+    "Ве́ре"
+   ],
+   "answer": 2,
+   "why": "К takes the dative: Ве́ре."
+  },
+  {
+   "kind": "type",
+   "lesson": "a1-11-l1",
+   "en": "I like this film.",
+   "x": "Мне нра́вится э́тот фильм.",
+   "alts": [],
+   "why": "Фильм is one thing: нра́вится.",
+   "tr": "Mne nrávitsa état filʹm."
+  }
+ ]
+}
