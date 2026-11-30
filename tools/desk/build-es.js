@@ -158,10 +158,19 @@ function labelFor(c) {
   if (t === 'verbForm') return 'Use ' + (c.inf || 'the verb') + ' in the ' + (c.tense || '') + ' form';
   if (t === 'anyVerbInTense') return 'Use a verb in the ' + (c.tense || '') + ' tense';
   if (t === 'avoidsAny') return 'Avoid: ' + (c.words || []).slice(0, 4).join(', ');
-  return 'Meet the condition: ' + t;
+  const TN = { presente: 'present', preterito: 'preterite', imperfecto: 'imperfect', futuro: 'future', condicional: 'conditional', perfecto: 'perfect', presubj: 'present subjunctive', impsubj: 'imperfect subjunctive' };
+  if (t === 'person') return 'Write it about ' + c.person;
+  if (t === 'avoidsPerson') return 'Do not use ' + c.person;
+  if (t === 'verbType') return 'Use a verb that ends in -' + c.ending;
+  if (t === 'verbFormAny') return 'Use ' + c.inf + ' in the ' + (TN[c.tense] || c.tense);
+  if (t === 'distinctTenses') return 'Use at least ' + c.n + ' different tenses';
+  if (t === 'connectorFrom') return ({ contraargumentativo: 'Use a linking phrase of contrast (sin embargo, no obstante, ahora bien)', consecutivo: 'Use a linking phrase of result (por lo tanto, así que, de ahí que)', aditivo: 'Use a linking phrase that adds (además, asimismo)', reformulador: 'Use a linking phrase that rephrases (es decir, o sea, en otras palabras)', estructurador: 'Use a linking phrase that orders your points (en primer lugar, por otra parte)', causal: 'Use a linking phrase of cause (ya que, puesto que, dado que)', conclusivo: 'Use a linking phrase that concludes (en conclusión, en definitiva)', atenuador: 'Soften a claim (en cierto modo, hasta cierto punto, al parecer)', comentador: 'Use a linking phrase that moves the topic on (pues bien, ahora bien, así las cosas)', focalizador: 'Put the weight on one thing (sobre todo, en particular, precisamente)', justificativo: 'Use a linking phrase of reason (ya que, puesto que, dado que)', concesivo: 'Use a linking phrase of concession (aunque, a pesar de que)' })[c.class] || 'Use a linking phrase (' + String(c.class || 'any kind') + ')';
+  if (t === 'subjunctiveAfter') return 'Use the subjunctive after ' + (c.trigger || 'a phrase that asks for it');
+  if (t === 'sePassive') return 'Use se for what is done (se venden, se habla)';
+  return '';
 }
 function mkChecks(cs) {
-  return (cs || []).map(c => { const o = Object.assign({}, c); o.label = plain(c.label) || labelFor(c); return o; });
+  return (cs || []).map(c => { const o = Object.assign({}, c); o.label = plain(c.label) || labelFor(c); return o; }).filter(o => o.label);
 }
 
 // ---------------------------------------------------------------- course structure

@@ -2,3 +2,4 @@
 .tx[dir=rtl]{font-size:1.28em;line-height:1.9;unicode-bidi:isolate}.field[dir=rtl]{font-family:var(--read);font-size:1.35rem;text-align:right}.reading .tx[dir=rtl]{font-size:1.35em;line-height:2.15}.reading{--dir:rtl}
 .continue{border-left-color:#c39a3a}
 [data-theme=dark]{--bg:#0d1430;--paper:#151e42;--side:#111938;--line:#37426f;--ink:#f2ecd9;--muted:#b6bbd2;--accent:#5fd0c4;--accent-ink:#0b1a24;--soft:#1c2f55;--mark:#4d4526}
+.split .reading p{direction:rtl;text-align:right}.split .reading .para-en,.split .reading .btn{direction:ltr;text-align:left}

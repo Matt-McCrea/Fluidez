@@ -227,6 +227,7 @@ function adjForm(par, g, c, an) {
   return par[g][i];
 }
 const art = w => /^[aeiouAEIOU]/.test(w) ? 'an' : 'a';
+const PDROP = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'prilag-drop.json'), 'utf8')); } catch (e) { return []; } })());   // blind judge: odd meanings
 function prilag() {
   let J; try { J = JSON.parse(fs.readFileSync(path.join(SRC, 'prilag.json'), 'utf8')); } catch (e) { return []; }
   const out = [];
@@ -287,6 +288,7 @@ function prilag() {
       const numgen = pl ? 'plural' : GEND[g] + ' singular';
       const accx = f.c === 'acc' && (g === 'm' || pl) ? (meta.an ? ', and as it is alive it takes the genitive form' : ', and as it is not alive it keeps the nominative form') : '';
       const w = 'Agrees with the noun: ' + numgen + ', ' + CNAME[f.c] + accx + '.';
+      if (PDROP.has(q)) return;
       out.push({ f: f, k: 'prilag', q, c: isPoss ? lem.cue : lem.en, a, o, e: e.charAt(0).toUpperCase() + e.slice(1), w, b: BAND[bi], t: isPoss ? 'poss' : 'adj', v: parOf(lem.a).m[0], p: pl ? 'pl' : 'sg', _at: 'prilag ' + nn.n + ' ' + f.id });
     };
     picks.forEach(f => {
