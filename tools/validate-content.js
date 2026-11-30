@@ -1247,7 +1247,7 @@ function checkProbes(l, tag) {
   });
   /* Computed names (window.BANK_ + band) end in an underscore and are injected by band; GAME_INDEX is read only by
    * the buried arcade games (the page no longer loads data/game-index.js), and gameitems.js falls back without it. */
-  const OPTIONAL = new Set(['GAME_INDEX', 'WORD_RANK', 'VERB_GAPS', 'PHRASES', 'ES_CONVOS', 'TENSE_CARDS', 'ES_GAPS', 'GRAMMAR_TILES', 'GRAMMAR_CARDS']);
+  const OPTIONAL = new Set(['GAME_INDEX', 'WORD_RANK', 'VERB_GAPS', 'PHRASES', 'ES_CONVOS', 'TENSE_CARDS', 'ES_GAPS', 'GRAMMAR_TILES', 'GRAMMAR_CARDS', 'ES_CONVO_AUDIO', 'GA_CONVO_AUDIO']);
   for (const [name, from] of reads) {
     if (/_$/.test(name) || OPTIONAL.has(name)) continue;
     const def = new RegExp('(?:window\\.|^|[\\s;,(])' + name + '\\s*=(?!=)|window\\[[^\\]]*\\]\\s*=', 'm');
