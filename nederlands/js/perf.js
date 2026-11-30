@@ -3,7 +3,7 @@
  * sw.js (tools/test-nederlands-app.js checks), so the screen says which code runs.
  * ========================================================================== */
 window.Perf = (function () {
-  var BUILD = 'v7cb64e24';
+  var BUILD = 'vb4f37d23';
   var LIMIT = 40;
   var log = [];
   var now = (typeof performance !== 'undefined' && performance.now)

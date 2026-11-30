@@ -287,7 +287,8 @@
       /* 3. article with noun: gender and number */
       if (DETS[w] && nextAdj) {
         var nn = NOUN[n1.lw], d = DETS[w];
-        if (nn && !ADJ[n1.lw] && !(ART_AMBIG_PRON[w] && FORMS[n1.lw])) {
+        /* los fotografía: los may be a pronoun before a verb in -ía that happens to be a noun */
+        if (nn && !(/^(lo|la|los|las)$/.test(w) && /ía$/.test(n1.lw) && d[1] !== nn.n) && !ADJ[n1.lw] && !(ART_AMBIG_PRON[w] && FORMS[n1.lw])) {
           var stressed = P_NOEL[n1.lw] && nn.n === 's';
           var wrongG = !stressed && !nn.person && nn.g && d[0] !== nn.g;
           var wrongN = nn.n && d[1] !== nn.n;

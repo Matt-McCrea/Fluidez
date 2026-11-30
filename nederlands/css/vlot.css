@@ -595,7 +595,7 @@ h3 { margin:26px 0 8px; font-size:.95rem; color:var(--muted); text-transform:upp
 .arc-prog .arc-group { margin-top:0; }
 .arc-prow {
   display:block; width:100%; text-align:left; font:inherit; color:inherit;
-  background:var(--panel); border:1px solid var(--border); border-radius:12px;
+  background:var(--panel); border:1px solid var(--border); border-radius:0;
   padding:11px 14px 12px; margin-bottom:8px;
 }
 button.arc-prow { cursor:pointer; }
@@ -641,7 +641,7 @@ button.arc-tchip { cursor:pointer; }
 .arc-check-row { display:flex; gap:10px; margin-top:13px; flex-wrap:wrap; }
 .arc-btn {
   font:inherit; font-size:.88rem; font-weight:650; cursor:pointer; color:var(--text);
-  background:transparent; border:1px solid var(--border); border-radius:12px; padding:10px 15px;
+  background:transparent; border:1px solid var(--border); border-radius:0; padding:10px 15px;
 }
 .arc-btn.on { background:var(--accent); border-color:var(--accent); color:var(--ink); }
 .arc-btn:active { transform:translateY(1px); }
@@ -665,7 +665,7 @@ button.arc-tchip { cursor:pointer; }
 .arc-when li { margin-bottom:3px; }
 .arc-how { margin:0; font-size:.92rem; line-height:1.55; }
 .arc-when b, .arc-how b, .arc-ex-es b { font-weight:750; color:var(--accent-2); }
-.arc-ctable { margin:12px 0 0; border:1px solid var(--border); border-radius:12px; background:var(--panel); padding:8px 14px; }
+.arc-ctable { margin:12px 0 0; border:1px solid var(--border); border-radius:0; background:var(--panel); padding:8px 14px; }
 .arc-ctable-v { font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:3px 0 5px; }
 .arc-ctable-r { display:flex; justify-content:space-between; padding:3px 0; font-size:.95rem; }
 .arc-ctable-r span { color:var(--muted); }
@@ -682,7 +682,7 @@ a.arc-mode { text-decoration:none; }
 .arc-chipq:hover { color:var(--text); border-color:var(--accent); }
 
 /* ---- Prueba de palabras ------------------------------------------------- */
-.arc-wtbtn { display:block; width:100%; margin:0 0 8px; padding:12px 14px; border-radius:12px; cursor:pointer;
+.arc-wtbtn { display:block; width:100%; margin:0 0 8px; padding:12px 14px; border-radius:0; cursor:pointer;
   border:1px solid var(--g, var(--border)); background:transparent; color:var(--text); font:inherit; font-weight:700; }
 .arc-wtsub { margin-top:0; }
 .arc-wt-rank { color:var(--muted); font-size:.82rem; margin:6px 0 4px; }
@@ -738,7 +738,7 @@ a.arc-mode { text-decoration:none; }
 .arc-ctable {
   display:grid; grid-template-columns:repeat(var(--cols, 2), minmax(0, auto)); gap:1px 14px;
   margin:12px 0 0; padding:10px 14px; overflow-x:auto;
-  border:1px solid var(--border); border-radius:12px; background:var(--panel);
+  border:1px solid var(--border); border-radius:0; background:var(--panel);
 }
 .arc-ct-h { font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:3px 0 5px; }
 .arc-ct-c { padding:3px 0; font-size:.95rem; }
@@ -765,7 +765,7 @@ b.arc-ct-c { color:var(--muted); font-weight:600; }
 /* ---- conversations on the Frásaí sheet (js/nl-convo.js) ---- */
 .cv-list { margin-bottom:6px; }
 .cv-chat { display:flex; flex-direction:column; gap:10px; margin:12px 0; }
-.cv-bubble { position:relative; max-width:88%; padding:10px 52px 10px 14px; border-radius:16px; border:1px solid var(--border); background:var(--panel); text-align:left; transition:border-color .2s, box-shadow .2s; }
+.cv-bubble { position:relative; max-width:88%; padding:10px 52px 10px 14px; border-radius:0; border:1px solid var(--border); background:var(--panel); text-align:left; transition:border-color .2s, box-shadow .2s; }
 .cv-playing { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
 .spk { background:var(--panel-2); border:1px solid var(--border); border-radius:999px; min-height:36px; min-width:36px; padding:0 8px; color:var(--text); font-size:1rem; cursor:pointer; }
 .cv-bubble .cv-spk { position:absolute; top:6px; right:4px; font-size:1.2rem; min-width:44px; min-height:44px; }
@@ -925,3 +925,9 @@ h2, .g-prompt, .g-over-score, .arc-stats-top h2, .arc-jugar-k, .arc-name, .arc-m
 
 /* the little page sits on one solid panel, so no background pattern runs behind its text */
 .arc-tcard { background:var(--bg); border:1px solid var(--border); border-radius:var(--radius, 14px); padding:20px 12px 30px; margin:12px auto 24px; max-width:min(560px, calc(100% - 16px)); box-sizing:border-box; }
+
+/* six grammar tiles: two to a row on a phone, so long Dutch names fit */
+@media (max-width:560px) { .arc-grid.arc-row3:not(.arc-main4), .arc-grid.arc-row6 { grid-template-columns:1fr 1fr; } }
+/* the Today round keeps De Stijl's square corners (hoy.js injects its styles later, hence the doubled class) */
+.hoy-card.hoy-card, .hoy-btn.hoy-btn, .hoy-opt.hoy-opt, .hoy-in.hoy-in, .hoy-fb.hoy-fb, .hoy-miss.hoy-miss, .hoy-sel.hoy-sel, .hoy-back.hoy-back { border-radius:0; border-width:2px; }
+.voice-mute.voice-mute { border-radius:0; border-width:2px; }

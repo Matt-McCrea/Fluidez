@@ -174,8 +174,7 @@
     var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(4, 7)));
-    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(7, 10)));
+    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(4, 10)));
     wrap.appendChild(progressPanel());
 
     wrap.appendChild(el('div', 'arc-foot',

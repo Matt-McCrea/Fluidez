@@ -321,7 +321,9 @@ function shortTitle(prompt) {
   let t = ws.slice(0, 8).join(' ').replace(/[,;]$/, ''); t = t.replace(/ (a|an|the|and|or|of|to|in|on|for|with|that|you|your|by|is|at|about|his|her|le|de|que|el|la)$/i, '');
   return t + '…';
 }
-function writingItem(w, c) {
+const WDROP = { 'w-u08-02': /nunca he probado/, 'w-u08-16': /he montado/, 'w-u09-08': /soler/, 'w-u43-11': /hubiera/, 'w-u43-04': /hubiera/ };   // checks the checker cannot see in the model answer
+function writingItem(w, c) { const o = writingItem0(w, c); if (WDROP[o.id]) o.checks = o.checks.filter(k => !WDROP[o.id].test(k.label)); return o; }
+function writingItem0(w, c) {
   const t = w.t;
   if (w.src === 'rebuild') {
     const essay = (c.band === 'B2' || c.band === 'C1') && (t.minWords || 0) >= 120;
@@ -598,12 +600,13 @@ function testFor(c, lessons, built) {
 // ---------------------------------------------------------------- assemble chapters
 const OPEN = {}; try { fs.readdirSync(R + 'tools/desk/src/es/openings').filter(f => /\.json$/.test(f)).forEach(f => Object.assign(OPEN, JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/openings/' + f, 'utf8')))); } catch (e) { /* none yet */ }
 Object.keys(OPEN).forEach(k => { OPEN[k].intro = String(OPEN[k].intro).replace(/(?:Hold on to (?:this|one idea|this one idea|one thing)|The (?:one|key) (?:idea|thing)(?: to hold on to| to keep)?(?: is)?|Keep (?:this|one idea)(?: in mind)?|Remember|Remember this):\s+(\S)/g, (m, c) => c.toUpperCase()); });
+const LONG = {}; try { fs.readdirSync(R + 'tools/desk/src/es/long').filter(f => /\.json$/.test(f)).forEach(f => JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/long/' + f, 'utf8')).forEach(t => { const b = t.ch.slice(0, 2).toUpperCase(); (LONG[t.ch] = LONG[t.ch] || []).push({ id: t.id, title: t.title, band: b, paras: t.paras, gloss: t.gloss || [], questions: t.questions }); })); } catch (e) { /* none yet */ }
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {
   const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
   const stories = c.story.map(storyText);
-  const texts = chooseTexts(c).map(p => passageText(p, c.band));
+  const texts = (LONG[c.id] || []).concat(chooseTexts(c).map(p => passageText(p, c.band)));
   // writing
   let wr = c.writing.slice().sort((a, b) => (a.t.id < b.t.id ? -1 : 1));
   if (wr.length > 6) wr = pick(wr, 6);
