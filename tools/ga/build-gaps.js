@@ -281,7 +281,39 @@ function expected(prev2, prev, base, cue) {
   if (prev === 'go' || prev === 'le' || prev === 'ná' || prev === 'dé') return v ? 'h' : null;
   return null;
 }
+/* Ginideach (t: 'gin'): { q: "Tá eochair an ___ (carr) agam.", base, e, b }. The
+ * answer is the genitive singular in words.js, mutated for the article before
+ * the gap (an + masculine: séimhiú or ts; na + feminine: h before a vowel; no
+ * article: the bare genitive), and the article must suit the gender. Wrong
+ * options are singular shapes only: a plural after na would be good Irish. */
+const WORDS = {};
+require(path.join(ROOT, 'gaeilge/data/words.js')).forEach(w => { if (w.pos === 'n' && w.gs) WORDS[w.ga] = w; });
+const GEN_PREP = ['i rith', 'tar éis', 'ar feadh', 'os comhair', 'timpeall', 'in aghaidh', 'ar son', 'le linn', 'i ndiaidh', 'i lár', 'ar fud'];
+function ginideach(it, why) {
+  const w = WORDS[it.base];
+  if (!w) return why('no genitive for ' + it.base + ' in words.js');
+  if (it.q.indexOf('___ (' + it.base + ')') === -1) return why('cue must be "___ (' + it.base + ')"');
+  const before = it.q.slice(0, it.q.indexOf('___')).trim(), art = before.split(' ').pop().toLowerCase();
+  const gs = w.gs, nom = w.ga, sStart = /^s/i.test(gs);
+  if (art === 'an' && w.g !== 'm') return why('an + feminine noun');
+  if (art === 'na' && w.g !== 'f') return why('na + masculine noun');
+  const masc = x => sStart ? GA.tsPrefix(x) : GA.lenite(x, { noDental: true });
+  const a = art === 'an' ? masc(gs) : art === 'na' ? GA.hPrefix(gs) : gs;
+  let pool;
+  if (art === 'an') pool = [gs, nom, GA.lenite(nom), masc(nom), GA.isVowel(gs.charAt(0)) ? GA.tPrefix(nom) : '', GA.isVowel(gs.charAt(0)) ? GA.tPrefix(gs) : '', /^[dt]/i.test(gs) ? GA.lenite(gs) : '', GA.eclipse(gs), w.pl, GA.eclipse(nom)];
+  else if (art === 'na') pool = [gs, nom, GA.hPrefix(nom), GA.lenite(gs), GA.lenite(nom), GA.eclipse(gs)].filter(x => x !== GA.eclipse(nom) || x === GA.lenite(nom));
+  else pool = [nom, GA.lenite(gs), GA.lenite(nom), GA.eclipse(gs), GA.isVowel(gs.charAt(0)) ? GA.tPrefix(nom) : '', GA.isVowel(gs.charAt(0)) ? GA.hPrefix(gs) : ''];
+  const o = uniq([a].concat(pool.filter(x => x && x !== a))).slice(0, 4);
+  if (o.length < 3) return why('only ' + o.length + ' shapes');
+  const prep = GEN_PREP.find(p => (' ' + before.toLowerCase() + ' ').indexOf(' ' + p + ' ') !== -1);
+  const vn = /(^| )ag \S+( an| na)?$/.test(before.toLowerCase()) && !/ag (bun|barr|geata|deireadh)/.test(before);
+  const lead = prep ? prep.charAt(0).toUpperCase() + prep.slice(1) + ' takes the genitive' : vn ? 'The object of ag + verbal noun is genitive' : art === 'an' || art === 'na' ? 'Of the: genitive' : 'Of: genitive';
+  const ch = a === nom ? nom + ' keeps its form' : nom + ' becomes ' + a;
+  const how = art === 'an' ? ', masculine' : art === 'na' ? ', feminine' : '';
+  return { k: 'seimhiu', q: it.q, a, o, e: it.e, w: it.w || lead + how + '. ' + ch.charAt(0).toUpperCase() + ch.slice(1) + '.', wg: 'An tuiseal ginideach: ' + a + '.', b: it.b, t: 'gin', base: it.base };
+}
 function seimhiu(it, why) {
+  if (it.t === 'gin') return ginideach(it, why);
   if (!it.base || !RULES[it.r]) return why('needs base and r (len ecl t ts h none)');
   if (!it.t) return why('no topic t');
   const m = /___ \(([^)]*)\)/.exec(it.q);

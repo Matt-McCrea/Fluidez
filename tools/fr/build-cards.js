@@ -13,7 +13,7 @@ const ROOT = path.join(__dirname, '..', '..');
 const cards = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'cards.json'), 'utf8'));
 const VERBS = require(path.join(ROOT, 'francais', 'data', 'verbs.js'));
 const TENSES = 'pres imp fut cond subj imper pc ae pqp fp'.split(' ');
-const GRAMMAR = 'groupes accord pronominaux genre partitif adj pronoms y-en negation prepositions subjonctif nombres'.split(' ');
+const GRAMMAR = 'groupes accord pronominaux genre partitif adj pronoms y-en negation prepositions questions comparer subjonctif nombres'.split(' ');
 const KEYS = TENSES.concat(GRAMMAR);
 const bad = [];
 const verb = v => { const x = VERBS.find(y => y.v === v); if (!x) bad.push('no verb ' + v + ' in verbs.js'); return x; };

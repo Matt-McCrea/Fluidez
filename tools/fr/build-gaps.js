@@ -16,7 +16,7 @@ const path = require('path');
 const L = require('./gaps-lib.js');
 const ROOT = path.join(__dirname, '..', '..');
 const { FR, byV, uniq, cap, low } = L;
-const KINDS = ['vb', 'genre', 'pron', 'neg', 'prep'];
+const KINDS = ['vb', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'];
 const pick = (a, n) => a.slice(0, n);
 
 /* ---- vb ---------------------------------------------------------------------- */
@@ -105,7 +105,7 @@ function authored(kind) {
     return { k: kind, q: it.q, a: it.a, x: it.x, o: it.o, e: it.e, w, wf, b: it.b, t: it.t };
   };
 }
-const MAKERS = { vb, genre, pron: authored('pron'), neg: authored('neg'), prep: authored('prep') };
+const MAKERS = { vb, genre, pron: authored('pron'), neg: authored('neg'), prep: authored('prep'), ques: authored('ques'), comp: authored('comp') };
 
 const DROP = (function () {
   const f = path.join(__dirname, 'src', 'drop.json');

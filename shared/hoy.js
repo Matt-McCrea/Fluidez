@@ -18,6 +18,8 @@
  *   top       optional function (title) -> node: the app's own back bar
  *   onOpen    called when the card is tapped, before the screen draws (push history)
  *   onExit    called by the back button and by Done
+ *   voice     true when shared/voice.js is loaded: a right answer that has a clip is spoken once
+ *             (unless muted) and a wrong one gets a speaker button beside it
  *
  * PITEM = { k: 'type' | 'choose' | 'gap', q, x?, a, alts?, o?, w?, t?: [verb, tense] }
  *   type   q is the prompt, the answer (x, else a) is typed; alts also count
@@ -512,7 +514,9 @@ window.Hoy = (function () {
         if (verdict === 'good') right++; else missed.push({ q: text, a: ans, it: it });
         var fb = el('div', 'hoy-fb ' + (verdict === 'good' ? 'hoy-good' : 'hoy-bad'));
         fb.appendChild(el('b', null, verdict === 'good' ? T().right : verdict === 'near' ? T().near : T().wrong));
-        if (verdict !== 'good') { var a = tgt('div', T().answer + ans); fb.appendChild(a); }
+        var spoken = CFG.voice && window.Voice && window.Voice.has(ans);
+        if (verdict !== 'good') { var a = tgt('div', T().answer + ans); fb.appendChild(a); if (spoken) a.appendChild(window.Voice.button(ans)); }
+        if (spoken) window.Voice.auto(ans);        // once, after the answer is given, unless muted
         if (it.w) fb.appendChild(el('div', 'hoy-muted', String(it.w)));
         w.appendChild(fb);
         var last = idx === rows.length - 1;

@@ -15,7 +15,7 @@
    "id": "a1-10-l1",
    "title": "On my way",
    "canDo": "say where you are going, on foot or by transport",
-   "intro": "Russian has two questions about place. Где? asks where something is. Куда́? asks where it is going, and it needs a small change at the end of the noun. In this lesson you will say where you are going, what you travel in, and whether you walk or ride. Russians use two different verbs for going: one for feet, one for wheels and rails.",
+   "intro": "Russian has two questions about place. Где? asks where something is. Куда́? asks where it is going, and some nouns change their ending after it. In this lesson you will say where you are going, what you travel in, and whether you walk or ride. Russians use two different verbs for going: one for feet, one for wheels and rails.",
    "words": [
     {
      "x": "куда́",
@@ -95,7 +95,7 @@
     },
     {
      "t": "p",
-     "html": "Russian asks two questions about place. <b>Где?</b> asks where something is. <b>Куда́?</b> asks where it is going. The little words в (in, into) and на (on, at, onto) are the same for both. What changes is the end of the noun, and only for words that end in -а or -я."
+     "html": "Russian asks two questions about place. <b>Где?</b> asks where something is. <b>Куда́?</b> asks where it is going. The little words в (in, into) and на (on, at, onto) are the same for both. What changes is the end of the noun. After куда́, only words in -а or -я differ from the basic form."
     },
     {
      "t": "table",
@@ -294,7 +294,7 @@
     },
     {
      "t": "note",
-     "html": "Do not say <b>Где ты идёшь?</b> With a verb of going the question is always Куда́. And keep до́ма (I am at home) apart from домо́й (I am going home). The stress tells е́ду (I go) from ем (I eat)."
+     "html": "Do not say <b>Где ты идёшь?</b> To ask where to, always use Куда́. And keep до́ма (I am at home) apart from домо́й (I am going home). Listen for the stress: е́ду (I am going) is not еда́ (food)."
     }
    ],
    "rules": [
@@ -391,8 +391,8 @@
     },
     {
      "kind": "gap",
-     "title": "Where to?",
-     "help": "Write the noun in brackets in the form that answers куда́?",
+     "title": "Where to, and by what",
+     "help": "Write the missing word. A noun in brackets goes in the form the sentence needs.",
      "items": [
       {
        "q": "Я иду́ в ___. (шко́ла)",
@@ -474,7 +474,9 @@
        "alts": [
         "Мы е́дем на трамва́е на вокза́л.",
         "На трамва́е мы е́дем на вокза́л.",
-        "На вокза́л мы е́дем на трамва́е."
+        "На вокза́л мы е́дем на трамва́е.",
+        "Е́дем на вокза́л на трамва́е.",
+        "Е́дем на трамва́е на вокза́л."
        ],
        "why": "Transport, so е́хать; на and the where-ending for by tram.",
        "tr": "My yédim na vagzál na tramváye."
@@ -503,7 +505,9 @@
        "en": "Tima is walking there.",
        "x": "Ти́ма идёт туда́.",
        "alts": [
-        "Ти́ма идёт туда́ пешко́м."
+        "Ти́ма идёт туда́ пешко́м.",
+        "Ти́ма туда́ идёт.",
+        "Ти́ма идёт пешко́м туда́."
        ],
        "why": "Туда́ is there (going); on foot is идти́.",
        "tr": "Tíma idyót tudá."
@@ -912,10 +916,10 @@
        "why": "A habit, on foot."
       },
       {
-       "q": "Вчера́ Ве́ра ___ в Омск. (е́здить)",
+       "q": "Неда́вно Ве́ра ___ в Омск. (е́здить)",
        "x": "е́здила",
        "alts": [],
-       "en": "Yesterday Vera went to Omsk (and came back).",
+       "en": "Recently Vera went to Omsk (and came back).",
        "why": "Went and came back, by transport, she."
       },
       {
@@ -976,7 +980,8 @@
        "x": "Вчера́ мы ходи́ли в музе́й.",
        "alts": [
         "Мы вчера́ ходи́ли в музе́й.",
-        "Мы ходи́ли в музе́й вчера́."
+        "Мы ходи́ли в музе́й вчера́.",
+        "Вчера́ ходи́ли в музе́й."
        ],
        "why": "Went and came back: ходи́ли.",
        "tr": "Fchirá my khadíli v muzéy."
@@ -1015,7 +1020,8 @@
        "x": "Иногда́ я хожу́ в бассе́йн.",
        "alts": [
         "Я иногда́ хожу́ в бассе́йн.",
-        "Я хожу́ в бассе́йн иногда́."
+        "Я хожу́ в бассе́йн иногда́.",
+        "Иногда́ хожу́ в бассе́йн."
        ],
        "why": "A habit: хожу́.",
        "tr": "Inagdá ya khazhú v basséyn."
@@ -1075,12 +1081,12 @@
     {
      "x": "как дойти́ до...?",
      "en": "how do I get to... on foot?",
-     "tr": "kak daytí do...?"
+     "tr": "kak daytí da...?"
     },
     {
      "x": "как дое́хать до...?",
      "en": "how do I get to... by transport?",
-     "tr": "kak dayékhatʹ do...?"
+     "tr": "kak dayékhatʹ da...?"
     },
     {
      "x": "иди́те",
@@ -1214,7 +1220,7 @@
     },
     {
      "t": "p",
-     "html": "The answer is a command. For a friend (ты) use the short form. For a stranger or several people (вы) add <b>-те</b>."
+     "html": "The answer is a command. For a friend (ты) use the short form. For a stranger or several people (вы) add <b>-те</b>. The short form ends in -й after a vowel (чита́й), usually in -и after a consonant (иди́)."
     },
     {
      "t": "table",
@@ -1296,7 +1302,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Напра́во</b> (turn right) is not <b>спра́ва</b> (on the right). Do not give orders to a stranger with ты forms or without пожа́луйста. Keep directions short: пря́мо, пото́м нале́во."
+     "html": "<b>Напра́во</b> (turn right) is not <b>спра́ва</b> (on the right). With a stranger use the вы forms, and add пожа́луйста when you ask for something. Keep directions short: пря́мо, пото́м нале́во."
     }
    ],
    "rules": [
@@ -1466,7 +1472,9 @@
        "x": "Как дойти́ до библиоте́ки?",
        "alts": [
         "Скажи́те, пожа́луйста, как дойти́ до библиоте́ки?",
-        "Извини́те, как дойти́ до библиоте́ки?"
+        "Извини́те, как дойти́ до библиоте́ки?",
+        "Как пешко́м дойти́ до библиоте́ки?",
+        "Как дойти́ до библиоте́ки пешко́м?"
        ],
        "why": "Дойти́ for on foot, до and the genitive.",
        "tr": "Kak daytí da bibliatéki?"
@@ -1483,13 +1491,14 @@
       },
       {
        "en": "The station is not far, it is close.",
-       "x": "Вокза́л не далеко́, он бли́зко.",
+       "x": "Вокза́л не далеко́, а бли́зко.",
        "alts": [
-        "Вокза́л не далеко́, а бли́зко.",
-        "Э́то не далеко́, э́то бли́зко."
+        "Вокза́л не далеко́, он бли́зко.",
+        "Вокза́л недалеко́, он бли́зко.",
+        "Вокза́л недалеко́, бли́зко."
        ],
        "why": "Far is далеко́, close is бли́зко.",
-       "tr": "Vagzál ni dalikó, on blíska."
+       "tr": "Vagzál ni dalikó, a blíska."
       },
       {
        "en": "The museum is on the right, near the square.",
@@ -1575,14 +1584,14 @@
       "tr": "Antón yédit na mashýni."
      },
      {
-      "x": "Сего́дня хо́лодно, но со́лнце.",
-      "en": "Today it is cold, but there is sun.",
-      "tr": "Sivódnya khóladna, no sóntse."
+      "x": "Сего́дня хо́лодно, но со́лнечно.",
+      "en": "Today it is cold but sunny.",
+      "tr": "Sivódnya khóladna, no sólnichna."
      },
      {
-      "x": "Сад не далеко́, но Э́мма идёт ме́дленно.",
+      "x": "Сад недалеко́, но Э́мма идёт ме́дленно.",
       "en": "The garden is not far, but Emma walks slowly.",
-      "tr": "Sat ni dalikó, no Émma idyót médlinna."
+      "tr": "Sat nidalikó, no Émma idyót médlinna."
      }
     ],
     [
@@ -1624,9 +1633,9 @@
     ],
     [
      {
-      "x": "Вот оранжере́я. Она́ ста́рая.",
+      "x": "Вот тепли́ца. Она́ ста́рая.",
       "en": "Here is the greenhouse. It is old.",
-      "tr": "Vot aranzhyréya. Aná stáraya."
+      "tr": "Vot tiplítsa. Aná stáraya."
      },
      {
       "x": "Ни́на Па́вловна и Ве́ра уже́ там, и Анто́н то́же.",
@@ -1646,10 +1655,10 @@
       "tr": "Vot shkaf. Adín, dva, tri, chitýri, pyatʹ, shestʹ, semʹ!"
      },
      {
-      "x": "Я́щик семь. У меня́ ключ!",
-      "en": "Drawer seven. I have the key!",
+      "x": "Я́щик но́мер семь. Ключ у меня́!",
+      "en": "Drawer number seven. I have the key!",
       "s": "Э́мма",
-      "tr": "Yáshchik semʹ. U minyá klyuch!"
+      "tr": "Yáshchik nómir semʹ. Klyuch u minyá!"
      }
     ],
     [
@@ -1680,23 +1689,23 @@
       "tr": "Na pisʹmé adnó ímya: «Ivánu»."
      },
      {
-      "x": "Э́то письмо́ не для нас. Мы не открыва́ем.",
+      "x": "Э́то письмо́ не для нас. Мы его́ не открыва́ем.",
       "en": "This letter is not for us. We are not opening it.",
       "s": "Ни́на Па́вловна",
-      "tr": "Éta pisʹmó ni dlya nas. My ni atkryváyim."
+      "tr": "Éta pisʹmó ni dlya nas. My yivó ni atkryváyim."
      },
      {
       "x": "Вдруг они́ слы́шат: кто-то идёт сюда́. На у́лице идёт снег.",
       "en": "Suddenly they hear: someone is coming here. Outside it is snowing.",
-      "tr": "Vdruk aní slýshat: kto-to idyót syudá. Na úlitsy idyót snek."
+      "tr": "Vdruk aní slýshat: kto-ta idyót syudá. Na úlitsy idyót snek."
      }
     ]
    ],
    "gloss": [
     {
-     "x": "оранжере́я",
+     "x": "тепли́ца",
      "en": "greenhouse",
-     "tr": "aranzhyréya"
+     "tr": "tiplítsa"
     },
     {
      "x": "шкаф",
@@ -1731,12 +1740,22 @@
     {
      "x": "кто-то",
      "en": "someone",
-     "tr": "kto-to"
+     "tr": "kto-ta"
     },
     {
      "x": "слы́шат",
      "en": "they hear",
      "tr": "slýshat"
+    },
+    {
+     "x": "со́лнечно",
+     "en": "sunny",
+     "tr": "sólnichna"
+    },
+    {
+     "x": "недалеко́",
+     "en": "not far",
+     "tr": "nidalikó"
     }
    ],
    "questions": [
@@ -1780,7 +1799,7 @@
      ]
     }
    ],
-   "recap": "Emma and Tima walked to the garden and found drawer seven. The key fit, and inside was a letter with one name on it: Ivan. They did not open it."
+   "recap": "Emma and Tima walked to the garden and found drawer seven. The key fitted, and inside was a letter with one name on it: Ivan. They did not open it."
   }
  ],
  "texts": [
@@ -1791,9 +1810,9 @@
    "paras": [
     [
      {
-      "x": "Бота́нический сад То́мска не далеко́ от це́нтра.",
+      "x": "Ботани́ческий сад То́мска недалеко́ от це́нтра.",
       "en": "The botanical garden of Tomsk is not far from the centre.",
-      "tr": "Batánichiskiy sat Tómska ni dalikó at tséntra."
+      "tr": "Bataníchiskiy sat Tómska nidalikó at tséntra."
      },
      {
       "x": "От вокза́ла э́то де́сять мину́т пешко́м.",
@@ -1821,8 +1840,8 @@
     [
      {
       "x": "Мы рабо́таем ка́ждый день с 9 до 17 часо́в.",
-      "en": "We work every day from 9 to 17 hours.",
-      "tr": "My rabótayim kázhdyy denʹ s 9 do 17 chisóf."
+      "en": "We work every day from 9 a.m. to 5 p.m.",
+      "tr": "My rabótayim kázhdyy denʹ s 9 da 17 chisóf."
      },
      {
       "x": "Биле́т сто́ит сто рубле́й.",
@@ -1830,20 +1849,20 @@
       "tr": "Bilét stóit sto rubléy."
      },
      {
-      "x": "Бли́зко от са́да есть кафе́. Мы ждём вас!",
+      "x": "О́коло са́да есть кафе́. Мы ждём вас!",
       "en": "Near the garden there is a cafe. We are waiting for you!",
-      "tr": "Blíska at sáda yestʹ kafé. My zhdyom vas!"
+      "tr": "Ókala sáda yestʹ kafé. My zhdyom vas!"
      }
     ]
    ],
    "gloss": [
     {
-     "x": "бота́нический",
+     "x": "ботани́ческий",
      "en": "botanical",
-     "tr": "batánichiskiy"
+     "tr": "bataníchiskiy"
     },
     {
-     "x": "це́нтр",
+     "x": "центр",
      "en": "centre",
      "tr": "tsentr"
     },
@@ -1855,7 +1874,7 @@
    ],
    "questions": [
     {
-     "q": "You are at the station and have no car. What do you do first?",
+     "q": "You are at the station and want to walk. What do you do first?",
      "options": [
       "Go straight on to the square",
       "Take tram number three",
@@ -1922,16 +1941,16 @@
       "tr": "Ya mnóga yézzhu na mashýni: f sat, na rýnak, v magazín."
      },
      {
-      "x": "Я не люблю́ трамва́й.",
+      "x": "Я не люблю́ трамва́и.",
       "en": "I do not like trams.",
       "s": "Анто́н",
-      "tr": "Ya ni lyublyú tramváy."
+      "tr": "Ya ni lyublyú tramvái."
      },
      {
-      "x": "Вчера́ я е́здил в Омск на маши́не.",
-      "en": "Yesterday I went to Omsk by car.",
+      "x": "Неда́вно я е́здил в Омск на маши́не.",
+      "en": "Recently I went to Omsk by car.",
       "s": "Анто́н",
-      "tr": "Fchirá ya yézdil v Omsk na mashýni."
+      "tr": "Nidávna ya yézdil v Omsk na mashýni."
      }
     ],
     [
@@ -2018,7 +2037,8 @@
       "на трамва́е",
       "Она́ е́здит на трамва́е.",
       "Ве́ра е́здит на трамва́е.",
-      "Она́ е́здит на рабо́ту на трамва́е."
+      "Она́ е́здит на рабо́ту на трамва́е.",
+      "на рабо́ту на трамва́е"
      ]
     }
    ]
@@ -2055,9 +2075,9 @@
      "tr": "Tíma khódit v basséyn ras v nidélyu."
     },
     {
-     "x": "Вчера́ Анто́н е́здил в Омск на по́езде.",
-     "en": "Yesterday Anton went to Omsk by train.",
-     "tr": "Fchirá Antón yézdil v Omsk na póyizdi."
+     "x": "Неда́вно Анто́н е́здил в Омск на по́езде.",
+     "en": "Recently Anton went to Omsk by train.",
+     "tr": "Nidávna Antón yézdil v Omsk na póyizdi."
     },
     {
      "x": "Иди́те пря́мо, пото́м нале́во.",
@@ -2094,7 +2114,8 @@
      "alts": [
       "В воскресе́нье Э́мма и Ти́ма иду́т в сад пешко́м.",
       "Э́мма и Ти́ма иду́т в сад в воскресе́нье.",
-      "Э́мма и Ти́ма иду́т в воскресе́нье в сад."
+      "Э́мма и Ти́ма иду́т в воскресе́нье в сад.",
+      "В воскресе́нье Э́мма и Ти́ма пешко́м иду́т в сад."
      ],
      "tr": "V vaskrisénye Émma i Tíma idút f sat."
     },
@@ -2124,19 +2145,24 @@
     },
     {
      "en": "The garden is not far, it is near the river.",
-     "x": "Сад не далеко́, он о́коло реки́.",
+     "x": "Сад недалеко́, он о́коло реки́.",
      "alts": [
+      "Сад не далеко́, он о́коло реки́.",
+      "Сад недалеко́, э́то о́коло реки́.",
       "Сад не далеко́, э́то о́коло реки́.",
-      "Сад о́коло реки́, э́то не далеко́."
+      "Сад о́коло реки́, э́то недалеко́.",
+      "Сад недалеко́, о́коло реки́."
      ],
-     "tr": "Sat ni dalikó, on ókala rikí."
+     "tr": "Sat nidalikó, on ókala rikí."
     },
     {
      "en": "Tima often goes there.",
      "x": "Ти́ма ча́сто хо́дит туда́.",
      "alts": [
       "Ти́ма хо́дит туда́ ча́сто.",
-      "Ча́сто Ти́ма хо́дит туда́."
+      "Ча́сто Ти́ма хо́дит туда́.",
+      "Ти́ма ча́сто туда́ хо́дит.",
+      "Ти́ма туда́ ча́сто хо́дит."
      ],
      "tr": "Tíma chásta khódit tudá."
     }
@@ -2179,9 +2205,9 @@
      "tr": "My yédim na tramváye, a Émma idyót pishkóm."
     },
     {
-     "x": "Остано́вка о́коло реки́, э́то не далеко́.",
+     "x": "Остано́вка о́коло реки́, э́то недалеко́.",
      "en": "The stop is near the river, it is not far.",
-     "tr": "Astanófka ókala rikí, éta ni dalikó."
+     "tr": "Astanófka ókala rikí, éta nidalikó."
     }
    ]
   }
@@ -2237,7 +2263,7 @@
      "tr": "Net, éta blíska. Sat správa, ókala rikí."
     },
     {
-     "npc": "Трамва́й но́мер три е́дет до са́да. Остано́вка там, нале́во.",
+     "npc": "Трамва́й но́мер три е́дет до са́да. Остано́вка там, сле́ва.",
      "npcEn": "Tram number three goes to the garden. The stop is there, on the left.",
      "intent": "Thank her and say goodbye.",
      "accept": [
@@ -2245,7 +2271,7 @@
       "Спаси́бо вам! До свида́ния!",
       "Хорошо́, спаси́бо! До свида́ния!"
      ],
-     "tr": "Tramváy nómir tri yédit da sáda. Astanófka tam, naléva."
+     "tr": "Tramváy nómir tri yédit da sáda. Astanófka tam, sléva."
     }
    ]
   }
@@ -2297,7 +2323,7 @@
      ]
     }
    ],
-   "model": "Я люблю́ кафе́ о́коло реки́. Как дойти́ от вокза́ла? Иди́те пря́мо до пло́щади, пото́м нале́во. Кафе́ спра́ва, о́коло реки́. Э́то не далеко́, де́сять мину́т пешко́м. На трамва́е: трамва́й три е́дет до остано́вки «Река́»."
+   "model": "Я люблю́ кафе́ о́коло реки́. Как дойти́ от вокза́ла? Иди́те пря́мо до пло́щади, пото́м нале́во. Кафе́ спра́ва, о́коло реки́. Э́то недалеко́, де́сять мину́т пешко́м. На трамва́е: трамва́й три е́дет до остано́вки «Река́»."
   },
   {
    "id": "a1-10-w2",
@@ -2341,7 +2367,7 @@
      "n": 4
     }
    ],
-   "model": "В суббо́ту мы е́здили в Омск на по́езде. По́езд шёл бы́стро. В О́мске мы ходи́ли в музе́й, а пото́м в кафе́. Я ви́дела большо́й музе́й. Пло́щадь там краси́вая. Ве́чером мы е́хали домо́й. Я о́чень люблю́ по́езд."
+   "model": "Неда́вно мы е́здили в Омск на по́езде. По́езд е́хал бы́стро. В О́мске мы ходи́ли в музе́й, а пото́м в кафе́. Я ви́дела там реку́ и ста́рый мост. Пло́щадь там краси́вая. Ве́чером мы е́хали домо́й и до́лго говори́ли. Я о́чень люблю́ е́здить на по́езде."
   }
  ],
  "test": [
@@ -2418,10 +2444,10 @@
   {
    "kind": "gap",
    "lesson": "a1-10-l2",
-   "q": "Вчера́ она́ ___ в Омск на по́езде. (е́здить)",
+   "q": "Неда́вно она́ ___ в Омск на по́езде. (е́здить)",
    "x": "е́здила",
    "alts": [],
-   "en": "Yesterday she went to Omsk by train (and came back).",
+   "en": "Recently she went to Omsk by train (and came back).",
    "why": "Went and came back, she: е́здила."
   },
   {
@@ -2442,7 +2468,8 @@
    "x": "Я е́ду домо́й на авто́бусе.",
    "alts": [
     "Я е́ду на авто́бусе домо́й.",
-    "На авто́бусе я е́ду домо́й."
+    "На авто́бусе я е́ду домо́й.",
+    "Е́ду домо́й на авто́бусе."
    ],
    "why": "Е́хать for a bus, домо́й for going home.",
    "tr": "Ya yédu damóy na aftóbusi."
@@ -2450,7 +2477,7 @@
   {
    "kind": "type",
    "lesson": "a1-10-l2",
-   "en": "Every week we go to the pool.",
+   "en": "Once a week we go to the pool.",
    "x": "Раз в неде́лю мы хо́дим в бассе́йн.",
    "alts": [
     "Мы хо́дим в бассе́йн раз в неде́лю.",
@@ -2481,9 +2508,12 @@
   {
    "kind": "order",
    "lesson": "a1-10-l1",
-   "en": "Vera goes to work by tram.",
+   "en": "Vera is going to work by tram.",
    "x": "Ве́ра е́дет на рабо́ту на трамва́е.",
-   "tr": "Véra yédit na rabótu na tramváye."
+   "tr": "Véra yédit na rabótu na tramváye.",
+   "alts": [
+    "Ве́ра е́дет на трамва́е на рабо́ту."
+   ]
   },
   {
    "kind": "choose",
@@ -2541,7 +2571,7 @@
    "options": [
     "е́дет",
     "е́здит",
-    "ходи́т"
+    "хо́дит"
    ],
    "answer": 0,
    "why": "One arranged trip by transport: е́дет."

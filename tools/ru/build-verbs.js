@@ -3,7 +3,7 @@
  * (tools/ru/vendor/verbs.csv, CC BY-SA 4.0) into russkiy/data/verbs.js, gated.
  *   node tools/ru/build-verbs.js
  * Each verb: { inf, en, asp: 'i'|'p', pair, pres|fut: [я ты он мы вы они], past: {m,f,n,pl},
- * imp: {sg,pl}, motion?: 'multi'|'uni' }. Stress is the combining acute. Overrides in
+ * imp: {sg,pl}, motion?: 'multi'|'uni', b: 'A1'..'B2' (from rank) }. Stress is the combining acute. Overrides in
  * src/verb-fix.json win over the source, form by form. */
 'use strict';
 const fs = require('fs');
@@ -63,6 +63,12 @@ fs.readFileSync(path.join(__dirname, 'src', 'verbs.txt'), 'utf8').split('\n').fo
     if (/[a-z]/i.test(forms.join(''))) { errs++; console.log(w + ': Latin letters in a form'); }
     out.push(v);
   });
+});
+// level b from rank (the OpenRussian frequency order); an aspect pair shares the lower rank of the two
+const byInf = {}; out.forEach(v => { byInf[RU.strip(v.inf)] = v; });
+out.forEach(v => {
+  const p = v.pair && byInf[v.pair], r = p ? Math.min(v.rank, p.rank) : v.rank;
+  v.b = r <= 130 ? 'A1' : r <= 400 ? 'A2' : r <= 1200 ? 'B1' : 'B2';
 });
 if (errs) { console.log(errs + ' errors, not written'); process.exit(1); }
 fs.writeFileSync(path.join(ROOT, 'russkiy', 'data', 'verbs.js'),

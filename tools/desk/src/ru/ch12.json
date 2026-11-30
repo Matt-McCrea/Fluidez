@@ -289,7 +289,7 @@
     },
     {
      "t": "note",
-     "html": "Never put бу́ду in front of a finished verb: бу́ду сказа́ть is wrong, say <b>скажу́</b>. Never read куплю́ as a present: it is always later. After <b>когда́</b> (when) and <b>е́сли</b> (if) Russian keeps the future, where English uses a present: <b>Когда́ я позвоню́, я скажу́</b>. <b>Обяза́тельно</b> and <b>че́рез неде́лю</b> go well with the finished verb."
+     "html": "Never put бу́ду in front of a finished verb: бу́ду сказа́ть is wrong, say <b>скажу́</b>. Never read куплю́ as a present: it is always later. After <b>когда́</b> (when) and <b>е́сли</b> (if) Russian uses the future for a future event, where English uses a present: <b>Когда́ я позвоню́, я скажу́</b>. <b>Обяза́тельно</b> and <b>че́рез неде́лю</b> go well with the finished verb."
     }
    ],
    "rules": [
@@ -449,7 +449,8 @@
        "x": "За́втра я бу́ду рабо́тать.",
        "alts": [
         "Я бу́ду рабо́тать за́втра.",
-        "За́втра бу́ду рабо́тать."
+        "За́втра бу́ду рабо́тать.",
+        "Я за́втра бу́ду рабо́тать."
        ],
        "why": "Бу́ду and an infinitive.",
        "tr": "Záftra ya búdu rabótatʹ."
@@ -461,7 +462,8 @@
         "За́втра я позвоню́ вам.",
         "Я за́втра позвоню́ вам.",
         "Я вам позвоню́ за́втра.",
-        "За́втра я вам позвоню́."
+        "За́втра я вам позвоню́.",
+        "Позвоню́ вам за́втра."
        ],
        "why": "Finished verb: позвоню́.",
        "tr": "Ya pazvanyú vam záftra."
@@ -472,7 +474,8 @@
        "alts": [
         "Мы э́то обяза́тельно сде́лаем.",
         "Мы обяза́тельно э́то сде́лаем.",
-        "Обяза́тельно сде́лаем э́то."
+        "Обяза́тельно сде́лаем э́то.",
+        "Мы сде́лаем э́то обяза́тельно."
        ],
        "why": "Finished verb: сде́лаем.",
        "tr": "My abizátilʹna zdélayim éta."
@@ -480,7 +483,9 @@
       {
        "en": "Will you buy a ticket? (friend)",
        "x": "Ты ку́пишь биле́т?",
-       "alts": [],
+       "alts": [
+        "Ку́пишь биле́т?"
+       ],
        "why": "Finished verb, ты: ку́пишь.",
        "tr": "Ty kúpishʹ bilét?"
       },
@@ -488,7 +493,9 @@
        "en": "If Vera rings, I will help.",
        "x": "Е́сли Ве́ра позвони́т, я помогу́.",
        "alts": [
-        "Е́сли позвони́т Ве́ра, я помогу́."
+        "Е́сли позвони́т Ве́ра, я помогу́.",
+        "Я помогу́, е́сли Ве́ра позвони́т.",
+        "Е́сли Ве́ра позвони́т, то я помогу́."
        ],
        "why": "After е́сли Russian keeps the future.",
        "tr": "Yésli Véra pazvanít, ya pamagú."
@@ -683,7 +690,7 @@
     },
     {
      "t": "p",
-     "html": "He and it words take <b>-ом</b>, or <b>-ем</b> after ь, й and the hushing letters when the ending is not stressed. She words take <b>-ой</b>, or <b>-ей</b> in the same places."
+     "html": "He and it words take <b>-ом</b>, or <b>-ем</b> after ь, й and the hushing letters when the ending is not stressed. She words (and Ти́ма) take <b>-ой</b>, or <b>-ей</b> if they end in -я or come after the same letters."
     },
     {
      "t": "ex",
@@ -762,7 +769,7 @@
     },
     {
      "t": "p",
-     "html": "Say <b>со</b> before мной, because с and мн are hard to join. Он and она́ take н after a preposition, as in у него́ from chapter 7: с ним, с ней."
+     "html": "Say <b>со</b> before мной, because с and мн are hard to join. Он, она́ and они́ take н after a preposition, as in у него́ from chapter 7: с ним, с ней, с ни́ми."
     },
     {
      "t": "ex",
@@ -774,7 +781,7 @@
       },
       {
        "x": "Да, я иду́ с ва́ми.",
-       "en": "Yes, I am coming with you. (polite)",
+       "en": "Yes, I am coming with you. (several)",
        "tr": "Da, ya idú s vámi."
       },
       {
@@ -840,8 +847,8 @@
        "why": "She words take -ой after с."
       },
       {
-       "q": "Хо́чешь чай ___?",
-       "en": "Do you want tea with me?",
+       "q": "Ты идёшь в кафе́ ___?",
+       "en": "Are you coming to the cafe with me? (friend)",
        "options": [
         "с мной",
         "со мной",
@@ -960,7 +967,10 @@
       {
        "en": "I am going with Vera.",
        "x": "Я иду́ с Ве́рой.",
-       "alts": [],
+       "alts": [
+        "Иду́ с Ве́рой.",
+        "Я е́ду с Ве́рой."
+       ],
        "why": "She words take -ой.",
        "tr": "Ya idú s Véray."
       },
@@ -1139,7 +1149,7 @@
     },
     {
      "t": "p",
-     "html": "These are finished verbs: one arrival, one departure. So the present endings point to later: <b>Ли́дия прие́дет в суббо́ту</b>. A timetable uses the present of the partner verb: <b>По́езд прихо́дит в семь часо́в</b>."
+     "html": "These are finished verbs: one arrival, one departure. So the present endings point to later: <b>Ли́дия прие́дет в суббо́ту</b>. A timetable uses the present of the partner verb, приходи́ть: <b>По́езд прихо́дит в семь часо́в</b>. The train itself takes the foot verb, its passengers take прие́хать."
     },
     {
      "t": "table",
@@ -1256,7 +1266,7 @@
     },
     {
      "t": "p",
-     "html": "Invite with the command forms from chapter 10: <b>Приходи́те в го́сти! Приезжа́йте!</b> For a friend drop те. To say let us go, use <b>пойдём</b> on foot, or <b>пое́дем</b> by transport. <b>Дава́йте пойдём</b> is a friendly version."
+     "html": "Invite with the command forms from chapter 10: <b>Приходи́те в го́сти! Приезжа́йте!</b> For a friend drop те. To say let us go, use <b>пойдём</b> on foot, or <b>пое́дем</b> by transport. <b>Дава́йте пойдём</b> is the version for вы."
     },
     {
      "t": "ex",
@@ -1318,7 +1328,7 @@
       },
       {
        "q": "Вчера́ Ве́ра ___ на рабо́ту.",
-       "en": "Yesterday Vera left for work.",
+       "en": "Yesterday Vera left for work. (on foot)",
        "options": [
         "ушла́",
         "пришла́",
@@ -1459,13 +1469,15 @@
        "en": "Come and visit us! (polite)",
        "x": "Приходи́те в го́сти!",
        "alts": [
-        "Приезжа́йте в го́сти!"
+        "Приезжа́йте в го́сти!",
+        "Приходи́те к нам в го́сти!",
+        "Приезжа́йте к нам в го́сти!"
        ],
        "why": "Вы command: add те.",
        "tr": "Prikhadíti v gósti!"
       },
       {
-       "en": "Vera left for work.",
+       "en": "Vera left for work. (on foot)",
        "x": "Ве́ра ушла́ на рабо́ту.",
        "alts": [],
        "why": "Ушла́: left on foot, she.",
@@ -1476,7 +1488,9 @@
        "x": "По́езд из О́мска прихо́дит в семь часо́в.",
        "alts": [
         "По́езд прихо́дит из О́мска в семь часо́в.",
-        "По́езд прихо́дит в семь часо́в из О́мска."
+        "По́езд прихо́дит в семь часо́в из О́мска.",
+        "В семь часо́в прихо́дит по́езд из О́мска.",
+        "По́езд из О́мска прихо́дит в семь."
        ],
        "why": "A timetable uses the present.",
        "tr": "Póyist iz Ómska prikhódit f semʹ chisóf."
@@ -1485,7 +1499,10 @@
        "en": "Let us go! (on foot)",
        "x": "Пойдём!",
        "alts": [
-        "Дава́йте пойдём!"
+        "Дава́йте пойдём!",
+        "Пойдёмте!",
+        "Дава́й пойдём!",
+        "Идём!"
        ],
        "why": "Пойти́ on foot, мы: пойдём.",
        "tr": "Paydyóm!"
@@ -1570,7 +1587,7 @@
      },
      {
       "x": "Мы придём с Ти́мой.",
-      "en": "We will come with Tima.",
+      "en": "Tima and I will come.",
       "s": "Ве́ра",
       "tr": "My pridyóm s Tímay."
      },
@@ -1590,21 +1607,21 @@
      {
       "x": "У Ива́на Серге́евича бы́ло но́вое пальто́.",
       "en": "Ivan Sergeyevich had a new coat.",
-      "tr": "U Ivána Sirgéyivichi býla nóvaye palʹtó."
+      "tr": "U Ivána Sirgéyivicha býla nóvaye palʹtó."
      },
      {
-      "x": "Он не говори́л.",
-      "en": "He did not speak.",
-      "tr": "On ni gavaríl."
+      "x": "Он молча́л.",
+      "en": "He was silent.",
+      "tr": "On malchál."
      },
      {
-      "x": "Ти́ма ждёт, и Э́мма ждёт.",
-      "en": "Tima waits, and Emma waits.",
-      "tr": "Tíma zhdyot, i Émma zhdyot."
+      "x": "Ти́ма ждал, и Э́мма ждала́.",
+      "en": "Tima waited, and Emma waited.",
+      "tr": "Tíma zhdal, i Émma zhdalá."
      },
      {
       "x": "По́езд пришёл в семь часо́в. Ли́дия прие́хала.",
-      "en": "The train arrived at seven. Lidiya had arrived.",
+      "en": "The train arrived at seven. Lidiya arrived.",
       "tr": "Póyist prishól f semʹ chisóf. Lídiya priyékhala."
      },
      {
@@ -1613,9 +1630,9 @@
       "tr": "Aná málinʹkaya. U niyó síniy chimadán."
      },
      {
-      "x": "Ива́н Серге́евич и Ли́дия до́лго не говори́ли.",
-      "en": "Ivan Sergeyevich and Lidiya did not speak for a long time.",
-      "tr": "Iván Sirgéyivich i Lídiya dólga ni gavaríli."
+      "x": "Ива́н Серге́евич и Ли́дия до́лго молча́ли.",
+      "en": "Ivan Sergeyevich and Lidiya were silent for a long time.",
+      "tr": "Iván Sirgéyivich i Lídiya dólga malcháli."
      },
      {
       "x": "Ва́ня.",
@@ -1643,10 +1660,10 @@
       "tr": "Ya mnóga let zhylá v Ómski. Tam ya rabótala batánikam."
      },
      {
-      "x": "Я там посади́ла цветы́.",
-      "en": "I planted flowers there.",
+      "x": "Мно́го лет наза́д я посади́ла здесь цветы́.",
+      "en": "Many years ago I planted flowers here.",
       "s": "Ли́дия",
-      "tr": "Ya tam pasadíla tsvitý."
+      "tr": "Mnóga let nazát ya pasadíla zdesʹ tsvitý."
      },
      {
       "x": "А они́ бу́дут цвести́ весно́й?",
@@ -1709,6 +1726,11 @@
      "x": "Ва́ня",
      "en": "Vanya, the short name for Ivan",
      "tr": "Ványa"
+    },
+    {
+     "x": "молча́л, молча́ли",
+     "en": "was silent, were silent",
+     "tr": "malchál, malcháli"
     }
    ],
    "questions": [
@@ -1778,7 +1800,7 @@
     [
      {
       "x": "Спаси́бо! Мы придём с Ти́мой. Что нам купи́ть?",
-      "en": "Thank you! We will come with Tima. What should we buy?",
+      "en": "Thank you! Tima and I will come. What should we buy?",
       "s": "Ве́ра",
       "tr": "Spasíba! My pridyóm s Tímay. Shto nam kupítʹ?"
      }
@@ -1858,7 +1880,7 @@
      "answer": 0
     },
     {
-     "q": "Во ско́лько в суббо́ту?",
+     "q": "Во ско́лько прийти́ в суббо́ту?",
      "accept": [
       "в семь часо́в",
       "в семь",
@@ -1880,9 +1902,9 @@
       "tr": "Subbóta."
      },
      {
-      "x": "У́тром в семь часо́в по́езд из О́мска приходи́т на вокза́л.",
-      "en": "In the morning at seven the train from Omsk arrives at the station.",
-      "tr": "Útram f semʹ chisóf póyist iz Ómska prikhadít na vagzál."
+      "x": "В семь часо́в утра́ по́езд из О́мска прихо́дит на вокза́л.",
+      "en": "At seven in the morning the train from Omsk arrives at the station.",
+      "tr": "F semʹ chisóf utrá póyist iz Ómska prikhódit na vagzál."
      },
      {
       "x": "Мы с Ива́ном Серге́евичем идём на вокза́л.",
@@ -2006,7 +2028,8 @@
       "неде́лю",
       "Одну́ неде́лю.",
       "Она́ бу́дет у нас неде́лю.",
-      "одну́ неде́лю"
+      "одну́ неде́лю",
+      "Ли́дия бу́дет у нас неде́лю."
      ]
     }
    ]
@@ -2074,7 +2097,7 @@
   {
    "id": "a1-12-tr1",
    "title": "Plans for Saturday",
-   "intro": "The finished verb with present endings is the future: Lida will arrive is Ли́дия прие́дет. Both futures are used here.",
+   "intro": "The finished verb with present endings is the future: Lidiya will arrive is Ли́дия прие́дет. Both futures are used here.",
    "lines": [
     {
      "en": "On Saturday Lidiya will arrive from Omsk.",
@@ -2095,10 +2118,13 @@
      "tr": "Póyist prikhódit f semʹ chisóf utrá."
     },
     {
-     "en": "Emma and Ivan Sergeyevich will go to the station.",
-     "x": "Э́мма и Ива́н Серге́евич пойду́т на вокза́л.",
-     "alts": [],
-     "tr": "Émma i Iván Sirgéyivich paydút na vagzál."
+     "en": "Emma and Ivan Sergeyevich will be at the station.",
+     "x": "Э́мма и Ива́н Серге́евич бу́дут на вокза́ле.",
+     "alts": [
+      "Э́мма с Ива́ном Серге́евичем бу́дут на вокза́ле.",
+      "На вокза́ле бу́дут Э́мма и Ива́н Серге́евич."
+     ],
+     "tr": "Émma i Iván Sirgéyivich búdut na vagzáli."
     },
     {
      "en": "In the evening Vera will buy a pie.",
@@ -2113,7 +2139,8 @@
      "en": "Anton will come by car with Vera.",
      "x": "Анто́н прие́дет на маши́не с Ве́рой.",
      "alts": [
-      "Анто́н с Ве́рой прие́дут на маши́не."
+      "Анто́н с Ве́рой прие́дут на маши́не.",
+      "Анто́н прие́дет с Ве́рой на маши́не."
      ],
      "tr": "Antón priyédit na mashýni s Véray."
     },
@@ -2121,7 +2148,8 @@
      "en": "If you have time, come! (polite)",
      "x": "Е́сли у вас бу́дет вре́мя, приходи́те!",
      "alts": [
-      "Приходи́те, е́сли у вас бу́дет вре́мя!"
+      "Приходи́те, е́сли у вас бу́дет вре́мя!",
+      "Е́сли у вас бу́дет вре́мя, приезжа́йте!"
      ],
      "tr": "Yésli u vas búdit vrémya, prikhadíti!"
     }
@@ -2169,9 +2197,9 @@
      "tr": "Lídiya búdit u nas nidélyu."
     },
     {
-     "x": "Ти́ма сказа́л: Приходи́те в го́сти!",
+     "x": "Ти́ма сказа́л: приходи́те в го́сти!",
      "en": "Tima said: Come and visit us!",
-     "tr": "Tíma skazál: Prikhadíti v gósti!"
+     "tr": "Tíma skazál: prikhadíti v gósti!"
     }
    ]
   }
@@ -2200,7 +2228,8 @@
      "accept": [
       "В семь часо́в.",
       "В семь часо́в ве́чера.",
-      "Приходи́ в семь часо́в."
+      "Приходи́ в семь часо́в.",
+      "В семь."
      ],
      "tr": "S udavólʹstviyim! Va skólʹka?"
     },
@@ -2222,7 +2251,7 @@
      "accept": [
       "Приходи́ пешко́м, э́то бли́зко. Я встре́чу тебя́ на остано́вке.",
       "Приходи́ пешко́м. Я встре́чу тебя́ на остано́вке.",
-      "Приезжа́й на маши́не. Я встре́чу тебя́ у до́ма."
+      "Приходи́ пешко́м, э́то недалеко́. Я встре́чу тебя́ на остано́вке."
      ],
      "tr": "Óchinʹ kharashó! Mne priyékhatʹ na mashýni íli priytí pishkóm?"
     },
@@ -2293,7 +2322,7 @@
      ]
     }
    ],
-   "model": "Приве́т, Анто́н! В суббо́ту у нас бу́дет чай. Приходи́ в семь часо́в. Ве́ра придёт с Ти́мой, а Ли́дия прие́дет из О́мска. Мы бу́дем пить чай и гуля́ть по го́роду. В воскресе́нье Ли́дия уе́дет домо́й. Е́сли у тебя́ бу́дет вре́мя, приходи́ в воскресе́нье у́тром. Мы бу́дем до́ма."
+   "model": "Приве́т, Анто́н! В суббо́ту у нас бу́дет чай. Приходи́ в семь часо́в. Ве́ра придёт с Ти́мой, а Ли́дия прие́дет из О́мска. Мы бу́дем пить чай и гуля́ть по го́роду. Че́рез неде́лю Ли́дия уе́дет домо́й. Е́сли у тебя́ бу́дет вре́мя, приходи́ в воскресе́нье у́тром. Мы бу́дем до́ма."
   },
   {
    "id": "a1-12-w2",
@@ -2361,7 +2390,7 @@
   {
    "kind": "choose",
    "lesson": "a1-12-l1",
-   "q": "За́втра я ___ письмо́. (and finish it)",
+   "q": "За́втра я ___ письмо́.",
    "en": "Tomorrow I will write the letter (and finish it).",
    "options": [
     "бу́ду писа́ть",
@@ -2465,7 +2494,8 @@
    "en": "Are you coming with me? (friend)",
    "x": "Ты идёшь со мной?",
    "alts": [
-    "Идёшь со мной?"
+    "Идёшь со мной?",
+    "Ты со мной идёшь?"
    ],
    "why": "С becomes со before мной.",
    "tr": "Ty idyóshʹ sa mnoy?"
@@ -2489,7 +2519,9 @@
    "x": "Приходи́те в го́сти в суббо́ту!",
    "alts": [
     "В суббо́ту приходи́те в го́сти!",
-    "Приезжа́йте в го́сти в суббо́ту!"
+    "Приезжа́йте в го́сти в суббо́ту!",
+    "Приходи́те к нам в го́сти в суббо́ту!",
+    "Приходи́те в суббо́ту в го́сти!"
    ],
    "why": "Вы command: add те.",
    "tr": "Prikhadíti v gósti f subbótu!"
@@ -2499,14 +2531,22 @@
    "lesson": "a1-12-l3",
    "en": "The train arrives at seven.",
    "x": "По́езд прихо́дит в семь часо́в.",
-   "tr": "Póyist prikhódit f semʹ chisóf."
+   "tr": "Póyist prikhódit f semʹ chisóf.",
+   "alts": [
+    "В семь часо́в прихо́дит по́езд.",
+    "По́езд в семь часо́в прихо́дит."
+   ]
   },
   {
    "kind": "order",
    "lesson": "a1-12-l1",
    "en": "Tomorrow we will be walking in the garden.",
    "x": "За́втра мы бу́дем гуля́ть в саду́.",
-   "tr": "Záftra my búdim gulyátʹ f sadú."
+   "tr": "Záftra my búdim gulyátʹ f sadú.",
+   "alts": [
+    "Мы за́втра бу́дем гуля́ть в саду́.",
+    "За́втра в саду́ мы бу́дем гуля́ть."
+   ]
   },
   {
    "kind": "choose",

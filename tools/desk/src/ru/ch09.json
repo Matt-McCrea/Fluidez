@@ -140,7 +140,7 @@
        "It worked."
       ],
       [
-       "they, we, or you (polite)",
+       "they, we, or you (polite or several)",
        "ли",
        "Они́ рабо́тали.",
        "They worked."
@@ -217,7 +217,7 @@
     },
     {
      "t": "p",
-     "html": "Some verbs are a little odd. Жить is жил, жила́, жи́ли. Пить is пил, пила́, пи́ли. Есть, to eat, is ел, е́ла, е́ли. Мочь is мог, могла́, могли́. Ждать is ждал, ждала́, жда́ли."
+     "html": "Some verbs move the stress or change more. Жить is жил, жила́, жи́ли. Пить is пил, пила́, пи́ли. Есть, to eat, is ел, е́ла, е́ли. Мочь is мог, могла́, могли́. Ждать is ждал, ждала́, жда́ли."
     },
     {
      "t": "h",
@@ -395,7 +395,8 @@
        "en": "Yesterday he worked.",
        "x": "Вчера́ он рабо́тал.",
        "alts": [
-        "Он рабо́тал вчера́."
+        "Он рабо́тал вчера́.",
+        "Он вчера́ рабо́тал."
        ],
        "why": "Он: л.",
        "tr": "Fchirá on rabótal."
@@ -410,7 +411,9 @@
       {
        "en": "I was at home. (a woman speaking)",
        "x": "Я была́ до́ма.",
-       "alts": [],
+       "alts": [
+        "Была́ до́ма."
+       ],
        "why": "A woman says была́.",
        "tr": "Ya bylá dóma."
       },
@@ -431,7 +434,10 @@
       {
        "en": "I had no time.",
        "x": "У меня́ не́ было вре́мени.",
-       "alts": [],
+       "alts": [
+        "У меня́ вре́мени не́ было.",
+        "Вре́мени у меня́ не́ было."
+       ],
        "why": "Не́ было + the form after нет.",
        "tr": "U minyá né byla vrémini."
       },
@@ -439,7 +445,8 @@
        "en": "Many years ago I lived in Tomsk. (a man speaking)",
        "x": "Мно́го лет наза́д я жил в То́мске.",
        "alts": [
-        "Я жил в То́мске мно́го лет наза́д."
+        "Я жил в То́мске мно́го лет наза́д.",
+        "Я мно́го лет наза́д жил в То́мске."
        ],
        "why": "A man says жил.",
        "tr": "Mnóga let nazát ya zhyl f Tómski."
@@ -454,17 +461,28 @@
       {
        "en": "Yesterday I was at work. (a woman speaking)",
        "x": "Вчера́ я была́ на рабо́те.",
-       "tr": "Fchirá ya bylá na rabóti."
+       "tr": "Fchirá ya bylá na rabóti.",
+       "alts": [
+        "Я вчера́ была́ на рабо́те.",
+        "Я была́ на рабо́те вчера́."
+       ]
       },
       {
        "en": "First he worked, then he read.",
        "x": "Снача́ла он рабо́тал, пото́м чита́л.",
-       "tr": "Snachála on rabótal, patóm chitál."
+       "tr": "Snachála on rabótal, patóm chitál.",
+       "alts": [
+        "Он снача́ла рабо́тал, пото́м чита́л."
+       ]
       },
       {
        "en": "She had no time.",
        "x": "У неё не́ было вре́мени.",
-       "tr": "U niyó né byla vrémini."
+       "tr": "U niyó né byla vrémini.",
+       "alts": [
+        "У неё вре́мени не́ было.",
+        "Вре́мени у неё не́ было."
+       ]
       },
       {
        "en": "We were at the cafe.",
@@ -474,7 +492,10 @@
       {
        "en": "Vera was not at home.",
        "x": "Ве́ры не́ было до́ма.",
-       "tr": "Véry né byla dóma."
+       "tr": "Véry né byla dóma.",
+       "alts": [
+        "Ве́ры до́ма не́ было."
+       ]
       },
       {
        "en": "Mum was at home.",
@@ -680,18 +701,18 @@
     },
     {
      "t": "note",
-     "html": "English have read can be either. Russian chooses: finished is the second verb. Do not try to make a present from прочита́ть: there is no я прочита́ю here. The perfective is for the past only in this chapter."
+     "html": "English have read can be either. Russian chooses: finished is the second verb. A perfective has no present: я прочита́ю is a real form, but it looks to the future and comes later. In this chapter use the perfective in the past only."
     },
     {
      "t": "p",
-     "html": "The same split works for other pairs you will meet: посмотре́ть is to have a look, купи́ть is to buy once, сказа́ть is to say something once, откры́ть is to open, and найти́ is to find. They follow покупа́ть, говори́ть and смотре́ть, which you already know."
+     "html": "The same split works for other pairs you will meet: посмотре́ть is to have a look, купи́ть is to buy once, сказа́ть is to say something once, откры́ть is to open, and найти́ is to find. Their partners are смотре́ть, покупа́ть, говори́ть and открыва́ть (to open). The partner of найти́ comes later."
     }
    ],
    "rules": [
     "The action: чита́л, писа́л, де́лал. The result: прочита́л, написа́л, сде́лал.",
     "До́лго, ча́сто, весь день point to the action. Уже́, наконе́ц, вдруг point to the result.",
     "Что вы де́лали? asks for the action. Вы прочита́ли? asks for the result.",
-    "A perfective verb has no present: use it in the past only."
+    "A perfective verb has no present: for now use it in the past only."
    ],
    "sets": [
     {
@@ -790,7 +811,7 @@
        "q": "Она́ до́лго ___ откры́тку. (писа́ть)",
        "x": "писа́ла",
        "alts": [],
-       "en": "She wrote the postcard for a long time.",
+       "en": "She was writing the postcard for a long time.",
        "why": "До́лго points to the action."
       },
       {
@@ -812,7 +833,7 @@
        "x": "сде́лали",
        "alts": [],
        "en": "We got it all done.",
-       "why": "Всё done is the result."
+       "why": "Getting it all done is a result."
       },
       {
        "q": "Он ___ ключ. (найти́)",
@@ -853,7 +874,8 @@
        "en": "Yesterday she wrote a postcard, and it is done.",
        "x": "Вчера́ она́ написа́ла откры́тку.",
        "alts": [
-        "Она́ вчера́ написа́ла откры́тку."
+        "Она́ вчера́ написа́ла откры́тку.",
+        "Она́ написа́ла откры́тку вчера́."
        ],
        "why": "The result: написа́ла.",
        "tr": "Fchirá aná napisála atkrýtku."
@@ -862,7 +884,9 @@
        "en": "What did you do yesterday? (to a woman, a friend)",
        "x": "Что ты де́лала вчера́?",
        "alts": [
-        "Вчера́ что ты де́лала?"
+        "Вчера́ что ты де́лала?",
+        "Что ты вчера́ де́лала?",
+        "Ты что вчера́ де́лала?"
        ],
        "why": "She takes ла.",
        "tr": "Shto ty délala fchirá?"
@@ -904,17 +928,27 @@
       {
        "en": "At last I wrote the letter. (a man speaking)",
        "x": "Наконе́ц я написа́л письмо́.",
-       "tr": "Nakanéts ya napisál pisʹmó."
+       "tr": "Nakanéts ya napisál pisʹmó.",
+       "alts": [
+        "Я наконе́ц написа́л письмо́."
+       ]
       },
       {
        "en": "She read all day.",
        "x": "Весь день она́ чита́ла.",
-       "tr": "Vesʹ denʹ aná chitála."
+       "tr": "Vesʹ denʹ aná chitála.",
+       "alts": [
+        "Она́ весь день чита́ла.",
+        "Она́ чита́ла весь день."
+       ]
       },
       {
        "en": "What did you do yesterday? (to a man, a friend)",
        "x": "Что ты де́лал вчера́?",
-       "tr": "Shto ty délal fchirá?"
+       "tr": "Shto ty délal fchirá?",
+       "alts": [
+        "Что ты вчера́ де́лал?"
+       ]
       },
       {
        "en": "He bought a ticket.",
@@ -924,7 +958,11 @@
       {
        "en": "Yesterday evening I read for a long time. (a woman speaking)",
        "x": "Вчера́ ве́чером я до́лго чита́ла.",
-       "tr": "Fchirá véchiram ya dólga chitála."
+       "tr": "Fchirá véchiram ya dólga chitála.",
+       "alts": [
+        "Я вчера́ ве́чером до́лго чита́ла.",
+        "Я до́лго чита́ла вчера́ ве́чером."
+       ]
       },
       {
        "en": "I read the letter through. (a woman speaking)",
@@ -1019,7 +1057,7 @@
     },
     {
      "t": "p",
-     "html": "With a he word for a person or an animal, whom is the same form as after нет. With a she word it is the form you already know from chapter 5. Things keep their old form: Я ви́дел стол, but Я ви́дел бра́та. The question is Кого́? for people and Что? for things."
+     "html": "With a he word for a person or an animal, whom is the same form as after нет. With a she word it is the form you already know from chapter 5. Men whose names end in а change like she words: Ти́ма, Ти́му. Things keep their old form: Я ви́дел стол, but Я ви́дел бра́та. The question is Кого́? for people and Что? for things."
     },
     {
      "t": "tabs",
@@ -1040,7 +1078,7 @@
           ],
           [
            "Лев",
-           "Я ви́жу Льва́."
+           "Я ви́жу Льва."
           ],
           [
            "Ива́н Серге́евич",
@@ -1193,7 +1231,7 @@
     },
     {
      "t": "p",
-     "html": "Now you can see why Russians say Меня́ зову́т Э́мма. It is word for word they call me Emma: меня́ is whom they call, and зову́т is they call. Как вас зову́т? is how do they call you? Learn the pattern and you can ask about anyone: Как его́ зову́т? How is he called?"
+     "html": "Now you can see why Russians say Меня́ зову́т Э́мма. It is word for word they call me Emma: меня́ is whom they call, and зову́т is they call. Как вас зову́т? is how do they call you? Learn the pattern and you can ask about anyone: Как его́ зову́т? What is his name?"
     },
     {
      "t": "note",
@@ -1202,7 +1240,7 @@
    ],
    "rules": [
     "Кого́? for people and animals; что? for things.",
-    "He words for people and animals: the form after нет: Анто́на, Льва́, бра́та.",
+    "He words for people and animals: the form after нет: Анто́на, Льва, бра́та.",
     "She words: Ве́ру, Э́мму. Things stay as they were: стол.",
     "Меня́ зову́т: they call me."
    ],
@@ -1260,12 +1298,12 @@
        "q": "We were waiting for Lev.",
        "options": [
         "Мы жда́ли Лев.",
-        "Мы жда́ли Льва́.",
-        "Мы жда́ли Льве́.",
-        "Мы жда́ли Ле́ва."
+        "Мы жда́ли Льва.",
+        "Мы жда́ли Льве.",
+        "Мы жда́ли Льву."
        ],
        "answer": 1,
-       "why": "Лев becomes Льва́."
+       "why": "Лев becomes Льва."
       },
       {
        "q": "I saw a table.",
@@ -1374,7 +1412,9 @@
       {
        "en": "I know him.",
        "x": "Я зна́ю его́.",
-       "alts": [],
+       "alts": [
+        "Я его́ зна́ю."
+       ],
        "why": "Him is его́.",
        "tr": "Ya znáyu yivó."
       },
@@ -1384,7 +1424,7 @@
        "alts": [
         "Она́ лю́бит меня́."
        ],
-       "why": "Меня́ after the verb.",
+       "why": "Me is меня́, before the verb or after it.",
        "tr": "Aná minyá lyúbit."
       },
       {
@@ -1411,11 +1451,14 @@
       {
        "en": "I am waiting for you. (friend)",
        "x": "Я жду тебя́.",
-       "tr": "Ya zhdu tibyá."
+       "tr": "Ya zhdu tibyá.",
+       "alts": [
+        "Я тебя́ жду."
+       ]
       },
       {
        "en": "He saw Lev.",
-       "x": "Он ви́дел Льва́.",
+       "x": "Он ви́дел Льва.",
        "tr": "On vídil Lʹva."
       },
       {
@@ -1426,17 +1469,26 @@
       {
        "en": "Whom do you know? (polite)",
        "x": "Кого́ вы зна́ете?",
-       "tr": "Kavó vy znáyiti?"
+       "tr": "Kavó vy znáyiti?",
+       "alts": [
+        "Вы кого́ зна́ете?"
+       ]
       },
       {
        "en": "They did not see us.",
        "x": "Они́ нас не ви́дели.",
-       "tr": "Aní nas ni vídili."
+       "tr": "Aní nas ni vídili.",
+       "alts": [
+        "Они́ не ви́дели нас."
+       ]
       },
       {
        "en": "Do you know Lev? (friend)",
-       "x": "Ты зна́ешь Льва́?",
-       "tr": "Ty znáyishʹ Lʹva?"
+       "x": "Ты зна́ешь Льва?",
+       "tr": "Ty znáyishʹ Lʹva?",
+       "alts": [
+        "Ты Льва зна́ешь?"
+       ]
       }
      ]
     }
@@ -1456,9 +1508,9 @@
       "tr": "Sivódnya subbóta. U Véry dóma pyut chay."
      },
      {
-      "x": "Ти́ма и Кекс то́же здесь. Ве́ра не пила́ чай, а Кекс пил молоко́.",
-      "en": "Tima and Keks are here too. Vera did not drink tea, but Keks drank milk.",
-      "tr": "Tíma i Keks tózhy zdesʹ. Véra ni pilá chay, a Keks pil malakó."
+      "x": "Ти́ма, Ни́на Па́вловна и Кекс то́же здесь. Кекс пьёт молоко́.",
+      "en": "Tima, Nina Pavlovna and Keks are here too. Keks is drinking milk.",
+      "tr": "Tíma, Nína Pávlavna i Keks tózhy zdesʹ. Keks pyot malakó."
      },
      {
       "x": "Вчера́ Э́мма весь день рабо́тала в саду́.",
@@ -1469,7 +1521,7 @@
       "x": "«Вчера́ ве́чером я ви́дела Ива́на Серге́евича в тепли́це.»",
       "en": "\"Yesterday evening I saw Ivan Sergeyevich in the greenhouse.\"",
       "s": "Э́мма",
-      "tr": "«Fchirá véchiram ya vídila Ivána Sirgéyivichi f tiplítsy.»"
+      "tr": "«Fchirá véchiram ya vídila Ivána Sirgéyivicha f tiplítsy.»"
      },
      {
       "x": "«Что он де́лал? Кого́ он ждал?»",
@@ -1478,21 +1530,21 @@
       "tr": "«Shto on délal? Kavó on zhdal?»"
      },
      {
-      "x": "«Снача́ла он до́лго ждал. Пото́м он сказа́л одно́ и́мя: Ли́да. Я слы́шала, а он не ви́дел меня́.»",
+      "x": "«Снача́ла он до́лго ждал. Пото́м он сказа́л одно́ и́мя: Ли́да. Я слы́шала, но он меня́ не ви́дел.»",
       "en": "\"First he waited for a long time. Then he said one name: Lida. I heard it, but he did not see me.\"",
       "s": "Э́мма",
-      "tr": "«Snachála on dólga zhdal. Patóm on skazál adnó ímya: Lída. Ya slýshala, a on ni vídil minyá.»"
+      "tr": "«Snachála on dólga zhdal. Patóm on skazál adnó ímya: Lída. Ya slýshala, no on minyá ni vídil.»"
      }
     ],
     [
      {
-      "x": "Ни́на Па́вловна не пила́ чай.",
-      "en": "Nina Pavlovna did not drink her tea.",
-      "tr": "Nína Pávlavna ni pilá chay."
+      "x": "Ни́на Па́вловна уже́ не пьёт чай.",
+      "en": "Nina Pavlovna is not drinking her tea any more.",
+      "tr": "Nína Pávlavna uzhé ni pyot chay."
      },
      {
       "x": "«Мно́го лет наза́д, до меня́, здесь жила́ молода́я же́нщина. Её все люби́ли.»",
-      "en": "\"Many years ago a young woman lived here. Everybody loved her.\"",
+      "en": "\"Many years ago, before me, a young woman lived here. Everybody loved her.\"",
       "s": "Ни́на Па́вловна",
       "tr": "«Mnóga let nazát, da minyá, zdesʹ zhylá maladáya zhénshchina. Yiyó fse lyubíli.»"
      },
@@ -1517,22 +1569,22 @@
     ],
     [
      {
-      "x": "«Ключ был в ча́йнике. Для чего́ он был?»",
-      "en": "\"The key was in the teapot. What was it for?\"",
+      "x": "«Ключ был в ча́йнике. Для чего́ он?»",
+      "en": "\"The key was in the teapot. What is it for?\"",
       "s": "Э́мма",
-      "tr": "«Klyuch byl f cháyniki. Dlya chivó on byl?»"
+      "tr": "«Klyuch byl f cháyniki. Dlya chivó on?»"
      },
      {
-      "x": "«А в тепли́це?»",
-      "en": "\"And in the greenhouse?\"",
+      "x": "«А что бы́ло в тепли́це?»",
+      "en": "\"And what was in the greenhouse?\"",
       "s": "Ве́ра",
-      "tr": "«A f tiplítsy?»"
+      "tr": "«A shto býla f tiplítsy?»"
      },
      {
-      "x": "«Там был шкаф. В шкафу́ бы́ло двена́дцать я́щиков.»",
-      "en": "\"There was a cupboard there. In the cupboard there were twelve drawers.\"",
+      "x": "«Там был ста́рый шкаф. В шкафу́ бы́ло двена́дцать я́щиков.»",
+      "en": "\"There was an old cupboard there. In the cupboard there were twelve drawers.\"",
       "s": "Ни́на Па́вловна",
-      "tr": "«Tam byl shkaf. F shkafú býla dvináttsatʹ yáshchikaf.»"
+      "tr": "«Tam byl stáryy shkaf. F shkafú býla dvináttsatʹ yáshchikaf.»"
      },
      {
       "x": "Э́мма ви́дит ци́фру 7 на ключе́.",
@@ -1567,6 +1619,10 @@
     {
      "x": "ци́фра",
      "en": "digit"
+    },
+    {
+     "x": "до меня́",
+     "en": "before me, before my time"
     }
    ],
    "questions": [
@@ -1629,21 +1685,16 @@
       "tr": "Snachála ya chitála, patóm pisála."
      },
      {
-      "x": "Я написа́ла три откры́тки.",
-      "en": "I wrote three postcards.",
-      "tr": "Ya napisála tri atkrýtki."
-     },
-     {
-      "x": "В де́вять часо́в я была́ до́ма.",
-      "en": "At nine o'clock I was at home.",
-      "tr": "V dévitʹ chisóf ya bylá dóma."
+      "x": "Наконе́ц я написа́ла три откры́тки.",
+      "en": "At last I wrote three postcards.",
+      "tr": "Nakanéts ya napisála tri atkrýtki."
      }
     ],
     [
      {
-      "x": "В пять часо́в я была́ на ры́нке.",
-      "en": "At five o'clock I was at the market.",
-      "tr": "F pyatʹ chisóf ya bylá na rýnki."
+      "x": "Днём я была́ в магази́не.",
+      "en": "In the afternoon I was at the shop.",
+      "tr": "Dnyom ya bylá v magazíni."
      },
      {
       "x": "Я купи́ла сыр и ры́бу.",
@@ -1660,7 +1711,7 @@
      {
       "x": "Ве́чером я ви́дела Ива́на Серге́евича.",
       "en": "In the evening I saw Ivan Sergeyevich.",
-      "tr": "Véchiram ya vídila Ivána Sirgéyivichi."
+      "tr": "Véchiram ya vídila Ivána Sirgéyivicha."
      },
      {
       "x": "Он до́лго ждал. Кого́ он ждал?",
@@ -1668,9 +1719,14 @@
       "tr": "On dólga zhdal. Kavó on zhdal?"
      },
      {
-      "x": "Он не ви́дел меня́.",
+      "x": "Он меня́ не ви́дел.",
       "en": "He did not see me.",
-      "tr": "On ni vídil minyá."
+      "tr": "On minyá ni vídil."
+     },
+     {
+      "x": "В де́вять часо́в я была́ до́ма.",
+      "en": "At nine o'clock I was at home.",
+      "tr": "V dévitʹ chisóf ya bylá dóma."
      },
      {
       "x": "Ве́ра и Ти́ма жда́ли меня́.",
@@ -1702,7 +1758,7 @@
      "answer": 1
     },
     {
-     "q": "What did she buy at the market?",
+     "q": "What did she buy at the shop?",
      "options": [
       "Cheese and fish",
       "Milk and bread",
@@ -1720,22 +1776,22 @@
    "paras": [
     [
      {
-      "x": "«Людми́ла, вы жи́ли здесь мно́го лет?»",
-      "en": "\"Lyudmila, did you live here for many years?\"",
+      "x": "«Людми́ла, вы всегда́ жи́ли здесь?»",
+      "en": "\"Lyudmila, have you always lived here?\"",
       "s": "Э́мма",
-      "tr": "«Lyudmíla, vy zhýli zdesʹ mnóga let?»"
+      "tr": "«Lyudmíla, vy fsigdá zhýli zdesʹ?»"
      },
      {
-      "x": "«Да, я всегда́ жила́ в То́мске. Мно́го лет наза́д я рабо́тала в саду́.»",
-      "en": "\"Yes, I always lived in Tomsk. Many years ago I worked in the garden.\"",
+      "x": "«Да, я всегда́ жила́ в То́мске. Мно́го лет наза́д моя́ ма́ма рабо́тала в саду́, а я там гуля́ла.»",
+      "en": "\"Yes, I have always lived in Tomsk. Many years ago my mum worked in the garden, and I went for walks there.\"",
       "s": "Людми́ла",
-      "tr": "«Da, ya fsigdá zhylá f Tómski. Mnóga let nazát ya rabótala f sadú.»"
+      "tr": "«Da, ya fsigdá zhylá f Tómski. Mnóga let nazát mayá máma rabótala f sadú, a ya tam gulyála.»"
      },
      {
       "x": "«Вы ча́сто ви́дели Ива́на Серге́евича?»",
       "en": "\"Did you often see Ivan Sergeyevich?\"",
       "s": "Э́мма",
-      "tr": "«Vy chásta vídili Ivána Sirgéyivichi?»"
+      "tr": "«Vy chásta vídili Ivána Sirgéyivicha?»"
      },
      {
       "x": "«Да, ка́ждый день.»",
@@ -1752,10 +1808,10 @@
       "tr": "«Kto yishchó tam byl?»"
      },
      {
-      "x": "«Ива́н Серге́евич и одна́ же́нщина. Я ви́дела их ча́сто.»",
-      "en": "\"Ivan Sergeyevich and one woman. I saw them often.\"",
+      "x": "«Одна́ молода́я же́нщина. Я ча́сто ви́дела их вме́сте.»",
+      "en": "\"A young woman. I often saw them together.\"",
       "s": "Людми́ла",
-      "tr": "«Iván Sirgéyivich i adná zhénshchina. Ya vídila ikh chásta.»"
+      "tr": "«Adná maladáya zhénshchina. Ya chásta vídila ikh vmésti.»"
      }
     ],
     [
@@ -1787,7 +1843,7 @@
       "She sold flowers",
       "She was a teacher",
       "Nothing",
-      "She worked there"
+      "She went for walks there"
      ],
      "answer": 3
     },
@@ -1865,7 +1921,7 @@
      "tr": "Shto vy délali fchirá?"
     },
     {
-     "x": "Я не ви́дела Льва́.",
+     "x": "Я не ви́дела Льва.",
      "en": "I did not see Lev.",
      "tr": "Ya ni vídila Lʹva."
     }
@@ -1890,9 +1946,10 @@
      "en": "She saw Ivan Sergeyevich in the greenhouse.",
      "x": "Она́ ви́дела Ива́на Серге́евича в тепли́це.",
      "alts": [
-      "В тепли́це она́ ви́дела Ива́на Серге́евича."
+      "В тепли́це она́ ви́дела Ива́на Серге́евича.",
+      "Она́ ви́дела в тепли́це Ива́на Серге́евича."
      ],
-     "tr": "Aná vídila Ivána Sirgéyivichi f tiplítsy."
+     "tr": "Aná vídila Ivána Sirgéyivicha f tiplítsy."
     },
     {
      "en": "First he waited for a long time.",
@@ -1905,14 +1962,21 @@
     {
      "en": "Then he said a name.",
      "x": "Пото́м он сказа́л и́мя.",
-     "alts": [],
+     "alts": [
+      "Он пото́м сказа́л и́мя.",
+      "Пото́м он сказа́л одно́ и́мя."
+     ],
      "tr": "Patóm on skazál ímya."
     },
     {
      "en": "Emma saw him, but he did not see her.",
      "x": "Э́мма ви́дела его́, а он не ви́дел её.",
      "alts": [
-      "Э́мма ви́дела его́, но он не ви́дел её."
+      "Э́мма ви́дела его́, но он не ви́дел её.",
+      "Э́мма ви́дела его́, но он её не ви́дел.",
+      "Э́мма ви́дела его́, а он её не ви́дел.",
+      "Э́мма его́ ви́дела, но он её не ви́дел.",
+      "Э́мма его́ ви́дела, а он её не ви́дел."
      ],
      "tr": "Émma vídila yivó, a on ni vídil yiyó."
     },
@@ -1921,7 +1985,8 @@
      "x": "Мно́го лет наза́д здесь жила́ же́нщина.",
      "alts": [
       "Здесь мно́го лет наза́д жила́ же́нщина.",
-      "Мно́го лет наза́д жила́ здесь же́нщина."
+      "Мно́го лет наза́д жила́ здесь же́нщина.",
+      "Мно́го лет наза́д здесь жила́ одна́ же́нщина."
      ],
      "tr": "Mnóga let nazát zdesʹ zhylá zhénshchina."
     },
@@ -1929,7 +1994,8 @@
      "en": "And suddenly she was not there.",
      "x": "И вдруг её не́ было.",
      "alts": [
-      "Вдруг её не́ было."
+      "Вдруг её не́ было.",
+      "И вдруг её там не́ было."
      ],
      "tr": "I vdruk yiyó né byla."
     }
@@ -1982,7 +2048,7 @@
      "tr": "Tam bylá i Véra."
     },
     {
-     "x": "У Льва́ не́ было пирога́.",
+     "x": "У Льва не́ было пирога́.",
      "en": "Lev had no pie.",
      "tr": "U Lʹva né byla piragá."
     },
@@ -2003,11 +2069,11 @@
     {
      "npc": "Здра́вствуйте! Где вы бы́ли вчера́?",
      "npcEn": "Hello! Where were you yesterday?",
-     "intent": "Say where you were yesterday.",
+     "intent": "Say you were in the garden.",
      "accept": [
       "Вчера́ я была́ в саду́.",
-      "Вчера́ я был на рабо́те.",
-      "Вчера́ я был до́ма."
+      "Вчера́ я был в саду́.",
+      "Я вчера́ была́ в саду́."
      ],
      "require": [
       {
@@ -2188,7 +2254,7 @@
      ]
     }
    ],
-   "model": "Неда́вно я была́ в кафе́. Там я ви́дела Льва́. Я зна́ла Льва́, а он знал меня́. Мы пи́ли чай. Лев спроси́л: «Как дела́?» Я сказа́ла: «Хорошо́!» Пото́м я ждала́ Ве́ру."
+   "model": "Неда́вно я была́ в кафе́. Там я ви́дела Льва. Я давно́ зна́ю Льва, а он зна́ет меня́. Мы пи́ли чай. Лев спроси́л: «Как дела́?» Я сказа́ла: «Хорошо́!» Пото́м я ждала́ Ве́ру."
   }
  ],
  "test": [
@@ -2291,10 +2357,10 @@
   {
    "kind": "gap",
    "q": "Я ви́дел ___. (Лев)",
-   "x": "Льва́",
+   "x": "Льва",
    "alts": [],
    "en": "I saw Lev.",
-   "why": "Лев becomes Льва́.",
+   "why": "Лев becomes Льва.",
    "lesson": "a1-09-l3"
   },
   {
@@ -2329,7 +2395,8 @@
    "en": "Yesterday I was at home. (a man speaking)",
    "x": "Вчера́ я был до́ма.",
    "alts": [
-    "Я вчера́ был до́ма."
+    "Я вчера́ был до́ма.",
+    "Я был до́ма вчера́."
    ],
    "why": "A man says был.",
    "tr": "Fchirá ya byl dóma.",
@@ -2339,7 +2406,10 @@
    "kind": "type",
    "en": "I had no time.",
    "x": "У меня́ не́ было вре́мени.",
-   "alts": [],
+   "alts": [
+    "У меня́ вре́мени не́ было.",
+    "Вре́мени у меня́ не́ было."
+   ],
    "why": "Не́ было + the form after нет.",
    "tr": "U minyá né byla vrémini.",
    "lesson": "a1-09-l1"
@@ -2360,7 +2430,8 @@
    "en": "What did you do yesterday? (polite)",
    "x": "Что вы де́лали вчера́?",
    "alts": [
-    "Вчера́ что вы де́лали?"
+    "Вчера́ что вы де́лали?",
+    "Что вы вчера́ де́лали?"
    ],
    "why": "The question asks for the action.",
    "tr": "Shto vy délali fchirá?",
@@ -2371,14 +2442,21 @@
    "en": "They waited for Vera all day.",
    "x": "Они́ жда́ли Ве́ру весь день.",
    "tr": "Aní zhdáli Véru vesʹ denʹ.",
-   "lesson": "a1-09-l3"
+   "lesson": "a1-09-l3",
+   "alts": [
+    "Они́ весь день жда́ли Ве́ру.",
+    "Весь день они́ жда́ли Ве́ру."
+   ]
   },
   {
    "kind": "order",
    "en": "Whom did you see? (to a man, a friend)",
    "x": "Кого́ ты ви́дел?",
    "tr": "Kavó ty vídil?",
-   "lesson": "a1-09-l3"
+   "lesson": "a1-09-l3",
+   "alts": [
+    "Ты кого́ ви́дел?"
+   ]
   }
  ]
 }

@@ -71,17 +71,22 @@ def voice_for(k):
 def clip_name(text, voice):
     return hashlib.sha1((text + '|' + voice).encode('utf-8')).hexdigest()[:12] + '.mp3'
 
+def other(v):
+    return CFG['m'] if v == CFG['f'] else CFG['f']
+
 async def one(text, voice, sem, fails):
-    fn = os.path.join(AUD, clip_name(text, voice))
-    if os.path.exists(fn) and os.path.getsize(fn) > 1000: return
+    """The text's own voice first; some neural voices refuse a few texts, so then the other one."""
+    if ok(os.path.join(AUD, clip_name(text, voice))) or ok(os.path.join(AUD, clip_name(text, other(voice)))): return
     async with sem:
-        for attempt in range(4):
-            try:
-                await edge_tts.Communicate(text, voice, rate='-8%').save(fn)
-                if os.path.getsize(fn) > 1000: return
-            except Exception:
-                pass
-            await asyncio.sleep(2 + attempt * 3)
+        for v in (voice, other(voice)):
+            fn = os.path.join(AUD, clip_name(text, v))
+            for attempt in range(3):
+                try:
+                    await edge_tts.Communicate(text, v, rate='-8%').save(fn)
+                    if os.path.getsize(fn) > 1000: return
+                except Exception:
+                    pass
+                await asyncio.sleep(1 + attempt * 2)
         fails.append(text)
 
 def ok(fn):
@@ -102,7 +107,8 @@ async def main():
     await asyncio.gather(*(one(t, v, sem, fails) for t, v in sorted({(j[1], j[2]) for j in jobs})))
     os.makedirs(PACK, exist_ok=True)
     m, keep = {}, set()
-    good = [j for j in jobs if ok(os.path.join(AUD, clip_name(j[1], j[2])))]
+    jobs = [(k, t, next((x for x in (v, other(v)) if ok(os.path.join(AUD, clip_name(t, x)))), None)) for k, t, v in jobs]
+    good = [j for j in jobs if j[2]]
     for n in range(0, len(good), PER):
         chunk, blob, refs = good[n:n + PER], bytearray(), []
         for key, t, v in chunk:

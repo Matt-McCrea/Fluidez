@@ -17,7 +17,9 @@ const TOPICS = {
   genre: ['art', 'part', 'contr', 'adj', 'dem', 'poss'],
   pron: ['cod', 'coi', 'y', 'en', 'ordre', 'ton', 'rel'],
   neg: ['pas', 'pasde', 'autres', 'que', 'familier'],
-  prep: ['lieu', 'verbe', 'temps', 'moyen']
+  prep: ['lieu', 'verbe', 'temps', 'moyen'],
+  ques: ['esk', 'inv', 'quel', 'mots', 'relatif'],
+  comp: ['degre', 'accord', 'bon', 'sup']
 };
 const dash = s => /[–—]|\s-\s/.test(s);
 const toks = s => String(s).replace(/[.,;:!?"“”«»()]/g, ' ').trim().split(/\s+/).filter(Boolean);

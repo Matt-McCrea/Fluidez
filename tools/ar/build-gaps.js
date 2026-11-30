@@ -6,7 +6,10 @@
  * jidhr:    generated from words.js roots (pick the word of a root for a meaning).
  * jumu:     generated from words.js plurals.
  * harakat:  generated from look-alike words in words.js, plus tools/ar/src/harakat.json pairs.
- * damair:   generated: possessive endings on nouns, and the preposition table below. */
+ * damair:   generated: possessive endings on nouns, and the preposition table below.
+ * mutabaqa: frames in tools/ar/src/mutabaqa.json (a noun and an adjective, or a verb and its
+ *           subject); every form is computed from words.js and verbs.js.
+ * jumu and harakat also take A1 sentences: tools/ar/src/jumu-a1.json, harakat-a1.json. */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -222,9 +225,207 @@ function pp(en) { const b = en.replace(/^to /, '').split(',')[0]; return (PAST[b
 function pastOld(en) { const b = en.replace(/^to /, '').split(',')[0]; return { write: 'wrote', open: 'opened', eat: 'ate', drink: 'drank', take: 'took', see: 'saw', hear: 'heard', read: 'read', make: 'made', build: 'built', break: 'broke', find: 'found', send: 'sent', sell: 'sold', buy: 'bought', cut: 'cut', put: 'put', hit: 'hit', understand: 'understood', forget: 'forgot', know: 'knew', give: 'gave', fill: 'filled' }[b.split(' ')[0]] || b + 'ed'; }
 function ppOld(en) { const b = en.replace(/^to /, '').split(',')[0]; return { write: 'written', eat: 'eaten', drink: 'drunk', take: 'taken', see: 'seen', give: 'given', break: 'broken', forget: 'forgotten', know: 'known', make: 'made', build: 'built', find: 'found', send: 'sent', sell: 'sold', buy: 'bought', hear: 'heard', read: 'read', understand: 'understood', cut: 'cut', put: 'put', hit: 'hit' }[b.split(' ')[0]] || b + 'ed'; }
 
+// ---- forms with their endings, for whole sentences --------------------------------
+// the adjective and noun endings below are the regular ones; words that need more are refused
+const wordOf = new Map(); W.forEach(w => { if ((w.pos === 'n' || w.pos === 'adj' || w.pos === 'num') && !wordOf.has(w.pos + w.ar)) wordOf.set(w.pos + w.ar, w); });
+const END = { nom: 'ُ', gen: 'ِ', acc: 'َ' }, TAN = { nom: 'ٌ', gen: 'ٍ', acc: 'ً' };
+function theOf(s) {                                  // the article, with the sun letter doubled
+  if (/^اِ/.test(s)) return 'الِا' + s.slice(2);
+  const c = s.charAt(0);
+  return AR.SUN.indexOf(c) !== -1 ? 'ال' + c + 'ّ' + s.slice(1) : 'الْ' + s;
+}
+// plurals and colours that never take tanwin (and have a for the genitive when indefinite)
+const diptote = s => /^.َ.َا.ِ(ي)?.$/.test(s) || /^.ُ.َ.َاء$/.test(s) || /^أَ.ْ?.ِ.َاء$/.test(s) || /^أَ.ِ.ّ?َاء$/.test(s) || /^أَ.ْ.َ.$/.test(s) && COLOUR[s] || /^.َ.ْ.َاء$/.test(s);
+const COLOUR = {};
+W.filter(w => w.pos === 'adj' && /\(feminine\)/.test(w.en)).forEach(f => {
+  const en = f.en.replace(' (feminine)', ''), m = W.find(x => x.pos === 'adj' && x.en === en && /^أَ.ْ.َ.$/.test(x.ar));
+  if (m && /اء$/.test(f.ar)) COLOUR[m.ar] = f.ar;
+});
+const hamza = s => s.replace(/ِيء$/, 'ِيئ');
+function decline(stem, cas, def, kind) {            // kind: undefined (singular or broken plural) | 'at' | 'un' | 'du'
+  if (kind === 'un') return (def ? theOf(stem) : stem) + (cas === 'nom' ? 'ُونَ' : 'ِينَ');
+  if (kind === 'du') return (def ? theOf(stem) : stem) + (cas === 'nom' ? 'َانِ' : 'َيْنِ');
+  const base = def ? theOf(stem) : stem;
+  if (/[اى]$/.test(stem)) return base;
+  if (kind === 'at') return base + (def ? END : TAN)[cas === 'acc' ? 'gen' : cas];
+  if (def) return base + END[cas];
+  if (diptote(stem)) return base + END[cas === 'gen' ? 'acc' : cas];
+  if (cas === 'acc' && !/(ة|اء|أ)$/.test(stem)) return hamza(base) + 'ًا';
+  return base + TAN[cas];
+}
+const femStem = a => COLOUR[a] || hamza(a) + 'َة';
+const open_ = s => s.replace(/َ?ة$/, '');             // without the feminine ending
+function adjForm(w, g, num, cas, def) {
+  const a = w.ar;
+  if (num === 'sg') return decline(g === 'f' ? femStem(a) : a, cas, def);
+  if (num === 'du') return g === 'f' ? decline(open_(femStem(a)) + 'َت', cas, def, 'du') : decline(hamza(a), cas, def, 'du');
+  if (g === 'f') return decline(open_(femStem(a)) + 'َات', cas, def, 'at');
+  if (num === 'plS' || !w.pl || /ُون$/.test(w.pl)) return decline(hamza(a), cas, def, 'un');
+  return decline(w.pl, cas, def);
+}
+function nounForm(w, num, cas, def) {
+  if (num === 'sg') return decline(w.ar, cas, def);
+  if (num === 'du') return /ة$/.test(w.ar) ? decline(open_(w.ar) + 'َت', cas, def, 'du') : decline(w.ar, cas, def, 'du');
+  if (!w.pl) return null;
+  if (/ُونَ?$/.test(w.pl)) return decline(w.pl.replace(/ُونَ?$/, ''), cas, def, 'un');
+  return decline(w.pl, cas, def, /َات$/.test(w.pl) ? 'at' : undefined);
+}
+const gloss = en => en.replace(/\s*\([^)]*\)/g, '').split(/[,;]/)[0].trim().replace(/^an? /, '');
+const aAn = s => (/^[aeiou]/i.test(s) && !/^(uni|use|one|eu)/i.test(s) ? 'an ' : 'a ') + s;
+const plEn = s => /(s|x|ch|sh)$/.test(s) ? s + 'es' : /[^aeiou]y$/.test(s) ? s.slice(0, -1) + 'ies' : s === 'man' ? 'men' : s === 'woman' ? 'women' : s === 'child' ? 'children' : s + 's';
+// a past form ending in a silent t meets the article of the next word: ذَهَبَتِ الْ
+const elide = (s, q) => /___ ال/.test(q) ? s.replace(/تْ$/, 'تِ') : s;
+const VP = {   // agreement: what to offer beside the right person, by topic
+  verb: { huwa: ['hiya', 'hum', 'ana', 'nahnu'], hiya: ['huwa', 'hunna', 'hum', 'nahnu'] },
+  things: { hiya: ['huwa', 'hum', 'huma', 'nahnu'] },
+  people: { hum: ['huwa', 'hunna', 'antum', 'nahnu'], hunna: ['hum', 'huwa', 'antunna', 'nahnu'] },
+  first: { huwa: ['hum', 'huma', 'hunna'], hiya: ['hunna', 'humaf', 'hum'] },
+  dual: { huma: ['huwa', 'hum', 'humaf', 'hunna'], humaf: ['hiya', 'hunna', 'huma', 'hum'] }
+};
+function sane(q, e, w, where, errs) {
+  if ((q.match(/___/g) || []).length !== 1) errs.push(`${where}: needs exactly one ___`);
+  const n = q.trim().split(/\s+/).length; if (n < 2 || n > 12) errs.push(`${where}: ${n} words`);
+  const uv = AR.unvowelled(q.replace('___', ' ')); if (uv.length) errs.push(`${where}: not fully vowelled: ${uv.join(' ')}`);
+  if (!e || /[-–—]/.test(e + w)) errs.push(`${where}: no e, or a dash`);
+}
+function mutabaqa() {
+  const file = path.join(SRC, 'mutabaqa.json'), out = [], errs = [];
+  if (!fs.existsSync(file)) return { out, errs };
+  const M = JSON.parse(fs.readFileSync(file, 'utf8')), EN = M.en;
+  M.adj.forEach(fr => fr.pairs.forEach(line => {
+    const [two, whole] = line.split('|').map(s => s.trim()), [na, aa] = two.split(' '), where = `mutabaqa ${fr.q} ${two}`;
+    const n = wordOf.get('n' + na), a = wordOf.get('adj' + aa);
+    if (!n || !n.g || !a) return errs.push(`${where}: not in words.js: ${!n || !n.g ? na : aa}`);
+    if (fr.only && n.g !== fr.only) return errs.push(`${where}: gender`);
+    const num = fr.num || 'sg', cas = fr.cas || 'nom', isDef = /\{D\}/.test(fr.q), aDef = fr.t === 'def' || /\{D\} ___/.test(fr.q) && cas === 'gen';
+    const N = nounForm(n, num, fr.ncas || cas, false), D = nounForm(n, num, fr.ncas || cas, true);
+    if (!N) return errs.push(`${where}: no plural`);
+    const g = n.g, o_ = g === 'f' ? 'm' : 'f', F = (gg, nn, d) => adjForm(a, gg, nn, cas, d === undefined ? aDef : d);
+    let ans, pool, w;
+    const Nn = n.ar, Pl = n.pl;
+    if (num === 'sg') {
+      ans = F(g, 'sg');
+      pool = fr.t === 'colour' ? [F(o_, 'sg'), F(g, 'sg', true), decline(a.pl, cas, false)]
+        : fr.t === 'def' ? [F(o_, 'sg'), F(g, 'sg', false), F(o_, 'sg', false)]
+        : fr.t === 'pred' ? [F(o_, 'sg'), F(g, 'plS'), F(o_, 'plS'), F(g, 'du')]
+        : [F(o_, 'sg'), F(g, 'sg', true), F(g, 'plS')];
+      w = fr.t === 'def' ? `The noun has *ال*, so its adjective has *ال* too. *${Nn}* is ${g === 'f' ? 'feminine' : 'masculine'}.`
+        : fr.t === 'colour' ? `*${Nn}* is ${g === 'f' ? 'feminine' : 'masculine'}. Colours change inside: *${aa}* (m), *${COLOUR[aa]}* (f).`
+        : g === 'f' ? `*${Nn}* is feminine, so the adjective takes *ة*.` : `*${Nn}* is masculine, so the adjective has no *ة*.`;
+    } else if (num === 'du') {
+      ans = F(g, 'du'); pool = [F(g, 'sg'), F(o_, 'du'), F(g, 'plS'), F(o_, 'plS')];
+      w = `Two: the adjective is dual too, *ـَانِ* for masculine and *ـَتَانِ* for feminine.`;
+    } else if (fr.t === 'things') {
+      ans = F('f', 'sg'); pool = [F('m', 'sg'), F('m', 'plS')].concat(aDef ? [F('f', 'sg', false)] : [F('m', 'du'), F('f', 'du')]);
+      w = `*${Pl}* are things: the plural of things counts as feminine singular.`;
+    } else {
+      ans = F(g, 'pl');
+      pool = g === 'm' ? [F('m', 'sg'), F('f', 'sg'), F('f', 'pl'), F('m', 'plS')] : [F('f', 'du'), F('m', 'plS'), F('m', 'sg')];
+      if (g === 'm') pool = pool.filter(x => x !== F('m', 'plS') || ans === x);
+      w = g === 'm' ? 'A plural of people: the adjective is plural too.' : 'A plural of women: the adjective takes *ـَات*.';
+    }
+    const o = opts(ans, pool);
+    if (!o) return errs.push(`${where}: could not find 3 distinct options for ${ans}`);
+    const q = fr.q.replace('{N}', N).replace('{D}', D).replace('{T}', g === 'f' ? 'هٰذِهِ' : 'هٰذَا');
+    const ne = EN[na] || gloss(n.en), ae = EN[aa] || gloss(a.en), ns = M.enpl[na] || plEn(ne);
+    const e = whole || fr.e.replace('{an a}', aAn(ae)).replace('{a}', ae).replace('{ns}', ns).replace('{n}', ne);
+    sane(q, e, w, where, errs);
+    out.push({ k: 'mutabaqa', q, c: ae, a: ans, o: shuffle(o, q), e, w, b: fr.b, t: fr.t, n: na, j: aa });
+  }));
+  const KIND = { huwa: 'The subject is one man or boy, or a masculine thing', hiya: 'The subject is one woman or girl, or a feminine thing' };
+  M.verb.forEach(gr => gr.items.forEach(([q, vv, tense, p, e]) => {
+    const where = `mutabaqa ${q}`, v = verb.get(vv);
+    if (!v || !v.f[tense] || !v.f[tense][p]) return errs.push(`${where}: no ${vv} ${tense} ${p}`);
+    const f = pp => elide(v.f[tense][pp], q), o = opts(f(p), VP[gr.t][p].map(f));
+    if (!o) return errs.push(`${where}: could not find 3 distinct options`);
+    const w = { verb: KIND[p] + `: the verb is ${p === 'huwa' ? 'masculine' : 'feminine'}.`, things: 'A plural of things counts as feminine singular, and so does its verb.',
+      people: `After a plural of ${p === 'hum' ? 'people' : 'women'}, the verb is plural too.`, first: 'A verb before its subject stays singular. Only its gender agrees.',
+      dual: 'Two people before the verb: the verb is dual, with *ـَا* or *ـَانِ*.' }[gr.t];
+    sane(q, e, w, where, errs);
+    out.push({ k: 'mutabaqa', q, c: `${v.en.replace(/^to /, '').replace(/\s*\([^)]*\)/g, '').split(',')[0]} · ${tense === 'madi' ? 'past' : 'present'}`, a: f(p), o: shuffle(o, q), e, w, b: gr.b, t: gr.t, v: vv, p });
+  }));
+  return { out, errs };
+}
+
+// ---- A1 plurals in sentences: {frame: {q, e}, nouns} in jumu-a1.json ---------------
+function jumuA1(errs) {
+  const file = path.join(SRC, 'jumu-a1.json'), out = [];
+  if (!fs.existsSync(file)) return out;
+  JSON.parse(fs.readFileSync(file, 'utf8')).forEach(fr => fr.words.forEach(line => {
+    const [na, over] = line.split('|').map(s => s.trim()), w = fr.adj ? wordOf.get('adj' + na) : wordOf.get('n' + na), where = `jumu-a1 ${na}`;
+    if (!w || (!fr.adj && (!w.pl || !/(َات|ُونَ?)$/.test(w.pl)))) return errs.push(`${where}: no sound plural in words.js`);
+    const g = fr.adj ? fr.g : w.g;
+    if (fr.g && g !== fr.g) return errs.push(`${where}: gender`);
+    const cas = fr.cas || 'nom', sgStem = fr.adj && g === 'f' ? femStem(na) : na;
+    const un = /ُونَ?$/.test(w.pl || '') && !(fr.adj && g === 'f'), atStem = fr.adj && g === 'f' ? open_(femStem(na)) + 'َات' : un ? null : w.pl || null;
+    const a = un ? decline(hamza(na), cas, false, 'un') : decline(atStem, cas, false, 'at');
+    const bare = open_(sgStem);
+    const pool = un ? [decline(na, cas), decline(na, 'nom', false, 'du'), decline(bare + 'َات', cas, false, 'at')]
+      : [decline(sgStem, cas), /ة$/.test(sgStem) ? decline(bare + 'َت', 'nom', false, 'du') : decline(bare, 'nom', false, 'du'), decline(bare, 'nom', false, 'un')];
+    const o = opts(a, pool);
+    if (!o) return errs.push(`${where}: options`);
+    const en = over || gloss(w.en);
+    const q = fr.q.replace('{N}', decline(sgStem, fr.ncas || 'nom')), e = fr.e.replace('{an n}', aAn(en)).replace('{n}', en).replace('{ns}', fr.adj ? en : plEn(en));
+    const why = un ? 'The sound plural for men and mixed groups: *ـُونَ*.' : /ة$/.test(sgStem) ? 'The sound feminine plural: *ة* goes and *ـَات* comes.' : 'A masculine thing whose plural takes *ـَات*.';
+    sane(q, e, why, where, errs);
+    out.push({ k: 'jumu', q, c: 'plural: ' + en, a, o: shuffle(o, q), e, w: why, b: 'A1', t: 'sound' });
+  }));
+  return out;
+}
+
+// ---- A1 vowels in sentences: the article, the doubled letter, and who did it --------
+function harakatA1(errs) {
+  const file = path.join(SRC, 'harakat-a1.json'), out = [];
+  if (!fs.existsSync(file)) return out;
+  const H = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const put = (q, c, a, pool, e, w, t) => {
+    const o = opts(a, pool.filter(x => S(x) === S(a)), true);
+    if (!o) return errs.push(`harakat-a1 ${q}: options for ${a}`);
+    sane(q, e, w, 'harakat-a1 ' + q, errs);
+    out.push({ k: 'harakat', q, c, a, o: shuffle(o, q + a), e, w, b: 'A1', t });
+  };
+  H.article.forEach(([na, q, e]) => {
+    const w = wordOf.get('n' + na); if (!w) return errs.push('harakat-a1: no ' + na);
+    const a = decline(na, 'nom', true), sun = AR.SUN.indexOf(na.charAt(0)) !== -1, rest = a.replace(/^الْ?/, '').replace('ّ', sun ? '' : 'ّ');
+    const plain = na + 'ُ', dbl = na.charAt(0) + 'ّ' + plain.slice(1);
+    const pool = [sun ? 'الْ' + plain : 'ال' + dbl].concat(fakeVowels(a.slice(a.search(/[َ-ِ]/) >= 0 ? 0 : 0)).filter(x => x !== a), ['َ', 'ِ', 'ُ'].map(m => (sun ? 'ال' + dbl : 'الْ' + plain).replace(/^(ال(?:ْ)?.ّ?)[َُِ]/, '$1' + m)));
+    put(q, gloss(w.en) ? 'the ' + (H.en[na] || gloss(w.en)) : '', a, pool.filter(x => x !== a), e,
+      sun ? `*${na.charAt(0)}* is a sun letter: the *ل* is silent and the letter doubles.` : `*${na.charAt(0)}* is a moon letter: the *ل* is said, with sukūn.`, 'article');
+  });
+  H.shadda.forEach(([na, pos, cas, def, q, e]) => {
+    const w = wordOf.get(pos + na); if (!w) return errs.push('harakat-a1: no ' + na);
+    const a = decline(na, cas, !!def), i = na.indexOf('ّ');
+    const form = s => decline(s, cas, !!def);
+    const drop = na.slice(0, i) + na.slice(i + 1);
+    // the doubling on another letter
+    const moved = []; for (let j = 1; j < drop.length - 1; j++) if (/[ب-غف-هوي]/.test(drop[j]) && /[َ-ِ]/.test(drop[j + 1]) && j + 1 !== i) moved.push(drop.slice(0, j + 1) + 'ّ' + drop.slice(j + 1));
+    const pool = [form(drop)].concat(moved.map(form), fakeVowels(na).filter(x => x !== drop).map(form));
+    put(q, H.en[na] || gloss(w.en), a, pool, e, `*ّ* (shadda) doubles the letter: *${AR.translit(na)}*.`.replace(/\*([^*]*)\*\.$/, '$1.'), 'shadda');
+  });
+  H.person.forEach(([q, vv, p, e]) => {
+    const v = verb.get(vv); if (!v) return errs.push('harakat-a1: no ' + vv);
+    const F = v.f.madi, a = elide(F[p], q);
+    put(q, `${v.en.replace(/^to /, '').split(',')[0]} · past`, a, ['ana', 'anta', 'anti', 'hiya'].filter(x => x !== p).map(x => elide(F[x], q)), e,
+      'The last vowel says who: *ـْتُ* I, *ـْتَ* you (m), *ـْتِ* you (f), *ـَتْ* she.', 'person');
+  });
+  return out;
+}
+
 // ---- write --------------------------------------------------------------------
 const af = afal();
-const banks = { afal: af.out, jidhr: jidhr(), jumu: jumu(), damair: damair(), harakat: harakat() };
+const mu = mutabaqa();
+af.errs.push(...mu.errs);
+const banks = { afal: af.out, jidhr: jidhr(), jumu: jumu().concat(jumuA1(af.errs)), damair: damair(), harakat: harakat().concat(harakatA1(af.errs)), mutabaqa: mu.out };
+// items that share a sentence (a bare gap, "this is ...") are told apart by their answer: gapId in ar-items.js
+Object.keys(banks).forEach(k => {
+  const seen = new Set(); let twins = 0;
+  banks[k] = banks[k].filter(x => {
+    if (!seen.has(x.q)) { seen.add(x.q); return true; }
+    x.i = x.a; if (seen.has(x.q + '|' + x.a)) { twins++; return false; }
+    seen.add(x.q + '|' + x.a); return true;
+  });
+  if (twins) console.log(`${k}: ${twins} repeats left out`);
+});
 let total = 0;
 Object.keys(banks).forEach(k => {
   const items = banks[k].filter(x => DROP.indexOf(x.q + '|' + x.a) === -1 && DROP.indexOf(x.a + '|' + x.k) === -1);

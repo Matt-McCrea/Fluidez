@@ -167,7 +167,7 @@
     },
     {
      "t": "p",
-     "html": "Watch the н in у него́, у неё and у них. After a little word like у, the words его́, её and их grow an н at the front. On their own they mean his, her and their, so the н belongs to the pair."
+     "html": "Watch the н in у него́, у неё and у них. After a little word like у, the words его́, её and их grow an н at the front. When they mean his, her and their (его́ ключ, his key), they have no н."
     },
     {
      "t": "h",
@@ -443,7 +443,9 @@
       {
        "en": "Do you have a phone? (to a friend)",
        "x": "У тебя́ есть телефо́н?",
-       "alts": [],
+       "alts": [
+        "У тебя́ телефо́н есть?"
+       ],
        "why": "A friend is тебя́ after у.",
        "tr": "U tibyá yestʹ tilifón?"
       },
@@ -457,14 +459,18 @@
       {
        "en": "We have time.",
        "x": "У нас есть вре́мя.",
-       "alts": [],
+       "alts": [
+        "Вре́мя у нас есть."
+       ],
        "why": "We is нас after у.",
        "tr": "U nas yestʹ vrémya."
       },
       {
        "en": "Do you have a key? (polite)",
        "x": "У вас есть ключ?",
-       "alts": [],
+       "alts": [
+        "У вас ключ есть?"
+       ],
        "why": "Polite you is вас after у.",
        "tr": "U vas yestʹ klyuch?"
       },
@@ -480,7 +486,9 @@
       {
        "en": "I have a headache.",
        "x": "У меня́ боли́т голова́.",
-       "alts": [],
+       "alts": [
+        "У меня́ голова́ боли́т."
+       ],
        "why": "Learn it as one phrase.",
        "tr": "U minyá balít galavá."
       },
@@ -503,12 +511,18 @@
       {
        "en": "We have time.",
        "x": "У нас есть вре́мя.",
-       "tr": "U nas yestʹ vrémya."
+       "tr": "U nas yestʹ vrémya.",
+       "alts": [
+        "Вре́мя у нас есть."
+       ]
       },
       {
        "en": "Do you have a ticket? (polite)",
        "x": "У вас есть биле́т?",
-       "tr": "U vas yestʹ bilét?"
+       "tr": "U vas yestʹ bilét?",
+       "alts": [
+        "У вас биле́т есть?"
+       ]
       },
       {
        "en": "She has a big suitcase.",
@@ -528,7 +542,10 @@
       {
        "en": "I have a headache.",
        "x": "У меня́ боли́т голова́.",
-       "tr": "U minyá balít galavá."
+       "tr": "U minyá balít galavá.",
+       "alts": [
+        "У меня́ голова́ боли́т."
+       ]
       }
      ]
     }
@@ -803,7 +820,7 @@
       },
       {
        "x": "У нас уже́ нет молока́.",
-       "en": "We already have no milk.",
+       "en": "We have no milk any more.",
        "tr": "U nas uzhé net malaká."
       }
      ]
@@ -840,7 +857,7 @@
        "q": "На откры́тке нет ___.",
        "options": [
         "а́дрес",
-        "а́дресы",
+        "а́дресе",
         "а́дреса",
         "а́дресу"
        ],
@@ -873,8 +890,8 @@
        "q": "У вас нет ___.",
        "options": [
         "вре́мя",
-        "вре́мен",
-        "вре́мены",
+        "вре́ми",
+        "времена́",
         "вре́мени"
        ],
        "answer": 3,
@@ -936,7 +953,9 @@
       {
        "q": "У вас нет ___? (чай)",
        "x": "ча́я",
-       "alts": [],
+       "alts": [
+        "ча́ю"
+       ],
        "en": "Don't you have any tea? (polite)",
        "why": "Words in й take я."
       },
@@ -973,21 +992,29 @@
       {
        "en": "I do not have a phone.",
        "x": "У меня́ нет телефо́на.",
-       "alts": [],
+       "alts": [
+        "У меня́ телефо́на нет.",
+        "Телефо́на у меня́ нет."
+       ],
        "why": "У меня́ нет + new form.",
        "tr": "U minyá net tilifóna."
       },
       {
        "en": "She has no address.",
        "x": "У неё нет а́дреса.",
-       "alts": [],
+       "alts": [
+        "У неё а́дреса нет."
+       ],
        "why": "У неё нет + new form.",
        "tr": "U niyó net ádrisa."
       },
       {
        "en": "We have no time.",
        "x": "У нас нет вре́мени.",
-       "alts": [],
+       "alts": [
+        "У нас вре́мени нет.",
+        "Вре́мени у нас нет."
+       ],
        "why": "Нет вре́мени is one word.",
        "tr": "U nas net vrémini."
       },
@@ -995,7 +1022,8 @@
        "en": "He is not at home.",
        "x": "Его́ нет до́ма.",
        "alts": [
-        "Он не до́ма."
+        "Он не до́ма.",
+        "Его́ до́ма нет."
        ],
        "why": "Нет after the pronoun form его́.",
        "tr": "Yivó net dóma."
@@ -1005,7 +1033,9 @@
        "x": "На ку́хне нет воды́.",
        "alts": [
         "Воды́ на ку́хне нет.",
-        "В ку́хне нет воды́."
+        "В ку́хне нет воды́.",
+        "На ку́хне воды́ нет.",
+        "Нет воды́ на ку́хне."
        ],
        "why": "На ку́хне is the safe choice.",
        "tr": "Na kúkhni net vadý."
@@ -1015,7 +1045,8 @@
        "x": "Ве́ры ещё нет до́ма.",
        "alts": [
         "Ве́ры нет ещё до́ма.",
-        "Ве́ры до́ма ещё нет."
+        "Ве́ры до́ма ещё нет.",
+        "Ве́ра ещё не до́ма."
        ],
        "why": "Ве́ра becomes Ве́ры after нет.",
        "tr": "Véry yishchó net dóma."
@@ -1030,32 +1061,53 @@
       {
        "en": "We have no time.",
        "x": "У нас нет вре́мени.",
-       "tr": "U nas net vrémini."
+       "tr": "U nas net vrémini.",
+       "alts": [
+        "У нас вре́мени нет.",
+        "Вре́мени у нас нет."
+       ]
       },
       {
        "en": "She is not at home.",
        "x": "Её нет до́ма.",
-       "tr": "Yiyó net dóma."
+       "tr": "Yiyó net dóma.",
+       "alts": [
+        "Её до́ма нет."
+       ]
       },
       {
        "en": "I have no phone.",
        "x": "У меня́ нет телефо́на.",
-       "tr": "U minyá net tilifóna."
+       "tr": "U minyá net tilifóna.",
+       "alts": [
+        "У меня́ телефо́на нет.",
+        "Телефо́на у меня́ нет."
+       ]
       },
       {
        "en": "There is no address on the postcard.",
        "x": "На откры́тке нет а́дреса.",
-       "tr": "Na atkrýtki net ádrisa."
+       "tr": "Na atkrýtki net ádrisa.",
+       "alts": [
+        "На откры́тке а́дреса нет."
+       ]
       },
       {
        "en": "Is there no water here?",
        "x": "Здесь нет воды́?",
-       "tr": "Zdesʹ net vadý?"
+       "tr": "Zdesʹ net vadý?",
+       "alts": [
+        "Здесь воды́ нет?"
+       ]
       },
       {
        "en": "There is no key here.",
        "x": "Здесь нет ключа́.",
-       "tr": "Zdesʹ net klyuchá."
+       "tr": "Zdesʹ net klyuchá.",
+       "alts": [
+        "Здесь ключа́ нет.",
+        "Ключа́ здесь нет."
+       ]
       }
      ]
     }
@@ -1145,7 +1197,7 @@
     },
     {
      "t": "p",
-     "html": "Из means out of, from a place, and от means from a person. Both take the same genitive ending you used after нет. Place names change like other words: То́мск becomes из То́мска."
+     "html": "Из means out of, from a place, and от means from a person. Both take the same genitive ending you used after нет. Place names change like other words: Томск becomes из То́мска."
     },
     {
      "t": "table",
@@ -1209,7 +1261,7 @@
       ],
       [
        "до",
-       "as far as, until",
+       "as far as, until (от... до...: from... to...)",
        "от до́ма до вокза́ла"
       ],
       [
@@ -1224,7 +1276,7 @@
     },
     {
      "t": "p",
-     "html": "У with a name works like у меня́. У Ве́ры есть кот is Vera has a cat. Names and patronymics both change: у Ни́ны Па́вловны, у Анто́на. Лев is the one that loses a vowel: у Льва́ есть кафе́ (Lev has a cafe)."
+     "html": "У with a name works like у меня́. У Ве́ры есть кот is Vera has a cat. Names and patronymics both change: у Ни́ны Па́вловны, у Анто́на. Лев loses its vowel: у Льва есть кафе́ (Lev has a cafe)."
     },
     {
      "t": "ex",
@@ -1240,7 +1292,7 @@
        "tr": "U Níny Pávlavny net tilifóna."
       },
       {
-       "x": "У Льва́ есть кафе́.",
+       "x": "У Льва есть кафе́.",
        "en": "Lev has a cafe.",
        "tr": "U Lʹva yestʹ kafé."
       },
@@ -1298,7 +1350,7 @@
     "из from a place, от from a person: из То́мска, от Ве́ры.",
     "без without, для for, до as far as, у at someone's place: all take the new form.",
     "The owner comes second: дом Ве́ры.",
-    "Names change too: Ве́ры, Ти́мы, Анто́на, Ни́ны Па́вловны, Льва́."
+    "Names change too: Ве́ры, Ти́мы, Анто́на, Ни́ны Па́вловны, Льва."
    ],
    "sets": [
     {
@@ -1402,7 +1454,7 @@
       },
       {
        "q": "У ___ есть кафе́. (Лев)",
-       "x": "Льва́",
+       "x": "Льва",
        "alts": [],
        "en": "Lev has a cafe.",
        "why": "Лев loses its е."
@@ -1426,7 +1478,7 @@
        "x": "Ти́мы",
        "alts": [],
        "en": "This is a letter for Tima.",
-       "why": "Ти́ма is a she ending in а."
+       "why": "Ти́ма is a boy, but his name changes like a she word."
       },
       {
        "q": "Чай без ___. (са́хар)",
@@ -1578,9 +1630,9 @@
       "tr": "U Véry sivódnya yestʹ vrémya."
      },
      {
-      "x": "У Ти́мы есть ключи́, но э́то не тот ключ.",
-      "en": "Tima has keys, but this is not that key.",
-      "tr": "U Tímy yestʹ klyuchí, no éta ni tot klyuch."
+      "x": "У Ти́мы есть ключи́, но э́то други́е ключи́.",
+      "en": "Tima has keys, but they are different keys.",
+      "tr": "U Tímy yestʹ klyuchí, no éta drugíye klyuchí."
      }
     ],
     [
@@ -1603,7 +1655,7 @@
       "tr": "«Kto L.? Éta ni Lyudmíla, i éta ni Lef.»"
      },
      {
-      "x": "«У Льва́ есть кафе́, но нет ключа́.»",
+      "x": "«У Льва есть кафе́, но нет ключа́.»",
       "en": "\"Lev has a cafe, but no key.\"",
       "s": "Ве́ра",
       "tr": "«U Lʹva yestʹ kafé, no net klyuchá.»"
@@ -1617,10 +1669,10 @@
       "tr": "«Vot atkrýtka. Na atkrýtki net ádrisa.»"
      },
      {
-      "x": "«И фами́лии нет. Есть то́лько ма́рка.»",
-      "en": "\"And there is no surname. There is only a stamp.\"",
+      "x": "«И фами́лии нет. Есть то́лько ма́рка: ...омск.»",
+      "en": "\"And there is no surname. There is only a stamp: ...omsk.\"",
       "s": "Ве́ра",
-      "tr": "«I famílii net. Yestʹ tólʹka márka.»"
+      "tr": "«I famílii net. Yestʹ tólʹka márka: ...omsk.»"
      },
      {
       "x": "«Отку́да она́?»",
@@ -1654,6 +1706,12 @@
       "tr": "«U minyá tut net tilifóna. A u tibyá yestʹ klyuch?»"
      },
      {
+      "x": "«Откры́тка от Л. для И.»",
+      "en": "\"The postcard is from L. to I.\"",
+      "tr": "«Atkrýtka at L. dlya I.»",
+      "s": "Людми́ла"
+     },
+     {
       "x": "«Ключ! У меня́ есть ключ!»",
       "en": "\"A key! I have a key!\"",
       "s": "Э́мма",
@@ -1667,7 +1725,7 @@
       "tr": "Tíma vídit márku."
      },
      {
-      "x": "«Э́то не То́мск, э́то О́мск!»",
+      "x": "«Э́то не Томск, э́то Омск!»",
       "en": "\"This is not Tomsk, this is Omsk!\"",
       "s": "Ти́ма",
       "tr": "«Éta ni Tomsk, éta Omsk!»"
@@ -1676,10 +1734,10 @@
       "x": "«Да! Откры́тка не из То́мска, она́ из О́мска.»",
       "en": "\"Yes! The postcard is not from Tomsk, it is from Omsk.\"",
       "s": "Ве́ра",
-      "tr": "«Da! Atkrýtka ne is Tómska, aná iz Ómska.»"
+      "tr": "«Da! Atkrýtka ni is Tómska, aná iz Ómska.»"
      },
      {
-      "x": "«О́мск большо́й го́род.»",
+      "x": "«Омск большо́й го́род.»",
       "en": "\"Omsk is a big town.\"",
       "s": "Людми́ла",
       "tr": "«Omsk balʹshóy górat.»"
@@ -1730,18 +1788,18 @@
     {
      "q": "Which town is the stamp from?",
      "accept": [
-      "О́мск",
+      "Омск",
       "из О́мска",
       "Omsk"
      ]
     },
     {
-     "q": "Why does Lyudmila mention her lamp?",
+     "q": "What does Vera say about Lev?",
      "options": [
-      "She wants to sell it",
-      "It is on the postcard",
-      "She is looking for a light",
-      "It is her answer when asked about the postcard"
+      "He has a key but no cafe",
+      "He has a lamp but no time",
+      "He has a phone but no address",
+      "He has a cafe but no key"
      ],
      "answer": 3
     }
@@ -1762,14 +1820,14 @@
       "tr": "Bibliatéka: shto u nas yestʹ."
      },
      {
-      "x": "Вот что есть у нас сего́дня.",
+      "x": "Вот что у нас есть сего́дня.",
       "en": "Here is what we have today.",
-      "tr": "Vot shto yestʹ u nas sivódnya."
+      "tr": "Vot shto u nas yestʹ sivódnya."
      },
      {
-      "x": "Чёрная ша́пка. Си́ний ча́йник. Ма́ленький ключ.",
-      "en": "A black hat. A blue teapot. A small key.",
-      "tr": "Chórnaya shápka. Síniy cháynik. Málinʹkiy klyuch."
+      "x": "Чёрная ша́пка. Си́ний ча́йник. Ста́рый чемода́н. Ма́ленький ключ.",
+      "en": "A black hat. A blue teapot. An old suitcase. A small key.",
+      "tr": "Chórnaya shápka. Síniy cháynik. Stáryy chimadán. Málinʹkiy klyuch."
      }
     ],
     [
@@ -1791,26 +1849,26 @@
     ],
     [
      {
-      "x": "Вот телефо́н: он у Людми́лы.",
-      "en": "Here is the phone: Lyudmila has it.",
-      "tr": "Vot tilifón: on u Lyudmíly."
+      "x": "Телефо́н у Людми́лы.",
+      "en": "Lyudmila has the phone.",
+      "tr": "Tilifón u Lyudmíly."
      },
      {
-      "x": "У Людми́лы есть вре́мя ка́ждый день.",
-      "en": "Lyudmila has time every day.",
-      "tr": "U Lyudmíly yestʹ vrémya kázhdyy denʹ."
+      "x": "Людми́ла здесь ка́ждый день.",
+      "en": "Lyudmila is here every day.",
+      "tr": "Lyudmíla zdesʹ kázhdyy denʹ."
      },
      {
       "x": "Библиоте́ка рабо́тает ка́ждый день.",
-      "en": "The library works every day.",
+      "en": "The library is open every day.",
       "tr": "Bibliatéka rabótayit kázhdyy denʹ."
      }
     ],
     [
      {
-      "x": "Здесь есть чай, но нет са́хара.",
-      "en": "There is tea here, but no sugar.",
-      "tr": "Zdesʹ yestʹ chay, no net sákhara."
+      "x": "Здесь есть чай, но нет са́хара. Молока́ то́же нет.",
+      "en": "There is tea here, but no sugar. There is no milk either.",
+      "tr": "Zdesʹ yestʹ chay, no net sákhara. Malaká tózhy net."
      }
     ]
    ],
@@ -1837,7 +1895,7 @@
      "answer": 1
     },
     {
-     "q": "How often does the library work?",
+     "q": "How often is the library open?",
      "options": [
       "Every day",
       "On Saturdays",
@@ -1866,7 +1924,7 @@
      },
      {
       "x": "Как дела́? У меня́ всё хорошо́.",
-      "en": "How are things? I am fine.",
+      "en": "How are things? Everything is fine with me.",
       "tr": "Kak dilá? U minyá fsyo kharashó."
      }
     ],
@@ -1877,14 +1935,14 @@
       "tr": "Ya dóma, v Dúblini. U nas sivódnya idyót doshtʹ, i khóladna."
      },
      {
-      "x": "А у тебя́? У тебя́ есть снег?",
-      "en": "And what about you? Do you have snow?",
-      "tr": "A u tibyá? U tibyá yestʹ snek?"
+      "x": "А у тебя́? В То́мске идёт снег?",
+      "en": "And what about you? Is it snowing in Tomsk?",
+      "tr": "A u tibyá? F Tómski idyót snek?"
      },
      {
-      "x": "В Ду́блине есть большо́й сад, но там нет со́лнца.",
-      "en": "There is a big garden in Dublin, but there is no sun there.",
-      "tr": "V Dúblini yestʹ balʹshóy sat, no tam net sólntsa."
+      "x": "В Ду́блине есть большо́й сад, но сего́дня там нет со́лнца.",
+      "en": "There is a big garden in Dublin, but there is no sun there today.",
+      "tr": "V Dúblini yestʹ balʹshóy sat, no sivódnya tam net sólntsa."
      }
     ],
     [
@@ -1981,7 +2039,7 @@
     },
     {
      "x": "У тебя́ есть телефо́н?",
-     "en": "Do you have a phone?",
+     "en": "Do you have a phone? (to a friend)",
      "tr": "U tibyá yestʹ tilifón?"
     },
     {
@@ -2006,7 +2064,9 @@
     {
      "en": "The suitcase is old and big.",
      "x": "Чемода́н ста́рый и большо́й.",
-     "alts": [],
+     "alts": [
+      "Чемода́н большо́й и ста́рый."
+     ],
      "tr": "Chimadán stáryy i balʹshóy."
     },
     {
@@ -2022,7 +2082,9 @@
      "x": "Ещё есть откры́тка из О́мска.",
      "alts": [
       "Есть ещё откры́тка из О́мска.",
-      "В чемода́не ещё есть откры́тка из О́мска."
+      "В чемода́не ещё есть откры́тка из О́мска.",
+      "Там ещё есть откры́тка из О́мска.",
+      "Ещё там есть откры́тка из О́мска."
      ],
      "tr": "Yishchó yestʹ atkrýtka iz Ómska."
     },
@@ -2040,15 +2102,18 @@
      "en": "There is no address on the postcard.",
      "x": "На откры́тке нет а́дреса.",
      "alts": [
-      "А́дреса на откры́тке нет."
+      "А́дреса на откры́тке нет.",
+      "На откры́тке а́дреса нет."
      ],
      "tr": "Na atkrýtki net ádrisa."
     },
     {
-     "en": "Emma has the key, but she has no time.",
+     "en": "Emma has a key, but she has no time.",
      "x": "У Э́ммы есть ключ, но у неё нет вре́мени.",
      "alts": [
-      "У Э́ммы есть ключ, но нет вре́мени."
+      "У Э́ммы есть ключ, но нет вре́мени.",
+      "У Э́ммы есть ключ, но вре́мени нет.",
+      "У Э́ммы есть ключ, но у неё вре́мени нет."
      ],
      "tr": "U Émmy yestʹ klyuch, no u niyó net vrémini."
     }
@@ -2172,7 +2237,7 @@
      "accept": [
       "Нет, фами́лии нет.",
       "Нет, на откры́тке нет фами́лии.",
-      "Нет, у меня́ нет фами́лии."
+      "Фами́лии то́же нет."
      ],
      "require": [
       {
@@ -2188,7 +2253,7 @@
     {
      "npc": "У меня́ сейча́с есть вре́мя. Вот телефо́н.",
      "npcEn": "I have time now. Here is the phone.",
-     "intent": "Thank her and say you have the key.",
+     "intent": "Thank her and say you have a key.",
      "accept": [
       "Спаси́бо! У меня́ есть ключ.",
       "Большо́е спаси́бо. У меня́ есть ключ.",
@@ -2418,7 +2483,10 @@
    "kind": "type",
    "en": "I do not have a phone.",
    "x": "У меня́ нет телефо́на.",
-   "alts": [],
+   "alts": [
+    "У меня́ телефо́на нет.",
+    "Телефо́на у меня́ нет."
+   ],
    "why": "Нет + new form.",
    "tr": "U minyá net tilifóna.",
    "lesson": "a1-07-l2"
@@ -2427,7 +2495,9 @@
    "kind": "type",
    "en": "Do you have time? (friend)",
    "x": "У тебя́ есть вре́мя?",
-   "alts": [],
+   "alts": [
+    "У тебя́ вре́мя есть?"
+   ],
    "why": "Friend after у is тебя́.",
    "tr": "U tibyá yestʹ vrémya?",
    "lesson": "a1-07-l1"
@@ -2446,7 +2516,8 @@
    "en": "She is not at home.",
    "x": "Её нет до́ма.",
    "alts": [
-    "Она́ не до́ма."
+    "Она́ не до́ма.",
+    "Её до́ма нет."
    ],
    "why": "Нет after the pronoun form её.",
    "tr": "Yiyó net dóma.",
@@ -2455,11 +2526,11 @@
   {
    "kind": "type",
    "en": "Lev has a cafe.",
-   "x": "У Льва́ есть кафе́.",
+   "x": "У Льва есть кафе́.",
    "alts": [
-    "У Льва́ кафе́."
+    "У Льва кафе́."
    ],
-   "why": "Лев becomes Льва́.",
+   "why": "Лев becomes Льва.",
    "tr": "U Lʹva yestʹ kafé.",
    "lesson": "a1-07-l3"
   },
@@ -2475,7 +2546,11 @@
    "en": "We have no time.",
    "x": "У нас нет вре́мени.",
    "tr": "U nas net vrémini.",
-   "lesson": "a1-07-l2"
+   "lesson": "a1-07-l2",
+   "alts": [
+    "У нас вре́мени нет.",
+    "Вре́мени у нас нет."
+   ]
   }
  ]
 }

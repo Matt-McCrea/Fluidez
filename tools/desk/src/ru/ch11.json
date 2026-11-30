@@ -15,7 +15,7 @@
    "id": "a1-11-l1",
    "title": "It seems cold to me",
    "canDo": "say what you feel and like, and how old someone is",
-   "intro": "In Russian you do not feel something, it is felt to you. Instead of I am cold you say to me cold: Мне хо́лодно. The words for me, you, him and so on are a new set, the dative. This lesson gives you that set, then uses it for feelings, for liking things, and for saying how old someone is. There is no verb and no I.",
+   "intro": "In Russian you do not feel something, it is felt to you. Instead of I am cold you say to me cold: Мне хо́лодно. The words for me, you, him and so on are a new set, the dative. This lesson gives you that set, then uses it for feelings, for liking things, and for saying how old someone is. In Мне хо́лодно there is no verb and no I.",
    "words": [
     {
      "x": "мне",
@@ -183,7 +183,7 @@
     },
     {
      "t": "p",
-     "html": "The thing you like is the subject, and you are the one it pleases. <b>Мне нра́вится сад</b> is the garden pleases me. So the verb agrees with the thing: one thing <b>нра́вится</b>, several things <b>нра́вятся</b>. In the past it is <b>нра́вился, нра́вилась, нра́вились</b>, and <b>понра́вился</b> means I saw it and liked it."
+     "html": "The thing you like is the subject, and you are the one it pleases. <b>Мне нра́вится сад</b> is the garden pleases me. So the verb agrees with the thing: one thing <b>нра́вится</b>, several things <b>нра́вятся</b>. In the past it is <b>нра́вился, нра́вилась, нра́вилось, нра́вились</b>, and <b>понра́вился</b> means I saw it and liked it."
     },
     {
      "t": "table",
@@ -232,7 +232,7 @@
     },
     {
      "t": "p",
-     "html": "Age uses the dative too: <b>Мне два́дцать де́вять лет</b>. To ask: <b>Ско́лько вам лет?</b> The word for year follows the rule from chapter 8: <b>год</b> after one, <b>го́да</b> after two to four, <b>лет</b> after five and more."
+     "html": "Age uses the dative too: <b>Мне два́дцать де́вять лет</b>. To ask: <b>Ско́лько вам лет?</b> The word for year follows the rule from chapter 8: <b>год</b> after one, <b>го́да</b> after two to four, <b>лет</b> after five to twenty. With bigger numbers look at the last word: два́дцать оди́н год, три́дцать четы́ре го́да."
     },
     {
      "t": "table",
@@ -265,13 +265,13 @@
     },
     {
      "t": "note",
-     "html": "Use <b>люби́ть</b> for love that lasts (Я люблю́ Ти́му) and <b>нра́виться</b> for what pleases you now. Never say Я нра́влюсь чай, and never Я холо́дный for I am cold: that says what kind of person you are."
+     "html": "Use <b>люби́ть</b> for people you love and things you always enjoy (Я люблю́ Ти́му, Я люблю́ чай) and <b>нра́виться</b> for what pleases you, above all something new. Never say Я нра́влюсь чай, and never Я холо́дный for I am cold: that says what kind of person you are."
     }
    ],
    "rules": [
     "мне, тебе́, ему́, ей, нам, вам, им: to whom? The one who feels or is pleased.",
     "Мне хо́лодно: no verb, no я.",
-    "Мне нра́вится one thing, мне нра́вятся several things. люби́ть is for deep love.",
+    "Мне нра́вится one thing, мне нра́вятся several things. люби́ть is for lasting love.",
     "Age: мне два́дцать лет. год, го́да, лет as with numbers in chapter 8."
    ],
    "sets": [
@@ -322,7 +322,7 @@
         "год"
        ],
        "answer": 0,
-       "why": "After five and more: лет."
+       "why": "Де́вять takes лет, so два́дцать де́вять does too."
       },
       {
        "q": "Ей три́дцать четы́ре ___.",
@@ -333,7 +333,7 @@
         "го́да"
        ],
        "answer": 2,
-       "why": "After two, three and four: го́да."
+       "why": "The last word is четы́ре: го́да."
       },
       {
        "q": "___ ску́чно?",
@@ -404,14 +404,14 @@
        "x": "лет",
        "alts": [],
        "en": "He is nine.",
-       "why": "After five and more: лет."
+       "why": "After five to twenty: лет."
       },
       {
        "q": "Мне два́дцать оди́н ___.",
        "x": "год",
        "alts": [],
        "en": "I am twenty-one.",
-       "why": "After one: год."
+       "why": "The last word is оди́н: год."
       }
      ]
     },
@@ -437,7 +437,9 @@
       {
        "en": "We like this garden.",
        "x": "Нам нра́вится э́тот сад.",
-       "alts": [],
+       "alts": [
+        "Э́тот сад нам нра́вится."
+       ],
        "why": "Сад is one thing: нра́вится.",
        "tr": "Nam nrávitsa état sat."
       },
@@ -460,7 +462,10 @@
       {
        "en": "I like flowers.",
        "x": "Мне нра́вятся цветы́.",
-       "alts": [],
+       "alts": [
+        "Цветы́ мне нра́вятся.",
+        "Я люблю́ цветы́."
+       ],
        "why": "Several things: нра́вятся.",
        "tr": "Mne nrávitsa tsvitý."
       }
@@ -652,7 +657,7 @@
     },
     {
      "t": "p",
-     "html": "Words in -а take -е, words in -ия take -и. For she-words the dative looks like the where-form (о Ве́ре): the question and the verb tell you which it is."
+     "html": "Words in -а or -я take -е (Ти́ма too: Ти́ме). Words in -ия and she-words in -ь take -и. For she-words the dative looks like the where-form (о Ве́ре): the question and the verb tell you which it is."
     },
     {
      "t": "h",
@@ -688,6 +693,14 @@
       [
        "отве́тить (answer)",
        "отве́тил, отве́тила, отве́тили"
+      ],
+      [
+       "позвони́ть (ring)",
+       "позвони́л, позвони́ла, позвони́ли"
+      ],
+      [
+       "помо́чь (help)",
+       "помо́г, помогла́, помогли́"
       ]
      ],
      "targetCols": [
@@ -697,7 +710,7 @@
     },
     {
      "t": "p",
-     "html": "<b>звони́ть</b> (ring) and <b>помога́ть</b> (help) also take the dative, where English has a plain object: <b>Я звоню́ Ве́ре</b>, <b>Ти́ма помога́ет ма́ме</b>. They have present forms: звоню́, звони́шь, звоня́т and помога́ю, помога́ешь, помога́ют."
+     "html": "<b>звони́ть</b> (ring) and <b>помога́ть</b> (help) also take the dative, where English has a plain object: <b>Я звоню́ Ве́ре</b>, <b>Ти́ма помога́ет ма́ме</b>. In the present: звоню́, звони́шь, звоня́т and помога́ю, помога́ешь, помога́ют. Their finished partners are <b>позвони́ть</b> and <b>помо́чь</b>."
     },
     {
      "t": "ex",
@@ -764,7 +777,7 @@
     },
     {
      "t": "note",
-     "html": "Do not say Я звоню́ Ве́ру or в Ве́ру for going to see her: it is Ве́ре and к Ве́ре. And звони́т has the stress on the last syllable, never зво́нит."
+     "html": "Do not say Я звоню́ Ве́ру or в Ве́ру for going to see her: it is Ве́ре and к Ве́ре. And звони́т has the stress on the last syllable, never on the first."
     }
    ],
    "rules": [
@@ -791,8 +804,8 @@
        "why": "Звони́ть takes the dative: Ве́ре."
       },
       {
-       "q": "Ти́ма идёт ___ Ве́ре.",
-       "en": "Tima is going to Vera's.",
+       "q": "Э́мма идёт ___ Ве́ре.",
+       "en": "Emma is going to Vera's.",
        "options": [
         "к",
         "в",
@@ -922,7 +935,9 @@
       {
        "en": "I am ringing Mum.",
        "x": "Я звоню́ ма́ме.",
-       "alts": [],
+       "alts": [
+        "Звоню́ ма́ме."
+       ],
        "why": "Звони́ть takes the dative.",
        "tr": "Ya zvanyú mámi."
       },
@@ -945,7 +960,10 @@
       {
        "en": "We are going to Vera's.",
        "x": "Мы идём к Ве́ре.",
-       "alts": [],
+       "alts": [
+        "Идём к Ве́ре.",
+        "Мы е́дем к Ве́ре."
+       ],
        "why": "К and the dative for a person.",
        "tr": "My idyóm k Véri."
       },
@@ -1361,7 +1379,9 @@
        "en": "I need to go home.",
        "x": "Мне ну́жно идти́ домо́й.",
        "alts": [
-        "Мне на́до идти́ домо́й."
+        "Мне на́до идти́ домо́й.",
+        "Мне ну́жно домо́й.",
+        "Мне на́до домо́й."
        ],
        "why": "Мне ну́жно and the infinitive.",
        "tr": "Mne núzhna ittí damóy."
@@ -1369,7 +1389,10 @@
       {
        "en": "May I take the key?",
        "x": "Мо́жно взять ключ?",
-       "alts": [],
+       "alts": [
+        "Мо́жно мне взять ключ?",
+        "Мне мо́жно взять ключ?"
+       ],
        "why": "Мо́жно and the infinitive.",
        "tr": "Mózhna vzyatʹ klyuch?"
       },
@@ -1402,7 +1425,10 @@
        "en": "Tima needed to answer Mum.",
        "x": "Ти́ме ну́жно бы́ло отве́тить ма́ме.",
        "alts": [
-        "Ти́ме на́до бы́ло отве́тить ма́ме."
+        "Ти́ме на́до бы́ло отве́тить ма́ме.",
+        "Ти́ме бы́ло ну́жно отве́тить ма́ме.",
+        "Ти́ме на́до бы́ло ма́ме отве́тить.",
+        "Ти́ме ну́жно бы́ло ма́ме отве́тить."
        ],
        "why": "Past: add бы́ло.",
        "tr": "Tími núzhna býla atvétitʹ mámi."
@@ -1417,12 +1443,19 @@
       {
        "en": "Smoking is not allowed here.",
        "x": "Здесь нельзя́ кури́ть.",
-       "tr": "Zdesʹ nilʹzyá kurítʹ."
+       "tr": "Zdesʹ nilʹzyá kurítʹ.",
+       "alts": [
+        "Кури́ть здесь нельзя́.",
+        "Здесь кури́ть нельзя́."
+       ]
       },
       {
        "en": "I need to ring Vera.",
        "x": "Мне ну́жно позвони́ть Ве́ре.",
-       "tr": "Mne núzhna pazvanítʹ Véri."
+       "tr": "Mne núzhna pazvanítʹ Véri.",
+       "alts": [
+        "Мне ну́жно Ве́ре позвони́ть."
+       ]
       },
       {
        "en": "She needs a cup.",
@@ -1442,7 +1475,10 @@
       {
        "en": "Tima needed to go home.",
        "x": "Ти́ме ну́жно бы́ло идти́ домо́й.",
-       "tr": "Tími núzhna býla ittí damóy."
+       "tr": "Tími núzhna býla ittí damóy.",
+       "alts": [
+        "Ти́ме бы́ло ну́жно идти́ домо́й."
+       ]
       }
      ]
     }
@@ -1462,9 +1498,9 @@
       "tr": "Éta byl Iván Sirgéyivich."
      },
      {
-      "x": "Он ви́дел письмо́ и до́лго не говори́л.",
-      "en": "He saw the letter and did not speak for a long time.",
-      "tr": "On vídil pisʹmó i dólga ni gavaríl."
+      "x": "Он смотре́л на письмо́ и до́лго молча́л.",
+      "en": "He looked at the letter and was silent for a long time.",
+      "tr": "On smatrél na pisʹmó i dólga malchál."
      },
      {
       "x": "Э́мма дала́ ему́ письмо́.",
@@ -1525,10 +1561,10 @@
       "tr": "Vam náda pazvanítʹ yey."
      },
      {
-      "x": "Ей? Мно́го лет наза́д! Что мне ей говори́ть?",
-      "en": "Her? Many years ago! What should I say to her?",
+      "x": "Ей? Но э́то бы́ло мно́го лет наза́д! Что мне ей сказа́ть?",
+      "en": "Her? But that was many years ago! What should I say to her?",
       "s": "Ива́н Серге́евич",
-      "tr": "Yey? Mnóga let nazát! Shto mne yey gavarítʹ?"
+      "tr": "Yey? No éta býla mnóga let nazát! Shto mne yey skazátʹ?"
      },
      {
       "x": "Позвони́те ей сейча́с!",
@@ -1593,6 +1629,16 @@
      "x": "Алло́",
      "en": "hello (on the phone)",
      "tr": "Alló"
+    },
+    {
+     "x": "молча́л",
+     "en": "was silent",
+     "tr": "malchál"
+    },
+    {
+     "x": "позвони́те",
+     "en": "ring (polite command)",
+     "tr": "pazvaníti"
     }
    ],
    "questions": [
@@ -1649,7 +1695,7 @@
      {
       "x": "Сад рабо́тает ка́ждый день. Вре́мя рабо́ты с 9 до 17 часо́в.",
       "en": "The garden is open every day. Working hours are from 9 to 17.",
-      "tr": "Sat rabótayit kázhdyy denʹ. Vrémya rabóty s 9 do 17 chisóf."
+      "tr": "Sat rabótayit kázhdyy denʹ. Vrémya rabóty s 9 da 17 chisóf."
      },
      {
       "x": "В саду́ мо́жно гуля́ть, чита́ть и отдыха́ть.",
@@ -1669,9 +1715,9 @@
       "tr": "Zdesʹ nilʹzyá kurítʹ."
      },
      {
-      "x": "Цветы́ нельзя́ взять с собо́й.",
+      "x": "Цветы́ нельзя́ брать с собо́й.",
       "en": "You must not take the flowers with you.",
-      "tr": "Tsvitý nilʹzyá vzyatʹ s sabóy."
+      "tr": "Tsvitý nilʹzyá bratʹ s sabóy."
      },
      {
       "x": "На маши́не в сад нельзя́.",
@@ -1722,6 +1768,11 @@
      "x": "позвони́те",
      "en": "ring (polite command)",
      "tr": "pazvaníti"
+    },
+    {
+     "x": "брать",
+     "en": "to take (the unfinished partner of взять)",
+     "tr": "bratʹ"
     }
    ],
    "questions": [
@@ -1761,7 +1812,9 @@
       "гуля́ть",
       "чита́ть",
       "отдыха́ть",
-      "гуля́ть, чита́ть и отдыха́ть"
+      "гуля́ть, чита́ть и отдыха́ть",
+      "фотографи́ровать цветы́",
+      "Мо́жно гуля́ть, чита́ть и отдыха́ть."
      ]
     }
    ]
@@ -1793,10 +1846,10 @@
     ],
     [
      {
-      "x": "Здра́вствуйте! Я Лев. Ма́ме шестьдеся́т лет.",
-      "en": "Hello! I am Lev. My mum is sixty.",
+      "x": "Здра́вствуйте! Я Лев. Ма́ме се́мьдесят лет.",
+      "en": "Hello! I am Lev. My mum is seventy.",
       "s": "Лев",
-      "tr": "Zdrástvuytye! Ya Lef. Mámi shyzdʹdisyát let."
+      "tr": "Zdrástvuytye! Ya Lef. Mámi sémʹdisit let."
      },
      {
       "x": "Ей нра́вятся цветы́ и му́зыка, но у неё нет вре́мени.",
@@ -1831,14 +1884,19 @@
      "tr": "stáryye"
     },
     {
-     "x": "шестьдеся́т",
-     "en": "sixty",
-     "tr": "shyzdʹdisyát"
+     "x": "се́мьдесят",
+     "en": "seventy",
+     "tr": "sémʹdisit"
     },
     {
      "x": "о То́мске",
      "en": "about Tomsk",
      "tr": "a Tómski"
+    },
+    {
+     "x": "подари́те",
+     "en": "give (polite command)",
+     "tr": "padaríti"
     }
    ],
    "questions": [
@@ -1946,7 +2004,7 @@
   {
    "id": "a1-11-tr1",
    "title": "The letter for Ivan Sergeyevich",
-   "intro": "Afraid is боя́ться, and he was afraid is боя́лся. People who receive are in the dative.",
+   "intro": "To be afraid is боя́ться, and he was afraid is боя́лся. The person who receives is in the dative.",
    "lines": [
     {
      "en": "Emma gave the letter to Ivan Sergeyevich.",
@@ -1958,13 +2016,15 @@
     },
     {
      "en": "He did not open it. He needed to go home.",
-     "x": "Он не откры́л его́. Ему́ ну́жно бы́ло идти́ домо́й.",
+     "x": "Он его́ не откры́л. Ему́ ну́жно бы́ло идти́ домо́й.",
      "alts": [
       "Он не откры́л письмо́. Ему́ ну́жно бы́ло идти́ домо́й.",
       "Он не откры́л письмо́. Ему́ на́до бы́ло идти́ домо́й.",
-      "Он не откры́л его́. Ему́ на́до бы́ло идти́ домо́й."
+      "Он не откры́л его́. Ему́ на́до бы́ло идти́ домо́й.",
+      "Он не откры́л его́. Ему́ ну́жно бы́ло идти́ домо́й.",
+      "Он его́ не откры́л. Ему́ на́до бы́ло идти́ домо́й."
      ],
-     "tr": "On ni atkrýl yivó. Yimú núzhna býla ittí damóy."
+     "tr": "On yivó ni atkrýl. Yimú núzhna býla ittí damóy."
     },
     {
      "en": "In the evening he was at Vera's.",
@@ -2096,20 +2156,21 @@
      "accept": [
       "Спаси́бо! Когда́ мо́жно взять её?",
       "Спаси́бо. Когда́ мо́жно взять кни́гу?",
-      "Хорошо́, спаси́бо. Когда́ мне мо́жно взять её?"
+      "Хорошо́, спаси́бо. Когда́ мне мо́жно взять её?",
+      "Спаси́бо! Когда́ мо́жно её взять?"
      ],
      "tr": "Kharashó. U nas yestʹ kníga a Tómski."
     },
     {
      "npc": "Сего́дня с 9 до 17 часо́в.",
-     "npcEn": "Today from 9 to 17 hours.",
+     "npcEn": "Today from 9 a.m. to 5 p.m.",
      "intent": "Thank her and say goodbye.",
      "accept": [
       "Спаси́бо вам! До свида́ния!",
       "Хорошо́, спаси́бо! До свида́ния!",
       "Спаси́бо, Людми́ла! До свида́ния!"
      ],
-     "tr": "Sivódnya s 9 do 17 chisóf."
+     "tr": "Sivódnya s 9 da 17 chisóf."
     }
    ]
   }
@@ -2159,7 +2220,7 @@
      ]
     }
    ],
-   "model": "Вот мои́ пода́рки. Ти́ме де́вять лет, ему́ нра́вятся ключи́. Я хочу́ подари́ть ему́ ста́рый ключ. Ве́ре нужна́ ча́шка. Анто́ну я хочу́ подари́ть кни́гу: ему́ нра́вятся ста́рые кни́ги. Ни́не Па́вловне нра́вятся цветы́. Льву нра́вится хоро́ший ко́фе."
+   "model": "Вот мои́ пода́рки. Ти́ме де́вять лет, ему́ нра́вятся ключи́. Я хочу́ подари́ть ему́ ста́рый ключ. Ве́ре нужна́ ча́шка. Анто́ну я хочу́ подари́ть кни́гу: ему́ нра́вятся ста́рые кни́ги. Ни́не Па́вловне нра́вятся цветы́. Льву я хочу́ подари́ть ко́фе: ему́ нра́вится хоро́ший ко́фе. Вот и всё!"
   },
   {
    "id": "a1-11-w2",
@@ -2206,7 +2267,7 @@
      ]
     }
    ],
-   "model": "Приве́т, Ве́ра! Мне нужна́ по́мощь. За́втра в семь часо́в мне ну́жно быть на вокза́ле, а у меня́ нет маши́ны. Ты мо́жешь мне помо́чь? Мо́жно взять твою́ маши́ну? Спаси́бо!"
+   "model": "Приве́т, Ве́ра! Мне нужна́ по́мощь. За́втра в семь часо́в мне ну́жно быть на вокза́ле, а у меня́ нет маши́ны. Ты мо́жешь мне помо́чь? Ты за́втра рабо́таешь? Мо́жно взять твою́ маши́ну? Спаси́бо!"
   }
  ],
  "test": [
@@ -2247,7 +2308,7 @@
     "год"
    ],
    "answer": 0,
-   "why": "After two: го́да."
+   "why": "The last word is два: го́да."
   },
   {
    "kind": "gap",
@@ -2321,14 +2382,20 @@
    "lesson": "a1-11-l2",
    "en": "Vera gave Tima a cup.",
    "x": "Ве́ра дала́ Ти́ме ча́шку.",
-   "tr": "Véra dalá Tími cháshku."
+   "tr": "Véra dalá Tími cháshku.",
+   "alts": [
+    "Ве́ра дала́ ча́шку Ти́ме."
+   ]
   },
   {
    "kind": "order",
    "lesson": "a1-11-l3",
    "en": "I need to ring Lidiya.",
    "x": "Мне ну́жно позвони́ть Ли́дии.",
-   "tr": "Mne núzhna pazvanítʹ Lídii."
+   "tr": "Mne núzhna pazvanítʹ Lídii.",
+   "alts": [
+    "Мне ну́жно Ли́дии позвони́ть."
+   ]
   },
   {
    "kind": "choose",
@@ -2394,7 +2461,9 @@
    "lesson": "a1-11-l1",
    "en": "I like this film.",
    "x": "Мне нра́вится э́тот фильм.",
-   "alts": [],
+   "alts": [
+    "Э́тот фильм мне нра́вится."
+   ],
    "why": "Фильм is one thing: нра́вится.",
    "tr": "Mne nrávitsa état filʹm."
   }

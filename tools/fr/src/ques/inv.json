@@ -1,0 +1,716 @@
+[
+ {
+  "q": "Voulez-___ un thé ?",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Would you like a tea?",
+  "w": "Voulez goes with vous: voulez-vous.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Peux-___ m'aider ? Bien sûr.",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "Can you help me?",
+  "w": "Peux goes with tu: peux-tu.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Pouvez-___ répéter ? Oui, voilà.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Can you repeat?",
+  "w": "Pouvez goes with vous: pouvez-vous.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Sais-___ où est la gare ?",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "Do you know where the station is?",
+  "w": "Sais goes with tu: sais-tu.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Parlez-___ anglais ? Un peu.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Do you speak English?",
+  "w": "Parlez is a vous form, so the inverted pronoun is vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Avez-___ faim ? Oui, très.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Are you hungry?",
+  "w": "Avez goes with vous, inverted: avez-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Habitez-___ ici ? Oui, depuis longtemps.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Do you live here?",
+  "w": "Habitez goes with vous, inverted: habitez-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "As-___ un stylo ?",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "je"
+  ],
+  "e": "Do you have a pen?",
+  "w": "As goes with tu, inverted: as-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Veux-___ un café ?",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "Do you want a coffee?",
+  "w": "Veux with a question: veux-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Êtes-___ prêts ? Oui, allons-y.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Are you ready?",
+  "w": "Êtes goes with vous, inverted: êtes-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Comment vas-___ ? Très bien, merci.",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "il",
+   "je"
+  ],
+  "e": "How are you?",
+  "w": "Vas goes with tu: comment vas-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Comment allez-___ ? Très bien, merci.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "il"
+  ],
+  "e": "How are you?",
+  "w": "Allez goes with vous: comment allez-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Où habites-___ ? À Lyon.",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "Where do you live?",
+  "w": "Habites goes with tu: où habites-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Où travaillez-___ ? Dans une banque.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "il"
+  ],
+  "e": "Where do you work?",
+  "w": "Travaillez goes with vous: où travaillez-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Pourquoi pleures-___ ? Je suis triste.",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "Why are you crying?",
+  "w": "Pleures goes with tu: pourquoi pleures-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Que veux-___ ? Un café.",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "il"
+  ],
+  "e": "What do you want?",
+  "w": "Veux goes with tu: que veux-tu.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Que faites-___ ? Je lis.",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "il"
+  ],
+  "e": "What are you doing?",
+  "w": "Faites goes with vous: que faites-vous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Où allons-___ ? Au parc.",
+  "a": "nous",
+  "o": [
+   "nous",
+   "vous",
+   "tu",
+   "ils"
+  ],
+  "e": "Where are we going?",
+  "w": "Allons goes with nous: où allons-nous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Que prenons-___ ? Du thé.",
+  "a": "nous",
+  "o": [
+   "nous",
+   "vous",
+   "tu",
+   "ils"
+  ],
+  "e": "What are we having?",
+  "w": "Prenons goes with nous: que prenons-nous.",
+  "t": "inv",
+  "b": "A1"
+ },
+ {
+  "q": "Marie parle-t-___ anglais ?",
+  "a": "elle",
+  "o": [
+   "elle",
+   "il",
+   "ils",
+   "vous"
+  ],
+  "e": "Does Marie speak English?",
+  "w": "Marie is feminine singular, so the pronoun is elle; t joins two vowels.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Paul aime-t-___ le café ?",
+  "a": "il",
+  "o": [
+   "il",
+   "elle",
+   "ils",
+   "on"
+  ],
+  "e": "Does Paul like coffee?",
+  "w": "Paul is masculine singular, so the pronoun is il.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Tes parents habitent-___ ici ?",
+  "a": "ils",
+  "o": [
+   "ils",
+   "il",
+   "elles",
+   "vous"
+  ],
+  "e": "Do your parents live here?",
+  "w": "Parents is masculine plural, so ils.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Tes sœurs travaillent-___ ?",
+  "a": "elles",
+  "o": [
+   "elles",
+   "elle",
+   "ils",
+   "vous"
+  ],
+  "e": "Do your sisters work?",
+  "w": "Sœurs is feminine plural, so elles.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Ton frère a-t-___ une voiture ?",
+  "a": "il",
+  "o": [
+   "il",
+   "elle",
+   "ils",
+   "on"
+  ],
+  "e": "Does your brother have a car?",
+  "w": "Frère is masculine singular, so il.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "A-___-il faim ? Oui, très.",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Is he hungry?",
+  "w": "Between a and il, a t is added: a-t-il.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Va-___-elle à Paris ?",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Is she going to Paris?",
+  "w": "Between va and elle, a t is added: va-t-elle.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Mange-___-on ici ? Oui, à midi.",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Do we eat here?",
+  "w": "Between mange and on, a t is added: mange-t-on.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Parle-___-il français ? Oui, bien.",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Does he speak French?",
+  "w": "Between parle and il, a t is added: parle-t-il.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Aime-___-elle le thé ?",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Does she like tea?",
+  "w": "Between aime and elle, a t is added: aime-t-elle.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Quand arrive-___-elle ? Demain.",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "When does she arrive?",
+  "w": "Between arrive and elle, a t is added: arrive-t-elle.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Où habite-___-il ? À Nice.",
+  "a": "t",
+  "o": [
+   "t",
+   "s",
+   "d",
+   "n"
+  ],
+  "e": "Where does he live?",
+  "w": "Between habite and il, a t is added: habite-t-il.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "N'avez-___ pas faim ?",
+  "a": "vous",
+  "o": [
+   "vous",
+   "tu",
+   "nous",
+   "je"
+  ],
+  "e": "Aren't you hungry?",
+  "w": "With ne ... pas, the inverted pair stays together: n'avez-vous pas.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "N'as-___ pas froid ?",
+  "a": "tu",
+  "o": [
+   "tu",
+   "vous",
+   "nous",
+   "je"
+  ],
+  "e": "Aren't you cold?",
+  "w": "N'as goes with tu: n'as-tu pas.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "C'est joli, n'est-___ pas ?",
+  "a": "ce",
+  "o": [
+   "ce",
+   "il",
+   "elle",
+   "on"
+  ],
+  "e": "It's pretty, isn't it?",
+  "w": "N'est-ce pas ? is the fixed tag question.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "___-je entrer ? Oui, entrez.",
+  "a": "puis",
+  "o": [
+   "puis",
+   "peux",
+   "peut",
+   "pouvez"
+  ],
+  "e": "May I come in?",
+  "w": "With je, pouvoir inverts as puis-je, never peux-je.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "___-je vous aider ?",
+  "a": "puis",
+  "o": [
+   "puis",
+   "peux",
+   "peut",
+   "pouvez"
+  ],
+  "e": "Can I help you?",
+  "w": "With je, pouvoir inverts as puis-je.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Que ___-vous, madame ?",
+  "a": "désirez",
+  "o": [
+   "désirez",
+   "désire",
+   "désirons",
+   "désirer"
+  ],
+  "e": "What would you like, madam?",
+  "w": "The vous form of the verb, then the pronoun: désirez-vous.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Quand ___-vous partir ?",
+  "a": "voulez",
+  "o": [
+   "voulez",
+   "veux",
+   "veut",
+   "veulent"
+  ],
+  "e": "When do you want to leave?",
+  "w": "The vous form is voulez, inverted: voulez-vous.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Pourquoi ___-tu si tard ?",
+  "a": "viens",
+  "o": [
+   "viens",
+   "venez",
+   "vient",
+   "venons"
+  ],
+  "e": "Why are you coming so late?",
+  "w": "The tu form is viens, inverted: viens-tu.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Jean a-t-___ fini ses devoirs ?",
+  "a": "il",
+  "o": [
+   "il",
+   "elle",
+   "ils",
+   "on"
+  ],
+  "e": "Has Jean finished his homework?",
+  "w": "Jean is a man, so the repeated pronoun is il.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Ta mère est-___ rentrée ?",
+  "a": "elle",
+  "o": [
+   "elle",
+   "il",
+   "ils",
+   "elles"
+  ],
+  "e": "Has your mother come home?",
+  "w": "Mère is feminine, so the repeated pronoun is elle.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Vos amis sont-___ arrivés ?",
+  "a": "ils",
+  "o": [
+   "ils",
+   "il",
+   "elles",
+   "vous"
+  ],
+  "e": "Have your friends arrived?",
+  "w": "Amis is masculine plural, so ils.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Les enfants dorment-___ déjà ?",
+  "a": "ils",
+  "o": [
+   "ils",
+   "il",
+   "elles",
+   "vous"
+  ],
+  "e": "Are the children asleep already?",
+  "w": "Enfants is masculine plural here, so ils.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "___-vous une table pour deux ?",
+  "a": "avez",
+  "o": [
+   "avez",
+   "as",
+   "a",
+   "ont"
+  ],
+  "e": "Do you have a table for two?",
+  "w": "The vous form of avoir is avez, inverted: avez-vous.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "___-tu de l'argent ?",
+  "a": "as",
+  "o": [
+   "as",
+   "avez",
+   "a",
+   "ont"
+  ],
+  "e": "Do you have any money?",
+  "w": "The tu form of avoir is as, inverted: as-tu.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Quel âge ___-tu ?",
+  "a": "as",
+  "o": [
+   "as",
+   "avez",
+   "a",
+   "es"
+  ],
+  "e": "How old are you?",
+  "w": "French says to have an age: quel âge as-tu.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Combien ___-vous ? Nous sommes cinq.",
+  "a": "êtes",
+  "o": [
+   "êtes",
+   "es",
+   "est",
+   "sont"
+  ],
+  "e": "How many of you are there?",
+  "w": "The vous form of être is êtes: combien êtes-vous.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "___-il déjà parti ?",
+  "a": "est",
+  "o": [
+   "est",
+   "a",
+   "es",
+   "sont"
+  ],
+  "e": "Has he already left?",
+  "w": "Partir uses être: est-il parti.",
+  "t": "inv",
+  "b": "B1"
+ },
+ {
+  "q": "Pourquoi ___-elle triste ?",
+  "a": "est",
+  "o": [
+   "est",
+   "a",
+   "es",
+   "sont"
+  ],
+  "e": "Why is she sad?",
+  "w": "Elle est, inverted: est-elle.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Où ___-elle ? Dans la cuisine.",
+  "a": "est",
+  "o": [
+   "est",
+   "a",
+   "es",
+   "sont"
+  ],
+  "e": "Where is she?",
+  "w": "Elle est, inverted: est-elle.",
+  "t": "inv",
+  "b": "A2"
+ },
+ {
+  "q": "Comment ___-t-on cette porte ?",
+  "a": "ouvre",
+  "o": [
+   "ouvre",
+   "ouvrons",
+   "ouvrez",
+   "ouvrir"
+  ],
+  "e": "How do you open this door?",
+  "w": "On takes the il form, inverted: ouvre-t-on.",
+  "t": "inv",
+  "b": "B1"
+ }
+]
