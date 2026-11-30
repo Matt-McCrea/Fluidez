@@ -4736,7 +4736,7 @@ w.GA_CARDS = {
    }
   ],
   "tip": {
-   "en": "Hours on the clock face are *uair an chloig*; *uair* alone can mean a time, as in *trí huaire* (three times).",
+   "en": "An hour, sixty minutes, is *uair an chloig*; *uair* alone can mean a time, as in *trí huaire* (three times).",
    "ga": "*Uair an chloig*: 60 nóiméad."
   }
  }

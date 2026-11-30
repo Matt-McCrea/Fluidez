@@ -370,7 +370,8 @@ function jumuA1(errs) {
     const o = opts(a, pool);
     if (!o) return errs.push(`${where}: options`);
     const en = over || gloss(w.en);
-    const q = fr.q.replace('{N}', decline(sgStem, fr.ncas || 'nom')), e = fr.e.replace('{an n}', aAn(en)).replace(/\{n\}/g, en).replace('{ns}', fr.adj ? en : plEn(en));
+    const q = fr.q.replace('{N}', decline(sgStem, fr.ncas || 'nom')).replace(/ اِ(?=.ْ)/g, ' ا'), e = // a joining alif inside the sentence has no vowel
+      fr.e.replace('{an n}', aAn(en)).replace(/\{n\}/g, en).replace('{ns}', fr.adj ? en : plEn(en));
     const why = un ? 'The sound plural for men and mixed groups: *ـُونَ*.' : /ة$/.test(sgStem) ? 'The sound feminine plural: *ة* goes and *ـَات* comes.' : 'A masculine thing whose plural takes *ـَات*.';
     sane(q, e, why, where, errs);
     out.push({ k: 'jumu', q, c: 'plural: ' + en, a, o: shuffle(o, q), e, w: why, b: 'A1', t: 'sound' });

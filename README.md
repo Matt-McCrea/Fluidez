@@ -1,4 +1,16 @@
-# Fluidez — Spanish, every day
+# Fluidez
+
+Learn a language at your desk, practise it on your phone.
+
+- **Desk** (`desk/<lang>/`): a full course with lessons, a serial story, reading, dictation, translation, conversations, writing and tests. Spanish A1 to C1; French, Dutch, Russian, Arabic and Irish A1.
+- **Phone** (`juegos/`, `francais/`, `nederlands/`, `russkiy/`, `arabiya/`, `gaeilge/`): words, verb forms, phrases and grammar in short rounds, with a Today card that practises what you last learnt at the desk.
+- **Classic** (`clasico.html`): the earlier daily-session Spanish app, described below.
+
+No accounts, no AI in the app, works offline once opened. Build notes and what is open: `docs/desktop/RECORD.md`; the contract: `docs/desktop/SPEC.md`.
+
+---
+
+# Classic Fluidez: Spanish, every day
 
 A desktop-first, fully offline daily-practice app that trains **all four parts
 of language learning** — review, input, comprehension, and (above all) output —
