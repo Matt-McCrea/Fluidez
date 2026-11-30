@@ -8,7 +8,7 @@ Matthew approved everything in `PLAN.md` except the sync server (wanted, not yet
 - Classic progress, starting band and journal are copied into the Spanish desk on first open (`desk/es/migrate.js`); nothing old is changed.
 
 ## Spanish desk
-63 main chapters and 34 optional deeper ones (the 87 in the plan counted both, before long ones were split), 599 lessons, all 219 story instalments, all 818 passages (200 in chapters, the rest on library shelves), 40 new longer texts for A1 and A2, 186 scenes, 988 writing tasks including the 875 never imported before, dictation, translation, there and back, chapter tests. 6,567 recordings. Proofreader: 19 flags in 21,722 correct sentences (0.09%); the seeded error test is 69 of 69 but the seeds were not blind.
+63 main chapters and 34 optional deeper ones (the 87 in the plan counted both, before long ones were split), 599 lessons, all 219 story instalments, all 818 passages (200 in chapters, the rest on library shelves), 40 new longer texts for A1 and A2, 186 scenes, 988 writing tasks including the 875 never imported before, dictation, translation, there and back, chapter tests. About 7,660 recordings. Proofreader: 19 flags in 21,722 correct sentences (0.09%); the seeded error test is 69 of 69 but the seeds were not blind.
 Lesson bodies: about 2,130 corrections. Every opening and side rule was rewritten and then reviewed.
 
 ## French, Dutch, Russian, Arabic, Irish desks
@@ -17,7 +17,7 @@ Lesson bodies: about 2,130 corrections. Every opening and side rule was rewritte
 ## Phone apps
 - Hoy / Today card in all six, fed by the desk (`tools/desk/build-packs.js`, `shared/hoy.js`), by hand or by code (`B1 4.3`) on another device.
 - Backup with merge in all six (`shared/backup.js`). Voices for words and phrases in Juegos, Líofa, Vlot, Couramment (`shared/voice.js`).
-- Juegos: six grammar tiles, 260 more A1 verb sentences, half the download gone. New tiles: Прилагательные, Muṭābaqa, Ceisteanna, Er hem ze, Vergelijken, Questions, Comparer. All new banks went through a blind judge.
+- Juegos: six grammar tiles, 260 more A1 verb sentences, half the download gone. New tiles: Прилагательные, Muṭābaqa, Ceisteanna, Er hem ze, Vergelijken, Questions, Comparer. Every new bank was read by a judge other than its writer (the multiple choice tiles blind).
 
 ## How to rebuild
 - Spanish: edit sources, `npx tsx tools/split-data.ts`, `node tools/desk/build-es.js`, `node tools/desk/gate.js es`, `node tools/desk/build-packs.js es`.
@@ -31,5 +31,5 @@ Lesson bodies: about 2,130 corrections. Every opening and side rule was rewritte
 - No human native speaker has read any of the new courses, banks or corrections.
 - Spanish lesson practice scripts and the sentence bank were not part of the truth review.
 - "Send to Juegos" for saved words works only as a list to copy until sync exists.
-- The published site is getting large (about 800 MB of the 1 GB Pages allows). More voices should go in their own repo.
+- The published site is large (about 845 MB; Pages allows 1 GB). More voices should go in their own repo.
 - A2 and above for the five other languages.
