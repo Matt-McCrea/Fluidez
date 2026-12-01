@@ -156,7 +156,7 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   ok(byCls('arc-tile').length === 0, 'the board stays closed before the exit test');
   byCls('arc-seg-b')[1].click();
   ok(store['talaqa.mode'] === 'script' && byCls('arc-seg').length === 1 && byCls('arc-pick').length === 12, 'Script before the test is the letters course, the toggle still there, the choice kept in talaqa.mode');
-  ok(allText().indexOf('Skip to the exit test') !== -1, 'the exit test is offered');
+  ok(allText().indexOf('Skip to the letters test') !== -1, 'the exit test is offered');
   byCls('arc-pick')[0].click();
   ok(allText().indexOf('Lesson 1') !== -1 && byCls('hr-letter').length === 4, 'lesson 1 opens with its four letters');
   ok(byCls('hr-form').length === 16 && byCls('hr-start').length === 1, 'each letter shows four shapes; the round button is there');
@@ -171,6 +171,17 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   W.ARSpeak.setMode('script'); W.ARArcade.board();
   ok(byCls('abc-entry').length === 1, 'the Script path offers the letters games');
   byCls('abc-entry')[0].click();
+  ok(byCls('abc-whob').length === 2 && byCls('abc-game').length === 0, 'asked once: new to the letters, or not');
+  byCls('abc-whob')[0].click();
+  ok(byCls('abc-path').length === 1 && /Learn the first letters/.test(byCls('abc-path')[0].textContent), 'the path is the first thing on the hub');
+  byCls('abc-path')[0].click();
+  ok(byCls('abc-card1').length === 1 && /A new letter/.test(W.document.getElementById('stage-host').textContent) , 'the first letter is shown on a card');
+  ok(W.ARAbc.counts().learning === 0, 'nothing counts as met until the cards are seen');
+  for (let i = 0; i < 9 && !byCls('abc-opt').length && !byCls('abc-cell').length && !byCls('abc-card').length; i++) byCls('abc-next')[0].click();
+  ok(W.ARAbc.counts().learning === 4, 'four letters met');
+  byCls('abc-rback')[0].click();
+  ok(byCls('abc-path').length === 1 && byCls('abc-half').length === 0, 'left before an answer: back on the hub, nothing half done');
+  W.ARAbc.hub('play');
   ok(byCls('abc-game').length === 12 && byCls('abc-mix').length === 1 && byCls('abc-game').every(b => !b.disabled), 'the hub: twelve games and the mix, none locked');
   byCls('arc-seg-b').filter(b => /Chart/.test(b.textContent))[0].click();
   ok(byCls('abc-cc').length === 31, 'the chart has 31 letters');
@@ -588,7 +599,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
   await waitFor(() => H.last(), 1000, 'the exit test to start');
   for (let i = 0; i < 40; i++) await answer(i < 32);
   ok(!!overEl() && H.unlocked() && W.Profile.current() === 'A1' && W.Profile.placed(), '32 of 40 unlocks the board at A1');
-  ok(byCls('arc-btn').some(b => b.textContent === 'Open the games →'), 'the exit test offers the games');
+  ok(byCls('arc-btn').some(b => b.textContent === 'Open the word and grammar games →'), 'the exit test offers the games');
   ok(H.lessonDone(12) && H.lessonOpen(12), 'passing the test opens every lesson');
   // 38 sets A2
   resetStage0(); store['talaqa.huruf'] = JSON.stringify({ started: true, passed: {}, exam: {} }); H._reset();

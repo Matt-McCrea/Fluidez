@@ -10,9 +10,18 @@ Asked for by Matthew, 1 Dec 2026: the apps whose language has another alphabet m
 - Works with sound off (hear rounds are skipped or replaced when there is no clip or the sound is switched off), works offline, works with one thumb on a 360 px phone, and with mouse and keyboard.
 - When every letter is known the main games open, exactly as if the exit test were passed (say so, once). The exit test stays as the quick way.
 
+## The path (1 Dec 2026, after a tester who reads neither script)
+- First open asks once: "I'm new to these letters" or "I know some" (tick them; they count as met).
+- `data/abc.js` has `steps` (a few letters or a sound rule each, in teaching order) and `rules` (their cards). "Learn the next letters" is the first thing on the hub: cards, one a letter or rule, then a round. The next step comes when the last ten answers are eight right, over two kinds of game, and each new letter has been right once (a rule twice). Never when it goes badly; then the button is practice, with three options instead of four.
+- Nothing is asked before its card: a round holds letters that are met, and Listen, Read, Spell, Look-alikes and Keyboard only words whose letters and sound rules (`cfg.rulesOf`) are met. Signs ask the meaning only. Read and Spell leave words that no rule explains until the path is walked, Spell for good. `tools/test-abc.js` plays learners at 20%, 70% and 100% and checks every question.
+- A round always uses "the letters I have met" unless other letters are chosen; chosen letters that are new are shown on cards first, up to four, in the letter games.
+- Course and games share progress: a lesson passed counts its letters and rules as met; all letters of a lesson known counts it as passed (`passed[n] = 'games'`, its rules are still shown). Every letter known, or the letters test, opens the word and grammar games.
+- A round left half way is kept (`half`) and can be continued. Nothing is asked on leaving.
+- Write shows numbered strokes and draws them slowly (`cfg.strokes`), and a line of words.
+
 ## The hub: Letters (Буквы / حُرُوف)
 1. **Chart** of the whole alphabet: new, learning, known (shown by more than colour). Toggle: teaching order or alphabet order. Tap a letter: its sheet with sound button, name, how it is said, its shapes (Russian: capital, small, italic, handwritten; Arabic: alone, start, middle, end, with what joins), two or three example words with sound, the letters it is confused with (tap to hear both), and "Practise this letter" (a short round on it and its look-alikes).
-2. **Which letters**: All, Met so far, Weak ones, the lesson groups, or tick your own on the chart. Remembered. With fewer than 4 letters chosen the wrong options come from the rest.
+2. **Which letters**: the ones I have met (the default), Weak ones, the lesson groups, tick your own on the chart, or All. Remembered. With fewer than 4 letters chosen, others that have been met join in.
 3. **Games**, each a card with one plain line, and a big **Mix**:
 
 | Game | What you do |

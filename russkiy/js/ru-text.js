@@ -200,6 +200,7 @@
     ACUTE: ACUTE, ALPHABET: ALPHABET,
     normalize: normalize, strip: strip, loose: loose, hasMarks: hasMarks, fade: fade,
     check: check, slip: slip, translit: translit, stressOf: stressOf, unstressed: unstressed,
+    special: function (b) { return !!WORDS[String(b).replace(/ё/g, 'е')]; },
     fromApostrophe: fromApostrophe
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = RU;

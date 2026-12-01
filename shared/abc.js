@@ -7,6 +7,11 @@
  * Chart), the letter page, and the round that every game runs in. The app's own
  * file supplies the letters, the words, the language's own games and the nodes.
  *
+ *   THE PATH. cfg.steps: a few letters, or a sound rule, at a time, in teaching order.
+ *   Each is shown on cards and then played. The next step comes when the last ten
+ *   answers are eight right over two kinds of game, never when it goes badly.
+ *   Nothing is asked that has not been met: ctx (one round's dealer) holds met letters
+ *   only, and words whose letters and sound rules (cfg.rulesOf) are all met.
  *   KNOWN. A letter is known when it has been answered right in at least three
  *   kinds of game and at least four times since its last miss. Known letters stop
  *   being served first. A miss makes a letter "learning" again. Nothing expires.
@@ -314,8 +319,13 @@ window.ABC = (function () {
       if (typeof mem !== 'object' || Array.isArray(mem)) mem = {};
       if (!mem.L || typeof mem.L !== 'object') mem.L = {};
       if (!mem.best || typeof mem.best !== 'object') mem.best = {};
-      if (!mem.sel || typeof mem.sel !== 'object') mem.sel = { m: 'all' };
+      if (!mem.sel || typeof mem.sel !== 'object' || Array.isArray(mem.sel)) mem.sel = { m: 'met', v: 2 };
       if (!Array.isArray(mem.sel.own)) mem.sel.own = [];
+      // before the path, "all" was only the default
+      if (mem.sel.v !== 2) { if (!mem.sel.m || mem.sel.m === 'all') mem.sel.m = 'met'; mem.sel.v = 2; }
+      if (!mem.R || typeof mem.R !== 'object') mem.R = {};                       // rules met: { r: right since the last miss, g: right in all, w }
+      if (!mem.P || typeof mem.P !== 'object') mem.P = {};                       // the path: { cur: step shown last, log: [[kind, 1 or 0]] }
+      if (!Array.isArray(mem.P.log)) mem.P.log = [];
       return mem;
     }
     function save() { try { localStorage.setItem(cfg.key, JSON.stringify(mem || {})); } catch (e) {} }
@@ -344,6 +354,7 @@ window.ABC = (function () {
         if (!e.kn && Object.keys(e.k).length >= KINDS_NEEDED && e.r >= RIGHTS_NEEDED) { e.kn = 1; now.push(id); }
       });
       save();
+      if (now.length) passLessons(now);
       return now;
     }
     function miss(ids) {
@@ -354,6 +365,76 @@ window.ABC = (function () {
         delete e.kn;
       });
       save();
+    }
+    function isMet(id) { return status(id) !== 'new'; }
+    var RULES = cfg.rules || {}, STEPS = cfg.steps || [];
+    /* A rule is met when its card was shown here, or when the course taught it. 'loan' marks words
+     * whose saying no rule gives: they wait until the whole path is walked. */
+    function ruleMet(r) {
+      if (r === 'loan') return pathDone();
+      if (!RULES[r]) return true;
+      return !!load().R[r] || cfg.lessonTaught(RULES[r].n);
+    }
+    function stepDone(st) { return (st.l || []).every(isMet) && (st.r || []).every(ruleMet); }
+    function nextStep() { for (var i = 0; i < STEPS.length; i++) if (!stepDone(STEPS[i])) return i; return -1; }
+    function pathDone() { return STEPS.length > 0 && nextStep() === -1; }
+    function stepIndexOf(id) { for (var i = 0; i < STEPS.length; i++) if ((STEPS[i].l || []).indexOf(id) !== -1) return i; return -1; }
+    /* Cards shown: from now on these may be asked. */
+    function introduce(letters, rules, step) {
+      var s = load();
+      (letters || []).forEach(function (id) { if (!s.L[id]) { entry(id); s.L[id].t = Date.now(); } });
+      (rules || []).forEach(function (r) { if (!s.R[r]) s.R[r] = { r: 0, w: 0 }; });
+      if (step != null) s.P = { cur: step, log: [] };
+      save();
+    }
+    function logAnswer(kind, ok) {
+      var P = load().P;
+      P.log.push([kind, ok ? 1 : 0]);
+      if (P.log.length > 30) P.log = P.log.slice(-30);
+    }
+    var NEED_OF = 10, NEED_RIGHT = 8, NEED_KINDS = 2;
+    /* How the present step goes: { ready, n, right, kinds, left: what is still to be got right }. */
+    function going() {
+      var s = load(), log = s.P.log.slice(-NEED_OF), cur = s.P.cur, right = 0, kinds = {}, left = [], leftR = [];
+      log.forEach(function (x) { right += x[1]; });
+      // a whole round of one game fills the last ten by itself: kinds are counted a little further back
+      s.P.log.slice(-24).forEach(function (x) { kinds[x[0]] = 1; });
+      var st = cur != null ? STEPS[cur] : null;
+      if (st) {
+        (st.l || []).forEach(function (id) { if (!s.L[id] || !Object.keys(s.L[id].k || {}).length) left.push(id); });
+        (st.r || []).forEach(function (r) { if (!s.R[r] || (s.R[r].g || 0) < 2) leftR.push(r); });
+      }
+      var k = Object.keys(kinds).length;
+      return { n: log.length, right: right, kinds: k, left: left, leftR: leftR,
+        ready: !st || (log.length >= NEED_OF && right >= NEED_RIGHT && k >= NEED_KINDS && !left.length && !leftR.length) };
+    }
+    function badly() { var log = load().P.log.slice(-10), r = 0; log.forEach(function (x) { r += x[1]; }); return log.length >= 8 && r <= log.length / 2; }
+    /* From 0 (met) to 1 (known): four right since the last miss, in three kinds of game. */
+    function near01(id) {
+      if (status(id) === 'known') return 1;
+      var e = load().L[id];
+      if (!e) return 0;
+      return Math.min(0.95, (Math.min(RIGHTS_NEEDED, e.r || 0) + Math.min(KINDS_NEEDED, Object.keys(e.k || {}).length)) / (RIGHTS_NEEDED + KINDS_NEEDED));
+    }
+    function pipsOf(id) { var f = near01(id); return f === 1 ? 4 : Math.min(3, Math.floor(f * 4.01)); }
+    function pips(id) {
+      var p = el('span', 'abc-pips'), n = pipsOf(id);
+      for (var i = 0; i < 4; i++) p.appendChild(el('i', i < n ? 'on' : null));
+      return p;
+    }
+    function nearText(id) {
+      var e = load().L[id] || {}, r = Math.min(RIGHTS_NEEDED, e.r || 0), k = Math.min(KINDS_NEEDED, Object.keys(e.k || {}).length), st = status(id);
+      if (st === 'known') return 'Known. A miss makes it a letter to practise again.';
+      if (st === 'new') return 'Not met yet.';
+      return 'Right ' + r + ' of ' + RIGHTS_NEEDED + ' times since the last miss, in ' + k + ' of ' + KINDS_NEEDED + ' kinds of game.';
+    }
+    var KNOWN_LINE = 'A letter is known when you have got it right 4 times since the last miss, in 3 different kinds of game.';
+    /* All the letters of a lesson of the course known: the lesson counts as passed. */
+    function passLessons(now) {
+      now.forEach(function (id) {
+        var n = BY[id].lesson;
+        if (groupIds(n).every(function (x) { return status(x) === 'known'; }) && cfg.passLesson) cfg.passLesson(n);
+      });
     }
     function counts() {
       var c = { known: 0, learning: 0, 'new': 0 };
@@ -377,11 +458,10 @@ window.ABC = (function () {
 
     // ---- which letters ----------------------------------------------------------------
     function selMode() {
-      var m = load().sel.m || 'all';
-      if (m === 'met' && !metIds().length) return 'all';
-      if (m === 'weak' && !weakIds().length) return 'all';
-      if (m === 'own' && !load().sel.own.filter(function (id) { return BY[id]; }).length) return 'all';
-      if (/^g/.test(m) && !groupIds(+m.slice(1)).length) return 'all';
+      var m = load().sel.m || 'met';
+      if (m === 'weak' && !weakIds().length) return 'met';
+      if (m === 'own' && !load().sel.own.filter(function (id) { return BY[id]; }).length) return 'met';
+      if (/^g/.test(m) && !groupIds(+m.slice(1)).length) return 'met';
       return m;
     }
     function groupIds(n) { return LET.filter(function (l) { return l.lesson === n; }).map(function (l) { return l.id; }); }
@@ -396,7 +476,7 @@ window.ABC = (function () {
     function selLabel() {
       var m = selMode(), n = selIds().length;
       if (m === 'all') return 'All ' + n + ' letters';
-      if (m === 'met') return 'Met so far (' + n + ')';
+      if (m === 'met') return 'The ones I have met (' + n + ')';
       if (m === 'weak') return 'Weak ones (' + n + ')';
       if (m === 'own') return 'My own choice (' + n + ')';
       return 'Lesson ' + m.slice(1);
@@ -413,12 +493,30 @@ window.ABC = (function () {
         var ids = cfg.idsOf(x.b);
         if (!ids || seen[x.b]) return;
         seen[x.b] = 1;
+        if (cfg.out && cfg.out[x.b]) return;
         x.ids = uniq(ids);
         WORDS.push(x);
       });
       return WORDS;
     }
     function _rewords() { WORDS = null; }
+    function rulesOf(w) { if (!w.rules) w.rules = cfg.rulesOf ? cfg.rulesOf(w) : []; return w.rules; }
+    function lettersMet(w) { return w.ids.every(isMet); }
+    function allowedWord(w) { return lettersMet(w) && rulesOf(w).every(ruleMet); }
+
+    /* ---- what a round may bring in ---------------------------------------------------------
+     * Nothing new in the ordinary way. Letters chosen by hand, by lesson or "All" may be new:
+     * up to four of them are shown on cards first, in a game of letters, unless it goes badly.
+     * A round needs four letters to choose between: letters from the path make up the number. */
+    var LETTERGAMES = { sounds: 1, listen: 1, pairs: 1, look: 1, write: 1, keys: 1, mix: 1 };
+    function newFor(o) {
+      var out = [], met = metIds().length;
+      function add(id) { if (out.length < 6 && !isMet(id) && out.indexOf(id) === -1) out.push(id); }
+      if (o.focus) add(o.focus);
+      else if (selMode() !== 'met' && selMode() !== 'weak' && LETTERGAMES[o.game] && !badly()) selIds().forEach(function (id) { if (out.length < 4) add(id); });
+      if (out.length || o.focus) for (var i = 0; i < IDS.length && met + out.length < 4; i++) add(IDS[i]);
+      return out;
+    }
 
     /* ---- the dealer of one round ----------------------------------------------------------
      * ctx.letter(test): the next letter to ask. Letters being learnt come first, then new
@@ -427,29 +525,37 @@ window.ABC = (function () {
     function makeCtx(o) {
       o = o || {};
       var rng = o.rng || Math.random;
-      var ids = (o.ids || selIds()).filter(function (id) { return BY[id]; });
-      if (!ids.length) ids = IDS.slice();
-      var allow = {};
+      var met = metIds(), ids = (o.ids || selIds()).filter(function (id) { return BY[id] && isMet(id); });
+      var company = [];
+      // two letters are not a round: others that have been met join in, its look-alikes first
+      if (!o.focus && ids.length < 4) {
+        var lk = [];
+        ids.forEach(function (id) { lk = lk.concat(BY[id].look || []); });
+        uniq(lk.concat(shuffle(met, rng))).forEach(function (id) { if (ids.length + company.length < 4 && isMet(id) && ids.indexOf(id) === -1) company.push(id); });
+        ids = ids.concat(company);
+      }
+      var allow = {}, fresh = (o.fresh || []).filter(isMet);
       ids.forEach(function (id) { allow[id] = 1; });
-      var ctx = { rng: rng, ids: ids, allow: allow, usedW: {}, mode: o.mode || 't', state: {}, hearing: o.hearing !== false, focusOne: o.focus || null };
-      var maxNew = o.wordy ? 6 : 4;
-      var taken = {}, queue = [], last = null, dealt = 0;
+      var ctx = { rng: rng, ids: ids, allow: allow, usedW: {}, mode: o.mode || 't', state: {}, hearing: o.hearing !== false, focusOne: o.focus || null,
+        fresh: fresh, rules: (o.rules || []).filter(ruleMet), easy: badly(), isMet: isMet, ruleMet: ruleMet, allowed: allowedWord };
+      var taken = {}, queue = [], last = null, dealt = 0, firstTime = true;
 
       function stale(id) { var e = load().L[id]; return e ? e.t || 0 : 0; }
       function doneHere(id) { var e = load().L[id]; return e && e.k && o.game ? Math.min(3, e.k[o.game] || 0) : 0; }
       function chunk() {
-        var fresh = ids.filter(function (id) { return status(id) === 'new'; });
         var learning = shuffle(ids.filter(function (id) { return status(id) === 'learning'; }), rng)
           .sort(function (a, b) { return doneHere(a) - doneHere(b) || stale(a) - stale(b); });
         var known = shuffle(ids.filter(function (id) { return status(id) === 'known'; }), rng);
         var left = function (a) { return a.filter(function (id) { return !taken[id]; }); };
-        var L = left(learning), N = left(fresh), K = left(known);
-        if (!L.length && !N.length && !K.length) { taken = {}; L = learning; N = fresh; K = known; }
-        var out = L.slice(0, N.length ? 4 : 6);
-        out = out.concat(N.slice(0, Math.min(maxNew, 6 - out.length)));
-        if (out.length < 6) out = out.concat(L.slice(N.length ? 4 : 6).slice(0, 6 - out.length));
+        if (firstTime && fresh.length) learning = fresh.concat(learning.filter(function (id) { return fresh.indexOf(id) === -1; }));
+        var L = left(learning), K = left(known);
+        if (!L.length && learning.length) { learning.forEach(function (id) { taken[id] = 0; }); L = learning; }
+        if (!L.length && !K.length) { taken = {}; K = known; }
+        var out = L.slice(0, 6);
         // known letters only when there is nothing left to learn
-        if (!L.length && !N.length) out = out.concat(K.slice(0, 6 - out.length));
+        if (!L.length) out = K.slice(0, 6);
+        // one or two letters left to learn are not a round by themselves
+        else if (out.length < 4) out = out.concat(known.filter(function (id) { return out.indexOf(id) === -1; }).slice(0, 4 - out.length));
         out.forEach(function (id) { taken[id] = 1; });
         return uniq(out);
       }
@@ -462,13 +568,18 @@ window.ABC = (function () {
           return;
         }
         ctx.focus = chunk();
-        queue = shuffle(ctx.focus, rng).concat(shuffle(ctx.focus, rng));
+        if (firstTime && fresh.length) {                        // the new ones first, then mixed
+          var fr = fresh.filter(function (id) { return ctx.focus.indexOf(id) !== -1; });
+          queue = shuffle(fr, rng).concat(shuffle(ctx.focus, rng), shuffle(fr, rng));
+        } else queue = shuffle(ctx.focus, rng).concat(shuffle(ctx.focus, rng));
+        firstTime = false;
       }
       ctx.focus = [];
       refill();
-      ctx.freshIn = function () { return ctx.focus.filter(function (id) { return status(id) === 'new'; }); };
       ctx.letter = function (test) {
-        var tries = 0, id, at;
+        var tries = 0, id, at, ask = ctx.state.asked || {};
+        var d = fresh.filter(function (x) { return !ask[x] && (!test || test(BY[x])); });
+        if (d.length) { dealt++; last = pick(d.length > 1 ? d.filter(function (x) { return x !== last; }) : d, rng); return BY[last]; }
         if (!ctx.focusOne && dealt && dealt % 6 === 0) {
           var co = ids.filter(function (x) { return status(x) === 'known' && x !== last && (!test || test(BY[x])); });
           if (co.length) { dealt++; last = pick(co, rng); return BY[last]; }
@@ -481,9 +592,8 @@ window.ABC = (function () {
           refill();
         }
         var ok = ids.filter(function (x) { return !test || test(BY[x]); });
-        // none of the chosen letters fits this game (ь has no sound to ask): one from the rest, met ones first
-        if (!ok.length) ok = IDS.filter(function (x) { return status(x) !== 'new' && (!test || test(BY[x])); });
-        if (!ok.length) ok = IDS.filter(function (x) { return !test || test(BY[x]); }).slice(0, 6);
+        // none of the chosen letters fits this game (ь has no sound to ask): another that has been met
+        if (!ok.length) ok = met.filter(function (x) { return !test || test(BY[x]); });
         if (!ok.length) return null;
         dealt++; last = pick(ok, rng);
         return BY[last];
@@ -493,13 +603,13 @@ window.ABC = (function () {
         var bad = {};
         bad[L.id] = 1;
         (cfg.clash[L.id] || []).forEach(function (x) { bad[x] = 1; });
-        var ok = function (id) { return BY[id] && !bad[id] && (!test || test(BY[id])); };
+        var ok = function (id) { return BY[id] && isMet(id) && !bad[id] && (!test || test(BY[id])); };
+        if (ctx.easy) n = Math.min(n, 2);                      // it is going badly: fewer to choose from
         var near = shuffle((L.look || []).filter(ok), rng);
-        var mine = ids.filter(ok), rest = IDS.filter(ok);
-        var inPlay = mine.filter(function (id) { return status(id) !== 'new' || ctx.focus.indexOf(id) !== -1; });
+        var mine = ids.filter(ok), rest = met.filter(ok);
         var order;
         if (ids.length < 4) order = near.concat(shuffle(rest, rng));
-        else order = near.filter(function (id) { return allow[id]; }).slice(0, 2).concat(shuffle(inPlay, rng), shuffle(mine, rng), near, shuffle(rest, rng));
+        else order = near.filter(function (id) { return allow[id]; }).slice(0, 2).concat(shuffle(mine, rng), near, shuffle(rest, rng));
         var out = [];
         order.forEach(function (id) {
           if (out.length >= n || out.indexOf(id) !== -1) return;
@@ -507,34 +617,44 @@ window.ABC = (function () {
           if (out.some(function (o2) { return (cfg.clash[o2] || []).indexOf(id) !== -1; })) return;
           out.push(id);
         });
-        return out.length === n ? out.map(function (id) { return BY[id]; }) : null;
+        return out.length ? out.map(function (id) { return BY[id]; }) : null;
       };
       var pool = null, strict = true;
       ctx.pool = function () {
         if (pool) return pool;
-        var all = words();
+        var all = words().filter(allowedWord);
         pool = all.filter(function (w) { return w.ids.every(function (id) { return allow[id]; }); });
         strict = pool.length >= 8;
         if (!strict) pool = all.filter(function (w) { return w.ids.some(function (id) { return allow[id]; }); });
-        if (pool.length < 8) pool = all;
+        if (pool.length < 4) pool = all;
         return pool;
       };
+      /* Words whose letters are met, whatever their sound rules: for games that ask the meaning only. */
+      var loose = null;
+      ctx.loosePool = function () {
+        if (loose) return loose;
+        var all = words().filter(lettersMet);
+        if (cfg.signRules) all = all.filter(function (w) { return rulesOf(w).every(function (r) { return r === 'loan' || ruleMet(r); }); });
+        loose = all.filter(function (w) { return w.ids.every(function (id) { return allow[id]; }); });
+        if (loose.filter(function (w) { return w.sign; }).length < 4) loose = all;
+        return loose;
+      };
       ctx.strict = function () { ctx.pool(); return strict; };
-      ctx.word = function (test) {
-        var best = null, bs = 1e9, p = ctx.pool();
-        for (var round = 0; round < 3 && !best; round++) {
-          if (round === 2) p = words();
+      ctx.word = function (test, p) {
+        var best = null, bs = 1e9;
+        p = p || ctx.pool();
+        for (var round = 0; round < 2 && !best; round++) {
           for (var i = 0; i < p.length; i++) {
             var w = p[i];
             if ((ctx.usedW[w.b] && round === 0) || (test && !test(w))) continue;
             var cost = 0, gain = 0;
             for (var j = 0; j < w.ids.length; j++) {
-              var id = w.ids[j], f = ctx.focus.indexOf(id) !== -1;
-              if (f) gain++;
-              else if (status(id) === 'new') cost++;
+              if (ctx.focus.indexOf(w.ids[j]) !== -1) gain++;
+              if (fresh.indexOf(w.ids[j]) !== -1) gain++;
+              if (w.ids[j] === ctx.focusOne) gain += 2;
             }
             if (!strict) { var mine = w.ids.filter(function (x) { return allow[x]; }).length; gain += mine; }
-            var s = cost * 2.2 - Math.min(gain, 3) * 0.6 + rng() * 1.6 - (w.own ? 0.4 : 0) + (w.b.length > 8 ? 0.5 : 0);
+            var s = cost * 2.2 - Math.min(gain, ctx.focusOne ? 6 : 3) * 0.6 + rng() * 1.6 - (w.own ? 0.4 : 0) + (w.b.length > 8 ? 0.5 : 0);
             if (s < bs) { bs = s; best = w; }
           }
         }
@@ -542,16 +662,14 @@ window.ABC = (function () {
         return best;
       };
       ctx.bound = function (w) { return ctx.strict() && w.ids.every(function (id) { return allow[id]; }); };
+      /* Wrong words: of about the same length, so that none gives itself away. At least two of them. */
       ctx.wordsBut = function (w, n, test, value) {
-        var out = [], seen = {}, p = ctx.pool();
+        var out = [], seen = {}, p = ctx.pool().filter(function (x) { return x !== w && Math.abs(x.b.length - w.b.length) <= (w.b.length < 4 ? 1 : 2) && (!test || test(x)); });
         seen[value(w)] = 1;
-        var like = shuffle(p.filter(function (x) { return x !== w && (!test || test(x)); }), rng);
-        like.sort(function (a, b) { return Math.abs(a.b.length - w.b.length) - Math.abs(b.b.length - w.b.length); });
-        var near = shuffle(like.slice(0, 14), rng);
-        var add = function (x) { var v = value(x); if (out.length < n && !seen[v]) { seen[v] = 1; out.push(x); } };
-        near.forEach(add); like.forEach(add);
-        if (out.length < n) shuffle(words().filter(function (x) { return x !== w && (!test || test(x)); }), rng).forEach(add);
-        return out.length === n ? out : null;
+        var gap = function (x) { return Math.abs(x.b.length - w.b.length) - (x.b.charAt(0) === w.b.charAt(0) ? 0.6 : 0) + rng() * 0.8; };
+        if (ctx.easy) n = Math.min(n, 2);
+        p.map(function (x) { return [gap(x), x]; }).sort(function (a, b) { return a[0] - b[0]; }).forEach(function (q) { var v = value(q[1]); if (out.length < n && !seen[v]) { seen[v] = 1; out.push(q[1]); } });
+        return out.length >= 2 ? out : null;
       };
       ctx.canHear = function (text) { return ctx.hearing && soundOn() && !!text && cfg.has(text) && (navigator.onLine !== false || cfg.offline(text)); };
       return ctx;
@@ -575,10 +693,10 @@ window.ABC = (function () {
       if (!wrong) return null;
       var all = shuffle([L].concat(wrong), ctx.rng);
       if (ctx.rng() < 0.5) {
-        return base('sounds', L, { key: 's1' + L.id, ask: 'Which sound is it?', show: { k: 'letter', t: cfg.face(L, status(L.id), ctx.rng) },
+        return base('sounds', L, { key: 's1' + L.id, ask: 'Which sound is it?', show: { k: 'letter', t: cfg.face(L, status(L.id), ctx.rng, ruleMet, ctx.fresh.indexOf(L.id) !== -1) },
           options: all.map(soundOpt), answer: L.id, say: L.nm, words: true });
       }
-      var caps = !!L.up && status(L.id) !== 'new' && ctx.rng() < 0.3;
+      var caps = !!L.up && ctx.fresh.indexOf(L.id) === -1 && ctx.rng() < 0.3;
       return base('sounds', L, { key: 's2' + L.id, ask: 'Which letter is it?', show: { k: 'sound', t: L.snd, sub: hint(L) },
         options: all.map(function (l) { return letterOpt(l, ctx, caps); }), answer: L.id, say: L.nm, grid: true });
     };
@@ -598,20 +716,19 @@ window.ABC = (function () {
         options: shuffle([L].concat(wrong), ctx.rng).map(function (l) { return letterOpt(l, ctx, false); }), answer: L.id, say: L.nm, grid: true });
     }
     function hearSyll(ctx) {
-      var list = cfg.syll().filter(function (s) { return s.ids.every(function (id) { return ctx.allow[id]; }) && ctx.canHear(s.t); });
-      var f = list.filter(function (s) { return s.ids.some(function (id) { return ctx.focus.indexOf(id) !== -1; }) && s.ids.every(function (id) { return status(id) !== 'new' || ctx.focus.indexOf(id) !== -1; }); });
+      var list = cfg.syll().filter(function (s) { return lettersMet(s) && (s.rules || []).every(ruleMet) && s.ids.every(function (id) { return ctx.allow[id]; }) && ctx.canHear(s.t); });
+      var f = list.filter(function (s) { return s.ids.some(function (id) { return ctx.focus.indexOf(id) !== -1; }); });
       var S = pick(f, ctx.rng);
       if (!S) return null;
       // wrong ones share the consonant or the vowel, and must not sound the same
       var wrong = [], seen = {};
       seen[S.tr] = 1;
-      var unmet = function (x) { return x.ids.filter(function (id) { return status(id) === 'new' && ctx.focus.indexOf(id) === -1; }).length; };
-      var share = list.filter(function (x) { return x !== S && (x.c === S.c || x.v === S.v) && !unmet(x); });
-      shuffle(share, ctx.rng).concat(shuffle(list, ctx.rng).sort(function (a, b) { return unmet(a) - unmet(b); })).forEach(function (x) {
+      var share = list.filter(function (x) { return x !== S && (x.c === S.c || x.v === S.v); });
+      shuffle(share, ctx.rng).concat(shuffle(list, ctx.rng)).forEach(function (x) {
         if (wrong.length < 3 && !seen[x.tr] && cfg.syllClash(x, S) !== true && !wrong.some(function (y) { return cfg.syllClash(x, y) === true; })) { seen[x.tr] = 1; wrong.push(x); }
       });
-      if (wrong.length < 3) return null;
-      return base('listen', null, { ids: S.ids, key: 'h2' + S.t, ask: 'Listen, then pick what you hear', show: { k: 'hear', say: S.t, tr: S.tr },
+      if (wrong.length < 2) return null;
+      return base('listen', null, { rules: S.rules || [], ids: S.ids, key: 'h2' + S.t, ask: 'Listen, then pick what you hear', show: { k: 'hear', say: S.t, tr: S.tr },
         options: shuffle([S].concat(wrong), ctx.rng).map(function (x) { return { v: x.t, t: x.t, nat: true, big: true, sub2: x.tr }; }), answer: S.t, say: S.t, grid: true, strict: true });
     }
     function hearWord(ctx) {
@@ -620,7 +737,7 @@ window.ABC = (function () {
       var wrong = ctx.wordsBut(W, 3, function (x) { return x.b.length <= 10 && x.tr.toLowerCase() !== W.tr.toLowerCase(); }, function (x) { return x.tr.toLowerCase(); });
       if (!wrong) return null;
       return base('listen', null, { W: W, ids: W.ids, key: 'h3' + W.b, ask: 'Listen, then pick the word', show: { k: 'hear', say: W.w, tr: W.tr },
-        options: shuffle([W].concat(wrong), ctx.rng).map(function (x) { return { v: x.b, t: x.w, nat: true, word: true }; }), answer: W.b, say: W.w, strict: ctx.bound(W), blame: wordBlame(W) });
+        options: shuffle([W].concat(wrong), ctx.rng).map(function (x) { return { v: x.b, t: x.w, nat: true, word: true }; }), answer: W.b, say: W.w, strict: ctx.bound(W), rules: rulesOf(W), blame: wordBlame(W) });
     }
     /* A wrong word blames only the letters the right one has and the chosen one lacks, when there are few. */
     function wordBlame(W) {
@@ -638,7 +755,10 @@ window.ABC = (function () {
       if (r < 0.62) return lookWords(ctx) || lookPick(ctx);
       return lookPick(ctx) || lookSpot(ctx);
     };
-    function setsOf(id) { return cfg.sets.filter(function (s) { return s.indexOf(id) !== -1; }); }
+    /* Sets of look-alikes with this letter, cut down to letters met. */
+    function setsOf(id) {
+      return cfg.sets.map(function (s) { return s.filter(isMet); }).filter(function (s) { return s.length > 1 && s.indexOf(id) !== -1; });
+    }
     function lookPick(ctx) {
       var L = ctx.letter(function (l) { return setsOf(l.id).length > 0; });
       if (!L) return null;
@@ -646,6 +766,11 @@ window.ABC = (function () {
       var bad = cfg.clash[L.id] || [];
       var opts = set.filter(function (id) { return id === L.id || bad.indexOf(id) === -1; });
       if (opts.length < 2) return null;
+      // two letters that look alike, and a third to keep it from being heads or tails
+      if (opts.length === 2) (ctx.others(L, 3) || []).some(function (x) {
+        if (opts.indexOf(x.id) !== -1 || opts.some(function (y) { return (cfg.clash[y] || []).indexOf(x.id) !== -1; })) return false;
+        opts.push(x.id); return true;
+      });
       opts = [L.id].concat(shuffle(opts.filter(function (id) { return id !== L.id; }), ctx.rng).slice(0, 3));
       var hear = ctx.canHear(L.nm) && ctx.rng() < 0.4;
       var show = hear ? { k: 'hear', say: L.nm, tr: L.snd ? L.snd + (hint(L) ? ', ' + hint(L) : '') : L.name }
@@ -657,6 +782,7 @@ window.ABC = (function () {
       var L = ctx.letter(function (l) { return setsOf(l.id).length > 0; });
       if (!L) return null;
       var set = pick(setsOf(L.id), ctx.rng).filter(function (id) { return id !== L.id; });
+      if (set.length < 2) (ctx.others(L, 3) || []).forEach(function (x) { if (set.length < 3 && set.indexOf(x.id) === -1) set.push(x.id); });
       var want = 3 + Math.floor(ctx.rng() * 3), cells = [], i;
       for (i = 0; i < want; i++) cells.push(L.id);
       for (i = 0; cells.length < 12; i++) cells.push(set[i % set.length]);
@@ -664,12 +790,12 @@ window.ABC = (function () {
         cells: shuffle(cells, ctx.rng).map(function (id) { return { id: id, t: cfg.spotFace(BY[id], ctx.rng) }; }), say: L.nm });
     }
     function lookWords(ctx) {
-      var list = cfg.twins.filter(function (p) { return p.every(function (w) { return w.ids.every(function (id) { return ctx.allow[id]; }); }) && !ctx.usedW[p[0].b + '/']; });
+      var list = cfg.twins.filter(function (p) { return p.every(allowedWord) && !ctx.usedW[p[0].b + '/' + p[1].b]; });
       if (!list.length) return null;
-      var easy = list.filter(function (p) { return p.every(function (w) { return w.ids.every(function (id) { return status(id) !== 'new' || ctx.focus.indexOf(id) !== -1; }); }); });
+      var easy = list.filter(function (p) { return p.every(function (w) { return w.ids.every(function (id) { return ctx.allow[id]; }); }); });
       if (!easy.length && ctx.rng() < 0.7) return null;
       var P = pick(easy.length ? easy : list, ctx.rng);
-      ctx.usedW[P[0].b + '/'] = 1;
+      ctx.usedW[P[0].b + '/' + P[1].b] = 1;
       var W = pick(P, ctx.rng), O = P[0] === W ? P[1] : P[0];
       var diff = W.ids.filter(function (id) { return O.ids.indexOf(id) === -1; });
       if (!diff.length) diff = O.ids.filter(function (id) { return W.ids.indexOf(id) === -1; });
@@ -677,13 +803,15 @@ window.ABC = (function () {
       return base('look', null, { W: W, ids: diff, key: 'l3' + W.b, ask: hear ? 'Listen: which word is it?' : 'Which word is it?', twin: true,
         show: hear ? { k: 'hear', say: W.w, tr: W.tr, sub: W.en } : { k: 'sound', t: W.tr, sub: W.en, small: true },
         options: shuffle(P.slice(), ctx.rng).map(function (x) { return { v: x.b, t: x.w, nat: true, word: true, wide: true }; }), answer: W.b, say: W.w,
-        blame: function () { return diff; }, also: O, strict: true });
+        blame: function () { return diff; }, also: O, strict: easy.length > 0 });
     }
 
+    function met4(ctx) { return Math.max(ctx.ids.length, metIds().length); }
     /* A board of pairs. kinds come from cfg.pairKinds: { key, label, make(L) -> [a, b] } */
     MK.pairs = function (ctx, n) {
       n = n || 6;
-      var kinds = cfg.pairKinds.filter(function (k) { return !k.hear || ctx.hearing; });
+      var kinds = cfg.pairKinds.filter(function (k) { return (k.need || []).every(ruleMet) && (!k.any || k.any.some(ruleMet)); });
+      n = Math.min(n, Math.max(3, met4(ctx)));
       var kind = pick(kinds, ctx.rng), out = [], used = {}, guard = 0, text = {};
       function addPair(k, L) {
         if (!L || used[L.id] || (cfg.clash[L.id] || []).some(function (x) { return used[x]; })) return;
@@ -699,28 +827,29 @@ window.ABC = (function () {
       while (!kind.all && out.length < n && guard++ < 60) addPair(kind, ctx.letter(function (l) { return !used[l.id] && kind.ok(l); }));
       // a short list (five vowel pairs, a small choice of letters) is filled up with another kind of pair
       var fill = cfg.pairKinds[0];
-      shuffle(ctx.ids.concat(shuffle(IDS, ctx.rng)), ctx.rng).sort(function (a, b) { return (ctx.allow[b] ? 1 : 0) - (ctx.allow[a] ? 1 : 0); })
+      uniq(shuffle(ctx.ids, ctx.rng).concat(shuffle(metIds(), ctx.rng))).sort(function (a, b) { return (ctx.allow[b] ? 1 : 0) - (ctx.allow[a] ? 1 : 0); })
         .forEach(function (id) { if (out.length < n && fill.ok(BY[id])) addPair(fill, BY[id]); });
       if (out.length < Math.min(3, n)) return null;
       var cards = [];
       out.forEach(function (p, i) { cards.push({ p: i, c: p.a, s: 0 }); cards.push({ p: i, c: p.b, s: 1 }); });
-      return base('pairs', null, { kind: 'pairs', key: 'p' + kind.key + Math.floor(ctx.rng() * 1e6), ask: kind.label, pairs: out, cards: shuffle(cards, ctx.rng), ids: [] });
+      return base('pairs', null, { kind: 'pairs', key: 'p' + kind.key + Math.floor(ctx.rng() * 1e6), ask: kind.label, pairs: out, cards: shuffle(cards, ctx.rng), ids: [], rules: kind.need || [] });
     };
 
     MK.read = function (ctx) {
       var W = ctx.word(function (w) { return w.b.length >= 2 && w.b.length <= 11; });
       if (!W) return null;
-      var wrong = [], seen = {};
+      var wrong = [], seen = {}, want = ctx.easy ? 2 : 3;
       seen[W.tr.toLowerCase()] = 1;
-      function add(t) { var k = t.toLowerCase(); if (t && !seen[k] && wrong.length < 3) { seen[k] = 1; wrong.push(t); } }
-      shuffle(cfg.misread(W, ctx), ctx.rng).slice(0, 2).forEach(add);
+      function add(t) { var k = t.toLowerCase(); if (t && !seen[k] && wrong.length < want) { seen[k] = 1; wrong.push(t); } }
+      shuffle(cfg.misread(W, ctx), ctx.rng).slice(0, 3).forEach(add);
       (ctx.wordsBut(W, 3, null, function (x) { return x.tr.toLowerCase(); }) || []).forEach(function (x) { add(x.tr); });
-      if (wrong.length < 3) return null;
-      return base('read', null, { W: W, ids: W.ids, key: 'r' + W.b, ask: 'How is it said?', show: { k: 'word', t: W.w },
+      if (wrong.length < 2) shuffle(cfg.misread(W, ctx), ctx.rng).forEach(add);
+      if (wrong.length < 2) return null;
+      return base('read', null, { W: W, rules: rulesOf(W), ids: W.ids, key: 'r' + W.b, ask: 'How is it said?', show: { k: 'word', t: W.w },
         options: shuffle([W.tr].concat(wrong), ctx.rng).map(function (t) { return { v: t, t: t }; }), answer: W.tr, say: W.w, strict: ctx.bound(W), words: true, blame: function () { return []; } });
     };
     MK.signs = function (ctx) {
-      var W = ctx.word(function (w) { return w.sign; });
+      var W = ctx.word(function (w) { return w.sign; }, ctx.loosePool());
       if (!W) return null;
       var wrong = [], seen = {};
       seen[W.en] = 1;
@@ -729,7 +858,7 @@ window.ABC = (function () {
       all.forEach(function (x) { if (wrong.length < 3 && !seen[x.en]) { seen[x.en] = 1; wrong.push(x); } });
       if (wrong.length < 3) return null;
       return base('read', null, { W: W, signs: true, ids: W.ids, key: 'g' + W.b, ask: 'What is it?', show: { k: 'sign', t: cfg.signFace(W), cat: W.cat },
-        options: shuffle([W].concat(wrong), ctx.rng).map(function (x) { return { v: x.en, t: x.en }; }), answer: W.en, say: W.w, strict: ctx.bound(W), words: true, blame: function () { return []; } });
+        options: shuffle([W].concat(wrong.slice(0, ctx.easy ? 2 : 3)), ctx.rng).map(function (x) { return { v: x.en, t: x.en }; }), answer: W.en, say: W.w, strict: W.ids.every(function (id) { return ctx.allow[id]; }), words: true, blame: function () { return []; } });
     };
 
     function decoysFor(W, ctx, n) {
@@ -740,19 +869,21 @@ window.ABC = (function () {
       var ok = function (id) { return BY[id] && !inW[id] && cfg.tileOk(BY[id]); };
       var mine = ctx.ids.filter(ok);
       var order = shuffle(uniq(look).filter(function (id) { return ok(id) && ctx.allow[id]; }), ctx.rng).concat(shuffle(mine, ctx.rng));
-      if (ctx.ids.length < 4 || !ctx.strict()) order = order.concat(shuffle(IDS.filter(ok), ctx.rng));
+      if (ctx.ids.length < 4 || !ctx.strict()) order = order.concat(shuffle(metIds().filter(ok), ctx.rng));
       return uniq(order).slice(0, n).map(function (id) { return BY[id].ch; });
     }
     MK.spell = function (ctx) {
-      var W = ctx.word(function (w) { return w.b.length >= 2 && w.b.length <= 8 && !/\s/.test(w.b); });
+      var W = ctx.word(function (w) { return w.b.length >= 2 && w.b.length <= 8 && !/\s/.test(w.b) && !w.hand && rulesOf(w).indexOf('loan') === -1; });
       if (!W) return null;
       var units = cfg.units(W.b), dec = decoysFor(W, ctx, units.length <= 4 ? 2 : 3);
-      return base('spell', null, { kind: 'tiles', W: W, ids: W.ids, key: 'w' + W.b, ask: 'Build the word', show: { k: 'mean', t: W.en, sub: W.tr, say: ctx.canHear(W.w) ? W.w : null },
+      return base('spell', null, { kind: 'tiles', W: W, rules: rulesOf(W), ids: W.ids, key: 'w' + W.b, ask: 'Build the word', show: { k: 'mean', t: W.en, sub: W.tr, say: ctx.canHear(W.w) ? W.w : null },
         target: units, tiles: shuffle(units.map(function (u) { return u.t; }).concat(dec), ctx.rng), say: W.w, strict: ctx.bound(W) });
     };
     MK.order = function (ctx) {
       var n = 5, mine = ALPHA.filter(function (id) { return ctx.allow[id]; });
-      var src = mine.length >= n ? mine : ALPHA;
+      var src = mine.length >= n ? mine : ALPHA.filter(isMet);
+      if (src.length < 4) return null;
+      n = Math.min(n, src.length);
       var L = ctx.letter(function (l) { return src.indexOf(l.id) !== -1; });
       var at = L ? src.indexOf(L.id) : Math.floor(ctx.rng() * src.length);
       var got;
@@ -766,21 +897,20 @@ window.ABC = (function () {
       }
       if (got.length < 4) return null;
       return base('order', null, { kind: 'tiles', order: true, ids: got, key: 'o' + got.join(''), ask: 'Put them in alphabet order', show: null,
-        target: got.map(function (id) { return { t: BY[id].up || BY[id].ch, id: id }; }), tiles: shuffle(got.map(function (id) { return BY[id].up || BY[id].ch; }), ctx.rng), strict: mine.length >= n });
+        target: got.map(function (id) { return { t: BY[id].up || BY[id].ch, id: id }; }), tiles: shuffle(got.map(function (id) { return BY[id].up || BY[id].ch; }), ctx.rng), strict: mine.length >= 5 });
     };
     MK.keys = function (ctx) {
       var first = !ctx.state.keys || ctx.state.keys < 5;
       ctx.state.keys = (ctx.state.keys || 0) + 1;
-      if (first || ctx.rng() < 0.3) {
+      var W = first || ctx.rng() < 0.3 ? null : ctx.word(function (w) { return w.b.length >= 2 && w.b.length <= 7 && cfg.typable(w.b); });
+      if (!W) {
         var L = ctx.letter(function (l) { return cfg.keyOf(l.ch) != null; });
         if (!L) return null;
-        var st = status(L.id), hear = ctx.canHear(L.nm) && st !== 'new' && ctx.rng() < 0.4;
-        var show = hear ? { k: 'hear', say: L.nm, tr: L.snd || L.name } : st !== 'new' && L.snd && ctx.rng() < 0.5 ? { k: 'sound', t: L.snd, sub: hint(L) } : { k: 'letter', t: L.ch, sub: L.snd || L.name };
+        var old = ctx.fresh.indexOf(L.id) === -1, hear = ctx.canHear(L.nm) && old && ctx.rng() < 0.4;
+        var show = hear ? { k: 'hear', say: L.nm, tr: L.snd || L.name } : old && L.snd && ctx.rng() < 0.5 ? { k: 'sound', t: L.snd, sub: hint(L) } : { k: 'letter', t: L.ch, sub: L.snd || L.name };
         return base('keys', L, { kind: 'keys', key: 'k1' + L.id, ask: 'Find it on the keyboard', show: show, target: [{ t: L.ch, id: L.id }], say: L.nm, find: true });
       }
-      var W = ctx.word(function (w) { return w.b.length >= 2 && w.b.length <= 7 && cfg.typable(w.b); });
-      if (!W) return null;
-      return base('keys', null, { kind: 'keys', W: W, ids: W.ids, key: 'k2' + W.b, ask: 'Type the word', show: { k: 'word', t: W.w, sub: W.tr + ', ' + W.en }, target: cfg.units(W.b), say: W.w, strict: ctx.bound(W) });
+      return base('keys', null, { kind: 'keys', W: W, rules: rulesOf(W), ids: W.ids, key: 'k2' + W.b, ask: 'Type the word', show: { k: 'word', t: W.w, sub: W.tr + ', ' + W.en }, target: cfg.units(W.b), say: W.w, strict: ctx.bound(W) });
     };
     MK.write = function (ctx) {
       var id = ctx.state.memoryOf, L;
@@ -803,35 +933,100 @@ window.ABC = (function () {
 
     /* The next question of a round: the game's own, or for the mix a game at random. */
     var MIXW = { sounds: 3, listen: 2, pairs: 1.2, look: 2, read: 2, signs: 2, spell: 2, keys: 1, write: 1.4, order: 0.7 };
+    var LEARNW = { sounds: 3, listen: 2.4, look: 2, pairs: 1.1, signs: 1.2, read: 1.4, spell: 0.8, join: 1 };
+    /* Letters shown on this round's cards and not asked yet: they come first, in the games that ask one letter. */
+    var DUEW = { sounds: 3, listen: 2, look: 2 };
+    function due(ctx) {
+      var a = ctx.state.asked || {}, d = ctx.fresh.filter(function (id) { return !a[id]; });
+      if (!d.length) return null;
+      return d.some(function (id) { return BY[id].snd; }) ? DUEW : { listen: 2, look: 2 };      // ь has no sound to ask
+    }
+    function pickGame(ctx, weights, all, again) {
+      var list = cfg.games.filter(function (x) { return (all || weights[x.key]) && (again || x.key !== ctx.state.lastGame) && !(x.hear && !ctx.hearing) && !(x.draws && ctx.noDraw); });
+      if (ctx.focusOne) list = list.filter(function (x) { return x.letters !== false; });
+      var sum = 0, at, i;
+      list.forEach(function (x) { sum += (all && x.weight) || weights[x.key] || 1; });
+      at = ctx.rng() * sum;
+      for (i = 0; i < list.length; i++) { at -= (all && list[i].weight) || weights[list[i].key] || 1; if (at <= 0) return list[i]; }
+      return list[list.length - 1];
+    }
     function deal(ctx, gameKey, used) {
+      if (!ctx.ids.length) return null;
       for (var tries = 0; tries < 40; tries++) {
         var g;
-        if (gameKey === 'mix') {
+        if (gameKey === 'learn') {
+          // the new sound rule two times in three, the letters between
+          if (ctx.rules.length && cfg.ruleItem && (ctx.state.lastRule || 0) < (ctx.fresh.length ? 1 : 2) && tries < 20) {
+            var ri = cfg.ruleItem(ctx.rules[(ctx.state.ruleN = (ctx.state.ruleN || 0) + 1) % ctx.rules.length], ctx);
+            if (ri && !(used && used[ri.key] && tries < 12)) {
+              if (used) used[ri.key] = 1;
+              ri.gameKey = 'rules';
+              ctx.state.lastRule = (ctx.state.lastRule || 0) + 1;
+              return ri;
+            }
+            continue;
+          }
+          g = pickGame(ctx, (tries < 24 && due(ctx)) || LEARNW, false, tries > 8);
+          if (ctx.rules.length && tries < 20 && g && g.key === 'pairs') continue;
+        } else if (gameKey === 'mix') {
           if (ctx.state.memoryOf) g = gameOf('write');
           else {
-            var list = cfg.games.filter(function (x) { return x.key !== ctx.state.lastGame && !(x.hear && !ctx.hearing) && !(x.draws && ctx.noDraw); });
-            if (ctx.focusOne) list = list.filter(function (x) { return x.letters !== false; });
-            var sum = 0, at;
-            list.forEach(function (x) { sum += x.weight || MIXW[x.key] || 1; });
-            at = ctx.rng() * sum;
-            g = list[list.length - 1];
-            for (var i = 0; i < list.length; i++) { at -= list[i].weight || MIXW[list[i].key] || 1; if (at <= 0) { g = list[i]; break; } }
+            g = tries < 24 && due(ctx) ? pickGame(ctx, due(ctx), false, tries > 8) : pickGame(ctx, MIXW, true, tries > 20);
           }
         } else g = gameOf(gameKey);
-        if (!g) return null;
-        var it = g.key === 'pairs' ? g.make(ctx, gameKey === 'mix' ? 3 : 6) : g.make(ctx);
+        if (!g) { if (gameKey === 'learn' || gameKey === 'mix') continue; return null; }
+        var it = g.key === 'pairs' ? g.make(ctx, gameKey === 'mix' || gameKey === 'learn' ? 3 : Math.max(2, Math.min(6, ctx.boardMax || 6))) : g.make(ctx);
         if (!it) continue;
         if (used && used[it.key] && tries < 25) continue;
         if (used) used[it.key] = 1;
         it.gameKey = g.key;
         ctx.state.lastGame = g.key;
+        ctx.state.lastRule = 0;
+        ctx.state.asked = ctx.state.asked || {};
+        if (it.L || !it.W) it.ids.forEach(function (id) { ctx.state.asked[id] = 1; });
         return it;
       }
       return null;
     }
 
+    /* Whether the letters met are enough for a game: it can make several different questions. */
+    function canPlay(g) {
+      if (!metIds().length) return false;
+      if (g.key === 'pairs' || g.key === 'sounds' || g.key === 'write') return true;
+      var c = makeCtx({ game: g.key, hearing: soundOn() }), used = {}, n = 0, got = {}, need = g.key === 'order' ? 1 : g.key === 'look' ? 3 : 4;
+      for (var i = 0; i < 8 && n < need; i++) { var it = deal(c, g.key, used); if (!it) { if (!i) return false; continue; } if (!got[it.key]) { got[it.key] = 1; n++; } }
+      return n >= need;
+    }
+    function playable(g) {
+      var key = [g.key, metIds().join(), Object.keys(RULES).filter(ruleMet).join(), selIds().join(), soundOn()].join('|');
+      if (playCache[key] === undefined) playCache[key] = canPlay(g);
+      return playCache[key];
+    }
+    var playCache = {};
+
     /* Whether the dots are counted (Arabic; not where a letter carries another small piece, as ك does). */
     function dotsOf(L) { return !!cfg.dots && (!cfg.noDots || cfg.noDots.indexOf(L.id) === -1); }
+    function calm() { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
+    /* The strokes of a printed letter, in order: cfg.strokes gives them by eye, on a box of 1 by 1
+     * round the letter's ink; here they are laid on the letter's own middle line. */
+    function strokePaths(L, face) {
+      var raw = cfg.strokes ? cfg.strokes(L, face) : null;
+      if (!raw) return [];
+      var sh = glyphShape(face.ch, face.font), b = sh.box, sk = sh.skel;
+      function snap(p, far) {
+        var best = null, bd = far * far;
+        for (var i = 0; i < sk.length; i++) { var x = sk[i] % G, y = (sk[i] - x) / G, d = (x - p[0]) * (x - p[0]) + (y - p[1]) * (y - p[1]); if (d < bd) { bd = d; best = [x, y]; } }
+        return best || p;
+      }
+      return raw.map(function (s) {
+        var pts = s.map(function (p) { return [b.x + p[0] * b.w, b.y + p[1] * b.h]; });
+        if (pts.length === 1) return [snap(pts[0], 16)];
+        var out = [];
+        resample([pts])[0].forEach(function (p) { out.push(snap(p, 8)); });
+        // an even hand: each point the mean of its neighbours
+        return out.map(function (p, i) { var n = 0, sx = 0, sy = 0; for (var j = Math.max(0, i - 2); j <= Math.min(out.length - 1, i + 2); j++) { sx += out[j][0]; sy += out[j][1]; n++; } return [sx / n, sy / n]; });
+      });
+    }
     /* A drawing from memory that fits another letter clearly better than the one asked for. */
     function looksLike(L, face, ink, m) {
       var best = null;
@@ -867,14 +1062,18 @@ window.ABC = (function () {
      * ======================================================================== */
     function round(o) {
       var h = host(), gkey = o.game, md = o.mode || mode();
-      var game = gkey === 'mix' ? { key: 'mix', en: 'Mix', native: cfg.mix.native, hue: cfg.hue } : gameOf(gkey);
-      var wordy = !!game.wordy;
-      var ctx = makeCtx({ ids: o.ids, focus: o.focus, game: gkey === 'signs' ? 'read' : gkey, wordy: wordy, mode: md, hearing: soundOn() });
+      var game = gkey === 'mix' ? { key: 'mix', en: 'Mix', native: cfg.mix.native, hue: cfg.hue } : gkey === 'learn' ? { key: 'learn', en: 'Learn', hue: cfg.hue } : gameOf(gkey);
+      var ctx = null, st = gkey === 'learn' && o.step != null ? STEPS[o.step] : null, back = o.resume || null;
+      if (gkey === 'learn') md = 't';
+      if (!o.again && gkey !== 'learn' && !o.focus && !metIds().length) { learn(); return; }
+      // what is new in this round, shown on cards before it is asked
+      var cardL = back ? [] : o.again ? o.again : st ? (st.l || []).filter(function (id) { return !isMet(id); }) : gkey === 'learn' ? [] : newFor(o);
+      var cardR = back ? [] : st ? (st.r || []).filter(function (r) { return !ruleMet(r); }) : [];
       var isPairs = gkey === 'pairs', total = isPairs ? 12 : ROUND;
       var timed = md === 'c';
       cfg.nav.round();
 
-      var ended = false, seen = 0, good = 0, near = 0, score = 0, combo = 0, missed = [], knew = [], used = {};
+      var ended = false, seen = 0, good = 0, near = 0, score = 0, combo = 0, missed = [], knew = [], used = {}, res0 = [], touched = {}, playing = false;
       var endAt = null, pausedAt = 0, holds = {}, raf = null, cur = null, resolved = true, onGo = null, keyFn = null, cleanup = null;
       var lastClockText = '';
 
@@ -883,13 +1082,16 @@ window.ABC = (function () {
       shell.style.setProperty('--g', game.hue);
       shell.style.setProperty('--game', game.hue);
       var top = el('div', 'g-top');
+      top.appendChild(button('arc-back abc-rback', '←', leave, 'Leave the round'));
       top.appendChild(el('span', 'g-name', o.title || game.en));
       var comboPill = el('span', 'g-combo'); comboPill.hidden = true;
       top.appendChild(comboPill);
       top.appendChild(el('span', 'g-spacer'));
       var info = el('span', 'abc-info');
       top.appendChild(info);
-      var exit = button('g-exit', '✕', function () { stop(); o.onExit ? o.onExit() : hub(); }, 'Leave the round');
+      // the phone's back button presses this one
+      var exit = button('g-exit abc-hiddenexit', '✕', leave, 'Leave the round');
+      exit.tabIndex = -1;
       top.appendChild(exit);
       shell.appendChild(top);
       var bar = el('div', timed ? 'g-clock' : 'abc-dots'), fill = null, dots = [];
@@ -898,6 +1100,8 @@ window.ABC = (function () {
       shell.appendChild(bar);
       var stage = el('div', 'abc-stage');
       shell.appendChild(stage);
+      var toast = el('div', 'abc-toast'); toast.hidden = true;
+      shell.appendChild(toast);
       var fb = el('div', 'abc-fb'); fb.hidden = true;
       shell.appendChild(fb);
       h.appendChild(shell);
@@ -955,6 +1159,17 @@ window.ABC = (function () {
         if (keyFn && !resolved && !holds.vis) keyFn(e);
       }
       document.addEventListener('keydown', onKey);
+      /* Leaving asks nothing. What was answered is kept, and the rest can be finished later. */
+      function leave() {
+        var mine = playing && !ended && seen > 0 && !enough();
+        if (mine) {
+          load().half = { o: { game: gkey, ids: o.ids, focus: o.focus, step: o.step, title: o.title, mode: md, again: o.again, noBest: o.noBest }, res: res0, good: good, near: near, score: score, left: timed ? left() : null,
+            fresh: ctx ? ctx.fresh : [], total: total, missed: missed, name: o.title || game.en };
+          save();
+        }
+        stop();
+        if (o.onExit && !mine) o.onExit(); else hub();
+      }
       function stop() {
         ended = true;
         if (raf) cancelAnimationFrame(raf);
@@ -967,8 +1182,9 @@ window.ABC = (function () {
       // ---- counting
       function mark(res) {                                 // res: 'good' | 'near' | 'wrong'
         seen++;
+        res0.push(res);
         if (res === 'good') { good++; combo++; score += 100 + Math.min(combo, 10) * 10; }
-        else if (res === 'near') { near++; combo = 0; score += 50; }
+        else if (res === 'near') { near++; combo = 0; if (!isPairs) score += 50; }
         else combo = 0;
         if (dots[seen - 1]) dots[seen - 1].className = 'abc-dot ' + res;
         comboPill.hidden = combo < 3;
@@ -977,8 +1193,28 @@ window.ABC = (function () {
       }
       function tally(res, rightIds, wrongIds, kind, noCredit) {
         if (wrongIds && wrongIds.length) { miss(wrongIds); wrongIds.forEach(function (id) { if (missed.indexOf(id) === -1) missed.push(id); }); }
-        if (rightIds && rightIds.length && !noCredit) credit(rightIds, kind).forEach(function (id) { if (knew.indexOf(id) === -1) knew.push(id); });
+        if (rightIds && rightIds.length && !noCredit) {
+          rightIds.forEach(function (id) { touched[id] = 1; });
+          celebrate(credit(rightIds, kind));
+        }
         knew = knew.filter(function (id) { return status(id) === 'known'; });
+      }
+      /* A letter becomes known: said at once, in one line. */
+      function celebrate(now) {
+        now.forEach(function (id) { if (knew.indexOf(id) === -1) knew.push(id); });
+        if (!now.length) return;
+        clear(toast);
+        now.slice(0, 5).forEach(function (id) { toast.appendChild(nat(BY[id].ch)); });
+        toast.appendChild(document.createTextNode(now.length === 1 ? ' is known' : ' are known'));
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2200);
+      }
+      /* How the path goes: one answer to one question. */
+      function count(kind, ok) {
+        logAnswer(kind, ok);
+        var r = cur && cur.rule, R0 = load().R;
+        if (r) { if (!R0[r]) R0[r] = { r: 0, w: 0 }; if (ok) { R0[r].r = (R0[r].r || 0) + 1; R0[r].g = (R0[r].g || 0) + 1; } else { R0[r].r = 0; R0[r].w = (R0[r].w || 0) + 1; } }
+        save();
       }
       function enough() { return !timed && seen >= total; }
 
@@ -988,6 +1224,7 @@ window.ABC = (function () {
         resolved = true;
         more = more || {};
         mark(res);
+        if (cur.kind !== 'pairs' && !cur.noCredit && !(cur.kind === 'write' && res === 'near')) count(cur.gameKey, res === 'good');
         if (cur.kind !== 'pairs') tally(res, res === 'wrong' ? [] : right, wrong, cur.game, cur.noCredit);
         shell.dataset.state = res;
         if (cur.say && (res !== 'wrong' || !more.quiet) && cur.kind !== 'write') say(cur.say);
@@ -998,6 +1235,7 @@ window.ABC = (function () {
           later(next, wait, !!(W || cur.note));
           return;
         }
+        if (cur.kind === 'pairs') { later(next, 420); return; }
         reveal(res, more, cur.W, more.hold ? null : more, false);
       }
       var pend = null;
@@ -1016,7 +1254,8 @@ window.ABC = (function () {
         var box = el('div', 'abc-fb-in');
         if (W) {
           var wl = el('div', 'abc-fb-word');
-          wl.appendChild(nat(W.w, 'abc-fb-w'));
+          // a sign read before the stress mark was shown stays without it
+          wl.appendChild(nat(cur.signs && !cfg.signRules && !allowedWord(W) ? cfg.bare(W.w) : W.w, 'abc-fb-w'));
           var m = el('span', 'abc-fb-m');
           m.appendChild(el('b', null, W.tr));
           m.appendChild(el('span', null, W.en));
@@ -1076,8 +1315,11 @@ window.ABC = (function () {
         if (enough()) { finish(); return; }
         fb.hidden = true; fb.onclick = null; onGo = null; keyFn = null;
         shell.dataset.state = 'play';
+        ctx.boardMax = isPairs && !timed ? total - seen : 6;
         cur = deal(ctx, gkey, used);
+        if (!cur && !seen) { stop(); needMore(game); return; }
         if (!cur) { finish(); return; }
+        toTop();
         resolved = false;
         api.cur = cur;
         clear(stage);
@@ -1092,7 +1334,7 @@ window.ABC = (function () {
         var s = it.show;
         if (!s) return null;
         var box = el('div', 'abc-show k-' + s.k);
-        if (s.k === 'letter') { box.appendChild(nat(s.t, 'abc-hero')); if (s.sub) box.appendChild(el('span', 'abc-sub', s.sub)); }
+        if (s.k === 'letter') { box.appendChild(nat(s.t, 'abc-hero' + (s.cls ? ' ' + s.cls : ''))); if (s.sub) box.appendChild(el('span', 'abc-sub', s.sub)); }
         else if (s.k === 'mini') { box.appendChild(nat(s.t, 'abc-mini')); box.appendChild(el('span', 'abc-sub', s.sub)); }
         else if (s.k === 'sound') { box.appendChild(el('b', 'abc-snd' + (s.small ? ' small' : ''), s.t)); if (s.sub) box.appendChild(el('span', 'abc-sub', s.sub)); }
         else if (s.k === 'word') { box.appendChild(nat(s.t, 'abc-word' + (s.t.replace(/[̀-ًͯ-ْ]/g, '').length > 9 ? ' long' : ''))); if (s.sub) box.appendChild(el('span', 'abc-sub', s.sub)); }
@@ -1273,7 +1515,7 @@ window.ABC = (function () {
         if (cfg.rtl && it.target.length > 1) { joined = nat('', 'abc-joined'); line.appendChild(joined); }
         else it.target.forEach(function () { line.appendChild(el('span', 'abc-slot')); });
         if (it.target.length > 1) stage.appendChild(line);
-        var kb = el('div', 'abc-kb'), byCh = {};
+        var kb = el('div', 'abc-kb'), byCh = {}, kn = null;
         kb.setAttribute('dir', 'ltr');
         cfg.keyboard.forEach(function (row, ri) {
           var r = el('div', 'abc-kr r' + ri);
@@ -1284,7 +1526,7 @@ window.ABC = (function () {
             byCh[ch] = k;
             r.appendChild(k);
           });
-          if (ri === 0 && row.length === 1 && cfg.keyNote) r.appendChild(cfg.rich(el('span', 'abc-keynote'), cfg.keyNote));
+          if (ri === 0 && row.length === 1 && cfg.keyNote) { kn = cfg.rich(el('span', 'abc-keynote'), cfg.keyNote); kn.hidden = true; r.appendChild(kn); }
           kb.appendChild(r);
         });
         stage.appendChild(kb);
@@ -1325,6 +1567,8 @@ window.ABC = (function () {
           var ch = cfg.keyChar(e);
           if (!ch) return;
           e.preventDefault();
+          // the hint about holding a key is for a phone's own keyboard, once one is in use
+          if (kn && window.matchMedia && window.matchMedia('(pointer: coarse)').matches) kn.hidden = false;
           press(ch, byCh[ch] || byCh[cfg.keyOf(ch)]);
         };
       };
@@ -1380,9 +1624,10 @@ window.ABC = (function () {
             say(p.say);
             if (!mini) {
               mark(slipped[c.p] ? 'near' : 'good');
+              count('pairs', !slipped[c.p]);
               tally('good', slipped[c.p] ? [] : p.ids, [], 'pairs');
               if (timed === false) { clear(info); info.appendChild(el('span', 'abc-pos', Math.min(seen + 1, total) + ' of ' + total)); }
-            } else { sfx('near'); tally('good', slipped[c.p] ? [] : p.ids, [], 'pairs'); }
+            } else { sfx('near'); count('pairs', !slipped[c.p]); tally('good', slipped[c.p] ? [] : p.ids, [], 'pairs'); }
             if (gone === it.pairs.length) {
               if (mini) resolve(slips === 0 ? 'good' : slips === 1 ? 'near' : 'wrong', [], [], { hold: false, done: true });
               else { resolved = true; setTimeout(function () { if (!ended) next(); }, 520); }
@@ -1390,7 +1635,7 @@ window.ABC = (function () {
             return;
           }
           slips++;
-          slipped[a.c.p] = slipped[c.p] = 1;
+          slipped[a.c.p] = 1;                                  // the pair that was being looked for
           tally('wrong', [], it.pairs[a.c.p].ids, 'pairs');
           sfx('wrong');
           combo = 0; comboPill.hidden = true;
@@ -1406,15 +1651,15 @@ window.ABC = (function () {
         var face = it.face, pad = el('div', 'abc-pad'), cv = document.createElement('canvas'), tools = el('div', 'abc-tools');
         cv.className = 'abc-canvas';
         pad.appendChild(cv);
-        stage.appendChild(pad);
         if (it.hint) stage.appendChild(el('p', 'abc-hint', it.hint));
+        stage.appendChild(pad);
         stage.appendChild(tools);
         var strokes = [], curS = null, size = 0, x = cv.getContext && cv.getContext('2d'), overlay = false, dpr = Math.min(2, window.devicePixelRatio || 1);
         if (!x) { ctx.noDraw = true; resolved = true; seen = seen; next(); return; }
         var css = window.getComputedStyle ? getComputedStyle(shell) : null;
         function color(n, d) { var v = css && css.getPropertyValue(n); return v && v.trim() ? v.trim() : d; }
         function fit() {
-          size = Math.round(Math.min(pad.clientWidth || 300, 340));
+          size = Math.round(Math.max(200, Math.min(pad.clientWidth || 300, 340, (window.innerHeight || 800) - 330)));
           cv.width = cv.height = size * dpr;
           cv.style.width = cv.style.height = size + 'px';
           x.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -1426,7 +1671,12 @@ window.ABC = (function () {
           // a writing line and a centre line, faint
           x.strokeStyle = color('--border', '#ccc'); x.lineWidth = 1; x.setLineDash([4, 5]);
           x.beginPath(); x.moveTo(size / 2, 8); x.lineTo(size / 2, size - 8); x.moveTo(8, size / 2); x.lineTo(size - 8, size / 2); x.stroke(); x.setLineDash([]);
-          if (!it.free || overlay) { x.globalAlpha = overlay ? 0.42 : 0.2; paintGlyph(x, face.ch, face.font, size, overlay ? color('--good', '#1a8') : color('--text', '#333')); x.globalAlpha = 1; }
+          if (!it.free || overlay) {
+            x.globalAlpha = overlay ? 0.42 : 0.3; paintGlyph(x, face.ch, face.font, size, overlay ? color('--good', '#1a8') : color('--text', '#333'));
+            // a thin outline, so that the faint letter is easy to see on any ground
+            if (!overlay && x.strokeText) { var lg = layGlyph(x, face.ch, face.font, size); x.font = lg.font; x.globalAlpha = 0.75; x.lineWidth = 1.2; x.strokeStyle = color('--text', '#333'); x.strokeText(face.ch, lg.x, lg.y); }
+            x.globalAlpha = 1;
+          }
           x.strokeStyle = color('--pen', color('--accent', '#1f45b5')); x.fillStyle = x.strokeStyle; x.lineWidth = Math.max(7, size * 0.032); x.lineCap = x.lineJoin = 'round';
           if (overlay) x.globalAlpha = 0.85;
           strokes.forEach(function (s) {
@@ -1436,10 +1686,59 @@ window.ABC = (function () {
             x.stroke();
           });
           x.globalAlpha = 1;
+          if (!overlay && !it.free && !resolved) drawOrder();
         }
+        /* Where each stroke starts, numbered, and a slow drawn one on top. */
+        var paths = null, demoT = -1, demoRaf = null;
+        function order() {
+          if (paths) return paths;
+          try { paths = strokePaths(it.L, face); } catch (e) { paths = []; }
+          return paths;
+        }
+        function drawOrder() {
+          var P = order(), k = size / G, r = Math.max(8, size * 0.032);
+          if (demoT >= 0) {
+            var left = demoT;
+            x.lineWidth = Math.max(8, size * 0.04); x.strokeStyle = x.fillStyle = color('--good', '#1a8');
+            P.forEach(function (p) {
+              if (left <= 0) return;
+              if (p.length < 2) { x.beginPath(); x.arc(p[0][0] * k, p[0][1] * k, x.lineWidth * 0.7, 0, 7); x.fill(); left -= 12; return; }
+              x.beginPath(); x.moveTo(p[0][0] * k, p[0][1] * k);
+              for (var i = 1; i < p.length && left > 0; i++) { left -= Math.sqrt((p[i][0] - p[i - 1][0]) * (p[i][0] - p[i - 1][0]) + (p[i][1] - p[i - 1][1]) * (p[i][1] - p[i - 1][1])); x.lineTo(p[i][0] * k, p[i][1] * k); }
+              x.stroke();
+              left -= 14;                                       // a breath between strokes
+            });
+          }
+          var put = [];
+          P.forEach(function (p, i) {
+            // two strokes may start at one point: the later number moves a little along its own stroke
+            var at0 = p[0];
+            for (var q = 0; q < p.length; q++) { at0 = p[q]; if (put.every(function (o) { return Math.abs(o[0] - at0[0]) + Math.abs(o[1] - at0[1]) > r * 2.3 / k; })) break; }
+            put.push(at0);
+            x.beginPath(); x.arc(at0[0] * k, at0[1] * k, r, 0, 7);
+            x.fillStyle = color('--accent', '#1f45b5'); x.fill();
+            x.fillStyle = color('--ink', '#fff'); x.font = '700 ' + Math.round(r * 1.3) + 'px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+            x.fillText(String(i + 1), at0[0] * k, at0[1] * k + 0.5);
+          });
+        }
+        function demo() {
+          stopDemo();
+          var P = order(), long = 0, t0 = null;
+          if (!P.length) return;
+          P.forEach(function (p) { long += 14; for (var i = 1; i < p.length; i++) long += Math.sqrt((p[i][0] - p[i - 1][0]) * (p[i][0] - p[i - 1][0]) + (p[i][1] - p[i - 1][1]) * (p[i][1] - p[i - 1][1])); });
+          demoRaf = requestAnimationFrame(function step(t) {
+            if (ended || resolved || cur !== it) { demoT = -1; return; }
+            if (t0 === null) t0 = t;
+            demoT = (t - t0) / 1000 * 70 + 0.01;
+            if (demoT > long + 40) { demoT = -1; demoRaf = null; draw(); return; }
+            draw();
+            demoRaf = requestAnimationFrame(step);
+          });
+        }
+        function stopDemo() { if (demoRaf) cancelAnimationFrame(demoRaf); demoRaf = null; demoT = -1; }
         function at(e) { var r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * size / r.width, (e.clientY - r.top) * size / r.height]; }
         function scaled() { return strokes.map(function (s) { return s.map(function (p) { return [p[0] * G / size, p[1] * G / size]; }); }); }
-        function down(e) { if (resolved || curS) return; e.preventDefault(); try { cv.setPointerCapture(e.pointerId); } catch (er) {} curS = [at(e)]; curS.id = e.pointerId; strokes.push(curS); draw(); paintTools(); }
+        function down(e) { if (resolved || curS) return; e.preventDefault(); stopDemo(); try { cv.setPointerCapture(e.pointerId); } catch (er) {} curS = [at(e)]; curS.id = e.pointerId; strokes.push(curS); draw(); paintTools(); }
         function move(e) { if (!curS || resolved || e.pointerId !== curS.id) return; e.preventDefault(); var p = at(e), q = curS[curS.length - 1]; if (Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) > 1.5) { curS.push(p); draw(); } }
         function up() {
           if (!curS) return;
@@ -1455,14 +1754,15 @@ window.ABC = (function () {
         cv.addEventListener('pointercancel', up);
         function onSize() { if (!resolved && !strokes.length) fit(); }
         window.addEventListener('resize', onSize);
-        cleanup = function () { window.removeEventListener('resize', onSize); };
+        cleanup = function () { stopDemo(); window.removeEventListener('resize', onSize); };
         var bUndo = button('abc-tool', 'Undo', function () { if (!resolved) { strokes.pop(); draw(); paintTools(); } });
         var bClear = button('abc-tool', 'Clear', function () { if (!resolved) { strokes = []; draw(); paintTools(); } });
-        var bShow = button('abc-tool', 'Show me', function () { if (!resolved && it.free) { it.free = false; it.peeked = true; bShow.disabled = true; draw(); } });
+        var bShow = button('abc-tool', 'Show me', function () { if (!resolved && it.free) { it.free = false; it.peeked = true; bShow.disabled = true; draw(); demo(); } });
         var bDone = button('abc-tool main', 'Done', finishDraw);
+        var bWatch = button('abc-tool', 'Watch', function () { if (!resolved && !it.free) { strokes = []; paintTools(); demo(); } });
         function paintTools() { bUndo.disabled = bClear.disabled = bDone.disabled = !strokes.length; }
         tools.appendChild(bUndo); tools.appendChild(bClear);
-        if (it.free) tools.appendChild(bShow);
+        if (it.free) tools.appendChild(bShow); else if (order().length) tools.appendChild(bWatch);
         tools.appendChild(bDone);
         paintTools();
         keyFn = function (e) { if (e.key === 'Enter' && strokes.length) { e.preventDefault(); finishDraw(); } else if (e.key === 'Backspace' || e.key === 'z') { e.preventDefault(); bUndo.click(); } };
@@ -1477,7 +1777,9 @@ window.ABC = (function () {
             like = looksLike(it.L, face, ink, m);
             if (like) note = 'This looks more like ' + like.L.ch + '. The letter is shown over yours.';
           }
+          stopDemo();
           overlay = true; draw();
+          tools.hidden = true;
           bUndo.disabled = bClear.disabled = bDone.disabled = bShow.disabled = true;
           var res = m.ok && !like ? (it.peeked ? 'near' : 'good') : (m.cover > 0.5 && m.out < 0.5) || like ? 'near' : 'wrong';
           pad.classList.add(res);
@@ -1494,20 +1796,21 @@ window.ABC = (function () {
             if (ended) return;
             seen--; if (res === 'near') near--; if (dots[seen]) dots[seen].className = 'abc-dot good';
             if (res === 'near') score -= 50;
+            res0.pop();
             missed = missed.filter(function (id) { return it.ids.indexOf(id) === -1; });
             mark('good');
             restore();
-            if (!it.noCredit) credit(it.ids, 'write').forEach(function (id) { if (knew.indexOf(id) === -1) knew.push(id); });
+            if (!it.noCredit) { count('write', true); celebrate(credit(it.ids, 'write')); }
             onGo = null; release('fb'); next();
           });
           var again = button('abc-mine', 'Try again', function () {
             if (ended) return;
-            seen--; if (res === 'near') { near--; score -= 50; }
+            seen--; res0.pop(); if (res === 'near') { near--; score -= 50; }
             if (dots[seen]) dots[seen].className = 'abc-dot';
             missed = missed.filter(function (id) { return it.ids.indexOf(id) === -1; });
             restore();
             onGo = null; release('fb'); fb.hidden = true; shell.dataset.state = 'play';
-            resolved = false; overlay = false; strokes = []; pad.className = 'abc-pad';
+            resolved = false; overlay = false; strokes = []; pad.className = 'abc-pad'; tools.hidden = false;
             bShow.disabled = !it.free; draw(); paintTools();
           });
           // a drawing marked "nearly" is not a miss; a wrong one is, unless the learner counts it
@@ -1517,7 +1820,7 @@ window.ABC = (function () {
         }
         // the web font must be there before the letter is measured
         var ready = document.fonts && document.fonts.load ? document.fonts.load('40px ' + face.font, face.ch) : null;
-        if (ready && ready.then) ready.then(function () { if (!ended && cur === it) { fit(); warmShapes(face.up); } }, function () { fit(); });
+        if (ready && ready.then) ready.then(function () { if (!ended && cur === it) { paths = null; fit(); warmShapes(face.up); if (!it.free && !timed && !calm()) demo(); } }, function () { fit(); });
         fit();
       };
       function showTopWrite(it) {
@@ -1557,40 +1860,51 @@ window.ABC = (function () {
         over.style.setProperty('--g', game.hue);
         over.appendChild(el('div', 'g-over-eyebrow', o.title || game.en));
         if (timed) over.appendChild(el('div', 'g-over-score', num(score)));
-        else over.appendChild(el('div', 'g-over-score', good + ' of ' + total));
-        var line = timed ? good + ' right' + (near ? ', ' + near + ' nearly' : '') : near ? near + ' more nearly right' : good === total ? 'All of them' : '';
-        if (timed && pb && prev) line += '. A new best';
-        else if (timed && prev && !pb) line += '. Best ' + num(prev);
+        else over.appendChild(el('div', 'g-over-score', good + ' of ' + Math.max(total, seen)));
+        var slipsT = near === 1 ? '1 took more than one try' : near + ' took more than one try';
+        var line = timed ? good + ' right' + (near ? ', ' + (isPairs ? slipsT : near + ' nearly') : '') : near ? (isPairs ? slipsT : near === 1 ? '1 nearly right' : near + ' nearly right') : good === total ? 'All of them' : '';
         if (line) over.appendChild(el('div', 'g-over-verdict' + (pb && prev ? ' pb' : ''), line));
         if (opened === 'opened') {
           var ob = el('div', 'abc-open');
           ob.appendChild(el('b', null, 'You know every letter'));
-          ob.appendChild(el('p', null, 'The main games are open, just as if you had passed the letters test.'));
-          ob.appendChild(button('arc-btn on', 'Open the games', function () { cfg.nav.games(); }));
+          ob.appendChild(el('p', null, 'The word and grammar games are open, just as if you had passed the letters test.'));
+          ob.appendChild(button('arc-btn on', 'Open the word and grammar games', function () { cfg.nav.games(); }));
           over.appendChild(ob);
         } else if (opened === 'known') {
           var ok = el('div', 'abc-open');
           ok.appendChild(el('b', null, 'You know every letter'));
           over.appendChild(ok);
         }
+        // the one sensible thing to do next comes first
+        var nx = nextThing({ game: gkey, good: good, seen: seen, missed: missed, o: o }), again;
+        over.appendChild(again = button('g-again abc-primary', nx.label, nx.go));
+        if (nx.why) over.appendChild(el('p', 'abc-why', nx.why));
         if (knew.length) {
           over.appendChild(el('h3', 'g-over-h', knew.length === 1 ? 'Now known' : 'Now known: ' + knew.length));
           over.appendChild(letterRow(knew, 'known'));
+          STEPS.forEach(function (q, i) {
+            if (!q.l || !q.l.every(function (id) { return status(id) === 'known'; }) || !q.l.some(function (id) { return knew.indexOf(id) !== -1; })) return;
+            over.appendChild(el('p', 'abc-setdone', '★ The whole set is known: ' + q.l.map(function (id) { return BY[id].ch; }).join(' ')));
+          });
         }
         if (missed.length) {
           over.appendChild(el('h3', 'g-over-h', 'Look at these again'));
           over.appendChild(letterRow(missed.slice(0, 8), 'learning'));
         }
-        var again = button('g-again', 'Play again', function () { round(o); });
-        over.appendChild(again);
+        var coming = Object.keys(touched).filter(function (id) { return status(id) === 'learning' && missed.indexOf(id) === -1; }).sort(function (a, b) { return near01(b) - near01(a); }).slice(0, 8);
+        if (coming.length) {
+          over.appendChild(el('h3', 'g-over-h', 'On the way'));
+          over.appendChild(letterRow(coming, 'learning'));
+        }
+        if (knew.length || coming.length) over.appendChild(el('p', 'abc-why', KNOWN_LINE));
         var row = el('div', 'abc-more');
-        if (!o.focus) suggest(gkey).forEach(function (g2) { row.appendChild(button('abc-morebtn', g2.en, function () { round({ game: g2.key }); })); });
+        if (nx.again !== true) row.appendChild(button('abc-morebtn', 'Play again', function () { round(st || o.again ? { game: 'learn', step: o.step, title: o.title } : o); }));
+        row.appendChild(button('abc-morebtn', 'Back to the letters', function () { o.onExit ? o.onExit() : hub(); }));
         over.appendChild(row);
-        over.appendChild(button('g-back', '← Back to the letters', function () { o.onExit ? o.onExit() : hub(); }));
         over.appendChild(el('span', 'g-exit abc-hiddenexit'));
         over.lastChild.addEventListener('click', function () { o.onExit ? o.onExit() : hub(); });
         h.appendChild(over);
-        window.scrollTo && window.scrollTo(0, 0);
+        toTop();
         setTimeout(function () { try { again.focus({ preventScroll: true }); } catch (e) {} }, 30);
       }
       function letterRow(ids, st) {
@@ -1599,47 +1913,199 @@ window.ABC = (function () {
           var L = BY[id], b = button('abc-lchip', null, function () { if (cfg.has(L.nm)) cfg.play(L.nm); }, L.name);
           b.setAttribute('data-s', st);
           b.appendChild(nat(L.ch, 'abc-lchip-n'));
-          b.appendChild(el('small', null, L.snd || L.name));
+          b.appendChild(el('small', null, L.short || L.snd || L.name));
+          b.appendChild(pips(id));
           r.appendChild(b);
         });
         return r;
       }
-      function suggest(k) {
-        var keys = ['mix'].concat(cfg.games.map(function (g) { return g.key; })).filter(function (x) { return x !== k; });
-        var least = keys.slice(1).sort(function (a, b) { return (load().best[a + ':' + md] || 0) - (load().best[b + ':' + md] || 0); });
-        return least.slice(0, 2).map(gameOf).filter(function (g) { return g && !(g.hear && !soundOn()); });
-      }
-
-      // ---- new letters are shown before they are asked
-      function meet(ids) {
-        clear(stage);
-        stage.className = 'abc-stage is-meet';
-        stage.appendChild(el('div', 'abc-ask', ids.length === 1 ? 'A new letter' : 'New letters in this round'));
-        var g = el('div', 'abc-meet');
-        ids.forEach(function (id) {
-          var L = BY[id], c = button('abc-mcard', null, function () { if (cfg.has(L.nm)) cfg.play(L.nm); }, L.name);
-          c.appendChild(nat(L.up ? L.up + ' ' + L.ch : L.ch, 'abc-mcard-n'));
-          c.appendChild(el('b', null, L.snd || L.name));
-          c.appendChild(el('small', null, hint(L)));
-          g.appendChild(c);
-        });
-        stage.appendChild(g);
-        stage.appendChild(el('p', 'abc-hint', soundOn() ? 'Tap a letter to hear its name.' : ''));
-        var go = button('abc-next wide', 'Play', begin);
-        stage.appendChild(go);
-        onGo = begin;
-        setTimeout(function () { try { go.focus({ preventScroll: true }); } catch (e) {} }, 0);
+      // ---- what is new is shown before it is asked: a card each, then all of them together
+      function meet() {
+        var list = cardL.map(function (id) { return { id: id }; }).concat(cardR.map(function (r) { return { r: r }; })), i = 0;
+        if (cardL.length > 1) list.push({ all: true });
+        function showCard() {
+          clear(stage);
+          stage.className = 'abc-stage is-card';
+          var c = list[i], lastOne = i === list.length - 1;
+          clear(info);
+          info.appendChild(el('span', 'abc-pos', list.length > 1 ? 'card ' + (i + 1) + ' of ' + list.length : ''));
+          if (c.all) allCard(); else if (c.r) ruleCard(stage, c.r); else letterCard(stage, c.id, o.again ? 'Look again' : 'A new letter', cardL);
+          var row = el('div', 'abc-cardrow');
+          if (i > 0) row.appendChild(button('abc-tool', 'Back', function () { i--; showCard(); }));
+          var fwd = function () { onGo = null; if (lastOne) start(); else { i++; showCard(); } };
+          var go = button('abc-next', lastOne ? 'Play' : 'Next', fwd);
+          row.appendChild(go);
+          stage.appendChild(row);
+          onGo = fwd;
+          toTop();
+          setTimeout(function () { try { go.focus({ preventScroll: true }); } catch (e) {} }, 0);
+        }
+        function allCard() {
+          stage.appendChild(el('div', 'abc-ask', o.again ? 'This round asks these' : 'New in this round'));
+          var g = el('div', 'abc-meet');
+          cardL.forEach(function (id) {
+            var L = BY[id], c = button('abc-mcard', null, function () { if (cfg.has(L.nm)) cfg.play(L.nm); }, L.name);
+            c.appendChild(nat(L.up ? L.up + ' ' + L.ch : L.ch, 'abc-mcard-n'));
+            c.appendChild(el('b', null, L.snd || L.short || L.name));
+            c.appendChild(el('small', null, hint(L)));
+            g.appendChild(c);
+          });
+          stage.appendChild(g);
+          if (soundOn()) stage.appendChild(el('p', 'abc-hint', 'Tap a letter to hear its name.'));
+        }
+        function start() { if (!o.again) introduce(cardL, cardR, st ? o.step : null); begin(); }
+        showCard();
       }
       function begin() {
         onGo = null;
-        if (timed) { endAt = Date.now() + CLOCK; tick(); }
+        var fr = back ? back.fresh || [] : o.again ? o.again : st ? (st.l || []) : cardL;
+        if (st && o.step !== load().P.cur) { load().P = { cur: o.step, log: [] }; save(); }
+        if (o.focus) fr = [];
+        ctx = makeCtx({ ids: gkey === 'learn' ? (o.again ? uniq(o.again.concat(shuffle(metIds()).slice(0, 4))) : metIds()) : o.focus ? uniq((o.ids || []).concat(cardL)) : o.ids, focus: o.focus, game: gkey === 'signs' ? 'read' : gkey, mode: md, hearing: soundOn(), fresh: fr, rules: st ? st.r || [] : [] });
+        api.ctx = ctx;
+        if (back) {
+          delete load().half; save();
+          seen = back.res.length; good = back.good; near = back.near; score = back.score || 0; missed = back.missed || [];
+          res0 = back.res.slice();
+          res0.forEach(function (r, i) { if (dots[i]) dots[i].className = 'abc-dot ' + r; });
+        }
+        if (!timed) { clear(info); info.appendChild(el('span', 'abc-pos', Math.min(seen + 1, total) + ' of ' + total)); }
+        playing = true;
+        if (timed) { endAt = Date.now() + (back && back.left ? back.left : CLOCK); tick(); }
         next();
       }
-      var fresh = o.focus ? [] : ctx.freshIn();
-      if (!timed) { clear(info); info.appendChild(el('span', 'abc-pos', '1 of ' + total)); }
       if (game.hear && !soundOn()) { stop(); hub(); return; }
-      window.scrollTo && window.scrollTo(0, 0);
-      if (fresh.length && gkey !== 'order') meet(fresh); else begin();
+      toTop();
+      if (cardL.length || cardR.length) meet(); else begin();
+    }
+
+    /* ---- the cards -------------------------------------------------------------------- */
+    function letterCard(box, id, head, sofar) {
+      var L = BY[id];
+      box.appendChild(el('div', 'abc-ask', head));
+      var c = el('div', 'abc-card1');
+      c.appendChild(nat(L.up ? L.up + ' ' + L.ch : L.ch, 'abc-card1-n'));
+      c.appendChild(el('b', 'abc-card1-s', L.snd || L.short || L.name));
+      if (hint(L)) c.appendChild(el('span', 'abc-card1-h', hint(L)));
+      var sp = speaker(L.nm, 'big'); if (sp) c.appendChild(sp);
+      c.appendChild(el('small', 'abc-card1-nm', 'Its name: ' + L.name));
+      box.appendChild(c);
+      // not said twice: "a, as in father" is on the card already
+      if (L.say.replace(/[.,]/g, '') !== (L.snd + ' ' + hint(L)).replace(/[.,]/g, '')) box.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
+      var ex = cardWord(id, sofar);
+      if (ex) box.appendChild(wordRow(ex));
+      say(L.nm);
+    }
+    /* One word with the letter in it: of letters met already or on these cards, where there is one. */
+    function cardWord(id, sofar) {
+      var okL = {};
+      metIds().concat(sofar || [], [id]).forEach(function (x) { okL[x] = 1; });
+      var best = null, bs = 1e9;
+      words().forEach(function (w) {
+        if (w.ids.indexOf(id) === -1 || w.b.length < 2 || w.b.length > 7) return;
+        var un = w.ids.filter(function (x) { return !okL[x]; }).length;
+        var sc = un * 3 + (cfg.has(w.w) ? 0 : 4) + rulesOf(w).filter(function (r) { return !ruleMet(r); }).length * 1.5 + w.b.length * 0.2 - (w.b.charAt(0) === BY[id].ch ? 1 : 0) + (w.own ? 0 : 0.8);
+        if (sc < bs) { bs = sc; best = w; }
+      });
+      return best;
+    }
+    function wordRow(x) {
+      var r = el('div', 'hr-word');
+      r.appendChild(nat(x.w, 'abc-ex'));
+      var m = el('span', 'hr-wmeta');
+      m.appendChild(el('span', 'tr', x.tr));
+      if (x.en) m.appendChild(el('span', 'hr-wen', x.en));
+      r.appendChild(m);
+      var sp = speaker(x.w); if (sp) r.appendChild(sp);
+      return r;
+    }
+    function ruleCard(box, r) {
+      var R0 = RULES[r];
+      box.appendChild(el('div', 'abc-ask', cfg.ruleWord));
+      box.appendChild(el('h3', 'abc-rule-t', R0.t));
+      R0.say.forEach(function (t) { box.appendChild(cfg.rich(el('p', 'abc-lsay'), t)); });
+      (R0.ex || []).forEach(function (e) { box.appendChild(wordRow({ w: e[0], tr: e[1], en: e[2] })); });
+      if (R0.hand) {
+        var g = el('div', 'abc-shapes');
+        R0.hand.split('').forEach(function (ch) { var c = el('span', 'abc-shape'); c.appendChild(nat(ch, 'abc-shape-n')); c.appendChild(nat(ch, 'abc-shape-n hand')); g.appendChild(c); });
+        box.appendChild(g);
+      }
+    }
+
+    /* ---- what to do next ------------------------------------------------------------------ */
+    function chs(ids) { return ids.map(function (id) { return BY[id].ch; }).join(' '); }
+    function stepName(i) {
+      var q = STEPS[i], out = [];
+      if (q.l) { var un = q.l.filter(function (id) { return !isMet(id); }); if (un.length) return (cfg.rtl ? '\u2068' : '') + chs(un) + (cfg.rtl ? '\u2069' : ''); }
+      (q.r || []).forEach(function (r) { out.push(RULES[r].t); });
+      return out.join(', ');
+    }
+    function isLetters(i) { return (STEPS[i].l || []).some(function (id) { return !isMet(id); }); }
+    /* The next thing on the path: { label, sub, go, ready }. */
+    function pathThing() {
+      var g = going(), i = nextStep(), met = metIds().length;
+      if (i === -1) return null;
+      if (!met) return { ready: true, label: 'Learn the first letters', name: stepName(i), sub: 'Each one is shown first. Then you play with them.', go: learn };
+      if (g.ready) return { ready: true, label: isLetters(i) ? 'Learn the next letters' : 'Learn the next step', name: stepName(i), sub: isLetters(i) ? 'Each one is shown first. Then you play with them.' : 'A short card, then some practice.', go: learn };
+      var cur = STEPS[load().P.cur], nm = (cur.l ? chs(cur.l) : '') || (cur.r || []).map(function (r) { return RULES[r].t; }).join(', ');
+      return { ready: false, label: cur.l ? 'Practise your newest letters' : 'Practise this more', name: cur.l && cfg.rtl ? '\u2068' + nm + '\u2069' : nm, sub: goingText(g), go: learn };
+    }
+    function goingText(g) {
+      if (g.n < NEED_OF) return g.right + ' of ' + g.n + ' right so far. ' + NEED_RIGHT + ' of your last ' + NEED_OF + ', in two kinds of game, bring the next.';
+      if (g.right < NEED_RIGHT) return g.right + ' of your last ' + NEED_OF + ' right. ' + NEED_RIGHT + ' of ' + NEED_OF + ' bring the next.';
+      if (g.kinds < NEED_KINDS) return 'Going well. Play one more kind of game to bring the next.';
+      if (g.left.length) return 'Going well. Still to get right: ' + chs(g.left);
+      if (g.leftR.length) return 'Going well. A few more right with ' + g.leftR.map(function (r) { return RULES[r].t; }).join(', ') + '.';
+      return '';
+    }
+    function learn() {
+      var s = load(), g = going(), i = nextStep();
+      if (!metIds().length || g.ready) { if (i === -1) { weakest(); return; } round({ game: 'learn', step: i, title: 'Learn' }); return; }
+      round({ game: 'learn', step: s.P.cur, title: 'Practise' });
+    }
+    function weakest() { var w = weakList()[0]; if (w) practise(w); else round({ game: 'mix' }); }
+    function weakList() {
+      return IDS.filter(function (id) { return status(id) === 'learning'; }).sort(function (a, b) {
+        var x = load().L[a] || {}, y = load().L[b] || {};
+        return near01(a) - near01(b) || (y.w || 0) - (x.w || 0);
+      });
+    }
+    var FITS = ['sounds', 'look', 'listen', 'pairs', 'read', 'signs', 'spell', 'join', 'write', 'keys'];
+    /* At the end of a round: the next letters, the letters missed, the game that fits, or a weak letter. */
+    function nextThing(r) {
+      var pt = pathThing(), g = going();
+      if (pt && pt.ready && r.good >= r.seen * 0.6) return { label: pt.label + ': ' + pt.name, why: r.game === 'learn' || g.n ? 'These went well. New ones are shown before they are asked.' : '', go: learn };
+      var miss0 = r.missed.filter(function (id) { return status(id) !== 'known'; }).slice(0, 4);
+      if (r.good < r.seen * 0.6 && miss0.length) return { label: 'Look again at ' + chs(miss0), why: 'Their cards once more, then a short round.', go: function () { round({ game: 'learn', again: miss0, step: load().P.cur, title: 'Practise' }); } };
+      if (pt && !pt.ready) {
+        var f = fit(r.game);
+        if (r.game === 'learn' && f && g.right >= g.n * 0.6) return { label: 'Play ' + f.en + ' with your letters', why: goingText(g), go: function () { round({ game: f.key }); } };
+        return { label: pt.label, why: pt.sub, go: learn };
+      }
+      var w = weakList()[0];
+      if (w) return { label: 'Practise ' + BY[w].ch, why: 'Your weakest letter now: ' + nearText(w), go: function () { practise(w); } };
+      return { label: 'Play again', again: true, go: function () { round(r.o); } };
+    }
+    function fit(not) {
+      var log = load().P.log, seenK = {};
+      log.forEach(function (x) { seenK[x[0]] = (seenK[x[0]] || 0) + 1; });
+      var list = FITS.map(gameOf).filter(function (g) { return g && g.key !== not && !(g.hear && !soundOn()) && playable(g); });
+      list.sort(function (a, b) { return (seenK[a.key] || 0) - (seenK[b.key] || 0) || FITS.indexOf(a.key) - FITS.indexOf(b.key); });
+      return list[0] || null;
+    }
+    /* A game that the letters met so far cannot fill. */
+    function needMore(g) {
+      var p = pathThing();
+      cfg.nav.sub();
+      var w = wrapEl('abc-page');
+      w.appendChild(topRow(g.en, backToHub));
+      w.appendChild(el('p', 'abc-lsay', g.en + ' needs a little more than you have met so far. Learn the next step, and it will have enough to play with.'));
+      if (p) {
+        var b = button('abc-next wide', p.label + ': ' + p.name, p.go);
+        w.appendChild(b);
+        w.appendChild(el('p', 'abc-why', p.sub));
+      } else w.appendChild(el('p', 'abc-why', 'Choose more letters under Which letters.'));
+      show(w);
     }
 
     /* ==========================================================================
@@ -1650,7 +2116,15 @@ window.ABC = (function () {
       w.style.setProperty('--g', cfg.hue);
       return w;
     }
-    function show(w) { var h = host(); clear(h); h.appendChild(w); if (window.scrollTo) window.scrollTo(0, 0); }
+    /* Every screen starts at its top, whatever the one before was scrolled to. */
+    function toTop() {
+      if (!window.scrollTo) return;
+      window.scrollTo(0, 0);
+      var h = host();
+      for (var n = h; n && n.nodeType === 1; n = n.parentNode) if (n.scrollTop) n.scrollTop = 0;
+    }
+    try { if (window.history && 'scrollRestoration' in window.history) window.history.scrollRestoration = 'manual'; } catch (e) {}
+    function show(w, keep) { var h = host(), y = keep ? window.pageYOffset || 0 : 0; clear(h); h.appendChild(w); if (keep && window.scrollTo) window.scrollTo(0, y); else toTop(); }
     function topRow(title, back) {
       var t = el('div', 'arc-stats-top');
       t.appendChild(button('arc-back', '←', back, 'Back'));
@@ -1660,24 +2134,26 @@ window.ABC = (function () {
     /* The meter of known, learning and new letters. */
     function meter() {
       var c = counts(), m = el('div', 'abc-meter');
-      var b = el('div', 'abc-meter-b');
-      [['known', c.known], ['learning', c.learning]].forEach(function (x) { var i = el('i'); i.className = x[0]; i.style.width = (100 * x[1] / IDS.length) + '%'; b.appendChild(i); });
+      var b = el('div', 'abc-meter-b'), part = 0;
+      IDS.forEach(function (id) { if (status(id) === 'learning') part += near01(id); });
+      [['known', c.known], ['learning', part]].forEach(function (x) { var i = el('i'); i.className = x[0]; i.style.width = (100 * x[1] / IDS.length) + '%'; b.appendChild(i); });
       m.appendChild(b);
       var l = el('div', 'abc-meter-l');
-      [['known', '✓', c.known + ' known'], ['learning', '◐', c.learning + ' learning'], ['new', '○', c['new'] + ' new']].forEach(function (x) {
+      [['known', '✓', c.known + ' known'], ['learning', '◐', c.learning + ' met'], ['new', '○', c['new'] + ' to come']].forEach(function (x) {
         var s = el('span', 'abc-key-' + x[0]); s.appendChild(el('i', null, x[1])); s.appendChild(document.createTextNode(' ' + x[2])); l.appendChild(s);
       });
       m.appendChild(l);
       return m;
     }
     /* The way in, for Talk home, the Script path and the first open. */
+    function c0() { return counts(); }
     function entryCard() {
       var b = button('abc-entry', null, function () { open(); });
       b.style.setProperty('--g', cfg.hue);
       var t = el('span', 'abc-entry-t');
-      t.appendChild(el('b', null, 'Play with the letters'));
+      t.appendChild(el('b', null, c0().known + c0().learning ? 'Letter games' : 'Learn the letters by playing'));
       var c = counts();
-      t.appendChild(el('span', null, c.known + c.learning ? c.known + ' of ' + IDS.length + ' known. Games for every letter.' : 'Games to learn the alphabet. Nothing to unlock.'));
+      t.appendChild(el('span', null, c.known + c.learning ? c.known + c.learning + ' of ' + IDS.length + ' letters met, ' + c.known + ' known.' : 'Start with four. Each one is shown before you play.'));
       var art = el('span', 'abc-entry-a');
       cfg.art.forEach(function (x) { art.appendChild(nat(x, 'abc-entry-l')); });
       b.appendChild(art);
@@ -1687,10 +2163,13 @@ window.ABC = (function () {
     function open() { cfg.nav.push('abc'); hub(); }
     /* From a screen inside the letters back to the hub (the phone's back button as well). */
     function backToHub() { cfg.nav.back(); }
-    function hub(tab) {
+    function hub(tab, keep) {
+      cfg.nav.at('abc');
+      var s0 = load();
+      // asked once, at the very first; whoever has played or passed a lesson is not asked
+      if (!s0.who) { if (metIds().length) { s0.who = cfg.unlocked() ? 'some' : 'new'; save(); } else { askWho(); return; } }
       if (tab) { load().tab = tab; save(); }
       var t0 = load().tab === 'chart' ? 'chart' : 'play';
-      cfg.nav.at('abc');
       var w = wrapEl('abc-hub');
       var top = topRow(cfg.name.en, function () { cfg.nav.leave(); });
       top.appendChild(nat(cfg.name.native, 'abc-title-n'));
@@ -1709,10 +2188,68 @@ window.ABC = (function () {
       });
       w.appendChild(seg);
       if (t0 === 'chart') chartTab(w); else playTab(w);
+      show(w, keep);
+    }
+    function askWho() {
+      var w = wrapEl('abc-page abc-who');
+      var top = topRow(cfg.name.en, function () { cfg.nav.leave(); });
+      top.appendChild(nat(cfg.name.native, 'abc-title-n'));
+      w.appendChild(top);
+      w.appendChild(el('p', 'abc-lsay', 'Learn the letters by playing with them. A few at a time, each one shown before it is asked.'));
+      var a = button('arc-mode on abc-whob', null, function () { load().who = 'new'; save(); hub('play'); });
+      a.appendChild(el('b', null, 'I\'m new to these letters'));
+      a.appendChild(el('span', null, 'Start with the first four'));
+      var b = button('arc-mode abc-whob', null, function () { load().who = 'some'; save(); knowScreen(); });
+      b.appendChild(el('b', null, 'I know some'));
+      b.appendChild(el('span', null, 'Tick the ones you can read'));
+      w.appendChild(a); w.appendChild(b);
+      show(w);
+    }
+    /* "I know some": tick letters, and sound rules, as met. They are still to be proved in the games. */
+    function knowScreen() {
+      cfg.nav.sub();
+      var w = wrapEl('abc-page'), tick = {}, tickR = {}, all = [];
+      w.appendChild(topRow('What can you read?', function () { backToHub(); }));
+      w.appendChild(el('p', 'arc-sub', 'Tick the letters you can read already. The games start with those, and the path brings the rest.'));
+      var ctl = el('div', 'abc-chartctl');
+      ctl.appendChild(button('arc-chip', 'Tick them all', function () { all.forEach(function (f) { f(true); }); paint(); }));
+      ctl.appendChild(button('arc-chip', 'Clear', function () { all.forEach(function (f) { f(false); }); paint(); }));
+      w.appendChild(ctl);
+      var grid = el('div', 'abc-chart ticking');
+      if (cfg.rtl) grid.setAttribute('dir', 'rtl');
+      IDS.forEach(function (id) {
+        if (isMet(id)) tick[id] = 1;
+        var L = BY[id], b = button('abc-cc', null, function () { set(!tick[id]); paint(); }, L.name), mk = el('i', 'abc-cc-m');
+        b.setAttribute('data-id', id);
+        b.appendChild(nat(L.up ? L.up + L.ch : L.ch, 'abc-cc-n'));
+        var ft = el('span', 'abc-cc-f'); ft.appendChild(mk); ft.appendChild(el('small', null, L.short || L.snd || '')); b.appendChild(ft);
+        function set(v) { tick[id] = v ? 1 : 0; b.classList.toggle('on', !!v); b.setAttribute('aria-pressed', v ? 'true' : 'false'); mk.textContent = v ? '☑' : '☐'; }
+        set(!!tick[id]); all.push(set);
+        grid.appendChild(b);
+      });
+      w.appendChild(grid);
+      w.appendChild(el('div', 'arc-group', cfg.rulesHead));
+      var ch = el('div', 'arc-chips');
+      STEPS.forEach(function (q) { (q.r || []).forEach(function (r) {
+        var b = button('arc-chip', null, function () { set(!tickR[r]); });
+        function set(v) { tickR[r] = v ? 1 : 0; b.classList.toggle('on', !!v); b.setAttribute('aria-pressed', v ? 'true' : 'false'); b.textContent = (v ? '☑ ' : '☐ ') + RULES[r].t; }
+        b.setAttribute('data-rule', r);
+        set(ruleMet(r)); all.push(set);
+        ch.appendChild(b);
+      }); });
+      w.appendChild(ch);
+      var bar = el('div', 'abc-tickbar'), go = button('abc-next wide', '', function () {
+        introduce(IDS.filter(function (id) { return tick[id]; }), Object.keys(tickR).filter(function (r) { return tickR[r]; }));
+        hub('play');
+      });
+      bar.appendChild(go);
+      w.appendChild(bar);
+      function paint() { var n = IDS.filter(function (id) { return tick[id]; }).length; go.textContent = n ? 'Go on with ' + (n === 1 ? 'this one' : n === IDS.length ? 'all ' + n : 'these ' + n) : 'None yet: start from the first'; }
+      paint();
       show(w);
     }
     function soundButton() {
-      var b = button('abc-soundb', null, function () { load().sound = soundOn() ? false : true; save(); hub(); });
+      var b = button('abc-soundb', null, function () { load().sound = soundOn() ? false : true; save(); hub(null, true); });
       b.textContent = soundOn() ? '🔊' : '🔇';
       b.setAttribute('aria-label', soundOn() ? 'Sound is on' : 'Sound is off');
       b.title = soundOn() ? 'Sound is on' : 'Sound is off';
@@ -1721,8 +2258,41 @@ window.ABC = (function () {
 
     // ---- Play
     function playTab(w) {
+      var half = load().half;
+      if (half && half.o && half.res && half.res.length) {
+        var hb = el('div', 'abc-half');
+        hb.appendChild(el('p', null, 'You left ' + half.name + (half.left != null ? ' before the time was up.' : ' after ' + half.res.length + ' of ' + half.total + '.') + ' What you answered is kept.'));
+        var hr = el('div', 'abc-more');
+        hr.appendChild(button('abc-morebtn on', 'Continue', function () { var o2 = {}; for (var k in half.o) o2[k] = half.o[k]; o2.resume = half; round(o2); }));
+        hr.appendChild(button('abc-morebtn', 'Let it go', function () { delete load().half; save(); hub(null, true); }));
+        hb.appendChild(hr);
+        w.appendChild(hb);
+      }
+      // the path: always the first thing
+      var pt = pathThing();
+      if (pt) {
+        var pb = button('abc-path', null, pt.go);
+        pb.setAttribute('data-ready', pt.ready ? '1' : '');
+        pb.appendChild(el('b', null, pt.label));
+        pb.appendChild(/[a-z]{3}/i.test(pt.name) ? el('span', 'abc-path-n words', pt.name) : nat(pt.name, 'abc-path-n'));
+        pb.appendChild(el('span', null, pt.sub));
+        if (!pt.ready) {
+          var lg = load().P.log.slice(-NEED_OF), dr = el('span', 'abc-dots');
+          for (var d = 0; d < NEED_OF; d++) dr.appendChild(el('i', 'abc-dot' + (lg[d] ? lg[d][1] ? ' good' : ' wrong' : '')));
+          pb.appendChild(dr);
+        }
+        w.appendChild(pb);
+      } else {
+        var wk = weakList()[0];
+        var dn = button('abc-path', null, weakest);
+        dn.appendChild(el('b', null, wk ? 'Practise your weakest letter' : 'Every letter is known'));
+        if (wk) dn.appendChild(nat(BY[wk].ch, 'abc-path-n'));
+        dn.appendChild(el('span', null, wk ? nearText(wk) : 'Play any game you like.'));
+        w.appendChild(dn);
+      }
+      w.appendChild(el('div', 'arc-group abc-ghead', 'Games with ' + (selMode() === 'met' ? 'the letters you have met' : 'the letters you chose')));
       var sel = el('div', 'abc-sel');
-      var head = button('abc-selhead', null, function () { openSel = !openSel; hub(); });
+      var head = button('abc-selhead', null, function () { openSel = !openSel; hub(null, true); });
       head.setAttribute('aria-expanded', openSel ? 'true' : 'false');
       head.appendChild(el('span', 'abc-selk', 'Which letters'));
       head.appendChild(el('b', null, selLabel()));
@@ -1734,7 +2304,7 @@ window.ABC = (function () {
       var modes = el('div', 'abc-modes');
       modes.setAttribute('role', 'group');
       [['t', 'Calm', '10 questions'], ['c', 'Against the clock', '60 s']].forEach(function (x) {
-        var b = button('abc-modeb' + (mode() === x[0] ? ' on' : ''), null, function () { load().mode = x[0]; save(); hub(); });
+        var b = button('abc-modeb' + (mode() === x[0] ? ' on' : ''), null, function () { load().mode = x[0]; save(); hub(null, true); });
         b.setAttribute('aria-pressed', mode() === x[0] ? 'true' : 'false');
         b.setAttribute('data-mode', x[0]);
         b.appendChild(el('b', null, x[1]));
@@ -1754,8 +2324,8 @@ window.ABC = (function () {
 
       var grid = el('div', 'abc-games');
       cfg.games.forEach(function (g) {
-        var off = g.hear && !soundOn();
-        var b = button('abc-game', null, function () { if (off) { load().sound = true; save(); } round({ game: g.key }); });
+        var off = g.hear && !soundOn(), few = !off && metIds().length > 0 && !playable(g);
+        var b = button('abc-game' + (few ? ' few' : ''), null, function () { if (off) { load().sound = true; save(); } if (few) { needMore(g); return; } if (!metIds().length) { learn(); return; } round({ game: g.key }); });
         b.style.setProperty('--g', g.hue);
         b.setAttribute('data-game', g.key);
         var art = el('span', 'abc-art a-' + g.key);
@@ -1765,16 +2335,17 @@ window.ABC = (function () {
         nm.appendChild(el('b', null, g.en));
         nm.appendChild(nat(g.native));
         b.appendChild(nm);
-        b.appendChild(el('span', 'abc-gline', off ? 'Turns the sound on' : g.line));
+        b.appendChild(el('span', 'abc-gline', off ? 'Turns the sound on' : few ? 'Needs a little more first' : g.line));
         var bt = bestText(g.key);
         if (bt) b.appendChild(el('span', 'abc-gbest', bt));
         grid.appendChild(b);
       });
       w.appendChild(grid);
-      var ctx0 = makeCtx({});
-      if (selMode() !== 'all' && !ctx0.strict()) w.appendChild(el('p', 'arc-sub abc-few', 'Few words use only these letters, so the word games use words that contain them.'));
+      if (selMode() !== 'met' && metIds().length && !makeCtx({}).strict()) w.appendChild(el('p', 'arc-sub abc-few', 'Few words use only these letters, so the word games use words that contain them.'));
       var links = el('div', 'abc-links');
+      links.appendChild(el('p', 'arc-sub', 'The letters course and these games share your progress. A lesson you pass counts its letters as met. When every letter of a lesson is known here, that lesson counts as passed. Know them all, or pass the letters test, and the word and grammar games open.'));
       links.appendChild(button('arc-wtbtn', cfg.courseLabel, function () { cfg.nav.course(); }));
+      links.appendChild(button('arc-wtbtn', 'I can read more letters already', knowScreen));
       w.appendChild(links);
     }
     var openSel = false;
@@ -1786,7 +2357,7 @@ window.ABC = (function () {
     function selPanel() {
       var p = el('div', 'abc-selp'), m = selMode();
       function chip(id, label, n, on, natText) {
-        var b = button('arc-chip' + (on ? ' on' : ''), null, function () { load().sel.m = id; save(); hub(); });
+        var b = button('arc-chip' + (on ? ' on' : ''), null, function () { load().sel.m = id; load().sel.v = 2; save(); hub(null, true); });
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
         b.setAttribute('data-sel', id);
         if (natText) { b.appendChild(el('b', 'abc-chipn', label)); b.appendChild(nat(natText)); } else b.textContent = label;
@@ -1794,17 +2365,18 @@ window.ABC = (function () {
         return b;
       }
       var r1 = el('div', 'arc-chips');
-      r1.appendChild(chip('all', 'All', null, m === 'all'));
-      r1.appendChild(chip('met', 'Met so far (' + metIds().length + ')', metIds().length, m === 'met'));
+      r1.appendChild(chip('met', 'The ones I have met (' + metIds().length + ')', null, m === 'met'));
       r1.appendChild(chip('weak', 'Weak ones (' + weakIds().length + ')', weakIds().length, m === 'weak'));
       var own = button('arc-chip' + (m === 'own' ? ' on' : ''), m === 'own' || load().sel.own.length ? 'My own (' + load().sel.own.length + ')' : 'My own', function () { ticking = true; hub('chart'); });
       own.setAttribute('data-sel', 'own');
       r1.appendChild(own);
+      r1.appendChild(chip('all', 'All letters, if you can read already', null, m === 'all'));
       p.appendChild(r1);
       p.appendChild(el('div', 'arc-group', 'Or one lesson'));
       var r2 = el('div', 'arc-chips');
       cfg.groups.forEach(function (g) { r2.appendChild(chip('g' + g.n, String(g.n), null, m === 'g' + g.n, g.native)); });
       p.appendChild(r2);
+      if (m !== 'met' && m !== 'weak') p.appendChild(el('p', 'arc-sub abc-few', 'Letters you have not met are shown on cards first, up to four in a round.'));
       return p;
     }
 
@@ -1823,7 +2395,7 @@ window.ABC = (function () {
         ctl.appendChild(button('arc-chip', 'Tick your own', function () { ticking = true; hub('chart'); }));
       } else {
         ctl.appendChild(el('p', 'arc-sub', 'Tick the letters to play with.'));
-        ctl.appendChild(button('arc-chip', 'Clear', function () { load().sel.own = []; save(); hub('chart'); }));
+        ctl.appendChild(button('arc-chip', 'Clear', function () { load().sel.own = []; load().sel.m = 'met'; save(); hub('chart'); }));
       }
       w.appendChild(ctl);
       var grid = el('div', 'abc-chart' + (ticking ? ' ticking' : ''));
@@ -1835,7 +2407,7 @@ window.ABC = (function () {
           if (!ticking) { letterPage(id); return; }
           var own = load().sel.own, i = own.indexOf(id);
           if (i === -1) own.push(id); else own.splice(i, 1);
-          load().sel.m = own.length ? 'own' : 'all';
+          load().sel.m = own.length ? 'own' : 'met'; load().sel.v = 2;
           save();
           b.classList.toggle('on', i === -1);
           b.setAttribute('aria-pressed', i === -1 ? 'true' : 'false');
@@ -1851,18 +2423,21 @@ window.ABC = (function () {
         ft.appendChild(mark);
         ft.appendChild(el('small', null, L.short || L.snd || ''));
         b.appendChild(ft);
+        if (!ticking && st !== 'new') b.appendChild(pips(id));
         grid.appendChild(b);
       });
       w.appendChild(grid);
       function goText() { var n = load().sel.own.length; return n ? 'Play with ' + (n === 1 ? 'this letter' : 'these ' + n) : 'Tick some letters'; }
       var go = null;
       if (ticking) {
-        go = button('abc-next wide abc-tickgo', goText(), function () { ticking = false; hub('play'); });
+        go = button('abc-next wide', goText(), function () { ticking = false; hub('play'); });
         go.disabled = !load().sel.own.length;
-        w.appendChild(go);
+        var bar = el('div', 'abc-tickbar');
+        bar.appendChild(go);
+        w.appendChild(bar);
         w.appendChild(button('arc-wtbtn', 'Back to the chart', function () { ticking = false; hub('chart'); }));
       }
-      else w.appendChild(el('p', 'arc-sub abc-few', 'Tap a letter to see it up close.'));
+      else w.appendChild(el('p', 'arc-sub abc-few', 'Tap a letter to see it up close. ' + KNOWN_LINE + ' The four marks under a letter show how near it is.'));
     }
 
     // ---- one letter up close
@@ -1884,13 +2459,17 @@ window.ABC = (function () {
       var hm = el('div', 'abc-lhero-m');
       hm.appendChild(el('b', null, L.snd || 'no sound of its own'));
       if (hint(L)) hm.appendChild(el('span', null, hint(L)));
-      var tag = el('span', 'abc-tag', st === 'known' ? '✓ known' : st === 'learning' ? '◐ learning' : '○ new');
+      var tag = el('span', 'abc-tag', st === 'known' ? '✓ known' : st === 'learning' ? '◐ met' : '○ not met yet');
       tag.setAttribute('data-s', st);
       hm.appendChild(tag);
       hero.appendChild(hm);
       var sp = speaker(L.nm, 'big'); if (sp) hero.appendChild(sp);
       w.appendChild(hero);
       w.appendChild(cfg.rich(el('p', 'abc-lsay'), L.say));
+      var nr = el('p', 'abc-near');
+      if (st !== 'new') nr.appendChild(pips(id));
+      nr.appendChild(document.createTextNode(nearText(id)));
+      w.appendChild(nr);
       w.appendChild(el('div', 'arc-group', 'Its shapes'));
       var sh = el('div', 'abc-shapes');
       if (cfg.rtl) sh.setAttribute('dir', 'rtl');
@@ -1941,11 +2520,13 @@ window.ABC = (function () {
       return list.map(function (x) { return [rank(x), x]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 3).map(function (p) { return p[1]; });
     }
     function practise(id) {
-      var L = BY[id], ids = uniq([id].concat((L.look || []).slice(0, 4)));
+      var L = BY[id], ids = uniq([id].concat((L.look || []).filter(isMet).slice(0, 3)));
+      shuffle(metIds()).forEach(function (x) { if (ids.length < 4 && ids.indexOf(x) === -1) ids.push(x); });
       round({ game: 'mix', ids: ids, focus: id, mode: 't', title: 'Practise ' + L.name, noBest: true, onExit: function () { letterPage(id); } });
     }
 
     var api = { open: open, hub: hub, letterPage: letterPage, entryCard: entryCard, round: round, practise: practise,
+      isMet: isMet, ruleMet: ruleMet, rulesOf: rulesOf, allowed: allowedWord, nextStep: nextStep, steps: STEPS, rules: RULES, going: going, introduce: introduce, logAnswer: logAnswer, newFor: newFor, learn: learn, pathThing: pathThing, nextThing: nextThing, near01: near01, playable: playable, knowScreen: knowScreen, strokePaths: strokePaths,
       status: status, counts: counts, credit: credit, miss: miss, allKnown: allKnown, maybeOpen: maybeOpen, selIds: selIds, selMode: selMode,
       state: load, save: save, _reset: _reset, _rewords: _rewords, words: words, makeCtx: makeCtx, deal: deal, make: MK, games: cfg.games, letters: LET, by: BY, cfg: cfg, cur: null, looksLike: looksLike };
     return api;

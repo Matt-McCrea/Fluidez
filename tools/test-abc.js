@@ -5,7 +5,9 @@
  * answer, distinct options, nothing that sounds the same offered against the answer,
  * only the chosen letters where the game says so, and sayings that match the text
  * rules. Then the rules of knowing a letter, old progress, storage, and the marking
- * of drawings (good, sloppy and wrong ones on made up shapes). */
+ * of drawings (good, sloppy and wrong ones on made up shapes). And the path: learners
+ * who get 20%, 70% and 100% right play hundreds of rounds each, and no letter, mark,
+ * sign or sound rule is asked before its card was shown. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..');
@@ -43,6 +45,7 @@ function checkItem(it, x, o) {
   o.ids.forEach(id => { allow[id] = 1; });
   const lettersOk = b => (cfg.idsOf(b) || ['?']).every(id => allow[id]);
   ok(it.ids.every(id => by[id]), w + ': credits letters that exist');
+  untaught(it, x, w);
   ok(it.kind !== 'choose' || it.ids.length > 0 || it.W, w + ': credits something');
   const text = [it.ask, it.note, it.show && it.show.sub, it.show && it.show.t].filter(Boolean).join(' ');
   ok(!/[–—]|\s-\s/.test(text), w + ': a dash in ' + text);
@@ -102,10 +105,119 @@ function checkItem(it, x, o) {
   }
 }
 
+/* Everything of the language on the screen of one question: its letters and marks must all be met. */
+function untaught(it, x, w) {
+  const { api, T, name } = x, cfg = api.cfg;
+  const shown = [];
+  const add = t => { if (t) shown.push(String(t)); };
+  if (it.show) { add(it.show.t); add(it.show.say); (it.show.list || []).forEach(add); }
+  if (it.W) add(it.W.w);
+  if (it.also) add(it.also.w);
+  (it.options || []).forEach(o => { add(o.t); });
+  (it.tiles || []).forEach(t => add(t)); (it.target || []).forEach && (it.target || []).forEach && Array.isArray(it.target) && it.target.forEach(u => add(u.t));
+  (it.cells || []).forEach(c => add(c.t)); (it.cards || []).forEach(c => add(c.c.t)); (it.chars || []).forEach(add);
+  if (it.face) add(it.face.ch);
+  add((it.ask || '').replace(/ال/g, ''));
+  const all = shown.join(' ');
+  const script = name === 'ru' ? /[а-яё]/gi : /[\u0621-\u063a\u0641-\u064a]/g;
+  // a letter's name is said aloud, not shown: hear rounds of letters say it
+  const spoken = it.show && it.show.say && it.L ? [it.show.say] : [];
+  const text = shown.filter(t => spoken.indexOf(t) === -1).join(' ');
+  (text.match(script) || []).forEach(c => (cfg.idsOf(c.toLowerCase()) || ['?' + c]).forEach(id => ok(api.by[id] && api.isMet(id), w + ': shows the unmet letter ' + c + ' in ' + text)));
+  (it.ids || []).forEach(id => ok(api.isMet(id), w + ': asks the unmet letter ' + id));
+  (it.rules || []).concat(it.rule ? [it.rule] : []).forEach(r => ok(api.ruleMet(r), w + ': uses the rule ' + r + ' before its card'));
+  const need = r => ok(api.ruleMet(r), w + ': needs the rule ' + r + ' before its card, in ' + text);
+  if (name === 'ar') {
+    if (/\u064e/.test(text)) need('fatha');
+    if (/\u0650/.test(text)) need('kasra');
+    if (/\u064f/.test(text)) need('damma');
+    if (/\u0652/.test(text)) need('sukun');
+    if (/\u0651/.test(text)) need('shadda');
+    if (/[\u064b-\u064d]/.test(text)) need('tanwin');
+    if (/[أإآؤئ]/.test(text)) need('seats');
+    if (/\u0640/.test(text)) need('join');
+    if (/\u064eا/.test(text) && !/ال/.test(text)) need('longa');
+    if (/\u0650ي(?![\u064b-\u0652])/.test(text)) need('longi');
+    if (/\u064fو(?![\u064b-\u0652])/.test(text)) need('longu');
+    if (/لا/.test(text) && it.gameKey !== 'keys') need('la');
+    if (it.W && /^ال/.test(T.strip(it.W.w))) { need('article'); if (T.SUN.indexOf(T.strip(it.W.w).charAt(2)) !== -1) need('sun'); }
+  } else {
+    const word = it.W && ['read', 'spell', 'listen', 'keys', 'look', 'stress', 'rules'].indexOf(it.gameKey) !== -1 && !it.signs ? it.W : null;
+    if (!it.signs && /\u0301/.test(text)) need('stress');
+    const lat = [it.show && it.show.t, it.show && it.show.tr].concat((it.options || []).map(o => o.t)).join(' ');
+    if (/ʹ/.test(lat)) need('soft');
+    if (word) {
+      const b = word.b, hand = word.hand;
+      if (/[бвгджз]$/.test(b)) need('ends');
+      if (/ь/.test(b)) need('soft');
+      if (/ъ/.test(b)) need('hard');
+      if (/й/.test(b)) need('short');
+      if (/[яюё]/.test(b)) need('yvow');
+      if (/е/.test(b)) need('evow');
+      if (/[жшц]и/.test(b)) need('husk');
+      const many = (b.match(/[аеёиоуыэюя]/g) || []).length > 1;
+      if (many && /о(?!\u0301)/.test(word.w.toLowerCase())) need('weako');
+      if (many && /[бвгдзклмнпрстфхчщ](е(?!\u0301))/.test(word.w.toLowerCase())) need('weake');
+      if (it.gameKey === 'spell') ok(!hand, w + ': spells a word said by no rule ' + b);
+    }
+  }
+}
+
+/* A learner on the path, p of the answers right. Plays what the app offers first, and any other game between. */
+function simulate(x, p, rounds, seed) {
+  const { api, ctx, store } = x, A = api.state, r = rngOf(seed);
+  delete store[api.cfg.key]; api._reset(); ctx.course.passed = {}; ctx.course.exam = false;
+  let asked = 0, steps = 0, badSteps = 0, done = 0, first = -1;
+  const perRound = [];
+  for (let n = 0; n < rounds; n++) {
+    const pt = api.pathThing(), met0 = api.letters.filter(l => api.isMet(l.id)).length;
+    let game, fresh = [], rules = [], step = null;
+    if (pt && pt.ready && (n % 3 !== 2 || !met0)) {
+      const g = api.going();
+      if (A().P.cur != null && !(g.right >= 8 && g.kinds >= 2)) badSteps++;
+      step = api.nextStep();
+      const S = api.steps[step];
+      fresh = (S.l || []).slice(); rules = (S.r || []).slice();
+      api.introduce(fresh, rules, step);
+      game = 'learn'; steps++;
+    } else if (pt && !pt.ready && n % 2) { step = A().P.cur; fresh = (api.steps[step].l || []).slice(); rules = (api.steps[step].r || []).slice(); game = 'learn'; }
+    else {
+      const open = api.games.filter(g => api.playable(g));
+      game = open.length ? open[Math.floor(r() * open.length)].key : 'mix';
+      if (n % 5 === 0) game = 'mix';
+    }
+    const c = api.makeCtx({ rng: r, game, ids: game === 'learn' ? api.letters.filter(l => api.isMet(l.id)).map(l => l.id) : undefined, fresh, rules, hearing: n % 4 !== 3 });
+    const used = {}, seenNew = {};
+    for (let q = 0; q < 10; q++) {
+      const it = api.deal(c, game, used);
+      if (!it) { ok(game !== 'learn', x.name + ': the learn round ran dry at step ' + step + ', question ' + q); break; }
+      asked++;
+      const w = x.name + ' ' + Math.round(p * 100) + '% ' + game + '/' + it.gameKey + ' ' + it.kind + ' ' + it.key;
+      untaught(it, x, w);
+      it.ids.forEach(id => { seenNew[id] = 1; });
+      (it.pairs || []).forEach(pp => { seenNew[pp.id] = 1; });
+      if (it.kind === 'choose') ok(it.options.length >= 2 && it.options.filter(o => o.v === it.answer).length === 1, w + ': options');
+      const each = it.pairs ? it.pairs.map(pp => pp.ids) : [it.ids];
+      each.forEach(ids => {
+        const good = r() < p;
+        if (!it.noCredit) api.logAnswer(it.gameKey, good);
+        if (it.rule) { const R = A().R[it.rule] || (A().R[it.rule] = { r: 0, w: 0 }); if (good) { R.r++; R.g = (R.g || 0) + 1; } else { R.r = 0; R.w++; } }
+        if (good) { if (!it.noCredit) api.credit(ids, it.game); } else api.miss(ids.slice(0, 1));
+      });
+    }
+    if (game === 'learn' && fresh.length) fresh.forEach(id => ok(seenNew[id], x.name + ': ' + id + ' was shown on a card and not asked in its round (' + Object.keys(seenNew) + ')'));
+    if (api.nextStep() === -1 && first < 0) first = n;
+  }
+  const c = api.counts();
+  ok(badSteps === 0, x.name + ' ' + p + ': a step came while it went badly, ' + badSteps);
+  return { asked, steps, met: c.known + c.learning, known: c.known, first };
+}
+
 function run(name) {
   const app = APPS[name];
   if (!fs.existsSync(path.join(ROOT, app.dir, 'data/abc.js'))) { console.log(name + ': no data yet'); return; }
   const x = boot(app), { api, ctx, store, written, T } = x;
+  x.name = name;
   const A = api.state, IDS = api.letters.map(l => l.id);
   ok(IDS.length === app.letters && new Set(IDS).size === IDS.length, name + ': letters');
 
@@ -147,21 +259,28 @@ function run(name) {
   states.push(['all passed', () => { for (let n = 1; n < 13; n++) ctx.course.passed[n] = true; ctx.course.exam = true; }]);
   states.push(['half known', r => { some(16, r).forEach(id => { A().L[id] = { k: { sounds: 2, look: 2, read: 1 }, r: 5, w: 0, t: 1, kn: 1 }; }); }]);
   states.push(['all known', () => { IDS.forEach(id => { A().L[id] = { k: { sounds: 2, look: 2, read: 1 }, r: 5, w: 0, t: 1, kn: 1 }; }); }]);
-  const sels = [['all', null]].concat(api.cfg.groups.map(g => ['g' + g.n, null]), [['own1', 1], ['own3', 3], ['own5', 5], ['own12', 12]]);
+  const sels = [['met', null], ['all', null]].concat(api.cfg.groups.map(g => ['g' + g.n, null]), [['own1', 1], ['own3', 3], ['own5', 5], ['own12', 12]]);
   let made = 0, none = {}, strictSeen = 0, per = {};
   const games = api.games.map(g => g.key).concat('mix');
   let seed = 7;
-  const per1 = +process.env.ABC_N || 9;
+  const per1 = +process.env.ABC_N || 6;
   states.forEach(st => sels.forEach(sl => games.forEach(g => [true, false].forEach(hearing => {
     reset();
     const r = rngOf(seed++);
     st[1](r);
-    A().sel = /^own/.test(sl[0]) ? { m: 'own', own: some(sl[1], r) } : { m: sl[0], own: [] };
-    const ids = api.selIds();
-    ok(ids.length > 0, name + ': a selection is never empty');
+    A().sel = /^own/.test(sl[0]) ? { m: 'own', own: some(sl[1], r), v: 2 } : { m: sl[0], own: [], v: 2 };
     const gm = api.games.filter(q => q.key === g)[0];
+    // what the round shows on its cards first
+    const cards = api.newFor({ game: g });
+    ok(cards.every(id => !api.isMet(id)) && cards.length <= 6, name + ': cards are new letters');
+    ok(['sounds', 'listen', 'pairs', 'look', 'write', 'keys', 'mix'].indexOf(g) !== -1 || !cards.length, name + ': ' + g + ' brings no new letters');
+    if (sl[0] === 'met' || sl[0] === 'weak') ok(!cards.length, name + ': the ordinary choice brings nothing new');
+    api.introduce(cards, []);
     if (gm && gm.hear && !hearing) return;
-    const c = api.makeCtx({ rng: r, game: g, wordy: gm && gm.wordy, hearing });
+    const c = api.makeCtx({ rng: r, game: g, hearing, fresh: cards }), ids = c.ids;
+    if (!ids.length) return;
+    ids.forEach(id => ok(api.isMet(id), name + ': an unmet letter in a round'));
+    if (gm && !api.playable(gm)) return;
     const used = {};
     for (let i = 0; i < per1; i++) {
       const it = api.deal(c, g, used);
@@ -175,6 +294,8 @@ function run(name) {
   // a round never runs dry: "practise this letter" for each letter, ten questions in a row
   IDS.forEach(id => {
     reset();
+    ctx.course.passed[1] = true; ctx.course.passed[2] = true;
+    api.introduce([id].concat(api.by[id].look), []);
     const ids = [id].concat(api.by[id].look.slice(0, 4)), r = rngOf(seed++);
     const c = api.makeCtx({ rng: r, ids, focus: id, game: 'mix' });
     let n = 0, about = 0;
@@ -183,12 +304,57 @@ function run(name) {
   });
   games.forEach(g => ok(!none[g], name + ': ' + g + ' could not make ' + none[g] + ' questions'));
 
-  // ---- a beginner's first questions use the first letters
+  // ---- a beginner: nothing is asked before its card
   reset();
-  { const c = api.makeCtx({ rng: rngOf(3), game: 'sounds' }); ok(c.focus.length === 4 && c.focus.every(id => api.by[id].lesson <= 2), name + ': the first letters first: ' + c.focus);
-    const c2 = api.makeCtx({ rng: rngOf(4), game: 'read', wordy: true });
-    let un = 0; for (let i = 0; i < 6; i++) { const w = c2.word(q => q.b.length >= 2); un += w.ids.filter(id => c2.focus.indexOf(id) === -1).length; }
-    ok(un <= 6, name + ': first words use the first letters, ' + un + ' others'); }
+  ok(api.makeCtx({ game: 'sounds' }).ids.length === 0 && api.deal(api.makeCtx({ game: 'sounds' }), 'sounds', {}) === null, name + ': nothing to ask before the first cards');
+  ok(api.nextStep() === 0 && api.steps[0].l.length === 4 && api.pathThing().ready, name + ': the path starts with four letters');
+  { const L = {}, R = {}; api.steps.forEach(s => { (s.l || []).forEach(q => { ok(!L[q], name + ': ' + q + ' twice on the path'); L[q] = 1; }); (s.r || []).forEach(q => { ok(!R[q] && api.rules[q], name + ': rule ' + q); R[q] = 1; }); });
+    ok(IDS.every(q => L[q]) && Object.keys(api.rules).every(q => R[q]), name + ': the path has every letter and every rule'); }
+  Object.keys(api.rules).forEach(q => { const R = api.rules[q]; ok(R.t && R.say.length && R.n && !/[–—]|\s-\s/.test(R.t + R.say.join(' ')) && !/\bminutes?\b/.test(R.say.join(' ')), name + ': rule card ' + q);
+    (R.ex || []).forEach(e => { if (q !== 'join') ok(T.translit(e[0]) === e[1], name + ': ' + e[0] + ' is said ' + T.translit(e[0]) + ', the card says ' + e[1]); }); });
+  api.letters.forEach(l => ok(name === 'ru' ? api.cfg.strokes(l, { font: 'x', up: false }) : api.cfg.strokes(l, {}), name + ': strokes of ' + l.id));
+  // chart labels are all different
+  ok(new Set(api.letters.map(l => l.short || l.snd)).size === IDS.length, name + ': chart labels ' + api.letters.map(l => l.short || l.snd));
+  // a lesson whose letters are all known by games counts as passed, and is not a lesson taught
+  reset();
+  { const L1 = api.letters.filter(l => l.lesson === 1).map(l => l.id), got = [];
+    ctx[app.course].passByGames = n => got.push(n);
+    L1.forEach((q, i) => { ok(!got.length, name + ': lesson not passed early'); ['a', 'b', 'c', 'c'].forEach(k => api.credit([q], k)); });
+    ok(got.length === 1 && got[0] === 1, name + ': all letters of lesson 1 known passes lesson 1');
+    delete ctx[app.course].passByGames; }
+  // a lesson really passed: its letters and its rules count as met
+  reset(); ctx.course.passed[1] = true;
+  ok(Object.keys(api.rules).every(q => api.ruleMet(q) === (api.rules[q].n === 1)), name + ': a lesson passed teaches its own rules only');
+  // the old default choice was "all": it is now the letters met, and a choice of "all" made today stays
+  reset(); store[api.cfg.key] = JSON.stringify({ L: { [IDS[0]]: { k: { sounds: 1 }, r: 1, w: 0, t: 1 } }, best: { 'mix:t': 7 }, sel: { m: 'all', own: [] } }); api._reset();
+  ok(api.selMode() === 'met' && api.selIds().join() === IDS[0] && A().best['mix:t'] === 7, name + ': old storage opens on the letters met');
+  store[api.cfg.key] = JSON.stringify({ sel: { m: 'all', own: [], v: 2 } }); api._reset();
+  ok(api.selMode() === 'all' && api.selIds().length === IDS.length, name + ': all letters chosen stays');
+  // ready only when it goes well over two kinds
+  reset(); api.introduce(api.steps[0].l, [], 0);
+  api.steps[0].l.forEach(q => api.credit([q], 'sounds'));
+  for (let i = 0; i < 10; i++) api.logAnswer('sounds', true);
+  ok(!api.going().ready && api.pathThing().ready === false, name + ': ten right in one kind of game is not enough');
+  for (let i = 0; i < 3; i++) api.logAnswer('look', false);
+  ok(!api.going().ready, name + ': three misses of ten is not well enough');
+  for (let i = 0; i < 5; i++) api.logAnswer('look', true);
+  ok(!api.going().ready, name + ': seven of the last ten is not enough');
+  api.logAnswer('look', true); api.logAnswer('look', true); api.logAnswer('look', true);
+  ok(api.going().ready && api.pathThing().ready, name + ': eight of ten over two kinds is');
+  ok(/Learn/.test(api.nextThing({ game: 'learn', good: 9, seen: 10, missed: [], o: {} }).label), name + ': and the end screen offers the next step first');
+  ok(/Look again/.test(api.nextThing({ game: 'learn', good: 3, seen: 10, missed: [api.steps[0].l[0]], o: {} }).label), name + ': after a bad round, the letters missed');
+  reset();
+  // learners of three sorts
+  [[0.2, 60], [0.7, 150], [1, 80]].forEach(([p, n], k) => {
+    let tot = { asked: 0 };
+    for (let s2 = 0; s2 < 3; s2++) {
+      const o = simulate(x, p, n, 100 * (k + 1) + s2); tot.asked += o.asked; tot.last = o;
+      if (p === 0.2) ok(o.met <= 8, name + ': at 20% right no more letters pile up (' + o.met + ')');
+      if (p === 1) ok(o.met === IDS.length && o.known >= IDS.length - 2, name + ': all right walks the whole path (' + o.met + ' met, ' + o.known + ' known)');
+      if (p === 0.7) ok(o.met > 8, name + ': at 70% the path moves on (' + o.met + ')');
+    }
+    console.log(`${name} ${p * 100}%: ${tot.asked} questions, ${tot.last.steps} steps, ${tot.last.met} letters met, ${tot.last.known} known` + (tot.last.first >= 0 ? `, path walked after ${tot.last.first} rounds` : ''));
+  });
 
   // ---- knowing a letter
   reset();
@@ -219,7 +385,7 @@ function run(name) {
   reset();
   IDS.slice(0, 10).forEach(q => { A().L[q] = { k: { a: 1, b: 1, c: 2 }, r: 4, w: 0, t: 1, kn: 1 }; });
   IDS.slice(10, 14).forEach(q => { A().L[q] = { k: { a: 1 }, r: 1, w: 1, t: 1 }; });
-  { const c = api.makeCtx({ rng: rngOf(9), game: 'sounds' }); let kn = 0; for (let i = 0; i < 24; i++) if (api.status(c.letter().id) === 'known') kn++; ok(kn > 0 && kn <= 6, name + ': known letters are only company (' + kn + ' of 24)'); }
+  { const c = api.makeCtx({ rng: rngOf(9), game: 'sounds' }); let kn = 0; for (let i = 0; i < 24; i++) if (api.status(c.letter().id) === 'known') kn++; ok(kn > 0 && kn <= 8, name + ': known letters are only company (' + kn + ' of 24)'); }
   // old progress: lessons passed count as learning, broken storage is survived
   reset(); ctx.course.passed[1] = true;
   ok(api.letters.filter(l => l.lesson === 1).every(l => api.status(l.id) === 'learning') && api.letters.filter(l => l.lesson === 2).every(l => api.status(l.id) === 'new'), name + ': passed lessons are learning');

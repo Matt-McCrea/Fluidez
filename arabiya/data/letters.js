@@ -144,7 +144,7 @@
       card: { how: [
         'Everything is in place. These are words from the first hundred you will meet.',
         'Read them right to left, letter by letter, then as a whole.',
-        'After this lesson comes the test. Pass it and the games open.'],
+        'After this lesson comes the letters test. Pass it and the word and grammar games open.'],
         tip: 'The vowels stay on until you know each word. Hold any word to see them again.' },
       words: [{ ar: 'نَعَم', en: 'yes' }, { ar: 'كَيْفَ', en: 'how' }, { ar: 'مَاذَا', en: 'what' }, { ar: 'مَدِينَة', en: 'city' }, { ar: 'يَوْم', en: 'day' }, { ar: 'رَجُل', en: 'man' }, { ar: 'اِمْرَأَة', en: 'woman' }, { ar: 'وَلَد', en: 'boy' }, { ar: 'بَحْر', en: 'sea' }, { ar: 'جَمِيل', en: 'beautiful' }] }
   ];

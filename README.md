@@ -2,7 +2,7 @@
 
 Learn a language at your desk, practise it on your phone.
 
-- **Desk** (`desk/es/` Fluidez, `desk/fr/` Couramment, `desk/nl/` Vlot, `desk/ru/` Svobodno, `desk/ar/` Ṭalāqa, `desk/ga/` Líofa; separate apps): a full course with lessons, a serial story, reading, dictation, translation, conversations, writing and tests. Spanish A1 to C1; French, Dutch, Russian, Arabic and Irish A1.
+- **Desk** (`desk/es/` Fluidez, `desk/fr/` Couramment, `desk/nl/` Vlot, `desk/ru/` Svobodno, `desk/ar/` Ṭalāqa, `desk/ga/` Líofa; separate apps): a full course with lessons, a serial story, reading, dictation, translation, conversations, writing and tests. Spanish A1 to C1; Irish A1 to B2; French, Dutch, Russian and Arabic A1.
 - **Phone** (`juegos/`, `francais/`, `nederlands/`, `russkiy/`, `arabiya/`, `gaeilge/`): words, verb forms, phrases and grammar in short rounds, with a Today card that practises what you last learnt at the desk.
 - **Classic** (`clasico.html`): the earlier daily-session Spanish app, described below.
 

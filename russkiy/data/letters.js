@@ -61,7 +61,7 @@
         'Every Russian word with more than one vowel has one stressed vowel, said louder and longer. Russians do not write it; this app marks it with an accent until you know the word: *ма́ма*.',
         'The capitals are bigger copies: *А К М О Т Е*. *т* and *м* are small capitals, not curly letters.'],
         tip: 'Say every word out loud, leaning on the marked vowel.' },
-      words: [W('ма\'ма', 'mum'), W('кот', 'cat'), W('там', 'there'), W('как', 'how'), W('мак', 'poppy'), W('те\'ма', 'topic'), W('коме\'та', 'comet'), W('том', 'volume (book)')] },
+      words: [W('ма\'ма', 'mum'), W('кот', 'cat'), W('там', 'there'), W('как', 'how'), W('мак', 'poppy'), W('те\'ма', 'topic'), W('коме\'та', 'comet'), W('том', 'book volume')] },
     { n: 2, title: 'В Н Р С У Х', en: 'False friends: they look English and are not', letters: ['v', 'n', 'r', 's', 'u', 'kh'],
       kinds: ['sound', 'hear', 'shape', 'read', 'build'],
       card: { how: [
@@ -111,7 +111,7 @@
       card: { how: [
         'Italic and handwritten Russian change a few shapes: *т* looks like m, *д* like g, *и* like u, *п* like n.',
         'Signs, menus and books use italics often. Read the word, not the shape you expect.',
-        'After this lesson comes the test. Pass it and the games open.'],
+        'After this lesson comes the letters test. Pass it and the word and grammar games open.'],
         tip: 'The stress marks stay until you know each word.' },
       words: [W('спаси\'бо', 'thank you'), W('пожа\'луйста', 'please'), W('здра\'вствуйте', 'hello (polite)'), W('извини\'те', 'excuse me'), W('Москва\'', 'Moscow'), W('рестора\'н', 'restaurant'), W('метро\'', 'metro'), W('апте\'ка', 'pharmacy'), W('доро\'га', 'road'), W('и\'мя', 'first name')] }
   ];

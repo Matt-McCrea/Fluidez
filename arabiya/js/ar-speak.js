@@ -317,8 +317,8 @@ window.ARSpeak = (function () {
     var H = window.ARHuruf;
     var w = el('div', 'arc arc-first arc-talk');
     w.appendChild(modeToggle());
-    var hc = window.ARArcade && window.ARArcade.hoyCard ? window.ARArcade.hoyCard() : null;
-    if (hc) w.appendChild(hc);
+    var hoyAt = el('div');
+    w.appendChild(hoyAt);
     // the weekly check shows on Talk as well, since Talk is where the app opens
     var g0 = window.ARArcade && window.ARArcade.guideNode ? window.ARArcade.guideNode() : null;
     if (g0) { w.appendChild(g0); w.classList.add('arc-guided'); }
@@ -328,7 +328,7 @@ window.ARSpeak = (function () {
     w.appendChild(brand);
     w.appendChild(el('p', 'arc-sub', H && H.unlocked()
       ? 'Talk: packs, conversations and phrases, led by the sound. Switch to Script for the games and the letters.'
-      : 'You can start speaking Arabic now, and learn the letters alongside. Switch to Script for the letters. The games open when you pass the letters test.'));
+      : 'You can start speaking Arabic now, and learn the letters alongside. Switch to Script for the letters course. The word and grammar games open when you know the letters.'));
     if (window.ARAbc) w.appendChild(window.ARAbc.entryCard());
     section(w, false);
     if (window.ARConvo) window.ARConvo.section(w, focus(), function () { nav.board(); });
@@ -347,6 +347,7 @@ window.ARSpeak = (function () {
     }
     var bl = window.ARArcade && window.ARArcade.backupLink ? window.ARArcade.backupLink() : null;
     if (bl) w.appendChild(bl);
+    if (window.ARArcade && window.ARArcade.hoyPlace) window.ARArcade.hoyPlace(hoyAt, w);
     show(w);
   }
 

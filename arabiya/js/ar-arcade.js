@@ -173,7 +173,7 @@
     top.appendChild(button('arc-gear', '⚙', settings, 'Settings'));
     wrap.appendChild(top);
     if (SK) wrap.appendChild(SK.modeToggle());
-    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
+    var hoyAt = el('div'); wrap.appendChild(hoyAt);
 
     // the one thing to do next, spotlit: a move up, else the weekly check
     var g0 = guideNode();
@@ -192,6 +192,7 @@
 
     wrap.appendChild(el('div', 'arc-foot',
       'Verb forms: Qutrub (Taha Zerrouki). Word order: CAMeL Arabic frequency lists. Noto Naskh Arabic (OFL).'));
+    hoyPlace(hoyAt, wrap);
     var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
@@ -760,7 +761,7 @@
     c.appendChild(el('b', null, 'Go over what your level covers'));
     c.appendChild(el('span', 'arc-check-s', 'Three sentences each, no clock. Two wrong and it stops there: that is the one to practise.'));
     var row = el('div', 'arc-check-row');
-    row.appendChild(button('arc-btn on', 'Start · 3 min', checkRun));
+    row.appendChild(button('arc-btn on', 'Start', checkRun));
     row.appendChild(button('arc-btn', 'Later', function () { window.ARCheck.snooze(); board(); }));
     c.appendChild(row);
     return c;
@@ -1266,13 +1267,20 @@
     }
     return window.Hoy.card();
   }
+  /* The Today card on top for a learner with a place on the desk course, else at the foot of the screen. */
+  function hoyPlace(topAt, foot) {
+    var c = hoyCard();
+    if (!c) return;
+    foot.appendChild(c);
+    if (window.Hoy.load) window.Hoy.load(function (ok) { if (ok && window.Hoy.position && window.Hoy.position()) topAt.appendChild(c); });
+  }
   function backupOpen() {
     pushView('backup');
     window.Backup.open(host(), { ns: 'talaqa.', name: 'Ṭalāqa', lang: 'en', top: function (t) { return topBar(t); } });
   }
   function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
 
-  window.ARArcade = { hoyCard: hoyCard, backupLink: backupLink, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
+  window.ARArcade = { hoyCard: hoyCard, hoyPlace: hoyPlace, backupLink: backupLink, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
     GAMES: GAMES, checkCard: checkCard, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, levelPicker: levelPicker, settings: settings, startShelf: startShelf };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

@@ -36,7 +36,7 @@ Builds added: `tools/desk/build-grammar.js <lang>`, `tools/desk/build-search.js 
 - Spanish lesson practice scripts and the sentence bank were not part of the truth review.
 - "Send to Juegos" for saved words works only as a list to copy until sync exists.
 - The published site is large (about 845 MB; Pages allows 1 GB). More voices should go in their own repo.
-- A2 and above for the five other languages.
+- A2 and above for French, Dutch, Russian and Arabic (Irish reaches B2 since 1 Dec).
 
 ## The voice pass (1 Dec 2026)
 Matthew highlighted five pages in the review copy (tools/review, docs/desktop/REVIEW.md; 28 marks, filed as review/es/round-1.json). The rules drawn from them are docs/desktop/VOICE-GUIDE.md. All 599 Spanish lessons and the 180 lessons of the other five desks were rewritten to it (writers' brief: VOICE-PASS.md, three model lessons: tools/desk/voice-gold.json), and the 97 Spanish unit titles, goals and can-do lists.
@@ -45,3 +45,11 @@ Matthew highlighted five pages in the review copy (tools/review, docs/desktop/RE
 - Again for a next round: `node tools/desk/voice.js export <lang> <dir>`, write patches, `check`, `apply`; `node tools/review/new-round.js es` files the marks and opens the next round.
 - New sentences only: `build-audio.py <lang> --add` puts them in a small extra bundle.
 - Not rewritten: grammar pages (already plain), stories, texts, writing prompts, conversations, the phone apps' own text. No second reader went over the rewrites; samples were read in the main session.
+
+## Irish to B2 and the alphabet games (1 Dec 2026)
+- **Irish desk:** 68 units (A1 12, A2 16, B1 18, B2 22), 208 lessons, a listening piece and a speaking page in each new unit, find-the-mistake work, 98 grammar pages, ten practice rooms, an Irish proofreader (desk/ga/proof.js). Decisions docs/irish/PLAN.md, rulings CONSISTENCY.md, checker VERIFY.md, briefs beside them. Sources tools/desk/src/ga (outline-*.json, ch13 to ch68, grammar-part1/2.json).
+- **Líofa:** 13 new grammar games, a card per topic, 3,540 words, 1,418 phrases, voices for phrases and A1 and A2 words.
+- **How made:** outline, one Opus writer for two or three units, machine checks (gate, verify.js), a second Opus reader against the Caighdeán 2017 and Ó Dónaill, three consistency passes, two learner walks and their fixes.
+- **Rebuild Irish:** build.js ga, build-grammar.js ga, build-search.js ga, build-packs.js ga, tools/ga/build-rooms.js, gate.js ga, check-models.js ga, build-audio.py ga (AAC 20 kbit), build.js ga again.
+- **Alphabet games:** shared/abc.js with russkiy/js/ru-abc.js and arabiya/js/ar-abc.js; spec docs/alphabet-games.md; tools/test-abc.js.
+- **Open:** no human native reader; one pass of each reader only; the site is about 940 MB of 1 GB, so further voices need their own repo or re-encoding; the spoken quarter needs a partner; dialect accents cannot be voiced; An Gramadóir not used.

@@ -66,12 +66,16 @@ window.RUBukvy = (function () {
   /* Every letter known in the letters games: the games open exactly as after the test. */
   function openAll() {
     var s = load();
-    s.started = true; s.exam.passed = true;
-    lessons().forEach(function (l) { s.passed[l.n] = true; });
+    s.started = true; s.exam.passed = true; s.exam.by = 'games';
+    lessons().forEach(function (l) { if (!s.passed[l.n]) s.passed[l.n] = 'games'; });
     if (!window.Profile.placed()) window.Profile.set('A1');
     window.Profile.markPlaced();
     save();
   }
+  /* Every letter of a lesson known in the letter games: the lesson counts as passed. Its cards were
+   * not read, though, so its sound rules are not counted as taught (lessonTaught). */
+  function passByGames(n) { var s = load(); if (lessonN(n) && !s.passed[n]) { s.passed[n] = 'games'; save(); } }
+  function lessonTaught(n) { var s = load(); return s.passed[n] === true || (!!s.exam.passed && s.exam.by !== 'games'); }
   function gamesCard(w) { if (window.RUAbc) w.appendChild(window.RUAbc.entryCard()); }
 
   // ---- item building ----------------------------------------------------------------
@@ -114,7 +118,7 @@ window.RUBukvy = (function () {
     if (!wr) return null;
     return base({ id: 'b:l:' + L.id, prompt: L.ch, pRu: true, pBig: true, level: 'full', sub: 'Which sound is it?',
       answer: L.tr, ansLatin: true, options: shuffle([L.tr].concat(wr), rng), optRu: false,
-      promptSay: say, say: say, note: L.name + ': ' + L.say, ru: L.ch, drill: 'letter' });
+      say: say, note: L.name + ': ' + L.say, ru: L.ch, drill: 'letter' });
   }
   /* A capital and its small letter: given one, pick the other. */
   function shapeItem(L, pool, rng) {
@@ -318,7 +322,7 @@ window.RUBukvy = (function () {
     brand.appendChild(UI.ru('Свобо́дно', 'big'));
     brand.appendChild(el('div', 'arc-brand', 'Svobodno'));
     w.appendChild(brand);
-    w.appendChild(el('p', 'arc-sub', 'You can start speaking Russian now, and learn the letters alongside. The games open when you pass the letters test.'));
+    w.appendChild(el('p', 'arc-sub', 'You can start speaking Russian now, and learn the letters alongside. The word and grammar games open when you know the letters: pass the letters test, or learn them all in the letter games.'));
     if (window.RUSpeak) window.RUSpeak.section(w, true);
     w.appendChild(strandHead(NAME.en, NAME.ru, NAME.tr));
     var b1 = button('arc-mode on', null, function () { load().started = true; save(); nav.push('card'); lessonCard(1); });
@@ -326,7 +330,7 @@ window.RUBukvy = (function () {
     b1.appendChild(el('span', null, 'Start with lesson 1: the first letters'));
     var b2 = button('arc-mode', null, function () { load().started = true; save(); nav.push('exam'); examIntro(); });
     b2.appendChild(el('b', null, 'I can read Russian'));
-    b2.appendChild(el('span', null, 'Take the exit test: ' + EXAM + ' questions, ' + EXAM_PASS + ' to open the games'));
+    b2.appendChild(el('span', null, 'Take the letters test: ' + EXAM + ' questions, ' + EXAM_PASS + ' to open the word and grammar games'));
     var row = el('div', 'arc-modes');
     row.appendChild(b1); row.appendChild(b2);
     gamesCard(w);
@@ -341,7 +345,7 @@ window.RUBukvy = (function () {
     if (!open && window.RUSpeak) w.appendChild(window.RUSpeak.modeToggle());
     w.appendChild(el('p', 'arc-sub', open
       ? 'The Cyrillic course. Lessons stay open for review.'
-      : 'Seven lessons. Pass each round with 8 of 10 to open the next. Pass the exit test to open the games.'));
+      : 'Seven lessons. Pass each round with 8 of 10 to open the next. The letter games share this progress: a lesson you pass counts its letters as met, and a lesson counts as passed once you know all its letters there. Pass the letters test, or know every letter, and the word and grammar games open.'));
     gamesCard(w);
     var list = el('div', 'arc-picks');
     lessons().forEach(function (l) {
@@ -358,12 +362,12 @@ window.RUBukvy = (function () {
     });
     w.appendChild(list);
     if (window.RU_CARDS && window.RU_CARDS.stress) {
-      w.appendChild(button('arc-wtbtn', 'Read about stress', function () { if (window.RUArcade) window.RUArcade.cardScreen('stress'); }));
+      w.appendChild(button('arc-wtbtn hr-after', 'Read about stress', function () { if (window.RUArcade) window.RUArcade.cardScreen('stress'); }));
     }
     if (open) {
       w.appendChild(button('arc-wtbtn', 'Review the letters and words (10 questions)', function () { reviewRound(); }));
     }
-    w.appendChild(button('arc-wtbtn', open ? 'Take the exit test again' : 'Skip to the exit test', function () { nav.push('exam'); examIntro(); }));
+    w.appendChild(button('arc-wtbtn', open ? 'Take the letters test again' : 'Skip to the letters test', function () { nav.push('exam'); examIntro(); }));
     show(w);
   }
 
@@ -454,7 +458,7 @@ window.RUBukvy = (function () {
           box.appendChild(el('div', 'g-over-verdict pb', 'Lesson ' + n + ' passed: ' + r.right + ' of ' + r.seen));
           var nextL = lessonN(n + 1);
           if (nextL) box.appendChild(button('arc-btn on', 'Next lesson →', function () { nav.push('card'); lessonCard(n + 1); }));
-          else box.appendChild(button('arc-btn on', 'Take the exit test →', function () { nav.push('exam'); examIntro(); }));
+          else box.appendChild(button('arc-btn on', 'Take the letters test →', function () { nav.push('exam'); examIntro(); }));
         } else {
           box.appendChild(el('div', 'g-over-verdict', r.right + ' of ' + r.seen + ' right. ' + PASS + ' are needed to pass.'));
           box.appendChild(button('arc-btn', 'Read the card again', function () { nav.push('card'); lessonCard(n); }));
@@ -480,12 +484,12 @@ window.RUBukvy = (function () {
 
   function examIntro() {
     var w = wrapEl();
-    w.appendChild(top('Exit test', function () { nav.back(); }));
-    w.appendChild(el('p', 'arc-sub', EXAM + ' questions over every kind: sounds, shapes, reading, spelling and stress. Get ' + EXAM_PASS + ' right and the games open. ' + EXAM_A2 + ' or more starts you at A2.'));
+    w.appendChild(top('Letters test', function () { nav.back(); }));
+    w.appendChild(el('p', 'arc-sub', EXAM + ' questions over every kind: sounds, shapes, reading, spelling and stress. Get ' + EXAM_PASS + ' right and the word and grammar games open. ' + EXAM_A2 + ' or more starts you at A2.'));
     var row = el('div', 'arc-modes');
     var b = el('button', 'arc-mode on');
     b.type = 'button';
-    b.appendChild(el('b', null, 'Start the exit test'));
+    b.appendChild(el('b', null, 'Start the letters test'));
     b.appendChild(el('span', null, 'No clock'));
     b.addEventListener('click', startExam);
     row.appendChild(b);
@@ -496,7 +500,7 @@ window.RUBukvy = (function () {
   function startExam() {
     var deal = examDealer();
     runCfg({
-      key: 'bukvy:x', title: 'Exit test', kind: 'bukvy', hue: HUE, count: EXAM, duration: null,
+      key: 'bukvy:x', title: 'Letters test', kind: 'bukvy', hue: HUE, count: EXAM, duration: null,
       draw: function (rng) { return deal(rng); },
       againLabel: 'Take it again', again: startExam,
       onExit: function () { if (unlocked()) nav.board(); else path(); },
@@ -505,13 +509,13 @@ window.RUBukvy = (function () {
         s.exam.best = Math.max(s.exam.best || 0, r.right);
         s.exam.last = r.right; s.exam.at = Date.now();
         if (r.right >= EXAM_PASS) {
-          s.exam.passed = true;
+          s.exam.passed = true; delete s.exam.by;
           lessons().forEach(function (l) { s.passed[l.n] = true; });
           window.Profile.set(r.right >= EXAM_A2 ? 'A2' : 'A1');
           window.Profile.markPlaced();
           save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The games are open, starting at ' + window.Profile.current() + '.'));
-          box.appendChild(button('arc-btn on', 'Open the games →', function () { nav.board(); }));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open, starting at ' + window.Profile.current() + '.'));
+          box.appendChild(button('arc-btn on', 'Open the word and grammar games →', function () { nav.board(); }));
         } else {
           save();
           box.appendChild(el('div', 'g-over-verdict', r.right + ' of ' + r.seen + '. ' + EXAM_PASS + ' are needed.'));
@@ -528,7 +532,7 @@ window.RUBukvy = (function () {
   }
 
   return {
-    init: init, state: state, unlocked: unlocked, started: started, openAll: openAll, lessonOpen: lessonOpen, lessonDone: lessonDone,
+    init: init, state: state, unlocked: unlocked, started: started, openAll: openAll, passByGames: passByGames, lessonTaught: lessonTaught, lessonOpen: lessonOpen, lessonDone: lessonDone,
     firstOpen: firstOpen, path: path, markStarted: markStarted, lessonCard: lessonCard, startLessonRound: startLessonRound,
     reviewRound: reviewRound, examIntro: examIntro, startExam: startExam,
     lessonDealer: lessonDealer, examItems: examItems, make: make, PASS: PASS, EXAM: EXAM, EXAM_PASS: EXAM_PASS, EXAM_A2: EXAM_A2,

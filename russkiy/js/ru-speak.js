@@ -296,8 +296,8 @@ window.RUSpeak = (function () {
     var H = window.RUBukvy;
     var w = el('div', 'arc arc-first arc-talk');
     w.appendChild(modeToggle());
-    var hc = window.RUArcade && window.RUArcade.hoyCard ? window.RUArcade.hoyCard() : null;
-    if (hc) w.appendChild(hc);
+    var hoyAt = el('div');
+    w.appendChild(hoyAt);
     // the weekly check shows on Talk as well, since Talk is where the app opens
     var g0 = window.RUArcade && window.RUArcade.guideNode ? window.RUArcade.guideNode() : null;
     if (g0) { w.appendChild(g0); w.classList.add('arc-guided'); }
@@ -307,7 +307,7 @@ window.RUSpeak = (function () {
     w.appendChild(brand);
     w.appendChild(el('p', 'arc-sub', H && H.unlocked()
       ? 'Talk: packs, conversations and phrases, led by the sound. Switch to Script for the games and the letters.'
-      : 'You can start speaking Russian now, and learn the letters alongside. Switch to Script for the letters. The games open when you pass the letters test.'));
+      : 'You can start speaking Russian now, and learn the letters alongside. Switch to Script for the letters course. The word and grammar games open when you know the letters.'));
     if (window.RUAbc) w.appendChild(window.RUAbc.entryCard());
     section(w, false);
     if (window.RUConvo) window.RUConvo.section(w, focus(), function () { nav.board(); });
@@ -326,6 +326,7 @@ window.RUSpeak = (function () {
     }
     var bl = window.RUArcade && window.RUArcade.backupLink ? window.RUArcade.backupLink() : null;
     if (bl) w.appendChild(bl);
+    if (window.RUArcade && window.RUArcade.hoyPlace) window.RUArcade.hoyPlace(hoyAt, w);
     show(w);
   }
 
