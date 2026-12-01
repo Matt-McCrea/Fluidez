@@ -3,7 +3,7 @@
  * sw.js (tools/test-francais-app.js checks), so the screen says which code runs.
  * ========================================================================== */
 window.Perf = (function () {
-  var BUILD = 'v9dca9323';
+  var BUILD = 'v5b09b874';
   var LIMIT = 40;
   var log = [];
   var now = (typeof performance !== 'undefined' && performance.now)

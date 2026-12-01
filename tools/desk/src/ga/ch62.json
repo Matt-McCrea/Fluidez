@@ -471,7 +471,7 @@
     {
      "kind": "gap",
      "title": "Being, going, coming",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Chuaigh siad ___ go Conamara ar an mbus. (west)",
@@ -532,6 +532,23 @@
        "x": "den",
        "en": "The garden is behind the house.",
        "why": "Taobh thiar de, and de + an is den."
+      },
+      {
+       "q": "Tá ___ sa deichiú líne. (error)",
+       "x": "earráid",
+       "en": "There is an error in the tenth line.",
+       "why": "Error: earráid.",
+       "alts": [
+        "botún",
+        "meancóg",
+        "dearmad"
+       ]
+      },
+      {
+       "q": "Tá an ___ dífhostaíochta ag titim. (rate)",
+       "x": "ráta",
+       "en": "The unemployment rate is falling.",
+       "why": "Rate: ráta."
       }
      ]
     },
@@ -1007,7 +1024,7 @@
         "Is drochaimsir í."
        ],
        "answer": 1,
-       "why": "Ann means there is bad weather."
+       "why": "There is bad weather: tá drochaimsir ann."
       },
       {
        "q": "ten degrees",
@@ -1084,7 +1101,7 @@
     {
      "kind": "gap",
      "title": "The forecast",
-     "help": "One word in each gap. A word in brackets goes into its right form.",
+     "help": "One word in each gap. A word in brackets goes into its right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Beidh an teocht idir trí ___ agus sé chéim. (céim)",
@@ -1145,6 +1162,18 @@
        "x": "athraíonn",
        "en": "If the wind changes, we won't go out.",
        "why": "Má takes the present."
+      },
+      {
+       "q": "Bhí an ___ os cionn deich faoin gcéad an bhliain sin. (inflation)",
+       "x": "boilsciú",
+       "en": "Inflation was above ten percent that year.",
+       "why": "Inflation: boilsciú."
+      },
+      {
+       "q": "Tá an ___ faoi bhun deich míle euro. (profit)",
+       "x": "brabús",
+       "en": "The profit is below ten thousand euro.",
+       "why": "Profit: brabús."
       }
      ]
     },
@@ -1199,7 +1228,7 @@
         "Tá an ghaoth ón iardheisceart.",
         "Tá an ghaoth ag séideadh ón iardheisceart."
        ],
-       "why": "Aniar aneas means coming from."
+       "why": "A wind comes from a place: aniar aneas."
       },
       {
        "en": "It will be twelve degrees in the middle of the day.",
@@ -1684,7 +1713,7 @@
     {
      "kind": "gap",
      "title": "Back again",
-     "help": "One word in each gap. A word in brackets goes into its right form.",
+     "help": "One word in each gap. A word in brackets goes into its right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá na gnáthóga ___ scriosadh.",
@@ -1755,6 +1784,21 @@
        "x": "anuas",
        "en": "He came down from the hill with news.",
        "why": "Anuas means down from above."
+      },
+      {
+       "q": "Tá ___ leathmhilliún euro sa bhuiséad. (surplus)",
+       "x": "farasbarr",
+       "en": "There is a surplus of half a million euro in the budget.",
+       "why": "Surplus: farasbarr.",
+       "alts": [
+        "barrachas"
+       ]
+      },
+      {
+       "q": "Táthar ag súil go bhfásfaidh an ___. (economy)",
+       "x": "geilleagar",
+       "en": "It is expected that the economy will grow.",
+       "why": "Economy: geilleagar."
       }
      ]
     },
@@ -1855,7 +1899,8 @@
         "Níl truailliú ar bith ag baint le fuinneamh gaoithe.",
         "Níl truailliú ag baint le fuinneamh gaoithe.",
         "Níl aon truailliú ag baint le fuinneamh na gaoithe.",
-        "Ní bhaineann aon truailliú le fuinneamh gaoithe."
+        "Ní bhaineann aon truailliú le fuinneamh gaoithe.",
+        "Níl truailliú ar bith ag baint le fuinneamh na gaoithe."
        ],
        "why": "Ag baint le means connected with."
       },
@@ -1949,7 +1994,7 @@
        "bad": "Bhí drochaimsir an tráthnóna sin.",
        "x": "Bhí drochaimsir ann an tráthnóna sin.",
        "en": "The weather was bad that evening.",
-       "why": "Ann means there was bad weather."
+       "why": "There was bad weather: bhí drochaimsir ann."
       },
       {
        "bad": "Ach fillfidh mé ar an oilean sin arís.",

@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 't5d6a5e7b';
+var CACHE_VERSION = 'te9a24c7b';
 var CACHE_NAME = 'svobodno-' + CACHE_VERSION;
 /* Audio bundles are named by their content hash, so they never go stale: they live
  * in their own cache that a new version keeps, and nothing is downloaded twice. */
@@ -23,6 +23,7 @@ var ASSETS = [
   './index.html',
   './manifest.json',
   './css/svobodno.css',
+  '../shared/play.css',
   './fonts/hand.woff2',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
@@ -56,6 +57,8 @@ var ASSETS = [
   './data/gaps-prilag.js',
 
   './js/ru-items.js',
+  '../shared/round.js',
+  '../shared/shelf.js',
   './js/gameround.js',
   './js/ru-bukvy.js',
   './js/ru-convo.js',

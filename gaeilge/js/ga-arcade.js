@@ -1,20 +1,19 @@
 /* ============================================================================
  * GA ARCADE: Líofa's whole application layer (ported from Fluidez js/arcade.js).
  *
- *   1. THE BOARD. A big Imir (the mix), a row of three (Briathra, Focail, Frásaí) and
- *      Conversations, then the grammar games under English headings by what they train
- *      (GROUPS), each with the bands it covers. Every game plays at every level. A tile whose
- *      bank is empty says "ag teacht" and is not tappable: a missing bank never crashes.
- *   2. THE SHEET: Go réidh (10 questions, no clock) or In aghaidh an chloig (60 s),
- *      and a tense / topic picker.
- *   3. DO DHUL CHUN CINN: progress panel, the word test (Triail focal), the weekly
- *      check, the cards (GA_CARDS) and a placement test on first open.
+ *   1. THE HOME, short: Today, the weekly check when it is time, Play, the four main tiles, the grammar games at
+ *      the learner's level, and the pages All games, Progress and Settings. A tile whose bank is empty says
+ *      "coming soon": a missing bank never crashes. The screens all six apps share are in ../shared/shelf.js.
+ *   2. THE SHEET: ten calm questions first, or 60 seconds against the clock, and a tense / topic picker.
+ *   3. PROGRESS: the panel, the word test, the weekly check, the cards (GA_CARDS); on first open a welcome and,
+ *      for those who want it, a level test.
  *   4. A service worker of its own that looks for updates whenever the app returns.
  * Everything keeps to localStorage keys that start `liofa.`.
  * ========================================================================== */
 (function () {
-  var UI = window.UI, GS = window.GameScore, GI = window.GAItems, GC = window.GACore;
+  var UI = window.UI, GS = window.GameScore, GI = window.GAItems, GC = window.GACore, SH = window.Shelf;
   var T = UI.t;
+  SH.init({ lang: 'ga' });
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -61,7 +60,7 @@
   // every screen starts at its top
   function toTop() { try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   function screen() { var h = host(); clear(h); toTop(); return h; }
-  var bi = UI.bi;                           // a title: English, with its Irish beside it
+  var bi = SH.title;                           // a title: English, with its Irish beside it
   function biEl(tag, cls, en, ga) { return bi(el(tag, cls), en, ga); }
   function biButton(cls, en, ga, fn) { var b = button(cls, null, fn); return bi(b, en, ga); }
   function num(n) { return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
@@ -204,105 +203,75 @@
     if (window.Profile && !window.Profile.placed() && !loadArc().noPlace) { welcome(); return; }
     screen();
     autoMoveUp();
-    var wrap = el('div', 'arc');
-
-    var top = el('div', 'arc-top');
-    top.appendChild(el('div', 'arc-brand', 'Líofa'));
-    top.appendChild(button('arc-level', band() + ' ▾', function () { levelPicker(); }, 'Change level'));
-    wrap.appendChild(top);
-    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
-
-    // the one thing to do next, spotlit: a move up, else the weekly check
-    var g0 = guideNode();
-    if (g0) wrap.appendChild(g0);
-    var ec = earlierCard(); if (ec) wrap.appendChild(ec);
-    wrap.appendChild(imirCard(GAMES[0]));
-
-    var withConvos = !!(window.GAConvo && window.GAConvo.all().length);
-    var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
-    if (withConvos) main.appendChild(convoTile());
-    wrap.appendChild(main);
+    var lvl = bandIx(), nov = GI.novice(), withConvos = !!(window.GAConvo && window.GAConvo.all().length);
+    var mine = [];
     GROUPS.forEach(function (gr) {
-      var hd = el('h3', 'arc-grp');
-      bi(hd, gr.en, gr.ga);
-      wrap.appendChild(hd);
-      wrap.appendChild(tileRow('arc-grid arc-row4 arc-grams' + (gr.games.length % 2 ? ' arc-odd' : ''), gr.games.map(gameByKey)));
+      gr.games.forEach(function (k) {
+        var g = gameByKey(k), sp = GI.bandSpan(g.kind);
+        if (sp && GC.bandIndex(sp[0]) <= lvl) mine.push(g);
+      });
     });
-    wrap.appendChild(progressPanel());
-
-    wrap.appendChild(el('div', 'arc-foot',
-      'Verb forms: BuNaMo, Foras na Gaeilge (ODbL). Word order: Irish Word Frequency List, Michal Měchura (ODbL).'));
-    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
-    var bl = backupLink(); if (bl) wrap.appendChild(bl);
+    var main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
+    if (withConvos) main.push(convoTile());
+    var due = playable(GAMES[0]) ? dueCount() : 0;
+    h.appendChild(SH.home({
+      brand: 'Líofa', level: band(), onLevel: function () { levelPicker(); },
+      hoy: hoyCard(), novice: nov, cards: [guideNode()],
+      play: { en: 'Play', foreign: 'Imir', hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
+        text: nov ? 'Words, phrases and the present' : 'A bit of everything',
+        note: due ? due + ' to go over' : nov ? '' : 'Verbs, words, phrases and grammar' },
+      main: main,
+      games: mine.map(function (g) { return tileOf(g, true); }),
+      rows: [SH.row('All games', String(GAMES.length - 4) + ' grammar games', function () { allGames(); }),
+        SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }),
+        SH.row('Settings', 'voice, tones, backup', function () { settings(); })]
+    }));
+  }
+  // what is due today, words, phrases and sentences together
+  function dueCount() {
+    var n = 0, S = window.SRS, s = {}, td = S.today();
+    try { s = JSON.parse(localStorage.getItem(S.KEY)) || {}; } catch (e) {}
+    Object.keys(s).forEach(function (id) { var c = s[id]; if (c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
+    return n;
+  }
+  function tileOf(g, badge) {
+    var sp = badge ? GI.bandSpan(g.kind) : null;
+    return { en: g.en, foreign: g.ga, hue: g.hue, soon: !playable(g), on: function () { sheet(g); },
+      bands: sp ? (sp[0] === sp[1] ? sp[0] : sp[0] + ' to ' + sp[1]) : null, above: !!(sp && GC.bandIndex(sp[0]) > bandIx()) };
+  }
+  function allGames(noPush) {
+    if (noPush) VIEW = 'all'; else pushView('all', function () { allGames(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('All games', 'Gach cluiche'));
+    wrap.appendChild(el('p', 'arc-sub', 'Every game plays at every level. The tag says what it covers.'));
+    GROUPS.forEach(function (gr) {
+      wrap.appendChild(bi(el('h3', 'arc-grp'), gr.en, gr.ga));
+      wrap.appendChild(SH.tiles('arc-games', gr.games.map(function (k) { return tileOf(gameByKey(k), true); })));
+    });
     h.appendChild(wrap);
   }
-
-  function tileRow(cls, games) {
-    var grid = el('div', cls);
-    games.forEach(function (g) {
-      var mk = shelfStats(g), p = mk.p;
-      var ok = playable(g);
-      var tile = el('button', 'arc-tile');
-      tile.type = 'button';
-      tile.style.setProperty('--g', g.hue);
-      if (!ok) tile.disabled = true;
-      tile.appendChild(el('span', 'arc-name', g.en));
-      tile.appendChild(el('span', 'arc-en', g.ga));
-      var span = cls.indexOf('arc-grams') !== -1 ? GI.bandSpan(g.kind) : null;
-      if (span) tile.appendChild(bandBadge(span));
-      if (!ok) {
-        tile.appendChild(el('span', 'arc-soon', 'coming soon'));
-      } else {
-        tile.appendChild(el('span', 'arc-pb' + (p.pb ? '' : ' none'), p.pb ? num(p.pb) : 'no record'));
-        if (p.pb) tile.appendChild(el('span', 'arc-pb-k', mk.label ? 'record · ' + mk.label : 'record'));
-        if (p.scores.length > 1) tile.appendChild(spark(p.scores, g.hue, 120, 20));
-        tile.addEventListener('click', function () { sheet(g); });
-        if (p.plays) {
-          var data = button('arc-data', '≡', function (e) { e.stopPropagation(); stats(mk.g); }, 'Stats: ' + g.en);
-          tile.appendChild(data);
-        }
-      }
-      grid.appendChild(tile);
-    });
-    return grid;
+  function progressPage(noPush) {
+    if (noPush) VIEW = 'progress'; else pushView('progress', function () { progressPage(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('Progress', 'Do dhul chun cinn'));
+    wrap.appendChild(progressPanel());
+    h.appendChild(wrap);
+  }
+  function settings(noPush) {
+    if (noPush) VIEW = 'settings'; else pushView('settings', function () { settings(true); });
+    var h = screen();
+    h.appendChild(SH.settings({ top: topBar('Settings', 'Socruithe'), voice: true, tones: GS,
+      rows: [SH.row('Your level', band(), function () { levelPicker(); }), window.Backup ? SH.row('Backup', '', backupOpen) : null],
+      foot: 'Verb forms: BuNaMo, Foras na Gaeilge (ODbL). Word order: Irish Word Frequency List, Michal Měchura (ODbL).' }));
   }
 
-  /* The bands a game covers: "A2 to B2". Softer when the game starts above the learner's level
-   * (it still plays). */
-  function bandBadge(span) {
-    var b = el('span', 'arc-bands', span[0] === span[1] ? span[0] : span[0] + ' to ' + span[1]);
-    if (GC.bandIndex(span[0]) > bandIx()) b.className += ' above';
-    b.setAttribute('aria-label', 'Level ' + b.textContent);
-    return b;
-  }
+
 
   /* ---- records per shape (one for each clock mode) ---------------------------------- */
   function modeKey(g, m) { return g.key + ':' + m; }
-  function shelfStats(g) {
-    var pc = GS.profileOf(modeKey(g, 'c')), pt = GS.profileOf(modeKey(g, 't'));
-    var useT = !pc.plays && pt.plays;
-    var p = useT ? pt : pc;
-    p = Object.assign({}, p, { plays: pc.plays + pt.plays });
-    var sg = { key: modeKey(g, useT ? 't' : 'c'), ga: g.ga, en: g.en, rule: g.rule, hue: g.hue };
-    return { p: p, g: sg, label: p.pb ? (useT ? 'ten questions' : 'against the clock') : null };
-  }
 
-  function imirCard(g) {
-    var mk = shelfStats(g), ok = playable(g);
-    var c = el('button', 'arc-jugar');
-    c.type = 'button';
-    c.style.setProperty('--g', g.hue);
-    if (!ok) c.disabled = true;
-    c.appendChild(biEl('span', 'arc-jugar-k', g.en, g.ga));
-    c.appendChild(el('span', 'arc-jugar-t', 'A bit of everything'));
-    c.appendChild(el('span', 'arc-jugar-s', !ok ? 'coming soon'
-      : mk.p.pb ? 'record ' + num(mk.p.pb) + ' · ' + mk.label : 'Verbs, words, phrases and grammar'));
-    if (ok) c.addEventListener('click', function () { sheet(g); });
-    return c;
-  }
 
   /* ---- the sheet: which mode, and which tenses or topics ----------------------------- */
-  function lastMode() { var a = loadArc(); return a.mode === 't' || a.mode === 'c' ? a.mode : 't'; }
   function chosen(key) { var a = loadArc(); return (a.sel && a.sel[key]) || []; }
   function saveChosen(key, ts) { var a = loadArc(); a.sel = a.sel || {}; a.sel[key] = ts; saveArc(a); }
   function chosenWordTheme() {
@@ -367,7 +336,8 @@
     wrap.style.setProperty('--g', g.hue);
     wrap.appendChild(topBar(g.en, g.ga));
     wrap.appendChild(el('p', 'arc-sub', g.rule));
-    var gspan = GI.GAME_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
+    var gspan = GI.GRAMMAR_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
+    if (g.kind === 'imir' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'));
     if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
     var units = unitsFor(g), vfPaint = null, modeBtns = [];
@@ -538,19 +508,12 @@
       }
     }
 
-    var last = lastMode();
-    var modes = el('div', 'arc-modes');
-    var mode = function (m, ga, en, note) {
-      var b = el('button', 'arc-mode' + (m === last ? ' on' : ''));
-      b.type = 'button';
-      b.appendChild(biEl('b', null, en, ga));
-      b.appendChild(el('span', null, note));
-      b.addEventListener('click', function () { startShelf(g, m); });
-      modes.appendChild(b); modeBtns.push(b);
-    };
-    mode('t', 'Go réidh', 'Ten questions', 'no clock; speed only adds points');
-    mode('c', 'In aghaidh an chloig', 'Against the clock', '60 seconds; the clock stops when you lock the phone');
-    wrap.appendChild(modes);
+    var plays = GS.profileOf(modeKey(g, 't')).plays + GS.profileOf(modeKey(g, 'c')).plays;
+    if (plays) wrap.appendChild(button('arc-wtbtn', 'Your rounds', function () { stats(g); }));
+    var best = GS.pb(modeKey(g, 'c'));
+    var start = SH.start({ calm: function () { startShelf(g, 't'); }, clock: function () { startShelf(g, 'c'); }, best: best ? num(best) : '' });
+    modeBtns = start.buttons;
+    wrap.appendChild(start);
     h.appendChild(wrap);
     if (vfPaint) vfPaint();
   }
@@ -558,14 +521,8 @@
   var CONVO_HUE = '#ea7a60';
   function convoTile() {
     var C = window.GAConvo, all = C.all(), done = all.filter(function (c) { return C.passes(c.id) > 0; }).length;
-    var tile = el('button', 'arc-tile arc-convo-tile');
-    tile.type = 'button';
-    tile.style.setProperty('--g', CONVO_HUE);
-    tile.appendChild(el('span', 'arc-name', 'Conversations')); tile.appendChild(el('span', 'arc-en', 'Comhráite'));
-    tile.appendChild(el('span', 'arc-pb' + (done ? '' : ' none'), done + ' of ' + all.length));
-    tile.appendChild(el('span', 'arc-pb-k', 'passed'));
-    tile.addEventListener('click', function () { convoScreen(); });
-    return tile;
+    return { en: 'Conversations', foreign: 'Comhráite', hue: CONVO_HUE, cls: 'arc-convo-tile', on: function () { convoScreen(); },
+      note: done ? done + ' of ' + all.length + ' passed' : null };
   }
   function convoScreen(noPush) {
     if (noPush) VIEW = 'convos'; else pushView('convos', function () { convoScreen(true); });
@@ -581,7 +538,6 @@
   }
 
   function startShelf(g, m, extra) {
-    var a = loadArc(); a.mode = m; saveArc(a);
     VIEW = 'round';                       // drawn on the sheet's entry: leaving it draws the sheet again
     var cfg = { key: modeKey(g, m), title: g.en, kind: g.kind, hue: g.hue, onExit: leaveRound };
     if (m === 't') { cfg.count = 10; cfg.duration = null; } else cfg.duration = 60000;
@@ -613,101 +569,14 @@
   }
 
   /* ---- TRIAIL FOCAL: the word test --------------------------------------------------
-   * Endless, no clock, no score: one word at a time down the frequency list, the
-   * English shown, the Irish typed. Right = permanently learnt. "Níl a fhios agam"
-   * or wrong = the answer for a moment and the word enrolled as new. */
+   * Right = permanently learnt. Nearly (a fada), wrong or "I don't know" = the answer shown until Next, and the
+   * word enrolled as new. The screen is shared/shelf.js's. */
   function wordTest(g) {
-    var h = host();
     VIEW = 'wtest';
-    var arc = loadArc(), wt = arc.wordTest || {};
-    var pos = wt.pos == null ? GI.bandStart(band()) : wt.pos, marked = wt.marked || 0, session = 0;
-    var cur = null, locked = false, timer = null, vbtn = null;
-    var persist = function () { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); };
-    screen();
-    var wrap = el('div', 'arc-stats arc-wt');
-    wrap.style.setProperty('--g', g.hue);
-    var top = el('div', 'arc-stats-top');
-    var fin = button('arc-back', 'Finish');
-    top.appendChild(fin);
-    top.appendChild(biEl('h2', null, 'Word test', 'Triail focal'));
-    wrap.appendChild(top);
-    var count = el('p', 'arc-sub arc-wt-count');
-    var rankEl = el('div', 'arc-wt-rank');
-    var promptEl = el('div', 'arc-wt-prompt');
-    var input = el('input', 'g-input arc-wt-input');
-    input.type = 'text'; input.autocomplete = 'off'; input.autocapitalize = 'off'; input.spellcheck = false;
-    input.enterKeyHint = 'go'; input.setAttribute('aria-label', 'Your answer');
-    var fb = el('div', 'arc-wt-fb');
-    var idk = biButton('arc-wtbtn arc-wt-idk', "I don't know", 'Níl a fhios agam');
-    wrap.appendChild(count); wrap.appendChild(rankEl); wrap.appendChild(promptEl);
-    wrap.appendChild(input);
-    wrap.appendChild(UI.accentBar(function () { return input; }));
-    wrap.appendChild(fb); wrap.appendChild(idk);
-    if (bandIx() > 0) wrap.appendChild(button('arc-link', 'Start from the very first words (A1)', function () { clearTimeout(timer); pos = 0; next(); }));
-    h.appendChild(wrap);
-
-    var paintCount = function () { count.textContent = num(marked) + ' marked as known so far'; };
-    var sfx = function (k) { try { if (GS && GS.sfx) GS.sfx(k); } catch (e) {} };
-    function next() {
-      clearTimeout(timer);
-      if (VIEW !== 'wtest') return;                // left by the back gesture
-      locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
-      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
-      vbtn = null;
-      input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
-      var n = GI.wordTestNext(pos);
-      paintCount();
-      if (!n) { cur = null; promptEl.textContent = 'You have reached the end of the list.'; rankEl.textContent = ''; input.hidden = true; idk.hidden = true; return; }
-      cur = n; pos = n.pos;
-      persist();
-      rankEl.textContent = 'word ' + num(n.rank) + ' of ' + num(n.total);
-      promptEl.textContent = n.e.en;
-      try { input.focus(); } catch (e) {}
-    }
-    function right() {
-      if (locked || !cur) return; locked = true;
-      GI.wordTestRight(cur.e);
-      marked++; session++; pos = cur.pos + 1;
-      input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
-      if (window.Voice) window.Voice.auto(cur.e.ga);
-      sfx('good'); persist(); paintCount();
-      timer = setTimeout(next, 350);
-    }
-    function miss() {
-      if (locked || !cur) return; locked = true;
-      GI.wordTestMiss(cur.e);
-      pos = cur.pos + 1;
-      input.classList.add('wrong'); input.disabled = true;
-      fb.textContent = cur.e.ga; fb.className = 'arc-wt-fb bad';
-      if (window.Voice) { window.Voice.auto(cur.e.ga); vbtn = window.Voice.button(cur.e.ga); wrap.appendChild(vbtn); }
-      sfx('wrong'); persist();
-      timer = setTimeout(next, 1600);
-      fb.onclick = function () { fb.onclick = null; next(); };
-    }
-    input.addEventListener('input', function () {
-      if (locked || !cur) return;
-      if (GI.wordTestGrade(cur.e, input.value) === 'good') right();
-    });
-    input.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || locked || !cur) return;
-      e.preventDefault();
-      if (!input.value.trim()) return;
-      if (GI.wordTestGrade(cur.e, input.value) === 'good') right(); else miss();
-    });
-    idk.addEventListener('click', miss);
-    fin.addEventListener('click', function () {
-      clearTimeout(timer); persist();
-      screen();
-      var sw = el('div', 'arc-stats arc-wt');
-      sw.style.setProperty('--g', g.hue);
-      sw.appendChild(biEl('h2', null, 'Word test', 'Triail focal'));
-      sw.appendChild(el('p', 'arc-wt-sum', session === 0 ? 'You did not mark any this time.'
-        : 'You marked ' + num(session) + (session === 1 ? ' word' : ' words') + ' as known.'));
-      sw.appendChild(el('p', 'arc-sub', 'Altogether ' + num(marked) + '. The rest are in Words, to learn.'));
-      sw.appendChild(button('arc-wtbtn', 'Back to Words', redraw));
-      h.appendChild(sw);
-    });
-    next();
+    SH.wordTest({ screen: screen, hue: g.hue, foreign: 'Triail focal', live: function () { return VIEW === 'wtest'; },
+      GI: GI, UI: UI, start: GI.bandStart(band()), fromStart: bandIx() > 0, text: function (e) { return e.ga; },
+      store: { load: function () { return loadArc().wordTest || {}; }, save: function (o) { var a = loadArc(); a.wordTest = o; saveArc(a); } },
+      sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw });
   }
 
   /* ---- DO DHUL CHUN CINN: the progress panel --------------------------------------------- */
@@ -739,7 +608,6 @@
     var C = window.GACheck;
     var pr = C.progress();
     var panel = el('section', 'arc-prog');
-    panel.appendChild(biEl('div', 'arc-group', 'Your progress', 'Do dhul chun cinn'));
 
     var w = pr.words;
     var rw = el('button', 'arc-prow');
@@ -747,7 +615,7 @@
     rw.appendChild(biEl('span', 'arc-prow-k', 'Words', 'Focail'));
     rw.appendChild(el('span', 'arc-prow-v', w.of ? GI.thousands(w.n) + ' of ' + GI.thousands(w.of) : 'coming soon'));
     rw.appendChild(bar(w.n, w.of, '#6f9bea'));
-    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words · by theme ›' : 'words are on the way'));
+    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words' + (w.met ? ' · ' + GI.thousands(w.met) + ' more met' : '') + ' · by theme ›' : 'words are on the way'));
     rw.addEventListener('click', function () { wordsDetail(); });
     panel.appendChild(rw);
 
@@ -765,7 +633,7 @@
       var sub = el('span', 'arc-prow-s', at ? 'last check ' + ago(at) + ' · ' : 'no check yet · ');
       sub.appendChild(button('arc-link', 'take the check', checkRun));
       sub.appendChild(el('span', null, ' · '));
-      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band, stops at two wrong
+      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band
       rv.appendChild(sub);
     }
     panel.appendChild(rv);
@@ -784,7 +652,7 @@
     var G = GI.grindList(), wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Words', 'Focail'));
     var cv = GI.coverage(null);
-    wrap.appendChild(el('p', 'arc-sub', 'Words you have got right at least once count. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
+    wrap.appendChild(el('p', 'arc-sub', 'A word counts as known when you have typed it right, or got it right on two different days. Until then it is met: ' + GI.thousands(cv.met || 0) + ' met. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
     wrap.appendChild(biEl('div', 'arc-group', 'By theme', 'De réir téama'));
     GI.grindThemes().sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) {
       var c = GI.coverage(t.id).theme;
@@ -798,13 +666,9 @@
   }
 
   /* ---- the weekly check ------------------------------------------------------------------- */
-  /* ---- guiding the eye ----------------------------------------------------------
-   * When there is one thing the learner should do next, the board says so
-   * outright: that card on top with a "Do this now" badge and the reason under
-   * it, and everything else greyed (still tappable: nothing is blocked). */
+  // a card with the reason for it under it
   function spot(node, label, why) {
-    var w = el('div', 'arc-spot');
-    w.appendChild(el('div', 'arc-spot-k', '👇 ' + label));
+    var w = el('div', 'arc-say');
     w.appendChild(node);
     if (why) w.appendChild(el('p', 'arc-spot-why', why));
     return w;
@@ -862,15 +726,12 @@
     var a = loadArc();
     if (a.lvlUp) {
       var u = a.lvlUp;
-      return spot(levelUpCard(u), 'Do this now',
+      return spot(levelUpCard(u), null,
         'Why: you have ' + window.GACheck.NEED + ' right answers in ' + (u.why && u.why.length ? unitNames(u.why) : 'your level') +
         ', so you move up to ' + u.to + '. You can change level whenever you like.');
     }
     if (window.GACheck && window.GACheck.due()) {
-      var at = window.GACheck.lastCheckAt();
-      return spot(checkCard(), 'Do this now',
-        'Why: ' + (at ? 'it has been a week since your last check' : 'this is your first check') +
-        '. It shows what to practise now, and moves you up a level if it is time.');
+      return checkCard();
     }
     return null;
   }
@@ -881,7 +742,7 @@
     var c = el('div', 'arc-check');
     c.appendChild(biEl('span', 'arc-check-k', 'Weekly check', 'Seiceáil'));
     c.appendChild(el('b', null, 'Go over what your level covers'));
-    c.appendChild(el('span', 'arc-check-s', 'Three sentences each, no clock. Two wrong and it stops there: that is the one to practise.'));
+    c.appendChild(el('span', 'arc-check-s', 'Three sentences on each tense and topic, no clock. Stop when you like: it then says what to practise.'));
     var row = el('div', 'arc-check-row');
     row.appendChild(button('arc-btn on', 'Start the check', checkRun));
     row.appendChild(button('arc-btn', 'Later', function () { window.GACheck.snooze(); board(); }));
@@ -899,50 +760,19 @@
   function checkAll() { checkRun(true); }
   function drawCheck(s) {
     if (s.done) { checkResults(s); return; }
-    var h = screen();
-    var wrap = el('div', 'arc-stats arc-checkrun');
-    wrap.appendChild(topBar('Weekly check', 'Seiceáil'));
-    var u = s.unit(), g = s.item();
-    var pos = el('div', 'arc-check-pos');
-    pos.appendChild(biEl('b', null, u.label.en, u.label.ga));
-    pos.appendChild(el('span', null, ' · ' + (s.index() + 1) + ' of ' + s.count()));
-    wrap.appendChild(pos);
-    wrap.appendChild(bar(s.step() + s.index() / Math.max(1, s.count()), s.steps(), 'var(--accent)'));
-    wrap.appendChild(UI.promptNode(g.q, 'arc-check-q'));
-    if (g.bad) wrap.appendChild(el('p', 'arc-sub', 'There is one mistake: “' + g.bad + '”. What should it be?'));
-    var sub = el('div', 'g-sub');
-    if (g.e) {
-      sub.appendChild(button('g-peek', 'English', function () { sub.textContent = g.e; sub.classList.add('shown'); }));
-      wrap.appendChild(sub);
-    }
-    var opts = el('div', 'g-options'), btns = [];
-    var note = el('div', 'arc-check-note');
-    var more = button('arc-btn on arc-check-next', 'Next');
-    more.hidden = true;
-    GC.shuffle(g.o.slice()).forEach(function (o) {
-      var b = button('g-opt', o, function () {
-        var r = s.answer(o);
-        if (!r) return;
-        btns.forEach(function (x) { x.disabled = true; if (x.textContent === r.answer) x.classList.add('right'); });
-        if (!r.right) b.classList.add('wrong');
-        note.textContent = (r.right ? '' : 'It was “' + r.answer + '”. ') + (r.why || '');
-        more.hidden = false;
-      });
-      btns.push(b);
-      opts.appendChild(b);
-    });
-    wrap.appendChild(opts);
-    wrap.appendChild(note);
-    more.addEventListener('click', function () { s.next(); drawCheck(s); });
-    wrap.appendChild(more);
-    h.appendChild(wrap);
+    var h = screen(), u = s.unit(), g = s.item();
+    var w = g.bad ? null : window.Round.whole(g.q.replace(/___+/g, '＿＿＿'), g.a);
+    h.appendChild(SH.checkQuestion({ top: topBar('Weekly check', 'Seiceáil'), unit: u.label.en, foreign: u.label.ga, at: s.index(), of: s.count(), step: s.step(), steps: s.steps(),
+      item: { q: g.q, bad: g.bad, peek: g.e, options: GC.shuffle(g.o.slice()), right: g.a, accept: g.x },
+      answer: function (v) { var r = s.answer(v); if (r) r.sentence = g.bad ? GI.fixedText(g) : w ? w.join('') : r.answer; return r; },
+      next: function () { s.next(); drawCheck(s); }, stop: function () { s.stop(); drawCheck(s); } }));
   }
   function checkResults(s) {
     var C = window.GACheck, h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Your check', 'Do thoradh', goBack));
     wrap.appendChild(el('p', 'arc-sub', s.stopped
-      ? 'We stopped there: two wrong, so that is the one to practise now.'
+      ? 'You stopped here. This is what it shows so far.'
       : s.allRun ? 'You have been through everything.' : 'Everything at your level, done well.'));
     if (!s.stopped && !s.allRun) wrap.appendChild(button('arc-btn', 'Try the ones above your level too', checkAll));
     var chips = el('div', 'arc-tchips');
@@ -1000,9 +830,7 @@
         var a = loadArc(); a.guideUnit = nu.id; saveArc(a);      // the card then points at its practice button
         if (hasCard(nu.card)) cardScreen(nu.card, nu); else practiceUnit(nu);
       });
-      wrap.appendChild(spot(nb, 'Do this now', s.stopped
-        ? 'Why: this is where you got two wrong. Practising it moves you forward most right now.'
-        : 'Why: it is the next one you have not got yet.'));
+      wrap.appendChild(spot(nb, null, 'Why: it is the first one you have not got yet.'));
     } else {
       wrap.appendChild(el('p', 'arc-sub', 'Nothing left to learn from what we tested.'));
     }
@@ -1105,7 +933,9 @@
         var cb = el('input'); cb.type = 'checkbox';
         var txt = el('span', 'arc-known-txt');
         txt.appendChild(el('span', 'arc-known-en', e.en));
-        txt.appendChild(el('span', 'arc-known-tx', e.ga));
+        var ft = el('span', 'arc-known-tx', e.full || e.ga);
+        ft.setAttribute('lang', 'ga');
+        txt.appendChild(ft);
         row.appendChild(cb); row.appendChild(txt);
         if (window.Voice && !opts.words) row.appendChild(window.Voice.button(e.ga));
         cb.addEventListener('change', function () {
@@ -1143,8 +973,7 @@
   }
 
   /* Marking the earlier levels as known. earlierRow: buttons on the Words and Phrases sheets, one a band
-   * below the learner's own, while it has anything left. earlierCard: the same offer on the board, once,
-   * after a level above A1 was chosen or tested. */
+   * below the learner's own, while it has anything left. */
   function earlierRow(wrap, g) {
     var rows = GI.earlierOf(g.key).filter(function (x) { return x.left; });
     if (!rows.length) return;
@@ -1154,27 +983,6 @@
       box.appendChild(button('arc-chip', 'I know the ' + x.band + ' ' + what, function () { knownScreen(g, false, { band: x.band, words: g.key === 'focail' }); }));
     });
     wrap.appendChild(box);
-  }
-  function earlierCard() {
-    var a = loadArc();
-    if (!a.offerEarlier || bandIx() === 0) return null;
-    var close = function () { var b = loadArc(); delete b.offerEarlier; saveArc(b); };
-    var c = el('div', 'arc-check arc-offer');
-    c.appendChild(el('b', null, 'You start at ' + band()));
-    c.appendChild(el('span', 'arc-check-s', 'New words and phrases come first from ' + band() + ', with a few from before. Tell the app what you already know and it never asks it.'));
-    var row = el('div', 'arc-check-row');
-    [['focail', 'words'], ['frasai', 'phrases']].forEach(function (k) {
-      GI.earlierOf(k[0]).filter(function (x) { return x.left; }).forEach(function (x) {
-        row.appendChild(button('arc-btn', 'I know the ' + x.band + ' ' + k[1], function () {
-          var g = gameByKey(k[0]);
-          pushView('earlier', board);
-          knownScreen(g, false, { band: x.band, words: k[0] === 'focail' });
-        }));
-      });
-    });
-    row.appendChild(button('arc-btn', 'Not now', function () { close(); board(); }));
-    c.appendChild(row);
-    return c;
   }
 
   function cardScreen(key, unit, noPush, game) {
@@ -1247,120 +1055,42 @@
       pb.appendChild(el('b', null, 'Practise: ' + u.label.en + ' · 10 questions'));
       pb.appendChild(el('span', null, 'no clock, just this'));
       pb.addEventListener('click', function () { practiceUnit(u); });
-      btns.appendChild(loadArc().guideUnit === u.id ? spot(pb, 'Now, practise it', null) : pb);
+      btns.appendChild(pb);
       wrap.appendChild(btns);
     }
     h.appendChild(wrap);
   }
 
   /* ---- first open: who we are, and where you are starting ---------------------------------------- */
-  var STARTS = [['A1', 'I am new to Irish'], ['A2', 'I know some everyday phrases'], ['B1', 'I can hold a simple conversation'], ['B2', 'I get by in most talk and reading']];
-  function chooseLevel(b) {
-    window.Profile.set(b); window.Profile.markPlaced();
-    var a = loadArc();
-    if (GC.bandIndex(b) > 0) a.offerEarlier = true; else delete a.offerEarlier;
-    saveArc(a);
+  var STARTS = [['A1', 'I know a little: words and a few phrases'], ['A2', 'I know some everyday phrases'], ['B1', 'I can hold a simple conversation'], ['B2', 'I get by in most talk and reading']];
+  function chooseLevel(b, tested) {
+    var P = window.Profile;
+    P.set(b); P.markPlaced();
+    // a test vouches for the bands below; a lower level chosen by hand takes some of that back
+    if (tested) P.setCredit(b);
+    else if (GC.bandIndex(b) < GC.bandIndex(P.credit())) P.setCredit(b);
   }
   function welcome() {
     VIEW = 'welcome';
-    var h = screen();
-    var wrap = el('div', 'arc-stats arc-welcome');
-    wrap.appendChild(el('div', 'arc-brand', 'Líofa'));
-    wrap.appendChild(biEl('h2', null, 'Welcome', 'Fáilte'));
-    wrap.appendChild(el('p', 'arc-sub', 'Learn and practise Irish with short games. Explanations are in English.'));
-    wrap.appendChild(el('div', 'arc-group', 'Where are you starting?'));
-    var list = el('div', 'arc-picks');
-    STARTS.forEach(function (x) {
-      var b = el('button', 'arc-pick');
-      b.type = 'button';
-      b.appendChild(el('b', null, x[0] + (x[0] === 'A1' ? ' · beginner' : '')));
-      b.appendChild(el('span', null, x[1]));
-      b.addEventListener('click', function () { chooseLevel(x[0]); board(); });
-      list.appendChild(b);
-    });
-    wrap.appendChild(list);
-    if (placementItems().length >= 6) wrap.appendChild(button('arc-wtbtn', 'Not sure? Take a short test', function () { placement(); }));
-    wrap.appendChild(el('p', 'arc-sub arc-fine', 'You can change it any time.'));
-    h.appendChild(wrap);
+    var h = screen(), n = placementItems().length;
+    h.appendChild(SH.welcome({ name: 'Líofa', foreign: 'Fáilte', lead: 'Learn and practise Irish with short games. Explanations are in English.',
+      isNew: 'Start at the beginning: the first lesson, words and phrases', levels: STARTS,
+      on: function (b, isNew) { chooseLevel(b); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
+      test: n >= 6 ? { n: n, on: function () { placement(); } } : null }));
   }
 
-  /* ---- the placement test ------------------------------------------------------------
-   * About twelve questions, three a band from A1 to B2: two grammar or verb gaps
-   * from different banks and one word, all tapped from four real Irish options,
-   * with "Níl a fhios agam" so a guess is never forced. The level is the highest band
-   * passed (two of three) with every band below it passed. */
-  var PLACE_ITEMS = null;
+  /* ---- the level test (shared/shelf.js) ------------------------------------------------
+   * About twelve questions, three a band from A1 to B2, the easiest first: one word and two gaps from different
+   * banks. The level is the highest band passed (two of three) with every band below it passed. */
   function placementItems() {
     try { return GI.placementItems(); } catch (e) { return []; }
   }
   function placement() {
     VIEW = 'place';
-    var items = PLACE_ITEMS = placementItems();
-    var i = 0, right = {}, asked = {}, stopped = false;
-    function weakRun() {
-      // two finished bands in a row under two right ends the test
-      var per = {};
-      items.forEach(function (x) { per[x.band] = (per[x.band] || 0) + 1; });
-      var done = GC.BANDS.filter(function (b) { return per[b] && asked[b] === per[b]; });
-      var n = done.length;
-      return n >= 2 && (right[done[n - 1]] || 0) < 2 && (right[done[n - 2]] || 0) < 2;
-    }
-    function ask() {
-      var h = screen();
-      if (i >= items.length || stopped) { result(); return; }
-      var it = items[i];
-      var wrap = el('div', 'arc-stats arc-place');
-      var top = el('div', 'arc-stats-top');
-      top.appendChild(biEl('h2', null, 'Find your level', 'Do leibhéal'));
-      wrap.appendChild(top);
-      wrap.appendChild(el('p', 'arc-sub', 'Question ' + (i + 1) + ' of ' + items.length + '. Not sure? Tap “I don\'t know”: it is not a failure.'));
-      wrap.appendChild(bar(i, items.length, 'var(--accent)'));
-      wrap.appendChild(UI.promptNode(it.prompt, 'arc-place-q'));
-      var sub = el('div', 'g-sub');
-      if (it.peek) {
-        sub.appendChild(button('g-peek', 'English', function () { sub.textContent = it.peek; sub.classList.add('shown'); }));
-        wrap.appendChild(sub);
-      }
-      var opts = el('div', 'g-options'), btns = [], locked = false;
-      var finish = function (ok, picked) {
-        if (locked) return; locked = true;
-        asked[it.band] = (asked[it.band] || 0) + 1;
-        if (ok) right[it.band] = (right[it.band] || 0) + 1;
-        btns.forEach(function (x) { x.disabled = true; if (x.textContent === it.answer) x.classList.add('right'); });
-        if (picked && !ok) picked.classList.add('wrong');
-        i++;
-        if (weakRun()) stopped = true;
-        setTimeout(ask, ok ? 450 : 1100);
-      };
-      it.options.forEach(function (o) {
-        var b = button('g-opt', o, function () { finish(it.accept.indexOf(o) !== -1, b); });
-        btns.push(b); opts.appendChild(b);
-      });
-      wrap.appendChild(opts);
-      wrap.appendChild(biButton('arc-wtbtn arc-wt-idk', "I don't know", 'Níl a fhios agam', function () { finish(false, null); }));
-      wrap.appendChild(button('arc-link arc-skip', 'Leave the test and choose a level', function () {
-        if (window.Profile.placed()) { if (NAV.length) redraw(); else board(); } else welcome();
-      }));
-      h.appendChild(wrap);
-    }
-    function result() {
-      var lvl = 'A1';
-      for (var k = 0; k < GC.BANDS.length; k++) {
-        var b = GC.BANDS[k];
-        if (asked[b] && (right[b] || 0) >= Math.min(2, asked[b])) lvl = b; else break;
-      }
-      chooseLevel(lvl);
-      var h = screen();
-      var wrap = el('div', 'arc-stats');
-      wrap.appendChild(biEl('h2', null, 'Your level', 'Do leibhéal'));
-      wrap.appendChild(el('div', 'arc-place-band', lvl));
-      var tot = 0, ok = 0;
-      GC.BANDS.forEach(function (b) { tot += asked[b] || 0; ok += right[b] || 0; });
-      wrap.appendChild(el('p', 'arc-sub', ok + ' of ' + tot + ' right. ' + (lvl === 'A1' ? 'You start at the beginning.' : 'You passed every level up to ' + lvl + '.') + ' Rounds follow this level. You can change it any time.'));
-      wrap.appendChild(button('arc-btn on', 'Start playing', board));
-      h.appendChild(wrap);
-    }
-    ask();
+    var items = placementItems().map(function (x) { x.gap = x.kind !== 'focail'; return x; });
+    SH.placement({ screen: screen, items: items, bands: GC.BANDS, foreign: 'Do leibhéal', start: board,
+      leave: function () { if (window.Profile.placed()) { if (NAV.length) redraw(); else board(); } else welcome(); },
+      done: function (lvl, ok) { chooseLevel(lvl, ok > 0); } });
   }
 
   /* ---- the level ------------------------------------------------------------------------------------- */
@@ -1391,34 +1121,33 @@
    * Derived from the round history; anything with too little evidence shows "not yet". */
   function stats(g, noPush) {
     if (!noPush) pushView('stats', function () { stats(g, true); });
-    var h = screen();
-    var p = GS.profileOf(g.key);
+    var h = screen(), pt = GS.profileOf(modeKey(g, 't')), pc = GS.profileOf(modeKey(g, 'c'));
     var wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar(g.en, g.ga));
-    wrap.appendChild(el('p', 'arc-sub', p.plays + (p.plays === 1 ? ' round' : ' rounds')));
-    var figs = el('div', 'arc-figs');
-    var fig = function (k, v, note, gold) {
-      var f = el('div', 'arc-fig' + (gold ? ' gold' : ''));
-      f.appendChild(el('div', 'arc-fig-k', k));
-      f.appendChild(el('div', 'arc-fig-v' + (v == null ? ' dim' : ''), v == null ? 'not yet' : v));
-      if (note) f.appendChild(el('div', 'arc-fig-n', note));
-      figs.appendChild(f);
-    };
-    fig('Record', p.pb ? num(p.pb) : null, null, true);
-    fig('Usual', p.typical ? num(p.typical) : null, 'median of the last ten');
-    fig('Accuracy', p.accuracy == null ? null : Math.round(p.accuracy * 100) + '%',
-        p.recentAccuracy == null || p.accuracy == null ? 'needs 20 answers' : 'last ten: ' + Math.round(p.recentAccuracy * 100) + '%');
-    fig('Pace', p.perMin == null ? null : p.perMin.toFixed(1), p.perMin == null ? 'needs three rounds' : 'answers a minute');
-    fig('Best run', p.bestRun || null, 'in a row');
-    fig('Highest band', p.bestBand, 'the hardest you got right');
-    wrap.appendChild(figs);
-    if (p.scores.length > 1) {
-      var chart = el('div', 'arc-chart');
-      chart.appendChild(el('h3', null, 'Last ' + Math.min(20, p.scores.length) + ' rounds'));
-      chart.appendChild(spark(p.scores, g.hue, 300, 110));
-      wrap.appendChild(chart);
-    } else {
-      wrap.appendChild(el('p', 'arc-empty', 'Play a few times and this shows whether you are improving.'));
+    function figs(list) {
+      var box = el('div', 'arc-figs');
+      list.forEach(function (x) {
+        var f = el('div', 'arc-fig');
+        f.appendChild(el('div', 'arc-fig-k', x[0]));
+        f.appendChild(el('div', 'arc-fig-v' + (x[1] == null ? ' dim' : ''), x[1] == null ? 'not yet' : x[1]));
+        if (x[2]) f.appendChild(el('div', 'arc-fig-n', x[2]));
+        box.appendChild(f);
+      });
+      wrap.appendChild(box);
+    }
+    function pct(x) { return x == null ? null : Math.round(x * 100) + '%'; }
+    wrap.appendChild(el('div', 'arc-h', 'Ten questions'));
+    figs([['Rounds', String(pt.plays)], ['Right', pct(pt.accuracy), pt.accuracy == null ? 'needs 20 answers' : 'last ten rounds: ' + (pct(pt.recentAccuracy) || pct(pt.accuracy))]]);
+    if (pc.plays) {
+      wrap.appendChild(el('div', 'arc-h', 'Against the clock'));
+      figs([['Rounds', String(pc.plays)], ['Record', pc.pb ? num(pc.pb) : null], ['Right', pct(pc.accuracy), pc.accuracy == null ? 'needs 20 answers' : null],
+        ['Longest run right', pc.bestRun ? String(pc.bestRun) : null]]);
+      if (pc.scores.length > 1) {
+        var chart = el('div', 'arc-chart');
+        chart.appendChild(el('h3', null, 'Last ' + Math.min(20, pc.scores.length) + ' rounds'));
+        chart.appendChild(spark(pc.scores, g.hue, 300, 110));
+        wrap.appendChild(chart);
+      }
     }
     h.appendChild(wrap);
   }
@@ -1427,7 +1156,7 @@
    * A phone has no devtools: whatever goes wrong has to say so on the page. */
   var NEEDS = [
     ['GameScore', 'profileOf'], ['GameScore', 'ghostAt'], ['GAItems', 'next'], ['GameRound', 'run'],
-    ['GACheck', 'session'], ['GA', 'check'], ['Profile', 'current']
+    ['GACheck', 'session'], ['GA', 'check'], ['Profile', 'credit'], ['Shelf', 'home'], ['Round', 'make'], ['Hoy', 'fromLink']
   ];
   function missingParts() {
     return NEEDS.filter(function (n) {
@@ -1481,7 +1210,8 @@
         return;
       }
       if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'GA_WORD_AUDIO', ns: 'liofa.', kinds: ['focail', 'frasai'] });
-      board();
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic });
+      if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
     }
@@ -1494,7 +1224,7 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        voice: true, ns: 'liofa.', lang: 'ga', htmlLang: 'ga', label: 'Today', host: host,
+        voice: true, ns: 'liofa.', lang: 'ga', htmlLang: 'ga', foreign: 'Inniu', host: host,
         check: function (given, o) { return window.GA.check(given, [o.x].concat(o.alts || [])); },
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
@@ -1502,13 +1232,31 @@
     }
     return window.Hoy.card();
   }
+  /* The desk's link and QR code end in the place, #A1-1.1: the app opens on Today there. */
+  function fromLink() {
+    hoyCard();
+    return window.Hoy.fromLink(function (at) {
+      if (!window.Profile.placed()) { chooseLevel(GC.BANDS.indexOf(at.band) === -1 ? 'A1' : at.band); }
+      board();
+      pushView('hoy', function () { window.Hoy.open(host()); });
+      window.Hoy.open(host());
+    }, board);
+  }
+  // a topic of the games ('briathra:caite') as the weekly check names it
+  function unitOfTopic(t) {
+    var k = String(t || '').split(':')[0], x = String(t || '').slice(k.length + 1);
+    return window.GACheck.UNITS.filter(function (u) { return u.k === k && u.t === x; })[0] || window.GACheck.UNITS.filter(function (u) { return u.k === k && u.t == null; })[0] || null;
+  }
+  function topicLabel(t) {
+    var u = unitOfTopic(t), g = u && GAMES.filter(function (x) { return x.kind === u.k; })[0];
+    return !u ? null : u.t && g ? g.en + ', ' + u.label.en : u.label.en;
+  }
+  function practiseTopic(t) { var u = unitOfTopic(t); if (u) practiceUnit(u); }
   function backupOpen() {
-    pushView('backup', function () { board(); });
+    pushView('backup', function () { settings(true); });
     window.Backup.open(host(), { ns: 'liofa.', name: 'Líofa', lang: 'en', top: function (t) { return topBar(t); } });
   }
-  function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
-
-  window.GAArcade = { hoyCard: hoyCard, backupLink: backupLink, board: board, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
+  window.GAArcade = { board: board, settings: settings, allGames: allGames, progressPage: progressPage, welcome: welcome, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
     wordTest: wordTest, sheet: sheet, GAMES: GAMES, levelPicker: levelPicker, guideNode: guideFor };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

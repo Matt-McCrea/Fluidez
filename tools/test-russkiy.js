@@ -19,6 +19,25 @@ const A = s => RU.fromApostrophe(s);
  ["я не понима'ю", 'ya ni panimáyu'], ["большо'е", 'balʹshóye'], ['чёрный', 'chórnyy'], ['моё', 'mayó'], ["Москва'", 'Maskvá']
 ].forEach(([ru, tr]) => eq(RU.translit(A(ru)), tr, 'translit ' + ru));
 
+// transliteration, panel round 1: words and phrases whose reading is certain
+[["мно'го", 'mnóga'], ["немно'го", 'nimnóga'], ["до'рого", 'dóraga'], ["недо'рого", 'nidóraga'], ["стро'го", 'stróga'],
+ ["но'вого", 'nóvava'], ["э'того", 'étava'], ["како'го", 'kakóva'], ["больши'х", 'balʹshýkh'], ["его'", 'yivó'], ["ничего'", 'nichivó'],
+ ['в Ло\'ндоне', 'v Lóndani'], ["в Москве'", 'v Maskvé'], ["в Росси'и", 'v Rassíi'], ["в аэропо'рт", 'v aerapórt'], ['в день', 'v denʹ'],
+ ["в гости'ницу", 'v gastínitsu'], ["в но'мер", 'v nómir'], ["в о'тпуск", 'v ótpusk'], ["из А'нглии", 'iz Ánglii'], ["из до'ма", 'iz dóma'],
+ ["из О'мска", 'iz Ómska'], ["из шко'лы", 'is shkóly'], ["в саду'", 'f sadú'], ["в кино'", 'f kinó'], ["в парк", 'f park'], ["в шко'лу", 'f shkólu'],
+ ["в го'роде", 'v góradi'], ["с дне'м", 'z dném'], ["к до'му", 'g dómu'], ["с бра'том", 'z brátam'],
+ ["под окно'м", 'pad aknóm'], ["над столо'м", 'nat stalóm'], ["от бра'та", 'ad bráta'], ["от ма'мы", 'at mámy'], ["без са'хара", 'bis sákhara'],
+ ["без апети'та", 'biz apitíta'], ["об э'том", 'ab étam'], ["о Москве'", 'a Maskvé'], ["со мной", 'sa mnoy'], ["во вто'рник", 'va ftórnik'],
+ ["до свида'ния", 'da svidániya'], ["по-ру'сски", 'pa-rússki'], ["по-англи'йски", 'pa-anglíyski'], ["что'-то", 'shtó-ta'], ["что'-нибудь", 'shtó-nibutʹ'],
+ ["когда'-нибудь", 'kagdá-nibutʹ'], ["кто'-то", 'któ-ta'], ["Не' за что", 'Né za shta'], ["коне'чно", 'kanéshna'], ["здра'вствуйте", 'zdrástvuyti'],
+ ["ле'стница", 'lésnitsa'], ["се'рдце", 'sértse'], ["со'лнце", 'sóntse'], ["мя'гкий", 'myákhkiy'], ["лёгкий", 'lyókhkiy'], ["легко'", 'likhkó'],
+ ["по'здно", 'pózna'], ["че'стный", 'chésnyy'], ["изве'стный", 'izvésnyy'], ["гру'стный", 'grúsnyy'], ["ра'достный", 'rádasnyy'], ["ча'стный", 'chásnyy'],
+ ["эта'ж", 'itásh'], ["эконо'мика", 'ikanómika'], ["э'то", 'éta'], ["поэ'т", 'paét'], ["аэропо'рт", 'aerapórt'],
+ ["ма'ма", 'máma'], ["спаси'бо", 'spasíba'], ["здесь", 'zdesʹ'], ["хлеб", 'khlep'], ["год", 'got'], ["друг", 'druk']
+].forEach(([ru, tr]) => eq(RU.translit(A(ru)), tr, 'translit ' + ru));
+// -го adverbs keep the g, -ого of adjectives is v; no preposition before a vowel loses its voice
+ok(!/mnóva|dórava|stróva/.test(RU.translit(A("мно'го до'рого стро'го"))), 'adverbs in -го keep g');
+
 // checking typed answers: stress and ё never count; small slips are near misses
 eq(RU.check('хорошо', [A("хорошо'")]), 'good', 'stress ignored');
 eq(RU.check('Хорошо!', [A("хорошо'")]), 'good', 'case and punctuation ignored');
@@ -64,6 +83,24 @@ if (V) V.forEach(v => {
 });
 const W = load('words.js');
 if (W) W.forEach(w => { ok(!RU.unstressed(w.ru).length, 'word ' + w.ru + ' stressed'); ok(!/[–—]/.test(w.en), 'word ' + w.ru + ' no dash'); });
+
+// panel round 1: mistakes that must not come back
+if (W) {
+  const has = (ru, en) => W.some(w => RU.strip(w.ru) === RU.strip(ru) && (!en || en.test(w.en)));
+  ['поло́к', 'во́лна', 'пахну́ть', 'по́лчаса', 'сведе́ние'].forEach(x => ok(!W.some(w => w.ru === x.normalize('NFC') || w.ru.normalize('NFC') === x.normalize('NFC')), 'word stressed wrongly: ' + x));
+  ok(!W.some(w => /^подру/.test(RU.strip(w.ru)) && /girlfriend/.test(w.en)), 'подруга is a friend, not a girlfriend');
+  ok(!W.some(w => /\b(mom|apartment|ton)\b/.test(w.en)), 'British English in word glosses');
+}
+{
+  const bankOf = k => { const ctx = {}; ctx.window = ctx; require('vm').createContext(ctx); require('vm').runInContext(fs.readFileSync(path.join(ROOT, 'russkiy/data/gaps-' + k + '.js'), 'utf8'), ctx); return ctx.RU_BANK || []; };
+  ['glagoly', 'vid'].forEach(k => bankOf(k).forEach(x => ok(/ · (present|past|future|order)$/.test(x.c), k + ' cue names the tense: ' + x.c)));
+  bankOf('prilag').forEach(x => ok(!/favourite/.test(x.c) || x.t === 'poss', 'no bare favourite: ' + x.q));
+}
+['ch12'].forEach(c => { const t = fs.readFileSync(path.join(ROOT, 'tools/desk/src/ru', c + '.json'), 'utf8'); ok(!/помогу́т|помогу́т/.test(t), 'помо́гут is stressed on the first syllable'); });
+{
+  const lt = fs.readFileSync(path.join(ROOT, 'russkiy/data/letters.js'), 'utf8') + fs.readFileSync(path.join(ROOT, 'russkiy/data/abc.js'), 'utf8') + fs.readFileSync(path.join(ROOT, 'tools/desk/src/ru/ch03.json'), 'utf8');
+  ok(!/In italics it looks like g|in italics looks like g|and in italics the small one looks like an English g|д<\/b> like g\./.test(lt), 'д looks like g by hand, not in italics');
+}
 
 console.log(pass + ' passed' + (fail ? ', ' + fail + ' FAILED' : ''));
 process.exit(fail ? 1 : 0);

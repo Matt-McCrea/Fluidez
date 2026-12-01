@@ -415,7 +415,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is ___ an rud is tábhachtaí ná an fhírinne.",
@@ -457,7 +457,7 @@
         "é"
        ],
        "en": "What the editor said was that there would be a new edition.",
-       "why": "What she said: is éard a dúirt sí."
+       "why": "What the editor said: is éard a dúirt an t-eagarthóir."
       },
       {
        "q": "Is é an plean atá acu ___ an paimfléad a chur i gcló.",
@@ -488,6 +488,21 @@
        ],
        "en": "Silence is the same as a lie.",
        "why": "Is ionann X agus Y."
+      },
+      {
+       "q": "Tá sé ar tí an ___ nua a thosú. (project)",
+       "x": "tionscadal",
+       "en": "He's about to start the new project.",
+       "why": "Project: tionscadal.",
+       "alts": [
+        "togra"
+       ]
+      },
+      {
+       "q": "Tá ___ mór ag an gcomhlacht ar an mbaile. (influence)",
+       "x": "tionchar",
+       "en": "The company has a great influence on the town.",
+       "why": "Influence: tionchar."
       }
      ]
     },
@@ -1279,7 +1294,7 @@
     {
      "kind": "gap",
      "title": "Back again",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Deir siad ___ é Ciarán a scríobh an ráiteas.",
@@ -1328,6 +1343,18 @@
        "x": "ab",
        "en": "That was the best summary.",
        "why": "Before f + vowel: ab fhearr."
+      },
+      {
+       "q": "Tá an ___ thart, áfach. (deadline)",
+       "x": "spriocdháta",
+       "en": "The deadline has passed, however.",
+       "why": "Deadline: spriocdháta."
+      },
+      {
+       "q": "Níor oscail an ___, áfach. (attachment)",
+       "x": "ceangaltán",
+       "en": "The attachment did not open, however.",
+       "why": "Attachment: ceangaltán."
       }
      ]
     }
@@ -1693,7 +1720,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is annamh a ___ ar an teilifís. (féach, mé)",
@@ -1766,6 +1793,18 @@
        ],
        "en": "It was said on the news that there will be a storm.",
        "why": "Sa nuacht means on the news."
+      },
+      {
+       "q": "Tá an conradh ___, ach tá an pá go maith. (temporary)",
+       "x": "sealadach",
+       "en": "The contract is temporary, but the pay is good.",
+       "why": "Temporary: sealadach."
+      },
+      {
+       "q": "Tá an ___ ag cur deireadh leis an tionscadal. (director)",
+       "x": "stiúrthóir",
+       "en": "The director is putting an end to the project.",
+       "why": "Director: stiúrthóir."
       }
      ]
     },

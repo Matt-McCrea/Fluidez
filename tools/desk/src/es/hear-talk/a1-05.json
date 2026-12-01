@@ -1,0 +1,153 @@
+{
+ "hear": {
+  "from": "p-numeros-loteria-vocab7",
+  "title": "A ticket for the draw",
+  "kind": "conversation",
+  "speakersNote": "A customer and a shop seller talk in a city in Colombia.",
+  "questions": [
+   {
+    "q": "Which numbers does Don Hugo always play?",
+    "options": [
+     "Three, seven and nine",
+     "Two, five and nine",
+     "Three, six and eight"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much is the ticket?",
+    "options": [
+     "Ten thousand pesos",
+     "Five thousand pesos",
+     "One hundred pesos"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How much does he dream of winning?",
+    "options": [
+     "Ten million",
+     "A thousand million",
+     "A hundred million"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the most he normally wins?",
+    "options": [
+     "Ten thousand pesos",
+     "Five thousand pesos",
+     "A hundred thousand pesos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Has Don Hugo ever won a big prize?",
+    "options": [
+     "Yes, twice",
+     "No, never",
+     "Yes, last year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the seller conclude at the end?",
+    "options": [
+     "Winning matters most to him",
+     "Playing is more fun than winning",
+     "He should stop playing"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-05-k1",
+  "title": "What you did",
+  "brief": "Say what you did yesterday, at the weekend and where you were born. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué hiciste ayer?",
+    "en": "What did you do yesterday?",
+    "hints": [
+     "Ayer ...",
+     "Estuve ..."
+    ],
+    "model": [
+     {
+      "x": "Ayer trabajé hasta las nueve.",
+      "en": "Yesterday I worked until nine."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Estuve en casa todo el día.",
+      "en": "I was at home all day."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde estuviste el fin de semana?",
+    "en": "Where were you at the weekend?",
+    "hints": [
+     "El sábado ...",
+     "Estuve ..."
+    ],
+    "model": [
+     {
+      "x": "El domingo fuimos al mercado.",
+      "en": "On Sunday we went to the market."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Fui al mercado y compré fruta.",
+      "en": "I went to the market and bought fruit."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde naciste?",
+    "en": "Where were you born?",
+    "hints": [
+     "Nací en ...",
+     "Soy de ..."
+    ],
+    "model": [
+     {
+      "x": "Nací en Cali.",
+      "en": "I was born in Cali."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend if he or she went out last night.",
+    "hints": [
+     "¿Saliste ...?",
+     "¿Qué ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Saliste anoche?",
+      "en": "Did you go out last night?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend what he or she did on Saturday.",
+    "hints": [
+     "¿Qué ...?",
+     "¿Qué hiciste ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué hiciste el sábado?",
+      "en": "What did you do on Saturday?"
+     }
+    ]
+   }
+  ]
+ }
+}

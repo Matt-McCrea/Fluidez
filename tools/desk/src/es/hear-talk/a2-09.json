@@ -1,0 +1,170 @@
+{
+ "hear": {
+  "from": "p-primera-cita-a2",
+  "title": "A first meeting",
+  "kind": "talk",
+  "speakersNote": "A woman remembers something that happened some time ago.",
+  "questions": [
+   {
+    "q": "Where did the speaker meet the other person?",
+    "options": [
+     "At a wedding",
+     "At a coffee shop",
+     "In the park"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the other person ask for at the end of that night?",
+    "options": [
+     "Her address",
+     "Her phone number",
+     "Her name"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did they meet for coffee?",
+    "options": [
+     "The next morning",
+     "A week later",
+     "A month later"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the speaker feel at the coffee, and how did the conversation go?",
+    "options": [
+     "She was nervous, but talking was easy",
+     "She was relaxed, but the talk was slow",
+     "She was bored, so they left early"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did they do after the coffee?",
+    "options": [
+     "They went to the cinema together",
+     "They walked in the park for hours",
+     "They took a bus home late"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did she decide that afternoon?",
+    "options": [
+     "She wanted to keep getting to know that person",
+     "She wanted to move to another city",
+     "She did not want to see the person again"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-09-k1",
+  "title": "Good and bad news",
+  "brief": "Ask how people are, answer when they ask you, and react to good news. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Cómo sigues?",
+    "en": "How are you getting on?",
+    "hints": [
+     "Tengo mucho",
+     "Estoy un poco",
+     "Me duele"
+    ],
+    "model": [
+     {
+      "x": "Tengo mucho sueño hoy.",
+      "en": "I'm very sleepy today."
+     }
+    ],
+    "model2": [
+     {
+      "x": "¡Ay! Me duele la espalda.",
+      "en": "Ouch! My back hurts."
+     }
+    ]
+   },
+   {
+    "x": "¿Te apetece un café?",
+    "en": "Do you fancy a coffee?",
+    "hints": [
+     "Sí, gracias",
+     "No, gracias",
+     "Prefiero"
+    ],
+    "model": [
+     {
+      "x": "Sí, gracias. Un café con leche, por favor.",
+      "en": "Yes, thanks. A coffee with milk, please."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, gracias. Prefiero un jugo de naranja.",
+      "en": "No, thanks. I'd rather have an orange juice."
+     }
+    ]
+   },
+   {
+    "x": "¿Te gustaría una visita el domingo?",
+    "en": "Would you like a visit on Sunday?",
+    "hints": [
+     "Sí, me encantaría",
+     "Lo siento, pero",
+     "El domingo"
+    ],
+    "model": [
+     {
+      "x": "Sí, me encantaría. Ven a las cuatro y tomamos algo.",
+      "en": "Yes, I'd love that. Come at four and we'll have something to drink."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "A friend tells you he got the job. Congratulate him.",
+    "hints": [
+     "¡Felicitaciones!",
+     "¡Qué bien!"
+    ],
+    "model": [
+     {
+      "x": "¡Felicitaciones! ¡Qué bien!",
+      "en": "Congratulations! Great!"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Wish a friend good luck in his exam.",
+    "hints": [
+     "¡Mucha suerte",
+     "en el"
+    ],
+    "model": [
+     {
+      "x": "¡Mucha suerte en el examen!",
+      "en": "Good luck in the exam!"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "A friend is leaving on holiday. Wish him a good trip.",
+    "hints": [
+     "¡Buen",
+     "¡Que te vaya"
+    ],
+    "model": [
+     {
+      "x": "¡Buen viaje!",
+      "en": "Have a good trip!"
+     }
+    ]
+   }
+  ]
+ }
+}

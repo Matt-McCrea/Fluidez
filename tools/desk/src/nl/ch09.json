@@ -407,21 +407,47 @@
        "x": "Ik heb gisteren gewerkt.",
        "alts": [
         "Gisteren heb ik gewerkt."
+       ],
+       "chips": [
+        "ik",
+        "heb",
+        "gisteren",
+        "gewerkt"
        ]
       },
       {
        "en": "We did not wait.",
-       "x": "Wij hebben niet gewacht."
+       "x": "Wij hebben niet gewacht.",
+       "chips": [
+        "wij",
+        "hebben",
+        "niet",
+        "gewacht"
+       ]
       },
       {
        "en": "She has told a story.",
-       "x": "Zij heeft een verhaal verteld."
+       "x": "Zij heeft een verhaal verteld.",
+       "chips": [
+        "zij",
+        "heeft",
+        "een",
+        "verhaal",
+        "verteld"
+       ]
       },
       {
        "en": "He phoned her yesterday.",
        "x": "Hij heeft haar gisteren opgebeld.",
        "alts": [
         "Gisteren heeft hij haar opgebeld."
+       ],
+       "chips": [
+        "hij",
+        "heeft",
+        "haar",
+        "gisteren",
+        "opgebeld"
        ]
       },
       {
@@ -430,11 +456,27 @@
        "alts": [
         "Ik heb de stoel vorige week gemaakt.",
         "Vorige week heb ik de stoel gemaakt."
+       ],
+       "chips": [
+        "ik",
+        "heb",
+        "vorige",
+        "week",
+        "de",
+        "stoel",
+        "gemaakt"
        ]
       },
       {
        "en": "Clare has lived in Cork.",
-       "x": "Clare heeft in Cork gewoond."
+       "x": "Clare heeft in Cork gewoond.",
+       "chips": [
+        "Clare",
+        "heeft",
+        "in",
+        "Cork",
+        "gewoond"
+       ]
       }
      ]
     }
@@ -994,6 +1036,10 @@
      ]
     },
     {
+     "t": "p",
+     "html": "Of a person people usually say <i>is overleden</i>: <i>Zijn vader is overleden.</i>"
+    },
+    {
      "t": "ex",
      "items": [
       {
@@ -1271,30 +1317,79 @@
      "items": [
       {
        "en": "I went home.",
-       "x": "Ik ben naar huis gegaan."
+       "x": "Ik ben naar huis gegaan.",
+       "chips": [
+        "ik",
+        "ben",
+        "naar",
+        "huis",
+        "gegaan"
+       ]
       },
       {
        "en": "We were in Zutphen yesterday.",
        "x": "Wij zijn gisteren in Zutphen geweest.",
        "alts": [
-        "Gisteren zijn wij in Zutphen geweest."
+        "Gisteren zijn wij in Zutphen geweest.",
+        "We zijn gisteren in Zutphen geweest.",
+        "Gisteren zijn we in Zutphen geweest.",
+        "Wij waren gisteren in Zutphen.",
+        "We waren gisteren in Zutphen.",
+        "Gisteren waren wij in Zutphen.",
+        "Gisteren waren we in Zutphen."
+       ],
+       "chips": [
+        "wij",
+        "zijn",
+        "gisteren",
+        "in",
+        "Zutphen",
+        "geweest"
        ]
       },
       {
        "en": "She has written a letter.",
-       "x": "Zij heeft een brief geschreven."
+       "x": "Zij heeft een brief geschreven.",
+       "chips": [
+        "zij",
+        "heeft",
+        "een",
+        "brief",
+        "geschreven"
+       ]
       },
       {
        "en": "What happened yesterday?",
-       "x": "Wat is er gisteren gebeurd?"
+       "x": "Wat is er gisteren gebeurd?",
+       "chips": [
+        "wat",
+        "is",
+        "er",
+        "gisteren",
+        "gebeurd"
+       ]
       },
       {
        "en": "Willemien stayed in Deventer.",
-       "x": "Willemien is in Deventer gebleven."
+       "x": "Willemien is in Deventer gebleven.",
+       "chips": [
+        "Willemien",
+        "is",
+        "in",
+        "Deventer",
+        "gebleven"
+       ]
       },
       {
        "en": "Lida was younger than me.",
-       "x": "Lida was jonger dan ik."
+       "x": "Lida was jonger dan ik.",
+       "chips": [
+        "Lida",
+        "was",
+        "jonger",
+        "dan",
+        "ik"
+       ]
       }
      ]
     }
@@ -1306,6 +1401,7 @@
    "id": "a1-09-story",
    "title": "What Willemien tells",
    "band": "A1",
+   "recap": "Mevrouw Bos tells Clare that she has a sister, and that Clare may call her Willemien. Ruben's mother has the green cupboard. She lives on an island.",
    "paras": [
     [
      {
@@ -1564,11 +1660,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-09-t2",
-   "title": "Kees Dekker, furniture maker",
+   "id": "a1-09-h1",
+   "title": "Sixty years at the bench",
    "band": "A1",
+   "kind": "interview",
+   "speakersNote": "A young interviewer asks an old craftsman about his life and his work.",
    "paras": [
     [
      {
@@ -1637,32 +1737,67 @@
    ],
    "questions": [
     {
-     "q": "Who had the workshop before Kees?",
+     "q": "How long did he work there?",
      "options": [
-      "Kees's father",
-      "Kees's wife",
-      "Hanneke",
-      "Joost"
+      "Fifty years",
+      "Sixty years",
+      "Sixteen years"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did he probably learn his trade?",
+     "options": [
+      "From his father",
+      "From a book",
+      "At school"
      ],
      "answer": 0
     },
     {
-     "q": "Why did Kees use a swan?",
+     "q": "What did he make?",
      "options": [
-      "He has seen many on the river",
-      "His wife loved them",
-      "It was his father's mark",
-      "He sold them"
+      "Beds, clocks and lamps",
+      "Windows, doors and floors",
+      "Cupboards, tables and chairs"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What colours were the two little cupboards?",
+     "options": [
+      "Red and white",
+      "Blue and green",
+      "Green and grey"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did he choose a swan?",
+     "options": [
+      "It is quiet and beautiful",
+      "It is big and fast",
+      "His father liked swans"
      ],
      "answer": 0
     },
     {
-     "q": "What does Kees say about his wife?",
-     "accept": [
-      "she died young",
-      "his wife died young",
-      "she is dead"
-     ]
+     "q": "Does he have children?",
+     "options": [
+      "Yes, one son",
+      "Yes, two daughters",
+      "No"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What happened to his wife?",
+     "options": [
+      "She moved away",
+      "She died young",
+      "She still works"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -1742,7 +1877,10 @@
      "en": "Then their father died.",
      "x": "Toen is hun vader gestorven.",
      "alts": [
-      "Daarna is hun vader gestorven."
+      "Daarna is hun vader gestorven.",
+      "Toen is hun vader overleden.",
+      "Daarna is hun vader overleden.",
+      "Toen overleed hun vader."
      ]
     },
     {
@@ -1868,6 +2006,117 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-09-k1",
+   "title": "What did you do",
+   "brief": "Say what you did and did not do. Use short sentences in the past.",
+   "prompts": [
+    {
+     "x": "Wat heb je gisteren gedaan?",
+     "en": "What did you do yesterday?",
+     "hints": [
+      "Gisteren heb ik ...",
+      "Ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb gisteren gewerkt.",
+       "en": "I worked yesterday."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik heb gisteren de rekening betaald.",
+       "en": "I paid the bill yesterday."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you went home.",
+     "hints": [
+      "Ik ben ...",
+      "Ik ben naar ... gegaan"
+     ],
+     "model": [
+      {
+       "x": "Ik ben naar huis gegaan.",
+       "en": "I went home."
+      }
+     ]
+    },
+    {
+     "x": "Heb je Zutphen ooit gezien?",
+     "en": "Have you ever seen Zutphen?",
+     "hints": [
+      "Ja, ik heb ...",
+      "Nee, ik heb ... nooit ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, ik heb Zutphen gezien.",
+       "en": "Yes, I have seen Zutphen."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Nee, ik heb Zutphen nooit gezien.",
+       "en": "No, I have never seen Zutphen."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you did not wait.",
+     "hints": [
+      "Ik heb niet ...",
+      "Ik heb ... niet ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb niet gewacht.",
+       "en": "I did not wait."
+      }
+     ]
+    },
+    {
+     "x": "Heeft u kinderen?",
+     "en": "Do you have children?",
+     "hints": [
+      "Nee, ik heb geen ...",
+      "Ja, ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Nee, ik heb geen kinderen.",
+       "en": "No, I have no children."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ja, ik heb twee kinderen.",
+       "en": "Yes, I have two children."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have never seen him.",
+     "hints": [
+      "Ik heb ... nooit ...",
+      "Ik heb hem ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb hem nooit gezien.",
+       "en": "I have never seen him."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-09-w1",
@@ -1985,7 +2234,14 @@
    ],
    "why": "No ge with ver-.",
    "kind": "order",
-   "lesson": "a1-09-l1"
+   "lesson": "a1-09-l1",
+   "chips": [
+    "zij",
+    "heeft",
+    "een",
+    "verhaal",
+    "verteld"
+   ]
   },
   {
    "kind": "choose",
@@ -2045,7 +2301,7 @@
    "q": "Wij ___ naar huis gegaan.",
    "options": [
     "hebben",
-    "waren",
+    "heeft",
     "zijn",
     "hadden"
    ],
@@ -2078,7 +2334,21 @@
    "x": "Wij zijn gisteren in Zutphen geweest.",
    "lesson": "a1-09-l3",
    "alts": [
-    "Gisteren zijn wij in Zutphen geweest."
+    "Gisteren zijn wij in Zutphen geweest.",
+    "We zijn gisteren in Zutphen geweest.",
+    "Gisteren zijn we in Zutphen geweest.",
+    "Wij waren gisteren in Zutphen.",
+    "We waren gisteren in Zutphen.",
+    "Gisteren waren wij in Zutphen.",
+    "Gisteren waren we in Zutphen."
+   ],
+   "chips": [
+    "wij",
+    "zijn",
+    "gisteren",
+    "in",
+    "Zutphen",
+    "geweest"
    ]
   },
   {

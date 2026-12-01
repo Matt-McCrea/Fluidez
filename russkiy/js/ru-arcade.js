@@ -13,7 +13,8 @@
  * Everything keeps to localStorage keys that start `svobodno.`.
  * ========================================================================== */
 (function () {
-  var UI = window.UI, GS = window.GameScore, GI = window.RUItems, GC = window.RUCore;
+  var UI = window.UI, GS = window.GameScore, GI = window.RUItems, GC = window.RUCore, SH = window.Shelf;
+  SH.init({ lang: 'ru' });
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -57,6 +58,10 @@
     return box;
   }
   function host() { return document.getElementById('stage-host'); }
+  // every screen starts at its top
+  function toTop() { try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
+  function screen() { var h = host(); clear(h); toTop(); return h; }
+  function native(text) { return UI.ru(text); }
   function num(n) { return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function button(cls, text, fn, label) {
     var b = el('button', cls, text);
@@ -65,6 +70,7 @@
     if (fn) b.addEventListener('click', fn);
     return b;
   }
+  function bandIx() { return GC.bandIndex(band()); }
   function band() { return window.Profile ? window.Profile.current() : 'A1'; }
 
   /* ---- sparkline: the last twenty scores, as a shape ------------------------ */
@@ -120,152 +126,198 @@
   function playable(g) { return GI.bankCount(g.kind) > 0; }
 
   /* ---- navigation: every back goes to the board, and the phone's back counts ------- */
-  var VIEW = 'board';
+  var VIEW = 'board', NAV = [];              // the screens above the board, each with the function that draws it again (or none)
   var ABC_HIST = 0;                         // the letters games' entries in the history: 0, 1 the hub, 2 a letter's page
-  var UPDATE_READY = false;                 // a new version has taken over; reload at the next board
-  function pushView(v) {
+  var UPDATE_READY = false, LEAVING = false; // a new version has taken over; reload at the next board
+  function pushView(v, draw) {
     VIEW = v;
+    NAV.push({ v: v, draw: draw || null });
     try { history.pushState({ arc: v }, ''); } catch (e) {}
+    toTop();
+  }
+  function redraw() {
+    var top = NAV[NAV.length - 1];
+    if (!top || !top.draw) { board(); return; }
+    VIEW = top.v;
+    top.draw();
   }
   function goBack() {
     if (VIEW === 'board') { board(); return; }
-    try { history.back(); } catch (e) { board(); }
+    try { history.back(); } catch (e) { NAV.pop(); redraw(); }
   }
+  // leaving a round draws the screen it was started from
+  function leaveRound() { if (!LEAVING) redraw(); }
   if (typeof window.addEventListener === 'function') {
     window.addEventListener('popstate', function () {
-      if (VIEW === 'round') {
-        var x = document.querySelector && document.querySelector('.g-exit');
-        if (ABC_HIST) ABC_HIST--;
-        if (x) { x.click(); return; }
+      var top = NAV[NAV.length - 1], x = VIEW === 'round' && document.querySelector && document.querySelector('.g-exit');
+      if (x) {
+        if (ABC_HIST) { ABC_HIST--; NAV.pop(); x.click(); return; }
+        LEAVING = true; x.click(); LEAVING = false;
+        if (top && top.draw) { try { history.pushState({ arc: top.v }, ''); } catch (e) {} redraw(); } else { NAV.pop(); if (!top) board(); }
+        return;
       }
-      if (VIEW === 'abc2' && window.RUAbc) { ABC_HIST = 1; window.RUAbc.hub(); return; }
-      board();
+      NAV.pop();
+      if (VIEW === 'abc2' && window.RUAbc) { ABC_HIST = 1; VIEW = 'abc'; window.RUAbc.hub(); return; }
+      redraw();
     });
   }
   function topBar(title, sub, onBack) {
     var top = el('div', 'arc-stats-top');
     top.appendChild(button('arc-back', '←', onBack || goBack, 'Back'));
-    top.appendChild(el('h2', null, title));
+    top.appendChild(SH.title(el('h2'), title, sub ? native(sub) : null));
     return top;
-  }
-  function tileLabel(g, parent) {
-    parent.appendChild(UI.ru(g.ru, 'arc-name'));
-    parent.appendChild(el('span', 'arc-tr', g.tr));
-    parent.appendChild(el('span', 'arc-en', g.en));
   }
 
   /* ---- the board ------------------------------------------------------------------ */
+  function unlocked() { return !window.RUBukvy || window.RUBukvy.unlocked(); }
+  function started() { return window.Profile.placed() || (window.RUBukvy && window.RUBukvy.started && window.RUBukvy.started()) || !!loadArc().welcomed; }
+  function brand() {
+    var b = el('div', 'arc-brand');
+    b.appendChild(UI.ru('Свобо́дно', 'arc-brand-ru'));
+    b.appendChild(el('span', null, ' Svobodno'));
+    return b;
+  }
   function board() {
     if (UPDATE_READY) { location.reload(); return; }
-    VIEW = 'board';
+    VIEW = 'board'; NAV = [];
     ABC_HIST = 0;
     var h = host();
     if (!h) return;
-    var H = window.RUBukvy, SK = window.RUSpeak;
-    if (SK && SK.mode() === 'talk') { SK.talkHome(); return; }       // Talk (the default): the speaking side, any time
-    if (H && !H.unlocked()) { H.path(); return; }                     // Script before the test: the letters course
-    clear(h);
+    if (!started()) { welcome(); return; }
+    var SK = window.RUSpeak, talk = SK && SK.mode() === 'talk', open = unlocked();
+    screen();
     autoMoveUp();
-    var wrap = el('div', 'arc');
-
-    var top = el('div', 'arc-top');
-    var brand = el('div', 'arc-brand');
-    brand.appendChild(UI.ru('Свобо́дно', 'arc-brand-ru'));
-    brand.appendChild(el('span', null, ' Svobodno'));
-    top.appendChild(brand);
-    top.appendChild(button('arc-level', band() + ' ▾', levelPicker, 'Your level'));
-    top.appendChild(button('arc-gear', '⚙', settings, 'Settings'));
-    wrap.appendChild(top);
-    if (SK) wrap.appendChild(SK.modeToggle());
-    var hoyAt = el('div'); wrap.appendChild(hoyAt);
-
-    // the one thing to do next, spotlit: a move up, else the weekly check
-    var g0 = guideNode();
-    if (g0) { wrap.appendChild(g0); wrap.classList.add('arc-guided'); }
-    wrap.appendChild(ilabCard(GAMES[0]));
-
-    var withConvos = !!(window.RUConvo && window.RUConvo.all().length);
-    var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
-    if (withConvos) main.appendChild(convoTile());
-    wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row4', GAMES.slice(4, 8)));
-    var pair = tileRow('arc-grid arc-row2', [GAMES[8]]);
-    pair.appendChild(bukvyTile(GAMES[9]));
-    wrap.appendChild(pair);
+    var o = { brand: brand(), level: band(), onLevel: function () { levelPicker(); }, above: SK ? SK.modeToggle() : null,
+      hoy: hoyCard(), novice: GI.novice() || !open, cards: [guideNode()], rows: [] };
+    if (talk) talkHome(o); else if (open) scriptHome(o); else lettersHome(o);
+    o.rows.push(SH.row('Settings', 'voice, tones, backup', function () { settings(); }));
+    h.appendChild(SH.home(o));
+  }
+  // the speaking side: the next pack, then packs, conversations, phrases and the letters
+  function talkHome(o) {
+    var SK = window.RUSpeak, all = SK.packs(), next = all.filter(function (k) { return !SK.packDone(k.n); })[0] || all[0];
+    var passed = all.filter(function (k) { return SK.packDone(k.n); }).length, CV = window.RUConvo;
+    o.play = { en: 'Talk', foreign: native('Говори́ть'), hue: SK.HUE, soon: !next, on: function () { pushView('card', function () { SK.packCard(next.n); }); SK.packCard(next.n); },
+      text: next ? 'Pack ' + next.n + ': ' + next.en : 'The packs are not here yet', note: next ? 'The phrases with their sound, then ten questions' : '' };
+    o.main = [{ en: 'Packs', hue: SK.HUE, note: all.length ? passed + ' of ' + all.length + ' passed' : null, soon: !all.length, on: function () { packsPage(); } }];
+    if (CV && CV.all().length) o.main.push(convoTile());
+    if ((window.RU_PHRASES || []).length) o.main.push({ en: 'Phrases', foreign: native(gameByKey('frazy').ru), hue: gameByKey('frazy').hue, note: 'led by the sound', on: function () { practisePhrases(); } });
+    if (window.RUAbc) o.main.push(lettersTile());
+    if (unlocked()) o.rows.push(SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }));
+  }
+  // the written side, once the letters are known: the games
+  function scriptHome(o) {
+    var due = dueCount(), lvl = bandIx(), mine = [];
+    GAMES.slice(4).forEach(function (g) { var sp = g.kind === 'bukvy' ? null : GI.bandSpan(g.kind); if (sp && GC.bandIndex(sp[0]) <= lvl) mine.push(g); });
+    o.play = { en: 'Play', foreign: native(GAMES[0].ru), hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
+      text: GI.novice() ? 'Words, phrases and the present' : 'A bit of everything', note: due ? due + ' to go over' : GI.novice() ? '' : 'Verbs, words, phrases and grammar' };
+    o.main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
+    if (window.RUConvo && window.RUConvo.all().length) o.main.push(convoTile());
+    o.games = mine.map(function (g) { return tileOf(g, true); }).concat([lettersTile()]);
+    o.rows.push(SH.row('All games', GAMES.slice(4).filter(function (g) { return g.kind !== 'bukvy'; }).length + ' grammar games', function () { allGames(); }));
+    o.rows.push(SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }));
+  }
+  // the written side before that: the letters, by games or by lessons, and a way past for those who read them
+  function lettersHome(o) {
+    var B = window.RUBukvy;
+    o.play = { en: 'Letters', foreign: native('Бу́квы'), hue: gameByKey('bukvy').hue, on: function () { if (window.RUAbc) window.RUAbc.open(); },
+      text: 'A few letters at a time, in short games', note: window.RUAbc && window.RUAbc.line ? window.RUAbc.line() : '' };
+    o.main = [{ en: 'Lessons', hue: gameByKey('bukvy').hue, note: 'the same letters on cards', on: function () { pushView('bukvy', function () { B.path(); }); B.path(); } },
+      { en: 'Letters test', hue: gameByKey('bukvy').hue, note: 'ready for the word games?', on: function () { pushView('exam'); B.examIntro(); } }];
+    o.rows.push(SH.row('I can read Russian: open the word games', '', function () { readsIt(); }));
+  }
+  function readsIt() { window.RUBukvy.openAll(); if (window.RUSpeak) window.RUSpeak.setMode('script'); board(); }
+  function lettersTile() {
+    var g = gameByKey('bukvy');
+    return { en: 'Letters', foreign: native(g.ru), hue: g.hue, note: window.RUAbc && window.RUAbc.line ? window.RUAbc.line() : null,
+      on: function () { if (window.RUAbc) window.RUAbc.open(); else { pushView('bukvy', function () { window.RUBukvy.path(); }); window.RUBukvy.path(); } } };
+  }
+  function packsPage(noPush) {
+    if (noPush) VIEW = 'packs'; else pushView('packs', function () { packsPage(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('Packs'));
+    wrap.appendChild(el('p', 'arc-sub', 'Short packs of everyday phrases, easiest first. Every pack is open.'));
+    window.RUSpeak.section(wrap, false, true);
+    h.appendChild(wrap);
+  }
+  // what is due today, words, phrases and sentences together
+  function dueCount() {
+    var n = 0, S = window.SRS, s = {}, td = S.today();
+    try { s = JSON.parse(localStorage.getItem(S.KEY)) || {}; } catch (e) {}
+    Object.keys(s).forEach(function (id) { var c = s[id]; if (c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
+    return n;
+  }
+  function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
+  function tileOf(g, badge) {
+    var sp = badge ? GI.bandSpan(g.kind) : null;
+    return { en: g.en, foreign: native(g.ru), hue: g.hue, soon: !playable(g), on: function () { sheet(g); },
+      bands: sp ? (sp[0] === sp[1] ? sp[0] : sp[0] + ' to ' + sp[1]) : null, above: !!(sp && GC.bandIndex(sp[0]) > bandIx()) };
+  }
+  function allGames(noPush) {
+    if (noPush) VIEW = 'all'; else pushView('all', function () { allGames(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('All games'));
+    wrap.appendChild(el('p', 'arc-sub', 'Every game plays at every level. The tag says what it covers.'));
+    wrap.appendChild(SH.tiles('arc-games', GAMES.slice(4).filter(function (g) { return g.kind !== 'bukvy'; }).map(function (g) { return tileOf(g, true); })));
+    h.appendChild(wrap);
+  }
+  function progressPage(noPush) {
+    if (noPush) VIEW = 'progress'; else pushView('progress', function () { progressPage(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('Progress'));
     wrap.appendChild(progressPanel());
-
-    wrap.appendChild(el('div', 'arc-foot',
-      'Words and forms: OpenRussian.org (CC BY-SA 4.0).'));
-    hoyPlace(hoyAt, wrap);
-    var bl = backupLink(); if (bl) wrap.appendChild(bl);
     h.appendChild(wrap);
   }
 
-  function tileRow(cls, games) {
-    var grid = el('div', cls);
-    games.forEach(function (g) {
-      var mk = shelfStats(g), p = mk.p;
-      var ok = playable(g);
-      var tile = el('button', 'arc-tile');
-      tile.type = 'button';
-      tile.style.setProperty('--g', g.hue);
-      if (!ok) tile.disabled = true;
-      tileLabel(g, tile);
-      if (!ok) {
-        tile.appendChild(el('span', 'arc-soon', 'coming soon'));
-      } else {
-        tile.appendChild(el('span', 'arc-pb' + (p.pb ? '' : ' none'), p.pb ? num(p.pb) : 'no record'));
-        if (p.pb) tile.appendChild(el('span', 'arc-pb-k', mk.label ? 'record · ' + mk.label : 'record'));
-        if (p.scores.length > 1) tile.appendChild(spark(p.scores, g.hue, 120, 20));
-        tile.addEventListener('click', function () { sheet(g); });
-        if (p.plays) {
-          tile.appendChild(button('arc-data', '≡', function (e) { e.stopPropagation(); stats(mk.g); }, 'Stats: ' + g.en));
-        }
+  /* ---- first open, the level test, the level ---- */
+  var STARTS = [['A1', 'I know a little: words and a few phrases'], ['A2', 'I know some everyday phrases and read Cyrillic letters'], ['B1', 'I can hold a simple conversation'], ['B2', 'I get by in most talk and reading']];
+  function chooseLevel(b, tested) {
+    var P = window.Profile, a = loadArc();
+    P.set(b); P.markPlaced();
+    a.welcomed = true; saveArc(a);
+    // a test vouches for the bands below; a lower level chosen by hand takes some of that back
+    if (tested) P.setCredit(b);
+    else if (GC.bandIndex(b) < GC.bandIndex(P.credit())) P.setCredit(b);
+    if (GC.bandIndex(b) > 0 && !unlocked()) window.RUBukvy.openAll();      // past A1 the letters are known
+  }
+  function placementItems() { try { return GI.placementItems(); } catch (e) { return []; } }
+  function welcome() {
+    VIEW = 'welcome';
+    var h = screen(), n = placementItems().length;
+    h.appendChild(SH.welcome({ name: 'Svobodno', foreign: native('Добро́ пожа́ловать'), lead: 'Practise Russian with short games. Talk is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word and grammar games. You can change between them at any time.',
+      isNew: 'Start at the beginning: first phrases by sound, and the letters a few at a time', levels: STARTS,
+      on: function (b, isNew) { chooseLevel(b); if (!isNew && GC.bandIndex(b) > 0 && window.RUSpeak) window.RUSpeak.setMode('script'); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
+      test: n >= 6 ? { n: n, on: function () { placement(); } } : null }));
+  }
+  /* Three questions a band, the easiest first, in Russian letters (shared/shelf.js). */
+  function placement() {
+    VIEW = 'place';
+    var items = placementItems().map(function (x) {
+      if (x.item) {
+        x.node = el('div', 'g-prompt is-ru arc-place-q');
+        x.node.setAttribute('lang', 'ru');
+        x.item.prompt.split('＿＿＿').forEach(function (part, i) {
+          if (i) x.node.appendChild(el('span', 'g-gap', '＿＿＿'));
+          if (part) x.node.appendChild(UI.ruText(part, x.item.level, null));
+        });
+        x.tense = x.item.cue || null;
       }
-      grid.appendChild(tile);
+      x.optNode = function (o) { return UI.ruText(o, x.item ? x.item.level : 'full', null); };
+      return x;
     });
-    return grid;
+    SH.placement({ screen: screen, items: items, bands: GC.BANDS, foreign: null,
+      start: function () { if (window.RUSpeak && unlocked()) window.RUSpeak.setMode('script'); board(); },
+      leave: function () { if (started()) { if (NAV.length) redraw(); else board(); } else welcome(); },
+      done: function (lvl, ok) { chooseLevel(lvl, ok > 0); } });
   }
-  function bukvyTile(g) {
-    var tile = el('button', 'arc-tile arc-small');
-    tile.type = 'button';
-    tile.style.setProperty('--g', g.hue);
-    tileLabel(g, tile);
-    tile.addEventListener('click', function () { if (window.RUAbc) window.RUAbc.open(); else { pushView('bukvy'); window.RUBukvy.path(); } });
-    return tile;
-  }
+
 
 
   /* ---- records per shape (one for each clock mode) ---------------------------------- */
   function modeKey(g, m) { return g.key + ':' + m; }
-  function shelfStats(g) {
-    var pc = GS.profileOf(modeKey(g, 'c')), pt = GS.profileOf(modeKey(g, 't'));
-    var useT = !pc.plays && pt.plays;
-    var p = useT ? pt : pc;
-    p = Object.assign({}, p, { plays: pc.plays + pt.plays });
-    var sg = { key: modeKey(g, useT ? 't' : 'c'), name: g.tr, en: g.en, rule: g.rule, hue: g.hue };
-    return { p: p, g: sg, label: p.pb ? (useT ? '10' : '60 s') : null };
-  }
 
-  function ilabCard(g) {
-    var mk = shelfStats(g), ok = playable(g);
-    var c = el('button', 'arc-jugar');
-    c.type = 'button';
-    c.style.setProperty('--g', g.hue);
-    if (!ok) c.disabled = true;
-    var k = el('span', 'arc-jugar-k');
-    k.appendChild(UI.ru(g.ru, 'big'));
-    k.appendChild(document.createTextNode(' ' + g.tr));
-    c.appendChild(k);
-    c.appendChild(el('span', 'arc-jugar-t', g.en + ': a bit of everything'));
-    c.appendChild(el('span', 'arc-jugar-s', !ok ? 'coming soon'
-      : mk.p.pb ? 'record ' + num(mk.p.pb) + ' · ' + mk.label : 'Verbs, words, phrases and grammar'));
-    if (ok) c.addEventListener('click', function () { sheet(g); });
-    return c;
-  }
 
   /* ---- the sheet: which mode, and which topics ----------------------------------------- */
-  function lastMode() { var a = loadArc(); return a.mode === 't' || a.mode === 'c' ? a.mode : 't'; }
   function chosen(key) { var a = loadArc(); return (a.sel && a.sel[key]) || []; }
   function saveChosen(key, ts) { var a = loadArc(); a.sel = a.sel || {}; a.sel[key] = ts; saveArc(a); }
   function chosenWordTheme() {
@@ -281,12 +333,7 @@
     });
   }
   function hasCard(k) { var c = window.RU_CARDS; return !!(c && k && c[k]); }
-  function unitLabel(u) {
-    var s = el('span');
-    s.appendChild(UI.ru(u.label.ru));
-    s.appendChild(document.createTextNode(' ' + u.label.en));
-    return s;
-  }
+  function unitLabel(u) { return SH.title(el('span'), u.label.en, native(u.label.ru)); }
 
   /* ---- the Verbs tile's "Which verbs" row: all, irregular or regular --------------------- */
   function irrPref() {
@@ -367,16 +414,16 @@
   }
 
   function sheet(g, noPush) {
-    if (g.key === 'bukvy') { if (window.RUAbc) window.RUAbc.open(); else { pushView('bukvy'); window.RUBukvy.path(); } return; }
-    if (noPush) VIEW = 'sheet'; else pushView('sheet');
-    var h = host();
-    clear(h);
+    if (g.key === 'bukvy') { lettersTile().on(); return; }
+    if (noPush) VIEW = 'sheet'; else pushView('sheet', function () { sheet(g, true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.style.setProperty('--g', g.hue);
-    var tb = topBar(g.tr);
-    tb.appendChild(UI.ru(g.ru, 'arc-title-ru'));
-    wrap.appendChild(tb);
-    wrap.appendChild(el('p', 'arc-sub', g.en + '. ' + g.rule));
+    wrap.appendChild(topBar(g.en, g.ru));
+    wrap.appendChild(el('p', 'arc-sub', g.rule));
+    if (g.kind === 'igrat' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'));
+    var gspan = GI.GRAMMAR_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
+    if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
     var units = unitsFor(g), onTense = null, startBtns = [], irrOpen = true;
     if (units.length > 1) {
@@ -488,55 +535,37 @@
           tby[id] = button('arc-chip', label, function () { wt = id; saveWordTheme(id); paintT(); paintProgress(); });
           tchips.appendChild(tby[id]);
         };
-        tchip('', 'Commonest');
+        tchip('', 'Commonest at your level');
         themes.sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) { tchip(t.id, t.label); });
         paintT();
         wrap.appendChild(tchips);
       }
     }
 
-    var last = lastMode();
-    var modes = el('div', 'arc-modes');
-    var mode = function (m, ru, tr, note) {
-      var b = el('button', 'arc-mode' + (m === last ? ' on' : ''));
-      b.type = 'button';
-      var t = el('b');
-      t.appendChild(UI.ru(ru));
-      t.appendChild(document.createTextNode(' ' + tr));
-      b.appendChild(t);
-      b.appendChild(el('span', null, note));
-      b.addEventListener('click', function () { if (!b.disabled) startShelf(g, m); });
-      b.disabled = !irrOpen;
-      startBtns.push(b);
-      modes.appendChild(b);
-    };
-    mode('t', 'Споко́йно', 'Calm', '10 questions, no clock; speed only adds points');
-    mode('c', 'На вре́мя', 'Against the clock', '60 s, the clock stops when you lock the phone');
-    wrap.appendChild(modes);
+    var plays = GS.profileOf(modeKey(g, 't')).plays + GS.profileOf(modeKey(g, 'c')).plays;
+    if (plays) wrap.appendChild(button('arc-wtbtn', 'Your rounds', function () { stats(g); }));
+    var best = GS.pb(modeKey(g, 'c'));
+    var start = SH.start({ calm: function () { startShelf(g, 't'); }, clock: function () { startShelf(g, 'c'); }, best: best ? num(best) : '' });
+    start.buttons.forEach(function (b) { b.disabled = !irrOpen; startBtns.push(b); });
+    wrap.appendChild(start);
     h.appendChild(wrap);
   }
   /* Conversations: the fourth tile on the top row. Every example conversation, with its voices. */
   var CONVO_HUE = '#b3541a';
   function convoTile() {
     var C = window.RUConvo, all = C.all(), done = all.filter(function (c) { return C.passes(c.id) > 0; }).length;
-    var tile = el('button', 'arc-tile arc-convo-tile');
-    tile.type = 'button';
-    tile.style.setProperty('--g', CONVO_HUE);
-    tileLabel({ ru: 'Разгово́ры', tr: 'Razgovóry', en: 'Conversations' }, tile);
-    tile.appendChild(el('span', 'arc-pb' + (done ? '' : ' none'), done + ' of ' + all.length));
-    tile.appendChild(el('span', 'arc-pb-k', 'passed'));
-    tile.addEventListener('click', function () { convoScreen(); });
-    return tile;
+    return { en: 'Conversations', foreign: native('Диало́ги'), hue: CONVO_HUE, cls: 'arc-convo-tile', on: function () { convoScreen(); },
+      note: done ? done + ' of ' + all.length + ' passed' : null };
   }
   function convoScreen(noPush) {
-    if (noPush) VIEW = 'convos'; else pushView('convos');
-    var h = host(); clear(h);
+    if (noPush) VIEW = 'convos'; else pushView('convos', function () { convoScreen(true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.style.setProperty('--g', CONVO_HUE);
-    wrap.appendChild(topBar('Conversations', null, goBack));
+    wrap.appendChild(topBar('Conversations', 'Диало́ги'));
     wrap.appendChild(el('p', 'arc-sub', 'Example dialogues with voices. Listen to the conversation, then practise your part.'));
     var box = el('div', 'cv-sheet');
-    window.RUConvo.section(box, [], function () { convoScreen(true); }, function (v) { VIEW = v; });
+    window.RUConvo.section(box, [], function () { convoScreen(true); }, function (v) { VIEW = v === 'sheet' ? 'convo' : v; toTop(); });
     wrap.appendChild(box);
     h.appendChild(wrap);
   }
@@ -556,9 +585,8 @@
     return out;
   }
   function startShelf(g, m, extra) {
-    var a = loadArc(); a.mode = m; saveArc(a);
     VIEW = 'round';                       // the sheet owns the history entry; a round shares it
-    var cfg = { key: modeKey(g, m), title: g.tr, kind: g.kind, hue: g.hue, onExit: board };
+    var cfg = { key: modeKey(g, m), title: g.en, kind: g.kind, hue: g.hue, onExit: leaveRound };
     if (m === 't') { cfg.count = 10; cfg.duration = null; } else cfg.duration = 60000;
     var sel = chosen(g.key);
     if (sel.length) cfg.topics = sel;
@@ -579,8 +607,15 @@
     var ga = loadArc(); if (ga.guideUnit === u.id) { delete ga.guideUnit; saveArc(ga); }
     var g = GAMES.filter(function (x) { return x.kind === u.k; })[0];
     if (!g) return;
+    // the round goes back to the game's sheet, so a card under it gives its place to the sheet
+    var under = false;
+    while (NAV.length && NAV[NAV.length - 1].v === 'card') { NAV.pop(); under = true; }
+    if (!NAV.length || NAV[NAV.length - 1].v !== 'sheet') {
+      var entry = { v: 'sheet', draw: function () { sheet(g, true); } };
+      if (under) NAV.push(entry); else pushView(entry.v, entry.draw);
+    }
     VIEW = 'round';
-    var cfg = { key: modeKey(g, 't'), title: g.tr, kind: g.kind, hue: g.hue, onExit: board, count: 10, duration: null };
+    var cfg = { key: modeKey(g, 't'), title: g.en, kind: g.kind, hue: g.hue, onExit: leaveRound, count: 10, duration: null };
     if (u.t) cfg.topics = [u.t];
     window.GameRound.run(host(), cfg);
   }
@@ -614,7 +649,6 @@
     var C = window.RUCheck;
     var pr = C.progress();
     var panel = el('section', 'arc-prog');
-    panel.appendChild(el('div', 'arc-group', 'Your progress'));
 
     var w = pr.words;
     var rw = el('button', 'arc-prow');
@@ -622,8 +656,8 @@
     rw.appendChild(el('span', 'arc-prow-k', 'Words'));
     rw.appendChild(el('span', 'arc-prow-v', w.of ? GI.thousands(w.n) + ' of ' + GI.thousands(w.of) : 'coming soon'));
     rw.appendChild(bar(w.n, w.of, '#a05800'));
-    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words · by theme ›' : 'words are on the way'));
-    rw.addEventListener('click', wordsDetail);
+    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words' + (w.met ? ' · ' + GI.thousands(w.met) + ' more met' : '') + ' · by theme ›' : 'words are on the way'));
+    rw.addEventListener('click', function () { wordsDetail(); });
     panel.appendChild(rw);
 
     var rv = el('div', 'arc-prow');
@@ -640,7 +674,7 @@
       var sub = el('span', 'arc-prow-s', at ? 'last check ' + ago(at) + ' · ' : 'no check yet · ');
       sub.appendChild(button('arc-link', 'take the check', checkRun));
       sub.appendChild(el('span', null, ' · '));
-      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band, stops at two wrong
+      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band
       rv.appendChild(sub);
     }
     panel.appendChild(rv);
@@ -653,13 +687,13 @@
     panel.appendChild(rf);
     return panel;
   }
-  function wordsDetail() {
-    pushView('words');
-    var h = host(); clear(h);
+  function wordsDetail(noPush) {
+    if (!noPush) pushView('words', function () { wordsDetail(true); });
+    var h = screen();
     var G = GI.grindList(), wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Words'));
     var cv = GI.coverage(null);
-    wrap.appendChild(el('p', 'arc-sub', 'Words you have got right at least once count. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
+    wrap.appendChild(el('p', 'arc-sub', 'A word counts as known when you have typed it right, or got it right on two different days. Until then it is met: ' + GI.thousands(cv.met || 0) + ' met. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
     wrap.appendChild(el('div', 'arc-group', 'By theme'));
     GI.grindThemes().sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) {
       var c = GI.coverage(t.id).theme;
@@ -673,13 +707,9 @@
   }
 
   /* ---- the weekly check ------------------------------------------------------------------- */
-  /* ---- guiding the eye ----------------------------------------------------------
-   * When there is one thing the learner should do next, the board says so
-   * outright: that card on top with a "Do this now" badge and the reason under
-   * it, and everything else greyed (still tappable: nothing is blocked). */
+  // a card with the reason for it under it
   function spot(node, label, why) {
-    var w = el('div', 'arc-spot');
-    w.appendChild(el('div', 'arc-spot-k', '👇 ' + label));
+    var w = el('div', 'arc-say');
     w.appendChild(node);
     if (why) w.appendChild(el('p', 'arc-spot-why', why));
     return w;
@@ -737,15 +767,12 @@
     var a = loadArc();
     if (a.lvlUp) {
       var u = a.lvlUp;
-      return spot(levelUpCard(u), 'Do this now',
+      return spot(levelUpCard(u), null,
         'Why: you have ' + window.RUCheck.NEED + ' right answers in ' + (u.why && u.why.length ? unitNames(u.why) : 'your level') +
         ', so you move up to ' + u.to + '. You can change level whenever you like.');
     }
     if (window.RUCheck && window.RUCheck.due()) {
-      var at = window.RUCheck.lastCheckAt();
-      return spot(checkCard(), 'Do this now',
-        'Why: ' + (at ? 'it has been a week since your last check' : 'this is your first check') +
-        '. It shows what to practise now, and moves you up a level if it is time.');
+      return checkCard();
     }
     return null;
   }
@@ -756,9 +783,9 @@
     var c = el('div', 'arc-check');
     c.appendChild(el('span', 'arc-check-k', 'Weekly check'));
     c.appendChild(el('b', null, 'Go over what your level covers'));
-    c.appendChild(el('span', 'arc-check-s', 'Three sentences each, no clock. Two wrong and it stops there: that is the one to practise.'));
+    c.appendChild(el('span', 'arc-check-s', 'Three sentences on each tense and topic, no clock. Stop when you like: it then says what to practise.'));
     var row = el('div', 'arc-check-row');
-    row.appendChild(button('arc-btn on', 'Start', checkRun));
+    row.appendChild(button('arc-btn on', 'Start the check', checkRun));
     row.appendChild(button('arc-btn', 'Later', function () { window.RUCheck.snooze(); board(); }));
     c.appendChild(row);
     return c;
@@ -767,8 +794,9 @@
    * know?"); otherwise the weekly check, over your own level. A click handler
    * passes an event, which is not true. */
   function checkRun(all) {
-    pushView('check');
-    drawCheck(window.RUCheck.session(null, { all: all === true }));
+    var s = window.RUCheck.session(null, { all: all === true });
+    pushView('check', function () { drawCheck(s); });
+    drawCheck(s);
   }
   function checkAll() { checkRun(true); }
   function gapLevelFor(g) {
@@ -776,62 +804,35 @@
   }
   function drawCheck(s) {
     if (s.done) { checkResults(s); return; }
-    var h = host(); clear(h);
-    var wrap = el('div', 'arc-stats arc-checkrun');
-    wrap.appendChild(topBar('Weekly check'));
-    var u = s.unit(), g = s.item();
-    var pos = el('div', 'arc-check-pos');
-    pos.appendChild(el('b', null, u.label.en));
-    pos.appendChild(el('span', null, ' · ' + (s.index() + 1) + ' of ' + s.count()));
-    wrap.appendChild(pos);
-    wrap.appendChild(bar(s.step() + s.index() / Math.max(1, s.count()), s.steps(), 'var(--accent)'));
-    var lvl = gapLevelFor(g);
-    var q = el('div', 'g-prompt is-ru arc-check-q');
-    g.q.replace(/___+/g, '＿＿＿').split('＿＿＿').forEach(function (part, i) {
-      if (i) q.appendChild(el('span', 'g-gap', '＿＿＿'));
-      if (part) q.appendChild(UI.ruText(part, lvl, null));
-    });
-    wrap.appendChild(q);
-    var sub = el('div', 'g-sub');
-    if (g.c) sub.appendChild(el('div', 'g-cue', g.c));
-    if (g.e) {
-      var pk = button('g-peek', 'English', function () { clear(pk); UI.rich(pk, g.e); pk.classList.add('shown'); });
-      sub.appendChild(pk);
-    }
-    if (g.c || g.e) wrap.appendChild(sub);
-    var opts = el('div', 'g-options'), btns = [];
-    var note = el('div', 'arc-check-note');
-    var more = button('arc-btn on arc-check-next', 'Next');
-    more.hidden = true;
-    GC.shuffle(g.o.slice()).forEach(function (o) {
-      var b = button('g-opt has-ru', null, function () {
-        var r = s.answer(o);
-        if (!r) return;
-        btns.forEach(function (x) { x.disabled = true; if (x._val === r.answer) x.classList.add('right'); });
-        if (!r.right) b.classList.add('wrong');
-        clear(note);
-        if (!r.right) { note.appendChild(document.createTextNode('It was ')); note.appendChild(UI.ru(r.answer)); note.appendChild(document.createTextNode('. ')); }
-        if (r.why) UI.rich(note, r.why);
-        if (window.RU && RU.autoplay) RU.autoplay(r.answer, 'ru');
-        more.hidden = false;
+    var h = screen(), u = s.unit(), g = s.item(), lvl = gapLevelFor(g);
+    function sentence(text, cls) {
+      var q = el('div', cls);
+      q.setAttribute('lang', 'ru');
+      text.split('＿＿＿').forEach(function (part, i) {
+        if (i) q.appendChild(el('span', 'g-gap', '＿＿＿'));
+        if (part) q.appendChild(UI.ruText(part, lvl, null));
       });
-      b._val = o;
-      b.appendChild(UI.ruText(o, lvl, null));
-      btns.push(b);
-      opts.appendChild(b);
-    });
-    wrap.appendChild(opts);
-    wrap.appendChild(note);
-    more.addEventListener('click', function () { s.next(); drawCheck(s); });
-    wrap.appendChild(more);
-    h.appendChild(wrap);
+      return q;
+    }
+    var q = sentence(g.q.replace(/___+/g, '＿＿＿'), 'g-prompt is-ru arc-check-q'), w = window.Round.whole(g.q.replace(/___+/g, '＿＿＿'), g.a);
+    if (g.c) { var wrapQ = el('div'); wrapQ.appendChild(q); wrapQ.appendChild(el('div', 'g-cue', g.c)); q = wrapQ; }
+    h.appendChild(SH.checkQuestion({ top: topBar('Weekly check'), unit: u.label.en, foreign: null, at: s.index(), of: s.count(), step: s.step(), steps: s.steps(),
+      item: { node: q, peek: g.e, options: GC.shuffle(g.o.slice()), right: g.a, accept: g.x, optNode: function (o) { return UI.ruText(o, lvl, null); } },
+      answer: function (v) {
+        var r = s.answer(v);
+        if (!r) return null;
+        r.node = UI.ru(w ? w.join('') : r.answer);
+        if (window.RU && RU.autoplay) RU.autoplay(r.answer, 'ru');
+        return r;
+      },
+      next: function () { s.next(); drawCheck(s); }, stop: function () { s.stop(); drawCheck(s); } }));
   }
   function checkResults(s) {
     var C = window.RUCheck, h = host(); clear(h);
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar('Your check', null, board));
+    wrap.appendChild(topBar('Your check', null, goBack));
     wrap.appendChild(el('p', 'arc-sub', s.stopped
-      ? 'We stopped there: two wrong, so that is the one to practise now.'
+      ? 'You stopped here. This is what it shows so far.'
       : s.allRun ? 'You have been through everything.' : 'Everything at your level, done well.'));
     if (!s.stopped && !s.allRun) wrap.appendChild(button('arc-btn', 'Try the ones above your level too', checkAll));
     var chips = el('div', 'arc-tchips');
@@ -889,13 +890,11 @@
         var a = loadArc(); a.guideUnit = nu.id; saveArc(a);      // the card then points at its practice button
         if (hasCard(nu.card)) cardScreen(nu.card, nu); else practiceUnit(nu);
       });
-      wrap.appendChild(spot(nb, 'Do this now', s.stopped
-        ? 'Why: this is where you got two wrong. Practising it moves you forward most right now.'
-        : 'Why: it is the next one you have not got yet.'));
+      wrap.appendChild(spot(nb, null, 'Why: it is the first one you have not got yet.'));
     } else {
       wrap.appendChild(el('p', 'arc-sub', 'Nothing left to learn from what we tested.'));
     }
-    wrap.appendChild(button('arc-btn', 'Back to the board', board));
+    wrap.appendChild(button('arc-btn', 'Back to the games', goBack));
     h.appendChild(wrap);
   }
 
@@ -910,13 +909,13 @@
   function knownThemeLabel(id) { return KNOWN_THEMES[id] || GI.prettyTheme(id); }
   function knownScreen(g, pick) {
     VIEW = 'known';            // keeps the sheet's history entry: back returns to the sheet
-    var h = host(); clear(h);
+    var h = screen();
     var BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     var G = GI.phraseList(), S = window.SRS;
     function textOf(e) { return String(e.raw.ru || '').trim(); }
     var wrap = el('div', 'arc-stats arc-known');
     wrap.style.setProperty('--g', g.hue);
-    wrap.appendChild(topBar(pick ? 'Choose your own phrases' : 'Phrases you know', null, function () { sheet(g, true); }));
+    wrap.appendChild(topBar(pick ? 'Choose your own phrases' : 'Phrases you know', null, function () { redraw(); }));
     wrap.appendChild(el('p', 'arc-sub', pick ? 'Tick the phrases you want to learn. With the My phrases topic on, rounds ask only these.'
       : 'Tick any phrase you already know. Ticked phrases are never asked again. Untick one to bring it back as new.'));
     /* In pick mode a tick puts the phrase on the learner's own list instead of marking it known. */
@@ -1005,14 +1004,13 @@
     h.appendChild(wrap);
   }
 
-  function cardScreen(key, unit) {
+  function cardScreen(key, unit, noPush) {
     var c = window.RU_CARDS && window.RU_CARDS[key];
-    pushView('card');
-    var h = host(); clear(h);
+    if (noPush) VIEW = 'card'; else pushView('card', function () { cardScreen(key, unit, true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats arc-tcard');
     wrap.style.setProperty('--g', '#1f45b5');
-    var top = topBar(c ? en(c.name) : key);
-    if (c && c.name && c.name.ru) top.appendChild(UI.ru(c.name.ru, 'arc-title-ru'));
+    var top = topBar(c ? en(c.name) : key, c && c.name ? c.name.ru : null);
     wrap.appendChild(top);
 
     if (c) {
@@ -1068,22 +1066,21 @@
       var pb = el('button', 'arc-mode on');
       pb.type = 'button';
       pb.appendChild(el('b', null, 'Practise: ' + u.label.en + ' · 10 questions'));
-      pb.appendChild(el('span', null, 'Calm, no clock, just this'));
+      pb.appendChild(el('span', null, 'no clock, just this'));
       pb.addEventListener('click', function () { practiceUnit(u); });
-      btns.appendChild(loadArc().guideUnit === u.id ? spot(pb, 'Now, practise it', null) : pb);
+      btns.appendChild(pb);
       wrap.appendChild(btns);
     }
     h.appendChild(wrap);
   }
 
   /* ---- the level and the settings --------------------------------------------------------------- */
-  function levelPicker() {
-    pushView('level');
-    var h = host();
-    clear(h);
+  function levelPicker(noPush) {
+    if (noPush !== true) pushView('level', function () { levelPicker(true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar('Your level'));
-    wrap.appendChild(el('p', 'arc-sub', 'Decides which band rounds start in and how far they can climb.'));
+    wrap.appendChild(topBar('Your level', null));
+    wrap.appendChild(el('p', 'arc-sub', 'New words, phrases and sentences come first from this level. Explanations are in English at every level, with the Russian beside the titles.'));
     var list = el('div', 'arc-picks');
     var cur = band();
     window.Profile.all().forEach(function (pr) {
@@ -1091,18 +1088,24 @@
       b.type = 'button';
       b.appendChild(el('b', null, pr.label));
       b.appendChild(el('span', null, pr.name === cur ? 'your level now' : ''));
-      b.addEventListener('click', function () { window.Profile.set(pr.name); window.Profile.markPlaced(); goBack(); });
+      b.addEventListener('click', function () { if (pr.name !== cur) chooseLevel(pr.name); else window.Profile.markPlaced(); goBack(); });
       list.appendChild(b);
     });
     wrap.appendChild(list);
+    if (placementItems().length >= 6) {
+      wrap.appendChild(button('arc-wtbtn', 'Take the short test', function () { placement(); }));
+    }
     h.appendChild(wrap);
   }
-  function settings() {
-    pushView('settings');
-    var h = host();
-    clear(h);
+  function settings(noPush) {
+    if (noPush) VIEW = 'settings'; else pushView('settings', function () { settings(true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.appendChild(topBar('Settings'));
+    var rows = el('div', 'arc-rows');
+    rows.appendChild(SH.row('Your level', band(), function () { levelPicker(); }));
+    if (window.Backup) rows.appendChild(SH.row('Backup', '', backupOpen));
+    wrap.appendChild(rows);
     wrap.appendChild(el('div', 'arc-group', 'Stress marks'));
     wrap.appendChild(el('p', 'arc-sub', 'Auto shows the stress mark on new words and fades it as you learn. Hold any faded word to see its stress.'));
     var chips = el('div', 'arc-chips'), by = {};
@@ -1126,43 +1129,41 @@
     wrap.appendChild(button('arc-chip', 'Show the Russian keyboard guide again', function () {
       try { localStorage.removeItem('svobodno.kbd'); } catch (e) {}
     }));
-    var bl = backupLink(); if (bl) { wrap.appendChild(el('div', 'arc-group', 'Backup')); wrap.appendChild(bl); }
+    wrap.appendChild(el('div', 'arc-foot', 'Words and forms: OpenRussian.org (CC BY-SA 4.0).'));
     h.appendChild(wrap);
   }
 
   /* ---- the numbers ----------------------------------------------------------------------------------
    * Derived from the round history; anything with too little evidence shows "not yet". */
-  function stats(g) {
-    pushView('stats');
-    var h = host();
-    clear(h);
-    var p = GS.profileOf(g.key);
+  function stats(g, noPush) {
+    if (!noPush) pushView('stats', function () { stats(g, true); });
+    var h = screen(), pt = GS.profileOf(modeKey(g, 't')), pc = GS.profileOf(modeKey(g, 'c'));
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar(g.name));
-    wrap.appendChild(el('p', 'arc-sub', g.en + ' · ' + p.plays + (p.plays === 1 ? ' round' : ' rounds')));
-    var figs = el('div', 'arc-figs');
-    var fig = function (k, v, note, gold) {
-      var f = el('div', 'arc-fig' + (gold ? ' gold' : ''));
-      f.appendChild(el('div', 'arc-fig-k', k));
-      f.appendChild(el('div', 'arc-fig-v' + (v == null ? ' dim' : ''), v == null ? 'not yet' : v));
-      if (note) f.appendChild(el('div', 'arc-fig-n', note));
-      figs.appendChild(f);
-    };
-    fig('Record', p.pb ? num(p.pb) : null, null, true);
-    fig('Usual', p.typical ? num(p.typical) : null, 'median of the last ten');
-    fig('Accuracy', p.accuracy == null ? null : Math.round(p.accuracy * 100) + '%',
-        p.recentAccuracy == null || p.accuracy == null ? 'needs 20 answers' : 'last ten: ' + Math.round(p.recentAccuracy * 100) + '%');
-    fig('Pace', p.perMin == null ? null : p.perMin.toFixed(1), p.perMin == null ? 'needs three rounds' : 'answers a minute');
-    fig('Best run', p.bestRun || null, 'in a row');
-    fig('Highest band', p.bestBand, 'the hardest you got right');
-    wrap.appendChild(figs);
-    if (p.scores.length > 1) {
-      var chart = el('div', 'arc-chart');
-      chart.appendChild(el('h3', null, 'Last ' + Math.min(20, p.scores.length) + ' rounds'));
-      chart.appendChild(spark(p.scores, g.hue, 300, 110));
-      wrap.appendChild(chart);
-    } else {
-      wrap.appendChild(el('p', 'arc-empty', 'Play a few times and this shows whether you are improving.'));
+    wrap.appendChild(topBar(g.en, g.ru));
+    function figs(list) {
+      var box = el('div', 'arc-figs');
+      list.forEach(function (x) {
+        var f = el('div', 'arc-fig');
+        f.appendChild(el('div', 'arc-fig-k', x[0]));
+        f.appendChild(el('div', 'arc-fig-v' + (x[1] == null ? ' dim' : ''), x[1] == null ? 'not yet' : x[1]));
+        if (x[2]) f.appendChild(el('div', 'arc-fig-n', x[2]));
+        box.appendChild(f);
+      });
+      wrap.appendChild(box);
+    }
+    function pct(x) { return x == null ? null : Math.round(x * 100) + '%'; }
+    wrap.appendChild(el('div', 'arc-h', 'Ten questions'));
+    figs([['Rounds', String(pt.plays)], ['Right', pct(pt.accuracy), pt.accuracy == null ? 'needs 20 answers' : 'last ten rounds: ' + (pct(pt.recentAccuracy) || pct(pt.accuracy))]]);
+    if (pc.plays) {
+      wrap.appendChild(el('div', 'arc-h', 'Against the clock'));
+      figs([['Rounds', String(pc.plays)], ['Record', pc.pb ? num(pc.pb) : null], ['Right', pct(pc.accuracy), pc.accuracy == null ? 'needs 20 answers' : null],
+        ['Longest run right', pc.bestRun ? String(pc.bestRun) : null]]);
+      if (pc.scores.length > 1) {
+        var chart = el('div', 'arc-chart');
+        chart.appendChild(el('h3', null, 'Last ' + Math.min(20, pc.scores.length) + ' rounds'));
+        chart.appendChild(spark(pc.scores, g.hue, 300, 110));
+        wrap.appendChild(chart);
+      }
     }
     h.appendChild(wrap);
   }
@@ -1171,7 +1172,7 @@
    * A phone has no devtools: whatever goes wrong has to say so on the page. */
   var NEEDS = [
     ['GameScore', 'profileOf'], ['GameScore', 'ghostAt'], ['RUItems', 'next'], ['GameRound', 'run'],
-    ['RUCheck', 'session'], ['RU', 'check'], ['RU', 'play'], ['Profile', 'current'], ['RUBukvy', 'path']
+    ['RUCheck', 'session'], ['RU', 'check'], ['RU', 'play'], ['Profile', 'credit'], ['Shelf', 'home'], ['Round', 'make'], ['Hoy', 'fromLink'], ['RUBukvy', 'path']
   ];
   function missingParts() {
     return NEEDS.filter(function (n) {
@@ -1236,10 +1237,12 @@
         games: function () { if (window.RUSpeak) window.RUSpeak.setMode('script'); board(); },
         course: function () {
           if (!window.RUBukvy.unlocked()) { if (window.RUSpeak) window.RUSpeak.setMode('script'); board(); return; }
-          pushView('bukvy'); window.RUBukvy.path();
+          pushView('bukvy', function () { window.RUBukvy.path(); }); window.RUBukvy.path();
         }
       });
-      board();
+      if (window.RUSpeak && window.RUSpeak.init) window.RUSpeak.init({ board: board, push: pushView, back: goBack, round: function () { VIEW = 'round'; }, leave: function () { redraw(); } });
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic });
+      if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
     }
@@ -1252,28 +1255,40 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        ns: 'svobodno.', lang: 'ru', htmlLang: 'ru', label: 'Сегодня · Segodnya', host: host,
+        ns: 'svobodno.', lang: 'ru', htmlLang: 'ru', foreign: 'Сегодня', host: host,
         check: function (given, o) { return window.RU.check(given, [o.x].concat(o.alts || [])); },
-        onOpen: function () { pushView('hoy'); }, onExit: goBack,
+        onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
       });
     }
     return window.Hoy.card();
   }
-  /* The Today card on top for a learner with a place on the desk course, else at the foot of the screen. */
-  function hoyPlace(topAt, foot) {
-    var c = hoyCard();
-    if (!c) return;
-    foot.appendChild(c);
-    if (window.Hoy.load) window.Hoy.load(function (ok) { if (ok && window.Hoy.position && window.Hoy.position()) topAt.appendChild(c); });
+  /* The desk's link and QR code end in the place, #A1-1.1: the app opens on Today there. */
+  function fromLink() {
+    hoyCard();
+    return window.Hoy.fromLink(function (at) {
+      if (!window.Profile.placed()) { chooseLevel(GC.BANDS.indexOf(at.band) === -1 ? 'A1' : at.band); }
+      board();
+      pushView('hoy', function () { window.Hoy.open(host()); });
+      window.Hoy.open(host());
+    }, board);
   }
+  // a topic of the games ('briathra:caite') as the weekly check names it
+  function unitOfTopic(t) {
+    var k = String(t || '').split(':')[0], x = String(t || '').slice(k.length + 1);
+    return window.RUCheck.UNITS.filter(function (u) { return u.k === k && u.t === x; })[0] || window.RUCheck.UNITS.filter(function (u) { return u.k === k && u.t == null; })[0] || null;
+  }
+  function topicLabel(t) {
+    var u = unitOfTopic(t), g = u && GAMES.filter(function (x) { return x.kind === u.k; })[0];
+    return !u ? null : u.t && g ? g.en + ', ' + u.label.en : u.label.en;
+  }
+  function practiseTopic(t) { var u = unitOfTopic(t); if (u) practiceUnit(u); }
   function backupOpen() {
-    pushView('backup');
+    pushView('backup', function () { settings(true); });
     window.Backup.open(host(), { ns: 'svobodno.', name: 'Svobodno', lang: 'en', top: function (t) { return topBar(t); } });
   }
-  function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
 
-  window.RUArcade = { hoyCard: hoyCard, hoyPlace: hoyPlace, backupLink: backupLink, checkCard: checkCard, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
+  window.RUArcade = { hoyCard: hoyCard, checkCard: checkCard, welcome: welcome, placement: placement, allGames: allGames, progressPage: progressPage, packsPage: packsPage, readsIt: readsIt, guideNode: guideFor, practisePhrases: practisePhrases, themeLabels: knownThemeLabel, board: board, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun, sheet: sheet,
     GAMES: GAMES, levelPicker: levelPicker, settings: settings, startShelf: startShelf };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

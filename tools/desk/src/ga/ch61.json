@@ -433,7 +433,7 @@
     {
      "kind": "gap",
      "title": "The second preposition",
-     "help": "One word in each gap. A word in brackets goes into the form.",
+     "help": "One word in each gap. A word in brackets goes into the form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá fearg uirthi ___. (me)",
@@ -494,6 +494,18 @@
        "x": "asaibh",
        "en": "We're proud of you.",
        "why": "Bród ar ... as."
+      },
+      {
+       "q": "Chuaigh siad ar ___, agus iompraíodh cros rompu. (pilgrimage)",
+       "x": "oilithreacht",
+       "en": "They went on a pilgrimage, and a cross was carried in front of them.",
+       "why": "Pilgrimage: oilithreacht."
+      },
+      {
+       "q": "Ba mhór an ___ dúinn a cuairt. (consolation)",
+       "x": "sólás",
+       "en": "Her visit was a great consolation to us.",
+       "why": "Consolation: sólás."
       }
      ]
     },
@@ -1060,7 +1072,7 @@
     {
      "kind": "gap",
      "title": "The pronoun",
-     "help": "Put the person in brackets into the right form.",
+     "help": "Put the person in brackets into the right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá cabhair ___. (us)",
@@ -1127,6 +1139,18 @@
        "x": "di",
        "en": "She took off her wet coat.",
        "why": "Take off: bain de, and off her is di."
+      },
+      {
+       "q": "Bhíomar ag ___ a dearthár. (wake)",
+       "x": "tórramh",
+       "en": "We were at her brother's wake.",
+       "why": "Wake: tórramh."
+      },
+      {
+       "q": "Cuirtear an ___ sa teampall um Nollaig. (crib)",
+       "x": "mainséar",
+       "en": "The crib is put in the church at Christmas.",
+       "why": "Manger, crib: mainséar."
       }
      ]
     },
@@ -1743,7 +1767,7 @@
     {
      "kind": "gap",
      "title": "One word",
-     "help": "Put the word in brackets in its right form.",
+     "help": "Put the word in brackets in its right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Níl an seanfhón sin ach gan ___. (maith)",
@@ -1804,6 +1828,18 @@
        "x": "thine",
        "en": "That house is on fire!",
        "why": "Trí puts séimhiú on it: trí thine."
+      },
+      {
+       "q": "Bhí cantaireacht agus ___ san ardeaglais. (incense)",
+       "x": "túis",
+       "en": "There was chanting and incense in the cathedral.",
+       "why": "Incense: túis."
+      },
+      {
+       "q": "Thug an sagart paróiste ___ faoi na mairtírigh. (sermon)",
+       "x": "seanmóir",
+       "en": "The parish priest gave a sermon about the martyrs.",
+       "why": "Sermon: seanmóir."
       }
      ]
     },
@@ -2356,7 +2392,7 @@
     {
      "kind": "gap",
      "title": "One word",
-     "help": "One word in each gap. A word in brackets goes into the form.",
+     "help": "One word in each gap. A word in brackets goes into the form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Ní ___ dom imeacht anois, tá an bus ag an doras.",
@@ -2414,6 +2450,24 @@
        "x": "scáth",
        "en": "People live by each other's help.",
        "why": "The proverb: ar scáth a chéile."
+      },
+      {
+       "q": "Tógadh an ___ beag sa bhliain 1820. (church)",
+       "x": "teampall",
+       "en": "The little church was built in 1820.",
+       "why": "Temple, church: teampall.",
+       "alts": [
+        "eaglais"
+       ]
+      },
+      {
+       "q": "Chum sí ___ ar a hathair. (elegy)",
+       "x": "marbhna",
+       "en": "She composed an elegy for her father.",
+       "why": "Elegy: marbhna.",
+       "alts": [
+        "caoineadh"
+       ]
       }
      ]
     },
@@ -4591,7 +4645,8 @@
    "en": "I'm not angry with them.",
    "x": "Níl fearg orm leo.",
    "alts": [
-    "Níl aon fhearg orm leo."
+    "Níl aon fhearg orm leo.",
+    "Níl fearg ar bith orm leo."
    ],
    "why": "Fearg ar ... le.",
    "lesson": "b2-15-l1"

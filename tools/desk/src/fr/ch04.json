@@ -850,27 +850,75 @@
      "items": [
       {
        "en": "She has a beautiful red door.",
-       "x": "Elle a une belle porte rouge."
+       "x": "Elle a une belle porte rouge.",
+       "chips": [
+        "elle",
+        "a",
+        "une",
+        "belle",
+        "porte",
+        "rouge"
+       ]
       },
       {
        "en": "Nina's new friends are kind.",
-       "x": "Les nouveaux amis de Nina sont gentils."
+       "x": "Les nouveaux amis de Nina sont gentils.",
+       "chips": [
+        "les",
+        "nouveaux",
+        "amis",
+        "de",
+        "Nina",
+        "sont",
+        "gentils"
+       ]
       },
       {
        "en": "It is a very old house.",
-       "x": "C'est une très vieille maison."
+       "x": "C'est une très vieille maison.",
+       "chips": [
+        "c'est",
+        "une",
+        "très",
+        "vieille",
+        "maison"
+       ]
       },
       {
        "en": "My sister is a little sad.",
-       "x": "Ma sœur est un peu triste."
+       "x": "Ma sœur est un peu triste.",
+       "chips": [
+        "ma",
+        "sœur",
+        "est",
+        "un",
+        "peu",
+        "triste"
+       ]
       },
       {
        "en": "They have a big grey cat.",
-       "x": "Ils ont un grand chat gris."
+       "x": "Ils ont un grand chat gris.",
+       "chips": [
+        "ils",
+        "ont",
+        "un",
+        "grand",
+        "chat",
+        "gris"
+       ]
       },
       {
        "en": "The old gentleman is very kind.",
-       "x": "Le vieux monsieur est très gentil."
+       "x": "Le vieux monsieur est très gentil.",
+       "chips": [
+        "le",
+        "vieux",
+        "monsieur",
+        "est",
+        "très",
+        "gentil"
+       ]
       }
      ]
     }
@@ -1459,117 +1507,10 @@
      "answer": 2
     }
    ],
-   "recap": "The second card, from Angers, has a small clock on it, and the sign says MOREL ET R."
+   "recap": "Monsieur Morel says he has no friend in Nantes, but he keeps the card and reads it again."
   }
  ],
  "texts": [
-  {
-   "id": "a1-04-t1",
-   "title": "The customers in my shop",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Ma librairie est petite, mais elle est belle.",
-      "en": "My bookshop is small, but it is beautiful."
-     },
-     {
-      "x": "Mes clients sont gentils.",
-      "en": "My customers are kind."
-     }
-    ],
-    [
-     {
-      "x": "Il y a un vieux monsieur très grand.",
-      "en": "There is a very tall old gentleman."
-     },
-     {
-      "x": "Il regarde les cartes postales, mais il n'achète pas.",
-      "en": "He looks at the postcards, but he does not buy."
-     }
-    ],
-    [
-     {
-      "x": "Il y a une jeune femme anglaise. Elle est assistante.",
-      "en": "There is a young English woman. She is an assistant."
-     },
-     {
-      "x": "Elle est un peu triste, mais très gentille.",
-      "en": "She is a bit sad, but very kind."
-     }
-    ],
-    [
-     {
-      "x": "Il y a aussi un garçon de quinze ans. Il adore son vélo vert.",
-      "en": "There is also a boy of fifteen. He loves his green bicycle."
-     },
-     {
-      "x": "Il a beaucoup de questions.",
-      "en": "He has a lot of questions."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "une librairie",
-     "en": "a bookshop"
-    },
-    {
-     "x": "un client",
-     "en": "a customer"
-    },
-    {
-     "x": "il n'achète pas",
-     "en": "he does not buy"
-    },
-    {
-     "x": "un garçon",
-     "en": "a boy"
-    },
-    {
-     "x": "un vélo",
-     "en": "a bicycle"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who looks at postcards without buying?",
-     "options": [
-      "The young woman",
-      "The old gentleman",
-      "The boy"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is the young woman like?",
-     "options": [
-      "Sad and unkind",
-      "Happy and tall",
-      "A little sad but very kind"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What does the boy love?",
-     "options": [
-      "His green bicycle",
-      "His shop",
-      "His old cat"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What kind of person is the speaker?",
-     "options": [
-      "A teacher",
-      "A nurse",
-      "A bookshop owner"
-     ],
-     "answer": 2
-    }
-   ]
-  },
   {
    "id": "a1-04-t2",
    "title": "Nina's photo captions",
@@ -1664,6 +1605,144 @@
       "In Angers"
      ],
      "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-04-h1",
+   "title": "Customers at the counter",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A woman describes the people who come into her shop in a French town.",
+   "paras": [
+    [
+     {
+      "x": "Ma librairie est petite, mais elle est belle.",
+      "en": "My bookshop is small, but it is beautiful."
+     },
+     {
+      "x": "Mes clients sont gentils.",
+      "en": "My customers are kind."
+     }
+    ],
+    [
+     {
+      "x": "Il y a un vieux monsieur très grand.",
+      "en": "There is a very tall old gentleman."
+     },
+     {
+      "x": "Il regarde les cartes postales, mais il n'achète pas.",
+      "en": "He looks at the postcards, but he does not buy."
+     }
+    ],
+    [
+     {
+      "x": "Il y a une jeune femme anglaise. Elle est assistante.",
+      "en": "There is a young English woman. She is an assistant."
+     },
+     {
+      "x": "Elle est un peu triste, mais très gentille.",
+      "en": "She is a bit sad, but very kind."
+     }
+    ],
+    [
+     {
+      "x": "Il y a aussi un garçon de quinze ans. Il adore son vélo vert.",
+      "en": "There is also a boy of fifteen. He loves his green bicycle."
+     },
+     {
+      "x": "Il a beaucoup de questions.",
+      "en": "He has a lot of questions."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "une librairie",
+     "en": "a bookshop"
+    },
+    {
+     "x": "un client",
+     "en": "a customer"
+    },
+    {
+     "x": "il n'achète pas",
+     "en": "he does not buy"
+    },
+    {
+     "x": "un garçon",
+     "en": "a boy"
+    },
+    {
+     "x": "un vélo",
+     "en": "a bicycle"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the speaker's shop like?",
+     "options": [
+      "Small but beautiful",
+      "Big and very old",
+      "New and cheap"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the old man like?",
+     "options": [
+      "Very small",
+      "Very young",
+      "Very tall"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the old man do with the postcards?",
+     "options": [
+      "He buys a few of them",
+      "He only looks at them",
+      "He sends them to friends"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is probably not from France?",
+     "options": [
+      "The tall old man",
+      "The boy of fifteen",
+      "The young woman"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is a bit sad?",
+     "options": [
+      "The tall old man",
+      "The young woman",
+      "The boy of fifteen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is probably still at school?",
+     "options": [
+      "The boy",
+      "The old man",
+      "The young woman"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the boy love?",
+     "options": [
+      "His green bike",
+      "His small garden",
+      "His old school"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1872,6 +1951,97 @@
       "Il est noir.",
       "Il est blanc.",
       "Il est noir et blanc."
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "My people",
+   "brief": "Say who is in your family and what they are like. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Tu as combien de frères ?",
+     "en": "How many brothers do you have? (to a friend)",
+     "hints": [
+      "J'ai un ...",
+      "Je n'ai pas de ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai un frère.",
+       "en": "I have one brother."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je n'ai pas de frère.",
+       "en": "I do not have a brother."
+      }
+     ]
+    },
+    {
+     "x": "Comment est ta mère ?",
+     "en": "What is your mother like?",
+     "hints": [
+      "Elle est ...",
+      "Ma mère est ..."
+     ],
+     "model": [
+      {
+       "x": "Elle est petite et très gentille.",
+       "en": "She is small and very kind."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Elle est grande et jeune.",
+       "en": "She is tall and young."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that your father is a teacher.",
+     "hints": [
+      "Mon père est ...",
+      "Mon père, il est ..."
+     ],
+     "model": [
+      {
+       "x": "Mon père est professeur.",
+       "en": "My father is a teacher."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that your friends are kind.",
+     "hints": [
+      "Mes amis sont ...",
+      "Mes amis, ils sont ..."
+     ],
+     "model": [
+      {
+       "x": "Mes amis sont gentils.",
+       "en": "My friends are kind."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend if her sister lives in Leeds.",
+     "hints": [
+      "Ta sœur ...",
+      "Est-ce que ta sœur ..."
+     ],
+     "model": [
+      {
+       "x": "Ta sœur habite à Leeds ?",
+       "en": "Does your sister live in Leeds?"
+      }
      ]
     }
    ]
@@ -2100,13 +2270,29 @@
    "kind": "order",
    "en": "It is a very beautiful old house.",
    "x": "C'est une très belle vieille maison.",
-   "lesson": "a1-04-l2"
+   "lesson": "a1-04-l2",
+   "chips": [
+    "c'est",
+    "une",
+    "très",
+    "belle",
+    "vieille",
+    "maison"
+   ]
   },
   {
    "kind": "order",
    "en": "My friends are not tired.",
    "x": "Mes amis ne sont pas fatigués.",
-   "lesson": "a1-04-l3"
+   "lesson": "a1-04-l3",
+   "chips": [
+    "mes",
+    "amis",
+    "ne",
+    "sont",
+    "pas",
+    "fatigués"
+   ]
   }
  ]
 }

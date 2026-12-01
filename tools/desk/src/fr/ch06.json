@@ -420,27 +420,72 @@
      "items": [
       {
        "en": "I drink a little coffee.",
-       "x": "Je bois un peu de café."
+       "x": "Je bois un peu de café.",
+       "chips": [
+        "je",
+        "bois",
+        "un",
+        "peu",
+        "de",
+        "café"
+       ]
       },
       {
        "en": "She eats enough vegetables.",
-       "x": "Elle mange assez de légumes."
+       "x": "Elle mange assez de légumes.",
+       "chips": [
+        "elle",
+        "mange",
+        "assez",
+        "de",
+        "légumes"
+       ]
       },
       {
        "en": "They eat too much cake.",
-       "x": "Ils mangent trop de gâteau."
+       "x": "Ils mangent trop de gâteau.",
+       "chips": [
+        "ils",
+        "mangent",
+        "trop",
+        "de",
+        "gâteau"
+       ]
       },
       {
        "en": "A bottle of water, please (to a stranger).",
-       "x": "Une bouteille d'eau, s'il vous plaît."
+       "x": "Une bouteille d'eau, s'il vous plaît.",
+       "chips": [
+        "une",
+        "bouteille",
+        "d'eau,",
+        "s'il",
+        "vous",
+        "plaît"
+       ]
       },
       {
        "en": "You drink a lot of tea (vous).",
-       "x": "Vous buvez beaucoup de thé."
+       "x": "Vous buvez beaucoup de thé.",
+       "chips": [
+        "vous",
+        "buvez",
+        "beaucoup",
+        "de",
+        "thé"
+       ]
       },
       {
        "en": "I do not eat any cheese.",
-       "x": "Je ne mange pas de fromage."
+       "x": "Je ne mange pas de fromage.",
+       "chips": [
+        "je",
+        "ne",
+        "mange",
+        "pas",
+        "de",
+        "fromage"
+       ]
       }
      ]
     }
@@ -1482,7 +1527,7 @@
      "answer": 2
     }
    ],
-   "recap": "Lucien refuses the key, and the card from Orléans vanishes when he leaves."
+   "recap": "R is for Roussel, and the third card shows 16 h 10, the time on the stopped clock."
   }
  ],
  "texts": [
@@ -1589,11 +1634,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-06-t2",
-   "title": "Café Le Doubs",
+   "id": "a1-06-h1",
+   "title": "A small place to eat",
    "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A customer talks about a place to eat in a French town and what things cost.",
    "paras": [
     [
      {
@@ -1636,31 +1685,67 @@
    ],
    "questions": [
     {
-     "q": "How much is the tea?",
+     "q": "How much is a coffee?",
      "options": [
+      "Two euros fifty",
       "Two euros",
-      "Four euros",
-      "Two euros fifty"
+      "Four euros"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What costs five euros?",
+     "options": [
+      "The tart",
+      "The tea",
+      "The soup"
      ],
      "answer": 2
     },
     {
-     "q": "What does the customer think is too dear?",
+     "q": "How much do a tea and a tart cost together?",
      "options": [
-      "The tea",
-      "The soup",
-      "The tart"
+      "Six euros fifty",
+      "Seven euros fifty",
+      "Six euros"
      ],
      "answer": 0
     },
     {
-     "q": "What does the customer eat?",
+     "q": "What is the place like?",
      "options": [
-      "A tart",
-      "Soup",
-      "Bread"
+      "Big and cheap",
+      "Small but pretty",
+      "Old and ugly"
      ],
      "answer": 1
+    },
+    {
+     "q": "What does the speaker find too expensive?",
+     "options": [
+      "The tart",
+      "The soup",
+      "The tea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much is a glass of water?",
+     "options": [
+      "One euro",
+      "Two euros",
+      "Nothing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the speaker pay for soup and a coffee?",
+     "options": [
+      "Six euros",
+      "Eight euros",
+      "Seven euros"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1856,6 +1941,111 @@
       "Oui, c'est tout, merci beaucoup.",
       "Merci, c'est tout. Au revoir, madame.",
       "C'est tout, merci."
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-06-k1",
+   "title": "At the shop",
+   "brief": "You are buying food and drink. Ask for what you would like and say what you think. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Bonjour ! Vous désirez ?",
+     "en": "Hello! What would you like?",
+     "hints": [
+      "Je voudrais ...",
+      "Un kilo de ..."
+     ],
+     "model": [
+      {
+       "x": "Je voudrais un kilo de légumes, s'il vous plaît.",
+       "en": "I would like a kilo of vegetables, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Un kilo de pommes, s'il vous plaît.",
+       "en": "A kilo of apples, please."
+      }
+     ]
+    },
+    {
+     "x": "Voilà. Et avec ça ?",
+     "en": "Here you are. Anything else?",
+     "hints": [
+      "Je voudrais aussi ...",
+      "C'est tout ..."
+     ],
+     "model": [
+      {
+       "x": "C'est tout, merci.",
+       "en": "That is all, thank you."
+      }
+     ]
+    },
+    {
+     "x": "Tu manges des œufs ?",
+     "en": "Do you eat eggs? (to a friend)",
+     "hints": [
+      "Oui, je mange ...",
+      "Non, je ne ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je mange des œufs.",
+       "en": "Yes, I eat eggs."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne mange pas d'œufs.",
+       "en": "No, I do not eat eggs."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask if you can pay.",
+     "hints": [
+      "Je peux ...",
+      "S'il vous plaît, ..."
+     ],
+     "model": [
+      {
+       "x": "Je peux payer ?",
+       "en": "Can I pay?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that the tart is too expensive.",
+     "hints": [
+      "Cette tarte ...",
+      "C'est trop ..."
+     ],
+     "model": [
+      {
+       "x": "Cette tarte est trop chère.",
+       "en": "This tart is too expensive."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you like soup.",
+     "hints": [
+      "J'aime ...",
+      "J'adore ..."
+     ],
+     "model": [
+      {
+       "x": "J'aime la soupe.",
+       "en": "I like soup."
+      }
      ]
     }
    ]
@@ -2094,13 +2284,34 @@
    "kind": "order",
    "en": "I would like a kilo of apples, please.",
    "x": "Je voudrais un kilo de pommes, s'il vous plaît.",
-   "lesson": "a1-06-l2"
+   "lesson": "a1-06-l2",
+   "alts": [
+    "Je voudrais un kilo de pommes, s'il te plaît."
+   ],
+   "chips": [
+    "je",
+    "voudrais",
+    "un",
+    "kilo",
+    "de",
+    "pommes,",
+    "s'il",
+    "vous",
+    "plaît"
+   ]
   },
   {
    "kind": "order",
    "en": "These vegetables are very expensive.",
    "x": "Ces légumes sont très chers.",
-   "lesson": "a1-06-l2"
+   "lesson": "a1-06-l2",
+   "chips": [
+    "ces",
+    "légumes",
+    "sont",
+    "très",
+    "chers"
+   ]
   }
  ]
 }

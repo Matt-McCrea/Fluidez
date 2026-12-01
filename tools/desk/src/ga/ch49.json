@@ -454,7 +454,7 @@
     {
      "kind": "gap",
      "title": "The whole group",
-     "help": "Put the words in brackets in the right form.",
+     "help": "Put the words in brackets in the right form. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí hata ___ ar an tolg. (fear an tí)",
@@ -521,6 +521,12 @@
        "x": "den",
        "en": "Bríd is a member of the committee.",
        "why": "A member of: ball de, and de + an is den."
+      },
+      {
+       "q": "Seinneann sí go maith, cé nach bhfuil sí ___. (professional)",
+       "x": "gairmiúil",
+       "en": "She plays well, although she isn't professional.",
+       "why": "Professional: gairmiúil."
       }
      ]
     },
@@ -1130,7 +1136,7 @@
     {
      "kind": "gap",
      "title": "Séimhiú or none?",
-     "help": "Put the word in brackets in the genitive, with séimhiú or without.",
+     "help": "Put the word in brackets in the genitive, with séimhiú or without. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Rinne mé m'obair ___ aréir. (baile)",
@@ -1191,6 +1197,21 @@
        "x": "Mhic Aodha",
        "en": "They were living in Liam Mac Aodha's house.",
        "why": "Mac becomes Mhic."
+      },
+      {
+       "q": "Beidh ___ ann sula gcanfar an t-amhrán deireanach. (interval)",
+       "x": "eatramh",
+       "en": "There will be an interval before the last song is sung.",
+       "why": "Interval: eatramh.",
+       "alts": [
+        "sos"
+       ]
+      },
+      {
+       "q": "Chomh luath is a thosaigh an ___, sheas gach duine. (chorus)",
+       "x": "curfá",
+       "en": "As soon as the chorus began, everyone stood up.",
+       "why": "Chorus: curfá."
       }
      ]
     },
@@ -1719,7 +1740,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí an líne sin ar ___ sa dara dréacht.",
@@ -1779,7 +1800,16 @@
        "q": "Bhí an moltóir i ___ ó thús an chruinnithe.",
        "x": "láthair",
        "en": "The proposer was present from the start of the meeting.",
-       "why": "In the present, use i láthair."
+       "why": "Present, at a place, is i láthair."
+      },
+      {
+       "q": "Bhí sé ___ cabhrú, mar sin bhí mé buíoch. (willing)",
+       "x": "toilteanach",
+       "en": "He was willing to help, so I was grateful.",
+       "why": "Willing: toilteanach.",
+       "alts": [
+        "sásta"
+       ]
       }
      ]
     },
@@ -1858,7 +1888,7 @@
       {
        "en": "The proposer was not present.",
        "x": "Ní raibh an moltóir i láthair.",
-       "why": "In the present, use i láthair."
+       "why": "Present, at a place, is i láthair."
       }
      ]
     },
@@ -1941,7 +1971,7 @@
     {
      "kind": "gap",
      "title": "Back again",
-     "help": "Put the word in brackets in the right form.",
+     "help": "Put the word in brackets in the right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "___ an tuarascáil sa bhliain 2019. (foilsigh)",
@@ -2005,6 +2035,18 @@
        "x": "uirthi",
        "en": "She failed once.",
        "why": "Teip ar, and ar + her is uirthi."
+      },
+      {
+       "q": "Bhí ___ uirthi sular ardaíodh an brat. (panic)",
+       "x": "scaoll",
+       "en": "She was in a panic before the curtain was raised.",
+       "why": "Panic: scaoll."
+      },
+      {
+       "q": "Teastaíonn ___ uainn chun íoc as an halla. (sponsor)",
+       "x": "urra",
+       "en": "We need a sponsor to pay for the hall.",
+       "why": "Sponsor: urra."
       }
      ]
     }
@@ -3793,7 +3835,7 @@
    "q": "Bhí triúr comhaltaí i ___.",
    "x": "láthair",
    "en": "Three members were present.",
-   "why": "In the present, use i láthair.",
+   "why": "Present, at a place, is i láthair.",
    "lesson": "b2-03-l3"
   },
   {

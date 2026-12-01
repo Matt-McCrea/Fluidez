@@ -1138,7 +1138,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Ní ___ liom do thrioblóid.",
@@ -1205,6 +1205,12 @@
        "x": "nach",
        "en": "It was the late Diarmaid who built this wall.",
        "why": "Who is no longer living: nach maireann."
+      },
+      {
+       "q": "Níl an ___ réasúnta, áfach. (theory)",
+       "x": "teoiric",
+       "en": "The theory isn't reasonable, however.",
+       "why": "Theory: teoiric."
       }
      ]
     },
@@ -1771,7 +1777,7 @@
         "Creidim tá Dia ann."
        ],
        "answer": 1,
-       "why": "Go bhfuil."
+       "why": "That is go, and tá becomes bhfuil."
       },
       {
        "q": "Whoever breaks a mirror has bad luck.",
@@ -1828,7 +1834,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tá sé de ___ againn dul ann gach bliain.",
@@ -1895,6 +1901,15 @@
        "x": "Chaitliceach",
        "en": "I was brought up a Catholic.",
        "why": "Mo puts séimhiú on c."
+      },
+      {
+       "q": "Léiríonn an tuarascáil go bhfuil ___ tithe ann. (shortage)",
+       "x": "ganntanas",
+       "en": "The report shows that there is a shortage of houses.",
+       "why": "Shortage: ganntanas.",
+       "alts": [
+        "easpa"
+       ]
       }
      ]
     },
@@ -2041,7 +2056,7 @@
       },
       {
        "bad": "Bíonn dhá shagart ag éisteacht leo an chéad oíche.",
-       "x": "Bíonn beirt shagart ag éisteacht leo an chéad oíche.",
+       "x": "Bíonn beirt sagart ag éisteacht leo an chéad oíche.",
        "en": "Two priests listen to them on the first night.",
        "why": "Beirt means two people."
       },

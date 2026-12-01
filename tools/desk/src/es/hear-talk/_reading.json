@@ -1,0 +1,603 @@
+{
+ "_note": "Reading of the Spanish desk: texts moved to a later unit (from, to), library pieces added to a unit, English questions for units A1 1 to 6. Read by tools/desk/build-es.js.",
+ "move": [
+  [
+   "p-clase-espanol-verbos2",
+   "a1-01",
+   "a1-06"
+  ],
+  [
+   "p-u1-recepcion",
+   "a1-01",
+   "a1-07"
+  ],
+  [
+   "p-a1-serv-policia",
+   "a1-01",
+   "a1-10"
+  ]
+ ],
+ "add": {
+  "a1-03": [
+   "a1-ident-edad"
+  ],
+  "a1-15": [
+   "a1-car-javier"
+  ],
+  "a1-16": [
+   "a1-ident-bolso"
+  ],
+  "a1-17": [
+   "a1-pol-reyes"
+  ],
+  "a2-14": [
+   "a2-alim-mercado"
+  ],
+  "a2-15": [
+   "a2-viv-piso"
+  ],
+  "a2-16": [
+   "a2-viajes-tren"
+  ],
+  "b1-01": [
+   "b1-religion-abuela"
+  ],
+  "b1-02": [
+   "b1-medios-cadena"
+  ],
+  "b1-03": [
+   "b1-serv-urgencias"
+  ],
+  "b1-04": [
+   "b1-salud-chequeo"
+  ],
+  "b1-05": [
+   "ojala-recordara-mas"
+  ],
+  "b1-06": [
+   "b1-viajes-avion"
+  ],
+  "b1-07": [
+   "b1-alim-mercado-lunes"
+  ],
+  "b1-08": [
+   "b1-viv-gotera"
+  ],
+  "b1-09": [
+   "b1-caracter-timidez"
+  ],
+  "b1-10": [
+   "b1-caracter-hermanas"
+  ],
+  "b1-11": [
+   "b1-serv-correos"
+  ],
+  "b1-12": [
+   "b1-relig-boda"
+  ],
+  "b1-13": [
+   "b1-trabajo-curriculum"
+  ],
+  "b1-14": [
+   "b1-nat-tormenta"
+  ],
+  "b1-15": [
+   "b1-alim-merienda"
+  ]
+ },
+ "questions": {
+  "p-u1-cafeteria": [
+   {
+    "q": "Where does Ana live now?",
+    "options": [
+     "In Valencia",
+     "Here, in Madrid",
+     "In Ireland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is Tom in Madrid?",
+    "options": [
+     "To work",
+     "To study",
+     "To speak Spanish"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the Irish student called?",
+    "options": [
+     "Ana",
+     "Luis",
+     "Tom"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-u1-recepcion": [
+   {
+    "q": "How does the receptionist speak to Clara?",
+    "options": [
+     "With tú",
+     "With usted",
+     "With both"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where is Clara from?",
+    "options": [
+     "Chile",
+     "This city",
+     "Mexico"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Clara says \"muchas gracias\". What does the receptionist answer?",
+    "options": [
+     "Mucho gusto",
+     "Buenas noches",
+     "De nada"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-cena-vecinos-verbos22": [
+   {
+    "q": "What does Rosa cook for dinner?",
+    "options": [
+     "The dessert",
+     "Chicken with rice",
+     "A vegetable soup"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they talk about after dinner?",
+    "options": [
+     "Rosa's work",
+     "The meeting in the building",
+     "Luis's dessert"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Luis want to drink?",
+    "options": [
+     "Lemonade",
+     "Coffee",
+     "Water"
+    ],
+    "answer": 0
+   }
+  ],
+  "p-clase-espanol-verbos2": [
+   {
+    "q": "Where does the writer live?",
+    "options": [
+     "In a hall of residence",
+     "In a small flat",
+     "At the university"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they do on Mondays?",
+    "options": [
+     "They work in pairs",
+     "They watch films in Spanish",
+     "They sit a test with the teacher"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the teacher feel about her progress?",
+    "options": [
+     "Worried",
+     "Tired",
+     "Pleased"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-a1-serv-cuenta": [
+   {
+    "q": "Which document does Marta have?",
+    "options": [
+     "Her passport",
+     "Her cédula",
+     "Her bank card"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When does Marta get the card?",
+    "options": [
+     "Today, at the bank",
+     "Tomorrow, at the bank",
+     "Tomorrow, at home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country is Marta from?",
+    "options": [
+     "Colombia",
+     "Chile",
+     "Peru"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-conversacion-amigas-verbos4": [
+   {
+    "q": "Why does Elena thank Marta?",
+    "options": [
+     "For her honesty",
+     "For her money",
+     "For her work"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Marta give her advice?",
+    "options": [
+     "She knows the field well",
+     "She wants to change jobs",
+     "She is her boss at the office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Elena give Marta at the end?",
+    "options": [
+     "A present",
+     "Some money",
+     "Her thanks"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-a1-serv-tarjeta": [
+   {
+    "q": "What is the problem?",
+    "options": [
+     "Her card does not work",
+     "She pays in cash",
+     "The supermarket is closed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How much money does Lucía have?",
+    "options": [
+     "Twenty thousand pesos",
+     "Five thousand pesos",
+     "Thirty thousand pesos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which shop is next to the cash machine?",
+    "options": [
+     "The butcher",
+     "The chemist",
+     "The bakery"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-rutina": [
+   {
+    "q": "What time does Marta get up?",
+    "options": [
+     "At six in the morning",
+     "At seven in the morning",
+     "At eight in the morning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does she study English?",
+    "options": [
+     "To work in the shop",
+     "To see London",
+     "To visit her family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where does Marta live?",
+    "options": [
+     "In London",
+     "In Madrid",
+     "In Seville"
+    ],
+    "answer": 2
+   }
+  ],
+  "p-meta-personal-verbos7": [
+   {
+    "q": "What does Diego want to do?",
+    "options": [
+     "Run a long race",
+     "Win a money prize",
+     "Learn to swim"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When does he prefer to train?",
+    "options": [
+     "In the morning",
+     "At night",
+     "At the weekend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he do to improve his time?",
+    "options": [
+     "He eats less",
+     "He repeats the circuit",
+     "He sleeps more"
+    ],
+    "answer": 1
+   }
+  ],
+  "p-partido-domingo-verbos12": [
+   {
+    "q": "What costs quite a lot?",
+    "options": [
+     "The tickets",
+     "Local matches",
+     "A place on the pitch"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do they watch local matches?",
+    "options": [
+     "Because they are free",
+     "Because their son plays well",
+     "Because professional matches are boring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they do after the match?",
+    "options": [
+     "They go home",
+     "They find a place to eat",
+     "They play a match too"
+    ],
+    "answer": 1
+   }
+  ],
+  "p-cocina": [
+   {
+    "q": "What does Andrés put in the boiling water?",
+    "options": [
+     "The rice",
+     "The chicken",
+     "The vegetables"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Andrés not need help?",
+    "options": [
+     "He has almost finished",
+     "His mother cannot cook",
+     "The dinner is simple"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is he cooking with the rice?",
+    "options": [
+     "Fish",
+     "Chicken",
+     "Eggs"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "storyQ": {
+  "ch001": [
+   3,
+   {
+    "q": "Who is Tomás's letter from?",
+    "options": [
+     "Altamira",
+     "Rosa",
+     "Vale"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch002": [
+   4,
+   {
+    "q": "What is Tomás?",
+    "options": [
+     "An engineer",
+     "A doctor",
+     "A dancer"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch003": [
+   3,
+   {
+    "q": "Where does Tomás live?",
+    "options": [
+     "In a hostel",
+     "In the café",
+     "In Toronto"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch004": [
+   3,
+   {
+    "q": "How is Vale at the end?",
+    "options": [
+     "Very serious",
+     "Very happy",
+     "Tired"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch006": [
+   3,
+   {
+    "q": "What does Simón eat?",
+    "options": [
+     "Everybody's arepa",
+     "Vale's bread",
+     "The fruit from Paloquemao"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch007": [
+   3,
+   {
+    "q": "What do the taxi drivers drink?",
+    "options": [
+     "Tinto and mango juice",
+     "Beer",
+     "Water and milk"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch008": [
+   3,
+   {
+    "q": "How much money did the café make at the weekend?",
+    "options": [
+     "412,000 pesos",
+     "2,000,000 pesos",
+     "1,500 pesos"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch009": [
+   3,
+   {
+    "q": "Does Tomás have brothers or sisters?",
+    "options": [
+     "No, he is an only child",
+     "Yes, a sister",
+     "Yes, two brothers"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch010": [
+   3,
+   {
+    "q": "Who is the young man in the photo?",
+    "options": [
+     "Nobody says who he is",
+     "He is Tomás's grandfather",
+     "He is Tomás's father"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch011": [
+   3,
+   {
+    "q": "What time does Hernando leave the café?",
+    "options": [
+     "At four in the afternoon",
+     "At six in the morning",
+     "At eight in the evening"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch012": [
+   3,
+   {
+    "q": "How was Rosa in 1979, according to Hernando?",
+    "options": [
+     "Alone and sad",
+     "With the young man in the photo",
+     "Very happy"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch013": [
+   3,
+   {
+    "q": "Which recipe is for December?",
+    "options": [
+     "Natilla",
+     "Mango juice",
+     "Corn bread"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch014": [
+   3,
+   {
+    "q": "How is Vale after she reads the first sentence?",
+    "options": [
+     "White as paper",
+     "Very happy",
+     "Tired"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch015": [
+   3,
+   {
+    "q": "What is in doña Gloria's room?",
+    "options": [
+     "A bed, a table and a balcony",
+     "A sofa and a television",
+     "Twelve beds"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch016": [
+   2,
+   {
+    "q": "What belongs to doña Gloria?",
+    "options": [
+     "The fridge",
+     "The stove",
+     "The sofa"
+    ],
+    "answer": 0
+   }
+  ],
+  "ch017": [
+   3,
+   {
+    "q": "What is close by, according to Vale?",
+    "options": [
+     "The bakery",
+     "Many hotels",
+     "The airport"
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

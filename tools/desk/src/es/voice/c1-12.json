@@ -130,52 +130,6 @@
       "why": "Something good: gracias a que."
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Ayer ___ triste porque llovía y no había clientes.",
-      "x": "me puse",
-      "en": "Yesterday I got sad because it was raining and there were no customers."
-     },
-     {
-      "q": "Sospecho de ese hombre porque habla ___ supiera algo.",
-      "x": "como si",
-      "en": "I suspect that man, because he talks as if he knew something."
-     },
-     {
-      "q": "Se puso una ___ porque hacía mucho frío.",
-      "x": "capa",
-      "en": "She put on a cape because it was very cold."
-     },
-     {
-      "q": "___ tranvía, nadie llegaba tarde porque todos se esperaban.",
-      "x": "En la época del",
-      "en": "In the days of the tram, nobody was late because everyone waited for each other."
-     },
-     {
-      "q": "___ la casa fue vendida sin aviso, los vecinos protestaron.",
-      "x": "Ya que",
-      "en": "Since the house was sold without notice, the neighbours protested."
-     },
-     {
-      "q": "Fue cancelada ___ el alcalde no vino.",
-      "x": "ya que",
-      "en": "It was cancelled since the mayor didn't come."
-     },
-     {
-      "q": "¿Puedo irme ya?\nQue se vaya ___ quiera.",
-      "x": "quien",
-      "en": "Can I go now?\nLet whoever wants to, go."
-     },
-     {
-      "q": "___ que fue firmado a escondidas, el acuerdo fue rechazado.",
-      "x": "Debido a",
-      "en": "Because it was signed in secret, the agreement was rejected."
-     }
-    ]
    }
   ],
   "te": "Subordinadas causales en C1: énfasis con \"porque\" antepuesto, y tres conectores con matiz propio",
@@ -488,7 +442,7 @@
     "t": "list",
     "items": [
      "<i>Con el frío que hace y sales sin saco.</i>: It's so cold and you're going out without a jumper. (<i>saco</i>: jumper, in Colombia)",
-     "<i>Con la de camisas que tienes y te pones una sucia.</i>: With all the shirts you have, you put on a dirty one.",
+     "<i>Con la de camisas que tienes y te pones una sucia.</i>: With all the shirts you have, you put on a dirty one. (mostly Spain; in Colombia <i>Con todas las camisas que tienes…</i>)",
      "<i>Con lo que nieva, ¿piensas salir?</i>: With all this snow, are you thinking of going out?"
     ]
    },
@@ -515,7 +469,7 @@
    "even if: aunque + subjunctive",
    "although (formal): si bien + indicative",
    "not even if: ni siquiera si + imperfect subjunctive",
-   "with all the shirts you have: con la de camisas que tienes"
+   "with all the shirts you have: con todas las camisas que tienes (Spain: con la de camisas que tienes)"
   ],
   "sets": [
    {
@@ -630,7 +584,7 @@
    {
     "t": "list",
     "items": [
-     "<i>Si lo sé, no vengo.</i>: If I'd known, I wouldn't have come.",
+     "<i>Si lo sé, no vengo.</i>: If I'd known, I wouldn't have come. (mostly Spain; in Colombia <i>Si hubiera sabido, no vengo</i>)",
      "<i>Si llegas un minuto antes, ves toda la escena.</i>: If you'd arrived a minute earlier, you'd have seen the whole scene."
     ]
    },
@@ -685,8 +639,9 @@
    {
     "t": "list",
     "items": [
-     "<i>Como me deje plantado, se va a enterar.</i>: If he stands me up, he'll be sorry.",
-     "<i>Como me echen del trabajo, no sé qué voy a hacer.</i>: If they fire me, I don't know what I'm going to do."
+     "<i>Como me deje plantado, se va a enterar.</i>: If he stands me up, he'll be sorry. (mostly Spain)",
+     "<i>Como me echen del trabajo, no sé qué voy a hacer.</i>: If they fire me, I don't know what I'm going to do. (mostly Spain)",
+     "In Colombia people use <b>donde + subjunctive</b> for this: <i>Donde llegue tarde, me voy.</i> If he's late, I'm leaving."
     ]
    },
    {
@@ -742,7 +697,7 @@
       "why": "Informal for: Si lo hubiera sabido, no habría venido."
      },
      {
-      "q": "\"If they fire me, I don't know what I'll do\": Como me ___ del trabajo, no sé qué voy a hacer.",
+      "q": "\"If they fire me, I don't know what I'll do\" (Spain): Como me ___ del trabajo, no sé qué voy a hacer.",
       "options": [
        "echan",
        "echen",
@@ -773,7 +728,7 @@
    [
     "\"Como me echen del trabajo, no sé qué voy a hacer.\" ¿Qué matiz tiene?|Amenaza|Preocupación, sin amenaza|Alegría",
     {
-     "q": "\"If they fire me, I don't know what I'll do\": Como me ___ del trabajo, no sé qué voy a hacer.",
+     "q": "\"If they fire me, I don't know what I'll do\" (Spain): Como me ___ del trabajo, no sé qué voy a hacer.",
      "options": [
       "echan",
       "echen",
@@ -944,42 +899,6 @@
       "why": "de ahí que + subjunctive"
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Mi abuela era muy reservada; ___ nunca enviara sus cartas.",
-      "x": "de ahí que",
-      "en": "My grandmother was very reserved; hence she never sent her letters."
-     },
-     {
-      "q": "Vale es muy decidida; ___ se haya quedado.",
-      "x": "de ahí que",
-      "en": "Vale is very determined; hence she stayed."
-     },
-     {
-      "q": "Hoy tenemos ___ de Medellín, así que ponte una camisa limpia.",
-      "x": "visitantes",
-      "en": "We have visitors from Medellín today, so put on a clean shirt. (to a friend)"
-     },
-     {
-      "q": "___, que alguien lo diga ahora.",
-      "x": "De no ser así",
-      "en": "If not, someone should say so now."
-     },
-     {
-      "q": "Ya se hizo la prueba; ___, podemos pasar al siguiente punto.",
-      "x": "por consiguiente",
-      "en": "The test has been done; consequently, we can move on to the next point."
-     },
-     {
-      "q": "Este objeto pertenece a la familia; ___, no se vende.",
-      "x": "por consiguiente",
-      "en": "This object belongs to the family; consequently, it is not for sale."
-     }
-    ]
    }
   ],
   "te": "Subordinadas consecutivas en C1: intensidad, suspensión y la familia de \"de ahí\"",
@@ -1138,47 +1057,6 @@
       ],
       "answer": 2,
       "why": "como si + imperfect subjunctive"
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Los culpables ___ por la policía, según el alcalde.",
-      "x": "serán buscados",
-      "en": "Those responsible will be sought by the police, according to the mayor."
-     },
-     {
-      "q": "El paciente ___, según el hospital.",
-      "x": "se encuentra estable",
-      "en": "The patient is in stable condition, according to the hospital."
-     },
-     {
-      "q": "La ___ se encuentra en Cartagena, según su oficina de prensa.",
-      "x": "cantante",
-      "en": "The singer is in Cartagena, according to her press office."
-     },
-     {
-      "q": "El tren salía a las seis de la mañana, ___.",
-      "x": "según me dijeron",
-      "en": "The train was leaving at six in the morning, so I was told."
-     },
-     {
-      "q": "El juicio ___ martes, según me contaron.",
-      "x": "empezaba el próximo",
-      "en": "The trial was starting next Tuesday, I was told."
-     },
-     {
-      "q": "Mañana cerraban el camino, ___ los taxistas.",
-      "x": "según me dijeron",
-      "en": "They were closing the road tomorrow, the taxi drivers told me."
-     },
-     {
-      "q": "Los vecinos ___ a la plaza, según me dicen.",
-      "x": "salían el domingo",
-      "en": "The neighbours were going out on Sunday to the square, so I'm told."
      }
     ]
    }

@@ -35,7 +35,7 @@
     {
      "x": "эта́ж",
      "en": "floor, storey",
-     "tr": "etásh"
+     "tr": "itásh"
     },
     {
      "x": "юг",
@@ -113,7 +113,7 @@
       [
        "Э э",
        "e, as in met",
-       "эта́ж (etásh)"
+       "э́то (éta)"
       ],
       [
        "Ю ю",
@@ -187,7 +187,7 @@
     },
     {
      "t": "p",
-     "html": "At the start of a word, after a vowel, and after ь or ъ, the soft letter begins with a y: <b>моя́</b> (my) is <i>mayá</i>. After a consonant it softens the consonant: <b>тётя</b> (aunt). <b>И</b> never adds a y."
+     "html": "At the start of a word, after a vowel, and after ь or ъ, the soft letter begins with a y: <b>моя́</b> (my) is <i>mayá</i>. After a consonant it softens the consonant: <b>тётя</b> (aunt). <b>И</b> adds a y only after ь: <b>чьи</b> (whose) is <i>chyi</i>."
     },
     {
      "t": "h",
@@ -251,20 +251,20 @@
       {
        "x": "Вот наш подъе́зд и наш эта́ж.",
        "en": "Here are our entrance and our floor.",
-       "tr": "Vot nash padyést i nash etásh."
+       "tr": "Vot nash padyést i nash itásh."
       }
      ]
     },
     {
      "t": "note",
-     "html": "In italics and handwriting some letters change shape, for example on menus and signs: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. Russians usually print <b>ё</b> as е, but here it keeps its dots."
+     "html": "In handwriting some letters change shape: <b>т</b> looks like m, <b>д</b> like g, <b>п</b> like n and <b>и</b> like u. In italics <b>д</b> looks like a curly d. Russians usually print <b>ё</b> as е, but here it keeps its dots."
     }
    ],
    "rules": [
     "ы is a deep i, э is e, ю is yu, я is ya, ё is yo.",
     "ь softens the consonant before it.",
     "ъ keeps the consonant and the vowel apart.",
-    "Unstressed е and я are said i.",
+    "Unstressed е and я are said i, and so is a first э: эта́ж is itásh.",
     "ё is always stressed."
    ],
    "sets": [
@@ -382,7 +382,7 @@
       {
        "en": "floor, storey",
        "x": "эта́ж",
-       "tr": "etásh"
+       "tr": "itásh"
       },
       {
        "en": "south",
@@ -419,7 +419,7 @@
       {
        "x": "эта́ж",
        "en": "floor",
-       "tr": "etásh"
+       "tr": "itásh"
       },
       {
        "x": "юг",
@@ -1525,15 +1525,15 @@
       "x": "Здра́вствуйте! Я Э́мма, бота́ник. А вы Ива́н Серге́евич?",
       "en": "Hello! I am Emma, the botanist. And are you Ivan Sergeyevich?",
       "s": "Э́мма",
-      "tr": "Zdrástvuytye! Ya Émma, batánik. A vy Iván Sirgéyivich?"
+      "tr": "Zdrástvuyti! Ya Émma, batánik. A vy Iván Sirgéyivich?"
      }
     ],
     [
      {
       "x": "Да. Здра́вствуйте. Вот ваш стол. Шкаф сле́ва.",
-      "en": "Yes. Hello. Here is your table. The cupboard is on the left.",
+      "en": "Yes. Hello. Here is your desk. The cupboard is on the left.",
       "s": "Ива́н Серге́евич",
-      "tr": "Da. Zdrástvuytye. Vot vash stol. Shkaf sléva."
+      "tr": "Da. Zdrástvuyti. Vot vash stol. Shkaf sléva."
      }
     ],
     [
@@ -1578,7 +1578,7 @@
     [
      {
       "x": "Э́мма в о́фисе. Вот её стол, вот шкаф, а сле́ва стена́.",
-      "en": "Emma is in the office. Here is her table, here is the cupboard, and on the left is a wall.",
+      "en": "Emma is in the office. Here is her desk, here is the cupboard, and on the left is a wall.",
       "tr": "Émma v ófisi. Vot yiyó stol, vot shkaf, a sléva stiná."
      }
     ],
@@ -1704,7 +1704,7 @@
     {
      "q": "What does Emma look for at the garden and not find?",
      "options": [
-      "Her own table",
+      "Her own desk",
       "Door number 7",
       "The exit"
      ],
@@ -1740,128 +1740,10 @@
      "answer": 0
     }
    ],
-   "recap": "The note says that everything is in the garden, and Emma works in the botanical garden. There she meets Ivan Sergeyevich, who says little. She finds doors 5 and 6, but no number 7. On the office wall is an old photo of a young woman in the garden, with the letter Л. Emma asks who she is, and Ivan Sergeyevich goes back to work without answering."
+   "recap": "Emma asks everyone in the house whose key it is. Vera, Tima and Nina Pavlovna all say it is not theirs. Tima thinks of Lev, who runs the cafe downstairs and whose name begins with Л. Lev looks for a long time. The key and the note are not his, but he knows the teapot."
   }
  ],
  "texts": [
-  {
-   "id": "a1-03-t1",
-   "title": "A message from Vera",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Приве́т, Э́мма! Я на рабо́те, а Ти́ма до́ма.",
-      "en": "Hi, Emma! I am at work, and Tima is at home.",
-      "s": "Ве́ра",
-      "tr": "Privét, Émma! Ya na rabóti, a Tíma dóma."
-     }
-    ],
-    [
-     {
-      "x": "Вот где всё: чай, ко́фе и са́хар на ку́хне, в шкафу́.",
-      "en": "Here is where everything is: tea, coffee and sugar are in the kitchen, in the cupboard.",
-      "s": "Ве́ра",
-      "tr": "Vot gde fsyo: chay, kófi i sákhar na kúkhni, f shkafú."
-     }
-    ],
-    [
-     {
-      "x": "Хлеб и соль на столе́, а борщ в холоди́льнике.",
-      "en": "Bread and salt are on the table, and the borshch is in the fridge.",
-      "s": "Ве́ра",
-      "tr": "Khlep i solʹ na stalé, a borshch f khaladílʹniki."
-     }
-    ],
-    [
-     {
-      "x": "Окно́ на ку́хне сле́ва, а ча́йник спра́ва.",
-      "en": "The window in the kitchen is on the left, and the teapot is on the right.",
-      "s": "Ве́ра",
-      "tr": "Aknó na kúkhni sléva, a cháynik správa."
-     }
-    ],
-    [
-     {
-      "x": "Ти́ма в ко́мнате. Его́ ша́пка то́же в шкафу́, но не на ку́хне!",
-      "en": "Tima is in the room. His woolly hat is in the cupboard too, but not in the kitchen!",
-      "s": "Ве́ра",
-      "tr": "Tíma f kómnati. Yivó shápka tózhy f shkafú, no ni na kúkhni!"
-     }
-    ],
-    [
-     {
-      "x": "А где Кекс? Не зна́ю. Он не на у́лице, он до́ма.",
-      "en": "And where is Keks? I do not know. He is not outside, he is at home.",
-      "s": "Ве́ра",
-      "tr": "A gde Keks? Ni znáyu. On ni na úlitsy, on dóma."
-     }
-    ],
-    [
-     {
-      "x": "Ключ на стене́, ря́дом дверь. Спаси́бо! Пока́!",
-      "en": "The key is on the wall, the door is next to it. Thank you! Bye!",
-      "s": "Ве́ра",
-      "tr": "Klyuch na stiné, ryádam dverʹ. Spasíba! Paká!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "всё",
-     "en": "everything",
-     "tr": "fsyo"
-    },
-    {
-     "x": "в холоди́льнике",
-     "en": "in the fridge",
-     "tr": "f khaladílʹniki"
-    },
-    {
-     "x": "Не зна́ю.",
-     "en": "I do not know.",
-     "tr": "Ni znáyu."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where is the sugar?",
-     "options": [
-      "In the kitchen cupboard",
-      "On the kitchen table",
-      "In the fridge"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Where is the salt?",
-     "options": [
-      "In the fridge",
-      "On the table",
-      "In the cupboard"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does Vera not know?",
-     "options": [
-      "Where the key is",
-      "Where Tima's hat is",
-      "Where Keks is"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Where is the key?",
-     "accept": [
-      "On the wall",
-      "On the wall, by the door",
-      "On the wall next to the door",
-      "By the door"
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-03-t2",
    "title": "Where do we live?",
@@ -1948,6 +1830,155 @@
       "Moscow",
       "In Moscow, but not in the centre"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-03-h1",
+   "title": "Where everything is",
+   "band": "A1",
+   "kind": "message",
+   "speakersNote": "A mother leaves a message for a friend who is looking after the house.",
+   "paras": [
+    [
+     {
+      "x": "Приве́т, Э́мма! Я на рабо́те, а Ти́ма до́ма.",
+      "en": "Hi, Emma! I am at work, and Tima is at home.",
+      "s": "Ве́ра",
+      "tr": "Privét, Émma! Ya na rabóti, a Tíma dóma."
+     }
+    ],
+    [
+     {
+      "x": "Вот где всё: чай, ко́фе и са́хар на ку́хне, в шкафу́.",
+      "en": "Here is where everything is: tea, coffee and sugar are in the kitchen, in the cupboard.",
+      "s": "Ве́ра",
+      "tr": "Vot gde fsyo: chay, kófi i sákhar na kúkhni, f shkafú."
+     }
+    ],
+    [
+     {
+      "x": "Хлеб и соль на столе́, а борщ в холоди́льнике.",
+      "en": "Bread and salt are on the table, and the borshch is in the fridge.",
+      "s": "Ве́ра",
+      "tr": "Khlep i solʹ na stalé, a borshch f khaladílʹniki."
+     }
+    ],
+    [
+     {
+      "x": "Окно́ на ку́хне сле́ва, а ча́йник спра́ва.",
+      "en": "The window in the kitchen is on the left, and the teapot is on the right.",
+      "s": "Ве́ра",
+      "tr": "Aknó na kúkhni sléva, a cháynik správa."
+     }
+    ],
+    [
+     {
+      "x": "Ти́ма в ко́мнате. Его́ ша́пка то́же в шкафу́, но не на ку́хне!",
+      "en": "Tima is in the room. His woolly hat is in the cupboard too, but not in the kitchen!",
+      "s": "Ве́ра",
+      "tr": "Tíma f kómnati. Yivó shápka tózhy f shkafú, no ni na kúkhni!"
+     }
+    ],
+    [
+     {
+      "x": "А где Кекс? Не зна́ю. Он не на у́лице, он до́ма.",
+      "en": "And where is Keks? I do not know. He is not outside, he is at home.",
+      "s": "Ве́ра",
+      "tr": "A gde Keks? Ni znáyu. On ni na úlitsy, on dóma."
+     }
+    ],
+    [
+     {
+      "x": "Ключ на стене́, ря́дом дверь. Спаси́бо! Пока́!",
+      "en": "The key is on the wall, the door is next to it. Thank you! Bye!",
+      "s": "Ве́ра",
+      "tr": "Klyuch na stiné, ryádam dverʹ. Spasíba! Paká!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "всё",
+     "en": "everything",
+     "tr": "fsyo"
+    },
+    {
+     "x": "в холоди́льнике",
+     "en": "in the fridge",
+     "tr": "f khaladílʹniki"
+    },
+    {
+     "x": "Не зна́ю.",
+     "en": "I do not know.",
+     "tr": "Ni znáyu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Vera as she speaks?",
+     "options": [
+      "At work",
+      "In the kitchen",
+      "In the street"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where are the tea, coffee and sugar?",
+     "options": [
+      "On the table",
+      "In the cupboard",
+      "In the fridge"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the borshch?",
+     "options": [
+      "On the table",
+      "In the cupboard",
+      "In the fridge"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which thing in the kitchen is on the right?",
+     "options": [
+      "The window",
+      "The cupboard",
+      "The teapot"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Tima's hat?",
+     "options": [
+      "In a cupboard in his room",
+      "In the kitchen cupboard",
+      "On the table"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Vera know about Keks?",
+     "options": [
+      "He is with Tima",
+      "He is not outside",
+      "He is in the cupboard"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the key?",
+     "options": [
+      "In the cupboard by the window",
+      "On the table by the window",
+      "On the wall by the door"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2052,7 +2083,7 @@
      "tr": "Sat v góradi, i tam mayá rabóta."
     },
     {
-     "en": "My table is on the right and the cupboard is on the left.",
+     "en": "My desk is on the right and the cupboard is on the left.",
      "x": "Мой стол спра́ва, а шкаф сле́ва.",
      "tr": "Moy stol správa, a shkaf sléva."
     },
@@ -2090,13 +2121,13 @@
      "x": "Здра́вствуйте! Я Э́мма, бота́ник. А вы Ива́н Серге́евич?",
      "en": "Hello! I am Emma, the botanist. And are you Ivan Sergeyevich?",
      "s": "Э́мма",
-     "tr": "Zdrástvuytye! Ya Émma, batánik. A vy Iván Sirgéyivich?"
+     "tr": "Zdrástvuyti! Ya Émma, batánik. A vy Iván Sirgéyivich?"
     },
     {
      "x": "Да. Здра́вствуйте. Вот ваш стол. Шкаф сле́ва.",
-     "en": "Yes. Hello. Here is your table. The cupboard is on the left.",
+     "en": "Yes. Hello. Here is your desk. The cupboard is on the left.",
      "s": "Ива́н Серге́евич",
-     "tr": "Da. Zdrástvuytye. Vot vash stol. Shkaf sléva."
+     "tr": "Da. Zdrástvuyti. Vot vash stol. Shkaf sléva."
     },
     {
      "x": "Спаси́бо. А где сад?",
@@ -2152,7 +2183,7 @@
       "Здра́вствуйте! Меня́ зову́т Э́мма, я бота́ник.",
       "До́брый день! Я Э́мма. Я бота́ник."
      ],
-     "tr": "Zdrástvuytye! Kak vas zavút?"
+     "tr": "Zdrástvuyti! Kak vas zavút?"
     },
     {
      "npc": "О́чень прия́тно. Где вы живёте?",
@@ -2197,6 +2228,113 @@
       "До свида́ния! Спаси́бо."
      ],
      "tr": "Iván Sirgéyivich f sadú."
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-03-k1",
+   "title": "Where things are",
+   "brief": "Say where you live and where you are, and ask where things are. One or two short sentences each time.",
+   "prompts": [
+    {
+     "x": "Где вы живёте?",
+     "en": "Where do you live?",
+     "tr": "Gde vy zhyvyóti?",
+     "hints": [
+      "Я живу́ в ...",
+      "Я живу́ здесь"
+     ],
+     "model": [
+      {
+       "x": "Я живу́ в Ирла́ндии.",
+       "en": "I live in Ireland.",
+       "tr": "Ya zhyvú v Irlándii."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я живу́ в То́мске.",
+       "en": "I live in Tomsk."
+      }
+     ]
+    },
+    {
+     "x": "Приве́т! Где ты?",
+     "en": "Hi! Where are you?",
+     "tr": "Privét! Gde ty?",
+     "hints": [
+      "Я ...",
+      "Я до́ма",
+      "Я на ..."
+     ],
+     "model": [
+      {
+       "x": "Я на ку́хне.",
+       "en": "I am in the kitchen.",
+       "tr": "Ya na kúkhnye."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я до́ма.",
+       "en": "I am at home.",
+       "tr": "Ya dóma."
+      }
+     ]
+    },
+    {
+     "x": "О́чень прия́тно. Как дела́?",
+     "en": "Pleased to meet you. How are things?",
+     "tr": "Óchinʹ priyátna. Kak dilá?",
+     "hints": [
+      "Хорошо́",
+      "Спаси́бо",
+      "А у вас?"
+     ],
+     "model": [
+      {
+       "x": "Хорошо́, спаси́бо. А у вас?",
+       "en": "Good, thank you. And you?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Норма́льно, спаси́бо. А у вас?",
+       "en": "Fine, thank you. And you?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend where the key is.",
+     "hints": [
+      "Где ...?",
+      "А где ...?"
+     ],
+     "model": [
+      {
+       "x": "Где ключ?",
+       "en": "Where is the key?",
+       "tr": "Gde klyuch?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend where the cupboard is.",
+     "hints": [
+      "Где ...?",
+      "А где ...?"
+     ],
+     "model": [
+      {
+       "x": "Где шкаф?",
+       "en": "Where is the cupboard?",
+       "tr": "Gde shkaf?"
+      }
+     ]
     }
    ]
   }

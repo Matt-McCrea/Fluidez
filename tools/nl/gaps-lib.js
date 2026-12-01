@@ -215,9 +215,9 @@ function erTemplate(it, a, w) {
 /* ---- verg: comparing ------------------------------------------------------------------------ */
 const IRR = {
   goed: { c: 'beter', s: 'best', a: 'beste', sx: ['beste'] },
-  veel: { c: 'meer', s: 'meest', a: 'meeste', sx: [] },
+  veel: { c: 'meer', s: 'meest', a: 'meeste', sx: ['meeste'] },
   weinig: { c: 'minder', s: 'minst', a: 'minste', sx: ['minste'] },
-  graag: { c: 'liever', s: 'liefst', a: 'liefste', sx: [] }
+  graag: { c: 'liever', s: 'liefst', a: 'liefste', sx: ['liefste'] }
 };
 function regComp(aw) {
   if (/r$/.test(aw.nl)) return aw.nl + 'der';
@@ -300,7 +300,7 @@ const MARK = {
   toek: ['morgen', 'volgende week', 'straks', 'binnenkort', 'later', 'volgend jaar', 'volgende', 'over'],
   cond: ['als', 'graag', 'misschien'],
   hz: ['gisteren', 'al', 'net', 'toen', 'vroeger', 'nog nooit', 'vorige week', 'vandaag'],
-  ott: ['nu', 'vandaag', 'elke dag', 'altijd', 'meestal', 'vaak', 'soms', 'nooit', 'morgen'],
+  ott: ['nu', 'vandaag', 'morgen'], // frequency words (altijd, meestal, nooit ...) go with any tense
   imp: ['alsjeblieft', 'even', 'nu']
 };
 function marker(t, q) {
@@ -326,8 +326,11 @@ function wwTemplate(it, a, v) {
     }
     case 'ovt': {
       if (ending === 'te' || ending === 'ten' || ending === 'de' || ending === 'den') {
-        const k = KOF.test(stem);
-        w = `${pre || ''}the simple past. ${stem} ends in ${stem.slice(KOF.test(stem) && /ch$/.test(stem) ? -2 : -1)}, ${k ? "in 't kofschip, so -te" : "not in 't kofschip, so -de"}${ending.length === 3 ? 'n' : ''}.`;
+        // 't kofschip looks at the letter before -en of the infinitive (reizen: z, so -de), not at the stem as spelled (reis)
+        const istem = NL.splitSep(v, v.f.inf).replace(/en$|n$/, '') || stem;
+        const k = KOF.test(istem);
+        const last = istem.slice(KOF.test(istem) && /ch$/.test(istem) ? -2 : -1);
+        w = `${pre || ''}the simple past. ${istem === stem ? stem + ' ends in ' + last : v.v + ' has ' + last + ' before -en'}, ${k ? "in 't kofschip, so -te" : "not in 't kofschip, so -de"}${ending.length === 3 ? 'n' : ''}.`;
         if (!pre) w = cap(w);
         if (stem.endsWith('t') || stem.endsWith('d')) w = `${pre || ''}the simple past. ${stem} ends in ${stem.slice(-1)}, so ${ending}.`.replace(/^t/, 'T');
       } else w = `${pre || ''}the simple past of ${v.v} is irregular: ${a}.`.replace(/^t/, 'T');

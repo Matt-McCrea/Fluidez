@@ -1,0 +1,181 @@
+{
+ "hear": {
+  "from": "p-noche-restaurante-verbos6",
+  "title": "Dinner out",
+  "kind": "talk",
+  "speakersNote": "One person talks about going to a restaurant with the family.",
+  "questions": [
+   {
+    "q": "Why do they always order the same dish?",
+    "options": [
+     "It is the cheapest",
+     "It is delicious",
+     "The waiter chooses it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the waiter do well, even when it is noisy?",
+    "options": [
+     "He hears the orders",
+     "He brings the bill",
+     "He chooses the music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who orders first?",
+    "options": [
+     "The speaker",
+     "The grandfather",
+     "The sister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does he order first?",
+    "options": [
+     "He hates waiting for food",
+     "He pays for everybody",
+     "He is the oldest customer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do they sleep well after dinner?",
+    "options": [
+     "They eat early",
+     "They walk home",
+     "They eat very little"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When does the speaker not hear his or her sister well?",
+    "options": [
+     "When the waiter talks",
+     "When the music is loud",
+     "When the food arrives"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-06-k1",
+  "title": "Likes and dislikes",
+  "brief": "Say what you like and do not like, agree and disagree, and ask a friend for something. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Te duele la cabeza?",
+    "en": "Does your head hurt?",
+    "hints": [
+     "Sí, me duele ...",
+     "No, no ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, me duele un poco.",
+      "en": "Yes, it hurts a little."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, no me duele.",
+      "en": "No, it does not hurt."
+     }
+    ]
+   },
+   {
+    "x": "¿Prefieres una habitación clara o más oscura?",
+    "en": "Do you prefer a bright room or a darker one?",
+    "hints": [
+     "Prefiero ...",
+     "Me gusta ..."
+    ],
+    "model": [
+     {
+      "x": "Prefiero una habitación clara.",
+      "en": "I prefer a bright room."
+     }
+    ]
+   },
+   {
+    "x": "Hoy hace calor, ¿no?",
+    "en": "It's hot today, isn't it?",
+    "hints": [
+     "Sí, ...",
+     "No, ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, hace mucho calor.",
+      "en": "Yes, it is very hot."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, hoy no hace calor.",
+      "en": "No, it is not hot today."
+     }
+    ]
+   },
+   {
+    "x": "¿Me ayudas?",
+    "en": "Will you help me?",
+    "hints": [
+     "Sí, ...",
+     "Claro, ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, claro.",
+      "en": "Yes, of course."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you like coffee.",
+    "hints": [
+     "Me gusta ...",
+     "Me encanta ..."
+    ],
+    "model": [
+     {
+      "x": "Me gusta el café.",
+      "en": "I like coffee."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you do not like the cold.",
+    "hints": [
+     "No me ...",
+     "No me gusta ..."
+    ],
+    "model": [
+     {
+      "x": "No me gusta el frío.",
+      "en": "I don't like the cold."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend to pass you the salt.",
+    "hints": [
+     "¿Me ...?",
+     "¿Me pasas ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Me pasas la sal?",
+      "en": "Can you pass me the salt?"
+     }
+    ]
+   }
+  ]
+ }
+}

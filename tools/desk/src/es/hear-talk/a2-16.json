@@ -1,0 +1,165 @@
+{
+ "hear": {
+  "from": "p-planificador-semanal-vocab9",
+  "title": "At the office",
+  "kind": "conversation",
+  "speakersNote": "Two colleagues talk in an office.",
+  "questions": [
+   {
+    "q": "What does Lucía have today?",
+    "options": [
+     "A day off",
+     "An important meeting",
+     "A job interview"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What starts tomorrow?",
+    "options": [
+     "A holiday",
+     "A training course",
+     "A new project"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Lucía finish the report?",
+    "options": [
+     "Last week",
+     "Yesterday",
+     "This morning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long was she preparing the report?",
+    "options": [
+     "All month",
+     "One afternoon",
+     "Two weeks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Andrés think of Lucía?",
+    "options": [
+     "He thinks she works too much",
+     "He thinks she is always late",
+     "He thinks she is very organised"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Lucía say is the key to success?",
+    "options": [
+     "Hard luck",
+     "Organisation",
+     "Working late"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-16-k1",
+  "title": "Choices and plans",
+  "brief": "Make choices, ask either or questions, and say what comes first in your week. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué tienes hoy?",
+    "en": "What do you have today?",
+    "hints": [
+     "Tengo",
+     "Hoy",
+     "Mañana"
+    ],
+    "model": [
+     {
+      "x": "Una reunión importante.",
+      "en": "An important meeting."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Tengo una cita con el médico y después una clase de español.",
+      "en": "I have an appointment with the doctor and then a Spanish class."
+     }
+    ]
+   },
+   {
+    "x": "Hoy hace calor, ¿no?",
+    "en": "It's hot today, isn't it?",
+    "hints": [
+     "Sí, ¡qué",
+     "Hace mucho",
+     "No, hoy"
+    ],
+    "model": [
+     {
+      "x": "¡Qué calor hace hoy!",
+      "en": "It's so hot today!"
+     }
+    ]
+   },
+   {
+    "x": "¿Cuál prefieres, el rojo o el azul?",
+    "en": "Which one do you prefer, the red one or the blue one?",
+    "hints": [
+     "Prefiero el",
+     "Me parece",
+     "Ese"
+    ],
+    "model": [
+     {
+      "x": "Prefiero el azul. Ese color me parece más elegante.",
+      "en": "I prefer the blue one. That colour seems more elegant to me."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he is coming by bus or by car.",
+    "hints": [
+     "¿Vienes en",
+     "o en"
+    ],
+    "model": [
+     {
+      "x": "¿Vienes en bus o en carro?",
+      "en": "Are you coming by bus or by car?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that tomorrow you are starting a new project.",
+    "hints": [
+     "Mañana empiezo",
+     "un proyecto",
+     "nuevo"
+    ],
+    "model": [
+     {
+      "x": "Mañana empiezo un proyecto nuevo.",
+      "en": "Tomorrow I start a new project."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you finished it yesterday.",
+    "hints": [
+     "Ayer lo",
+     "terminé"
+    ],
+    "model": [
+     {
+      "x": "Ayer lo terminé.",
+      "en": "I finished it yesterday."
+     }
+    ]
+   }
+  ]
+ }
+}

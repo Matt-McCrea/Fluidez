@@ -1,0 +1,653 @@
+{
+ "canDo": [
+  "order a meal in a restaurant and say what you can't eat"
+ ],
+ "lessons": [
+  {
+   "after": "gr-cuantificadores-no-universales-a1",
+   "lesson": {
+    "id": "nw-comida-a1",
+    "title": "Food, and ordering a meal",
+    "te": "La comida y pedir en un restaurante",
+    "canDo": "name everyday food, order a meal, and say what you can't eat",
+    "intro": "The names of everyday food, and what to say in a restaurant, from asking for a table to paying.",
+    "words": [
+     {
+      "x": "el desayuno",
+      "en": "breakfast"
+     },
+     {
+      "x": "el almuerzo",
+      "en": "lunch"
+     },
+     {
+      "x": "la comida",
+      "en": "the food, dinner (Colombia)"
+     },
+     {
+      "x": "el arroz",
+      "en": "the rice"
+     },
+     {
+      "x": "el pollo",
+      "en": "the chicken"
+     },
+     {
+      "x": "la carne",
+      "en": "the meat, the beef"
+     },
+     {
+      "x": "el cerdo",
+      "en": "the pork"
+     },
+     {
+      "x": "los fríjoles",
+      "en": "the beans"
+     },
+     {
+      "x": "la papa",
+      "en": "the potato"
+     },
+     {
+      "x": "el huevo",
+      "en": "the egg"
+     },
+     {
+      "x": "el queso",
+      "en": "the cheese"
+     },
+     {
+      "x": "la arepa",
+      "en": "the arepa (flat maize bread)"
+     },
+     {
+      "x": "la sopa",
+      "en": "the soup"
+     },
+     {
+      "x": "la ensalada",
+      "en": "the salad"
+     },
+     {
+      "x": "las verduras",
+      "en": "the vegetables"
+     },
+     {
+      "x": "la fruta",
+      "en": "the fruit"
+     },
+     {
+      "x": "el tomate",
+      "en": "the tomato"
+     },
+     {
+      "x": "la cebolla",
+      "en": "the onion"
+     },
+     {
+      "x": "la manzana",
+      "en": "the apple"
+     },
+     {
+      "x": "el banano",
+      "en": "the banana"
+     },
+     {
+      "x": "la gaseosa",
+      "en": "the fizzy drink"
+     },
+     {
+      "x": "la carta",
+      "en": "the menu"
+     },
+     {
+      "x": "el plato",
+      "en": "the dish, the plate"
+     },
+     {
+      "x": "el tenedor",
+      "en": "the fork"
+     },
+     {
+      "x": "el cuchillo",
+      "en": "the knife"
+     },
+     {
+      "x": "la cuchara",
+      "en": "the spoon"
+     },
+     {
+      "x": "el mesero / la mesera",
+      "en": "the waiter, the waitress"
+     },
+     {
+      "x": "picante",
+      "en": "spicy"
+     },
+     {
+      "x": "la propina",
+      "en": "the tip"
+     },
+     {
+      "x": "pedir",
+      "en": "to order, to ask for"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Meals in Colombia"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>el desayuno</i>: breakfast: eggs, arepa or bread, chocolate or coffee",
+       "<i>el almuerzo</i>: lunch, the big meal",
+       "<i>la comida</i>: dinner. In many countries dinner is <i>la cena</i>.",
+       "<i>el menú del día</i>: the set lunch: soup, a main dish with rice, and juice. People also call it <i>un corrientazo</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "A table"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Una mesa para dos, por favor</i>: A table for two, please",
+       "<i>¿Nos trae la carta, por favor?</i>: Could you bring us the menu, please? (<i>El menú</i> is often the set meal.)",
+       "<i>¿Qué trae el menú del día?</i>: What comes with the set lunch?",
+       "<i>¿Qué me recomienda?</i>: What do you recommend?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Ordering"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>De entrada, la sopa</i>: As a starter, the soup",
+       "<i>Para mí, el pollo</i>: The chicken for me",
+       "<i>¿Y para tomar?</i>: And to drink?",
+       "<i>Un jugo sin azúcar, por favor</i>: A juice without sugar, please",
+       "<i>¿Me trae un tenedor?</i>: Could you bring me a fork?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What you can't eat"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>No como carne</i>: I don't eat meat",
+       "<i>Soy vegetariano, soy vegetariana</i>: I'm a vegetarian",
+       "<i>Soy alérgico al maní, soy alérgica al maní</i>: I'm allergic to peanuts",
+       "<i>¿La sopa tiene leche?</i>: Does the soup have milk in it?",
+       "<i>Sin cebolla, por favor</i>: Without onion, please"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "At the end"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Estaba muy rico</i>: It was really good",
+       "<i>¿Nos trae la cuenta, por favor?</i>: Could you bring us the bill, please?",
+       "<i>¿Desea incluir el servicio?</i>: Do you want to include the tip? (In Colombia it's usually 10% and you can say no.)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "A lunch"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Mesera: Buenas tardes. ¿Qué van a pedir?",
+        "en": "Waitress: Good afternoon. What are you going to order?"
+       },
+       {
+        "x": "Laura: ¿Qué trae el menú del día?",
+        "en": "Laura: What comes with the set lunch?"
+       },
+       {
+        "x": "Mesera: Sopa, pollo o pescado, arroz, ensalada y jugo.",
+        "en": "Waitress: Soup, chicken or fish, rice, salad and juice."
+       },
+       {
+        "x": "Laura: Para mí, el pollo, por favor.",
+        "en": "Laura: The chicken for me, please."
+       },
+       {
+        "x": "Sam: Yo no como carne. ¿La sopa tiene carne?",
+        "en": "Sam: I don't eat meat. Does the soup have meat in it?"
+       },
+       {
+        "x": "Mesera: No, es de verduras.",
+        "en": "Waitress: No, it's vegetable soup."
+       },
+       {
+        "x": "Sam: Entonces, la sopa y el pescado.",
+        "en": "Sam: Then the soup and the fish."
+       },
+       {
+        "x": "Mesera: ¿Y para tomar?",
+        "en": "Waitress: And to drink?"
+       },
+       {
+        "x": "Laura: Dos jugos de mango sin azúcar.",
+        "en": "Laura: Two mango juices without sugar."
+       },
+       {
+        "x": "Sam: ¿Nos trae la cuenta, por favor?",
+        "en": "Sam: Could you bring us the bill, please?"
+       },
+       {
+        "x": "Mesera: Claro. ¿Desea incluir el servicio?",
+        "en": "Waitress: Of course. Do you want to include the tip?"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>La sopa es fría</i> is wrong for the soup in front of you: <i>La sopa está fría</i>, <i>El pollo está muy rico</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "La sopa está fría.",
+        "en": "The soup is cold."
+       },
+       {
+        "x": "Soy alérgica al maní.",
+        "en": "I'm allergic to peanuts. (a woman)"
+       },
+       {
+        "x": "Al almuerzo comemos arroz con pollo.",
+        "en": "We have chicken and rice for lunch."
+       },
+       {
+        "x": "Quiero una arepa con queso.",
+        "en": "I want an arepa with cheese."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "The chicken for me: Para mí, el pollo.",
+     "I don't eat meat: No como carne.",
+     "The soup is cold: La sopa está fría.",
+     "Could you bring us the bill?: ¿Nos trae la cuenta?"
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What does the waiter want to know?",
+        "options": [
+         "What you'd like to drink",
+         "If you want dessert",
+         "How you want to pay"
+        ],
+        "answer": 0,
+        "x": "¿Y para tomar?",
+        "why": "Tomar = to drink."
+       },
+       {
+        "q": "What can't Ana eat?",
+        "options": [
+         "Cheese",
+         "Peanuts",
+         "Fish"
+        ],
+        "answer": 1,
+        "x": "Soy alérgica al maní.",
+        "why": "El maní = peanuts."
+       },
+       {
+        "q": "What is Diego having?",
+        "options": [
+         "Chicken and salad",
+         "Fish and rice",
+         "Fish and salad"
+        ],
+        "answer": 2,
+        "x": "Para mí, el pescado con ensalada.",
+        "why": "El pescado = the fish."
+       },
+       {
+        "q": "What does Laura want?",
+        "options": [
+         "The bill",
+         "The menu",
+         "A spoon"
+        ],
+        "answer": 0,
+        "x": "¿Nos trae la cuenta?",
+        "why": "La cuenta = the bill."
+       },
+       {
+        "q": "What is the waiter asking about?",
+        "options": [
+         "The starter",
+         "The tip",
+         "The delivery"
+        ],
+        "answer": 1,
+        "x": "¿Desea incluir el servicio?",
+        "why": "El servicio = the tip, on a bill."
+       },
+       {
+        "q": "What's wrong with the soup?",
+        "options": [
+         "It's spicy",
+         "It's salty",
+         "It's cold"
+        ],
+        "answer": 2,
+        "x": "La sopa está fría.",
+        "why": "Fría = cold."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "el pollo",
+        "en": "the chicken"
+       },
+       {
+        "x": "la carne",
+        "en": "the meat"
+       },
+       {
+        "x": "el huevo",
+        "en": "the egg"
+       },
+       {
+        "x": "el queso",
+        "en": "the cheese"
+       },
+       {
+        "x": "la cebolla",
+        "en": "the onion"
+       },
+       {
+        "x": "el tenedor",
+        "en": "the fork"
+       },
+       {
+        "x": "la cuchara",
+        "en": "the spoon"
+       },
+       {
+        "x": "la gaseosa",
+        "en": "the fizzy drink"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "A table for two, please.",
+        "x": "Una mesa para dos, por favor.",
+        "alts": [
+         "Mesa para dos, por favor.",
+         "Por favor, una mesa para dos.",
+         "Una mesa para dos personas, por favor."
+        ]
+       },
+       {
+        "en": "The chicken with rice for me, please.",
+        "x": "Para mí, el pollo con arroz, por favor.",
+        "alts": [
+         "Para mí, pollo con arroz, por favor.",
+         "Quiero el pollo con arroz, por favor.",
+         "Quisiera el pollo con arroz, por favor.",
+         "Me da el pollo con arroz, por favor.",
+         "Me trae el pollo con arroz, por favor.",
+         "Me regala el pollo con arroz, por favor.",
+         "Yo quiero el pollo con arroz, por favor.",
+         "¿Me da el pollo con arroz, por favor?",
+         "¿Me trae el pollo con arroz, por favor?",
+         "¿Me regala el pollo con arroz, por favor?",
+         "El pollo con arroz para mí, por favor.",
+         "Para mí, el arroz con pollo, por favor."
+        ]
+       },
+       {
+        "en": "I don't eat meat.",
+        "x": "No como carne.",
+        "alts": [
+         "Yo no como carne."
+        ]
+       },
+       {
+        "en": "Does the soup have meat in it?",
+        "x": "¿La sopa tiene carne?",
+        "alts": [
+         "¿La sopa lleva carne?",
+         "¿La sopa trae carne?",
+         "¿Tiene carne la sopa?",
+         "¿Lleva carne la sopa?",
+         "¿Hay carne en la sopa?",
+         "¿La sopa es con carne?"
+        ]
+       },
+       {
+        "en": "Could you bring us the bill, please? (formal)",
+        "x": "¿Nos trae la cuenta, por favor?",
+        "alts": [
+         "¿Nos puede traer la cuenta, por favor?",
+         "¿Puede traernos la cuenta, por favor?",
+         "¿Podría traernos la cuenta, por favor?",
+         "¿Nos podría traer la cuenta, por favor?",
+         "¿Nos regala la cuenta, por favor?",
+         "¿Nos da la cuenta, por favor?",
+         "¿Me trae la cuenta, por favor?",
+         "La cuenta, por favor."
+        ]
+       },
+       {
+        "en": "The fish is delicious.",
+        "x": "El pescado está delicioso.",
+        "alts": [
+         "El pescado está muy rico.",
+         "El pescado está riquísimo.",
+         "El pescado está muy bueno.",
+         "El pescado está buenísimo.",
+         "El pescado está rico.",
+         "El pescado está deliciosísimo."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "What comes with the set lunch?",
+        "x": "¿Qué trae el menú del día?",
+        "chips": [
+         "qué",
+         "trae",
+         "el",
+         "menú",
+         "del",
+         "día"
+        ]
+       },
+       {
+        "en": "I'm allergic to peanuts. (a man)",
+        "x": "Soy alérgico al maní.",
+        "chips": [
+         "soy",
+         "alérgico",
+         "al",
+         "maní"
+        ]
+       },
+       {
+        "en": "We have beans and rice for lunch.",
+        "x": "Al almuerzo comemos fríjoles con arroz.",
+        "alts": [
+         "Comemos fríjoles con arroz al almuerzo.",
+         "Al almuerzo comemos arroz con fríjoles."
+        ],
+        "chips": [
+         "al",
+         "almuerzo",
+         "comemos",
+         "fríjoles",
+         "con",
+         "arroz"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You're in a restaurant in Bogotá. Order a starter or a soup, a main dish and a drink, and say one thing you don't eat.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "para mí",
+           "quiero",
+           "quisiera",
+           "me trae",
+           "me da",
+           "me regala",
+           "de entrada"
+          ],
+          "label": "your order: para mí, quiero, ¿me trae…?"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "jugo",
+           "agua",
+           "cerveza",
+           "gaseosa",
+           "café",
+           "tinto",
+           "limonada",
+           "vino",
+           "tomar"
+          ],
+          "label": "a drink"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "no como",
+           "sin",
+           "alérgic",
+           "vegetarian"
+          ],
+          "label": "what you don't eat: no como, sin"
+         }
+        ],
+        "model": "De entrada, la sopa de verduras. Para mí, el pescado con arroz y ensalada, sin cebolla. Para tomar, un jugo de mora. No como carne."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "The waiter says \"¿Qué van a pedir?\" What do you answer?",
+        "options": [
+         "Dos menús del día.",
+         "Estaba muy rico.",
+         "Con tarjeta, gracias."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You need a knife. What do you say?",
+        "options": [
+         "¿Me trae un tenedor?",
+         "¿Me trae un cuchillo?",
+         "¿Me trae una cuchara?"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"The soup is cold\": La sopa ___ fría.",
+        "options": [
+         "es",
+         "tiene",
+         "está"
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "You want to see what there is to eat. What do you ask?",
+     "options": [
+      "¿Nos trae la carta?",
+      "¿Nos trae la cuenta?",
+      "¿Nos trae la cuchara?"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choose",
+     "q": "What does he eat at lunch?",
+     "options": [
+      "Rice and chicken",
+      "Rice and egg",
+      "Bread and egg"
+     ],
+     "answer": 1,
+     "x": "Al almuerzo como arroz con huevo."
+    },
+    {
+     "kind": "type",
+     "en": "I'm a vegetarian. (a woman)",
+     "x": "Soy vegetariana.",
+     "alts": [
+      "Yo soy vegetariana."
+     ]
+    }
+   ]
+  }
+ ]
+}

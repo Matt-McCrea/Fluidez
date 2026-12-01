@@ -432,7 +432,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Níl sí anseo, toisc ___ bhfuil sí tinn.",
@@ -496,6 +496,21 @@
        "x": "sa",
        "en": "He is very fond of music.",
        "why": "Dúil i, and i + an is sa."
+      },
+      {
+       "q": "Sníomhtar ansin í, agus déantar ___ fada, láidir aisti. (thread)",
+       "x": "snáth",
+       "en": "Then it is spun, and a long, strong thread is made out of it.",
+       "why": "Thread: snáth.",
+       "alts": [
+        "snáithe"
+       ]
+      },
+      {
+       "q": "Meáitear na comhábhair, agus clúdaítear an ___. (mixture)",
+       "x": "meascán",
+       "en": "The ingredients are weighed, and the mixture is covered.",
+       "why": "Mixture: meascán."
       }
      ]
     },
@@ -1023,7 +1038,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Glan an seomra sula ___ sí. (tar, future)",
@@ -1087,6 +1102,21 @@
        "x": "sula",
        "en": "She ate nothing before the concert was over.",
        "why": "Sula before raibh."
+      },
+      {
+       "q": "Scaipeadh an ___ tar éis an chatha. (enemy)",
+       "x": "namhaid",
+       "en": "The enemy was scattered after the battle.",
+       "why": "Enemy: namhaid."
+      },
+      {
+       "q": "Fuarthas uaigh ársa in aice leis an ___. (monument)",
+       "x": "séadchomhartha",
+       "en": "An ancient grave was found beside the monument.",
+       "why": "Monument: séadchomhartha.",
+       "alts": [
+        "leacht"
+       ]
       }
      ]
     },
@@ -1689,7 +1719,7 @@
     {
      "kind": "gap",
      "title": "Purpose and plans",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Chuaigh sí go Conamara chun an chéad líne a ___. (faigh)",
@@ -1756,6 +1786,21 @@
        "x": "dhícheall",
        "en": "Fiachra did his best.",
        "why": "A (his) puts séimhiú on d."
+      },
+      {
+       "q": "Fuarthas uaigh ___ in aice leis an séadchomhartha. (ancient)",
+       "x": "ársa",
+       "en": "An ancient grave was found beside the monument.",
+       "why": "Ancient: ársa.",
+       "alts": [
+        "sheanda"
+       ]
+      },
+      {
+       "q": "Deirtear go bhfuil an caisleán ___. (historic)",
+       "x": "stairiúil",
+       "en": "It is said that the castle is historic.",
+       "why": "Historic: stairiúil."
       }
      ]
     },
@@ -3429,9 +3474,9 @@
      "pattern": "toisc|\\bmar\\b|\\bchun\\b|ionas|de bhrí|de bharr"
     },
     {
-     "label": "Ask a favour",
+     "label": "Ask a favour: an bhféadfá, an féidir leat, an ndéanfá gar dom",
      "type": "regex",
-     "pattern": "gar dom|an bhféadfá|an ndéanfá|an dtabharfá|an gceannófá|ba mhór agam|bheinn buíoch"
+     "pattern": "(gar|fabhar) |an bhféadfá|an féidir l|an mbeifeá|an mbeadh sé|an miste|ar mhiste|an ndéanfá|an dtabharfá|an gceannófá|an gcabhró|an gcuirfeá|an dtiocfá|an dtig leat|ar mhaith leat [^?.]* a (thabhairt|dhéanamh|cheannach)|(thabharfá|dtabharfá|dhéanfá|ndéanfá) |iarraim ort|ba mhór agam|bheinn (an-)?bhuíoch|bheinn (an-)?buíoch|cabhair|cabhrú"
     }
    ],
    "model": "A Shíle, a chara, ar mhaith leat teacht chuig féasta i mo theach Dé Sathairn ag a hocht? Tá sé á eagrú agam toisc gur éirigh le Róisín sa scrúdú ceoil. An ndéanfá gar dom? Ba mhór agam é dá dtabharfá do ghiotár leat, ionas go mbeidh ceol againn. Nina"

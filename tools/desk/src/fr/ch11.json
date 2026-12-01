@@ -434,33 +434,82 @@
      "items": [
       {
        "en": "He has lived here for ten years.",
-       "x": "Il habite ici depuis dix ans."
+       "x": "Il habite ici depuis dix ans.",
+       "chips": [
+        "il",
+        "habite",
+        "ici",
+        "depuis",
+        "dix",
+        "ans"
+       ]
       },
       {
        "en": "She left an hour ago.",
        "x": "Elle est partie il y a une heure.",
        "alts": [
         "Il y a une heure elle est partie."
+       ],
+       "chips": [
+        "elle",
+        "est",
+        "partie",
+        "il",
+        "y",
+        "a",
+        "une",
+        "heure"
        ]
       },
       {
        "en": "I have worked here since October.",
-       "x": "Je travaille ici depuis octobre."
+       "x": "Je travaille ici depuis octobre.",
+       "chips": [
+        "je",
+        "travaille",
+        "ici",
+        "depuis",
+        "octobre"
+       ]
       },
       {
        "en": "They arrive in a week.",
-       "x": "Ils arrivent dans une semaine."
+       "x": "Ils arrivent dans une semaine.",
+       "chips": [
+        "ils",
+        "arrivent",
+        "dans",
+        "une",
+        "semaine"
+       ]
       },
       {
        "en": "Since when have you lived here?",
        "x": "Tu habites ici depuis quand ?",
        "alts": [
         "Depuis quand habites-tu ici ?"
+       ],
+       "chips": [
+        "tu",
+        "habites",
+        "ici",
+        "depuis",
+        "quand"
        ]
       },
       {
        "en": "I have worked here for two years now.",
-       "x": "Ça fait deux ans que je travaille ici."
+       "x": "Ça fait deux ans que je travaille ici.",
+       "chips": [
+        "ça",
+        "fait",
+        "deux",
+        "ans",
+        "que",
+        "je",
+        "travaille",
+        "ici"
+       ]
       }
      ]
     }
@@ -893,27 +942,71 @@
      "items": [
       {
        "en": "She got up at six.",
-       "x": "Elle s'est levée à six heures."
+       "x": "Elle s'est levée à six heures.",
+       "chips": [
+        "elle",
+        "s'est",
+        "levée",
+        "à",
+        "six",
+        "heures"
+       ]
       },
       {
        "en": "We met up here.",
-       "x": "Nous nous sommes retrouvés ici."
+       "x": "Nous nous sommes retrouvés ici.",
+       "chips": [
+        "nous",
+        "nous",
+        "sommes",
+        "retrouvés",
+        "ici"
+       ]
       },
       {
        "en": "They did not quarrel.",
-       "x": "Ils ne se sont pas disputés."
+       "x": "Ils ne se sont pas disputés.",
+       "chips": [
+        "ils",
+        "ne",
+        "se",
+        "sont",
+        "pas",
+        "disputés"
+       ]
       },
       {
        "en": "I did not make a mistake. (a man)",
-       "x": "Je ne me suis pas trompé."
+       "x": "Je ne me suis pas trompé.",
+       "chips": [
+        "je",
+        "ne",
+        "me",
+        "suis",
+        "pas",
+        "trompé"
+       ]
       },
       {
        "en": "He left without her.",
-       "x": "Il est parti sans elle."
+       "x": "Il est parti sans elle.",
+       "chips": [
+        "il",
+        "est",
+        "parti",
+        "sans",
+        "elle"
+       ]
       },
       {
        "en": "Are you coming to my place?",
-       "x": "Tu viens chez moi ?"
+       "x": "Tu viens chez moi ?",
+       "chips": [
+        "tu",
+        "viens",
+        "chez",
+        "moi"
+       ]
       }
      ]
     }
@@ -1356,27 +1449,65 @@
        "x": "Je voudrais un renseignement, s'il vous plaît.",
        "alts": [
         "S'il vous plaît, Je voudrais un renseignement."
+       ],
+       "chips": [
+        "je",
+        "voudrais",
+        "un",
+        "renseignement,",
+        "s'il",
+        "vous",
+        "plaît"
        ]
       },
       {
        "en": "Can you repeat, madam?",
-       "x": "Pouvez-vous répéter, madame ?"
+       "x": "Pouvez-vous répéter, madame ?",
+       "chips": [
+        "pouvez-vous",
+        "répéter,",
+        "madame"
+       ]
       },
       {
        "en": "Does she speak French with you?",
-       "x": "Parle-t-elle français avec vous ?"
+       "x": "Parle-t-elle français avec vous ?",
+       "chips": [
+        "parle-t-elle",
+        "français",
+        "avec",
+        "vous"
+       ]
       },
       {
        "en": "Whose saddle bag is this?",
-       "x": "À qui est cette sacoche ?"
+       "x": "À qui est cette sacoche ?",
+       "chips": [
+        "à",
+        "qui",
+        "est",
+        "cette",
+        "sacoche"
+       ]
       },
       {
        "en": "Who do you work with?",
-       "x": "Avec qui travaillez-vous ?"
+       "x": "Avec qui travaillez-vous ?",
+       "chips": [
+        "avec",
+        "qui",
+        "travaillez-vous"
+       ]
       },
       {
        "en": "Thank you, madam.",
-       "x": "Je vous remercie, madame."
+       "x": "Je vous remercie, madame.",
+       "chips": [
+        "je",
+        "vous",
+        "remercie,",
+        "madame"
+       ]
       }
      ]
     }
@@ -1388,6 +1519,7 @@
    "id": "a1-11-story",
    "title": "The card without a stamp",
    "band": "A1",
+   "recap": "Lucien tells Nina about Jeanne Roussel, who left in 1994 to see the sea. He has kept her letters and never opened them. The new card asks: Are you waiting for me?",
    "paras": [
     [
      {
@@ -1532,112 +1664,6 @@
  ],
  "texts": [
   {
-   "id": "a1-11-t1",
-   "title": "An interview with Monsieur Morel",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Théo écrit pour le journal du lycée. Il pose des questions à Monsieur Morel.",
-      "en": "Théo writes for the school paper. He asks Monsieur Morel some questions."
-     }
-    ],
-    [
-     {
-      "x": "Monsieur Morel, quel âge avez-vous ?",
-      "en": "Monsieur Morel, how old are you?",
-      "s": "Théo"
-     },
-     {
-      "x": "J'ai soixante-quatorze ans.",
-      "en": "I am seventy-four.",
-      "s": "Lucien"
-     },
-     {
-      "x": "Où habitez-vous ?",
-      "en": "Where do you live?",
-      "s": "Théo"
-     },
-     {
-      "x": "J'habite au premier étage, ici, rue du Cadran.",
-      "en": "I live on the first floor, here, rue du Cadran.",
-      "s": "Lucien"
-     },
-     {
-      "x": "Depuis combien de temps habitez-vous dans cette maison ?",
-      "en": "How long have you lived in this house?",
-      "s": "Théo"
-     },
-     {
-      "x": "J'habite ici depuis quarante ans.",
-      "en": "I have lived here for forty years.",
-      "s": "Lucien"
-     },
-     {
-      "x": "Aimez-vous votre métier ?",
-      "en": "Do you like your trade?",
-      "s": "Théo"
-     },
-     {
-      "x": "Oui, je l'aime beaucoup.",
-      "en": "Yes, I like it very much.",
-      "s": "Lucien"
-     },
-     {
-      "x": "Pouvez-vous réparer cette horloge ?",
-      "en": "Can you repair this clock?",
-      "s": "Théo"
-     },
-     {
-      "x": "Oui, mais pas seul. Je ne sais pas faire le petit ressort.",
-      "en": "Yes, but not alone. I do not know how to make the little spring.",
-      "s": "Lucien"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "poser des questions",
-     "en": "to ask questions"
-    },
-    {
-     "x": "un journal",
-     "en": "a newspaper"
-    }
-   ],
-   "questions": [
-    {
-     "q": "How long has Lucien lived in the house?",
-     "options": [
-      "Four years",
-      "Fourteen years",
-      "Forty years",
-      "Seventy years"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What is the problem with the clock?",
-     "options": [
-      "He has no tools",
-      "He does not know how to make the spring, and needs help",
-      "He is too tired",
-      "There is no key"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Quel âge a Lucien ? Réponds en français.",
-     "accept": [
-      "Il a soixante-quatorze ans",
-      "Soixante-quatorze ans",
-      "74 ans",
-      "Il a 74 ans"
-     ]
-    }
-   ]
-  },
-  {
    "id": "a1-11-t2",
    "title": "Théo: how we met",
    "band": "A1",
@@ -1720,6 +1746,141 @@
    ]
   }
  ],
+ "hear": [
+  {
+   "id": "a1-11-h1",
+   "title": "Questions for an old neighbour",
+   "band": "A1",
+   "kind": "interview",
+   "speakersNote": "A young interviewer asks an older man, politely, about his life and his work.",
+   "paras": [
+    [
+     {
+      "x": "Théo écrit pour le journal du lycée. Il pose des questions à Monsieur Morel.",
+      "en": "Théo writes for the school paper. He asks Monsieur Morel some questions."
+     }
+    ],
+    [
+     {
+      "x": "Monsieur Morel, quel âge avez-vous ?",
+      "en": "Monsieur Morel, how old are you?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'ai soixante-quatorze ans.",
+      "en": "I am seventy-four.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Où habitez-vous ?",
+      "en": "Where do you live?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'habite au premier étage, ici, rue du Cadran.",
+      "en": "I live on the first floor, here, rue du Cadran.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Depuis combien de temps habitez-vous dans cette maison ?",
+      "en": "How long have you lived in this house?",
+      "s": "Théo"
+     },
+     {
+      "x": "J'habite ici depuis quarante ans.",
+      "en": "I have lived here for forty years.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Aimez-vous votre métier ?",
+      "en": "Do you like your trade?",
+      "s": "Théo"
+     },
+     {
+      "x": "Oui, je l'aime beaucoup.",
+      "en": "Yes, I like it very much.",
+      "s": "Lucien"
+     },
+     {
+      "x": "Pouvez-vous réparer cette horloge ?",
+      "en": "Can you repair this clock?",
+      "s": "Théo"
+     },
+     {
+      "x": "Oui, mais pas seul. Je ne sais pas faire le petit ressort.",
+      "en": "Yes, but not alone. I do not know how to make the little spring.",
+      "s": "Lucien"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "poser des questions",
+     "en": "to ask questions"
+    },
+    {
+     "x": "un journal",
+     "en": "a newspaper"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How old is he?",
+     "options": [
+      "Sixty-four",
+      "Seventy-four",
+      "Fifty-four"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "On which floor does he live?",
+     "options": [
+      "Ground floor",
+      "Second floor",
+      "First floor"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long has he lived in the house?",
+     "options": [
+      "Forty years",
+      "Four years",
+      "Fourteen years"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "About how old was he when he moved in?",
+     "options": [
+      "About forty-four",
+      "About thirty-four",
+      "About twenty-four"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does he feel about his trade?",
+     "options": [
+      "He likes it a lot",
+      "He does not like it",
+      "He is not sure"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will probably happen with the clock?",
+     "options": [
+      "He works alone",
+      "He will throw it away",
+      "He wants some help"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
  "dictation": [
   {
    "id": "a1-11-d1",
@@ -1743,7 +1904,10 @@
     },
     {
      "x": "Ils ne se sont pas parlé pendant une heure.",
-     "en": "They did not speak to each other for an hour."
+     "en": "They did not speak to each other for an hour.",
+     "alts": [
+      "Elles ne se sont pas parlé."
+     ]
     },
     {
      "x": "Pouvez-vous répéter, madame ?",
@@ -1755,7 +1919,12 @@
     },
     {
      "x": "Y a-t-il une poste près du pont ?",
-     "en": "Is there a post office near the bridge?"
+     "en": "Is there a post office near the bridge?",
+     "alts": [
+      "Est-ce qu'il y a une poste près du pont ?",
+      "Il y a une poste près du pont ?",
+      "Y a-t-il un bureau de poste près du pont ?"
+     ]
     },
     {
      "x": "Avez-vous une chambre pour deux nuits ?",
@@ -1952,6 +2121,117 @@
        "any": [
         "m'appelle"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-11-k1",
+   "title": "How long, and polite questions",
+   "brief": "Say how long things have lasted and ask strangers politely. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Depuis combien de temps habitez-vous dans cette maison ?",
+     "en": "How long have you lived in this house?",
+     "hints": [
+      "J'habite ici depuis ...",
+      "Depuis ..."
+     ],
+     "model": [
+      {
+       "x": "J'habite ici depuis six mois.",
+       "en": "I have lived here for six months."
+      }
+     ]
+    },
+    {
+     "x": "Quel âge avez-vous ?",
+     "en": "How old are you? (polite)",
+     "hints": [
+      "J'ai ... ans",
+      "Moi, j'ai ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai vingt-cinq ans.",
+       "en": "I am twenty-five."
+      }
+     ],
+     "model2": [
+      {
+       "x": "J'ai vingt ans.",
+       "en": "I am twenty."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Politely ask a man to help you.",
+     "hints": [
+      "Pouvez-vous ...",
+      "... monsieur ?"
+     ],
+     "model": [
+      {
+       "x": "Pouvez-vous m'aider, monsieur ?",
+       "en": "Can you help me, sir?"
+      }
+     ]
+    },
+    {
+     "x": "Avec qui habitez-vous ?",
+     "en": "Who do you live with? (polite)",
+     "hints": [
+      "J'habite avec ...",
+      "J'habite seul(e) ..."
+     ],
+     "model": [
+      {
+       "x": "J'habite avec ma sœur.",
+       "en": "I live with my sister."
+      }
+     ],
+     "model2": [
+      {
+       "x": "J'habite seul.",
+       "en": "I live alone. (a man speaking)"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask whether there is a post office near the station.",
+     "hints": [
+      "Y a-t-il ...",
+      "... près de ..."
+     ],
+     "model": [
+      {
+       "x": "Y a-t-il une poste près de la gare ?",
+       "en": "Is there a post office near the station?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you got up early.",
+     "hints": [
+      "Je me suis ...",
+      "Je me suis levé(e) ..."
+     ],
+     "model": [
+      {
+       "x": "Je me suis levée tôt.",
+       "en": "I got up early. (a woman speaking)"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je me suis levé tôt.",
+       "en": "I got up early. (a man speaking)"
       }
      ]
     }
@@ -2228,13 +2508,38 @@
    "en": "They did not speak to each other.",
    "x": "Ils ne se sont pas parlé.",
    "kind": "order",
-   "lesson": "a1-11-l2"
+   "lesson": "a1-11-l2",
+   "alts": [
+    "Elles ne se sont pas parlé."
+   ],
+   "chips": [
+    "ils",
+    "ne",
+    "se",
+    "sont",
+    "pas",
+    "parlé"
+   ]
   },
   {
    "en": "Is there a post office near the bridge?",
    "x": "Y a-t-il une poste près du pont ?",
    "kind": "order",
-   "lesson": "a1-11-l3"
+   "lesson": "a1-11-l3",
+   "alts": [
+    "Est-ce qu'il y a une poste près du pont ?",
+    "Il y a une poste près du pont ?",
+    "Y a-t-il un bureau de poste près du pont ?"
+   ],
+   "chips": [
+    "y",
+    "a-t-il",
+    "une",
+    "poste",
+    "près",
+    "du",
+    "pont"
+   ]
   }
  ]
 }

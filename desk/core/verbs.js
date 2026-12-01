@@ -11,6 +11,9 @@
   function vosOn() { return !!(D.setting && D.setting('vosotros')); }
   function dot(a) { return a; }
 
+  /* he dicho, estoy comiendo, se me olvidó: when the whole is no form of a verb, the last word is looked up */
+  function find(C, q) { var h = C.find(q) || [], ws = q.split(/\s+/); if (h.length || ws.length < 2 || /^to /i.test(q)) return h; return (C.find(ws[ws.length - 1]) || []).filter(function (r) { return r.form || r.inf === ws[ws.length - 1]; }); }
+  function tr(x) { return D.lang.code === 'ar' && window.AR && window.AR.translit ? window.AR.translit(x) : ''; }
   /* ---- search and list ---- */
   function home(host, C) {
     host.appendChild(D.el('h1', null, 'Verbs'));
@@ -32,7 +35,7 @@
     function draw() {
       D.clear(out); var q = inp.value.trim();
       if (q) {
-        var hits = C.find(q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'No verb found for "' + q + '". Try the infinitive, or the English meaning.')); return; }
+        var hits = find(C, q); if (!hits.length) { out.appendChild(D.el('p', 'muted', 'No verb found for "' + q + '". Try the infinitive, or the English meaning.')); return; }
         out.appendChild(list(hits, true)); return;
       }
       var l = C.list(); out.appendChild(D.el('h2', null, 'Common verbs'));
@@ -40,7 +43,7 @@
       if (!all && l.length > 60) out.appendChild(D.btn('Show all ' + l.length + ' verbs', 'btn', function () { all = true; draw(); }));
     }
     inp.addEventListener('input', draw);
-    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var h = inp.value.trim() && C.find(inp.value.trim())[0]; if (h) D.go('#/verbs/' + encodeURIComponent(h.inf)); } });
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var h = inp.value.trim() && find(C, inp.value.trim())[0]; if (h) D.go('#/verbs/' + encodeURIComponent(h.inf)); } });
     draw();
   }
 
@@ -63,7 +66,7 @@
         D.clear(c.td);
         if (mode === 'fill') { var i = D.input ? D.input({ label: c.r[0] }) : D.el('input', 'field'); i.classList.add('cell'); c.input = i; c.fb = D.el('span', 'fb small'); c.td.appendChild(i); c.td.appendChild(c.fb); }
         else {
-          c.input = null; var sp = D.el('span'); if (c.r[2]) sp.innerHTML = c.r[2]; else sp.textContent = c.r[1]; c.td.appendChild(sp);
+          c.input = null; var sp = D.el('span'); if (c.r[2]) sp.innerHTML = c.r[2]; else sp.textContent = c.r[1]; c.td.appendChild(sp); var lt = tr(c.r[1]); if (lt) { var ls = D.el('span', 'tr', ' ' + lt); ls.lang = 'ar-Latn'; ls.dir = 'ltr'; c.td.appendChild(ls); }
           var s = D.sayBtn && D.sayBtn(c.r[1]); if (s) { c.td.appendChild(document.createTextNode(' ')); c.td.appendChild(s); }
         }
       });
@@ -96,7 +99,7 @@
     var C = D.lang && D.lang.conj, inf = args && args.id, at = location.hash; host.classList.add('wide');
     if (!C) { host.appendChild(D.el('h1', null, 'Verbs')); host.appendChild(D.el('p', 'muted', 'The verb tables are not ready for this language yet.')); return; }
     host.appendChild(D.el('p', 'muted', 'Opening the verbs'));
-    ready().then(function () {
+    Promise.all([ready(), D.gram ? D.gram.load() : null]).then(function () {
       if (location.hash !== at) return; D.clear(host);
       if (inf) one(host, C, inf); else home(host, C);
     });

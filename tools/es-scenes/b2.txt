@@ -1,0 +1,1197 @@
+# sc-u42-a
+@ t1
+need greet her | buen* / hola / saludos / qué tal
+need ask to be put through to the doctor | comunic* / pas* / transfer* / conect* / habl* / pon* / contactar / contacto / localizar / comunicarme
+usted
+y Buenos días. Quisiera hablar con el doctor Arciniegas, por favor.
+y Hola, buenas. ¿Sería tan amable de pasarme con el doctor Arciniegas?
+y Buenos días, ¿me puede transferir con el doctor Arciniegas?
+y Buenas tardes. Llamo para hablar con el notario, el doctor Arciniegas. ¿Está disponible?
+y Buen día. Necesito comunicarme con el doctor Arciniegas, si es posible.
+n Buenos días, señorita.
+n Buenos días. Quiero pedir una cita para la próxima semana.
+@ t2
+need say yes | sí / claro / por favor / dígale / por supuesto / con gusto / quiero / desde luego / cómo no / dele / déle / pídale / avísele / de una / listo
+need ask him to call you back | llam* / devuelv* / comunic* / contact* / telefone*
+need say as soon as possible | lo antes posible / pronto / cuanto antes / lo más (pronto|rápido) / urgente / apenas pueda / en cuanto pueda / tan pronto / de inmediato / inmediat* / rápido / hoy / mañana
+usted
+y Sí, por favor. Pídale al doctor que me devuelva la llamada cuanto antes.
+y Sí, claro. Que me llame pronto, por favor.
+y Por supuesto. Necesito que el doctor me llame lo más pronto posible, es urgente.
+y Sí, dígale que por favor me llame en cuanto pueda.
+y Sí, ¿le puede decir que me llame de inmediato?
+n No, gracias, llamo más tarde.
+n Sí, muchas gracias, señorita.
+@ t3
+usted
+need say yes it is about that matter | sí / claro / así es / correcto / exacto / efectivamente / eso mismo / por eso / lo (de|del|de la) / (es|trata|llamo|llamaba|tiene|ver) .. (contrato|eso|asunto|casa|ello|rosa)
+need say Rosa was your grandmother | abuel* / mamá de mi (mamá|papá) / madre de mi (mamá|papá)
+y Sí, exacto. Doña Rosa fue mi abuela, por eso llamo.
+y Así es, llamo por ese asunto. Rosa era mi abuelita.
+y Efectivamente, se trata de lo de la casa. Mi abuela se llamaba Rosa.
+y Correcto, es por eso. Rosa, la dueña, era mi abuela materna.
+y Sí. Es por lo del contrato y le cuento que Rosa fue mi abuela.
+n Sí, es por lo del contrato.
+n Sí, es por lo del contrato. Doña Rosa era mi mamá.
+@ t4
+need thank her | agradec* / agradezc* / agradezco
+usted
+y Le agradezco su ayuda, señorita.
+y Muchas gracias, se lo agradezco de todo corazón.
+y Le agradezco muchísimo que me ayude con esto.
+y Se lo agradezco mucho, es usted muy amable.
+y Quedo muy agradecido por su amabilidad.
+n Muchas gracias, señorita.
+n Te lo agradezco mucho, Marta.
+@ t5
+need say goodbye | adiós / chao / chau / hasta* / nos vemos / cuídese / buen* (día|días|tarde|tardes) / que (le )?(vaya|esté|tenga|pase) / un saludo / gracias
+need pass your greetings to the doctor | salud* / recuerdos / dele .. saludo* / déle .. saludo* / dígale .. saludo* / mándele / transmít* / present* / un abrazo
+usted
+y Muchas gracias, hasta luego. Salude al doctor de mi parte, por favor.
+y Que tenga un buen día. Déle mis saludos al doctor.
+y Chao, y por favor transmítale mis saludos al doctor Arciniegas.
+y Hasta pronto, señorita. Mándele un saludo al doctor.
+y Adiós. Si puede, salúdelo de mi parte.
+n Adiós, señorita, que le vaya bien.
+n Adiós, dile al doctor que te mando saludos.
+# sc-u42-b
+@ t1
+intent Greet him and softly ask whether the lab report has arrived yet.
+need greet him | buen* / hola / saludos / qué tal
+need ask softly whether the report has arrived | quería / quisiera / querría / me gustaría / podría / pued* / será que / sería / disculp* / perdon* / favor / agradecería / pregunt* / saber / tendría / permit* / posible
+need mention the lab report | informe / reporte / resultad* / laboratorio / documento / examen
+y Buenos días. Disculpe, ¿ya recibieron el informe del laboratorio?
+y Buenas tardes, señor. Quisiera saber si ya llegó el reporte del laboratorio.
+y Hola, buenas. Me gustaría preguntarle si ya tiene el informe del laboratorio.
+y Buenas. ¿Sería tan amable de decirme si ya llegaron los resultados del laboratorio?
+y Buenas tardes. Por favor, ¿podría decirme si el informe ya está aquí?
+n Buenas tardes. Quisiera ver al juez.
+n Quería preguntarle si ya llegó el informe del laboratorio.
+@ t2
+intent Ask whether it would be possible to read it today, here at the counter.
+need ask to read it | leer* / lea / leo / ver / verlo / vea / veo / vería / mir* / consult* / revis* / vistazo / ojead*
+need say today | hoy / ahorita / ahora / esta tarde / ya
+need say here at the counter | aquí / acá / mostrador / ventanilla / sin llevár* / en el lugar / en la oficina / ahí / en persona / en el juzgado
+drop Claro. ¿Sería posible verlo hoy, sin llevármelo?
++ Claro. ¿Podría verlo hoy aquí mismo, sin llevármelo?
+y Entiendo. ¿Podría leerlo hoy aquí en el mostrador?
+y Claro. ¿Me permite verlo un momento hoy, aquí mismo, sin llevármelo?
+y ¿Sería posible consultarlo ahora mismo en la ventanilla?
+y Qué pena, pero necesito el informe hoy. ¿Puedo leerlo aquí, sin sacarlo del mostrador?
+y ¿Es posible que lo lea hoy acá, frente a usted?
+n Entiendo. ¿Puedo llevarme el informe a casa hoy?
+n Entiendo. ¿Podría leerlo aquí en el mostrador?
+@ t3
+intent Say politely that you can't wait an hour, you don't have time today, and give a reason.
+need say you have no time | no .. (tiempo|pued*|podr*|alcanz*|espera*|posible|dispong*) / imposible / me falta tiempo
+need give a reason | tengo que / tengo (un|una|unos|unas) / tengo mucho (trabajo|afán|que|por) / debo / necesito / toca / me toca / porque / es que / trabaj* / café / cita / reunión / cliente* / negocio / compromiso / ocupad* / afán / prisa / atender / abrir / cerrar / colegio / médico / banco / pedidos / hijo* / turno
+drop Qué pena, pero hoy no me da tiempo de esperar una hora.
++ Qué pena, pero hoy no me da tiempo de esperar una hora. Tengo una cita en el banco.
+y Desafortunadamente no puedo esperar tanto. Tengo una reunión a las tres.
+y Lo lamento, pero hoy no tengo tiempo. Mi hijo sale del colegio a las cuatro.
+y Disculpe, es que hoy no me queda tiempo para esperar, tengo muchos pedidos en el café.
+y Me temo que me es imposible esperar una hora, necesito volver al trabajo.
+y No, gracias, no podría. Tengo un compromiso hoy.
+n Sí, claro, puedo esperar una hora.
+n Lo siento, hoy no tengo tiempo.
+@ t4
+need say that is very kind of him | amab* / gentil / generos* / atent* / gracias / agradec*
+need say Thursday works for you | jueves
+y Es usted muy gentil. El jueves a las 8 de la mañana está perfecto.
+y Se lo agradezco, es muy atento. El jueves me sirve muy bien.
+y Muchas gracias, qué amable. Ahí estaré el jueves a las ocho en punto.
+y Muy generoso de su parte. Perfecto, nos vemos el jueves.
+y Qué amabilidad la suya. Acepto la cita del jueves.
+n Gracias, pero prefiero el viernes a las ocho.
+n Muy amable, señor. Hasta luego.
+@ t5
+need say there is no need to remind you | no hace falta / no es necesario / no hay necesidad / no tiene que / no se preocupe / descuide / tranquilo / no (me )?(lo )?(recuerde|repita) / ya (lo )?sé / entendido / lo sé / no se moleste / no insista / no es preciso / no necesito que
+need say you will leave it at the café | dej* / queda* / guard* / no lo (traigo|llevo|traeré|llevaré)
+need say see you Thursday | jueves
+y Entendido, señor, no es necesario que me lo recuerde. Lo dejaré en el café. Hasta el jueves.
+y Tranquilo, ya lo sé. El celular se queda en el café. Nos vemos el jueves.
+y Descuide, no lo llevo. Lo guardo en el café y lo veo el jueves.
+y No se preocupe por eso, no voy a llevarlo. Lo dejo en mi café. Hasta el jueves.
+y No tiene que recordármelo, señor. El celular se queda en el café, nos vemos el jueves.
+n No hace falta que me lo diga. Hasta el jueves.
+n Gracias por recordármelo, lo dejaré en el café. Hasta el jueves.
+# sc-u42-f
+@ t1
+need apologise | perdon* / disculp* / lo siento / lamento / qué pena / lo lamento / mil disculpas
+need address her as doña Gladys | gladys
+need say you are always in a hurry | prisa / apur* / afán / afanad* / corr* / rápid* / ocupad* / tiempo
+usted
+drop Doña Gladys, tiene razón. Es que siempre ando con prisa.
++ Doña Gladys, tiene razón y perdone. Es que siempre ando con prisa.
+y Perdóneme, doña Gladys. Es que siempre ando afanado.
+y Lo siento mucho, doña Gladys, siempre estoy corriendo de un lado a otro.
+y Le pido perdón, doña Gladys. Es que siempre ando con afán.
+y Qué pena con usted, doña Gladys, es que vivo con prisa.
+y Disculpe, doña Gladys. Siempre llevo mucho apuro por el café.
+n Perdone, siempre voy con prisa.
+n Buenos días, doña Gladys, sí, soy el del café.
+@ t2
+need ask for a delivery | domicilio* / mand* / envi* / enví* / entreg* / llev* / traer* / traig* / pedido* / pedir
+need say tonight | esta noche / hoy / noche / más tarde / esta tarde / ahorita / ya
+need ask politely | podr* / pued* / será que / serí* / favor / amabilidad / quisiera / quería / me gustaría / agradecer* / posible / tendría / tendr* / molest* / permit*
+usted
+y Doña Gladys, ¿me podría enviar un pedido al café esta noche?
+y Quisiera pedirle un domicilio para el café, para esta noche.
+y ¿Tendría la amabilidad de llevar unas cosas al café hoy en la noche?
+y Disculpe, ¿es posible que me manden el pedido al café hoy?
+y ¿Le sería posible hacer una entrega en el café esta noche, por favor?
+n Doña Gladys, ¿me puede mandar un domicilio mañana en la mañana?
+n ¿Usted tiene pan fresco?
+@ t3
+usted
+need give the steps with the we form | *mos
+need name La Candelaria | candelaria
+need mention the corner café | café / esquina / cafetería
+y Caminamos por esta calle hasta la esquina, ahí está el café, en La Candelaria.
+y Seguimos derecho por la calle y giramos en la esquina. El café queda en La Candelaria.
+y Primero subimos la calle, luego pasamos la panadería y llegamos al café de la esquina en La Candelaria.
+y Vamos por esta calle hacia arriba hasta el café de la esquina. Es en La Candelaria.
+y Subamos por la calle hasta la esquina; el café está en La Candelaria.
+n Subimos por la calle hasta el café de la esquina.
+n El café queda en La Candelaria, en la esquina.
+@ t4
+usted
+need say your grandmother | abuel*
+need say she always told you | dec* / dij* / ped* / insist* / aconsej* / recomend* / repet* / mand* / quer* / quis*
+need say to go and say hello | salud* / visit* / pas* / veni* / vinier* / vini* / ir / fuera / vaya / ver / vea / verla / conoc* / presentar*
+y Mi abuela siempre me decía que pasara a visitarla.
+y Sí, mi abuelita me dijo muchas veces que fuera a saludarla.
+y Mi abuela Rosa siempre me aconsejaba ir a verla y saludarla cuando pasara por la calle.
+y Es verdad. Mi abuela me repetía que viniera a decirle hola.
+y Mi abuela me decía todo el tiempo que la visitara.
+n Mi abuela siempre compraba el pan aquí.
+n Mi abuela murió hace dos años.
+@ t5
+need thank her | gracias / agradec* / agradezco / dios le pague
+need say you hope to see her again soon | pronto / ojalá / espero / nos vemos / hasta luego / hasta la vista / verla / vernos / volver / volv* / regres* / vengo / vendré / visitar* / próxima
+usted
+y Mil gracias por todo, doña Gladys. Espero verla muy pronto.
+y Se lo agradezco mucho. Ojalá nos veamos de nuevo pronto.
+y Muchas gracias por su ayuda. Voy a volver la próxima semana, hasta pronto.
+y Gracias, doña Gladys, que Dios le pague. Hasta la próxima.
+y Le agradezco su amabilidad, y espero que volvamos a vernos pronto.
+n Muchas gracias, doña Gladys.
+n Hasta pronto, doña Gladys.
+# sc-u43-a
+@ t1
+need say it seemed wrong | mal / error / injust* / trist* / lamentable / lástima / pena / equivocad* / extraño / raro / absurdo / no (me )?parece bien / no estuvo bien / no debió / debió / debería / me duele / lamento / siento
+need say Rosa never sent it | nunca / jamás / no .. (mand*|envi*|enví*|post*|correo|despach*|echó|echar) / sin (enviar*|mandar*) / mand* / envi* / enví* / correo / despach*
+usted
+y Me parece un error que Rosa nunca la haya enviado.
+y Hernando, me pareció una lástima que ella no la mandara jamás.
+y Sinceramente, no me parece bien que Rosa guardara la carta sin enviarla.
+y Qué tristeza, Hernando. Rosa debió haberla mandado.
+y Para mí estuvo mal que nunca la echara al correo.
+n Me pareció mal.
+n Hernando, ¿quiere un tinto?
+@ t2
+need say you would have sent it | mand* / envi* / enví* / echar* / echa* / despach* / correo / entreg* / manda*
+need say the same day | ese mismo día / el mismo día / ese día / hoy mismo / enseguida / en seguida / de inmediato / inmediat* / al instante / sin esperar / de una / ya mismo / cuanto antes / lo antes posible / sin pensarlo / sin dudar* / sin dudarlo / el día que / apenas
+usted
+y Sí, yo la mandaría ese mismo día, sin dudarlo.
+y Claro que sí. En su lugar la habría enviado enseguida.
+y Sí. La habría echado al correo apenas la escribiera, el mismo día.
+y La hubiera mandado de inmediato. Una carta así no se guarda.
+y Por supuesto, la despacharía hoy mismo.
+n Sí, la habría mandado.
+n No, yo habría esperado un poco más.
+@ t3
+need say you are sorry | siento / lamento / pena / lástima / trist* / me duele / dolor / qué mal / perdón / disculp*
+need say they never spoke again | habl* / volv* / vuelt* / contact* / comunic* / reconcili* / vieron / vieran / vean / ver / dirigi* / perdon*
+usted
+y Lamento mucho que Rosa y Joaquín nunca se reconciliaran.
+y Qué pena, don Hernando, que no volvieran a hablarse.
+y Me da mucha tristeza que ellos jamás hablaran de nuevo.
+y Lo siento de verdad. Es una lástima que dejaran de hablarse para siempre.
+y Siento muchísimo que nunca se hubieran vuelto a ver.
+n Siento mucho lo de su carta.
+n Qué bueno que volvieron a hablar.
+@ t4
+need say you would have insisted | insist*
+need say you would have taken her to the post office | llev* / acompañ* / correo* / ir / iría / íbamos / fuimos / juntos
+drop Creo que sí. Yo habría insistido un poco más.
+drop Sí, Hernando. Yo habría insistido, con mucho cariño.
++ Sí, yo habría insistido y la habría acompañado al correo, Hernando.
++ Sí. Habría insistido hasta convencerla y la habría llevado a la oficina de correos.
+usted
+y Sí, insistiría, y la llevaría yo mismo hasta el correo.
+y Yo habría insistido con cariño y la habría acompañado a la oficina de correos.
+y Por supuesto, insistiría hasta que aceptara, y la llevaría en mi carro al correo.
+y Sí, Hernando. Habría insistido y la hubiera llevado a la oficina de correos.
+y Claro que sí; habría insistido, y juntos habríamos ido al correo.
+n Sí, yo habría insistido, Hernando.
+n Sí, la habría llevado al correo, Hernando.
+@ t5
+need say you will bring him a black coffee | tinto / café / traig* / llev* / prepar* / sirv*
+need say the house is paying | invit* / casa / cuenta / gratis / cortesía / regalo / cobr* / pag* / obsequio / va por / gentileza / de mi parte
+usted
+y Por supuesto, don Hernando. Enseguida le llevo un tinto, y no le cobro nada.
+y Con mucho gusto, le traigo el tinto. Es cortesía de la casa.
+y Cómo no. Ya le preparo el café; hoy paga la casa.
+y Claro que sí, se lo sirvo ahora mismo. Esta vez es un regalo del café.
+y Encantado, Hernando. Le traigo el tinto, invito yo.
+n Con gusto, ya le traigo el tinto.
+n Hoy invita la casa, don Hernando.
+# sc-u43-c
+@ t1
+need say it is almost always cold in the morning | mañana / madrug* / temprano / casi siempre / siempre / generalmente / normalmente / suele* / casi todos los días / a menudo / usualmente / mayormente / por lo general
+need say today is colder than usual | (hoy|ahorita|ahora|esta mañana|esta madrugada) .. (más|mucho|bastante|muy|peor|demasiado|inusual|anormal|extra|diferente|distinto|helad*|fuerte) / (más|mucho|bastante|muy|peor|demasiado|inusual|anormal|extra|diferente|distinto|helad*|fuerte) .. (hoy|ahorita|ahora|esta mañana|esta madrugada)
+tu
+y Sí, en las mañanas casi siempre. Pero hoy está más helado que de costumbre.
+y Por lo general hace frío temprano, pero hoy estás de mala suerte, es peor que lo normal.
+y Sí, las madrugadas son frías, aunque hoy hace muchísimo más frío de lo habitual.
+y Normalmente solo por la mañana. Hoy sí está fuerte, hermano.
+y En las mañanas sí hace frío casi todos los días, pero hoy está bastante más frío.
+n Sí, siempre hace frío.
+n Hoy hace mucho calor, hermano.
+@ t2
+need say you are sorry | siento / lamento / pena / lástima / perdón / perdona / disculpa / me duele / qué mal
+need say nobody warned him | avis* / advert* / advirt* / dij* / dec* / dicho / inform* / cont* / alert* / previn* / nadie
+tu
+y Lamento que nadie te haya avisado, primo.
+y Qué pena, de verdad. Nadie te advirtió lo del frío.
+y Uy, perdón, debimos decirte algo. Siento mucho que nadie te contara.
+y Me duele que nadie te hubiera advertido, hermano.
+y Qué lástima que no te avisaran de esto.
+n Qué pena. ¿Quieres un abrigo?
+n Nadie te avisó, es cierto.
+@ t3
+need hedge your guess | probablemente / seguramente / tal vez / quizás / quizá / a lo mejor / supongo / creo / me imagino / imagino / capaz / puede que / pudo / debió / debe / de pronto / pienso / diría / apuesto / será / habrá / seguro / posiblemente / posible / al parecer / parece / tendrá
+need say the rain | lluvi* / llov* / lluev* / temporal / derrumb* / deslizamiento* / aguacero / tormenta / inundac* / agua / mal tiempo
+need say the road closed | vía / carretera / camino / ruta / cerr* / cierre / cerrada / bloque* / derrumb* / obstru* / paso
+drop Seguramente fue por el temporal.
++ Seguramente la lluvia cerró la carretera.
+tu
+y Creo que la carretera se cerró por el aguacero.
+y A lo mejor hubo un derrumbe por la lluvia y bloquearon la vía.
+y Me imagino que por las lluvias tuvieron que cerrar el camino.
+y Seguro que cerraron la ruta porque llovió mucho, supongo.
+y Quizás la tormenta dejó la vía cerrada.
+n Probablemente el bus salió tarde.
+n Cerraron la vía por la lluvia.
+@ t4
+need say you would have thought the same | lo mismo / igual / igualmente / yo también / también / habría / hubiera / pensaría / cualquiera / lo creía / pensé / pensaba
+need offer a hot chocolate | chocolat* / choco / cacao
+tu
+y Yo habría pensado igual, primo. Ahora mismo te hago un chocolate caliente.
+y Es normal, yo también lo creía. ¿Te sirvo un chocolate bien caliente?
+y Cualquiera habría pensado lo mismo. Voy a prepararte un chocolatico.
+y Yo hubiera creído lo mismo. ¿Quieres que te haga un chocolate?
+y No eres el único, a mí me pasó igual la primera vez. Te voy a dar un buen chocolate caliente.
+n Qué tonto, sí. Tienes frío.
+n Yo habría pensado lo mismo.
+@ t5
+need say it comes with cheese | queso
+need say he will like it | gust* / encant* / fascin* / delici* / ric* / sabros* / verás / ver qué / vas a ver / ya ve / créeme / confía / prob* / pruébalo / buen* / recomend*
+tu
+y Claro que sí, lo sirven con queso. Te va a fascinar, créeme.
+y Sí, el queso se derrite adentro. Vas a ver que está delicioso.
+y Sí, de verdad, con un trozo de queso. Seguro te va a encantar.
+y Así es, es costumbre bogotana: chocolate con queso. Ya vas a ver qué rico.
+y Sí, con queso fresco. Te lo recomiendo, está buenísimo.
+n Sí, con queso.
+n Sí, te va a gustar mucho.
+# sc-u44-d
+@ t1
+intent Say that his speaking first seems like a very good idea to you.
+need say it seems a very good idea | (me )?parece .. (bien|buena|excelente|perfecto|genial|mejor|ideal|estupend*|acertad*|magnífic*|sensat*|buenísim*|lo mejor) / de acuerdo / buena idea / gran idea / excelente / perfecto / genial / ideal / buenísim* / estupend* / apoy* / lo mejor / correcto / acertad* / sensat* / claro que sí
+usted
+y Me parece excelente que usted hable primero, don Hernando.
+y Creo que es una gran idea. Usted tiene más autoridad que yo para empezar.
+y Estoy totalmente de acuerdo, usted debería ser el primero en intervenir.
+y Pienso que sería lo mejor que abra usted la audiencia.
+y Qué buena idea, don Hernando. Que comience usted.
+n Prefiero hablar yo primero, don Hernando.
+n No sé, tengo sueño, don Hernando.
+@ t2
+intent Say you see it as difficult, but not impossible.
+need say it is difficult | difíci* / complicad* / duro / dura / cuesta arriba / complejo / costoso / no (va a ser|será|es|sería|está) fácil / arduo / pelea / reto
+need say it is not impossible | imposible / posible / se puede / podemos / hay .. (esperanza|posibilidad*|chance*) / esperanza / chance* / vale la pena / posibilidad* / ganar / logr* / intentar* / luchar / perdido / confío / fe / rendir*
+usted
+drop Sinceramente, lo veo difícil.
++ Sinceramente, lo veo difícil, pero hay posibilidades.
+y Es complicado, don Hernando, pero creo que todavía hay esperanza.
+y No va a ser fácil, aunque no me parece imposible.
+y Lo veo bastante cuesta arriba. Aun así, tenemos una posibilidad si presentamos bien las cartas.
+y Difícil, sí, pero se puede ganar.
+y Es una pelea dura, pero no está todo perdido.
+n Lo veo difícil, don Hernando.
+n Lo veo muy fácil, ganamos seguro.
+@ t3
+intent Suggest what should be done tonight.
+need suggest something to do | habría / hay que / deber* / debemos / podr* / tendr* / tenemos / conviene* / convendría / sería / sugiero / propongo / recomiendo / lo mejor / vamos / *emos / *amos / primero
+usted
+y Deberíamos repasar el discurso una vez más.
+y Podríamos llamar a Mariana y pedirle las fotos.
+y Lo mejor sería ir a visitar a los vecinos del segundo piso.
+y Sugiero que revisemos todos los documentos antes de dormir.
+y Hay que preparar el café para la gente que viene mañana.
+n ¿Usted qué cree?
+n Estoy muy cansado, don Hernando.
+@ t4
+intent Say it would be good if you and he talked to them tonight.
+need say you should talk to them | habl* / convers* / visit* / charl* / ir / vamos / fuéramos / vayamos / verlos / verlas / reunir* / llam* / tocar / hablarles
+need say tonight | noche / hoy / ahora / ahorita / ya mismo / antes de mañana / enseguida / esta misma / de una
+usted
+y Sería bueno que usted y yo fuéramos a verlos esta noche.
+y Podríamos visitarlos hoy mismo, don Hernando.
+y Creo que convendría conversar con esos vecinos antes de mañana; vamos ahorita, si le parece.
+y Sería mejor hablar con ellos ahora, antes de que se acuesten.
+y Estaría bien que charláramos con ellos hoy, tomando un tinto.
+n Estaría bien que habláramos con ellos, don Hernando.
+n Mañana a primera hora llamo a los vecinos.
+@ t5
+need say if you had come earlier | si .. (hubiera|hubiese) / de haber
+need say you would have talked more | (habría|hubiera|hubiese|habríamos) .. (habl*|pas*|compart*|conver*|charl*|visit*|conoc*|aprovech*|escuch*|estad*|dedic*)
+need say with your grandmother | abuel* / ella / rosa
+usted
+y Si hubiera venido antes, habría pasado más tiempo con ella, con Rosa.
+y Si hubiese llegado más temprano, habría conversado muchísimo con mi abuela.
+y Yo creo que si hubiera estado aquí antes, habría hablado con Rosa todos los días.
+y Si hubiera llegado con tiempo, habría escuchado más las historias de mi abuela.
+y De haber llegado antes, habría hablado más con mi abuela.
+n Si hubiera llegado antes, habría trabajado más.
+n Habría hablado más con mi abuela.
+@ t6
+need thank him | gracias / agradec* / agradezc* / agradezco
+need say good night | buenas noches / hasta mañana / descans* / nos vemos mañana / duerm* / dulces sueños / noches / buena noche / a dormir / hasta luego / me voy a dormir
+usted
+y Mil gracias por todo, don Hernando. Que descanse.
+y Se lo agradezco de corazón. Buenas noches y hasta mañana.
+y Muchísimas gracias por su confianza. Que duerma bien.
+y Gracias, don Hernando. Hasta mañana temprano.
+y Qué amable, le agradezco mucho. Descanse, que mañana nos espera un día largo.
+n Gracias, don Hernando.
+n Buenas noches, don Hernando.
+# sc-u46-c
+@ t1
+need say you heard that too | oí / oído / escuch* / también / me contaron / me dijeron / dicen / supe / me enteré / lo sabía / rumor* / dicho / comentan / eso mismo / sí
+need say Yesid claims he sold nothing | (dice|asegura|afirma|sostiene|jura|niega|cuenta|insiste|declara|dijo|aseguró|negó|según|alega) .. (no|nada|vend*) / niega* / negó / no .. vend*
+usted
+y Sí, también he oído eso, pero Yesid afirma que no vendió su parte.
+y Algo de eso me contaron. Sin embargo, él jura que no ha vendido nada.
+y Lo escuché en la tienda, don Hernando. Yesid niega haber vendido nada.
+y Eso mismo me dijeron, pero Yesid insiste en que no ha vendido.
+y Sí, don Hernando, me enteré ayer. Aunque Yesid dice que no vendió absolutamente nada.
+n Yo también lo oí, don Hernando.
+n Yesid dice que no vendió nada.
+@ t2
+need say what you asked of Yesid: repeat it all | repet* / repit* / cont* / expl* / dijera / declar* / relat* / narr* / decir* / hablar / todo
+need mention the lawyer | abogad* / doctora / uribe / licenciada / jurista
+usted
+y Le pedí que volviera a contarlo todo frente a la doctora Uribe.
+y Le dije que tenía que decírselo todo otra vez a la abogada.
+y Necesitaba que repitiera cada detalle ante la abogada, para que quedara por escrito.
+y Le insistí en que hablara con la abogada y le explicara todo desde el principio.
+y Le propuse que le relatara todo a la doctora.
+n Le dije que estaba cansado.
+n Le dije que lo repitiera todo, don Hernando.
+@ t3
+need say you did not know | no .. (sab*|idea|enter*|oí|oído|conocía|había|tenía) / ni idea / primera vez / sorpresa / sorprend*
+need ask who is saying it | quién* / qué persona / fuente / de dónde
+question
+usted
+y No tenía ni idea. ¿Quién anda diciendo eso?
+y Ay, no sabía. ¿Quiénes lo comentan?
+y Es la primera vez que me entero, don Hernando. ¿Quién se lo dijo a usted?
+y No me había enterado. ¿Y quién lo cuenta?
+y Qué sorpresa, no sabía nada. ¿Quién le dijo eso, don Hernando?
+n Sí, lo sabía. ¿Quién lo dice?
+n No lo sabía, don Hernando.
+@ t4
+intent Agree, and explain that it's not that you don't believe him, but that you want proof.
+need agree | entiend* / comprend* / claro / tiene razón / sí / por supuesto / desde luego / de acuerdo / cómo no / correcto / exacto / ya veo / entendido / perfecto / listo / tengo claro
+need say you do not doubt him | no .. (cre*|dud*|desconf*|confí*|confio|fío|miente) / le creo / desconfianza / confío / dice la verdad
+need say you want proof | prueba* / evidencia* / document* / confirm* / verific* / comprob* / constat* / certeza / papeles / demostr* / respaldo / dato* / hechos
+usted
+y Sí, lo entiendo perfectamente. No dudo de usted; simplemente necesito pruebas.
+y Claro que sí. Yo le creo, solo que quiero confirmarlo con documentos.
+y Por supuesto, don Hernando. No es desconfianza, es que prefiero tener evidencia.
+y Entiendo. No es que desconfíe de usted, sino que necesito verificarlo.
+y Comprendo. Usted dice la verdad, pero me gustaría comprobarlo.
+n Tiene razón, don Hernando, no le creo nada.
+n Entiendo, no es que dude de usted.
+@ t5
+drop Con gusto. Le traigo el tinto, y gracias por escucharme.
++ Enseguida le traigo el tinto, y gracias por escucharme.
+need say you will bring his coffee | traig* / llev* / sirv* / prepar* / tinto / café
+need say right away | enseguida / en seguida / ya mismo / ahora mismo / ya / ahorita / de una / inmediatamente / al instante / un momento / pronto / un segundo
+need thank him | gracias / agradec* / agradezc* / agradezco
+usted
+y Ahora mismo se lo preparo. Muchas gracias por su consejo, don Hernando.
+y Un momento y le traigo su tinto. Le agradezco mucho su orientación.
+y Enseguida le sirvo el tinto, y gracias por sus palabras.
+y Ya voy por el café. Se lo agradezco, de verdad.
+y De una, don Hernando, le llevo el tinto bien caliente. Gracias por su sabiduría.
+n Gracias por su consejo, don Hernando.
+n Ahora mismo le traigo el tinto.
+# sc-u47-a
+@ t1
+intent Say that it was your grandmother Rosa who kept it alive.
+need say it was your grandmother Rosa | abuel* / rosa / ella
+tu
+y Mi abuelita Rosa la sostuvo durante cuarenta años.
+y Fue Rosa, sin duda. Ella siempre cuidó este lugar.
+y Rosa, mi abuela, la mantuvo viva con mucho trabajo y cariño.
+y Quien la mantuvo con vida fue mi abuela, que no se rindió nunca.
+y Mi abuela la sacó adelante, con el café y con el loro.
+n Fue mi tío Joaquín.
+n No sé, hay mucha gente.
+@ t2
+intent Say that it is the neighbours who are fighting for it.
+need say it is the neighbours | vecin* / barrio / comunidad / gente / los que viven / residentes / clientes
+tu
+y Los vecinos, claro. Todo el barrio se ha unido.
+y Son nuestros vecinos de toda la vida los que luchan por la esquina.
+y La gente del barrio, Mariana, y también algunos comerciantes.
+y Quienes la defienden son los vecinos y los clientes antiguos.
+y Todos los que viven por acá: los vecinos.
+n Altamira, la constructora.
+n Nadie lo hace, estoy solo.
+@ t3
+intent Say that the building work next door made the hole.
+need say the building work next door made it | obra / construcci* / constructora / máquina* / maquinaria / obreros / excavad* / demol* / trabajos / retroexcavadora / taladro / vibrac* / al lado / altamira / vecin*
+tu
+y Lo hizo la constructora de al lado cuando excavaron.
+y Eso lo causaron los trabajos de la obra vecina, con la maquinaria.
+y Las vibraciones de la construcción de al lado abrieron ese hueco.
+y Fue una retroexcavadora de Altamira, hace unas semanas.
+y Ese hueco apareció cuando empezaron a demoler el edificio de al lado.
+n El agujero estaba ahí desde antes, no sé de quién es.
+n Lo hizo Rosa, hace años.
+@ t4
+intent Say you would rather they talk about the café than about Altamira.
+need say what you prefer | prefi* / prefer* / me gustaría / ojalá / quisiera / mejor / querría / quiero / me encantaría / más bien / en vez de / en lugar de / antes que / que hablen
+need say they should talk about the café | café / rosa / esquina / barrio / lugar / historia / abuela / gente / vecinos / loro / sitio
+tu
+y Preferiría que mejor hablaran del café y de su historia.
+y Me gustaría que los oyentes se enteraran de lo que significó Rosa para la esquina, no tanto de Altamira.
+y Ojalá hablen más del barrio y menos de plata y constructoras.
+y Mejor que hablen de la gente que viene al café.
+y Yo quisiera que hablaran de los vecinos antes que de Altamira.
+n Prefiero que hablen de Altamira.
+n Prefiero no dar entrevistas.
+@ t5
+need thank her | gracias / agradec* / agradezc* / agradezco
+need say it bores you | aburr* / harto / cansa* / fastidi* / molest* / pereza / no soporto / detesto / odio / enferma / hastío / hastía
+need say everybody only talks about money | plata / dinero / billete / precio* / pesos / lucro / valor
+drop A ti, por venir. Me aburre que el tema sea siempre Altamira.
++ Gracias por la invitación. Me aburre que todos hablen solo de dinero.
+tu
+y Gracias a ti por la invitación. Me cansa que todos hablen solo de dinero.
+y Mil gracias, Mariana. Estoy harto de que nadie hable sino de la plata.
+y Gracias por la entrevista. Me fastidia que lo único que importe sea la plata.
+y Muchas gracias. A veces me aburre que la gente solo piense en billete.
+y Te lo agradezco. Me tiene un poco cansado que todo gire en torno al dinero.
+n Gracias por tu tiempo, Mariana.
+n Me aburre que todos hablen solo de plata.
+# sc-u47-c
+@ t1
+need say yes it is you | sí / con él / soy yo / yo mismo / así es / el mismo / claro / efectivamente / correcto / con quien habla / a la orden / él habla / ese soy yo
+need ask why he is calling | motivo / para qué / por qué / en qué / a qué / se le ofrece / razón / asunto / qué necesita / qué desea / qué quiere / ayudar* / servir* / llamada
+question
+usted
+y Sí, soy yo. ¿Me puede decir el motivo de su llamada?
+y Con él habla, ¿en qué le puedo servir?
+y Así es, Camilo. ¿Para qué se comunicó conmigo?
+y Sí, señor, yo mismo. ¿A qué debo su llamada?
+y Claro. Dígame, ¿qué se le ofrece?
+n Sí, soy yo.
+n No, se equivocó de número. ¿Quién es?
+@ t2
+need say you want to talk about Rosa | rosa / abuel* / doña rosa
+usted
+y Prefiero que hablemos de mi abuela Rosa y de lo que hizo por el barrio, más que del loro.
+y Lo importante para mí es contar quién fue doña Rosa.
+y Más que el loro, me interesa hablar de la abuelita que fundó este café.
+y Quisiera hablar de Rosa y de todo el barrio, el loro es solo un detalle.
+y Mi interés es que la gente conozca la historia de Rosa.
+n Lo que quiero es hablar del loro.
+n No tengo tiempo para entrevistas, Camilo.
+@ t3
+need say you had not realised or expected it | no .. (imagin*|pens*|cre*|noté|sabía|esperaba|esper*|me di cuenta|daba cuenta|percat*|supuse|suponía|había|enter*|ocurr*|tenía) / ni idea / sorpres* / nunca / jamás / increíble / impresion* / asombr* / no lo puedo creer
+usted
+y La verdad, no me había dado cuenta de que tanta gente nos escuchaba.
+y Me sorprende muchísimo, nunca esperé algo así.
+y Qué sorpresa, no tenía ni idea de que llegáramos tan lejos.
+y No lo esperaba para nada. Pensé que solo nos oían los vecinos.
+y Estoy impresionado, jamás supuse que tanta gente lo escucharía.
+n Sí, me lo esperaba, don Camilo.
+n Quiero ir el sábado, Camilo.
+@ t4
+intent Say Friday isn't possible but Saturday is.
+need say Friday is not possible | viernes .. (no|imposible|ocupad*|complic*|difícil|cruzad*|lleno|compromiso|inconvenient*) / no .. viernes
+need say Saturday works | sábado
+usted
+y Lamentablemente el viernes tengo un compromiso, pero el sábado estoy libre.
+y No puedo el viernes, Camilo, pero con gusto voy el sábado.
+y El viernes es imposible; ¿podríamos hacerlo el sábado?
+y Viernes no me queda bien, sábado sí.
+y Me temo que el viernes está complicado para mí, aunque el sábado sí puedo.
+n El viernes sí puedo, y el sábado también.
+n El viernes no puedo, don Camilo.
+@ t5
+intent Thank him and say you'll bring Simón.
+need thank him | gracias / agradec* / agradezc* / agradezco
+need say you will bring Simón | simón
+usted
+y Mil gracias, Camilo. Si no le importa, voy con Simón.
+y Se lo agradezco. Me acompañará Simón, mi ayudante.
+y Gracias por la invitación. Simón vendrá conmigo, si le parece.
+y Muchísimas gracias por esta oportunidad. Voy a traer a Simón, que es buenísimo contando historias.
+y Con mucho gusto y gracias; llevo a Simón.
+n Gracias, hasta el sábado.
+n Llevo a Simón.
+# sc-u48-f
+@ t1
+intent Welcome the group and say that, as you can see, the walls are made of adobe.
+need welcome the group | bienvenid* / buen* / hola / gracias por / gusto / encantad* / saludos / placer / recib*
+need say the walls are adobe | adobe
+usted
+y Muy buenas tardes, qué gusto recibirlos. Las paredes de este café son de adobe.
+y Bienvenidos a todos. Fíjense que los muros están hechos en adobe.
+y Hola a todos, es un placer. Esta casa se construyó con adobe, como se ve en las paredes.
+y Buenas tardes, profesora y estudiantes. Observen las paredes: son de adobe, de tierra.
+y Les doy la bienvenida. Todo el edificio está levantado con adobe.
+n Bienvenidos. Las paredes son de ladrillo.
+n Las paredes son de adobe.
+@ t2
+intent Compare it with a modern building: this one keeps the heat better.
+need compare it with a modern building | moderno* / cemento / concreto / vidrio / ladrillo / nuevo* / comparad* / comparación / a diferencia / frente a / en cambio / mientras que
+need say it keeps the heat or temperature better | calor / fresco / frío / temperatura / térmic* / aislam* / aisl* / clima / calient* / abrigad* / cálid* / tibio
+usted
+y Mientras que los edificios modernos de vidrio se calientan mucho, este se mantiene fresco.
+y Comparado con uno moderno, este aísla mejor del frío y del calor.
+y A diferencia del concreto, el adobe mantiene la temperatura durante todo el día.
+y Los edificios nuevos pierden el calor rápido; en cambio, este lo retiene mejor.
+y Frente a un edificio de cemento, aquí la temperatura es mucho más estable.
+n Este edificio tiene cien años.
+n Los edificios modernos son más altos y bonitos que este.
+@ t3
+need say the doors are blue | azul
+need say the windows are green | verde
+need say they are dark | oscur* / marino / noche / botella / musgo / profund* / intens* / petróleo / cerrado
+usted
+y Las puertas están pintadas de azul marino y las ventanas de verde botella.
+y Azul oscuro las puertas, y las ventanas son de un verde oscuro también.
+y Son de un azul muy oscuro y las ventanas, verde oscuro.
+y Las puertas son azul noche; los marcos de las ventanas, verde musgo.
+y De azul profundo y verde oscuro, respectivamente.
+n Las puertas son azul claro y las ventanas verde claro.
+n Las puertas son azul oscuro.
+@ t4
+intent Say it is about six metres long, along the whole east wall.
+need say it is about six metres | seis / 6
+need say along the east wall | muro / pared / costado / lado / este / oriente / oriental / fachada / tapia / borde
+drop Unos seis metros, a lo largo de la pared del fondo.
++ Unos seis metros, a lo largo de toda la pared este.
+usted
+y El patio mide más o menos seis metros de largo, pegado al muro oriental.
+y Tiene seis metros y recorre toda la pared este.
+y Mide aproximadamente 6 metros, siguiendo todo el lado este del edificio.
+y Unos seis metros de largo, y es todo el costado oriental.
+y Casi seis metros, a lo largo de la pared que da al este.
+n Mide unos ocho metros, a lo largo del muro este.
+n Mide seis metros.
+@ t5
+need thank her | gracias / agradec* / agradezc* / agradezco / placer / gusto
+need say the students are welcome to come back | volver / vuelv* / regres* / vengan / bienvenid* / cuando quieran / puertas abiertas / siempre / de nuevo / otra vez / visitar*
+usted
+y Gracias a usted por traerlos. Cuando quieran pueden regresar.
+y Muchas gracias a ustedes; los estudiantes siempre serán bienvenidos.
+y Con mucho gusto, profesora. Que los chicos vuelvan siempre que quieran.
+y Gracias, ha sido un honor. Aquí tienen su casa para cuando quieran venir de nuevo.
+y Se lo agradezco. Los estudiantes serán siempre bienvenidos.
+n Gracias por venir, profesora.
+n Los estudiantes pueden volver cuando quieran.
+# sc-u46-a
+@ t1
+need report what Yesid said | dijo / contó / cuenta / dice / explicó / aseguró / asegura / comentó / mencionó / afirmó / según / confesó / informó / dio a entender / dijeron
+need say Altamira offered him | ofre* / propu* / pag* / dar / dieron / dio / oferta
+need say it was much more than his share was worth | más / mucho / bastante / doble / superior / muy
+usted
+y Yesid me comentó que Altamira le propuso pagar mucho más de lo que valía su parte.
+y Según me contó, le ofrecieron casi el doble del valor real de su parte.
+y Me aseguró que le habían ofrecido bastante más de lo que vale su porción.
+y Él me dijo que Altamira le dio una oferta muy superior al precio de su parte.
+y Me explicó, doctora, que la oferta de Altamira era mucho más alta que lo que valía su parte.
+n Yesid me dijo que no quería vender.
+n Altamira le ofreció mucho más de lo que valía su parte.
+@ t2
+need report it according to Yesid | según / dijo / contó / cuenta / dice / explicó / aseguró / asegura / comentó / afirma / afirmó / me dijeron / le dijeron / le pidieron / le exigieron / le ped*
+need say they asked him to keep quiet | calla* / silencio / secreto / reserva / discreción / discreto / guard* / mantener / mantuviera / no .. (habl*|dij*|cont*|dec*) / boca cerrada / sigilo
+need say the café would close anyway | cerr* / igual / de todos modos / de todas formas / de cualquier forma / de cualquier manera / aun así / clausur*
+usted
+y Según Yesid, le exigieron que guardara silencio y le dijeron que el café cerraría de todos modos.
+y Él sostiene que le pidieron discreción y que igual iban a cerrar el café.
+y Yesid me contó que le dijeron que no hablara con nadie y que el café se iba a cerrar igual.
+y Me dijo que le pidieron mantener todo en secreto, porque de cualquier manera clausurarían el café.
+y Según él, le dijeron que callara, que el café igual cerraba.
+n Según Yesid, le pidieron guardar silencio.
+n Yesid me contó que el café iba a cerrar igual.
+@ t3
+need keep your distance, say it is according to him | según / dice / asegura / afirma / sostiene / supuestamente / cuenta / alega / dicen / dijo / presuntamente / al parecer / insiste
+need say he turned the offer down | rechaz* / no acept* / dijo que no / negó / declin* / no quiso / no vend* / dijo no / acept*
+need say you cannot confirm it | confirm* / comprob* / verific* / consta / corrobor* / no sé si / asegurar* / garantizar / certificar / constatar / demostrar / no puedo (decir|saber) / no tengo (cómo|forma|manera|prueba*) / ni idea
+usted
+y Según Yesid, rechazó la oferta, aunque yo no me atrevo a asegurarlo.
+y Él sostiene que no aceptó nada. Sin embargo, no me consta.
+y Dice que dijo que no a Altamira, pero no tengo manera de verificarlo.
+y Supuestamente declinó la oferta, doctora, pero no puedo comprobarlo.
+y Me asegura que se negó a vender. Yo no sé si es cierto ni puedo confirmarlo.
+n Según él, rechazó la oferta, doctora.
+n No puedo confirmarlo, doctora.
+@ t4
+need say you were not there | no .. (estuv*|fui|fue|asist*|estaba|particip*|presente|ahí|allí|allá|acud*|iba|encontraba|vi) / ausente
+need say you only know what they told you | solo / sólo / únicamente / nada más / simplemente / apenas / tan solo / lo único / todo lo que sé / sé lo que / me .. (dijeron|contaron|comentaron|dijo|contó|comentó) / según / oí / escuché / supe / me enteré
+usted
+y Para nada, doctora. Yo no estaba allí; lo único que sé es lo que me contó Vale, y lo que me dijo Yesid.
+y No, no asistí. Sólo conozco lo que me han dicho Vale y Yesid.
+y Se equivoca, no participé en esa reunión. Todo lo que sé me lo dijeron ellos dos.
+y No, yo no fui. Únicamente me enteré por Vale y por Yesid.
+y No estuve presente en esa reunión, señora; simplemente repito lo que me comentaron.
+n Sí, yo estuve en esa reunión.
+n No estuve allí.
+@ t5
+need say you will write it down and send it | escrib* / envi* / mand* / redact* / apunt* / pasar / pasaré / le paso / hago llegar / hacer llegar / correo / documento / por escrito
+need say tomorrow | mañana
+need thank her | gracias / agradec* / agradezc* / agradezco
+usted
+y Por supuesto, doctora. Mañana le hago llegar por escrito todo lo que me contó Yesid. Gracias por su paciencia.
+y Sí, mañana le envío el documento con todo lo que dijo. Muchas gracias.
+y Claro, lo redacto esta noche y mañana mismo se lo mando. Se lo agradezco.
+y Con mucho gusto. Mañana tendrá por correo todo lo que me contó Yesid, y gracias por la oportunidad.
+y Sí, apunto todo hoy y se lo paso mañana. Gracias, doctora.
+n Sí, se lo mando hoy mismo. Gracias.
+n Sí, mañana se lo envío.
+# sc-u46-b
+@ t1
+need say Vale said it | dijo / dice / contó / cuenta / comentó / mencionó / aseguró / asegura / afirma / según / habló / escuché / oí
+need say you met Altamira | altamira / reun* / viste / visto / vieron / encontr* / cita / habl* / estuviste / negoci* / tratos / ellos / fuiste
+tu
+y Vale me contó que tú te habías encontrado con la gente de Altamira.
+y Dice Vale que te reuniste con Altamira a escondidas.
+y Ella me comentó que habías hablado con ellos, o sea con Altamira, en secreto.
+y Según Vale, estuviste en una reunión con Altamira.
+y Vale me aseguró que te habían visto con los de Altamira.
+n Vale me dijo que estaba enojada contigo.
+n Te reuniste con Altamira.
+@ t2
+intent Ask him straight out whether he denies that he accepted their money.
+need ask whether he took their money | acept* / recib* / cobr* / tom* / dinero / plata / pag* / billete* / oferta / soborno / sobre
+question
+tu
+y ¿Es verdad que recibiste plata de ellos?
+y Entonces, ¿tomaste el dinero de Altamira o no?
+y Dime la verdad, Yesid: ¿aceptaste su oferta?
+y ¿Admites que te pagaron algo por tu parte?
+y ¿Les recibiste algún billete, sí o no?
+n ¿Y fuiste solo a escuchar?
+n Aceptaste su dinero.
+@ t3
+intent Tell him you don't remember him ever mentioning that meeting to you.
+need say you do not remember | no .. (recuerd*|acuerd*|record*) / nunca .. (dij*|cont*|coment*|mencion*|habl*) / no me .. (dij*|cont*|coment*|mencion*|habl*) / no sabía / no tenía ni idea
+need say he told you about the meeting | reun* / dij* / cont* / habl* / coment* / mencion* / avis* / dec* / dig* / sabía / idea
+tu
+y No me acuerdo de que me hayas mencionado esa reunión.
+y Nunca me dijiste nada de eso, Yesid, no lo recuerdo.
+y La verdad, no recuerdo que me comentaras que habías ido a ver a Altamira.
+y No recuerdo que me contaras lo de la reunión. Seguro te acuerdas tú, pero yo no.
+y Mmm, no me acuerdo de que me avisaras de esa cita; si me lo hubieras dicho, lo recordaría.
+n No recuerdo nada de ese día.
+n Sí, me lo dijiste, lo recuerdo.
+@ t4
+need say you did not notice | no .. (not*|vi|vist*|percib*|sospech*|parec*|di cuenta|dio cuenta|sent*|observ*|aprecié|fijé|imaginé|ve|veía|veo|vea) / nunca .. (not*|vi|sospech*)
+need say he was hiding something | escond* / ocult* / calla* / guard* / secret* / raro / misterio
+tu
+y No me di cuenta de que escondieras nada, primo.
+y Para mí no ocultabas nada, o al menos yo no lo vi.
+y Sinceramente, no sospeché que me estuvieras guardando un secreto.
+y No percibí nada raro en ti, ni que me escondieras algo.
+y No veía que tuvieras nada que ocultar.
+n No noté que estuvieras triste.
+n Sí noté que escondías algo.
+@ t5
+need agree to wait | esper* / no digo / no le digo / no hablo / no le cuento / no menciono / de acuerdo / trato hecho / claro / está bien / listo / dale / vale / bueno / ok / perfecto / sí / prometo / palabra / cuenta conmigo / tranquilo / no hablaremos
+need offer him a coffee | café / tinto / cafecito / tintico / chocolate / tomar algo / te sirvo / invito / preparo / traigo
+tu
+y Dale, espero lo que haga falta. ¿Quieres un cafecito?
+y Trato hecho, no le digo nada a Vale. Te invito un tinto.
+y Claro, primo, tranquilo. Te preparo un café bien caliente.
+y Listo, tienes mi palabra. ¿Te traigo un tintico mientras hablamos?
+y Está bien, esperaré hasta que le expliques. ¿Te sirvo un café?
+n Está bien, esperaré.
+n ¿Te sirvo un café?
+# sc-u49-a
+@ t1
+intent Open the letter by saying you are writing to them to make a complaint.
+need say you are writing to them | escrib* / comunic* / contact* / dirij* / por medio de la presente / presente carta / esta carta / carta / presentar / formular / interponer / manifestar / hacer
+need make a complaint | queja* / reclam* / denuncia* / protesta* / inconform* / descontento
+y Estimados señores: les escribo para presentar una queja sobre la demolición.
+y A quien corresponda: me comunico con ustedes para interponer un reclamo formal.
+y Respetados funcionarios: por medio de la presente quiero formular una queja.
+y Me pongo en contacto con la alcaldía para manifestar mi inconformidad con la demolición.
+y Señores de la alcaldía: escribo esta carta para hacer una denuncia formal.
+n Estimados señores: me dirijo a ustedes para pedir información.
+n Estimados señores: buenas tardes.
+@ t2
+intent Ask them politely to stop the demolition.
+need ask politely | rueg* / rog* / solicit* / pid* / ped* / agradec* / por favor / quisier* / respetuos* / permito / amabl* / favor
+drop Les ruego que revisen el permiso de la demolición.
++ Les ruego que paralicen la demolición.
+need ask them to stop it | suspend* / suspens* / deten* / paraliz* / paralic* / frenar / frenen / frene / cancel* / alto / interrump* / impid* / evit* / pare / paren / parar
+y Solicito respetuosamente que paralicen la demolición del edificio.
+y Les pido por favor que frenen la demolición hasta que se revise el caso.
+y Les agradecería mucho que suspendieran las obras de demolición de manera inmediata.
+y Me permito pedirles que detengan la demolición mientras se resuelve la situación.
+y Quisiera pedirles amablemente que cancelen la demolición.
+n Les ruego que me respondan pronto.
+n Exigimos que detengan la demolición.
+@ t3
+intent Close the argument by saying that, for all the above reasons, you ask them to answer within fifteen days.
+need ask them to answer | respond* / respuesta / conteste* / contesta* / contestación / pronunci* / se comuniquen / me informen / contacten
+need say within fifteen days | quince / 15 / quincena / dos semanas
+drop Por todo lo anterior, les ruego que suspendan la demolición en quince días.
++ Por todo lo anterior, les ruego que me contesten en quince días.
+y En consecuencia, solicito que me den una respuesta en un plazo máximo de quince días.
+y Por lo expuesto, les pido que contesten dentro de 15 días.
+y Por estas razones, esperamos que respondan en dos semanas.
+y Dadas estas razones, les ruego una respuesta antes de que pasen quince días.
+y Agradeceré que me contesten en los próximos quince días hábiles.
+n Por todo lo anterior, les ruego que me respondan pronto.
+n Por todo lo anterior, les ruego que suspendan la demolición.
+@ t4
+intent Say you ask for their help to protect the building.
+need ask for their help | ayud* / apoy* / colabor* / cooper* / respaldo / auxilio / interven* / amparo / contamos con / necesitamos / participación
+need say to protect the building | proteg* / salv* / conserv* / preserv* / cuid* / defend* / resguard* / mantener / amparar / evitar / patrimonio / perd* / destru* / demol* / edificio
+y Solicitamos su colaboración para preservar este edificio histórico.
+y Les rogamos que nos ayuden a defender el patrimonio del barrio.
+y Contamos con su apoyo para conservar la casa de Rosa.
+y Necesitamos su respaldo para que el edificio no sea destruido.
+y Les pedimos su intervención para resguardar la fachada y el café.
+n Les pedimos su ayuda.
+n Queremos proteger el edificio.
+@ t5
+intent Say yes, and that you attach the neighbours' signatures.
+need mention the signatures | firma*
+y Sí, anexo las firmas de los vecinos.
+y Claro, incluyo las firmas que recogimos en el barrio.
+y Por supuesto: acompaño la carta con las firmas de todos los vecinos y fotos del edificio.
+y Sí, le mando con la carta las firmas de la comunidad.
+y Sí, adjuntamos una lista con las firmas de la gente del barrio.
+n Sí, adjunto una foto del edificio.
+n Sí, mándala hoy.
+@ t6
+need accept warmly | con mucho gusto / sí / claro / dale / listo / por supuesto / con gusto / encantad* / de una / vamos / acepto / buena idea / cómo no / bueno / obvio / vale / perfecto / me parece / genial / tinto
+need thank her | gracias / agradec* / agradezc* / agradezco
+tu
+y Dale, Mariana, con mucho gusto. Gracias por todo.
+y ¡Por supuesto! Te lo agradezco mucho, me hace falta un tinto.
+y Qué buena idea. Muchas gracias por invitarme y por ayudarme con la carta.
+y Obvio que sí, vamos. Gracias, de verdad.
+y Listo, acepto. Mil gracias por la ayuda, amiga.
+n Gracias por la ayuda, Mariana.
+n Sí, claro, vamos por el tinto.
+# sc-u49-b
+@ t1
+intent Say the letter is about a proposal to work together.
+need say it is about a proposal to work together | propuesta / propon* / proponer / negocio / sociedad / alianza / asociación / asociar* / socio* / acuerdo / trato / colabora* / oferta / plan / proyecto / juntos / conjunt* / unir*
+tu
+y Es una oferta para asociarnos con ellos en el negocio del café.
+y Les propongo que hagamos una sociedad.
+y Básicamente es una invitación a trabajar juntos con su familia.
+y Trata de un acuerdo de colaboración entre el café y los cultivadores.
+y Es un proyecto conjunto entre Yesid y yo.
+n Es una carta de agradecimiento.
+n Es un borrador, ¿te parece que suena mal?
+@ t2
+need say they have it | ellos / familia / yesid / tienen / cuentan / cuenta / disponen / poseen / producen / cultivan / manejan / ofrecen / aportan / proveen / su (finca|fincas|café|cosecha|grano|producción) / sus (fincas|cosechas|granos|cafetales|tierras)
+need say coffee | café / cafetal* / cosecha / grano* / finca* / cultiv* / suministro / producción / proveedor / materia prima / abastec*
+need say it is a good supply | buen* / mucho* / muchísimo / calidad / excelente / suficiente / bastante / abundante / variedad / enorme / primera / confiable / constante / seguro / estable / grande / premium / orgánico / especial / gran
+tu
+y Ellos tienen fincas con café de primera calidad.
+y La familia cuenta con una cosecha enorme de grano excelente.
+y Producen muchísimo café y de muy buena calidad.
+y Tienen el suministro de café más confiable de la región.
+y Ellos aportan el café; es de buena calidad y suficiente para todo el año.
+n Ellos tienen mucho dinero.
+n Tenemos buen café.
+@ t3
+need say we count on | contamos / tenemos / ponemos / aportamos / disponemos / nosotros / nuestr* / aporta*
+need mention the café | café / local / cocina / negocio / esquina / establecimiento / casa / lugar / sitio / barra / mesa*
+need mention the good customers | client* / clientela / parroquian* / comensal* / visitante* / gente / comunidad / vecinos / público
+drop Nosotros contamos con la cocina y el local.
+drop Contamos con el apoyo de los clientes del barrio.
++ Nosotros ponemos el café y una clientela fiel.
++ Contamos con el café y su clientela fiel.
+tu
+y Nosotros ponemos el local, la cocina y una clientela muy fiel.
+y Tenemos el café, que ya es conocido, y a toda la gente del barrio que viene siempre.
+y Aportamos el negocio y a los clientes que nos quieren.
+y Disponemos de nuestro café y de clientes habituales buenísimos.
+y Contamos con la esquina, el café y unos clientes de toda la vida.
+n Contamos con el café.
+n Nosotros no ponemos nada.
+@ t4
+need say it depends on them | depend* / en sus manos / de ellos / decid* / lo que respondan / les toca / queda en / según
+need say you will wait for the answer | esper* / aguard* / respuesta / respondan / contest* / decidan / paciencia / tiempo / veremos / veamos / a ver / sabremos / pronuncien
+tu
+y Eso lo deciden ellos. Nos toca esperar su respuesta.
+y Está en sus manos. Mientras tanto aguardamos con paciencia.
+y Todo depende de lo que respondan, así que veremos.
+y Depende de ellos, Vale; ya veremos qué contestan.
+y Pues depende de la familia, y yo prefiero esperar a que se pronuncien.
+n Depende de ellos.
+n Si dicen que no, buscamos otro plan.
+@ t5
+need say it is about sharing | compart* / repart* / divid* / mitad / partes iguales / a medias / entre (los dos|todos|nosotros) / socied* / asum* / pon* / cada uno / aport* / cada parte
+need mention the costs | gasto* / costo* / coste* / inversion* / inversión / riesgo* / pérdida* / deuda* / dinero / plata / pagos / pagar / paga / invert*
+need mention the profits | ganancia* / utilidad* / beneficio* / ganamos / ganemos / ganar / lucro / rentabilidad / ingresos / ganan / ganas / gane* / dividendo* / excedente* / resultados / plata / dinero
+drop El negocio consiste en trabajar juntos y compartir.
+drop Consiste en que todos ponemos algo y todos ganamos.
++ Consiste en repartir los costos y también las ganancias.
++ Cada parte paga una mitad de los costos y recibe una mitad de las utilidades.
+tu
+y Es repartir los costos por la mitad y también lo que ganemos.
+y Los gastos los dividimos entre los dos, y las utilidades también.
+y Básicamente, compartimos las inversiones y los beneficios, a partes iguales.
+y Cada uno pone una parte del dinero y se queda con su parte de las ganancias.
+y Es una sociedad: los dos asumimos los costos y nos repartimos los ingresos.
+n Es compartir los costos.
+n Es un contrato de venta.
+@ t6
+need say this afternoon | tarde / hoy / ahorita / ahora
+need thank her | gracias / agradec* / agradezc* / agradezco
+tu
+y Sí, esta tarde se la mando. Mil gracias por tu ayuda, Vale.
+y Claro, hoy después del almuerzo la envío. Te agradezco mucho.
+y Sí, ya mismo la mando, esta tarde llega. Gracias por todo, Vale.
+y Por supuesto, antes de las cinco de la tarde la despacho. Gracias por tu paciencia.
+y Sí, hoy se la envío. Muchas gracias por ayudarme con el borrador.
+n Sí, esta tarde se la envío.
+n Gracias por tu ayuda, Vale.
+# sc-u49-c
+@ t1
+intent Say you are writing to them to request information about how a building can be protected.
+drop Buenas tardes, señora. Me dirijo a ustedes para solicitar información.
++ Buenas tardes, señora. Me dirijo a ustedes para solicitar información sobre la protección de un edificio.
+need request information | inform* / solicit* / consult* / pregunt* / saber / conocer / quisiera / quería / averiguar / requer* / necesito / pedir / pido / interesa
+need about protecting a building | proteg* / protecci* / patrimonio / conserv* / preserv* / declarat* / edificio / inmueble / café / casa / bien
+usted
+y Buenas tardes. Les escribo porque quisiera saber cómo se protege un edificio histórico.
+y Hola. Necesito consultar qué requisitos hay para declarar un inmueble como patrimonio.
+y Buenas tardes, señora. Estoy interesado en pedir información sobre la conservación de una casa antigua.
+y Los contacto para averiguar cómo preservar el café de mi abuela como bien patrimonial.
+y Buenas tardes. ¿Podrían darme información sobre la protección de edificios antiguos?
+n Buenas tardes, quiero reservar una mesa.
+n Buenas tardes, me dirijo a ustedes para solicitar información.
+@ t2
+drop Se trata de un café antiguo en La Candelaria.
++ Se trata del café antiguo de mi abuela, en La Candelaria.
+need say it is a café | café / cafetería / local / negocio / establecimiento / casa / edificio / inmueble
+need say it is in La Candelaria | candelaria
+need say it was your grandmother Rosa's | abuel* / rosa
+usted
+y Es el café de mi abuela Rosa. Queda en La Candelaria.
+y Hablo de un local en La Candelaria que fue de mi abuelita, doña Rosa.
+y Una cafetería antigua en La Candelaria que perteneció a mi abuela.
+y Se trata de la casa donde está nuestro café, en La Candelaria, y era de mi abuela Rosa.
+y Mi abuela Rosa tuvo un café en La Candelaria, y ahora es mío.
+n Es un café en La Candelaria.
+n Es un café de mi abuela Rosa.
+@ t3
+need say coffee | café / tinto* / bebidas
+need say pastries | pastel* / pan / panadería / postres / dulces / repostería / pastelería / galletas / pasabocas / empanadas / almojábanas / masas / croissant / tortas / bizcochos
+usted
+y Vendemos café y repostería fresca todos los días.
+y Es un local donde se sirven tintos, pasteles y otros postres.
+y Nos dedicamos al café y a los productos de panadería.
+y Ofrecemos café y dulces tradicionales a los vecinos.
+y Preparamos café de la región y tortas caseras para la clientela.
+n Se dedica a vender café.
+n Se dedica a vender pasteles.
+@ t4
+need say yes you are interested | sí / claro / por supuesto / desde luego / cómo no / con gusto / interesa / interesad* / me gustaría / quisiera / quiero / encantaría / participar / inscrib* / postul* / acceder / solicitar / necesito
+not say you are not interested | no me interesa / no nos interesa / no estoy interesad* / no gracias
+usted
+y Sí, me interesa mucho. ¿Qué requisitos tiene?
+y Por supuesto, quisiera participar en ese programa.
+y Claro que sí; nos gustaría arreglar la fachada con esa ayuda.
+y Sí, señora, estamos interesados en recibir ese apoyo.
+y Me encantaría postular el café, ¿cómo se hace?
+n No me interesa, gracias.
+n ¿Cuándo es el viernes?
+@ t5
+need say you will come to pick it up | recog* / recoj* / paso / pasar* / voy / iré / vengo / vendré / busc* / retir* / llego / llegaré / acerc* / ir / pasaré
+need say Friday | viernes
+usted
+y Perfecto, el viernes vengo a recogerlo.
+y Muy bien, señora. El viernes por la mañana me acerco a retirar el impreso.
+y De acuerdo, iré a buscar el formulario ese día, el viernes.
+y Sin problema. Recojo el impreso el viernes a primera hora.
+y Gracias, el viernes mismo paso por él.
+n Prefiero llenarlo en línea.
+n Paso a recoger el formulario mañana.
+@ t6
+need thank her | gracias / agradec* / agradezc* / agradezco
+need say goodbye until Friday | viernes
+usted
+y Muchas gracias por su atención, señora. Nos vemos el viernes.
+y Se lo agradezco mucho. Hasta el viernes, que tenga buena tarde.
+y No, eso es todo. Le agradezco su amabilidad, hasta el viernes.
+y Gracias por la información, señora Ortega, hasta el viernes entonces.
+y Gracias por todo, que le vaya bien. El viernes nos vemos.
+n Gracias por su ayuda, señora.
+n Hasta el viernes, señora Ortega.
+# sc-u49-e
+@ t1
+usted
+need say you are Tomás | tomás
+need say you are from the café in La Candelaria | café / cafetería / candelaria / local / negocio
+need say you have a complaint | queja* / reclam* / problema / inconveniente / inconform* / molestia / disgusto
+y Buenas tardes, mi nombre es Tomás y soy del café de La Candelaria. Llamo por un reclamo.
+y Habla Tomás, el dueño del café de La Candelaria; tengo un problema con el pedido que les compré.
+y Con Tomás, de la cafetería en La Candelaria. Quiero hacer una reclamación.
+y Le habla Tomás, del café, en La Candelaria. Tengo un inconveniente con mi pedido.
+y Tomás, del café que queda en La Candelaria. Necesito presentar una queja, por favor.
+n Soy Tomás, del café de La Candelaria.
+n Tengo una queja, señora.
+@ t2
+need say the machine | máquina / cafetera / equipo / aparato / espresso / molino
+need say it arrived broken | rota / roto / dañ* / averiad* / estropead* / quebrad* / defectuos* / no funciona / malograd* / partida / golpead* / llegó mal / descompuest* / falla* / no enciende
+usted
+y La cafetera que me enviaron llegó dañada.
+y Recibimos la máquina y no funciona; vino defectuosa.
+y El equipo llegó completamente estropeado, con una pieza partida.
+y Me llegó la máquina de espresso averiada.
+y La máquina nueva llegó con daños y no enciende.
+n La máquina llegó tarde.
+n Quiero un reembolso.
+@ t3
+intent Say you would be grateful if they replaced the machine before Monday.
+need ask them to replace the machine | reempl* / cambi* / sustitu* / mand* / envi* / repon* / repus* / nueva / otra máquina
+need say before Monday | lunes
+need ask politely | agradezco / agradec* / agradezc* / favor / podría / podrían / pudiera / quisiera / pido / pedir / pedimos / solicito / ruego / me gustaría / sería posible
+usted
+y Por favor, necesito que me cambien la máquina antes del lunes.
+y Le pido que me envíen otra máquina nueva para el lunes, si es posible.
+y Quisiera que repusieran el equipo antes del lunes.
+y Le agradezco si pueden sustituirla antes de que llegue el lunes.
+y ¿Podría enviarme una nueva máquina antes del lunes, por favor?
+n Por favor, necesito que me cambien la máquina cuanto antes.
+n Necesito que me cambien la máquina antes del lunes.
+@ t4
+intent Say you can't, because the machine has been out of service since Monday and you can't close the café.
+need say you cannot | no .. (pued*|podr*|posible|alcanz*|ir|llegar|dispong*|desplaz*) / imposible
+need give the reason | lunes / cerrar / fuera de servicio / sin (la )?(máquina|cafetera) / no funciona / clientes / atender / con quién dejar / dejar el café / perdí / semana / abrir / trabajar
+usted
+y Me es imposible ir, desde el lunes tengo la máquina dañada y no puedo cerrar el café.
+y No puedo, señora. No tengo con quién dejar el café, y sin la máquina ya perdí clientes.
+y Lamentablemente no podría; llevamos sin máquina desde el lunes.
+y No puedo desplazarme porque debo atender a los clientes, y ya llevo toda la semana sin cafetera.
+y Me temo que no. No puedo cerrar el café ni un día más.
+n Sí, puedo ir a recogerla mañana.
+n No puedo, señora.
+@ t5
+need ask for the refund | reembols* / devol* / devuel* / reintegr* / regres* .. (dinero|plata) / mi plata
+usted
+y Sí, quisiera que me devolvieran el costo del envío.
+y Claro, por favor reembolsen el flete también.
+y Sí, solicito la devolución del dinero del envío.
+y Por supuesto, quiero el reintegro de lo que pagué por el transporte.
+y Sí, señora, necesito que me reembolsen el envío.
+n Sí, gracias.
+n Sí, y que no vuelva a pasar.
+@ t6
+need thank her | gracias / agradec* / agradezc* / agradezco
+need say goodbye | adiós / hasta* / chao / chau / buenas tardes / buena tarde / nos vemos / igualmente / que (le )?(tenga|vaya|esté|pase) / cuídese / un saludo / feliz tarde
+usted
+y Muchas gracias, Lucía. Hasta luego.
+y Le agradezco la atención. Que tenga una excelente tarde.
+y Gracias por su ayuda, señorita. Adiós.
+y Se lo agradezco. Estaré pendiente del correo; que le vaya bien.
+y Mil gracias y feliz tarde, Lucía. Chao.
+n Gracias, Lucía.
+n Adiós, Lucía.
+# sc-u51-a
+@ t1
+intent Say yes, you opened a while ago, and ask what she would like to drink.
+need say you are open | abr* / abiert* / sí / claro / desde las / hace un / ya
+need ask what she would like to drink | tom* / beb* / desea* / quier* / quer* / gustar* / antoj* / provoc* / sirv* / serv* / ofrec* / pid* / ped* / trae* / traig* / prepar* / apetece / café / tinto* / chocolate / jugo
+question
+y ¡Buenas! Sí, abrimos temprano hoy. ¿Qué te provoca tomar?
+y Claro, ya estamos abiertos. ¿Qué te puedo preparar?
+y Sí señora, desde las siete. ¿Qué desea tomar?
+y Bienvenida. Abrimos hace un rato. ¿Qué te sirvo?
+y Sí, ya abrimos. ¿Te traigo un tinto o prefieres otra cosa?
+n Sí, ya abrimos.
+n ¿Cómo te llamas?
+@ t2
+need sympathise | pena / lástima / lo siento / siento / ay / uy / mal / feo / lamento / horror / tristeza / pobre / pesar / fastidio / vaya
+need ask about her breakfast | desayun* / comi* / almorz* / pedi* / probaste / tomaste / dieron / serv* / hotel
+question
+y Uy, qué lástima. ¿Qué te dieron de desayuno?
+y Lo siento. ¿Qué comiste en el hotel esta mañana?
+y Ay, qué mal. ¿Y qué pediste de desayunar?
+y Qué pesar, Lucía. ¿Desayunaste en el hotel entonces?
+y Pobre, qué feo. ¿Tomaste algo ahí o saliste sin desayunar?
+n ¿Dónde desayunaste hoy?
+n Qué pena.
+@ t3
+need say you understand | entiend* / entend* / comprend* / claro / sí / todo / perfecto / bien / sigo / sin problema / no hay problema / captado
+need say they went to the plaza | plaza
+need say they ate empanadas | empanada*
+y Sí, la entiendo perfecto. O sea que esta mañana pasaron por la plaza de Bolívar y se comieron unas empanadas.
+y No se preocupe, comprendo todo. Fueron a la plaza y almorzaron empanadas.
+y Todo claro. Entonces, tú y tus amigas estuvieron en la plaza y probaron empanadas.
+y Hablas rápido pero te sigo bien: visitaron la plaza de Bolívar y comieron empanadas.
+y Claro, sin problema. Ustedes caminaron hasta la plaza y comieron empanadas esta mañana.
+n Entiendo todo. Fueron a la plaza.
+n Entiendo todo. Comieron empanadas.
+@ t4
+need offer your phone | celular / teléfono / móvil / cel / llama* / llame / usa* / use / toma* / tome / presto / prestar*
+need ask which hotel it is | hotel / aloj* / hosped* / quedan
+question
+y Si quieres, te presto mi celular. ¿En qué hotel se están quedando?
+y Tome, llame con mi teléfono. ¿Cómo se llama el hotel?
+y No hay problema, aquí tienes mi móvil. ¿Dónde se hospedan?
+y Puedes marcar desde mi celular. ¿En cuál hotel están?
+y Te dejo llamar con mi cel, ¿dónde están alojadas?
+n Usa mi celular.
+n ¿Qué hotel es?
+@ t5
+need thank them for coming | gracias / agradec* / agradezc* / agradezco
+need say you will be waiting for them | mañana / esper* / aguard* / nos vemos / los vemos / las vemos / hasta pronto / vuelvan / regresen / estaremos / aquí estamos / aquí los / aquí las
+y Mil gracias por venir. Mañana las esperamos con café fresco.
+y Gracias a ustedes, hasta mañana.
+y Se lo agradezco mucho, Lucía. Aquí las estaremos esperando mañana.
+y Qué alegría que vinieran, gracias. Las aguardamos mañana con empanadas.
+y Gracias por la visita; vuelvan mañana, que las atendemos con gusto.
+n Gracias por venir.
+n Hasta mañana.
+# sc-u51-b
+@ t1
+need say you are happy for her | alegr* / feliz / contento / qué bien / qué bueno / felicitaciones / felicidades / emocion* / orgullo / orgulloso / chévere / genial / excelente / buenísimo / bravo / fantástico / buena noticia / enhorabuena
+need ask when she decided | cuándo / cuando / hace cuánto / desde cuándo / qué día / en qué momento
+question
+tu
+y ¡Felicitaciones, Vale! ¿Cuándo tomaste la decisión?
+y Qué chévere, estoy contento por ti. ¿En qué momento lo decidiste?
+y Me alegro un montón. ¿Hace cuánto lo tenías pensado?
+y Qué buena noticia. ¿Cuándo te decidiste?
+y Estoy feliz por ti. ¿Desde cuándo lo sabes?
+n Me alegro por ti.
+n ¿Cuándo decidiste?
+@ t2
+intent Tell her it's fine, and that if you had been in her place you would have done the same.
+drop Si hubiera tenido tu oferta, también habría aceptado.
++ Tranquila. Si hubiera tenido tu oferta, también habría aceptado.
+need say it is fine | no pasa nada / tranquil* / está bien / no te preocupes / no hay problema / no importa / nada / no es nada / no te disculpes / descuida / todo bien / sin problema / no hay cuidado / bien
+need say you would have done the same | lo mismo / igual / también / habría / hubiera / haría / hubiese
+tu
+y Tranquila, Vale. En tu lugar yo habría hecho exactamente lo mismo.
+y No te preocupes, no pasa nada. Yo también habría aceptado.
+y No hay problema, de verdad. Si hubiera sido yo, hubiera hecho igual.
+y Descuida. Me pasa lo mismo: yo también lo habría pensado poco.
+y Todo bien, amiga. Cualquiera en tu situación habría decidido igual.
+n No pasa nada, Vale.
+n Tendrías que haberme avisado antes.
+@ t3
+intent Ask whether tuviese means the same as tuviera.
+need mention tuviese | tuviese
+need mention tuviera | tuviera
+need ask if they are the same | igual* / mism* / signific* / equival* / diferen* / distint* / cambia* / sinónim* / quiere decir / lo mismo / servir
+question
+tu
+y ¿Es igual decir tuviese que tuviera?
+y Entonces tuviese y tuviera quieren decir lo mismo, ¿cierto?
+y ¿Hay alguna diferencia entre tuviera y tuviese?
+y ¿Tuviera es un sinónimo de tuviese?
+y ¿Tuviese equivale a tuviera?
+n ¿Qué significa tuviese?
+n ¿Es lo mismo tuviera que tuvo?
+@ t4
+need ask what time | hora* / cuándo / cuando / cuánto falta
+need ask about her bus or departure | bus / buses / flota / salida / sal* / part* / viaj* / transporte / autobús / expreso
+question
+tu
+y Con mucho gusto, ayudo. ¿A qué hora te toca salir mañana?
+y Sí, claro. ¿Y a qué hora sale el bus?
+y Cómo no, voy. ¿A qué horas es tu salida?
+y Dale, vamos por las cajas. ¿Qué hora tiene el bus?
+y Claro, yo te ayudo. Oye, ¿cuándo sale el bus a Medellín?
+n Claro, te ayudo con las cajas.
+n ¿Cuántas cajas son?
+@ t5
+need say you will miss her | extra* / echar* de menos / echo de menos / hacer falta / hará falta / harás falta / haces falta / hacen falta / falta / añor*
+need say the café will be waiting for her | esper* / aguard* / aquí .. (estaremos|estaré|estamos|tienes|tendrás|queda) / mesa / café / vuelvas / regreses / vuelve / regresa
+tu
+y Me vas a hacer mucha falta, Vale. El café va a estar esperándote.
+y Te voy a echar de menos. Aquí tienes tu mesa lista cuando vuelvas.
+y Ya te extraño, amiga. Tu café te aguarda aquí.
+y Voy a extrañarte, de verdad. Cuando regreses, aquí estaremos con un tinto.
+y Te echaré de menos. La esquina no es lo mismo sin ti, pero te esperamos.
+n Te voy a extrañar mucho.
+n El café te va a esperar.
+# sc-u51-c
+@ t1
+need say he got up early | madrug* / levant* / temprano / temprana / primera hora / amaneci* / paró / de mañana
+need say he went to the market | merc* / plaza / galería / compras / comprar / comprando
+usted
+y Hoy se levantó temprano y se fue al mercado.
+y Dice que madrugó bastante y fue a hacer compras en la plaza de mercado.
+y Se paró muy de mañana y estuvo en la galería comprando verduras.
+y Él madrugó hoy y salió a mercar.
+y Hoy madrugó y fue a comprar al mercado.
+n Hoy madrugó mucho.
+n Fue al mercado.
+@ t2
+need explain it is boring or a nuisance | aburrid* / pereza / fastidio / molest* / lata / pesad* / engorr* / cansón / cansad* / tedios* / incómod* / latoso / jaleo / fastidioso / dolor de cabeza / problema / pesadez / odioso
+usted
+y Es una lata, algo que fastidia o da pereza.
+y Quiere decir algo pesado, un fastidio, como cuando uno dice qué embarcada.
+y Allá lo usan para algo tedioso o incómodo, sería un qué dolor de cabeza.
+y Es algo molesto que uno no quiere hacer.
+y Viene a ser un problema o un engorro, don Hernando.
+n Es un tipo de pan.
+n Es algo muy bonito.
+@ t3
+need say vale means OK | ok / bueno / de acuerdo / listo / claro / dale / está bien / perfecto / entendido / sí / acuerdo / aceptar / afirmación / confirma*
+need say he was not asking about the price | no / precio / cuánto / costo / valor / tarifa / cobr* / plata / dinero / pagar / carrera
+usted
+y En realidad, don Hernando, vale es como decir está bien; no le preguntaba cuánto valía.
+y Le decía que sí, en España vale es ok, de acuerdo. No tenía que ver con la plata.
+y Pues no, en Madrid vale quiere decir listo. Estaba aceptando, no hablando del precio.
+y Era una forma de decir claro. Allá vale es confirmar algo, no pedir tarifa.
+y Ese vale es un perfecto, don Hernando; no hablaba de dinero.
+n En España vale significa de acuerdo, don Hernando.
+n No hablaba del precio, don Hernando.
+@ t4
+intent Say you got used to understanding them all.
+need say you got used to it | acostumbr* / habit* / adapt* / costumbre / familiariz* / con el tiempo / práctica / poco a poco / aprend* / me costó / pegué / entren* / oído se
+need say you understand the accents | entend* / entiend* / comprend* / acento* / oído / oír / escuch* / captar / capto / seguirles
+usted
+y Con la práctica el oído se me fue haciendo a todos los acentos.
+y Poco a poco aprendí a entenderlos a todos, don Hernando.
+y Uno se familiariza rápido, hoy comprendo a casi cualquiera.
+y Me tocó adaptarme, y ya los capto sin problema.
+y Con el trabajo diario me habitué a escuchar a todos.
+n Me costó mucho trabajo.
+n Entiendo a todos.
+@ t5
+need say it could be true | puede ser / es posible / posible / podría / puede que / quizás / quizá / tal vez / seguro / probable / cierto / verdad / lo creo / no lo dudo / tiene razón / tiene sentido / lógico / natural / a lo mejor / capaz / claro / sí
+need say a lot of coffee comes from Colombia | colombia / colombiano* / aquí / acá / nuestro / país / cosecha* / procede / provien* / viene* / vienen / sale* / produc*
+need offer a tinto | tinto* / provoc* / sirv* / serv* / invit* / traig* / prepar* / ofrec* / tomar / desea / gustaría
+usted
+y Puede ser, don Hernando, porque Colombia exporta muchísimo café. ¿Le traigo un tinto?
+y Es posible. Gran parte del café del mundo viene de nuestro país. ¿Le provoca un tinto?
+y Tal vez sí, no lo dudo: de acá sale muy buen grano. Permítame servirle un tintico.
+y Quizás tenga razón su sobrino, el café colombiano llega a muchos bares. ¿Le preparo un tinto?
+y Podría ser cierto. Hay muchísimo café que se produce en Colombia. Con gusto le sirvo un tinto.
+n Puede ser, don Hernando; mucho café viene de Colombia.
+n ¿Le sirvo un tinto?

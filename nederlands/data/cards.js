@@ -2269,8 +2269,8 @@ w.NL_CARDS = {
     "en": "He left at eight."
    },
    {
-    "nl": "Ik ben mijn sleutels vergeten.",
-    "en": "I forgot my keys."
+    "nl": "Ik ben zijn naam vergeten.",
+    "en": "I have forgotten his name."
    }
   ],
   "tip": {
@@ -2807,7 +2807,7 @@ w.NL_CARDS = {
    }
   ],
   "tip": {
-   "en": "*Niet moeten* means you don't have to. For you must not, say *niet mogen*: *Je mag hier niet roken.*",
+   "en": "*Niet moeten* is should not: *Je moet dat niet doen.* Not allowed is *niet mogen*: *Je mag hier niet roken.* Don't have to is *niet hoeven te*: *Je hoeft niet te komen.*",
    "nl": "Verbod: *Je mag hier niet roken.* Niet nodig: *Je hoeft niet te komen.*"
   }
  },

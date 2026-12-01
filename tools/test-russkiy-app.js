@@ -118,6 +118,8 @@ class El {
 }
 const STAGE = new El('div');
 const byCls = c => STAGE.all(n => n.cls().includes(c));
+const tileNamed = n => byCls('arc-tile').filter(t => t.children[0] && t.children[0].textContent === n)[0];
+const mainNames = () => (byCls('arc-main')[0] ? byCls('arc-main')[0].all(n => n.cls().includes('arc-tile')).map(t => t.children[0].textContent).join() : '');
 const allText = () => STAGE.textContent;
 
 const store = {}, written = [], DOCL = {}, WINL = {}, HIST = [];
@@ -178,16 +180,19 @@ const strip = s => W.RU.strip(s);
   const H = W.RUBukvy;
   ok(!H.started() && !H.unlocked(), 'a new learner has not started and the board is locked');
   W.RUArcade.board();
-  ok(byCls('arc-first').length === 1 && byCls('arc-seg').length === 1 && allText().indexOf('start speaking') !== -1, 'first open is the Talk home with the toggle and the intro line');
-  ok(byCls('arc-seg-b').length === 2 && /Talk/.test(byCls('arc-seg-b')[0].textContent) && /Script/.test(byCls('arc-seg-b')[1].textContent) && byCls('arc-seg-b')[0].cls().includes('on'), 'the toggle says Talk and Script, Talk is on');
-  ok(byCls('arc-tile').length === 0, 'the board stays closed before the exit test');
+  ok(byCls('arc-welcome').length === 1 && byCls('arc-pick').length === 5 && /I am new/.test(allText()), 'first open asks where to start');
+  byCls('arc-pick')[0].click();
+  ok(byCls('arc-seg-b').length === 2 && /Talk/.test(byCls('arc-seg-b')[0].textContent) && byCls('arc-seg-b')[0].cls().includes('on') && W.Profile.current() === 'A1', '"I am new" opens Talk, with the toggle');
+  ok(!tileNamed('Verbs') && !H.unlocked(), 'the word games are not on the Talk home');
   byCls('arc-seg-b')[1].click();
-  ok(store['svobodno.mode'] === 'script' && byCls('arc-seg').length === 1 && byCls('arc-pick').length === 7, 'Script before the test is the letters course, the toggle still there, the choice kept in svobodno.mode');
+  ok(store['svobodno.mode'] === 'script' && byCls('arc-seg').length === 1 && tileNamed('Lessons') && tileNamed('Letters test') && /I can read/.test(allText()), 'Script before the test: the letters, the test, and a way past for readers');
+  tileNamed('Lessons').click();
+  ok(byCls('arc-pick').length === 7, 'the lessons are listed');
   byCls('arc-pick')[0].click();
   ok(allText().indexOf('Lesson 1') !== -1 && byCls('hr-letter').length === 6 && byCls('hr-start').length === 1, 'lesson 1 opens with its six letters and a round button');
   ok(byCls('ru').every(n => n.attrs.lang === 'ru' && n.attrs.dir === undefined), 'every .ru node is lang ru with no dir');
-  W.RUArcade.board(); ok(byCls('hr-letter').length === 0 && byCls('arc-pick').length === 7, 'Script: the path lists the 7 lessons');
-  ok(byCls('arc-pick').filter(b => !b.disabled).length === 1, 'only lesson 1 is open');
+  byCls('arc-back')[0].click(); ok(byCls('hr-letter').length === 0 && byCls('arc-pick').length === 7, 'back from a lesson: the list of the lessons');
+  ok(byCls('arc-pick').every(b => !b.disabled), 'no lesson is locked');
   ok(byCls('arc-wtbtn').some(b => /stress/.test(b.textContent)), 'the path offers the stress card');
   byCls('arc-wtbtn').filter(b => /stress/.test(b.textContent))[0].click();
   ok(/Stress/i.test(allText()) && byCls('arc-fail').length === 0, 'the stress card opens from Letters');
@@ -196,15 +201,15 @@ const strip = s => W.RU.strip(s);
 // ---- the letters games: open from the first minute, from the Script path and the Talk home (tools/test-abc.js has the rest)
 {
   W.RUArcade.board();
-  ok(byCls('abc-entry').length === 1, 'the Script path offers the letters games');
-  byCls('abc-entry')[0].click();
-  ok(byCls('abc-whob').length === 2 && byCls('abc-game').length === 0, 'asked once: new to the letters, or not');
+  ok(/^Letters/.test(byCls('arc-jugar')[0].textContent), 'the Script home offers the letters games');
+  byCls('arc-jugar')[0].click();
+  ok(byCls('abc-whob').length === 3 && byCls('abc-game').length === 0, 'asked once: new to the letters, or not');
   byCls('abc-whob')[0].click();
   ok(byCls('abc-path').length === 1 && /Learn the first letters/.test(byCls('abc-path')[0].textContent), 'the path is the first thing on the hub');
   byCls('abc-path')[0].click();
   ok(byCls('abc-card1').length === 1 && /A new letter/.test(W.document.getElementById('stage-host').textContent) , 'the first letter is shown on a card');
   ok(W.RUAbc.counts().learning === 0, 'nothing counts as met until the cards are seen');
-  for (let i = 0; i < 9 && !byCls('abc-opt').length && !byCls('abc-cell').length && !byCls('abc-card').length; i++) byCls('abc-next')[0].click();
+  for (let i = 0; i < 12 && !byCls('abc-opt').length && !byCls('abc-cell').length && !byCls('abc-card').length; i++) byCls('abc-next')[0].click();
   ok(W.RUAbc.counts().learning === 4, 'four letters met');
   byCls('abc-rback')[0].click();
   ok(byCls('abc-path').length === 1 && byCls('abc-half').length === 0, 'left before an answer: back on the hub, nothing half done');
@@ -215,7 +220,7 @@ const strip = s => W.RU.strip(s);
   W.RUAbc.letterPage('zh');
   ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
   W.RUSpeak.setMode('talk'); W.RUArcade.board();
-  ok(byCls('abc-entry').length === 1, 'Talk home offers the letters games');
+  ok(!!tileNamed('Letters'), 'Talk home offers the letters games');
   W.RUSpeak.setMode('script'); W.RUArcade.board();
   delete store['svobodno.abc']; W.RUAbc._reset();
 }
@@ -225,21 +230,17 @@ store['svobodno.bukvy'] = JSON.stringify({ started: true, passed: {}, exam: { pa
 W.RUBukvy._reset();
 {
   W.RUArcade.board();
-  const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 9 && byCls('arc-seg').length === 1, `empty banks: expected 9 tiles and the toggle, got ${tiles.length}`);
-  ok(soon.length === 8 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: eight tiles say coming soon');
-  ok(tiles.filter(t => t.disabled).length === 8, 'empty banks: only Letters is tappable');
-  ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Играть must be disabled');
-  ['Glagóly', 'Slová', 'Frázy', 'Padezhí', 'Vid', 'Dvizhéniye', 'Chislá', 'Búkvy'].forEach(l => ok(tiles.some(t => t.textContent.indexOf(l) !== -1), 'no tile for ' + l));
-  ['Verbs', 'Words', 'Phrases', 'Cases', 'Aspect', 'Going', 'Numbers', 'Letters'].forEach(e => ok(tiles.some(t => t.textContent.indexOf(e) !== -1), 'tile lacks English ' + e));
-  ok(/Игра/.test(byCls('arc-jugar')[0].textContent) && /Igrát/.test(byCls('arc-jugar')[0].textContent), 'the big tile reads Играть, Igrát');
-  ok(tiles.every(t => t.all(n => n.cls().includes('ru')).length === 1), 'every tile label is a .ru node');
-  ok(byCls('arc-fail').length === 0 && allText().indexOf('Your progress') !== -1, 'the board fell into the failure screen or lacks progress');
-  ok(/Words and forms: OpenRussian\.org \(CC BY-SA 4\.0\)\./.test(allText()), 'the footer credits OpenRussian');
+  W.RUSpeak.setMode('script'); W.RUArcade.board();
+  ok(mainNames().indexOf('Verbs,Words,Phrases') === 0 && byCls('arc-seg').length === 1, 'the board: four main tiles and the toggle: ' + mainNames());
+  ok(byCls('arc-jugar')[0].disabled && /^Play/.test(byCls('arc-jugar')[0].textContent) && tileNamed('Verbs').disabled && !!tileNamed('Letters'), 'empty banks: Play and Verbs wait, Letters plays');
+  ok(!/record/.test(allText()) && !byCls('arc-tchip').length && !byCls('arc-fail').length, 'no records and no wall of chips on the home');
+  ok(byCls('arc-main')[0].all(n => n.cls().includes('ru')).length >= 3, 'the foreign names are .ru nodes');
+  W.RUArcade.allGames(); ok(byCls('arc-tile').length === 5 && byCls('arc-soon').length === 5, 'empty banks: five grammar games, all coming soon');
+  W.RUArcade.board(); W.RUArcade.progressPage(); ok(/Words/.test(allText()) && !byCls('arc-fail').length, 'Progress renders');
   ok(W.RUItems.next('igrat', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   W.RUArcade.cardScreen('nope'); ok(allText().indexOf('No card') !== -1, 'a missing card must say so');
   W.RUArcade.levelPicker(); ok(byCls('arc-pick').length === 4, 'the level picker offers four bands');
-  W.RUArcade.settings(); ok(allText().indexOf('Stress marks') !== -1, 'settings render');
+  W.RUArcade.settings(); ok(allText().indexOf('Stress marks') !== -1 && /Words and forms: OpenRussian\.org \(CC BY-SA 4\.0\)\./.test(allText()), 'settings render, with the credits');
   W.RUArcade.checkRun(); ok(allText().length > 0 && !byCls('arc-fail').length, 'a check over empty banks must not crash');
   W.RUArcade.board();
   let threw = null;
@@ -316,7 +317,7 @@ W.Profile.set('B2');                                   // widest pool
   W.RUArcade.sheet(G[3]);
   ok(byCls('arc-wtbtn').some(b => b.textContent === 'Tick the phrases you know'), 'Phrases: tick the phrases you know');
   W.RUArcade.sheet(G[2]);
-  ok(byCls('arc-chip').some(b => b.textContent === 'Commonest') && byCls('arc-chip').length > 3, 'Words: theme chips');
+  ok(byCls('arc-chip').some(b => b.textContent === 'Commonest at your level') && byCls('arc-chip').length > 3, 'Words: theme chips');
   W.RUArcade.board();
 }
 
@@ -634,7 +635,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
   await waitFor(() => H.last(), 1000, 'the first item');
   ok(byCls('g-name')[0].textContent === 'Letters 1', 'the round is titled with its lesson');
   for (let i = 0; i < 10; i++) await answer(true);
-  ok(!!overEl() && overEl().textContent.indexOf('Lesson 1 passed') !== -1 && H.lessonDone(1) && H.lessonOpen(2) && !H.lessonOpen(3), 'all right passes lesson 1 and opens lesson 2');
+  ok(!!overEl() && overEl().textContent.indexOf('Lesson 1 passed') !== -1 && H.lessonDone(1) && !H.lessonDone(2), 'all right passes lesson 1');
   ok(byCls('arc-btn').some(b => b.textContent === 'Next lesson →'), 'the end screen offers the next lesson');
   H.startLessonRound(2);
   await waitFor(() => !overEl(), 1000, 'lesson 2 to start');
@@ -674,8 +675,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
   // a near miss (the soft sign left out) says what slipped
   inp.value = 'мат'; inp.dispatchEvent({ type: 'keydown', key: 'Enter', preventDefault() {} });
   await sleep(60);
-  ok(/almost/.test(allText()) && /soft sign/.test(allText()), 'a near miss names the slip: ' + allText().slice(0, 120));
-  await sleep(2400);
+  ok(/Almost/.test(allText()) && /soft sign/.test(allText()), 'a near miss names the slip: ' + allText().slice(0, 120));
+  byCls('g-continue')[0].click(); await sleep(60);
   const inp2 = byCls('g-input')[0];
   const cur = byCls('g-prompt')[0] && byCls('g-prompt')[0].textContent;
   if (inp2 && cur === 'mother') { inp2.value = strip(w0.ru); inp2.dispatchEvent({ type: 'input' }); await sleep(300); ok(SRS.state('w:' + w0.ru).reps >= 2, 'a typed right answer is graded into the SRS'); }
@@ -726,12 +727,12 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     // first open: the Talk home, pack 1 open and pack 2 locked, the board still shut
     resetSpeak();
     W.RUArcade.board();
-    ok(byCls('arc-first').length === 1 && byCls('sp-strand').length === 2 && byCls('arc-seg').length === 1, 'the Talk home shows Speak and Phrases and the toggle');
-    ok(/Speak/.test(allText()) && /Govorít/.test(allText()) && /start speaking/i.test(allText()), 'the Talk home names Speak (Govorít) and says you can start speaking');
+    ok(byCls('arc-welcome').length === 1, 'a new learner is welcomed'); byCls('arc-pick')[0].click();
+    ok(/^Talk/.test(byCls('arc-jugar')[0].textContent) && /Pack 1/.test(byCls('arc-jugar')[0].textContent) && mainNames().indexOf('Packs') === 0 && byCls('arc-seg').length === 1, 'the Talk home: the next pack, the tiles, the toggle');
     ok(noDash(allText()), 'no dashes on the Talk home');
-    ok(S.packOpen(1) && !S.packOpen(2) && !S.packOpen(10), 'pack 1 is open, pack 2 is locked');
-    ok(byCls('arc-tile').length === 0 && !H.unlocked(), 'the board is locked on first open');
-    ok(byCls('arc-pick').length === 10 && byCls('arc-pick').slice(1).every(b => b.disabled), 'the Talk home lists the ten packs, only pack 1 open');
+    ok(S.packOpen(1) && S.packOpen(2) && S.packOpen(10), 'no pack is locked');
+    tileNamed('Packs').click();
+    ok(byCls('arc-pick').length === 10 && byCls('arc-pick').every(b => !b.disabled) && !/locked/.test(allText()), 'ten packs, all open');
     byCls('arc-pick')[0].click();
     ok(byCls('sp-card').length === packN(1).ids.length && byCls('hr-start').length === 1, 'pack 1 opens on its card with every phrase');
     { // the card: transliteration is the main line, the Cyrillic small above it, English, a note
@@ -743,8 +744,6 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
       ok(noDash(allText()), 'no dashes on the pack card');
     }
     H.markStarted(); W.RUArcade.board();
-    { const packs = byCls('arc-pick').slice(0, 10);
-      ok(byCls('arc-pick').length === 10 && !packs[0].disabled && packs.slice(1).every(b => b.disabled), 'the Talk home lists ten packs; only pack 1 is open'); }
 
     // every pack builds ten valid items
     let kindsSeen = {};
@@ -802,7 +801,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     ok(byCls('g-name')[0].textContent === 'Speak 1', 'the round is titled with its pack');
     const dealtIds = [];
     for (let i = 0; i < 10; i++) { dealtIds.push(S.last()); await sAnswer(true, false); }
-    ok(!!overEl() && /Pack 1 passed: \d+ of \d+/.test(overEl().textContent) && S.packDone(1) && S.packOpen(2) && !S.packOpen(3), 'all graded items right passes pack 1 and opens pack 2');
+    ok(!!overEl() && /Pack 1 passed: \d+ of \d+/.test(overEl().textContent) && S.packDone(1) && S.nextPack().n === 2, 'all graded items right passes pack 1, and pack 2 is next');
     ok(JSON.parse(store['svobodno.speak']).passed[1] === true, 'progress is kept in svobodno.speak');
     ok(byCls('arc-btn').some(b => b.textContent === 'Next pack →'), 'the end screen offers the next pack');
     const says = dealtIds.filter(i => i.play === 'say');
@@ -810,14 +809,14 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     const sp = Object.keys(JSON.parse(store['svobodno.srs'] || '{}')).filter(k => k.indexOf('sp:') === 0);
     ok(sp.length > 0 && sp.every(k => !SRS.isLearnt(k)), 'graded speak items are in the SRS, none of them learnt');
     ok(!H.unlocked(), 'the board stays locked while a pack is passed');
-    W.RUArcade.board(); ok(byCls('arc-tile').length === 0, 'and no board tiles are shown');
+    W.RUArcade.board(); ok(!tileNamed('Verbs'), 'and no word games are shown');
 
     // say items alone do not pass a pack
     wipeSrs();
     S.startRound(2);
     await waitFor(() => S.last(), 1000, 'the second speak round');
     for (let i = 0; i < 10; i++) await sAnswer(false, true);
-    ok(!!overEl() && /are needed to pass/.test(overEl().textContent) && !S.packDone(2) && !S.packOpen(3), 'self-marked "Got it" never helps a pack pass');
+    ok(!!overEl() && /are needed to pass/.test(overEl().textContent) && !S.packDone(2), 'self-marked "Got it" never helps a pack pass');
     ok(Object.keys(JSON.parse(store['svobodno.srs'] || '{}')).every(k => !SRS.isLearnt(k)), 'say items make nothing learnt');
     ok(noDash(allText()), 'no dashes on the end screen');
     wipeSrs();
@@ -830,11 +829,11 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     // after the exam: Talk still shows the packs, Script shows the board without a Speak tile
     resetSpeak({ started: true, passed: {}, exam: { passed: true } });
     W.RUArcade.board();
-    ok(byCls('arc-pick').length === 10 && byCls('arc-tile').length === 0 && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no board');
+    ok(/^Talk/.test(byCls('arc-jugar')[0].textContent) && !tileNamed('Verbs') && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no word games');
     byCls('arc-seg-b')[1].click();
-    ok(byCls('arc-tile').length === 9 && !byCls('arc-tile').some(t => /Govorít/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
+    ok(!!tileNamed('Verbs') && !tileNamed('Packs') && byCls('arc-seg').length === 1, 'after the exam, Script shows the games');
     byCls('arc-seg-b')[0].click();
-    ok(S.mode() === 'talk' && byCls('arc-pick').length === 10 && store['svobodno.mode'] === 'talk', 'switching back to Talk works any time');
+    ok(S.mode() === 'talk' && !!tileNamed('Packs') && store['svobodno.mode'] === 'talk', 'switching back to Talk works any time');
     store['svobodno.mode'] = 'script';
 
     // Phrases script fade: the sound sits under the Cyrillic until the phrase is known
@@ -915,9 +914,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     }
     // ---- the conversations: the fourth tile on the top row, every conversation ----
     setStage('script', true); W.RUArcade.board();
-    { const row = byCls('arc-main4')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
+    { const row = byCls('arc-main')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
       ok(t && t.length === 4 && t[3].cls().includes('arc-convo-tile') && /Conversations/.test(t[3].textContent), 'Conversations is the fourth tile on the top row, after Verbs, Words and Phrases'); }
-    ok(/0 of 3/.test(byCls('arc-convo-tile')[0].textContent), 'the tile counts the passed ones: ' + byCls('arc-convo-tile')[0].textContent);
     byCls('arc-convo-tile')[0].click();
     ok(byCls('cv-row').length === 3 && /Conversations/.test(allText()), 'the tile lists every conversation');
     ok(byCls('cv-row').every(r => /A1|A2/.test(r.textContent) && r.textContent.indexOf('done') === -1), 'each row shows its title and band, no tick yet');
@@ -927,7 +925,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     fchips()[0].click();                                  // All topics, for the Talk home below
     ok(noDash(allText()), 'no dashes on the phrase sheet');
     setStage('talk', false); W.RUArcade.board();
-    ok(byCls('cv-row').length === 3 && byCls('arc-pick').length === 13 && byCls('sp-strand').length === 2, 'the Talk home lists the conversations after the packs: ' + [byCls('cv-row').length, byCls('arc-pick').length, byCls('sp-strand').length]);
+    byCls('arc-convo-tile')[0].click(); ok(byCls('cv-row').length === 3, 'the Talk home has the conversations');
 
     // ---- the screen ----
     W.RU_AUDIO[FX[0].lines[0].ru + '|ru'] = 'audio/x.bin#0,4';
@@ -1016,7 +1014,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     for (let i = 0; i < 3; i++) { kinds4.push(CV.last().play); await cvAnswer(true); }
     ok(kinds4.join() === 'type,type,type' && CV.passes('fx1') === 4, 'in Script mode the pass is typed');
     setStage('talk', false);
-    W.RUArcade.board();
+    W.RUArcade.board(); byCls('arc-convo-tile')[0].click();
     ok(byCls('cv-row').filter(r => /done/.test(r.textContent)).length === 1, 'a passed conversation is ticked in the list');
     ok(noDash(allText()), 'no dashes on the Talk home');
 
@@ -1043,8 +1041,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
       backBtn().click();
       ok(byCls('arc-convo-tile').length === 1, 'and back again to the board');
       setStage('talk', false); W.RUArcade.board();
-      byCls('cv-row')[0].click(); backBtn().click();
-      ok(byCls('arc-seg').length === 1 && byCls('arc-talk').length === 1, 'back from the Talk home returns to the Talk home');
+      byCls('arc-convo-tile')[0].click(); byCls('cv-row')[0].click(); backBtn().click();
+      ok(byCls('cv-row').length > 0, 'back from a conversation in Talk returns to the list'); backBtn().click(); ok(byCls('arc-seg').length === 1, 'and back again to the Talk home');
       S.home();
       byCls('cv-row')[0].click(); backBtn().click();
       ok(byCls('arc-seg').length === 0 && byCls('arc-pick').length === 10 + byCls('cv-row').length, 'back from the Speak screen returns to the Speak screen');
@@ -1091,11 +1089,10 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     delete store['svobodno.arcade'];
     W.RUArcade.board();
     ok(W.Profile.current() === 'A2', 'the board did not move the level up on its own');
-    ok(byCls('arc-guided').length === 1 && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])) && /Do this now/.test(text(byCls('arc-spot')[0])),
-       'the move up is not spotlit');
+    ok(!byCls('arc-guided').length && byCls('arc-say').length === 1 && /You move up to A2/.test(text(byCls('arc-say')[0])), 'the move up is told, and dims nothing');
     ok(/100 right answers in/.test(text(byCls('arc-spot-why')[0])), 'the spotlight does not say why: ' + text(byCls('arc-spot-why')[0]));
     btnT(/^Stay at A1$/).click();
-    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-guided').length, 'Stay did not hold the level back');
+    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-say').length, 'Stay did not hold the level back');
     ok(C.moveUp(Date.now() + 8 * DAYMS) === 'A2', 'the hold did not end after a week');
     // take it this time: the card for the new unit, with its practice button spotlit
     store['svobodno.check'] = JSON.stringify({ at: Date.now() });
@@ -1103,13 +1100,13 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     if (!W.RU_CARDS[nu.card]) W.RU_CARDS[nu.card] = { kind: 'glagoly', topic: 'x', name: { ru: 'x', en: 'A card' }, when: [{ en: 'b' }], how: { en: 'd' }, ex: [], tip: null };
     W.RUArcade.board();
     btnT(/^(See|Practise) /).click();
-    ok(byCls('arc-tcard').length === 1 && byCls('arc-spot').length === 1 && /Now, practise it/.test(text(byCls('arc-spot')[0])), 'the new unit card does not point at its practice');
+    ok(byCls('arc-tcard').length === 1 && /Practise: /.test(allText()), 'the new unit card has its practice');
     // the Talk screen, where the app opens, shows the same spotlight
     srsPut(100); store['svobodno.check'] = JSON.stringify({ at: Date.now() }); delete store['svobodno.arcade']; store['svobodno.mode'] = 'talk'; W.Profile.set('A1');
     W.RUArcade.board();
-    ok(byCls('arc-talk').length === 1 && byCls('arc-talk')[0].cls().includes('arc-guided') && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])), 'the Talk screen does not spotlight the move up');
+    ok(byCls('arc-say').length === 1 && /You move up to A2/.test(text(byCls('arc-say')[0])), 'the Talk home does not tell of the move up');
     btnT(/^Stay at A1$/).click();
-    ok(W.Profile.current() === 'A1' && !byCls('arc-guided').length, 'Stay on the Talk screen did not hold the level');
+    ok(W.Profile.current() === 'A1' && !byCls('arc-say').length, 'Stay on the Talk home did not hold the level');
     store['svobodno.mode'] = 'script';
     // a clean full check that finds you above your level moves you up, with the way back
     W.Profile.set('A1');
@@ -1214,9 +1211,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
       chipBy(/^Irregular and changing$/).click();
       W.GameRound.run(STAGE, { key, title: 'Verbs', kind: 'glagoly', count: 1, duration: null, irr: { mode: 'irr', verbs: [] }, noRecord: true, onExit() {} });
       await sleep(30);
-      ok(/Practice, no record/.test(byCls('g-pb')[0].textContent), 'the round says practice, no record in the record\'s place');
-      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !/Practice round, no record/.test(allText()); i++) await sleep(50);
-      ok(/Practice round, no record/.test(allText()), 'the end screen says practice round, no record: ' + allText().slice(0, 160));
+      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !byCls('g-over').length; i++) { if (byCls('g-continue').length) byCls('g-continue')[0].click(); await sleep(50); }
+      ok(byCls('g-over').length === 1 && /of 1\s*right/.test(allText()), 'the practice round ends on right answers');
       ok(JSON.stringify([GS.stats(key), GS.pb(key)]) === before && !GS.pb(key), 'a practice round records nothing');
     }
     W.RU_BANK = keepB; W.RU_IRREGULAR = keepI; GI.reset(); wipeSrs(); delete store['svobodno.arcade'];

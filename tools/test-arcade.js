@@ -108,6 +108,7 @@ global.document = {
   documentElement: new El('html'),
   body: new El('body'),
   createElement: t => new El(t),
+  createTextNode: s => { const n = new El('#text'); n._text = String(s); return n; },
   createElementNS: (ns, t) => new El(t, ns),
   removeEventListener(ev, fn) { DOCLISTENERS[ev] = (DOCLISTENERS[ev] || []).filter(f => f !== fn); },
   querySelector: sel => {
@@ -691,421 +692,123 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ok(W.GameScore.ghostAt(key, 90000) === 9000, 'a worse round replaced the ghost');
 }
 
-/* ---- the board renders, and its controls do what they look like ---------
- * js/arcade.js draws the only screen this build has. A screenshot would show
- * it; this shows that it BUILDS — that every game has a tile, that a tile is
- * a play button and the numbers sit behind their own control, and that the
- * stats panel survives both a game with history and one without. */
+/* ---- the home renders, and its controls do what they look like ---------
+ * js/arcade.js draws the only screens this build has. A screenshot would show them; this shows that they BUILD. */
 {
-  /* The board was cut to Jugar plus three tiles on 6 Nov; everything below up
-   * to the shelf section tests the full board, which window.arcadeFull brings
-   * back (the code is hidden, not deleted). */
-  W.arcadeFull = true;
-  const OLD = W.Games.GAMES.filter(g => !g.shelf);
   W.navigator = window.navigator;
   W.addEventListener = (ev, fn) => { (WINLISTENERS[ev] = WINLISTENERS[ev] || []).push(fn); };
+  localStorage.removeItem('fluidez.srs'); localStorage.removeItem('fluidez.games'); localStorage.removeItem('fluidez.arcade');
   (0, eval)(fs.readFileSync(path.join(ROOT, 'js/arcade.js'), 'utf8'));
-
-  const tiles = STAGE.all(n => n.cls().includes('arc-tile'));
-  ok(tiles.length === OLD.length,
-     `the board drew ${tiles.length} tiles for ${OLD.length} games`);
-  ok(STAGE.all(n => n.cls().includes('arc-daily')).length === 1,
-     "the board has no daily-challenge card");
-  OLD.forEach(g => {
-    ok(STAGE.textContent.indexOf(g.name) !== -1, `the board does not name "${g.name}"`);
-  });
-  // A game never played shows no stats control — there is nothing to show.
-  ok(STAGE.all(n => n.cls().includes('arc-data')).length === 0,
-     'a game with no plays is offering a stats panel');
-
-  /* Give one game a history and redraw: the control appears, and opening it
-   * renders figures rather than throwing. */
-  const key = OLD[0].key;
-  for (let i = 0; i < 12; i++) {
-    W.GameScore.record(key, { score: 1000 + i * 137, combo: 4, band: 'B1', run: 6,
-                              seen: 14, right: 11, ms: 90000 });
-  }
-  W.Shell.go();
-  const data = STAGE.all(n => n.cls().includes('arc-data'));
-  ok(data.length === 1, `expected one stats control after 12 rounds, got ${data.length}`);
-  ok(STAGE.all(n => n.cls().includes('arc-spark')).length >= 1, 'no sparkline drawn for a played game');
-
-  data[0].click();
-  const figs = STAGE.all(n => n.cls().includes('arc-fig-v'));
-  ok(figs.length >= 6, `the stats panel drew ${figs.length} figures, expected at least 6`);
-  const text = STAGE.textContent;
-  ok(text.indexOf('79%') !== -1, 'accuracy is not reported as 79% for 11 right of 14 over 12 rounds');
-  ok(text.indexOf('Récord') !== -1 && text.indexOf('Ritmo') !== -1, 'the stats panel is missing its headings');
-  // ...and back again.
-  const back = STAGE.all(n => n.cls().includes('arc-back'))[0];
-  ok(!!back, 'the stats panel has no way back');
-  back.click();
-  ok(STAGE.all(n => n.cls().includes('arc-tile')).length === OLD.length,
-     'going back from the stats panel did not restore the board');
-
-  /* Derived numbers must refuse to appear on thin evidence: two rounds is not
-   * a trend, and printing one teaches people to distrust the screen. */
-  const fresh = W.GameScore.profileOf('never-played-key');
-  ok(fresh.accuracy === null && fresh.perMin === null && fresh.typical === null,
-     'profileOf invented figures for a game with no history');
-  /* ---- "mis fallos" means your mistakes ---------------------------------
-   * It used to mean something else: it found the topic behind your most
-   * frequent misses, needed three of them to agree, and ran a GRAMMAR round on
-   * that topic — so it was a subject you had been bad at rather than your
-   * mistakes, and for someone who only played Vocabulario it never appeared. */
   {
-    localStorage.removeItem('fluidez.arcade');
-    localStorage.removeItem('fluidez.errors');
-    W.Shell.go();
-
-    // With no misses at all it must not be offered.
-    STAGE.all(n => n.cls().includes('arc-focus'))[0].click();
-    ok(!STAGE.all(n => n.cls().includes('arc-pick'))
-         .some(p2 => /Mis fallos/.test(p2.textContent)),
-       '"Mis fallos" is offered with nothing in the error log');
-    STAGE.all(n => n.cls().includes('arc-back'))[0].click();
-
-    const mk = (id, es, en, kind) => W.ErrorLog.record({
-      id, front: en, back: es, es, en, kind, source: 'game', reviewable: false });
-    mk('v:la barca:meaning', 'la barca', 'small boat', 'vocab');
-    mk('v:el cargo:meaning', 'el cargo', 'post, position', 'vocab');
-
-    // One miss is enough — no waiting for three to share a topic.
-    W.Shell.go();
-    STAGE.all(n => n.cls().includes('arc-focus'))[0].click();
-    const row = STAGE.all(n => n.cls().includes('arc-pick'))
-                     .filter(p2 => /Mis fallos/.test(p2.textContent))[0];
-    ok(!!row, '"Mis fallos" is not offered even with misses logged');
-    ok(/2/.test(row.textContent), 'the option does not say how many mistakes there are');
-    row.click();
-
-    // The chip carries the count, so the board reads without opening the picker.
-    const chip = STAGE.all(n => n.cls().includes('arc-focus'))[0];
-    ok(/Mis fallos/.test(chip.textContent) && /2/.test(chip.textContent),
-       `the chip reads "${chip.textContent}" and should carry the count`);
-
-    /* A game with no misses of its kind must say so rather than quietly
-     * dealing an ordinary round, which looks like the setting being ignored. */
-    const tilesNow = STAGE.all(n => n.cls().includes('arc-tile'));
-    const voc = tilesNow.filter(t => /Vocabulario/.test(t.textContent))[0];
-    const conj = tilesNow.filter(t => /Conjugación/.test(t.textContent))[0];
-    ok(voc && !voc.disabled, 'Vocabulario is disabled despite having vocabulary misses');
-    ok(/2 fallos tuyos/.test(voc.textContent), `the Vocabulario tile reads "${voc.textContent}"`);
-    ok(conj && conj.disabled, 'Conjugación is playable under "mis fallos" with no verb misses');
-
-    localStorage.removeItem('fluidez.arcade');
-    localStorage.removeItem('fluidez.errors');
-    W.Shell.go();
-  }
-
-  /* ---- the arcade's own focus -----------------------------------------
-   * A control that persists a choice and then fails to apply it looks
-   * perfectly correct on screen, which is exactly how the first version of
-   * this shipped for the daily session: the setting moved and the rounds did
-   * not. So assert the CONSEQUENCE, not the chip. */
-  {
-    localStorage.removeItem('fluidez.arcade');
-    W.Shell.go();
-    const chip = STAGE.all(n => n.cls().includes('arc-focus'))[0];
-    ok(!!chip, 'the board has no focus control');
-    ok(chip.textContent.indexOf('Todo') !== -1, 'the default focus is not "Todo"');
-    ok(!chip.cls().includes('on'), 'the focus chip reads as set when nothing is set');
-
-    chip.click();
-    const picks = STAGE.all(n => n.cls().includes('arc-pick'));
-    ok(picks.length >= 3, `the focus picker offered ${picks.length} options`);
-    ok(picks[0].textContent.indexOf('Todo') !== -1, '"Todo" is not the first option');
-
-    /* Choose a TENSE deliberately rather than by position — the picker also
-     * offers themes and "solo verbos" now, and grabbing the last row silently
-     * tested something else. */
-    const tenseLabelOf = k => (W.ENGINE.TENSE_LABEL && W.ENGINE.TENSE_LABEL[k]) || k;
-    const want = tenseLabelOf(W.ENGINE.TENSES[1].key);
-    const tense = picks.filter(p2 => p2.textContent.indexOf(want) === 0)[0];
-    ok(!!tense, `the focus picker offers no row for the tense "${want}"`);
-    const label = want;
-    tense.click();
-    const saved = JSON.parse(localStorage.getItem('fluidez.arcade') || '{}');
-    ok(saved.focus && saved.focus.kind === 'tense', 'choosing a tense stored nothing');
-    // The board comes back, with the chip reflecting the choice.
-    const chip2 = STAGE.all(n => n.cls().includes('arc-focus'))[0];
-    ok(!!chip2 && chip2.cls().includes('on'), 'the chip does not show that a focus is set');
-    ok(chip2.textContent.indexOf(label.trim()) !== -1,
-       `the chip says "${chip2.textContent}" after choosing "${label}"`);
-
-    /* The consequence: an item on that topic must now be PREFERRED over one
-     * that is not. GameItems.best() is what does it, and it is only reachable
-     * through a draw, so draw a batch and check the topic is over-represented
-     * against an unfocused control.
-     *
-     * The tense is CHOSEN FROM WHAT THE POOL ACTUALLY CONTAINS rather than
-     * named here. Picking one by hand tested nothing twice: the first pick was
-     * whichever tense happened to be last in the engine's list, and the second
-     * was a tense with no cloze items at this rung at all, so both ends of the
-     * comparison were zero and the check passed by accident. */
-    W.GameItems.setFocus(null);
-    const seenTopics = {};
-    for (let i = 0; i < 300; i++) {
-      const it = W.GameItems.next('grammar', 6, rng, {});
-      if (it && /^tense:/.test(it.topic || '')) seenTopics[it.topic] = (seenTopics[it.topic] || 0) + 1;
-    }
-    const common = Object.keys(seenTopics).sort((a, b) => seenTopics[b] - seenTopics[a])[0];
-    ok(!!common, 'no grammar item carries a tense topic, so focus cannot be tested');
-    const t = common.replace(/^tense:/, '');
-    function share(n) {
-      let on = 0, total = 0;
-      for (let i = 0; i < n; i++) {
-        const it = W.GameItems.next('grammar', 6, rng, {});
-        if (!it) continue;
-        total++;
-        if (it.topic === 'tense:' + t) on++;
-      }
-      return total ? on / total : 0;
-    }
-    W.GameItems.setFocus(null);
-    const without = share(200);
-    W.GameItems.setFocus({ type: 'grammar', id: t, tense: t });
-    const withF = share(200);
-    ok(withF > without, `focus on ${t} did not raise its share of draws (${(without*100).toFixed(1)}% -> ${(withF*100).toFixed(1)}%)`);
-    console.log('  focus on ' + t + ': ' + (without * 100).toFixed(1) + '% -> ' + (withF * 100).toFixed(1) + '% of grammar draws');
-
-    // Back to neutral so the rest of the suite is unaffected.
-    localStorage.removeItem('fluidez.arcade');
-    W.GameItems.setFocus(null);
-  }
-
-  /* ---- the level, and the tenses you are allowed to choose ---------------
-   * A browser that has never opened the full app defaults to A1, and at A1
-   * Profile.tenses() is gated to what the COURSE has taught — the present
-   * alone. That left the arcade's focus picker offering exactly one tense and
-   * no way to change band, which in a standalone practice tool is a dead end. */
-  {
-    localStorage.removeItem('fluidez.arcade');
+    const has = cls => STAGE.all(n => n.cls().includes(cls));
+    const textOf = n => n.textContent;
+    // a first open asks where to start; choosing a level goes home and is remembered
+    ok(has('arc-welcome').length === 1 && has('arc-pick').length === 7 && /I am new/.test(STAGE.textContent) && /short test/.test(STAGE.textContent), 'a first open does not ask where to start');
+    has('arc-pick')[3].click();
+    ok(W.Profile.current() === 'B1' && has('arc-jugar').length === 1 && JSON.parse(localStorage.getItem('fluidez.arcade')).placed, 'choosing B1 did not go home');
+    // the level test: easy first, five bands, the result credits the bands below
     W.Profile.set('A1');
-    W.Shell.go();
-
-    const lvl = STAGE.all(n => n.cls().includes('arc-level'));
-    ok(lvl.length === 1, 'the board has no level control');
-    ok(lvl[0].textContent.indexOf('A1') !== -1, 'the level control does not show the current band');
-
-    // A1 teaches one tense; the picker must still offer the rest, separately.
-    ok(W.Profile.tenses().length === 1, 'precondition: A1 should have one taught tense');
-    STAGE.all(n => n.cls().includes('arc-focus'))[0].click();
-    const picks = STAGE.all(n => n.cls().includes('arc-pick'));
-    const tenseCount = W.ENGINE.TENSES.length;
-    ok(picks.length >= tenseCount + 1,
-       `the focus picker offered ${picks.length} options at A1; every tense (${tenseCount}) plus Todo should be reachable`);
-    const groups = STAGE.all(n => n.cls().includes('arc-group'));
-    ok(groups.length >= 2,
-       'the picker should separate untaught tenses and themes into their own groups');
-    ok(groups.some(g => /Tema/i.test(g.textContent)),
-       'the picker offers no themes');
-
-    // Changing level from the arcade must actually move the band.
-    W.Shell.go();
-    STAGE.all(n => n.cls().includes('arc-level'))[0].click();
-    const bands = STAGE.all(n => n.cls().includes('arc-pick'));
-    ok(bands.length === W.Profile.all().length, `the level picker offered ${bands.length} bands`);
-    bands[3].click();                                   // B2
-    ok(W.Profile.current() === 'B2', `choosing B2 left the profile at ${W.Profile.current()}`);
-    ok(localStorage.getItem('fluidez.profile') === 'B2', 'the level was not persisted');
-    ok(STAGE.all(n => n.cls().includes('arc-level'))[0].textContent.indexOf('B2') !== -1,
-       'the board came back still showing the old level');
-    ok(W.Profile.tenses().length > 10, 'B2 should unlock the full tense set');
-
-    W.Profile.set('B1');
-    localStorage.removeItem('fluidez.arcade');
-  }
-
-  /* ---- back always lands somewhere a person expects ----------------------
-   * Two failures this guards. Leaving a ROUND used to render the app's own
-   * games list into the arcade — a second, differently-styled list appearing
-   * from nowhere — because js/games.js had only two answers for "where does a
-   * round go back to" and neither was this board. And the phone's own back
-   * gesture, which is the only navigation an installed full-screen app gets,
-   * closed the whole app from inside a panel. */
-  {
-    const tileCount = OLD.length;
-    const onBoard = () => STAGE.all(n => n.cls().includes('arc-tile')).length === tileCount;
-
-    W.Shell.go();
-    ok(onBoard(), 'precondition: not on the board');
-
-    // Every panel: open it, press its ←, land on the board.
-    const panels = [
-      ['arc-focus', 'the focus picker'],
-      ['arc-level', 'the level picker']
-    ];
-    panels.forEach(([cls, what]) => {
-      const depth = HIST.length;
-      STAGE.all(n => n.cls().includes(cls))[0].click();
-      ok(!onBoard(), `${what} did not open`);
-      ok(HIST.length === depth + 1, `${what} pushed no history entry, so the system back button would close the app`);
-      STAGE.all(n => n.cls().includes('arc-back'))[0].click();
-      ok(onBoard(), `the ← in ${what} did not return to the board`);
-      ok(HIST.length === depth, `the ← in ${what} left an entry on the history stack`);
-    });
-
-    // Choosing inside a picker is also leaving it.
+    const pi = W.GameItems.placementItems();
+    ok(pi.length >= 13 && pi[0].band === 'A1' && pi[0].kind === 'vocab' && pi.every(x => x.options.indexOf(x.answer) !== -1), 'the level test is malformed');
+    localStorage.setItem('fluidez.credit', 'B2'); W.Profile.set('B2'); W.GameItems.reset();
     {
-      const depth = HIST.length;
-      STAGE.all(n => n.cls().includes('arc-focus'))[0].click();
-      STAGE.all(n => n.cls().includes('arc-pick'))[0].click();      // "Todo"
-      ok(onBoard(), 'choosing a focus did not return to the board');
-      ok(HIST.length === depth, 'choosing a focus stacked an entry, so back would reopen the picker');
+      const st = { asked: 0, newN: 0, used: {} }, got = [];
+      for (let i = 0; i < 8; i++) { const it = W.GameItems.next('sphrase', 1, Math.random, { grind: st, count: 10, gkind: 'sphrase' }); if (it) got.push(it.cefr); }
+      ok(got.length && got.every(c => c === 'B2'), 'a placed B2 player is asked phrases of ' + got);
+      ok(W.GameItems.coverage(null).total > 1000, 'the bands below do not count as known after a test');
     }
+    localStorage.removeItem('fluidez.credit');
+    // from here on the learner has been placed: emptying the store does not bring the welcome back
+    { const rm = localStorage.removeItem; localStorage.removeItem = k => { rm(k); if (k === 'fluidez.arcade') localStorage.setItem(k, '{"placed":true}'); }; }
+    localStorage.setItem('fluidez.arcade', '{"placed":true}');
+    const tileNamed = name => STAGE.all(n => n.cls().includes('arc-tile')).filter(n => n.children[0].textContent === name)[0];
+    W.tileNamed = tileNamed;
 
-    // The system back button, from a panel.
-    {
-      STAGE.all(n => n.cls().includes('arc-level'))[0].click();
-      ok(!onBoard(), 'the level picker did not open');
-      history.back();
-      ok(onBoard(), 'the system back button did not return to the board from a panel');
-    }
-
-    /* Leaving a ROUND returns to THIS board. Driven through js/games.js's own
-     * exit path rather than by calling board() directly, because the seam
-     * being tested lives in games.js. */
-    {
-      ok(typeof W.Games.setListRenderer === 'function',
-         'js/games.js offers no way to say who draws the list a round returns to');
-      /* Through js/games.js's OWN entry point, because that is what installs
-       * backToList as the round's onExit — calling GameRound.run directly
-       * would supply a different exit and test nothing. */
-      let drew = 0;
-      W.Games.setListRenderer(function () { drew++; W.Shell.go(); });
-      W.Games.open('traduccion', null);
-      const x = STAGE.all(n => n.cls().includes('g-exit'))[0];
-      ok(!!x, 'the round did not start, or has no exit control');
-      /* Without the seam this does not merely draw the wrong list — it runs
-       * the app's renderer in a context it was never built for and throws.
-       * Catch it so the suite reports the cause rather than a stack trace. */
-      let threw = null;
-      try { x.click(); } catch (e) { threw = e; }
-      ok(!threw, 'leaving a round threw inside the app list renderer: ' + (threw && threw.message));
-      ok(drew === 1, 'leaving a round did not draw the arcade board — the app list would have appeared instead');
-      ok(onBoard(), 'the board did not come back after leaving a round');
-      W.Games.setListRenderer(function () { W.Shell.go(); });
-    }
-  }
-
-  /* ---- a blank screen is never an acceptable failure --------------------
-   * This build shipped one. The root service worker's scope covers /juegos/
-   * and serves cache-first, so the first load after a release can mix new
-   * files (never cached) with stale ones (cached) — a new board calling
-   * GameScore.profileOf against a gamescore.js that has never heard of it.
-   * The exception left a dark page with nothing on it and no way to tell why.
-   *
-   * Simulate it by taking the function away and re-running the boot. */
-  {
+    /* A missing function says so on the page: never a blank screen. */
     const keep = W.GameScore.profileOf;
     delete W.GameScore.profileOf;
     STAGE.children.length = 0;
     (0, eval)(fs.readFileSync(path.join(ROOT, 'js/arcade.js'), 'utf8'));
-    const panel = STAGE.all(n => n.cls().includes('arc-fail'));
-    ok(panel.length === 1, 'a missing GameScore function left a blank screen instead of an explanation');
-    ok(STAGE.textContent.indexOf('profileOf') !== -1,
-       'the failure panel does not name what is missing, so it cannot be diagnosed');
-    const reload = STAGE.all(n => n.tagName === 'BUTTON' &&
-                                  n.textContent.indexOf('Vaciar') !== -1);
-    ok(reload.length === 1, 'the failure panel offers no way out');
-
+    ok(has('arc-fail').length === 1 && STAGE.textContent.indexOf('profileOf') !== -1, 'a missing GameScore function left a blank screen instead of an explanation');
+    ok(STAGE.all(n => n.tagName === 'BUTTON' && n.textContent.indexOf('Clear and reload') !== -1).length === 1, 'the failure panel offers no way out');
     W.GameScore.profileOf = keep;
     STAGE.children.length = 0;
     (0, eval)(fs.readFileSync(path.join(ROOT, 'js/arcade.js'), 'utf8'));
-    ok(STAGE.all(n => n.cls().includes('arc-tile')).length === OLD.length,
-       'the board did not come back once the missing function was restored');
-  }
 
-  /* ---- the 6 Nov shelf: Jugar and three tiles, two shapes of round --------
-   * Everything above ran against the full board (arcadeFull). This is the board
-   * a player actually gets. */
-  {
-    W.arcadeFull = false;
-    localStorage.removeItem('fluidez.arcade');
-    localStorage.removeItem('fluidez.games');
-    localStorage.removeItem('fluidez.srs');
-    W.Profile.set('B1');
-    W.GameItems.reset();
-    const has = cls => STAGE.all(n => n.cls().includes(cls));
-    const textOf = n => n.textContent;
+    W.Profile.set('B1'); W.GameItems.reset();
     W.Shell.go();
-    const shelfTiles = has('arc-tile');
-    ok(shelfTiles.length === 10 && shelfTiles[3].cls().includes('arc-convo-tile'), `the shelf has ${shelfTiles.length} tiles, wanted Verbos, Palabras, Frases, Conversaciones and the six grammar tiles`);
-    ok(['Verbos', 'Palabras', 'Frases'].every((nm, i) => shelfTiles[i] && textOf(shelfTiles[i]).indexOf(nm) !== -1),
-       'the tiles are not Verbos, Palabras, Frases in that order');
-    ok(has('arc-jugar').length === 1, 'the board has no big Jugar card');
-    ['arc-daily', 'arc-focus', 'arc-study', 'liga'].forEach(c =>
-      ok(has(c).length === 0, `the ${c} card is still on the board`));
-    ok(has('arc-level').length === 1, 'the level button is gone');
+    const tile = name => has('arc-tile').filter(n => n.children[0].textContent === name)[0];
+    ok(has('arc-main')[0].all(n => n.cls().includes('arc-tile')).map(n => n.children[0].textContent).join() === 'Verbs,Words,Phrases,Conversations', 'the main tiles are not Verbs, Words, Phrases, Conversations');
+    ok(has('arc-jugar').length === 1 && /^Play/.test(textOf(has('arc-jugar')[0])), 'the home has no big Play card');
+    ok(has('arc-row').map(textOf).map(s => s.replace(/\d.*| *voice.*/, '')).join() === 'All games,Progress,Settings', 'the home has no rows: ' + has('arc-row').map(textOf));
+    ok(!/r[ée]cord|racha|combo|[¿¡]/i.test(STAGE.textContent) && !has('arc-tchip').length, 'the home shows records, Spanish sentences or chips');
+    has('arc-row')[0].click(); ok(has('arc-tile').length === 6 && /El or la/.test(STAGE.textContent), 'All games does not list the six grammar games');
+    has('arc-back')[0].click(); ok(has('arc-jugar').length === 1, 'back from All games is not the home');
+    has('arc-row')[1].click(); ok(has('arc-tchip').length === W.TenseCheck.LADDER.length, 'Progress has no tense chips');
+    history.back(); ok(has('arc-jugar').length === 1, 'the phone\'s back did not go home');
+    has('arc-row')[2].click(); ok(/Game tones: on/.test(STAGE.textContent) && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
+    has('arc-back')[0].click();
 
-    // the sheet: two shapes, and a tense picker on Verbos only
-    shelfTiles[0].click();
+    // the sheet: ten calm questions first, and a tense picker on Verbs only
+    tile('Verbs').click();
     const modes = has('arc-mode');
-    ok(modes.length === 2 && /Tranquilo · 10 preguntas/.test(textOf(modes[0])) &&
-       /Contrarreloj · 60 s/.test(textOf(modes[1])), 'the sheet does not offer Tranquilo and Contrarreloj');
+    ok(modes.length === 2 && /^Ten questions/.test(textOf(modes[0])) && modes[0].cls().includes('on') && /^Against the clock/.test(textOf(modes[1])) && !modes[1].cls().includes('on'), 'the calm round is not first and highlighted');
     const chips = has('arc-chip').filter(n => !n.parentNode.cls().includes('arc-vmode'));
-    ok(chips.length === 2 + W.ENGINE.TENSES.length && /Todos los de tu nivel/.test(textOf(chips[0])),
-       `the tense picker has ${chips.length} chips`);
-    ok(chips[0].cls().includes('on'), '"Todos los de tu nivel" is not the default');
-    chips.filter(c => c.textContent === (W.ENGINE.TENSE_LABEL.condicional || 'condicional'))[0].click();
-    ok(JSON.stringify(JSON.parse(localStorage.getItem('fluidez.arcade')).tenses) === '["condicional"]',
-       'a tapped tense chip was not remembered');
-    ok(!has('arc-chip')[0].cls().includes('on'), '"Todos" still looks chosen after picking a tense');
-    STAGE.all(n => n.cls().includes('arc-back'))[0].click();
-    shelfTiles[1].click();
-    ok(!has('arc-chip').some(c => /Todos los de tu nivel/.test(textOf(c))), 'Palabras offers a tense picker');
+    ok(chips.length === 2 + W.ENGINE.TENSES.length && /All of your level/.test(textOf(chips[0])) && chips[0].cls().includes('on'), `the tense picker has ${chips.length} chips`);
+    chips.filter(c => /^Conditional(?! perfect)/.test(c.textContent))[0].click();
+    ok(JSON.stringify(JSON.parse(localStorage.getItem('fluidez.arcade')).tenses) === '["condicional"]', 'a tapped tense chip was not remembered');
+    has('arc-back')[0].click();
+    tile('Words').click();
+    ok(!has('arc-chip').some(c => /All of your level/.test(textOf(c))), 'Words offers a tense picker');
     {
       const tc = has('arc-chip');
-      ok(tc.length >= 16 && /Las más comunes/.test(textOf(tc[0])) && tc[0].cls().includes('on'),
-         `the Palabras theme row has ${tc.length} chips and "Las más comunes" is not the default`);
-      ok(/Conoces 0 de las 1\.000 palabras más comunes/.test(textOf(has('arc-progress')[0])), 'the Palabras sheet has no progress line');
-      const food = tc.filter(c => /Comida/.test(textOf(c)))[0];
-      ok(!!food, 'no Comida theme chip');
+      ok(tc.length >= 16 && /Commonest at your level/.test(textOf(tc[0])) && tc[0].cls().includes('on'), `the Words theme row has ${tc.length} chips`);
+      ok(/You know 0 of the 1 000 commonest words/.test(textOf(has('arc-progress')[0])), 'the Words sheet has no progress line');
+      const food = tc.filter(c => /^Food/.test(textOf(c)))[0];
+      ok(!!food, 'no Food theme chip');
       food.click();
       ok(JSON.parse(localStorage.getItem('fluidez.arcade')).wtheme === 'alimentacion', 'the theme choice was not remembered');
-      ok(/ en Comida/.test(textOf(has('arc-progress')[0])), 'the theme progress line is missing');
-      ok(!has('arc-chip')[0].cls().includes('on') && food.cls().includes('on'), 'the chosen theme does not look chosen');
+      ok(/ in Food/.test(textOf(has('arc-progress')[0])) && food.cls().includes('on'), 'the theme progress line is missing');
       {
-        // Prueba de palabras: endless, typed, right = learnt, "No la sé" = enrolled as new, resumes
+        // the word test: endless, typed, right = learnt, an accent slip is shown and asked again, "I don't know" = enrolled as new, resumes
+        W.Profile.set('A1'); W.GameItems.reset(); W.JuegosArcade.sheet(W.JuegosArcade.GAMES.filter(g => g.key === 'palabras')[0], true);
         const GL = W.GameItems.grindList().list;
         const real = global.setTimeout, q = [];
         global.setTimeout = fn => { q.push(fn); return q.length; };
         const flushQ = () => { while (q.length) q.shift()(); };
         localStorage.removeItem('fluidez.srs'); W.SRS._reset();
         W.SRS.learn(GL[3].id);
-        const btn = has('arc-wtbtn')[0];
-        ok(!!btn && /¿Ya sabes español\? Marca las que conoces/.test(textOf(btn)), 'no word-test button on the Palabras sheet');
-        btn.click();
+        const wbtn = () => has('arc-wtbtn').filter(b => /^Word test/.test(textOf(b)))[0];
+        ok(!!wbtn(), 'no word-test button on the Words sheet');
+        wbtn().click();
         const pr = () => has('arc-wt-prompt')[0].textContent;
         const inp = () => has('arc-wt-input')[0];
         const type = v => { inp().value = v; inp().dispatchEvent({ type: 'input' }); };
-        ok(pr() === GL[0].en && /^palabra 1 de /.test(has('arc-wt-rank')[0].textContent), 'the word test did not open on rank 1: ' + pr());
-        ok(/Llevas 0 marcadas como sabidas/.test(textOf(has('arc-wt-count')[0])), 'running count missing');
+        ok(pr() === GL[0].en && /^word 1 of /.test(has('arc-wt-rank')[0].textContent) && has('arc-wt-go').length === 1, 'the word test did not open on rank 1: ' + pr());
         type(GL[0].es); flushQ();
-        ok(W.SRS.isLearnt(GL[0].id) && pr() === GL[1].en, 'typing it right did not learn it and move on');
-        ok(/Llevas 1 marcadas/.test(textOf(has('arc-wt-count')[0])), 'running count did not move');
+        ok(W.SRS.isLearnt(GL[0].id) && pr() === GL[1].en && /1 marked/.test(textOf(has('arc-wt-count')[0])), 'typing it right did not learn it and move on');
         has('arc-wt-idk')[0].click();
-        ok(has('arc-wt-fb')[0].textContent === GL[1].es && W.SRS.isEnrolled(GL[1].id) && !W.SRS.isLearnt(GL[1].id), '"No la sé" did not show the answer and enrol the word');
-        flushQ();
-        ok(pr() === GL[2].en, 'did not move to rank 3');
-        inp().value = 'zzzz'; inp().dispatchEvent({ type: 'keydown', key: 'Enter', preventDefault() {} }); flushQ();
-        ok(W.SRS.isEnrolled(GL[2].id) && !W.SRS.isLearnt(GL[2].id) && pr() === GL[4].en, 'a wrong word was not enrolled, or the learnt rank 4 was not skipped');
-        has('arc-back')[0].click();                       // Terminar
-        ok(/Has marcado 1 palabra como sabidas/.test(textOf(has('arc-wt-sum')[0])), 'no summary on leaving');
+        ok(has('arc-wt-fb')[0].textContent.indexOf(GL[1].es) === 0 && W.SRS.isEnrolled(GL[1].id) && !W.SRS.isLearnt(GL[1].id), '"I don\'t know" did not show the answer and enrol the word');
+        has('arc-wt-next')[0].click();
+        ok(pr() === GL[2].en, 'Next did not move to rank 3');
+        inp().value = 'zzzz'; inp().dispatchEvent({ type: 'keydown', key: 'Enter', preventDefault() {} });
+        ok(W.SRS.isEnrolled(GL[2].id) && !W.SRS.isLearnt(GL[2].id), 'a wrong word was not enrolled');
+        has('arc-wt-next')[0].click();
+        ok(pr() === GL[4].en, 'the learnt rank 4 was not skipped');
+        has('arc-back')[0].click();                       // Finish
+        ok(/You marked 1 word as known/.test(textOf(has('arc-wt-sum')[0])), 'no summary on leaving');
         ok(JSON.parse(localStorage.getItem('fluidez.arcade')).wordTest.pos >= 4, 'the position was not remembered');
-        has('arc-wtbtn')[0].click();                       // Volver a Palabras
-        ok(/Conoces 2 de las 1\.000/.test(textOf(has('arc-progress')[0])), 'coverage after the test reads ' + textOf(has('arc-progress')[0]));
-        has('arc-wtbtn')[0].click();                       // test again
-        ok(pr() === GL[4].en && /Llevas 1 marcadas/.test(textOf(has('arc-wt-count')[0])), 'the word test did not resume at rank 5');
-        has('arc-back')[0].click(); has('arc-wtbtn')[0].click();
+        has('arc-wtbtn')[0].click();                       // Back to Words
+        wbtn().click();
+        ok(pr() === GL[4].en && /1 marked/.test(textOf(has('arc-wt-count')[0])), 'the word test did not resume at rank 5');
+        ok(W.GameItems.wordTestGrade({ es: 'la canción', en: 'song' }, 'la cancion') === 'near', 'a missing accent counts as known');
         global.setTimeout = real;
         localStorage.removeItem('fluidez.srs'); W.SRS._reset();
-        localStorage.removeItem('fluidez.arcade');
-        localStorage.removeItem('fluidez.arcade');
+        localStorage.setItem('fluidez.arcade', '{"placed":true}');
+        W.Profile.set('B1'); W.GameItems.reset();
       }
     }
-    STAGE.all(n => n.cls().includes('arc-back'))[0].click();
+    W.Shell.go();
 
     // timers and frames under the test's control from here
     const TQ = [], RAFQ = [];
@@ -1119,10 +822,9 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const frame = () => { RAFQ.splice(0).forEach(f => f()); };
     try {
       // Tranquilo: ten questions, a "n / 10" count, no clock, a record of its own
-      shelfTiles[0].click();
+      tile('Verbs').click();
       has('arc-mode')[0].click();
-      ok(JSON.parse(localStorage.getItem('fluidez.arcade')).mode === 't', 'the last shape was not remembered');
-      ok(/^1 \/ 10$/.test(has('g-secs')[0].textContent), `Tranquilo HUD reads "${has('g-secs')[0].textContent}"`);
+      ok(has('g-secs')[0].textContent === '1 of 10' && !has('g-scoreline').length, `the calm HUD reads "${has('g-secs')[0].textContent}"`);
       let answered = 0, guard = 0;
       while (!has('g-over').length && guard++ < 80) {
         // this loop only taps: forget right answers so nothing comes back typed
@@ -1133,7 +835,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         if (!opt) break;
         opt.click(); answered++; localStorage.removeItem('fluidez.srs'); flush();
       }
-      ok(has('g-over').length === 1, 'a Tranquilo round did not end');
+      ok(has('g-over').length === 1 && /of 10\s*right/.test(STAGE.textContent) && !/streak|combo|record/i.test(STAGE.textContent), 'a calm round did not end on right answers');
       ok(answered === 10, `a Tranquilo round asked ${answered} questions, not 10`);
       ok(W.GameScore.profileOf('verbos2:t').plays === 1 && W.GameScore.profileOf('verbos2:c').plays === 0,
          'a Tranquilo round was not filed under its own key');
@@ -1143,7 +845,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       T += 1000;
       W.Games.setListRenderer(function () { W.Shell.go(); });
       W.Shell.go();
-      has('arc-tile')[1].click();                       // Palabras
+      tile('Words').click();
       has('arc-mode')[1].click();
       const secs = () => has('g-secs')[0].textContent;
       ok(secs() === '60', `Contrarreloj starts at ${secs()}`);
@@ -1186,14 +888,13 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     W.Profile.set('A1'); GI.reset();
     let vs = draws('sverb', 120, { tapFirst: true });
     ok(vs.length >= 100, `only ${vs.length} of 120 Verbos draws dealt`);
-    ok(vs.every(i => i.topic === 'tense:presente' || i.topic === 'tense:imperativo'), 'an A1 Verbos round dealt a tense above A1 (the present and commands only)');
+    ok(vs.every(i => i.topic === 'tense:presente'), 'an A1 Verbos round dealt a tense above A1 (the present alone)');
     vs = vs.filter(i => i.topic === 'tense:presente');
     {
       // with the sentence bank, A1 deals its imperative sentences, which the band list used to give only to A2
       W.VERB_GAPS = REAL_VG; GI.reset();
       const withBank = draws('sverb', 300, { tapFirst: true });
-      ok(withBank.some(i => i.topic === 'tense:imperativo' && i.id.indexOf('vt:') === 0), 'A1 Verbos never dealt an imperative sentence from the bank');
-      ok(withBank.every(i => i.topic === 'tense:presente' || i.topic === 'tense:imperativo'), 'A1 Verbos with the bank dealt a tense above A1');
+      ok(withBank.every(i => i.topic === 'tense:presente'), 'A1 Verbos with the bank dealt a tense above A1');
       W.VERB_GAPS = []; GI.reset();
       // tenses taught up to the learner's place on the desk join the band's
       W.Hoy = { taughtTenses: () => ['preterito'] };
@@ -1214,9 +915,9 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const idxT = GI.index().byTense;
     const srsAll = {};
     Object.keys(idxT).forEach(t => idxT[t].forEach(r => { srsAll['vt:' + r.inf + ':' + r.tense] = { reps: 2, passed: true }; }));
-    localStorage.setItem('fluidez.srs', JSON.stringify(srsAll));
-    vs = draws('sverb', 80, {});
-    ok(vs.length > 60 && vs.every(i => i.play === 'type' && i.accept[0] === i.answer), 'verbs answered right are not asked typed');
+    localStorage.setItem('fluidez.srs', JSON.stringify(srsAll)); W.SRS._reset();
+    vs = draws('sverb', 80, {}).filter(i => i.kind === 'grammar');      // sentences; a tense with no sentence falls back to the bare form
+    ok(vs.length > 40 && vs.every(i => i.play === 'type' && i.accept[0] === i.answer), 'verbs answered right are not asked typed');
     ok(vs.every(i => i.options && i.options.indexOf(i.answer) !== -1), 'a typed verb item lost the options its revisit needs');
     localStorage.removeItem('fluidez.srs');
 
@@ -1289,7 +990,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       ok(a2.note === 'Because llover here.' && a2.noteAlt === 'Porque llover aqui.', 'A2 does not get the English reason first');
       W.Profile.set('B1'); GI.reset(); localStorage.removeItem('fluidez.vgrecent');
       const b1 = draws('sverb', 1, { tenses: ['presubj'] })[0];
-      ok(b1.note === 'Porque llover aqui.' && b1.noteAlt === 'Because llover here.', 'B1 does not get the Spanish reason first');
+      ok(b1.note === 'Because llover here.' && b1.noteAlt === 'Porque llover aqui.', 'B1 does not get the English reason first');
 
       // on screen: English hidden until asked; the reason only after a miss
       localStorage.removeItem('fluidez.vgrecent'); localStorage.removeItem('fluidez.srs');
@@ -1302,18 +1003,18 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       try {
         W.Games.setListRenderer(function () { W.Shell.go(); });
         W.Shell.go();
-        STAGE.all(n => n.cls().includes('arc-tile'))[0].click();
-        STAGE.all(n => n.cls().includes('arc-chip')).filter(c => /Todos/.test(c.textContent))[0].click();
-        STAGE.all(n => n.cls().includes('arc-chip')).filter(c => c.textContent === (W.ENGINE.TENSE_LABEL.presubj || 'presubj'))[0].click();
+        W.tileNamed('Verbs').click();
+        STAGE.all(n => n.cls().includes('arc-chip')).filter(c => /^All of your/.test(c.textContent))[0].click();
+        STAGE.all(n => n.cls().includes('arc-chip')).filter(c => /^Present subjunctive/.test(c.textContent))[0].click();
         STAGE.all(n => n.cls().includes('arc-mode'))[0].click();
         const on = c => STAGE.all(n => n.cls().includes(c));
         ok(on('g-sub').length === 1 && !/English of/.test(on('g-sub')[0].textContent), 'the English is on screen before it is asked for');
         on('g-peek')[0].click();
-        ok(/English of llover/.test(on('g-sub')[0].textContent), 'ver en inglés did not reveal the English');
+        ok(/English of llover/.test(on('g-sub')[0].textContent), 'English did not reveal the English');
         const wrong = on('g-opt').filter(o => o.textContent !== 'llueva')[0];
         wrong.click();
         const fb = on('g-correct')[0];
-        ok(!!fb && /llueva/.test(fb.textContent) && /Porque llover aqui\./.test(fb.textContent) && /English of llover/.test(fb.textContent), 'the miss box lacks the answer, the Spanish reason or the English');
+        ok(!!fb && /llueva/.test(fb.textContent) && /Because llover here\./.test(fb.textContent) && /English of llover/.test(fb.textContent), 'the miss box lacks the answer, the reason or the English');
         on('g-peek').filter(b => /English/.test(b.textContent))[0].click();
         ok(/Because llover here\./.test(on('g-correct')[0].textContent), 'the other-language reason is not one tap away');
         on('g-exit')[0].click(); while (q2.length) q2.shift()();
@@ -1526,7 +1227,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         ok(W.SRS.isEnrolled(G[3].id) && !W.SRS.isLearnt(G[3].id) && !W.SRS.passed(G[3].id) && !W.SRS.isDue(G[3].id),
            'a missed word-test word is not enrolled as new');
         const st2 = { asked: 0, newN: 0, used: {} };
-        ok(GI.coverage(null).n === 3, 'coverage after the word test ' + GI.coverage(null).n);
+        ok(GI.coverage(null).n === 2, 'coverage counts the two learnt, not the one right on one day only: ' + GI.coverage(null).n);
         localStorage.removeItem('fluidez.srs'); W.SRS._reset();
       }
 
@@ -1653,7 +1354,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
         localStorage.setItem('fluidez.srs', JSON.stringify(sn));
         const ni = playP(1, { count: 10, gkind: 'sphrase' }, fresh())[0];
         ok(ni.answer === withNote.es && ni.note === withNote.note && ni.noteOnRight, 'a phrase note is not on the item');
-        const gr = fs.readFileSync(path.join(ROOT, 'js/gameround.js'), 'utf8');
+        const gr = fs.readFileSync(path.join(ROOT, 'shared/round.js'), 'utf8');
         ok(/item\.noteOnRight && item\.note/.test(gr) && /item\.note \|\|/.test(gr), 'the round does not show a phrase note after a right answer and a miss');
       }
 
@@ -1699,11 +1400,8 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     localStorage.removeItem('fluidez.arcade');
     localStorage.removeItem('fluidez.games');
     W.Profile.set('B1'); GI.reset();
-    W.arcadeFull = true;
     W.Shell.go();
   }
-
-  console.log('  board drew ' + tiles.length + ' tiles; stats panel renders and returns');
 }
 
 /* ---- stage 4: Tu progreso, the weekly check, tense cards, the deep link ------
@@ -1732,11 +1430,11 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   });
   const realCards = W.TENSE_CARDS;
   W.TENSE_CARDS = FIX;
-  W.arcadeFull = false;
   reset(); W.Profile.set('B1'); GI.reset();
   let seed4 = 7;
   const rng4 = () => { seed4 = (seed4 * 1103515245 + 12345) & 0x7fffffff; return seed4 / 0x7fffffff; };
-  const gapOf = prompt => W.VERB_GAPS.filter(x => x.q.replace(/___+/g, '＿＿＿') === prompt.replace(/\s*$/, ''))[0];
+  const shown = q => { const m = /___+\s*\(([^()]*)\)/.exec(q); return (m ? q.slice(0, m.index) + '＿＿＿' + q.slice(m.index + m[0].length) : q).replace(/___+/g, '＿＿＿') + (m ? m[1] : ''); };
+  const gapOf = prompt => W.VERB_GAPS.filter(x => shown(x.q) === prompt)[0];
 
   /* the mapping: every tense has a lesson, and the lesson exists */
   {
@@ -1771,18 +1469,17 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(wp.themes.length === GI.grindThemes().length, 'the detail view would miss a theme');
     ok(TCk.verbsKnown() === 2, `verbos conocidos: ${TCk.verbsKnown()}, wanted 2 (llegar, comer)`);
     ok(TCk.phraseProgress().n === 12, 'phrases known miscounted');
-    W.Shell.go();
+    W.JuegosArcade.board(); W.JuegosArcade.progressPage();
     const txt = STAGE.textContent;
-    ok(/Tu progreso/.test(txt) && /820 de 1\.000/.test(txt), 'the board has no Palabras progress row');
-    ok(/2 verbos conocidos/.test(txt), 'the board has no verb count');
-    ok(new RegExp('12 de ' + String(TCk.phraseProgress().of).replace(/(\d)(?=(\d{3})$)/, '$1.')).test(txt), 'the board has no Frases row');
+    ok(/Progress/.test(txt) && /820 of 1 000/.test(txt), 'Progress has no words row');
+    ok(/2 verbs known/.test(txt), 'Progress has no verb count');
+    ok(new RegExp('12 of ' + TCk.phraseProgress().of).test(txt), 'Progress has no phrases row');
     ok(has('arc-tchip').length === 15 && has('arc-tchip').every(c => c.getAttribute('data-s') === 'sin'), 'unchecked tenses should all read sin probar');
-    btn(/^Palabras/) ; // the row is the button
     STAGE.all(n => n.cls().includes('arc-prow') && n.tagName === 'BUTTON')[0].click();
     ok(has('arc-drow').length === 3 + wp.themes.length, 'the words detail does not list 3 milestones plus every theme');
-    ok(/920 de 2\.000/.test(STAGE.textContent), 'the words detail lacks the 2.000 line');
+    ok(/920 of 2 000/.test(STAGE.textContent), 'the words detail lacks the 2.000 line');
     STAGE.all(n => n.cls().includes('arc-back'))[0].click();
-    ok(has('arc-prog').length === 1, 'back from the words detail did not restore the board');
+    ok(has('arc-prog').length === 1, 'back from the words detail did not restore Progress');
   }
 
   /* when the check is offered */
@@ -1790,22 +1487,22 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     reset();
     const T0 = 1.8e12, DAY = 86400000;
     ok(TCk.due(T0) === false, 'offered with no rounds played');
-    for (let i = 0; i < 2; i++) GS.record('verbos2:t', { score: 100, combo: 1, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
-    ok(TCk.due(T0) === false, 'offered after 2 rounds');
-    ok(TCk.due(T0 + 6 * DAY) === false && TCk.due(T0 + 7 * DAY) === true, 'not offered a week after first open with few rounds');
+    for (let i = 0; i < 4; i++) GS.record('verbos2:t', { score: 7, combo: 0, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
+    ok(TCk.due(T0) === false && TCk.answered() === 40, 'offered after 40 answers');
     GS.record('jugar:c', { score: 100, combo: 1, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
-    ok(TCk.playedRounds() === 3 && TCk.due(T0) === true, 'not offered after never checking and 3 rounds');
+    ok(TCk.answered() === TCk.ENOUGH && TCk.due(T0) === true, 'not offered after fifty answers');
     W.Shell.go();
-    ok(has('arc-check').length === 1 && /Chequeo semanal/.test(STAGE.textContent), 'the board shows no check card when due');
-    ok(!!btn(/^Empezar$/) && !!btn(/^Más tarde$/), 'the check card lacks its two buttons');
+    ok(has('arc-check').length === 1 && /Weekly check/.test(STAGE.textContent) && !has('arc-guided').length, 'the home shows no check card when due, or dims');
+    ok(!!btn(/^Start the check$/) && !!btn(/^Later$/), 'the check card lacks its two buttons');
     const jIx = STAGE.all(n => true).indexOf(has('arc-jugar')[0]), cIx = STAGE.all(n => true).indexOf(has('arc-check')[0]),
       gIx = STAGE.all(n => true).indexOf(has('arc-grid')[0]);
-    ok(cIx < jIx && jIx < gIx, 'the check card is not above Jugar');
-    btn(/^Más tarde$/).click();
-    ok(has('arc-check').length === 0, 'the card stayed after Más tarde');
+    ok(cIx < jIx && jIx < gIx, 'the check card is not under Today and above Play');
+    btn(/^Later$/).click();
+    ok(has('arc-check').length === 0, 'the card stayed after Later');
     const sn = JSON.parse(localStorage.getItem('fluidez.tensecheck')).snooze;
     ok(sn > Date.now() + 0.9 * DAY && sn < Date.now() + 1.1 * DAY, 'the snooze is not a day');
     ok(TCk.due(Date.now() + 0.5 * DAY) === false && TCk.due(Date.now() + 1.1 * DAY) === true, 'the snooze does not end after a day');
+    GS.record('verbos2:t', { score: 7, combo: 0, band: 'B1', run: 1, seen: 60, right: 7, ms: 60000 });
     localStorage.setItem('fluidez.tensecheck', JSON.stringify({ at: T0 - 6 * DAY, res: {} }));
     ok(TCk.due(T0) === false, 'offered 6 days after a check');
     localStorage.setItem('fluidez.tensecheck', JSON.stringify({ at: T0 - 7 * DAY, res: {} }));
@@ -1857,6 +1554,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(s.suggested === 'C1' && s.nextTense === null, `perfect check: suggested ${s.suggested}, next ${s.nextTense}`);
     const saved = JSON.parse(localStorage.getItem('fluidez.tensecheck'));
     ok(saved.at === 1.8e12 && saved.res.presente === 'dominado' && saved.res.pluscsubj === 'dominado', 'the result was not saved');
+    GS.record('verbos2:t', { score: 7, combo: 0, band: 'B1', run: 1, seen: 60, right: 50, ms: 60000 });
     ok(!TCk.due(1.8e12 + 6 * 86400000) && TCk.due(1.8e12 + 7 * 86400000), 'the next check is not a week away');
     const srs = JSON.parse(localStorage.getItem('fluidez.srs') || '{}');
     ok(Object.keys(srs).some(id => /^vt:/.test(id) && srs[id].reps > 0), 'the check wrote nothing to the SRS');
@@ -1867,12 +1565,15 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(s.done && !s.allRun && Object.keys(s.res).join() === GI.tensesForBand('A1').join(), 'the A1 weekly check went past the A1 tenses: ' + Object.keys(s.res));
     ok(s.nextTense === 'preterito', 'after the A1 tenses the next tense is not the preterite: ' + s.nextTense);
 
-    // two misses end it at once, with no third question; a beginner who knows nothing answers two
+    // misses never stop it; the learner may
     s = run(() => false);
-    ok(s.stopped && s.stopAt === 'presente' && s.score.presente === '0/2' && Object.keys(s.res).join() === 'presente', 'two misses did not stop the check at once');
-    s = run((t, i) => t === 'presente' || (t === 'preterito' ? i === 0 : false), { all: true });
-    ok(s.stopped && Object.keys(s.res).join() === 'presente,preterito' && s.score.preterito === '1/3', 'did not stop at the first tense with two misses: ' + Object.keys(s.res));
-    ok(s.res.presente === 'dominado' && s.res.preterito === 'aprender', '1/3 must be por aprender');
+    ok(!s.stopped && s.score.presente === '0/3' && s.res.presente === 'aprender', 'misses stopped the check');
+    reset();
+    s = TCk.session(rng4, { at: 1.8e12, all: true });
+    for (let i = 0; i < 6; i++) { const g = s.item(); s.answer(s.tense() === 'presente' || i === 3 ? g.a : g.o.filter(x => x !== g.a)[0]); s.next(); }
+    s.stop();
+    ok(s.done && s.stopped && Object.keys(s.res).join() === 'presente,preterito' && s.score.preterito === '1/3', 'stop() did not end it with what was answered: ' + Object.keys(s.res));
+    ok(s.res.presente === 'dominado' && s.res.preterito === 'aprender', '1/3 must be to learn');
     ok(s.suggested === 'A1' && s.nextTense === 'preterito', `stopped check: suggested ${s.suggested}, next ${s.nextTense}`);
     ok(TCk.statuses().perfecto === 'sin' && TCk.statuses().preterito === 'aprender', 'tenses not reached are not sin probar');
 
@@ -1882,7 +1583,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
 
     // a later weekly check keeps what an earlier one found, and rechecks it
     W.Profile.set('A1');
-    run((t, i) => t !== 'imperfecto' || i === 0, { all: true });           // imperfecto 1/3 stops the full run
+    run((t, i) => t !== 'imperfecto' || i === 0, { all: true });           // imperfecto 1/3
     s = run(() => true, null, true);
     ok(Object.keys(s.res).indexOf('preterito') !== -1 && s.res.imperfecto === 'dominado', 'the weekly check did not recheck tenses an earlier check rated');
     W.Profile.set('B1');
@@ -1912,71 +1613,71 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     localStorage.setItem('fluidez.tensecheck', JSON.stringify({ first: Date.now() }));
     W.Shell.go();
     ok(W.Profile.current() === 'A2', 'the board did not move the level up on its own');
-    ok(has('arc-guided').length === 1 && has('arc-spot').length === 1 && /Subes a A2/.test(has('arc-spot')[0].textContent) && /Haz esto ahora/.test(has('arc-spot')[0].textContent),
-       'the move up is not spotlit');
-    ok(/100 respuestas bien en el presente/.test(has('arc-spot-why')[0].textContent), 'the spotlight does not say why');
-    btn(/^Quedarme en A1$/).click();
-    ok(W.Profile.current() === 'A1' && TCk.moveUp() === null && !has('arc-guided').length, 'Quedarme did not hold the level back');
+    ok(!has('arc-guided').length && has('arc-say').length === 1 && /You move up to A2/.test(has('arc-say')[0].textContent), 'the move up is not told, or dims the home');
+    ok(/100 right answers in Name presente/.test(has('arc-spot-why')[0].textContent), 'the card does not say why: ' + has('arc-spot-why')[0].textContent);
+    btn(/^Stay at A1$/).click();
+    ok(W.Profile.current() === 'A1' && TCk.moveUp() === null && !has('arc-say').length, 'Stay did not hold the level back');
     ok(TCk.moveUp(Date.now() + 8 * 86400000) === 'A2', 'the hold did not end after a week');
     // take it this time: the card for the new tense, with its practice button spotlit
     localStorage.setItem('fluidez.tensecheck', JSON.stringify({ first: Date.now() }));
     W.Shell.go();
-    btn(/^Ver Pretérito/).click();
-    ok(has('arc-tcard').length === 1 && has('arc-spot').length === 1 && /Ahora, practícalo/.test(has('arc-spot')[0].textContent), 'the new tense card does not point at its practice');
+    btn(/^See Name preterito/).click();
+    ok(has('arc-tcard').length === 1 && /Practise: Name preterito/.test(STAGE.textContent), 'the new tense card has no practice');
     W.Profile.set('B1');
   }
 
   /* the check through the screen */
   {
     reset(); W.Profile.set('B1');
-    for (let i = 0; i < 3; i++) GS.record('verbos2:t', { score: 100, combo: 1, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
+    for (let i = 0; i < 5; i++) GS.record('verbos2:t', { score: 7, combo: 0, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
     const sweep = (rightFor) => {
       let guard = 0;
       while (has('arc-check-q').length && guard++ < 100) {
         const g = gapOf(has('arc-check-q')[0].textContent);
         ok(!!g, 'the check showed a sentence that is not in the bank');
         const t = g.t;
-        ok(has('arc-check-pos')[0].textContent.indexOf(W.ENGINE.TENSE_LABEL[t] || 'subjuntivo') !== -1 || t === 'pluscsubj', 'the check header names another tense');
+        ok(has('arc-check-pos')[0].textContent.indexOf('Name ' + t) !== -1, 'the check header names another tense');
         const o = has('g-opt');
         ok(o.length === g.o.length, 'the check offers the wrong number of options');
         const want = rightFor(t) ? g.a : g.o.filter(x => x !== g.a)[0];
         o.filter(b => b.textContent === want)[0].click();
         ok(has('g-opt').filter(b => b.cls().includes('right')).length === 1, 'the right answer is not marked');
-        btn(/^Seguir$/).click();
+        btn(/^Next$/).click();
       }
     };
     W.Shell.go();
-    btn(/^Empezar$/).click();
+    btn(/^Start the check$/).click();
     ok(has('arc-check-q').length === 1 && !has('g-secs').length, 'the check shows no question, or shows a clock');
     sweep(() => true);
-    ok(/Tu chequeo/.test(STAGE.textContent) && has('arc-tchip').filter(c => c.getAttribute('data-s') === 'dominado').length === GI.tensesForBand('B1').length,
+    ok(/Your check/.test(STAGE.textContent) && has('arc-tchip').filter(c => c.getAttribute('data-s') === 'dominado').length === GI.tensesForBand('B1').length,
        'the B1 weekly check did not cover exactly the B1 tenses');
-    btn(/^Probar también los tiempos de más arriba$/).click();
+    btn(/^Try the ones above your level too$/).click();
     sweep(() => true);
-    ok(/Tu chequeo/.test(STAGE.textContent) && has('arc-tchip').length === 15 && has('arc-tchip').every(c => c.getAttribute('data-s') === 'dominado'),
+    ok(/Your check/.test(STAGE.textContent) && has('arc-tchip').length === 15 && has('arc-tchip').every(c => c.getAttribute('data-s') === 'dominado'),
        'the results do not show fifteen dominado chips');
-    ok(/Subes a C1/.test(STAGE.textContent) && W.Profile.current() === 'C1', 'a clean full check did not move the level up on its own');
-    btn(/^Quedarme en B1$/).click();
-    ok(W.Profile.current() === 'B1' && /Te quedas en B1/.test(STAGE.textContent), 'Quedarme did not put the level back');
+    ok(/You move up to C1/.test(STAGE.textContent) && W.Profile.current() === 'C1', 'a clean full check did not move the level up on its own');
+    btn(/^Stay at B1$/).click();
+    ok(W.Profile.current() === 'B1' && /You stay at B1/.test(STAGE.textContent), 'Quedarme did not put the level back');
     W.Profile.set('C1');
     ok(has('arc-next').length === 0, 'a next tense is offered after a perfect check');
     W.Profile.set('B1');
 
     // a failing check: next tense, its card, the practice round, the lesson link
     reset();
-    for (let i = 0; i < 3; i++) GS.record('verbos2:t', { score: 100, combo: 1, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
+    for (let i = 0; i < 5; i++) GS.record('verbos2:t', { score: 7, combo: 0, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
     W.Shell.go();
-    btn(/^Empezar$/).click();
+    btn(/^Start the check$/).click();
     sweep(t => t === 'presente');
-    ok(/Paramos en Pretérito/.test(STAGE.textContent), 'the stop is not explained');
-    ok(!!btn(/^Mantener$/) && /encajas en A1/.test(STAGE.textContent), 'no Mantener / A1 suggestion');
-    btn(/^Mantener$/).click();
+    ok(!!btn(/^Keep B1$/) && /you fit A1/.test(STAGE.textContent), 'no Keep / A1 suggestion');
+    btn(/^Keep B1$/).click();
     ok(W.Profile.current() === 'B1', 'Mantener changed the level');
     const nx = has('arc-next')[0];
-    ok(!!nx && /Siguiente tiempo: Pretérito/.test(nx.textContent), 'the next tense is not Pretérito');
+    ok(!!nx && /Next to learn: Name preterito/.test(nx.textContent), 'the next tense is not the preterite');
     nx.click();
+    ok(/Name preterito/.test(STAGE.textContent) && /Habits: always/.test(STAGE.textContent), 'the card is not in English first');
+    btn(/^ES$/).click();
     const card = STAGE.textContent;
-    ok(/Nombre preterito/.test(card), 'the card is not in Spanish at B1');
+    ok(/Hábitos/.test(card), 'the toggle does not show the Spanish');
     ok(has('arc-when')[0].all(n => n.tagName === 'LI').length === 2, 'the card does not list the when lines');
     ok(has('arc-when')[0].all(n => n.tagName === 'B').map(n => n.textContent).join() === 'siempre,a veces', 'starred words are not bold');
     const irrTabs = has('arc-irr-tab');
@@ -1988,16 +1689,16 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(/Ojo: tengo/.test(card) && /No lo confundas con otro/.test(card), 'irregular or contrast missing');
     const lesson = has('arc-lesson')[0];
     ok(!!lesson && lesson.getAttribute('href') === '../desk/es/index.html#/grammar/preterito', 'the lesson link is missing or wrong');
-    ok(!!btn(/^Practicar Nombre preterito · 10 preguntas/), 'the practice button is missing');
+    ok(!!btn(/^Practise: Name preterito · 10 questions/), 'the practice button is missing');
     btn(/^EN$/).click();
     ok(/Name preterito/.test(STAGE.textContent) && JSON.parse(localStorage.getItem('fluidez.arcade')).cl === 'en', 'the language toggle did not switch to English');
     ok(/Habits: always/.test(STAGE.textContent), 'the English when line is missing');
-    btn(/^Practicar Name preterito · 10 preguntas/).click();
-    ok(/^1 \/ 10$/.test(has('g-secs')[0].textContent), 'the practice round is not Tranquilo with ten questions');
+    btn(/^Practise: Name preterito · 10 questions/).click();
+    ok(/^1 of 10$/.test(has('g-secs')[0].textContent), 'the practice round is not calm with ten questions');
     const q1 = has('g-prompt')[0].textContent.replace(/\s*\([^()]*\)\s*$/, '');
     ok(W.VERB_GAPS.some(x => x.t === 'preterito' && x.q.replace(/___+/g, '＿＿＿').indexOf(q1.slice(0, 20)) === 0), 'the practice round dealt another tense: ' + q1);
     const x = has('g-exit')[0]; if (x) x.click();
-    ok(/Tu progreso/.test(STAGE.textContent), 'leaving the practice round did not return to the board');
+    ok(has('arc-start').length === 1 && /Tenses/.test(STAGE.textContent), 'leaving the practice round did not return to the sheet of Verbs');
     ok(JSON.parse(localStorage.getItem('fluidez.arcade')).tenses === undefined, 'the practice round changed the saved tense picker');
   }
 
@@ -2005,15 +1706,15 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   {
     reset(); W.Profile.set('B1');
     W.Shell.go();
-    STAGE.all(n => n.cls().includes('arc-tile'))[0].click();
+    W.tileNamed('Verbs').click();
     ok(has('arc-chipq').length === W.ENGINE.TENSES.length + 1, `${has('arc-chipq').length} "?" buttons on the sheet`);
     has('arc-chipq')[0].click();
-    ok(/Nombre presente/.test(STAGE.textContent), 'the "?" did not open the card');
+    ok(/Name presente/.test(STAGE.textContent), 'the "?" did not open the card');
     delete W.TENSE_CARDS;
     W.Shell.go();
-    STAGE.all(n => n.cls().includes('arc-tile'))[0].click();
+    W.tileNamed('Verbs').click();
     ok(has('arc-chipq').length === 0, 'the "?" shows without cards');
-    STAGE.all(n => n.cls().includes('arc-back'))[0].click();
+    W.JuegosArcade.board(); W.JuegosArcade.progressPage();
     ok(has('arc-tchip').length === 15 && has('arc-tchip').every(c => !c._on.click), 'chips are tappable with no cards');
     W.Profile.set('A1');
     // the full flow still works without TENSE_CARDS: the next tense goes straight to practice
@@ -2032,27 +1733,29 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   const noDash = s => !/[–—]/.test(s) && !/ [-‐] /.test(s);
   ok(!!CV && Array.isArray(W.ES_CONVOS) && W.ES_CONVOS.length >= 10, 'ESConvo and data/conversations.js are loaded');
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.convos', 'fluidez.games', 'fluidez.errors'].forEach(k => localStorage.removeItem(k));
-  CV._reset(); W.SRS._reset(); W.arcadeFull = false; W.Profile.set('C1'); GI.reset();
+  CV._reset(); W.SRS._reset(); W.Profile.set('C1'); GI.reset();
   W.Games.setListRenderer(function () { W.Shell.go(); });
-  const frasesTile = () => { W.Shell.go(); has('arc-tile')[2].click(); };
+  const frasesTile = () => { W.Shell.go(); W.tileNamed('Phrases').click(); };
+  const lab = n => { const e = n.all(c => c.cls().includes('bi-en'))[0]; return (e || n).textContent; };      // a label's English
   const fchips = () => has('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON');
-  const chip = t => fchips().filter(c => c.textContent === t)[0];
+  const chip = t => fchips().filter(c => lab(c) === t)[0];
   const themes = Object.keys(GI.phraseList().byTheme);
   const th = id => GI.phraseList().list.filter(e => e.id === id)[0].th;
   const FA = ['alimentacion', 'viajes'];
 
   // ---- the topic focus ----
   frasesTile();
-  ok(fchips()[0].textContent === 'Todos los temas' && fchips().length === 1 + themes.length, 'the Frases sheet has Todos los temas and one chip per theme');
-  ok(fchips()[0].cls().includes('on') && /^Conoces 0 de las \d[\d.]* frases más comunes$/.test(has('arc-progress-all')[0].textContent), 'no focus: the plain coverage line');
-  ok(fchips().some(c => c.textContent === 'Comida') && fchips().some(c => c.textContent === 'Viajes') && fchips().some(c => c.textContent === 'Básicas'), 'chips use the theme labels');
-  chip('Comida').click(); chip('Viajes').click();
+  ok(fchips()[0].textContent === 'All topics' && fchips().length === 1 + themes.length, 'the Frases sheet has Todos los temas and one chip per theme');
+  ok(fchips()[0].cls().includes('on') && /^You know 0 of the \d+ commonest phrases$/.test(has('arc-progress-all')[0].textContent), 'no focus: the plain coverage line');
+  const FOOD = W.THEMES.find(x => x.id === 'alimentacion').en, TRIP = W.THEMES.find(x => x.id === 'viajes').en;
+  ok(!!chip(FOOD) && !!chip(TRIP) && !!chip('Basics'), 'chips use the English theme names');
+  chip(FOOD).click(); chip(TRIP).click();
   ok(JSON.stringify(JSON.parse(localStorage.getItem('fluidez.arcade')).pfocus) === JSON.stringify(FA), 'the focus is kept in fluidez.arcade, and the chips multi-select');
   { const own = GI.phraseList().list.filter(e => FA.indexOf(e.th) !== -1).length;
-    ok(has('arc-progress-all')[0].textContent === 'Conoces 0 de ' + own + ' frases en estos temas', 'the coverage line counts only the chosen topics and says so: ' + has('arc-progress-all')[0].textContent); }
-  ok(fchips().filter(c => c.cls().includes('on')).map(c => c.textContent).sort().join() === 'Comida,Viajes', 'the chosen chips are on');
+    ok(has('arc-progress-all')[0].textContent === 'You know 0 of ' + own + ' phrases in these topics', 'the coverage line counts only the chosen topics and says so: ' + has('arc-progress-all')[0].textContent); }
+  ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === [FOOD, TRIP].sort().join(), 'the chosen chips are on');
   has('arc-back')[0].click(); frasesTile();
-  ok(fchips().filter(c => c.cls().includes('on')).map(c => c.textContent).sort().join() === 'Comida,Viajes', 'the focus persists across screens');
+  ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === [FOOD, TRIP].sort().join(), 'the focus persists across screens');
   { // the grind deals only the chosen themes
     localStorage.removeItem('fluidez.srs'); W.SRS._reset(); GI.reset();
     const seen = new Set(), st = { asked: 0, newN: 0, used: {} };
@@ -2066,7 +1769,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(all.size > 2, 'no focus deals from every theme');
   }
   { // Mis frases: pick your own phrases, and the round asks only those
-    has('arc-wtbtn').filter(b => b.textContent === 'Elige tus frases')[0].click();
+    has('arc-wtbtn').filter(b => b.textContent === 'Choose your own phrases')[0].click();
     const rows = has('arc-known-row'), box = r => r.all(c => c.tagName === 'INPUT')[0];
     ok(rows.length === GI.phraseList().list.length && rows.every(r => !box(r).checked), 'the pick screen lists every phrase, none ticked');
     const L = GI.phraseList().list, picks = [L[5].id, L[40].id, L[90].id];
@@ -2076,8 +1779,8 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(JSON.stringify(arc.pmine.slice().sort()) === JSON.stringify(picks.slice().sort()), 'ticks go on your own list: ' + JSON.stringify(arc.pmine));
     ok(arc.pfocus.indexOf('mine') !== -1 && picks.every(id => !W.SRS.isLearnt(id)), 'the Mis frases topic turns on, and nothing is marked known');
     frasesTile();
-    ok(!!chip('Mis frases (3)') && chip('Mis frases (3)').cls().includes('on'), 'the sheet shows Mis frases (3), on');
-    chip('Comida').click(); chip('Viajes').click();
+    ok(!!chip('My phrases (3)') && chip('My phrases (3)').cls().includes('on'), 'the sheet shows My phrases (3), on');
+    chip(FOOD).click(); chip(TRIP).click();
     let got = null; const run = W.GameRound.run; W.GameRound.run = (h, cfg) => { got = cfg; };
     try { has('arc-mode')[0].click(); } finally { W.GameRound.run = run; }
     ok(got && JSON.stringify(got.themes.slice().sort()) === JSON.stringify(picks.map(id => 'id:' + id).sort()), 'the round gets only your phrases: ' + JSON.stringify(got && got.themes));
@@ -2097,7 +1800,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       if (hi) { const stH = { asked: 0, newN: 0, used: {} }; const it = GI.next('sphrase', 1, rng, { grind: stH, count: 10, gkind: 'sphrase', themes: ['id:' + hi.id] });
         ok(it && it.id === hi.id, 'a phrase you picked is dealt even above your level'); }
     }
-    frasesTile(); chip('Mis frases (3)').click(); chip('Comida').click(); chip('Viajes').click();
+    frasesTile(); chip('My phrases (3)').click(); chip(FOOD).click(); chip(TRIP).click();
     ok(JSON.stringify(JSON.parse(localStorage.getItem('fluidez.arcade')).pfocus) === JSON.stringify(FA), 'Mis frases toggles off like any topic, and the list stays');
   }
   { // the round config carries it; the Jugar mix does not
@@ -2114,16 +1817,16 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   // ---- the conversations: the fourth tile, opening every conversation, with voices ----
   const cvTile = () => { W.Shell.go(); has('arc-convo-tile')[0].click(); };
   W.Shell.go();
-  ok(has('arc-convo-tile').length === 1 && has('arc-grid')[0].all(n => n.cls().includes('arc-tile')).length === 4 && has('arc-grid')[0].all(n => n.cls().includes('arc-tile'))[3] === has('arc-convo-tile')[0], 'Conversaciones is the fourth tile, after Verbos, Palabras and Frases');
-  ok(/Conversaciones/.test(has('arc-convo-tile')[0].textContent) && /0 de \d+/.test(has('arc-convo-tile')[0].textContent), 'the tile names itself and counts the passed ones: ' + has('arc-convo-tile')[0].textContent);
+  ok(has('arc-convo-tile').length === 1 && has('arc-main')[0].all(n => n.cls().includes('arc-tile')).length === 4 && has('arc-main')[0].all(n => n.cls().includes('arc-tile'))[3] === has('arc-convo-tile')[0], 'Conversaciones is the fourth tile, after Verbos, Palabras and Frases');
+  ok(/^ConversationsConversaciones/.test(has('arc-convo-tile')[0].textContent), 'the tile names itself and counts the passed ones: ' + has('arc-convo-tile')[0].textContent);
   frasesTile();
   ok(has('cv-row').length === 0 && !has('arc-convos').length && has('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, 'the Frases sheet keeps just its two modes');
   cvTile();
   ok(has('cv-row').length === W.ES_CONVOS.length && /Conversaciones/.test(STAGE.textContent), 'the tile lists every conversation');
-  ok(has('cv-row').every(r => /A1|A2|B1/.test(r.textContent) && r.textContent.indexOf('hecha') === -1 && /tú/.test(r.textContent)), 'each row shows its title, band and role, no tick yet');
+  ok(has('cv-row').every(r => /A1|A2|B1/.test(r.textContent) && r.textContent.indexOf('done') === -1 && /you/.test(r.textContent)), 'each row shows its title, band and role, no tick yet');
   ok(noDash(STAGE.textContent), 'no dashes on the conversations screen');
   W.Shell.go(); frasesTile();
-  chip('Comida').click(); chip('Viajes').click();
+  chip(FOOD).click(); chip(TRIP).click();
 
   // ---- the screen ----
   const first = W.ES_CONVOS[0];
@@ -2133,7 +1836,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ok(has('cv-bubble').length === first.lines.length && has('cv-me').length === mine && has('cv-them').length === first.lines.length - mine, 'every line is a bubble, the learner on one side');
   ok(has('cv-en').length === first.lines.length && has('cv-bubble').every(b => b.all(n => n.cls().includes('cv-en')).length === 1), 'the English is under each line');
   ok(has('cv-me').every(b => b.all(n => n.cls().includes('cv-es')).length === 1) && STAGE.textContent.indexOf(first.lines[0].es) !== -1, 'the Spanish is in the bubble');
-  ok(/Practica tu parte/.test(STAGE.textContent) && /tú, hablando con /.test(STAGE.textContent) && /Elige la frase correcta/.test(STAGE.textContent), 'title, roles and the practise button');
+  ok(/Practise your part/.test(STAGE.textContent) && /you, talking to /.test(STAGE.textContent) && /Pick the right line/.test(STAGE.textContent), 'title, roles and the practise button');
   ok(noDash(STAGE.textContent), 'no dashes on the conversation screen');
   { // the voices: a speaker on every recorded line, and Escuchar todo
     ok(has('cv-spk').length === first.lines.length && has('cv-playall').length === 1, 'a speaker on every line and one Escuchar todo: ' + has('cv-spk').length);
@@ -2157,13 +1860,13 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const keep = W.ES_CONVOS;
     W.ES_CONVOS = keep.concat([Object.assign({}, first, { id: 'fx-man', roles: { a: 'You (a man)', b: 'Laura' } }), Object.assign({}, first, { id: 'fx-cust', roles: { a: 'Customer', b: 'Waiter' } })]);
     CV.open('fx-man');
-    ok(/tú \(a man\), hablando con Laura/.test(STAGE.textContent) && /Practica tu parte/.test(STAGE.textContent), 'a You role reads tú, the bracket kept');
+    ok(/you \(a man\), talking to Laura/.test(STAGE.textContent) && /Practise your part/.test(STAGE.textContent), 'a You role reads tú, the bracket kept');
     CV.open('fx-cust');
-    ok(/tu papel: Cliente, hablando con Mesero/.test(STAGE.textContent) && /Practica tu papel: Cliente/.test(STAGE.textContent), 'another role is named');
+    ok(/your role: Customer, talking to Waiter/.test(STAGE.textContent) && /Practise: your role: Customer/.test(STAGE.textContent), 'another role is named');
     const flip = Object.assign({}, first, { id: 'fx-flip', you: 'b', roles: { a: 'Waiter', b: 'You' } });
     W.ES_CONVOS = keep.concat([flip]);
     const fi = CV.items('fx-flip', 'pick', rng);
-    ok(fi.length === first.lines.filter(l => l.who === 'b').length && fi.every(it => flip.lines[it.convoLine].who === 'b') && /^Mesero: /.test(fi.find(it => it.convoLine > 0).sub), 'the learner can be b: the line before is the context');
+    ok(fi.length === first.lines.filter(l => l.who === 'b').length && fi.every(it => flip.lines[it.convoLine].who === 'b') && /^Waiter: /.test(fi.find(it => it.convoLine > 0).sub), 'the learner can be b: the line before is the context');
     W.ES_CONVOS = keep;
   }
 
@@ -2189,7 +1892,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   { const c = W.ES_CONVOS.find(c => c.lines[0].who !== c.you), it = CV.items(c.id, 'pick', rng)[0];
     ok(it.convoLine > 0 && it.sub.indexOf(': ') > 0 && it.sub.indexOf(c.lines[it.convoLine - 1].es) !== -1, 'the other side is shown as context'); }
   { const c = W.ES_CONVOS.find(c => c.lines[0].who === c.you), it = CV.items(c.id, 'pick', rng)[0];
-    ok(it.convoLine === 0 && /^Tu frase/.test(it.sub), 'with nothing before it the sub says Tu frase'); }
+    ok(it.convoLine === 0 && /^Your line/.test(it.sub), 'with nothing before it the sub says Your line'); }
 
   // ---- driving practise rounds through the real engine ----
   const TQ = [], RAFQ = [], sST = global.setTimeout, sRAF = global.requestAnimationFrame, sNow = Date.now;
@@ -2230,11 +1933,11 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const dealt = [];
     for (let i = 0; i < N; i++) { const it = CV.last(); dealt.push(it); ok(it.play === 'choose' && it.options.indexOf(it.answer) !== -1, 'the answer is among the options'); answer(false); }
     ok(dealt.map(d => d.convoLine).join() === order.join(), 'the round follows the line order and asks only the learner lines');
-    ok(!!over() && /Hacen falta \d+ para aprobar/.test(over().textContent) && CV.passes(C.id) === 0 && !localStorage.getItem('fluidez.convos'), 'under 80% is not a pass');
+    ok(!!over() && /\d+ are needed to pass/.test(over().textContent) && CV.passes(C.id) === 0 && !localStorage.getItem('fluidez.convos'), 'under 80% is not a pass');
     // pass one: picks
     CV.practise(C.id);
     const k1 = []; for (let i = 0; i < N; i++) { k1.push(CV.last().play); answer(true); }
-    ok(k1.join() === Array(N).fill('choose').join() && !!over() && new RegExp('Aprobada: ' + N + ' de ' + N).test(over().textContent), 'pass one is a pick round');
+    ok(k1.join() === Array(N).fill('choose').join() && !!over() && new RegExp('Passed: ' + N + ' of ' + N).test(over().textContent), 'pass one is a pick round');
     ok(JSON.parse(localStorage.getItem('fluidez.convos')).passed[C.id] === 1 && CV.kindFor(C.id) === 'build', 'the pass is kept in fluidez.convos and the next is build');
     ok(learntCv().length === 0, 'a pick never makes anything learnt');
     ok(cvKeys().length === N && cvKeys().every(k => new RegExp('^cv:' + C.id + ':\\d+$').test(k)), 'the SRS ids look like cv:<id>:<line>');
@@ -2250,7 +1953,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     // 80% is enough, four of five
     { const C5 = W.ES_CONVOS.find(c => lines(c).length === 5); localStorage.removeItem('fluidez.convos'); CV._reset();
       CV.practise(C5.id); for (let i = 0; i < 5; i++) answer(i !== 2);
-      ok(CV.passes(C5.id) === 1 && /Aprobada: 4 de 5/.test(over().textContent), 'four of five (80%) passes'); }
+      ok(CV.passes(C5.id) === 1 && /Passed: 4 of 5/.test(over().textContent), 'four of five (80%) passes'); }
     // leaving a round and the ticks
     CV.practise(C.id); has('g-exit')[0].click();
     ok(has('cv-bubble').length === C.lines.length, 'leaving a round returns to the conversation');
@@ -2259,7 +1962,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     global.setTimeout = sST; global.requestAnimationFrame = sRAF; Date.now = sNow;
   }
   cvTile();
-  ok(has('cv-row').filter(r => /hecha ✓/.test(r.textContent)).length === Object.keys(JSON.parse(localStorage.getItem('fluidez.convos')).passed).length, 'passed conversations are ticked in the list');
+  ok(has('cv-row').filter(r => /done ✓/.test(r.textContent)).length === Object.keys(JSON.parse(localStorage.getItem('fluidez.convos')).passed).length, 'passed conversations are ticked in the list');
   ok(noDash(STAGE.textContent), 'no dashes after a pass');
   const keys = [...new Set(Object.keys(localStorage.getItem ? store : {}))];
   ok(keys.indexOf('fluidez.convos') !== -1 && keys.indexOf('fluidez.arcade') !== -1, 'convo progress and the focus are in the arcade\'s own keys');
@@ -2278,7 +1981,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   const NAMES = ['Ser o estar', 'Pretérito o imperfecto', 'Pronombres', 'Subjuntivo o indicativo', 'Por o para', 'El o la'];
   const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.grrecent'].forEach(k => localStorage.removeItem(k));
-  W.SRS._reset(); W.arcadeFull = false; W.Profile.set('B1'); GI.reset();
+  W.SRS._reset(); W.Profile.set('B1'); GI.reset();
   W.Games.setListRenderer(function () { W.Shell.go(); });
   ok(Array.isArray(W.ES_GAPS) && W.ES_GAPS.length > 0 && !!W.GRAMMAR_TILES && !!W.GRAMMAR_CARDS, 'data/gaps-*.js and data/grammar-cards.js are loaded');
 
@@ -2383,19 +2086,17 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   }
 
   // ---- the board: a Gramática group under the four tiles, six tiles, the right names ----
+  const EN_OF = { serestar: 'Ser or estar', pasados: 'Preterite or imperfect', pronombres: 'Pronouns', subj: 'Subjunctive or indicative', porpara: 'Por or para', genero: 'El or la' };
+  const gtile = k => { W.JuegosArcade.board(); W.JuegosArcade.allGames(); return W.tileNamed(EN_OF[k]); };
   W.Shell.go();
-  const grid2 = has('arc-gram')[0];
-  ok(!!grid2 && has('arc-gram-h').length === 1 && /Gramática/.test(has('arc-gram-h')[0].textContent), 'the board has a Gramática heading and grid');
-  const gt = grid2.all(n => n.cls().includes('arc-tile'));
-  ok(gt.length === 6 && NAMES.every((nm, i) => gt[i] && gt[i].textContent.indexOf(nm) !== -1), 'the six grammar tiles are named and ordered: ' + gt.map(t => t.textContent.slice(0, 20)).join(' | '));
-  ok(has('arc-grid')[0].all(n => n.cls().includes('arc-tile')).length === 4, 'the first grid still has the four older tiles');
-  ok(noDash(STAGE.textContent), 'no dashes on the board with the grammar group');
+  ok(noDash(STAGE.textContent), 'no dashes on the home');
+  ok(TILES.every((k, i) => gtile(k) && gtile(k).textContent.indexOf(NAMES[i]) !== -1), 'the six grammar tiles carry their English and their Spanish name');
   // each sheet: modes, a ? card, chips only where a tile has 3 tags with 15+ items
   TILES.forEach((t, i) => {
-    W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[i].click();
+    gtile(t).click();
     ok(has('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, `${t}: the sheet has Tranquilo and Contrarreloj`);
-    ok(/Conoces \d+ de \d+ frases/.test(STAGE.textContent), `${t}: the sheet says how many you know`);
-    ok(has('arc-wtbtn').some(b => /ficha/.test(b.textContent)), `${t}: the sheet has the card button`);
+    ok(/You know [\d ]+ of [\d ]+ sentences/.test(STAGE.textContent), `${t}: the sheet says how many you know`);
+    ok(has('arc-wtbtn').some(b => /Read the card/.test(b.textContent)), `${t}: the sheet has the card button`);
     const info = GI.gramInfo(t), big = Object.keys(info.tags).filter(k => info.tags[k] >= 15).length;
     const chips = has('arc-focus-chips').length ? has('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON') : [];
     ok(big >= 3 ? chips.length >= 4 : chips.length === 0, `${t}: ${big} big tags, ${chips.length} chips`);
@@ -2406,18 +2107,18 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const run = W.GameRound.run; let got = null;
     W.GameRound.run = (h, cfg) => { got = cfg; };
     try {
-      W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[1].click();      // Pretérito o imperfecto
+      gtile('pasados').click();      // Pretérito o imperfecto
       const chipsP = has('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON');
-      const pick = chipsP.filter(c => c.textContent === 'Hábitos')[0];
-      ok(!!pick, 'the pasados sheet has a Hábitos chip');
+      const pick = chipsP.filter(c => /^Habits/.test(c.textContent))[0];
+      ok(!!pick, 'the pasados sheet has a Habits chip');
       pick.click();
       has('arc-mode')[1].click();
       ok(got && got.kind === 'sgram' && got.tile === 'pasados' && got.key === 'pasados:c' && JSON.stringify(got.tags) === '["habito"]' && got.duration === 60000, 'a Contrarreloj round carries kind, tile, record key and tag: ' + JSON.stringify(got && { k: got.kind, t: got.tile, key: got.key, tags: got.tags }));
-      got = null; W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[0].click(); has('arc-mode')[0].click();
+      got = null; gtile('serestar').click(); has('arc-mode')[0].click();
       ok(got && got.kind === 'sgram' && got.tile === 'serestar' && got.key === 'serestar:t' && got.count === 10 && got.tags === undefined, 'a Tranquilo round is ten questions with no tag');
       // the card: when, a table, three examples, the trap, English text, a practice button
-      got = null; W.Shell.go(); has('arc-gram')[0].all(n => n.cls().includes('arc-tile'))[4].click();
-      has('arc-wtbtn').filter(b => /ficha/.test(b.textContent))[0].click();
+      got = null; gtile('porpara').click();
+      has('arc-wtbtn').filter(b => /Read the card/.test(b.textContent))[0].click();
       ok(has('arc-when').length === 1 && has('arc-conj').length === 1 && has('arc-ex').length === 3 && /The trap/.test(STAGE.textContent), 'the Por o para card has when, a table, three examples and the trap');
       ok(noDash(STAGE.textContent), 'no dashes on the card');
       has('arc-mode')[0].click();
@@ -2427,12 +2128,13 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   }
   // the progress panel line and a gramtile with no bank is not drawn
   {
-    W.Shell.go();
-    ok(has('arc-prow-k').some(n => n.textContent === 'Gramática'), 'the progress panel has a Gramática line');
+    W.JuegosArcade.board(); W.JuegosArcade.progressPage();
+    ok(has('arc-prow-k').some(n => /^Grammar/.test(n.textContent)), 'the progress panel has a grammar line');
     const keep = W.ES_GAPS.slice(); const sv = GI.gramPool;
     W.ES_GAPS.length = 0; GI.reset();
     W.Shell.go();
-    ok(has('arc-gram').length === 1 ? has('arc-gram')[0].all(n => n.cls().includes('arc-tile')).length === 1 : true, 'with no gap banks only El o la is left in the group');
+    W.JuegosArcade.allGames();
+    ok(has('arc-tile').length === 1, 'with no gap banks only El o la is left');
     keep.forEach(x => W.ES_GAPS.push(x)); GI.reset();
     void sv;
   }
@@ -2446,37 +2148,37 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   const GI = W.GameItems, has = cls => STAGE.all(n => n.cls().includes(cls));
   const textOf2 = n => n.textContent;
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.vgrecent'].forEach(k => localStorage.removeItem(k));
-  W.SRS._reset(); W.arcadeFull = false; W.Profile.set('B1'); GI.reset();
+  W.SRS._reset(); W.Profile.set('B1'); GI.reset();
   const rounds = [], realRun = W.GameRound.run;
   W.GameRound.run = (h, cfg) => { rounds.push(cfg); };
   try {
     W.Games.setListRenderer(function () { W.Shell.go(); });
     W.Shell.go();
-    has('arc-tile')[0].click();                                   // the Verbos sheet
-    ok(has('arc-group').some(n => textOf2(n) === 'Qué verbos'), 'the Verbos sheet has no "Qué verbos" row');
+    W.tileNamed('Verbs').click();
+    ok(has('arc-group').some(n => /^Which verbs/.test(textOf2(n))), 'the Verbs sheet has no "Which verbs" row');
     const modeBtn = lab => has('arc-chip').filter(n => textOf2(n) === lab)[0];
-    ok(['Todos', 'Irregulares', 'Regulares'].every(l => modeBtn(l)), 'the three choices are not there');
-    ok(modeBtn('Todos').cls().includes('on'), 'All is not the default');
+    ok(['All', 'Irregular', 'Regular'].every(l => modeBtn(l)), 'the three choices are not there');
+    ok(modeBtn('All').cls().includes('on'), 'All is not the default');
     ok(!has('arc-vchip').length, 'verb chips are showing under All');
     // irregular: chips of verbs, each irregular in some chosen tense, commonest first, about 12
-    modeBtn('Irregulares').click();
+    modeBtn('Irregular').click();
     let chips = has('arc-vchip');
     ok(chips.length >= 10 && chips.length <= 13, `${chips.length} irregular verb chips, wanted about 12`);
     ok(chips.every(c => c.all(n => n.tagName === 'SMALL').length === 1), 'a verb chip has no English');
-    ok(has('arc-vmore').length === 1 && /^ver todos \(\d+\)$/.test(textOf2(has('arc-vmore')[0])), 'no "show all (N)"');
-    ok(/frases con esta mezcla/.test(textOf2(has('arc-vline')[0])) && /sin récord/.test(textOf2(has('arc-vline')[0])), 'no sentence count line');
+    ok(has('arc-vmore').length === 1 && /^show all \(\d+\)$/.test(textOf2(has('arc-vmore')[0])), 'no "show all (N)"');
+    ok(/sentences available/.test(textOf2(has('arc-vline')[0])) && /no record/.test(textOf2(has('arc-vline')[0])), 'no sentence count line');
     // the filter respects the tense: in the imperfect only ir, ser, ver
-    const tenseChip = lab => has('arc-chip').filter(n => textOf2(n) === lab)[0];
-    tenseChip('Imperfecto').click();
+    const tenseChip = lab => has('arc-chip').filter(n => n.children[0] && n.children[0].textContent === lab)[0];
+    tenseChip('Imperfect').click();
     const names = () => has('arc-vchip').map(c => c.children[0].textContent).sort().join(' ');
     ok(names() === 'ir ser ver', `imperfect irregular chips: ${names()}`);
     // tap one: selected, remembered, and a tense change drops what no longer applies
     has('arc-vchip').filter(c => c.children[0].textContent === 'ser')[0].click();
     ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vverbs.join() === 'ser', 'the verb pick was not remembered');
     ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vmode === 'irr', 'the mode was not remembered');
-    tenseChip('Futuro').click(); tenseChip('Imperfecto').click();
+    tenseChip('Future').click(); tenseChip('Imperfect').click();
     ok(JSON.parse(localStorage.getItem('fluidez.arcade')).vverbs.length === 0, 'a verb that no longer applies stayed selected');
-    tenseChip('Imperfecto').click();
+    tenseChip('Imperfect').click();
     // sentences: only those of the chosen verbs and tenses; a practice round carrying the filter
     has('arc-vchip').filter(c => c.children[0].textContent === 'ser')[0].click();
     has('arc-mode')[0].click();
@@ -2495,9 +2197,9 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     // none available: start buttons off, with a plain message
     {
       const keepGaps = W.VERB_GAPS.slice(); W.VERB_GAPS.length = 0; GI.reset();
-      W.Shell.go(); has('arc-tile')[0].click();
+      W.Shell.go(); W.tileNamed('Verbs').click();
       ok(has('arc-mode').length === 2 && has('arc-mode').every(b => b.disabled), 'the start buttons are not off with no sentences');
-      ok(/No hay frases/.test(textOf2(has('arc-vline')[0])), 'no plain message with no sentences');
+      ok(/No sentences/.test(textOf2(has('arc-vline')[0])), 'no plain message with no sentences');
       keepGaps.forEach(x => W.VERB_GAPS.push(x)); GI.reset();
     }
     GI.reset();
@@ -2516,11 +2218,25 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       vfilter: { mode: 'irr', verbs: [] }, hue: '#b5711a', onExit() {} }); } catch (e) { ok(false, 'practice round threw ' + e.message); }
     global.setTimeout = savedT;
     ok(JSON.stringify(W.GameScore.profileOf('verbos2:t')) === before, 'a practice round filed a record');
-    ok(host.all(n => n.cls().includes('g-pb')).every(n => /sin récord/.test(textOf2(n))), 'the record spot does not say practice round, no record');
   } finally { W.GameRound.run = realRun; }
   ['fluidez.arcade', 'fluidez.srs', 'fluidez.games', 'fluidez.errors', 'fluidez.vgrecent'].forEach(k => localStorage.removeItem(k));
   W.SRS._reset(); GI.reset();
   console.log('  verbos filter: modes, chips by tense, remembered, regular and irregular rounds, practice, no record');
+}
+
+/* ---- panel r1 (es-phone): items that had two right answers must not come back ---- */
+{
+  const fsx = require('fs'), pathx = require('path');
+  const dropped = JSON.parse(fsx.readFileSync(pathx.join(__dirname, 'es/src/gaps/drop.json'), 'utf8'));
+  ok(W.ES_GAPS.every(g => dropped.indexOf(g.q) === -1), 'a dropped (two right answers) gap sentence is back in data/gaps-*.js');
+  const vg = W.VERB_GAPS || [];
+  ok(vg.filter(g => g.t === 'perfsubj' && /^(Cuando|Después de que|En cuanto)\b.*\bya\b|hasta que ya/.test(g.q)).every(g => g.o.every(o => / /.test(o))),
+    'a perfsubj "cuando ya" sentence offers the present subjunctive as wrong (it is right)');
+  ok(vg.every(g => !/^(Con |Pedido a|Advertencia a)/.test(g.we || '')), 'a verb gap explanation starts with Spanish');
+  const ph = W.PHRASES || [];
+  ok(ph.every(p => (p.alt || []).indexOf('Disculpa, señor') === -1 && (p.alt || []).indexOf('¿Puedo usar tu baño?') === -1 && (p.alt || []).indexOf('Me robaron el bolso') === -1 && p.es !== '¡Qué perfecto!'),
+    'a phrase fixed in panel r1 (tú with señor, tu baño, bolso, Qué perfecto) is back');
+  console.log('  panel r1 es-phone: dropped gaps stay out, perfsubj options, explanations, phrases');
 }
 
 console.log('\nChecks run: ' + checks);

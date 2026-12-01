@@ -4,7 +4,7 @@
  * order written within each tier (tier 1 first). Rejects dashes, duplicates,
  * phrases over 8 words, bad bands or tiers, two phrases with the same English.
  * Other right ways to type an answer are in alt; the ones that follow by rule
- * (docs/irish/PLAN.md: táim, muid, céard, the séimhiú dative) are added here.
+ * (docs/irish/PLAN.md: táim, muid, céard, cá mhéad, tú for thú, the séimhiú dative) are added here.
  * Theme ids are Irish where ga-arcade.js has a label; the newer ones are their
  * own English label (letters_and_phone shows as Letters and phone). */
 'use strict';
@@ -16,7 +16,11 @@ const THINK = ['Ceapaim', 'Sílim', 'Measaim', 'Is dóigh liom'];
 const RULES = [
   x => x.replace(/(^|[^\p{L}])Tá mé(?= )/u, '$1Táim').replace(/(^|[^\p{L}])tá mé(?= )/u, '$1táim'),
   x => x.replace(/(^|[^\p{L}])Níl mé(?= )/u, '$1Nílim').replace(/(^|[^\p{L}])níl mé(?= )/u, '$1nílim'),
-  x => x.replace(/^Táimid(?= )/, 'Tá muid'),
+  x => x.replace(/(^|[^\p{L}])bhfuil mé(?= )/u, '$1bhfuilim'),
+  x => x.replace(/^Táimid(?= )/, 'Tá muid'), x => x.replace(/^Tá muid(?= )/, 'Táimid'),
+  x => x.replace(/^Nílimid(?= )/, 'Níl muid'), x => x.replace(/^Níl muid(?= )/, 'Nílimid'),
+  x => x.replace(/^Cé mhéad(?!\p{L})/u, 'Cá mhéad'),
+  x => /^Maith thú/.test(x) ? x : x.replace(/ thú(?!\p{L})/u, ' tú'),           // accepted, never shown
   x => x.replace(/aife(?=[\s.,?!]|$)/, 'aifé'),          // caifé is written too
   x => /^Cad (é mar|chuige|as|fúts)/.test(x) ? x : x.replace(/^Cad(?= (a|atá|is|é|iad|í|faoi|air|ba) )/, 'Céard'),
   x => x.replace(/ (an|ón|faoin) (?!bhfuil(?!\p{L}))(mb|gc|bp|bhf|ng)(?=\p{L})/u, (m, art, e) => ' ' + art + ' ' + { mb: 'bh', gc: 'ch', bp: 'ph', bhf: 'fh', ng: 'gh' }[e])

@@ -83,9 +83,9 @@
         var chips = [], placed = { first: [], verb: [], middle: [], last: [] }, sel = null, all = [];
         labels.forEach(function (l) { t[l[0]].forEach(function (w) { all.push({ w: w, slot: l[0] }); }); });
         var pooln = D.el('div', 'chips'), slotsn = D.el('div', 'slots'), slotEl = {}, fb = D.el('div', 'fb');
-        labels.forEach(function (l) { var d = D.el('div', 'slot'); d.appendChild(D.el('span', 'sl', l[1])); d.dataset.k = l[0]; var box = D.el('div'); d.appendChild(box); slotEl[l[0]] = box; d.addEventListener('click', function (e) { if (e.target.closest('.chip')) return; if (sel) { putIn(sel, l[0]); } }); slotsn.appendChild(d); });
+        labels.forEach(function (l) { var d = D.el('div', 'slot'); d.appendChild(D.btn(l[1], 'sl')); d.dataset.k = l[0]; var box = D.el('div'); d.appendChild(box); slotEl[l[0]] = box; d.addEventListener('click', function (e) { if (e.target.closest('.chip')) return; if (sel) { putIn(sel, l[0]); } }); slotsn.appendChild(d); });
         var tk = R.shuffle(all.map(function (a, i) { return { w: a.w, id: i }; }));
-        tk.forEach(function (o) { var b = D.btn(o.w, 'chip', function () { if (o.where) { o.where = null; sel = null; redraw(); return; } sel = sel === o ? null : o; redraw(); }); o.b = b; chips.push(o); });
+        tk.forEach(function (o) { var b = D.btn(t.first.indexOf(o.w) >= 0 ? o.w.toLowerCase() : o.w, 'chip', function () { if (o.where) { o.where = null; sel = null; redraw(); return; } sel = sel === o ? null : o; redraw(); }); o.b = b; chips.push(o); });
         function putIn(o, k) { o.where = k; o.order = ++cnt; sel = null; redraw(); }
         var cnt = 0;
         function redraw() {

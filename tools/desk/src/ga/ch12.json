@@ -288,14 +288,15 @@
        "why": "Aigh turns into óidh."
       },
       {
-       "q": "We will drink tea.",
+       "x": "Beidh carr agam ar ball.",
+       "q": "When will I have a car?",
        "options": [
-        "Ólaimid tae.",
-        "D'ólamar tae.",
-        "Ólfaimid tae."
+        "now",
+        "later",
+        "tomorrow"
        ],
-       "answer": 2,
-       "why": "Faimid is we will; ólaimid is we drink."
+       "answer": 1,
+       "why": "ar ball = later."
       },
       {
        "q": "Which answer means yes?",
@@ -330,24 +331,26 @@
        "why": "An puts an urú on the verb."
       },
       {
-       "q": "I will work tonight.",
+       "x": "Ní cheannóidh mé cóta.",
+       "q": "Will I buy a coat?",
        "options": [
-        "Oibrfidh mé anocht.",
-        "Oibreoidh mé anocht.",
-        "Oibrím anocht."
-       ],
-       "answer": 1,
-       "why": "Igh turns into eoidh."
-      },
-      {
-       "q": "Where will you be?",
-       "options": [
-        "Cá bheidh tú?",
-        "Cá bhfuil tú?",
-        "Cá mbeidh tú?"
+        "Yes",
+        "Maybe",
+        "No"
        ],
        "answer": 2,
-       "why": "Cá puts an urú on beidh; cá bhfuil is where are you."
+       "why": "ní = not."
+      },
+      {
+       "x": "Buailfidh mé le Seán anocht.",
+       "q": "When will I meet Seán?",
+       "options": [
+        "tonight",
+        "tomorrow",
+        "next week"
+       ],
+       "answer": 0,
+       "why": "anocht = tonight."
       }
      ]
     },
@@ -521,6 +524,38 @@
        "en": "He will not be working.",
        "x": "Ní bheidh sé ag obair.",
        "why": "Will not be = ní bheidh."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about tomorrow: two things you will do and one thing you won't do.",
+       "checks": [
+        {
+         "label": "What you will do",
+         "type": "regex",
+         "pattern": "idh mé|imid|idh muid"
+        },
+        {
+         "label": "What you won't do",
+         "type": "regex",
+         "pattern": "(^|[\\s.])ní "
+        },
+        {
+         "label": "When",
+         "type": "contains",
+         "any": [
+          "amárach",
+          "anocht",
+          "ar ball",
+          "chugainn"
+         ]
+        }
+       ],
+       "model": "Beidh mé ag obair amárach. Ceannóidh mé arán ar ball. Ní bheidh mé sa bhaile anocht."
       }
      ]
     }
@@ -768,14 +803,15 @@
      "title": "Which is right",
      "items": [
       {
-       "q": "I will go to the beach.",
+       "x": "Rachaimid go dtí an trá amárach.",
+       "q": "When are we going to the beach?",
        "options": [
-        "Rachaidh mé go dtí an trá.",
-        "Téfaidh mé go dtí an trá.",
-        "Téim go dtí an trá."
+        "today",
+        "tomorrow",
+        "on Saturday"
        ],
-       "answer": 0,
-       "why": "The future of go is rachaidh."
+       "answer": 1,
+       "why": "amárach = tomorrow."
       },
       {
        "q": "Will you come?",
@@ -820,14 +856,15 @@
        "why": "Repeat the verb of the question."
       },
       {
-       "q": "We will eat cake.",
+       "x": "Tabharfaidh mé bronntanas do Nóra.",
+       "q": "Who will get a present?",
        "options": [
-        "Íosfaimid cáca.",
-        "Ithimid cáca.",
-        "D'itheamar cáca."
+        "I will",
+        "Seán will",
+        "Nóra will"
        ],
-       "answer": 0,
-       "why": "The future of eat is íosfaidh, and we adds imid."
+       "answer": 2,
+       "why": "do Nóra = to Nóra."
       },
       {
        "q": "What does this mean?",
@@ -1002,6 +1039,37 @@
        "alts": [
         "Céard a íosfaidh tú?"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Invite a friend to something: say what it is and when, and one thing you will do there.",
+       "checks": [
+        {
+         "label": "Invite",
+         "type": "contains",
+         "any": [
+          "an dtiocfaidh tú",
+          "ar mhaith leat",
+          "ar mhaith libh"
+         ]
+        },
+        {
+         "label": "What you will do",
+         "type": "regex",
+         "pattern": "idh mé|imid|idh muid"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "dé |déardaoin|amárach|anocht|chugainn|ag a "
+        }
+       ],
+       "model": "Beidh cóisir agam Dé Sathairn. An dtiocfaidh tú? Íosfaimid cáca."
       }
      ]
     }
@@ -1366,14 +1434,15 @@
        "why": "duit = to you."
       },
       {
-       "q": "You want to know the date. What do you ask?",
+       "x": "Beidh mo lá breithe ann amárach.",
+       "q": "When is my birthday?",
        "options": [
-        "Cén dáta atá ann inniu?",
-        "Cén lá atá ann inniu?",
-        "Cén t-am é anois?"
+        "tomorrow",
+        "today",
+        "next month"
        ],
        "answer": 0,
-       "why": "Dáta is date, lá is day, am is time."
+       "why": "lá breithe = birthday."
       },
       {
        "q": "Which date is it?",
@@ -1515,6 +1584,39 @@
         "Beidh mo bhreithlá ann amárach."
        ],
        "why": "Beidh = will be."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write today's date and the date of your birthday.",
+       "checks": [
+        {
+         "label": "Today",
+         "type": "contains",
+         "any": [
+          "inniu"
+         ]
+        },
+        {
+         "label": "Birthday",
+         "type": "contains",
+         "any": [
+          "lá breithe",
+          "breithlá",
+          "bhreithlá"
+         ]
+        },
+        {
+         "label": "A month",
+         "type": "regex",
+         "pattern": "eanáir|feabhra|mh?árta|aibreán|bh?ealtaine|mh?eitheamh|iúil|lúnasa|fómhair|samhain|shamhain|nollaig"
+        }
+       ],
+       "model": "Inniu an chéad lá de Bhealtaine. Tá mo lá breithe ar an tríú lá de Mheitheamh."
       }
      ]
     }
@@ -1825,129 +1927,10 @@
      "answer": 1
     }
    ],
-   "recap": "Liam comes to Nóra's party with the last book, and she gives him her old letter. Nina will stay, and An Réalta will go in the water."
+   "recap": "Nina and Eoin meet Liam and see the boat. He still has one book, his and Nóra's, and he asks them not to tell her yet."
   }
  ],
  "texts": [
-  {
-   "id": "a1-12-x1",
-   "title": "Cuireadh",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "A Áine, a chara,",
-      "en": "Dear Áine,",
-      "s": "Máire"
-     },
-     {
-      "x": "Beidh Nóra seachtó bliain d'aois Dé Sathairn, an fichiú lá de Mheitheamh.",
-      "en": "Nóra will be seventy years old on Saturday, the twentieth of June.",
-      "s": "Máire"
-     },
-     {
-      "x": "Beidh cóisir againn sa leabharlann, agus tosóidh sí ag a seacht a chlog.",
-      "en": "We will have a party in the library, and it will start at seven o'clock.",
-      "s": "Máire"
-     },
-     {
-      "x": "Déanfaidh Seán cáca agus beidh ceol againn.",
-      "en": "Seán will make a cake and we will have music.",
-      "s": "Máire"
-     },
-     {
-      "x": "An dtiocfaidh tú?",
-      "en": "Will you come?",
-      "s": "Máire"
-     },
-     {
-      "x": "Ná habair focal le Nóra!",
-      "en": "Do not say a word to Nóra!",
-      "s": "Máire"
-     }
-    ],
-    [
-     {
-      "x": "A Mháire, a chara,",
-      "en": "Dear Máire,",
-      "s": "Áine"
-     },
-     {
-      "x": "Go raibh maith agat.",
-      "en": "Thank you.",
-      "s": "Áine"
-     },
-     {
-      "x": "Ba mhaith liom teacht!",
-      "en": "I would like to come!",
-      "s": "Áine"
-     },
-     {
-      "x": "Beidh mé ag obair go dtí a seacht a chlog, ach tiocfaidh mé ag leathuair tar éis a seacht.",
-      "en": "I will be working until seven o'clock, but I will come at half past seven.",
-      "s": "Áine"
-     },
-     {
-      "x": "Tabharfaidh mé bláthanna do Nóra.",
-      "en": "I will give Nóra flowers.",
-      "s": "Áine"
-     },
-     {
-      "x": "An féidir liom cabhrú leat Dé hAoine?",
-      "en": "Can I help you on Friday?",
-      "s": "Áine"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "cuireadh",
-     "en": "invitation"
-    },
-    {
-     "x": "focal",
-     "en": "word"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What must Áine not do?",
-     "options": [
-      "tell Nóra about the party",
-      "bring a cake to the party",
-      "come before seven o'clock"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Why will Áine come late?",
-     "options": [
-      "Her bus will not come until seven.",
-      "She will be at work until seven.",
-      "She will be buying flowers at seven."
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Cén lá a bheidh an chóisir ann? Answer in Irish.",
-     "accept": [
-      "Dé Sathairn.",
-      "Dé Sathairn, an fichiú lá de Mheitheamh.",
-      "Beidh sí ann Dé Sathairn.",
-      "an fichiú lá de Mheitheamh"
-     ]
-    },
-    {
-     "q": "What does Áine offer for Friday?",
-     "options": [
-      "her car",
-      "her music",
-      "her help"
-     ],
-     "answer": 2
-    }
-   ]
-  },
   {
    "id": "a1-12-x2",
    "title": "An samhradh seo",
@@ -2080,6 +2063,156 @@
       "a card"
      ],
      "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-12-h1",
+   "title": "An invitation",
+   "band": "A1",
+   "kind": "messages",
+   "speakersNote": "Two friends, Máire and Áine, reading out a message and its reply",
+   "paras": [
+    [
+     {
+      "x": "A Áine, a chara,",
+      "en": "Dear Áine,",
+      "s": "Máire"
+     },
+     {
+      "x": "Beidh Nóra seachtó bliain d'aois Dé Sathairn, an fichiú lá de Mheitheamh.",
+      "en": "Nóra will be seventy years old on Saturday, the twentieth of June.",
+      "s": "Máire"
+     },
+     {
+      "x": "Beidh cóisir againn sa leabharlann, agus tosóidh sí ag a seacht a chlog.",
+      "en": "We will have a party in the library, and it will start at seven o'clock.",
+      "s": "Máire"
+     },
+     {
+      "x": "Déanfaidh Seán cáca agus beidh ceol againn.",
+      "en": "Seán will make a cake and we will have music.",
+      "s": "Máire"
+     },
+     {
+      "x": "An dtiocfaidh tú?",
+      "en": "Will you come?",
+      "s": "Máire"
+     },
+     {
+      "x": "Ná habair focal le Nóra!",
+      "en": "Do not say a word to Nóra!",
+      "s": "Máire"
+     }
+    ],
+    [
+     {
+      "x": "A Mháire, a chara,",
+      "en": "Dear Máire,",
+      "s": "Áine"
+     },
+     {
+      "x": "Go raibh maith agat.",
+      "en": "Thank you.",
+      "s": "Áine"
+     },
+     {
+      "x": "Ba mhaith liom teacht!",
+      "en": "I would like to come!",
+      "s": "Áine"
+     },
+     {
+      "x": "Beidh mé ag obair go dtí a seacht a chlog, ach tiocfaidh mé ag leathuair tar éis a seacht.",
+      "en": "I will be working until seven o'clock, but I will come at half past seven.",
+      "s": "Áine"
+     },
+     {
+      "x": "Tabharfaidh mé bláthanna do Nóra.",
+      "en": "I will give Nóra flowers.",
+      "s": "Áine"
+     },
+     {
+      "x": "An féidir liom cabhrú leat Dé hAoine?",
+      "en": "Can I help you on Friday?",
+      "s": "Áine"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "cuireadh",
+     "en": "invitation"
+    },
+    {
+     "x": "focal",
+     "en": "word"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How old will Nóra be?",
+     "options": [
+      "Fifty",
+      "Seventy",
+      "Sixty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where will the party be?",
+     "options": [
+      "In the café",
+      "In the library",
+      "At Nóra's house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What time does it start?",
+     "options": [
+      "At eight",
+      "At six",
+      "At seven"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who will make the cake?",
+     "options": [
+      "Seán",
+      "Máire",
+      "Nóra"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Máire not want Áine to speak to Nóra about it?",
+     "options": [
+      "It is a surprise",
+      "Nóra is not well",
+      "Nóra will be at work"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When will Áine arrive?",
+     "options": [
+      "Before seven",
+      "Half past seven",
+      "At eight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will Áine bring for Nóra?",
+     "options": [
+      "Music",
+      "A cake",
+      "Flowers"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2348,6 +2481,140 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-12-k1",
+   "title": "Plans and parties",
+   "brief": "Say what you will do and when. One short sentence each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Dia duit, a chara! Cad a dhéanfaidh tú Dé Sathairn?",
+     "en": "Hello, my friend! What will you do on Saturday?",
+     "hints": [
+      "Beidh mé",
+      "Beidh cóisir agam",
+      "Fanfaidh mé"
+     ],
+     "model": [
+      {
+       "x": "Beidh cóisir agam Dé Sathairn.",
+       "en": "I will have a party on Saturday."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Beidh cóisir againn sa bhaile.",
+       "en": "We will have a party at home."
+      }
+     ]
+    },
+    {
+     "x": "Cá mbeidh tú amárach?",
+     "en": "Where will you be tomorrow?",
+     "hints": [
+      "Beidh mé",
+      "sa bhaile",
+      "ag obair"
+     ],
+     "model": [
+      {
+       "x": "Beidh mé ag obair amárach.",
+       "en": "I will be working tomorrow."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Beidh mé sa bhaile amárach.",
+       "en": "I will be at home tomorrow."
+      }
+     ]
+    },
+    {
+     "x": "Cad a íosfaidh tú?",
+     "en": "What will you eat? (one person)",
+     "hints": [
+      "Íosfaidh mé",
+      "Ní íosfaidh mé"
+     ],
+     "model": [
+      {
+       "x": "Íosfaidh mé arán agus cáis.",
+       "en": "I will eat bread and cheese."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Íosfaidh mé cáca.",
+       "en": "I will eat cake."
+      }
+     ]
+    },
+    {
+     "x": "Cén dáta atá ann inniu?",
+     "en": "What date is it today?",
+     "hints": [
+      "Inniu an",
+      "lá de"
+     ],
+     "model": [
+      {
+       "x": "Inniu an tríú lá de Bhealtaine.",
+       "en": "Today is the third of May."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Inniu an deichiú lá de Mheán Fómhair.",
+       "en": "Today is the tenth of September."
+      }
+     ]
+    },
+    {
+     "x": "Ar mhaith leat teacht go dtí an chóisir?",
+     "en": "Would you like to come to the party?",
+     "hints": [
+      "Ba mhaith",
+      "Níor mhaith",
+      "go raibh maith agat"
+     ],
+     "model": [
+      {
+       "x": "Ba mhaith, go raibh maith agat.",
+       "en": "Yes, thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether she will come tomorrow.",
+     "hints": [
+      "An dtiocfaidh tú",
+      "amárach"
+     ],
+     "model": [
+      {
+       "x": "An dtiocfaidh tú amárach?",
+       "en": "Will you come tomorrow?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend when she will come.",
+     "hints": [
+      "Cathain a",
+      "thiocfaidh tú"
+     ],
+     "model": [
+      {
+       "x": "Cathain a thiocfaidh tú?",
+       "en": "When will you come?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-12-w1",
@@ -2392,7 +2659,8 @@
      "type": "contains",
      "any": [
       "an dtiocfaidh",
-      "ar mhaith leat"
+      "ar mhaith leat",
+      "ar mhaith libh"
      ]
     },
     {

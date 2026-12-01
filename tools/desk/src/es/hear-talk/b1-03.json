@@ -1,0 +1,165 @@
+{
+ "hear": {
+  "from": "p-club-lectura-inesperado",
+  "title": "A neighbour's new habit",
+  "kind": "talk",
+  "speakersNote": "A woman talks about an older man who lives next door to her.",
+  "questions": [
+   {
+    "q": "What had the neighbour never done before?",
+    "options": [
+     "Joined a club in the neighbourhood",
+     "Read a novel",
+     "Read a newspaper"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the other members doubt he would stay?",
+    "options": [
+     "He had never read a novel",
+     "He lived too far from the place where they met",
+     "He was much older than all the other members"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How has his reading changed?",
+    "options": [
+     "He now reads a whole book every two weeks",
+     "He reads the newspaper much more carefully now",
+     "He reads a short article every week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he say with a smile?",
+    "options": [
+     "That reading takes too much time",
+     "That it is never too late for a new hobby",
+     "That novels are better than newspapers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the group think of his taste now?",
+    "options": [
+     "They would rather choose all the books themselves",
+     "They find his many opinions rather tiring",
+     "They want him to suggest the next one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How old is the neighbour?",
+    "options": [
+     "Sixty",
+     "Seventy",
+     "Eighty"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-03-k1",
+  "title": "Telling what happened",
+  "brief": "You will answer a few questions about your past. Say what had already happened before, and say how long things have been going on.",
+  "prompts": [
+   {
+    "x": "¿Qué estudias?",
+    "en": "What do you study?",
+    "hints": [
+     "Estudio",
+     "desde hace",
+     "Antes..."
+    ],
+    "model": [
+     {
+      "x": "Estudio español desde hace dos meses.",
+      "en": "I've been studying Spanish for two months."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Estudio español, y hace dos meses que empecé. Antes no había estudiado ningún idioma.",
+      "en": "I study Spanish, and I started two months ago. Before that I had never studied any language."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué hiciste ayer?",
+    "en": "What did you do yesterday?",
+    "hints": [
+     "Ayer fui",
+     "Cuando llegué, ya",
+     "Al final"
+    ],
+    "model": [
+     {
+      "x": "Ayer fui al centro, pero cuando llegué, el banco ya había cerrado. Al final volví a casa y cociné.",
+      "en": "Yesterday I went downtown, but when I got there the bank had already closed. In the end I went home and cooked."
+     }
+    ]
+   },
+   {
+    "x": "¿Has estado alguna vez en Argentina?",
+    "en": "Have you ever been to Argentina?",
+    "hints": [
+     "No, nunca",
+     "Hasta ahora no había",
+     "Sin embargo"
+    ],
+    "model": [
+     {
+      "x": "No, nunca he estado. Hasta hace poco no había pensado en viajar, pero ahora quiero ir.",
+      "en": "No, I've never been. Until recently I hadn't thought about travelling, but now I want to go."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde estuviste el fin de semana?",
+    "en": "Where were you at the weekend?",
+    "hints": [
+     "El sábado estuve",
+     "Antes no había",
+     "Me encantó"
+    ],
+    "model": [
+     {
+      "x": "El sábado estuve en casa, pero el domingo fui al río. Antes no había ido nunca, y me encantó.",
+      "en": "On Saturday I was at home, but on Sunday I went to the river. I had never been before, and I loved it."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether she has had lunch yet.",
+    "hints": [
+     "¿Ya...?",
+     "¿...almorzaste?"
+    ],
+    "model": [
+     {
+      "x": "¿Ya almorzaste?",
+      "en": "Have you had lunch yet? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend how long he has been living in this city.",
+    "hints": [
+     "¿Hace cuánto...?",
+     "¿Cuánto tiempo...?"
+    ],
+    "model": [
+     {
+      "x": "¿Hace cuánto tiempo vives aquí?",
+      "en": "How long have you been living here?"
+     }
+    ]
+   }
+  ]
+ }
+}

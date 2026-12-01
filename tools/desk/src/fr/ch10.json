@@ -439,7 +439,8 @@
        "en": "Can I help you? (to a stranger)",
        "x": "Je peux vous aider ?",
        "alts": [
-        "Est-ce que je peux vous aider ?"
+        "Est-ce que je peux vous aider ?",
+        "Puis-je vous aider ?"
        ],
        "why": "Polite you = vous."
       },
@@ -456,27 +457,67 @@
      "items": [
       {
        "en": "He does not know me.",
-       "x": "Il ne me connaît pas."
+       "x": "Il ne me connaît pas.",
+       "chips": [
+        "il",
+        "ne",
+        "me",
+        "connaît",
+        "pas"
+       ]
       },
       {
        "en": "I want to meet her.",
-       "x": "Je veux la rencontrer."
+       "x": "Je veux la rencontrer.",
+       "chips": [
+        "je",
+        "veux",
+        "la",
+        "rencontrer"
+       ]
       },
       {
        "en": "Nina is waiting for him in the courtyard.",
-       "x": "Nina l'attend dans la cour."
+       "x": "Nina l'attend dans la cour.",
+       "chips": [
+        "Nina",
+        "l'attend",
+        "dans",
+        "la",
+        "cour"
+       ]
       },
       {
        "en": "Théo is going to show them.",
-       "x": "Théo va les montrer."
+       "x": "Théo va les montrer.",
+       "chips": [
+        "Théo",
+        "va",
+        "les",
+        "montrer"
+       ]
       },
       {
        "en": "Do you know when she is arriving?",
-       "x": "Tu sais quand elle arrive ?"
+       "x": "Tu sais quand elle arrive ?",
+       "chips": [
+        "tu",
+        "sais",
+        "quand",
+        "elle",
+        "arrive"
+       ]
       },
       {
        "en": "She knows where they are.",
-       "x": "Elle sait où ils sont."
+       "x": "Elle sait où ils sont.",
+       "chips": [
+        "elle",
+        "sait",
+        "où",
+        "ils",
+        "sont"
+       ]
       }
      ]
     }
@@ -945,27 +986,79 @@
      "items": [
       {
        "en": "She is stronger than him.",
-       "x": "Elle est plus forte que lui."
+       "x": "Elle est plus forte que lui.",
+       "chips": [
+        "elle",
+        "est",
+        "plus",
+        "forte",
+        "que",
+        "lui"
+       ]
       },
       {
        "en": "I am less calm than you.",
-       "x": "Je suis moins calme que toi."
+       "x": "Je suis moins calme que toi.",
+       "chips": [
+        "je",
+        "suis",
+        "moins",
+        "calme",
+        "que",
+        "toi"
+       ]
       },
       {
        "en": "It is the most beautiful street in the town.",
-       "x": "C'est la plus belle rue de la ville."
+       "x": "C'est la plus belle rue de la ville.",
+       "chips": [
+        "c'est",
+        "la",
+        "plus",
+        "belle",
+        "rue",
+        "de",
+        "la",
+        "ville"
+       ]
       },
       {
        "en": "This cake is better than the tart.",
-       "x": "Ce gâteau est meilleur que la tarte."
+       "x": "Ce gâteau est meilleur que la tarte.",
+       "chips": [
+        "ce",
+        "gâteau",
+        "est",
+        "meilleur",
+        "que",
+        "la",
+        "tarte"
+       ]
       },
       {
        "en": "He works as well as me.",
-       "x": "Il travaille aussi bien que moi."
+       "x": "Il travaille aussi bien que moi.",
+       "chips": [
+        "il",
+        "travaille",
+        "aussi",
+        "bien",
+        "que",
+        "moi"
+       ]
       },
       {
        "en": "We have as many keys as you.",
-       "x": "Nous avons autant de clés que vous."
+       "x": "Nous avons autant de clés que vous.",
+       "chips": [
+        "nous",
+        "avons",
+        "autant",
+        "de",
+        "clés",
+        "que",
+        "vous"
+       ]
       }
      ]
     }
@@ -1386,30 +1479,73 @@
      "items": [
       {
        "en": "It is the end of the story.",
-       "x": "C'est la fin de l'histoire."
+       "x": "C'est la fin de l'histoire.",
+       "chips": [
+        "c'est",
+        "la",
+        "fin",
+        "de",
+        "l'histoire"
+       ]
       },
       {
        "en": "She stayed at home.",
-       "x": "Elle est restée à la maison."
+       "x": "Elle est restée à la maison.",
+       "chips": [
+        "elle",
+        "est",
+        "restée",
+        "à",
+        "la",
+        "maison"
+       ]
       },
       {
        "en": "They left last night.",
        "x": "Ils sont partis hier soir.",
        "alts": [
         "Hier soir ils sont partis."
+       ],
+       "chips": [
+        "ils",
+        "sont",
+        "partis",
+        "hier",
+        "soir"
        ]
       },
       {
        "en": "Her letters are in these boxes.",
-       "x": "Ses lettres sont dans ces boîtes."
+       "x": "Ses lettres sont dans ces boîtes.",
+       "chips": [
+        "ses",
+        "lettres",
+        "sont",
+        "dans",
+        "ces",
+        "boîtes"
+       ]
       },
       {
        "en": "These are their keys.",
-       "x": "Ce sont leurs clés."
+       "x": "Ce sont leurs clés.",
+       "chips": [
+        "ce",
+        "sont",
+        "leurs",
+        "clés"
+       ]
       },
       {
        "en": "We have no problem.",
-       "x": "On n'a pas de problème."
+       "x": "On n'a pas de problème.",
+       "chips": [
+        "on",
+        "n'a",
+        "pas",
+        "de",
+        "problème"
+       ]
       }
      ]
     }
@@ -1421,6 +1557,7 @@
    "id": "a1-10-story",
    "title": "The cake and the box",
    "band": "A1",
+   "recap": "Behind the grey door are dust, two work tables, a photo and a box of letters Lucien does not want to see.",
    "paras": [
     [
      {
@@ -1591,99 +1728,6 @@
  ],
  "texts": [
   {
-   "id": "a1-10-t1",
-   "title": "Minuit, the cat of the courtyard",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Minuit est un chat calme et gentil.",
-      "en": "Minuit is a calm and kind cat.",
-      "s": "Claire"
-     },
-     {
-      "x": "Il est plus calme que Théo !",
-      "en": "He is calmer than Théo!",
-      "s": "Claire"
-     },
-     {
-      "x": "Il aime le soleil et les enfants.",
-      "en": "He likes the sun and children.",
-      "s": "Claire"
-     },
-     {
-      "x": "Chaque matin, je le vois devant la porte.",
-      "en": "Every morning I see him in front of the door.",
-      "s": "Claire"
-     },
-     {
-      "x": "C'est le meilleur chat de l'immeuble.",
-      "en": "He is the best cat in the building.",
-      "s": "Claire"
-     }
-    ],
-    [
-     {
-      "x": "Minuit n'est pas calme.",
-      "en": "Minuit is not calm.",
-      "s": "Bruno"
-     },
-     {
-      "x": "Chaque matin, il m'attend dans la cour. Il me regarde. Il ne m'aime pas.",
-      "en": "Every morning he waits for me in the courtyard. He looks at me. He does not like me.",
-      "s": "Bruno"
-     },
-     {
-      "x": "Il est aussi rapide que mon vélo !",
-      "en": "He is as fast as my bicycle!",
-      "s": "Bruno"
-     },
-     {
-      "x": "Pour moi, c'est le pire chat de la rue.",
-      "en": "In my view, he is the worst cat in the street.",
-      "s": "Bruno"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "pour moi",
-     "en": "in my view, for me"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who thinks Minuit is the best cat in the building?",
-     "options": [
-      "Bruno",
-      "Théo",
-      "Lucien",
-      "Claire"
-     ],
-     "answer": 3
-    },
-    {
-     "q": "Why does Bruno dislike Minuit?",
-     "options": [
-      "The cat is slower than his bicycle",
-      "The cat is calmer than his dog",
-      "The cat waits for him every morning and does not like him",
-      "The cat sleeps on his bicycle"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Pour Claire, qui est moins calme que le chat ? Réponds en français.",
-     "accept": [
-      "Théo",
-      "théo",
-      "son fils",
-      "Son fils"
-     ]
-    }
-   ]
-  },
-  {
    "id": "a1-10-t2",
    "title": "Dole to Besançon: train or bicycle?",
    "band": "A1",
@@ -1752,6 +1796,137 @@
       "Il ne coûte rien",
       "Parce qu'on ne paie rien"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-10-h1",
+   "title": "Two views of one cat",
+   "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "Two neighbours in the same building talk about an animal that lives there.",
+   "paras": [
+    [
+     {
+      "x": "Minuit est un chat calme et gentil.",
+      "en": "Minuit is a calm and kind cat.",
+      "s": "Claire"
+     },
+     {
+      "x": "Il est plus calme que Théo !",
+      "en": "He is calmer than Théo!",
+      "s": "Claire"
+     },
+     {
+      "x": "Il aime le soleil et les enfants.",
+      "en": "He likes the sun and children.",
+      "s": "Claire"
+     },
+     {
+      "x": "Chaque matin, je le vois devant la porte.",
+      "en": "Every morning I see him in front of the door.",
+      "s": "Claire"
+     },
+     {
+      "x": "C'est le meilleur chat de l'immeuble.",
+      "en": "He is the best cat in the building.",
+      "s": "Claire"
+     }
+    ],
+    [
+     {
+      "x": "Minuit n'est pas calme.",
+      "en": "Minuit is not calm.",
+      "s": "Bruno"
+     },
+     {
+      "x": "Chaque matin, il m'attend dans la cour. Il me regarde. Il ne m'aime pas.",
+      "en": "Every morning he waits for me in the courtyard. He looks at me. He does not like me.",
+      "s": "Bruno"
+     },
+     {
+      "x": "Il est aussi rapide que mon vélo !",
+      "en": "He is as fast as my bicycle!",
+      "s": "Bruno"
+     },
+     {
+      "x": "Pour moi, c'est le pire chat de la rue.",
+      "en": "In my view, he is the worst cat in the street.",
+      "s": "Bruno"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "pour moi",
+     "en": "in my view, for me"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How does Claire describe the cat?",
+     "options": [
+      "Calm and kind",
+      "Fast and angry",
+      "Old and slow"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "According to Claire, who is calmer?",
+     "options": [
+      "Théo",
+      "The cat",
+      "They are equal"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the cat like?",
+     "options": [
+      "Bicycles and dogs",
+      "Fish and the courtyard",
+      "Sun and children"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Claire see the cat every morning?",
+     "options": [
+      "In the courtyard",
+      "At the door",
+      "In the shop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Bruno meet the cat every morning?",
+     "options": [
+      "At the door",
+      "On the bridge",
+      "In the courtyard"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Bruno says the cat is as fast as what?",
+     "options": [
+      "A tram",
+      "His bicycle",
+      "A train"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who would be happier to have the cat in the flat?",
+     "options": [
+      "Claire",
+      "Bruno",
+      "Théo"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1977,6 +2152,111 @@
        "any": [
         "prend"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-10-k1",
+   "title": "Him, her, it, them",
+   "brief": "Answer about people and things, using le, la, les, me or te. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Tu me comprends ?",
+     "en": "Do you understand me? (to a friend)",
+     "hints": [
+      "Oui, je te ...",
+      "Non, je ne te ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je te comprends.",
+       "en": "Yes, I understand you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne te comprends pas.",
+       "en": "No, I do not understand you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you know him.",
+     "hints": [
+      "Je le ...",
+      "Oui, je ..."
+     ],
+     "model": [
+      {
+       "x": "Je le connais.",
+       "en": "I know him. (Lucien)"
+      }
+     ]
+    },
+    {
+     "x": "Je peux vous aider ?",
+     "en": "Can I help you? (to a stranger)",
+     "hints": [
+      "Oui, je cherche ...",
+      "Oui, je ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je cherche la gare.",
+       "en": "Yes, I am looking for the station."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you do not see him.",
+     "hints": [
+      "Je ne ... pas",
+      "Je ne le ..."
+     ],
+     "model": [
+      {
+       "x": "Je ne le vois pas.",
+       "en": "I do not see him."
+      }
+     ]
+    },
+    {
+     "x": "Tu parles français ?",
+     "en": "Do you speak French?",
+     "hints": [
+      "Oui, je le ...",
+      "Non, je ne le ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je le parle un peu.",
+       "en": "Yes, I speak it a little."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne le parle pas.",
+       "en": "No, I do not speak it."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Tell a friend that you have fewer keys than he does.",
+     "hints": [
+      "J'ai moins de ...",
+      "... que toi"
+     ],
+     "model": [
+      {
+       "x": "J'ai moins de clés que toi.",
+       "en": "I have fewer keys than you. (to a friend)"
       }
      ]
     }
@@ -2244,13 +2524,28 @@
    "en": "She does not keep them.",
    "x": "Elle ne les garde pas.",
    "kind": "order",
-   "lesson": "a1-10-l1"
+   "lesson": "a1-10-l1",
+   "chips": [
+    "elle",
+    "ne",
+    "les",
+    "garde",
+    "pas"
+   ]
   },
   {
    "en": "Théo is younger than me.",
    "x": "Théo est plus jeune que moi.",
    "kind": "order",
-   "lesson": "a1-10-l2"
+   "lesson": "a1-10-l2",
+   "chips": [
+    "Théo",
+    "est",
+    "plus",
+    "jeune",
+    "que",
+    "moi"
+   ]
   }
  ]
 }

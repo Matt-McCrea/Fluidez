@@ -2245,7 +2245,12 @@
      "short": "One form in each tense that does not say who does it: dúntar an siopa, the shop is closed; dúnadh an siopa, the shop was closed. The thing it is done to is the object, so é, í, iad.",
      "level": "B1",
      "replaces": [
-      "saor"
+      "saor",
+      "saor-caite",
+      "saor-lait",
+      "saor-fhaist",
+      "saor-coinn",
+      "saor-gnath"
      ],
      "tenses": [
       "saor"
@@ -5351,7 +5356,8 @@
      "short": "Bí in any tense + ag + verbal noun is what is going on: tá mé ag ól, I am drinking. Every verb has a verbal noun, and many must be learned. The object after it is in the genitive.",
      "level": "A1",
      "replaces": [
-      "ag"
+      "ag",
+      "gin-vn"
      ],
      "see": [
       "infinitive",
@@ -6249,7 +6255,10 @@
      "short": "A pronoun cannot be the object of ag + verbal noun. Use á, do mo, do do: tá mé á dhéanamh, I am doing it. The same á means being done: tá an teach á thógáil.",
      "level": "B1",
      "replaces": [
-      "adh"
+      "adh",
+      "adh-e",
+      "adh-mise",
+      "adh-deantar"
      ],
      "see": [
       "verbal-noun",
@@ -6521,7 +6530,12 @@
      "short": "Tá + thing + past participle is a finished state: tá an doras dúnta. Add ag for who has done it: tá an obair déanta agam, I have done the work. Just done: tar éis.",
      "level": "A2",
      "replaces": [
-      "va"
+      "va",
+      "va-ta",
+      "va-bhi",
+      "va-agam",
+      "va-eis",
+      "va-le"
      ],
      "see": [
       "past",
@@ -9959,7 +9973,10 @@
      "short": "Is says what or who something is: is múinteoir mé. Tá says how or where it is and what it is doing: tá mé tuirseach. A noun never follows tá directly.",
      "level": "A1",
      "replaces": [
-      "copail"
+      "copail",
+      "tais-ta",
+      "tais-is",
+      "tais-mo"
      ],
      "see": [
       "copula-present",
@@ -10838,6 +10855,9 @@
         "<i>Ní é</i> is wrong. <i>Ní hé.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "cop-lait"
      ]
     },
     {
@@ -11279,6 +11299,10 @@
         "<i>Ba fhearr liom</i> is wrong. <i>B'fhearr liom.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "tais-ba",
+      "cop-caite"
      ]
     },
     {
@@ -11288,7 +11312,8 @@
      "short": "All the forms of is and ba: statement, not, question, that, if, who, whose, with whom, wishes, and how each changes the next word.",
      "level": "B1",
      "replaces": [
-      "cop"
+      "cop",
+      "cop-cuinse"
      ],
      "see": [
       "copula",
@@ -11737,7 +11762,8 @@
      "short": "After say, think, know and hope, is becomes gur and ní becomes nach. Gurb comes only before é, í, iad and adjectives with a vowel; gur before all the rest. In the past and for would: gur + séimhiú, gurbh before a vowel or fh.",
      "level": "A2",
      "replaces": [
-      "goi-cop"
+      "goi-cop",
+      "cop-gur"
      ],
      "see": [
       "reported-speech",
@@ -12035,7 +12061,8 @@
      "short": "Direct: is, ba, ab: an rud is fearr, an duine ab fhearr. Indirect: ar, arb, arbh, also joined to a preposition: bean darb ainm Nóra, daoine lenar maith ceol.",
      "level": "B2",
      "replaces": [
-      "cop-coib"
+      "cop-coib",
+      "cop-reamh"
      ],
      "see": [
       "copula-forms",
@@ -12738,6 +12765,9 @@
         "<i>An bhfuil tú ag obair? Is ea</i> is wrong. <i>Tá.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "tais-ea"
      ]
     },
     {
@@ -13388,7 +13418,12 @@
      "short": "That is go + urú, that not is nach + urú. With a regular past verb: gur and nár + séimhiú. Is becomes gur. Irish never leaves the word out.",
      "level": "A2",
      "replaces": [
-      "goi"
+      "goi",
+      "goi-lait",
+      "goi-caite",
+      "goi-fhaist",
+      "goi-coinn",
+      "goi-saor"
      ],
      "see": [
       "copula-that",
@@ -13907,7 +13942,9 @@
      "short": "Who, which and that are a + séimhiú when the noun is the subject or the object of the next verb: an fear a tháinig, an leabhar a léigh mé. Tá becomes atá. Not is nach or nár.",
      "level": "A2",
      "replaces": [
-      "rel"
+      "rel",
+      "rel-dir",
+      "rel-neg"
      ],
      "see": [
       "indirect-relative",
@@ -14266,7 +14303,8 @@
      "level": "B1",
      "replaces": [
       "rel-ind",
-      "rel-fr"
+      "rel-fr",
+      "rel-ait"
      ],
      "see": [
       "direct-relative",
@@ -15471,6 +15509,9 @@
         "<i>Gach a tá agam</i> is wrong. <i>Gach a bhfuil agam. Gach rud atá agam.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "rel-uile"
      ]
     },
     {
@@ -15848,7 +15889,12 @@
      "short": "Má + séimhiú for a real if, with the present or past, never the future. Dá + urú + conditional for an unreal if, with the conditional in both halves. Mura + urú is if not.",
      "level": "A2",
      "replaces": [
-      "ma"
+      "ma",
+      "ma-ma",
+      "ma-da",
+      "ma-mura",
+      "ma-cuid",
+      "ma-cen"
      ],
      "see": [
       "conditional",
@@ -16703,6 +16749,9 @@
         "<i>Roimh tháinig sé</i> is wrong. <i>Sular tháinig sé.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "ma-am"
      ]
     },
     {
@@ -17460,6 +17509,9 @@
         "<i>Bhí sé chomh tuirseach go thit sé</i> is wrong. <i>Bhí sé chomh tuirseach sin gur thit sé.</i>"
        ]
       }
+     ],
+     "replaces": [
+      "aid-da"
      ]
     },
     {

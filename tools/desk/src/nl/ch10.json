@@ -227,7 +227,7 @@
     {
      "t": "list",
      "items": [
-      "<b>Wat mankeert u?</b>: What's wrong with you? A doctor may ask this, politely.",
+      "<b>Wat zijn uw klachten?</b>: What are your symptoms? A doctor may ask this, politely.",
       "<b>de drogist</b>: the chemist's shop, for soap and plasters, but not for medicine on prescription"
      ]
     },
@@ -470,6 +470,14 @@
        "x": "Ik voel me vandaag niet lekker.",
        "alts": [
         "Vandaag voel ik me niet lekker."
+       ],
+       "chips": [
+        "ik",
+        "voel",
+        "me",
+        "vandaag",
+        "niet",
+        "lekker"
        ]
       },
       {
@@ -477,25 +485,66 @@
        "x": "Je moet vandaag naar de huisarts gaan.",
        "alts": [
         "Vandaag moet je naar de huisarts gaan."
+       ],
+       "chips": [
+        "je",
+        "moet",
+        "vandaag",
+        "naar",
+        "de",
+        "huisarts",
+        "gaan"
        ]
       },
       {
        "en": "You had better stay in bed for a while.",
-       "x": "Je kunt beter even in bed blijven."
+       "x": "Je kunt beter even in bed blijven.",
+       "chips": [
+        "je",
+        "kunt",
+        "beter",
+        "even",
+        "in",
+        "bed",
+        "blijven"
+       ]
       },
       {
        "en": "Samir does not feel well either.",
-       "x": "Samir voelt zich ook niet lekker."
+       "x": "Samir voelt zich ook niet lekker.",
+       "chips": [
+        "Samir",
+        "voelt",
+        "zich",
+        "ook",
+        "niet",
+        "lekker"
+       ]
       },
       {
        "en": "Do you have a headache too?",
-       "x": "Heb jij ook hoofdpijn?"
+       "x": "Heb jij ook hoofdpijn?",
+       "chips": [
+        "heb",
+        "jij",
+        "ook",
+        "hoofdpijn"
+       ]
       },
       {
        "en": "I have a cold and a sore throat.",
        "x": "Ik ben verkouden en ik heb keelpijn.",
        "alts": [
         "Ik heb keelpijn en ik ben verkouden."
+       ],
+       "chips": [
+        "ik",
+        "ben",
+        "verkouden",
+        "en",
+        "ik",
+        "heb",
+        "keelpijn"
        ]
       }
      ]
@@ -961,19 +1010,51 @@
      "items": [
       {
        "en": "It has been raining for three days now.",
-       "x": "Het regent al drie dagen."
+       "x": "Het regent al drie dagen.",
+       "chips": [
+        "het",
+        "regent",
+        "al",
+        "drie",
+        "dagen"
+       ]
       },
       {
        "en": "I have not eaten yet.",
-       "x": "Ik heb nog niet gegeten."
+       "x": "Ik heb nog niet gegeten.",
+       "chips": [
+        "ik",
+        "heb",
+        "nog",
+        "niet",
+        "gegeten"
+       ]
       },
       {
        "en": "He no longer works in the workshop.",
-       "x": "Hij werkt niet meer in de werkplaats."
+       "x": "Hij werkt niet meer in de werkplaats.",
+       "chips": [
+        "hij",
+        "werkt",
+        "niet",
+        "meer",
+        "in",
+        "de",
+        "werkplaats"
+       ]
       },
       {
        "en": "The sun is shining but it is cold.",
-       "x": "De zon schijnt, maar het is koud."
+       "x": "De zon schijnt, maar het is koud.",
+       "chips": [
+        "de",
+        "zon",
+        "schijnt,",
+        "maar",
+        "het",
+        "is",
+        "koud"
+       ]
       },
       {
        "en": "There is no more milk in the kitchen.",
@@ -981,11 +1062,27 @@
        "alts": [
         "Er is in de keuken geen melk meer.",
         "In de keuken is er geen melk meer."
+       ],
+       "chips": [
+        "er",
+        "is",
+        "geen",
+        "melk",
+        "meer",
+        "in",
+        "de",
+        "keuken"
        ]
       },
       {
        "en": "We are cold.",
-       "x": "Wij hebben het koud."
+       "x": "Wij hebben het koud.",
+       "chips": [
+        "wij",
+        "hebben",
+        "het",
+        "koud"
+       ]
       }
      ]
     }
@@ -1414,30 +1511,81 @@
      "items": [
       {
        "en": "I stay at home because I am ill.",
-       "x": "Ik blijf thuis omdat ik ziek ben."
+       "x": "Ik blijf thuis omdat ik ziek ben.",
+       "chips": [
+        "ik",
+        "blijf",
+        "thuis",
+        "omdat",
+        "ik",
+        "ziek",
+        "ben"
+       ]
       },
       {
        "en": "I think that the sun will shine tomorrow.",
        "x": "Ik denk dat de zon morgen schijnt.",
        "alts": [
         "Ik denk dat morgen de zon schijnt."
+       ],
+       "chips": [
+        "ik",
+        "denk",
+        "dat",
+        "de",
+        "zon",
+        "morgen",
+        "schijnt"
        ]
       },
       {
        "en": "She is angry because nobody calls.",
-       "x": "Ze is boos omdat niemand opbelt."
+       "x": "Ze is boos omdat niemand opbelt.",
+       "chips": [
+        "ze",
+        "is",
+        "boos",
+        "omdat",
+        "niemand",
+        "opbelt"
+       ]
       },
       {
        "en": "Do you know if he is at home?",
-       "x": "Weet je of hij thuis is?"
+       "x": "Weet je of hij thuis is?",
+       "chips": [
+        "weet",
+        "je",
+        "of",
+        "hij",
+        "thuis",
+        "is"
+       ]
       },
       {
        "en": "I do not know where she lives.",
-       "x": "Ik weet niet waar zij woont."
+       "x": "Ik weet niet waar zij woont.",
+       "chips": [
+        "ik",
+        "weet",
+        "niet",
+        "waar",
+        "zij",
+        "woont"
+       ]
       },
       {
        "en": "He is glad that it does not rain.",
-       "x": "Hij is blij dat het niet regent."
+       "x": "Hij is blij dat het niet regent.",
+       "chips": [
+        "hij",
+        "is",
+        "blij",
+        "dat",
+        "het",
+        "niet",
+        "regent"
+       ]
       }
      ]
     }
@@ -1449,6 +1597,7 @@
    "id": "a1-10-story",
    "title": "The voice on the phone",
    "band": "A1",
+   "recap": "Willemien tells Clare about Lida. They swapped the keys of their cupboards when they were girls. After their father died they quarrelled about the house, and they have not spoken for nearly thirty years.",
    "paras": [
     [
      {
@@ -1782,11 +1931,15 @@
      "answer": 1
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-10-t2",
-   "title": "The weather for tomorrow",
+   "id": "a1-10-h1",
+   "title": "Tomorrow's weather",
    "band": "A1",
+   "kind": "news",
+   "speakersNote": "A morning radio forecast for the whole country.",
    "paras": [
     [
      {
@@ -1855,32 +2008,67 @@
    ],
    "questions": [
     {
-     "q": "What is the weather like in the south?",
+     "q": "What is the weather in the north in the morning?",
      "options": [
-      "Mild and dry.",
-      "Cold and windy.",
-      "Rainy all day.",
-      "Freezing."
+      "Rain all morning",
+      "Sun all day",
+      "Snow"
      ],
      "answer": 0
     },
     {
-     "q": "Where does it blow hard?",
-     "accept": [
-      "on the islands",
-      "islands",
-      "op de eilanden"
-     ]
-    },
-    {
-     "q": "Where does it rain in the afternoon?",
+     "q": "What is it like on the islands?",
      "options": [
-      "Only in the north.",
-      "In the east as well.",
-      "Nowhere.",
-      "In the south."
+      "Warm and dry",
+      "Windy and cold",
+      "Foggy"
      ],
      "answer": 1
+    },
+    {
+     "q": "Where will it rain in the afternoon but not in the morning?",
+     "options": [
+      "The north",
+      "The south",
+      "The east"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the weather in the south?",
+     "options": [
+      "Cold and wet",
+      "Mild and dry",
+      "Hot and sunny"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What may happen at night?",
+     "options": [
+      "It may freeze a little",
+      "It will be warm",
+      "It will rain hard"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is the best place for a picnic?",
+     "options": [
+      "The north",
+      "The south",
+      "The islands"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the speaker advise you to take?",
+     "options": [
+      "Sun cream",
+      "A swimsuit",
+      "A coat"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2042,8 +2230,8 @@
      ]
     },
     {
-     "npc": "Wat mankeert u?",
-     "npcEn": "What is wrong with you?",
+     "npc": "Wat zijn uw klachten?",
+     "npcEn": "What are your symptoms?",
      "intent": "Say you have a fever and a sore throat.",
      "accept": [
       "Ik heb koorts en keelpijn.",
@@ -2091,6 +2279,111 @@
       "Dank u wel. Tot ziens!",
       "Dank u wel, tot vier uur.",
       "Dank u wel. Dag!"
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-10-k1",
+   "title": "How I feel, the weather",
+   "brief": "Say what is wrong, how you feel and what the weather is like. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Wat is er?",
+     "en": "What is the matter?",
+     "hints": [
+      "Mijn ... doet pijn",
+      "Ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Mijn hoofd doet pijn.",
+       "en": "My head hurts."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik heb koorts.",
+       "en": "I have a fever."
+      }
+     ]
+    },
+    {
+     "x": "Hoe is het weer vandaag?",
+     "en": "What is the weather like today?",
+     "hints": [
+      "Het is ...",
+      "Het regent ..."
+     ],
+     "model": [
+      {
+       "x": "Het is koud en het waait.",
+       "en": "It is cold and windy."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Het regent.",
+       "en": "It is raining."
+      }
+     ]
+    },
+    {
+     "x": "Hoe voel je je vandaag?",
+     "en": "How do you feel today?",
+     "hints": [
+      "Ik voel me ...",
+      "Ik voel me niet ..."
+     ],
+     "model": [
+      {
+       "x": "Ik voel me moe.",
+       "en": "I feel tired."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you cannot sleep.",
+     "hints": [
+      "Ik kan ...",
+      "Ik kan niet ..."
+     ],
+     "model": [
+      {
+       "x": "Ik kan niet slapen.",
+       "en": "I cannot sleep."
+      }
+     ]
+    },
+    {
+     "x": "Kunt u vandaag om vier uur komen?",
+     "en": "Can you come today at four?",
+     "hints": [
+      "Ja, dat ...",
+      "Nee, ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, dat kan. Dank u wel.",
+       "en": "Yes, that is fine. Thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you stay at home because you are ill.",
+     "hints": [
+      "Ik blijf ...",
+      "... omdat ik ..."
+     ],
+     "model": [
+      {
+       "x": "Ik blijf thuis omdat ik ziek ben.",
+       "en": "I stay at home because I am ill."
+      }
      ]
     }
    ]
@@ -2362,19 +2655,56 @@
    "kind": "order",
    "en": "I think that he is not working today.",
    "x": "Ik denk dat hij vandaag niet werkt.",
-   "lesson": "a1-10-l3"
+   "lesson": "a1-10-l3",
+   "chips": [
+    "ik",
+    "denk",
+    "dat",
+    "hij",
+    "vandaag",
+    "niet",
+    "werkt"
+   ]
   },
   {
    "kind": "order",
    "en": "It has been raining all day.",
    "x": "Het regent al de hele dag.",
-   "lesson": "a1-10-l2"
+   "lesson": "a1-10-l2",
+   "alts": [
+    "Het heeft de hele dag geregend."
+   ],
+   "chips": [
+    "het",
+    "regent",
+    "al",
+    "de",
+    "hele",
+    "dag"
+   ]
   },
   {
    "kind": "order",
    "en": "She stays at home because she has a fever.",
    "x": "Ze blijft thuis omdat ze koorts heeft.",
-   "lesson": "a1-10-l3"
+   "lesson": "a1-10-l3",
+   "alts": [
+    "Zij blijft thuis omdat zij koorts heeft.",
+    "Zij blijft thuis omdat ze koorts heeft.",
+    "Ze blijft thuis, want ze heeft koorts.",
+    "Zij blijft thuis, want zij heeft koorts.",
+    "Ze blijft thuis, want zij heeft koorts.",
+    "Zij blijft thuis, want ze heeft koorts."
+   ],
+   "chips": [
+    "ze",
+    "blijft",
+    "thuis",
+    "omdat",
+    "ze",
+    "koorts",
+    "heeft"
+   ]
   }
  ]
 }

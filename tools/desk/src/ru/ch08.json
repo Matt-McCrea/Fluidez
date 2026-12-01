@@ -292,8 +292,28 @@
            "три́ста"
           ],
           [
+           "400",
+           "четы́реста"
+          ],
+          [
            "500",
            "пятьсо́т"
+          ],
+          [
+           "600",
+           "шестьсо́т"
+          ],
+          [
+           "700",
+           "семьсо́т"
+          ],
+          [
+           "800",
+           "восемьсо́т"
+          ],
+          [
+           "900",
+           "девятьсо́т"
           ],
           [
            "1000",
@@ -442,6 +462,7 @@
      "t": "list",
      "items": [
       "<b>пять люде́й</b> is wrong for five people. Say <b>пять челове́к</b>.",
+      "<b>мно́го люде́й</b>, but <b>ско́лько челове́к</b>. Things you don't count stay singular: <b>мно́го воды́</b>, <b>ско́лько вре́мени</b>.",
       "40 doesn't come from 4: it is <b>со́рок</b>."
      ]
     }
@@ -1829,7 +1850,7 @@
      {
       "x": "Ры́нок рабо́тает с 8 до 16, а сад с 9 до 18.",
       "en": "The market is open from 8 to 16, and the garden from 9 to 18.",
-      "tr": "Rýnak rabótayit s 8 do 16, a sat s 9 do 18."
+      "tr": "Rýnak rabótayit s 8 da 16, a sat s 9 da 18."
      },
      {
       "x": "В пя́тницу в семь часо́в Э́мма ещё в саду́.",
@@ -1940,7 +1961,7 @@
      ]
     }
    ],
-   "recap": "The locker holds a ski and apples, not the answer. At seven in the evening there is a light in the old greenhouse."
+   "recap": "Emma has a key but the postcard has no address. Tima notices that the stamp says Omsk, not Tomsk."
   }
  ],
  "texts": [
@@ -1963,12 +1984,12 @@
      {
       "x": "В понеде́льник, во вто́рник, в сре́ду, в четве́рг и в пя́тницу: с 9 до 18.",
       "en": "Monday, Tuesday, Wednesday, Thursday and Friday: from 9 to 18.",
-      "tr": "F panidélʹnik, va ftórnik, f srédu, f chitvérk i f pyátnitsu: s 9 do 18."
+      "tr": "F panidélʹnik, va ftórnik, f srédu, f chitvérk i f pyátnitsu: s 9 da 18."
      },
      {
       "x": "В суббо́ту и в воскресе́нье: с 10 до 16.",
       "en": "Saturday and Sunday: from 10 to 16.",
-      "tr": "F subbótu i v vaskrisénye: s 10 do 16."
+      "tr": "F subbótu i v vaskrisénye: s 10 da 16."
      }
     ],
     [
@@ -2034,11 +2055,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-08-t2",
-   "title": "У́жин в суббо́ту",
+   "id": "a1-08-h1",
+   "title": "An invitation to dinner",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Two neighbours talk at a door about an evening meal.",
    "paras": [
     [
      {
@@ -2137,31 +2162,56 @@
     {
      "q": "When is the dinner?",
      "options": [
-      "On Friday at seven",
-      "On Saturday at five",
-      "On Sunday at seven",
-      "On Saturday at seven"
+      "Sunday at seven",
+      "Saturday at seven",
+      "Saturday at two o'clock"
      ],
-     "answer": 3
+     "answer": 1
     },
     {
-     "q": "What does Vera say they have none of?",
+     "q": "What does Vera ask Nina Pavlovna to buy first?",
      "options": [
-      "Water",
-      "Bread",
-      "Milk",
-      "Cheese"
+      "Cheese and water",
+      "Water and bread",
+      "Bread and milk"
      ],
      "answer": 2
     },
     {
-     "q": "How much milk does Vera ask for?",
-     "accept": [
-      "два ли́тра",
-      "2 ли́тра",
-      "two litres",
-      "Два ли́тра"
-     ]
+     "q": "How much milk is needed?",
+     "options": [
+      "One litre",
+      "Two litres",
+      "Three litres"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nina Pavlovna have to buy milk?",
+     "options": [
+      "There is none",
+      "It is cheap today",
+      "Tima likes it"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Vera say no to the water?",
+     "options": [
+      "It costs a lot",
+      "They have water",
+      "It is too heavy"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is Nina Pavlovna usually at two o'clock?",
+     "options": [
+      "At home",
+      "At the library",
+      "At the market"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2448,6 +2498,106 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-08-k1",
+   "title": "Shop and time",
+   "brief": "Buy things, count and tell the time. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "До́брый день! Что вы хоти́те?",
+     "en": "Good afternoon! What would you like?",
+     "tr": "Dóbryy denʹ! Shto vy khatíti?",
+     "hints": [
+      "Да́йте, пожа́луйста, ...",
+      "Мне ..."
+     ],
+     "model": [
+      {
+       "x": "Да́йте, пожа́луйста, литр молока́.",
+       "en": "A litre of milk, please.",
+       "tr": "Dáyti, pazhálsta, litr malaká."
+      }
+     ]
+    },
+    {
+     "x": "Э́то всё?",
+     "en": "Is that all?",
+     "tr": "Éta fsyo?",
+     "hints": [
+      "Да, ...",
+      "Мо́жно ...?"
+     ],
+     "model": [
+      {
+       "x": "Э́то всё.",
+       "en": "That is all.",
+       "tr": "Éta fsyo."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Э́то всё, спаси́бо. Мо́жно ка́ртой?",
+       "en": "That is all, thank you. Can I pay by card?"
+      }
+     ]
+    },
+    {
+     "x": "Ско́лько у вас ключе́й?",
+     "en": "How many keys do you have?",
+     "tr": "Skólʹka u vas klyuchéy?",
+     "hints": [
+      "У меня́ ...",
+      "У меня́ ... ключа́"
+     ],
+     "model": [
+      {
+       "x": "У меня́ два ключа́.",
+       "en": "I have two keys.",
+       "tr": "U minyá dva klyuchá."
+      }
+     ],
+     "model2": [
+      {
+       "x": "У меня́ два́дцать оди́н ключ.",
+       "en": "I have twenty-one keys.",
+       "tr": "U minyá dváttsatʹ adín klyuch."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask the seller how much the tea costs.",
+     "hints": [
+      "Ско́лько ...?",
+      "... чай?"
+     ],
+     "model": [
+      {
+       "x": "Ско́лько сто́ит чай?",
+       "en": "How much is the tea?",
+       "tr": "Skólʹka stóit chay?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend what time it is.",
+     "hints": [
+      "Кото́рый ...?",
+      "... час?"
+     ],
+     "model": [
+      {
+       "x": "Кото́рый час?",
+       "en": "What time is it?",
+       "tr": "Katóryy chas?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-08-w1",
@@ -2536,7 +2686,7 @@
     "два ключа́"
    ],
    "answer": 3,
-   "why": "After два the form after нет.",
+   "why": "After два the genitive singular.",
    "lesson": "a1-08-l1"
   },
   {
@@ -2699,7 +2849,7 @@
     "Мне, пожа́луйста, килогра́мм карто́шки и литр молока́.",
     "Пожа́луйста, килогра́мм карто́шки и литр молока́."
    ],
-   "why": "Measure, then the form after нет.",
+   "why": "Measure, then the genitive.",
    "tr": "Dáyti, pazhálsta, kilagrámm kartóshki i litr malaká.",
    "lesson": "a1-08-l3"
   },

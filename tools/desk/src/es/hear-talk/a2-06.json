@@ -1,0 +1,179 @@
+{
+ "hear": {
+  "from": "long-a2-11",
+  "title": "The missing guitar",
+  "kind": "conversation",
+  "speakersNote": "Two sisters talk at home on a Sunday evening, and later a phone call joins in.",
+  "questions": [
+   {
+    "q": "Why does Luz want her guitar?",
+    "options": [
+     "She has a class tomorrow",
+     "She wants to play for her mother",
+     "She is going to a concert"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Marcela not have the guitar?",
+    "options": [
+     "She lost it on the bus one day",
+     "She lent it to Julián",
+     "She sold it last December"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the guitar while Julián had it?",
+    "options": [
+     "Somebody stole it from him",
+     "He left it on a bus by mistake",
+     "A string broke"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did don Chucho charge for the repair?",
+    "options": [
+     "Nothing",
+     "A few new strings",
+     "Half the price"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who has the guitar now?",
+    "options": [
+     "Julián's father",
+     "Their own father",
+     "Don Chucho's son"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the father probably planning?",
+    "options": [
+     "To start guitar lessons next week",
+     "To play a song for his wife",
+     "To sell it to a friend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Luz decide to do in the end?",
+    "options": [
+     "Tell her father to give it back tonight",
+     "Buy a new guitar for the class",
+     "Wait and ask for it on Wednesday"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-06-k1",
+  "title": "Say it with pronouns",
+  "brief": "Answer requests and talk about parts of the body and things you gave, lent or lost. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Me pasas la sal?",
+    "en": "Can you pass me the salt?",
+    "hints": [
+     "Sí, te la",
+     "Claro",
+     "Aquí tienes"
+    ],
+    "model": [
+     {
+      "x": "Sí, te la paso. Aquí tienes.",
+      "en": "Yes, I'll pass it to you. Here you are."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Claro, aquí la tienes.",
+      "en": "Of course, here you are."
+     }
+    ]
+   },
+   {
+    "x": "¿Te duele la cabeza?",
+    "en": "Does your head hurt?",
+    "hints": [
+     "Sí, me duele",
+     "No, me duelen",
+     "Tengo"
+    ],
+    "model": [
+     {
+      "x": "Sí, me duele la cabeza y me duelen los ojos.",
+      "en": "Yes, my head hurts and my eyes hurt."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, no me duele nada. Hoy estoy muy bien.",
+      "en": "No, nothing hurts. Today I'm very well."
+     }
+    ]
+   },
+   {
+    "x": "¿Me puedes ayudar un momento?",
+    "en": "Can you help me for a moment?",
+    "hints": [
+     "Claro, te",
+     "¿Qué necesitas?",
+     "Con gusto"
+    ],
+    "model": [
+     {
+      "x": "Claro, te ayudo con gusto. ¿Qué necesitas?",
+      "en": "Of course, I'll gladly help you. What do you need?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend to give you his number.",
+    "hints": [
+     "¿Me puedes",
+     "tu número?"
+    ],
+    "model": [
+     {
+      "x": "¿Me puedes dar tu número?",
+      "en": "Can you give me your number?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you have lost your keys.",
+    "hints": [
+     "Se me",
+     "las llaves"
+    ],
+    "model": [
+     {
+      "x": "Se me perdieron las llaves.",
+      "en": "I've lost my keys."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you explained it to your parents yesterday.",
+    "hints": [
+     "Se lo expliqué",
+     "ayer"
+    ],
+    "model": [
+     {
+      "x": "Se lo expliqué a mis padres ayer.",
+      "en": "I explained it to my parents yesterday."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,245 @@
+// Practice sets of the B2 lessons that had none: T typed, R rewrite, F correct, P in your own words.
+// T and R: English => answer / also right / also right. In "also right", [a|b] is a choice and (a) may be left out.
+// F: wrong => right / also right | why.  P: prompt || model || label :: regex, or label :: @check key=value
+
+# gr-complementos-sa-b2
+T This word is hard to pronounce. => Esta palabra es difícil de pronunciar. / Es una palabra difícil de pronunciar. / Esta palabra [es|resulta] [difícil|complicada] de pronunciar.
+T They're interested in our staying. (interesados) => Están interesados en que nos quedemos. / Les interesa que nos quedemos.
+T They're aware that there's a risk. => Son conscientes de que hay un riesgo. / Están conscientes de que [hay|existe] un riesgo. / Saben que [hay|existe] un riesgo. / Son conscientes de que existe un riesgo. / Son conscientes del riesgo. / Están al tanto de que hay un riesgo.
+T She isn't capable of lying to you. => No es capaz de mentirte. / No es capaz de mentirle. / Es incapaz de [mentirte|mentirle].
+R Start with Esta receta: Es fácil preparar esta receta. => Esta receta es fácil de preparar.
+F Estoy dispuesto que hablemos mañana. => Estoy dispuesto a que hablemos mañana. / Estoy dispuesto a hablar mañana. / Estoy dispuesto a que hablemos mañana mismo. | Dispuesto keeps its a before que.
+P Write about yourself: something you're fed up with, something you'd be willing to do about it, and something you're interested in. || Estoy harto de los trancones y de llegar tarde a todas partes. Estaría dispuesto a irme en bicicleta, aunque llueva. Además, estoy interesado en que la empresa nos deje trabajar dos días desde la casa. || what you're fed up with, with harto de :: hart[oa]s? de || what you'd be willing to do, with dispuesto a :: dispuest[oa]s? a || what you're interested in, with interesado en :: interesad[oa]s? en
+
+# gr-complementos-nominales-b2
+T The letter written by my grandmother is very old. => La carta escrita por mi abuela es muy vieja. / La carta [escrita por|que escribió] mi abuela es muy [vieja|antigua].
+T We sell leather shoes for men. => Vendemos zapatos de cuero para hombres. / Vendemos zapatos de [cuero|piel] para [hombre|hombres|caballero|caballeros].
+T My boss, always so calm, shouted for the first time. => Mi jefe, siempre tan tranquilo, gritó por primera vez. / Mi jefe, siempre tan calmado, gritó por primera vez. / Mi jefa, siempre tan [tranquila|calmada], gritó por primera vez.
+R Say it with a past participle: el libro que publicó la universidad => el libro publicado por la universidad
+F Necesito vasos para niños de papel. => Necesito vasos de papel para niños. | The material goes next to its noun.
+P Describe a house or a street you know. Use a past participle with por (built by..., painted by...) and add one detail between commas. || La casa de mis abuelos, siempre llena de gente, está en un pueblo de Boyacá. Tiene un balcón pintado por mi tío y un jardín sembrado por mi abuela. || a past participle with por :: (?:[ai]d|rit|iert|uest|ech|ot)[oa]s? por || a detail between commas :: ,[^,.]{4,},
+
+# gr-complementos-modificadores-b1
+T The woman in the red coat is my aunt. => La mujer del abrigo rojo es mi tía. / La señora del abrigo rojo es mi tía. / La mujer del saco rojo es mi tía.
+T The boy with the long hair plays the guitar. => El muchacho del pelo largo toca la guitarra. / El [chico|niño|joven|muchacho] [del|de] pelo largo toca (la) guitarra.
+T The construction of the bridge cost a lot of money. => La construcción del puente costó mucho dinero. / La construcción del puente costó mucha plata.
+T My neighbour, a very generous man, gave us the table. => Mi vecino, un hombre muy generoso, nos regaló la mesa. / Mi vecino, un [hombre|señor] muy generoso, nos [regaló|dio] la mesa. / Mi vecino, un hombre muy generoso, nos dio la mesa.
+R Say it with a noun and de: Destruyeron el parque y eso nos preocupa. (La destrucción...) => La destrucción del parque nos preocupa. / Nos preocupa la destrucción del parque.
+F El señor con el bigote en la camisa azul es el dueño. => El señor del bigote y la camisa azul es el dueño. / El señor del bigote y de la camisa azul es el dueño. / El señor de la camisa azul y el bigote es el dueño. / El señor del bigote y camisa azul es el dueño. | With and in are both de here.
+P Two people in your family: say who each one is in a photo with de (the one with the beard, the one in the hat), and add a detail about one of them between commas. || El hombre de la barba es mi papá, y la muchacha del vestido verde es mi hermana Laura. Mi papá, ingeniero de profesión, odia las fotos. || who someone is, with de + article :: (?:del|de la|de los|de las) \S+ || a detail between commas :: ,[^,.]{4,},
+
+# gr-numero-sustantivos-b2
+T There have been three crises in ten years. => Ha habido tres crisis en diez años. / Hubo tres crisis en diez años. / En diez años [ha habido|hubo] tres crisis.
+T The viruses change every year. => Los virus cambian cada año. / Los virus cambian todos los años.
+T The menus are on the sofas. => Los menús están en los sofás. / Los menús están sobre los sofás. / Los menús están encima de los sofás.
+T I'm waiting for the results of the blood tests. (los análisis) => Estoy esperando los resultados de los análisis de sangre. / Espero los resultados de los análisis de sangre.
+R Put it in the plural: La tesis habla de un tabú. => Las tesis hablan de unos tabúes. / Las tesis hablan de tabúes. / Las tesis hablan de unos tabús. / Las tesis hablan de tabús. / Las tesis hablan de varios tabúes.
+F Las crisises económicas cambian los menúses de los restaurantes. => Las crisis económicas cambian los menús de los restaurantes. / Las crisis económicas cambian los menúes de los restaurantes. | Crisis doesn't change; menú, menús.
+P Write two sentences about the news or your city, with the plurals of two of these: crisis, virus, análisis, tesis, sofá, menú, tabú. || En los últimos años hemos vivido dos crisis muy fuertes. Según los análisis de los expertos, los virus van a seguir cambiando. || two of the plurals :: (?:crisis|virus|análisis|tesis|sofás|menús|tabúe?s)[\s\S]*(?:crisis|virus|análisis|tesis|sofás|menús|tabúe?s)
+
+# gr-posesivos-b2
+T A cousin of mine lives in Cali. (a male cousin) => Un primo mío vive en Cali. / Uno de mis primos vive en Cali.
+T Is this jacket yours or mine? (to a friend) => ¿Esta chaqueta es tuya o mía? / ¿Esta chaqueta es mía o tuya? / ¿Es tuya o mía esta chaqueta? / ¿Es mía o tuya esta chaqueta? / ¿Esta chaqueta es tuya o es mía?
+T My three sisters are coming on Sunday. => Mis tres hermanas vienen el domingo. / Mis tres hermanas van a venir el domingo.
+T The book of yours that I'm reading is very good. (to a friend) => El libro tuyo que estoy leyendo es muy bueno. / El libro tuyo que estoy leyendo está muy bueno.
+R Say it with a long form: Una de sus amigas me llamó. => Una amiga suya me llamó. / Me llamó una amiga suya.
+F Ella es una amiga de mí y la moto es de mí. => Ella es una amiga mía y la moto es mía. / Ella es amiga mía y la moto es mía. | Of mine is mío, mía after the noun and after ser.
+P Write about two things or people of yours: a friend or relative (a friend of mine...) and something that belongs to you and not to someone else. || Un amigo mío se fue a vivir a Pasto y me dejó su perro. La guitarra que está en la sala no es mía, es de él. || someone or something of yours, with mío or mía after the noun or after ser :: (?:mí[oa]s?)
+
+# gr-concordancia-sn-verbo-b2
+T People here are very kind. => La gente aquí es muy amable. / La gente de aquí es muy amable. / La gente de acá es muy amable. / Aquí la gente es muy amable. / Las personas aquí son muy amables. / Aquí las personas son muy amables. / Las personas de aquí son muy amables. / Acá la gente es muy amable.
+T The team has won the last three games. => El equipo ganó los últimos tres partidos. / El equipo ha ganado los [últimos tres|tres últimos] partidos. / El equipo ganó los tres últimos partidos.
+T Most of the students work at night. => La mayoría de los estudiantes trabajan de noche. / La mayoría de los estudiantes [trabaja|trabajan] [de|por la|en la] noche.
+T The heat and the noise bother me. => Me molesta el calor y el ruido. / Me molestan el calor y el ruido. / El calor y el ruido me molestan.
+R Start with La gente: Las personas de mi barrio se conocen. => La gente de mi barrio se conoce.
+F La policía llegaron y la gente corrieron. => La policía llegó y la gente corrió. | One group: singular verb.
+P Write about your neighbourhood or workplace: what la gente is like, what la mayoría de los vecinos or colleagues do, and what worries you (two things). || La gente de mi barrio es tranquila y la mayoría de los vecinos se saluda por el nombre. Me preocupa el tráfico y la basura que dejan en el parque. || la gente with a singular verb :: la gente (?:\S+ ){0,5}(?:es|está|se|tiene|vive|trabaja|hace|habla|va|viene|sale|quiere|sabe|puede|saluda|ayuda)\b || la mayoría de los or las :: la mayoría de l[oa]s || two things with me preocupa or me molesta :: me (?:preocupan?|molestan?)[^.]* y
+
+# gr-que-explicativo-b2
+T My sister, who lives in Cali, is a doctor. => Mi hermana, que vive en Cali, es médica. / Mi hermana, [que|quien] vive en Cali, es [médica|doctora|médico].
+T The friends who came brought food. (only those) => Los amigos que vinieron trajeron comida. / Los amigos que vinieron llevaron comida. / Las amigas que vinieron [trajeron|llevaron] comida.
+T I, who am his best friend, didn't know anything. => Yo, que soy su mejor amigo, no sabía nada. / Yo, que soy su mejor amiga, no sabía nada. / Yo, quien soy su mejor amigo, no sabía nada.
+T Whoever wants to can stay. => El que quiera puede quedarse. / [El que|Quien|La que|Todo el que] quiera [puede quedarse|se puede quedar].
+R Join the two, as extra information: El café lleva sesenta años abierto. El café está en La Candelaria. (El café, ...) => El café, que está en La Candelaria, lleva sesenta años abierto. / El café, que lleva sesenta años abierto, está en La Candelaria.
+F Tú, que sabe cocinar, deberías ayudarnos. => Tú, que sabes cocinar, deberías ayudarnos. / Usted, que sabe cocinar, debería ayudarnos. | The verb matches the pronoun: tú, que sabes.
+P Write about two people you know. Add a detail about one with que between commas, and say which one the other is with que and no commas. || Mi primo Andrés, que toca el acordeón, se fue a vivir a Valledupar. La amiga que más veo es Paula, porque trabajamos en el mismo edificio. || a detail with que between commas :: , que [^,.]+, || who you mean, with que and no comma :: [a-záéíóúñ] que [a-záéíóúñ]
+
+# gr-subordinadas-relativas-tipos-b2
+T I don't know anyone who speaks Japanese. => No conozco a nadie que hable japonés. / No conozco a nadie que sepa (hablar) japonés.
+T The film I told you about is on today. (de la que) => La película de la que te hablé la dan hoy. / La película de la que te hablé [es hoy|está hoy|la pasan hoy|se presenta hoy]. / Hoy [dan|pasan] la película de la que te hablé. / La película de la cual te hablé la dan hoy.
+T I'm looking for someone to travel with. => Busco a alguien con quien viajar. / Estoy buscando a alguien con quien viajar. / Busco alguien con quien viajar. / Estoy buscando alguien con quien viajar.
+T My neighbours, who don't want noise, called the police. => Mis vecinos, que no quieren ruido, llamaron a la policía. / Mis vecinos, quienes no quieren ruido, llamaron a la policía. / Mis vecinas, que no quieren ruido, llamaron a la policía.
+R Make it negative (No hay nadie...): Hay alguien que sabe la respuesta. => No hay nadie que sepa la respuesta.
+F Es una decisión que no estoy de acuerdo con. => Es una decisión con la que no estoy de acuerdo. / Es una decisión con la cual no estoy de acuerdo. | The preposition goes before: con la que.
+P Describe the flat or the job you're looking for (que + subjunctive), and then one you know that already exists (que + indicative). || Busco un apartamento que tenga buena luz y que quede cerca del trabajo. El apartamento en el que vivo ahora, que es de mi tía, no tiene ni una ventana grande. || what you're looking for, with que + subjunctive :: @subjunctiveAfter trigger=que || something that exists, with que + indicative :: que (?:es|está|tiene|queda|vive|hay|cuesta|da)\b || a preposition before que (en el que, con la que) or a clause between commas :: (?:(?:en|con|de|a|por) (?:el|la|los|las) (?:que|cual)|, que [^,.]+,)
+
+# gr-quien-quienes-b2
+T The people I work with are Venezuelan. => Las personas con quienes trabajo son venezolanas. / Las personas con [las que|quienes|las cuales] trabajo son venezolanas. / La gente con [la que|quien] trabajo es venezolana.
+T Those who have finished may leave. (formal, Quienes...) => Quienes hayan terminado pueden salir. / Quienes hayan terminado [pueden|podrán] [salir|irse|retirarse]. / Quienes terminaron pueden salir. / Los que [hayan terminado|terminaron] pueden [salir|irse]. / Quienes han terminado pueden salir.
+T The one who is wrong is you. (to a friend) => Quien está equivocado eres tú. / [Quien|El que] [está equivocado|se equivoca] eres tú. / [Quien|La que] [está equivocada|se equivoca] eres tú. / Eres tú quien [está equivocado|se equivoca].
+T I left the key for whoever needs it. => Dejé la llave para quien la necesite. / Dejé la llave para [el que|quien] la necesite. / Dejé las llaves para [el que|quien] las necesite.
+R Say it with quien: Ese es el abogado. Te hablé de él. => Ese es el abogado de quien te hablé. / Ese es el abogado del que te hablé.
+F El muchacho quien atiende es el primo de Vale. => El muchacho que atiende es el primo de Vale. | Right after a noun, who is que.
+P Write about two people who matter to you: someone you can talk to about anything, and someone you learned something from. Use quien or quienes after a preposition. || Mi hermana es la persona con quien hablo de todo. Mi profesora de piano, de quien aprendí a tener paciencia, ya cumplió noventa años. || quien or quienes after a preposition, twice :: (?:con|de|a|por|para|en) quien(?:es)?[\s\S]*(?:con|de|a|por|para|en) quien(?:es)?
+
+# gr-relativo-donde-b2
+T This is the street where I grew up. => Esta es la calle donde crecí. / Esta es la calle [donde|en la que|en donde] [crecí|me crie].
+T I went back to the town where my father was born. => Volví al pueblo donde nació mi papá. / [Volví|Regresé] al pueblo [donde|en el que|en donde] nació mi [papá|padre]. / [Volví|Regresé] al pueblo donde mi [papá|padre] nació.
+T I remember the day when we met. => Me acuerdo del día en que nos conocimos. / [Me acuerdo del|Recuerdo el] día [en que|en el que|que] nos conocimos.
+T I studied in Popayán, where the food is very good. => Estudié en Popayán, donde la comida es muy buena. / Estudié en Popayán, donde se come muy bien. / Estudié en Popayán, donde la comida es buenísima.
+R Say it with donde: Es el parque en el que jugábamos de niños. => Es el parque donde jugábamos de niños. / Es el parque en donde jugábamos de niños.
+F Nunca olvido el año donde llegué a Bogotá. => Nunca olvido el año en que llegué a Bogotá. / Nunca olvido el año en el que llegué a Bogotá. / Nunca olvido el año que llegué a Bogotá. | Donde is for places. For time: en que.
+P Write about two places: the one where you feel best, and the one where something important happened to you. || El sitio donde mejor me siento es la cocina de mi abuela. También me acuerdo de una biblioteca pequeña, donde conocí a mi mejor amigo. || two places with donde :: (?<!¿)donde[\s\S]*donde
+
+# gr-subordinadas-lugar-b2
+T Park wherever you can. (to a friend) => Parquea donde puedas. / [Parquea|Estaciona|Parquéate|Estaciónate] donde puedas. / [Parquea|Estaciona] en donde puedas.
+T I'll go wherever you tell me. (to a friend) => Voy adonde me digas. / [Voy|Iré] [adonde|donde|a donde] (tú) me digas.
+T They left the way they had come in. => Salieron por donde habían entrado. / [Salieron|Se fueron] por donde [habían entrado|entraron].
+T Sit where there's some light. (to a friend, you can both see it) => Siéntate donde hay luz. / Siéntate donde hay (un poco de) luz. / Siéntate donde hay algo de luz.
+T Wherever there is work, there will be people. => Donde haya trabajo, habrá gente. / Donde haya trabajo habrá gente. / Donde haya trabajo, [va a haber|hay] gente.
+R The place isn't decided yet. Change the sentence: Comemos donde tú dices. => Comemos donde tú digas. / Comeremos donde tú digas. / Vamos a comer donde tú digas.
+F Siga hasta donde verá un semáforo. => Siga hasta donde vea un semáforo. / Sigue hasta donde veas un semáforo. | Not seen yet: hasta donde + subjunctive.
+P Give a friend directions to a place and let them choose something on the way: go as far as, turn where..., sit or park wherever... || Sigue derecho hasta donde hay una panadería azul y gira a la derecha. Parquea donde puedas, porque casi nunca hay espacio. Luego nos sentamos donde tú quieras. || a place you know: donde + indicative :: donde (?:hay|está|queda|venden|vive|termina|empieza) || a place not decided: donde + subjunctive :: donde (?:(?:tú|usted|ustedes) )?(?:te |les? |se )?(?:puedas?|quieras?|quieran|puedan|digas?|digan|prefieras?|gustes?|veas?|haya|quepa|parezca|encuentres?)
+
+# gr-subordinadas-modo-b2
+T Do it however you want. (to a friend) => Hazlo como quieras. / Hazlo como tú quieras. / Hágalo como quiera.
+T I did it the way you told me. (to a friend) => Lo hice como me dijiste. / Lo hice [como|tal como|tal y como] (tú) me dijiste. / Lo hice de la manera que me dijiste. / Lo hice de la forma en que me dijiste.
+T According to the doctor, it's nothing serious. => Según el médico, no es nada grave. / Según [el médico|la médica|el doctor|la doctora], no es nada [grave|serio].
+T The price changes depending on the season. => El precio cambia según la temporada. / El precio cambia según la época (del año). / El precio varía según la [temporada|época].
+R You haven't told me yet how. Change the sentence: Voy a prepararlo como me dices. => Voy a prepararlo como me digas. / Lo voy a preparar como me digas.
+F Todo pasó tal y como nos imagináramos. => Todo pasó tal y como nos imaginábamos. / Todo pasó tal y como nos imaginamos. / Todo pasó tal y como nos lo imaginábamos. / Todo pasó tal y como nos habíamos imaginado. | It happened: indicative.
+P Explain to a friend how you make a dish. Say one step you do as someone taught you, and one step they can do however they like. || Hago el arroz como me enseñó mi mamá: primero sofrío la cebolla y después el arroz, sin agua. La sal échala como te guste, y sírvelo según el hambre que tengas. || the way someone taught you: como + indicative :: como (?:me |lo |la |siempre )*(?:enseñ|dij|hac|hiz|explic|mostr|aprend) || however they like: como + subjunctive :: como (?:tú )?(?:te |se )?(?:quieras?|gustes?|guste|prefieras?|parezca|puedas?)
+
+# gr-adverbios-nucleares-b2
+T It's very hot in here. => Aquí dentro hace mucho calor. / [Aquí|Acá] [adentro|dentro] hace mucho calor. / Hace mucho calor [aquí|acá] [adentro|dentro].
+T The keys are up there, on top of the fridge. (allí encima) => Las llaves están allí encima, sobre la nevera. / Las llaves están [allí|allá|ahí] encima, [sobre|encima de] la nevera. / Las llaves están [allí|allá|ahí] arriba, [sobre|encima de] la nevera.
+T She called me in despair. (desesperada) => Me llamó desesperada. / Ella me llamó desesperada. / Me llamó desesperadamente.
+T I need it this very day. => Lo necesito hoy mismo. / La necesito hoy mismo.
+T This is what I think: we should wait. (Pienso así...) => Pienso así: deberíamos esperar. / Pienso así: [deberíamos|debemos|tenemos que] esperar. / Yo pienso así: hay que esperar.
+R Say it with an adjective: Los niños durmieron tranquilamente. => Los niños durmieron tranquilos.
+F Vivo muy aquí, al lado del parque. => Vivo aquí mismo, al lado del parque. / Vivo muy cerca, al lado del parque. / Vivo aquí, al lado del parque. / Vivo aquí muy cerca, al lado del parque. | Aquí doesn't take muy: aquí mismo.
+P Say where three things are in the room you're in now, with two words together (allí encima, aquí debajo, ahí fuera), and how you feel as you write this, with an adjective (tranquilo, cansada...). || Mi celular está aquí encima, al lado del computador. Los zapatos están ahí debajo, y el perro está allá afuera. Escribo tranquilo, porque hoy no tengo que salir. || two words of place together :: (?:aquí|acá|ahí|allí|allá) (?:dentro|adentro|fuera|afuera|encima|debajo|abajo|arriba|cerca|delante|detrás|atrás) || how you are while writing, with an adjective :: (?:escribo|estoy escribiendo|lo escribo)[^.]* [a-záéíóúñ]+[oaes]\b
+
+# gr-adverbios-frecuencia-topico-b2
+T I very rarely eat meat. => Muy rara vez como carne. / Como carne muy rara vez. / Muy raramente como carne. / Como carne muy raramente. / [Rara vez|Raramente|Casi nunca] como carne. / Como carne muy de vez en cuando.
+T The magazine comes out weekly. => La revista sale semanalmente. / La revista [sale|se publica] [semanalmente|cada semana|todas las semanas].
+T Personally, I prefer the train. => Personalmente, prefiero el tren. / Personalmente, (yo) prefiero el tren. / Personalmente, a mí me gusta más el tren.
+T As regards the price, we agree. (En cuanto a...) => En cuanto al precio, estamos de acuerdo. / Con respecto al precio, estamos de acuerdo. / Respecto al precio, estamos de acuerdo.
+T From time to time we have lunch together. => De vez en cuando almorzamos juntos. / Almorzamos juntos de vez en cuando. / De vez en cuando almorzamos juntas. / A veces almorzamos [juntos|juntas].
+R Say it with a word in -mente: Pagan los impuestos cada año. => Pagan los impuestos anualmente. / Anualmente pagan los impuestos.
+F El gerente llama muy diariamente. => El gerente llama diariamente. / El gerente llama todos los días. / El gerente llama a diario. | Diariamente doesn't take muy.
+P Write about a habit of yours and one you don't have (a menudo, rara vez, de vez en cuando), and then give your view of it, starting with Personalmente or En cuanto a. || Habitualmente leo las noticias por la mañana, y rara vez las veo en la televisión. De vez en cuando compro el periódico del domingo. Personalmente, creo que se aprende más leyendo despacio. || how often, twice :: (?:a menudo|frecuentemente|habitualmente|de vez en cuando|rara vez|raramente|casi nunca|todos los días|cada \S+|diariamente|semanalmente|mensualmente)[\s\S]*(?:a menudo|frecuentemente|habitualmente|de vez en cuando|rara vez|raramente|casi nunca|todos los días|cada \S+|diariamente|semanalmente|mensualmente) || your view, with Personalmente or En cuanto a :: (?:personalmente|en cuanto a)
+
+# gr-cuantificadores-numerales-cualquier-b2
+T Half of the neighbours didn't come. => La mitad de los vecinos no vino. / La mitad de los vecinos no [vino|vinieron]. / La mitad de las vecinas no [vino|vinieron].
+T It costs twice as much as last year. => Cuesta el doble que el año pasado. / Cuesta el doble [que|de lo que costaba|de lo que costó] el año pasado. / Vale el doble que el año pasado. / Cuesta dos veces más que el año pasado.
+T You can sit anywhere. (en cualquier...) => Puedes sentarte en cualquier parte. / [Puedes sentarte|Te puedes sentar] en cualquier [parte|lugar|sitio|lado]. / Se pueden sentar en cualquier [parte|lugar|sitio].
+T Choose either of the two. (to a friend) => Elige cualquiera de los dos. / [Elige|Escoge] cualquiera de [los|las] dos. / Puedes [elegir|escoger] cualquiera de [los|las] dos.
+R Say it with ambos: Los dos libros son míos. => Ambos libros son míos.
+F Cualquiera estudiante puede pedir un tercio del ayuda. => Cualquier estudiante puede pedir un tercio de la ayuda. | Cualquier before a noun; la ayuda, so de la.
+P Write about how you spend your money or your week: use a fraction (half, a third, most of), and compare one part with another (twice, three times). || La mitad de mi sueldo se va en el arriendo, y un tercio se va en comida. En transporte gasto el doble que el año pasado. Cualquier gasto extra me deja sin ahorros. || a fraction :: (?:la mitad|un tercio|un cuarto|una (?:tercera|cuarta|quinta|décima) parte|la mayoría|la mayor parte|dos tercios) de || a comparison: el doble, el triple, veces más :: (?:el doble|el triple|veces más|veces menos)
+
+# gr-nucleo-verbal-copulativos-b2
+T The wedding is in the garden, and the garden is behind the church. => La boda es en el jardín, y el jardín está detrás de la iglesia. / La boda es en el jardín y el jardín [está|queda] [detrás|atrás] de la iglesia.
+T Every time he lies, he goes red. => Cada vez que miente, se pone rojo. / [Cada vez que|Siempre que] [miente|dice mentiras], se pone [rojo|colorado]. / Se pone rojo cada vez que miente. / Cuando miente, se pone rojo.
+T My sister became a lawyer. => Mi hermana se hizo abogada. / Mi hermana se volvió abogada. / Mi hermana se convirtió en abogada.
+T They must be about to arrive. (a guess) => Deben de estar al llegar. / Deben (de) estar [al|por|a punto de] llegar. / Deben (de) estar que llegan. / Han de estar por llegar.
+T The plan turned out to be a disaster. => El plan resultó ser un desastre. / El plan resultó un desastre. / El plan terminó siendo un desastre.
+R Say it with ponerse a: Empezó a llover y todos corrieron. => Se puso a llover y todos corrieron. / Se puso a llover y todos salieron corriendo.
+F La reunión está en la sala, pero los mangos que compraste son verdes todavía, no se pueden comer. => La reunión es en la sala, pero los mangos que compraste están verdes todavía, no se pueden comer. / La reunión es en la sala, pero los mangos que compraste todavía están verdes, no se pueden comer. | An event is ser; unripe is estar verde.
+P Write about someone who has changed: what they became, how they ended up, and what they're like now. Use two of hacerse, volverse, quedarse, ponerse. || Mi primo se hizo médico después de muchos años de estudio. Con el trabajo se volvió muy serio, pero cuando ve a sus sobrinos se pone feliz. || two of hacerse, volverse, quedarse, ponerse :: se (?:ha |había )?(?:hizo|hace|hecho|volvió|vuelve|vuelto|quedó|queda|quedado|puso|pone|puesto)[\s\S]*se (?:ha |había )?(?:hizo|hace|hecho|volvió|vuelve|vuelto|quedó|queda|quedado|puso|pone|puesto)
+
+# gr-adverbios-modo-cantidad-b1
+T We're leaving in three days. (from now) => Nos vamos dentro de tres días. / Nos vamos [en|dentro de] tres días. / Salimos [en|dentro de] tres días.
+T He arrived on Friday and two days later he went back to Cali. => Llegó el viernes y dos días después volvió a Cali. / Llegó el viernes y [dos días después|a los dos días] [volvió|regresó|se devolvió] a Cali. / Llegó el viernes y dos días más tarde [volvió|regresó] a Cali.
+T I slept a little, but I worked very little. => Dormí un poco, pero trabajé muy poco.
+T Lately I've been sleeping badly. => Últimamente duermo mal. / Últimamente [he dormido|he estado durmiendo|estoy durmiendo] mal. / Últimamente vengo durmiendo mal.
+T The shop was completely closed. => La tienda estaba totalmente cerrada. / La tienda estaba completamente cerrada. / La tienda estaba cerrada del todo.
+R Tell it as a story about the past: Mañana viajo, y dentro de una semana vuelvo. (Al día siguiente...) => Al día siguiente viajé, y una semana después volví. / Al día siguiente viajé, y [una semana después|una semana más tarde|a la semana] [volví|regresé].
+F El incendio totalmente destruyó la casa y dentro de un mes la familia se fue. => El incendio destruyó totalmente la casa y un mes después la familia se fue. / El incendio destruyó la casa totalmente y un mes después la familia se fue. / El incendio destruyó totalmente la casa y al mes la familia se fue. | Totalmente after the verb; in a story, un mes después.
+P Tell a short story from last year in three sentences: what happened, what had happened the week or the day before, and what happened some days later. || En junio perdí el trabajo. La semana anterior habíamos celebrado los diez años de la empresa. Quince días después me llamaron de otra oficina, y estoy mucho mejor. || the time before :: (?:la semana|el día|el mes|la noche) anterior|(?:un|una|dos|tres|pocos) (?:días?|semanas?|mes(?:es)?) antes|el día antes || the time after :: (?:días?|semanas?|mes(?:es)?|años?) (?:después|más tarde)|al día siguiente
+
+# gr-formas-no-personales-b2
+T He got angry because he hadn't been invited. (por no haber...) => Se puso bravo por no haber sido invitado. / Se [puso bravo|enojó|molestó] por no haber sido invitado. / Se [puso bravo|enojó|molestó] por no haberlo invitado.
+T The doctor advised me to rest. (recomendar + infinitive) => El médico me recomendó descansar. / [El médico|La médica|El doctor|La doctora] me [recomendó|aconsejó] descansar. / El médico me recomendó que descansara.
+T When I got home, I found the door open. (Al...) => Al llegar a la casa, encontré la puerta abierta. / Al llegar a (mi) casa, (me) encontré la puerta abierta. / Cuando llegué a (la) casa, encontré la puerta abierta.
+T That said, let's go on with the next point. => Dicho esto, sigamos con el siguiente punto. / Dicho esto, [sigamos|continuemos|pasemos] [con el|al] [siguiente punto|punto siguiente|próximo punto]. / Dicho eso, sigamos con el siguiente punto.
+R Start with Habiendo: Cuando terminó la reunión, se fue a la casa. => Habiendo terminado la reunión, se fue a la casa.
+F Salió de la casa encontrándose con Vale en la esquina y se disculpó por no llamando. => Salió de la casa y se encontró con Vale en la esquina y se disculpó por no llamar. / Salió de la casa, se encontró con Vale en la esquina y se disculpó por no llamar. / Salió de la casa y se encontró con Vale en la esquina y se disculpó por no haber llamado. / Salió de la casa, se encontró con Vale en la esquina y se disculpó por no haber llamado. | What happens next takes y; after por use the infinitive.
+P Write about a day when something went wrong. Say what you saw on arriving (al + infinitive), and what you felt bad about not having done (por no haber...). || Al llegar al aeropuerto, vi el mostrador cerrado. Me sentí muy mal por no haber salido más temprano. Dicho esto, el viaje del día siguiente salió muy bien. || al + infinitive :: \bal \S+[aeií]r(?:me|se|te|lo|la|nos|le)?\b || por no haber + past participle :: por no haber(?:me|lo|la|le|se)? \S+(?:do|to|cho)
+
+# dc-deixis-b2
+T It wasn't me, it was him! (¡Si...!) => ¡Si yo no fui, fue él! / ¡(Si) yo no fui, fue él! / ¡No fui yo, fue él! / ¡Si no fui yo, fue él!
+T I lost my keys. (by accident, se me...) => Se me perdieron las llaves. / Se me perdieron mis llaves. / Se me [extraviaron|perdieron] las llaves.
+T We forgot the tickets. (by accident, se nos...) => Se nos olvidaron los tiquetes. / Se nos olvidaron [los tiquetes|los boletos|las boletas|los pasajes|las entradas]. / Se nos quedaron [los tiquetes|las boletas|los pasajes].
+T Shall I make you a coffee or would you rather make it yourself? (to a friend) => ¿Te preparo un café o prefieres prepararlo tú? / ¿Te [preparo|hago] un [café|tinto] o prefieres [prepararlo|hacerlo] tú (mismo|misma)?
+R It was an accident. Say it with se me: Rompí el vaso. => Se me rompió el vaso.
+F Se me cayó los platos de mi mamá. => Se me cayeron los platos de mi mamá. | The plates are the subject: se me cayeron.
+P Tell a friend about two small accidents you had (something that broke, got lost, fell or was forgotten), and say who was not to blame. || Ayer se me cayó el celular en la ducha y después se me olvidaron las llaves en la oficina. ¡Yo no tuve la culpa del celular, fue el gato! || two accidents, with se me :: se (?:me|nos) [\s\S]*se (?:me|nos) || who did or didn't do it, with yo, él, ella, tú :: \b(?:yo|él|ella|tú|ellos|ellas)\b
+
+# dc-valores-ilocutivos-b2
+T You bought WHAT? (echoing a friend) => ¿Que te compraste qué? / ¿Que compraste qué? / ¿Que [te compraste|compraste] qué cosa? / ¿(Te) compraste qué?
+T When am I coming back? (echoing the question) => ¿Que cuándo vuelvo? / ¿Que cuándo [vuelvo|regreso|me devuelvo]?
+T Don't you think we should call him? (to a friend) => ¿No crees que deberíamos llamarlo? / ¿No [crees|te parece|piensas] que [deberíamos|deberíamos de|debemos] llamarlo? / ¿No [crees|te parece|piensas] que lo [deberíamos|debemos] llamar? / ¿No [crees|te parece] que habría que llamarlo?
+T This soup is delicious, isn't it? (¿Verdad...?) => ¿Verdad que esta sopa está deliciosa? / ¿Verdad que esta sopa [está|es] [deliciosa|muy rica|riquísima|buenísima]? / Esta sopa está deliciosa, ¿verdad? / Esta sopa está [deliciosa|riquísima], ¿no?
+T Do you really think he's going to pay? (to a friend) => ¿Crees realmente que va a pagar? / ¿[Realmente crees|De verdad crees|En serio crees] que va a pagar? / ¿Crees [realmente|de verdad|en serio] que va a pagar? / ¿Crees realmente que vaya a pagar?
+R Someone says: Vendí el carro. Ask again in surprise, with Que and qué. => ¿Que vendiste qué? / ¿Que vendió qué? / ¿Que vendiste el qué?
+F ¿Qué te vas para dónde? ¿Verdad qué es una broma? => ¿Que te vas para dónde? ¿Verdad que es una broma? / ¿Que te vas para dónde? ¿Verdad que es broma? | This que has no accent.
+P A friend tells you they have quit their job and sold everything to sail round the world. Write your three questions: repeat what you heard, ask for a yes, and ask if they're sure. || ¿Que renunciaste a qué? ¿No te parece que debías pensarlo un poco más? ¿Crees realmente que sabes manejar un barco? || repeat it in surprise: ¿Que...? :: ¿Que\s[^?]+\? || ask for a yes: ¿No crees que...?, ¿No te parece que...?, ¿Verdad que...? :: ¿(?:no (?:crees|te parece|piensas|cree|le parece) que|verdad que) || three questions :: \?[\s\S]*\?[\s\S]*\?
+
+# dc-significados-interpretados-b2
+T My grandmother is as strong as an ox. => Mi abuela es fuerte como un toro. / Mi abuela es (tan) fuerte como un [toro|roble].
+T Don't listen to him, he's off his rocker. (to a friend, como una cabra) => No le hagas caso, está como una cabra. / No le hagas caso, [está como una cabra|está loco].
+T I went bright red when they asked me. (como un tomate) => Me puse como un tomate cuando me preguntaron. / Me puse (rojo) como un tomate cuando me preguntaron. / Me puse (roja) como un tomate cuando me preguntaron.
+T We were stunned by the news. (de piedra) => Nos quedamos de piedra con la noticia. / Nos quedamos de piedra [con|por|ante] la noticia. / La noticia nos dejó de piedra.
+T Are you pulling my leg? (to a friend) => ¿Me estás tomando el pelo? / ¿Estás tomándome el pelo? / ¿Me tomas el pelo? / ¿Me estás mamando gallo?
+R Say it with volverse: Con los años, mi tío es cada vez más desconfiado. => Con los años, mi tío se volvió más desconfiado. / Con los años, mi tío se [volvió|ha vuelto|fue volviendo|está volviendo|vuelve] (cada vez) más desconfiado. / Con los años, mi tío se volvió (muy) desconfiado.
+F Se volvió pálida cuando vio la cuenta y se puso de piedra. => Se puso pálida cuando vio la cuenta y se quedó de piedra. / Se quedó pálida cuando vio la cuenta y se quedó de piedra. | Ponerse for a moment, quedarse de piedra.
+P Describe two people you know with two of these: fuerte como un toro, lento como una tortuga, como una cabra, como un tomate, de piedra. Say why. || Mi papá es lento como una tortuga cuando se viste, siempre salimos tarde. Mi vecina está como una cabra: canta ópera en el ascensor a las seis de la mañana. || two of the phrases :: (?:un toro|una tortuga|una cabra|un tomate|de piedra)[\s\S]*(?:un toro|una tortuga|una cabra|un tomate|de piedra)
+
+# dc-deixis-personal-a2
+T I like jazz, but he doesn't. => A mí me gusta el jazz, pero a él no. / A mí me gusta el jazz, a él no.
+T My back hurts. => Me duele la espalda.
+T Can you take these plates to the kitchen? (to a friend) => ¿Puedes llevar estos platos a la cocina? / ¿Me llevas estos platos a la cocina? / ¿Puedes llevarme estos platos a la cocina?
+T I'll bring it to your house tomorrow. (I'm going there; the book) => Te lo llevo mañana a tu casa. / Te lo [llevo|llevaré] (mañana) a [tu|la] casa (mañana). / Mañana te lo [llevo|llevaré] a [tu|la] casa. / Se lo llevo mañana a su casa.
+R Stress a ti: Te doy las llaves, no a tu hermano. => A ti te doy las llaves, no a tu hermano. / Te doy las llaves a ti, no a tu hermano.
+F Me rompí mi brazo y te traigo el certificado a tu oficina mañana. => Me rompí el brazo y te llevo el certificado a tu oficina mañana. / Me rompí el brazo y mañana te llevo el certificado a tu oficina. / Me rompí el brazo y te llevo el certificado a la oficina mañana. | Me rompí el brazo; llevar, because you're going there.
+P Write about you and someone in your family: something you like and they don't, something that hurts one of you, and something you always take to their house. || A mí me gusta madrugar, pero a mi hermano no. A él le duele la cabeza si se despierta temprano. Por eso, cuando voy a su casa, le llevo café. || what you like, with a mí me, and someone who is different :: a mí (?:no )?me[\s\S]*\ba (?:él|ella|mi|ellos|ellas|su) || what hurts, with duele :: (?:me|le|nos|les) due(?:le|len) (?:el|la|los|las) || what you take there, with llevar :: (?:llevo|llevamos|llevaba|llevar)
+
+# dc-deixis-b1
+T The bus moved away slowly. => El bus se alejó lentamente. / El bus se alejó [lentamente|despacio|poco a poco]. / El bus se fue alejando [lentamente|despacio|poco a poco].
+T Previously she had worked in another café. => Anteriormente había trabajado en otro café. / [Anteriormente|Antes] (ella) había trabajado en otro café.
+T It was 1998 and now we lived in Medellín. => Era 1998 y ahora vivíamos en Medellín.
+T My dog is this big. (with a gesture) => Mi perro es así de grande.
+T I don't like this at all. => Esto no me gusta nada. / Esto no me gusta para nada. / No me gusta nada esto. / Esto no me gusta en absoluto.
+T I'm giving the keys to Luis. (A Luis...) => A Luis le doy las llaves. / Le doy las llaves a Luis. / A Luis le estoy dando las llaves. / A Luis le voy a dar las llaves.
+R Start with A mi abuela: Le preparo el desayuno a mi abuela. => A mi abuela le preparo el desayuno.
+F Me lavé mis manos y di el libro a Luis afuera. => Me lavé las manos y le di el libro a Luis afuera. / Me lavé las manos y afuera le di el libro a Luis. | Parts of the body take el, la, los, las; le is there even with a Luis.
+P Tell a memory from a year you choose: where you lived then (with ahora), what you had done before (anteriormente), and what someone moved closer to or away from. || Era 2010 y ahora vivíamos en Tunja. Anteriormente habíamos vivido en un pueblo muy caliente. Mi hermano se acercó a la ventana, vio la neblina y dijo: esto no me gusta nada. || then, with ahora + imperfect :: ahora (?:\S+ ){0,2}\S*(?:ía|íamos|ían|aba|ábamos|aban)\b || before, with anteriormente :: anteriormente || come closer or move away :: (?:acerc|alej)
+
+# gr-articulo-definido-valores-b2
+T Cats are very independent. => Los gatos son muy independientes. / El gato es muy independiente.
+T The best thing is that nobody saw us. => Lo mejor es que nadie nos vio. / Lo mejor es que no nos vio nadie.
+T Have you heard about that business with Yesid yesterday? (to a friend, lo de...) => ¿Supiste lo de Yesid ayer? / ¿[Supiste|Sabes|Te enteraste de|Oíste] lo de Yesid (de) ayer? / ¿Ya supiste lo de Yesid ayer?
+T I don't understand the reason for his silence. (el porqué) => No entiendo el porqué de su silencio. / No [entiendo|comprendo] el porqué de su silencio. / No entiendo la razón de su silencio.
+R Start with Lo difícil: Es difícil levantarse tan temprano. => Lo difícil es levantarse tan temprano.
+F Me encantan perros, y el peor es que mi edificio no los permite. => Me encantan los perros, y lo peor es que mi edificio no los permite. | Things in general take the article; the worst thing is lo peor.
+P Write about your city: what people there are like in general, the best thing and the worst thing about it, and one problem you don't understand. || Los bogotanos son más amables de lo que parecen. Lo mejor de la ciudad son los parques, y lo peor es el tráfico. No entiendo el porqué de tantos huecos en las calles. || the best and the worst thing, with lo :: lo (?:mejor|peor|bueno|malo)[\s\S]*lo (?:mejor|peor|bueno|malo) || people in general, with los, las or la gente :: (?:\blos |\blas |\bla gente) 
+
+# gr-articulo-indefinido-valores-b2
+T It was so hot! (¡Hacía un...!) => ¡Hacía un calor! / ¡Hacía un calor [horrible|tremendo]! / ¡Qué calor hacía! / ¡Hacía tanto calor!
+T A sparkling water and a coffee, please. => Un agua con gas y un café, por favor. / Una agua con gas y un café, por favor. / Un agua con gas y un tinto, por favor. / Por favor, un agua con gas y un café.
+T My mother has infinite patience. => Mi mamá tiene una paciencia infinita. / Mi madre tiene una paciencia infinita.
+T I need a plumber, one who can come today. => Necesito un plomero, uno que pueda venir hoy. / Necesito un [plomero|fontanero], uno que pueda venir hoy (mismo).
+R Say how cold it was, with un and tremendo: Hacía frío anoche. => Hacía un frío tremendo anoche. / Anoche hacía un frío tremendo.
+F Busco un hotel, uno que es tranquilo, porque anoche hubo ruido horrible en la calle. => Busco un hotel, uno que sea tranquilo, porque anoche hubo un ruido horrible en la calle. | Not found yet: subjunctive. With an adjective, un.
+P Complain about a trip: exclaim about the weather or the noise (¡Hacía un...!, ¡Había un...!), order something to drink, and say what kind of hotel you need now. || ¡Hacía un calor! ¡Y en la calle había un ruido! Pedí un agua con hielo y me la trajeron tibia. Necesito otro hotel, uno que tenga aire acondicionado y que no quede encima de una discoteca. || an exclamation with un or una :: ¡[^!]*\buna? [^!]*! || the one you need: uno que or una que + subjunctive :: un[oa] (?:\S+ )?que (?:no )?(?:\S+ )?(?:tenga|sea|esté|quede|haya|pueda|dé|permita|acepte|sirva|cueste)
+
+# gr-nombres-escuetos-b2
+T The concert will take place on Saturday. => El concierto tendrá lugar el sábado. / El concierto [tendrá|va a tener] lugar el sábado. / El concierto será el sábado.
+T Cook wanted. (a notice) => Se busca cocinero. / Se [busca|necesita|solicita] [cocinero|cocinera|chef].
+T They have no interest whatsoever in selling. (interés alguno) => No tienen interés alguno en vender. / No tienen [interés alguno|ningún interés|interés ninguno] en vender.
+T We stayed overnight in Honda. (hacer noche) => Hicimos noche en Honda. / Pasamos la noche en Honda.
+R Say it with alguno after the noun: No hay ningún problema. => No hay problema alguno. / No existe problema alguno.
+F Vecinos hacen ruido todas las noches y perros ladran. => Los vecinos hacen ruido todas las noches y los perros ladran. / Los vecinos hacen ruido todas las noches y hay perros que ladran. / Hay vecinos que hacen ruido todas las noches y los perros ladran. / Todas las noches los vecinos hacen ruido y los perros ladran. / Los vecinos hacen ruido todas las noches y hay perros ladrando. | A subject before the verb needs its article.
+P Write a notice for a café: you need someone to work there, say what will take place and when, and what people must not do at night. || Se busca mesero con experiencia. La fiesta de inauguración tendrá lugar el viernes a las siete. Por favor, no hagan ruido después de las diez: los vecinos no tienen culpa alguna. || a job with no article: Se busca..., Se necesita... :: se (?:busca|necesita|solicita)n? [a-záéíóúñ]+ || tener lugar :: lugar || what not to do: no hagan ruido or another no + command :: \bno (?:hagan|hablen|griten|dejen|pongan|toquen|fumen)

@@ -506,7 +506,7 @@
     {
      "kind": "gap",
      "title": "Of the",
-     "help": "Put the plural in brackets in the genitive.",
+     "help": "Put the plural in brackets in the genitive. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí hataí na ___ ar an mbord. (fir)",
@@ -567,6 +567,21 @@
        "x": "fear",
        "en": "Three men came to the door.",
        "why": "From triúr on: genitive plural with no change."
+      },
+      {
+       "q": "Rinneadh ___ oifigiúil: ní dhíolfar an halla. (announcement)",
+       "x": "fógairt",
+       "en": "An official announcement was made: the hall will not be sold.",
+       "why": "Announcement: fógairt.",
+       "alts": [
+        "fógra"
+       ]
+      },
+      {
+       "q": "Tóg ___ amháin trí huaire sa lá. (pill)",
+       "x": "piollaire",
+       "en": "Take one pill three times a day.",
+       "why": "Pill: piollaire."
       }
      ]
     },
@@ -579,7 +594,7 @@
        "q": "Tá teach an ___ ar an gcnoc. (fear)",
        "x": "fhir",
        "en": "The man's house is on the hill.",
-       "why": "An fhir means one man."
+       "why": "One man in the genitive: an fhir."
       },
       {
        "q": "Tá tithe na ___ ar an gcnoc. (fear)",
@@ -591,7 +606,7 @@
        "q": "Cá bhfuil ainm an ___? (bád)",
        "x": "bháid",
        "en": "Where is the boat's name?",
-       "why": "An bháid means one boat."
+       "why": "One boat in the genitive: an bháid."
       },
       {
        "q": "Cá bhfuil ainmneacha na ___? (bád)",
@@ -1241,7 +1256,7 @@
     {
      "kind": "gap",
      "title": "Back again",
-     "help": "Put the word in brackets in its right form, or fill the gap with one word.",
+     "help": "Put the word in brackets in its right form, or fill the gap with one word. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí hata an ___ ar an gcathaoir. (fear)",
@@ -1277,13 +1292,13 @@
        "q": "Tá mé anseo ___ bliain anuas.",
        "x": "le",
        "en": "I have been here for the past year.",
-       "why": "Le means still going on."
+       "why": "It's still going on, so use le."
       },
       {
        "q": "D'fhan sé anseo ar ___ seachtaine.",
        "x": "feadh",
        "en": "He stayed here for a week.",
-       "why": "Ar feadh means finished."
+       "why": "It's finished, so use ar feadh."
       },
       {
        "q": "Tá trí ___ sa scoil. (rang)",
@@ -1302,6 +1317,18 @@
        "x": "duine",
        "en": "Sixty thousand people live there.",
        "why": "After míle the noun is singular."
+      },
+      {
+       "q": "Tugadh ___ di, mar bhí eagla uirthi roimh an bhfliú. (injection)",
+       "x": "instealladh",
+       "en": "She was given an injection, because she was afraid of the flu.",
+       "why": "Injection: instealladh."
+      },
+      {
+       "q": "Bhí a haghaidh bán, agus bhí ___ ar a héadan. (sweat)",
+       "x": "allas",
+       "en": "Her face was white, and there was sweat on her forehead.",
+       "why": "Sweat: allas."
       }
      ]
     },
@@ -1739,7 +1766,7 @@
     {
      "kind": "gap",
      "title": "One word",
-     "help": "One word in each gap. Brackets give its meaning or the word to change.",
+     "help": "One word in each gap. Brackets give its meaning or the word to change. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Deir an ___ éisteachta go bhfuil an clár go maith.",
@@ -1800,6 +1827,18 @@
        "x": "vótálaithe",
        "en": "The majority of the voters are for the plan.",
        "why": "Strong, and v has no urú."
+      },
+      {
+       "q": "Dúradh liom gur ___ a bhí ann. (allergy)",
+       "x": "ailléirge",
+       "en": "I was told that it was an allergy.",
+       "why": "Allergy: ailléirge."
+      },
+      {
+       "q": "Bhí ___ ar m'athair, ach tá biseach air anois. (cancer)",
+       "x": "ailse",
+       "en": "My father had cancer, but he has recovered now.",
+       "why": "Cancer: ailse."
       }
      ]
     },
@@ -2005,7 +2044,7 @@
        "bad": "Tá sí ag foghlaim Gaeilge ar feadh dhá bhliain anuas.",
        "x": "Tá sí ag foghlaim Gaeilge le dhá bhliain anuas.",
        "en": "She has been learning Irish for the past two years.",
-       "why": "Le means still going on."
+       "why": "It's still going on, so use le."
       },
       {
        "bad": "D'fhan mé i nGaillimh le coicís anuraidh.",

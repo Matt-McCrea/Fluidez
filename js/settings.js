@@ -22,7 +22,7 @@ window.Settings = (function () {
      * of correct answers. It is no longer read (js/gamescore.js owns
      * 'fluidez.games' now), but it stays on this list so an export taken
      * before the rewrite still round-trips and a reset still clears it. */
-    'fluidez.gameBest', 'fluidez.games', 'fluidez.gamePrefs', 'fluidez.vetoed',
+    'fluidez.gameBest', 'fluidez.games', 'fluidez.gamePrefs', 'fluidez.credit', 'fluidez.vetoed',
     'fluidez.accepted', 'fluidez.focus', 'fluidez.themes', 'fluidez.aboutme',
     /* The arcade build's own settings (juegos/). Deliberately NOT
      * 'fluidez.focus', 'fluidez.themes', 'fluidez.aboutme', which belongs to js/focus.js and holds the themed

@@ -1,0 +1,165 @@
+{
+ "hear": {
+  "from": "p-no-responde-el-medico-habra-terminado",
+  "title": "Waiting for news",
+  "kind": "conversation",
+  "speakersNote": "Some of it is a clinic receptionist and a patient, then a narrator tells what happens next.",
+  "questions": [
+   {
+    "q": "About what time does the story start?",
+    "options": [
+     "Ten past three",
+     "Ten to four",
+     "Ten past four"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the patient keep looking at the clock?",
+    "options": [
+     "He has another appointment later",
+     "He is waiting for results and feels nervous",
+     "He thinks the receptionist forgot him"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the doctor usually a little late?",
+    "options": [
+     "He explains everything calmly to each person",
+     "He arrives late every morning",
+     "He has too few receptionists to help him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the doctor tell the patient?",
+    "options": [
+     "The results are good and there is nothing to worry about",
+     "The tests must be repeated next week",
+     "He needs more tests before he can say anything"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the patient feel when he leaves?",
+    "options": [
+     "Annoyed about the long wait",
+     "Relieved and glad he waited",
+     "Still worried about his health"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he do on the way home?",
+    "options": [
+     "He phones his family with the good news",
+     "He goes back to work",
+     "He buys something for the other patient"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-06-k1",
+  "title": "How you feel",
+  "brief": "You will be asked how you feel about things. Say what makes you glad, afraid or annoyed, and say you understand how someone feels.",
+  "prompts": [
+   {
+    "x": "¿Te sientes bien?",
+    "en": "Do you feel all right?",
+    "hints": [
+     "Estoy",
+     "Me preocupa",
+     "Me da miedo"
+    ],
+    "model": [
+     {
+      "x": "Estoy un poco cansado.",
+      "en": "I'm a little tired."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Más o menos. Me preocupa el examen y me pone nervioso.",
+      "en": "So so. The exam worries me and it makes me nervous."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué es lo que más le preocupa del viaje?",
+    "en": "What worries you most about the trip?",
+    "hints": [
+     "Me da miedo que",
+     "Me preocupa que",
+     "Tengo miedo de"
+    ],
+    "model": [
+     {
+      "x": "Me da miedo que se pierdan las maletas. Y me preocupa que llueva todos los días.",
+      "en": "I'm afraid the suitcases will get lost. And I'm worried it will rain every day."
+     }
+    ]
+   },
+   {
+    "x": "¿Alguna vez ha tenido miedo?",
+    "en": "Have you ever been afraid?",
+    "hints": [
+     "Sí, una vez",
+     "Me puse",
+     "Tuve miedo de"
+    ],
+    "model": [
+     {
+      "x": "Sí, tuve mucho miedo una vez en una tormenta. Me puse muy nervioso y me fui a casa.",
+      "en": "Yes, I was very scared once in a storm. I got very nervous and went home."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué tienes hoy?",
+    "en": "What is wrong with you today?",
+    "hints": [
+     "Estoy",
+     "Me molesta que",
+     "Me da rabia que"
+    ],
+    "model": [
+     {
+      "x": "Estoy de mal humor. Me molesta que mi jefe nunca escuche. Me da rabia.",
+      "en": "I'm in a bad mood. It bothers me that my boss never listens. It makes me angry."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether she is glad her sister is coming.",
+    "hints": [
+     "¿Te alegras...?",
+     "¿...de que venga?"
+    ],
+    "model": [
+     {
+      "x": "¿Te alegras de que venga tu hermana?",
+      "en": "Are you glad your sister is coming? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether the exam worries him.",
+    "hints": [
+     "¿Te preocupa...?",
+     "¿Estás preocupado...?"
+    ],
+    "model": [
+     {
+      "x": "¿Te preocupa el examen?",
+      "en": "Does the exam worry you?"
+     }
+    ]
+   }
+  ]
+ }
+}

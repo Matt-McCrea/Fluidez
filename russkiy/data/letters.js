@@ -26,7 +26,7 @@
     // lesson 3: new shapes for familiar sounds
     { id: 'b', ch: 'б', up: 'Б', nm: 'бэ', name: 'be', tr: 'b', lesson: 3, fam: 'bv', say: 'English b. Not to be mixed up with в, which is v.' },
     { id: 'g', ch: 'г', up: 'Г', nm: 'гэ', name: 'ge', tr: 'g', lesson: 3, fam: 'gp', say: 'A hard g as in go.' },
-    { id: 'd', ch: 'д', up: 'Д', nm: 'дэ', name: 'de', tr: 'd', lesson: 3, say: 'English d, tongue on the back of the teeth. In italics it looks like g: д.' },
+    { id: 'd', ch: 'д', up: 'Д', nm: 'дэ', name: 'de', tr: 'd', lesson: 3, say: 'English d, tongue on the back of the teeth. By hand it looks like an English g, in italics like a curly d.' },
     { id: 'z', ch: 'з', up: 'З', nm: 'зэ', name: 'ze', tr: 'z', lesson: 3, say: 'English z. It looks like the number 3.' },
     { id: 'i', ch: 'и', up: 'И', nm: 'и', name: 'i', tr: 'i', lesson: 3, fam: 'vow', say: 'ee as in see. It looks like a backwards N.' },
     { id: 'y', ch: 'й', up: 'Й', nm: "и кра'ткое", name: 'i kratkoye', tr: 'y', lesson: 3, say: 'y as in boy. The short i: и with a little cap.' },
@@ -38,7 +38,7 @@
     { id: 'ts', ch: 'ц', up: 'Ц', nm: 'цэ', name: 'tse', tr: 'ts', lesson: 4, fam: 'hush', say: 'ts as in cats. Note the little tail.' },
     { id: 'ch', ch: 'ч', up: 'Ч', nm: 'че', name: 'che', tr: 'ch', lesson: 4, fam: 'hush', say: 'ch as in chair. It looks like a 4.' },
     { id: 'sh', ch: 'ш', up: 'Ш', nm: 'ша', name: 'sha', tr: 'sh', lesson: 4, fam: 'hush', say: 'sh as in shop, said with the tongue pulled back.' },
-    { id: 'shch', ch: 'щ', up: 'Щ', nm: 'ща', name: 'shcha', tr: 'shch', lesson: 4, fam: 'hush', say: 'A long, soft sh, as in fresh sheep said fast. ш with a tail.' },
+    { id: 'shch', ch: 'щ', up: 'Щ', nm: 'ща', name: 'shcha', tr: 'shch', lesson: 4, fam: 'hush', say: 'A long, soft sh, as in fresh sheep said fast. ш with a tail. Written shch, but no ch is heard.' },
     // lesson 5: the vowel pairs
     { id: 'yy', ch: 'ы', up: 'Ы', nm: 'ы', name: 'y', tr: 'y', lesson: 5, fam: 'vow', say: 'A sound English lacks: say ee with the tongue pulled back, as if about to say oo.' },
     { id: 'ee', ch: 'э', up: 'Э', nm: 'э', name: 'e', tr: 'e', lesson: 5, fam: 'vow', say: 'e as in met, with no y before it.' },
@@ -91,7 +91,7 @@
     { n: 5, title: 'Ы Э Ю Я Ё', en: 'The vowel pairs: hard and soft', letters: ['yy', 'ee', 'yu', 'ya', 'yo'],
       kinds: ['sound', 'hear', 'shape', 'pair', 'read', 'build'],
       card: { how: [
-        'Russian vowels come in pairs. The second of each pair adds a y, or softens the letter before it: *а я*, *о ё*, *у ю*, *ы и*, *э е*.',
+        'Russian vowels come in pairs. The second of each pair adds a y, or softens the letter before it: *а я*, *о ё*, *у ю*, *э е*. (*и* adds a y only after *ь*.)',
         '*я* is ya, and on its own means I. *ю* is yu. *ё* is yo and is always stressed.',
         '*ы* has no English match: say ee with your tongue pulled back. *ты* you, *мы* we.',
         'Unstressed *я* and *е* are said i: *язы́к* yizýk.'],
@@ -100,7 +100,7 @@
     { n: 6, title: 'Ь Ъ', en: 'The two silent signs, and how Russian really sounds', letters: ['soft', 'hard'],
       kinds: ['sound', 'shape', 'read', 'build', 'stress'],
       card: { how: [
-        '*ь*, the soft sign, has no sound. It softens the letter before it: *мат* mat (checkmate), *мать* matʹ, mother.',
+        '*ь*, the soft sign, has no sound. It softens the letter before it: *мат* mat (checkmate), *мать* matʹ, mother. Before a vowel it keeps the y of the vowel: *семья́* simyá.',
         '*ъ*, the hard sign, is rare. It keeps the y sound after it apart: *подъе́зд* padyést, entrance.',
         'Only the stressed vowel keeps its full sound. Unstressed *о* is a, unstressed *е* and *я* are i: *молоко́* malakó.',
         'The stress can fall anywhere, and it changes the word: *за́мок* castle, *замо́к* lock.'],
@@ -109,7 +109,7 @@
     { n: 7, title: 'Чита́ть', en: 'Italics, handwriting shapes, and real words', letters: [],
       kinds: ['read', 'build', 'hear', 'italic'],
       card: { how: [
-        'Italic and handwritten Russian change a few shapes: *т* looks like m, *д* like g, *и* like u, *п* like n.',
+        'Italic and handwritten Russian change a few shapes: *т* looks like m, *и* like u, *п* like n. *д* looks like an English g by hand and like a curly d in italics.',
         'Signs, menus and books use italics often. Read the word, not the shape you expect.',
         'After this lesson comes the letters test. Pass it and the word and grammar games open.'],
         tip: 'The stress marks stay until you know each word.' },

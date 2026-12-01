@@ -1,0 +1,180 @@
+{
+ "hear": {
+  "from": "p-laboratorio-cerrado-descubrimiento",
+  "title": "Forgotten boxes",
+  "kind": "news",
+  "speakersNote": "A newsreader tells a story about some scientists and a place that had closed.",
+  "questions": [
+   {
+    "q": "Why had the laboratory been closed?",
+    "options": [
+     "Money had run out",
+     "A fire had damaged the building",
+     "Its research had come to an end"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did people expect to find in the old boxes?",
+    "options": [
+     "Valuable machines",
+     "Nothing useful",
+     "Old research notes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the young scientist do that the others had not planned?",
+    "options": [
+     "He insisted on checking the samples",
+     "He bought the whole laboratory himself",
+     "He took the samples to another city for tests"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did he find in several samples?",
+    "options": [
+     "A bacterium that might help a new treatment",
+     "A medicine that already worked",
+     "A way to keep samples for longer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What can you say about universities?",
+    "options": [
+     "They have refused to help him",
+     "Some of them may pay for more research",
+     "They have already built a new laboratory"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the scientist's joke suggest?",
+    "options": [
+     "That science needs more money",
+     "That scientists should throw out old things",
+     "That keeping things can pay off"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-05-k1",
+  "title": "If things were different",
+  "brief": "You will be asked about dreams and what you would have done. Say what you would do if you could, and what you would have done.",
+  "prompts": [
+   {
+    "x": "¿Quieres un café?",
+    "en": "Do you want a coffee?",
+    "hints": [
+     "Me gustaría",
+     "Ojalá pudiera",
+     "Si tomara"
+    ],
+    "model": [
+     {
+      "x": "Me gustaría un café, por favor.",
+      "en": "I'd like a coffee, please."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Ojalá pudiera, pero si tomara café ahora, no dormiría esta noche.",
+      "en": "I wish I could, but if I had coffee now, I wouldn't sleep tonight."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuál es tu sueño?",
+    "en": "What's your dream? (to a friend)",
+    "hints": [
+     "Mi sueño es",
+     "Si tuviera",
+     "Ojalá"
+    ],
+    "model": [
+     {
+      "x": "Mi sueño es viajar. Si tuviera plata, viajaría por todo el mundo.",
+      "en": "My dream is to travel. If I had money, I would travel all over the world."
+     }
+    ]
+   },
+   {
+    "x": "¿Y por qué no tomaste un taxi?",
+    "en": "And why didn't you take a taxi?",
+    "hints": [
+     "Si hubiera",
+     "Habría",
+     "Me habría gustado"
+    ],
+    "model": [
+     {
+      "x": "Si hubiera tenido plata, habría tomado un taxi. Pero no tenía nada.",
+      "en": "If I had had money, I would have taken a taxi. But I had nothing."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde te gustaría estudiar español?",
+    "en": "Where would you like to study Spanish?",
+    "hints": [
+     "Me gustaría",
+     "Si pudiera",
+     "Iría"
+    ],
+    "model": [
+     {
+      "x": "Me gustaría estudiar en Medellín. Si pudiera, me iría un mes entero.",
+      "en": "I'd like to study in Medellín. If I could, I'd go for a whole month."
+     }
+    ]
+   },
+   {
+    "x": "¿Has estado en Cartagena?",
+    "en": "Have you been to Cartagena? (to a friend)",
+    "hints": [
+     "No, nunca",
+     "Si tuviera",
+     "Ojalá"
+    ],
+    "model": [
+     {
+      "x": "No, nunca. Si tuviera vacaciones, iría mañana mismo. Ojalá pudiera ir pronto.",
+      "en": "No, never. If I had a holiday, I'd go tomorrow. I wish I could go soon."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend what he would do if he won the lottery.",
+    "hints": [
+     "¿Qué harías...?",
+     "¿...si te ganaras...?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué harías si te ganaras la lotería?",
+      "en": "What would you do if you won the lottery? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he would have accepted the job in Toronto.",
+    "hints": [
+     "¿Habrías...?",
+     "¿...el trabajo?"
+    ],
+    "model": [
+     {
+      "x": "¿Habrías aceptado el trabajo en Toronto?",
+      "en": "Would you have accepted the job in Toronto? (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

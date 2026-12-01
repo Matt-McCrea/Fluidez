@@ -115,70 +115,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Does the chiva (a country bus) get to Santa Marta?",
+      "q": "At the end of the film the daughter forgives her father. You don't want to give that away. What do you write?",
       "options": [
-       "Yes, at the end",
-       "No, it never does",
-       "The review doesn't say"
+       "Baste decir que su papá termina teniendo suerte con ella.",
+       "Baste decir que al final ella no le guarda rencor.",
+       "Baste decir que el viaje no resulta como ella espera."
       ],
-      "answer": 1,
-      "x": "Sin adelantar el final, baste decir que la chiva nunca llega a Santa Marta.",
-      "why": "Nunca llega = it never arrives."
+      "answer": 2,
+      "why": "Baste decir que = suffice it to say that. No guardar rencor = to bear no grudge."
      },
      {
-      "q": "What does the reviewer like?",
+      "q": "What does the reviewer like best?",
       "options": [
-       "The music",
        "The way it's filmed",
-       "The acting of the main couple"
+       "The way the actors look",
+       "The old photos in it"
       ],
-      "answer": 1,
-      "x": "La fotografía es muy cuidada: cada plano de la sierra parece una pintura.",
+      "answer": 0,
+      "x": "Lo mejor de la película es su fotografía.",
       "why": "Fotografía = cinematography, about a film."
      },
      {
-      "q": "What is wrong with the ending?",
+      "q": "The novel has its faults, but overall it's good. How do you end your review?",
       "options": [
-       "It drags on and on",
-       "It's far too easy to guess",
-       "It's rushed"
+       "En parte, una novela sólida.",
+       "En conjunto, una novela sólida.",
+       "Con todo, una novela floja."
       ],
-      "answer": 2,
-      "x": "El desenlace resulta precipitado.",
-      "why": "Precipitado = rushed."
+      "answer": 1,
+      "why": "En conjunto = all in all. Floja = weak."
      },
      {
-      "q": "Who would like this film?",
+      "q": "Who would be bored by this film?",
       "options": [
-       "Fans of action films",
-       "Children on holiday",
-       "Patient people"
+       "People who like a slow pace",
+       "People who like the director",
+       "People who like a fast pace"
       ],
       "answer": 2,
-      "x": "Se la recomiendo a quien tenga paciencia, no a quien busque acción.",
-      "why": "A quien tenga paciencia = to anyone who has patience."
+      "x": "Recomendable para quien disfrute del cine pausado.",
+      "why": "Cine pausado = slow cinema."
      },
      {
-      "q": "What does the reviewer think of the script?",
+      "q": "What's wrong with the dialogue?",
       "options": [
-       "It's excellent",
-       "It isn't very good",
-       "It's funny but too long"
+       "You can hardly hear it",
+       "Nobody talks like that",
+       "There's too much of it"
       ],
       "answer": 1,
       "x": "El guion deja que desear: los diálogos suenan escritos, no dichos.",
-      "why": "Dejar que desear = to leave something to be desired."
+      "why": "Suenan escritos, no dichos = they sound written, not spoken."
      },
      {
-      "q": "What's missing from this review?",
+      "q": "The acting and the music are good, but the story loses you for half an hour. What do you write?",
       "options": [
-       "An opinion of the film",
-       "A summary of the plot",
-       "How the film ends"
+       "Lo mejor de la película es el guion.",
+       "El guion es de lo más cuidado.",
+       "El punto débil está en el guion."
       ],
-      "answer": 0,
-      "x": "La película cuenta la historia de un conductor de chiva y su hija. Al final llegan al mar.",
-      "why": "It tells the plot and the ending, but not whether the film is good."
+      "answer": 2,
+      "why": "El punto débil = the weak point."
      }
     ]
    },
@@ -296,13 +293,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "The film was too slow and the actors were poor. What do you write?",
+      "q": "For two hours it goes slowly, and then everything is solved in three minutes. What do you write?",
       "options": [
-       "La película deja que desear.",
-       "La película es muy cuidada.",
-       "La película resulta precipitada para el público."
+       "El desenlace resulta precipitado.",
+       "El desenlace resulta muy cuidado.",
+       "El desenlace se hace esperar."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Precipitado = rushed. Se hace esperar = it takes a long time to come."
      },
      {
       "q": "\"I'd recommend it to anyone who likes music\": Se la recomiendo a quien ___ de la música.",
@@ -589,70 +587,68 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where did it happen?",
+      "q": "What does he say?",
       "options": [
-       "At the police station",
-       "At a party",
-       "At a parade"
-      ],
-      "answer": 2,
-      "x": "¿Sabes lo que me pasó en el desfile? No te lo vas a creer.",
-      "why": "El desfile = the parade."
-     },
-     {
-      "q": "What were they doing?",
-      "options": [
-       "Watching a parade",
-       "Looking for someone",
-       "Taking part in a parade"
+       "He knows, and she'd never guess",
+       "He doesn't know, and she might",
+       "He knows, and she was there too"
       ],
       "answer": 0,
-      "x": "Estábamos lo más tranquilos viendo el desfile.",
-      "why": "Estábamos viendo = we were watching."
+      "x": "¿A que no sabes quién apareció en el desfile?",
+      "why": "¿A que no sabes…? = I bet you don't know…"
      },
      {
-      "q": "What's the problem?",
+      "q": "You're telling how calm it was before the trouble started. What do you say?",
       "options": [
-       "The boy is crying",
-       "The boy is missing",
-       "The boy wants to go home"
+       "Estuvimos tranquilos todo el desfile.",
+       "Estábamos lo más tranquilos en el desfile.",
+       "Quedamos tranquilos después del desfile."
       ],
       "answer": 1,
-      "x": "Y de repente veo que el niño no está.",
-      "why": "No está = he isn't there."
+      "why": "Setting the scene: imperfect. Lo más tranquilos = nice and relaxed. (Colombia)"
      },
      {
-      "q": "What did the officer say?",
+      "q": "Estábamos comprando unas mazorcas, ___ se fue la luz en toda la plaza.",
       "options": [
-       "That he would go and look for him",
-       "That he had seen a boy alone",
-       "That the boy was at home"
+       "y por eso",
+       "y para eso",
+       "y en eso"
+      ],
+      "answer": 2,
+      "why": "y en eso = and just then"
+     },
+     {
+      "q": "When did the officer see the boy?",
+      "options": [
+       "While he spoke to her",
+       "After he spoke to her",
+       "Before he spoke to her"
+      ],
+      "answer": 2,
+      "x": "El policía me dijo que había visto a un niño solo en la tarima.",
+      "why": "Había visto = had seen."
+     },
+     {
+      "q": "How did it end?",
+      "options": [
+       "They paid for everything",
+       "They had to walk back",
+       "They returned the tickets"
       ],
       "answer": 1,
-      "x": "Me dijo que había visto a un niño solo en la tarima.",
-      "why": "Me dijo que había visto = he told me he had seen."
+      "x": "Total, que nos tocó devolvernos a pie.",
+      "why": "Total, que = so anyway. Devolverse = to go back. (Colombia)"
      },
      {
-      "q": "How does the story end?",
+      "q": "Where did she find it?",
       "options": [
-       "The boy got lost again",
-       "The boy became a photographer",
-       "The boy's picture was in the paper"
+       "In the last place she'd look",
+       "Where there was no queue",
+       "Where nobody expected her"
       ],
-      "answer": 2,
-      "x": "Total, que el niño terminó en la foto del periódico.",
-      "why": "Total, que = so anyway."
-     },
-     {
-      "q": "What happened at the stage?",
-      "options": [
-       "Everything went quiet",
-       "The show ended early",
-       "Chaos broke out"
-      ],
-      "answer": 2,
-      "x": "Cuando llegamos a la tarima, se armó tremendo lío.",
-      "why": "Se armó tremendo lío = chaos broke out."
+      "answer": 0,
+      "x": "Lo encontré donde menos me lo esperaba.",
+      "why": "Donde menos me lo esperaba = where I least expected it."
      }
     ]
    },
@@ -780,13 +776,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You want to start a surprising story. What do you say?",
+      "q": "You're about to tell a friend something very surprising. How do you start?",
       "options": [
-       "Total, que me lo creí todo.",
-       "No te lo vas a creer.",
-       "Le dije que no."
+       "No me lo puedo creer.",
+       "No te lo crees ni tú.",
+       "No te lo vas a creer."
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "No te lo vas a creer = you won't believe it. The last one: you don't believe that yourself."
      },
      {
       "q": "\"We were watching the parade and suddenly it rained\": ___ el desfile y de repente llovió.",
@@ -1101,70 +1098,66 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What is don Efraín's trade?",
+      "q": "You've never heard don Efraín sing, but the neighbours talk about his past. What do you write?",
       "options": [
-       "He sells shoes in a shop",
-       "He mends shoes",
-       "He makes furniture"
+       "Se nota que antes era cantante.",
+       "Dicen que antes era cantante.",
+       "Lo comparan con un cantante."
       ],
       "answer": 1,
-      "x": "Don Efraín lleva cuarenta años arreglando zapatos en la misma esquina.",
-      "why": "Lleva cuarenta años arreglando = he has been mending for forty years."
+      "why": "Dicen que = they say that. Se nota que = you can tell that."
      },
      {
-      "q": "What does he look like when he isn't smiling?",
+      "q": "He always looks angry, and he's the gentlest man on the street. What do you write?",
       "options": [
-       "Grumpy",
-       "Very cheerful",
-       "Half asleep"
+       "Tiene cara de bravo.",
+       "Se puso muy bravo.",
+       "Es bravo de verdad."
       ],
       "answer": 0,
-      "x": "Tiene cara de bravo, pero cuando sonríe parece otra persona.",
-      "why": "Tener cara de = to look. Bravo = angry, in Colombia."
+      "why": "Tener cara de = to look. Bravo = angry. (Colombia)"
      },
      {
-      "q": "What is he good at?",
+      "q": "Desde que murió su esposo, siempre va ___ negro.",
       "options": [
-       "Telling stories",
-       "Giving advice to people",
-       "Listening"
+       "en",
+       "de",
+       "con"
       ],
-      "answer": 2,
-      "x": "Es de esas personas que saben escuchar.",
-      "why": "Saben escuchar = they know how to listen."
+      "answer": 1,
+      "why": "va de negro = she wears black"
      },
      {
-      "q": "What do people say about him?",
+      "q": "What do we know about don Efraín?",
       "options": [
-       "He goes to church every day",
-       "He'd like to be a priest",
-       "He knows everything about them"
+       "He goes to church a lot",
+       "He says bad things about them",
+       "People tell him their secrets"
       ],
       "answer": 2,
       "x": "En el barrio dicen que sabe más de nosotros que el cura.",
-      "why": "Sabe más que el cura = he knows more than the priest."
+      "why": "He knows more about them than the priest, who hears confessions."
      },
      {
-      "q": "Does she like the bow tie?",
+      "q": "What does she think of the bow tie?",
       "options": [
-       "Yes, it's elegant",
-       "No, it's tacky",
-       "Yes, it's a classic"
+       "It's tacky",
+       "It's daring",
+       "It's old"
       ],
-      "answer": 1,
+      "answer": 0,
       "x": "Ese corbatín de flores es un poquito lobo, la verdad.",
-      "why": "Lobo = tacky, in Colombia."
+      "why": "Lobo = tacky. (Colombia)"
      },
      {
-      "q": "Do you learn what he looks like?",
+      "q": "Everyone who meets doña Rosa notices her voice. What do you write?",
       "options": [
-       "Yes, a little",
-       "No, nothing",
-       "Yes, but only his hair"
+       "Lo que más llama la atención es su voz.",
+       "Le presta mucha atención a su voz.",
+       "Lo que más le gusta es su propia voz."
       ],
-      "answer": 1,
-      "x": "Es amable, trabajador, simpático, generoso y muy bueno.",
-      "why": "It's only a list of adjectives about his character."
+      "answer": 0,
+      "why": "Llamar la atención = to be noticeable. Prestar atención = to pay attention."
      }
     ]
    },
@@ -1276,23 +1269,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"She looks tired\": which one?",
+      "q": "Your neighbour hasn't slept, and you can see it. What do you say about her?",
       "options": [
-       "Tiene cara de cansada.",
-       "Va de cansada.",
-       "Lleva cara con cansada."
+       "Es un poco cansona.",
+       "Está cansada de todo.",
+       "Tiene cara de cansada."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Tiene cara de = she looks. Cansona = tiresome. (Colombia)"
      },
      {
-      "q": "\"He's one of those people who never forget\": Es de esas personas que nunca ___.",
+      "q": "Her blouse is pink, with lace, bows and little hearts, and it's too sweet for you. Which word?",
       "options": [
-       "olvida",
-       "olvidan",
-       "olvidas"
+       "cuidada",
+       "cursi",
+       "insólita"
       ],
       "answer": 1,
-      "why": "Personas is plural."
+      "why": "cursi = twee. Cuidada = well-kept. Insólita = unusual."
      }
     ]
    }
@@ -1559,68 +1553,65 @@
      {
       "q": "What's the road to the farm like?",
       "options": [
-       "It's a new motorway",
-       "It's closed at the moment",
-       "It's a dirt road"
+       "There's no asphalt",
+       "There's no shade",
+       "There's no gate"
       ],
-      "answer": 2,
+      "answer": 0,
       "x": "A la finca se llega por un camino destapado.",
-      "why": "Un camino destapado = a dirt road, in Colombia."
+      "why": "Un camino destapado = a dirt road. (Colombia)"
      },
      {
-      "q": "What does the veranda look onto?",
+      "q": "You're in a house in Bogotá. Where's the bathroom?",
       "options": [
-       "The dirt road outside",
-       "The coffee plantation",
-       "The kitchen next door"
+       "One floor up",
+       "In the basement",
+       "On the ground floor"
+      ],
+      "answer": 2,
+      "x": "El baño queda en el primer piso, al fondo.",
+      "why": "In Colombia the ground floor is el primer piso. Al fondo = at the back."
+     },
+     {
+      "q": "Ese refugio me recordaba ___ la casa de mis abuelos.",
+      "options": [
+       "de",
+       "a",
+       "con"
       ],
       "answer": 1,
-      "x": "El corredor de atrás da directamente al cafetal.",
-      "why": "Da a = it looks out onto. Cafetal = coffee plantation."
+      "why": "recordar a = to remind someone of"
      },
      {
-      "q": "Who drinks coffee every day?",
+      "q": "What else do you learn about her?",
       "options": [
-       "Nearly all Colombians",
-       "Only coffee growers",
-       "Hardly any young Colombians"
+       "She sleeps badly elsewhere",
+       "She never sleeps away from it",
+       "She found no other place to stay"
       ],
       "answer": 0,
-      "x": "El café forma parte de la vida diaria de casi todos los colombianos.",
-      "why": "Forma parte de = it is part of."
+      "x": "Es el único lugar donde duermo bien.",
+      "why": "El único lugar donde duermo bien = the only place where I sleep well."
      },
      {
-      "q": "What does coffee remind her of?",
+      "q": "On both sides of the track there's a row of palm trees, all the way up. What do you write?",
       "options": [
-       "A trip to the farm",
-       "Her first job",
-       "Her grandmother"
+       "Es un camino que da a unas palmas.",
+       "Es un camino tapado por las palmas.",
+       "Es un camino bordeado de palmas."
       ],
       "answer": 2,
-      "x": "Para mí, el café es el olor de la cocina de mi abuela a las cinco de la mañana.",
-      "why": "El olor de la cocina de mi abuela = the smell of my grandmother's kitchen."
+      "why": "Bordeado de = lined with. Dar a = to look out onto."
      },
      {
-      "q": "What's special about this place?",
+      "q": "Women wash in the river, children swim in it, and fishermen live off it. What do you write?",
       "options": [
-       "Her father isn't on his phone",
-       "Her father was born there",
-       "Her father built it by himself"
+       "El río parte en dos la vida del pueblo.",
+       "El río forma parte de la vida del pueblo.",
+       "El río queda aparte de la vida del pueblo."
       ],
-      "answer": 0,
-      "x": "Es el único lugar donde mi papá no mira el celular.",
-      "why": "Celular = mobile phone, in Latin America."
-     },
-     {
-      "q": "What is the road lined with?",
-      "options": [
-       "Bamboo groves",
-       "Stone walls",
-       "Coffee bushes"
-      ],
-      "answer": 0,
-      "x": "Es un camino bordeado de guaduales.",
-      "why": "Guadua is a Colombian bamboo; un guadual is a grove of it."
+      "answer": 1,
+      "why": "Formar parte de = to be part of. Partir en dos = to cut in two."
      }
     ]
    },
@@ -1743,22 +1734,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"My room looks out onto the park\": Mi cuarto ___ parque.",
+      "q": "Mi cuarto ___ al parque.",
       "options": [
-       "ve al",
-       "da al",
-       "mira del"
+       "pasa",
+       "queda",
+       "da"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "dar a = to look out onto"
      },
      {
-      "q": "\"You reach the village along the river\": Al pueblo ___ por el río.",
+      "q": "You tell your readers how anybody can get to the village. What do you write?",
       "options": [
-       "se llega",
-       "se llegan",
-       "llega uno se"
+       "Al pueblo se llega por el río.",
+       "Al pueblo llegó por el río.",
+       "Al pueblo le llega el río."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Se llega = you get there, anybody gets there."
      }
     ]
    }
@@ -2031,69 +2024,66 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You're describing the tomato for an encyclopedia. Which sentence?",
+      "q": "You're describing the tomato for an encyclopaedia. Which sentence?",
       "options": [
-       "De niña odiaba los tomates.",
+       "El tomate me sabe a la huerta de mi tío.",
        "El tomate es originario de América.",
-       "Aquellas bolas rojas me daban miedo por la noche."
+       "No hay tomate como el de América."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Es originario de = it comes originally from. The others are memories and opinions."
      },
      {
-      "q": "\"I have never gone back to eating meat\": Nunca he ___ carne.",
+      "q": "At ten you were ill after eating prawns, and that was the last time. What do you write?",
       "options": [
-       "vuelto a comer",
-       "comido a volver",
-       "vuelto comiendo"
+       "Nunca he vuelto a comer camarones.",
+       "Nunca en la vida he comido camarones.",
+       "Volví a comer camarones una sola vez."
       ],
       "answer": 0,
-      "why": "volver a + infinitive"
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "La Candelaria ___ centro de Bogotá.",
-      "x": "forma parte del",
-      "en": "La Candelaria is part of downtown Bogotá."
+      "why": "No volver a + infinitive = not to do it again. The second one: you've never had them."
      },
      {
-      "q": "El pan de yuca ___ menú desde el primer día.",
-      "x": "forma parte del",
-      "en": "Cheese bread has been on the menu since day one."
+      "q": "What did she want to do?",
+      "options": [
+       "Go out for a run",
+       "Get away from there",
+       "Have more of it"
+      ],
+      "answer": 1,
+      "x": "Me daban jugo de tomate a todas horas y me daban ganas de salir corriendo.",
+      "why": "Me daban ganas de = it made me want to. Salir corriendo = to run away."
      },
      {
-      "q": "Esta lección forma parte del programa de la ___.",
-      "x": "academia",
-      "en": "This lesson is part of the academy programme."
+      "q": "You've chosen to describe a fruit with facts only. Which sentence goes in?",
+      "options": [
+       "Es de una forma graciosa.",
+       "Es más rica que el mango.",
+       "Mide unos diez centímetros."
+      ],
+      "answer": 2,
+      "why": "Mide unos diez centímetros = it's about ten centimetres long. The others are opinions."
      },
      {
-      "q": "Mariana no quiere ___ la discusión.",
-      "x": "formar parte de",
-      "en": "Mariana doesn't want to be part of the discussion."
+      "q": "The lulo tastes a bit like lemon juice. What do you write?",
+      "options": [
+       "Tiene un sabor amargo.",
+       "Tiene un sabor picante.",
+       "Tiene un sabor ácido."
+      ],
+      "answer": 2,
+      "why": "Ácido = sharp. Amargo = bitter, like black coffee."
      },
      {
-      "q": "Quien ___ un lugar lo cuida.",
-      "x": "forma parte de",
-      "en": "Whoever is part of a place takes care of it."
-     },
-     {
-      "q": "El paciente ___, según el hospital.",
-      "x": "se encuentra estable",
-      "en": "The patient is in stable condition, according to the hospital."
-     },
-     {
-      "q": "Los documentos ___ la oficina de la fiscal.",
-      "x": "se encuentran en",
-      "en": "The documents are in the prosecutor's office."
-     },
-     {
-      "q": "El museo ___ al final de la calle.",
-      "x": "se halla",
-      "en": "The museum is at the end of the street."
+      "q": "How do people eat it?",
+      "options": [
+       "Fresh or from a tin",
+       "Fresh or as a sauce",
+       "Fresh or frozen"
+      ],
+      "answer": 0,
+      "x": "El tomate se come fresco o en conserva.",
+      "why": "En conserva = tinned."
      }
     ]
    }
@@ -2263,59 +2253,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "When can people ask questions?",
+      "q": "You'd like people to keep their questions until you've finished. What do you say?",
       "options": [
-       "At the end",
-       "At any moment",
-       "After the first ten minutes"
+       "Si tienen alguna pregunta, no duden en interrumpirme.",
+       "Si les parece, dejamos las preguntas para el final.",
+       "Si no tienen ninguna otra pregunta, muchas gracias."
       ],
-      "answer": 0,
-      "x": "La charla durará unos veinte minutos; si les parece, dejamos las preguntas para el final.",
-      "why": "Dejamos las preguntas para el final = we'll leave questions for the end."
+      "answer": 1,
+      "why": "Dejar para el final = to leave until the end. The last one ends the talk."
      },
      {
-      "q": "What surprised her?",
+      "q": "What did she come across?",
       "options": [
-       "A figure she found",
-       "A friend she ran into",
-       "A trip she took"
+       "A date",
+       "A figure",
+       "A friend"
       ],
-      "answer": 0,
-      "x": "Hace un año me encontré con un dato que me sorprendió.",
-      "why": "Me encontré con un dato = I came across a figure."
+      "answer": 1,
+      "x": "Hace unos meses me encontré con un dato que me sorprendió.",
+      "why": "Un dato = a figure, a piece of information. A date is una fecha."
      },
      {
-      "q": "Is the talk nearly over?",
+      "q": "What is true?",
       "options": [
-       "No, it has just started",
-       "No, it's only halfway through",
-       "Yes, it is"
+       "She has just finished her talk",
+       "She's starting the main part",
+       "She has a little more to say"
       ],
       "answer": 2,
-      "x": "Para ir concluyendo, quisiera dejarles una idea.",
+      "x": "Para ir concluyendo, quisiera hablar del futuro.",
       "why": "Para ir concluyendo = to start wrapping up."
      },
      {
-      "q": "What is the question about?",
+      "q": "What will she talk about next?",
       "options": [
-       "Using the programme in schools",
-       "How much the programme costs",
-       "Who wrote the programme"
+       "One thing she wants to make clear",
+       "The first of the causes she has found",
+       "What has come from those causes"
       ],
       "answer": 0,
-      "x": "Si le entendí bien, usted pregunta si el programa se puede aplicar en colegios.",
-      "why": "Se puede aplicar en colegios = it can be used in schools."
+      "x": "Antes de entrar en las causas, conviene aclarar una cosa.",
+      "why": "Antes de entrar en = before we go into. Aclarar = to make clear."
      },
      {
-      "q": "Does she have the figure?",
+      "q": "Someone asks for a figure, and you've left it at the office. What do you say?",
       "options": [
-       "Yes, she reads it out",
-       "No, and it doesn't exist",
-       "No, but she'll send it"
+       "Con gusto se lo hago llegar.",
+       "Con gusto lo hago pasar.",
+       "Con gusto se lo leo ahora."
       ],
-      "answer": 2,
-      "x": "No tengo el dato a la mano, pero con gusto se lo hago llegar.",
-      "why": "No lo tengo a la mano = I don't have it to hand."
+      "answer": 0,
+      "why": "Hacer llegar = to send. Hacer pasar = to show someone in."
      }
     ]
    },
@@ -2455,22 +2443,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You have finished one point and want to start the next. What do you say?",
+      "q": "You have finished one point and you want to start the next. What do you say?",
       "options": [
-       "Antes que nada, el segundo punto.",
-       "Pasemos ahora al segundo punto.",
-       "Para ir concluyendo, el segundo punto de la charla."
+       "Volvamos ahora al primer punto.",
+       "Dejemos para después el segundo punto.",
+       "Pasemos ahora al segundo punto."
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "Pasemos a = let's move on to."
      },
      {
-      "q": "You aren't sure you understood the question. What do you say?",
+      "q": "Someone in the audience asks something, and you aren't sure you understood. You check before you answer. What do you say?",
       "options": [
-       "Muy buena pregunta, muchas gracias.",
-       "No tengo el dato a la mano.",
-       "Si le entendí bien, usted pregunta por el plazo."
+       "Muy buena pregunta: el plazo es de un mes.",
+       "Si le entendí bien, usted pregunta por el plazo.",
+       "El plazo no lo tengo a la mano, qué pena."
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Si le entendí bien = if I understood you correctly."
      }
     ]
    }
@@ -2780,14 +2770,13 @@
       "why": "La suscrita = the undersigned, a woman."
      },
      {
-      "q": "What does she need?",
+      "q": "Your boss thinks you want a higher salary. You don't: you're exhausted. What do you say?",
       "options": [
-       "A certificate",
-       "A higher salary",
-       "A new job by next month"
+       "Lo que necesito es un aumento.",
+       "Lo que necesito es un descanso.",
+       "Necesito un aumento y un descanso."
       ],
-      "answer": 0,
-      "x": "Lo que necesito es el certificado con salario.",
+      "answer": 1,
       "why": "Lo que necesito es = what I need is."
      },
      {
@@ -2802,37 +2791,36 @@
       "why": "El que no era = the wrong one."
      },
      {
-      "q": "Who signed the letter?",
+      "q": "They think you called the police. You didn't: your sister did. What do you say?",
       "options": [
-       "She did",
-       "The manager",
-       "Nobody signed it"
-      ],
-      "answer": 1,
-      "x": "Fue el gerente quien firmó la carta, no yo.",
-      "why": "Fue el gerente quien = it was the manager who."
-     },
-     {
-      "q": "How did he talk to her?",
-      "options": [
-       "Very formally",
-       "Very kindly",
-       "As if she were a child"
+       "Fue a mi hermana a quien llamaron.",
+       "Fue por mi hermana que llamé.",
+       "Fue mi hermana quien llamó."
       ],
       "answer": 2,
-      "x": "¿Y ese qué se cree? Me habló como si yo fuera una niña.",
-      "why": "Como si + imperfect subjunctive = as if."
+      "why": "Fue mi hermana quien = it was my sister who. In the second one, they called her."
      },
      {
-      "q": "Who can go to window two?",
+      "q": "What has the man done?",
       "options": [
-       "Customers with an even number",
-       "Customers who have already paid",
-       "Customers over sixty"
+       "He's been rude to her",
+       "He's swallowed a lie",
+       "He's refused to believe her"
       ],
       "answer": 0,
-      "x": "Los clientes cuyo turno sea par pueden pasar a la ventanilla dos.",
-      "why": "Cuyo turno sea par = whose number is even."
+      "x": "¿Y ese qué se ha creído?",
+      "why": "¿Y ese qué se ha creído? = and who does that guy think he is?"
+     },
+     {
+      "q": "What has been said so far, according to him?",
+      "options": [
+       "Part of the truth",
+       "The same thing",
+       "Something false"
+      ],
+      "answer": 2,
+      "x": "Esto, y no lo que se ha dicho, es la verdad.",
+      "why": "Esto, y no lo que se ha dicho = this, and not what has been said."
      }
     ]
    },
@@ -2946,23 +2934,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"What happened was that I fell asleep\": Lo que pasó ___ me dormí.",
+      "q": "How does she feel about him coming?",
       "options": [
-       "fue que",
-       "es de",
-       "fue lo que"
-      ],
-      "answer": 0
-     },
-     {
-      "q": "\"The students whose names are here\": los estudiantes ___ nombres están aquí.",
-      "options": [
-       "cuyo",
-       "cuyos",
-       "quienes"
+       "She's hoping for it",
+       "She'd hate it",
+       "She's afraid he won't"
       ],
       "answer": 1,
-      "why": "It agrees with nombres."
+      "x": "No vendrá ese, ¿verdad?",
+      "why": "Calling a person just ese is often rude."
+     },
+     {
+      "q": "Las personas ___ nombre figure en la lista serán convocadas.",
+      "options": [
+       "cuyo",
+       "cuyas",
+       "cuyos"
+      ],
+      "answer": 0,
+      "why": "It agrees with nombre."
      }
     ]
    }
@@ -3269,66 +3259,64 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does she want?",
+      "q": "You're at a family party in Bogotá and you want everyone to listen for a moment. What do you say?",
       "options": [
-       "A present",
-       "A moment of quiet",
-       "A minute to leave the table"
+       "¿Me regalan un momento, por favor?",
+       "¿Me dan un regalito, por favor?",
+       "Se ruega guardar silencio, por favor."
+      ],
+      "answer": 0,
+      "why": "¿Me regalan…? = can I have…? (Colombia) Se ruega is for signs and ceremonies."
+     },
+     {
+      "q": "She has explained a complicated contract and says this. What does her friend answer?",
+      "options": [
+       "Sí, ya salgo detrás de ti.",
+       "No, no te sigo en redes.",
+       "Sí, hasta ahí voy bien."
+      ],
+      "answer": 2,
+      "x": "¿Me sigues?",
+      "why": "¿Me sigues? = are you with me?"
+     },
+     {
+      "q": "What do we know about the meal?",
+      "options": [
+       "It was at a place close by",
+       "It's one example of how she is",
+       "It was the last one they had"
       ],
       "answer": 1,
-      "x": "¿Me regalan un minuto de silencio, por favor?",
-      "why": "¿Me regalan...? = can I have...?, in Colombia."
+      "x": "Es muy generosa; sin ir más lejos, ayer me invitó a comer.",
+      "why": "Sin ir más lejos = for instance."
      },
      {
-      "q": "What is he worried about?",
+      "q": "Your friends have just said something about the food, and it reminds you of a story. What do you say?",
       "options": [
-       "That they're confused",
-       "That they're leaving",
-       "That they're still hungry"
+       "Volviendo a lo de la comida, ¿saben qué me pasó?",
+       "Ahora que mencionan la comida, ¿saben qué me pasó?",
+       "Cambiando de tema, ¿saben qué me pasó con la comida?"
       ],
-      "answer": 0,
-      "x": "¿Me siguen? ¿O ya los enredé?",
-      "why": "Enredar = to confuse."
+      "answer": 1,
+      "why": "Ahora que mencionan = now that you mention. Volviendo a = going back to, when you've talked of something else."
      },
      {
-      "q": "How many times did he propose?",
+      "q": "What does she hope?",
       "options": [
-       "Once",
-       "Never",
-       "Three times"
-      ],
-      "answer": 2,
-      "x": "Nunca se rinde; sin ir más lejos, le pidió la mano tres veces.",
-      "why": "Pedir la mano = to ask someone to marry you."
-     },
-     {
-      "q": "What does she want to talk about now?",
-      "options": [
-       "The dance",
-       "The music",
-       "Her aunt's wedding"
+       "That he's working now",
+       "That he'll be free later",
+       "That he's free now"
       ],
       "answer": 2,
-      "x": "Ahora que mencionan el baile, ¿alguien se acuerda del matrimonio de mi tía?",
-      "why": "Ahora que mencionan = now that you mention. Matrimonio = wedding, in Colombia."
+      "x": "¿No estarás ocupado? Es que se me dañó el computador.",
+      "why": "¿No estarás ocupado? = you're not busy, are you?"
      },
      {
-      "q": "Where would you see this?",
+      "q": "What is she about to do?",
       "options": [
-       "At a formal event",
-       "In a text between two cousins",
-       "In a birthday card"
-      ],
-      "answer": 0,
-      "x": "Se ruega a los asistentes guardar silencio durante la ceremonia.",
-      "why": "Se ruega = please (formal)."
-     },
-     {
-      "q": "Is she going to keep talking?",
-      "options": [
-       "No, that's the end",
-       "Yes, about her grandparents",
-       "Yes, after a short break"
+       "Stop talking",
+       "Leave the party",
+       "Give them a present"
       ],
       "answer": 0,
       "x": "Y con esto lo dejo: ¡salud por los abuelos!",
@@ -3469,22 +3457,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "Your explanation was long and your friend looks lost. What do you say?",
+      "q": "You've explained a game to your friend, and he doesn't know what to do. You think it's your explanation. What do you ask?",
       "options": [
+       "¿No te aburrí?",
        "¿No te enredé?",
-       "Me lo puedo imaginar.",
-       "¿No estarás ocupado hoy?"
+       "¿No te interrumpí?"
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Enredar = to confuse. Aburrir = to bore."
      },
      {
-      "q": "A customer is talking and you have to stop him. What do you say?",
+      "q": "A customer you don't know is talking, and you have to stop him. What do you say?",
       "options": [
-       "¡No me lo puedo creer!",
-       "Lamento tener que interrumpirlo.",
-       "No te puedes ni imaginar."
+       "Espera un momento, ya te escucho.",
+       "¿Te estoy aburriendo con mi historia?",
+       "Lamento tener que interrumpirlo."
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "Lamento tener que interrumpirlo = I'm sorry to interrupt. (usted)"
      }
     ]
    }
@@ -3770,59 +3760,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What will people who like the film say?",
+      "q": "What does the writer think of the film's defenders?",
       "options": [
-       "The ending is open",
-       "The ending is far too long",
-       "The ending is sad"
+       "They're right up to a point",
+       "They have no real arguments",
+       "They're missing the best part"
       ],
       "answer": 0,
-      "x": "Sus defensores dirán que el final es abierto.",
-      "why": "Sus defensores = its defenders."
+      "x": "Sus defensores dirán que el final es abierto, y no les falta razón.",
+      "why": "No les falta razón = they have a point."
      },
      {
-      "q": "Does the writer like the ending?",
+      "q": "What does the writer think of the ending?",
       "options": [
-       "Yes, a lot",
-       "No",
-       "They don't say"
+       "It could be read in many ways",
+       "There isn't really one",
+       "It's better than the other version"
       ],
       "answer": 1,
-      "x": "El final es abierto; dicho de otro modo, no termina.",
-      "why": "Dicho de otro modo = put another way. No termina = it doesn't end."
+      "x": "Dicen que el final es abierto; dicho de otro modo, no termina.",
+      "why": "Dicho de otro modo = put another way."
      },
      {
-      "q": "What does the writer think of the film?",
+      "q": "What's wrong with the film?",
       "options": [
-       "It's terrible",
-       "It's a masterpiece",
-       "It could have been better"
+       "It doesn't aim high enough",
+       "It's like all the others",
+       "It's a bad film all through"
+      ],
+      "answer": 0,
+      "x": "Nada de esto la convierte en una mala película; la convierte en una película que se conforma.",
+      "why": "Conformarse = to settle for what you have."
+     },
+     {
+      "q": "What does the writer think of the new film?",
+      "options": [
+       "It's worth seeing twice",
+       "It's the better of the two",
+       "It wasn't needed"
       ],
       "answer": 2,
-      "x": "Nada de esto la convierte en una mala película; la convierte en una película que se conforma.",
-      "why": "Se conforma = it settles for less."
-     },
-     {
-      "q": "What does the writer think the director did?",
-      "options": [
-       "He made the same film again",
-       "He copied another director",
-       "He finished too early"
-      ],
-      "answer": 0,
       "x": "Cabe preguntarse si el director necesitaba repetir su primera película.",
-      "why": "Cabe preguntarse si = one might ask whether."
+      "why": "Cabe preguntarse si = one might ask whether. Repetir = to do again."
      },
      {
-      "q": "What can't the writer forgive?",
+      "q": "You want to finish with a verdict, without summing up. Which sentence?",
       "options": [
-       "Making a long film",
-       "Settling for less",
-       "Copying other directors' films"
+       "En definitiva, vimos el guion, la música y el final.",
+       "En definitiva, se ve con gusto y se olvida muy pronto.",
+       "Queda por decir algo del guion y de la música."
       ],
       "answer": 1,
-      "x": "De un director que puede hacer otra cosa, conformarse es lo único que no se le perdona.",
-      "why": "Conformarse = to settle for less."
+      "why": "En definitiva = ultimately. The second one lists what you've talked about."
      }
     ]
    },
@@ -3950,13 +3939,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"They have a point\": which one?",
+      "q": "You're about to give the opinion of people who love the novel. You don't share it. What do you write?",
       "options": [
-       "No les falta razón.",
-       "No les queda razón.",
-       "Les falta la razón a todos."
+       "A mi entender, resulta muy original.",
+       "Nadie negará que es muy original.",
+       "Sus defensores dirán que es original."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Sus defensores dirán = its defenders will say. A mi entender = to my mind."
      },
      {
       "q": "\"None of this makes it a bad restaurant\": Nada de esto lo ___ en un mal restaurante.",

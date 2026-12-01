@@ -371,10 +371,10 @@
      "title": "Change the whole sentence",
      "items": [
       {
-       "en": "Make it plural: Elle va au magasin.",
-       "x": "Elles vont aux magasins.",
+       "en": "Make it plural: Elle va au musée.",
+       "x": "Elles vont aux musées.",
        "alts": [
-        "Elles vont au magasin."
+        "Elles vont au musée."
        ]
       },
       {
@@ -397,10 +397,10 @@
        "x": "Elle est étudiante et elle vient du musée."
       },
       {
-       "en": "Make it singular (he): Ils prennent les trams et vont aux magasins.",
-       "x": "Il prend le tram et va au magasin.",
+       "en": "Make it singular (he): Ils prennent les trams et vont aux musées.",
+       "x": "Il prend le tram et va au musée.",
        "alts": [
-        "Il prend le tram et il va au magasin."
+        "Il prend le tram et il va au musée."
        ]
       },
       {
@@ -421,6 +421,15 @@
        "x": "Nous allons à la gare en tram.",
        "alts": [
         "Nous allons en tram à la gare."
+       ],
+       "chips": [
+        "nous",
+        "allons",
+        "à",
+        "la",
+        "gare",
+        "en",
+        "tram"
        ]
       },
       {
@@ -428,26 +437,62 @@
        "x": "Théo va au musée à vélo.",
        "alts": [
         "Théo va à vélo au musée."
+       ],
+       "chips": [
+        "Théo",
+        "va",
+        "au",
+        "musée",
+        "à",
+        "vélo"
        ]
       },
       {
        "en": "They come from the town.",
-       "x": "Ils viennent de la ville."
+       "x": "Ils viennent de la ville.",
+       "chips": [
+        "ils",
+        "viennent",
+        "de",
+        "la",
+        "ville"
+       ]
       },
       {
        "en": "Are you coming to Samia's?",
-       "x": "Tu viens chez Samia ?"
+       "x": "Tu viens chez Samia ?",
+       "chips": [
+        "tu",
+        "viens",
+        "chez",
+        "Samia"
+       ]
       },
       {
        "en": "Samia goes to the hospital on foot.",
        "x": "Samia va à l'hôpital à pied.",
        "alts": [
         "Samia va à pied à l'hôpital."
+       ],
+       "chips": [
+        "Samia",
+        "va",
+        "à",
+        "l'hôpital",
+        "à",
+        "pied"
        ]
       },
       {
        "en": "I come from the station.",
-       "x": "Je viens de la gare."
+       "x": "Je viens de la gare.",
+       "chips": [
+        "je",
+        "viens",
+        "de",
+        "la",
+        "gare"
+       ]
       }
      ]
     }
@@ -830,7 +875,10 @@
       },
       {
        "en": "Take the first street on the right. (to a stranger)",
-       "x": "Prenez la première rue à droite."
+       "x": "Prenez la première rue à droite.",
+       "alts": [
+        "Prenez la première à droite."
+       ]
       },
       {
        "en": "The post office is next to the station.",
@@ -856,27 +904,82 @@
      "items": [
       {
        "en": "The bridge is behind the museum.",
-       "x": "Le pont est derrière le musée."
+       "x": "Le pont est derrière le musée.",
+       "chips": [
+        "le",
+        "pont",
+        "est",
+        "derrière",
+        "le",
+        "musée"
+       ]
       },
       {
        "en": "Go straight on, then turn right (to a stranger).",
-       "x": "Allez tout droit, puis tournez à droite."
+       "x": "Allez tout droit, puis tournez à droite.",
+       "chips": [
+        "allez",
+        "tout",
+        "droit,",
+        "puis",
+        "tournez",
+        "à",
+        "droite"
+       ]
       },
       {
        "en": "The hospital is between the post office and the station.",
-       "x": "L'hôpital est entre la poste et la gare."
+       "x": "L'hôpital est entre la poste et la gare.",
+       "chips": [
+        "l'hôpital",
+        "est",
+        "entre",
+        "la",
+        "poste",
+        "et",
+        "la",
+        "gare"
+       ]
       },
       {
        "en": "Take the second street on the left (to a stranger).",
-       "x": "Prenez la deuxième rue à gauche."
+       "x": "Prenez la deuxième rue à gauche.",
+       "chips": [
+        "prenez",
+        "la",
+        "deuxième",
+        "rue",
+        "à",
+        "gauche"
+       ]
       },
       {
        "en": "Samia is opposite the museum.",
-       "x": "Samia est en face du musée."
+       "x": "Samia est en face du musée.",
+       "chips": [
+        "Samia",
+        "est",
+        "en",
+        "face",
+        "du",
+        "musée"
+       ]
       },
       {
        "en": "Don't take the tram, go to the museum on foot (to a friend).",
-       "x": "Ne prends pas le tram, va au musée à pied."
+       "x": "Ne prends pas le tram, va au musée à pied.",
+       "chips": [
+        "ne",
+        "prends",
+        "pas",
+        "le",
+        "tram,",
+        "va",
+        "au",
+        "musée",
+        "à",
+        "pied"
+       ]
       }
      ]
     }
@@ -1528,7 +1631,7 @@
      "answer": 2
     }
    ],
-   "recap": "R is for Roussel, and the third card shows 16 h 10, the time on the stopped clock."
+   "recap": "The second card, from Angers, has a small clock on it, and the sign says MOREL ET R."
   }
  ],
  "texts": [
@@ -1615,11 +1718,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-05-t2",
-   "title": "Musée du Temps",
+   "id": "a1-05-h1",
+   "title": "Opening hours",
    "band": "A1",
+   "kind": "report",
+   "speakersNote": "A recorded announcement about a place that visitors want to find in a French town.",
    "paras": [
     [
      {
@@ -1680,29 +1787,65 @@
    ],
    "questions": [
     {
-     "q": "On which day is the museum closed?",
+     "q": "On which day is it closed?",
      "options": [
       "Sunday",
-      "Tuesday",
-      "Monday"
+      "Monday",
+      "Tuesday"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "When does it close on Sundays?",
+     "q": "What time does it open on a normal day?",
      "options": [
-      "At noon",
-      "At six in the evening",
-      "At ten"
+      "At ten",
+      "At eight",
+      "At noon"
      ],
      "answer": 0
     },
     {
-     "q": "What is the notice about the clocks?",
+     "q": "You arrive on a Sunday at four o'clock. What do you find?",
      "options": [
-      "They are for sale",
-      "Do not touch them",
-      "They are always right"
+      "It is open",
+      "It is full",
+      "It is closed"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is it?",
+     "options": [
+      "Next to the station",
+      "Opposite the post office",
+      "Near the Pont Battant"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How do you get there from the station?",
+     "options": [
+      "Take the tram",
+      "Go straight on",
+      "Turn to the left"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What do you think you will see inside?",
+     "options": [
+      "Clocks",
+      "Boats",
+      "Paintings"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the problem with the clocks?",
+     "options": [
+      "They are very small",
+      "They are not right",
+      "They are all stopped"
      ],
      "answer": 1
     }
@@ -1727,8 +1870,8 @@
      "en": "He takes the tram, she takes the train."
     },
     {
-     "x": "Samia va aux magasins à pied.",
-     "en": "Samia goes to the shops on foot."
+     "x": "Samia va aux musées à pied.",
+     "en": "Samia goes to the museums on foot."
     },
     {
      "x": "Le tram vient du pont Battant.",
@@ -1917,6 +2060,129 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-05-k1",
+   "title": "Where and when",
+   "brief": "Say where you are going, ask the way and tell people the time. Short answers are fine.",
+   "prompts": [
+    {
+     "x": "Tu viens au musée du Temps avec moi ?",
+     "en": "Are you coming to the Musée du Temps with me?",
+     "hints": [
+      "Oui, ...",
+      "Non, je ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je viens avec toi.",
+       "en": "Yes, I am coming with you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je travaille le lundi.",
+       "en": "No, I work on Mondays."
+      }
+     ]
+    },
+    {
+     "x": "Il est quelle heure ?",
+     "en": "What time is it?",
+     "hints": [
+      "Il est ...",
+      "Il est ... heures"
+     ],
+     "model": [
+      {
+       "x": "Il est huit heures et demie.",
+       "en": "It is half past eight."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Il est six heures et demie.",
+       "en": "It is half past six."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say you are looking for the station.",
+     "hints": [
+      "Excusez-moi, ...",
+      "Je cherche ..."
+     ],
+     "model": [
+      {
+       "x": "Excusez-moi, je cherche la gare.",
+       "en": "Excuse me, I am looking for the station."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Excusez-moi, je cherche le musée.",
+       "en": "Excuse me, I am looking for the museum."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Tell a stranger to go straight on and then turn right.",
+     "hints": [
+      "Allez ...",
+      "Puis tournez ..."
+     ],
+     "model": [
+      {
+       "x": "Allez tout droit, puis tournez à droite.",
+       "en": "Go straight on, then turn right."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tournez à gauche, puis allez tout droit.",
+       "en": "Turn left, then go straight on."
+      }
+     ]
+    },
+    {
+     "x": "Vous allez à la gare en tram ?",
+     "en": "Are you going to the station by tram?",
+     "hints": [
+      "Non, je vais ...",
+      "Oui, je prends ..."
+     ],
+     "model": [
+      {
+       "x": "Non, je vais à la gare à pied.",
+       "en": "No, I am going to the station on foot."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Oui, je prends le tram.",
+       "en": "Yes, I am taking the tram."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that today is Tuesday and tomorrow is Wednesday.",
+     "hints": [
+      "Aujourd'hui, c'est ...",
+      "Demain, c'est ..."
+     ],
+     "model": [
+      {
+       "x": "Aujourd'hui, c'est mardi. Demain, c'est mercredi.",
+       "en": "Today is Tuesday. Tomorrow is Wednesday."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-05-w1",
@@ -2007,7 +2273,7 @@
   },
   {
    "kind": "choose",
-   "q": "Nous allons ___ magasins.",
+   "q": "Nous allons ___ musées.",
    "options": [
     "au",
     "aux",
@@ -2140,7 +2406,16 @@
    "kind": "order",
    "en": "Go straight on, then turn left (to a friend).",
    "x": "Va tout droit, puis tourne à gauche.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l2",
+   "chips": [
+    "va",
+    "tout",
+    "droit,",
+    "puis",
+    "tourne",
+    "à",
+    "gauche"
+   ]
   },
   {
    "kind": "order",
@@ -2148,7 +2423,18 @@
    "x": "Ils viennent de la gare à pied.",
    "lesson": "a1-05-l1",
    "alts": [
-    "Ils viennent à pied de la gare."
+    "Ils viennent à pied de la gare.",
+    "Elles viennent de la gare à pied.",
+    "Elles viennent à pied de la gare."
+   ],
+   "chips": [
+    "ils",
+    "viennent",
+    "de",
+    "la",
+    "gare",
+    "à",
+    "pied"
    ]
   }
  ]

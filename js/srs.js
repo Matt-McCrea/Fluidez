@@ -36,6 +36,16 @@
  * count as known everywhere progress is shown (reps > 0, passed). Their stored
  * `due` is pushed far out so a reader that only looks at `due` skips them too.
  *
+ * ---- when a right answer counts (no FSRS: Juegos) ----
+ * Only a right answer that has been waited for moves a card up: a second right on the
+ * same day, or one before half the interval has passed, leaves box and due alone. A miss
+ * costs three boxes (the memory is weak, not gone) and the card is due tomorrow; more
+ * misses on the same day cost nothing more. A timeout or "I don't know" (unsure) is due
+ * tomorrow too and is never counted as a lapse. With the bundle, FSRS decides all this.
+ * r1 is the day of the first right answer, r2 is set by a right answer on a later day:
+ * that is what the progress counts call known (firm). Records from before r1 existed
+ * keep the standing they had.
+ *
  * ---- leeches ----
  * Missed 6 times lifetime or 3 times in a row. A leech is not removed: it is
  * due again 3 days after the miss. Two right answers in a row clear the flag.
@@ -50,7 +60,8 @@
  * '3' to '4': each record gets fs = fromLeitner(box, last || today), keeping
  * its stored due day. Records that used to sit outside the due pool
  * (dominado, leech) are spread over the next weeks instead of all falling due
- * at once. Without the library bundle the old Leitner rules still run.
+ * at once. Without the library bundle the Leitner rules above run, and the marker is
+ * '4L': renamed and spread once, the FSRS cards still to be added.
  * ========================================================================== */
 window.SRS = (function () {
   var KEY = 'fluidez.srs';
@@ -89,6 +100,7 @@ window.SRS = (function () {
       leech: !!it.leech, passed: !!it.passed || (it.box || 0) > 0,
       last: it.last, lat: it.lat, fs: it.fs
     };
+    ['r1', 'r2', 'lm'].forEach(function (k) { if (it[k] != null) o[k] = it[k]; });
     if (it.learnt) { o.learnt = true; o.learntAt = it.learntAt; }
     return o;
   }
@@ -114,17 +126,18 @@ window.SRS = (function () {
   //        review day, keeping the stored due day, and drop `dominado`.
   // If both an old and a renamed id exist, the more-progressed (higher box)
   // record wins so no streak is lost. Every other id shape is untouched.
-  var SCHEMA_CURRENT = '4';
+  var SCHEMA_CURRENT = '4', SCHEMA_LEITNER = '4L';
   function migrate(s) {
     var done = null;
     try { done = localStorage.getItem(SCHEMA_KEY); } catch (e) {}
     if (done === SCHEMA_CURRENT) return s;
     var F = fsrs();
+    if (done === SCHEMA_LEITNER && !F) return s;
     var t = today();
     var out = {};
     function place(id, rec) {
       if (id === META) { out[id] = rec; return; }
-      var wasOut = !!(rec && (rec.dominado || rec.leech));
+      var wasOut = done !== SCHEMA_LEITNER && !!(rec && (rec.dominado || rec.leech));   // spread once, not on every load
       rec = fillDefaults(rec);
       if (wasOut && rec.due <= t) {            // used to be outside the due pool: do not release them all at once
         rec.due = t + (rec.leech ? LEECH_DAYS : 1) + hash(id) % 28;
@@ -150,7 +163,7 @@ window.SRS = (function () {
     }
     // without the bundle the records stay Leitner and are upgraded lazily
     save(out);
-    if (F) { try { localStorage.setItem(SCHEMA_KEY, SCHEMA_CURRENT); } catch (e) {} }
+    try { localStorage.setItem(SCHEMA_KEY, F ? SCHEMA_CURRENT : SCHEMA_LEITNER); } catch (e) {}
     return out;
   }
 
@@ -229,6 +242,13 @@ window.SRS = (function () {
 
   function formId(id) { return /^v:.+:meaning$/.test(id) ? id.replace(/:meaning$/, ':form') : null; }
 
+  function firstRights(it, right, td) {
+    if (!right || it.r2) return;
+    if (it.r1 != null) { if (it.r1 !== td) it.r2 = 1; }
+    else if (it.passed) it.r2 = 1;                         // answered right before r1 was kept
+    else it.r1 = td;
+  }
+
   /* grade(id, ok, meta): meta = { usedHint, latencyMs, unsure, cardMs }.
    * The FSRS grade comes from gradeFromAnswer against the item's own typical
    * latency. Callers that pass no meta get a plain Good or Again. */
@@ -250,22 +270,29 @@ window.SRS = (function () {
     var elapsed = null;
     if (it.reps > 0) {
       if (it.fs && it.fs.last_review !== undefined && it.fs.last_review !== null) elapsed = (t - it.fs.last_review) / DAY;
-      else if (it.last != null) elapsed = td - it.last;
+      // Juegos reviews without touching the FSRS card, so the later of the two is the previous review
+      if (it.last != null) elapsed = elapsed == null ? td - it.last : Math.min(elapsed, td - it.last + 0.999);
     }
     /* rule (a): typed right, first time ever seen. `fresh` overrides "no record yet" for callers that enrol first. */
     var firstSight = m.fresh != null ? !!m.fresh : !existed;
     var makeLearnt = right && ((m.typed && firstSight) || (elapsed != null && elapsed >= LEARNT_GAP));
+    var sameDay = it.reps > 0 && it.last === td;
+    var early = it.reps > 0 && it.last != null && (td - it.last) * 2 < it.due - it.last;
+    var missedToday = sameDay && it.lm === td;
     it.reps++;
+    if (!right) it.lm = td;
     if (wasLearnt && !right) { delete it.learnt; delete it.learntAt; }
     if (right) {
       it.consecCorrect++; it.consecMiss = 0;
       if (it.leech && it.consecCorrect >= LEECH_RECOVER) it.leech = false;
     } else if (!unsure) {
-      it.lapses++; it.consecMiss++; it.consecCorrect = 0;
+      if (F || !missedToday || !it.consecMiss) { it.lapses++; it.consecMiss++; }
+      it.consecCorrect = 0;
       if (it.lapses >= LEECH_LIFETIME || it.consecMiss >= LEECH_STREAK) it.leech = true;
     } else {
       it.consecCorrect = 0;                       // not remembered, but no penalty streak
     }
+    firstRights(it, right, td);
     if (right) it.passed = true;
     if (F) {
       ensureFs(it);
@@ -285,8 +312,15 @@ window.SRS = (function () {
         it.lat = it.lat ? Math.round(it.lat * 0.7 + lat * 0.3) : Math.round(lat);
       }
     } else {
-      it.box = right ? Math.min(it.box + 1, INTERVALS.length - 1) : 0;
-      it.due = td + INTERVALS[it.box];
+      if (!right) {
+        if (!missedToday) it.box = Math.max(0, it.box - 3);
+        it.due = td + (it.leech ? LEECH_DAYS : 1);
+      } else if (sameDay || early) {
+        it.due = Math.max(it.due, td + 1);
+      } else {
+        it.box = Math.min(it.box + 1, INTERVALS.length - 1);
+        it.due = td + Math.max(1, INTERVALS[it.box]);
+      }
     }
     it.last = td;
     if (makeLearnt || (wasLearnt && right)) {
@@ -329,6 +363,11 @@ window.SRS = (function () {
     if (id === META) return;
     var s = load();
     if (s[id]) { delete s[id]; save(s); }
+  }
+  /* restore(id, rec): a lapse taken back (the player showed that the answer was right after all). */
+  function restore(id, rec) {
+    if (id === META || !rec) return;
+    var s = load(); s[id] = rec; save(s);
   }
   function boxOf(id) { var it = state(id); return it ? it.box : 0; }   // 0 = new / fragile; derived from stability
   function isDominado() { return false; }                              // retired for good; see learnt
@@ -502,7 +541,7 @@ window.SRS = (function () {
   try { load(); applyRetention(); } catch (e) {}
 
   return {
-    enrol: enrol, grade: grade, reviewLogKey: LOG_KEY, isDue: isDue, isEnrolled: isEnrolled, boxOf: boxOf,
+    enrol: enrol, grade: grade, state: state, restore: restore, reviewLogKey: LOG_KEY, isDue: isDue, isEnrolled: isEnrolled, boxOf: boxOf,
     isDominado: isDominado, isLearnt: isLearnt, learn: learn, unlearn: unlearn, isLeech: isLeech, lapsesOf: lapsesOf, passed: passed, stabilityOf: stabilityOf,
     batch: batch, duePriority: duePriority, freshItems: freshItems,
     dueCount: dueCount, enrolledCount: enrolledCount, today: today,

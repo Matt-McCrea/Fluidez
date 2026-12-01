@@ -255,14 +255,15 @@
        "answer": 2
       },
       {
-       "q": "She loves the sea.",
+       "x": "Is breá leis ceol agus an fharraige.",
+       "q": "Who loves music?",
        "options": [
-        "Is breá léi an fharraige.",
-        "Is breá linn an fharraige.",
-        "Is breá leo an fharraige."
+        "they do",
+        "she does",
+        "he does"
        ],
-       "why": "With her is léi.",
-       "answer": 0
+       "answer": 2,
+       "why": "leis = he; léi = she; leo = they."
       },
       {
        "q": "A friend asks if you like coffee, and you do. What do you answer?",
@@ -276,14 +277,15 @@
        "x": "An maith leat caife?"
       },
       {
-       "q": "I prefer tea to coffee.",
+       "x": "Is fearr liom tae ná caife.",
+       "q": "Which do I like better?",
        "options": [
-        "Is fearr liom tae ná caife.",
-        "Is fearr liom caife ná tae.",
-        "Is fearr liom tae nó caife."
+        "coffee",
+        "tea",
+        "both the same"
        ],
-       "why": "The thing you prefer comes first and ná is than; nó is or.",
-       "answer": 0
+       "answer": 1,
+       "why": "is fearr liom = I prefer."
       },
       {
        "q": "We like Irish.",
@@ -306,14 +308,15 @@
        "answer": 0
       },
       {
-       "q": "It is Nóra's.",
+       "x": "Is le Nóra é.",
+       "q": "Whose is it?",
        "options": [
-        "Is í Nóra é.",
-        "Is le Nóra é.",
-        "Is as Nóra é."
+        "Nóra's",
+        "mine",
+        "yours"
        ],
-       "why": "The owner comes after le.",
-       "answer": 1
+       "answer": 0,
+       "why": "is le = belongs to."
       }
      ]
     },
@@ -471,6 +474,41 @@
         "Is breá leis an fharraige agus ceol."
        ],
        "why": "The things he loves come last."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: something you like, something you don't like, and which of two things you prefer.",
+       "checks": [
+        {
+         "label": "Like",
+         "type": "contains",
+         "any": [
+          "is maith liom",
+          "is breá liom"
+         ]
+        },
+        {
+         "label": "Don't like",
+         "type": "contains",
+         "any": [
+          "ní maith liom",
+          "is fuath liom"
+         ]
+        },
+        {
+         "label": "Prefer",
+         "type": "contains",
+         "any": [
+          "is fearr liom"
+         ]
+        }
+       ],
+       "model": "Is maith liom ceol. Ní maith liom bainne. Is fearr liom tae ná caife."
       }
      ]
     }
@@ -746,24 +784,26 @@
        "answer": 1
       },
       {
-       "q": "You put the money on the table for Seán. What do you say?",
+       "x": "Cúig euro. Seo duit.",
+       "q": "What do you get from me?",
        "options": [
-        "Seo duit.",
-        "Seo mise.",
-        "Is liomsa."
+        "five euro",
+        "a sandwich",
+        "the bill"
        ],
-       "why": "Seo duit = here you are.",
-       "answer": 0
+       "answer": 0,
+       "why": "seo duit = here you are."
       },
       {
-       "q": "How much is the milk?",
+       "x": "Cé mhéad atá ar an gceapaire?",
+       "q": "What am I asking?",
        "options": [
-        "Cé mhéad atá ag an mbainne?",
-        "Cé mhéad atá ar an mbainne?",
-        "Cé mhéad atá ar an bainne?"
+        "what is in it",
+        "what it costs",
+        "whose it is"
        ],
-       "why": "The price takes ar, and after ar an b becomes mb.",
-       "answer": 1
+       "answer": 1,
+       "why": "cé mhéad atá ar = how much is."
       },
       {
        "q": "How does a waiter ask what you want?",
@@ -776,14 +816,15 @@
        "answer": 2
       },
       {
-       "q": "a glass of water",
+       "x": "Ba mhaith liom ceapaire agus gloine uisce.",
+       "q": "What would I like to drink?",
        "options": [
-        "gloine an t-uisce",
-        "gloine uisce",
-        "gloine le huisce"
+        "milk",
+        "tea",
+        "water"
        ],
-       "why": "Two nouns side by side, with nothing for of.",
-       "answer": 1
+       "answer": 2,
+       "why": "gloine uisce = a glass of water."
       }
      ]
     },
@@ -954,6 +995,42 @@
        "en": "They would not like cheese.",
        "x": "Níor mhaith leo cáis.",
        "why": "Níor mhaith, then leo."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are in a café. Order something to eat and something to drink, and ask what it costs.",
+       "checks": [
+        {
+         "label": "Order",
+         "type": "contains",
+         "any": [
+          "ba mhaith liom"
+         ]
+        },
+        {
+         "label": "Please",
+         "type": "contains",
+         "any": [
+          "le do thoil",
+          "más é do thoil é"
+         ]
+        },
+        {
+         "label": "The price",
+         "type": "contains",
+         "any": [
+          "cé mhéad",
+          "cá mhéad",
+          "cén praghas"
+         ]
+        }
+       ],
+       "model": "Ba mhaith liom ceapaire agus cupán tae, le do thoil. Cé mhéad atá ar an gceapaire?"
       }
      ]
     }
@@ -1231,24 +1308,26 @@
        "answer": 2
       },
       {
-       "q": "three apples",
+       "x": "Tá na mná ag caint leis na páistí.",
+       "q": "Who are the women talking to?",
        "options": [
-        "trí úll",
-        "trí úlla",
-        "trí húlla"
+        "the men",
+        "the teachers",
+        "the children"
        ],
-       "why": "After a number the noun stays singular.",
-       "answer": 0
+       "answer": 2,
+       "why": "na páistí = the children."
       },
       {
-       "q": "What are these?",
+       "x": "Cad iad seo? Is prátaí iad.",
+       "q": "What are they?",
        "options": [
-        "Cad é seo?",
-        "Cá bhfuil siad?",
-        "Cad iad seo?"
+        "eggs",
+        "potatoes",
+        "apples"
        ],
-       "why": "More than one thing is iad.",
-       "answer": 2
+       "answer": 1,
+       "why": "prátaí = potatoes."
       },
       {
        "q": "the streets",
@@ -1281,14 +1360,15 @@
        "answer": 1
       },
       {
-       "q": "How many books?",
+       "x": "Cé mhéad atá ar na huibheacha? Trí euro.",
+       "q": "What costs three euro?",
        "options": [
-        "Cé mhéad leabhar?",
-        "Cé mhéad leabhair?",
-        "Cé mhéad na leabhair?"
+        "the eggs",
+        "the apples",
+        "the flowers"
        ],
-       "why": "Cé mhéad takes the singular.",
-       "answer": 0
+       "answer": 0,
+       "why": "uibheacha = eggs."
       }
      ]
     },
@@ -1406,6 +1486,28 @@
        "why": "The plural of cat is cait."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about things in your kitchen or your room. Use na in two of them.",
+       "checks": [
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "na, twice",
+         "type": "regex",
+         "pattern": "(^|\\s)na\\s[\\s\\S]*\\sna\\s"
+        }
+       ],
+       "model": "Tá na húlla ar an mbord. Tá na leabhair sa bhosca. Is maith liom bláthanna."
+      }
+     ]
     }
    ]
   }
@@ -1415,6 +1517,7 @@
    "id": "a1-07-s1",
    "title": "Cáca úll",
    "band": "A1",
+   "recap": "Nina and Róisín wait at the window on a Friday to see who brings the books. At eight o'clock a light goes on in the house beside the bridge. In the morning there is another book in the box.",
    "paras": [
     [
      {
@@ -1713,154 +1816,6 @@
  ],
  "texts": [
   {
-   "id": "a1-07-t1",
-   "title": "An biachlár",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Fáilte!",
-      "en": "Welcome!"
-     },
-     {
-      "x": "Seo é an biachlár.",
-      "en": "This is the menu."
-     },
-     {
-      "x": "Cupán tae: dhá euro.",
-      "en": "A cup of tea: two euro."
-     },
-     {
-      "x": "Cupán caife: trí euro.",
-      "en": "A cup of coffee: three euro."
-     },
-     {
-      "x": "Gloine bainne: dhá euro.",
-      "en": "A glass of milk: two euro."
-     },
-     {
-      "x": "Anraith agus arán: cúig euro.",
-      "en": "Soup and bread: five euro."
-     },
-     {
-      "x": "Ceapaire: sé euro.",
-      "en": "A sandwich: six euro."
-     },
-     {
-      "x": "Píosa cáca: ceithre euro.",
-      "en": "A piece of cake: four euro."
-     }
-    ],
-    [
-     {
-      "x": "Is maith liom an t-anraith anseo.",
-      "en": "I like the soup here.",
-      "s": "Máire"
-     },
-     {
-      "x": "Ní maith liom an caife, ach is breá liom an tae.",
-      "en": "I do not like the coffee, but I love the tea.",
-      "s": "Máire"
-     }
-    ],
-    [
-     {
-      "x": "Is breá liom na ceapairí.",
-      "en": "I love the sandwiches.",
-      "s": "Eoin"
-     },
-     {
-      "x": "Tá siad mór, agus tá cáis agus im sna ceapairí.",
-      "en": "They are big, and there is cheese and butter in the sandwiches.",
-      "s": "Eoin"
-     },
-     {
-      "x": "Is fearr le Róisín an cáca.",
-      "en": "Róisín prefers the cake.",
-      "s": "Eoin"
-     }
-    ],
-    [
-     {
-      "x": "Is fuath liom cáis, agus mar sin ní maith liom na ceapairí.",
-      "en": "I hate cheese, and so I do not like the sandwiches.",
-      "s": "Áine"
-     },
-     {
-      "x": "Cé mhéad atá ar an gcáca?",
-      "en": "How much is the cake?",
-      "s": "Áine"
-     },
-     {
-      "x": "Ceithre euro!",
-      "en": "Four euro!",
-      "s": "Áine"
-     },
-     {
-      "x": "Tá sé daor, ach is cuma liom.",
-      "en": "It is expensive, but I do not mind.",
-      "s": "Áine"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "biachlár",
-     "en": "menu"
-    },
-    {
-     "x": "mar sin",
-     "en": "so"
-    },
-    {
-     "x": "daor",
-     "en": "expensive"
-    },
-    {
-     "x": "is cuma liom",
-     "en": "I do not mind"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Which two things on the menu are the cheapest?",
-     "options": [
-      "coffee and cake",
-      "tea and milk",
-      "tea and coffee"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does Máire not like?",
-     "options": [
-      "the soup",
-      "the tea",
-      "the coffee"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why does Áine not eat the sandwiches?",
-     "options": [
-      "because of the cheese",
-      "because of the price",
-      "because of the size"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does Áine think of the price of the cake?",
-     "options": [
-      "it is low, and she is happy",
-      "it is high, but she does not mind",
-      "it is too high for her"
-     ],
-     "answer": 1
-    }
-   ]
-  },
-  {
    "id": "a1-07-t2",
    "title": "Nóta ó Róisín",
    "band": "A1",
@@ -1994,6 +1949,185 @@
       "eggs",
       "flowers",
       "potatoes"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-07-h1",
+   "title": "The menu and opinions",
+   "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "A woman at the counter reads the menu, then three customers talk",
+   "paras": [
+    [
+     {
+      "x": "Fáilte!",
+      "en": "Welcome!"
+     },
+     {
+      "x": "Seo é an biachlár.",
+      "en": "This is the menu."
+     },
+     {
+      "x": "Cupán tae: dhá euro.",
+      "en": "A cup of tea: two euro."
+     },
+     {
+      "x": "Cupán caife: trí euro.",
+      "en": "A cup of coffee: three euro."
+     },
+     {
+      "x": "Gloine bainne: dhá euro.",
+      "en": "A glass of milk: two euro."
+     },
+     {
+      "x": "Anraith agus arán: cúig euro.",
+      "en": "Soup and bread: five euro."
+     },
+     {
+      "x": "Ceapaire: sé euro.",
+      "en": "A sandwich: six euro."
+     },
+     {
+      "x": "Píosa cáca: ceithre euro.",
+      "en": "A piece of cake: four euro."
+     }
+    ],
+    [
+     {
+      "x": "Is maith liom an t-anraith anseo.",
+      "en": "I like the soup here.",
+      "s": "Máire"
+     },
+     {
+      "x": "Ní maith liom an caife, ach is breá liom an tae.",
+      "en": "I do not like the coffee, but I love the tea.",
+      "s": "Máire"
+     }
+    ],
+    [
+     {
+      "x": "Is breá liom na ceapairí.",
+      "en": "I love the sandwiches.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Tá siad mór, agus tá cáis agus im sna ceapairí.",
+      "en": "They are big, and there is cheese and butter in the sandwiches.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Is fearr le Róisín an cáca.",
+      "en": "Róisín prefers the cake.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
+      "x": "Is fuath liom cáis, agus mar sin ní maith liom na ceapairí.",
+      "en": "I hate cheese, and so I do not like the sandwiches.",
+      "s": "Áine"
+     },
+     {
+      "x": "Cé mhéad atá ar an gcáca?",
+      "en": "How much is the cake?",
+      "s": "Áine"
+     },
+     {
+      "x": "Ceithre euro!",
+      "en": "Four euro!",
+      "s": "Áine"
+     },
+     {
+      "x": "Tá sé daor, ach is cuma liom.",
+      "en": "It is expensive, but I do not mind.",
+      "s": "Áine"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "biachlár",
+     "en": "menu"
+    },
+    {
+     "x": "mar sin",
+     "en": "so"
+    },
+    {
+     "x": "daor",
+     "en": "expensive"
+    },
+    {
+     "x": "is cuma liom",
+     "en": "I do not mind"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much is a cup of coffee?",
+     "options": [
+      "Two euro",
+      "Three euro",
+      "Four euro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which costs six euro?",
+     "options": [
+      "The sandwich",
+      "The cake",
+      "The soup and bread"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Máire not like?",
+     "options": [
+      "Tea",
+      "Soup",
+      "Coffee"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is in the sandwiches Eoin loves?",
+     "options": [
+      "Bread and tea",
+      "Cheese and butter",
+      "Cake and butter"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who prefers the cake?",
+     "options": [
+      "Máire",
+      "Róisín",
+      "Áine"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Áine not like the sandwiches?",
+     "options": [
+      "She hates cheese",
+      "They are too big",
+      "They cost too much"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Áine feel about the price of the cake?",
+     "options": [
+      "Dear, but she does not mind",
+      "Cheap, so she is happy",
+      "Dear, so she will not buy it"
      ],
      "answer": 0
     }
@@ -2284,6 +2418,145 @@
        "label": "Say goodbye",
        "type": "regex",
        "pattern": "slán"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-07-k1",
+   "title": "In the café",
+   "brief": "You are in a café. Say what you like and order. One short answer each time.",
+   "prompts": [
+    {
+     "x": "Cad ba mhaith leat?",
+     "en": "What would you like?",
+     "hints": [
+      "Ba mhaith liom",
+      "le do thoil"
+     ],
+     "model": [
+      {
+       "x": "Ba mhaith liom ceapaire agus gloine uisce.",
+       "en": "I would like a sandwich and a glass of water."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ba mhaith liom cupán tae, le do thoil.",
+       "en": "I would like a cup of tea, please."
+      }
+     ]
+    },
+    {
+     "x": "An maith leat ceol?",
+     "en": "Do you like music?",
+     "hints": [
+      "Is maith liom",
+      "Ní maith liom"
+     ],
+     "model": [
+      {
+       "x": "Is maith liom ceol.",
+       "en": "I like music."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ní maith liom ceol.",
+       "en": "I do not like music."
+      }
+     ]
+    },
+    {
+     "x": "Tá ceapairí agus cáca agam. Cad is fearr leat?",
+     "en": "I have sandwiches and cake. Which do you prefer?",
+     "hints": [
+      "Is fearr liom",
+      "Ba mhaith liom",
+      "le do thoil"
+     ],
+     "model": [
+      {
+       "x": "Is fearr liom cáca. Píosa cáca, le do thoil.",
+       "en": "I prefer cake. A piece of cake, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is fearr liom na ceapairí.",
+       "en": "I prefer the sandwiches."
+      }
+     ]
+    },
+    {
+     "x": "Ar mhaith leat cáis?",
+     "en": "Would you like cheese?",
+     "hints": [
+      "Ba mhaith",
+      "Níor mhaith",
+      "go raibh maith agat"
+     ],
+     "model": [
+      {
+       "x": "Ba mhaith, go raibh maith agat.",
+       "en": "Yes, I would, thank you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níor mhaith, go raibh maith agat.",
+       "en": "No, thank you."
+      }
+     ]
+    },
+    {
+     "x": "Ar mhaith leat cupán tae?",
+     "en": "Would you like a cup of tea?",
+     "hints": [
+      "Ba mhaith liom",
+      "Níor mhaith"
+     ],
+     "model": [
+      {
+       "x": "Ba mhaith liom cupán tae, le do thoil.",
+       "en": "I would like a cup of tea, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níor mhaith, go raibh maith agat.",
+       "en": "No, thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask how much the cake is.",
+     "hints": [
+      "Cé mhéad",
+      "atá ar an"
+     ],
+     "model": [
+      {
+       "x": "Cé mhéad atá ar an gcáca?",
+       "en": "How much is the cake?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask the waiter for the bill.",
+     "hints": [
+      "An bille",
+      "le do thoil"
+     ],
+     "model": [
+      {
+       "x": "An bille, le do thoil.",
+       "en": "The bill, please."
       }
      ]
     }

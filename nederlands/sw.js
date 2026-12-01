@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v21c1fd76';
+var CACHE_VERSION = 'v6117213b';
 var CACHE_NAME = 'vlot-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -18,6 +18,7 @@ var ASSETS = [
   './index.html',
   './manifest.json',
   './css/vlot.css',
+  '../shared/play.css',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -48,6 +49,8 @@ var ASSETS = [
   './data/gaps-verg.js',
 
   './js/nl-items.js',
+  '../shared/round.js',
+  '../shared/shelf.js',
   './js/gameround.js',
   './js/nl-check.js',
   './js/convo-audio.js',

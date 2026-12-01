@@ -17,15 +17,16 @@ window.UI = (function () {
     ACCENTS.forEach(function (ch) {
       var b = el('button', 'accent-btn', ch); b.type = 'button';
       b.setAttribute('aria-label', ch === '-' ? 'hyphen' : ch);
-      b.addEventListener('mousedown', function (e) {
-        e.preventDefault();                       // keep focus in the field
+      function put() {
         var inp = getInput(); if (!inp) return;
         var s = inp.selectionStart, en = inp.selectionEnd;
         inp.value = inp.value.slice(0, s) + ch + inp.value.slice(en);
         inp.selectionStart = inp.selectionEnd = s + 1;
         inp.focus();
         inp.dispatchEvent(new Event('input'));
-      });
+      }
+      b.addEventListener('mousedown', function (e) { e.preventDefault(); put(); });      // keeps the focus in the field
+      b.addEventListener('click', function (e) { if (e.detail === 0) put(); });          // a keyboard, a switch, a voice
       bar.appendChild(b);
     });
     return bar;

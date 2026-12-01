@@ -227,12 +227,22 @@
   function bare(s) { return fold(s).replace(/[áéíóú]/g, function (c) { return FADA[c]; }); }
   function noHyphen(s) { return s.replace(/\b([nt])-(?=[aeiouáéíóú])/g, '$1'); }
 
+  /* Two spellings of one standard form count as the same answer: tá a fhios and tá fhios, tá mé and
+   * táim, táimid and tá muid, cé mhéad and cá mhéad. Nothing that a task could be about. */
+  function same(s) {
+    return (' ' + s + ' ').replace(/ (tá|níl|bhfuil|raibh|beidh|bheadh|mbeadh|mbeidh|bhí) a fhios /g, ' $1 fhios ')
+      .replace(/ tá mé /g, ' táim ').replace(/ níl mé /g, ' nílim ').replace(/ bhfuil mé /g, ' bhfuilim ').replace(/ atá mé /g, ' atáim ')
+      .replace(/ tá muid /g, ' táimid ').replace(/ níl muid /g, ' nílimid ').replace(/ bhfuil muid /g, ' bhfuilimid ').replace(/ atá muid /g, ' atáimid ')
+      .replace(/ cá mhéad /g, ' cé mhéad ').trim();
+  }
   /* check(input, accepted[]) -> 'good' | 'near' | 'wrong'. */
   function check(input, accepted) {
     var f = fold(input);
     if (!f) return 'wrong';
     var list = (accepted || []).map(fold);
     if (list.indexOf(f) !== -1) return 'good';
+    var sf = same(f);
+    if (list.some(function (x) { return same(x) === sf; })) return 'good';
     var b = bare(input), nh = noHyphen(b);
     for (var i = 0; i < list.length; i++) {
       var lb = bare(list[i]);

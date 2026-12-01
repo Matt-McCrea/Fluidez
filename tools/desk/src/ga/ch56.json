@@ -380,7 +380,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "Use the word in brackets in the right form where there is one.",
+     "help": "Use the word in brackets in the right form where there is one. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tar éis ___ an scéal a chloisteáil, ghlaoigh sí orm. (sí)",
@@ -441,6 +441,21 @@
        "x": "mé",
        "en": "I met him when I was coming home from work.",
        "why": "Agus + the person, with no verb."
+      },
+      {
+       "q": "Is éard atá uaithi ná ___. (summary)",
+       "x": "achoimre",
+       "en": "What she wants is a summary.",
+       "why": "Summary: achoimre.",
+       "alts": [
+        "achoimriú"
+       ]
+      },
+      {
+       "q": "Ní hionann ráfla agus ___. (fact)",
+       "x": "fíric",
+       "en": "A rumour and a fact are not the same thing.",
+       "why": "Fact: fíric."
       }
      ]
     },
@@ -1090,7 +1105,7 @@
     {
      "kind": "gap",
      "title": "The preposition",
-     "help": "One word. Use the person in brackets where there is one.",
+     "help": "One word. Use the person in brackets where there is one. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "D'iarr mé ___ Sheán teacht.",
@@ -1151,6 +1166,18 @@
        "x": "don",
        "en": "The court ordered the council to pay.",
        "why": "Ordaigh do; do + an is don."
+      },
+      {
+       "q": "Tá an ___ doiléir, áfach. (definition)",
+       "x": "sainmhíniú",
+       "en": "However, the definition is unclear.",
+       "why": "Definition: sainmhíniú."
+      },
+      {
+       "q": "De réir cosúlachta, tá an ráiteas ___. (inaccurate)",
+       "x": "míchruinn",
+       "en": "Apparently, the statement is inaccurate.",
+       "why": "Inaccurate: míchruinn."
       }
      ]
     },
@@ -1576,7 +1603,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "Use the word in brackets in the right form where there is one.",
+     "help": "Use the word in brackets in the right form where there is one. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá na hoibrithe ___ stailc le coicís.",
@@ -1612,7 +1639,7 @@
        "q": "Ná ___ dóibh! (géill, let us)",
        "x": "géillimis",
        "en": "Let's not give in to them!",
-       "why": "Géillimis means a slender ending."
+       "why": "Géill is slender, so let us is géillimis."
       },
       {
        "q": "Cad atá ___ tairiscint agaibh?",
@@ -1631,6 +1658,18 @@
        "x": "don",
        "en": "The demand was refused.",
        "why": "To refuse something: diúltaigh do; do + an is don."
+      },
+      {
+       "q": "Colúnaí ab ea í, ach is ___ anois í. (producer)",
+       "x": "léiritheoir",
+       "en": "She was a columnist, but she's a producer now.",
+       "why": "Producer: léiritheoir."
+      },
+      {
+       "q": "Tá ___ foilsithe ar líne ag an leabharlann. (booklist)",
+       "x": "leabharliosta",
+       "en": "The library has published a booklist online.",
+       "why": "Booklist: leabharliosta."
       }
      ]
     },
@@ -1766,7 +1805,7 @@
        "bad": "A chairde, ná sínigh aon rud go fóill!",
        "x": "A chairde, ná sínígí aon rud go fóill!",
        "en": "Friends, don't sign anything yet!",
-       "why": "Sínígí means more than one person."
+       "why": "A command to more than one person: sínígí."
       },
       {
        "bad": "Tá cúig daoine ar an gcoiste stailce.",
@@ -1825,7 +1864,7 @@
        "bad": "A pháistí, suigh síos!",
        "x": "A pháistí, suígí síos!",
        "en": "Children, sit down!",
-       "why": "Suígí means more than one person."
+       "why": "A command to more than one person: suígí."
       },
       {
        "bad": "Tá trí litir a scríobh agam.",

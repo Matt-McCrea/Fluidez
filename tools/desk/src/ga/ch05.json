@@ -197,7 +197,7 @@
     {
      "kind": "choose",
      "title": "Who has it?",
-     "help": "Pick the correct Irish.",
+     "help": "Pick the correct Irish or the meaning.",
      "items": [
       {
        "q": "I have a car.",
@@ -220,14 +220,15 @@
        "why": "aici is at her; aige is at him."
       },
       {
-       "q": "They have children.",
+       "x": "Tá an eochair ag Nóra.",
+       "q": "Who has the key?",
        "options": [
-        "Tá páistí agaibh.",
-        "Tá páistí againn.",
-        "Tá páistí acu."
+        "nobody",
+        "Nina",
+        "Nóra"
        ],
        "answer": 2,
-       "why": "acu is at them."
+       "why": "ag Nóra = Nóra has."
       },
       {
        "q": "We have a boat.",
@@ -261,24 +262,26 @@
        "x": "An bhfuil deirfiúr agat?"
       },
       {
-       "q": "He does not have a book.",
+       "x": "Níl deartháir ag Róisín.",
+       "q": "Does Róisín have a brother?",
        "options": [
-        "Níl leabhar aige.",
-        "Níl sé leabhar.",
-        "Níl leabhar sé."
+        "No",
+        "Yes, one",
+        "Yes, two"
        ],
        "answer": 0,
-       "why": "Not having is níl + thing + aige."
+       "why": "níl ... ag = does not have."
       },
       {
-       "q": "I do not know.",
+       "x": "An bhfuil páistí agat? Níl.",
+       "q": "How many children?",
        "options": [
-        "Níl mé a fhios.",
-        "Níl fios mé agam.",
-        "Níl a fhios agam."
+        "one",
+        "none",
+        "two"
        ],
-       "answer": 2,
-       "why": "Níl a fhios agam = I don't know."
+       "answer": 1,
+       "why": "Níl = no, I don't have."
       }
      ]
     },
@@ -367,7 +370,10 @@
        "alts": [
         "Níl aon pháistí aici.",
         "Níl clann aici.",
-        "Níl aon chlann aici."
+        "Níl aon chlann aici.",
+        "Níl páiste ar bith aici.",
+        "Níl páistí ar bith aici.",
+        "Níl clann ar bith aici."
        ]
       },
       {
@@ -383,7 +389,10 @@
       {
        "en": "I know.",
        "x": "Tá a fhios agam.",
-       "why": "Tá a fhios agam = I know."
+       "why": "Tá a fhios agam = I know.",
+       "alts": [
+        "Tá fhios agam."
+       ]
       },
       {
        "en": "He speaks Irish.",
@@ -423,6 +432,46 @@
       {
        "en": "They do not have a key.",
        "x": "Níl eochair acu."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: your family, one thing you have, and one thing you don't have.",
+       "checks": [
+        {
+         "label": "What you have",
+         "type": "contains",
+         "any": [
+          "agam"
+         ]
+        },
+        {
+         "label": "What you don't have",
+         "type": "contains",
+         "any": [
+          "níl"
+         ]
+        },
+        {
+         "label": "Family",
+         "type": "contains",
+         "any": [
+          "deartháir",
+          "deirfiúr",
+          "páiste",
+          "páistí",
+          "mac",
+          "iníon",
+          "deartháireacha",
+          "deirfiúracha"
+         ]
+        }
+       ],
+       "model": "Tá deirfiúr amháin agam. Tá carr agam. Níl páistí agam."
       }
      ]
     }
@@ -617,14 +666,15 @@
      "help": "Pick the correct form or meaning.",
      "items": [
       {
-       "q": "my mother",
+       "x": "Seo í mo dheirfiúr.",
+       "q": "Who is this?",
        "options": [
-        "mo máthair",
-        "mo mháthair",
-        "mo mbáthair"
+        "my sister",
+        "your sister",
+        "my brother"
        ],
-       "answer": 1,
-       "why": "mo takes séimhiú."
+       "answer": 0,
+       "why": "mo dheirfiúr = my sister."
       },
       {
        "q": "her house",
@@ -677,14 +727,15 @@
        "why": "do becomes d' before fh and a vowel."
       },
       {
-       "q": "Nóra is my sister.",
+       "x": "An í Áine a hiníon? Ní hí.",
+       "q": "Is Áine her daughter?",
        "options": [
-        "Is í Nóra mo dheirfiúr.",
-        "Is Nóra mo dheirfiúr.",
-        "Tá Nóra mo dheirfiúr."
+        "Yes",
+        "No",
+        "Not said"
        ],
-       "answer": 0,
-       "why": "Who somebody is: is + í + name."
+       "answer": 1,
+       "why": "Ní hí = no, about a woman."
       },
       {
        "q": "Someone asks if Seán is your father. He isn't. What do you answer?",
@@ -842,6 +893,28 @@
       {
        "en": "That is my daughter.",
        "x": "Sin í m'iníon."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about people in your family: who they are, and one thing about one of them.",
+       "checks": [
+        {
+         "label": "My",
+         "type": "regex",
+         "pattern": "(^|[\\s,])(mo |m['’])"
+        },
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Is í Nóra mo mháthair. Is é Seán m'athair. Is múinteoir í mo mháthair."
       }
      ]
     }
@@ -1112,14 +1185,15 @@
        "why": "bhur takes urú: b becomes mb."
       },
       {
-       "q": "three sons",
+       "x": "Tá cúigear sa teaghlach.",
+       "q": "How many people are in the family?",
        "options": [
-        "triúr mac",
-        "triúr mhac",
-        "trí mac"
+        "four",
+        "five",
+        "six"
        ],
-       "answer": 0,
-       "why": "People are counted with triúr, and it makes no change."
+       "answer": 1,
+       "why": "cúigear = five people."
       }
      ]
     },
@@ -1282,6 +1356,43 @@
        "x": "Tá siad ina gcónaí in aice leis an bhfarraige."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about your family: your house, where you live, and how many people there are.",
+       "checks": [
+        {
+         "label": "Our",
+         "type": "contains",
+         "any": [
+          "ár",
+          "inár"
+         ]
+        },
+        {
+         "label": "How many people",
+         "type": "contains",
+         "any": [
+          "beirt",
+          "triúr",
+          "ceathrar",
+          "cúigear",
+          "seisear",
+          "seachtar"
+         ]
+        },
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Tá ár dteach beag. Táimid inár gcónaí i gCorcaigh. Tá triúr sa teaghlach."
+      }
+     ]
     }
    ]
   }
@@ -1291,6 +1402,7 @@
    "id": "a1-05-s1",
    "title": "Tá deirfiúr agam",
    "band": "A1",
+   "recap": "The card in the fourth book says that the house is beside the bridge. Nina and Róisín find an old house with a yellow door. Eoin says nobody lives there, but there is a light in the window.",
    "paras": [
     [
      {
@@ -1626,11 +1738,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-05-t2",
-   "title": "A chara",
+   "id": "a1-05-h1",
+   "title": "A letter from Nina",
    "band": "A1",
+   "kind": "message",
+   "speakersNote": "Nina, reading a letter she has written to a friend at home",
    "paras": [
     [
      {
@@ -1713,40 +1829,67 @@
    ],
    "questions": [
     {
-     "q": "Whose house does Nina live in?",
+     "q": "Who does Nina live with?",
      "options": [
-      "A woman's, and it is old",
-      "A man's, and it is new",
-      "A friend's, and it is big"
+      "Her mother",
+      "Nóra",
+      "Her sister"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is her room like?",
+     "options": [
+      "Small but nice",
+      "Old but big",
+      "Big and nice"
      ],
      "answer": 0
     },
     {
-     "q": "How does Nina get around?",
+     "q": "What does Nina not have?",
      "options": [
-      "She takes a bus",
-      "She has a car",
-      "She has a boat"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who lives in America?",
-     "options": [
-      "Her mother and her father",
-      "Her father and his son",
-      "Her brother and his children"
+      "A key",
+      "A bus",
+      "A car"
      ],
      "answer": 2
     },
     {
-     "q": "What do we learn about the friend's sister?",
+     "q": "Where does her father live now?",
      "options": [
-      "She has a new house",
-      "She has not been well",
-      "She is learning Irish"
+      "England",
+      "Scotland",
+      "America"
      ],
      "answer": 1
+    },
+    {
+     "q": "Who lives in America?",
+     "options": [
+      "Her father",
+      "Her mother",
+      "Her brother"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What work does her brother do?",
+     "options": [
+      "A cook",
+      "A doctor",
+      "A teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is Tom?",
+     "options": [
+      "Her sister's son",
+      "Her friend's son",
+      "Her brother's son"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2024,6 +2167,105 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-05-k1",
+   "title": "My family",
+   "brief": "Talk about who you have in your family. One short sentence each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "An bhfuil deirfiúr agat?",
+     "en": "Do you have a sister?",
+     "hints": [
+      "Tá deirfiúr",
+      "Níl deirfiúr",
+      "agam"
+     ],
+     "model": [
+      {
+       "x": "Tá deirfiúr amháin agam.",
+       "en": "I have one sister."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl deirfiúr agam.",
+       "en": "I do not have a sister."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil deartháir agat?",
+     "en": "Do you have a brother?",
+     "hints": [
+      "Tá deartháir",
+      "Níl deartháir",
+      "agam"
+     ],
+     "model": [
+      {
+       "x": "Tá deartháir agam.",
+       "en": "I have a brother."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl deartháir agam.",
+       "en": "I do not have a brother."
+      }
+     ]
+    },
+    {
+     "x": "Conas atá tú?",
+     "en": "How are you?",
+     "hints": [
+      "Tá mé go maith",
+      "Tá mé tuirseach"
+     ],
+     "model": [
+      {
+       "x": "Tá mé go maith, go raibh maith agat.",
+       "en": "I am well, thank you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá mé tuirseach.",
+       "en": "I am tired."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour whether she has a car.",
+     "hints": [
+      "An bhfuil",
+      "agat"
+     ],
+     "model": [
+      {
+       "x": "An bhfuil carr agat?",
+       "en": "Do you have a car?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour where her sister lives.",
+     "hints": [
+      "Cá bhfuil",
+      "ina cónaí"
+     ],
+     "model": [
+      {
+       "x": "Cá bhfuil sí ina cónaí?",
+       "en": "Where does she live?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-05-w1",
@@ -2190,7 +2432,8 @@
    "why": "níl + thing + aige.",
    "lesson": "a1-05-l1",
    "alts": [
-    "Níl aon bhád aige."
+    "Níl aon bhád aige.",
+    "Níl bád ar bith aige."
    ]
   },
   {

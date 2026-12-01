@@ -40,10 +40,10 @@
     if (spec.head) { var hr = document.createElement('tr'); spec.head.forEach(function (h) { hr.appendChild(D.el('th', null, h)); }); t.appendChild(hr); }
     var cells = [];
     spec.rows.forEach(function (r) {
-      var tr = document.createElement('tr'); if (r.label != null) tr.appendChild(D.el('th', 'rl', r.label));
+      var ri = 0, tr = document.createElement('tr'); if (r.label != null) tr.appendChild(D.el('th', 'rl', r.label));
       r.cells.forEach(function (c) {
         var td = document.createElement('td'), o = typeof c === 'string' ? { html: D.esc(c), x: c } : c; td.lang = D.lang.bcp; td.dir = D.lang.dir; td.className = 'tx';
-        var rec = { td: td, o: o, input: null, fb: null }; cells.push(rec); tr.appendChild(td);
+        var rec = { td: td, o: o, input: null, fb: null, lab: [r.label, spec.head && spec.head[(r.label != null ? 1 : 0) + ri++]].filter(Boolean).join(', ') }; cells.push(rec); tr.appendChild(td);
       });
       t.appendChild(tr);
     });
@@ -51,7 +51,7 @@
     function draw() {
       cells.forEach(function (c) {
         D.clear(c.td); c.input = null;
-        if (c.o.fill && mode === 'fill') { var i = D.input({ label: 'Your answer' }); i.classList.add('cell'); c.input = i; c.td.appendChild(i); c.fb = D.el('div', 'fb small'); c.td.appendChild(c.fb); }
+        if (c.o.fill && mode === 'fill') { var i = D.input({ label: 'Your answer' + (c.lab ? ': ' + c.lab : '') }); i.classList.add('cell'); c.input = i; c.td.appendChild(i); c.fb = D.el('div', 'fb small'); c.td.appendChild(c.fb); }
         else { var s = D.el('span'); s.innerHTML = c.o.html != null ? c.o.html : D.esc(c.o.x); c.td.appendChild(s); }
       });
     }
@@ -174,7 +174,7 @@
     host.classList.add('wide');
     var back = D.el('a', 'small', 'All extra practice'); back.href = '#/practice'; host.appendChild(back);
     host.appendChild(D.el('h1', null, room.title)); host.appendChild(D.el('p', 'muted', room.blurb));
-    if ((room.pages || []).length && D.gram) { var gl = D.el('p', 'small roomgram'); host.appendChild(gl); D.gram.load().then(function () { var ix = D.gram.index(), n = 0; room.pages.forEach(function (id) { var pg = ix.byId[id]; if (!pg) return; gl.appendChild(document.createTextNode(n++ ? ' \u00B7 ' : 'In the grammar book: ')); var x = D.el('a', null, pg.title); x.href = '#/grammar/' + encodeURIComponent(pg.id); gl.appendChild(x); }); }); }
+    if ((room.pages || []).length && D.gram) { var gl = D.el('p', 'small roomgram'); host.appendChild(gl); D.gram.load().then(function () { var ix = D.gram.index(), n = 0, ps = room.pages.filter(function (id) { return ix.byId[id]; }); if (ps.length > 3) { var gd = D.el('details', 'small roomgram'); gd.appendChild(D.el('summary', null, 'In the grammar book: ' + ps.length + ' pages')); gl.parentNode.replaceChild(gd, gl); gl = D.el('p'); gd.appendChild(gl); } ps.forEach(function (id) { var pg = ix.byId[id]; if (n++) gl.appendChild(document.createTextNode(' \u00B7 ')); else if (ps.length <= 3) gl.appendChild(document.createTextNode('In the grammar book: ')); var x = D.el('a', null, pg.title); x.href = '#/grammar/' + encodeURIComponent(pg.id); gl.appendChild(x); }); }); }
     var body = D.el('div', 'roombody'); host.appendChild(body);
     var p = null; try { p = room.render(body); } catch (e) { console.error(e); body.appendChild(D.el('p', 'muted', 'This did not open: ' + e.message)); }
     if (p && p.catch) p.catch(function (e) { console.error(e); D.clear(body); body.appendChild(D.el('p', 'muted', 'This could not load its data: ' + (e && e.message || e))); });

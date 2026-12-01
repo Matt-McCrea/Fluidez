@@ -252,7 +252,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Bhí or raibh",
+     "title": "Bhí, raibh, and what it means",
      "items": [
       {
        "q": "Which word fits?",
@@ -266,15 +266,15 @@
        "why": "Ní is followed by raibh in the past."
       },
       {
-       "q": "Which word fits?",
-       "x": "___ an aimsir fliuch aréir.",
+       "x": "Bhí carr agam anuraidh.",
+       "q": "When did I have a car?",
        "options": [
-        "Bhí",
-        "Raibh",
-        "Tá"
+        "last year",
+        "last night",
+        "last week"
        ],
        "answer": 0,
-       "why": "Last night, so bhí."
+       "why": "anuraidh = last year."
       },
       {
        "q": "Which word fits?",
@@ -310,14 +310,15 @@
        "why": "The question is in the past, so the no is ní raibh."
       },
       {
-       "q": "How do you say: We were at home?",
+       "x": "Bhí Nina tinn dhá lá ó shin.",
+       "q": "When was Nina sick?",
        "options": [
-        "Bhíomar sa bhaile.",
-        "Bhí mé sa bhaile.",
-        "Táimid sa bhaile."
+        "last week",
+        "two days ago",
+        "last year"
        ],
-       "answer": 0,
-       "why": "Bhíomar is we were; bhí mé is I was."
+       "answer": 1,
+       "why": "dhá lá ó shin = two days ago."
       },
       {
        "q": "How do you ask one person: Where were you?",
@@ -330,15 +331,15 @@
        "why": "Cá takes raibh in the past; cá bhfuil is where are you."
       },
       {
-       "q": "Which one fits?",
+       "x": "Bhí an aimsir te.",
+       "q": "What was the weather like?",
        "options": [
-        "Tá mé tinn",
-        "Bím tinn",
-        "Bhí mé tinn"
+        "wet",
+        "cold",
+        "hot"
        ],
        "answer": 2,
-       "why": "Aréir is last night, so the verb must be past.",
-       "x": "___ aréir."
+       "why": "te = hot."
       }
      ]
     },
@@ -511,6 +512,42 @@
         "Dhá lá ó shin bhí sé fuar."
        ],
        "why": "Sé is it for the weather."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: where you were last night, how you were, and what the weather was like.",
+       "checks": [
+        {
+         "label": "Where you were",
+         "type": "contains",
+         "any": [
+          "bhí mé",
+          "bhíomar",
+          "bhí muid"
+         ]
+        },
+        {
+         "label": "The weather",
+         "type": "contains",
+         "any": [
+          "aimsir",
+          "fuar",
+          "te",
+          "fliuch"
+         ]
+        },
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Bhí mé sa bhaile aréir. Bhí tuirse orm. Bhí an aimsir fliuch."
       }
      ]
     }
@@ -836,14 +873,15 @@
        "why": "Sc does not change."
       },
       {
-       "q": "You left the house.",
+       "x": "D'fhág an bus ag a hocht a chlog.",
+       "q": "What did the bus do at eight?",
        "options": [
-        "Fhág tú an teach.",
-        "D'fhág tú an teach.",
-        "D'fág tú an teach."
+        "It came.",
+        "It left.",
+        "It stopped."
        ],
        "answer": 1,
-       "why": "F takes d' and a séimhiú."
+       "why": "d'fhág = left."
       }
      ]
     },
@@ -1013,6 +1051,33 @@
         "Labhair tú as Gaeilge."
        ],
        "why": "L does not change."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three things you did yesterday or last week, and say when.",
+       "checks": [
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "The past",
+         "type": "regex",
+         "pattern": "(^|[\\s.])(d['’]|[bcdfgmpt]h|sh|léigh|labhair|scríobh|lean)"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "inné|aréir|dé |caite|ó shin|ar maidin"
+        }
+       ],
+       "model": "Shiúil mé go dtí an trá inné. Cheannaigh mé arán agus bainne. D'fhan mé sa bhaile aréir."
       }
      ]
     }
@@ -1317,25 +1382,26 @@
        "why": "Did not = níor."
       },
       {
-       "q": "Which word fits?",
-       "x": "___ raibh tú ag obair inné?",
+       "x": "Bhí fear óg anseo daichead bliain ó shin.",
+       "q": "When was the young man here?",
        "options": [
-        "Ar",
-        "Cad",
-        "An"
+        "four years ago",
+        "14 years ago",
+        "40 years ago"
        ],
        "answer": 2,
-       "why": "Bhí keeps an in a question: an raibh."
+       "why": "daichead = 40; ó shin = ago."
       },
       {
-       "q": "What did he drink?",
+       "x": "Ar shiúil sibh abhaile? Shiúlamar.",
+       "q": "Who walked home?",
        "options": [
-        "Cad a d'ól sé?",
-        "Cad d'ól sé?",
-        "Ar ól sé?"
+        "I did",
+        "we did",
+        "they did"
        ],
-       "answer": 0,
-       "why": "Cad needs a, and d' stays after it."
+       "answer": 1,
+       "why": "shiúlamar = we walked."
       },
       {
        "q": "What does ansin mean here?",
@@ -1483,7 +1549,8 @@
          "type": "contains",
          "any": [
           "bhí",
-          "bhíomar"
+          "bhíomar",
+          "bhí muid"
          ]
         },
         {
@@ -1787,7 +1854,7 @@
      "answer": 2
     }
    ],
-   "recap": "Nóra tells the story of her brother Liam and their boat. The new card says he left the boat here, and Róisín may know where."
+   "recap": "Róisín's diary says that the man walks beside the sea every morning at six. Nóra gets up early, sees him from the window and knows him."
   }
  ],
  "texts": [
@@ -1910,11 +1977,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-10-x2",
-   "title": "Lá ar an trá",
+   "id": "a1-10-h1",
+   "title": "A day out",
    "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A young woman, telling what she and her friends did yesterday",
    "paras": [
     [
      {
@@ -2008,39 +2079,67 @@
    ],
    "questions": [
     {
-     "q": "What was the water like?",
+     "q": "How was the weather in the morning?",
      "options": [
-      "very dirty",
-      "very deep",
-      "very cold"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What did Seán do while the others played?",
-     "options": [
-      "He slept.",
-      "He swam.",
-      "He read."
+      "Fine",
+      "Wet",
+      "Cold"
      ],
      "answer": 0
     },
     {
-     "q": "Where did they go in the rain first?",
+     "q": "Where did Róisín walk?",
      "options": [
-      "to the café",
-      "to the house",
-      "to the car"
+      "Over the bridge",
+      "To the café",
+      "Into the sea"
      ],
      "answer": 2
     },
     {
-     "q": "An raibh lá maith acu? Answer in Irish, in one or two words.",
-     "accept": [
-      "Bhí.",
-      "Bhí, bhí lá maith acu.",
-      "Bhí lá maith acu."
-     ]
+     "q": "How was the water?",
+     "options": [
+      "Warm",
+      "Very cold",
+      "Wet"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who played football?",
+     "options": [
+      "Seán and Nina",
+      "Eoin and Róisín",
+      "Seán and Eoin"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Seán do?",
+     "options": [
+      "He slept",
+      "He played football",
+      "He swam"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why were the sandwiches wet?",
+     "options": [
+      "The water was cold",
+      "They fell in the sea",
+      "The weather was wet"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How was the day, in the end?",
+     "options": [
+      "Good, although they were wet",
+      "Bad, because it was wet",
+      "Quiet and tired"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -2304,6 +2403,144 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-10-k1",
+   "title": "What I did yesterday",
+   "brief": "Say where you were and what you did yesterday or last night. One short sentence each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Cá raibh tú inné?",
+     "en": "Where were you yesterday?",
+     "hints": [
+      "Bhí mé",
+      "sa bhaile",
+      "ar an trá"
+     ],
+     "model": [
+      {
+       "x": "Bhí mé ag obair inné.",
+       "en": "I was working yesterday."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Bhí mé sa leabharlann inné.",
+       "en": "I was in the library yesterday."
+      }
+     ]
+    },
+    {
+     "x": "An raibh an aimsir go maith?",
+     "en": "Was the weather good?",
+     "hints": [
+      "Bhí",
+      "Ní raibh"
+     ],
+     "model": [
+      {
+       "x": "Bhí an aimsir fliuch inné.",
+       "en": "The weather was wet yesterday."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Bhí an aimsir te.",
+       "en": "The weather was hot."
+      }
+     ]
+    },
+    {
+     "x": "Cad a cheannaigh tú?",
+     "en": "What did you buy?",
+     "hints": [
+      "Cheannaigh mé",
+      "Níor cheannaigh mé"
+     ],
+     "model": [
+      {
+       "x": "Cheannaigh mé cáca inné.",
+       "en": "I bought a cake yesterday."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Cheannaigh mé arán.",
+       "en": "I bought bread."
+      }
+     ]
+    },
+    {
+     "x": "Agus aréir? Ar fhan tú sa bhaile?",
+     "en": "And last night? Did you stay at home?",
+     "hints": [
+      "D'fhan mé",
+      "Níor fhan mé"
+     ],
+     "model": [
+      {
+       "x": "D'fhan mé sa bhaile aréir.",
+       "en": "I stayed at home last night."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níor fhan. Shiúil mé go dtí an trá.",
+       "en": "No. I walked to the beach."
+      }
+     ]
+    },
+    {
+     "x": "An raibh tú ag obair an tseachtain seo caite?",
+     "en": "Were you working last week?",
+     "hints": [
+      "Bhí mé ag",
+      "Ní raibh mé"
+     ],
+     "model": [
+      {
+       "x": "Bhí mé ag obair an tseachtain seo caite.",
+       "en": "I was working last week."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ní raibh. Bhí mé sa bhaile.",
+       "en": "No. I was at home."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend where she was last night.",
+     "hints": [
+      "Cá raibh",
+      "tú"
+     ],
+     "model": [
+      {
+       "x": "Cá raibh tú aréir?",
+       "en": "Where were you last night?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether she bought milk.",
+     "hints": [
+      "Ar cheannaigh",
+      "tú"
+     ],
+     "model": [
+      {
+       "x": "Ar cheannaigh tú bainne?",
+       "en": "Did you buy milk?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-10-w1",
@@ -2379,7 +2616,8 @@
      "type": "contains",
      "any": [
       "bhí",
-      "bhíomar"
+      "bhíomar",
+      "bhí muid"
      ]
     },
     {

@@ -5,9 +5,8 @@
  *
  *   PROGRESS  how much of the common Spanish the shared SRS says you know.
  *   CHECK     once a week: three tapped sentences per tense, in ladder order,
- *             no clock and no score. It stops when two tenses in a row go
- *             badly, because asking a B1 question of someone who has just
- *             missed the preterite twice is a test of patience.
+ *             no clock and no score, to the end or as far as the learner
+ *             likes.
  *   MAP       tense key -> the grammar lesson in the full app that teaches it.
  *
  * Storage: fluidez.tensecheck = { at, res: {tense: status}, snooze }, listed in
@@ -49,6 +48,9 @@ window.TenseCheck = (function () {
       : !!(c && typeof c === 'object' && (c.learnt || (c.passed && !(c.consecMiss > 0))));
   }
 
+  // what a progress count calls known: typed right, or right on two days (GameItems.firmCard)
+  function firm(c) { return GI() && GI().firmCard ? GI().firmCard(c) : knownCard(c); }
+
   /* ---- progress ---------------------------------------------------------- */
   function thousands(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
 
@@ -58,7 +60,7 @@ window.TenseCheck = (function () {
   function wordProgress() {
     var G = GI() && GI().grindList ? GI().grindList() : { list: [], byTheme: {} };
     var store = srsStore(), L = G.list;
-    function known(e) { return knownCard(store[e.id]); }
+    function known(e) { return firm(store[e.id]) || !!(GI().credited && GI().credited(e, store[e.id])); }
     var total = 0;
     L.forEach(function (e) { if (known(e)) total++; });
     var marks = [1000, 2000, 5000].map(function (m) {
@@ -81,7 +83,7 @@ window.TenseCheck = (function () {
     Object.keys(store).forEach(function (id) {
       if (id.indexOf('vt:') !== 0) return;
       var c = store[id];
-      if (!knownCard(c)) return;
+      if (!firm(c)) return;
       var inf = id.split(':')[1];
       if (inf && !seen[inf]) { seen[inf] = 1; n++; }
     });
@@ -102,26 +104,26 @@ window.TenseCheck = (function () {
     return out;
   }
   function lastCheckAt() { return load().at || 0; }
-  function playedRounds() {
+  var ENOUGH = 50;                    // answers in the games before a first check is offered
+  function inGames(what) {
     var GS = window.GameScore, G = window.Games, n = 0;
     if (!GS || !GS.stats || !G) return 0;
     G.GAMES.filter(function (g) { return g.shelf; }).forEach(function (g) {
       [g.key, g.key + ':t', g.key + ':c'].forEach(function (k) {
-        try { n += (GS.stats(k).plays || 0); } catch (e) {}
+        try { n += (GS.stats(k)[what] || 0); } catch (e) {}
       });
     });
     return n;
   }
-  /* 7+ days since the last check, or never checked and 3 rounds played; a
-   * "Más tarde" holds it back for two days. `at` lets a test pass the clock. */
+  function playedRounds() { return inGames('plays'); }
+  function answered() { return inGames('seen'); }
+  /* Fifty answers in the games, and 7+ days since the last check (or never checked); "Later" holds it back
+   * a day. `at` lets a test pass the clock. */
   function due(at) {
     var t = at == null ? now() : at, s = load();
     if (s.snooze && t < s.snooze) return false;
-    if (s.at) return t - s.at >= 7 * DAY;
-    // never checked: after 3 rounds, or a week after the app was first opened,
-    // whichever comes first (someone who only does phrases still gets one)
-    if (!s.first) { s.first = t; save(s); }
-    return playedRounds() >= 3 || t - s.first >= 7 * DAY;
+    if (answered() < ENOUGH) return false;
+    return !s.at || t - s.at >= 7 * DAY;
   }
   function snooze(at) { var s = load(); s.snooze = (at == null ? now() : at) + DAY; save(s); }
 
@@ -184,13 +186,12 @@ window.TenseCheck = (function () {
   /* ---- the session ------------------------------------------------------------
    * s.item() is the current question, s.answer(choice) grades it, s.next()
    * moves on; when a tense's items are done its status is recorded, and the run
-   * ends at the end of the ladder or at the first tense with two misses. */
+   * ends at the end of the ladder, or where the learner stops it. */
   function session(rng, opts) {
     opts = opts || {};
     /* The weekly check covers the tenses of the learner's level (and any tense
      * an earlier check already rated); opts.all is the optional "which tenses do
-     * I already know" run up the whole ladder. Either way it ends at the first
-     * tense with two misses. */
+     * I already know" run up the whole ladder. */
     var cur = window.Profile ? window.Profile.current() : 'A1', old = load().res || {};
     var mine = GI() && GI().tensesForBand ? GI().tensesForBand(cur) : ['presente'];
     var base = opts.ladder || (opts.all ? LADDER : LADDER.filter(function (t) {
@@ -199,7 +200,7 @@ window.TenseCheck = (function () {
     var ladder = base.filter(function (t) {
       return (window.VERB_GAPS || []).some(function (x) { return x.t === t; });
     });
-    var s = { res: {}, score: {}, done: false, stopped: false, allRun: !!opts.all }, ti = -1, items = [], ii = 0, right = 0, weak = 0, answered = null;
+    var s = { res: {}, score: {}, done: false, stopped: false, allRun: !!opts.all }, ti = -1, items = [], ii = 0, right = 0, answered = null;
 
     function startTense() {
       while (++ti < ladder.length) {
@@ -238,14 +239,23 @@ window.TenseCheck = (function () {
     s.next = function () {
       if (s.done || answered === null) return s.done;
       answered = null; ii++;
-      // two misses in a tense end the check there: no third question, no more tenses
-      var miss = ii - right;
-      if (ii < items.length && miss < 2) return false;
-      var t = ladder[ti], n = ii;
-      s.res[t] = miss >= 2 ? 'aprender' : statusOf(right, n); s.score[t] = right + '/' + n;
-      if (miss >= 2) { s.stopped = true; s.stopAt = t; finish(); return true; }
+      if (ii < items.length) return false;
+      closeTense();
       if (!startTense()) { finish(); return true; }
       return false;
+    };
+    function closeTense() {
+      var t = ladder[ti], n = ii;
+      if (!t || !n) return;
+      s.res[t] = statusOf(right, n); s.score[t] = right + '/' + n;
+    }
+    /* The learner ends the check when they like: a tense with at least two answers counts. */
+    s.stop = function () {
+      if (s.done) return;
+      if (answered !== null) { answered = null; ii++; }
+      if (ii >= 2) closeTense();
+      s.stopped = true; s.stopAt = ladder[ti] || null;
+      finish();
     };
     if (!startTense()) finish();
     return s;
@@ -311,7 +321,7 @@ window.TenseCheck = (function () {
     lessonFor: lessonFor, lessonUrl: lessonUrl,
     progress: progress, wordProgress: wordProgress, verbsKnown: verbsKnown, phraseProgress: phraseProgress,
     thousands: thousands,
-    statuses: statuses, lastCheckAt: lastCheckAt, playedRounds: playedRounds, due: due, snooze: snooze,
+    statuses: statuses, lastCheckAt: lastCheckAt, playedRounds: playedRounds, answered: answered, ENOUGH: ENOUGH, due: due, snooze: snooze,
     statusOf: statusOf, pickItems: pickItems, session: session, suggestBand: suggestBand, nextTense: nextTense,
     usualBand: usualBand, NEED: NEED, correctIn: correctIn, newTensesOf: newTensesOf, moveUp: moveUp, hold: hold
   };

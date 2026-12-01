@@ -1,13 +1,17 @@
 /* DESK Dutch adapter */
 Desk.lang = Desk.lite({ conj: { tenses: function (v) {
-    var f = v.f || {}, ott = f.ott || {}, ovt = f.ovt || {}, z = v.aux === 'z' ? true : false, both = v.aux === 'hz';
+    var f = v.f || {}, ott = f.ott || {}, ovt = f.ovt || {}, z = v.aux === 'z', both = v.aux === 'hz', sep = v.sep || '';
     var P = [['ik', 'ik'], ['jij', 'jij'], ['u', 'u'], ['hij / zij / het', 'hij'], ['wij', 'wij'], ['jullie', 'jullie'], ['zij (plural)', 'zij']];
-    var A = z ? ['ben', 'bent', 'is', 'is', 'zijn', 'zijn', 'zijn'] : ['heb', 'hebt', 'heeft', 'heeft', 'hebben', 'hebben', 'hebben'];
-    var pl = { wij: 1, jullie: 1, zij: 1 };
-    var out = [{ id: 'ott', name: 'Present', te: 'onvoltooid tegenwoordige tijd', rows: P.map(function (p) { return [p[0], ott[p[1]]]; }) },
-      { id: 'ovt', name: 'Simple past', te: 'onvoltooid verleden tijd', rows: ovt.sg ? [['ik', ovt.sg], ['jij', ovt.sg], ['u', ovt.sg], ['hij / zij / het', ovt.sg], ['wij', ovt.pl || ovt.sg], ['jullie', ovt.pl || ovt.sg], ['zij (plural)', ovt.pl || ovt.sg]] : [] },
-      { id: 'vtt', name: 'Perfect (did, have done)', te: 'voltooid tegenwoordige tijd', rows: f.vd ? P.map(function (p, i) { return [p[0], A[i] + ' ' + f.vd + (both ? ' (or ' + (i < 4 ? ['ben', 'bent', 'is', 'is'][i] : 'zijn') + ')' : '')]; }) : [] },
-      { id: 'imp', name: 'Command', te: 'gebiedende wijs', rows: f.imp ? [['jij', f.imp], ['u', f.imp + (/t$/.test(f.imp) ? '' : 't')], ['wij', (f.inf || v.v) + ' wij']] : [] },
+    var AZ = ['ben', 'bent', 'bent', 'is', 'zijn', 'zijn', 'zijn'];
+    var A = z ? AZ : ['heb', 'hebt', 'heeft', 'heeft', 'hebben', 'hebben', 'hebben'];
+    /* a separable verb splits in a main clause: belt op, belde op; mid is put after the verb part (belt u op) */
+    function sp(w, mid) { if (!sep || !w) return mid && w ? w + ' ' + mid : w; if (w.indexOf(sep) === 0 && w.length > sep.length) return w.slice(sep.length) + (mid ? ' ' + mid : '') + ' ' + sep; return mid ? w + ' ' + mid : w; }
+    var modal = /^(mogen|kunnen|moeten|willen|zullen)$/.test(v.v || '');
+    var imp = f.imp && !modal ? [['jij', sp(f.imp) + '!'], ['u', (v.v === 'zijn' ? 'weest u' : sp(ott.u || f.imp, 'u')) + '!'], ['let’s (wij)', 'laten we ' + (f.inf || v.v) + '!']] : [];
+    var out = [{ id: 'ott', name: 'Present', te: 'onvoltooid tegenwoordige tijd', rows: P.map(function (p) { return [p[0], sp(ott[p[1]])]; }) },
+      { id: 'ovt', name: 'Simple past', te: 'onvoltooid verleden tijd', rows: ovt.sg ? [['ik', sp(ovt.sg)], ['jij', sp(ovt.sg)], ['u', sp(ovt.sg)], ['hij / zij / het', sp(ovt.sg)], ['wij', sp(ovt.pl || ovt.sg)], ['jullie', sp(ovt.pl || ovt.sg)], ['zij (plural)', sp(ovt.pl || ovt.sg)]] : [] },
+      { id: 'vtt', name: 'Perfect (did, have done)', te: 'voltooid tegenwoordige tijd', rows: f.vd ? P.map(function (p, i) { return [p[0], A[i] + ' ' + f.vd + (both ? ' (or ' + AZ[i] + ')' : '')]; }) : [] },
+      { id: 'imp', name: 'Command', te: 'gebiedende wijs', rows: imp },
       { id: 'nonfinite', name: 'Other forms', te: 'overige vormen', rows: [['infinitive', f.inf || v.v], ['past participle', f.vd]] }];
     return out;
   } }, code: 'nl', name: 'Dutch', bcp: 'nl-NL', app: 'nederlands', appName: 'Vlot', glob: 'NL', text: window.NL,

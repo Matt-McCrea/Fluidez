@@ -42,6 +42,12 @@ words.forEach(w => {
   seen.add(k); out.push(w);
 });
 
+// indefinite words in defective ـِي are written with tanwin (غَالٍ); both are taken when typed
+out.forEach(w => {
+  const last = w.ar.split(' ').pop();
+  if ((w.pos === 'n' || w.pos === 'adj') && /^(.َا.ِي|مُ.َا.ِي|مُ.ْ.ِي)$/.test(last)) w.alt = (w.alt || []).concat(w.ar.replace(/ِي$/, 'ٍ'));
+});
+
 // rank: frequency, with the tier as a strong prior
 const TIER = { 1: 40, 2: 4, 3: 1 };
 out.forEach(w => { w._s = Math.log10(1 + count(w.ar)) + { 1: 20, 2: 10, 3: 0 }[w.t]; });   // tier first, frequency within

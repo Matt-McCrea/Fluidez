@@ -196,7 +196,7 @@
     {
      "kind": "choose",
      "title": "Which form after an?",
-     "help": "Pick the correct form. (m) is masculine, (f) is feminine.",
+     "help": "Pick the correct form or meaning. (m) is masculine, (f) is feminine.",
      "items": [
       {
        "q": "the window (f)",
@@ -219,24 +219,26 @@
        "why": "A masculine noun that begins with a vowel takes t-."
       },
       {
-       "q": "the street (f)",
+       "x": "Tá an tsráid ciúin.",
+       "q": "What is the street like?",
        "options": [
-        "an sráid",
-        "an shráid",
-        "an tsráid"
+        "cold",
+        "old",
+        "quiet"
        ],
        "answer": 2,
-       "why": "A feminine noun in s + r takes t after an."
+       "why": "ciúin = quiet."
       },
       {
-       "q": "the door (m)",
+       "x": "Tá an leabhar seo sean.",
+       "q": "Which book is it?",
        "options": [
-        "an dhoras",
-        "an ndoras",
-        "an doras"
+        "this book",
+        "that book",
+        "any book"
        ],
-       "answer": 2,
-       "why": "A masculine consonant does not change."
+       "answer": 0,
+       "why": "an leabhar seo = this book."
       },
       {
        "q": "the office (f)",
@@ -269,14 +271,15 @@
        "why": "The noun is masculine, so the consonant stays."
       },
       {
-       "q": "the woman (f)",
+       "x": "Tá an bhean sin tuirseach.",
+       "q": "Who is tired?",
        "options": [
-        "an bean",
-        "an t-bean",
-        "an bhean"
+        "this woman",
+        "that woman",
+        "that man"
        ],
-       "answer": 2,
-       "why": "The noun is feminine, so b takes séimhiú."
+       "answer": 1,
+       "why": "an bhean sin = that woman."
       }
      ]
     },
@@ -416,6 +419,28 @@
       {
        "en": "Where is that house?",
        "x": "Cá bhfuil an teach sin?"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about your street or your town. Use an (the) in each.",
+       "checks": [
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "an, three times",
+         "type": "regex",
+         "pattern": "(^|\\s)an\\s[\\s\\S]*\\san\\s[\\s\\S]*\\san\\s"
+        }
+       ],
+       "model": "Tá an tsráid ciúin. Tá an siopa beag. Tá an leabharlann nua."
       }
      ]
     }
@@ -593,7 +618,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> <i>I an bosca</i> is wrong. In the is always sa or san: <i>sa bhosca</i>. In the north people also say a séimhiú after ar an: <i>ar an bhord</i> (on the table)."
+     "html": "<b>Watch out.</b> <i>I an bosca</i> is wrong. In the, for one thing, is sa or san: <i>sa bhosca</i>. In the north people also say a séimhiú after ar an: <i>ar an bhord</i> (on the table)."
     }
    ],
    "rules": [
@@ -607,7 +632,7 @@
     {
      "kind": "choose",
      "title": "Which change?",
-     "help": "Pick the right form.",
+     "help": "Pick the right form or meaning.",
      "items": [
       {
        "q": "on the table",
@@ -650,24 +675,26 @@
        "why": "After a preposition and an, a vowel takes nothing."
       },
       {
-       "q": "in the office",
+       "x": "Tá an stad bus ar chlé.",
+       "q": "Where is the bus stop?",
        "options": [
-        "sa oifig",
-        "san t-oifig",
-        "san oifig"
+        "on the left",
+        "on the right",
+        "at the bank"
        ],
-       "answer": 2,
-       "why": "Before a vowel, sa becomes san."
+       "answer": 0,
+       "why": "ar chlé = on the left."
       },
       {
-       "q": "beside the park",
+       "x": "Tá an caife in aice leis an bhfarraige.",
+       "q": "Where is the café?",
        "options": [
-        "in aice leis an báirc",
-        "in aice leis an bpáirc",
-        "in aice leis an páirc"
+        "on the island",
+        "near the school",
+        "beside the sea"
        ],
-       "answer": 1,
-       "why": "leis an + urú: p becomes bp."
+       "answer": 2,
+       "why": "in aice leis an = beside the."
       },
       {
        "q": "on the street",
@@ -680,14 +707,15 @@
        "why": "A feminine s keeps its t."
       },
       {
-       "q": "in the shop",
+       "x": "Tá an cat faoin mbord.",
+       "q": "Where is the cat?",
        "options": [
-        "sa siopa",
-        "sa shiopa",
-        "san siopa"
+        "on the table",
+        "under the table",
+        "at the table"
        ],
-       "answer": 0,
-       "why": "s does not change after sa in a masculine noun."
+       "answer": 1,
+       "why": "faoin = under the."
       }
      ]
     },
@@ -854,6 +882,38 @@
       {
        "en": "The shop is on this street.",
        "x": "Tá an siopa ar an tsráid seo."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say where three things are, in your room or in your town.",
+       "checks": [
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "Where",
+         "type": "contains",
+         "any": [
+          "ar an",
+          "ag an",
+          "in aice leis",
+          "in aice leis an",
+          "faoin",
+          "sa",
+          "san",
+          "ar chlé",
+          "ar dheis"
+         ]
+        }
+       ],
+       "model": "Tá an leabhar ar an mbord. Tá an cat faoin mbord. Tá an siopa in aice leis an scoil."
       }
      ]
     }
@@ -1037,7 +1097,7 @@
     {
      "kind": "choose",
      "title": "Which is right?",
-     "help": "Pick the correct Irish.",
+     "help": "Pick the correct Irish or the meaning.",
      "items": [
       {
        "q": "I am working.",
@@ -1050,14 +1110,15 @@
        "why": "Doing takes tá, then the person, then ag."
       },
       {
-       "q": "Seán is reading.",
+       "x": "Tá Eoin ag ól caife.",
+       "q": "What is Eoin doing?",
        "options": [
-        "Tá Seán léamh.",
-        "Tá Seán ag léamh.",
-        "Is Seán ag léamh."
+        "eating",
+        "drinking",
+        "waiting"
        ],
        "answer": 1,
-       "why": "ag cannot be left out, and doing takes tá."
+       "why": "ag ól = drinking."
       },
       {
        "q": "She is going to the bank.",
@@ -1070,14 +1131,15 @@
        "why": "go dtí an makes no urú."
       },
       {
-       "q": "He is talking to the woman.",
+       "x": "Tá Nina ag caint le Nóra.",
+       "q": "Who is talking?",
        "options": [
-        "Tá sé ag caint leis an mbean.",
-        "Tá sé ag caint ar an mbean.",
-        "Tá sé ag caint leis an bean."
+        "Nóra to herself",
+        "Nina about Nóra",
+        "Nina to Nóra"
        ],
-       "answer": 0,
-       "why": "caint goes with le, and leis an takes urú."
+       "answer": 2,
+       "why": "ag caint le = talking to."
       },
       {
        "q": "They are looking at the sea.",
@@ -1111,14 +1173,15 @@
        "x": "An bhfuil tú ag fanacht?"
       },
       {
-       "q": "We are coming.",
+       "x": "Tá an bus ag teacht.",
+       "q": "What is the bus doing?",
        "options": [
-        "Táimid ag teacht.",
-        "Táimid teacht.",
-        "Is ag teacht táimid."
+        "coming",
+        "going",
+        "waiting"
        ],
        "answer": 0,
-       "why": "We are is táimid, and ag stays."
+       "why": "ag teacht = coming."
       }
      ]
     },
@@ -1270,6 +1333,38 @@
        "x": "Cad atá ar siúl ag Seán?"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say what you are doing now and what somebody else is doing. Ask a friend what they are doing.",
+       "checks": [
+        {
+         "label": "What you are doing",
+         "type": "regex",
+         "pattern": "(tá mé|táim) ag \\S"
+        },
+        {
+         "label": "What somebody else is doing",
+         "type": "regex",
+         "pattern": "tá (?!mé)\\S+( \\S+)? ag \\S"
+        },
+        {
+         "label": "Ask",
+         "type": "contains",
+         "any": [
+          "cad atá ar siúl",
+          "céard atá ar siúl",
+          "cad atá tú a dhéanamh",
+          "céard atá tú a dhéanamh"
+         ]
+        }
+       ],
+       "model": "Tá mé ag scríobh. Tá Eoin ag ól tae. Cad atá ar siúl agat?"
+      }
+     ]
     }
    ]
   }
@@ -1279,6 +1374,7 @@
    "id": "a1-04-s1",
    "title": "An doras buí",
    "band": "A1",
+   "recap": "The third card says the writer is a carpenter. Everyone denies it, Nóra goes home quietly, and Róisín starts to wonder why.",
    "paras": [
     [
      {
@@ -1501,125 +1597,6 @@
  ],
  "texts": [
   {
-   "id": "a1-04-t1",
-   "title": "Baile an Chuain",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Fáilte go Baile an Chuain!",
-      "en": "Welcome to Baile an Chuain!"
-     },
-     {
-      "x": "Tá an baile beag, ach tá sé deas.",
-      "en": "The town is small, but it is nice."
-     }
-    ],
-    [
-     {
-      "x": "Cá bhfuil an leabharlann?",
-      "en": "Where is the library?"
-     },
-     {
-      "x": "Tá sí in aice leis an scoil.",
-      "en": "It is beside the school."
-     },
-     {
-      "x": "Tá Máire, an leabharlannaí, san oifig.",
-      "en": "Máire, the librarian, is in the office."
-     }
-    ],
-    [
-     {
-      "x": "Tá an banc ar chlé, agus tá an siopa ar dheis.",
-      "en": "The bank is on the left, and the shop is on the right."
-     },
-     {
-      "x": "Tá an stad bus ag an bpáirc.",
-      "en": "The bus stop is at the park."
-     }
-    ],
-    [
-     {
-      "x": "Tá an trá in aice leis an droichead.",
-      "en": "The beach is beside the bridge."
-     },
-     {
-      "x": "Tá bád ar an trá, agus tá an t-oileán san fharraige.",
-      "en": "There is a boat on the beach, and the island is in the sea."
-     },
-     {
-      "x": "Tá an t-uisce fuar!",
-      "en": "The water is cold!"
-     }
-    ],
-    [
-     {
-      "x": "An bhfuil caife anseo?",
-      "en": "Is there a café here?"
-     },
-     {
-      "x": "Tá.",
-      "en": "Yes."
-     },
-     {
-      "x": "Tá Seán sa chaife, in aice leis an bhfarraige.",
-      "en": "Seán is in the café, beside the sea."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "Fáilte go",
-     "en": "welcome to"
-    },
-    {
-     "x": "sí",
-     "en": "she; also it, for a feminine word such as leabharlann"
-    }
-   ],
-   "questions": [
-    {
-     "q": "You are looking for a book. What should you look for first?",
-     "options": [
-      "The bridge",
-      "The bank",
-      "The school"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Where do you wait for the bus?",
-     "options": [
-      "At the beach",
-      "At the shop",
-      "At the park"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why might you not swim?",
-     "options": [
-      "The beach is too far",
-      "The water is not warm",
-      "The sea is not quiet"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "In Irish: where is Máire?",
-     "accept": [
-      "san oifig",
-      "Tá sí san oifig",
-      "Tá Máire san oifig",
-      "sa leabharlann",
-      "Tá sí sa leabharlann",
-      "Tá Máire sa leabharlann"
-     ]
-    }
-   ]
-  },
-  {
    "id": "a1-04-t2",
    "title": "Sa pháirc",
    "band": "A1",
@@ -1733,6 +1710,154 @@
       "Tá sé ag féachaint ar Róisín",
       "Tá an cat ag féachaint ar Róisín"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-04-h1",
+   "title": "A welcome to the town",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A guide, welcoming visitors in the main street",
+   "paras": [
+    [
+     {
+      "x": "Fáilte go Baile an Chuain!",
+      "en": "Welcome to Baile an Chuain!"
+     },
+     {
+      "x": "Tá an baile beag, ach tá sé deas.",
+      "en": "The town is small, but it is nice."
+     }
+    ],
+    [
+     {
+      "x": "Cá bhfuil an leabharlann?",
+      "en": "Where is the library?"
+     },
+     {
+      "x": "Tá sí in aice leis an scoil.",
+      "en": "It is beside the school."
+     },
+     {
+      "x": "Tá Máire, an leabharlannaí, san oifig.",
+      "en": "Máire, the librarian, is in the office."
+     }
+    ],
+    [
+     {
+      "x": "Tá an banc ar chlé, agus tá an siopa ar dheis.",
+      "en": "The bank is on the left, and the shop is on the right."
+     },
+     {
+      "x": "Tá an stad bus ag an bpáirc.",
+      "en": "The bus stop is at the park."
+     }
+    ],
+    [
+     {
+      "x": "Tá an trá in aice leis an droichead.",
+      "en": "The beach is beside the bridge."
+     },
+     {
+      "x": "Tá bád ar an trá, agus tá an t-oileán san fharraige.",
+      "en": "There is a boat on the beach, and the island is in the sea."
+     },
+     {
+      "x": "Tá an t-uisce fuar!",
+      "en": "The water is cold!"
+     }
+    ],
+    [
+     {
+      "x": "An bhfuil caife anseo?",
+      "en": "Is there a café here?"
+     },
+     {
+      "x": "Tá.",
+      "en": "Yes."
+     },
+     {
+      "x": "Tá Seán sa chaife, in aice leis an bhfarraige.",
+      "en": "Seán is in the café, beside the sea."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "Fáilte go",
+     "en": "welcome to"
+    },
+    {
+     "x": "sí",
+     "en": "she; also it, for a feminine word such as leabharlann"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the town like?",
+     "options": [
+      "Small and nice",
+      "Big and busy",
+      "Old and quiet"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is the library?",
+     "options": [
+      "Beside the park",
+      "Beside the school",
+      "Beside the bank"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is Máire, the librarian?",
+     "options": [
+      "In the café",
+      "In the library",
+      "In the office"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which side is the bank on?",
+     "options": [
+      "On the right",
+      "On the left",
+      "At the park"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the bus stop?",
+     "options": [
+      "At the park",
+      "At the bridge",
+      "At the school"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is beside the bridge?",
+     "options": [
+      "The café",
+      "The bank",
+      "The beach"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where would you go for coffee?",
+     "options": [
+      "The shop",
+      "Beside the sea",
+      "The school"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2021,6 +2146,127 @@
        "any": [
         "slán"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "Around my town",
+   "brief": "Imagine your own town or street. Say where things are and what you or others are doing. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Cá bhfuil an scoil?",
+     "en": "Where is the school?",
+     "hints": [
+      "Tá an scoil",
+      "in aice leis",
+      "ar chlé"
+     ],
+     "model": [
+      {
+       "x": "Tá an scoil in aice leis an bpáirc.",
+       "en": "The school is beside the park."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá an scoil ar chlé.",
+       "en": "The school is on the left."
+      }
+     ]
+    },
+    {
+     "x": "Cá bhfuil an banc?",
+     "en": "Where is the bank?",
+     "hints": [
+      "Tá an banc",
+      "in aice leis an",
+      "ar dheis"
+     ],
+     "model": [
+      {
+       "x": "Tá an banc in aice leis an scoil.",
+       "en": "The bank is beside the school."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá an banc ar dheis.",
+       "en": "The bank is on the right."
+      }
+     ]
+    },
+    {
+     "x": "Cad atá ar siúl agat?",
+     "en": "What are you doing?",
+     "hints": [
+      "Tá mé ag ...",
+      "ag ól",
+      "ag foghlaim"
+     ],
+     "model": [
+      {
+       "x": "Tá mé ag ól tae.",
+       "en": "I am drinking tea."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá mé ag foghlaim Gaeilge. Tá sé deacair, ach tá mé sásta.",
+       "en": "I am learning Irish. It is hard, but I am happy."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil tú ag éisteacht?",
+     "en": "Are you listening?",
+     "hints": [
+      "Tá, tá mé ag ...",
+      "Níl"
+     ],
+     "model": [
+      {
+       "x": "Tá, tá mé ag éisteacht.",
+       "en": "Yes, I am listening."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl. Tá mé ag ól tae.",
+       "en": "No. I am drinking tea."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Greet a woman and ask her where the library is.",
+     "hints": [
+      "Dia duit",
+      "Cá bhfuil an",
+      "le do thoil"
+     ],
+     "model": [
+      {
+       "x": "Dia duit! Cá bhfuil an leabharlann, le do thoil?",
+       "en": "Hello! Where is the library, please?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend what he is doing.",
+     "hints": [
+      "Cad atá",
+      "ar siúl agat"
+     ],
+     "model": [
+      {
+       "x": "Cad atá ar siúl agat?",
+       "en": "What are you doing?"
       }
      ]
     }

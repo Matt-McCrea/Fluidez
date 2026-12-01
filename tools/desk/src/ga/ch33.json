@@ -427,7 +427,7 @@
     {
      "kind": "gap",
      "title": "The object",
-     "help": "Put the word in brackets in its right form.",
+     "help": "Put the word in brackets in its right form. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tá Máire ag léamh an ___. (páipéar)",
@@ -494,13 +494,19 @@
        "x": "poirt",
        "en": "A man was playing a tune on the whistle.",
        "why": "Port becomes poirt, with no séimhiú."
+      },
+      {
+       "q": "Chroith sí a ceann agus dhún sí an ___. (textbook)",
+       "x": "téacsleabhar",
+       "en": "She shook her head and closed the textbook.",
+       "why": "Textbook: téacsleabhar."
       }
      ]
     },
     {
      "kind": "gap",
      "title": "Genitive or not",
-     "help": "Put the word in brackets in its right form.",
+     "help": "Put the word in brackets in its right form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí mé ag féachaint ar an ___. (cluiche)",
@@ -567,6 +573,21 @@
        "x": "teanga",
        "en": "I'd love to learn the language.",
        "why": "No genitive in the infinitive."
+      },
+      {
+       "q": "Tá an ___ níos fusa ná an mhatamaitic. (geography)",
+       "x": "tíreolaíocht",
+       "en": "Geography is easier than maths.",
+       "why": "Geography: tíreolaíocht."
+      },
+      {
+       "q": "Tá ___ mhór ag fuinneog na cistine. (branch)",
+       "x": "craobh",
+       "en": "There is a big branch at the kitchen window.",
+       "why": "Branch: craobh.",
+       "alts": [
+        "géag"
+       ]
       }
      ]
     },
@@ -904,7 +925,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> <i>ag déanamh é</i> is wrong: <i>á dhéanamh</i>.<br><i>Cad atá tú ag déanamh?</i> is not standard: <i>Cad atá á dhéanamh agat?</i><br><i>Tá an teach ag tógáil</i> is wrong for is being built: <i>Tá an teach á thógáil</i>."
+     "html": "<b>Watch out.</b> <i>ag déanamh é</i> is wrong: <i>á dhéanamh</i>.<br><i>Cad atá tú ag déanamh?</i> is said, but write <i>Cad atá á dhéanamh agat?</i> or <i>Cad atá tú a dhéanamh?</i><br><i>Tá an teach ag tógáil</i> is wrong for is being built: <i>Tá an teach á thógáil</i>."
     }
    ],
    "rules": [
@@ -972,7 +993,7 @@
       {
        "q": "What are you doing?",
        "options": [
-        "Cad atá tú ag déanamh?",
+        "Cad atá á dhéanamh tú?",
         "Cad atá á déanamh agat?",
         "Cad atá á dhéanamh agat?"
        ],
@@ -1014,7 +1035,7 @@
     {
      "kind": "gap",
      "title": "After á",
-     "help": "Put the verbal noun in brackets in its right form.",
+     "help": "Put the verbal noun in brackets in its right form. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tá an crosfhocal deacair, ach tá mé á ___. (déanamh)",
@@ -1081,6 +1102,12 @@
        "x": "hithe",
        "en": "Is the meat nice? The cat is eating it!",
        "why": "Feoil is feminine: h before a vowel."
+      },
+      {
+       "q": "Is í an ealaín is fusa, mar is breá liom ___. (drawing)",
+       "x": "líníocht",
+       "en": "Art is the easiest, because I love drawing.",
+       "why": "Drawing: líníocht."
       }
      ]
     },
@@ -1658,7 +1685,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "Put the word in brackets in its right form, or fill in the missing word.",
+     "help": "Put the word in brackets in its right form, or fill in the missing word. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tá an traenálaí do mo ___. (moladh)",
@@ -1728,6 +1755,12 @@
        ],
        "en": "Does the music upset you?",
        "why": "Cur as do means to upset."
+      },
+      {
+       "q": "Tá an ___ ar an mbord i lár na cistine. (feather)",
+       "x": "cleite",
+       "en": "The feather is on the table in the middle of the kitchen.",
+       "why": "Feather: cleite."
       }
      ]
     },

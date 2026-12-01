@@ -4,7 +4,7 @@
 :root{
 --bg:#f7f0df;--paper:#fffbf1;--side:#f1e7cd;--line:#d8c9a4;--ctl:#8d7d58;
 --ink:#231f18;--muted:#5c503a;
---accent:#b0222a;--accent-ink:#ffffff;--soft:#f8e2dc;
+--accent:#b0222a;--accent-ink:#ffffff;--soft:#f6e9c6;
 --good:#1d6b41;--goodbg:#e1f0e4;--bad:#a3261c;--badbg:#fae1dd;--mark:#ffe49a;
 --chiva-yellow:#ffc20e;--chiva-blue:#0f4fbf;
 --head:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
@@ -13,17 +13,14 @@
 [data-theme=dark]{
 --bg:#1a1713;--paper:#221e18;--side:#1e1a15;--line:#40382a;--ctl:#8a7d62;
 --ink:#f1e9d6;--muted:#b9ad94;
---accent:#ff7b72;--accent-ink:#1a0b0a;--soft:#3a2624;
+--accent:#ff7b72;--accent-ink:#1a0b0a;--soft:#362d1d;
 --good:#7fd0a0;--goodbg:#1c3226;--bad:#f4a39a;--badbg:#3a2220;--mark:#4d4220;
 --chiva-yellow:#e0aa10;--chiva-blue:#6c9bff}
 
 /* the chiva's painted stripe along the top of the rail, and nowhere else */
 #rail::before{content:"";flex:none;height:5px;margin:-22px -16px 0;background:linear-gradient(90deg,var(--accent) 0 55%,var(--chiva-yellow) 55% 80%,var(--chiva-blue) 80% 100%)}
 .brand b{color:var(--accent)}
-.field,.btn,button{border-color:var(--ctl)}
-.field:focus{border-color:var(--accent)}
 .btn.primary,.btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 ::selection{background:var(--mark);color:var(--ink)}
 .tx,.w{font-family:var(--read)}
-.skip{position:absolute;left:-999px;top:8px;background:var(--paper);color:var(--ink);padding:8px 12px;border:1px solid var(--ctl);border-radius:var(--rad);z-index:9}
-.skip:focus{left:8px}
+@media (max-width:820px){[data-screen=ch] #rail::before{margin:-10px -18px 0}}

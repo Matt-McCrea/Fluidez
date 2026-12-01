@@ -770,20 +770,6 @@
       "answer": 1
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "El museo ___ muy lejos.",
-      "x": "está"
-     },
-     {
-      "q": "El banco está al lado ___ hotel. (de + el, contracted)",
-      "x": "del"
-     }
-    ]
    }
   ],
   "te": "Dónde están las cosas",
@@ -1293,23 +1279,6 @@
       "answer": 0
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¿___ conmigo al cine? (are you coming)",
-      "x": "vienes",
-      "alts": [
-       "Vienes"
-      ]
-     },
-     {
-      "q": "Gira a la ___ en el semáforo. (left)",
-      "x": "izquierda"
-     }
-    ]
    }
   ],
   "te": "Ir, venir y dar direcciones",
@@ -1721,182 +1690,34 @@
     "t": "tabs",
     "tabs": [
      {
-      "label": "ser",
+      "label": "decir",
       "blocks": [
        {
         "t": "table",
         "head": [
          "",
-         "ser"
+         "decir"
         ],
         "rows": [
          [
           "tú",
-          "sé"
+          "di"
          ],
          [
           "usted",
-          "sea"
+          "diga"
          ],
          [
           "nosotros",
-          "seamos"
+          "digamos"
          ],
          [
           "vosotros (Spain)",
-          "sed"
+          "decid"
          ],
          [
           "ustedes",
-          "sean"
-         ]
-        ],
-        "targetCols": [
-         1
-        ]
-       }
-      ]
-     },
-     {
-      "label": "estar",
-      "blocks": [
-       {
-        "t": "table",
-        "head": [
-         "",
-         "estar"
-        ],
-        "rows": [
-         [
-          "tú",
-          "está"
-         ],
-         [
-          "usted",
-          "esté"
-         ],
-         [
-          "nosotros",
-          "estemos"
-         ],
-         [
-          "vosotros (Spain)",
-          "estad"
-         ],
-         [
-          "ustedes",
-          "estén"
-         ]
-        ],
-        "targetCols": [
-         1
-        ]
-       }
-      ]
-     },
-     {
-      "label": "ir",
-      "blocks": [
-       {
-        "t": "table",
-        "head": [
-         "",
-         "ir"
-        ],
-        "rows": [
-         [
-          "tú",
-          "ve"
-         ],
-         [
-          "usted",
-          "vaya"
-         ],
-         [
-          "nosotros",
-          "vayamos"
-         ],
-         [
-          "vosotros (Spain)",
-          "id"
-         ],
-         [
-          "ustedes",
-          "vayan"
-         ]
-        ],
-        "targetCols": [
-         1
-        ]
-       }
-      ]
-     },
-     {
-      "label": "haber",
-      "blocks": [
-       {
-        "t": "table",
-        "head": [
-         "",
-         "haber"
-        ],
-        "rows": [
-         [
-          "tú",
-          "ha"
-         ],
-         [
-          "usted",
-          "haya"
-         ],
-         [
-          "nosotros",
-          "hayamos"
-         ],
-         [
-          "vosotros (Spain)",
-          "habed"
-         ],
-         [
-          "ustedes",
-          "hayan"
-         ]
-        ],
-        "targetCols": [
-         1
-        ]
-       }
-      ]
-     },
-     {
-      "label": "tener",
-      "blocks": [
-       {
-        "t": "table",
-        "head": [
-         "",
-         "tener"
-        ],
-        "rows": [
-         [
-          "tú",
-          "ten"
-         ],
-         [
-          "usted",
-          "tenga"
-         ],
-         [
-          "nosotros",
-          "tengamos"
-         ],
-         [
-          "vosotros (Spain)",
-          "tened"
-         ],
-         [
-          "ustedes",
-          "tengan"
+          "digan"
          ]
         ],
         "targetCols": [
@@ -1943,34 +1764,34 @@
       ]
      },
      {
-      "label": "poder",
+      "label": "ir",
       "blocks": [
        {
         "t": "table",
         "head": [
          "",
-         "poder"
+         "ir"
         ],
         "rows": [
          [
           "tú",
-          "puede"
+          "ve"
          ],
          [
           "usted",
-          "pueda"
+          "vaya"
          ],
          [
           "nosotros",
-          "podamos"
+          "vamos"
          ],
          [
           "vosotros (Spain)",
-          "poded"
+          "id"
          ],
          [
           "ustedes",
-          "puedan"
+          "vayan"
          ]
         ],
         "targetCols": [
@@ -1980,34 +1801,219 @@
       ]
      },
      {
-      "label": "querer",
+      "label": "poner",
       "blocks": [
        {
         "t": "table",
         "head": [
          "",
-         "querer"
+         "poner"
         ],
         "rows": [
          [
           "tú",
-          "quiere"
+          "pon"
          ],
          [
           "usted",
-          "quiera"
+          "ponga"
          ],
          [
           "nosotros",
-          "queramos"
+          "pongamos"
          ],
          [
           "vosotros (Spain)",
-          "quered"
+          "poned"
          ],
          [
           "ustedes",
-          "quieran"
+          "pongan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "salir",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "salir"
+        ],
+        "rows": [
+         [
+          "tú",
+          "sal"
+         ],
+         [
+          "usted",
+          "salga"
+         ],
+         [
+          "nosotros",
+          "salgamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "salid"
+         ],
+         [
+          "ustedes",
+          "salgan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "ser",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "ser"
+        ],
+        "rows": [
+         [
+          "tú",
+          "sé"
+         ],
+         [
+          "usted",
+          "sea"
+         ],
+         [
+          "nosotros",
+          "seamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "sed"
+         ],
+         [
+          "ustedes",
+          "sean"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "tener",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "tener"
+        ],
+        "rows": [
+         [
+          "tú",
+          "ten"
+         ],
+         [
+          "usted",
+          "tenga"
+         ],
+         [
+          "nosotros",
+          "tengamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "tened"
+         ],
+         [
+          "ustedes",
+          "tengan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "venir",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "venir"
+        ],
+        "rows": [
+         [
+          "tú",
+          "ven"
+         ],
+         [
+          "usted",
+          "venga"
+         ],
+         [
+          "nosotros",
+          "vengamos"
+         ],
+         [
+          "vosotros (Spain)",
+          "venid"
+         ],
+         [
+          "ustedes",
+          "vengan"
+         ]
+        ],
+        "targetCols": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "label": "dar",
+      "blocks": [
+       {
+        "t": "table",
+        "head": [
+         "",
+         "dar"
+        ],
+        "rows": [
+         [
+          "tú",
+          "da"
+         ],
+         [
+          "usted",
+          "dé"
+         ],
+         [
+          "nosotros",
+          "demos"
+         ],
+         [
+          "vosotros (Spain)",
+          "dad"
+         ],
+         [
+          "ustedes",
+          "den"
          ]
         ],
         "targetCols": [

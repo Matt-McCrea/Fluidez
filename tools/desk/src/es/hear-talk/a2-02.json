@@ -1,0 +1,196 @@
+{
+ "hear": {
+  "from": "long-a2-03",
+  "title": "Words had a price",
+  "kind": "interview",
+  "speakersNote": "A journalist talks to an older woman in a small town about her old job.",
+  "questions": [
+   {
+    "q": "How long did the woman work in the office?",
+    "options": [
+     "Ten years",
+     "Twenty years",
+     "Eighty-six years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the messages reach people's homes?",
+    "options": [
+     "A boy took them by bicycle",
+     "She took every one on foot",
+     "They came by boat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did people write so few words?",
+    "options": [
+     "They could not write well",
+     "Every word cost money",
+     "The paper was small"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did people usually write instead of \"te quiero mucho\"?",
+    "options": [
+     "\"Te quiero\"",
+     "\"Venga\"",
+     "\"Llego domingo\""
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did she carry the bad news herself?",
+    "options": [
+     "The boy was afraid of families",
+     "The families needed company at that moment",
+     "It was her way of earning more money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Elvira's one word, \"Venga\", lead to?",
+    "options": [
+     "The man stopped writing to her for good",
+     "The man came and they married",
+     "Elvira moved away to Barranquilla"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What can we say about how she lives with words today?",
+    "options": [
+     "She still counts them, even though they are free",
+     "She writes long messages to her granddaughter",
+     "She does not use a phone at all"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-02-k1",
+  "title": "Life ten years ago",
+  "brief": "Talk about how things used to be: your childhood, your first job, what you used to do. Two or three sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Y eras un niño obediente?",
+    "en": "And were you an obedient child?",
+    "hints": [
+     "Sí, era",
+     "No, no era",
+     "Siempre",
+     "Jugaba"
+    ],
+    "model": [
+     {
+      "x": "Sí, era muy obediente. Siempre hacía la tarea y ayudaba en casa.",
+      "en": "Yes, I was very obedient. I always did my homework and helped at home."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, no era obediente. Jugaba en la calle todo el día.",
+      "en": "No, I wasn't obedient. I played in the street all day."
+     }
+    ]
+   },
+   {
+    "x": "¿Cómo fue tu primer trabajo?",
+    "en": "What was your first job like?",
+    "hints": [
+     "Era un trabajo",
+     "Trabajaba",
+     "Mis compañeros"
+    ],
+    "model": [
+     {
+      "x": "Era un trabajo aburrido, pero mis compañeros eran muy simpáticos.",
+      "en": "It was a boring job, but my colleagues were very nice."
+     }
+    ]
+   },
+   {
+    "x": "¿Y hoy usted usa celular?",
+    "en": "And today, do you use a mobile phone?",
+    "hints": [
+     "Sí, uso",
+     "Hace diez años",
+     "no tenía"
+    ],
+    "model": [
+     {
+      "x": "Sí, uso el celular todos los días, pero hace diez años no tenía uno.",
+      "en": "Yes, I use a phone every day, but ten years ago I didn't have one."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde naciste?",
+    "en": "Where were you born? (to a friend)",
+    "hints": [
+     "Nací en",
+     "Allí",
+     "De niño"
+    ],
+    "model": [
+     {
+      "x": "Nací en Sevilla. Allí pasé toda mi infancia.",
+      "en": "I was born in Seville. I spent all my childhood there."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that when you were a child you lived in a small town.",
+    "hints": [
+     "Cuando era niño",
+     "Vivía en"
+    ],
+    "model": [
+     {
+      "x": "Vivía en un pueblo pequeño.",
+      "en": "I used to live in a small town."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Cuando era niño, vivía en Sevilla.",
+      "en": "When I was a child, I lived in Seville."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say what your family used to do on Sundays.",
+    "hints": [
+     "Los domingos",
+     "comíamos",
+     "íbamos"
+    ],
+    "model": [
+     {
+      "x": "Los domingos comíamos en casa de mi abuela.",
+      "en": "On Sundays we used to eat at my grandmother's."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you had a dog when you were young.",
+    "hints": [
+     "Tenía un",
+     "que se llamaba"
+    ],
+    "model": [
+     {
+      "x": "Tenía un perro que se llamaba Toco.",
+      "en": "I had a dog called Toco."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -119,59 +119,56 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What can the reader do before 30 June?",
+      "q": "You're writing to shops that don't know your company. How do you begin?",
       "options": [
-       "Ask for a free sample",
-       "Buy at a lower price",
-       "Come to a presentation"
+       "Nos permitimos presentarles nuestra línea de empaques.",
+       "Quedamos atentos a sus inquietudes sobre los empaques.",
+       "Nuestra línea les permite presentar mejor sus productos."
       ],
       "answer": 0,
-      "x": "Los invitamos a solicitar una muestra gratuita antes del 30 de junio.",
-      "why": "Solicitar una muestra gratuita = to request a free sample."
+      "why": "Nos permitimos presentarles = we are pleased to introduce. Nuestra línea les permite = our line allows you to."
      },
      {
-      "q": "What is the letter about?",
+      "q": "You make compostable packaging. This is your first letter to a chain of shops. What is the subject line?",
       "options": [
-       "New shops in the area",
-       "Compostable packaging for shops",
-       "Late payments for packaging"
+       "Asunto: Solicitud de muestras de empaques",
+       "Asunto: Empaques compostables para sus tiendas",
+       "Asunto: Reciban un cordial saludo"
       ],
       "answer": 1,
-      "x": "Asunto: Empaques compostables para sus tiendas",
-      "why": "Asunto = subject. Empaques = packaging."
+      "why": "Asunto sums up the letter. Solicitud de muestras would come from the customer."
      },
      {
-      "q": "What comes with the letter?",
+      "q": "\"without giving up strength\": which preposition?",
       "options": [
-       "An order form and a sample",
-       "A catalogue and a price list",
-       "A contract and a price list"
+       "de",
+       "con",
+       "a"
       ],
-      "answer": 1,
-      "x": "Anexo: catálogo de productos y lista de precios.",
-      "why": "Anexo = attachment."
+      "answer": 2,
+      "x": "Reduzca su huella ambiental sin renunciar ___ la resistencia.",
+      "why": "Renunciar a = to give up."
      },
      {
-      "q": "What should the reader do if they have a question?",
+      "q": "What can the reader do?",
       "options": [
-       "Get in touch with the sender",
-       "Wait for the next letter from them",
-       "Read the catalogue"
+       "Write to them with any question",
+       "Wait until they have an answer",
+       "Read the safety warning"
       ],
       "answer": 0,
-      "x": "Quedamos atentos a cualquier inquietud. Cordialmente",
+      "x": "Quedamos atentos a cualquier inquietud.",
       "why": "Quedamos atentos a cualquier inquietud = we remain at your disposal for any questions."
      },
      {
-      "q": "What does the reader gain?",
+      "q": "Before you talk about your product, you want to show that you know this reader's customers. What do you write?",
       "options": [
-       "A bigger discount later on",
-       "Faster delivery to all their shops",
-       "Lower costs, same strength"
+       "Sabemos que la sostenibilidad es decisiva para quien les compra.",
+       "Nuestra línea les permite ser sostenibles sin gastar de más.",
+       "Los invitamos a conocer la línea sostenible de esta empresa."
       ],
-      "answer": 2,
-      "x": "Nuestra línea les permite reducir costos sin perder resistencia.",
-      "why": "Sin perder resistencia = without losing strength."
+      "answer": 0,
+      "why": "Sabemos que = we know that."
      }
     ]
    },
@@ -303,12 +300,12 @@
      {
       "q": "You want the reader to try your product. How do you end the letter?",
       "options": [
+       "Nos permitimos solicitarles una muestra gratuita.",
        "Los invitamos a solicitar una muestra gratuita.",
-       "Los invitamos en solicitar una muestra gratuita de la nueva línea.",
-       "Los invitamos que solicitan una muestra gratuita."
+       "Les agradecemos su muestra gratuita."
       ],
-      "answer": 0,
-      "why": "invitar a + infinitive"
+      "answer": 1,
+      "why": "Los invitamos a + infinitive = we invite you to. Nos permitimos solicitarles = we are asking you for."
      },
      {
       "q": "You are sending a catalogue with the letter. What do you write after the signature?",
@@ -577,59 +574,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How much has been written about adults learning languages?",
+      "q": "What is this paper probably about?",
       "options": [
-       "A lot",
-       "Very little",
-       "We don't know"
-      ],
-      "answer": 0,
-      "x": "El aprendizaje de lenguas en adultos ha sido objeto de numerosos estudios.",
-      "why": "Ha sido objeto de numerosos estudios = has been the subject of numerous studies."
-     },
-     {
-      "q": "What is \"el presente trabajo\"?",
-      "options": [
-       "The writer's present job",
-       "Research in general today",
-       "The paper you are reading"
+       "Teachers who correct students",
+       "Earlier studies on correction",
+       "Students who correct each other"
       ],
       "answer": 2,
-      "x": "El presente trabajo se centra en la corrección de errores.",
-      "why": "El presente trabajo = this paper."
+      "x": "La corrección en el aula ha sido objeto de numerosos estudios. Menos se sabe de la corrección entre compañeros.",
+      "why": "Ha sido objeto de numerosos estudios = has been the subject of numerous studies. The gap is the other topic."
      },
      {
-      "q": "What is the problem with the study?",
+      "q": "You've named your topic. Now you want to say what you hope to find out. What do you write?",
       "options": [
-       "The data aren't very clear",
-       "The sample is small",
-       "The result is wrong"
+       "A continuación se presentarán tres tipos de corrección.",
+       "La corrección ha sido objeto de numerosos estudios.",
+       "El objetivo es analizar qué tipo de corrección funciona mejor."
       ],
-      "answer": 1,
-      "x": "Si bien los datos son claros, la muestra es pequeña.",
-      "why": "Si bien = although. Muestra = sample."
+      "answer": 2,
+      "why": "El objetivo es analizar = the aim is to analyse. Se presentarán is the plan."
      },
      {
-      "q": "Do we know if the pattern holds in online classes?",
+      "q": "How does it go on?",
       "options": [
-       "Not yet",
-       "Yes, it holds there too",
-       "No, it doesn't hold"
+       "la muestra es pequeña.",
+       "el método es fiable.",
+       "la conclusión es firme."
       ],
       "answer": 0,
+      "x": "Si bien los datos son claros, …",
+      "why": "Si bien = although."
+     },
+     {
+      "q": "What should the next study do?",
+      "options": [
+       "Explain why it holds online",
+       "Look at online classes",
+       "Explain why it doesn't hold online"
+      ],
+      "answer": 1,
       "x": "Queda por establecer si el patrón se mantiene en clases virtuales.",
       "why": "Queda por establecer si = it remains to be established whether."
      },
      {
-      "q": "What comes first in the paper?",
+      "q": "Which one goes in the gap?",
       "options": [
-       "New data from a survey",
-       "The aim of the study",
-       "A review of earlier work"
+       "en conclusión",
+       "a continuación",
+       "por consiguiente"
       ],
-      "answer": 2,
-      "x": "En primer lugar se revisará la literatura existente.",
-      "why": "Se revisará la literatura existente = the existing literature will be reviewed."
+      "answer": 1,
+      "x": "En primer lugar se revisará la literatura; ___, se presentarán los datos; finalmente, se discutirán.",
+      "why": "A continuación = next."
      }
     ]
    },
@@ -761,14 +757,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "Which sentence should open the paper?",
+      "q": "You studied thirty people. The method worked with most of them, and you don't want to claim too much. What do you write?",
       "options": [
-       "El objetivo de este trabajo es analizar dos tipos de retroalimentación.",
-       "El aprendizaje de lenguas en adultos se ha estudiado mucho.",
-       "Queda por resolver si el patrón se mantiene."
+       "Los datos sugieren que el método funciona.",
+       "Los datos demuestran que el método funciona.",
+       "Los datos no aclaran si el método funciona."
       ],
-      "answer": 1,
-      "why": "The general topic comes first."
+      "answer": 0,
+      "why": "Los datos sugieren que = the data suggest that."
      },
      {
       "q": "Este trabajo se centra ___ la corrección de errores.",
@@ -1049,59 +1045,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does the reviewer think of the secondary characters?",
+      "q": "What does the reviewer say about the book?",
       "options": [
-       "They are the best part of it",
-       "There are too many",
-       "They are weak"
+       "It's slow because of its length",
+       "It was written very fast",
+       "It goes fast for its length"
       ],
       "answer": 2,
-      "x": "Los personajes secundarios se quedan flojos.",
-      "why": "Flojo = weak."
+      "x": "Se lee de un tirón, pese a sus seiscientas páginas.",
+      "why": "Se lee de un tirón = you read it in one go."
      },
      {
-      "q": "What is the story like?",
+      "q": "What should wait?",
       "options": [
-       "It's hard to finish",
-       "You can't put it down",
-       "It's very short"
-      ],
-      "answer": 1,
-      "x": "La historia se lee de un tirón.",
-      "why": "De un tirón = in one go."
-     },
-     {
-      "q": "What does the reviewer think?",
-      "options": [
-       "Good novel, rushed ending",
-       "Slow novel, very good ending",
-       "Bad novel and bad ending"
+       "Using it in every office",
+       "Testing it in the north",
+       "Telling the north office"
       ],
       "answer": 0,
-      "x": "Pese a un final apresurado, la novela convence.",
-      "why": "Pese a = despite."
+      "x": "Se recomienda una implantación gradual, comenzando por un piloto en la sede norte.",
+      "why": "Implantación gradual = phased rollout. Un piloto = a pilot scheme."
      },
      {
-      "q": "How will it start?",
+      "q": "What has been decided about the move?",
       "options": [
-       "Everywhere at once",
-       "With a three-month trial",
-       "With a vote among the staff"
+       "That the service moves",
+       "That the service stays",
+       "Nothing so far"
+      ],
+      "answer": 2,
+      "x": "El presente informe analiza la viabilidad de trasladar el servicio a Cali.",
+      "why": "Analiza la viabilidad de = it looks at whether … is viable."
+     },
+     {
+      "q": "What did the reviewer like most?",
+      "options": [
+       "The people in the story",
+       "How the story moves",
+       "How the story sounds"
       ],
       "answer": 1,
-      "x": "Se recomienda una implantación gradual, comenzando por un piloto de tres meses.",
-      "why": "Un piloto de tres meses = a three-month pilot scheme."
+      "x": "Destaca por su ritmo, no tanto por sus personajes.",
+      "why": "Destaca por = it stands out for. No tanto = not so much."
      },
      {
-      "q": "What does the reviewer like?",
+      "q": "The plot drags, but you felt that you were in the Barranquilla of the seventies. What do you praise?",
       "options": [
-       "How it shows the city",
-       "The many twists of the plot",
-       "How it ends"
+       "Destaca por su ritmo narrativo.",
+       "Se lee de un tirón de principio a fin.",
+       "Reconstruye la época con gran precisión."
       ],
-      "answer": 0,
-      "x": "La autora reconstruye la Barranquilla de los setenta con gran precisión.",
-      "why": "La Barranquilla de los setenta = Barranquilla in the seventies."
+      "answer": 2,
+      "why": "Reconstruye la época = it recreates the period."
      }
     ]
    },
@@ -1244,13 +1239,14 @@
       "answer": 1
      },
      {
-      "q": "The secondary characters are weak. What do you write?",
+      "q": "The main character is superb. Her family and friends hardly come alive. What do you write?",
       "options": [
-       "Los personajes secundarios se quedan flojos.",
-       "Los personajes secundarios destacan por su gran fuerza.",
-       "Los personajes secundarios se leen de un tirón."
+       "Los personajes secundarios superan a la protagonista.",
+       "Los personajes secundarios se quedan algo flojos.",
+       "Los personajes secundarios están muy bien logrados."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Se quedan algo flojos = they are rather weak."
      }
     ]
    }
@@ -1521,26 +1517,26 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Who do you say this to?",
+      "q": "What do you answer?",
       "options": [
-       "A colleague you see each morning",
-       "A friend you haven't seen for years",
-       "A stranger in a shop"
+       "Me casé, y ahora vivo en Cali.",
+       "Lo mismo que ayer, ¿y tú?",
+       "Igualmente, mucho gusto."
       ],
-      "answer": 1,
-      "x": "¿Qué es de tu vida?",
-      "why": "¿Qué es de tu vida? = What have you been up to?"
+      "answer": 0,
+      "x": "¡Qué alegría verte! ¿Qué es de tu vida?",
+      "why": "¿Qué es de tu vida? = What have you been up to? It's not for someone you saw yesterday."
      },
      {
-      "q": "What's the complaint?",
+      "q": "A friend says this. What do you answer?",
       "options": [
-       "He got lost on the way there",
-       "He never gets in touch",
-       "He looks very tired"
+       "No, yo conozco bien este barrio.",
+       "Sí, qué pena, he tenido mucho trabajo.",
+       "Sí, ¿me ayudas a llegar?"
       ],
       "answer": 1,
-      "x": "¡Estás perdidísimo! Nadie sabe nada de ti.",
-      "why": "Nadie sabe nada de ti = nobody hears from you."
+      "x": "¡Estás perdidísimo!",
+      "why": "¡Estás perdidísimo! = I never hear from you any more!"
      },
      {
       "q": "Is Mr Restrepo a medical doctor?",
@@ -1554,26 +1550,26 @@
       "why": "In Colombia doctor is also for lawyers, managers and other senior people."
      },
      {
-      "q": "Have they met before?",
+      "q": "What is true?",
       "options": [
-       "No, this is the first time",
-       "We can't tell from this",
-       "Yes, they have"
+       "He has been very ill",
+       "He comes every week",
+       "He hardly ever comes"
       ],
       "answer": 2,
-      "x": "Señora ministra, es un placer saludarla de nuevo.",
-      "why": "De nuevo = again. The first time it's conocerla."
+      "x": "¡Qué milagro verte por aquí!",
+      "why": "¡Qué milagro verte por aquí! = What a surprise to see you here!"
      },
      {
-      "q": "A friend says this. Which answer fits?",
+      "q": "The nurse comes in and says this. Who is she asking about?",
       "options": [
-       "Bien, ¿y tú?",
-       "Es un placer conocerlo.",
-       "Hace dos años no nos veíamos."
+       "Only don Luis",
+       "Don Luis and herself",
+       "All her patients"
       ],
       "answer": 0,
-      "x": "¿Quiubo, parce? ¿Cómo andas?",
-      "why": "¿Quiubo? = What's up?"
+      "x": "¿Cómo andamos, don Luis?",
+      "why": "¿Cómo andamos? = How are we doing?, also to one person."
      }
     ]
    },
@@ -1601,8 +1597,7 @@
       "en": "Madam Minister, it's a pleasure to meet you.",
       "x": "Señora ministra, es un placer conocerla.",
       "alts": [
-       "Señora ministra, es un placer conocerla.",
-       "Señor ministro, es un placer conocerlo."
+       "Señora ministra, [es un placer|mucho gusto en|encantado de|encantada de] conocerla."
       ]
      },
      {
@@ -1708,22 +1703,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You meet the minister, a woman, for the first time. What do you say?",
+      "q": "You meet the minister for the first time. What do you say?",
       "options": [
-       "Señora ministra, ¿qué es de su vida después de tanto tiempo?",
        "Señora ministra, es un placer conocerla.",
-       "Señora ministra, es un placer conocerlo."
+       "Señora ministra, es un placer saludarla de nuevo.",
+       "Señora ministra, ¡qué milagro verla por aquí!"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Conocerla is for the first time, saludarla de nuevo for someone you have met."
      },
      {
-      "q": "You run into a friend you haven't seen for ten years. What do you say?",
+      "q": "You come into the office in Bogotá, as you do every morning, and greet the colleague at the next desk. What do you say?",
       "options": [
        "¡Cuánto tiempo sin verte!",
-       "Es un placer conocerte.",
-       "Qué milagro que nos vemos todos los días."
+       "¿Qué más? ¿Cómo va todo?",
+       "¿Hace cuánto no nos veíamos?"
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "¿Qué más? = How's it going? (Colombia)"
      }
     ]
    }
@@ -1817,8 +1814,7 @@
      "en": "Madam Minister, it's a pleasure to meet you.",
      "x": "Señora ministra, es un placer conocerla.",
      "alts": [
-      "Señora ministra, es un placer conocerla.",
-      "Señor ministro, es un placer conocerlo."
+      "Señora ministra, [es un placer|mucho gusto en|encantado de|encantada de] conocerla."
      ]
     }
    ],
@@ -2015,59 +2011,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where would you see this line?",
+      "q": "Where does this come from, most likely?",
       "options": [
-       "At the end of a letter",
-       "At a farewell party at the office",
-       "On a birthday card"
-      ],
-      "answer": 0,
-      "x": "Sin otro particular, me despido atentamente.",
-      "why": "Sin otro particular is only for formal writing."
-     },
-     {
-      "q": "When will they talk?",
-      "options": [
-       "Later tonight",
-       "Soon, no fixed day",
-       "Tomorrow at the meeting"
-      ],
-      "answer": 1,
-      "x": "Bueno, Dani, nos estamos hablando.",
-      "why": "Nos estamos hablando = talk soon."
-     },
-     {
-      "q": "When would you say this?",
-      "options": [
-       "At a funeral",
-       "On New Year's Eve",
-       "On someone's birthday"
+       "Your sister's birthday card",
+       "A friend's text on your promotion",
+       "A client's card in December"
       ],
       "answer": 2,
-      "x": "¡Que cumplas muchos más!",
-      "why": "Cumplir años = to have a birthday."
+      "x": "Mis mejores deseos en estos días.",
+      "why": "Mis mejores deseos en estos días is formal, for the holidays."
      },
      {
-      "q": "What isn't she sure about?",
+      "q": "What is true?",
       "options": [
-       "If they'll meet again",
-       "If she enjoyed the time",
-       "If he's really leaving"
+       "They are in the middle of a talk",
+       "They are friends again",
+       "They are saying goodbye"
+      ],
+      "answer": 2,
+      "x": "Bueno, Dani, nos estamos hablando.",
+      "why": "Nos estamos hablando = talk soon (Colombia)."
+     },
+     {
+      "q": "What does he wish?",
+      "options": [
+       "That they're all there to see it",
+       "That they see each other more",
+       "That they see her keep her word"
       ],
       "answer": 0,
-      "x": "No sé si nos volveremos a ver, pero ha sido un placer.",
+      "x": "¡Que cumplas muchos más y que lo veamos!",
+      "why": "Que cumplas muchos más y que lo veamos = may you have many more, and may we be there to see it."
+     },
+     {
+      "q": "Nine hours on the bus next to a very pleasant stranger. You haven't swapped numbers. What do you say?",
+      "options": [
+       "Bueno, nos estamos hablando, que fue un placer.",
+       "No sé si nos volveremos a ver, pero fue un placer.",
+       "Fue un placer, y ya sabes dónde encontrarme."
+      ],
+      "answer": 1,
       "why": "No sé si nos volveremos a ver = I don't know if we'll meet again."
      },
      {
-      "q": "What has happened to her?",
+      "q": "Your friend has been promoted after years of hard work. What do you say?",
       "options": [
-       "She has a birthday",
-       "She was promoted",
-       "She got married and moved"
+       "Te lo buscaste.",
+       "Te lo mereces.",
+       "Te lo advertí."
       ],
       "answer": 1,
-      "x": "¡Felicitaciones por el ascenso! Te lo mereces.",
-      "why": "El ascenso = the promotion. Te lo mereces = you deserve it."
+      "why": "Te lo mereces = you deserve it. Te lo buscaste = you asked for it."
      }
     ]
    },
@@ -2199,22 +2193,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "It's your friend's birthday. What do you say?",
+      "q": "A good colleague is leaving the company. If she ever needs you, she can come to you. What do you say?",
       "options": [
-       "¡Sin otro particular, felicidades!",
-       "¡Que cumplas muchos más!",
-       "¡Que seguimos en contacto muchos años más!"
+       "Ya sabes dónde encontrarme.",
+       "No sé si nos volveremos a ver.",
+       "Que cumplas muchos más."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Ya sabes dónde encontrarme = you know where to find me."
      },
      {
-      "q": "You are ending a formal letter. What do you write?",
+      "q": "How do you end a letter to the mayor?",
       "options": [
-       "Sin otro particular, me despido atentamente.",
-       "¡Choca esos cinco y hasta la próxima, señor director!",
-       "Nos estamos hablando."
+       "Seguimos en contacto, señor alcalde.",
+       "Ha sido un placer compartir estos días.",
+       "Sin otro particular, lo saludo atentamente."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Sin otro particular = with nothing further to add. Compartir estos días is for a farewell speech."
      }
     ]
    }
@@ -2477,59 +2473,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does she want to talk about?",
+      "q": "What does the chair answer?",
       "options": [
-       "The schedule",
-       "The end of the meeting",
-       "The room"
+       "Adelante, tiene tres minutos.",
+       "Con gusto, le doy mi palabra.",
+       "Claro, se la deletreo."
       ],
       "answer": 0,
-      "x": "Si me permite, quisiera añadir algo sobre el calendario.",
-      "why": "Si me permite = if I may. Calendario = schedule."
+      "x": "Pido la palabra.",
+      "why": "Pido la palabra = I'd like to speak. Le doy mi palabra = I give you my word."
      },
      {
-      "q": "How long would they have under this proposal?",
+      "q": "How long do they have now?",
       "options": [
-       "Four more weeks after this month",
-       "Four weeks",
+       "Exactly four weeks",
+       "More than four weeks",
        "Less than four weeks"
       ],
-      "answer": 1,
+      "answer": 2,
       "x": "Propondría ampliar el plazo a cuatro semanas.",
       "why": "Ampliar a cuatro semanas = to extend to four weeks."
      },
      {
-      "q": "Why is the deadline tight?",
+      "q": "What is true?",
       "options": [
-       "Someone is on leave",
-       "They started late",
-       "There is a lot left to revise"
-      ],
-      "answer": 2,
-      "x": "Dado el volumen de revisiones pendientes, el plazo es ajustado.",
-      "why": "Dado el volumen de = given the volume of."
-     },
-     {
-      "q": "What does he think of the deadline?",
-      "options": [
-       "It's too short",
-       "It's fine, thanks to the team",
-       "It's too long"
-      ],
-      "answer": 0,
-      "x": "Aun reconociendo el esfuerzo del equipo, el plazo es demasiado ajustado.",
-      "why": "Aun reconociendo = even recognising. Ajustado = tight."
-     },
-     {
-      "q": "What was the debate about?",
-      "options": [
-       "A walk around the block",
-       "Safety in the area",
-       "The annual budget"
+       "Everybody agrees",
+       "She agrees, others may not",
+       "She'd rather not say"
       ],
       "answer": 1,
-      "x": "El debate giró en torno a la seguridad del barrio.",
-      "why": "Girar en torno a = to revolve around."
+      "x": "¿Alguna objeción?\nNinguna por mi parte.",
+      "why": "Ninguna por mi parte = none from me."
+     },
+     {
+      "q": "How does it go on?",
+      "options": [
+       "hay que felicitarlo en público.",
+       "el resultado es magnífico.",
+       "el plazo es demasiado ajustado."
+      ],
+      "answer": 2,
+      "x": "Aun reconociendo el esfuerzo del equipo, …",
+      "why": "Aun reconociendo = even recognising. An objection comes next."
+     },
+     {
+      "q": "Does the measure help most people?",
+      "options": [
+       "Yes, they agreed on that",
+       "That's what they argued about",
+       "No, they agreed on that"
+      ],
+      "answer": 1,
+      "x": "El debate giró en torno a si la medida beneficiaba a la mayoría.",
+      "why": "Girar en torno a si = to revolve around whether."
      }
     ]
    },
@@ -2657,23 +2653,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You want to speak in a formal meeting. What do you say?",
+      "q": "You're new on the committee. You'd like a longer deadline and you leave the decision to the others. What do you say?",
       "options": [
-       "Si me permiten, quisiera añadir algo.",
-       "Si me permiten, quisiera que añado algo más.",
-       "Permítanme que añado."
+       "Propondría ampliar el plazo.",
+       "Doy por ampliado el plazo.",
+       "Exijo que se amplíe el plazo."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Propondría = I would propose. Doy por ampliado = I take it as extended."
      },
      {
-      "q": "\"Given the situation\": which one?",
+      "q": "Formal meeting. You give your reason for asking for two more weeks: there are hundreds of revisions left. What do you say?",
       "options": [
-       "dado la situación",
-       "dada la situación",
-       "dando la situación"
+       "Pese al volumen de revisiones, propondría ampliar el plazo.",
+       "Dado el volumen de revisiones, propondría ampliar el plazo.",
+       "Aun reconociendo el volumen de revisiones, propondría ampliar el plazo."
       ],
       "answer": 1,
-      "why": "Dado agrees with the noun: la situación, dada."
+      "why": "Dado el volumen de = given the volume of. Pese a = despite."
      }
     ]
    }

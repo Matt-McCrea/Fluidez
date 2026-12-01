@@ -1,0 +1,191 @@
+{
+ "hear": {
+  "from": "p-nueva-dieta",
+  "title": "A change of habits",
+  "kind": "report",
+  "speakersNote": "A short report about one person's plans.",
+  "questions": [
+   {
+    "q": "What has María decided to do?",
+    "options": [
+     "To look after her health",
+     "To look for a new doctor at the clinic",
+     "To change her job soon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What has she already started doing?",
+    "options": [
+     "Running three times a week",
+     "Eating better and giving up sugar",
+     "Sleeping eight hours a night"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How often will she exercise from tomorrow?",
+    "options": [
+     "Every single day",
+     "Twice a week",
+     "Three times a week"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What will she change about her drinks?",
+    "options": [
+     "More water and less coffee",
+     "No coffee at all",
+     "Less water and more tea"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does her doctor think will happen if she carries on?",
+    "options": [
+     "She will need less sleep than before",
+     "She will feel much stronger soon",
+     "She will have to see the doctor often"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is María motivated?",
+    "options": [
+     "She has a race coming up soon",
+     "Her friends are all doing the same",
+     "Small changes bring good results"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-05-k1",
+  "title": "Reasons and advice",
+  "brief": "Give reasons, say what you will do if something happens, and give advice or make suggestions. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Y por qué estás contento?",
+    "en": "And why are you happy?",
+    "hints": [
+     "Estoy contento porque",
+     "Como",
+     "Por eso"
+    ],
+    "model": [
+     {
+      "x": "Estoy contento porque hoy es viernes. Como no trabajo mañana, voy a descansar.",
+      "en": "I'm happy because today is Friday. Since I'm not working tomorrow, I'm going to rest."
+     }
+    ]
+   },
+   {
+    "x": "¿Para qué ahorras?",
+    "en": "What do you save for?",
+    "hints": [
+     "Ahorro para",
+     "aunque",
+     "Quiero"
+    ],
+    "model": [
+     {
+      "x": "Ahorro para viajar a Cartagena, aunque no tengo mucho dinero.",
+      "en": "I save to travel to Cartagena, although I don't have much money."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué vas a hacer el fin de semana?",
+    "en": "What are you going to do at the weekend?",
+    "hints": [
+     "Si hace buen tiempo",
+     "Si no llueve",
+     "voy a"
+    ],
+    "model": [
+     {
+      "x": "Si hace buen tiempo, vamos a la playa.",
+      "en": "If the weather's good, we're going to the beach."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Si no llueve, voy a ir al parque con mi hermana.",
+      "en": "If it doesn't rain, I'm going to go to the park with my sister."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes ganas de salir esta noche?",
+    "en": "Do you feel like going out tonight?",
+    "hints": [
+     "Sí, pero solo si",
+     "No, porque",
+     "Si termino"
+    ],
+    "model": [
+     {
+      "x": "Sí, pero solo si terminamos pronto.",
+      "en": "Yes, but only if we finish early."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Suggest to a friend that you meet at his place at eight.",
+    "hints": [
+     "¿Nos vemos",
+     "a las ocho?"
+    ],
+    "model": [
+     {
+      "x": "¿Nos vemos en tu casa a las ocho?",
+      "en": "Shall we meet at your place at eight?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Offer to help a friend who has a lot of work.",
+    "hints": [
+     "¿Necesitas",
+     "¿Puedo ayudarte"
+    ],
+    "model": [
+     {
+      "x": "Veo que tienes mucho trabajo. ¿Necesitas ayuda?",
+      "en": "I see you have a lot of work. Do you need help?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "¿Puedo ayudarte con algo?",
+      "en": "Can I help you with anything?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Advise a friend to change jobs.",
+    "hints": [
+     "¿Por qué no",
+     "Yo que tú"
+    ],
+    "model": [
+     {
+      "x": "¿Por qué no cambias de trabajo?",
+      "en": "Why don't you change jobs?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Yo que tú, lo pensaría seis meses.",
+      "en": "If I were you, I'd think about it for six months."
+     }
+    ]
+   }
+  ]
+ }
+}

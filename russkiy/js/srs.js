@@ -17,6 +17,16 @@
  *       review, however it was answered; or
  *   (c) learn(id) is called (the word test).
  * A learnt item answered wrong ANYWHERE loses the flag and schedules normally.
+ *
+ * ---- when a right answer counts ----
+ * Only a right answer that has been waited for moves a card up: a second right on the
+ * same day, or one before half the interval has passed, leaves box and due alone. A miss
+ * costs three boxes (the memory is weak, not gone) and the card is due tomorrow; more
+ * misses on the same day cost nothing more. A timeout or "I don't know" (unsure) is due
+ * tomorrow too and is never counted as a lapse.
+ * r1 is the day of the first right answer, r2 is set by a right answer on a later day:
+ * that is what the progress counts call known (firm). Records from before r1 existed
+ * keep the standing they had.
  * ========================================================================== */
 window.SRS = (function () {
   var KEY = 'svobodno.srs';
@@ -37,6 +47,7 @@ window.SRS = (function () {
       consecCorrect: it.consecCorrect || 0, consecMiss: it.consecMiss || 0,
       leech: !!it.leech, passed: !!it.passed || (it.box || 0) > 0, last: it.last
     };
+    ['r1', 'r2', 'lm'].forEach(function (k) { if (it[k] != null) o[k] = it[k]; });
     if (it.learnt) { o.learnt = true; o.learntAt = it.learntAt; }
     return o;
   }
@@ -83,6 +94,25 @@ window.SRS = (function () {
     } catch (e) { /* storage full or blocked: the log is a nicety */ }
   }
 
+  // box and due after an answer (see "when a right answer counts")
+  function place(it, right, sameDay, early, missedToday, td) {
+    if (!right) {
+      if (!missedToday) it.box = Math.max(0, it.box - 3);
+      it.due = td + 1;
+    } else if (sameDay || early) {
+      it.due = Math.max(it.due, td + 1);
+    } else {
+      it.box = Math.min(it.box + 1, INTERVALS.length - 1);
+      it.due = td + Math.max(1, INTERVALS[it.box]);      // a review always moves a card to tomorrow at the earliest
+    }
+  }
+  function firstRights(it, right, td) {
+    if (!right || it.r2) return;
+    if (it.r1 != null) { if (it.r1 !== td) it.r2 = 1; }
+    else if (it.passed) it.r2 = 1;                         // answered right before r1 was kept
+    else it.r1 = td;
+  }
+
   /* grade(id, ok, meta): meta = { typed, fresh, unsure }. */
   function grade(id, ok, m) {
     if (id === META) return;
@@ -101,20 +131,25 @@ window.SRS = (function () {
     // rule (a): typed right at first sight; `fresh` overrides "no record yet" for callers that enrol first
     var firstSight = m.fresh != null ? !!m.fresh : !existed;
     var makeLearnt = right && ((m.typed && firstSight) || (elapsed != null && elapsed >= LEARNT_GAP));
+    var sameDay = it.reps > 0 && it.last === td;
+    var early = it.reps > 0 && it.last != null && (td - it.last) * 2 < it.due - it.last;
+    var missedToday = sameDay && it.lm === td;
     it.reps++;
+    if (!right) it.lm = td;
     if (wasLearnt && !right) { delete it.learnt; delete it.learntAt; }
     if (right) {
       it.consecCorrect++; it.consecMiss = 0;
       if (it.leech && it.consecCorrect >= LEECH_RECOVER) it.leech = false;
     } else if (!unsure) {
-      it.lapses++; it.consecMiss++; it.consecCorrect = 0;
+      if (!missedToday || !it.consecMiss) { it.lapses++; it.consecMiss++; }
+      it.consecCorrect = 0;
       if (it.lapses >= LEECH_LIFETIME || it.consecMiss >= LEECH_STREAK) it.leech = true;
     } else {
       it.consecCorrect = 0;
     }
+    firstRights(it, right, td);
     if (right) it.passed = true;
-    it.box = right ? Math.min(it.box + 1, INTERVALS.length - 1) : 0;
-    it.due = td + Math.max(1, INTERVALS[it.box]);        // a review always moves a card to tomorrow at the earliest
+    place(it, right, sameDay, early, missedToday, td);
     if (it.leech && !right) it.due = Math.max(it.due, td + LEECH_DAYS);
     it.last = td;
     if (makeLearnt || (wasLearnt && right)) {

@@ -1,0 +1,158 @@
+{
+ "hear": {
+  "from": "p-nuevo-sobrino-a2",
+  "title": "A new arrival",
+  "kind": "talk",
+  "speakersNote": "A person talks about something that happened in the family.",
+  "questions": [
+   {
+    "q": "How is the baby related to the speaker?",
+    "options": [
+     "He is the speaker's son",
+     "He is the speaker's nephew",
+     "He is the speaker's cousin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did the speaker visit the baby?",
+    "options": [
+     "One week later, at home",
+     "At the weekend after",
+     "The day he was born"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the baby's mother seem?",
+    "options": [
+     "Worried and nervous",
+     "Tired but very happy",
+     "Sad and quiet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When does the baby cry?",
+    "options": [
+     "When he is left alone",
+     "Every night at bedtime",
+     "When he is hungry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What will the family do next weekend?",
+    "options": [
+     "Visit the hospital again",
+     "Travel to another city",
+     "Meet at the grandparents' house"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the speaker feel about the baby's future?",
+    "options": [
+     "Worried about the cost of it all",
+     "Eager to see him grow",
+     "Unsure about the plans ahead"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-12-k1",
+  "title": "What you want and hope",
+  "brief": "Say what you want other people to do and what you hope will happen. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Quieres que te ayude?",
+    "en": "Do you want me to help you?",
+    "hints": [
+     "Sí, necesito que",
+     "No, gracias",
+     "Quiero que"
+    ],
+    "model": [
+     {
+      "x": "Necesito que me eches una mano.",
+      "en": "I need you to give me a hand."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuál es tu sueño?",
+    "en": "What is your dream?",
+    "hints": [
+     "Espero",
+     "Ojalá",
+     "Quiero que"
+    ],
+    "model": [
+     {
+      "x": "Espero tener mi propio café algún día. Ojalá que mis hijos vengan a trabajar conmigo.",
+      "en": "I hope to have my own café one day. I hope my children come to work with me."
+     }
+    ]
+   },
+   {
+    "x": "¿Quieres que te presente a mis amigos?",
+    "en": "Do you want me to introduce you to my friends?",
+    "hints": [
+     "Sí, quiero que",
+     "Espero que",
+     "No hace falta"
+    ],
+    "model": [
+     {
+      "x": "Sí, quiero que conozcan a mi hermana. Espero que se lleven bien.",
+      "en": "Yes, I want them to meet my sister. I hope they get on well."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend who is ill that you hope he gets better soon.",
+    "hints": [
+     "Espero que",
+     "pronto"
+    ],
+    "model": [
+     {
+      "x": "Espero que te mejores pronto.",
+      "en": "I hope you get better soon."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a child not to speak with his mouth full.",
+    "hints": [
+     "No hables",
+     "con la boca"
+    ],
+    "model": [
+     {
+      "x": "No hables con la boca llena.",
+      "en": "Don't speak with your mouth full."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you hope everything goes well.",
+    "hints": [
+     "Ojalá que",
+     "todo"
+    ],
+    "model": [
+     {
+      "x": "Ojalá que todo salga bien.",
+      "en": "I hope everything goes well."
+     }
+    ]
+   }
+  ]
+ }
+}

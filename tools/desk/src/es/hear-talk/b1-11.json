@@ -1,0 +1,184 @@
+{
+ "hear": {
+  "from": "p-tesis-doctoral-tarde",
+  "title": "A long piece of work",
+  "kind": "report",
+  "speakersNote": "A speaker tells the story of a young researcher called Marcos.",
+  "questions": [
+   {
+    "q": "How long did Marcos plan to take over his thesis?",
+    "options": [
+     "Two years",
+     "Three years",
+     "Five years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What had happened before he defended it?",
+    "options": [
+     "He had changed his subject twice",
+     "He had lost his first draft",
+     "He had moved to another university"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he find it hard to believe a delay was normal?",
+    "options": [
+     "His teacher had warned him it was a bad idea",
+     "His colleagues had finished far earlier",
+     "He saw others graduate before him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the defence go?",
+    "options": [
+     "Better than he had expected",
+     "Exactly as he had planned",
+     "Worse than he feared"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Marcos learn from the experience?",
+    "options": [
+     "That the work should always be done alone",
+     "That a grant should be spent very slowly",
+     "That science rarely keeps to the calendar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he expect for next year?",
+    "options": [
+     "To travel abroad for a year",
+     "To have a post at the university",
+     "To start a second doctorate"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-11-k1",
+  "title": "Causes and amounts",
+  "brief": "You will be asked why things happen and about amounts. Give a reason with como or porque, a result with así que, and compare things.",
+  "prompts": [
+   {
+    "x": "No. ¿Qué te pasó?",
+    "en": "No. What happened to you?",
+    "hints": [
+     "Llegué tarde porque",
+     "Como",
+     "Así que"
+    ],
+    "model": [
+     {
+      "x": "Llegué tarde porque el bus no vino.",
+      "en": "I arrived late because the bus didn't come."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Como no había taxis, tuve que ir a pie. Así que llegué tarde.",
+      "en": "As there were no taxis, I had to walk. So I arrived late."
+     }
+    ]
+   },
+   {
+    "x": "¿Y por qué no me dijiste nada?",
+    "en": "And why didn't you tell me anything?",
+    "hints": [
+     "Como",
+     "Así que",
+     "O sea que"
+    ],
+    "model": [
+     {
+      "x": "Como estaba muy ocupado, no te dije nada. O sea que fue mi culpa.",
+      "en": "As I was very busy, I didn't tell you anything. So it was my fault."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuánto dinero tienes?",
+    "en": "How much money do you have?",
+    "hints": [
+     "No tengo más que",
+     "Tengo menos de",
+     "Por eso"
+    ],
+    "model": [
+     {
+      "x": "No tengo más que diez mil pesos.",
+      "en": "I only have ten thousand pesos."
+     },
+     {
+      "x": "Por eso no puedo comprar nada hoy.",
+      "en": "That's why I can't buy anything today."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes hermanos?",
+    "en": "Do you have brothers or sisters?",
+    "hints": [
+     "Tengo",
+     "igual de",
+     "más que"
+    ],
+    "model": [
+     {
+      "x": "Sí, tengo dos. Mi hermana es igual de alta que yo, pero mi hermano es más alto que nosotros dos.",
+      "en": "Yes, I have two. My sister is just as tall as me, but my brother is taller than both of us."
+     }
+    ]
+   },
+   {
+    "x": "¿Cada cuánto vas al cine?",
+    "en": "How often do you go to the cinema? (to a friend)",
+    "hints": [
+     "Voy más de",
+     "La mayoría",
+     "por ciento"
+    ],
+    "model": [
+     {
+      "x": "Voy más de dos veces al mes. La mayoría de mis amigos va menos que yo.",
+      "en": "I go more than twice a month. Most of my friends go less than I do."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he is coming in the end or not.",
+    "hints": [
+     "Entonces...",
+     "¿...o no?"
+    ],
+    "model": [
+     {
+      "x": "Entonces, ¿al final vienes o no?",
+      "en": "So, are you coming in the end or not?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend to confirm that you are meeting on Saturday.",
+    "hints": [
+     "Entonces...",
+     "¿...no?"
+    ],
+    "model": [
+     {
+      "x": "Entonces quedamos el sábado, ¿no?",
+      "en": "So we're meeting on Saturday, right?"
+     }
+    ]
+   }
+  ]
+ }
+}

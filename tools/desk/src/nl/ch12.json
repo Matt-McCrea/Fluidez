@@ -177,7 +177,10 @@
       },
       {
        "x": "Ik ben jarig op drie mei.",
-       "en": "My birthday is on the third of May."
+       "en": "My birthday is on the third of May.",
+       "alts": [
+        "Ik ben drie mei jarig."
+       ]
       },
       {
        "x": "Mijn zus is jarig op acht augustus.",
@@ -379,7 +382,8 @@
         "Ik ben jarig op de derde mei.",
         "Ik ben op de derde mei jarig.",
         "Mijn verjaardag is op drie mei.",
-        "Mijn verjaardag is op de derde mei."
+        "Mijn verjaardag is op de derde mei.",
+        "Ik ben drie mei jarig."
        ],
        "why": "Op drie mei = on the third of May."
       },
@@ -448,7 +452,10 @@
        "q": "Ik ben jarig op de ___ mei.",
        "x": "derde",
        "en": "My birthday is on the third of May.",
-       "why": "Third is derde."
+       "why": "Third is derde.",
+       "alts": [
+        "Ik ben drie mei jarig."
+       ]
       },
       {
        "q": "Ik nodig je ___.",
@@ -498,33 +505,79 @@
      "items": [
       {
        "en": "When is your birthday?",
-       "x": "Wanneer ben je jarig?"
+       "x": "Wanneer ben je jarig?",
+       "chips": [
+        "wanneer",
+        "ben",
+        "je",
+        "jarig"
+       ]
       },
       {
        "en": "My birthday is on the third of May.",
        "x": "Ik ben jarig op drie mei.",
        "alts": [
-        "Ik ben op drie mei jarig."
+        "Ik ben op drie mei jarig.",
+        "Ik ben drie mei jarig."
+       ],
+       "chips": [
+        "ik",
+        "ben",
+        "jarig",
+        "op",
+        "drie",
+        "mei"
        ]
       },
       {
        "en": "I invite you to my party.",
-       "x": "Ik nodig je uit voor mijn feest."
+       "x": "Ik nodig je uit voor mijn feest.",
+       "chips": [
+        "ik",
+        "nodig",
+        "je",
+        "uit",
+        "voor",
+        "mijn",
+        "feest"
+       ]
       },
       {
        "en": "Unfortunately I cannot come on Saturday.",
        "x": "Helaas kan ik zaterdag niet komen.",
        "alts": [
         "Zaterdag kan ik helaas niet komen."
+       ],
+       "chips": [
+        "helaas",
+        "kan",
+        "ik",
+        "zaterdag",
+        "niet",
+        "komen"
        ]
       },
       {
        "en": "Congratulations on your sister!",
-       "x": "Gefeliciteerd met je zus!"
+       "x": "Gefeliciteerd met je zus!",
+       "chips": [
+        "gefeliciteerd",
+        "met",
+        "je",
+        "zus"
+       ]
       },
       {
        "en": "The party begins at eight o'clock.",
-       "x": "Het feest begint om acht uur."
+       "x": "Het feest begint om acht uur.",
+       "chips": [
+        "het",
+        "feest",
+        "begint",
+        "om",
+        "acht",
+        "uur"
+       ]
       }
      ]
     }
@@ -736,7 +789,11 @@
       },
       {
        "x": "Ze wilde blijven, maar ze moest gaan.",
-       "en": "She wanted to stay, but she had to go."
+       "en": "She wanted to stay, but she had to go.",
+       "alts": [
+        "Ze wou blijven, maar ze moest gaan.",
+        "Zij wou blijven, maar zij moest gaan."
+       ]
       },
       {
        "x": "Eindelijk wist ik het.",
@@ -902,7 +959,8 @@
        "x": "Hij wilde blijven, maar hij moest gaan.",
        "alts": [
         "Hij wilde blijven maar hij moest gaan.",
-        "Hij wilde blijven, maar moest gaan."
+        "Hij wilde blijven, maar moest gaan.",
+        "Hij wou blijven, maar hij moest gaan."
        ],
        "why": "Willen, wilde; moeten, moest."
       },
@@ -980,27 +1038,77 @@
      "items": [
       {
        "en": "When I was small, I had a cat.",
-       "x": "Toen ik klein was, had ik een kat."
+       "x": "Toen ik klein was, had ik een kat.",
+       "chips": [
+        "toen",
+        "ik",
+        "klein",
+        "was,",
+        "had",
+        "ik",
+        "een",
+        "kat"
+       ]
       },
       {
        "en": "Then Lida came in.",
-       "x": "Toen kwam Lida binnen."
+       "x": "Toen kwam Lida binnen.",
+       "chips": [
+        "toen",
+        "kwam",
+        "Lida",
+        "binnen"
+       ]
       },
       {
        "en": "She wanted to stay but she had to go.",
-       "x": "Ze wilde blijven, maar ze moest gaan."
+       "x": "Ze wilde blijven, maar ze moest gaan.",
+       "alts": [
+        "Ze wou blijven, maar ze moest gaan.",
+        "Zij wou blijven, maar zij moest gaan."
+       ],
+       "chips": [
+        "ze",
+        "wilde",
+        "blijven,",
+        "maar",
+        "ze",
+        "moest",
+        "gaan"
+       ]
       },
       {
        "en": "Suddenly I saw the sea.",
-       "x": "Plotseling zag ik de zee."
+       "x": "Plotseling zag ik de zee.",
+       "chips": [
+        "plotseling",
+        "zag",
+        "ik",
+        "de",
+        "zee"
+       ]
       },
       {
        "en": "I thought that you were ill.",
-       "x": "Ik dacht dat je ziek was."
+       "x": "Ik dacht dat je ziek was.",
+       "chips": [
+        "ik",
+        "dacht",
+        "dat",
+        "je",
+        "ziek",
+        "was"
+       ]
       },
       {
        "en": "At last she knew it.",
-       "x": "Eindelijk wist ze het."
+       "x": "Eindelijk wist ze het.",
+       "chips": [
+        "eindelijk",
+        "wist",
+        "ze",
+        "het"
+       ]
       }
      ]
     }
@@ -1437,27 +1545,89 @@
      "items": [
       {
        "en": "The sister who lives on Terschelling is called Lida.",
-       "x": "De zus die op Terschelling woont, heet Lida."
+       "x": "De zus die op Terschelling woont, heet Lida.",
+       "chips": [
+        "de",
+        "zus",
+        "die",
+        "op",
+        "Terschelling",
+        "woont,",
+        "heet",
+        "Lida"
+       ]
       },
       {
        "en": "The cupboard that Kees made is blue.",
-       "x": "Het kastje dat Kees gemaakt heeft, is blauw."
+       "x": "Het kastje dat Kees gemaakt heeft, is blauw.",
+       "chips": [
+        "het",
+        "kastje",
+        "dat",
+        "Kees",
+        "gemaakt",
+        "heeft,",
+        "is",
+        "blauw"
+       ]
       },
       {
        "en": "I see everything that you see.",
-       "x": "Ik zie alles wat jij ziet."
+       "x": "Ik zie alles wat jij ziet.",
+       "chips": [
+        "ik",
+        "zie",
+        "alles",
+        "wat",
+        "jij",
+        "ziet"
+       ]
       },
       {
        "en": "The house where they live is old.",
-       "x": "Het huis waar zij wonen, is oud."
+       "x": "Het huis waar zij wonen, is oud.",
+       "chips": [
+        "het",
+        "huis",
+        "waar",
+        "zij",
+        "wonen,",
+        "is",
+        "oud"
+       ]
       },
       {
        "en": "Because Clare sees the list, she calls Samir.",
-       "x": "Omdat Clare de lijst ziet, belt ze Samir op."
+       "x": "Omdat Clare de lijst ziet, belt ze Samir op.",
+       "alts": [
+        "Omdat Clare de lijst ziet, belt zij Samir op.",
+        "Omdat Clare de lijst ziet, belt ze Samir.",
+        "Omdat Clare de lijst ziet, belt zij Samir."
+       ],
+       "chips": [
+        "omdat",
+        "Clare",
+        "de",
+        "lijst",
+        "ziet,",
+        "belt",
+        "ze",
+        "Samir",
+        "op"
+       ]
       },
       {
        "en": "I know the man who lives there.",
-       "x": "Ik ken de man die er woont."
+       "x": "Ik ken de man die er woont.",
+       "chips": [
+        "ik",
+        "ken",
+        "de",
+        "man",
+        "die",
+        "er",
+        "woont"
+       ]
       }
      ]
     }
@@ -1469,6 +1639,7 @@
    "id": "a1-12-story",
    "title": "The third of May",
    "band": "A1",
+   "recap": "Willemien goes to the island with Clare and Samir. Lida opens the door, and Willemien's key opens the green cupboard. In the drawer is half of an old list with two names.",
    "paras": [
     [
      {
@@ -1555,6 +1726,15 @@
      {
       "x": "Het derde was rood.",
       "en": "The third was red."
+     },
+     {
+      "x": "Dat was voor onze poppen. Het staat bij mij in de keuken.",
+      "en": "That one was for our dolls. It is in my kitchen.",
+      "s": "Lida"
+     },
+     {
+      "x": "Nu weet Clare alles. Willemien snijdt de taart, en Mosterd krijgt ook een stukje.",
+      "en": "Now Clare knows everything. Willemien cuts the cake, and Mosterd gets a little piece too."
      }
     ]
    ],
@@ -1562,6 +1742,10 @@
     {
      "x": "smal",
      "en": "narrow"
+    },
+    {
+     "x": "de pop",
+     "en": "the doll"
     },
     {
      "x": "de slinger",
@@ -1651,115 +1835,6 @@
   }
  ],
  "texts": [
-  {
-   "id": "a1-12-t1",
-   "title": "Invitation and two answers",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Beste Joost en Hanneke,",
-      "en": "Dear Joost and Hanneke,"
-     },
-     {
-      "x": "Willemien is op drie mei jarig, en we vieren dat in de Appelstraat.",
-      "en": "It is Willemien's birthday on the third of May, and we are celebrating it in the Appelstraat."
-     },
-     {
-      "x": "Het feest begint om drie uur.",
-      "en": "The party begins at three o'clock."
-     },
-     {
-      "x": "Er is taart, koffie en thee.",
-      "en": "There is cake, coffee and tea."
-     },
-     {
-      "x": "Zeg even of jullie komen.",
-      "en": "Tell us whether you are coming."
-     },
-     {
-      "x": "Groetjes, Clare en Samir",
-      "en": "Best wishes, Clare and Samir"
-     }
-    ],
-    [
-     {
-      "x": "Beste Clare en Samir,",
-      "en": "Dear Clare and Samir,"
-     },
-     {
-      "x": "Bedankt voor de uitnodiging! Ik kom graag.",
-      "en": "Thank you for the invitation! I would love to come."
-     },
-     {
-      "x": "Fenna komt ook, want ze heeft al een cadeau gemaakt: een tekening van een zwaan.",
-      "en": "Fenna is coming too, because she has already made a present: a drawing of a swan."
-     },
-     {
-      "x": "Groetjes, Joost",
-      "en": "Best wishes, Joost"
-     }
-    ],
-    [
-     {
-      "x": "Beste Clare en Samir,",
-      "en": "Dear Clare and Samir,"
-     },
-     {
-      "x": "Helaas kan ik niet komen, want ik ben dan in Zwolle voor het werk.",
-      "en": "Unfortunately I cannot come, because I will be in Zwolle for work."
-     },
-     {
-      "x": "Ik hoop dat jullie een mooi feest hebben.",
-      "en": "I hope that you have a lovely party."
-     },
-     {
-      "x": "Hartelijke groet, Hanneke",
-      "en": "Kind regards, Hanneke"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "bedankt",
-     "en": "thank you"
-    },
-    {
-     "x": "hartelijke groet",
-     "en": "kind regards"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where is the party?",
-     "accept": [
-      "in the appelstraat",
-      "at the house in the appelstraat",
-      "at willemien's house"
-     ]
-    },
-    {
-     "q": "Who comes, and who does not?",
-     "options": [
-      "Joost comes, Hanneke does not.",
-      "Hanneke comes, Joost does not.",
-      "Both come.",
-      "Neither comes."
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Why does Hanneke not come?",
-     "options": [
-      "She is ill.",
-      "She has to work in Zwolle.",
-      "She does not like parties.",
-      "She was not invited."
-     ],
-     "answer": 1
-    }
-   ]
-  },
   {
    "id": "a1-12-t2",
    "title": "The children's list",
@@ -1873,6 +1948,154 @@
    ]
   }
  ],
+ "hear": [
+  {
+   "id": "a1-12-h1",
+   "title": "Party messages",
+   "band": "A1",
+   "kind": "messages",
+   "speakersNote": "Three short messages: an invitation and two replies from people at a workshop.",
+   "paras": [
+    [
+     {
+      "x": "Beste Joost en Hanneke,",
+      "en": "Dear Joost and Hanneke,"
+     },
+     {
+      "x": "Willemien is op drie mei jarig, en we vieren dat in de Appelstraat.",
+      "en": "It is Willemien's birthday on the third of May, and we are celebrating it in the Appelstraat."
+     },
+     {
+      "x": "Het feest begint om drie uur.",
+      "en": "The party begins at three o'clock."
+     },
+     {
+      "x": "Er is taart, koffie en thee.",
+      "en": "There is cake, coffee and tea."
+     },
+     {
+      "x": "Zeg even of jullie komen.",
+      "en": "Tell us whether you are coming."
+     },
+     {
+      "x": "Groetjes, Clare en Samir",
+      "en": "Best wishes, Clare and Samir"
+     }
+    ],
+    [
+     {
+      "x": "Beste Clare en Samir,",
+      "en": "Dear Clare and Samir,"
+     },
+     {
+      "x": "Bedankt voor de uitnodiging! Ik kom graag.",
+      "en": "Thank you for the invitation! I would love to come."
+     },
+     {
+      "x": "Fenna komt ook, want ze heeft al een cadeau gemaakt: een tekening van een zwaan.",
+      "en": "Fenna is coming too, because she has already made a present: a drawing of a swan."
+     },
+     {
+      "x": "Groetjes, Joost",
+      "en": "Best wishes, Joost"
+     }
+    ],
+    [
+     {
+      "x": "Beste Clare en Samir,",
+      "en": "Dear Clare and Samir,"
+     },
+     {
+      "x": "Helaas kan ik niet komen, want ik ben dan in Zwolle voor het werk.",
+      "en": "Unfortunately I cannot come, because I will be in Zwolle for work."
+     },
+     {
+      "x": "Ik hoop dat jullie een mooi feest hebben.",
+      "en": "I hope that you have a lovely party."
+     },
+     {
+      "x": "Hartelijke groet, Hanneke",
+      "en": "Kind regards, Hanneke"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "bedankt",
+     "en": "thank you"
+    },
+    {
+     "x": "hartelijke groet",
+     "en": "kind regards"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Whose birthday is it?",
+     "options": [
+      "Clare's",
+      "Willemien's",
+      "Hanneke's"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "On which date is the party?",
+     "options": [
+      "The third of May",
+      "The thirtieth of May",
+      "The eighth of May"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "At what time does the party start?",
+     "options": [
+      "Four",
+      "Two",
+      "Three"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many people from the workshop will come?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who cannot come?",
+     "options": [
+      "Joost",
+      "Hanneke",
+      "Fenna"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why can she not come?",
+     "options": [
+      "She is ill in bed",
+      "She is on holiday",
+      "She has work in Zwolle"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is probably giving the party?",
+     "options": [
+      "Clare and Samir",
+      "Joost and Fenna",
+      "Hanneke and Joost"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
  "dictation": [
   {
    "id": "a1-12-d1",
@@ -1884,7 +2107,10 @@
     },
     {
      "x": "Ik ben jarig op drie mei.",
-     "en": "My birthday is on the third of May."
+     "en": "My birthday is on the third of May.",
+     "alts": [
+      "Ik ben drie mei jarig."
+     ]
     },
     {
      "x": "Gefeliciteerd met je zus!",
@@ -1900,11 +2126,20 @@
     },
     {
      "x": "Toen kwam Lida plotseling binnen.",
-     "en": "Then Lida suddenly came in."
+     "en": "Then Lida suddenly came in.",
+     "alts": [
+      "Toen kwam Lida ineens binnen.",
+      "Toen kwam Lida opeens binnen.",
+      "Toen kwam plotseling Lida binnen."
+     ]
     },
     {
      "x": "Ze wilde blijven, maar ze moest gaan.",
-     "en": "She wanted to stay, but she had to go."
+     "en": "She wanted to stay, but she had to go.",
+     "alts": [
+      "Ze wou blijven, maar ze moest gaan.",
+      "Zij wou blijven, maar zij moest gaan."
+     ]
     },
     {
      "x": "De zus die op Terschelling woont, heet Lida.",
@@ -1962,7 +2197,11 @@
      "alts": [
       "Hun vader is gestorven en zij hebben ruzie gehad over het huis.",
       "Hun vader is gestorven en ze hebben ruzie over het huis gehad.",
-      "Hun vader is gestorven en zij hebben ruzie over het huis gehad."
+      "Hun vader is gestorven en zij hebben ruzie over het huis gehad.",
+      "Hun vader is overleden en ze hebben ruzie gehad over het huis.",
+      "Hun vader is overleden en zij hebben ruzie gehad over het huis.",
+      "Hun vader is overleden en ze hebben ruzie over het huis gehad.",
+      "Hun vader is overleden en zij hebben ruzie over het huis gehad."
      ]
     },
     {
@@ -2076,6 +2315,105 @@
       "Ik ben jarig op twaalf juni. Ik nodig u graag uit.",
       "Ik ben jarig op drie december. Komt u ook?",
       "Ik ben jarig in juli. Ik nodig u graag uit."
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-12-k1",
+   "title": "A party and a birthday",
+   "brief": "Talk about birthdays and invitations. Congratulate, invite or say you cannot come. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Wanneer ben je jarig?",
+     "en": "When is your birthday?",
+     "hints": [
+      "Ik ben jarig ...",
+      "Ik ben jarig op ..."
+     ],
+     "model": [
+      {
+       "x": "Ik ben jarig op drie mei.",
+       "en": "My birthday is on the third of May."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik ben jarig in juli.",
+       "en": "My birthday is in July."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Congratulate a friend on his birthday.",
+     "hints": [
+      "Gefeliciteerd ...",
+      "Gefeliciteerd met ..."
+     ],
+     "model": [
+      {
+       "x": "Gefeliciteerd met je verjaardag!",
+       "en": "Happy birthday!"
+      }
+     ]
+    },
+    {
+     "x": "Dank je. Waar kom jij vandaan?",
+     "en": "Thanks. Where are you from?",
+     "hints": [
+      "Ik kom uit ...",
+      "Uit ..."
+     ],
+     "model": [
+      {
+       "x": "Ik kom uit Ierland.",
+       "en": "I come from Ireland."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Invite a friend to your party.",
+     "hints": [
+      "Ik nodig ...",
+      "... voor mijn feest"
+     ],
+     "model": [
+      {
+       "x": "Ik nodig je uit voor mijn feest.",
+       "en": "I invite you to my party."
+      }
+     ]
+    },
+    {
+     "x": "Goedemiddag. Bent u de gast die uit Ierland komt?",
+     "en": "Good afternoon. Are you the guest who comes from Ireland?",
+     "hints": [
+      "Ja, dat ...",
+      "Ja, ik ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, dat ben ik.",
+       "en": "Yes, that is me."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you unfortunately cannot come.",
+     "hints": [
+      "Helaas ...",
+      "Helaas kan ik ..."
+     ],
+     "model": [
+      {
+       "x": "Helaas kan ik niet komen.",
+       "en": "Unfortunately I cannot come."
+      }
      ]
     }
    ]
@@ -2292,7 +2630,8 @@
     "Ik ben jarig op de derde mei.",
     "Ik ben op de derde mei jarig.",
     "Mijn verjaardag is op drie mei.",
-    "Mijn verjaardag is op de derde mei."
+    "Mijn verjaardag is op de derde mei.",
+    "Ik ben drie mei jarig."
    ],
    "why": "Op drie mei = on the third of May.",
    "kind": "type",
@@ -2314,7 +2653,9 @@
    "x": "Ze wilde blijven, maar ze moest gaan.",
    "alts": [
     "Zij wilde blijven, maar zij moest gaan.",
-    "Ze wilde blijven maar ze moest gaan."
+    "Ze wilde blijven maar ze moest gaan.",
+    "Ze wou blijven, maar ze moest gaan.",
+    "Zij wou blijven, maar zij moest gaan."
    ],
    "why": "Wilde and moest.",
    "lesson": "a1-12-l2"
@@ -2359,19 +2700,57 @@
    ],
    "why": "Het kastje, so dat.",
    "kind": "order",
-   "lesson": "a1-12-l3"
+   "lesson": "a1-12-l3",
+   "chips": [
+    "het",
+    "kastje",
+    "dat",
+    "Kees",
+    "gemaakt",
+    "heeft,",
+    "is",
+    "blauw"
+   ]
   },
   {
    "kind": "order",
    "en": "Then Lida suddenly came in.",
    "x": "Toen kwam Lida plotseling binnen.",
-   "lesson": "a1-12-l2"
+   "lesson": "a1-12-l2",
+   "alts": [
+    "Toen kwam Lida ineens binnen.",
+    "Toen kwam Lida opeens binnen.",
+    "Toen kwam plotseling Lida binnen."
+   ],
+   "chips": [
+    "toen",
+    "kwam",
+    "Lida",
+    "plotseling",
+    "binnen"
+   ]
   },
   {
    "kind": "order",
    "en": "Because Clare sees the list, she calls Samir.",
    "x": "Omdat Clare de lijst ziet, belt ze Samir op.",
-   "lesson": "a1-12-l3"
+   "lesson": "a1-12-l3",
+   "alts": [
+    "Omdat Clare de lijst ziet, belt zij Samir op.",
+    "Omdat Clare de lijst ziet, belt ze Samir.",
+    "Omdat Clare de lijst ziet, belt zij Samir."
+   ],
+   "chips": [
+    "omdat",
+    "Clare",
+    "de",
+    "lijst",
+    "ziet,",
+    "belt",
+    "ze",
+    "Samir",
+    "op"
+   ]
   }
  ]
 }

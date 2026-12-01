@@ -172,7 +172,7 @@
       ],
       [
        "Щ щ",
-       "shch, a long soft sh",
+       "a long soft sh (shch is only the spelling: no ch is heard)",
        "борщ (borshch)"
       ]
      ]
@@ -1572,7 +1572,7 @@
       "x": "Здра́вствуйте, Ни́на Па́вловна! Э́то ваш ключ?",
       "en": "Hello, Nina Pavlovna! Is this your key?",
       "s": "Э́мма",
-      "tr": "Zdrástvuytye, Nína Pávlavna! Éta vash klyuch?"
+      "tr": "Zdrástvuyti, Nína Pávlavna! Éta vash klyuch?"
      }
     ],
     [
@@ -1611,7 +1611,7 @@
       "x": "Здра́вствуйте! Вы Лев?",
       "en": "Hello! Are you Lev?",
       "s": "Э́мма",
-      "tr": "Zdrástvuytye! Vy Lef?"
+      "tr": "Zdrástvuyti! Vy Lef?"
      }
     ],
     [
@@ -1765,128 +1765,10 @@
      "answer": 0
     }
    ],
-   "recap": "Emma asks everyone in the house whose key it is. Vera, Tima and Nina Pavlovna all say it is not theirs. Tima thinks of Lev, who runs the cafe downstairs and whose name begins with Л. Lev looks for a long time. The key and the note are not his, but he knows the teapot."
+   "recap": "Emma has moved into an old wooden house in Tomsk. Her neighbours are Vera, her son Tima and their cat Keks, and Nina Pavlovna, who looks after the house. When Emma goes to make tea, a key falls out of the blue teapot in her kitchen. It has the number 7, and with it is a note: Everything is in the garden. L."
   }
  ],
  "texts": [
-  {
-   "id": "a1-02-t1",
-   "title": "Tima's page about his family",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Меня́ зову́т Ти́ма. Э́то моя́ страни́ца.",
-      "en": "My name is Tima. This is my page.",
-      "s": "Ти́ма",
-      "tr": "Minyá zavút Tíma. Éta mayá stranítsa."
-     }
-    ],
-    [
-     {
-      "x": "Э́то моя́ ма́ма. Её зову́т Ве́ра. Она́ врач.",
-      "en": "This is my mum. Her name is Vera. She is a doctor.",
-      "s": "Ти́ма",
-      "tr": "Éta mayá máma. Yiyó zavút Véra. Aná vrach."
-     }
-    ],
-    [
-     {
-      "x": "Э́то наш дом. А э́то на́ша ку́хня и моя́ ко́мната.",
-      "en": "This is our house. And this is our kitchen and my room.",
-      "s": "Ти́ма",
-      "tr": "Éta nash dom. A éta násha kúkhnya i mayá kómnata."
-     }
-    ],
-    [
-     {
-      "x": "Вот на́ша сосе́дка. Её зову́т Ни́на Па́вловна. Она́ учи́тель, но не мой!",
-      "en": "Here is our neighbour. Her name is Nina Pavlovna. She is a teacher, but not mine!",
-      "s": "Ти́ма",
-      "tr": "Vot násha sasétka. Yiyó zavút Nína Pávlavna. Aná uchítilʹ, no ni moy!"
-     }
-    ],
-    [
-     {
-      "x": "Э́то мой друг. Его́ зову́т Кекс. Он кот.",
-      "en": "This is my friend. His name is Keks. He is a cat.",
-      "s": "Ти́ма",
-      "tr": "Éta moy druk. Yivó zavút Keks. On kot."
-     }
-    ],
-    [
-     {
-      "x": "А э́то Э́мма. Она́ то́же на́ша сосе́дка. Она́ бота́ник.",
-      "en": "And this is Emma. She is our neighbour too. She is a botanist.",
-      "s": "Ти́ма",
-      "tr": "A éta Émma. Aná tózhy násha sasétka. Aná batánik."
-     }
-    ],
-    [
-     {
-      "x": "А э́то я. Вот моя́ ша́пка, а вот моя́ коро́бка. Там мои́ ключи́!",
-      "en": "And this is me. Here is my woolly hat, and here is my box. My keys are in it!",
-      "s": "Ти́ма",
-      "tr": "A éta ya. Vot mayá shápka, a vot mayá karópka. Tam maí klyuchí!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "страни́ца",
-     "en": "page",
-     "tr": "stranítsa"
-    },
-    {
-     "x": "но",
-     "en": "but",
-     "tr": "no"
-    },
-    {
-     "x": "то́же",
-     "en": "too",
-     "tr": "tózhy"
-    },
-    {
-     "x": "коро́бка",
-     "en": "box",
-     "tr": "karópka"
-    },
-    {
-     "x": "ключи́",
-     "en": "keys",
-     "tr": "klyuchí"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What does Tima say about Nina Pavlovna?",
-     "options": [
-      "She is a teacher, but not his",
-      "She is his teacher",
-      "She is a doctor, like his mum"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who is Tima's friend, according to his page?",
-     "options": [
-      "Emma",
-      "Keks the cat",
-      "Nina Pavlovna"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is in Tima's box?",
-     "accept": [
-      "Keys",
-      "His keys",
-      "Tima's keys"
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-02-t2",
    "title": "Who is it?",
@@ -2003,6 +1885,147 @@
       "Anton",
       "Lev",
       "Tima"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-02-h1",
+   "title": "Tima shows his page",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A boy shows the people and things on his page about his home.",
+   "paras": [
+    [
+     {
+      "x": "Меня́ зову́т Ти́ма. Э́то моя́ страни́ца.",
+      "en": "My name is Tima. This is my page.",
+      "s": "Ти́ма",
+      "tr": "Minyá zavút Tíma. Éta mayá stranítsa."
+     }
+    ],
+    [
+     {
+      "x": "Э́то моя́ ма́ма. Её зову́т Ве́ра. Она́ врач.",
+      "en": "This is my mum. Her name is Vera. She is a doctor.",
+      "s": "Ти́ма",
+      "tr": "Éta mayá máma. Yiyó zavút Véra. Aná vrach."
+     }
+    ],
+    [
+     {
+      "x": "Э́то наш дом. А э́то на́ша ку́хня и моя́ ко́мната.",
+      "en": "This is our house. And this is our kitchen and my room.",
+      "s": "Ти́ма",
+      "tr": "Éta nash dom. A éta násha kúkhnya i mayá kómnata."
+     }
+    ],
+    [
+     {
+      "x": "Вот на́ша сосе́дка. Её зову́т Ни́на Па́вловна. Она́ учи́тель, но не мой!",
+      "en": "Here is our neighbour. Her name is Nina Pavlovna. She is a teacher, but not mine!",
+      "s": "Ти́ма",
+      "tr": "Vot násha sasétka. Yiyó zavút Nína Pávlavna. Aná uchítilʹ, no ni moy!"
+     }
+    ],
+    [
+     {
+      "x": "Э́то мой друг. Его́ зову́т Кекс. Он кот.",
+      "en": "This is my friend. His name is Keks. He is a cat.",
+      "s": "Ти́ма",
+      "tr": "Éta moy druk. Yivó zavút Keks. On kot."
+     }
+    ],
+    [
+     {
+      "x": "А э́то Э́мма. Она́ то́же на́ша сосе́дка. Она́ бота́ник.",
+      "en": "And this is Emma. She is our neighbour too. She is a botanist.",
+      "s": "Ти́ма",
+      "tr": "A éta Émma. Aná tózhy násha sasétka. Aná batánik."
+     }
+    ],
+    [
+     {
+      "x": "А э́то я. Вот моя́ ша́пка, а вот моя́ коро́бка. Там мои́ ключи́!",
+      "en": "And this is me. Here is my woolly hat, and here is my box. My keys are in it!",
+      "s": "Ти́ма",
+      "tr": "A éta ya. Vot mayá shápka, a vot mayá karópka. Tam maí klyuchí!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "страни́ца",
+     "en": "page",
+     "tr": "stranítsa"
+    },
+    {
+     "x": "но",
+     "en": "but",
+     "tr": "no"
+    },
+    {
+     "x": "то́же",
+     "en": "too",
+     "tr": "tózhy"
+    },
+    {
+     "x": "коро́бка",
+     "en": "box",
+     "tr": "karópka"
+    },
+    {
+     "x": "ключи́",
+     "en": "keys",
+     "tr": "klyuchí"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is Tima's mum's job?",
+     "options": [
+      "Teacher",
+      "Doctor",
+      "Botanist"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Tima say \"but not mine\" about Nina Pavlovna?",
+     "options": [
+      "She is not his teacher",
+      "She is not a good teacher",
+      "She does not live nearby"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What kind of friend is Keks?",
+     "options": [
+      "A boy from school",
+      "A dog",
+      "A cat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Emma do?",
+     "options": [
+      "She is a botanist",
+      "She is a doctor",
+      "She is a teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which two people live near Tima?",
+     "options": [
+      "Vera and Keks",
+      "Nina and Emma",
+      "Tima and Keks"
      ],
      "answer": 1
     }
@@ -2168,7 +2191,7 @@
      "x": "Здра́вствуйте, Ни́на Па́вловна! Э́то ваш ключ?",
      "en": "Hello, Nina Pavlovna! Is this your key?",
      "s": "Э́мма",
-     "tr": "Zdrástvuytye, Nína Pávlavna! Éta vash klyuch?"
+     "tr": "Zdrástvuyti, Nína Pávlavna! Éta vash klyuch?"
     },
     {
      "x": "Нет, не мой. И бу́ква не моя́. Моя́ бу́ква Н!",
@@ -2180,7 +2203,7 @@
      "x": "Здра́вствуйте! Вы Лев?",
      "en": "Hello! Are you Lev?",
      "s": "Э́мма",
-     "tr": "Zdrástvuytye! Vy Lef?"
+     "tr": "Zdrástvuyti! Vy Lef?"
     },
     {
      "x": "Да, э́то я. А вы на́ша сосе́дка? О́чень прия́тно!",
@@ -2212,7 +2235,7 @@
       "Здра́вствуйте, я Э́мма.",
       "До́брый день! Меня́ зову́т Э́мма."
      ],
-     "tr": "Zdrástvuytye! Ya Lef. Kak vas zavút?"
+     "tr": "Zdrástvuyti! Ya Lef. Kak vas zavút?"
     },
     {
      "npc": "О́чень прия́тно, Э́мма. Вы студе́нтка?",
@@ -2257,6 +2280,114 @@
       "До свида́ния! Спаси́бо."
      ],
      "tr": "Net. Éta ni moy klyuch."
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-02-k1",
+   "title": "Who you are",
+   "brief": "Say your name, whether you are Russian or Irish, and ask whose things are. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Здра́вствуйте! Я Лев. Как вас зову́т?",
+     "en": "Hello! I am Lev. What is your name?",
+     "tr": "Zdrástvuyti! Ya Lef. Kak vas zavút?",
+     "hints": [
+      "Здра́вствуйте!",
+      "Меня́ зову́т ...",
+      "Я ..."
+     ],
+     "model": [
+      {
+       "x": "Здра́вствуйте, меня́ зову́т Э́мма.",
+       "en": "Hello, my name is Emma.",
+       "tr": "Zdrástvuyti, minyá zavút Émma."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Здра́вствуйте, я Э́мма.",
+       "en": "Hello, I am Emma."
+      }
+     ]
+    },
+    {
+     "x": "Вы ру́сская?",
+     "en": "Are you Russian?",
+     "tr": "Vy rússkaya?",
+     "hints": [
+      "Да, я ...",
+      "Нет, я не ...",
+      "Я ..."
+     ],
+     "model": [
+      {
+       "x": "Я не ру́сская, я ирла́ндка.",
+       "en": "I am not Russian, I am Irish.",
+       "tr": "Ya ni rússkaya, ya irlántka."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Да, я ру́сская.",
+       "en": "Yes, I am Russian.",
+       "tr": "Da, ya rúskaya."
+      }
+     ]
+    },
+    {
+     "x": "Вы студе́нтка?",
+     "en": "Are you a student?",
+     "tr": "Vy studéntka?",
+     "hints": [
+      "Да, я ...",
+      "Нет, я не ...",
+      "Я ..."
+     ],
+     "model": [
+      {
+       "x": "Нет, я не студе́нтка. Я бота́ник.",
+       "en": "No, I am not a student. I am a botanist."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Нет, я бота́ник.",
+       "en": "No, I am a botanist."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend whose key this is.",
+     "hints": [
+      "Чей ...?",
+      "Э́то ..."
+     ],
+     "model": [
+      {
+       "x": "Чей э́то ключ?",
+       "en": "Whose key is this?",
+       "tr": "Chey éta klyuch?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend whose room this is.",
+     "hints": [
+      "Чья ...?",
+      "Э́то ..."
+     ],
+     "model": [
+      {
+       "x": "Чья э́то ко́мната?",
+       "en": "Whose room is this?",
+       "tr": "Chya éta kómnata?"
+      }
+     ]
     }
    ]
   }

@@ -927,27 +927,67 @@
      "items": [
       {
        "en": "I do not live in Zwolle.",
-       "x": "Ik woon niet in Zwolle."
+       "x": "Ik woon niet in Zwolle.",
+       "chips": [
+        "ik",
+        "woon",
+        "niet",
+        "in",
+        "Zwolle"
+       ]
       },
       {
        "en": "Do you speak a little English? (to a friend)",
-       "x": "Spreek je een beetje Engels?"
+       "x": "Spreek je een beetje Engels?",
+       "chips": [
+        "spreek",
+        "je",
+        "een",
+        "beetje",
+        "Engels"
+       ]
       },
       {
        "en": "Clare works in the workshop.",
-       "x": "Clare werkt in de werkplaats."
+       "x": "Clare werkt in de werkplaats.",
+       "chips": [
+        "Clare",
+        "werkt",
+        "in",
+        "de",
+        "werkplaats"
+       ]
       },
       {
        "en": "We have a card.",
-       "x": "Wij hebben een kaart."
+       "x": "Wij hebben een kaart.",
+       "chips": [
+        "wij",
+        "hebben",
+        "een",
+        "kaart"
+       ]
       },
       {
        "en": "He does not work in Zwolle.",
-       "x": "Hij werkt niet in Zwolle."
+       "x": "Hij werkt niet in Zwolle.",
+       "chips": [
+        "hij",
+        "werkt",
+        "niet",
+        "in",
+        "Zwolle"
+       ]
       },
       {
        "en": "Do you have a card? (to a friend)",
-       "x": "Heb je een kaart?"
+       "x": "Heb je een kaart?",
+       "chips": [
+        "heb",
+        "je",
+        "een",
+        "kaart"
+       ]
       }
      ]
     }
@@ -1457,6 +1497,7 @@
    "id": "a1-02-s1",
    "title": "Een kaart zonder naam",
    "band": "A1",
+   "recap": "Clare, from Ireland, has come to live at Appelstraat 12 in Deventer, with mevrouw Bos, Samir and the cat Mosterd. In her room is a little blue cupboard. Its drawer is locked, and mevrouw Bos says she does not know where the key is.",
    "paras": [
     [
      {
@@ -1784,11 +1825,15 @@
      "answer": 1
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-02-t2",
+   "id": "a1-02-h1",
    "title": "Four colleagues",
    "band": "A1",
+   "kind": "talk",
+   "speakersNote": "Four people each say a few things about themselves and their work, one after the other.",
    "paras": [
     [
      {
@@ -1827,31 +1872,58 @@
    ],
    "questions": [
     {
-     "q": "Who is the boss of the workshop?",
+     "q": "What is Hanneke's job in the workshop?",
      "options": [
-      "Joost Mulder",
-      "Hanneke Vos",
-      "Bram"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Who does not live in Deventer?",
-     "options": [
-      "Bram",
-      "Hanneke",
-      "Clare"
+      "She is the boss",
+      "She is a nurse",
+      "She is a student"
      ],
      "answer": 0
     },
     {
-     "q": "Who is the youngest of the four?",
+     "q": "Which languages does Joost speak?",
      "options": [
+      "Dutch and no English",
+      "Dutch and a bit of English",
+      "English and no Dutch"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Clare do?",
+     "options": [
+      "She makes furniture",
+      "She is a nurse in town",
+      "She teaches Dutch"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Bram live?",
+     "options": [
+      "In Deventer",
+      "In Zwolle",
+      "In Ireland"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is the oldest?",
+     "options": [
+      "Hanneke",
       "Joost",
-      "Bram",
-      "Clare"
+      "Bram"
      ],
      "answer": 2
+    },
+    {
+     "q": "Who is the youngest?",
+     "options": [
+      "Clare",
+      "Joost",
+      "Hanneke"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -2092,6 +2164,99 @@
       "06 12 34 56 78",
       "Het is 06 12 34 56 78.",
       "0612345678"
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-02-k1",
+   "title": "Name, age and home",
+   "brief": "Give your age, say where you live and spell a name. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Hoe oud ben je?",
+     "en": "How old are you?",
+     "hints": [
+      "Ik ben ...",
+      "... jaar"
+     ],
+     "model": [
+      {
+       "x": "Ik ben eenendertig.",
+       "en": "I am thirty-one."
+      }
+     ]
+    },
+    {
+     "x": "Spreek je Nederlands?",
+     "en": "Do you speak Dutch? (to a friend)",
+     "hints": [
+      "Ja, ...",
+      "Een beetje ..."
+     ],
+     "model": [
+      {
+       "x": "Ik spreek een beetje Nederlands.",
+       "en": "I speak a little Dutch."
+      }
+     ]
+    },
+    {
+     "x": "Waar kom je vandaan?",
+     "en": "Where do you come from? (to a friend)",
+     "hints": [
+      "Ik kom uit ...",
+      "Uit ..."
+     ],
+     "model": [
+      {
+       "x": "Ik kom uit Ierland.",
+       "en": "I come from Ireland."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you live in Deventer.",
+     "hints": [
+      "Ik woon ...",
+      "Ik woon in ..."
+     ],
+     "model": [
+      {
+       "x": "Ik woon in Deventer.",
+       "en": "I live in Deventer."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you do not live in Zwolle.",
+     "hints": [
+      "Ik woon niet ...",
+      "Ik woon ..."
+     ],
+     "model": [
+      {
+       "x": "Ik woon niet in Zwolle.",
+       "en": "I do not live in Zwolle."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Spell the name Doyle, letter by letter.",
+     "hints": [
+      "D, ...",
+      "Letter voor letter"
+     ],
+     "model": [
+      {
+       "x": "D, o, y, l, e.",
+       "en": "D, o, y, l, e."
+      }
      ]
     }
    ]
@@ -2353,13 +2518,27 @@
    "en": "I do not live in Zwolle.",
    "x": "Ik woon niet in Zwolle.",
    "kind": "order",
-   "lesson": "a1-02-l2"
+   "lesson": "a1-02-l2",
+   "chips": [
+    "ik",
+    "woon",
+    "niet",
+    "in",
+    "Zwolle"
+   ]
   },
   {
    "en": "Do you work in the workshop? (to a friend)",
    "x": "Werk je in de werkplaats?",
    "kind": "order",
-   "lesson": "a1-02-l2"
+   "lesson": "a1-02-l2",
+   "chips": [
+    "werk",
+    "je",
+    "in",
+    "de",
+    "werkplaats"
+   ]
   },
   {
    "en": "How old are you? (to a friend)",
@@ -2369,7 +2548,13 @@
    ],
    "why": "Hoe oud = how old.",
    "kind": "order",
-   "lesson": "a1-02-l3"
+   "lesson": "a1-02-l3",
+   "chips": [
+    "hoe",
+    "oud",
+    "ben",
+    "je"
+   ]
   }
  ]
 }

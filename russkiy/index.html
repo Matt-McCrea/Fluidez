@@ -14,6 +14,8 @@
   <meta name="apple-mobile-web-app-title" content="Svobodno">
 
   <link rel="stylesheet" href="css/svobodno.css">
+  <!-- the layout all practice apps share: last, so it says where things stand -->
+  <link rel="stylesheet" href="../shared/play.css">
 </head>
 <body>
   <!-- No header and no tab bar: the board IS the app, and a round takes the
@@ -53,6 +55,9 @@
 
   <!-- items, then the round engine, stage 0, the weekly check, the board -->
   <script defer src="js/ru-items.js"></script>
+  <!-- the round and the screens all practice apps share -->
+  <script defer src="../shared/round.js"></script>
+  <script defer src="../shared/shelf.js"></script>
   <script defer src="js/gameround.js"></script>
   <script defer src="js/ru-bukvy.js"></script>
   <script defer src="js/ru-convo.js"></script>

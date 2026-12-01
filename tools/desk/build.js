@@ -9,7 +9,7 @@ if (!fs.existsSync(src + 'meta.json')) { console.error('missing ' + src + 'meta.
 const meta = JSON.parse(fs.readFileSync(src + 'meta.json', 'utf8'));
 const files = fs.readdirSync(src).filter(f => /^ch\d+\.json$/.test(f)).sort();
 const chapters = files.map(f => JSON.parse(fs.readFileSync(src + f, 'utf8')));
-if (lang === 'ga') { const N = require('../ga/noun-info'); chapters.forEach(c => c.lessons.forEach(l => { l.words = l.words.map(w => N.word(w, c.band)); })); }
+if (lang === 'ga') { const N = require('../ga/noun-info'); chapters.forEach(c => c.lessons.forEach(l => { l.words = l.words.map(w => N.word(w, c.band)); })); const I = require('../ga/inline'); chapters.forEach(c => I.apply(c)); }
 // speakers: meta.json, then the casts of the outlines
 fs.readdirSync(src).filter(f => /^outline.*\.json$/.test(f)).forEach(f => { (JSON.parse(fs.readFileSync(src + f, 'utf8')).cast || []).forEach(p => { if (p.name && p.sex) { meta.speakers = meta.speakers || {}; if (!meta.speakers[p.name]) meta.speakers[p.name] = p.sex; } }); });
 { const un = new Set(); chapters.forEach(c => ['story', 'texts', 'hear'].forEach(k => (c[k] || []).forEach(t => t.paras.forEach(p => p.forEach(x => { if (x.s && !(meta.speakers || {})[x.s]) un.add(x.s + ' (' + c.id + ')'); }))))); if (un.size) console.log('speakers without a sex in meta.json: ' + [...un].join(', ')); }

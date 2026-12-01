@@ -2026,6 +2026,7 @@
    "id": "a1-06-story",
    "title": "This is not an address",
    "band": "A1",
+   "recap": "A card comes every Monday, and Nora writes the letters and numbers in her notebook. Hani knew Musa: he had a table by the café window every Friday.",
    "paras": [
     [
      {
@@ -2401,11 +2402,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-06-t2",
-   "title": "What do you want to eat?",
+   "id": "a1-06-h1",
+   "title": "What to eat",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Two friends who share a flat talk in the kitchen.",
    "paras": [
     [
      {
@@ -2498,40 +2503,58 @@
    ],
    "questions": [
     {
-     "q": "Why does Dina want cheese and bread in the evening?",
+     "q": "What does Nora want to eat?",
      "options": [
-      "She does not like cooking.",
-      "She works while others sleep.",
-      "The shop has nothing else."
+      "Cheese and bread",
+      "A salad",
+      "Juice"
      ],
      "answer": 1
     },
     {
-     "q": "What does Nora ask Dina for?",
+     "q": "What does Dina like?",
      "options": [
-      "a glass of juice",
-      "a book about chess",
-      "help in the kitchen"
+      "Cheese and bread",
+      "Salad and bread",
+      "Juice and cheese"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Dina say that her dinner is Nora's breakfast?",
+     "options": [
+      "She does not like dinner",
+      "She eats very early",
+      "She works at night"
      ],
      "answer": 2
     },
     {
-     "q": "Who knows how to play the game?",
+     "q": "What does Nora want to do after dinner?",
      "options": [
-      "Dina",
+      "Go to the café",
+      "Play chess",
+      "Study"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who knows how to play chess well?",
+     "options": [
       "Salma",
-      "Nora"
+      "Sami",
+      "Dina"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "q": "What does Nora want to do at the end?",
+     "q": "Why does Nora want to ask Sami?",
      "options": [
-      "ask Salma to come down",
-      "buy a board in the city",
-      "ask Sami about a board"
+      "He likes chess",
+      "He has a board",
+      "He cooks well"
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   }
@@ -3010,6 +3033,112 @@
         "شُكْرًا",
         "shukran"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-06-k1",
+   "title": "At the café",
+   "brief": "You are in a café. Order, answer the waiter and say how old you are.",
+   "prompts": [
+    {
+     "x": "تَفَضَّلِي. مَاذَا تُرِيدِينَ أَنْ تَشْرَبِي؟",
+     "en": "Here you are. What do you want to drink? (to a woman)",
+     "tr": "tafaḍḍalī. mādhā turīdīna an tashrabī?",
+     "hints": [
+      "أُرِيدُ ...",
+      "شَايٌ ..."
+     ],
+     "model": [
+      {
+       "x": "أُرِيدُ قَهْوَةً بِدُونِ سُكَّرٍ.",
+       "en": "I want a coffee without sugar.",
+       "tr": "urīdu qahwatan bidūni sukkar."
+      }
+     ],
+     "model2": [
+      {
+       "x": "أُرِيدُ شَايًا بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ.",
+       "en": "I want tea without sugar, please. (to a man)",
+       "tr": "urīdu shāyan bidūni sukkar, min faḍlika."
+      }
+     ]
+    },
+    {
+     "x": "هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟",
+     "en": "Do you want anything else? (to a woman)",
+     "tr": "hal turīdīna shayʾan ākhar?",
+     "hints": [
+      "لَا ...",
+      "الْحِسَابُ ..."
+     ],
+     "model": [
+      {
+       "x": "لَا، شُكْرًا.",
+       "en": "No, thank you.",
+       "tr": "lā, shukran."
+      },
+      {
+       "x": "الْحِسَابُ، مِنْ فَضْلِكَ.",
+       "en": "The bill, please. (to a man)",
+       "tr": "al-ḥisāb, min faḍlika."
+      }
+     ]
+    },
+    {
+     "x": "كَمْ عُمْرُكَ؟",
+     "en": "How old are you? (to a man)",
+     "tr": "kam ʿumruka?",
+     "hints": [
+      "عُمْرِي ...",
+      "أَنَا ..."
+     ],
+     "model": [
+      {
+       "x": "عُمْرِي عِشْرُونَ عَامًا.",
+       "en": "I am twenty.",
+       "tr": "ʿumrī ʿishrūna ʿāman."
+      }
+     ],
+     "model2": [
+      {
+       "x": "عُمْرِي ثَلَاثُونَ عَامًا.",
+       "en": "I am thirty.",
+       "tr": "ʿumrī thalāthūna ʿāman."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask how much this book is.",
+     "hints": [
+      "بِكَمْ ...",
+      "هٰذَا"
+     ],
+     "model": [
+      {
+       "x": "بِكَمْ هٰذَا الْكِتَابُ؟",
+       "en": "How much is this book?",
+       "tr": "bi-kam hādhā l-kitāb?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a woman whether she wants to play chess.",
+     "hints": [
+      "هَلْ ...",
+      "تُرِيدِينَ"
+     ],
+     "model": [
+      {
+       "x": "هَلْ تُرِيدِينَ أَنْ تَلْعَبِي الشِّطْرَنْجَ؟",
+       "en": "Do you want to play chess? (to a woman)",
+       "tr": "hal turīdīna an talʿabī sh-shiṭranj?"
       }
      ]
     }

@@ -452,7 +452,7 @@
     "items": [
      "in order to, <b>para + infinitive</b>: <i>Estudio para aprender</i>, I study in order to learn.",
      "who it is for: <i>Es para ti</i>, It's for you.",
-     "where you are going: <i>Salgo para Madrid</i>, I'm leaving for Madrid.",
+     "where you are going: <i>Salgo para Medellín</i>, I'm leaving for Medellín.",
      "when it is due: <i>para el lunes</i>, by Monday."
     ]
    },
@@ -464,7 +464,7 @@
     "t": "list",
     "items": [
      "because of, out of: <i>Lo hago por amor</i>, I do it out of love.",
-     "in exchange for: <i>Pagué diez euros por el libro</i>, I paid ten euros for the book.",
+     "in exchange for: <i>Pagué diez mil pesos por el libro</i>, I paid ten thousand pesos for the book.",
      "how long: <i>Estudié por dos horas</i>, I studied for two hours.",
      "through, along: <i>Camino por el parque</i>, I walk through the park.",
      "per: <i>treinta mil por persona</i>, thirty thousand per person."
@@ -1203,7 +1203,7 @@
     "en": "to still stand (a plan)"
    },
    {
-    "x": "encontrarse mal",
+    "x": "sentirse mal",
     "en": "to feel unwell"
    },
    {
@@ -1223,8 +1223,8 @@
    {
     "t": "list",
     "items": [
-     "<i>Aunque me encuentro mal, voy al trabajo</i>: Although I feel unwell, I'm going to work",
-     "<i>Voy al trabajo aunque me encuentro mal</i>: I'm going to work even though I feel unwell"
+     "<i>Aunque me siento mal, voy al trabajo</i>: Although I feel unwell, I'm going to work",
+     "<i>Voy al trabajo aunque me siento mal</i>: I'm going to work even though I feel unwell"
     ]
    },
    {
@@ -1959,26 +1959,6 @@
       "answer": 1
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "___ que descansar. (advice to no one in particular)",
-      "x": "Hay",
-      "alts": [
-       "hay"
-      ]
-     },
-     {
-      "q": "¿___ ayudarte?",
-      "x": "Puedo",
-      "alts": [
-       "puedo"
-      ]
-     }
-    ]
    }
   ],
   "te": "Aconsejar y ofrecerse",
@@ -2491,23 +2471,6 @@
       "answer": 0
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¿___ tal si vamos al cine?",
-      "x": "Qué",
-      "alts": [
-       "qué"
-      ]
-     },
-     {
-      "q": "Bueno, vale, ___ a las seis volvemos.",
-      "x": "pero"
-     }
-    ]
    }
   ],
   "te": "Proponer, sugerir y aceptar",
@@ -2711,7 +2674,7 @@
     "items": [
      "<b>porque</b>, because: <i>Estudio español porque me gusta</i>, I study Spanish because I like it.",
      "<b>como</b>, since: <i>Como el apartamento era muy caro, buscamos otro</i>, Since the flat was very expensive, we looked for another one.",
-     "<b>para + infinitive</b>, in order to: <i>Estudio español para trabajar en Madrid</i>, I study Spanish to work in Madrid.",
+     "<b>para + infinitive</b>, in order to: <i>Estudio español para trabajar en Cali</i>, I study Spanish to work in Cali.",
      "<b>por eso</b>, that's why.",
      "<b>si + present</b>, if: <i>Si me ofrecen un buen trabajo, me quedo</i>, If they offer me a good job, I'll stay.",
      "<b>depende de</b>, it depends on."
@@ -2935,7 +2898,7 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"I'm studying Spanish to work in Madrid\": Estudio español ___ trabajar en Madrid.",
+      "q": "\"I'm studying Spanish to work in Cali\": Estudio español ___ trabajar en Cali.",
       "options": [
        "para",
        "porque",
@@ -3061,7 +3024,7 @@
    [
     "\"Estudio español ___ trabajar en Madrid.\" (purpose)|para|porque|por",
     {
-     "q": "\"I'm studying Spanish to work in Madrid\": Estudio español ___ trabajar en Madrid.",
+     "q": "\"I'm studying Spanish to work in Cali\": Estudio español ___ trabajar en Cali.",
      "options": [
       "para",
       "porque",

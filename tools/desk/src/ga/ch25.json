@@ -262,7 +262,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Watch out.</b> <i>An mhaith leat?</i> and <i>Is mhaith liom</i> are wrong: <i>Ar mhaith leat?</i>, <i>Ba mhaith liom</i>. Ba has no fada.<br><i>B'é Peadar a hathair</i> is wrong: <i>Ba é Peadar a hathair</i>.<br>The answer to <i>Ar mhaith leat?</i> is not <i>Is maith</i>: <i>Ba mhaith</i>."
+     "html": "<b>Watch out.</b> <i>An mhaith leat?</i> and <i>Is mhaith liom</i> are wrong: <i>Ar mhaith leat?</i>, <i>Ba mhaith liom</i>. Ba has no fada.<br><i>B'é Peadar a hathair</i> is not standard: <i>Ba é Peadar a hathair</i>.<br>The answer to <i>Ar mhaith leat?</i> is not <i>Is maith</i>: <i>Ba mhaith</i>."
     }
    ],
    "rules": [
@@ -341,7 +341,7 @@
       {
        "q": "Peadar was her father.",
        "options": [
-        "B'é Peadar a hathair.",
+        "Is é Peadar a hathair.",
         "Bhí Peadar a hathair.",
         "Ba é Peadar a hathair."
        ],
@@ -590,7 +590,8 @@
         "Ní raibh aon fhonn orm ithe.",
         "Ní raibh fonn ite orm.",
         "Ní raibh fonn orm rud ar bith a ithe.",
-        "Ní raibh fonn orm aon rud a ithe."
+        "Ní raibh fonn orm aon rud a ithe.",
+        "Ní raibh fonn ar bith orm ithe."
        ],
        "why": "Feeling like it is on you: fonn orm."
       }

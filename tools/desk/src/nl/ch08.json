@@ -660,7 +660,7 @@
        "q": "Ik drink ___ thee dan koffie.",
        "options": [
         "beter",
-        "meer",
+        "lief",
         "liever",
         "graag"
        ],
@@ -758,7 +758,11 @@
        "en": "She is the oldest.",
        "x": "Zij is de oudste.",
        "alts": [
-        "Ze is de oudste."
+        "Ze is de oudste.",
+        "Zij is het oudst.",
+        "Ze is het oudst.",
+        "Zij is het oudste.",
+        "Ze is het oudste."
        ],
        "why": "De oudste = the oldest."
       },
@@ -1198,33 +1202,76 @@
        "x": "Ik ga morgen schilderen.",
        "alts": [
         "Morgen ga ik schilderen."
+       ],
+       "chips": [
+        "ik",
+        "ga",
+        "morgen",
+        "schilderen"
        ]
       },
       {
        "en": "Shall we have coffee on Saturday?",
-       "x": "Zullen we zaterdag koffie drinken?"
+       "x": "Zullen we zaterdag koffie drinken?",
+       "chips": [
+        "zullen",
+        "we",
+        "zaterdag",
+        "koffie",
+        "drinken"
+       ]
       },
       {
        "en": "We are going to cook next week.",
        "x": "Wij gaan volgende week koken.",
        "alts": [
-        "Volgende week gaan wij koken."
+        "Volgende week gaan wij koken.",
+        "We gaan volgende week koken.",
+        "Volgende week gaan we koken."
+       ],
+       "chips": [
+        "wij",
+        "gaan",
+        "volgende",
+        "week",
+        "koken"
        ]
       },
       {
        "en": "Shall I phone you tomorrow?",
-       "x": "Zal ik je morgen opbellen?"
+       "x": "Zal ik je morgen opbellen?",
+       "chips": [
+        "zal",
+        "ik",
+        "je",
+        "morgen",
+        "opbellen"
+       ]
       },
       {
        "en": "In two weeks I am going home.",
        "x": "Over twee weken ga ik naar huis.",
        "alts": [
         "Ik ga over twee weken naar huis."
+       ],
+       "chips": [
+        "over",
+        "twee",
+        "weken",
+        "ga",
+        "ik",
+        "naar",
+        "huis"
        ]
       },
       {
        "en": "Agreed, see you on Saturday.",
-       "x": "Afgesproken, tot zaterdag."
+       "x": "Afgesproken, tot zaterdag.",
+       "chips": [
+        "afgesproken,",
+        "tot",
+        "zaterdag"
+       ]
       }
      ]
     }
@@ -1236,6 +1283,7 @@
    "id": "a1-08-story",
    "title": "Two sisters",
    "band": "A1",
+   "recap": "Clare finds the mark of a swan under the cupboard. In Zutphen the old maker, Kees Dekker, says that there are two cupboards, a blue one and a green one, for two sisters.",
    "paras": [
     [
      {
@@ -1483,11 +1531,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-08-t2",
-   "title": "A day out",
+   "id": "a1-08-h1",
+   "title": "Planning a day out",
    "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "Three colleagues at a workshop talk about a day out and what each of them likes best.",
    "paras": [
     [
      {
@@ -1569,32 +1621,67 @@
    ],
    "questions": [
     {
-     "q": "Who would rather go to a museum?",
+     "q": "Who suggests the day out?",
      "options": [
-      "Clare",
-      "Joost",
-      "Hanneke",
-      "Fenna"
+      "Hanneke Vos",
+      "Joost Mulder",
+      "Clare Doyle"
      ],
      "answer": 0
     },
     {
-     "q": "What will Joost bring?",
+     "q": "Where does Joost like to be most?",
      "options": [
-      "Apple cake",
-      "Coffee",
-      "Paint",
-      "Tickets"
+      "At home",
+      "Outside",
+      "At a museum"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where would Clare rather go?",
+     "options": [
+      "To a museum",
+      "To the river",
+      "To the market"
      ],
      "answer": 0
     },
     {
-     "q": "Where and when do they meet?",
-     "accept": [
-      "at the station at ten",
-      "on Saturday at ten at the station",
-      "next Saturday at ten at the station"
-     ]
+     "q": "What does Fenna like doing best?",
+     "options": [
+      "Cooking",
+      "Reading",
+      "Painting"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will they do first?",
+     "options": [
+      "Drink coffee",
+      "Go to a museum",
+      "Paint"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When and where do they meet?",
+     "options": [
+      "Sunday at nine, at the market",
+      "Saturday at ten, at the station",
+      "Friday at ten, in the workshop"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Joost bring apple cake?",
+     "options": [
+      "To eat with coffee outside",
+      "To give to the museum",
+      "To sell at the station"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1795,6 +1882,105 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-08-k1",
+   "title": "What are you doing",
+   "brief": "Say what you are busy doing, what you prefer and what you plan. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Wat ben je aan het doen?",
+     "en": "What are you doing?",
+     "hints": [
+      "Ik ben ... aan het ...",
+      "Ik ben aan het ..."
+     ],
+     "model": [
+      {
+       "x": "Ik ben aan het lezen.",
+       "en": "I am reading."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik ben aan het koken.",
+       "en": "I am cooking."
+      }
+     ]
+    },
+    {
+     "x": "Zullen we koffie drinken?",
+     "en": "Shall we have coffee?",
+     "hints": [
+      "Ja, ...",
+      "Goed ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, goed idee.",
+       "en": "Yes, good idea."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you would rather drink tea.",
+     "hints": [
+      "Ik drink liever ...",
+      "Liever ..."
+     ],
+     "model": [
+      {
+       "x": "Ik drink liever thee.",
+       "en": "I would rather drink tea."
+      }
+     ]
+    },
+    {
+     "x": "Goed. Hoe laat zullen we gaan?",
+     "en": "Fine. At what time shall we go?",
+     "hints": [
+      "Zullen we ...",
+      "Om ... uur"
+     ],
+     "model": [
+      {
+       "x": "Zullen we om tien uur gaan?",
+       "en": "Shall we go at ten o'clock?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you like reading.",
+     "hints": [
+      "Ik lees ...",
+      "Ik ... graag"
+     ],
+     "model": [
+      {
+       "x": "Ik lees graag.",
+       "en": "I like reading."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you are going to paint tomorrow.",
+     "hints": [
+      "Ik ga ...",
+      "Morgen ga ik ..."
+     ],
+     "model": [
+      {
+       "x": "Ik ga morgen schilderen.",
+       "en": "I am going to paint tomorrow."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-08-w1",
@@ -1903,7 +2089,16 @@
    "kind": "order",
    "en": "He is sitting on the floor reading.",
    "x": "Hij zit op de vloer te lezen.",
-   "lesson": "a1-08-l1"
+   "lesson": "a1-08-l1",
+   "chips": [
+    "hij",
+    "zit",
+    "op",
+    "de",
+    "vloer",
+    "te",
+    "lezen"
+   ]
   },
   {
    "kind": "choose",
@@ -1960,7 +2155,7 @@
    "q": "Ik drink ___ thee dan koffie.",
    "options": [
     "liever",
-    "meer",
+    "lief",
     "beter",
     "mooier"
    ],
@@ -1993,7 +2188,16 @@
    "x": "Wij gaan volgende week koken.",
    "lesson": "a1-08-l3",
    "alts": [
-    "Volgende week gaan wij koken."
+    "Volgende week gaan wij koken.",
+    "We gaan volgende week koken.",
+    "Volgende week gaan we koken."
+   ],
+   "chips": [
+    "wij",
+    "gaan",
+    "volgende",
+    "week",
+    "koken"
    ]
   },
   {

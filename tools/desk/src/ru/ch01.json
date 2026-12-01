@@ -486,7 +486,7 @@
     {
      "x": "здра́вствуйте",
      "en": "hello (polite)",
-     "tr": "zdrástvuytye"
+     "tr": "zdrástvuyti"
     },
     {
      "x": "до́брый день",
@@ -765,7 +765,7 @@
       {
        "en": "Hello! (polite)",
        "x": "Здра́вствуйте!",
-       "tr": "Zdrástvuytye!",
+       "tr": "Zdrástvuyti!",
        "alts": [
         "До́брый день!"
        ]
@@ -1337,12 +1337,18 @@
       {
        "en": "Who is this?",
        "x": "Кто э́то",
-       "tr": "Kto éta"
+       "tr": "Kto éta",
+       "alts": [
+        "Э́то кто"
+       ]
       },
       {
        "en": "What is this?",
        "x": "Что э́то",
-       "tr": "Shto éta"
+       "tr": "Shto éta",
+       "alts": [
+        "Э́то что"
+       ]
       },
       {
        "en": "Here is the key.",
@@ -1389,7 +1395,7 @@
       "x": "Здра́вствуйте! А вы кто?",
       "en": "Hello! And who are you?",
       "s": "Ти́ма",
-      "tr": "Zdrástvuytye! A vy kto?"
+      "tr": "Zdrástvuyti! A vy kto?"
      }
     ],
     [
@@ -1413,7 +1419,7 @@
       "x": "Здра́вствуйте! Меня́ зову́т Ве́ра. О́чень прия́тно.",
       "en": "Hello! My name is Vera. Pleased to meet you.",
       "s": "Ве́ра",
-      "tr": "Zdrástvuytye! Minyá zavút Véra. Óchinʹ priyátna."
+      "tr": "Zdrástvuyti! Minyá zavút Véra. Óchinʹ priyátna."
      }
     ],
     [
@@ -1469,7 +1475,7 @@
       "x": "Здра́вствуйте, Э́мма. Я Ни́на Па́вловна. Вот ко́мната. Вот окно́. А э́то ку́хня.",
       "en": "Hello, Emma. I am Nina Pavlovna. Here is the room. Here is the window. And this is the kitchen.",
       "s": "Ни́на Па́вловна",
-      "tr": "Zdrástvuytye, Émma. Ya Nína Pávlavna. Vot kómnata. Vot aknó. A éta kúkhnya."
+      "tr": "Zdrástvuyti, Émma. Ya Nína Pávlavna. Vot kómnata. Vot aknó. A éta kúkhnya."
      }
     ],
     [
@@ -1687,8 +1693,7 @@
      ],
      "answer": 0
     }
-   ],
-   "recap": "Emma has moved into an old wooden house in Tomsk. Her neighbours are Vera, her son Tima and their cat Keks, and Nina Pavlovna, who looks after the house. When Emma goes to make tea, a key falls out of the blue teapot in her kitchen. It has the number 7, and with it is a note: Everything is in the garden. L."
+   ]
   }
  ],
  "texts": [
@@ -1702,7 +1707,7 @@
       "x": "Здра́вствуйте! Меня́ зову́т Людми́ла. Вот чай, а вот сок. Пожа́луйста!",
       "en": "Hello! My name is Lyudmila. Here is tea, and here is juice. Here you are!",
       "s": "Людми́ла",
-      "tr": "Zdrástvuytye! Minyá zavút Lyudmíla. Vot chay, a vot sok. Pazhálsta!"
+      "tr": "Zdrástvuyti! Minyá zavút Lyudmíla. Vot chay, a vot sok. Pazhálsta!"
      }
     ],
     [
@@ -1726,7 +1731,7 @@
       "x": "Здра́вствуйте. Я Ива́н Серге́евич. До свида́ния.",
       "en": "Hello. I am Ivan Sergeyevich. Goodbye.",
       "s": "Ива́н Серге́евич",
-      "tr": "Zdrástvuytye. Ya Iván Sirgéyivich. Da svidániya."
+      "tr": "Zdrástvuyti. Ya Iván Sirgéyivich. Da svidániya."
      }
     ],
     [
@@ -1734,7 +1739,7 @@
       "x": "Здра́вствуйте! Нет, я не Анто́н. Я Лев. Анто́н там!",
       "en": "Hello! No, I am not Anton. I am Lev. Anton is over there!",
       "s": "Лев",
-      "tr": "Zdrástvuytye! Net, ya ni Antón. Ya Lef. Antón tam!"
+      "tr": "Zdrástvuyti! Net, ya ni Antón. Ya Lef. Antón tam!"
      }
     ],
     [
@@ -1812,11 +1817,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-01-t2",
-   "title": "The kitchen, with Tima",
+   "id": "a1-01-h1",
+   "title": "In the kitchen",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Emma, who has just arrived, and Tima, a boy who lives in the house, are in the kitchen.",
    "paras": [
     [
      {
@@ -1942,29 +1951,56 @@
    ],
    "questions": [
     {
-     "q": "What does Emma take for a door?",
+     "q": "What is the first thing Tima asks about?",
+     "options": [
+      "A door",
+      "A cupboard",
+      "A window"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Tima say the second thing is?",
      "options": [
       "A cupboard",
-      "A window",
-      "A room"
+      "A door",
+      "A window"
      ],
      "answer": 0
     },
     {
-     "q": "What does Emma take for tea?",
-     "accept": [
+     "q": "Emma asks whether one thing is tea. What is it?",
+     "options": [
+      "The teapot",
       "Sugar",
-      "The sugar",
-      "It is sugar",
-      "It was sugar"
-     ]
+      "The cupboard"
+     ],
+     "answer": 1
     },
     {
-     "q": "Which word does Tima correct?",
+     "q": "What mistake does Emma make with the teapot?",
      "options": [
-      "She says what about the cat",
-      "She says who about the teapot",
-      "She says not instead of no"
+      "She calls it tea, not a teapot",
+      "She says it is a cat, not a teapot",
+      "She asks who it is"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who or what is Keks?",
+     "options": [
+      "A boy",
+      "A teapot",
+      "A cat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who seems to know the kitchen better?",
+     "options": [
+      "Emma, who corrects Tima",
+      "Tima, who corrects Emma",
+      "Neither of them"
      ],
      "answer": 1
     }
@@ -1980,7 +2016,7 @@
      "x": "Здра́вствуйте, меня́ зову́т Э́мма.",
      "en": "Hello, my name is Emma.",
      "s": "Э́мма",
-     "tr": "Zdrástvuytye, minyá zavút Émma."
+     "tr": "Zdrástvuyti, minyá zavút Émma."
     },
     {
      "x": "Как вас зову́т?",
@@ -2050,7 +2086,7 @@
      "alts": [
       "Здра́вствуйте! Я Э́мма. Как вас зову́т?"
      ],
-     "tr": "Zdrástvuytye! Minyá zavút Émma. Kak vas zavút?"
+     "tr": "Zdrástvuyti! Minyá zavút Émma. Kak vas zavút?"
     },
     {
      "en": "My name is Nina Pavlovna. Pleased to meet you.",
@@ -2108,7 +2144,7 @@
      "x": "Здра́вствуйте! А вы кто?",
      "en": "Hello! And who are you?",
      "s": "Ти́ма",
-     "tr": "Zdrástvuytye! A vy kto?"
+     "tr": "Zdrástvuyti! A vy kto?"
     },
     {
      "x": "Приве́т! Я Э́мма. А как тебя́ зову́т?",
@@ -2126,7 +2162,7 @@
      "x": "Здра́вствуйте! Меня́ зову́т Ве́ра. О́чень прия́тно.",
      "en": "Hello! My name is Vera. Pleased to meet you.",
      "s": "Ве́ра",
-     "tr": "Zdrástvuytye! Minyá zavút Véra. Óchinʹ priyátna."
+     "tr": "Zdrástvuyti! Minyá zavút Véra. Óchinʹ priyátna."
     },
     {
      "x": "О́чень прия́тно. А э́то кто?",
@@ -2182,7 +2218,7 @@
       "Здра́вствуйте, я Э́мма.",
       "До́брый день! Меня́ зову́т Э́мма."
      ],
-     "tr": "Zdrástvuytye! Ya Nína Pávlavna. Kak vas zavút?"
+     "tr": "Zdrástvuyti! Ya Nína Pávlavna. Kak vas zavút?"
     },
     {
      "npc": "О́чень прия́тно. Как дела́?",
@@ -2227,6 +2263,105 @@
       "Спаси́бо, Ни́на Па́вловна. До свида́ния!"
      ],
      "tr": "Da svidániya, Émma!"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Greetings and names",
+   "brief": "Say hello, give your name and ask what or who things are. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Здра́вствуйте! Я Ни́на Па́вловна. Как вас зову́т?",
+     "en": "Hello! I am Nina Pavlovna. What is your name?",
+     "tr": "Zdrástvuyti! Ya Nína Pávlavna. Kak vas zavút?",
+     "hints": [
+      "Здра́вствуйте!",
+      "Меня́ зову́т ...",
+      "Я ..."
+     ],
+     "model": [
+      {
+       "x": "Здра́вствуйте, меня́ зову́т Э́мма.",
+       "en": "Hello, my name is Emma.",
+       "tr": "Zdrástvuyti, minyá zavút Émma."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Здра́вствуйте, я Э́мма.",
+       "en": "Hello, I am Emma."
+      }
+     ]
+    },
+    {
+     "x": "Как дела́?",
+     "en": "How are things?",
+     "tr": "Kak dilá?",
+     "hints": [
+      "Хорошо́",
+      "Спаси́бо",
+      "А у тебя́?"
+     ],
+     "model": [
+      {
+       "x": "Хорошо́, спаси́бо. А у тебя́?",
+       "en": "Good, thank you. And you?",
+       "tr": "Kharashó, spasíba. A u tibyá?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger politely for her name.",
+     "hints": [
+      "Здра́вствуйте!",
+      "Как ... зову́т?"
+     ],
+     "model": [
+      {
+       "x": "Здра́вствуйте!",
+       "en": "Hello! (polite)",
+       "tr": "Zdrástvuyti!"
+      },
+      {
+       "x": "Как вас зову́т?",
+       "en": "What is your name? (polite)",
+       "tr": "Kak vas zavút?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Point at a key and ask a friend what it is.",
+     "hints": [
+      "Что ...?",
+      "Э́то ..."
+     ],
+     "model": [
+      {
+       "x": "Что э́то?",
+       "en": "What is this?",
+       "tr": "Shto éta?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Point at a photo and ask a friend who is in it.",
+     "hints": [
+      "Кто ...?",
+      "Э́то ..."
+     ],
+     "model": [
+      {
+       "x": "Кто э́то?",
+       "en": "Who is this?",
+       "tr": "Kto éta?"
+      }
+     ]
     }
    ]
   }

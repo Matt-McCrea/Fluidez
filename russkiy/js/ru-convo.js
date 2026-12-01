@@ -52,7 +52,7 @@ window.RUConvo = (function () {
     return b;
   }
   function shuffle(a, rng) { return GC.shuffle(a, rng); }
-  function show(w) { var h = host(); clear(h); h.appendChild(w); }
+  function show(w) { var h = host(); clear(h); h.appendChild(w); try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   function nav() { return SP().nav(); }
   var lastItem = null, origin = null;
 
@@ -100,8 +100,8 @@ window.RUConvo = (function () {
    * script and the English. Null when there are fewer than three. */
   function wrongLines(c, line, v, rng) {
     var own = c.lines.slice();
-    var rest = [];
-    all().forEach(function (o) { if (o.id !== c.id) rest = rest.concat(o.lines); });
+    var rest = [];                             // never from a harder dialogue
+    all().forEach(function (o) { if (o.id !== c.id && (o.b || 'A1') <= (c.b || 'A1')) rest = rest.concat(o.lines); });
     var pools = [[own, 2], [rest, 3], [own, 3]];     // two from this conversation, the rest from others, then fill
     var out = [], seen = {};
     function key(l) { return trOf(l) + '|' + RU.strip(textOf(l)) + '|' + l.en.toLowerCase(); }

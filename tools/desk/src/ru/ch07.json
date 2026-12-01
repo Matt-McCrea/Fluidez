@@ -1566,7 +1566,7 @@
         "Пожа́луйста, чай без са́хара."
        ],
        "why": "без + genitive.",
-       "tr": "Chay bes sákhara, pazhálsta."
+       "tr": "Chay bis sákhara, pazhálsta."
       },
       {
        "en": "Vera has a cat.",
@@ -1708,7 +1708,7 @@
      },
      {
       "x": "«И фами́лии нет. Есть то́лько ма́рка: ...омск.»",
-      "en": "\"And there is no surname. There is only a stamp: ...omsk.\"",
+      "en": "\"And there is no surname. There is only a stamp, and on it it says: ...omsk.\"",
       "s": "Ве́ра",
       "tr": "«I famílii net. Yestʹ tólʹka márka: ...omsk.»"
      },
@@ -1824,7 +1824,7 @@
      "answer": 0
     },
     {
-     "q": "Which town is the stamp from?",
+     "q": "Which town is on the stamp?",
      "accept": [
       "Омск",
       "из О́мска",
@@ -1842,7 +1842,7 @@
      "answer": 3
     }
    ],
-   "recap": "Emma has a key but the postcard has no address. Tima notices that the stamp says Omsk, not Tomsk."
+   "recap": "Under the stairs Anton shows Emma and Vera a little door. Behind it is an old blue suitcase with a white dress, a book about flowers and a postcard. The flower on the postcard is the one in the photo."
   }
  ],
  "texts": [
@@ -1943,11 +1943,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-07-t2",
-   "title": "Письмо́ из Ду́блина",
+   "id": "a1-07-h1",
+   "title": "A letter from a friend",
    "band": "A1",
+   "kind": "message",
+   "speakersNote": "A man reads out a short letter to a friend who lives far away.",
    "paras": [
     [
      {
@@ -2006,31 +2010,47 @@
     {
      "q": "Where is Kevin?",
      "options": [
-      "In Tomsk",
-      "In Omsk",
-      "In Moscow",
-      "In Dublin"
+      "At work",
+      "At home in Dublin",
+      "In the garden"
      ],
-     "answer": 3
+     "answer": 1
     },
     {
-     "q": "What is the weather like for Kevin?",
+     "q": "What is the weather like in Dublin today?",
      "options": [
-      "Hot and dry",
+      "Rainy and cold",
       "Snowy",
-      "Cold, with rain",
-      "Warm"
+      "Sunny and warm"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Kevin ask about Tomsk?",
+     "options": [
+      "Whether it is raining",
+      "Whether it is cold",
+      "Whether it is snowing"
      ],
      "answer": 2
     },
     {
-     "q": "What does Kevin not have today?",
-     "accept": [
-      "пиро́г",
-      "пирога́",
-      "pie",
-      "a pie"
-     ]
+     "q": "Which two things is Kevin missing today?",
+     "options": [
+      "Sun and pie",
+      "Pie and a garden",
+      "Work and rain"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Kevin ask Emma whether she has a pie?",
+     "options": [
+      "He is hungry for lunch",
+      "He has none for his birthday",
+      "He wants to cook one"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2088,7 +2108,7 @@
     {
      "x": "Чай без са́хара, пожа́луйста.",
      "en": "Tea without sugar, please.",
-     "tr": "Chay bes sákhara, pazhálsta."
+     "tr": "Chay bis sákhara, pazhálsta."
     }
    ]
   }
@@ -2226,7 +2246,7 @@
       "До́брый день. Э́то ста́рая откры́тка.",
       "Здра́вствуйте! Вот откры́тка."
      ],
-     "tr": "Zdrástvuytye. Shto éta?"
+     "tr": "Zdrástvuyti. Shto éta?"
     },
     {
      "npc": "Отку́да она́?",
@@ -2307,6 +2327,108 @@
       }
      ],
      "tr": "U minyá sichás yestʹ vrémya. Vot tilifón."
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-07-k1",
+   "title": "What you have",
+   "brief": "Say where you are from and what you have or do not have, and ask others. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Отку́да вы?",
+     "en": "Where are you from?",
+     "tr": "Atkúda vy?",
+     "hints": [
+      "Я из ...",
+      "А вы?"
+     ],
+     "model": [
+      {
+       "x": "Я из Ду́блина.",
+       "en": "I am from Dublin.",
+       "tr": "Ya iz Dúblina."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я из Ло́ндона.",
+       "en": "I am from London.",
+       "tr": "Ya iz Lóndana."
+      }
+     ]
+    },
+    {
+     "x": "У тебя́ есть телефо́н?",
+     "en": "Do you have a phone?",
+     "tr": "U tibyá yestʹ tilifón?",
+     "hints": [
+      "Да, у меня́ ...",
+      "Нет, у меня́ нет ..."
+     ],
+     "model": [
+      {
+       "x": "Да, у меня́ есть телефо́н.",
+       "en": "Yes, I have a phone.",
+       "tr": "Da, u minyá yestʹ tilifón."
+      }
+     ],
+     "model2": [
+      {
+       "x": "У меня́ нет телефо́на.",
+       "en": "I do not have a phone.",
+       "tr": "U minyá net tilifóna."
+      }
+     ]
+    },
+    {
+     "x": "У вас боли́т голова́?",
+     "en": "Does your head hurt?",
+     "tr": "U vas balít galavá?",
+     "hints": [
+      "Да, ...",
+      "Нет, ...",
+      "У меня́ ..."
+     ],
+     "model": [
+      {
+       "x": "У меня́ боли́т голова́.",
+       "en": "I have a headache.",
+       "tr": "U minyá balít galavá."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask someone politely whether they have a key.",
+     "hints": [
+      "У вас ...?",
+      "... есть ...?"
+     ],
+     "model": [
+      {
+       "x": "У вас есть ключ?",
+       "en": "Do you have a key? (polite)",
+       "tr": "U vas yestʹ klyuch?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger politely whether she has a ticket.",
+     "hints": [
+      "У вас ...?",
+      "... есть ...?"
+     ],
+     "model": [
+      {
+       "x": "У вас есть биле́т?",
+       "en": "Do you have a ticket? (polite)",
+       "tr": "U vas yestʹ bilét?"
+      }
+     ]
     }
    ]
   }
@@ -2417,7 +2539,7 @@
     "Ключ не есть."
    ],
    "answer": 2,
-   "why": "Нет needs the new form: ключа́.",
+   "why": "Нет needs the genitive: ключа́.",
    "lesson": "a1-07-l2"
   },
   {
@@ -2456,7 +2578,7 @@
     "дом Ве́ры"
    ],
    "answer": 3,
-   "why": "The owner comes second, in the new form.",
+   "why": "The owner comes second, in the genitive.",
    "lesson": "a1-07-l3"
   },
   {
@@ -2546,7 +2668,7 @@
    "x": "Чай без са́хара.",
    "alts": [],
    "why": "Без + new form.",
-   "tr": "Chay bes sákhara.",
+   "tr": "Chay bis sákhara.",
    "lesson": "a1-07-l3"
   },
   {

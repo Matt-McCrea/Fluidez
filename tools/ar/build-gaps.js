@@ -47,6 +47,11 @@ const WHY = {
   kana: '*كَانَ* before the present: used to, or was doing.',
   majhul: 'Passive: the doer is not named. The past passive goes u then i (*كُتِبَ*).'
 };
+// the small alif of the demonstratives, written the same way everywhere
+const dagger = q => q.replace(/هَذَا/g, 'هٰذَا').replace(/هَذِهِ/g, 'هٰذِهِ').replace(/ذَلِكَ/g, 'ذٰلِكَ').replace(/هَذَانِ/g, 'هٰذَانِ');
+// a form that ends in a silent letter meets the next word's article or joining alif: ـَتْ to ـَتِ, ـْ to ـِ
+const meetsAlif = q => /___ (ال|ا(?=[ً-ْ]))/.test(q);
+const elide = (s, q) => !meetsAlif(q) ? s : /تُمْ$/.test(s) ? s.replace(/ْ$/, 'ُ') : /[^ا]ْ$/.test(s) ? s.replace(/ْ$/, 'ِ') : s;
 const TENSE = { madi: 'madi', mudari: 'mudari', mustaqbal: 'mudari', amr: 'amr', lam: 'majzum', lan: 'mansub', la: 'mudari', kana: 'mudari', majhul: 'madi_m' };
 
 function afal() {
@@ -77,15 +82,22 @@ function afal() {
         majhul: [g('madi'), g('mudari_m'), g('mudari'), ...oth.map(o => g('madi_m', o))]
       };
       const all = Object.keys(F[tense] || {}).map(pp => fr.t === 'mustaqbal' ? SA(F[tense][pp]) : F[tense][pp]).concat(Object.values(F.madi || {}));
-      const o = opts(a, pools[fr.t].concat(all));
-      if (!o) return errs.push(`${where}: could not find 3 distinct options`);
+      const o0 = opts(a, pools[fr.t].concat(all));
+      if (!o0) return errs.push(`${where}: could not find 3 distinct options`);
+      const o = o0.map(z => elide(z, fr.q)); a = o[0];
       if ((fr.q.match(/___/g) || []).length !== 1) return errs.push(`${where}: needs exactly one ___`);
       const uv = AR.unvowelled(fr.q.replace('___', ' '));
       if (uv.length) return errs.push(`${where}: not fully vowelled: ${uv.join(' ')}`);
       if (/[-–—]/.test(fr.e + (fr.w || ''))) return errs.push(`${where}: dash in e or w`);
       if (!fr.e) return errs.push(`${where}: needs e`);
-      out.push({ k: 'afal', q: fr.q, c: v.en.replace(/^to /, '') + ' · ' + (fr.t === 'majhul' ? 'passive, ' + ({ huwa: 'it, he', hiya: 'it (f), she' }[p] || PERS_EN[p]) : PERS_EN[p]), a, o: shuffle(o, fr.q), e: fr.e,
-        w: fr.w || WHY[fr.t], b: fr.b || v.b, t: fr.t, v: fr.v, p });
+      // the cue names what the sentence cannot: the tense of a passive, and that an order is an order
+      const who = fr.t === 'majhul' ? ({ huwa: 'it, he', hiya: 'it (f), she' }[p] || PERS_EN[p]) : PERS_EN[p];
+      const cue = fr.t === 'majhul' ? 'passive, ' + (tense === 'mudari_m' ? 'present, ' : 'past, ') + who : fr.t === 'amr' ? 'order, ' + who : who;
+      const q = dagger(fr.q);
+      const row = { k: 'afal', q, c: v.en.replace(/^to /, '') + ' · ' + cue, a, o: shuffle(o, fr.q), e: fr.e,
+        w: fr.w || WHY[fr.t], b: fr.b || v.b, t: fr.t, v: fr.v, p };
+      if (fr.x && fr.x.length) row.x = fr.x;
+      out.push(row);
     });
   });
   return { out, errs };
@@ -102,7 +114,9 @@ function jidhr() {
   byRoot.forEach((list, root) => {
     if (list.length < 4) return;
     list.forEach(w => {
-      const others = shuffle(list.filter(x => x !== w && S(x.ar) !== S(w.ar)), w.ar).map(x => x.ar);
+      const toks = x => x.en.replace(/\([^)]*\)/g, '').toLowerCase().split(/[,;]/).map(t => t.trim()).filter(Boolean);
+      const same = x => toks(x).some(t => toks(w).indexOf(t) !== -1);          // two words for one meaning: both are right
+      const others = shuffle(list.filter(x => x !== w && S(x.ar) !== S(w.ar) && !same(x)), w.ar).map(x => x.ar);
       const o = opts(w.ar, others);
       if (!o) return;
       out.push({ k: 'jidhr', q: root.split('').join(' ') + ' ← ___', c: w.en, a: w.ar, o: shuffle(o, 'j' + w.ar), e: `The root ${root.split('').join(' ')}: ${w.en}.`,
@@ -112,30 +126,61 @@ function jidhr() {
   return out;
 }
 
+// A fake plural is only a fake if nobody says it. Words whose ـَات (or ـُونَ) is a real plural are
+// never offered it as a wrong option; it is accepted when typed (x) instead.
+const PLURAL_OK = JSON.parse(fs.readFileSync(path.join(SRC, 'plural-ok.json'), 'utf8'));
+const FAKE_AT_OK = new Set(PLURAL_OK.at.map(S));
+// ـُونَ is a real plural of people: agent nouns, adjectives (not colours), nisba words, and the like
+const HUMAN = [/^.َا.ِ.$/, /^مُ.َا.ِ.$/, /^مُ.َ.ّ?ِ.$/, /^مُ.ْ.ِ.$/, /^مُت.َ.ّ?ِ.$/, /^.َ.ِي.$/, /^.َ.ّ?َا.$/, /^.َ.ّ?ِ.$/];
+const humanUn = w => { const o = order(w.ar); return (w.pos === 'adj' && !/^أ...$/.test(S(w.ar))) || /يّ$/.test(o) || HUMAN.some(r => r.test(o)); };
+const stemOf = ar => order(ar).replace(/َ?ة$/, '').replace(/[ًٌٍَُِْ]$/, '');
 function jumu() {
   const out = [], withPl = W.filter(w => w.pl && (w.pos === 'n' || w.pos === 'adj') && w.ar.indexOf(' ') === -1);
   withPl.forEach(w => {
-    const st = S(w.pl), sound = /(ون|ين|ات)$/.test(st) && st.slice(0, -2).indexOf(S(w.ar).replace(/ة$/, '')) === 0;
-    // wrong plurals: the sound plural the learner might build, then other broken plurals of the same shape
-    const fakeSound = w.g === 'f' || /ة$/.test(S(w.ar)) ? w.ar.replace(/َة$|ة$/, '') + 'َات' : w.ar + 'ُونَ';
-    const fakeAt = w.ar.replace(/َة$|ة$/, '') + 'َات';
-    const peers = shuffle(withPl.filter(x => x !== w && S(x.pl).length === st.length), w.ar).slice(0, 6).map(x => x.pl);
-    const o = opts(w.pl, [fakeAt, fakeSound, ...peers]);
+    const sing = S(w.ar), st = S(w.pl);
+    // a collective with its one-thing form (نَخْلَة, نَخِيل) is not a plural of one thing
+    if (/ة$/.test(sing) && st === sing.replace(/ة$/, '')) return;
+    const un = x => x.replace(/ُونَ$/, 'ُون');                 // the plural ending is written the same way everywhere
+    const sound = /(ون|ين|ات)$/.test(st) && st.slice(0, -2).indexOf(sing.replace(/ة$/, '')) === 0;
+    const fem = w.g === 'f' || /ة$/.test(sing);
+    const cantFake = /[ىءا]$/.test(sing.replace(/ة$/, ''));   // مُسْتَشْفَى, صَلَاة, شَيْء: no plain ـَات or ـُونَ
+    const stem = stemOf(w.ar);
+    const fakeSound = fem ? stem + 'َات' : w.ar + 'ُون', fakeAt = stem + 'َات';
+    const peers = shuffle(withPl.filter(x => x !== w && S(x.pl).length === st.length), w.ar).slice(0, 6).map(x => un(x.pl));
+    const okAt = FAKE_AT_OK.has(S(w.ar)), okUn = humanUn(w);
+    const fakes = cantFake ? [] : [okAt ? null : fakeAt, fem ? null : (okUn ? null : fakeSound), fem ? (okAt ? null : fakeSound) : null].filter(Boolean);
+    const o = opts(un(w.pl), [...fakes, ...peers]);
     if (!o) return;
-    out.push({ k: 'jumu', q: w.ar + ' ← ___', c: 'plural: ' + w.en, a: w.pl, o: shuffle(o, 'p' + w.ar), e: `${w.en}: the plural.`,
+    const row = { k: 'jumu', q: w.ar + ' ← ___', c: 'plural: ' + w.en, a: un(w.pl), o: shuffle(o, 'p' + w.ar), e: `${w.en}: the plural.`,
       w: sound ? 'A sound plural: the ending *ـُونَ* for men, *ـَات* for most feminine words.' : 'A broken plural: the vowels inside change. Learn it with the word.',
-      b: later(w.b, 'A2'), t: sound ? 'sound' : 'broken' });
+      b: later(w.b, 'A2'), t: sound ? 'sound' : 'broken' };
+    // real plurals that are not the one taught: taken when typed
+    const alt = [];
+    if (!cantFake && okAt) alt.push(fakeAt);
+    if (!cantFake && !fem && okUn && FAKE_UN_X.has(S(w.ar))) alt.push(fakeSound);
+    if (/[^ ]َ?.ِي$/.test(w.pl) && !/ّ/.test(w.pl.slice(-3)) && w.pl.indexOf(' ') === -1) alt.push(w.pl.replace(/ِي$/, 'ٍ'));   // أَيْدٍ beside أَيْدِي
+    const xs = alt.filter(z => z !== w.pl && z !== row.a);
+    if (xs.length) row.x = xs;
+    out.push(row);
   });
   return out;
 }
+const FAKE_UN_X = new Set(PLURAL_OK.un.map(S));
 
 const POSS = [['ـِي', 'my', 'i'], ['ـُكَ', 'your (m)', 'uka'], ['ـُكِ', 'your (f)', 'uki'], ['ـُهُ', 'his', 'uhu'], ['ـُهَا', 'her', 'uhā'], ['ـُنَا', 'our', 'unā'], ['ـُكُمْ', 'your (pl)', 'ukum'], ['ـُهُمْ', 'their', 'uhum']];
 function attach(noun, i) {
-  let base = noun.replace(/ة$/, 'ت');
   const suf = POSS[i][0].replace('ـ', '');
-  if (i === 0) return base + 'ِي';
-  return base + suf;
+  if (/أ$/.test(noun)) {                                   // خَطَأ: the hamza sits on wāw before u, on yāʾ before i
+    const stem = noun.slice(0, -1);
+    return stem + (i === 0 ? 'ئِي' : 'ؤ' + suf);
+  }
+  const base = noun.replace(/ة$/, 'ت');
+  return i === 0 ? base + 'ِي' : base + suf;
 }
+// nouns that make no sense with a possessive, or no sense in this sentence
+const NO_POSS = new Set('نَاس مِصْر عَالَم شَمْس قَمَر رِيح اِمْرَأَة رَجُل بَيْض بَصَل تُفَّاح خُضَار'.split(' ').map(S));
+const NO_POSS_I = { [S('زَوْجَة')]: [4, 5], [S('زَوْج')]: [1, 3, 5] };   // the forms that give nonsense: her wife, our husband
+const EN_PLURAL = new Set(['clothes', 'glasses']);
 const PREP = { // preposition: [my, your m, your f, his, her, our, your pl, their]
   'عِنْدَ': ['عِنْدِي', 'عِنْدَكَ', 'عِنْدَكِ', 'عِنْدَهُ', 'عِنْدَهَا', 'عِنْدَنَا', 'عِنْدَكُمْ', 'عِنْدَهُمْ'],
   'مَعَ': ['مَعِي', 'مَعَكَ', 'مَعَكِ', 'مَعَهُ', 'مَعَهَا', 'مَعَنَا', 'مَعَكُمْ', 'مَعَهُمْ'],
@@ -152,15 +197,18 @@ const PRON = ['me', 'you (m)', 'you (f)', 'him', 'her', 'us', 'you (pl)', 'them'
 function damair() {
   const out = [];
   // possessives on the commonest concrete nouns
-  nouns.filter(w => ['A1', 'A2'].indexOf(w.b) !== -1 && ['people', 'body', 'home', 'clothes', 'food', 'town', 'school', 'nature'].indexOf(w.th) !== -1 && !/,|\(/.test(w.en) && !/[اىو]$|ي$|ء$/.test(S(w.ar)) && !/^ال/.test(S(w.ar))).slice(0, 160).forEach((w, n) => {
+  nouns.filter(w => ['A1', 'A2'].indexOf(w.b) !== -1 && ['people', 'body', 'home', 'clothes', 'food', 'town', 'school', 'nature'].indexOf(w.th) !== -1 && !/,|\(/.test(w.en) && !/[اىو]$|ي$|ء$/.test(S(w.ar)) && !/^ال/.test(S(w.ar)) && !NO_POSS.has(S(w.ar)) && !/^noun/.test(w.en)).slice(0, 160).forEach((w, n) => {
     [0, 1, 3, 4, 5, 7].forEach(i => {
       if ((n + i) % 3) return;               // a third of the grid is plenty
-      const forms = POSS.map((_, j) => attach(w.ar, j));
+      if ((NO_POSS_I[S(w.ar)] || []).indexOf(i) !== -1) return;
+      const joined = x => x.replace(/^اِ/, 'ا');   // after هٰذَا the alif of اِبْن joins and has no vowel
+      const forms = POSS.map((_, j) => joined(attach(w.ar, j)));
       const pool = shuffle(forms.filter((_, j) => j !== i && !(i === 1 && j === 2) && !(i === 2 && j === 1)), w.ar + i);
       const o = opts(forms[i], pool);
       if (!o) return;
-      out.push({ k: 'damair', q: 'هٰذَا ___', c: `${POSS[i][1]} ${w.en.split(',')[0].replace(/^an? /, '')}`, a: forms[i], o: shuffle(o, 'd' + w.ar + i),
-        e: `This is ${POSS[i][1]} ${w.en.split(',')[0]}.`, w: 'The possessive is an ending on the noun: *ـِي* my, *ـُكَ* your, *ـُهُ* his, *ـُهَا* her. *ة* becomes *ت* before it.',
+      const en = w.en.split(/[,;]/)[0].replace(/^an? /, ''), plural = EN_PLURAL.has(en);
+      out.push({ k: 'damair', q: (w.g === 'f' ? 'هٰذِهِ' : 'هٰذَا') + ' ___', c: `${POSS[i][1]} ${en}`, a: forms[i], o: shuffle(o, 'd' + w.ar + i), n: w.ar,
+        e: `${plural ? 'These are' : 'This is'} ${POSS[i][1]} ${en}.`, w: 'The possessive is an ending on the noun: *ـِي* my, *ـُكَ* your, *ـُهُ* his, *ـُهَا* her. *ة* becomes *ت* before it.',
         b: w.b === 'A1' ? 'A1' : 'A2', t: 'poss' });
     });
   });
@@ -211,7 +259,11 @@ function harakat() {
   return out;
 }
 // plausible wrong vowellings: swap the first vowel, or add or drop a shadda
+const ALSO_RIGHT = { 'دُوَار': ['دَوَار'] }, EXTRA_FAKE = { 'دُوَار': ['دُوَّار'] };   // دَوَار is said too, so it is not a wrong option
 function fakeVowels(ar) {
+  return rawFakeVowels(ar).filter(x => (ALSO_RIGHT[ar] || []).indexOf(x) === -1).concat(EXTRA_FAKE[ar] || []);
+}
+function rawFakeVowels(ar) {
   const out = [], V3 = ['َ', 'ِ', 'ُ'];
   const i = ar.search(/[َ-ِ]/);
   if (i > -1) V3.forEach(m => { if (m !== ar[i]) out.push(ar.slice(0, i) + m + ar.slice(i + 1)); });
@@ -275,8 +327,6 @@ function nounForm(w, num, cas, def) {
 const gloss = en => en.replace(/\s*\([^)]*\)/g, '').split(/[,;]/)[0].trim().replace(/^an? /, '');
 const aAn = s => (/^[aeiou]/i.test(s) && !/^(uni|use|one|eu)/i.test(s) ? 'an ' : 'a ') + s;
 const plEn = s => /(s|x|ch|sh)$/.test(s) ? s + 'es' : /[^aeiou]y$/.test(s) ? s.slice(0, -1) + 'ies' : s === 'man' ? 'men' : s === 'woman' ? 'women' : s === 'child' ? 'children' : s + 's';
-// a past form ending in a silent t meets the article of the next word: ذَهَبَتِ الْ
-const elide = (s, q) => /___ ال/.test(q) ? s.replace(/تْ$/, 'تِ') : s;
 const VP = {   // agreement: what to offer beside the right person, by topic
   verb: { huwa: ['hiya', 'hum', 'ana', 'nahnu'], hiya: ['huwa', 'hunna', 'hum', 'nahnu'] },
   things: { hiya: ['huwa', 'hum', 'huma', 'nahnu'] },

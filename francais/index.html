@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -14,6 +14,8 @@
   <meta name="apple-mobile-web-app-title" content="Couramment">
 
   <link rel="stylesheet" href="css/couramment.css">
+  <!-- the layout all practice apps share: last, so it says where things stand -->
+  <link rel="stylesheet" href="../shared/play.css">
 </head>
 <body>
   <!-- No header and no tab bar: the board IS the app, and a round takes the
@@ -50,6 +52,9 @@
 
   <!-- items, then the round engine, the weekly check, the board -->
   <script defer src="js/fr-items.js"></script>
+  <!-- the round and the screens all practice apps share -->
+  <script defer src="../shared/round.js"></script>
+  <script defer src="../shared/shelf.js"></script>
   <script defer src="js/gameround.js"></script>
   <script defer src="js/fr-check.js"></script>
   <script defer src="js/convo-audio.js"></script>

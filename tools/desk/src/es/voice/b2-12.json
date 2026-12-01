@@ -162,24 +162,24 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What is Vanessa saying about public speaking?",
+      "q": "What does Vanessa say about public speaking?",
       "options": [
-       "She refuses to do it",
-       "She's hopeless at it",
-       "She loves it"
+       "She won't do it again.",
+       "She's hopeless at it.",
+       "She wasn't allowed to."
       ],
       "answer": 1,
       "x": "Soy negada para hablar en público.",
-      "why": "Ser negado para = to be hopeless at."
+      "why": "Ser negada para = to be hopeless at."
      },
      {
-      "q": "How good is Vanessa at teamwork, according to others?",
+      "q": "What do people say about her teamwork?",
       "options": [
-       "Not bad at all",
-       "Terrible",
-       "She has never tried it"
+       "She's rather bad at it.",
+       "She hardly takes part.",
+       "She's rather good at it."
       ],
-      "answer": 0,
+      "answer": 2,
       "x": "Dicen que no lo hago nada mal.",
       "why": "No lo hago nada mal = I'm not bad at it at all."
      },
@@ -188,33 +188,33 @@
       "options": [
        "Are you good with numbers?",
        "Did they give you the right numbers?",
-       "Do you like numbers?"
+       "Are these numbers all right for you?"
       ],
       "answer": 0,
-      "x": "¿Se les dan bien los números?",
+      "x": "¿A ustedes se les dan bien los números?",
       "why": "Se les dan bien = you (all) are good at them."
      },
      {
-      "q": "How long did the project take Felipe?",
+      "q": "What do we know about him?",
       "options": [
-       "A year",
-       "A month",
-       "A week"
+       "He has no time to make friends.",
+       "He'd rather not make friends.",
+       "Making friends is hard for him."
       ],
       "answer": 2,
-      "x": "El año pasado fui capaz de entregar un proyecto en una semana.",
-      "why": "Fui capaz de = I managed to."
+      "x": "No tiene mucha facilidad para hacer amigos.",
+      "why": "Tener facilidad para = to have a knack for."
      },
      {
-      "q": "What is the question?",
+      "q": "What does she want to know?",
       "options": [
-       "Have you finished this yet?",
-       "Can you finish this in an hour?",
-       "Will you be back in an hour?"
+       "Whether you'd go through with it",
+       "Whether you've done it already",
+       "Whether they'd let you do it"
       ],
-      "answer": 1,
-      "x": "¿Eres capaz de terminar esto en una hora?",
-      "why": "Ser capaz de = to be able to."
+      "answer": 0,
+      "x": "¿Y tú eres capaz de decírselo en la cara?",
+      "why": "¿Eres capaz de…? = are you able to…? It can sound like a challenge."
      }
     ]
    },
@@ -319,54 +319,44 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "What does \"Soy un negado para los idiomas\" mean?",
+      "q": "They want you as goalkeeper, but you let everything in. You're in Bogotá. What do you say?",
       "options": [
-       "I refuse to study languages",
-       "I'm hopeless at languages",
-       "I only speak one language"
+       "Me siento mal para eso.",
+       "Soy malísimo para eso.",
+       "No se me da mal eso."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Ser malísimo para = to be hopeless at. No se me da mal = I'm not bad at it."
      },
      {
-      "q": "\"I'm good at cooking\": which one?",
+      "q": "People ask for your cakes. You think they're all right, and you don't want to boast. What do you say?",
       "options": [
-       "Me doy bien cocinar.",
-       "Se me da bien cocinar.",
-       "Soy bien a cocinar."
+       "No hago del todo mal las tortas.",
+       "Soy muy hábil para las tortas.",
+       "La verdad, se me dan mal las tortas."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "No hago del todo mal = I'm not entirely bad at."
      },
      {
-      "q": "\"Are you good with numbers?\": ¿Se te ___ bien los números?",
+      "q": "A mis hijos se les ___ muy bien cocinar.",
       "options": [
-       "da",
        "dan",
+       "da",
        "das"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "The skill is the subject: cocinar, singular."
      },
      {
-      "q": "You finished a huge project in one week. What do you say?",
+      "q": "Nobody believed you'd finish the project in one week, but you did. What do you say?",
       "options": [
-       "Fui capaz de terminarlo en una semana.",
-       "Fui capaz a terminarlo en una semana.",
-       "Fui negado para terminarlo en una semana."
+       "Era capaz de terminarlo en una semana.",
+       "Tenía facilidad para terminarlo pronto.",
+       "Fui capaz de terminarlo en una semana."
       ],
-      "answer": 0
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "No hago ___ mal las tortas. (del todo, autoelogio suave)",
-      "x": "del todo"
-     },
-     {
-      "q": "¿___ capaz de terminarlo hoy? (are you)",
-      "x": "Eres"
+      "answer": 2,
+      "why": "Fui capaz de = I managed to. Era capaz de = I was able to, and it doesn't say that you did it."
      }
     ]
    }
@@ -747,59 +737,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How well does Ana remember the trip?",
+      "q": "Whose signature is it about?",
       "options": [
-       "Perfectly",
-       "Vaguely",
-       "Not at all"
-      ],
-      "answer": 0,
-      "x": "Claro, recuerdo perfectamente ese viaje.",
-      "why": "Recuerdo perfectamente = I remember perfectly."
-     },
-     {
-      "q": "Does Lucía know who the man is?",
-      "options": [
-       "Yes, exactly",
-       "He looks familiar, no more",
-       "She has never seen him in her life"
+       "Someone else's",
+       "The speaker's",
+       "It doesn't say"
       ],
       "answer": 1,
-      "x": "Su cara me suena, pero no sé de dónde.",
+      "x": "No me acuerdo de haber firmado ese papel.",
+      "why": "No me acuerdo de haber + participle, for something you did yourself."
+     },
+     {
+      "q": "What does Lucía know about him?",
+      "options": [
+       "She knows very well who he is.",
+       "She met him a long time ago.",
+       "She's heard the name somewhere."
+      ],
+      "answer": 2,
+      "x": "¿Andrés Leal? El nombre me suena.",
       "why": "Me suena = it rings a bell."
      },
      {
-      "q": "What does Ana remember about the clothes?",
+      "q": "What does Ana say about the dress?",
       "options": [
-       "She wore something special",
-       "She wore nothing unusual, as far as Ana remembers",
-       "She wore the same as Ana, but in a different colour"
+       "Nothing unusual, as far as she remembers",
+       "Unusual, but she forgets in what way",
+       "The same as ever, she's sure of that"
       ],
-      "answer": 1,
+      "answer": 0,
       "x": "No recuerdo que llevara nada especial.",
       "why": "No recuerdo que + subjunctive = I don't remember that she…"
      },
      {
-      "q": "What did she forget?",
+      "q": "What had the other person asked?",
       "options": [
-       "The photos",
-       "Her sister's name",
-       "The wedding day"
+       "¿Trajiste la cámara?",
+       "¿Llamaste a tu mamá?",
+       "¿Trajiste las fotos?"
       ],
-      "answer": 0,
-      "x": "¿Te acordaste de traer las fotos del matrimonio? Uy, se me olvidaron.",
-      "why": "Se me olvidaron = I forgot them."
+      "answer": 2,
+      "x": "Uy, no, se me olvidaron.",
+      "why": "Se me olvidaron is plural: las fotos."
      },
      {
-      "q": "What does she say about the faces?",
+      "q": "What do they expect from you?",
       "options": [
-       "She can't forget them",
-       "She has seen them somewhere",
-       "She doesn't like them"
+       "That you keep your word",
+       "That you thank them",
+       "That you say sorry"
       ],
-      "answer": 1,
-      "x": "Esas caras me suenan de algo.",
-      "why": "Me suenan de algo = they look familiar from somewhere."
+      "answer": 0,
+      "x": "No nos hemos olvidado de lo que nos prometiste.",
+      "why": "No nos hemos olvidado de = we haven't forgotten. Prometer = to promise."
      }
     ]
    },
@@ -926,88 +916,64 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"I remember her face\": which one is right?",
+      "q": "Todavía ___ de la cara que puso cuando le contamos.",
       "options": [
-       "Recuerdo de su cara.",
-       "Me acuerdo de su cara.",
-       "Me acuerdo su cara."
+       "recuerdo",
+       "me acuerdo",
+       "se me olvida"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Acordarse de. Recordar has no preposition."
      },
      {
-      "q": "\"I remember that summer\": ___ aquel verano.",
+      "q": "___ muy bien a tu abuela: siempre nos daba galletas.",
       "options": [
-       "Me acuerdo",
        "Recuerdo",
-       "Recuerdo de"
+       "Me acuerdo",
+       "Me suena"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Recordar a + person. Acordarse needs de."
      },
      {
-      "q": "A name sounds familiar, but you don't know from where. What do you say?",
+      "q": "You think you've read about this illness, but you aren't sure. What do you say?",
       "options": [
-       "Se me olvidó.",
-       "Me suena de algo.",
-       "Lo recuerdo muy bien."
+       "Recuerdo haber leído algo sobre eso.",
+       "Me suena haber leído algo sobre eso.",
+       "Me acuerdo de lo que leí sobre eso."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Me suena haber leído = I think I've read, when you only half remember."
      },
      {
-      "q": "You asked a friend to buy bread. How do you check?",
+      "q": "You asked your flatmate to get bread. He has just come in. What do you ask?",
       "options": [
-       "¿Te has acordado de comprar el pan?",
-       "¿Te suena esa cara?",
-       "¿Te acuerdas de que fuimos juntos?"
+       "¿Recuerdas haber comprado el pan?",
+       "¿Te acuerdas del pan que compramos?",
+       "¿Te acordaste de comprar el pan?"
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "¿Te acordaste de + infinitive? = did you remember to? Recordar haber = to remember having done it."
      },
      {
-      "q": "\"I forgot the keys\": Se me ___ las llaves.",
+      "q": "Today you find out from your diary that you had a doctor's appointment yesterday. You ring the surgery. What do you say?",
       "options": [
-       "olvidó",
-       "olvidaron",
-       "olvidé"
+       "Qué pena, no me acuerdo de la cita.",
+       "Qué pena, se me olvidó la cita.",
+       "Qué pena, no recuerdo haber ido."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Se me olvidó la cita = I forgot the appointment. No me acuerdo de la cita = I don't remember what it was like, or when it is."
      },
      {
-      "q": "\"I don't remember closing the window\": No me acuerdo ___ la ventana.",
+      "q": "You're on the bus, and you can't tell if the window at home is open or closed. What do you say?",
       "options": [
-       "haber cerrado",
-       "de haber cerrado",
-       "de que cerré"
+       "No me acuerdo de cómo se cierra la ventana.",
+       "Seguro que se me olvidó cerrar la ventana.",
+       "No me acuerdo de haber cerrado la ventana."
       ],
-      "answer": 1
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Me acuerdo ___ ese día perfectamente. (de)",
-      "x": "de"
-     },
-     {
-      "q": "¿___ acuerdas de que quedamos ayer? (tú)",
-      "x": "Te"
-     },
-     {
-      "q": "Me he olvidado ___ traer el paraguas. (de)",
-      "x": "de"
-     },
-     {
-      "q": "No me acuerdo de ___ (haber) hablado con ella.",
-      "x": "haber"
-     },
-     {
-      "q": "No me he olvidado ___ tu cumpleaños. (de)",
-      "x": "de"
-     },
-     {
-      "q": "Me suena ___ estado aquí antes. (haber)",
-      "x": "haber"
+      "answer": 2,
+      "why": "No me acuerdo de haber cerrado = I don't remember closing."
      }
     ]
    }
@@ -1331,59 +1297,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What was it like on the páramo?",
+      "q": "What happened on the páramo?",
       "options": [
-       "Warm and sunny",
-       "Very cold for them",
-       "Too crowded for them"
+       "They were cold for a long while.",
+       "They caught a cold up there.",
+       "They were lost for quite a while."
       ],
-      "answer": 1,
+      "answer": 0,
       "x": "Pasamos muchísimo frío en el páramo.",
       "why": "Pasar frío = to be cold for some time."
      },
      {
-      "q": "What exhausted her?",
+      "q": "Who gets exhausted?",
       "options": [
-       "The heat",
-       "The long days",
-       "The climbs"
+       "The visitors",
+       "Both",
+       "Grandma"
       ],
       "answer": 2,
-      "x": "Las subidas me agotaron.",
-      "why": "Las subidas me agotaron = the climbs exhausted me."
+      "x": "A la abuela la agotan las visitas.",
+      "why": "The thing that tires you is the subject: las visitas la agotan."
      },
      {
-      "q": "How hungry is she right now?",
+      "q": "What has changed for her?",
       "options": [
-       "Starving",
-       "A little peckish",
-       "Not hungry"
+       "She gets enough sleep.",
+       "She doesn't dream much.",
+       "She gets up earlier."
       ],
       "answer": 0,
-      "x": "Ahora mismo tengo un hambre horrible.",
-      "why": "Tengo un hambre horrible = I'm starving."
+      "x": "Desde que cambié de trabajo ya no ando con sueño.",
+      "why": "Andar con sueño = to go around sleepy."
      },
      {
-      "q": "Why did they go hungry?",
+      "q": "Halfway up the mountain Laura says this. What does she mean?",
       "options": [
-       "The shops were shut",
-       "They ran out of food",
-       "Someone forgot to cook dinner"
+       "She did the best she could.",
+       "She has no strength left.",
+       "She'll never do it again."
       ],
       "answer": 1,
-      "x": "Pasamos hambre, porque se nos acabó la comida.",
-      "why": "Se nos acabó la comida = we ran out of food."
+      "x": "¡No puedo más!",
+      "why": "¡No puedo más! = I can't take any more!"
      },
      {
-      "q": "What tires her most?",
+      "q": "What is swimming like for her now?",
       "options": [
-       "Carrying the rucksack",
-       "Walking downhill in the dark",
-       "The cold"
+       "Less tiring",
+       "Just as tiring",
+       "More tiring"
       ],
       "answer": 0,
-      "x": "Lo que más me cansa es cargar la mochila.",
-      "why": "Cargar la mochila = to carry the rucksack."
+      "x": "Nadar me cansaba muchísimo antes de aprender a respirar bien.",
+      "why": "Me cansaba = it used to tire me out."
      }
     ]
    },
@@ -1494,22 +1460,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"They went hungry for months\": which one?",
+      "q": "It's one o'clock, lunch is at two and you can't wait. What do you say?",
       "options": [
-       "Tuvieron un hambre durante meses.",
-       "Pasaron hambre durante meses.",
-       "Fueron hambre durante meses."
+       "Estoy pasando hambre.",
+       "Tengo un hambre horrible.",
+       "Pasé un hambre horrible."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Tener hambre for right now. Pasar hambre = to go hungry."
      },
      {
-      "q": "\"Long meetings exhaust me\": Las reuniones largas me ___.",
+      "q": "Me ___ subir y bajar escaleras todo el día.",
       "options": [
-       "agoto",
-       "agotan",
-       "agota"
+       "cansan",
+       "canso",
+       "cansa"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "The infinitives are the subject, and the verb is singular."
      }
     ]
    }
@@ -1779,59 +1747,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "She is pointing out her suitcase. Where is it?",
+      "q": "What is she pointing at?",
       "options": [
-       "Next to the window",
-       "Under the red chair",
-       "By the door"
-      ],
-      "answer": 0,
-      "x": "La de la cinta roja, la que está al lado de la ventana.",
-      "why": "La (maleta) que está al lado de la ventana = the one next to the window."
-     },
-     {
-      "q": "Who is the brother?",
-      "options": [
-       "The one by the window",
-       "The one in the hat",
-       "The one in blue"
+       "su morral",
+       "su maleta",
+       "sus maletas"
       ],
       "answer": 1,
-      "x": "El que tiene el sombrero es mi hermano.",
-      "why": "El que tiene el sombrero = the one with the hat."
+      "x": "La de la cinta roja, la que está al lado de la ventana.",
+      "why": "La de…, la que…: feminine singular, maleta."
      },
      {
-      "q": "What did she already report?",
+      "q": "Who is protesting?",
       "options": [
-       "A lost suitcase on her flight",
-       "A new booking",
-       "The delayed flight"
+       "Other people, as always",
+       "More people than usual",
+       "The same people as ever"
       ],
       "answer": 2,
-      "x": "Lo del vuelo retrasado ya lo reporté.",
-      "why": "Lo de = the business of."
+      "x": "Son los de siempre, protestando otra vez.",
+      "why": "Los de siempre = the usual crowd."
      },
      {
-      "q": "Has she found someone who speaks English?",
+      "q": "What did you know before this?",
       "options": [
-       "Yes, at the desk",
-       "Yes, but he left",
-       "No, she's still looking"
-      ],
-      "answer": 2,
-      "x": "Busco a alguien que hable inglés.",
-      "why": "Busco a alguien que + subjunctive: you haven't found the person yet."
-     },
-     {
-      "q": "What does this mean?",
-      "options": [
-       "What is it about?",
-       "How do you treat it?",
-       "Who are you dealing with?"
+       "That the flight was late",
+       "That it had been reported",
+       "That she was on the flight"
       ],
       "answer": 0,
-      "x": "¿De qué se trata?",
-      "why": "Se trata de = it's about."
+      "x": "Lo del vuelo retrasado ya lo reporté.",
+      "why": "Lo de = the business of, when the listener already knows about it."
+     },
+     {
+      "q": "Who is she looking for?",
+      "options": [
+       "Any woman who speaks English",
+       "A woman, if there's one at all",
+       "One woman in particular"
+      ],
+      "answer": 2,
+      "x": "Estoy buscando a una mujer que habla inglés.",
+      "why": "Que habla, indicative = a person who exists. Any woman: que hable."
+     },
+     {
+      "q": "What does the second person want to know?",
+      "options": [
+       "The subject",
+       "The reason for the hurry",
+       "Who else is coming"
+      ],
+      "answer": 0,
+      "x": "«Doctora, tengo que hablar con usted hoy mismo.» «¿De qué se trata?»",
+      "why": "¿De qué se trata? = what is it about?"
      }
     ]
    },
@@ -1945,22 +1913,34 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You're choosing between two bags and want the one on the left. What do you say?",
+      "q": "There are two suitcases, a black one and a blue one. Which one is yours? ___ azul, la que no tiene ruedas.",
       "options": [
-       "La de la izquierda.",
-       "Lo de la izquierda.",
-       "La que la izquierda."
+       "Lo",
+       "La",
+       "El"
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "La azul = the blue one, for la maleta."
      },
      {
-      "q": "\"The meeting thing has me worried\": ___ la reunión me tiene preocupado.",
+      "q": "Your colleague knows that the office may be closing. It's keeping you awake. What do you say?",
       "options": [
-       "El de",
-       "Lo de",
-       "Se trata de"
+       "Lo de la oficina me tiene preocupado.",
+       "El de la oficina me tiene preocupado.",
+       "Los de la oficina me tienen preocupado."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Lo de = the business of. El de la oficina is a man, los de la oficina the people there."
+     },
+     {
+      "q": "Necesito una maleta que ___ en la cabina. ¿Cuáles tienen?",
+      "options": [
+       "cabe",
+       "quepa",
+       "cabía"
+      ],
+      "answer": 1,
+      "why": "You haven't found it yet, so subjunctive: quepa, from caber."
      }
     ]
    }
@@ -2187,58 +2167,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Which version of the text is this from?",
+      "q": "How sure is the writer?",
       "options": [
-       "The original",
-       "The one for a friend",
-       "The one for publication"
+       "It has been announced.",
+       "He has worked it out himself.",
+       "It's what people are saying."
       ],
-      "answer": 1,
-      "x": "Es que se puso imposible, en serio.",
-      "why": "Es que and en serio are spoken Spanish."
+      "answer": 2,
+      "x": "Por lo que dicen, los arriendos van a subir otra vez.",
+      "why": "Por lo que dicen = from what people say."
      },
      {
       "q": "Who has had to leave the centre?",
       "options": [
-       "A few shops",
-       "The council",
-       "Many of the people living there"
-      ],
-      "answer": 2,
-      "x": "El aumento de los arriendos expulsó del centro a buena parte de quienes lo habitaban.",
-      "why": "Buena parte de quienes lo habitaban = many of those who lived there."
-     },
-     {
-      "q": "Has it peaked yet?",
-      "options": [
-       "Yes, last year",
-       "No, it never will",
-       "Apparently not"
-      ],
-      "answer": 2,
-      "x": "Un proceso que no parece haber tocado techo.",
-      "why": "Tocar techo = to peak. No parece = it doesn't seem to."
-     },
-     {
-      "q": "Why can't people live in the centre?",
-      "options": [
-       "There are no flats",
-       "The noise is worse",
-       "The rent went up a lot"
-      ],
-      "answer": 2,
-      "x": "El arriendo subió mucho y la gente ya no puede vivir en el centro.",
-      "why": "El arriendo subió mucho = the rent went up a lot."
-     },
-     {
-      "q": "\"Rents went up\" in a newspaper article: which one?",
-      "options": [
-       "Los arriendos se pusieron imposibles, en serio.",
-       "Los arriendos aumentaron.",
-       "Acaeció un incremento del canon arrendaticio."
+       "The better off among the people there",
+       "A large number of the people there",
+       "Everyone who used to live there"
       ],
       "answer": 1,
-      "why": "Acaeció and canon arrendaticio sound pompous in a newspaper."
+      "x": "El aumento de los arriendos expulsó del centro a buena parte de quienes lo habitaban.",
+      "why": "Buena parte de quienes = many of those who."
+     },
+     {
+      "q": "What will prices probably do next?",
+      "options": [
+       "Stay as they are",
+       "Begin to fall",
+       "Go on rising"
+      ],
+      "answer": 2,
+      "x": "El precio de la vivienda no parece haber tocado techo.",
+      "why": "Tocar techo = to peak. No parece haber tocado techo = it doesn't seem to have peaked."
+     },
+     {
+      "q": "Where does the writer get this from?",
+      "options": [
+       "Other people told him.",
+       "He has seen it happen.",
+       "He has done the sums."
+      ],
+      "answer": 0,
+      "x": "Según los vecinos, la mitad de los apartamentos está vacía.",
+      "why": "Según = according to."
+     },
+     {
+      "q": "You're writing about the figures for a newspaper. Which sentence do you use?",
+      "options": [
+       "Es que los arriendos están imposibles.",
+       "O sea, los arriendos subieron, en serio.",
+       "Se observa un aumento de los arriendos."
+      ],
+      "answer": 2,
+      "why": "Se observa = it can be seen. Es que, o sea and en serio are for a friend."
      }
     ]
    },
@@ -2360,22 +2340,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You're telling a friend that rents are too high. What do you say?",
+      "q": "In an article, you want readers to keep in mind something you know for certain: the figures are old. What do you write?",
       "options": [
-       "Se observa un encarecimiento del alquiler.",
-       "Es que se puso imposible.",
-       "Cabe señalar que el arriendo aumentó."
+       "Cabe señalar que los datos son de 2015.",
+       "Al parecer, los datos serían de 2015.",
+       "O sea que los datos son de 2015, en serio."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Cabe señalar que = it should be noted that. Al parecer = apparently."
      },
      {
-      "q": "\"According to the mayor's office\": which one?",
+      "q": "Los vecinos se van del centro. ___ un proceso que empezó hace años.",
       "options": [
-       "Según la alcaldía",
-       "Segundo la alcaldía",
-       "Según de la alcaldía"
+       "Trata de",
+       "Se trata de",
+       "Se trata"
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Se trata de = it is, with no subject."
      }
     ]
    }

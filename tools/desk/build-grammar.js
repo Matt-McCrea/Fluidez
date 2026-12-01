@@ -116,6 +116,13 @@ function checkBlock(p, b, where) {
   if (b.t === 'links') { if (!Array.isArray(b.items)) errs.push(p.id + ': links without items'); else b.items.forEach(s => { if (!ids.has(s) && !alias[s]) errs.push(p.id + ': link to missing page ' + s); }); }
   if (b.t === 'list' && !Array.isArray(b.items)) errs.push(p.id + ': list without items');
 }
+/* search words a learner types: src/<lang>/search-keywords.json {pages:{pageId:[words]}, pairs:{pageId:['por/para']}}; a pair stands for "por y para", "por or para", "para vs por" and so on */
+const JOIN = { es: ['y', 'o', 'u', 'e'], fr: ['et', 'ou'], nl: ['en', 'of'], ru: ['и', 'или'], ar: ['و', 'أو'], ga: ['agus', 'nó'] }[lang].concat(['and', 'or', 'vs', 'versus', '']);
+if (fs.existsSync(src + 'search-keywords.json')) {
+  const SK = readJson(src + 'search-keywords.json'), put = (id, list) => { const p = all.find(x => x.id === (alias[id] || id)); if (!p) { errs.push('search-keywords.json: no page ' + id); return; } p.keywords = [...new Set([].concat(p.keywords || [], list))]; };
+  Object.keys(SK.pages || {}).forEach(id => put(id, SK.pages[id]));
+  Object.keys(SK.pairs || {}).forEach(id => SK.pairs[id].forEach(x => { const [a, b] = x.split('/'); put(id, [].concat(...JOIN.map(j => [a + ' ' + (j ? j + ' ' : '') + b, b + ' ' + (j ? j + ' ' : '') + a]), ['difference between ' + a + ' and ' + b, 'difference between ' + b + ' and ' + a])); }));
+}
 all.forEach(p => {
   ['id', 'title', 'short'].forEach(f => { if (!p[f]) errs.push((p.id || '?') + ': missing ' + f); });
   if (p.id && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.id)) errs.push(p.id + ': id is not kebab case');

@@ -1335,27 +1335,60 @@
      "items": [
       {
        "en": "You are French. (polite, to a man)",
-       "x": "Vous êtes français."
+       "x": "Vous êtes français.",
+       "chips": [
+        "vous",
+        "êtes",
+        "français"
+       ]
       },
       {
        "en": "She is a student.",
-       "x": "Elle est étudiante."
+       "x": "Elle est étudiante.",
+       "chips": [
+        "elle",
+        "est",
+        "étudiante"
+       ]
       },
       {
        "en": "I am from Besançon.",
-       "x": "Je suis de Besançon."
+       "x": "Je suis de Besançon.",
+       "chips": [
+        "je",
+        "suis",
+        "de",
+        "Besançon"
+       ]
       },
       {
        "en": "Who is it? It is Lucien.",
-       "x": "Qui est-ce ? C'est Lucien."
+       "x": "Qui est-ce ? C'est Lucien.",
+       "chips": [
+        "qui",
+        "est-ce",
+        "?",
+        "C'est",
+        "Lucien"
+       ]
       },
       {
        "en": "He is Irish.",
-       "x": "Il est irlandais."
+       "x": "Il est irlandais.",
+       "chips": [
+        "il",
+        "est",
+        "irlandais"
+       ]
       },
       {
        "en": "We are here.",
-       "x": "On est ici."
+       "x": "On est ici.",
+       "chips": [
+        "on",
+        "est",
+        "ici"
+       ]
       }
      ]
     }
@@ -1562,110 +1595,10 @@
      ],
      "answer": 2
     }
-   ],
-   "recap": "Nina meets Samia and finds a card for L. Morel from Nantes, signed J."
+   ]
   }
  ],
  "texts": [
-  {
-   "id": "a1-01-t1",
-   "title": "Three people say hello",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Bonjour ! Je m'appelle Karim. Je suis professeur. Je suis français, je suis de Besançon.",
-      "en": "Hello! My name is Karim. I am a teacher. I am French, I am from Besançon.",
-      "s": "Karim"
-     }
-    ],
-    [
-     {
-      "x": "Bonsoir, Karim. Je m'appelle Nina. Je suis anglaise, de Leeds. Je suis assistante ici.",
-      "en": "Good evening, Karim. My name is Nina. I am English, from Leeds. I am an assistant here.",
-      "s": "Nina"
-     }
-    ],
-    [
-     {
-      "x": "Salut ! Moi, c'est Samia. Je suis infirmière. Je suis de Besançon aussi.",
-      "en": "Hi! I am Samia. I am a nurse. I am from Besançon too.",
-      "s": "Samia"
-     }
-    ],
-    [
-     {
-      "x": "Enchanté, Nina. Enchanté, Samia. Ça va ?",
-      "en": "Pleased to meet you, Nina. Pleased to meet you, Samia. How are you?",
-      "s": "Karim"
-     }
-    ],
-    [
-     {
-      "x": "Ça va bien, merci, Karim. Et toi ?",
-      "en": "I'm fine, thank you, Karim. And you?",
-      "s": "Nina"
-     },
-     {
-      "x": "Ça va bien, merci. Au revoir, Nina ! Au revoir, Samia !",
-      "en": "I'm fine, thanks. Goodbye, Nina! Goodbye, Samia!",
-      "s": "Karim"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "moi, c'est",
-     "en": "I am (my name is)"
-    },
-    {
-     "x": "ici",
-     "en": "here"
-    },
-    {
-     "x": "aussi",
-     "en": "too"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What is Karim's job?",
-     "options": [
-      "Teacher",
-      "Nurse",
-      "Assistant"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who is from Leeds?",
-     "options": [
-      "Samia",
-      "Nina",
-      "Karim"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Which two people are from Besançon?",
-     "options": [
-      "Nina and Samia",
-      "Nina and Karim",
-      "Karim and Samia"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Who begins with Salut?",
-     "options": [
-      "Samia",
-      "Karim",
-      "Nina"
-     ],
-     "answer": 0
-    }
-   ]
-  },
   {
    "id": "a1-01-t2",
    "title": "The bells of rue du Cadran",
@@ -1768,6 +1701,127 @@
       "de Besançon",
       "Elle est de Besançon"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-01-h1",
+   "title": "Three people say hello",
+   "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Three people meet in a house in a French town. Two of them already know the town.",
+   "paras": [
+    [
+     {
+      "x": "Bonjour ! Je m'appelle Karim. Je suis professeur. Je suis français, je suis de Besançon.",
+      "en": "Hello! My name is Karim. I am a teacher. I am French, I am from Besançon.",
+      "s": "Karim"
+     }
+    ],
+    [
+     {
+      "x": "Bonsoir, Karim. Je m'appelle Nina. Je suis anglaise, de Leeds. Je suis assistante ici.",
+      "en": "Good evening, Karim. My name is Nina. I am English, from Leeds. I am an assistant here.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Salut ! Moi, c'est Samia. Je suis infirmière. Je suis de Besançon aussi.",
+      "en": "Hi! I am Samia. I am a nurse. I am from Besançon too.",
+      "s": "Samia"
+     }
+    ],
+    [
+     {
+      "x": "Enchanté, Nina. Enchanté, Samia. Ça va ?",
+      "en": "Pleased to meet you, Nina. Pleased to meet you, Samia. How are you?",
+      "s": "Karim"
+     }
+    ],
+    [
+     {
+      "x": "Ça va bien, merci, Karim. Et toi ?",
+      "en": "I'm fine, thank you, Karim. And you?",
+      "s": "Nina"
+     },
+     {
+      "x": "Ça va bien, merci. Au revoir, Nina ! Au revoir, Samia !",
+      "en": "I'm fine, thanks. Goodbye, Nina! Goodbye, Samia!",
+      "s": "Karim"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "moi, c'est",
+     "en": "I am (my name is)"
+    },
+    {
+     "x": "ici",
+     "en": "here"
+    },
+    {
+     "x": "aussi",
+     "en": "too"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does Karim do?",
+     "options": [
+      "He is a nurse",
+      "He is a teacher",
+      "He is an assistant"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Nina do?",
+     "options": [
+      "She is a nurse",
+      "She is a teacher",
+      "She is an assistant"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Samia do?",
+     "options": [
+      "She is a nurse",
+      "She is a teacher",
+      "She is an assistant"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which two people come from the same town?",
+     "options": [
+      "Nina and Samia",
+      "Karim and Samia",
+      "Karim and Nina"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is the only one not from France?",
+     "options": [
+      "Nina",
+      "Samia",
+      "Karim"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Karim ask the others after he meets them?",
+     "options": [
+      "Where they are from",
+      "What their jobs are",
+      "How they are"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1976,6 +2030,127 @@
       "Au revoir !",
       "Au revoir, madame. Merci !",
       "Merci, au revoir !"
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Meeting a neighbour",
+   "brief": "Greet your neighbour and say who you are and where you are from. Answer in one or two short sentences.",
+   "prompts": [
+    {
+     "role": "ask",
+     "en": "Say hello to your neighbour, Mr Morel.",
+     "hints": [
+      "Bonjour, ...",
+      "Bonsoir, ..."
+     ],
+     "model": [
+      {
+       "x": "Bonjour, monsieur Morel.",
+       "en": "Hello, Mr Morel."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Bonsoir, monsieur.",
+       "en": "Good evening, sir."
+      }
+     ]
+    },
+    {
+     "x": "Tu t'appelles comment ?",
+     "en": "What is your name?",
+     "hints": [
+      "Je m'appelle ...",
+      "Moi, c'est ..."
+     ],
+     "model": [
+      {
+       "x": "Je m'appelle Nina.",
+       "en": "My name is Nina."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je m'appelle Samia.",
+       "en": "My name is Samia."
+      }
+     ]
+    },
+    {
+     "x": "Vous êtes anglaise ?",
+     "en": "Are you English?",
+     "hints": [
+      "Oui, ...",
+      "Non, je suis ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, c'est ça.",
+       "en": "Yes, that's it."
+      },
+      {
+       "x": "Je suis de Leeds.",
+       "en": "I am from Leeds."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say where you are from.",
+     "hints": [
+      "Je suis de ...",
+      "Je suis d'..."
+     ],
+     "model": [
+      {
+       "x": "Je suis de Leeds.",
+       "en": "I am from Leeds."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je suis d'Angers.",
+       "en": "I am from Angers."
+      }
+     ]
+    },
+    {
+     "x": "Vous êtes assistante ?",
+     "en": "Are you an assistant?",
+     "hints": [
+      "Je suis ...",
+      "Non, ..."
+     ],
+     "model": [
+      {
+       "x": "Je suis professeure. Et vous ?",
+       "en": "I am a teacher. And you?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say goodbye to a woman you have just met.",
+     "hints": [
+      "Au revoir, ...",
+      "Merci, ..."
+     ],
+     "model": [
+      {
+       "x": "Au revoir, madame.",
+       "en": "Goodbye, madam."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Merci, au revoir !",
+       "en": "Thank you, goodbye!"
+      }
      ]
     }
    ]
@@ -2224,7 +2399,12 @@
    "kind": "order",
    "en": "She is a watchmaker.",
    "x": "Elle est horlogère.",
-   "lesson": "a1-01-l3"
+   "lesson": "a1-01-l3",
+   "chips": [
+    "elle",
+    "est",
+    "horlogère"
+   ]
   },
   {
    "kind": "order",
@@ -2233,6 +2413,12 @@
    "lesson": "a1-01-l3",
    "alts": [
     "Je suis aussi ici."
+   ],
+   "chips": [
+    "je",
+    "suis",
+    "ici",
+    "aussi"
    ]
   },
   {

@@ -725,7 +725,9 @@
        "en": "Can you help me? (to a stranger)",
        "x": "Kunt u mij helpen?",
        "alts": [
-        "Kunt u me helpen?"
+        "Kunt u me helpen?",
+        "Kunt u mij even helpen?",
+        "Kunt u me even helpen?"
        ],
        "why": "With u the t stays."
       },
@@ -765,6 +767,13 @@
        "x": "Ik moet morgen vroeg opstaan.",
        "alts": [
         "Morgen moet ik vroeg opstaan."
+       ],
+       "chips": [
+        "ik",
+        "moet",
+        "morgen",
+        "vroeg",
+        "opstaan"
        ]
       },
       {
@@ -772,26 +781,61 @@
        "x": "Wij willen morgen naar Zutphen gaan.",
        "alts": [
         "Morgen willen wij naar Zutphen gaan."
+       ],
+       "chips": [
+        "wij",
+        "willen",
+        "morgen",
+        "naar",
+        "Zutphen",
+        "gaan"
        ]
       },
       {
        "en": "Can you help me for a moment? (u)",
-       "x": "Kunt u mij even helpen?"
+       "x": "Kunt u mij even helpen?",
+       "chips": [
+        "kunt",
+        "u",
+        "mij",
+        "even",
+        "helpen"
+       ]
       },
       {
        "en": "You are not allowed to wait here.",
-       "x": "Je mag hier niet wachten."
+       "x": "Je mag hier niet wachten.",
+       "chips": [
+        "je",
+        "mag",
+        "hier",
+        "niet",
+        "wachten"
+       ]
       },
       {
        "en": "I cannot come today.",
        "x": "Ik kan vandaag niet komen.",
        "alts": [
         "Vandaag kan ik niet komen."
+       ],
+       "chips": [
+        "ik",
+        "kan",
+        "vandaag",
+        "niet",
+        "komen"
        ]
       },
       {
        "en": "Where do I have to change?",
-       "x": "Waar moet ik overstappen?"
+       "x": "Waar moet ik overstappen?",
+       "chips": [
+        "waar",
+        "moet",
+        "ik",
+        "overstappen"
+       ]
       }
      ]
     }
@@ -869,7 +913,7 @@
      "t": "list",
      "items": [
       "<b>met</b>: by. <i>met de trein</i>, by train; <i>met de fiets</i>, by bike; <i>met de bus</i>, by bus",
-      "<b>te voet</b>, <b>lopend</b>: on foot",
+      "<b>lopend</b>, <b>te voet</b>: on foot (te voet sounds formal)",
       "<b>van</b>: from; <b>naar</b>: to"
      ]
     },
@@ -881,7 +925,7 @@
        "en": "I go to Zutphen by train."
       },
       {
-       "x": "Zij gaat te voet naar het station.",
+       "x": "Zij gaat lopend naar het station.",
        "en": "She walks to the station."
       },
       {
@@ -1033,7 +1077,7 @@
     "it: hem for a de-word, het for a het-word",
     "Before niet: Ik zie hem niet.",
     "know a person or place, know a fact: kennen, weten",
-    "by train, on foot: met de trein, te voet"
+    "by train, on foot: met de trein, lopend"
    ],
    "sets": [
     {
@@ -1148,15 +1192,15 @@
       },
       {
        "en": "She walks to the station.",
-       "x": "Zij gaat te voet naar het station.",
+       "x": "Zij gaat lopend naar het station.",
        "alts": [
+        "Zij gaat te voet naar het station.",
         "Ze gaat te voet naar het station.",
         "Zij loopt naar het station.",
         "Ze loopt naar het station.",
-        "Zij gaat lopend naar het station.",
         "Ze gaat lopend naar het station."
        ],
-       "why": "Te voet = on foot."
+       "why": "Lopend or te voet = on foot."
       },
       {
        "en": "The train leaves from platform two.",
@@ -1226,6 +1270,7 @@
    "id": "a1-07-story",
    "title": "The mark of the swan",
    "band": "A1",
+   "recap": "The phone rings every Sunday at eight. Mevrouw Bos listens and says nothing. On her key ring there is a very small key. It goes into the lock of the blue cupboard, but it does not turn.",
    "paras": [
     [
      {
@@ -1525,11 +1570,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-07-t2",
+   "id": "a1-07-h1",
    "title": "On the platform",
    "band": "A1",
+   "kind": "report",
+   "speakersNote": "An announcement read out over the speakers at a Dutch station.",
    "paras": [
     [
      {
@@ -1602,32 +1651,67 @@
    ],
    "questions": [
     {
-     "q": "Where does the train to Deventer leave from?",
+     "q": "From which platform does the first train leave today?",
      "options": [
-      "Platform one",
       "Platform two",
       "Platform three",
-      "Platform four"
+      "Platform five"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "What must travellers to Zwolle do?",
+     "q": "On which side can you get off?",
      "options": [
-      "Change trains in Deventer",
-      "Get off at the bridge",
-      "Take the bus",
-      "Wait for the guard"
+      "The right",
+      "The left",
+      "The front"
      ],
      "answer": 0
     },
     {
-     "q": "What does the sign tell you not to do?",
-     "accept": [
-      "smoke",
-      "to smoke",
-      "not smoke on the platform"
-     ]
+     "q": "Where should people wait?",
+     "options": [
+      "On the platform edge",
+      "Behind the yellow line",
+      "In the waiting room"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "At what time does the train for Arnhem leave?",
+     "options": [
+      "Twenty to twelve",
+      "Ten past twelve",
+      "Half past eleven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "From which platform does the Arnhem train leave?",
+     "options": [
+      "Platform three",
+      "Platform one",
+      "Platform two"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where can you buy a ticket?",
+     "options": [
+      "In the station",
+      "On the train",
+      "At the shop"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You want to go to Zwolle. What must you do?",
+     "options": [
+      "Take the Arnhem train",
+      "Buy a ticket on the train",
+      "Change trains in Deventer"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1832,6 +1916,97 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-07-k1",
+   "title": "Asking the way",
+   "brief": "You are in a Dutch town and at a station. Ask for help and say what you must do. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Goedemiddag. Zoekt u iets?",
+     "en": "Good afternoon. Are you looking for something?",
+     "hints": [
+      "Ja, ...",
+      "Goedemiddag, ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, waar is de Kerkstraat?",
+       "en": "Yes, where is the Kerkstraat?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Nee, dank u wel.",
+       "en": "No, thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger if he can help you.",
+     "hints": [
+      "Kunt u ...",
+      "Mag ik ..."
+     ],
+     "model": [
+      {
+       "x": "Kunt u mij helpen?",
+       "en": "Can you help me?"
+      }
+     ]
+    },
+    {
+     "x": "Ken je Zutphen?",
+     "en": "Do you know Zutphen?",
+     "hints": [
+      "Ja, ik ken ...",
+      "Nee, ik ken ... niet"
+     ],
+     "model": [
+      {
+       "x": "Nee, ik ken Zutphen niet.",
+       "en": "No, I do not know Zutphen."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ja, ik ken Zutphen een beetje.",
+       "en": "Yes, I know Zutphen a little."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask where you have to change trains.",
+     "hints": [
+      "Waar moet ...",
+      "... overstappen?"
+     ],
+     "model": [
+      {
+       "x": "Waar moet ik overstappen?",
+       "en": "Where do I have to change?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have to get up early.",
+     "hints": [
+      "Ik moet ...",
+      "Ik moet vroeg ..."
+     ],
+     "model": [
+      {
+       "x": "Ik moet vroeg opstaan.",
+       "en": "I have to get up early."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-07-w1",
@@ -1981,6 +2156,13 @@
    "lesson": "a1-07-l2",
    "alts": [
     "Morgen moet ik vroeg opstaan."
+   ],
+   "chips": [
+    "ik",
+    "moet",
+    "morgen",
+    "vroeg",
+    "opstaan"
    ]
   },
   {
@@ -2065,7 +2247,21 @@
    "kind": "order",
    "en": "We go to Zutphen by train.",
    "x": "Wij gaan met de trein naar Zutphen.",
-   "lesson": "a1-07-l3"
+   "lesson": "a1-07-l3",
+   "alts": [
+    "We gaan met de trein naar Zutphen.",
+    "Wij gaan naar Zutphen met de trein.",
+    "We gaan naar Zutphen met de trein."
+   ],
+   "chips": [
+    "wij",
+    "gaan",
+    "met",
+    "de",
+    "trein",
+    "naar",
+    "Zutphen"
+   ]
   },
   {
    "kind": "choose",
@@ -2091,7 +2287,9 @@
     "Zij fietst naar het werk.",
     "Ze fietst naar het werk.",
     "Zij gaat met de fiets naar haar werk.",
-    "Ze gaat met de fiets naar haar werk."
+    "Ze gaat met de fiets naar haar werk.",
+    "Ze gaat op de fiets naar haar werk.",
+    "Zij gaat op de fiets naar haar werk."
    ],
    "why": "Met is the word for by with a vehicle.",
    "lesson": "a1-07-l3"

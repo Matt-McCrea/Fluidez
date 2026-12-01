@@ -489,7 +489,7 @@
     {
      "kind": "gap",
      "title": "She asked me",
-     "help": "Report the question in brackets.",
+     "help": "Report the question in brackets. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "D'fhiafraigh sí díom ___ ann. (An mbeidh tú ann?)",
@@ -544,6 +544,18 @@
        "x": "an mbeadh",
        "en": "I wasn't sure if he would be in time.",
        "why": "Will becomes would: an mbeadh."
+      },
+      {
+       "q": "Dúirt sí i gcogar go raibh an ___ rúnda. (code)",
+       "x": "cód",
+       "en": "She said in a whisper that the code was secret.",
+       "why": "Code: cód."
+      },
+      {
+       "q": "Is dóigh liom gur ___ í. (liar)",
+       "x": "bréagadóir",
+       "en": "I think that she is a liar.",
+       "why": "Liar: bréagadóir."
       }
      ]
     },
@@ -1116,8 +1128,24 @@
        "x": "uirthi",
        "en": "She failed biology.",
        "why": "Teip ar, and ar + her is uirthi."
+      },
+      {
+       "q": "Níl ann ach ___. (gossip)",
+       "x": "béadán",
+       "en": "It's only gossip.",
+       "why": "Gossip: béadán.",
+       "alts": [
+        "cúlchaint"
+       ]
+      },
+      {
+       "q": "Gheall mé di go mbeimis ___. (punctual)",
+       "x": "poncúil",
+       "en": "I promised her that we would be punctual.",
+       "why": "Punctual: poncúil."
       }
-     ]
+     ],
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English."
     },
     {
      "kind": "gap",
@@ -1775,7 +1803,7 @@
        "q": "Bhí gach iarrthóir ___ láthair.",
        "x": "i",
        "en": "Every candidate was present.",
-       "why": "In the present, use i láthair."
+       "why": "Present, at a place, is i láthair."
       },
       {
        "q": "Níl cleachtadh agam ___ an méarchlár seo.",
@@ -1788,8 +1816,15 @@
        "x": "dom",
        "en": "The job would suit me.",
        "why": "Oir do."
+      },
+      {
+       "q": "Chun an fhírinne a rá, táim ___. (doubtful)",
+       "x": "amhrasach",
+       "en": "To tell the truth, I'm doubtful.",
+       "why": "Doubtful: amhrasach."
       }
-     ]
+     ],
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English."
     },
     {
      "kind": "type",
@@ -1868,7 +1903,7 @@
         "Nílim cinnte an dtuigim an cheist.",
         "Níl mé cinnte an dtuigim an cheist sin."
        ],
-       "why": "An dtuigim means If I understand."
+       "why": "If I understand, after níl mé cinnte: an dtuigim."
       },
       {
        "en": "My pronunciation is improving.",
@@ -3729,7 +3764,7 @@
     "Níl mé cinnte ar thuigim."
    ],
    "answer": 1,
-   "why": "An dtuigim means If I understand.",
+   "why": "If I understand, after níl mé cinnte: an dtuigim.",
    "lesson": "b1-14-l3"
   },
   {

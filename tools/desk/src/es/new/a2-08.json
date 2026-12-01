@@ -1,0 +1,645 @@
+{
+ "canDo": [
+  "make a complaint in a shop, a hotel or a restaurant"
+ ],
+ "lessons": [
+  {
+   "after": "gn-conversacion-transaccional-a2",
+   "lesson": {
+    "id": "nw-reclamo-a2",
+    "title": "Making a complaint",
+    "te": "Hacer un reclamo",
+    "canDo": "say what is wrong in a shop, a hotel or a restaurant, and ask for a change or your money back",
+    "intro": "To complain, say what is wrong and then what you want: another one, a repair or your money back.",
+    "words": [
+     {
+      "x": "el reclamo",
+      "en": "the complaint"
+     },
+     {
+      "x": "dañado",
+      "en": "broken, out of order"
+     },
+     {
+      "x": "roto",
+      "en": "broken, torn"
+     },
+     {
+      "x": "sucio",
+      "en": "dirty"
+     },
+     {
+      "x": "el ruido",
+      "en": "the noise"
+     },
+     {
+      "x": "equivocado",
+      "en": "wrong"
+     },
+     {
+      "x": "el error",
+      "en": "the mistake"
+     },
+     {
+      "x": "la factura",
+      "en": "the bill, the receipt"
+     },
+     {
+      "x": "la garantía",
+      "en": "the guarantee"
+     },
+     {
+      "x": "cambiar",
+      "en": "to change, to exchange"
+     },
+     {
+      "x": "devolver la plata",
+      "en": "to give the money back"
+     },
+     {
+      "x": "arreglar",
+      "en": "to fix"
+     },
+     {
+      "x": "cobrar de más",
+      "en": "to overcharge"
+     },
+     {
+      "x": "faltar",
+      "en": "to be missing"
+     },
+     {
+      "x": "el botón",
+      "en": "the button"
+     },
+     {
+      "x": "el administrador / la administradora",
+      "en": "the manager"
+     },
+     {
+      "x": "la devolución",
+      "en": "the refund, the return"
+     },
+     {
+      "x": "enseguida",
+      "en": "right away"
+     },
+     {
+      "x": "¡Qué pena con usted!",
+      "en": "I'm so sorry (Colombia, polite)"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Starting"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Disculpe, tengo un problema con este celular</i>: Excuse me, I have a problem with this phone",
+       "<i>Qué pena con usted, pero la cuenta está mal</i>: I'm sorry, but the bill is wrong (a polite way to start in Colombia)",
+       "<i>Vengo a hacer un reclamo</i>: I've come to make a complaint"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In a shop"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Lo compré ayer y no funciona</i>: I bought it yesterday and it doesn't work",
+       "<i>Está roto, está dañado</i>: It's broken",
+       "<i>Le falta un botón</i>: It has a button missing",
+       "<i>Es la talla equivocada</i>: It's the wrong size",
+       "<i>Todavía tiene garantía</i>: It's still under guarantee"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In a hotel or a restaurant"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>La habitación está sucia</i>: The room is dirty",
+       "<i>Hay mucho ruido y no pude dormir</i>: It's very noisy and I couldn't sleep",
+       "<i>Pedí pescado y me trajeron pollo</i>: I ordered fish and they brought me chicken",
+       "<i>Nosotros no pedimos esto</i>: We didn't order this",
+       "<i>Nos cobraron de más</i>: They overcharged us"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What you want"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Me lo puede cambiar?</i>: Can you change it for me?",
+       "<i>¿Me pueden devolver la plata?</i>: Can I have my money back?",
+       "<i>¿Lo pueden arreglar?</i>: Can you fix it?",
+       "<i>¿Me puede cambiar de habitación?</i>: Can you move me to another room?",
+       "<i>Quisiera hablar con el administrador</i>: I'd like to speak to the manager"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What they say"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Tiene la factura?</i>: Do you have the receipt?",
+       "<i>Tiene razón, qué pena con usted</i>: You're right, I'm so sorry",
+       "<i>Se lo cambiamos enseguida</i>: We'll change it for you right away",
+       "<i>No hacemos devoluciones de dinero</i>: We don't give refunds",
+       "<i>Le damos un bono</i>: We'll give you a voucher"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "A conversation"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Vendedor: Buenas tardes, ¿en qué le puedo ayudar?",
+        "en": "Salesman: Good afternoon, how can I help you?"
+       },
+       {
+        "x": "Laura: Qué pena con usted, pero tengo un problema con estos audífonos.",
+        "en": "Laura: I'm sorry, but I have a problem with these headphones."
+       },
+       {
+        "x": "Vendedor: Cuénteme, ¿qué pasó?",
+        "en": "Salesman: Tell me, what happened?"
+       },
+       {
+        "x": "Laura: Los compré el sábado y no funcionan.",
+        "en": "Laura: I bought them on Saturday and they don't work."
+       },
+       {
+        "x": "Vendedor: ¿Tiene la factura?",
+        "en": "Salesman: Do you have the receipt?"
+       },
+       {
+        "x": "Laura: Sí, aquí está. ¿Me pueden devolver la plata?",
+        "en": "Laura: Yes, here it is. Can I have my money back?"
+       },
+       {
+        "x": "Vendedor: Qué pena, no hacemos devoluciones de dinero, pero se los cambiamos.",
+        "en": "Salesman: I'm sorry, we don't give refunds, but we'll change them for you."
+       },
+       {
+        "x": "Laura: Bueno, entonces cámbiemelos, por favor.",
+        "en": "Laura: All right, then change them for me, please."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Le falta dos botones</i> is wrong. The verb matches what is missing: <i>Le faltan dos botones</i>.",
+       "<i>Volver</i> is to come back. To take something back or give it back is <i>devolver</i>: <i>Quiero devolver esta camisa</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Pedí una sopa y me trajeron una ensalada.",
+        "en": "I ordered a soup and they brought me a salad."
+       },
+       {
+        "x": "A esta camisa le falta un botón.",
+        "en": "This shirt has a button missing."
+       },
+       {
+        "x": "El aire acondicionado está dañado. ¿Lo pueden arreglar?",
+        "en": "The air conditioning is broken. Can you fix it?"
+       },
+       {
+        "x": "En la cuenta hay un error: no pedimos postre.",
+        "en": "There's a mistake in the bill: we didn't order dessert."
+       },
+       {
+        "x": "Quisiera hablar con la administradora, por favor.",
+        "en": "I'd like to speak to the manager, please."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "It doesn't work: No funciona. Está dañado.",
+     "Can you change it for me?: ¿Me lo puede cambiar?",
+     "Can I have my money back?: ¿Me pueden devolver la plata?",
+     "They overcharged us: Nos cobraron de más."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What does Laura want?",
+        "options": [
+         "Her money back",
+         "A bigger size",
+         "The guarantee"
+        ],
+        "answer": 0,
+        "x": "¿Me pueden devolver la plata?",
+        "why": "Devolver la plata = to give the money back."
+       },
+       {
+        "q": "What's wrong with the shirt?",
+        "options": [
+         "It has a hole",
+         "A button is missing",
+         "It's the wrong size"
+        ],
+        "answer": 1,
+        "x": "A esta camisa le falta un botón.",
+        "why": "Faltar = to be missing."
+       },
+       {
+        "q": "What happened in the restaurant?",
+        "options": [
+         "They paid too little",
+         "They couldn't pay",
+         "They paid too much"
+        ],
+        "answer": 2,
+        "x": "Nos cobraron de más.",
+        "why": "Cobrar de más = to overcharge."
+       },
+       {
+        "q": "The assistant says this. What will happen?",
+        "options": [
+         "You get another one",
+         "You get your money",
+         "You get nothing"
+        ],
+        "answer": 0,
+        "x": "Se lo cambiamos enseguida.",
+        "why": "Cambiar = to change, to exchange."
+       },
+       {
+        "q": "What did Diego order?",
+        "options": [
+         "Chicken",
+         "Fish",
+         "Soup"
+        ],
+        "answer": 1,
+        "x": "Pedí pescado y me trajeron pollo.",
+        "why": "Pedí = I ordered."
+       },
+       {
+        "q": "What does the assistant ask for?",
+        "options": [
+         "Your phone number",
+         "The guarantee",
+         "The receipt"
+        ],
+        "answer": 2,
+        "x": "¿Tiene la factura?",
+        "why": "La factura = the receipt."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "dañado",
+        "en": "broken, out of order"
+       },
+       {
+        "x": "sucio",
+        "en": "dirty"
+       },
+       {
+        "x": "el ruido",
+        "en": "the noise"
+       },
+       {
+        "x": "la factura",
+        "en": "the receipt"
+       },
+       {
+        "x": "la garantía",
+        "en": "the guarantee"
+       },
+       {
+        "x": "arreglar",
+        "en": "to fix"
+       },
+       {
+        "x": "cobrar",
+        "en": "to charge"
+       },
+       {
+        "x": "enseguida",
+        "en": "right away"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "I bought it yesterday and it doesn't work. (a phone)",
+        "x": "Lo compré ayer y no funciona.",
+        "alts": [
+         "Lo compré ayer y no sirve.",
+         "Ayer lo compré y no funciona.",
+         "Ayer lo compré y no sirve."
+        ]
+       },
+       {
+        "en": "Can you change it for me? (a phone; formal)",
+        "x": "¿Me lo puede cambiar?",
+        "alts": [
+         "¿Me lo pueden cambiar?",
+         "¿Me lo podría cambiar?",
+         "¿Me lo podrían cambiar?",
+         "¿Puede cambiármelo?",
+         "¿Pueden cambiármelo?",
+         "¿Podría cambiármelo?",
+         "¿Podrían cambiármelo?",
+         "¿Me lo cambia?",
+         "¿Me lo cambian?"
+        ]
+       },
+       {
+        "en": "I ordered fish and they brought me chicken.",
+        "x": "Pedí pescado y me trajeron pollo.",
+        "alts": [
+         "Yo pedí pescado y me trajeron pollo.",
+         "Pedí el pescado y me trajeron el pollo."
+        ]
+       },
+       {
+        "en": "Can I have my money back? (to a shop)",
+        "x": "¿Me pueden devolver la plata?",
+        "alts": [
+         "¿Me pueden devolver el dinero?",
+         "¿Me puede devolver la plata?",
+         "¿Me puede devolver el dinero?",
+         "¿Me podrían devolver la plata?",
+         "¿Me podrían devolver el dinero?",
+         "¿Me podría devolver la plata?",
+         "¿Me podría devolver el dinero?",
+         "¿Pueden devolverme la plata?",
+         "¿Pueden devolverme el dinero?",
+         "¿Puede devolverme la plata?",
+         "¿Puede devolverme el dinero?",
+         "¿Podrían devolverme la plata?",
+         "¿Podrían devolverme el dinero?",
+         "¿Podría devolverme la plata?",
+         "¿Podría devolverme el dinero?",
+         "¿Me devuelven la plata?",
+         "¿Me devuelven el dinero?",
+         "¿Me devuelve la plata?",
+         "¿Me devuelve el dinero?"
+        ]
+       },
+       {
+        "en": "This shirt has a button missing.",
+        "x": "A esta camisa le falta un botón.",
+        "alts": [
+         "Le falta un botón a esta camisa.",
+         "Esta camisa no tiene un botón."
+        ]
+       },
+       {
+        "en": "I'd like to speak to the manager.",
+        "x": "Quisiera hablar con el administrador.",
+        "alts": [
+         "Quisiera hablar con la administradora.",
+         "Quisiera hablar con el gerente.",
+         "Quisiera hablar con la gerente.",
+         "Quisiera hablar con el encargado.",
+         "Quisiera hablar con la encargada.",
+         "Me gustaría hablar con el administrador.",
+         "Me gustaría hablar con la administradora.",
+         "Me gustaría hablar con el gerente.",
+         "Me gustaría hablar con la gerente.",
+         "Me gustaría hablar con el encargado.",
+         "Me gustaría hablar con la encargada.",
+         "Quería hablar con el administrador.",
+         "Quería hablar con la administradora.",
+         "Quería hablar con el gerente.",
+         "Quería hablar con la gerente.",
+         "Quería hablar con el encargado.",
+         "Quería hablar con la encargada.",
+         "Quiero hablar con el administrador.",
+         "Quiero hablar con la administradora.",
+         "Quiero hablar con el gerente.",
+         "Quiero hablar con la gerente.",
+         "Quiero hablar con el encargado.",
+         "Quiero hablar con la encargada."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "It's very noisy and I couldn't sleep.",
+        "x": "Hay mucho ruido y no pude dormir.",
+        "chips": [
+         "hay",
+         "mucho",
+         "ruido",
+         "y",
+         "no",
+         "pude",
+         "dormir"
+        ]
+       },
+       {
+        "en": "There's a mistake in the bill.",
+        "x": "En la cuenta hay un error.",
+        "alts": [
+         "Hay un error en la cuenta."
+        ],
+        "chips": [
+         "en",
+         "la",
+         "cuenta",
+         "hay",
+         "un",
+         "error"
+        ]
+       },
+       {
+        "en": "We don't give refunds.",
+        "x": "No hacemos devoluciones de dinero.",
+        "chips": [
+         "no",
+         "hacemos",
+         "devoluciones",
+         "de",
+         "dinero"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "Something you bought doesn't work, or your hotel room has a problem. Write what you say: start politely, say what is wrong, and say what you want.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "disculpe",
+           "qué pena",
+           "perdón",
+           "buenas",
+           "buenos"
+          ],
+          "label": "a polite start: disculpe, qué pena con usted"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "no funciona",
+           "dañad",
+           "rot",
+           "suci",
+           "ruido",
+           "falta",
+           "equivocad",
+           "no hay",
+           "error",
+           "mal",
+           "problema"
+          ],
+          "label": "what is wrong"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "puede",
+           "pueden",
+           "podría",
+           "quisiera",
+           "quiero",
+           "cambia",
+           "devuelve"
+          ],
+          "label": "what you want: ¿Me lo puede cambiar?"
+         }
+        ],
+        "model": "Buenas noches. Qué pena con usted, pero tengo un problema: en mi habitación hay mucho ruido y la ducha no funciona. ¿Me puede cambiar de habitación, por favor?"
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "The bill has something you didn't order. What do you say?",
+        "options": [
+         "Nosotros no pedimos esto.",
+         "Nosotros no pagamos nunca.",
+         "Nosotros no perdimos esto."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "\"Can you change it for me?\" (a jacket): which one?",
+        "options": [
+         "¿Me lo puede cambiar?",
+         "¿Me la puede cambiar?",
+         "¿Le puede cambiar?"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"Two buttons are missing\": which one?",
+        "options": [
+         "Le falta dos botones.",
+         "Le falto dos botones.",
+         "Le faltan dos botones."
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "What is the problem?",
+     "options": [
+      "The room is dirty",
+      "The room is noisy",
+      "The room is cold"
+     ],
+     "answer": 0,
+     "x": "Disculpe, la habitación está sucia."
+    },
+    {
+     "kind": "choose",
+     "q": "They charged you too much. What do you say?",
+     "options": [
+      "Me pagaron de más.",
+      "Me cobraron de más.",
+      "Me dieron de más."
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "type",
+     "en": "I'm sorry, but the bill is wrong. (formal, Colombia)",
+     "x": "Qué pena con usted, pero la cuenta está mal.",
+     "alts": [
+      "Qué pena con usted, pero la cuenta está equivocada.",
+      "Qué pena con usted, pero la cuenta está errada.",
+      "Qué pena, pero la cuenta está mal.",
+      "Qué pena, pero la cuenta tiene un error.",
+      "Qué pena, pero hay un error en la cuenta.",
+      "Disculpe, pero la cuenta está mal.",
+      "Disculpe, pero la cuenta tiene un error.",
+      "Disculpe, pero hay un error en la cuenta.",
+      "Perdón, pero la cuenta está mal.",
+      "Perdón, pero la cuenta tiene un error.",
+      "Perdón, pero hay un error en la cuenta.",
+      "Qué pena con usted, pero la cuenta tiene un error.",
+      "Qué pena con usted, pero hay un error en la cuenta.",
+      "Perdone, pero la cuenta está mal.",
+      "Perdone, pero la cuenta tiene un error.",
+      "Perdone, pero hay un error en la cuenta."
+     ]
+    }
+   ]
+  }
+ ]
+}

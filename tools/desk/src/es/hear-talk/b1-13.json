@@ -1,0 +1,177 @@
+{
+ "hear": {
+  "from": "p-tren-nocturno-b1",
+  "title": "A night at the station",
+  "kind": "talk",
+  "speakersNote": "A traveller tells what happened to her one night at a railway station.",
+  "questions": [
+   {
+    "q": "What had happened when she reached the station?",
+    "options": [
+     "The station was closed",
+     "The train had not yet arrived",
+     "The train had already left"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How often had she missed this train that month?",
+    "options": [
+     "Once before",
+     "This was the second time",
+     "It was the third time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the next train?",
+    "options": [
+     "At six in the morning",
+     "At midnight exactly",
+     "At noon the next day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why had the older woman missed the same train three times?",
+    "options": [
+     "She always got to the station late",
+     "She fell asleep reading",
+     "She mixed up the platforms"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did they do while waiting?",
+    "options": [
+     "They laughed and shared a coffee",
+     "They each read in silence",
+     "They asked the guard for a hotel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the speaker promise herself?",
+    "options": [
+     "To stop travelling at night",
+     "To buy a new alarm clock",
+     "To arrive an hour early"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-13-k1",
+  "title": "Telling and explaining",
+  "brief": "You will be asked to tell about a weekend, explain something and give information in order. Say three or four sentences, with words like primero, por último.",
+  "prompts": [
+   {
+    "x": "¿Qué hiciste el sábado?",
+    "en": "What did you do on Saturday? (to a friend)",
+    "hints": [
+     "El fin de semana pasado",
+     "De repente",
+     "Al final"
+    ],
+    "model": [
+     {
+      "x": "El fin de semana pasado fui de paseo a la montaña.",
+      "en": "Last weekend I went on a trip to the mountains."
+     },
+     {
+      "x": "Hacía un poco de frío, pero el cielo estaba despejado.",
+      "en": "It was a bit cold, but the sky was clear."
+     },
+     {
+      "x": "De repente empezó a llover, así que tuvimos que bajar más rápido.",
+      "en": "Suddenly it started to rain, so we had to come down faster."
+     },
+     {
+      "x": "Al final, todo salió bien.",
+      "en": "In the end, it all worked out."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué es una cédula?",
+    "en": "What is a cédula?",
+    "hints": [
+     "Es decir",
+     "Se parece a",
+     "Se trata de"
+    ],
+    "model": [
+     {
+      "x": "La cédula es el documento de identidad de Colombia, es decir, la tarjeta que dice quién eres. Es de plástico y tiene tu foto y un número.",
+      "en": "The cédula is Colombia's identity document, that is, the card that says who you are. It is made of plastic and has your photo and a number."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué documentos necesito?",
+    "en": "What documents do I need?",
+    "hints": [
+     "Primero",
+     "Segundo",
+     "Por último"
+    ],
+    "model": [
+     {
+      "x": "Necesitas tres cosas. Primero, el pasaporte; segundo, una foto; por último, el pago.",
+      "en": "You need three things. First, your passport; second, a photo; last, the payment."
+     }
+    ]
+   },
+   {
+    "x": "¿Y has comido ajiaco?",
+    "en": "And have you eaten ajiaco?",
+    "hints": [
+     "Sí, se trata de",
+     "En cuanto a",
+     "Me gusta"
+    ],
+    "model": [
+     {
+      "x": "Me gusta la comida colombiana, por ejemplo el ajiaco.",
+      "en": "I like Colombian food, for example ajiaco."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, es una sopa de pollo y papa. Se trata de un plato de Bogotá, y es muy rico.",
+      "en": "Yes, it's a chicken and potato soup. It's a dish from Bogotá, and it's very tasty."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Start a short talk by asking the audience whether they knew that thirty per cent of rubbish is really recycled.",
+    "hints": [
+     "¿Sabían que...?",
+     "el treinta por ciento"
+    ],
+    "model": [
+     {
+      "x": "¿Sabían que el treinta por ciento de la basura se recicla de verdad?",
+      "en": "Did you know only thirty percent of waste actually gets recycled?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Start a letter to a friend by asking how he is, and say you hope he is well.",
+    "hints": [
+     "¿Cómo estás?",
+     "Espero que"
+    ],
+    "model": [
+     {
+      "x": "¿Cómo estás? Espero que estés muy bien.",
+      "en": "How are you? I hope you're very well. (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

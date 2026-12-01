@@ -44,6 +44,9 @@ window.Profile = (function () {
   }
   function placed() { return !!load().placed; }
   function markPlaced() { load().placed = true; save(); }
+  /* The level a test found: the bands below it count as known (the app's items file). A level chosen by hand credits nothing. */
+  function credit() { var b = load().credit; return BANDS.indexOf(b) === -1 ? BANDS[0] : b; }
+  function setCredit(b) { load().credit = BANDS.indexOf(b) === -1 ? undefined : b; save(); }
   function all() { return BANDS.map(function (b) { return { name: b, label: LABEL[b], en: EN[b] }; }); }
   function params() { return { cefr: current() }; }
   /* One rule for the app's own words, at every level: English first (the Irish stands beside it where it is
@@ -51,6 +54,6 @@ window.Profile = (function () {
   function term(ga, en) { return en; }
   function _reset() { mem = null; }
 
-  return { current: current, set: set, placed: placed, markPlaced: markPlaced, all: all,
+  return { current: current, set: set, placed: placed, markPlaced: markPlaced, credit: credit, setCredit: setCredit, all: all,
     params: params, term: term, _reset: _reset };
 })();

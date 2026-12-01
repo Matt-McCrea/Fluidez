@@ -72,6 +72,7 @@
     });
     function phrase(adj, noun, g, pl) {
       var n = pl ? noun.pl : noun.fr, a = pl ? (g === 'm' ? adj.mpl : adj.fpl) : (g === 'm' ? adj.fr : adj.fem), before = !!BEFORE[adj.fr];
+      if (before && !pl && g === 'm' && vowelStart(n)) { var BEL = { beau: 'bel', nouveau: 'nouvel', vieux: 'vieil' }[adj.fr]; if (BEL) a = BEL; }
       var first = before ? a : n, art_, alts = [];
       if (art === 'indef') art_ = pl ? 'des' : g === 'm' ? 'un' : 'une';
       else art_ = pl ? 'les' : vowelStart(first) ? 'l\'' : g === 'm' ? 'le' : 'la';

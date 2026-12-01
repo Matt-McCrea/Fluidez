@@ -144,7 +144,7 @@
       if (ch === 'ة') { out += vow ? 't' + vow : ''; if (!vow && !/a$/.test(out)) out += 'a'; continue; }
       var cons = CONS[ch];
       if (cons === undefined) { out += ch; continue; }
-      if (atStart && cons === 'ʾ' && !prefix) cons = '';          // anā, not ʾanā
+      if (atStart && cons === 'ʾ') cons = '';          // anā, not ʾanā; al-akl, not al-ʾakl, as on the desk
       out += dbl ? cons + cons : cons;
       out += vow;
       last = ch;

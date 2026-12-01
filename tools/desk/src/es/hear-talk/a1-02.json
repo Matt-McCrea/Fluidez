@@ -1,0 +1,177 @@
+{
+ "hear": {
+  "from": "p-a1-rel-vecino-nuevo",
+  "title": "On the stairs",
+  "kind": "conversation",
+  "speakersNote": "Two people meet inside an apartment building. One of them is carrying something.",
+  "questions": [
+   {
+    "q": "What is Daniel carrying?",
+    "options": [
+     "A suitcase",
+     "A big box",
+     "A bag of shopping"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What can you tell about Daniel at the start?",
+    "options": [
+     "He has just moved in",
+     "He has lived there for years",
+     "He works in the building"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Daniel ask Marta?",
+    "options": [
+     "Whether there is a shop nearby",
+     "Where the post office is",
+     "What time the building closes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the shop?",
+    "options": [
+     "Next to the stairs",
+     "In the square",
+     "On the third floor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Daniel's family in the city?",
+    "options": [
+     "His wife and son",
+     "His brother and father",
+     "His sister and mother"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Daniel's last goodbye suggest?",
+    "options": [
+     "He is annoyed with her",
+     "He wants to meet soon",
+     "He is leaving the city"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-02-k1",
+  "title": "Questions and not understanding",
+  "brief": "Answer a few questions about yourself, then practise asking for help when you do not understand. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "Buenos días, ¿a qué se dedica usted?",
+    "en": "Good morning, what do you do?",
+    "hints": [
+     "Soy ...",
+     "Trabajo en ..."
+    ],
+    "model": [
+     {
+      "x": "Soy estudiante.",
+      "en": "I'm a student."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Trabajo en un banco.",
+      "en": "I work in a bank."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué estudias?",
+    "en": "What do you study?",
+    "hints": [
+     "Estudio ...",
+     "Estudio ... para ..."
+    ],
+    "model": [
+     {
+      "x": "Estudio español para trabajar en Chile.",
+      "en": "I study Spanish to work in Chile."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Estudio español porque quiero vivir aquí.",
+      "en": "I study Spanish because I want to live here."
+     }
+    ]
+   },
+   {
+    "x": "¿Trabajas aquí?",
+    "en": "Do you work here?",
+    "hints": [
+     "Sí, ...",
+     "No, ..."
+    ],
+    "model": [
+     {
+      "x": "No, estudio.",
+      "en": "No, I study."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?",
+    "hints": [
+     "Vivo en ...",
+     "Vivo aquí"
+    ],
+    "model": [
+     {
+      "x": "Vivo en Bogotá.",
+      "en": "I live in Bogotá."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say you do not understand, and ask a friend to say it again.",
+    "hints": [
+     "No ...",
+     "Perdón, ¿puedes ...?"
+    ],
+    "model": [
+     {
+      "x": "No entiendo.",
+      "en": "I don't understand."
+     },
+     {
+      "x": "Perdón, ¿puedes repetir?",
+      "en": "Sorry, can you say that again?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Más despacio, por favor.",
+      "en": "Slower, please."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask what a word means.",
+    "hints": [
+     "¿Qué ...?",
+     "¿Qué significa ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué significa esta palabra?",
+      "en": "What does this word mean?"
+     }
+    ]
+   }
+  ]
+ }
+}

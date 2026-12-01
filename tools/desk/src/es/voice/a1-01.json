@@ -249,11 +249,11 @@
       "why": "Soy de = I'm from."
      },
      {
-      "q": "What's her name?",
+      "q": "What does she say after her name?",
       "options": [
-       "Laura",
-       "Mucho",
-       "Gusto"
+       "Nice to meet you",
+       "See you tomorrow",
+       "How are you?"
       ],
       "answer": 0,
       "x": "Me llamo Laura. Mucho gusto.",
@@ -377,31 +377,6 @@
       "answer": 2
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¿Cómo te ___? (What is your name?)",
-      "x": "llamas"
-     },
-     {
-      "q": "Soy ___ Toronto. (I am from Toronto.)",
-      "x": "de"
-     },
-     {
-      "q": "Me llamo Laura. Mucho ___. (Nice to meet you.)",
-      "x": "gusto"
-     },
-     {
-      "q": "___ aprender español. (I want to learn Spanish.)",
-      "x": "Quiero",
-      "alts": [
-       "quiero"
-      ]
-     }
-    ]
    }
   ],
   "te": "Hola, soy…",
@@ -423,11 +398,11 @@
    [
     "Laura asks you this. What does she want to know?|Where you are from|What your name is|Where you live now",
     {
-     "q": "What's her name?",
+     "q": "What does she say after her name?",
      "options": [
-      "Laura",
-      "Mucho",
-      "Gusto"
+      "Nice to meet you",
+      "See you tomorrow",
+      "How are you?"
      ],
      "answer": 0,
      "x": "Me llamo Laura. Mucho gusto.",
@@ -917,32 +892,6 @@
        }
       ],
       "model": "Mi ciudad es muy diferente y normalmente es tranquila."
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "la ___ (the conversation)",
-      "x": "conversación"
-     },
-     {
-      "q": "la ___ (the university)",
-      "x": "universidad"
-     },
-     {
-      "q": "Es ___ diferente. (It is really different.)",
-      "x": "realmente"
-     },
-     {
-      "q": "un actor ___ (a famous actor)",
-      "x": "famoso"
-     },
-     {
-      "q": "un lugar ___ (a public place)",
-      "x": "público"
      }
     ]
    }
@@ -1582,20 +1531,6 @@
       "answer": 0
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¿Dónde ___ tú? (vivir)",
-      "x": "vives"
-     },
-     {
-      "q": "Yo ___ español todos los días. (hablar)",
-      "x": "hablo"
-     }
-    ]
    }
   ],
   "te": "El presente",
@@ -2058,26 +1993,6 @@
        "Hola señor Pérez:"
       ],
       "answer": 0
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Muy bien, gracias, ¿y ___?",
-      "x": "tú",
-      "alts": [
-       "usted"
-      ]
-     },
-     {
-      "q": "___ Antonio, (carta informal)",
-      "x": "Querido",
-      "alts": [
-       "querido"
-      ]
      }
     ]
    }
@@ -2555,52 +2470,6 @@
     ]
    },
    {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "No, señora, ___ canadiense.",
-      "x": "soy",
-      "en": "No, ma'am, I'm Canadian."
-     },
-     {
-      "q": "___ señor es ingeniero.",
-      "x": "El",
-      "en": "The gentleman is an engineer."
-     },
-     {
-      "q": "Soy estudiante, pero ___.",
-      "x": "trabajo en un café",
-      "en": "I'm a student, but I work in a café."
-     },
-     {
-      "q": "___ leche es de la señora.",
-      "x": "La",
-      "en": "The milk is the lady's."
-     },
-     {
-      "q": "No ___ urgente; es típico del jefe.",
-      "x": "es",
-      "en": "It's not urgent; it's typical of the boss."
-     },
-     {
-      "q": "___ contento en Bogotá.",
-      "x": "Estoy",
-      "en": "I'm happy in Bogotá."
-     },
-     {
-      "q": "A las seis y diez, el pan ya ___ en el café.",
-      "x": "está",
-      "en": "At ten past six, the bread is already in the café."
-     },
-     {
-      "q": "Los clientes de hoy están muy ___.",
-      "x": "tranquilos",
-      "en": "Today's customers are very calm."
-     }
-    ]
-   },
-   {
     "kind": "type",
     "title": "Into Spanish",
     "items": [
@@ -3073,20 +2942,6 @@
        "grandes"
       ],
       "answer": 1
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¿De ___ eres?",
-      "x": "dónde"
-     },
-     {
-      "q": "Mi hija ___ cinco años.",
-      "x": "tiene"
      }
     ]
    }
@@ -3604,23 +3459,6 @@
        "¿Quién es esto, por favor?"
       ],
       "answer": 1
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Esto ___ Venezuela.",
-      "x": "es"
-     },
-     {
-      "q": "___ mi celular. (It is my phone.)",
-      "x": "Es",
-      "alts": [
-       "es"
-      ]
      }
     ]
    }
@@ -4547,23 +4385,6 @@
        "Buenos días, soy Ana."
       ],
       "answer": 1
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "¡Ana! ¿___?",
-      "x": "Sí",
-      "alts": [
-       "sí"
-      ]
-     },
-     {
-      "q": "Hasta ___ jueves.",
-      "x": "el"
      }
     ]
    }

@@ -1,0 +1,175 @@
+{
+ "hear": {
+  "from": "p-parque",
+  "title": "A morning outside",
+  "kind": "talk",
+  "speakersNote": "One person describes a weekend morning for a brother and sister.",
+  "questions": [
+   {
+    "q": "What is the weather like?",
+    "options": [
+     "Rainy",
+     "Cold",
+     "Good"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the brother carry?",
+    "options": [
+     "A ball",
+     "A bicycle",
+     "A bag of bread"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Whose dog is it?",
+    "options": [
+     "The brother's",
+     "Lucía's",
+     "A neighbour's"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the park full of people?",
+    "options": [
+     "There is a concert",
+     "It is a school holiday",
+     "The sun is very bright"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do they do after they walk?",
+    "options": [
+     "They go back home",
+     "They eat ice cream",
+     "They buy fruit"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they like about the park?",
+    "options": [
+     "It is quiet and pretty",
+     "It is big and cheap",
+     "It is full of children"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-04-k1",
+  "title": "Family and plans",
+  "brief": "Talk about your brothers and sisters, your weekend and what you want. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Tienes hermanos?",
+    "en": "Do you have brothers or sisters?",
+    "hints": [
+     "Sí, ...",
+     "No, ..."
+    ],
+    "model": [
+     {
+      "x": "Tengo una hermana mayor.",
+      "en": "I have an older sister."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué vas a hacer el fin de semana?",
+    "en": "What are you going to do at the weekend?",
+    "hints": [
+     "Voy a ...",
+     "El sábado voy a ..."
+    ],
+    "model": [
+     {
+      "x": "Voy a descansar.",
+      "en": "I'm going to rest."
+     }
+    ]
+   },
+   {
+    "x": "¿Quieres salir el sábado?",
+    "en": "Do you want to go out on Saturday?",
+    "hints": [
+     "Sí, ...",
+     "No puedo. ..."
+    ],
+    "model": [
+     {
+      "x": "No puedo. Tengo que trabajar.",
+      "en": "I can't. I have to work."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, claro. ¿A qué hora?",
+      "en": "Yes, of course. What time?"
+     }
+    ]
+   },
+   {
+    "x": "¿Hay una droguería por aquí?",
+    "en": "Is there a pharmacy around here?",
+    "hints": [
+     "Sí, hay ...",
+     "No, no hay ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, hay una al lado del banco.",
+      "en": "Yes, there is one next to the bank."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "You are in a café. Order a coffee with milk and no sugar, politely.",
+    "hints": [
+     "Un café ...",
+     "..., por favor"
+    ],
+    "model": [
+     {
+      "x": "Un café con leche, sin azúcar, por favor.",
+      "en": "A coffee with milk, no sugar, please."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Introduce your sister Laura to a friend.",
+    "hints": [
+     "Te presento a ...",
+     "Mi hermana ..."
+    ],
+    "model": [
+     {
+      "x": "Te presento a mi hermana, Laura.",
+      "en": "This is my sister, Laura."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whose something is.",
+    "hints": [
+     "¿De quién ...?",
+     "¿Es tuyo?"
+    ],
+    "model": [
+     {
+      "x": "¿De quién es esto?",
+      "en": "Whose is this?"
+     }
+    ]
+   }
+  ]
+ }
+}

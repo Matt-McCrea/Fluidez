@@ -1,0 +1,116 @@
+// The shared desk core (desk/core): word order chips, mistakes kept until a later day, the "I already know" mark, the review,
+// languages of text, contrast of controls, and markup that must not come back. No browser. Run: node tools/test-desk-core.js [langs]
+'use strict';
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const R = path.join(__dirname, '..') + '/desk/', LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['es', 'ga', 'fr', 'nl', 'ru', 'ar'];
+let fails = 0, checks = 0; const ok = (c, m) => { checks++; if (!c) { fails++; if (fails < 40) console.error('  FAIL ' + m); } };
+const rd = f => fs.readFileSync(R + f, 'utf8');
+const store = {}; global.window = global; global.location = { hash: '#/' };
+global.localStorage = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } };
+global.document = { addEventListener() {}, createElement: () => ({ style: {}, dataset: {}, classList: { add() {}, remove() {} }, appendChild() {}, setAttribute() {}, addEventListener() {} }), getElementById: () => null, documentElement: { style: {}, dataset: {} }, body: {} };
+global.addEventListener = () => {}; global.NodeFilter = { SHOW_TEXT: 4 };
+['core/core.js', 'core/tag.js', 'core/lesson.js', 'core/review.js', 'core/level.js', 'core/qr.js'].forEach(f => vm.runInThisContext(rd(f), { filename: f }));
+const D = window.Desk, BCP = { es: 'es-CO', ga: 'ga-IE', fr: 'fr-FR', nl: 'nl-NL', ru: 'ru-RU', ar: 'ar' };
+
+/* ---- mistakes: right on the same day stays, on a later day goes; "mine means the same" goes at once ---- */
+D.lang = { code: 'es', bcp: 'es-CO', dir: 'ltr', name: 'Spanish', fold: s => String(s).toLowerCase() };
+const DAY = 864e5; let T = Date.UTC(2026, 11, 1, 12); D.now = () => T;
+const err = (q, kind) => D.error({ ref: 'a1-01/l/0#1', q, x: 'hola', given: 'ola', rule: '', kind, item: { en: q, x: 'hola' } });
+err('Hello', 'type'); D.errorClear('a1-01/l/0#1', 'Hello');
+ok(D.get('errs', []).length === 1 && D.get('errs', [])[0].fixed, 'a mistake put right the same day is gone from My work');
+ok(D.review.mistakes().length === 0, 'a mistake of today is asked again today');
+T += DAY; ok(D.review.mistakes().length === 1, 'a mistake of yesterday does not come back');
+D.errorClear('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, 'a mistake right on a later day stays');
+err('Hello', 'type'); D.errorDrop('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, '"mine means the same" keeps the mistake');
+err('Hello'); D.errorClear('a1-01/l/0#1', 'Hello'); ok(D.get('errs', []).length === 0, 'a mistake that cannot be asked again stays for ever');
+ok(D.review.askable({ ref: 'a1-01/story/s', q: 'Who?', x: 'hola' }) === null, 'a question on a text is asked without its text');
+const ma = D.review.askable({ ref: 'r', kind: 'match', q: 'hola', x: 'hello' }); ok(ma && ma.kind === 'type' && ma.item.en === 'hello' && ma.item.x === 'hola', 'a pair comes back asking for English');
+/* ---- right at two reviews: not asked again ---- */
+D.reviewed('k', true); D.reviewed('k', true); ok(!D.revDone('k'), 'two rights on one day count twice'); T += DAY; D.reviewed('k', true); ok(D.revDone('k'), 'right at two reviews and still asked');
+/* ---- "I already know" is marked, real work is not ---- */
+window.DESK_COURSE = { chapters: [{ id: 'a1-01', band: 'A1', n: 1, title: 'x', lessons: [{ id: 'l1', title: 'x' }, { id: 'l2', title: 'y' }], counts: {}, steps: [] }] };
+D.done('a1-01', 'lesson', 'l1', { k: 1 }); D.done('a1-01', 'lesson', 'l2');
+const pr = D.get('prog', {}); ok(pr.knew['a1-01/lesson/l1'] === 1 && !pr.knew['a1-01/lesson/l2'] && typeof pr.done['a1-01/lesson/l1'] === 'number' && pr.lastLesson.lesson === 'l2', 'the "I already know" mark');
+D.done('a1-01', 'lesson', 'l1', { k: 1 }); ok(D.get('prog', {}).lastLesson.lesson === 'l2', '"I already know" moves the place of the phone');
+T += 2 * DAY; ok(D.review.lessons().map(l => l.id).join() === 'l2', 'a lesson ticked as known comes back for review');
+ok(D.dot('¿Qué?') === '¿Qué?' && D.dot('Enchantée.') === 'Enchantée.' && D.dot('لا؟') === 'لا؟' && D.dot('sí') === 'sí.', 'double full stops');
+
+/* ---- every word order item of every course ---- */
+LANGS.forEach(l => {
+  const ch = []; D.chapter = c => ch.push(c); window.DESK_COURSE = null; D.lang = { code: l, bcp: BCP[l], dir: l === 'ar' ? 'rtl' : 'ltr', name: l, fold: s => s };
+  vm.runInThisContext(rd(l + '/data/course.js')); const d = R + l + '/data/ch/'; fs.readdirSync(d).filter(f => /\.js$/.test(f)).forEach(f => vm.runInThisContext(fs.readFileSync(d + f, 'utf8')));
+  let n = 0;
+  ch.forEach(c => {
+    D.loaded = () => [c]; D.currentChapter = () => c; const N = D.orderNames(c);
+    const one = it => {
+      n++; const w = D.orderChips(it, N);
+      ok(!w.some(x => /[.!?…؟]$/.test(x)), l + ' ' + c.id + ': a chip shows where a sentence ends: ' + w.join(' | '));
+      ok(w.join(' ').toLowerCase().replace(/[^\p{L}\p{M}]+/gu, '') === (it.chips || [it.x]).join(' ').toLowerCase().replace(/[^\p{L}\p{M}]+/gu, ''), l + ' ' + c.id + ': chips lost something: ' + w.join(' | '));
+      if (/^\p{Lu}/u.test(w[0])) ok(N[w[0].replace(/[^\p{L}\p{M}]+$/u, '')] || N[w[0].split(/['’-]/)[0]] || /^\p{Lu}{2}/u.test(w[0]), l + ' ' + c.id + ': first chip keeps a capital that is no name: ' + w[0]);
+    };
+    (c.lessons || []).forEach(L => (L.sets || []).forEach(s => { if (s.kind === 'order') s.items.forEach(one); })); (c.test || []).filter(t => t.kind === 'order').forEach(one);
+    Object.keys((window.DESK_COURSE || {}).speakers || {}).forEach(s => { const w = s.split(' ')[0]; if (w.length > 1 && !N['-' + w]) { const o = D.orderChips({ x: s + ' x.', chips: null }, N); ok(o[0] === w, l + ' ' + c.id + ': a name lost its capital: ' + o[0]); } });
+  });
+  console.log(l, n, 'word order items');
+  /* level check: about 30 questions a level, spread over the units, none asked word for word in a lesson */
+  const LC = window.DESK_COURSE.chapters.filter(c => !c.optional && !c.library); D.hasAudio = () => true;
+  [...new Set(LC.map(c => c.band))].forEach(b => {
+    const cs = LC.filter(c => c.band === b).map(c => ch.find(x => x.id === c.id)).filter(Boolean), d = D.levelCheck.draw(cs, {}), all = d.items.length + (d.hear ? d.hear.n : 0);
+    ok(all >= 28 && all <= 31, l + ' ' + b + ': a level check of ' + all + ' questions'); ok(d.items.filter(q => q.kind !== 'choose').length >= 12, l + ' ' + b + ': too few written questions');
+    ok(new Set(d.items.map(q => q.ch)).size >= Math.min(cs.length, 8), l + ' ' + b + ': the check leaves out most units');
+    cs.forEach(c => { const asked = new Set(); c.lessons.forEach(L => (L.sets || []).forEach(s => (s.items || []).forEach(it => { if (it.x || it.q) asked.add(D.levelCheck.sense(s.kind, it)); }))); d.items.filter(q => q.ch === c.id).forEach(q => ok(!asked.has(D.levelCheck.sense(q.kind, q.item)), l + ' ' + c.id + ': the level check asks a question of a lesson: ' + (q.item.q || q.item.en))); });
+    const no = cs.map(c => ({ unit: c.id, ok: false })); ok(D.levelCheck.weakUnit(LC.filter(c => c.band === b), no).id === cs[0].id, l + ' ' + b + ': nothing right does not start at the first unit');
+  });
+  /* the order of the steps: nothing lost, the story offered after the third lesson where there are many */
+  LC.forEach(c => { const a = D.steps(c.id), o = D.order(c.id), key = x => x.map(s => s.part + s.id).sort().join(); ok(key(a) === key(o), l + ' ' + c.id + ': the order loses a step'); const sy = o.findIndex(s => s.part === 'story'), nl = c.lessons.length; if (sy >= 0) ok(D.storyAfterLesson(c.id, o[sy].id) === (nl > 4 ? 3 : nl), l + ' ' + c.id + ': the story is not offered after lesson ' + (nl > 4 ? 3 : nl)); });
+  /* sets between the explanations: each piece stands after a block that exists, and keeps its own key */
+  ch.forEach(c => (c.lessons || []).forEach(L => { const ks = (L.sets || []).map((s, i) => D.setKey(c, L, s, i)); ok(new Set(ks).size === ks.length, l + ' ' + L.id + ': two sets keep their answers in one place'); (L.sets || []).forEach(s => { if (s.after != null) ok(s.after > 0 && s.after <= L.blocks.length, l + ' ' + L.id + ': a set after block ' + s.after); }); }));
+  /* English titles of the story */
+  if (l === 'es' || l === 'ga') { window.DESK_TITLES = null; vm.runInThisContext(rd(l + '/titles.js')); window.DESK_COURSE.chapters.forEach(c => (c.storyIndex || []).forEach(e => ok(window.DESK_TITLES[e.id] || /^(Declined|Vale, vale)$/.test(e.title), l + ' ' + e.id + ': no English title: ' + e.title))); window.DESK_TITLES = null; }
+});
+
+/* ---- the place, the unit, the story ---- */
+Object.keys(store).forEach(k => { store[k] = '{}'; }); D.lang = { code: 'es', bcp: 'es-CO', dir: 'ltr', name: 'Spanish', fold: s => String(s).toLowerCase(), words: t => [...String(t).matchAll(/[\p{L}']+/gu)].map(m => ({ w: m[0] })) };
+D.set('writing', []); D.set('back', []); D.set('errs', []);
+const mk = (id, n, nl) => ({ id, band: 'A1', n, title: id, lessons: Array.from({ length: nl }, (_, i) => ({ id: id + 'l' + i, title: 'L' + i })), counts: { test: 1 }, storyIndex: [{ id: id + 's', title: 'S' }], steps: Array.from({ length: nl }, (_, i) => ['lesson', id + 'l' + i, 'L' + i, '']).concat([['story', id + 's', 'S', ''], ['texts', id + 't', 'T', ''], ['test', 'test', 'Unit test', '']]) });
+window.DESK_COURSE = { chapters: [mk('u1', 1, 2), mk('u2', 2, 2), mk('u3', 3, 6)] };
+D.done('u1', 'lesson', 'u1l0'); ok(D.place() === 'u1' && D.nextStep().st.id === 'u1l1', 'the next step');
+T += 1000; D.done('u2', 'story', 'u2s'); D.done('u3', 'test', 'test'); ok(D.place() === 'u1' && D.nextStep().c.id === 'u1', 'reading ahead or a test moves the place');
+ok(D.storyDue().e.id === 'u1s', 'reading ahead skips a part of the story'); ok(!D.storyOpen(D.storyDue()), 'the story is offered before the lessons it needs');
+D.done('u1', 'lesson', 'u1l1'); ok(D.storyOpen(D.storyDue()) && D.nextStep().st.part === 'story', 'the story after the lessons');
+ok(!D.unitDone('u1'), 'a unit without its test is done'); D.half('u1', 'test', 'test'); ok(!D.unitDone('u1'), 'a half tick on the test finishes the unit'); D.done('u1', 'test', 'test'); ok(D.unitDone('u1') && D.nextStep().c.id === 'u2', 'a unit is done when its lessons and its test are');
+T += 1000; D.startAt('u3'); ok(D.nextStep().c.id === 'u3', 'the level check chooses the place'); ok(D.order('u3')[3].part === 'story', 'the story after the third lesson');
+D.set('writing', [{ id: 'u1/w', item: 'w', task: 'Hi', ch: 'u1', versions: [1], again: T + 3600e3, done: false }]); ok(D.dueWork().length === (D.day(T + 3600e3) === D.day(T) ? 1 : 0), 'work that is due today'); T += DAY; ok(D.dueWork().length === 1, 'work that was due');
+ok(D.holds('Una señora trabaja con ellos.', ['una señora']) && !D.holds('No es una señora.', ['una señora']) && !D.holds('la señora', ['una señora']) && D.holds('Sí, trabaja aquí.', ['sí']), 'a whole sentence in answer to a question on a text');
+/* ---- "Mine means the same" ---- */
+D.grade = (g, it) => ({ ok: g === it.x, note: /^Estoy/.test(g) ? 'We used the other one here: ser or estar?' : '' }); D.loaded = () => []; D.currentChapter = () => null;
+ok(!D.mineOk('Estoy de Canada', { x: 'Soy de Canadá.' }), 'offered where a mistake is known'); ok(!D.mineOk('hola', { x: 'Soy de la ciudad.' }), 'offered to a sentence that has nothing of the model'); ok(!D.mineOk('Hablo con mi hermanos', { x: 'Hablo con mis hermanas.' }), 'offered to a wrong ending');
+ok(D.mineOk('Apuesto que Vale viene mañana', { x: 'Seguro que Vale viene mañana.' }), 'not offered to another wording');
+/* ---- the QR square carries the place: read once with a reader, kept as a sum ---- */
+const qm = D.qrModules('https://matt-mccrea.github.io/Fluidez/juegos/#A1-1.1'); ok(qm.length === 33 && D.hash(qm.map(r => r.join('')).join('')) === '0e576164', 'the QR square: ' + D.hash(qm.map(r => r.join('')).join('')));
+ok(D.qrModules('https://matt-mccrea.github.io/Fluidez/nederlands/#A1-12.10') && D.placeCode({ band: 'A1', n: 1, i: 1 }) === 'A1-1.1', 'the code of the place');
+
+/* ---- which language is it ---- */
+const C = { id: 'z', lessons: [{ intro: 'You can say where you live and what you like', words: [{ x: 'vivo', en: 'I live' }, { x: 'me llamo', en: 'my name is' }] }] }; D.loaded = () => [C]; D.currentChapter = () => C; D.lang = { code: 'es', bcp: 'es-CO', dir: 'ltr' };
+ok(D.optLang(['Me llamo Ana.', 'Vivo aquí.']) === 'x' && D.optLang(['She lives here', 'I do not know']) === 'en', 'options: Spanish or English');
+D.lang = { code: 'ru', bcp: 'ru-RU', dir: 'ltr' }; ok(D.guess('дом (house)') === 'x' && D.guess('house') === 'en', 'Russian by its letters');
+ok(JSON.stringify(D.runsOf('say Как вас зову́т? to him')) === '[[4,19]]', 'a run of Cyrillic: ' + JSON.stringify(D.runsOf('say Как вас зову́т? to him')));
+
+/* ---- control borders: 3 to 1 against page, paper and side column, in every theme, light and dark ---- */
+const lum = h => { h = h.slice(1); if (h.length === 3) h = [...h].map(c => c + c).join(''); const v = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+const con = (a, b) => { a = lum(a); b = lum(b); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05); }, vars = s => Object.fromEntries([...s.matchAll(/--([a-z-]+):\s*(#[0-9a-fA-F]{3,6})/g)].map(m => [m[1], m[2]]));
+const css = rd('core/desk.css'), pick = (s, re) => vars((s.match(re) || [''])[0]);
+LANGS.forEach(l => {
+  const t = rd(l + '/theme.css'), light = { ...pick(css, /:root\{[^}]*\}/), ...pick(t, /:root\{[^}]*\}/) }, dark = { ...light, ...pick(css, /\[data-theme=dark\]\{[^}]*\}/), ...pick(t, /\[data-theme=dark\]\{[^}]*\}/) };
+  [['light', light], ['dark', dark]].forEach(([n, v]) => { ['bg', 'paper', 'side'].forEach(k => ok(con(v.ctl, v[k]) >= 3, l + ' ' + n + ': control border on ' + k + ' is ' + con(v.ctl, v[k]).toFixed(2))); ok(con(v.accent, v.side) >= 3, l + ' ' + n + ': the app name on the side column'); });
+  ok(/\.field,\.btn[^{]*\{border-color:var\(--ctl\)\}/.test(css), 'control borders');
+  const h = rd(l + '/index.html'); ok(['tag', 'review', 'level', 'qr'].every(f => h.indexOf('core/' + f + '.js') > 0), l + '/index.html loads tag, review, level and qr'); ok(!/href="#page"/.test(h), l + ': the skip link goes to #page, which the router takes for a page');
+});
+/* ---- markup that must not come back ---- */
+const core = rd('core/core.js'), lesson = rd('core/lesson.js');
+ok(!/bar\.style\.visibility/.test(core), 'the letters bar is hidden when there is no free place');
+ok(!/'fb'\);\s*f\.setAttribute\('aria-live'/.test(lesson), 'feedback of a question is live'); ok(!/sumNode\.setAttribute\('aria-live'/.test(lesson), 'the lesson summary is live');
+ok(!/Counted as right/.test(lesson + rd('core/pages.js')), 'an answer the learner accepts is counted as theirs'); ok(/u\.free \|\| s\.s !== 'shown'/.test(lesson), 'Redo clears free writing or answers that are right'); ok(/noErr/.test(rd('core/level.js')) && !/D\.(done|half)\(/.test(rd('core/level.js')), 'a level check keeps mistakes or ticks a step');
+ok(!/Hear the question|Ask it out loud/.test(rd('core/pages.js')), 'labels of the speaking page');
+ok(/bank\.dir = out\.dir = D\.lang\.dir/.test(lesson) && /q\.dir = D\.lang\.dir/.test(lesson), 'direction of word order and gap sentences');
+console.log(checks, 'checks,', fails ? fails + ' FAILED' : 'all good'); process.exit(fails ? 1 : 0);

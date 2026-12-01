@@ -421,27 +421,74 @@
      "items": [
       {
        "en": "I do not get up early.",
-       "x": "Je ne me lève pas tôt."
+       "x": "Je ne me lève pas tôt.",
+       "chips": [
+        "je",
+        "ne",
+        "me",
+        "lève",
+        "pas",
+        "tôt"
+       ]
       },
       {
        "en": "She goes to bed late.",
-       "x": "Elle se couche tard."
+       "x": "Elle se couche tard.",
+       "chips": [
+        "elle",
+        "se",
+        "couche",
+        "tard"
+       ]
       },
       {
        "en": "First I get up, then I wash.",
-       "x": "D'abord je me lève, puis je me lave."
+       "x": "D'abord je me lève, puis je me lave.",
+       "chips": [
+        "d'abord",
+        "je",
+        "me",
+        "lève,",
+        "puis",
+        "je",
+        "me",
+        "lave"
+       ]
       },
       {
        "en": "In the evening we go for a walk.",
-       "x": "Le soir nous nous promenons."
+       "x": "Le soir nous nous promenons.",
+       "chips": [
+        "le",
+        "soir",
+        "nous",
+        "nous",
+        "promenons"
+       ]
       },
       {
        "en": "He wants to wake up at six.",
-       "x": "Il veut se réveiller à six heures."
+       "x": "Il veut se réveiller à six heures.",
+       "chips": [
+        "il",
+        "veut",
+        "se",
+        "réveiller",
+        "à",
+        "six",
+        "heures"
+       ]
       },
       {
        "en": "Do you (polite) get dressed in the morning?",
-       "x": "Vous vous habillez le matin ?"
+       "x": "Vous vous habillez le matin ?",
+       "chips": [
+        "vous",
+        "vous",
+        "habillez",
+        "le",
+        "matin"
+       ]
       }
      ]
     }
@@ -744,7 +791,11 @@
        "en": "We are cooking.",
        "x": "Nous faisons la cuisine.",
        "alts": [
-        "On fait la cuisine."
+        "On fait la cuisine.",
+        "Nous cuisinons.",
+        "On cuisine.",
+        "Nous sommes en train de cuisiner.",
+        "On est en train de cuisiner."
        ],
        "why": "faire la cuisine: nous faisons."
       },
@@ -1219,32 +1270,77 @@
      "items": [
       {
        "en": "I never wait for the tram.",
-       "x": "Je n'attends jamais le tram."
+       "x": "Je n'attends jamais le tram.",
+       "chips": [
+        "je",
+        "n'attends",
+        "jamais",
+        "le",
+        "tram"
+       ]
       },
       {
        "en": "You have to leave before eight.",
-       "x": "Il faut partir avant huit heures."
+       "x": "Il faut partir avant huit heures.",
+       "chips": [
+        "il",
+        "faut",
+        "partir",
+        "avant",
+        "huit",
+        "heures"
+       ]
       },
       {
        "en": "We often go out in the evening.",
        "x": "Nous sortons souvent le soir.",
        "alts": [
         "Le soir nous sortons souvent."
+       ],
+       "chips": [
+        "nous",
+        "sortons",
+        "souvent",
+        "le",
+        "soir"
        ]
       },
       {
        "en": "He no longer sleeps at night.",
-       "x": "Il ne dort plus la nuit."
+       "x": "Il ne dort plus la nuit.",
+       "chips": [
+        "il",
+        "ne",
+        "dort",
+        "plus",
+        "la",
+        "nuit"
+       ]
       },
       {
        "en": "Théo is always late.",
-       "x": "Théo est toujours en retard."
+       "x": "Théo est toujours en retard.",
+       "chips": [
+        "Théo",
+        "est",
+        "toujours",
+        "en",
+        "retard"
+       ]
       },
       {
        "en": "They must answer every day.",
        "x": "Ils doivent répondre tous les jours.",
        "alts": [
         "Tous les jours ils doivent répondre."
+       ],
+       "chips": [
+        "ils",
+        "doivent",
+        "répondre",
+        "tous",
+        "les",
+        "jours"
        ]
       }
      ]
@@ -1487,93 +1583,10 @@
      "answer": 2
     }
    ],
-   "recap": "Everyone in the house has a routine, and Lucien's routine at four o'clock is the strange one."
+   "recap": "Lucien refuses the key, and the card from Orléans vanishes when he leaves."
   }
  ],
  "texts": [
-  {
-   "id": "a1-07-t1",
-   "title": "My week at the hospital",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Je m'appelle Samia et je suis infirmière à l'hôpital.",
-      "en": "My name is Samia and I am a nurse at the hospital."
-     }
-    ],
-    [
-     {
-      "x": "Le lundi et le mardi, je me lève à cinq heures.",
-      "en": "On Mondays and Tuesdays I get up at five."
-     },
-     {
-      "x": "Je prends le tram et j'arrive à six heures moins le quart.",
-      "en": "I take the tram and arrive at a quarter to six."
-     },
-     {
-      "x": "Je finis à deux heures.",
-      "en": "I finish at two."
-     }
-    ],
-    [
-     {
-      "x": "Le mercredi, je dors tout l'après-midi.",
-      "en": "On Wednesdays I sleep all afternoon."
-     },
-     {
-      "x": "Le soir, je sors avec des amis ou je fais la cuisine.",
-      "en": "In the evening I go out with friends or I cook."
-     }
-    ],
-    [
-     {
-      "x": "Le dimanche, je ne travaille jamais.",
-      "en": "On Sundays I never work."
-     },
-     {
-      "x": "Je me lève tard, puis je lis un magazine.",
-      "en": "I get up late, then I read a magazine."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "tout l'après-midi",
-     "en": "all afternoon"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What time does Samia arrive at the hospital on Mondays?",
-     "options": [
-      "At five",
-      "At a quarter to six",
-      "At two",
-      "At six thirty"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does she do on Wednesday afternoons?",
-     "options": [
-      "She cooks.",
-      "She goes out.",
-      "She sleeps.",
-      "She reads."
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What does she never do on Sundays?",
-     "accept": [
-      "She never works.",
-      "Work.",
-      "She does not work."
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-07-t2",
    "title": "The rules of the house",
@@ -1666,6 +1679,119 @@
       "He never sleeps so he does not care about the noise.",
       "He never sleeps, so the rule about quiet is not for him."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-07-h1",
+   "title": "A week of early starts",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A woman describes how her week goes, starting with the days she goes to work.",
+   "paras": [
+    [
+     {
+      "x": "Je m'appelle Samia et je suis infirmière à l'hôpital.",
+      "en": "My name is Samia and I am a nurse at the hospital."
+     }
+    ],
+    [
+     {
+      "x": "Le lundi et le mardi, je me lève à cinq heures.",
+      "en": "On Mondays and Tuesdays I get up at five."
+     },
+     {
+      "x": "Je prends le tram et j'arrive à six heures moins le quart.",
+      "en": "I take the tram and arrive at a quarter to six."
+     },
+     {
+      "x": "Je finis à deux heures.",
+      "en": "I finish at two."
+     }
+    ],
+    [
+     {
+      "x": "Le mercredi, je dors tout l'après-midi.",
+      "en": "On Wednesdays I sleep all afternoon."
+     },
+     {
+      "x": "Le soir, je sors avec des amis ou je fais la cuisine.",
+      "en": "In the evening I go out with friends or I cook."
+     }
+    ],
+    [
+     {
+      "x": "Le dimanche, je ne travaille jamais.",
+      "en": "On Sundays I never work."
+     },
+     {
+      "x": "Je me lève tard, puis je lis un magazine.",
+      "en": "I get up late, then I read a magazine."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "tout l'après-midi",
+     "en": "all afternoon"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What time does she get up on Monday and Tuesday?",
+     "options": [
+      "Six",
+      "Five",
+      "Seven"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How does she get to work?",
+     "options": [
+      "By tram",
+      "On foot",
+      "By bike"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does she arrive at work?",
+     "options": [
+      "At quarter past six",
+      "At six o'clock",
+      "At quarter to six"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "About how long does she work on Monday?",
+     "options": [
+      "About eight hours",
+      "About four hours",
+      "About twelve hours"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does she do on Wednesday afternoon?",
+     "options": [
+      "She works",
+      "She sleeps",
+      "She cooks"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "On which day does she probably get up latest?",
+     "options": [
+      "Monday",
+      "Wednesday",
+      "Sunday"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1872,6 +1998,103 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-07-k1",
+   "title": "My day",
+   "brief": "Say when you get up and what you have to do and never do. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Tu te lèves à sept heures ?",
+     "en": "Do you get up at seven? (to a friend)",
+     "hints": [
+      "Non, je ...",
+      "Oui, je ..."
+     ],
+     "model": [
+      {
+       "x": "Je me lève à six heures.",
+       "en": "I get up at six."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je ne me lève pas tôt.",
+       "en": "I do not get up early."
+      }
+     ]
+    },
+    {
+     "x": "Vous vous réveillez tôt ?",
+     "en": "Do you wake up early?",
+     "hints": [
+      "Oui, je me ...",
+      "Non, je ne ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je me réveille tôt.",
+       "en": "Yes, I wake up early."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne me réveille pas tôt.",
+       "en": "No, I do not wake up early."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have to leave at eight.",
+     "hints": [
+      "Je dois ...",
+      "Je dois partir ..."
+     ],
+     "model": [
+      {
+       "x": "Je dois partir à huit heures.",
+       "en": "I have to leave at eight."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je dois partir avant huit heures.",
+       "en": "I have to leave before eight."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you never rest on Sundays.",
+     "hints": [
+      "Je ne ... jamais",
+      "Le dimanche, ..."
+     ],
+     "model": [
+      {
+       "x": "Je ne me repose jamais le dimanche.",
+       "en": "I never rest on Sundays."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you cycle on Sundays.",
+     "hints": [
+      "Je fais ...",
+      "Le dimanche, ..."
+     ],
+     "model": [
+      {
+       "x": "Je fais du vélo le dimanche.",
+       "en": "I cycle on Sundays."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-07-w1",
@@ -2014,7 +2237,17 @@
    "kind": "order",
    "en": "First I get up, then I wash.",
    "x": "D'abord je me lève, puis je me lave.",
-   "lesson": "a1-07-l1"
+   "lesson": "a1-07-l1",
+   "chips": [
+    "d'abord",
+    "je",
+    "me",
+    "lève,",
+    "puis",
+    "je",
+    "me",
+    "lave"
+   ]
   },
   {
    "kind": "gap",
@@ -2085,13 +2318,24 @@
    "en": "You must not make noise. (a general rule)",
    "x": "Il ne faut pas faire de bruit.",
    "why": "il ne faut pas + infinitive; de after pas.",
-   "lesson": "a1-07-l3"
+   "lesson": "a1-07-l3",
+   "alts": [
+    "On ne doit pas faire de bruit."
+   ]
   },
   {
    "kind": "order",
    "en": "I never get up early.",
    "x": "Je ne me lève jamais tôt.",
-   "lesson": "a1-07-l3"
+   "lesson": "a1-07-l3",
+   "chips": [
+    "je",
+    "ne",
+    "me",
+    "lève",
+    "jamais",
+    "tôt"
+   ]
   },
   {
    "kind": "choose",

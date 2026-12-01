@@ -262,14 +262,15 @@
        "answer": 2
       },
       {
-       "q": "Seán is thirsty.",
+       "x": "Tá ocras ar Sheán agus tart ar Mháire.",
+       "q": "Who is thirsty?",
        "options": [
-        "Tá tart ar Sheán.",
-        "Tá tart ar Seán.",
-        "Tá tart ag Seán."
+        "Seán",
+        "both of them",
+        "Máire"
        ],
-       "why": "Ar + name takes séimhiú: Sheán.",
-       "answer": 0
+       "answer": 2,
+       "why": "tart = thirst; ocras = hunger."
       },
       {
        "q": "What is wrong with you?",
@@ -293,14 +294,15 @@
        "x": "An bhfuil ocras ort?"
       },
       {
-       "q": "We are worried.",
+       "x": "Tá imní ar Eoin.",
+       "q": "How is Eoin?",
        "options": [
-        "Tá imní orthu.",
-        "Tá imní oraibh.",
-        "Tá imní orainn."
+        "worried",
+        "sad",
+        "angry"
        ],
-       "why": "On us is orainn.",
-       "answer": 2
+       "answer": 0,
+       "why": "imní = worry."
       },
       {
        "q": "I am cold.",
@@ -313,14 +315,15 @@
        "answer": 0
       },
       {
-       "q": "They are angry.",
+       "x": "Níl eagla orainn.",
+       "q": "Are we afraid?",
        "options": [
-        "Tá fearg orainn.",
-        "Tá fearg orthu.",
-        "Tá fearg uirthi."
+        "Yes",
+        "No",
+        "Not said"
        ],
-       "why": "On them is orthu.",
-       "answer": 1
+       "answer": 1,
+       "why": "níl = no; eagla = fear."
       }
      ]
     },
@@ -483,6 +486,33 @@
        "en": "He is thirsty and she is hungry.",
        "x": "Tá tart air agus tá ocras uirthi.",
        "why": "On him is air, on her is uirthi."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: how you feel now, one thing you don't feel, and how somebody else feels.",
+       "checks": [
+        {
+         "label": "How you feel",
+         "type": "regex",
+         "pattern": "tá \\S+ orm|tá mé|táim"
+        },
+        {
+         "label": "What you don't feel",
+         "type": "regex",
+         "pattern": "níl"
+        },
+        {
+         "label": "Somebody else",
+         "type": "regex",
+         "pattern": "\\s(ar [A-ZÁÉÍÓÚ]|ar mo|air|uirthi|orthu)"
+        }
+       ],
+       "model": "Tá ocras orm. Níl fearg orm. Tá tuirse ar Nóra."
       }
      ]
     }
@@ -999,6 +1029,30 @@
        "why": "In his is ina with séimhiú."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are at the doctor's. Say two things that are wrong, and what you need.",
+       "checks": [
+        {
+         "label": "What is wrong",
+         "type": "regex",
+         "pattern": "pian|tinneas|slaghdán|tinn|tuirse"
+        },
+        {
+         "label": "What you need",
+         "type": "contains",
+         "any": [
+          "uaim"
+         ]
+        }
+       ],
+       "model": "Tá pian i mo dhroim agus tá slaghdán orm. Tá uisce uaim, le do thoil."
+      }
+     ]
     }
    ]
   },
@@ -1220,14 +1274,15 @@
        "answer": 1
       },
       {
-       "q": "a blue hat",
+       "x": "Tá cóta fada ar Liam.",
+       "q": "What is Liam's coat like?",
        "options": [
-        "hata gorm",
-        "hata ghorm",
-        "gorm hata"
+        "long",
+        "black",
+        "new"
        ],
-       "why": "Hata is masculine, so gorm does not change.",
-       "answer": 0
+       "answer": 0,
+       "why": "fada = long."
       },
       {
        "q": "The street is quiet.",
@@ -1270,24 +1325,26 @@
        "answer": 2
       },
       {
-       "q": "too big",
+       "x": "Tá an tae an-te.",
+       "q": "How is the tea?",
        "options": [
-        "rómhór",
-        "rómór",
-        "an-mhór"
+        "too cold",
+        "nice",
+        "very hot"
        ],
-       "why": "ró = too, with séimhiú; an- = very.",
-       "answer": 0
+       "answer": 2,
+       "why": "an-te = very hot."
       },
       {
-       "q": "He has a black coat on.",
+       "x": "Is oíche chiúin í.",
+       "q": "What is the night like?",
        "options": [
-        "Tá cóta dhubh air.",
-        "Tá cóta dubh air.",
-        "Tá cóta dubh aige."
+        "cold",
+        "quiet",
+        "long"
        ],
-       "why": "Clothes are on you, and cóta is masculine.",
-       "answer": 1
+       "answer": 1,
+       "why": "ciúin = quiet."
       }
      ]
     },
@@ -1433,6 +1490,28 @@
        "why": "An-deas comes after what it describes."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe two things you have on or have with you: the colour of one and the size of the other.",
+       "checks": [
+        {
+         "label": "A colour",
+         "type": "regex",
+         "pattern": "gh?orm|dh?earg|gh?las|bh?uí|dh?ubh|bh?án|liath|donn"
+        },
+        {
+         "label": "A size",
+         "type": "regex",
+         "pattern": "mh?ór|bh?eag|fh?ada"
+        }
+       ],
+       "model": "Tá cóta dubh orm. Tá hata mór agam."
+      }
+     ]
     }
    ]
   }
@@ -1442,6 +1521,7 @@
    "id": "a1-08-s1",
    "title": "Tá brón orm",
    "band": "A1",
+   "recap": "Seán has a new customer at the café, old and quiet, who loves apple cake. The next book has Nóra's name in it, and its card talks about his sister. Nóra does not want to speak about it.",
    "paras": [
     [
      {
@@ -1757,143 +1837,6 @@
  ],
  "texts": [
   {
-   "id": "a1-08-t1",
-   "title": "Nótaí an dochtúra",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Is í Áine an dochtúir.",
-      "en": "Áine is the doctor."
-     },
-     {
-      "x": "Seo iad a nótaí inniu.",
-      "en": "These are her notes today."
-     }
-    ],
-    [
-     {
-      "x": "Fear, seasca bliain d'aois.",
-      "en": "A man, sixty years old."
-     },
-     {
-      "x": "Tá pian mhór ina dhroim, agus tá sé an-tuirseach.",
-      "en": "He has a bad pain in his back, and he is very tired."
-     },
-     {
-      "x": "Tá sé ag obair inniu freisin.",
-      "en": "He is working today too."
-     }
-    ],
-    [
-     {
-      "x": "Bean óg.",
-      "en": "A young woman."
-     },
-     {
-      "x": "Tá slaghdán uirthi, agus tá tinneas cinn uirthi freisin.",
-      "en": "She has a cold, and she has a headache too."
-     },
-     {
-      "x": "Níl ocras uirthi.",
-      "en": "She is not hungry."
-     },
-     {
-      "x": "Tá uisce agus codladh uaithi.",
-      "en": "She needs water and sleep."
-     }
-    ],
-    [
-     {
-      "x": "Páiste, sé bliana d'aois.",
-      "en": "A child, six years old."
-     },
-     {
-      "x": "Tá pian ina bholg.",
-      "en": "He has a pain in his stomach."
-     },
-     {
-      "x": "Is breá leis cáca!",
-      "en": "He loves cake!"
-     },
-     {
-      "x": "Tá eagla air, ach níl sé an-tinn.",
-      "en": "He is afraid, but he is not very sick."
-     }
-    ],
-    [
-     {
-      "x": "Seanbhean.",
-      "en": "An old woman."
-     },
-     {
-      "x": "Tá a cos dearg, agus tá pian ina cos.",
-      "en": "Her leg is red, and she has a pain in her leg."
-     },
-     {
-      "x": "Tá brón uirthi: níl a mac in Éirinn.",
-      "en": "She is sad: her son is not in Ireland."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "nótaí an dochtúra",
-     "en": "the doctor's notes"
-    },
-    {
-     "x": "pian mhór",
-     "en": "a bad pain"
-    },
-    {
-     "x": "codladh",
-     "en": "sleep"
-    },
-    {
-     "x": "seanbhean",
-     "en": "old woman"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who has a pain in the back?",
-     "options": [
-      "the young woman",
-      "the man of sixty",
-      "the old woman"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What does the young woman need?",
-     "options": [
-      "water and sleep",
-      "soup and bread",
-      "tea and a coat"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What may be the reason for the pain in the child's stomach?",
-     "options": [
-      "fear",
-      "water",
-      "cake"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why is the old woman sad?",
-     "options": [
-      "her leg is broken",
-      "her son is far away",
-      "her daughter is sick"
-     ],
-     "answer": 1
-    }
-   ]
-  },
-  {
    "id": "a1-08-t2",
    "title": "Caillte sa leabharlann",
    "band": "A1",
@@ -2048,6 +1991,174 @@
      "accept": [
       "yellow"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-08-h1",
+   "title": "The doctor's notes",
+   "band": "A1",
+   "kind": "report",
+   "speakersNote": "A doctor, Áine, reading out her notes at the end of the day",
+   "paras": [
+    [
+     {
+      "x": "Is í Áine an dochtúir.",
+      "en": "Áine is the doctor."
+     },
+     {
+      "x": "Seo iad a nótaí inniu.",
+      "en": "These are her notes today."
+     }
+    ],
+    [
+     {
+      "x": "Fear, seasca bliain d'aois.",
+      "en": "A man, sixty years old."
+     },
+     {
+      "x": "Tá pian mhór ina dhroim, agus tá sé an-tuirseach.",
+      "en": "He has a bad pain in his back, and he is very tired."
+     },
+     {
+      "x": "Tá sé ag obair inniu freisin.",
+      "en": "He is working today too."
+     }
+    ],
+    [
+     {
+      "x": "Bean óg.",
+      "en": "A young woman."
+     },
+     {
+      "x": "Tá slaghdán uirthi, agus tá tinneas cinn uirthi freisin.",
+      "en": "She has a cold, and she has a headache too."
+     },
+     {
+      "x": "Níl ocras uirthi.",
+      "en": "She is not hungry."
+     },
+     {
+      "x": "Tá uisce agus codladh uaithi.",
+      "en": "She needs water and sleep."
+     }
+    ],
+    [
+     {
+      "x": "Páiste, sé bliana d'aois.",
+      "en": "A child, six years old."
+     },
+     {
+      "x": "Tá pian ina bholg.",
+      "en": "He has a pain in his stomach."
+     },
+     {
+      "x": "Is breá leis cáca!",
+      "en": "He loves cake!"
+     },
+     {
+      "x": "Tá eagla air, ach níl sé an-tinn.",
+      "en": "He is afraid, but he is not very sick."
+     }
+    ],
+    [
+     {
+      "x": "Seanbhean.",
+      "en": "An old woman."
+     },
+     {
+      "x": "Tá a cos dearg, agus tá pian ina cos.",
+      "en": "Her leg is red, and she has a pain in her leg."
+     },
+     {
+      "x": "Tá brón uirthi: níl a mac in Éirinn.",
+      "en": "She is sad: her son is not in Ireland."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "nótaí an dochtúra",
+     "en": "the doctor's notes"
+    },
+    {
+     "x": "pian mhór",
+     "en": "a bad pain"
+    },
+    {
+     "x": "codladh",
+     "en": "sleep"
+    },
+    {
+     "x": "seanbhean",
+     "en": "old woman"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the man's pain?",
+     "options": [
+      "In his leg",
+      "In his head",
+      "In his back"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does the man do today?",
+     "options": [
+      "He sleeps all day",
+      "He works",
+      "He goes to the beach"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the young woman have?",
+     "options": [
+      "A cold and a headache",
+      "A pain in her back",
+      "A pain in her leg"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the young woman need?",
+     "options": [
+      "Food and drink",
+      "Water and sleep",
+      "A doctor"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the child's pain?",
+     "options": [
+      "In his stomach",
+      "In his head",
+      "In his leg"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does the child love?",
+     "options": [
+      "Water",
+      "Sleep",
+      "Cake"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the old woman sad?",
+     "options": [
+      "Her leg hurts badly",
+      "Her son is abroad",
+      "She has a bad cold"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2309,6 +2420,144 @@
        "label": "Thank her",
        "type": "regex",
        "pattern": "go raibh (míle )?maith agat"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-08-k1",
+   "title": "How I feel",
+   "brief": "Say how you feel and what you need. One short answer each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Cad atá ort?",
+     "en": "What is wrong with you?",
+     "hints": [
+      "Tá ... orm",
+      "Tá tuirse orm"
+     ],
+     "model": [
+      {
+       "x": "Tá ocras orm.",
+       "en": "I am hungry."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá slaghdán orm.",
+       "en": "I have a cold."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil pian ort? Cá bhfuil an phian?",
+     "en": "Are you in pain? Where is the pain?",
+     "hints": [
+      "Tá pian i mo",
+      "i mo cheann",
+      "i mo bholg"
+     ],
+     "model": [
+      {
+       "x": "Tá pian i mo cheann.",
+       "en": "I have a pain in my head."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá pian i mo bholg.",
+       "en": "I have a pain in my stomach."
+      }
+     ]
+    },
+    {
+     "x": "Tá brón orm. An bhfuil ocras ort, nó tart?",
+     "en": "I am sorry. Are you hungry, or thirsty?",
+     "hints": [
+      "Tá tart orm",
+      "Níl ocras orm"
+     ],
+     "model": [
+      {
+       "x": "Níl ocras orm, ach tá tart orm.",
+       "en": "I am not hungry, but I am thirsty."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá tart orm.",
+       "en": "I am thirsty."
+      }
+     ]
+    },
+    {
+     "x": "Cad atá uait anois?",
+     "en": "What do you need now?",
+     "hints": [
+      "Tá ... uaim",
+      "le do thoil"
+     ],
+     "model": [
+      {
+       "x": "Tá dochtúir uaim, le do thoil.",
+       "en": "I need a doctor, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá tae uaim.",
+       "en": "I want tea."
+      }
+     ]
+    },
+    {
+     "x": "Seo duit. An bhfuil imní ort?",
+     "en": "Here you are. Are you worried?",
+     "hints": [
+      "Tá imní orm",
+      "Níl imní orm"
+     ],
+     "model": [
+      {
+       "x": "Tá imní orm.",
+       "en": "I am worried."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl imní orm.",
+       "en": "I am not worried."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether he is thirsty.",
+     "hints": [
+      "An bhfuil",
+      "ort"
+     ],
+     "model": [
+      {
+       "x": "An bhfuil tart ort?",
+       "en": "Are you thirsty?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend what he wants.",
+     "hints": [
+      "Cad atá",
+      "uait"
+     ],
+     "model": [
+      {
+       "x": "Cad atá uait?",
+       "en": "What do you want?"
       }
      ]
     }

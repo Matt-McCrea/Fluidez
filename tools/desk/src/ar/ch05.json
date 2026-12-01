@@ -512,7 +512,12 @@
         "ana askun fi amman",
         "aʿīshu fī ʿAmmān",
         "aishu fi ammana",
-        "aish fi amman"
+        "aish fi amman",
+        "aʿīshu fī ʿammāna",
+        "أَنَا أَعِيشُ فِي عَمَّانَ.",
+        "anā aʿīshu fī ʿammāna",
+        "ana aishu fi ammana",
+        "ana aish fi amman"
        ],
        "why": "I = أَ."
       },
@@ -606,7 +611,14 @@
         "yaʿūdu mina l-ʿamal",
         "yaudu mina l-amali",
         "yaud mina l-amal",
-        "yaud mina al-amal"
+        "yaud mina al-amal",
+        "yaʿūdu mina al-ʿamali",
+        "yaudu mina al-amali",
+        "yaud min al-amal",
+        "هُوَ يَعُودُ مِنَ الْعَمَلِ.",
+        "huwa yaʿūdu mina al-ʿamali",
+        "huwa yaudu mina al-amali",
+        "huw yaud min al-amal"
        ],
        "why": "He = يَ. There is no word for is."
       },
@@ -1286,7 +1298,22 @@
         "lā yaʿīshu hunā l-ān",
         "la yaishu huna l-ana",
         "la yaish huna l-an",
-        "la yaish huna al-an"
+        "la yaish huna al-an",
+        "lā yaʿīshu hunā al-āna",
+        "la yaishu huna al-ana",
+        "la yaish hun al-an",
+        "هُوَ لَا يَعِيشُ هُنَا الْآنَ.",
+        "huwa lā yaʿīshu hunā al-āna",
+        "huwa la yaishu huna al-ana",
+        "huw la yaish hun al-an",
+        "الْآنَ لَا يَعِيشُ هُنَا.",
+        "al-āna lā yaʿīshu hunā",
+        "al-ana la yaishu huna",
+        "al-an la yaish hun",
+        "لَا يَعِيشُ الْآنَ هُنَا.",
+        "lā yaʿīshu al-āna hunā",
+        "la yaishu al-ana huna",
+        "la yaish al-an hun"
        ],
        "why": "لَا goes before the verb."
       },
@@ -2023,6 +2050,7 @@
    "id": "a1-05-story",
    "title": "The man with the map",
    "band": "A1",
+   "recap": "Huda has an old box with a photo in it: two young men by the sea. On the back is the name Musa and an address, the room on the roof. Huda does not have the key.",
    "paras": [
     [
      {
@@ -2397,11 +2425,15 @@
      "answer": 1
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-05-t2",
+   "id": "a1-05-h1",
    "title": "Questions at the office",
    "band": "A1",
+   "kind": "interview",
+   "speakersNote": "A colleague asks Nora about her working day. Only the answers are by Nora.",
    "paras": [
     [
      {
@@ -2500,38 +2532,56 @@
    ],
    "questions": [
     {
-     "q": "What does Nora usually have at work before the evening?",
+     "q": "When does Nora go to work?",
      "options": [
-      "drinks, but no food",
-      "food, but no drinks",
-      "a big breakfast"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Why is it easy to talk with her friend?",
-     "options": [
-      "She speaks English.",
-      "She speaks slowly.",
-      "She writes everything down."
+      "Before breakfast",
+      "After breakfast",
+      "At night"
      ],
      "answer": 1
     },
     {
-     "q": "How well does Nora understand Arabic?",
+     "q": "What does she always drink at the office?",
      "options": [
-      "very well",
-      "not at all",
-      "a little"
+      "Tea",
+      "Water",
+      "Coffee"
      ],
      "answer": 2
     },
     {
-     "q": "What does Nora do when she is home?",
+     "q": "When does she usually first eat?",
      "options": [
-      "She works.",
-      "She studies.",
-      "She reads her post."
+      "In the evening",
+      "In the morning",
+      "After work"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does she say about her friend at the office?",
+     "options": [
+      "She speaks too fast",
+      "She writes every day",
+      "She does not speak fast"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much Arabic does Nora understand?",
+     "options": [
+      "A little",
+      "Most of it",
+      "Nothing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does Nora study?",
+     "options": [
+      "Before she goes to work",
+      "After she comes home",
+      "At night, after dinner"
      ],
      "answer": 1
     }
@@ -2616,7 +2666,19 @@
       "sami yaskun fi amman wa yamal fi madrasa",
       "yaskunu Sāmī fī ʿAmmān wa huwa yaʿmalu fī madrasa",
       "yaskunu sami fi ammana wa huwa yamalu fi madrasatin",
-      "yaskun sami fi amman wa huwa yamal fi madrasa"
+      "yaskun sami fi amman wa huwa yamal fi madrasa",
+      "يَعِيشُ سَامِي فِي عَمَّانَ وَيَعْمَلُ فِي مَدْرَسَةٍ.",
+      "yaʿīshu sāmī fī ʿammāna wayaʿmalu fī madrasatin",
+      "yaishu sami fi ammana wayamalu fi madrasatin",
+      "yaish sam fi amman wayamal fi madrasat",
+      "سَامِي يَعِيشُ فِي عَمَّانَ وَيَعْمَلُ فِي مَدْرَسَةٍ.",
+      "sāmī yaʿīshu fī ʿammāna wayaʿmalu fī madrasatin",
+      "sami yaishu fi ammana wayamalu fi madrasatin",
+      "sam yaish fi amman wayamal fi madrasat",
+      "يَعِيشُ سَامِي فِي عَمَّانَ، وَهُوَ يَعْمَلُ فِي مَدْرَسَةٍ.",
+      "yaʿīshu sāmī fī ʿammāna wahuwa yaʿmalu fī madrasatin",
+      "yaishu sami fi ammana wahuwa yamalu fi madrasatin",
+      "yaish sam fi amman wahuw yamal fi madrasat"
      ]
     },
     {
@@ -2724,7 +2786,22 @@
       "yarji fi al-masa ila al-bayt wa yaqra kitaban",
       "yaʿūdu ilā l-bayti fī l-masāʾi wa yaqraʾu kitāban",
       "yaud ila l-bayt fi l-masa wa yaqra kitaban",
-      "yaud ila al-bayt fi al-masa wa yaqra kitaban"
+      "yaud ila al-bayt fi al-masa wa yaqra kitaban",
+      "yaʿūdu ilā al-bayti fī al-masāʾi wayaqraʾu kitāban",
+      "yaudu ila al-bayti fi al-masai wayaqrau kitaban",
+      "yaud ila al-bayt fi al-masa wayaqra kitab",
+      "هُوَ يَعُودُ إِلَى الْبَيْتِ فِي الْمَسَاءِ وَيَقْرَأُ كِتَابًا.",
+      "huwa yaʿūdu ilā al-bayti fī al-masāʾi wayaqraʾu kitāban",
+      "huwa yaudu ila al-bayti fi al-masai wayaqrau kitaban",
+      "huw yaud ila al-bayt fi al-masa wayaqra kitab",
+      "فِي الْمَسَاءِ يَعُودُ إِلَى الْبَيْتِ وَيَقْرَأُ كِتَابًا.",
+      "fī al-masāʾi yaʿūdu ilā al-bayti wayaqraʾu kitāban",
+      "fi al-masai yaudu ila al-bayti wayaqrau kitaban",
+      "fi al-masa yaud ila al-bayt wayaqra kitab",
+      "يَعُودُ فِي الْمَسَاءِ إِلَى الْبَيْتِ وَيَقْرَأُ كِتَابًا.",
+      "yaʿūdu fī al-masāʾi ilā al-bayti wayaqraʾu kitāban",
+      "yaudu fi al-masai ila al-bayti wayaqrau kitaban",
+      "yaud fi al-masa ila al-bayt wayaqra kitab"
      ]
     },
     {
@@ -3018,6 +3095,99 @@
         "lā",
         "la"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-05-k1",
+   "title": "My day",
+   "brief": "Say where you live and what you eat, and ask people about their day. Keep each answer to one sentence.",
+   "prompts": [
+    {
+     "x": "أَيْنَ تَسْكُنِينَ الْآنَ؟",
+     "en": "Where do you live now? (to a woman)",
+     "tr": "ayna taskunīna l-ān?",
+     "hints": [
+      "أَسْكُنُ فِي ...",
+      "أَنَا ..."
+     ],
+     "model": [
+      {
+       "x": "أَسْكُنُ فِي عَمَّانَ.",
+       "en": "I live in Amman.",
+       "tr": "askunu fī ʿAmmān."
+      }
+     ],
+     "model2": [
+      {
+       "x": "أَسْكُنُ فِي لَنْدَنَ.",
+       "en": "I live in London.",
+       "tr": "askunu fī Landan."
+      }
+     ]
+    },
+    {
+     "x": "مَاذَا تَأْكُلُ فِي الصَّبَاحِ؟",
+     "en": "What do you eat in the morning? (to a man)",
+     "tr": "mādhā taʾkulu fī ṣ-ṣabāḥ?",
+     "hints": [
+      "آكُلُ ...",
+      "عَادَةً ..."
+     ],
+     "model": [
+      {
+       "x": "آكُلُ خُبْزًا وَأَشْرَبُ شَايًا.",
+       "en": "I eat bread and drink tea.",
+       "tr": "ākulu khubzan wa-ashrabu shāyan."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a woman where she studies.",
+     "hints": [
+      "أَيْنَ ...",
+      "تَدْرُسِينَ"
+     ],
+     "model": [
+      {
+       "x": "أَيْنَ تَدْرُسِينَ؟",
+       "en": "Where do you study? (to a woman)",
+       "tr": "ayna tadrusīna?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man what he studies.",
+     "hints": [
+      "مَاذَا ...",
+      "تَدْرُسُ"
+     ],
+     "model": [
+      {
+       "x": "مَاذَا تَدْرُسُ؟",
+       "en": "What do you study? (to a man)",
+       "tr": "mādhā tadrus?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man whether he knows Musa.",
+     "hints": [
+      "هَلْ ...",
+      "تَعْرِفُ"
+     ],
+     "model": [
+      {
+       "x": "هَلْ تَعْرِفُ مُوسَى؟",
+       "en": "Do you know Musa? (to a man)",
+       "tr": "hal taʿrifu Mūsā?"
       }
      ]
     }
@@ -3398,7 +3568,13 @@
     "matā taʿūd",
     "mata taudu",
     "matā tarjiʿu anta",
-    "mata tarji anta"
+    "mata tarji anta",
+    "matā taʿūdu",
+    "mat taud",
+    "مَتَى تَعُودُ أَنْتَ؟",
+    "matā taʿūdu anta",
+    "mata taudu anta",
+    "mat taud ant"
    ],
    "why": "When, in a question, is مَتَى."
   },

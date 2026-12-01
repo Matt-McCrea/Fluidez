@@ -138,70 +138,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Did Paula hear her phone?",
+      "q": "What happened?",
       "options": [
-       "Yes, but too late",
-       "No",
-       "Yes, and she answered"
-      ],
-      "answer": 1,
-      "x": "Si hubiera oído el celular, habría llegado a tiempo.",
-      "why": "Si hubiera oído = if I had heard."
-     },
-     {
-      "q": "What did she think?",
-      "options": [
-       "Some tickets were left",
-       "The tickets had all gone",
-       "The tickets weren't on sale yet"
+       "She left early and caught the flight",
+       "She left late and missed the flight",
+       "She left late but caught the flight"
       ],
       "answer": 0,
-      "x": "No creí que hubieran vendido todas las boletas.",
-      "why": "No creí que hubieran vendido todas = I didn't think they had sold all of them."
+      "x": "Si hubiera salido más tarde, habría perdido el vuelo.",
+      "why": "Si hubiera salido…, habría perdido… = if I had left…, I would have missed… Neither happened."
      },
      {
-      "q": "Did you call early?",
+      "q": "What has she just been told?",
       "options": [
-       "Yes",
-       "You still can",
-       "No"
+       "There are no tickets left",
+       "Nobody has bought a ticket",
+       "There are still some tickets"
+      ],
+      "answer": 0,
+      "x": "¡No creí que hubieran vendido todas las boletas!",
+      "why": "No creí que hubieran vendido todas = I didn't think they had sold them all. But they had."
+     },
+     {
+      "q": "Your friend had an accident last month and told no one. She's well again now. What do you say?",
+      "options": [
+       "Ojalá me hayas llamado.",
+       "Ojalá me llamaras.",
+       "Ojalá me hubieras llamado."
       ],
       "answer": 2,
-      "x": "Ojalá me hubieras llamado más temprano.",
-      "why": "Ojalá me hubieras llamado = I wish you had called me."
+      "why": "Ojalá me hubieras llamado = I wish you had called me. Ojalá me llamaras = I wish you'd call me, from now on."
      },
      {
-      "q": "Was anyone hurt?",
+      "q": "What happened?",
       "options": [
-       "No",
-       "Yes",
-       "It doesn't say"
+       "The bridge closed late but nobody was hurt",
+       "The bridge closed in time and nobody was hurt",
+       "The bridge closed late and people were hurt"
       ],
-      "answer": 1,
+      "answer": 2,
       "x": "Si el puente se hubiese cerrado antes, no habría habido heridos.",
-      "why": "No habría habido heridos = nobody would have been hurt. Hubiese = hubiera."
+      "why": "Si se hubiese cerrado antes, no habría habido heridos = if it had been closed earlier, nobody would have been hurt. Hubiese = hubiera."
      },
      {
-      "q": "Who didn't let anyone know?",
+      "q": "You got to the hotel last night and they weren't expecting you. The agency hadn't told them. What do you tell a friend?",
       "options": [
-       "The one talking",
-       "They",
-       "All of us"
+       "Me sorprende que no les vayan a avisar.",
+       "Me sorprendió que no les hubieran avisado.",
+       "Me habría sorprendido que no les avisaran."
       ],
       "answer": 1,
-      "x": "Me sorprendió que no hubieran avisado.",
-      "why": "Hubieran = they."
+      "why": "Me sorprendió que no les hubieran avisado = I was surprised that they hadn't told them."
      },
      {
-      "q": "When did he need more time?",
+      "q": "No creía que Marta ___ ya, pero cuando entré, ahí estaba.",
       "options": [
-       "Now",
-       "Next week",
-       "Before"
+       "haya llegado",
+       "hubiera llegado",
+       "habría llegado"
       ],
-      "answer": 2,
-      "x": "Ojalá hubiera tenido más tiempo para prepararlo.",
-      "why": "Hubiera tenido = had had. For now, Ojalá tuviera."
+      "answer": 1,
+      "why": "After a past verb (no creía), hubiera llegado. Haya llegado goes with no creo."
      }
     ]
    },
@@ -334,22 +331,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"I doubted that he had arrived\": Dudaba que ___.",
+      "q": "\"If I had known, I would have come\": Si lo ___, habría venido.",
       "options": [
-       "llegara",
-       "haya llegado",
-       "hubiera llegado"
+       "haya sabido",
+       "habría sabido",
+       "hubiera sabido"
       ],
-      "answer": 2
+      "answer": 2,
+      "why": "si + hubiera + past participle. Habría goes only in the other part."
      },
      {
-      "q": "You couldn't go, and you're sorry. What do you say?",
+      "q": "Your friend gets married on Saturday. You have to work and there's no way out of it. What do you say?",
       "options": [
        "Ojalá pueda ir.",
-       "Ojalá hubiera podido ir.",
-       "Ojalá haya podido ir."
+       "Ojalá pudiera ir.",
+       "Ojalá hubiera podido ir."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Ojalá pudiera = I wish I could. Ojalá pueda = I hope I can. Hubiera podido is for after the wedding."
      }
     ]
    }
@@ -858,59 +857,76 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Has she fallen asleep?",
+      "q": "Laura is an hour late and isn't answering her phone. You guess why. What do you say?",
       "options": [
-       "Yes, definitely",
-       "Probably",
-       "No"
+       "Ya se habrá despertado.",
+       "Se habrá quedado dormida.",
+       "Se quedará dormida."
       ],
       "answer": 1,
-      "x": "Se habrá quedado dormida.",
-      "why": "Se habrá quedado dormida = she has probably fallen asleep."
+      "why": "Se habrá quedado dormida = she has probably fallen asleep. Se quedará = she will fall asleep."
      },
      {
-      "q": "When will they be done?",
+      "q": "Your client is coming on Friday. The work will be ready before then. What do you tell him?",
       "options": [
-       "Last Friday",
-       "By Friday",
-       "After Friday"
-      ],
-      "answer": 1,
-      "x": "Para el viernes ya habremos terminado.",
-      "why": "Para el viernes = by Friday."
-     },
-     {
-      "q": "Who left the keys?",
-      "options": [
-       "The one talking",
-       "Her brother",
-       "A neighbour"
+       "Para el viernes ya habremos terminado.",
+       "El viernes mismo terminamos.",
+       "El viernes ya casi habremos terminado."
       ],
       "answer": 0,
-      "x": "¿Dónde habré dejado las llaves?",
-      "why": "Habré = I."
+      "why": "Para el viernes ya habremos terminado = by Friday we will have finished. Casi = almost."
      },
      {
-      "q": "Are they in Cartagena yet?",
+      "q": "You're alone, turning your bag out to look for your keys. What do you say to yourself?",
       "options": [
-       "No, not yet",
-       "They aren't going",
-       "Probably"
+       "¿Dónde dejaré las llaves?",
+       "¿Dónde habrás dejado las llaves?",
+       "¿Dónde habré dejado las llaves?"
       ],
       "answer": 2,
+      "why": "Habré dejado = can I have left. Dejaré = shall I leave."
+     },
+     {
+      "q": "How does she know?",
+      "options": [
+       "She's there and has seen them",
+       "She's working it out from the time",
+       "They've just rung from Cartagena"
+      ],
+      "answer": 1,
       "x": "Ya habrán llegado a Cartagena.",
-      "why": "Ya habrán llegado = they'll have arrived by now."
+      "why": "Ya habrán llegado = they'll have arrived by now. It's a guess."
      },
      {
-      "q": "Did Mariana arrive late?",
+      "q": "Dentro de un año ya ___ todo el préstamo, así que podremos ahorrar.",
       "options": [
-       "Probably",
-       "No",
-       "Yes"
+       "habremos pagado",
+       "habríamos pagado",
+       "hemos pagado"
+      ],
+      "answer": 0,
+      "why": "Dentro de un año = in a year's time, so habremos pagado, we will have paid."
+     },
+     {
+      "q": "Your sister wants to ring Dad at midnight. He goes to bed at ten. What do you tell her?",
+      "options": [
+       "Hasta entonces no se acostará.",
+       "Desde entonces ya se ha acostado.",
+       "Para entonces ya se habrá acostado."
       ],
       "answer": 2,
-      "x": "Ayer Mariana llegó tarde.",
-      "why": "Llegó = she arrived, a fact. Habrá llegado = she has probably arrived."
+      "why": "Para entonces = by then. Hasta entonces no = not until then."
+     },
+     {
+      "q": "Juan asks, Ana answers. What does Ana know about the umbrella?",
+      "options": [
+       "He always takes it on the bus",
+       "Nothing, she's guessing",
+       "She saw it on the bus"
+      ],
+      "answer": 1,
+      "x": "¿Y mi paraguas?\nLo habrás dejado en el bus.",
+      "why": "Lo habrás dejado = you'll have left it, you've probably left it."
      }
     ]
    },
@@ -1221,48 +1237,46 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Who did she want to call the supplier?",
+      "q": "The tickets cost a fortune. You can't stand the band at any price. What do you say?",
       "options": [
-       "Herself",
-       "Anyone",
-       "The supplier's boss"
+       "No voy aunque es gratis.",
+       "Iría si fuera gratis.",
+       "No iría aunque fuera gratis."
       ],
-      "answer": 1,
-      "x": "Quería que alguien llamara al proveedor.",
-      "why": "Que alguien llamara = someone to call."
+      "answer": 2,
+      "why": "Aunque fuera gratis = even if it were free. Aunque es gratis = although it's free."
      },
      {
-      "q": "Was it definitely our fault?",
+      "q": "What does the speaker think?",
       "options": [
-       "No",
-       "Yes, she proved it",
-       "Yes, we admitted it"
+       "It was our fault",
+       "It was partly our fault",
+       "It wasn't our fault"
       ],
-      "answer": 0,
+      "answer": 2,
       "x": "Habló como si fuera culpa nuestra.",
       "why": "Como si fuera = as if it were."
      },
      {
-      "q": "What does she want?",
+      "q": "The phone rang at midnight and went dead. It may have been your sister. What do you say?",
       "options": [
-       "To cancel an order",
-       "To change the day",
-       "To confirm an order"
+       "Tal vez fuera mi hermana.",
+       "Ojalá fuera mi hermana.",
+       "Ni que fuera mi hermana."
       ],
-      "answer": 2,
-      "x": "Quisiera confirmar el pedido del jueves.",
-      "why": "Quisiera = I'd like to. El pedido = the order."
+      "answer": 0,
+      "why": "Tal vez fuera = maybe it was. Ojalá fuera = I wish it were."
      },
      {
-      "q": "What did the mayor want?",
+      "q": "What did the mayor do?",
       "options": [
-       "To stop the building work",
-       "Someone to check the building work",
-       "To pay for the building work"
+       "He asked for the work to be checked",
+       "He was asked to check the work",
+       "He said the work had been checked"
       ],
-      "answer": 1,
+      "answer": 0,
       "x": "El alcalde pidió que la obra fuese revisada.",
-      "why": "Fuese revisada = be checked. Fuese = fuera."
+      "why": "Pidió que fuese revisada = he asked for it to be checked. Fuese = fuera."
      },
      {
       "q": "The doctor said this to me. What did she want?",
@@ -1401,13 +1415,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You're in a shop and want to ask politely. What do you say?",
+      "q": "You're in a shop, and there's a coat in the window you like. What do you say to the assistant?",
       "options": [
+       "Quise ver ese abrigo.",
        "Quisiera ver ese abrigo.",
-       "Quiera ver ese abrigo.",
-       "Quisiese que ver ese abrigo."
+       "Quería que viera ese abrigo."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Quisiera ver = I'd like to see. Quería que viera = I wanted you to see."
      },
      {
       "q": "\"He talks as if he were the boss\": Habla como si ___ el jefe.",
@@ -1703,48 +1718,47 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Does Andrés know what happened?",
+      "q": "It's ten on a Monday and your brother isn't picking up. At that time he usually has meetings. What do you say?",
       "options": [
-       "No, he's guessing",
-       "Yes, she told him",
-       "Yes, he saw it"
+       "Estaría en una reunión.",
+       "Estará en una reunión.",
+       "Estuvo en una reunión."
       ],
-      "answer": 0,
-      "x": "Se habrá caído de la moto.",
-      "why": "Se habrá caído = she must have fallen."
+      "answer": 1,
+      "why": "Estará = he's probably, now. Estaría = he was probably, then."
      },
      {
-      "q": "Why didn't Lucía say hi, according to Andrés?",
+      "q": "Lucía speaks first. What does Andrés think about Camilo?",
       "options": [
-       "She was angry",
-       "She was in a hurry",
-       "She probably didn't see her"
+       "He wouldn't go to see her",
+       "He won't be seeing her again",
+       "He probably didn't see her"
       ],
       "answer": 2,
-      "x": "No te vería. Es un poco miope.",
-      "why": "No te vería = she probably didn't see you."
+      "x": "Camilo no me saludó esta mañana.\nNo te vería.",
+      "why": "No te vería = he probably didn't see you."
      },
      {
-      "q": "Are they definitely in the car?",
+      "q": "What does the speaker mean?",
       "options": [
-       "Yes",
-       "Probably",
-       "No"
+       "They could well be somewhere else",
+       "They must be somewhere near",
+       "They have to be left here"
       ],
       "answer": 1,
-      "x": "Deben de estar en el carro.",
-      "why": "Deben de estar = they must be."
+      "x": "Las llaves tienen que estar por aquí.",
+      "why": "Tienen que estar por aquí = they have to be around here."
      },
      {
-      "q": "Is it going to rain this afternoon?",
+      "q": "In Bogotá, what does this mean?",
       "options": [
-       "Probably not",
-       "Probably",
-       "Definitely"
+       "Rosa will soon be ill",
+       "Rosa suddenly fell ill",
+       "Maybe Rosa is ill"
       ],
-      "answer": 1,
-      "x": "Lo más probable es que llueva esta tarde.",
-      "why": "Lo más probable es que = most likely."
+      "answer": 2,
+      "x": "Rosa no vino. De pronto está enferma.",
+      "why": "In Colombia de pronto = maybe. Elsewhere it's suddenly."
      },
      {
       "q": "What time did he arrive?",
@@ -1905,13 +1919,14 @@
       "answer": 2
      },
      {
-      "q": "\"He must be at home\" (a guess): which one?",
+      "q": "Last night your mother couldn't get through to Ana. You guess why. What do you say?",
       "options": [
-       "Debió estar en casa.",
-       "Debe de estar en casa.",
-       "Debería de casa."
+       "Está hablando por teléfono.",
+       "Estaría hablando por teléfono.",
+       "Estará hablando por teléfono."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Estaría hablando = she was probably talking. Estará hablando = she's probably talking, now."
      }
     ]
    }
@@ -2139,48 +2154,47 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Did they sign?",
+      "q": "What happened?",
       "options": [
-       "No",
-       "Yes",
-       "Not yet"
+       "They found out and didn't sign",
+       "They signed without knowing",
+       "They signed although they knew"
       ],
       "answer": 1,
-      "x": "Si la hubiéramos leído, no habríamos firmado.",
-      "why": "Si la hubiéramos leído, no habríamos firmado = if we had read it, we wouldn't have signed."
+      "x": "De haberlo sabido, no habríamos firmado.",
+      "why": "De haberlo sabido = had we known."
      },
      {
-      "q": "Does the writer know his reasons?",
+      "q": "Your lawyer saw the problem and said nothing. You don't know why, but you don't want to think badly of him. What do you say?",
       "options": [
-       "Yes",
-       "No, but he thinks he had some",
-       "No, and he thinks he had none"
+       "Habrá tenido sus razones.",
+       "Tendrá que dar sus razones.",
+       "Habría tenido que dar sus razones."
       ],
-      "answer": 1,
-      "x": "Habrá tenido sus razones.",
-      "why": "Habrá tenido = he must have had."
+      "answer": 0,
+      "why": "Habrá tenido = he must have had. Tendrá que dar = he'll have to give."
      },
      {
-      "q": "Did he think it was standard?",
+      "q": "What does the writer suggest about the partner?",
       "options": [
-       "Yes, he said so",
-       "No",
-       "Maybe"
+       "Perhaps he did want a delay",
+       "Perhaps he won't want another delay",
+       "Perhaps he didn't want a delay"
       ],
       "answer": 2,
-      "x": "Puede que pensara que era estándar.",
-      "why": "Puede que pensara = maybe he thought."
+      "x": "Puede que no quisiera retrasar la operación.",
+      "why": "Puede que no quisiera = maybe he didn't want."
      },
      {
-      "q": "Did the lawyer warn them?",
+      "q": "What does she wish now?",
       "options": [
-       "Yes, in March",
-       "Not in time",
-       "Yes, twice"
+       "That she could still sign",
+       "That she had signed",
+       "That she hadn't signed"
       ],
       "answer": 1,
-      "x": "Ojalá nos hubiera avisado antes.",
-      "why": "Ojalá nos hubiera avisado antes = I wish he had warned us earlier."
+      "x": "Me arrepiento de no haber firmado entonces.",
+      "why": "Me arrepiento de no haber firmado = I regret not signing."
      },
      {
       "q": "\"If we had waited, we would have paid less\": Si ___ esperado, habríamos pagado menos.",
@@ -2329,22 +2343,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"He has probably left already\": which one?",
+      "q": "It's seven and Tomás usually goes home at six. A client asks for him. You haven't checked. What do you say?",
       "options": [
+       "No creo que haya salido.",
        "Habrá salido ya.",
-       "Habría salido ya.",
-       "Haya salido ya."
+       "Habría salido ya."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Habrá salido ya = he has probably left already."
      },
      {
-      "q": "\"If I had known, I wouldn't have come\": Si lo ___ sabido, no habría venido.",
+      "q": "You sold your flat in May. In September flats cost twice as much. What do you say?",
       "options": [
-       "hubiera",
-       "había",
-       "habría"
+       "Será mejor esperar.",
+       "Sería mejor esperar.",
+       "Habría sido mejor esperar."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Habría sido mejor = it would have been better. Sería mejor esperar is for a sale you haven't made."
      }
     ]
    }

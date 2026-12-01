@@ -91,7 +91,7 @@
     },
     {
      "t": "p",
-     "html": "Take off تَـ and the last vowel. If the rest starts with two consonants, add a vowel in front: <b>u</b> if the vowel in the middle of the verb is u, otherwise <b>i</b>."
+     "html": "Take off تَـ and the last vowel. If the rest starts with two consonants, add a vowel in front: <b>u</b> if the vowel in the middle of the verb is u, otherwise <b>i</b>. Verbs such as <b>تُرْسِلُ</b> (tursilu), you send, with <b>u</b> on the prefix, take <b>a</b>: <b>أَرْسِلْ</b> (arsil), send. A long vowel before the last letter becomes short, as after لَمْ: <b>تَسِيرُ</b> gives <b>سِرْ</b> (sir), go, and <b>تَقُولُ</b> gives <b>قُلْ</b> (qul), say."
     },
     {
      "t": "table",
@@ -325,7 +325,8 @@
     "Sit down: اِجْلِسْ (man), اِجْلِسِي (woman), اِجْلِسُوا (group)",
     "u in the middle, u in front: اُكْتُبْ",
     "take, eat, say, come: خُذْ, كُلْ, قُلْ, تَعَالَ",
-    "Don't sit: لَا تَجْلِسْ, لَا تَجْلِسِي, لَا تَجْلِسُوا"
+    "Don't sit: لَا تَجْلِسْ, لَا تَجْلِسِي, لَا تَجْلِسُوا",
+    "send: تُرْسِلُ gives أَرْسِلْ; go: سِرْ, say: قُلْ"
    ],
    "sets": [
     {
@@ -1023,7 +1024,10 @@
        "x": "أَصِلُ",
        "alts": [
         "aṣilu",
-        "asil"
+        "asil",
+        "أَذْهَبُ",
+        "adhhabu",
+        "adhhab"
        ],
        "en": "How do I get to the station?",
        "why": "How do I get to = كَيْفَ أَصِلُ إِلَى.",
@@ -1119,7 +1123,12 @@
         "kayfa aṣilu ilā l-maṭār",
         "kayfa asilu ila l-matari",
         "kayfa asil ila l-matar",
-        "kayfa asil ila al-matar"
+        "kayfa asil ila al-matar",
+        "كَيْفَ أَذْهَبُ إِلَى الْمَطَارِ؟",
+        "kayfa adhhabu ilā l-maṭār",
+        "kayfa adhhabu ila l-matari",
+        "kayfa adhhab ila l-matar",
+        "kayfa adhhab ila al-matar"
        ],
        "why": "How do I get to = كَيْفَ أَصِلُ إِلَى.",
        "tr": "kayfa aṣilu ilā l-maṭār?"
@@ -1143,7 +1152,12 @@
        "alts": [
         "sīrī ilā l-amām",
         "siri ila l-amami",
-        "siri ila al-amam"
+        "siri ila al-amam",
+        "اِمْشِي إِلَى الْأَمَامِ.",
+        "imshī ilā l-amām",
+        "imshi ila l-amami",
+        "imshi ila l-amam",
+        "imshi ila al-amam"
        ],
        "why": "Go, to a woman = سِيرِي.",
        "tr": "sīrī ilā l-amām."
@@ -2159,131 +2173,10 @@
      "answer": 3
     }
    ],
-   "recap": "Musa answers, Ramzi flies to Amman, and the two friends play again on the roof. On Monday there is a card in box seven for Nora."
+   "recap": "Ramzi has begun their first game again from the first move. Musa wants to answer, and Salma remembers where the lost address is."
   }
  ],
  "texts": [
-  {
-   "id": "a1-12-t1",
-   "title": "An invitation",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "عَزِيزَتِي لَيْلَى،",
-      "en": "Dear Layla,",
-      "tr": "ʿazīzatī Laylā,"
-     },
-     {
-      "x": "هَلْ تُرِيدِينَ أَنْ تَأْتِي إِلَى بَيْتِنَا يَوْمَ الْخَمِيسِ؟",
-      "en": "Do you want to come to our house on Thursday?",
-      "tr": "hal turīdīna an taʾtī ilā baytinā yawma l-khamīs?"
-     },
-     {
-      "x": "سَيَصِلُ رَمْزِي مِنَ الْإِسْكَنْدَرِيَّةِ، وَسَنَأْكُلُ مَعًا عَلَى السَّطْحِ فِي السَّاعَةِ السَّابِعَةِ.",
-      "en": "Ramzi will arrive from Alexandria, and we will eat together on the roof at seven o'clock.",
-      "tr": "sa-yaṣilu Ramzī mina l-Iskandariyya, wa sa-naʾkulu maʿan ʿalā s-saṭḥi fī s-sāʿati s-sābiʿa."
-     }
-    ],
-    [
-     {
-      "x": "كَيْفَ تَصِلِينَ إِلَيْنَا؟",
-      "en": "How do you get to us?",
-      "tr": "kayfa taṣilīna ilaynā?"
-     },
-     {
-      "x": "اِرْكَبِي الْحَافِلَةَ مِنَ السَّلْطِ إِلَى عَمَّانَ، ثُمَّ خُذِي سَيَّارَةَ أُجْرَةٍ إِلَى جَبَلِ اللُّوَيْبْدَةِ.",
-      "en": "Take the bus from as-Salt to Amman, then take a taxi to Jabal al-Luwaybda.",
-      "tr": "irkabī l-ḥāfilata mina s-Salṭi ilā ʿAmmān, thumma khudhī sayyārata ujratin ilā jabali l-Luwaybda."
-     },
-     {
-      "x": "اِنْزِلِي أَمَامَ الْمَقْهَى، وَسِيرِي إِلَى الْأَمَامِ.",
-      "en": "Get out in front of the café, and go straight on.",
-      "tr": "inzilī amāma l-maqhā, wa sīrī ilā l-amām."
-     },
-     {
-      "x": "خُذِي الشَّارِعَ الثَّانِيَ، ثُمَّ انْعَطِفِي يَمِينًا.",
-      "en": "Take the second street, then turn right.",
-      "tr": "khudhī sh-shāriʿa th-thānī, thumma nʿaṭifī yamīnan."
-     },
-     {
-      "x": "الْبِنَايَةُ أَمَامَ بَقَّالَةِ هَانِي.",
-      "en": "The building is opposite Hani's grocery.",
-      "tr": "al-bināyatu amāma baqqālati Hānī."
-     }
-    ],
-    [
-     {
-      "x": "لَا تَصْعَدِي السُّلَّمَ مَعَ الْحَقِيبَةِ: اِنْتَظِرِي أَمَامَ الْبَابِ، وَسَيُسَاعِدُكِ سَامِي.",
-      "en": "Do not go up the stairs with the bag: wait in front of the door, and Sami will help you.",
-      "tr": "lā taṣʿadī s-sullama maʿa l-ḥaqība: intaẓirī amāma l-bāb, wa sa-yusāʿiduki Sāmī."
-     },
-     {
-      "x": "سَيَكُونُ الْجَوُّ بَارِدًا فِي اللَّيْلِ، لٰكِنْ عِنْدَنَا شَايٌ كَثِيرٌ.",
-      "en": "The weather will be cold at night, but we have a lot of tea.",
-      "tr": "sa-yakūnu l-jawwu bāridan fī l-layl, lākin ʿindanā shāyun kathīr."
-     }
-    ],
-    [
-     {
-      "x": "لَا تَقْلَقِي عَلَى مُوسَى، دِينَا سَتَصْعَدُ مَعَهُ.",
-      "en": "Do not worry about Musa, Dina will go up with him.",
-      "tr": "lā taqlaqī ʿalā Mūsā, Dīnā sa-taṣʿadu maʿahu."
-     },
-     {
-      "x": "مَعَ أَطْيَبِ التَّحِيَّاتِ، هُدَى",
-      "en": "With best wishes, Huda",
-      "tr": "maʿa aṭyabi t-taḥiyyāt, Hudā"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "اِنْزِلِي",
-     "en": "get out, get down (to a woman)"
-    },
-    {
-     "x": "جَبَل",
-     "en": "hill, mountain"
-    },
-    {
-     "x": "صَعِدَ، يَصْعَدُ",
-     "en": "to go up"
-    }
-   ],
-   "questions": [
-    {
-     "q": "How does Layla reach Amman?",
-     "options": [
-      "By taxi",
-      "By bus",
-      "By plane",
-      "In Sami's car"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What must she not do alone?",
-     "options": [
-      "Wait at the door",
-      "Eat on the roof",
-      "Cross the street",
-      "Carry her bag up"
-     ],
-     "answer": 3
-    },
-    {
-     "q": "What will help against the cold?",
-     "options": [
-      "Plenty of tea",
-      "A warm room",
-      "An early dinner",
-      "A short visit"
-     ],
-     "answer": 0
-    }
-   ]
-  },
   {
    "id": "a1-12-t2",
    "title": "A letter from Ramzi",
@@ -2406,6 +2299,164 @@
       "A new notebook"
      ],
      "answer": 2
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-12-h1",
+   "title": "An invitation",
+   "band": "A1",
+   "kind": "message",
+   "speakersNote": "A woman writes a letter to a friend who lives in another town. The letter is read aloud.",
+   "paras": [
+    [
+     {
+      "x": "عَزِيزَتِي لَيْلَى،",
+      "en": "Dear Layla,",
+      "tr": "ʿazīzatī Laylā,"
+     },
+     {
+      "x": "هَلْ تُرِيدِينَ أَنْ تَأْتِي إِلَى بَيْتِنَا يَوْمَ الْخَمِيسِ؟",
+      "en": "Do you want to come to our house on Thursday?",
+      "tr": "hal turīdīna an taʾtī ilā baytinā yawma l-khamīs?"
+     },
+     {
+      "x": "سَيَصِلُ رَمْزِي مِنَ الْإِسْكَنْدَرِيَّةِ، وَسَنَأْكُلُ مَعًا عَلَى السَّطْحِ فِي السَّاعَةِ السَّابِعَةِ.",
+      "en": "Ramzi will arrive from Alexandria, and we will eat together on the roof at seven o'clock.",
+      "tr": "sa-yaṣilu Ramzī mina l-Iskandariyya, wa sa-naʾkulu maʿan ʿalā s-saṭḥi fī s-sāʿati s-sābiʿa."
+     }
+    ],
+    [
+     {
+      "x": "كَيْفَ تَصِلِينَ إِلَيْنَا؟",
+      "en": "How do you get to us?",
+      "tr": "kayfa taṣilīna ilaynā?"
+     },
+     {
+      "x": "اِرْكَبِي الْحَافِلَةَ مِنَ السَّلْطِ إِلَى عَمَّانَ، ثُمَّ خُذِي سَيَّارَةَ أُجْرَةٍ إِلَى جَبَلِ اللُّوَيْبْدَةِ.",
+      "en": "Take the bus from as-Salt to Amman, then take a taxi to Jabal al-Luwaybda.",
+      "tr": "irkabī l-ḥāfilata mina s-Salṭi ilā ʿAmmān, thumma khudhī sayyārata ujratin ilā jabali l-Luwaybda."
+     },
+     {
+      "x": "اِنْزِلِي أَمَامَ الْمَقْهَى، وَسِيرِي إِلَى الْأَمَامِ.",
+      "en": "Get out in front of the café, and go straight on.",
+      "tr": "inzilī amāma l-maqhā, wa sīrī ilā l-amām."
+     },
+     {
+      "x": "خُذِي الشَّارِعَ الثَّانِيَ، ثُمَّ انْعَطِفِي يَمِينًا.",
+      "en": "Take the second street, then turn right.",
+      "tr": "khudhī sh-shāriʿa th-thānī, thumma nʿaṭifī yamīnan."
+     },
+     {
+      "x": "الْبِنَايَةُ أَمَامَ بَقَّالَةِ هَانِي.",
+      "en": "The building is opposite Hani's grocery.",
+      "tr": "al-bināyatu amāma baqqālati Hānī."
+     }
+    ],
+    [
+     {
+      "x": "لَا تَصْعَدِي السُّلَّمَ مَعَ الْحَقِيبَةِ: اِنْتَظِرِي أَمَامَ الْبَابِ، وَسَيُسَاعِدُكِ سَامِي.",
+      "en": "Do not go up the stairs with the bag: wait in front of the door, and Sami will help you.",
+      "tr": "lā taṣʿadī s-sullama maʿa l-ḥaqība: intaẓirī amāma l-bāb, wa sa-yusāʿiduki Sāmī."
+     },
+     {
+      "x": "سَيَكُونُ الْجَوُّ بَارِدًا فِي اللَّيْلِ، لٰكِنْ عِنْدَنَا شَايٌ كَثِيرٌ.",
+      "en": "The weather will be cold at night, but we have a lot of tea.",
+      "tr": "sa-yakūnu l-jawwu bāridan fī l-layl, lākin ʿindanā shāyun kathīr."
+     }
+    ],
+    [
+     {
+      "x": "لَا تَقْلَقِي عَلَى مُوسَى، دِينَا سَتَصْعَدُ مَعَهُ.",
+      "en": "Do not worry about Musa, Dina will go up with him.",
+      "tr": "lā taqlaqī ʿalā Mūsā, Dīnā sa-taṣʿadu maʿahu."
+     },
+     {
+      "x": "مَعَ أَطْيَبِ التَّحِيَّاتِ، هُدَى",
+      "en": "With best wishes, Huda",
+      "tr": "maʿa aṭyabi t-taḥiyyāt, Hudā"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "اِنْزِلِي",
+     "en": "get out, get down (to a woman)"
+    },
+    {
+     "x": "جَبَل",
+     "en": "hill, mountain"
+    },
+    {
+     "x": "صَعِدَ، يَصْعَدُ",
+     "en": "to go up"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is arriving from Alexandria?",
+     "options": [
+      "Musa",
+      "Ramzi",
+      "Sami"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When is the meal?",
+     "options": [
+      "Thursday at seven",
+      "Thursday at six",
+      "Friday at seven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does the friend travel from as-Salt to Amman?",
+     "options": [
+      "By taxi",
+      "By car",
+      "By bus"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where should she get out of the taxi?",
+     "options": [
+      "In front of the café",
+      "In front of the grocery",
+      "Next to the stairs"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which street does she take?",
+     "options": [
+      "The first street",
+      "The second street",
+      "The third street"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who will probably carry her bag up?",
+     "options": [
+      "Dina",
+      "Hani",
+      "Sami"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Huda say they have a lot of tea?",
+     "options": [
+      "Layla likes tea",
+      "It will be cold at night",
+      "The shop is closed"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2848,6 +2899,120 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-12-k1",
+   "title": "Come in, sit down",
+   "brief": "Accept or refuse an invitation, give a short direction and tell people politely what to do.",
+   "prompts": [
+    {
+     "x": "هَلْ تُرِيدُ أَنْ تَأْتِيَ مَعَنَا؟",
+     "en": "Do you want to come with us? (to a man)",
+     "tr": "hal turīdu an taʾtiya maʿanā?",
+     "hints": [
+      "بِكُلِّ ...",
+      "عُذْرًا ..."
+     ],
+     "model": [
+      {
+       "x": "بِكُلِّ سُرُورٍ!",
+       "en": "With pleasure!",
+       "tr": "bi-kulli surūr!"
+      }
+     ],
+     "model2": [
+      {
+       "x": "عُذْرًا، لَا أَسْتَطِيعُ. أَنَا مَشْغُولٌ.",
+       "en": "Sorry, I cannot. I am busy. (a man)",
+       "tr": "ʿudhran, lā astaṭīʿ. anā mashghūl."
+      }
+     ]
+    },
+    {
+     "x": "كَيْفَ أَصِلُ إِلَى الْمَطَارِ؟",
+     "en": "How do I get to the airport?",
+     "tr": "kayfa aṣilu ilā l-maṭār?",
+     "hints": [
+      "خُذْ ...",
+      "سِرْ ..."
+     ],
+     "model": [
+      {
+       "x": "خُذْ سَيَّارَةَ أُجْرَةٍ.",
+       "en": "Take a taxi. (to a man)",
+       "tr": "khudh sayyārata ujra."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Tell a man politely to sit down.",
+     "hints": [
+      "اِجْلِسْ ...",
+      "تَفَضَّلْ ..."
+     ],
+     "model": [
+      {
+       "x": "اِجْلِسْ، مِنْ فَضْلِكَ.",
+       "en": "Sit down, please. (to a man)",
+       "tr": "ijlis, min faḍlika."
+      }
+     ],
+     "model2": [
+      {
+       "x": "تَفَضَّلْ وَاجْلِسْ.",
+       "en": "Come in and sit down. (to a man)",
+       "tr": "tafaḍḍal wa jlis."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Tell a woman to wait here.",
+     "hints": [
+      "اِنْتَظِرِي ...",
+      "هُنَا"
+     ],
+     "model": [
+      {
+       "x": "اِنْتَظِرِي هُنَا.",
+       "en": "Wait here. (to a woman)",
+       "tr": "intaẓirī hunā."
+      }
+     ],
+     "model2": [
+      {
+       "x": "اِنْتَظِرِي هُنَا، مِنْ فَضْلِكِ.",
+       "en": "Wait here, please. (to a woman)",
+       "tr": "intaẓirī hunā, min faḍliki."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Tell a man not to worry.",
+     "hints": [
+      "لَا ...",
+      "تَقْلَقْ"
+     ],
+     "model": [
+      {
+       "x": "لَا تَقْلَقْ.",
+       "en": "Do not worry. (to a man)",
+       "tr": "lā taqlaq."
+      }
+     ],
+     "model2": [
+      {
+       "x": "لَا تَقْلَقْ، عِنْدَنَا وَقْتٌ.",
+       "en": "Do not worry, we have time. (to a man)",
+       "tr": "lā taqlaq, ʿindanā waqt."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-12-w1",
@@ -3043,7 +3208,7 @@
      ]
     }
    ],
-   "model": "عَزِيزِي رَمْزِي، شُكْرًا عَلَى بِطَاقَتِكَ الْجَمِيلَةِ! وَجَدْتُهَا فِي الصُّنْدُوقِ رَقْمِ سَبْعَةٍ وَضَحِكْتُ كَثِيرًا. عِنْدَمَا جِئْتُ إِلَى عَمَّانَ، كَانَتْ مَعِي حَقِيبَةٌ كَبِيرَةٌ، لٰكِنْ لَمْ يَكُنْ عِنْدِي أَصْدِقَاءُ هُنَا. لَمْ أَفْهَمِ النَّاسَ فِي الشَّارِعِ، وَلَمْ أَعْرِفْ كُلَّ الْحُرُوفِ. كُلَّ يَوْمٍ كَتَبْتُ كَلِمَةً جَدِيدَةً فِي دَفْتَرِي. الْآنَ أَعْرِفُ كُلَّ جِيرَانِي، وَأَشْرَبُ الْقَهْوَةَ عِنْدَ هَانِي وَأَتَكَلَّمُ مَعَهُ. أَقْرَأُ الْجَرِيدَةَ أَحْيَانًا مَعَ سَامِي، وَهٰذَا صَعْبٌ. كَلِمَاتُهَا كَثِيرَةٌ. لَا أَفْهَمُ كُلَّ شَيْءٍ، لٰكِنْ أَفْهَمُ أَكْثَرَ مِنَ الشَّهْرِ الْمَاضِي. غَدًا سَأَلْعَبُ مَعَ سَلْمَى، لِأَنَّهَا أَحْسَنُ لَاعِبَةٍ فِي الْبِنَايَةِ. سَأَزُورُ الْإِسْكَنْدَرِيَّةَ قَرِيبًا مَعَ دِينَا، لِأَنَّنِي أُرِيدُ أَنْ أَجْلِسَ أَمَامَ الْبَحْرِ. لَنْ أَنْسَى هٰذِهِ السَّنَةَ أَبَدًا. دَوْرِي: هَاءٌ خَمْسَةٌ. مَعَ أَطْيَبِ التَّحِيَّاتِ، نُورَا"
+   "model": "عَزِيزِي رَمْزِي، شُكْرًا عَلَى بِطَاقَتِكَ الْجَمِيلَةِ! وَجَدْتُهَا فِي الصُّنْدُوقِ رَقْمِ سَبْعَةٍ وَضَحِكْتُ كَثِيرًا. عِنْدَمَا جِئْتُ إِلَى عَمَّانَ، كَانَتْ مَعِي حَقِيبَةٌ كَبِيرَةٌ، لٰكِنْ لَمْ يَكُنْ عِنْدِي أَصْدِقَاءُ هُنَا. لَمْ أَفْهَمِ النَّاسَ فِي الشَّارِعِ، وَلَمْ أَعْرِفْ كُلَّ الْحُرُوفِ. كَتَبْتُ كَلِمَاتٍ كَثِيرَةً فِي دَفْتَرِي. الْآنَ أَعْرِفُ كُلَّ جِيرَانِي، وَأَشْرَبُ الْقَهْوَةَ عِنْدَ هَانِي وَأَتَكَلَّمُ مَعَهُ. أَقْرَأُ الْجَرِيدَةَ أَحْيَانًا مَعَ سَامِي، وَهٰذَا صَعْبٌ. كَلِمَاتُهَا كَثِيرَةٌ. لَا أَفْهَمُ كُلَّ شَيْءٍ، لٰكِنْ أَفْهَمُ أَكْثَرَ مِنَ الشَّهْرِ الْمَاضِي. غَدًا سَأَلْعَبُ مَعَ سَلْمَى، لِأَنَّهَا أَحْسَنُ لَاعِبَةٍ فِي الْبِنَايَةِ. سَأَزُورُ الْإِسْكَنْدَرِيَّةَ قَرِيبًا مَعَ دِينَا، لِأَنَّنِي أُرِيدُ أَنْ أَجْلِسَ أَمَامَ الْبَحْرِ. لَنْ أَنْسَى هٰذِهِ السَّنَةَ أَبَدًا. دَوْرِي: هَاءٌ خَمْسَةٌ. مَعَ أَطْيَبِ التَّحِيَّاتِ، نُورَا"
   }
  ],
  "test": [
@@ -3227,7 +3392,12 @@
     "kayfa aṣilu ilā l-maḥaṭṭa",
     "kayfa asilu ila l-mahattati",
     "kayfa asil ila l-mahatta",
-    "kayfa asil ila al-mahatta"
+    "kayfa asil ila al-mahatta",
+    "كَيْفَ أَذْهَبُ إِلَى الْمَحَطَّةِ؟",
+    "kayfa adhhabu ilā l-maḥaṭṭa",
+    "kayfa adhhabu ila l-mahattati",
+    "kayfa adhhab ila l-mahatta",
+    "kayfa adhhab ila al-mahatta"
    ],
    "why": "كَيْفَ أَصِلُ إِلَى.",
    "tr": "kayfa aṣilu ilā l-maḥaṭṭa?"
@@ -3240,7 +3410,14 @@
    "alts": [
     "khudhī sayyārata ujra",
     "khudhi sayyarata ujratin",
-    "khudhi sayyara ujra"
+    "khudhi sayyara ujra",
+    "اِرْكَبِي سَيَّارَةَ أُجْرَةٍ.",
+    "خُذِي تَاكْسِي.",
+    "irkabī sayyārata ujra",
+    "irkabi sayyarata ujratin",
+    "irkabi sayyara ujra",
+    "khudhī taksī",
+    "khudhi taksi"
    ],
    "why": "Take to a woman is خُذِي.",
    "tr": "khudhī sayyārata ujra."

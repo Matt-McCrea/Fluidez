@@ -1,0 +1,704 @@
+{
+ "canDo": [
+  "spell your name and give your email address"
+ ],
+ "lessons": [
+  {
+   "after": "fn-pedir-informacion-a1",
+   "lesson": {
+    "id": "nw-deletrear-a1",
+    "title": "Sounds, and spelling your name",
+    "te": "Los sonidos y cómo deletrear el nombre",
+    "canDo": "say the letters, spell your name and give your email address",
+    "intro": "How Spanish letters sound, what they are called, and how to spell your name and your email address.",
+    "words": [
+     {
+      "x": "la letra",
+      "en": "the letter"
+     },
+     {
+      "x": "el nombre",
+      "en": "the name, the first name"
+     },
+     {
+      "x": "el apellido",
+      "en": "the surname"
+     },
+     {
+      "x": "deletrear",
+      "en": "to spell"
+     },
+     {
+      "x": "¿Cómo se escribe?",
+      "en": "How do you spell it?"
+     },
+     {
+      "x": "con",
+      "en": "with"
+     },
+     {
+      "x": "la tilde",
+      "en": "the written accent"
+     },
+     {
+      "x": "el correo",
+      "en": "the email, the email address"
+     },
+     {
+      "x": "arroba",
+      "en": "at (@)"
+     },
+     {
+      "x": "punto",
+      "en": "dot"
+     },
+     {
+      "x": "guion",
+      "en": "hyphen"
+     },
+     {
+      "x": "guion bajo",
+      "en": "underscore"
+     },
+     {
+      "x": "todo junto",
+      "en": "all one word"
+     },
+     {
+      "x": "en minúscula",
+      "en": "in lower case"
+     },
+     {
+      "x": "en mayúscula",
+      "en": "in capitals"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Vowels"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Letter",
+       "Sound",
+       "Example"
+      ],
+      "rows": [
+       [
+        "a",
+        "a in father, short",
+        "casa"
+       ],
+       [
+        "e",
+        "e in bed",
+        "mesa"
+       ],
+       [
+        "i",
+        "ee in see, short",
+        "sí"
+       ],
+       [
+        "o",
+        "o in hot, with round lips",
+        "solo"
+       ],
+       [
+        "u",
+        "oo in moon, short",
+        "tú"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Consonants that differ from English"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Letters",
+       "Sound",
+       "Example"
+      ],
+      "rows": [
+       [
+        "b, v",
+        "the same sound for both",
+        "bueno, vivir"
+       ],
+       [
+        "c before e or i, z",
+        "s",
+        "gracias, diez"
+       ],
+       [
+        "c elsewhere, qu",
+        "k",
+        "casa, qué"
+       ],
+       [
+        "g before e or i, j",
+        "h, a little stronger",
+        "gente, jugo"
+       ],
+       [
+        "g elsewhere, gu before e or i",
+        "g in go",
+        "gracias, guitarra"
+       ],
+       [
+        "h",
+        "silent",
+        "hola"
+       ],
+       [
+        "ll, y",
+        "y in yes",
+        "me llamo, yo"
+       ],
+       [
+        "ñ",
+        "ny in canyon",
+        "mañana"
+       ],
+       [
+        "r",
+        "one light tap of the tongue",
+        "pero"
+       ],
+       [
+        "rr, and r at the start of a word",
+        "rolled",
+        "perro, Rosa"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "The names of the letters"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Letter",
+       "Name",
+       "Letter",
+       "Name",
+       "Letter",
+       "Name"
+      ],
+      "rows": [
+       [
+        "a",
+        "a",
+        "j",
+        "jota",
+        "r",
+        "erre"
+       ],
+       [
+        "b",
+        "be",
+        "k",
+        "ka",
+        "s",
+        "ese"
+       ],
+       [
+        "c",
+        "ce",
+        "l",
+        "ele",
+        "t",
+        "te"
+       ],
+       [
+        "d",
+        "de",
+        "m",
+        "eme",
+        "u",
+        "u"
+       ],
+       [
+        "e",
+        "e",
+        "n",
+        "ene",
+        "v",
+        "ve"
+       ],
+       [
+        "f",
+        "efe",
+        "ñ",
+        "eñe",
+        "w",
+        "doble u"
+       ],
+       [
+        "g",
+        "ge",
+        "o",
+        "o",
+        "x",
+        "equis"
+       ],
+       [
+        "h",
+        "hache",
+        "p",
+        "pe",
+        "y",
+        "ye"
+       ],
+       [
+        "i",
+        "i",
+        "q",
+        "cu",
+        "z",
+        "zeta"
+       ]
+      ],
+      "targetCols": [
+       1,
+       3,
+       5
+      ]
+     },
+     {
+      "t": "p",
+      "html": "<i>Be</i> and <i>ve</i> sound the same, so people say <i>be de burro</i> (b as in donkey) and <i>ve de vaca</i> (v as in cow), or <i>be larga</i> and <i>ve corta</i>. In Spain v is <i>uve</i>."
+     },
+     {
+      "t": "h",
+      "text": "Spelling a name"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "¿Cómo se escribe tu apellido?",
+        "en": "How do you spell your surname?"
+       },
+       {
+        "x": "Se escribe con hache.",
+        "en": "It's spelt with an h."
+       },
+       {
+        "x": "¿Con be o con ve?",
+        "en": "With b or with v?"
+       },
+       {
+        "x": "Con ve de vaca.",
+        "en": "With v as in vaca."
+       },
+       {
+        "x": "¿Con ese o con zeta?",
+        "en": "With s or with z?"
+       },
+       {
+        "x": "García se escribe con tilde en la i.",
+        "en": "García has an accent on the i."
+       },
+       {
+        "x": "Sam: ese, a, eme.",
+        "en": "Sam: S, A, M."
+       },
+       {
+        "x": "Hache, u, ge, o.",
+        "en": "H, U, G, O."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Giving your email address"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "¿Cuál es tu correo?",
+        "en": "What's your email?"
+       },
+       {
+        "x": "Es ana punto ruiz arroba gmail punto com.",
+        "en": "It's ana.ruiz@gmail.com."
+       },
+       {
+        "x": "Todo junto y en minúscula.",
+        "en": "All one word and in lower case."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "Spanish <i>e</i> sounds like the English letter A, and Spanish <i>i</i> like the English letter E.",
+       "<i>Ge</i> is g and <i>jota</i> is j."
+      ]
+     }
+    ],
+    "rules": [
+     "How do you spell it?: ¿Cómo se escribe?",
+     "It's spelt with an h: Se escribe con hache.",
+     "b and v sound the same: be de burro, ve de vaca",
+     "@ is arroba, a dot is punto"
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "Which name is he spelling?",
+        "options": [
+         "Hugo",
+         "Juan",
+         "Luis"
+        ],
+        "answer": 0,
+        "x": "Se escribe con hache.",
+        "why": "Hache = h."
+       },
+       {
+        "q": "What's the name?",
+        "options": [
+         "Lucía",
+         "Luis",
+         "Elisa"
+        ],
+        "answer": 1,
+        "x": "Ele, u, i, ese.",
+        "why": "Ele, u, i, ese = L, U, I, S."
+       },
+       {
+        "q": "Which surname is it?",
+        "options": [
+         "Vargas",
+         "García",
+         "Bernal"
+        ],
+        "answer": 2,
+        "x": "Con be de burro.",
+        "why": "Be de burro = b."
+       },
+       {
+        "q": "What's the name?",
+        "options": [
+         "John",
+         "Jon",
+         "Gonzalo"
+        ],
+        "answer": 0,
+        "x": "Jota, o, hache, ene.",
+        "why": "Jota = j, hache = h."
+       },
+       {
+        "q": "What does Laura want to know?",
+        "options": [
+         "Your surname",
+         "Your email",
+         "Your street"
+        ],
+        "answer": 1,
+        "x": "¿Cuál es tu correo?",
+        "why": "El correo = the email address."
+       },
+       {
+        "q": "Which address is it?",
+        "options": [
+         "ana_ruiz@gmail.com",
+         "anaruiz@gmail.com",
+         "ana.ruiz@gmail.com"
+        ],
+        "answer": 2,
+        "x": "Ana punto ruiz arroba gmail punto com.",
+        "why": "Punto = dot."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the letter and its name.",
+      "items": [
+       {
+        "x": "hache",
+        "en": "h"
+       },
+       {
+        "x": "jota",
+        "en": "j"
+       },
+       {
+        "x": "ge",
+        "en": "g"
+       },
+       {
+        "x": "equis",
+        "en": "x"
+       },
+       {
+        "x": "ye",
+        "en": "y"
+       },
+       {
+        "x": "zeta",
+        "en": "z"
+       },
+       {
+        "x": "cu",
+        "en": "q"
+       },
+       {
+        "x": "eñe",
+        "en": "ñ"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "How do you spell your surname? (to a friend)",
+        "x": "¿Cómo se escribe tu apellido?",
+        "alts": [
+         "¿Tu apellido cómo se escribe?",
+         "¿Cómo deletreas tu apellido?",
+         "¿Cómo escribes tu apellido?",
+         "¿Cómo se deletrea tu apellido?"
+        ]
+       },
+       {
+        "en": "It's spelt with a z.",
+        "x": "Se escribe con zeta.",
+        "alts": [
+         "Se escribe con z.",
+         "Es con zeta.",
+         "Es con z.",
+         "Va con zeta.",
+         "Va con z.",
+         "Se deletrea con zeta.",
+         "Se deletrea con z.",
+         "Con zeta.",
+         "Con z."
+        ]
+       },
+       {
+        "en": "With b or with v?",
+        "x": "¿Con be o con ve?",
+        "alts": [
+         "¿Con b o con v?",
+         "¿Con be larga o con ve corta?",
+         "¿Con be larga o ve corta?",
+         "¿Con be de burro o con ve de vaca?",
+         "¿Con be de burro o ve de vaca?",
+         "¿Con be o ve?",
+         "¿Se escribe con be o con ve?",
+         "¿Es con be o con ve?"
+        ]
+       },
+       {
+        "en": "What's your email? (to a friend)",
+        "x": "¿Cuál es tu correo?",
+        "alts": [
+         "¿Cuál es tu correo electrónico?",
+         "¿Cuál es tu email?",
+         "¿Cuál es tu mail?",
+         "¿Qué es tu correo?",
+         "¿Qué es tu correo electrónico?",
+         "¿Qué es tu email?",
+         "¿Qué es tu mail?",
+         "¿Me das tu correo?",
+         "¿Me das tu correo electrónico?",
+         "¿Me das tu email?",
+         "¿Me das tu mail?",
+         "¿Me regalas tu correo?",
+         "¿Me regalas tu correo electrónico?",
+         "¿Me regalas tu email?",
+         "¿Me regalas tu mail?",
+         "¿Cómo es tu correo?",
+         "¿Cómo es tu correo electrónico?",
+         "¿Cómo es tu email?",
+         "¿Cómo es tu mail?"
+        ]
+       },
+       {
+        "en": "It's all one word.",
+        "x": "Es todo junto.",
+        "alts": [
+         "Se escribe todo junto.",
+         "Va todo junto.",
+         "Está todo junto.",
+         "Todo junto.",
+         "Todo es junto."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "How do you spell your name?",
+        "x": "¿Cómo se escribe tu nombre?",
+        "alts": [
+         "¿Tu nombre cómo se escribe?"
+        ],
+        "chips": [
+         "cómo",
+         "se",
+         "escribe",
+         "tu",
+         "nombre"
+        ]
+       },
+       {
+        "en": "My surname is spelt with an h.",
+        "x": "Mi apellido se escribe con hache.",
+        "chips": [
+         "mi",
+         "apellido",
+         "se",
+         "escribe",
+         "con",
+         "hache"
+        ]
+       },
+       {
+        "en": "What's the teacher's email?",
+        "x": "¿Cuál es el correo del profesor?",
+        "chips": [
+         "cuál",
+         "es",
+         "el",
+         "correo",
+         "del",
+         "profesor"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "Spell your first name with the names of the letters. Then give your email address in words.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "me llamo",
+           "soy",
+           "mi nombre"
+          ],
+          "label": "your name"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "arroba"
+          ],
+          "label": "@: arroba"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "punto"
+          ],
+          "label": "a dot: punto"
+         }
+        ],
+        "model": "Me llamo Sam: ese, a, eme. Mi correo es sam punto brown arroba gmail punto com."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "You didn't catch how to write someone's surname. What do you ask?",
+        "options": [
+         "¿Cómo se escribe?",
+         "¿Cómo está usted?",
+         "¿Qué hora es?"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Which word starts with the sound of h in hat?",
+        "options": [
+         "hola",
+         "jugo",
+         "gato"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"@\": which one?",
+        "options": [
+         "punto",
+         "guion bajo",
+         "arroba"
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "Which word starts with the sound of k?",
+     "options": [
+      "queso",
+      "cinco",
+      "gente"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choose",
+     "q": "What's the name?",
+     "options": [
+      "Daniel",
+      "Diana",
+      "Liana"
+     ],
+     "answer": 1,
+     "x": "De, i, a, ene, a."
+    },
+    {
+     "kind": "type",
+     "en": "How do you spell your name? (to a friend)",
+     "x": "¿Cómo se escribe tu nombre?",
+     "alts": [
+      "¿Tu nombre cómo se escribe?",
+      "¿Cómo deletreas tu nombre?",
+      "¿Cómo escribes tu nombre?",
+      "¿Cómo se deletrea tu nombre?"
+     ]
+    }
+   ]
+  }
+ ]
+}

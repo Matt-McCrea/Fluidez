@@ -132,59 +132,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How does she feel?",
+      "q": "For weeks your back has been a bit uncomfortable, nothing sharp. What do you tell the doctor?",
       "options": [
-       "Faint and dizzy",
-       "Very sleepy",
-       "Seriously ill"
-      ],
-      "answer": 1,
-      "x": "Me muero de sueño.",
-      "why": "Me muero de sueño = I'm dying to sleep."
-     },
-     {
-      "q": "What does this person need?",
-      "options": [
-       "To sleep",
-       "To see an eye doctor",
-       "To eat"
+       "Siento molestias en la espalda.",
+       "Me dio un pinchazo en la espalda.",
+       "Me molesta que me toquen la espalda."
       ],
       "answer": 0,
+      "why": "Molestias = some discomfort. Un pinchazo = a sudden stabbing pain."
+     },
+     {
+      "q": "He asks if they should watch another episode, and she says this. What does she want to do?",
+      "options": [
+       "Find her glasses",
+       "Watch the next one",
+       "Go to bed"
+      ],
+      "answer": 2,
       "x": "Se me cierran los ojos.",
       "why": "Se me cierran los ojos = I can't keep my eyes open."
      },
      {
-      "q": "What was he doing when his back hurt?",
+      "q": "What does she remember about the páramo?",
       "options": [
-       "Cleaning out the fridge",
-       "Sleeping",
-       "Lifting the fridge"
-      ],
-      "answer": 2,
-      "x": "Levantando la nevera me dio un dolor en la espalda.",
-      "why": "Levantando la nevera = lifting the fridge."
-     },
-     {
-      "q": "How is she?",
-      "options": [
-       "A little sleepy",
-       "Worn out but happy",
-       "Sad and tired"
-      ],
-      "answer": 1,
-      "x": "Estoy rendida, pero contenta.",
-      "why": "Rendida = worn out. Contenta = happy."
-     },
-     {
-      "q": "How does she feel about her old teacher?",
-      "options": [
-       "She's fond of him",
-       "She's in love with him",
-       "She's afraid of him"
+       "How cold she was",
+       "How fast they crossed it",
+       "How it got warmer"
       ],
       "answer": 0,
-      "x": "Le tengo mucho cariño a mi antiguo profesor.",
-      "why": "Tenerle cariño a alguien = to be fond of someone."
+      "x": "¡Qué frío pasé en el páramo!",
+      "why": "¡Qué frío pasé! = I was so cold!"
+     },
+     {
+      "q": "How is she after the climb?",
+      "options": [
+       "Beaten and cheerful about it",
+       "Worn out and pleased",
+       "Grateful and full of energy"
+      ],
+      "answer": 1,
+      "x": "Llegamos a la cima. Estoy rendida, pero contenta.",
+      "why": "Rendida = exhausted."
+     },
+     {
+      "q": "Your old teacher is like an uncle to you. What do you say about him?",
+      "options": [
+       "Le tengo mucha lástima.",
+       "Le tengo mucho respeto.",
+       "Le tengo mucho cariño."
+      ],
+      "answer": 2,
+      "why": "Tenerle cariño a alguien = to be fond of someone. Lástima = pity."
      }
     ]
    },
@@ -315,23 +313,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You haven't eaten all day. What do you say?",
+      "q": "You haven't eaten since yesterday. What do you say to a friend?",
       "options": [
-       "Se me cierran los ojos.",
-       "Le tengo mucho cariño.",
-       "Tengo un agujero en el estómago."
+       "Tengo un hueco en el estómago.",
+       "Siento molestias en el estómago.",
+       "Me dio un dolor en el estómago."
       ],
-      "answer": 2
+      "answer": 0,
+      "why": "Tengo un hueco en el estómago = I'm starving. The other two are for pain."
      },
      {
       "q": "La pastilla me ___ un sueño tremendo.",
       "options": [
+       "hizo",
        "dio",
-       "tuvo",
-       "fue"
+       "puso"
       ],
-      "answer": 0,
-      "why": "me da sueño = I get sleepy"
+      "answer": 1,
+      "why": "me da sueño = I get sleepy, it makes me sleepy"
      }
     ]
    }
@@ -592,59 +591,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How does she feel about his excuses?",
+      "q": "What won't he accept?",
       "options": [
-       "She finds them funny",
-       "She has had enough",
-       "She believes them"
-      ],
-      "answer": 1,
-      "x": "Estoy hasta la coronilla de sus excusas.",
-      "why": "Estar hasta la coronilla de = to be fed up with."
-     },
-     {
-      "q": "Does he let her know?",
-      "options": [
-       "No",
-       "Yes, always",
-       "Yes, but too late"
-      ],
-      "answer": 0,
-      "x": "Me da rabia que no avise.",
-      "why": "Avisar = to let someone know."
-     },
-     {
-      "q": "What has he decided?",
-      "options": [
-       "To wait a little longer",
-       "To try again",
-       "To put up with no more"
+       "The new hours",
+       "Either of the two",
+       "Not being paid"
       ],
       "answer": 2,
-      "x": "Hasta aquí llegué, no pienso aguantar más.",
-      "why": "No pienso aguantar más = I'm not putting up with any more."
+      "x": "Que me cambien el horario, bueno; que no me paguen, por ahí no paso.",
+      "why": "Por ahí no paso = I won't stand for that."
      },
      {
-      "q": "How is the boss today?",
+      "q": "What did don Álvaro do?",
       "options": [
-       "Happy, for once",
-       "In a bad mood",
-       "Very busy"
-      ],
-      "answer": 1,
-      "x": "El jefe está de mal genio desde la mañana.",
-      "why": "De mal genio = in a bad mood. (Colombia)"
-     },
-     {
-      "q": "What did the company do about the complaints?",
-      "options": [
-       "Nothing",
-       "It answered them all",
-       "It paid the money back"
+       "He got angry",
+       "He stood up for them",
+       "He paid without a word"
       ],
       "answer": 0,
-      "x": "Es indignante que la empresa no haya respondido a nuestras quejas.",
-      "why": "No haya respondido = hasn't answered."
+      "x": "Cuando vio la cuenta, don Álvaro se puso bravo.",
+      "why": "Ponerse bravo = to get angry. (Colombia)"
+     },
+     {
+      "q": "She hears there's one more meeting at seven in the morning. What does she mean?",
+      "options": [
+       "She's just got here",
+       "She's had enough",
+       "She knew nothing about it"
+      ],
+      "answer": 1,
+      "x": "No, señor. Hasta aquí llegué.",
+      "why": "Hasta aquí llegué = that's it, I've had enough."
+     },
+     {
+      "q": "Your boss is a pleasant man, but today nobody dares talk to him. How do you warn a colleague?",
+      "options": [
+       "Tiene mal genio.",
+       "Tiene buen genio.",
+       "Está de mal genio."
+      ],
+      "answer": 2,
+      "why": "Está de mal genio = he's in a bad mood. (Colombia) Tiene mal genio = he's bad tempered by nature."
+     },
+     {
+      "q": "How do they feel?",
+      "options": [
+       "It doesn't concern them much",
+       "There's nothing they can do",
+       "They're partly to blame for it"
+      ],
+      "answer": 1,
+      "x": "Sentimos impotencia al ver que delitos tan graves quedan impunes.",
+      "why": "Impotencia = helplessness. Impunes = unpunished."
      }
     ]
    },
@@ -767,13 +765,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You can't take any more excuses. What do you say?",
+      "q": "He has given you excuses for months. True or not, you can't hear another one. What do you say?",
       "options": [
-       "Estoy de un humor de excusas.",
-       "Estoy hasta la coronilla.",
-       "Estoy en la coronilla de todo esto."
+       "Estoy hasta la coronilla de sus excusas.",
+       "Me siento muy mal por sus excusas.",
+       "Ya no me creo ni una de sus excusas."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Estar hasta la coronilla de = to be fed up with. The last one says they aren't true."
      },
      {
       "q": "Me saca de quicio que nunca ___.",
@@ -1070,15 +1069,14 @@
       "why": "Me dio pena = I was embarrassed. (Colombia)"
      },
      {
-      "q": "Did he write the speech?",
+      "q": "You gave the wedding speech, and it was a disaster. What do you say?",
       "options": [
-       "Yes, all of it",
-       "Yes, but only half",
-       "No"
+       "Tenía que haber dado un discurso.",
+       "Me arrepiento de no haber hablado.",
+       "No debí dar ese discurso."
       ],
       "answer": 2,
-      "x": "Me arrepiento de no haber escrito el discurso.",
-      "why": "De no haber escrito = not writing."
+      "why": "No debí + infinitive = I shouldn't have. In the other two you gave no speech."
      },
      {
       "q": "Who made the mistake with the name?",
@@ -1092,26 +1090,26 @@
       "why": "Pena ajena = embarrassment for someone else."
      },
      {
-      "q": "Did she study music?",
+      "q": "How does she feel about her marriage?",
       "options": [
-       "Yes, she still does",
-       "Yes, when she was young",
-       "No"
+       "She'd choose someone else",
+       "She wants to marry again",
+       "She'd do it all again"
       ],
       "answer": 2,
-      "x": "Si volviera a nacer, estudiaría música.",
-      "why": "Estudiaría = she would study."
+      "x": "Si volviera a nacer, me casaría con el mismo.",
+      "why": "Si volviera a nacer = if I had my time again. El mismo = the same man."
      },
      {
-      "q": "Did she have the third aguardiente?",
+      "q": "Did she stay until the end?",
       "options": [
-       "Yes, and she regrets it",
-       "No, and she's glad about it",
-       "No, but she wanted to"
+       "No, and she wishes she had",
+       "Yes, because she had to",
+       "Yes, and she's sorry she did"
       ],
       "answer": 0,
-      "x": "No debí tomarme ese tercer aguardiente.",
-      "why": "No debí = I shouldn't have."
+      "x": "Tenía que haberme quedado hasta el final.",
+      "why": "Tenía que haberme quedado = I should have stayed."
      }
     ]
    },
@@ -1245,13 +1243,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "Your friend sings very badly on stage and you want to hide. What do you feel?",
+      "q": "You hugged a stranger because you took him for your cousin. How do you end the story for your friends in Bogotá?",
       "options": [
-       "remordimiento",
-       "vergüenza ajena",
-       "arrepentimiento"
+       "¡Qué pesar!",
+       "¡Qué oso!",
+       "¡Qué rabia!"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "¡Qué oso! = how embarrassing! (Colombia) ¡Qué pesar! = how sad!"
      },
      {
       "q": "\"I shouldn't have gone\": which one?",
@@ -1556,48 +1555,47 @@
       "why": "La pasamos delicioso = we had a wonderful time. (Colombia)"
      },
      {
-      "q": "How did she feel when the taxi left?",
+      "q": "How did she feel when he left?",
       "options": [
-       "Frightened",
-       "Angry",
-       "Sad"
+       "Out of breath",
+       "Less in love",
+       "Very sad"
       ],
       "answer": 2,
       "x": "Cuando se subió al taxi, se me arrugó el corazón.",
       "why": "Se me arrugó el corazón = my heart sank. (Colombia)"
      },
      {
-      "q": "What happened?",
+      "q": "Laura's dog has died. You feel sorry for her and you tell a friend in Bogotá. What do you say?",
       "options": [
-       "Her dog got lost",
-       "She dropped something heavy",
-       "Her dog died"
-      ],
-      "answer": 2,
-      "x": "Se le murió el perro. ¡Qué pesar con ella!",
-      "why": "¡Qué pesar con ella! = I feel so sorry for her! (Colombia)"
-     },
-     {
-      "q": "How do things look?",
-      "options": [
-       "Much better",
-       "Grim",
-       "Neither good nor bad"
+       "¡Qué pena con Laura!",
+       "¡Qué pesar con Laura!",
+       "¡Qué oso con Laura!"
       ],
       "answer": 1,
-      "x": "Con el cierre de la fábrica, la cosa está color de hormiga.",
+      "why": "¡Qué pesar! = how sad! In Colombia, qué pena con ella means you're embarrassed towards her."
+     },
+     {
+      "q": "What does he expect?",
+      "options": [
+       "Bad times",
+       "A lot of work",
+       "Small changes"
+      ],
+      "answer": 0,
+      "x": "La cosa está color de hormiga.",
       "why": "Color de hormiga = looking grim."
      },
      {
-      "q": "What is happening to the Cali office?",
+      "q": "What hurt her?",
       "options": [
-       "It's getting bigger",
-       "It's closing",
-       "It's moving to Bogotá"
+       "The way he told her",
+       "That he kept it from her",
+       "That he told other people"
       ],
       "answer": 1,
-      "x": "Nos entristece profundamente que la sede de Cali cierre.",
-      "why": "Que la sede cierre = that the office is closing."
+      "x": "Me afectó mucho que no me lo dijera.",
+      "why": "Que no me lo dijera = that he didn't tell me."
      }
     ]
    },
@@ -1724,13 +1722,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"It breaks my heart to see him\": which one?",
+      "q": "The film was meant to be sad, but you couldn't stop laughing. What do you say?",
       "options": [
-       "Me entristezco el corazón al verlo.",
-       "Se me parte el corazón al verlo.",
-       "Me parto de risa al verlo."
+       "Me hizo mucha falta.",
+       "Me dio mucha tristeza.",
+       "Me hizo mucha gracia."
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "Me hizo mucha gracia = I found it very funny. Me hizo falta = I missed it."
      },
      {
       "q": "Nos entristece que la sede ___.",
@@ -2008,26 +2007,25 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How does she feel?",
+      "q": "Your son always writes at night, and for two days he hasn't. You aren't angry with him. What do you say?",
       "options": [
-       "A little worried",
-       "Completely terrified",
-       "Not worried at all"
+       "Me inquieta su silencio.",
+       "Me irrita su silencio.",
+       "Me alivia su silencio."
       ],
       "answer": 0,
-      "x": "Me inquieta un poco que el piloto no diga nada.",
-      "why": "Me inquieta un poco = it worries me a little."
+      "why": "Me inquieta = it worries me. Me alivia = it's a relief to me."
      },
      {
-      "q": "What happened to her?",
+      "q": "What does she think of the singer?",
       "options": [
-       "She cut her hair short",
-       "She lost her temper badly",
-       "Her hair stood on end"
+       "She frightens her",
+       "She gets on her nerves",
+       "She moves her"
       ],
       "answer": 2,
-      "x": "Se me pusieron los pelos de punta.",
-      "why": "Los pelos de punta = hair standing on end."
+      "x": "¡Qué voz! Cada vez que la oigo se me pone la piel de gallina.",
+      "why": "La piel de gallina = goose pimples, also from something you love."
      },
      {
       "q": "What happened to him?",
@@ -2041,26 +2039,26 @@
       "why": "Un susto tenaz = a terrible fright (Colombia)."
      },
      {
-      "q": "When were her nerves on edge?",
+      "q": "What did she do?",
       "options": [
-       "Before she boarded",
-       "Once they had landed",
-       "During the storm"
+       "She couldn't say a word",
+       "She lost her temper",
+       "She managed to calm down"
       ],
-      "answer": 0,
-      "x": "Antes de subir tenía los nervios de punta.",
-      "why": "Antes de subir = before boarding."
+      "answer": 1,
+      "x": "Sentí mucho haber perdido los estribos.",
+      "why": "Perder los estribos = to lose your temper."
      },
      {
-      "q": "What is she afraid of?",
+      "q": "How does she feel about his trip?",
       "options": [
-       "Small planes",
-       "The pilot turning up late",
-       "The flight being cancelled"
+       "She can't relax until he's back",
+       "She's longing to tell him about it",
+       "She'd have liked to go with him"
       ],
-      "answer": 2,
-      "x": "Me da miedo que el vuelo se cancele otra vez.",
-      "why": "Me da miedo que se cancele = I'm afraid it will be cancelled."
+      "answer": 0,
+      "x": "Tengo el corazón en la boca desde que se fue de viaje.",
+      "why": "Tener el corazón en la boca = to have your heart in your mouth."
      }
     ]
    },
@@ -2183,24 +2181,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You have far too much to do and can't cope. What do you say?",
+      "q": "You have far too much to do and you can't cope. What do you say?",
       "options": [
-       "Me agobia tener tanto trabajo.",
-       "Me horroriza el trabajo de oficina todos los días.",
-       "Me muero de miedo con el trabajo."
+       "Me inquieta no tener trabajo.",
+       "Me aterra cambiar de trabajo.",
+       "Me agobia tener tanto trabajo."
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "Me agobia = it gets too much for me."
      },
      {
-      "q": "Your neighbour's noise drives you up the wall. What do you say?",
+      "q": "Your neighbour plays the drums every night and you can't stand it. What do you say?",
       "options": [
-       "El ruido me da un susto.",
+       "El ruido me tiene tranquilo.",
        "El ruido me saca de quicio.",
-       "El ruido me pone la piel de gallina."
+       "El ruido me pegó un susto."
       ],
       "answer": 1,
-      "why": "Sacar de quicio = to drive someone up the wall."
+      "why": "Sacar de quicio = to drive someone up the wall. Un susto = a fright."
      }
     ]
    }
@@ -2512,37 +2510,36 @@
       "why": "Estoy por + infinitive = I'm about ready to."
      },
      {
-      "q": "Did she learn salsa?",
+      "q": "Has the parcel arrived?",
       "options": [
-       "Yes, she took some classes",
-       "No, she didn't sign up",
-       "Yes, a little"
-      ],
-      "answer": 1,
-      "x": "Tenía pensado aprender salsa, pero no me inscribí.",
-      "why": "Tenía pensado..., pero... = I was planning to, but..."
-     },
-     {
-      "q": "What's the plan for March?",
-      "options": [
-       "To leave",
-       "To come back",
-       "To meet up and talk about it"
+       "She doesn't know yet",
+       "Yes, and she's glad",
+       "No, it was sent back"
       ],
       "answer": 0,
-      "x": "La idea es irnos en marzo.",
-      "why": "La idea es = the plan is. Irnos = to leave."
+      "x": "¡Que haya llegado ya el paquete!",
+      "why": "¡Que haya llegado! = I hope it has arrived."
      },
      {
-      "q": "How does she feel about the trip?",
+      "q": "What happens to her now?",
       "options": [
-       "She's a bit nervous",
-       "She'd rather not go",
-       "She can't wait"
+       "They make her do it",
+       "They encourage her",
+       "They leave her alone"
+      ],
+      "answer": 0,
+      "x": "Lo ideal sería que me animaran a hacerlo y no que me obligaran.",
+      "why": "Lo ideal sería que me animaran = ideally they would encourage me. Obligar = to force."
+     },
+     {
+      "q": "You're at home, and your parents' plane lands tonight. You can't wait. What do you say?",
+      "options": [
+       "¡Qué ganas tengo de llegar!",
+       "¡Si hubieran llegado antes!",
+       "¡Qué ganas de que lleguen!"
       ],
       "answer": 2,
-      "x": "¡Qué ganas tengo de que llegue el viaje!",
-      "why": "Qué ganas tengo de que + subjunctive = I can't wait for."
+      "why": "Ganas de que + subjunctive when it's about somebody else. Ganas de llegar: you're the one travelling."
      }
     ]
    },
@@ -2678,24 +2675,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "Your friend is off to Italy and you have no money to travel. What do you say?",
+      "q": "Your friend is off to Italy and you have no money to travel. You'd give anything to do the same. What do you say?",
       "options": [
-       "¡Que pudiera viajar como tú!",
+       "¡Nadie viaja tanto como tú!",
        "¡Quién pudiera viajar como tú!",
-       "¡Quién puede viajar como tú!"
+       "¡Ojalá puedas viajar como yo!"
       ],
       "answer": 1,
-      "why": "Quién + imperfect subjunctive = if only I..."
+      "why": "Quién + imperfect subjunctive = if only I…"
      },
      {
-      "q": "You've almost decided to sell your car, but not quite. What do you say?",
+      "q": "You meant to call your friend last night, but it got late. What do you write to her?",
       "options": [
-       "Estoy por vender el carro.",
-       "Me propuse vender el carro.",
-       "Acabo de vender el carro."
+       "Tengo pensado llamarte.",
+       "Tenía pensado llamarte.",
+       "Estoy por llamarte."
       ],
-      "answer": 0,
-      "why": "Estoy por + infinitive = I'm about ready to."
+      "answer": 1,
+      "why": "Tenía pensado = I was planning to. Tengo pensado = I'm planning to."
      }
     ]
    }
@@ -2968,59 +2965,56 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Does he know the name?",
+      "q": "You're telling a story, the phone rings, and then you can't go on. What do you say?",
       "options": [
-       "No, he never did",
-       "Yes, but it won't come",
-       "No, he's forgotten it for good"
-      ],
-      "answer": 1,
-      "x": "Lo tengo en la punta de la lengua.",
-      "why": "En la punta de la lengua = on the tip of my tongue."
-     },
-     {
-      "q": "Does she know who that is?",
-      "options": [
-       "Yes, she knows him well",
-       "Only vaguely",
-       "No, not in the slightest"
+       "No me acuerdo de haberlo dicho.",
+       "Casi se me olvida contártelo.",
+       "Se me fue lo que estaba diciendo."
       ],
       "answer": 2,
-      "x": "Ese nombre no me suena para nada.",
-      "why": "No me suena para nada = it doesn't ring a bell at all."
+      "why": "Se me fue lo que estaba diciendo = I lost track of what I was saying."
      },
      {
-      "q": "Is he sure about the year?",
+      "q": "What does she say about the name?",
       "options": [
-       "He thinks so",
-       "He's absolutely certain",
-       "He has no idea at all"
+       "She's heard it somewhere",
+       "She finds it a strange name",
+       "She likes the sound of it"
       ],
       "answer": 0,
-      "x": "Que yo me acuerde, la excursión fue en once.",
-      "why": "Que yo me acuerde = as far as I remember."
+      "x": "Ese nombre me suena.",
+      "why": "Me suena = it rings a bell."
      },
      {
-      "q": "What does she say about the song?",
+      "q": "You think it was in May, but you wouldn't bet on it. What do you say?",
       "options": [
-       "It makes her remember a trip",
-       "It's the one they sang on the bus",
-       "She can't remember the title"
+       "No recuerdo si fue en mayo o en junio.",
+       "Recuerdo muy bien que fue en mayo.",
+       "Si mal no recuerdo, fue en mayo."
+      ],
+      "answer": 2,
+      "why": "Si mal no recuerdo = if I remember rightly."
+     },
+     {
+      "q": "The man on the bus looks just like your uncle. What do you say?",
+      "options": [
+       "Me recuerda a mi tío.",
+       "Se acuerda de mi tío.",
+       "Le recuerdo a mi tío."
       ],
       "answer": 0,
-      "x": "Esta canción me trae recuerdos de la excursión.",
-      "why": "Me trae recuerdos de = it brings back memories of."
+      "why": "Recordar a = to remind someone of. The last one: I remind him of my uncle."
      },
      {
-      "q": "Did she forget the birthday?",
+      "q": "Did she remember Andrea's birthday?",
       "options": [
-       "Yes, completely",
-       "Nearly",
-       "She never knew the date"
+       "No, not this year",
+       "Yes, in the end",
+       "No, she was late"
       ],
       "answer": 1,
       "x": "Por poco se me olvida el cumpleaños de Andrea.",
-      "why": "Por poco se me olvida = I nearly forgot."
+      "why": "Por poco se me olvida = I almost forgot."
      }
     ]
    },
@@ -3155,13 +3149,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You know the actor's name but can't quite say it. What do you say?",
+      "q": "You know the actor's name perfectly well, but it won't come. What do you say?",
       "options": [
-       "No me dice nada ese nombre.",
        "Lo tengo en la punta de la lengua.",
-       "Me trae muchos recuerdos de ese actor."
+       "Ese nombre la verdad no me dice nada.",
+       "Ese nombre me trae muchos recuerdos."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "En la punta de la lengua = on the tip of my tongue."
      },
      {
       "q": "Someone mentions a name you have never heard. What do you say?",
@@ -3451,48 +3446,47 @@
       "why": "Si me hubieras contado = if you had told me. He didn't."
      },
      {
-      "q": "What does she want to know?",
+      "q": "A Colombian says this to her brother. How should he feel, according to her?",
       "options": [
-       "When he told them everything",
-       "Who he told first",
-       "Why he kept quiet"
-      ],
-      "answer": 2,
-      "x": "¿Se puede saber por qué no dijiste nada?",
-      "why": "No dijiste nada = you didn't say anything."
-     },
-     {
-      "q": "What is she offering?",
-      "options": [
-       "Help",
-       "A job at her own company",
-       "Money to pay the rent"
-      ],
-      "answer": 0,
-      "x": "¿En qué te puedo colaborar?",
-      "why": "Colaborar = to help, in Colombia."
-     },
-     {
-      "q": "Where would you read this?",
-      "options": [
-       "At the end of a formal email",
-       "In a quick text to her brother",
-       "On a birthday card from a friend"
-      ],
-      "answer": 0,
-      "x": "Quedo a su disposición para cualquier consulta.",
-      "why": "Quedo a su disposición = I remain at your disposal (formal)."
-     },
-     {
-      "q": "Whose fault is it, according to her?",
-      "options": [
-       "Nobody's",
-       "His, because he gave no warning",
-       "The fault of the company that fired him"
+       "Sad about his mother",
+       "Ashamed of himself",
+       "Worried for his mother"
       ],
       "answer": 1,
-      "x": "La culpa es tuya por no haber avisado.",
-      "why": "La culpa es tuya = it's your fault."
+      "x": "¿No te da pena haberle hablado así a mi mamá?",
+      "why": "¿No te da pena…? = aren't you ashamed…? (Colombia)"
+     },
+     {
+      "q": "What does she want to know?",
+      "options": [
+       "What job he would like",
+       "If he wants to work with her",
+       "How she can help"
+      ],
+      "answer": 2,
+      "x": "¿En qué te puedo colaborar?",
+      "why": "Colaborar = to help. (Colombia)"
+     },
+     {
+      "q": "No dude ___ llamarnos si necesita algo más.",
+      "options": [
+       "a",
+       "de",
+       "en"
+      ],
+      "answer": 2,
+      "why": "dudar en + infinitive = to hesitate to"
+     },
+     {
+      "q": "What did he do?",
+      "options": [
+       "He may have told her",
+       "He kept quiet",
+       "He told her too late"
+      ],
+      "answer": 1,
+      "x": "Podrías haberlo dicho.",
+      "why": "Podrías haberlo dicho = you could have said so."
      }
     ]
    },
@@ -3880,59 +3874,56 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Was he excited?",
+      "q": "How was it for him?",
       "options": [
-       "Yes, very",
-       "Yes, at first",
-       "Not really"
-      ],
-      "answer": 2,
-      "x": "No me emocionó mucho que digamos.",
-      "why": "No... mucho que digamos = not exactly."
-     },
-     {
-      "q": "Why does the house matter to her?",
-      "options": [
-       "It was big and comfortable",
-       "Her father was well there",
-       "She was born there"
-      ],
-      "answer": 1,
-      "x": "No es que la extrañara: era el último lugar donde mi papá estuvo bien.",
-      "why": "No es que la extrañara = it's not that she missed it."
-     },
-     {
-      "q": "How did he feel as he left?",
-      "options": [
-       "His stomach turned over",
-       "He was very hungry by then",
-       "He felt relieved"
+       "Nothing special",
+       "Too moving for words",
+       "Moving, as everyone says"
       ],
       "answer": 0,
-      "x": "Al salir de la notaría se me encogió el estómago.",
+      "x": "No me emocionó mucho que digamos.",
+      "why": "No… mucho que digamos = not exactly."
+     },
+     {
+      "q": "No es que la ___: nunca fue una casa muy cómoda.",
+      "options": [
+       "extrañaba",
+       "extrañara",
+       "extrañó"
+      ],
+      "answer": 1,
+      "why": "no es que + subjunctive"
+     },
+     {
+      "q": "How did she feel as she signed?",
+      "options": [
+       "Glad that it was over at last",
+       "Hungry after the long wait",
+       "Upset, more than she expected"
+      ],
+      "answer": 2,
+      "x": "Al firmar se me encogió el estómago, y todavía no sé por qué.",
       "why": "Se me encogió el estómago = my stomach turned over."
      },
      {
-      "q": "When did her heart sink?",
+      "q": "You sold the family house. It hurt, and you'd sell it again. What do you write?",
       "options": [
-       "As she closed the door",
-       "When she opened the letter",
-       "Before she got to the house"
+       "Si volviera a nacer, lo haría igual.",
+       "Si pudiera dar marcha atrás, lo haría.",
+       "Me arrepiento de no haberlo hecho."
       ],
       "answer": 0,
-      "x": "Se me arrugó el corazón al cerrar la puerta.",
-      "why": "Al cerrar la puerta = as I closed the door."
+      "why": "Si volviera a nacer, lo haría igual = if I had my time again, I'd do the same."
      },
      {
-      "q": "What does she regret?",
+      "q": "Your friend is hurt by a clumsy remark that meant nothing. What do you say to him?",
       "options": [
-       "Taking too many photos",
-       "Not taking one photo",
-       "Selling the garden"
+       "No te lo tomes con calma.",
+       "No lo des por hecho.",
+       "No te lo tomes a pecho."
       ],
-      "answer": 1,
-      "x": "Me arrepiento de no haberle tomado una foto al jardín.",
-      "why": "Me arrepiento de no haber + participle = I regret not having..."
+      "answer": 2,
+      "why": "Tomarse algo a pecho = to take something to heart. Dar por hecho = to take for granted."
      }
     ]
    },

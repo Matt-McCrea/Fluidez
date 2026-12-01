@@ -41,7 +41,7 @@ function ww(it, why) {
   const p = it.p || 'ik';
   const x = [];
   if (p === 'u' && (it.t === 'ott' || it.t === 'hz' && it.tt !== 'ovt' || it.t === 'toek')) {
-    const j = NL.form(it.v, it.t, 'jij', op); if (j && j !== a) x.push(j);
+    const j = NL.form(it.v, it.t, 'jij', Object.assign({}, op, { inv: false })); if (j && j !== a) x.push(j); // never the inverted jij form: Ga u, not *Ga u = jij
   }
   // jij/u with zullen, kunnen, willen: zal, kan, wil are standard too (je zal, u kan, wil jij)
   if ((p === 'jij' || p === 'u') && ((it.t === 'ott' && ['zullen', 'kunnen', 'willen'].indexOf(it.v) !== -1) || (it.t === 'toek' && it.v !== 'gaan'))) {

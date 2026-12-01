@@ -18,6 +18,11 @@
   var INDEP = set('tá bhí beidh bheadh bíonn níl is nílim táim táimid bhíomar');
   var DEPOF = { tá: 'go bhfuil', bhí: 'go raibh', beidh: 'go mbeidh', bheadh: 'go mbeadh', bíonn: 'go mbíonn', níl: 'nach bhfuil', is: 'gur', nílim: 'nach bhfuilim', táim: 'go bhfuilim', táimid: 'go bhfuilimid', bhíomar: 'go rabhamar' };
   var PLACES = set('Gaillimh Corcaigh Conamara Ciarraí Cill Baile Béal Dún Tír Port Cúige Contae Dúlainn Corca Daingean Doire Trá Tiobraid Ceatharlach Cluain Dún Gaoth Páras Béarla Gaeilge Fraincis');
+  /* English words that are no Irish word: in a text they are almost always the missing one */
+  var ENG = set('so but and the with for you your not because very really like then when what who how why where there here this that these those all some good bad just still again also too new old people was were are has have had will would could should can\'t don\'t didn\'t it\'s i\'m he she they them their his her our we us my mine from of by about after before if or than more most much many lot little big small nice great happy sad tired day week month year time today tomorrow yesterday morning evening night house home school work job friend friends family mother father brother sister boy girl woman car bus shop money food water love want need think know see hear say said go going went come came make made take took get got give gave buy bought sell eat drink drank play played read write wrote speak talk watch walk run swim sleep live lived anyway maybe actually well okay ok yes no sorry please thanks hello bye one two three four five six seven eight nine ten first last next every always never sometimes often usually however although which while until since during between under over into out off up down back away other another same different'.replace(/\\'/g, "'"));
+  var ENG_OK = set('a an as at do go am is in on me to be i no one time ten ban fear bean mar can sin ore live out back first last off under over us her our he us off');
+  var ENGHINT = { so: 'For therefore: mar sin or dá bhrí sin. For so big: chomh.', but: 'But is ach.', and: 'And is agus.', because: 'Because is mar or toisc go.', 'very': 'Very is an-.' };
+  var ATTR = set('mór beag nua deas álainn dubh bán donn dearg glas gorm buí óg sean');
   var VOW = /^[aeiouáéíóú]/i, PP = { me: 'mé', tu: 'tú', muid: 'muid', siad: 'siad' };
   function mutable(w) { return (/^[bcdfgmpt]/i.test(w) && w.charAt(1).toLowerCase() !== 'h') || /^s[aeiouáéíóúlnr]/i.test(w); }
   function L(w) { return GA.lenite(w); }
@@ -98,6 +103,10 @@
         if (i > 0 && /^[.!?] +$/.test(prevGap) && /^[a-záéíóú]/.test(w) && /^[a-záéíóú'-]{4,}$/.test(W[i - 1].w) && !/^(arsa|ar|a)$/.test(l) && !/^([a-z]|uimh|lch|srl|m|n|t)$/i.test(W[i - 1].w) && !/^(h|n|t|bh|mb|gc|nd|ng|bp|dt)[AEIOUÁÉÍÓÚBCDFGPT]/.test(w)) rep(i, i, 'A sentence starts with a capital letter.', 'capital');
         if (l === 'áfach' && t.start && src.charAt(t.e) === ',') rep(i, i, 'Áfach comes later in the sentence, not first: Níor imigh sé, áfach.', 'english');
         if (/^an-[bcfgmp](?!h)/i.test(w) && !/^an-(gh|ch)/i.test(w)) rep(i, i, 'What does an- do to the next letter?', 'an-');
+        if (ENG[l] && !ENG_OK[l] && !FUNC[l] && w === l && !my.length) rep(i, i, '"' + w + '" looks like English. Which Irish word is it here?' + (ENGHINT[l] ? ' ' + ENGHINT[l] : ''), 'english-word');
+        if (/^(agam|agat|aige|aici|againn|agaibh|acu)$/.test(l) && nx && ATTR[nl] && !(n2 && /^(agus|ach|é|í|iad|go|a|le|do|don)$/.test(nn)) && p && /^(tá|níl|bhí)$/.test(pp) && some(cands(W[i - 1].w), isN) && !/^(cuid|suim|spéis|fáilte)$/.test(p)) rep(i - 1, i + 1, 'The adjective goes straight after its noun: ' + W[i - 1].w + ' ' + n + ' ' + w + '.', 'adjective-place');
+        if (l === 'is' && t.start && /^(mé|tú|sé|sí|muid|siad)$/.test(nl) && n2 && /^an-/.test(nn)) rep(i, i + 2, 'How somebody is, with an adjective: is or tá?', 'is-tá');
+        if (l === 'go' && nl === 'an' && n2 && !/^-/.test(nn)) rep(i, i + 1, 'To a place with an: go dtí an, or go dtí.', 'go-an');
         if (!nx) continue;
         var nc = cands(n), noun = some(nc, isN), strictN = noun && !FUNC[nl], onlyN = strictN && nounOnly(nc), hasV = some(nc, isV), vonly = verbOnly(n), un = mutable(n) && nc.length && nc.every(function (c) { return c.mut === ''; });
 

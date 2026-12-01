@@ -1,0 +1,180 @@
+{
+ "hear": {
+  "from": "p-vuelo-cancelado",
+  "title": "A change of plan",
+  "kind": "news",
+  "speakersNote": "A speaker tells what happened to a couple at an airport.",
+  "questions": [
+   {
+    "q": "When did the announcement about the flight come?",
+    "options": [
+     "Before they left home",
+     "After their bags had been checked in",
+     "While they were already on the plane"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the flight cancelled?",
+    "options": [
+     "A strike by the airline staff",
+     "A fault with the plane",
+     "Bad weather"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Natalia so angry?",
+    "options": [
+     "She had been planning the trip for months",
+     "The airline had lost both of her bags",
+     "She did not like the hotel they offered"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the airline employee say to her?",
+    "options": [
+     "That nothing could be done today",
+     "That it was normal for people to get angry",
+     "That she should complain in writing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the couple offered?",
+    "options": [
+     "Their money back and a taxi home",
+     "A flight to another city that evening",
+     "A flight the next day and a free hotel night"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Natalia feel about it in the end?",
+    "options": [
+     "The airline handled the problem well",
+     "The airline should pay for the lost day",
+     "The airline never apologised properly"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-09-k1",
+  "title": "Keeping a conversation going",
+  "brief": "You will answer a call, show interest in a story and ask politely for information. Say a sentence or two each time.",
+  "prompts": [
+   {
+    "x": "¿Aló?",
+    "en": "Hello? (answering the phone)",
+    "hints": [
+     "Llamaba para",
+     "Quería saber si",
+     "Buenos días"
+    ],
+    "model": [
+     {
+      "x": "Llamaba para preguntar si tienen mesa libre para esta noche.",
+      "en": "I was calling to ask if you have a table free tonight."
+     }
+    ]
+   },
+   {
+    "x": "¿De parte de quién?",
+    "en": "Who's calling, please?",
+    "hints": [
+     "De parte de",
+     "Me llamo",
+     "Quisiera hablar con"
+    ],
+    "model": [
+     {
+      "x": "Hola, buenas tardes. Me llamo Diego.",
+      "en": "Hello, good afternoon. My name is Diego."
+     }
+    ],
+    "model2": [
+     {
+      "x": "De parte de Marta. ¿Podría decirme si el doctor ya llegó?",
+      "en": "It's Marta. Could you tell me if the doctor has arrived yet?"
+     }
+    ]
+   },
+   {
+    "x": "¿Sabe si hay algún autobús al aeropuerto?",
+    "en": "Do you know if there's a bus to the airport?",
+    "hints": [
+     "No sé",
+     "Oí que",
+     "Que yo sepa"
+    ],
+    "model": [
+     {
+      "x": "No tengo ni idea.",
+      "en": "I have no idea."
+     },
+     {
+      "x": "Pero oí que sale uno cada media hora desde el centro.",
+      "en": "But I heard one leaves every half hour from downtown."
+     }
+    ]
+   },
+   {
+    "x": "No quiero nada. Pero hace muchos años, en mi cumpleaños, me pasó algo increíble.",
+    "en": "I don't want anything. But many years ago, on my birthday, something incredible happened to me.",
+    "hints": [
+     "¡No me digas!",
+     "¿En serio?",
+     "¿Y qué pasó...?"
+    ],
+    "model": [
+     {
+      "x": "¡No me digas!",
+      "en": "You don't say!"
+     },
+     {
+      "x": "¿En serio? ¿Y qué pasó después?",
+      "en": "Seriously? And what happened next?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sigue, sigue.",
+      "en": "Go on, go on. (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely interrupt a friend who is telling a long story, because it is late.",
+    "hints": [
+     "Perdona que",
+     "Solo una cosa",
+     "Qué pena"
+    ],
+    "model": [
+     {
+      "x": "Perdona que te interrumpa, pero ya es tarde.",
+      "en": "Sorry to interrupt you, but it's already late. (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely ask a stranger what time the next train leaves.",
+    "hints": [
+     "¿Podría decirme...?",
+     "¿Sabe si...?"
+    ],
+    "model": [
+     {
+      "x": "¿Podría decirme a qué hora sale el próximo tren?",
+      "en": "Could you tell me what time the next train leaves?"
+     }
+    ]
+   }
+  ]
+ }
+}

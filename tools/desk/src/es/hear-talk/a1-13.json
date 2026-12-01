@@ -1,0 +1,176 @@
+{
+ "hear": {
+  "from": "p-nuevo-vecino-verbos8",
+  "title": "Next door",
+  "kind": "talk",
+  "speakersNote": "One person talks about someone who lives nearby.",
+  "questions": [
+   {
+    "q": "How long has the speaker known the neighbour?",
+    "options": [
+     "A year",
+     "A week",
+     "A month"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he do every night before sleeping?",
+    "options": [
+     "He listens to music",
+     "He writes letters",
+     "He reads"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does he do it?",
+    "options": [
+     "He thinks it helps him relax",
+     "His doctor told him to",
+     "He has nothing else to do"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he build at weekends?",
+    "options": [
+     "Wooden furniture",
+     "Toy boats",
+     "Small houses"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he feel about it, even if it is not easy work?",
+    "options": [
+     "He is tired of it",
+     "He loves it",
+     "He would rather stop"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the two of them do in the park?",
+    "options": [
+     "Play football together",
+     "Walk the dog together",
+     "Read and talk about books"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the two have in common?",
+    "options": [
+     "They both like books",
+     "They both build furniture",
+     "They both work at home"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-13-k1",
+  "title": "Joining sentences",
+  "brief": "Say what you think, what you want and who you know, using que. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "Oiga, ¿qué es mejor, un audio o una foto?",
+    "en": "Hey, what's better, an audio or a photo?",
+    "hints": [
+     "Creo que ...",
+     "Para mí, ..."
+    ],
+    "model": [
+     {
+      "x": "Creo que una foto es mejor.",
+      "en": "I think a photo is better."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Creo que un audio es mejor.",
+      "en": "I think an audio message is better."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuál es tu sueño?",
+    "en": "What's your dream?",
+    "hints": [
+     "Quiero ...",
+     "Mi sueño es ..."
+    ],
+    "model": [
+     {
+      "x": "Quiero aprender a cocinar.",
+      "en": "I want to learn to cook."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Quiero viajar en enero.",
+      "en": "I want to travel in January."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué película tienes ganas de ver?",
+    "en": "What film do you feel like watching?",
+    "hints": [
+     "Creo que ...",
+     "Tengo ganas de ..."
+    ],
+    "model": [
+     {
+      "x": "Creo que quiero ver una película nueva.",
+      "en": "I think I want to see a new film."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend you have a sister who lives in Cali.",
+    "hints": [
+     "Tengo ...",
+     "... que vive en ..."
+    ],
+    "model": [
+     {
+      "x": "Tengo una hermana que vive en Cali.",
+      "en": "I have a sister who lives in Cali."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend that Laura says she is coming tomorrow.",
+    "hints": [
+     "Laura dice ...",
+     "... que viene ..."
+    ],
+    "model": [
+     {
+      "x": "Laura dice que viene mañana.",
+      "en": "Laura says she's coming tomorrow."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you think it is late.",
+    "hints": [
+     "Creo ...",
+     "Creo que es ..."
+    ],
+    "model": [
+     {
+      "x": "Creo que es tarde.",
+      "en": "I think it's late."
+     }
+    ]
+   }
+  ]
+ }
+}

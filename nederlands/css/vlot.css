@@ -939,3 +939,6 @@ h2, .g-prompt, .g-over-score, .arc-stats-top h2, .arc-jugar-k, .arc-name, .arc-m
 .arc-vf-verbs { margin-top:10px; }
 .arc-vf-note { margin:10px 0 0; }
 .arc-mode:disabled { opacity:.45; cursor:not-allowed; }
+
+/* the words of the Play card stay on the red */
+.arc-jugar-k, .arc-jugar-t, .arc-jugar-s { max-width:calc(100% - 120px); }

@@ -1,0 +1,180 @@
+{
+ "hear": {
+  "from": "p-me-pidio-plan-jubilacion",
+  "title": "A job at the office",
+  "kind": "talk",
+  "speakersNote": "A woman tells about a task she was given at her workplace.",
+  "questions": [
+   {
+    "q": "What did her boss first ask her to do?",
+    "options": [
+     "Write a report on complaints about the staff",
+     "Put the archive of complaints in order",
+     "Meet the inspector at the door"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the deadline?",
+    "options": [
+     "Before the yearly inspection came",
+     "The end of the following month",
+     "The day the boss went on holiday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did she feel about the state of the papers?",
+    "options": [
+     "She had seen much worse in other offices",
+     "She thought it was a normal amount of work",
+     "She had never seen so many messy papers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the complaints mostly concern?",
+    "options": [
+     "Water, street cleaning and rubbish",
+     "Noise, traffic and parking",
+     "Taxes, schools and hospitals"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the boss ask her to add at the end?",
+    "options": [
+     "A list of the neighbours who complained",
+     "A short summary for the inspector",
+     "A map of the streets in the area"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do you learn about how the visit went?",
+    "options": [
+     "The inspector was not at all satisfied",
+     "The inspector arrived a week late",
+     "The inspector praised the archive"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-08-k1",
+  "title": "Ask, refuse, forbid",
+  "brief": "You will be asked for things and answer in a sentence or two: say yes, say no politely, or say what is not allowed. Then ask for something yourself.",
+  "prompts": [
+   {
+    "x": "¿Quieres salir el sábado?",
+    "en": "Do you want to go out on Saturday? (to a friend)",
+    "hints": [
+     "Me encantaría, pero",
+     "Lo siento",
+     "Tengo que"
+    ],
+    "model": [
+     {
+      "x": "No puedo. Tengo que trabajar.",
+      "en": "I can't. I have to work."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Me encantaría, pero tengo que cuidar a mis padres.",
+      "en": "I'd love to, but I have to look after my parents."
+     }
+    ]
+   },
+   {
+    "x": "¿Puedes cerrar la ventana, por favor?",
+    "en": "Can you close the window, please?",
+    "hints": [
+     "Claro",
+     "Con mucho gusto",
+     "Ahora mismo"
+    ],
+    "model": [
+     {
+      "x": "Claro, con mucho gusto.",
+      "en": "Of course, with pleasure."
+     }
+    ]
+   },
+   {
+    "x": "¿Me puedes dar tu número?",
+    "en": "Can you give me your number?",
+    "hints": [
+     "No sé",
+     "Déjame",
+     "Prefiero que"
+    ],
+    "model": [
+     {
+      "x": "No sé, déjame pensarlo.",
+      "en": "I don't know, let me think about it. (to a friend)"
+     }
+    ]
+   },
+   {
+    "x": "¿Sabes cocinar paella?",
+    "en": "Do you know how to cook paella?",
+    "hints": [
+     "Soy bueno",
+     "Se me da bien",
+     "No sé hacer"
+    ],
+    "model": [
+     {
+      "x": "Soy muy bueno cocinando, pero no sé hacer paella. Se me dan bien las sopas.",
+      "en": "I'm very good at cooking, but I don't know how to make paella. I'm good at soups."
+     }
+    ]
+   },
+   {
+    "x": "¿Nos vemos en tu casa a las ocho?",
+    "en": "Shall we meet at your place at eight?",
+    "hints": [
+     "Lo voy a intentar",
+     "pero no",
+     "Te aviso"
+    ],
+    "model": [
+     {
+      "x": "Lo voy a intentar, pero no te lo puedo prometer.",
+      "en": "I'll try, but I can't promise you."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask whether you can park here.",
+    "hints": [
+     "¿Se puede...?",
+     "¿...aquí?"
+    ],
+    "model": [
+     {
+      "x": "¿Se puede parquear aquí?",
+      "en": "Can I park here?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he would mind lending you the drill.",
+    "hints": [
+     "¿Te importaría...?",
+     "¿Podrías...?"
+    ],
+    "model": [
+     {
+      "x": "¿Te importaría prestarme el taladro?",
+      "en": "Would you mind lending me the drill? (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

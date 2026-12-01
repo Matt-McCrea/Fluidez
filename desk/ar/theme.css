@@ -1,5 +1,9 @@
-:root{--bg:#f3f0e6;--paper:#fffdf6;--side:#e6e7e6;--line:#c9c5b4;--ink:#131c3f;--muted:#4f5672;--accent:#17478f;--soft:#e0e9f2;--read:"Amiri","Geeza Pro","Noto Naskh Arabic","Traditional Arabic",serif;--mark:#f6e5b3}
+:root{--ctl:#767b8f;--bg:#f3f0e6;--paper:#fffdf6;--side:#e6e7e6;--line:#c9c5b4;--ink:#131c3f;--muted:#4f5672;--accent:#17478f;--soft:#e0e9f2;--read:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Amiri","Geeza Pro","Noto Naskh Arabic","Traditional Arabic",serif;--mark:#f6e5b3}
 .tx[dir=rtl]{font-size:1.28em;line-height:1.9;unicode-bidi:isolate}.field[dir=rtl]{font-family:var(--read);font-size:1.35rem;text-align:right}.reading .tx[dir=rtl]{font-size:1.35em;line-height:2.15}.reading{--dir:rtl}
 .continue{border-left-color:#c39a3a}
-[data-theme=dark]{--bg:#0d1430;--paper:#151e42;--side:#111938;--line:#37426f;--ink:#f2ecd9;--muted:#b6bbd2;--accent:#5fd0c4;--accent-ink:#0b1a24;--soft:#1c2f55;--mark:#4d4526}
-.split .reading p{direction:rtl;text-align:right}.split .reading .para-en,.split .reading .btn{direction:ltr;text-align:left}
+[data-theme=dark]{--ctl:#7981a0;--bg:#0d1430;--paper:#151e42;--side:#111938;--line:#37426f;--ink:#f2ecd9;--muted:#b6bbd2;--accent:#5fd0c4;--accent-ink:#0b1a24;--soft:#1c2f55;--mark:#4d4526}
+.reading p,.reading.talkq{direction:rtl;text-align:right}.reading p>.muted,.reading .enline{direction:ltr;text-align:left}.reading .tr{direction:ltr;text-align:left}
+.set .q[dir=rtl],.exs li>div:first-child>.tx,.chips[dir=rtl]{text-align:right}.split .reading .para-en,.split .reading .btn{direction:ltr;text-align:left}
+
+/* Arabic in tables stands under its heading, at the left, in every table; what is Latin keeps the reading face */
+table.t td[dir=rtl]{text-align:left}.roombody p[dir=rtl],.roombody .marked,.sortcard p[dir=rtl]{max-width:none}.vtab .tr{font-family:var(--body);font-size:.85rem;margin-inline-end:8px}

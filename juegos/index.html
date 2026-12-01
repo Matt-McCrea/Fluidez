@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="../css/games.css">
   <!-- last, so it reskins the two above rather than fighting them -->
   <link rel="stylesheet" href="../css/arcade.css">
+  <!-- the layout all practice apps share: last, so it says where things stand -->
+  <link rel="stylesheet" href="../shared/play.css">
 </head>
 <body>
   <!-- No header and no tab bar: the list IS the app, and a round takes the
@@ -65,7 +67,10 @@
   <script defer src="../data/gaps-subj.js"></script>
   <script defer src="../data/gaps-porpara.js"></script>
   <script defer src="../js/gameitems.js"></script>
-  <script defer src="../js/gameround.js"></script>
+  <!-- the round and the screens all practice apps share; the classic app keeps js/gameround.js -->
+  <script defer src="../shared/round.js"></script>
+  <script defer src="../shared/shelf.js"></script>
+  <script defer src="./round.js"></script>
   <script defer src="../js/games.js"></script>
   <script defer src="../js/tensecheck.js"></script>
   <script defer src="../data/convo-audio.js"></script>

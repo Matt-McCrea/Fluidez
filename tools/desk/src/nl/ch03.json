@@ -380,27 +380,65 @@
      "items": [
       {
        "en": "I have no key.",
-       "x": "Ik heb geen sleutel."
+       "x": "Ik heb geen sleutel.",
+       "chips": [
+        "ik",
+        "heb",
+        "geen",
+        "sleutel"
+       ]
       },
       {
        "en": "The window is not open.",
-       "x": "Het raam is niet open."
+       "x": "Het raam is niet open.",
+       "chips": [
+        "het",
+        "raam",
+        "is",
+        "niet",
+        "open"
+       ]
       },
       {
        "en": "The drawer is closed.",
-       "x": "De la is dicht."
+       "x": "De la is dicht.",
+       "chips": [
+        "de",
+        "la",
+        "is",
+        "dicht"
+       ]
       },
       {
        "en": "That is not the key.",
-       "x": "Dat is niet de sleutel."
+       "x": "Dat is niet de sleutel.",
+       "chips": [
+        "dat",
+        "is",
+        "niet",
+        "de",
+        "sleutel"
+       ]
       },
       {
        "en": "Is the window open?",
-       "x": "Is het raam open?"
+       "x": "Is het raam open?",
+       "chips": [
+        "is",
+        "het",
+        "raam",
+        "open"
+       ]
       },
       {
        "en": "I have a lamp.",
-       "x": "Ik heb een lamp."
+       "x": "Ik heb een lamp.",
+       "chips": [
+        "ik",
+        "heb",
+        "een",
+        "lamp"
+       ]
       }
      ]
     }
@@ -1203,14 +1241,19 @@
        "en": "There are two chairs in the room.",
        "why": "Plural verb.",
        "alts": [
-        "zijn"
+        "zijn",
+        "Er zijn twee stoelen in de kamer.",
+        "In de kamer zijn twee stoelen."
        ]
       },
       {
        "q": "Waar ___ de kast?",
        "x": "staat",
        "en": "Where is the cupboard?",
-       "why": "A cupboard stands."
+       "why": "A cupboard stands.",
+       "alts": [
+        "is"
+       ]
       },
       {
        "q": "Ik ___ naast de deur.",
@@ -1283,30 +1326,78 @@
      "items": [
       {
        "en": "The cupboard stands next to the bed.",
-       "x": "De kast staat naast het bed."
+       "x": "De kast staat naast het bed.",
+       "chips": [
+        "de",
+        "kast",
+        "staat",
+        "naast",
+        "het",
+        "bed"
+       ]
       },
       {
        "en": "Where does the table stand?",
-       "x": "Waar staat de tafel?"
+       "x": "Waar staat de tafel?",
+       "chips": [
+        "waar",
+        "staat",
+        "de",
+        "tafel"
+       ]
       },
       {
        "en": "There are two chairs in the room.",
        "x": "Er staan twee stoelen in de kamer.",
        "alts": [
-        "In de kamer staan twee stoelen."
+        "In de kamer staan twee stoelen.",
+        "Er zijn twee stoelen in de kamer.",
+        "In de kamer zijn twee stoelen."
+       ],
+       "chips": [
+        "er",
+        "staan",
+        "twee",
+        "stoelen",
+        "in",
+        "de",
+        "kamer"
        ]
       },
       {
        "en": "The book lies on the floor.",
-       "x": "Het boek ligt op de vloer."
+       "x": "Het boek ligt op de vloer.",
+       "chips": [
+        "het",
+        "boek",
+        "ligt",
+        "op",
+        "de",
+        "vloer"
+       ]
       },
       {
        "en": "The photo hangs on the wall.",
-       "x": "De foto hangt aan de muur."
+       "x": "De foto hangt aan de muur.",
+       "chips": [
+        "de",
+        "foto",
+        "hangt",
+        "aan",
+        "de",
+        "muur"
+       ]
       },
       {
        "en": "Mosterd sits between the chairs.",
-       "x": "Mosterd zit tussen de stoelen."
+       "x": "Mosterd zit tussen de stoelen.",
+       "chips": [
+        "Mosterd",
+        "zit",
+        "tussen",
+        "de",
+        "stoelen"
+       ]
       }
      ]
     }
@@ -1318,6 +1409,7 @@
    "id": "a1-03-s1",
    "title": "Een lichte plek op de muur",
    "band": "A1",
+   "recap": "Clare starts work at Hanneke's workshop with Joost. At home there is a card with the sea on it, no name, only an L. One comes every month.",
    "paras": [
     [
      {
@@ -1501,104 +1593,6 @@
  ],
  "texts": [
   {
-   "id": "a1-03-t1",
-   "title": "Kamer te huur",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Kamer te huur in Deventer.",
-      "en": "Room to rent in Deventer."
-     },
-     {
-      "x": "De kamer is in de Appelstraat.",
-      "en": "The room is in the Appelstraat."
-     },
-     {
-      "x": "In de kamer staan een bed, een tafel en een kast.",
-      "en": "In the room stand a bed, a table and a cupboard."
-     },
-     {
-      "x": "Er zijn twee ramen.",
-      "en": "There are two windows."
-     },
-     {
-      "x": "Er staat een lamp naast het bed.",
-      "en": "There is a lamp next to the bed."
-     }
-    ],
-    [
-     {
-      "x": "Er hangen foto's aan de muur.",
-      "en": "There are photos on the wall."
-     },
-     {
-      "x": "Er is geen televisie.",
-      "en": "There is no television."
-     },
-     {
-      "x": "De keuken is naast de kamer, en de keuken is groot.",
-      "en": "The kitchen is next to the room, and the kitchen is big."
-     },
-     {
-      "x": "Het telefoonnummer is 0570 12 34 56.",
-      "en": "The phone number is 0570 12 34 56."
-     },
-     {
-      "x": "Bel mevrouw Bos.",
-      "en": "Call Mrs Bos."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "te huur",
-     "en": "to rent"
-    },
-    {
-     "x": "de televisie",
-     "en": "television"
-    },
-    {
-     "x": "groot",
-     "en": "big"
-    },
-    {
-     "x": "bel",
-     "en": "call"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What hangs on the wall?",
-     "options": [
-      "A lamp",
-      "A key",
-      "Photos"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What is missing from the room?",
-     "options": [
-      "A window",
-      "A television",
-      "A bed"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Where is the kitchen?",
-     "options": [
-      "Next to the room",
-      "In the room",
-      "Behind the door"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  {
    "id": "a1-03-t2",
    "title": "A note on the fridge",
    "band": "A1",
@@ -1716,6 +1710,144 @@
       "The coffee"
      ],
      "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-03-h1",
+   "title": "A room in town",
+   "band": "A1",
+   "kind": "message",
+   "speakersNote": "A short advertisement read out for someone who is looking for a place to live.",
+   "paras": [
+    [
+     {
+      "x": "Kamer te huur in Deventer.",
+      "en": "Room to rent in Deventer."
+     },
+     {
+      "x": "De kamer is in de Appelstraat.",
+      "en": "The room is in the Appelstraat."
+     },
+     {
+      "x": "In de kamer staan een bed, een tafel en een kast.",
+      "en": "In the room stand a bed, a table and a cupboard."
+     },
+     {
+      "x": "Er zijn twee ramen.",
+      "en": "There are two windows."
+     },
+     {
+      "x": "Er staat een lamp naast het bed.",
+      "en": "There is a lamp next to the bed."
+     }
+    ],
+    [
+     {
+      "x": "Er hangen foto's aan de muur.",
+      "en": "There are photos on the wall."
+     },
+     {
+      "x": "Er is geen televisie.",
+      "en": "There is no television."
+     },
+     {
+      "x": "De keuken is naast de kamer, en de keuken is groot.",
+      "en": "The kitchen is next to the room, and the kitchen is big."
+     },
+     {
+      "x": "Het telefoonnummer is 0570 12 34 56.",
+      "en": "The phone number is 0570 12 34 56."
+     },
+     {
+      "x": "Bel mevrouw Bos.",
+      "en": "Call Mrs Bos."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "te huur",
+     "en": "to rent"
+    },
+    {
+     "x": "de televisie",
+     "en": "television"
+    },
+    {
+     "x": "groot",
+     "en": "big"
+    },
+    {
+     "x": "bel",
+     "en": "call"
+    }
+   ],
+   "questions": [
+    {
+     "q": "In which town is the room?",
+     "options": [
+      "Zwolle",
+      "Deventer",
+      "Ireland"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is in the room?",
+     "options": [
+      "A bed, a table and a cupboard",
+      "A bed, a chair and a lamp",
+      "A sofa, a table and a cupboard"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many windows does the room have?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is the lamp?",
+     "options": [
+      "On the table",
+      "Next to the bed",
+      "Under the window"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the room not have?",
+     "options": [
+      "A television",
+      "A table",
+      "A lamp"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where would you probably cook?",
+     "options": [
+      "In the room with the lamp",
+      "In the garden outside",
+      "In the kitchen next door"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who should you phone?",
+     "options": [
+      "Mrs Bos",
+      "Samir",
+      "Joost"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1933,6 +2065,91 @@
       "Ja, de kamer is goed. Dank u wel.",
       "Ja, dank u wel.",
       "De kamer is goed, dank u wel."
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-03-k1",
+   "title": "In my room",
+   "brief": "Say what you have and what you do not have, and answer a few questions about a room. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Het raam is dicht. Is de kamer goed?",
+     "en": "The window is closed. Is the room good?",
+     "hints": [
+      "Ja, ...",
+      "Dank u wel"
+     ],
+     "model": [
+      {
+       "x": "Ja, de kamer is goed. Dank u wel.",
+       "en": "Yes, the room is good. Thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have no lamp.",
+     "hints": [
+      "Ik heb geen ...",
+      "Ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb geen lamp.",
+       "en": "I have no lamp."
+      }
+     ]
+    },
+    {
+     "x": "Wat is je telefoonnummer?",
+     "en": "What is your phone number?",
+     "hints": [
+      "Het is ...",
+      "Mijn nummer is ..."
+     ],
+     "model": [
+      {
+       "x": "Het is 06 12 34 56 78.",
+       "en": "It is 06 12 34 56 78."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask if the window is open.",
+     "hints": [
+      "Is het ...",
+      "... open?"
+     ],
+     "model": [
+      {
+       "x": "Is het raam open?",
+       "en": "Is the window open?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have no key.",
+     "hints": [
+      "Ik heb geen ...",
+      "Ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb geen sleutel.",
+       "en": "I have no key."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik heb een sleutel.",
+       "en": "I have a key."
+      }
      ]
     }
    ]
@@ -2184,6 +2401,14 @@
    "lesson": "a1-03-l3",
    "alts": [
     "Het boek ligt op tafel."
+   ],
+   "chips": [
+    "het",
+    "boek",
+    "ligt",
+    "op",
+    "de",
+    "tafel"
    ]
   },
   {
@@ -2192,14 +2417,31 @@
    "kind": "order",
    "lesson": "a1-03-l3",
    "alts": [
-    "In de kamer staan twee stoelen."
+    "In de kamer staan twee stoelen.",
+    "Er zijn twee stoelen in de kamer.",
+    "In de kamer zijn twee stoelen."
+   ],
+   "chips": [
+    "er",
+    "staan",
+    "twee",
+    "stoelen",
+    "in",
+    "de",
+    "kamer"
    ]
   },
   {
    "en": "I have no key.",
    "x": "Ik heb geen sleutel.",
    "kind": "order",
-   "lesson": "a1-03-l1"
+   "lesson": "a1-03-l1",
+   "chips": [
+    "ik",
+    "heb",
+    "geen",
+    "sleutel"
+   ]
   }
  ]
 }

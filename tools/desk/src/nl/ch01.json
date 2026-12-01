@@ -1147,7 +1147,8 @@
        "x": "Hoe heet je?",
        "alts": [
         "Hoe heet jij?",
-        "Wat is je naam?"
+        "Wat is je naam?",
+        "Wat is jouw naam?"
        ],
        "why": "Hoe heet je? = What's your name?"
       },
@@ -1265,28 +1266,62 @@
        "en": "What is your name? (to a friend)",
        "x": "Hoe heet je?",
        "alts": [
-        "Wat is je naam?"
+        "Wat is je naam?",
+        "Wat is jouw naam?"
+       ],
+       "chips": [
+        "hoe",
+        "heet",
+        "je"
        ]
       },
       {
        "en": "Are you Samir? (to a friend)",
-       "x": "Ben jij Samir?"
+       "x": "Ben jij Samir?",
+       "chips": [
+        "ben",
+        "jij",
+        "Samir"
+       ]
       },
       {
        "en": "Do you come from Ireland? (polite)",
-       "x": "Komt u uit Ierland?"
+       "x": "Komt u uit Ierland?",
+       "chips": [
+        "komt",
+        "u",
+        "uit",
+        "Ierland"
+       ]
       },
       {
        "en": "Where does he come from?",
-       "x": "Waar komt hij vandaan?"
+       "x": "Waar komt hij vandaan?",
+       "chips": [
+        "waar",
+        "komt",
+        "hij",
+        "vandaan"
+       ]
       },
       {
        "en": "Who is this?",
-       "x": "Wie is dit?"
+       "x": "Wie is dit?",
+       "chips": [
+        "wie",
+        "is",
+        "dit"
+       ]
       },
       {
        "en": "Does she come from Zwolle?",
-       "x": "Komt zij uit Zwolle?"
+       "x": "Komt zij uit Zwolle?",
+       "chips": [
+        "komt",
+        "zij",
+        "uit",
+        "Zwolle"
+       ]
       }
      ]
     }
@@ -1621,11 +1656,15 @@
      "answer": 2
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-01-t2",
+   "id": "a1-01-h1",
    "title": "The house group chat",
    "band": "A1",
+   "kind": "messages",
+   "speakersNote": "A young man sends voice messages to everyone in a shared house.",
    "paras": [
     [
      {
@@ -1705,31 +1744,58 @@
    ],
    "questions": [
     {
-     "q": "How does Samir greet the group?",
+     "q": "Where does Samir come from?",
      "options": [
-      "Goedemorgen",
-      "Hoi allemaal",
-      "Tot ziens"
+      "Zwolle",
+      "Deventer",
+      "Ireland"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is Mrs Bos's first name?",
+     "options": [
+      "Clare",
+      "Willemien",
+      "Samir"
      ],
      "answer": 1
     },
     {
-     "q": "Where does Mrs Bos come from?",
+     "q": "Where does Clare come from?",
      "options": [
       "Zwolle",
       "Ireland",
       "Deventer"
      ],
+     "answer": 1
+    },
+    {
+     "q": "Who has just arrived in the house?",
+     "options": [
+      "Mrs Bos",
+      "Samir",
+      "Clare"
+     ],
      "answer": 2
     },
     {
-     "q": "Who is the boss, says Samir?",
+     "q": "At what time of day does Samir send the message?",
      "options": [
-      "Mosterd the cat",
-      "Mrs Bos",
-      "Clare"
+      "In the evening",
+      "In the morning",
+      "In the afternoon"
      ],
      "answer": 0
+    },
+    {
+     "q": "Who is the boss of the house?",
+     "options": [
+      "Mrs Bos",
+      "Samir",
+      "Mosterd"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1968,6 +2034,91 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Hello, I am",
+   "brief": "Say hello, give your name and say where you come from. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Hoe heet je?",
+     "en": "What is your name? (to a friend)",
+     "hints": [
+      "Ik ben ...",
+      "Ik heet ..."
+     ],
+     "model": [
+      {
+       "x": "Ik ben Clare.",
+       "en": "I am Clare."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik heet Samir.",
+       "en": "I am called Samir."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say hi to a friend and say you are Clare.",
+     "hints": [
+      "Hoi, ...",
+      "Ik ben ..."
+     ],
+     "model": [
+      {
+       "x": "Hoi, ik ben Clare.",
+       "en": "Hi, I am Clare."
+      }
+     ]
+    },
+    {
+     "x": "Aangenaam. Waar kom je vandaan?",
+     "en": "Pleased to meet you. Where do you come from?",
+     "hints": [
+      "Ik kom uit ...",
+      "Uit ..."
+     ],
+     "model": [
+      {
+       "x": "Ik kom uit Ierland.",
+       "en": "I come from Ireland."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Politely ask an older woman what her name is.",
+     "hints": [
+      "Hoe heet ...",
+      "... u?"
+     ],
+     "model": [
+      {
+       "x": "Hoe heet u?",
+       "en": "What is your name? (polite)"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say goodbye to Samir.",
+     "hints": [
+      "Tot ziens, ...",
+      "Dag, ..."
+     ],
+     "model": [
+      {
+       "x": "Tot ziens, Samir.",
+       "en": "Goodbye, Samir."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-01-w1",
@@ -2139,7 +2290,8 @@
    "x": "Hoe heet je?",
    "alts": [
     "Hoe heet jij?",
-    "Wat is je naam?"
+    "Wat is je naam?",
+    "Wat is jouw naam?"
    ],
    "why": "Hoe heet je? = What's your name?",
    "kind": "type",
@@ -2215,21 +2367,39 @@
    ],
    "why": "No t before je.",
    "kind": "order",
-   "lesson": "a1-01-l3"
+   "lesson": "a1-01-l3",
+   "chips": [
+    "waar",
+    "kom",
+    "je",
+    "vandaan"
+   ]
   },
   {
    "en": "I come from Ireland.",
    "x": "Ik kom uit Ierland.",
    "why": "Uit = from.",
    "kind": "order",
-   "lesson": "a1-01-l1"
+   "lesson": "a1-01-l1",
+   "chips": [
+    "ik",
+    "kom",
+    "uit",
+    "Ierland"
+   ]
   },
   {
    "en": "Does he come from Zwolle?",
    "x": "Komt hij uit Zwolle?",
    "why": "The verb goes first, with no word for do.",
    "kind": "order",
-   "lesson": "a1-01-l3"
+   "lesson": "a1-01-l3",
+   "chips": [
+    "komt",
+    "hij",
+    "uit",
+    "Zwolle"
+   ]
   }
  ]
 }

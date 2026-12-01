@@ -1,0 +1,176 @@
+{
+ "hear": {
+  "from": "p-un-dia-normal-verbos1",
+  "title": "A working day",
+  "kind": "talk",
+  "speakersNote": "One person describes the day of a young man in Colombia.",
+  "questions": [
+   {
+    "q": "Where does Santiago work?",
+    "options": [
+     "In a big hotel",
+     "In a bakery",
+     "In a school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does he do in the morning while he works?",
+    "options": [
+     "He reads the news",
+     "He answers the phone",
+     "He talks to customers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he have at midday?",
+    "options": [
+     "A sandwich, a lemonade",
+     "Soup, then a coffee",
+     "Rice and some fruit juice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When does he study English?",
+    "options": [
+     "Late in the evening",
+     "After midnight",
+     "In the afternoon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he do after class?",
+    "options": [
+     "Talks to his teacher",
+     "Goes to the gym",
+     "Goes shopping"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What job does Santiago probably hope to have one day?",
+    "options": [
+     "A master baker",
+     "A primary teacher",
+     "Work in a hotel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he feel about his routine?",
+    "options": [
+     "He is happy with it",
+     "He is tired of it",
+     "He wants to stop"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-07-k1",
+  "title": "Your day",
+  "brief": "Talk about what you are doing now, when you go to bed and how often you go out. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Qué estás haciendo?",
+    "en": "What are you doing?",
+    "hints": [
+     "Estoy ...",
+     "Estoy aprendiendo ..."
+    ],
+    "model": [
+     {
+      "x": "Estoy aprendiendo español.",
+      "en": "I'm learning Spanish."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Estoy cocinando. Te llamo luego.",
+      "en": "I'm cooking. I'll call you later. (to a friend)"
+     }
+    ]
+   },
+   {
+    "x": "¿A qué hora te acuestas?",
+    "en": "What time do you go to bed?",
+    "hints": [
+     "Me acuesto ...",
+     "Casi nunca ..."
+    ],
+    "model": [
+     {
+      "x": "Casi nunca me acuesto antes de las doce.",
+      "en": "I almost never go to bed before twelve."
+     }
+    ]
+   },
+   {
+    "x": "¿Cada cuánto vas al cine?",
+    "en": "How often do you go to the cinema?",
+    "hints": [
+     "Casi nunca ...",
+     "Voy ... veces"
+    ],
+    "model": [
+     {
+      "x": "Casi nunca voy al cine.",
+      "en": "I hardly ever go to the cinema."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Voy al cine dos veces al mes.",
+      "en": "I go to the cinema twice a month."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend what time you get up.",
+    "hints": [
+     "Me levanto ...",
+     "A las ..."
+    ],
+    "model": [
+     {
+      "x": "Me levanto a las siete.",
+      "en": "I get up at seven."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask what time the class is.",
+    "hints": [
+     "¿A qué hora ...?",
+     "¿Cuándo ...?"
+    ],
+    "model": [
+     {
+      "x": "¿A qué hora es la clase?",
+      "en": "What time is the class?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend you have to work tomorrow.",
+    "hints": [
+     "Mañana ...",
+     "Tengo que ..."
+    ],
+    "model": [
+     {
+      "x": "Mañana tengo que trabajar.",
+      "en": "I have to work tomorrow."
+     }
+    ]
+   }
+  ]
+ }
+}

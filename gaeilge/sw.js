@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'l4f3afb08';
+var CACHE_VERSION = 'lece1d4b8';
 var CACHE_NAME = 'liofa-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -18,6 +18,7 @@ var ASSETS = [
   './index.html',
   './manifest.json',
   './css/liofa.css',
+  '../shared/play.css',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -60,6 +61,8 @@ var ASSETS = [
   './data/gaps-ceart.js',
 
   './js/ga-items.js',
+  '../shared/round.js',
+  '../shared/shelf.js',
   './js/gameround.js',
   './js/ga-check.js',
   './js/convo-audio.js',

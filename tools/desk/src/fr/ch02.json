@@ -413,27 +413,75 @@
      "items": [
       {
        "en": "There is a courtyard in the house.",
-       "x": "Il y a une cour dans la maison."
+       "x": "Il y a une cour dans la maison.",
+       "chips": [
+        "il",
+        "y",
+        "a",
+        "une",
+        "cour",
+        "dans",
+        "la",
+        "maison"
+       ]
       },
       {
        "en": "It is a clock.",
-       "x": "C'est une horloge."
+       "x": "C'est une horloge.",
+       "chips": [
+        "c'est",
+        "une",
+        "horloge"
+       ]
       },
       {
        "en": "They are keys.",
-       "x": "Ce sont des clés."
+       "x": "Ce sont des clés.",
+       "chips": [
+        "ce",
+        "sont",
+        "des",
+        "clés"
+       ]
       },
       {
        "en": "There is a table and a window.",
-       "x": "Il y a une table et une fenêtre."
+       "x": "Il y a une table et une fenêtre.",
+       "chips": [
+        "il",
+        "y",
+        "a",
+        "une",
+        "table",
+        "et",
+        "une",
+        "fenêtre"
+       ]
       },
       {
        "en": "The key is in the street.",
-       "x": "La clé est dans la rue."
+       "x": "La clé est dans la rue.",
+       "chips": [
+        "la",
+        "clé",
+        "est",
+        "dans",
+        "la",
+        "rue"
+       ]
       },
       {
        "en": "What is it? It is a door.",
-       "x": "Qu'est-ce que c'est ? C'est une porte."
+       "x": "Qu'est-ce que c'est ? C'est une porte.",
+       "chips": [
+        "qu'est-ce",
+        "que",
+        "c'est",
+        "?",
+        "C'est",
+        "une",
+        "porte"
+       ]
       }
      ]
     }
@@ -1507,7 +1555,7 @@
      "answer": 0
     }
    ],
-   "recap": "Samia shows Nina the house. In the desk is a small key with the letter R."
+   "recap": "Nina meets Samia and finds a card for L. Morel from Nantes, signed J."
   }
  ],
  "texts": [
@@ -1586,11 +1634,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-02-t2",
-   "title": "Théo shows his building",
+   "id": "a1-02-h1",
+   "title": "Inside the building",
    "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A boy shows you the building where he lives in a French town.",
    "paras": [
     [
      {
@@ -1648,40 +1700,64 @@
      "q": "How old is Théo?",
      "options": [
       "Fifteen",
-      "Twenty",
-      "Twelve"
+      "Twenty-five",
+      "Thirteen"
      ],
      "answer": 0
     },
     {
-     "q": "Where is Monsieur Morel?",
+     "q": "What is on the ground floor?",
      "options": [
-      "On the third floor",
-      "On the first floor",
-      "On the ground floor"
+      "A courtyard",
+      "A shop",
+      "A flat"
      ],
      "answer": 1
     },
     {
-     "q": "Who lives with Théo on the third floor?",
+     "q": "Who lives on the first floor?",
      "options": [
       "Samia",
-      "Nina",
-      "His mother"
+      "Théo's mother",
+      "Mr Morel"
      ],
      "answer": 2
     },
     {
-     "q": "Who is hungry?",
-     "accept": [
-      "Le chat",
-      "Un chat",
-      "Il a faim",
-      "Le chat a faim",
-      "the cat",
-      "cat",
-      "a cat"
-     ]
+     "q": "What does Nina do?",
+     "options": [
+      "A nurse at a school",
+      "A teacher at a school",
+      "An assistant at a school"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "On which floor does Théo live?",
+     "options": [
+      "The second",
+      "The third",
+      "The first"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who lives on the floor just below Théo?",
+     "options": [
+      "Samia and Nina",
+      "Mr Morel and Samia",
+      "Nobody lives there"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is wrong with the cat in the courtyard?",
+     "options": [
+      "It is cold",
+      "It is hungry",
+      "It is ill"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -1879,6 +1955,97 @@
       "Merci, Claire. Au revoir !",
       "Merci. Au revoir, Claire !",
       "Merci, Claire. Salut !"
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-02-k1",
+   "title": "You and your house",
+   "brief": "Say how old you are, who is in your family and what there is in your house. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Tu as quel âge ?",
+     "en": "How old are you?",
+     "hints": [
+      "J'ai ... ans",
+      "Moi, j'ai ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai vingt-cinq ans.",
+       "en": "I am twenty-five."
+      }
+     ],
+     "model2": [
+      {
+       "x": "J'ai vingt ans.",
+       "en": "I am twenty."
+      }
+     ]
+    },
+    {
+     "x": "Tu as un frère ? Tu as une sœur ?",
+     "en": "Do you have a brother? Do you have a sister?",
+     "hints": [
+      "Oui, j'ai ...",
+      "J'ai un ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai un frère et une sœur.",
+       "en": "I have a brother and a sister."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say there is a courtyard in your house.",
+     "hints": [
+      "Il y a ...",
+      "Dans la maison, il y a ..."
+     ],
+     "model": [
+      {
+       "x": "Il y a une cour dans la maison.",
+       "en": "There is a courtyard in the house."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Il y a une porte.",
+       "en": "There is a door."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask what something is.",
+     "hints": [
+      "Qu'est-ce que ...",
+      "C'est ..."
+     ],
+     "model": [
+      {
+       "x": "Qu'est-ce que c'est ?",
+       "en": "What is it?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you are hungry.",
+     "hints": [
+      "J'ai ...",
+      "Moi, j'ai ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai faim.",
+       "en": "I am hungry."
+      }
      ]
     }
    ]
@@ -2108,13 +2275,29 @@
    "kind": "order",
    "en": "She is twenty-five.",
    "x": "Elle a vingt-cinq ans.",
-   "lesson": "a1-02-l3"
+   "lesson": "a1-02-l3",
+   "chips": [
+    "elle",
+    "a",
+    "vingt-cinq",
+    "ans"
+   ]
   },
   {
    "kind": "order",
    "en": "There is a staircase in the house.",
    "x": "Il y a un escalier dans la maison.",
-   "lesson": "a1-02-l1"
+   "lesson": "a1-02-l1",
+   "chips": [
+    "il",
+    "y",
+    "a",
+    "un",
+    "escalier",
+    "dans",
+    "la",
+    "maison"
+   ]
   },
   {
    "kind": "match",

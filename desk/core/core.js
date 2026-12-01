@@ -14,7 +14,7 @@ window.Desk = (function () {
 
   /* ---- store ---- */
   function key(k) { return 'desk.' + (D.lang ? D.lang.code : 'xx') + '.' + k; }
-  D.storeKeys = ['prog', 'ans', 'notes', 'words', 'errs', 'writing', 'back', 'set'];
+  D.storeKeys = ['prog', 'ans', 'notes', 'words', 'errs', 'writing', 'back', 'set', 'rev'];
   D.key = key;
   D.get = function (k, def) { try { var v = localStorage.getItem(key(k)); return v == null ? def : JSON.parse(v); } catch (e) { return def; } };
   D.set = function (k, v) {
@@ -28,17 +28,28 @@ window.Desk = (function () {
    *     kind: 'choose' | 'gap' | 'type' | 'order' | 'fix'   (the exercise kind; absent for pages that only keep text),
    *     item: the ORIGINAL item object of that kind, exactly as D.sets[kind] takes it (choose: {q,x?,en?,options,answer,why?}, gap: {q,x,en?,why?},
    *           type: {en,x,alts?,why?}, order: {en,x,chips?,why?}), plus _ref: the ref to clear when it is later answered right }
-   * One entry per question: the same ref + q replaces the old one. Desk.errorClear(ref, q) removes it (answered right, shown or self-accepted). */
+   * One entry per question: the same ref + q replaces the old one.
+   * Desk.errorClear(ref, q): the question was answered right. On the day of the mistake the entry stays, with fixed = when, and is asked again;
+   * on a later day it goes. An entry that cannot be asked again (no kind) goes at once. Desk.errorDrop(ref, q): the answer was right all along ("mine means the same"). */
+  D.day = function (ts) { var d = new Date(ts == null ? D.now() : ts); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000); };
   function sameQ(a, b) { return a.ref === b.ref && a.q && a.q === b.q && !/: $/.test(a.q); }
   D.error = function (e) { D.update('errs', [], function (a) { e.ts = D.now(); a = a.filter(function (z) { return !sameQ(z, e); }); a.unshift(e); return a.slice(0, 400); }); };
-  D.errorClear = function (ref, q) { if (!ref || !q) return; D.update('errs', [], function (a) { var b = a.filter(function (z) { return !(z.ref === ref && z.q === q); }); return b.length === a.length ? undefined : b; }); };
+  function errOut(ref, q, keep) { if (!ref || !q) return; D.update('errs', [], function (a) { var hit = 0, b = a.filter(function (z) { if (!(z.ref === ref && z.q === q)) return true; hit++; if (!keep || !z.kind || D.day(z.ts) < D.day()) return false; if (!z.fixed) z.fixed = D.now(); return true; }); return hit ? b : undefined; }); }
+  D.errorClear = function (ref, q) { errOut(ref, q, true); };
+  D.errorDrop = function (ref, q) { errOut(ref, q, false); };
+  /* questions of earlier lessons and units that came back: 'rev' store, one record a question {n: right, c: asked, d: day}. Right at two such reviews: not asked again. */
+  D.revKey = function (ch, kind, it) { return ch + '|' + D.hash(kind + '|' + (it.q || it.en || it.bad || '') + '|' + (it.x || '')); };
+  D.revDone = function (k) { var r = D.get('rev', {})[k]; return !!(r && r.n >= 2); };
+  D.reviewed = function (k, right) { D.update('rev', {}, function (o) { var r = o[k] || { n: 0, c: 0, d: 0 }; if (r.d === D.day()) return; r.d = D.day(); r.c++; if (right) r.n++; o[k] = r; }); };
 
-  D.done = function (ch, part, id) {
+  /* o.k: ticked with 'I already know', not worked through: prog.knew marks it, so that nothing of it comes back for practice, and the place of the phone does not move */
+  D.done = function (ch, part, id, o) {
     D.update('prog', { done: {} }, function (p) {
       p.done = p.done || {}; var k = ch + '/' + part + '/' + id;
       if (!p.done[k]) p.done[k] = D.now();
+      if (o && o.k) { p.knew = p.knew || {}; p.knew[k] = 1; } else if (p.knew) delete p.knew[k];
       if (p.half) delete p.half[k];
-      lastLesson(p, ch, part, id);
+      if (!(o && o.k)) lastLesson(p, ch, part, id);
     });
     renderRail();
   };
@@ -61,17 +72,75 @@ window.Desk = (function () {
   D.stepHash = function (chId, st) { return '#/ch/' + chId + '/' + st.part + '/' + encodeURIComponent(st.id); };
   D.stepState = function (chId, st) { var p = D.get('prog', {}), k = chId + '/' + st.part + '/' + st.id; return p.done && p.done[k] ? 'done' : p.half && p.half[k] ? 'half' : ''; };
   D.half = function (ch, part, id) { D.update('prog', { done: {} }, function (p) { p.half = p.half || {}; p.half[ch + '/' + part + '/' + id] = D.now(); lastLesson(p, ch, part, id); }); renderRail(); };
+  /* what was answered in a lesson, or the score of a test: for the pages that do not load the unit. [answered, in all] */
+  D.gotOf = function (ch, part, id) { var g = D.get('prog', {}).got; return g && g[ch + '/' + part + '/' + id] || null; };
+  D.setGot = function (ch, part, id, a, t) { var o = D.gotOf(ch, part, id); if (o && o[0] === a && o[1] === t) return; D.update('prog', { done: {} }, function (p) { p.got = p.got || {}; p.got[ch + '/' + part + '/' + id] = [a, t]; }); };
   D.setting = function (k) { return D.get('set', {})[k]; };
   D.lessonTitle = function (l) { var n = D.el('span', 'ltitle'); n.appendChild(D.el('span', null, l.title)); if (l.te) { var t = D.el('span', 'te', l.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; n.appendChild(t); } return n; };
-  /* what comes next: the first step not done of the unit last worked in, else of the first unit at the chosen level */
+  /* the order in which the steps of a unit are offered (Next, Previous, Home): the lessons, then the rest.
+     In a unit of more than four lessons the story starts after the third and goes on after the sixth (or after the last). */
+  D.order = function (chId) {
+    var st = D.steps(chId), ls = st.filter(function (s) { return s.part === 'lesson'; }), sy = st.filter(function (s) { return s.part === 'story'; }), out = [], used = [];
+    if (ls.length < 5 || !sy.length) return st;
+    ls.forEach(function (s, i) { out.push(s); var k = i === 2 ? sy[0] : i === Math.min(5, ls.length - 1) ? sy[1] : null; if (k) { out.push(k); used.push(k); } });
+    return out.concat(st.filter(function (s) { return s.part !== 'lesson' && used.indexOf(s) < 0; }));
+  };
+  /* how many lessons of the unit must be done before this part of its story is offered */
+  D.storyAfterLesson = function (chId, storyId) { var o = D.order(chId), at = o.map(function (s) { return s.part === 'story' ? s.id : ''; }).indexOf(storyId); return o.slice(0, Math.max(at, 0)).filter(function (s) { return s.part === 'lesson'; }).length; };
+  function lessonTally(chId) { var ls = D.steps(chId).filter(function (s) { return s.part === 'lesson'; }); return { d: ls.filter(function (s) { return D.stepState(chId, s) === 'done'; }).length, t: ls.length }; }
+  D.lessonTally = lessonTally;
+  /* a unit is done when its lessons and its test are done; the rest may be left out */
+  D.unitDone = function (chId) {
+    var l = lessonTally(chId), te = D.steps(chId).filter(function (s) { return s.part === 'test'; });
+    if (!D.steps(chId).length) return false;
+    return l.d === l.t && te.every(function (s) { return D.stepState(chId, s) === 'done'; });
+  };
+  /* where the learner is: the unit of the last lesson finished (or gone on from), unless a starting place was chosen since. Reading ahead, tests and extra steps never move it. */
+  D.place = function () {
+    var p = D.get('prog', {}), best = null, bt = 0;
+    [p.done || {}, p.half || {}].forEach(function (o) { Object.keys(o).forEach(function (k) { var m = /^([^\/]+)\/lesson\//.exec(k), c = m && D.courseChapter(m[1]); if (c && !c.library && o[k] > bt) { bt = o[k]; best = m[1]; } }); });
+    var sa = D.setting('startAt'); if (sa && sa.ts > bt && D.courseChapter(sa.ch)) return sa.ch;
+    return best;
+  };
+  D.startAt = function (chId) { D.update('set', {}, function (o) { var c = D.courseChapter(chId); o.startBand = c.band; o.startAt = { ch: chId, ts: D.now() }; }); };
+  /* the next step of one unit: the first not begun, else the first left half done. One rule for Home, Lessons and the unit page. */
+  D.nextIn = function (chId) {
+    var o = D.order(chId); return o.filter(function (s) { return D.stepState(chId, s) === ''; })[0] || o.filter(function (s) { return D.stepState(chId, s) === 'half'; })[0] || null;
+  };
+  /* what comes next on Home: the place, and from there the first unit that is not done */
   D.nextStep = function () {
-    var p = D.get('prog', {}), done = p.done || {}, best = null, bt = 0;
-    Object.keys(done).concat(Object.keys(p.half || {})).forEach(function (k) { var ch = k.split('/')[0], t = done[k] || p.half[k], c = D.courseChapter(ch); if (c && !c.library && t > bt) { bt = t; best = ch; } });
-    var list = D.units().filter(function (c) { return !c.optional; }), start = D.setting('startBand') || '', i = best ? list.map(function (c) { return c.id; }).indexOf(best) : -1;
-    if (best && i < 0) { var oc = D.courseChapter(best), os = D.steps(best).filter(function (s) { return D.stepState(best, s) !== 'done'; })[0]; if (os) return { c: oc, st: os }; }
+    var best = D.place(), list = D.units().filter(function (c) { return !c.optional; }), ids = list.map(function (c) { return c.id; }), start = D.setting('startBand') || '', i = best ? ids.indexOf(best) : -1;
+    function fresh(id) { return D.order(id).filter(function (s) { return D.stepState(id, s) === ''; })[0]; }
+    if (best && i < 0) { if (!D.unitDone(best)) { var os = fresh(best); if (os) return { c: D.courseChapter(best), st: os }; } var oc = D.courseChapter(best); list.some(function (c, k) { if (c.band === oc.band) { i = k; return true; } return false; }); }
     if (i < 0) { i = 0; if (start) list.some(function (c, k) { if (c.band === start) { i = k; return true; } return false; }); }
-    for (var k = i; k < list.length; k++) { var st = D.steps(list[k].id).filter(function (s) { return D.stepState(list[k].id, s) === ''; })[0]; if (st) return { c: list[k], st: st }; }
+    for (var k = i; k < list.length; k++) { if (D.unitDone(list[k].id)) continue; var st = fresh(list[k].id); if (st) return { c: list[k], st: st }; }
     return null;
+  };
+  /* English of the titles of stories and texts (desk/<lang>/titles.js), by id */
+  D.titleEn = function (id, title) { var t = window.DESK_TITLES && window.DESK_TITLES[id]; return t && t !== title ? t : ''; };
+  /* ---- the story as a serial ---- */
+  D.storyList = function () { var out = []; D.course().chapters.forEach(function (c) { (c.storyIndex || []).forEach(function (e) { out.push({ c: c, e: e, n: 0 }); }); }); var by = {}; out.forEach(function (x) { by[x.c.band] = (by[x.c.band] || 0) + 1; x.n = by[x.c.band]; }); return out; };
+  D.storyNext = function (chId, id) { var l = D.storyList(), i = -1; l.forEach(function (x, k) { if (x.c.id === chId && x.e.id === id) i = k; }); return i >= 0 && l[i + 1] || null; };
+  /* the part to read next: the first one not read, from where the learner began in this level (the earliest part read there, or the first one of the unit where they are). Reading ahead does not skip any. */
+  D.storyDue = function () {
+    var l = D.storyList(), ns = D.nextStep(), pl = D.place() || ns && ns.c.id, band = (D.courseChapter(pl) || {}).band, from = -1; if (!l.length) return null;
+    l.forEach(function (x, k) { if (from < 0 && x.c.band === band && (x.c.id === pl || D.stepState(x.c.id, { part: 'story', id: x.e.id }))) from = k; });
+    for (var k = Math.max(from, 0); k < l.length; k++) if (!D.stepState(l[k].c.id, { part: 'story', id: l[k].e.id })) return l[k];
+    return null;
+  };
+  /* has the learner come as far as this part? Its unit is not later than theirs, and enough lessons of it are done. */
+  D.storyOpen = function (x) {
+    var us = D.units().map(function (c) { return c.id; }), ns = D.nextStep(), pl = D.place() || ns && ns.c.id, a = us.indexOf(x.c.id), b = Math.max(us.indexOf(pl), ns ? us.indexOf(ns.c.id) : -1);
+    if (b < 0 && !ns) return true; if (a > b) return false; if (a < b) return true;
+    return lessonTally(x.c.id).d >= D.storyAfterLesson(x.c.id, x.e.id) || D.unitDone(x.c.id);
+  };
+  D.storyTitle = function (x) { return 'part ' + x.n + ', ' + x.e.title; };
+  /* work that waits: a text to write again, an English version to take back. By the day, not by the hour. */
+  D.dueWork = function () {
+    var t = D.day(), out = [];
+    D.get('writing', []).forEach(function (w) { if (w.again && D.day(w.again) <= t && !w.done && w.ch) { var id = w.item || (w.id || '').split('/')[1] || ''; out.push({ t: 'Ready to write again: ' + (w.task || w.title || 'a piece of yours'), b: 'Write it again', h: '#/ch/' + w.ch + '/write/' + encodeURIComponent(id) }); } });
+    D.get('back', []).forEach(function (b) { if (!b.done && b.due && D.day(b.due) <= t && b.ch) { var id = b.item || String(b.id).split('/').pop(), s = D.steps(b.ch).filter(function (z) { return z.part === 'translate' && z.id === id; })[0]; out.push({ t: 'Ready to write back in ' + D.lang.name + ': ' + (s ? s.title : b.title || 'a text you put into English'), b: 'Write it back', h: '#/ch/' + b.ch + '/translate/' + encodeURIComponent(id) }); } });
+    return out;
   };
   /* items of a part, from a loaded chapter */
   D.items = function (c, part) {
@@ -112,6 +181,7 @@ window.Desk = (function () {
   D.course = function () { return window.DESK_COURSE || { chapters: [] }; };
   D.courseChapter = function (id) { return D.course().chapters.filter(function (c) { return c.id === id; })[0] || null; };
   D.chapter = function (c) { chapters[c.id] = c; };
+  D.loaded = function () { return Object.keys(chapters).map(function (k) { return chapters[k]; }); };
   D.currentChapter = function () { var p = D.parts(); return p[0] === 'ch' ? chapters[p[1]] || null : null; };
   function script(src) {
     return new Promise(function (ok, no) {
@@ -162,6 +232,18 @@ window.Desk = (function () {
     return D.lang.check ? D.lang.check(c, text) : { pass: true, detail: '' };
   };
 
+  /* a question on a text may be answered with a whole sentence: the accepted words stand in it, together and in order, and nothing in it denies them */
+  var NOT = { es: 'no ni nunca nadie nada', fr: 'ne n pas jamais personne rien', nl: 'niet geen nooit niemand niets', ga: 'ní níl níor nach ná ní bhfuil raibh', ru: 'не нет ни', ar: 'لا ليس ليست ما لم لن' };
+  D.holds = function (given, acc) {
+    function tk(s) { return D.lang.words(String(s || '')).map(function (w) { return D.lang.fold(w.w); }); }
+    var g = tk(given), neg = {}; (NOT[D.lang.code] || '').split(' ').forEach(function (w) { if (w && w !== 'raibh' && w !== 'bhfuil') neg[D.lang.fold(w)] = 1; });
+    return (acc || []).some(function (x) {
+      var a = tk(x); if (!a.length || g.length <= a.length) return false; if (a.length === 1 && a[0].length < 4 && !/[^\x00-\x7f]/.test(a[0])) return g[0] === a[0] && !neg[a[0]];
+      if (g.some(function (w) { return neg[w] && a.indexOf(w) < 0; })) return false;
+      for (var i = 0; i + a.length <= g.length; i++) { var k = 0; while (k < a.length && g[i + k] === a[k]) k++; if (k === a.length) return true; }
+      return false;
+    });
+  };
   /* ---- target text ---- */
   D.target = function (x, opts) {
     opts = opts || {};
@@ -180,7 +262,7 @@ window.Desk = (function () {
   });
 
   /* one full stop at the end, never two */
-  D.dot = function (s) { s = String(s == null ? '' : s).trim(); return /[.!?\u2026]["\u201D)]?$/.test(s) ? s : s + '.'; };
+  D.dot = function (s) { s = String(s == null ? '' : s).trim(); return /[.!?\u2026\u061F]["\u201D)\u00BB]?$/.test(s) ? s : s + '.'; };
   /* what to say when an answer is right but for an accent: the note says "Right" itself, so it is not said twice */
   D.nearText = function (g) { var n = g.note || 'Mind the accents.'; return D.dot(/^Right\b/.test(n) ? n : 'Right. ' + n); };
   D.input = function (opts) {
@@ -191,36 +273,55 @@ window.Desk = (function () {
     i.addEventListener('focus', function () { lastField = i; accentBar(); });
     return i;
   };
-  var lastField = null, bar = null;
-  /* the letters bar floats near the field being typed in, at the nearest place where it covers no control (and no text, if there is such a place) */
+  var lastField = null, bar = null, inPage = false;
+  /* The letters bar. A short alphabet (accents) floats near the field being typed in, at the nearest place where it covers no control
+     (and no text, if there is such a place). A whole alphabet stands in the page, under the field. */
+  function longBar() { return D.lang.accents.length > 18; }
+  function anchorOf(f) { return f.closest('.tablewrap,.rtab') || f.closest('.q') || f.closest('label') || f; }
   function placeBar() {
     if (!bar || !lastField || !bar.classList.contains('on') || !lastField.isConnected) return;
+    if (inPage) return;
+    if (lastField.accSlot && lastField.accSlot.isConnected) { var q0 = lastField.accSlot.getBoundingClientRect(); if (q0.top > 70 && q0.bottom < window.innerHeight) { bar.style.top = q0.top + 'px'; bar.style.left = q0.left + 'px'; return; } }
     var r = lastField.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight, w = bar.offsetWidth || 300, h = bar.offsetHeight || 44;
     function rects(sel, t) { return [].slice.call(document.querySelectorAll(sel)).map(function (e) { return bar.contains(e) ? null : e.getBoundingClientRect(); }).filter(function (q) { return q && q.width > 0 && q.height > 0 && q.bottom > 0 && q.top < H; }); }
     var hard = rects('button,a,input,textarea,select,summary,.fb,.topbar,#rail'), soft = rects('#page p,#page li,#page span.muted,#page div.muted,#page h1,#page h2,#page h3,#page label,#page td,#page .sent,#page .tx,#dock *');
     function clear(x, y, list) { return !list.some(function (q) { return x < q.right + 2 && x + w > q.left - 2 && y < q.bottom + 2 && y + h > q.top - 2; }); }
-    if (lastField.accSlot && lastField.accSlot.isConnected) { var q0 = lastField.accSlot.getBoundingClientRect(); if (q0.top > 70 && q0.bottom < H) { bar.style.visibility = ''; bar.style.top = q0.top + 'px'; bar.style.left = q0.left + 'px'; return; } }
     var xs = [r.left, r.right - w, r.right + 8, r.left - w - 8, r.left + (r.width - w) / 2].map(function (x) { return Math.max(8, Math.min(x, W - w - 8)); }), spots = [], mid = r.top + r.height / 2;
     for (var y = 6; y <= H - h - 4; y += 6) xs.forEach(function (x, i) { spots.push({ x: x, y: y, d: Math.max(0, r.top - y - h, y - r.bottom) - (y > r.top ? 4 : 0) + i * 3 + (i > 1 ? 30 : 0) + (i > 1 && x + w > r.left && x < r.right ? 0 : Math.abs(y + h / 2 - mid) / 4) }); });
     spots.sort(function (a, b) { return a.d - b.d; });
     var got = null; [hard.concat(soft), hard].some(function (l, k) { for (var i = 0; i < spots.length; i++) { if (!k && spots[i].d > 170) break; if (clear(spots[i].x, spots[i].y, l)) { got = spots[i]; return true; } } return false; });
-    bar.style.visibility = got ? '' : 'hidden'; if (!got) return;
+    /* no free place: straight under the field, or above it at the bottom of the window. It is never hidden. */
+    if (!got) got = { x: Math.max(8, Math.min(r.left, W - w - 8)), y: r.bottom + 4 + h < H ? r.bottom + 4 : Math.max(4, r.top - h - 4) };
     bar.style.top = got.y + 'px'; bar.style.left = got.x + 'px';
   }
-  var placing = 0; function placeSoon() { if (!placing) placing = requestAnimationFrame(function () { placing = 0; placeBar(); }); }
+  var placing = 0; function placeSoon() { if (!placing) placing = requestAnimationFrame(function () { placing = 0; if (bar && lastField && (lastField.disabled || lastField.readOnly || !lastField.isConnected) && !bar.contains(document.activeElement)) bar.classList.remove('on'); placeBar(); }); }
   function accentBar() {
-    if (!D.lang.accents || !D.lang.accents.length) return;
+    if (!D.lang.accents || !D.lang.accents.length || lastField.dataset.nobar) { if (bar) bar.classList.remove('on'); return; }
     if (!bar) {
-      bar = D.el('div', 'accentbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp;
-      D.lang.accents.forEach(function (a) { var b = D.btn(a, 'acc'); b.tabIndex = -1; b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); }); bar.appendChild(b); });
-      document.body.appendChild(bar);
+      bar = D.el('div', 'accentbar'); bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp; inPage = longBar(); if (inPage) { bar.classList.add('inpage'); bar.dir = D.lang.dir; }
+      var keys = D.lang.accents.map(function (a, i) {
+        var b = D.btn(a, 'acc'); b.tabIndex = i ? -1 : 0;
+        b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); });
+        b.addEventListener('click', function (e) { e.stopPropagation(); if (e.detail === 0) insert(a, true); }); bar.appendChild(b); return b;
+      });
+      bar.addEventListener('keydown', function (e) {
+        var i = keys.indexOf(e.target), n = keys.length, k = null, rtl = bar.dir === 'rtl'; if (i < 0) return;
+        if (e.key === 'ArrowRight') k = i + (rtl ? -1 : 1); else if (e.key === 'ArrowLeft') k = i + (rtl ? 1 : -1); else if (e.key === 'Home') k = 0; else if (e.key === 'End') k = n - 1; else if (e.key === 'Escape' && lastField) { e.preventDefault(); e.stopPropagation(); lastField.focus(); return; }
+        if (k == null) return; e.preventDefault(); k = (k + n) % n; keys.forEach(function (b, j) { b.tabIndex = j === k ? 0 : -1; }); keys[k].focus();
+      });
       window.addEventListener('scroll', placeSoon, true); window.addEventListener('resize', placeSoon); document.addEventListener('input', function (e) { if (e.target === lastField) placeSoon(); }); document.addEventListener('click', function () { setTimeout(placeSoon, 30); });
     }
-    bar.classList.add('on'); placeBar(); setTimeout(placeSoon, 60); setTimeout(placeSoon, 180);
+    /* the bar stands in the page after its field, so that Tab goes from the field to it; moving it does not move the field */
+    var slot = lastField.accSlot && lastField.accSlot.isConnected ? lastField.accSlot : null, an = anchorOf(lastField), y0 = lastField.getBoundingClientRect().top;
+    if (slot && inPage) { if (bar.parentNode !== slot) slot.appendChild(bar); }
+    else if (an.nextSibling !== bar) an.parentNode.insertBefore(bar, an.nextSibling);
+    bar.classList.add('on'); if (inPage) { var dy = lastField.getBoundingClientRect().top - y0; if (Math.abs(dy) > 1) window.scrollBy(0, dy); }
+    placeBar(); setTimeout(placeSoon, 60); setTimeout(placeSoon, 180);
   }
-  document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && !(a && a.classList && a.classList.contains('field'))) bar.classList.remove('on'); }, 50); });
-  function insert(a) {
-    var f = lastField; if (!f) return; f.focus(); var s = f.selectionStart, e = f.selectionEnd;
+  /* a bar in the page stays until another field is used: taking it away on a click would move the button being clicked */
+  document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && !inPage && !bar.contains(a) && !(a && a.classList && a.classList.contains('field'))) bar.classList.remove('on'); }, 50); });
+  function insert(a, stay) {
+    var f = lastField; if (!f || f.disabled || f.readOnly) return; if (!stay) f.focus(); var s = f.selectionStart, e = f.selectionEnd;
     f.value = f.value.slice(0, s) + a + f.value.slice(e); f.selectionStart = f.selectionEnd = s + a.length; f.dispatchEvent(new Event('input', { bubbles: true }));
   }
 
@@ -292,10 +393,25 @@ window.Desk = (function () {
   D.screen = function (name, fn) { screens[name] = fn; };
   D.go = function (h) { if (location.hash === h) route(); else location.hash = h; };
   D.parts = function () { return (location.hash || '#/').replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent); };
-  var routeTurn = 0;
+  var routeTurn = 0, landed = false;
+  /* a new page has drawn its heading: the window title says where this is, and the focus stands on the heading (not on the first load) */
+  function land(turn) {
+    var first = !landed; landed = true;
+    function go() {
+      if (turn !== routeTurn) return true; var h = host.querySelector('h1'); if (!h) return false;
+      document.title = h.textContent.replace(/\s+/g, ' ').trim() + ', ' + D.brand(); var a = document.activeElement;
+      if (!first && !(a && a !== host && a !== document.body && (host.contains(a) || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+      return true;
+    }
+    if (go() || !window.MutationObserver) return; document.title = D.brand() + ': ' + D.lang.name;
+    var o = new MutationObserver(function () { if (go()) o.disconnect(); }); o.observe(host, { childList: true, subtree: true });
+  }
+  /* the side column opens by itself only where there is something in it: rules of the lesson (Desk.dock.rules) or a note on this page */
+  D.noteRef = function (p) { return p[0] === 'ch' && p[2] === 'lesson' ? p[1] + '/lesson/' + p[3] : p.join('/') || 'home'; };
   function route() {
     var p = D.parts(), turn = ++routeTurn; D.stopAudio(); D.clear(host); host.className = 'page'; window.scrollTo(0, 0); D.dock.rules([]); D.dock.ref(p.join('/'));
-    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !(p[0] === 'ch' && p[2]) && !(p[0] === 'grammar' && p[1] && D.get('notes', []).some(function (n) { return n.ref === p.join('/'); }))); renderRail();
+    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !D.get('notes', []).some(function (n) { return n.ref === D.noteRef(p); })); renderRail();
+    setTimeout(function () { if (turn === routeTurn) land(turn); }, 0);
     function run(name, args) { if (turn !== routeTurn) return; try { if (screens[name]) screens[name](host, args || {}); else host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); } catch (e) { console.error(e); fail(e); } }
     function fail(e) { if (turn !== routeTurn) return; D.clear(host); host.appendChild(D.el('h1', null, 'That page did not open')); host.appendChild(D.el('p', 'muted', String(e && e.message || e))); host.appendChild(D.btn('Try again', 'btn', route)); }
     if (!p.length) return run('home');
@@ -304,7 +420,7 @@ window.Desk = (function () {
       host.appendChild(D.el('p', 'muted', 'Opening the unit'));
       D.loadChapter(p[1]).then(function (c) {
         if (turn !== routeTurn) return; D.clear(host); renderRail();
-        if (p[2] && !c.library) D.update('prog', { done: {} }, function (pr) { pr.last = location.hash; });
+        if (p[2] && !c.library) D.update('prog', { done: {} }, function (pr) { pr.last = location.hash; pr.lastTs = D.now(); });
         if (!p[2]) return run('chapter', { ch: c });
         var list = D.items(c, p[2]), item = p[3] ? list.filter(function (x) { return x.id === p[3]; })[0] : list[0];
         run('part:' + p[2], { ch: c, item: item, id: item && item.id, list: list });
@@ -317,11 +433,11 @@ window.Desk = (function () {
 
   /* the next thing to do in this chapter after (part,id): used by every part's footer */
   D.nextHash = function (c, part, id) {
-    var seq = D.steps(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }), n = seq[at + 1];
+    var seq = D.order(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }), n = seq[at + 1];
     return at >= 0 && n ? D.stepHash(c.id, n) : '#/ch/' + c.id;
   };
   D.prevHash = function (c, part, id) {
-    var seq = D.steps(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }); return at > 0 ? D.stepHash(c.id, seq[at - 1]) : '#/ch/' + c.id;
+    var seq = D.order(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }); return at > 0 ? D.stepHash(c.id, seq[at - 1]) : '#/ch/' + c.id;
   };
   D.stepHeader = function (host, c, part, item) {
     var its = D.items(c, part), at = its.map(function (i) { return i.id; }).indexOf(item.id) + 1, pn = D.partName(part, c);
@@ -329,31 +445,66 @@ window.Desk = (function () {
     left.appendChild(document.createTextNode(' · ' + (part === 'lesson' ? 'Lesson' : pn) + (its.length > 1 ? ' ' + at + ' of ' + its.length : '')));
     var nav = D.el('div', 'row'), pv = D.el('a', 'btn small', 'Previous'), nx = D.el('a', 'btn small', 'Next'); pv.href = D.prevHash(c, part, item.id); nx.href = D.nextHash(c, part, item.id); nav.appendChild(pv); nav.appendChild(nx);
     bar.appendChild(left); bar.appendChild(nav); host.appendChild(bar);
-    var h = D.el('h1', null, item.title || pn); host.appendChild(h);
+    var h = D.el('h1', null, item.title || pn); D.tagTitle(h, part); host.appendChild(h);
+    var ten = part === 'story' || part === 'texts' ? D.titleEn(item.id, item.title) : ''; if (ten) host.appendChild(D.el('div', 'te big', ten));
     if (item.te && item.te !== item.title) { var t = D.el('div', 'te big', item.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; host.appendChild(t); }
     return h;
   };
   D.topicLinks = function (host, item) { var gl = D.el('p', 'topiclinks'); host.appendChild(gl); D.script('data/grammar.js' + ver()).then(function () { var ps = []; (window.DESK_GRAMMAR || { groups: [] }).groups.forEach(function (g) { g.pages.forEach(function (p) { if ((p.lessons || []).indexOf(item.id) >= 0) ps.push(p); }); }); if (!ps.length) return; gl.appendChild(document.createTextNode('In the grammar book: ')); ps.slice(0, 3).forEach(function (p, i) { if (i) gl.appendChild(document.createTextNode(', ')); var a = D.el('a', null, p.title); a.href = '#/grammar/' + p.id; gl.appendChild(a); }); }, function () {}); };
+  /* the last thing on the page of a step. opts:
+   *   check()   {left, one, what, go}: how much is not done yet, and go() shows the first of it
+   *   mark()    'done' or 'half': what finishing is worth (a test under two thirds is half). Without it: done.
+   *   summary() a node to show, extra() a node under Finished
+   *   off       nothing is ticked on this visit */
+  D.firstOpen = function () {
+    var f = [].slice.call(host.querySelectorAll('.field')).filter(function (x) { return !x.disabled && !x.readOnly && x.getClientRects().length && (x.classList.contains('bad') || !x.value.trim()) && !x.closest('#dock') && x.type !== 'search'; })[0]
+      || host.querySelector('[aria-invalid=true] button:not(:disabled),.opts:not(:has([aria-pressed=true])) button:not(:disabled)');
+    if (!f) return false; f.scrollIntoView({ block: 'center' }); f.focus({ preventScroll: true }); return true;
+  };
   D.footer = function (c, part, id, opts) {
     opts = opts || {}; var f = D.el('div', 'pagefoot'), ask = D.el('div', 'askbox'), nh = D.nextHash(c, part, id), nst = D.steps(c.id).filter(function (s) { return D.stepHash(c.id, s) === nh; })[0];
     ask.setAttribute('aria-live', 'polite');
-    function label() { return nst ? 'Next: ' + nst.title : 'Back to the unit'; }
+    function label() { if (nst) return 'Next: ' + nst.title; return D.unitDone(c.id) ? 'See what you can do now' : 'Back to the unit'; }
     function leave() { D.go(nh); }
+    function unitLine() {
+      var l = D.lessonTally(c.id), te = D.steps(c.id).filter(function (s) { return s.part === 'test'; })[0], n = l.t - l.d, ts = te && D.stepState(c.id, te) === 'done';
+      if (D.unitDone(c.id)) return D.unitName(c) + ' is done: its lessons and its test.';
+      return n ? n + (n === 1 ? ' lesson' : ' lessons') + ' left in this unit' + (te && !ts ? ', and the test.' : '.') : 'All the lessons of this unit are done.' + (te && !ts ? ' The test is left.' : '');
+    }
+    /* the story goes on: the next part, or where it is */
+    function storyBtn(row) {
+      if (part !== 'story') return; var x = D.storyNext(c.id, id); if (!x) { ask2.appendChild(D.el('p', 'muted', 'This is the last part of the story.')); return; }
+      if (D.storyOpen(x)) { row.appendChild(D.btn('Next part of the story', 'btn', function () { D.go('#/ch/' + x.c.id + '/story/' + encodeURIComponent(x.e.id)); })); return; }
+      var p = D.el('p', 'muted'), a = D.el('a', null, x.e.title); a.href = '#/ch/' + x.c.id + '/story/' + encodeURIComponent(x.e.id);
+      p.appendChild(document.createTextNode('The next part of the story, ')); p.appendChild(D.tagTitle(a, 'story')); p.appendChild(document.createTextNode(x.c.id === c.id ? ', comes later in this unit.' : ', is in ' + (x.c.band === c.band ? '' : x.c.band + ' ') + D.unitName(x.c) + ', ' + x.c.title + '.')); ask2.appendChild(p);
+    }
+    var ask2 = D.el('div');
+    function finished() {
+      D.clear(ask); D.clear(ask2); var ok = D.el('div', 'panel'), half = D.stepState(c.id, { part: part, id: id }) === 'half'; ok.appendChild(D.el('b', null, half ? 'Finished for now.' : 'Finished.')); var sum = opts.summary ? opts.summary() : null; if (sum) ok.appendChild(sum);
+      ok.appendChild(D.el('p', 'muted', unitLine()));
+      var r2 = D.el('div', 'row'), done = D.unitDone(c.id);
+      if (done && nst) { r2.appendChild(D.btn('See what you can do now', 'btn primary', function () { D.go('#/ch/' + c.id); })); r2.appendChild(D.btn(label(), 'btn', leave)); }
+      else { r2.appendChild(D.btn(part === 'story' && nst ? 'Next step of the unit: ' + nst.title : label(), 'btn primary', leave)); storyBtn(r2); if (nst) r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); }
+      ok.appendChild(r2); ok.appendChild(ask2); var ex = opts.extra ? opts.extra() : null; if (ex) ok.appendChild(ex);
+      ask.appendChild(ok); main.hidden = true; ok.scrollIntoView({ block: 'nearest' }); r2.firstChild.focus({ preventScroll: true });
+    }
     var main = D.btn(D.isDone(c.id, part, id) ? label() : 'I have finished this', 'btn primary', function () {
-      D.clear(ask); if (D.isDone(c.id, part, id)) { leave(); return; }
+      D.clear(ask); if (opts.off || D.isDone(c.id, part, id) && main.dataset.seen) { leave(); return; }
+      if (D.isDone(c.id, part, id)) { finished(); return; }
       var st = opts.check ? opts.check() : null, sum = opts.summary ? opts.summary() : null;
+      if (st && st.stop) return;
       if (st && st.left > 0) {
-        var box = D.el('div', 'panel'); box.appendChild(D.el('b', null, st.left + ' ' + (st.left === 1 ? (st.one || 'answer is') : (st.what || 'answers are')) + ' not finished.')); box.appendChild(D.el('p', 'muted', 'You can go on and come back. This step will show a half tick until then.'));
+        var none = opts.skip && opts.skip(), box = D.el('div', 'panel'); box.appendChild(D.el('b', null, st.left + ' ' + (st.left === 1 ? (st.one || 'answer is') : (st.what || 'answers are')) + ' ' + (st.word || 'not finished') + '.')); box.appendChild(D.el('p', 'muted', none ? 'You can go on and come back.' : 'You can go on and come back. This step will show a half tick until then.'));
         if (sum) box.appendChild(sum);
-        var r = D.el('div', 'row'); r.appendChild(D.btn('Go on anyway', 'btn primary', function () { D.half(c.id, part, id); leave(); })); r.appendChild(D.btn('Stay here', 'btn', function () { D.clear(ask); })); box.appendChild(r); ask.appendChild(box); box.scrollIntoView({ block: 'nearest' }); return;
+        var r = D.el('div', 'row'); r.appendChild(D.btn('Go on anyway', 'btn primary', function () { if (!none) D.half(c.id, part, id); leave(); })); r.appendChild(D.btn('Stay here', 'btn', function () { D.clear(ask); if (!(st.go && st.go()) && !D.firstOpen()) main.focus(); })); box.appendChild(r); ask.appendChild(box); box.scrollIntoView({ block: 'nearest' }); r.firstChild.focus({ preventScroll: true }); return;
       }
-      D.done(c.id, part, id);
-      var ok = D.el('div', 'panel'); ok.appendChild(D.el('b', null, 'Finished.')); if (sum) ok.appendChild(sum);
-      var left = D.steps(c.id).filter(function (s) { return D.stepState(c.id, s) !== 'done'; }).length; ok.appendChild(D.el('p', 'muted', left ? left + (left === 1 ? ' step' : ' steps') + ' left in this unit.' : 'That was the last step of this unit.'));
-      var r2 = D.el('div', 'row'); r2.appendChild(D.btn(label(), 'btn primary', leave)); r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); ok.appendChild(r2); ask.appendChild(ok); main.hidden = true; ok.scrollIntoView({ block: 'nearest' });
+      if ((opts.mark ? opts.mark() : 'done') === 'half') D.half(c.id, part, id); else D.done(c.id, part, id);
+      finished();
     });
-    f.appendChild(main); f.appendChild(D.btn('Back to the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); }));
-    var w = D.el('div'); w.appendChild(f); w.appendChild(ask); return w;
+    if (D.isDone(c.id, part, id)) main.dataset.seen = '1'; if (opts.off) main.textContent = label();
+    f.appendChild(main); if (part === 'story' && main.dataset.seen) { storyBtn(f); }
+    if (nst || D.unitDone(c.id)) f.appendChild(D.btn('Back to the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); }));
+    var w = D.el('div'); w.appendChild(f); if (main.dataset.seen) w.appendChild(ask2); w.appendChild(ask); return w;
   };
 
   /* ---- left rail ---- */
@@ -363,7 +514,7 @@ window.Desk = (function () {
     if (!railNode) return; D.clear(railNode); var p = D.parts();
     var brand = D.el('a', 'brand'); brand.href = '#/'; brand.appendChild(D.el('b', null, D.brand())); brand.appendChild(D.el('span', null, D.lang.name)); railNode.appendChild(brand);
     var nav = D.el('nav', 'nav'); nav.setAttribute('aria-label', 'Main');
-    NAV.forEach(function (n) { if (n[2] === 'practice' && !(D.rooms && D.rooms.length)) return; if (n[2] === 'verbs' && !D.lang.conj) return; var lib = p[0] === 'ch' && (D.courseChapter(p[1]) || {}).library, on = (p[0] || '') === n[2] || (n[2] === 'lessons' && p[0] === 'ch' && !lib) || (n[2] === 'reading' && lib); var a = D.el('a', on ? 'on' : '', n[1]); a.href = n[0]; if (n[3]) { a.title = n[3]; a.appendChild(D.el('small', null, n[3])); } nav.appendChild(a); });
+    NAV.forEach(function (n) { if (n[2] === 'practice' && !(D.rooms && D.rooms.length)) return; if (n[2] === 'verbs' && !D.lang.conj) return; var lib = p[0] === 'ch' && (D.courseChapter(p[1]) || {}).library, on = (p[0] || '') === n[2] || (n[2] === 'lessons' && p[0] === 'ch' && !lib) || (n[2] === 'reading' && lib); var a = D.el('a', on ? 'on' : '', n[1]); a.href = n[0]; if (n[2] === 'mywork') { var dw = D.dueWork().length; if (dw) { a.textContent = n[1] + ' '; var dn = D.el('span', 'cnt', '(' + dw + ')'); dn.title = 'Ready to come back to'; a.textContent = ''; var dl = D.el('span', null, n[1] + ' '); dl.appendChild(dn); a.appendChild(dl); } } if (n[3]) { a.title = n[3]; a.appendChild(D.el('small', null, n[3])); } nav.appendChild(a); });
     railNode.appendChild(nav);
     if (p[0] === 'ch') {
       var c = D.courseChapter(p[1]); if (c && !c.library) {
@@ -371,8 +522,8 @@ window.Desk = (function () {
         var steps = D.steps(c.id);
         D.PARTS.forEach(function (pt) {
           var its = steps.filter(function (x) { return x.part === pt[0]; }); if (!its.length) return; var open = p[2] === pt[0], nd = its.filter(function (x) { return D.stepState(c.id, x) === 'done'; }).length;
-          var a = D.el('a', 'pt' + (open ? ' on' : '')); a.appendChild(D.el('span', null, D.partName(pt[0], c))); a.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), nd + ' of ' + its.length)); a.href = D.stepHash(c.id, its[0]); if (its.length > 1) { var nx = its.filter(function (x) { return D.stepState(c.id, x) !== 'done'; })[0]; if (nx) a.href = D.stepHash(c.id, nx); } box.appendChild(a);
-          if (open && its.length > 1) its.forEach(function (it, i) { var s = D.el('a', 'it ' + D.stepState(c.id, it) + (decodeURIComponent(p[3] || its[0].id) === it.id ? ' on' : '')); s.appendChild(D.el('span', 'no', String(i + 1))); s.appendChild(D.el('span', null, it.title)); s.href = D.stepHash(c.id, it); box.appendChild(s); });
+          var a = D.el('a', 'pt' + (open ? ' on' : '')); a.appendChild(D.el('span', null, D.partName(pt[0], c))); var sc = pt[0] === 'test' && D.gotOf(c.id, 'test', its[0].id); a.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), sc ? sc[0] + ' of ' + sc[1] + ' right' : nd + ' of ' + its.length)); a.href = D.stepHash(c.id, its[0]); if (its.length > 1) { var nx = its.filter(function (x) { return D.stepState(c.id, x) !== 'done'; })[0]; if (nx) a.href = D.stepHash(c.id, nx); } box.appendChild(a);
+          if (open && its.length > 1) its.forEach(function (it, i) { var s = D.el('a', 'it ' + D.stepState(c.id, it) + (decodeURIComponent(p[3] || its[0].id) === it.id ? ' on' : '')); s.appendChild(D.el('span', 'no', String(i + 1))); s.appendChild(D.tagTitle(D.el('span', null, it.title), it.part)); s.href = D.stepHash(c.id, it); box.appendChild(s); });
         });
         railNode.appendChild(box);
       }
@@ -382,10 +533,10 @@ window.Desk = (function () {
   D.renderRail = renderRail;
 
   D.start = function () {
-    host = document.getElementById('page'); var mid = D.el('div', 'mid'), top = D.el('header', 'topbar'); host.parentNode.insertBefore(mid, host); mid.appendChild(top); mid.appendChild(host); D.topNode = top; railNode = document.getElementById('rail'); dockNode = document.getElementById('dock');
+    host = document.getElementById('page'); host.tabIndex = -1; var skip = D.btn('Skip to the page', 'skip', function () { (host.querySelector('h1') || host).tabIndex = -1; (host.querySelector('h1') || host).focus(); }); document.body.insertBefore(skip, document.body.firstChild); var mid = D.el('div', 'mid'), top = D.el('header', 'topbar'); host.parentNode.insertBefore(mid, host); mid.appendChild(top); mid.appendChild(host); D.topNode = top; railNode = document.getElementById('rail'); dockNode = document.getElementById('dock');
     document.documentElement.dataset.theme = (D.get('set', {}).theme) || 'light'; document.documentElement.lang = 'en';
-    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { document.body.classList.toggle('nodock'); }); nb.title = 'Show or hide the side column'; top.appendChild(nb); document.title = D.brand() + ': ' + D.lang.name;
-    window.addEventListener('hashchange', route);
+    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { document.body.classList.toggle('nodock'); }); nb.title = 'Show or hide the side column'; top.appendChild(nb); D.tagStart();
+    if (D.visited) D.visited(); window.addEventListener('hashchange', route);
     document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (D.search) D.search.focus(); else if (D.dock.focus) D.dock.focus(); } });
     route();
   };

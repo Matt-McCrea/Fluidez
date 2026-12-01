@@ -405,7 +405,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is ___ Áine a scríobh an léirmheas.",
@@ -473,6 +473,18 @@
        "x": "bhuaigh",
        "en": "It was you who won the cup.",
        "why": "No ending on the verb after a."
+      },
+      {
+       "q": "An bhfuil a fhios agat an ___ é an focal sin? (noun)",
+       "x": "ainmfhocal",
+       "en": "Do you know if that word is a noun?",
+       "why": "Noun: ainmfhocal."
+      },
+      {
+       "q": "Níl a fhios agam an ___ é an focal sin. (adjective)",
+       "x": "aidiacht",
+       "en": "I don't know if that word is an adjective.",
+       "why": "Adjective: aidiacht."
       }
      ]
     },
@@ -526,7 +538,7 @@
       {
        "en": "It wasn't I who said that.",
        "x": "Ní mise a dúirt é sin.",
-       "why": "Ní mise means Not I."
+       "why": "Not I: ní mise."
       },
       {
        "en": "Was it the guards who found her?",
@@ -569,7 +581,7 @@
        "alts": [
         "Ní mé a scríobh an litir."
        ],
-       "why": "Ní mise means Not I."
+       "why": "Not I: ní mise."
       },
       {
        "en": "Was it Eoin who rang?",
@@ -1004,7 +1016,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is i gCorcaigh ___ rugadh m'athair.",
@@ -1068,6 +1080,18 @@
        ],
        "en": "She said that it was here that the treasure was.",
        "why": "That it is, before a place: gur."
+      },
+      {
+       "q": "Ní cuimhin liom ar tháinig an ___. (lecturer)",
+       "x": "léachtóir",
+       "en": "I don't remember if the lecturer came.",
+       "why": "Lecturer: léachtóir."
+      },
+      {
+       "q": "D'fhiafraigh sí díom cá raibh an ___. (campus)",
+       "x": "campas",
+       "en": "She asked me where the campus was.",
+       "why": "Campus: campas."
       }
      ]
     },
@@ -1576,7 +1600,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is ___ a chaill sé a eochair.",
@@ -1643,6 +1667,21 @@
        "x": "ansin",
        "en": "It was then that she found the letter.",
        "why": "It was then: is ansin a."
+      },
+      {
+       "q": "Bhí ___ agam, agus bhí sí go maith don stór focal. (app)",
+       "x": "aip",
+       "en": "I had an app, and it was good for vocabulary.",
+       "why": "App: aip."
+      },
+      {
+       "q": "Is duine ___, spreagtha í. (courageous)",
+       "x": "misniúil",
+       "en": "She is a courageous, motivated person.",
+       "why": "Courageous: misniúil.",
+       "alts": [
+        "cróga"
+       ]
       }
      ]
     },
@@ -1655,8 +1694,7 @@
        "x": "Baineann an scéal le beirt deartháireacha, agus tá sé suite i nGaillimh.",
        "alts": [
         "Is scéal é faoi bheirt deartháireacha, agus tá sé suite i nGaillimh.",
-        "Tá an scéal faoi bheirt deartháireacha, agus tá sé suite i nGaillimh.",
-        "Baineann an scéal le beirt dheartháireacha, agus tá sé suite i nGaillimh."
+        "Tá an scéal faoi bheirt deartháireacha, agus tá sé suite i nGaillimh."
        ],
        "why": "About: baineann le. Set in: suite i."
       },

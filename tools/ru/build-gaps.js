@@ -100,9 +100,10 @@ function verbItem(f, kind) {
   if (kind === 'vid') {
     if (!partner) { bad(f._at, f.v + ' has no aspect partner'); return null; }
     const pt = f.t === 'pres' ? 'fut' : f.t;          // a perfective has no present: its nearest form is the future
-    add(partner, pt, f.p, g);
+    // np: the same person's other aspect would also fit the frame, so offer another person's instead
+    add(partner, pt, f.np ? ({ ya: 'on', ty: 'my', on: 'ya', ona: 'ya', ono: 'ya', my: 'oni', vy: 'on', oni: 'my' })[f.p] : f.p, g);
     if (f.t === 'past') { otherG(g).forEach(gg => { add(v, 'past', f.p, gg); add(partner, 'past', f.p, gg); }); }
-    else { add(v, f.t, alt(f.p)); add(partner, pt, alt(f.p)); }
+    else { add(v, f.t, alt(f.p)); add(partner, pt, alt(f.p)); if (f.np) add(partner, pt, f.p === 'vy' ? 'ty' : 'vy'); }
   } else if (kind === 'dvizhenie') {
     add(VB[MOTION_FAMILY[f.v]], f.t, f.p); add(VB[FOOT_RIDE[f.v]], f.t, f.p);
     add(v, f.t === 'past' ? 'pres' : 'past', f.p);
@@ -120,10 +121,10 @@ function verbItem(f, kind) {
   const r = rng(hash(f.q + f.v));
   const pickW = kind === 'vid' ? wrong.slice(0, 3) : shuffle(wrong.slice(), r).slice(0, 3);
   const o = shuffle([a].concat(pickW), r);
-  const gloss = (v.en || '').split(',')[0].replace(/\s*\(.*$/, '');
+  const gloss = f.cue || (v.en || '').split(',')[0].replace(/\s*\(.*$/, '');
   const c = kind === 'vid' ? gloss + ' · ' + PLABEL[f.p] + ' · ' + TNAME[f.t]
           : kind === 'dvizhenie' ? PLABEL[f.p]
-          : gloss + ' · ' + PLABEL[f.p];
+          : gloss + ' · ' + PLABEL[f.p] + ' · ' + TNAME[f.t];
   return { k: kind, q, c, a, o, e: f.e, w: f.w ? RU.fromApostrophe(f.w) : defaultWhy(kind, f, v), b: f.b, t: f.t, v: v.inf, p: f.p };
 }
 function defaultWhy(kind, f, v) {
@@ -166,6 +167,7 @@ function chisla() {
   const out = [], NUMS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 20, 21, 22, 24, 25, 30, 31, 33, 40, 41, 45, 50, 52, 100, 101, 103];
   const sets = C.nouns.map(x => [x, C.frames]).concat((C.time || []).map(x => [x, C.time_frames.concat(x.f[0] === 'год' && C.age ? [C.age] : [])]));
   sets.forEach(([x, FR], k) => {
+    if (x.kin) FR = FR.slice(0, 1);      // kin are had, not 'that is 25 brothers' or 'in all 31 sisters'
     const forms = x.f.map(RU.fromApostrophe);
     if (forms.some(f => RU.unstressed(f).length)) { bad('chisla ' + x.f[0], 'no stress'); return; }
     if (new Set(forms.map(RU.strip)).size !== 3) { bad('chisla ' + x.f[0], 'the three forms must differ'); return; }
@@ -288,7 +290,8 @@ function prilag() {
       const numgen = pl ? 'plural' : GEND[g] + ' singular';
       const accx = f.c === 'acc' && (g === 'm' || pl) ? (meta.an ? ', and as it is alive it takes the genitive form' : ', and as it is not alive it keeps the nominative form') : '';
       const w = 'Agrees with the noun: ' + numgen + ', ' + CNAME[f.c] + accx + '.';
-      if (PDROP.has(q)) return;
+      if (PDROP.has(q) || PDROP.has(q + '|' + RU.strip(a))) return;      // a drop entry is a sentence, or a sentence with its answer (q|answer)
+      if (!isPoss && lem.a === 'любимый') return;     // a favourite thing is only said with мой, and the frames do not give that
       out.push({ f: f, k: 'prilag', q, c: isPoss ? lem.cue : lem.en, a, o, e: e.charAt(0).toUpperCase() + e.slice(1), w, b: BAND[bi], t: isPoss ? 'poss' : 'adj', v: parOf(lem.a).m[0], p: pl ? 'pl' : 'sg', _at: 'prilag ' + nn.n + ' ' + f.id });
     };
     picks.forEach(f => {

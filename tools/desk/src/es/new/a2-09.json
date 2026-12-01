@@ -1,0 +1,634 @@
+{
+ "canDo": [
+  "make an appointment with a doctor, say what is wrong and follow the advice"
+ ],
+ "lessons": [
+  {
+   "after": "fn-preguntar-estado-animo-a2",
+   "lesson": {
+    "id": "nw-medico-a2",
+    "title": "At the doctor's",
+    "te": "Ir al médico",
+    "canDo": "make an appointment, say what is wrong and since when, and understand the advice",
+    "intro": "How to make an appointment, tell a doctor what's wrong and since when, and follow what the doctor says.",
+    "words": [
+     {
+      "x": "la cita médica",
+      "en": "the doctor's appointment"
+     },
+     {
+      "x": "pedir una cita",
+      "en": "to make an appointment"
+     },
+     {
+      "x": "el médico general",
+      "en": "the GP"
+     },
+     {
+      "x": "urgencias",
+      "en": "A&E, the emergency department"
+     },
+     {
+      "x": "el síntoma",
+      "en": "the symptom"
+     },
+     {
+      "x": "el mareo",
+      "en": "the dizziness"
+     },
+     {
+      "x": "las náuseas",
+      "en": "the nausea"
+     },
+     {
+      "x": "vomitar",
+      "en": "to vomit"
+     },
+     {
+      "x": "hinchado",
+      "en": "swollen"
+     },
+     {
+      "x": "la herida",
+      "en": "the wound, the cut"
+     },
+     {
+      "x": "el golpe",
+      "en": "the knock, the blow"
+     },
+     {
+      "x": "caerse",
+      "en": "to fall"
+     },
+     {
+      "x": "torcerse el tobillo",
+      "en": "to twist your ankle"
+     },
+     {
+      "x": "resfriado",
+      "en": "with a cold"
+     },
+     {
+      "x": "embarazada",
+      "en": "pregnant"
+     },
+     {
+      "x": "alérgico a",
+      "en": "allergic to"
+     },
+     {
+      "x": "la presión",
+      "en": "the blood pressure"
+     },
+     {
+      "x": "el examen de sangre",
+      "en": "the blood test"
+     },
+     {
+      "x": "la radiografía",
+      "en": "the X-ray"
+     },
+     {
+      "x": "la fórmula",
+      "en": "the prescription"
+     },
+     {
+      "x": "la incapacidad",
+      "en": "the sick note (Colombia)"
+     },
+     {
+      "x": "el seguro",
+      "en": "the insurance"
+     },
+     {
+      "x": "respirar",
+      "en": "to breathe"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Making an appointment"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Quisiera pedir una cita con el médico general</i>: I'd like to make an appointment with the GP",
+       "<i>¿Es urgente?</i>: Is it urgent?",
+       "<i>¿Tiene algo para hoy?</i>: Do you have anything for today?",
+       "<i>Tengo seguro de viaje</i>: I have travel insurance",
+       "<i>¿Dónde queda urgencias?</i>: Where is the emergency department?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What the doctor asks"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Qué tiene?, ¿Qué le pasa?</i>: What's the matter?",
+       "<i>¿Desde cuándo?</i>: Since when?",
+       "<i>¿Le duele aquí?</i>: Does it hurt here?",
+       "<i>¿Ha tenido fiebre?</i>: Have you had a fever?",
+       "<i>¿Está tomando algún medicamento?</i>: Are you taking any medicine?",
+       "<i>¿Es alérgico a algo?, ¿Es alérgica a algo?</i>: Are you allergic to anything?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Saying what's wrong"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Me duele mucho la espalda</i>: My back hurts a lot",
+       "<i>Tengo mareo y náuseas</i>: I feel dizzy and sick",
+       "<i>Llevo tres días con fiebre</i>: I've had a fever for three days (<b>llevar</b> + time + <b>con</b> + noun)",
+       "<i>Me caí y me torcí el tobillo</i>: I fell and twisted my ankle",
+       "<i>Tengo la rodilla hinchada</i>: My knee is swollen",
+       "<i>Soy alérgica a la penicilina</i>: I'm allergic to penicillin",
+       "<i>Estoy embarazada de cuatro meses</i>: I'm four months pregnant"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What the doctor says"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Abra la boca</i>: Open your mouth",
+       "<i>Respire hondo</i>: Breathe deeply",
+       "<i>Le voy a tomar la presión</i>: I'm going to take your blood pressure",
+       "<i>Hay que hacerle un examen de sangre</i>: You need a blood test",
+       "<i>Tómese una pastilla cada doce horas</i>: Take one tablet every twelve hours",
+       "<i>Tiene que descansar</i>: You have to rest",
+       "<i>Le doy tres días de incapacidad</i>: I'm giving you a sick note for three days",
+       "<i>¡Que se mejore!</i>: Get well soon! (formal)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "A visit"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Doctora: Buenos días. Cuénteme, ¿qué tiene?",
+        "en": "Doctor: Good morning. Tell me, what's the matter?"
+       },
+       {
+        "x": "Sam: Me duele mucho el estómago y tengo náuseas.",
+        "en": "Sam: My stomach hurts a lot and I feel sick."
+       },
+       {
+        "x": "Doctora: ¿Desde cuándo?",
+        "en": "Doctor: Since when?"
+       },
+       {
+        "x": "Sam: Desde el domingo. El sábado comí pescado en la playa.",
+        "en": "Sam: Since Sunday. On Saturday I ate fish on the beach."
+       },
+       {
+        "x": "Doctora: ¿Ha tenido fiebre?",
+        "en": "Doctor: Have you had a fever?"
+       },
+       {
+        "x": "Sam: Sí, anoche tenía treinta y ocho y medio.",
+        "en": "Sam: Yes, last night it was 38.5."
+       },
+       {
+        "x": "Doctora: ¿Es alérgico a algún medicamento?",
+        "en": "Doctor: Are you allergic to any medicine?"
+       },
+       {
+        "x": "Sam: Sí, a la penicilina.",
+        "en": "Sam: Yes, to penicillin."
+       },
+       {
+        "x": "Doctora: Bueno. Tómese una pastilla cada doce horas y tome mucha agua.",
+        "en": "Doctor: All right. Take one tablet every twelve hours and drink plenty of water."
+       },
+       {
+        "x": "Sam: ¿Por cuántos días?",
+        "en": "Sam: For how many days?"
+       },
+       {
+        "x": "Doctora: Por cinco días. Y descanse. ¡Que se mejore!",
+        "en": "Doctor: For five days. And rest. Get well soon!"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Estoy embarazado</i> is wrong for I'm embarrassed: <i>embarazada</i> is pregnant. Embarrassed is <i>Me da pena</i> (Colombia).",
+       "<i>Constipado</i> isn't constipated. In Spain it means having a cold. Constipated is <i>estreñido</i>.",
+       "<i>Me rompí mi brazo</i> sounds English: <i>Me rompí el brazo</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Quisiera pedir una cita para hoy.",
+        "en": "I'd like to make an appointment for today."
+       },
+       {
+        "x": "Llevo una semana con tos.",
+        "en": "I've had a cough for a week."
+       },
+       {
+        "x": "Me caí en la calle y me torcí el tobillo.",
+        "en": "I fell in the street and twisted my ankle."
+       },
+       {
+        "x": "Tengo la mano hinchada y no puedo moverla.",
+        "en": "My hand is swollen and I can't move it."
+       },
+       {
+        "x": "El médico dice que tengo que descansar.",
+        "en": "The doctor says I have to rest."
+       },
+       {
+        "x": "¿Tengo que volver la próxima semana?",
+        "en": "Do I have to come back next week?"
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "I'd like an appointment: Quisiera pedir una cita.",
+     "I've had a fever for three days: Llevo tres días con fiebre.",
+     "My knee is swollen: Tengo la rodilla hinchada.",
+     "I twisted my ankle: Me torcí el tobillo."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "How long has Ana been ill?",
+        "options": [
+         "Three weeks",
+         "Since three",
+         "Three days"
+        ],
+        "answer": 2,
+        "x": "Llevo tres días con fiebre.",
+        "why": "Llevo tres días con = I have had … for three days."
+       },
+       {
+        "q": "What does the doctor want to know?",
+        "options": [
+         "What is wrong",
+         "Who is next",
+         "What time it is"
+        ],
+        "answer": 0,
+        "x": "Cuénteme, ¿qué tiene?",
+        "why": "¿Qué tiene? = What's the matter?"
+       },
+       {
+        "q": "What did Diego do?",
+        "options": [
+         "He broke his arm",
+         "He twisted his ankle",
+         "He cut his hand"
+        ],
+        "answer": 1,
+        "x": "Me caí y me torcí el tobillo.",
+        "why": "Torcerse el tobillo = to twist your ankle."
+       },
+       {
+        "q": "What do you have to do?",
+        "options": [
+         "Breathe deeply",
+         "Take a tablet",
+         "Open your mouth"
+        ],
+        "answer": 2,
+        "x": "Abra la boca, por favor.",
+        "why": "La boca = the mouth."
+       },
+       {
+        "q": "Why is Laura not at work?",
+        "options": [
+         "She has a sick note",
+         "She has a meeting",
+         "She is on holiday"
+        ],
+        "answer": 0,
+        "x": "El médico me dio dos días de incapacidad.",
+        "why": "La incapacidad = the sick note."
+       },
+       {
+        "q": "How often does Sam take the tablets?",
+        "options": [
+         "Once a day",
+         "Twice a day",
+         "Twelve times a day"
+        ],
+        "answer": 1,
+        "x": "Tómese una pastilla cada doce horas.",
+        "why": "Cada doce horas = every twelve hours."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "la cita",
+        "en": "the appointment"
+       },
+       {
+        "x": "el mareo",
+        "en": "the dizziness"
+       },
+       {
+        "x": "hinchado",
+        "en": "swollen"
+       },
+       {
+        "x": "la presión",
+        "en": "the blood pressure"
+       },
+       {
+        "x": "el tobillo",
+        "en": "the ankle"
+       },
+       {
+        "x": "la radiografía",
+        "en": "the X-ray"
+       },
+       {
+        "x": "respirar",
+        "en": "to breathe"
+       },
+       {
+        "x": "embarazada",
+        "en": "pregnant"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "I'd like to make an appointment for today.",
+        "x": "Quisiera pedir una cita para hoy.",
+        "alts": [
+         "Quisiera pedir cita para hoy.",
+         "Quisiera una cita para hoy.",
+         "Quisiera sacar una cita para hoy.",
+         "Me gustaría pedir una cita para hoy.",
+         "Me gustaría pedir cita para hoy.",
+         "Me gustaría una cita para hoy.",
+         "Me gustaría sacar una cita para hoy.",
+         "Quería pedir una cita para hoy.",
+         "Quería pedir cita para hoy.",
+         "Quería una cita para hoy.",
+         "Quería sacar una cita para hoy.",
+         "Quiero pedir una cita para hoy.",
+         "Quiero pedir cita para hoy.",
+         "Quiero una cita para hoy.",
+         "Quiero sacar una cita para hoy.",
+         "Necesito pedir una cita para hoy.",
+         "Necesito pedir cita para hoy.",
+         "Necesito una cita para hoy.",
+         "Necesito sacar una cita para hoy."
+        ]
+       },
+       {
+        "en": "I've had a fever for three days.",
+        "x": "Llevo tres días con fiebre.",
+        "alts": [
+         "Hace tres días que tengo fiebre.",
+         "Tengo fiebre hace tres días.",
+         "Tengo fiebre desde hace tres días.",
+         "Llevo tres días con la fiebre.",
+         "He tenido fiebre por tres días.",
+         "He tenido fiebre durante tres días."
+        ]
+       },
+       {
+        "en": "I fell and twisted my ankle.",
+        "x": "Me caí y me torcí el tobillo.",
+        "alts": [
+         "Me caí y me doblé el tobillo.",
+         "Me caí y me torcí el pie."
+        ]
+       },
+       {
+        "en": "I'm allergic to penicillin. (a woman)",
+        "x": "Soy alérgica a la penicilina.",
+        "alts": [
+         "Yo soy alérgica a la penicilina.",
+         "Tengo alergia a la penicilina."
+        ]
+       },
+       {
+        "en": "My knee is swollen.",
+        "x": "Tengo la rodilla hinchada.",
+        "alts": [
+         "Tengo la rodilla inflamada.",
+         "Mi rodilla está hinchada.",
+         "Mi rodilla está inflamada.",
+         "La rodilla está hinchada.",
+         "La rodilla está inflamada.",
+         "Se me hinchó la rodilla."
+        ]
+       },
+       {
+        "en": "Do I have to come back next week?",
+        "x": "¿Tengo que volver la próxima semana?",
+        "alts": [
+         "¿Tengo que volver la semana próxima?",
+         "¿Tengo que volver la semana que viene?",
+         "¿Tengo que volver la otra semana?",
+         "¿Tengo que volver la semana entrante?",
+         "¿Debo volver la próxima semana?",
+         "¿Debo volver la semana próxima?",
+         "¿Debo volver la semana que viene?",
+         "¿Debo volver la otra semana?",
+         "¿Debo volver la semana entrante?",
+         "¿Tengo que regresar la próxima semana?"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "The doctor says I have to rest.",
+        "x": "El médico dice que tengo que descansar.",
+        "chips": [
+         "el",
+         "médico",
+         "dice",
+         "que",
+         "tengo",
+         "que",
+         "descansar"
+        ]
+       },
+       {
+        "en": "Are you allergic to any medicine?",
+        "x": "¿Es alérgico a algún medicamento?",
+        "chips": [
+         "es",
+         "alérgico",
+         "a",
+         "algún",
+         "medicamento"
+        ]
+       },
+       {
+        "en": "I've had a cough for a week.",
+        "x": "Llevo una semana con tos.",
+        "chips": [
+         "llevo",
+         "una",
+         "semana",
+         "con",
+         "tos"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You're at the doctor's. Say what hurts, since when, one more thing that's wrong, and ask one question.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "me duele",
+           "me duelen",
+           "tengo"
+          ],
+          "label": "what hurts: me duele, tengo"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "desde",
+           "llevo",
+           "hace"
+          ],
+          "label": "since when: desde, llevo"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "¿"
+          ],
+          "label": "a question"
+         }
+        ],
+        "model": "Doctora, me duele mucho la garganta desde el martes. También llevo dos días con fiebre y tengo mareo. ¿Necesito un examen de sangre?"
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "The doctor says \"¿Qué tiene?\" What do you answer?",
+        "options": [
+         "Tengo dos hermanos.",
+         "Estoy muy bien, gracias.",
+         "Me duele la espalda."
+        ],
+        "answer": 2
+       },
+       {
+        "q": "\"I broke my arm\": which one?",
+        "options": [
+         "Me rompí el brazo.",
+         "Rompí mi brazo.",
+         "Me rompí mi brazo."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "\"I've had a cough for a week\": which one?",
+        "options": [
+         "Tuve una semana de tos.",
+         "Llevo una semana con tos.",
+         "Voy una semana con tos."
+        ],
+        "answer": 1
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "What does the doctor tell him to do?",
+     "options": [
+      "Open his mouth",
+      "Drink water",
+      "Breathe deeply"
+     ],
+     "answer": 2,
+     "x": "Respire hondo, por favor."
+    },
+    {
+     "kind": "choose",
+     "q": "You need to see a doctor today. What do you say on the phone?",
+     "options": [
+      "Quisiera pedir una cita.",
+      "Quisiera pedir la cuenta.",
+      "Quisiera hacer un reclamo."
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "type",
+     "en": "I feel dizzy and I have a fever.",
+     "x": "Tengo mareo y tengo fiebre.",
+     "alts": [
+      "Estoy mareado y tengo fiebre.",
+      "Estoy mareada y tengo fiebre.",
+      "Me siento mareado y tengo fiebre.",
+      "Me siento mareada y tengo fiebre.",
+      "Tengo mareo y fiebre.",
+      "Tengo fiebre y mareo.",
+      "Tengo fiebre y mareos.",
+      "Tengo mareos y fiebre.",
+      "Tengo fiebre y estoy mareado.",
+      "Tengo fiebre y estoy mareada.",
+      "Tengo fiebre y tengo mareo."
+     ]
+    }
+   ]
+  }
+ ]
+}

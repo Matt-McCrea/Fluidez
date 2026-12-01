@@ -205,6 +205,20 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
   require(path.join(ROOT, 'gaeilge/data/phrases.js')).filter(p => /caife/i.test(p.ga)).forEach(p => eq((p.alt || []).some(a => /aifé/.test(a)), true, p.ga + ' accepts caifé'));
 }
 
+// ---- panel r1 (docs/panel/r1/ling-ga.md): mistakes that must not come back ---
+{
+  const bank = k => require(path.join(ROOT, 'gaeilge/data/gaps-' + k + '.js'));
+  const PH = require(path.join(ROOT, 'gaeilge/data/phrases.js')), takes = (ga, t) => { const p = PH.find(x => x.ga === ga); return p ? GA.check(t, [p.ga].concat(p.alt || [])) : 'no phrase'; };
+  [['Tá mé fliuch go craiceann.', 'Táim fliuch go craiceann'], ['Cé mhéad?', 'Cá mhéad?'], ['Cé mhéad deartháir atá agat?', 'Cá mhéad deartháir atá agat'], ['Feicfidh mé go luath thú.', 'Feicfidh mé tú go luath'], ['Cár rugadh thú?', 'Cár rugadh tú'], ['Níl a fhios agam.', 'Níl fhios agam'], ['Tá sé uafásach.', 'Tá sé go huafásach'], ['Tá mé ag tnúth leis.', 'Táim ag súil leis']].forEach(r => eq(takes(r[0], r[1]), 'good', r[0] + ' takes ' + r[1]));
+  eq(PH.some(p => (p.alt || []).indexOf('Nuair a bhínn óg.') !== -1), false, 'nuair a bhínn óg is not standard');
+  eq(bank('ceart').some(x => /aithne mhaith/.test(x.q)), false, 'aithne mhaith ar áit is good Irish');
+  eq(bank('ceart').some(x => /go ceann/.test(x.a) && /seachtaine/.test(x.a) && /___ eile/.test(x.q)), false, 'go ceann seachtain eile');
+  const D = path.join(ROOT, 'tools/desk/src/ga'), all = fs.readdirSync(D).filter(f => /^ch\d\d\.json$/.test(f)).map(f => fs.readFileSync(path.join(D, f), 'utf8')).join('\n');
+  const why = all.match(/"why": "[^"]*/g).map(s => s.slice(8));
+  why.forEach(w => eq(/^In the present, use i láthair|means (a position|two syllables|emphatic|identity|real|people|finished|still going on|every (year|night|winter)|more than one person|three to six|seven to ten|counting people)\.|The phrase is .* goes with/.test(w), false, 'a mangled reason: ' + w));
+  eq(/[Bb]eirt (dh|th|sh)[^ "]+ (ag|agus|i|a) /.test(all.replace(/"bad": "[^"]*"/g, '')), false, 'beirt puts no séimhiú on d, t, s');
+}
+
 // ---- the service worker version follows the content -------------------------
 const BC = require(path.join(__dirname, 'ga', 'bump-cache.js'));
 eq(BC.current(), BC.version(), 'gaeilge/sw.js CACHE_VERSION is stale: run node tools/ga/bump-cache.js');

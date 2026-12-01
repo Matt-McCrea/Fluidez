@@ -65,7 +65,7 @@ window.NLConvo = (function () {
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
-  function show(w) { var h = host(); clear(h); h.appendChild(w); }
+  function show(w) { var h = host(); clear(h); h.appendChild(w); try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   var lastItem = null, origin = null, setView = function () {};
 
   // ---- the data and progress ---------------------------------------------------------------------
@@ -108,7 +108,7 @@ window.NLConvo = (function () {
    * English. Null when there are fewer than three. */
   function wrongLines(c, line, rng) {
     var own = c.lines.slice(), rest = [];
-    all().forEach(function (o) { if (o.id !== c.id) rest = rest.concat(o.lines); });
+    all().forEach(function (o) { if (o.id !== c.id && (o.b || 'A1') <= (c.b || 'A1')) rest = rest.concat(o.lines); });
     var pools = [[own, 2], [rest, 3], [own, 3]];     // two from this conversation, the rest from others, then fill
     var out = [];
     function clash(l) {
@@ -206,7 +206,9 @@ window.NLConvo = (function () {
     var mine = l.who === c.you;
     var b = el('div', 'cv-bubble ' + (mine ? 'cv-me' : 'cv-them'));
     b.appendChild(el('div', 'cv-who', role(c, l.who)));
-    b.appendChild(el('div', 'cv-nl', textOf(l)));
+    var tx = el('div', 'cv-nl', textOf(l));
+    tx.setAttribute('lang', 'nl');
+    b.appendChild(tx);
     b.appendChild(el('div', 'cv-en', l.en));
     if (i != null && hasClip(c, i)) {
       var sp = el('button', 'spk cv-spk', '🔊');

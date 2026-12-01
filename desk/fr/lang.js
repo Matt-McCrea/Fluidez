@@ -1,11 +1,18 @@
 /* DESK French adapter */
 Desk.lang = Desk.lite({ conj: { tenses: function (v) {
     var f = v.f || {}, P = [['je', 'je'], ['tu', 'tu'], ['il / elle / on', 'il'], ['nous', 'nous'], ['vous', 'vous'], ['ils / elles', 'ils']];
-    function rows(t, pre) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { return [(pre ? { je: 'que je', tu: 'que tu', il: 'qu’il / elle / on', nous: 'que nous', vous: 'que vous', ils: 'qu’ils / elles' }[p[1]] : p[0]), String(o[p[1]])]; }) : []; }
-    var be = v.aux === 'e' || v.aux === 'ae', AUX = be ? ['suis', 'es', 'est', 'sommes', 'êtes', 'sont'] : ['ai', 'as', 'a', 'avons', 'avez', 'ont'];
-    var pc = f.pp ? P.map(function (p, i) { return [p[0], AUX[i] + ' ' + f.pp + (be ? '(e)' + (i > 2 ? 's' : '') : '')]; }) : [];
-    return [{ id: 'pres', name: 'Present', te: 'présent', rows: rows('pres') }, { id: 'pc', name: 'Perfect (did, have done)', te: 'passé composé', rows: pc }, { id: 'imp', name: 'Imperfect', te: 'imparfait', rows: rows('imp') }, { id: 'fut', name: 'Future', te: 'futur simple', rows: rows('fut') }, { id: 'cond', name: 'Conditional', te: 'conditionnel', rows: rows('cond') }, { id: 'subj', name: 'Present subjunctive', te: 'subjonctif présent', rows: rows('subj', true) }, { id: 'imper', name: 'Command', te: 'impératif', rows: f.imper ? [['tu', f.imper.tu], ['nous', f.imper.nous], ['vous', f.imper.vous]] : [] },
-      { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: [['infinitive', f.inf || v.v], ['present participle (-ing)', f.ppr], ['past participle', f.pp]] }];
+    var rf = !!v.pron, RP = { je: 'me', tu: 'te', il: 'se', nous: 'nous', vous: 'vous', ils: 'se' };
+    var VW = /^[aeiouyéèêâîôûœh]/i;
+    /* reflexive pronoun before the verb, elided before a vowel (m’habille); je becomes j’ before a vowel (j’ai, j’irai) */
+    function refl(k, w) { if (!rf) return w; var r = RP[k]; return (r === 'nous' || r === 'vous') ? r + ' ' + w : (VW.test(w) ? r.charAt(0) + '’' + w : r + ' ' + w); }
+    function lab(label, w) { return /(^|que )je$/.test(label) && VW.test(w) ? label.replace(/je$/, 'j’') : label; }
+    function rows(t, pre) { var o = f[t]; return o ? P.filter(function (p) { return o[p[1]]; }).map(function (p) { var w = refl(p[1], String(o[p[1]])), l = pre ? { je: 'que je', tu: 'que tu', il: 'qu’il / elle / on', nous: 'que nous', vous: 'que vous', ils: 'qu’ils / elles' }[p[1]] : p[0]; return [lab(l, w), w]; }) : []; }
+    var be = v.aux === 'e' || v.aux === 'ae' || rf, AUX = be ? ['suis', 'es', 'est', 'sommes', 'êtes', 'sont'] : ['ai', 'as', 'a', 'avons', 'avez', 'ont'];
+    var pc = f.pp ? P.map(function (p, i) { var w = refl(p[1], AUX[i]) + ' ' + f.pp + (be ? '(e)' + (i === 4 ? '(s)' : i > 2 ? 's' : '') : ''); return [lab(p[0], w), w]; }) : [];
+    var ppr = f.ppr ? (rf ? refl('il', f.ppr).replace(/^s’/, 's’').replace(/^se /, 'se ') : f.ppr) : f.ppr;
+    var imper = f.imper ? [['tu', f.imper.tu + (rf ? '-toi' : '')], ['nous', f.imper.nous + (rf ? '-nous' : '')], ['vous', f.imper.vous + (rf ? '-vous' : '')]] : [];
+    return [{ id: 'pres', name: 'Present', te: 'présent', rows: rows('pres') }, { id: 'pc', name: 'Perfect (did, have done)', te: 'passé composé', rows: pc }, { id: 'imp', name: 'Imperfect', te: 'imparfait', rows: rows('imp') }, { id: 'fut', name: 'Future', te: 'futur simple', rows: rows('fut') }, { id: 'cond', name: 'Conditional', te: 'conditionnel', rows: rows('cond') }, { id: 'subj', name: 'Present subjunctive', te: 'subjonctif présent', rows: rows('subj', true) }, { id: 'imper', name: 'Command', te: 'impératif', rows: imper },
+      { id: 'nonfinite', name: 'Other forms', te: 'formes non personnelles', rows: [['infinitive', f.inf || v.v], ['present participle (-ing)', ppr], ['past participle', f.pp]] }];
   } }, code: 'fr', name: 'French', bcp: 'fr-FR', app: 'francais', appName: 'Couramment', glob: 'FR', text: window.FR,
   accents: ['à', 'â', 'ç', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'œ', '«', '»'],
   wordRe: /[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*/gu,

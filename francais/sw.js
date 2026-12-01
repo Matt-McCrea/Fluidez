@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v9dca9323';
+var CACHE_VERSION = 'v5b09b874';
 var CACHE_NAME = 'couramment-' + CACHE_VERSION;
 
 var ASSETS = [
@@ -18,6 +18,7 @@ var ASSETS = [
   './index.html',
   './manifest.json',
   './css/couramment.css',
+  '../shared/play.css',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -48,6 +49,8 @@ var ASSETS = [
   './data/gaps-comp.js',
 
   './js/fr-items.js',
+  '../shared/round.js',
+  '../shared/shelf.js',
   './js/gameround.js',
   './js/fr-check.js',
   './js/convo-audio.js',

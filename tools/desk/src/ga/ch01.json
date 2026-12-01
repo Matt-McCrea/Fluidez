@@ -233,14 +233,15 @@
        "why": "Is mise is I am. di is to her, duit is to you."
       },
       {
-       "q": "You want to know the name of the person in front of you.",
+       "x": "Cad is ainm dó?",
+       "q": "Whose name is asked for?",
        "options": [
-        "Cad is ainm di?",
-        "Cad is ainm dó?",
-        "Cad is ainm duit?"
+        "a man's",
+        "a woman's",
+        "yours"
        ],
-       "answer": 2,
-       "why": "duit is to you; di is to her and dó is to him."
+       "answer": 0,
+       "why": "dó = to him."
       },
       {
        "q": "You tell a friend the name of a woman across the room.",
@@ -263,24 +264,26 @@
        "why": "dó is to him."
       },
       {
-       "q": "Someone hands you a cup of tea.",
+       "x": "Go raibh maith agat, a Nóra.",
+       "q": "What does Nóra hear?",
        "options": [
-        "Go raibh maith agat",
-        "Le do thoil",
-        "Agus tusa?"
+        "Welcome",
+        "Goodbye",
+        "Thank you"
        ],
-       "answer": 0,
-       "why": "Go raibh maith agat is thank you; le do thoil is please."
+       "answer": 2,
+       "why": "Go raibh maith agat = thank you."
       },
       {
-       "q": "Someone new comes in at your door.",
+       "x": "Fáilte, a Nina!",
+       "q": "Is Nina coming or going?",
        "options": [
-        "Slán",
-        "Fáilte",
-        "Le do thoil"
+        "Coming",
+        "Going",
+        "Not said"
        ],
-       "answer": 1,
-       "why": "Fáilte is welcome; slán is goodbye."
+       "answer": 0,
+       "why": "Fáilte = welcome."
       }
      ]
     },
@@ -457,6 +460,47 @@
         "Slán agat, a Róisín."
        ],
        "why": "Put a before the name of the person you speak to."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say hello to one person, give your name, and ask for theirs.",
+       "checks": [
+        {
+         "label": "Hello, to one person",
+         "type": "contains",
+         "any": [
+          "Dia duit",
+          "Dia dhuit"
+         ]
+        },
+        {
+         "label": "Your name",
+         "type": "contains",
+         "any": [
+          "is mise",
+          "is ainm dom",
+          "is ainm dhom"
+         ]
+        },
+        {
+         "label": "Ask for a name",
+         "type": "contains",
+         "any": [
+          "cad is ainm duit",
+          "cad is ainm dhuit",
+          "céard is ainm duit",
+          "cén t-ainm atá ort",
+          "agus tusa",
+          "céard is ainm dhuit"
+         ]
+        }
+       ],
+       "model": "Dia duit. Is mise Anna. Cad is ainm duit?"
       }
      ]
     }
@@ -725,7 +769,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "How does it sound?",
+     "title": "How does it sound, and what does it mean?",
      "help": "Read the word aloud first, then choose.",
      "items": [
       {
@@ -762,15 +806,15 @@
        "why": "ea without a fada is the short a."
       },
       {
-       "q": "Which is nearest to féar?",
        "x": "féar",
+       "q": "What is it?",
        "options": [
-        "fayr",
-        "far",
-        "feer"
+        "a man",
+        "grass",
+        "cold"
        ],
-       "answer": 0,
-       "why": "é is the long sound in day."
+       "answer": 1,
+       "why": "féar, with a fada, is grass; fear is a man."
       },
       {
        "q": "Which is nearest to bia?",
@@ -784,15 +828,15 @@
        "why": "ia starts with ee."
       },
       {
-       "q": "Which is nearest to sean?",
-       "x": "sean",
+       "x": "fear ait",
+       "q": "What is the man like?",
        "options": [
-        "shan",
-        "shawn",
-        "seen"
+        "cold",
+        "old",
+        "strange"
        ],
-       "answer": 0,
-       "why": "s beside e is sh and ea is the short a."
+       "answer": 2,
+       "why": "ait = strange; áit, with a fada, is a place."
       },
       {
        "q": "Which is nearest to cé?",
@@ -806,15 +850,15 @@
        "why": "c is always k and é is ay."
       },
       {
-       "q": "Which is nearest to mise?",
-       "x": "mise",
+       "x": "bia fuar",
+       "q": "What is cold?",
        "options": [
-        "MISH-a",
-        "mize",
-        "meez"
+        "the food",
+        "the day",
+        "the place"
        ],
        "answer": 0,
-       "why": "s beside i or e is sh, and the last e is said."
+       "why": "bia = food."
       }
      ]
     },
@@ -954,6 +998,42 @@
        "en": "Who?",
        "x": "Cé?",
        "why": "Said kay."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three short phrases with words from this lesson: about food, a day, music or a man.",
+       "checks": [
+        {
+         "label": "A thing or a person",
+         "type": "contains",
+         "any": [
+          "bia",
+          "lá",
+          "ceol",
+          "fear",
+          "saol",
+          "áit"
+         ]
+        },
+        {
+         "label": "What it is like",
+         "type": "contains",
+         "any": [
+          "fuar",
+          "maith",
+          "ait",
+          "sean",
+          "fhuar",
+          "mhaith"
+         ]
+        }
+       ],
+       "model": "Bia maith. Lá fuar. Ceol maith."
       }
      ]
     }
@@ -1201,14 +1281,15 @@
        "why": "The question form of tá is an bhfuil."
       },
       {
-       "q": "I am tired.",
+       "x": "Tá Nóra gnóthach.",
+       "q": "How is Nóra?",
        "options": [
-        "Mé tá tuirseach.",
-        "Tá tuirseach mé.",
-        "Tá mé tuirseach."
+        "busy",
+        "tired",
+        "happy"
        ],
-       "answer": 2,
-       "why": "Verb, then person, then the rest."
+       "answer": 0,
+       "why": "gnóthach = busy."
       },
       {
        "q": "We are happy.",
@@ -1221,14 +1302,15 @@
        "why": "Táimid is we are; sibh is you and siad is they."
       },
       {
-       "q": "She is well.",
+       "x": "Tá sé go dona.",
+       "q": "How is he?",
        "options": [
-        "Tá sí maith.",
-        "Tá sé go maith.",
-        "Tá sí go maith."
+        "fine",
+        "not here",
+        "doing badly"
        ],
        "answer": 2,
-       "why": "maith takes go, and she is sí."
+       "why": "go dona = badly."
       },
       {
        "q": "They are not here.",
@@ -1241,14 +1323,15 @@
        "why": "siad is they."
       },
       {
-       "q": "He is tired, but he is happy.",
+       "x": "Tá mé gnóthach, ach tá mé sásta.",
+       "q": "Am I happy?",
        "options": [
-        "Tá sé tuirseach, agus tá sé sásta.",
-        "Tá sé tuirseach, ach tá sé sásta.",
-        "Tá sí tuirseach, ach tá sí sásta."
+        "No, and I am busy.",
+        "Yes, but I am busy.",
+        "Yes, I am not busy."
        ],
        "answer": 1,
-       "why": "ach is but and sé is he."
+       "why": "ach = but; sásta = happy."
       }
      ]
     },
@@ -1406,6 +1489,46 @@
        "en": "Is Seán here?",
        "x": "An bhfuil Seán anseo?",
        "why": "an bhfuil, then the person."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: how you are today, one thing you are not, and ask a friend how they are.",
+       "checks": [
+        {
+         "label": "How you are",
+         "type": "contains",
+         "any": [
+          "tá mé",
+          "táim"
+         ]
+        },
+        {
+         "label": "One thing you are not",
+         "type": "contains",
+         "any": [
+          "níl mé",
+          "nílim"
+         ]
+        },
+        {
+         "label": "Ask how they are",
+         "type": "contains",
+         "any": [
+          "conas atá tú",
+          "conas tá tú",
+          "cén chaoi a bhfuil tú",
+          "cad é mar atá tú",
+          "conas atá sibh",
+          "cén chaoi bhfuil tú"
+         ]
+        }
+       ],
+       "model": "Tá mé go maith, ach tá mé gnóthach. Níl mé tuirseach. Conas atá tú?"
       }
      ]
     }
@@ -1639,8 +1762,7 @@
       "Dia dhuit, a chara."
      ]
     }
-   ],
-   "recap": "On Nina's first day at the library an old blue book comes back with a card that says only hello, friend."
+   ]
   }
  ],
  "texts": [
@@ -1765,11 +1887,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-01-t2",
-   "title": "Nina agus Eoin",
+   "id": "a1-01-h1",
+   "title": "Two friends meet",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Nina and Eoin, meeting in a hall",
    "paras": [
     [
      {
@@ -1833,38 +1959,58 @@
    ],
    "questions": [
     {
-     "q": "How is Nina?",
+     "q": "How does Eoin say he is at the start?",
      "options": [
-      "Well",
       "Tired",
-      "Bored"
+      "Well",
+      "Busy"
      ],
      "answer": 1
     },
     {
-     "q": "What is wrong with Róisín?",
+     "q": "How is Nina?",
      "options": [
-      "She needs to rest",
-      "She needs to eat",
-      "She is too busy"
+      "Tired",
+      "Happy",
+      "Busy"
      ],
      "answer": 0
     },
     {
-     "q": "Is Eoin busy?",
+     "q": "What does Nina say about the room?",
      "options": [
-      "Yes, and he has nothing to eat",
-      "No, and he is enjoying something to eat",
-      "No, but he is tired and cold"
+      "It is quiet.",
+      "It is busy.",
+      "It is cold."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is more tired than Nina?",
+     "options": [
+      "Eoin",
+      "Róisín",
+      "Neither of them"
      ],
      "answer": 1
     },
     {
-     "q": "How does Nina ask Eoin whether he is busy? Copy the question.",
-     "accept": [
-      "An bhfuil tú gnóthach, a Eoin?",
-      "An bhfuil tú gnóthach?"
-     ]
+     "q": "Eoin is not busy. How does he feel?",
+     "options": [
+      "Happy",
+      "Tired",
+      "Cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who says thank you at the end?",
+     "options": [
+      "Nina",
+      "Róisín",
+      "Eoin"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2146,6 +2292,153 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Hello and who you are",
+   "brief": "Greet someone, give your name and say how you are. One short answer each time.",
+   "prompts": [
+    {
+     "x": "Dia duit!",
+     "en": "Hello!",
+     "hints": [
+      "Dia is Muire duit",
+      "Dia duit"
+     ],
+     "model": [
+      {
+       "x": "Dia is Muire duit.",
+       "en": "Hello. (in reply)"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Dia duit.",
+       "en": "Hello. (to one person, first)"
+      }
+     ]
+    },
+    {
+     "x": "Cad is ainm duit?",
+     "en": "What is your name?",
+     "hints": [
+      "Is mise ...",
+      "... is ainm dom"
+     ],
+     "model": [
+      {
+       "x": "Is mise Nina.",
+       "en": "I am Nina."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Nóra is ainm dom.",
+       "en": "My name is Nóra."
+      }
+     ]
+    },
+    {
+     "x": "Conas atá tú?",
+     "en": "How are you?",
+     "hints": [
+      "Tá mé go maith",
+      "Tá mé tuirseach"
+     ],
+     "model": [
+      {
+       "x": "Tá mé go maith, go raibh maith agat.",
+       "en": "I am well, thank you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá mé tuirseach.",
+       "en": "I am tired."
+      }
+     ]
+    },
+    {
+     "x": "Tá mé go maith. An bhfuil tú gnóthach?",
+     "en": "I am well. Are you busy?",
+     "hints": [
+      "Tá mé gnóthach",
+      "Níl mé gnóthach"
+     ],
+     "model": [
+      {
+       "x": "Tá mé gnóthach, ach tá mé sásta.",
+       "en": "I am busy, but I am happy."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl mé gnóthach.",
+       "en": "I am not busy."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil tú tuirseach?",
+     "en": "Are you tired?",
+     "hints": [
+      "Tá mé ...",
+      "Níl mé ..."
+     ],
+     "model": [
+      {
+       "x": "Tá mé tuirseach.",
+       "en": "I am tired."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl. Tá mé go maith.",
+       "en": "No. I am well."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour what her name is.",
+     "hints": [
+      "Cad is ainm ...",
+      "duit"
+     ],
+     "model": [
+      {
+       "x": "Cad is ainm duit?",
+       "en": "What is your name?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is mise Nina.",
+       "en": "I am Nina."
+      },
+      {
+       "x": "Cad is ainm duit?",
+       "en": "What is your name?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour how she is.",
+     "hints": [
+      "Conas atá ...",
+      "tú"
+     ],
+     "model": [
+      {
+       "x": "Conas atá tú?",
+       "en": "How are you?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-01-w1",
@@ -2237,7 +2530,10 @@
      "type": "contains",
      "any": [
       "cad is ainm duit",
-      "cén t-ainm atá ort"
+      "cén t-ainm atá ort",
+      "cad is ainm dhuit",
+      "céard is ainm duit",
+      "céard is ainm dhuit"
      ]
     },
     {
@@ -2247,7 +2543,8 @@
       "conas atá tú",
       "conas tá tú",
       "cén chaoi a bhfuil tú",
-      "cad é mar atá tú"
+      "cad é mar atá tú",
+      "cén chaoi bhfuil tú"
      ]
     },
     {

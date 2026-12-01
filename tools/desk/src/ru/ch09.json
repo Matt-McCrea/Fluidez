@@ -696,7 +696,7 @@
     {
      "t": "list",
      "items": [
-      "<b>Что вы де́лали?</b> (What were you doing? What did you do?) Answer with the imperfective.",
+      "<b>Что вы де́лали?</b> (What were you doing? What did you do?) Usually answer with the imperfective.",
       "<b>Вы прочита́ли?</b> (Have you read it? Did you finish it?) Answer with the perfective."
      ]
     },
@@ -763,7 +763,7 @@
     "Imperfective, going on or repeated: чита́л, писа́л, де́лал",
     "Perfective, finished: прочита́л, написа́л, сде́лал",
     "Imperfective with до́лго, ча́сто, весь день",
-    "Perfective with уже́, наконе́ц, вдруг"
+    "Perfective with уже́ and a result, наконе́ц, вдруг"
    ],
    "sets": [
     {
@@ -1630,10 +1630,10 @@
       "tr": "«Mnóga let nazát, da minyá, zdesʹ zhylá maladáya zhénshchina. Yiyó fse lyubíli.»"
      },
      {
-      "x": "«И вдруг её не́ было.»",
+      "x": "«И вдруг её уже́ не́ было.»",
       "en": "\"And suddenly she was not there.\"",
       "s": "Ни́на Па́вловна",
-      "tr": "«I vdruk yiyó né byla.»"
+      "tr": "«I vdruk yiyó uzhé né byla.»"
      },
      {
       "x": "«Кто она́ была́?»",
@@ -1650,10 +1650,10 @@
     ],
     [
      {
-      "x": "«Ключ был в ча́йнике. Для чего́ он?»",
-      "en": "\"The key was in the teapot. What is it for?\"",
+      "x": "«Ключ был в ча́йнике. От чего́ он?»",
+      "en": "\"The key was in the teapot. What is it the key to?\"",
       "s": "Э́мма",
-      "tr": "«Klyuch byl f cháyniki. Dlya chivó on?»"
+      "tr": "«Klyuch byl f cháyniki. At chivó on?»"
      },
      {
       "x": "«А что бы́ло в тепли́це?»",
@@ -1745,14 +1745,118 @@
      "answer": 3
     }
    ],
-   "recap": "Emma saw Ivan Sergeyevich in the greenhouse and heard him say a name, Lida. A woman lived in the house long ago and suddenly was not there."
+   "recap": "The locker holds a ski and apples, not the answer. At seven in the evening there is a light in the old greenhouse."
   }
  ],
  "texts": [
   {
-   "id": "a1-09-t1",
-   "title": "Моя́ пя́тница",
+   "id": "a1-09-t2",
+   "title": "Сад мно́го лет наза́д",
    "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "«Людми́ла, вы всегда́ жи́ли здесь?»",
+      "en": "\"Lyudmila, have you always lived here?\"",
+      "s": "Э́мма",
+      "tr": "«Lyudmíla, vy fsigdá zhýli zdesʹ?»"
+     },
+     {
+      "x": "«Да, я всегда́ жила́ в То́мске. Мно́го лет наза́д моя́ ма́ма рабо́тала в саду́, а я там гуля́ла.»",
+      "en": "\"Yes, I have always lived in Tomsk. Many years ago my mum worked in the garden, and I went for walks there.\"",
+      "s": "Людми́ла",
+      "tr": "«Da, ya fsigdá zhylá f Tómski. Mnóga let nazát mayá máma rabótala f sadú, a ya tam gulyála.»"
+     },
+     {
+      "x": "«Вы ча́сто ви́дели Ива́на Серге́евича?»",
+      "en": "\"Did you often see Ivan Sergeyevich?\"",
+      "s": "Э́мма",
+      "tr": "«Vy chásta vídili Ivána Sirgéyivicha?»"
+     },
+     {
+      "x": "«Да, ка́ждый день.»",
+      "en": "\"Yes, every day.\"",
+      "s": "Людми́ла",
+      "tr": "«Da, kázhdyy denʹ.»"
+     }
+    ],
+    [
+     {
+      "x": "«Кто ещё там был?»",
+      "en": "\"Who else was there?\"",
+      "s": "Э́мма",
+      "tr": "«Kto yishchó tam byl?»"
+     },
+     {
+      "x": "«Одна́ молода́я же́нщина. Я ча́сто ви́дела их вме́сте.»",
+      "en": "\"A young woman. I often saw them together.\"",
+      "s": "Людми́ла",
+      "tr": "«Adná maladáya zhénshchina. Ya chásta vídila ikh vmésti.»"
+     }
+    ],
+    [
+     {
+      "x": "«Кто она́ была́?»",
+      "en": "\"Who was she?\"",
+      "s": "Э́мма",
+      "tr": "«Kto aná bylá?»"
+     },
+     {
+      "x": "«Я не зна́ю. Она́ снача́ла была́ здесь, а пото́м вдруг её уже́ не́ было.»",
+      "en": "\"I do not know. First she was here, and then suddenly she was gone.\"",
+      "s": "Людми́ла",
+      "tr": "«Ya ni znáyu. Aná snachála bylá zdesʹ, a patóm vdruk yiyó uzhé né byla.»"
+     },
+     {
+      "x": "«Спаси́бо, Людми́ла. До свида́ния!»",
+      "en": "\"Thank you, Lyudmila. Goodbye!\"",
+      "s": "Э́мма",
+      "tr": "«Spasíba, Lyudmíla. Da svidániya!»"
+     }
+    ]
+   ],
+   "gloss": [],
+   "questions": [
+    {
+     "q": "What did Lyudmila do in the garden many years ago?",
+     "options": [
+      "She sold flowers",
+      "She was a teacher",
+      "Nothing",
+      "She went for walks there"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "How often did Lyudmila see Ivan Sergeyevich and the woman?",
+     "options": [
+      "Never",
+      "Once",
+      "Often",
+      "Only in winter"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Does Lyudmila know who the woman was?",
+     "options": [
+      "Yes, she knows",
+      "No, she does not know",
+      "She will say tomorrow",
+      "She was her sister"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-09-h1",
+   "title": "My Friday",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A woman tells what she did the day before, and whom she saw.",
    "paras": [
     [
      {
@@ -1819,134 +1923,67 @@
    "gloss": [],
    "questions": [
     {
-     "q": "What did Emma do first on Friday?",
+     "q": "What day is it as she speaks?",
      "options": [
-      "She went to the market",
-      "She cooked dinner",
-      "She read, then wrote",
-      "She phoned Vera"
+      "Friday",
+      "Saturday",
+      "Thursday"
      ],
-     "answer": 2
+     "answer": 1
+    },
+    {
+     "q": "What did she do first in the garden?",
+     "options": [
+      "She read",
+      "She wrote",
+      "She cooked"
+     ],
+     "answer": 0
     },
     {
      "q": "How many postcards did she write?",
      "options": [
-      "One",
-      "Three",
       "Two",
-      "Five"
+      "Three",
+      "Seven"
      ],
      "answer": 1
     },
     {
-     "q": "What did she buy at the shop?",
+     "q": "What did she buy in the shop?",
      "options": [
+      "Bread and fresh milk",
       "Cheese and fish",
-      "Milk and bread",
-      "Potatoes and cheese",
-      "Fish and water"
+      "Tea, sugar and bread"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she think of the fish?",
+     "options": [
+      "It was not very good",
+      "It was extremely tasty",
+      "It was too expensive for her"
      ],
      "answer": 0
-    }
-   ]
-  },
-  {
-   "id": "a1-09-t2",
-   "title": "Сад мно́го лет наза́д",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "«Людми́ла, вы всегда́ жи́ли здесь?»",
-      "en": "\"Lyudmila, have you always lived here?\"",
-      "s": "Э́мма",
-      "tr": "«Lyudmíla, vy fsigdá zhýli zdesʹ?»"
-     },
-     {
-      "x": "«Да, я всегда́ жила́ в То́мске. Мно́го лет наза́д моя́ ма́ма рабо́тала в саду́, а я там гуля́ла.»",
-      "en": "\"Yes, I have always lived in Tomsk. Many years ago my mum worked in the garden, and I went for walks there.\"",
-      "s": "Людми́ла",
-      "tr": "«Da, ya fsigdá zhylá f Tómski. Mnóga let nazát mayá máma rabótala f sadú, a ya tam gulyála.»"
-     },
-     {
-      "x": "«Вы ча́сто ви́дели Ива́на Серге́евича?»",
-      "en": "\"Did you often see Ivan Sergeyevich?\"",
-      "s": "Э́мма",
-      "tr": "«Vy chásta vídili Ivána Sirgéyivicha?»"
-     },
-     {
-      "x": "«Да, ка́ждый день.»",
-      "en": "\"Yes, every day.\"",
-      "s": "Людми́ла",
-      "tr": "«Da, kázhdyy denʹ.»"
-     }
-    ],
-    [
-     {
-      "x": "«Кто ещё там был?»",
-      "en": "\"Who else was there?\"",
-      "s": "Э́мма",
-      "tr": "«Kto yishchó tam byl?»"
-     },
-     {
-      "x": "«Одна́ молода́я же́нщина. Я ча́сто ви́дела их вме́сте.»",
-      "en": "\"A young woman. I often saw them together.\"",
-      "s": "Людми́ла",
-      "tr": "«Adná maladáya zhénshchina. Ya chásta vídila ikh vmésti.»"
-     }
-    ],
-    [
-     {
-      "x": "«Кто она́ была́?»",
-      "en": "\"Who was she?\"",
-      "s": "Э́мма",
-      "tr": "«Kto aná bylá?»"
-     },
-     {
-      "x": "«Я не зна́ю. Она́ снача́ла была́ здесь, а пото́м вдруг её не́ было.»",
-      "en": "\"I do not know. First she was here, and then suddenly she was gone.\"",
-      "s": "Людми́ла",
-      "tr": "«Ya ni znáyu. Aná snachála bylá zdesʹ, a patóm vdruk yiyó né byla.»"
-     },
-     {
-      "x": "«Спаси́бо, Людми́ла. До свида́ния!»",
-      "en": "\"Thank you, Lyudmila. Goodbye!\"",
-      "s": "Э́мма",
-      "tr": "«Spasíba, Lyudmíla. Da svidániya!»"
-     }
-    ]
-   ],
-   "gloss": [],
-   "questions": [
-    {
-     "q": "What did Lyudmila do in the garden many years ago?",
-     "options": [
-      "She sold flowers",
-      "She was a teacher",
-      "Nothing",
-      "She went for walks there"
-     ],
-     "answer": 3
     },
     {
-     "q": "How often did Lyudmila see Ivan Sergeyevich and the woman?",
+     "q": "Did Ivan Sergeyevich notice her?",
      "options": [
-      "Never",
-      "Once",
-      "Often",
-      "Only in winter"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Does Lyudmila know who the woman was?",
-     "options": [
-      "Yes, she knows",
-      "No, she does not know",
-      "She will say tomorrow",
-      "She was her sister"
+      "Yes, he waved at her",
+      "No, he did not see her",
+      "Yes, he spoke to her warmly"
      ],
      "answer": 1
+    },
+    {
+     "q": "What puzzles her about Ivan Sergeyevich?",
+     "options": [
+      "Where he was going to",
+      "What he was reading in the garden",
+      "Whom he waited for"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2073,12 +2110,13 @@
     },
     {
      "en": "And suddenly she was not there.",
-     "x": "И вдруг её не́ было.",
+     "x": "И вдруг её уже́ не́ было.",
      "alts": [
       "Вдруг её не́ было.",
-      "И вдруг её там не́ было."
+      "И вдруг её там не́ было.",
+      "И вдруг её не́ было."
      ],
-     "tr": "I vdruk yiyó né byla."
+     "tr": "I vdruk yiyó uzhé né byla."
     }
    ]
   }
@@ -2165,7 +2203,7 @@
        ]
       }
      ],
-     "tr": "Zdrástvuytye! Gde vy býli fchirá?"
+     "tr": "Zdrástvuyti! Gde vy býli fchirá?"
     },
     {
      "npc": "А кого́ вы там ви́дели?",
@@ -2178,7 +2216,7 @@
      ],
      "require": [
       {
-       "label": "says Anton in the new form",
+       "label": "says Anton in the genitive",
        "type": "contains",
        "any": [
         "Анто́на"
@@ -2251,6 +2289,113 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-09-k1",
+   "title": "Yesterday",
+   "brief": "Say where you were and what you did yesterday, and whom you saw. One or two short sentences each time.",
+   "prompts": [
+    {
+     "x": "Здра́вствуйте! Где вы бы́ли вчера́?",
+     "en": "Hello! Where were you yesterday?",
+     "tr": "Zdrástvuyti! Gde vy býli fchirá?",
+     "hints": [
+      "Вчера́ я ...",
+      "Вчера́ я был ...",
+      "Вчера́ я была́ ..."
+     ],
+     "model": [
+      {
+       "x": "Вчера́ я была́ на рабо́те.",
+       "en": "Yesterday I was at work. (a woman speaking)",
+       "tr": "Fchirá ya bylá na rabóti."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Вчера́ я был до́ма.",
+       "en": "Yesterday I was at home. (a man speaking)",
+       "tr": "Fchirá ya byl dóma."
+      }
+     ]
+    },
+    {
+     "x": "Что вы де́лали вчера́?",
+     "en": "What did you do yesterday?",
+     "tr": "Shto vy délali fchirá?",
+     "hints": [
+      "Я ...",
+      "Вчера́ ве́чером я ..."
+     ],
+     "model": [
+      {
+       "x": "Я чита́л кни́гу.",
+       "en": "I was reading the book. (a man speaking)",
+       "tr": "Ya chitál knígu."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Вчера́ ве́чером я до́лго чита́ла.",
+       "en": "Yesterday evening I read for a long time. (a woman speaking)",
+       "tr": "Fchirá véchiram ya dólga chitála."
+      }
+     ]
+    },
+    {
+     "x": "Кого́ вы ви́дели?",
+     "en": "Whom did you see?",
+     "tr": "Kavó vy vídili?",
+     "hints": [
+      "Я ви́дел ...",
+      "Я ви́дела ..."
+     ],
+     "model": [
+      {
+       "x": "Я ви́дел Анто́на.",
+       "en": "I saw Anton. (a man speaking)"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я ви́дела Анто́на.",
+       "en": "I saw Anton. (a woman speaking)"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a woman friend what she did yesterday.",
+     "hints": [
+      "Что ты ...?",
+      "... вчера́?"
+     ],
+     "model": [
+      {
+       "x": "Что ты де́лала вчера́?",
+       "en": "What did you do yesterday? (to a woman, a friend)",
+       "tr": "Shto ty délala fchirá?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a male friend whether he saw Anton.",
+     "hints": [
+      "Ты ...?",
+      "Ты ви́дел ...?"
+     ],
+     "model": [
+      {
+       "x": "Ты ви́дел Анто́на?",
+       "en": "Did you see Anton?",
+       "tr": "Ty vídil Antóna?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-09-w1",
@@ -2261,7 +2406,7 @@
    "plan": [
     "Start with the morning: Вчера́ у́тром я...",
     "Say what you were doing for a long time: до́лго, весь день.",
-    "Say two things you finished: наконе́ц я написа́л и́ли написа́ла...",
+    "Say two things you finished: наконе́ц я написа́л or написа́ла...",
     "End with the evening."
    ],
    "checks": [
@@ -2308,8 +2453,8 @@
    "minWords": 30,
    "maxWords": 100,
    "plan": [
-    "Say when and where you were: Неда́вно я был и́ли была́...",
-    "Say whom you saw: Я ви́дел и́ли ви́дела...",
+    "Say when and where you were: Неда́вно я был or была́...",
+    "Say whom you saw: Я ви́дел or ви́дела...",
     "Say what you or they said: Он сказа́л..."
    ],
    "checks": [
@@ -2349,7 +2494,7 @@
     "Он рабо́тал."
    ],
    "answer": 3,
-   "why": "A he doer takes л.",
+   "why": "A masculine subject takes л.",
    "lesson": "a1-09-l1"
   },
   {
@@ -2375,7 +2520,7 @@
     "У меня́ нет бы́ло вре́мени."
    ],
    "answer": 1,
-   "why": "Не́ было goes with the form after нет.",
+   "why": "Не́ было goes with the genitive.",
    "lesson": "a1-09-l1"
   },
   {
@@ -2401,7 +2546,7 @@
     "Я ви́дел Анто́на."
    ],
    "answer": 3,
-   "why": "He words for people take the form after нет.",
+   "why": "After ви́дел a man takes -а: Анто́на.",
    "lesson": "a1-09-l3"
   },
   {

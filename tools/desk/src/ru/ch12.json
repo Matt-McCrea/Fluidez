@@ -48,9 +48,9 @@
      "tr": "skazátʹ, skazhú, skázhyshʹ, skázhut"
     },
     {
-     "x": "помо́чь, помогу́, помо́жешь, помогу́т",
+     "x": "помо́чь, помогу́, помо́жешь, помо́гут",
      "en": "to help (and finish)",
-     "tr": "pamóchʹ, pamagú, pamózhyshʹ, pamagút"
+     "tr": "pamóchʹ, pamagú, pamózhyshʹ, pamógut"
     },
     {
      "x": "е́сли",
@@ -218,7 +218,7 @@
        "помо́чь",
        "помогу́",
        "помо́жешь",
-       "помогу́т"
+       "помо́гут"
       ]
      ],
      "targetCols": [
@@ -340,7 +340,7 @@
        "options": [
         "бу́ду написа́ть",
         "напишу́",
-        "бу́ду писа́ть"
+        "написа́л"
        ],
        "answer": 1,
        "why": "Finished: напишу́."
@@ -383,7 +383,7 @@
        "en": "What will you be doing tomorrow evening?",
        "options": [
         "бу́дешь де́лать",
-        "сде́лаешь",
+        "сде́лал",
         "бу́дешь сде́лать"
        ],
        "answer": 0,
@@ -649,6 +649,7 @@
      "items": [
       "masculine and neuter: <b>-ом</b>, or <b>-ем</b> after ь, й and, unstressed, after ж ш щ ч ц",
       "feminine: <b>-ой</b>, or <b>-ей</b> for words in я and, unstressed, after ж ш щ ч ц",
+      "feminine in ь: <b>-ью</b>: <b>с до́черью</b> (with a daughter), <b>но́чью</b> (at night)",
       "Men's names in а take <b>-ой</b> too: <b>с Ти́мой</b>"
      ]
     },
@@ -847,7 +848,7 @@
    ],
    "rules": [
     "with: с + instrumental",
-    "-ом, -ем (с Анто́ном, с му́жем) / -ой, -ей (с Ве́рой)",
+    "-ом, -ем (с Анто́ном, с му́жем) / -ой, -ей (с Ве́рой); ь: -ью (с до́черью)",
     "со мной, с тобо́й, с ним, с ней, с на́ми, с ва́ми, с ни́ми",
     "Vera and I: мы с Ве́рой",
     "to work as a doctor: рабо́тать врачо́м"
@@ -1421,7 +1422,7 @@
        "options": [
         "из",
         "с",
-        "от"
+        "к"
        ],
        "answer": 1,
        "why": "на вокза́ле, so с вокза́ла."
@@ -1538,7 +1539,9 @@
        "alts": [
         "Приезжа́йте в го́сти!",
         "Приходи́те к нам в го́сти!",
-        "Приезжа́йте к нам в го́сти!"
+        "Приезжа́йте к нам в го́сти!",
+        "Приходи́те к нам!",
+        "Приезжа́йте к нам!"
        ],
        "why": "-те for вы.",
        "tr": "Prikhadíti v gósti!"
@@ -1569,14 +1572,18 @@
         "Дава́йте пойдём!",
         "Пойдёмте!",
         "Дава́й пойдём!",
-        "Идём!"
+        "Идём!",
+        "Пошли́!"
        ],
        "tr": "Paydyóm!"
       },
       {
        "en": "See you!",
        "x": "До встре́чи!",
-       "alts": [],
+       "alts": [
+        "Уви́димся!",
+        "Пока́!"
+       ],
        "tr": "Da fstréchi!"
       }
      ]
@@ -1648,7 +1655,7 @@
       "x": "Коне́чно, придём!",
       "en": "Of course, we will come!",
       "s": "Э́мма",
-      "tr": "Kanyéshna, pridyóm!"
+      "tr": "Kanéshna, pridyóm!"
      },
      {
       "x": "Мы придём с Ти́мой.",
@@ -1758,6 +1765,28 @@
       "x": "На ключе́ но́мер во́семь.",
       "en": "On the key there is the number eight.",
       "tr": "Na klyuché nómir vósimʹ."
+     },
+     {
+      "x": "Чей э́то ключ?",
+      "en": "Whose key is this?",
+      "s": "Э́мма",
+      "tr": "Chey éta klyuch?"
+     },
+     {
+      "x": "Ли́дия пришла́.",
+      "en": "Lidiya came back.",
+      "tr": "Lídiya prishlá."
+     },
+     {
+      "x": "Мой. Э́то наш дом, но́мер во́семь. А тепе́рь э́то ваш ключ.",
+      "en": "Mine. This is our house, number eight. And now it is your key.",
+      "s": "Ли́дия",
+      "tr": "Moy. Éta nash dom, nómir vósimʹ. A tipérʹ éta vash klyuch."
+     },
+     {
+      "x": "Тепе́рь Э́мма до́ма.",
+      "en": "Now Emma is at home.",
+      "tr": "Tipérʹ Émma dóma."
      }
     ]
    ],
@@ -1839,122 +1868,10 @@
      ]
     }
    ],
-   "recap": "Lidiya arrived by train and met Ivan Sergeyevich after many years. In the evening, at Vera's, Emma found a tiny key with the number 8 in her cup."
+   "recap": "Ivan Sergeyevich took the letter home. That evening his friends told him to ring Lida. Lyudmila found the number and Tima made the call."
   }
  ],
  "texts": [
-  {
-   "id": "a1-12-t1",
-   "title": "Приходи́те в го́сти!",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Приве́т! В суббо́ту Ли́дия прие́дет из О́мска.",
-      "en": "Hi! On Saturday Lidiya will arrive from Omsk.",
-      "s": "Э́мма",
-      "tr": "Privét! F subbótu Lídiya priyédit iz Ómska."
-     },
-     {
-      "x": "Приходи́те в го́сти ве́чером в семь часо́в! Бу́дет чай и пиро́г. Ждём вас!",
-      "en": "Come and visit in the evening at seven! There will be tea and pie. We are waiting for you!",
-      "s": "Э́мма",
-      "tr": "Prikhadíti v gósti véchiram f semʹ chisóf! Búdit chay i pirók. Zhdyom vas!"
-     }
-    ],
-    [
-     {
-      "x": "Спаси́бо! Мы придём с Ти́мой. Что нам купи́ть?",
-      "en": "Thank you! Tima and I will come. What should we buy?",
-      "s": "Ве́ра",
-      "tr": "Spasíba! My pridyóm s Tímay. Shto nam kupítʹ?"
-     }
-    ],
-    [
-     {
-      "x": "С удово́льствием! Я прие́ду на маши́не.",
-      "en": "With pleasure! I will come by car.",
-      "s": "Анто́н",
-      "tr": "S udavólʹstviyim! Ya priyédu na mashýni."
-     }
-    ],
-    [
-     {
-      "x": "Жаль, в суббо́ту я не могу́ прийти́. У меня́ в кафе́ мно́го рабо́ты.",
-      "en": "A pity, on Saturday I cannot come. I have a lot of work in the cafe.",
-      "s": "Лев",
-      "tr": "Zhalʹ, f subbótu ya ni magú priytí. U minyá f kafé mnóga rabóty."
-     },
-     {
-      "x": "В воскресе́нье я приду́ обяза́тельно.",
-      "en": "On Sunday I will definitely come.",
-      "s": "Лев",
-      "tr": "V vaskrisénye ya pridú abizátilʹna."
-     }
-    ],
-    [
-     {
-      "x": "Спаси́бо, Э́мма. Не зна́ю. Е́сли у меня́ бу́дет вре́мя, я приду́.",
-      "en": "Thank you, Emma. I do not know. If I have time, I will come.",
-      "s": "Ни́на Па́вловна",
-      "tr": "Spasíba, Émma. Ni znáyu. Yésli u minyá búdit vrémya, ya pridú."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "пиро́г",
-     "en": "pie",
-     "tr": "pirók"
-    },
-    {
-     "x": "жаль",
-     "en": "a pity",
-     "tr": "zhalʹ"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who will come with a child?",
-     "options": [
-      "Lev",
-      "Vera",
-      "Nina Pavlovna",
-      "Anton"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Who is not sure yet?",
-     "options": [
-      "Vera",
-      "Nina Pavlovna",
-      "Lev",
-      "Anton"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Who cannot come on Saturday?",
-     "options": [
-      "Lev",
-      "Vera",
-      "Nina Pavlovna",
-      "Anton"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Во ско́лько прийти́ в суббо́ту?",
-     "accept": [
-      "в семь часо́в",
-      "в семь",
-      "В семь часо́в ве́чера.",
-      "Ве́чером в семь"
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-12-t2",
    "title": "Суббо́та и воскресе́нье",
@@ -2096,6 +2013,146 @@
       "одну́ неде́лю",
       "Ли́дия бу́дет у нас неде́лю."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-12-h1",
+   "title": "Come and visit",
+   "band": "A1",
+   "kind": "messages",
+   "speakersNote": "A woman invites friends to her house, and each of them answers.",
+   "paras": [
+    [
+     {
+      "x": "Приве́т! В суббо́ту Ли́дия прие́дет из О́мска.",
+      "en": "Hi! On Saturday Lidiya will arrive from Omsk.",
+      "s": "Э́мма",
+      "tr": "Privét! F subbótu Lídiya priyédit iz Ómska."
+     },
+     {
+      "x": "Приходи́те в го́сти ве́чером в семь часо́в! Бу́дет чай и пиро́г. Ждём вас!",
+      "en": "Come and visit in the evening at seven! There will be tea and pie. We are waiting for you!",
+      "s": "Э́мма",
+      "tr": "Prikhadíti v gósti véchiram f semʹ chisóf! Búdit chay i pirók. Zhdyom vas!"
+     }
+    ],
+    [
+     {
+      "x": "Спаси́бо! Мы придём с Ти́мой. Что нам купи́ть?",
+      "en": "Thank you! Tima and I will come. What should we buy?",
+      "s": "Ве́ра",
+      "tr": "Spasíba! My pridyóm s Tímay. Shto nam kupítʹ?"
+     }
+    ],
+    [
+     {
+      "x": "С удово́льствием! Я прие́ду на маши́не.",
+      "en": "With pleasure! I will come by car.",
+      "s": "Анто́н",
+      "tr": "S udavólʹstviyim! Ya priyédu na mashýni."
+     }
+    ],
+    [
+     {
+      "x": "Жаль, в суббо́ту я не могу́ прийти́. У меня́ в кафе́ мно́го рабо́ты.",
+      "en": "A pity, on Saturday I cannot come. I have a lot of work in the cafe.",
+      "s": "Лев",
+      "tr": "Zhalʹ, f subbótu ya ni magú priytí. U minyá f kafé mnóga rabóty."
+     },
+     {
+      "x": "В воскресе́нье я приду́ обяза́тельно.",
+      "en": "On Sunday I will definitely come.",
+      "s": "Лев",
+      "tr": "V vaskrisénye ya pridú abizátilʹna."
+     }
+    ],
+    [
+     {
+      "x": "Спаси́бо, Э́мма. Не зна́ю. Е́сли у меня́ бу́дет вре́мя, я приду́.",
+      "en": "Thank you, Emma. I do not know. If I have time, I will come.",
+      "s": "Ни́на Па́вловна",
+      "tr": "Spasíba, Émma. Ni znáyu. Yésli u minyá búdit vrémya, ya pridú."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "пиро́г",
+     "en": "pie",
+     "tr": "pirók"
+    },
+    {
+     "x": "жаль",
+     "en": "a pity",
+     "tr": "zhalʹ"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who is arriving from Omsk?",
+     "options": [
+      "Vera",
+      "Anton",
+      "Lidiya"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When is the visit?",
+     "options": [
+      "On Sunday at seven",
+      "Saturday at seven",
+      "On Saturday at two"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who says she will come with Tima?",
+     "options": [
+      "Vera",
+      "Anton",
+      "Nina Pavlovna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How will Anton come?",
+     "options": [
+      "By tram",
+      "On foot",
+      "By car"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why can Lev not come on Saturday?",
+     "options": [
+      "He is away today",
+      "He has much work",
+      "He is at the pool"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is certain to come on Saturday?",
+     "options": [
+      "Vera and Anton",
+      "Lev and Nina Pavlovna",
+      "Nina Pavlovna only"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who might not come at all?",
+     "options": [
+      "Lidiya",
+      "Nina Pavlovna",
+      "Vera and Tima"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2334,6 +2391,131 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-12-k1",
+   "title": "Plans and visits",
+   "brief": "Say what you will do tomorrow, accept or refuse an invitation and invite someone. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Мне на́до быть на вокза́ле в семь часо́в. Вы придёте?",
+     "en": "I need to be at the station at seven. Will you come?",
+     "tr": "Mne náda bytʹ na vagzáli f semʹ chisóf. Vy pridyóti?",
+     "hints": [
+      "Да, ...",
+      "Жаль, ...",
+      "С удово́льствием!"
+     ],
+     "model": [
+      {
+       "x": "Жаль, я не могу́.",
+       "en": "A pity, I cannot.",
+       "tr": "Zhalʹ, ya ni magú."
+      }
+     ],
+     "model2": [
+      {
+       "x": "С удово́льствием!",
+       "en": "With pleasure!",
+       "tr": "S udavólʹstviyim!"
+      }
+     ]
+    },
+    {
+     "x": "Ты идёшь с на́ми?",
+     "en": "Are you coming with us? (friend)",
+     "tr": "Ty idyóshʹ s námi?",
+     "hints": [
+      "Да, я иду́ ...",
+      "Нет, ..."
+     ],
+     "model": [
+      {
+       "x": "Да, я иду́ с ва́ми.",
+       "en": "Yes, I am coming with you. (several)",
+       "tr": "Da, ya idú s vámi."
+      }
+     ]
+    },
+    {
+     "x": "Ты бу́дешь до́ма?",
+     "en": "Will you be at home? (friend)",
+     "tr": "Ty búdishʹ dóma?",
+     "hints": [
+      "За́втра я ...",
+      "Да, я бу́ду ..."
+     ],
+     "model": [
+      {
+       "x": "За́втра я бу́ду рабо́тать до́ма.",
+       "en": "Tomorrow I will be working at home.",
+       "tr": "Záftra ya búdu rabótatʹ dóma."
+      }
+     ],
+     "model2": [
+      {
+       "x": "За́втра я бу́ду рабо́тать весь день.",
+       "en": "Tomorrow I will be working all day.",
+       "tr": "Záftra ya búdu rabótatʹ vesʹ denʹ."
+      }
+     ]
+    },
+    {
+     "x": "Ты пьёшь чай с молоко́м?",
+     "en": "Do you drink tea with milk?",
+     "tr": "Ty pyoshʹ chay s malakóm?",
+     "hints": [
+      "Да, я пью ...",
+      "Нет, я пью ..."
+     ],
+     "model": [
+      {
+       "x": "Да, я пью чай с молоко́м.",
+       "en": "Yes, I drink tea with milk.",
+       "tr": "Da, ya pyu chay s malakóm."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Нет, я пью чай без молока́.",
+       "en": "No, I drink tea without milk.",
+       "tr": "Net, ya pyu chay byez malaká."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Invite your neighbours (polite) to visit on Saturday.",
+     "hints": [
+      "Приходи́те ...",
+      "... в го́сти"
+     ],
+     "model": [
+      {
+       "x": "Приходи́те в го́сти в суббо́ту!",
+       "en": "Come and visit us on Saturday!",
+       "tr": "Prikhadíti v gósti f subbótu!"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend whether he will buy a ticket.",
+     "hints": [
+      "Ты ...?",
+      "... биле́т?"
+     ],
+     "model": [
+      {
+       "x": "Ты ку́пишь биле́т?",
+       "en": "Will you buy a ticket? (to a friend)",
+       "tr": "Ty kúpishʹ bilét?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-12-w1",
@@ -2458,7 +2640,7 @@
    "q": "За́втра я ___ письмо́.",
    "en": "Tomorrow I will write the letter (and finish it).",
    "options": [
-    "бу́ду писа́ть",
+    "бу́ду написа́ть",
     "напишу́",
     "написа́л"
    ],
@@ -2529,7 +2711,7 @@
    "x": "молоко́м",
    "alts": [],
    "en": "Tea with milk.",
-   "why": "It words take -ом."
+   "why": "Neuter words take -ом."
   },
   {
    "q": "Она́ ушла́ ___ рабо́ты.",
@@ -2550,7 +2732,7 @@
     "Обяза́тельно напишу́ вам.",
     "Я напишу́ вам обяза́тельно."
    ],
-   "why": "Finished verb: напишу́.",
+   "why": "Perfective: напишу́.",
    "tr": "Ya abizátilʹna napishú vam."
   },
   {
@@ -2624,7 +2806,7 @@
     "с Анто́на"
    ],
    "answer": 0,
-   "why": "He words take -ом after с."
+   "why": "Masculine words take -ом after с."
   },
   {
    "kind": "choose",

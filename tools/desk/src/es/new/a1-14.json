@@ -1,0 +1,1317 @@
+{
+ "canDo": [
+  "check in at a hotel and ask for what you need",
+  "fill in a form with your details"
+ ],
+ "lessons": [
+  {
+   "after": "gn-generos-escritos-a1",
+   "lesson": {
+    "id": "nw-hotel-a1",
+    "title": "Checking in at a hotel",
+    "te": "Llegar a un hotel",
+    "canDo": "check in, ask about the room, and say what you need or what doesn't work",
+    "intro": "What to say when you arrive at a hotel, with or without a booking, and when something is missing.",
+    "words": [
+     {
+      "x": "la reserva",
+      "en": "the booking"
+     },
+     {
+      "x": "la recepción",
+      "en": "the reception"
+     },
+     {
+      "x": "la habitación sencilla",
+      "en": "the single room"
+     },
+     {
+      "x": "la habitación doble",
+      "en": "the double room"
+     },
+     {
+      "x": "la noche",
+      "en": "the night"
+     },
+     {
+      "x": "el desayuno incluido",
+      "en": "breakfast included"
+     },
+     {
+      "x": "el pasaporte",
+      "en": "the passport"
+     },
+     {
+      "x": "firmar",
+      "en": "to sign"
+     },
+     {
+      "x": "la llave",
+      "en": "the key"
+     },
+     {
+      "x": "la clave del wifi",
+      "en": "the wifi password (Colombia)"
+     },
+     {
+      "x": "la toalla",
+      "en": "the towel"
+     },
+     {
+      "x": "la almohada",
+      "en": "the pillow"
+     },
+     {
+      "x": "la cobija",
+      "en": "the blanket"
+     },
+     {
+      "x": "el aire acondicionado",
+      "en": "the air conditioning"
+     },
+     {
+      "x": "la maleta",
+      "en": "the suitcase"
+     },
+     {
+      "x": "disponible",
+      "en": "available, free"
+     },
+     {
+      "x": "entregar la habitación",
+      "en": "to check out"
+     },
+     {
+      "x": "otro / otra",
+      "en": "another"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "With a booking"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Tengo una reserva a nombre de Emma Brown</i>: I have a booking in the name of Emma Brown",
+       "<i>¿Me permite su pasaporte?</i>: May I have your passport?",
+       "<i>Firme aquí, por favor</i>: Sign here, please",
+       "<i>Su habitación es la doscientos cuatro</i>: Your room is 204"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Without a booking"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Tiene habitaciones disponibles?</i>: Do you have any rooms free?",
+       "<i>para dos personas, para tres noches</i>: for two people, for three nights",
+       "<i>¿Cuánto vale la noche?</i>: How much is it a night?",
+       "<i>¿El desayuno está incluido?</i>: Is breakfast included?",
+       "<i>¿Puedo ver la habitación?</i>: Can I see the room?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Asking for things"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Cuál es la clave del wifi?</i>: What's the wifi password? (<i>la contraseña</i> is also used)",
+       "<i>¿Me regala otra toalla?</i>: Can I have another towel? (Colombia)",
+       "<i>¿A qué hora hay que entregar la habitación?</i>: What time is check-out?",
+       "<i>¿Puedo dejar las maletas aquí?</i>: Can I leave my suitcases here?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Problems"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>El aire acondicionado no funciona</i>: The air conditioning doesn't work",
+       "<i>No hay toallas</i>: There are no towels",
+       "<i>Hay mucho ruido</i>: It's very noisy",
+       "<i>¿Me puede cambiar de habitación?</i>: Can you move me to another room?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Arriving"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Recepcionista: Buenas tardes, bienvenida. ¿Tiene una reserva?",
+        "en": "Receptionist: Good afternoon, welcome. Do you have a booking?"
+       },
+       {
+        "x": "Emma: Sí, a nombre de Emma Brown.",
+        "en": "Emma: Yes, in the name of Emma Brown."
+       },
+       {
+        "x": "Recepcionista: Perfecto. Una habitación doble para tres noches.",
+        "en": "Receptionist: Perfect. A double room for three nights."
+       },
+       {
+        "x": "Emma: Sí. ¿El desayuno está incluido?",
+        "en": "Emma: Yes. Is breakfast included?"
+       },
+       {
+        "x": "Recepcionista: Sí, de seis y media a diez. ¿Me permite su pasaporte?",
+        "en": "Receptionist: Yes, from half past six to ten. May I have your passport?"
+       },
+       {
+        "x": "Emma: Claro, aquí tiene.",
+        "en": "Emma: Of course, here you are."
+       },
+       {
+        "x": "Recepcionista: Firme aquí, por favor. Su habitación es la doscientos cuatro.",
+        "en": "Receptionist: Sign here, please. Your room is 204."
+       },
+       {
+        "x": "Emma: ¿Cuál es la clave del wifi?",
+        "en": "Emma: What's the wifi password?"
+       },
+       {
+        "x": "Recepcionista: Está en la tarjeta de la habitación.",
+        "en": "Receptionist: It's on the room card."
+       },
+       {
+        "x": "Emma: Gracias. ¿A qué hora hay que entregar la habitación?",
+        "en": "Emma: Thank you. What time is check-out?"
+       },
+       {
+        "x": "Recepcionista: A las doce del día.",
+        "en": "Receptionist: At twelve noon."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Una reserva en el nombre de Emma</i> is wrong: <i>una reserva a nombre de Emma</i>.",
+       "<i>Soy en la habitación 204</i> is wrong: <i>Estoy en la habitación 204</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "¿Tiene habitaciones disponibles para esta noche?",
+        "en": "Do you have any rooms free for tonight?"
+       },
+       {
+        "x": "Quiero una habitación sencilla para dos noches.",
+        "en": "I want a single room for two nights."
+       },
+       {
+        "x": "¿Me regala otra cobija, por favor?",
+        "en": "Can I have another blanket, please?"
+       },
+       {
+        "x": "El aire acondicionado no funciona.",
+        "en": "The air conditioning doesn't work."
+       },
+       {
+        "x": "¿Puedo dejar las maletas en la recepción?",
+        "en": "Can I leave my suitcases at reception?"
+       },
+       {
+        "x": "Estoy en la habitación doce.",
+        "en": "I'm in room twelve."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "a booking in the name of: una reserva a nombre de",
+     "for two nights: para dos noches",
+     "Is breakfast included?: ¿El desayuno está incluido?",
+     "Can I have another towel?: ¿Me regala otra toalla?"
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What does the receptionist want?",
+        "options": [
+         "Your key",
+         "Your signature",
+         "Your passport"
+        ],
+        "answer": 2,
+        "x": "¿Me permite su pasaporte?",
+        "why": "El pasaporte = the passport."
+       },
+       {
+        "q": "How long is he staying?",
+        "options": [
+         "Three nights",
+         "Two nights",
+         "Three weeks"
+        ],
+        "answer": 0,
+        "x": "Una habitación doble para tres noches.",
+        "why": "Tres noches = three nights."
+       },
+       {
+        "q": "What does Emma need?",
+        "options": [
+         "Another towel",
+         "Another blanket",
+         "Another pillow"
+        ],
+        "answer": 1,
+        "x": "¿Me regala otra cobija, por favor?",
+        "why": "La cobija = the blanket."
+       },
+       {
+        "q": "When do you have to leave the room?",
+        "options": [
+         "At two",
+         "At ten",
+         "At midday"
+        ],
+        "answer": 2,
+        "x": "Hay que entregar la habitación a las doce del día.",
+        "why": "Las doce del día = midday."
+       },
+       {
+        "q": "What's the problem?",
+        "options": [
+         "Noise",
+         "Heat",
+         "Dirt"
+        ],
+        "answer": 0,
+        "x": "Hay mucho ruido en la habitación.",
+        "why": "El ruido = noise."
+       },
+       {
+        "q": "Is there a room?",
+        "options": [
+         "Yes, for today",
+         "No",
+         "Yes, for tomorrow"
+        ],
+        "answer": 1,
+        "x": "Lo siento, hoy no hay habitaciones disponibles.",
+        "why": "Disponible = free, available."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "la reserva",
+        "en": "the booking"
+       },
+       {
+        "x": "la llave",
+        "en": "the key"
+       },
+       {
+        "x": "la clave",
+        "en": "the password"
+       },
+       {
+        "x": "la toalla",
+        "en": "the towel"
+       },
+       {
+        "x": "la almohada",
+        "en": "the pillow"
+       },
+       {
+        "x": "la cobija",
+        "en": "the blanket"
+       },
+       {
+        "x": "el ruido",
+        "en": "the noise"
+       },
+       {
+        "x": "firmar",
+        "en": "to sign"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "I have a booking in the name of Brown.",
+        "x": "Tengo una reserva a nombre de Brown.",
+        "alts": [
+         "Tengo una reservación a nombre de Brown.",
+         "Hay una reserva a nombre de Brown."
+        ]
+       },
+       {
+        "en": "Do you have any rooms free for tonight? (formal)",
+        "x": "¿Tiene habitaciones disponibles para esta noche?",
+        "alts": [
+         "¿Tiene habitaciones disponibles para hoy?",
+         "¿Tiene habitaciones libres para esta noche?",
+         "¿Tiene habitaciones libres para hoy?",
+         "¿Tienen habitaciones disponibles para esta noche?",
+         "¿Tienen habitaciones disponibles para hoy?",
+         "¿Tienen habitaciones libres para esta noche?",
+         "¿Tienen habitaciones libres para hoy?",
+         "¿Hay habitaciones disponibles para esta noche?",
+         "¿Hay habitaciones disponibles para hoy?",
+         "¿Hay habitaciones libres para esta noche?",
+         "¿Hay habitaciones libres para hoy?",
+         "¿Tiene alguna habitación disponible para esta noche?",
+         "¿Tiene alguna habitación libre para esta noche?",
+         "¿Tiene una habitación disponible para esta noche?",
+         "¿Tiene una habitación libre para esta noche?",
+         "¿Hay alguna habitación disponible para esta noche?",
+         "¿Hay alguna habitación libre para esta noche?",
+         "¿Hay una habitación disponible para esta noche?",
+         "¿Hay una habitación libre para esta noche?",
+         "¿Tiene alguna habitación para esta noche?",
+         "¿Tiene una habitación para esta noche?",
+         "¿Hay alguna habitación para esta noche?",
+         "¿Hay una habitación para esta noche?"
+        ]
+       },
+       {
+        "en": "Is breakfast included?",
+        "x": "¿El desayuno está incluido?",
+        "alts": [
+         "¿Está incluido el desayuno?",
+         "¿Incluye el desayuno?",
+         "¿Incluye desayuno?",
+         "¿El desayuno va incluido?",
+         "¿El desayuno viene incluido?"
+        ]
+       },
+       {
+        "en": "What's the wifi password?",
+        "x": "¿Cuál es la clave del wifi?",
+        "alts": [
+         "¿Cuál es la clave de wifi?",
+         "¿Cuál es la clave del internet?",
+         "¿Cuál es la clave de internet?",
+         "¿Cuál es la contraseña del wifi?",
+         "¿Cuál es la contraseña de wifi?",
+         "¿Cuál es la contraseña del internet?",
+         "¿Cuál es la contraseña de internet?",
+         "¿Me da la clave del wifi?",
+         "¿Me da la contraseña del wifi?",
+         "¿Me regala la clave del wifi?",
+         "¿Me regala la contraseña del wifi?"
+        ]
+       },
+       {
+        "en": "Can I have another towel, please? (formal)",
+        "x": "¿Me regala otra toalla, por favor?",
+        "alts": [
+         "¿Me da otra toalla, por favor?",
+         "¿Me puede dar otra toalla, por favor?",
+         "¿Me trae otra toalla, por favor?",
+         "¿Podría darme otra toalla, por favor?",
+         "¿Me podría dar otra toalla, por favor?",
+         "¿Puede darme otra toalla, por favor?",
+         "¿Me puede traer otra toalla, por favor?",
+         "¿Puedo tener otra toalla, por favor?",
+         "Otra toalla, por favor."
+        ]
+       },
+       {
+        "en": "The shower doesn't work.",
+        "x": "La ducha no funciona.",
+        "alts": [
+         "La ducha no sirve.",
+         "La ducha está dañada."
+        ]
+       },
+       {
+        "en": "I want a double room for two nights.",
+        "x": "Quiero una habitación doble para dos noches.",
+        "alts": [
+         "Quiero una habitación doble por dos noches.",
+         "Quiero una pieza doble para dos noches.",
+         "Quiero una pieza doble por dos noches.",
+         "Quisiera una habitación doble para dos noches.",
+         "Quisiera una habitación doble por dos noches.",
+         "Quisiera una pieza doble para dos noches.",
+         "Quisiera una pieza doble por dos noches.",
+         "Quería una habitación doble para dos noches.",
+         "Quería una habitación doble por dos noches.",
+         "Quería una pieza doble para dos noches.",
+         "Quería una pieza doble por dos noches.",
+         "Necesito una habitación doble para dos noches.",
+         "Necesito una habitación doble por dos noches.",
+         "Necesito una pieza doble para dos noches.",
+         "Necesito una pieza doble por dos noches.",
+         "Me gustaría una habitación doble para dos noches.",
+         "Me gustaría una habitación doble por dos noches.",
+         "Me gustaría una pieza doble para dos noches.",
+         "Me gustaría una pieza doble por dos noches."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "How much is it a night?",
+        "x": "¿Cuánto vale la noche?",
+        "alts": [
+         "¿La noche cuánto vale?"
+        ],
+        "chips": [
+         "cuánto",
+         "vale",
+         "la",
+         "noche"
+        ]
+       },
+       {
+        "en": "What time is check-out?",
+        "x": "¿A qué hora hay que entregar la habitación?",
+        "chips": [
+         "a",
+         "qué",
+         "hora",
+         "hay",
+         "que",
+         "entregar",
+         "la",
+         "habitación"
+        ]
+       },
+       {
+        "en": "Can I leave my suitcases here?",
+        "x": "¿Puedo dejar las maletas aquí?",
+        "alts": [
+         "¿Puedo dejar aquí las maletas?",
+         "¿Aquí puedo dejar las maletas?"
+        ],
+        "chips": [
+         "puedo",
+         "dejar",
+         "las",
+         "maletas",
+         "aquí"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You arrive at a hotel in Cartagena without a booking. Ask for a room: how many people, how many nights, the price, and one more thing you want to know.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "habitación",
+           "habitaciones"
+          ],
+          "label": "a room: habitación"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "persona",
+           "personas",
+           "sencilla",
+           "doble"
+          ],
+          "label": "how many people: para dos personas"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "noche",
+           "noches"
+          ],
+          "label": "how many nights: para tres noches"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "cuánto"
+          ],
+          "label": "the price: ¿Cuánto vale?"
+         }
+        ],
+        "model": "Buenas tardes. ¿Tiene habitaciones disponibles? Quiero una habitación para dos personas, para tres noches. ¿Cuánto vale la noche? ¿El desayuno está incluido?"
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "There are no towels in your room. What do you say at reception?",
+        "options": [
+         "¿Me permite su toalla?",
+         "¿Cuánto vale la toalla?",
+         "¿Me regala una toalla?"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "\"I'm in room 204\": which one?",
+        "options": [
+         "Estoy en la 204.",
+         "Soy en la 204.",
+         "Tengo en la 204."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You want to get online. What do you ask for?",
+        "options": [
+         "la llave del baño",
+         "la clave del wifi",
+         "la cuenta del hotel"
+        ],
+        "answer": 1
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "You have no booking. What do you ask?",
+     "options": [
+      "¿Me permite su pasaporte?",
+      "¿A qué hora es el desayuno?",
+      "¿Tiene habitaciones disponibles?"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choose",
+     "q": "What is included?",
+     "options": [
+      "Breakfast",
+      "Dinner",
+      "The parking"
+     ],
+     "answer": 0,
+     "x": "La noche vale cien mil pesos, con desayuno incluido."
+    },
+    {
+     "kind": "type",
+     "en": "There are no towels.",
+     "x": "No hay toallas."
+    }
+   ]
+  },
+  {
+   "after": "nw-hotel-a1",
+   "lesson": {
+    "id": "nw-formulario-a1",
+    "title": "Filling in a form",
+    "te": "Llenar un formulario",
+    "canDo": "fill in a form with your details, and give them aloud",
+    "intro": "The words on a form, what to write after each one, and the same questions when someone asks them aloud.",
+    "words": [
+     {
+      "x": "el formulario",
+      "en": "the form"
+     },
+     {
+      "x": "llenar",
+      "en": "to fill in"
+     },
+     {
+      "x": "los nombres",
+      "en": "the first names"
+     },
+     {
+      "x": "el primer apellido",
+      "en": "the first surname"
+     },
+     {
+      "x": "el segundo apellido",
+      "en": "the second surname"
+     },
+     {
+      "x": "la fecha de nacimiento",
+      "en": "the date of birth"
+     },
+     {
+      "x": "el lugar de nacimiento",
+      "en": "the place of birth"
+     },
+     {
+      "x": "la nacionalidad",
+      "en": "the nationality"
+     },
+     {
+      "x": "el documento de identidad",
+      "en": "the identity document"
+     },
+     {
+      "x": "la cédula",
+      "en": "the identity card (Colombia)"
+     },
+     {
+      "x": "el estado civil",
+      "en": "the marital status"
+     },
+     {
+      "x": "soltero / soltera",
+      "en": "single"
+     },
+     {
+      "x": "casado / casada",
+      "en": "married"
+     },
+     {
+      "x": "separado / separada",
+      "en": "separated"
+     },
+     {
+      "x": "viudo / viuda",
+      "en": "widowed"
+     },
+     {
+      "x": "la unión libre",
+      "en": "living together (not married)"
+     },
+     {
+      "x": "la ocupación",
+      "en": "the occupation"
+     },
+     {
+      "x": "la dirección",
+      "en": "the address"
+     },
+     {
+      "x": "la firma",
+      "en": "the signature"
+     },
+     {
+      "x": "en letra mayúscula",
+      "en": "in capital letters"
+     },
+     {
+      "x": "el esfero",
+      "en": "the pen (Colombia)"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "On the form"
+     },
+     {
+      "t": "table",
+      "head": [
+       "On the form",
+       "English",
+       "What Emma writes"
+      ],
+      "rows": [
+       [
+        "Nombres",
+        "first names",
+        "Emma Anne"
+       ],
+       [
+        "Primer apellido",
+        "first surname",
+        "Brown"
+       ],
+       [
+        "Segundo apellido",
+        "second surname",
+        "(empty)"
+       ],
+       [
+        "Fecha de nacimiento",
+        "date of birth",
+        "23/05/1990"
+       ],
+       [
+        "Lugar de nacimiento",
+        "place of birth",
+        "Leeds, Reino Unido"
+       ],
+       [
+        "Nacionalidad",
+        "nationality",
+        "británica"
+       ],
+       [
+        "Tipo y número de documento",
+        "type and number of document",
+        "pasaporte 512345678"
+       ],
+       [
+        "Estado civil",
+        "marital status",
+        "soltera"
+       ],
+       [
+        "Ocupación",
+        "occupation",
+        "ingeniera"
+       ],
+       [
+        "Dirección",
+        "address",
+        "Calle 45 # 13-20"
+       ],
+       [
+        "Celular",
+        "mobile",
+        "310 555 01 23"
+       ],
+       [
+        "Correo electrónico",
+        "email",
+        "emma.brown@gmail.com"
+       ],
+       [
+        "Firma",
+        "signature",
+        "K. Brown"
+       ]
+      ],
+      "targetCols": [
+       0
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In Colombia"
+     },
+     {
+      "t": "list",
+      "items": [
+       "People have two surnames, their father's and their mother's. If you have one, leave <i>segundo apellido</i> empty.",
+       "The date is day, month, year: 05/04/2026 is the fifth of April.",
+       "CC is <i>cédula de ciudadanía</i>, the card of Colombian citizens. CE is <i>cédula de extranjería</i>, for foreigners who live there. Visitors use their passport.",
+       "<i>Calle 45 # 13-20</i> is read <i>calle cuarenta y cinco, número trece, veinte</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Instructions"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Llene todos los espacios</i>: Fill in all the spaces",
+       "<i>Escriba en letra mayúscula</i>: Write in capital letters",
+       "<i>Marque con una X</i>: Mark with an X",
+       "<i>Firme aquí</i>: Sign here"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Marital status"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>soltero, soltera</i>: single",
+       "<i>casado, casada</i>: married",
+       "<i>en unión libre</i>: living with a partner",
+       "<i>separado, divorciado</i>: separated, divorced",
+       "<i>viudo, viuda</i>: widowed"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Saying it aloud"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "¿Cuál es su apellido?",
+        "en": "What's your surname?"
+       },
+       {
+        "x": "Brown. No tengo segundo apellido.",
+        "en": "Brown. I don't have a second surname."
+       },
+       {
+        "x": "¿Cuál es su fecha de nacimiento?",
+        "en": "What's your date of birth?"
+       },
+       {
+        "x": "El veintitrés de mayo de mil novecientos noventa.",
+        "en": "The twenty-third of May 1990."
+       },
+       {
+        "x": "¿Cuál es su número de documento?",
+        "en": "What's your document number?"
+       },
+       {
+        "x": "¿Cuál es su estado civil? Soltera.",
+        "en": "What's your marital status? Single."
+       },
+       {
+        "x": "¿Cuál es su dirección?",
+        "en": "What's your address?"
+       },
+       {
+        "x": "Calle cuarenta y cinco, número trece, veinte.",
+        "en": "Calle 45, number 13-20."
+       },
+       {
+        "x": "¿Me presta un esfero, por favor?",
+        "en": "Can I borrow a pen, please?"
+       },
+       {
+        "x": "¿Qué pongo aquí?",
+        "en": "What do I put here?"
+       },
+       {
+        "x": "¿Dónde firmo?",
+        "en": "Where do I sign?"
+       },
+       {
+        "x": "Ya llené el formulario.",
+        "en": "I've filled in the form."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>El nombre</i> on a form is the first name. The surname is <i>el apellido</i>.",
+       "<i>La forma</i> is a shape. The paper you fill in is <i>el formulario</i>."
+      ]
+     }
+    ],
+    "rules": [
+     "first name, surname: nombre, apellido",
+     "date of birth: fecha de nacimiento",
+     "day, month, year: 05/04 is 5 April",
+     "Where do I sign?: ¿Dónde firmo?"
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What do you write here?",
+        "options": [
+         "Emma",
+         "Brown",
+         "Leeds"
+        ],
+        "answer": 1,
+        "x": "Primer apellido: ___",
+        "why": "El apellido = the surname."
+       },
+       {
+        "q": "Is Diego married?",
+        "options": [
+         "Yes",
+         "We don't know",
+         "No"
+        ],
+        "answer": 2,
+        "x": "Estado civil: soltero",
+        "why": "Soltero = single."
+       },
+       {
+        "q": "What do you write here?",
+        "options": [
+         "23/05/1990",
+         "Reino Unido",
+         "ingeniera"
+        ],
+        "answer": 0,
+        "x": "Fecha de nacimiento: ___",
+        "why": "La fecha de nacimiento = the date of birth."
+       },
+       {
+        "q": "What month is this date, in Colombia?",
+        "options": [
+         "May",
+         "April",
+         "June"
+        ],
+        "answer": 1,
+        "x": "05/04/2026",
+        "why": "Day, month, year: the fifth of April."
+       },
+       {
+        "q": "What does the clerk want?",
+        "options": [
+         "Your money",
+         "Your passport",
+         "Your signature"
+        ],
+        "answer": 2,
+        "x": "Firme aquí, por favor.",
+        "why": "Firmar = to sign."
+       },
+       {
+        "q": "How do you write it?",
+        "options": [
+         "ANA RUIZ",
+         "Ana Ruiz",
+         "ana ruiz"
+        ],
+        "answer": 0,
+        "x": "Escriba en letra mayúscula.",
+        "why": "En letra mayúscula = in capital letters."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "el apellido",
+        "en": "the surname"
+       },
+       {
+        "x": "la firma",
+        "en": "the signature"
+       },
+       {
+        "x": "la dirección",
+        "en": "the address"
+       },
+       {
+        "x": "el estado civil",
+        "en": "the marital status"
+       },
+       {
+        "x": "soltera",
+        "en": "single"
+       },
+       {
+        "x": "casado",
+        "en": "married"
+       },
+       {
+        "x": "la fecha",
+        "en": "the date"
+       },
+       {
+        "x": "el esfero",
+        "en": "the pen"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "What's your surname? (formal)",
+        "x": "¿Cuál es su apellido?",
+        "alts": [
+         "¿Su apellido?",
+         "¿Su apellido, por favor?",
+         "¿Cómo es su apellido?"
+        ]
+       },
+       {
+        "en": "What's your date of birth? (formal)",
+        "x": "¿Cuál es su fecha de nacimiento?",
+        "alts": [
+         "¿Su fecha de nacimiento?",
+         "¿Cuándo nació?",
+         "¿En qué fecha nació?",
+         "¿Qué fecha de nacimiento tiene?"
+        ]
+       },
+       {
+        "en": "Where do I sign?",
+        "x": "¿Dónde firmo?",
+        "alts": [
+         "¿Dónde debo firmar?",
+         "¿Dónde tengo que firmar?",
+         "¿En dónde firmo?",
+         "¿En dónde debo firmar?",
+         "¿En dónde tengo que firmar?"
+        ]
+       },
+       {
+        "en": "I don't have a second surname.",
+        "x": "No tengo segundo apellido.",
+        "alts": [
+         "No tengo un segundo apellido."
+        ]
+       },
+       {
+        "en": "What do I put here?",
+        "x": "¿Qué pongo aquí?",
+        "alts": [
+         "¿Qué pongo acá?",
+         "¿Qué escribo aquí?",
+         "¿Qué escribo acá?",
+         "¿Qué debo poner aquí?",
+         "¿Qué debo poner acá?",
+         "¿Qué tengo que poner aquí?",
+         "¿Qué tengo que poner acá?",
+         "¿Qué debo escribir aquí?",
+         "¿Qué debo escribir acá?",
+         "¿Aquí qué pongo?",
+         "¿Aquí qué escribo?"
+        ]
+       },
+       {
+        "en": "I'm single. (a woman)",
+        "x": "Soy soltera.",
+        "alts": [
+         "Estoy soltera.",
+         "Yo soy soltera."
+        ]
+       },
+       {
+        "en": "Can I borrow a pen, please? (formal)",
+        "x": "¿Me presta un esfero, por favor?",
+        "alts": [
+         "¿Me presta un bolígrafo, por favor?",
+         "¿Me presta un lapicero, por favor?",
+         "¿Me presta un lápiz, por favor?",
+         "¿Me puede prestar un esfero, por favor?",
+         "¿Me puede prestar un bolígrafo, por favor?",
+         "¿Me puede prestar un lapicero, por favor?",
+         "¿Me puede prestar un lápiz, por favor?",
+         "¿Me podría prestar un esfero, por favor?",
+         "¿Me podría prestar un bolígrafo, por favor?",
+         "¿Me podría prestar un lapicero, por favor?",
+         "¿Me podría prestar un lápiz, por favor?",
+         "¿Me regala un esfero, por favor?",
+         "¿Me regala un bolígrafo, por favor?",
+         "¿Me regala un lapicero, por favor?",
+         "¿Me regala un lápiz, por favor?",
+         "¿Puede prestarme un esfero, por favor?",
+         "¿Puede prestarme un bolígrafo, por favor?",
+         "¿Puede prestarme un lapicero, por favor?",
+         "¿Podría prestarme un esfero, por favor?",
+         "¿Podría prestarme un bolígrafo, por favor?",
+         "¿Podría prestarme un lapicero, por favor?"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "What's your document number?",
+        "x": "¿Cuál es su número de documento?",
+        "chips": [
+         "cuál",
+         "es",
+         "su",
+         "número",
+         "de",
+         "documento"
+        ]
+       },
+       {
+        "en": "I have to fill in this form.",
+        "x": "Tengo que llenar este formulario.",
+        "chips": [
+         "tengo",
+         "que",
+         "llenar",
+         "este",
+         "formulario"
+        ]
+       },
+       {
+        "en": "Write your name in capital letters.",
+        "x": "Escriba su nombre en letra mayúscula.",
+        "alts": [
+         "Escriba en letra mayúscula su nombre."
+        ],
+        "chips": [
+         "escriba",
+         "su",
+         "nombre",
+         "en",
+         "letra",
+         "mayúscula"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "Fill in a form with your own details, one line each: Nombres, Apellido, Fecha de nacimiento, Nacionalidad, Estado civil, Ocupación, Dirección.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "nombre"
+          ],
+          "label": "Nombres"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "apellido"
+          ],
+          "label": "Apellido"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "fecha de nacimiento",
+           "nacimiento"
+          ],
+          "label": "Fecha de nacimiento"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "nacionalidad"
+          ],
+          "label": "Nacionalidad"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "estado civil"
+          ],
+          "label": "Estado civil"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "ocupación"
+          ],
+          "label": "Ocupación"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "dirección"
+          ],
+          "label": "Dirección"
+         }
+        ],
+        "model": "Nombres: Samuel David. Apellido: Miller. Fecha de nacimiento: 14/08/1987. Nacionalidad: canadiense. Estado civil: casado. Ocupación: profesor. Dirección: Calle 45 # 13-20, Bogotá."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "The form says \"Segundo apellido\" and you have only one surname. What do you write?",
+        "options": [
+         "your first name",
+         "nothing",
+         "your town"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"Single\" (a woman): which one?",
+        "options": [
+         "sola",
+         "única",
+         "soltera"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You don't know what to write in a box. What do you ask?",
+        "options": [
+         "¿Qué pongo aquí?",
+         "¿Dónde firmo?",
+         "¿Me presta un esfero?"
+        ],
+        "answer": 0
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "Where do you write the name of your street?",
+     "options": [
+      "Ocupación",
+      "Dirección",
+      "Nacionalidad"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choose",
+     "q": "What does she do?",
+     "options": [
+      "She's married",
+      "She's Colombian",
+      "She's a nurse"
+     ],
+     "answer": 2,
+     "x": "Ocupación: enfermera"
+    },
+    {
+     "kind": "type",
+     "en": "I have to fill in a form.",
+     "x": "Tengo que llenar un formulario.",
+     "alts": [
+      "Tengo que rellenar un formulario.",
+      "Tengo que completar un formulario.",
+      "Tengo que diligenciar un formulario.",
+      "Debo llenar un formulario."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "canDo": [
+  "say what you do for a living and ask someone else"
+ ],
+ "lessons": [
+  {
+   "after": "nt-familia-a1",
+   "lesson": {
+    "id": "nw-profesiones-a1",
+    "title": "Jobs: what do you do?",
+    "te": "Las profesiones",
+    "canDo": "say what you do, where you work, and ask someone the same",
+    "intro": "Say your job with ser, without un or una. For the place, use trabajar en.",
+    "words": [
+     {
+      "x": "¿A qué te dedicas?",
+      "en": "What do you do (for a living)?"
+     },
+     {
+      "x": "¿En qué trabajas?",
+      "en": "What do you do? (what kind of work)"
+     },
+     {
+      "x": "el abogado / la abogada",
+      "en": "the lawyer"
+     },
+     {
+      "x": "el enfermero / la enfermera",
+      "en": "the nurse"
+     },
+     {
+      "x": "el médico / la médica",
+      "en": "the doctor"
+     },
+     {
+      "x": "el ingeniero / la ingeniera",
+      "en": "the engineer"
+     },
+     {
+      "x": "el contador / la contadora",
+      "en": "the accountant"
+     },
+     {
+      "x": "el cocinero / la cocinera",
+      "en": "the cook"
+     },
+     {
+      "x": "el mesero / la mesera",
+      "en": "the waiter, the waitress"
+     },
+     {
+      "x": "el vendedor / la vendedora",
+      "en": "the salesperson"
+     },
+     {
+      "x": "el conductor / la conductora",
+      "en": "the driver"
+     },
+     {
+      "x": "el dentista / la dentista",
+      "en": "the dentist"
+     },
+     {
+      "x": "el periodista / la periodista",
+      "en": "the journalist"
+     },
+     {
+      "x": "el estudiante / la estudiante",
+      "en": "the student"
+     },
+     {
+      "x": "la policía",
+      "en": "the police"
+     },
+     {
+      "x": "la empresa",
+      "en": "the company"
+     },
+     {
+      "x": "la oficina",
+      "en": "the office"
+     },
+     {
+      "x": "el colegio",
+      "en": "the school"
+     },
+     {
+      "x": "el negocio",
+      "en": "the business"
+     },
+     {
+      "x": "independiente",
+      "en": "self-employed"
+     },
+     {
+      "x": "pensionado / pensionada",
+      "en": "retired"
+     },
+     {
+      "x": "buscar trabajo",
+      "en": "to look for a job"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Asking"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿A qué te dedicas?</i>: What do you do? (to a friend)",
+       "<i>¿A qué se dedica usted?</i>: the same, formal",
+       "<i>¿En qué trabajas?</i>: What kind of work do you do?",
+       "<i>¿Dónde trabajas?</i>: Where do you work?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Men and women"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Ending",
+       "A man",
+       "A woman"
+      ],
+      "rows": [
+       [
+        "o, a",
+        "el abogado, el ingeniero",
+        "la abogada, la ingeniera"
+       ],
+       [
+        "or, ora",
+        "el profesor, el vendedor",
+        "la profesora, la vendedora"
+       ],
+       [
+        "ista",
+        "el dentista, el periodista",
+        "la dentista, la periodista"
+       ],
+       [
+        "nte",
+        "el estudiante, el cantante",
+        "la estudiante, la cantante"
+       ]
+      ],
+      "targetCols": [
+       1,
+       2
+      ]
+     },
+     {
+      "t": "h",
+      "text": "ser + job"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Soy enfermera</i>: I'm a nurse (a woman)",
+       "<i>Mi papá es conductor de bus</i>: My father is a bus driver",
+       "<i>No soy médico</i>: I'm not a doctor (a man)",
+       "<i>Es una buena médica</i>: She's a good doctor. (With an adjective, <i>un</i> or <i>una</i> comes back.)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Where you work"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Trabajo en un hospital</i>: I work in a hospital",
+       "<i>Trabajo en una empresa de software</i>: I work for a software company",
+       "<i>Trabajo desde la casa</i>: I work from home",
+       "<i>Soy independiente</i>: I'm self-employed",
+       "<i>Tengo un negocio</i>: I have a business",
+       "<i>Busco trabajo</i>: I'm looking for a job",
+       "<i>Estoy pensionado, estoy pensionada</i>: I'm retired (Colombia. Elsewhere <i>jubilado</i>, <i>jubilada</i>.)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Soy un enfermero</i> is wrong for I'm a nurse: <i>Soy enfermero</i>.",
+       "<i>Una profesora inglesa</i> is a teacher from England. An English teacher is <i>una profesora de inglés</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "¿A qué te dedicas? Soy ingeniera.",
+        "en": "What do you do? I'm an engineer."
+       },
+       {
+        "x": "¿En qué trabaja usted? Soy contador.",
+        "en": "What do you do? I'm an accountant."
+       },
+       {
+        "x": "Mi hermana es enfermera y trabaja en un hospital.",
+        "en": "My sister is a nurse and works in a hospital."
+       },
+       {
+        "x": "Trabajo en una oficina en el centro.",
+        "en": "I work in an office in the centre."
+       },
+       {
+        "x": "Mis papás están pensionados.",
+        "en": "My parents are retired."
+       },
+       {
+        "x": "Mi hermano es independiente: tiene un negocio.",
+        "en": "My brother is self-employed: he has a business."
+       },
+       {
+        "x": "Busco trabajo en un colegio.",
+        "en": "I'm looking for a job in a school."
+       },
+       {
+        "x": "Mi abuelo trabaja en un restaurante. Es cocinero.",
+        "en": "My grandfather works in a restaurant. He's a cook."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "What do you do?: ¿A qué te dedicas?",
+     "I'm a nurse: Soy enfermera. (no una)",
+     "She's a good doctor: Es una buena médica.",
+     "I work in a hospital: Trabajo en un hospital."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What is Laura's job?",
+        "options": [
+         "Lawyer",
+         "Nurse",
+         "Accountant"
+        ],
+        "answer": 0,
+        "x": "Soy abogada.",
+        "why": "Abogada = lawyer."
+       },
+       {
+        "q": "Where does he work?",
+        "options": [
+         "In a hospital",
+         "In a hotel",
+         "At home"
+        ],
+        "answer": 1,
+        "x": "Mi hermano es cocinero y trabaja en un hotel.",
+        "why": "En un hotel = in a hotel."
+       },
+       {
+        "q": "Does don Jorge work?",
+        "options": [
+         "Yes, in an office",
+         "Yes, at night",
+         "No, he's retired"
+        ],
+        "answer": 2,
+        "x": "Estoy pensionado.",
+        "why": "Pensionado = retired."
+       },
+       {
+        "q": "Where does Ana work?",
+        "options": [
+         "At home",
+         "In an office",
+         "In a shop"
+        ],
+        "answer": 0,
+        "x": "Trabajo desde la casa.",
+        "why": "Desde la casa = from home."
+       },
+       {
+        "q": "What do they want to know?",
+        "options": [
+         "How old your wife is",
+         "What your wife does",
+         "Where your wife lives"
+        ],
+        "answer": 1,
+        "x": "¿A qué se dedica su esposa?",
+        "why": "Dedicarse a = to do for a living."
+       },
+       {
+        "q": "Who does Diego work for?",
+        "options": [
+         "His father",
+         "A big company",
+         "Himself"
+        ],
+        "answer": 2,
+        "x": "Soy independiente y tengo un negocio.",
+        "why": "Independiente = self-employed."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "la abogada",
+        "en": "the lawyer"
+       },
+       {
+        "x": "el contador",
+        "en": "the accountant"
+       },
+       {
+        "x": "el mesero",
+        "en": "the waiter"
+       },
+       {
+        "x": "la conductora",
+        "en": "the driver"
+       },
+       {
+        "x": "el enfermero",
+        "en": "the nurse"
+       },
+       {
+        "x": "la vendedora",
+        "en": "the salesperson"
+       },
+       {
+        "x": "el cocinero",
+        "en": "the cook"
+       },
+       {
+        "x": "la periodista",
+        "en": "the journalist"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "I'm a nurse. (a woman)",
+        "x": "Soy enfermera.",
+        "alts": [
+         "Yo soy enfermera.",
+         "Trabajo como enfermera.",
+         "Trabajo de enfermera."
+        ]
+       },
+       {
+        "en": "What do you do for a living? (to a friend)",
+        "x": "¿A qué te dedicas?",
+        "alts": [
+         "¿En qué trabajas?",
+         "¿Tú a qué te dedicas?",
+         "¿Tú en qué trabajas?",
+         "¿Cuál es tu trabajo?",
+         "¿De qué trabajas?",
+         "¿Cuál es tu profesión?",
+         "¿Qué haces?"
+        ]
+       },
+       {
+        "en": "My father is a lawyer.",
+        "x": "Mi papá es abogado.",
+        "alts": [
+         "Mi padre es abogado."
+        ]
+       },
+       {
+        "en": "I work in an office.",
+        "x": "Trabajo en una oficina."
+       },
+       {
+        "en": "She's a good teacher.",
+        "x": "Es una buena profesora.",
+        "alts": [
+         "Es una buena maestra.",
+         "Es una buena profe.",
+         "Es buena profesora.",
+         "Es buena maestra.",
+         "Es buena profe.",
+         "Ella es una buena profesora.",
+         "Ella es una buena maestra.",
+         "Ella es una buena profe.",
+         "Ella es buena profesora.",
+         "Ella es buena maestra.",
+         "Ella es buena profe."
+        ]
+       },
+       {
+        "en": "My parents are retired.",
+        "x": "Mis papás están pensionados.",
+        "alts": [
+         "Mis papás están jubilados.",
+         "Mis papás son pensionados.",
+         "Mis papás son jubilados.",
+         "Mis padres están pensionados.",
+         "Mis padres están jubilados.",
+         "Mis padres son pensionados.",
+         "Mis padres son jubilados."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "My sister works in a hospital.",
+        "x": "Mi hermana trabaja en un hospital.",
+        "chips": [
+         "mi",
+         "hermana",
+         "trabaja",
+         "en",
+         "un",
+         "hospital"
+        ]
+       },
+       {
+        "en": "My mother is an English teacher.",
+        "x": "Mi mamá es profesora de inglés.",
+        "chips": [
+         "mi",
+         "mamá",
+         "es",
+         "profesora",
+         "de",
+         "inglés"
+        ]
+       },
+       {
+        "en": "Where does your brother work?",
+        "x": "¿Dónde trabaja tu hermano?",
+        "alts": [
+         "¿Tu hermano dónde trabaja?"
+        ],
+        "chips": [
+         "dónde",
+         "trabaja",
+         "tu",
+         "hermano"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "What do you do or study, and where? What does someone in your family do?",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "soy",
+           "trabajo",
+           "estudio",
+           "estoy",
+           "busco"
+          ],
+          "label": "what you do: soy, trabajo, estudio"
+         },
+         {
+          "type": "regex",
+          "pattern": "\\bmis?\\s+\\S+",
+          "label": "someone in your family: mi mamá, mi hermano"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "es ",
+           "son ",
+           "trabaja",
+           "estudia",
+           "está"
+          ],
+          "label": "what they do: es, trabaja"
+         }
+        ],
+        "model": "Soy diseñador y trabajo desde la casa. Mi mamá es médica y trabaja en un hospital."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "\"I'm an engineer\" (a man): which one?",
+        "options": [
+         "Soy ingeniero.",
+         "Estoy ingeniero.",
+         "Tengo ingeniero."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "\"She's a dentist\": which one?",
+        "options": [
+         "Es dentisto.",
+         "Es dentista.",
+         "Está dentista."
+        ],
+        "answer": 1
+       },
+       {
+        "q": "She teaches English. What is she?",
+        "options": [
+         "profesora inglesa",
+         "inglesa profesora",
+         "profesora de inglés"
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "\"My brother is a waiter\": which one?",
+     "options": [
+      "Mi hermano es mesero.",
+      "Mi hermano está mesero.",
+      "Mi hermano es mesera."
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choose",
+     "q": "What does Carlos need?",
+     "options": [
+      "A cook",
+      "A job",
+      "An office"
+     ],
+     "answer": 1,
+     "x": "Soy cocinero y busco trabajo."
+    },
+    {
+     "kind": "type",
+     "en": "I'm a lawyer. (a man)",
+     "x": "Soy abogado.",
+     "alts": [
+      "Yo soy abogado.",
+      "Trabajo como abogado."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1285,27 +1285,71 @@
      "items": [
       {
        "en": "This room is not big.",
-       "x": "Deze kamer is niet groot"
+       "x": "Deze kamer is niet groot",
+       "chips": [
+        "deze",
+        "kamer",
+        "is",
+        "niet",
+        "groot"
+       ]
       },
       {
        "en": "Those are my brothers.",
-       "x": "Dat zijn mijn broers"
+       "x": "Dat zijn mijn broers",
+       "chips": [
+        "dat",
+        "zijn",
+        "mijn",
+        "broers"
+       ]
       },
       {
        "en": "Which room is yours?",
-       "x": "Welke kamer is van jou"
+       "x": "Welke kamer is van jou",
+       "chips": [
+        "welke",
+        "kamer",
+        "is",
+        "van",
+        "jou"
+       ]
       },
       {
        "en": "He is not young, but he is friendly.",
-       "x": "Hij is niet jong, maar hij is vriendelijk"
+       "x": "Hij is niet jong, maar hij is vriendelijk",
+       "chips": [
+        "hij",
+        "is",
+        "niet",
+        "jong,",
+        "maar",
+        "hij",
+        "is",
+        "vriendelijk"
+       ]
       },
       {
        "en": "That girl has dark hair.",
-       "x": "Dat meisje heeft donker haar"
+       "x": "Dat meisje heeft donker haar",
+       "chips": [
+        "dat",
+        "meisje",
+        "heeft",
+        "donker",
+        "haar"
+       ]
       },
       {
        "en": "My girlfriend has blue eyes.",
-       "x": "Mijn vriendin heeft blauwe ogen"
+       "x": "Mijn vriendin heeft blauwe ogen",
+       "chips": [
+        "mijn",
+        "vriendin",
+        "heeft",
+        "blauwe",
+        "ogen"
+       ]
       }
      ]
     }
@@ -1317,6 +1361,7 @@
    "id": "a1-04-story",
    "title": "The girl in the green coat",
    "band": "A1",
+   "recap": "Clare looks everywhere for the key. In the hall she sees an old photo of two girls with the blue cupboard. The next day the photo is gone.",
    "paras": [
     [
      {
@@ -1614,11 +1659,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-04-t2",
-   "title": "The album of mevrouw Bos",
+   "id": "a1-04-h1",
+   "title": "A photo album",
    "band": "A1",
+   "kind": "talk",
+   "speakersNote": "An older woman turns the pages of her photo album and says something about each picture.",
    "paras": [
     [
      {
@@ -1713,31 +1762,67 @@
    ],
    "questions": [
     {
-     "q": "Who is Daan?",
+     "q": "What was her husband called?",
      "options": [
-      "The husband of mevrouw Bos",
-      "The son of mevrouw Bos",
-      "The father of mevrouw Bos"
+      "Daan",
+      "Henk",
+      "Joost"
      ],
      "answer": 1
     },
     {
-     "q": "What is odd about the last photo?",
+     "q": "What is her kitchen like?",
      "options": [
-      "It is much older than the others",
-      "It shows a house",
-      "It has no name under it"
+      "Small but nice",
+      "Big and old",
+      "Dark and cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does the cat sit?",
+     "options": [
+      "On the table by the door",
+      "On the chair by the window",
+      "On the shelf by the sink"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where does Daan live?",
+     "options": [
+      "In Zwolle",
+      "In Cork",
+      "In Canada"
      ],
      "answer": 2
     },
     {
-     "q": "How does mevrouw Bos describe her son's wife?",
+     "q": "What has happened to her husband?",
      "options": [
-      "Friendly, but far away",
-      "Sweet and young",
-      "Married, but not friendly"
+      "He lives in Canada",
+      "He is at work",
+      "He has died"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does she probably not see her son often?",
+     "options": [
+      "He lives far away",
+      "He lives next door",
+      "He works at night"
      ],
      "answer": 0
+    },
+    {
+     "q": "What is odd about the last photo?",
+     "options": [
+      "It is a very old photo",
+      "It has no name under it",
+      "It is a photo of the cat"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -1941,6 +2026,99 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "My family",
+   "brief": "Talk about your family: who they are, how old and what they are like. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Heb je een grote familie?",
+     "en": "Do you have a big family?",
+     "hints": [
+      "Ja, ik heb ...",
+      "Nee, ik heb ..."
+     ],
+     "model": [
+      {
+       "x": "Ja, ik heb een grote familie.",
+       "en": "Yes, I have a big family."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that this is your sister.",
+     "hints": [
+      "Dit is ...",
+      "Dat is ..."
+     ],
+     "model": [
+      {
+       "x": "Dit is mijn zus.",
+       "en": "This is my sister."
+      }
+     ]
+    },
+    {
+     "x": "Hoe heet je broer?",
+     "en": "What is your brother called?",
+     "hints": [
+      "Mijn broer heet ...",
+      "Hij heet ..."
+     ],
+     "model": [
+      {
+       "x": "Mijn broer heet Tom.",
+       "en": "My brother is called Tom."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that your father is a furniture maker.",
+     "hints": [
+      "Mijn vader is ...",
+      "Mijn vader ..."
+     ],
+     "model": [
+      {
+       "x": "Mijn vader is meubelmaker.",
+       "en": "My father is a furniture maker."
+      }
+     ]
+    },
+    {
+     "x": "Hoe oud is je zus?",
+     "en": "How old is your sister?",
+     "hints": [
+      "Mijn zus is ...",
+      "Ze is ..."
+     ],
+     "model": [
+      {
+       "x": "Mijn zus is achtentwintig.",
+       "en": "My sister is twenty-eight."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that your parents are very friendly.",
+     "hints": [
+      "Mijn ouders zijn ...",
+      "Ze zijn ..."
+     ],
+     "model": [
+      {
+       "x": "Mijn ouders zijn heel vriendelijk.",
+       "en": "My parents are very friendly."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-04-w1",
@@ -2118,7 +2296,14 @@
    "kind": "order",
    "en": "Our room is not big.",
    "x": "Onze kamer is niet groot",
-   "lesson": "a1-04-l2"
+   "lesson": "a1-04-l2",
+   "chips": [
+    "onze",
+    "kamer",
+    "is",
+    "niet",
+    "groot"
+   ]
   },
   {
    "kind": "choose",
@@ -2180,7 +2365,13 @@
    "kind": "order",
    "en": "These are my parents.",
    "x": "Dit zijn mijn ouders",
-   "lesson": "a1-04-l3"
+   "lesson": "a1-04-l3",
+   "chips": [
+    "dit",
+    "zijn",
+    "mijn",
+    "ouders"
+   ]
   },
   {
    "kind": "gap",

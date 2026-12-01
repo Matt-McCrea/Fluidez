@@ -12,7 +12,7 @@ global.Desk = global.Desk || { lang: null };
 function load(rel) { vm.runInThisContext(fs.readFileSync(R + rel, 'utf8'), { filename: rel }); }
 ['data/verbs.js', 'data/vocab.js', 'data/idioms.js', 'data/connectors.js', 'data/word-rank.js', 'data/passages.js', 'data/writing.js',
   'data/story/a1.js', 'data/story/a2.js', 'data/story/b1.js', 'data/story/b2.js', 'data/story/c1.js',
-  'js/lib.bundle.js', 'js/engine.js', 'js/checker.js', 'desk/es/data/words.js', 'desk/es/proof.js', 'desk/es/lang.js'].forEach(load);
+  'js/lib.bundle.js', 'js/engine.js', 'js/checker.js', 'desk/es/data/words.js', 'desk/es/data/dict-extra.js', 'desk/es/data/lookup.js', 'desk/es/lookup.js', 'desk/es/proof.js', 'desk/es/lang.js'].forEach(load);
 
 let fails = 0;
 function ok(c, m) { if (!c) { fails++; console.error('  FAIL ' + m); } }

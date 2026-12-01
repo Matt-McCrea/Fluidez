@@ -1,0 +1,638 @@
+// Practice sets of the C1 lessons that had none. Format: see b2.txt.
+
+# nt-localizacion-presente-c1
+T So far nobody has claimed the prize. => Hasta el momento, nadie ha reclamado el premio. / [Hasta el momento|Hasta ahora|Hasta la fecha|Por ahora|Por el momento], nadie [ha reclamado|reclamó] el premio. / Nadie ha reclamado el premio [hasta ahora|hasta el momento|hasta la fecha|todavía].
+T In the long run, this is going to cost us dear. (A la larga...) => A la larga, esto nos va a salir caro. / A la larga, esto nos [va a salir|saldrá|va a costar|costará] caro.
+T In my grandparents' time there was no electricity here. => En tiempos de mis abuelos, aquí no había luz. / En [tiempos|la época|el tiempo] de mis abuelos, [aquí no había|no había aquí] [luz|electricidad]. / En [tiempos|la época|los tiempos] de mis abuelos no había [luz|electricidad] [aquí|acá].
+T The project is still pending approval. => El proyecto sigue pendiente de aprobación. / El proyecto [sigue|está todavía|todavía está|continúa] pendiente de aprobación.
+T He's very up to date on the news. => Está muy al día con las noticias. / Está muy al día [de|en|con] las noticias. / Está muy al día de las noticias.
+R Tell it in the present, as a biography does: Gabriel García Márquez nació en Aracataca y murió en México. => Gabriel García Márquez nace en Aracataca y muere en México.
+P Write about your town: how something was in other times, how things stand today, and what you think will happen in the long run. Use at least three of the lesson's time phrases. || En tiempos de mis abuelos, por esta calle pasaba un río. Hoy por hoy, lo que pasa son buses, y hasta la fecha nadie ha pensado en recuperarlo. A la larga, tarde o temprano, la ciudad lo va a necesitar. || three of the phrases :: (?:en la actualidad|hoy por hoy|hasta la fecha|hasta el momento|de momento|años atrás|tiempo atrás|en otros tiempos|en tiempos de|en la época|antaño|a la larga|a (?:corto|largo) plazo|tarde o temprano|de ahora en adelante|de hoy en adelante|a partir de|por llegar|pendiente de)(?:[\s\S]*?(?:en la actualidad|hoy por hoy|hasta la fecha|hasta el momento|de momento|años atrás|tiempo atrás|en otros tiempos|en tiempos de|en la época|antaño|a la larga|a (?:corto|largo) plazo|tarde o temprano|de ahora en adelante|de hoy en adelante|a partir de|por llegar|pendiente de)){2}
+
+# gn-descriptiva-objetos-c1
+T Coffee comes originally from Ethiopia. => El café es originario de Etiopía. / El café es originario de Etiopía y no de Colombia. / El café proviene de Etiopía. / El café viene de Etiopía.
+T It's used for grinding maize. (la piedra) => Se usa para moler maíz. / Se [usa|utiliza|emplea] para moler (el) maíz. / Sirve para moler (el) maíz.
+T It's about twenty centimetres long and it's made of wood. => Mide unos veinte centímetros y es de madera. / Mide [unos|aproximadamente|como|cerca de] veinte centímetros (de largo) y [es|está hecho|está hecha] de madera.
+T I have never drunk milk again. => Nunca he vuelto a tomar leche. / [Nunca|Jamás] [he vuelto|volví] a [tomar|beber] leche. / No [he vuelto|volví] a [tomar|beber] leche [nunca|jamás].
+R Say it with volver a: Nunca más entré en esa cocina. => Nunca volví a entrar en esa cocina. / Nunca volví a entrar a esa cocina. / No volví a entrar [en|a] esa cocina nunca más. / Nunca más volví a entrar [en|a] esa cocina.
+P Choose an object in your kitchen and describe it twice, in two short paragraphs: first with facts (what it's for, where it comes from, what it's like), then through a memory of your own. || La olla a presión es de aluminio, mide unos treinta centímetros y se usa para cocinar los fríjoles en menos tiempo. Forma parte de casi todas las cocinas del país.\nCuando era niño, el pito de esa olla me daba pánico. Mi abuela decía que era un tren, y yo me escondía debajo de la mesa. Nunca he vuelto a oírla sin sonreír. || facts: se usa para, es originario de, mide, forma parte de :: (?:se (?:usa|utiliza|emplea) para|originari[oa] de|mide|forma parte de|sirve para) || a memory, in the imperfect :: @anyVerbInTense tense=imperfecto || how you feel about it now: volver a or nunca :: (?:volver a|vuelto a|volví a|nunca|todavía|hoy)
+
+# dc-deixis-c1
+T When she arrived, everyone fell silent. (Al...) => Al llegar ella, todos se callaron. / Al llegar ella, todo el mundo se calló. / Al llegar ella, todos [se quedaron callados|guardaron silencio|se quedaron en silencio].
+T I painted the whole house all by myself. (a woman speaking) => Pinté toda la casa yo sola. / Pinté [toda la casa|la casa entera] yo [sola|solita]. / Yo sola pinté [toda la casa|la casa entera].
+T He ate up all the soup. => Se comió toda la sopa. / Se tomó toda la sopa. / Se [comió|tomó] la sopa [entera|toda].
+T As explained below, the price does not include tax. (formal) => Como se explica más abajo, el precio no incluye impuestos. / [Como|Tal como|Según] se [explica|indica] más [abajo|adelante], el precio no incluye [impuestos|el impuesto|los impuestos].
+R Put ese after the noun: Quita ese cacharro de la mesa. => Quita el cacharro ese de la mesa.
+F Anoche me comí pollo y me bebí vino. => Anoche comí pollo y bebí vino. / Anoche comí pollo y tomé vino. / Anoche me comí un pollo y me bebí un vino. | With me, say how much: me comí un pollo. If not, comí pollo.
+P Write a short formal note that refers to its own text (más arriba, más abajo, como se explicó) and is signed as el que suscribe, la que suscribe or los abajo firmantes. || Los abajo firmantes hacen constar su desacuerdo con el cierre de la biblioteca. Como se explicó más arriba, el horario nuevo deja por fuera a quienes trabajan. Más abajo se propone una solución. || refers to its own text :: más (?:arriba|abajo|adelante)|hasta aquí || who signs :: (?:l[oa]s? que suscriben?|el que suscribe|abajo firmantes?)
+
+# dc-focalizacion-c1
+T You have no idea how hungry I am. (No sabes...) => No sabes el hambre que tengo. / No sabes el hambre que tengo. / No te imaginas el hambre que tengo.
+T You have no idea how tired they are. (women) => No sabes lo cansadas que están. / No [sabes|te imaginas] lo cansadas que están (ellas).
+T How well you cook! (to a friend, ¡Lo...!) => ¡Lo bien que cocinas! / ¡Lo bien que cocinas tú!
+T Wherever can I have put my glasses? (¡Dónde habré...!) => ¡Dónde habré dejado las gafas! / ¿Dónde habré [dejado|puesto|metido] las gafas? / ¡Dónde habré [dejado|puesto|metido] [las|mis] gafas! / ¿Dónde habré [dejado|puesto|metido] mis gafas?
+T At least he called, which is something. => Al menos llamó, que ya es algo. / [Al menos|Por lo menos] llamó, [que ya es algo|lo cual ya es algo|lo que ya es algo].
+R Make it stronger with lo... que: Estos niños son muy traviesos. (No sabes...) => No sabes lo traviesos que son estos niños. / No sabes lo traviesos que son.
+R Make it stronger with la gente que: Había mucha gente en el concierto. (No sabes...) => No sabes la gente que había en el concierto.
+P Tell a friend about a trip or a party and make them feel it: how cold or hot it was, how many people there were, how well or badly something went. Use el or la + noun + que and lo + adjective or adverb + que. || No sabes el calor que hacía en Barranquilla, ni la gente que había en la calle. ¡Y lo bien que bailan! No te imaginas lo cansado que llegué al hotel. || el or la + noun + que :: (?:sabes|imaginas|¡)\s*(?:el|la|los|las) [a-záéíóúñ]+ (?:de \S+ )?que || lo + adjective or adverb + que :: \blo [a-záéíóúñ]+ que
+
+# dc-rematizacion-tematizacion-c1
+T Not even my mother knows. (Ni siquiera...) => Ni siquiera mi mamá lo sabe. / Ni siquiera mi [mamá|madre] (lo) sabe. / No lo sabe ni (siquiera) mi [mamá|madre].
+T I don't know who Marta called. => No sé a quién llamó Marta. / No sé a quién [llamó|ha llamado] Marta.
+T If anyone told the truth, it was you. (to a friend) => Si alguien dijo la verdad, fuiste tú. / Si alguien [dijo|contó] la verdad fuiste tú. / Si alguien ha dicho la verdad, [fuiste|has sido] tú.
+T Who paid? Yesid paid. => ¿Quién pagó? Pagó Yesid. / ¿Quién pagó? Yesid pagó. / ¿Quién pagó? Yesid.
+R Start with La carta: Escribí la carta anoche. => La carta la escribí anoche.
+R Start with Café: No tomo café después de las seis. => Café no tomo después de las seis. / Café, no tomo después de las seis.
+F Los platos lavó Andrés, pero no sé a quién Andrés prestó la olla. => Los platos los lavó Andrés, pero no sé a quién le prestó Andrés la olla. / Los platos los lavó Andrés, pero no sé a quién le prestó la olla Andrés. / Los platos los lavó Andrés, pero no sé a quién prestó Andrés la olla. | The object first takes los; after a quién the subject follows the verb.
+P Say who does what in your house. Put the thing first each time (El almuerzo lo hace...), include one thing nobody does, and say who is not even asked. || El almuerzo lo hace mi pareja y las cuentas las llevo yo. Plantas no tenemos, porque a nadie le gusta regarlas. Ni siquiera el gato ayuda. || two things first, with lo, la, los or las :: (?:el|la|los|las|mis?|nuestr[oa]s?) [^,.]{2,25} l[oa]s? [a-záéíóúñ]+[\s\S]*(?:el|la|los|las|mis?|nuestr[oa]s?) [^,.]{2,25} l[oa]s? [a-záéíóúñ]+ || ni siquiera :: ni siquiera
+
+# dc-mantenimiento-referente-c1
+T Noise, traffic, pollution: all of this affects our health. => Ruido, tráfico, contaminación: todo ello afecta nuestra salud. / Ruido, tráfico, contaminación: todo [ello|esto|eso] afecta (a) [nuestra|la] salud. / El ruido, el tráfico, la contaminación: todo [ello|esto|eso] afecta (a) [nuestra|la] salud.
+T The company signed a contract. Said contract ends in June. (formal) => La empresa firmó un contrato. Dicho contrato termina en junio. / La [empresa|compañía] firmó un contrato. [Dicho|El mencionado|El citado] contrato [termina|vence|finaliza] en junio.
+T My mother never said such a thing. => Mi mamá nunca dijo tal cosa. / Mi [mamá|madre] [nunca|jamás] dijo [tal cosa|algo así|una cosa así]. / Mi [mamá|madre] no dijo [nunca|jamás] tal cosa.
+T My car is red. Laura's is green. => Mi carro es rojo. El de Laura es verde.
+R Replace the second terremoto with a general noun (La ... causó): Un terremoto sacudió la costa. El terremoto causó muchos daños. => Un terremoto sacudió la costa. La catástrofe causó muchos daños. / Un terremoto sacudió la costa. La tragedia causó muchos daños. / Un terremoto sacudió la costa. La sacudida causó muchos daños.
+R Use estos and aquellas: Hablaron abogadas y vecinos. Los vecinos parecían cansados y las abogadas, seguras. => Hablaron abogadas y vecinos. Estos parecían cansados y aquellas, seguras. / Hablaron abogadas y vecinos. Estos parecían cansados y aquellas seguras.
+P Write three or four sentences of a news report about a problem in a city. Refer back without repeating the same noun: use dicho or tal, todo ello or esto, and one other noun. || El jueves, un incendio destruyó dos casas del centro. El siniestro empezó en una cocina y dejó a tres familias sin hogar. Dichas familias pasaron la noche en un colegio. Todo ello ha vuelto a abrir el debate sobre los bomberos. || dicho or tal + noun :: \b(?:dich[oa]s?|tal(?:es)?) [a-záéíóúñ]{3,} || todo ello, esto or eso :: (?:todo ello|todo esto|todo eso|\besto\b|\beso\b)
+
+# gr-sub-adv-causales-c1
+T Given that you're here, help me. (to a friend) => Ya que estás aquí, ayúdame. / [Ya que|Como|Puesto que|Dado que] estás [aquí|acá], ayúdame.
+T The flight was cancelled because of the fog. (debido a) => El vuelo se canceló debido a la niebla. / El vuelo [se canceló|fue cancelado] debido a [la niebla|la neblina|que había niebla|que había neblina]. / Cancelaron el vuelo debido a la [niebla|neblina]. / Debido a la [niebla|neblina], [cancelaron el vuelo|se canceló el vuelo|el vuelo se canceló].
+T Thanks to the fact that you told me, I arrived on time. (to a friend) => Gracias a que me avisaste, llegué a tiempo. / Gracias a que me [avisaste|dijiste|lo dijiste], llegué a tiempo. / Llegué a tiempo gracias a que me [avisaste|dijiste].
+T I'm only telling you because you're my friend. (to a man) => Te lo digo solo porque eres mi amigo. / Solo te lo digo porque eres mi amigo. / Te lo cuento solo porque eres mi amigo.
+R Start with the cause and the neutral word: Me fui a la casa porque estaba cansada. => Como estaba cansada, me fui a la casa. / Como estaba cansada, me fui para la casa.
+P Explain why you live where you live. Give a good reason (gracias a que), a bad one (por culpa de que) and a neutral one (como, ya que or puesto que). || Como mi trabajo queda en el centro, vivo en un apartamento pequeño cerca de la oficina. Gracias a que voy caminando, ahorro mucho en transporte. Por culpa de que la calle tiene bares, no duermo los viernes. || a good reason: gracias a :: gracias a (?:que|l) || a bad one: por culpa de :: por culpa de (?:que|l) || a neutral one :: (?:\bcomo\b|ya que|puesto que|dado que|debido a)
+
+# gr-sub-adv-comparativas-c1
+T The trip cost more than I expected. => El viaje costó más de lo que esperaba. / El viaje (me) [costó|salió] más (caro) de lo que (yo) esperaba.
+T There were more people than we thought. => Había más gente de la que pensábamos. / Había más gente de [la que|lo que] [pensábamos|creíamos]. / Había más personas de las que [pensábamos|creíamos].
+T The more I read it, the less I understand it. => Cuanto más lo leo, menos lo entiendo. / [Cuanto más|Entre más|Mientras más] lo leo, menos lo entiendo.
+T He talks to me as if I were a child. => Me habla como si fuera un niño. / Me habla [como si|igual que si] (yo) [fuera|fuese] [un niño|una niña].
+T She's not so busy that she can't call you. (como para) => No está tan ocupada como para no llamarte. / No está tan ocupada como para no poder llamarte. / No está tan ocupada como para no [llamarlo|llamarla].
+R Say it with tan... como: Es inteligente y desordenada en la misma medida. => Es tan inteligente como desordenada. / Es tan desordenada como inteligente.
+F Ganó más votos que había esperado y habla como si ya es alcalde. => Ganó más votos de los que había esperado y habla como si ya fuera alcalde. / Ganó más votos de los que había esperado y habla como si ya fuese alcalde. / Ganó más votos de lo que había esperado y habla como si ya fuera alcalde. | Before a verb, than is de los que; como si + imperfect subjunctive.
+P Compare your job or studies now with what you expected. Use more or less... than (de lo que), the more... the more, and como si. || Mi trabajo es más interesante de lo que pensaba, aunque pagan menos de lo que esperaba. Cuanto más conozco a mis compañeros, más me gusta. Mi jefe, eso sí, habla como si todos fuéramos sus hijos. || de lo que, del que, de la que + verb :: (?:más|menos|mejor|peor|mayor|menor)[^.]*\b(?:de lo que|del que|de la que|de l[oa]s que) || cuanto más or entre más :: (?:cuanto|entre|mientras) (?:más|menos|mejor) || como si + imperfect subjunctive :: como si [^.]*(?:ra|ras|ran|ramos|ríamos|se|sen|semos)\b
+
+# gr-sub-adv-concesivas-c1
+T Whatever happens, don't tell anyone. (to a friend) => Pase lo que pase, no se lo digas a nadie. / Pase lo que pase, no le [digas|cuentes] a nadie. / Pase lo que pase, no se lo [digas|cuentes] a nadie.
+T However much he insists, I'm not going to sign. => Por más que insista, no voy a firmar. / Por [más|mucho] que insista, no [voy a firmar|firmo|firmaré].
+T Wherever you go, take your ID card. (to a friend) => Vayas donde vayas, lleva la cédula. / Vayas [donde|adonde|a donde] vayas, [lleva|llévate] [la|tu] cédula.
+T Not even if they paid me would I live there. => Ni siquiera si me pagaran viviría allá. / Ni (siquiera) si me [pagaran|pagasen] viviría [ahí|allí|allá]. / Ni aunque me pagaran viviría [ahí|allí|allá].
+T They didn't hire her even though she had the best exam. (aun cuando) => No la contrataron aun cuando tenía el mejor examen. / No la contrataron [aun cuando|aunque|a pesar de que] tenía el mejor examen. / Aun cuando tenía el mejor examen, no la contrataron.
+R Say it with Digan...: No importa lo que digan, voy a hacer ese viaje. => Digan lo que digan, voy a hacer ese viaje. / Digan lo que digan, pienso hacer ese viaje.
+R Make it formal with Si bien: Aunque reconoció el error, no pidió perdón. => Si bien reconoció el error, no pidió perdón.
+P Defend a decision you have made that other people criticise. Grant them one point (si bien or aun cuando + indicative), and show you won't change your mind (digan lo que digan, por más que + subjunctive). || Si bien es cierto que gano menos que antes, no me arrepiento de haber dejado la oficina. Por más que mi familia insista, no voy a volver. Digan lo que digan, ahora duermo tranquilo. || grant a point: si bien or aun cuando :: (?:si bien|aun cuando|incluso cuando|aunque) || por más que or por mucho que + subjunctive, or a pair like pase lo que pase :: (?:por (?:más|mucho) que|(\b[a-záéíóúñ]+) (?:lo que|cuando|donde|quien|como) \1)
+
+# gr-sub-adv-condicionales-c1
+T I'll lend it to you, provided you take care of it. (to a friend; the car) => Te lo presto, siempre que lo cuides. / Te lo [presto|prestaré|voy a prestar], [siempre que|siempre y cuando|con tal de que] lo cuides. / Te lo presto [siempre que|siempre y cuando|con tal de que] lo cuides.
+T We're not going unless you come with us. (to a friend, a menos que) => No vamos a menos que vengas con nosotros. / No vamos [a menos que|a no ser que] (tú) vengas con nosotros. / No [iremos|vamos a ir] [a menos que|a no ser que] vengas con nosotros. / No vamos [a menos que|a no ser que] nos acompañes.
+T If I had known, I wouldn't have come. => Si lo hubiera sabido, no habría venido. / Si (lo) [hubiera|hubiese] sabido, no [habría|hubiera] venido.
+T In case of doubt, ask the secretary. (formal) => En caso de duda, pregúntele a la secretaria. / En caso de duda, [pregúntele a|consulte a|consulte con|pregunte a] la secretaria. / En caso de dudas, [pregúntele a|consulte a|consulte con] la secretaria.
+T I go out every day, except if it rains. (menos si) => Salgo todos los días, menos si llueve. / Salgo todos los días, [menos|excepto|salvo] [si|cuando] llueve.
+R Say it with a gerund: Si sales más temprano, llegas a tiempo. => Saliendo más temprano, llegas a tiempo. / Saliendo más temprano llegarás a tiempo.
+R Friends say it with the present; write it for a letter (hubiera): Si llegas un minuto antes, ves todo el partido. => Si hubieras llegado un minuto antes, habrías visto todo el partido. / Si hubieras llegado un minuto antes, hubieras visto todo el partido. / Si hubieras llegado un minuto antes, habrías podido ver todo el partido.
+F Si tendría plata, viajaría, a menos que mi jefe no me da permiso. => Si tuviera plata, viajaría, a menos que mi jefe no me diera permiso. / Si tuviera plata, viajaría, a menos que mi jefe no me dé permiso. / Si tuviese plata, viajaría, a menos que mi jefe no me diera permiso. | Si + imperfect subjunctive; a menos que + subjunctive.
+P A friend wants to borrow your flat for a month. Set your conditions: provided that, unless, and in case something happens. Finish with what you would have done if they had asked you last year. || Te lo presto, siempre que riegues las matas. No puedes hacer fiestas, a menos que los vecinos estén de acuerdo. En caso de que se dañe algo, llama a mi hermana. Si me lo hubieras pedido el año pasado, te habría dicho que no. || provided that + subjunctive :: (?:siempre que|siempre y cuando|con tal de que) || unless + subjunctive :: (?:a menos que|a no ser que|excepto que|salvo que) || in case :: en caso de || hubiera + participle, and what would have happened :: hubier[a-zá]* [\s\S]*(?:habr[íi]a|hubiera)
+
+# gr-sub-adv-consecutivas-c1
+T She was so shy that she never spoke. => Era tan tímida que nunca hablaba. / Era tan tímida que no hablaba nunca. / Era tan tímida que [jamás|nunca] [hablaba|habló].
+T There was no evidence; hence they let him go. (de ahí que) => No había pruebas; de ahí que lo soltaran. / No [había|hubo] pruebas, de ahí que lo [soltaran|dejaran ir|liberaran|dejaran libre]. / No había pruebas; de ahí que lo [dejaran ir|liberaran|dejaran libre].
+T He knows enough for them to choose him. (como para que) => Sabe tanto como para que lo elijan. / Sabe [tanto|lo suficiente|lo bastante] como para que lo [elijan|escojan].
+T They didn't agree; consequently, there will be another meeting. (formal) => No se pusieron de acuerdo; por consiguiente, habrá otra reunión. / No se pusieron de acuerdo; [por consiguiente|consecuentemente|así pues|por lo tanto|por tanto|en consecuencia], [habrá|va a haber] otra [reunión|asamblea]. / No llegaron a un acuerdo; [por consiguiente|consecuentemente|así pues|por lo tanto|por tanto|en consecuencia], [habrá|va a haber] otra [reunión|asamblea].
+R Say it with tal: Tiene un genio muy fuerte y no hay quien lo aguante. => Tiene tal genio que no hay quien lo aguante. / Tiene un genio tal que no hay quien lo aguante.
+R Say it with de ahí que: Las cartas eran privadas, así que Rosa las guardó bajo llave. => Las cartas eran privadas; de ahí que Rosa las guardara bajo llave. / Las cartas eran privadas, de ahí que Rosa las guardara bajo llave. / Las cartas eran privadas, de ahí que Rosa las guardase bajo llave.
+P Explain how a place or a company you know got to where it is today. Use a result with tanto or tan... que, one with de ahí que + subjunctive, and one with por consiguiente or así pues. || El mercado del barrio perdió tantos clientes que cerraron la mitad de los puestos. Nadie arregló el techo; de ahí que la gente prefiriera el supermercado. Los vendedores se quedaron sin ahorros y, por consiguiente, tuvieron que pedir un préstamo. || so much that :: \b(?:tan|tant[oa]s?|tal(?:es)?)\b[^.;]* que || de ahí que + subjunctive :: @subjunctiveAfter trigger=de_ahí_que || a formal so :: (?:por consiguiente|consecuentemente|así pues|por lo tanto|en consecuencia)
+
+# gr-sub-adv-lugar-modo-c1
+T We'll have dinner wherever you want. (to a friend) => Cenamos donde quieras. / [Cenamos|Comemos|Cenaremos|Vamos a cenar|Comeremos] donde (tú) quieras.
+T He walks as if his back hurt. => Camina como si le doliera la espalda. / Camina como si le [doliera|doliese] la espalda.
+T She looked at me as if nothing had happened. => Me miró como si nada hubiera pasado. / Me miró como si [nada hubiera|no hubiera] pasado (nada). / Me miró como si nada. / Me [miró|miraba] como si nada [hubiera|hubiese] [pasado|ocurrido].
+T She explained it in such a way that the children would understand. => Lo explicó de modo que los niños entendieran. / Lo explicó de [modo|manera|forma] que [los niños entendieran|entendieran los niños|los niños lo entendieran].
+R Say it with como si: Parece que no tiene idea. (Hace...) => Hace como si no tuviera idea. / Hace como si no tuviese idea.
+P Describe someone who pretends: what they act as if they were, what they speak as if had happened, and how you answer them (in such a way that..., as..., the way...). || Mi vecino habla como si fuera el dueño del edificio y saluda como si nunca hubiera roto mi ventana. Yo le contesto de modo que entienda que no tengo afán de pelear, tal como me enseñó mi abuela. || como si + imperfect subjunctive :: como si [^.]*(?:ra|ras|ran|ramos|se)\b || como si + hubiera + participle :: como si [^.]*hubier[a-z]+ || de modo que + subjunctive, or como + what someone did :: (?:de (?:modo|manera|forma) que|\bcomo (?:me|le|nos|lo|la)\b)
+
+# gr-sub-adv-finales-c1
+T He's too clever not to notice. => Es demasiado listo para no darse cuenta. / Es demasiado [listo|inteligente|vivo] (como) para no [darse cuenta|notarlo].
+T Not bad for a beginner. (No está mal...) => No está mal para un principiante. / No está mal para [ser un principiante|ser principiante|una principiante].
+T I wrote it down so that nobody would forget it. => Lo anoté para que nadie lo olvidara. / Lo [anoté|escribí|apunté] para que nadie [lo olvidara|lo olvidase]. / Lo anoté para que a nadie se le olvidara.
+T Why do I bother if nobody reads my emails? (¿Para qué...?) => ¿Para qué me molesto si nadie lee mis correos? / ¿Para qué me [molesto|esfuerzo] si nadie [lee mis correos|me lee los correos]?
+T To be honest, the film bored me. => Para ser sincero, la película me aburrió. / Para ser [sincero|sincera|honesto|honesta|franco|franca|sinceros], la película me aburrió. / La película, para ser [sincero|sincera], me aburrió.
+R Make it formal with a fin de que: Lo publicamos para que todos lo sepan. => Lo publicamos a fin de que todos lo sepan. / Lo publicamos con el fin de que todos lo sepan.
+R Say it with como para: Es bastante mayor y lo entiende. (Es lo bastante...) => Es lo bastante mayor como para entenderlo.
+F Le cuento esto para que sabe la verdad y para usted no se preocupa. => Le cuento esto para que sepa la verdad y para que no se preocupe. / Le cuento esto para que sepa la verdad y no se preocupe. / Le cuento esto para que sepa la verdad y para que usted no se preocupe. | Someone else: para que + subjunctive.
+P Write to your building's administrator, formally. Say why you're writing (con el fin de que or a fin de que), judge the last repair considering what it cost (para + infinitive), and say what is too late or not enough to do. || Le escribo con el fin de que se revise el ascensor. Para haber costado tanto, la reparación de mayo duró muy poco. Es demasiado tarde para reclamarle a la empresa, pero no lo bastante como para cambiarla. || so that, formal, + subjunctive :: (?:con el fin de que|a fin de que|con el propósito de que) || considering: para + infinitive :: \bpara (?:haber|ser|tener|estar|costar|llevar) || too... to, or enough to :: (?:demasiado[^.]* para|lo (?:bastante|suficiente(?:mente)?)[^.]* (?:como )?para|como para)
+
+# gr-sub-adv-temporales-c1
+T As soon as I arrive, I'll call you. (to a friend) => En cuanto llegue, te llamo. / [En cuanto|Apenas|Tan pronto como|Tan pronto] llegue, te [llamo|llamaré|voy a llamar].
+T I'll stay as long as there's coffee. => Me quedo mientras haya café. / [Me quedo|Me quedaré] mientras haya café.
+T Let's leave before it rains. => Vámonos antes de que llueva. / [Vámonos|Vamos|Salgamos] antes de que [llueva|empiece a llover|se ponga a llover].
+T As the trial moves forward, we will learn more. (A medida que) => A medida que avance el juicio, sabremos más. / [A medida que|Conforme|Según] [avance el juicio|el juicio avance], [sabremos|iremos sabiendo|vamos a saber] más.
+R Put it in the future: Cuando termino el informe, se lo mando. => Cuando termine el informe, se lo mandaré. / Cuando termine el informe, se lo [mando|voy a mandar|enviaré].
+R Make it formal with Tras: Después de hablar con la jueza, firmó. => Tras hablar con la jueza, firmó. / Tras haber hablado con la jueza, firmó.
+P Tell someone how you will learn something difficult this year. Use en cuanto or cuando + subjunctive, a medida que + subjunctive, hasta que, and something you would rather do than give up (antes de...). || En cuanto tenga tiempo, voy a empezar a tocar el tiple. A medida que aprenda acordes, iré sacando canciones, y no voy a parar hasta que toque una entera. Antes de rendirme, vendo el televisor. || en cuanto + subjunctive :: @subjunctiveAfter trigger=en_cuanto || a medida que or conforme :: (?:a medida que|conforme|según) || hasta que :: hasta que || antes de :: antes de
+
+# gr-sub-sustantivas-c1
+T He claims to have seen you. (to a friend, infinitive) => Afirma haberte visto. / [Afirma|Asegura|Dice] haberte visto.
+T The fact that they don't answer worries me. => El hecho de que no contesten me preocupa. / [El hecho de que|El que|Que] no [contesten|respondan] me preocupa. / Me preocupa [el hecho de que|que] no [contesten|respondan].
+T She asked him to leave the room. => Le pidió que saliera de la sala. / Le pidió que [saliera|se saliera] [de la sala|del cuarto|del salón|de la habitación]. / Le pidió salir [de la sala|del cuarto|del salón|de la habitación].
+T The fear of failing paralyses us. => El miedo a fracasar nos paraliza. / El [miedo|temor] [a|de] fracasar nos paraliza.
+T The fact that you came shows that you care. (to a friend, importar) => Que hayas venido demuestra que te importa. / [Que|El hecho de que|El que] [hayas venido|vinieras] [demuestra|muestra|prueba] que [te importa|te importamos].
+R Say it with an infinitive: Reconoció que se había equivocado. => Reconoció haberse equivocado.
+R Start with Que: Mintió, y eso demuestra que tiene miedo. => Que haya mentido demuestra que tiene miedo. / Que mintiera demuestra que tiene miedo. / El que haya mentido demuestra que tiene miedo.
+F Quiero ella hablar con el juez, porque el hecho de que no llama me preocupa. => Quiero que ella hable con el juez, porque el hecho de que no llame me preocupa. | Someone else: que + subjunctive. El hecho de que + subjunctive.
+P Write about a public figure: what they claim (infinitive), what the fact that they did something shows (que + subjunctive, then indicative), and a fear or a habit of theirs. || El alcalde asegura haber cumplido todas sus promesas. Que todavía no haya abierto el hospital demuestra que no es así. Su costumbre de llegar tarde y su miedo a perder votos explican el resto. || what they claim, with an infinitive :: (?:afirm|asegur|dic|dij|reconoc|neg|nieg|cre)[a-záéíóú]* (?:haber|ser|tener|estar|conocer|saber|querer)[a-z]* || the fact that: que + subjunctive, then demuestra que or implica que :: (?:que|de que) [^.]*(?:demuestra|implica|prueba|refleja|muestra|significa) que || a fear, wish or habit + preposition + infinitive :: (?:miedo|temor|costumbre|deseo|idea|manía) (?:a|de) \S+[aeií]r(?:se|lo|la|le)?\b
+
+# gr-sub-adjetivas-relativo-c1
+T The girl whose brother sings lives here. => La muchacha cuyo hermano canta vive aquí. / La [muchacha|chica|niña] cuyo hermano canta vive [aquí|acá].
+T He asked me how much I earn, which annoyed me. (cosa que) => Me preguntó cuánto gano, cosa que me molestó. / Me preguntó cuánto [gano|ganaba], [cosa que|lo que|lo cual] me molestó.
+T Take as many as you need. (the books, to a friend, cuantos) => Toma cuantos necesites. / [Toma|Llévate|Coge|Lleva] cuantos necesites.
+T This is the house I think they sold. => Esta es la casa que creo que vendieron. / Esta es la casa que [creo|pienso] que vendieron.
+T The idea of yours that I liked most was the first one. (to a friend) => La idea tuya que más me gustó fue la primera. / La idea tuya que más me gustó [fue|es] la primera.
+R Join them with cuyo: Es un escritor famoso. Sus novelas pasan en Cali. => Es un escritor famoso cuyas novelas pasan en Cali. / Es un escritor famoso, cuyas novelas pasan en Cali.
+R Say it with cuanto: Come todo lo que quieras. => Come cuanto quieras.
+F Nosotros, los que trabajaron todo el año, pedimos que lean mi carta que les mandé. => Nosotros, los que trabajamos todo el año, pedimos que lean la carta mía que les mandé. / Nosotros, los que trabajamos todo el año, pedimos que lean la carta que les mandé. / Nosotros, los que hemos trabajado todo el año, pedimos que lean la carta que les mandé. | Nosotros takes trabajamos; with que, the possessive goes after the noun.
+P Recommend a writer, a singer or a film director. Use cuyo or cuya, a comment on a whole sentence (lo cual or cosa que), and cuanto or todo lo que. || Les recomiendo a Piedad Bonnett, cuyos poemas se leen en todo el país. Habla de la muerte sin dramatismo, cosa que admiro. Lean cuanto encuentren de ella. || cuyo, cuya, cuyos or cuyas :: \bcuy[oa]s?\b || lo cual or cosa que :: (?:lo cual|cosa que|, lo que) || cuanto or todo lo que :: (?:\bcuant[oa]s?\b|todo lo que)
+
+# gr-relativos-c1
+T What worries me is the silence. => Lo que me preocupa es el silencio. / El silencio es lo que me preocupa.
+T They raised the rent, which nobody expected. => Subieron el arriendo, lo cual nadie esperaba. / [Subieron|Nos subieron] el [arriendo|alquiler], [lo cual|lo que|cosa que] nadie (se) esperaba.
+T The neighbours, who had signed the letter, did not come. (formal) => Los vecinos, quienes habían firmado la carta, no vinieron. / Los vecinos, [quienes|que|los cuales] habían firmado la carta, no [vinieron|asistieron].
+T The table on which she wrote is still there. (formal) => La mesa sobre la cual escribía sigue allí. / La mesa [sobre|en] la [cual|que] escribía [sigue|todavía está] [ahí|allí|allá].
+R Join them with los cuales: Son amigos de la infancia. Viajé con ellos a Leticia. => Son amigos de la infancia con los cuales viajé a Leticia. / Son amigos de la infancia, con los cuales viajé a Leticia.
+P Write about a decision in your town that people talk about. Comment on it with lo cual, use el cual or la cual after a preposition, and finish with a sentence that begins with Quien or Lo que. || El alcalde cerró la avenida los domingos, lo cual enojó a los comerciantes. Hay una plaza en la cual ahora juegan los niños. Quien no la haya visto llena no entiende por qué la gente defiende la medida. || lo cual or lo que, about the whole sentence :: , lo (?:cual|que) || el cual, la cual after a preposition :: (?:en|con|de|por|para|sobre|según|a) (?:el|la|los|las) (?:cual|cuales)|(?:al|del) cual || a sentence that begins with Quien or Lo que :: (?:^|[.!?]\s+)(?:Quien(?:es)?|Lo que)\b
+
+# gr-articulo-definido-c1
+T Answer me as soon as you can. (to a friend, lo antes) => Contéstame lo antes que puedas. / [Contéstame|Respóndeme] lo antes [que puedas|posible]. / [Contéstame|Respóndeme] lo más pronto [que puedas|posible].
+T The face he pulled! => ¡La cara que puso! / ¡La cara que hizo!
+T It worries me that they haven't called. (el que) => Me preocupa el que no hayan llamado. / Me preocupa (el) que no [hayan llamado|llamen|llamaran].
+T She goes out with the few friends she has left. => Sale con los pocos amigos que le quedan. / Sale con [los pocos amigos|las pocas amigas] que le quedan.
+R Make it stronger with lo: ¡Qué mal cantaron! => ¡Lo mal que cantaron!
+P Complain about a concert, a match or a meeting in four lines: two exclamations (lo... que, la... que), the usual problem (hay el... de siempre), and what worries you (el que + subjunctive). || ¡Lo mal que sonaba el micrófono! ¡Y la cara que puso el público! En ese teatro hay el desorden de siempre. Me preocupa el que nadie haya pedido disculpas. || lo + adjective or adverb + que :: \blo [a-záéíóúñ]+ que || el or la + noun + que, as an exclamation :: ¡[^!]*\b(?:el|la|los|las) [a-záéíóúñ]+ que || el que + subjunctive :: \bel que (?:no )?(?:\S+ )?(?:hay|se |sea|est|teng|pued|quier|lleg|dig|hag|veng|pas|cobr|nadie)
+
+# gr-articulo-indefinido-c1
+T A certain Ramírez called. => Llamó un tal Ramírez. / Un tal Ramírez llamó. / Te llamó un tal Ramírez.
+T Your mother is a lovely person. (un encanto, to a friend) => Tu mamá es un encanto de persona. / Tu [mamá|madre] es un encanto (de persona).
+T They have a Botero in the living room. => Tienen un Botero en la sala.
+T She has a really striking voice. (que impresiona) => Tiene una voz que impresiona. / Tiene una voz impresionante.
+T We heard a Shakira at her best. (en su mejor momento) => Escuchamos a una Shakira en su mejor momento. / [Escuchamos|Oímos] (a) una Shakira en su mejor momento.
+R Say it with un lujo de: Es una casa muy lujosa. => Es un lujo de casa.
+F Un jaguar está en peligro de extinción. Lo dijo tal Méndez, un biólogo. => El jaguar está en peligro de extinción. Lo dijo un tal Méndez, un biólogo. / El jaguar está en peligro de extinción. Lo dijo un tal Méndez, biólogo. | The whole species: el jaguar. A certain Méndez: un tal Méndez.
+P Write a short review of an exhibition, concert or film in Colombia: name a work by its maker (un Botero), praise something with una... que, describe a person with un... de persona, and mention someone nobody knows (un tal, una tal). || En la sala tres hay un Obregón enorme, con unos azules que quitan el aliento. La guía, un encanto de persona, lo explicó sin afán. Lo malo fue la charla de un tal Peláez, que no dejó hablar a nadie. || a work by its maker: un or una + surname :: \buna? [A-ZÁÉÍÓÚÑ][a-záéíóúñ]+ || un tal or una tal :: \buna? tal || un... de persona, casa, lugar :: \buna? [a-záéíóúñ]+ de (?:persona|casa|lugar|sitio|ciudad|hombre|mujer|película|libro|voz)
+
+# gr-genero-sustantivos-c1
+T The order came from the capital. (a command) => La orden llegó de la capital. / La orden [llegó|vino] [de|desde] la capital.
+T The priest says there is no cure. => El cura dice que no hay cura. / El [cura|padre|sacerdote] dice que no [hay|existe|tiene] cura.
+T Put the papers in order. (formal) => Ponga los papeles en orden. / [Ponga|Coloque|Deje] los papeles en orden. / Ordene los papeles.
+T She has a scar on her forehead. => Tiene una cicatriz en la frente.
+T They need capital to open the shop. => Necesitan capital para abrir la tienda. / Necesitan un capital para abrir la tienda. / Necesitan capital para abrir [el negocio|el local].
+T A comma is missing here. => Aquí falta una coma. / Falta una coma [aquí|acá].
+F El fruto que más me gusta es el mango, y en la huerta de atrás corto el leño para el fuego. => La fruta que más me gusta es el mango, y en la huerta de atrás corto la leña para el fuego. | La fruta, to eat; la leña, firewood.
+P Write four sentences with four of these, so that the meaning is clear: el orden, la orden, el capital, la capital, el cura, la cura, el corte, la corte, el frente, la frente, el coma, la coma. || La corte dio la orden de devolver el terreno. El capital lo había puesto un empresario de la capital. Cuando el cura del pueblo lo supo, se llevó la mano a la frente. || four of the words :: (?:\b(?:órden(?:es)?|orden|órdenes|capital|cura|corte|frente|coma)\b[\s\S]*?){4}
+
+# gr-numero-sustantivos-c1
+T The two regimes fell in the same year. => Los dos regímenes cayeron el mismo año. / Los dos regímenes cayeron en el mismo año. / Ambos regímenes cayeron (en) el mismo año.
+T She left him out of jealousy. (por...) => Lo dejó por celos. / Lo abandonó por celos. / Ella lo dejó por celos.
+T They found the remains of a ship. => Encontraron los restos de un barco. / [Encontraron|Hallaron] (los) restos de un barco.
+T The Garcías have invited us to lunch. => Los García nos invitaron a almorzar. / Los García nos [invitaron|han invitado] [a almorzar|al almuerzo].
+T His characters are very different. (the two brothers, el carácter) => Sus caracteres son muy diferentes. / Sus caracteres son muy distintos.
+T The police put the handcuffs on him. => La policía le puso las esposas. / Los policías le pusieron las esposas. / La policía lo esposó.
+R Put it in the plural: El club organizó un mitin. => Los clubes organizaron unos mítines. / Los clubes organizaron mítines. / Los clubs organizaron unos mítines. / Los clubs organizaron mítines. / Los clubes organizaron varios mítines.
+F Los Pérezes guardan los especimenes en dos jovenes museos. => Los Pérez guardan los especímenes en dos jóvenes museos. / Los Pérez guardan los especímenes en dos museos jóvenes. | A surname stays the same; especímenes, jóvenes.
+P Write three or four sentences about history or science, using four of these: regímenes, especímenes, caracteres, estándares, clubes, mítines, los restos, los celos, los + surname. || En los mítines de aquellos años, los López y los Gómez se disputaban el pueblo. Los dos regímenes cayeron, y de aquella época solo quedan los restos de una estatua. Los celos entre las dos familias, en cambio, siguen vivos. || four of the words :: (?:(?:regímenes|especímenes|caracteres|estándares|clube?s|mítines|restos|celos|\blos [A-ZÁÉÍÓÚÑ])[\s\S]*?){4}
+
+# gr-demostrativos-c1
+T Those were the days! (¡Qué tiempos...!) => ¡Qué tiempos aquellos!
+T What you're implying isn't true. (to a friend) => Eso que insinúas no es cierto. / Eso que insinúas no es verdad. / [Lo que|Esto que] insinúas no es [cierto|verdad].
+T We visited a museum and two churches. The latter were closed; the former was free. => Visitamos un museo y dos iglesias. Estas estaban cerradas; aquel era gratis. / Visitamos un museo y dos iglesias. Estas estaban cerradas [y|;|,] aquel era [gratis|gratuito].
+T What ideas you have! (¡Qué ideas estas...!) => ¡Qué ideas estas que tienes! / ¡Qué ideas (estas) que tienes! / ¡Qué ideas [las tuyas|tienes]! / ¡Qué ideas estas tuyas!
+R Use este and aquella: Hablamos de la jueza y del fiscal. El fiscal duda; la jueza, no. => Hablamos de la jueza y del fiscal. Este duda; aquella, no. / Hablamos de la jueza y del fiscal. Este duda, aquella no.
+P Reply to someone who says life was better fifty years ago. Dismiss one point (eso que dices), compare two things without repeating them (este, aquel), and finish with a nostalgic exclamation of your own. || Eso que dices del aire limpio no es cierto: en el centro quemaban carbón. Antes había tranvía y ahora hay buses; aquel era lento, pero estos contaminan. ¡Qué tardes aquellas, eso sí, cuando la calle era nuestra! || eso que + verb :: eso que [a-záéíóúñ]+ || este or estos and aquel or aquellos for the latter and the former :: (?:\best[eoa]s?\b[^]*\baquel(?:l[oa]s?)?\b|\baquel(?:l[oa]s?)?\b[^]*\best[eoa]s?\b) || an exclamation with the demonstrative last :: ¡Qué [a-záéíóúñ]+ (?:aquel(?:l[oa]s?)?|est[eoa]s?|es[eoa]s?)
+
+# gr-posesivos-c1
+T This exam is quite difficult. (tener su...) => Este examen tiene su dificultad. / Este examen tiene sus dificultades. / Este examen tiene lo suyo. / Este examen tiene su [complicación|ciencia].
+T Cooking is not my thing. (lo mío) => Cocinar no es lo mío. / Lo mío no es cocinar. / La cocina no es lo mío. / Lo mío no es la cocina.
+T They had a hard time that year. (lo suyo) => Pasaron lo suyo ese año. / Ese año pasaron lo suyo. / [Ese|Aquel] año [pasaron|sufrieron] lo suyo. / [Pasaron|Sufrieron] lo suyo [ese|aquel] año.
+T She's minding her own business, as always. => Está a lo suyo, como siempre. / Ella está a lo suyo, como siempre. / Está en lo suyo, como siempre. / Anda en lo suyo, como siempre.
+T I like your sister: she's one of my sort. (to a friend) => Me cae bien tu hermana: es de las mías. / [Me cae bien tu hermana|Tu hermana me cae bien]: es de las mías. / Me gusta tu hermana: es de las mías.
+R Say it with su ciencia: Hacer buen café no es tan fácil como parece. => Hacer buen café tiene su ciencia.
+F Mía hija, eso del ajedrez no es la mía. => Hija mía, eso del ajedrez no es lo mío. / Mi hija, eso del ajedrez no es lo mío. / Mija, eso del ajedrez no es lo mío. | Hija mía or mi hija; my thing is lo mío.
+P Write to a younger relative who is about to start something hard that you once did. Say how hard it is (tiene su...), what you went through (pasé lo mío), and whether it's their thing. || Mija, la medicina tiene su dificultad, no te voy a mentir. Yo pasé lo mío el primer año, y casi renuncio. Pero te he visto cuidar a la gente, y eso sí que es lo tuyo. || tiene su or sus :: tiene sus? || pasé lo mío, or someone who had a hard time :: (?:pas|sufr)[a-záéíóú]+ lo (?:mío|suyo|tuyo|nuestro) || lo tuyo, lo mío, lo suyo: someone's thing :: (?:es|era|sea) lo (?:mío|tuyo|suyo|nuestro)|lo (?:mío|tuyo|suyo|nuestro) (?:es|era)
+
+# gr-nombres-escuetos-c1
+T They appointed her director of the museum. => La nombraron directora del museo. / La [nombraron|eligieron] directora del museo.
+T The region was declared a disaster area. => La región fue declarada zona de desastre. / La región fue declarada zona [de desastre|catastrófica]. / Declararon la región zona [de desastre|catastrófica]. / [La|A la] región la declararon zona [de desastre|catastrófica]. / Se declaró la región zona [de desastre|catastrófica].
+T He writes his novels by hand, in pencil. => Escribe sus novelas a mano, con lápiz. / Escribe (sus) novelas a mano, [con|a] lápiz. / Escribe a mano sus novelas, [con|a] lápiz.
+T We went by bus and came back on the nine o'clock train. => Fuimos en bus y volvimos en el tren de las nueve. / Fuimos en bus y [volvimos|regresamos|nos devolvimos] en el tren de las nueve.
+T Cartagena, a city of walls, gets thousands of visitors. => Cartagena, ciudad de murallas, recibe miles de visitantes. / Cartagena, ciudad de murallas, recibe (a) miles de [visitantes|turistas].
+R Say it with se comió and one whole fish: Luis comió pescado. => Luis se comió un pescado. / Luis se comió un pescado entero.
+F Lo eligieron el presidente y celebró: se comió carne y se bebió vino. => Lo eligieron presidente y celebró: comió carne y bebió vino. / Lo eligieron presidente y celebró: comió carne y tomó vino. / Lo eligieron presidente y celebró: se comió una carne y se bebió un vino. | No article after eligieron; without an amount, comer and beber.
+P Write three sentences for a guidebook or a biography: describe a place or person after the name with no article, say what someone was appointed or declared, and how something is made or written (a mano, con lápiz). || Mompox, tierra de orfebres, fue declarada patrimonio de la humanidad en 1995. Todavía hoy, la filigrana se trabaja a mano. En 2010 nombraron embajador de la ciudad a un viejo joyero. || a name, then a noun with no article :: [A-ZÁÉÍÓÚÑ][a-záéíóúñ]+, (?!la |el |los |las |una? )[a-záéíóúñ]+ (?:de|del)\b || nombrar, elegir or declarar + a title :: (?:nombra|eligi|elegid|declar)[a-záéíóú]+ || a mano, en tren, con lápiz or another phrase with no article :: \b(?:a mano|a lápiz|a máquina|a navaja|con (?:lápiz|bolígrafo|permiso|tiza)|en (?:tren|bus|barco|avión|bicicleta|lancha|carro))
+
+# gr-clases-adjetivos-c1
+T She bought two navy blue skirts. => Compró dos faldas azul marino. / Se compró dos faldas azul marino. / Compró dos faldas azul oscuro.
+T The painter, whose pictures are sold in Paris, lives in Barichara. => El pintor, cuyos cuadros se venden en París, vive en Barichara. / [El pintor|La pintora], [cuyos cuadros|cuyas pinturas|cuyas obras] se venden en París, vive en Barichara.
+T It's a family business. => Es una empresa familiar. / Es un negocio familiar.
+T Her voice sounds familiar to me. => Su voz me suena familiar. / Su voz me [resulta|suena|parece|es] [familiar|conocida].
+T The boy whose mother is a judge doesn't want to study law. => El muchacho cuya madre es jueza no quiere estudiar derecho. / El [muchacho|chico|niño|joven] cuya [madre|mamá] es [jueza|juez] no quiere estudiar [derecho|leyes].
+R Join them with cuyo: Es una casa antigua. El dueño de la casa vive en Miami. => Es una casa antigua cuyo dueño vive en Miami. / Es una casa antigua, cuyo dueño vive en Miami.
+R Put it in the plural: un vestido verde botella => unos vestidos verde botella / vestidos verde botella / dos vestidos verde botella
+F El autor, cuyo las novelas se leen mucho, llevaba unos zapatos grises perlas. => El autor, cuyas novelas se leen mucho, llevaba unos zapatos gris perla. | Cuyo agrees with the noun and takes no article; gris perla doesn't change.
+P Describe a family and their house for a magazine. Use cuyo or cuya twice and two colours of two words. || Los Restrepo, cuya casa da al río, llevan tres generaciones fabricando sombreros. Las paredes son blanco hueso y las ventanas, verde botella. El menor, cuyos diseños se venden en Milán, trabaja todavía en el taller familiar. || cuyo, cuya, cuyos or cuyas, twice :: \bcuy[oa]s?\b[\s\S]*\bcuy[oa]s?\b || a colour of two words :: (?:azul|verde|gris|blanco|rojo|rosa|amarillo) (?:marino|botella|perla|turquesa|hueso|oscuro|claro|cielo|oliva|limón|sangre|vino|menta|mostaza|rey|petróleo)
+
+# gr-cuantificadores-propios-c1
+T Every teacher has doubts sometimes. (Todo...) => Todo profesor tiene dudas alguna vez. / [Todo profesor|Toda profesora|Todo maestro|Toda maestra] tiene dudas [alguna vez|a veces|algunas veces].
+T Take as many photos as you like. (to a friend, cuantas) => Toma cuantas fotos quieras. / [Toma|Saca|Tómate] cuantas fotos quieras.
+T Each of the sisters went her own way. => Cada una de las hermanas se fue por su lado. / Cada una de las hermanas [se fue|tiró|cogió] por su [lado|camino]. / Cada una de las hermanas siguió su camino.
+T It was an ordinary Tuesday. (un martes...) => Era un martes cualquiera. / Fue un martes cualquiera.
+T Any of these books will do. => Cualquiera de estos libros sirve. / Cualquiera de estos libros [sirve|vale|está bien|servirá].
+R Say it with cuantos: Que vengan todos los que quieran. => Que vengan cuantos quieran. / Vengan cuantos quieran.
+P Write the rules of a shared kitchen or library. Use todo or toda + noun, cada uno, cualquier or cualquiera, and cuanto, cuanta, cuantos or cuantas. || Todo usuario debe lavar lo que ensucia. Cada uno tiene su estante, pero cualquiera puede usar la sal. Tomen cuantas frutas quieran de la canasta: son de todos. || todo or toda + singular noun :: \btod[oa] (?!el |la |lo |los |las )[a-záéíóúñ]+ || cada uno, cada una :: cada un[oa] || cualquier or cualquiera :: cualquiera? || cuanto, cuanta, cuantos, cuantas :: \bcuant[oa]s?\b
+
+# gr-exclamativos-c1
+T How much it has rained! (¡Lo que...!) => ¡Lo que ha llovido! / ¡Lo que llovió! / ¡Cuánto ha llovido! / ¡Cómo ha llovido!
+T What have we got ourselves into! => ¡Dónde nos hemos metido! / ¡En qué nos hemos metido! / ¡Dónde nos metimos! / ¡En qué nos metimos!
+T How many letters she must have written! => ¡Cuántas cartas habrá escrito! / ¡Cuántas cartas no habrá escrito!
+T How tall Ana is! => ¡Qué alta es Ana! / ¡Lo alta que es Ana! / ¡Qué alta está Ana!
+T What a shock my father got! (disgusto) => ¡Qué disgusto se llevó mi papá! / ¡Qué disgusto se llevó mi padre! / ¡Qué disgusto se pegó mi papá!
+T Wherever can the keys have got to! => ¡Dónde se habrán metido las llaves! / ¡Dónde [se habrán metido|estarán] las llaves! / ¿Dónde [se habrán metido|estarán] las llaves?
+R Guess about the past, with cuántos: Muchos turistas le creyeron esa historia. (¡Cuántos...!) => ¡Cuántos turistas le habrán creído esa historia! / ¡Cuántos turistas no le habrán creído esa historia!
+F ¡Qué grande el parque es y cómo el viento sopla! => ¡Qué grande es el parque y cómo sopla el viento! | The verb comes right after the exclamation phrase.
+P React to old photos of your town or family with four exclamations: with qué, with cuánto or cuántos + habrá (a guess), with dónde or cómo, and with lo que. || ¡Qué joven está mi abuela! ¡Cuántas veces habrá cruzado ese puente! ¡Cómo llovía en esa época! ¡Lo que ha cambiado la plaza! || qué :: ¡Qué || a guess with habrá or habrán :: ¡[^!]*habrán? [a-záéíóúñ]+(?:do|to|cho) || dónde or cómo :: ¡(?:Por )?(?:dónde|cómo) || lo que :: ¡Lo que
+
+# gr-interrogativos-c1
+T Where and when shall we meet? => ¿Dónde y cuándo nos vemos? / ¿[Dónde y cuándo|Cuándo y dónde] nos [vemos|encontramos]?
+T Who gave you that, and what for? (to a friend) => ¿Quién te dio eso y para qué? / ¿Quién te [dio|ha dado] eso(,) y para qué?
+T Which of the two do you prefer? (to a friend; the photos, feminine) => ¿Cuál prefieres de las dos? / ¿Cuál de las dos prefieres? / ¿Cuál prefieres de las dos fotos? / ¿Cuál de las dos te gusta más?
+T Who is a doctor among the people here? (de entre) => ¿Quién es médico de entre los presentes? / ¿Quién de los presentes es médico? / ¿Quién es [médico|médica] [de entre|entre|de] los presentes? / ¿Quién de entre los presentes es [médico|médica]?
+T What did they find, and where? => ¿Qué encontraron y dónde? / ¿Qué [encontraron|hallaron] y (en) dónde?
+R Make one question: ¿Cómo lo supiste? ¿Por qué lo supiste? => ¿Cómo y por qué lo supiste?
+R Make one question: ¿Quién firmó la carta? ¿Cuándo la firmó? => ¿Quién firmó la carta y cuándo? / ¿Quién firmó la carta, y cuándo?
+F ¿Quién y cuándo ha leído mi diario, y cuál prefieres los capítulos? => ¿Quién ha leído mi diario y cuándo, y cuál prefieres de los capítulos? / ¿Quién ha leído mi diario y cuándo, y cuál de los capítulos prefieres? | Finish the first question, then add cuándo; cuál... de los capítulos.
+P You are a journalist at a press conference about a missing painting. Write four questions: two of them with two question words, and one with cuál or quién + de. || ¿Dónde y cuándo se vio el cuadro por última vez? ¿Quién tenía la llave y por qué? ¿Quién de los empleados no vino a trabajar ese día? ¿Cuál de las dos puertas estaba abierta? || two question words in one question :: ¿[^?]*(?:dónde|cuándo|cómo|quién|qué)[^?]* y (?:dónde|cuándo|cómo|por qué|para qué)[^?]*\? || cuál or quién with de :: ¿(?:cuál|quién|cuáles|quiénes)[^?]* (?:de|entre) || four questions :: (?:\?[\s\S]*){4}
+
+# gr-complementos-adjetival-c1
+T That's hard to believe. => Eso es difícil de creer. / Es difícil de creer. / Cuesta creerlo.
+T My son is prone to allergies. => Mi hijo es propenso a las alergias. / Mi hijo es propenso a [las alergias|alergias].
+T They're eager to know who won. => Están ansiosos por saber quién ganó. / Están [ansiosos|ansiosas] por saber quién [ganó|ha ganado].
+T It was an extremely strange meeting. (de lo más) => Fue una reunión de lo más extraña. / Fue una reunión de lo más [extraña|extraño|rara|raro].
+T I'm interested in how you did it. (to a friend, interesado) => Estoy interesado en cómo lo hiciste. / Estoy interesada en cómo lo hiciste. / Me interesa cómo lo hiciste.
+R Say it with de lo más: La guía fue muy amable. => La guía fue de lo más amable.
+R Start with Este plan: Es difícil cumplir este plan. => Este plan es difícil de cumplir.
+P Write a short portrait of someone you admire: what they're prone to, what they're curious about or eager to do, and something about them that is hard to explain. Use de lo más once. || Mi abuelo es propenso a los resfriados, pero sale a caminar todas las mañanas. Es curioso por saber cómo funciona cada cosa, incluso el celular. Tiene una risa difícil de explicar y cuenta unos chistes de lo más inocentes. || propenso a, ansioso por or curioso por :: (?:propens[oa] a|ansios[oa] por|curios[oa] por) || difícil or fácil de + infinitive :: (?:difícil|fácil) de \S+[aeií]r\b || de lo más :: de lo más
+
+# gr-complementos-nominal-c1
+T The fear that they'll leave doesn't let her sleep. => El temor de que se vayan no la deja dormir. / El [temor|miedo] [de|a] que se vayan no la deja dormir.
+T I have the hope of seeing him again. => Tengo la esperanza de volver a verlo. / Tengo la esperanza de [volver a verlo|volverlo a ver|verlo otra vez|verlo de nuevo].
+T She has the hope that he'll write to her. => Tiene la esperanza de que él le escriba. / Tiene la esperanza de que (él) le escriba.
+T We read a short version of the report. => Leímos una versión reducida del informe. / Leímos una versión [reducida|corta|breve|resumida] del informe.
+R Say it with de que: Teme que cierren el café. (Tiene el temor...) => Tiene el temor de que cierren el café. / Tiene el temor a que cierren el café.
+R Put the two in the right order, starting with la industria: textil, antioqueña => la industria textil antioqueña
+F El deseo de que vuelvo a la casa y la esperanza que todo sale bien lo ayudan. => El deseo de que vuelva a la casa y la esperanza de que todo salga bien lo ayudan. / El deseo de volver a la casa y la esperanza de que todo salga bien lo ayudan. | De que + subjunctive, with the preposition each time.
+P Write about what people hope and fear where you live: two nouns of feeling (miedo, temor, deseo, esperanza), one with an infinitive and one with de que + subjunctive. || En mi pueblo todos tienen la esperanza de que abran la carretera antes de diciembre. A la vez, existe el temor de perder la tranquilidad de siempre. El deseo de vivir mejor pesa más que el miedo. || a noun of feeling + infinitive :: (?:miedo|temor|deseo|esperanza|ilusión|ganas) (?:a|de) \S+[aeií]r(?:se|lo|la|los|las|le)?\b || a noun of feeling + de que :: (?:miedo|temor|deseo|esperanza|ilusión) (?:a|de) que || the subjunctive after que :: @subjunctiveAfter trigger=que
+
+# gr-complementos-verbales-c1
+T I told her to wait. => Le dije que esperara. / Le dije a ella que esperara. / Le [dije|pedí] que esperara.
+T I saw him yesterday, but he didn't see me. => Lo vi ayer, pero él no me vio. / Ayer lo vi, pero (él) no me vio. / Lo vi ayer, pero (él) no me vio (a mí).
+T They elected Sara spokesperson. => Eligieron a Sara portavoz. / [Eligieron|Escogieron] a Sara [portavoz|vocera]. / Eligieron a Sara como [portavoz|vocera].
+T We saw her get off the bus. => La vimos bajarse del bus. / La vimos [bajar|bajarse] del bus.
+T Do you remember that afternoon? (to a friend, acordarse) => ¿Te acuerdas de esa tarde? / ¿Te acuerdas de [esa|aquella] tarde? / ¿Recuerdas [esa|aquella] tarde?
+T He didn't dare to open the letter. => No se atrevió a abrir la carta. / No osó abrir la carta. / No se [atrevió|animó] a abrir la carta.
+R Say it with recordar: No me acuerdo de su nombre. => No recuerdo su nombre.
+F La dije que cuidara su abuelo, y el libro que me prestó le leí en dos días. => Le dije que cuidara a su abuelo, y el libro que me prestó lo leí en dos días. / Le dije que cuidara de su abuelo, y el libro que me prestó lo leí en dos días. / Le dije que cuidara a su abuelo, y el libro que me prestó me lo leí en dos días. | Le for the person told, lo for the book; cuidar a or de someone.
+P Tell what you saw someone do in the street, what you told them, and what you didn't dare to do. Use la vi or lo vi + infinitive, le dije, and atreverse a. || Ayer vi a una señora en el parque. La vi recoger los papeles del suelo, uno por uno. Le dije que la admiraba, pero no me atreví a preguntarle el nombre. || lo, la, los, las + ver or oír + infinitive or gerund :: \bl[oa]s? (?:vi|vimos|oí|oímos|he visto|veo|escuché) [a-záéíóúñ]+(?:[aeií]r(?:se|le|lo)?|ndo(?:se|le|lo)?)\b || le or les + what you said :: \bles? (?:dije|pregunté|pedí|conté|dijimos|contesté|respondí) || atreverse a :: (?:atrev)[a-záéíóú]+ a
+
+# gr-concordancia-oracional-c1
+T Most of the neighbours voted against it. => La mayoría de los vecinos votó en contra. / La mayoría de los vecinos [votó|votaron] en contra.
+T Half of the windows are broken. => La mitad de las ventanas están rotas. / La mitad de las ventanas [está rota|están rotas|está rotas].
+T The whole family bought tickets. => Toda la familia compró boletas. / [Toda la familia|La familia entera] compró [boletas|entradas|tiquetes|boletos|pasajes].
+T Twenty per cent didn't answer. => El veinte por ciento no contestó. / [El|Un] [veinte por ciento|20 %|20%] no [contestó|contestaron|respondió|respondieron].
+T People think that the judge is right. => La gente piensa que la jueza tiene razón. / La gente [piensa|cree|opina] que [la jueza|el juez|la juez] tiene (la) razón.
+R Start with La gente: Muchas personas creen que nada va a cambiar. => La gente cree que nada va a cambiar.
+R Use the plural verb: Una docena de periodistas esperaba en la puerta. => Una docena de periodistas esperaban en la puerta.
+F La gente votaron temprano y el equipo del alcalde celebraron toda la noche. => La gente votó temprano y el equipo del alcalde celebró toda la noche. | La gente and el equipo: singular.
+P Report the results of a survey in your town: most people, half, a percentage, and what la gente thinks. || El sesenta por ciento de los encuestados quiere más parques. La mitad cree que el transporte empeoró, y la mayoría de los jóvenes prefieren la bicicleta. La gente, en general, piensa que el alcalde no escucha. || a percentage :: por ciento|% || la mitad or la mayoría :: la (?:mitad|mayoría) || la gente with a singular verb :: la gente[^.]* (?:piensa|cree|opina|quiere|dice|prefiere|sabe|está|es|tiene|espera|pide|vive)\b
+
+# gr-pronombre-personal-c1
+T I wish! (¡Más...!) => ¡Más quisiera yo! / ¡Ya quisiera yo! / ¡Qué más quisiera yo!
+T She fixes the bike herself. => Ella misma arregla la bicicleta. / Arregla la bicicleta ella misma. / Ella arregla la bicicleta ella misma. / Ella misma arregla la [bici|cicla]. / Arregla la [bici|cicla] ella misma.
+T I can't keep my eyes open. (se me...) => Se me cierran los ojos. / Se me están cerrando los ojos.
+T With shy people, you notice it straight away. (A los tímidos...) => A los tímidos se les nota enseguida. / A los tímidos se les nota [enseguida|de inmediato|inmediatamente|ahí mismo].
+T The guests were greeted at the door. (Se saludó...) => Se saludó a los invitados en la puerta. / A los invitados se los saludó en la puerta. / A los invitados se les saludó en la puerta.
+T She keeps it to herself. (para sí; the secret) => Se lo guarda para sí. / [Se lo|Lo] guarda para sí (misma). / [Se lo|Lo] guarda para ella.
+R Say it with se and a: Recibieron a los ministros con aplausos. => Se recibió a los ministros con aplausos. / Se recibió con aplausos a los ministros.
+R You saw that someone stole it. Finish the sentence: ¿El cuadro? He visto... (robar) => He visto robarlo. / ¿El cuadro? He visto robarlo.
+F Se eligieron a los jueces ayer, y a los nuevos se lo nota el miedo. => Se eligió a los jueces ayer, y a los nuevos se les nota el miedo. / Ayer se eligió a los jueces, y a los nuevos se les nota el miedo. | Se + singular with a; a los nuevos, les.
+P Describe an official ceremony you had to sit through. Use se + singular verb + a (someone was received, greeted or applauded), one thing your body did by itself (se me...), and something someone did themselves (mismo, misma). || Se recibió a los embajadores con un discurso de una hora. A mí se me cerraban los ojos. La ministra misma tuvo que pedir que abrieran una ventana, y pensó para sí que ya era tarde. || se + singular verb + a + people :: \bse [a-záéíóúñ]+(?:ó|aba|ía|a|e) (?:\S+ )?a (?:los|las|la|el|un|una|su|sus|todos)|\bse [a-záéíóúñ]+(?:ó|aba|ía) al || se me + verb :: se me [a-záéíóúñ]+ || mismo, misma or sí :: (?:mism[oa]s?|para sí|consigo)
+
+# gr-adverbios-conjuntivos-c1
+T I like the flat, except that it's noisy. (solo que) => Me gusta el apartamento, solo que es ruidoso. / Me gusta el apartamento, [solo que|únicamente que|solo que] [es ruidoso|es muy ruidoso|hay ruido|hay mucho ruido].
+T Contrary to what you think, I'm not angry. (to a friend) => Contrariamente a lo que piensas, no estoy enojado. / [Contrariamente a|Contrario a|Al contrario de] lo que [piensas|crees], no estoy [enojado|enojada|bravo|brava|molesto|molesta].
+T The café closes on Mondays; the bakery, on the other hand, never closes. => El café cierra los lunes; la panadería, en cambio, nunca cierra. / El café cierra los lunes; [la panadería, en cambio,|en cambio, la panadería] [nunca cierra|no cierra nunca]. / El café cierra los lunes; la panadería, por el contrario, [nunca cierra|no cierra nunca].
+T You may cook well, but she's no worse. (Si tú..., quedarse atrás) => Si tú cocinas bien, ella tampoco se queda atrás.
+R Make it formal with por consiguiente: No presentó la prueba, así que perdió la materia. => No presentó la prueba; por consiguiente, perdió la materia. / No presentó la prueba, por consiguiente, perdió la materia.
+R Make it formal with Asimismo: También se revisarán los contratos. => Asimismo, se revisarán los contratos.
+P Write a short formal reply to a proposal: agree with one part, add another (asimismo), raise an objection (ahora bien or solo que), and give the result (por consiguiente). || Coincidimos con ustedes en la necesidad de ampliar el horario. Asimismo, nos parece acertado contratar a dos personas más. Ahora bien, el presupuesto no alcanza para el primer semestre. Por consiguiente, proponemos empezar en julio. || add: asimismo :: asimismo || object: ahora bien, en cambio, solo que :: (?:ahora bien|en cambio|por el contrario|solo que|únicamente que) || result: por consiguiente or consecuentemente :: (?:por consiguiente|consecuentemente)
+
+# gr-adverbios-externos-c1
+T Technically, the contract has expired. => Técnicamente, el contrato ya venció. / Técnicamente, el contrato (ya) [venció|ha vencido|expiró|ha expirado|se venció].
+T Many people wrongly think that it's free. => Muchos creen erróneamente que es gratis. / [Muchos|Muchas personas|Mucha gente] [creen|piensan] erróneamente que es [gratis|gratuito]. / Mucha gente [cree|piensa] erróneamente que es [gratis|gratuito]. / Erróneamente, muchos [creen|piensan] que es gratis.
+T With this rain, we're bound to be late. (por fuerza) => Con esta lluvia, por fuerza vamos a llegar tarde. / Con [esta lluvia|este aguacero], por fuerza [vamos a llegar|llegaremos|llegamos] tarde. / Con esta lluvia, [vamos a llegar|llegaremos] tarde por fuerza.
+T Frankly, I don't care. => Francamente, no me importa. / Francamente, me da igual. / Francamente, [no me importa|me da lo mismo|me tiene sin cuidado].
+T She was visibly tired. => Estaba visiblemente cansada. / Estaba, visiblemente, cansada.
+R Say it with oficialmente: Según el gobierno, la crisis terminó. => Oficialmente, la crisis terminó. / Oficialmente, la crisis ha terminado. / La crisis terminó oficialmente. / La crisis, oficialmente, terminó.
+R Say it with irremediablemente: No hay más remedio: tendrán que vender. => Irremediablemente, tendrán que vender. / Tendrán que vender, irremediablemente. / Tendrán irremediablemente que vender. / Tendrán que vender irremediablemente.
+P Comment on a piece of news from two points of view: start one sentence with an adverb such as técnicamente, políticamente or económicamente, say what people wrongly think, and finish frankly. || Técnicamente, el metro se puede terminar en cuatro años; políticamente, nadie se atreve a prometerlo. Muchos creen erróneamente que el problema es la plata. Francamente, yo creo que falta voluntad. || a point of view: an adverb in -mente first :: (?:^|[.;]\s+)[A-Za-záéíóúÁÉÍÓÚñ]+mente, || what people wrongly think :: (?:erróneamente|equivocadamente) || your frank opinion :: (?:francamente|personalmente|sinceramente|honestamente)
+
+# gr-adverbios-nucleares-c1
+T He quickly understood everything. => Comprendió todo rápidamente. / [Comprendió|Entendió] [rápidamente todo|todo rápidamente]. / [Lo|Rápidamente] [comprendió|entendió] todo. / Lo [comprendió|entendió] todo [rápidamente|rápido|con rapidez].
+T Surprisingly, nobody complained. => Sorprendentemente, nadie se quejó. / Nadie se quejó, sorprendentemente. / [Sorprendentemente|Para sorpresa de todos], nadie se quejó. / Curiosamente, nadie se quejó.
+T They said goodbye effusively at the station. => Se despidieron efusivamente en la estación.
+T I moved my hand away instinctively. => Retiré la mano por instinto. / [Retiré|Aparté|Quité] la mano [por instinto|instintivamente]. / [Instintivamente|Por instinto], [retiré|aparté|quité] la mano.
+R Say it with an adverb in -mente: Nos avisaron por teléfono. => Nos avisaron telefónicamente.
+R Stress clearly, first, for contrast (no...): Le dijo claramente que no; no confusamente. => Claramente le dijo que no, no confusamente. / Claramente le dijo que no; no confusamente.
+P Tell a short scene: how someone spoke or looked (an adverb after the verb), your opinion of it between commas, and something you did by instinct. || El conductor le gritó groseramente a una señora. Ella, sorprendentemente, le dio las gracias. Yo, por instinto, me levanté y le ofrecí mi puesto. || an adverb after a verb :: [a-záéíóúñ]+(?:ó|aba|ía|é|í) (?:\S+ )?[a-záéíóú]+mente || your opinion, between commas :: , [a-záéíóú]+mente, || por + noun: por instinto, por teléfono :: \bpor [a-záéíóúñ]+
+
+# nt-olor-c1
+T What a stink! (peste) => ¡Qué peste!
+T The kitchen gives off a delicious aroma. => La cocina desprende un aroma delicioso. / La cocina [desprende|despide] un [aroma delicioso|delicioso aroma]. / De la cocina sale un aroma delicioso.
+T The basement reeks of damp. => El sótano apesta a humedad. / El sótano apesta a moho.
+T The dog sniffed my shoes. => El perro olfateó mis zapatos. / El perro me olfateó los zapatos.
+T This wood has a pungent smell. (penetrante) => Esta madera tiene un olor penetrante. / Esta madera [tiene|despide|desprende] un olor penetrante.
+R Make it formal with hedor: Nadie soportaba la peste del río. => Nadie soportaba el hedor del río.
+P Describe two places by their smell: one you love and one you can't stand. Say what they smell of and what gives off the smell. || La plaza de mercado desprende un aroma a cilantro y a fruta madura que me alegra el día. El sótano de mi edificio, en cambio, apesta a humedad; es un olor penetrante que se queda en la ropa. || what gives off the smell: despedir or desprender :: (?:desprend|despid|despedí)[a-záéíóú]+ || what it smells of: oler a, apestar a or aroma a :: (?:huele[n]?|olía[n]?|olor|apesta[n]?|aroma|fragancia)[^.]* a [a-záéíóúñ]+ || one precise adjective :: (?:penetrante|aromátic[oa]|oloros[oa]|asfixiante|apestos[oa])
+
+# nt-humedad-sequedad-c1
+T The tap drips all night. => La llave gotea toda la noche. / [La llave|El grifo] gotea toda la noche.
+T Water is seeping in through the roof. => El agua se filtra por el techo. / Se filtra agua por el techo. / [El agua se está filtrando|Se está filtrando agua|Está filtrándose agua] por el techo.
+T Wring out the towel before hanging it up. (to a friend) => Escurre la toalla antes de tenderla. / [Escurre|Exprime] (bien) la toalla antes de [tenderla|colgarla|extenderla].
+T Leave the lentils to soak. (to a friend) => Deja las lentejas en remojo. / [Deja|Pon] las lentejas [en|a] remojo. / [Pon|Deja] a remojar las lentejas.
+T We got soaked to the skin. (como una sopa) => Nos pusimos como una sopa. / [Nos pusimos|Quedamos|Nos volvimos|Llegamos] como una sopa. / [Quedamos|Nos quedamos] [hechos|vueltos] una sopa. / Nos volvimos una sopa.
+T The car splashed me. => El carro me salpicó.
+R Say it with al vapor: Cocino el pescado con el vapor del agua. => Cocino el pescado al vapor. / Hago el pescado al vapor.
+P Tell what happened in your house or town after a long rain, or after a long drought. Use four of the lesson's words. || Después de tres días de lluvia, la calle quedó encharcada y el agua empezó a filtrarse por el techo. La llave del patio gotea desde entonces. Ayer salí sin paraguas y me puse como una sopa. || four of the words :: (?:(?:encharc|gote|chorre|filtr|salpic|traspas|reseco|reseca|árid|desértic|vert|escurr|sumerg|sopa|absor|remojo)[\s\S]*?){4}
+
+# nt-acabado-c1
+T Sand the door before varnishing it. (to a friend) => Lija la puerta antes de barnizarla.
+T They wallpapered the living room. => Empapelaron la sala. / Empapelaron [el salón|la sala de estar].
+T The armchair is upholstered in velvet. => El sillón está tapizado en terciopelo. / [El sillón|La poltrona] está [tapizado|tapizada] [en|con|de] terciopelo.
+T The lining of my coat is torn. => El forro de mi abrigo está roto. / [El forro de mi abrigo|El forro del abrigo] está [roto|rasgado]. / Se me rompió el forro del abrigo.
+T The roof is well insulated from the cold. => El techo está bien aislado del frío. / El techo está bien aislado [contra el|del] frío.
+T She's a rough diamond. (a person with talent, en bruto) => Es un diamante en bruto. / Ella es un diamante en bruto.
+R Say it with rematar: La artesana terminó la pieza con un borde dorado. => La artesana remató la pieza con un borde dorado.
+P Describe a piece of furniture or a room someone restored, step by step, and say how it looks now. Use four of the lesson's words. || Mi tía compró un sillón viejo por treinta mil pesos. Primero lijó la madera y la pulió; después la barnizó y tapizó el asiento en lona azul. Lo remató con unos botones de hueso. El acabado parece de almacén. || four of the words :: (?:(?:lij|pul(?:i|í)|barniz|tapiz|empapel|forr|remat|acabado|recubiert|impermeabiliz|aislad|al natural|metaliz)[\s\S]*?){4}
+
+# nt-peso-superficie-c1
+T This suitcase weighs a ton. (como el plomo) => Esta maleta pesa como el plomo. / Esta maleta pesa como (un) plomo.
+T You have to spread the weight so that the boat doesn't tip over. => Hay que repartir el peso para que la lancha no se vuelque. / [Hay que|Tienes que|Tiene que] repartir el peso para que [la lancha|el bote|el barco|la barca] no se [vuelque|voltee|dé la vuelta].
+T The farm has an area of two hundred hectares. (extensión) => La finca tiene una extensión de doscientas hectáreas. / La finca tiene una extensión de 200 hectáreas.
+T They travelled the country from north to south. => Recorrieron el país de norte a sur. / Recorrieron el país del norte al sur.
+T We searched the house from top to bottom. => Registramos la casa de arriba abajo. / [Revisamos|Recorrimos|Buscamos en|Buscamos por|Requisamos|Esculcamos] la casa de arriba abajo. / Buscamos [en|por] toda la casa de arriba abajo.
+R Say it with ocupar una superficie de: El parque mide diez hectáreas. => El parque ocupa una superficie de diez hectáreas.
+P Describe a region or a big park for a travel magazine: its area, how you can cross it, what there is along its length, and one thing that weighs a ton on the way. || El páramo ocupa una superficie de unas treinta mil hectáreas. Se puede recorrer de norte a sur en tres días, y a lo largo del camino hay lagunas. Eso sí, al segundo día la mochila pesa como el plomo. || its area: extensión or superficie :: (?:extensión|superficie) || across it: de norte a sur, de arriba abajo, a lo largo de, a lo ancho de :: (?:de (?:norte a sur|sur a norte|oriente a occidente|este a oeste)|de arriba abajo|a lo (?:largo|ancho) de) || something heavy: como el plomo, sobrecarga or exceso de peso :: (?:plomo|sobrecarg|exceso de peso)
+
+# nt-volumen-capacidad-presion-c1
+T The theatre was packed. (abarrotado) => El teatro estaba abarrotado. / El teatro estaba [abarrotado|a reventar|repleto].
+T The books take up the whole table. => Los libros ocupan toda la mesa. / Los libros ocupan la mesa entera.
+T They evacuated the building at noon. => Evacuaron el edificio al mediodía. / Evacuaron el edificio a mediodía. / Al mediodía evacuaron el edificio. / Desalojaron el edificio al mediodía.
+T The wall is thirty centimetres thick. (grosor) => La pared tiene treinta centímetros de grosor. / [El muro|La pared] tiene [treinta|30] centímetros de grosor. / El grosor [de la pared|del muro] es de [treinta|30] centímetros. / La pared tiene un grosor de [treinta|30] centímetros.
+T This box is too bulky for the lift. => Esta caja es demasiado voluminosa para el ascensor. / Esta caja es muy voluminosa para el ascensor.
+T My ankle is swollen. => Tengo el tobillo hinchado. / Tengo hinchado el tobillo. / El tobillo está hinchado. / Se me hinchó el tobillo.
+R Say it with a reventar: El bus iba lleno de gente. => El bus iba a reventar. / El bus iba a reventar de gente.
+P Tell about a crowded event: how full the place was, what took up the space, and how it was emptied. Use four of the lesson's words. || El coliseo estaba abarrotado y en las escaleras la gente iba a reventar. Unos parlantes voluminosos ocupaban media tarima. A las diez se fue la luz y hubo que evacuar el edificio. || four of the words :: (?:(?:abarrot|reventar|complet[oa]|ocup|desocup|evacu|voluminos|hinchad|inflad|bulto|hueco|capacidad|volumen|grosor)[\s\S]*?){4}
+
+# nt-materia-c1
+T The theatre has a velvet curtain. => El teatro tiene una cortina de terciopelo. / El teatro tiene un telón de terciopelo.
+T The gate rusted with the sea air. (oxidarse) => La reja se oxidó con el aire del mar. / [La reja|La puerta|El portón|La verja] se oxidó con [el aire del mar|el aire de mar|la brisa del mar].
+T The floor is made of stoneware tiles. => El piso es de baldosas de gres. / El [piso|suelo] es de [baldosas|baldosa] de gres. / El piso está hecho de baldosas de gres.
+T My grandmother has a silk scarf. (pañuelo) => Mi abuela tiene un pañuelo de seda. / Mi abuela tiene una pañoleta de seda.
+T Organic matter decomposes over time. => La materia orgánica se descompone con el tiempo.
+T I need some rubber boots for the farm. => Necesito unas botas de caucho para la finca. / Necesito botas de [caucho|goma] para la finca. / Necesito unas botas de goma para la finca.
+R Say what it's made of with de: un sello que está hecho con caucho => un sello de caucho
+P Describe the materials of an old house, room by room, and what time has done to them. Use five of the lesson's words. || La reja de hierro forjado se oxidó, pero el piso de baldosas de gres está perfecto. En la sala queda una cortina de terciopelo y un techo de yeso con grietas. En la cocina, el mesón de granito sigue brillando. || five of the words :: (?:(?:seda|terciopelo|lona|platino|diamante|tejido|corcho|caucho|granito|baldosas?|gres|yeso|hierro|cartón piedra|lámina|descomp|oxid|corro)[\s\S]*?){5}
+
+# nt-posicion-relativa-c1
+T The exams are just around the corner. => Los exámenes están a la vuelta de la esquina.
+T The bookshop is on the corner of Calle 11. (hacer esquina) => La librería hace esquina con la calle 11. / La librería hace esquina con la calle once.
+T Get off by the traffic light. (a la altura de; to a friend) => Bájate a la altura del semáforo. / Te bajas a la altura del semáforo.
+T He stayed out of the argument. (al margen) => Se quedó al margen de la discusión. / Se mantuvo al margen de la discusión. / Se [quedó|mantuvo] al margen (de la pelea).
+T Write your name on the back. (formal, al dorso) => Escriba su nombre al dorso. / Escriba al dorso su nombre. / Escriba su nombre [al dorso|en el dorso].
+T She sat with her back to me. => Se sentó de espaldas a mí. / Se sentó [de espaldas a mí|dándome la espalda]. / Estaba sentada de espaldas a mí.
+R Make it formal with Ante: Frente a esa situación, el juez decidió callar. => Ante esa situación, el juez decidió callar. / Ante tal situación, el juez decidió callar.
+P Describe where you live for someone who has to find it, and then say something figurative: something that is just around the corner or within reach, or a quarrel you keep out of. Use five of the lesson's phrases. || Vivo en pleno centro, en un edificio que hace esquina con la séptima, a escasos metros del museo. Bájate a la altura del parque y camina paralelo a la iglesia. Las vacaciones están a la vuelta de la esquina, así que te espero. || five of the phrases :: (?:(?:a la vuelta de|a escasos|pegad[oa] a|apartad[oa]s? de|al alcance|hace esquina|frente a|de espaldas|de frente|al dorso|en pleno|a la altura de|más allá|a los pies de|en torno a|paralel[oa] a|perpendicular|al margen|\bante\b|\bbajo\b|\btras\b|contra)[\s\S]*?){5}
+
+# nt-distancia-velocidad-c1
+T They fined him for speeding. => Lo multaron por exceso de velocidad. / Le pusieron una multa por exceso de velocidad.
+T The truck picked up speed on the bend. => El camión tomó velocidad en la curva. / El camión [tomó|agarró|cogió|ganó] velocidad en la curva.
+T They left in a great hurry. (a toda prisa) => Salieron a toda prisa. / [Se fueron|Salieron] a toda [prisa|carrera].
+T The pace of life here is dizzying. => El ritmo de vida aquí es vertiginoso. / [El ritmo de vida aquí|Aquí el ritmo de vida|Acá el ritmo de vida] es vertiginoso.
+T We're light years away from an agreement. => Estamos a años luz de un acuerdo. / Estamos a años luz de llegar a un acuerdo.
+T She kept a constant speed. => Mantuvo una velocidad constante. / Mantuvo la velocidad constante. / Ella mantuvo una velocidad constante.
+R Make it formal with velozmente: El río corre rápido hacia el mar. => El río corre velozmente hacia el mar.
+P Compare the pace of life in two places you know, and tell one thing that happened on the road. Use four of the lesson's words or phrases. || En Pasto el ritmo es pausado; en Bogotá, en cambio, es vertiginoso. La semana pasada un taxi tomó velocidad en una curva y casi nos estrellamos. Al conductor lo multaron por exceso de velocidad, pero salió a toda prisa. || four of the phrases :: (?:(?:velocidad|aceleraci|ritmo|paus(?:ado|ada)|vertiginos|acelerad[oa]|veloz|a toda|mult|curva|años luz|milla)[\s\S]*?){4}
+
+# nt-orientacion-direccion-c1
+T The house faces east. => La casa está orientada al este. / La casa está orientada [al|hacia el] [este|oriente]. / La casa da al [oriente|este].
+T The boat left bound for Leticia. => El barco salió con rumbo a Leticia. / El barco [salió|zarpó|partió] [con rumbo a|rumbo a|hacia] Leticia.
+T He was driving in the oncoming lane. => Iba por el carril contrario. / [Iba|Manejaba|Conducía|Circulaba|Andaba] por el carril contrario. / Estaba manejando por el carril contrario.
+T We walked for hours with nowhere in particular to go. => Caminamos durante horas sin rumbo fijo. / Caminamos [durante horas|por horas|horas] sin rumbo (fijo).
+T I lose my bearings in the fog. (desorientarse) => Me desoriento en la niebla. / Me desoriento [en|con|entre] la [niebla|neblina].
+T She headed for the exit without saying a word. (encaminarse) => Se encaminó hacia la salida sin decir nada. / Se encaminó [a|hacia] la salida sin decir [nada|una palabra|ni una palabra|palabra].
+R Make it formal with remitir: Le mandamos los documentos por correo. => Le remitimos los documentos por correo.
+P Tell about a trip on which you got lost. Say where you were heading, where you turned off, how you got your bearings again, and which way the place you arrived at faced. || Íbamos en dirección a Guatavita, pero en el segundo cruce nos desviamos. Anduvimos una hora sin rumbo fijo hasta que una señora nos indicó el camino. Para orientarnos, buscamos el cerro. La casa estaba orientada al sur, con vista a la laguna. || where to: en dirección a, con rumbo a, encaminarse :: (?:en dirección a|rumbo a|encamin) || turning off or getting lost: desviarse, desorientarse, sin rumbo :: (?:desvi|desorient|sin rumbo) || which way it faces :: (?:orientad[oa]s? (?:a|hacia)|mirando (?:a|al|hacia))
+
+# nt-anterioridad-c1
+T There is no precedent for a decision like this. => No existe ningún precedente de una decisión así. / No [existe|hay] (ningún) precedente de una decisión [así|como esta].
+T Thank you in advance for your help. (formal, de antemano) => Gracias de antemano por su ayuda. / Le agradezco de antemano su ayuda. / [Muchas gracias|Gracias] de antemano por su ayuda. / De antemano, gracias por su ayuda.
+T You have to book in advance. (con antelación) => Hay que reservar con antelación. / [Hay que|Se debe|Tienes que|Tiene que|Debes|Debe] reservar con antelación.
+T My predecessor in the post left everything in order. => Mi antecesor en el cargo dejó todo en orden. / Mi [antecesor|antecesora] en el [cargo|puesto] (lo) dejó todo en orden.
+T My ancestors came from Lebanon. => Mis antepasados vinieron del Líbano. / Mis antepasados [vinieron|llegaron|venían] de(l) Líbano. / Mis antepasados eran del Líbano.
+T She knew beforehand. => Lo sabía de antemano. / Ella lo sabía de antemano. / De antemano lo sabía. / Ya lo sabía de antemano.
+R Say it with preceder a: El discurso fue antes de la firma del acuerdo. => El discurso precedió a la firma del acuerdo.
+R Make it formal with previo: Fue una reunión antes del juicio. (Fue una reunión...) => Fue una reunión previa al juicio.
+P Write a formal note about a place or institution you know: where its founders or your ancestors came from, a precedent for something that is happening now, and something people have to do beforehand. || Los antepasados de los fundadores llegaron de Cataluña hace dos siglos. El cierre de este año no tiene precedentes, aunque en los antecedentes del club figura una crisis parecida. Quien quiera consultar el archivo debe pedirlo con antelación. || who came before: antepasados, antecesor :: (?:antepasad|antecesor|preced(?:ió|ieron|ía|e)|anteced) || a precedent or background :: (?:precedentes?|antecedentes) || in advance: de antemano, con antelación, con anterioridad, previo :: (?:de antemano|con antelación|con anterioridad|previ[oa]s? a|previ[oa]s?)
+
+# nt-posterioridad-c1
+T She fainted as soon as she crossed the line. (apenas) => Se desmayó apenas cruzó la línea. / Se desmayó [apenas|en cuanto|tan pronto como] cruzó la [línea|meta|raya]. / Apenas cruzó la línea, se desmayó.
+T He closed the door and, immediately afterwards, turned off the light. (acto seguido) => Cerró la puerta y, acto seguido, apagó la luz.
+T The medicine had no effect on her. => La medicina no le hizo efecto. / [La medicina|El medicamento|La droga|El remedio] no le [hizo|surtió|causó] (ningún) efecto. / La medicina no surtió efecto en ella.
+T She is the heir to a fortune. => Es la heredera de una fortuna. / Es heredera de una fortuna.
+R Make it formal with Tras: Después de varios intentos, abandonaron la búsqueda. => Tras varios intentos, abandonaron la búsqueda.
+R Make it formal with con posterioridad: Más tarde se aclararon los hechos. => Con posterioridad se aclararon los hechos. / Los hechos se aclararon con posterioridad.
+P Tell how an important person in your town or family was succeeded, in order: what happened as soon as they left, what happened immediately afterwards, what came later, and what you see now when you look back. || Apenas murió mi abuelo, sus herederos empezaron a discutir. Acto seguido, dos de ellos contrataron abogado. Con posterioridad se supo que el sucesor en el negocio sería mi tío. Cuando vuelvo la vista atrás, pienso que bastaba una conversación. || straight after: apenas, en cuanto, acto seguido, al instante :: (?:apenas|en cuanto|acto seguido|al instante) || later: tras, con posterioridad :: (?:\btras\b|con posterioridad|el día después) || who came next :: (?:suces|hereder|descendient) || looking back :: (?:mir[a-záéíóú]+ (?:al pasado|hacia atrás|atrás)|la vista atrás|retrospectiv)
+
+# nt-anticipacion-c1
+T Nobody foresaw the consequences. => Nadie previó las consecuencias. / Nadie había previsto las consecuencias.
+T The doctor made an early diagnosis. (precoz) => El médico hizo un diagnóstico precoz. / [El médico|La médica|El doctor|La doctora] hizo un diagnóstico precoz.
+T They called early elections. (anticipadas) => Convocaron elecciones anticipadas. / Llamaron a elecciones anticipadas.
+T I'd rather pay in advance. (por anticipado) => Prefiero pagar por anticipado. / Prefiero pagar [por anticipado|con anticipación|anticipadamente].
+T She was ahead of her time. => Se adelantó a su tiempo. / Se adelantó a su época. / [Estaba|Iba] adelantada a su [tiempo|época].
+T It's a premature decision. => Es una decisión prematura. / Es una decisión apresurada y prematura.
+R Say it with pronosticar: Los expertos dicen que el invierno será frío. => Los expertos pronostican que el invierno será frío. / Los expertos pronostican un invierno frío.
+P Write about a problem your city could have avoided: what was forecast, who foresaw it or got ahead of it, what would have prevented it, and what should be done in advance next time. || Los meteorólogos pronosticaron lluvias fuertes, pero el alcalde no previó las inundaciones. Solo un barrio se anticipó y limpió los canales. Para prevenir otro desastre, hay que actuar a tiempo y avisar con anticipación. || four of the lesson's words :: (?:(?:prev(?:er|é|ió|ieron|isto|ista|ía|enir|ino|isor)|pred(?:ijo|ice|ecir)|pronostic|pronóstic|prematur|precoz|anticip|adelant|a tiempo|antelación)[\s\S]*?){4}
+
+# nt-retraso-c1
+T They apologised for the delay in answering. (la demora) => Pidieron disculpas por la demora en responder. / [Pidieron disculpas|Se disculparon] por la demora en [responder|contestar].
+T We have to postpone the wedding because of the rain. => Hay que aplazar la boda por la lluvia. / [Hay que|Tenemos que|Debemos] [aplazar|posponer] la boda [por|a causa de|debido a] la lluvia. / Tenemos que aplazar el matrimonio por la lluvia.
+T It's getting late; we should go. => Se hace tarde; deberíamos irnos. / [Se hace|Se está haciendo|Se nos hace] tarde; [deberíamos irnos|deberíamos ir saliendo|tenemos que irnos|nos deberíamos ir].
+T The bus was delayed two hours. (demorarse) => El bus se demoró dos horas. / El bus se [demoró|retrasó|atrasó] dos horas.
+T It was a late reaction: the damage was already done. (tardía) => Fue una reacción tardía: el daño ya estaba hecho. / Fue una reacción tardía: ya el daño estaba hecho.
+R Say it with a noun: Aplazaron el juicio, y eso causó polémica. (El aplazamiento...) => El aplazamiento del juicio causó polémica.
+R Make it more formal with posponer: La asamblea queda para el martes. (Se...) => Se pospone la asamblea para el martes. / Se pospone la asamblea hasta el martes. / Se pospuso la asamblea para el martes. / La asamblea se pospone para el martes.
+P Write an official notice to passengers or customers about a delay: apologise for it, explain the cause, say what is postponed until when, and what will be done so that it doesn't get late for anyone. || Pedimos disculpas por la demora en la salida del vuelo 214. La neblina obligó a aplazar todos los despegues de la mañana. La salida se pospone hasta las once. Si a alguien se le hace tarde para una conexión, nuestro personal le buscará otro vuelo. || the delay: demora, atraso or retraso :: (?:demor|atras|retras) || postpone: aplazar, posponer :: (?:aplaz|aplac|pospon|pospus|posp) || getting late :: (?:hac[a-záéíóú]+ tarde|tardí[oa])
+
+# nt-frecuencia-c1
+T Complaints are an everyday thing here. (el pan de cada día) => Las quejas son el pan de cada día aquí. / [Aquí|Acá] las quejas son el pan de cada día. / Las quejas [aquí|acá] son el pan de cada día.
+T She calls me all the time. (a cada rato) => Me llama a cada rato. / Me llama [a cada rato|a cada nada|a cada instante].
+T You can come whenever you want. (to a friend, siempre que) => Puedes venir siempre que quieras. / Puedes venir [siempre que|cuando|cada vez que] quieras.
+T I generally work alone. (por lo general) => Por lo general, trabajo solo. / Por lo general, trabajo [solo|sola]. / Trabajo [solo|sola] por lo general.
+T They publish a quarterly report. => Publican un informe trimestral. / Publican un informe cada tres meses.
+T I had never seen anything like it. (Jamás) => Jamás había visto algo así. / Jamás había visto [algo así|algo semejante|nada igual|algo igual|nada parecido|cosa igual|nada semejante]. / [Jamás|Nunca] había visto [algo así|algo semejante|nada igual|nada parecido].
+R Make it formal with raramente: Casi nunca produce efectos secundarios. => Raramente produce efectos secundarios.
+R Say it with frecuentar: Van mucho a ese bar. => Frecuentan ese bar. / Frecuentan mucho ese bar.
+P Describe the life of a block or an office by how often things happen: something that is an everyday thing, something every two, three or six months, something rare, and what people can do whenever they like. || En mi cuadra, los trancones son el pan de cada día. La asamblea es semestral y rara vez va alguien. Los vecinos frecuentan la tienda de don Luis, que fía siempre que uno lo necesite. || everyday: el pan de cada día, a cada rato, a menudo :: (?:pan de cada día|a cada (?:rato|nada|instante)|a menudo|por lo general) || a fixed period: trimestral, semestral, bimestral :: (?:bimensual|bimestral|trimestral|cuatrimestral|semestral|anual) || rare: rara vez, raramente, jamás, poco corriente :: (?:rara vez|raramente|jamás|poco corriente|escasa frecuencia|de vez en cuando) || whenever: siempre que or cada vez que :: (?:siempre que|cada vez que|todas las veces que)
+
+# nt-repeticion-c1
+T We take turns looking after the children. => Nos turnamos para cuidar a los niños. / Nos turnamos para cuidar [a los niños|de los niños]. / Nos turnamos cuidando a los niños.
+T She asked me over and over. (una y otra vez) => Me preguntó una y otra vez. / Me lo [preguntó|pidió] una y otra vez. / Una y otra vez me [preguntó|pidió].
+T He has a recurring dream. => Tiene un sueño recurrente.
+T They relived the past during dinner. => Revivieron el pasado durante la cena. / Durante la cena revivieron el pasado. / Revivieron el pasado en la cena.
+T She fell back into the same error. (recaer) => Recayó en el mismo error. / Ella recayó en el mismo error.
+T He's still at it with the same story, on and on. (dale que dale) => Sigue dale que dale con la misma historia. / Sigue dale que dale con el mismo cuento. / Sigue [dale que dale|erre que erre] con [la misma historia|el mismo cuento].
+R Say it with insistentemente: Pidió muchas veces que lo escucharan. => Pidió insistentemente que lo escucharan.
+P Write about something that keeps repeating itself in politics, at work or in your family: what is recurring, what people relapse into, who takes turns to do what, and who goes on and on about it. || En mi oficina hay un problema recurrente: la impresora se daña una y otra vez. El técnico la arregla y, a la semana, recae. Nosotros nos turnamos para llamarlo, y mi jefa sigue dale que dale con que no hay plata para otra. || four of the lesson's words :: (?:(?:una y otra vez|recurrente|redundante|reproduc|revivi|revive|reviv|reca(?:e|í|y)|reincid|turn(?:a|á|o)|guardia|insisten|dale que dale|erre que erre)[\s\S]*?){4}
+
+# nt-finalizacion-c1
+T The contract expires at the end of the month. (vencer) => El contrato vence a fin de mes. / El contrato (se) vence [a fin de mes|a final de mes|a finales de mes|al final del mes|a fines de mes].
+T My passport has expired. (vencido) => Mi pasaporte está vencido. / Tengo el pasaporte vencido. / Se me venció el pasaporte. / Mi pasaporte se venció. / Mi pasaporte [venció|se venció|ya venció].
+T He ended up confessing everything. (acabar por) => Acabó por confesarlo todo. / Acabó por confesar todo. / Acabó por [confesarlo|confesar|admitirlo] todo.
+T I've even thought that you didn't want to see me. (to a friend, llegar a) => He llegado a pensar que no querías verme. / [He llegado|Llegué] a pensar que no querías verme. / [He llegado|Llegué] a pensar que no me querías ver.
+T The judge ordered the premises to be closed. (clausurar) => La jueza ordenó clausurar el local. / [La jueza|El juez|La juez] ordenó clausurar el [local|establecimiento]. / [La jueza|El juez] ordenó que [clausuraran|se clausurara] el [local|establecimiento].
+T The last speaker died and the language died out. (extinguirse) => Murió el último hablante y la lengua se extinguió. / [Murió el último hablante|El último hablante murió] y [la lengua se extinguió|se extinguió la lengua|el idioma se extinguió|se extinguió el idioma].
+R Say it with poner fin a: La comisión terminó las negociaciones. => La comisión puso fin a las negociaciones.
+P Tell how something ended: a job, a company, a strike, a long relationship. Say what expired or when the deadline was up, what put an end to it, and how you or others ended up (acabar + gerund or acabar por). || El plazo para salvar la fábrica se cumplió en octubre. Los dueños anunciaron el cierre y el sindicato decidió poner fin a la huelga. Yo había llegado a pensar que la abrirían de nuevo, pero acabé buscando trabajo en otra ciudad. || what expired or was up: vencer, vencerse, cumplirse :: (?:venc|cumpl)[a-záéíóú]+ || what ended it: poner fin, concluir, clausurar, cierre, desenlace :: (?:p[uo][a-záéíóú]+ fin|conclu|clausur|cierre|culmin|desenlace|finaliz) || how it ended up: acabar or llegar a :: (?:acab[a-záéíóú]+ (?:por \S+|\S+ndo)|lleg[a-záéíóú]+ a \S+r\b)
+
+# nt-continuacion-c1
+T It's been raining for days without stopping. (sin cesar) => Hace días que llueve sin cesar. / [Hace días que llueve|Lleva días lloviendo|Llueve desde hace días|Ha llovido durante días] sin cesar.
+T He's forever complaining. (pasarse la vida) => Se pasa la vida quejándose.
+T Let's take up the conversation again where we left it. (retomar) => Retomemos la conversación donde la dejamos. / [Retomemos|Vamos a retomar] la conversación [donde|en donde] la [dejamos|habíamos dejado].
+T I'm gradually getting used to the cold. (ir + gerund) => Voy acostumbrándome al frío. / [Voy acostumbrándome|Me voy acostumbrando] al frío.
+T She never tires of asking. => No se cansa de preguntar. / Nunca se cansa de preguntar.
+T The situation remains unchanged. (mantenerse) => La situación se mantiene sin cambios. / La situación se mantiene igual.
+R Say it with permanecer: El testigo siguió callado durante el juicio. => El testigo permaneció callado durante el juicio. / El testigo permaneció en silencio durante el juicio.
+P Write about something you, or someone you admire, keep doing in spite of everything. Use ir + gerund, retomar or perseverar en, and one way to say without stopping. || Mi tía retomó la carrera a los cincuenta años. Al principio se pasaba la vida diciendo que no podía, pero perseveró en su empeño y fue aprobando una materia tras otra. Estudia sin cesar, y no se cansa de hacer preguntas. || ir + gerund :: \b(?:voy|vas|va|vamos|van|iba|iban|fue|fueron|fui|he ido|ha ido)[a-z]* \S+ndo(?:me|te|se|nos|lo|la|le)?\b || retomar, proseguir or perseverar :: (?:retom|prosig|prosegu|persever|prosigu) || without stopping: sin cesar, sin interrupción, ininterrumpidamente, continuamente :: (?:sin cesar|sin interrupción|ininterrumpidamente|continuamente|todo seguido|no se cansa|no me canso)
+
+# nt-permanencia-c1
+T It's an unforgettable memory. (imborrable) => Es un recuerdo imborrable.
+T She managed to keep calm. (conservar) => Logró conservar la calma. / [Logró|Consiguió|Pudo] conservar la calma.
+T That day was etched in my memory. (quedar grabado) => Ese día me quedó grabado en la memoria. / [Ese|Aquel] día [me quedó|se me quedó|quedó] grabado (en la [memoria|mente]).
+T They want to preserve the tradition. => Quieren preservar la tradición. / Quieren [preservar|conservar|mantener] la tradición.
+T The patient's condition has become stable. (estabilizarse) => El estado del paciente se estabilizó. / El estado [del paciente|de la paciente] se [estabilizó|ha estabilizado].
+T He held out until the end without complaining. (aguantar) => Aguantó hasta el final sin quejarse.
+R Make it formal with permanecer: Sus principios siguen siendo los mismos. (... invariables) => Sus principios permanecen invariables.
+P Write about a place or a custom that has not changed: what is kept, who preserves it, what has had to hold out, and a memory of it that stayed with you. || La plaza de mi pueblo permanece inalterable desde hace un siglo, y la iglesia se conserva intacta. Las señoras que venden dulces preservan la tradición y han aguantado crisis y terremotos. Me quedó grabado el olor de la panela: es un recuerdo imborrable. || unchanging: permanecer, invariable, inalterable, indestructible :: (?:permanec|invariable|inalterable|indestructible|intact) || keeping it: conservar, preservar, mantener :: (?:conserv|preserv|manten|mantien|mantuv) || a lasting memory: imborrable, quedar grabado :: (?:imborrable|grabad[oa])
+
+# nt-cantidad-relativa-c1
+T There was a crowd waiting at the door. (muchedumbre) => Había una muchedumbre esperando en la puerta. / Había una muchedumbre esperando [en|a|frente a] la puerta. / Una muchedumbre esperaba [en|a|frente a] la puerta.
+T Add a pinch of salt and a handful of rice. (to a friend) => Agrega una pizca de sal y un puñado de arroz. / [Agrega|Añade|Échale|Agrégale|Ponle] una pizca de sal y un puñado de arroz.
+T That house cost them a fortune. (una millonada) => Esa casa les costó una millonada. / Esa casa les [costó|salió por] una millonada.
+T Water is scarce in summer. (escasear) => El agua escasea en verano. / El agua escasea en [verano|el verano]. / En verano escasea el agua. / En verano el agua escasea.
+T There were at most ten people. => Había como mucho diez personas. / Había [como mucho|máximo|a lo sumo|cuando mucho|como máximo] diez personas. / Como mucho había diez personas.
+T They offered us a laughable discount. (ridículo) => Nos ofrecieron un descuento ridículo. / Nos [ofrecieron|hicieron|dieron] un descuento ridículo.
+R Say it with la carencia de: A la región le faltan médicos. (La región sufre...) => La región sufre una carencia de médicos. / La región sufre la carencia de médicos. / La región sufre carencia de médicos.
+P Write about what there is too much of and too little of where you live. Use a noun for a group or a portion, two ways to say a lot, and two ways to say a little. || En mi ciudad hay toneladas de basura en las calles y un exceso de vallas publicitarias. Escasean los árboles, y la carencia de andenes es grave. El domingo, en el único parque, se junta una muchedumbre de ciclistas. || too much or a lot, twice :: (?:(?:un montón|montañas|toneladas|exceso|abundan|numeros|considerable|excesiv|incontable|en cantidad|en abundancia|millonada|muchedumbre)[\s\S]*?){2} || too little, twice :: (?:(?:carencia|escas|reducid|ridícul|moderad|como mucho|apenas)[\s\S]*?){2}
+
+# nt-presencia-ausencia-c1
+T There wasn't a soul in the street. => No había ni un alma en la calle. / No había (ni) un alma en la calle. / En la calle no había ni un alma.
+T The concert was packed. (a reventar) => El concierto estaba a reventar. / El concierto estaba [a reventar|abarrotado].
+T I'd rather tell you to your face. (to a friend) => Prefiero decírtelo a la cara. / Prefiero decírtelo [a la cara|en la cara|de frente].
+T They talk about her behind her back. => Hablan de ella a sus espaldas. / Hablan [de ella|mal de ella] a [sus|las] espaldas. / Hablan a sus espaldas.
+T The mayor was conspicuous by his absence. => El alcalde brilló por su ausencia. / El alcalde brillaba por su ausencia.
+T The rumour spread through the whole building. (propagarse) => El rumor se propagó por todo el edificio. / El rumor se [propagó|difundió|regó|extendió] por todo el edificio.
+R Say it with pasar desapercibido: Nadie notó el cambio. (El cambio...) => El cambio pasó desapercibido. / El cambio pasó inadvertido.
+R Make it formal with acudir a: Todos los vecinos fueron a la asamblea. => Todos los vecinos acudieron a la asamblea.
+P Tell about an event where the wrong number of people came, or the wrong people. Say how full it was, who turned up or was missing, what went unnoticed, and what was said to someone's face or behind their back. || A la presentación del libro acudimos cuatro gatos, mientras el bar de al lado estaba a reventar. El editor brilló por su ausencia. Que el autor lloraba pasó desapercibido. Después, todos hablaron a sus espaldas; nadie se lo dijo a la cara. || how full or empty :: (?:un alma|cuatro gatos|abarrotad|a reventar) || who came or was missing :: (?:asist|acud|present|falt|ausen|aparec|reaparec) || what went unnoticed, or spread :: (?:desapercibid|inadvertid|propag|difund) || to someone's face or behind their back :: (?:a la cara|cara a cara|frente a frente|espaldas)
+
+# nt-normalidad-c1
+T His reaction was completely unexpected. => Su reacción fue del todo inesperada. / Su reacción fue [del todo|totalmente|completamente] inesperada.
+T She's one of a kind in her profession. (fuera de serie) => Es una fuera de serie en su profesión. / Es [una|un] fuera de serie en su profesión.
+T The contract conforms to the law. (ajustarse) => El contrato se ajusta a la ley.
+T As an exception, the museum opens on Monday. (Excepcionalmente) => Excepcionalmente, el museo abre el lunes. / Excepcionalmente, el museo [abre|abrirá] [el|este] lunes. / El museo, excepcionalmente, [abre|abrirá] [el|este] lunes.
+T The usual thing is to pay in advance. (lo habitual) => Lo habitual es pagar por adelantado. / Lo habitual es pagar [por adelantado|por anticipado|con anticipación|antes].
+T The government regulated the sector. => El gobierno reguló el sector.
+R Say it with fuera de lo común: Tiene un talento muy poco común. => Tiene un talento fuera de lo común.
+R Say it with atenerse a: Los jueces deben respetar la norma. => Los jueces deben atenerse a la norma. / Los jueces se deben atener a la norma.
+P Write about someone who doesn't do things the usual way. Say what the usual thing is (lo habitual), how their way differs, which rule they do or don't keep to, and judge them with a precise adjective. || En mi barrio, lo habitual es cerrar la panadería a las ocho. Doña Elvira no se atiene a esa norma y abre de madrugada para los taxistas. Su pan se sale de lo convencional, y ella es una fuera de serie. || the usual thing: lo habitual, usual, convencional, estándar, corriente :: (?:habitual|usual|convencional|estándar|corriente|establecid) || a rule: atenerse a, ajustarse a, regular, la norma :: (?:at(?:ien|en|uv)|ajust|regul|norma|canon) || praise: fuera de serie, fuera de lo común, excepcional, admirable, asombroso :: (?:fuera de (?:serie|lo común)|excepcional|extraordinari|admirable|asombros|sensacional)
+
+# nt-interes-c1
+T The novel is gripping from start to finish. => La novela es apasionante de principio a fin. / La novela [es|resulta] apasionante de principio a fin.
+T The talk was engaging, despite the topic. (amena) => La charla fue amena, a pesar del tema. / La charla [fue|resultó] amena[,|] [a pesar del|pese al] tema.
+T I was bored to death in that meeting. => Me moría de aburrimiento en esa reunión. / Me [moría|morí] de aburrimiento en [esa|aquella] reunión. / En esa reunión me [moría|morí] de aburrimiento.
+T The case aroused a lot of interest. => El caso despertó mucho interés. / El caso despertó gran interés.
+T They treated us with indifference. => Nos trataron con indiferencia.
+T She feels drawn to dangerous sports. (sentirse atraída) => Se siente atraída por los deportes peligrosos. / Se siente atraída por los deportes de riesgo.
+R Make it formal with carecer de: El debate no tiene interés. => El debate carece de interés.
+R Say it with volverse: Antes el trabajo era variado; ahora es monótono. (El trabajo...) => El trabajo se volvió monótono. / El trabajo se ha vuelto monótono. / El trabajo se volvió monótono con el tiempo.
+P Write a short, honest review of two things you read, watched or attended this year: one that fascinated you and one that bored you. Use four precise words or phrases from the lesson. || El documental sobre el páramo resulta apasionante: es ameno, despierta el interés hasta de los niños y se ve de un tirón. La serie que vino después, en cambio, se vuelve monótona. El protagonista me trató con indiferencia, y yo a él: me moría de aburrimiento. || what fascinated you :: (?:apasionante|amen[oa]|asombros|seductor|atrayente|fascin|excepcional|fuera de lo común|despert|despiert|atra(?:íd|j|e)) || what bored you :: (?:monóton|pesad[oa]|insoportable|aburrimiento|carec|fastidio|pesadez|indiferen|vulgar) || four words from the lesson :: (?:(?:apasionante|amen[oa]|asombros|seductor|atrayente|fascin|excepcional|fuera de lo común|despert|despiert|atra(?:íd|j|e)|monóton|pesad[oa]|insoportable|aburrimiento|carec|fastidio|pesadez|indiferen|vulgar)[\s\S]*?){4}
+
+# nt-aceptabilidad-c1
+T Their proposal is hardly acceptable. => Su propuesta es difícilmente aceptable. / Su propuesta [es|resulta] difícilmente aceptable.
+T The plan makes no sense at all. => El plan no tiene ningún sentido. / El plan no tiene [ningún sentido|sentido alguno|el más mínimo sentido].
+T The company admitted its mistake publicly. => La empresa reconoció públicamente su error. / La empresa reconoció [públicamente su error|su error públicamente|su error en público]. / La [empresa|compañía] admitió públicamente su error. / La empresa admitió su error públicamente.
+T I won't stand for that. (informal, pasar por) => No paso por eso. / Yo no paso por eso. / Por [eso|ahí] no paso.
+T They firmly opposed the idea. => Se opusieron firmemente a la idea. / Se opusieron [firmemente|con firmeza] a la idea. / Se opusieron a la idea [firmemente|con firmeza].
+T What he did was an outrage. (una barbaridad) => Lo que hizo fue una barbaridad. / Fue una barbaridad lo que hizo.
+R Make it formal with Resulta inadmisible que: No paso por que nos traten así. => Resulta inadmisible que nos traten así.
+R Say it with un acierto: Contratarla fue una buena decisión. => Contratarla fue un acierto.
+P A company has doubled the price of something you use. Write to them formally: say what is reasonable, what is unacceptable (resulta inadmisible que + subjunctive), what makes no sense, and what you oppose. || Entiendo que una subida moderada es razonable. Sin embargo, resulta inadmisible que dupliquen el precio sin avisar, y no tiene sentido que los clientes antiguos paguemos más que los nuevos. Me opongo a esta medida y espero que reconozcan su error. || what is reasonable or not: razonable, coherente, incoherente, ilógico :: (?:razonable|coherente|ilógic|acierto|disparate) || resulta inadmisible que + subjunctive :: @subjunctiveAfter trigger=inadmisible_que || oponerse a, no tener sentido :: (?:opon|opus|sentido)
+
+# nt-conformidad-c1
+T He settled for an apology. => Se conformó con una disculpa. / Se conformó con [una disculpa|unas disculpas].
+T The boss turned a blind eye. => El jefe hizo la vista gorda. / La jefa hizo la vista gorda.
+T We had no choice but to sign. => No nos quedó más remedio que firmar. / No [nos quedó|tuvimos|hubo] [más|otro] remedio que firmar. / No [teníamos|nos quedaba] [más|otro] remedio que firmar. / No nos quedó otra que firmar. / No nos quedó de otra que firmar.
+T The decision was taken by consensus. => La decisión se tomó por consenso. / La decisión fue tomada por consenso. / Se tomó la decisión por consenso.
+T She gave a flat no. (rotundo) => Dio un no rotundo. / Dijo un no rotundo. / Respondió con un no rotundo.
+T The director gave the project the go-ahead. (el visto bueno) => La directora le dio el visto bueno al proyecto. / [La directora|El director] le dio el visto bueno al proyecto. / [La directora|El director] dio el visto bueno al proyecto.
+R Say it with otra salida: Teníamos que renegociar el contrato. (No había...) => No había otra salida que renegociar el contrato. / No había más salida que renegociar el contrato.
+R Say it with estar conforme: Los socios están de acuerdo con el precio. => Los socios están conformes con el precio.
+P Tell how a decision was reached in a family or a company: who gave their consent, who gave way, who turned a blind eye, and what there was no choice but to do. || Mi mamá no quería vender la finca, pero al final nos dio su consentimiento. Mi tío cedió también, con resignación. Todos hicimos la vista gorda con las cuentas viejas, porque no quedaba más remedio que pagar las deudas. || agreeing: aprobación, consentimiento, consenso, visto bueno, conforme :: (?:aprobación|consentimiento|consenso|visto bueno|conformes?) || giving way: ceder, conformarse con, resignación :: (?:ced(?:ió|í|ieron|e|er)|conform(?:ó|é|aron|a)|resignación) || no choice: no quedar más remedio que, no haber otra salida que :: (?:remedio que|otra salida que|otro remedio) || hacer la vista gorda :: vista gorda
+
+# nt-cualidad-general-c1
+T The course consists of four modules. (constar) => El curso consta de cuatro módulos.
+T That reaction isn't like her. (propia) => Esa reacción no es propia de ella.
+T It really looks like a misunderstanding. (tener toda la pinta) => Tiene toda la pinta de ser un malentendido. / Tiene toda la pinta de un malentendido.
+T Both projects are, in essence, very similar. => Ambos proyectos son, en esencia, muy parecidos. / [Ambos|Los dos] proyectos son, en esencia, muy [parecidos|similares]. / En esencia, [ambos|los dos] proyectos son muy [parecidos|similares].
+R Make it formal with presentar: La plaza se veía extraña. => La plaza presentaba un aspecto extraño.
+R Say it with estar constituido por: El comité tiene siete miembros. => El comité está constituido por siete miembros.
+P Describe an institution, a museum or an exam for someone who doesn't know it: what it really is (en esencia), what parts it has (consta de), how it looks, and something you wouldn't expect from it (no es propio de). || La biblioteca es, en esencia, un centro cultural: consta de tres salas, un teatro y una huerta. Por fuera presenta un aspecto descuidado que no es propio de un edificio tan querido. Dentro, en cambio, tiene pinta de casa. || en esencia or la naturaleza de :: (?:en esencia|naturaleza|esencia) || its parts: constar de or estar constituido por :: (?:const(?:a|aba|an) de|constituid[oa]s? por) || how it looks: tener pinta de, presentar un aspecto, apariencia :: (?:pinta de|aspecto|apariencia) || propio de, propia de :: propi[oa]s? de
+
+# nt-valor-precio-c1
+T The repair cost me an arm and a leg. => La reparación me costó un ojo de la cara. / [La reparación|El arreglo] me [costó|salió por] un ojo de la cara.
+T They charge a token price. (simbólico) => Cobran un precio simbólico.
+T He tried to haggle over the price of the car. => Intentó regatear el precio del carro. / [Intentó|Trató de] regatear [el precio|por el precio] del carro.
+T The company covered the travel expenses. => La empresa cubrió los gastos del viaje. / La empresa [cubrió|costeó] los gastos [del viaje|de viaje].
+T The painting was valued at two million pesos. => El cuadro fue valorado en dos millones de pesos. / [El cuadro|La pintura] [fue valorado|fue valorada|se valoró|está valorado|fue avaluado] en dos millones de pesos. / Valoraron el cuadro en dos millones de pesos.
+T At that price, the flat is dirt cheap. (regalado) => A ese precio, el apartamento está regalado. / Por ese precio, el apartamento está regalado. / El apartamento está regalado a ese precio.
+R Say it with asequible: Son viviendas que casi todos pueden pagar. => Son viviendas asequibles. / Son viviendas asequibles para casi todos.
+R Say it with a precio de costo: Nos vendieron los libros sin ganar nada. => Nos vendieron los libros a precio de costo.
+P Tell the story of something you bought or sold: what it was worth, how the price was agreed, what it cost in the end, and whether it has gained or lost value. || Compré un piano de segunda mano, valorado en ocho millones. La dueña pedía una millonada, pero regateamos y me lo dejó casi a precio de costo: una ganga. El transporte, eso sí, me costó un ojo de la cara. Con los años ha perdido valor. || what it was worth: valorado en, un valor, ganar or perder valor :: valor || agreeing the price: regatear or negociar :: (?:regate|negoci) || cheap or dear: ganga, regalado, asequible, módico, costoso, un ojo de la cara, a precio de :: (?:ganga|regalad|asequible|módic|simbólic|costos|ojo de la cara|precio de (?:costo|fábrica)|económic)
+
+# nt-facilidad-c1
+T The rules are easy to explain. => Las reglas son fáciles de explicar.
+T It's hard to understand these instructions. (Es difícil...) => Es difícil entender estas instrucciones. / Es difícil [entender|comprender] estas instrucciones.
+T The breakdown held up the traffic for hours. (dificultar) => La avería dificultó el tráfico durante horas. / [La avería|La falla|La varada] dificultó el [tráfico|tránsito] [durante horas|por horas].
+T The new system speeds up the paperwork. => El nuevo sistema agiliza los trámites. / [El nuevo sistema|El sistema nuevo] agiliza los trámites.
+T With this budget, the project is unfeasible. => Con este presupuesto, el proyecto es irrealizable. / Con este presupuesto, el proyecto [es|resulta] [irrealizable|inviable]. / El proyecto es irrealizable con este presupuesto.
+R Start with El problema: Es difícil resolver el problema. => El problema es difícil de resolver.
+R Say it with posibilitar: Gracias a la ley, más gente puede tener vivienda. (La ley...) => La ley posibilita el acceso a la vivienda. / La ley posibilita que más gente tenga vivienda. / La ley posibilita que más gente pueda tener vivienda.
+F Las instrucciones son difícil de seguir, y es fácil de perderse. => Las instrucciones son difíciles de seguir, y es fácil perderse. | The adjective agrees; no de when the infinitive is the subject.
+P Write to your town hall about a service or an online form: what is easy or hard to do (with and without de), what makes it harder, and what would speed it up or make it possible. || El formulario es difícil de encontrar y las preguntas resultan confusas. Es fácil equivocarse y perderlo todo. El sistema de citas dificulta las cosas aún más. Un botón para guardar agilizaría el trámite y posibilitaría hacerlo en dos días. || fácil or difícil de + infinitive :: (?:fácil|difícil)(?:es)? de [a-záéíóúñ]+r\b || es fácil or es difícil + infinitive, without de :: \bes (?:muy |más |casi )?(?:fácil|difícil) (?!de )[a-záéíóúñ]+r || facilitar, agilizar, posibilitar :: (?:facilit|agiliz|posibilit) || dificultar or complicarse :: (?:dificult|complic)
+
+# fn-habilidad-c1
+T I'm good with numbers. (dárseme) => Se me dan bien los números. / Los números se me dan bien. / A mí se me dan bien los números.
+T Nobody can beat her at chess. => No hay quien le gane al ajedrez. / No hay quien le gane [al ajedrez|en ajedrez|jugando al ajedrez|jugando ajedrez|en el ajedrez].
+T He's very competent at managing large teams. => Es muy competente gestionando equipos grandes. / Es muy competente [gestionando|manejando|dirigiendo|liderando] equipos grandes.
+T I'm a bit clumsy at dancing. (torpe para) => Soy un poco torpe para bailar. / Soy un poco torpe para el baile. / Soy algo torpe para [bailar|el baile].
+T Your brother is brilliant at maths. (to a friend, Colombia: un duro) => Tu hermano es un duro en matemáticas. / Tu hermano es un duro [en|para|con|en las|para las] matemáticas.
+R Make it formal with ser competente en: Se me da bien la atención al cliente. => Soy competente en la atención al cliente. / Soy competente en atención al cliente. / Soy muy competente en la atención al cliente.
+R Make it informal with un as de: Es muy buena en informática. => Es un as de la informática. / Es todo un as de la informática.
+P Write the same two facts about your own abilities twice: first for a job application (competente en, competente + gerund), then for a friend, boasting about one and admitting the other. || Me considero competente en la atención al público y muy competente resolviendo conflictos. Mi manejo de las hojas de cálculo es todavía limitado.\n¡Soy un duro para calmar clientes, no hay quien me gane! Eso sí, para Excel soy más torpe que un elefante. || formal: competente :: competente || boasting: un duro, un as, un fenómeno, no hay quien me gane, se me da bien :: (?:un dur[oa]|una dura|un as|un fenómeno|quien me gane|se me dan? bien|un fiera|un hacha) || admitting: torpe para, se me da mal :: (?:torpe|patos|se me dan? (?:mal|fatal|muy mal))

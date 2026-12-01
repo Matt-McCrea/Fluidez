@@ -1,0 +1,173 @@
+{
+ "hear": {
+  "from": "p-a1-viajes-hotel",
+  "title": "A late arrival",
+  "kind": "talk",
+  "speakersNote": "One person tells what happened on arriving in a city on the coast.",
+  "questions": [
+   {
+    "q": "When do they arrive?",
+    "options": [
+     "At nine in the evening",
+     "At six in the morning",
+     "At noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do they get to the hotel?",
+    "options": [
+     "By bus",
+     "By taxi",
+     "On foot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What kind of room do they ask for?",
+    "options": [
+     "One with a bath and a balcony",
+     "One with a view of the sea",
+     "A big room for four"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the receptionist give them?",
+    "options": [
+     "A phone number and a menu",
+     "A key and a map",
+     "A bottle of water"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the speaker feel when the ID card is missing?",
+    "options": [
+     "Scared",
+     "Bored",
+     "Pleased"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where had the card been?",
+    "options": [
+     "In the hotel",
+     "On the street",
+     "In the taxi"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-08-k1",
+  "title": "Have you ever",
+  "brief": "Say what you have and have not done, and ask a friend about it. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Alguna vez has estado en México?",
+    "en": "Have you ever been to Mexico?",
+    "hints": [
+     "Sí, ...",
+     "No, nunca ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, he estado dos veces.",
+      "en": "Yes, I've been twice."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, nunca he estado en México.",
+      "en": "No, I have never been to Mexico."
+     }
+    ]
+   },
+   {
+    "x": "¿Has estado en Cartagena?",
+    "en": "Have you been to Cartagena?",
+    "hints": [
+     "Sí, ...",
+     "No, todavía no ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, fui el año pasado.",
+      "en": "Yes, I went last year."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, todavía no.",
+      "en": "No, not yet."
+     }
+    ]
+   },
+   {
+    "x": "¿Ya terminaste la tarea?",
+    "en": "Have you finished your homework yet?",
+    "hints": [
+     "Todavía no ...",
+     "Sí, ya ..."
+    ],
+    "model": [
+     {
+      "x": "Todavía no he terminado.",
+      "en": "I haven't finished yet."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, ya terminé.",
+      "en": "Yes, I have already finished."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend you have never eaten ajiaco.",
+    "hints": [
+     "Nunca ...",
+     "No he ..."
+    ],
+    "model": [
+     {
+      "x": "Nunca he comido ajiaco.",
+      "en": "I've never eaten ajiaco."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend you have just arrived.",
+    "hints": [
+     "Acabo de ...",
+     "Ya ..."
+    ],
+    "model": [
+     {
+      "x": "Acabo de llegar.",
+      "en": "I've just arrived."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend when he or she went.",
+    "hints": [
+     "¿Cuándo ...?",
+     "¿Y cuándo ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Cuándo fuiste?",
+      "en": "When did you go?"
+     }
+    ]
+   }
+  ]
+ }
+}

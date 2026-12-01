@@ -36,7 +36,7 @@
     // lesson 7: f, q, k, l and the doubling mark
     { id: 'fa', ch: 'ف', nm: 'فَاء', name: 'fāʾ', tr: 'f', lesson: 7, say: 'English f. One dot above the loop.' },
     { id: 'qaf', ch: 'ق', nm: 'قَاف', name: 'qāf', tr: 'q', lesson: 7, say: 'A k from much further back, at the uvula. In Cairo and Beirut people say a catch in the throat instead. Two dots.' },
-    { id: 'kaf', ch: 'ك', nm: 'كَاف', name: 'kāf', tr: 'k', lesson: 7, say: 'English k. A little mark inside when it stands alone.' },
+    { id: 'kaf', ch: 'ك', nm: 'كَاف', name: 'kāf', tr: 'k', lesson: 7, say: 'English k. A little mark inside when it stands alone or ends a word.' },
     { id: 'lam', ch: 'ل', nm: 'لَام', name: 'lām', tr: 'l', lesson: 7, say: 'English l, light, as in leaf.' },
     // lesson 8: m, h and the two word endings
     { id: 'mim', ch: 'م', nm: 'مِيم', name: 'mīm', tr: 'm', lesson: 8, say: 'English m. A small round head with a tail.' },
@@ -118,10 +118,10 @@
       kinds: ['sound', 'hear', 'read', 'build'],
       card: { how: [
         'Hamza *ء* is a stop in the throat. It sits on a seat: *أ* (with a or u), *إ* (with i), *ؤ*, *ئ*, or alone *ء*.',
-        'At the start of a word it sits on alif: *أَنَا* anā, I. *إِ* has it below for i.',
+        'At the start of a word it sits on alif: *أَنَا* anā, I, with *أ* for a or u and *إ* for i. In a few words, such as *اِسْم* ism, name, the alif has no hamza and its vowel is dropped after another word: *مَا اسْمُكَ؟* mā smuka.',
         '*آ* (alif madda) is hamza plus long ā: *قُرْآن*.'],
         tip: 'Which seat it takes follows rules, but learn it with each word. The app forgives the first seat slip.' },
-      words: [{ ar: 'أَنَا', en: 'I' }, { ar: 'أُمّ', en: 'mother' }, { ar: 'أَب', en: 'father' }, { ar: 'سُؤَال', en: 'question' }, { ar: 'مَاء', en: 'water' }, { ar: 'سَأَلَ', en: 'he asked' }, { ar: 'أَيْنَ', en: 'where' }, { ar: 'بِئْر', en: 'a well' }] },
+      words: [{ ar: 'أَنَا', en: 'I' }, { ar: 'أُمّ', en: 'mother' }, { ar: 'أَب', en: 'father' }, { ar: 'اِسْم', en: 'name' }, { ar: 'سُؤَال', en: 'question' }, { ar: 'مَاء', en: 'water' }, { ar: 'سَأَلَ', en: 'he asked' }, { ar: 'أَيْنَ', en: 'where' }, { ar: 'بِئْر', en: 'a well' }] },
     { n: 10, title: 'الشَّمْس وَالْقَمَر', en: 'The article: sun and moon letters', letters: [],
       kinds: ['read', 'build', 'article'],
       card: { how: [

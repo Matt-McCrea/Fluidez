@@ -172,7 +172,7 @@ w.NL_PHRASES = [
 {"nl":"Hoe was je dag?","en":"How was your day?","th":"thuis","b":"A1","t":1},
 {"nl":"Ik ga naar bed.","en":"I'm going to bed.","th":"thuis","b":"A1","t":1},
 {"nl":"Goedemorgen! Goed geslapen?","en":"Morning! Did you sleep well?","th":"thuis","b":"A1","t":1},
-{"nl":"Wat is het wifi wachtwoord?","en":"What's the wifi password?","alt":["Wat is het wachtwoord van de wifi?"],"th":"thuis","b":"A1","t":1},
+{"nl":"Wat is het wifiwachtwoord?","en":"What's the wifi password?","alt":["Wat is het wachtwoord van de wifi?"],"th":"thuis","b":"A1","t":1},
 {"nl":"Het was heel gezellig.","en":"It was a really lovely time.","th":"thuis","b":"A2","t":1},
 {"nl":"Hoe laat is het?","en":"What time is it?","th":"tijd","b":"A1","t":1},
 {"nl":"Het is drie uur.","en":"It's three o'clock.","th":"tijd","b":"A1","t":1},

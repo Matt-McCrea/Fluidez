@@ -7,14 +7,14 @@
   'use strict';
   var E = window.ENGINE;
   var built = false;
-  var WORDS = {};      // exact lower-case spelling -> 1 (non-verb words the app knows)
-  var FORMS = {};      // exact spelling -> [[tense, person, inf], ...]
-  var FOLD = {};       // folded spelling -> {exact spelling: 1}
-  var NOUN = {};       // spelling -> {g:'m'|'f'|null, n:'s'|'p'|null}
-  var ADJ = {};        // spelling -> {g, n}
-  var FREQ = {};       // common word forms from subtitles (data/words.js): only used to avoid doubting real words
-  var ADJNOUN = {};    // adjectives the vocabulary lists with an article (el simpático): not nouns here
-  var NONVERB = {};    // words that are surely not verbs in this use (pronouns, preps, nouns...)
+  var WORDS = Object.create(null);      // exact lower-case spelling -> 1 (non-verb words the app knows)
+  var FORMS = Object.create(null);      // exact spelling -> [[tense, person, inf], ...]
+  var FOLD = Object.create(null);       // folded spelling -> {exact spelling: 1}
+  var NOUN = Object.create(null);       // spelling -> {g:'m'|'f'|null, n:'s'|'p'|null}
+  var ADJ = Object.create(null);        // spelling -> {g, n}
+  var FREQ = Object.create(null);       // common word forms from subtitles (data/words.js): only used to avoid doubting real words
+  var ADJNOUN = Object.create(null);    // adjectives the vocabulary lists with an article (el simpático): not nouns here
+  var NONVERB = Object.create(null);    // words that are surely not verbs in this use (pronouns, preps, nouns...)
 
   var IND = { presente: 1, preterito: 1, imperfecto: 1, futuro: 1, condicional: 1, perfecto: 1, plusc: 1, futperf: 1, condperf: 1 };
   var SUBJ = { presubj: 1, impsubj: 1, perfsubj: 1, pluscsubj: 1 };
@@ -59,6 +59,13 @@
   var IMPERS_ADJ = { importante: 1, necesario: 1, mejor: 1, posible: 1, probable: 1, bueno: 1, útil: 1, imposible: 1, normal: 1, increíble: 1, esencial: 1, fundamental: 1 };
   var NOCREO = { creo: 1, pienso: 1, cree: 1, crees: 1, creemos: 1, creen: 1, piensas: 1, piensa: 1, piensan: 1 };
 
+  /* it is + adjective + que: only adjectives that always take the subjunctive there (not claro, cierto, verdad, seguro, obvio, evidente) */
+  var IMPERS_MORE = setOf('malo triste raro extraño lógico natural justo injusto difícil conveniente preferible terrible horrible lamentable urgente improbable peligroso maravilloso genial aconsejable recomendable'.split(' '));
+  var HABER_SURE = setOf('he has hemos han habías habíamos habían habré habrás habremos habrán habrías habríamos hayas hayamos hayan hubieras hubiéramos hubieran'.split(' '));
+  var HABER_ALSO = setOf('ha había habrá habría haya hubiera'.split(' '));        // these also mean there is, there was
+  /* regular participles of verbs whose participle is irregular, and the endings their compounds share; none is a Spanish word (decido is, so only after haber) */
+  var BAD_PART = /^(?:(?:des|co|in|entre|inter)?rompido|(?:de|in|su|trans|pre|pros)?s?escribido|(?:des|re|satis)?(?:hacido|facido)|(?:com|des|dis|ex|im|o|pro|re|su|tras|contra)?ponido|(?:pre|entre)?veído|(?:de|re|en)?volvido|(?:re|entre)?abrido|(?:des|en|re)?cubrido|(?:contra|pre|ben|mal)?dicido|m[ou]rido|resolvido|disolvido|hicido)$/;
+
   var GUSTAR_SING = /^(gusta|gustaba|gustó|gustará|gustaría|encanta|encantaba|encantó|interesa|interesaba|interesó|molesta|molestaba|fascina|fascinaba|preocupa|preocupaba|importa|importaba)$/;
   var GUSTAR_PLUR = /^(gustan|gustaban|gustaron|gustarán|gustarían|encantan|encantaban|encantaron|interesan|interesaban|interesaron|molestan|molestaban|fascinan|fascinaban|preocupan|preocupaban|importan|importaban)$/;
   var DET_PLUR = { los: 1, las: 1, unos: 1, unas: 1, mis: 1, tus: 1, sus: 1, nuestros: 1, nuestras: 1 };
@@ -69,7 +76,7 @@
   function deacc(s) { return String(s).normalize('NFD').replace(/[̀-̂̄-ͯ]/g, '').normalize('NFC'); }   // keeps the tilde on n (U+0303)
   function fold(s) { return deacc(String(s)).replace(/ñ/g, 'n').replace(/ü/g, 'u'); }
   function lc(s) { return String(s).toLowerCase(); }
-  function setOf(list) { var o = {}; list.forEach(function (w) { o[w] = 1; }); return o; }
+  function setOf(list) { var o = Object.create(null); list.forEach(function (w) { o[w] = 1; }); return o; }
   function addFold(w) { var k = fold(w); (FOLD[k] = FOLD[k] || {})[w] = 1; }
   function addWord(w) { w = lc(w); if (!w || !/^[\p{L}]+$/u.test(w)) return; if (!WORDS[w]) { WORDS[w] = 1; addFold(w); } }
   function addForm(w, t, p, inf) { if (!/^[\p{L}]+$/u.test(w)) return; (FORMS[w] = FORMS[w] || []).push([t, p, inf]); addFold(w); }
@@ -172,6 +179,9 @@
 
   /* ---------- word knowledge ---------- */
   var isVerbMemo = {};
+  /* amigos, luces: a plural whose singular is a noun the app has */
+  function pluralNoun(w) { if (!NOUN[w] || !/s$/.test(w)) return false; if (NOUN[w].n === 'p') return true; return [w.slice(0, -1), w.slice(0, -2), w.slice(0, -3) + 'z'].some(function (b, i) { return (i === 0 ? /[aeiou]$/.test(b) : i === 1 ? /es$/.test(w) : /ces$/.test(w)) && NOUN[b] && NOUN[b].n === 's'; }); }
+  function isInf(w) { return !!WORDS[w] && !!(E.verbByInf && E.verbByInf(w)); }
   function formsOf(w) { return FORMS[w] || null; }
   function stripClitics(w) {
     var m = /^(.+?)((?:me|te|se|nos|os|lo|la|le|les|los|las){1,2})$/.exec(w);
@@ -391,11 +401,16 @@
       /* 7. subjunctive triggers */
       (function () {
         var vi = -1, q = text.slice(t.s);
+        if (w === 'dudo' && p1 && p1.lw === 'no') return;   // no dudo que tienes razón
         if (TRIG_QUE_FIRST[w] && n1 && n1.adj && n1.lw === 'que' && !(p1 && DETS[p1.lw] || p1 && /^(mi|tu|su|esa|esta)$/.test(p1.lw))) vi = i + 2;
-        else if (w === 'es' && n1 && n1.adj && IMPERS_ADJ[n1.lw] && n2 && n2.adj && n2.lw === 'que') vi = i + 3;
+        else if (/^(?:es|era|fue|sería|será|parece|pareció)$/.test(w) && n1 && n1.adj && !(p1 && p1.lw === 'lo' && w !== 'parece')) {
+          var k7 = /^(?:muy|bastante|súper)$/.test(n1.lw) ? i + 2 : i + 1, a7 = T[k7], q7 = T[k7 + 1];
+          if (a7 && a7.adj && (IMPERS_ADJ[a7.lw] || IMPERS_MORE[a7.lw]) && q7 && q7.adj && q7.lw === 'que') vi = k7 + 2;
+          else if (n1.lw === 'una' && n2 && n2.adj && /^(?:lástima|pena|suerte)$/.test(n2.lw) && T[i + 3] && T[i + 3].adj && T[i + 3].lw === 'que') vi = i + 4;
+        }
         else if (w === 'ojalá') { vi = (n1 && n1.adj && n1.lw === 'que') ? i + 2 : i + 1; }
         else if (w === 'para' && n1 && n1.adj && n1.lw === 'que') { vi = i + 2; if (sentenceHas(text, t.s, /[¿?]/)) vi = -1; }
-        else if (w === 'no' && n1 && n1.adj && NOCREO[n1.lw] && n2 && n2.adj && n2.lw === 'que') vi = i + 3;
+        else if (w === 'no' && n1 && n1.adj && NOCREO[n1.lw] && n2 && n2.adj && n2.lw === 'que') vi = sentenceHas(text, t.s, /[¿?]/) ? -1 : i + 3;
         else if ((w === 'antes' || w === 'sin') && ((n1 && n1.adj && n1.lw === 'que' && w === 'sin') || (w === 'antes' && n1 && n1.lw === 'de' && n2 && n2.lw === 'que'))) { vi = w === 'sin' ? i + 2 : i + 3; }
         if (vi < 0) return;
         // optional subject pronoun / negation / clitics before the verb
@@ -407,6 +422,42 @@
         var rd = FORMS[v.lw];
         if (rd.some(function (r) { return r[0] === 'participio' || r[0] === 'gerundio'; })) return;
         add(v.s, v.e, 'After "' + triggerText(T, i, vi) + '" Spanish usually wants the subjunctive. Is "' + v.w + '" the right form? Look again.');
+      })();
+
+      /* 7b. haber with a word that is not a participle: había limpié, he comer, han comiendo */
+      if ((HABER_SURE[w] || HABER_ALSO[w]) && nextAdj && !NONVERB[n1.lw] && !NOUN[n1.lw] && !ADJ[n1.lw] && FORMS[n1.lw] && !WORDS[fold(n1.lw)]) {
+        var r7 = FORMS[n1.lw], part7 = r7.some(function (r) { return r[0] === 'participio'; }), accented = /[éíó]$/.test(n1.lw);
+        if (!part7 && (HABER_SURE[w] || accented) && !(w === 'haya' && p1 && DETS[p1.lw])) add(t.s, n1.e, 'After "' + t.w + '" comes the -ado or -ido form of the verb. Is "' + n1.w + '" that form? Look again.');
+      } else if (/^(?:he|has|ha|hemos|han|había|habías|habíamos|habían)$/.test(w) && nextAdj && !NOUN[n1.lw] && !ADJ[n1.lw] && !NONVERB[n1.lw] && /(?:ar|er|ir)$/.test(n1.lw) && !FORMS[n1.lw] && isInf(n1.lw)) add(t.s, n1.e, 'After "' + t.w + '" comes the -ado or -ido form of the verb, not the infinitive. Look again.');
+      /* 7c. a regular participle where the verb has an irregular one: rompido, escribido */
+      if (BAD_PART.test(w) && !FORMS[w]) add(t.s, t.e, 'The -ido form of this verb is irregular. Is "' + t.w + '" right? Look again.');
+      else if (w === 'decido' && p1 && t.adj && (HABER_SURE[p1.lw] || HABER_ALSO[p1.lw])) add(p1.s, t.e, 'The participle of "decir" is irregular. Is "' + t.w + '" right? Look again.');
+      /* 7d. mi amigos, mis amigo */
+      if (/^(?:mi|tu|su)$/.test(w) && nextAdj && pluralNoun(n1.lw) && (w !== 'tu' || !FORMS[n1.lw]) && !(w === 'mi' && p1 && t.adj && PREP[p1.lw])) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
+      else if (/^(?:mis|tus|sus)$/.test(w) && nextAdj && NOUN[n1.lw] && NOUN[n1.lw].n === 's' && !ADJ[n1.lw] && !FORMS[n1.lw] && !(n2 && n2.adj && CONJ[n2.lw])) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
+      /* 7e. tu puedes */
+      if (w === 'tu' && nextAdj && FORMS[n1.lw] && !NOUN[n1.lw] && !ADJ[n1.lw] && !NONVERB[n1.lw] && !WORDS[n1.lw] && prevOk(T, i) && FORMS[n1.lw].every(function (r) { return r[0] !== 'gerundio' && r[0] !== 'participio'; }) && FORMS[n1.lw].some(function (r) { return r[1] === 'tú'; })) add(t.s, t.e, 'Does "tu" need an accent here? Before "' + n1.w + '" it means "you" (tú). Look again.');
+      /* 7f. ayer, anoche, la semana pasada with a verb that can only be present, right after it */
+      (function () {
+        var j = -1;
+        if (w === 'ayer' || w === 'anoche' || w === 'anteayer') j = i + 1;
+        else if (/^(?:semana|noche|año|mes|lunes|martes|miércoles|jueves|viernes|sábado|domingo|verano)$/.test(w) && n1 && n1.adj && /^pasad[oa]$/.test(n1.lw) && p1 && t.adj && /^(?:la|el)$/.test(p1.lw)) j = i + 2;
+        if (j < 0) return;
+        var f = j === i + 2 ? i - 1 : i, b = T[f - 1]; if (b && T[f].adj && !/^(?:y|pero|porque)$/.test(b.lw)) return;   // opens its clause
+        if (T[f].i > 0 && !T[f].adj && !/[.!?…\n,;:¿¡]/.test(text.slice(b.e, T[f].s))) return;
+        var gap = T[j] ? text.slice(T[j - 1].e, T[j].s) : ''; if (!T[j] || !/^,?[ \t]+$/.test(gap)) return;
+        var n = 0, subj = false;
+        while (T[j] && n < 4) {
+          var lw = T[j].lw;
+          if (ADVSKIP[lw] && lw !== 'ya' || CLITIC[lw] && T[j + 1] && FORMS[T[j + 1].lw] && !NOUN[T[j + 1].lw] || !subj && pronounGroup(lw, T[j].w)) { if (pronounGroup(lw, T[j].w)) subj = true; j++; n++; continue; }
+          if (!subj && T[j + 1] && T[j + 1].adj && /^(?:mi|mis|tu|su|sus|el|la|los|las|nuestro|nuestra)$/.test(lw) && NOUN[T[j + 1].lw]) { subj = true; j += 2; n++; continue; }
+          break;
+        }
+        var v = T[j]; if (!v || !T[j - 1] || isName(v) || NOUN[v.lw] || ADJ[v.lw] || NONVERB[v.lw] || !FORMS[v.lw]) return;
+        if (!v.adj && n) return;
+        /* told in the present on purpose (ayer estoy en la fila y se me acerca...): another present after "y" */
+        for (var h = v.i + 1; T[h] && !/[.!?\n]/.test(text.slice(T[h - 1].e, T[h].s)); h++) if (CONJ[T[h].lw]) { var z = T[h + 1]; while (z && (CLITIC[z.lw] || ADVSKIP[z.lw])) z = T[z.i + 1]; if (z && FORMS[z.lw] && FORMS[z.lw].some(function (r) { return r[0] === 'presente'; }) && !NOUN[z.lw]) return; }
+        if (FORMS[v.lw].every(function (r) { return r[0] === 'presente' || r[0] === 'imperativo' && r[1] !== 'usted'; }) && FORMS[v.lw].some(function (r) { return r[0] === 'presente'; })) add(v.s, v.e, 'With "' + (T[f].i === i ? t.w : T[f].w + ' ' + t.w + ' ' + n1.w).toLowerCase() + '" the verb is in the past. Is "' + v.w + '" past? Look again.');
       })();
 
       /* 8. gustar agreement */

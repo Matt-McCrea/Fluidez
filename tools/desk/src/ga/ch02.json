@@ -243,7 +243,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "How does it sound?",
+     "title": "How does it sound, and what does it mean?",
      "help": "Read the word aloud first, then choose.",
      "items": [
       {
@@ -258,37 +258,37 @@
        "why": "s beside i is sh."
       },
       {
-       "q": "Which is nearest to solas?",
-       "x": "solas",
+       "x": "Níl solas anseo.",
+       "q": "Is there a light here?",
        "options": [
-        "SHUL-as",
-        "SUL-ash",
-        "SUL-as"
+        "Yes, one",
+        "Yes, many",
+        "No"
        ],
        "answer": 2,
-       "why": "s beside o and a is a plain s."
+       "why": "níl = there isn't."
       },
       {
-       "q": "Which is nearest to beo?",
-       "x": "beo",
+       "x": "bó",
+       "q": "What is it?",
        "options": [
-        "byoh",
-        "boh",
-        "bee"
+        "a boat",
+        "a cow",
+        "a cat"
+       ],
+       "answer": 1,
+       "why": "bó = cow; beo, with a slender b, is alive."
+      },
+      {
+       "x": "Tá báid anseo, a Eoin.",
+       "q": "What is here?",
+       "options": [
+        "boats",
+        "one boat",
+        "a shop"
        ],
        "answer": 0,
-       "why": "The e makes the b slender."
-      },
-      {
-       "q": "Which is nearest to báid?",
-       "x": "báid",
-       "options": [
-        "bawd",
-        "bayd",
-        "bawdj"
-       ],
-       "answer": 2,
-       "why": "The i makes the d slender."
+       "why": "bád = boat, báid = boats."
       },
       {
        "q": "Which is nearest to oíche?",
@@ -462,7 +462,8 @@
        "en": "There is no light here.",
        "x": "Níl solas anseo.",
        "alts": [
-        "Níl aon solas anseo."
+        "Níl aon solas anseo.",
+        "Níl solas ar bith anseo."
        ],
        "why": "níl also means there is no."
       },
@@ -486,6 +487,42 @@
         "Go raibh míle maith agat, a Sheáin."
        ],
        "why": "Speaking to Seán: a Sheáin."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say good morning to two people by name, and ask one of them how they are.",
+       "checks": [
+        {
+         "label": "Good morning",
+         "type": "contains",
+         "any": [
+          "maidin mhaith"
+         ]
+        },
+        {
+         "label": "a before the name",
+         "type": "regex",
+         "pattern": "(^|[\\s,])a [A-ZÁÉÍÓÚ]"
+        },
+        {
+         "label": "Ask how they are",
+         "type": "contains",
+         "any": [
+          "conas atá tú",
+          "conas tá tú",
+          "cén chaoi a bhfuil tú",
+          "cad é mar atá tú",
+          "conas atá sibh",
+          "cén chaoi bhfuil tú"
+         ]
+        }
+       ],
+       "model": "Maidin mhaith, a Mháire. Maidin mhaith, a Eoin. Conas atá tú, a Eoin?"
       }
      ]
     }
@@ -692,14 +729,15 @@
        "why": "After is, he is é."
       },
       {
-       "q": "She is from Scotland.",
+       "x": "Cárb as di?",
+       "q": "Who am I asking about?",
        "options": [
-        "Is as Albain sí.",
-        "Is as Albain í.",
-        "Is as Albain é."
+        "a man",
+        "a woman",
+        "you"
        ],
        "answer": 1,
-       "why": "After is, she is í."
+       "why": "di = to her."
       },
       {
        "q": "Where are you from?",
@@ -743,14 +781,15 @@
        "why": "í = she."
       },
       {
-       "q": "I am from Dublin.",
+       "x": "Is as Corcaigh mé freisin.",
+       "q": "Is somebody else from Cork?",
        "options": [
-        "Is mé as Baile Átha Cliath.",
-        "Is as Baile Átha Cliath mé.",
-        "As is Baile Átha Cliath mé."
+        "Yes",
+        "No",
+        "Not said"
        ],
-       "answer": 1,
-       "why": "Is as, then the place, then the person."
+       "answer": 0,
+       "why": "freisin = too."
       },
       {
        "q": "Nina is from England too.",
@@ -946,6 +985,38 @@
         "Is as Corcaigh é Eoin."
        ],
        "why": "The person comes last."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you are from and where a friend is from. Ask the reader where they are from.",
+       "checks": [
+        {
+         "label": "Where you are from",
+         "type": "regex",
+         "pattern": "is as .*(mé|mise)"
+        },
+        {
+         "label": "Where a friend is from",
+         "type": "regex",
+         "pattern": "is as[\\s\\S]*is as"
+        },
+        {
+         "label": "Ask",
+         "type": "contains",
+         "any": [
+          "cárb as",
+          "cad as",
+          "cé as",
+          "agus tusa"
+         ]
+        }
+       ],
+       "model": "Is as Sasana mé. Is as Corcaigh Eoin. Cárb as duit?"
       }
      ]
     }
@@ -1263,14 +1334,15 @@
        "why": "You say only the first letter."
       },
       {
-       "q": "I have a little Irish.",
+       "x": "Tá beagán Gaeilge agam.",
+       "q": "How much Irish do I have?",
        "options": [
-        "Tá beagán Gaeilge agam.",
-        "Tá mé beagán Gaeilge.",
-        "Is beagán Gaeilge mé."
+        "none",
+        "a little",
+        "a lot"
        ],
-       "answer": 0,
-       "why": "Irish has no have: the language is at me, agam."
+       "answer": 1,
+       "why": "beagán = a little."
       },
       {
        "q": "They are in Ireland.",
@@ -1294,14 +1366,15 @@
        "why": "tá sé ina chónaí = he lives."
       },
       {
-       "q": "It is hard, but I am learning Irish.",
+       "x": "Cá bhfuil Nóra? Tá sí i mBaile Átha Cliath.",
+       "q": "Where is Nóra?",
        "options": [
-        "Is sé deacair, ach tá mé ag foghlaim Gaeilge.",
-        "Tá sé deacair, ach tá mé ag foghlaim Gaeilge.",
-        "Tá sé deacair, ach mé ag foghlaim Gaeilge."
+        "in Dublin",
+        "in Galway",
+        "in Cork"
        ],
-       "answer": 1,
-       "why": "Both sentences start with tá."
+       "answer": 0,
+       "why": "Baile Átha Cliath = Dublin."
       }
      ]
     },
@@ -1417,6 +1490,38 @@
         "Tá siad anois i mBaile Átha Cliath."
        ],
        "why": "B takes m after i."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: where you live, that you are learning Irish, and how hard it is.",
+       "checks": [
+        {
+         "label": "Where you live",
+         "type": "regex",
+         "pattern": "i mo ch[óo]na[íi]|cónaím|tá cónaí orm"
+        },
+        {
+         "label": "Learning Irish",
+         "type": "regex",
+         "pattern": "foghlaim (na )?gh?aeilge"
+        },
+        {
+         "label": "How it is",
+         "type": "contains",
+         "any": [
+          "deacair",
+          "sásta",
+          "go maith",
+          "beagán"
+         ]
+        }
+       ],
+       "model": "Tá mé i mo chónaí i nGaillimh. Tá mé ag foghlaim Gaeilge. Tá sé deacair, ach tá mé sásta."
       }
      ]
     }
@@ -1641,133 +1746,10 @@
      "answer": 2
     }
    ],
-   "recap": "A green book comes back, and its card says that the writer lives in this very town. Nóra leaves without a word."
+   "recap": "On Nina's first day at the library an old blue book comes back with a card that says only hello, friend."
   }
  ],
  "texts": [
-  {
-   "id": "a1-02-t1",
-   "title": "Ciorcal comhrá",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Is mise Áine. Is as Gaillimh mé, ach tá mé i mo chónaí i mBaile an Chuain anois.",
-      "en": "I am Áine. I am from Galway, but I live in Baile an Chuain now.",
-      "s": "Áine"
-     },
-     {
-      "x": "Tá mé gnóthach, ach tá mé anseo!",
-      "en": "I am busy, but I am here!",
-      "s": "Áine"
-     }
-    ],
-    [
-     {
-      "x": "Eoin is ainm dom. Is as Corcaigh mé.",
-      "en": "My name is Eoin. I am from Cork.",
-      "s": "Eoin"
-     },
-     {
-      "x": "Tá Gaeilge agam agus tá Béarla agam.",
-      "en": "I have Irish and I have English.",
-      "s": "Eoin"
-     }
-    ],
-    [
-     {
-      "x": "Is mise Nina. Is as Sasana mé.",
-      "en": "I am Nina. I am from England.",
-      "s": "Nina"
-     },
-     {
-      "x": "Tá beagán Gaeilge agam. Tá mé ag foghlaim Gaeilge anois.",
-      "en": "I have a little Irish. I am learning Irish now.",
-      "s": "Nina"
-     }
-    ],
-    [
-     {
-      "x": "Dia daoibh. Is mise Ana. Is as Meiriceá mé, ach tá mé i mo chónaí i Luimneach.",
-      "en": "Hello. I am Ana. I am from America, but I live in Limerick.",
-      "s": "Bean"
-     },
-     {
-      "x": "Tá sé deacair, ach tá mé sásta.",
-      "en": "It is hard, but I am happy.",
-      "s": "Bean"
-     }
-    ],
-    [
-     {
-      "x": "Is mise Iain. Is as Albain mé. Tá mé i mo chónaí i nGaillimh.",
-      "en": "I am Iain. I am from Scotland. I live in Galway.",
-      "s": "Fear"
-     },
-     {
-      "x": "Cárb as daoibh?",
-      "en": "Where are you all from?",
-      "s": "Fear"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "ciorcal comhrá",
-     "en": "conversation circle"
-    },
-    {
-     "x": "Tá Gaeilge agam",
-     "en": "I have Irish (I speak Irish)"
-    },
-    {
-     "x": "i Luimneach",
-     "en": "in Limerick"
-    },
-    {
-     "x": "Cárb as daoibh?",
-     "en": "where are you all from?"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Who has left Galway?",
-     "options": [
-      "Áine",
-      "Iain",
-      "Ana"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who says nothing about having moved?",
-     "options": [
-      "Áine",
-      "Iain",
-      "Eoin"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Who is at the very start with Irish, and says so?",
-     "options": [
-      "Nina",
-      "Eoin",
-      "Áine"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does Iain do at the end?",
-     "options": [
-      "He says goodbye",
-      "He asks a question",
-      "He says he is tired"
-     ],
-     "answer": 1
-    }
-   ]
-  },
   {
    "id": "a1-02-t2",
    "title": "Cárta poist",
@@ -1876,6 +1858,151 @@
       "Is as Corcaigh iad.",
       "Is as Corcaigh iad"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-02-h1",
+   "title": "A conversation circle",
+   "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "Five people at an Irish conversation circle",
+   "paras": [
+    [
+     {
+      "x": "Is mise Áine. Is as Gaillimh mé, ach tá mé i mo chónaí i mBaile an Chuain anois.",
+      "en": "I am Áine. I am from Galway, but I live in Baile an Chuain now.",
+      "s": "Áine"
+     },
+     {
+      "x": "Tá mé gnóthach, ach tá mé anseo!",
+      "en": "I am busy, but I am here!",
+      "s": "Áine"
+     }
+    ],
+    [
+     {
+      "x": "Eoin is ainm dom. Is as Corcaigh mé.",
+      "en": "My name is Eoin. I am from Cork.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Tá Gaeilge agam agus tá Béarla agam.",
+      "en": "I have Irish and I have English.",
+      "s": "Eoin"
+     }
+    ],
+    [
+     {
+      "x": "Is mise Nina. Is as Sasana mé.",
+      "en": "I am Nina. I am from England.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá beagán Gaeilge agam. Tá mé ag foghlaim Gaeilge anois.",
+      "en": "I have a little Irish. I am learning Irish now.",
+      "s": "Nina"
+     }
+    ],
+    [
+     {
+      "x": "Dia daoibh. Is mise Ana. Is as Meiriceá mé, ach tá mé i mo chónaí i Luimneach.",
+      "en": "Hello. I am Ana. I am from America, but I live in Limerick.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá sé deacair, ach tá mé sásta.",
+      "en": "It is hard, but I am happy.",
+      "s": "Bean"
+     }
+    ],
+    [
+     {
+      "x": "Is mise Iain. Is as Albain mé. Tá mé i mo chónaí i nGaillimh.",
+      "en": "I am Iain. I am from Scotland. I live in Galway.",
+      "s": "Fear"
+     },
+     {
+      "x": "Cárb as daoibh?",
+      "en": "Where are you all from?",
+      "s": "Fear"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "ciorcal comhrá",
+     "en": "conversation circle"
+    },
+    {
+     "x": "Tá Gaeilge agam",
+     "en": "I have Irish (I speak Irish)"
+    },
+    {
+     "x": "i Luimneach",
+     "en": "in Limerick"
+    },
+    {
+     "x": "Cárb as daoibh?",
+     "en": "where are you all from?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is Áine from?",
+     "options": [
+      "Galway",
+      "Cork",
+      "Limerick"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is Eoin from?",
+     "options": [
+      "Galway",
+      "Cork",
+      "Limerick"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who says she has only a little Irish?",
+     "options": [
+      "Eoin",
+      "Ana",
+      "Nina"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is from outside Ireland and lives in Limerick?",
+     "options": [
+      "Ana",
+      "Nina",
+      "Iain"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who lives in Galway now?",
+     "options": [
+      "Ana",
+      "Iain",
+      "Eoin"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Iain ask at the end?",
+     "options": [
+      "Where they work",
+      "Where they live",
+      "Where they are from"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2134,6 +2261,138 @@
         "tá",
         "níl"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-02-k1",
+   "title": "Where are you from?",
+   "brief": "Say where you are from, where you live and how your Irish is. One or two short sentences each time.",
+   "prompts": [
+    {
+     "x": "Maidin mhaith! Conas atá tú?",
+     "en": "Good morning! How are you?",
+     "hints": [
+      "Maidin mhaith",
+      "Tá mé ..."
+     ],
+     "model": [
+      {
+       "x": "Tá mé go maith, go raibh maith agat.",
+       "en": "I am well, thank you."
+      }
+     ]
+    },
+    {
+     "x": "Cárb as duit?",
+     "en": "Where are you from?",
+     "hints": [
+      "Is as ... mé",
+      "Is as"
+     ],
+     "model": [
+      {
+       "x": "Is as Sasana mé.",
+       "en": "I am from England."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is as Meiriceá mé.",
+       "en": "I am from America."
+      }
+     ]
+    },
+    {
+     "x": "Cá bhfuil tú i do chónaí?",
+     "en": "Where do you live?",
+     "hints": [
+      "Tá mé i mo chónaí i",
+      "i mBaile ...",
+      "i nGaillimh"
+     ],
+     "model": [
+      {
+       "x": "Tá mé i mo chónaí i nGaillimh.",
+       "en": "I live in Galway."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá mé i mo chónaí i mBaile an Chuain.",
+       "en": "I live in Baile an Chuain."
+      }
+     ]
+    },
+    {
+     "x": "Go maith! An bhfuil Gaeilge agat?",
+     "en": "Good! Do you have Irish?",
+     "hints": [
+      "Tá beagán",
+      "Tá mé ag foghlaim"
+     ],
+     "model": [
+      {
+       "x": "Tá beagán Gaeilge agam.",
+       "en": "I have a little Irish."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá mé ag foghlaim Gaeilge.",
+       "en": "I am learning Irish."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil sé deacair?",
+     "en": "Is it hard?",
+     "hints": [
+      "Tá sé deacair",
+      "Tá mé sásta"
+     ],
+     "model": [
+      {
+       "x": "Tá mé ag foghlaim Gaeilge. Tá sé deacair, ach tá mé sásta.",
+       "en": "I am learning Irish. It is hard, but I am happy."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá sé deacair, ach tá sé go maith.",
+       "en": "It is hard, but it is good."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour where she is from.",
+     "hints": [
+      "Cárb as",
+      "duit"
+     ],
+     "model": [
+      {
+       "x": "Cárb as duit?",
+       "en": "Where are you from?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour where she lives.",
+     "hints": [
+      "Cá bhfuil tú",
+      "i do chónaí"
+     ],
+     "model": [
+      {
+       "x": "Cá bhfuil tú i do chónaí?",
+       "en": "Where do you live?"
       }
      ]
     }

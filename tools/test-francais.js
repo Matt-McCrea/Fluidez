@@ -166,5 +166,22 @@ const LIB = require(path.join(ROOT, 'tools/fr/gaps-lib.js'));
   });
 }
 
+// ---- panel round 1 (fr-nl): things that must not come back -----------------------
+{
+  const VB = require(path.join(ROOT, 'francais/data/gaps-vb.js'));
+  VB.filter(g => g.t === 'subj' && (g.p === 'nous' || g.p === 'vous')).forEach(g => ok(!/ils stem/.test(g.w || ''), 'nous/vous subjunctive note names the ils stem: ' + g.w));
+  VB.forEach(g => ok(!/^(Souvent|Toujours):/.test(g.w || ''), 'souvent/toujours named as imperfect marker: ' + g.q));
+  const NG = require(path.join(ROOT, 'francais/data/gaps-neg.js'));
+  NG.filter(g => (g.o || []).some(o => /^(.* )?pas qu/.test(o))).forEach(g => ok(/only\)/.test(g.q), 'ne ... que item with "pas que" option needs (only): ' + g.q));
+  global.window = { FR: {} }; global.Desk = { lite: o => o }; delete require.cache[require.resolve(path.join(ROOT, 'desk/fr/lang.js'))];
+  require(path.join(ROOT, 'desk/fr/lang.js')); const C = Desk.lang.conj, V = require(path.join(ROOT, 'francais/data/verbs.js'));
+  const T = v => { const o = {}; C.tenses(V.find(x => x.v === v)).forEach(x => o[x.id] = x.rows); return o; };
+  const lev = T('se lever'); eq(lev.pres[0][1], 'me lève', 'reflexive present'); eq(lev.pc[0][1], 'me suis levé(e)', 'reflexive perfect'); eq(lev.imper[0][1], 'lève-toi', 'reflexive command');
+  eq(T("s'habiller").pres[0][1], 'm’habille', 'reflexive elision');
+  const al = T('aller'); eq(al.subj[0][0], 'que j’', 'j’ before a vowel (subjunctive)'); eq(al.pc[4][1], 'êtes allé(e)(s)', 'vous allé(e)(s)'); eq(T('aimer').pres[0][0], 'j’', 'j’aime');
+  for (let n = 1; n <= 12; n++) { const d = JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/fr/ch' + String(n).padStart(2, '0') + '.json'), 'utf8'));
+    d.test.filter(t => t.kind === 'order').forEach(t => ok(t.chips && !/[.!?]$/.test(t.chips[t.chips.length - 1]) && t.chips[t.chips.length - 1] !== '?', 'order chips of ' + t.x)); }
+}
+
 console.log(`${passes} passed, ${fails} failed`);
 process.exit(fails ? 1 : 0);

@@ -964,7 +964,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Thug sí ___ deara go raibh an scáileán reoite.",
@@ -1034,6 +1034,12 @@
        "x": "as",
        "en": "He let out a shout when he saw the bill.",
        "why": "As means out of him."
+      },
+      {
+       "q": "Bhí ___ croí faighte aige uair amháin cheana. (fit, attack)",
+       "x": "taom",
+       "en": "He had had a heart attack once before.",
+       "why": "Fit, attack: taom."
       }
      ]
     },
@@ -1571,7 +1577,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tháinig mé ___ ainm nua sa bhunachar sonraí.",
@@ -1638,6 +1644,15 @@
        "x": "ngleic",
        "en": "We must grapple with the problem.",
        "why": "To grapple with: téigh i ngleic le."
+      },
+      {
+       "q": "Níl ___ ar bith ann a thuilleadh. (shelter)",
+       "x": "fothain",
+       "en": "There is no shelter there any more.",
+       "why": "Shelter: fothain.",
+       "alts": [
+        "foscadh"
+       ]
       }
      ]
     },
@@ -2208,7 +2223,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí dul ___ orm faoin dáta.",
@@ -2272,6 +2287,27 @@
        "x": "liom",
        "en": "I'm sorry that I didn't listen to you.",
        "why": "Is oth liom, then a clause."
+      },
+      {
+       "q": "Go tobann chuala sí ___ taobh thiar di. (shout)",
+       "x": "liú",
+       "en": "Suddenly she heard a shout behind her.",
+       "why": "Shout: liú.",
+       "alts": [
+        "béic",
+        "scairt",
+        "scread"
+       ]
+      },
+      {
+       "q": "Bhí an bóthar lán de ___ agus d'fheamainn. (mud)",
+       "x": "lathach",
+       "en": "The road was full of mud and seaweed.",
+       "why": "Mud: lathach.",
+       "alts": [
+        "láib",
+        "phuiteach"
+       ]
       }
      ]
     },

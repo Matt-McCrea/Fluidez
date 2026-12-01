@@ -295,7 +295,7 @@
       [
        "Yes",
        "نَعَمْ",
-       "إيه",
+       "آه / إيه",
        "أَيْوَه"
       ],
       [
@@ -1607,7 +1607,7 @@
     },
     {
      "t": "p",
-     "html": "A vowel at the start of a word is written with أ: <b>أَنَا</b> anā (I), <b>أَخ</b> akh (brother). <b>وَ</b> wa, <i>and</i>, is joined to the next word with no space."
+     "html": "A word that begins with a or u is usually written with أ: <b>أَنَا</b> anā (I), <b>أَخ</b> akh (brother). With i it is إ. In a few words, such as <b>اِسْم</b> (ism), name, the alif has no hamza and its vowel is dropped after another word (the joining alif): <b>مَا اسْمُكَ؟</b> (mā smuka). <b>وَ</b> wa, <i>and</i>, is joined to the next word with no space."
     },
     {
      "t": "h",
@@ -2317,8 +2317,7 @@
      ],
      "answer": 0
     }
-   ],
-   "recap": "Nora arrives in Amman and meets Huda, Sami and Dina. There are six flats and seven post boxes."
+   ]
   }
  ],
  "texts": [
@@ -2472,11 +2471,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-01-t2",
+   "id": "a1-01-h1",
    "title": "A message from Huda",
    "band": "A1",
+   "kind": "message",
+   "speakersNote": "A woman who looks after a building leaves a message for two of her neighbours.",
    "paras": [
     [
      {
@@ -2582,38 +2585,56 @@
    ],
    "questions": [
     {
-     "q": "Why does Huda write?",
+     "q": "Who is the message for?",
      "options": [
-      "Someone has moved in",
-      "Someone is ill",
-      "Someone has left"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What does Huda correct about Nora?",
-     "options": [
-      "Her name and her flat",
-      "Her city and her job",
-      "Her age and her job"
+      "Nora and Huda",
+      "Sami and Dina",
+      "Dina and Nora"
      ],
      "answer": 1
     },
     {
-     "q": "What is Huda offering?",
+     "q": "Which flat is the new neighbour in?",
      "options": [
-      "A lift into town",
-      "A key to the flat",
-      "Something to eat and drink"
+      "Number four",
+      "Number five",
+      "Number seven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is the new neighbour from?",
+     "options": [
+      "London",
+      "Amman",
+      "Leeds"
      ],
      "answer": 2
     },
     {
-     "q": "What does she ask Sami and Dina?",
+     "q": "Who probably wondered whether the new neighbour was a nurse?",
      "options": [
-      "Whether they will be there",
-      "Whether they know Nora",
-      "Whether they have bread"
+      "Sami",
+      "Dina",
+      "Huda"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the new neighbour's job?",
+     "options": [
+      "Nurse",
+      "Teacher",
+      "Engineer"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Huda ask \"Are you here?\" at the end?",
+     "options": [
+      "She would like them to come this evening",
+      "She wants to know who is in London",
+      "She wants them to move to flat four"
      ],
      "answer": 0
     }
@@ -3127,6 +3148,105 @@
         "Sāmī",
         "sami"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-01-k1",
+   "title": "Meeting a neighbour",
+   "brief": "Greet people and answer simple questions about yourself. Say one short sentence for each answer.",
+   "prompts": [
+    {
+     "x": "كَيْفَ حَالُكَ؟",
+     "en": "How are you? (to a man)",
+     "tr": "kayfa ḥāluka?",
+     "hints": [
+      "بِخَيْرٍ ...",
+      "أَنَا ..."
+     ],
+     "model": [
+      {
+       "x": "بِخَيْرٍ، شُكْرًا",
+       "en": "Fine, thank you.",
+       "tr": "bi-khayr, shukran"
+      },
+      {
+       "x": "كَيْفَ حَالُكَ؟",
+       "en": "How are you? (to a man)",
+       "tr": "kayfa ḥāluka?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "أَنَا بِخَيْرٍ، شُكْرًا.",
+       "en": "I am fine, thank you.",
+       "tr": "anā bi-khayr, shukran."
+      }
+     ]
+    },
+    {
+     "x": "هَلْ أَنْتِ جَارَةٌ جَدِيدَةٌ؟",
+     "en": "Are you a new neighbour? (to a woman)",
+     "tr": "hal anti jāratun jadīda?",
+     "hints": [
+      "نَعَمْ ...",
+      "أَنَا ..."
+     ],
+     "model": [
+      {
+       "x": "نَعَمْ، أَنَا جَدِيدَةٌ.",
+       "en": "Yes, I am new.",
+       "tr": "naʿam, anā jadīda."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man what his name is.",
+     "hints": [
+      "مَا ...",
+      "اسْمُكَ"
+     ],
+     "model": [
+      {
+       "x": "مَا اسْمُكَ؟",
+       "en": "What is your name? (to a man)",
+       "tr": "mā smuka?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a woman where she is from.",
+     "hints": [
+      "مِنْ ...",
+      "أَنْتِ"
+     ],
+     "model": [
+      {
+       "x": "مِنْ أَيْنَ أَنْتِ؟",
+       "en": "Where are you from? (to a woman)",
+       "tr": "min ayna anti?"
+      }
+     ]
+    },
+    {
+     "x": "صَبَاحُ الْخَيْرِ",
+     "en": "Good morning.",
+     "tr": "ṣabāḥu l-khayr",
+     "hints": [
+      "صَبَاحُ ...",
+      "يَا ..."
+     ],
+     "model": [
+      {
+       "x": "صَبَاحُ النُّورِ.",
+       "en": "Good morning. (the reply)",
+       "tr": "ṣabāḥu n-nūr."
       }
      ]
     }

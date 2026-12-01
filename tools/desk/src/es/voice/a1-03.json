@@ -257,52 +257,6 @@
     ]
    },
    {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "___ inglés es el idioma de Tomás.",
-      "x": "El",
-      "en": "English is Tomás's language."
-     },
-     {
-      "q": "El pan de Vale ___.",
-      "x": "me encanta",
-      "en": "I love Vale's bread."
-     },
-     {
-      "q": "___, Hernando. Un tinto.",
-      "x": "Listo",
-      "en": "There you go, Hernando. A coffee."
-     },
-     {
-      "q": "___ leche es de la señora.",
-      "x": "La",
-      "en": "The milk is the lady's."
-     },
-     {
-      "q": "Mariana escribe reportes sobre ___ barrio.",
-      "x": "el",
-      "en": "Mariana writes reports about the neighbourhood."
-     },
-     {
-      "q": "Somos amigos de ___ Restrepo.",
-      "x": "los",
-      "en": "We're friends of the Restrepo family."
-     },
-     {
-      "q": "¿___ Camila?\nEs rubia y muy alta.",
-      "x": "Cómo es",
-      "en": "What's Camila like?\nShe's blonde and very tall."
-     },
-     {
-      "q": "Nuestros apellidos son ___ para los canadienses.",
-      "x": "difíciles",
-      "en": "Our surnames are difficult for Canadians."
-     }
-    ]
-   },
-   {
     "kind": "type",
     "title": "Into Spanish",
     "items": [
@@ -1141,20 +1095,6 @@
        }
       ],
       "model": "Los sábados hago ejercicio por la mañana y por la noche salgo con mis amigos."
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Yo ___ la mesa antes de cenar. (poner)",
-      "x": "pongo"
-     },
-     {
-      "q": "¿Qué haces los sábados? Yo ___ ejercicio. (hacer)",
-      "x": "hago"
      }
     ]
    }
@@ -2089,14 +2029,10 @@
  },
  "nt-cantidad-numerica-a1": {
   "id": "nt-cantidad-numerica-a1",
-  "title": "Numbers, first and second, more and less",
+  "title": "How many, first and second, more and less",
   "canDo": "say how many, how much and which floor, exactly or roughly",
-  "intro": "Numbers for how many and which one, and words for quantity: more, less, a lot, a little.",
+  "intro": "How many, which one (first, second, third), and words for quantity: more, less, a lot, a little.",
   "words": [
-   {
-    "x": "uno, dos, tres…",
-    "en": "one, two, three…"
-   },
    {
     "x": "primero, segundo, tercero",
     "en": "first, second, third"
@@ -2185,10 +2121,6 @@
     ]
    },
    {
-    "t": "p",
-    "html": "In Colombia a full stop is for thousands and a comma for decimals: 1.500,50 is 1,500.50 in English. Mexico writes numbers the English way."
-   },
-   {
     "t": "h",
     "text": "First, second, third"
    },
@@ -2275,8 +2207,7 @@
    "There are five of us: Somos cinco.",
    "on the fourth floor: en el cuarto piso",
    "more, less, roughly: más, menos, más o menos",
-   "a lot of people: mucha gente",
-   "150,000 is written 150.000 in Colombia"
+   "a lot of people: mucha gente"
   ],
   "sets": [
    {
@@ -2448,26 +2379,9 @@
       "answer": 1
      }
     ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Mi ciudad tiene 150___000 habitantes. (the mark Colombia puts between thousands)",
-      "x": "."
-     },
-     {
-      "q": "___ pan, por favor. (more)",
-      "x": "Más",
-      "alts": [
-       "más"
-      ]
-     }
-    ]
    }
   ],
-  "te": "Cantidad: números, más y menos",
+  "te": "Cuántos, primero y segundo, más y menos",
   "_test": [
    [
     "How many people live in Laura's house, counting her?|Four, with her|Four, plus Laura|Forty",

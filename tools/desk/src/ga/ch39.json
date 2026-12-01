@@ -508,7 +508,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Gheall sé ___ Nina go nglaofadh sé.",
@@ -560,6 +560,18 @@
        "x": "cosúil",
        "en": "It seems that the call wasn't genuine.",
        "why": "Is cosúil means it seems."
+      },
+      {
+       "q": "Cheannóinn muisiriúin agus ___. (garlic)",
+       "x": "gairleog",
+       "en": "I'd buy mushrooms and garlic.",
+       "why": "Garlic: gairleog."
+      },
+      {
+       "q": "Ní chuirfinn ___ ar an mbradán. (pepper)",
+       "x": "piobar",
+       "en": "I wouldn't put pepper on the salmon.",
+       "why": "Pepper: piobar."
       }
      ]
     },
@@ -639,7 +651,12 @@
        "alts": [
         "Gheall sí dom go nglaofadh sí orm an lá dár gcionn.",
         "Gheall sí dom go gcuirfeadh sí glao orm an lá dár gcionn.",
-        "Gheall sí dom go nglaofadh sí an lá ina dhiaidh sin."
+        "Gheall sí dom go nglaofadh sí an lá ina dhiaidh sin.",
+        "Gheall sí dom go nglaofadh sí lá arna mhárach.",
+        "Gheall sí dom go nglaofadh sí orm lá arna mhárach.",
+        "Gheall sí dom go nglaofadh sí orm an lá ina dhiaidh sin.",
+        "Gheall sí dom go gcuirfeadh sí glao orm lá arna mhárach.",
+        "Gheall sí dom go gcuirfeadh sí glao orm an lá ina dhiaidh sin."
        ],
        "why": "Gealladh do, and would is go nglaofadh."
       },
@@ -1068,7 +1085,7 @@
     {
      "kind": "gap",
      "title": "gur, gurb, gurbh, nach, nár, nárbh",
-     "help": "One word in each gap. (not) means that the sentence is negative.",
+     "help": "One word in each gap. (not) means that the sentence is negative. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Deir sí ___ í Nóra an t-úinéir.",
@@ -1135,6 +1152,18 @@
        ],
        "en": "Máire says that it is a lovely place.",
        "why": "Gurb before an adjective in a vowel."
+      },
+      {
+       "q": "Ní cheannóidís muiceoil ná ___. (turkey)",
+       "x": "turcaí",
+       "en": "They wouldn't buy pork or turkey.",
+       "why": "Turkey: turcaí."
+      },
+      {
+       "q": "Cé mhéad a chosnódh seomra le ___? (bath)",
+       "x": "folcadán",
+       "en": "How much would a room with a bath cost?",
+       "why": "Bath: folcadán."
       }
      ]
     },
@@ -1654,7 +1683,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap. Use the word in brackets if there is one.",
+     "help": "One word in each gap. Use the word in brackets if there is one. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Dúirt sí ___ Liam fanacht.",
@@ -1715,6 +1744,18 @@
        "x": "di",
        "en": "Would you give her a message?",
        "why": "Give to: do, and do + her is di."
+      },
+      {
+       "q": "D'ullmhóinn ___ agus pónairí le hanlann gairleoige. (cauliflower)",
+       "x": "cóilis",
+       "en": "I'd prepare cauliflower and beans with garlic sauce.",
+       "why": "Cauliflower: cóilis."
+      },
+      {
+       "q": "Ordóidh mé ___ tae agus mála criospaí. (mug)",
+       "x": "muga",
+       "en": "I'll order a mug of tea and a bag of crisps.",
+       "why": "Mug: muga."
       }
      ]
     },
@@ -3558,7 +3599,7 @@
     "Abair í gur ghlaoigh mé."
    ],
    "answer": 1,
-   "why": "The phrase is abair goes with le, so it is léi.",
+   "why": "Abair goes with le, so it is léi.",
    "lesson": "b1-11-l3"
   },
   {

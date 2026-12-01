@@ -96,9 +96,9 @@
     {
      "t": "list",
      "items": [
-      "masculine: <b>-ый</b>, or <b>-ий</b> after к and ш (<b>ма́ленький</b>, <b>хоро́ший</b>), or <b>-о́й</b> when it is stressed (<b>большо́й</b>)",
+      "masculine: <b>-ый</b>, or <b>-ий</b> after г к х ж ш щ ч (<b>ма́ленький</b>, <b>хоро́ший</b>), or <b>-о́й</b> when it is stressed (<b>большо́й</b>)",
       "feminine: <b>-ая</b>",
-      "neuter: <b>-ое</b>, or unstressed <b>-ее</b> after ш (<b>хоро́шее</b>)",
+      "neuter: <b>-ое</b>, or unstressed <b>-ее</b> after ж ш щ ч (<b>хоро́шее</b>)",
       "plural: <b>-ые</b>, or <b>-ие</b> after г к х ж ш щ ч (<b>ма́ленькие</b>)"
      ]
     },
@@ -1548,6 +1548,7 @@
    "id": "a1-06-story",
    "title": "The little door",
    "band": "A1",
+   "recap": "Lev has seen the blue teapot before: it belongs to the house. Anton, who works in the house, says he knows everything about it. Ivan Sergeyevich asks for one more cup, and nobody drinks from it.",
    "paras": [
     [
      {
@@ -1920,11 +1921,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-06-t2",
-   "title": "Four seasons in Tomsk",
+   "id": "a1-06-h1",
+   "title": "Weather in Tomsk",
    "band": "A1",
+   "kind": "message",
+   "speakersNote": "A woman who lives in a cold city writes a friend about the year there.",
    "paras": [
     [
      {
@@ -2001,29 +2006,56 @@
    "gloss": [],
    "questions": [
     {
-     "q": "When does it rain in Tomsk, according to Vera?",
+     "q": "Who is the message to?",
      "options": [
-      "In spring",
-      "In summer",
-      "In winter"
+      "Liza",
+      "Tima",
+      "Emma"
      ],
      "answer": 0
     },
     {
-     "q": "Which season does Vera like?",
+     "q": "What is spring like in Tomsk?",
      "options": [
-      "Summer",
-      "Winter",
-      "Autumn"
+      "Cold and snowy",
+      "Warm, but rainy",
+      "Hot and light"
      ],
      "answer": 1
     },
     {
-     "q": "What is it like in the evening in summer?",
+     "q": "When is it still light in the evening?",
      "options": [
-      "Dark",
+      "In spring",
+      "In summer",
+      "In autumn"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Vera love winter?",
+     "options": [
+      "The snow is beautiful",
+      "It is warm",
+      "There are flowers"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Vera not like?",
+     "options": [
+      "Snow",
       "Cold",
-      "Light"
+      "Rain"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does Vera spend winter days?",
+     "options": [
+      "In the garden",
+      "On the street",
+      "At home"
      ],
      "answer": 2
     }
@@ -2222,7 +2254,7 @@
       "Мне ла́мпу, пожа́луйста.",
       "Да́йте, пожа́луйста, ла́мпу."
      ],
-     "tr": "Zdrástvuytye! Shto vy khatíti?"
+     "tr": "Zdrástvuyti! Shto vy khatíti?"
     },
     {
      "npc": "Вот э́та ла́мпа, а вот та. Э́ту и́ли ту?",
@@ -2246,7 +2278,11 @@
       "Си́ний, пожа́луйста.",
       "Бе́лый, пожа́луйста.",
       "Си́ний цвет, пожа́луйста.",
-      "Я хочу́ бе́лый цвет."
+      "Я хочу́ бе́лый цвет.",
+      "Бе́лую, пожа́луйста.",
+      "Си́нюю, пожа́луйста.",
+      "Я хочу́ бе́лую ла́мпу.",
+      "Я хочу́ си́нюю ла́мпу."
      ],
      "tr": "Éta lámpa síniya, a ta bélaya. Kakóy tsvet vy khatíti?"
     },
@@ -2272,6 +2308,121 @@
       "Всё хорошо́, спаси́бо! До свида́ния!"
      ],
      "tr": "Vot lámpa. Fsyo kharashó?"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-06-k1",
+   "title": "Things and weather",
+   "brief": "Choose and describe things, and talk about the weather. One or two short sentences each time.",
+   "prompts": [
+    {
+     "x": "Здра́вствуйте! Что вы хоти́те?",
+     "en": "Hello! What do you want?",
+     "tr": "Zdrástvuyti! Shto vy khatíti?",
+     "hints": [
+      "Мне ...",
+      "Я хочу́ ...",
+      "Да́йте, пожа́луйста, ..."
+     ],
+     "model": [
+      {
+       "x": "Мне ла́мпу, пожа́луйста.",
+       "en": "A lamp for me, please."
+      }
+     ]
+    },
+    {
+     "x": "Э́та ла́мпа си́няя, а та бе́лая. Како́й цвет вы хоти́те?",
+     "en": "This lamp is dark blue, and that one is white. Which colour do you want?",
+     "tr": "Éta lámpa síniya, a ta bélaya. Kakóy tsvet vy khatíti?",
+     "hints": [
+      "Я хочу́ ...",
+      "... цвет",
+      "... пожа́луйста"
+     ],
+     "model": [
+      {
+       "x": "Я хочу́ си́ний цвет.",
+       "en": "I want the blue colour."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Бе́лый цвет, пожа́луйста.",
+       "en": "The white colour, please."
+      }
+     ]
+    },
+    {
+     "x": "Како́й чай вы хоти́те? Э́тот и́ли тот?",
+     "en": "Which tea do you want? This one or that one?",
+     "tr": "Kakóy chay vy khatíti? État íli tot?",
+     "hints": [
+      "Я хочу́ ...",
+      "Э́тот",
+      "Друго́й"
+     ],
+     "model": [
+      {
+       "x": "Я хочу́ друго́й чай.",
+       "en": "I want a different tea.",
+       "tr": "Ya khachú drugóy chay."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я хочу́ э́тот чай.",
+       "en": "I want this tea.",
+       "tr": "Ya khachú état chay."
+      }
+     ]
+    },
+    {
+     "x": "Кака́я у тебя́ пого́да?",
+     "en": "What is the weather like with you?",
+     "tr": "Kakáya u tibyá pagóda?",
+     "hints": [
+      "Сего́дня ...",
+      "На у́лице ...",
+      "Сейча́с ..."
+     ],
+     "model": [
+      {
+       "x": "Сего́дня хо́лодно.",
+       "en": "It is cold today.",
+       "tr": "Sivódnya khóladna."
+      },
+      {
+       "x": "Сейча́с идёт снег.",
+       "en": "It is snowing now.",
+       "tr": "Sichás idyót snek."
+      }
+     ],
+     "model2": [
+      {
+       "x": "На у́лице тепло́.",
+       "en": "It is warm outside.",
+       "tr": "Na úlitsy tipló."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend what kind of tea this is.",
+     "hints": [
+      "Како́й ...?",
+      "э́то?"
+     ],
+     "model": [
+      {
+       "x": "Како́й э́то чай?",
+       "en": "What kind of tea is this?",
+       "tr": "Kakóy éta chay?"
+      }
+     ]
     }
    ]
   }
@@ -2459,7 +2610,7 @@
     "но́вые"
    ],
    "answer": 1,
-   "why": "дом is a he-word, so ый.",
+   "why": "дом is masculine, so ый.",
    "kind": "choose",
    "lesson": "a1-06-l1"
   },
@@ -2517,7 +2668,7 @@
     "э́ти"
    ],
    "answer": 1,
-   "why": "дверь is a she-word, so э́та.",
+   "why": "дверь is feminine, so э́та.",
    "kind": "choose",
    "lesson": "a1-06-l2"
   },

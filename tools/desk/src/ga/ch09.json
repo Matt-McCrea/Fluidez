@@ -213,14 +213,15 @@
        "answer": 1
       },
       {
-       "q": "He waits here.",
+       "x": "Ní fhanann Eoin sa bhaile.",
+       "q": "Does Eoin stay at home?",
        "options": [
-        "Fanaim sé anseo.",
-        "Fan sé anseo.",
-        "Fanann sé anseo."
+        "No",
+        "Yes",
+        "Sometimes"
        ],
-       "why": "With he the ending is ann and the person follows.",
-       "answer": 2
+       "answer": 0,
+       "why": "ní = not."
       },
       {
        "q": "I do not understand.",
@@ -243,14 +244,15 @@
        "answer": 1
       },
       {
-       "q": "We put the books on the table.",
+       "x": "Éistimid le ceol de ghnáth.",
+       "q": "When do we listen to music?",
        "options": [
-        "Cuirimid na leabhair ar an mbord.",
-        "Cuiraimid na leabhair ar an mbord.",
-        "Cuireann na leabhair ar an mbord."
+        "now",
+        "usually",
+        "never"
        ],
-       "why": "Cuir is slender, so we is imid.",
-       "answer": 0
+       "answer": 1,
+       "why": "de ghnáth = usually."
       },
       {
        "q": "Someone asks if you stay at home, and you do. What do you answer?",
@@ -264,14 +266,15 @@
        "x": "An bhfanann tú sa bhaile?"
       },
       {
-       "q": "She does not drink milk.",
+       "x": "Léann Máire leabhar gach lá.",
+       "q": "What does Máire do every day?",
        "options": [
-        "Ní ólann sí bainne.",
-        "Ní hólann sí bainne.",
-        "Ní n-ólann sí bainne."
+        "She writes.",
+        "She walks.",
+        "She reads."
        ],
-       "why": "A vowel does not change after ní.",
-       "answer": 0
+       "answer": 2,
+       "why": "léann = reads."
       },
       {
        "q": "I am reading now.",
@@ -449,6 +452,39 @@
        "en": "The children listen to the teacher.",
        "x": "Éisteann na páistí leis an múinteoir.",
        "why": "Éist goes with le."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about your mornings: what you do every day, what you usually do, and what you don't do.",
+       "checks": [
+        {
+         "label": "How often",
+         "type": "contains",
+         "any": [
+          "gach",
+          "de ghnáth",
+          "i gcónaí"
+         ]
+        },
+        {
+         "label": "What you don't do",
+         "type": "contains",
+         "any": [
+          "ní"
+         ]
+        },
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Ólaim caife gach maidin. Éistim le ceol de ghnáth. Ní ólaim tae."
       }
      ]
     }
@@ -673,14 +709,15 @@
      "title": "Which one is right?",
      "items": [
       {
-       "q": "I work in the bank.",
+       "x": "Oibríonn Máire sa leabharlann.",
+       "q": "Where does Máire work?",
        "options": [
-        "Oibreann mé sa bhanc.",
-        "Oibrigh mé sa bhanc.",
-        "Oibrím sa bhanc."
+        "in the bank",
+        "in the shop",
+        "in the library"
        ],
-       "why": "I is in the ending ím.",
-       "answer": 2
+       "answer": 2,
+       "why": "leabharlann = library."
       },
       {
        "q": "When do you get up?",
@@ -713,24 +750,26 @@
        "answer": 1
       },
       {
-       "q": "We start at nine.",
+       "x": "Cathain a chríochnaíonn tú? Ag a sé.",
+       "q": "What happens at six?",
        "options": [
-        "Tosaímid ag a naoi.",
-        "Tosaimíd ag a naoi.",
-        "Tosaíonn ag a naoi."
+        "the start",
+        "the end",
+        "getting up"
        ],
-       "why": "We is aímid, with the fada on the first í.",
-       "answer": 0
+       "answer": 1,
+       "why": "críochnaíonn = finishes."
       },
       {
-       "q": "I sleep well.",
+       "x": "Uaireanta ceannaímid cáca.",
+       "q": "How often do we buy cake?",
        "options": [
-        "Codailím go maith.",
-        "Codlaím go maith.",
-        "Codaím go maith."
+        "sometimes",
+        "often",
+        "never"
        ],
-       "why": "Codail loses its middle vowel: codlaím.",
-       "answer": 1
+       "answer": 0,
+       "why": "uaireanta = sometimes."
       },
       {
        "q": "Do you buy bread?",
@@ -928,6 +967,33 @@
         "Gach maidin éiríonn siad ag a sé."
        ],
        "why": "The verb comes first."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "When do you get up, start and finish? Write three sentences.",
+       "checks": [
+        {
+         "label": "Get up",
+         "type": "regex",
+         "pattern": "éirím"
+        },
+        {
+         "label": "Start",
+         "type": "regex",
+         "pattern": "t[h]?osaím"
+        },
+        {
+         "label": "Finish",
+         "type": "regex",
+         "pattern": "c[h]?ríochnaím"
+        }
+       ],
+       "model": "Éirím ag a seacht a chlog. Tosaím ag a naoi. Críochnaím ag a cúig."
       }
      ]
     }
@@ -1190,14 +1256,15 @@
        "answer": 0
       },
       {
-       "q": "He goes to the shop.",
+       "x": "Ní thagann sé abhaile riamh.",
+       "q": "How often does he come home?",
        "options": [
-        "Téim sé go dtí an siopa.",
-        "Tagann sé go dtí an siopa.",
-        "Téann sé go dtí an siopa."
+        "every evening",
+        "never",
+        "often"
        ],
-       "why": "Téann is goes; tagann is comes.",
-       "answer": 2
+       "answer": 1,
+       "why": "ní ... riamh = never."
       },
       {
        "q": "We do not see the sea.",
@@ -1210,14 +1277,15 @@
        "answer": 0
       },
       {
-       "q": "What do you do?",
+       "x": "Ithim bricfeasta ag a hocht.",
+       "q": "What do I do at eight?",
        "options": [
-        "Cad a ndéanann tú?",
-        "Cad a déanann tú?",
-        "Cad a dhéanann tú?"
+        "I go home.",
+        "I get up.",
+        "I eat."
        ],
-       "why": "A brings séimhiú: dh.",
-       "answer": 2
+       "answer": 2,
+       "why": "ithim = I eat; bricfeasta = breakfast."
       },
       {
        "q": "I do not say that.",
@@ -1251,14 +1319,15 @@
        "answer": 1
       },
       {
-       "q": "I go home at six.",
+       "x": "An bhfeiceann tú Nóra go minic? Feicim.",
+       "q": "Do I see Nóra often?",
        "options": [
-        "Téim abhaile ag a sé.",
-        "Téim sa bhaile ag a sé.",
-        "Téim baile ag a sé."
+        "Yes",
+        "No",
+        "Not said"
        ],
-       "why": "Going home is abhaile; sa bhaile is at home.",
-       "answer": 0
+       "answer": 0,
+       "why": "Feicim = yes, I do."
       }
      ]
     },
@@ -1458,6 +1527,42 @@
        "why": "Tabhair gives tugann."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What do you do every evening? Write three sentences. Use bím or bíonn once.",
+       "checks": [
+        {
+         "label": "bím or bíonn",
+         "type": "contains",
+         "any": [
+          "bím",
+          "bíonn",
+          "bímid"
+         ]
+        },
+        {
+         "label": "How often",
+         "type": "contains",
+         "any": [
+          "gach",
+          "de ghnáth",
+          "i gcónaí",
+          "go minic"
+         ]
+        },
+        {
+         "label": "At least 3 sentences",
+         "type": "minSentences",
+         "n": 3
+        }
+       ],
+       "model": "Téim abhaile ag a sé gach tráthnóna. Ithim ag a seacht. Bím tuirseach san oíche."
+      }
+     ]
     }
    ]
   }
@@ -1467,6 +1572,7 @@
    "id": "a1-09-s1",
    "title": "Dialann Róisín",
    "band": "A1",
+   "recap": "Nóra is ill in bed. The card says: I am sorry, and Nóra says the card is for her. Róisín has seen an old man at the bridge with a grey coat and a blue hat.",
    "paras": [
     [
      {
@@ -1747,144 +1853,6 @@
  ],
  "texts": [
   {
-   "id": "a1-09-t1",
-   "title": "Lá i saol Eoin",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Is mise Eoin, agus is tiománaí bus mé.",
-      "en": "I am Eoin, and I am a bus driver."
-     },
-     {
-      "x": "Éirím ag a cúig a chlog.",
-      "en": "I get up at five o'clock."
-     },
-     {
-      "x": "Ní ithim bricfeasta, ach ólaim cupán caife.",
-      "en": "I do not eat breakfast, but I drink a cup of coffee."
-     },
-     {
-      "x": "Siúlaim go dtí an bus, agus tosaím ag a sé.",
-      "en": "I walk to the bus, and I start at six."
-     }
-    ],
-    [
-     {
-      "x": "Téim go Gaillimh trí huaire sa lá.",
-      "en": "I go to Galway three times a day."
-     },
-     {
-      "x": "Labhraím le gach duine.",
-      "en": "I speak to everyone."
-     },
-     {
-      "x": "Uaireanta ní labhraíonn daoine Gaeilge, ach tuigeann siad slán!",
-      "en": "Sometimes people do not speak Irish, but they understand goodbye!"
-     },
-     {
-      "x": "Éistim le ceol ar an mbus, agus bíonn áthas ar na páistí.",
-      "en": "I listen to music on the bus, and the children are happy."
-     }
-    ],
-    [
-     {
-      "x": "Críochnaím ag a dó.",
-      "en": "I finish at two."
-     },
-     {
-      "x": "Ansin ceannaím arán, agus téim abhaile.",
-      "en": "Then I buy bread, and I go home."
-     },
-     {
-      "x": "Tagann Róisín abhaile ag a trí.",
-      "en": "Róisín comes home at three."
-     },
-     {
-      "x": "Léimid le chéile gach tráthnóna.",
-      "en": "We read together every evening."
-     },
-     {
-      "x": "Ní fhéachaimid ar an teilifís go minic.",
-      "en": "We do not often watch television."
-     },
-     {
-      "x": "Téim a chodladh ag a naoi, agus codlaím go maith!",
-      "en": "I go to bed at nine, and I sleep well!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "lá i saol Eoin",
-     "en": "a day in the life of Eoin"
-    },
-    {
-     "x": "téim a chodladh",
-     "en": "I go to bed"
-    },
-    {
-     "x": "go Gaillimh",
-     "en": "to Galway"
-    },
-    {
-     "x": "trí huaire sa lá",
-     "en": "three times a day"
-    },
-    {
-     "x": "gach duine",
-     "en": "everyone"
-    },
-    {
-     "x": "ansin",
-     "en": "then"
-    },
-    {
-     "x": "le chéile",
-     "en": "together"
-    },
-    {
-     "x": "teilifís",
-     "en": "television"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What does Eoin have in the morning?",
-     "options": [
-      "coffee and bread",
-      "only coffee",
-      "only breakfast"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "When does Eoin finish work?",
-     "options": [
-      "at two",
-      "at three",
-      "at six"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What do Eoin and Róisín do every evening?",
-     "options": [
-      "watch films",
-      "play games",
-      "read books"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In English: what does Eoin buy?",
-     "accept": [
-      "bread"
-     ]
-    }
-   ]
-  },
-  {
    "id": "a1-09-t2",
    "title": "Litir agus freagra",
    "band": "A1",
@@ -2030,6 +1998,178 @@
       "a doctor and soup",
       "sleep and friends",
       "a new office"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-09-h1",
+   "title": "A day on the bus",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A man, talking about his working day",
+   "paras": [
+    [
+     {
+      "x": "Is mise Eoin, agus is tiománaí bus mé.",
+      "en": "I am Eoin, and I am a bus driver."
+     },
+     {
+      "x": "Éirím ag a cúig a chlog.",
+      "en": "I get up at five o'clock."
+     },
+     {
+      "x": "Ní ithim bricfeasta, ach ólaim cupán caife.",
+      "en": "I do not eat breakfast, but I drink a cup of coffee."
+     },
+     {
+      "x": "Siúlaim go dtí an bus, agus tosaím ag a sé.",
+      "en": "I walk to the bus, and I start at six."
+     }
+    ],
+    [
+     {
+      "x": "Téim go Gaillimh trí huaire sa lá.",
+      "en": "I go to Galway three times a day."
+     },
+     {
+      "x": "Labhraím le gach duine.",
+      "en": "I speak to everyone."
+     },
+     {
+      "x": "Uaireanta ní labhraíonn daoine Gaeilge, ach tuigeann siad slán!",
+      "en": "Sometimes people do not speak Irish, but they understand goodbye!"
+     },
+     {
+      "x": "Éistim le ceol ar an mbus, agus bíonn áthas ar na páistí.",
+      "en": "I listen to music on the bus, and the children are happy."
+     }
+    ],
+    [
+     {
+      "x": "Críochnaím ag a dó.",
+      "en": "I finish at two."
+     },
+     {
+      "x": "Ansin ceannaím arán, agus téim abhaile.",
+      "en": "Then I buy bread, and I go home."
+     },
+     {
+      "x": "Tagann Róisín abhaile ag a trí.",
+      "en": "Róisín comes home at three."
+     },
+     {
+      "x": "Léimid le chéile gach tráthnóna.",
+      "en": "We read together every evening."
+     },
+     {
+      "x": "Ní fhéachaimid ar an teilifís go minic.",
+      "en": "We do not often watch television."
+     },
+     {
+      "x": "Téim a chodladh ag a naoi, agus codlaím go maith!",
+      "en": "I go to bed at nine, and I sleep well!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "lá i saol Eoin",
+     "en": "a day in the life of Eoin"
+    },
+    {
+     "x": "téim a chodladh",
+     "en": "I go to bed"
+    },
+    {
+     "x": "go Gaillimh",
+     "en": "to Galway"
+    },
+    {
+     "x": "trí huaire sa lá",
+     "en": "three times a day"
+    },
+    {
+     "x": "gach duine",
+     "en": "everyone"
+    },
+    {
+     "x": "ansin",
+     "en": "then"
+    },
+    {
+     "x": "le chéile",
+     "en": "together"
+    },
+    {
+     "x": "teilifís",
+     "en": "television"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the speaker's work?",
+     "options": [
+      "A bus driver",
+      "A doctor",
+      "A librarian"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What time does he get up?",
+     "options": [
+      "At six",
+      "At seven",
+      "At five"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does he have for breakfast?",
+     "options": [
+      "Bread and tea",
+      "Only coffee",
+      "Eggs and milk"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many times a day does he go to Galway?",
+     "options": [
+      "Twice",
+      "Three times",
+      "Five times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who gets home first, he or Róisín?",
+     "options": [
+      "He does",
+      "Róisín does",
+      "Neither of them"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do he and Róisín do together every evening?",
+     "options": [
+      "Watch television",
+      "Walk by the sea",
+      "Read"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What time does he go to bed?",
+     "options": [
+      "At eight",
+      "At nine",
+      "At ten"
      ],
      "answer": 1
     }
@@ -2315,6 +2455,146 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-09-k1",
+   "title": "Every day",
+   "brief": "Say what you do every day. One or two short sentences each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Maidin mhaith! Cathain a éiríonn tú de ghnáth?",
+     "en": "Good morning! When do you usually get up?",
+     "hints": [
+      "Éirím ag",
+      "De ghnáth éirím"
+     ],
+     "model": [
+      {
+       "x": "Éirím ag a seacht a chlog.",
+       "en": "I get up at seven o'clock."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Maidin mhaith. Éirím ag a hocht a chlog.",
+       "en": "Good morning. I get up at eight o'clock."
+      }
+     ]
+    },
+    {
+     "x": "Éirím ag a cúig! An itheann tú bricfeasta?",
+     "en": "I get up at five! Do you eat breakfast?",
+     "hints": [
+      "Ithim",
+      "Ní ithim",
+      "ólaim"
+     ],
+     "model": [
+      {
+       "x": "Ithim bricfeasta ag a hocht.",
+       "en": "I eat breakfast at eight."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ní ithim, ach ólaim cupán caife.",
+       "en": "No, but I drink a cup of coffee."
+      }
+     ]
+    },
+    {
+     "x": "Críochnaím ag a dó. An dtéann tú abhaile ar an mbus?",
+     "en": "I finish at two. Do you go home on the bus?",
+     "hints": [
+      "Téim",
+      "Ní théim",
+      "Siúlaim"
+     ],
+     "model": [
+      {
+       "x": "Téim. Téim abhaile ar an mbus.",
+       "en": "Yes. I go home on the bus."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ní théim. Siúlaim abhaile.",
+       "en": "No. I walk home."
+      }
+     ]
+    },
+    {
+     "x": "Agus cad a dhéanann tú gach tráthnóna?",
+     "en": "And what do you do every evening?",
+     "hints": [
+      "Léim",
+      "Éistim le",
+      "Siúlaim"
+     ],
+     "model": [
+      {
+       "x": "Léim sa bhaile i gcónaí.",
+       "en": "I always read at home."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Léim leabhar agus éistim le ceol.",
+       "en": "I read a book and I listen to music."
+      }
+     ]
+    },
+    {
+     "x": "Cá n-oibríonn tú?",
+     "en": "Where do you work?",
+     "hints": [
+      "Oibrím i",
+      "Oibrím sa"
+     ],
+     "model": [
+      {
+       "x": "Oibrím sa leabharlann.",
+       "en": "I work in the library."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Oibrím sa bhaile.",
+       "en": "I work at home."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend when she finishes work.",
+     "hints": [
+      "Cathain a",
+      "chríochnaíonn tú"
+     ],
+     "model": [
+      {
+       "x": "Cathain a chríochnaíonn tú?",
+       "en": "When do you finish?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether she listens to music.",
+     "hints": [
+      "An éisteann tú",
+      "le ceol"
+     ],
+     "model": [
+      {
+       "x": "An éisteann tú le ceol?",
+       "en": "Do you listen to music?"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-09-w1",
@@ -2407,14 +2687,17 @@
      "type": "contains",
      "any": [
       "cathain a",
-      "cén t-am a"
+      "cén t-am a",
+      "cén uair a",
+      "cá huair a"
      ]
     },
     {
      "label": "Ask with cad a",
      "type": "contains",
      "any": [
-      "cad a"
+      "cad a",
+      "céard a"
      ]
     },
     {

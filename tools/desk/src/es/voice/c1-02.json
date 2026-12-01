@@ -118,59 +118,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Have they moved to Santa Marta?",
+      "q": "You and your partner have never talked about leaving Bogotá. You want to throw out the idea and see what she says. What do you say?",
       "options": [
-       "No, it's only an idea",
-       "Yes, they live there now",
-       "They did, years ago"
-      ],
-      "answer": 0,
-      "x": "¿Y si nos fuéramos a vivir a Santa Marta?",
-      "why": "¿Y si nos fuéramos…? = What if we went…?"
-     },
-     {
-      "q": "Is he certain that your boss knows?",
-      "options": [
-       "Yes, he has proof of it",
-       "No, he only suspects it",
-       "Yes, the boss told him so"
+       "¿Y si nos hubiéramos ido a vivir a Santa Marta?",
+       "¿Y si nos fuéramos a vivir a Santa Marta?",
+       "Para mí que se van a vivir a Santa Marta."
       ],
       "answer": 1,
-      "x": "Para mí que tu jefe ya sabe.",
-      "why": "Para mí que = if you ask me, I have a feeling that."
+      "why": "¿Y si nos fuéramos…? = What if we went…? With hubiéramos ido it's too late."
      },
      {
-      "q": "A Colombian says this. What does de pronto mean?",
+      "q": "You ask him: «¿Él te lo dijo?» What does he answer?",
       "options": [
-       "Suddenly",
-       "Soon",
-       "Maybe"
+       "No, pero anda muy raro conmigo.",
+       "Sí, me llamó anoche a contarme.",
+       "No, pero yo mismo se lo conté."
+      ],
+      "answer": 0,
+      "x": "Para mí que tu jefe ya sabe.",
+      "why": "Para mí que = if you ask me, I have a feeling that. He suspects it and can't prove it."
+     },
+     {
+      "q": "A friend in Bogotá says this. You're about to buy the bus tickets. What do you do about his?",
+      "options": [
+       "Buy it, he has suddenly decided to go",
+       "Leave it, he has changed his mind",
+       "Ask him again before you pay"
       ],
       "answer": 2,
-      "x": "De pronto nos aburrimos allá.",
-      "why": "In Colombia de pronto is maybe. In most other places it means suddenly."
+      "x": "De pronto voy a la finca el sábado.",
+      "why": "In Colombia de pronto = maybe."
      },
      {
-      "q": "Did they buy there?",
+      "q": "What is true?",
       "options": [
-       "Yes, ten years ago",
-       "No, they didn't",
-       "Not yet, but they will"
-      ],
-      "answer": 1,
-      "x": "¿Y si hubiéramos comprado allá hace diez años?",
-      "why": "¿Y si hubiéramos comprado…? = What if we had bought…?"
-     },
-     {
-      "q": "Has the loan been approved?",
-      "options": [
-       "They don't know yet",
-       "Yes, it has",
-       "No, it was refused"
+       "She told him, before she knew",
+       "She knew, so she told him nothing",
+       "She doesn't know, so she hasn't told him"
       ],
       "answer": 0,
-      "x": "En el caso de que no se aprobara el crédito, ¿qué alternativas tendríamos?",
-      "why": "En el caso de que no se aprobara = if it weren't approved."
+      "x": "De haberlo sabido, no le habría contado nada.",
+      "why": "De haberlo sabido = had I known. She found out when she had already told him."
+     },
+     {
+      "q": "You work for the airline and you're speaking to the passengers. Nothing is certain yet. What do you say?",
+      "options": [
+       "Para mí que el vuelo se nos va a retrasar.",
+       "¿Y si de pronto se retrasara el vuelo?",
+       "Cabe la posibilidad de que el vuelo se retrase."
+      ],
+      "answer": 2,
+      "why": "Cabe la posibilidad de que = there is a possibility that. It's the formal one."
      }
     ]
    },
@@ -304,22 +302,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You suspect something odd is going on, but you can't prove it. What do you say to a friend?",
+      "q": "You and your sister missed the last bus by a hair. An hour later you're still going over it. What do you say?",
       "options": [
-       "Para mí que aquí pasa algo raro.",
-       "En el caso de que pase algo raro.",
-       "¿Y si pasara algo raro aquí?"
+       "¿Y si llegáramos cinco minutos antes?",
+       "¿Y si hubiéramos llegado cinco minutos antes?",
+       "A lo mejor llegamos cinco minutos antes."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "¿Y si hubiéramos llegado…? = What if we had arrived…? ¿Y si llegáramos…? would be a plan for next time."
      },
      {
-      "q": "\"If you had known, would you have told him?\": En el caso de ___, ¿se lo habría contado?",
+      "q": "\"If the loan weren't approved, what other options would we have?\" Which form goes in the gap?",
       "options": [
-       "saberlo",
-       "haberlo sabido",
-       "que lo sepa"
+       "aprobarían",
+       "aprobaron",
+       "aprobaran"
       ],
-      "answer": 1
+      "answer": 2,
+      "x": "En el caso de que no nos ___ el crédito, ¿qué alternativas tendríamos?",
+      "why": "En el caso de que + subjunctive, here the past because of tendríamos."
      }
     ]
    }
@@ -595,59 +596,56 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Why does he have to give three months' notice?",
+      "q": "What is true?",
       "options": [
-       "His conscience tells him to",
-       "It's in the contract",
-       "The owner asked him nicely"
+       "He was asked to resign, but he refused",
+       "He resigned, though he didn't want to",
+       "He was sacked before he could resign"
       ],
       "answer": 1,
-      "x": "El contrato lo obliga a avisar con tres meses.",
-      "why": "El contrato lo obliga a = the contract requires him to."
+      "x": "Me vi obligado a renunciar.",
+      "why": "Me vi obligado a = I was forced to."
      },
      {
-      "q": "Does he have to paint the flat when he leaves?",
+      "q": "You're moving out. The contract says nothing about painting, but the owner insists that you paint. What do you tell him?",
       "options": [
-       "No, it isn't required",
-       "Yes, it's in the contract",
-       "He is not allowed to"
+       "Nada me obliga a pintar el apartamento.",
+       "No basta con pintar el apartamento.",
+       "Me vi obligado a pintar el apartamento."
       ],
       "answer": 0,
-      "x": "No tiene obligación de pintar al salir.",
-      "why": "No tiene obligación de = you don't have to."
+      "why": "Nada me obliga a = nothing obliges me to. No basta con = it isn't enough to."
      },
      {
-      "q": "What does she need to send?",
+      "q": "What is true?",
       "options": [
-       "Lots of papers",
-       "Nothing at all",
-       "Just the letter"
+       "Somebody else signs instead of Andrés",
+       "Andrés signs, and so does somebody else",
+       "Andrés signs, and that's all they need"
+      ],
+      "answer": 1,
+      "x": "No basta con que firme Andrés.",
+      "why": "No basta con que = it isn't enough for him to. His signature is needed, and more."
+     },
+     {
+      "q": "Your neighbour has read the whole manual of the new washing machine and is still worried. It's much simpler than she thinks. What do you say?",
+      "options": [
+       "No basta con apretar el botón rojo.",
+       "Es su obligación apretar el botón rojo.",
+       "Basta con apretar el botón rojo."
       ],
       "answer": 2,
-      "x": "Basta con que nos mande la carta laboral.",
-      "why": "Basta con que nos mande = you only have to send us."
+      "why": "Basta con = you only have to."
      },
      {
-      "q": "Is paying on time enough?",
+      "q": "You're the administrator of a building. A resident asks why you go from door to door about Monday's water cut. It's no trouble, it's part of the post. What do you say?",
       "options": [
-       "Yes, it is",
-       "No, you must look after the flat too",
-       "Yes, but only if you pay in cash"
-      ],
-      "answer": 1,
-      "x": "No basta con pagar a tiempo; también hay que cuidar el apartamento.",
-      "why": "No basta con = it isn't enough to."
-     },
-     {
-      "q": "Who has to tell the neighbours?",
-      "options": [
-       "The person talking",
-       "The owner of the building",
-       "The neighbours' committee"
+       "Es mi obligación avisarles a todos.",
+       "Me vi obligado a avisarles a todos.",
+       "Nadie me obliga a avisarles a todos."
       ],
       "answer": 0,
-      "x": "Es mi obligación avisarles a los vecinos.",
-      "why": "Es mi obligación = it's my duty."
+      "why": "Es mi obligación = it's my duty. Me vi obligado a = I was forced to, I'd rather not have."
      }
     ]
    },
@@ -788,22 +786,26 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"The contract requires me to pay\": which one?",
+      "q": "\"You don't have to stay, and nobody is forcing you to speak\": which prepositions?",
       "options": [
-       "Es mi obligación el contrato de pagar.",
-       "El contrato me obliga a pagar.",
-       "El contrato basta con pagar."
+       "de… a",
+       "a… de",
+       "de… de"
       ],
-      "answer": 1
+      "answer": 0,
+      "x": "No tienes obligación ___ quedarte, y nadie te obliga ___ hablar.",
+      "why": "Tener obligación de, but obligar a."
      },
      {
-      "q": "\"You only have to sign here\": Basta con que ___ aquí.",
+      "q": "What will her friend most likely add?",
       "options": [
-       "firmas",
-       "firmar",
-       "firmes"
+       "Por eso la regañaban si se iba.",
+       "Y aun así nunca los dejó solos.",
+       "Así lo había decidido el juez."
       ],
-      "answer": 2
+      "answer": 1,
+      "x": "No era su obligación cuidar de sus hermanos pequeños.",
+      "why": "No era su obligación = it wasn't her duty."
      }
     ]
    }
@@ -1100,58 +1102,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does the boss want?",
+      "q": "You talk to your assistant with usted. You want this printed, by him, and you want to sound friendly. What do you say in Bogotá?",
       "options": [
-       "A copy on paper",
-       "A new printer",
-       "A favour next week"
-      ],
-      "answer": 0,
-      "x": "Me hace el favor y me imprime esto.",
-      "why": "Me hace el favor y me imprime = please print for me. Common in Colombia."
-     },
-     {
-      "q": "The boss says this and looks at the open window. What does she want?",
-      "options": [
-       "The window closed",
-       "A chat about the weather",
-       "A hot cup of coffee"
-      ],
-      "answer": 0,
-      "x": "Uy, qué frío está haciendo aquí, ¿no?",
-      "why": "Qué frío está haciendo = it's so cold."
-     },
-     {
-      "q": "Can you decide for yourself?",
-      "options": [
-       "Yes, it's only a suggestion",
-       "No, you'll do as you are told",
-       "Only if you ask first"
-      ],
-      "answer": 1,
-      "x": "Harás lo que te diga.",
-      "why": "Harás lo que te diga = you'll do as I say."
-     },
-     {
-      "q": "What does she need?",
-      "options": [
-       "An answer today",
-       "A meeting today",
-       "More time to decide"
+       "Si le parece, yo le imprimo esto.",
+       "Convendría tener esto impreso.",
+       "Me hace el favor y me imprime esto."
       ],
       "answer": 2,
-      "x": "Necesitaría que me confirmaran hoy.",
-      "why": "Necesitaría que me confirmaran = I'd need you to confirm."
+      "why": "Me hace el favor y me imprime = would you print for me, please. Convendría doesn't say who."
      },
      {
-      "q": "You want the general manager to check your report. What do you say?",
+      "q": "You walk in at ten. Your boss, who has been there since eight, says this. What do you answer?",
       "options": [
-       "Revíseme esto ya, ¿oyó?",
-       "¿Sería tan amable de revisarlo?",
-       "¿Me lo revisas ahorita, porfa?"
+       "No, sigo en la misma oficina.",
+       "¿Quién le dijo que renuncié?",
+       "Qué pena, no vuelve a pasar."
+      ],
+      "answer": 2,
+      "x": "¡Ah! Creía que ya no trabajabas aquí.",
+      "why": "She knows you work there. She's telling you off for being late."
+     },
+     {
+      "q": "A colleague says this about the photos. What does she expect from you?",
+      "options": [
+       "The photos, as they are",
+       "The photos, ready to use",
+       "Your opinion of the photos"
+      ],
+      "answer": 0,
+      "x": "Si te parece, me las mandas y ya las preparo yo.",
+      "why": "Me las mandas = send them to me. The present is an order here."
+     },
+     {
+      "q": "You've booked a room for forty guests. They are your clients, and the restaurant needs the number tonight. What do you write to them?",
+      "options": [
+       "Les ordeno que me confirmen hoy.",
+       "Necesitaría que me confirmaran hoy.",
+       "Convendría confirmarles hoy."
       ],
       "answer": 1,
-      "why": "¿Sería tan amable de…? = would you be so kind as to…?"
+      "why": "Necesitaría que me confirmaran = I'd need you to confirm. Convendría confirmarles = it would be wise for us to confirm to them."
+     },
+     {
+      "q": "What has happened?",
+      "options": [
+       "She was told in good time, and says thanks",
+       "She found out late, and she isn't pleased",
+       "She was asked to tell him, and thinks it's a lot"
+      ],
+      "answer": 1,
+      "x": "¿Sería mucho pedir que me avisaras antes?",
+      "why": "¿Sería mucho pedir que…? = Would it be too much to ask for you to…?"
      }
     ]
    },
@@ -1281,22 +1282,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"Would you be so kind as to turn down the volume?\": which one?",
+      "q": "You're writing the minutes of a meeting. Everybody thought it wise to check the contract, but it's nobody's task in particular. What do you write?",
       "options": [
-       "¿Serías tan amable de bajar el volumen?",
-       "¿Serías tan amable que bajes el volumen?",
-       "¿Serías tan amable a bajar el volumen?"
+       "Convendría revisar el contrato antes de firmarlo.",
+       "Les pido el favor de que revisen el contrato.",
+       "Necesitaría que me revisaran el contrato."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Convendría + infinitive = it would be advisable to. It doesn't say who should do it."
      },
      {
-      "q": "\"I'd need you to confirm today\": Necesitaría que me ___ hoy.",
+      "q": "Someone says this on the phone while he looks for a pen. What do you answer?",
       "options": [
-       "confirman",
-       "confirmaran",
-       "confirmarán"
+       "No, gracias, ya tengo.",
+       "Sí, quiero uno también.",
+       "Dale, aquí espero."
       ],
-      "answer": 1
+      "answer": 2,
+      "x": "Espera un momento, ¿quieres?",
+      "why": "Espera un momento, ¿quieres? = Wait a moment, will you?"
      }
     ]
    }
@@ -1585,59 +1589,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Will she drive her friend to the airport?",
+      "q": "How does the first person go on?",
       "options": [
-       "Maybe, if she can find the time",
-       "No, she has to work that day",
-       "Yes, gladly, right away"
+       "Listo, paso por ti en diez minutos.",
+       "Bueno, me avisas cuando sepas.",
+       "Tranquila, le digo a mi hermano."
       ],
-      "answer": 2,
-      "x": "¿Al aeropuerto? ¡De una!",
+      "answer": 0,
+      "x": "¿Me acompañas al aeropuerto?\n¡De una!",
       "why": "¡De una! = sure, right away (Colombia)."
      },
      {
-      "q": "Has he promised anything?",
+      "q": "A colleague asks you to read his CV. You'll certainly do it, but you're busy and don't want to name a day. What do you say?",
       "options": [
-       "Yes, for this week",
-       "No, he'll only try",
-       "Yes, for next month"
-      ],
-      "answer": 1,
-      "x": "Veré qué puedo hacer.",
-      "why": "Veré qué puedo hacer = I'll see what I can do."
-     },
-     {
-      "q": "Is she coming?",
-      "options": [
-       "Yes, but late",
-       "No, she can't",
-       "She doesn't know yet"
-      ],
-      "answer": 1,
-      "x": "Qué pena contigo, pero no puedo ir.",
-      "why": "Qué pena contigo = I'm so sorry (Colombia)."
-     },
-     {
-      "q": "Will she lend the money?",
-      "options": [
-       "Yes, once she gets paid",
-       "Only half, and next month",
-       "No, she won't"
+       "Veré qué puedo hacer, con gusto.",
+       "Ahora mismo, con gusto.",
+       "Cuando tenga un momento, con gusto."
       ],
       "answer": 2,
-      "x": "¿Cómo así que te preste plata otra vez? Ni lo sueñes.",
-      "why": "Ni lo sueñes = don't even dream of it."
+      "why": "Cuando tenga un momento = when I have a moment. Veré qué puedo hacer promises nothing."
      },
      {
-      "q": "What is the condition?",
+      "q": "A good friend invites you to her wedding, but you're abroad that week. What do you say?",
       "options": [
-       "That the speech is short",
-       "That someone else writes it",
-       "That she is paid for it"
+       "Por nada del mundo me pierdo ese día.",
+       "Qué pena contigo, pero ese día no estoy.",
+       "Voy, a menos que ese día me toque viajar."
       ],
-      "answer": 0,
-      "x": "Doy el discurso siempre y cuando sea corto.",
-      "why": "Siempre y cuando + subjunctive = as long as."
+      "answer": 1,
+      "why": "Qué pena contigo = I'm so sorry (Colombia). Por nada del mundo me pierdo = I wouldn't miss it for the world."
+     },
+     {
+      "q": "What has just happened?",
+      "options": [
+       "Someone has offered her a loan",
+       "Someone has paid back a loan",
+       "Someone has asked her for a loan"
+      ],
+      "answer": 2,
+      "x": "¿Cómo así que te preste plata otra vez?",
+      "why": "¿Cómo así que + subjunctive? repeats a request: What do you mean, lend you money?"
+     },
+     {
+      "q": "She'll give the speech, but only in her own words. Which one goes in the gap?",
+      "options": [
+       "siempre y cuando",
+       "a menos que",
+       "en cuanto"
+      ],
+      "answer": 1,
+      "x": "No doy el discurso, ___ me dejen escribirlo.",
+      "why": "No, a menos que = no, unless. Siempre y cuando (as long as) would follow a yes."
      }
     ]
    },
@@ -1783,22 +1785,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "A colleague asks for help and you aren't sure you can. What do you say?",
+      "q": "Your son has shouted and slammed doors to get the car. Your mind is made up. What do you say?",
       "options": [
-       "Eso está hecho.",
-       "Veré lo que puedo hacer.",
-       "Ni lo sueñes."
+       "Te pongas como te pongas, no te lo presto.",
+       "Si no te pones así, de pronto te lo presto.",
+       "Te lo presto, siempre y cuando te calmes."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Te pongas como te pongas = however much you protest."
      },
      {
-      "q": "\"What do you mean, be quiet?\": ¿Cómo que me ___?",
+      "q": "Which question is she answering?",
       "options": [
-       "calle",
-       "callo",
-       "callar"
+       "¿Por cuánto lo vendiste?",
+       "¿Volverías a trabajar con él?",
+       "¿Es verdad que pagan bien?"
       ],
-      "answer": 0
+      "answer": 1,
+      "x": "Ni por todo el oro del mundo.",
+      "why": "Ni por todo el oro del mundo = not for anything in the world."
      }
     ]
    }
@@ -2104,59 +2109,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where would she like to stay?",
+      "q": "Your bus has been cancelled. You hardly know your boyfriend's parents, and you'd like to sleep at their house tonight. What do you ask?",
       "options": [
-       "At Valentina's",
-       "At home with her mum",
-       "At a hotel"
-      ],
-      "answer": 0,
-      "x": "¿Te importa que me quede donde Valentina?",
-      "why": "¿Te importa que me quede…? = Do you mind if I stay…?"
-     },
-     {
-      "q": "Can she go out?",
-      "options": [
-       "No, she has to stay in",
-       "Yes, but she must be home by one",
-       "Yes, for as long as she likes"
-      ],
-      "answer": 1,
-      "x": "Sí, pero que estés en la casa antes de la una.",
-      "why": "Sí, pero que estés = yes, but you must be."
-     },
-     {
-      "q": "Can she stay?",
-      "options": [
-       "He'll think about it",
-       "No, she can't",
-       "Yes, of course"
+       "¿Fue mucha molestia que me quedara hoy?",
+       "¿Y si hoy me quedo, digan lo que digan?",
+       "¿Sería mucha molestia que me quedara hoy?"
       ],
       "answer": 2,
-      "x": "Eso ni se pregunta, claro que puedes quedarte.",
-      "why": "Eso ni se pregunta = that goes without saying."
+      "why": "¿Sería mucha molestia que + past subjunctive? = Would it be a lot of trouble if…? Fue asks about last night."
      },
      {
-      "q": "Will she change her mind?",
+      "q": "What is true?",
       "options": [
-       "Yes, if you give a good reason",
-       "No, whatever you say",
-       "Only if her father asks her to"
-      ],
-      "answer": 1,
-      "x": "Digas lo que digas, voy a ir.",
-      "why": "Digas lo que digas = whatever you say."
-     },
-     {
-      "q": "Where would you read this?",
-      "options": [
-       "On a notice by the gate",
-       "In a text from your mother",
-       "In a note to a friend"
+       "She may go, behind her father's back",
+       "She may go, once her father knows",
+       "She may go, if her father lets her"
       ],
       "answer": 0,
-      "x": "Queda prohibido el ingreso de bebidas al estadio.",
-      "why": "Queda prohibido = … is forbidden. It's used on signs."
+      "x": "Sí, pero que no se entere tu papá.",
+      "why": "Que no se entere = don't let him find out."
+     },
+     {
+      "q": "What does the second person say next?",
+      "options": [
+       "Voy sacando las cobijas.",
+       "Mejor busca un hotel.",
+       "Déjame lo pienso."
+      ],
+      "answer": 0,
+      "x": "¿Me puedo quedar en tu casa?\nEso ni se pregunta.",
+      "why": "Eso ni se pregunta = that goes without saying. It's a yes."
+     },
+     {
+      "q": "What is true?",
+      "options": [
+       "He can do what he likes and stay",
+       "Nothing he does will save his job",
+       "He'll stay if he does as they say"
+      ],
+      "answer": 1,
+      "x": "Haga lo que haga, lo van a echar.",
+      "why": "Haga lo que haga = whatever he does."
+     },
+     {
+      "q": "What has her brother just told her?",
+      "options": [
+       "«¿Por qué no fuiste?»",
+       "«Dime si vas a ir.»",
+       "«No vas a esa fiesta.»"
+      ],
+      "answer": 2,
+      "x": "¿Porque tú lo digas?",
+      "why": "Porque tú lo digas = just because you say so."
      }
     ]
    },
@@ -2287,22 +2291,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"Do you mind if I stay?\": ¿Te importa que me ___?",
+      "q": "Which form goes in the gap?",
       "options": [
-       "quedo",
-       "quede",
-       "quedar"
+       "saldría",
+       "salgo",
+       "saliera"
       ],
-      "answer": 1
+      "answer": 2,
+      "x": "¿Habría algún problema en que ___ temprano mañana?",
+      "why": "¿Habría algún problema en que + past subjunctive?"
      },
      {
-      "q": "A good friend asks if she can stay at your place. Of course she can. What do you say?",
+      "q": "A foundation has written to your company: may it use the company's name? You're the director and you agree. What do you write?",
       "options": [
-       "Eso ni se pregunta.",
-       "De ninguna manera.",
-       "Porque tú lo digas."
+       "Cuentan con mi autorización para utilizarlo.",
+       "Solicito su autorización para utilizarlo.",
+       "No está permitido utilizarlo sin autorización."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Cuentan con mi autorización = you have my authorisation. Solicito = I request."
      }
     ]
    }
@@ -2527,58 +2534,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Did they tell her about the change?",
+      "q": "She walked in while they were still arguing about it. What does she say?",
       "options": [
-       "Yes, the day before",
-       "No, nobody did",
-       "Yes, but she forgot"
+       "Cuando llegué, ya lo habían decidido.",
+       "Cuando llegué, lo estaban decidiendo.",
+       "Cuando llegué, lo decidieron."
       ],
       "answer": 1,
-      "x": "Nadie me dijo que la reunión se hubiera adelantado.",
-      "why": "Nadie me dijo que = nobody told me that."
+      "why": "Estaban decidiendo: it was going on when she arrived. Habían decidido: it was over."
      },
      {
-      "q": "Which came first?",
+      "q": "What does the second person know?",
       "options": [
-       "The decision",
-       "Her arrival",
-       "Both at once"
+       "She saw the director change it",
+       "She thinks it was the director",
+       "She'll leave it to the director"
+      ],
+      "answer": 1,
+      "x": "¿Quién adelantó la reunión?\nHabrá sido el director.",
+      "why": "The future is a guess here: it must have been the director."
+     },
+     {
+      "q": "What is true?",
+      "options": [
+       "She wants to ask about the loan",
+       "She no longer wants the loan",
+       "She was asking about it last week"
       ],
       "answer": 0,
-      "x": "Cuando llegué, ya habían decidido.",
-      "why": "Habían decidido = they had decided."
+      "x": "Venía a preguntarle por el crédito.",
+      "why": "The imperfect is for being polite: I've come to ask you. She still wants to."
      },
      {
-      "q": "Is she sure someone tried?",
+      "q": "What is true?",
       "options": [
-       "Yes, she watched them try",
-       "Yes, somebody told her so",
-       "No, she's guessing"
+       "She changed it as soon as she knew",
+       "She'll change it if she finds out",
+       "She found out too late to change it"
       ],
       "answer": 2,
-      "x": "Supongo que alguien lo habría intentado.",
-      "why": "Supongo que lo habría intentado = I suppose someone must have tried."
+      "x": "De haberlo sabido, habría cambiado el vuelo.",
+      "why": "De haberlo sabido = had I known. She didn't know, so she didn't change it."
      },
      {
-      "q": "She arrived one day and the meeting was over. Which form? Cuando ___, ya habían decidido.",
+      "q": "Which came last?",
       "options": [
-       "llegué",
-       "llegaba",
-       "llegue"
+       "She heard about the change",
+       "She bought the ticket",
+       "The meeting was moved"
       ],
       "answer": 0,
-      "why": "One arrival, finished, so the preterite."
-     },
-     {
-      "q": "Which form goes in the gap?",
-      "options": [
-       "lo cambiaría",
-       "habría cambiado",
-       "había cambiado ya"
-      ],
-      "answer": 1,
-      "x": "Si me lo hubieran dicho, ___ el vuelo.",
-      "why": "Si + hubieran dicho goes with habría cambiado."
+      "x": "Cuando supe que la habían adelantado, ya había comprado el pasaje.",
+      "why": "Supe is what happened last. Habían adelantado and había comprado come before it."
      }
     ]
    },
@@ -2706,13 +2713,15 @@
       "answer": 0
      },
      {
-      "q": "\"I suppose someone must have tried\": Supongo que alguien lo ___ intentado.",
+      "q": "\"He isn't answering. He must have left his phone at home.\" Which form goes in the gap?",
       "options": [
-       "hubo",
-       "habría",
-       "hubiera"
+       "Hubiera dejado",
+       "Había dejado",
+       "Habrá dejado"
       ],
-      "answer": 1
+      "answer": 2,
+      "x": "No contesta. ___ el celular en la casa.",
+      "why": "Habrá + participle is a guess now about the past: he must have left it."
      }
     ]
    }

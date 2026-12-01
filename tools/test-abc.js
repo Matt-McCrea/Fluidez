@@ -207,6 +207,7 @@ function simulate(x, p, rounds, seed) {
     }
     if (game === 'learn' && fresh.length) fresh.forEach(id => ok(seenNew[id], x.name + ': ' + id + ' was shown on a card and not asked in its round (' + Object.keys(seenNew) + ')'));
     if (api.nextStep() === -1 && first < 0) first = n;
+    if (n % 5 === 4) Object.values(A().L).forEach(e => { if (e.ld != null) e.ld--; });        // five rounds a day
   }
   const c = api.counts();
   ok(badSteps === 0, x.name + ' ' + p + ': a step came while it went badly, ' + badSteps);
@@ -319,7 +320,7 @@ function run(name) {
   reset();
   { const L1 = api.letters.filter(l => l.lesson === 1).map(l => l.id), got = [];
     ctx[app.course].passByGames = n => got.push(n);
-    L1.forEach((q, i) => { ok(!got.length, name + ': lesson not passed early'); ['a', 'b', 'c', 'c'].forEach(k => api.credit([q], k)); });
+    L1.forEach((q, i) => { ok(!got.length, name + ': lesson not passed early'); ['a', 'b', 'c'].forEach(k => api.credit([q], k)); A().L[q].ld--; api.credit([q], 'c'); });
     ok(got.length === 1 && got[0] === 1, name + ': all letters of lesson 1 known passes lesson 1');
     delete ctx[app.course].passByGames; }
   // a lesson really passed: its letters and its rules count as met
@@ -362,13 +363,20 @@ function run(name) {
   ok(api.status(id) === 'new', name + ': new');
   api.credit([id], 'sounds'); api.credit([id], 'sounds'); api.credit([id], 'sounds'); api.credit([id], 'sounds'); api.credit([id], 'look');
   ok(api.status(id) === 'learning', name + ': two kinds are not enough');
-  ok(api.credit([id], 'write').length === 1 && api.status(id) === 'known', name + ': three kinds and four right is known');
+  ok(api.credit([id], 'write').length === 0 && api.status(id) === 'learning' && /another day/.test(api.nearText ? api.nearText(id) : 'another day'), name + ': all on one day is not enough');
+  A().L[id].ld--;
+  ok(api.credit([id], 'write').length === 1 && api.status(id) === 'known', name + ': three kinds, four right and a second day is known');
   api.miss([id]);
   ok(api.status(id) === 'learning', name + ': a miss makes it learning');
   api.credit([id], 'sounds'); api.credit([id], 'sounds'); api.credit([id], 'sounds');
   ok(api.status(id) === 'learning', name + ': three since the miss are not enough');
   api.credit([id], 'sounds');
-  ok(api.status(id) === 'known', name + ': four since the miss are');
+  ok(api.status(id) === 'learning', name + ': nor four on one day');
+  A().L[id].ld--; api.credit([id], 'sounds');
+  ok(api.status(id) === 'known', name + ': four since the miss on two days are');
+  // an entry from before days were kept: it loses nothing, and its last right day counts
+  reset(); A().L[id] = { k: { a: 1, b: 1, c: 1 }, r: 3, w: 0, t: Date.now() - 3 * 864e5 };
+  ok(api.credit([id], 'c').length === 1, name + ': an old entry right on an earlier day is known on the next right');
   reset();
   IDS.slice(0, 2).forEach(q => { api.credit([q], 'a'); api.credit([q], 'b'); });
   api.credit([IDS[0]], 'c');

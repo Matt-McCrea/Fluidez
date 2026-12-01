@@ -1,0 +1,175 @@
+{
+ "hear": {
+  "from": "p-terapia-grupo-verbos27",
+  "title": "Session of six",
+  "kind": "discussion",
+  "speakersNote": "A small group meets with a leader in a city in Peru.",
+  "questions": [
+   {
+    "q": "Who is the first to share a problem?",
+    "options": [
+     "Lucía",
+     "The group leader",
+     "Raúl"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What problem does Raúl have?",
+    "options": [
+     "He cannot sleep at night",
+     "He is anxious speaking in public",
+     "He is always late for work"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who else feels the same way?",
+    "options": [
+     "Lucía",
+     "Nobody at all",
+     "The group leader"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What helps Lucía?",
+    "options": [
+     "Listening to the others",
+     "Writing things down in a book",
+     "Speaking first every time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the homework?",
+    "options": [
+     "Write a short letter every day",
+     "Breathe deeply five minutes a day",
+     "Speak to a stranger every day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will the group probably do before the next meeting?",
+    "options": [
+     "Meet at a café",
+     "Choose a new leader",
+     "Breathe deeply every day"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-11-k1",
+  "title": "Plans and needs",
+  "brief": "Answer questions about plans, say how you feel and ask a friend for a favour. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Para qué ahorras?",
+    "en": "What are you saving for?",
+    "hints": [
+     "Para ...",
+     "Para comprar ..."
+    ],
+    "model": [
+     {
+      "x": "Para comprar un carro.",
+      "en": "To buy a car. (the answer to ¿Para qué ahorras?)"
+     }
+    ]
+   },
+   {
+    "x": "¿Nos vemos el viernes?",
+    "en": "Shall we meet on Friday?",
+    "hints": [
+     "Sí, ...",
+     "¿A qué hora?"
+    ],
+    "model": [
+     {
+      "x": "Nos vemos el viernes a las siete.",
+      "en": "See you on Friday at seven."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes ganas de salir esta noche?",
+    "en": "Do you feel like going out tonight?",
+    "hints": [
+     "Sí, ...",
+     "No, tengo ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, tengo ganas de salir.",
+      "en": "Yes, I feel like going out."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, tengo mucho sueño.",
+      "en": "No, I'm very sleepy."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué te gustaría hacer el domingo?",
+    "en": "What would you like to do on Sunday?",
+    "hints": [
+     "Me gustaría ...",
+     "Quiero ..."
+    ],
+    "model": [
+     {
+      "x": "Me gustaría descansar en casa.",
+      "en": "I would like to rest at home."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend you are very hungry.",
+    "hints": [
+     "Tengo ...",
+     "Tengo mucha ..."
+    ],
+    "model": [
+     {
+      "x": "Tengo mucha hambre.",
+      "en": "I'm really hungry."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend to help you for a moment.",
+    "hints": [
+     "¿Me ...?",
+     "¿Me puedes ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Me puedes ayudar un momento?",
+      "en": "Can you help me for a moment? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you do not feel well.",
+    "hints": [
+     "No me ...",
+     "Me siento ..."
+    ],
+    "model": [
+     {
+      "x": "No me siento bien.",
+      "en": "I don't feel well."
+     }
+    ]
+   }
+  ]
+ }
+}

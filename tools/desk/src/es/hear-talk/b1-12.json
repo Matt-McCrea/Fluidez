@@ -1,0 +1,200 @@
+{
+ "hear": {
+  "from": "p-boda-preparativos",
+  "title": "Getting ready",
+  "kind": "message",
+  "speakersNote": "A person tells a friend about the arrangements for a family event.",
+  "questions": [
+   {
+    "q": "When are Laura and Carlos getting married?",
+    "options": [
+     "Next week",
+     "Next month",
+     "Next year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Laura want her sister to do?",
+    "options": [
+     "Choose the dress with her",
+     "Read a speech at the party",
+     "Book the photographer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Carlos insist on?",
+    "options": [
+     "That the party finishes early",
+     "That the guests bring a present",
+     "That everyone comes early for the photos"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What has changed in the plan for the party?",
+    "options": [
+     "It will be in the grandmother's garden",
+     "It will be in a hotel by the sea",
+     "It will take place a week later than planned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does the speaker hope it will not rain?",
+    "options": [
+     "The photographer cannot come on another day",
+     "The party is going to be outdoors",
+     "The guests have a long way to travel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the speaker expect if the weather is kind?",
+    "options": [
+     "The guests will go home early",
+     "The photos will not be needed",
+     "The guests will dance until late"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-12-k1",
+  "title": "Good wishes and sorry",
+  "brief": "You will answer people's news with good wishes, say sorry and give a reason, and warn someone. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "¡Jefe! ¡Anoche mi hermana tuvo un bebé! Un niño.",
+    "en": "Boss! Last night my sister had a baby! A boy.",
+    "hints": [
+     "¡Felicitaciones!",
+     "Qué bueno que",
+     "Que"
+    ],
+    "model": [
+     {
+      "x": "¡Felicitaciones por el bebé!",
+      "en": "Congratulations on the baby!"
+     }
+    ],
+    "model2": [
+     {
+      "x": "¡Qué bueno! Felicidades a toda la familia. Que el niño crezca sano.",
+      "en": "How lovely! Congratulations to the whole family. May the boy grow up healthy."
+     }
+    ]
+   },
+   {
+    "x": "Estoy muy contento con mi nuevo trabajo.",
+    "en": "I'm very happy with my new job.",
+    "hints": [
+     "¡Bien hecho!",
+     "Te lo mereces",
+     "Mucha suerte"
+    ],
+    "model": [
+     {
+      "x": "¡Bien hecho! Te lo mereces.",
+      "en": "Well done! You deserve it. (to a friend)"
+     },
+     {
+      "x": "¡Mucha suerte en el trabajo nuevo!",
+      "en": "Lots of luck in the new job!"
+     }
+    ]
+   },
+   {
+    "x": "¿Vendrás a la fiesta?",
+    "en": "Will you come to the party?",
+    "hints": [
+     "Lo siento, es que",
+     "Me encantaría",
+     "Que te diviertas"
+    ],
+    "model": [
+     {
+      "x": "Lo siento, de verdad, es que tengo que trabajar.",
+      "en": "I'm sorry, really, it's just that I have to work."
+     },
+     {
+      "x": "¡Que te diviertas en la fiesta!",
+      "en": "Have fun at the party! (to a friend)"
+     }
+    ]
+   },
+   {
+    "x": "¿Cómo estás?",
+    "en": "How are you? (to a friend)",
+    "hints": [
+     "Bien, gracias",
+     "Regular",
+     "¿Y tú?"
+    ],
+    "model": [
+     {
+      "x": "Mucho mejor, gracias, ¿y tú?",
+      "en": "Much better, thanks, and you? (to a friend)"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Regular. ¿Y tú?",
+      "en": "So-so. And you? (to a friend)"
+     }
+    ]
+   },
+   {
+    "x": "Estoy enfermo, no puedo ir a trabajar.",
+    "en": "I'm sick, I can't go to work.",
+    "hints": [
+     "Que te mejores",
+     "Cuídate",
+     "Descansa"
+    ],
+    "model": [
+     {
+      "x": "Que te mejores pronto.",
+      "en": "Get well soon. (to a friend)"
+     },
+     {
+      "x": "Cuídate mucho por allá.",
+      "en": "Take good care of yourself over there. (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Warn a friend that the floor is wet, so he does not slip.",
+    "hints": [
+     "¡Cuidado!",
+     "¡Ojo!",
+     "No te resbales"
+    ],
+    "model": [
+     {
+      "x": "¡Cuidado! El piso está mojado. Ojo, no te resbales.",
+      "en": "Careful! The floor is wet. Watch out, don't slip."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say sorry to a friend for being late, and say why.",
+    "hints": [
+     "Lo siento",
+     "Es que",
+     "Te pido disculpas"
+    ],
+    "model": [
+     {
+      "x": "Lo siento, de verdad, es que se me hizo tarde.",
+      "en": "I'm really sorry, it's just that I ran late."
+     }
+    ]
+   }
+  ]
+ }
+}

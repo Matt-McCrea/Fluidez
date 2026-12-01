@@ -268,7 +268,11 @@
        "alts": [
         "On va faire la cuisine ce soir.",
         "Ce soir, nous allons faire la cuisine.",
-        "Ce soir, on va faire la cuisine."
+        "Ce soir, on va faire la cuisine.",
+        "Nous allons cuisiner ce soir.",
+        "On va cuisiner ce soir.",
+        "Ce soir, nous allons cuisiner.",
+        "Ce soir, on va cuisiner."
        ],
        "why": "nous allons + infinitive."
       },
@@ -436,33 +440,77 @@
      "items": [
       {
        "en": "We are going to invite Théo.",
-       "x": "Nous allons inviter Théo."
+       "x": "Nous allons inviter Théo.",
+       "chips": [
+        "nous",
+        "allons",
+        "inviter",
+        "Théo"
+       ]
       },
       {
        "en": "I am not going to go out tonight.",
        "x": "Je ne vais pas sortir ce soir.",
        "alts": [
         "Ce soir je ne vais pas sortir."
+       ],
+       "chips": [
+        "je",
+        "ne",
+        "vais",
+        "pas",
+        "sortir",
+        "ce",
+        "soir"
        ]
       },
       {
        "en": "They have just opened the door.",
-       "x": "Ils viennent d'ouvrir la porte."
+       "x": "Ils viennent d'ouvrir la porte.",
+       "chips": [
+        "ils",
+        "viennent",
+        "d'ouvrir",
+        "la",
+        "porte"
+       ]
       },
       {
        "en": "Next week she is going to visit the museum.",
        "x": "La semaine prochaine elle va visiter le musée.",
        "alts": [
         "Elle va visiter le musée la semaine prochaine."
+       ],
+       "chips": [
+        "la",
+        "semaine",
+        "prochaine",
+        "elle",
+        "va",
+        "visiter",
+        "le",
+        "musée"
        ]
       },
       {
        "en": "He has just arrived.",
-       "x": "Il vient d'arriver."
+       "x": "Il vient d'arriver.",
+       "chips": [
+        "il",
+        "vient",
+        "d'arriver"
+       ]
       },
       {
        "en": "Do you fancy a surprise?",
-       "x": "Ça te dit, une surprise ?"
+       "x": "Ça te dit, une surprise ?",
+       "chips": [
+        "ça",
+        "te",
+        "dit,",
+        "une",
+        "surprise"
+       ]
       }
      ]
     }
@@ -1362,27 +1410,63 @@
      "items": [
       {
        "en": "I prefer the river.",
-       "x": "Je préfère le fleuve."
+       "x": "Je préfère le fleuve.",
+       "chips": [
+        "je",
+        "préfère",
+        "le",
+        "fleuve"
+       ]
       },
       {
        "en": "We are going to buy a map.",
-       "x": "Nous allons acheter une carte."
+       "x": "Nous allons acheter une carte.",
+       "chips": [
+        "nous",
+        "allons",
+        "acheter",
+        "une",
+        "carte"
+       ]
       },
       {
        "en": "She calls the pupil.",
-       "x": "Elle appelle l'élève."
+       "x": "Elle appelle l'élève.",
+       "chips": [
+        "elle",
+        "appelle",
+        "l'élève"
+       ]
       },
       {
        "en": "They hope to arrive on Saturday.",
-       "x": "Ils espèrent arriver samedi."
+       "x": "Ils espèrent arriver samedi.",
+       "chips": [
+        "ils",
+        "espèrent",
+        "arriver",
+        "samedi"
+       ]
       },
       {
        "en": "Do you (polite) close the door?",
-       "x": "Vous fermez la porte ?"
+       "x": "Vous fermez la porte ?",
+       "chips": [
+        "vous",
+        "fermez",
+        "la",
+        "porte"
+       ]
       },
       {
        "en": "The forest is closed.",
-       "x": "La forêt est fermée."
+       "x": "La forêt est fermée.",
+       "chips": [
+        "la",
+        "forêt",
+        "est",
+        "fermée"
+       ]
       }
      ]
     }
@@ -1538,93 +1622,10 @@
      "answer": 3
     }
    ],
-   "recap": "The line of towns is a river, J. is a cyclist, and the key fits the grey door."
+   "recap": "Everyone in the house has a routine, and Lucien's routine at four o'clock is the strange one."
   }
  ],
  "texts": [
-  {
-   "id": "a1-08-t1",
-   "title": "The weather in five towns",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Voici le temps pour demain en France.",
-      "en": "Here is tomorrow's weather in France."
-     }
-    ],
-    [
-     {
-      "x": "À Lille, il fait froid et il neige.",
-      "en": "In Lille it is cold and snowing."
-     },
-     {
-      "x": "À Paris, il pleut un peu.",
-      "en": "In Paris it rains a little."
-     },
-     {
-      "x": "À Brest, il y a du vent et il pleut.",
-      "en": "In Brest it is windy and raining."
-     }
-    ],
-    [
-     {
-      "x": "À Lyon, il fait froid, mais il y a du soleil.",
-      "en": "In Lyon it is cold, but sunny."
-     },
-     {
-      "x": "À Nice, il fait beau : quinze degrés.",
-      "en": "In Nice the weather is nice: fifteen degrees."
-     }
-    ],
-    [
-     {
-      "x": "À Besançon, il neige. Il faut mettre un manteau !",
-      "en": "In Besançon it is snowing. You must put on a coat!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "un degré",
-     "en": "a degree"
-    },
-    {
-     "x": "voici",
-     "en": "here is"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where is it sunny but cold?",
-     "options": [
-      "Lille",
-      "Lyon",
-      "Brest",
-      "Nice"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Which town has the nicest weather?",
-     "options": [
-      "Nice",
-      "Paris",
-      "Brest",
-      "Lille"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What should you do in Besançon?",
-     "accept": [
-      "Put on a coat.",
-      "Wear a coat.",
-      "Put on a coat because it snows."
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-08-t2",
    "title": "Théo's travel plan",
@@ -1711,6 +1712,119 @@
       "A coat, shoes, a map, a cake.",
       "A coat, shoes, a map and cake."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-08-h1",
+   "title": "Tomorrow's weather",
+   "band": "A1",
+   "kind": "news",
+   "speakersNote": "A radio forecast for tomorrow, town by town.",
+   "paras": [
+    [
+     {
+      "x": "Voici le temps pour demain en France.",
+      "en": "Here is tomorrow's weather in France."
+     }
+    ],
+    [
+     {
+      "x": "À Lille, il fait froid et il neige.",
+      "en": "In Lille it is cold and snowing."
+     },
+     {
+      "x": "À Paris, il pleut un peu.",
+      "en": "In Paris it rains a little."
+     },
+     {
+      "x": "À Brest, il y a du vent et il pleut.",
+      "en": "In Brest it is windy and raining."
+     }
+    ],
+    [
+     {
+      "x": "À Lyon, il fait froid, mais il y a du soleil.",
+      "en": "In Lyon it is cold, but sunny."
+     },
+     {
+      "x": "À Nice, il fait beau : quinze degrés.",
+      "en": "In Nice the weather is nice: fifteen degrees."
+     }
+    ],
+    [
+     {
+      "x": "À Besançon, il neige. Il faut mettre un manteau !",
+      "en": "In Besançon it is snowing. You must put on a coat!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "un degré",
+     "en": "a degree"
+    },
+    {
+     "x": "voici",
+     "en": "here is"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the weather in Paris?",
+     "options": [
+      "Snow",
+      "Some rain",
+      "Strong wind"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which town has wind?",
+     "options": [
+      "Lille",
+      "Lyon",
+      "Brest"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Lyon like?",
+     "options": [
+      "Cold but sunny",
+      "Warm and windy",
+      "Cold and rainy"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How warm is it in Nice?",
+     "options": [
+      "Five degrees",
+      "Fifteen degrees",
+      "Fifty degrees"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which two towns have snow?",
+     "options": [
+      "Lille and Lyon",
+      "Paris and Brest",
+      "Lille and Besançon"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In which town would you most like to have a picnic?",
+     "options": [
+      "Nice",
+      "Lyon",
+      "Brest"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1913,6 +2027,117 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-08-k1",
+   "title": "Weather and plans",
+   "brief": "Talk about the weather and what you are going to do. Answer in one short sentence.",
+   "prompts": [
+    {
+     "x": "Il va faire beau. Ça te dit de faire du vélo ?",
+     "en": "The weather is going to be nice. Do you fancy cycling?",
+     "hints": [
+      "D'accord, ...",
+      "Je ne peux pas, ..."
+     ],
+     "model": [
+      {
+       "x": "D'accord, bonne idée !",
+       "en": "All right, good idea!"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je ne peux pas, je dois travailler.",
+       "en": "I cannot, I have to work."
+      }
+     ]
+    },
+    {
+     "x": "Tu vas te reposer ce soir ?",
+     "en": "Are you going to rest tonight?",
+     "hints": [
+      "Oui, je vais ...",
+      "Non, je vais ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je vais me reposer.",
+       "en": "Yes, I am going to rest."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne vais pas me reposer.",
+       "en": "No, I am not going to rest."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you are going to leave tomorrow.",
+     "hints": [
+      "Je vais ...",
+      "Demain, je ..."
+     ],
+     "model": [
+      {
+       "x": "Je vais partir demain.",
+       "en": "I am going to leave tomorrow."
+      }
+     ]
+    },
+    {
+     "x": "Vous préférez la route ou le fleuve ?",
+     "en": "Do you prefer the road or the river?",
+     "hints": [
+      "Je préfère ...",
+      "Moi, je ..."
+     ],
+     "model": [
+      {
+       "x": "Je préfère la route.",
+       "en": "I prefer the road."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je préfère le fleuve.",
+       "en": "I prefer the river."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you have just arrived.",
+     "hints": [
+      "Je viens ...",
+      "Je viens d'..."
+     ],
+     "model": [
+      {
+       "x": "Je viens d'arriver.",
+       "en": "I have just arrived."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that it is cold in winter.",
+     "hints": [
+      "Il fait ...",
+      "En hiver, ..."
+     ],
+     "model": [
+      {
+       "x": "Il fait froid en hiver.",
+       "en": "It is cold in winter."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-08-w1",
@@ -2035,7 +2260,8 @@
    "x": "Nous n'allons pas sortir ce soir.",
    "alts": [
     "On ne va pas sortir ce soir.",
-    "Ce soir, nous n'allons pas sortir."
+    "Ce soir, nous n'allons pas sortir.",
+    "Ce soir, on ne va pas sortir."
    ],
    "why": "ne ... pas round aller.",
    "lesson": "a1-08-l1"
@@ -2064,7 +2290,17 @@
    "kind": "order",
    "en": "We are going to visit the museum.",
    "x": "Nous allons visiter le musée.",
-   "lesson": "a1-08-l1"
+   "lesson": "a1-08-l1",
+   "alts": [
+    "On va visiter le musée."
+   ],
+   "chips": [
+    "nous",
+    "allons",
+    "visiter",
+    "le",
+    "musée"
+   ]
   },
   {
    "kind": "type",
@@ -2157,7 +2393,15 @@
    "kind": "order",
    "en": "I am going to call Samia tonight.",
    "x": "Je vais appeler Samia ce soir.",
-   "lesson": "a1-08-l1"
+   "lesson": "a1-08-l1",
+   "chips": [
+    "je",
+    "vais",
+    "appeler",
+    "Samia",
+    "ce",
+    "soir"
+   ]
   },
   {
    "kind": "type",

@@ -1,0 +1,210 @@
+{
+ "hear": {
+  "from": "long-a2-13",
+  "title": "A small favour",
+  "kind": "conversation",
+  "speakersNote": "Two neighbours talk at a door early in the morning.",
+  "questions": [
+   {
+    "q": "How long will Patricia be away?",
+    "options": [
+     "Two days",
+     "Five days",
+     "A whole month"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What must be done with one of the plants?",
+    "options": [
+     "It needs water twice a day",
+     "It must be moved out of the sun at noon",
+     "It must be taken to Patricia's mother"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the cat need before he eats?",
+    "options": [
+     "Somebody sits with him and talks",
+     "A very early breakfast",
+     "Some fresh fish from the market"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why could talking football with the cat be a problem for Álvaro?",
+    "options": [
+     "He supports the team the cat dislikes",
+     "He does not like football at all",
+     "He talks too loudly for a cat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Álvaro say he cannot do?",
+    "options": [
+     "Water the plants every morning",
+     "Look after the cat",
+     "Take care of the mother"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What probably makes him change his mind?",
+    "options": [
+     "The mother's good empanadas and her loneliness",
+     "Patricia offering to pay him well",
+     "Hearing that the job is only for two days"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Álvaro say at the end?",
+    "options": [
+     "He will be late with the bread",
+     "He will tell the cat the truth",
+     "He will keep the keys for a week"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-07-k1",
+  "title": "Ask politely",
+  "brief": "Say yes or no to requests and invitations, ask for things politely, and give simple instructions. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Vienes a mi fiesta?",
+    "en": "Are you coming to my party?",
+    "hints": [
+     "No puedo ir",
+     "Es que",
+     "Sí, claro"
+    ],
+    "model": [
+     {
+      "x": "No puedo ir, lo siento mucho.",
+      "en": "I can't go, I'm very sorry."
+     },
+     {
+      "x": "Es que ya tengo otro compromiso a esa hora.",
+      "en": "It's just that I already have another commitment at that time."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Claro, con mucho gusto.",
+      "en": "Of course, with pleasure."
+     }
+    ]
+   },
+   {
+    "x": "¿Te gustaría venir el sábado?",
+    "en": "Would you like to come on Saturday?",
+    "hints": [
+     "No, muchas gracias",
+     "Es que",
+     "Sí, me encantaría"
+    ],
+    "model": [
+     {
+      "x": "No, muchas gracias, pero no puedo.",
+      "en": "No, thanks a lot, but I can't."
+     },
+     {
+      "x": "Es que ya tengo otro compromiso a esa hora.",
+      "en": "It's just that I already have another commitment at that time."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, me encantaría. ¿A qué hora?",
+      "en": "Yes, I'd love to. What time?"
+     }
+    ]
+   },
+   {
+    "x": "¿Puedes ayudarme un momento?",
+    "en": "Can you help me for a moment?",
+    "hints": [
+     "Claro",
+     "Sí, sin problema",
+     "Lo siento, es que"
+    ],
+    "model": [
+     {
+      "x": "Claro, con mucho gusto.",
+      "en": "Of course, with pleasure."
+     }
+    ]
+   },
+   {
+    "x": "¿Quieres salir el sábado?",
+    "en": "Do you want to go out on Saturday?",
+    "hints": [
+     "Lo siento, pero",
+     "Sí, vamos",
+     "Prefiero"
+    ],
+    "model": [
+     {
+      "x": "Lo siento, pero no puedo. Tengo que trabajar el sábado.",
+      "en": "I'm sorry, but I can't. I have to work on Saturday."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a waiter politely to bring you the menu.",
+    "hints": [
+     "¿Me trae",
+     "por favor?"
+    ],
+    "model": [
+     {
+      "x": "¿Me trae la carta, por favor?",
+      "en": "Could you bring me the menu, please?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Invite your friends to go out tonight.",
+    "hints": [
+     "¿Les provoca",
+     "esta noche?"
+    ],
+    "model": [
+     {
+      "x": "¿Les provoca salir esta noche?",
+      "en": "Do you all feel like going out tonight?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Explain how to use an app: tell a friend the first step.",
+    "hints": [
+     "Primero",
+     "abre"
+    ],
+    "model": [
+     {
+      "x": "Primero, abre la aplicación.",
+      "en": "First, open the app."
+     },
+     {
+      "x": "Aprieta el botón rojo durante tres segundos.",
+      "en": "Press the red button for three seconds."
+     },
+     {
+      "x": "Por último, guarda los cambios.",
+      "en": "Finally, save the changes."
+     }
+    ]
+   }
+  ]
+ }
+}

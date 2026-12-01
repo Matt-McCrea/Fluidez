@@ -463,7 +463,7 @@
     {
      "kind": "gap",
      "title": "Report it",
-     "help": "Write the missing words of the report. Two or three words in each gap.",
+     "help": "Write the missing words of the report. Two or three words in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "“Tá mé tuirseach,” a dúirt Áine. Dúirt Áine ___ sí tuirseach.",
@@ -530,6 +530,18 @@
        "x": "go bhfoilseofaí",
        "en": "It was said that the report would be published.",
        "why": "The future autonomous becomes the conditional autonomous."
+      },
+      {
+       "q": "Cé mhéad ___ a rinne siad? (experiment)",
+       "x": "turgnamh",
+       "en": "How many experiments did they do?",
+       "why": "Experiment: turgnamh."
+      },
+      {
+       "q": "Tá an ___ róthrom. (telescope)",
+       "x": "teileascóp",
+       "en": "The telescope is too heavy.",
+       "why": "Telescope: teileascóp."
       }
      ]
     },
@@ -662,7 +674,10 @@
        "x": "Gheall sé go dtiocfadh sé an lá dár gcionn.",
        "alts": [
         "Gheall sé go dtiocfadh sé an lá ina dhiaidh sin.",
-        "Gheall sé teacht an lá dár gcionn."
+        "Gheall sé teacht an lá dár gcionn.",
+        "Gheall sé go dtiocfadh sé lá arna mhárach.",
+        "Gheall sé teacht lá arna mhárach.",
+        "Gheall sé teacht an lá ina dhiaidh sin."
        ],
        "why": "Promised that: the conditional."
       }
@@ -1143,7 +1158,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap. Change the word in brackets if you need to.",
+     "help": "One word in each gap. Change the word in brackets if you need to. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Triúr ___ tar éis timpiste bhóthair (gortaigh)",
@@ -1204,6 +1219,18 @@
        "x": "faoi",
        "en": "That airline is under pressure.",
        "why": "Faoi bhrú means under pressure."
+      },
+      {
+       "q": "Is ___ an-tábhachtach í seo. (discovery)",
+       "x": "fionnachtain",
+       "en": "This is a very important discovery.",
+       "why": "Discovery: fionnachtain."
+      },
+      {
+       "q": "Tá an obair ___ gan mhicreascóp. (impossible)",
+       "x": "dodhéanta",
+       "en": "The work is impossible without a microscope.",
+       "why": "Impossible: dodhéanta."
       }
      ]
     },
@@ -1319,7 +1346,9 @@
         "Níl nuacht ar bith ann go dtí seo.",
         "Níl aon scéal ann go dtí seo.",
         "Go dtí seo, níl aon nuacht ann.",
-        "Níl aon nuacht ann go fóill."
+        "Níl aon nuacht ann go fóill.",
+        "Níl scéal ar bith ann go dtí seo.",
+        "Níl nuacht ar bith ann go fóill."
        ],
        "why": "Go dtí seo means so far."
       },
@@ -1840,7 +1869,7 @@
     {
      "kind": "gap",
      "title": "Back again: reports, time words, figures, genitive",
-     "help": "One word in each gap. Change the word in brackets if you need to.",
+     "help": "One word in each gap. Change the word in brackets if you need to. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Dúirt sí go ___ sí an cheist a phlé an lá dár gcionn. (pléigh)",
@@ -1889,6 +1918,18 @@
        "x": "dticéad",
        "en": "The ticket scandal was brought to an end.",
        "why": "Genitive plural: na + urú, and ticéad is the weak plural form."
+      },
+      {
+       "q": "Tá an ___ sin mícheart. (assumption)",
+       "x": "toimhde",
+       "en": "That assumption is wrong.",
+       "why": "Assumption: toimhde."
+      },
+      {
+       "q": "Léiríonn na torthaí go bhfuil an ___ sábháilte. (vaccine)",
+       "x": "vacsaín",
+       "en": "The results show that the vaccine is safe.",
+       "why": "Vaccine: vacsaín."
       }
      ]
     },
@@ -3117,7 +3158,12 @@
      "alts": [
       "Gheall sí go gcuirfí ráiteas eile amach an lá dár gcionn.",
       "Gheall sí go mbeadh ráiteas eile ann an lá dár gcionn.",
-      "Gheall sí go n-eiseofaí ráiteas eile an lá ina dhiaidh sin."
+      "Gheall sí go n-eiseofaí ráiteas eile an lá ina dhiaidh sin.",
+      "Gheall sí go n-eiseofaí ráiteas eile lá arna mhárach.",
+      "Gheall sí go gcuirfí ráiteas eile amach lá arna mhárach.",
+      "Gheall sí go gcuirfí ráiteas eile amach an lá ina dhiaidh sin.",
+      "Gheall sí go mbeadh ráiteas eile ann lá arna mhárach.",
+      "Gheall sí go mbeadh ráiteas eile ann an lá ina dhiaidh sin."
      ]
     }
    ]

@@ -1,0 +1,166 @@
+{
+ "hear": {
+  "from": "p-mercado",
+  "title": "A Saturday errand",
+  "kind": "talk",
+  "speakersNote": "One person describes a day in a city in Colombia.",
+  "questions": [
+   {
+    "q": "What day is it?",
+    "options": [
+     "Sunday",
+     "Saturday",
+     "Friday"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Diego go to the market?",
+    "options": [
+     "To see his mother",
+     "To sell fish",
+     "To buy food for dinner"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he buy?",
+    "options": [
+     "Bananas, bread and chicken",
+     "Apples, oranges and some fish",
+     "Apples, rice and cheese"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who will probably eat the fish?",
+    "options": [
+     "His mother",
+     "His neighbours",
+     "Only Diego"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Diego pay?",
+    "options": [
+     "In cash",
+     "He does not pay",
+     "By card"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does he pay that way?",
+    "options": [
+     "He has no cash with him",
+     "The market only takes cards",
+     "It is cheaper"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he feel when he gets home?",
+    "options": [
+     "Angry and bored",
+     "Tired but happy",
+     "Hungry and sad"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-03-k1",
+  "title": "Things and numbers",
+  "brief": "Talk about what you do on Sundays, then buy a few things at a market. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué haces los domingos?",
+    "en": "What do you do on Sundays?",
+    "hints": [
+     "Los domingos ...",
+     "Hago ..."
+    ],
+    "model": [
+     {
+      "x": "Los domingos hago arepas para toda la familia.",
+      "en": "On Sundays I make arepas for the whole family."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Hago la cena.",
+      "en": "I make dinner."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say you do not understand, and ask someone to go more slowly.",
+    "hints": [
+     "Perdón, ...",
+     "Más ..."
+    ],
+    "model": [
+     {
+      "x": "Perdón, no entiendo.",
+      "en": "Sorry, I don't understand."
+     },
+     {
+      "x": "Más despacio, por favor.",
+      "en": "Slower, please."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Perdón, no entiendo. ¿Puede hablar más despacio?",
+      "en": "Sorry, I don't understand. Can you speak more slowly?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask how to say something in Spanish.",
+    "hints": [
+     "¿Cómo ...?",
+     "¿Cómo se dice ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Cómo se dice esto en español?",
+      "en": "How do you say this in Spanish?"
+     }
+    ]
+   },
+   {
+    "x": "¡Qué bien! ¿Y hoy qué necesita?",
+    "en": "Great! And what do you need today?",
+    "hints": [
+     "Quiero ...",
+     "¿A cómo está ...?"
+    ],
+    "model": [
+     {
+      "x": "Quiero dos libras de fresas, por favor.",
+      "en": "I want two pounds of strawberries, please."
+     }
+    ]
+   },
+   {
+    "x": "Tres libras son quince mil. ¿Algo más?",
+    "en": "Three pounds is fifteen thousand. Anything else?",
+    "hints": [
+     "No, ...",
+     "Sí, ..."
+    ],
+    "model": [
+     {
+      "x": "No, nada más, gracias.",
+      "en": "No, nothing else, thank you."
+     }
+    ]
+   }
+  ]
+ }
+}

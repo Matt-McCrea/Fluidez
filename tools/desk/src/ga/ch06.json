@@ -242,7 +242,7 @@
     {
      "kind": "choose",
      "title": "Which number?",
-     "help": "Pick the correct Irish.",
+     "help": "Pick the correct Irish or the meaning.",
      "items": [
       {
        "q": "1",
@@ -295,34 +295,37 @@
        "why": "seasca is sixty; seachtó is seventy."
       },
       {
-       "q": "13",
+       "x": "fiche a cúig",
+       "q": "Which number is it?",
        "options": [
-        "a trí déag",
-        "tríocha",
-        "trí dhéag"
+        "15",
+        "25",
+        "50"
        ],
-       "answer": 0,
-       "why": "déag makes the teens; tríocha is thirty."
+       "answer": 1,
+       "why": "fiche = 20."
       },
       {
-       "q": "54",
+       "x": "náid, a hocht, a seacht",
+       "q": "Which numbers are they?",
        "options": [
-        "caoga a ceathair",
-        "a ceathair caoga",
-        "daichead a ceathair"
+        "0 8 7",
+        "8 0 7",
+        "0 7 8"
        ],
        "answer": 0,
-       "why": "The ten comes first, then a and the small number."
+       "why": "náid = 0, ocht = 8, seacht = 7."
       },
       {
-       "q": "0, then 9",
+       "x": "Cén uimhir theileafóin atá agat?",
+       "q": "What do you answer with?",
        "options": [
-        "náid, a deich",
-        "a náid, naoi",
-        "náid, a naoi"
+        "your age",
+        "your name",
+        "your number"
        ],
        "answer": 2,
-       "why": "náid has no a; naoi has one."
+       "why": "uimhir theileafóin = phone number."
       }
      ]
     },
@@ -471,6 +474,30 @@
       {
        "x": "nócha",
        "en": "90"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Ask somebody for their phone number, and write one in words. You can make it up.",
+       "checks": [
+        {
+         "label": "Ask for a number",
+         "type": "contains",
+         "any": [
+          "uimhir"
+         ]
+        },
+        {
+         "label": "Six numbers or more",
+         "type": "regex",
+         "pattern": "((náid|haon|dó|trí|ceathair|cúig|sé|seacht|hocht|naoi)[,. a]*){6}"
+        }
+       ],
+       "model": "Cén uimhir theileafóin atá agat? Náid, a hocht, a sé, a ceathair, a dó, a naoi."
       }
      ]
     }
@@ -695,7 +722,7 @@
     {
      "kind": "choose",
      "title": "Time and day",
-     "help": "Pick the correct Irish.",
+     "help": "Pick the correct Irish or the meaning.",
      "items": [
       {
        "q": "It is three o'clock.",
@@ -718,14 +745,15 @@
        "why": "Past is tar éis, and the half comes first."
       },
       {
-       "q": "It is 5.45.",
+       "x": "Tá an bus ag teacht ag ceathrú chun a sé.",
+       "q": "When is the bus coming?",
        "options": [
-        "Tá sé ceathrú chun a sé.",
-        "Tá sé ceathrú chun a cúig.",
-        "Tá sé ceathrú tar éis a sé."
+        "at 5.45",
+        "at 6.15",
+        "at 6.45"
        ],
        "answer": 0,
-       "why": "A quarter to six: chun and the coming hour."
+       "why": "ceathrú chun a sé = a quarter to six."
       },
       {
        "q": "on Friday",
@@ -738,14 +766,15 @@
        "why": "Dé puts h before a vowel."
       },
       {
-       "q": "I am free on Monday.",
+       "x": "Tá mé saor ag a trí a chlog.",
+       "q": "When am I free?",
        "options": [
-        "Tá mé saor an Luan.",
-        "Tá mé saor ar Luan.",
-        "Tá mé saor Dé Luain."
+        "at two",
+        "at three",
+        "at four"
        ],
-       "answer": 2,
-       "why": "On a day is Dé."
+       "answer": 1,
+       "why": "a trí = three."
       },
       {
        "q": "at one o'clock",
@@ -768,14 +797,15 @@
        "why": "Déardaoin is one word; Dé Céadaoin is Wednesday."
       },
       {
-       "q": "What day is it today?",
+       "x": "Tá an ceol ar siúl amárach.",
+       "q": "When is the music on?",
        "options": [
-        "Cén lá atá ann inniu?",
-        "Cén t-am atá ann inniu?",
-        "Cén lá atá ann amárach?"
+        "today",
+        "tonight",
+        "tomorrow"
        ],
-       "answer": 0,
-       "why": "lá is day, inniu is today."
+       "answer": 2,
+       "why": "amárach = tomorrow."
       }
      ]
     },
@@ -940,6 +970,35 @@
       {
        "en": "What day is it today?",
        "x": "Cén lá atá ann inniu?"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say what time it is now, what day it is, and when you are free.",
+       "checks": [
+        {
+         "label": "The time",
+         "type": "regex",
+         "pattern": "a chlog|tar éis|chun a"
+        },
+        {
+         "label": "The day",
+         "type": "regex",
+         "pattern": "luan|luain|m[h]?áirt|céadaoin|chéadaoin|déardaoin|aoine|satharn|sathairn|domhnach|domhnaigh"
+        },
+        {
+         "label": "When you are free",
+         "type": "contains",
+         "any": [
+          "saor"
+         ]
+        }
+       ],
+       "model": "Tá sé leathuair tar éis a sé. Inniu an Aoine. Tá mé saor Dé Sathairn ag a trí a chlog."
       }
      ]
     }
@@ -1139,7 +1198,7 @@
     {
      "kind": "choose",
      "title": "Count them",
-     "help": "Pick the correct Irish.",
+     "help": "Pick the correct Irish or the meaning.",
      "items": [
       {
        "q": "two cups",
@@ -1172,14 +1231,15 @@
        "why": "The noun stays singular; l shows no change."
       },
       {
-       "q": "four cats",
+       "x": "Cén aois thú? Tá mé tríocha bliain d'aois.",
+       "q": "How old is the person?",
        "options": [
-        "ceithre chat",
-        "ceathair chat",
-        "ceithre gcat"
+        "13",
+        "20",
+        "30"
        ],
-       "answer": 0,
-       "why": "Before a noun four is ceithre, with séimhiú."
+       "answer": 2,
+       "why": "tríocha = 30."
       },
       {
        "q": "eight offices",
@@ -1192,14 +1252,15 @@
        "why": "Seven to ten put n- before a vowel."
       },
       {
-       "q": "five rooms",
+       "x": "Tá an cat trí bliana d'aois.",
+       "q": "How old is the cat?",
        "options": [
-        "cúig seomra",
-        "cúig tseomra",
-        "cúig sheomra"
+        "two",
+        "three",
+        "four"
        ],
-       "answer": 2,
-       "why": "Two to six put séimhiú on s."
+       "answer": 1,
+       "why": "trí = three."
       },
       {
        "q": "nine years old",
@@ -1212,14 +1273,15 @@
        "why": "After seven to ten, years is mbliana."
       },
       {
-       "q": "How many boxes?",
+       "x": "Tá seacht leabhar ar an mbord.",
+       "q": "How many books are there?",
        "options": [
-        "Cé mhéad bosca?",
-        "Cé mhéad boscaí?",
-        "Cén bosca mhéad?"
+        "seven",
+        "six",
+        "eight"
        ],
        "answer": 0,
-       "why": "Cé mhéad takes the singular."
+       "why": "seacht = seven."
       }
      ]
     },
@@ -1378,6 +1440,28 @@
        "x": "Tá a mhac ocht mbliana d'aois."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say how old you are, and how many you have of two things.",
+       "checks": [
+        {
+         "label": "Your age",
+         "type": "regex",
+         "pattern": "d['’]aois|bliain|bliana"
+        },
+        {
+         "label": "Two counts",
+         "type": "regex",
+         "pattern": "(dhá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich) \\S+[\\s\\S]*(dhá|trí|ceithre|cúig|sé|seacht|ocht|naoi|deich) \\S+"
+        }
+       ],
+       "model": "Tá mé tríocha bliain d'aois. Tá dhá chat agam. Tá cúig leabhar agam."
+      }
+     ]
     }
    ]
   }
@@ -1387,6 +1471,7 @@
    "id": "a1-06-s1",
    "title": "Dé hAoine, a hocht a chlog",
    "band": "A1",
+   "recap": "Nóra says that she has a brother, and nothing more. The new card says: I have a sister. Nina wonders if Nóra is the girl in the photograph.",
    "paras": [
     [
      {
@@ -1719,11 +1804,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-06-t2",
-   "title": "Ar an raidió",
+   "id": "a1-06-h1",
+   "title": "Morning on the radio",
    "band": "A1",
+   "kind": "news",
+   "speakersNote": "A presenter on a small local radio station",
    "paras": [
     [
      {
@@ -1790,40 +1879,67 @@
    ],
    "questions": [
     {
-     "q": "When is the programme going out?",
+     "q": "What day is it today?",
      "options": [
-      "Early on a Thursday",
-      "Late on a Thursday",
-      "Early on a Friday"
+      "Wednesday",
+      "Thursday",
+      "Friday"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "Why might it be hard to get into the music?",
+     "q": "What time is it?",
      "options": [
-      "There is little room",
-      "There is no bus then",
-      "There is a high price"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who is the Friday event for?",
-     "options": [
-      "Older people",
-      "New teachers",
-      "Small children"
+      "Four o'clock",
+      "Seven o'clock",
+      "Eight o'clock"
      ],
      "answer": 2
     },
     {
-     "q": "What is on when Sunday comes?",
+     "q": "When is the music at the café?",
      "options": [
-      "More of the music",
-      "Nothing at all",
-      "A walk by the sea"
+      "Half past seven",
+      "Half past four",
+      "Eleven o'clock"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many tables does the café have?",
+     "options": [
+      "Eight",
+      "Ten",
+      "Eleven"
      ],
      "answer": 1
+    },
+    {
+     "q": "At what time is the reading at the library on Friday?",
+     "options": [
+      "At eleven",
+      "At seven",
+      "At four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is welcome at the library on Friday?",
+     "options": [
+      "A child of five",
+      "A child of eleven",
+      "A child of four"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will the speaker do on Sunday?",
+     "options": [
+      "Go to the beach",
+      "Have music at the café",
+      "Stay at home"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2107,6 +2223,124 @@
        "any": [
         "slán"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-06-k1",
+   "title": "Time, days and numbers",
+   "brief": "Answer questions about days, times, numbers and your age. One short answer each time.",
+   "prompts": [
+    {
+     "x": "An bhfuil tú saor Dé Sathairn?",
+     "en": "Are you free on Saturday?",
+     "hints": [
+      "Tá mé saor",
+      "Níl mé saor",
+      "Tá mé gnóthach"
+     ],
+     "model": [
+      {
+       "x": "Tá mé saor ag a trí a chlog.",
+       "en": "I am free at three o'clock."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl mé saor. Tá mé gnóthach Dé Sathairn.",
+       "en": "I am not free. I am busy on Saturday."
+      }
+     ]
+    },
+    {
+     "x": "Cén uimhir theileafóin atá agat?",
+     "en": "What is your phone number?",
+     "hints": [
+      "Náid, a ...",
+      "a hocht"
+     ],
+     "model": [
+      {
+       "x": "Náid, a hocht, a seacht, a dó, a naoi.",
+       "en": "0 8 7 2 9."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Náid, a hocht, a cúig, a dó, a ceathair.",
+       "en": "0 8 5 2 4."
+      }
+     ]
+    },
+    {
+     "x": "Cén t-am é?",
+     "en": "What time is it?",
+     "hints": [
+      "Tá sé ... a chlog",
+      "Tá sé leathuair tar éis"
+     ],
+     "model": [
+      {
+       "x": "Tá sé a ceathair a chlog.",
+       "en": "It is four o'clock."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Tá sé leathuair tar éis a seacht.",
+       "en": "It is half past seven."
+      }
+     ]
+    },
+    {
+     "x": "Cén aois thú?",
+     "en": "How old are you?",
+     "hints": [
+      "Tá mé",
+      "bliain d'aois"
+     ],
+     "model": [
+      {
+       "x": "Tá mé tríocha bliain d'aois.",
+       "en": "I am thirty years old."
+      }
+     ]
+    },
+    {
+     "x": "Cé mhéad leabhar atá agat?",
+     "en": "How many books do you have?",
+     "hints": [
+      "Tá ... leabhar agam",
+      "Níl leabhar agam"
+     ],
+     "model": [
+      {
+       "x": "Tá cúig leabhar agam.",
+       "en": "I have five books."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níl leabhar agam.",
+       "en": "I do not have a book."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend if he is free on Friday.",
+     "hints": [
+      "An bhfuil tú",
+      "saor"
+     ],
+     "model": [
+      {
+       "x": "An bhfuil tú saor Dé hAoine?",
+       "en": "Are you free on Friday?"
       }
      ]
     }

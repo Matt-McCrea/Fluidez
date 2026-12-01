@@ -1,0 +1,202 @@
+{
+ "hear": {
+  "from": "p-reunion-vecinos-verbos25",
+  "title": "The monthly meeting",
+  "kind": "discussion",
+  "speakersNote": "Neighbours in a block of flats in a big city meet with the person who runs the building.",
+  "questions": [
+   {
+    "q": "What time is the meeting?",
+    "options": [
+     "Seven in the evening",
+     "Nine in the morning",
+     "Noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the first thing they talk about?",
+    "options": [
+     "The noise",
+     "The lift",
+     "The rent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long has the lift problem lasted?",
+    "options": [
+     "Two weeks",
+     "A year",
+     "Three months"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What will the manager do tomorrow?",
+    "options": [
+     "Call the company",
+     "Visit the fourth floor",
+     "Hold a vote"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is the noise at night?",
+    "options": [
+     "On the first floor",
+     "On the fourth floor",
+     "On the roof"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whose children are probably making the noise?",
+    "options": [
+     "The manager's",
+     "Paula's",
+     "Rojas's"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the meeting end?",
+    "options": [
+     "They agree on what to do",
+     "They stop speaking to each other",
+     "They plan another vote"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-12-k1",
+  "title": "Where is it",
+  "brief": "Say where things are and give short directions. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Dónde está la estación?",
+    "en": "Where's the station?",
+    "hints": [
+     "Sigues ...",
+     "Es la ... calle"
+    ],
+    "model": [
+     {
+      "x": "Sigues derecho dos cuadras.",
+      "en": "You go straight on for two blocks. (to a friend)"
+     },
+     {
+      "x": "Es la segunda calle a la derecha.",
+      "en": "It's the second street on the right."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sigue todo recto hasta el semáforo.",
+      "en": "Keep going straight until the traffic light."
+     },
+     {
+      "x": "Es la tercera calle a la derecha, justo después de la plaza.",
+      "en": "It's the third street on the right, just after the square."
+     }
+    ]
+   },
+   {
+    "x": "¿Hay un parque por aquí?",
+    "en": "Is there a park around here?",
+    "hints": [
+     "Sí, ...",
+     "El parque está ..."
+    ],
+    "model": [
+     {
+      "x": "El parque está al final de esta calle.",
+      "en": "The park is at the end of this street."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, hay uno cerca de la estación.",
+      "en": "Yes, there is one near the station."
+     }
+    ]
+   },
+   {
+    "x": "¿Hay una farmacia por aquí?",
+    "en": "Is there a chemist near here?",
+    "hints": [
+     "Siga ...",
+     "Está ..."
+    ],
+    "model": [
+     {
+      "x": "Siga derecho hasta el semáforo.",
+      "en": "Go straight on as far as the traffic lights."
+     },
+     {
+      "x": "Está enfrente del parque.",
+      "en": "It's opposite the park."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde está el baño?",
+    "en": "Where's the bathroom?",
+    "hints": [
+     "Está ...",
+     "A la ..."
+    ],
+    "model": [
+     {
+      "x": "Está allí, a la izquierda.",
+      "en": "It's over there, on the left."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend to speak more slowly.",
+    "hints": [
+     "Habla ...",
+     "..., por favor"
+    ],
+    "model": [
+     {
+      "x": "Habla más despacio, por favor.",
+      "en": "Speak more slowly, please."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely ask a stranger (usted) to wait here.",
+    "hints": [
+     "Espere ...",
+     "..., por favor"
+    ],
+    "model": [
+     {
+      "x": "Espere aquí, por favor.",
+      "en": "Wait here, please."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend to open the window.",
+    "hints": [
+     "Abre ...",
+     "..., por favor"
+    ],
+    "model": [
+     {
+      "x": "Abre la ventana, por favor.",
+      "en": "Open the window, please."
+     }
+    ]
+   }
+  ]
+ }
+}

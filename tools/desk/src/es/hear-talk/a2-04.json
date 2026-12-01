@@ -1,0 +1,164 @@
+{
+ "hear": {
+  "from": "p-regalo-hermana",
+  "title": "Shopping for a present",
+  "kind": "talk",
+  "speakersNote": "A woman tells what she did one morning.",
+  "questions": [
+   {
+    "q": "Why did the speaker go to the shop?",
+    "options": [
+     "To change something she had bought",
+     "To buy a present for a birthday",
+     "To look for a new book for herself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long did she spend looking for something special?",
+    "options": [
+     "About an hour",
+     "Half the morning",
+     "A few minutes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did she choose the photo book?",
+    "options": [
+     "It was the only one in the shop",
+     "Her sister had asked for it",
+     "Its price and its quality"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the speaker feel when she left the shop?",
+    "options": [
+     "Tired after the long search",
+     "Happy with what she had bought",
+     "Worried about the price"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did she get home?",
+    "options": [
+     "She walked through the centre",
+     "She took a bus from the shop",
+     "Her sister drove her home by car"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did she wrap the present in blue paper?",
+    "options": [
+     "It was the cheapest paper in the shop",
+     "Blue is her own favourite colour",
+     "Blue is her sister's favourite colour"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-04-k1",
+  "title": "Compare and choose",
+  "brief": "Compare people and things and say which one you prefer. Two or three sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Te gusta más el verano o el invierno?",
+    "en": "Do you like summer or winter more?",
+    "hints": [
+     "Me gusta más",
+     "más ... que",
+     "menos ... que"
+    ],
+    "model": [
+     {
+      "x": "Me gusta más el verano. Los días son más largos que en el invierno, y hace más calor.",
+      "en": "I like summer more. The days are longer than in winter, and it is hotter."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Me gusta más el invierno. Hace menos calor y puedo dormir mejor.",
+      "en": "I like winter more. It is less hot and I can sleep better."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes hermanos?",
+    "en": "Do you have brothers or sisters?",
+    "hints": [
+     "Sí, tengo",
+     "Es mayor que",
+     "Se parece a"
+    ],
+    "model": [
+     {
+      "x": "Sí, tengo un hermano. Es mayor que yo, pero yo soy más alto.",
+      "en": "Yes, I have a brother. He is older than me, but I am taller."
+     }
+    ]
+   },
+   {
+    "x": "Oiga, encontré este cuaderno en la cocina. ¿Es suyo?",
+    "en": "Hey, I found this notebook in the kitchen. Is it yours?",
+    "hints": [
+     "No, no es mío",
+     "El mío es",
+     "Es de"
+    ],
+    "model": [
+     {
+      "x": "No, no es mío. El mío es azul y más pequeño.",
+      "en": "No, it isn't mine. Mine is blue and smaller."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that this chair is plastic and that one is metal.",
+    "hints": [
+     "Esta silla es de",
+     "aquella es de"
+    ],
+    "model": [
+     {
+      "x": "Esta silla es de plástico y aquella es de metal.",
+      "en": "This chair is plastic and that one is metal."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that your house is small, but theirs is huge.",
+    "hints": [
+     "Nuestra casa",
+     "la suya es"
+    ],
+    "model": [
+     {
+      "x": "Nuestra casa es pequeña, pero la suya es enorme.",
+      "en": "Our house is small, but theirs is huge."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that it is more expensive than the other one, but smaller.",
+    "hints": [
+     "Es más caro que",
+     "pero más"
+    ],
+    "model": [
+     {
+      "x": "Es más caro que el otro, pero más pequeño.",
+      "en": "It is more expensive than the other, but smaller."
+     }
+    ]
+   }
+  ]
+ }
+}

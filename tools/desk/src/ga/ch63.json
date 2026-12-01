@@ -595,7 +595,7 @@
     {
      "kind": "gap",
      "title": "Join the two parts",
-     "help": "Put the prefix and the word together.",
+     "help": "Put the prefix and the word together. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí an turgnamh ___. (an + suimiúil)",
@@ -656,6 +656,18 @@
        "x": "fíormhaith",
        "en": "The last one was really good.",
        "why": "One word, with séimhiú on m."
+      },
+      {
+       "q": "Ar bhain tú úsáid as ___? (password)",
+       "x": "pasfhocal",
+       "en": "Did you use a password?",
+       "why": "Password: pasfhocal."
+      },
+      {
+       "q": "Lig sé air go raibh an ___ briste. (printer)",
+       "x": "printéir",
+       "en": "He pretended that the printer was broken.",
+       "why": "Printer: printéir."
       }
      ]
     },
@@ -1342,7 +1354,7 @@
     {
      "kind": "gap",
      "title": "The right form",
-     "help": "Use the word in brackets.",
+     "help": "Use the word in brackets. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá an ___ ag athrú an tsaoil. (eolaíocht)",
@@ -1403,6 +1415,24 @@
        "x": "leabhrán",
        "en": "The doctor gave me a booklet about tobacco.",
        "why": "Án makes it small: leabhrán."
+      },
+      {
+       "q": "Tá an luchtaire briste agus tá an ___ caite. (battery)",
+       "x": "cadhnra",
+       "en": "The charger is broken and the battery is dead.",
+       "why": "Battery: cadhnra.",
+       "alts": [
+        "ceallra"
+       ]
+      },
+      {
+       "q": "Thug mé faoi deara go raibh an ___ imithe. (mouse)",
+       "x": "luchóg",
+       "en": "I noticed that the mouse was gone.",
+       "why": "(computer) mouse: luchóg.",
+       "alts": [
+        "luch"
+       ]
       }
      ]
     },
@@ -1930,7 +1960,7 @@
     {
      "kind": "gap",
      "title": "The small word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "D'éirigh sé ___ an tobac anuraidh.",
@@ -1994,6 +2024,18 @@
        ],
        "en": "Twenty percent of the patients got better.",
        "why": "Faoin gcéad means percent."
+      },
+      {
+       "q": "Cuireadh in iúl dúinn go raibh an ___ briste. (network)",
+       "x": "líonra",
+       "en": "We were informed that the network was broken.",
+       "why": "Network: líonra."
+      },
+      {
+       "q": "Níl mé i dtaithí ar na ___ nua fós. (settings)",
+       "x": "socruithe",
+       "en": "I'm not used to the new settings yet.",
+       "why": "Settings: socruithe."
       }
      ]
     },

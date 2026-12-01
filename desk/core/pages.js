@@ -53,7 +53,7 @@
       markReading();
       var bar = D.el('div', 'stepbar'), left = D.el('div', 'kicker'), a = D.el('a', null, 'Reading'); a.href = '#/reading'; left.appendChild(a);
       left.appendChild(document.createTextNode(' · ' + levelOf(c.band) + ' · ' + c.title)); bar.appendChild(left); host.appendChild(bar);
-      host.appendChild(D.el('h1', null, title || it.title || 'Text')); return;
+      host.appendChild(D.tagTitle(D.el('h1', null, title || it.title || 'Text'), part)); return;
     }
     if (D.stepHeader) { D.stepHeader(host, c, part, title ? Object.assign({}, it, { title: title }) : it); return; }
     host.appendChild(D.el('span', 'tag', unitOf(c)));
@@ -68,7 +68,7 @@
       var st = opts.check ? opts.check() : null;
       if (st && st.left > 0) {
         var bx = D.el('div', 'panel'); bx.appendChild(D.el('b', null, st.left + ' ' + (st.left === 1 ? (st.one || 'answer is') : (st.what || 'answers are')) + ' not finished.')); bx.appendChild(D.el('p', 'muted', 'You can go on and come back. This text will show a half tick until then.'));
-        var r = D.el('div', 'row'); r.appendChild(D.btn('Go on anyway', 'btn primary', function () { D.half(c.id, part, id); leave(); })); r.appendChild(D.btn('Stay here', 'btn', function () { D.clear(ask); })); bx.appendChild(r); ask.appendChild(bx); return;
+        var r = D.el('div', 'row'); r.appendChild(D.btn('Go on anyway', 'btn primary', function () { D.half(c.id, part, id); leave(); })); r.appendChild(D.btn('Stay here', 'btn', function () { D.clear(ask); D.firstOpen(); })); bx.appendChild(r); ask.appendChild(bx); return;
       }
       D.done(c.id, part, id); leave();
     });
@@ -122,6 +122,7 @@
   function insWords(html) { var o = [], re = /<ins>([^<]*)<\/ins>/g, m; while ((m = re.exec(html))) o.push(D.html('i', null, m[1]).textContent); return o; }
 
   /* ================= reading, story and texts ================= */
+  var WORDHELP = 'Click any word for its meaning. With the keyboard, press Tab to come to the text, use the arrow keys to move from word to word, and press Enter.';
   var PACE = { A1: 60, A2: 80, B1: 110, B2: 140, C1: 160 };
 
   function view(part) {
@@ -139,7 +140,7 @@
         para.forEach(function (s) {
           if (!p || (s.s || '') !== (last || '')) {
             p = D.el('p'); blk.appendChild(p);
-            if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(D.el('span', 'spk', speakerName(s.s))); p.appendChild(document.createTextNode(' ')); }
+            if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(spk(s.s)); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
           }
           var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x)); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
@@ -161,6 +162,7 @@
       var bListen = D.btn('Listen', 'btn', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); });
       function mark(s) {
         spans.forEach(function (n) { n.classList.remove('on'); });
+        if (where) { where.hidden = !s; if (s) where.textContent = 'Sentence ' + (sents.indexOf(s) + 1) + ' of ' + sents.length; }
         if (s) { var n = spans[sents.indexOf(s)]; if (n) { n.classList.add('on'); if (n.scrollIntoView) n.scrollIntoView({ block: 'nearest' }); } }
       }
       function playing(r) { which = r; bListen.textContent = r === 1 ? 'Stop' : 'Listen'; bSlow.textContent = r === 0.8 ? 'Stop' : 'Slow'; }
@@ -174,6 +176,20 @@
       if (hasAudio) { tools.appendChild(bListen); tools.appendChild(bSlow); }
       if (hasEn) { allEn = D.btn('Show English', 'btn', function () { var on = !paras2.every(function (e) { return !e.d.hidden; }); paras2.forEach(function (e) { setEn(e, on); }); }); tools.appendChild(allEn); }
 
+      /* listen first: the text stays hidden until it is asked for. Only where every sentence of a story is voiced. */
+      var voiced = part === 'story' && sents.length > 0 && sents.every(function (s) { return D.hasAudio(s.x); }), bFirst = null, hush = D.el('div', 'note'), where = D.el('p', 'muted'), clickHelp = D.el('p', 'muted small', WORDHELP);
+      function setFirst(on, keep) {
+        stopPlay(); if (pacing) endPace(true);
+        bFirst.setAttribute('aria-checked', on ? 'true' : 'false'); reading.hidden = on; hush.hidden = !on; clickHelp.hidden = on; bPace.hidden = paceHelp.hidden = on; if (on) paceBox.hidden = true; if (allEn) allEn.hidden = on; side.hidden = on; split.classList.toggle('one', on);
+        if (keep) D.update('set', {}, function (o) { o.listenFirst = on; });
+      }
+      hush.hidden = true;
+      if (voiced) {
+        bFirst = D.btn('Listen first, text hidden', 'btn switch', function () { setFirst(bFirst.getAttribute('aria-checked') !== 'true', true); }); bFirst.setAttribute('role', 'switch'); bFirst.setAttribute('aria-checked', 'false');
+        tools.insertBefore(bFirst, tools.firstChild); where.hidden = true;
+        hush.appendChild(D.el('p', null, 'The text is hidden. Press Listen, then answer the questions below from what you heard.')); hush.appendChild(where);
+        hush.appendChild(D.btn('Show the text', 'btn', function () { setFirst(false, false); bFirst.focus({ preventScroll: true }); }));
+      }
       /* paced re-read, default speed by level */
       var units = null, timer = 0, pacing = false, paceBox = D.el('div', 'note'), note = D.el('p', 'muted small');
       var bPace = D.btn('Read at a pace', 'btn', function () { if (pacing) endPace(true); else paceBox.hidden = !paceBox.hidden; });
@@ -208,17 +224,17 @@
       if (qs.length) qbox.appendChild(D.el('h2', null, 'Questions'));
       qs.forEach(function (q, i) {
         var bx = D.el('div', 'stack'); bx.style.marginBottom = '18px';
-        var p = D.el('p', null, (i + 1) + '. ' + q.q); p.style.marginBottom = '2px'; bx.appendChild(p);
+        var p = D.el('p', null, (i + 1) + '. '), qt = D.el('span', null, q.q); if (D.guess(q.q, true) === 'x') qt.lang = D.lang.bcp; p.appendChild(qt); p.style.marginBottom = '2px'; bx.appendChild(p);
         var fb = D.el('div', 'fb'); fb.setAttribute('aria-live', 'polite');
         var wrong = 0;
         if (q.options) {
-          var opts = D.el('div', 'opts'), bs = [], lock;
+          var opts = D.el('div', 'opts'), bs = [], lock; opts.setAttribute('role', 'group'); opts.setAttribute('aria-label', q.q);
           q.options.forEach(function (o, k) {
             var b = D.el('button', 'opt', o); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); bs.push(b);
             b.addEventListener('click', function () {
               if (saved[i]) return;
               bs.forEach(function (z) { z.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true');
-              if (k === q.answer) { b.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; keep(i, { ok: true }); lock(); }
+              if (k === q.answer) { b.classList.add('good'); fb.className = 'fb good'; fb.textContent = 'Right.'; D.errorClear(ref, q.q); keep(i, { ok: true }); lock(); }
               else { b.classList.add('bad'); b.disabled = true; fb.className = 'fb bad'; fb.textContent = 'Not that one. Try another.'; wrong++; D.error({ ref: ref, q: q.q, x: q.options[q.answer], given: o, rule: '' }); if (wrong === 1) opts.appendChild(D.btn('Show answer', 'btn small ghost', function () { bs[q.answer].classList.add('good'); fb.textContent = ''; keep(i, { ok: false, shown: true }); lock(); })); }
             });
           });
@@ -230,12 +246,12 @@
           var f = box({ label: 'Answer to question ' + (i + 1) }), r = D.el('div', 'row'), tries = 0, shown, acc = q.accept || [];
           var go = D.btn('Check', 'btn small', function () {
             if (saved[i] || !f.value.trim()) return;
-            var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) });
+            var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) }); if (!g.ok && D.holds(f.value, acc)) g = { ok: true, near: false, whole: true };
             D.clear(fb);
-            if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
+            if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; if (g.whole) { fb.appendChild(document.createTextNode(' The short answer: ')); fb.appendChild(D.target(acc[0])); } D.errorClear(ref, q.q); keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
             else {
               tries++; f.classList.add('bad'); fb.className = 'fb bad';
-              if (tries === 1) fb.textContent = 'Not quite. ' + hint(f.value, acc[0]) + ' Look at the text again.';
+              if (tries === 1) fb.textContent = ['Not quite.', D.hintFor(f.value, acc), 'Look at the text again.'].filter(Boolean).join(' ');
               else { var b = bestAlt(f.value, acc[0], acc.slice(1)); fb.appendChild(D.html('span', null, b.html)); }
               D.error({ ref: ref, q: q.q, x: acc[0], given: f.value, rule: '' });
               if (tries === 2 && !shown) { shown = D.btn('Show answers', 'btn small ghost', function () { fb.className = 'fb'; fb.textContent = ''; fb.appendChild(D.target(acc[0])); keep(i, { ok: false, shown: true }); f.readOnly = true; go.disabled = true; shown.remove(); }); r.appendChild(shown); }
@@ -261,19 +277,18 @@
         side.appendChild(D.el('h2', null, 'Notes'));
         (Array.isArray(nt) ? nt : [nt]).forEach(function (t) { side.appendChild(D.el('p', null, t)); });
       }
-      if (part === 'story') { var pp = people(); if (pp) side.appendChild(pp); }
-
       var left = D.el('div');
-      left.appendChild(D.el('p', 'muted small', 'Click any word for its meaning.'));
+      left.appendChild(clickHelp); left.appendChild(hush);
       left.appendChild(reading); left.appendChild(note); left.appendChild(qbox);
       if (typeof it.recap === 'string' && it.recap) {
         var rc = D.el('details', 'panel recap'); rc.open = !D.isDone(c.id, part, it.id); rc.appendChild(D.el('summary', null, 'The story so far')); rc.appendChild(D.el('p', null, it.recap));
         if ((it.cast || []).length) { rc.appendChild(D.el('h3', null, 'Who is who')); var cl = D.el('ul', 'castlist'); it.cast.forEach(function (x) { var li = D.el('li'); li.appendChild(D.el('b', null, x[0])); li.appendChild(document.createTextNode(': ' + x[1])); cl.appendChild(li); }); rc.appendChild(cl); }
         host.appendChild(rc);
       }
+      if (part === 'story' && !(it.cast || []).length) { var pp = people(); if (pp) host.appendChild(pp); }
       host.appendChild(tools); host.appendChild(paceBox);
-      var split = D.el('div', 'split'); split.appendChild(left); split.appendChild(side); host.appendChild(split);
-      host.appendChild(foot(c, part, it.id, { check: function () { return { left: qs.filter(function (q, i) { return !saved[i]; }).length, what: 'questions' }; } }));
+      var split = D.el('div', 'split'); split.appendChild(left); split.appendChild(side); host.appendChild(split); if (voiced && D.setting('listenFirst') && !D.isDone(c.id, part, it.id)) setFirst(true, false);
+      host.appendChild(foot(c, part, it.id, { check: function () { return { left: qs.filter(function (q, i) { return !saved[i]; }).length, one: 'question is', what: 'questions are', word: 'not answered' }; } }));
     };
   }
   D.screen('part:story', view('story'));
@@ -348,13 +363,13 @@
     }
     function row(x) {
       var r = D.el('li', 'partrow readrow'), k = x.c.id + '/' + x.part + '/' + x.e.id, p = D.get('prog', {}), mark = p.done && p.done[k] ? 'done' : p.half && p.half[k] ? 'half' : '';
-      r.style.display = 'flex'; r.style.padding = '8px 0'; r.style.gap = '10px'; r.style.alignItems = 'baseline'; r.style.flexWrap = 'wrap';
-      var tk = D.el('span', mark === 'done' ? 'tick' : mark === 'half' ? 'halftick' : 'tick', mark === 'done' ? '✓' : mark === 'half' ? '◐' : ''); tk.style.display = 'inline-block'; tk.style.width = '1.2em'; tk.setAttribute('aria-label', mark === 'done' ? 'Read' : mark === 'half' ? 'Started' : ''); r.appendChild(tk);
-      var a = D.el('a', mark === 'done' ? 'done' : '', x.e.title); a.href = '#/ch/' + x.c.id + '/' + x.part + '/' + encodeURIComponent(x.e.id); a.style.flex = '1 1 280px'; a.style.minWidth = '0'; a.style.whiteSpace = 'normal'; r.appendChild(a);
+      var tk = D.el('span', mark === 'done' ? 'tick' : mark === 'half' ? 'halftick' : 'notick', mark === 'done' ? '✓' : mark === 'half' ? '◐' : ''); tk.setAttribute('aria-label', mark === 'done' ? 'Read' : mark === 'half' ? 'Started' : ''); r.appendChild(tk);
+      var a = D.el('a', mark === 'done' ? 'done' : '', x.e.title); a.href = '#/ch/' + x.c.id + '/' + x.part + '/' + encodeURIComponent(x.e.id); D.tagTitle(a, x.part, x.e.title); var tw = D.el('span'); tw.appendChild(a); r.appendChild(tw); r.appendChild(D.el('span', 'muted small', D.titleEn(x.e.id, x.e.title))); if (nextPart && x.part === 'story' && x.c.id === nextPart.c.id && x.e.id === nextPart.e.id) { tw.appendChild(document.createTextNode(' ')); tw.appendChild(D.el('span', 'nexttag', 'next')); }
       var sub = x.part === 'story' ? levelOf(x.c.band) + ', ' + x.c.title : x.c.library ? levelOf(x.c.band) + ', ' + x.c.title : levelOf(x.c.band) + ', from ' + x.c.title;
-      r.appendChild(D.el('span', 'muted small', sub + (x.e.w ? ', ' + x.e.w + ' words' : '')));
+      r.appendChild(D.el('span', 'muted small rsub', sub + (x.e.w ? ', ' + x.e.w + ' words' : '')));
       return r;
     }
+    var nextPart = D.storyDue();
     function draw() {
       chips(); D.clear(body); remember();
       var st = entries.filter(function (x) { return x.part === 'story' && match(x); }), tx = entries.filter(function (x) { return x.part === 'texts' && match(x); });
@@ -533,9 +548,9 @@
     function once() { return !!it.once && hasAudio && qs.length > 0 && !st.checked && !st.open; }
     var box = D.el('div', 'set hearbox');
     if (hasAudio) {
-      var status = D.el('span', 'muted small'), bPlay = D.btn('Play', 'btn primary', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); }), bGo = D.btn('', 'btn', function () { play(1, at); }), r1 = D.el('div', 'row');
+      var status = D.el('span', 'muted small'), bPlay = D.btn('Play', 'btn primary', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); }), bGo = D.btn('', 'btn', function () { play(1, at); }), bTxt = D.btn('Show the text', 'btn', function () { st.text = !st.text; save(); text(); labels(); }), r1 = D.el('div', 'row');
       status.setAttribute('aria-live', 'off'); bGo.hidden = true;
-      r1.appendChild(bPlay); r1.appendChild(bSlow); r1.appendChild(bGo); r1.appendChild(status); box.appendChild(r1);
+      r1.appendChild(bPlay); r1.appendChild(bSlow); r1.appendChild(bGo); if (qs.length) r1.appendChild(bTxt); r1.appendChild(status); box.appendChild(r1);
       if (heard.length > 1) {
         box.appendChild(D.el('p', 'muted small hearhelp', 'Press a number to hear it from that line on.'));
         var strip = D.el('div', 'hearlines'); strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', 'Lines');
@@ -559,7 +574,7 @@
       bPlay.hidden = o && (!!st.heard || !rate && at >= 0); bPlay.textContent = rate === 1 ? (o ? 'Pause' : 'Stop') : o ? 'Play it' : it.once && st.heard ? 'Listen again' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
       onceNote.textContent = o && st.heard ? 'You have heard it. Answer what you can, then press Check. After that you can listen again.' : '';
       onceNote.hidden = !onceNote.textContent;
-      bGo.hidden = !!rate || at < (o ? 0 : 1) || o && !!st.heard; bGo.textContent = 'Go on from line ' + (at + 1);
+      bTxt.hidden = !!st.open; bTxt.textContent = st.text ? 'Hide the text' : 'Show the text'; bGo.hidden = !!rate || at < (o ? 0 : 1) || o && !!st.heard; bGo.textContent = 'Go on from line ' + (at + 1);
       status.textContent = rate ? 'Line ' + (at + 1) + ' of ' + sents.length + (sents[at] && sents[at].s ? ', ' + speakerName(sents[at].s) : '') : '';
       chips.forEach(function (b, i) { b.setAttribute('aria-pressed', rate && i === at ? 'true' : 'false'); });
       rows.forEach(function (r, i) { r.classList.toggle('on', !!rate && i === at); });
@@ -583,12 +598,12 @@
       var hasEn = sents.some(function (s) { return s.en; }), ens = [], allEn = null, left = D.el('div');
       function setEn(e, on) { e.d.hidden = !on; e.b.textContent = on ? 'Hide English' : 'Show English'; e.b.setAttribute('aria-expanded', on ? 'true' : 'false'); if (allEn) allEn.textContent = ens.every(function (z) { return !z.d.hidden; }) ? 'Hide English' : 'Show English'; }
       if (hasEn) { var t = D.el('div', 'tools'); allEn = D.btn('Show English', 'btn', function () { var on = !ens.every(function (e) { return !e.d.hidden; }); ens.forEach(function (e) { setEn(e, on); }); }); t.appendChild(allEn); left.appendChild(t); }
-      left.appendChild(D.el('p', 'muted small', 'Click any word for its meaning.'));
+      left.appendChild(D.el('p', 'muted small', WORDHELP));
       rows = [];
       (it.paras || []).forEach(function (para) {
         var blk = D.el('div', 'para reading'), last = null, en = [];
         para.forEach(function (s) {
-          var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(D.el('span', 'spk', speakerName(s.s))); last = s.s || null;
+          var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(spk(s.s)); last = s.s || null;
           p.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (player) stop(); }, true); p.appendChild(document.createTextNode(' ')); p.appendChild(b); }
           if (s.tr) p.appendChild(D.el('div', 'tr', s.tr));
           rows.push(p); blk.appendChild(p); if (s.en) en.push(s);
@@ -604,12 +619,15 @@
       sec.appendChild(left);
       return sec;
     }
+    /* the text for someone who cannot hear it, or wants to read along: the answers stay open */
+    var tbox = null;
+    function text() { D.clear(tbox); rows = []; if (st.open || st.text || !qs.length) tbox.appendChild(transcript()); }
     function draw() {
       D.clear(body); rows = []; inst = null;
       var reading = !hasAudio && st.open;
       if (reading) body.appendChild(transcript());
       if (!hasAudio && !reading) return;
-      var tbox = D.el('div');
+      tbox = D.el('div');
       if (qs.length) {
         inst = D.setInst(c, { kind: 'hear', title: 'Questions', items: qs.map(function (q) { return Object.assign({ again: hasAudio ? 'Listen again.' : 'Look at the text again.' }, q); }) }, ref, hasAudio ? {
           plainErr: true, shown: !!st.open, showLabel: 'Show what was said', onCheck: function () { if (it.once && !st.checked) { st.checked = D.now(); save(); labels(); } }, words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
@@ -618,7 +636,7 @@
         body.appendChild(inst.node);
       }
       body.appendChild(tbox);
-      if (hasAudio && (st.open || !qs.length)) tbox.appendChild(transcript());
+      if (hasAudio) text();
     }
     draw(); if (hasAudio) labels();
     host.appendChild(foot(c, 'hear', it.id, { check: function () { return { left: !qs.length ? 0 : inst ? inst.tally().left : qs.length, one: 'question is', what: 'questions are' }; } }));
@@ -636,7 +654,7 @@
     var canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), micWord = '';
     head(host, c, 'talk', it, it.title || 'Speaking');
     if (it.brief) host.appendChild(D.el('p', 'lead', it.brief));
-    host.appendChild(D.el('p', 'muted', 'Answer out loud, then hear a model answer. Yours can be different.'));
+    host.appendChild(D.el('p', 'muted', 'Say it out loud, then hear a model. Yours can be different.'));
     if (canRec) host.appendChild(D.el('p', 'muted small', 'You can record yourself and listen back. Recordings stay on this page: they are not saved or sent anywhere.'));
     else host.appendChild(D.el('p', 'muted small', 'This browser cannot record. Say your answers out loud and compare them with the model.'));
     var card = D.el('section', 'set talkcard'), mine = {}, urls = [], run = null, me = null, turn = 0, stopModel = function () { };
@@ -665,9 +683,9 @@
         var heard = D.hasAudio(p.x), tools = D.el('div', 'row'), tx = D.el('div', 'reading talkq'), en = D.el('p', 'muted', p.en || '');
         tx.appendChild(D.target(p.x)); if (p.tr) tx.appendChild(D.el('div', 'tr', p.tr)); en.hidden = true;
         if (heard) {
-          first = D.btn('Hear the question', 'btn primary', function () { if (run) stopRec(); hush(); D.say(p); }); tools.appendChild(first);
+          first = D.btn('Hear it', 'btn primary', function () { if (run) stopRec(); hush(); D.say(p); }); tools.appendChild(first);
           tools.appendChild(D.btn('Slow', 'btn', function () { if (run) stopRec(); hush(); D.say(p, 0.8); }));
-          tx.hidden = true; var bT = D.btn('Show the question', 'btn', function () { tx.hidden = !tx.hidden; bT.textContent = tx.hidden ? 'Show the question' : 'Hide the question'; }); tools.appendChild(bT);
+          tx.hidden = true; var bT = D.btn('Show it', 'btn', function () { tx.hidden = !tx.hidden; bT.textContent = tx.hidden ? 'Show it' : 'Hide it'; }); tools.appendChild(bT);
         } else { var sb = D.sayBtn(p.x); if (sb) tx.insertBefore(sb, tx.children[1] || null); }
         if (p.en) { var bE = D.btn('Show English', 'btn', function () { en.hidden = !en.hidden; bE.textContent = en.hidden ? 'Show English' : 'Hide English'; }); tools.appendChild(bE); }
         if (heard) card.appendChild(tools);
@@ -684,7 +702,7 @@
       }
 
       /* your voice */
-      card.appendChild(D.el('h4', null, ask ? 'Ask it out loud' : 'Your answer'));
+      card.appendChild(D.el('h4', null, ask ? 'Say it out loud' : 'Your answer'));
       var vr = D.el('div', 'row'), note = D.el('div', 'fb'); note.setAttribute('aria-live', 'polite');
       if (canRec) {
         var bRec = D.btn(mine[i] ? 'Record again' : 'Record', 'btn', function () { record(i, my); }), bMine = D.btn('Play mine', 'btn', function () { playMine(i); });
@@ -694,8 +712,8 @@
       card.appendChild(note);
 
       /* the model: heard first, then read */
-      var mb = D.el('div'); card.appendChild(mb); model(mb, p.model, ask ? 'Hear a model question' : 'Hear a model answer', ask ? 'See a model question' : 'See a model answer', function () {
-        if ((p.model2 || []).length) model(mb, p.model2, ask ? 'Hear another way to ask' : 'Hear another answer', ask ? 'See another way to ask' : 'See another answer');
+      var mb = D.el('div'); card.appendChild(mb); model(mb, p.model, 'Hear a model', 'See a model', function () {
+        if ((p.model2 || []).length) model(mb, p.model2, 'Hear another way', 'See another way');
       });
       function model(into, list, hearIt, seeIt, then) {
         list = list || []; if (!list.length) return;
@@ -827,8 +845,8 @@
     var fields = [], fbs = [], enEls = [], form = D.el('div', 'stack');
     function settled(i) { return !!(st.ok[i] || st.shown[i] || st.self[i]); }
     lines.forEach(function (l, i) {
-      var bx = D.el('div', 'trow'), enl = D.el('div', 'reading sent', l.en), lab = D.el('label'), f = box({ label: 'Line ' + (i + 1) + ' in ' + name, value: st.given[i] || '' }), fb = D.el('div', 'fb');
-      fb.setAttribute('aria-live', 'polite'); lab.appendChild(f); lab.style.display = 'block';
+      var bx = D.el('div', 'trow'), enl = D.el('div', 'reading sent', l.en), lab = D.el('label'), f = box({ label: 'Line ' + (i + 1) + ' in ' + name + ': ' + l.en, value: st.given[i] || '' }), fb = D.fbFor(f);
+      lab.appendChild(f); lab.style.display = 'block';
       f.addEventListener('focus', function () { enEls.forEach(function (m, k) { m.classList.toggle('on', k === i && !settled(k)); }); });
       f.addEventListener('input', function () { st.given[i] = f.value; save(); });
       f.addEventListener('keydown', function (e) {
@@ -838,22 +856,23 @@
       enEls.push(enl); fields.push(f); fbs.push(fb); var rt = D.el('div'); rt.appendChild(lab); rt.appendChild(fb); bx.appendChild(enl); bx.appendChild(rt); form.appendChild(bx);
     });
     host.appendChild(form);
-    var row = D.el('div', 'row'), msg = D.el('div', 'fb'); msg.setAttribute('aria-live', 'polite'); row.style.margin = '14px 0 4px';
+    var row = D.el('div', 'row'), msg = D.el('div', 'fb'); msg.setAttribute('role', 'status'); row.style.margin = '14px 0 4px';
     var bCheck = D.btn('Check all', 'btn primary', checkAll), bShow = D.btn('Show answers', 'btn', function () { lines.forEach(function (l, i) { if (!settled(i)) showLine(i); }); save(); status(); });
     bShow.hidden = true; row.appendChild(bCheck); row.appendChild(bShow); host.appendChild(row); host.appendChild(msg);
     function showLine(i) {
       st.shown[i] = true; enEls[i].classList.remove('on'); var l = lines[i], fb = fbs[i]; fields[i].readOnly = true; fields[i].classList.remove('bad');
       D.clear(fb); fb.className = 'fb'; fb.appendChild(D.el('span', 'small muted', 'Answer: ')); fb.appendChild(D.target(l.x)); if (l.tr) fb.appendChild(D.el('div', 'tr', l.tr));
     }
-    function accept(i) { enEls[i].classList.remove('on'); st.self[i] = true; fields[i].readOnly = true; fields[i].classList.remove('bad'); fields[i].classList.add('good'); D.clear(fbs[i]); fbs[i].className = 'fb good'; fbs[i].textContent = 'Counted as right. You decided yours means the same. You wrote: \u201C' + fields[i].value + '\u201D'; save(); status(); }
+    function l0(i) { return D.lang.strip ? D.lang.strip(lines[i].x) : lines[i].x; }
+    function accept(i) { D.errorDrop(ref, lines[i].en); enEls[i].classList.remove('on'); st.self[i] = true; fields[i].readOnly = true; fields[i].classList.remove('bad'); fields[i].classList.add('good'); D.clear(fbs[i]); fbs[i].className = 'fb good'; fbs[i].textContent = 'Counted as yours. You wrote: \u201C' + fields[i].value + '\u201D. One good version: ' + D.dot(l0(i)); save(); status(); }
     function missLine(i, l, v) {
       var fb = fbs[i], n = st.tries[i] = (st.tries[i] || 0) + 1, f = fields[i];
       f.classList.add('bad'); f.classList.remove('good'); fb.className = 'fb bad'; D.clear(fb);
-      if (n === 1) { fb.textContent = 'Not quite. ' + hint(v, l.x); fb.appendChild(D.el('div', 'small muted', 'You wrote: \u201C' + v + '\u201D')); return; }
+      if (n === 1) { var g1 = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr, en: l.en }).note; fb.textContent = ['Not quite.', g1 && !/^Look again/.test(g1) ? g1 : D.hintFor(v, [l.x].concat(l.alts || []))].filter(Boolean).join(' '); fb.appendChild(D.el('div', 'small muted', 'You wrote: \u201C' + v + '\u201D')); return; }
       var b = bestAlt(v, l.x, l.alts); fb.appendChild(D.html('span', null, b.html));
       var act = D.el('div', 'row'), good = D.el('div', 'small'); good.hidden = true; good.appendChild(D.el('span', 'muted', 'One good version: ')); good.appendChild(D.target(l.x)); if (l.tr) good.appendChild(D.el('div', 'tr', l.tr));
       act.appendChild(D.btn('Compare with one good version', 'btn small', function () { good.hidden = !good.hidden; }));
-      act.appendChild(D.btn('Mine means the same', 'btn small', function () { accept(i); }));
+      if (D.mineOk(v, l)) act.appendChild(D.btn('Mine means the same', 'btn small', function () { accept(i); }));
       fb.appendChild(act); fb.appendChild(good);
     }
     function checkAll() {
@@ -861,17 +880,18 @@
       lines.forEach(function (l, i) {
         var f = fields[i], fb = fbs[i], v = f.value; if (settled(i)) return;
         if (!v.trim()) { fb.className = 'fb'; fb.textContent = ''; f.classList.remove('good', 'bad'); return; }
-        any = true; var g = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr });
-        if (g.ok) { st.ok[i] = true; enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
+        any = true; var g = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr, en: l.en });
+        if (g.ok) { st.ok[i] = true; D.errorClear(ref, l.en); enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
         else {
-          missLine(i, l, v); if (st.tries[i] <= 2) D.error({ ref: ref, q: l.en, x: bestAlt(v, l.x, l.alts).x, given: v, rule: l.why || '' });
+          missLine(i, l, v); if (st.tries[i] <= 2) D.error({ ref: ref, q: l.en, x: bestAlt(v, l.x, l.alts).x, given: v, rule: l.why || '', kind: 'type', item: { en: l.en, x: l.x, alts: l.alts || [], tr: l.tr, why: l.why || '' } });
         }
       });
       if (any) bShow.hidden = false; save(); status();
     }
     function status() {
       var left = lines.filter(function (l, i) { return !settled(i); }).length;
-      msg.className = 'fb' + (left ? '' : ' good'); msg.textContent = left ? left + (left === 1 ? ' line' : ' lines') + ' still to get right.' : 'This paragraph is finished.';
+      var bad = []; lines.forEach(function (l, i) { var b = !settled(i) && fields[i].classList.contains('bad'); if (b) bad.push(i + 1); D.tie(fbs[i], b, !!fbs[i].firstChild); });
+      msg.className = 'fb' + (left ? '' : ' good'); msg.textContent = left ? left + (left === 1 ? ' line' : ' lines') + ' still to get right.' + (bad.length ? ' Look at line' + (bad.length > 1 ? 's ' : ' ') + bad.join(', ') + '.' : '') : 'This paragraph is finished.';
     }
     lines.forEach(function (l, i) {
       if (st.ok[i]) { fields[i].classList.add('good'); fbs[i].className = 'fb good'; fbs[i].textContent = 'Right.'; }
@@ -898,7 +918,7 @@
     function targetPane() {
       var p = D.el('div', 'reading'), last = null;
       sents.forEach(function (s) {
-        if (s.s && s.s !== last) { var sp = D.el('div', 'spk', speakerName(s.s)); sp.style.display = 'block'; sp.style.marginTop = '6px'; p.appendChild(sp); }
+        if (s.s && s.s !== last) { var sp = spk(s.s); sp.style.display = 'block'; sp.style.marginTop = '6px'; p.appendChild(sp); }
         last = s.s || last; var ln = D.el('div'); ln.style.margin = '0 0 4px'; ln.appendChild(D.target(s.x)); p.appendChild(ln);
       });
       return p;
@@ -912,7 +932,7 @@
       D.clear(vw); var r = rec();
       if (!r) return step1();
       if (r.done) return result(r, null);
-      if (r.due > D.now() && !forceStep2) return waiting(r);
+      if (D.day(r.due) > D.day() && !forceStep2) return waiting(r);
       step2(r);
     }
     function step1() {
@@ -1002,6 +1022,7 @@
 
   /* a speaker with no name is Man or Woman on the page */
   function speakerName(n) { var m = /^(Fear|Bean|Homme|Femme|Man|Vrouw|Hombre|Mujer|Мужчина|Женщина)( \d+)?$/.exec(String(n || '').trim()); return m ? ({ Fear: 'Man', Homme: 'Man', Hombre: 'Man', 'Мужчина': 'Man', Man: 'Man' }[m[1]] || 'Woman') + (m[2] || '') : n; }
+  function spk(n) { var t = speakerName(n), e = D.el('span', 'spk', t); if (t === n && D.guess(t) === 'x') { e.lang = D.lang.bcp; e.dir = D.lang.dir; } return e; }
   /* English of a paragraph: running text, or one line per sentence when people are talking, the name only when the speaker changes */
   function enBlock(list) {
     var d = D.el('div', 'para-en'); if (!list.some(function (s) { return s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s); })) { d.textContent = list.map(function (s) { return s.en; }).join(' '); return d; }
@@ -1062,6 +1083,7 @@
     cnt.textContent = wc(); refreshChecks(); if (count(ta.value) >= 4) proof();
     return {
       main: main, side: side, ta: ta,
+      stop: function () { clearTimeout(saveT); clearTimeout(proofT); ++turn; },
       flush: function () { clearTimeout(saveT); if (o.save) o.save(ta.value); saved.textContent = 'Saved'; },
       unticked: function () { refreshChecks(); return checks.filter(function (c, i) { return !pass[i]; }).map(function (c) { return c.label || c.type; }); },
       flags: function () { ++turn; var t = ta.value; return runProof().then(function (l) { draw(l); return shownFlags(l).map(function (f) { return { snip: t.slice(f.start, f.end), msg: f.msg, start: f.start, end: f.end }; }); }); }
@@ -1069,12 +1091,12 @@
   }
 
   /* before Finish: proofread again, list flags and unticked items, and ask */
-  function finishFlow(ed, panel, doFinish, btn, label) {
+  function finishFlow(ed, panel, doFinish, btn, label, anyway) {
     ed.flush();
     ed.flags().then(function (fl) {
       var un = ed.unticked(); D.clear(panel);
       if (!fl.length && !un.length) { doFinish(0); return; }
-      panel.className = 'panel'; btn.textContent = 'Finish anyway'; btn.dataset.armed = '1'; panel.appendChild(D.el('h3', null, 'Before you finish'));
+      panel.className = 'panel'; btn.textContent = anyway || 'Finish anyway'; btn.dataset.armed = '1'; panel.appendChild(D.el('h3', null, anyway ? 'Before you keep it' : 'Before you finish'));
       if (fl.length) {
         panel.appendChild(D.el('p', 'small', 'The proofreader would look again at:'));
         var ul = D.el('ul'); fl.forEach(function (f) { var li = D.el('li'); li.appendChild(D.el('b', null, '"' + f.snip + '" ')); li.appendChild(document.createTextNode(f.msg)); ul.appendChild(li); }); panel.appendChild(ul);
@@ -1191,22 +1213,15 @@
     var hist = D.get('ans', {})[key] || [];
     function save() { D.update('ans', {}, function (a) { a[key] = hist; a['ts/' + key] = D.now(); }); }
     head(host, c, 'scene', it, it.title || 'Conversation');
-    var speaker = (function () {
-      var P = (D.course() || {}).people, names = !P ? [] : (Array.isArray(P) ? P : Object.keys(P).map(function (k) { return typeof P[k] === 'string' ? { name: k } : Object.assign({ name: k }, P[k]); })).map(function (p) { return typeof p === 'string' ? p : (p.name || p.n || ''); });
-      var text = String(it.brief || '') + ' ' + String(it.title || ''), mine = (String(it.brief || '').match(/You(?:'|\u2019)re ([A-Z\u00C0-\u00DD][\w\u00C0-\u00FF]+)/) || [])[1] || '', best = null, at = 1e9;
-      names.forEach(function (n) {
-        var first = String(n).split(/\s+/)[0]; if (!first || first === mine) return;
-        var m = text.search(new RegExp('\\b' + first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b')); if (m >= 0 && m < at) { at = m; best = first; }
-      });
-      return best;
-    })();
     if (it.brief) host.appendChild(D.el('p', 'lead', it.brief));
     var pp = people(); if (pp) host.appendChild(pp);
-    var chat = D.el('div'), comp = D.el('div');
-    chat.setAttribute('aria-live', 'polite'); host.appendChild(chat); host.appendChild(comp);
+    var chat = D.el('div'), comp = D.el('div'), drawn = 0;
+    chat.setAttribute('role', 'log'); chat.setAttribute('aria-live', 'polite'); host.appendChild(chat); host.appendChild(comp);
+    /* some lines (those with a recording) say who speaks: the name is not put before them again */
+    function startsWith(x, who) { var m = /^\s*([^:.!?]{1,30}):\s/.exec(String(x || '')); return !!m && (fold(m[1]) === fold(who) || fold(m[1]).split(' ')[0] === fold(who).split(' ')[0]); }
     function npc(t) {
       var b = D.el('div', 'bubble'), r = D.el('div', 'row');
-      if (speaker) { var sp = D.el('b', 'small', speaker + ':'); sp.style.marginInlineEnd = '6px'; r.appendChild(sp); }
+      var who = t.s != null ? speakerName(t.s) : ''; if (who && !startsWith(t.npc, who)) { var sp = D.el('b', 'small', who + ':'); if (D.guess(who) === 'x') sp.lang = D.lang.bcp; sp.style.marginInlineEnd = '6px'; r.appendChild(sp); }
       r.appendChild(D.target(t.npc)); var s = D.sayBtn(t.npc); if (s) r.appendChild(s);
       b.appendChild(r);
       if (t.tr) b.appendChild(D.el('div', 'tr', t.tr));
@@ -1240,7 +1255,7 @@
       var req = t.require || [], bad = req.filter(function (q) { return !D.check(q, given).pass; });
       if (bad.length) return { ok: false, missing: bad };
       var cov = coverage(given, acc);
-      if (acc.length && cov < 0.5) return { ok: false, missing: [], thin: true };
+      if (acc.length && !(t.free && req.length) && cov < 0.5) return { ok: false, missing: [], thin: true };
       if (!acc.length && !req.length) return { ok: false, missing: [] };
       return { ok: true, fix: fx.join(', ') };
     }
@@ -1251,21 +1266,23 @@
       return 'Read what the other person said again, then do what the line above asks.';
     }
     function draw() {
-      D.clear(chat); D.clear(comp);
-      for (var i = 0; i < hist.length; i++) { chat.appendChild(npc(turns[i])); chat.appendChild(me(hist[i])); }
+      /* only what is new is added, so that only that is read out */
+      if (!drawn || drawn > hist.length * 2 + 1) { D.clear(chat); drawn = 0; }
+      D.clear(comp);
+      while (drawn < hist.length * 2) { chat.appendChild(drawn % 2 ? me(hist[(drawn - 1) / 2]) : npc(turns[drawn / 2])); drawn++; }
       var i2 = hist.length;
       if (i2 >= turns.length) {
         comp.appendChild(D.el('p', 'muted', 'That is the end of the conversation.'));
-        var rr = D.el('div', 'row'); rr.appendChild(D.btn('Have it again', 'btn', function () { hist = []; save(); draw(); })); comp.appendChild(rr); comp.appendChild(foot(c, 'scene', it.id, { check: function () { return { left: hist.filter(function (h) { return !h.ok && !h.shown; }).length, one: 'reply is', what: 'replies are' }; } })); return;
+        var rr = D.el('div', 'row'); rr.appendChild(D.btn('Have it again', 'btn', function () { hist = []; drawn = 0; save(); draw(); })); comp.appendChild(rr); comp.appendChild(foot(c, 'scene', it.id, { check: function () { return { left: hist.filter(function (h) { return !h.ok && !h.shown; }).length, one: 'reply is', what: 'replies are' }; } })); return;
       }
-      var t = turns[i2]; chat.appendChild(npc(t));
+      var t = turns[i2]; if (drawn === i2 * 2) { chat.appendChild(npc(t)); drawn++; }
       var bx = D.el('div', 'stack'), miss = 0, shownEx = false, hintBox = D.el('div'); bx.style.marginTop = '12px';
       bx.appendChild(D.el('p', 'muted', 'Your turn: ' + t.intent));
-      var f = box({ label: 'Your reply' }), fb = D.el('div', 'fb'), ex = D.el('div'); fb.setAttribute('aria-live', 'polite');
+      var f = box({ label: 'Your reply. ' + t.intent }), fb = D.el('div', 'fb'), ex = D.el('div'); fb.setAttribute('aria-live', 'polite');
       var row = D.el('div', 'row');
       var send = D.btn('Reply', 'btn primary', function () {
         var v = f.value.trim(); if (!v) return; var r = accepted(t, v);
-        if (r.ok) { hist.push({ given: v, ok: true, fix: r.fix || '' }); save(); draw(); return; }
+        if (r.ok) { D.errorClear(ref + '#' + (i2 + 1), t.intent); hist.push({ given: v, ok: true, fix: r.fix || '' }); save(); draw(); return; }
         miss++; D.clear(fb); D.clear(ex); fb.className = 'fb bad';
         if (r.missing && r.missing.length) {
           fb.textContent = 'Not quite yet. Your reply is missing:';
@@ -1274,7 +1291,7 @@
           var acc = t.accept || [], b = acc.length ? bestAlt(v, acc[0], acc.slice(1)) : null, w = b ? insWords(b.html).map(function (z) { return z.replace(/[.,;:!?\u00bf\u00a1]/g, ''); }).filter(Boolean).slice(0, 3) : [];
           fb.textContent = 'Not quite yet. ' + (w.length ? 'A word that is missing: ' + w.join(', ') + '.' : 'Look again at the words you used.') + ' The reply should: ' + String(t.intent).replace(/[.]+$/, '') + '.';
         }
-        D.error({ ref: ref + '#' + (i2 + 1), q: t.intent, x: (t.accept || [])[0] || '', given: v, rule: '' });
+        D.error({ ref: ref + '#' + (i2 + 1), q: t.intent, x: (t.accept || [])[0] || '', given: v, rule: '', kind: (t.accept || []).length ? 'type' : '', item: { en: t.intent, x: (t.accept || [])[0] || '', alts: (t.accept || []).slice(1) } });
         if (!row.querySelector('.hintbtn')) { var hb = D.btn('A hint', 'btn hintbtn', function () { D.clear(hintBox); hintBox.className = 'fb'; hintBox.textContent = hintFor(t); hb.disabled = true; }); row.appendChild(hb); }
         if (miss >= 2 && (t.accept || []).length) { shownEx = true; ex.appendChild(D.el('p', 'small muted', 'Replies that would work:')); var ul2 = D.el('ul'); t.accept.slice(0, 4).forEach(function (a) { var li = D.el('li'); li.appendChild(D.target(a)); ul2.appendChild(li); }); ex.appendChild(ul2); }
         if (!row.querySelector('.go')) { var go = D.btn('Carry on anyway', 'btn go', function () { hist.push({ given: f.value.trim(), ok: false, shown: shownEx }); save(); draw(); }); row.appendChild(go); }
@@ -1290,6 +1307,7 @@
   function refInfo(ref) {
     var base = String(ref || '').replace(/#\d+$/, '').replace(/^ch\//, '').split('/'), c = D.courseChapter(base[0]);
     if (!c) {
+      if (base[0] === 'practice' && base[1]) { var rm = (D.rooms || []).concat(D.courseRooms ? D.courseRooms() : []).filter(function (r) { return r.id === base[1]; })[0]; if (rm) return { label: 'Extra practice, ' + rm.title, href: '#/practice/' + encodeURIComponent(rm.id), name: rm.title, level: '' }; }
       if (base[0] === 'grammar' && base[1]) {
         var gp = null; ((window.DESK_GRAMMAR || {}).groups || []).forEach(function (g) { (g.pages || []).forEach(function (pg) { if (pg.id === base[1]) gp = pg; }); });
         return gp ? { label: 'Grammar, ' + gp.title, href: '#/grammar/' + base[1], name: gp.title, level: '' } : { label: 'Grammar', href: '#/grammar', name: 'Grammar', level: '' };
@@ -1357,7 +1375,7 @@
         if (!(r.versions.length || r.draft)) return;
         var j = !r.ch, due = r.again && !r.done ? r.again : 0;
         out.push({ kind: j ? 'journal' : 'task', title: r.task || (j ? 'Journal entry' : 'Writing'), ts: lastTs(r), href: r.ch && r.item ? stepHref(r.ch, 'write', r.item) : null, where: r.ch ? (refInfo(r.ch + '/write/' + r.item) || {}).label : '',
-          status: versionsText(r) + (due ? (due <= now ? ', rewrite ready' : ', rewrite on ' + fmt(due)) : ''), due: due && due <= now ? 'Rewrite it' : '', dueAt: due,
+          status: versionsText(r) + (due ? (D.day(due) <= D.day(now) ? ', rewrite ready' : ', rewrite on ' + fmt(due)) : ''), due: due && D.day(due) <= D.day(now) ? 'Write it again' : '', dueAt: due,
           texts: r.versions.slice().reverse().map(function (v, i) { return { h: (i === 0 ? 'Latest, ' : '') + fmt(v.ts), t: v.text }; }).concat(r.draft ? [{ h: r.versions.length ? 'Draft in progress' : 'Draft, not finished', t: r.draft }] : []), del: function () { D.update('writing', [], function (z) { var k = z.map(function (q) { return q.id; }).indexOf(r.id); if (k >= 0) z.splice(k, 1); }); } });
       });
       Object.keys(ans).forEach(function (k) {
@@ -1372,7 +1390,7 @@
         }
       });
       D.get('back', []).forEach(function (r) {
-        var waiting = !r.done && r.due > now, tr = r.tries && r.tries.length ? r.tries[r.tries.length - 1] : null;
+        var waiting = !r.done && D.day(r.due) > D.day(now), tr = r.tries && r.tries.length ? r.tries[r.tries.length - 1] : null;
         out.push({ kind: 'back', title: stepTitle(r.ch, 'translate', r.id), ts: tr ? tr.ts : r.ts, href: stepHref(r.ch, 'translate', r.id), where: (refInfo(r.ch + '/translate/' + r.id) || {}).label,
           status: r.done ? 'finished' : waiting ? 'waiting until ' + fmt(r.due) : 'ready to write back', due: !r.done && !waiting ? 'Write it back' : '', dueAt: r.done ? 0 : r.due,
           texts: [{ h: 'Your English', t: r.en }].concat(tr ? [{ h: 'Your last try', t: tr.text }] : []), del: function () { D.update('back', [], function (z) { var k = z.indexOf(r); z.some(function (q, i) { if (q.id === r.id && q.ch === r.ch) { z.splice(i, 1); return true; } return false; }); }); } });
@@ -1381,14 +1399,14 @@
     }
     function loadOwn() {
       var ans = D.get('ans', {}), chs = {};
-      Object.keys(ans).forEach(function (k) { var m = k.match(/^([^/]+)\/([^/]+)\/(\d+)$/); if (m && Array.isArray(ans[k]) && D.courseChapter(m[1]) && ans[k].some(function (z) { return z && typeof z.a === 'string' && z.a.trim(); })) chs[m[1]] = 1; });
+      Object.keys(ans).forEach(function (k) { var m = k.match(/^([^/]+)\/([^/]+)\/([ar]?\d+)$/); if (m && Array.isArray(ans[k]) && D.courseChapter(m[1]) && ans[k].some(function (z) { return z && typeof z.a === 'string' && z.a.trim(); })) chs[m[1]] = 1; });
       var ids = Object.keys(chs); if (!ids.length) { ownLoaded = true; return; }
       Promise.all(ids.map(function (id) { return D.loadChapter(id).catch(function () { return null; }); })).then(function (list) {
         list.forEach(function (c) {
           if (!c) return;
           (c.lessons || []).forEach(function (L) {
             (L.sets || []).forEach(function (set, i) {
-              var k = c.id + '/' + L.id + '/' + i, a = ans[k]; if (set.kind !== 'personal' || !Array.isArray(a)) return;
+              var k = D.setKey(c, L, set, i), a = ans[k]; if (set.kind !== 'personal' || !Array.isArray(a)) return;
               var rows = (set.items || []).map(function (it, j) { return a[j] && a[j].a && String(a[j].a).trim() ? { h: it.prompt, t: a[j].a } : null; }).filter(Boolean); if (!rows.length) return;
               own.push({ kind: 'own', title: L.title, ts: 0, href: '#/ch/' + c.id + '/lesson/' + encodeURIComponent(L.id), where: (refInfo(c.id + '/lesson/' + L.id) || {}).label, status: rows.length + (rows.length === 1 ? ' answer' : ' answers'), texts: rows, del: function () { D.update('ans', {}, function (z) { if (Array.isArray(z[k])) z[k] = z[k].map(function (q) { return q && q.a != null ? Object.assign({}, q, { a: '', s: '', t: 0 }) : q; }); }); own = own.filter(function (o) { return o.title !== L.title || o.where !== (refInfo(c.id + '/lesson/' + L.id) || {}).label; }); } });
             });
@@ -1401,23 +1419,32 @@
     body.appendChild(top); body.appendChild(listBox);
     function drawTop() {
       D.clear(top); var all = collect(), now = D.now();
-      var due = all.filter(function (x) { return x.dueAt && x.dueAt <= now; }), soon = all.filter(function (x) { return x.dueAt && x.dueAt > now; });
-      if (due.length || soon.length) {
-        top.appendChild(D.el('h2', null, 'Due'));
+      var due = all.filter(function (x) { return x.dueAt && D.day(x.dueAt) <= D.day(now); }), soon = all.filter(function (x) { return x.dueAt && D.day(x.dueAt) > D.day(now); });
+      if (due.length) {
+        top.appendChild(D.el('h2', null, 'Ready to come back to'));
         due.forEach(function (x) { var d = D.el('div', 'continue'); d.appendChild(D.el('div', null, x.title + (x.where ? ' (' + x.where + ')' : ''))); if (x.href) { var a = D.el('a', 'btn primary', x.due || 'Open'); a.href = x.href; d.appendChild(a); } top.appendChild(d); });
+      }
+      if (soon.length) {
+        top.appendChild(D.el('h2', null, 'Later'));
         soon.forEach(function (x) { var d = D.el('div', 'continue'); d.appendChild(D.el('div', 'muted', x.title + ': waiting until ' + fmt(x.dueAt))); if (x.href) { var a = D.el('a', 'btn small', 'Open'); a.href = x.href; d.appendChild(a); } top.appendChild(d); });
       }
       top.appendChild(D.el('h2', null, 'Write what you like'));
-      top.appendChild(D.el('p', 'muted small', 'A journal entry in ' + D.lang.name + ', on anything.' + (D.lang.proof ? ' The proofreader points at some things to look at again.' : '') + ' Your entry is kept.'));
+      top.appendChild(D.el('p', 'muted small', 'A journal entry in ' + D.lang.name + ', on anything.' + (D.lang.proof ? ' The proofreader looks at it when you press Keep this entry. ' + proofLine() : '')));
       var jd = D.get('ans', {}).journal || '';
       var ed = editor({ value: jd, rows: 9, save: function (t) { D.update('ans', {}, function (a) { a.journal = t; }); } });
       top.appendChild(ed.main);
-      var jr = D.el('div', 'row'); jr.style.marginTop = '10px';
-      jr.appendChild(D.btn('Keep this entry', 'btn primary', function () {
-        var t = ed.ta.value.trim(); if (!t) { D.toast('Write something first.'); return; }
+      var jr = D.el('div', 'row'), jp = D.el('div'); jr.style.marginTop = '10px'; top.appendChild(jp);
+      var jb = D.btn('Keep this entry', 'btn primary', function () {
+        if (!ed.ta.value.trim()) { D.toast('Write something first.'); return; }
+        if (jb.dataset.armed) { keepIt(); return; }
+        finishFlow(ed, jp, keepIt, jb, 'Keep this entry', 'Keep it as it is');
+      });
+      jr.appendChild(jb);
+      function keepIt(clean) {
+        var t = ed.ta.value.trim(); ed.stop();
         D.update('writing', [], function (a) { a.unshift({ id: 'journal/' + D.now(), item: null, task: 'Journal entry', ch: null, versions: [{ ts: D.now(), text: t }], again: null, done: true }); });
-        D.update('ans', {}, function (a) { a.journal = ''; }); D.clear(body); tabWriting(body);
-      }));
+        D.update('ans', {}, function (a) { a.journal = ''; }); D.clear(body); tabWriting(body); D.toast(clean === 0 ? 'Kept, in the list below. Nothing was flagged.' : 'Kept, in the list below.');
+      }
       top.appendChild(jr);
     }
     function drawList() {
@@ -1429,6 +1456,7 @@
         var d = D.el('details', 'entry'), sm = D.el('summary'), kl = WKINDS.filter(function (k) { return k[0] === x.kind; })[0][1];
         sm.appendChild(D.el('b', null, x.title)); sm.appendChild(D.el('span', 'muted small', '  ' + kl + (x.ts ? ', ' + fmt(x.ts) : '') + ', ' + x.status)); d.appendChild(sm);
         if (x.where) d.appendChild(D.el('div', 'muted small', x.where));
+        if (x.kind === 'journal' && D.lang.proof && x.texts[0]) d.addEventListener('toggle', function () { if (!d.open || d.dataset.p) return; d.dataset.p = '1'; var txt = x.texts[0].t, r0; try { r0 = D.lang.proof(txt); } catch (e) { r0 = []; } Promise.resolve(r0).then(function (fl) { var pb = D.el('div', 'small'); (fl || []).forEach(function (f) { var l = D.el('div', 'flag'); l.appendChild(D.el('b', null, '\u201C' + txt.slice(f.start, f.end) + '\u201D ')); l.appendChild(document.createTextNode(f.msg)); pb.appendChild(l); }); pb.appendChild(D.el('p', 'muted', ((fl || []).length ? '' : 'Nothing was flagged. ') + proofLine())); d.insertBefore(pb, d.lastChild); }); });
         x.texts.forEach(function (tt) { if (tt.h) d.appendChild(D.el('h3', null, tt.h)); d.appendChild(paras(tt.t || '', D.el('div', 'reading'))); });
         var row = D.el('div', 'row'); if (x.href) { var a = D.el('a', 'btn small', x.kind === 'own' ? 'Open the lesson' : 'Open'); a.href = x.href; row.appendChild(a); }
         row.appendChild(D.btn('Delete', 'btn small ghost', function () { x.del(); drawTop(); drawList(); })); d.appendChild(row); listBox.appendChild(d);
@@ -1452,7 +1480,7 @@
       }));
       var a = D.el('a', 'btn small', 'Practise on your phone'); a.href = '#/phone'; bar.appendChild(a);
       bar.appendChild(D.el('span', 'muted small', ws.length + (ws.length === 1 ? ' word' : ' words')));
-      list.appendChild(bar);
+      list.appendChild(bar); if (ws.length && D.lang.practice && D.lang.practice.name) list.appendChild(D.el('p', 'small muted', 'In this browser, saved words also come up in the words game of ' + D.lang.practice.name + '.'));
       if (!ws.length) { list.appendChild(D.el('p', 'muted', q ? 'No saved words match.' : 'No saved words yet. Click a word in any text and choose "Save word".')); return; }
       ws.forEach(function (w) {
         var r = D.el('div', 'entry row between'), l = D.el('div', 'row'), b = D.el('b'); b.appendChild(D.target(w.x, { plain: true })); l.appendChild(b);
@@ -1496,35 +1524,33 @@
       return out.filter(function (e) { return has(q, [e.q, e.x, e.given, e.rule, (e.info || {}).label, (e.info || {}).level]); });
     }
     function plan(es) {
-      var sets = {}, order = [], n = 0, typed = [];
-      es.forEach(function (e) {
-        if (n >= 12) return;
-        if (e.kind && e.item && D.sets[e.kind]) { if (!sets[e.kind]) { sets[e.kind] = []; order.push(e.kind); } sets[e.kind].push(e.item); n++; return; }
-        if (/\/hear\//.test(e.ref || '')) return;
-        if (e.x && typeof e.x === 'string' && e.q && !/^(Dictation|There and back)/.test(e.q) && isTargetText(e.x)) { typed.push({ en: e.q, x: e.x, why: e.rule || '' }); n++; }
-      });
-      if (typed.length) { if (!sets.type) { sets.type = []; order.push('type'); } sets.type = sets.type.concat(typed); }
+      var sets = {}, order = [];
+      es.forEach(function (e) { var q = D.review.askable(e); if (!q) return; if (!sets[q.kind]) { sets[q.kind] = []; order.push(q.kind); } sets[q.kind].push(q.item); });
       return order.map(function (k) { return { kind: k, title: '', help: '', items: sets[k] }; });
     }
-    function practise(es) {
-      var groups = plan(es);
+    /* the oldest first, twelve at a time */
+    function practise(all, from) {
+      var es = all.filter(D.review.askable).sort(function (a, b) { return a.ts - b.ts; }), at = from || 0, now = es.slice(at, at + 12), groups = plan(now);
       if (!groups.length) { D.toast('There is nothing here that can be asked again as a set.'); return; }
       D.update('ans', {}, function (a) { Object.keys(a).forEach(function (k) { if (k.indexOf('mw/mistakes') === 0) delete a[k]; }); });
       D.clear(work);
-      var pnl = D.el('div', 'panel'), total = groups.reduce(function (n, g) { return n + g.items.length; }, 0);
-      pnl.appendChild(D.el('h2', null, 'Practise these'));
+      var pnl = D.el('div', 'panel'), total = now.length, h = D.el('h2', null, 'Practise these'); h.tabIndex = -1;
+      pnl.appendChild(h);
       pnl.appendChild(D.el('p', 'muted small', total + (total === 1 ? ' question' : ' questions') + ' from your mistakes, asked the way they were asked in the lesson.'));
       groups.forEach(function (g) { pnl.appendChild(D.setView({ id: 'mywork' }, g, 'mw/mistakes/' + g.kind)); });
-      pnl.appendChild(D.btn('Close', 'btn ghost', function () { D.clear(work); }));
-      work.appendChild(pnl); window.scrollTo(0, 0);
+      var row = D.el('div', 'row'), more = es.length - at - 12;
+      if (more > 0) row.appendChild(D.btn(more >= 12 ? 'Next twelve' : 'Next ' + more, 'btn primary', function () { practise(all, at + 12); }));
+      row.appendChild(D.btn('Close', 'btn ghost', function () { D.clear(work); draw(); })); pnl.appendChild(row);
+      work.appendChild(pnl); window.scrollTo(0, 0); h.focus({ preventScroll: true });
     }
+    function shownAs(x) { var en = x && D.guess(x) === 'en'; return en ? D.el('span', null, x) : D.target(x, { plain: true }); }
     function draw() {
       D.clear(list);
       var errs = entries();
       if (!errs.length) { list.appendChild(D.el('p', 'muted', q ? 'No mistakes match.' : 'No mistakes recorded. Wrong answers collect here, one for each question.')); return; }
       var top = D.el('div', 'row'); top.style.marginBottom = '12px';
       top.appendChild(D.btn('Practise these', 'btn primary', function () { practise(errs); }));
-      top.appendChild(D.el('span', 'muted small', errs.length + (errs.length === 1 ? ' mistake' : ' mistakes') + ', newest first. Practise takes the newest twelve.'));
+      top.appendChild(D.el('span', 'muted small', errs.length + (errs.length === 1 ? ' mistake' : ' mistakes') + ', newest first. Practise takes the oldest twelve.'));
       list.appendChild(top);
       errs.forEach(function (e) {
         var r = D.el('div', 'entry mistake'), i = e.info;
@@ -1533,12 +1559,13 @@
         if (i) { t.appendChild(D.el('b', null, (i.level ? i.level + ' · ' : '') + i.name)); if (i.unit) t.appendChild(D.el('span', 'muted', ', ' + i.unit)); } else t.appendChild(D.el('b', null, 'Earlier mistake'));
         h.appendChild(t); h.appendChild(D.el('span', 'muted small', fmtY(e.ts) + (e.n > 1 ? ', missed ' + e.n + ' times' : ''))); r.appendChild(h);
         if (e.q) { var qq = D.el('div', 'muted small', e.q); qq.style.margin = '4px 0'; r.appendChild(qq); }
-        var g1 = D.el('div'); g1.appendChild(D.el('span', 'small muted', 'My answer: ')); g1.appendChild(D.target(e.given || '(blank)', { plain: true })); r.appendChild(g1);
-        var g2 = D.el('div'); g2.appendChild(D.el('span', 'small muted', 'Right answer: ')); g2.appendChild(D.target(e.x || '', { plain: true })); var sy = isTargetText(e.x) ? D.sayBtn(e.x || '') : null; if (sy) g2.appendChild(sy); r.appendChild(g2);
+        var g1 = D.el('div'); g1.appendChild(D.el('span', 'small muted', 'My answer: ')); g1.appendChild(shownAs(e.given || '(blank)')); r.appendChild(g1);
+        var g2 = D.el('div'); g2.appendChild(D.el('span', 'small muted', 'Right answer: ')); g2.appendChild(shownAs(e.x || '')); var sy = isTargetText(e.x) ? D.sayBtn(e.x || '') : null; if (sy) g2.appendChild(sy); r.appendChild(g2);
         if (e.rule) r.appendChild(D.el('div', 'muted small', e.rule));
+        if (e.fixed) { var fx = D.el('div', 'small', 'Put right in the lesson. It will be asked again.'); fx.style.color = 'var(--good)'; r.appendChild(fx); }
         var f = D.el('div', 'row'); f.style.marginTop = '8px';
         if (i && i.href) { var a = D.el('a', 'btn small ghost', 'Open'); a.href = i.href; f.appendChild(a); }
-        if (!/\/hear\//.test(e.ref || '')) f.appendChild(D.btn('Practise this', 'btn small', function () { practise([e]); }));
+        if (D.review.askable(e)) f.appendChild(D.btn('Practise this', 'btn small', function () { practise([e]); }));
         f.appendChild(D.btn('Delete', 'btn small ghost', function () { D.update('errs', [], function (a3) { for (var k = a3.length - 1; k >= 0; k--) { var z = a3[k]; if ((z.ref || '') === (e.ref || '') && (z.q || '') === (e.q || '') && (String(e.ref || '').indexOf('#') >= 0 || z.x === e.x)) a3.splice(k, 1); } }); draw(); }));
         r.appendChild(f); list.appendChild(r);
       });

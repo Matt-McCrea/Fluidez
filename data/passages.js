@@ -12885,11 +12885,11 @@ window.PASSAGES = [
 {
   id: 'a2-viajes-tren', title: 'Perdimos el bus', level: 2, theme: 'viajes',
   tenses: ['presente', 'preterito', 'imperfecto'],
-  text: 'Llegamos a la terminal de Medellín con las maletas a las siete, y el bus salía a las siete menos cinco. Hicimos las maletas tarde y el taxi tardó. Compramos un tiquete nuevo para las nueve y esperamos en la sala con un mapa de la ciudad. Mi hermano quería tomar el metro hasta el centro y volver; yo dije que no. A las nueve subimos, y en el viaje él durmió y yo miré la carretera desde la ventana.',
+  text: 'Llegamos a la terminal de Medellín con las maletas a las siete, y el bus salía faltando cinco para las siete. Hicimos las maletas tarde y el taxi tardó. Compramos un tiquete nuevo para las nueve y esperamos en la sala con un mapa de la ciudad. Mi hermano quería tomar el metro hasta el centro y volver; yo dije que no. A las nueve subimos, y en el viaje él durmió y yo miré la carretera desde la ventana.',
   gloss: [ { es: 'la terminal', en: 'the bus station' },
            { es: 'las maletas', en: 'the suitcases' },
            { es: 'salía', en: 'left, was leaving' },
-           { es: 'menos cinco', en: 'five to' },
+           { es: 'faltando cinco para las siete', en: 'at five to seven' },
            { es: 'Hicimos las maletas', en: 'We packed' },
            { es: 'tardó', en: 'was late' },
            { es: 'un tiquete', en: 'a ticket' },
@@ -12907,7 +12907,7 @@ window.PASSAGES = [
       options: ['Salieron tarde de casa', 'Se equivocaron de terminal', 'No tenían los tiquetes'], answer: 0 },
     { type: 'mcq', q: '¿Qué quería hacer el hermano mientras esperaban?',
       options: ['Pasear por el centro', 'Dormir en la sala de espera', 'Comprar otro tiquete más barato'], answer: 0 },
-    { type: 'short', q: '¿A qué hora salía el primer bus? (cuatro palabras)', accept: ['las siete menos cinco', 'a las siete menos cinco', 'siete menos cinco'] },
+    { type: 'short', q: '¿A qué hora salía el primer bus? (cuatro palabras)', accept: ['cinco para las siete', 'a las cinco para las siete', 'faltando cinco para las siete', 'las siete menos cinco', 'a las siete menos cinco', 'siete menos cinco'] },
     { type: 'translate', line: 'Llegamos a la terminal de Medellín con las maletas a las siete', model: 'We got to the Medellín bus station with the suitcases at seven' }
   ]
 },

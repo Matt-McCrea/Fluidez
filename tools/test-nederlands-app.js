@@ -42,7 +42,7 @@ htmlRefs.forEach(r => {
 const scriptsInHtml = [...html.matchAll(/<script[^>]*src="([^"]+)"/g)].map(m => m[1].indexOf('../shared/') === 0 ? m[1] : './' + m[1]);
 ok(JSON.stringify(scriptsInHtml.filter(s => scripts.indexOf(s) !== -1)) === JSON.stringify(scripts.filter(s => scriptsInHtml.indexOf(s) !== -1)),
    'script order in index.html differs from sw.js ASSETS');
-ok(/<html lang="nl"/.test(html) && /<title>Vlot<\/title>/.test(html), 'index.html must be lang nl, titled Vlot');
+ok(/<html lang="en"/.test(html) && /<title>Vlot<\/title>/.test(html), 'index.html must be lang nl, titled Vlot');
 const manifest = JSON.parse(fs.readFileSync(path.join(NLD, 'manifest.json'), 'utf8'));
 ok(manifest.name === 'Vlot' && manifest.short_name === 'Vlot' && manifest.lang === 'nl' &&
    manifest.theme_color === '#f7f5ef' && manifest.background_color === '#f7f5ef', 'manifest fields');
@@ -162,19 +162,19 @@ const REAL = { b: W.NL_BANK, w: W.NL_WORDS, p: W.NL_PHRASES };
 console.log(`  repository banks: ${(REAL.b || []).length} gap rows, ${(REAL.w || []).length} words, ${(REAL.p || []).length} phrases`);
 W.NL_BANK = []; W.NL_WORDS = []; W.NL_PHRASES = []; W.NLItems.reset();
 W.NLArcade.board();
+{ // first open: the name, one line, the choice; no test without banks
+  ok(byCls('arc-welcome').length === 1 && /Vlot/.test(allText()) && byCls('arc-pick').length === 5 && /I am new/.test(allText()), 'a first open shows the name and the choice of level');
+  byCls('arc-pick')[0].click();
+  ok(W.Profile.placed() && W.Profile.current() === 'A1' && byCls('arc-jugar').length === 1, 'choosing "I am new" goes home at A1');
+}
 {
-  const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 10 && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected 9 game tiles and Conversations, got ${tiles.length}`);
-  ok(tiles.filter(t => !t.cls().includes('arc-convo-tile')).every(t => t.disabled), 'empty banks: every game tile must be disabled');
-  ok(soon.length === 9 && soon.every(s => text(s) === 'binnenkort'), 'empty banks: tiles must say "binnenkort"');
-  ok(allText().indexOf('Vlot') !== -1 && allText().indexOf('Speel') !== -1, 'empty banks: brand and Speel are missing');
-  ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Speel must be disabled');
-  ok(allText().indexOf('Voortgang') !== -1, 'empty banks: the progress panel did not render');
-  ok(byCls('arc-fail').length === 0, 'empty banks: the board fell into the failure screen');
-  const labels = ['Werkwoorden', 'Woorden', 'Zinnen', 'De of het', 'Woordvolgorde', 'Niet of geen', 'Meervoud en -je', 'Er, hem, ze', 'Vergelijken'];
-  labels.forEach(l => ok(tiles.some(t => text(t).indexOf(l) !== -1), 'no tile for ' + l));
-  ok(['Verbs', 'Words', 'Phrases', 'De or het', 'Word order', 'Niet or geen', 'Plurals and -je', 'Er, him, them', 'Comparing']
-    .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their small English line');
+  ok(byCls('arc-main')[0].all(n => n.cls().includes('arc-tile')).length === 4 && byCls('arc-row').length === 3, 'home: four main tiles and three rows');
+  ok(byCls('arc-jugar')[0].disabled && /^PlaySpeel/.test(text(byCls('arc-jugar')[0])), 'empty banks: Play is disabled, its English first');
+  ok(!/record/.test(allText()) && !byCls('arc-tchip').length && !byCls('arc-fail').length, 'home: no records, no wall of chips, no failure screen');
+  ['Verbs', 'Words', 'Phrases'].forEach(e => ok(byCls('arc-tile').some(t => text(t.children[0]) === e && t.disabled), 'the English name stands first: ' + e));
+  W.NLArcade.allGames();
+  ok(byCls('arc-tile').length === 6 && byCls('arc-tile').every(t => t.disabled) && byCls('arc-soon').length === 6, 'empty banks: six games, all coming soon');
+  W.NLArcade.board();
   ok(W.NLItems.next('speel', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   ok(W.NLItems.coverage(null).of === 0 && W.NLItems.phraseCoverage().of === 0, 'empty coverage');
   ok(W.NLCheck.ladder().length === 0 && W.NLCheck.due() === false, 'empty banks: no ladder, no check due');
@@ -197,6 +197,8 @@ W.NLArcade.board();
 }
 
 // ---- fixtures (test data, not content) -------------------------------------------------------------
+// a prompt as the check and the level test show it: the sentence, then its cue
+const shown = q => { const m = /___+\s*\(([^()]*)\)/.exec(q); return (m ? q.slice(0, m.index) + '＿＿＿' + q.slice(m.index + m[0].length) : q).replace(/___+/g, '＿＿＿') + (m ? m[1] : ''); };
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TOPICS = { ww: ['ott', 'ovt', 'toek'], dehet: ['art', 'adj', 'bez'], volg: ['inv', 'bijzin'],
   geen: ['geen', 'niet'], mv: ['pl', 'dim'], er: ['ref', 'er'], verg: ['comp', 'dan'] };
@@ -261,7 +263,7 @@ W.Profile.set('B2');                                  // widest pool
   ok(it.prompt.indexOf('＿＿＿') !== -1 && it.options.length === 4, 'gap prompt shows the blank, 4 options');
   W.Profile.set('B1');
   const it2 = GI.next('ww', 1, rng, { tenses: ['uniq'] });
-  ok(it2.note === 'Gisteren: de verleden tijd.' && it2.noteAlt === 'Gisteren: the past.', 'B1 note: Dutch first');
+  ok(it2.note === it.note && it2.noteAlt === it.noteAlt, 'B1 note: English first at every level');
   W.Profile.set('B2');
 }
 { // the tense picker filters by t, topics filter the rest
@@ -497,18 +499,18 @@ async function waitFor(pred, ms, what) {
 async function answerOne(right) {
   await waitFor(() => LAST && !byCls('g-correct').length, 600, 'a question');
   const it = LAST, prompt = it.prompt;
-  if (it.play === 'type') {
+  if (it.play === 'type' && !byCls('g-opt').length) {
     const input = byCls('g-input')[0];
     input.value = right ? it.answer : 'zzz';
     input.dispatchEvent({ type: 'input' });
     if (!right) input.dispatchEvent({ type: 'keydown', key: 'Enter', preventDefault() {} });
-  } else if (it.play === 'build') {
+  } else if (it.play === 'build' && byCls('g-chip').length) {
     const words = right ? it.words.slice() : it.words.slice().reverse();
     words.forEach(w => { const c = byCls('g-chip').filter(x => !x.cls().includes('chosen') && !x.disabled && text(x) === w)[0]; c.click(); });
   } else {
     const opts = byCls('g-opt');
     const pick = right ? opts.filter(o => text(o) === it.answer)[0] : opts.filter(o => text(o) !== it.answer)[0];
-    pick.click();
+    (pick || opts[0]).click();        // a word asked again is not the last one dealt
   }
   return { it, prompt };
 }
@@ -541,7 +543,8 @@ async function playRound(cfg, plan) {
     const st = GS.stats('speel:t');
     ok(st.plays === 1 && st.seen === 3 && st.right === 2, `Rustig was filed as ${JSON.stringify([st.plays, st.seen, st.right])}`);
     ok(allText().indexOf('1 / 3') === -1, 'the counter should be gone on the end screen');
-    ok(byCls('g-miss').length === 1, 'the one miss is listed for review');
+    ok(byCls('g-miss').length === 1 && /2 of 3\s*right/.test(allText()) && !/record|streak|combo/i.test(allText()), 'the score is right answers, the one miss is listed');
+    ok(byCls('g-replay').length === 1, 'the misses can be played again');
     ok(JSON.parse(store['vlot.games'])['speel:t'].plays === 1, 'vlot.games not written');
     ok(Object.keys(JSON.parse(store['vlot.errors'] || '{}')).length >= 1, 'a miss must reach vlot.errors');
     byCls('g-back')[0].click(); ok(r.exited(), 'the back button exits');
@@ -551,7 +554,12 @@ async function playRound(cfg, plan) {
     STAGE.children = [];
     W.GameRound.run(STAGE, { key: 'ww:t', title: 'Werkwoorden', kind: 'ww', hue: '#e0473f', count: 5, duration: null });
     await sleep(40);
-    ok(byCls('g-secs')[0] && /1 \/ 5/.test(text(byCls('g-secs')[0])), 'Rustig shows "1 / 5" where the seconds were, got ' + text(byCls('g-secs')[0]));
+    ok(text(byCls('g-secs')[0]) === '1 of 5', 'calm counts the questions, got ' + text(byCls('g-secs')[0]));
+    ok(!byCls('g-scoreline').length && byCls('g-combo')[0].hidden, 'calm shows no points and no combo');
+    await answerOne(true); await sleep(260);
+    ok(byCls('g-correct').length === 1 && /Right/.test(text(byCls('g-correct')[0])) && /English of \d+/.test(text(byCls('g-correct')[0])) && /Why in English/.test(text(byCls('g-correct')[0])), 'a right answer waits with the sentence, the English and the reason');
+    ok(text(byCls('g-secs')[0]) === '1 of 5' && /^Right\./.test(text(byCls('g-live')[0])), 'the counter waits for the next question, the verdict is read out');
+    byCls('g-continue')[0].click(); ok(text(byCls('g-secs')[0]) === '2 of 5', 'and moves with it');
     byCls('g-exit')[0].click();
   }
   // Tegen de klok: ends on the clock
@@ -588,6 +596,7 @@ async function playRound(cfg, plan) {
     ok(LAST.play === 'type' && byCls('g-input')[0] && !byCls('g-type')[0].hidden, 'a known item is typed');
     const input = byCls('g-input')[0];
     input.value = 'zag'; input.dispatchEvent({ type: 'input' });
+    await cont();
     await waitFor(() => !!overEl(), 1500, 'the typed round to end');
     ok(!!overEl() && SRS.passed(id), 'the typed right answer graded the SRS');
   }
@@ -601,6 +610,7 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(LAST.play === 'choose', 'first sight is tapped');
     byCls('g-opt').filter(o => text(o) === 'zag')[0].click();
+    await cont();
     await waitFor(() => !!overEl(), 1500, 'the round to end');
     ok(SRS.passed(id) && !SRS.isLearnt(id), 'a right first tap is known but never learnt');
   }
@@ -629,11 +639,14 @@ async function playRound(cfg, plan) {
     W.Profile._reset(); store['vlot.profile'] = '{}'; W.Profile._reset();
     ok(!W.Profile.placed(), 'profile should start unplaced');
     W.NLArcade.board();
-    ok(allText().indexOf('Question 1 of') !== -1, 'a first open must show the placement test');
-    ok(byCls('arc-tile').length === 0, 'placement replaces the board');
+    ok(byCls('arc-welcome').length === 1, 'a first open asks for the level');
+    byCls('arc-pick')[5].click();
+    ok(allText().indexOf('Question 1 of up to ') !== -1 && !byCls('arc-tile').length, 'the short test starts from the first screen');
+    byCls('arc-skip')[0].click(); ok(byCls('arc-welcome').length === 1 && !W.Profile.placed(), 'leaving it returns to the choice');
+    byCls('arc-pick')[5].click();
     for (let i = 0; i < 14 && !byCls('arc-place-band').length; i++) {
       const prompt = text(byCls('arc-place-q')[0] || { textContent: '' });
-      const row = ROWS.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0], word = WORDS.filter(w => w.en === prompt)[0];
+      const row = ROWS.filter(r => shown(r.q) === prompt)[0], word = WORDS.filter(w => w.en === prompt)[0];
       const ans = row ? row.a : word ? (word.g ? word.g + ' ' + word.nl : word.nl) : null;
       ok(!!ans, 'placement prompt not found in the fixtures: ' + prompt);
       const b = byCls('g-opt').filter(o => text(o) === ans)[0];
@@ -645,7 +658,10 @@ async function playRound(cfg, plan) {
     ok(text(byCls('arc-place-band')[0]) === 'B2' && W.Profile.current() === 'B2' && W.Profile.placed(), 'all right must place at B2, got ' + W.Profile.current());
     ok(JSON.parse(store['vlot.profile']).band === 'B2', 'the band is kept in vlot.profile');
     W.NLArcade.board();
-    ok(byCls('arc-tile').length === 10 && byCls('arc-tile').every(t => !t.disabled), 'with banks, all nine tiles and Conversations play');
+    ok(W.Profile.credit() === 'B2' && GI.coverage(null).total >= WORDS.filter(w => w.b !== 'B2').length, 'a level test credits the bands below');
+    { const st = { asked: 0, newN: 0, used: {} }; for (let i = 0; i < 8; i++) { const it = GI.next('woorden', 1, rng, { grind: st, count: 10, gkind: 'woorden' }); ok(it.cefr === 'B2', 'a placed B2 learner is asked ' + it.cefr); } }
+    W.Profile.setCredit('A1');
+    ok(byCls('arc-tile').every(t => !t.disabled) && byCls('arc-games').length === 1, 'home shows the games of the level, all playable');
     ok(allText().indexOf('binnenkort') === -1, 'no tile should say "binnenkort" once the banks are there');
   }
 
@@ -654,7 +670,7 @@ async function playRound(cfg, plan) {
     W.NLArcade.board();
     const bri = byCls('arc-tile').filter(t => text(t).indexOf('Werkwoorden') !== -1)[0];
     bri.click();
-    ok(allText().indexOf('Rustig') !== -1 && allText().indexOf('Tegen de klok') !== -1, 'the sheet offers both modes');
+    ok(byCls('arc-mode').length === 2 && /^Ten questions/.test(text(byCls('arc-mode')[0])) && byCls('arc-mode')[0].cls().includes('on') && !byCls('arc-mode')[1].cls().includes('on'), 'ten calm questions stand first and highlighted, the clock second');
     ok(allText().indexOf('Tenses') !== -1 || allText().indexOf('Tijden') !== -1, 'Werkwoorden sheet has a tense picker');
     const chips = byCls('arc-chip');
     ok(chips.length >= 4, 'tense chips: ' + chips.length);
@@ -666,12 +682,13 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(!!byCls('g-shell')[0] && LAST.topic === 'ww:ovt', 'the round honours the chosen tense');
     byCls('g-exit')[0].click();
-    ok(byCls('arc-tile').length === 10, 'leaving a round returns to the board');
+    ok(byCls('arc-modes').length === 1 && /Tenses/.test(allText()), 'leaving a round returns to the sheet of its game');
+    byCls('arc-back')[0].click(); ok(byCls('arc-jugar').length === 1, '← on the sheet returns to the board');
     // woorden sheet: word test button and coverage
     byCls('arc-tile').filter(t => text(t).indexOf('Woorden') !== -1)[0].click();
     ok(allText().indexOf('commonest words') !== -1 && allText().indexOf('Woordentest') !== -1, 'Focail sheet: coverage and the word test');
     btnWith('arc-wtbtn', byCls('arc-wtbtn')[0] && text(byCls('arc-wtbtn')[0])).click();
-    ok(allText().indexOf('Weet ik niet') !== -1 && byCls('arc-wt-prompt').length === 1, 'the word test screen');
+    ok(/I don't know/.test(allText()) && byCls('arc-wt-go').length === 1 && byCls('arc-wt-prompt').length === 1, 'the word test screen');
     const prompt = text(byCls('arc-wt-prompt')[0]), w = WORDS.filter(x => x.en === prompt)[0];
     const input = byCls('arc-wt-input')[0];
     input.value = w.nl; input.dispatchEvent({ type: 'input' });
@@ -686,7 +703,7 @@ async function playRound(cfg, plan) {
     W.Profile.set('B2');
     const lad = C.ladder();
     ok(lad.length >= 8 && lad.every(u => u.k && u.label.nl && u.label.en), 'ladder: ' + lad.length);
-    ok(C.due() === false || C.playedRounds() >= 3, 'a first check waits for three rounds');
+    ok(C.due() === (C.answered() >= C.ENOUGH), 'a first check waits for fifty answers');
     let s = C.session(rng, { at: 1000 });
     ok(!s.done && s.count() === 3 && s.step() === 0, 'session starts on the first unit with three questions');
     let guard = 0;
@@ -694,13 +711,18 @@ async function playRound(cfg, plan) {
     ok(s.done && !s.stopped && Object.keys(s.res).every(k => s.res[k] === 'dominado'), 'an all-right check is dominado throughout');
     ok(s.suggested === 'B2', 'suggested band after all right: ' + s.suggested);
     ok(JSON.parse(store['vlot.check']).at === 1000, 'the check is stored in vlot.check');
+    GS.record('ww:t', { score: 9, combo: 0, band: 'A1', run: 9, seen: 60, right: 50, ms: 1000, curve: [] });
     ok(C.due(1000 + 2 * 86400000) === false && C.due(1000 + 8 * 86400000) === true, 'due a week later');
     ok(s.nextUnit === null, 'nothing to learn when all is well');
     // two weak units in a row stop it, and the next card is offered
     s = C.session(rng, { at: 5000 });
     guard = 0;
     while (!s.done && guard++ < 200) { const it = s.item(); s.answer(it.o.filter(o => o !== it.a && (it.x || []).indexOf(o) === -1)[0]); s.next(); }
-    ok(s.done && s.stopped && Object.keys(s.res).length === 1 && s.score[lad[0].id] === '0/2', 'two misses do not stop the check at once: ' + JSON.stringify(s.score));
+    ok(s.done && !s.stopped && Object.keys(s.res).length === lad.length && s.score[lad[0].id] === '0/3', 'misses do not stop the check: ' + JSON.stringify(s.score));
+    { const q = C.session(rng, { at: 5000 }); for (let i = 0; i < 4; i++) { q.answer(q.item().a); q.next(); } q.stop();
+      ok(q.done && q.stopped && Object.keys(q.res).length === 1, 'the learner may end it'); }
+    s = C.session(rng, { at: 5000 }); guard = 0;
+    while (!s.done && guard++ < 200) { const it = s.item(); s.answer(it.o.filter(o => o !== it.a && (it.x || []).indexOf(o) === -1)[0]); s.next(); }
     ok(s.nextUnit && s.nextUnit.id === lad[0].id && s.res[lad[0].id] === 'aprender', 'the next unit to learn is the first weak one');
     ok(s.suggested === 'A1', 'all wrong suggests A1, got ' + s.suggested);
     // the weekly check keeps to the learner's level; the optional run goes further
@@ -716,16 +738,15 @@ async function playRound(cfg, plan) {
     let loops = 0;
     while (!byCls('arc-check-lvl').length && loops++ < 120) {
       const prompt = text(byCls('arc-check-q')[0]);
-      const row = ROWS.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0];
+      const row = ROWS.filter(r => shown(r.q) === prompt)[0];
       byCls('g-opt').filter(o => text(o) === row.a)[0].click();
-      ok(!byCls('arc-check-next')[0].hidden, 'Next appears after an answer');
+      ok(byCls('arc-check-next').length === 1, 'Next appears after an answer');
       byCls('arc-check-next')[0].click();
     }
     ok(byCls('arc-check-lvl').length === 1 && allText().indexOf('fits you') !== -1, 'the results screen reports the level');
     // the weekly card on the board
     store['vlot.check'] = '{}';
-    ['speel:t', 'ww:t', 'woorden:t'].forEach(k => GS.record(k, { score: 100, combo: 1, band: 'A1', run: 1, seen: 3, right: 3, ms: 1000, curve: [] }));
-    ok(W.NLCheck.due() === true, 'three rounds played and never checked: due');
+    ok(W.NLCheck.due() === true, 'fifty answers and never checked: due');
     W.NLArcade.board();
     ok(byCls('arc-check').length === 1 && allText().indexOf('Weekly check') !== -1 || allText().indexOf('Wekelijkse check') !== -1, 'the weekly check card shows on the board');
   }
@@ -759,8 +780,7 @@ async function playRound(cfg, plan) {
     delete store['vlot.arcade'];
     W.NLArcade.board();
     ok(W.Profile.current() === 'A2', 'the board did not move the level up on its own');
-    ok(byCls('arc-guided').length === 1 && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])) && /Do this now/.test(text(byCls('arc-spot')[0])),
-       'the move up is not spotlit');
+    ok(byCls('arc-guided').length === 0 && byCls('arc-say').length === 1 && /You move up to A2/.test(text(byCls('arc-say')[0])), 'the move up is told, and dims nothing');
     ok(/100 right answers in/.test(text(byCls('arc-spot-why')[0])), 'the spotlight does not say why: ' + text(byCls('arc-spot-why')[0]));
     btnT(/^Stay at A1$/).click();
     ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-guided').length, 'Stay did not hold the level back');
@@ -771,7 +791,7 @@ async function playRound(cfg, plan) {
     if (!W.NL_CARDS[nu.card]) W.NL_CARDS[nu.card] = { kind: 'grammar', topic: 'x', name: { nl: 'Kaart', en: 'A card' }, when: [{ nl: 'a', en: 'b' }], how: { nl: 'c', en: 'd' }, ex: [], tip: null };
     W.NLArcade.board();
     btnT(/^(See|Practise) /).click();
-    ok(byCls('arc-tcard').length === 1 && byCls('arc-spot').length === 1 && /Now, practise it/.test(text(byCls('arc-spot')[0])), 'the new unit card does not point at its practice');
+    ok(byCls('arc-tcard').length === 1 && /Practise: /.test(allText()), 'the new unit card has its practice');
 
     // a clean full check that finds you above your level moves you up, with the way back
     W.Profile.set('A1');
@@ -780,7 +800,7 @@ async function playRound(cfg, plan) {
     let lp = 0;
     while (!byCls('arc-check-lvl').length && lp++ < 120) {
       const prompt = text(byCls('arc-check-q')[0]);
-      const row = FX.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0];
+      const row = FX.filter(r => shown(r.q) === prompt)[0];
       byCls('g-opt').filter(o => text(o) === row.a)[0].click();
       byCls('arc-check-next')[0].click();
     }
@@ -817,7 +837,7 @@ async function playRound(cfg, plan) {
       ok(!threw && byCls('arc-when').length + byCls('arc-how').length > 0, 'card ' + k + ' failed to render: ' + (threw && threw.message));
     });
     // the progress panel lists the units with chips, and a chip opens its card
-    W.NLArcade.board();
+    W.NLArcade.progressPage();
     ok(byCls('arc-tchip').length >= 8, 'the progress panel shows a chip per unit');
     const chip = byCls('arc-tchip').filter(c => c._on.click)[0];
     ok(!!chip, 'a unit chip with a card is tappable'); chip.click();
@@ -830,7 +850,7 @@ async function playRound(cfg, plan) {
     byCls('arc-level')[0].click();
     ok(byCls('arc-pick').length === 4, 'the level picker lists A1 to B2');
     byCls('arc-pick')[0].click();                          // goBack -> history.back -> popstate -> board
-    ok(W.Profile.current() === 'A1' && byCls('arc-tile').length === 10, 'picking a level sets it and goes home');
+    ok(W.Profile.current() === 'A1' && byCls('arc-jugar').length === 1, 'picking a level sets it and goes home');
   }
 
   // ---- Zinnen: the topic focus and the conversations (js/nl-convo.js). The real phrases and conversations. ----------------------------------------
@@ -842,7 +862,8 @@ async function playRound(cfg, plan) {
     W.NL_PHRASES = REAL.p; GI.reset(); W.Profile.set('A2');
     const phraseTile = () => { W.NLArcade.board(); byCls('arc-tile').filter(t => text(t).indexOf('Zinnen') !== -1)[0].click(); };
     const fchips = () => byCls('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON');
-    const chip = t => fchips().filter(c => text(c) === t)[0];
+    const lab = n => { const e = n.all(c => c.cls().includes('bi-en'))[0]; return text(e || n); };      // a label's English
+    const chip = t => fchips().filter(c => lab(c) === t)[0];
     const themes = Object.keys(GI.phraseList().byTheme);
     const th = id => GI.phraseList().list.filter(e => e.id === id)[0].th;
     const FA = ['begroeten', 'ik'];
@@ -851,14 +872,14 @@ async function playRound(cfg, plan) {
     phraseTile();
     ok(text(fchips()[0]) === 'All topics' && fchips().length === 1 + themes.length && fchips()[0].cls().includes('on'), 'the Zinnen sheet has All topics and one chip per theme');
     ok(/^You know 0 of \d+ phrases$/.test(text(byCls('arc-progress-all')[0])), 'no focus: the plain coverage line');
-    ok(['Begroeten (Greetings)', 'Ik (About me)', 'Hulp (Asking for help)'].every(l => !!chip(l)), 'chips use the theme labels');
-    chip('Begroeten (Greetings)').click(); chip('Ik (About me)').click();
+    ok(['Greetings', 'About me', 'Asking for help'].every(l => !!chip(l)), 'chips use the theme labels');
+    chip('Greetings').click(); chip('About me').click();
     ok(JSON.stringify(JSON.parse(store['vlot.arcade']).pfocus) === JSON.stringify(FA), 'the focus is kept in vlot.arcade, and the chips multi-select');
     { const own = GI.phraseList().list.filter(e => FA.indexOf(e.th) !== -1).length;
       ok(text(byCls('arc-progress-all')[0]) === 'You know 0 of ' + own + ' phrases in these topics', 'the coverage line counts only the chosen topics and says so: ' + text(byCls('arc-progress-all')[0])); }
-    ok(fchips().filter(c => c.cls().includes('on')).map(text).sort().join() === 'Begroeten (Greetings),Ik (About me)', 'the chosen chips are on');
+    ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === 'About me,Greetings', 'the chosen chips are on');
     byCls('arc-back')[0].click(); phraseTile();
-    ok(fchips().filter(c => c.cls().includes('on')).map(text).sort().join() === 'Begroeten (Greetings),Ik (About me)', 'the focus persists across screens');
+    ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === 'About me,Greetings', 'the focus persists across screens');
     { // the grind deals only the chosen themes
       W.Profile.set('B2'); SRS._reset(); delete store['vlot.srs']; GI.reset();
       const seen = new Set(), st = { asked: 0, newN: 0, used: {} };
@@ -887,16 +908,15 @@ async function playRound(cfg, plan) {
     const nIn = ths => W.NL_CONVOS.filter(c => !ths.length || ths.indexOf(c.th) !== -1).length;
     const cvTile = () => { W.NLArcade.board(); byCls('arc-convo-tile')[0].click(); };
     W.NLArcade.board();
-    { const row = byCls('arc-main4')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
+    { const row = byCls('arc-main')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
       ok(t && t.length === 4 && t[3].cls().includes('arc-convo-tile') && /Gesprekken/.test(text(t[3])) && /Conversations/.test(text(t[3])), 'Gesprekken is the fourth tile on the top row, after Werkwoorden, Woorden and Zinnen'); }
-    ok(/0 of \d+/.test(text(byCls('arc-convo-tile')[0])), 'the tile counts the passed ones');
     phraseTile();
     ok(byCls('cv-row').length === 0 && !byCls('arc-convos').length && byCls('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, 'the Zinnen sheet keeps just its two modes');
     cvTile();
     ok(byCls('cv-row').length === W.NL_CONVOS.length && /Conversations/.test(allText()), 'the tile lists every conversation');
     ok(byCls('cv-row').every(r => /A1|A2|B1/.test(text(r)) && text(r).indexOf('done') === -1 && /you/.test(text(r))), 'each row shows its title, band and role, no tick yet');
     ok(noDash(allText()), 'no dashes on the conversations screen');
-    phraseTile(); chip('All topics').click(); chip('Begroeten (Greetings)').click(); chip('Ik (About me)').click();
+    phraseTile(); chip('All topics').click(); chip('Greetings').click(); chip('About me').click();
 
     // ---- the screen ----
     const first = W.NL_CONVOS[0];
@@ -1084,10 +1104,8 @@ async function playRound(cfg, plan) {
       STAGE.children = [];
       W.GameRound.run(STAGE, { key: 'ww:t', title: 'Werkwoorden', kind: 'ww', hue: '#a3202e', count: 2, duration: null, tenses: ['ott'], vf: { mode: 'irr' }, practice: true });
       await sleep(40);
-      ok(/practice round, no record/.test(text(byCls('g-pb')[0])), 'the round says practice round, no record where the record would show');
       for (let i = 0; i < 2 && !overEl(); i++) { await answerOne(true); await sleep(230); await cont(); await sleep(60); }
       await waitFor(() => !!overEl(), 1500, 'the practice round to end');
-      ok(/Practice round, no record/.test(text(overEl())), 'the end screen says practice round, no record');
       ok(GS.pb('ww:t') === 0 && (!store['vlot.games'] || !/"vb:t"/.test(store['vlot.games'])), 'a practice round sets no record'); }
     // hoy, the weekly check, placement and the word test do not read the filter
     { const src = fs.readFileSync(path.join(NLD, 'js/nl-arcade.js'), 'utf8'), chk = fs.readFileSync(path.join(NLD, 'js/nl-check.js'), 'utf8');

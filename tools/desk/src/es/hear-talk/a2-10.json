@@ -1,0 +1,167 @@
+{
+ "hear": {
+  "from": "p-planes-verano",
+  "title": "Holiday plans",
+  "kind": "talk",
+  "speakersNote": "A person talks about the family's plans for the coming months.",
+  "questions": [
+   {
+    "q": "Where is the family going?",
+    "options": [
+     "To Santa Marta",
+     "To Cartagena",
+     "To the mountains"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long will they stay?",
+    "options": [
+     "One week",
+     "Two weeks",
+     "A month"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What have they already done?",
+    "options": [
+     "Booked a flat and bought train tickets",
+     "Bought bus tickets and hired a car",
+     "Booked a hotel and a tour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why will the speaker's brother be especially excited?",
+    "options": [
+     "He loves the sea",
+     "He has never been there",
+     "He will see old friends"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will they do every day?",
+    "options": [
+     "Climb in the mountains",
+     "Swim",
+     "Visit museums"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When will they go on a trip to the mountains?",
+    "options": [
+     "On the last day",
+     "If the weather is good",
+     "Only if they have time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do the family feel about this holiday?",
+    "options": [
+     "They have waited for it for years",
+     "They are not sure it is a good idea",
+     "They plan to shorten it"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-10-k1",
+  "title": "Your neighbourhood",
+  "brief": "Describe the place where you live and help a stranger or introduce a person. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?",
+    "hints": [
+     "Vivo en",
+     "Es un barrio que",
+     "Hay"
+    ],
+    "model": [
+     {
+      "x": "Vivo en las afueras de la ciudad, en un apartamento que tiene mucha luz.",
+      "en": "I live on the outskirts of the city, in a flat that gets a lot of light."
+     }
+    ]
+   },
+   {
+    "x": "¿Hay un parque por aquí?",
+    "en": "Is there a park around here?",
+    "hints": [
+     "Sí, hay un parque",
+     "Está a",
+     "donde"
+    ],
+    "model": [
+     {
+      "x": "Sí, hay un parque que está a cinco minutos. Es el lugar donde juegan los niños.",
+      "en": "Yes, there is a park five minutes away. It is the place where the children play."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde está la estación?",
+    "en": "Where is the station?",
+    "hints": [
+     "Está a",
+     "Sigue",
+     "A lo largo de"
+    ],
+    "model": [
+     {
+      "x": "A diez minutos caminando, a lo largo del río.",
+      "en": "Ten minutes on foot, along the river."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Get a stranger's attention politely and ask if he knows where the station is.",
+    "hints": [
+     "Perdone",
+     "¿sabe dónde"
+    ],
+    "model": [
+     {
+      "x": "Perdone, ¿sabe dónde está la estación?",
+      "en": "Excuse me, do you know where the station is? (usted)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a person if she minds you sitting here.",
+    "hints": [
+     "Perdona",
+     "¿te importa si"
+    ],
+    "model": [
+     {
+      "x": "Perdona, ¿te importa si me siento aquí?",
+      "en": "Excuse me, do you mind if I sit here?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Introduce your colleague, Mr Ruiz, to a customer.",
+    "hints": [
+     "Le presento a",
+     "mi colega"
+    ],
+    "model": [
+     {
+      "x": "Le presento a mi colega, el Sr. Ruiz.",
+      "en": "May I introduce my colleague, Mr Ruiz."
+     }
+    ]
+   }
+  ]
+ }
+}

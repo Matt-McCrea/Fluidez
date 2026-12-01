@@ -1,0 +1,199 @@
+{
+ "hear": {
+  "from": "p-u1-vecina",
+  "title": "Boxes on the stairs",
+  "kind": "conversation",
+  "speakersNote": "Two neighbours meet at a door in an apartment building.",
+  "questions": [
+   {
+    "q": "Who does Marcos think the woman is?",
+    "options": [
+     "A delivery person",
+     "The new neighbour",
+     "His sister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which floor does Nadia live on?",
+    "options": [
+     "The third",
+     "The second",
+     "The fourth"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is Marcos's flat placed compared with Nadia's?",
+    "options": [
+     "One floor below hers",
+     "One floor above hers",
+     "On the same floor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Nadia say no to Marcos's offer?",
+    "options": [
+     "The boxes are very light",
+     "She is already late",
+     "Her sister is coming to help"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Marcos react when she says no?",
+    "options": [
+     "He leaves without a word",
+     "He asks her to come back later",
+     "He accepts it and welcomes her"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Nadia think of Marcos at the end?",
+    "options": [
+     "He is very kind",
+     "He is rather serious",
+     "He is very young"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-01-k1",
+  "title": "Hello and who you are",
+  "brief": "Greet people, say your name, where you are from and how old you are. One or two short sentences each time.",
+  "prompts": [
+   {
+    "x": "Buenos días. ¿Cómo estás?",
+    "en": "Good morning. How are you?",
+    "hints": [
+     "Muy bien, gracias.",
+     "Bien, ¿y tú?"
+    ],
+    "model": [
+     {
+      "x": "Muy bien, gracias. ¿Y tú?",
+      "en": "Very well, thanks. And you?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Bien, ¿y tú?",
+      "en": "Good, and you?"
+     }
+    ]
+   },
+   {
+    "x": "¿Cómo te llamas?",
+    "en": "What's your name?",
+    "hints": [
+     "Me llamo ...",
+     "Soy ..."
+    ],
+    "model": [
+     {
+      "x": "Me llamo Sam. ¿Y tú?",
+      "en": "My name is Sam. And you?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Hola, soy Ana.",
+      "en": "Hello, I'm Ana."
+     }
+    ]
+   },
+   {
+    "x": "Mucho gusto. ¿De dónde eres?",
+    "en": "Nice to meet you. Where are you from?",
+    "hints": [
+     "Soy de ...",
+     "Soy de aquí"
+    ],
+    "model": [
+     {
+      "x": "Soy de Canadá.",
+      "en": "I'm from Canada."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Soy de aquí, de Bogotá. ¿Y tú?",
+      "en": "I'm from here, from Bogotá. And you?"
+     }
+    ]
+   },
+   {
+    "x": "¿Cuántos años tienes?",
+    "en": "How old are you?",
+    "hints": [
+     "Tengo ...",
+     "... años"
+    ],
+    "model": [
+     {
+      "x": "Tengo veinte años.",
+      "en": "I'm twenty."
+     }
+    ]
+   },
+   {
+    "x": "¿Cómo se llama usted?",
+    "en": "What's your name?",
+    "hints": [
+     "Me llamo ...",
+     "Mucho gusto"
+    ],
+    "model": [
+     {
+      "x": "Me llamo Laura. Mucho gusto.",
+      "en": "My name is Laura. Nice to meet you."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Hola, soy Ana.",
+      "en": "Hello, I'm Ana."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely ask a stranger where he or she is from.",
+    "hints": [
+     "¿De dónde ...?",
+     "¿Y usted?"
+    ],
+    "model": [
+     {
+      "x": "¿De dónde es usted?",
+      "en": "Where are you from?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend how he or she is.",
+    "hints": [
+     "¿Cómo ...?",
+     "¿Qué tal?"
+    ],
+    "model": [
+     {
+      "x": "¿Cómo estás?",
+      "en": "How are you?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Hola, ¿qué tal?",
+      "en": "Hi, how are you?"
+     }
+    ]
+   }
+  ]
+ }
+}

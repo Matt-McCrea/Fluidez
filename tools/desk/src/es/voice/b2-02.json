@@ -157,36 +157,35 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What has got better?",
+      "q": "What is the writer arguing for?",
       "options": [
-       "The air",
-       "The buses",
-       "The traffic"
-      ],
-      "answer": 0,
-      "x": "Es cierto que muchos llegan tarde, pero el aire mejora.",
-      "why": "El aire mejora = the air is getting better."
-     },
-     {
-      "q": "What does this mean?",
-      "options": [
-       "However, that day there are fewer accidents.",
-       "In fact, there are fewer accidents that day.",
-       "Because of that, there are fewer accidents."
-      ],
-      "answer": 1,
-      "x": "De hecho, ese día hay menos accidentes.",
-      "why": "De hecho = in fact."
-     },
-     {
-      "q": "When does the city have more than 500 km of cycle paths?",
-      "options": [
-       "In the future",
-       "In the past",
-       "Nowadays"
+       "Moving it to a weekend",
+       "Ending the car-free day",
+       "Keeping the car-free day"
       ],
       "answer": 2,
-      "x": "Actualmente, la ciudad tiene más de quinientos kilómetros de ciclorrutas.",
+      "x": "Es cierto que el día sin carro muchos llegan tarde, pero el aire mejora.",
+      "why": "Es cierto que…, pero… = it's true that…, but… The point after pero is the writer's own."
+     },
+     {
+      "q": "El día sin carro es más seguro para todos. ___, hay menos accidentes que cualquier otro día.",
+      "options": [
+       "Ahora bien",
+       "Sin embargo",
+       "De hecho"
+      ],
+      "answer": 2,
+      "why": "De hecho = in fact. The second sentence supports the first."
+     },
+     {
+      "q": "What does the second sentence say?",
+      "options": [
+       "The city has over 500 km of them now",
+       "The city is going to have 500 km more",
+       "The city in fact had 500 km all along"
+      ],
+      "answer": 0,
+      "x": "Hace treinta años casi no había ciclorrutas. Actualmente, la ciudad tiene más de quinientos kilómetros.",
       "why": "Actualmente = nowadays. Actually is de hecho or en realidad."
      },
      {
@@ -200,15 +199,14 @@
       "why": "After no solo, but = sino."
      },
      {
-      "q": "What comes first, for her?",
+      "q": "You have argued for closing the centre to cars. Now you admit that the buses aren't good enough yet. What do you write?",
       "options": [
-       "Raising prices",
-       "Better transport",
-       "Fewer cars"
+       "En resumen, los buses son la mejor alternativa.",
+       "Dicho esto, primero habría que mejorar los buses.",
+       "De hecho, los buses ya han mejorado bastante."
       ],
       "answer": 1,
-      "x": "Dicho esto, habría que mejorar el transporte primero.",
-      "why": "Dicho esto, habría que mejorar = that said, we would need to improve."
+      "why": "Dicho esto = that said. Habría que = we would need to."
      }
     ]
    },
@@ -330,22 +328,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You want to quote a study. Which one is right?",
+      "q": "The figures suggest that remote working helps, but they don't prove it. You don't want to claim too much. What do you write?",
       "options": [
-       "Un estudio muestra que el aire mejora.",
-       "Un estudio muestra de que el aire mejora.",
-       "Un estudio es mostrado que el aire mejora."
+       "Los datos apuntan en esa dirección.",
+       "Los datos no apuntan en esa dirección.",
+       "¿Quién podría negar lo que muestran los datos?"
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Apuntan en esa dirección = they point that way."
      },
      {
-      "q": "\"That said, we would need to talk to the neighbours\": ___, habría que hablar con los vecinos.",
+      "q": "___ el ruido haya bajado en toda la ciudad.",
       "options": [
-       "De hecho",
-       "Actualmente",
-       "Dicho esto"
+       "Es cierto que",
+       "No se puede afirmar que",
+       "Un estudio muestra que"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "No se puede afirmar que takes the subjunctive (haya). The other two take the indicative (ha)."
      }
     ]
    }
@@ -576,37 +576,36 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How many reasons is she going to give?",
+      "q": "You think cars should be banned from the centre. How do you begin your essay?",
+      "options": [
+       "Se podría objetar que deberían prohibirse.",
+       "Voy a defender que deberían prohibirse.",
+       "Para terminar, deberían prohibirse."
+      ],
+      "answer": 1,
+      "why": "Voy a defender que = I'm going to argue that."
+     },
+     {
+      "q": "The writer is in favour of the measure. What comes next?",
+      "options": [
+       "A request to drop the measure",
+       "Why shops don't lose in the end",
+       "More harm that shops would suffer"
+      ],
+      "answer": 1,
+      "x": "Se podría objetar que la medida perjudica al pequeño comercio.",
+      "why": "Se podría objetar que = one could object that. The writer's answer follows."
+     },
+     {
+      "q": "The writer began with: En primer lugar, el aire mejora. How many reasons are there in all?",
       "options": [
        "Two",
        "Three",
-       "She doesn't say"
+       "Four or more"
       ],
       "answer": 1,
-      "x": "Voy a defender que sí, por tres razones fundamentales.",
-      "why": "Por tres razones = for three reasons."
-     },
-     {
-      "q": "Who might lose out?",
-      "options": [
-       "Drivers",
-       "Small shops",
-       "Tourists"
-      ],
-      "answer": 1,
-      "x": "Se podría objetar que esto perjudica al pequeño comercio.",
-      "why": "Perjudicar = to harm. El pequeño comercio = small businesses."
-     },
-     {
-      "q": "Does the writer have more reasons after this one?",
-      "options": [
-       "Yes, two more",
-       "Yes, one more",
-       "No"
-      ],
-      "answer": 2,
-      "x": "Por último, el transporte público ofrece una alternativa real.",
-      "why": "Por último = lastly."
+      "x": "En segundo lugar, se pueden ampliar las aceras. Por último, hay menos ruido.",
+      "why": "En segundo lugar = secondly. Por último = lastly."
      },
      {
       "q": "What does the writer say about the concern?",
@@ -620,14 +619,13 @@
       "why": "Legítima = fair. Lo contrario = the opposite."
      },
      {
-      "q": "Which is greater, the benefits or the cost?",
+      "q": "It's the end of your essay. The measure is expensive, but well worth it. What do you write?",
       "options": [
-       "The cost",
-       "The benefits",
-       "They are equal"
+       "El costo supera con claridad los beneficios.",
+       "Los beneficios no llegan a superar el costo.",
+       "Los beneficios superan con claridad el costo."
       ],
-      "answer": 1,
-      "x": "Los beneficios superan con claridad el costo inicial.",
+      "answer": 2,
       "why": "Superar = to outweigh."
      }
     ]
@@ -758,22 +756,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You want to introduce an objection. Which one fits?",
+      "q": "___ que la medida perjudica al pequeño comercio. Sin embargo, la experiencia muestra lo contrario.",
       "options": [
-       "Voy a defender que es caro.",
-       "Se podría objetar que es caro.",
-       "En conclusión, es caro."
+       "Voy a defender",
+       "En conclusión, diré",
+       "Se podría objetar"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "Sin embargo answers it, so it's an objection: se podría objetar que."
      },
      {
-      "q": "You are about to give your last reason. How do you start?",
+      "q": "You have given your reasons and answered the objection. How do you write the last sentence?",
       "options": [
-       "Por último,",
-       "En primer lugar,",
-       "Para empezar,"
+       "En conclusión, conviene aplicarla cuanto antes.",
+       "En tercer lugar, conviene aplicarla cuanto antes.",
+       "En primer lugar, conviene aplicarla cuanto antes."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "En conclusión = in conclusion. En tercer lugar = thirdly, another reason."
      }
     ]
    }
@@ -1059,59 +1059,55 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does she think of the rice?",
+      "q": "Who is being honest here?",
       "options": [
-       "It's honest cooking",
-       "She loves it",
-       "She has had better"
-      ],
-      "answer": 1,
-      "x": "Sinceramente, es el mejor arroz con coco que he probado.",
-      "why": "Sinceramente = honestly. El mejor que he probado = the best I've had."
-     },
-     {
-      "q": "Is he going to be late?",
-      "options": [
-       "No",
-       "He already is",
-       "Probably"
+       "Tomás, with his boss",
+       "Tomás, with himself",
+       "The person saying this"
       ],
       "answer": 2,
-      "x": "Seguramente llega tarde, como siempre.",
-      "why": "Seguramente = probably."
+      "x": "Sinceramente, Tomás no sabe lo que quiere.",
+      "why": "Sinceramente, with a comma = honestly, I think that…"
      },
      {
-      "q": "What was a clever thing to do?",
+      "q": "Camilo usually comes on Sundays, but he hasn't rung this week. Your mother asks if he's coming. What do you say?",
       "options": [
-       "To send it quickly",
-       "To keep a copy",
-       "To wait a while"
+       "Definitivamente viene.",
+       "Seguramente viene.",
+       "Necesariamente viene."
       ],
       "answer": 1,
-      "x": "Inteligentemente, guardó una copia antes de enviarlo.",
-      "why": "Guardó una copia = she kept a copy."
+      "why": "Seguramente = probably. Definitivamente = definitely."
      },
      {
-      "q": "How did he speak?",
+      "q": "They offered her the job on the spot, and she asked for a day to think. You think she did well. What do you say?",
       "options": [
-       "Honestly",
-       "Briefly",
-       "Angrily"
+       "Forzosamente, pidió un día para pensarlo.",
+       "Lamentablemente, pidió un día para pensarlo.",
+       "Acertadamente, pidió un día para pensarlo."
       ],
-      "answer": 0,
-      "x": "Tomás habló sinceramente con su jefe.",
-      "why": "Habló sinceramente = he spoke honestly."
+      "answer": 2,
+      "why": "Acertadamente = rightly. Forzosamente = because she had to."
      },
      {
-      "q": "Is she happy about the flight?",
+      "q": "Tomás told his boss exactly what he thinks of him. What do you say to a friend?",
       "options": [
-       "No",
-       "Yes",
-       "It doesn't say"
+       "Le habló francamente a su jefe.",
+       "Por fortuna, le habló a su jefe.",
+       "Francamente, le habló a su jefe."
       ],
       "answer": 0,
-      "x": "Lamentablemente, el vuelo se canceló.",
-      "why": "Lamentablemente = unfortunately."
+      "why": "After the verb, francamente = in a frank way. First, with a comma, it's you who are being frank."
+     },
+     {
+      "q": "Your cousin was flying to Cali for work on the day of your party. Now she can come after all. What do you tell people?",
+      "options": [
+       "Seguramente su vuelo se canceló.",
+       "Por suerte, su vuelo se canceló.",
+       "Lamentablemente, su vuelo se canceló."
+      ],
+      "answer": 1,
+      "why": "Por suerte = luckily. Seguramente = probably."
      }
     ]
    },
@@ -1230,22 +1226,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You got there on time, and you're glad. What do you say?",
+      "q": "A client wants Wednesday, but the judge only sits on Mondays. What do you say?",
       "options": [
-       "Desgraciadamente, llegamos a tiempo.",
-       "Forzosamente, llegamos a tiempo.",
-       "Afortunadamente, llegamos a tiempo."
+       "Tiene que ser necesariamente el lunes.",
+       "Seguramente puede ser el lunes.",
+       "Afortunadamente, puede ser el lunes."
       ],
-      "answer": 2
+      "answer": 0,
+      "why": "Necesariamente = necessarily. There's no other day."
      },
      {
-      "q": "\"Wisely, she waited for the results\": which one?",
+      "q": "A journalist tried to trap her. She kept quiet, and you think that was wise. What do you say?",
       "options": [
-       "Inteligentemente, esperó los resultados.",
-       "Inteligente, esperó los resultados.",
-       "Esperó los resultados inteligentes."
+       "Respondió inteligentemente.",
+       "Inteligentemente, no respondió.",
+       "No respondió inteligentemente."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "First, with a comma = it was wise. No respondió inteligentemente = her answer wasn't clever."
      }
     ]
    }
@@ -1543,15 +1541,14 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Who wants to rent a car?",
+      "q": "Ya hablé con el dueño y parece de confianza. ___, lean bien el contrato antes de firmar.",
       "options": [
-       "Juan",
-       "The one talking",
-       "Both of them"
+       "De todos modos",
+       "Por su parte",
+       "En otras palabras"
       ],
-      "answer": 1,
-      "x": "Juan quiere ir en bus, mientras que yo prefiero alquilar un carro.",
-      "why": "Mientras que = whereas."
+      "answer": 0,
+      "why": "De todos modos = all the same."
      },
      {
       "q": "Which day is the house free?",
@@ -1565,26 +1562,25 @@
       "why": "Mejor dicho = or rather."
      },
      {
-      "q": "What does she want to know?",
+      "q": "In the middle of a work call you remember that your colleague's mother was in hospital. What do you say?",
       "options": [
-       "If Camilo has arrived",
-       "If it's certain",
-       "If he has told Camilo"
+       "Para finalizar, ¿cómo sigue tu mamá?",
+       "Por cierto, ¿cómo sigue tu mamá?",
+       "Es decir, ¿cómo sigue tu mamá?"
       ],
-      "answer": 2,
-      "x": "Por cierto, ¿ya le avisaste a Camilo?",
-      "why": "Por cierto = by the way. Avisarle = to let him know."
+      "answer": 1,
+      "why": "Por cierto = by the way. Para finalizar = to finish (formal)."
      },
      {
-      "q": "Did the airport close?",
+      "q": "What did she do?",
       "options": [
-       "No",
-       "For a few hours",
-       "Yes"
+       "She had bought them before she knew",
+       "She bought them knowing about the strike",
+       "She bought them because of the strike"
       ],
-      "answer": 0,
-      "x": "El aeropuerto funcionó con normalidad a pesar de la huelga.",
-      "why": "A pesar de la huelga = despite the strike."
+      "answer": 1,
+      "x": "Anunciaron una huelga para el lunes. Aun así, compré los tiquetes.",
+      "why": "Aun así = even so."
      },
      {
       "q": "\"Although it rained, people kept dancing\": ___ llovió, la gente siguió bailando.",
@@ -1733,39 +1729,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"This one is silk, whereas that one is cotton\": Este es de seda, ___ aquel es de algodón.",
+      "q": "La empresa ofreció un aumento del cinco por ciento. Los empleados, ___, piden un contrato fijo.",
       "options": [
-       "a pesar de",
-       "mientras que",
+       "es decir",
+       "por su parte",
        "mejor dicho"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Por su parte = for their part. Es decir would explain the first sentence again."
      },
      {
-      "q": "You said Saturday but you meant Sunday. What do you say?",
+      "q": "No solo llegó tarde, ___ se le olvidaron los documentos.",
       "options": [
-       "Mejor dicho, el domingo.",
-       "Por cierto, el domingo.",
-       "En suma, el domingo."
+       "mientras que",
+       "pero además",
+       "sino que además"
       ],
-      "answer": 0
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "El informe ya está listo. ___, prefiero revisarlo una vez más. (de todos modos)",
-      "x": "De todos modos",
-      "alts": [
-       "de todos modos"
-      ]
-     },
-     {
-      "q": "No me apetece; de todos ___, iré. (anyway)",
-      "x": "modos"
+      "answer": 2,
+      "why": "No solo…, sino que además… = not only…, but also…"
      }
     ]
    }
@@ -2075,55 +2056,53 @@
       "why": "Dijo que + subjunctive = told me to."
      },
      {
-      "q": "Was it dangerous?",
+      "q": "Your uncle knew that you meant to go alone, and told you not to. What do you say?",
       "options": [
-       "Yes",
-       "No",
-       "He didn't say"
-      ],
-      "answer": 0,
-      "x": "Me advirtió que era peligroso.",
-      "why": "Que era peligroso = that it was dangerous."
-     },
-     {
-      "q": "Did she say it was serious?",
-      "options": [
-       "Yes",
-       "Yes, twice",
-       "No"
-      ],
-      "answer": 2,
-      "x": "No dijo que fuera grave.",
-      "why": "No dijo que fuera grave = she didn't say it was serious."
-     },
-     {
-      "q": "Who should rest?",
-      "options": [
-       "The one talking",
-       "You",
-       "Someone else"
+       "Me advirtió que no había ido.",
+       "Me advirtió que no fuera.",
+       "Me advirtió que no iba."
       ],
       "answer": 1,
-      "x": "Te recomiendo que descanses más.",
-      "why": "Que descanses = that you rest."
+      "why": "Advertir que + subjunctive = to warn someone to do something. Que no iba = that he wasn't going."
      },
      {
-      "q": "What is enough?",
+      "q": "What do we know about her?",
       "options": [
-       "That you try",
-       "That you win",
-       "That you pay"
+       "She never said it was serious",
+       "She said it wasn't serious",
+       "She hid that it was serious"
       ],
       "answer": 0,
-      "x": "Basta con que lo intentes.",
-      "why": "Basta con que = it's enough that."
+      "x": "No dijo que fuera grave.",
+      "why": "No dijo que fuera = she didn't say it was. It may be serious or not."
      },
      {
-      "q": "Did your aunt have the same thing?",
+      "q": "What did don Hernán insist on?",
       "options": [
-       "Yes",
-       "No",
-       "They aren't sure"
+       "That he should pay",
+       "That we had paid",
+       "That we should pay"
+      ],
+      "answer": 2,
+      "x": "Don Hernán insistió en que pagáramos nosotros.",
+      "why": "Insistió en que pagáramos = he insisted that we pay."
+     },
+     {
+      "q": "Your daughter is afraid of coming last in the race. For you it's fine if she just has a go. What do you say?",
+      "options": [
+       "Ya basta de intentarlo.",
+       "Falta que lo intentes.",
+       "Basta con que lo intentes."
+      ],
+      "answer": 2,
+      "why": "Basta con que = it's enough that. Ya basta de = enough of."
+     },
+     {
+      "q": "When did the speaker learn about the aunt?",
+      "options": [
+       "Only now",
+       "Long ago",
+       "Not yet, it's a guess"
       ],
       "answer": 0,
       "x": "Resulta que tu tía tenía lo mismo.",
@@ -2234,27 +2213,14 @@
       "answer": 2
      },
      {
-      "q": "\"She asked me to call\": Me pidió que ___.",
+      "q": "\"I noticed that something had changed\": Noté que algo ___ cambiado.",
       "options": [
-       "llamé",
-       "llamara",
-       "llamaba"
+       "hubiera",
+       "había",
+       "haya"
       ],
-      "answer": 1
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "___ que terminemos esto antes del viernes. (faltar)",
-      "x": "Falta"
-     },
-     {
-      "q": "Espero que ___ pronto. (venir, él)",
-      "x": "venga"
+      "answer": 1,
+      "why": "Notar que gives a fact: indicative. With no: No noté que hubiera cambiado nada."
      }
     ]
    }
@@ -2480,58 +2446,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where does the figure come from?",
+      "q": "The writer is arguing against the city council. Whose figures are these?",
       "options": [
-       "The bus company",
-       "A university study",
-       "It doesn't say"
-      ],
-      "answer": 1,
-      "x": "Según un estudio de la universidad, el sesenta por ciento llega en bus.",
-      "why": "Según un estudio = according to a study."
-     },
-     {
-      "q": "What does the writer think of the objection?",
-      "options": [
-       "It's fair",
-       "It's silly",
-       "It's off the point"
-      ],
-      "answer": 0,
-      "x": "Se objeta, con razón, que esto perjudica a quienes viven lejos.",
-      "why": "Con razón = rightly."
-     },
-     {
-      "q": "Is it worth it, according to the writer?",
-      "options": [
-       "No, it costs a lot",
-       "Yes",
-       "Only if it's cheap"
-      ],
-      "answer": 1,
-      "x": "Si bien es cierto que cuesta mucho, compensa.",
-      "why": "Si bien = although. Compensa = it's worth it."
-     },
-     {
-      "q": "What has to happen too?",
-      "options": [
-       "Roads must get wider",
-       "Cars must get cheaper",
-       "Transport must get better"
+       "The writer's",
+       "The drivers'",
+       "The council's"
       ],
       "answer": 2,
-      "x": "Ahora bien, quitar espacio al carro solo funciona si el transporte mejora.",
-      "why": "Solo funciona si el transporte mejora = it only works if transport gets better."
+      "x": "Según los datos de la propia alcaldía, el sesenta por ciento del suelo es para el carro.",
+      "why": "La propia alcaldía = the council itself."
      },
      {
-      "q": "You want to give a source. Which one is right?",
+      "q": "What should a good plan do, for the writer?",
       "options": [
-       "Según la alcaldía, el tráfico es peor.",
-       "Todo el mundo sabe que el tráfico es peor.",
-       "De acuerdo en la alcaldía, el tráfico es peor."
+       "Wait until fewer people live far out",
+       "Help the people who live far out",
+       "Leave out the people who live far out"
+      ],
+      "answer": 1,
+      "x": "Se objeta que esto perjudica a quienes viven lejos. Es un problema real, y un plan que lo ignore fracasará.",
+      "why": "Un plan que lo ignore fracasará = a plan that ignores it will fail."
+     },
+     {
+      "q": "What does the writer recommend?",
+      "options": [
+       "Doing without it",
+       "Finding something cheaper",
+       "Paying for it"
+      ],
+      "answer": 2,
+      "x": "Si bien es cierto que cuesta mucho, compensa.",
+      "why": "Si bien es cierto que = although it's true that. Compensa = it's worth it."
+     },
+     {
+      "q": "Quitarle espacio al carro es una buena medida. ___, solo funciona si el transporte público mejora.",
+      "options": [
+       "Por lo tanto",
+       "Ahora bien",
+       "En conclusión"
+      ],
+      "answer": 1,
+      "why": "Ahora bien = that said. Por lo tanto = therefore."
+     },
+     {
+      "q": "What mistake does the writer warn against?",
+      "options": [
+       "Taking an effect for the cause",
+       "Treating the cause too late",
+       "Looking for only one cause"
       ],
       "answer": 0,
-      "why": "Según = according to."
+      "x": "Conviene no confundir la causa con el síntoma.",
+      "why": "Conviene no confundir = it's best not to confuse. El síntoma = the symptom."
      }
     ]
    },
@@ -2676,36 +2642,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You want to mention an objection that you think is fair. Which one fits?",
+      "q": "Your opponents say that the plan hurts people who live far out. They have a point, and you're going to answer it. What do you write?",
       "options": [
-       "Se objeta, con razón, que es caro.",
-       "Se objeta, sin razón, que es caro.",
-       "Nadie objeta que es caro."
+       "Se objeta, sin ninguna razón, que perjudica a quienes viven lejos.",
+       "Se objeta, con razón, que perjudica a quienes viven lejos.",
+       "Voy a defender que perjudica a quienes viven lejos."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Con razón = rightly. Voy a defender que = I'm going to argue that."
      },
      {
-      "q": "\"That said, it's best to wait\": ___, conviene esperar.",
+      "q": "La mitad de la calle es para el carro, pero muy poca gente lo usa. ___, conviene repartirla mejor.",
       "options": [
-       "Ahora bien",
-       "Por lo tanto",
-       "Es decir"
+       "Sin embargo",
+       "De todos modos",
+       "Por lo tanto"
       ],
-      "answer": 0
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "___ bien es cierto que cuesta dinero, el beneficio compensa.",
-      "x": "Si"
-     },
-     {
-      "q": "Por un lado es caro; por ___ lado, dura años. (on the other hand)",
-      "x": "otro"
+      "answer": 2,
+      "why": "Por lo tanto = therefore. Sin embargo = however."
      }
     ]
    }

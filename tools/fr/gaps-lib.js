@@ -118,7 +118,7 @@ function marker(list, q) {
 }
 const MARK = {
   pres: ['maintenant', 'en ce moment', "aujourd'hui", "d'habitude"],
-  imp: ['autrefois', 'jadis', "à l'époque", 'pendant que', 'souvent', 'toujours', 'chaque jour', 'tous les jours'],
+  imp: ['autrefois', 'jadis', "à l'époque", 'pendant que', 'chaque jour', 'tous les jours'],
   fut: ['demain', 'bientôt', 'plus tard', 'un jour', "l'année prochaine", 'la semaine prochaine', 'le mois prochain', 'dès que', 'après-demain', 'ce soir'],
   pc: ['hier', 'hier soir', 'ce matin', 'la semaine dernière', "l'année dernière", 'soudain', 'tout à coup'],
   cond: []
@@ -172,8 +172,12 @@ function vbTemplate(it, a, v) {
       const tr = subjTrigger(q);
       const ils = v.f.pres.ils ? v.f.pres.ils.replace(/ent$/, '') : '';
       const reg = a === ils + SUBE[p] || (p === 'nous' && a === v.f.imp.nous.replace(/ais$/, '') + '') ;
-      const w1 = tr ? `After "${low(tr)}": the subjunctive. ${reg ? `ils stem ${ils}- + -${SUBE[p]}` : V + ' is irregular'}, ${a}.` : null;
-      const w2 = reg ? `The subjunctive: ils stem ${ils}- + -${SUBE[p]}, so ${a}.` : `${V} has an irregular subjunctive: ${a}.`;
+      // nous and vous take the nous stem of the present (pren- + -ions), the others the ils stem; aller: all- + -ions
+      const nv = p === 'nous' || p === 'vous', nstem = nv ? String((v.f.pres || {}).nous || '').replace(/ons$/, '') : ils;
+      const stemTxt = nv ? `nous and vous use the nous stem: ${nstem}- + -${SUBE[p]}` : `ils stem ${ils}- + -${SUBE[p]}`;
+      const regOk = nv ? a === nstem + SUBE[p] : reg;
+      const w1 = tr ? `After "${low(tr)}": the subjunctive. ${regOk ? stemTxt : V + ' is irregular'}, ${a}.` : null;
+      const w2 = regOk ? `The subjunctive: ${stemTxt}, so ${a}.` : `${V} has an irregular subjunctive: ${a}.`;
       const wf = tr ? `Après « ${low(tr)} » : le subjonctif, ${a}.` : `Subjonctif : ${a}.`;
       return { w: fit(w1, w2), wf: fit(wf) };
     }
@@ -202,7 +206,7 @@ function vbTemplate(it, a, v) {
         wf = `Avec être, le participe s'accorde avec le sujet : ${a}.`;
         if (v.pron) { w = `Reflexive verb: être, and the participle agrees with the subject: ${a}.`; wf = `Verbe pronominal : être, accord avec le sujet : ${a}.`; }
       } else if (etreSeen && aux === 'e') {
-        w = `${V} takes être, but ${a} stays masculine singular here.`; wf = `${V} se conjugue avec être : ${a}.`;
+        w = `${cap(v.v)} takes être, but ${a} stays masculine singular here.`; wf = `${cap(v.v)} se conjugue avec être : ${a}.`;
       } else {
         w = `${pc ? 'Perfect' : 'Pluperfect'}: ${rule}, so ${a}. No agreement with avoir.`; wf = `${pc ? 'Passé composé' : 'Plus-que-parfait'} : ${a}. Pas d'accord avec avoir.`;
       }

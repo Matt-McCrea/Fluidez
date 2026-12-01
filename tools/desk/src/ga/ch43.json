@@ -486,7 +486,7 @@
     {
      "kind": "gap",
      "title": "The start of the verb",
-     "help": "Put the verb in brackets in the autonomous form.",
+     "help": "Put the verb in brackets in the autonomous form. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Níor ___ an litir sa phost riamh. (cuir)",
@@ -535,6 +535,22 @@
        "x": "lastar",
        "en": "Why isn't the fire lit every day?",
        "why": "L doesn't change."
+      },
+      {
+       "q": "Is cuimhin liom an lá a d'fhág sí an ___. (peninsula)",
+       "x": "leithinis",
+       "en": "I remember the day she left the peninsula.",
+       "why": "Peninsula: leithinis."
+      },
+      {
+       "q": "Ach d'fhoghlaim mé ___ ó na hothair. (bravery)",
+       "x": "crógacht",
+       "en": "But I learned bravery from the patients.",
+       "why": "Bravery: crógacht.",
+       "alts": [
+        "misneach",
+        "calmacht"
+       ]
       }
      ]
     },
@@ -1113,7 +1129,7 @@
     {
      "kind": "gap",
      "title": "In a longer sentence",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Sin an teach ___ rugadh m'athair. (in which)",
@@ -1165,6 +1181,18 @@
        "x": "bhfacthas",
        "en": "Do you know if the children have been seen yet?",
        "why": "After an comes bhfacthas."
+      },
+      {
+       "q": "Is é an ___ an fáth a bhfuil an scoil dúnta. (virus)",
+       "x": "víreas",
+       "en": "The virus is the reason the school is closed.",
+       "why": "Virus: víreas."
+      },
+      {
+       "q": "Bhí sí tar éis obráide, agus ní raibh ___ aici. (appetite)",
+       "x": "goile",
+       "en": "She had just had an operation, and she had no appetite.",
+       "why": "Stomach, appetite: goile."
       }
      ]
     },
@@ -1543,7 +1571,7 @@
         "Nitear an olann."
        ],
        "answer": 2,
-       "why": "Nitear means nigh."
+       "why": "Nigh becomes nitear."
       },
       {
        "q": "It's used for washing.",
@@ -1632,7 +1660,7 @@
        "q": "Ansin ___ sa sruth í. (nigh)",
        "x": "nitear",
        "en": "Then it is washed in the stream.",
-       "why": "Nitear means nigh."
+       "why": "Nigh becomes nitear."
       },
       {
        "q": "Ina dhiaidh sin ___ í. (dathaigh)",
@@ -3522,7 +3550,7 @@
    "q": "___ an t-éadach i mbosca mór gach Luan. (nigh)",
    "x": "Nitear",
    "en": "The cloth is washed in a big box every Monday.",
-   "why": "Nitear means nigh.",
+   "why": "Nigh becomes nitear.",
    "lesson": "b1-15-l3"
   },
   {
@@ -3541,7 +3569,7 @@
     "Sa bhliain 1902 bunaíodh an scoil.",
     "Bunaíodh an scoil i 1902."
    ],
-   "why": "Aíodh means two syllables.",
+   "why": "Bunaigh has two syllables, so the past is bunaíodh.",
    "lesson": "b1-15-l1"
   },
   {

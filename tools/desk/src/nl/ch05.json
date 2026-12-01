@@ -198,7 +198,11 @@
       },
       {
        "x": "Wij willen graag de rekening.",
-       "en": "We would like the bill, please."
+       "en": "We would like the bill, please.",
+       "alts": [
+        "Mogen wij de rekening?",
+        "Mogen we de rekening?"
+       ]
       },
       {
        "x": "Koffie zonder melk, graag.",
@@ -344,7 +348,12 @@
        "q": "Een thee ___ melk, graag.",
        "x": "met",
        "en": "A tea with milk, please.",
-       "why": "Met = with."
+       "why": "Met = with.",
+       "alts": [
+        "Thee met melk, graag.",
+        "Thee met melk, alstublieft.",
+        "Thee met melk, alsjeblieft."
+       ]
       },
       {
        "q": "De rekening, ___.",
@@ -430,7 +439,9 @@
        "alts": [
         "We willen graag de rekening.",
         "Wij willen de rekening, graag.",
-        "We willen de rekening, graag."
+        "We willen de rekening, graag.",
+        "Mogen wij de rekening?",
+        "Mogen we de rekening?"
        ]
       }
      ]
@@ -445,6 +456,12 @@
        "alts": [
         "Mag ik een koffie hebben?",
         "Mag ik een kopje koffie?"
+       ],
+       "chips": [
+        "mag",
+        "ik",
+        "een",
+        "koffie"
        ]
       },
       {
@@ -452,23 +469,56 @@
        "x": "Ik wil graag een thee",
        "alts": [
         "Ik wil een thee, graag."
+       ],
+       "chips": [
+        "ik",
+        "wil",
+        "graag",
+        "een",
+        "thee"
        ]
       },
       {
        "en": "I will take a glass of milk.",
-       "x": "Ik neem een glas melk"
+       "x": "Ik neem een glas melk",
+       "chips": [
+        "ik",
+        "neem",
+        "een",
+        "glas",
+        "melk"
+       ]
       },
       {
        "en": "May I have the bill?",
-       "x": "Mag ik de rekening"
+       "x": "Mag ik de rekening",
+       "chips": [
+        "mag",
+        "ik",
+        "de",
+        "rekening"
+       ]
       },
       {
        "en": "Samir wants a glass of water.",
-       "x": "Samir wil een glas water"
+       "x": "Samir wil een glas water",
+       "chips": [
+        "Samir",
+        "wil",
+        "een",
+        "glas",
+        "water"
+       ]
       },
       {
        "en": "A tea without milk.",
-       "x": "Een thee zonder melk"
+       "x": "Een thee zonder melk",
+       "chips": [
+        "een",
+        "thee",
+        "zonder",
+        "melk"
+       ]
       }
      ]
     }
@@ -1291,6 +1341,12 @@
        "x": "Vandaag koop ik kaas",
        "alts": [
         "Ik koop vandaag kaas."
+       ],
+       "chips": [
+        "vandaag",
+        "koop",
+        "ik",
+        "kaas"
        ]
       },
       {
@@ -1299,6 +1355,14 @@
        "alts": [
         "Ik koop vis op de markt",
         "Ik koop op de markt vis"
+       ],
+       "chips": [
+        "op",
+        "de",
+        "markt",
+        "koop",
+        "ik",
+        "vis"
        ]
       },
       {
@@ -1306,6 +1370,12 @@
        "x": "Kaas vind ik lekker",
        "alts": [
         "Ik vind kaas lekker"
+       ],
+       "chips": [
+        "kaas",
+        "vind",
+        "ik",
+        "lekker"
        ]
       },
       {
@@ -1313,6 +1383,12 @@
        "x": "Dan drinkt Clare koffie",
        "alts": [
         "Clare drinkt dan koffie"
+       ],
+       "chips": [
+        "dan",
+        "drinkt",
+        "Clare",
+        "koffie"
        ]
       },
       {
@@ -1320,6 +1396,12 @@
        "x": "Morgen eten wij brood",
        "alts": [
         "Wij eten morgen brood"
+       ],
+       "chips": [
+        "morgen",
+        "eten",
+        "wij",
+        "brood"
        ]
       },
       {
@@ -1327,6 +1409,12 @@
        "x": "Nu wil ik thee",
        "alts": [
         "Ik wil nu thee"
+       ],
+       "chips": [
+        "nu",
+        "wil",
+        "ik",
+        "thee"
        ]
       },
       {
@@ -1335,6 +1423,13 @@
        "alts": [
         "Samir koopt op vrijdag vis",
         "Samir koopt vis op vrijdag"
+       ],
+       "chips": [
+        "op",
+        "vrijdag",
+        "koopt",
+        "Samir",
+        "vis"
        ]
       }
      ]
@@ -1347,6 +1442,7 @@
    "id": "a1-05-story",
    "title": "A name in the bag",
    "band": "A1",
+   "recap": "In mevrouw Bos's album there is a girl in a green coat, again and again. Mevrouw Bos says she is nobody. On the back of one photo are the letters W. and L.",
    "paras": [
     [
      {
@@ -1556,121 +1652,6 @@
  ],
  "texts": [
   {
-   "id": "a1-05-t1",
-   "title": "Lunch at the Brink",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Café De Brink: koffie €2,50, thee €2,30, melk €1,80.",
-      "en": "Café De Brink: coffee €2.50, tea €2.30, milk €1.80."
-     },
-     {
-      "x": "Een broodje met kaas kost €4,50.",
-      "en": "A roll with cheese costs €4.50."
-     },
-     {
-      "x": "Een stukje appeltaart kost €3,20.",
-      "en": "A piece of apple cake costs €3.20."
-     },
-     {
-      "x": "Een glas water kost €1,50.",
-      "en": "A glass of water costs €1.50."
-     }
-    ],
-    [
-     {
-      "x": "Goedemiddag. Wat wilt u drinken?",
-      "en": "Good afternoon. What would you like to drink?",
-      "s": "Ober"
-     },
-     {
-      "x": "Een thee, graag.",
-      "en": "A tea, please.",
-      "s": "Clare"
-     },
-     {
-      "x": "Met melk?",
-      "en": "With milk?",
-      "s": "Ober"
-     },
-     {
-      "x": "Nee, zonder melk, graag.",
-      "en": "No, without milk, please.",
-      "s": "Clare"
-     },
-     {
-      "x": "Anders nog iets?",
-      "en": "Anything else?",
-      "s": "Ober"
-     },
-     {
-      "x": "Ja, een stukje appeltaart.",
-      "en": "Yes, a piece of apple cake.",
-      "s": "Clare"
-     },
-     {
-      "x": "Alstublieft, uw thee en uw appeltaart.",
-      "en": "Here you are, your tea and your apple cake.",
-      "s": "Ober"
-     },
-     {
-      "x": "Dat is dan vijf euro vijftig.",
-      "en": "That comes to five euros fifty.",
-      "s": "Ober"
-     },
-     {
-      "x": "Alstublieft. Dank u wel.",
-      "en": "Here you are. Thank you.",
-      "s": "Clare"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "het café",
-     "en": "the cafe"
-    },
-    {
-     "x": "goedemiddag",
-     "en": "good afternoon"
-    },
-    {
-     "x": "de ober",
-     "en": "the waiter"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What does Clare order?",
-     "options": [
-      "Coffee and a roll with cheese",
-      "Tea and a roll with cheese",
-      "Tea and a piece of apple cake"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Why is the total €5,50?",
-     "options": [
-      "The tea and the cake cost that together",
-      "The tea costs that, and the cake is free",
-      "Milk is added to the price"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Does Clare have milk in her tea?",
-     "accept": [
-      "no",
-      "nee",
-      "no milk",
-      "she does not"
-     ]
-    }
-   ]
-  },
-  {
    "id": "a1-05-t2",
    "title": "Samir's message",
    "band": "A1",
@@ -1766,6 +1747,152 @@
       "milk",
       "melk"
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-05-h1",
+   "title": "Prices and an order",
+   "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "A list of prices is read out, then a customer orders at a table.",
+   "paras": [
+    [
+     {
+      "x": "Café De Brink: koffie €2,50, thee €2,30, melk €1,80.",
+      "en": "Café De Brink: coffee €2.50, tea €2.30, milk €1.80."
+     },
+     {
+      "x": "Een broodje met kaas kost €4,50.",
+      "en": "A roll with cheese costs €4.50."
+     },
+     {
+      "x": "Een stukje appeltaart kost €3,20.",
+      "en": "A piece of apple cake costs €3.20."
+     },
+     {
+      "x": "Een glas water kost €1,50.",
+      "en": "A glass of water costs €1.50."
+     }
+    ],
+    [
+     {
+      "x": "Goedemiddag. Wat wilt u drinken?",
+      "en": "Good afternoon. What would you like to drink?",
+      "s": "Ober"
+     },
+     {
+      "x": "Een thee, graag.",
+      "en": "A tea, please.",
+      "s": "Clare"
+     },
+     {
+      "x": "Met melk?",
+      "en": "With milk?",
+      "s": "Ober"
+     },
+     {
+      "x": "Nee, zonder melk, graag.",
+      "en": "No, without milk, please.",
+      "s": "Clare"
+     },
+     {
+      "x": "Anders nog iets?",
+      "en": "Anything else?",
+      "s": "Ober"
+     },
+     {
+      "x": "Ja, een stukje appeltaart.",
+      "en": "Yes, a piece of apple cake.",
+      "s": "Clare"
+     },
+     {
+      "x": "Alstublieft, uw thee en uw appeltaart.",
+      "en": "Here you are, your tea and your apple cake.",
+      "s": "Ober"
+     },
+     {
+      "x": "Dat is dan vijf euro vijftig.",
+      "en": "That comes to five euros fifty.",
+      "s": "Ober"
+     },
+     {
+      "x": "Alstublieft. Dank u wel.",
+      "en": "Here you are. Thank you.",
+      "s": "Clare"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "het café",
+     "en": "the cafe"
+    },
+    {
+     "x": "goedemiddag",
+     "en": "good afternoon"
+    },
+    {
+     "x": "de ober",
+     "en": "the waiter"
+    }
+   ],
+   "questions": [
+    {
+     "q": "How much is a coffee?",
+     "options": [
+      "Two euros thirty",
+      "Two euros fifty",
+      "One euro eighty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much is a roll with cheese?",
+     "options": [
+      "Four euros fifty",
+      "Three euros twenty",
+      "One euro fifty"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is the cheapest thing on the list?",
+     "options": [
+      "Milk in a glass",
+      "A glass of water",
+      "A cup of tea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the customer drink?",
+     "options": [
+      "Tea with milk",
+      "Coffee without milk",
+      "Tea without milk"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does she eat?",
+     "options": [
+      "Apple cake",
+      "A roll with cheese",
+      "A glass of water"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How much does she pay?",
+     "options": [
+      "Five euros fifty",
+      "Six euros",
+      "Four euros fifty"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -1980,6 +2107,125 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-05-k1",
+   "title": "At the market and the cafe",
+   "brief": "You are in a cafe and at the market. Order, ask what things cost and say what you like. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Goedemiddag. Wat wilt u drinken?",
+     "en": "Good afternoon. What would you like to drink?",
+     "hints": [
+      "Een ..., graag",
+      "Ik wil graag ..."
+     ],
+     "model": [
+      {
+       "x": "Ik wil graag een thee met melk.",
+       "en": "I would like a tea with milk."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Koffie met melk, graag.",
+       "en": "Coffee with milk, please."
+      }
+     ]
+    },
+    {
+     "x": "Prima. En wilt u ook een broodje?",
+     "en": "Fine. And would you like a roll too?",
+     "hints": [
+      "Ja, ...",
+      "Graag, ..."
+     ],
+     "model": [
+      {
+       "x": "Een broodje met kaas, graag.",
+       "en": "A roll with cheese, please."
+      }
+     ]
+    },
+    {
+     "x": "Anders nog iets?",
+     "en": "Anything else?",
+     "hints": [
+      "Ja, ...",
+      "Nee, ..."
+     ],
+     "model": [
+      {
+       "x": "Een stukje kaas, alstublieft.",
+       "en": "A little piece of cheese, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Nee, dank u wel.",
+       "en": "No, thank you."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask how much the bread costs.",
+     "hints": [
+      "Hoeveel ...",
+      "Wat kost ..."
+     ],
+     "model": [
+      {
+       "x": "Hoeveel kost het brood?",
+       "en": "How much does the bread cost?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you would like two kilos of apples.",
+     "hints": [
+      "Ik wil graag ...",
+      "Twee kilo ..."
+     ],
+     "model": [
+      {
+       "x": "Ik wil graag twee kilo appels.",
+       "en": "I would like two kilos of apples."
+      }
+     ]
+    },
+    {
+     "x": "Wat eet u vandaag?",
+     "en": "What are you eating today?",
+     "hints": [
+      "Vandaag eet ik ...",
+      "Ik eet ..."
+     ],
+     "model": [
+      {
+       "x": "Vandaag eet ik kaas.",
+       "en": "Today I eat cheese."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you think cheese is tasty.",
+     "hints": [
+      "Ik vind ...",
+      "Kaas vind ik ..."
+     ],
+     "model": [
+      {
+       "x": "Ik vind kaas lekker.",
+       "en": "I like cheese."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-05-w1",
@@ -2117,7 +2363,10 @@
    "x": "Een thee met melk, graag.",
    "alts": [
     "Een thee met melk, alstublieft.",
-    "Een thee met melk, alsjeblieft."
+    "Een thee met melk, alsjeblieft.",
+    "Thee met melk, graag.",
+    "Thee met melk, alstublieft.",
+    "Thee met melk, alsjeblieft."
    ],
    "why": "Met means with.",
    "lesson": "a1-05-l1"
@@ -2227,6 +2476,12 @@
    "lesson": "a1-05-l3",
    "alts": [
     "Samir drinkt dan koffie"
+   ],
+   "chips": [
+    "dan",
+    "drinkt",
+    "Samir",
+    "koffie"
    ]
   },
   {
@@ -2263,6 +2518,14 @@
    "alts": [
     "Ik koop vis op de markt",
     "Ik koop op de markt vis"
+   ],
+   "chips": [
+    "op",
+    "de",
+    "markt",
+    "koop",
+    "ik",
+    "vis"
    ]
   }
  ]

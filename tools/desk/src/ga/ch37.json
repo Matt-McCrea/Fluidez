@@ -488,7 +488,7 @@
        "q": "___ ann leat, ach tá mé gnóthach. (téigh, mé)",
        "x": "Rachainn",
        "en": "I'd go there with you, but I'm busy.",
-       "why": "Rachaidh, rachainn."
+       "why": "The future is rachaidh, so I would is rachainn."
       },
       {
        "q": "Ní ___ sé an fhírinne. (abair)",
@@ -558,7 +558,7 @@
     {
      "kind": "gap",
      "title": "Feelings",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá muinín agam ___. (him)",
@@ -607,6 +607,18 @@
        "x": "locht",
        "en": "I am to blame.",
        "why": "The fault is on you: an locht ar."
+      },
+      {
+       "q": "Tá an ___ ar chúl an dorais. (luggage)",
+       "x": "bagáiste",
+       "en": "The luggage is behind the door.",
+       "why": "Luggage: bagáiste."
+      },
+      {
+       "q": "Tá ___ agam le haghaidh an dinnéir. (reservation)",
+       "x": "áirithint",
+       "en": "I have a reservation for dinner.",
+       "why": "Reservation: áirithint."
       }
      ]
     },
@@ -661,7 +673,7 @@
         "Rachainn ansin, ach tá faitíos orm.",
         "Rachainn ansin, ach tá eagla orm."
        ],
-       "why": "Rachaidh, rachainn."
+       "why": "The future is rachaidh, so I would is rachainn."
       },
       {
        "en": "Would you come with us?",
@@ -1108,7 +1120,7 @@
        "q": "___ bhíonn sé fliuch, fanfaimid istigh.",
        "x": "Má",
        "en": "If it's wet, we'll stay inside.",
-       "why": "Má means it may be so."
+       "why": "It may be so, so use má."
       },
       {
        "q": "___ fíor an scéal, tá brón orm.",
@@ -1151,7 +1163,7 @@
     {
      "kind": "gap",
      "title": "The verb",
-     "help": "Put the verb in brackets in the conditional.",
+     "help": "Put the verb in brackets in the conditional. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Dá ___ am agam, thabharfainn cuairt uirthi. (bí)",
@@ -1205,13 +1217,28 @@
        "q": "___ as an teach dá gcloisfinn é. (éalaigh, mé)",
        "x": "D'éalóinn",
        "en": "I'd escape from the house if I heard him.",
-       "why": "Éalóidh, d'éalóinn."
+       "why": "The future is éalóidh, so I would is d'éalóinn."
       },
       {
        "q": "Cad a ___ dá mbeifeá i m'áit? (déan, tú)",
        "x": "dhéanfá",
        "en": "What would you do if you were me?",
        "why": "Dhéanfá means you would do."
+      },
+      {
+       "q": "Bhí an ___ ina sheasamh i lár an bhóthair. (pedestrian)",
+       "x": "coisí",
+       "en": "The pedestrian was standing in the middle of the road.",
+       "why": "Pedestrian: coisí."
+      },
+      {
+       "q": "Tá an ___ i lár an bhóthair. (motorbike)",
+       "x": "gluaisrothar",
+       "en": "The motorbike is in the middle of the road.",
+       "why": "Motorbike: gluaisrothar.",
+       "alts": [
+        "rothar mótair"
+       ]
       }
      ]
     },
@@ -1723,7 +1750,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "___ thú, ní bheadh an t-airgead againn.",
@@ -1784,6 +1811,24 @@
        "x": "gcomhairle",
        "en": "You should consult the doctor.",
        "why": "To consult: dul i gcomhairle le."
+      },
+      {
+       "q": "Dá bharr sin, d'fhan an ___ sa bhaile. (crew)",
+       "x": "criú",
+       "en": "Because of that, the crew stayed at home.",
+       "why": "Crew: criú.",
+       "alts": [
+        "fhoireann"
+       ]
+      },
+      {
+       "q": "Ina dhiaidh sin phacáil an criú an ___. (small boat)",
+       "x": "báidín",
+       "en": "After that the crew packed the small boat.",
+       "why": "Small boat: báidín.",
+       "alts": [
+        "bád beag"
+       ]
       }
      ]
     },

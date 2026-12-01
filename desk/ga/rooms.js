@@ -64,7 +64,7 @@
           D.clear(res); if (!noun) { res.appendChild(D.el('p', 'muted', 'Type a noun.')); return; }
           var c = ctxOf(ctxId), w = by[noun];
           if (c.cons && vowel(noun)) { res.appendChild(D.el('p', 'muted', 'This room does not cover nouns that start with a vowel after ' + c.label.split(' ')[0] + '. Try a consonant, or another number.')); return; }
-          var r = c.res(noun, gender), line = D.el('p', 'big tx'); line.lang = 'ga'; line.innerHTML = '<span class="muted">' + D.esc(c.label.split(' (')[0]) + ' + ' + D.esc(noun) + '</span> &rarr; <b>' + D.esc(r.text) + '</b>';
+          var r = c.res(noun, gender), line = D.el('p', 'big tx'); line.lang = 'ga'; line.innerHTML = '<span class="muted">' + D.esc(c.label) + ' + ' + D.esc(noun) + '</span> &rarr; <b>' + D.esc(r.text) + '</b>';
           res.appendChild(line);
           res.appendChild(D.el('p', null, r.rule));
           res.appendChild(D.el('p', 'small muted', (w ? noun + ' means ' + w.en + '. ' : '') + 'Gender used: ' + (gender === 'f' ? 'feminine' : 'masculine') + (c.id === 'an' || c.id === 'aran' || c.id === 'leisan' ? ', and it matters here.' : ', and it does not matter here.')));
@@ -77,10 +77,11 @@
         do { w = R.pick(pool); c = R.pick(CTX); tries++; } while (c.cons && vowel(w.ga) && tries < 40);
         r = c.res(w.ga, w.g);
         var bx = D.el('div', 'rbox');
-        bx.appendChild(D.html('p', 'big tx', '<span class="muted">' + D.esc(c.label.split(' (')[0]) + '</span> + ' + D.esc(w.ga) + ' <span class="small muted">(' + D.esc(w.en) + ', ' + (w.g === 'f' ? 'feminine' : 'masculine') + ')</span>'));
+        bx.appendChild(D.html('p', 'big tx', '<span class="muted">' + D.esc(c.label) + '</span> + ' + D.esc(w.ga) + ' <span class="small muted">(' + D.esc(w.en) + ', ' + (w.g === 'f' ? 'feminine' : 'masculine') + ')</span>'));
         var inp = D.input({ label: 'Your phrase' }); bx.appendChild(inp); var fb = D.el('div', 'fb'); bx.appendChild(fb);
         var rw = D.el('div', 'row');
-        function chk() { var g = D.grade(inp.value, { x: r.text }); inp.className = 'field ' + (g.ok ? 'good' : 'bad'); fb.className = 'fb ' + (g.ok ? 'good' : 'bad'); fb.textContent = g.ok ? (g.near ? g.note : 'Right. ' + r.rule) : 'Not yet.'; }
+        var miss = 0;
+        function chk() { var g = D.grade(inp.value, { x: r.text }); if (!g.ok) miss++; inp.className = 'field ' + (g.ok ? 'good' : 'bad'); fb.className = 'fb ' + (g.ok ? 'good' : 'bad'); fb.textContent = g.ok ? (g.near ? g.note : 'Right. ' + r.rule) : miss < 2 ? 'Not yet. Try once more.' : 'Not yet. ' + r.rule; }
         rw.appendChild(D.btn('Check', 'btn primary', chk));
         rw.appendChild(D.btn('Show the answer', 'btn ghost', function () { fb.className = 'fb'; fb.textContent = r.text + '. ' + r.rule; }));
         rw.appendChild(D.btn('Next', 'btn', draw)); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') chk(); });

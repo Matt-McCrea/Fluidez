@@ -1,20 +1,19 @@
 /* ============================================================================
  * NL ARCADE: Vlot's whole application layer (ported from Fluidez js/arcade.js).
  *
- *   1. THE BOARD. A big Speel (the mix), a row of three (Werkwoorden, Woorden, Zinnen)
- *      and two rows of three grammar tiles (De of het, Woordvolgorde, Niet of geen,
- *      Meervoud en -je, Er hem ze, Vergelijken). Dutch labels with a small English line. A tile whose bank is
- *      empty says "binnenkort" and is not tappable: a missing bank never crashes.
- *   2. THE SHEET: Rustig (10 questions, no clock) or Tegen de klok (60 s),
- *      and a tense / topic picker.
- *   3. VOORTGANG: progress panel, the word test (Woordentest), the weekly
- *      check, the cards (NL_CARDS) and a placement test on first open.
+ *   1. THE HOME, short: Today, the weekly check when it is time, Play, the four main tiles, the grammar games at
+ *      the learner's level, and the pages All games, Progress and Settings. A tile whose bank is empty says
+ *      "coming soon": a missing bank never crashes. The screens all six apps share are in ../shared/shelf.js.
+ *   2. THE SHEET: ten calm questions first, or 60 seconds against the clock, and a tense / topic picker.
+ *   3. PROGRESS: the panel, the word test, the weekly check, the cards (NL_CARDS); on first open a welcome and,
+ *      for those who want it, a level test.
  *   4. A service worker of its own that looks for updates whenever the app returns.
  * Everything keeps to localStorage keys that start `vlot.`.
  * ========================================================================== */
 (function () {
-  var UI = window.UI, GS = window.GameScore, GI = window.NLItems, GC = window.NLCore;
+  var UI = window.UI, GS = window.GameScore, GI = window.NLItems, GC = window.NLCore, SH = window.Shelf;
   var T = UI.t;
+  SH.init({ lang: 'nl' });
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -23,8 +22,10 @@
     return n;
   }
   function clear(n) { while (n && n.firstChild) n.removeChild(n.firstChild); }
-  /* Strong verbs at a card's foot: one tab per verb, the tapped verb's table below.
-   * Built by the card builder from verbs.js, so it matches what the drills accept. */
+
+  /* Irregular verbs at a card's foot, as in the main Fluidez lessons: one tab per
+   * verb, the tapped verb's whole table below. Built by the card builder from
+   * verbs.js, so it matches what the drills accept. */
   function ctable(t, rich) {
     var cols = Math.max((t.head || []).length, t.rows[0].length);
     var tb = el('div', 'arc-ctable');
@@ -56,6 +57,12 @@
     return box;
   }
   function host() { return document.getElementById('stage-host'); }
+  // every screen starts at its top
+  function toTop() { try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
+  function screen() { var h = host(); clear(h); toTop(); return h; }
+  var bi = SH.title;                           // a title: English, with its Dutch beside it
+  function biEl(tag, cls, en, nl) { return bi(el(tag, cls), en, nl); }
+  function biButton(cls, en, nl, fn) { var b = button(cls, null, fn); return bi(b, en, nl); }
   function num(n) { return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function button(cls, text, fn, label) {
     var b = el('button', cls, text);
@@ -113,133 +120,143 @@
     { key: 'er', kind: 'er', hue: '#f2c318', nl: 'Er, hem, ze', en: 'Er, him, them', rule: 'er for a place or a number, hem, het and ze for things, die or dat for that one' },
     { key: 'verg', kind: 'verg', hue: '#111111', nl: 'Vergelijken', en: 'Comparing', rule: 'groot, groter dan, het grootst: bigger than and as big as' }
   ];
+  /* The grammar games, by what they train. Inside a group the ones that start lowest come first. */
+  var GROUPS = [
+    { en: 'Nouns', nl: 'Zelfstandige naamwoorden', games: ['dehet', 'mv'] },
+    { en: 'Little words', nl: 'Kleine woorden', games: ['er', 'geen'] },
+    { en: 'Sentences and describing', nl: 'Zinnen en vergelijken', games: ['volg', 'verg'] }
+  ];
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
 
-  /* ---- navigation: every ← goes to the board, and the phone's back counts ------- */
-  var VIEW = 'board';
+  /* ---- navigation ------------------------------------------------------------------
+   * NAV is the pile of screens above the board, each with the function that draws it again, so
+   * ← and the phone's back both go one screen down: from a card to the game's sheet it was opened
+   * from, from the sheet to the board. A round, the word test and the tick lists are drawn ON a
+   * screen (they are not in the pile): leaving one draws the screen under it again. */
+  var VIEW = 'board', NAV = [];
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}      // a screen starts at its top on the way back too
   var UPDATE_READY = false;                 // a new version has taken over; reload at the next board
-  function pushView(v) {
+  function pushView(v, draw) {
     VIEW = v;
+    NAV.push({ v: v, draw: draw || null });
     try { history.pushState({ arc: v }, ''); } catch (e) {}
+    toTop();
   }
+  function redraw() {
+    var top = NAV[NAV.length - 1];
+    if (!top) { board(); return; }
+    VIEW = top.v;
+    if (top.draw) top.draw(); else board();
+  }
+  function popNav() { NAV.pop(); redraw(); }
   function goBack() {
-    if (VIEW === 'board') { board(); return; }
-    try { history.back(); } catch (e) { board(); }
+    if (!NAV.length) { board(); return; }
+    VIEW = NAV[NAV.length - 1].v;
+    try { history.back(); } catch (e) { popNav(); }
   }
   if (typeof window.addEventListener === 'function') {
     window.addEventListener('popstate', function () {
+      var top = NAV[NAV.length - 1], inner = top && VIEW !== top.v;
       if (VIEW === 'round') {
         // press the round's own ✕: the one path that stops its clock and files nothing
         var x = document.querySelector && document.querySelector('.g-exit');
-        if (x) { x.click(); return; }
+        LEAVING = true;
+        if (x) x.click();
+        LEAVING = false;
       }
-      board();
+      if (inner) { try { history.pushState({ arc: top.v }, ''); } catch (e) {} redraw(); return; }
+      popNav();
     });
   }
-  function topBar(title, sub, onBack) {
+  var LEAVING = false;
+  function leaveRound() { if (!LEAVING) redraw(); }
+  function topBar(title, nl, onBack) {
     var top = el('div', 'arc-stats-top');
-    top.appendChild(button('arc-back', '←', onBack || goBack, T('Terug', 'Back')));
-    var h = el('h2', null, title);
-    top.appendChild(h);
+    top.appendChild(button('arc-back', '←', onBack || goBack, 'Back'));
+    top.appendChild(biEl('h2', null, title, nl));
     return top;
   }
 
   /* ---- the board ------------------------------------------------------------------ */
   function board() {
     if (UPDATE_READY) { location.reload(); return; }
-    VIEW = 'board';
+    VIEW = 'board'; NAV = [];
     var h = host();
     if (!h) return;
-    // first open: a placement test sets the band
-    if (window.Profile && !window.Profile.placed() && !loadArc().noPlace && placementItems().length >= 6) {
-      placement(); return;
-    }
-    clear(h);
+    // first open: the app says what it is and asks where you are starting
+    if (window.Profile && !window.Profile.placed() && !loadArc().noPlace) { welcome(); return; }
+    screen();
     autoMoveUp();
-    var wrap = el('div', 'arc');
-
-    var top = el('div', 'arc-top');
-    top.appendChild(el('div', 'arc-brand', 'Vlot'));
-    top.appendChild(button('arc-level', band() + ' ▾', levelPicker, T('Jouw niveau', 'Change level')));
-    wrap.appendChild(top);
-    var hc = hoyCard(); if (hc) wrap.appendChild(hc);
-
-    // the one thing to do next, spotlit: a move up, else the weekly check
-    var g0 = guideNode();
-    if (g0) { wrap.appendChild(g0); wrap.classList.add('arc-guided'); }
-    wrap.appendChild(speelCard(GAMES[0]));
-
-    var withConvos = !!(window.NLConvo && window.NLConvo.all().length);
-    var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
-    if (withConvos) main.appendChild(convoTile());
-    wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row3', GAMES.slice(4, 10)));
-    wrap.appendChild(progressPanel());
-
-    wrap.appendChild(el('div', 'arc-foot',
-      'Forms and glosses: English Wiktionary via kaikki.org (CC BY-SA 4.0). Word order: FrequencyWords nl, OpenSubtitles (CC BY-SA 4.0).'));
-    if (window.Voice) wrap.appendChild(window.Voice.muteControl());
-    var bl = backupLink(); if (bl) wrap.appendChild(bl);
+    var lvl = bandIx(), nov = GI.novice(), withConvos = !!(window.NLConvo && window.NLConvo.all().length);
+    var mine = [];
+    GROUPS.forEach(function (gr) {
+      gr.games.forEach(function (k) {
+        var g = gameByKey(k), sp = GI.bandSpan(g.kind);
+        if (sp && GC.bandIndex(sp[0]) <= lvl) mine.push(g);
+      });
+    });
+    var main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
+    if (withConvos) main.push(convoTile());
+    var due = playable(GAMES[0]) ? dueCount() : 0;
+    h.appendChild(SH.home({
+      brand: 'Vlot', level: band(), onLevel: function () { levelPicker(); },
+      hoy: hoyCard(), novice: nov, cards: [guideNode()],
+      play: { en: 'Play', foreign: 'Speel', hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
+        text: nov ? 'Words, phrases and the present' : 'A bit of everything',
+        note: due ? due + ' to go over' : nov ? '' : 'Verbs, words, phrases and grammar' },
+      main: main,
+      games: mine.map(function (g) { return tileOf(g, true); }),
+      rows: [SH.row('All games', String(GAMES.length - 4) + ' grammar games', function () { allGames(); }),
+        SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }),
+        SH.row('Settings', 'voice, tones, backup', function () { settings(); })]
+    }));
+  }
+  // what is due today, words, phrases and sentences together
+  function dueCount() {
+    var n = 0, S = window.SRS, s = {}, td = S.today();
+    try { s = JSON.parse(localStorage.getItem(S.KEY)) || {}; } catch (e) {}
+    Object.keys(s).forEach(function (id) { var c = s[id]; if (c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
+    return n;
+  }
+  function tileOf(g, badge) {
+    var sp = badge ? GI.bandSpan(g.kind) : null;
+    return { en: g.en, foreign: g.nl, hue: g.hue, soon: !playable(g), on: function () { sheet(g); },
+      bands: sp ? (sp[0] === sp[1] ? sp[0] : sp[0] + ' to ' + sp[1]) : null, above: !!(sp && GC.bandIndex(sp[0]) > bandIx()) };
+  }
+  function allGames(noPush) {
+    if (noPush) VIEW = 'all'; else pushView('all', function () { allGames(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('All games', 'Alle spellen'));
+    wrap.appendChild(el('p', 'arc-sub', 'Every game plays at every level. The tag says what it covers.'));
+    GROUPS.forEach(function (gr) {
+      wrap.appendChild(bi(el('h3', 'arc-grp'), gr.en, gr.nl));
+      wrap.appendChild(SH.tiles('arc-games', gr.games.map(function (k) { return tileOf(gameByKey(k), true); })));
+    });
     h.appendChild(wrap);
   }
-
-  function tileRow(cls, games) {
-    var grid = el('div', cls);
-    games.forEach(function (g) {
-      var mk = shelfStats(g), p = mk.p;
-      var ok = playable(g);
-      var tile = el('button', 'arc-tile');
-      tile.type = 'button';
-      tile.style.setProperty('--g', g.hue);
-      if (!ok) tile.disabled = true;
-      tile.appendChild(el('span', 'arc-name', g.nl));
-      tile.appendChild(el('span', 'arc-en', g.en));
-      if (!ok) {
-        tile.appendChild(el('span', 'arc-soon', 'binnenkort'));
-        tile.appendChild(el('span', 'arc-pb-k', 'coming soon'));
-      } else {
-        tile.appendChild(el('span', 'arc-pb' + (p.pb ? '' : ' none'), p.pb ? num(p.pb) : 'no record'));
-        if (p.pb) tile.appendChild(el('span', 'arc-pb-k', mk.label ? 'record · ' + mk.label : 'record'));
-        if (p.scores.length > 1) tile.appendChild(spark(p.scores, g.hue, 120, 20));
-        tile.addEventListener('click', function () { sheet(g); });
-        if (p.plays) {
-          var data = button('arc-data', '≡', function (e) { e.stopPropagation(); stats(mk.g); }, 'Stats: ' + g.en);
-          tile.appendChild(data);
-        }
-      }
-      grid.appendChild(tile);
-    });
-    return grid;
+  function progressPage(noPush) {
+    if (noPush) VIEW = 'progress'; else pushView('progress', function () { progressPage(true); });
+    var h = screen(), wrap = el('div', 'arc-stats');
+    wrap.appendChild(topBar('Progress', 'Voortgang'));
+    wrap.appendChild(progressPanel());
+    h.appendChild(wrap);
   }
+  function settings(noPush) {
+    if (noPush) VIEW = 'settings'; else pushView('settings', function () { settings(true); });
+    var h = screen();
+    h.appendChild(SH.settings({ top: topBar('Settings', 'Instellingen'), voice: true, tones: GS,
+      rows: [SH.row('Your level', band(), function () { levelPicker(); }), window.Backup ? SH.row('Backup', '', backupOpen) : null],
+      foot: 'Forms and glosses: English Wiktionary via kaikki.org (CC BY-SA 4.0). Word order: FrequencyWords nl, OpenSubtitles (CC BY-SA 4.0).' }));
+  }
+
+
 
   /* ---- records per shape (one for each clock mode) ---------------------------------- */
   function modeKey(g, m) { return g.key + ':' + m; }
-  function shelfStats(g) {
-    var pc = GS.profileOf(modeKey(g, 'c')), pt = GS.profileOf(modeKey(g, 't'));
-    var useT = !pc.plays && pt.plays;
-    var p = useT ? pt : pc;
-    p = Object.assign({}, p, { plays: pc.plays + pt.plays });
-    var sg = { key: modeKey(g, useT ? 't' : 'c'), nl: g.nl, en: g.en, rule: g.rule, hue: g.hue };
-    return { p: p, g: sg, label: p.pb ? (useT ? '10' : '60 s') : null };
-  }
 
-  function speelCard(g) {
-    var mk = shelfStats(g), ok = playable(g);
-    var c = el('button', 'arc-jugar');
-    c.type = 'button';
-    c.style.setProperty('--g', g.hue);
-    if (!ok) c.disabled = true;
-    c.appendChild(el('span', 'arc-jugar-k', g.nl));
-    c.appendChild(el('span', 'arc-jugar-t', g.en + ': a bit of everything'));
-    c.appendChild(el('span', 'arc-jugar-s', !ok ? 'binnenkort · coming soon'
-      : mk.p.pb ? 'record ' + num(mk.p.pb) + ' · ' + mk.label : 'Verbs, words, phrases and grammar'));
-    if (ok) c.addEventListener('click', function () { sheet(g); });
-    return c;
-  }
 
   /* ---- the sheet: which mode, and which tenses or topics ----------------------------- */
-  function lastMode() { var a = loadArc(); return a.mode === 't' || a.mode === 'c' ? a.mode : 't'; }
   function chosen(key) { var a = loadArc(); return (a.sel && a.sel[key]) || []; }
   function saveChosen(key, ts) { var a = loadArc(); a.sel = a.sel || {}; a.sel[key] = ts; saveArc(a); }
   function chosenWordTheme() {
@@ -290,25 +307,28 @@
     if (!window.NLCheck) return [];
     return window.NLCheck.UNITS.filter(function (u) {
       return u.k === g.kind && GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; });
-    });
+    }).filter(function (u, i, all) { return u.t != null || all.length === 1; });   // a whole-game unit is not a topic chip
   }
+  var GENERAL = {};                         // cards of a whole game, beside the one each topic has
   function hasCard(k) { var c = window.NL_CARDS; return !!(c && k && c[k]); }
 
   function sheet(g, noPush) {
-    if (noPush) VIEW = 'sheet'; else pushView('sheet');
-    var h = host();
-    clear(h);
+    if (noPush) VIEW = 'sheet'; else pushView('sheet', function () { sheet(g, true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.style.setProperty('--g', g.hue);
-    wrap.appendChild(topBar(g.nl));
-    wrap.appendChild(el('p', 'arc-sub', g.en + '. ' + g.rule));
+    wrap.appendChild(topBar(g.en, g.nl));
+    wrap.appendChild(el('p', 'arc-sub', g.rule));
+    var gspan = GI.GRAMMAR_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
+    if (g.kind === 'speel' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'));
+    if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
     var units = unitsFor(g), vfPaint = null, modeBtns = [];
     if (units.length > 1) {
-      wrap.appendChild(el('div', 'arc-group', g.kind === 'ww' ? T('Tijden', 'Tenses') : T('Onderwerpen', 'Topics')));
+      wrap.appendChild(g.kind === 'ww' ? biEl('div', 'arc-group', 'Tenses', 'Tijden') : biEl('div', 'arc-group', 'Topics', 'Onderwerpen'));
       var chips = el('div', 'arc-chips');
       var sel = chosen(g.key), byKey = {};
-      var all = button('arc-chip', T('Alles', 'All of them'));
+      var all = button('arc-chip', 'All of them');
       var paint = function () {
         all.classList.toggle('on', !sel.length);
         Object.keys(byKey).forEach(function (k) { byKey[k].classList.toggle('on', sel.indexOf(k) !== -1); });
@@ -318,7 +338,7 @@
       chips.appendChild(all);
       units.forEach(function (u) {
         var key = u.t;
-        var b = button('arc-chip', T(u.label.nl, u.label.en), function () {
+        var b = biButton('arc-chip', u.label.en, u.label.nl, function () {
           var i = sel.indexOf(key);
           if (i === -1) sel.push(key); else sel.splice(i, 1);
           saveChosen(g.key, sel); paint();
@@ -334,15 +354,26 @@
       paint();
       wrap.appendChild(chips);
     } else if (units.length === 1 && hasCard(units[0].card)) {
-      wrap.appendChild(button('arc-wtbtn', T('Lees de kaart', 'Read the card'), function () { cardScreen(units[0].card, units[0]); }));
+      wrap.appendChild(button('arc-wtbtn', 'Read the card', function () { cardScreen(units[0].card, units[0]); }));
+    }
+    // the cards of the whole game, beside the one each topic has
+    var general = (GENERAL[g.kind] || []).filter(hasCard);
+    if (units.length > 1 && general.length) {
+      wrap.appendChild(el('div', 'arc-group', general.length > 1 ? 'The whole of it: cards' : 'The whole of it: a card'));
+      var gchips = el('div', 'arc-chips');
+      general.forEach(function (k) {
+        var gc = window.NL_CARDS[k];
+        gchips.appendChild(biButton('arc-chip', gc.name.en, gc.name.nl, function () { cardScreen(k, null, false, g); }));
+      });
+      wrap.appendChild(gchips);
     }
 
     if (g.kind === 'ww' && window.NL_IRREG) {
-      wrap.appendChild(el('div', 'arc-group', T('Welke werkwoorden', 'Which verbs')));
+      wrap.appendChild(el('div', 'arc-group', 'Which verbs'));
       var vf = loadVF(), showAll = false;
       var mrow = el('div', 'arc-chips arc-vf-modes'), mby = {};
-      [['all', 'Alle', 'All'],['irr', 'Onregelmatig', 'Irregular'],['reg', 'Regelmatig', 'Regular']].forEach(function (m) {
-        mby[m[0]] = button('arc-chip', T(m[1], m[2]), function () { vf.m = m[0]; saveVF(vf); vfPaint(); });
+      [['all', 'All'],['irr', 'Irregular'],['reg', 'Regular']].forEach(function (m) {
+        mby[m[0]] = button('arc-chip', m[1], function () { vf.m = m[0]; saveVF(vf); vfPaint(); });
         mrow.appendChild(mby[m[0]]);
       });
       wrap.appendChild(mrow);
@@ -402,9 +433,9 @@
       var fthemes = Object.keys(GI.phraseList().byTheme)
         .sort(function (a, b) { return knownThemeLabel(a) < knownThemeLabel(b) ? -1 : knownThemeLabel(a) > knownThemeLabel(b) ? 1 : 0; });
       if (fthemes.length > 1) {
-        wrap.appendChild(el('div', 'arc-group', T('Onderwerpen om op te letten', 'Topics to focus on')));
+        wrap.appendChild(biEl('div', 'arc-group', 'Topics to focus on', 'Onderwerpen'));
         var fchips = el('div', 'arc-chips arc-focus-chips'), fby = {};
-        var fall = button('arc-chip', T('Alle onderwerpen', 'All topics'));
+        var fall = button('arc-chip', 'All topics');
         var paintF = function () {
           fall.classList.toggle('on', !pfocus.length);
           Object.keys(fby).forEach(function (k) { fby[k].classList.toggle('on', pfocus.indexOf(k) !== -1); });
@@ -414,7 +445,7 @@
         var mine = myPhrases();
         if (mine.length) fthemes.unshift('mine');
         fthemes.forEach(function (t) {
-          fby[t] = button('arc-chip', t === 'mine' ? 'My phrases (' + mine.length + ')' : knownThemeLabel(t), function () {
+          fby[t] = biButton('arc-chip', t === 'mine' ? 'My phrases (' + mine.length + ')' : knownThemeLabel(t), t === 'mine' ? '' : GI.themeName(t, true).nl, function () {
             var i = pfocus.indexOf(t);
             if (i === -1) pfocus.push(t); else pfocus.splice(i, 1);
             saveFocus(pfocus); paintF(); paintCov();
@@ -426,6 +457,7 @@
       }
       wrap.appendChild(button('arc-wtbtn', 'Choose your own phrases', function () { knownScreen(g, true); }));
       wrap.appendChild(button('arc-wtbtn', 'Tick the phrases you know', function () { knownScreen(g); }));
+      earlierRow(wrap, g);
     }
 
     if (g.key === 'woorden') {
@@ -439,78 +471,65 @@
       };
       paintProgress();
       wrap.appendChild(prog);
-      wrap.appendChild(button('arc-wtbtn', 'Woordentest · Already know Dutch? Mark the words you know', function () { wordTest(g); }));
+      earlierRow(wrap, g);
+      wrap.appendChild(biButton('arc-wtbtn', 'Word test: type the words you know', 'Woordentest', function () { wordTest(g); }));
       wrap.appendChild(el('p', 'arc-sub arc-wtsub',
-        'Type each word, with no clock. The ones you get right are never asked again.'));
+        'No clock. The ones you get right are never asked again.'));
       var themes = GI.grindThemes();
       if (themes.length) {
-        wrap.appendChild(el('div', 'arc-group', T('Thema', 'Theme')));
+        wrap.appendChild(biEl('div', 'arc-group', 'Theme', 'Thema'));
         var tchips = el('div', 'arc-chips'), tby = {};
         var paintT = function () { Object.keys(tby).forEach(function (k) { tby[k].classList.toggle('on', k === (wt || '')); }); };
-        var tchip = function (id, label) {
-          tby[id] = button('arc-chip', label, function () { wt = id; saveWordTheme(id); paintT(); paintProgress(); });
+        var tchip = function (id, label, nl) {
+          tby[id] = biButton('arc-chip', label, nl, function () { wt = id; saveWordTheme(id); paintT(); paintProgress(); });
           tchips.appendChild(tby[id]);
         };
-        tchip('', 'Commonest');
-        themes.sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) { tchip(t.id, t.label); });
+        tchip('', 'Commonest at your level');
+        themes.sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) { tchip(t.id, t.label, t.nl); });
         paintT();
         wrap.appendChild(tchips);
       }
     }
 
-    var last = lastMode();
-    var modes = el('div', 'arc-modes');
-    var mode = function (m, nl, en, note) {
-      var b = el('button', 'arc-mode' + (m === last ? ' on' : ''));
-      b.type = 'button';
-      b.appendChild(el('b', null, nl));
-      b.appendChild(el('span', null, en + ' · ' + note));
-      b.addEventListener('click', function () { startShelf(g, m); });
-      modes.appendChild(b); modeBtns.push(b);
-    };
-    mode('t', 'Rustig', '10 questions', 'no clock; speed only adds points');
-    mode('c', 'Tegen de klok', '60 s', 'the clock stops when you lock the phone');
-    wrap.appendChild(modes);
+    var plays = GS.profileOf(modeKey(g, 't')).plays + GS.profileOf(modeKey(g, 'c')).plays;
+    if (plays) wrap.appendChild(button('arc-wtbtn', 'Your rounds', function () { stats(g); }));
+    var best = GS.pb(modeKey(g, 'c'));
+    var start = SH.start({ calm: function () { startShelf(g, 't'); }, clock: function () { startShelf(g, 'c'); }, best: best ? num(best) : '' });
+    modeBtns = start.buttons;
+    wrap.appendChild(start);
     h.appendChild(wrap);
     if (vfPaint) vfPaint();
   }
   /* Conversations: the fourth tile on the top row. Every example conversation, with its voices. */
-  var CONVO_HUE = '#f2c318';
+  var CONVO_HUE = '#d1291f';
   function convoTile() {
     var C = window.NLConvo, all = C.all(), done = all.filter(function (c) { return C.passes(c.id) > 0; }).length;
-    var tile = el('button', 'arc-tile arc-convo-tile');
-    tile.type = 'button';
-    tile.style.setProperty('--g', CONVO_HUE);
-    tile.appendChild(el('span', 'arc-name', 'Gesprekken')); tile.appendChild(el('span', 'arc-en', 'Conversations'));
-    tile.appendChild(el('span', 'arc-pb' + (done ? '' : ' none'), done + ' of ' + all.length));
-    tile.appendChild(el('span', 'arc-pb-k', 'passed'));
-    tile.addEventListener('click', function () { convoScreen(); });
-    return tile;
+    return { en: 'Conversations', foreign: 'Gesprekken', hue: CONVO_HUE, cls: 'arc-convo-tile', on: function () { convoScreen(); },
+      note: done ? done + ' of ' + all.length + ' passed' : null };
   }
   function convoScreen(noPush) {
-    if (noPush) VIEW = 'convos'; else pushView('convos');
-    var h = host(); clear(h);
+    if (noPush) VIEW = 'convos'; else pushView('convos', function () { convoScreen(true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
     wrap.style.setProperty('--g', CONVO_HUE);
-    wrap.appendChild(topBar('Conversations', null, goBack));
+    wrap.appendChild(topBar('Conversations', 'Gesprekken', goBack));
     wrap.appendChild(el('p', 'arc-sub', 'Example dialogues with voices. Listen to the conversation, then practise your part.'));
     var box = el('div', 'cv-sheet');
-    window.NLConvo.section(box, [], function () { convoScreen(true); }, function (v) { VIEW = v; });
+    window.NLConvo.section(box, [], function () { convoScreen(true); }, function (v) { VIEW = v === 'sheet' ? 'convo' : v; toTop(); });
     wrap.appendChild(box);
     h.appendChild(wrap);
   }
 
   function startShelf(g, m, extra) {
-    var a = loadArc(); a.mode = m; saveArc(a);
-    VIEW = 'round';                       // the sheet owns the history entry; a round shares it
-    var cfg = { key: modeKey(g, m), title: g.nl, kind: g.kind, hue: g.hue, onExit: board };
+    VIEW = 'round';                       // drawn on the sheet's entry: leaving it draws the sheet again
+    var cfg = { key: modeKey(g, m), title: g.en, kind: g.kind, hue: g.hue, onExit: leaveRound };
     if (m === 't') { cfg.count = 10; cfg.duration = null; } else cfg.duration = 60000;
     var sel = chosen(g.key);
     if (sel.length) { if (g.kind === 'ww') cfg.tenses = sel; else cfg.topics = sel; }
     var vfa = activeVF(g);
     if (vfa) { cfg.vf = vfa; cfg.practice = true; }           // Which verbs: a practice round, never a record
     if (g.key === 'woorden') { var wth = chosenWordTheme(); if (wth) cfg.theme = wth; }
-    if (g.key === 'zinnen' && focusThemes(chosenFocus()).length) cfg.themes = focusThemes(chosenFocus());     // the Speel mix ignores the focus
+    if (g.key === 'zinnen' && focusThemes(chosenFocus()).length) cfg.themes = focusThemes(chosenFocus());     // the Imir mix ignores the focus
     if (extra) Object.keys(extra).forEach(function (k) { cfg[k] = extra[k]; });
     window.GameRound.run(host(), cfg);
   }
@@ -519,107 +538,28 @@
     var nl = loadArc(); if (nl.guideUnit === u.id) { delete nl.guideUnit; saveArc(nl); }
     var g = GAMES.filter(function (x) { return x.kind === u.k; })[0];
     if (!g) return;
+    // the round goes back to the game's sheet, so a card under it gives its place to the sheet
+    var under = false;
+    while (NAV.length && NAV[NAV.length - 1].v === 'card') { NAV.pop(); under = true; }
+    if (!NAV.length || NAV[NAV.length - 1].v !== 'sheet') {
+      var entry = { v: 'sheet', draw: function () { sheet(g, true); } };
+      if (under) NAV.push(entry); else pushView(entry.v, entry.draw);
+    }
     VIEW = 'round';
-    var cfg = { key: modeKey(g, 't'), title: g.nl, kind: g.kind, hue: g.hue, onExit: board, count: 10, duration: null };
+    var cfg = { key: modeKey(g, 't'), title: g.en, kind: g.kind, hue: g.hue, onExit: leaveRound, count: 10, duration: null };
     if (u.t) { if (g.kind === 'ww') cfg.tenses = [u.t]; else cfg.topics = [u.t]; }
     window.GameRound.run(host(), cfg);
   }
 
   /* ---- TRIAIL FOCAL: the word test --------------------------------------------------
-   * Endless, no clock, no score: one word at a time down the frequency list, the
-   * English shown, the Dutch typed. Right = permanently learnt. "Weet ik niet"
-   * or wrong = the answer for a moment and the word enrolled as new. */
+   * Right = permanently learnt. Nearly (a fada), wrong or "I don't know" = the answer shown until Next, and the
+   * word enrolled as new. The screen is shared/shelf.js's. */
   function wordTest(g) {
-    var h = host();
     VIEW = 'wtest';
-    var arc = loadArc(), wt = arc.wordTest || {};
-    var pos = wt.pos || 0, marked = wt.marked || 0, session = 0;
-    var cur = null, locked = false, timer = null, vbtn = null;
-    var persist = function () { var a = loadArc(); a.wordTest = { pos: pos, marked: marked }; saveArc(a); };
-    clear(h);
-    var wrap = el('div', 'arc-stats arc-wt');
-    wrap.style.setProperty('--g', g.hue);
-    var top = el('div', 'arc-stats-top');
-    var fin = button('arc-back', T('Klaar', 'Finish'));
-    top.appendChild(fin);
-    top.appendChild(el('h2', null, 'Triail focal'));
-    wrap.appendChild(top);
-    var count = el('p', 'arc-sub arc-wt-count');
-    var rankEl = el('div', 'arc-wt-rank');
-    var promptEl = el('div', 'arc-wt-prompt');
-    var input = el('input', 'g-input arc-wt-input');
-    input.type = 'text'; input.autocomplete = 'off'; input.autocapitalize = 'off'; input.spellcheck = false;
-    input.enterKeyHint = 'go'; input.setAttribute('aria-label', 'Jij');
-    var fb = el('div', 'arc-wt-fb');
-    var idk = button('arc-wtbtn arc-wt-idk', 'Weet ik niet');
-    wrap.appendChild(count); wrap.appendChild(rankEl); wrap.appendChild(promptEl);
-    wrap.appendChild(input);
-    wrap.appendChild(UI.accentBar(function () { return input; }));
-    wrap.appendChild(fb); wrap.appendChild(idk);
-    h.appendChild(wrap);
-
-    var paintCount = function () { count.textContent = num(marked) + ' marked as known so far'; };
-    var sfx = function (k) { try { if (GS && GS.sfx) GS.sfx(k); } catch (e) {} };
-    function next() {
-      clearTimeout(timer);
-      if (VIEW !== 'wtest') return;                // left by the back gesture
-      locked = false; fb.textContent = ''; fb.className = 'arc-wt-fb';
-      if (vbtn && vbtn.parentNode) vbtn.parentNode.removeChild(vbtn);
-      vbtn = null;
-      input.value = ''; input.className = 'g-input arc-wt-input'; input.disabled = false;
-      var n = GI.wordTestNext(pos);
-      paintCount();
-      if (!n) { cur = null; promptEl.textContent = 'You have reached the end of the list.'; rankEl.textContent = ''; input.hidden = true; idk.hidden = true; return; }
-      cur = n; pos = n.pos;
-      persist();
-      rankEl.textContent = 'word ' + num(n.rank) + ' of ' + num(n.total);
-      promptEl.textContent = n.e.en;
-      try { input.focus(); } catch (e) {}
-    }
-    function right() {
-      if (locked || !cur) return; locked = true;
-      GI.wordTestRight(cur.e);
-      marked++; session++; pos = cur.pos + 1;
-      input.classList.add('right'); fb.textContent = '✓'; fb.className = 'arc-wt-fb good';
-      if (window.Voice) window.Voice.auto(cur.e.full);
-      sfx('good'); persist(); paintCount();
-      timer = setTimeout(next, 350);
-    }
-    function miss() {
-      if (locked || !cur) return; locked = true;
-      GI.wordTestMiss(cur.e);
-      pos = cur.pos + 1;
-      input.classList.add('wrong'); input.disabled = true;
-      fb.textContent = cur.e.full; fb.className = 'arc-wt-fb bad';
-      if (window.Voice) { window.Voice.auto(cur.e.full); vbtn = window.Voice.button(cur.e.full); wrap.appendChild(vbtn); }
-      sfx('wrong'); persist();
-      timer = setTimeout(next, 1600);
-      fb.onclick = function () { fb.onclick = null; next(); };
-    }
-    input.addEventListener('input', function () {
-      if (locked || !cur) return;
-      if (GI.wordTestGrade(cur.e, input.value) === 'good') right();
-    });
-    input.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' || locked || !cur) return;
-      e.preventDefault();
-      if (!input.value.trim()) return;
-      if (GI.wordTestGrade(cur.e, input.value) === 'good') right(); else miss();
-    });
-    idk.addEventListener('click', miss);
-    fin.addEventListener('click', function () {
-      clearTimeout(timer); persist();
-      clear(h);
-      var sw = el('div', 'arc-stats arc-wt');
-      sw.style.setProperty('--g', g.hue);
-      sw.appendChild(el('h2', null, 'Triail focal'));
-      sw.appendChild(el('p', 'arc-wt-sum', session === 0 ? 'You did not mark any this time.'
-        : 'You marked ' + num(session) + (session === 1 ? ' word' : ' words') + ' as known.'));
-      sw.appendChild(el('p', 'arc-sub', 'Altogether ' + num(marked) + '. The rest are in Woorden, to learn.'));
-      sw.appendChild(button('arc-wtbtn', 'Back to Woorden', function () { sheet(g, true); }));
-      h.appendChild(sw);
-    });
-    next();
+    SH.wordTest({ screen: screen, hue: g.hue, foreign: 'Woordentest', live: function () { return VIEW === 'wtest'; },
+      GI: GI, UI: UI, start: GI.bandStart(band()), fromStart: bandIx() > 0, text: function (e) { return e.full; },
+      store: { load: function () { return loadArc().wordTest || {}; }, save: function (o) { var a = loadArc(); a.wordTest = o; saveArc(a); } },
+      sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw });
   }
 
   /* ---- DO DHUL CHUN CINN: the progress panel --------------------------------------------- */
@@ -637,7 +577,7 @@
     b.type = 'button';
     b.setAttribute('data-s', status);
     b.appendChild(el('i', 'arc-tdot'));
-    b.appendChild(el('span', null, T(u.label.nl, u.label.en)));
+    b.appendChild(biEl('span', null, u.label.en, u.label.nl));
     b.setAttribute('aria-label', u.label.en + ', ' + STATUS_TEXT[status]);
     if (onTap) b.addEventListener('click', onTap);
     return b;
@@ -651,24 +591,22 @@
     var C = window.NLCheck;
     var pr = C.progress();
     var panel = el('section', 'arc-prog');
-    panel.appendChild(el('div', 'arc-group', 'Voortgang'));
-    panel.appendChild(el('div', 'arc-prog-en', 'Your progress'));
 
     var w = pr.words;
     var rw = el('button', 'arc-prow');
     rw.type = 'button';
-    rw.appendChild(el('span', 'arc-prow-k', 'Woorden'));
-    rw.appendChild(el('span', 'arc-prow-v', w.of ? GI.thousands(w.n) + ' of ' + GI.thousands(w.of) : 'binnenkort'));
-    rw.appendChild(bar(w.n, w.of, '#a26bd1'));
-    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words · by theme ›' : 'words are on the way'));
-    rw.addEventListener('click', wordsDetail);
+    rw.appendChild(biEl('span', 'arc-prow-k', 'Words', 'Woorden'));
+    rw.appendChild(el('span', 'arc-prow-v', w.of ? GI.thousands(w.n) + ' of ' + GI.thousands(w.of) : 'coming soon'));
+    rw.appendChild(bar(w.n, w.of, '#1d4fa8'));
+    rw.appendChild(el('span', 'arc-prow-s', w.of ? 'the ' + GI.thousands(w.of) + ' commonest words' + (w.met ? ' · ' + GI.thousands(w.met) + ' more met' : '') + ' · by theme ›' : 'words are on the way'));
+    rw.addEventListener('click', function () { wordsDetail(); });
     panel.appendChild(rw);
 
     var rv = el('div', 'arc-prow');
-    rv.appendChild(el('span', 'arc-prow-k', 'Grammatica'));
+    rv.appendChild(biEl('span', 'arc-prow-k', 'Grammar', 'Grammatica'));
     rv.appendChild(el('span', 'arc-prow-v', pr.verbs + (pr.verbs === 1 ? ' verb known' : ' verbs known') + ' · tenses and grammar'));
     var chips = el('div', 'arc-tchips');
-    C.UNITS.forEach(function (u) {
+    C.ladderUnits().forEach(function (u) {
       if (!GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; })) return;
       chips.appendChild(unitChip(u, pr.units[u.id], hasCard(u.card) ? function () { cardScreen(u.card, u); } : null));
     });
@@ -678,46 +616,42 @@
       var sub = el('span', 'arc-prow-s', at ? 'last check ' + ago(at) + ' · ' : 'no check yet · ');
       sub.appendChild(button('arc-link', 'take the check', checkRun));
       sub.appendChild(el('span', null, ' · '));
-      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band, stops at two wrong
+      sub.appendChild(button('arc-link', 'what do I already know?', checkAll));   // optional: every band
       rv.appendChild(sub);
     }
     panel.appendChild(rv);
 
     var ph = pr.phrases;
     var rf = el('div', 'arc-prow');
-    rf.appendChild(el('span', 'arc-prow-k', 'Zinnen'));
-    rf.appendChild(el('span', 'arc-prow-v', ph.of ? GI.thousands(ph.n) + ' of ' + GI.thousands(ph.of) : 'binnenkort'));
-    rf.appendChild(bar(ph.n, ph.of, '#3a8fd6'));
+    rf.appendChild(biEl('span', 'arc-prow-k', 'Phrases', 'Zinnen'));
+    rf.appendChild(el('span', 'arc-prow-v', ph.of ? GI.thousands(ph.n) + ' of ' + GI.thousands(ph.of) : 'coming soon'));
+    rf.appendChild(bar(ph.n, ph.of, '#d1291f'));
     panel.appendChild(rf);
     return panel;
   }
-  function wordsDetail() {
-    pushView('words');
-    var h = host(); clear(h);
+  function wordsDetail(noPush) {
+    if (!noPush) pushView('words', function () { wordsDetail(true); });
+    var h = screen();
     var G = GI.grindList(), wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar('Woorden'));
+    wrap.appendChild(topBar('Words', 'Woorden'));
     var cv = GI.coverage(null);
-    wrap.appendChild(el('p', 'arc-sub', 'Words you have got right at least once count. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
-    wrap.appendChild(el('div', 'arc-group', T('Thema', 'By theme')));
+    wrap.appendChild(el('p', 'arc-sub', 'A word counts as known when you have typed it right, or got it right on two different days. Until then it is met: ' + GI.thousands(cv.met || 0) + ' met. ' + GI.thousands(G.list.length) + ' in all; ' + cv.text + '.'));
+    wrap.appendChild(biEl('div', 'arc-group', 'By theme', 'Per thema'));
     GI.grindThemes().sort(function (a, b) { return a.label < b.label ? -1 : 1; }).forEach(function (t) {
       var c = GI.coverage(t.id).theme;
       var r = el('div', 'arc-drow');
-      r.appendChild(el('span', 'arc-drow-k', t.label));
+      r.appendChild(biEl('span', 'arc-drow-k', t.label, t.nl));
       r.appendChild(el('span', 'arc-drow-v', c.n + ' of ' + c.of));
-      r.appendChild(bar(c.n, c.of, '#a26bd1'));
+      r.appendChild(bar(c.n, c.of, '#1d4fa8'));
       wrap.appendChild(r);
     });
     h.appendChild(wrap);
   }
 
   /* ---- the weekly check ------------------------------------------------------------------- */
-  /* ---- guiding the eye ----------------------------------------------------------
-   * When there is one thing the learner should do next, the board says so
-   * outright: that card on top with a "Do this now" badge and the reason under
-   * it, and everything else greyed (still tappable: nothing is blocked). */
+  // a card with the reason for it under it
   function spot(node, label, why) {
-    var w = el('div', 'arc-spot');
-    w.appendChild(el('div', 'arc-spot-k', '👇 ' + label));
+    var w = el('div', 'arc-say');
     w.appendChild(node);
     if (why) w.appendChild(el('p', 'arc-spot-why', why));
     return w;
@@ -775,15 +709,12 @@
     var a = loadArc();
     if (a.lvlUp) {
       var u = a.lvlUp;
-      return spot(levelUpCard(u), 'Do this now',
+      return spot(levelUpCard(u), null,
         'Why: you have ' + window.NLCheck.NEED + ' right answers in ' + (u.why && u.why.length ? unitNames(u.why) : 'your level') +
         ', so you move up to ' + u.to + '. You can change level whenever you like.');
     }
     if (window.NLCheck && window.NLCheck.due()) {
-      var at = window.NLCheck.lastCheckAt();
-      return spot(checkCard(), 'Do this now',
-        'Why: ' + (at ? 'it has been a week since your last check' : 'this is your first check') +
-        '. It shows what to practise now, and moves you up a level if it is time.');
+      return checkCard();
     }
     return null;
   }
@@ -792,12 +723,12 @@
 
   function checkCard() {
     var c = el('div', 'arc-check');
-    c.appendChild(el('span', 'arc-check-k', T('Wekelijkse check', 'Weekly check')));
+    c.appendChild(biEl('span', 'arc-check-k', 'Weekly check', 'Wekelijkse check'));
     c.appendChild(el('b', null, 'Go over what your level covers'));
-    c.appendChild(el('span', 'arc-check-s', 'Three sentences each, no clock. Two wrong and it stops there: that is the one to practise.'));
+    c.appendChild(el('span', 'arc-check-s', 'Three sentences on each tense and topic, no clock. Stop when you like: it then says what to practise.'));
     var row = el('div', 'arc-check-row');
-    row.appendChild(button('arc-btn on', 'Start', checkRun));
-    row.appendChild(button('arc-btn', T('Later', 'Later'), function () { window.NLCheck.snooze(); board(); }));
+    row.appendChild(button('arc-btn on', 'Start the check', checkRun));
+    row.appendChild(button('arc-btn', 'Later', function () { window.NLCheck.snooze(); board(); }));
     c.appendChild(row);
     return c;
   }
@@ -805,56 +736,26 @@
    * know?"); otherwise the weekly check, over your own level. A click handler
    * passes an event, which is not true. */
   function checkRun(all) {
-    pushView('check');
-    drawCheck(window.NLCheck.session(null, { all: all === true }));
+    var s = window.NLCheck.session(null, { all: all === true });
+    pushView('check', function () { drawCheck(s); });
+    drawCheck(s);
   }
   function checkAll() { checkRun(true); }
   function drawCheck(s) {
     if (s.done) { checkResults(s); return; }
-    var h = host(); clear(h);
-    var wrap = el('div', 'arc-stats arc-checkrun');
-    wrap.appendChild(topBar(T('Wekelijkse check', 'Weekly check')));
-    var u = s.unit(), g = s.item();
-    var pos = el('div', 'arc-check-pos');
-    pos.appendChild(el('b', null, T(u.label.nl, u.label.en)));
-    pos.appendChild(el('span', null, ' · ' + (s.index() + 1) + ' of ' + s.count()));
-    wrap.appendChild(pos);
-    wrap.appendChild(bar(s.step() + s.index() / Math.max(1, s.count()), s.steps(), 'var(--accent)'));
-    wrap.appendChild(el('div', 'g-prompt arc-check-q', g.q.replace(/___+/g, '＿＿＿')));
-    var sub = el('div', 'g-sub');
-    if (g.e) {
-      sub.appendChild(button('g-peek', 'English', function () { sub.textContent = g.e; sub.classList.add('shown'); }));
-      wrap.appendChild(sub);
-    }
-    var opts = el('div', 'g-options'), btns = [];
-    var note = el('div', 'arc-check-note');
-    var more = button('arc-btn on arc-check-next', T('Verder', 'Next'));
-    more.hidden = true;
-    GC.shuffle(g.o.slice()).forEach(function (o) {
-      var b = button('g-opt', o, function () {
-        var r = s.answer(o);
-        if (!r) return;
-        btns.forEach(function (x) { x.disabled = true; if (x.textContent === r.answer) x.classList.add('right'); });
-        if (!r.right) b.classList.add('wrong');
-        var why = bandIx() >= 2 ? (r.whyNl || r.why) : r.why;
-        note.textContent = (r.right ? '' : 'It was “' + r.answer + '”. ') + (why || '');
-        more.hidden = false;
-      });
-      btns.push(b);
-      opts.appendChild(b);
-    });
-    wrap.appendChild(opts);
-    wrap.appendChild(note);
-    more.addEventListener('click', function () { s.next(); drawCheck(s); });
-    wrap.appendChild(more);
-    h.appendChild(wrap);
+    var h = screen(), u = s.unit(), g = s.item();
+    var w = g.bad ? null : window.Round.whole(g.q.replace(/___+/g, '＿＿＿'), g.a);
+    h.appendChild(SH.checkQuestion({ top: topBar('Weekly check', 'Wekelijkse check'), unit: u.label.en, foreign: u.label.nl, at: s.index(), of: s.count(), step: s.step(), steps: s.steps(),
+      item: { q: g.q, bad: g.bad, peek: g.e, options: GC.shuffle(g.o.slice()), right: g.a, accept: g.x },
+      answer: function (v) { var r = s.answer(v); if (r) r.sentence = g.bad ? GI.fixedText(g) : w ? w.join('') : r.answer; return r; },
+      next: function () { s.next(); drawCheck(s); }, stop: function () { s.stop(); drawCheck(s); } }));
   }
   function checkResults(s) {
-    var C = window.NLCheck, h = host(); clear(h);
+    var C = window.NLCheck, h = screen();
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar(T('Jouw uitslag', 'Your check'), null, board));
+    wrap.appendChild(topBar('Your check', 'Jouw uitslag', goBack));
     wrap.appendChild(el('p', 'arc-sub', s.stopped
-      ? 'We stopped there: two wrong, so that is the one to practise now.'
+      ? 'You stopped here. This is what it shows so far.'
       : s.allRun ? 'You have been through everything.' : 'Everything at your level, done well.'));
     if (!s.stopped && !s.allRun) wrap.appendChild(button('arc-btn', 'Try the ones above your level too', checkAll));
     var chips = el('div', 'arc-tchips');
@@ -868,7 +769,7 @@
 
     var cur = band(), sug = s.suggested;
     var box = el('div', 'arc-check arc-check-lvl');
-    box.appendChild(el('span', 'arc-check-k', T('Jouw niveau', 'Your level')));
+    box.appendChild(biEl('span', 'arc-check-k', 'Your level', 'Jouw niveau'));
     var BI = window.NLCheck.BANDS;
     if (BI.indexOf(sug) > BI.indexOf(cur)) {
       // up: done for them, with the way back right there
@@ -906,19 +807,17 @@
     if (nu) {
       var nb = el('button', 'arc-mode on arc-next');
       nb.type = 'button';
-      nb.appendChild(el('b', null, 'Next to learn: ' + nu.label.en + ' (' + nu.label.nl + ')'));
+      nb.appendChild(biEl('b', null, 'Next to learn: ' + nu.label.en, nu.label.nl));
       nb.appendChild(el('span', null, hasCard(nu.card) ? 'a short card, then ten questions' : 'ten questions to practise it'));
       nb.addEventListener('click', function () {
         var a = loadArc(); a.guideUnit = nu.id; saveArc(a);      // the card then points at its practice button
         if (hasCard(nu.card)) cardScreen(nu.card, nu); else practiceUnit(nu);
       });
-      wrap.appendChild(spot(nb, 'Do this now', s.stopped
-        ? 'Why: this is where you got two wrong. Practising it moves you forward most right now.'
-        : 'Why: it is the next one you have not got yet.'));
+      wrap.appendChild(spot(nb, null, 'Why: it is the first one you have not got yet.'));
     } else {
       wrap.appendChild(el('p', 'arc-sub', 'Nothing left to learn from what we tested.'));
     }
-    wrap.appendChild(button('arc-btn', T('Terug naar het bord', 'Back to the board'), board));
+    wrap.appendChild(button('arc-btn', 'Back to the games', goBack));
     h.appendChild(wrap);
   }
 
@@ -926,35 +825,49 @@
    * { kind, topic, name:{nl,en}, when:[{nl,en}], how:{nl,en}, table:{head,rows},
    *   ex:[{nl,en}], tip:{nl,en} }. "*x*" inside English text marks Dutch: italic. */
   function rich(parent, text) {
-    String(text || '').split(/(\*[^*]+\*)/).forEach(function (part) {
+    var nl = String(text || '').split('\n');          // a second line is small print
+    if (nl.length > 1) {
+      rich(parent, nl[0]);
+      parent.appendChild(el('small', 'arc-ct-sub', nl.slice(1).join(' ')));
+      return parent;
+    }
+    String(text || '').split(/(\*[^*]+\*|\[[^\]]+\])/).forEach(function (part) {   // *Dutch*, [what changed]
       if (!part) return;
-      if (/^\*[^*]+\*$/.test(part)) parent.appendChild(el('i', 'arc-nl', part.slice(1, -1)));
+      if (/^\*[^*]+\*$/.test(part)) parent.appendChild(el('i', 'arc-nl', part.slice(1, -1).replace(/^-/, '\u2011')));     // an ending never breaks after its hyphen
+      else if (/^\[[^\]]+\]$/.test(part)) parent.appendChild(el('b', 'arc-ct-m', part.slice(1, -1)));
       else parent.appendChild(document.createTextNode ? document.createTextNode(part) : el('span', null, part));
     });
     return parent;
   }
-  function cardLang() { var a = loadArc(); return a.cl === 'nl' || a.cl === 'en' ? a.cl : (bandIx() >= 2 ? 'nl' : 'en'); }
+  function cardLang() { return loadArc().cl === 'nl' ? 'nl' : 'en'; }       // English unless the learner asked for the Dutch
   function pickL(o, lang) { return o ? (o[lang] || o.en || o.nl || '') : ''; }
 
   /* ---- tick the phrases you know ---------------------------------------------------
    * One list of every phrase, grouped by theme in band order. Ticking calls SRS.learn (the
    * phrase is never dealt again); unticking calls SRS.unlearn (the record goes, so it is new). */
-  function knownThemeLabel(id) { return GI.prettyTheme(id); }
-  function knownScreen(g, pick) {
-    VIEW = 'known';            // keeps the sheet's history entry: back returns to the sheet
-    var h = host(); clear(h);
+  function knownThemeLabel(id) { return GI.prettyTheme(id, true); }
+  /* opts.band: only that band's entries, with one tick for the whole list (marking an earlier level as
+   * known). opts.words: the word list instead of the phrases. */
+  function knownScreen(g, pick, opts) {
+    opts = opts || {};
+    VIEW = 'known';            // drawn on the sheet's history entry: back returns to the sheet
+    var h = screen();
     var BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-    var G = GI.phraseList(), S = window.SRS;
+    var what = opts.words ? 'words' : 'phrases', one = opts.words ? 'word' : 'phrase';
+    var full = opts.words ? GI.grindList() : GI.phraseList(), S = window.SRS;
+    var G = { list: full.list.filter(function (e) { return !opts.band || e.b === opts.band; }) };
+    var nameOf = function (th) { return th ? GI.themeName(th, !opts.words) : { en: 'Other', nl: '' }; };
 
     var wrap = el('div', 'arc-stats arc-known');
     wrap.style.setProperty('--g', g.hue);
-    wrap.appendChild(topBar(pick ? 'Choose your own phrases' : 'Phrases you know', null, function () { sheet(g, true); }));
+    wrap.appendChild(topBar(pick ? 'Choose your own phrases' : opts.band ? opts.band + ' ' + what : 'Phrases you know', pick ? 'Mijn zinnen' : opts.words ? 'Woorden ' + opts.band : 'Zinnen' + (opts.band ? ' ' + opts.band : ''), function () { redraw(); }));
     wrap.appendChild(el('p', 'arc-sub', pick ? 'Tick the phrases you want to learn. With the My phrases topic on, rounds ask only these.'
-      : 'Tick any phrase you already know. Ticked phrases are never asked again. Untick one to bring it back as new.'));
+      : 'Tick any ' + one + ' you already know. Ticked ' + what + ' are never asked again. Untick one to bring it back as new.'));
     /* In pick mode a tick puts the phrase on the learner's own list instead of marking it known. */
     var mineSet = {};
     myPhrases().forEach(function (id) { mineSet[id] = 1; });
     function isOn(id) { return pick ? !!mineSet[id] : S.isLearnt(id); }
+    function setMany(ids, on) { if (pick) ids.forEach(function (id) { setOn(id, on); }); else if (on) S.learnAll(ids); else S.unlearnAll(ids); }
     function setOn(id, on) {
       if (!pick) { if (on) S.learn(id); else S.unlearn(id); return; }
       if (on) mineSet[id] = 1; else delete mineSet[id];
@@ -966,7 +879,15 @@
       saveFocus(f);
     }
     var box = el('input', 'arc-wt-input arc-known-search');
-    box.type = 'search'; box.placeholder = 'Search the phrases'; box.setAttribute('aria-label', 'Search the phrases');
+    box.type = 'search'; box.placeholder = 'Search the ' + what; box.setAttribute('aria-label', 'Search the ' + what);
+    var whole = null;
+    if (opts.band && !pick) {
+      var wl = el('label', 'arc-known-whole');
+      whole = el('input'); whole.type = 'checkbox';
+      wl.appendChild(whole); wl.appendChild(el('span', null, 'I know all the ' + opts.band + ' ' + what + ' (' + num(G.list.length) + ')'));
+      whole.addEventListener('change', function () { setMany(G.list.map(function (e) { return e.id; }).filter(function (id) { return isOn(id) !== whole.checked; }), whole.checked); paint(); });
+      wrap.appendChild(wl);
+    }
     wrap.appendChild(box);
     var groups = {}, order = [];
     G.list.forEach(function (e) {
@@ -983,7 +904,7 @@
       gr.rows.sort(function (a, b) { return BANDS.indexOf(a.b) - BANDS.indexOf(b.b); });
       gr.box = el('section', 'arc-known-group');
       var head = el('div', 'arc-known-head');
-      head.appendChild(el('h3', null, knownThemeLabel(gr.th)));
+      var nm = nameOf(gr.th); head.appendChild(biEl('h3', null, nm.en, nm.nl));
       var tl = el('label', 'arc-known-all');
       gr.tog = el('input'); gr.tog.type = 'checkbox';
       tl.appendChild(gr.tog); tl.appendChild(el('span', null, pick ? 'All of these' : 'I know all of these'));
@@ -995,9 +916,11 @@
         var cb = el('input'); cb.type = 'checkbox';
         var txt = el('span', 'arc-known-txt');
         txt.appendChild(el('span', 'arc-known-en', e.en));
-        txt.appendChild(el('span', 'arc-known-tx', e.nl));
+        var ft = el('span', 'arc-known-tx', e.full || e.nl);
+        ft.setAttribute('lang', 'nl');
+        txt.appendChild(ft);
         row.appendChild(cb); row.appendChild(txt);
-        if (window.Voice) row.appendChild(window.Voice.button(e.nl));
+        if (window.Voice && !opts.words) row.appendChild(window.Voice.button(e.nl));
         cb.addEventListener('change', function () {
           setOn(e.id, cb.checked);
           paint();
@@ -1007,11 +930,7 @@
         gr.box.appendChild(row);
       });
       gr.tog.addEventListener('change', function () {
-        gr.items.forEach(function (it) {
-          if (it.row.hidden) return;
-          var on = isOn(it.e.id);
-          if (gr.tog.checked !== on) setOn(it.e.id, gr.tog.checked);
-        });
+        setMany(gr.items.filter(function (it) { return !it.row.hidden && isOn(it.e.id) !== gr.tog.checked; }).map(function (it) { return it.e.id; }), gr.tog.checked);
         paint();
       });
       list.appendChild(gr.box);
@@ -1029,30 +948,45 @@
         gr.box.hidden = shown === 0;
         gr.tog.checked = shown > 0 && ticked === shown;
       });
+      if (whole) whole.checked = G.list.every(function (e) { return isOn(e.id); });
     }
     box.addEventListener('input', paint);
     paint();
     h.appendChild(wrap);
   }
 
-  function cardScreen(key, unit) {
+  /* Marking the earlier levels as known. earlierRow: buttons on the Words and Phrases sheets, one a band
+   * below the learner's own, while it has anything left. */
+  function earlierRow(wrap, g) {
+    var rows = GI.earlierOf(g.key).filter(function (x) { return x.left; });
+    if (!rows.length) return;
+    wrap.appendChild(el('div', 'arc-group', 'Earlier levels'));
+    var box = el('div', 'arc-chips arc-earlier'), what = g.key === 'woorden' ? 'words' : 'phrases';
+    rows.forEach(function (x) {
+      box.appendChild(button('arc-chip', 'I know the ' + x.band + ' ' + what, function () { knownScreen(g, false, { band: x.band, words: g.key === 'woorden' }); }));
+    });
+    wrap.appendChild(box);
+  }
+
+  function cardScreen(key, unit, noPush, game) {
     var c = window.NL_CARDS && window.NL_CARDS[key];
-    pushView('card');
-    var h = host(); clear(h);
+    if (noPush) VIEW = 'card'; else pushView('card', function () { cardScreen(key, unit, true, game); });
+    var h = screen();
     var lang = cardLang();
     var wrap = el('div', 'arc-stats arc-tcard');
-    wrap.style.setProperty('--g', '#f2c318');
-    var top = topBar(c ? pickL(c.name, lang) : key);
-    if (c) {
+    wrap.style.setProperty('--g', '#1d4fa8');
+    var hasGa = !!(c && c.how && c.how.nl);          // the cards written in English only have no switch
+    if (!hasGa) lang = 'en';
+    var top = c ? topBar(pickL(c.name, lang), lang === 'en' ? c.name.nl : c.name.en) : topBar(key);
+    if (hasGa) {
       top.appendChild(button('arc-lang', lang === 'nl' ? 'EN' : 'NL', function () {
-        var a = loadArc(); a.cl = lang === 'nl' ? 'en' : 'nl'; saveArc(a); cardScreen(key, unit);
+        var a = loadArc(); a.cl = lang === 'nl' ? 'en' : 'nl'; saveArc(a); cardScreen(key, unit, true, game);
       }, lang === 'nl' ? 'Show in English' : 'Toon in het Nederlands'));
     }
     wrap.appendChild(top);
     var L = function (nl, en) { return lang === 'nl' ? nl : en; };
 
     if (c) {
-      if (c.name && lang === 'nl' && c.name.en) wrap.appendChild(el('p', 'arc-sub', c.name.en));
       if (c.when && c.when.length) {
         wrap.appendChild(el('div', 'arc-group', L('Wanneer je het gebruikt', 'When it is used')));
         var ul = el('ul', 'arc-when');
@@ -1063,16 +997,18 @@
         wrap.appendChild(el('div', 'arc-group', L('Hoe je het vormt', 'How it is formed')));
         wrap.appendChild(rich(el('p', 'arc-how'), pickL(c.how, lang)));
       }
-      if (c.table && c.table.rows && c.table.rows.length) {
-        var cols = Math.max((c.table.head || []).length, c.table.rows[0].length);
+      (c.tables || (c.table ? [c.table] : [])).forEach(function (t) {
+        if (!t.rows || !t.rows.length) return;
+        if (t.title) wrap.appendChild(el('div', 'arc-ct-title', pickL(t.title, lang)));
+        var cols = Math.max((t.head || []).length, t.rows[0].length);
         var tb = el('div', 'arc-ctable');
         tb.style.setProperty('--cols', String(cols));
-        (c.table.head || []).forEach(function (hd) { tb.appendChild(el('span', 'arc-ct-h', hd)); });
-        c.table.rows.forEach(function (row) {
+        (t.head || []).forEach(function (hd) { tb.appendChild(rich(el('span', 'arc-ct-h'), hd)); });
+        t.rows.forEach(function (row) {
           row.forEach(function (cell, i) { tb.appendChild(rich(el(i === 0 ? 'b' : 'span', 'arc-ct-c'), cell)); });
         });
         wrap.appendChild(tb);
-      }
+      });
       if (c.ex && c.ex.length) {
         wrap.appendChild(el('div', 'arc-group', L('Voorbeelden', 'Examples')));
         c.ex.forEach(function (ex) {
@@ -1083,7 +1019,7 @@
         });
       }
       if (c.tip) {
-        wrap.appendChild(el('div', 'arc-group', L('Leid', 'Tip')));
+        wrap.appendChild(el('div', 'arc-group', L('Tip', 'Tip')));
         wrap.appendChild(rich(el('p', 'arc-how arc-tip'), pickL(c.tip, lang)));
       }
       if (c.irr && c.irr.length) {
@@ -1094,107 +1030,59 @@
       wrap.appendChild(el('p', 'arc-sub', 'No card for this yet. Practise it all the same.'));
     }
 
-    var u = unit || (window.NLCheck && window.NLCheck.UNITS.filter(function (x) { return x.card === key; })[0]);
+    var u = unit || (!game && window.NLCheck && window.NLCheck.UNITS.filter(function (x) { return x.card === key; })[0]);
     if (u && playable({ kind: u.k })) {
       var btns = el('div', 'arc-modes');
       var pb = el('button', 'arc-mode on');
       pb.type = 'button';
       pb.appendChild(el('b', null, 'Practise: ' + u.label.en + ' · 10 questions'));
-      pb.appendChild(el('span', null, 'Rustig, no clock, just this'));
+      pb.appendChild(el('span', null, 'no clock, just this'));
       pb.addEventListener('click', function () { practiceUnit(u); });
-      btns.appendChild(loadArc().guideUnit === u.id ? spot(pb, 'Now, practise it', null) : pb);
+      btns.appendChild(pb);
       wrap.appendChild(btns);
     }
     h.appendChild(wrap);
   }
 
-  /* ---- first open: the placement test ------------------------------------------------------------
-   * About twelve questions, three a band from A1 to B2: two grammar or verb gaps
-   * from different banks and one word, all tapped from four real Dutch options,
-   * with "Weet ik niet" so a guess is never forced. The level is the highest band
-   * passed (two of three) with every band below it passed. */
-  var PLACE_ITEMS = null;
+  /* ---- first open: who we are, and where you are starting ---------------------------------------- */
+  var STARTS = [['A1', 'I know a little: words and a few phrases'], ['A2', 'I know some everyday phrases'], ['B1', 'I can hold a simple conversation'], ['B2', 'I get by in most talk and reading']];
+  function chooseLevel(b, tested) {
+    var P = window.Profile;
+    P.set(b); P.markPlaced();
+    // a test vouches for the bands below; a lower level chosen by hand takes some of that back
+    if (tested) P.setCredit(b);
+    else if (GC.bandIndex(b) < GC.bandIndex(P.credit())) P.setCredit(b);
+  }
+  function welcome() {
+    VIEW = 'welcome';
+    var h = screen(), n = placementItems().length;
+    h.appendChild(SH.welcome({ name: 'Vlot', foreign: 'Welkom', lead: 'Learn and practise Dutch with short games. Explanations are in English.',
+      isNew: 'Start at the beginning: the first lesson, words and phrases', levels: STARTS,
+      on: function (b, isNew) { chooseLevel(b); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
+      test: n >= 6 ? { n: n, on: function () { placement(); } } : null }));
+  }
+
+  /* ---- the level test (shared/shelf.js) ------------------------------------------------
+   * About twelve questions, three a band from A1 to B2, the easiest first: one word and two gaps from different
+   * banks. The level is the highest band passed (two of three) with every band below it passed. */
   function placementItems() {
     try { return GI.placementItems(); } catch (e) { return []; }
   }
   function placement() {
     VIEW = 'place';
-    var items = PLACE_ITEMS = placementItems();
-    var i = 0, right = {}, asked = {}, stopped = false;
-    function weakRun() {
-      // two finished bands in a row under two right ends the test
-      var per = {};
-      items.forEach(function (x) { per[x.band] = (per[x.band] || 0) + 1; });
-      var done = GC.BANDS.filter(function (b) { return per[b] && asked[b] === per[b]; });
-      var n = done.length;
-      return n >= 2 && (right[done[n - 1]] || 0) < 2 && (right[done[n - 2]] || 0) < 2;
-    }
-    function ask() {
-      var h = host(); clear(h);
-      if (i >= items.length || stopped) { result(); return; }
-      var it = items[i];
-      var wrap = el('div', 'arc-stats arc-place');
-      var top = el('div', 'arc-stats-top');
-      top.appendChild(el('h2', null, T('Jouw niveau', 'Find your level')));
-      wrap.appendChild(top);
-      wrap.appendChild(el('p', 'arc-sub', 'Question ' + (i + 1) + ' of ' + items.length + '. Not sure? Tap “Weet ik niet”: it is not a failure.'));
-      wrap.appendChild(bar(i, items.length, 'var(--accent)'));
-      wrap.appendChild(el('div', 'g-prompt arc-place-q', it.prompt));
-      var sub = el('div', 'g-sub');
-      if (it.peek) {
-        sub.appendChild(button('g-peek', 'English', function () { sub.textContent = it.peek; sub.classList.add('shown'); }));
-        wrap.appendChild(sub);
-      }
-      var opts = el('div', 'g-options'), btns = [], locked = false;
-      var finish = function (ok, picked) {
-        if (locked) return; locked = true;
-        asked[it.band] = (asked[it.band] || 0) + 1;
-        if (ok) right[it.band] = (right[it.band] || 0) + 1;
-        btns.forEach(function (x) { x.disabled = true; if (x.textContent === it.answer) x.classList.add('right'); });
-        if (picked && !ok) picked.classList.add('wrong');
-        i++;
-        if (weakRun()) stopped = true;
-        setTimeout(ask, ok ? 450 : 1100);
-      };
-      it.options.forEach(function (o) {
-        var b = button('g-opt', o, function () { finish(it.accept.indexOf(o) !== -1, b); });
-        btns.push(b); opts.appendChild(b);
-      });
-      wrap.appendChild(opts);
-      wrap.appendChild(button('arc-wtbtn arc-wt-idk', 'Weet ik niet', function () { finish(false, null); }));
-      wrap.appendChild(button('arc-link arc-skip', 'Skip the test: start at A1', function () {
-        var a = loadArc(); a.noPlace = true; saveArc(a); window.Profile.set('A1'); window.Profile.markPlaced(); board();
-      }));
-      h.appendChild(wrap);
-    }
-    function result() {
-      var lvl = 'A1';
-      for (var k = 0; k < GC.BANDS.length; k++) {
-        var b = GC.BANDS[k];
-        if (asked[b] && (right[b] || 0) >= Math.min(2, asked[b])) lvl = b; else break;
-      }
-      window.Profile.set(lvl); window.Profile.markPlaced();
-      var h = host(); clear(h);
-      var wrap = el('div', 'arc-stats');
-      wrap.appendChild(el('h2', null, T('Jouw niveau', 'Your level')));
-      wrap.appendChild(el('div', 'arc-place-band', lvl));
-      var tot = 0, ok = 0;
-      GC.BANDS.forEach(function (b) { tot += asked[b] || 0; ok += right[b] || 0; });
-      wrap.appendChild(el('p', 'arc-sub', ok + ' of ' + tot + ' right. Rounds start here and reach one band higher. You can change it any time from the board.'));
-      wrap.appendChild(button('arc-btn on', T('Speel', 'Start playing'), board));
-      h.appendChild(wrap);
-    }
-    ask();
+    var items = placementItems().map(function (x) { x.gap = x.kind !== 'woorden'; return x; });
+    SH.placement({ screen: screen, items: items, bands: GC.BANDS, foreign: 'Jouw niveau', start: board,
+      leave: function () { if (window.Profile.placed()) { if (NAV.length) redraw(); else board(); } else welcome(); },
+      done: function (lvl, ok) { chooseLevel(lvl, ok > 0); } });
   }
 
   /* ---- the level ------------------------------------------------------------------------------------- */
-  function levelPicker() {
-    pushView('level');
-    var h = host();
-    clear(h);
+  function levelPicker(noPush) {
+    if (noPush !== true) pushView('level', function () { levelPicker(true); });
+    var h = screen();
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar(T('Jouw niveau', 'Your level')));
-    wrap.appendChild(el('p', 'arc-sub', 'Decides which band rounds start in and how far they can climb. Until B1 the explanations are in English.'));
+    wrap.appendChild(topBar('Your level', 'Jouw niveau'));
+    wrap.appendChild(el('p', 'arc-sub', 'New words, phrases and sentences come first from this level. Explanations are in English at every level, with the Dutch beside the titles.'));
     var list = el('div', 'arc-picks');
     var cur = band();
     window.Profile.all().forEach(function (pr) {
@@ -1202,51 +1090,47 @@
       b.type = 'button';
       b.appendChild(el('b', null, pr.label));
       b.appendChild(el('span', null, pr.name === cur ? 'your level now' : ''));
-      b.addEventListener('click', function () { window.Profile.set(pr.name); window.Profile.markPlaced(); goBack(); });
+      b.addEventListener('click', function () { if (pr.name !== cur) chooseLevel(pr.name); else window.Profile.markPlaced(); goBack(); });
       list.appendChild(b);
     });
     wrap.appendChild(list);
     if (placementItems().length >= 6) {
-      wrap.appendChild(button('arc-wtbtn', 'Take the placement test again', function () {
-        var a = loadArc(); a.noPlace = false; saveArc(a); placement();
-      }));
+      wrap.appendChild(button('arc-wtbtn', 'Take the short test', function () { placement(); }));
     }
     h.appendChild(wrap);
   }
 
   /* ---- the numbers ----------------------------------------------------------------------------------------
    * Derived from the round history; anything with too little evidence shows "not yet". */
-  function stats(g) {
-    pushView('stats');
-    var h = host();
-    clear(h);
-    var p = GS.profileOf(g.key);
+  function stats(g, noPush) {
+    if (!noPush) pushView('stats', function () { stats(g, true); });
+    var h = screen(), pt = GS.profileOf(modeKey(g, 't')), pc = GS.profileOf(modeKey(g, 'c'));
     var wrap = el('div', 'arc-stats');
-    wrap.appendChild(topBar(g.nl));
-    wrap.appendChild(el('p', 'arc-sub', g.en + ' · ' + p.plays + (p.plays === 1 ? ' round' : ' rounds')));
-    var figs = el('div', 'arc-figs');
-    var fig = function (k, v, note, gold) {
-      var f = el('div', 'arc-fig' + (gold ? ' gold' : ''));
-      f.appendChild(el('div', 'arc-fig-k', k));
-      f.appendChild(el('div', 'arc-fig-v' + (v == null ? ' dim' : ''), v == null ? 'not yet' : v));
-      if (note) f.appendChild(el('div', 'arc-fig-n', note));
-      figs.appendChild(f);
-    };
-    fig('Record', p.pb ? num(p.pb) : null, null, true);
-    fig('Usual', p.typical ? num(p.typical) : null, 'median of the last ten');
-    fig('Accuracy', p.accuracy == null ? null : Math.round(p.accuracy * 100) + '%',
-        p.recentAccuracy == null || p.accuracy == null ? 'needs 20 answers' : 'last ten: ' + Math.round(p.recentAccuracy * 100) + '%');
-    fig('Pace', p.perMin == null ? null : p.perMin.toFixed(1), p.perMin == null ? 'needs three rounds' : 'answers a minute');
-    fig('Best run', p.bestRun || null, 'in a row');
-    fig('Highest band', p.bestBand, 'the hardest you got right');
-    wrap.appendChild(figs);
-    if (p.scores.length > 1) {
-      var chart = el('div', 'arc-chart');
-      chart.appendChild(el('h3', null, 'Last ' + Math.min(20, p.scores.length) + ' rounds'));
-      chart.appendChild(spark(p.scores, g.hue, 300, 110));
-      wrap.appendChild(chart);
-    } else {
-      wrap.appendChild(el('p', 'arc-empty', 'Play a few times and this shows whether you are improving.'));
+    wrap.appendChild(topBar(g.en, g.nl));
+    function figs(list) {
+      var box = el('div', 'arc-figs');
+      list.forEach(function (x) {
+        var f = el('div', 'arc-fig');
+        f.appendChild(el('div', 'arc-fig-k', x[0]));
+        f.appendChild(el('div', 'arc-fig-v' + (x[1] == null ? ' dim' : ''), x[1] == null ? 'not yet' : x[1]));
+        if (x[2]) f.appendChild(el('div', 'arc-fig-n', x[2]));
+        box.appendChild(f);
+      });
+      wrap.appendChild(box);
+    }
+    function pct(x) { return x == null ? null : Math.round(x * 100) + '%'; }
+    wrap.appendChild(el('div', 'arc-h', 'Ten questions'));
+    figs([['Rounds', String(pt.plays)], ['Right', pct(pt.accuracy), pt.accuracy == null ? 'needs 20 answers' : 'last ten rounds: ' + (pct(pt.recentAccuracy) || pct(pt.accuracy))]]);
+    if (pc.plays) {
+      wrap.appendChild(el('div', 'arc-h', 'Against the clock'));
+      figs([['Rounds', String(pc.plays)], ['Record', pc.pb ? num(pc.pb) : null], ['Right', pct(pc.accuracy), pc.accuracy == null ? 'needs 20 answers' : null],
+        ['Longest run right', pc.bestRun ? String(pc.bestRun) : null]]);
+      if (pc.scores.length > 1) {
+        var chart = el('div', 'arc-chart');
+        chart.appendChild(el('h3', null, 'Last ' + Math.min(20, pc.scores.length) + ' rounds'));
+        chart.appendChild(spark(pc.scores, g.hue, 300, 110));
+        wrap.appendChild(chart);
+      }
     }
     h.appendChild(wrap);
   }
@@ -1255,7 +1139,7 @@
    * A phone has no devtools: whatever goes wrong has to say so on the page. */
   var NEEDS = [
     ['GameScore', 'profileOf'], ['GameScore', 'ghostAt'], ['NLItems', 'next'], ['GameRound', 'run'],
-    ['NLCheck', 'session'], ['NL', 'check'], ['Profile', 'current']
+    ['NLCheck', 'session'], ['NL', 'check'], ['Profile', 'credit'], ['Shelf', 'home'], ['Round', 'make'], ['Hoy', 'fromLink']
   ];
   function missingParts() {
     return NEEDS.filter(function (n) {
@@ -1309,7 +1193,8 @@
         return;
       }
       if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'NL_WORD_AUDIO', ns: 'vlot.', kinds: ['woorden', 'zinnen'] });
-      board();
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic });
+      if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
     }
@@ -1322,21 +1207,39 @@
     if (!HOY_INIT) {
       HOY_INIT = true;
       window.Hoy.init({
-        voice: true, ns: 'vlot.', lang: 'nl', htmlLang: 'nl', label: 'Vandaag', host: host,
+        voice: true, ns: 'vlot.', lang: 'nl', htmlLang: 'nl', foreign: 'Vandaag', host: host,
         check: function (given, o) { return window.NL.check(given, [o.x].concat(o.alts || [])); },
-        onOpen: function () { pushView('hoy'); }, onExit: goBack,
+        onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
       });
     }
     return window.Hoy.card();
   }
+  /* The desk's link and QR code end in the place, #A1-1.1: the app opens on Today there. */
+  function fromLink() {
+    hoyCard();
+    return window.Hoy.fromLink(function (at) {
+      if (!window.Profile.placed()) { chooseLevel(GC.BANDS.indexOf(at.band) === -1 ? 'A1' : at.band); }
+      board();
+      pushView('hoy', function () { window.Hoy.open(host()); });
+      window.Hoy.open(host());
+    }, board);
+  }
+  // a topic of the games ('ww:caite') as the weekly check names it
+  function unitOfTopic(t) {
+    var k = String(t || '').split(':')[0], x = String(t || '').slice(k.length + 1);
+    return window.NLCheck.UNITS.filter(function (u) { return u.k === k && u.t === x; })[0] || window.NLCheck.UNITS.filter(function (u) { return u.k === k && u.t == null; })[0] || null;
+  }
+  function topicLabel(t) {
+    var u = unitOfTopic(t), g = u && GAMES.filter(function (x) { return x.kind === u.k; })[0];
+    return !u ? null : u.t && g ? g.en + ', ' + u.label.en : u.label.en;
+  }
+  function practiseTopic(t) { var u = unitOfTopic(t); if (u) practiceUnit(u); }
   function backupOpen() {
-    pushView('backup');
+    pushView('backup', function () { settings(true); });
     window.Backup.open(host(), { ns: 'vlot.', name: 'Vlot', lang: 'en', top: function (t) { return topBar(t); } });
   }
-  function backupLink() { return window.Backup ? button('bk-link', 'Backup', backupOpen) : null; }
-
-  window.NLArcade = { hoyCard: hoyCard, backupLink: backupLink, board: board, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
+  window.NLArcade = { board: board, settings: settings, allGames: allGames, progressPage: progressPage, welcome: welcome, placement: placement, knownScreen: knownScreen, cardScreen: cardScreen, checkRun: checkRun,
     wordTest: wordTest, sheet: sheet, GAMES: GAMES, levelPicker: levelPicker, guideNode: guideFor };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

@@ -1,0 +1,161 @@
+{
+ "hear": {
+  "from": "p-a1-ident-carne",
+  "title": "Something lost",
+  "kind": "talk",
+  "speakersNote": "One person tells what happened the day before.",
+  "questions": [
+   {
+    "q": "When did the speaker lose it?",
+    "options": [
+     "This morning",
+     "Yesterday",
+     "Last week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these was NOT inside?",
+    "options": [
+     "The passport",
+     "The keys",
+     "A mobile phone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did the young man find it?",
+    "options": [
+     "In the park",
+     "In a taxi",
+     "In a shop"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the young man know where to take it?",
+    "options": [
+     "He asked a neighbour",
+     "A card inside had the address",
+     "He followed the speaker"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the speaker do when it came back?",
+    "options": [
+     "Called the police",
+     "Gave him some money",
+     "Said thank you"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How old is the young man compared with the speaker?",
+    "options": [
+     "The same age",
+     "Much older",
+     "Much younger"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-09-k1",
+  "title": "Describe and ask",
+  "brief": "Answer a few questions, describe a person and react to things. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Qué haces los fines de semana?",
+    "en": "What do you do on weekends?",
+    "hints": [
+     "Los sábados ...",
+     "Los domingos ..."
+    ],
+    "model": [
+     {
+      "x": "Los domingos hago arepas para toda la familia.",
+      "en": "On Sundays I make arepas for the whole family."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Los sábados salgo con amigos.",
+      "en": "I go out with friends on Saturdays."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuál de estos dos carros te gusta más?",
+    "en": "Which of these two cars do you like more?",
+    "hints": [
+     "Me gusta más ...",
+     "Prefiero ..."
+    ],
+    "model": [
+     {
+      "x": "Me gusta más el carro rojo.",
+      "en": "I like the red car more."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué documentos necesito?",
+    "en": "What documents do I need?",
+    "hints": [
+     "Necesitas ...",
+     "Tu ..."
+    ],
+    "model": [
+     {
+      "x": "Necesitas tu pasaporte o tu cédula.",
+      "en": "You need your passport or your ID card."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Describe a man to a friend: he is tall and has short hair.",
+    "hints": [
+     "Es ...",
+     "Tiene ..."
+    ],
+    "model": [
+     {
+      "x": "Es alto y tiene el pelo corto.",
+      "en": "He's tall and has short hair."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask what a cédula is.",
+    "hints": [
+     "¿Qué ...?",
+     "¿Qué es ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué es una cédula?",
+      "en": "What is a cédula?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say \"What a lovely house!\"",
+    "hints": [
+     "¡Qué ...!",
+     "¡Qué ... tan ...!"
+    ],
+    "model": [
+     {
+      "x": "¡Qué casa tan bonita!",
+      "en": "What a lovely house!"
+     }
+    ]
+   }
+  ]
+ }
+}

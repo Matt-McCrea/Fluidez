@@ -1,0 +1,167 @@
+{
+ "hear": {
+  "from": "long-a2-17",
+  "title": "A long river trip",
+  "kind": "interview",
+  "speakersNote": "A journalist talks to a teacher about a plan for next year.",
+  "questions": [
+   {
+    "q": "What does Wilmer plan to do next year?",
+    "options": [
+     "Go down a river in a canoe",
+     "Walk across the mountains to the sea",
+     "Sail along the coast on a boat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why will he walk the first part?",
+    "options": [
+     "The river is small and has many stones",
+     "He wants to train before paddling",
+     "The river is closed in January"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long will the trip take if all goes well?",
+    "options": [
+     "Two weeks",
+     "Two months",
+     "Half a year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is his brother not going with him?",
+    "options": [
+     "He is afraid of the water",
+     "He has no time because of work",
+     "He got married and has other plans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is Wilmer doing the trip?",
+    "options": [
+     "To show his students the river",
+     "To write a book about the fishermen",
+     "To win a race down the river"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he think the last bottle of water will look like?",
+    "options": [
+     "Clear and blue",
+     "Brown like coffee",
+     "Light green"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How has his mother solved the problem of no phone signal?",
+    "options": [
+     "She will go with him for a week",
+     "Her cousins at the ports will have a phone",
+     "She will call the police each night"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-11-k1",
+  "title": "Plans and predictions",
+  "brief": "Talk about your plans for the future and say what you would do and what will probably happen. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué te gustaría hacer este verano?",
+    "en": "What would you like to do this summer?",
+    "hints": [
+     "Voy a",
+     "Me gustaría",
+     "Cuando llegue"
+    ],
+    "model": [
+     {
+      "x": "Voy a pasar tres semanas en Colombia.",
+      "en": "I'm going to spend three weeks in Colombia."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué te gustaría hacer el domingo?",
+    "en": "What would you like to do on Sunday?",
+    "hints": [
+     "Me gustaría",
+     "Si hace buen tiempo",
+     "Seguramente"
+    ],
+    "model": [
+     {
+      "x": "Me gustaría descansar. Si hace buen tiempo, saldré al parque.",
+      "en": "I'd like to rest. If the weather is good, I'll go out to the park."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde te gustaría estudiar español?",
+    "en": "Where would you like to study Spanish?",
+    "hints": [
+     "Me gustaría estudiar",
+     "Viviría",
+     "Quizá"
+    ],
+    "model": [
+     {
+      "x": "Me gustaría estudiar en Medellín. Allí viviría con una familia.",
+      "en": "I'd like to study in Medellín. I would live there with a family."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he will come to the party.",
+    "hints": [
+     "¿Vendrás",
+     "a la fiesta?"
+    ],
+    "model": [
+     {
+      "x": "¿Vendrás a la fiesta?",
+      "en": "Will you come to the party?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he is planning to stay all summer.",
+    "hints": [
+     "¿Piensas",
+     "todo el verano?"
+    ],
+    "model": [
+     {
+      "x": "¿Piensas quedarte todo el verano?",
+      "en": "Are you planning to stay all summer?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a worried friend that everything will turn out fine.",
+    "hints": [
+     "No te preocupes",
+     "todo saldrá"
+    ],
+    "model": [
+     {
+      "x": "No te preocupes, todo saldrá bien.",
+      "en": "Don't worry, everything will turn out fine."
+     }
+    ]
+   }
+  ]
+ }
+}

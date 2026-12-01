@@ -1,0 +1,184 @@
+{
+ "hear": {
+  "from": "p-quienquiera-que-gane-elecciones",
+  "title": "A request from scientists",
+  "kind": "report",
+  "speakersNote": "A reporter tells what a group of researchers is asking for.",
+  "questions": [
+   {
+    "q": "What do the scientists ask for?",
+    "options": [
+     "More staff for the research centre",
+     "That whoever wins keeps the budget",
+     "A new laboratory built near the glaciers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What has the team been studying for ten years?",
+    "options": [
+     "How rising temperatures affect the glaciers",
+     "How water is used in farms",
+     "How the weather changes each season"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens to their results abroad?",
+    "options": [
+     "Nobody outside the country has read them",
+     "Only the local papers have printed them",
+     "Other groups have cited them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does a change of government worry them?",
+    "options": [
+     "The new ministers do not care about science",
+     "Cuts could leave the project half done",
+     "The centre would have to move abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do they want politicians to understand?",
+    "options": [
+     "That these studies need decades, not months",
+     "That their results are still uncertain",
+     "That the work could be done by volunteers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How are they working at the moment?",
+    "options": [
+     "They have stopped all fieldwork",
+     "They are carrying on with what they have",
+     "They are working with a new, bigger budget"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-14-k1",
+  "title": "Size and condition",
+  "brief": "You will be asked about places, things and people. Say how big or tall something is, what it is like to touch, smell or hear, and what state it is in.",
+  "prompts": [
+   {
+    "x": "¿Hay un parque por aquí?",
+    "en": "Is there a park around here?",
+    "hints": [
+     "Sí, hay",
+     "Está",
+     "Hay muchos"
+    ],
+    "model": [
+     {
+      "x": "El parque está al lado de mi casa.",
+      "en": "The park is next to my house."
+     },
+     {
+      "x": "El parque es tranquilo. Hay muchos árboles y un lago pequeño.",
+      "en": "The park is peaceful. There are lots of trees and a small lake."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, hay uno pequeño. El pasto siempre está húmedo y huele a flores.",
+      "en": "Yes, there's a small one. The grass is always damp and it smells of flowers."
+     }
+    ]
+   },
+   {
+    "x": "Bien. Usted pesa setenta y ocho kilos. ¿Y cuánto mide?",
+    "en": "Good. You weigh seventy eight kilos. And how tall are you?",
+    "hints": [
+     "Mido",
+     "Mi altura",
+     "Más o menos"
+    ],
+    "model": [
+     {
+      "x": "Mido uno setenta.",
+      "en": "I'm one metre seventy."
+     }
+    ]
+   },
+   {
+    "x": "Buenas tardes. Soy el técnico. Me dijeron que aquí hay algo que no sirve.",
+    "en": "Good afternoon. I'm the repairman. They told me something here doesn't work.",
+    "hints": [
+     "Sí, está",
+     "No funciona",
+     "Está roto"
+    ],
+    "model": [
+     {
+      "x": "Sí, el horno está roto y el piso está mojado.",
+      "en": "Yes, the oven is broken and the floor is wet."
+     }
+    ]
+   },
+   {
+    "x": "¿Y qué hay en la cocina?",
+    "en": "And what is there in the kitchen?",
+    "hints": [
+     "Mide unos",
+     "Es de",
+     "Está lleno de"
+    ],
+    "model": [
+     {
+      "x": "La cocina mide unos diez metros cuadrados. Tiene una mesa de madera, dura y muy pesada. La nevera está llena.",
+      "en": "The kitchen measures about ten square metres. It has a wooden table, hard and very heavy. The fridge is full."
+     }
+    ]
+   },
+   {
+    "x": "¿Está libre?",
+    "en": "Is it free?",
+    "hints": [
+     "Sí, está",
+     "Está ocupado",
+     "Siéntese"
+    ],
+    "model": [
+     {
+      "x": "Sí, está libre. Pero cuidado, la silla está húmeda.",
+      "en": "Yes, it's free. But careful, the chair is damp."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend how tall he is.",
+    "hints": [
+     "¿Cuánto...?",
+     "¿...mides?"
+    ],
+    "model": [
+     {
+      "x": "¿Cuánto mides?",
+      "en": "How tall are you? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask whether this seat is taken.",
+    "hints": [
+     "¿Está...?",
+     "¿...este puesto?"
+    ],
+    "model": [
+     {
+      "x": "¿Está ocupado este puesto?",
+      "en": "Is this seat taken?"
+     }
+    ]
+   }
+  ]
+ }
+}

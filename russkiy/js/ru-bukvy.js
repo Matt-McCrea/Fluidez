@@ -58,7 +58,7 @@ window.RUBukvy = (function () {
   function save() { try { localStorage.setItem(KEY, JSON.stringify(mem || {})); } catch (e) {} }
   function state() { return load(); }
   function unlocked() { return !!load().exam.passed; }
-  function lessonOpen(n) { return unlocked() || n === 1 || !!load().passed[n - 1]; }
+  function lessonOpen(n) { return !!lessonN(n); }               // none is locked: the order is only a suggestion
   function lessonDone(n) { return !!load().passed[n]; }
   function started() { var s = load(); return !!(s.started || s.exam.passed || (window.Profile && window.Profile.placed())); }
   function _reset() { mem = null; }
@@ -305,7 +305,7 @@ window.RUBukvy = (function () {
     w.style.setProperty('--g', HUE);
     return w;
   }
-  function show(w) { var h = host(); clear(h); h.appendChild(w); }
+  function show(w) { var h = host(); clear(h); h.appendChild(w); try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
 
   function strandHead(en, ru, tr) {
     var h = el('div', 'sp-strand');
@@ -341,11 +341,10 @@ window.RUBukvy = (function () {
   function path() {
     var open = unlocked();
     var w = wrapEl();
-    w.appendChild(top(open ? 'Letters' : 'Svobodno', open ? nav.board : null));
-    if (!open && window.RUSpeak) w.appendChild(window.RUSpeak.modeToggle());
+    w.appendChild(top('Letters', nav.back));
     w.appendChild(el('p', 'arc-sub', open
       ? 'The Cyrillic course. Lessons stay open for review.'
-      : 'Seven lessons. Pass each round with 8 of 10 to open the next. The letter games share this progress: a lesson you pass counts its letters as met, and a lesson counts as passed once you know all its letters there. Pass the letters test, or know every letter, and the word and grammar games open.'));
+      : 'Seven lessons. Each ends in a round: 8 of 10 passes it. The letter games share this progress: a lesson you pass counts its letters as met, and a lesson counts as passed once you know all its letters there. Pass the letters test, or know every letter, and the word and grammar games open.'));
     gamesCard(w);
     var list = el('div', 'arc-picks');
     lessons().forEach(function (l) {

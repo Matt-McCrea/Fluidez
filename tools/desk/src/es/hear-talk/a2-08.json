@@ -1,0 +1,166 @@
+{
+ "hear": {
+  "from": "long-a2-14",
+  "title": "The green suitcase",
+  "kind": "conversation",
+  "speakersNote": "A man phones an office at a bus station and speaks to an employee.",
+  "questions": [
+   {
+    "q": "Why does the man phone the office?",
+    "options": [
+     "He wants to ask about a green suitcase",
+     "He wants to give back a suitcase he found",
+     "He wants to buy a bus ticket"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is inside the suitcase at the office?",
+    "options": [
+     "Shirts and a cookbook",
+     "A wedding dress and shoes",
+     "Presents for a baby shower"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the man end up with the wrong suitcase?",
+    "options": [
+     "He took it by mistake from the bus",
+     "The employee gave it to him at the desk",
+     "His neighbour lent it to him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the young woman who left the suitcase so upset?",
+    "options": [
+     "She had lost her bag as well",
+     "Her bus had been cancelled",
+     "She was marrying and had no dress"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the man realise about the church?",
+    "options": [
+     "It is far from his house",
+     "It is right by his house",
+     "It is closed on Sundays"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the employee offer to do?",
+    "options": [
+     "Take the suitcase to the church",
+     "Order him a taxi to the station",
+     "Keep the suitcase for another week"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the employee say about her job at the end?",
+    "options": [
+     "She never learns how stories end",
+     "She is leaving it very soon",
+     "She dislikes answering the phone"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-08-k1",
+  "title": "Shops, phones, errands",
+  "brief": "Take part in a phone call, a clothes shop and a small errand: say what you know and what you need. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué talla usa, joven?",
+    "en": "What size do you wear, young man?",
+    "hints": [
+     "Uso talla",
+     "Me queda",
+     "Necesito"
+    ],
+    "model": [
+     {
+      "x": "Uso talla M, pero los zapatos son número cuarenta.",
+      "en": "I wear a medium, but my shoes are size forty."
+     }
+    ]
+   },
+   {
+    "x": "¿Sabes cocinar paella?",
+    "en": "Do you know how to cook paella?",
+    "hints": [
+     "No sé",
+     "Sí, sé",
+     "Conozco"
+    ],
+    "model": [
+     {
+      "x": "No sé cocinar paella, pero sé cocinar arroz con pollo.",
+      "en": "I don't know how to cook paella, but I know how to cook rice with chicken."
+     }
+    ]
+   },
+   {
+    "x": "¿De parte de quién?",
+    "en": "Who's calling, please?",
+    "hints": [
+     "De parte de",
+     "Llamo por"
+    ],
+    "model": [
+     {
+      "x": "De parte de Ana. Llamo por el anuncio del apartamento.",
+      "en": "It's Ana. I'm calling about the ad for the flat."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a shop assistant whether you can try them on.",
+    "hints": [
+     "¿Puedo",
+     "probármelos?"
+    ],
+    "model": [
+     {
+      "x": "¿Puedo probármelos?",
+      "en": "Can I try them on?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you would like to exchange this, because it is too small for you.",
+    "hints": [
+     "Quería cambiar",
+     "es que"
+    ],
+    "model": [
+     {
+      "x": "Quería cambiar esto, es que me queda pequeño.",
+      "en": "I'd like to exchange this: it's too small for me."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a stranger whether he knows if there is a bus to the airport.",
+    "hints": [
+     "¿Sabe si",
+     "algún autobús"
+    ],
+    "model": [
+     {
+      "x": "¿Sabe si hay algún autobús al aeropuerto?",
+      "en": "Do you know if there's a bus to the airport?"
+     }
+    ]
+   }
+  ]
+ }
+}

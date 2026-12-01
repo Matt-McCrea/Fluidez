@@ -107,5 +107,27 @@ const GATE = require(path.join(ROOT, 'tools/nl/gaps-lib.js')).gate;
   ok(items.length > 0, `gaps-${k} is empty`);
 });
 
+// ---- panel round 1 (fr-nl): things that must not come back -----------------------
+{
+  const WW = require(path.join(ROOT, 'nederlands/data/gaps-ww.js'));
+  // u never accepts the inverted jij form (Ga u, not Gaat u)
+  WW.filter(g => /^(Ga|Spreek|Kom|Werk|Betaal|Voel|Neem) u\b/.test(g.a || '') || (/ u\b/.test(g.q) && (g.x || []).some(x => x === 'ga' || x === 'spreek' || x === 'kom' || x === 'werk'))).forEach(g => ok(false, 'ww accepts inverted jij for u: ' + g.q));
+  WW.forEach(g => { ok(!/^(Meestal|Altijd|Vaak|Nooit|Elke dag): present/i.test(g.w || ''), 'frequency word named as tense marker: ' + g.q);
+    if (/'t kofschip/.test(g.w || '') && /\b(reis|verhuis|geloof|beloof|leef|hoef|overleef)\b ends in/.test(g.w)) ok(false, 'kofschip looks at the stem: ' + g.w); });
+  const MV = require(path.join(ROOT, 'nederlands/data/gaps-mv.js'));
+  MV.filter(g => g.t === 'dimpl').forEach(g => ok(/, little\)/.test(g.q), 'plural diminutive needs ", little" in the bracket: ' + g.q));
+  const VG = require(path.join(ROOT, 'nederlands/data/gaps-verg.js'));
+  const meest = VG.find(g => /Zij eet het ___ \(veel/.test(g.q)); ok(meest && meest.x.includes('meeste'), 'meeste accepted');
+  // the desk verb tables
+  global.window = { NL }; global.Desk = { lite: o => o }; delete require.cache[require.resolve(path.join(ROOT, 'desk/nl/lang.js'))];
+  require(path.join(ROOT, 'desk/nl/lang.js')); const C = Desk.lang.conj, T = v => { const t = C.tenses(V.find(x => x.v === v)), o = {}; t.forEach(x => o[x.id] = x.rows.map(r => r[1])); return o; };
+  const ob = T('opbellen'); ok(ob.ott[0] === 'bel op' && ob.ott[1] === 'belt op' && ob.ovt[0] === 'belde op' && ob.imp[0] === 'bel op!' && ob.imp[1] === 'belt u op!', 'separable verbs split in a main clause: ' + JSON.stringify([ob.ott[0], ob.imp]));
+  const ga = T('gaan'); eq(ga.imp[1], 'gaat u!', 'u command of gaan'); eq(ga.imp[2], 'laten we gaan!', 'lets'); eq(ga.vtt[2], 'bent gegaan', 'u bent gegaan');
+  eq(T('mogen').imp.length, 0, 'no command for mogen');
+  // order items give lower-case chips with no full stop
+  for (let n = 1; n <= 12; n++) { const d = JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/nl/ch' + String(n).padStart(2, '0') + '.json'), 'utf8'));
+    d.test.filter(t => t.kind === 'order').forEach(t => ok(t.chips && !/[.!?]$/.test(t.chips[t.chips.length - 1]) && t.chips.join(' ').split(' ').length === t.x.replace(/ [?!]$/, '').split(' ').length, 'order chips of ' + t.x)); }
+}
+
 console.log(`${passes} passed, ${fails} failed`);
 process.exit(fails ? 1 : 0);

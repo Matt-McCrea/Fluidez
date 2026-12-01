@@ -451,7 +451,10 @@
        "en": "If you like, I will come along.",
        "why": "The main verb comes right after the comma.",
        "alts": [
-        "kom"
+        "kom",
+        "Als je wil, ga ik mee.",
+        "Als je wilt, kom ik mee.",
+        "Als u wilt, ga ik mee."
        ]
       },
       {
@@ -469,27 +472,85 @@
      "items": [
       {
        "en": "If it rains, we take the bus.",
-       "x": "Als het regent, gaan we met de bus."
+       "x": "Als het regent, gaan we met de bus.",
+       "chips": [
+        "als",
+        "het",
+        "regent,",
+        "gaan",
+        "we",
+        "met",
+        "de",
+        "bus"
+       ]
       },
       {
        "en": "Because the boat has a delay, we wait in the harbour.",
-       "x": "Omdat de boot vertraging heeft, wachten we in de haven."
+       "x": "Omdat de boot vertraging heeft, wachten we in de haven.",
+       "chips": [
+        "omdat",
+        "de",
+        "boot",
+        "vertraging",
+        "heeft,",
+        "wachten",
+        "we",
+        "in",
+        "de",
+        "haven"
+       ]
       },
       {
        "en": "If you like, I will come along.",
-       "x": "Als je wilt, ga ik mee."
+       "x": "Als je wilt, ga ik mee.",
+       "alts": [
+        "Als je wil, ga ik mee.",
+        "Als je wilt, kom ik mee.",
+        "Als u wilt, ga ik mee."
+       ],
+       "chips": [
+        "als",
+        "je",
+        "wilt,",
+        "ga",
+        "ik",
+        "mee"
+       ]
       },
       {
        "en": "I would like two return tickets to Terschelling.",
-       "x": "Ik wil graag twee retourtjes naar Terschelling."
+       "x": "Ik wil graag twee retourtjes naar Terschelling.",
+       "chips": [
+        "ik",
+        "wil",
+        "graag",
+        "twee",
+        "retourtjes",
+        "naar",
+        "Terschelling"
+       ]
       },
       {
        "en": "What time does the ferry leave?",
-       "x": "Hoe laat vertrekt de veerboot?"
+       "x": "Hoe laat vertrekt de veerboot?",
+       "chips": [
+        "hoe",
+        "laat",
+        "vertrekt",
+        "de",
+        "veerboot"
+       ]
       },
       {
        "en": "When does the boat arrive?",
-       "x": "Wanneer komt de boot aan?"
+       "x": "Wanneer komt de boot aan?",
+       "chips": [
+        "wanneer",
+        "komt",
+        "de",
+        "boot",
+        "aan"
+       ]
       }
      ]
     }
@@ -657,7 +718,10 @@
       },
       {
        "x": "Ik heb zin om te zwemmen.",
-       "en": "I feel like swimming."
+       "en": "I feel like swimming.",
+       "alts": [
+        "Ik heb zin om te gaan zwemmen."
+       ]
       },
       {
        "x": "Het is makkelijk om de boot te nemen.",
@@ -834,7 +898,8 @@
        "x": "Ik heb zin om te zwemmen.",
        "why": "Zin hebben om te = to feel like.",
        "alts": [
-        "Ik heb zin in zwemmen."
+        "Ik heb zin in zwemmen.",
+        "Ik heb zin om te gaan zwemmen."
        ]
       },
       {
@@ -889,7 +954,12 @@
        "q": "Ik pak de telefoon om haar op ___ bellen.",
        "x": "te",
        "en": "I take the phone to call her.",
-       "why": "Te goes between op and bellen."
+       "why": "Te goes between op and bellen.",
+       "alts": [
+        "Ik pak de telefoon om haar te bellen.",
+        "Ik neem de telefoon om haar op te bellen.",
+        "Ik neem de telefoon om haar te bellen."
+       ]
       },
       {
        "q": "Ik ben vergeten haar op te ___.",
@@ -918,27 +988,86 @@
      "items": [
       {
        "en": "I go to the island to visit her.",
-       "x": "Ik ga naar het eiland om haar te bezoeken."
+       "x": "Ik ga naar het eiland om haar te bezoeken.",
+       "chips": [
+        "ik",
+        "ga",
+        "naar",
+        "het",
+        "eiland",
+        "om",
+        "haar",
+        "te",
+        "bezoeken"
+       ]
       },
       {
        "en": "He gets up early to paint.",
-       "x": "Hij staat vroeg op om te schilderen."
+       "x": "Hij staat vroeg op om te schilderen.",
+       "chips": [
+        "hij",
+        "staat",
+        "vroeg",
+        "op",
+        "om",
+        "te",
+        "schilderen"
+       ]
       },
       {
        "en": "She calls me to ask how it is going.",
-       "x": "Ze belt me op om te vragen hoe het gaat."
+       "x": "Ze belt me op om te vragen hoe het gaat.",
+       "chips": [
+        "ze",
+        "belt",
+        "me",
+        "op",
+        "om",
+        "te",
+        "vragen",
+        "hoe",
+        "het",
+        "gaat"
+       ]
       },
       {
        "en": "I do not feel like working.",
-       "x": "Ik heb geen zin om te werken."
+       "x": "Ik heb geen zin om te werken.",
+       "chips": [
+        "ik",
+        "heb",
+        "geen",
+        "zin",
+        "om",
+        "te",
+        "werken"
+       ]
       },
       {
        "en": "I pack my bag to leave.",
-       "x": "Ik pak mijn tas om te vertrekken."
+       "x": "Ik pak mijn tas om te vertrekken.",
+       "chips": [
+        "ik",
+        "pak",
+        "mijn",
+        "tas",
+        "om",
+        "te",
+        "vertrekken"
+       ]
       },
       {
        "en": "He promises to call her today.",
-       "x": "Hij belooft haar vandaag op te bellen."
+       "x": "Hij belooft haar vandaag op te bellen.",
+       "chips": [
+        "hij",
+        "belooft",
+        "haar",
+        "vandaag",
+        "op",
+        "te",
+        "bellen"
+       ]
       }
      ]
     }
@@ -1374,30 +1503,71 @@
      "items": [
       {
        "en": "I have lived there for three years now.",
-       "x": "Ik woon er al drie jaar."
+       "x": "Ik woon er al drie jaar.",
+       "chips": [
+        "ik",
+        "woon",
+        "er",
+        "al",
+        "drie",
+        "jaar"
+       ]
       },
       {
        "en": "Have you been there yet?",
-       "x": "Ben je er al geweest?"
+       "x": "Ben je er al geweest?",
+       "chips": [
+        "ben",
+        "je",
+        "er",
+        "al",
+        "geweest"
+       ]
       },
       {
        "en": "I have two more.",
-       "x": "Ik heb er nog twee."
+       "x": "Ik heb er nog twee.",
+       "chips": [
+        "ik",
+        "heb",
+        "er",
+        "nog",
+        "twee"
+       ]
       },
       {
        "en": "There are none left.",
-       "x": "Er zijn er geen meer."
+       "x": "Er zijn er geen meer.",
+       "chips": [
+        "er",
+        "zijn",
+        "er",
+        "geen",
+        "meer"
+       ]
       },
       {
        "en": "My sister lives there.",
        "x": "Mijn zus woont daar.",
        "alts": [
         "Daar woont mijn zus."
+       ],
+       "chips": [
+        "mijn",
+        "zus",
+        "woont",
+        "daar"
        ]
       },
       {
        "en": "How many keys do you have?",
-       "x": "Hoeveel sleutels heb je?"
+       "x": "Hoeveel sleutels heb je?",
+       "chips": [
+        "hoeveel",
+        "sleutels",
+        "heb",
+        "je"
+       ]
       }
      ]
     }
@@ -1409,6 +1579,7 @@
    "id": "a1-11-story",
    "title": "The key that turns",
    "band": "A1",
+   "recap": "Clare is ill at home when the phone rings. It is Lida. Clare tells her that Willemien misses her, and Lida gives an address on Terschelling.",
    "paras": [
     [
      {
@@ -1607,95 +1778,6 @@
  ],
  "texts": [
   {
-   "id": "a1-11-t1",
-   "title": "The travel plan",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Om half acht vertrekt de trein uit Deventer.",
-      "en": "At half past seven the train leaves Deventer."
-     },
-     {
-      "x": "In Zwolle stappen we over op de trein naar Leeuwarden.",
-      "en": "In Zwolle we change to the train to Leeuwarden."
-     },
-     {
-      "x": "In Leeuwarden stappen we nog een keer over.",
-      "en": "In Leeuwarden we change once more."
-     },
-     {
-      "x": "Om kwart voor twaalf komen we in Harlingen aan.",
-      "en": "At a quarter to twelve we arrive in Harlingen."
-     }
-    ],
-    [
-     {
-      "x": "De veerboot vertrekt om kwart over twaalf.",
-      "en": "The ferry leaves at a quarter past twelve."
-     },
-     {
-      "x": "Als de trein vertraging heeft, missen we de boot.",
-      "en": "If the train has a delay, we miss the boat."
-     },
-     {
-      "x": "Dan moeten we twee uur wachten.",
-      "en": "Then we have to wait two hours."
-     },
-     {
-      "x": "Ik ga eerst naar het station om de kaartjes te kopen.",
-      "en": "First I go to the station to buy the tickets."
-     }
-    ],
-    [
-     {
-      "x": "Neem een jas mee, want het waait op de boot.",
-      "en": "Take a coat, because it is windy on the boat."
-     },
-     {
-      "x": "Terwijl we wachten, drinken we koffie in de haven.",
-      "en": "While we wait, we drink coffee in the harbour."
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "missen",
-     "en": "to miss"
-    }
-   ],
-   "questions": [
-    {
-     "q": "What happens if the train has a delay?",
-     "accept": [
-      "they miss the boat",
-      "we miss the boat",
-      "miss the boat"
-     ]
-    },
-    {
-     "q": "How many times do they change trains?",
-     "options": [
-      "Once",
-      "Twice",
-      "Three times",
-      "Never"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why does the writer go to the station first?",
-     "options": [
-      "To buy the tickets.",
-      "To meet Willemien.",
-      "To hire a bike.",
-      "To drink coffee."
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  {
    "id": "a1-11-t2",
    "title": "A message from the guest house",
    "band": "A1",
@@ -1818,6 +1900,134 @@
    ]
   }
  ],
+ "hear": [
+  {
+   "id": "a1-11-h1",
+   "title": "The travel plan",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A woman explains a journey she and a friend will make the next day.",
+   "paras": [
+    [
+     {
+      "x": "Om half acht vertrekt de trein uit Deventer.",
+      "en": "At half past seven the train leaves Deventer."
+     },
+     {
+      "x": "In Zwolle stappen we over op de trein naar Leeuwarden.",
+      "en": "In Zwolle we change to the train to Leeuwarden."
+     },
+     {
+      "x": "In Leeuwarden stappen we nog een keer over.",
+      "en": "In Leeuwarden we change once more."
+     },
+     {
+      "x": "Om kwart voor twaalf komen we in Harlingen aan.",
+      "en": "At a quarter to twelve we arrive in Harlingen."
+     }
+    ],
+    [
+     {
+      "x": "De veerboot vertrekt om kwart over twaalf.",
+      "en": "The ferry leaves at a quarter past twelve."
+     },
+     {
+      "x": "Als de trein vertraging heeft, missen we de boot.",
+      "en": "If the train has a delay, we miss the boat."
+     },
+     {
+      "x": "Dan moeten we twee uur wachten.",
+      "en": "Then we have to wait two hours."
+     },
+     {
+      "x": "Ik ga eerst naar het station om de kaartjes te kopen.",
+      "en": "First I go to the station to buy the tickets."
+     }
+    ],
+    [
+     {
+      "x": "Neem een jas mee, want het waait op de boot.",
+      "en": "Take a coat, because it is windy on the boat."
+     },
+     {
+      "x": "Terwijl we wachten, drinken we koffie in de haven.",
+      "en": "While we wait, we drink coffee in the harbour."
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "missen",
+     "en": "to miss"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When does the first train leave?",
+     "options": [
+      "Half past seven",
+      "Half past eight",
+      "Quarter past seven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where do they change trains first?",
+     "options": [
+      "Leeuwarden",
+      "Zwolle",
+      "Harlingen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many times do they change trains?",
+     "options": [
+      "Once",
+      "Three times",
+      "Twice"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long do they have between arriving and the ferry leaving?",
+     "options": [
+      "Ten minutes",
+      "Half an hour",
+      "Two hours"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happens if the train has a delay?",
+     "options": [
+      "They miss the boat",
+      "They take a bus",
+      "They go home"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will they drink while they wait?",
+     "options": [
+      "Tea at the station",
+      "Coffee in the harbour",
+      "Water on the boat"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why should you take a coat?",
+     "options": [
+      "It is windy on the boat",
+      "It rains in Harlingen",
+      "The harbour is cold"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ],
  "dictation": [
   {
    "id": "a1-11-d1",
@@ -1865,7 +2075,10 @@
     },
     {
      "x": "Ik heb zin om te zwemmen.",
-     "en": "I feel like swimming."
+     "en": "I feel like swimming.",
+     "alts": [
+      "Ik heb zin om te gaan zwemmen."
+     ]
     }
    ]
   }
@@ -2026,6 +2239,111 @@
       "Dank u wel. Tot ziens!",
       "Dank u wel, tot ziens.",
       "Dank u wel. Dag!"
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-11-k1",
+   "title": "A journey",
+   "brief": "You are buying tickets for a journey and talking about places you have been. One short sentence is enough.",
+   "prompts": [
+    {
+     "x": "Goedemorgen, kan ik u helpen?",
+     "en": "Good morning, can I help you?",
+     "hints": [
+      "Twee ..., alstublieft",
+      "Ik wil graag ..."
+     ],
+     "model": [
+      {
+       "x": "Twee retourtjes naar Terschelling, alstublieft.",
+       "en": "Two return tickets to Terschelling, please."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Twee retourtjes, alstublieft.",
+       "en": "Two return tickets, please."
+      }
+     ]
+    },
+    {
+     "x": "Wanneer wilt u terug?",
+     "en": "When do you want to come back?",
+     "hints": [
+      "Ik wil ... terug",
+      "Ik kom ... terug"
+     ],
+     "model": [
+      {
+       "x": "Ik wil zondag terug.",
+       "en": "I want to come back on Sunday."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask what time the ferry leaves.",
+     "hints": [
+      "Hoe laat ...",
+      "... de veerboot?"
+     ],
+     "model": [
+      {
+       "x": "Hoe laat vertrekt de veerboot?",
+       "en": "What time does the ferry leave?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you need a ticket.",
+     "hints": [
+      "Ik heb ... nodig",
+      "Ik heb een ..."
+     ],
+     "model": [
+      {
+       "x": "Ik heb een kaartje nodig.",
+       "en": "I need a ticket."
+      }
+     ]
+    },
+    {
+     "x": "Hoeveel sleutels heb je?",
+     "en": "How many keys do you have?",
+     "hints": [
+      "Ik heb er ...",
+      "Ik heb er geen"
+     ],
+     "model": [
+      {
+       "x": "Ik heb er twee.",
+       "en": "I have two of them."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik heb er geen.",
+       "en": "I don't have any."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that if it rains, you will take the bus.",
+     "hints": [
+      "Als het ...",
+      "... gaan we ..."
+     ],
+     "model": [
+      {
+       "x": "Als het regent, gaan we met de bus.",
+       "en": "If it rains, we take the bus."
+      }
      ]
     }
    ]
@@ -2291,19 +2609,55 @@
    "kind": "order",
    "en": "If you like, I will come along.",
    "x": "Als je wilt, ga ik mee.",
-   "lesson": "a1-11-l1"
+   "lesson": "a1-11-l1",
+   "alts": [
+    "Als je wil, ga ik mee.",
+    "Als je wilt, kom ik mee.",
+    "Als u wilt, ga ik mee."
+   ],
+   "chips": [
+    "als",
+    "je",
+    "wilt,",
+    "ga",
+    "ik",
+    "mee"
+   ]
   },
   {
    "kind": "order",
    "en": "I take the phone to call her.",
    "x": "Ik pak de telefoon om haar op te bellen.",
-   "lesson": "a1-11-l2"
+   "lesson": "a1-11-l2",
+   "alts": [
+    "Ik pak de telefoon om haar te bellen.",
+    "Ik neem de telefoon om haar op te bellen.",
+    "Ik neem de telefoon om haar te bellen."
+   ],
+   "chips": [
+    "ik",
+    "pak",
+    "de",
+    "telefoon",
+    "om",
+    "haar",
+    "op",
+    "te",
+    "bellen"
+   ]
   },
   {
    "kind": "order",
    "en": "I have three more.",
    "x": "Ik heb er nog drie.",
-   "lesson": "a1-11-l3"
+   "lesson": "a1-11-l3",
+   "chips": [
+    "ik",
+    "heb",
+    "er",
+    "nog",
+    "drie"
+   ]
   }
  ]
 }

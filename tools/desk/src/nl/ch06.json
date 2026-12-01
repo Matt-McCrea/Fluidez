@@ -614,7 +614,15 @@
       },
       {
        "x": "Om acht uur belt zij haar moeder op.",
-       "en": "At eight o'clock she phones her mother."
+       "en": "At eight o'clock she phones her mother.",
+       "alts": [
+        "Om acht uur belt ze haar moeder.",
+        "Om acht uur belt zij haar moeder.",
+        "Zij belt om acht uur haar moeder.",
+        "Ze belt om acht uur haar moeder.",
+        "Zij belt haar moeder om acht uur.",
+        "Ze belt haar moeder om acht uur."
+       ]
       },
       {
        "x": "Clare neemt de sleutel mee.",
@@ -808,7 +816,13 @@
         "Zij belt om acht uur haar moeder op.",
         "Ze belt om acht uur haar moeder op.",
         "Zij belt haar moeder om acht uur op.",
-        "Ze belt haar moeder om acht uur op."
+        "Ze belt haar moeder om acht uur op.",
+        "Om acht uur belt ze haar moeder.",
+        "Om acht uur belt zij haar moeder.",
+        "Zij belt om acht uur haar moeder.",
+        "Ze belt om acht uur haar moeder.",
+        "Zij belt haar moeder om acht uur.",
+        "Ze belt haar moeder om acht uur."
        ]
       },
       {
@@ -848,6 +862,14 @@
        "x": "Ik sta om zeven uur op",
        "alts": [
         "Om zeven uur sta ik op."
+       ],
+       "chips": [
+        "ik",
+        "sta",
+        "om",
+        "zeven",
+        "uur",
+        "op"
        ]
       },
       {
@@ -856,6 +878,16 @@
        "alts": [
         "Ik bel om acht uur mijn moeder op",
         "Ik bel mijn moeder om acht uur op"
+       ],
+       "chips": [
+        "om",
+        "acht",
+        "uur",
+        "bel",
+        "ik",
+        "mijn",
+        "moeder",
+        "op"
        ]
       },
       {
@@ -863,19 +895,48 @@
        "x": "Wij komen om vier uur aan",
        "alts": [
         "Om vier uur komen wij aan"
+       ],
+       "chips": [
+        "wij",
+        "komen",
+        "om",
+        "vier",
+        "uur",
+        "aan"
        ]
       },
       {
        "en": "Clare takes a book along.",
-       "x": "Clare neemt een boek mee"
+       "x": "Clare neemt een boek mee",
+       "chips": [
+        "Clare",
+        "neemt",
+        "een",
+        "boek",
+        "mee"
+       ]
       },
       {
        "en": "What time do you get up?",
-       "x": "Hoe laat sta je op"
+       "x": "Hoe laat sta je op",
+       "chips": [
+        "hoe",
+        "laat",
+        "sta",
+        "je",
+        "op"
+       ]
       },
       {
        "en": "Samir tidies up the kitchen.",
-       "x": "Samir ruimt de keuken op"
+       "x": "Samir ruimt de keuken op",
+       "chips": [
+        "Samir",
+        "ruimt",
+        "de",
+        "keuken",
+        "op"
+       ]
       }
      ]
     }
@@ -1318,6 +1379,13 @@
        "x": "Ik ga morgen naar huis",
        "alts": [
         "Morgen ga ik naar huis"
+       ],
+       "chips": [
+        "ik",
+        "ga",
+        "morgen",
+        "naar",
+        "huis"
        ]
       },
       {
@@ -1325,6 +1393,12 @@
        "x": "Eerst was ik me",
        "alts": [
         "Ik was me eerst"
+       ],
+       "chips": [
+        "eerst",
+        "was",
+        "ik",
+        "me"
        ]
       },
       {
@@ -1332,17 +1406,38 @@
        "x": "Daarna kleed ik me aan",
        "alts": [
         "Ik kleed me daarna aan"
+       ],
+       "chips": [
+        "daarna",
+        "kleed",
+        "ik",
+        "me",
+        "aan"
        ]
       },
       {
        "en": "Samir never eats fish.",
-       "x": "Samir eet nooit vis"
+       "x": "Samir eet nooit vis",
+       "chips": [
+        "Samir",
+        "eet",
+        "nooit",
+        "vis"
+       ]
       },
       {
        "en": "At half past five I am at home.",
        "x": "Om half zes ben ik thuis",
        "alts": [
         "Ik ben om half zes thuis"
+       ],
+       "chips": [
+        "om",
+        "half",
+        "zes",
+        "ben",
+        "ik",
+        "thuis"
        ]
       },
       {
@@ -1350,6 +1445,12 @@
        "x": "Dan ga ik slapen",
        "alts": [
         "Ik ga dan slapen"
+       ],
+       "chips": [
+        "dan",
+        "ga",
+        "ik",
+        "slapen"
        ]
       }
      ]
@@ -1362,6 +1463,7 @@
    "id": "a1-06-story",
    "title": "The small key",
    "band": "A1",
+   "recap": "At the market the man with the cheese stall asks about the little blue cupboard. Before Clare can ask more, he is gone. In her bag is a piece of paper with his name: Ruben.",
    "paras": [
     [
      {
@@ -1671,11 +1773,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-06-t2",
-   "title": "Open from Monday to Friday",
+   "id": "a1-06-h1",
+   "title": "The workshop week",
    "band": "A1",
+   "kind": "report",
+   "speakersNote": "A short notice about a workshop, read out for people who want to visit.",
    "paras": [
     [
      {
@@ -1736,32 +1842,67 @@
    ],
    "questions": [
     {
-     "q": "What time is the second coffee break?",
+     "q": "On which days is the workshop open?",
      "options": [
-      "2:30",
-      "3:30",
-      "10:30"
+      "Monday to Friday",
+      "Monday to Saturday",
+      "Tuesday to Saturday"
      ],
      "answer": 0
     },
     {
-     "q": "When is the workshop closed earlier than usual?",
+     "q": "What are the working hours?",
      "options": [
-      "On Friday",
-      "On Monday",
-      "On Saturday"
+      "Nine to six",
+      "Seven to four",
+      "Eight to five"
      ],
-     "answer": 0
+     "answer": 2
     },
     {
-     "q": "What does everyone do every afternoon?",
-     "accept": [
-      "tidy up",
-      "tidy their table",
-      "tidies his table",
-      "tidy up their table",
-      "they tidy up"
-     ]
+     "q": "When do people have coffee?",
+     "options": [
+      "Eleven and three",
+      "Ten and half past two",
+      "Nine and half past one"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long is the lunch break?",
+     "options": [
+      "Fifteen minutes",
+      "One hour",
+      "Half an hour"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where does everybody drink coffee?",
+     "options": [
+      "In the workshop",
+      "In the kitchen",
+      "On the Brink"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When does the workshop close on Friday?",
+     "options": [
+      "At five",
+      "At three",
+      "At four"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Can you visit on a Saturday?",
+     "options": [
+      "Yes, until noon",
+      "No, it is closed",
+      "Yes, all day"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -1986,6 +2127,117 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-06-k1",
+   "title": "My day and the time",
+   "brief": "Say the time and describe your day: when you get up, work and go home. One short sentence each time.",
+   "prompts": [
+    {
+     "x": "Hoe laat is het?",
+     "en": "What time is it?",
+     "hints": [
+      "Het is ...",
+      "Het is half ..."
+     ],
+     "model": [
+      {
+       "x": "Het is half vijf.",
+       "en": "It is half past four."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Het is kwart voor negen.",
+       "en": "It is a quarter to nine."
+      }
+     ]
+    },
+    {
+     "x": "Hoe laat sta je op?",
+     "en": "What time do you get up?",
+     "hints": [
+      "Ik sta ...",
+      "Ik sta om ... op"
+     ],
+     "model": [
+      {
+       "x": "Ik sta om zeven uur op.",
+       "en": "I get up at seven."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ik sta vroeg op.",
+       "en": "I get up early."
+      }
+     ]
+    },
+    {
+     "x": "Goed. Van hoe laat tot hoe laat werk je morgen?",
+     "en": "Good. From what time to what time do you work tomorrow?",
+     "hints": [
+      "Ik werk van ...",
+      "Van ... tot ..."
+     ],
+     "model": [
+      {
+       "x": "Ik werk van acht tot vijf.",
+       "en": "I work from eight to five."
+      }
+     ]
+    },
+    {
+     "x": "Ik drink koffie om tien uur of om half drie. Wat is goed voor jou?",
+     "en": "I drink coffee at ten or at half past two. What is good for you?",
+     "hints": [
+      "... is goed",
+      "Om ..."
+     ],
+     "model": [
+      {
+       "x": "Half drie is goed.",
+       "en": "Half past two is good."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Om tien uur, graag.",
+       "en": "At ten, please."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you always have breakfast at seven.",
+     "hints": [
+      "Ik ontbijt ...",
+      "Altijd ..."
+     ],
+     "model": [
+      {
+       "x": "Ik ontbijt altijd om zeven uur.",
+       "en": "I always have breakfast at seven."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you go home at five o'clock.",
+     "hints": [
+      "Om vijf uur ...",
+      "Ik ga ..."
+     ],
+     "model": [
+      {
+       "x": "Om vijf uur ga ik naar huis.",
+       "en": "At five o'clock I go home."
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-06-w1",
@@ -2164,7 +2416,13 @@
     "Zij belt om acht uur haar moeder op.",
     "Ze belt om acht uur haar moeder op.",
     "Zij belt haar moeder om acht uur op.",
-    "Ze belt haar moeder om acht uur op."
+    "Ze belt haar moeder om acht uur op.",
+    "Om acht uur belt ze haar moeder.",
+    "Om acht uur belt zij haar moeder.",
+    "Zij belt om acht uur haar moeder.",
+    "Ze belt om acht uur haar moeder.",
+    "Zij belt haar moeder om acht uur.",
+    "Ze belt haar moeder om acht uur."
    ],
    "why": "Op goes to the end.",
    "lesson": "a1-06-l2"
@@ -2185,7 +2443,14 @@
    "kind": "order",
    "en": "Clare takes the key along.",
    "x": "Clare neemt de sleutel mee",
-   "lesson": "a1-06-l2"
+   "lesson": "a1-06-l2",
+   "chips": [
+    "Clare",
+    "neemt",
+    "de",
+    "sleutel",
+    "mee"
+   ]
   },
   {
    "kind": "choose",
@@ -2247,6 +2512,12 @@
    "lesson": "a1-06-l3",
    "alts": [
     "Ik ga dan slapen"
+   ],
+   "chips": [
+    "dan",
+    "ga",
+    "ik",
+    "slapen"
    ]
   }
  ]

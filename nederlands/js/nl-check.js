@@ -4,8 +4,8 @@
  *
  *   PROGRESS  how much the shared SRS says you know.
  *   CHECK     once a week: three tapped sentences per UNIT (a verb tense or a
- *             grammar topic), easiest first, no clock and no score. It stops when
- *             two units in a row go badly, then offers the next card to read.
+ *             grammar topic), easiest first, no clock and no score, to the end or as far
+ *             as the learner likes; then it offers the next card to read.
  *   UNITS     the ladder: ww tenses and the grammar topics of the banks.
  *
  * Storage: vlot.check = { at, res: { unit: status }, snooze }. Answers go to the
@@ -57,6 +57,7 @@ window.NLCheck = (function () {
     { id: 'verg:sup', k: 'verg', t: 'sup', card: 'verg', label: { nl: 'Het grootst', en: 'The biggest' } },
     { id: 'verg:irr', k: 'verg', t: 'irr', card: 'verg', label: { nl: 'Beter, meer, liever', en: 'better, more, rather' } }
   ];
+  function ladderUnits() { return UNITS; }
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
   function cardFor(kind, t) {
@@ -112,17 +113,24 @@ window.NLCheck = (function () {
     });
     return n;
   }
-  /* 7+ days since the last check, or never checked and 3 rounds played; "Later"
+  /* How many questions have been answered in the games: the check waits for fifty. */
+  var ENOUGH = 50;
+  function answered() {
+    var GS = window.GameScore, n = 0;
+    if (!GS || !GS.stats) return 0;
+    GAME_KEYS.forEach(function (k) {
+      [k, k + ':t', k + ':c'].forEach(function (key) { try { n += (GS.stats(key).seen || 0); } catch (e) {} });
+    });
+    return n;
+  }
+  /* Fifty answers in the games, and 7+ days since the last check (or never checked); "Later"
    * holds it back a day. `at` lets a test pass the clock. */
   function due(at) {
     var t = at == null ? now() : at, s = load();
     if (!ladder().length) return false;
     if (s.snooze && t < s.snooze) return false;
-    if (s.at) return t - s.at >= 7 * DAY;
-    // never checked: after 3 rounds, or a week after the app was first opened,
-    // whichever comes first (someone who only does phrases still gets one)
-    if (!s.first) { s.first = t; save(s); }
-    return playedRounds() >= 3 || t - s.first >= 7 * DAY;
+    if (answered() < ENOUGH) return false;
+    return !s.at || t - s.at >= 7 * DAY;
   }
   function snooze(at) { var s = load(); s.snooze = (at == null ? now() : at) + DAY; save(s); }
 
@@ -169,12 +177,12 @@ window.NLCheck = (function () {
   /* ---- the session ------------------------------------------------------------------
    * s.item() is the current bank row, s.answer(choice) grades it, s.next() moves
    * on; when a unit's items are done its status is recorded, and the run ends at
-   * the end of the ladder or after two weak units in a row. */
+   * the end of the ladder, or where the learner stops it. */
   function session(rng, opts) {
     opts = opts || {};
     // the learner's own level by default; opts.all is the optional run through everything
     var lad = opts.ladder || ladder(opts.all ? { all: true } : null);
-    var s = { res: {}, score: {}, done: false, stopped: false, allRun: !!opts.all }, ti = -1, items = [], ii = 0, right = 0, weak = 0, answered = null;
+    var s = { res: {}, score: {}, done: false, stopped: false, allRun: !!opts.all }, ti = -1, items = [], ii = 0, right = 0, answered = null;
 
     function startUnit() {
       while (++ti < lad.length) {
@@ -214,14 +222,23 @@ window.NLCheck = (function () {
     s.next = function () {
       if (s.done || answered === null) return s.done;
       answered = null; ii++;
-      // two misses in a unit end the check there: no third question, no more units
-      var miss = ii - right;
-      if (ii < items.length && miss < 2) return false;
-      var u = lad[ti], n = ii;
-      s.res[u.id] = miss >= 2 ? 'aprender' : statusOf(right, n); s.score[u.id] = right + '/' + n;
-      if (miss >= 2) { s.stopped = true; s.stopAt = u.id; finish(); return true; }
+      if (ii < items.length) return false;
+      closeUnit();
       if (!startUnit()) { finish(); return true; }
       return false;
+    };
+    function closeUnit() {
+      var u = lad[ti], n = ii;
+      if (!u || !n) return;
+      s.res[u.id] = statusOf(right, n); s.score[u.id] = right + '/' + n;
+    }
+    /* The learner ends the check when they like: what was answered counts, a unit with at least two answers too. */
+    s.stop = function () {
+      if (s.done) return;
+      if (answered !== null) { answered = null; ii++; }
+      if (ii >= 2) closeUnit();
+      s.stopped = true; s.stopAt = lad[ti] ? lad[ti].id : null;
+      finish();
     };
     if (!startUnit()) finish();
     return s;
@@ -298,8 +315,8 @@ window.NLCheck = (function () {
 
   return {
     KEY: KEY, UNITS: UNITS, BANDS: BANDS, STATUS_LABEL: STATUS_LABEL, GAME_KEYS: GAME_KEYS,
-    unitById: unitById, cardFor: cardFor, ladder: ladder, unitBand: unitBand,
-    progress: progress, statuses: statuses, lastCheckAt: lastCheckAt, playedRounds: playedRounds,
+    ladderUnits: ladderUnits, unitById: unitById, cardFor: cardFor, ladder: ladder, unitBand: unitBand,
+    progress: progress, statuses: statuses, lastCheckAt: lastCheckAt, playedRounds: playedRounds, answered: answered, ENOUGH: ENOUGH,
     due: due, snooze: snooze, statusOf: statusOf, pickItems: pickItems, session: session,
     suggestBand: suggestBand, nextUnit: nextUnit,
     NEED: NEED, correctIn: correctIn, newUnitsOf: newUnitsOf, moveUp: moveUp, hold: hold, needFor: needFor

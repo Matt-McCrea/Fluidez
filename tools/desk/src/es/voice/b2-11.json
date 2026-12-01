@@ -114,59 +114,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How often did they go to the beach?",
+      "q": "Where was she when the lifeguard came?",
       "options": [
-       "Every December",
-       "Only one December",
-       "Several times a year"
-      ],
-      "answer": 0,
-      "x": "De niña, todos los diciembres íbamos a la playa en Santa Marta.",
-      "why": "Íbamos = we used to go."
-     },
-     {
-      "q": "What happened?",
-      "options": [
-       "The lady woke up with a scream",
-       "The lady sat down next to me",
-       "The lady got up in a fright"
+       "Already in the water",
+       "On her way out of the water",
+       "Still on the sand"
       ],
       "answer": 2,
-      "x": "De repente, la señora que estaba a mi lado se levantó asustada.",
-      "why": "De repente = suddenly. Asustada = frightened."
+      "x": "Iba a meterme en el agua cuando llegó el socorrista.",
+      "why": "Iba a meterme = I was about to go in."
      },
      {
-      "q": "What did he say to the boy?",
+      "q": "What about the boy's arms?",
       "options": [
-       "Rest for a while.",
-       "You have rested for a while.",
-       "Did you rest?"
+       "They never kept still.",
+       "They had stopped moving.",
+       "He couldn't lift them."
       ],
       "answer": 0,
-      "x": "Luego le dijo al niño que descansara un rato.",
-      "why": "Le dijo que descansara = he told him to rest."
+      "x": "El chico se hundía y volvía a salir; no paraba de mover los brazos.",
+      "why": "No paraba de moverlos = he kept moving them."
      },
      {
-      "q": "What was the boy doing?",
+      "q": "What did the boy do?",
       "options": [
-       "Waving hello from the beach",
-       "Moving his arms and going under",
-       "Getting out of the water quickly"
+       "He had a rest.",
+       "He refused.",
+       "We aren't told."
+      ],
+      "answer": 2,
+      "x": "Luego le dijo al niño que descansara un rato.",
+      "why": "Le dijo que descansara = he told him to rest. Le dijo que descansó would be he told him that he rested."
+     },
+     {
+      "q": "What do we know about the man in the hat?",
+      "options": [
+       "At first they didn't know his job.",
+       "They had sent somebody to fetch him.",
+       "He had come to look for his family."
+      ],
+      "answer": 0,
+      "x": "Resultó que el señor del sombrero era el socorrista.",
+      "why": "Resultó que = it turned out that."
+     },
+     {
+      "q": "How bad was it?",
+      "options": [
+       "Somebody was hurt, but only a little.",
+       "They were frightened, and that was all.",
+       "It was nothing, nobody even noticed."
       ],
       "answer": 1,
-      "x": "Había un niño que, sin duda, tenía problemas: movía los brazos y se hundía.",
-      "why": "Se hundía = he was going under."
-     },
-     {
-      "q": "Was anyone hurt?",
-      "options": [
-       "No, it was just a scare",
-       "Yes, but it wasn't serious",
-       "We don't know"
-      ],
-      "answer": 0,
       "x": "Al final todo salió bien: solo fue un susto.",
-      "why": "Un susto = a scare."
+      "why": "Un susto = a fright, a scare. Salir bien = to turn out fine."
      }
     ]
    },
@@ -298,22 +298,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"Suddenly, the phone rang\": which one?",
+      "q": "Estaba leyendo en la cama cuando, de repente, ___ el teléfono.",
       "options": [
-       "Al final, sonaba el teléfono.",
-       "De repente, sonó el teléfono.",
-       "De repente, sonaba un teléfono."
+       "sonó",
+       "sonaba",
+       "había sonado"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "De repente + preterite for what suddenly happened."
      },
      {
-      "q": "\"He told me to wait\": Me dijo que ___.",
+      "q": "A mi abuela le daba miedo el mar, y nos dijo que no nos ___ a la orilla.",
       "options": [
-       "esperé",
-       "espero",
-       "esperara"
+       "acercábamos",
+       "acercáramos",
+       "acercaríamos"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "An order in the past: dijo que + past subjunctive."
      }
     ]
    }
@@ -588,59 +590,59 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Who is Ángel?",
+      "q": "What do we know about Eva?",
       "options": [
-       "A neighbour",
-       "A fourth cousin",
-       "The caretaker"
+       "She's quite an elderly woman.",
+       "They're no longer friends.",
+       "They've been friends for years."
+      ],
+      "answer": 2,
+      "x": "Ayer estuvo en la casa Eva, una vieja amiga.",
+      "why": "Una vieja amiga = an old friend, for a long time."
+     },
+     {
+      "q": "What is true about Ángel?",
+      "options": [
+       "He's older than he looks.",
+       "He's younger than he looks.",
+       "He pretends to be older."
+      ],
+      "answer": 1,
+      "x": "Ángel tiene cuarenta años, pero aparenta más.",
+      "why": "Aparenta más = he looks older than he is."
+     },
+     {
+      "q": "How does the writer see Ángel?",
+      "options": [
+       "You feel safer when he's about.",
+       "You hardly ever see him there.",
+       "He may turn up at any moment."
+      ],
+      "answer": 2,
+      "x": "Aparece en la escalera a cualquier hora: es como tener un vigilante fantasma.",
+      "why": "Un vigilante fantasma = a ghost for a security guard."
+     },
+     {
+      "q": "What has happened to him?",
+      "options": [
+       "He has got very thin.",
+       "He can hardly move.",
+       "He hardly says a word."
       ],
       "answer": 0,
-      "x": "Ángel es el vecino del cuarto piso.",
-      "why": "El vecino del cuarto piso = the neighbour on the fourth floor."
+      "x": "Desde que se enfermó parece un palo.",
+      "why": "Parece un palo = he looks like a stick, very thin."
      },
      {
-      "q": "How old does he look?",
+      "q": "What is Eva like, according to him?",
       "options": [
-       "Younger than he is",
-       "Older than he is",
-       "Exactly his age"
-      ],
-      "answer": 1,
-      "x": "Aparenta diez años más de los que tiene.",
-      "why": "Aparenta = he looks (an age)."
-     },
-     {
-      "q": "Does the writer like having Ángel as a neighbour?",
-      "options": [
-       "Yes, the building feels safer with him",
-       "We don't know, he is never there",
-       "No, he feels watched"
+       "Always the centre of attention",
+       "Quick to get angry",
+       "Lovely to have around"
       ],
       "answer": 2,
-      "x": "Es como tener un vigilante fantasma en el edificio.",
-      "why": "Un vigilante fantasma = a ghost security guard."
-     },
-     {
-      "q": "What does he look like?",
-      "options": [
-       "He's very tall",
-       "He's very thin",
-       "He's very strong"
-      ],
-      "answer": 1,
-      "x": "Está flaco como un palo.",
-      "why": "Flaco como un palo = as thin as a rake."
-     },
-     {
-      "q": "What is my brother like?",
-      "options": [
-       "He's quiet",
-       "He's very old",
-       "He's slow"
-      ],
-      "answer": 2,
-      "x": "Mi hermano es lento como una tortuga.",
-      "why": "Lento como una tortuga = as slow as a tortoise."
+      "x": "Todos en la oficina quieren a Eva: es como un sol.",
+      "why": "Es como un sol = she's a ray of sunshine."
      }
     ]
    },
@@ -755,22 +757,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"He's as strong as an ox\": Es fuerte como un ___.",
+      "q": "You went out for bread and there was Eva, whom you hadn't seen for years. What do you tell them at home?",
       "options": [
-       "toro",
-       "palo",
-       "hueso"
+       "Me encontré con Eva en la panadería.",
+       "Quedé de verme con Eva en la panadería.",
+       "Me reuní con Eva en la panadería."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Me encontré con = I ran into. The other two were arranged."
      },
      {
-      "q": "\"She looks ten years older\": ___ diez años más.",
+      "q": "Eva está muerta de sueño porque ___ de Nueva York.",
       "options": [
-       "Se ve como",
-       "Mira",
-       "Aparenta"
+       "acababa de volver",
+       "acaba de volver",
+       "acaba por volver"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Acabar de + infinitive = to have just. Acababa de would be she had just."
      }
     ]
    }
@@ -1053,55 +1057,55 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How does she remember the house?",
+      "q": "Where is the house?",
       "options": [
-       "As an old place",
-       "As a magical place",
-       "As a place with a secret"
-      ],
-      "answer": 1,
-      "x": "Recuerdo aquella casa como un lugar mágico.",
-      "why": "Recuerdo … como = I remember … as."
-     },
-     {
-      "q": "How many floors did the house have?",
-      "options": [
-       "Two",
-       "One, with a patio",
-       "Three"
+       "On the edge of the town",
+       "A long way from the town",
+       "In the middle of the town"
       ],
       "answer": 0,
-      "x": "Se componía de dos pisos, con un corredor alrededor del patio.",
-      "why": "Se componía de = it was made up of. Dos pisos = two floors."
+      "x": "La casa se halla a las afueras del pueblo.",
+      "why": "A las afueras de = on the outskirts of. Se halla = it's located (formal)."
      },
      {
-      "q": "What is the zarzo?",
+      "q": "How many levels did the house have, from top to bottom?",
       "options": [
-       "The cellar under the kitchen",
-       "The attic",
-       "The garden at the back"
+       "Three",
+       "Four",
+       "Two"
       ],
       "answer": 1,
+      "x": "Se componía de dos pisos, más un desván y un sótano.",
+      "why": "Se componía de = it was made up of. Two floors, the attic and the cellar."
+     },
+     {
+      "q": "Where did the staircase take you, in Antioquia?",
+      "options": [
+       "Down to the cellar",
+       "Out to the back patio",
+       "Up to the attic"
+      ],
+      "answer": 2,
       "x": "Por una escalera estrecha se llegaba al zarzo.",
       "why": "El zarzo = the attic, in Antioquia. Elsewhere, el altillo."
      },
      {
-      "q": "What happened when she went up?",
+      "q": "What was the room like?",
       "options": [
-       "She felt something grab her foot",
-       "She fell and broke her foot in the dark",
-       "She found someone asleep"
+       "It had no light of its own.",
+       "It was right under the roof.",
+       "It was the only one with a window."
       ],
-      "answer": 0,
-      "x": "Un día subí sola, tropecé en la oscuridad y sentí que algo me agarraba el pie.",
-      "why": "Algo me agarraba el pie = something was grabbing my foot."
+      "answer": 1,
+      "x": "Era una habitación abuhardillada, con una sola ventana en el techo.",
+      "why": "Abuhardillada = with a sloping roof, like an attic. Una sola ventana = just one window."
      },
      {
-      "q": "Which was smaller?",
+      "q": "What was their flat like?",
       "options": [
-       "The farmhouse",
-       "They were the same",
-       "The flat"
+       "Dark",
+       "Made of wood",
+       "Tiny"
       ],
       "answer": 2,
       "x": "En comparación con la finca, nuestro apartamento parecía una caja de fósforos.",
@@ -1233,22 +1237,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"The house is made up of two floors\": La casa se compone ___ dos pisos.",
+      "q": "You're selling your flat. The living room is small, and you want to say something nice about it that is also true.",
       "options": [
-       "de",
-       "en",
-       "por"
+       "La sala resulta muy acogedora.",
+       "La sala resulta muy espaciosa.",
+       "La sala parece una caja de fósforos."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Acogedora = cosy. Espaciosa = spacious."
      },
      {
-      "q": "\"Compared to my house\": which one?",
+      "q": "Todos los sábados ___ sola al altillo, hasta que un día me caí.",
       "options": [
-       "Comparación de mi casa",
-       "En comparación con mi casa",
-       "En comparando con la casa mía"
+       "subí",
+       "había subido",
+       "subía"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "Imperfect for what she used to do, preterite for what happened one day."
      }
     ]
    }
@@ -1543,58 +1549,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where did she work in 2020?",
+      "q": "What does she think about her facts?",
       "options": [
-       "With just a notebook",
-       "In a large office",
-       "In a notebook shop"
+       "The audience may not know them.",
+       "The audience has asked for them.",
+       "The audience won't believe them."
       ],
       "answer": 0,
-      "x": "Esta libreta fue mi oficina en 2020.",
-      "why": "La libreta = the notebook."
+      "x": "Sin embargo, quisiera presentar algunos datos que, tal vez, sean una novedad.",
+      "why": "Tal vez sean una novedad = they may be new to you."
      },
      {
-      "q": "What does conocerán mean here?",
+      "q": "What does he think?",
       "options": [
-       "They'll learn about them later",
-       "They probably know them",
-       "They must learn them now"
+       "Most of them will need the figures.",
+       "Most of them have seen the figures.",
+       "He'll show them the figures later."
       ],
       "answer": 1,
-      "x": "Muchos de ustedes seguramente conocerán las cifras.",
+      "x": "Muchos de ustedes seguramente conocerán estas cifras.",
       "why": "The future can be a guess about now: conocerán = they probably know."
      },
      {
-      "q": "You're giving a talk and want everyone to look at the screen. What do you say?",
+      "q": "You're giving a talk. The table you're talking about isn't projected; each person has it on paper. What do you say?",
       "options": [
-       "Como puedes ver en la pantalla, señores...",
-       "Como puede ver en la pantalla...",
+       "Como pueden ver en sus documentos...",
+       "Como pueden ver en la diapositiva...",
        "Como pueden ver en la pantalla..."
       ],
-      "answer": 2,
-      "why": "Pueden goes with ustedes, the whole audience."
+      "answer": 0,
+      "why": "Sus documentos = your handouts."
      },
      {
-      "q": "Does she think she has given enough reasons?",
+      "q": "What does she say about her list of reasons?",
       "options": [
-       "No, she wants to add a few more",
-       "Yes, these are enough",
-       "She isn't sure"
+       "There are more, and they come next.",
+       "There are more, but she'll stop there.",
+       "There are no more that she knows of."
       ],
       "answer": 1,
       "x": "¿Podríamos añadir algo más? Sin duda, pero estos puntos bastan.",
-      "why": "Bastan = they are enough."
+      "why": "Bastan = they are enough. Sin duda = certainly."
      },
      {
-      "q": "What did remote work bring?",
+      "q": "What does she think of remote work?",
       "options": [
-       "Freedom, at a cost",
-       "Freedom and lower costs",
-       "Higher costs and no freedom"
+       "It has definitely been a mistake.",
+       "It's too soon to say anything certain.",
+       "All in all, it has its good and bad sides."
       ],
-      "answer": 0,
+      "answer": 2,
       "x": "En definitiva, el teletrabajo trajo libertad, pero también un costo.",
-      "why": "En definitiva = in short. Un costo = a cost."
+      "why": "En definitiva = in short, all in all. It isn't definitely."
      }
     ]
    },
@@ -1728,22 +1734,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "Your talk is nearly over and you want to sum up. How do you start?",
+      "q": "In your talk you've shown what went wrong. Now come the causes, which you haven't mentioned yet. What do you say?",
       "options": [
-       "Antes de empezar,...",
-       "En definitiva,...",
-       "A continuación,..."
+       "En definitiva, estas son las causas.",
+       "A continuación, veremos las causas.",
+       "Para concluir, veamos las causas."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "A continuación = next. Para concluir and en definitiva come at the end."
      },
      {
-      "q": "\"Many of you probably know these figures\": Muchos de ustedes ___ estas cifras.",
+      "q": "You've finished your talk and answered everything. No more hands are up. What do you say?",
       "options": [
-       "conocerán",
-       "conocían",
-       "conozcan"
+       "Si tienen preguntas, las vemos al final, gracias.",
+       "Antes de empezar, muchas gracias por venir.",
+       "Si no tienen más preguntas, muchas gracias."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Si no tienen más preguntas, muchas gracias = if you have no more questions, thank you very much."
      }
     ]
    }
@@ -2098,37 +2106,37 @@
       "why": "Con mucho gusto = you're welcome, in Colombia."
      },
      {
-      "q": "Why would someone say this about a child?",
+      "q": "What's the matter with the child?",
       "options": [
-       "He is ill",
-       "He is going on a trip",
-       "He has an exam"
+       "He's in bed with a fever.",
+       "He's doing badly at school.",
+       "He's behaving badly."
       ],
       "answer": 0,
-      "x": "Ay, que se mejore pronto.",
-      "why": "Que se mejore = I hope he gets better."
+      "x": "Ay, pobrecito, que se mejore pronto.",
+      "why": "Que se mejore = I hope he gets better, when someone is ill."
      },
      {
-      "q": "Has she come?",
+      "q": "What is the other person probably doing?",
       "options": [
-       "No, but she'll come soon",
-       "No, she never came",
-       "Yes, she came quickly"
+       "Getting over an operation",
+       "Going off for the weekend",
+       "Starting a new job"
       ],
       "answer": 2,
-      "x": "Muchísimas gracias por haber venido tan rápido.",
-      "why": "Por haber venido = for coming, and she has come."
+      "x": "Le deseo todo lo mejor en esta nueva etapa.",
+      "why": "Esta nueva etapa = this new stage."
      },
      {
-      "q": "What are they hoping?",
+      "q": "What about the fever?",
       "options": [
-       "That the fever stays away",
-       "That his finger gets better soon",
-       "That the doctor will come back"
+       "It has gone, for now.",
+       "It has come back.",
+       "It has been getting worse."
       ],
       "answer": 0,
       "x": "Crucemos los dedos para que no le vuelva la fiebre.",
-      "why": "Crucemos los dedos = let's keep our fingers crossed."
+      "why": "Crucemos los dedos para que… = let's keep our fingers crossed that…"
      }
     ]
    },
@@ -2208,7 +2216,9 @@
       "en": "Thank you so much for everything you did for us. You're an angel. I hope we see each other soon.",
       "x": "Muchísimas gracias por todo lo que hizo por nosotros. Usted es un ángel. Ojalá nos veamos pronto.",
       "alts": [
-       "Muchísimas gracias por todo lo que [hizo|hiciste] por nosotros. [Usted es|Eres] un ángel. Ojalá nos veamos pronto."
+       "Muchísimas gracias por todo lo que hizo por nosotros. [Usted es|Es] un ángel. [Ojalá|Espero que] nos veamos pronto.",
+       "Muchísimas gracias por todo lo que hiciste por nosotros. [Eres|Tú eres] un ángel. [Ojalá|Espero que] nos veamos pronto.",
+       "Muchísimas gracias por todo lo que [hicieron|ustedes hicieron] por nosotros. Son [unos ángeles|un ángel]. [Ojalá|Espero que] nos veamos pronto."
       ]
      },
      {
@@ -2267,54 +2277,44 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "A friend looked after your children for a whole week. What do you say?",
+      "q": "A friend looked after your children for a whole week while you were in hospital. What do you say?",
       "options": [
-       "A la orden, con gusto.",
+       "Muy amable, muchas gracias.",
        "No sé cómo agradecértelo.",
-       "Que te recuperes enseguida."
+       "Con mucho gusto, de verdad."
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "No sé cómo agradecértelo = I don't know how to thank you. Muy amable is for a small kindness."
      },
      {
-      "q": "\"Thanks for having come so quickly\": Gracias por ___ tan rápido.",
+      "q": "You write to a man you call usted: No sé cómo ___ lo que hizo por mi familia.",
       "options": [
-       "venido",
-       "haber venido",
-       "que vengas"
+       "agradecerle",
+       "agradecerlo",
+       "agradecerse"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Agradecer algo a alguien: le = to you, usted."
      },
      {
-      "q": "A friend has an exam tomorrow. What do you say?",
+      "q": "A friend has a job interview tomorrow. What do you say?",
       "options": [
-       "¡Que te pongas bien!",
-       "¡Que te mejores pronto!",
-       "¡Que te vaya bien!"
+       "¡Que la pases muy bien!",
+       "¡Que te vaya muy bien!",
+       "¡Que se te pase pronto!"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Que te vaya bien = I hope it goes well. Que la pases bien = have a good time."
      },
      {
-      "q": "\"I'm grateful for your help\": Te agradezco ___ ayuda.",
+      "q": "A stranger has picked up your umbrella and run after you with it. What do you say?",
       "options": [
-       "tu",
-       "para tu",
-       "de tu"
+       "A la orden, con mucho gusto.",
+       "Le deseo todo lo mejor.",
+       "Muy amable, muchas gracias."
       ],
-      "answer": 0
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Te lo agradezco ___. (sinceramente)",
-      "x": "sinceramente"
-     },
-     {
-      "q": "Que te ___ pronto. (recuperar)",
-      "x": "recuperes"
+      "answer": 2,
+      "why": "Muy amable = that's very kind. A la orden is an answer to thanks."
      }
     ]
    }
@@ -2853,24 +2853,24 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Does Juan have the scholarship?",
+      "q": "Is he going to help?",
       "options": [
-       "Yes, the letter has arrived",
-       "Not yet, but he hopes to get it",
-       "No, they turned him down"
+       "Maybe, he isn't sure yet.",
+       "No, he isn't able to.",
+       "Yes, if you ask him."
       ],
       "answer": 1,
-      "x": "Ojalá me den la beca.",
-      "why": "Ojalá + present subjunctive = I hope."
+      "x": "Ojalá pudiera ayudarte.",
+      "why": "Ojalá + past subjunctive = I wish I could. Ojalá pueda would be I hope I can."
      },
      {
-      "q": "Why isn't Juan travelling in December?",
+      "q": "Why didn't Juan travel?",
       "options": [
-       "He couldn't afford it",
-       "He went in November",
-       "He has to work at the end"
+       "He thought better of it.",
+       "He had already gone once.",
+       "He couldn't afford it."
       ],
-      "answer": 0,
+      "answer": 2,
       "x": "Yo tenía pensado viajar en diciembre, pero al final no me alcanzó la plata.",
       "why": "Tenía pensado = I'd planned to. No me alcanzó la plata = I didn't have enough money."
      },
@@ -2886,26 +2886,26 @@
       "why": "In Colombia provocar = to fancy, to feel like."
      },
      {
-      "q": "What does Juan prefer?",
+      "q": "What did you do?",
       "options": [
-       "Going out in the cold",
-       "Going away somewhere warm",
-       "Staying at home"
-      ],
-      "answer": 2,
-      "x": "Preferiría que nos quedáramos en la casa a que saliéramos con este frío.",
-      "why": "Preferiría que … a que … = I'd rather … than …"
-     },
-     {
-      "q": "What does she love?",
-      "options": [
-       "Her parents still dance salsa",
-       "Dancing salsa with her parents",
-       "Her parents want to learn salsa"
+       "You said something.",
+       "You kept quiet.",
+       "You told a lie."
       ],
       "answer": 0,
-      "x": "Me fascina que mis papás todavía bailen salsa.",
-      "why": "Todavía bailen = they still dance. Me fascina que takes the subjunctive."
+      "x": "Preferiría que no hubieras dicho nada.",
+      "why": "Preferiría que no hubieras dicho nada = I'd rather you hadn't said anything."
+     },
+     {
+      "q": "What does he think of her ideas?",
+      "options": [
+       "They're unbearable.",
+       "They're just right.",
+       "They're not so bad."
+      ],
+      "answer": 2,
+      "x": "Sus ideas no me disgustan del todo.",
+      "why": "Disgustar = to displease. No del todo = not entirely."
      }
     ]
    },
@@ -3042,40 +3042,44 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"I hope it doesn't rain\": which one?",
+      "q": "You're on the way to your friends' house with a surprise for them. You need to get there first, and you can't tell if they're back. What do you say?",
       "options": [
-       "Ojalo que no llueva.",
-       "Ojalá no llueva.",
-       "Ojalá no lloverá."
+       "Ojalá no hayan llegado todavía.",
+       "Ojalá no hubieran llegado todavía.",
+       "Ojalá hayan llegado ya a la casa."
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Ojalá no hayan llegado = I hope they haven't arrived. No hubieran llegado = I wish they hadn't."
      },
      {
-      "q": "\"I dream of living by the sea\": Sueño ___ vivir cerca del mar.",
+      "q": "Desde niña sueño ___ vivir frente al mar.",
       "options": [
        "de",
-       "a",
-       "con"
+       "con",
+       "en"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Soñar con = to dream of."
      },
      {
-      "q": "\"Would you have liked to travel more?\": which one?",
+      "q": "Your grandfather is ninety and gave up travelling long ago. You wonder about the trips he never made. What do you ask him?",
       "options": [
-       "¿Te habría gustado viajar más?",
-       "¿Te gustaría viajar mucho más?",
-       "¿Te gustó viajar más?"
+       "¿Le habría gustado viajar más?",
+       "¿Le gustaría viajar más?",
+       "¿Le gustó viajar tanto?"
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "¿Le habría gustado…? = would you have liked…?"
      },
      {
-      "q": "\"Is there anything you fancy?\": ¿Hay algo que te ___?",
+      "q": "Prefiero que hablemos en persona a que lo ___ por teléfono.",
       "options": [
-       "apetece",
-       "apetezca",
-       "apetecerá"
+       "hacemos",
+       "hagamos",
+       "haremos"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Prefiero que… a que…, both with the subjunctive."
      },
      {
       "q": "\"He loved being taken for walks\": Le entusiasmaba que lo ___ de paseo.",
@@ -3087,43 +3091,14 @@
       "answer": 1
      },
      {
-      "q": "\"My brothers love dancing\": which one?",
+      "q": "Your daughter has told you she's expecting your first grandchild. What do you say?",
       "options": [
-       "Mis hermanos apasionan bailar.",
-       "Mis hermanos les apasionan bailar.",
-       "A mis hermanos les apasiona bailar."
+       "Me habría gustado ser abuela.",
+       "Siempre he soñado con ser mamá.",
+       "Me ilusiona mucho ser abuela."
       ],
-      "answer": 2
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Ojalá ___ (poder) ayudarte. (pudiera)",
-      "x": "pudiera"
-     },
-     {
-      "q": "¿Dónde te ___ (haber) gustado vivir? (habría)",
-      "x": "habría"
-     },
-     {
-      "q": "Nos ___ que hayas venido. (fascinar)",
-      "x": "fascina"
-     },
-     {
-      "q": "Prefiero que lo hagamos hoy ___ que mañana. (a)",
-      "x": "a"
-     },
-     {
-      "q": "Mi propósito ___ ayudar, pero fracasé. (era)",
-      "x": "era"
-     },
-     {
-      "q": "¿Qué tienes ___ para el verano? (pensado)",
-      "x": "pensado"
+      "answer": 2,
+      "why": "Me ilusiona = I'm really looking forward to. Me habría gustado = I'd have liked to."
      }
     ]
    }

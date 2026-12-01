@@ -670,3 +670,6 @@ a.arc-mode { text-decoration:none; }
 .arc-vline { margin:8px 0 12px; font-size:.86rem; font-weight:700; color:var(--muted); min-height:1.2em; }
 .arc-vline:empty { display:none; }
 .arc-mode:disabled, .arc-mode.off { opacity:.45; cursor:not-allowed; box-shadow:none; }
+
+/* the Spanish beside the English, on the coloured tiles */
+.arc-tile .arc-en { color:inherit; }

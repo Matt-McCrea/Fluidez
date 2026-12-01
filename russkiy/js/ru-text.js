@@ -90,7 +90,8 @@
   /* Polysyllabic words with no stress shown: the gate for learner text. */
   function unstressed(s) {
     var bad = [];
-    nfc(String(s || '')).replace(/[«»"“”„.!?,:;()\[\]–—…]/g, ' ').split(/[\s\-]+/).forEach(function (w) {
+    // -то, -нибудь, -либо are said without stress and need no mark: что́-нибудь
+    nfc(String(s || '')).replace(/([а-яё\u0301])-(нибудь|либо|то)(?![а-яё])/gi, '$1').replace(/[«»"“”„.!?,:;()\[\]–—…]/g, ' ').split(/[\s\-]+/).forEach(function (w) {
       var lw = w.toLowerCase();
       if (vowelsOf(lw).length < 2) return;
       if (lw.indexOf(ACUTE) === -1 && lw.indexOf(GRAVE) === -1 && lw.indexOf('ё') === -1) bad.push(w);
@@ -104,24 +105,33 @@
    * voiced consonant loses its voice, -ться is tsa, -ого is -ova. The stressed
    * vowel carries an acute in words of more than one syllable. */
   var WORDS = {
-    'что': 'shto', 'чтобы': 'shtóby', 'конечно': 'kanyéshna', 'скучно': 'skúshna',
+    'что': 'shto', 'чтобы': 'shtóby', 'конечно': 'kanéshna', 'скучно': 'skúshna',
     'сегодня': 'sivódnya', 'его': 'yivó', 'ничего': 'nichivó', 'здравствуй': 'zdrástvuy',
-    'здравствуйте': 'zdrástvuytye', 'солнце': 'sóntse', 'чувство': 'chústva', 'пожалуйста': 'pazhálsta',
-    'счастье': 'shchástye', 'сейчас': 'sichás', 'лестница': 'lyésnitsa', 'праздник': 'práznik'
+    'здравствуйте': 'zdrástvuyti', 'солнце': 'sóntse', 'сердце': 'sértse', 'шестьдесят': 'shyzdisyát', 'шестьсот': 'shyssót', 'чувство': 'chústva', 'пожалуйста': 'pazhálsta',
+    'счастье': 'shchástye', 'сейчас': 'sichás', 'лестница': 'lésnitsa', 'праздник': 'práznik'
   };
   var C = { 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'ж': 'zh', 'з': 'z', 'й': 'y', 'к': 'k', 'л': 'l', 'м': 'm',
     'н': 'n', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'ф': 'f', 'х': 'kh', 'ц': 'ts', 'ч': 'ch', 'ш': 'sh', 'щ': 'shch' };
   var ACC = { 'a': 'á', 'e': 'é', 'i': 'í', 'o': 'ó', 'u': 'ú', 'y': 'ý' };
   function accent(v) { return v.replace(/[aeiouy](?!.*[aeiouy])/, function (c) { return ACC[c]; }); }
 
-  function translitWord(raw) {
+  /* Adverbs in -го whose г is g (the -ого of adjectives and pronouns is v). */
+  var GO_G = { 'много': 1, 'немного': 1, 'намного': 1, 'премного': 1, 'дорого': 1, 'недорого': 1, 'задорого': 1, 'строго': 1, 'нестрого': 1, 'убого': 1 };
+  /* opt.next: the first letter of the word that follows (a preposition is said
+   * together with it); opt.clitic: the word has no stress of its own. */
+  function translitWord(raw, opt) {
+    opt = opt || {};
     var lw = nfc(raw).toLowerCase();
     var bare = lw.replace(new RegExp('[' + ACUTE + GRAVE + ']', 'g'), '');
     var cap = function (t) { return raw.charAt(0) !== raw.charAt(0).toLowerCase() ? t.charAt(0).toUpperCase() + t.slice(1) : t; };
-    if (WORDS[bare.replace(/ё/g, 'е')]) return cap(WORDS[bare.replace(/ё/g, 'е')]);
+    if (WORDS[bare.replace(/ё/g, 'е')] && !opt.clitic) {
+      var sp = WORDS[bare.replace(/ё/g, 'е')];
+      if (lw !== bare && !/[áéíóúý]/.test(sp)) sp = accent(sp);          // что́-то: the stress is shown
+      return cap(sp);
+    }
     // сч and зч are said щ: счёт shchot, мужчина mushchína
     lw = lw.replace(/[сзж]ч/g, 'щ');
-    var st = stressOf(lw);
+    var st = opt.clitic ? -1 : stressOf(lw);
     // work on the bare letters, remembering which one is stressed
     var L = [], i, c;
     for (i = 0; i < lw.length; i++) {
@@ -130,18 +140,27 @@
       L.push({ c: c, s: i === st });
     }
     var w = L.map(function (x) { return x.c; }).join('');
-    var polysyll = vowelsOf(w).length > 1, known = st !== -1;
+    // sounds not said: здн, стн, стл (поздно, честный, грустный, радостный); гк, гч, гт are said хк, хч, хт
+    for (i = L.length - 2; i >= 1; i--) {
+      if (L[i].c === 'т' && L[i - 1].c === 'с' && (L[i + 1].c === 'н' || L[i + 1].c === 'л') && !L[i].s) L.splice(i, 1);
+      else if (L[i].c === 'д' && L[i - 1].c === 'з' && L[i + 1].c === 'н' && !L[i].s) L.splice(i, 1);
+    }
+    for (i = 0; i < L.length - 1; i++) {
+      if (L[i].c === 'г' && (L[i + 1].c === 'к' || L[i + 1].c === 'ч') && i > 0) L[i].c = 'х';
+    }
+    w = L.map(function (x) { return x.c; }).join('');
+    var polysyll = vowelsOf(w).length > 1 || !!opt.clitic, known = st !== -1 || !!opt.clitic;
     // -ться / -тся
     if (/ть?ся$/.test(w)) { L.splice(L.length - (/ться$/.test(w) ? 4 : 3), 4, { c: 'ц', s: false }, { c: 'а', s: false }); }
     // -ого / -его (adjective and pronoun endings): г is said v
     w = L.map(function (x) { return x.c; }).join('');
-    if (/[оеё]го$/.test(w) && L.length > 3) L[L.length - 2].c = 'в';
+    if (/[оеё]го$/.test(w) && L.length > 3 && !GO_G[w]) L[L.length - 2].c = 'в';
     // voice assimilation, right to left, then final devoicing
     for (i = L.length - 1; i >= 0; i--) {
       c = L[i].c;
       var next = null, j = i + 1;
       while (j < L.length && (L[j].c === 'ь' || L[j].c === 'ъ')) j++;
-      next = j < L.length ? L[j].c : null;
+      next = j < L.length ? L[j].c : (opt.next || null);
       if (VOICED[c] && (next === null || DEVOICERS.indexOf(next) !== -1)) L[i].c = VOICED[c];
       else if (VOICELESS[c] && next && VOICERS.indexOf(next) !== -1) L[i].c = VOICELESS[c];
     }
@@ -152,13 +171,14 @@
       var hard = prev === 'ж' || prev === 'ш' || prev === 'ц';
       var hush = prev === 'ч' || prev === 'щ';
       var red = known && polysyll && !x.s;          // reduced: unstressed in a word whose stress is known
+      if (opt.clitic) red = true;
       var v = null;
       switch (ch) {
         case 'а': v = red && hush && !last ? 'i' : 'a'; break;      // часы́ chisý, but да́ча dácha
         case 'о': v = red ? 'a' : 'o'; break;
         case 'у': v = 'u'; break;
         case 'ы': v = 'y'; break;
-        case 'э': v = 'e'; break;
+        case 'э': v = red && k === 0 ? 'i' : 'e'; break;       // unstressed first э: эта́ж itásh
         case 'и': v = hard ? 'y' : (prev === 'ь' ? 'yi' : 'i'); break;
         case 'е': v = afterCons ? (hard ? (red ? 'y' : 'e') : (red ? 'i' : 'e')) : (red ? (last ? 'ye' : 'yi') : 'ye'); break;
         case 'ё': v = afterCons ? (hard || hush ? 'o' : 'yo') : 'yo'; break;
@@ -166,7 +186,7 @@
         case 'я': v = afterCons ? (red && !last ? 'i' : 'ya') : (red && !last ? 'yi' : 'ya'); break;
       }
       if (v !== null) {
-        out += x.s && polysyll ? accent(v) : v;
+        out += x.s && (polysyll || lw.indexOf(ACUTE) !== -1) ? accent(v) : v;      // a mark written on a one-vowel word (Не́ за что) is kept
       } else if (ch === 'ь') {
         out += (k + 1 < L.length && isVowel(L[k + 1].c)) ? '' : 'ʹ';
       } else if (ch === 'ъ') {
@@ -179,16 +199,29 @@
     return cap(out);
   }
 
-  /* Little words said as part of the next one, so their vowel is reduced too. */
-  var PROCLITIC = { 'до': 'da', 'по': 'pa', 'со': 'sa', 'во': 'va', 'ко': 'ka', 'о': 'a', 'об': 'ab', 'обо': 'aba', 'от': 'at', 'не': 'ni' };
+  /* Little words said as part of the next one: their vowel is reduced, and
+   * their last consonant follows the first sound of the next word (в Москве
+   * f Maskvé, but в Англии v Ánglii; из дома iz dóma; под окном pad aknóm). */
+  var CLITIC = { 'в': 1, 'во': 1, 'к': 1, 'ко': 1, 'с': 1, 'со': 1, 'из': 1, 'без': 1, 'под': 1, 'над': 1, 'от': 1, 'об': 1, 'обо': 1, 'до': 1, 'по': 1, 'о': 1, 'не': 1 };
+  var VOWEL_CLITIC = { 'во': 1, 'ко': 1, 'со': 1, 'до': 1, 'по': 1, 'о': 1, 'не': 1, 'обо': 1 };
+  /* Endings joined by a hyphen, said without stress (что́-то shtó-ta). */
+  var HYPHEN_TAIL = { 'то': 1, 'нибудь': 1, 'либо': 1 };
+  function cap1(p, t) { return p.charAt(0) !== p.charAt(0).toLowerCase() ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+  function firstLetter(tok) { var m = /[а-яё]/i.exec(tok || ''); return m && m.index === 0 ? m[0].toLowerCase() : null; }
   function translit(s) {
     var parts = nfc(String(s || '')).split(/(\s+|[«»"“”„.!?,:;()\[\]–—…\-])/);
     return parts.map(function (p, i) {
       if (!/[а-яё]/i.test(p)) return p;
-      var lw = p.toLowerCase(), pro = PROCLITIC[lw];
-      if (pro && parts[i + 1] && /^\s+$/.test(parts[i + 1]) && parts[i + 2] && /[а-яё]/i.test(parts[i + 2])) {
-        return p.charAt(0) !== lw.charAt(0) ? pro.charAt(0).toUpperCase() + pro.slice(1) : pro;
-      }
+      var lw = p.toLowerCase(), bare = lw.replace(new RegExp('[' + ACUTE + GRAVE + ']', 'g'), '');
+      var sep = parts[i + 1], nxt = parts[i + 2], prv = parts[i - 1], nl = firstLetter(nxt);
+      var space = sep && /^\s+$/.test(sep), hyph = sep === '-';
+      if (prv === '-' && HYPHEN_TAIL[bare] && /[а-яё]/i.test(parts[i - 2] || '')) return translitWord(p, { clitic: true });
+      if (CLITIC[bare] && lw === bare && nl && (space || (hyph && bare === 'по'))) return translitWord(p, { clitic: true, next: nl });
+      // до and the like before a number or a dot (с 9 до 17, как дойти́ до...?), and the unstressed было of не́ было
+      if (VOWEL_CLITIC[bare] && lw === bare && sep != null && sep !== '' && i < parts.length - 1) return translitWord(p, { clitic: true });
+      if (bare === 'было' && lw === bare) return cap1(p, 'byla');
+      // не́ за что: the что is not stressed
+      if (bare === 'что' && /^за$/.test((parts[i - 2] || '').toLowerCase()) && /^не[́]$/i.test(parts[i - 4] || '')) return cap1(p, 'shta');
       return translitWord(p);
     }).join('');
   }

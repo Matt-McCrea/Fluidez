@@ -493,7 +493,7 @@
        "tr": "Kudá ty idyóshʹ?"
       },
       {
-       "en": "I am going home.",
+       "en": "I am going home. (on foot)",
        "x": "Я иду́ домо́й.",
        "alts": [
         "Иду́ домо́й."
@@ -935,7 +935,7 @@
        "options": [
         "хо́дят",
         "идёт",
-        "хотя́т"
+        "хо́дит"
        ],
        "answer": 0,
        "why": "Sometimes, so хо́дят."
@@ -1004,7 +1004,7 @@
      "help": "Type the Russian.",
      "items": [
       {
-       "en": "I go to the library every day.",
+       "en": "I go to the library every day. (on foot)",
        "x": "Я хожу́ в библиоте́ку ка́ждый день.",
        "alts": [
         "Ка́ждый день я хожу́ в библиоте́ку.",
@@ -1015,7 +1015,7 @@
        "tr": "Ya khazhú v bibliatéku kázhdyy denʹ."
       },
       {
-       "en": "Yesterday we went to the museum (and came back).",
+       "en": "Yesterday we went to the museum (on foot, and came back).",
        "x": "Вчера́ мы ходи́ли в музе́й.",
        "alts": [
         "Мы вчера́ ходи́ли в музе́й.",
@@ -1055,7 +1055,7 @@
        "tr": "Véra shla na rabótu."
       },
       {
-       "en": "Sometimes I go to the pool.",
+       "en": "Sometimes I go to the pool. (on foot)",
        "x": "Иногда́ я хожу́ в бассе́йн.",
        "alts": [
         "Я иногда́ хожу́ в бассе́йн.",
@@ -1578,7 +1578,8 @@
        "en": "Look, Tima! (to a friend)",
        "x": "Посмотри́, Ти́ма!",
        "alts": [
-        "Ти́ма, посмотри́!"
+        "Ти́ма, посмотри́!",
+        "Смотри́, Ти́ма!"
        ],
        "why": "Tima is ты, so no -те.",
        "tr": "Pasmatrí, Tíma!"
@@ -1863,7 +1864,7 @@
      ]
     }
    ],
-   "recap": "Emma and Tima walked to the garden and found drawer seven. The key fitted, and inside was a letter with one name on it: Ivan. They did not open it."
+   "recap": "Emma saw Ivan Sergeyevich in the greenhouse and heard him say a name, Lida. A woman lived in the house long ago and suddenly was not there."
   }
  ],
  "texts": [
@@ -1891,9 +1892,9 @@
       "tr": "Pishkóm: at vagzála idíti pryáma da plóshchidi, patóm naléva, ókala rikí."
      },
      {
-      "x": "На трамва́е: трамва́й но́мер три е́дет до остано́вки «Сад».",
+      "x": "На трамва́е: трамва́й но́мер три идёт до остано́вки «Сад».",
       "en": "By tram: tram number three goes to the stop «Garden».",
-      "tr": "Na tramváye: tramváy nómir tri yédit da astanófki «Sat»."
+      "tr": "Na tramváye: tramváy nómir tri idyót da astanófki «Sat»."
      },
      {
       "x": "На маши́не: в це́нтре поезжа́йте пря́мо, а у реки́ нале́во.",
@@ -1977,11 +1978,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-10-t2",
-   "title": "Куда́ вы хо́дите?",
+   "id": "a1-10-h1",
+   "title": "Where do you go?",
    "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "Four people say where they go in town and how they get there.",
    "paras": [
     [
      {
@@ -2066,44 +2071,58 @@
    ],
    "questions": [
     {
-     "q": "Who has no car?",
+     "q": "How does Vera get to work?",
      "options": [
-      "Anton",
-      "Lev",
-      "Vera",
-      "Nina Pavlovna"
-     ],
-     "answer": 3
-    },
-    {
-     "q": "Where does Tima go on Saturdays?",
-     "options": [
-      "To the theatre",
-      "To the pool",
-      "To the library",
-      "To the market"
+      "By bus",
+      "By tram",
+      "On foot"
      ],
      "answer": 1
     },
     {
-     "q": "Who goes to the theatre once a week?",
+     "q": "When does Tima go to the pool?",
+     "options": [
+      "On Saturdays",
+      "On Sundays",
+      "Every day"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who is most likely to own a car?",
      "options": [
       "Vera",
-      "Anton",
-      "Lev",
-      "Nina Pavlovna"
+      "Nina Pavlovna",
+      "Anton"
      ],
      "answer": 2
     },
     {
-     "q": "Как Ве́ра е́здит на рабо́ту?",
-     "accept": [
-      "на трамва́е",
-      "Она́ е́здит на трамва́е.",
-      "Ве́ра е́здит на трамва́е.",
-      "Она́ е́здит на рабо́ту на трамва́е.",
-      "на рабо́ту на трамва́е"
-     ]
+     "q": "How did Anton go to Omsk?",
+     "options": [
+      "By car",
+      "By train",
+      "By tram"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How often does Lev go to the theatre?",
+     "options": [
+      "Every day",
+      "Once a week",
+      "Never"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Nina Pavlovna go on foot?",
+     "options": [
+      "The shop is far",
+      "She dislikes trams",
+      "She has no car"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2327,7 +2346,7 @@
      "tr": "Net, éta blíska. Sat správa, ókala rikí."
     },
     {
-     "npc": "Трамва́й но́мер три е́дет до са́да. Остано́вка там, сле́ва.",
+     "npc": "Трамва́й но́мер три идёт до са́да. Остано́вка там, сле́ва.",
      "npcEn": "Tram number three goes to the garden. The stop is there, on the left.",
      "intent": "Thank her and say goodbye.",
      "accept": [
@@ -2335,7 +2354,124 @@
       "Спаси́бо вам! До свида́ния!",
       "Хорошо́, спаси́бо! До свида́ния!"
      ],
-     "tr": "Tramváy nómir tri yédit da sáda. Astanófka tam, sléva."
+     "tr": "Tramváy nómir tri idyót da sáda. Astanófka tam, sléva."
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-10-k1",
+   "title": "Going places",
+   "brief": "Say where you are going and where you often go, and ask the way. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "До́брый день! Куда́ вы идёте?",
+     "en": "Good afternoon! Where are you going?",
+     "tr": "Dóbryy denʹ! Kudá vy idyóti?",
+     "hints": [
+      "Я иду́ в ...",
+      "Я иду́ на ...",
+      "Я иду́ домо́й"
+     ],
+     "model": [
+      {
+       "x": "Я иду́ в сад.",
+       "en": "I am going to the garden.",
+       "tr": "Ya idú f sat."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Сего́дня я иду́ в библиоте́ку.",
+       "en": "Today I am going to the library.",
+       "tr": "Sivódnya ya idú v bibliatéku."
+      }
+     ]
+    },
+    {
+     "x": "Куда́ ты ча́сто хо́дишь?",
+     "en": "Where do you often go? (to a friend, on foot)",
+     "tr": "Kudá ty chásta khódishʹ?",
+     "hints": [
+      "Я хожу́ в ...",
+      "Я хожу́ на ..."
+     ],
+     "model": [
+      {
+       "x": "Я хожу́ в библиоте́ку ка́ждый день.",
+       "en": "I go to the library every day.",
+       "tr": "Ya khazhú v bibliatéku kázhdyy denʹ."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Иногда́ я хожу́ в бассе́йн.",
+       "en": "Sometimes I go to the pool. (on foot)",
+       "tr": "Inagdá ya khazhú v basséyn."
+      }
+     ]
+    },
+    {
+     "x": "Ты е́дешь на трамва́е?",
+     "en": "Are you going by tram? (friend)",
+     "tr": "Ty yédishʹ na tramváye?",
+     "hints": [
+      "Нет, я е́ду на ...",
+      "Да, я е́ду ..."
+     ],
+     "model": [
+      {
+       "x": "Я е́ду на авто́бусе.",
+       "en": "I am going by bus.",
+       "tr": "Ya yédu na aftóbusi."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger politely where the stop is.",
+     "hints": [
+      "Извини́те, ...",
+      "Где ...?"
+     ],
+     "model": [
+      {
+       "x": "Извини́те, где остано́вка?",
+       "en": "Excuse me, where is the stop?",
+       "tr": "Izviníti, gde astanófka?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger how to get to the library on foot.",
+     "hints": [
+      "Как ...?",
+      "... до ...?"
+     ],
+     "model": [
+      {
+       "x": "Как дойти́ до библиоте́ки?",
+       "en": "How do I get to the library on foot?",
+       "tr": "Kak daytí da bibliatéki?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask whether it is far.",
+     "hints": [
+      "Э́то ...?",
+      "... далеко́?"
+     ],
+     "model": [
+      {
+       "x": "Э́то далеко́?",
+       "en": "Is it far?",
+       "tr": "Éta dalikó?"
+      }
+     ]
     }
    ]
   }
@@ -2387,7 +2523,7 @@
      ]
     }
    ],
-   "model": "Я люблю́ кафе́ о́коло реки́. Как дойти́ от вокза́ла? Иди́те пря́мо до пло́щади, пото́м нале́во. Кафе́ спра́ва, о́коло реки́. Э́то недалеко́, де́сять мину́т пешко́м. На трамва́е: трамва́й три е́дет до остано́вки «Река́»."
+   "model": "Я люблю́ кафе́ о́коло реки́. Как дойти́ от вокза́ла? Иди́те пря́мо до пло́щади, пото́м нале́во. Кафе́ спра́ва, о́коло реки́. Э́то недалеко́, де́сять мину́т пешко́м. На трамва́е: трамва́й три идёт до остано́вки «Река́»."
   },
   {
    "id": "a1-10-w2",
@@ -2494,7 +2630,7 @@
    "x": "вокза́л",
    "alts": [],
    "en": "We are going to the station.",
-   "why": "A he-word stays the same."
+   "why": "A masculine word keeps its basic form here."
   },
   {
    "kind": "gap",
@@ -2541,7 +2677,7 @@
   {
    "kind": "type",
    "lesson": "a1-10-l2",
-   "en": "Once a week we go to the pool.",
+   "en": "Once a week we go to the pool. (on foot)",
    "x": "Раз в неде́лю мы хо́дим в бассе́йн.",
    "alts": [
     "Мы хо́дим в бассе́йн раз в неде́лю.",

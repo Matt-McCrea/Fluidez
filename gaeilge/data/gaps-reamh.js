@@ -107,7 +107,7 @@ var items = [
 {"k":"reamh","q":"Tá tionchar mór ___ teilifís ar dhaoine óga.","a":"ag an","o":["ag an","ar an","leis an","don"],"e":"Television has a great influence on young people.","w":"Tionchar ag ... ar: influence of, on.","b":"B2","t":"nath","s":1},
 {"k":"reamh","q":"Is beag mo mheas ___ bpolaiteoir céanna.","a":"ar an","o":["ar an","leis an","don","faoin"],"e":"I have little respect for that same politician.","w":"Meas ar: respect for.","b":"B2","t":"nath","s":1},
 {"k":"reamh","q":"Tá sé mar aidhm ___ (them) an scoil a shábháil.","a":"acu","o":["acu","orthu","leo","dóibh"],"e":"It's their aim to save the school.","w":"Mar aidhm ag: the aim of.","b":"B2","t":"nath","s":1},
-{"k":"reamh","q":"Tá cúram na clainne ___ (her).","a":"uirthi","o":["uirthi","léi","di","fúithi"],"e":"She has the care of the family.","w":"A duty or care is on you: cúram ar.","b":"B2","t":"nath","s":1},
+{"k":"reamh","q":"Tá cúram na clainne ___ (her).","a":"uirthi","x":["aici"],"o":["uirthi","léi","di","fúithi"],"e":"She has the care of the family.","w":"A duty or care is on you: cúram ar.","b":"B2","t":"nath","s":1},
 {"k":"reamh","q":"Tá an dualgas ___ (us) labhairt amach.","a":"orainn","o":["orainn","linn","dúinn","fúinn"],"e":"We have the duty to speak out.","w":"A duty is on you: dualgas ar.","b":"B2","t":"nath","s":1},
 {"k":"reamh","q":"Ní ___ (her) an talamh ar chor ar bith.","a":"léi","o":["léi","uirthi","di","chuici"],"e":"The land isn't hers at all.","w":"Is le: belong to.","b":"B2","t":"nath","s":1},
 {"k":"reamh","q":"Tá suim agam ___ spórt.","a":"i","o":["i","ar","ag","faoi"],"e":"I'm interested in sport.","w":"Suim i: interest in.","b":"A2","t":"eolas","s":1},

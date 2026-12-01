@@ -1,0 +1,149 @@
+{
+ "hear": {
+  "from": "p-cena-especial-vocab6",
+  "title": "Getting ready",
+  "kind": "conversation",
+  "speakersNote": "Two people prepare something at home.",
+  "questions": [
+   {
+    "q": "What is special about tonight?",
+    "options": [
+     "It is a birthday party",
+     "It is a dinner",
+     "It is the end of a trip"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is Julia cooking?",
+    "options": [
+     "Fish with potatoes and salad",
+     "Soup with bread",
+     "Rice with cheese and vegetables"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the guests prefer to drink?",
+    "options": [
+     "Red wine",
+     "Beer",
+     "Fruit juice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is different from the guests in what he wants to drink?",
+    "options": [
+     "Sebastián, who wants cold beer",
+     "Julia, who wants cold water",
+     "Both of them, who want wine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Sebastián lay the table?",
+    "options": [
+     "At six",
+     "At eight",
+     "At noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why will tomorrow's breakfast be lighter?",
+    "options": [
+     "They will get up late",
+     "They have no bread at home",
+     "They are eating a lot tonight"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-15-k1",
+  "title": "Describe it",
+  "brief": "Describe an object or a meal in some detail: what it has, what it is like and what it is for. Two or three sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué bebemos?",
+    "en": "What shall we drink?",
+    "hints": [
+     "Yo quiero",
+     "Prefiero",
+     "pero"
+    ],
+    "model": [
+     {
+      "x": "Los invitados prefieren vino tinto, pero yo quiero cerveza fría.",
+      "en": "The guests prefer red wine, but I want a cold beer."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Yo prefiero agua, pero hay vino tinto para los invitados.",
+      "en": "I prefer water, but there is red wine for the guests."
+     }
+    ]
+   },
+   {
+    "x": "Una pregunta más: ¿de qué color es tu carro?",
+    "en": "One more question: what colour is your car?",
+    "hints": [
+     "Mi carro es",
+     "Es bastante",
+     "pero"
+    ],
+    "model": [
+     {
+      "x": "Mi carro es negro y bastante pequeño, pero es muy resistente.",
+      "en": "My car is black and quite small, but it is very sturdy."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say what you are cooking tonight: rice with cheese and vegetables.",
+    "hints": [
+     "Hoy preparo",
+     "con"
+    ],
+    "model": [
+     {
+      "x": "Hoy preparo arroz con queso y verduras.",
+      "en": "Today I am making rice with cheese and vegetables."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Describe a chair part by part: legs, seat and a wooden back.",
+    "hints": [
+     "La silla tiene",
+     "y un"
+    ],
+    "model": [
+     {
+      "x": "La silla tiene cuatro patas, un asiento y un respaldo de madera.",
+      "en": "The chair has four legs, a seat and a wooden back."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that your chair is as sturdy as any metal piece of furniture.",
+    "hints": [
+     "Es tan",
+     "como"
+    ],
+    "model": [
+     {
+      "x": "Es tan resistente como cualquier mueble de metal.",
+      "en": "It's as sturdy as any metal piece of furniture."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "hear": {
+  "from": "p-concierto-al-aire-libre",
+  "title": "A night in the rain",
+  "kind": "report",
+  "speakersNote": "A person who was there describes a concert in the open air.",
+  "questions": [
+   {
+    "q": "What was special about this concert for the band?",
+    "options": [
+     "It was their last concert of the year",
+     "They were playing outdoors for so many people",
+     "They were playing together for the first time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the organisers fear when the rain began?",
+    "options": [
+     "That the band would not arrive in time",
+     "That the stage would not stay up in the wind",
+     "That they would have to cancel everything"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the singer suggest?",
+    "options": [
+     "Waiting a little before deciding",
+     "Moving the concert indoors",
+     "Starting at once in spite of the rain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long had the audience been waiting under umbrellas?",
+    "options": [
+     "About half an hour",
+     "Almost an hour",
+     "Over two hours"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the band play for two hours without a break?",
+    "options": [
+     "Because the tickets were very expensive",
+     "Because the singer had a train to catch",
+     "They seemed to want to make up for lost time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did people feel about the evening in the end?",
+    "options": [
+     "It was the best night of the summer",
+     "It was a good start to the summer",
+     "It was too short for a summer night"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-07-k1",
+  "title": "What you like and prefer",
+  "brief": "You will be asked about your likes and preferences. Say what you like other people to do, what you prefer and why.",
+  "prompts": [
+   {
+    "x": "¿Cuál de estos dos carros te gusta más?",
+    "en": "Which of these two cars do you like more?",
+    "hints": [
+     "Prefiero",
+     "porque",
+     "Me gusta más"
+    ],
+    "model": [
+     {
+      "x": "Prefiero un carro pequeño y rápido.",
+      "en": "I prefer a small, fast car."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Prefiero el rojo al azul. Es más barato, y me gusta que sea tan grande.",
+      "en": "I prefer the red one to the blue one. It's cheaper, and I like that it's so big."
+     }
+    ]
+   },
+   {
+    "x": "¿Y le gusta el barrio?",
+    "en": "And do you like the neighbourhood?",
+    "hints": [
+     "Lo que más me gusta",
+     "Lo que menos me gusta",
+     "Me gusta que"
+    ],
+    "model": [
+     {
+      "x": "Sí, lo que más me gusta es que los vecinos se saludan. Lo que menos me gusta es el ruido.",
+      "en": "Yes, what I like most is that the neighbours greet each other. What I like least is the noise."
+     }
+    ]
+   },
+   {
+    "x": "¿Qué haces los domingos?",
+    "en": "What do you do on Sundays? (to a friend)",
+    "hints": [
+     "Me gusta que",
+     "Prefiero",
+     "a salir"
+    ],
+    "model": [
+     {
+      "x": "Los domingos me gusta que mi familia venga a almorzar. Prefiero cocinar a salir.",
+      "en": "On Sundays I like it when my family comes for lunch. I prefer cooking to going out."
+     }
+    ]
+   },
+   {
+    "x": "¿Prefieres una habitación clara o más oscura?",
+    "en": "Do you prefer a bright room or a darker one?",
+    "hints": [
+     "Prefiero",
+     "porque",
+     "Me gusta que"
+    ],
+    "model": [
+     {
+      "x": "Prefiero una habitación clara porque me gusta que entre mucha luz.",
+      "en": "I prefer a bright room because I like a lot of light coming in."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "You are at the market. Ask how much the tomatoes are today.",
+    "hints": [
+     "¿A cuánto...?",
+     "¿...los tomates hoy?"
+    ],
+    "model": [
+     {
+      "x": "¿A cuánto están los tomates hoy?",
+      "en": "What are the tomatoes going for today?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he likes people calling him at night.",
+    "hints": [
+     "¿Te gusta que...?",
+     "¿...te llamen?"
+    ],
+    "model": [
+     {
+      "x": "¿Te gusta que te llamen por la noche?",
+      "en": "Do you like people calling you at night?"
+     }
+    ]
+   }
+  ]
+ }
+}

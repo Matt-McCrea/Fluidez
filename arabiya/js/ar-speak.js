@@ -28,7 +28,7 @@ window.ARSpeak = (function () {
   var NAME = { en: 'Speak', ar: 'تَكَلَّم', tr: 'Takallam' };
   var VARIETY_KEY = 'talaqa.arcade';                    // the Ibarat sheet keeps the variety here, as .pv
   var VARIETIES = [['msa', 'Fuṣḥā'], ['lev', 'Shāmī'], ['egy', 'Maṣrī']];
-  var VARIETY_HELP = 'Shāmī is spoken in Syria, Lebanon, Jordan and Palestine. Maṣrī is Egyptian. Fuṣḥā is formal, for writing and news.';
+  var VARIETY_HELP = 'Shāmī is spoken in Syria, Lebanon, Jordan and Palestine. Maṣrī is Egyptian. Fuṣḥā is formal, for writing and news, and it is what the desk course teaches: if you follow that, choose it.';
   var DEFAULT_VARIETY = 'lev';
   /* The variety to speak: the Ibarat sheet's choice. 'all' or nothing means shāmī. */
   function variety() {
@@ -77,7 +77,7 @@ window.ARSpeak = (function () {
   }
   function rnd(rng) { return (rng || Math.random)(); }
   function shuffle(a, rng) { return GC.shuffle(a, rng); }
-  function show(w) { var h = host(); clear(h); h.appendChild(w); }
+  function show(w) { var h = host(); clear(h); h.appendChild(w); try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   function wrapEl() {
     var w = el('div', 'arc-stats arc-speak');
     w.style.setProperty('--g', HUE);
@@ -121,14 +121,20 @@ window.ARSpeak = (function () {
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(mem || {})); } catch (e) {} }
   function packDone(n) { return !!load().passed[n]; }
-  function packOpen(n) { return n === 1 || packDone(n - 1); }
+  function packOpen(n) { return !!packN(n); }                 // none is locked: the order is only a suggestion
   function _reset() { mem = null; }
   function markStarted() { if (window.ARHuruf && window.ARHuruf.markStarted) window.ARHuruf.markStarted(); }
+
+  /* A note with its Arabic spelt out in Latin letters as well: whoever is in Talk may not read the letters yet. */
+  function roman(text) {
+    if (!text) return text;
+    return String(text).replace(/[\u0600-\u06FF\u0750-\u077F]+(?:[ \u00a0][\u0600-\u06FF\u0750-\u077F]+)*/g, function (run) { return run + ' (' + AR.translit(run) + ')'; });
+  }
 
   // ---- the items ------------------------------------------------------------------------------------------
   function base(pack, p, v, over) {
     var it = { kind: 'speak', play: 'choose', cefr: p.b || 'A1', bonus: 0, topic: 'speak', level: 'full', variety: null,
-      note: p.n || null, en: p.en, speakPack: pack.n, speakKind: null };
+      note: roman(p.n) || null, en: p.en, speakPack: pack.n, speakKind: null };
     for (var k in over) it[k] = over[k];
     return it;
   }
@@ -233,21 +239,19 @@ window.ARSpeak = (function () {
   }
 
   // ---- screens ---------------------------------------------------------------------------------------------
+  function nextPack() { return packs().filter(function (k) { return !packDone(k.n); })[0] || null; }
   function packRow(k) {
-    var open = packOpen(k.n), done = packDone(k.n);
+    var done = packDone(k.n), nx = nextPack();
     var b = el('button', 'arc-pick' + (done ? ' on' : ''));
     b.type = 'button';
-    b.disabled = !open;
-    var t = el('b', null, k.n + '  ');
-    t.appendChild(document.createTextNode(k.en));
-    b.appendChild(t);
-    b.appendChild(el('span', null, done ? 'passed' : open ? 'open' : 'locked: pass pack ' + (k.n - 1) + ' first'));
-    b.addEventListener('click', function () { nav.push('card'); packCard(k.n); });
+    b.appendChild(el('b', null, k.n + '  ' + k.en));
+    b.appendChild(el('span', null, done ? 'passed' : nx && nx.n === k.n ? 'next' : 'open'));
+    b.addEventListener('click', function () { nav.push('card', function () { packCard(k.n); }); packCard(k.n); });
     return b;
   }
   /* The Speak strand, for the stage-0 home. compact: just the pack to do next (the first open). */
-  function section(parent, compact) {
-    parent.appendChild(strandHead(NAME.en, NAME.ar, NAME.tr));
+  function section(parent, compact, bare) {
+    if (!bare) parent.appendChild(strandHead(NAME.en, NAME.ar, NAME.tr));
     var all = packs();
     if (!all.length) { parent.appendChild(el('p', 'arc-sub', 'The speaking packs are not here yet.')); return; }
     if (compact) {
@@ -270,7 +274,7 @@ window.ARSpeak = (function () {
   function home() {
     var w = wrapEl();
     w.appendChild(top(NAME.en, function () { nav.board(); }));
-    w.appendChild(el('p', 'arc-sub', 'Short packs of everyday phrases. Pass a pack to open the next.'));
+    w.appendChild(el('p', 'arc-sub', 'Short packs of everyday phrases, easiest first. Every pack is open.'));
     section(w, false);
     if (window.ARConvo) window.ARConvo.section(w, null, home);
     show(w);
@@ -312,44 +316,6 @@ window.ARSpeak = (function () {
     try { f = (JSON.parse(localStorage.getItem(VARIETY_KEY)) || {}).focus; } catch (e) { f = null; }
     return Array.isArray(f) ? f : [];
   }
-  /* The Talk home: the speaking side, before and after the letters test. */
-  function talkHome() {
-    var H = window.ARHuruf;
-    var w = el('div', 'arc arc-first arc-talk');
-    w.appendChild(modeToggle());
-    var hoyAt = el('div');
-    w.appendChild(hoyAt);
-    // the weekly check shows on Talk as well, since Talk is where the app opens
-    var g0 = window.ARArcade && window.ARArcade.guideNode ? window.ARArcade.guideNode() : null;
-    if (g0) { w.appendChild(g0); w.classList.add('arc-guided'); }
-    var brand = el('div', 'arc-first-brand');
-    brand.appendChild(UI.ar('طَلَاقَة', 'big'));
-    brand.appendChild(el('div', 'arc-brand', 'Ṭalāqa'));
-    w.appendChild(brand);
-    w.appendChild(el('p', 'arc-sub', H && H.unlocked()
-      ? 'Talk: packs, conversations and phrases, led by the sound. Switch to Script for the games and the letters.'
-      : 'You can start speaking Arabic now, and learn the letters alongside. Switch to Script for the letters course. The word and grammar games open when you know the letters.'));
-    if (window.ARAbc) w.appendChild(window.ARAbc.entryCard());
-    section(w, false);
-    if (window.ARConvo) window.ARConvo.section(w, focus(), function () { nav.board(); });
-    var books = window.AR_PHRASES || [];
-    if (books.length && window.ARArcade && window.ARArcade.practisePhrases) {
-      w.appendChild(strandHead('Phrases', 'عِبَارَات', 'ʿIbārāt'));
-      var f = focus(), labels = window.ARArcade.themeLabels ? f.map(window.ARArcade.themeLabels) : f;
-      var b = el('button', 'arc-mode on');
-      b.type = 'button';
-      b.appendChild(el('b', null, 'Practise phrases'));
-      b.appendChild(el('span', null, f.length ? 'Topics: ' + labels.join(', ') : 'All topics'));
-      b.addEventListener('click', function () { window.ARArcade.practisePhrases(); });
-      var row = el('div', 'arc-modes sp-modes');
-      row.appendChild(b);
-      w.appendChild(row);
-    }
-    var bl = window.ARArcade && window.ARArcade.backupLink ? window.ARArcade.backupLink() : null;
-    if (bl) w.appendChild(bl);
-    if (window.ARArcade && window.ARArcade.hoyPlace) window.ARArcade.hoyPlace(hoyAt, w);
-    show(w);
-  }
 
   function packCard(n) {
     var pack = packN(n);
@@ -376,7 +342,7 @@ window.ARSpeak = (function () {
         var cl = clip(p, v);
         var sp = cl && UI.speaker(cl.t, cl.v);
         if (sp) c.appendChild(sp);
-        if (p.n) c.appendChild(UI.rich(el('p', 'sp-note'), p.n));
+        if (p.n) c.appendChild(UI.rich(el('p', 'sp-note'), roman(p.n)));
         cards.appendChild(c);
       });
     }
@@ -391,7 +357,7 @@ window.ARSpeak = (function () {
     go.appendChild(el('b', null, 'Start'));
     go.appendChild(el('span', null, '10 questions, 80% right to pass'));
     go.addEventListener('click', function () { startRound(n); });
-    var modes = el('div', 'arc-modes');
+    var modes = el('div', 'arc-modes arc-start');
     modes.appendChild(go);
     w.appendChild(modes);
     paint();
@@ -437,7 +403,7 @@ window.ARSpeak = (function () {
   function init(o) { for (var k in o) nav[k] = o[k]; }
 
   return {
-    init: init, nav: function () { return nav; }, mode: mode, setMode: setMode, modeToggle: modeToggle, talkHome: talkHome, focus: focus, packs: packs, packOpen: packOpen, packDone: packDone, section: section, home: home, packCard: packCard,
+    init: init, nav: function () { return nav; }, mode: mode, setMode: setMode, modeToggle: modeToggle, nextPack: nextPack, focus: focus, packs: packs, packOpen: packOpen, packDone: packDone, section: section, home: home, packCard: packCard,
     startRound: startRound, packItems: packItems, variety: variety, setVariety: setVariety, trOf: trOf, textOf: textOf,
     clip: clip, state: load, last: function () { return lastItem; }, ROUND: ROUND, PASS_FRAC: PASS_FRAC, NAME: NAME, HUE: HUE, _reset: _reset
   };

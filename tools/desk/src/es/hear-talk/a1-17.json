@@ -1,0 +1,167 @@
+{
+ "hear": {
+  "from": "p-noche-cultural-verbos18",
+  "title": "A festival night",
+  "kind": "talk",
+  "speakersNote": "One person tells what a group of friends did on a trip.",
+  "questions": [
+   {
+    "q": "Why do the friends travel to a small town?",
+    "options": [
+     "For a festival",
+     "For a family wedding",
+     "For a football match"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do people do in the main square at night?",
+    "options": [
+     "They sell fruit and bread",
+     "They sing and dance",
+     "They watch a film"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the friends do while they walk the streets?",
+    "options": [
+     "They talk to many strangers",
+     "They buy small souvenirs",
+     "They listen to music"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the local restaurant cook?",
+    "options": [
+     "Fast food",
+     "Traditional dishes",
+     "Only cold desserts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the speaker do differently from the friends?",
+    "options": [
+     "Only the speaker sings loudly",
+     "The speaker only watches",
+     "The speaker loves dancing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do they get back to the hotel?",
+    "options": [
+     "By taxi",
+     "By bus",
+     "They walk"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-17-k1",
+  "title": "Yes, no and quiet please",
+  "brief": "Answer a few yes or no questions and ask for quiet politely. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Hay pan?",
+    "en": "Is there any bread?",
+    "hints": [
+     "Sí, hay ...",
+     "No, no hay ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, hay pan en la cocina.",
+      "en": "Yes, there is bread in the kitchen."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, no hay pan.",
+      "en": "No, there is no bread."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes alguna pregunta?",
+    "en": "Do you have any questions?",
+    "hints": [
+     "Sí, ...",
+     "No, no ..."
+    ],
+    "model": [
+     {
+      "x": "No, no tengo preguntas.",
+      "en": "No, I have no questions."
+     }
+    ]
+   },
+   {
+    "x": "¿Tienes hambre?",
+    "en": "Are you hungry?",
+    "hints": [
+     "Sí, tengo ...",
+     "No, no ..."
+    ],
+    "model": [
+     {
+      "x": "Tengo mucha hambre.",
+      "en": "I'm really hungry."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, no tengo hambre.",
+      "en": "No, I'm not hungry."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask people to be quiet: the baby is sleeping.",
+    "hints": [
+     "¡Shhh! ...",
+     "Está ..."
+    ],
+    "model": [
+     {
+      "x": "¡Shhh! Está durmiendo el bebé.",
+      "en": "Shh! The baby is sleeping."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely ask for quiet: the film is about to start.",
+    "hints": [
+     "Silencio, ...",
+     "Va a ..."
+    ],
+    "model": [
+     {
+      "x": "Silencio, por favor, va a empezar la película.",
+      "en": "Quiet, please, the film is about to start."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend if he or she speaks English.",
+    "hints": [
+     "¿Hablas ...?",
+     "¿Y tú?"
+    ],
+    "model": [
+     {
+      "x": "¿Hablas inglés?",
+      "en": "Do you speak English?"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -46,33 +46,97 @@ store['desk.xx.prog'] = JSON.stringify({ lastLesson: { lesson: 'l4' } });
 ok(H.taughtTenses().join() === 'preterito,futuro', 'taught tenses across chapters');
 store['desk.xx.prog'] = JSON.stringify({ lastLesson: { lesson: 'l2' } });
 
-// schedule: day 0, 1, 3, 8, then never
-T.register(T.byId('l2'));
-const L = T.state().lessons.l2, td = L.start;
-ok(T.dueLessons().length === 1, 'a new lesson is not due on day 0');
-const round = T.buildRound();
-ok(round.length === 10, 'the round has ' + round.length + ' questions, wanted 10');
-T.closeRound(round);
-ok(T.dueLessons().length === 0 && L.steps === 1, 'day 0 done but the lesson is still due the same day');
-const realNow = Date.now;
-const at = d => { Date.now = () => realNow() + d * 864e5; };
-at(1); ok(T.dueLessons().length === 1, 'not due on day 1'); T.closeRound(T.buildRound());
-at(2); ok(T.dueLessons().length === 0, 'due on day 2, which is not a step');
-at(3); ok(T.dueLessons().length === 1, 'not due on day 3'); T.closeRound(T.buildRound());
-at(8); ok(T.dueLessons().length === 1, 'not due on day 8'); T.closeRound(T.buildRound());
-at(20); ok(T.dueLessons().length === 0 && L.steps === 4, 'a lesson is still due after day 8');
-ok(T.buildRound().length === 10, 'practise again gave no round');
-Date.now = realNow;
+// taking lessons in: at the first place the earlier lessons of the unit, later every lesson since the last place
+ok(T.state().place === undefined, 'a place before any was taken in');
+delete store['desk.xx.prog'];
+T.setPosition(T.byId('l2')); T.takeIn(H.position());
+ok(Object.keys(T.state().lessons).sort().join() === 'l1,l2', 'the first place did not take in the unit: ' + Object.keys(T.state().lessons));
+T.setPosition(T.byId('l4')); T.takeIn(H.position());
+ok(Object.keys(T.state().lessons).sort().join() === 'l1,l2,l3,l4', 'a later place did not take in the lessons between');
+delete T.state().lessons.l3; delete T.state().lessons.l4; T.setPosition(T.byId('l2')); T.takeIn(H.position());
+ok(!T.state().lessons.l4, 'a place further back took in later lessons');
 
-// an item typed right on two different days is finished
-const row = round[0], key = row.key;
+// each question has its own schedule: 1, 4, 12 days, then typed right for good
+const realNow = Date.now, at = d => { Date.now = () => realNow() + d * 864e5; };
+T.state().items = {};
+const w0 = T.waiting();
+ok(w0.fresh.length === 24 && w0.due.length === 0, 'fresh ' + w0.fresh.length + ' due ' + w0.due.length);
+const round = T.buildRound();
+ok(round.length === 10 && new Set(round.map(r => r.key)).size === 10, 'a round is ten different questions');
+ok(new Set(round.map(r => r.e.id)).size === 2, 'new questions come from the oldest and the newest lesson');
+const row = round[0], key = row.key, R = () => T.state().items[key], day = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5), d0 = day();
 T.record(key, 'good', false);
-ok(!T.finished(key), 'a tap finished an item');
-T.record(key, 'good', true); T.record(key, 'good', true);
-ok(!T.finished(key), 'two typed answers on one day finished an item');
-at(1); T.record(key, 'good', true); Date.now = realNow;
-ok(T.finished(key), 'typed right on two days did not finish an item');
-ok(T.buildRound().every((r, i, a) => !T.finished(r.key) || a.slice(0, i).every(x => T.finished(x.key))), 'finished items are not last in the round');
+ok(R().due === d0 + 1 && R().st === 1 && !T.finished(key), 'right once: again in a day');
+T.record(key, 'good', true);
+ok(R().due === d0 + 1 && R().st === 1, 'a second right on the same day moved it');
+ok(T.isTyped(row, ['a']), 'right once, then typed');
+at(1); T.record(key, 'good', true); ok(R().due === d0 + 5, 'then in four');
+at(2); T.record(key, 'good', true); ok(R().due === d0 + 5 && R().st === 2, 'an early right moved it');
+at(5); T.record(key, 'good', true); ok(R().due === d0 + 17 && !T.finished(key), 'then in twelve');
+at(17); T.record(key, 'good', true); ok(T.finished(key), 'typed right after the twelve: finished');
+at(60); ok(T.buildRound(99).every(r => r.key !== key), 'a finished question was asked again');
+Date.now = realNow;
+const k2 = round[1].key, R2 = () => T.state().items[k2];
+T.record(k2, 'good', false); at(1); T.record(k2, 'good', true);
+at(5); T.record(k2, 'wrong', true);
+ok(R2().due === d0 + 6 && R2().st === 1 && R2().m, 'a miss: due tomorrow, a step back');
+T.record(k2, 'good', false, { retry: true }); ok(R2().due === d0 + 6 && R2().m, 'the second try changed the schedule');
+at(6); ok(T.buildRound()[0] && T.waiting().due[0].key === k2, 'a miss is not first the next day');
+Date.now = realNow;
+// typed right at first sight, six months, and the near miss
+const k3 = round[2].key; T.record(k3, 'good', true); ok(T.finished(k3), 'typed right at first sight is finished');
+const k4 = round[3].key; T.record(k4, 'good', false); at(200); T.record(k4, 'good', false); ok(T.finished(k4), 'right after six months is finished'); Date.now = realNow;
+const k5 = round[4].key; T.record(k5, 'good', false); at(1); T.record(k5, 'near', true); ok(T.state().items[k5].st === 1 && T.state().items[k5].due === d0 + 2, 'a near miss keeps its step and is due tomorrow'); Date.now = realNow;
+// a choice is never typed, and right on two days it is finished
+const ch = { e: T.byId('l2'), it: { k: 'choose', q: 'c', a: 'x', o: ['x', 'y'] }, key: 'l2|choice' };
+T.answered(ch, 'good', false); ok(!T.isTyped(ch, true) && !T.finished(ch.key), 'a choice came back typed');
+at(1); T.answered(ch, 'good', false); ok(T.finished(ch.key), 'a choice right on two days is not finished'); Date.now = realNow;
+// a word answered here goes into the Words game
+const enrolled = []; window.SRS = { enrol: (id, d) => enrolled.push(id + '+' + d) };
+T.answered({ e: T.byId('l2'), it: { k: 'type', q: 'w', x: 'focal', i: 'w:focal' }, key: 'l2|w' }, 'wrong', false);
+ok(enrolled.join() === 'w:focal+1', 'a word did not enter Words: ' + enrolled);
+// the desk in the same browser: ticked lessons, not those ticked as known; saved words
+window.SRS = { enrol: (id, d) => enrolled.push(id) };
+window.GAItems = { grindList: () => ({ list: [{ ga: 'an gairdín', id: 'w:gairdín' }] }) };
+const fresh0 = (o, words) => { Object.keys(store).forEach(k => delete store[k]); if (o) store['desk.xx.prog'] = JSON.stringify(o); if (words) store['desk.xx.words'] = JSON.stringify(words); window.PRACTICE_PACKS = packs; H.init({ ns: 'x.', lang: 'xx', check: () => 'good' }); H.load(() => {}); };
+const t0 = Date.now() - 5e6;
+fresh0({ done: { 'c1/lesson/l1': t0, 'c1/lesson/l2': t0 + 4, 'c2/lesson/l4': t0 + 9e5 }, lastLesson: { lesson: 'l4', ts: t0 } }, [{ x: 'Gairdín', en: 'garden', ts: 5 }]);
+T.takeIn(H.position());
+ok(Object.keys(T.state().lessons).sort().join() === 'l3,l4', 'lessons ticked all at once were taken in: ' + Object.keys(T.state().lessons));
+ok(enrolled.indexOf('w:gairdín') > 0, 'a word saved on the desk did not enter Words');
+const n0 = enrolled.length; T.takeIn(H.position()); ok(enrolled.length === n0, 'saved words are taken once');
+fresh0({ done: { 'c1/lesson/l1': t0, 'c1/lesson/l2': t0 + 9e5 }, knew: { 'c1/lesson/l1': 1 }, lastLesson: { lesson: 'l2', ts: t0 } });
+T.takeIn(H.position()); ok(Object.keys(T.state().lessons).join() === 'l2', 'the mark for known lessons was not read: ' + Object.keys(T.state().lessons));
+delete window.GAItems; delete window.SRS;
+// words of the lessons reached
+packs.chapters[0].lessons[0].w = ['w:a']; packs.chapters[0].lessons[1].w = ['w:b']; packs.chapters[1].lessons[1].w = ['w:z'];
+T.setPacks(packs); const rch = H.reached();
+ok(rch['w:b'] > rch['w:a'] && rch['w:z'] === undefined, 'reached words: ' + JSON.stringify(rch));
+
+// a store from before 1 Dec 2026 is read without loss, also half of it
+const oldItems = {}; const K = (id, i) => T.itemKey(T.byId(id), T.byId(id).lesson.items[i]);
+fresh0();
+oldItems[K('l1', 0)] = { tap: 1, tr: [d0 - 9, d0 - 2], miss: 0 };          // finished
+oldItems[K('l1', 1)] = { tap: 2, tr: [d0 - 1], miss: 0 };                  // typed right once
+oldItems[K('l1', 2)] = { tap: 1, tr: [], miss: 0 };                        // tapped right
+oldItems[K('l1', 3)] = { tap: 0, tr: [], miss: 2 };                        // only missed
+oldItems[K('l1', 4)] = { st: 2, due: d0 + 3, last: d0 - 1 };               // new shape
+oldItems[K('l1', 5)] = null;
+store['x.hoy'] = JSON.stringify({ pos: { lesson: 'l1', at: 5 }, lessons: { l1: { start: d0 - 9, steps: 4, last: d0 - 1 }, gone: { start: 1, steps: 1, last: 1 } }, items: oldItems });
+H.init({ ns: 'x.', lang: 'xx', check: () => 'good' }); window.PRACTICE_PACKS = packs; H.load(() => {});
+T.takeIn(H.position());
+const I = i => T.state().items[K('l1', i)];
+ok(T.finished(K('l1', 0)), 'migration: a finished question is not finished any more');
+ok(I(1).st === 2 && I(1).due >= d0 + 3 && I(1).last === d0 - 1, 'migration: typed once ' + JSON.stringify(I(1)));
+ok(I(2).st === 1 && I(2).due >= d0 && I(2).due < d0 + 10, 'migration: tapped');
+ok(I(3).st === 0 && I(3).m && I(3).due === d0, 'migration: missed');
+ok(I(4).st === 2 && I(4).due === d0 + 3, 'migration: a new record changed');
+ok(I(5) === undefined && T.state().lessons.l1.start === d0 - 9 && T.state().lessons.gone, 'migration: lessons');
+ok(T.waiting().fresh.length === 7, 'migration: a lesson closed by the old schedule does not ask what it never asked: ' + T.waiting().fresh.length);
+ok(T.buildRound(99).every(r => r.key !== K('l1', 0)), 'migration: a finished question was asked');
+const snapJson = JSON.stringify(T.state().items); T.state(); H.init({ ns: 'x.', lang: 'xx', check: () => 'good' }); window.PRACTICE_PACKS = packs; H.load(() => {}); T.takeIn(H.position());
+ok(JSON.stringify(T.state().items) === snapJson, 'migration is not stable on a second load');
+H.init({ ns: 'x.', lang: 'xx', check: (g, o) => (g === o.x ? 'good' : 'wrong') }); H.load(() => {});
 
 // options and judging
 const o = T.optionsFor({ e: T.byId('l2'), it: item('q', 'a2-1'), key: 'z' });

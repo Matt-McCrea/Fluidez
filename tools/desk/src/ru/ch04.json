@@ -646,7 +646,7 @@
      "t": "list",
      "items": [
       "<b>смотре́ть</b> (to watch) has these endings too, but the stress moves: <b>смотрю́, смо́тришь, смо́трят</b>",
-      "<b>писа́ть</b> (to write) has the endings of рабо́тать, but с becomes ш: <b>пишу́, пи́шешь, пи́шут</b>",
+      "<b>писа́ть</b> (to write) has the endings of рабо́тать, but с becomes ш: <b>пишу́, пи́шешь, пи́шут</b> (у and ут, not ю and ют, after ш)",
       "<b>ду́мать</b> (to think) is like рабо́тать"
      ]
     },
@@ -1608,6 +1608,7 @@
    "id": "a1-04-story",
    "title": "The gardener",
    "band": "A1",
+   "recap": "The note says that everything is in the garden, and Emma works in the botanical garden. There she meets Ivan Sergeyevich, who says little. She finds doors 5 and 6, but no number 7. On the office wall is an old photo of a young woman in the garden, with the letter Л. Emma asks who she is, and Ivan Sergeyevich goes back to work without answering.",
    "paras": [
     [
      {
@@ -1799,9 +1800,108 @@
  ],
  "texts": [
   {
-   "id": "a1-04-t1",
+   "id": "a1-04-t2",
+   "title": "A profile on a language exchange page",
+   "band": "A1",
+   "paras": [
+    [
+     {
+      "x": "Приве́т! Меня́ зову́т Ки́ра.",
+      "en": "Hi! My name is Kira.",
+      "tr": "Privét! Minyá zavút Kíra."
+     },
+     {
+      "x": "Я студе́нтка и живу́ в То́мске.",
+      "en": "I am a student and I live in Tomsk.",
+      "tr": "Ya studéntka i zhyvú f Tómski."
+     },
+     {
+      "x": "Я говорю́ по-ру́сски и по-англи́йски.",
+      "en": "I speak Russian and English.",
+      "tr": "Ya gavaryú pa-rússki i pa-anglíyski."
+     }
+    ],
+    [
+     {
+      "x": "Я чита́ю по-англи́йски хорошо́, но говорю́ ме́дленно и пло́хо.",
+      "en": "I read English well, but I speak slowly and badly.",
+      "tr": "Ya chitáyu pa-anglíyski kharashó, no gavaryú médlinna i plókha."
+     },
+     {
+      "x": "Почему́? Потому́ что я ду́маю по-ру́сски.",
+      "en": "Why? Because I think in Russian.",
+      "tr": "Pachimú? Patamú shto ya dúmayu pa-rússki."
+     }
+    ],
+    [
+     {
+      "x": "Обы́чно я рабо́таю до́ма: чита́ю и пишу́.",
+      "en": "Usually I work at home: I read and write.",
+      "tr": "Abýchna ya rabótayu dóma: chitáyu i pishú."
+     },
+     {
+      "x": "Сейча́с я гуля́ю и отдыха́ю.",
+      "en": "Now I am walking and resting.",
+      "tr": "Sichás ya gulyáyu i addykháyu."
+     },
+     {
+      "x": "А вы? Где вы рабо́таете?",
+      "en": "And you? Where do you work?",
+      "tr": "A vy? Gde vy rabótayiti?"
+     }
+    ],
+    [
+     {
+      "x": "Мои́ друзья́ живу́т в То́мске и говоря́т по-ру́сски бы́стро.",
+      "en": "My friends live in Tomsk and speak Russian fast.",
+      "tr": "Maí druzyá zhyvút f Tómski i gavaryát pa-rússki býstra."
+     },
+     {
+      "x": "Они́ говоря́т бы́стро, а я не всё понима́ю.",
+      "en": "They speak fast, and I do not understand everything.",
+      "tr": "Aní gavaryát býstra, a ya ni fsyo panimáyu."
+     }
+    ]
+   ],
+   "gloss": [],
+   "questions": [
+    {
+     "q": "What is Kira?",
+     "options": [
+      "A student",
+      "A doctor",
+      "A gardener"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does she speak English slowly?",
+     "options": [
+      "Because she is tired",
+      "Because she thinks in Russian",
+      "Because she lives in Ireland"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which language does she read well?",
+     "options": [
+      "Irish",
+      "Russian",
+      "English"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-04-h1",
    "title": "Who does what",
    "band": "A1",
+   "kind": "report",
+   "speakersNote": "A short report on what the people around the garden are doing.",
    "paras": [
     [
      {
@@ -1860,126 +1960,58 @@
    "gloss": [],
    "questions": [
     {
-     "q": "Where does Anton work?",
+     "q": "Where does Ivan Sergeyevich usually work?",
      "options": [
       "In the cafe",
-      "In the house",
-      "In the garden"
+      "In the garden",
+      "In the house"
      ],
      "answer": 1
     },
     {
-     "q": "What is Tima doing?",
+     "q": "What is Emma doing at the moment?",
      "options": [
       "Walking in the garden",
       "Resting at home",
-      "Writing in the room"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Who works in the cafe?",
-     "options": [
-      "Vera",
-      "Lyudmila",
-      "Lev"
+      "Reading and writing"
      ],
      "answer": 2
-    }
-   ]
-  },
-  {
-   "id": "a1-04-t2",
-   "title": "A profile on a language exchange page",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Приве́т! Меня́ зову́т Ки́ра.",
-      "en": "Hi! My name is Kira.",
-      "tr": "Privét! Minyá zavút Kíra."
-     },
-     {
-      "x": "Я студе́нтка и живу́ в То́мске.",
-      "en": "I am a student and I live in Tomsk.",
-      "tr": "Ya studéntka i zhyvú f Tómski."
-     },
-     {
-      "x": "Я говорю́ по-ру́сски и по-англи́йски.",
-      "en": "I speak Russian and English.",
-      "tr": "Ya gavaryú pa-rússki i pa-anglíyski."
-     }
-    ],
-    [
-     {
-      "x": "Я чита́ю по-англи́йски хорошо́, но говорю́ ме́дленно и пло́хо.",
-      "en": "I read English well, but I speak slowly and badly.",
-      "tr": "Ya chitáyu pa-anglíyski kharashó, no gavaryú médlinna i plókha."
-     },
-     {
-      "x": "Почему́? Потому́ что я ду́маю по-ру́сски.",
-      "en": "Why? Because I think in Russian.",
-      "tr": "Pachimú? Patamú shto ya dúmayu pa-rússki."
-     }
-    ],
-    [
-     {
-      "x": "Обы́чно я рабо́таю до́ма: чита́ю и пишу́.",
-      "en": "Usually I work at home: I read and write.",
-      "tr": "Abýchna ya rabótayu dóma: chitáyu i pishú."
-     },
-     {
-      "x": "Сейча́с я гуля́ю и отдыха́ю.",
-      "en": "Now I am walking and resting.",
-      "tr": "Sichás ya gulyáyu i addykháyu."
-     },
-     {
-      "x": "А вы? Что вы де́лаете?",
-      "en": "And you? What do you do?",
-      "tr": "A vy? Shto vy délayiti?"
-     }
-    ],
-    [
-     {
-      "x": "Мои́ друзья́ живу́т в То́мске и говоря́т по-ру́сски бы́стро.",
-      "en": "My friends live in Tomsk and speak Russian fast.",
-      "tr": "Maí druzyá zhyvút f Tómski i gavaryát pa-rússki býstra."
-     },
-     {
-      "x": "Они́ говоря́т бы́стро, а я не всё понима́ю.",
-      "en": "They speak fast, and I do not understand everything.",
-      "tr": "Aní gavaryát býstra, a ya ni fsyo panimáyu."
-     }
-    ]
-   ],
-   "gloss": [],
-   "questions": [
+    },
     {
-     "q": "What is Kira?",
+     "q": "What does Lyudmila do?",
      "options": [
-      "A student",
-      "A doctor",
-      "A gardener"
+      "She reads books and writes",
+      "She works in the cafe",
+      "She walks in the garden"
      ],
      "answer": 0
     },
     {
-     "q": "Why does she speak English slowly?",
+     "q": "Who is not working, but walking in the garden?",
      "options": [
-      "Because she is tired",
-      "Because she thinks in Russian",
-      "Because she lives in Ireland"
+      "Vera",
+      "Tima",
+      "Anton"
      ],
      "answer": 1
     },
     {
-     "q": "Which language does she read well?",
+     "q": "Which two people know everything?",
      "options": [
-      "Irish",
-      "Russian",
-      "English"
+      "Ivan Sergeyevich and Lev",
+      "Anton and Lyudmila",
+      "Vera and Tima"
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "q": "Who talks the most?",
+     "options": [
+      "Anton",
+      "Lev",
+      "Ivan Sergeyevich"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2172,11 +2204,11 @@
       "Я Э́мма.",
       "Здра́вствуйте! Меня́ зову́т Э́мма."
      ],
-     "tr": "Zdrástvuytye! Kak vas zavút?"
+     "tr": "Zdrástvuyti! Kak vas zavút?"
     },
     {
      "npc": "Что вы де́лаете в саду́?",
-     "npcEn": "What do you do in the garden?",
+     "npcEn": "What are you doing in the garden?",
      "intent": "Say that you work in the garden or that you are a botanist.",
      "accept": [
       "Я рабо́таю в саду́.",
@@ -2226,6 +2258,133 @@
       "Потому́ что я рабо́таю в То́мске."
      ],
      "tr": "A pachimú vy zdesʹ, f Tómski?"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "Work and languages",
+   "brief": "Say what you are doing, where you work and what languages you speak. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Вы говори́те по-ру́сски?",
+     "en": "Do you speak Russian?",
+     "tr": "Vy gavaríti pa-rússki?",
+     "hints": [
+      "Да, я ...",
+      "Я немно́го ...",
+      "Я говорю́ ..."
+     ],
+     "model": [
+      {
+       "x": "Я немно́го говорю́ по-ру́сски.",
+       "en": "I speak a little Russian.",
+       "tr": "Ya nimnóga gavaryú pa-rússki."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Да, я говорю́ немно́го по-ру́сски.",
+       "en": "Yes, I speak a little Russian."
+      }
+     ]
+    },
+    {
+     "x": "Что вы де́лаете сейча́с?",
+     "en": "What are you doing now? (polite)",
+     "tr": "Shto vy délayiti sichás?",
+     "hints": [
+      "Я ...",
+      "Сейча́с я ..."
+     ],
+     "model": [
+      {
+       "x": "Я рабо́таю в саду́.",
+       "en": "I work in the garden."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я отдыха́ю до́ма.",
+       "en": "I am resting at home.",
+       "tr": "Ya atdykháyu dóma."
+      }
+     ]
+    },
+    {
+     "x": "Вы живёте в То́мске?",
+     "en": "Do you live in Tomsk?",
+     "tr": "Vy zhyvyóti f Tómski?",
+     "hints": [
+      "Да, я живу́ ...",
+      "Нет, я живу́ ..."
+     ],
+     "model": [
+      {
+       "x": "Я живу́ в Ирла́ндии.",
+       "en": "I live in Ireland.",
+       "tr": "Ya zhyvú v Irlándii."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Да, я живу́ в То́мске.",
+       "en": "Yes, I live in Tomsk."
+      }
+     ]
+    },
+    {
+     "x": "А почему́ вы здесь, в То́мске?",
+     "en": "And why are you here, in Tomsk?",
+     "tr": "A pachimú vy zdesʹ, f Tómski?",
+     "hints": [
+      "Потому́ что ...",
+      "Потому́ что я ..."
+     ],
+     "model": [
+      {
+       "x": "Потому́ что я рабо́таю здесь.",
+       "en": "Because I work here."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Потому́ что я бота́ник.",
+       "en": "Because I am a botanist."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend what he is thinking about.",
+     "hints": [
+      "О чём ...?",
+      "Ты ...?"
+     ],
+     "model": [
+      {
+       "x": "О чём ты ду́маешь?",
+       "en": "What are you thinking about? (to a friend)",
+       "tr": "A chom ty dúmayishʹ?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask someone politely whether they understand English.",
+     "hints": [
+      "Вы ...?",
+      "... по-англи́йски?"
+     ],
+     "model": [
+      {
+       "x": "Вы понима́ете по-англи́йски?",
+       "en": "Do you understand English?",
+       "tr": "Vy panimáyiti pa-anglíyski?"
+      }
+     ]
     }
    ]
   }
@@ -2291,7 +2450,7 @@
      "type": "question"
     }
    ],
-   "model": "Приве́т! Меня́ зову́т Э́мма. Я живу́ в То́мске и рабо́таю в саду́. Я бота́ник. Я говорю́ по-англи́йски и немно́го по-ру́сски. Я хорошо́ чита́ю, но говорю́ ме́дленно, потому́ что я пло́хо понима́ю. А вы? Что вы де́лаете?"
+   "model": "Приве́т! Меня́ зову́т Э́мма. Я живу́ в То́мске и рабо́таю в саду́. Я бота́ник. Я говорю́ по-англи́йски и немно́го по-ру́сски. Я хорошо́ чита́ю, но говорю́ ме́дленно, потому́ что я пло́хо понима́ю. А вы? Где вы рабо́таете?"
   },
   {
    "id": "a1-04-w2",

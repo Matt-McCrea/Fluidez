@@ -1,0 +1,159 @@
+{
+ "hear": {
+  "from": "p-ley-transporte-aprobada",
+  "title": "A law at last",
+  "kind": "news",
+  "speakersNote": "A newsreader reports on a vote in the national parliament.",
+  "questions": [
+   {
+    "q": "How long had the law been under discussion?",
+    "options": [
+     "Almost five years",
+     "About two years",
+     "More than ten years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who did the opposition think would have to carry the cost?",
+    "options": [
+     "The national government alone",
+     "The town halls",
+     "The people who use the buses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the supporters hope free transport for young people would do?",
+    "options": [
+     "Fill the buses at night",
+     "Bring more tourists to the capital",
+     "Reduce traffic in the centre"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do most local people care about now?",
+    "options": [
+     "That the law starts working soon",
+     "That the debate goes on a little longer",
+     "That the opposition changes its mind"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the mayor promise?",
+    "options": [
+     "Cheaper tickets for everyone this month",
+     "Electric buses running by the end of the year",
+     "A new metro line within five years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why will the local papers keep following the story?",
+    "options": [
+     "They want to see if the mayor keeps his promise",
+     "They are against the new law and want it changed",
+     "They expect a second vote on it very soon"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-02-k1",
+  "title": "For, against, not quite",
+  "brief": "You will answer a few questions and take a side. Give a reason, say what you are for or against, or correct the other person politely.",
+  "prompts": [
+   {
+    "x": "¿Piensas quedarte todo el verano?",
+    "en": "Are you planning to stay all summer?",
+    "hints": [
+     "No...",
+     "sino",
+     "Dudo que"
+    ],
+    "model": [
+     {
+      "x": "No me quedo todo el verano, sino solo hasta julio. Dudo que pueda faltar más al trabajo.",
+      "en": "I'm not staying all summer, only until July. I doubt I can be away from work any longer."
+     }
+    ]
+   },
+   {
+    "x": "¿Usted fuma?",
+    "en": "Do you smoke?",
+    "hints": [
+     "No, no...",
+     "Me parece mal que",
+     "Estoy en contra de"
+    ],
+    "model": [
+     {
+      "x": "No, no fumo. Me parece mal que se fume en los restaurantes.",
+      "en": "No, I don't smoke. I think it's wrong that people smoke in restaurants."
+     }
+    ]
+   },
+   {
+    "x": "¿Saliste anoche?",
+    "en": "Did you go out last night? (to a friend)",
+    "hints": [
+     "No salí",
+     "Está bien",
+     "Me parece mal"
+    ],
+    "model": [
+     {
+      "x": "No salí. Está bien salir, pero entre semana me parece mal acostarse tarde.",
+      "en": "I spent the whole night doing the accounts."
+     }
+    ]
+   },
+   {
+    "x": "¿Tu intención es terminar la carrera este año?",
+    "en": "Is your intention to finish your degree this year?",
+    "hints": [
+     "No, mi intención",
+     "sino",
+     "Me parece bien"
+    ],
+    "model": [
+     {
+      "x": "No, mi intención no es terminar este año, sino el próximo. Me parece bien tomarlo con calma.",
+      "en": "No, my plan isn't to finish this year but next year. I think it's good to take it easy."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he is for or against the proposal.",
+    "hints": [
+     "¿Estás a favor...?",
+     "¿...o en contra?"
+    ],
+    "model": [
+     {
+      "x": "¿Estás a favor o en contra de la propuesta?",
+      "en": "Are you for or against the proposal?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Your friend has just told you something you find hard to believe. Show that you don't quite believe it.",
+    "hints": [
+     "¿Tú...?",
+     "¿De verdad?"
+    ],
+    "model": [
+     {
+      "x": "¿Tú crees?",
+      "en": "You think so? (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

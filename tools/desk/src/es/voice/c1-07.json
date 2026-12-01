@@ -131,58 +131,56 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Who says the charge will end the traffic jams?",
+      "q": "You want to report what the mayor said without seeming to agree with him. What do you write?",
       "options": [
-       "The writer of the column",
-       "The mayor",
-       "Nobody"
+       "Como señala el alcalde, el cobro acabará con los trancones.",
+       "Como sabe el alcalde, el cobro acabará con los trancones.",
+       "El alcalde aseguró que el cobro acabará con los trancones."
       ],
-      "answer": 1,
-      "x": "El alcalde aseguró esta semana que cobrar por entrar al centro acabará con los trancones.",
-      "why": "Aseguró = claimed. Trancones = traffic jams. (Colombia)"
+      "answer": 2,
+      "why": "Aseguró que = claimed that. With como señala you agree with him."
      },
      {
-      "q": "Does the writer agree with the charge?",
+      "q": "What would turn her against it?",
       "options": [
-       "No, not at all",
-       "Yes, if the money goes to buses",
-       "She hasn't decided yet, it depends on the data"
+       "The money coming from the bus fares",
+       "The money going somewhere else",
+       "The city buying too many buses"
       ],
       "answer": 1,
       "x": "A mi juicio, la medida es necesaria, siempre que el dinero se invierta en buses.",
       "why": "Siempre que + subjunctive = as long as."
      },
      {
-      "q": "Who might the charge hurt most, for the writer?",
+      "q": "What does the writer think about people who live far away?",
       "options": [
-       "People who live far away",
-       "People who live in the centre of the city",
-       "The mayor"
+       "They may well not be affected",
+       "They may well be hit hardest",
+       "They should be asked about it"
+      ],
+      "answer": 1,
+      "x": "Cabe preguntarse si un cobro así no castiga sobre todo a quien vive lejos.",
+      "why": "Cabe preguntarse si no… = one might ask whether it doesn't… She suspects it does."
+     },
+     {
+      "q": "El carro ocupa casi toda la calle y transporta a muy pocos; ___, conviene darle más espacio al bus.",
+      "options": [
+       "por el contrario",
+       "no obstante",
+       "por consiguiente"
+      ],
+      "answer": 2,
+      "why": "por consiguiente = consequently"
+     },
+     {
+      "q": "The measure has split the city in two. How do you open your column?",
+      "options": [
+       "Pocas medidas han generado tanta polémica como esta.",
+       "Pocas medidas han pasado tan inadvertidas como esta.",
+       "Pocas medidas han llegado con tanto respaldo como esta."
       ],
       "answer": 0,
-      "x": "Cabe preguntarse si un cobro así no castiga sobre todo a quien vive lejos.",
-      "why": "Castiga a quien vive lejos = it punishes those who live far away."
-     },
-     {
-      "q": "Who says cars carry few people?",
-      "options": [
-       "The writer, as her own opinion",
-       "The mayor, in his speech",
-       "The planner"
-      ],
-      "answer": 2,
-      "x": "Como señala la urbanista Marta Rincón, el carro ocupa casi toda la calle y transporta a muy pocos.",
-      "why": "Como señala = as … points out."
-     },
-     {
-      "q": "You want to open your column with a disputed question. What do you write?",
-      "options": [
-       "En definitiva, hemos de elegir.",
-       "En este ensayo voy a hablar del cobro y dar mi opinión.",
-       "Pocas medidas han generado tanta polémica como esta."
-      ],
-      "answer": 2,
-      "why": "Polémica = controversy."
+      "why": "Polémica = controversy. Pasar inadvertido = to go unnoticed."
      }
     ]
    },
@@ -317,23 +315,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "La medida es necesaria, siempre que el dinero se ___ en buses.",
+      "q": "You've defended the measure. Now you limit your own opinion a little. What do you write?",
       "options": [
-       "invierte",
-       "invierta",
-       "invirtió"
+       "Conviene matizar que no sirve en todos los casos.",
+       "Cabe preguntarse si ha servido en algún caso.",
+       "No olvidemos que ha servido en todos los casos."
       ],
-      "answer": 1,
-      "why": "siempre que (as long as) + subjunctive"
+      "answer": 0,
+      "why": "Conviene matizar que = it should be qualified that. The second one doubts the whole measure."
      },
      {
-      "q": "You accept a point from the other side before you answer it. How do you start?",
+      "q": "Si bien ___ cierto que algunos pierden, no olvidemos que la mayoría gana.",
       "options": [
-       "Si bien es cierto que…",
-       "Por consiguiente…",
-       "En definitiva, cabe preguntarse si…"
+       "sea",
+       "fuera",
+       "es"
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "si bien + indicative"
      }
     ]
    }
@@ -610,37 +609,36 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Is the writer for or against the charge?",
+      "q": "What does the writer think of the charge?",
       "options": [
-       "Against it, because of the shops",
-       "It doesn't say",
-       "For it"
+       "It's wrong, because of the shops",
+       "It's worth it, in spite of the shops",
+       "It's wrong, because of the traffic"
       ],
-      "answer": 2,
+      "answer": 1,
       "x": "Si bien es cierto que el cobro afecta al comercio, no olvidemos que el trancón también lo afecta.",
       "why": "The writer's own point comes after no olvidemos que: traffic jams hurt shops too."
      },
      {
-      "q": "What might people think of her view?",
+      "q": "Last week you called the planner a liar in public. She was telling the truth, and you admit it. What do you say?",
       "options": [
-       "It's too harsh",
-       "It's out of date",
-       "It's full of wrong figures"
-      ],
-      "answer": 0,
-      "x": "Confieso que mi planteamiento puede parecer duro, pero las cifras no dejan mucho margen.",
-      "why": "Puede parecer duro = it may seem harsh."
-     },
-     {
-      "q": "Does she want all cars in the centre?",
-      "options": [
-       "Yes, all of them",
-       "Yes, but only on weekdays",
-       "No"
+       "Rechazo lo dicho.",
+       "Discrepo de lo dicho.",
+       "Retiro lo dicho."
       ],
       "answer": 2,
-      "x": "Lamento discrepar de quienes defienden que el centro debe seguir abierto a todos los carros.",
-      "why": "Lamento discrepar de = I'm sorry to disagree with."
+      "why": "Retirar lo dicho = to take back what you said."
+     },
+     {
+      "q": "What did he do?",
+      "options": [
+       "He rejected a proposal",
+       "He changed his mind",
+       "He left his job"
+      ],
+      "answer": 1,
+      "x": "Renuncié a mi postura cuando vi las cifras.",
+      "why": "Renunciar a una postura = to give up a position of your own. Renunciar al puesto is to resign."
      },
      {
       "q": "When would the charge not work?",
@@ -654,14 +652,14 @@
       "why": "A no ser que + subjunctive = unless."
      },
      {
-      "q": "You admit that the charge is expensive, but you're still for it. What do you write?",
+      "q": "Traffic fell all year, except in the two weeks before Christmas. What do you write?",
       "options": [
-       "Es caro, por eso es una mala idea.",
-       "A no ser que sea caro, funciona.",
-       "Si bien es caro, no olvidemos que funciona."
+       "Si excluimos esas dos semanas, el tráfico bajó.",
+       "Si bien bajó esas dos semanas, el tráfico creció.",
+       "A no ser que sea Navidad, el tráfico no baja."
       ],
-      "answer": 2,
-      "why": "Si bien = although."
+      "answer": 0,
+      "why": "Si excluimos = if we leave aside."
      }
     ]
    },
@@ -788,23 +786,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "El cobro es justo, a no ser que ___ a los más pobres.",
+      "q": "El cobro solo es justo ___ el dinero llegue de verdad a los buses.",
       "options": [
-       "afecta",
-       "afecte",
-       "afectará"
+       "independientemente de que",
+       "a no ser que",
+       "en la medida en que"
       ],
-      "answer": 1,
-      "why": "a no ser que + subjunctive"
+      "answer": 2,
+      "why": "en la medida en que = insofar as. A no ser que = unless."
      },
      {
-      "q": "\"I'm sorry to disagree with those who say that\": which one?",
+      "q": "La nueva ley ___ un avance: por primera vez paga el que contamina.",
       "options": [
-       "Lamento discrepar de quienes dicen eso.",
-       "Lamento renunciar a quienes dicen eso.",
-       "Confieso que rechazo a quienes dicen eso."
+       "supone",
+       "impone",
+       "expone"
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "suponer = to represent, to amount to"
      }
     ]
    }
@@ -1051,57 +1050,54 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where does much of Bogotá's water come from?",
+      "q": "You want to open with a fact that will surprise people in Bogotá. Which sentence?",
       "options": [
-       "A páramo",
-       "The sea",
-       "A river in another country"
+       "Se entiende por páramo un ecosistema de alta montaña.",
+       "El agua de su llave nació muy probablemente en un páramo.",
+       "A continuación se expondrá qué es un páramo y cuántos hay."
+      ],
+      "answer": 1,
+      "why": "La llave = the tap. (Colombia) The second one opens with a definition."
+     },
+     {
+      "q": "You've said that some páramos give water to whole cities. Now you name one. What do you write?",
+      "options": [
+       "Es el caso de Chingaza, que abastece a Bogotá.",
+       "Es similar a Chingaza, que abastece a Bogotá.",
+       "Se compone de Chingaza, que abastece a Bogotá."
       ],
       "answer": 0,
-      "x": "Buena parte del agua que sale por la llave en Bogotá nació en un páramo.",
-      "why": "Nació en un páramo = it began in a páramo. La llave = the tap. (Colombia)"
+      "why": "Es el caso de = this is the case of. Es similar a = it is similar to."
      },
      {
-      "q": "How many parts does the páramo have?",
+      "q": "What happens when it doesn't rain?",
       "options": [
-       "Two",
-       "Four, with the subpáramo",
-       "Three"
+       "It takes water from the rivers",
+       "It sends the water up as mist",
+       "Water still comes out of it"
       ],
       "answer": 2,
-      "x": "El páramo consta de tres franjas: el subpáramo, el páramo y el superpáramo.",
-      "why": "Consta de = it consists of."
+      "x": "El páramo funciona como una esponja: en época seca va soltando lo que recogió de la niebla.",
+      "why": "Soltar = to let go. Funciona como = it works like."
      },
      {
-      "q": "What does the páramo do with the water?",
+      "q": "You've defined the páramo. You tell readers that its three parts come next. What do you write?",
       "options": [
-       "It turns all of it into mist",
-       "It lets it go straight away",
-       "It lets it out slowly"
+       "En síntesis, el páramo consta de tres franjas.",
+       "A continuación se expondrán sus tres franjas.",
+       "Como se ha expuesto, son tres las franjas."
       ],
-      "answer": 2,
-      "x": "El páramo funciona como una esponja: recoge el agua de la niebla y la suelta despacio.",
-      "why": "La suelta despacio = it releases it slowly."
+      "answer": 1,
+      "why": "A continuación = next. Se ha expuesto = it has already been set out."
      },
      {
-      "q": "What is Chingaza?",
+      "q": "Last line of your text. Which one?",
       "options": [
-       "A place that gives Bogotá water",
-       "A district of Bogotá with no water",
-       "A kind of mist"
+       "A modo de introducción, conviene hablar del agua.",
+       "En síntesis, sin páramos la ciudad no tendría agua.",
+       "Antes que nada, conviene señalar de dónde sale el agua."
       ],
-      "answer": 0,
-      "x": "Es el caso de Chingaza, de donde sale buena parte del agua de Bogotá.",
-      "why": "Es el caso de = this is the case of."
-     },
-     {
-      "q": "You're ending a text that explains why páramos matter. Which sentence fits?",
-      "options": [
-       "A modo de introducción, conviene definir el páramo.",
-       "El páramo consta de tres franjas.",
-       "En síntesis, el páramo es la fábrica de agua de la ciudad."
-      ],
-      "answer": 2,
+      "answer": 1,
       "why": "En síntesis = in summary."
      }
     ]
@@ -1247,11 +1243,11 @@
      {
       "q": "Se entiende ___ páramo un ecosistema de alta montaña.",
       "options": [
-       "para",
        "por",
-       "como un"
+       "para",
+       "con"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "se entiende por = is understood to be"
      }
     ]
@@ -1512,70 +1508,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Where would you hear this?",
+      "q": "You're interviewing a minister on the radio. You want his opinion of a proposal. What do you ask?",
       "options": [
-       "In a radio interview",
-       "Between two close friends",
-       "In a text to your mum"
+       "¿Y la propuesta tú cómo la ves?",
+       "¿A qué se debe esta propuesta?",
+       "¿Qué opinión le merece la propuesta?"
       ],
-      "answer": 0,
-      "x": "¿Qué opinión le merece la propuesta del concejo?",
-      "why": "¿Qué opinión le merece…? is formal."
+      "answer": 2,
+      "why": "¿Qué opinión le merece…? = what is your view of…? (formal) ¿A qué se debe? asks the reason for it."
      },
      {
-      "q": "Is she certain?",
+      "q": "The meeting hasn't started, nobody has said anything, and you feel it will end badly. What do you whisper?",
       "options": [
-       "Yes, she has proof of it",
-       "No, it's her impression",
-       "No, she heard a rumour"
+       "Me acaban de decir que esto va a salir mal.",
+       "Está más que claro que esto va a salir mal.",
+       "Me da la sensación de que esto va a salir mal."
       ],
-      "answer": 1,
-      "x": "Me da la impresión de que nadie quiere asumir la responsabilidad.",
-      "why": "Me da la impresión de que = I get the impression that."
+      "answer": 2,
+      "why": "Me da la sensación de que = I get the feeling that."
      },
      {
       "q": "What does he think of the measure?",
       "options": [
-       "It could be better",
-       "It's quite sensible",
-       "It's complete nonsense"
-      ],
-      "answer": 2,
-      "x": "En mi modesta opinión, esa medida es un disparate absoluto.",
-      "why": "Disparate = nonsense."
-     },
-     {
-      "q": "What does the host want to know?",
-      "options": [
-       "Who is in the government now",
-       "What the government answered",
-       "If the government was wrong"
-      ],
-      "answer": 2,
-      "x": "¿Diría usted que el gobierno se equivocó?",
-      "why": "¿Diría usted que…? = would you say that…?"
-     },
-     {
-      "q": "Did he like it?",
-      "options": [
-       "Yes, a lot",
-       "Yes, most of it",
-       "No"
-      ],
-      "answer": 2,
-      "x": "Si quieres que te diga la verdad, no me pareció nada bien.",
-      "why": "No me pareció nada bien = I didn't like it at all."
-     },
-     {
-      "q": "What is she asking about?",
-      "options": [
-       "What the mayor said",
-       "Whether the mayor spoke",
-       "Who the mayor is"
+       "It makes no sense",
+       "It's a bold idea",
+       "It has small flaws"
       ],
       "answer": 0,
-      "x": "¿Qué opinas de lo que dijo el alcalde en la radio?",
-      "why": "Lo que dijo = what he said."
+      "x": "En mi modesta opinión, esa medida es un disparate.",
+      "why": "Disparate = nonsense. En mi modesta opinión often comes before a strong opinion."
+     },
+     {
+      "q": "Who may have been wrong, according to the question?",
+      "options": [
+       "Only the guest she's talking to",
+       "Several people, the host too",
+       "Some people who aren't there"
+      ],
+      "answer": 1,
+      "x": "¿Diría usted que nos equivocamos?",
+      "why": "Nos equivocamos = we were wrong."
+     },
+     {
+      "q": "What does she think of the film?",
+      "options": [
+       "It took her by surprise, happily",
+       "She can't wait to see it",
+       "It disappointed her"
+      ],
+      "answer": 2,
+      "x": "Si quieres que te diga la verdad, esperaba otra cosa.",
+      "why": "Esperaba otra cosa = I was expecting something else."
+     },
+     {
+      "q": "¿Qué opinas ___ nos propuso Diego?",
+      "options": [
+       "de lo que",
+       "de que",
+       "lo que"
+      ],
+      "answer": 0,
+      "why": "opinar de + lo que (what)"
      }
     ]
    },
@@ -1708,23 +1701,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You're interviewing a politician. What do you ask?",
+      "q": "You and your sister have been to see a flat. You want to know what she thinks of the whole thing. What do you ask?",
       "options": [
-       "¿Cómo lo ves, parce?",
-       "A su juicio, ¿cuáles son los retos?",
-       "¿Qué te parece lo que hay que hacer ahora?"
-      ],
-      "answer": 1
-     },
-     {
-      "q": "Me da la impresión ___ nadie está escuchando.",
-      "options": [
-       "que",
-       "de que",
-       "a que"
+       "¿Cómo te ves?",
+       "¿Cómo lo ves?",
+       "¿Qué ves ahí?"
       ],
       "answer": 1,
-      "why": "me da la impresión de que"
+      "why": "¿Cómo lo ves? = how do you see it? ¿Cómo te ves? is about how she looks."
+     },
+     {
+      "q": "___ mi punto de vista, el proyecto necesita más tiempo.",
+      "options": [
+       "De",
+       "Por",
+       "Desde"
+      ],
+      "answer": 2,
+      "why": "desde mi punto de vista = from my point of view"
      }
     ]
    }
@@ -2012,59 +2006,55 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "How does she know?",
+      "q": "A client says the invoice was never sent. You have the email with the time on it. What do you say?",
       "options": [
-       "She has the email",
-       "She has a strong hunch",
-       "Everyone told her so"
+       "Me consta que la factura salió.",
+       "Juraría que la factura salió.",
+       "Todo apunta a que la factura salió."
       ],
       "answer": 0,
-      "x": "Me consta que la factura salió: tengo el correo enviado.",
-      "why": "Me consta que = I know for a fact that."
+      "why": "Me consta que = I know for a fact that. Juraría que: you feel sure but have no proof."
      },
      {
-      "q": "Does he have proof?",
+      "q": "You've compared three years of figures, and they point to a bad quarter. What do you write in the report?",
       "options": [
-       "Yes, it's in the records",
-       "No, but he feels sure",
-       "Yes, his boss watched him do it"
+       "Presiento un trimestre difícil.",
+       "Preveo un trimestre difícil.",
+       "Juraría que será difícil."
       ],
       "answer": 1,
-      "x": "Juraría que la mandé antes de las cinco.",
-      "why": "Juraría que = I could swear that."
+      "why": "Preveo: you've worked it out. Presiento is only a feeling."
      },
      {
-      "q": "Does she think it was a system error?",
+      "q": "They told her it was the system's mistake. What does she think?",
       "options": [
-       "No",
-       "Yes, she's fairly sure",
-       "She has no opinion"
-      ],
-      "answer": 0,
-      "x": "Pongo en duda que haya sido un error del sistema.",
-      "why": "Pongo en duda que = I question whether."
-     },
-     {
-      "q": "Where is the email?",
-      "options": [
-       "Definitely in the spam folder",
-       "Probably in the spam folder",
-       "In the inbox"
+       "The system makes many mistakes",
+       "Somebody did it on purpose",
+       "They should have said so before"
       ],
       "answer": 1,
-      "x": "Todo apunta a que el correo se fue a spam.",
-      "why": "Todo apunta a que = everything points to."
+      "x": "Pongo en duda que haya sido un error.",
+      "why": "Pongo en duda que haya sido un error = I question whether it was a mistake."
      },
      {
-      "q": "What does she expect from this client?",
+      "q": "The investigation isn't over, but every clue leads to a short circuit. What does the newspaper say?",
       "options": [
-       "A big order next month",
-       "A quick payment",
-       "Trouble"
+       "Está demostrado que hubo un cortocircuito.",
+       "Se pone en duda que hubiera un cortocircuito.",
+       "Todo apunta a un cortocircuito."
       ],
       "answer": 2,
-      "x": "Presiento que este cliente nos va a traer problemas.",
-      "why": "Presiento que = I have a feeling that."
+      "why": "Todo apunta a = everything points to. It isn't confirmed."
+     },
+     {
+      "q": "El informe ___ la eficacia de la medida: según sus cifras, casi nada cambió.",
+      "options": [
+       "cuestiona",
+       "pregunta",
+       "interroga"
+      ],
+      "answer": 0,
+      "why": "cuestionar + noun = to question, to challenge. Interrogar is for people."
      }
     ]
    },
@@ -2194,13 +2184,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You can't find your keys. You feel sure you left them on the table. What do you say?",
+      "q": "The keys aren't on the table. You feel sure you left them there, but you can't prove it. What do you say?",
       "options": [
-       "Juraría que las dejé en la mesa.",
-       "Pongo en duda que las dejara en la mesa.",
-       "Está demostrado que las dejé en la mesa."
+       "Me consta que las dejé ahí.",
+       "Juraría que las dejé ahí.",
+       "Dudo que las dejara ahí."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Juraría que = I could swear that. Me consta que means you know it for a fact."
      },
      {
       "q": "No tengo tan claro que ___ la mejor solución.",
@@ -2493,69 +2484,66 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Should it have been said in front of everyone, for her?",
+      "q": "What should he do, according to her?",
       "options": [
-       "No, it was a mistake",
-       "No, it should have been in private",
-       "Yes"
+       "Go on denying it",
+       "Refuse to do it",
+       "Say that it's true"
       ],
       "answer": 2,
-      "x": "Hiciste bien en decírselo delante de todos.",
-      "why": "Hiciste bien en decírselo = you were right to tell him."
+      "x": "Haces mal negándote a admitirlo.",
+      "why": "Hacer mal + gerund = to be wrong to. Negarse a = to refuse to."
      },
      {
-      "q": "What did he think of the joke?",
+      "q": "Your boss told a joke about a colleague's illness. It was well told and people laughed, but it was cruel. What do you say?",
       "options": [
-       "It wasn't funny enough",
-       "It was in very bad taste",
-       "It wasn't true"
+       "Fue un chiste de pésimo gusto.",
+       "Ese chiste deja mucho que desear.",
+       "La verdad, no le entendí el chiste."
       ],
-      "answer": 1,
-      "x": "Ese chiste fue de pésimo gusto.",
-      "why": "De pésimo gusto = in appalling taste."
+      "answer": 0,
+      "why": "De pésimo gusto = in appalling taste. Deja mucho que desear would say it was a poor joke."
      },
      {
-      "q": "Your friend has scored a goal. What do you shout?",
+      "q": "Your daughter stood up for a classmate in front of everyone. What do you say to her?",
       "options": [
-       "¡Así se hace!",
+       "¡Así es la vida!",
        "¡No hay derecho!",
-       "¡No tengo nada que objetar!"
-      ],
-      "answer": 0,
-      "why": "¡Así se hace! = that's the way!"
-     },
-     {
-      "q": "Who do the comments come from?",
-      "options": [
-       "The customers of the company",
-       "A newspaper",
-       "The company's managers"
+       "¡Así se hace!"
       ],
       "answer": 2,
-      "x": "La compañía condena cualquier comentario discriminatorio por parte de sus directivos.",
-      "why": "Directivos = managers. Condena = condemns."
+      "why": "¡Así se hace! = that's the way! ¡No hay derecho! = it's just not right."
      },
      {
-      "q": "How good is the statement?",
+      "q": "You're writing your organisation's official statement about an attack. Which sentence?",
       "options": [
-       "It's excellent",
-       "It's rather poor",
-       "It's not finished yet"
+       "A la organización le cayó muy mal el ataque.",
+       "La organización condena rotundamente el ataque.",
+       "La organización no objeta nada sobre el ataque."
       ],
       "answer": 1,
-      "x": "El comunicado de la empresa deja mucho que desear.",
-      "why": "Deja mucho que desear = it leaves a lot to be desired."
+      "why": "Condenar = to condemn. Caer mal is for talking. No objetar nada = to have no objection."
      },
      {
-      "q": "Did anyone speak up at the time?",
+      "q": "What does she think of the statement?",
       "options": [
-       "No",
-       "Yes, several people did",
-       "Yes, but too late"
+       "It falls short",
+       "It makes you want more",
+       "It promises a lot"
       ],
       "answer": 0,
-      "x": "Resulta vergonzoso que nadie dijera nada en el momento.",
-      "why": "Que nadie dijera nada = that nobody said anything."
+      "x": "El comunicado de la empresa deja mucho que desear.",
+      "why": "Dejar mucho que desear = to leave a lot to be desired."
+     },
+     {
+      "q": "You've read the new contract and you accept it as it is. What do you say?",
+      "options": [
+       "No di mi aprobación.",
+       "No tengo nada que objetar.",
+       "No cuenten con mi firma."
+      ],
+      "answer": 1,
+      "why": "No tengo nada que objetar = I have no objections."
      }
     ]
    },
@@ -2981,14 +2969,14 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Laura answers your invitation. Is she going?",
+      "q": "He asks her ¿Te le mides a subir a pie? and she says this. What will she do?",
       "options": [
-       "Yes",
-       "Maybe, if it's not too dear",
-       "No, she has other plans"
+       "Walk up just this once",
+       "Think about it first",
+       "Walk up with him"
       ],
-      "answer": 0,
-      "x": "¡De una! ¿Qué esperamos?",
+      "answer": 2,
+      "x": "¡De una!",
       "why": "¡De una! = definitely! (Colombia)"
      },
      {
@@ -3003,48 +2991,46 @@
       "why": "No te voy a decir que no = I'm not going to say no."
      },
      {
-      "q": "Is she free that weekend?",
+      "q": "You'd love to go and you're free every weekend except the one she has chosen. What do you say?",
       "options": [
-       "No",
-       "Yes, the whole weekend",
-       "Only on Saturday"
+       "Precisamente ese fin de semana no puedo.",
+       "¡Ni de riesgos, ese fin de semana no!",
+       "Voy, siempre que sea ese fin de semana."
       ],
       "answer": 0,
-      "x": "Precisamente ese fin de semana no puedo.",
-      "why": "Precisamente ese = that one, of all weekends."
+      "why": "Precisamente ese = that one, of all weekends. ¡Ni de riesgos! = no way!"
      },
      {
-      "q": "Will Felipe sleep in the desert?",
+      "q": "A good friend wants you to sleep in the open in the desert. You hate the idea. What do you say?",
       "options": [
-       "Maybe, he'll think about it",
-       "Yes, with a good tent",
-       "No way"
+       "¡Ni de riesgos!",
+       "¡Hágale pues!",
+       "No te voy a decir que no."
       ],
-      "answer": 2,
-      "x": "¿Dormir en el desierto? ¡Ni de riesgos!",
-      "why": "¡Ni de riesgos! = no way! (Colombia)"
+      "answer": 0,
+      "why": "¡Ni de riesgos! = no way! (Colombia) No te voy a decir que no means yes."
      },
      {
-      "q": "What does he want to know?",
+      "q": "What do we know about her?",
       "options": [
-       "What time she's coming",
-       "Why she didn't come",
-       "If she's coming"
+       "She has turned him down before",
+       "She has got there at last",
+       "She hasn't given him an answer"
       ],
       "answer": 2,
       "x": "Bueno, ¿qué? ¿Al fin vas a venir o no?",
-      "why": "¿Al fin vas a venir o no? = are you coming or not?"
+      "why": "¿Al fin vas a venir o no? = so are you coming or not? He has been waiting for an answer."
      },
      {
-      "q": "What does the hotel have?",
+      "q": "What does she say?",
       "options": [
-       "A swimming pool",
-       "Parking",
-       "A view of the old centre"
+       "She always goes by day",
+       "She'll go on one condition",
+       "She never goes out at night"
       ],
       "answer": 1,
-      "x": "Me permito sugerirles el hotel del centro, que tiene parqueadero.",
-      "why": "Parqueadero = car park. (Colombia)"
+      "x": "Voy, siempre que no manejemos de noche.",
+      "why": "Siempre que + subjunctive = as long as."
      }
     ]
    },
@@ -3186,13 +3172,14 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "You really want your friend at your party. What do you say?",
+      "q": "It's your fortieth birthday and you really want your friend there. What do you say?",
       "options": [
-       "No puedes faltar.",
-       "No puedes venir a mi fiesta.",
-       "No te voy a decir que no."
+       "No haces falta.",
+       "No falta nadie.",
+       "No puedes faltar."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "No puedes faltar = you can't miss it. No haces falta = we don't need you."
      },
      {
       "q": "Te sugiero que ___ un programa más moderno.",
@@ -3487,59 +3474,58 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What is she offering?",
+      "q": "Your friend has tried everything else and is giving up. You remind him that one thing is left. What do you say?",
       "options": [
-       "Advice",
-       "Some money",
-       "A lift home"
+       "Siempre queda el recurso de decir la verdad.",
+       "Lo más recomendable habría sido decir la verdad.",
+       "Ni se te ocurra salir ahora con la verdad."
       ],
       "answer": 0,
-      "x": "¿Me aceptas un consejo?",
-      "why": "¿Me aceptas un consejo? = will you take a piece of advice?"
+      "why": "Siempre queda el recurso de = there's always the option of. The second one says it's too late."
      },
      {
-      "q": "Should you pay him in cash?",
+      "q": "What is he told about cash?",
       "options": [
-       "Yes, if you can",
-       "No",
-       "Only part of it"
+       "Nobody thought of it",
+       "Not to use it at all",
+       "To use it if he likes"
       ],
       "answer": 1,
       "x": "Ni se te ocurra pagarle en efectivo.",
       "why": "Ni se te ocurra = don't even think about it."
      },
      {
-      "q": "Has he been warned?",
+      "q": "What does she think her friend is going to do?",
       "options": [
-       "Not yet",
-       "It doesn't say",
-       "Yes"
+       "Go ahead anyway",
+       "Follow her advice",
+       "Warn the others"
       ],
-      "answer": 2,
+      "answer": 0,
       "x": "Después no digas que no te advertí.",
       "why": "Después no digas que no te advertí = don't say afterwards that I didn't warn you."
      },
      {
-      "q": "What happens if he brings the bike without papers?",
+      "q": "Is he late?",
       "options": [
-       "It stays outside",
-       "He has to pay for it",
-       "She keeps the bike"
+       "He may be",
+       "Yes, he is",
+       "He was once"
       ],
-      "answer": 0,
-      "x": "Como llegues con esa moto sin papeles, se queda en la calle.",
-      "why": "Como + subjunctive = if. Se queda en la calle = it stays in the street."
+      "answer": 1,
+      "x": "Como llegas tarde, no te guardé comida.",
+      "why": "Como + indicative = since: since you're late. If you're late would be como llegues tarde."
      },
      {
-      "q": "How is he going on the bike?",
+      "q": "What does she mean?",
       "options": [
-       "With a new jacket",
-       "With a helmet",
-       "Without a jacket"
+       "He'll find out in time what to do",
+       "He knows much more about it than she does",
+       "It's up to him, but she wouldn't do it"
       ],
       "answer": 2,
-      "x": "Allá tú, pero sin chaqueta vas a pasar frío en la moto.",
-      "why": "Allá tú = that's up to you. Sin chaqueta = without a jacket."
+      "x": "Tú sabrás lo que haces, pero a mí me parece arriesgado.",
+      "why": "Tú sabrás lo que haces = you know what you're doing, it's up to you."
      }
     ]
    },
@@ -3679,13 +3665,14 @@
       "why": "como + subjunctive = if"
      },
      {
-      "q": "Your friend won't listen, and it's his decision. What do you say?",
+      "q": "Your friend won't listen. You're tired of arguing, and it's his decision. What do you say?",
       "options": [
-       "Allá tú.",
-       "Allá yo.",
-       "Ni se te ocurra."
+       "Ni se te ocurra.",
+       "Cuenta conmigo.",
+       "Allá tú."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Allá tú = that's up to you. Ni se te ocurra forbids it."
      }
     ]
    }
@@ -3928,58 +3915,57 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Does the writer think a ban would solve everything?",
+      "q": "What does the writer think of a ban?",
       "options": [
-       "No",
-       "Yes, in the long term",
-       "It doesn't say"
+       "It can't do any good at all",
+       "It can do a little, not everything",
+       "It's a bigger problem than it seems"
       ],
-      "answer": 0,
+      "answer": 1,
       "x": "Conviene, en todo caso, no exagerar lo que una prohibición puede lograr.",
       "why": "No exagerar lo que puede lograr = not to overstate what it can achieve."
      },
      {
-      "q": "You're ending your essay and the future is still open. What do you write?",
+      "q": "You're for the ban. You have to give the other side's best argument as its supporters would put it. What do you write?",
       "options": [
-       "Queda por ver si la medida funcionará.",
-       "Como dije al principio, la medida es un problema.",
-       "Pocas cuestiones generan tanto consenso aparente."
+       "Sus críticos recuerdan que el celular también sirve para aprender.",
+       "Sus críticos no han entendido todavía lo que está en juego.",
+       "Sus críticos confunden la atención con el simple silencio."
       ],
       "answer": 0,
-      "why": "Queda por ver si = it remains to be seen whether."
+      "why": "Recuerdan que = they point out that. The other two attack them."
      },
      {
-      "q": "What matters most to the writer?",
+      "q": "The school offers to swap the phones for simpler ones. What would the writer say?",
       "options": [
-       "The phone itself",
-       "Attention",
-       "The rules of the school"
+       "It solves the problem",
+       "It misses the point",
+       "It's a risky game"
       ],
       "answer": 1,
       "x": "Lo que está en juego no es el celular, sino la atención.",
-      "why": "No es… sino… = it is not… but…"
+      "why": "Lo que está en juego = what is at stake."
      },
      {
-      "q": "Will the measure last a year?",
+      "q": "The law came in last month, and nobody can tell yet if it will work. What do you write?",
       "options": [
-       "We don't know yet",
-       "Yes, at least one year",
-       "No, it has already failed"
+       "Queda claro que la ley funcionará.",
+       "Se vio muy pronto que la ley no servía.",
+       "Queda por ver si la ley funcionará."
       ],
-      "answer": 0,
-      "x": "Queda por ver si la medida sobrevive al primer año.",
+      "answer": 2,
       "why": "Queda por ver si = it remains to be seen whether."
      },
      {
-      "q": "Is this writer for or against the ban?",
+      "q": "What would be a mistake, for the writer?",
       "options": [
-       "Against it",
-       "For it, within limits",
-       "Neither for nor against it"
+       "Thinking the ban is enough",
+       "Banning phones in class",
+       "Having a policy for schools"
       ],
-      "answer": 1,
+      "answer": 0,
       "x": "Prohibir el celular en clase es razonable; confundirlo con una política educativa sería el verdadero error.",
-      "why": "Es razonable = it is reasonable. But the writer doesn't think it's enough."
+      "why": "Confundirlo con una política = mistaking it for a policy."
      }
     ]
    },
@@ -4110,13 +4096,14 @@
       "why": "no… sino… = not… but…"
      },
      {
-      "q": "Which sentence could open your essay?",
+      "q": "Everybody says they agree about phones, and nobody agrees on what to do. How do you open your essay?",
       "options": [
-       "En síntesis, conviene no exagerar.",
-       "No obstante, confundirla con una política sería el verdadero error.",
-       "Pocas cuestiones generan tanto consenso aparente."
+       "Pocas cuestiones enfrentan tanto a las familias.",
+       "Pocas cuestiones generan tanto consenso aparente.",
+       "Pocas cuestiones se resuelven con tanto acuerdo."
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Consenso aparente = apparent consensus, agreement that isn't real."
      }
     ]
    }

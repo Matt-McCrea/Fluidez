@@ -443,13 +443,13 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Tá an bád tarrthála ___ cheana féin. (imigh)",
        "x": "imithe",
        "en": "The lifeboat has already gone.",
-       "why": "Long verbs in igh take imithe."
+       "why": "Long verbs in igh take ithe: imithe."
       },
       {
        "q": "Bhí an garda cósta ___ roimh mheán oíche. (tar)",
@@ -461,7 +461,7 @@
        "q": "An bhfuil an tuairisc ___ agat? (scríobh)",
        "x": "scríofa",
        "en": "Have you written the report?",
-       "why": "Verbs in bh take fa."
+       "why": "Scríobh becomes scríofa."
       },
       {
        "q": "Ní raibh a leithéid ___ againn riamh. (feic)",
@@ -512,7 +512,13 @@
        "q": "Bhí an captaen ___ sular tháinig an chabhair. (báigh)",
        "x": "báite",
        "en": "The captain had drowned before the help came.",
-       "why": "Short verbs in igh take báite."
+       "why": "Báigh becomes báite."
+      },
+      {
+       "q": "Cosnaíonn an ___ cearta na ndaoine. (constitution)",
+       "x": "bunreacht",
+       "en": "The constitution protects the people's rights.",
+       "why": "Constitution: bunreacht."
       }
      ]
     },
@@ -728,7 +734,7 @@
         "Scríobh mé an litir."
        ],
        "en": "I have written the letter.",
-       "why": "Verbs in bh take fa."
+       "why": "Scríobh becomes scríofa."
       }
      ]
     }
@@ -1153,7 +1159,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last one is a word from an earlier unit: the bracket gives the English.",
      "items": [
       {
        "q": "Is beag ___ thit mé ar an staighre.",
@@ -1220,6 +1226,12 @@
        "x": "uirthi",
        "en": "She kept talking until midnight.",
        "why": "Ar + she is uirthi."
+      },
+      {
+       "q": "Shínigh an ___ an ceadúnas. (commissioner)",
+       "x": "coimisinéir",
+       "en": "The commissioner signed the licence.",
+       "why": "Commissioner: coimisinéir."
       }
      ]
     },
@@ -1808,7 +1820,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "“Níl aon duine istigh,” ___ Eoin.",
@@ -1869,6 +1881,21 @@
        "x": "gur",
        "en": "It is said that the bridge was destroyed.",
        "why": "Gur before a regular past."
+      },
+      {
+       "q": "Cé acu atá ___? (legal)",
+       "x": "dlíthiúil",
+       "en": "Which of them is legal?",
+       "why": "Legal: dlíthiúil."
+      },
+      {
+       "q": "Tá an ___ i seilbh an aturnae. (will)",
+       "x": "uacht",
+       "en": "The will is in the solicitor's possession.",
+       "why": "Will: uacht.",
+       "alts": [
+        "tiomna"
+       ]
       }
      ]
     },
@@ -1893,7 +1920,7 @@
        "bad": "Tá an ché faoi uisce gach geimhreadh, ach ní mar seo.",
        "x": "Bíonn an ché faoi uisce gach geimhreadh, ach ní mar seo.",
        "en": "The pier is under water every winter, but not like this.",
-       "why": "Bíonn means every winter."
+       "why": "Every winter, so bíonn."
       },
       {
        "bad": "Tá an chomhairle dúnta an bóthar anois.",
@@ -1912,7 +1939,7 @@
         "Tá an leictreachas imithe le dhá lá."
        ],
        "en": "The electricity has been gone for the last two days.",
-       "why": "Le means still gone."
+       "why": "It's still gone, so use le."
       },
       {
        "bad": "Thit go leor crann i rith an oíche.",
@@ -1939,7 +1966,7 @@
        "bad": "Tháinig dath bán le hoifigeach amháin.",
        "x": "Tháinig dath bán ar oifigeach amháin.",
        "en": "One officer turned white.",
-       "why": "Colour comes ar a person."
+       "why": "A colour comes ar a person."
       },
       {
        "bad": "Bhí an bóithre lán de lathach agus d'fheamainn.",

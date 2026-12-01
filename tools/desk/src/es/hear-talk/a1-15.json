@@ -1,0 +1,147 @@
+{
+ "hear": {
+  "from": "p-primer-dia-oficina-verbos10",
+  "title": "A new job",
+  "kind": "talk",
+  "speakersNote": "One person talks about the start of a working week.",
+  "questions": [
+   {
+    "q": "How does the speaker feel at the start?",
+    "options": [
+     "Rather angry",
+     "Slightly nervous",
+     "Really bored"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What time does the meeting start?",
+    "options": [
+     "At ten",
+     "At eight",
+     "At nine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the others in the team understand about her?",
+    "options": [
+     "That she is late",
+     "That she is new",
+     "That she is the boss"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does she do when she does not understand a technical word?",
+    "options": [
+     "She says nothing",
+     "She asks without fear",
+     "She leaves"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What can you tell about her boss?",
+    "options": [
+     "He is rarely there",
+     "He is always angry with us",
+     "He is ready to help"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does she hope for in her first week?",
+    "options": [
+     "To finish her work soon",
+     "To change to a new office",
+     "To keep focused"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-15-k1",
+  "title": "Who and where",
+  "brief": "Say who someone is, what he or she is like and where things are. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Usted es el nuevo profesor?",
+    "en": "Are you the new teacher?",
+    "hints": [
+     "No, soy ...",
+     "Sí, soy ..."
+    ],
+    "model": [
+     {
+      "x": "No, soy estudiante.",
+      "en": "No, I'm a student."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, soy el nuevo profesor.",
+      "en": "Yes, I'm the new teacher."
+     }
+    ]
+   },
+   {
+    "x": "¿Usted es turista?",
+    "en": "Are you a tourist?",
+    "hints": [
+     "Sí, ...",
+     "No, soy ..."
+    ],
+    "model": [
+     {
+      "x": "No, soy estudiante.",
+      "en": "No, I'm a student."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell a friend that your sister is a doctor.",
+    "hints": [
+     "Mi hermana ...",
+     "Es ..."
+    ],
+    "model": [
+     {
+      "x": "Mi hermana es médica.",
+      "en": "My sister is a doctor."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that the park is next to your house.",
+    "hints": [
+     "El parque ...",
+     "Está ..."
+    ],
+    "model": [
+     {
+      "x": "El parque está al lado de mi casa.",
+      "en": "The park is next to my house."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that the man next to you is your teacher.",
+    "hints": [
+     "Este ...",
+     "Es mi ..."
+    ],
+    "model": [
+     {
+      "x": "Este señor es mi profesor.",
+      "en": "This man is my teacher."
+     }
+    ]
+   }
+  ]
+ }
+}

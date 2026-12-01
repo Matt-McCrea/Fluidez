@@ -185,7 +185,7 @@
        "طُلَّاب"
       ],
       [
-       "مَفَاعِل",
+       "فَوَاعِل",
        "شَارِع",
        "شَوَارِع"
       ]
@@ -2235,7 +2235,7 @@
      ]
     }
    ],
-   "recap": "The bookseller knows Musa well. His sister Layla buys his pencils, and her address in as-Salt is in the big green book. On Friday they will go."
+   "recap": "The neighbours share out the search: the hospital, the school, the bookshop. Then a card comes with words on it for the first time. Are you there?"
   }
  ],
  "texts": [
@@ -2331,11 +2331,15 @@
      "answer": 1
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-09-t2",
+   "id": "a1-09-h1",
    "title": "A shopping list",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Two friends talk by phone while one of them is in a shop.",
    "paras": [
     [
      {
@@ -2414,34 +2418,67 @@
    ],
    "questions": [
     {
-     "q": "Which apples does Dina choose?",
+     "q": "How many kilos of apples does Dina want?",
      "options": [
-      "the red ones",
-      "the more expensive ones",
-      "the green ones",
-      "none"
+      "Half a kilo",
+      "One kilo",
+      "Two kilos"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "What does Dina decide about the cheese?",
+     "q": "Which apples does Dina choose?",
      "options": [
-      "She takes the better one.",
-      "She takes the cheaper one.",
-      "She takes both.",
-      "She takes none."
+      "Green ones",
+      "Red ones",
+      "Yellow ones"
      ],
      "answer": 0
     },
     {
-     "q": "What surprises Nora?",
+     "q": "Why does Dina probably choose them?",
      "options": [
-      "that the shop is closed",
-      "that Dina wants pens from a grocer",
-      "that the cheese is white",
-      "that she has no money"
+      "They are bigger",
+      "They are sweeter",
+      "They are cheaper"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which cheese does Dina choose?",
+     "options": [
+      "The white cheese",
+      "The yellow cheese",
+      "Both"
      ],
      "answer": 1
+    },
+    {
+     "q": "How much money does Nora have?",
+     "options": [
+      "Five dinars",
+      "Fifteen dinars",
+      "Ten dinars"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When will Nora be back?",
+     "options": [
+      "In twenty minutes",
+      "In ten minutes",
+      "In two hours"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Nora say \"Pens? At Hani's?\"",
+     "options": [
+      "She is surprised that a grocery sells pens",
+      "She thinks that pens are too expensive",
+      "She does not know where Hani lives"
+     ],
+     "answer": 0
     }
    ]
   }
@@ -2777,7 +2814,12 @@
         "aḥsan",
         "ahsan",
         "ahsanu",
-        "aḥsanu"
+        "aḥsanu",
+        "أفضل",
+        "afḍal",
+        "afdal",
+        "afdalu",
+        "afḍalu"
        ]
       },
       {
@@ -2949,6 +2991,98 @@
         "maa s-salamati",
         "maʿa s-salāmati"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-09-k1",
+   "title": "Shopping",
+   "brief": "Answer a shopkeeper and ask about prices and numbers. A short sentence is enough.",
+   "prompts": [
+    {
+     "x": "أَهْلًا وَسَهْلًا! هَلْ تَبْحَثِينَ عَنْ شَيْءٍ؟",
+     "en": "Welcome! Are you looking for something? (to a woman)",
+     "tr": "ahlan wa sahlan! hal tabḥathīna ʿan shayʾ?",
+     "hints": [
+      "أَبْحَثُ عَنْ ...",
+      "نَعَمْ ..."
+     ],
+     "model": [
+      {
+       "x": "أَبْحَثُ عَنْ هَدِيَّةٍ.",
+       "en": "I am looking for a gift.",
+       "tr": "abḥathu ʿan hadiyya."
+      }
+     ],
+     "model2": [
+      {
+       "x": "نَعَمْ، أَبْحَثُ عَنْ قَمِيصٍ لِأَخِي.",
+       "en": "Yes, I am looking for a shirt for my brother."
+      }
+     ]
+    },
+    {
+     "x": "هَلْ تُحِبِّينَ الْعَصِيرَ؟",
+     "en": "Do you like juice? (to a woman)",
+     "tr": "hal tuḥibbīna l-ʿaṣīr?",
+     "hints": [
+      "نَعَمْ ...",
+      "لَا ..."
+     ],
+     "model": [
+      {
+       "x": "نَعَمْ، أُحِبُّ الْعَصِيرَ.",
+       "en": "Yes, I like juice.",
+       "tr": "naʿam, uḥibbu l-ʿaṣīr."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man how many books he has.",
+     "hints": [
+      "كَمْ ...",
+      "عِنْدَكَ"
+     ],
+     "model": [
+      {
+       "x": "كَمْ كِتَابًا عِنْدَكَ؟",
+       "en": "How many books do you have? (to a man)",
+       "tr": "kam kitāban ʿindaka?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man whether he has something cheaper.",
+     "hints": [
+      "هَلْ ...",
+      "أَرْخَصُ"
+     ],
+     "model": [
+      {
+       "x": "هَلْ عِنْدَكَ شَيْءٌ أَرْخَصُ؟",
+       "en": "Do you have something cheaper? (to a man)",
+       "tr": "hal ʿindaka shayʾun arkhaṣ?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask how many books are in the bag.",
+     "hints": [
+      "كَمْ ...",
+      "فِي الْحَقِيبَةِ"
+     ],
+     "model": [
+      {
+       "x": "كَمْ كِتَابًا فِي الْحَقِيبَةِ؟",
+       "en": "How many books are in the bag?",
+       "tr": "kam kitāban fī l-ḥaqība?"
       }
      ]
     }

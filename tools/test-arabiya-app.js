@@ -93,6 +93,8 @@ class El {
 }
 const STAGE = new El('div');
 const byCls = c => STAGE.all(n => n.cls().includes(c));
+const tileNamed = n => byCls('arc-tile').filter(t => t.children[0] && t.children[0].textContent === n)[0];
+const mainNames = () => (byCls('arc-main')[0] ? byCls('arc-main')[0].all(n => n.cls().includes('arc-tile')).map(t => t.children[0].textContent).join() : '');
 const allText = () => STAGE.textContent;
 
 const store = {}, written = [], DOCL = {}, WINL = {}, HIST = [];
@@ -151,33 +153,35 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   const H = W.ARHuruf;
   ok(!H.started() && !H.unlocked(), 'a new learner has not started and the board is locked');
   W.ARArcade.board();
-  ok(byCls('arc-first').length === 1 && byCls('arc-seg').length === 1 && allText().indexOf('start speaking') !== -1, 'first open is the Talk home with the toggle and the intro line');
-  ok(byCls('arc-seg-b').map(b => b.textContent).join('|').indexOf('Talk') !== -1 && byCls('arc-seg-b').map(b => b.textContent).join('|').indexOf('Script') !== -1 && byCls('arc-seg-b')[0].cls().includes('on'), 'the toggle says Talk and Script, Talk is on');
-  ok(byCls('arc-tile').length === 0, 'the board stays closed before the exit test');
+  ok(byCls('arc-welcome').length === 1 && byCls('arc-pick').length === 5 && /I am new/.test(allText()), 'first open asks where to start');
+  byCls('arc-pick')[0].click();
+  ok(byCls('arc-seg-b').length === 2 && /Talk/.test(byCls('arc-seg-b')[0].textContent) && byCls('arc-seg-b')[0].cls().includes('on') && W.Profile.current() === 'A1', '"I am new" opens Talk, with the toggle');
+  ok(!tileNamed('Verbs') && !H.unlocked(), 'the word games are not on the Talk home');
   byCls('arc-seg-b')[1].click();
-  ok(store['talaqa.mode'] === 'script' && byCls('arc-seg').length === 1 && byCls('arc-pick').length === 12, 'Script before the test is the letters course, the toggle still there, the choice kept in talaqa.mode');
-  ok(allText().indexOf('Skip to the letters test') !== -1, 'the exit test is offered');
+  ok(store['talaqa.mode'] === 'script' && byCls('arc-seg').length === 1 && tileNamed('Lessons') && tileNamed('Letters test') && /I can read/.test(allText()), 'Script before the test: the letters, the test, and a way past for readers');
+  tileNamed('Lessons').click();
+  ok(byCls('arc-pick').length === 12, 'the lessons are listed');
   byCls('arc-pick')[0].click();
   ok(allText().indexOf('Lesson 1') !== -1 && byCls('hr-letter').length === 4, 'lesson 1 opens with its four letters');
   ok(byCls('hr-form').length === 16 && byCls('hr-start').length === 1, 'each letter shows four shapes; the round button is there');
   ok(byCls('ar').every(n => n.attrs.dir === 'rtl' && n.attrs.lang === 'ar'), 'every .ar node is dir rtl, lang ar');
-  W.ARArcade.board(); ok(byCls('hr-letter').length === 0 && byCls('arc-pick').length === 12, 'Script: the path lists the 12 lessons');
-  ok(byCls('arc-pick').filter(b => !b.disabled).length === 1, 'only lesson 1 is open');
+  byCls('arc-back')[0].click(); ok(byCls('hr-letter').length === 0 && byCls('arc-pick').length === 12, 'back from a lesson: the list of the lessons');
+  ok(byCls('arc-pick').every(b => !b.disabled), 'no lesson is locked');
 }
 
 // ---- the letters games: open from the first minute (tools/test-abc.js has the rest)
 {
   const keep = store['talaqa.mode'];
   W.ARSpeak.setMode('script'); W.ARArcade.board();
-  ok(byCls('abc-entry').length === 1, 'the Script path offers the letters games');
-  byCls('abc-entry')[0].click();
-  ok(byCls('abc-whob').length === 2 && byCls('abc-game').length === 0, 'asked once: new to the letters, or not');
+  ok(/^Letters/.test(byCls('arc-jugar')[0].textContent), 'the Script home offers the letters games');
+  byCls('arc-jugar')[0].click();
+  ok(byCls('abc-whob').length === 3 && byCls('abc-game').length === 0, 'asked once: new to the letters, or not');
   byCls('abc-whob')[0].click();
   ok(byCls('abc-path').length === 1 && /Learn the first letters/.test(byCls('abc-path')[0].textContent), 'the path is the first thing on the hub');
   byCls('abc-path')[0].click();
   ok(byCls('abc-card1').length === 1 && /A new letter/.test(W.document.getElementById('stage-host').textContent) , 'the first letter is shown on a card');
   ok(W.ARAbc.counts().learning === 0, 'nothing counts as met until the cards are seen');
-  for (let i = 0; i < 9 && !byCls('abc-opt').length && !byCls('abc-cell').length && !byCls('abc-card').length; i++) byCls('abc-next')[0].click();
+  for (let i = 0; i < 12 && !byCls('abc-opt').length && !byCls('abc-cell').length && !byCls('abc-card').length; i++) byCls('abc-next')[0].click();
   ok(W.ARAbc.counts().learning === 4, 'four letters met');
   byCls('abc-rback')[0].click();
   ok(byCls('abc-path').length === 1 && byCls('abc-half').length === 0, 'left before an answer: back on the hub, nothing half done');
@@ -188,7 +192,7 @@ ok(typeof W.AR.play === 'function' && typeof W.AR.has === 'function', 'ar-audio 
   W.ARAbc.letterPage('ayn');
   ok(byCls('abc-shape').length === 4 && byCls('abc-lchip').length >= 3, 'a letter page: shapes and look-alikes');
   W.ARSpeak.setMode('talk'); W.ARArcade.board();
-  ok(byCls('abc-entry').length === 1, 'Talk home offers the letters games');
+  ok(!!tileNamed('Letters'), 'Talk home offers the letters games');
   if (keep) store['talaqa.mode'] = keep; else delete store['talaqa.mode'];
   W.ARArcade.board();
   delete store['talaqa.abc']; W.ARAbc._reset();
@@ -199,15 +203,13 @@ store['talaqa.huruf'] = JSON.stringify({ started: true, passed: {}, exam: { pass
 W.ARHuruf._reset();
 {
   W.ARArcade.board();
-  const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
-  ok(tiles.length === 9 && byCls('arc-seg').length === 1, `empty banks: expected 9 tiles and the toggle, got ${tiles.length}`);
-  ok(soon.length === 8 && soon.every(s => s.textContent === 'coming soon'), 'empty banks: eight tiles say coming soon');
-  ok(tiles.filter(t => t.disabled).length === 8, 'empty banks: only Huruf is tappable');
-  ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Ilab must be disabled');
-  ['Afʿāl', 'Kalimāt', 'ʿIbārāt', 'Ḥarakāt', 'Jidhr', 'Jumūʿ', 'Ḍamāʾir', 'Muṭābaqa', 'Ḥurūf'].forEach(l => ok(tiles.some(t => t.textContent.indexOf(l) !== -1), 'no tile for ' + l));
-  ['Verbs', 'Words', 'Phrases', 'Vowels', 'Root and pattern', 'Plurals', 'Pronouns', 'Agreement', 'The script'].forEach(e => ok(tiles.some(t => t.textContent.indexOf(e) !== -1), 'tile lacks English ' + e));
-  ok(tiles.every(t => t.all(n => n.cls().includes('ar') && n.attrs.dir === 'rtl').length === 1), 'every tile label is an .ar node');
-  ok(byCls('arc-fail').length === 0 && allText().indexOf('Your progress') !== -1, 'the board fell into the failure screen or lacks progress');
+  W.ARSpeak.setMode('script'); W.ARArcade.board();
+  ok(mainNames().indexOf('Verbs,Words,Phrases') === 0 && byCls('arc-seg').length === 1, 'the board: four main tiles and the toggle: ' + mainNames());
+  ok(byCls('arc-jugar')[0].disabled && /^Play/.test(byCls('arc-jugar')[0].textContent) && tileNamed('Verbs').disabled && !!tileNamed('Letters'), 'empty banks: Play and Verbs wait, Letters plays');
+  ok(!/record/.test(allText()) && !byCls('arc-tchip').length && !byCls('arc-fail').length, 'no records and no wall of chips on the home');
+  ok(byCls('arc-main')[0].all(n => n.cls().includes('ar')).length >= 3, 'the foreign names are .ar nodes');
+  W.ARArcade.allGames(); ok(byCls('arc-tile').length === 5 && byCls('arc-soon').length === 5, 'empty banks: five grammar games, all coming soon');
+  W.ARArcade.board(); W.ARArcade.progressPage(); ok(/Words/.test(allText()) && !byCls('arc-fail').length, 'Progress renders');
   ok(W.ARItems.next('imir', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
   W.ARArcade.cardScreen('nope'); ok(allText().indexOf('No card') !== -1, 'a missing card must say so');
   W.ARArcade.levelPicker(); ok(byCls('arc-pick').length === 4, 'the level picker offers four bands');
@@ -586,7 +588,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
   await waitFor(() => H.last(), 1000, 'the first item');
   ok(byCls('g-name')[0].textContent === 'Ḥurūf 1', 'the round is titled with its lesson');
   for (let i = 0; i < 10; i++) await answer(true);
-  ok(!!overEl() && overEl().textContent.indexOf('Lesson 1 passed') !== -1 && H.lessonDone(1) && H.lessonOpen(2) && !H.lessonOpen(3), 'all right passes lesson 1 and opens lesson 2');
+  ok(!!overEl() && overEl().textContent.indexOf('Lesson 1 passed') !== -1 && H.lessonDone(1) && !H.lessonDone(2), 'all right passes lesson 1');
   ok(byCls('arc-btn').some(b => b.textContent === 'Next lesson →'), 'the end screen offers the next lesson');
   H.startLessonRound(2);
   await waitFor(() => !overEl(), 1000, 'lesson 2 to start');
@@ -678,12 +680,12 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     // first open: the Talk home, pack 1 open and pack 2 locked, the board still shut
     resetSpeak();
     W.ARArcade.board();
-    ok(byCls('arc-first').length === 1 && byCls('sp-strand').length === 2 && byCls('arc-seg').length === 1, 'the Talk home shows Speak and Phrases and the toggle');
-    ok(/Speak/.test(allText()) && /Takallam/.test(allText()) && /start speaking/i.test(allText()), 'the Talk home names Speak (Takallam) and says you can start speaking');
+    ok(byCls('arc-welcome').length === 1, 'a new learner is welcomed'); byCls('arc-pick')[0].click();
+    ok(/^Talk/.test(byCls('arc-jugar')[0].textContent) && /Pack 1/.test(byCls('arc-jugar')[0].textContent) && mainNames().indexOf('Packs') === 0 && byCls('arc-seg').length === 1, 'the Talk home: the next pack, the tiles, the toggle');
     ok(noDash(allText()), 'no dashes on the Talk home');
-    ok(S.packOpen(1) && !S.packOpen(2) && !S.packOpen(10), 'pack 1 is open, pack 2 is locked');
-    ok(byCls('arc-tile').length === 0 && !H.unlocked(), 'the board is locked on first open');
-        ok(byCls('arc-pick').length === 10 && byCls('arc-pick').slice(1).every(b => b.disabled), 'the Talk home lists the ten packs, only pack 1 open');
+    ok(S.packOpen(1) && S.packOpen(2) && S.packOpen(10), 'no pack is locked');
+    tileNamed('Packs').click();
+    ok(byCls('arc-pick').length === 10 && byCls('arc-pick').every(b => !b.disabled) && !/locked/.test(allText()), 'ten packs, all open');
     byCls('arc-pick')[0].click();
     ok(byCls('sp-card').length === packN(1).ids.length && byCls('hr-start').length === 1, 'pack 1 opens on its card with every phrase');
     function packN(n) { return W.AR_SPEAK.filter(k => k.n === n)[0]; }
@@ -699,8 +701,6 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
       ok(noDash(allText()), 'no dashes on the pack card');
     }
     H.markStarted(); W.ARArcade.board();
-    { const packs = byCls('arc-pick').slice(0, 10);
-      ok(byCls('arc-pick').length === 10 && !packs[0].disabled && packs.slice(1).every(b => b.disabled), 'the Talk home lists ten packs; only pack 1 is open'); }
 
     // every pack builds ten valid items in each variety
     let kindsSeen = {}, clipsMissing = 0;
@@ -759,7 +759,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     ok(byCls('g-name')[0].textContent === 'Speak 1', 'the round is titled with its pack');
     const dealtIds = [];
     for (let i = 0; i < 10; i++) { dealtIds.push(S.last()); await sAnswer(true, false); }
-    ok(!!overEl() && /Pack 1 passed: \d+ of \d+/.test(overEl().textContent) && S.packDone(1) && S.packOpen(2) && !S.packOpen(3), 'all graded items right passes pack 1 and opens pack 2');
+    ok(!!overEl() && /Pack 1 passed: \d+ of \d+/.test(overEl().textContent) && S.packDone(1) && S.nextPack().n === 2, 'all graded items right passes pack 1, and pack 2 is next');
     ok(JSON.parse(store['talaqa.speak']).passed[1] === true, 'progress is kept in talaqa.speak');
     ok(byCls('arc-btn').some(b => b.textContent === 'Next pack →'), 'the end screen offers the next pack');
     const says = dealtIds.filter(i => i.play === 'say');
@@ -768,14 +768,14 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     ok(sp.length > 0 && sp.every(k => !SRS.isLearnt(k)), 'graded speak items are in the SRS, none of them learnt');
     ok(sp.every(k => /^sp:[^:]+:lev$/.test(k)), 'SRS ids look like sp:<phrase>:lev');
     ok(!H.unlocked(), 'the board stays locked while a pack is passed');
-    W.ARArcade.board(); ok(byCls('arc-tile').length === 0, 'and no board tiles are shown');
+    W.ARArcade.board(); ok(!tileNamed('Verbs'), 'and no word games are shown');
 
     // say items alone do not pass a pack: all marked "Got it", graded ones wrong
     wipeSrs();
     S.startRound(2);
     await waitFor(() => S.last(), 1000, 'the second speak round');
     for (let i = 0; i < 10; i++) await sAnswer(false, true);
-    ok(!!overEl() && /are needed to pass/.test(overEl().textContent) && !S.packDone(2) && !S.packOpen(3), 'self-marked "Got it" never helps a pack pass');
+    ok(!!overEl() && /are needed to pass/.test(overEl().textContent) && !S.packDone(2), 'self-marked "Got it" never helps a pack pass');
     ok(Object.keys(JSON.parse(store['talaqa.srs'] || '{}')).every(k => !SRS.isLearnt(k)), 'say items make nothing learnt');
     ok(noDash(allText()), 'no dashes on the end screen');
     // seven of eight graded passes (87%), six does not
@@ -789,11 +789,11 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     // after the exam: Talk still shows the packs, Script shows the board without a Speak tile
     resetSpeak({ started: true, passed: {}, exam: { passed: true } });
     W.ARArcade.board();
-    ok(byCls('arc-pick').length === 10 && byCls('arc-tile').length === 0 && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no board');
+    ok(/^Talk/.test(byCls('arc-jugar')[0].textContent) && !tileNamed('Verbs') && byCls('arc-seg').length === 1, 'after the exam, Talk shows the packs and no word games');
     byCls('arc-seg-b')[1].click();
-    ok(byCls('arc-tile').length === 9 && !byCls('arc-tile').some(t => /Takallam/.test(t.textContent)) && byCls('arc-seg').length === 1, 'after the exam, Script shows the board, with no Speak tile');
+    ok(!!tileNamed('Verbs') && !tileNamed('Packs') && byCls('arc-seg').length === 1, 'after the exam, Script shows the games');
     byCls('arc-seg-b')[0].click();
-    ok(S.mode() === 'talk' && byCls('arc-pick').length === 10 && JSON.parse(JSON.stringify(store['talaqa.mode'])) === 'talk', 'switching back to Talk works any time');
+    ok(S.mode() === 'talk' && !!tileNamed('Packs') && store['talaqa.mode'] === 'talk', 'switching back to Talk works any time');
     store['talaqa.mode'] = 'script';
 
     // Ibarat script fade
@@ -887,9 +887,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     }
     // ---- the conversations: the fourth tile on the top row, every conversation ----
     setStage('script', true); W.ARArcade.board();
-    { const row = byCls('arc-main4')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
+    { const row = byCls('arc-main')[0], t = row && row.all(n => n.cls().includes('arc-tile'));
       ok(t && t.length === 4 && t[3].cls().includes('arc-convo-tile') && /Conversations/.test(t[3].textContent), 'Conversations is the fourth tile on the top row, after Verbs, Words and Phrases'); }
-    ok(/0 of 3/.test(byCls('arc-convo-tile')[0].textContent), 'the tile counts the passed ones: ' + byCls('arc-convo-tile')[0].textContent);
     byCls('arc-convo-tile')[0].click();
     ok(byCls('cv-row').length === 3 && /Conversations/.test(allText()), 'the tile lists every conversation');
     ok(byCls('cv-row').every(r => /A1|A2/.test(r.textContent) && r.textContent.indexOf('done') === -1), 'each row shows its title and band, no tick yet');
@@ -900,7 +899,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     ok(noDash(allText()), 'no dashes on the phrase sheet');
     // the Talk home lists them too
     setStage('talk', false); W.ARArcade.board();
-    ok(byCls('cv-row').length === 3 && byCls('arc-pick').length === 13 && byCls('sp-strand').length === 2, 'the Talk home lists the conversations after the packs');
+    byCls('arc-convo-tile')[0].click(); ok(byCls('cv-row').length === 3, 'the Talk home has the conversations');
 
     // ---- the screen ----
     W.AR_AUDIO[FX[0].lines[0].lev + '|lev'] = 'audio/x.bin#0,4';
@@ -998,7 +997,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     for (let i = 0; i < 3; i++) { kinds4.push(CV.last().play); await cvAnswer(true); }
     ok(kinds4.join() === 'type,type,type' && CV.passes('fx1') === 4, 'in Script mode the pass is typed');
     setStage('talk', false);
-    W.ARArcade.board();
+    W.ARArcade.board(); byCls('arc-convo-tile')[0].click();
     ok(byCls('cv-row').filter(r => /done/.test(r.textContent)).length === 1, 'a passed conversation is ticked in the list');
     ok(noDash(allText()), 'no dashes on the Talk home');
 
@@ -1026,8 +1025,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
       backBtn().click();
       ok(byCls('arc-convo-tile').length === 1, 'and back again to the board');
       setStage('talk', false); W.ARArcade.board();
-      byCls('cv-row')[0].click(); backBtn().click();
-      ok(byCls('arc-seg').length === 1 && byCls('arc-talk').length === 1, 'back from the Talk home returns to the Talk home');
+      byCls('arc-convo-tile')[0].click(); byCls('cv-row')[0].click(); backBtn().click();
+      ok(byCls('cv-row').length > 0, 'back from a conversation in Talk returns to the list'); backBtn().click(); ok(byCls('arc-seg').length === 1, 'and back again to the Talk home');
       S.home();
       byCls('cv-row')[0].click(); backBtn().click();
       ok(byCls('arc-seg').length === 0 && byCls('arc-pick').length === 10 + byCls('cv-row').length, 'back from the Speak screen returns to the Speak screen');
@@ -1074,11 +1073,10 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     delete store['talaqa.arcade'];
     W.ARArcade.board();
     ok(W.Profile.current() === 'A2', 'the board did not move the level up on its own');
-    ok(byCls('arc-guided').length === 1 && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])) && /Do this now/.test(text(byCls('arc-spot')[0])),
-       'the move up is not spotlit');
+    ok(!byCls('arc-guided').length && byCls('arc-say').length === 1 && /You move up to A2/.test(text(byCls('arc-say')[0])), 'the move up is told, and dims nothing');
     ok(/100 right answers in/.test(text(byCls('arc-spot-why')[0])), 'the spotlight does not say why: ' + text(byCls('arc-spot-why')[0]));
     btnT(/^Stay at A1$/).click();
-    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-guided').length, 'Stay did not hold the level back');
+    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-say').length, 'Stay did not hold the level back');
     ok(C.moveUp(Date.now() + 8 * DAYMS) === 'A2', 'the hold did not end after a week');
     // take it this time: the card for the new unit, with its practice button spotlit
     store['talaqa.check'] = JSON.stringify({ at: Date.now() });
@@ -1086,13 +1084,13 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     if (!W.AR_CARDS[nu.card]) W.AR_CARDS[nu.card] = { kind: 'afal', topic: 'x', name: { ar: 'x', en: 'A card' }, when: [{ en: 'b' }], how: { en: 'd' }, ex: [], tip: null };
     W.ARArcade.board();
     btnT(/^(See|Practise) /).click();
-    ok(byCls('arc-tcard').length === 1 && byCls('arc-spot').length === 1 && /Now, practise it/.test(text(byCls('arc-spot')[0])), 'the new unit card does not point at its practice');
+    ok(byCls('arc-tcard').length === 1 && /Practise: /.test(allText()), 'the new unit card has its practice');
     // the Talk screen, where the app opens, shows the same spotlight
     srsPut(100); store['talaqa.check'] = JSON.stringify({ at: Date.now() }); delete store['talaqa.arcade']; store['talaqa.mode'] = 'talk'; W.Profile.set('A1');
     W.ARArcade.board();
-    ok(byCls('arc-talk').length === 1 && byCls('arc-talk')[0].cls().includes('arc-guided') && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])), 'the Talk screen does not spotlight the move up');
+    ok(byCls('arc-say').length === 1 && /You move up to A2/.test(text(byCls('arc-say')[0])), 'the Talk home does not tell of the move up');
     btnT(/^Stay at A1$/).click();
-    ok(W.Profile.current() === 'A1' && !byCls('arc-guided').length, 'Stay on the Talk screen did not hold the level');
+    ok(W.Profile.current() === 'A1' && !byCls('arc-say').length, 'Stay on the Talk home did not hold the level');
     store['talaqa.mode'] = 'script';
     // a clean full check that finds you above your level moves you up, with the way back
     W.Profile.set('A1');
@@ -1191,9 +1189,8 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
       chipBy(/^Irregular \(weak\)$/).click();
       W.GameRound.run(STAGE, { key, title: 'Afʿāl', kind: 'afal', count: 1, duration: null, irr: { mode: 'irr', verbs: [] }, noRecord: true, onExit() {} });
       await sleep(30);
-      ok(/Practice, no record/.test(byCls('g-pb')[0].textContent), 'the round says practice, no record in the record\'s place');
-      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !/Practice round, no record/.test(allText()); i++) await sleep(50);
-      ok(/Practice round, no record/.test(allText()), 'the end screen says practice round, no record: ' + allText().slice(0, 160));
+      byCls('g-opt')[0].click(); await sleep(30); if (byCls('g-continue').length) byCls('g-continue')[0].click(); else fire('keydown', { key: 'Enter' }); for (let i = 0; i < 40 && !byCls('g-over').length; i++) { if (byCls('g-continue').length) byCls('g-continue')[0].click(); await sleep(50); }
+      ok(byCls('g-over').length === 1 && /of 1\s*right/.test(allText()), 'the practice round ends on right answers');
       ok(JSON.stringify([GS.stats(key), GS.pb(key)]) === before && !GS.pb(key), 'a practice round records nothing');
     }
     W.AR_BANK = keepB; W.AR_IRREGULAR = keepI; GI.reset(); wipeSrs(); delete store['talaqa.arcade'];

@@ -1167,7 +1167,7 @@
     {
      "x": "без са́хара",
      "en": "without sugar",
-     "tr": "bes sákhara"
+     "tr": "bis sákhara"
     },
     {
      "x": "вку́сно",
@@ -1372,7 +1372,7 @@
       {
        "x": "без са́хара",
        "en": "without sugar",
-       "tr": "bes sákhara"
+       "tr": "bis sákhara"
       },
       {
        "x": "Вку́сно!",
@@ -1531,7 +1531,7 @@
         "Да́йте ко́фе без са́хара, пожа́луйста.",
         "Мне ко́фе без са́хара, пожа́луйста."
        ],
-       "tr": "Kófi bes sákhara, pazhálsta."
+       "tr": "Kófi bis sákhara, pazhálsta."
       },
       {
        "en": "The bill, please.",
@@ -1644,6 +1644,7 @@
    "id": "a1-05-story",
    "title": "Lunch at Lev’s",
    "band": "A1",
+   "recap": "Emma shows Ivan Sergeyevich the key. He asks where it is from, and says nothing more. Emma is sure that he knows.",
    "paras": [
     [
      {
@@ -1664,10 +1665,10 @@
     ],
     [
      {
-      "x": "Здра́вствуйте! Что вы хоти́те?",
-      "en": "Hello! What do you want?",
+      "x": "Здра́вствуйте! Что бу́дете зака́зывать?",
+      "en": "Hello! What will you have?",
       "s": "Лев",
-      "tr": "Zdrástvuytye! Shto vy khatíti?"
+      "tr": "Zdrástvuyti! Shto búditi zakázyvatʹ?"
      },
      {
       "x": "Мне, пожа́луйста, суп и чай.",
@@ -1761,7 +1762,7 @@
       "x": "Здра́вствуйте. Меня́ зову́т Анто́н. Я рабо́таю в э́том до́ме.",
       "en": "Hello. My name is Anton. I work in this house.",
       "s": "Анто́н",
-      "tr": "Zdrástvuytye. Minyá zavút Antón. Ya rabótayu v étam dómi."
+      "tr": "Zdrástvuyti. Minyá zavút Antón. Ya rabótayu v étam dómi."
      },
      {
       "x": "Вы зна́ете э́тот дом?",
@@ -1894,7 +1895,7 @@
      {
       "x": "Ко́фе с молоко́м, чай без са́хара.",
       "en": "Coffee with milk, tea without sugar.",
-      "tr": "Kófi s malakóm, chay bes sákhara."
+      "tr": "Kófi s malakóm, chay bis sákhara."
      }
     ],
     [
@@ -1992,11 +1993,15 @@
      "answer": 0
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-05-t2",
+   "id": "a1-05-h1",
    "title": "What I eat",
    "band": "A1",
+   "kind": "discussion",
+   "speakersNote": "A doctor, a neighbour and a boy each say what they eat and drink.",
    "paras": [
     [
      {
@@ -2092,31 +2097,58 @@
    ],
    "questions": [
     {
-     "q": "Who never eats meat?",
+     "q": "What does Vera always drink?",
      "options": [
-      "Vera",
-      "Nina Pavlovna",
-      "Tima"
+      "Tea",
+      "Coffee",
+      "Water"
      ],
      "answer": 1
     },
     {
-     "q": "What does Vera always drink?",
+     "q": "What does Vera say about lunch?",
      "options": [
-      "Coffee",
-      "Tea",
-      "Juice"
+      "She cooks it every day",
+      "She never eats it",
+      "She does not cook it"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina Pavlovna never eat?",
+     "options": [
+      "Fish",
+      "Cheese",
+      "Meat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which meal does Nina Pavlovna cook every day?",
+     "options": [
+      "Dinner",
+      "Breakfast",
+      "Lunch"
      ],
      "answer": 0
     },
     {
-     "q": "What does Tima eat every day?",
+     "q": "Why does Tima's mum probably say no?",
      "options": [
-      "Soup",
-      "Fish",
-      "Pie"
+      "He eats pie every day",
+      "He cooks too much",
+      "He drinks too much tea"
      ],
-     "answer": 2
+     "answer": 0
+    },
+    {
+     "q": "Which two people do not like meat?",
+     "options": [
+      "Vera and Tima",
+      "Tima and Nina Pavlovna",
+      "Vera and Nina Pavlovna"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2312,15 +2344,15 @@
    "brief": "You are at Lev’s cafe. You order lunch, ask for tea without sugar, say thank you and ask for the bill. Use вы with Lev.",
    "turns": [
     {
-     "npc": "Здра́вствуйте! Что вы хоти́те?",
-     "npcEn": "Hello! What do you want?",
+     "npc": "Здра́вствуйте! Что бу́дете зака́зывать?",
+     "npcEn": "Hello! What will you have?",
      "intent": "Order soup.",
      "accept": [
       "Да́йте, пожа́луйста, суп.",
       "Мне, пожа́луйста, суп.",
       "Я хочу́ суп."
      ],
-     "tr": "Zdrástvuytye! Shto vy khatíti?"
+     "tr": "Zdrástvuyti! Shto búditi zakázyvatʹ?"
     },
     {
      "npc": "Хорошо́. А что вы хоти́те пить?",
@@ -2369,6 +2401,116 @@
       "Вку́сно, спаси́бо! Счёт, пожа́луйста."
      ],
      "tr": "Kak sup? Fkúsna?"
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-05-k1",
+   "title": "In the cafe",
+   "brief": "Order food and drink, say what you love and ask for the menu or the bill. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Хорошо́. А что вы хоти́те пить?",
+     "en": "Good. And what do you want to drink?",
+     "tr": "Kharashó. A shto vy khatíti pitʹ?",
+     "hints": [
+      "Мне, пожа́луйста, ...",
+      "Да́йте, пожа́луйста, ...",
+      "Чай"
+     ],
+     "model": [
+      {
+       "x": "Мне, пожа́луйста, чай с молоко́м.",
+       "en": "For me, please, tea with milk.",
+       "tr": "Mne, pazhálsta, chay s malakóm."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ко́фе без са́хара, пожа́луйста.",
+       "en": "Coffee without sugar, please.",
+       "tr": "Kófi bis sákhara, pazhálsta."
+      }
+     ]
+    },
+    {
+     "x": "Ты лю́бишь му́зыку?",
+     "en": "Do you like music?",
+     "tr": "Ty lyúbishʹ múzyku?",
+     "hints": [
+      "Да, я люблю́ ...",
+      "Я люблю́ ..."
+     ],
+     "model": [
+      {
+       "x": "Я люблю́ му́зыку.",
+       "en": "I love music.",
+       "tr": "Ya lyublyú múzyku."
+      }
+     ]
+    },
+    {
+     "x": "Как суп? Вку́сно?",
+     "en": "How is the soup? Is it tasty?",
+     "tr": "Kak sup? Fkúsna?",
+     "hints": [
+      "Да, ...",
+      "Вку́сно, спаси́бо!"
+     ],
+     "model": [
+      {
+       "x": "Спаси́бо! Вку́сно!",
+       "en": "Thank you! It is tasty!",
+       "tr": "Spasíba! Fkúsna!"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask the waiter for the menu.",
+     "hints": [
+      "Извини́те, ...",
+      "Мо́жно ...?"
+     ],
+     "model": [
+      {
+       "x": "Извини́те, мо́жно меню́?",
+       "en": "Excuse me, may I see the menu?",
+       "tr": "Izviníti, mózhna minyú?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Order soup and a salad.",
+     "hints": [
+      "Да́йте, пожа́луйста, ...",
+      "Мне ..."
+     ],
+     "model": [
+      {
+       "x": "Да́йте, пожа́луйста, суп и сала́т.",
+       "en": "Give me soup and salad, please.",
+       "tr": "Dáyti, pazhálsta, sup i salát."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask for the bill.",
+     "hints": [
+      "Мо́жно ...?",
+      "... пожа́луйста"
+     ],
+     "model": [
+      {
+       "x": "Мо́жно счёт, пожа́луйста?",
+       "en": "May I have the bill, please?",
+       "tr": "Mózhna shchot, pazhálsta?"
+      }
+     ]
     }
    ]
   }
@@ -2453,7 +2595,7 @@
      "type": "question"
     }
    ],
-   "model": "Лев: Здра́вствуйте! Что вы хоти́те? Э́мма: Да́йте, пожа́луйста, суп и чай. Лев: Вот суп и чай. Прия́тного аппети́та! Э́мма: Спаси́бо! Вку́сно! Мо́жно счёт, пожа́луйста? Лев: Вот счёт."
+   "model": "Лев: Здра́вствуйте! Что бу́дете зака́зывать? Э́мма: Да́йте, пожа́луйста, суп и чай. Лев: Вот суп и чай. Прия́тного аппети́та! Э́мма: Спаси́бо! Вку́сно! Мо́жно счёт, пожа́луйста? Лев: Вот счёт."
   }
  ],
  "test": [
@@ -2515,7 +2657,7 @@
     "мою́"
    ],
    "answer": 3,
-   "why": "моя́ becomes мою́ with a she-word.",
+   "why": "моя́ becomes мою́ with a feminine word.",
    "kind": "choose",
    "lesson": "a1-05-l1",
    "en": "Do you see my kitchen?"
@@ -2615,7 +2757,7 @@
    ],
    "kind": "type",
    "lesson": "a1-05-l3",
-   "tr": "Kófi bes sákhara, pazhálsta."
+   "tr": "Kófi bis sákhara, pazhálsta."
   },
   {
    "q": "Я ___ (есть) сала́т.",

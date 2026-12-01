@@ -454,7 +454,7 @@
     {
      "kind": "gap",
      "title": "The missing word",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Tá cuid ___ na plandaí tinn.",
@@ -518,6 +518,18 @@
        ],
        "en": "How much oil is left?",
        "why": "Cé mhéad means how much."
+      },
+      {
+       "q": "Níl ___ ar bith orm anois. (nickname)",
+       "x": "leasainm",
+       "en": "I have no nickname now.",
+       "why": "Nickname: leasainm."
+      },
+      {
+       "q": "Tá ___ Phádraig sa chlúdach litreach. (diary)",
+       "x": "dialann",
+       "en": "Pádraig's diary is in the envelope.",
+       "why": "Diary: dialann."
       }
      ]
     },
@@ -1110,7 +1122,7 @@
     {
      "kind": "gap",
      "title": "Shopping",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "D'íoc mé tríocha euro ___ an léine.",
@@ -1168,6 +1180,21 @@
        "x": "fad",
        "en": "The market was full all the time.",
        "why": "All the time: an t-am ar fad."
+      },
+      {
+       "q": "Phóg an ___ an bhanríon. (prince)",
+       "x": "prionsa",
+       "en": "The prince kissed the queen.",
+       "why": "Prince: prionsa."
+      },
+      {
+       "q": "Dúirt siad ___ i gcuimhne ar an bPápa. (prayer)",
+       "x": "paidir",
+       "en": "They said a prayer in memory of the Pope.",
+       "why": "Prayer: paidir.",
+       "alts": [
+        "urnaí"
+       ]
       }
      ]
     },
@@ -1709,7 +1736,7 @@
     {
      "kind": "gap",
      "title": "Numbers and money",
-     "help": "One word in each gap.",
+     "help": "One word in each gap. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Bhí ___ gcéad duine ag an gceolchoirm. (7)",
@@ -1773,6 +1800,18 @@
        "x": "áit",
        "en": "I drank water in place of coffee.",
        "why": "In áit means in place of."
+      },
+      {
+       "q": "Níl an ___ chéanna ag an Rúisis agus ag an bPolainnis. (alphabet)",
+       "x": "aibítir",
+       "en": "Russian and Polish don't have the same alphabet.",
+       "why": "Alphabet: aibítir."
+      },
+      {
+       "q": "Is cainteoir dúchais í, agus tá ___ agus Polainnis aici freisin. (Welsh)",
+       "x": "Breatnais",
+       "en": "She is a native speaker, and she has Welsh and Polish too.",
+       "why": "Welsh: Breatnais."
       }
      ]
     },

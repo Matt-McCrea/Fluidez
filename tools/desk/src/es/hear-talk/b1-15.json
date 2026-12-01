@@ -1,0 +1,196 @@
+{
+ "hear": {
+  "from": "p-tienda-segunda-mano-verbos19",
+  "title": "Clothes with a past",
+  "kind": "talk",
+  "speakersNote": "A woman talks about a shop owned by two neighbours of hers.",
+  "questions": [
+   {
+    "q": "Where is the neighbours' shop?",
+    "options": [
+     "In the town centre",
+     "Near the big market outside the town",
+     "Next door to a primary school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do they do every morning before the shop opens?",
+    "options": [
+     "They wash all the shop windows",
+     "They sort the clothes before hanging them",
+     "They write new prices on every item of clothing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do they want everything to look tidy?",
+    "options": [
+     "So customers find things quickly",
+     "So that the neighbours do not complain about it",
+     "So that the whole shop looks much bigger"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Hernán do if someone buys several items?",
+    "options": [
+     "He gives them a free present",
+     "He offers them a discount",
+     "He asks them to come back another day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the speaker understand why people like this clothing?",
+    "options": [
+     "It is fashionable and very rare",
+     "It is cheaper and better for the planet",
+     "It is brought from many other countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Rosa's comment suggest about the speaker?",
+    "options": [
+     "She buys a lot and should leave some for others",
+     "She never buys anything at all in the shop",
+     "She has just started working there as a helper"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-15-k1",
+  "title": "Toasts and key points",
+  "brief": "You will answer a few questions and propose a toast. Say what matters most, and use words like sobre todo and lo más importante.",
+  "prompts": [
+   {
+    "x": "Mi hermano está casado y tiene un bebé.",
+    "en": "My brother is married and has a baby.",
+    "hints": [
+     "¡Felicitaciones!",
+     "Brindemos por",
+     "¡Por...!"
+    ],
+    "model": [
+     {
+      "x": "¡Felicitaciones por el bebé!",
+      "en": "Congratulations on the baby!"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Brindemos por tu hermano y por el bebé. ¡Por muchos años más juntos!",
+      "en": "Let's drink to your brother and to the baby. Here's to many more years together!"
+     }
+    ]
+   },
+   {
+    "x": "¿Qué te gustaría hacer este verano?",
+    "en": "What would you like to do this summer?",
+    "hints": [
+     "Sobre todo",
+     "Lo más importante",
+     "Quiero"
+    ],
+    "model": [
+     {
+      "x": "Sobre todo, quiero descansar. Lo más importante es no pensar en el trabajo.",
+      "en": "Above all, I want to rest. The most important thing is not to think about work."
+     }
+    ]
+   },
+   {
+    "x": "¿Puedo ayudarte con algo?",
+    "en": "Can I help you with anything?",
+    "hints": [
+     "Sí, sobre todo",
+     "No olvides",
+     "Es importante"
+    ],
+    "model": [
+     {
+      "x": "Sí, gracias.",
+      "en": "Yes, thank you."
+     },
+     {
+      "x": "Sobre todo, no olvides confirmar la reserva.",
+      "en": "Above all, don't forget to confirm the reservation."
+     }
+    ]
+   },
+   {
+    "x": "¿Vienes a mi fiesta?",
+    "en": "Are you coming to my party? (to a friend)",
+    "hints": [
+     "Sí, voy",
+     "Me gustaría proponer",
+     "Brindemos por"
+    ],
+    "model": [
+     {
+      "x": "Sí, voy con mucho gusto.",
+      "en": "Yes, I'll come with pleasure."
+     },
+     {
+      "x": "Me gustaría proponer un brindis.",
+      "en": "I'd like to propose a toast."
+     }
+    ]
+   },
+   {
+    "x": "¿Nos vemos el viernes?",
+    "en": "Shall we meet on Friday?",
+    "hints": [
+     "Sí, nos vemos",
+     "Recuerda",
+     "No a las..."
+    ],
+    "model": [
+     {
+      "x": "Sí, nos vemos el viernes.",
+      "en": "Yes, see you on Friday."
+     },
+     {
+      "x": "Recuerda: la reunión es a las nueve, no a las diez.",
+      "en": "Remember: the meeting is at nine, not ten. (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he has learned a lot this year.",
+    "hints": [
+     "¿Has...?",
+     "¿...mucho este año?"
+    ],
+    "model": [
+     {
+      "x": "¿Has aprendido mucho este año?",
+      "en": "Have you learned a lot this year?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Propose a toast to the bride and groom at their wedding.",
+    "hints": [
+     "Brindemos por",
+     "¡Por los...!"
+    ],
+    "model": [
+     {
+      "x": "Me gustaría proponer un brindis.",
+      "en": "I'd like to propose a toast."
+     },
+     {
+      "x": "¡Por los novios!",
+      "en": "To the bride and groom!"
+     }
+    ]
+   }
+  ]
+ }
+}

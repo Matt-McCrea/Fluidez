@@ -279,14 +279,15 @@
        "why": "An puts an urú on fuair."
       },
       {
-       "q": "He did not get the letter.",
+       "x": "Thug mé bláthanna do Nóra.",
+       "q": "Who got flowers?",
        "options": [
-        "Ní fhuair sé an litir.",
-        "Níor fuair sé an litir.",
-        "Ní bhfuair sé an litir."
+        "Nóra",
+        "I did",
+        "we both did"
        ],
-       "answer": 2,
-       "why": "Fuair takes an urú even after ní."
+       "answer": 0,
+       "why": "thug mé ... do = I gave ... to."
       },
       {
        "q": "Which answer means yes?",
@@ -311,14 +312,15 @@
        "why": "The no form of rinne is ní dhearna."
       },
       {
-       "q": "Did the bus come?",
+       "x": "Chuamar go dtí an trá agus d'itheamar ceapairí.",
+       "q": "What did we do at the beach?",
        "options": [
-        "An tháinig an bus?",
-        "Ar tháinig an bus?",
-        "An tagann an bus?"
+        "We swam.",
+        "We ate.",
+        "We walked."
        ],
        "answer": 1,
-       "why": "Tháinig takes ar; an dtagann is does it come."
+       "why": "d'itheamar = we ate."
       },
       {
        "q": "What does this mean?",
@@ -487,6 +489,44 @@
         "Cá háit a ndeachaigh tú?"
        ],
        "why": "Cá puts an urú on deachaigh."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about last week: where you went, what you saw or heard, and one thing you didn't do.",
+       "checks": [
+        {
+         "label": "Where you went",
+         "type": "contains",
+         "any": [
+          "chuaigh mé",
+          "chuamar",
+          "chuaigh muid"
+         ]
+        },
+        {
+         "label": "What you saw or heard",
+         "type": "contains",
+         "any": [
+          "chonaic mé",
+          "chonaiceamar",
+          "chuala mé",
+          "chualamar",
+          "chonaic muid",
+          "chuala muid"
+         ]
+        },
+        {
+         "label": "What you didn't do",
+         "type": "regex",
+         "pattern": "(^|[\\s.])(ní|níor) "
+        }
+       ],
+       "model": "Chuaigh mé go dtí an trá Dé Domhnaigh. Chonaic mé Eoin. Ní dheachaigh mé go dtí an siopa."
       }
      ]
     }
@@ -785,14 +825,15 @@
        "why": "Come, to one person, is tar."
       },
       {
-       "q": "Turn left.",
+       "x": "Siúil síos an tsráid agus cas ar dheis.",
+       "q": "Which way do you turn?",
        "options": [
-        "Cas ar dheis.",
-        "Cas ar chlé.",
-        "Chas ar chlé."
+        "left",
+        "right",
+        "you don't turn"
        ],
        "answer": 1,
-       "why": "Ar chlé is left; a command has no séimhiú."
+       "why": "ar dheis = right."
       },
       {
        "q": "What does this mean?",
@@ -984,6 +1025,37 @@
        "en": "Do not open the door. (to one)",
        "x": "Ná hoscail an doras.",
        "why": "Ná puts h before oscail."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell a visitor how to get from your door to a shop or a bus stop.",
+       "checks": [
+        {
+         "label": "Go, walk or turn",
+         "type": "regex",
+         "pattern": "téigh|siúil|cas|téigí|siúlaigí|casaigí"
+        },
+        {
+         "label": "Which way",
+         "type": "contains",
+         "any": [
+          "ar chlé",
+          "ar dheis",
+          "díreach ar aghaidh"
+         ]
+        },
+        {
+         "label": "At least 2 sentences",
+         "type": "minSentences",
+         "n": 2
+        }
+       ],
+       "model": "Téigh síos an tsráid. Cas ar chlé ag an gcoirnéal. Tá an siopa in aice leis an droichead."
       }
      ]
     }
@@ -1271,14 +1343,15 @@
        "why": "leat = you, liom = me."
       },
       {
-       "q": "to make a cake",
+       "x": "Caithfidh sí litir a scríobh.",
+       "q": "What must she do with a letter?",
        "options": [
-        "cáca a dhéanamh",
-        "cáca a déanamh",
-        "cáca dhéanamh"
+        "read it",
+        "find it",
+        "write it"
        ],
-       "answer": 0,
-       "why": "A is needed, and it puts a séimhiú on déanamh."
+       "answer": 2,
+       "why": "scríobh = write."
       },
       {
        "q": "She must go home.",
@@ -1291,14 +1364,15 @@
        "why": "After caithfidh there is no ag."
       },
       {
-       "q": "He can come.",
+       "x": "Caithfidh mé fanacht anseo.",
+       "q": "Can I go?",
        "options": [
-        "Is féidir leis teacht.",
-        "Is féidir sé teacht.",
-        "Is féidir air teacht."
+        "Yes, now",
+        "No, I must stay",
+        "Yes, later"
        ],
-       "answer": 0,
-       "why": "With him is leis."
+       "answer": 1,
+       "why": "fanacht = stay, wait."
       },
       {
        "q": "Which answer means yes?",
@@ -1479,6 +1553,41 @@
        "en": "He would like to make a cake.",
        "x": "Ba mhaith leis cáca a dhéanamh.",
        "why": "The cake first, then a dhéanamh."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences: something you can do, something you would like to do, and something you must do.",
+       "checks": [
+        {
+         "label": "Can",
+         "type": "contains",
+         "any": [
+          "is féidir liom"
+         ]
+        },
+        {
+         "label": "Would like",
+         "type": "contains",
+         "any": [
+          "ba mhaith liom"
+         ]
+        },
+        {
+         "label": "Must",
+         "type": "contains",
+         "any": [
+          "caithfidh mé",
+          "tá orm",
+          "ní mór dom"
+         ]
+        }
+       ],
+       "model": "Is féidir liom snámh. Ba mhaith liom leabhar a léamh. Caithfidh mé litir a scríobh."
       }
      ]
     }
@@ -1794,156 +1903,10 @@
      "answer": 1
     }
    ],
-   "recap": "Nina and Eoin meet Liam and see the boat. He still has one book, his and Nóra's, and he asks them not to tell her yet."
+   "recap": "Nóra tells the story of her brother Liam and their boat. The new card says he left the boat here, and Róisín may know where."
   }
  ],
  "texts": [
-  {
-   "id": "a1-11-x1",
-   "title": "Cluiche do pháistí",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Tosaígí ag an leabharlann ag a deich a chlog.",
-      "en": "Start at the library at ten o'clock."
-     },
-     {
-      "x": "Léigí an cárta gorm.",
-      "en": "Read the blue card."
-     }
-    ],
-    [
-     {
-      "x": "Téigí síos an tsráid go dtí an banc.",
-      "en": "Go down the street to the bank."
-     },
-     {
-      "x": "Casaigí ar dheis ag an gcoirnéal.",
-      "en": "Turn right at the corner."
-     },
-     {
-      "x": "Féachaigí ar an teach buí: cé mhéad cat atá san fhuinneog?",
-      "en": "Look at the yellow house: how many cats are in the window?"
-     }
-    ],
-    [
-     {
-      "x": "Téigí díreach ar aghaidh go dtí an caife.",
-      "en": "Go straight ahead to the café."
-     },
-     {
-      "x": "Abraigí Dia duit le Seán.",
-      "en": "Say hello to Seán."
-     },
-     {
-      "x": "Tá cárta dearg aige daoibh, ach ná hithigí na cácaí!",
-      "en": "He has a red card for you, but do not eat the cakes!"
-     }
-    ],
-    [
-     {
-      "x": "Siúlaigí go dtí an trá, ach ná téigí isteach san fharraige.",
-      "en": "Walk to the beach, but do not go into the sea."
-     },
-     {
-      "x": "Tá bosca beag in aice leis an mbád.",
-      "en": "There is a small box beside the boat."
-     },
-     {
-      "x": "Osclaígí é.",
-      "en": "Open it."
-     }
-    ],
-    [
-     {
-      "x": "Faoi dheireadh tagaigí ar ais go dtí an leabharlann.",
-      "en": "At last come back to the library."
-     },
-     {
-      "x": "Tugaigí na cártaí do Mháire.",
-      "en": "Give the cards to Máire."
-     },
-     {
-      "x": "Tá bronntanais aici daoibh!",
-      "en": "She has presents for you!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "cluiche",
-     "en": "game"
-    },
-    {
-     "x": "tosaígí",
-     "en": "start (to several)"
-    },
-    {
-     "x": "léigí",
-     "en": "read (to several)"
-    },
-    {
-     "x": "do pháistí",
-     "en": "for children"
-    },
-    {
-     "x": "isteach",
-     "en": "in, into"
-    },
-    {
-     "x": "bronntanais",
-     "en": "presents"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where do the children turn right?",
-     "options": [
-      "at the corner",
-      "at the café",
-      "at the beach"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What must they count?",
-     "options": [
-      "cakes in the café",
-      "cats in a window",
-      "boats on the beach"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What must they not do in the café?",
-     "options": [
-      "talk to Seán",
-      "open the box",
-      "eat the cakes"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Cá bhfuil an bosca beag? Answer in Irish.",
-     "accept": [
-      "In aice leis an mbád.",
-      "Tá sé in aice leis an mbád.",
-      "Tá an bosca in aice leis an mbád.",
-      "Tá an bosca beag in aice leis an mbád."
-     ]
-    },
-    {
-     "q": "Who gets the cards at the end?",
-     "options": [
-      "Máire",
-      "Seán",
-      "Róisín"
-     ],
-     "answer": 0
-    }
-   ]
-  },
   {
    "id": "a1-11-x2",
    "title": "Nuacht: an Aoine",
@@ -2081,6 +2044,174 @@
       "Níor labhair sé.",
       "Níor labhair an seanfhear."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-11-h1",
+   "title": "A game for children",
+   "band": "A1",
+   "kind": "talk",
+   "speakersNote": "A woman giving instructions to a group of children before a game",
+   "paras": [
+    [
+     {
+      "x": "Tosaígí ag an leabharlann ag a deich a chlog.",
+      "en": "Start at the library at ten o'clock."
+     },
+     {
+      "x": "Léigí an cárta gorm.",
+      "en": "Read the blue card."
+     }
+    ],
+    [
+     {
+      "x": "Téigí síos an tsráid go dtí an banc.",
+      "en": "Go down the street to the bank."
+     },
+     {
+      "x": "Casaigí ar dheis ag an gcoirnéal.",
+      "en": "Turn right at the corner."
+     },
+     {
+      "x": "Féachaigí ar an teach buí: cé mhéad cat atá san fhuinneog?",
+      "en": "Look at the yellow house: how many cats are in the window?"
+     }
+    ],
+    [
+     {
+      "x": "Téigí díreach ar aghaidh go dtí an caife.",
+      "en": "Go straight ahead to the café."
+     },
+     {
+      "x": "Abraigí Dia duit le Seán.",
+      "en": "Say hello to Seán."
+     },
+     {
+      "x": "Tá cárta dearg aige daoibh, ach ná hithigí na cácaí!",
+      "en": "He has a red card for you, but do not eat the cakes!"
+     }
+    ],
+    [
+     {
+      "x": "Siúlaigí go dtí an trá, ach ná téigí isteach san fharraige.",
+      "en": "Walk to the beach, but do not go into the sea."
+     },
+     {
+      "x": "Tá bosca beag in aice leis an mbád.",
+      "en": "There is a small box beside the boat."
+     },
+     {
+      "x": "Osclaígí é.",
+      "en": "Open it."
+     }
+    ],
+    [
+     {
+      "x": "Faoi dheireadh tagaigí ar ais go dtí an leabharlann.",
+      "en": "At last come back to the library."
+     },
+     {
+      "x": "Tugaigí na cártaí do Mháire.",
+      "en": "Give the cards to Máire."
+     },
+     {
+      "x": "Tá bronntanais aici daoibh!",
+      "en": "She has presents for you!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "cluiche",
+     "en": "game"
+    },
+    {
+     "x": "tosaígí",
+     "en": "start (to several)"
+    },
+    {
+     "x": "léigí",
+     "en": "read (to several)"
+    },
+    {
+     "x": "do pháistí",
+     "en": "for children"
+    },
+    {
+     "x": "isteach",
+     "en": "in, into"
+    },
+    {
+     "x": "bronntanais",
+     "en": "presents"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where does the game start?",
+     "options": [
+      "At the café",
+      "At the library",
+      "At the bank"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What colour is the card they read first?",
+     "options": [
+      "Blue",
+      "Red",
+      "Yellow"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What do they do at the corner?",
+     "options": [
+      "Go straight ahead",
+      "Turn left",
+      "Turn right"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What colour is the house with the cats?",
+     "options": [
+      "Yellow",
+      "Red",
+      "Blue"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who has a red card for them?",
+     "options": [
+      "Máire",
+      "Seán",
+      "Nobody"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What must they not do at the beach?",
+     "options": [
+      "Go over the bridge",
+      "Go into the sea",
+      "Open the box"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where will the children get their presents?",
+     "options": [
+      "At the café",
+      "At the beach",
+      "At the library"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2329,6 +2460,145 @@
         "níor mhaith",
         "caithfidh mé"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-11-k1",
+   "title": "Directions and help",
+   "brief": "Give directions and answer a request. One short answer each time, then ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Dia duit! Cá bhfuil an leabharlann?",
+     "en": "Hello! Where is the library?",
+     "hints": [
+      "Téigh",
+      "díreach ar aghaidh",
+      "Cas ar"
+     ],
+     "model": [
+      {
+       "x": "Téigh díreach ar aghaidh.",
+       "en": "Go straight ahead."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Siúil díreach ar aghaidh go dtí an banc.",
+       "en": "Walk straight ahead to the bank."
+      }
+     ]
+    },
+    {
+     "x": "Tá an mála seo an-mhór. An féidir leat cabhrú liom?",
+     "en": "This bag is very big. Can you help me?",
+     "hints": [
+      "Is féidir",
+      "Ní féidir"
+     ],
+     "model": [
+      {
+       "x": "Is féidir.",
+       "en": "Yes, I can."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is féidir, tabhair dom an mála.",
+       "en": "Yes. Give me the bag."
+      }
+     ]
+    },
+    {
+     "x": "Tá tú an-deas! Ar mhaith leat cupán tae?",
+     "en": "You are very kind! Would you like a cup of tea?",
+     "hints": [
+      "Ba mhaith",
+      "Níor mhaith",
+      "Caithfidh mé"
+     ],
+     "model": [
+      {
+       "x": "Ba mhaith, go raibh maith agat.",
+       "en": "Yes, I would, thank you."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Níor mhaith, go raibh maith agat. Caithfidh mé dul abhaile.",
+       "en": "No, thank you. I must go home."
+      }
+     ]
+    },
+    {
+     "x": "An féidir leat teacht linn?",
+     "en": "Can you come with us?",
+     "hints": [
+      "Is féidir liom",
+      "Ní féidir liom"
+     ],
+     "model": [
+      {
+       "x": "Ní féidir liom teacht.",
+       "en": "I cannot come."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is féidir.",
+       "en": "Yes, I can."
+      }
+     ]
+    },
+    {
+     "x": "Cá ndeachaigh tú?",
+     "en": "Where did you go?",
+     "hints": [
+      "Chuaigh mé go dtí",
+      "Chuaigh mé"
+     ],
+     "model": [
+      {
+       "x": "Chuaigh mé go dtí an trá.",
+       "en": "I went to the beach."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Chuaigh mé abhaile.",
+       "en": "I went home."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether he can help you.",
+     "hints": [
+      "An féidir leat",
+      "liom"
+     ],
+     "model": [
+      {
+       "x": "An féidir leat cabhrú liom?",
+       "en": "Can you help me?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend whether he saw the old man.",
+     "hints": [
+      "An bhfaca tú",
+      "an"
+     ],
+     "model": [
+      {
+       "x": "An bhfaca tú an seanfhear?",
+       "en": "Did you see the old man?"
       }
      ]
     }

@@ -5,6 +5,7 @@ const fs = require('fs');
 const { makeSandbox, R } = require('./lib-es');
 const { writeAll } = require('./lib-out');
 const { applyTest } = require('./voice');
+const practice = require('./practice');
 
 const B = ['a1', 'a2', 'b1', 'b2', 'c1'], BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const sb = makeSandbox(['data/lessons/index.js', 'data/taxonomy.js', 'data/connectors.js', 'data/rubrics.js', 'data/verbs.js', 'data/vocab.js', 'data/idioms.js',
@@ -562,15 +563,12 @@ function probeSets(L) {
   const sets = [], ps = L.probes || [];
   const mcq = ps.filter(p => p.kind === 'mcq' && p.options && p.options.length > 1 && p.answer >= 0 && p.answer < p.options.length && new Set(p.options.map(plain)).size === p.options.length).slice(0, 6);
   if (mcq.length >= 2) sets.push({ kind: 'choose', title: 'Check yourself', items: mcq.map(p => ({ q: plain(p.q), options: p.options.map(plain), answer: p.answer })) });
-  const cl = ps.filter(p => p.kind === 'cloze' && /___/.test(p.text) && p.accept && p.accept.length).slice(0, 6);
-  if (cl.length >= 2) sets.push({ kind: 'gap', title: 'Fill the gap', items: cl.map(p => ({ q: plain(p.text), x: plain(p.accept[0]), alts: p.accept.slice(1).map(plain) })) });
   return sets;
 }
 function bankSets(c, L, n) {
   const rows = lessonRows(c, L).filter(r => r.k !== 'question');
   const sets = [];
   const withF = rows.filter(r => r.f && r.f.length === 2 && r.f[1] > r.f[0] && r.f[1] - r.f[0] <= 20 && wc(r.es) >= 4 && wc(r.es) <= 12);
-  if (withF.length >= 4) sets.push({ kind: 'gap', title: 'Fill the gap', items: pick(withF, n).map(r => ({ q: r.es.slice(0, r.f[0]) + '___' + r.es.slice(r.f[1]), x: r.es.slice(r.f[0], r.f[1]), en: r.en })) });
   const ty = rows.filter(r => wc(r.es) >= 4 && wc(r.es) <= 11 && withF.indexOf(r) < 0 || withF.length < 4);
   if (ty.length >= 4) sets.push({ kind: 'type', title: 'Into Spanish', items: pick(ty, n).map(r => { const o = { en: r.en, x: r.es }; if (r.a && r.a.length) o.alts = r.a; return o; }) });
   return sets;
@@ -608,8 +606,9 @@ function mapQs(qs) {
     return null;
   }).filter(Boolean);
 }
+const SOFAR = JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/story-so-far.json', 'utf8'));   // first instalment of a level: what happened before it, never of it
 function storyText(s) {
-  let paras = [], qs = [], recap = '';
+  let paras = [], qs = [], recap = SOFAR[s.id] || '';
   s.parts.forEach(p => { paras = paras.concat(paraSents(p.text)); qs = qs.concat(p.questions || []); if (p.recap) recap = p.recap; });
   const gloss = (s.gloss || []).map(g => ({ x: plain(g.es), en: plain(g.en) })).filter(g => g.x && g.en);
   return textFromParas(s.id, s.title, s.band, paras, gloss, mapQs(qs), recap);
@@ -650,7 +649,7 @@ function backFor(c, stories, texts) {
   function excerpt(t) {
     // paragraph-aligned window of 50 to 120 words, starting near the middle-front
     const ps = t.paras; if (!ps.length) return null;
-    const flat = []; ps.forEach(p => p.forEach(s => flat.push(s)));
+    const flat = []; ps.forEach(p => p.forEach(s => { if (!/^(\p{L}+), (lunes|martes|miércoles|jueves|viernes|sábado|domingo)\.$/u.test(s.x) && (wc(s.x) < 2 || new Set(norm(s.x).split(' ')).size > 1)) flat.push(s); }));   // no "Toc, toc, toc" to translate
     for (let start = 0; start < flat.length; start++) {
       let n = 0, j = start; const sents = [];
       while (j < flat.length && n + wc(flat[j].x) <= 120) { sents.push(flat[j]); n += wc(flat[j].x); j++; if (n >= 55 && /[.!?]$/.test(flat[j - 1].x)) break; }
@@ -711,10 +710,17 @@ function translateFor(c) {
 }
 
 // ---------------------------------------------------------------- scenes
+// Who speaks: turn.s, only where the line itself names the speaker ("Mariana: Tomás, ..."). Empty means the page shows no name.
+// The recorded lines (A1 to B1) keep the name in the text, as the recording says it.
+const SPEAKS = /^(Mariana|Jhon Fredy|Hernando|Vale|Yesid|Eliécer|Marta|Secretario|Uribe|Camilo|Profesora Salazar|Estudiante|Señora Ortega|Lucía|Gloria|Beatriz|Funcionaria|Un taxista|Doña \p{Lu}\p{Ll}+|Locutor|Inés|Camila|Gerente|Conductor): (?=\S)/u;
+function speakerOf(o, band) {
+  o.s = ''; const m = SPEAKS.exec(o.npc); if (!m || !/^(B2|C1)$/.test(band)) return o;
+  const en = /^([^:]{2,22}): /.exec(o.npcEn); o.npc = o.npc.slice(m[0].length); o.s = en ? en[1] : m[1]; if (en) o.npcEn = o.npcEn.slice(en[0].length); return o;
+}
 function sceneItem(s) {
   return { id: s.id, title: plain(s.title), brief: plain(s.brief), turns: s.turns.map(t => {
     const o = { npc: plain(t.npc), npcEn: plain(t.npcEn), intent: plain(t.intent), accept: (t.accept || []).map(plain) };
-    if (t.require && t.require.length) o.require = mkChecks(t.require); return o;
+    if (t.require && t.require.length) o.require = mkChecks(t.require); if (t.free && o.require) o.free = true; return speakerOf(o, s.band);
   }) };
 }
 
@@ -727,7 +733,6 @@ function testFor(c, lessons, built) {
   c.lessonObjs.forEach(L => {
     let k = 0;
     (L.probes || []).filter(p => p.kind === 'mcq' && p.options && p.answer >= 0 && p.answer < p.options.length && new Set(p.options.map(plain)).size === p.options.length).slice(0, 2).forEach(p => { if (k < 2 && add({ kind: 'choose', q: plain(p.q), options: p.options.map(plain), answer: p.answer }, L.id)) k++; });
-    (L.probes || []).filter(p => p.kind === 'cloze' && /___/.test(p.text) && p.accept && p.accept.length).slice(0, 1).forEach(p => { add({ kind: 'gap', q: plain(p.text), x: plain(p.accept[0]), alts: p.accept.slice(1).map(plain) }, L.id); });
   });
   // contrasts
   let ck = 0;
@@ -738,26 +743,66 @@ function testFor(c, lessons, built) {
       if (add({ kind: 'choose', q: plain(q), en: plain(i.en), options: i.options.map(plain), answer: i.answer, why: plain(i.why) }, L.id)) ck++;
     }));
   });
-  // bank per lesson
-  const perLesson = c.lessonObjs.map(L => ({ L: L, rows: lessonRows(c, L).filter(r => r.k !== 'question' && wc(r.es) >= 4 && wc(r.es) <= 12) }));
-  let guard = 0;
-  while (items.length < 20 && guard++ < 80) {
-    let progressed = false;
-    perLesson.forEach((pl, i) => {
-      if (items.length >= 22) return;
-      const rows = pl.rows; if (!rows.length) return;
-      const pos = (pl.pos = (pl.pos || 0)); if (pos >= rows.length) return;
-      const r = rows[Math.floor((pos * 7919 + i * 31) % rows.length)]; pl.pos++;
-      let it;
-      if (r.f && r.f.length === 2 && r.f[1] > r.f[0] && r.f[1] - r.f[0] <= 20 && pos % 2 === 0) it = { kind: 'gap', q: r.es.slice(0, r.f[0]) + '___' + r.es.slice(r.f[1]), x: r.es.slice(r.f[0], r.f[1]), en: r.en };
-      else { it = { kind: 'type', en: r.en, x: r.es }; if (r.a && r.a.length) it.alts = r.a; }
-      if (add(it, pl.L.id)) progressed = true;
-    });
-    if (!progressed && perLesson.every(pl => !pl.rows.length || pl.pos >= pl.rows.length)) break;
-  }
   // order: spread kinds
   items.sort((a, b) => (a.lesson === b.lesson ? 0 : c.ids.indexOf(a.lesson) - c.ids.indexOf(b.lesson)));
-  return items.slice(0, 24);
+  return items;
+}
+
+// ---------------------------------------------------------------- gaps: every gap of the lessons and unit tests, tools/desk/src/es/gaps/<level>.txt
+const GAPS = {};
+B.forEach(b => {
+  let id = null;
+  fs.readFileSync(R + 'tools/desk/src/es/gaps/' + b + '.txt', 'utf8').split('\n').forEach((line, n) => {
+    const at = 'gaps/' + b + '.txt line ' + (n + 1) + ': '; line = line.trim(); if (!line || /^\/\//.test(line)) return;
+    const h = /^# (\S+)$/.exec(line); if (h) { if (GAPS[h[1]]) throw new Error(at + h[1] + ' twice'); id = h[1]; GAPS[id] = { L: [], T: [] }; return; }
+    const m = /^(L|T|LT) (.*?___.*?) => (.+?) \| (.+)$/.exec(line); if (!m || !id) throw new Error(at + line);
+    const ans = m[3].split(' / ').map(x => x.trim()), it = { q: m[2], x: ans[0] }; if (ans.length > 1) it.alts = ans.slice(1); it.en = m[4];
+    const hint = (/\(([^)]*)\)/.exec(it.q) || [])[1] || '';   // the bracket may name a verb, never give the answer
+    if (hint && ans.some(x => norm(x) === norm(hint) || norm(hint).split(' ').indexOf(norm(x)) >= 0)) throw new Error(at + 'the bracket gives the answer: ' + line);
+    m[1].split('').forEach(k => GAPS[id][k].push(Object.assign({}, it)));
+  });
+});
+// the sets of a lesson go from easy to hard: pick, gap, order, write, own words
+const SETRANK = { choose: 0, match: 0, gap: 1, order: 2, fix: 3, type: 3, personal: 4 };
+const easyFirst = sets => sets.map((s, i) => [s, i]).sort((a, b) => (SETRANK[a[0].kind] == null ? 3 : SETRANK[a[0].kind]) - (SETRANK[b[0].kind] == null ? 3 : SETRANK[b[0].kind]) || a[1] - b[1]).map(x => x[0]);
+// B2 1 to 12 and C1 1 to 10: the picks of the unit test are the lessons' own last ones, taken out of the lesson, so that the test asks something new
+function testPicks(out) {
+  if (!/^(b2-(0[1-9]|1[0-2])|c1-(0[1-9]|10))$/.test(out.id)) return;
+  out.test = out.test.filter(i => i.kind !== 'choose');
+  out.lessons.forEach(l => {
+    const pick = (l.sets || []).filter(s => s.kind === 'choose'), n = pick.reduce((a, s) => a + s.items.length, 0); if (n < 7) return;
+    const from = n >= 9 ? pick : pick.slice().sort((a, b) => b.items.length - a.items.length).slice(0, 1);
+    l.sets = l.sets.map(s => { if (!from.includes(s) || s.items.length < 4) return s; out.test.push(Object.assign({}, s.items[s.items.length - 1], { kind: 'choose', lesson: l.id })); return Object.assign({}, s, { items: s.items.slice(0, -1) }); });
+  });
+}
+function placeGaps(out, c) {
+  testPicks(out);
+  out.lessons.forEach(l => {
+    l.sets = (l.sets || []).filter(s => s.kind !== 'gap'); const g = GAPS[l.id]; if (g) { g.used = 1; if (g.L.length) l.sets.push({ kind: 'gap', title: 'Fill the gap', items: g.L }); }
+    l.sets = easyFirst(l.sets);
+  });
+  const by = {}, T = id => (GAPS[id] || {}).T || []; c.ids.forEach(id => { by[id] = out.test.filter(i => i.lesson === id && i.kind !== 'gap'); });
+  const count = () => c.ids.reduce((a, id) => a + by[id].length + T(id).length, 0);
+  while (count() > (c.testMax || 24)) { const big = c.ids.slice().sort((a, b) => by[b].length - by[a].length)[0]; if (by[big].length < 2) break; by[big].pop(); }
+  // short tests are filled up with the lessons' own typed sentences, the last of each set first
+  const typed = id => { const l = out.lessons.find(x => x.id === id), ss = ((l || {}).sets || []).filter(x => x.kind === 'type'); return [].concat(...ss.slice().reverse().map(x => x.items.slice().reverse())).filter(i => wc(i.x) >= 3 && wc(i.x) <= 14); };
+  for (let k = 0; k < 4 && count() < 20; k++) c.ids.forEach(id => { const it = typed(id)[k]; if (it && count() < 20) by[id].push(Object.assign({}, it, { kind: 'type', lesson: id })); });
+  out.test = [].concat(...c.ids.map(id => by[id].concat(T(id).map(i => Object.assign({ kind: 'gap' }, i, { lesson: id })))));
+}
+
+
+// ---------------------------------------------------------------- more accepted answers: tools/desk/src/es/alts.json {lesson id or <unit>-t: {English cue: [answers]}}
+const ALTS = JSON.parse(fs.readFileSync(R + 'tools/desk/src/es/alts.json', 'utf8')), altsUsed = new Set();
+const expandAccept = new Function(fs.readFileSync(R + 'js/lib.bundle.js', 'utf8') + ';return LIB')().match.expandAccept;
+function addAlts(out) {
+  const put = (id, i) => {
+    const a = (ALTS[id] || {})[i.en]; if (!a) return; altsUsed.add(id + '|' + i.en);
+    const have = new Set([i.x].concat(i.alts || [])); i.alts = (i.alts || []).concat(a.filter(t => !have.has(t)));
+  };
+  out.lessons.forEach(l => (l.sets || []).forEach(s => { if (s.kind === 'type') s.items.forEach(i => put(l.id, i)); }));
+  out.test.forEach(i => { if (i.kind === 'type') put(i.lesson, i); });
+  /* the translation page compares with the answers as they stand, so there the brackets are written out */
+  out.translate.forEach(p => p.lines.forEach(i => { put(out.id + '-t', i); if (i.alts) { const n = Math.ceil(60 / i.alts.length); i.alts = [...new Set([].concat(...i.alts.map(t => expandAccept(t).slice(0, n))))].filter(t => t !== i.x); } }));
 }
 
 // ---------------------------------------------------------------- assemble chapters
@@ -769,12 +814,19 @@ const TITLES = {}; [1, 2, 3, 4].forEach(i => Object.assign(TITLES, jread('titles
 const WTITLE = jread('writing-titles.json') || {};
 const HEAD = jread('headings.json') || {}, TE = jread('te.json') || {};   // plain English headings; Spanish names for lessons whose own title is English
 const plainHead = t => HEAD[t] || t;
+const READING = jread('hear-talk/_reading.json');   // texts moved to a later unit, library pieces added to a unit, English questions for units 1 to 6
+Object.keys(READING.add).forEach(u => READING.add[u].forEach(id => { if (!PASS[id]) throw new Error('no passage ' + id); passUsed[id] = 1; }));
+function englishQs(t) { const q = READING.questions[t.id], o = READING.storyQ[t.id]; if (q) t.questions = q; if (o) t.questions[o[0]] = o[1]; return t; }
 const chapterOut = []; const aliases = {}; let lessonsConverted = 0;
 const lessonOwner = {};
 ordered.forEach(c => {
   const lessons = c.lessonObjs.map(L => { const l = uncapLesson(buildLesson(c, L)); l.blocks.forEach(b => { if (b.t === 'h') b.text = plainHead(b.text); }); l.rules = l.rules.map(plainHead); if (TITLES[L.id]) { l.te = TE[L.id] || l.title; l.title = TITLES[L.id].t; } lessonOwner[L.id] = c.id + '/' + L.id; lessonsConverted++; return l; });
-  const stories = c.story.map(storyText);
-  const texts = (LONG[c.id] || []).concat(chooseTexts(c).map(p => passageText(p, c.band)));
+  const stories = c.story.map(storyText).map(englishQs);
+  // reading, listening and speaking: src/es/hear-talk (a listening piece is one of the unit's recorded texts, taken out of Reading)
+  const HT = jread('hear-talk/' + c.id + '.json'), chosen = (LONG[c.id] || []).concat(chooseTexts(c).map(p => passageText(p, c.band)));
+  const heard = HT && chosen.find(t => t.id === HT.hear.from); if (HT && !heard) throw new Error(c.id + ': no text ' + HT.hear.from + ' for listening');
+  const own = chosen.filter(t => t !== heard && !READING.move.some(m => m[0] === t.id && m[1] === c.id)).map(englishQs);   // recorded with this unit
+  const texts = own.concat(READING.move.filter(m => m[2] === c.id).map(m => englishQs(passageText(PASS[m[0].slice(2)], c.band))), (READING.add[c.id] || []).map(id => passageText(PASS[id], c.band)));
   // writing
   let wr = c.writing.slice().sort((a, b) => (a.t.id < b.t.id ? -1 : 1));
   if (wr.length > 6) wr = pick(wr, 6);
@@ -791,20 +843,32 @@ ordered.forEach(c => {
   if (!canDo.length) canDo = c.lessonObjs.map(l => 'work with ' + plain(l.title).toLowerCase()).slice(0, 6);
   const ch = {
     id: c.id, band: c.band, n: c.n, title: CH_TITLE[c.id] || plain(c.title), goal: CH_GOAL[c.id] || plain(c.units[0].goal || ''), canDo: plainer(canDo.map(plain)),
-    lessons: lessons, story: stories, texts: texts, dictation: dictationFor(c, stories, texts), translate: translateFor(c), back: backFor(c, stories, texts),
+    lessons: lessons, story: stories, texts: texts, dictation: dictationFor(c, stories, own), translate: translateFor(c), back: backFor(c, stories, own),
     scenes: c.scenes.sort((a, b) => (a.id < b.id ? -1 : 1)).map(sceneItem), writing: writing, test: testFor(c, lessons)
   };
   if (c.deep) ch.optional = true;
+  if (HT) { ch.hear = [{ id: c.id + '-h1', title: HT.hear.title, band: c.band, kind: HT.hear.kind, speakersNote: HT.hear.speakersNote, paras: heard.paras, gloss: heard.gloss, questions: HT.hear.questions }]; ch.talk = [HT.talk]; }
   const out = deepClean(ch), V = jread('voice/' + c.id + '.json');   // the voice pass: whole lessons rewritten (tools/desk/voice.js, docs/desktop/VOICE-GUIDE.md)
+  // lessons that are only in the desk: tools/desk/src/es/new/<unit>.json {canDo:[..], lessons:[{after, lesson, test:[..]}]}; their gaps are in gaps/<level>.txt
+  const N = jread('new/' + c.id + '.json');
+  if (N) {
+    N.lessons.forEach(n => { const i = out.lessons.findIndex(l => l.id === n.after); if (i < 0) throw new Error('new/' + c.id + '.json: no lesson ' + n.after); out.lessons.splice(i + 1, 0, deepClean(n.lesson)); n.test.forEach(t => out.test.push(Object.assign({}, deepClean(t), { lesson: n.lesson.id }))); });
+    c.ids = out.lessons.map(l => l.id); c.testMax = 24 + 5 * N.lessons.length;
+  }
   if (V) {
     const tm = []; out.lessons = out.lessons.map(l => { const v = V[l.id]; if (!v) return l; (v._test || []).forEach(x => tm.push(x)); const o = Object.assign({}, v); delete o._test; return o; });
     applyTest(out, tm); if (V._unit) Object.assign(out, V._unit);
   }
+  if (N) out.canDo = out.canDo.concat(N.canDo);
+  addAlts(out);
+  placeGaps(out, c);
+  practice.place(out);
   chapterOut.push(out);
 });
+practice.done(chapterOut);
 // the rest of the passages: library shelves by band and theme
 (() => {
-  const used = new Set(); chapterOut.forEach(c => c.texts.forEach(t => used.add(t.id)));
+  const used = new Set(); chapterOut.forEach(c => c.texts.forEach(t => used.add(t.id))); chapterOut.forEach(c => { const h = jread('hear-talk/' + c.id + '.json'); if (h) used.add(h.hear.from); });
   const TH = {}; (sb.THEMES || []).forEach(t => { TH[t.id] = t.en || t.label || t.title || t.id; });
   const shelf = {}, gateBand = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B1', 5: 'B2', 6: 'B2', 7: 'B2', 8: 'C1', 9: 'C1', 10: 'C1' };
   sb.PASSAGES.forEach(p => { if (used.has('p-' + p.id)) return; const b = p.cefr || gateBand[p.level] || 'B1', k = b + '|' + (p.theme || 'general'); (shelf[k] = shelf[k] || []).push(p); });
@@ -817,9 +881,11 @@ Object.keys(sb.LESSON_ALIASES || {}).forEach(o => { const t = Lessons.canon(o); 
 // ids that days name but are aliases
 sb.COURSE_DAYS.forEach(d => { if (d.lesson) { const L = Lessons.byId(d.lesson); if (L && lessonOwner[L.id] && d.lesson !== L.id) aliases[d.lesson] = lessonOwner[L.id]; } });
 
+const noLesson = Object.keys(GAPS).filter(id => !GAPS[id].used); if (noLesson.length) throw new Error('gaps for no lesson: ' + noLesson.join(', '));
 const sizes = writeAll('es', 'Fluidez', chapterOut, { aliases: aliases, course: { people: jread('people.json') || [] } });
 
 // ---------------------------------------------------------------- report
+console.log('alts', altsUsed.size, 'cues used,', Object.keys(ALTS).reduce((n, k) => n + Object.keys(ALTS[k]).length, 0) - altsUsed.size, 'no longer in the course');
 const med = a => { const s = a.slice().sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
 const stat = f => { const a = chapterOut.map(f); return a.length ? Math.min(...a) + '/' + med(a) + '/' + Math.max(...a) : '-'; };
 console.log('chapters per band:', BANDS.map(b => b + '=' + chapterOut.filter(c => c.band === b).length).join(' '), 'total', chapterOut.length);

@@ -53,3 +53,5 @@ Matthew highlighted five pages in the review copy (tools/review, docs/desktop/RE
 - **Rebuild Irish:** build.js ga, build-grammar.js ga, build-search.js ga, build-packs.js ga, tools/ga/build-rooms.js, gate.js ga, check-models.js ga, build-audio.py ga (AAC 20 kbit), build.js ga again.
 - **Alphabet games:** shared/abc.js with russkiy/js/ru-abc.js and arabiya/js/ar-abc.js; spec docs/alphabet-games.md; tools/test-abc.js.
 - **Open:** no human native reader; one pass of each reader only; the site is about 940 MB of 1 GB, so further voices need their own repo or re-encoding; the spoken quarter needs a partner; dialect accents cannot be voiced; An Gramadóir not used.
+
+After any desk build also run `node tools/desk/link-audio.js <lang>` (listening and speaking pages reuse recordings); Spanish look-up: `node tools/desk/build-lookup.js es`. Panel work: docs/panel/RECORD.md.

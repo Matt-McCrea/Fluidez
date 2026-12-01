@@ -613,7 +613,7 @@
     {
      "kind": "gap",
      "title": "He says, he said",
-     "help": "Report the sentence in brackets.",
+     "help": "Report the sentence in brackets. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Deir sé ___. (Is bithiúnach é.)",
@@ -668,6 +668,18 @@
        "x": "nárbh é a bhí ann",
        "en": "He said that it wasn't him.",
        "why": "That not, past, before a vowel: nárbh."
+      },
+      {
+       "q": "Cheannódh sí an teach dá mbeadh ___ aici. (deposit)",
+       "x": "éarlais",
+       "en": "She would buy the house if she had a deposit.",
+       "why": "Deposit: éarlais."
+      },
+      {
+       "q": "Má tá an teach fuar, beidh orm ___ a chur isteach. (insulation)",
+       "x": "insliú",
+       "en": "If the house is cold, I will have to put in insulation.",
+       "why": "Insulation: insliú."
       }
      ]
     },
@@ -1164,7 +1176,7 @@
     {
      "kind": "gap",
      "title": "One word",
-     "help": "Put in the copula: is, ba, ab, ar, arb, arbh, nach or nárbh. The English gives the tense.",
+     "help": "Put in the copula: is, ba, ab, ar, arb, arbh, nach or nárbh. The English gives the tense. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Is í Nóra an duine ___ sine sa teach.",
@@ -1219,6 +1231,18 @@
        "x": "arb",
        "en": "She is a person whose life is music.",
        "why": "Indirect, present, before é: arb."
+      },
+      {
+       "q": "Tá ___ an dorais mhóir briste. (door knob)",
+       "x": "murlán",
+       "en": "The knob of the big door is broken.",
+       "why": "Door knob: murlán."
+      },
+      {
+       "q": "Tá ___ na cistine bige le deisiú. (tap)",
+       "x": "buacaire",
+       "en": "The tap in the small kitchen has to be repaired.",
+       "why": "Tap: buacaire."
       }
      ]
     },
@@ -1697,7 +1721,7 @@
     {
      "kind": "gap",
      "title": "The joining word",
-     "help": "Use más, ós, mura, murab, murar, dá mba, cé gur or cé gurbh. The English gives the meaning.",
+     "help": "Use más, ós, mura, murab, murar, dá mba, cé gur or cé gurbh. The English gives the meaning. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Suigh anseo, ___ maith leat.",
@@ -1752,6 +1776,18 @@
        "x": "Ós",
        "en": "Since you're the bishop, you make the decision.",
        "why": "Since it is: ós."
+      },
+      {
+       "q": "Níl aon ___ thuas staighre. (radiator)",
+       "x": "radaitheoir",
+       "en": "There is no radiator upstairs.",
+       "why": "Radiator: radaitheoir."
+      },
+      {
+       "q": "Cé mhéad ceann de na seomraí leapa atá ___? (damp)",
+       "x": "tais",
+       "en": "How many of the bedrooms are damp?",
+       "why": "Damp: tais."
       }
      ]
     },
@@ -1911,7 +1947,7 @@
         "D'inseoinn an fhírinne dá mba mise thú.",
         "Dá mba mise thú, déarfainn an fhírinne."
        ],
-       "why": "Dá mba mise thú means identity."
+       "why": "Who you are takes the copula: dá mba mise thú."
       },
       {
        "en": "Since you're the chairperson, you have to speak.",
@@ -2028,7 +2064,7 @@
        "bad": "D'fhág sé an baile agus é ocht bhliain déag d'aois.",
        "x": "D'fhág sé an baile agus é ocht mbliana déag d'aois.",
        "en": "He left home at eighteen.",
-       "why": "Mbliana means seven to ten."
+       "why": "After seven to ten it is mbliana."
       },
       {
        "bad": "I Londain bhí cara aige is as an bPolainn é.",
@@ -2444,7 +2480,7 @@
         "Ba é ceann de thrí pháiste."
        ],
        "answer": 0,
-       "why": "Duine de thriúr means people."
+       "why": "People have their own numbers: duine de thriúr."
       },
       {
        "q": "You're talking to a doctor. What do you call her?",
@@ -2547,7 +2583,7 @@
     {
      "kind": "gap",
      "title": "Back again",
-     "help": "Put the word in brackets in its right form, or put in the missing word.",
+     "help": "Put the word in brackets in its right form, or put in the missing word. The last two are words from earlier units: the bracket gives the English.",
      "items": [
       {
        "q": "Fuair mé beathaisnéis Sheáin ___ Cheallaigh sa leabharlann.",
@@ -2571,13 +2607,13 @@
        "q": "Bhí sé sé ___ déag d'aois. (bliain)",
        "x": "bliana",
        "en": "He was sixteen.",
-       "why": "Bliana means three to six."
+       "why": "After three to six it is bliana."
       },
       {
        "q": "Chaith sí ocht ___ sa chlochar. (bliain)",
        "x": "mbliana",
        "en": "She spent eight years in the convent.",
-       "why": "Mbliana means seven to ten."
+       "why": "After seven to ten it is mbliana."
       },
       {
        "q": "Sin í an bhean ___ scríobh an dírbheathaisnéis.",
@@ -2595,19 +2631,31 @@
        "q": "Is as Sasana iad, ach is as Éirinn ___. (mé, emphatic)",
        "x": "mise",
        "en": "They're from England, but I'm from Ireland.",
-       "why": "Mise means emphatic."
+       "why": "The emphatic form of mé is mise."
       },
       {
        "q": "Níl an teastas báis agam. An bhfuil sé ___? (agat, emphatic)",
        "x": "agatsa",
        "en": "I don't have the death certificate. Do you?",
-       "why": "Agatsa means emphatic."
+       "why": "The emphatic form of agat is agatsa."
       },
       {
        "q": "Cailleadh ar muir ___. (they)",
        "x": "iad",
        "en": "They were lost at sea.",
        "why": "Autonomous + iad."
+      },
+      {
+       "q": "Tá radharc ar an ___ ón bhfuinneog. (estuary)",
+       "x": "inbhear",
+       "en": "There is a view of the estuary from the window.",
+       "why": "Estuary: inbhear."
+      },
+      {
+       "q": "Tá ___ agus dhá bheith ar thaobh na sráide. (ash tree)",
+       "x": "fuinseog",
+       "en": "There is an ash and two birches at the side of the street.",
+       "why": "Ash tree: fuinseog."
       }
      ]
     },

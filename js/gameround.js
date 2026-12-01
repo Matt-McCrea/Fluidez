@@ -22,11 +22,14 @@
  *   sixty-second round the keystroke you do not have to press is worth real
  *   points, and the instant response is most of what makes typing feel fast.
  *
- *   A MISS NEVER LAPSES THE SRS. A correct answer grades the item up exactly
- *   as the daily session would; a miss is recorded in the error log and makes
- *   the item eligible sooner, but it does not demote a mature card on the
- *   strength of a mistype at second 58. A game can earn you review credit; it
- *   must not cost you a memory.
+ *   EVERY ANSWER IS GRADED (since 1 Dec 2026). A right answer can move an item up; a miss
+ *   lapses it (three boxes down, due tomorrow, js/srs.js) and goes to the error log. Until
+ *   then a miss was only logged, and the right answer seconds later sent the word away for
+ *   months. Running out of time is not a lapse: the item is only due tomorrow.
+ *
+ *   A CALM ROUND RELEARNS. A missed word or phrase comes back four questions later, tapped
+ *   where it has options, outside the count and the score; a missed sentence is followed,
+ *   two questions later, by another of its topic. Slots for due and weak: GI.slotItem.
  * ========================================================================== */
 window.GameRound = (function () {
   var UI = window.UI, E = window.ENGINE, S = window.SRS, GS = window.GameScore, GI = window.GameItems;
@@ -66,6 +69,26 @@ window.GameRound = (function () {
     // Palabras: what this round has already dealt and how many words were new (GameItems.swordItem)
     var grindState = { asked: 0, newN: 0, used: {} };
     var perItemClock = !cfg.duration && !counted;
+    /* A CALM ROUND RELEARNS WHAT IT MISSES. Not against the clock, and not where the round has its own dealer. */
+    var calm = counted && !lives && !cfg.draw, dealt = 0, again = [], follow = [];
+    function queueAgain(item) {
+      if (!calm || item.retry || !item.id) return;
+      if (GI.isSentence && GI.isSentence(item)) { follow.push({ at: dealt + 1, item: item }); return; }
+      var o = item.options, c = {};
+      Object.keys(item).forEach(function (k) { c[k] = item[k]; });
+      c.retry = true;
+      if (o && o.length > 1 && (c.play === 'type' || c.play === 'choose')) { c.play = 'choose'; c.options = E.shuffle(o.slice()); }
+      again.push({ at: dealt + 3, item: c });
+    }
+    function askAgain() {
+      current = again.shift().item;
+      dealt++;
+      resolved = false;
+      setBand(current.cefr);
+      itemStart = Date.now();
+      itemWindow = GS.limitFor(current) * 3;
+      renderItem(current);
+    }
 
     var startedAt = Date.now();
     /* The round's own shape, sampled at every score change, so a record round
@@ -216,7 +239,7 @@ window.GameRound = (function () {
       clockFill.style.transform = 'scaleX(' + frac + ')';
       var secs = Math.ceil(left / 1000);
       if (counted) {
-        secsEl.textContent = Math.min(seen + 1, cfg.count) + ' / ' + cfg.count;
+        secsEl.textContent = current && current.retry ? 'otra vez' : Math.min(seen + 1, cfg.count) + ' / ' + cfg.count;
         clockFill.style.transform = 'scaleX(' + Math.min(1, seen / cfg.count) + ')';
         raf = requestAnimationFrame(tick);
         return;
@@ -336,8 +359,8 @@ window.GameRound = (function () {
       if (n >= 2) { comboPill.classList.remove('beat'); void comboPill.offsetWidth; comboPill.classList.add('beat'); }
     }
 
-    // ---- SRS: credit generously, never punish ------------------------------
-    function writeBack(item, result) {
+    // ---- SRS and the error log ----------------------------------------------
+    function writeBack(item, result, timedOut) {
       /* AN ITEM WITHOUT AN SRS ID IS STILL A MISTAKE. This returned early on
        * one, which is correct for the SRS — the id IS the scheduling key and
        * there is nothing to schedule without it — and was silently wrong for
@@ -356,17 +379,18 @@ window.GameRound = (function () {
         }
         // Getting it right is how a mistake stops being one. Same shape as the
         // record below, so ErrorLog files both under the same key.
-        if (window.ErrorLog && window.ErrorLog.credit) {
+        if (!item.retry && window.ErrorLog && window.ErrorLog.credit) {      // seconds after the answer was shown is no proof
           window.ErrorLog.credit({ id: item.id || null, kind: item.kind,
                                    front: item.prompt || item.es || '', back: item.answer });
         }
         return;
       }
       if (item.id && S) {
-        S.enrol(item.id);                      // eligible sooner, but not lapsed
-        if (S.isLearnt && S.isLearnt(item.id)) S.grade(item.id, false);   // a learnt item missed anywhere loses the flag
+        S.enrol(item.id);
+        item.before = JSON.stringify(S.state(item.id));       // "eso también vale" takes the lapse back
+        S.grade(item.id, false, { unsure: !!timedOut });      // out of time is not a lapse
       }
-      if (window.ErrorLog) {
+      if (window.ErrorLog && !item.retry) {
         /* es/en as well as front/back, because js/study.js needs to know
          * which side is which to build a card that asks meaning → Spanish.
          * Every word, sentence and verb item now shows the English and asks
@@ -376,9 +400,7 @@ window.GameRound = (function () {
          * the Spanish on both sides.)
          *
          * `reviewable` stays false on purpose: that flag makes ErrorLog grade
-         * the card DOWN, and a mistype at second 58 must not demote something
-         * you know. Coming back and being demoted are different things, and
-         * the pack is how a game miss now comes back. */
+         * the card as well, and the miss has been graded just above. */
         /* es/en only where the two sides really ARE a Spanish word and its
          * meaning. For a contrast item
          * the prompt is a Spanish sentence and the answer a Spanish word, and
@@ -405,10 +427,11 @@ window.GameRound = (function () {
     // ---- the loop ----------------------------------------------------------
     function nextItem() {
       if (ended) return;
-      if (counted && seen >= cfg.count) { finish(); return; }
+      if (counted && seen >= cfg.count && !again.length) { finish(); return; }
       clear(fbHost);
       lastTyped = '';
       shell.dataset.state = 'play';
+      if (again.length && (again[0].at <= dealt || seen >= cfg.count)) { askAgain(); return; }
       /* Redraw a few times to avoid repeating an item inside one round —
        * but take a repeat over stalling: the pools are large, and a round that
        * ends early because the draw was unlucky is worse than seeing a word
@@ -427,10 +450,22 @@ window.GameRound = (function () {
        * a deck round (that already IS a fixed list) and never twice in one
        * round. */
       var revisit = null;
+      /* In a calm round the revisits are the fifth and the tenth (in the mix the tenth alone), and between them come
+       * what is due and what is weak (GI.slotItem), so that the schedule is followed and not only written. */
+      function revisitNow() {
+        if (!calm) return seen > 0 && seen % 4 === 3;
+        return cfg.kind === 'smix' ? seen % 10 === 9 : seen % 5 === 4;
+      }
+      function dealOpts() {
+        return { silent: cfg.silent, tense: cfg.lockTense, tenses: cfg.tenses,
+          anyBand: cfg.anyBand, theme: cfg.theme, only: cfg.only,
+          tapFirst: cfg.tapFirst, grind: grindState, themes: cfg.themes,
+          count: cfg.count || 0, gkind: cfg.kind, tile: cfg.tile, tags: cfg.tags, vfilter: cfg.vfilter };
+      }
       /* Not in Palabras or Frases: their grind already deals a missed item
        * first, tapped, and this would ask it a second time, typed. */
       var grinds = cfg.kind === 'sword' || cfg.kind === 'sphrase';
-      if (!cfg.deck && !cfg.topic && !cfg.draw && !grinds && seen > 0 && seen % 4 === 3 && GI.missDeck) {
+      if (!cfg.deck && !cfg.topic && !cfg.draw && !grinds && revisitNow() && GI.missDeck) {
         /* Checked AFTER building the item, not before: usedPrompts is keyed by
          * keyOf(), which is the prompt as it ends up on screen, and a deck
          * entry does not know yet whether it will be asked typed or tapped. */
@@ -443,6 +478,14 @@ window.GameRound = (function () {
 
       var item = null, fallback = null;
       if (revisit) { item = revisit; }
+      if (!item && calm && !cfg.deck && !grinds && !cfg.topic) {
+        while (!item && follow.length && follow[0].at <= dealt) {
+          var f = GI.followUp(follow.shift().item, rng, dealOpts());
+          if (f && !usedPrompts[keyOf(f)]) item = f;
+        }
+        var sl = !item && GI.slotItem ? GI.slotItem(seen % 10 + 1, cfg.kind, rng, dealOpts()) : null;
+        if (sl && !usedPrompts[keyOf(sl)]) item = sl;
+      }
       for (var i = 0; !item && i < 8; i++) {
         /* cfg.draw: the round's own dealer. js/liga.js deals from fixed
          * steps rather than the ladder, and must deal the SAME sentences to
@@ -451,16 +494,14 @@ window.GameRound = (function () {
                 : cfg.deck ? GI.deckItem(cfg.deck, rng, { tapFirst: cfg.tapFirst })
                 : cfg.topic ? GI.weakItem(cfg.topic, rung, rng)
                             : GI.next(cfg.kind, rung, rng,
-                                { silent: cfg.silent, tense: cfg.lockTense, tenses: cfg.tenses,
-                                  anyBand: cfg.anyBand, theme: cfg.theme, only: cfg.only,
-                                  tapFirst: cfg.tapFirst, grind: grindState, themes: cfg.themes,
-                                  count: cfg.count || 0, gkind: cfg.kind, tile: cfg.tile, tags: cfg.tags, vfilter: cfg.vfilter });
+                                dealOpts());
         if (!got) continue;
         fallback = got;
         if (!usedPrompts[keyOf(got)]) { item = got; break; }
       }
       item = item || fallback;
-      if (!item) { finish(); return; }
+      if (!item) { if (again.length) askAgain(); else finish(); return; }
+      dealt++;
       usedPrompts[keyOf(item)] = 1;
       current = item;
       resolved = false;
@@ -482,6 +523,12 @@ window.GameRound = (function () {
       // can put it back rather than trying to unpick the arithmetic
       comboBefore = combo;
       rungBefore = rung;
+      if (item.retry) {                    // the second try: graded, but no score, no streak, no place in the count
+        GS.sfx(result === 'wrong' ? 'wrong' : result, 0);
+        writeBack(item, result, timedOut);
+        showFeedback(item, result, timedOut, nextItem);
+        return;
+      }
       seen++;
       var a = cfg.award ? cfg.award(item, result, ms, combo) : GS.award(item, result, ms, combo);
 
@@ -508,7 +555,8 @@ window.GameRound = (function () {
           GS.sfx(result, combo);
         }
       }
-      writeBack(item, result);
+      writeBack(item, result, timedOut);
+      if (result === 'wrong') queueAgain(item);
       if (window.Voice) window.Voice.afterAnswer(item);
       if (cfg.onResolve) cfg.onResolve(item, result);
       rung = GS.nextRung(rung, result, rungCap, item && item.play);
@@ -660,6 +708,9 @@ window.GameRound = (function () {
         mine.type = 'button';
         mine.addEventListener('click', function () {
           window.Accepted.add(item.prompt, lastTyped.trim());
+          if (item.before && S.restore) S.restore(item.id, JSON.parse(item.before));
+          again = again.filter(function (x) { return x.item.id !== item.id; });
+          follow = follow.filter(function (x) { return x.item !== item; });
           mine.disabled = true;
           mine.textContent = cfg.claimText || 'anotado: contará la próxima vez';
           /* Kept, not awarded. Scoring it now would price an answer nobody
@@ -716,6 +767,7 @@ window.GameRound = (function () {
     // ---- the four ways of answering ----------------------------------------
     function renderItem(item) {
       clear(itemHost);
+      if (item.retry) itemHost.appendChild(el('div', 'g-sub shown', 'Una vez más'));
       pendingContinue = null;
       /* Only a typed question shows the box. The listening round types its
        * answer too, so it keeps it; choosing and building do not. */
@@ -1051,7 +1103,8 @@ window.GameRound = (function () {
          * misses shared one, and only in a round you had to go and pick. */
         // Palabras and Frases deal a miss first in the next round (their grind); the rest revisit one in four
         over.appendChild(el('p', 'g-over-note',
-          cfg.kind === 'sword' || cfg.kind === 'sphrase'
+          calm ? 'Vuelven a partir de mañana.'
+          : cfg.kind === 'sword' || cfg.kind === 'sphrase'
             ? 'Volverán al principio de tu próxima ronda.'
             : 'Volverán: una de cada cuatro preguntas sale de tus fallos.'));
       }

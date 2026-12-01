@@ -6238,7 +6238,7 @@ window.STRAND_LESSONS = [
   ],
   examples: [
     { es: '¿De quién es este abrigo?\nEs de Marta.', en: "Whose coat is this?\nIt's Marta's." },
-    { es: '¿Cuántos años tienes?\nSon veinte.', en: 'How old are you?\nTwenty.' },
+    { es: '¿Cuántos hay?\nSon quince.', en: 'How many are there?\nFifteen.' },
     { es: '¿Para qué viaja Jaime a Barcelona?', en: 'What is Jaime travelling to Barcelona for?' }
   ],
   probes: [
@@ -6249,7 +6249,7 @@ window.STRAND_LESSONS = [
       q: 'In a question, the subject follows the verb. Which one sounds natural?',
       options: ['¿Cuándo María llega?', '¿Cuándo llega María?', '¿María cuándo llega?'], answer: 1 },
     { id: 'p:rematizaciona2:cloze', kind: 'cloze',
-      text: '¿Cuántos años tienes?\n___ veinte.', accept: ['Son', 'son'] },
+      text: '¿Cuántos hay?\n___ quince.', accept: ['Son', 'son', 'Hay', 'hay'] },
     { id: 'p:rematizaciona2:recall', kind: 'recall',
       front: 'In a question with a fronted question word, where does the subject usually go?', back: 'after the verb' }
   ]
@@ -30564,7 +30564,7 @@ window.STRAND_LESSONS = [
   probes: [
     { id: 'p:subsustantivasC1:od', kind: 'mcq', q: '¿Cuándo alterna libremente el infinitivo con "que + verbo conjugado" como objeto directo?', options: ['Siempre, sin condición', 'Solo cuando el sujeto de ambos verbos coincide', 'Nunca, son formas excluyentes'], answer: 1 },
     { id: 'p:subsustantivasC1:noverbal', kind: 'mcq', q: '"La idea de habernos reunido": ¿qué tiene de particular "idea" aquí?', options: ['Es un nombre que viene de un verbo', 'No deriva de ningún verbo y aun así admite infinitivo', 'No puede llevar infinitivo, solo "que"'], answer: 1 },
-    { id: 'p:subsustantivasC1:cloze', kind: 'cloze', text: 'Que no ___ el informe a tiempo implica que tendremos problemas. (entregar, tú, imperfecto de subjuntivo)', accept: ['entregaras', 'entregases'] },
+    { id: 'p:subsustantivasC1:cloze', kind: 'cloze', text: 'Que no ___ el informe a tiempo implica que tendremos problemas. (entregar, tú)', accept: ['entregues', 'hayas entregado'] },
     { id: 'p:subsustantivasC1:recall', kind: 'recall', front: '¿Qué modo exige la sustantiva-sujeto con verbos implicativos o evidenciales como "implicar, probar, reflejar"?', back: 'subjuntivo y delante (que no hayas aprobado implica...); la sustantiva-objeto va en indicativo' }
   ]
 },

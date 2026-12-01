@@ -1,0 +1,190 @@
+{
+ "hear": {
+  "from": "p-debate-electoral",
+  "title": "A television debate",
+  "kind": "news",
+  "speakersNote": "A radio newsreader talks about an election debate that took place the night before.",
+  "questions": [
+   {
+    "q": "What was unusual about the debate?",
+    "options": [
+     "Two candidates who rarely clash argued openly",
+     "One of the candidates left in the middle of the evening",
+     "The candidates agreed with each other on almost everything"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the viewers feel at the start?",
+    "options": [
+     "Bored by the long and careful speeches",
+     "Surprised at how tense it became",
+     "Pleased that the evening was so friendly"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will probably be true by tomorrow?",
+    "options": [
+     "The candidates will hold a second debate",
+     "The whole debate will be shown again on television",
+     "Millions will have seen part of it online"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do the analysts think about the effect on the election?",
+    "options": [
+     "They doubt it will change the result much",
+     "They expect one candidate to win very easily",
+     "They think it will decide the whole election"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does this tell you about the debate itself?",
+    "options": [
+     "Nobody wanted to talk about the candidates",
+     "The proposals did not get much space",
+     "The candidates talked mostly about transport"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the speaker think about clashes like this one?",
+    "options": [
+     "They are worse than traditional speeches",
+     "They only really interest the journalists",
+     "They interest people more than speeches"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-01-k1",
+  "title": "Giving your opinion",
+  "brief": "You will be asked what you think about a few everyday things. Answer in two or three sentences and say how sure you are.",
+  "prompts": [
+   {
+    "x": "Buenos días, joven. Mire esa basura en la calle, otra vez. ¿Qué le parece?",
+    "en": "Good morning, young man. Look at that rubbish in the street, again. What do you think?",
+    "hints": [
+     "Yo también",
+     "Es importante que",
+     "Creo que"
+    ],
+    "model": [
+     {
+      "x": "Buenos días. Yo también la veo muy mal. Es importante que la alcaldía la limpie.",
+      "en": "Good morning. I think it looks very bad too. It's important that the town hall cleans it up."
+     }
+    ]
+   },
+   {
+    "x": "¿Te gustaría venir a la fiesta?",
+    "en": "Would you like to come to the party?",
+    "hints": [
+     "No creo que",
+     "Puede que",
+     "Me encantaría"
+    ],
+    "model": [
+     {
+      "x": "No creo que pueda, la verdad.",
+      "en": "I don't think I can, really."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Me encantaría, pero puede que llegue tarde. Todavía no estoy seguro.",
+      "en": "I'd love to, but I might arrive late. I'm not sure yet."
+     }
+    ]
+   },
+   {
+    "x": "¿Por qué no vas al médico?",
+    "en": "Why don't you go to the doctor?",
+    "hints": [
+     "No creo que",
+     "Seguro que",
+     "Es normal que"
+    ],
+    "model": [
+     {
+      "x": "No creo que eso sea tan grave.",
+      "en": "I don't think that's so serious."
+     },
+     {
+      "x": "Seguro que mañana estoy mejor.",
+      "en": "I'm sure I'll be better tomorrow."
+     }
+    ]
+   },
+   {
+    "x": "¿Por qué no cambias de trabajo?",
+    "en": "Why don't you change jobs?",
+    "hints": [
+     "No estoy seguro de que",
+     "Es importante que",
+     "Creo que"
+    ],
+    "model": [
+     {
+      "x": "No estoy seguro de que sea una buena idea. Es importante que tenga un sueldo fijo.",
+      "en": "I'm not sure it's a good idea. It's important that I have a steady salary."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend what they think of the proposal.",
+    "hints": [
+     "¿A ti qué...?",
+     "¿Y tú qué...?"
+    ],
+    "model": [
+     {
+      "x": "¿A ti qué te parece la propuesta?",
+      "en": "What do you think of the proposal?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "¿Y tú qué piensas?",
+      "en": "And what do you think? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Politely ask an older neighbour for his view on the new law.",
+    "hints": [
+     "¿Qué opina usted...?",
+     "¿Usted qué piensa...?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué opina usted de la nueva ley?",
+      "en": "What is your view on the new law?"
+     }
+    ]
+   },
+   {
+    "x": "¿Cómo le pareció Medellín?",
+    "en": "How did you find Medellín?",
+    "hints": [
+     "Me pareció",
+     "Estoy seguro de que",
+     "Es verdad que"
+    ],
+    "model": [
+     {
+      "x": "Me pareció muy bonita. Es verdad que hace calor, pero estoy seguro de que voy a volver.",
+      "en": "I thought it was very pretty. It's true that it's hot, but I'm sure I'll go back."
+     }
+    ]
+   }
+  ]
+ }
+}

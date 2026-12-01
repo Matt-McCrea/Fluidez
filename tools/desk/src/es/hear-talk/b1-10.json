@@ -1,0 +1,155 @@
+{
+ "hear": {
+  "from": "p-reforma-casa-l5",
+  "title": "A house under repair",
+  "kind": "talk",
+  "speakersNote": "A young woman talks about her parents and their house.",
+  "questions": [
+   {
+    "q": "How long will her parents have lived in a rented flat when the work is finished?",
+    "options": [
+     "Three months",
+     "A year",
+     "Six months"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What would her parents have preferred?",
+    "options": [
+     "To stay in their own house during the work",
+     "To move to another city",
+     "To rent a bigger flat for longer"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is arguing with the builder, and about what?",
+    "options": [
+     "Her mother, about the curtains",
+     "Her father, about the tiles",
+     "Her father, about the price"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the speaker hope?",
+    "options": [
+     "That they will have chosen the new furniture well",
+     "That the builder will finish this week",
+     "That her parents will sell the house"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would have avoided the problems with payments?",
+    "options": [
+     "Choosing a cheaper builder",
+     "Planning the budget better",
+     "Not changing the curtains"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the speaker feel about the end of the story?",
+    "options": [
+     "Worried that they will run out of money",
+     "Doubtful that the work will ever be finished",
+     "Sure they will have their dream house"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-10-k1",
+  "title": "Describing in detail",
+  "brief": "You will be asked about a person, a place or an object. Describe it in two or three sentences, with what you like most about it.",
+  "prompts": [
+   {
+    "x": "Tranquilo, con tanta gente eso pasa mucho. ¿Cómo es su amigo?",
+    "en": "Don't worry, with so many people that happens a lot. What does your friend look like?",
+    "hints": [
+     "Es alto",
+     "Tiene",
+     "Se parece a"
+    ],
+    "model": [
+     {
+      "x": "Es alto y tiene el pelo corto.",
+      "en": "He's tall and has short hair."
+     },
+     {
+      "x": "Tiene los ojos azules.",
+      "en": "She has blue eyes."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Es un chico de veinte años, alto y moreno. Se parece a mi hermano, pero está más delgado.",
+      "en": "He's a boy of twenty, tall and dark. He looks like my brother, but he's thinner."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde vives?",
+    "en": "Where do you live?",
+    "hints": [
+     "Vivo en",
+     "Lo que más me gusta",
+     "Al entrar"
+    ],
+    "model": [
+     {
+      "x": "Vivo en un apartamento pequeño cerca del centro. Al entrar hay una sala con mucha luz. Lo que más me gusta es el balcón.",
+      "en": "I live in a small flat near the centre. As you go in there is a living room with a lot of light. What I like most is the balcony."
+     }
+    ]
+   },
+   {
+    "x": "¿Quién es esa chica?",
+    "en": "Who is that girl?",
+    "hints": [
+     "Es mi",
+     "Parece",
+     "Se parece a"
+    ],
+    "model": [
+     {
+      "x": "Es mi prima. Tiene veinte años, pero parece mayor. Se parece mucho a su mamá.",
+      "en": "She's my cousin. She's twenty, but she looks older. She looks a lot like her mother."
+     }
+    ]
+   },
+   {
+    "x": "¿Cuántas hermanas tienes?",
+    "en": "How many sisters do you have? (to a friend)",
+    "hints": [
+     "Tengo una hermana",
+     "Se parece a",
+     "Es más"
+    ],
+    "model": [
+     {
+      "x": "Tengo una hermana. Se parece mucho a mí, pero es más alta y tiene dieciocho años.",
+      "en": "I have one sister. She looks a lot like me, but she's taller and she's eighteen."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend who he looks like.",
+    "hints": [
+     "¿A quién...?",
+     "¿...te pareces?"
+    ],
+    "model": [
+     {
+      "x": "¿A quién te pareces?",
+      "en": "Who do you look like? (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

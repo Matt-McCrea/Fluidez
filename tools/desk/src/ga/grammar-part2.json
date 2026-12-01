@@ -1347,7 +1347,9 @@
      "short": "The genitive is the form of a noun that means of. Masculine nouns take an + séimhiú and many go slender. Feminine nouns take na and many add -e. Five families (declensions) cover nearly every noun.",
      "level": "B1",
      "replaces": [
-      "ginideach"
+      "ginideach",
+      "gin-m",
+      "gin-f"
      ],
      "see": [
       "genitive",
@@ -2446,7 +2448,7 @@
      "short": "Na + urú for both genders. Strong plurals keep their plural form (na ndaoine). Weak plurals go back to a form like the singular (na bhfear).",
      "level": "B2",
      "replaces": [
-      "gin-iolra"
+      "gin-pl"
      ],
      "see": [
       "genitive",
@@ -3095,7 +3097,9 @@
      "short": "In a run of nouns only the last is in the genitive, and only the last can have the article. If the group is definite, its first noun keeps its form and takes séimhiú: hata fhear an tí.",
      "level": "B2",
      "replaces": [
-      "gin-gan"
+      "gin-gan",
+      "gin-slabhra",
+      "gin-len"
      ],
      "see": [
       "genitive",
@@ -3698,6 +3702,9 @@
       "b1-01-l2",
       "b1-02-l1",
       "b2-02-l2"
+     ],
+     "replaces": [
+      "len-art"
      ]
     },
     {
@@ -5824,6 +5831,9 @@
       "b1-07-l1",
       "b1-07-l2",
       "b2-01-l3"
+     ],
+     "replaces": [
+      "gin-qty"
      ]
     }
    ]
@@ -5838,7 +5848,11 @@
      "short": "The adjective comes after the noun and agrees with it: fear mór, bean mhór, fir mhóra. After tá it never changes: tá sí mór. In the genitive it changes too: an fhir mhóir, na mná móire.",
      "level": "A1",
      "replaces": [
-      "aid"
+      "aid",
+      "len-adj",
+      "aid-inscne",
+      "aid-iolra",
+      "aid-gin"
      ],
      "see": [
       "gender",
@@ -6283,7 +6297,9 @@
      "short": "More is níos + graded form: níos airde ná. Most is is + graded form: an duine is airde. The graded form is usually the feminine genitive: ard, airde.",
      "level": "A2",
      "replaces": [
-      "aid-comp"
+      "aid-nios",
+      "aid-is",
+      "aid-ba"
      ],
      "see": [
       "adjectives",
@@ -7037,6 +7053,9 @@
       "a2-01-l3",
       "a2-07-l3",
       "b1-05-l2"
+     ],
+     "replaces": [
+      "len-poss"
      ]
     },
     {
@@ -8838,6 +8857,9 @@
       "a2-09-l2",
       "a2-09-l3",
       "a2-10-l3"
+     ],
+     "replaces": [
+      "len-prep"
      ]
     },
     {
@@ -12629,6 +12651,9 @@
       "b1-06-l2",
       "b1-06-l3",
       "b2-09-l2"
+     ],
+     "replaces": [
+      "gin-prep"
      ]
     },
     {
@@ -12638,7 +12663,10 @@
      "short": "Many verbs need their own preposition, often not the English one. Learn the pair: éist le, féach ar, iarr ar, fiafraigh de, íoc as.",
      "level": "B1",
      "replaces": [
-      "reamh"
+      "reamh",
+      "reamh-bri",
+      "reamh-nath",
+      "reamh-eolas"
      ],
      "see": [
       "light-verbs",
@@ -13468,7 +13496,10 @@
      "short": "Counting alone uses a: a haon, a dó. Before a noun, 2 to 6 take séimhiú and 7 to 10 urú, and the noun stays singular. People have their own numbers.",
      "level": "A1",
      "replaces": [
-      "uimhreacha"
+      "uimhreacha",
+      "len-num",
+      "uimh-rud",
+      "uimh-aid"
      ],
      "see": [
       "counting-people",
@@ -14648,6 +14679,9 @@
      "lessonsLater": [
       "a2-07-l2",
       "a2-08-l1"
+     ],
+     "replaces": [
+      "uimh-bliain"
      ]
     },
     {
@@ -14658,7 +14692,10 @@
      "level": "A1",
      "replaces": [
       "uimh-ord",
-      "laethanta"
+      "laethanta",
+      "ceist-la",
+      "ceist-data",
+      "uimh-data"
      ],
      "see": [
       "numbers",
@@ -15913,6 +15950,9 @@
       "b2-13-l1",
       "b2-13-l2",
       "b2-13-l3"
+     ],
+     "replaces": [
+      "uimh-mor"
      ]
     },
     {
@@ -16367,7 +16407,12 @@
      "short": "Irish has one word for going there, another for being there and a third for coming: suas, thuas, aníos. The compass works the same way, and a wind is named by where it comes from.",
      "level": "A2",
      "replaces": [
-      "treo"
+      "treo",
+      "treo-suas",
+      "treo-isteach",
+      "treo-anonn",
+      "treo-gaoth",
+      "treo-go"
      ],
      "see": [
       "prep-to",
@@ -16791,7 +16836,9 @@
      "replaces": [
       "seimhiu",
       "uru",
-      "prefix"
+      "prefix",
+      "len-h",
+      "len-verb"
      ],
      "see": [
       "broad-slender",
@@ -19658,7 +19705,17 @@
      "short": "Sentences that are English word for word, with the Irish for each. Only mistakes that usage guides and examiners name are here.",
      "level": "B2",
      "replaces": [
-      "ceart"
+      "ceart",
+      "ceart-litir",
+      "ceart-foirm",
+      "ceart-ista",
+      "ceart-clasal",
+      "ceart-vn",
+      "ceart-reamh",
+      "ceart-am",
+      "ceart-uimh",
+      "ceart-gin",
+      "ceart-nath"
      ],
      "see": [
       "copula",
@@ -20049,11 +20106,6 @@
          "ag obair mar cócaire",
          "ag obair mar chócaire",
          "working as a cook"
-        ],
-        [
-         "aithne mhaith ar Chorcaigh",
-         "eolas maith ar Chorcaigh",
-         "knowing Cork well"
         ],
         [
          "don chéad uair",

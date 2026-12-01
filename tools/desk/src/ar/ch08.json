@@ -1226,7 +1226,15 @@
         "naskun huna",
         "naḥnu naskunu hunā",
         "nahnu naskunu huna",
-        "nahnu naskun huna"
+        "nahnu naskun huna",
+        "نَعِيشُ هُنَا.",
+        "naʿīshu hunā",
+        "naishu huna",
+        "naish hun",
+        "نَحْنُ نَعِيشُ هُنَا",
+        "naḥnu naʿīshu hunā",
+        "nahnu naishu huna",
+        "nahn naish hun"
        ]
       },
       {
@@ -2296,7 +2304,7 @@
      ]
     }
    ],
-   "recap": "The neighbours share out the search: the hospital, the school, the bookshop. Then a card comes with words on it for the first time. Are you there?"
+   "recap": "Only the white player moves, and the black player is whoever lives in flat seven. Hani brings an old key, and the room on the roof opens: cards, a chessboard, and a photo of Musa and Ramzi."
   }
  ],
  "texts": [
@@ -2383,11 +2391,15 @@
      "answer": 3
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-08-t2",
-   "title": "Which day is possible?",
+   "id": "a1-08-h1",
+   "title": "Which day?",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Three neighbours try to find a day and an hour to visit a shopkeeper.",
    "paras": [
     [
      {
@@ -2450,34 +2462,58 @@
    ],
    "questions": [
     {
-     "q": "Why can Dina not come on Wednesday?",
+     "q": "When do they first plan to visit Hani?",
      "options": [
-      "She is travelling.",
-      "She is working late.",
-      "She is asleep.",
-      "She has another visit."
+      "Wednesday at six",
+      "Thursday at five",
+      "Friday at four"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can Dina not go on Wednesday?",
+     "options": [
+      "She has an appointment",
+      "She will be at work until nine",
+      "She will be at the grocery"
      ],
      "answer": 1
     },
     {
-     "q": "Which day do they choose, and when do they meet?",
+     "q": "Why is Thursday not possible?",
      "options": [
-      "Thursday at half past five",
-      "Friday at four",
-      "Friday at quarter to four",
-      "Wednesday at six"
+      "Sami has to work late",
+      "Hani is away on Thursday",
+      "Nora has an appointment"
      ],
      "answer": 2
     },
     {
-     "q": "What has nobody done yet?",
+     "q": "Which day do they choose?",
      "options": [
-      "asked Hani",
-      "found the shop",
-      "told Dina",
-      "chosen a day"
+      "Friday",
+      "Thursday",
+      "Wednesday"
      ],
      "answer": 0
+    },
+    {
+     "q": "When will they meet in front of the grocery?",
+     "options": [
+      "At a quarter past four",
+      "At a quarter to four",
+      "At four o'clock"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who will ask Hani?",
+     "options": [
+      "Dina",
+      "Nora",
+      "Sami"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -3093,6 +3129,99 @@
         "maa s-salamati",
         "maʿa s-salāmati"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-08-k1",
+   "title": "Time and plans",
+   "brief": "Say the time and talk about when you will do things. Short answers are fine.",
+   "prompts": [
+    {
+     "x": "كَمِ السَّاعَةُ الْآنَ؟",
+     "en": "What time is it now?",
+     "tr": "kami s-sāʿatu l-ān?",
+     "hints": [
+      "السَّاعَةُ ...",
+      "الْآنَ ..."
+     ],
+     "model": [
+      {
+       "x": "السَّاعَةُ الرَّابِعَةُ.",
+       "en": "It is four o'clock.",
+       "tr": "as-sāʿatu r-rābiʿa."
+      }
+     ],
+     "model2": [
+      {
+       "x": "السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ.",
+       "en": "It is half past seven.",
+       "tr": "as-sāʿatu s-sābiʿatu wa n-niṣf."
+      }
+     ]
+    },
+    {
+     "x": "مَتَى تَرْجِعِينَ؟",
+     "en": "When do you come back? (to a woman)",
+     "tr": "matā tarjiʿīna?",
+     "hints": [
+      "أَرْجِعُ ...",
+      "فِي ..."
+     ],
+     "model": [
+      {
+       "x": "أَرْجِعُ فِي السَّاعَةِ السَّادِسَةِ.",
+       "en": "I come back at six o'clock.",
+       "tr": "arjiʿu fī s-sāʿati s-sādisa."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man whether he will visit you on Saturday.",
+     "hints": [
+      "هَلْ ...",
+      "سَتَزُورُنَا"
+     ],
+     "model": [
+      {
+       "x": "هَلْ سَتَزُورُنَا يَوْمَ السَّبْتِ؟",
+       "en": "Will you visit us on Saturday? (to a man)",
+       "tr": "hal sa-tazūrunā yawma s-sabt?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a group of people what they want.",
+     "hints": [
+      "مَاذَا ...",
+      "تُرِيدُونَ"
+     ],
+     "model": [
+      {
+       "x": "مَاذَا تُرِيدُونَ؟",
+       "en": "What do you want? (to a group)",
+       "tr": "mādhā turīdūna?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a group of people where their house is.",
+     "hints": [
+      "أَيْنَ ...",
+      "بَيْتُكُمْ"
+     ],
+     "model": [
+      {
+       "x": "أَيْنَ بَيْتُكُمْ؟",
+       "en": "Where is your house? (to a group)",
+       "tr": "ayna baytukum?"
       }
      ]
     }

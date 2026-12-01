@@ -1,0 +1,161 @@
+{
+ "hear": {
+  "from": "p-reto-cocina-verbos26",
+  "title": "Sunday cooking",
+  "kind": "messages",
+  "speakersNote": "Three friends write to each other in a group chat.",
+  "questions": [
+   {
+    "q": "What do the three friends do every week?",
+    "options": [
+     "They go shopping together",
+     "They eat in a restaurant",
+     "They share a new recipe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do they cook this week?",
+    "options": [
+     "Soup with corn",
+     "Arepas with cheese",
+     "Rice with chicken"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who buys the cheese?",
+    "options": [
+     "Camila",
+     "Santiago",
+     "Felipe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Felipe say about the original recipe?",
+    "options": [
+     "It has no pepper",
+     "It is very cheap",
+     "It takes two hours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will Camila's arepas probably have that the original does not?",
+    "options": [
+     "More cheese",
+     "A little sugar",
+     "Some pepper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What will the others see of Santiago's test?",
+    "options": [
+     "Nothing at all",
+     "A photo in the group",
+     "A call from him"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-10-k1",
+  "title": "In a café or shop",
+  "brief": "Order something, buy it, ask the price and pay. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Le puedo ayudar?",
+    "en": "Can I help you?",
+    "hints": [
+     "Quiero ...",
+     "Quería ..."
+    ],
+    "model": [
+     {
+      "x": "Un café con leche, por favor.",
+      "en": "A white coffee, please."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Quería un tiquete de ida y vuelta para Cali, por favor.",
+      "en": "I'd like a return ticket to Cali, please."
+     }
+    ]
+   },
+   {
+    "x": "Buenas noches. Aquí tienen la carta. ¿Les provoca algo de tomar?",
+    "en": "Good evening. Here's the menu. Would you like something to drink?",
+    "hints": [
+     "Dos ..., por favor",
+     "Un ... sin ..."
+    ],
+    "model": [
+     {
+      "x": "Dos limonadas, por favor.",
+      "en": "Two lemonades, please."
+     }
+    ]
+   },
+   {
+    "x": "Buenas tardes, joven. ¿Para comer aquí o para llevar?",
+    "en": "Good afternoon, young man. To eat here or to take away?",
+    "hints": [
+     "Para ...",
+     "Para llevar, ..."
+    ],
+    "model": [
+     {
+      "x": "Para llevar, por favor.",
+      "en": "To take away, please."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask the price of the mangoes.",
+    "hints": [
+     "¿Cuánto ...?",
+     "¿A cómo ...?"
+    ],
+    "model": [
+     {
+      "x": "¿Cuánto cuestan los mangos?",
+      "en": "How much are the mangoes?"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you are paying by card.",
+    "hints": [
+     "Pago ...",
+     "Con ..."
+    ],
+    "model": [
+     {
+      "x": "Pago con tarjeta.",
+      "en": "I'm paying by card."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask for the bill, please.",
+    "hints": [
+     "La ...",
+     "La cuenta, ..."
+    ],
+    "model": [
+     {
+      "x": "La cuenta, por favor.",
+      "en": "The bill, please."
+     }
+    ]
+   }
+  ]
+ }
+}

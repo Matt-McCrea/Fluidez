@@ -133,70 +133,68 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What does this say about the hat?",
+      "q": "You're writing the label for a hat in a museum. First line: what it is. What do you write?",
       "options": [
-       "It's a symbol of Colombia",
-       "It's the oldest hat in Colombia",
-       "It's sold only in Colombia"
-      ],
-      "answer": 0,
-      "x": "El sombrero vueltiao es uno de los símbolos culturales de Colombia.",
-      "why": "Uno de los símbolos = one of the symbols."
-     },
-     {
-      "q": "What is the hat made of?",
-      "options": [
-       "Plastic and wire",
-       "A plant fibre",
-       "Leather"
+       "Tiene forma de sombrero del Caribe colombiano.",
+       "Se trata de un sombrero del Caribe colombiano.",
+       "Sirve para hacer sombreros del Caribe colombiano."
       ],
       "answer": 1,
-      "x": "Está hecho de una fibra vegetal, la caña flecha.",
-      "why": "Está hecho de = it's made of. Fibra vegetal = plant fibre."
+      "why": "Se trata de = it is. Tiene forma de = it's shaped like, so it would be something else."
      },
      {
-      "q": "Is an ordinary straw hat flexible?",
+      "q": "You're explaining to two movers that your table comes apart. What do you say?",
       "options": [
-       "Yes, very",
-       "It doesn't say",
-       "No"
+       "Está formada por tres piezas.",
+       "Está hecha de tres maderas.",
+       "Tiene forma de triángulo."
+      ],
+      "answer": 0,
+      "why": "Formada por = made up of. Hecha de is for the material."
+     },
+     {
+      "q": "What do we know about the ordinary hat?",
+      "options": [
+       "You can fold it too",
+       "You can fold it, but it's hard",
+       "You can't fold it"
       ],
       "answer": 2,
-      "x": "A diferencia del sombrero de paja común, es flexible.",
+      "x": "A diferencia del sombrero común, este se puede doblar.",
       "why": "A diferencia de = unlike."
      },
      {
-      "q": "What decides the hat's value?",
+      "q": "Two hats are the same size and colour. What about the price?",
       "options": [
-       "The number of turns",
-       "The colour",
-       "Who wore it first"
-      ],
-      "answer": 0,
-      "x": "Su valor depende del número de vueltas.",
-      "why": "Depende de = it depends on. Vueltas = turns."
-     },
-     {
-      "q": "Where does the hat come from?",
-      "options": [
-       "The mountains around Bogotá",
-       "The Zenú people",
-       "Spain"
+       "It has to be the same",
+       "It may not be the same",
+       "It's lower if you buy both"
       ],
       "answer": 1,
-      "x": "Su origen está en el pueblo zenú, en la región del Caribe.",
-      "why": "Su origen está en = it comes from."
+      "x": "¿El precio? Depende del número de vueltas.",
+      "why": "Depende de = it depends on."
      },
      {
-      "q": "Which one is heavier?",
+      "q": "What comes from the Andes?",
       "options": [
-       "The old model",
-       "The new model",
-       "They weigh the same"
+       "The plant",
+       "The name",
+       "The plant and the name"
       ],
       "answer": 0,
-      "x": "En comparación con el modelo anterior, este pesa menos.",
-      "why": "En comparación con = compared with. Pesa menos = it weighs less."
+      "x": "Su nombre viene del náhuatl, pero el origen de la planta está en los Andes.",
+      "why": "Su nombre viene de = its name comes from."
+     },
+     {
+      "q": "Which scooter is easier to carry?",
+      "options": [
+       "The new one",
+       "The old one",
+       "One is as heavy as the other"
+      ],
+      "answer": 0,
+      "x": "Pesa catorce kilos, y eso no es nada en comparación con la anterior.",
+      "why": "En comparación con = compared with."
      }
     ]
    },
@@ -326,22 +324,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"Unlike the old model\": which one?",
+      "q": "___ plástico, el barro se rompe si se cae al piso.",
       "options": [
-       "Además del modelo anterior",
-       "A diferencia del modelo anterior",
-       "En lugar del modelo anterior"
+       "Al igual que el",
+       "Además del",
+       "A diferencia del"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "A diferencia de = unlike. Plastic doesn't break."
      },
      {
-      "q": "You're writing about coffee and want to say where it comes from. What do you write?",
+      "q": "You're writing about coffee, which is grown on four continents. Where did the plant first grow? What do you write?",
       "options": [
+       "Es característico de Etiopía.",
        "Su origen está en Etiopía.",
-       "Está hecho de Etiopía.",
-       "Sirve para ir a Etiopía."
+       "Se produce en Etiopía."
       ],
-      "answer": 0
+      "answer": 1,
+      "why": "Su origen está en = it comes from. Es característico de = it's typical of."
      }
     ]
    }
@@ -647,70 +647,66 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What did the ajiaco need?",
+      "q": "What is the coffee like?",
       "options": [
-       "Salt and herbs",
-       "Less salt",
-       "A lot more water"
-      ],
-      "answer": 0,
-      "x": "Al caldo le faltaba sal y un poco de guascas.",
-      "why": "Le faltaba sal = it needed salt. Guascas = a herb used in ajiaco."
-     },
-     {
-      "q": "What did the beef taste like?",
-      "options": [
-       "Very bitter",
-       "Sweet and sour",
-       "Very hot and smoky"
+       "It's better to drink than to smell",
+       "It's better to smell than to drink",
+       "It's bad to smell and bad to drink"
       ],
       "answer": 1,
-      "x": "La posta negra tenía un toque agridulce delicioso.",
+      "x": "Huele delicioso, pero no sabe a nada.",
+      "why": "Oler = to smell. Saber a = to taste of."
+     },
+     {
+      "q": "Con la panela, la piña y el vinagre, la salsa queda ___.",
+      "options": [
+       "amarga",
+       "insípida",
+       "agridulce"
+      ],
+      "answer": 2,
       "why": "Agridulce = sweet and sour."
      },
      {
-      "q": "Why would you add sugar to the juice?",
+      "q": "The milk was out of the fridge all weekend. You try it. What do you say?",
       "options": [
-       "It was very bitter",
-       "It was cold",
-       "It was sour"
-      ],
-      "answer": 2,
-      "x": "El jugo de lulo estaba agrio.",
-      "why": "Agrio = sour."
-     },
-     {
-      "q": "What can you smell at the door?",
-      "options": [
-       "Fresh bread",
-       "Firewood",
-       "Fresh paint"
-      ],
-      "answer": 1,
-      "x": "Desde la puerta huele a leña.",
-      "why": "Huele a leña = it smells of firewood."
-     },
-     {
-      "q": "How was the rice?",
-      "options": [
-       "Burnt",
-       "Bland",
-       "Far too salty"
-      ],
-      "answer": 1,
-      "x": "El arroz estaba desabrido.",
-      "why": "Desabrido = bland."
-     },
-     {
-      "q": "What does this say about the coffee?",
-      "options": [
-       "It smells wonderful",
-       "It's very strong and bitter",
-       "It tastes burnt"
+       "Está agria.",
+       "Está amarga.",
+       "Está simple."
       ],
       "answer": 0,
-      "x": "El tinto tiene un aroma buenísimo.",
-      "why": "Aroma = a nice smell. Tinto = black coffee in Colombia."
+      "why": "Agria = sour. Amarga = bitter, like coffee without sugar."
+     },
+     {
+      "q": "What do we know?",
+      "options": [
+       "The juice needs a bit of lemon",
+       "You can't taste lemon in the juice",
+       "There's no lemon in the juice"
+      ],
+      "answer": 2,
+      "x": "El jugo sabe a limón, y eso que no tiene.",
+      "why": "Sabe a limón = it tastes of lemon. Y eso que = even though."
+     },
+     {
+      "q": "You try the soup and you can hardly taste a thing. Your wife asks you how it is. What do you say?",
+      "options": [
+       "Está simple.",
+       "Está sencilla.",
+       "Está salada."
+      ],
+      "answer": 0,
+      "why": "In Colombia simple is bland. Sencilla = easy to make, with few things in it."
+     },
+     {
+      "q": "Somebody left fish in the fridge and went away for a month. You open the door. What do you say?",
+      "options": [
+       "¡Qué aroma!",
+       "¡Qué olor!",
+       "¡Qué sabor!"
+      ],
+      "answer": 1,
+      "why": "Olor is any smell, good or bad. Aroma is a nice one."
      }
     ]
    },
@@ -843,22 +839,24 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"It smells of paint\": Huele ___ pintura.",
+      "q": "Si freímos pescado a mediodía, por la tarde todavía ___ a aceite.",
       "options": [
-       "de",
-       "a",
-       "como"
+       "olemos",
+       "olimos",
+       "olíamos"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Oler: huelo, hueles, huele, olemos, huelen. After si + present, the present."
      },
      {
-      "q": "You taste the soup and it needs salt. What do you say?",
+      "q": "The coffee has been on the stove for two hours and there's no sugar in it. What do you tell your guest?",
       "options": [
-       "Está muy salada.",
-       "Está muy agria.",
-       "Está muy sosa."
+       "Quedó agrio.",
+       "Quedó amargo.",
+       "Quedó insípido."
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Amargo = bitter. Agrio = sour, like lemon."
      }
     ]
    }
@@ -1191,70 +1189,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What is Juancho celebrating?",
+      "q": "Inés is fifty. How old would you think she was?",
       "options": [
-       "His birthday",
-       "His wedding",
-       "Forty years at work"
-      ],
-      "answer": 0,
-      "x": "Cumplo cuarenta hoy.",
-      "why": "Cumplo cuarenta = I'm turning forty."
-     },
-     {
-      "q": "What did he do with the car?",
-      "options": [
-       "Sold it",
-       "Drove it for the first time",
-       "Took it to the garage for repairs"
-      ],
-      "answer": 1,
-      "x": "Sí, lo estrené ayer.",
-      "why": "Estrenar = to use for the first time."
-     },
-     {
-      "q": "What do we know about the flat?",
-      "options": [
-       "It needs painting",
-       "It has never been painted",
-       "It's just been painted"
+       "Fifty",
+       "Sixty",
+       "Forty"
       ],
       "answer": 2,
-      "x": "El apartamento está recién pintado.",
-      "why": "Recién pintado = freshly painted."
+      "x": "Aparenta menos edad de la que tiene.",
+      "why": "Aparentar menos edad = to look younger."
      },
      {
-      "q": "When did she find out?",
+      "q": "What do we know about the car?",
       "options": [
-       "Only just now",
-       "A long time ago",
-       "She never found out"
+       "It was forty years old that day",
+       "He sold it on his birthday",
+       "He'd never driven it before"
+      ],
+      "answer": 2,
+      "x": "El día que cumplió cuarenta, estrenó carro.",
+      "why": "Estrenar carro = to drive a new car for the first time."
+     },
+     {
+      "q": "A man is about to sit on a bench and the paint is still wet. What do you say?",
+      "options": [
+       "Ojo, que está mal pintada.",
+       "Ojo, que está recién pintada.",
+       "Ojo, que la van a pintar."
+      ],
+      "answer": 1,
+      "why": "Recién pintada = freshly painted."
+     },
+     {
+      "q": "A friend's father died on Monday, and nobody told you until ten minutes ago. You ring him. What do you say?",
+      "options": [
+       "Apenas me enteré.",
+       "Ya me había enterado.",
+       "No alcancé a enterarme."
       ],
       "answer": 0,
-      "x": "Recién me enteré.",
-      "why": "Recién me enteré = I've only just found out."
+      "why": "Apenas me enteré = I've only just found out (Colombia). Ya me había enterado = I already knew."
      },
      {
-      "q": "Who arrives on Saturday?",
+      "q": "Who sits at the back?",
       "options": [
-       "The newborns",
-       "The newlyweds",
-       "The new tenants"
+       "People who always arrive late",
+       "People who have just arrived",
+       "People who arrived first"
       ],
       "answer": 1,
-      "x": "Los recién casados llegan el sábado.",
-      "why": "Recién casados = newlyweds. Newborns are recién nacidos."
+      "x": "Los recién llegados se sientan atrás.",
+      "why": "Recién llegados = who have just arrived."
      },
      {
-      "q": "Can you eat this apple?",
+      "q": "Esa manzana está negra por dentro y huele feo. Está ___.",
       "options": [
-       "Yes, it's very fresh",
-       "No, it's rotten",
-       "Only if you cook it"
+       "madura",
+       "agria",
+       "podrida"
       ],
-      "answer": 1,
-      "x": "Esa manzana ya está podrida, tírala.",
-      "why": "Podrida = rotten."
+      "answer": 2,
+      "why": "Podrida = rotten. Agria is a taste."
      }
     ]
    },
@@ -1369,22 +1364,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"The newlyweds\": los recién ___",
+      "q": "When can you see the film?",
       "options": [
-       "casar",
-       "casados",
-       "casando"
+       "From Friday",
+       "Until Friday",
+       "Only on Friday"
       ],
-      "answer": 1
+      "answer": 0,
+      "x": "La película se estrena el viernes.",
+      "why": "Estrenarse = to premiere."
      },
      {
-      "q": "\"She wore the dress for the first time\": which one?",
+      "q": "Your nephew is nineteen, and he thinks things over better than his parents. What do you say?",
       "options": [
-       "Estrenó el vestido.",
-       "Cumplió el vestido.",
-       "Aparentó el vestido."
+       "Es muy mayor.",
+       "Es de mediana edad.",
+       "Es muy maduro."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Maduro = mature. Mayor = elderly."
      }
     ]
    }
@@ -1633,58 +1631,55 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What is the dough like at the end?",
+      "q": "What is the dough like when you start?",
       "options": [
-       "Sticky",
        "Elastic",
-       "Hard and dry"
+       "Sticky",
+       "Soft and dry"
       ],
       "answer": 1,
-      "x": "La masa queda elástica y deja de estar pegajosa.",
-      "why": "Queda elástica = it turns elastic. Deja de estar pegajosa = it stops being sticky."
+      "x": "Se amasa unos diez minutos, hasta que deja de estar pegajosa.",
+      "why": "Deja de estar pegajosa = it stops being sticky."
      },
      {
-      "q": "How do you know the bread is ready?",
+      "q": "You tap the wall to hang a picture. There's nothing behind it. What do you say?",
       "options": [
-       "It sounds hollow",
-       "It smells sweet",
-       "It turns black on top"
+       "Esta pared suena hueca.",
+       "Esta pared se siente áspera.",
+       "Esta pared se ve muy frágil."
       ],
       "answer": 0,
-      "x": "La base suena hueca al golpearla.",
-      "why": "Suena hueca = it sounds hollow."
+      "why": "Hueca = hollow."
      },
      {
-      "q": "How long does it rest?",
+      "q": "The dough needs an hour and a half, but ten minutes more or less make no difference. What do you write?",
       "options": [
-       "Exactly one hour",
-       "Overnight in the fridge",
-       "About ninety minutes"
+       "Se deja reposar en torno a hora y media.",
+       "Se deja reposar hora y media en punto.",
+       "Se deja reposar hasta hora y media."
+      ],
+      "answer": 0,
+      "why": "En torno a = around. Hasta hora y media = up to an hour and a half."
+     },
+     {
+      "q": "The table needs a wipe. You want a little water on the cloth, and not a drop on the floor. What do you ask for?",
+      "options": [
+       "Un trapo empapado.",
+       "Un trapo húmedo.",
+       "Un trapo pegajoso."
+      ],
+      "answer": 1,
+      "why": "Húmedo = moist. Empapado = soaked."
+     },
+     {
+      "q": "The dough takes up half of the bowl. Where does it come to when it's ready?",
+      "options": [
+       "Three quarters of the way up",
+       "Halfway up, as before",
+       "The top of the bowl"
       ],
       "answer": 2,
-      "x": "La dejo reposar en torno a hora y media.",
-      "why": "En torno a = around."
-     },
-     {
-      "q": "What should the inside be like?",
-      "options": [
-       "Moist",
-       "Dry and hard",
-       "Soaked"
-      ],
-      "answer": 0,
-      "x": "La miga debe quedar suave al tacto y húmeda, no empapada.",
-      "why": "Húmeda = moist. Empapada = soaked."
-     },
-     {
-      "q": "What happens to the dough?",
-      "options": [
-       "It folds in half",
-       "It gets twice as big",
-       "It gets softer and softer"
-      ],
-      "answer": 1,
-      "x": "Hasta que dobla su volumen.",
+      "x": "Se deja reposar hasta que dobla su volumen.",
       "why": "Doblar su volumen = to double in size."
      }
     ]
@@ -1839,22 +1834,25 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"Rough to the touch\": which one?",
+      "q": "Esta toalla ya está vieja. Raspa la cara; es ___ al tacto.",
       "options": [
-       "suave al tacto",
-       "pegajoso al tacto",
-       "áspero al tacto"
+       "suave",
+       "áspera",
+       "pegajosa"
       ],
-      "answer": 2
+      "answer": 1,
+      "why": "Áspera al tacto = rough to the touch."
      },
      {
-      "q": "What does \"a simple vista\" mean?",
+      "q": "How does the sentence go on?",
       "options": [
-       "to the naked eye",
-       "on purpose",
-       "in a simple way"
+       "pero con la lupa se nota la diferencia.",
+       "así que no hacía falta complicarlas.",
+       "porque las hicieron con un molde sencillo."
       ],
-      "answer": 0
+      "answer": 0,
+      "x": "A simple vista, las dos piezas son iguales,",
+      "why": "A simple vista = to the naked eye."
      }
     ]
    }

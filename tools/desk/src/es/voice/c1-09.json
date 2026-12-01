@@ -125,70 +125,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "What's the problem with the clause?",
+      "q": "What does she think of the person who said it?",
       "options": [
-       "It's far too short",
-       "It has two meanings",
-       "It's missing a page"
+       "He got muddled up",
+       "He meant it both ways",
+       "He contradicted himself"
       ],
       "answer": 1,
-      "x": "La cláusula es ambigua: se puede leer de dos maneras.",
-      "why": "Ambigua = it can be read in two ways."
+      "x": "Esa frase tiene doble sentido, y no es casualidad.",
+      "why": "Tener doble sentido = to have a double meaning. No es casualidad = it's no accident."
      },
      {
-      "q": "What is wrong with the contract?",
+      "q": "Los ladrones abrieron todos los cajones y el cuarto quedó ___.",
       "options": [
-       "It's badly written throughout",
-       "It contradicts itself",
-       "It doesn't mention money"
+       "revuelto",
+       "confuso",
+       "incierto"
+      ],
+      "answer": 0,
+      "why": "revuelto = untidy, upside down. Confuso = hard to understand."
+     },
+     {
+      "q": "Your friend says the date went well. That isn't enough for you. What do you say?",
+      "options": [
+       "Cuéntamelo con pelos y señales.",
+       "Cuéntamelo a grandes rasgos.",
+       "Cuéntamelo en pocas palabras."
+      ],
+      "answer": 0,
+      "why": "Con pelos y señales = in minute detail. A grandes rasgos = in broad terms."
+     },
+     {
+      "q": "You were explaining who is who in your family, and halfway through you lost your way. What do you say?",
+      "options": [
+       "Enredé a todos mis tíos.",
+       "Me enredé con tantos tíos.",
+       "Aclaré lo de mis tíos."
       ],
       "answer": 1,
-      "x": "En la página dos dice una cosa y en la cinco, la contraria.",
-      "why": "La contraria = the opposite."
+      "why": "Enredarse = to get muddled. Enredar a alguien = to confuse somebody."
      },
      {
-      "q": "What does he want to hear?",
+      "q": "What do we know about don Luis?",
       "options": [
-       "Just the main points",
-       "Only who was there that night",
-       "Every detail"
+       "He's good with figures",
+       "He's hard to understand",
+       "He's always on time"
       ],
       "answer": 2,
-      "x": "Cuéntamelo con pelos y señales.",
-      "why": "Con pelos y señales = in minute detail."
-     },
-     {
-      "q": "What happened when he explained?",
-      "options": [
-       "He got muddled",
-       "He explained it perfectly",
-       "He refused to say anything else"
-      ],
-      "answer": 0,
-      "x": "Me enredé tanto explicándolo que al final nadie entendió nada.",
-      "why": "Enredarse = to get muddled."
-     },
-     {
-      "q": "What does she want?",
-      "options": [
-       "The exact delivery date",
-       "A delivery a week later",
-       "To cancel the delivery"
-      ],
-      "answer": 0,
-      "x": "¿Me podría precisar la fecha exacta de entrega?",
-      "why": "Precisar = to specify."
+      "x": "A las siete en punto suena el timbre y es don Luis. Es matemático.",
+      "why": "Matemático = as exact as can be."
      },
      {
       "q": "What's the office like after the move?",
       "options": [
-       "Spotless, with every box unpacked",
-       "Empty and quiet",
-       "A complete mess"
+       "With almost no furniture",
+       "In complete disorder",
+       "Much too small for them"
       ],
-      "answer": 2,
+      "answer": 1,
       "x": "La oficina quedó hecha un despelote después del trasteo.",
-      "why": "Un despelote = a mess, in Colombia. Trasteo = house or office move."
+      "why": "Un despelote = a complete mess (Colombia). Trasteo = house or office move."
      }
     ]
    },
@@ -326,13 +323,14 @@
       "answer": 0
      },
      {
-      "q": "\"Could you specify the date?\": ¿Podría ___ la fecha?",
+      "q": "The contract says the keys will be handed over in spring. You need to know the day. What do you ask?",
       "options": [
-       "enredar",
-       "precisar",
-       "complicar"
+       "¿Podría precisar la fecha?",
+       "¿Podría adelantar la fecha?",
+       "¿Podría mantener la fecha?"
       ],
-      "answer": 1
+      "answer": 0,
+      "why": "Precisar = to specify. Adelantar = to bring forward."
      }
     ]
    }
@@ -788,13 +786,14 @@
       "answer": 1
      },
      {
-      "q": "Everyone is talking about the topic again. What do you say?",
+      "q": "Everyone is talking about an old subject again. What do you say?",
       "options": [
-       "Otra vez está de actualidad.",
-       "Otra vez está al día de los temas.",
-       "Otra vez está anticuado."
+       "Otra vez se puso al día.",
+       "Otra vez está pendiente.",
+       "Otra vez está de actualidad."
       ],
-      "answer": 0
+      "answer": 2,
+      "why": "Estar de actualidad = to be a current topic. Ponerse al día = to catch up."
      },
      {
       "q": "Your phone is five years old and out of date. Which word?",
@@ -806,99 +805,56 @@
       "answer": 2
      },
      {
-      "q": "\"Picasso ___ en 1881\" in a biography written in the present: which one?",
+      "q": "___ mis bisabuelos, la vida era muy distinta.",
       "options": [
-       "ha nacido",
-       "nace",
-       "nacerá"
+       "En otros tiempos",
+       "Tiempo atrás",
+       "En tiempos de"
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "en tiempos de + a person or group"
      },
      {
-      "q": "The bus will be here in two minutes. What do you say?",
+      "q": "Your bus could come in one minute or in five. Your friend wants to go and buy a coffee. What do you say?",
       "options": [
-       "Llega a la larga.",
-       "Llega de aquí al año que viene.",
-       "Llega de un momento a otro."
+       "No te vayas, llega de un momento a otro.",
+       "No te vayas, que llega tarde o temprano.",
+       "No te vayas, llega en algún otro momento."
       ],
-      "answer": 2
+      "answer": 0,
+      "why": "De un momento a otro = any minute now. Tarde o temprano = sooner or later."
      },
      {
-      "q": "What does this mean?",
+      "q": "What has happened to the project?",
       "options": [
-       "The best is over",
-       "The best is yet to come",
-       "The best never comes to anyone"
+       "It was approved and goes on",
+       "Nobody has approved it yet",
+       "It was turned down this week"
       ],
       "answer": 1,
-      "x": "Lo mejor está por llegar."
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "Le costó ponerse al ___ después de tantas semanas fuera. (tener la información más reciente, tres letras)",
-      "x": "día"
+      "x": "El proyecto sigue pendiente de aprobación.",
+      "why": "Pendiente de aprobación = pending approval."
      },
      {
-      "q": "Esa canción le ___ recuerdos de su adolescencia. (evocar el pasado emocionalmente)",
-      "x": "trajo",
-      "alts": [
-       "trae"
-      ]
+      "q": "What happened?",
+      "options": [
+       "They chose the dearer one",
+       "They paid for it later",
+       "They took too long to decide"
+      ],
+      "answer": 1,
+      "x": "A la larga, esa decisión nos salió cara.",
+      "why": "A la larga = in the long run. Salir caro = to prove costly."
      },
      {
-      "q": "El informe sigue ___ de revisión final. (a la espera de algo futuro)",
-      "x": "pendiente"
-     }
-    ]
-   },
-   {
-    "kind": "gap",
-    "title": "Fill the gap",
-    "items": [
-     {
-      "q": "___ la Violencia, muchas familias dejaron el campo.",
-      "x": "En tiempos de",
-      "en": "In the time of La Violencia, many families left the countryside."
-     },
-     {
-      "q": "___ la crisis, Hernando guardaba gasolina en el patio.",
-      "x": "En la época de",
-      "en": "In the time of the crisis, Hernando kept gasoline in the yard."
-     },
-     {
-      "q": "___ esto era un teatro.",
-      "x": "En otros tiempos",
-      "en": "In the old days this was a theatre."
-     },
-     {
-      "q": "___ tranvía, nadie llegaba tarde porque todos se esperaban.",
-      "x": "En la época del",
-      "en": "In the days of the tram, nobody was late because everyone waited for each other."
-     },
-     {
-      "q": "Esa canción le ___ de un viaje a Barranquilla.",
-      "x": "trae recuerdos",
-      "en": "That song brings back memories of a trip to Barranquilla for him."
-     },
-     {
-      "q": "Tu risa me ___ de otra época.",
-      "x": "trae recuerdos",
-      "en": "Your laugh brings back memories of another time. (to a friend)"
-     },
-     {
-      "q": "De repente me ___ el nombre del primer cliente.",
-      "x": "vino a la memoria",
-      "en": "Suddenly the name of the first customer came to mind."
-     },
-     {
-      "q": "Me ___ tan fuertes ese lugar que tuve que sentarme.",
-      "x": "traía recuerdos",
-      "en": "That place brought back such strong memories that I had to sit down."
+      "q": "They've been looking for a solution for three years and they're still looking. What does the report say?",
+      "options": [
+       "Hasta la fecha no se ha encontrado una solución.",
+       "En aquella época no se encontró una solución.",
+       "A corto plazo no se encontrará una solución."
+      ],
+      "answer": 0,
+      "why": "Hasta la fecha = to date. A corto plazo = in the short term."
      }
     ]
    }
@@ -1156,26 +1112,25 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Did the town change?",
+      "q": "What is foreign policy like now?",
       "options": [
-       "Hardly at all, people say",
-       "Only on the main street",
-       "Yes, completely"
+       "Back where it started",
+       "A little different",
+       "The opposite of before"
       ],
       "answer": 2,
-      "x": "El pueblo dio un giro de ciento ochenta grados.",
-      "why": "Un giro de 180 grados = a complete U-turn."
+      "x": "El nuevo gobierno dio un giro de 180 grados a la política exterior.",
+      "why": "Dar un giro de 180 grados = to do a complete U-turn."
      },
      {
-      "q": "What happened to prices?",
+      "q": "Con la sequía la tierra se ___ tanto que no entraba ni la pala.",
       "options": [
-       "They went down",
-       "They stayed the same",
-       "They went up"
+       "endureció",
+       "encareció",
+       "enfureció"
       ],
-      "answer": 2,
-      "x": "Con el turismo, todo se encareció.",
-      "why": "Encarecerse = to get more expensive."
+      "answer": 0,
+      "why": "endurecerse = to get hard"
      },
      {
       "q": "Is the bus usually on time?",
@@ -1189,35 +1144,34 @@
       "why": "Para variar is ironic here: late as usual."
      },
      {
-      "q": "What is the square like now?",
+      "q": "What does she say about his words?",
       "options": [
-       "Just as it was",
-       "Rebuilt last year",
-       "Torn down for hotels"
-      ],
-      "answer": 0,
-      "x": "La plaza sigue intacta, como hace quince años.",
-      "why": "Sigue intacta = it's just as it was."
-     },
-     {
-      "q": "What did he do when they shouted at him?",
-      "options": [
-       "He kept calm",
-       "He shouted back at them",
-       "He burst into tears"
-      ],
-      "answer": 0,
-      "x": "Por mucho que le gritaron, conservó la calma.",
-      "why": "Conservar la calma = to keep calm."
-     },
-     {
-      "q": "Did it take long for the neighbourhood to fill up with hostels?",
-      "options": [
-       "Yes, many years",
-       "No, it was very quick",
-       "Yes, about a year"
+       "She has them on tape",
+       "She can't forget them",
+       "She wrote them down"
       ],
       "answer": 1,
+      "x": "Se me quedó grabado lo que dijo ese día.",
+      "why": "Se me quedó grabado = it's etched in my memory."
+     },
+     {
+      "q": "They shouted at you for ten minutes and you stayed calm all the time. What do you say?",
+      "options": [
+       "Recuperé la calma.",
+       "Perdí la calma.",
+       "Conservé la calma."
+      ],
+      "answer": 2,
+      "why": "Conservar la calma = to keep calm. Recuperar = to get it back."
+     },
+     {
+      "q": "How did the hostels come?",
+      "options": [
+       "Suddenly, all together",
+       "Late at night, in secret",
+       "Little by little, for years"
+      ],
+      "answer": 0,
       "x": "De la noche a la mañana, el barrio se llenó de hostales.",
       "why": "De la noche a la mañana = overnight."
      }
@@ -1370,13 +1324,14 @@
       "answer": 0
      },
      {
-      "q": "You always eat at the same place and want to try another. What do you say?",
+      "q": "The screw is too tight to turn. What do you say?",
       "options": [
-       "Vamos a otro lugar, de golpe.",
-       "Vamos a otro lugar, para variar.",
-       "Vamos a otro lugar, de la noche a la mañana."
+       "Hay que ablandarlo.",
+       "Hay que alterarlo.",
+       "Hay que aflojarlo."
       ],
-      "answer": 1
+      "answer": 2,
+      "why": "aflojar = to loosen. Ablandar = to soften."
      }
     ]
    }
@@ -1641,70 +1596,67 @@
     "help": "Choose the answer the Spanish supports.",
     "items": [
      {
-      "q": "Is the market busy?",
+      "q": "Which part of the floor is wet?",
       "options": [
-       "Yes, it's packed with shoppers",
-       "No, it's closed for the day",
-       "No, there's hardly anybody"
-      ],
-      "answer": 2,
-      "x": "A las tres quedan cuatro gatos.",
-      "why": "Cuatro gatos = hardly anybody."
-     },
-     {
-      "q": "How does she decide the new price?",
-      "options": [
-       "She weighs each piece",
-       "Roughly, by eye",
-       "She checks a printed list"
+       "The two ends",
+       "All of it",
+       "One corner"
       ],
       "answer": 1,
-      "x": "La señora lo rebaja todo a ojo.",
-      "why": "A ojo = by eye."
+      "x": "El piso del mercado está mojado de punta a punta.",
+      "why": "De punta a punta = from one end to the other."
      },
      {
-      "q": "How do you know the mangoes are soft?",
+      "q": "How did you notice the mangoes were bad?",
       "options": [
-       "From the colour",
+       "By looking at them",
        "By touching them",
-       "From the smell they give off"
+       "By their smell"
       ],
       "answer": 1,
-      "x": "Al tacto, los mangos están blandos.",
-      "why": "Al tacto = to the touch."
+      "x": "A simple vista los mangos parecían buenos; al tacto, la cosa cambiaba.",
+      "why": "A simple vista = at first sight. Al tacto = to the touch."
      },
      {
-      "q": "What's the empanada like?",
+      "q": "The bus is so full that the doors won't close. What do you write?",
       "options": [
-       "Too greasy",
-       "Cold by now",
-       "Delicious"
+       "El bus va de norte a sur.",
+       "El bus va al rojo vivo.",
+       "El bus va hasta el tope."
       ],
       "answer": 2,
-      "x": "Está para chuparse los dedos.",
-      "why": "Para chuparse los dedos = finger-licking good."
+      "why": "Hasta el tope = full to the top. Al rojo vivo = red hot."
      },
      {
-      "q": "How many stalls are still open?",
+      "q": "The griddle is so hot that it glows. What do you write?",
       "options": [
-       "Two",
-       "None",
-       "All but two"
+       "La plancha está al rojo vivo.",
+       "La plancha está a reventar.",
+       "La plancha está para chuparse los dedos."
       ],
       "answer": 0,
-      "x": "Todavía quedan dos puestos; ya cerraron los demás.",
-      "why": "Todavía quedan dos = there are still two left."
+      "why": "Al rojo vivo = red hot. A reventar = packed."
      },
      {
-      "q": "What can you hear?",
+      "q": "It's five in the morning at the bus station in Tunja and your fingers hurt. What do you write?",
       "options": [
-       "The butcher singing",
-       "The butcher's customers",
-       "The butcher's radio"
+       "Hace un fresco delicioso.",
+       "Hace un frío tenaz.",
+       "Hace un bochorno terrible."
       ],
-      "answer": 2,
-      "x": "Al fondo se oye el radio del carnicero.",
-      "why": "Se oye = you can hear."
+      "answer": 1,
+      "why": "Un frío tenaz = bitter cold (Colombia). Bochorno = sticky heat."
+     },
+     {
+      "q": "Did she get on the bus?",
+      "options": [
+       "Yes, only just",
+       "No, she just missed it",
+       "Yes, with time to spare"
+      ],
+      "answer": 0,
+      "x": "Alcancé el último bus por un pelo.",
+      "why": "Por un pelo = only just."
      }
     ]
    },

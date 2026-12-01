@@ -1,0 +1,177 @@
+{
+ "hear": {
+  "from": "p-a2-ocio-sabado",
+  "title": "A family Saturday",
+  "kind": "talk",
+  "speakersNote": "A person tells what the family did one weekend.",
+  "questions": [
+   {
+    "q": "What did the family do in the morning?",
+    "options": [
+     "They went shopping in the centre",
+     "They played with a ball in the park",
+     "They had a swim in the pool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How long did the speaker's brother ride his bike?",
+    "options": [
+     "Half an hour",
+     "One hour",
+     "All morning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did they do after lunch?",
+    "options": [
+     "They watched a film at home",
+     "They went for a walk",
+     "They took a nap"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the family not go to the cinema in the end?",
+    "options": [
+     "It was too far from home",
+     "They arrived late for the film",
+     "There were no tickets left"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did the family finally go in the evening?",
+    "options": [
+     "To a disco",
+     "To a bar",
+     "To the new pool"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do the speaker's parents think about the new pool?",
+    "options": [
+     "The father wants swimming and the mother wants a gym",
+     "The mother wants swimming and the father wants a gym",
+     "Both of them want swimming"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened with the sister's idea of a disco?",
+    "options": [
+     "The family went there afterwards",
+     "Nobody else wanted to go",
+     "The disco was closed that night"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-03-k1",
+  "title": "Tell a story",
+  "brief": "Tell a short story about something that happened: first what the situation was like, then what happened. Two or three sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué tal el fin de semana?",
+    "en": "How was your weekend?",
+    "hints": [
+     "Era",
+     "Estaba",
+     "De repente"
+    ],
+    "model": [
+     {
+      "x": "Era sábado y llovía muchísimo.",
+      "en": "It was Saturday and it was pouring."
+     },
+     {
+      "x": "Estaba haciendo café cuando sonó el timbre.",
+      "en": "I was making coffee when the doorbell rang."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Fui al parque con mi hermana. Hacía sol, pero de repente empezó a llover.",
+      "en": "I went to the park with my sister. It was sunny, but suddenly it started to rain."
+     }
+    ]
+   },
+   {
+    "x": "¿Bailaste mucho?",
+    "en": "Did you dance a lot?",
+    "hints": [
+     "Sí, bailé",
+     "Era",
+     "La música"
+    ],
+    "model": [
+     {
+      "x": "Sí, bailé toda la noche. Era una fiesta muy divertida y la música era buenísima.",
+      "en": "Yes, I danced all night. It was a really fun party and the music was great."
+     }
+    ]
+   },
+   {
+    "x": "¿Has subido a Monserrate?",
+    "en": "Have you been up Monserrate?",
+    "hints": [
+     "Sí, subí",
+     "Era",
+     "Hacía"
+    ],
+    "model": [
+     {
+      "x": "Sí, subí una vez. Era domingo y hacía sol, pero de repente empezó a llover.",
+      "en": "Yes, I went up once. It was Sunday and it was sunny, but suddenly it started to rain."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that the phone rang while you were studying.",
+    "hints": [
+     "Mientras",
+     "sonó el teléfono"
+    ],
+    "model": [
+     {
+      "x": "Mientras estudiaba, sonó el teléfono.",
+      "en": "While I was studying, the phone rang."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that it was very early, so you swam and sunbathed.",
+    "hints": [
+     "Era muy temprano",
+     "así que"
+    ],
+    "model": [
+     {
+      "x": "Era muy temprano, así que nadé y tomé el sol.",
+      "en": "It was very early, so I swam and sunbathed."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that suddenly someone started shouting.",
+    "hints": [
+     "De repente",
+     "empezó a"
+    ],
+    "model": [
+     {
+      "x": "De repente, alguien empezó a gritar.",
+      "en": "Suddenly, someone started shouting."
+     }
+    ]
+   }
+  ]
+ }
+}

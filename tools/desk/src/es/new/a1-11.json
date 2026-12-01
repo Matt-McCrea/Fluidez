@@ -1,0 +1,639 @@
+{
+ "canDo": [
+  "say what hurts and buy medicine at a chemist's"
+ ],
+ "lessons": [
+  {
+   "after": "fn-sensaciones-fisicas-b1",
+   "lesson": {
+    "id": "nw-drogueria-a1",
+    "title": "The body, and at the chemist's",
+    "te": "El cuerpo y en la droguería",
+    "canDo": "say what hurts and what you have, and buy medicine",
+    "intro": "Parts of the body, everyday illnesses, and what to say to buy medicine. In Colombia a chemist's is una droguería.",
+    "words": [
+     {
+      "x": "la droguería",
+      "en": "the chemist's"
+     },
+     {
+      "x": "la cabeza",
+      "en": "the head"
+     },
+     {
+      "x": "la garganta",
+      "en": "the throat"
+     },
+     {
+      "x": "el estómago",
+      "en": "the stomach"
+     },
+     {
+      "x": "la espalda",
+      "en": "the back"
+     },
+     {
+      "x": "el brazo",
+      "en": "the arm"
+     },
+     {
+      "x": "la mano",
+      "en": "the hand"
+     },
+     {
+      "x": "la pierna",
+      "en": "the leg"
+     },
+     {
+      "x": "la rodilla",
+      "en": "the knee"
+     },
+     {
+      "x": "el pie",
+      "en": "the foot"
+     },
+     {
+      "x": "la nariz",
+      "en": "the nose"
+     },
+     {
+      "x": "la boca",
+      "en": "the mouth"
+     },
+     {
+      "x": "la muela",
+      "en": "the (back) tooth"
+     },
+     {
+      "x": "el oído",
+      "en": "the (inner) ear"
+     },
+     {
+      "x": "la gripa",
+      "en": "a cold, the flu"
+     },
+     {
+      "x": "la tos",
+      "en": "the cough"
+     },
+     {
+      "x": "la fiebre",
+      "en": "the fever"
+     },
+     {
+      "x": "el dolor",
+      "en": "the pain"
+     },
+     {
+      "x": "la alergia",
+      "en": "the allergy"
+     },
+     {
+      "x": "la pastilla",
+      "en": "the tablet"
+     },
+     {
+      "x": "el jarabe",
+      "en": "the syrup"
+     },
+     {
+      "x": "la crema",
+      "en": "the cream"
+     },
+     {
+      "x": "la curita",
+      "en": "the plaster"
+     },
+     {
+      "x": "el bloqueador",
+      "en": "the sunscreen"
+     },
+     {
+      "x": "la fórmula",
+      "en": "the prescription"
+     },
+     {
+      "x": "enfermo / enferma",
+      "en": "ill"
+     },
+     {
+      "x": "cada ocho horas",
+      "en": "every eight hours"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "What hurts"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Me duele la garganta</i>: My throat hurts",
+       "<i>Me duelen las piernas</i>: My legs hurt",
+       "<i>Tengo dolor de cabeza</i>: I have a headache",
+       "<i>Tengo dolor de estómago</i>: I have a stomach ache",
+       "<i>Tengo dolor de muela</i>: I have toothache"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What you have"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Estoy enfermo, estoy enferma</i>: I'm ill",
+       "<i>Tengo gripa</i>: I have a cold, I have the flu (Colombia. Elsewhere <i>gripe</i>.)",
+       "<i>Tengo tos</i>: I have a cough",
+       "<i>Tengo fiebre</i>: I have a fever",
+       "<i>Me corté el dedo</i>: I cut my finger",
+       "<i>Me quemé con el sol</i>: I got sunburnt",
+       "<i>Me picó un zancudo</i>: A mosquito bit me"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "At the chemist's"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Tiene algo para la tos?</i>: Do you have anything for a cough?",
+       "<i>Necesito unas pastillas para el dolor</i>: I need some tablets for the pain",
+       "<i>¿Desde cuándo?</i>: Since when?",
+       "<i>¿Es alérgico a algo?, ¿Es alérgica a algo?</i>: Are you allergic to anything?",
+       "<i>¿Necesito fórmula?</i>: Do I need a prescription? (Colombia. Elsewhere <i>receta</i>.)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "How to take it"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>una cada ocho horas</i>: one every eight hours",
+       "<i>dos veces al día</i>: twice a day",
+       "<i>antes de las comidas, después de las comidas</i>: before meals, after meals",
+       "<i>¿Cuántas tomo al día?</i>: How many do I take a day?"
+      ]
+     },
+     {
+      "t": "p",
+      "html": "The emergency number in Colombia is 123."
+     },
+     {
+      "t": "h",
+      "text": "A conversation"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Vendedor: Buenas tardes. ¿En qué le puedo ayudar?",
+        "en": "Salesman: Good afternoon. How can I help you?"
+       },
+       {
+        "x": "Ana: Buenas tardes. ¿Tiene algo para la tos?",
+        "en": "Ana: Good afternoon. Do you have anything for a cough?"
+       },
+       {
+        "x": "Vendedor: Sí. ¿Desde cuándo tiene tos?",
+        "en": "Salesman: Yes. How long have you had the cough?"
+       },
+       {
+        "x": "Ana: Desde el lunes. También me duele la garganta.",
+        "en": "Ana: Since Monday. My throat hurts too."
+       },
+       {
+        "x": "Vendedor: ¿Tiene fiebre?",
+        "en": "Salesman: Do you have a fever?"
+       },
+       {
+        "x": "Ana: No, no tengo fiebre.",
+        "en": "Ana: No, I don't have a fever."
+       },
+       {
+        "x": "Vendedor: Este jarabe es muy bueno. Una cucharada cada ocho horas.",
+        "en": "Salesman: This syrup is very good. One spoonful every eight hours."
+       },
+       {
+        "x": "Ana: ¿Antes o después de las comidas?",
+        "en": "Ana: Before or after meals?"
+       },
+       {
+        "x": "Vendedor: Después. Y mucha agua.",
+        "en": "Salesman: After. And lots of water."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Tengo un frío</i> is wrong for I have a cold: <i>Tengo gripa</i>.",
+       "<i>Me duele la oreja</i> is for the outside of the ear. Earache is <i>Me duele el oído</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Me duelen las rodillas.",
+        "en": "My knees hurt."
+       },
+       {
+        "x": "Tengo dolor de estómago desde ayer.",
+        "en": "I've had a stomach ache since yesterday."
+       },
+       {
+        "x": "Necesito curitas y bloqueador.",
+        "en": "I need plasters and sunscreen."
+       },
+       {
+        "x": "Me picó un zancudo en la pierna.",
+        "en": "A mosquito bit me on the leg."
+       },
+       {
+        "x": "¿Necesito fórmula para estas pastillas?",
+        "en": "Do I need a prescription for these tablets?"
+       },
+       {
+        "x": "No voy a trabajar hoy. Tengo fiebre.",
+        "en": "I'm not going to work today. I have a fever."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "I have a headache: Tengo dolor de cabeza.",
+     "I have a cold: Tengo gripa.",
+     "anything for a cough: algo para la tos",
+     "one every eight hours: una cada ocho horas"
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What hurts?",
+        "options": [
+         "His back",
+         "His arm",
+         "His knee"
+        ],
+        "answer": 2,
+        "x": "Me duele la rodilla.",
+        "why": "La rodilla = the knee."
+       },
+       {
+        "q": "How many do you take a day?",
+        "options": [
+         "Two",
+         "Twelve",
+         "One"
+        ],
+        "answer": 0,
+        "x": "Una pastilla cada doce horas.",
+        "why": "Every twelve hours, so two a day."
+       },
+       {
+        "q": "When do you take it?",
+        "options": [
+         "Before meals",
+         "After meals",
+         "Before bed"
+        ],
+        "answer": 1,
+        "x": "Después de las comidas.",
+        "why": "Después de = after."
+       },
+       {
+        "q": "What does Ana want to know?",
+        "options": [
+         "If she needs an appointment",
+         "If she needs a receipt",
+         "If she needs a prescription"
+        ],
+        "answer": 2,
+        "x": "¿Necesito fórmula?",
+        "why": "La fórmula = the prescription, in Colombia."
+       },
+       {
+        "q": "What doesn't Diego have?",
+        "options": [
+         "A fever",
+         "A cough",
+         "A cold"
+        ],
+        "answer": 0,
+        "x": "Tengo gripa y tos, pero no tengo fiebre.",
+        "why": "La fiebre = the fever."
+       },
+       {
+        "q": "What happened to Laura?",
+        "options": [
+         "She got sunburnt",
+         "A mosquito bit her",
+         "She cut her hand"
+        ],
+        "answer": 1,
+        "x": "Me picó un zancudo.",
+        "why": "El zancudo = the mosquito."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "la cabeza",
+        "en": "the head"
+       },
+       {
+        "x": "la espalda",
+        "en": "the back"
+       },
+       {
+        "x": "la rodilla",
+        "en": "the knee"
+       },
+       {
+        "x": "la mano",
+        "en": "the hand"
+       },
+       {
+        "x": "el pie",
+        "en": "the foot"
+       },
+       {
+        "x": "la garganta",
+        "en": "the throat"
+       },
+       {
+        "x": "la boca",
+        "en": "the mouth"
+       },
+       {
+        "x": "el brazo",
+        "en": "the arm"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "Do you have anything for a cough? (formal)",
+        "x": "¿Tiene algo para la tos?",
+        "alts": [
+         "¿Tiene algo contra la tos?",
+         "¿Tiene alguna cosa para la tos?",
+         "¿Tiene alguna cosa contra la tos?",
+         "¿Tienen algo para la tos?",
+         "¿Tienen algo contra la tos?",
+         "¿Tienen alguna cosa para la tos?",
+         "¿Tienen alguna cosa contra la tos?",
+         "¿Usted tiene algo para la tos?",
+         "¿Usted tiene algo contra la tos?",
+         "¿Usted tiene alguna cosa para la tos?",
+         "¿Usted tiene alguna cosa contra la tos?",
+         "¿Hay algo para la tos?",
+         "¿Hay algo contra la tos?",
+         "¿Hay alguna cosa para la tos?",
+         "¿Hay alguna cosa contra la tos?",
+         "¿Me da algo para la tos?",
+         "¿Me puede dar algo para la tos?",
+         "¿Me regala algo para la tos?",
+         "¿Tiene algo para tos?"
+        ]
+       },
+       {
+        "en": "I have a headache.",
+        "x": "Tengo dolor de cabeza.",
+        "alts": [
+         "Me duele la cabeza."
+        ]
+       },
+       {
+        "en": "I have a fever and a cough.",
+        "x": "Tengo fiebre y tos.",
+        "alts": [
+         "Tengo tos y fiebre."
+        ]
+       },
+       {
+        "en": "My back hurts.",
+        "x": "Me duele la espalda.",
+        "alts": [
+         "Tengo dolor de espalda."
+        ]
+       },
+       {
+        "en": "How many do I take a day?",
+        "x": "¿Cuántas tomo al día?",
+        "alts": [
+         "¿Cuántas tomo por día?",
+         "¿Cuántas me tomo al día?",
+         "¿Cuántas me tomo por día?",
+         "¿Cuántas debo tomar al día?",
+         "¿Cuántas debo tomar por día?",
+         "¿Cuántas tengo que tomar al día?",
+         "¿Cuántas tengo que tomar por día?",
+         "¿Cuántas debo tomarme al día?",
+         "¿Cuántas debo tomarme por día?",
+         "¿Cuántas me tengo que tomar al día?",
+         "¿Cuántas me tengo que tomar por día?",
+         "¿Cuántas pastillas tomo al día?",
+         "¿Cuántas pastillas tomo por día?"
+        ]
+       },
+       {
+        "en": "Do I need a prescription?",
+        "x": "¿Necesito fórmula?",
+        "alts": [
+         "¿Necesito receta?",
+         "¿Necesito una fórmula?",
+         "¿Necesito una receta?",
+         "¿Necesito fórmula médica?",
+         "¿Necesito receta médica?",
+         "¿Se necesita fórmula?",
+         "¿Se necesita receta?",
+         "¿Se necesita una fórmula?",
+         "¿Se necesita una receta?",
+         "¿Se necesita fórmula médica?",
+         "¿Se necesita receta médica?",
+         "¿Tengo que tener fórmula?"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "Do you have anything for the pain?",
+        "x": "¿Tiene algo para el dolor?",
+        "chips": [
+         "tiene",
+         "algo",
+         "para",
+         "el",
+         "dolor"
+        ]
+       },
+       {
+        "en": "I've had a fever since Monday.",
+        "x": "Tengo fiebre desde el lunes.",
+        "alts": [
+         "Desde el lunes tengo fiebre."
+        ],
+        "chips": [
+         "tengo",
+         "fiebre",
+         "desde",
+         "el",
+         "lunes"
+        ]
+       },
+       {
+        "en": "I need some tablets for the flu.",
+        "x": "Necesito unas pastillas para la gripa.",
+        "chips": [
+         "necesito",
+         "unas",
+         "pastillas",
+         "para",
+         "la",
+         "gripa"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You're in a chemist's with a cold and a sore throat. Say what you have, since when, and ask for something.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "tengo",
+           "me duele",
+           "estoy"
+          ],
+          "label": "what you have: tengo, me duele"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "desde"
+          ],
+          "label": "since when: desde"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "algo para",
+           "necesito",
+           "me da",
+           "recomienda",
+           "quisiera",
+           "quería",
+           "pastillas",
+           "jarabe"
+          ],
+          "label": "ask for something: ¿Tiene algo para…?"
+         }
+        ],
+        "model": "Buenas tardes. Tengo gripa y me duele la garganta desde ayer. ¿Tiene algo para el dolor?"
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "You want something for a headache. What do you ask?",
+        "options": [
+         "¿Tiene usted dolor de cabeza?",
+         "¿Le duele mucho la cabeza?",
+         "¿Tiene algo para el dolor de cabeza?"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "\"I have a cold\": which one?",
+        "options": [
+         "Tengo gripa.",
+         "Tengo frío.",
+         "Soy gripa."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "\"One every eight hours\": which one?",
+        "options": [
+         "una a las ocho",
+         "una cada ocho horas",
+         "ocho en una hora"
+        ],
+        "answer": 1
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "\"My feet hurt\": which one?",
+     "options": [
+      "Me duele los pies.",
+      "Duelen mis pies.",
+      "Me duelen los pies."
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choose",
+     "q": "When does she take it?",
+     "options": [
+      "Before bed",
+      "After lunch",
+      "In the morning"
+     ],
+     "answer": 0,
+     "x": "Una pastilla antes de dormir."
+    },
+    {
+     "kind": "type",
+     "en": "I need something for my stomach.",
+     "x": "Necesito algo para el estómago.",
+     "alts": [
+      "Necesito algo para el dolor de estómago."
+     ]
+    }
+   ]
+  }
+ ]
+}

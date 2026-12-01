@@ -22,12 +22,12 @@ window.ESConvo = (function () {
   function textOf(l) { return l.es; }
   function wordsOf(t) { return t.replace(/[.,;:!?¿¡"“”]/g, '').replace(/\s+/g, ' ').trim().split(' '); }
   var TXT = {
-    group: 'Conversaciones', none: 'Aún no hay conversaciones en estos temas.', done: 'hecha ✓',
-    you: 'tú', roleIs: 'tu papel: ', talkingTo: ', hablando con ', yourLine: 'Tu frase',
-    practise: 'Practica tu parte', practiseAs: 'Practica ',
-    pick: 'Elige la frase correcta', build: 'Toca las palabras en orden', type: 'Escribe cada frase', toPass: ', 80 % para aprobar',
-    passed: 'Aprobada: ', of: ' de ', right: ' bien. Hacen falta ', toPassEnd: ' para aprobar.',
-    backTo: 'Volver a la conversación', again: 'Leerla otra vez', retry: 'Otra vez'
+    group: 'Conversations', none: 'No conversations in these topics yet.', done: 'done ✓',
+    you: 'you', roleIs: 'your role: ', talkingTo: ', talking to ', yourLine: 'Your line',
+    practise: 'Practise your part', practiseAs: 'Practise: ',
+    pick: 'Pick the right line', build: 'Tap the words in order', type: 'Type each line', toPass: ', 80% right to pass',
+    passed: 'Passed: ', of: ' of ', right: ' right. ', toPassEnd: ' are needed to pass.',
+    backTo: 'Back to the conversation', again: 'Read it again', retry: 'Play again'
   };
 
   // ---- helpers --------------------------------------------------------------------------------
@@ -50,7 +50,7 @@ window.ESConvo = (function () {
     for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
     return a;
   }
-  function show(w) { var h = host(); clear(h); h.appendChild(w); }
+  function show(w) { var h = host(); clear(h); h.appendChild(w); try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   var lastItem = null, origin = null, setView = function () {};
 
   // ---- the data and progress ---------------------------------------------------------------------
@@ -72,11 +72,7 @@ window.ESConvo = (function () {
   function _reset() { mem = null; }
   /* The kind of the next practise: pick, then build, then type. */
   function kindFor(id) { var n = passes(id); return n >= 2 ? 'type' : n === 1 ? 'build' : 'pick'; }
-  /* The data names roles in English; Juegos speaks Spanish. */
-  var ROLE_ES = { Guest: 'Invitado', Waiter: 'Mesero', Vendor: 'Vendedor', Passerby: 'Transeúnte', Driver: 'Conductor',
-    Receptionist: 'Recepcionista', Pharmacist: 'Farmaceuta', Friend: 'Amigo', 'Ticket seller': 'Vendedor de tiquetes',
-    Neighbour: 'Vecino', Customer: 'Cliente', Them: 'La otra persona' };
-  function role(c, who) { var r = (c.roles && c.roles[who]) || (who === 'a' ? 'You' : 'Them'); return ROLE_ES[r] || r; }
+  function role(c, who) { return (c.roles && c.roles[who]) || (who === 'a' ? 'You' : 'Them'); }
   /* How to name the learner's part: a role that starts with "You" (e.g. "You (a man)") is just "tú". */
   function isYou(c) { return /^you\b/i.test(role(c, c.you)); }
   function bracket(c) { var m = /\([^)]*\)/.exec(role(c, c.you)); return m ? ' ' + m[0] : ''; }
@@ -97,7 +93,7 @@ window.ESConvo = (function () {
    * English. Null when there are fewer than three. */
   function wrongLines(c, line, rng) {
     var own = c.lines.slice(), rest = [];
-    all().forEach(function (o) { if (o.id !== c.id) rest = rest.concat(o.lines); });
+    all().forEach(function (o) { if (o.id !== c.id && (o.b || 'A1') <= (c.b || 'A1')) rest = rest.concat(o.lines); });
     var pools = [[own, 2], [rest, 3], [own, 3]];     // two from this conversation, the rest from others, then fill
     var out = [];
     function clash(l) {
@@ -162,7 +158,7 @@ window.ESConvo = (function () {
     var t = el('div', 'arc-stats-top');
     if (onBack) {
       var b = button('arc-back', '←', onBack);
-      b.setAttribute('aria-label', 'Volver');
+      b.setAttribute('aria-label', 'Back');
       t.appendChild(b);
     }
     t.appendChild(el('h2', null, title));
@@ -195,13 +191,15 @@ window.ESConvo = (function () {
     var mine = l.who === c.you;
     var b = el('div', 'cv-bubble ' + (mine ? 'cv-me' : 'cv-them'));
     var who = role(c, l.who);
-    b.appendChild(el('div', 'cv-who', /^you\b/i.test(who) ? 'Tú' + who.slice(3) : who));
-    b.appendChild(el('div', 'cv-es', textOf(l)));
+    b.appendChild(el('div', 'cv-who', who));
+    var tx = el('div', 'cv-es', textOf(l));
+    tx.setAttribute('lang', 'es');
+    b.appendChild(tx);
     b.appendChild(el('div', 'cv-en', l.en));
     if (i != null && hasClip(c, i)) {
       var sp = el('button', 'spk cv-spk', '🔊');
       sp.type = 'button';
-      sp.setAttribute('aria-label', 'Escuchar');
+      sp.setAttribute('aria-label', 'Listen');
       sp.addEventListener('click', function (e) {
         if (e && e.stopPropagation) e.stopPropagation();
         playToken++; lit(null);
@@ -245,7 +243,7 @@ window.ESConvo = (function () {
     c.lines.forEach(function (l, i) { var b = lineNode(c, l, i); bubbles.push(b); chat.appendChild(b); });
     w.appendChild(chat);
     if (c.lines.some(function (l, i) { return hasClip(c, i); })) {
-      var pa = el('button', 'arc-wtbtn cv-playall', '▶ ' + 'Escuchar todo');
+      var pa = el('button', 'arc-wtbtn cv-playall', '▶ ' + 'Play it all');
       pa.type = 'button';
       pa.addEventListener('click', function () { playAll(c); });
       w.appendChild(pa);

@@ -1,0 +1,143 @@
+{
+ "hear": {
+  "from": "p-noticia-television-a2",
+  "title": "Something on the news",
+  "kind": "news",
+  "speakersNote": "A person talks about something seen on television last night.",
+  "questions": [
+   {
+    "q": "What was the news item about?",
+    "options": [
+     "A new school near the river",
+     "A new park in the city centre",
+     "A new road to the airport"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is going to build it?",
+    "options": [
+     "The neighbours",
+     "The city council",
+     "A private company"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will the place have?",
+    "options": [
+     "A big lake with a café nearby",
+     "A market and a car park here",
+     "Trees and a children's play area"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why are the speaker and the neighbours happy?",
+    "options": [
+     "They will get work building it",
+     "There is no park near their homes",
+     "They live next to the old park here"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When will the work begin?",
+    "options": [
+     "Next month",
+     "Next year",
+     "Tomorrow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the speaker hope to do?",
+    "options": [
+     "Find a job at the new place",
+     "Move to another house soon",
+     "Take the children there"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-13-k1",
+  "title": "A short talk",
+  "brief": "Give your opinion, begin a short talk and answer questions about something you know. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Alguna pregunta?",
+    "en": "Any questions?",
+    "hints": [
+     "Sí, una pregunta",
+     "¿Sería posible",
+     "No, gracias"
+    ],
+    "model": [
+     {
+      "x": "¿Sería posible recuperar esa sesión?",
+      "en": "Would it be possible to make up that session?"
+     }
+    ]
+   },
+   {
+    "x": "¿Y tu familia?",
+    "en": "And your family?",
+    "hints": [
+     "Mi familia",
+     "Todos",
+     "Otro"
+    ],
+    "model": [
+     {
+      "x": "Mi familia es pequeña. Todos viven cerca y nos vemos cada domingo.",
+      "en": "My family is small. Everybody lives nearby and we see each other every Sunday."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Begin a short talk by saying you will talk about your family.",
+    "hints": [
+     "Hoy les voy a hablar",
+     "de"
+    ],
+    "model": [
+     {
+      "x": "Hoy les voy a hablar de mi familia.",
+      "en": "Today I'm going to tell you about my family."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "You are telling people about a restaurant. Say that you spent twenty minutes waiting.",
+    "hints": [
+     "Estuvimos",
+     "esperando"
+    ],
+    "model": [
+     {
+      "x": "Estuvimos veinte minutos esperando.",
+      "en": "We spent twenty minutes waiting."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that on the whole you would go back, but you would book ahead.",
+    "hints": [
+     "En conjunto",
+     "volvería"
+    ],
+    "model": [
+     {
+      "x": "En conjunto, volvería, pero reservando.",
+      "en": "On the whole I'd go back, but booking ahead."
+     }
+    ]
+   }
+  ]
+ }
+}

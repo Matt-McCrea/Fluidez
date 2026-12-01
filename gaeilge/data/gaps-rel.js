@@ -163,7 +163,7 @@ var items = [
 {"k":"rel","q":"Is duine é ___ (bí, present) an-mheas agam air.","a":"a bhfuil","o":["a bhfuil","atá","nach bhfuil","a mbeidh"],"e":"He's a person for whom I have great respect.","w":"Air points back, so the relative is indirect, with the dependent form: a bhfuil.","b":"B2","t":"ind"},
 {"k":"rel","q":"Labhair sí thar ceann na ndaoine ___ (leag, past) an chomhairle a dtithe.","a":"ar leag","o":["ar leag","a leag","nár leag","a leagfaidh"],"e":"She spoke on behalf of the people whose houses the council knocked down.","w":"Whose (a before the noun), so the relative is indirect: ar in the past, and séimhiú (l shows none).","b":"B2","t":"ind"},
 {"k":"rel","q":"Is conradh é ___ (bí, future) tionchar mór aige ar an gceantar.","a":"a mbeidh","o":["a mbeidh","a bheidh","nach mbeidh","a mbeadh"],"e":"It's a contract that will have a big influence on the area.","w":"Aige points back, so the relative is indirect: a and urú.","b":"B2","t":"ind"},
-{"k":"rel","q":"Níl aon chúis ann ___ (bí, would) eagla ort.","a":"a mbeadh","o":["a mbeadh","nach mbeadh","a mbeidh","a bhfuil"],"e":"There is no reason why you would be afraid.","w":"After cúis (for which) the indirect relative: a and urú.","b":"B2","t":"ind"}
+{"k":"rel","q":"Níl aon chúis ann ___ (bí, would) eagla ort.","a":"a mbeadh","x":["go mbeadh"],"o":["a mbeadh","nach mbeadh","a mbeidh","a bhfuil"],"e":"There is no reason why you would be afraid.","w":"After cúis (for which) the indirect relative: a and urú.","b":"B2","t":"ind"}
 ];
 for (var i = 0; i < items.length; i++) B.push(items[i]);
 if (typeof module !== "undefined" && module.exports) module.exports = items;

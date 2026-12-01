@@ -1,0 +1,182 @@
+{
+ "hear": {
+  "from": "p-clases-verano-verbos23",
+  "title": "Drop-off at the lake",
+  "kind": "conversation",
+  "speakersNote": "A mother, her daughter and a teacher meet at the start of a stay in the countryside.",
+  "questions": [
+   {
+    "q": "Where is the camp?",
+    "options": [
+     "On a mountain",
+     "By a lake",
+     "Near the sea"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the mother ask Valentina about?",
+    "options": [
+     "Her notebook and sports clothes",
+     "Her phone and her money",
+     "Her shoes and a towel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will the children do in the morning?",
+    "options": [
+     "Draw",
+     "Swim",
+     "Play football"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will they do in the afternoon?",
+    "options": [
+     "Sleep",
+     "Cook",
+     "Draw"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is the mother pleased with the afternoon plan?",
+    "options": [
+     "Valentina loves drawing",
+     "It is not expensive",
+     "It is close to home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two things will fill Valentina's day?",
+    "options": [
+     "Swimming and drawing",
+     "Reading and cooking",
+     "Dancing and singing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the mother sign?",
+    "options": [
+     "A paper of camp rules",
+     "A list of foods",
+     "A bill for the week"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-14-k1",
+  "title": "Short messages",
+  "brief": "Say a few things you might write in a message or a note. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Vienes a mi fiesta?",
+    "en": "Are you coming to my party?",
+    "hints": [
+     "Sí, ...",
+     "No puedo. ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, voy con mi hermana.",
+      "en": "Yes, I'm coming with my sister."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No puedo. Tengo que trabajar.",
+      "en": "I can't. I have to work."
+     }
+    ]
+   },
+   {
+    "x": "¿Ya comiste?",
+    "en": "Have you eaten yet?",
+    "hints": [
+     "Todavía no. ...",
+     "Sí, ya ..."
+    ],
+    "model": [
+     {
+      "x": "Todavía no. ¿Y tú?",
+      "en": "Not yet. And you?"
+     }
+    ],
+    "model2": [
+     {
+      "x": "Sí, ya comí.",
+      "en": "Yes, I've already eaten."
+     }
+    ]
+   },
+   {
+    "x": "¿Quieres que te ayude?",
+    "en": "Do you want me to help you?",
+    "hints": [
+     "Sí, ...",
+     "No, gracias, ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, por favor. Tengo mucho trabajo.",
+      "en": "Yes, please. I have a lot of work."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, gracias, ya terminé.",
+      "en": "No, thanks, I've already finished."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Send a text to a friend: you have arrived.",
+    "hints": [
+     "Ya ...",
+     "Hola, ..."
+    ],
+    "model": [
+     {
+      "x": "Ya llegué.",
+      "en": "I've arrived."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Tell someone at home you will be back at six.",
+    "hints": [
+     "Vuelvo ...",
+     "A las ..."
+    ],
+    "model": [
+     {
+      "x": "Vuelvo a las seis.",
+      "en": "I'll be back at six."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Leave a note: there is rice in the fridge.",
+    "hints": [
+     "Hay ...",
+     "En la ..."
+    ],
+    "model": [
+     {
+      "x": "Hay arroz en la nevera.",
+      "en": "There's rice in the fridge."
+     }
+    ]
+   }
+  ]
+ }
+}

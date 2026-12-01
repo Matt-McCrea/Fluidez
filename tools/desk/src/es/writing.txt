@@ -1,0 +1,646 @@
+// Writing at B2 and C1: the unit tasks, and which of the story tasks stay (keep), move (take) or get another length (len).
+// edit: an essay of the old course with its brief and plan in English. swap: words of its model.
+// task id | title | min max, then prompt:, plan:, model: (\n = new paragraph), check: label :: regex or @check key=value
+
+## b2-01
+keep: w-u42-01 w-u42-04 w-u42-12
+## b2-02
+keep: w-u42-10 w-u43-10 w-u43-11
+len: w-u42-10 80 150
+len: w-u43-11 90 160
+task u-b2-02 | Should people vote at sixteen | 160 240
+prompt: A newspaper asks its readers whether people should be able to vote at sixteen. Read "¿Debería votarse a los dieciséis años?" in this unit again, and answer with an argument of your own. Use at least one fact or opinion from the text and say where it comes from, answer the strongest point of the other side, and say how far you agree.
+plan: Say what you think in the first two sentences ; Give a source: según..., un estudio muestra que... ; Grant the other side a point, then answer it ; Use no creo que or no es que with the subjunctive ; End with a proposal
+model: Se discute otra vez si se debería votar a los dieciséis años, y en mi opinión la respuesta es sí, con condiciones. Según los defensores de la medida, quien ya trabaja y paga impuestos a esa edad debería poder opinar sobre cómo se gastan. El argumento me parece justo. Además, los jóvenes van a vivir más tiempo que nadie con las leyes que se aprueben hoy.\nQuienes se oponen sostienen que a los dieciséis años uno se deja influir con facilidad por la familia o por las redes. Es cierto que eso ocurre. Sin embargo, no creo que sea un problema solo de los jóvenes: muchos adultos votan lo mismo que sus padres toda la vida. No es que falte madurez, es decir, lo que falta es información.\nPor eso propongo que el cambio se haga poco a poco. Primero, que los colegios enseñen cómo funciona el Estado; después, que se vote a los dieciséis en las elecciones locales. Si sale bien, se podrá ampliar. En definitiva, desafortunadamente nadie aprende a votar sin votar.
+check: give a source: según, un estudio, el texto :: (?:según|un estudio|el (?:texto|artículo)|los (?:datos|expertos|defensores|críticos)|quienes)
+check: a contrast: sin embargo, no obstante, ahora bien :: @connectorFrom class=contraargumentativo minLevel=B1
+check: no creo que or no es que + subjunctive :: (?:no (?:creo|pienso|me parece) que|no es que) [^.]*
+check: rephrase: es decir, o sea, dicho de otro modo :: (?:es decir|o sea|dicho de otr[oa] (?:modo|manera)|en otras palabras)
+check: a word such as desafortunadamente, afortunadamente or necesariamente :: (?:des)?afortunadamente|necesariamente|lamentablemente|curiosamente|evidentemente|obviamente
+check: at least 8 sentences :: @minSentences n=8
+
+## b2-03
+keep: w-u43-02 w-u43-06 w-u43-09
+len: w-u43-02 80 160
+## b2-04
+keep: w-u44-02
+take: w-u43-04 w-u50-07
+len: w-u50-07 80 160
+task u-b2-04 | Mixed feelings about a move | 150 230
+prompt: A close friend has been offered the job of their dreams in another country. Write them a letter (tú). Say how glad you are and what makes you sad, admit something that surprises you about your own reaction, comfort them about a fear they have told you, and say what it was worth to have them near.
+plan: React first: me alegra que, qué bueno que ; Say what makes you sad or angry, and why ; Something surprising: me sorprende que, qué raro que ; Comfort them ; Close with what was worth it
+model: Querida Paula: cuando leí tu mensaje pegué un grito en plena oficina. ¡Qué alegría que te hayan escogido a ti entre tantos candidatos! Nadie se lo merece más. Te confieso, eso sí, que después me dio una tristeza enorme. Me duele que te vayas justo ahora, cuando por fin vivíamos en la misma ciudad. Me sorprende incluso que esté un poco brava, como si la empresa me hubiera robado algo mío.\nMe contaste que te da miedo que allá nadie te entienda. Tranquila: eso les pasa a todos al principio, y con el tiempo se supera. Llegaste a Bogotá sin conocer a nadie y a los tres meses saludabas a medio barrio. No te preocupes tanto por el idioma, que tú haces amigos hasta en la fila del banco.\nLamento que no hayamos viajado juntas a la costa, pero valió la pena cada tarde de café y de quejas. Ojalá encuentres allá una cocina con buena luz. Cuenta conmigo para lo que sea. Te abraza fuerte, Laura
+check: glad: me alegra que, qué alegría que, qué bueno que + subjunctive :: (?:me alegr[oa](?: mucho)?(?: de)? que|qué (?:alegría|bueno|bien|dicha) que)
+check: sad or sorry: me duele que, lamento que, siento que, me da tristeza :: (?:me duele que|me da (?:tristeza|pena|dolor|pesar)|lamento que|siento(?: mucho)? que|me entristece|me dio una tristeza)
+check: surprised: me sorprende que, qué raro que, me extraña que :: (?:me sorprende(?: \S+)? que|qué raro que|me extraña que|quién iba a pensar)
+check: comfort: no te preocupes, tranquila, eso se supera :: (?:no te preocupes|tranquil[oa]|no es para tanto|todo va a salir|se supera|ánimo|vas a ver)
+check: worth it: valió la pena, valer la pena :: val(?:ió|e|ió|er|drá|ía) la pena
+check: at least 9 sentences :: @minSentences n=9
+
+## b2-05
+keep: w-u45-04 w-u45-06 w-u45-08
+take: w-u44-10
+len: w-u45-04 80 160
+## b2-06
+keep: w-u46-02 w-u46-06 w-u46-08
+## b2-07
+keep: w-u47-02 w-u47-04 w-u47-12
+len: w-u47-02 80 160
+## b2-08
+keep: w-u48-04 w-u48-07 w-u48-15
+## b2-09
+keep: w-u49-05 w-u49-11
+take: w-u49-02 w-u48-13
+## b2-10
+keep: w-u50-08 w-u49-07
+take: w-u50-01 w-u50-05
+len: w-u50-01 80 160
+## b2-11
+keep: w-u50-03 w-u51-10
+take: w-u51-03
+task u-b2-11 | The day it all went wrong | 170 250
+prompt: Write a story of your own for a magazine with the title "El día en que todo salió mal". Tell it in five steps: the situation, the problem, what you tried, the moment it changed, and how it ended. Describe one person with a comparison and one place in detail.
+plan: Set the scene in the imperfect ; The problem: de repente, resulta que ; What you tried ; The turning point ; The ending and what you think now
+model: Era un viernes de diciembre y en la terminal de buses no cabía un alma. El salón olía a empanada y a ropa mojada; al fondo, debajo de un reloj parado, había una fila que daba la vuelta a la manzana. Yo iba para Pasto al matrimonio de mi hermana y llevaba el vestido de la novia en una bolsa.\nDe repente, cuando por fin llegué a la taquilla, resulta que mi bus había salido una hora antes. El vendedor, un señor callado y ancho como un armario, ni siquiera levantó la vista. Le rogué, llamé a tres empresas y hasta intenté convencer a un camionero, pero nada.\nYa me había sentado a llorar cuando una señora me preguntó qué me pasaba. Se lo conté todo. Al oír la palabra matrimonio, se rio y me dijo que su hijo manejaba un bus especial de músicos que iba justamente para allá.\nAl final viajé toda la noche entre trompetas, y la banda tocó gratis en la fiesta. Desde entonces, cada vez que pierdo un bus, pienso que a lo mejor viene otro mejor.
+check: the scene, in the imperfect :: @anyVerbInTense tense=imperfecto
+check: the problem: de repente, de pronto, resulta que :: (?:de repente|de pronto|resulta que|en esas|justo cuando)
+check: what had happened before, in the past perfect :: @anyVerbInTense tense=plusc
+check: a comparison: como un, como una, parecía :: (?:como una?\b|parecía)
+check: how it ended: al final, por fin, total que :: (?:al final|por fin|total que|finalmente|desde entonces)
+check: at least 9 sentences :: @minSentences n=9
+
+## b2-12
+keep: w-u51-01 w-u51-07 w-u51-12
+
+## b2-13
+keep: o-b2e-jornada-trabajo
+task u-b2-13 | A family photograph | 150 230
+prompt: A local museum is collecting old family photographs and wants a text with each one. Choose a photo of your own family, real or imagined. Say who each person is, what they were like, who or what the things in it were made by or for, and what most of the family thinks of it today.
+plan: Who is who: el hombre de..., la señora del... ; A detail between commas about two people ; Something made, taken or bought by someone (past participle + por) ; What someone was capable of, fed up with, in favour of ; What la mayoría de los primos or la familia says
+model: La foto, tomada por un fotógrafo de plaza en 1962, muestra a siete personas delante de una tienda de telas. El hombre del bigote es mi bisabuelo Rafael, dueño del negocio. La mujer del vestido oscuro es Ana, su segunda esposa, siempre seria en las fotos. Los dos niños de los zapatos blancos son mi abuelo y un primo suyo que después se fue para Venezuela.\nEn la mesa se ven unas tijeras de acero para sastres y un mantel bordado por las tías. Rafael era capaz de calcular el largo de una tela sin metro, pero estaba harto de vender a crédito. Ana, partidaria de ahorrar cada peso, no estaba interesada en que la tienda creciera.\nLa familia vendió el local en una de tantas crisis. La mayoría de los primos no conoció nunca a Rafael, pero todos guardan una copia de la foto. La mía está colgada en la cocina, y es difícil de explicar por qué la miro tanto.
+check: who someone is: el hombre de la barba, la mujer del vestido :: (?:hombre|mujer|señora?|niñ[oa]s?|muchach[oa]s?|jovene?s?|los dos niños) (?:de los|de las|de la|del) 
+check: a detail between commas :: ,[^,.]{4,},
+check: a past participle with por :: (?:[ai]d|rit|iert|uest|ech|ot)[oa]s? por
+check: an adjective with its preposition: capaz de, harto de, interesado en, partidario de, difícil de :: (?:capa(?:z|ces) de|hart[oa]s? de|interesad[oa]s? en|partidari[oa]s? de|difícil(?:es)? de|consciente[s]? de|dispuest[oa]s? a)
+check: mío, tuyo, suyo or nuestro after a noun or ser :: (?:mí[oa]s?|suy[oa]s?|tuy[oa]s?)\b
+check: la familia, la gente or la mayoría de as the subject :: (?:la familia|la gente|la mayoría de|la mitad de)
+edit: o-b2e-jornada-trabajo
+prompt: Argue for or against extending the four-day week, to the committee that has to decide. Your company has tried the four-day week for six months in one department only: yours. The board decides on Tuesday whether to extend it, and two of its five members voted against it the first time. Write the report (usted, ustedes). Your readers are in a hurry and have half made up their minds.
+plan: Say what worked, with a figure ; Admit the strongest objection and answer it ; Bring a fact nobody has mentioned ; End with a limited proposal they can vote on
+swap: coste => costo
+
+## b2-14
+keep: o-b2e-obra-vivienda
+task u-b2-14 | The place I would live | 150 230
+prompt: A magazine asks readers to describe two places: one that they know and that shaped them, and the one where they would live if they could choose. Join your sentences: "que" with and without commas, a preposition + "el que" or "quien", "donde", and "como". For the place you don't know yet, use the subjunctive.
+plan: The place you know: where it is, who lived there (indicative) ; A person from there, with de quien, con quien or en quien ; The place you're looking for (subjunctive) ; How you would live there: como quiera, donde pueda ; A last sentence that begins with Quien or El que
+model: Crecí en Honda, un pueblo donde hace calor hasta de noche. La casa en la que vivíamos, que era de mis abuelos, tenía un patio con dos palos de mango. Mi abuela, con quien pasaba las tardes, me enseñó a pescar como le había enseñado a ella su papá. Los vecinos que vivían cerca del río nos avisaban cuando subía el agua.\nAhora busco una ciudad que sea más fresca y donde no haya que tomar tres buses para todo. Necesito un sitio en el que pueda caminar, que tenga una biblioteca y que no cueste una millonada. No conozco a nadie que haya encontrado las tres cosas, pero sigo buscando. Iría adonde me dijeran, siempre que tuviera una ventana grande.\nAllí viviría como siempre he querido: con la puerta abierta, según la costumbre de mi abuela. Trabajaría donde pudiera y comería lo que diera la tierra. Quien ha crecido al lado de un río no necesita mucho más.
+check: a clause with que between commas :: , que [^,.]+,
+check: a preposition + el que, la que or quien :: (?:en|con|de|a|por|para) (?:(?:el|la|los|las) (?:que|cual|cuales)|quien(?:es)?)\b
+check: donde, twice :: (?<!¿)\bdonde\b[\s\S]*\ba?donde\b
+check: a place you don't know yet: que + subjunctive :: (?:busco|necesito|quiero|quisiera|prefiero|me gustaría|no conozco)[^.]* (?:que|donde) (?:no )?(?:me |le |se |nos )?(?:sea|tenga|quede|haya|esté|pueda|permita|cueste|dé|deje|ofrezca|sirva|huela|exista|viva|diga|quiera)
+check: como or según: how you live or lived :: (?:\bcomo (?:le|me|nos|siempre|quier|lo|se|yo|en)|según)
+check: a sentence that begins with Quien or El que :: (?:^|[.!?]\s+)(?:Quien(?:es)?|El que|La que)\b
+edit: o-b2e-obra-vivienda
+prompt: Write the letter of complaint about a building job delivered three months late and billed with extras you never authorised. You hired the firm with a delivery date of 30 June. They finished on 28 September, and the final bill has 9 million pesos of extras nobody told you about in writing. The firm still works in your neighbourhood and you don't want to go to court: you want the charge cancelled and the bathroom checked. Use usted throughout, and facts before opinions.
+plan: The facts first: dates, amounts, what was signed ; The argument: which clause was broken ; What you grant them ; What you ask for, in one sentence, with a deadline
+swap: 2.400 euros => 9.000.000 de pesos ; que desalojáramos la vivienda => que desocupáramos la vivienda
+
+## b2-15
+keep: o-b2e-moviles-educacion
+task u-b2-15 | Where my time goes | 150 230
+prompt: Keep an eye on your phone or your free time for a week and write the results up as an article for a magazine: how much goes on what (fractions and multiples), how often you do things, how you feel as you do them, and what you think of it. Finish with how you used to be and what you have become.
+plan: The figures: la mitad de, un tercio de, el doble que ; How often: a menudo, rara vez, diariamente ; How you do it, with an adjective or an adverb ; Your view: personalmente, en cuanto a ; The change: me volví, me puse a, me quedé
+model: Durante una semana anoté cada minuto que pasé mirando el celular, y los resultados me dejaron preocupado. La mitad del tiempo se me fue en videos que ya no recuerdo. Un tercio lo gasté en mensajes, y apenas una quinta parte en algo útil. El domingo lo usé el triple que cualquier otro día.\nMiro la pantalla diariamente antes de levantarme y, muy a menudo, mientras como. Rara vez la apago del todo. Lo peor es que casi siempre la miro distraído, sin buscar nada: simplemente la tengo ahí al lado. Dos días después de empezar el experimento dejé el aparato en la cocina, y esa noche dormí tranquilo.\nPersonalmente, no creo que la solución sea tirar el teléfono. En cuanto al trabajo, lo necesito. Pero antes leía diez libros al año y ahora me he vuelto incapaz de terminar uno. Esta mañana me puse a leer en el bus y aguanté tres paradas. Poco a poco: cualquiera puede empezar con cinco minutos.
+check: a fraction: la mitad, un tercio, una quinta parte :: (?:la mitad|un tercio|un cuarto|parte (?:del?|de la|en)|dos tercios|quinta parte)
+check: a multiple: el doble, el triple, veces más :: (?:el doble|el triple|veces (?:más|menos))
+check: how often: a menudo, rara vez, diariamente :: (?:a menudo|rara vez|raramente|diariamente|semanalmente|frecuentemente|habitualmente|de vez en cuando)
+check: cualquier or cualquiera :: cualquiera?\b
+check: your view: personalmente, en cuanto a :: (?:personalmente|en cuanto a)
+check: a change: volverse, ponerse, quedarse, hacerse :: \b(?:me|se|nos) (?:he |ha |hemos )?(?:v(?:olv|uel)|p(?:us|on|uest)|qued|hic|hizo|hech)[a-záéíóú]*
+edit: o-b2e-moviles-educacion
+prompt: Take your turn in the staff room debate: a colleague has proposed banning phones outright. She has just defended a total ban, with good figures, and she is right about almost everything. You disagree with the measure, but you are going to work with her for the rest of the year.
+plan: Take up what she said and show that you understood it ; Soften before you disagree ; Disagree with the argument, not the person ; Add something new: an alternative that can be tested
+swap: muchos centros => muchos colegios ; en el claustro anterior => en la reunión anterior ; durante un trimestre => durante un bimestre
+
+## b2-16
+keep: o-b2e-pisos-turisticos-economia
+task u-b2-16 | Advice to a new colleague | 150 230
+prompt: Someone is taking over a job you know well, or a job you invent. Write them a handover letter (tú). Say what you were told to do when you arrived, what you regret not having done, and give advice and invitations with commands. Use infinitives, gerunds and past participles where Spanish prefers them.
+plan: On arriving: al + infinitive ; What they recommended to you: recomendar, permitir, invitar a ; What you regret: por no haber... ; Commands: advice, an invitation, a warning ; Dicho esto, to close
+model: Hola, Camilo: me pidieron dejarte unas notas antes de irme. Al llegar a esta oficina, hace seis años, la directora me recomendó escuchar más y hablar menos. No le hice caso, y me arrepiento de no haberlo hecho. Perdí meses discutiendo con un proveedor que, habiendo trabajado aquí veinte años, lo sabía todo.\nAprende los nombres de los vigilantes y salúdalos siempre. Revisa las cuentas los viernes, estando el edificio vacío, porque los lunes es imposible. No firmes nada sin leerlo dos veces: yo tuve que disculparme una vez por haber aprobado una factura pagada el mes anterior. Encontrarás los contratos guardados con llave; pídele la copia a Marta.\nDicho esto, no te asustes. Ven a almorzar con nosotros los jueves y prueba el ajiaco de la esquina. La gente te va a permitir equivocarte si preguntas a tiempo. Y llámame cuando quieras: prefiero contestar diez preguntas a enterarme del incendio por las noticias.
+check: al + infinitive :: \bal \S+[aeií]r(?:me|se|te|lo|la|nos|le|los)?\b
+check: no haber or haber + participle after a preposition :: (?:por|de|sin|tras|después de) (?:no )?haber(?:lo|la|me|te|le|se)? ?\S*
+check: a gerund :: \b[a-záéíóú]{2,}(?:ando|iendo|yendo)(?:me|te|se|lo|la|le|los|las|nos)?\b
+check: recomendar, permitir or invitar a + infinitive :: (?:recom[a-záéíóú]+|permit[a-záéíóú]+|invit[a-záéíóú]+(?: \S+)? a) [a-záéíóú]+r(?:me|te|se|lo|la)?\b
+check: a negative command: no + subjunctive :: \bno (?:te |lo |la |me )?[a-záéíóú]+(?:es|as)\b
+check: dicho esto :: dicho (?:esto|eso)
+edit: o-b2e-pisos-turisticos-economia
+prompt: Write to the mayor on behalf of your neighbourhood association about the bylaw on tourist flats. The council votes on it next month. Your association is not asking for a ban: half the shops in the area live on tourism. It asks for three concrete things, and the figures behind them are the city's own, which is what makes them hard to answer. Use usted.
+plan: Say who is writing and about what ; Grant what the city is right to defend ; The figures and where they come from ; What you ask for, as points that can be voted on
+swap: que se someterá a pleno => que se someterá a votación en el concejo ; ordenanza => norma ; pisos turísticos => apartamentos turísticos ; el alquiler de larga duración => el arriendo a largo plazo ; propio ayuntamiento => propia alcaldía
+
+## b2-17
+keep: o-b2e-suministro-servicios
+task u-b2-17 | The accident at the party | 150 230
+prompt: Tell a friend (tú) the story of a small disaster at a party: something that broke, got lost or was forgotten. Include what people said, asking again in surprise and looking for agreement, compare two people with animals or things, and say who was not to blame.
+plan: When and where, with the words of a story: aquel día, dos días antes ; The accident, with se me or se nos ; The surprised questions: ¿Que hiciste qué? ; Two comparisons: como una tortuga, como un tomate ; Who did it: yo no fui, a mí no me...
+model: No me lo vas a creer. El sábado era el cumpleaños de mi suegra y dos días antes le habíamos comprado un jarrón carísimo. Yo lo llevaba en las manos, y allí, en plena escalera, se me resbaló. ¡Se me rompió en mil pedazos! Mi esposa se quedó de piedra. ¿Que se te rompió qué?, gritaba su hermano desde abajo, lento como una tortuga, porque nunca entiende nada a la primera.\nYo me puse como un tomate. Le dije: si yo no fui, fue el perro, que se me metió entre las piernas. ¿Verdad que ese perro está como una cabra? Nadie me ayudó. A mi cuñado se le salió la risa, a los niños también, y a mí me dolía todo.\nEntonces apareció mi suegra, miró el suelo y preguntó: ¿no les parece que era un jarrón horrible? Resulta que ya tenía tres iguales. Ese día supe que aquella señora, fuerte como un toro y seria como un juez, también sabía perdonar.
+check: an accident with se me, se te, se le or se nos :: \bse (?:me|te|le|nos|les) [a-záéíóúñ]+
+check: asking again in surprise: ¿Que...? :: ¿Que\s[^?]+\?
+check: looking for a yes: ¿Verdad que...?, ¿No crees que...?, ¿no les parece que...? :: ¿(?:verdad que|no (?:crees|te parece|les parece|cree|creen|le parece) que)
+check: two comparisons :: (?:(?:como una? [a-záéíóúñ]+|de piedra)[\s\S]*?){2}
+check: a story's time words: aquel día, entonces, dos días antes, al día siguiente :: (?:aquel|aquella|entonces|antes|después|siguiente)
+check: yo, tú, él or a mí, for contrast :: \b(?:yo no|yo me|yo lo|a mí|a él|a ella|fui yo|fue él)\b
+edit: o-b2e-suministro-servicios
+prompt: Write the complaint to the electricity company: five months billed on estimated readings. The meter is on the landing and nobody has ever been stopped from reading it. The five bills are estimated from what the last tenant used, twice as much as you, and each one carries the error on. You want new bills, your money back and a reading in person. Use usted.
+plan: Say which contract, which months, which bills ; Facts that can be checked before any opinion ; Grant what isn't their fault ; The rule that obliges them and its deadline ; What you ask for, with a date
+swap: desde el rellano => desde el pasillo ; cambio de comercializadora => cambio de titular
+
+## b2-18
+keep: o-b2e-garantia-compras
+task u-b2-18 | The food of my country | 150 230
+prompt: Write for a travel magazine about food and drink in your country: what people like in general, the best and the worst thing about eating there, a dish described in detail, and a notice you might see in the window of a restaurant. Choose each time between el, un, lo and nothing at all.
+plan: In general: el pan, los irlandeses, la gente ; Lo mejor and lo peor ; A dish or a drink described with un, una + adjective ; An exclamation: ¡Hacía un frío! ; A notice with no article: Se busca cocinero
+model: El pan es la comida más importante de Irlanda, aunque los turistas crean que es la papa. Lo mejor de comer allá es la mantequilla: una mantequilla amarilla y salada que se pone en todo. Lo peor, para un colombiano, es la falta de fruta.\nA los irlandeses les encanta el té. Toman té a todas horas, y nadie entiende el porqué. Yo prefiero el café, pero en un pueblo de Cork me sirvieron un té oscuro, un té de verdad, y cambié de opinión. ¡Hacía un frío! En la mesa había sopa, pan caliente y un salmón que se deshacía con mirarlo.\nEn la ventana vi un aviso: Se necesita mesero con paciencia. Entré, y el dueño me explicó que grandes cambios se avecinaban en el restaurante: su esposa iba a dar clase en la universidad y él no tenía interés alguno en cocinar solo. Buscaba a alguien, uno que supiera hacer sopa. Lo de ser mesero lo pensé tres segundos.
+check: things in general with el, la, los or las: les encanta el té :: (?:(?:encanta|interesa|prefier[a-z]+|prefiero|adoran?|toman)n? (?:el|la|los|las) |(?:El|La|Los|Las) [a-záéíóúñ]+ (?:es|son|se) )
+check: lo mejor and lo peor :: lo mejor[\s\S]*lo peor|lo peor[\s\S]*lo mejor
+check: a substance or feeling described with un or una :: \buna? (?:té|café|agua|pan|sopa|vino|cerveza|mantequilla|queso|leche|aceite|arroz|carne|chocolate|frío|calor|hambre|salsa|jugo|caldo)
+check: an exclamation with un or una :: ¡[^!]*\buna? [^!]*!
+check: a notice with no article: Se busca, Se necesita :: se (?:busca|necesita|solicita|vende)n? [a-záéíóúñ]+
+check: alguno after a noun, or a phrase such as dar clase, tener lugar :: (?:algun[oa]\b|dar clase|tener lugar|tuvo lugar|hacer noche|hace ruido|hacer ruido|tener carro|da miedo|daba miedo)
+edit: o-b2e-garantia-compras
+prompt: Claim the warranty the shop has refused on a laptop that died at fourteen months. It cost three and a half million pesos, you bought it in January, and it died fourteen months later. The repair service says motherboard and misuse. It has had no knock and no liquid, and their own report mentions no damage from outside. The legal warranty is three years. Use usted.
+plan: The purchase: date, price, invoice ; What failed and what the repair service said ; Why that can't be right, from their own report ; What they did well ; Ask for repair or replacement, in one sentence
+swap: adquirí en su establecimiento => adquirí en su almacén ; por importe de novecientos euros => por valor de tres millones y medio de pesos ; en tienda => en el almacén ; sin coste => sin costo
+
+## b2-19
+keep: o-b2e-comedor-alimentacion
+task u-b2-19 | Sell something old | 140 220
+prompt: You are selling three old things on the internet: one of wood or metal, one of cloth, and one that makes a sound. Write an advertisement that is honest: what each one is made of, its shape and colour, how heavy it is, how it feels, its stains and marks, what it sounds like, and what it was used for.
+plan: One paragraph for each thing ; Material, shape, colour, weight ; How it feels: liso, áspero, rugoso ; Its faults, said plainly ; The sound ; How to see it
+model: Vendo una mesa de roble redonda, de unos ochenta centímetros. La madera es maciza y resistente, y pesa bastante: hacen falta dos personas para cargarla. Por encima está lisa, pero las patas se sienten un poco ásperas al tacto. Tiene una mancha oscura de café que no sale con nada.\nTambién ofrezco una cobija de lana gris claro, tejida a mano. Es gruesa, suave por un lado y rugosa por el otro. Está limpia y seca, aunque algo arrugada, porque lleva años doblada en un baúl. Los bordes, eso sí, están desteñidos por el sol.\nPor último, un radio de los años sesenta, de plástico rojo y forma rectangular. Es frágil: no lo deje caer. Al encenderlo se oye un zumbido y hay que subirle el volumen, pero a lo lejos, de noche, suena como una orquesta. A simple vista se le nota un rayón en un lado. Quien lo quiera ver puede venir cualquier tarde.
+check: what things are made of: de madera, de lana, de plástico :: \bde (?:madera|roble|hierro|metal|acero|lana|algodón|cuero|seda|plástico|vidrio|cobre|lino|piel|cerámica|barro|plata|bronce|aluminio|cartón|mármol|pino)
+check: how it feels: liso, áspero, rugoso, suave :: (?:lis[oa]|ásper[oa]|rugos[oa]|suave|blando|blanda|dur[oa]|arrugad[oa]|resbalos[oa])
+check: shape and colour :: (?:redond|cuadrad|rectangular|ovalad|forma de|triangular|alargad)[\s\S]*(?:claro|oscuro|roj|azul|verde|gris|negr|blanc|marrón|café|amarill)|(?:claro|oscuro|roj|azul|verde|gris|negr|blanc|marrón|café|amarill)[\s\S]*(?:redond|cuadrad|rectangular|ovalad|forma|triangular|alargad)
+check: weight or resistance: pesa, ligero, pesado, frágil, resistente :: (?:pes[ao]|liger|livian|frágil|resistente|maciz)
+check: a fault: mancha, rayón, desteñido, roto, sucio :: (?:manch|ray(?:ón|ad)|desteñid|rot[oa]|suci|grieta|golpe|desgastad|oxidad)
+check: the sound: suena, se oye, zumbido, ruido, volumen :: (?:suena|sonido|se oye|zumbido|ruido|volumen|chirr|crujid|cruje)
+edit: o-b2e-comedor-alimentacion
+prompt: Take your turn: a colleague wants every processed product out of the school canteen at once. She is right about the problem and her figures are good. But the school tried it three years ago: half the children stopped eating and the other half brought snacks from home. You disagree with the method, not the aim, and you work with her every day.
+plan: Grant the problem without reservations ; Put her proposal in your own words before you answer it ; Say what already happened, and how far it counts ; Name the cause nobody has touched ; Propose something measurable, in stages
+swap: hace tres cursos => hace tres años ; tiempo del claustro => tiempo de los profesores
+
+## b2-20
+keep: o-b2e-polideportivo-ocio
+task u-b2-20 | How to find us | 140 220
+prompt: Friends who have never been there are going to spend a weekend at a house in the country without you. Write them everything they need (ustedes): how to get there and where to turn, where each thing is, what to pull, push or put in order, what to do if something moves or gets stuck, and where the house and its furniture come from.
+plan: The road, step by step ; At the door: what to push, pull or turn ; Where things are: al fondo, boca abajo, a lo largo de ; A warning ; Where it all comes from
+model: Al salir del pueblo, sigan derecho y, después del puente, giren a la izquierda. La carretera va a lo largo del río; no se alejen de él hasta ver una cerca azul. Parqueen enfrente de la casa, al lado del corral, y acérquense a pie, porque el perro de don Simón desconfía de los carros.\nPara abrir, empujen la puerta hacia adentro y tiren del cerrojo al mismo tiempo. Las llaves del agua están al fondo, detrás de la nevera. Los platos están boca abajo en el estante de arriba, y las cobijas, en orden de tamaño, en el baúl que hay al pie de la cama. Si la ventana de atrás se atasca, no la muevan: quédense quietos y denle un golpe suave desde afuera.\nNo se sienten en la silla de la entrada, que se inclina hacia un lado. La casa la construyó mi abuelo, que venía de Santander. Los muebles proceden del mismo taller, y el piano, aunque parezca mentira, lo subieron cuatro hombres a pie.
+check: commands for a group: sigan, giren, empujen :: \b(?:sigan|giren|doblen|tomen|empujen|tiren|suban|bajen|crucen|parqueen|estacionen|pasen|abran|cierren|acérquense|dejen|pongan|no se [a-z]+n)\b
+check: where things are: al fondo, enfrente de, al lado de, detrás de, a lo largo de :: (?:(?:al fondo|enfrente|al lado|detrás|delante|encima|debajo|a lo largo|al pie|en medio|arriba|abajo|a la (?:derecha|izquierda)|alrededor)[\s\S]*?){4}
+check: getting closer or further: acercarse, alejarse :: (?:ac[eé]rqu|alej)
+check: push, pull or move: empujar, tirar, jalar, mover, girar :: (?:empuj|tir[ea]n|jal[ea]|muev|mov|gir)
+check: how something is placed: boca abajo, de pie, inclinado, en orden :: (?:boca (?:abajo|arriba)|de pie|inclin|en orden|acostad|parad|de lado|quiet)
+check: where it comes from: venir de, proceder de, ser de origen :: (?:ven[ií][a-z]* de|vien[ea]n? de|proced|proven|origen|originari)
+edit: o-b2e-polideportivo-ocio
+prompt: Argue against closing the municipal sports centre, to the councillors who worked out its cost. It loses 480 million pesos a year, and that is true. It also gets forty-two thousand visits a year, nearly all of them under sixteen or over sixty-five. The report measures the cost per hour open and not per user. The private alternative is eleven kilometres away.
+plan: Admit the loss, with the exact figure ; Show what the report measures and what it doesn't ; Who ends up paying the saving ; Change the question: a profit or a service ; Propose a middle way and a date
+swap: ciento veinte mil euros el año pasado, según el propio informe de intervención => cuatrocientos ochenta millones de pesos el año pasado, según el propio informe de la alcaldía ; el coste => el costo ; cuarenta euros al mes => ciento sesenta mil pesos al mes ; hasta el pleno de diciembre => hasta la sesión de diciembre ; El cierre del polideportivo => El cierre del centro deportivo
+
+## b2-21
+keep: o-b2e-cuidado-relaciones
+task u-b2-21 | A report on a course | 150 230
+prompt: You have just finished a course (a language, cooking, first aid). The school asks for a report on it. Say what it is suitable for and for whom, what was right and what was wrong in the materials, what matters most and what is normal, what interested you and what bored you, and give one general judgement and one particular.
+plan: En general, then en particular ; Suitable: ser adecuado para, acostumbrarse a ; Mistakes and accuracy ; What matters: lo importante es que, es normal que ; Interest and boredom ; A recommendation
+model: En general, el curso es adecuado para personas que ya cocinan un poco; para un principiante no resulta conveniente, porque nadie explica lo básico. A mí me costó acostumbrarme al horario, que era de seis a nueve de la noche, pero el grupo valía la pena.\nEl manual contiene varios errores. En concreto, las cantidades de la página doce no son exactas: con esa sal, el arroz queda incomible. Es normal que haya equivocaciones en una primera edición, pero lo importante es que se corrijan. Todas las recetas tienen la misma característica: una lista larga y muy pocas explicaciones.\nMe interesaron sobre todo las clases de panadería, porque la profesora despierta la curiosidad de cualquiera. En cambio, me aburrí en la parte de higiene; leer un reglamento en voz alta no motiva a nadie. En particular, recomendaría que esa clase se hiciera en la cocina y que cada alumno practicara. Aun así, en conjunto, acertaron en lo fundamental: salí con ganas de cocinar.
+check: en general and en particular or en concreto :: en general[\s\S]*en (?:particular|concreto)
+check: suitable or not: adecuado, apropiado, conveniente :: (?:adecuad|apropiad|convenien|ideal para|sirve para)
+check: mistakes: error, equivocación, correcto, exacto, corregir :: (?:error|equivoc|correct|corrij|corrig|exact|precis)
+check: what matters: lo importante es que, es fundamental que, es normal que :: (?:lo (?:importante|fundamental|esencial|principal) es|es (?:importante|fundamental|normal|lógico|natural) que)
+check: interested or bored: me interesó, me aburrí, motiva :: (?:interes|aburr|motiv|curiosidad)
+check: at least 9 sentences :: @minSentences n=9
+edit: o-b2e-cuidado-relaciones
+prompt: Answer your sister: she wants to move your father into a care home, and you disagree. She has done it alone for two years, and nobody disputes that. But what changed in January is not your father: it's the night shift she has been given. There is help at home that nobody has asked for yet, and it takes three months. You are still going to be her brother or sister after this conversation (tú).
+plan: Recognise what she has done, with no but ; Name what has really changed ; Separate the two problems ; The option nobody has tried, and its drawback ; Promise something yourself
+swap: En cuanto a la residencia => En cuanto al hogar geriátrico ; por qué la planteas ahora => por qué lo planteas ahora ; y no vuelvo a discutirte la residencia => y no vuelvo a discutirte lo del hogar
+
+## b2-22
+keep: o-b2e-apellidos-identidad
+task u-b2-22 | The business that failed and came back | 150 230
+prompt: Tell the story of a small business, real or invented, for a radio programme: how it began, what they pretended or dreamed, how it failed, what things cost and what was sold off, what turned out useless and what turned out useful, and what it has become. Say whether it was easy.
+plan: The dream: soñar con, imaginar, hacerse realidad ; Success and failure ; Prices: caro, barato, en oferta, invertir ; Useful and useless ; What it has become: convertirse en, llegar a ser
+model: Doña Elvira soñaba con una librería, y en 2009 su sueño se hizo realidad: invirtió todos sus ahorros en un local de la calle 45. Al principio fingía que todo iba bien. Les decía a los vecinos que vendía muchísimo, pero era mentira: los libros resultaban caros y la gente entraba solo a mirar.\nEn dos años la librería fracasó. Elvira puso los libros en oferta, a mitad de precio, y vendió los estantes por casi nada. Lo único que nadie quiso fue una vieja máquina de hacer café, porque parecía inservible. Su sobrino la arregló en una tarde. No fue fácil, pero aquel aparato inútil le salvó el negocio.\nCon el café llegaron los clientes, y con los clientes volvieron los libros. Todo se complicó otra vez en la pandemia, aunque un fondo de los vecinos facilitó las cosas. Hoy el local se ha convertido en el mejor café del barrio, y Elvira ha llegado a ser casi famosa. Dice que fracasar le salió barato.
+check: dream or pretend: soñar, imaginar, fingir, hacerse realidad :: (?:soñ|sueñ|imagin|fing|invent|hacerse realidad|hizo realidad)
+check: success or failure: fracasar, tener éxito, triunfar, lograr :: (?:fracas|éxito|triunf|logr|quebr)
+check: money: invertir, caro, barato, en oferta, a mitad de precio :: (?:inver?t|invirt|car[oa]s?\b|barat|oferta|precio|rebaj)
+check: useful or useless: útil, inútil, servir, inservible :: (?:útil|inútil|serv[ií]|sirv|inservible)
+check: what it has become: convertirse en, llegar a ser :: (?:convert|convirt|lleg[a-záéíóú]+ a ser)
+check: easy or hard: fácil, difícil, complicarse, facilitar :: (?:fácil|difícil|complic|facilit|sencill)
+edit: o-b2e-apellidos-identidad
+prompt: Write the letter to the editor on the law that lets parents choose the order of their children's surnames. It has been in force for years and people still argue about it as if it were new. The arguments against it are about paperwork; the resistance isn't. Your readers are divided in two equal halves.
+plan: Say exactly what the law says ; Grant the real cost in paperwork ; Compare it with an earlier reform nobody disputes now ; Name what really makes people uncomfortable ; End on that difference
+
+## b2-23
+keep: o-b2e-recomendacion-caracter
+task u-b2-23 | The event that had to change | 150 230
+prompt: You organised an event for your neighbourhood or company and something unexpected happened. Write the report for next year's organisers: what was essential and what wasn't, who came and who was missing, what had to be cancelled, set up or removed, what ran at the same time as what, what was left over, and what they should do in advance.
+plan: What was needed: es imprescindible que, hace falta ; What happened by chance, and when ; Who came and who was missing ; Cancelled, set up, removed ; Left over and sold out ; In advance next time
+model: La feria del barrio estaba prevista para el 14 de junio, y todo se había organizado con mucha anticipación. Asistieron unas trescientas personas, pero faltaron dos de los músicos, que no avisaron. Por casualidad, uno de los vecinos tocaba el acordeón y nos salvó la tarde.\nA las cuatro cayó un aguacero inesperado. Mientras unos quitaban las mesas, otros instalaban las carpas, y al mismo tiempo hubo que cancelar la carrera de los niños. Fue inevitable. Los tamales se agotaron en una hora; en cambio, sobraron ciento veinte gaseosas, que todavía están disponibles en el salón comunal.\nPara el año entrante, es imprescindible que haya un plan por si llueve. No es indispensable alquilar una tarima, porque la de este año causó más problemas que ventajas. Hace falta reservar las carpas con dos meses de antelación y confirmar a los músicos por adelantado. Esta feria se repite cada junio desde 1998, y conviene que siga siendo una costumbre estable, no una sorpresa.
+check: essential: es imprescindible, indispensable, hace falta que, es necesario que :: (?:imprescindible|indispensable|hace falta|es necesario|esencial|inevitable)
+check: by chance or unexpected :: (?:por casualidad|inesperad|de repente|casualmente|sin querer|ocurri)
+check: who came: asistir, faltar :: (?:asist|falt)
+check: cancel, set up, remove: cancelar, instalar, montar, quitar :: (?:cancel|suspend|instal|mont|quit)
+check: left over or sold out: sobrar, agotarse, disponible :: (?:sobr[aó]|agot|disponible|queda)
+check: in advance: con anticipación, con antelación, por adelantado :: (?:anticipación|antelación|por adelantado|de antemano)
+check: at the same time: mientras, al mismo tiempo, a la vez :: (?:mientras|al mismo tiempo|a la vez|entretanto)
+edit: o-b2e-recomendacion-caracter
+prompt: Write the reference letter for a former colleague, including the thing she is not good at. For four years she worked under you, on the cases other people could not solve. She is the best you have had in that post. She is also slow to ask for help, and the job she wants is team work. A letter that only praises won't help her: whoever reads it has read fifty. Use usted.
+plan: How long you worked together, and in what post ; What the post really required ; One real episode instead of adjectives ; The reservation, said plainly, and how she corrected it ; Recommend her, and offer to say more
+
+## c1-01
+keep: w-u52-04 w-u52-09 w-u52-12
+task u-c1-01 | Two readings of one text | 160 260
+prompt: Read "¿A quién beneficia realmente una cuota?" in this unit again. The businesswoman it quotes has asked for a right of reply. First sum the writer's argument up fairly in one paragraph, without judging it. Then write the businesswoman's reply in a second paragraph, formal and firm: what she would have accepted, what she still denies, and what she would do if she were in charge.
+plan: Report the argument: sostiene que, reconoce que ; Keep your own opinion out of the first paragraph ; The reply: grant one point ; Say what would have had to happen: si se hubiera..., habría... ; End with a proposal in the conditional
+model: El autor sostiene que el mérito no explica por sí solo quién ocupa las juntas directivas. Según él, durante décadas hubo mujeres tan preparadas como los hombres, y sin embargo el filtro lo habían formado siempre ellos. Apoya su tesis en un informe europeo: donde se adoptaron cuotas, los mandos medios cambiaron más en cinco años que en las dos décadas anteriores. Reconoce, eso sí, que una cuota puede darle un puesto a alguien menos preparado.\nSeñor director: Lamento que mi frase se haya leído como un desprecio. Si se me hubiera preguntado, habría matizado que no niego el filtro que describe su columnista; lo padecí durante años. Lo que discuto es que una ley lo corrija. Si bien las cifras son sólidas, no demuestran que las mujeres nombradas hayan podido decidir algo. Si dependiera de mí, publicaría los criterios de cada ascenso y obligaría a justificarlos por escrito. Quizá entonces nadie tuviera que preguntarse si llegó por la cuota. Yo no querría que mis hijas heredaran esa duda.
+check: report the argument: sostiene, afirma, reconoce, según :: (?:sostiene|afirma|reconoce|argumenta|señala|admite|defiende)[\s\S]*(?:según|reconoce|admite|señala|concede|añade)
+check: si + hubiera, with habría or hubiera :: si (?:\S+ ){0,4}hubier[a-zá]+ [\s\S]*(?:habría|hubiera)
+check: a wish or proposal with si + imperfect subjunctive and the conditional :: @anyVerbInTense tense=condicional
+check: a contrast of C1 level: si bien, ahora bien, con todo :: @connectorFrom class=contraargumentativo minLevel=B2
+check: a subjunctive after a feeling or a doubt: lamento que, no creo que, quizá :: (?:lamento que|siento que|me duele que|no creo que|dudo que|quizás?\b|tal vez)
+check: two paragraphs :: \S\s*\n+\s*\S
+
+## c1-02
+keep: w-u53-03 w-u53-05 w-u53-11
+task u-c1-02 | Letter to a retracted researcher | 160 260
+prompt: Read "El estudio que había que retirar" in this unit again. You are the editor of the journal. Write to the main researcher (usted): tell him what the inquiry found, what must have happened according to you, what he has to do now and by when, what he is allowed to do and what he is not. Keep guesses and facts apart.
+plan: The facts, with the source ; Your guesses: debe de haber, habrán sido, probablemente ; What has to be done: deberá, se le ruega que, es preciso que ; What is permitted and what isn't ; A last courteous line
+model: Estimado doctor: Le escribo para comunicarle las conclusiones de la investigación interna sobre su estudio. El informe confirma dos hechos: se excluyeron pacientes sin justificación estadística y varias cifras de las tablas no coinciden con los datos originales. Usted atribuye las irregularidades a errores de sus colaboradores. Es posible que así haya sido; no obstante, alguien debe de haber revisado aquellas tablas antes de enviarlas, y ese alguien difícilmente habrá sido un estudiante.\nComo el artículo se citó en más de doscientas publicaciones, es preciso que la retractación aparezca en el próximo número. Le ruego, por lo tanto, que nos remita antes del día quince los datos completos y una declaración firmada por todos los autores. Podrá usted adjuntar sus objeciones, que se publicarán sin cortes. No se le autoriza, en cambio, a presentar nuevos artículos mientras la investigación siga abierta, ni a ponerse en contacto con los evaluadores.\nEntiendo que la noticia le resulte dolorosa. Habría preferido escribirle en otras circunstancias. Atentamente, la directora de la revista
+check: usted throughout :: @avoidsPerson person=tú
+check: a guess: debe de haber, habrá sido, es posible que, probablemente :: (?:deb(?:e|ió|en) de|habrá[ns]? |es posible que|probablemente|quizás?|tal vez)
+check: an obligation: es preciso que, deberá, se le ruega que, le ruego que :: (?:es (?:preciso|necesario) que|deberá|ruego|se le (?:ruega|solicita|exige)|tendrá que)
+check: permission given and refused :: (?:podrá|se le (?:permite|autoriza)|puede usted)[\s\S]*(?:no (?:se le|podrá|puede|está)|queda prohibido)|(?:no (?:se le|podrá|puede|está)|queda prohibido)[\s\S]*(?:podrá|se le (?:permite|autoriza))
+check: se for the procedure: se excluyeron, se publicará :: @sePassive
+check: a contrast: no obstante, ahora bien, si bien :: @connectorFrom class=contraargumentativo minLevel=B2
+
+## c1-03
+keep: w-u53-01 w-u53-04 w-u53-08
+len: w-u53-01 110 220
+task u-c1-03 | Two ways to decide | 180 270
+prompt: Read "El alcalde que dijo que no" and "Cuarenta vecinos elegidos por sorteo" in this unit again. A citizens' forum asks you what the two cases have in common and what they show about who should decide. Bring the two together in one text: report what each one says without making it yours, soften your conclusions, and say what cannot be known yet.
+plan: The question that joins the two cases ; The first case, reported: según, al parecer ; The second, with its critics ; What they have in common ; A conclusion, softened: cabe pensar, hasta cierto punto
+model: Los dos casos plantean, en el fondo, la misma pregunta: quién conoce de verdad lo que se decide en una ciudad. En el primero, un alcalde retiró una autopista que llevaba dos años defendiendo. Según él mismo admitió, el informe que advertía del daño a un acuífero llevaba meses en su escritorio sin que nadie lo leyera. En el segundo, cuarenta vecinos elegidos por sorteo destinaron el dinero, contra todo pronóstico, al alcantarillado de los barrios más pobres.\nAl parecer, en ambos casos bastó con que alguien leyera los datos sin pensar en las elecciones. Cabe pensar, por lo tanto, que el problema no era la falta de información, sino la falta de tiempo o de interés para mirarla. Ahora bien, conviene no exagerar. Los críticos del sorteo señalan que los técnicos pudieron haber elegido de antemano lo que se discutía, y del alcalde se dice que podría cambiar de opinión otra vez.\nHasta cierto punto, pues, los dos ejemplos se corrigen entre sí: un político que escucha y unos vecinos que deciden se necesitan. Si eso funcionaría a gran escala, hoy por hoy, nadie lo sabe con certeza.
+check: name both cases :: alcalde[\s\S]*(?:sorteo|cuarenta|vecinos)|(?:sorteo|cuarenta|vecinos)[\s\S]*alcalde
+check: report without owning it: según, al parecer, se dice que, sostienen que :: (?:según|al parecer|se dice que|por lo visto|señalan que|sostienen que|dicen que)
+check: soften: hasta cierto punto, en cierto modo, cabe pensar, quizá :: (?:hasta cierto punto|en cierto modo|cabe (?:pensar|suponer)|quizás?|tal vez|podría|parece)
+check: a contrast of B2 or C1: ahora bien, si bien, con todo :: @connectorFrom class=contraargumentativo minLevel=B2
+check: a result: por lo tanto, por consiguiente, de ahí que :: @connectorFrom class=consecutivo minLevel=B1
+check: at least 9 sentences :: @minSentences n=9
+
+## c1-04
+keep: w-u54-03 w-u54-07 w-u54-12
+len: w-u54-03 110 220
+task u-c1-04 | A column with a straight face | 160 250
+prompt: Read "La voz que desapareció dos horas antes" in this unit again. Write an ironic column about a city, a company or a family where everyone moves their lips and somebody else does the talking. Say the opposite of what you think and let the reader notice; ask a question that isn't a question, doubt a claim politely, and refer once to the actor in the text.
+plan: Open as if you were full of admiration ; The comparison with the actor ; A question that needs no answer ; A doubt: no me digas que, ya me dirás, será que ; One sentence where the mask slips ; Close as you began
+model: Hay que felicitar a nuestra alcaldía, que por fin ha descubierto el teatro. Como aquel actor que se quedó sin voz dos horas antes del estreno y movió los labios mientras otro hablaba desde un lado, nuestro alcalde lleva tres años gesticulando con una precisión admirable. La voz, desde luego, la pone la constructora. ¡Y lo bien que sincronizan! Ni los más atentos han notado nada, o eso nos dicen.\n¿Quién iba a pensar que un parque podía convertirse en parqueadero sin que nadie lo decidiera? Será que los árboles pidieron el traslado. Se asegura, además, que los vecinos fueron consultados; yo no lo pongo en duda, aunque todavía no he conocido al vecino. No es que desconfíe: es que en mi edificio nadie recuerda la pregunta.\nEn el teatro, al menos, el público sabe que paga por una ficción, y el actor, cuando recuperó la voz, lo contó. Aquí seguimos aplaudiendo. Qué suerte la nuestra: tenemos el mejor doblaje del país, y ni siquiera hay que comprar boleta.
+check: refer to the actor or the play :: (?:actor|teatro|función|voz|escenario)
+check: a question that isn't one :: ¿(?:quién|cómo|qué|acaso|para qué|no )[^?]+\?
+check: an ironic exclamation: ¡Qué...!, ¡Lo bien que...! :: (?:¡(?:qué|lo|y lo|y qué|vaya|menudo)|qué suerte|hay que felicitar)
+check: a polite doubt: será que, no es que, yo no lo pongo en duda, o eso dicen :: (?:será que|no es que|no lo pongo en duda|o eso (?:dicen|nos dicen)|ya me dirás|no me digas|dizque|supuestamente)
+check: ni siquiera or ni for emphasis :: \bni (?:siquiera|los|las|el|la|un|una)\b
+check: at least 8 sentences :: @minSentences n=8
+
+## c1-05
+keep: w-u55-04 w-u55-09 w-u56-15
+task u-c1-05 | Summarise an experiment for the board | 160 250
+prompt: Read "Menos horas, ¿la misma productividad?" in this unit again. Your director has no time to read it and wants to know whether to copy the idea. Write her a formal report (usted): the facts in one paragraph, the cost and the conditions in another, and a reasoned recommendation. Keep the style of a report: nominal phrases, se, no first names, no exclamations.
+plan: A subject line and a formal greeting ; The facts, with figures ; The cost nobody had foreseen ; Conditions: siempre que, a condición de que ; The recommendation, and who should do what
+model: Asunto: reducción de la jornada laboral.\nEstimada señora directora: De acuerdo con su solicitud, se resumen a continuación los resultados de la consultora que, hace algo más de un año, redujo la semana de cinco a cuatro días para sus doscientos empleados, con el salario completo. Según los datos internos, la producción no solo se mantuvo, sino que aumentó ligeramente, y no se registraron retrasos en las entregas. Se redujo, asimismo, el número de reuniones.\nEn cuanto al costo, conviene señalar que el departamento de atención al cliente, obligado a cubrir el mismo horario, requirió la contratación de tres personas más, gasto que no estaba previsto. Varios directivos del sector consideran la medida viable siempre que el margen de ganancia lo permita; de ahí que se muestren cautelosos.\nEn vista de lo anterior, se recomienda la realización de una prueba de seis meses en un solo departamento, a condición de que se calcule antes el costo de los turnos. Sería aconsejable, por último, que el personal participara en el diseño. Quedo a su disposición para cualquier aclaración. Atentamente,
+check: a formal opening and closing :: (?:Estimad[oa]|Distinguid[oa]|Respetad[oa])[\s\S]*(?:Atentamente|Cordialmente|un cordial saludo)
+check: se for the procedure: se resumen, se recomienda :: @sePassive
+check: conditions: siempre que, a condición de que, en caso de :: (?:siempre que|siempre y cuando|a condición de que|en caso de|con tal de que)
+check: link with en cuanto a, asimismo, por último, en vista de :: (?:(?:en cuanto a|asimismo|por último|en vista de|de acuerdo con|por lo que respecta|a continuación)[\s\S]*?){2}
+check: a figure from the text :: (?:doscientos|200|tres (?:personas|empleados)|cuatro días|un año)
+check: usted, and no tú :: @avoidsPerson person=tú
+
+## c1-06
+keep: w-u56-02 w-u56-06
+take: w-u60-14
+task u-c1-06 | Speak for the riders | 180 270
+prompt: Read "¿De quién es realmente la bicicleta?" in this unit again. You have been asked to speak for three minutes at a public hearing on delivery work. Write the speech (ustedes): greet the room, state the question, set out fairly the company's reasons and the two groups of riders, take a position, and thank the audience formally.
+plan: Greeting and thanks for the invitation ; The question, in one sentence ; What the court said, and why ; The company and the riders, in their own words ; Your position, granting something ; Close and thank
+model: Señoras y señores concejales, buenas tardes. Ante todo, quisiera agradecerles la oportunidad de intervenir en esta audiencia. La pregunta que nos reúne es sencilla: cuando alguien pedalea diez horas para una aplicación, ¿para quién trabaja?\nUn tribunal acaba de responder que esas personas son empleados. Si bien pueden rechazar un pedido sin sanción formal, a quien rechaza muchos se le asignan cada vez menos. Dicho de otro modo, la libertad existe, pero se paga. La empresa replica que el servicio se encarecería y que muchos repartidores prefieren su flexibilidad. No le falta razón en un punto: quienes estudian o tienen otro empleo temen perder un horario que les conviene. Otros, en cambio, viven únicamente de esto, y para ellos la sentencia llega tarde.\nA mi juicio, no se trata de escoger entre unos y otros. Cabe exigir dos cosas: un seguro y un ingreso mínimo para todos, y horarios libres para quien los quiera. No creo que eso arruine a nadie. Les ruego, por último, que escuchen a los propios repartidores antes de votar, pues nadie les ha preguntado. Muchas gracias por su atención.
+check: greet and thank the audience :: (?:señor|buen(?:as|os) (?:tardes|días|noches))[\s\S]*(?:gracias|agradec)
+check: set out the question :: ¿[^?]+\?
+check: grant a point: si bien, no le falta razón, es cierto que :: (?:si bien|no le falta razón|es cierto que|hay que reconocer|admito)
+check: give your position: a mi juicio, cabe, considero que :: (?:a mi juicio|a mi modo de ver|cabe|considero que|en mi opinión|no creo que)
+check: rephrase: dicho de otro modo, es decir, en otras palabras :: (?:dicho de otr[oa]|es decir|en otras palabras|esto es)
+check: a formal request: les ruego que, quisiera pedirles que :: (?:les (?:ruego|pido|solicito)|quisiera pedirles|permítanme)
+
+## c1-07
+keep: w-u57-10
+take: w-u56-04 w-u56-08 w-u56-13
+task u-c1-07 | An essay on phones at school | 220 330
+prompt: Read "El colegio que apagó las pantallas" in this unit again and write an argumentative essay on the question: should the rest of the country copy this school? Set out a thesis, use the evidence of the text and its limits, answer the parents' objection, and link every step so that a reader could draw the plan of your essay.
+plan: Thesis and map of the essay ; First argument, with evidence ; A limit of that evidence ; The objection, at its strongest, and your answer ; Conclusion that goes one step further
+model: Pocas medidas escolares despiertan tanto entusiasmo y tanto rechazo como la prohibición del celular. En este ensayo sostendré que la experiencia de un colegio que lo retiró hace dos años merece imitarse, pero no por las razones que suelen darse. En primer lugar, expondré lo que cambió; a continuación, examinaré los límites de los datos y, por último, responderé a la objeción de los padres.\nSegún los directivos, la asistencia a las clases de refuerzo ha aumentado y los alumnos se concentran durante más tiempo. Con todo, el cambio más revelador no ocurrió en el aula, sino en el patio: los recreos volvieron a ser ruidosos. Cabe deducir que lo que se recuperó fue, sobre todo, el trato cara a cara.\nAhora bien, conviene no confundir un buen indicio con una prueba. Faltan estudios rigurosos a largo plazo, y un solo colegio no representa a un país. De ahí que muchos rectores prefieran esperar, actitud que, hasta cierto punto, es prudente.\nMás seria me parece la objeción de los padres, a quienes angustia no poder llamar a sus hijos en una emergencia. No les falta razón; sin embargo, una línea telefónica en la portería lo resolvió, aunque supuso un gasto que nadie había previsto.\nEn definitiva, copiar la medida sin más sería un error; copiar la pregunta, en cambio, resulta urgente. No se trata de saber cuánto mejoran las notas, sino qué clase de recreo queremos para nuestros hijos.
+check: thesis and map: sostendré que, en primer lugar, a continuación :: (?:sostendré|sostengo|defenderé|me propongo|se sostendrá)[\s\S]*(?:en primer lugar|a continuación|por último)
+check: two contrasts: ahora bien, con todo, sin embargo :: @connectorFrom class=contraargumentativo n=2 minLevel=B2
+check: a result: de ahí que, por consiguiente, por lo tanto :: (?:de ahí que|por consiguiente|por lo tanto|en consecuencia)
+check: soften: hasta cierto punto, cabe, en cierto modo :: (?:hasta cierto punto|cabe|en cierto modo|quizás?|al parecer)
+check: a conclusion: en definitiva, en suma, en conclusión :: (?:en definitiva|en suma|en conclusión|a fin de cuentas|en resumen)
+check: evidence from the text: según :: (?:según|el texto|los (?:directivos|docentes|profesores))
+
+## c1-08
+keep: w-u58-09
+take: w-u57-06 w-u57-08 w-u57-12
+task u-c1-08 | Two kinds of distance | 170 260
+prompt: Read "El mensaje que tardó veinte años en llegar" and "Casados, pero cada uno en su casa" in this unit again. A friend has written to you, worn out: should they leave, call, forgive, or keep their distance? Answer (tú) using what the two texts have in common, with the idioms of feeling from this unit, and without giving an order.
+plan: Show that you understand how they feel ; What the first text says, in your own words ; What the second says ; What the two share ; Advice that leaves the decision to them
+model: Querida Inés: se me encogió el corazón al leerte. No me extraña que estés hasta la coronilla: llevas meses poniendo buena cara y tragándote las lágrimas. Yo en tu lugar también tendría los nervios de punta.\nMira, estos días leí dos historias que me hicieron pensar en ti. Una es la de dos amigas que se perdieron la pista a los catorce años. Cuando una escribió, la otra tardó una hora en atreverse a contestar; le daba vértigo. Se quieren, pero lo que tienen ahora es una amistad nueva, no la de antes. La otra es la de un matrimonio que lleva quince años sin vivir bajo el mismo techo. Les sale caro y los obliga a hablarlo todo, pero todavía se mueren de ganas de verse.\nLo que tienen en común, me parece, es que nadie intentó volver atrás. No te digo que llames ni que te vayas. Ojalá encuentres la distancia que te deje dormir, aunque a los demás les parezca un disparate. Y si un día te da por llorar, aquí tienes mi hombro.
+check: mention both texts :: (?:amigas|amistad|mensaje)[\s\S]*(?:matrimonio|casad|pareja|techo)|(?:matrimonio|casad|pareja|techo)[\s\S]*(?:amigas|amistad)
+check: two idioms of feeling: hasta la coronilla, se me encoge el corazón, los nervios de punta, poner buena cara :: (?:(?:coronilla|el corazón|nervios|buena cara|mala cara|vértigo|nudo en la garganta|morir[a-z]* de|mueren? de|de piedra|por las nubes|por el suelo|un peso de encima|el alma|me da por|te da por|les da por|las lágrimas|al borde de)[\s\S]*?){2}
+check: react with the subjunctive: no me extraña que, me duele que, ojalá :: (?:no me extraña que|me (?:duele|alegra|entristece|preocupa) que|ojalá|qué pena que)
+check: what they have in common: lo que, en común, ambas, ambos :: (?:en común|ambos|ambas|las dos historias|lo que (?:tienen|comparten))
+check: advice without an order: no te digo que, yo en tu lugar, tal vez :: (?:no te digo que|yo en tu lugar|yo que tú|tal vez|quizás?|a lo mejor|si fuera tú)
+
+## c1-09
+keep: w-u59-12
+take: w-u58-01 w-u58-07
+task u-c1-09 | Explain the embryo debate | 180 270
+prompt: Read "¿Hasta dónde se puede editar un embrión?" in this unit again. A relative who left school at fifteen asks you what the fuss is about. Explain it to them in plain Spanish (tú): what it is and how it has changed, the difference that matters, what happened in the famous case, and how things stand now and may change. Clear up the point people most often get confused. Not one technical word without an explanation.
+plan: Start from something they know ; What was possible before and what is now ; The difference: one person, or all who come after ; The case that went wrong ; Where things stand and what may change
+model: Tía, te lo explico como lo entendí yo. Cada célula del cuerpo guarda una especie de receta, que se llama ADN. Tiempo atrás nadie podía tocar esa receta; hoy en día hay una técnica que permite borrar una línea y escribir otra, con bastante precisión y por poca plata.\nLo que más confunde a la gente es esto: no es lo mismo corregir la receta de una persona que ya nació que corregir la de un embrión, o sea, la de un bebé que apenas empieza. En el primer caso, el cambio se queda en esa persona. En el segundo, pasa a sus hijos, a sus nietos y a todos los que vengan después, y no hay manera de volver atrás. Dicho más claro: se decide por gente que todavía no existe.\nHace unos años un científico lo hizo a escondidas. Nacieron bebés y casi todo el mundo lo condenó, no porque no funcionara, sino porque nadie lo estaba vigilando. A día de hoy, la mayoría de los países lo tienen prohibido. Pero la técnica avanza cada vez más rápido y tarde o temprano habrá que decidir: a la larga, curar enfermedades tentaría a cualquiera.
+check: past, present and future: tiempo atrás, hoy en día, a la larga :: (?:tiempo atrás|años atrás|antes|hace unos años)[\s\S]*(?:hoy en día|a día de hoy|hoy por hoy|actualmente|en la actualidad|hoy)[\s\S]*(?:a la larga|tarde o temprano|en el futuro|de aquí a|algún día|a largo plazo)
+check: clear something up: no es lo mismo, lo que confunde, dicho más claro, o sea :: (?:no es lo mismo|confund|dicho (?:más claro|de otro)|o sea|es decir|en otras palabras)
+check: change: cada vez más, avanzar, cambiar, pasar a :: (?:cada vez (?:más|menos)|avanz|cambi|evolucion|pas(?:a|ó|ar) a)
+check: explain the word ADN or embrión :: (?:ADN|embrión)[^.]*(?:que se llama|o sea|es decir|\.)|se llama (?:ADN|embrión)|(?:ADN|embrión), (?:que|o sea|es decir)
+check: no harder words: germinal, somática, eugenesia, moratoria :: ^(?![\s\S]*(?:germinal|somátic|eugenesia|moratoria))
+check: at least 9 sentences :: @minSentences n=9
+
+## c1-10
+keep: w-u60-04 w-u60-09 w-u60-12
+task u-c1-10 | Review the ghost composer's interview | 180 270
+prompt: Read "La melodía que firmó otra persona" in this unit again. Write a critical review of Carla's interview for the culture pages, as if you had heard it: present her in a few strokes, say what the interview does well and what it avoids, set the two reactions of the public against each other, and give a double judgement rather than a mark.
+plan: One sentence that says why it matters ; Carla, described in writing: what she looks or sounds like, how she talks ; What works, with an example ; What it avoids ; The public, divided ; Your double judgement
+model: Hay entrevistas que importan más por lo que callan que por lo que cuentan, y la de Carla es una de ellas. Durante una hora larga, la compositora que escribió en silencio los éxitos de otro habla sin rencor, con una voz baja de quien lleva quince años midiendo cada palabra. Menuda, de gestos exactos, se ríe solo una vez: cuando recuerda la canción que su propia hermana le recomendó.\nLo que mejor funciona es la precisión. Carla distingue qué melodías son suyas desde la primera nota y en cuáles apenas ayudó, y esa honradez vuelve creíble todo lo demás. Lo que se echa de menos, en cambio, es el contrato. El entrevistador menciona la cláusula de confidencialidad y pasa de largo, como si firmarla hubiera sido un detalle.\nEl público se ha dividido: unos se sienten estafados, otros recuerdan que colaborar es tan viejo como la música. Ambos tienen parte de razón. En suma, se trata de un testimonio valiente y, a la vez, incompleto. Conviene escucharlo dos veces: la primera, por lo que dice; la segunda, cantando por lo bajo.
+check: describe Carla in writing :: \b(?:voz|gestos?|mirada|habla|se ríe|menuda|alta|mujer|rostro|manos)\b
+check: what it does well: lo que mejor funciona, el acierto, lo mejor :: (?:lo que (?:mejor|más)|aciert|lo mejor|mérito|logra)
+check: what it lacks: lo que se echa de menos, le falta, evita, pasa de largo :: (?:lo que (?:se )?(?:echa|falta)|le falta|falta|evita|pasa de largo|se extraña|elude)
+check: the divided public :: (?:unos|algunos)[^.]*(?:otros|otras)
+check: a double judgement: a la vez, aunque, si bien, tan... como :: (?:a la vez|al mismo tiempo|aunque|si bien|tan [a-záéíóúñ]+ como)
+check: a conclusion: en suma, en definitiva, se trata de :: (?:en suma|en definitiva|en conclusión|se trata de|en resumen)
+
+## c1-11
+keep: o-c1e-prensa-medios
+task u-c1-11 | The last voice and the loudest feed | 170 270
+prompt: Read "El feed que solo te da la razón" and "El monasterio que se queda sin voces" in this unit again. Write a short essay that brings the two together: silence and noise, being alone and being surrounded by people who agree. Keep the text together without repeating nouns, and put first in each sentence what it is about.
+plan: One idea that joins the two texts ; The first, summed up, then referred to as dicho, tal or este ; The second, as aquel ; Something first: el silencio lo... ; todo ello ; A closing sentence with lo + adjective + que
+model: Un monje de ochenta y un años y un adolescente con su celular parecen no tener nada en común. Aquel vive en un edificio de ocho siglos donde ya nadie contesta; este, en una habitación donde todo el mundo le contesta lo mismo. Y, sin embargo, ambos están solos.\nEl algoritmo que decide qué vemos no busca informarnos, sino retenernos. Tal propósito se cumple mejor con la indignación que con la duda, de modo que las opiniones contrarias las esconde. Dicho mecanismo no necesita mentir: le basta con repetir. Cuanto más ruido, menos conversación.\nAl hermano Bernardo el silencio no se lo impuso nadie. Los demás fueron muriendo, los novicios no llegaron, y la última voz la pone él. Todo ello podría sonar triste; no obstante, quien lo escucha sabe que esa voz le habla a alguien.\nNo sabemos lo acompañados que creemos estar ni lo poco que nos contradicen. Discutir con un vecino, eso sí que nos haría falta. Si algo enseña el monasterio no es a callar, sino a distinguir una respuesta de un eco.
+check: este and aquel for the two :: \baquel(?:l[oa]s?)?\b[\s\S]*\best[ea]s?\b|\best[ea]s?\b[\s\S]*\baquel(?:l[oa]s?)?\b
+check: dicho or tal + noun :: \b(?:dich[oa]s?|tal(?:es)?) [a-záéíóúñ]{4,}
+check: todo ello :: todo ello
+check: the object first, repeated with lo, la, los or las :: (?:^|[.;,]\s+|\by |que )(?:[Ee]l|[Ll]a|[Ll]os|[Ll]as|[Aa]l) [a-záéíóúñ ]{3,40}(?<!\b(?:a|con|de|en|por|para|y|o|es|son)) (?:no )?(?:se )?(?:lo|los|las|les?|la (?=pon|hac|hiz|dij|tien|vend|perd|enc|llev|esc|gan|pag)) ?[a-záéíóúñ]+
+check: lo + adjective or adverb + que :: \blo [a-záéíóúñ]+ que
+check: both texts :: (?:algoritmo|red(?:es)?|celular|feed)[\s\S]*(?:monje|monasterio|hermano)|(?:monje|monasterio|hermano)[\s\S]*(?:algoritmo|red(?:es)?|celular|feed)
+edit: o-c1e-prensa-medios
+prompt: Write the opinion column: can journalism survive without somebody paying for it? You have been asked for 250 words for the opinion page of a newspaper that has just put up a paywall and lost a third of its readers. The newsroom will read you. So will the readers who left.
+plan: Undo the confusion hidden in the question ; What people believed for twenty years, and how it ended ; The most serious charge against the paywall, granted in full ; Why the alternative isn't free either ; Close by moving the question on
+
+## c1-12
+keep: o-c1e-triaje-salud
+task u-c1-12 | The man who shared my name | 180 280
+prompt: Read "El hombre que llevaba mi nombre" in this unit again. You are Roberto's lawyer. Write to the bank (usted) asking them to cancel a debt that is not his: why it happened, how it compares with what they were told, what you grant, under what conditions he will sign an agreement, and what will follow if they refuse. Every paragraph needs sentences that join cause, concession, condition and result.
+plan: Cause: debido a que, puesto que, por culpa de que ; Comparison: más de lo que, como si ; Concession: si bien, por más que, aun cuando ; Conditions: siempre que, a menos que ; Result: de ahí que, por consiguiente
+model: Señores: Me dirijo a ustedes en representación de don Roberto Ávila, a quien su banco reclama un crédito que nunca solicitó. Durante casi diez años, otra persona usó su nombre y su cédula, de ahí que las deudas aparezcan todavía en su historial. El daño ha sido mayor de lo que ustedes reconocen en su carta: lo trataron como si hubiera firmado él mismo los documentos.\nSi bien es cierto que la falsificación era difícil de detectar, el banco no hizo ninguna comprobación, puesto que las firmas ni siquiera se parecen. Por más que se insista en la buena fe, aprobar un préstamo sin ver al cliente no es un error cualquiera. Debido a que el responsable ya fue condenado, no queda duda alguna sobre los hechos.\nMi cliente está dispuesto a firmar un acuerdo, siempre que se borre la deuda y se publique una rectificación. A menos que recibamos respuesta antes del día treinta, presentaremos una demanda; por consiguiente, los gastos serían muy superiores. Pase lo que pase, don Roberto no pagará un peso: bastante ha perdido ya como para que ahora pague la deuda de otro. Atentamente,
+check: cause: debido a que, puesto que, ya que, por culpa de :: (?:debido a que|puesto que|ya que|por culpa de|gracias a que|a causa de)
+check: comparison: más de lo que, mayor de lo que, como si + subjunctive :: (?:(?:más|menos|mayor|menor|peor) de (?:lo|la|los|las|l) ?que|de lo que|como si)
+check: concession: si bien, por más que, aun cuando, pase lo que pase :: (?:si bien|por (?:más|mucho) que|aun cuando|pase lo que pase|digan lo que digan)
+check: a condition + subjunctive: siempre que, a menos que :: (?:siempre que|siempre y cuando|a menos que|a no ser que|en caso de que)
+check: de ahí que + subjunctive :: @subjunctiveAfter trigger=de_ahí_que
+check: como para, or another result: por consiguiente :: (?:como para|por consiguiente|así pues|por lo tanto)
+edit: o-c1e-triaje-salud
+prompt: Write the memo objecting to one clause of a triage protocol, to the committee that approves it on Tuesday. The draft puts patients in order by how likely they are to be alive in twelve months. In an emergency department that is always worse for patients with chronic illnesses. The committee votes on Tuesday, on everything at once, and nobody has asked to speak. You don't want to bring the protocol down: you want that point debated separately. Use usted, ustedes.
+plan: Say what you ask for before you argue why ; Grant the criterion where it can be defended ; Limit the harm: where it fails, and for whom ; Propose a correction rather than cutting it ; Ask for one concrete act: a separate vote
+swap: hospital comarcal => hospital regional
+
+## c1-13
+keep: o-c1e-voto-politica
+task u-c1-13 | The boss who corrected commas | 170 270
+prompt: Read "La jefa que revisaba las comas" in this unit again. A colleague who has just been sent to work for Beatriz is frightened. Write to them (tú) with a portrait of her and advice: what she does and why, what you learned, what to do before, while and after you hand in a report. Use every kind of relative you can, and clauses of purpose and time.
+plan: Who she is: cuyo, quien, lo cual ; An episode: en cuanto, hasta que, mientras ; What she corrects for: para que, a fin de que ; What the fact that she corrects you shows: que + subjunctive + demuestra que ; Advice: antes de que, cuando + subjunctive
+model: Querido Andrés: no te asustes. Beatriz, cuyas correcciones son famosas, es la persona de quien más he aprendido en esta editorial. En cuanto le entregué mi primer informe, lo llenó de marcas rojas; mientras las hacía, no levantó la vista ni una vez, lo cual me pareció cruel. Hasta que no pasaron seis meses, no entendí nada.\nLo que busca no es humillarte. Corrige para que el lector no tenga que detenerse, y lo hace sin importar quién firme. Que te devuelva un texto con dieciséis comas mal puestas demuestra que lo ha leído entero, cosa que muy pocos jefes hacen. El miedo a equivocarme se me fue quitando a medida que veía que sus propios borradores estaban igual de rayados.\nAntes de que le entregues nada, léelo en voz alta. Cuando te llame, lleva un lápiz y anota cuanto te diga, con el fin de que no tenga que repetirlo. No intentes justificarte. Y después de que lo corrijas todo, dale las gracias: es demasiado exigente para decirlo, pero eso es lo que más le gusta oír.
+check: cuyo, cuya, cuyos or cuyas :: \bcuy[oa]s?\b
+check: lo cual or cosa que about a whole sentence :: (?:lo cual|cosa que)
+check: purpose: para que, a fin de que, con el fin de que + subjunctive :: (?:para que|a fin de que|con el fin de que)
+check: time + subjunctive for the future: cuando, antes de que, después de que, en cuanto :: (?:antes de que|después de que|cuando te|cuando le|en cuanto (?:te|le|lo|la))
+check: que + subjunctive as the subject, with demuestra que or significa que :: Que [^.]*(?:demuestra|significa|prueba|quiere decir|implica)
+check: preposition + quien, or cuanto :: (?:(?:de|a|con|por|para) quien(?:es)?\b|\bcuanto\b)
+edit: o-c1e-voto-politica
+prompt: Take your turn against compulsory voting, to somebody you agree with about the problem. Sixty per cent of people did not vote in the last local elections, and the friend who proposes compulsory voting is right about that. You are going to go on talking about this with your friend (tú). You disagree with the measure, not with the problem.
+plan: Grant the problem without reservations ; Put the argument in your own words before you answer it ; Bring the evidence against, and say how far it counts ; Save the part you do support ; Propose taking the two measures apart
+swap: las últimas municipales => las últimas elecciones locales
+
+## c1-14
+keep: o-c1e-financiacion-ciencia
+task u-c1-14 | Tax sugar, or not | 180 270
+prompt: Read "¿Sirve de algo gravar los refrescos?" in this unit again. Write two short texts from the same facts: first a tweet-like outburst from a tired shopkeeper (three or four exclamations, very informal), then the opening of an official report (formal, no exclamations). Use the article, gender, plurals, demonstratives and possessives of this unit where they change the meaning.
+plan: The shopkeeper: ¡Lo caro que...!, ¡La cara que...!, eso que dicen ; His troubles: tiene su..., lo mío ; The report: el que + subjunctive, este and aquel ; Nouns that change with gender or number ; One figure or fact from the text
+model: ¡Lo caros que están los refrescos! ¡La cara que ponen los niños cuando les digo el precio! Eso que dicen de la salud es puro cuento: ahora compran jugos, que tienen la misma azúcar. Manejar una tienda tiene su ciencia, y este mes he pasado lo mío. ¡Qué tiempos aquellos, cuando una gaseosa valía mil pesos!\nInforme preliminar. El impuesto a las bebidas azucaradas cumple ya varios años, y el Ministerio estudia una orden que lo extendería a cereales y salsas. Los datos distinguen dos productos: los refrescos y los jugos industriales. El consumo de aquellos ha bajado de forma sostenida; el de estos, en cambio, ha subido en los mismos años. El que los jugos hayan quedado por fuera del impuesto original explica, al menos en parte, el fenómeno.\nConviene, además, examinar el orden de las medidas. Los fabricantes sostienen que el gravamen castiga a las familias de menos recursos, y esa objeción tiene su fundamento. El resto depende de los subsidios a los alimentos frescos, sin los cuales cualquier régimen fiscal, y los regímenes anteriores lo prueban, resulta injusto.
+check: an exclamation with lo... que or el, la... que :: ¡(?:Lo [a-záéíóúñ]+ que|(?:El|La|Los|Las) [a-záéíóúñ]+ que)
+check: eso que, to dismiss what people say :: eso que
+check: a possessive with no owner: tiene su, pasar lo suyo, es lo mío :: (?:tiene su|(?:pas[a-záéíóú]+|pasado) lo (?:mío|suyo|nuestro)|es lo (?:mío|suyo|tuyo))
+check: este and aquel, the latter and the former :: aquel(?:l[oa]s?)?\b[\s\S]*\best[oea]s?\b|\best[oea]s\b[\s\S]*aquel
+check: el que + subjunctive, as the subject :: \bel que [^.]*
+check: a noun that changes with gender or number: el orden, la orden, el capital, el resto, los regímenes :: (?:\b(?:el|la|una|un) orden\b|el capital|la capital|el resto|los restos|regímenes|el frente|la frente)
+edit: o-c1e-financiacion-ciencia
+prompt: Argue the case on whether basic research should be funded by results. You are writing for a science policy magazine that has already published three articles in favour of judging results after three years. The people who decide read you, and so do the people who live with the decision. You will not be given a second page.
+plan: Name the confusion the question hides ; Grant that it's reasonable to ask for criteria ; The case against, with examples nobody can dispute ; The bias of the other system too ; Change the question: not whether, but over how long
+
+## c1-15
+keep: o-c1e-resena-arte
+task u-c1-15 | Press questions in Cartagena | 160 270
+prompt: Read "El barrio que se quedó sin vecinos" in this unit again. You are covering the story. First write five questions for the press conference, three of them with two question words or with cuál de. Then write the feature itself for a magazine: describe the street with adjectives chosen with care, exclaim once, and quote one neighbour.
+plan: Five questions ; The street: nouns without an article after its name, two word colours ; A family or a house with cuyo ; Todo, cada uno, cualquiera, cuanto ; One exclamation from a neighbour
+model: ¿Quién decidió el límite de licencias y con qué datos? ¿Dónde y cuándo se publicará la lista? ¿Cuál de los dos problemas es más urgente, el precio o la escasez? ¿Cuántas familias se han ido? ¿Por qué no se actuó antes?\nCartagena, ciudad de balcones, amanece llena de maletas. En la calle del Pozo, las puertas azul turquesa y verde botella siguen recién pintadas, pero detrás de casi todas hay apartamentos para turistas. La familia Cabarcas, cuya casa fue tienda durante cuarenta años, resiste en la esquina. Todo vecino sabe quién se fue y cuánto le pagaron; cada uno tiene su historia.\nLas plataformas aseguran que cualquier propietario puede hacer con su casa cuanto quiera. Puede ser. Pero el barrio se vacía más rápido de lo que nadie esperaba, y una tarde cualquiera se oyen más idiomas que acordeones. ¡Cuántas abuelas habrán cerrado esa ventana por última vez!, me dijo doña Nelly, mirando la casa de enfrente. Desde que nombraron gerente a un señor de Miami, añadió, ni siquiera le contestan el saludo.
+check: a question with two question words :: ¿[^?]*(?:quién|quiénes|dónde|cuándo|cómo|qué|cuánt[oa]s?)[^?]* y (?:con qué|de qué|dónde|cuándo|cómo|por qué|para qué)[^?]*\?
+check: cuál de :: ¿[^?]*cuál(?:es)? de
+check: a name, then a noun with no article :: [A-ZÁÉÍÓÚÑ][a-záéíóúñ]+, (?!la |el |los |las |una? |que |cuy|y |me |añadió)[a-záéíóúñ]+ de\b
+check: cuyo, cuya :: \bcuy[oa]s?\b
+check: todo, cada uno, cualquier or cuanto :: (?:(?:\btod[oa] [a-záéíóúñ]+|cada un[oa]|cualquiera?|\bcuanto )[\s\S]*?){2}
+check: an exclamation with cuánto, qué, cómo or dónde :: ¡(?:cuánt|qué|cómo|dónde|lo que)
+edit: o-c1e-resena-arte
+prompt: Write the critical review of an essential exhibition, hung in a way that works against it. There are eighty works that have almost never been seen together, and an order by date that turns one of the painter's obsessions into a development. The museum gave you your press pass. The review comes out on Friday, and they will read it there.
+plan: Say plainly what makes the visit worth it ; Turn: what the hanging does against the work ; One example that can be checked: room, work, distance ; What the museum did well, and mean it ; A double judgement instead of a mark
+
+## c1-16
+keep: o-c1e-lobo-naturaleza
+task u-c1-16 | Who killed my phone | 180 270
+prompt: Read "La batería que dura justo lo que conviene" in this unit again. Write to a manufacturer (usted) whose phone died after two years. Explain technically and frankly what is wrong, report what you were told in the shop, what you saw done, and what most customers think; link your points formally, and ask for something.
+plan: The facts: le, lo and la in the right place ; What you saw: lo vi abrir, oí decir ; Opinion adverbs: técnicamente, francamente ; Most people: la mayoría de ; Link: asimismo, ahora bien, por consiguiente ; The request
+model: Estimados señores: Hace dos años compré uno de sus teléfonos y hoy ya no enciende. Técnicamente, la avería es mínima: se agotó la batería. Ahora bien, la pieza está pegada a la carcasa, de modo que cambiarla resulta más caro que comprar otro aparato. En la tienda le pregunté al técnico si podía abrirlo; lo vi intentarlo y, visiblemente incómodo, me aconsejó no insistir. A él mismo, me dijo, se le habían dañado dos.\nLa mayoría de los clientes piensa que el defecto es deliberado. No los culpo: la historia de las bombillas, cuya duración se acordó reducir en los años veinte, es difícil de olvidar. Francamente, no sé si es el caso, pero su silencio no los ayuda. Asimismo, me preocupa que el último programa instalado haya vuelto lento un equipo que funcionaba de lo más bien.\nOtros fabricantes ya venden aparatos que se abren con un destornillador; ustedes, en cambio, ni siquiera publican el manual. Les solicito, por consiguiente, la reparación sin costo o, por lo menos, la pieza. Espero de corazón que esta carta no la lea una máquina: le bastaría con contestarme que compre otro. Atentamente,
+check: le for the person, lo or la for the thing :: \bles? [a-záéíóúñ]+[\s\S]*\bl[oa] (?:vi|vimos|abr|compr|llev|le[aíy]|cambi|mand|dej|tuv)
+check: lo vi + infinitive, or oír + infinitive :: (?:\bl[oa]s? (?:vi|vimos|he visto|oí)|oí|vi) [a-záéíóúñ]+(?:ar|er|ir)(?:lo|la|le|se)?\b
+check: two sentence adverbs: técnicamente, francamente, visiblemente :: (?:(?:técnicamente|francamente|visiblemente|sinceramente|oficialmente|personalmente|erróneamente|legalmente|curiosamente)[\s\S]*?){2}
+check: la mayoría de :: la mayoría de
+check: asimismo, ahora bien, en cambio, por consiguiente: two of them :: (?:(?:asimismo|ahora bien|en cambio|por consiguiente|consecuentemente|por el contrario|solo que)[\s\S]*?){2}
+check: difícil de, propenso a or de lo más :: (?:(?:difícil|fácil)(?:es)? de|propens[oa]s? a|de lo más)
+edit: o-c1e-lobo-naturaleza
+prompt: Persuade a hostile audience to postpone the motion: the farmers who lost their animals. It's a farmers' assembly. The motion asks for the wolf to lose its protection, and it is going to pass this afternoon. The man who presented it lost six sheep in one night. They won't listen to you out of pity and you have no authority here: you have two minutes and one fact. Use ustedes.
+plan: Ask for something concrete at the start ; Recognise the loss, with no but ; Why the measure doesn't fix what hurts ; Support the part of the motion that would work ; Offer something that binds you if you're wrong
+
+## c1-17
+keep: o-c1e-dopaje-cuerpo
+task u-c1-17 | The wetland, with all five senses | 170 260
+prompt: Read "La marisma que le devolvieron al agua" in this unit again. Write the page a novelist might write about the same place at dawn on the day the water comes back: what is seen, heard, smelt, touched and tasted, in that order or another. No abstract words, and no adjective that fits every landscape.
+plan: Temperature and light before sunrise ; The first sound ; The smell as the water arrives ; Texture: mud, reeds, skin ; A taste ; What is still dry at the end
+model: Antes de que saliera el sol, la tierra estaba helada y tan reseca que crujía bajo las botas. El cielo, de un gris perla, se fue destiñendo hacia el rosado. A lo lejos se oyó primero un susurro, luego un gorgoteo: el agua empezaba a filtrarse por la compuerta.\nCon ella llegó el olor. Olía a sal, a raíces y a barro viejo; un olor penetrante, casi asfixiante, que se pegaba a la ropa. Los pájaros, que llevaban cuarenta años sin venir, lanzaron un par de chillidos y callaron. El guarda se agachó y metió los dedos en el lodo. Estaba tibio por debajo, viscoso, más suave que la arcilla, y se le escurría entre las manos como seda mojada.\nUna gota le salpicó los labios. Le supo salobre, con un dejo amargo de hierro. Vislumbró entonces, entre los juncos quebradizos, el brillo de la primera charca, y a su alrededor el terreno todavía áspero, agrietado, sediento. En pocas horas todo quedaría encharcado. Se quitó las botas, porque hay cosas que conviene oír con los pies.
+check: smell: oler a, olor, aroma, hedor, despedir :: (?:olía|huele|olor|aroma|hedor|desprend|despid|apest)
+check: touch: áspero, viscoso, suave, sedoso, pegajoso, rugoso :: (?:ásper|viscos|suave|sedos|pegajos|rugos|quebradiz|blando|blanda|resbaladiz|terso)
+check: sound: susurro, crujir, chillido, murmullo, estruendo :: (?:susurr|cruj|chillid|murmull|estruend|gorgote|zumbid|silbid|grit|rumor)
+check: wet and dry: filtrarse, encharcado, reseco, salpicar, gotear :: (?:(?:filtr|encharc|resec|salpic|gote|chorre|agrietad|húmed|árid|escurr)[\s\S]*?){2}
+check: temperature or taste: helado, tibio, amargo, salobre, ácido :: (?:helad|tibi|gélid|abrasador|ardient|amarg|salobre|salad|ácid|dulz|sabía a|supo)
+check: sight: vislumbrar, divisar, brillo, desteñirse, gris perla :: (?:vislumbr|divis|brill|desteñ|gris|ros(?:a|ado)|azul|verde|destell|contempl)
+edit: o-c1e-dopaje-cuerpo
+prompt: Argue the case on retroactive doping bans and the medals that change hands years later. You are writing for a sports magazine that has just published the list of six medals from eight years ago that have been given to someone else. Officials and athletes will read you, and both believe the article will prove them right.
+plan: Separate the two questions the debate confuses ; Grant in full the argument of the clean athlete ; Say what is really given back and what isn't ; The argument for testing again, with its awkward side ; Close by moving the question on
+
+## c1-18
+keep: o-c1e-placebo-salud
+task u-c1-18 | Two objects, one diagnosis | 170 260
+prompt: Read "El virus que se fue, pero no del todo" and "El médico que ya no sentía nada" in this unit again. Marina and David each leave an object in a museum of illness: describe both as the curator would, with exact words for material, finish, size, shape, weight, age and condition, and say what each object shows about its owner.
+plan: Object one: material, finish, size ; Its condition, and Marina ; Object two: shape, weight, age ; Its condition, and David ; What the two have in common
+model: Vitrina 1. Bastón plegable de aluminio, de noventa centímetros de largo y apenas trescientos gramos, con empuñadura de caucho. Pertenece a Marina, una mujer que superó la infección en diez días y la fatiga nunca. Dos meses después, subir un tramo de escaleras la dejaba exhausta. El metal está intacto; el caucho, en cambio, presenta un desgaste profundo a la altura de los dedos. Es un objeto liviano que, según ella, pesaba como el plomo.\nVitrina 2. Fonendoscopio de un médico de urgencias, con doce años de uso. El tubo, de plástico recubierto, se ha endurecido y está agrietado; la pieza redonda, de acero pulido, conserva su brillo. David lo describe como una parte de su cuerpo que dejó de sentir. Funcionaba a la perfección, igual que él: aplicaba los protocolos, y por dentro estaba hueco.\nA primera vista, las dos piezas no comparten nada. Una está gastada por fuera y entera por dentro; la otra, al revés. Ambas, sin embargo, miden lo mismo: la distancia entre estar en buen estado y estar bien.
+check: material: de aluminio, de acero, de caucho, de cartón :: \bde (?:aluminio|acero|caucho|plástico|cartón|seda|lona|yeso|corcho|hierro|madera|cuero|vidrio|algodón|plata|papel|terciopelo|lana)
+check: finish: pulido, recubierto, forrado, barnizado, tapizado :: (?:pulid|recubiert|forrad|barniz|tapiz|lijad|metalizad|esmaltad|empuñadura)
+check: size or weight with a figure or a comparison :: (?:centímetros|metros|gramos|kilos|milímetros|como el plomo|de largo|de ancho|de grosor)
+check: condition or age: intacto, gastado, agrietado, desgaste, años de uso :: (?:intact|gastad|desgast|agrietad|deteriorad|oxidad|conserva|años de)
+check: Marina and David :: Marina[\s\S]*David|David[\s\S]*Marina
+check: a contrast: en cambio, sin embargo, al revés :: (?:en cambio|sin embargo|al revés|no obstante|ahora bien)
+edit: o-c1e-placebo-salud
+prompt: Argue the case on placebo groups in trials where a working treatment already exists. You are writing for the newsletter of an ethics committee that approves trials every month. Half its members are researchers and know very well that a trial with a placebo is cleaner and cheaper. That is exactly why it has to be said aloud.
+plan: Grant what a placebo trial is worth ; Narrow the question: not whether it works, but when it may be used ; Answer the argument about clean results ; Cite the rule and show how it limits its exceptions ; Name the real argument, which is money
+swap: Habida cuenta de que el coste => Habida cuenta de que el costo
+
+## c1-19
+keep: o-c1e-simbolos-religion
+task u-c1-19 | A walk against the crowd | 170 260
+prompt: Read "¿A quién pertenece realmente una ciudad?" in this unit again. One of the neighbours who hung the posters takes a journalist for a walk. Write the journalist's chronicle: exactly where things are and how people move, at what speed, where each turns off or drifts; use position and movement in the figurative sense too, and end at the root of the quarrel.
+plan: Where you meet: en pleno centro, hace esquina con, a escasos metros de ; How the tourists move and how the neighbour moves ; A change of direction ; Figurative: al margen de, a años luz de, a la vuelta de la esquina ; The root or origin of the conflict
+model: Quedamos en pleno centro, frente a una panadería que hace esquina con la plaza. A escasos metros, tres grupos avanzaban en fila india detrás de una sombrilla amarilla. Rosario, en cambio, camina pegada a la pared, a toda prisa, como quien conoce la corriente y la evita. Vive a la altura de la iglesia desde hace cuarenta años.\nEn la segunda cuadra nos desviamos. Los turistas seguían deambulando sin rumbo fijo, celular en alto; uno se detuvo de golpe y casi se tambalea al tropezar con un carrito de mercado. En torno a nosotros, los carteles colgaban torcidos de los balcones. El suyo dice: aquí vivimos, no posamos. Detrás de cada ventana, según ella, hay una familia que se aísla o que se va.\nMientras la alcaldía se mantiene al margen, los precios tomaron una velocidad de vértigo. La raíz del problema, dice Rosario, no son los visitantes, sino quienes venden la ciudad como si estuviera vacía. Un acuerdo está a años luz. La temporada alta, por el contrario, está a la vuelta de la esquina.
+check: exact position: en pleno, hace esquina con, a la altura de, a escasos metros, frente a :: (?:(?:en pleno|hace esquina|a la altura de|a escasos|frente a|pegad[oa] a|en torno a|a los pies de|de espaldas)[\s\S]*?){3}
+check: how people move: deambular, desviarse, encaminarse, tambalearse, avanzar :: (?:(?:deambul|desvi|encamin|tambale|avanz|vag[aá]|rumbo|detuv|detien)[\s\S]*?){2}
+check: speed: a toda prisa, a toda velocidad, ritmo, velozmente :: (?:a toda|ritmo|veloz|velocidad|acelerad|pausad|prisa)
+check: figurative: al margen de, a años luz, a la vuelta de la esquina :: (?:al margen|a años luz|a la vuelta de la esquina|al alcance)
+check: the root or origin: raíz, origen, causa, semilla :: (?:raíz|raíces|origen|causa|semilla|surg)
+check: at least 8 sentences :: @minSentences n=8
+edit: o-c1e-simbolos-religion
+prompt: Argue the case on religious symbols in public buildings, and on where the real dividing line is. You are writing for a magazine of ideas whose readers expect you to take one of two sides. Neither side is the one people think: there are believers who want the symbols taken down and agnostics who don't.
+plan: Take apart the line everybody takes for granted ; Take the best argument of each side seriously ; Show that both depend on the case ; What has worked where it has been tried ; Close on the procedure, not on the symbol
+
+## c1-20
+keep: o-c1e-ia-redaccion-medios
+task u-c1-20 | The test that arrived late | 170 260
+prompt: Read "El test que cambió a mi padre de sitio" in this unit again. Regina writes to the company that sold her the kit (usted): a precise account of what happened before, at the same time, immediately afterwards and much later, what could have been foreseen, what came too late, and what they should warn other people of in advance.
+plan: Before: precedentes, antepasados, de antemano ; The moment: en el instante en que, apenas, acto seguido ; Later: con posterioridad, al cabo de ; What was foreseeable: prever, a tiempo ; Late: demora, tardío ; What you ask, con antelación
+model: Señores: En marzo compré uno de sus análisis por simple curiosidad, sin precedentes médicos en la familia y sin sospechar nada. Esperaba, como mucho, algún antepasado pintoresco. Al cabo de casi dos meses, demora de la que nadie me avisó, llegó el informe. En el instante en que abrí el archivo supe que el hombre que me crio no era mi padre biológico. Acto seguido llamé a mi madre; apenas contestó, entendí que ella lo había sabido siempre.\nCon posterioridad he recibido de ustedes tres mensajes, todos con ofertas. Una disculpa tardía habría sido mejor que ninguna. No pretendo que su empresa pudiera prever mi caso, pero sí que previera casos como el mío: cualquier persona previsora sabe que una muestra de saliva puede cambiar una familia. Mientras ustedes calculaban porcentajes, yo reconstruía cuarenta y dos años.\nLes pido, por lo tanto, que adviertan de antemano y con toda claridad de esa posibilidad, y que ofrezcan con antelación el nombre de un psicólogo. Nunca es prematuro avisar. A mí ya se me hizo tarde; a otros, todavía no. Atentamente, Regina
+check: before: precedente, antepasado, de antemano, previo :: (?:precedente|antepasad|de antemano|previ[oa]|con anterioridad|antes de que)
+check: straight after: apenas, acto seguido, en cuanto, al instante :: (?:apenas|acto seguido|en cuanto|al instante|en el instante en que)
+check: later: con posterioridad, al cabo de, tras :: (?:con posterioridad|al cabo de|\btras\b|más tarde|después)
+check: foresee or prevent: prever, previsor, pronosticar, prevenir, a tiempo :: (?:prev(?:er|é|ió|ist|isor|ier|en)|pronostic|predec|a tiempo|anticip)
+check: late: demora, tardío, hacerse tarde, aplazar :: (?:demor|tardí|hizo tarde|hace tarde|aplaz|pospus|retras)
+check: usted or ustedes :: (?:ustedes|usted|les pido|les ruego|les solicito|le pido)
+edit: o-c1e-ia-redaccion-medios
+prompt: Your editor wants to automate the sports and election results first. Argue for starting somewhere else. If you don't automate something, the paper closes sooner: you agree about that. But sports and results are exactly where a mistake spreads fastest and is corrected latest, because nobody reads a result twice. He is your boss, he calls you tú and you call him tú, and he has to decide this week.
+plan: Grant the problem and don't pretend otherwise ; Put his proposal in your own words ; Say why that is the worst place to start ; Propose the right place, and admit it saves less ; Save the part you would sign today
+
+## c1-21
+keep: o-c1e-turismo-viajes
+task u-c1-21 | The woman who always said yes | 170 260
+prompt: Read "La mujer que nunca decía que no" in this unit again. Write Sonia's talk to a group of parents at her children's school: how often things happened, how they began and went on, what kept repeating itself, how it came to an end, and what has stayed with her. It must sound spoken, warm and without self-pity.
+plan: How often: a cada rato, el pan de cada día, rara vez ; How it began and went on: ponerse a, seguir, pasarse la vida ; What kept coming back: una y otra vez, recaer ; The end: poner fin a, acabar por, llegar a ; What remains: quedar grabado, todavía
+model: Buenas noches. Me pidieron hablar de organización y voy a hablar de una palabra corta: no. Durante años la pronuncié rara vez. Coordinaba tres comités de este colegio, hacía la cena de Navidad de veinte personas y cubría turnos a cada rato. Que me pidieran favores era el pan de cada día, y yo iba aceptando, uno tras otro, sin cesar.\nMe pasaba la vida diciendo que el mes siguiente descansaría. Una y otra vez recaía: prometía parar y, en cuanto alguien ponía cara de angustia, retomaba la lista. Llegué a pensar que era generosidad. Acabé por entender, después de un año de terapia, que era miedo: miedo a que, si me negaba, dejaran de quererme.\nUn jueves le puse fin. Alguien me pidió otro favor y dije que no. Me temblaba la voz, pero no pasó nada; esa tarde me quedó grabada. Todavía hoy siento una punzada de culpa cada vez que digo que no. La culpa va pasando. El cansancio, en cambio, permanecía. Siempre que puedan, ensayen: yo empecé con cosas pequeñas.
+check: how often: rara vez, a cada rato, el pan de cada día, siempre que :: (?:(?:rara vez|a cada (?:rato|nada|instante)|pan de cada día|siempre que|cada vez que|jamás|por lo general)[\s\S]*?){2}
+check: ir or pasarse la vida + gerund :: (?:pas[a-záéíóú]+ la vida \S+ndo|\b(?:iba|voy|fui|va|fue|íbamos)\w* \S+ndo)
+check: repeating: una y otra vez, recaer, retomar, recurrente :: (?:una y otra vez|reca(?:í|e|y)|retom|recurrent|dale que dale)
+check: the end: poner fin a, acabar por, acabar + gerund, llegar a + infinitive :: (?:p[uo][a-záéíóú]+ fin|acab[a-záéíóú]+ (?:por|\S+ndo)|llegu[a-záéíóú]+ a \S+r\b|lleg[a-záéíóú]+ a \S+r\b)
+check: what remains: quedar grabado, todavía, permanecer, conservar :: (?:grabad|todavía|permanec|conserv|imborrable)
+edit: o-c1e-turismo-viajes
+prompt: Argue the case for limiting tourism without either of the two words that end the argument. You are writing for a regional newspaper where one side uses "turismofobia" and the other "sostenibilidad", and neither word is any use now. The only fact that has been measured properly is how tourist licences in a building go with rises in the rent in that building.
+plan: Take the sting out of the first word ; Take the industry's figure seriously and say why it settles nothing ; Do the same with your own side's word ; The fact that has been measured, and its limit ; The effect nobody counts, and the prudent order
+swap: licencias turísticas por portal => licencias turísticas por edificio ; subida del alquiler en ese portal => subida del arriendo en ese edificio
+
+## c1-22
+keep: o-c1e-mecenazgo-arte
+task u-c1-22 | Figures for a restaurant | 170 260
+prompt: Read "Lo que sobra al final del turno" in this unit again. Álvaro has to convince a second restaurant. Write his presentation (ustedes), with figures you invent but that make sense: proportions, rounded amounts, rises and falls, groups and portions, how far each thing matters, and an answer to the fear that someone might fall ill.
+plan: The scale of the problem: un tercio, toneladas, un montón ; Round numbers: unos, alrededor de, cerca de ; What went up and down ; Degree: en gran medida, apenas, hasta qué punto ; The fear, and its figure ; What you ask for
+model: Buenos días. Voy a empezar con un puñado de números. Cada noche, en nuestra cocina, sobraban alrededor de doce kilos de comida, es decir, cerca de una quinta parte de lo que se preparaba. Al año eran más de cuatro toneladas. Todo iba a la basura.\nHace dos años propuse llamar a un banco de alimentos. La dirección se negó en redondo: temía que alguien se intoxicara. La probabilidad es, en gran medida, insignificante. De unas nueve mil porciones entregadas, ni una sola ha causado problemas, siempre que se respete la cadena de frío. El gasto adicional apenas llega a una décima parte de lo que ahorramos en bolsas y recolección.\nDesde entonces, el desperdicio ha disminuido en un sesenta por ciento, aproximadamente, y la cantidad de personas atendidas se ha duplicado. También hubo un efecto inesperado: los cocineros calculan mejor y compran menos, de modo que el costo por plato ha bajado poco a poco. Como mucho, les pido veinte minutos por turno y una dosis de paciencia. No es una millonada. A fin de cuentas, lo que sobra no es comida: es costumbre.
+check: a proportion: un tercio, una quinta parte, por ciento, la mitad :: (?:un tercio|parte|por ciento|la mitad|dos tercios)
+check: a rounded amount: unos, alrededor de, cerca de, aproximadamente, más de :: (?:(?:\bunos\b|\bunas\b|alrededor de|cerca de|aproximadamente|más de|casi)[\s\S]*?){2}
+check: rises and falls: aumentar, disminuir, duplicarse, bajar :: \b(?:aument|disminu|duplic|baj[aóe]|sub(?:e|ió|ido)|reduc|increment)
+check: a group or portion: un puñado, una dosis, toneladas, un montón :: (?:puñado|dosis|tonelada|montón|pizca|lote|rodaja|sorbo|muchedumbre|porciones)
+check: degree: en gran medida, apenas, hasta cierto punto, como mucho :: (?:en gran medida|apenas|hasta cierto punto|como mucho|en absoluto|sumamente|en redondo|escasamente)
+check: answer the fear: temía que, siempre que, ni una sola :: (?:tem[ií]|miedo|riesgo|intoxic)
+edit: o-c1e-mecenazgo-arte
+prompt: Answer the trustee who says that private money has never influenced the museum's programme. Without that money half the exhibitions of the last ten years would not have happened, and you know it. But of the fourteen shows the foundation paid for, eleven were of artists whose work it collects. Probably nobody asked for anything, and that is exactly the point. You call each other tú.
+plan: Grant that the museum depends on the money ; Put the claim in your own words before you answer it ; The fact, and what it takes to read it ; The version with no villains, which is the awkward one ; Grant that public money isn't innocent either, and say the difference
+
+## c1-23
+keep: o-c1e-pensiones-economia o-c1e-callejero-identidad
+task u-c1-23 | Does this house exist | 170 260
+prompt: Read "La casa que llegó en un camión" in this unit again. A newspaper has published the story with the headline "Se acabó la lista de espera". Write the correction (formal): what exists and what doesn't yet, what is certain and what is only suspected, what is available, what people idealise, and what would be needed for the headline to come true.
+plan: Quote the headline and correct it ; What exists, what has ceased to ; Certain: es indudable que; doubtful: es dudoso que, cabe sospechar que ; Available, accessible ; Idealised or real ; What is required: hace falta que, es requisito que
+model: El titular «Se acabó la lista de espera», publicado el martes, no se ajusta a la realidad. Lo que existe, por ahora, es un bloque de apartamentos construido con contenedores marítimos en una bodega de las afueras. Es indudable que el método acorta los plazos y que los módulos llegan terminados al lote. No cabe duda tampoco de que otras tres alcaldías han pedido el mismo proyecto.\nEs dudoso, sin embargo, que la lista desaparezca. Las viviendas disponibles son unas pocas decenas y los inscritos, cientos. Cabe sospechar, además, que parte del ahorro se esfume en cuanto escaseen los contenedores usados: los propios promotores admiten que el suministro no es estable. Nadie finge lo contrario, salvo nuestro titular, que idealizó una prueba y la presentó como una solución.\nPara que la noticia llegara a hacerse realidad harían falta tres cosas: que hubiera contenedores a buen precio, que los lotes fueran accesibles y que la alcaldía no tuviera más remedio que cumplir. Mientras tanto, la lista subsiste. Este diario lamenta haber dado por cierto lo que todavía está por verse.
+check: existence: existir, desaparecer, subsistir, surgir :: (?:exist|desaparec|subsist|surg|extingu|dej[a-z]+ de existir)
+check: certain: es indudable que, no cabe duda de que :: (?:indudable|no cabe (?:la menor )?duda|es (?:evidente|cierto|innegable) que|sin duda)
+check: doubtful + subjunctive: es dudoso que, dudo que, cabe sospechar que :: (?:es dudoso|dudo|dudamos|cabe (?:sospechar|dudar)|está por ver)
+check: available or accessible :: (?:disponib|accesib|al alcance|inalcanzable)
+check: idealise, pretend, come true: idealizar, fingir, hacerse realidad :: (?:idealiz|fing|hacerse realidad|realidad|aparent|simul)
+check: needs: hace falta que, es requisito que, no tener más remedio que :: (?:hac(?:e|en|ía|ían|ría|rían) falta|harían? falta|requisito|es (?:preciso|imprescindible)|más remedio que|se requiere)
+edit: o-c1e-pensiones-economia
+prompt: File the formal submission to a public consultation on the pension reform. You don't dispute the reform: you dispute article three, which counts the last twenty-nine years of contributions with no transition for people whose careers were interrupted earlier. Whoever reads it files a hundred a day. Use usted.
+plan: Identify the file and the date ; Make clear what is NOT disputed ; The exact article and the exact fault ; Recognise the safeguard the text does have ; What you ask for, and what you enclose
+swap: A la Secretaría de Estado de Seguridad Social: => Al Ministerio de Trabajo: ; de esa Secretaría => de ese Ministerio
+edit: o-c1e-callejero-identidad
+prompt: Argue the case on renaming streets, and on who gets to decide. The council votes on Thursday on a list of eleven names. You are writing in the local paper, where half the readers believe that removing a name is erasing history and the other half that keeping it is agreeing with it.
+plan: Tell keeping a record from giving a name ; Take the argument about erasing history seriously, and show it's false ; Grant the real risk on the other side ; The criterion that causes least conflict, and why ; The practical cost, which means changing little
+swap: las que se cambiaron en la Transición no han dejado hueco => las que se han cambiado en otras ciudades no han dejado hueco ; el coste del cambio => el costo del cambio
+
+## c1-24
+task u-c1-24 | Who bought your ticket | 180 270
+prompt: Read "La boleta que no pudiste comprar" in this unit again. Write to the promoter of the concert (usted, ustedes) on behalf of a group of fans. Judge, with the exact word each time, what is usual and what is not, what matters, what is acceptable and what is outrageous, what is out of place, what you are willing to go along with, and which mistake they should put right. General first, then details.
+plan: A grandes rasgos: the situation ; What is usual and what isn't ; Acceptable: es razonable; unacceptable: resulta inadmisible que ; What you would settle for ; The mistake to correct ; A closing line that leaves them a way out
+model: Señores: Les escribimos en nombre de cuatrocientos seguidores que se quedaron sin boleta. A grandes rasgos, los hechos son conocidos: en tres minutos todo estaba agotado y, quince después, las mismas sillas se revendían hasta ocho veces más caras. Que un concierto se llene es lo habitual; que se llene de programas automáticos se sale de lo común.\nEntendemos que es razonable limitar el número de compras y hasta cobrar un recargo. Resulta inadmisible, en cambio, que su página siga sin distinguir a una persona de una máquina. Llamar a esto «lotería», como hicieron ustedes en su comunicado, nos parece una salida fuera de lugar. No es un detalle insignificante: quien ahorró durante meses merece, por lo menos, que se le diga la verdad.\nNo pretendemos que se anule la venta; nos conformamos con que la próxima se haga con nombre y cédula. Más concretamente, pedimos que se reserve un tercio de las boletas para la taquilla. Si reconocen el desacierto y lo enmiendan a tiempo, haremos la vista gorda con el resto. La música, al fin y al cabo, es apasionante; las filas virtuales, no tanto. Atentamente,
+check: general, then particular: a grandes rasgos, más concretamente :: (?:a grandes rasgos|en líneas generales|en términos generales|por lo general)[\s\S]*(?:concretamente|en concreto|en particular|en detalle)
+check: usual or not: lo habitual, inusual, fuera de lo común :: (?:habitual|usual|convencional|fuera de lo común|de lo común|excepcional|corriente)
+check: unacceptable, with que + subjunctive: resulta inadmisible que :: (?:inadmisible|intolerable|inaceptable|indignante|un disparate|una barbaridad)[^.]* que (?:no )?(?:\S+ )?(?:\S+ )?[a-záéíóúñ]*(?:a|e|an|en|ga|ra|ran)\b
+check: what is out of place, or appropriate :: (?:fuera de lugar|apropiad|inapropiad|oportun|adecuad|pertinente)
+check: going along: conformarse con, ceder, hacer la vista gorda, visto bueno :: (?:conform|ced(?:er|emos|imos)|vista gorda|visto bueno|de buen grado|a regañadientes)
+check: a mistake put right: desacierto, error, enmendar, corregir, rectificar :: (?:desaciert|error|enm(?:e|ie)nd|corr[ei]g|rectific|subsan)
+
+## c1-25
+task u-c1-25 | The river that came back | 180 270
+prompt: Read "El río que llevaba un siglo bajo el asfalto" in this unit again. Write the evaluation the council will read three years from now, when the works are finished: what the project consisted of, what it cost and whether it was worth it, what succeeded and by how little, what was made easier or harder, who was skilled and who was not, and what use is made of what was left over. You decide how well it went, but be precise.
+plan: What it is: consta de, está constituido por, en esencia ; The price, in three different words ; Success and failure: triunfar, por los pelos, un fracaso rotundo ; Easier and harder: facilitar, dificultar ; Skill: competente, torpe ; Use: aprovechar, sacar provecho, servir de
+model: El proyecto constaba de dos partes: la retirada del asfalto y la recuperación de casi dos kilómetros de cauce. En esencia, se trataba de devolverle a la ciudad un río que llevaba un siglo enterrado. El desembolso total superó en un doce por ciento el presupuesto inicial; aun así, resulta módico si se compara con lo que cuesta mantener una avenida.\nLa obra se entregó a tiempo, aunque por los pelos: faltaban dos días para que venciera el plazo. Los ingenieros se mostraron muy competentes resolviendo el problema de los olores; la comunicación con los comerciantes, en cambio, fue torpe y dificultó las cosas durante el primer año. Tres locales cerraron. Ese es el fracaso que conviene no disimular.\nHoy el balance es más que aceptable. El paseo facilita el paso de los peatones, los arriendos han ganado valor y la zona tiene pinta de haber sido siempre así. El asfalto retirado se aprovechó para caminos rurales, de modo que ni lo inservible se perdió. No ha sido una ganga, pero pocas inversiones han resultado tan rentables. Sería difícil de explicar que no se repitiera en otros barrios.
+check: what it consists of: constar de, estar constituido por, en esencia :: (?:const(?:a|aba) de|constituid|consist(?:e|ía|ió) en|en esencia)
+check: cost and value: desembolso, módico, ganga, costoso, ganar valor :: (?:(?:desembolso|módic|ganga|costos|valor|importe|presupuesto|rentable|asequible)[\s\S]*?){2}
+check: success or failure: por los pelos, fracaso, éxito, triunfar :: (?:por los pelos|fracas|éxito|triunf|logr|rotund)
+check: easier and harder: facilitar, dificultar, agilizar, complicar :: (?:facilit|agiliz|posibilit)[\s\S]*|(?:dificult|complic|obstacul)
+check: skill: competente + gerund, torpe, hábil :: (?:competente|torpe|hábil|incompetent|diestr|maña)
+check: use: aprovechar, sacar provecho, servir, inservible :: (?:aprovech|provecho|serv(?:ir|ía|ible)|sirv|inservible|utilidad)
+check: fácil de or difícil de + infinitive :: (?:fácil|difícil)(?:es)? de [a-záéíóúñ]+r\b
+
+## c1-26
+task u-c1-26 | Paula and her mentor | 180 270
+prompt: Read "El ascenso que no se sentía merecido" in this unit again. Write the conversation with the mentor as a scene in a novel, then one paragraph in which Paula thinks it over that night. Say how each thing is said (not just dijo) and how it is thought, with the precise verb: hint, blurt out, stammer, insist, realise, suspect, turn over in one's mind. Report at least two lines in indirect speech.
+plan: The first silence, and who breaks it ; Three verbs of saying other than decir ; Two lines in indirect speech, with the tenses moved back ; That night: three verbs of thinking ; What she realises, or doesn't
+model: Paula tardó en hablar. Le dio vueltas a la taza, balbuceó una disculpa y por fin soltó, casi en un susurro, que no se merecía el cargo. La mentora no la contradijo. Le preguntó, con toda calma, qué prueba tenía. Paula enumeró tres errores de aquel mes. ¿Y los aciertos?, insinuó la otra. Esos, murmuró ella, habían sido suerte.\nEntonces la mentora dejó la cuchara y le confesó, sin rodeos, que había sentido lo mismo durante quince años. Le contó que en su primera reunión como directora había ensayado el saludo frente al espejo, convencida de que la descubrirían antes del almuerzo. Nadie descubrió nada, recalcó, porque no había nada que descubrir. Paula se echó a reír y reconoció que ella también ensayaba.\nAquella noche no pudo dormir. Repasó una por una las palabras de la mentora y sospechó, por costumbre, que lo había dicho por lástima. Luego lo pensó mejor. Cayó en la cuenta de que llevaba ocho meses dando por sentado que los demás veían lo que ella imaginaba. ¿Y si dudar fuera, simplemente, la manera en que algunos trabajan? No lo resolvió. Pero, antes de apagar la luz, se le ocurrió que por primera vez se había planteado la pregunta al revés.
+check: three verbs of saying other than decir: balbucear, insinuar, soltar, confesar, murmurar, insistir :: (?:(?:balbuce|insinu|solt|suelta|confes|murmur|insist|recalc|reconoc|replic|susurr|exclam|protest|admit|aclar|asegur|tartamude)[\s\S]*?){3}
+check: three verbs of thinking: caer en la cuenta, sospechar, repasar, dar por sentado, darle vueltas a :: (?:(?:en la cuenta|sospech|repas|por sentado|vueltas|reflexion|medit|se le ocurri|plante|recapacit|deduj|intuy|comprend|pensó mejor|convencid)[\s\S]*?){3}
+check: how it is said: sin rodeos, en un susurro, con calma, entre dientes :: (?:sin rodeos|en un susurro|en voz|con (?:toda )?calma|entre dientes|a media voz|sin tapujos|de golpe|con un hilo)
+check: indirect speech, with the past perfect or the conditional :: (?:que|si|qué) [^.]*(?:había|habían|habría|[a-z]+ría)\b
+check: at least 10 sentences :: @minSentences n=10

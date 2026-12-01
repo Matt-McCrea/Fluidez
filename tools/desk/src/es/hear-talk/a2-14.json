@@ -1,0 +1,158 @@
+{
+ "hear": {
+  "from": "p-excursion-montana-verbos3",
+  "title": "Up the hill",
+  "kind": "talk",
+  "speakersNote": "A person tells about a day out with the family.",
+  "questions": [
+   {
+    "q": "Where did the family go last Sunday?",
+    "options": [
+     "To a hill in Bogotá",
+     "To a park by the river",
+     "To a farm outside the city"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the speaker's brother think of the plan at first?",
+    "options": [
+     "He wanted to go earlier",
+     "He did not want to go",
+     "He had planned it himself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the weather like?",
+    "options": [
+     "Rainy all day",
+     "A bit foggy, then the sun came out",
+     "Hot and clear from the start"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did they stop on the way?",
+    "options": [
+     "To take photos of the city",
+     "To drink water and rest their legs",
+     "To wait for a friend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the brother not reach the top?",
+    "options": [
+     "He had an injured knee",
+     "He lost his way",
+     "He was too tired after breakfast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did the others wait for the brother?",
+    "options": [
+     "In a café",
+     "On a bench near the top",
+     "At the bus station"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a2-14-k1",
+  "title": "With or without a",
+  "brief": "Talk about your habits and tastes in general, and about one day you remember. One or two sentences each time.",
+  "prompts": [
+   {
+    "x": "¿Qué haces los fines de semana?",
+    "en": "What do you do at the weekend?",
+    "hints": [
+     "Los sábados",
+     "Los domingos",
+     "Compro"
+    ],
+    "model": [
+     {
+      "x": "Los sábados compro fruta en el mercado y los domingos veo a mis padres.",
+      "en": "On Saturdays I buy fruit at the market and on Sundays I see my parents."
+     }
+    ]
+   },
+   {
+    "x": "¿Prefieres tinto o jugo?",
+    "en": "Do you prefer black coffee or juice?",
+    "hints": [
+     "Prefiero el",
+     "Por la mañana",
+     "tomo"
+    ],
+    "model": [
+     {
+      "x": "Prefiero el tinto por la mañana, pero por la noche tomo agua.",
+      "en": "I prefer black coffee in the morning, but at night I drink water."
+     }
+    ]
+   },
+   {
+    "x": "¿Prefieres el pescado?",
+    "en": "Do you prefer fish?",
+    "hints": [
+     "No, prefiero",
+     "Como",
+     "Una vez por"
+    ],
+    "model": [
+     {
+      "x": "No, prefiero la carne. Como pescado una vez por semana.",
+      "en": "No, I prefer meat. I eat fish once a week."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that last Sunday you went up Monserrate, a hill in Bogotá.",
+    "hints": [
+     "El domingo pasado",
+     "subimos a"
+    ],
+    "model": [
+     {
+      "x": "El domingo pasado subimos a Monserrate, un cerro de Bogotá.",
+      "en": "Last Sunday we went up Monserrate, a hill in Bogotá."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you stopped to drink water and rest your legs.",
+    "hints": [
+     "Hicimos una parada",
+     "para"
+    ],
+    "model": [
+     {
+      "x": "Hicimos una parada para tomar agua y descansar las piernas.",
+      "en": "We stopped to drink water and rest our legs."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that Monday was a difficult day for your friend Marcos.",
+    "hints": [
+     "El lunes fue",
+     "para Marcos"
+    ],
+    "model": [
+     {
+      "x": "El lunes fue un día difícil para Marcos.",
+      "en": "Monday was a difficult day for Marcos."
+     }
+    ]
+   }
+  ]
+ }
+}

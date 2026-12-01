@@ -1,0 +1,156 @@
+{
+ "hear": {
+  "from": "p-cita-con-amigas-verbos15",
+  "title": "Friday evenings",
+  "kind": "talk",
+  "speakersNote": "One person talks about a weekly habit.",
+  "questions": [
+   {
+    "q": "When does the speaker meet her friends?",
+    "options": [
+     "Every Sunday",
+     "Every Friday",
+     "Every morning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does the speaker always wait a little?",
+    "options": [
+     "She wants to be early",
+     "A friend is often late",
+     "The café opens late"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where do they sit?",
+    "options": [
+     "Outside on the street",
+     "At the bar",
+     "Near the window"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do they spend hours doing?",
+    "options": [
+     "Playing cards together",
+     "Looking at shops",
+     "Talking about it all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the usual table tell you?",
+    "options": [
+     "They are new in the café",
+     "They come there often",
+     "They never talk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does she need these moments?",
+    "options": [
+     "To meet new people",
+     "To switch off",
+     "To practise English"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the evening end?",
+    "options": [
+     "They plan to meet again next week",
+     "They never agree on anything",
+     "They leave in a hurry"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "talk": {
+  "id": "a1-16-k1",
+  "title": "People and places",
+  "brief": "Talk about places you have been and where you were born. One short sentence each time.",
+  "prompts": [
+   {
+    "x": "¿Has estado alguna vez en Argentina?",
+    "en": "Have you ever been to Argentina?",
+    "hints": [
+     "Sí, ...",
+     "No, nunca ..."
+    ],
+    "model": [
+     {
+      "x": "Sí, he estado dos veces.",
+      "en": "Yes, I've been twice."
+     }
+    ],
+    "model2": [
+     {
+      "x": "No, nunca he estado en Argentina.",
+      "en": "No, I have never been to Argentina."
+     }
+    ]
+   },
+   {
+    "x": "¿Dónde te gustaría estudiar español?",
+    "en": "Where would you like to study Spanish?",
+    "hints": [
+     "Me gustaría ...",
+     "En ..."
+    ],
+    "model": [
+     {
+      "x": "Me gustaría estudiar en Medellín.",
+      "en": "I would like to study in Medellín."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that you were born in Havana but studied in Madrid.",
+    "hints": [
+     "Nací en ...",
+     "Pero ..."
+    ],
+    "model": [
+     {
+      "x": "Nací en La Habana pero estudié en Madrid.",
+      "en": "I was born in Havana but studied in Madrid."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that your favourite colour is green.",
+    "hints": [
+     "Mi color ...",
+     "Es el ..."
+    ],
+    "model": [
+     {
+      "x": "Mi color favorito es el verde.",
+      "en": "My favourite colour is green."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Say that Mrs García has not arrived yet.",
+    "hints": [
+     "La señora ...",
+     "Todavía no ..."
+    ],
+    "model": [
+     {
+      "x": "La señora García todavía no ha llegado.",
+      "en": "Mrs García hasn't arrived yet."
+     }
+    ]
+   }
+  ]
+ }
+}

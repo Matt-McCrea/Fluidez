@@ -70,7 +70,7 @@
     {
      "x": "гру́стно",
      "en": "sad, it feels sad",
-     "tr": "grústna"
+     "tr": "grúsna"
     },
     {
      "x": "ве́село",
@@ -485,7 +485,9 @@
       {
        "en": "How old are you? (polite)",
        "x": "Ско́лько вам лет?",
-       "alts": [],
+       "alts": [
+        "Вам ско́лько лет?"
+       ],
        "why": "вы, вам.",
        "tr": "Skólʹka vam let?"
       },
@@ -1148,7 +1150,7 @@
     {
      "x": "коне́чно",
      "en": "of course",
-     "tr": "kanyéshna"
+     "tr": "kanéshna"
     }
    ],
    "blocks": [
@@ -1280,7 +1282,7 @@
     },
     {
      "t": "note",
-     "html": "<b>Коне́чно</b> (of course) is said <i>kanyéshna</i>, with sh."
+     "html": "<b>Коне́чно</b> (of course) is said <i>kanéshna</i>, with sh."
     },
     {
      "t": "h",
@@ -1450,7 +1452,7 @@
      "help": "Type the Russian.",
      "items": [
       {
-       "en": "I need to go home.",
+       "en": "I need to go home. (on foot)",
        "x": "Мне ну́жно идти́ домо́й.",
        "alts": [
         "Мне на́до идти́ домо́й.",
@@ -1547,7 +1549,7 @@
        "tr": "Im nuzhný dénʹgi."
       },
       {
-       "en": "Tima needed to go home.",
+       "en": "Tima needed to go home. (on foot)",
        "x": "Ти́ме ну́жно бы́ло идти́ домо́й.",
        "tr": "Tími núzhna býla ittí damóy.",
        "alts": [
@@ -1756,143 +1758,10 @@
      ]
     }
    ],
-   "recap": "Ivan Sergeyevich took the letter home. That evening his friends told him to ring Lida. Lyudmila found the number and Tima made the call."
+   "recap": "Emma and Tima walked to the garden and found drawer seven. The key fitted, and inside was a letter with one name on it: Ivan. They did not open it."
   }
  ],
  "texts": [
-  {
-   "id": "a1-11-t1",
-   "title": "Пра́вила са́да",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Сад рабо́тает ка́ждый день. Вре́мя рабо́ты с 9 до 17 часо́в.",
-      "en": "The garden is open every day. Working hours are from 9 to 17.",
-      "tr": "Sat rabótayit kázhdyy denʹ. Vrémya rabóty s 9 da 17 chisóf."
-     },
-     {
-      "x": "В саду́ мо́жно гуля́ть, чита́ть и отдыха́ть.",
-      "en": "In the garden you may walk, read and rest.",
-      "tr": "F sadú mózhna gulyátʹ, chitátʹ i addykhátʹ."
-     },
-     {
-      "x": "Мо́жно фотографи́ровать цветы́.",
-      "en": "You may photograph the flowers.",
-      "tr": "Mózhna fatagrafíravatʹ tsvitý."
-     }
-    ],
-    [
-     {
-      "x": "Здесь нельзя́ кури́ть.",
-      "en": "You must not smoke here.",
-      "tr": "Zdesʹ nilʹzyá kurítʹ."
-     },
-     {
-      "x": "Цветы́ нельзя́ брать с собо́й.",
-      "en": "You must not take the flowers with you.",
-      "tr": "Tsvitý nilʹzyá bratʹ s sabóy."
-     },
-     {
-      "x": "На маши́не в сад нельзя́.",
-      "en": "No cars in the garden.",
-      "tr": "Na mashýni f sat nilʹzyá."
-     },
-     {
-      "x": "Есть и пить мо́жно то́лько в кафе́.",
-      "en": "You may eat and drink only in the cafe.",
-      "tr": "Yestʹ i pitʹ mózhna tólʹka f kafé."
-     }
-    ],
-    [
-     {
-      "x": "Вам нужна́ по́мощь? Позвони́те Ива́ну Серге́евичу.",
-      "en": "Do you need help? Ring Ivan Sergeyevich.",
-      "tr": "Vam nuzhná pómashchʹ? Pazvaníti Ivánu Sirgéyivichu."
-     },
-     {
-      "x": "Его́ но́мер 33 18 40.",
-      "en": "His number is 33 18 40.",
-      "tr": "Yivó nómir 33 18 40."
-     },
-     {
-      "x": "Ве́чером сад не рабо́тает.",
-      "en": "In the evening the garden is closed.",
-      "tr": "Véchiram sat ni rabótayit."
-     },
-     {
-      "x": "Э́то на́до знать. Спаси́бо!",
-      "en": "You need to know this. Thank you!",
-      "tr": "Éta náda znatʹ. Spasíba!"
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "пра́вила",
-     "en": "rules",
-     "tr": "právila"
-    },
-    {
-     "x": "с собо́й",
-     "en": "with you",
-     "tr": "s sabóy"
-    },
-    {
-     "x": "позвони́те",
-     "en": "ring (polite command)",
-     "tr": "pazvaníti"
-    },
-    {
-     "x": "брать",
-     "en": "to take (the unfinished partner of взять)",
-     "tr": "bratʹ"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Which of these is not allowed?",
-     "options": [
-      "Reading on a bench",
-      "Photographing the flowers",
-      "Taking flowers away",
-      "Resting in the garden"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What should you do if you need help?",
-     "options": [
-      "Ask in the cafe",
-      "Ring Ivan Sergeyevich",
-      "Write a note",
-      "Wait at the gate"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "May you drive into the garden?",
-     "options": [
-      "Yes",
-      "Only at weekends",
-      "No",
-      "Only with a ticket"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Что мо́жно де́лать в саду́?",
-     "accept": [
-      "гуля́ть",
-      "чита́ть",
-      "отдыха́ть",
-      "гуля́ть, чита́ть и отдыха́ть",
-      "фотографи́ровать цветы́",
-      "Мо́жно гуля́ть, чита́ть и отдыха́ть."
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-11-t2",
    "title": "Что кому́ подари́ть?",
@@ -1903,7 +1772,7 @@
       "x": "Здра́вствуйте! Меня́ зову́т Э́мма. Мне два́дцать де́вять лет.",
       "en": "Hello! My name is Emma. I am twenty-nine.",
       "s": "Э́мма",
-      "tr": "Zdrástvuytye! Minyá zavút Émma. Mne dváttsatʹ dévitʹ let."
+      "tr": "Zdrástvuyti! Minyá zavút Émma. Mne dváttsatʹ dévitʹ let."
      },
      {
       "x": "У меня́ есть друг Анто́н. Ему́ три́дцать два го́да. Он лю́бит чай и ста́рые кни́ги.",
@@ -1923,7 +1792,7 @@
       "x": "Здра́вствуйте! Я Лев. Ма́ме се́мьдесят лет.",
       "en": "Hello! I am Lev. My mum is seventy.",
       "s": "Лев",
-      "tr": "Zdrástvuytye! Ya Lef. Mámi sémʹdisit let."
+      "tr": "Zdrástvuyti! Ya Lef. Mámi sémʹdisit let."
      },
      {
       "x": "Ей нра́вятся цветы́ и му́зыка, но у неё нет вре́мени.",
@@ -2012,6 +1881,165 @@
       "Два́дцать де́вять лет.",
       "Ей два́дцать де́вять лет."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-11-h1",
+   "title": "Rules of the garden",
+   "band": "A1",
+   "kind": "message",
+   "speakersNote": "An announcement for visitors to a public garden.",
+   "paras": [
+    [
+     {
+      "x": "Сад рабо́тает ка́ждый день. Вре́мя рабо́ты с 9 до 17 часо́в.",
+      "en": "The garden is open every day. Working hours are from 9 to 17.",
+      "tr": "Sat rabótayit kázhdyy denʹ. Vrémya rabóty s 9 da 17 chisóf."
+     },
+     {
+      "x": "В саду́ мо́жно гуля́ть, чита́ть и отдыха́ть.",
+      "en": "In the garden you may walk, read and rest.",
+      "tr": "F sadú mózhna gulyátʹ, chitátʹ i addykhátʹ."
+     },
+     {
+      "x": "Мо́жно фотографи́ровать цветы́.",
+      "en": "You may photograph the flowers.",
+      "tr": "Mózhna fatagrafíravatʹ tsvitý."
+     }
+    ],
+    [
+     {
+      "x": "Здесь нельзя́ кури́ть.",
+      "en": "You must not smoke here.",
+      "tr": "Zdesʹ nilʹzyá kurítʹ."
+     },
+     {
+      "x": "Цветы́ нельзя́ брать с собо́й.",
+      "en": "You must not take the flowers with you.",
+      "tr": "Tsvitý nilʹzyá bratʹ s sabóy."
+     },
+     {
+      "x": "На маши́не в сад нельзя́.",
+      "en": "No cars in the garden.",
+      "tr": "Na mashýni f sat nilʹzyá."
+     },
+     {
+      "x": "Есть и пить мо́жно то́лько в кафе́.",
+      "en": "You may eat and drink only in the cafe.",
+      "tr": "Yestʹ i pitʹ mózhna tólʹka f kafé."
+     }
+    ],
+    [
+     {
+      "x": "Вам нужна́ по́мощь? Позвони́те Ива́ну Серге́евичу.",
+      "en": "Do you need help? Ring Ivan Sergeyevich.",
+      "tr": "Vam nuzhná pómashchʹ? Pazvaníti Ivánu Sirgéyivichu."
+     },
+     {
+      "x": "Его́ но́мер 33 18 40.",
+      "en": "His number is 33 18 40.",
+      "tr": "Yivó nómir 33 18 40."
+     },
+     {
+      "x": "Ве́чером сад не рабо́тает.",
+      "en": "In the evening the garden is closed.",
+      "tr": "Véchiram sat ni rabótayit."
+     },
+     {
+      "x": "Э́то на́до знать. Спаси́бо!",
+      "en": "You need to know this. Thank you!",
+      "tr": "Éta náda znatʹ. Spasíba!"
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "пра́вила",
+     "en": "rules",
+     "tr": "právila"
+    },
+    {
+     "x": "с собо́й",
+     "en": "with you",
+     "tr": "s sabóy"
+    },
+    {
+     "x": "позвони́те",
+     "en": "ring (polite command)",
+     "tr": "pazvaníti"
+    },
+    {
+     "x": "брать",
+     "en": "to take (the unfinished partner of взять)",
+     "tr": "bratʹ"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are the opening hours?",
+     "options": [
+      "From 9 to 17",
+      "From 10 to 16",
+      "From 9 to 18"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which of these may you do in the garden?",
+     "options": [
+      "Smoke",
+      "Read",
+      "Take flowers away"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which of these is not allowed?",
+     "options": [
+      "Taking flowers away",
+      "Walking",
+      "Photographing flowers"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where may you eat and drink?",
+     "options": [
+      "Anywhere in the garden",
+      "Near the entrance",
+      "Only in the cafe"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Could you have a picnic on the grass?",
+     "options": [
+      "Yes, in the afternoon",
+      "No, only in the cafe",
+      "Yes, if it is warm"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Could you visit at eight in the evening?",
+     "options": [
+      "No, it is closed",
+      "Yes, until nine",
+      "Yes, with a guide"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Whom should you ring if you need help?",
+     "options": [
+      "The cafe",
+      "Ivan Sergeyevich",
+      "The library"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2210,7 +2238,7 @@
       "Мне нужна́ кни́га.",
       "Мне нужна́ кни́га для Анто́на."
      ],
-     "tr": "Zdrástvuytye, Émma! Shto vam núzhna?"
+     "tr": "Zdrástvuyti, Émma! Shto vam núzhna?"
     },
     {
      "npc": "Для кого́ кни́га?",
@@ -2245,6 +2273,114 @@
       "Спаси́бо, Людми́ла! До свида́ния!"
      ],
      "tr": "Sivódnya s 9 da 17 chisóf."
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-11-k1",
+   "title": "Feelings and favours",
+   "brief": "Say how you feel and how old you are, say whom you ring and ask for small things. One short sentence each time is enough.",
+   "prompts": [
+    {
+     "x": "Вам хо́лодно?",
+     "en": "Are you cold?",
+     "tr": "Vam khóladna?",
+     "hints": [
+      "Да, мне ...",
+      "Нет, мне ..."
+     ],
+     "model": [
+      {
+       "x": "Мне хо́лодно.",
+       "en": "I am cold.",
+       "tr": "Mne khóladna."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Нет, мне тепло́.",
+       "en": "No, I am warm.",
+       "tr": "Net, mnye tipló."
+      }
+     ]
+    },
+    {
+     "x": "Ско́лько вам лет?",
+     "en": "How old are you?",
+     "tr": "Skólʹka vam let?",
+     "hints": [
+      "Мне ... лет",
+      "А вам?"
+     ],
+     "model": [
+      {
+       "x": "Мне три́дцать лет.",
+       "en": "I am thirty years old.",
+       "tr": "Mnye trídtsatʹ lyet."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Мне два́дцать пять лет.",
+       "en": "I am twenty-five years old.",
+       "tr": "Mnye dvátsatʹ pyatʹ lyet."
+      }
+     ]
+    },
+    {
+     "x": "Кому́ ты звони́шь?",
+     "en": "Who are you ringing?",
+     "tr": "Kamú ty zvaníshʹ?",
+     "hints": [
+      "Я звоню́ ...",
+      "Я звоню́ ма́ме"
+     ],
+     "model": [
+      {
+       "x": "Я звоню́ ма́ме.",
+       "en": "I am ringing Mum.",
+       "tr": "Ya zvanyú mámi."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Я звоню́ Ве́ре.",
+       "en": "I am ringing Vera.",
+       "tr": "Ya zvanyú Véri."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend whether he is hot.",
+     "hints": [
+      "Тебе́ ...?",
+      "... жа́рко?"
+     ],
+     "model": [
+      {
+       "x": "Тебе́ жа́рко?",
+       "en": "Are you hot? (friend)",
+       "tr": "Tibé zhárka?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask politely whether you may take the key.",
+     "hints": [
+      "Мо́жно ...?",
+      "... ключ?"
+     ],
+     "model": [
+      {
+       "x": "Мо́жно взять ключ?",
+       "en": "May I take the key?",
+       "tr": "Mózhna vzyatʹ klyuch?"
+      }
+     ]
     }
    ]
   }
@@ -2416,7 +2552,9 @@
    "lesson": "a1-11-l1",
    "en": "How old are you? (friend)",
    "x": "Ско́лько тебе́ лет?",
-   "alts": [],
+   "alts": [
+    "Тебе́ ско́лько лет?"
+   ],
    "why": "To you, friend: тебе́.",
    "tr": "Skólʹka tibé let?"
   },

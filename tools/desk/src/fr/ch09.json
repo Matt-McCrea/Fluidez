@@ -405,30 +405,82 @@
        "x": "J'ai trouvé une boîte hier.",
        "alts": [
         "Hier j'ai trouvé une boîte."
+       ],
+       "chips": [
+        "j'ai",
+        "trouvé",
+        "une",
+        "boîte",
+        "hier"
        ]
       },
       {
        "en": "She has not forgotten the label.",
-       "x": "Elle n'a pas oublié l'étiquette."
+       "x": "Elle n'a pas oublié l'étiquette.",
+       "chips": [
+        "elle",
+        "n'a",
+        "pas",
+        "oublié",
+        "l'étiquette"
+       ]
       },
       {
        "en": "We waited for the tram.",
-       "x": "Nous avons attendu le tram."
+       "x": "Nous avons attendu le tram.",
+       "chips": [
+        "nous",
+        "avons",
+        "attendu",
+        "le",
+        "tram"
+       ]
       },
       {
        "en": "Have you already finished?",
-       "x": "Tu as déjà fini ?"
+       "x": "Tu as déjà fini ?",
+       "alts": [
+        "Vous avez déjà fini ?",
+        "As-tu déjà fini ?",
+        "Avez-vous déjà fini ?",
+        "Est-ce que tu as déjà fini ?",
+        "Est-ce que vous avez déjà fini ?"
+       ],
+       "chips": [
+        "tu",
+        "as",
+        "déjà",
+        "fini"
+       ]
       },
       {
        "en": "He lost his tool last week.",
        "x": "Il a perdu son outil la semaine dernière.",
        "alts": [
         "La semaine dernière il a perdu son outil."
+       ],
+       "chips": [
+        "il",
+        "a",
+        "perdu",
+        "son",
+        "outil",
+        "la",
+        "semaine",
+        "dernière"
        ]
       },
       {
        "en": "They did not touch the tools.",
-       "x": "Ils n'ont pas touché les outils."
+       "x": "Ils n'ont pas touché les outils.",
+       "chips": [
+        "ils",
+        "n'ont",
+        "pas",
+        "touché",
+        "les",
+        "outils"
+       ]
       }
      ]
     }
@@ -1255,30 +1307,75 @@
        "x": "Elle est partie hier soir.",
        "alts": [
         "Hier soir elle est partie."
+       ],
+       "chips": [
+        "elle",
+        "est",
+        "partie",
+        "hier",
+        "soir"
        ]
       },
       {
        "en": "They (the men) arrived at noon.",
-       "x": "Ils sont arrivés à midi."
+       "x": "Ils sont arrivés à midi.",
+       "chips": [
+        "ils",
+        "sont",
+        "arrivés",
+        "à",
+        "midi"
+       ]
       },
       {
        "en": "We did not go out.",
-       "x": "Nous ne sommes pas sortis."
+       "x": "Nous ne sommes pas sortis.",
+       "chips": [
+        "nous",
+        "ne",
+        "sommes",
+        "pas",
+        "sortis"
+       ]
       },
       {
        "en": "Samia went down to the courtyard.",
-       "x": "Samia est descendue dans la cour."
+       "x": "Samia est descendue dans la cour.",
+       "chips": [
+        "Samia",
+        "est",
+        "descendue",
+        "dans",
+        "la",
+        "cour"
+       ]
       },
       {
        "en": "He came back last week.",
        "x": "Il est revenu la semaine dernière.",
        "alts": [
         "La semaine dernière il est revenu."
+       ],
+       "chips": [
+        "il",
+        "est",
+        "revenu",
+        "la",
+        "semaine",
+        "dernière"
        ]
       },
       {
        "en": "They (the women) stayed at home.",
-       "x": "Elles sont restées à la maison."
+       "x": "Elles sont restées à la maison.",
+       "chips": [
+        "elles",
+        "sont",
+        "restées",
+        "à",
+        "la",
+        "maison"
+       ]
       }
      ]
     }
@@ -1414,102 +1511,10 @@
      "answer": 2
     }
    ],
-   "recap": "Behind the grey door are dust, two work tables, a photo and a box of letters Lucien does not want to see."
+   "recap": "The line of towns is a river, J. is a cyclist, and the key fits the grey door."
   }
  ],
  "texts": [
-  {
-   "id": "a1-09-t1",
-   "title": "A wallet goes home",
-   "band": "A1",
-   "paras": [
-    [
-     {
-      "x": "Il y a treize ans, Monsieur Petit a perdu son portefeuille dans le tram.",
-      "en": "Thirteen years ago, Monsieur Petit lost his wallet on the tram."
-     }
-    ],
-    [
-     {
-      "x": "Hier, un employé du tram a trouvé un vieux portefeuille sous un siège.",
-      "en": "Yesterday a tram employee found an old wallet under a seat."
-     },
-     {
-      "x": "Dans le portefeuille, il y a une photo, vingt euros et une carte avec une adresse.",
-      "en": "In the wallet there is a photo, twenty euros and a card with an address."
-     }
-    ],
-    [
-     {
-      "x": "L'employé a cherché un numéro et il a appelé Monsieur Petit.",
-      "en": "The employee looked for a number and called Monsieur Petit."
-     },
-     {
-      "x": "Ce matin, Monsieur Petit est venu à la gare.",
-      "en": "This morning Monsieur Petit came to the station."
-     }
-    ],
-    [
-     {
-      "x": "Il a ouvert le portefeuille et il a vu la photo.",
-      "en": "He opened the wallet and saw the photo."
-     },
-     {
-      "x": "Il a dit : « Merci ! Je n'ai pas oublié cette photo. »",
-      "en": "He said: \"Thank you! I have not forgotten this photo.\""
-     }
-    ]
-   ],
-   "gloss": [
-    {
-     "x": "un portefeuille",
-     "en": "a wallet"
-    },
-    {
-     "x": "un employé",
-     "en": "an employee"
-    },
-    {
-     "x": "un siège",
-     "en": "a seat"
-    },
-    {
-     "x": "treize",
-     "en": "thirteen"
-    }
-   ],
-   "questions": [
-    {
-     "q": "Where did Monsieur Petit lose his wallet?",
-     "options": [
-      "At the station",
-      "In the courtyard",
-      "On the tram",
-      "At the market"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "How long ago was that?",
-     "options": [
-      "Three years",
-      "Thirty years",
-      "Thirteen years",
-      "Two years"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What did Monsieur Petit say when he saw the photo?",
-     "accept": [
-      "Thank you, he had not forgotten the photo.",
-      "He said thank you and that he had not forgotten the photo.",
-      "Merci, he did not forget the photo.",
-      "Thank you! I have not forgotten this photo."
-     ]
-    }
-   ]
-  },
   {
    "id": "a1-09-t2",
    "title": "A bad Monday",
@@ -1600,6 +1605,136 @@
       "She is going to sleep well.",
       "Sleep well."
      ]
+    }
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "a1-09-h1",
+   "title": "An old find",
+   "band": "A1",
+   "kind": "news",
+   "speakersNote": "A short news item about something that was found and given back in a French town.",
+   "paras": [
+    [
+     {
+      "x": "Il y a treize ans, Monsieur Petit a perdu son portefeuille dans le tram.",
+      "en": "Thirteen years ago, Monsieur Petit lost his wallet on the tram."
+     }
+    ],
+    [
+     {
+      "x": "Hier, un employé du tram a trouvé un vieux portefeuille sous un siège.",
+      "en": "Yesterday a tram employee found an old wallet under a seat."
+     },
+     {
+      "x": "Dans le portefeuille, il y a une photo, vingt euros et une carte avec une adresse.",
+      "en": "In the wallet there is a photo, twenty euros and a card with an address."
+     }
+    ],
+    [
+     {
+      "x": "L'employé a cherché un numéro et il a appelé Monsieur Petit.",
+      "en": "The employee looked for a number and called Monsieur Petit."
+     },
+     {
+      "x": "Ce matin, Monsieur Petit est venu à la gare.",
+      "en": "This morning Monsieur Petit came to the station."
+     }
+    ],
+    [
+     {
+      "x": "Il a ouvert le portefeuille et il a vu la photo.",
+      "en": "He opened the wallet and saw the photo."
+     },
+     {
+      "x": "Il a dit : « Merci ! Je n'ai pas oublié cette photo. »",
+      "en": "He said: \"Thank you! I have not forgotten this photo.\""
+     }
+    ]
+   ],
+   "gloss": [
+    {
+     "x": "un portefeuille",
+     "en": "a wallet"
+    },
+    {
+     "x": "un employé",
+     "en": "an employee"
+    },
+    {
+     "x": "un siège",
+     "en": "a seat"
+    },
+    {
+     "x": "treize",
+     "en": "thirteen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "When was the wallet lost?",
+     "options": [
+      "Thirteen years ago",
+      "Thirty years ago",
+      "Last year"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was it found?",
+     "options": [
+      "On the platform",
+      "Under a seat",
+      "In a drawer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How much money was in it?",
+     "options": [
+      "Two hundred euros",
+      "Twelve euros",
+      "Twenty euros"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How did the tram employee reach the owner?",
+     "options": [
+      "He wrote to the address",
+      "He called Mr Petit",
+      "He asked at the station"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where did Mr Petit go this morning?",
+     "options": [
+      "To the station",
+      "To the employee's house",
+      "To the tram"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How does Mr Petit probably feel when he sees the photo?",
+     "options": [
+      "Sad and angry",
+      "Happy and moved",
+      "Bored"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is most important to Mr Petit in the wallet?",
+     "options": [
+      "The money",
+      "The card",
+      "The photo"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1801,6 +1936,109 @@
    ]
   }
  ],
+ "talk": [
+  {
+   "id": "a1-09-k1",
+   "title": "What I did",
+   "brief": "Say what you did and did not do. Short sentences in the past are enough.",
+   "prompts": [
+    {
+     "x": "Vous avez oublié la clé ?",
+     "en": "Did you forget the key? (polite)",
+     "hints": [
+      "Non, je n'ai pas ...",
+      "Oui, j'ai ..."
+     ],
+     "model": [
+      {
+       "x": "Non, je n'ai pas oublié la clé.",
+       "en": "No, I did not forget the key."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Oui, j'ai oublié la clé.",
+       "en": "Yes, I forgot the key."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you made a cake.",
+     "hints": [
+      "J'ai ...",
+      "Hier, j'ai ..."
+     ],
+     "model": [
+      {
+       "x": "J'ai fait un gâteau.",
+       "en": "I made a cake."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you went to the station.",
+     "hints": [
+      "Je suis ...",
+      "Je suis allé(e) ..."
+     ],
+     "model": [
+      {
+       "x": "Je suis allé à la gare.",
+       "en": "I went to the station. (a man speaking)"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je suis allée à la gare.",
+       "en": "I went to the station. (a woman speaking)"
+      }
+     ]
+    },
+    {
+     "x": "« Tu as reçu mes lettres ? »",
+     "en": "\"Did you receive my letters?\"",
+     "hints": [
+      "Oui, j'ai ...",
+      "Non, je n'ai ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, j'ai reçu tes lettres.",
+       "en": "Yes, I received your letters."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je n'ai rien reçu.",
+       "en": "No, I received nothing."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you did not go out last night.",
+     "hints": [
+      "Je ne suis pas ...",
+      "Hier soir, je ..."
+     ],
+     "model": [
+      {
+       "x": "Je ne suis pas sortie hier soir.",
+       "en": "I did not go out last night. (a woman speaking)"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je ne suis pas sorti hier soir.",
+       "en": "I did not go out last night. (a man speaking)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "writing": [
   {
    "id": "a1-09-w1",
@@ -1936,7 +2174,20 @@
    "kind": "order",
    "en": "Have you already finished?",
    "x": "Tu as déjà fini ?",
-   "lesson": "a1-09-l1"
+   "lesson": "a1-09-l1",
+   "alts": [
+    "Vous avez déjà fini ?",
+    "As-tu déjà fini ?",
+    "Avez-vous déjà fini ?",
+    "Est-ce que tu as déjà fini ?",
+    "Est-ce que vous avez déjà fini ?"
+   ],
+   "chips": [
+    "tu",
+    "as",
+    "déjà",
+    "fini"
+   ]
   },
   {
    "kind": "type",
@@ -2020,6 +2271,13 @@
    "lesson": "a1-09-l3",
    "alts": [
     "Hier soir elle est partie."
+   ],
+   "chips": [
+    "elle",
+    "est",
+    "partie",
+    "hier",
+    "soir"
    ]
   },
   {

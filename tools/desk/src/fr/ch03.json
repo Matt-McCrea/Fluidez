@@ -406,27 +406,63 @@
      "items": [
       {
        "en": "I work in a secondary school.",
-       "x": "Je travaille dans un lycée."
+       "x": "Je travaille dans un lycée.",
+       "chips": [
+        "je",
+        "travaille",
+        "dans",
+        "un",
+        "lycée"
+       ]
       },
       {
        "en": "You (a friend) listen to the clock.",
-       "x": "Tu écoutes l'horloge."
+       "x": "Tu écoutes l'horloge.",
+       "chips": [
+        "tu",
+        "écoutes",
+        "l'horloge"
+       ]
       },
       {
        "en": "We look for the key.",
-       "x": "Nous cherchons la clé."
+       "x": "Nous cherchons la clé.",
+       "chips": [
+        "nous",
+        "cherchons",
+        "la",
+        "clé"
+       ]
       },
       {
        "en": "She lives here.",
-       "x": "Elle habite ici."
+       "x": "Elle habite ici.",
+       "chips": [
+        "elle",
+        "habite",
+        "ici"
+       ]
       },
       {
        "en": "They find a door.",
-       "x": "Ils trouvent une porte."
+       "x": "Ils trouvent une porte.",
+       "chips": [
+        "ils",
+        "trouvent",
+        "une",
+        "porte"
+       ]
       },
       {
        "en": "I speak English and French.",
-       "x": "Je parle anglais et français."
+       "x": "Je parle anglais et français.",
+       "chips": [
+        "je",
+        "parle",
+        "anglais",
+        "et",
+        "français"
+       ]
       }
      ]
     }
@@ -821,27 +857,70 @@
      "items": [
       {
        "en": "I do not speak English.",
-       "x": "Je ne parle pas anglais."
+       "x": "Je ne parle pas anglais.",
+       "chips": [
+        "je",
+        "ne",
+        "parle",
+        "pas",
+        "anglais"
+       ]
       },
       {
        "en": "There is no postcard.",
-       "x": "Il n'y a pas de carte postale."
+       "x": "Il n'y a pas de carte postale.",
+       "chips": [
+        "il",
+        "n'y",
+        "a",
+        "pas",
+        "de",
+        "carte",
+        "postale"
+       ]
       },
       {
        "en": "She does not like drawing.",
-       "x": "Elle n'aime pas dessiner."
+       "x": "Elle n'aime pas dessiner.",
+       "chips": [
+        "elle",
+        "n'aime",
+        "pas",
+        "dessiner"
+       ]
       },
       {
        "en": "We love tea.",
-       "x": "Nous adorons le thé."
+       "x": "Nous adorons le thé.",
+       "chips": [
+        "nous",
+        "adorons",
+        "le",
+        "thé"
+       ]
       },
       {
        "en": "You do not find the stamp.",
-       "x": "Vous ne trouvez pas le timbre."
+       "x": "Vous ne trouvez pas le timbre.",
+       "chips": [
+        "vous",
+        "ne",
+        "trouvez",
+        "pas",
+        "le",
+        "timbre"
+       ]
       },
       {
        "en": "They like music a lot.",
-       "x": "Ils aiment beaucoup la musique."
+       "x": "Ils aiment beaucoup la musique.",
+       "chips": [
+        "ils",
+        "aiment",
+        "beaucoup",
+        "la",
+        "musique"
+       ]
       }
      ]
     }
@@ -1217,7 +1296,10 @@
        "q": "___ de frères est-ce que tu as ?",
        "x": "Combien",
        "alts": [
-        "combien"
+        "combien",
+        "Vous avez combien de frères ?",
+        "Combien de frères avez-vous ?",
+        "Combien de frères est-ce que vous avez ?"
        ],
        "en": "How many brothers do you have?",
        "why": "Combien de means how many."
@@ -1294,7 +1376,10 @@
        "alts": [
         "Combien de frères est-ce que tu as ?",
         "Combien de frères as-tu ?",
-        "Combien de frères tu as ?"
+        "Combien de frères tu as ?",
+        "Vous avez combien de frères ?",
+        "Combien de frères avez-vous ?",
+        "Combien de frères est-ce que vous avez ?"
        ]
       },
       {
@@ -1332,27 +1417,64 @@
      "items": [
       {
        "en": "Where do you live? (est-ce que)",
-       "x": "Où est-ce que tu habites ?"
+       "x": "Où est-ce que tu habites ?",
+       "chips": [
+        "où",
+        "est-ce",
+        "que",
+        "tu",
+        "habites"
+       ]
       },
       {
        "en": "When do you arrive? (question word at the end)",
-       "x": "Tu arrives quand ?"
+       "x": "Tu arrives quand ?",
+       "chips": [
+        "tu",
+        "arrives",
+        "quand"
+       ]
       },
       {
        "en": "Because I work here.",
-       "x": "Parce que je travaille ici."
+       "x": "Parce que je travaille ici.",
+       "chips": [
+        "parce",
+        "que",
+        "je",
+        "travaille",
+        "ici"
+       ]
       },
       {
        "en": "What is the address?",
-       "x": "Quelle est l'adresse ?"
+       "x": "Quelle est l'adresse ?",
+       "chips": [
+        "quelle",
+        "est",
+        "l'adresse"
+       ]
       },
       {
        "en": "Does she work?",
-       "x": "Est-ce qu'elle travaille ?"
+       "x": "Est-ce qu'elle travaille ?",
+       "chips": [
+        "est-ce",
+        "qu'elle",
+        "travaille"
+       ]
       },
       {
        "en": "How many keys are there?",
-       "x": "Il y a combien de clés ?"
+       "x": "Il y a combien de clés ?",
+       "chips": [
+        "il",
+        "y",
+        "a",
+        "combien",
+        "de",
+        "clés"
+       ]
       }
      ]
     }
@@ -1380,7 +1502,7 @@
     [
      {
       "x": "Bonsoir, monsieur. Vous êtes monsieur Morel, l'horloger ? Il y a une carte pour vous. Elle arrive de Nantes.",
-      "en": "Good evening, sir. Are you Mr Morel, the watchmaker? There is a card for you. It arrives from Nantes.",
+      "en": "Good evening, sir. Are you Mr Morel, the watchmaker? There is a card for you. It has come from Nantes.",
       "s": "Nina"
      },
      {
@@ -1524,7 +1646,7 @@
      "answer": 1
     }
    ],
-   "recap": "Monsieur Morel says he has no friend in Nantes, but he keeps the card and reads it again."
+   "recap": "Samia shows Nina the house. In the desk is a small key with the letter R."
   }
  ],
  "texts": [
@@ -1624,11 +1746,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-03-t2",
-   "title": "Five questions for the new assistant",
+   "id": "a1-03-h1",
+   "title": "A few questions",
    "band": "A1",
+   "kind": "interview",
+   "speakersNote": "A boy from a school paper talks to a newcomer in a French town.",
    "paras": [
     [
      {
@@ -1702,38 +1828,58 @@
    ],
    "questions": [
     {
-     "q": "What does Théo ask first?",
+     "q": "Who is Théo?",
      "options": [
-      "Her age",
-      "Her name",
-      "Her job"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Why is Nina in Besançon?",
-     "options": [
-      "She has a brother nearby.",
-      "She works at the cinema.",
-      "She likes France and works at the school."
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What does Nina love and what does she hate?",
-     "options": [
-      "She loves music and hates coffee.",
-      "She loves coffee and hates music.",
-      "She loves tea and hates the cinema."
+      "A schoolboy and writer",
+      "A teacher at the school",
+      "A neighbour of Nina"
      ],
      "answer": 0
     },
     {
-     "q": "Who is the interviewer?",
-     "accept": [
-      "Théo",
-      "C'est Théo"
-     ]
+     "q": "Where does Nina live?",
+     "options": [
+      "At the school",
+      "In rue du Cadran",
+      "At Théo's house"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is Nina in France?",
+     "options": [
+      "She wants to study French music",
+      "She has a good French friend",
+      "She likes France and works"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Nina say about music and coffee?",
+     "options": [
+      "She loves music and hates coffee",
+      "She loves coffee and hates music",
+      "She loves both"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Théo say 'Ah' near the end?",
+     "options": [
+      "He is glad about the school day",
+      "He is surprised about coffee",
+      "He has forgotten her name"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is Théo probably going to write?",
+     "options": [
+      "A letter to her mother",
+      "A story about a dog",
+      "An article about Nina"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -1918,6 +2064,97 @@
       "Parce que j'aime le français.",
       "Parce que j'habite à Besançon.",
       "Parce que j'aime la France."
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-03-k1",
+   "title": "What I do and like",
+   "brief": "Say what you do and what you like and do not like. One or two short sentences each time.",
+   "prompts": [
+    {
+     "x": "Qu'est-ce que tu aimes ?",
+     "en": "What do you like?",
+     "hints": [
+      "J'aime ...",
+      "J'adore ..."
+     ],
+     "model": [
+      {
+       "x": "J'adore la musique.",
+       "en": "I love music."
+      }
+     ],
+     "model2": [
+      {
+       "x": "J'aime beaucoup le cinéma.",
+       "en": "I like the cinema a lot."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Say that you do not like coffee.",
+     "hints": [
+      "Je n'aime pas ...",
+      "Je déteste ..."
+     ],
+     "model": [
+      {
+       "x": "Je n'aime pas le café.",
+       "en": "I do not like coffee."
+      }
+     ]
+    },
+    {
+     "x": "Où est-ce que tu habites ?",
+     "en": "Where do you live?",
+     "hints": [
+      "J'habite à ...",
+      "J'habite ici"
+     ],
+     "model": [
+      {
+       "x": "J'habite à Leeds.",
+       "en": "I live in Leeds."
+      }
+     ]
+    },
+    {
+     "x": "Tu travailles ?",
+     "en": "Do you work?",
+     "hints": [
+      "Oui, je travaille ...",
+      "Non, je ne ..."
+     ],
+     "model": [
+      {
+       "x": "Oui, je travaille dans une école.",
+       "en": "Yes, I work in a school."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Non, je ne travaille pas.",
+       "en": "No, I do not work."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a stranger politely if they speak English.",
+     "hints": [
+      "Est-ce que vous ...",
+      "Vous parlez ..."
+     ],
+     "model": [
+      {
+       "x": "Est-ce que vous parlez anglais ?",
+       "en": "Do you speak English? (polite)"
+      }
      ]
     }
    ]
@@ -2150,7 +2387,14 @@
    "kind": "order",
    "en": "She does not like coffee.",
    "x": "Elle n'aime pas le café.",
-   "lesson": "a1-03-l2"
+   "lesson": "a1-03-l2",
+   "chips": [
+    "elle",
+    "n'aime",
+    "pas",
+    "le",
+    "café"
+   ]
   },
   {
    "kind": "order",
@@ -2160,7 +2404,17 @@
    "alts": [
     "Combien de frères est-ce que tu as ?",
     "Combien de frères as-tu ?",
-    "Combien de frères tu as ?"
+    "Combien de frères tu as ?",
+    "Vous avez combien de frères ?",
+    "Combien de frères avez-vous ?",
+    "Combien de frères est-ce que vous avez ?"
+   ],
+   "chips": [
+    "tu",
+    "as",
+    "combien",
+    "de",
+    "frères"
    ]
   },
   {

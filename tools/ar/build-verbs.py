@@ -29,6 +29,8 @@ OVERRIDES = {
     # Qutrub takes the past stem's vowel for these hollow imperatives (نِمْ, خِفْ)
     ('نَامَ', 'amr'): {'anta': 'نَمْ', 'antunna': 'نَمْنَ'},
     ('خَافَ', 'amr'): {'anta': 'خَفْ', 'antunna': 'خَفْنَ'},
+    # nobody says جِئْ, جِيئِي: come is تَعَالَ
+    ('جَاءَ', 'amr'): {'anta': 'تَعَالَ', 'anti': 'تَعَالَيْ', 'antum': 'تَعَالَوْا', 'antunna': 'تَعَالَيْنَ', 'antuma': 'تَعَالَيَا'},
     ('سَأَلَ', 'amr'): {'anta': 'اِسْأَلْ', 'anti': 'اِسْأَلِي', 'antum': 'اِسْأَلُوا', 'antunna': 'اِسْأَلْنَ', 'antuma': 'اِسْأَلَا'},
 }
 NO_AMR = {'كَانَ', 'رَأَى', 'اِسْتَطَاعَ', 'مَاتَ', 'حَدَثَ', 'أَصْبَحَ', 'صَارَ', 'ظَهَرَ', 'سَقَطَ', 'اِحْتَاجَ', 'بَقِيَ', 'وَجَدَ', 'أَدْرَكَ'}
@@ -37,6 +39,21 @@ NO_PASSIVE_TENSE = {'كَانَ', 'مَاتَ', 'نَامَ', 'جَاءَ', 'ذ�
                     'أَصْبَحَ', 'صَارَ', 'خَافَ', 'سَقَطَ', 'ظَهَرَ', 'تَوَقَّفَ', 'اِنْتَقَلَ', 'تَغَيَّرَ', 'فَازَ',
                     'رَكَضَ', 'سَبَحَ', 'رَقَصَ', 'سَافَرَ', 'تَكَلَّمَ', 'اِسْتَمَرَّ', 'اِنْتَشَرَ', 'تَطَوَّرَ', 'تَخَرَّجَ',
                     'اِعْتَذَرَ', 'اِحْتَفَلَ', 'اِهْتَمَّ', 'اِسْتَطَاعَ'}
+
+DOUBLED = re.compile('[\u0651\u064e]{2}$')       # رَدَّ, أَحَبَّ, اِهْتَمَّ: the last two letters are one
+def double_fix(v, key, t, subj):
+    """Doubled verbs: لَمْ يَرُدَّ, not يَرْدُدْ; رُدَّ, أَحِبَّ, اِهْتَمَّ, not اُرْدُدْ."""
+    t = dict(t)
+    for p, q in PERSONS.items():
+        x = (subj.get(q) or '').strip()
+        if not DOUBLED.search(x):               # only where the subjunctive ends in the doubled letter and a
+            continue
+        if key == 'majzum':
+            t[p] = x
+        elif p == 'anta':
+            rest = x[2:]                             # without the prefix and its vowel
+            t[p] = ('أَ' + rest) if bare(v).startswith('أ') else rest if rest[1:2] in ('َ', 'ُ', 'ِ') else 'اِ' + rest
+    return t
 
 MARKS = re.compile('[ً-ٰٟ]')
 def bare(s): return MARKS.sub('', s)
@@ -76,6 +93,10 @@ def main():
                 form = (d.get(qp) or '').strip()
                 if form: t[p] = form
             t.update(OVERRIDES.get((v, key), {}))
+            if key in ('madi', 'madi_m'):                  # the plural past ends in a silent m: كَتَبْتُمْ
+                t = {p: re.sub('تُم$', 'تُمْ', x) for p, x in t.items()}
+            if DOUBLED.search(v) and key in ('majzum', 'amr'):
+                t = double_fix(v, key, t, r.get(TENSES['mansub'], {}))
             if v == 'تَوَقَّعَ' and key == 'madi_m':   # Qutrub drops the wāw: تُقِّعَ for تُوُقِّعَ
                 t = {p: ('تُوُ' + x[2:]) if x.startswith('تُق') else x for p, x in t.items()}
             if t: f[key] = t

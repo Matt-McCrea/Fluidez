@@ -1,0 +1,196 @@
+{
+ "hear": {
+  "from": "p-dolor-espalda-cronico",
+  "title": "A problem at the desk",
+  "kind": "report",
+  "speakersNote": "A speaker tells the story of a woman called Elena and what her doctor told her.",
+  "questions": [
+   {
+    "q": "When did Elena's back trouble begin?",
+    "options": [
+     "She started working from home",
+     "She changed to a more tiring job",
+     "She began doing a new sport"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did she think at first?",
+    "options": [
+     "That she needed to see a different doctor",
+     "That it would go away on its own",
+     "That it came from her old chair"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the doctor ask her to do every hour?",
+    "options": [
+     "Walk for half an hour without stopping",
+     "Do some exercises lying on the floor",
+     "Take a break and stretch her legs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which piece of advice was hardest for her to follow?",
+    "options": [
+     "Taking a walk every day",
+     "Changing the chair she used",
+     "Stretching her legs every hour"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is she now, after three months?",
+    "options": [
+     "Completely free of pain",
+     "The pain is much lower but still there",
+     "The pain is worse than before"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Elena recommend to her colleagues?",
+    "options": [
+     "To work fewer hours when at home",
+     "To go to the doctor once every year",
+     "To look after their posture early"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "talk": {
+  "id": "b1-04-k1",
+  "title": "Advice and plans",
+  "brief": "You will answer questions about your plans and hear a friend with a small problem. Give advice and use si and cuando to say what will happen.",
+  "prompts": [
+   {
+    "x": "¿Qué vas a hacer el fin de semana?",
+    "en": "What are you going to do at the weekend?",
+    "hints": [
+     "Si hace...",
+     "Cuando",
+     "Esta noche"
+    ],
+    "model": [
+     {
+      "x": "Si hace buen tiempo, vamos a la playa.",
+      "en": "If the weather's good, we're going to the beach."
+     },
+     {
+      "x": "Esta noche vamos a cocinar en casa.",
+      "en": "Tonight we're going to cook at home."
+     }
+    ],
+    "model2": [
+     {
+      "x": "Si hace sol, iremos a la finca.",
+      "en": "If it's sunny, we'll go to the finca."
+     },
+     {
+      "x": "Si llueve, nos quedamos en la casa.",
+      "en": "If it rains, we'll stay home."
+     }
+    ]
+   },
+   {
+    "x": "Estoy muy cansado.",
+    "en": "I'm very tired.",
+    "hints": [
+     "Deberías",
+     "Yo que tú",
+     "Es importante que"
+    ],
+    "model": [
+     {
+      "x": "Deberías dormir un poco más.",
+      "en": "You should sleep a bit more."
+     },
+     {
+      "x": "Yo que tú, me acostaría temprano.",
+      "en": "If I were you, I'd go to bed early."
+     }
+    ]
+   },
+   {
+    "x": "El arriendo es demasiado caro.",
+    "en": "The rent is too expensive.",
+    "hints": [
+     "Podrías",
+     "Yo en tu lugar",
+     "Tendrías que"
+    ],
+    "model": [
+     {
+      "x": "Podrías buscar otro apartamento.",
+      "en": "You could look for another apartment. (to a friend)"
+     },
+     {
+      "x": "Yo en tu lugar, preguntaría primero.",
+      "en": "In your place, I'd ask first."
+     }
+    ]
+   },
+   {
+    "x": "¿Para qué ahorras?",
+    "en": "What are you saving for? (to a friend)",
+    "hints": [
+     "Ahorro para que",
+     "Para",
+     "Cuando"
+    ],
+    "model": [
+     {
+      "x": "Ahorro para que mis hijos puedan estudiar. Cuando tengan dieciocho años, quiero tener plata.",
+      "en": "I save so that my children can study. When they are eighteen, I want to have money."
+     }
+    ]
+   },
+   {
+    "x": "¿En qué estás pensando? Te veo distraído.",
+    "en": "What's on your mind? You seem distracted.",
+    "hints": [
+     "Estoy pensando en",
+     "Si",
+     "Cuando"
+    ],
+    "model": [
+     {
+      "x": "Pienso en el examen. Si lo apruebo, celebraré con mis amigos. Cuando termine, voy a descansar.",
+      "en": "I'm thinking about the exam. If I pass, I'll celebrate with my friends. When I finish, I'm going to rest."
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend what he will do when he finishes his degree.",
+    "hints": [
+     "¿Qué vas a hacer...?",
+     "¿...cuando termines?"
+    ],
+    "model": [
+     {
+      "x": "¿Qué vas a hacer cuando termines la carrera?",
+      "en": "What are you going to do when you finish your degree? (to a friend)"
+     }
+    ]
+   },
+   {
+    "role": "ask",
+    "en": "Ask a friend whether he will come if you invite him.",
+    "hints": [
+     "¿Vendrás...?",
+     "¿...si te invito?"
+    ],
+    "model": [
+     {
+      "x": "¿Vendrás si te invito?",
+      "en": "Will you come if I invite you? (to a friend)"
+     }
+    ]
+   }
+  ]
+ }
+}

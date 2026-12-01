@@ -1700,6 +1700,7 @@
    "id": "a1-04-story",
    "title": "The photo in the box",
    "band": "A1",
+   "recap": "A second card comes. Flat seven is behind a locked door on the roof, and the sea in the picture is in Alexandria.",
    "paras": [
     [
      {
@@ -2081,11 +2082,15 @@
      "answer": 1
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-04-t2",
+   "id": "a1-04-h1",
    "title": "Whose are these things?",
    "band": "A1",
+   "kind": "message",
+   "speakersNote": "A woman who owns the building speaks, and a child answers her at the end.",
    "paras": [
     [
      {
@@ -2182,40 +2187,67 @@
    ],
    "questions": [
     {
-     "q": "What is missing from the notebook?",
+     "q": "What is in the small bag?",
      "options": [
-      "a name",
-      "a number",
-      "a map"
+      "A notebook and a pen",
+      "A book and a big key",
+      "A map and a small cup"
      ],
      "answer": 0
     },
     {
-     "q": "What does Huda not know about the key?",
+     "q": "What is on the old book?",
      "options": [
-      "how old it is",
-      "what it opens",
-      "who found it"
+      "A name and a number",
+      "A map of the city",
+      "A photo of Salma"
      ],
      "answer": 1
     },
     {
-     "q": "Where can people collect the things?",
+     "q": "What is missing from the big key?",
      "options": [
-      "in the entrance",
-      "in the grocery",
-      "in Huda's flat"
+      "A name",
+      "A door",
+      "A number"
      ],
      "answer": 2
     },
     {
-     "q": "What is the surprise at the end?",
+     "q": "What does the speaker not know about the key?",
      "options": [
-      "The book belongs to her son.",
-      "The bag belongs to her granddaughter.",
-      "The key belongs to her neighbour."
+      "Whether it opens a car or a door",
+      "Whether it belongs to Sami or Salma",
+      "Where in the building she found it"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where are the things now?",
+     "options": [
+      "In Salma's little room",
+      "In the old library",
+      "In the speaker's flat"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is Salma probably?",
+     "options": [
+      "The speaker's new neighbour",
+      "The speaker's granddaughter",
+      "The speaker's old friend"
      ],
      "answer": 1
+    },
+    {
+     "q": "Whose are the notebook, the pen and the bag?",
+     "options": [
+      "The speaker's",
+      "Sami's",
+      "Salma's"
+     ],
+     "answer": 2
     }
    ]
   }
@@ -2624,6 +2656,106 @@
         "man",
         "li-man"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-04-k1",
+   "title": "Family and things",
+   "brief": "Answer questions about what you have and ask about other people's things. One short sentence each.",
+   "prompts": [
+    {
+     "x": "هَلْ عِنْدَكِ وَقْتٌ؟",
+     "en": "Do you have time? (to a woman)",
+     "tr": "hal ʿindaki waqt?",
+     "hints": [
+      "لَيْسَ ...",
+      "نَعَمْ ..."
+     ],
+     "model": [
+      {
+       "x": "لَيْسَ عِنْدِي وَقْتٌ.",
+       "en": "I do not have time.",
+       "tr": "laysa ʿindī waqt."
+      }
+     ],
+     "model2": [
+      {
+       "x": "نَعَمْ، عِنْدِي وَقْتٌ.",
+       "en": "Yes, I have time.",
+       "tr": "naʿam, ʿindī waqt."
+      }
+     ]
+    },
+    {
+     "x": "هَلْ عِنْدَكَ سَيَّارَةٌ؟",
+     "en": "Do you have a car? (to a man)",
+     "tr": "hal ʿindaka sayyāra?",
+     "hints": [
+      "عِنْدِي ...",
+      "لَا ..."
+     ],
+     "model": [
+      {
+       "x": "عِنْدِي سَيَّارَةٌ صَغِيرَةٌ.",
+       "en": "I have a small car.",
+       "tr": "ʿindī sayyāratun ṣaghīra."
+      }
+     ],
+     "model2": [
+      {
+       "x": "لَا، لَيْسَ عِنْدِي سَيَّارَةٌ.",
+       "en": "No, I do not have a car.",
+       "tr": "lā, laysa ʿindī sayyāra."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask whose key this is.",
+     "hints": [
+      "مِفْتَاحُ ...",
+      "هٰذَا"
+     ],
+     "model": [
+      {
+       "x": "مِفْتَاحُ مَنْ هٰذَا؟",
+       "en": "Whose key is this?",
+       "tr": "miftāḥu man hādhā?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a man where his father is.",
+     "hints": [
+      "أَيْنَ ...",
+      "وَالِدُكَ"
+     ],
+     "model": [
+      {
+       "x": "أَيْنَ وَالِدُكَ؟",
+       "en": "Where is your father? (to a man)",
+       "tr": "ayna wāliduka?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask whose picture this is.",
+     "hints": [
+      "صُورَةُ ...",
+      "هٰذِهِ"
+     ],
+     "model": [
+      {
+       "x": "صُورَةُ مَنْ هٰذِهِ؟",
+       "en": "Whose picture is this?",
+       "tr": "ṣūratu man hādhihi?"
       }
      ]
     }

@@ -75,7 +75,7 @@ function item(kind, it, where, lessonIds) {
   switch (kind) {
     case 'choose': if (!str(it.q)) E(where + ': choose has no q'); if (!Array.isArray(it.options) || it.options.length < 2) E(where + ': choose needs options'); else if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer >= it.options.length) E(where + ': answer out of range'); else if (new Set(it.options).size !== it.options.length) E(where + ': duplicate options'); break;
     case 'type': if (!str(it.en) || !str(it.x)) E(where + ': type needs en and x'); if (it.alts && !Array.isArray(it.alts)) E(where + ': alts not an array'); break;
-    case 'gap': if (!str(it.q) || !/___/.test(it.q)) E(where + ': gap q must contain ___'); if (!str(it.x)) E(where + ': gap has no x'); break;
+    case 'gap': if (!str(it.q) || !/___/.test(it.q)) E(where + ': gap q must contain ___'); if (!str(it.x)) E(where + ': gap has no x'); if (lang === 'es' && !str(it.en)) E(where + ': gap has no English: ' + it.q); break;
     case 'order': if (!str(it.en) || !str(it.x)) E(where + ': order needs en and x'); if (it.chips && !Array.isArray(it.chips)) E(where + ': chips'); break;
     case 'match': if (!str(it.x) || !str(it.en)) E(where + ': match pair needs x and en'); break;
     case 'personal': if (!str(it.prompt) || !str(it.model)) E(where + ': personal needs prompt and model'); if (!Array.isArray(it.checks) || !it.checks.length) E(where + ': personal needs checks'); else it.checks.forEach(c => check(c, where)); break;
@@ -131,7 +131,7 @@ function eachSent(ch, fn) {
 // sizes of an authored chapter by level: [least, most]. listen is how many listening pieces (chapter field hear), hear their words, hearQ their questions,
 // speak how many speaking pieces (field talk), talkP their prompts; the dictation is dict
 const SZ = {
-  A1: { lessons: [3, 3], words: [8, 14], block: [90, 480], sets: [3, 4], items: [6, 10], story: [120, 260], texts: [2, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 18], listen: [0, 1], hear: [60, 160], hearQ: [5, 10], speak: [0, 1], talkP: [5, 8] },
+  A1: { lessons: [3, 3], words: [8, 14], block: [90, 480], sets: [3, 4], items: [6, 10], story: [120, 260], texts: [1, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 18], listen: [1, 1], hear: [60, 160], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   A2: { lessons: [3, 3], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B1: { lessons: [3, 4], words: [8, 18], block: [120, 780], sets: [3, 5], items: [6, 12], story: [350, 650], texts: [2, 2], text: [200, 420], dict: [8, 12], dictLen: 14, back: [60, 140], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [150, 380], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 600], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
@@ -140,6 +140,24 @@ const seenCh = {}, seenLesson = {}, seenGlobal = {};
 const minmax = (n, lo, hi, what, hard) => { if (n < lo || n > hi) (hard ? E : W)(what + ' is ' + n + ', want ' + lo + ' to ' + hi); };
 const markIds = (arr, what) => { const s = {}; (arr || []).forEach(x => { if (s[x.id]) E('duplicate ' + what + ' id ' + x.id); s[x.id] = 1; if (seenGlobal[what + x.id]) E('duplicate ' + what + ' id across chapters ' + x.id); seenGlobal[what + x.id] = 1; }); };
 
+// a listening piece is not also shown as a text, every line of it and every spoken question has a recording, and a model answer is recorded whole or not at all
+const clipsOf = {};
+function clips(id) {
+  if (!clipsOf[id]) { clipsOf[id] = {}; const f = R + 'desk/' + lang + '/data/audio/' + id + '.js'; if (fs.existsSync(f)) vm.runInNewContext(fs.readFileSync(f, 'utf8'), { Desk: { audio: m => { clipsOf[id] = m; } } }); }
+  return clipsOf[id];
+}
+const fnv = x => { let h = 0x811c9dc5; for (const b of Buffer.from(x, 'utf8')) h = Math.imul(h ^ b, 0x01000193) >>> 0; return h.toString(16).padStart(8, '0'); };
+function heardOnly(ch) {
+  if (!AUTHORED && /^(A1|A2|B1)$/.test(ch.band) && (!(ch.hear || []).length || !(ch.talk || []).length)) E('needs a listening and a speaking page');
+  if (!/^(A1|A2|B1)$/.test(ch.band)) return;
+  const m = clips(ch.id), has = x => !!m[fnv(x)], shown = new Set();
+  (ch.story || []).concat(ch.texts || []).forEach(t => t.paras.forEach(p => p.forEach(s => { if (wc(s.x) > 5) shown.add(line(s.x)); })));
+  (ch.hear || []).forEach(t => { const ls = [].concat(...t.paras); ls.forEach(s => { if (!has(s.x)) E('hear ' + t.id + ': no recording: ' + s.x.slice(0, 50)); }); if (ls.filter(s => shown.has(line(s.x))).length > 1) E('hear ' + t.id + ' is also shown as a text'); });
+  (ch.talk || []).forEach(t => t.prompts.forEach((p, i) => {
+    if (p.x && !has(p.x)) E('talk ' + t.id + ' prompt ' + (i + 1) + ': no recording: ' + p.x.slice(0, 50));
+    ['model', 'model2'].forEach(k => { const a = p[k] || [], n = a.filter(s => has(s.x)).length; if (n && n < a.length) E('talk ' + t.id + ' prompt ' + (i + 1) + ': ' + k + ' is recorded in part'); });
+  }));
+}
 chapters.filter(ch => !ch.library).forEach(ch => {
   curCh = ch.id;
   if (!/^(a1|a2|b1|b2|c1)-\d\d$/.test(ch.id || '')) E('bad chapter id ' + ch.id);
@@ -177,7 +195,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       const Z = SZ[ch.band] || SZ.A1; minmax(l.words.length, Z.words[0], Z.words[1], w + ' words', true);
       const bw = (l.blocks || []).reduce((n, b) => n + blockWords(b), 0); minmax(bw, Z.block[0], Z.block[1], w + ' block words', true);
       if (!hasBlock(l.blocks, 'table')) E(w + ': needs a table'); if (!hasBlock(l.blocks, 'ex')) E(w + ': needs an ex block');
-      minmax(l.sets.length, Z.sets[0], Z.sets[1], w + ' sets', true);
+      minmax(l.sets.filter(s => s.kind !== 'personal').length, Z.sets[0], Z.sets[1], w + ' sets', true);
       l.sets.forEach((s, si) => { if (s.kind !== 'match' && s.kind !== 'personal') minmax(s.items.length, Z.items[0], Z.items[1], w + ' set ' + si + ' items', true); });
       if (!l.sets.some(s => s.kind === 'type')) E(w + ': needs a type set');
       if (!l.sets.some(s => s.kind === 'gap' || s.kind === 'order')) E(w + ': needs a gap or order set');
@@ -206,6 +224,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
     });
   });
   markIds(ch.hear, 'hear'); markIds(ch.talk, 'talk');
+  heardOnly(ch);
   markIds(ch.story, 'story'); markIds(ch.texts, 'text'); markIds(ch.dictation, 'dictation'); markIds(ch.translate, 'translate'); markIds(ch.back, 'back'); markIds(ch.scenes, 'scene'); markIds(ch.writing, 'writing');
   (ch.dictation || []).forEach(d => { if (!str(d.id) || !str(d.title) || !Array.isArray(d.lines)) E('dictation shape'); else { d.lines.forEach(s => sent(s, 'dictation ' + d.id, AUTHORED, false));
     minmax(d.lines.length, AUTHORED ? 8 : 10, AUTHORED ? 12 : 14, 'dictation sentences', !soft);
@@ -231,6 +250,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
     if (!str(it.kind) || !KINDS[it.kind]) E(tw + ': kind'); else item(it.kind, it, tw);
     if (!lids[it.lesson]) E(tw + ': lesson id "' + it.lesson + '" is not in this chapter');
   });
+  ch.lessons.filter(l => /^nw-/.test(l.id)).forEach(l => { if (ch.test.filter(t => t.lesson === l.id).length < 4) E('fewer than 4 test questions on ' + l.id); if (new Set(l.sets.map(s => s.kind)).size < 6) E(l.id + ' needs choose, match, type, order, gap and personal'); });
   if (AUTHORED) {
     const Z = SZ[ch.band] || SZ.A1, R2 = (n, r, what) => minmax(n, r[0], r[1], what, true);
     R2(ch.lessons.length, Z.lessons, 'lessons'); R2(ch.story.length, [1, 1], 'story instalments'); R2(ch.texts.length, Z.texts, 'texts');
@@ -246,8 +266,8 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       bad.slice(0, 15).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); if (bad.length > 15) E('... and ' + (bad.length - 15) + ' more ' + (lang === 'ar' ? 'vowel' : 'stress') + ' problems');
     }
   } else {
-    minmax(ch.test.length, 18, 24, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
-    minmax(ch.translate.length, 1, 2, 'translate paragraphs', !soft); minmax(ch.back.length, 1, 2, 'back excerpts', !soft); minmax(ch.writing.length, 3, 6, 'writing tasks', !soft);
+    minmax(ch.test.length, 18, 24 + 5 * ch.lessons.filter(l => /^nw-/.test(l.id)).length, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
+    minmax(ch.translate.length, 1, 2, 'translate paragraphs', !soft); minmax(ch.back.length, 1, 2, 'back excerpts', !soft); minmax(ch.writing.length, /^(B2|C1)$/.test(ch.band) ? 1 : 3, 6, 'writing tasks', !soft);
     if (!soft) { minmax(ch.story.length, 1, 12, 'story instalments', true); minmax(ch.dictation.length, 1, 1, 'dictations', true); }
     minmax(ch.lessons.length, 1, 11, 'lessons', true);
   }

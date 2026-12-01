@@ -226,14 +226,15 @@
        "why": "After is, she is í."
       },
       {
-       "q": "Are you a student?",
+       "x": "An dochtúir é? Ní hea. Is mac léinn é.",
+       "q": "What is he?",
        "options": [
-        "An mac léinn thú?",
-        "An bhfuil tú mac léinn?",
-        "Is mac léinn thú?"
+        "a doctor",
+        "a student",
+        "a cook"
        ],
-       "answer": 0,
-       "why": "an + job + person."
+       "answer": 1,
+       "why": "mac léinn = student."
       },
       {
        "q": "She is a doctor. What do you answer?",
@@ -268,24 +269,26 @@
        "why": "Is ea = yes, after an + job."
       },
       {
-       "q": "You want to know someone's job. What do you ask?",
+       "x": "Is leabharlannaí í Máire.",
+       "q": "What is Máire?",
        "options": [
-        "Cén obair a dhéanann tú?",
-        "Cá bhfuil tú i do chónaí?",
-        "Cárb as duit?"
+        "a teacher",
+        "a carpenter",
+        "a librarian"
        ],
-       "answer": 0,
-       "why": "obair is work."
+       "answer": 2,
+       "why": "leabharlannaí = librarian."
       },
       {
-       "q": "Eoin is a bus driver.",
+       "x": "Is tiománaí bus é Eoin.",
+       "q": "What does Eoin drive?",
        "options": [
-        "Is Eoin tiománaí bus.",
-        "Is tiománaí bus é Eoin.",
-        "Tá Eoin tiománaí bus."
+        "a bus",
+        "a car",
+        "a boat"
        ],
-       "answer": 1,
-       "why": "Is, job, é, name."
+       "answer": 0,
+       "why": "tiománaí bus = bus driver."
       }
      ]
     },
@@ -454,6 +457,38 @@
         "Ní leabharlannaí mise."
        ],
        "why": "ní, job, person."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you do and one job you don't do. Ask somebody about their work.",
+       "checks": [
+        {
+         "label": "What you do",
+         "type": "regex",
+         "pattern": "(^|[\\s.])is \\S+"
+        },
+        {
+         "label": "What you don't do",
+         "type": "contains",
+         "any": [
+          "ní"
+         ]
+        },
+        {
+         "label": "Ask about work",
+         "type": "contains",
+         "any": [
+          "cén obair",
+          "cad a dhéanann tú"
+         ]
+        }
+       ],
+       "model": "Is cócaire mé. Ní múinteoir mé. Cén obair a dhéanann tú?"
       }
      ]
     }
@@ -680,24 +715,26 @@
        "why": "hé is for a man."
       },
       {
-       "q": "You see two people by the door. How do you ask who they are?",
+       "x": "Cé hiad sin?",
+       "q": "Who am I asking about?",
        "options": [
-        "Cé hé sin?",
-        "Cé hí sin?",
-        "Cé hiad sin?"
+        "one man",
+        "one woman",
+        "two or more people"
        ],
        "answer": 2,
-       "why": "hiad is for several."
+       "why": "hiad = they, more than one."
       },
       {
-       "q": "You pick something up and don't know what it is. What do you ask?",
+       "x": "Cad é seo? Is leabhar é.",
+       "q": "What is it?",
        "options": [
-        "Cad é seo?",
-        "Cé hé seo?",
-        "Cad tá seo?"
+        "a book",
+        "a picture",
+        "a card"
        ],
        "answer": 0,
-       "why": "Cad é = what is; Cé = who."
+       "why": "leabhar = book."
       },
       {
        "q": "It is a box.",
@@ -731,14 +768,15 @@
        "why": "he is é after sin, and after mo it is chara."
       },
       {
-       "q": "Those are Seán and Áine.",
+       "x": "Sin í Róisín. Is páiste í.",
+       "q": "Who is Róisín?",
        "options": [
-        "Sin iad Seán agus Áine.",
-        "Sin siad Seán agus Áine.",
-        "Seo iad Seán agus Áine."
+        "a friend",
+        "a child",
+        "a doctor"
        ],
-       "answer": 0,
-       "why": "Those is sin, and more than one is iad."
+       "answer": 1,
+       "why": "páiste = child."
       }
      ]
     },
@@ -899,6 +937,35 @@
         "Seo mo chara, Seán."
        ],
        "why": "After mo, cara becomes chara."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Introduce a friend, and say what something near you is.",
+       "checks": [
+        {
+         "label": "This is",
+         "type": "regex",
+         "pattern": "(seo|sin) (é|í|iad)"
+        },
+        {
+         "label": "My friend",
+         "type": "contains",
+         "any": [
+          "mo chara"
+         ]
+        },
+        {
+         "label": "It is a",
+         "type": "regex",
+         "pattern": "is \\S+( \\S+)? (é|í|iad)"
+        }
+       ],
+       "model": "Seo í mo chara, Áine. Cad é seo? Is leabhar é."
       }
      ]
     }
@@ -1145,14 +1212,15 @@
        "why": "tired is how she is: tá."
       },
       {
-       "q": "He is at home.",
+       "x": "Is cócaire é Seán. Tá sé sa bhaile.",
+       "q": "Where is Seán?",
        "options": [
-        "Is é sa bhaile.",
-        "Tá sé sa bhaile.",
-        "Is sa bhaile sé."
+        "at work",
+        "at home",
+        "not said"
        ],
        "answer": 1,
-       "why": "A place takes tá."
+       "why": "sa bhaile = at home."
       },
       {
        "q": "He is not a student.",
@@ -1187,24 +1255,26 @@
        "why": "A question with an and a noun is answered with Is ea or Ní hea."
       },
       {
-       "q": "It is a book and it is new.",
+       "x": "Is leabhar é. Tá sé sean.",
+       "q": "What is the book like?",
        "options": [
-        "Is leabhar é agus tá sé nua.",
-        "Tá sé leabhar agus is é nua.",
-        "Is leabhar sé agus tá é nua."
+        "new",
+        "small",
+        "old"
        ],
-       "answer": 0,
-       "why": "Noun with is and é; adjective with tá and sé."
+       "answer": 2,
+       "why": "sean = old."
       },
       {
-       "q": "Is she young?",
+       "x": "An bhfuil Nóra ansin? B'fhéidir.",
+       "q": "Is Nóra there?",
        "options": [
-        "An tá sí óg?",
-        "An bhfuil sí óg?",
-        "An bhfuil í óg?"
+        "Maybe",
+        "Yes",
+        "No"
        ],
-       "answer": 1,
-       "why": "An adjective takes tá, and the pronoun is sí."
+       "answer": 0,
+       "why": "b'fhéidir = maybe."
       },
       {
        "q": "Seán may be there, but you don't know. What do you answer?",
@@ -1567,7 +1637,7 @@
      "answer": 2
     }
    ],
-   "recap": "The third card says the writer is a carpenter. Everyone denies it, Nóra goes home quietly, and Róisín starts to wonder why."
+   "recap": "A green book comes back, and its card says that the writer lives in this very town. Nóra leaves without a word."
   }
  ],
  "texts": [
@@ -1664,11 +1734,15 @@
      ]
     }
    ]
-  },
+  }
+ ],
+ "hear": [
   {
-   "id": "a1-03-t2",
-   "title": "Cad é seo?",
+   "id": "a1-03-h1",
+   "title": "The box and the man",
    "band": "A1",
+   "kind": "conversation",
+   "speakersNote": "Róisín and Nina, in a shop and then in the street",
    "paras": [
     [
      {
@@ -1762,40 +1836,58 @@
    ],
    "questions": [
     {
-     "q": "How do we know the first thing is not new?",
+     "q": "What does Nina guess first?",
      "options": [
-      "Nina says it is old",
-      "Róisín says it is old",
-      "It is in an old box"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is the first thing?",
-     "options": [
-      "Something to look at",
-      "Something to write on",
-      "Something to read"
+      "A book",
+      "A card",
+      "A box"
      ],
      "answer": 0
     },
     {
-     "q": "Which answer gives the second person away?",
+     "q": "What does Róisín say about the thing Nina guesses second?",
      "options": [
-      "What he is called",
-      "Where he is now",
-      "How he is today"
+      "It is small.",
+      "It is big.",
+      "It is old."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many wrong guesses about the box does Nina make before she is right?",
+     "options": [
+      "Two",
+      "One",
+      "Three"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What work does the man do?",
+     "options": [
+      "A bus driver",
+      "A cook",
+      "A doctor"
      ],
      "answer": 1
     },
     {
-     "q": "Why does Róisín answer once with Níl and not Ní hea?",
+     "q": "Where is the man now?",
      "options": [
-      "Nina asked what he is, with an",
-      "Nina asked who he is, with cé",
-      "Nina asked where he is, with an bhfuil"
+      "At home",
+      "At the door",
+      "In the café"
      ],
      "answer": 2
+    },
+    {
+     "q": "Who is the man, in the end?",
+     "options": [
+      "Eoin",
+      "Seán",
+      "Pól"
+     ],
+     "answer": 1
     }
    ]
   }
@@ -2057,6 +2149,119 @@
         "tá sé",
         "níl sé"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "a1-03-k1",
+   "title": "Who are you? What do you do?",
+   "brief": "Say what work you do and answer yes or no questions about it. Ask two questions of your own.",
+   "prompts": [
+    {
+     "x": "Cén obair a dhéanann tú?",
+     "en": "What work do you do?",
+     "hints": [
+      "Is ... mé",
+      "Is mac léinn mé"
+     ],
+     "model": [
+      {
+       "x": "Is mac léinn mé.",
+       "en": "I am a student."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is múinteoir mé.",
+       "en": "I am a teacher."
+      }
+     ]
+    },
+    {
+     "x": "An dochtúir thú?",
+     "en": "Are you a doctor?",
+     "hints": [
+      "Ní hea",
+      "Is ea",
+      "Is ... mé"
+     ],
+     "model": [
+      {
+       "x": "Ní hea. Is cócaire mé.",
+       "en": "No. I am a cook."
+      }
+     ]
+    },
+    {
+     "x": "Go maith. An tiománaí bus thú?",
+     "en": "Good. Are you a bus driver?",
+     "hints": [
+      "Ní hea",
+      "Is ea",
+      "Is ... mé"
+     ],
+     "model": [
+      {
+       "x": "Ní hea. Is múinteoir mé.",
+       "en": "No. I am a teacher."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ní hea, is mac léinn mé.",
+       "en": "No, I am a student."
+      }
+     ]
+    },
+    {
+     "x": "Go maith! Cárb as duit?",
+     "en": "Good! Where are you from?",
+     "hints": [
+      "Is as ... mé",
+      "Is as"
+     ],
+     "model": [
+      {
+       "x": "Is as Sasana mé.",
+       "en": "I am from England."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Is as Corcaigh mé.",
+       "en": "I am from Cork."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your neighbour what work she does.",
+     "hints": [
+      "Cén obair",
+      "a dhéanann tú"
+     ],
+     "model": [
+      {
+       "x": "Cén obair a dhéanann tú?",
+       "en": "What work do you do?"
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask who the man by the door is.",
+     "hints": [
+      "Cé hé",
+      "sin"
+     ],
+     "model": [
+      {
+       "x": "Cé hé sin?",
+       "en": "Who is that?"
       }
      ]
     }
