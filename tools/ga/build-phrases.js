@@ -17,6 +17,7 @@ const RULES = [
   x => x.replace(/(^|[^\p{L}])Tá mé(?= )/u, '$1Táim').replace(/(^|[^\p{L}])tá mé(?= )/u, '$1táim'),
   x => x.replace(/(^|[^\p{L}])Níl mé(?= )/u, '$1Nílim').replace(/(^|[^\p{L}])níl mé(?= )/u, '$1nílim'),
   x => x.replace(/^Táimid(?= )/, 'Tá muid'),
+  x => x.replace(/aife(?=[\s.,?!]|$)/, 'aifé'),          // caifé is written too
   x => /^Cad (é mar|chuige|as|fúts)/.test(x) ? x : x.replace(/^Cad(?= (a|atá|is|é|iad|í|faoi|air|ba) )/, 'Céard'),
   x => x.replace(/ (an|ón|faoin) (?!bhfuil(?!\p{L}))(mb|gc|bp|bhf|ng)(?=\p{L})/u, (m, art, e) => ' ' + art + ' ' + { mb: 'bh', gc: 'ch', bp: 'ph', bhf: 'fh', ng: 'gh' }[e])
 ];

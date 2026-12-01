@@ -15,6 +15,8 @@
 'use strict';
 module.exports = function (D) {
   const GA = D.GA, byV = D.byV, uniq = D.uniq, shuffleSeed = D.shuffleSeed, genderOf = D.genderOf;
+  // the letter that cannot take the mutation, named, so a learner knows why nothing changed
+  const none = (w, k) => (k === 'urú' ? GA.eclipse(w) : k === 'dt' ? GA.lenite(w, { noDental: true }) : GA.lenite(w)) !== w ? '' : GA.isVowel(w.charAt(0)) ? 'a vowel shows none' : w.charAt(0).toLowerCase() + (k === 'dt' && /^[dts]/i.test(w) ? ' takes none' : ' shows none');
   const capE = s => s.charAt(0).toUpperCase() + s.slice(1);
   function four(a, pool, seed, keep) {
     const p = uniq(pool).filter(x => x && x !== a);
@@ -47,7 +49,7 @@ module.exports = function (D) {
     const o = four(a, GA.shapes(it.base), it.q);
     if (o.length < 2) return why('only one shape');
     return { q: it.q, a, o, e: it.e, t: 'cen',
-      w: 'Cén is cé + an. ' + capE(it.base) + ' is ' + (g === 'm' ? 'masculine' : 'feminine') + (a === it.base ? ': no change here.' : ': ' + a + '.') };
+      w: 'Cén is cé + an. ' + capE(it.base) + ' is ' + (g === 'm' ? 'masculine: ' + (v ? 't- on the vowel: ' + a : 'no change: ' + a) : 'feminine: ' + (/^ts/.test(a) && s ? 't on the s: ' : a !== it.base ? 'séimhiú: ' : 'séimhiú, but ' + none(it.base, 'dt') + ': ') + a) + '.' };
   }
 
   /* ---- the verb after a question word ---- */
@@ -70,12 +72,17 @@ module.exports = function (D) {
     const f = (part, t2) => verb.f[t2] && verb.f[t2][it.p] && !verb.f[t2][it.p][2] ? GA.formAfter(part, verb, t2, it.p) : null;
     const near = irr ? [it.rel === 'dir' ? ind : dir, f('', it.tense), f('ní', it.tense)] : [it.rel === 'dir' ? ind : dir, f('', it.tense), slot[0], GA.lenite(slot[0]), GA.eclipse(slot[0])];
     const far = (it.tense === 'caite' ? ['lait', 'fhaist'] : it.tense === 'fhaist' ? ['caite', 'lait'] : ['caite', 'fhaist']).map(t2 => f(it.rel === 'dir' ? 'a' : 'go', t2) || f('', t2));
-    const p2 = uniq(near.concat(far)).filter(z => z && z !== a).slice(0, 3);
+    // cén fáth, cén chaoi, cén áit with the direct form are in common use: never offered as wrong
+    const spoken = it.rel === 'ind' && /cén (fáth|chaoi|áit|tslí|bealach)/i.test(it.q) ? dir : null;
+    const p2 = uniq(near.concat(far, [f('go', 'coinn'), f('go', 'fhaist'), f('go', 'gnath')])).filter(z => z && z !== a && z !== spoken).slice(0, 3);
     const o = [a].concat(p2);
     if (o.length < 3) return why('options');
-    const lead = it.rel === 'dir' ? 'Direct relative a' : before === 'nach' || before === 'nár' ? capE(before) : /^cá/.test(before) ? capE(before) : 'Indirect relative ' + before;
-    const how = a === slot[0] ? 'no change' : GA.isEclipsed(a) ? 'urú' : GA.isLenited(a) || /^d'/.test(a) ? (/^d'/.test(a) ? "d'" : 'séimhiú') : 'this form';
-    return { q: it.q, a, o, e: it.e, t: 'cbri', w: lead + ', ' + (TEN[it.tense] || it.tense) + ': ' + (how === 'this form' ? a : how + ', ' + a) + '.', v: it.v };
+    const qwd = it.q.slice(0, it.q.indexOf('___')).trim().split(' ').slice(0, -1).join(' ') || '', root = slot[0], rg = it.tense === 'caite' && reg;
+    const dep = it.rel !== 'dir' && ((it.tense === 'caite' && GA.NI_PAST[it.v]) || (it.v === 'bí' && it.tense === 'lait'));
+    const lead = it.rel === 'dir' ? capE(qwd) + ' takes the direct a' : before === 'nach' || before === 'nár' ? 'Why not: ' + before : /^cá/.test(before) ? (before === 'cár' ? 'Where, in the past: cár' : 'Where: cá') : 'After ' + qwd.toLowerCase() + ' the indirect ' + before + (rg ? ' (past)' : '');
+    const how = dep ? ', with the dependent form: ' + a : /^d'/.test(a) ? ", then d'" + (/^d'f/.test(a) ? ' and séimhiú on f: ' : ' before a vowel: ') + a : it.rel === 'dir' || rg ? (/^(dúirt|deir|rug|fuair)/.test(a) ? ', but abair, beir and faigh take no séimhiú here: ' + a : ' and séimhiú' + (a === root && none(root, 'len') ? ' (' + none(root, 'len') + ')' : '') + ': ' + a) : ' and urú' + (none(root, 'urú') ? ' (' + none(root, 'urú') + ')' : '') + ': ' + a;
+    const why2 = lead + how + '.';
+    return { q: it.q, a, o, e: it.e, t: 'cbri', w: why2, v: it.v };
   }
 
   /* ---- the clock ---- */
@@ -104,7 +111,7 @@ module.exports = function (D) {
     let o, w, x = [];
     if (!mi) {
       o = four(a, [ATTR[h], HR[wrapH(h + 1)], HR[wrapH(h + 11)], HR[wrapH(h + 2)]], it.q + it.at, 1);
-      w = 'Clock numbers take a: ' + a + ' a chlog.';
+      w = 'The hour is a counting number, with a before it (h on a vowel): ' + a + ' a chlog.';
       if (!oc) x.push(a + ' a chlog');
     } else {
       const otherH = mi <= 30 ? HR[wrapH(h + 1)] : HR[h], own = mi <= 30 ? HR[h] : HR[wrapH(h + 1)];
@@ -116,7 +123,7 @@ module.exports = function (D) {
       } else {
         const past = mi < 30, mn = past ? MIN[mi] : MIN[60 - mi], otherM = mn === 'ceathrú' ? 'deich' : 'ceathrú';
         o = four(a, [mn + (past ? ' chun ' : ' tar éis ') + own, mn + (past ? ' tar éis ' : ' chun ') + otherH, otherM + (past ? ' tar éis ' : ' chun ') + own], it.q + it.at);
-        w = past ? 'Past the hour is tar éis.' : 'To the hour is chun, with the hour coming.';
+        w = past ? 'Past the hour is tar éis, with the hour gone by: ' + own + '.' : 'To the hour is chun, with the hour to come: ' + own + '.';
         x = past ? [mn + ' i ndiaidh ' + own] : [mn + ' go dtí ' + own];
         if (mn !== 'ceathrú' && mn !== 'fiche cúig') x.push(mn + ' nóiméad' + (past ? ' tar éis ' : ' chun ') + own);
       }
@@ -140,20 +147,20 @@ module.exports = function (D) {
     if (it.f === 'de') {
       if (i === 3) return why('Déardaoin takes no Dé');
       const a = deForm(i), own = uniq([D0[0], GA.lenite(D0[0]), i === 4 ? GA.eclipse(D0[0]) : '']).filter(z => z && z !== a).slice(0, 2);
-      return { q: cue(D0[3]), a, o: four(a, own.concat(others(i, deForm).filter((z, k) => (i + k + 1) % 7 !== 3)), it.q + i, own.length), e, w: 'Dé takes the genitive: Dé ' + a + '.', t: 'la' };
+      return { q: cue(D0[3]), a, o: four(a, own.concat(others(i, deForm).filter((z, k) => (i + k + 1) % 7 !== 3)), it.q + i, own.length), e, w: 'Dé takes the genitive of the day' + (GA.isVowel(D0[2].charAt(0)) ? ', with h on the vowel' : '') + (D0[2] !== D0[0] ? ' (' + D0[0] + ', ' + D0[2] + ')' : '') + ': Dé ' + a + '.', t: 'la' };
     }
     if (it.f === 'adv') { const a = adv(i); return { q: cue('on ' + D0[3]), a, o: four(a, others(i, adv), it.q + i), e, w: 'On ' + D0[3] + ' is ' + a + ', with no word for on.', t: 'la' }; }
     if (it.f === 'seq') { const a = artNp(i); return { q: it.q, a, o: four(a, others(i, artNp), it.q + i), e: it.e, w: D0[3] + ' as a name takes an: ' + a + '.', t: 'la' }; }
     if (it.f === 'art') {
       const a = artDay(i), own = uniq([D0[0], GA.lenite(D0[0]), D0[2], GA.eclipse(D0[0])]).filter(z => z !== a);
-      return { q: cue(D0[3]), a, o: four(a, own.slice(0, 2).concat(others(i, artDay)), it.q + i, Math.min(2, own.length)), e, w: 'After an, ' + D0[0] + ' is ' + (D0[1] === 'f' ? 'feminine' : 'masculine') + ': an ' + a + '.', t: 'la' };
+      return { q: cue(D0[3]), a, o: four(a, own.slice(0, 2).concat(others(i, artDay)), it.q + i, Math.min(2, own.length)), e, w: 'After an, ' + D0[0] + ' is ' + (D0[1] === 'f' ? 'feminine' + (a === D0[0] ? ', but a vowel shows no séimhiú' : ', so séimhiú') : 'masculine, so no change') + ': an ' + a + '.', t: 'la' };
     }
     if (it.f === 'aran') {
       const a = /^[dt]/i.test(D0[0]) || GA.isVowel(D0[0].charAt(0)) ? D0[0] : GA.eclipse(D0[0]);
       const alt = GA.lenite(D0[0]);
       const own = uniq([D0[2], D0[0]]).filter(z => z !== a);
       const sp = /^[dt]/i.test(D0[0]) || alt === a || D0[0].charAt(0) === 'S' ? [] : [alt];
-      return { q: cue(D0[3]), a, x: sp, o: four(a, own.concat(others(i, k => DAYS[k][0]).filter(z => z !== 'Céadaoin')), it.q + i, own.length), e, w: 'Ar an + day: every ' + D0[3] + '. Ar an ' + a + '.', t: 'la' };
+      return { q: cue(D0[3]), a, x: sp, o: four(a, own.concat(others(i, k => DAYS[k][0]).filter(z => z !== 'Céadaoin')), it.q + i, own.length), e, w: 'Ar an and the day: on ' + D0[3] + 's. ' + (GA.isEclipsed(a) ? 'Urú after ar an' : 'No urú after ar an on ' + (GA.isVowel(a.charAt(0)) ? 'a vowel' : /^[dt]/i.test(a) ? 'd or t' : a.charAt(0).toLowerCase())) + ': ar an ' + a + '.', t: 'la' };
     }
     if (it.f === 'gach') { const a = D0[0], own = uniq([D0[2], GA.lenite(D0[0]), GA.eclipse(D0[0])]).filter(z => z !== a); return { q: cue(D0[3]), a, o: four(a, own.slice(0, 2).concat(others(i, k => DAYS[k][0])), it.q + i, Math.min(2, own.length)), e, w: 'Gach changes nothing: gach ' + a + '.', t: 'la' }; }
     return why('f ' + it.f);
@@ -177,14 +184,14 @@ module.exports = function (D) {
       const pool = uniq([n === 1 ? b : '', v ? b : '', v ? GA.tPrefix(b) : '', CARD[n], HR[n]]).filter(z => z && z !== a);
       const more = [2, 3, 5].map(k => ORD[n + k] || ORD[n - k]).filter(z => z && !/^(céad|ochtú)$/.test(z));
       return { q: it.q.replace('___', '___ (' + nth(n) + ')'), a, x: it.f === 'aran' && GA.isEclipsed(arF) ? [GA.lenite(b)] : [], o: four(a, pool.slice(0, 3).concat(more), it.q + n, Math.min(3, pool.length)),
-        e: it.e.replace('{n}', OEN[n]), w: (it.f === 'an' ? 'The ordinal after an: an ' : 'After ar an the ordinal takes urú where it can: ar an ') + a + '.', t: 'data' };
+        e: it.e.replace('{n}', OEN[n]), w: it.f === 'an' ? (n === 1 ? 'After an, céad becomes chéad: an ' : v ? 'An puts t- on the vowel of an ordinal: an ' : 'An ordinal (not the plain number ' + CARD[n] + ') after an, unchanged: an ') + a + '.' : (GA.isEclipsed(arF) ? 'Ar an puts urú on the ordinal, c to gc: ' + b + ', ar an ' : 'After ar an ' + (v ? 'a vowel takes no urú' : /^[dt]/.test(b) ? 'd and t take no urú' : b.charAt(0) + ' shows no urú') + ': ar an ') + a + '.', t: 'data' };
     }
     const M = MON[it.v]; if (!M) return why('month');
     const e = it.e.replace('{m}', M[2]);
     if (it.f === 'de') {                       // "... lá ___ (de + April)" for every month
       const b = M[0], d = GA.isVowel(b.charAt(0)) ? "d'" + b : /^f/i.test(b) ? "d'" + GA.lenite(b) : 'de ' + GA.lenite(b);
       const pool = GA.isVowel(b.charAt(0)) ? ['de ' + b, 'de h' + b, 'le h' + b] : /^f/i.test(b) ? ['de ' + b, "d'" + b, 'le ' + b] : ['de ' + b, 'do ' + GA.lenite(b), 'le ' + b];
-      return { q: it.q.replace('___', '___ (de + ' + b + ')'), a: d, o: four(d, pool, it.q + it.v), e, w: /^d'/.test(d) ? "De becomes d' before a vowel or fh: " + d + '.' : 'De lenites the month: ' + d + '.', t: 'data' };
+      return { q: it.q.replace('___', '___ (de + ' + b + ')'), a: d, o: four(d, pool, it.q + it.v), e, w: /^d'/.test(d) ? "De becomes d' before a vowel or fh: " + d + '.' : 'De (of) puts séimhiú on the month' + (GA.lenite(b) === b ? ' (' + none(b, 'len') + ')' : '') + ': ' + d + '.', t: 'data' };
     }
     if (it.f === 'mi') {
       const a = M[1], b = M[0], core = a.replace(/^(an|na) /, '');
@@ -193,7 +200,7 @@ module.exports = function (D) {
       const also = { 3: ['Mhárta', 'Márta'], 4: ['an Aibreáin'], 5: ['Bealtaine'], 6: ['Mheithimh', 'Meithimh'], 9: ['an Mheán Fómhair', 'Meán Fómhair'], 10: ['an Dheireadh Fómhair', 'Deireadh Fómhair'] }[it.v] || [];
       const x = also, bad = [a].concat(also);
       const o = four(a, pool.filter(z => bad.indexOf(z) === -1).concat([MON[it.v % 12 + 1][1], MON[(it.v + 4) % 12 + 1][1]]), it.q + it.v, 2);
-      return { q: it.q.replace('___', '___ (' + M[2] + ')'), a, x, o, e, w: 'Mí takes the genitive: mí ' + a + '.', t: 'data' };
+      return { q: it.q.replace('___', '___ (' + M[2] + ')'), a, x, o, e, w: 'The month after mí (the month of) is genitive' + (/^na /.test(a) ? ', feminine with na' : /^an /.test(a) ? ', masculine with an' : '') + (/^(Mheán|Dheireadh)/.test(a) ? ', with séimhiú after mí' : '') + ': mí ' + a + '.', t: 'data' };
     }
     return why('f ' + it.f);
   }
@@ -208,11 +215,13 @@ module.exports = function (D) {
     if (!u) return why('unit');
     const num = TENS[n] ? TENS[n][0] : CARD[n];
     if (!num || n < 2) return why('number');
-    const noun = n === 2 ? u[0] : n <= 6 ? u[1] : n <= 10 ? u[2] : u[3];
+    const clock = it.u === 'uair' && / an chloig/.test(it.q);    // sixty minutes: the plain form (Caighdeán 10.11.2), trí uair an chloig, ocht n-uair an chloig
+    const noun = clock ? (n > 6 && n <= 10 ? 'n-uair' : 'uair') : n === 2 ? u[0] : n <= 6 ? u[1] : n <= 10 ? u[2] : u[3];
     const a = num + ' ' + noun;
     // never the plain regular pattern (trí bhliain, trí sheachtain, trí uair) as a wrong option: people write it
     const shapes = it.u === 'bliain' ? (n === 2 ? ['bliain', 'bhliana', 'bliana'] : n <= 10 ? ['bliain', 'bliana', 'bhliana', 'mbliana'] : ['bliana', 'mbliana', 'bhliana'])
       : it.u === 'seachtain' ? (n === 2 ? ['seachtain', 'seachtaine', 'tseachtain'] : ['tseachtain'])
+      : clock ? ['n-uair', 'n-uaire', 't-uair', 'uaire'].filter(z => n <= 6 || n > 10 || z !== 'n-uaire').concat(n > 6 ? ['uair', 'huaire'] : [])
       : it.u === 'uair' ? (n === 2 || n > 10 ? ['huaire', 'n-uaire', 'uaire'] : ['huaire', 'n-uaire', 'uaire', 't-uaire'])
       : it.u === 'mí' ? [n <= 6 ? 'mí' : 'mhí'] : it.u === 'oíche' ? ['oíche', 'n-oíche', 'hoíche', 't-oíche'] : [];
     let pool = shapes.map(s => num + ' ' + s);
@@ -220,8 +229,12 @@ module.exports = function (D) {
     const o2 = four(a, pool, it.q + n, 1);
     if (o2.length < 4) return why('options');
     const en = (TENS[n] ? TENS[n][1] : EN[n]);
-    const rule = it.u === 'lá' ? 'Before a noun, the plain number: ' + a + '.' : n === 2 ? 'After dhá: ' + a + '.' : n <= 6 ? 'After three to six: ' + a + '.' : n <= 10 ? 'After seven to ten: ' + a + '.' : 'After a round number the noun does not change: ' + a + '.';
-    return { q: it.q.replace('___', '___ (' + n + ', ' + it.u + ')'), a, o: o2, e: it.e.replace('{n}', en), w: rule, t: 'fad' };
+    const rule = n > 10 ? capE(num) + ' leaves the noun singular and unchanged: ' + a + '.'
+      : clock ? 'An hour by the clock (uair an chloig) is counted like any noun: ' + a + ' an chloig' + (n > 6 ? ', with urú.' : '.')
+      : n === 2 ? 'Dhá puts séimhiú on the noun' + (none(it.u, 'len') ? ' (' + none(it.u, 'len') + ')' : '') + ', which stays singular: ' + a + '.'
+      : /^(bliain|seachtain|uair)$/.test(it.u) ? capE(it.u) + ' has its own form after 3 to 10, ' + ({ bliain: 'bliana', seachtain: 'seachtaine', uair: 'uaire' })[it.u] + (n > 6 ? ', with urú' + (it.u === 'seachtain' ? ' (s shows none)' : '') : it.u === 'uair' ? ', with h' : ', no séimhiú') + ': ' + a + '.'
+      : 'A plain number before the noun (' + num + ', not ' + HR[n] + '), with ' + (n <= 6 ? 'séimhiú' + (none(it.u, 'len') ? ' (' + none(it.u, 'len') + ')' : '') : 'urú' + (none(it.u, 'urú') ? ' (' + none(it.u, 'urú') + ')' : '')) + ': ' + a + '.';
+    return { q: it.q.replace('___', '___ (' + n + ', ' + it.u + ')'), a, x: clock && n > 2 && n <= 10 ? [num + (n > 6 ? ' n-uaire' : ' huaire')] : [], o: o2, e: it.e.replace('{n}', en), w: rule, t: 'fad' };
   }
 
   const M = { qw, cen, cbri, clog, la, data, fad };

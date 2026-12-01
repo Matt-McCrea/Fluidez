@@ -2019,64 +2019,57 @@
   "kind": "grammar",
   "topic": "rel",
   "name": {
-   "ga": "An Clásal Coibhneasta Díreach",
-   "en": "Who, which, that (direct)"
+   "ga": "An Clásal Coibhneasta",
+   "en": "Who, which, where: the relatives"
   },
   "when": [
    {
-    "en": "The person or thing is the subject or the object of the verb: *an fear a tháinig* (the man who came), *an leabhar a léigh mé* (the book I read).",
-    "ga": "Is é an t-ainmfhocal ainmní nó cuspóir an bhriathair: *an fear a tháinig*, *an leabhar a léigh mé*."
+    "en": "Direct, *a* and séimhiú: the person or thing is the subject or the object of the verb: *an fear a tháinig*, *an leabhar a léigh mé*."
    },
    {
-    "en": "After *cé*, *cad*, *cathain*, *conas*, *nuair*: *cé a bhris é?*, *nuair a bhí mé óg*.",
-    "ga": "I ndiaidh *cé*, *cad*, *cathain*, *conas*, *nuair*: *cé a bhris é?*"
+    "en": "Indirect, *a* and urú (*ar* in the past): a preposition or whose points back: *an fear a raibh mé ag caint leis*, *an bhean a bhfuil a mac tinn*; and after *áit*, *fáth*, *caoi*."
    }
   ],
   "how": {
-   "en": "*A* and séimhiú: *a dhéanann*, *a tháinig*; *d'* before a vowel or f in the past: *a d'ól*, *a d'fhág*. Tá becomes *atá*. *Deir*, *dúirt* and *fuair* never take séimhiú. Not: *nach* and urú; in the past *nár* and séimhiú, but *nach raibh*, *nach ndearna*, *nach bhfaca*, *nach bhfuair*, *nach ndeachaigh*, *nach ndúirt*.",
-   "ga": "*A* agus séimhiú: *a dhéanann*, *a d'ól*. *Atá*. Diúltach: *nach* agus urú, *nár* san aimsir chaite."
+   "en": "Not is *nach* (*nár* in the past) for both. A preposition can come first and join: *lena*, *ina*, *dá*. *Tá* is *atá* when direct, *a bhfuil* when indirect."
   },
   "table": {
    "head": [
     "",
-    "yes",
+    "direct",
+    "indirect",
     "not"
    ],
    "rows": [
     [
-     "present",
-     "a dhéanann",
-     "nach ndéanann"
-    ],
-    [
      "tá",
      "atá",
+     "a bhfuil",
      "nach bhfuil"
     ],
     [
-     "past (regular)",
-     "a dhún",
-     "nár dhún"
-    ],
-    [
-     "past (bí)",
+     "bhí",
      "a bhí",
+     "a raibh",
      "nach raibh"
     ],
     [
-     "past (faigh)",
-     "a fuair",
-     "nach bhfuair"
+     "present",
+     "a dhúnann",
+     "a ndúnann",
+     "nach ndúnann"
+    ],
+    [
+     "past",
+     "a dhún",
+     "ar dhún",
+     "nár dhún"
     ],
     [
      "future",
-     "a dhéanfaidh",
-     "nach ndéanfaidh"
-    ],
-    [
-     "would",
-     "a dhéanfadh",
-     "nach ndéanfadh"
+     "a dhúnfaidh",
+     "a ndúnfaidh",
+     "nach ndúnfaidh"
     ]
    ]
   },
@@ -2086,8 +2079,8 @@
     "en": "That's the woman who works in the bank."
    },
    {
-    "ga": "Seo an leabhar a léigh mé.",
-    "en": "This is the book I read."
+    "ga": "Sin é an fear a raibh mé ag caint leis.",
+    "en": "That's the man I was talking to."
    },
    {
     "ga": "Is fear é nach n-ólann alcól.",
@@ -2103,26 +2096,22 @@
   "kind": "grammar",
   "topic": "rel",
   "name": {
-   "ga": "An Clásal Coibhneasta Indíreach",
-   "en": "With whom, whose, where (indirect)"
+   "ga": "An Coibhneas Indíreach",
+   "en": "With whom, whose: a, ar"
   },
   "when": [
    {
-    "en": "A preposition goes with the verb, and its pronoun stays at the end: *an fear a raibh mé ag caint leis* (the man I was talking to).",
-    "ga": "Bíonn réamhfhocal ag dul leis an mbriathar: *an fear a raibh mé ag caint leis*."
+    "en": "A preposition goes with the verb, and its pronoun stays at the end: *an fear a raibh mé ag caint leis* (the man I was talking to)."
    },
    {
-    "en": "Whose: *an bhean a bhfuil a mac tinn* (the woman whose son is sick). Who has: *fear a bhfuil bád aige*.",
-    "ga": "*An bhean a bhfuil a mac tinn*; *fear a bhfuil bád aige*."
+    "en": "Whose: *an bhean a bhfuil a mac tinn* (the woman whose son is sick). Who has: *fear a bhfuil bád aige*."
    },
    {
-    "en": "After *áit*, *fáth*, *caoi*, *slí*, *cén fáth*, *cén chaoi*: *an áit a raibh mé*, *cén fáth a bhfuil tú anseo?*",
-    "ga": "I ndiaidh *áit*, *fáth*, *caoi*, *slí*: *an áit a raibh mé*."
+    "en": "Look for the word that points back: *leis*, *aige*, *ann*, *di*, or *a* before a noun (whose)."
    }
   ],
   "how": {
-   "en": "*A* and urú with the dependent form: *a bhfuil*, *a raibh*, *a ndéanann*. In the past *ar* and séimhiú: *ar dhíol*, *ar tháinig*, *ar thug*; but *a raibh*, *a ndearna*, *a bhfaca*, *a bhfuair*, *a ndeachaigh*, *a ndúirt*. Not: *nach* and *nár*, as in the direct.",
-   "ga": "*A* agus urú: *a bhfuil*, *a ndéanann*. Aimsir chaite rialta: *ar* agus séimhiú."
+   "en": "*A* and urú with the dependent form: *a bhfuil*, *a raibh*, *a ndéanann*. In the past *ar* and séimhiú: *ar dhíol*, *ar tháinig*, *ar thug*; but *a raibh*, *a ndearna*, *a bhfaca*, *a bhfuair*, *a ndeachaigh*, *a ndúirt*. Not: *nach* and *nár*, as in the direct."
   },
   "table": {
    "head": [
@@ -2174,17 +2163,16 @@
     "en": "That's the man I was talking to."
    },
    {
-    "ga": "Sin an áit a bhfuil mé i mo chónaí.",
-    "en": "That's where I live."
-   },
-   {
     "ga": "Sin iad na comharsana ar goideadh a gcarr.",
     "en": "Those are the neighbours whose car was stolen."
+   },
+   {
+    "ga": "Tá aithne agam ar fhear a bhfuil bád aige.",
+    "en": "I know a man who has a boat."
    }
   ],
   "tip": {
-   "en": "*Nuair* looks like *áit* but takes the direct: *nuair a bhí*, *an áit a raibh*.",
-   "ga": "*Nuair a bhí*, ach *an áit a raibh*."
+   "en": "If nothing points back, it is direct: *an fear a chonaic mé*, but *an fear a bhfaca mé a mhac*."
   }
  },
  "rel-fr": {
@@ -2192,21 +2180,15 @@
   "topic": "rel",
   "name": {
    "ga": "Lena, ina, dá",
-   "en": "With whom, in which, all that"
+   "en": "With whom, in which: lena, ina"
   },
   "when": [
    {
-    "en": "The preposition can come first and join the *a*: *an bhean lena raibh mé ag caint*, *an teach ina gcónaíonn sí*.",
-    "ga": "Is féidir leis an réamhfhocal teacht ar dtús: *an bhean lena raibh mé ag caint*."
-   },
-   {
-    "en": "All that, the one who: *gach a bhfuil agam*, *an té a bhrisfidh an dlí*, *cibé rud a iarrfaidh sí*.",
-    "ga": "*Gach a bhfuil agam*, *an té a bhrisfidh an dlí*, *cibé rud a iarrfaidh sí*."
+    "en": "The preposition can come first and join the *a*: *an bhean lena raibh mé ag caint*, *an teach ina gcónaíonn sí*."
    }
   ],
   "how": {
-   "en": "The joined word and urú; the past adds *r* and séimhiú (the six verbs with *a raibh*, *a bhfuair* and so on keep urú: *lena raibh*): *lena mbuaileann*, *lenar bhuail*. *Gach a* (all that) is indirect. *An té a* and *cibé rud a* are direct; *cibé áit a* is indirect.",
-   "ga": "An cumasc agus urú; *r* agus séimhiú san aimsir chaite rialta. *Gach a* + urú."
+   "en": "The joined word and urú: *lena mbuaileann*. The past adds *r* and séimhiú: *lenar bhuail*. The six verbs keep urú and their dependent form: *lena raibh*, *óna bhfuair*."
   },
   "table": {
    "head": [
@@ -2255,10 +2237,6 @@
    {
     "ga": "Cén uirlis lenar bhris siad an doras?",
     "en": "What tool did they break the door with?"
-   },
-   {
-    "ga": "Is leatsa gach a bhfuil agam.",
-    "en": "All that I have is yours."
    }
   ],
   "tip": {
@@ -2515,154 +2493,6 @@
    "ga": "I ndiaidh *mura* agus *sula*: *mura dtaga* freisin."
   }
  },
- "gin-iolra": {
-  "kind": "grammar",
-  "topic": "gin",
-  "name": {
-   "ga": "An Ginideach Iolra",
-   "en": "Of the (plural)"
-  },
-  "when": [
-   {
-    "en": "*Na* and urú, for both genders: *bróga na bpáistí*, *hataí na bhfear*, *na n-éan*.",
-    "ga": "*Na* agus urú: *bróga na bpáistí*, *hataí na bhfear*."
-   }
-  ],
-  "how": {
-   "en": "A strong plural (it ends in *-í*, *-anna*, *-acha*, *-ta*, *-the*) keeps its plural form: *na bpáistí*. A weak plural (it only went slender, or added *-a*) goes back to a form like the singular: *na fir*, *na bhfear*; *na mná*, *na mban*.",
-   "ga": "Tréaniolra: an fhoirm chéanna. Lagiolra: *na fir*, *na bhfear*."
-  },
-  "table": {
-   "head": [
-    "",
-    "plural",
-    "of the"
-   ],
-   "rows": [
-    [
-     "páiste",
-     "na páistí",
-     "na bpáistí"
-    ],
-    [
-     "cailín",
-     "na cailíní",
-     "na gcailíní"
-    ],
-    [
-     "teach",
-     "na tithe",
-     "na dtithe"
-    ],
-    [
-     "fear",
-     "na fir",
-     "na bhfear"
-    ],
-    [
-     "bean",
-     "na mná",
-     "na mban"
-    ],
-    [
-     "éan",
-     "na héin",
-     "na n-éan"
-    ],
-    [
-     "bád",
-     "na báid",
-     "na mbád"
-    ]
-   ]
-  },
-  "ex": [
-   {
-    "ga": "Bhí bróga na bpáistí fliuch.",
-    "en": "The children's shoes were wet."
-   },
-   {
-    "ga": "Tá leithreas na mban ar dheis.",
-    "en": "The women's toilet is on the right."
-   }
-  ],
-  "tip": {
-   "en": "An adjective after a weak one keeps its base form: *na bhfear mór*. After a strong one it's plural: *na gcailíní óga*.",
-   "ga": "*Na bhfear mór*, ach *na gcailíní óga*."
-  }
- },
- "gin-gan": {
-  "kind": "grammar",
-  "topic": "gin",
-  "name": {
-   "ga": "Nuair a Fhanann sé mar atá",
-   "en": "Chains, and when it is not genitive"
-  },
-  "when": [
-   {
-    "en": "Of a run of nouns only the last is genitive. If the group is definite its first noun takes séimhiú: *hata fhear an tí*, *doras theach Mháire*.",
-    "ga": "Ní théann sa ghinideach ach an focal deireanach: *hata fhear an tí*."
-   },
-   {
-    "en": "A noun that goes with *a* + verbal noun stays as it is: *chun an obair a dhéanamh*, *tar éis an litir a scríobh*.",
-    "ga": "*Chun an obair a dhéanamh*, *tar éis an litir a scríobh*."
-   },
-   {
-    "en": "An indefinite noun with an adjective stays as it is after *ag* + verbal noun, a compound preposition or a quantity: *ag imirt peil Mheiriceánach*.",
-    "ga": "*Ag imirt peil Mheiriceánach*, *go leor báisteach throm*."
-   },
-   {
-    "en": "So does a noun in a phrase that needs its preposition: *ag baint taitneamh as*, *ag cur deireadh le*.",
-    "ga": "*Ag baint taitneamh as*, *ag cur deireadh le*."
-   }
-  ],
-  "how": {
-   "en": "Second nouns: after a feminine noun an indefinite genitive is lenited: *gloine bhainne*, *páirc pheile*. Not d, t, s after d, n, t, l, s (*scoil samhraidh*), not f, not a plural, not after *oifig*, *comhairle*, *roinn*, *scéim*.",
-   "ga": "*Gloine bhainne*, *páirc pheile*; ach *scoil samhraidh*, *scoil cailíní*, *oifig ticéad*."
-  },
-  "table": {
-   "head": [
-    "genitive",
-    "not genitive"
-   ],
-   "rows": [
-    [
-     "ag déanamh oibre",
-     "chun obair a dhéanamh"
-    ],
-    [
-     "ag imirt peile",
-     "ag imirt peil Mheiriceánach"
-    ],
-    [
-     "ag ól tae",
-     "ag ól cupán tae"
-    ],
-    [
-     "hata an fhir",
-     "hata fhear an tí"
-    ]
-   ]
-  },
-  "ex": [
-   {
-    "ga": "Tá mé ag réiteach cupán tae.",
-    "en": "I'm making a cup of tea."
-   },
-   {
-    "ga": "Bhí bus fhoireann Chorcaí déanach.",
-    "en": "The Cork team's bus was late."
-   },
-   {
-    "ga": "Tháinig mé chun an obair a dhéanamh.",
-    "en": "I came to do the work."
-   }
-  ],
-  "tip": {
-   "en": "The official standard gives all of this in section 3.3. Many good speakers say *ag baint taitnimh as* too.",
-   "ga": "An Caighdeán, alt 3.3."
-  }
- },
  "aid": {
   "kind": "grammar",
   "topic": "aid",
@@ -2736,109 +2566,12 @@
    "ga": "*Na daoine óga*, *níos óige*."
   }
  },
- "aid-comp": {
-  "kind": "grammar",
-  "topic": "aid",
-  "name": {
-   "ga": "Níos, is, ab",
-   "en": "More and most"
-  },
-  "when": [
-   {
-    "en": "More: *níos* and the graded form: *níos airde ná mise*. Most: *is*: *an duine is airde*.",
-    "ga": "*Níos airde ná mise*; *an duine is airde*."
-   },
-   {
-    "en": "In the past or with would, *is* becomes *ba* (séimhiú) or *ab* before a vowel or fh: *an rud ba mhó*, *an duine ab fhearr*.",
-    "ga": "San aimsir chaite: *ba mhó*, *ab fhearr*."
-   },
-   {
-    "en": "*Ní ba* is a past form of *níos*: *ní ba mhó*, *ní b'fhearr*. *Níos* is always right too.",
-    "ga": "*Ní ba mhó*, *ní b'fhearr*; tá *níos* ceart freisin."
-   },
-   {
-    "en": "However good: *dá fheabhas*, *dá mhéad*, *dá olcas*.",
-    "ga": "*Dá fheabhas*, *dá mhéad*, *dá olcas*."
-   }
-  ],
-  "how": {
-   "en": "The graded form is the feminine genitive: *ard*, *airde*; *suimiúil*, *suimiúla*; *tábhachtach*, *tábhachtaí*.",
-   "ga": "Foirm an ghinidigh bhaininscnigh: *airde*, *suimiúla*, *tábhachtaí*."
-  },
-  "table": {
-   "head": [
-    "",
-    "níos / is",
-    "past"
-   ],
-   "rows": [
-    [
-     "maith",
-     "fearr",
-     "ab fhearr"
-    ],
-    [
-     "olc",
-     "measa",
-     "ba mheasa"
-    ],
-    [
-     "mór",
-     "mó",
-     "ba mhó"
-    ],
-    [
-     "beag",
-     "lú",
-     "ba lú"
-    ],
-    [
-     "fada",
-     "faide",
-     "ab fhaide"
-    ],
-    [
-     "furasta",
-     "fusa",
-     "ab fhusa"
-    ],
-    [
-     "te",
-     "teo",
-     "ba theo"
-    ],
-    [
-     "ard",
-     "airde",
-     "ab airde"
-    ]
-   ]
-  },
-  "ex": [
-   {
-    "ga": "Tá an leabhar níos fearr ná an scannán.",
-    "en": "The book is better than the film."
-   },
-   {
-    "ga": "Ba é Pól an buachaill ab fhearr sa rang.",
-    "en": "Pól was the best boy in the class."
-   },
-   {
-    "ga": "Dá fhad an oíche, tagann an lá.",
-    "en": "However long the night, the day comes."
-   }
-  ],
-  "tip": {
-   "en": "Never *níos mó álainn*: *níos áille*.",
-   "ga": "Ní *níos mó álainn* ach *níos áille*."
-  }
- },
  "uimh-daoine": {
   "kind": "grammar",
   "topic": "uimh",
   "name": {
-   "ga": "Daoine agus aidiachtaí",
-   "en": "Counting people; numbers with adjectives"
+   "ga": "Daoine",
+   "en": "Counting people"
   },
   "when": [
    {
@@ -2848,10 +2581,6 @@
    {
     "en": "Eleven people and thirteen up use the ordinary numbers: *aon duine dhéag*, *trí dhuine dhéag*. Twelve is *dháréag*.",
     "ga": "*Aon duine dhéag*, *dháréag*, *trí dhuine dhéag*."
-   },
-   {
-    "en": "A noun after 2 to 19 is singular but its adjective is plural and lenited: *trí fhuinneog mhóra*.",
-    "ga": "*Trí fhuinneog mhóra*, *seacht gcat dhubha*."
    }
   ],
   "how": {
@@ -2904,10 +2633,6 @@
     "en": "They have three sons."
    },
    {
-    "ga": "Tá dhá ghúna dhearga aici.",
-    "en": "She has two red dresses."
-   },
-   {
     "ga": "Bhí trí dhuine dhéag ar an gcoiste.",
     "en": "There were thirteen people on the committee."
    }
@@ -2922,25 +2647,21 @@
   "topic": "uimh",
   "name": {
    "ga": "Orduimhreacha",
-   "en": "First, second, and dates"
+   "en": "First, second, third"
   },
   "when": [
    {
-    "en": "*An chéad* lenites (not d, t, s): *an chéad bhliain*, *an chéad duine*.",
-    "ga": "*An chéad bhliain*, *an chéad duine*."
+    "en": "*An chéad* lenites (not d, t, s): *an chéad bhliain*, *an chéad duine*."
    },
    {
-    "en": "From *dara* on there's no séimhiú, and h before a vowel: *an dara bliain*, *an tríú háit*.",
-    "ga": "*An dara bliain*, *an tríú háit*."
+    "en": "From *dara* on there's no séimhiú, and h before a vowel: *an dara bliain*, *an tríú háit*."
    },
    {
-    "en": "Dates: *an ceathrú lá de Mhárta*, *ar an gceathrú lá*.",
-    "ga": "*An ceathrú lá de Mhárta*, *ar an gceathrú lá*."
+    "en": "After *an*, a vowel takes *t-*: *an t-ochtú lá*, *an t-aonú háit déag*."
    }
   ],
   "how": {
-   "en": "Eleven to nineteen put plain *déag* after the noun: *an t-aonú lá déag*, *an dóú lá déag*, *an naoú haois déag*. After *ar an* the ordinal takes urú where it can; after *sa* séimhiú: *sa cheathrú haois déag*.",
-   "ga": "*An t-aonú lá déag*, *an dóú lá déag*; *ar an gcúigiú lá*."
+   "en": "Eleven to nineteen put plain *déag* after the noun: *an t-aonú lá déag*, *an naoú haois déag*. After *sa* the ordinal takes séimhiú: *sa cheathrú haois déag*; after *san*, a vowel: *san ochtú haois déag*."
   },
   "table": {
    "head": [
@@ -3287,26 +3008,19 @@
   "kind": "grammar",
   "topic": "cop",
   "name": {
-   "ga": "An Chopail sa Chlásal Coibhneasta",
-   "en": "The copula: who, whose, with whom"
+   "ga": "An Chopail: Clásal Coibhneasta",
+   "en": "In relatives: is, ba, ab, ar, arbh"
   },
   "when": [
    {
-    "en": "Direct: *is* in the present, *ba* or *ab* in the past: *an rud is fearr*, *an rud ba mhó*, *an duine ab fhearr*.",
-    "ga": "Díreach: *an rud is fearr*, *an duine ab fhearr*."
+    "en": "Direct: *is* in the present, *ba* or *ab* in the past: *an rud is fearr*, *an rud ba mhó*, *an duine ab fhearr*."
    },
    {
-    "en": "Indirect: *ar*, *arb*; past *ar* and séimhiú, *arbh*: *an té ar leis an teach*, *bean arb iriseoir a deartháir*.",
-    "ga": "Indíreach: *an té ar leis an teach*, *bean arb iriseoir a deartháir*."
-   },
-   {
-    "en": "With a preposition: *darb ainm*, *lenar féidir*, *inar mian léi*.",
-    "ga": "*Darb ainm*, *lenar féidir*, *inar mian léi*."
+    "en": "Indirect: *ar*, *arb*; past *ar* and séimhiú, *arbh*: *an té ar leis an teach*, *bean arb iriseoir a deartháir*."
    }
   ],
   "how": {
-   "en": "The *b* forms come before a vowel (present), the *bh* forms before a vowel or fh (past). Not: *nach*; past *nár*, *nárbh*.",
-   "ga": "*Arb*, *darb* roimh ghuta; *arbh*, *darbh* roimh ghuta nó fh san aimsir chaite."
+   "en": "Indirect when *leis*, *a mháthair* or another word points back. The *b* forms come before a vowel (present), the *bh* forms before a vowel or *fh* (past). Not: *nach*; past *nár*, *nárbh*."
   },
   "table": {
    "head": [
@@ -3326,44 +3040,24 @@
      "ar, arbh"
     ],
     [
-     "de, do",
-     "dar, darb",
-     "dar, darbh"
-    ],
-    [
-     "le",
-     "lenar, lenarb",
-     "lenar, lenarbh"
-    ],
-    [
-     "i",
-     "inar, inarb",
-     "inar, inarbh"
-    ],
-    [
-     "where, who",
-     "cárb",
-     "cárbh, cérbh"
+     "not",
+     "nach",
+     "nár, nárbh"
     ]
    ]
   },
   "ex": [
    {
-    "ga": "Bhuail mé le bean darb ainm Sorcha.",
-    "en": "I met a woman called Sorcha."
-   },
-   {
     "ga": "An bhfuil aon duine anseo ar féidir leis snámh?",
     "en": "Is there anyone here who can swim?"
    },
    {
-    "ga": "Cérbh é an fear sin?",
-    "en": "Who was that man?"
+    "ga": "Cad é an dath is fearr leat?",
+    "en": "What colour do you like best?"
    }
   ],
   "tip": {
-   "en": "*Cérbh* is only for *é*, *í*, *iad*: but *cé ab fhearr?*",
-   "ga": "*Cérbh é*, ach *cé ab fhearr?*"
+   "en": "*Cé ab fhearr?* is direct: which one was best?"
   }
  },
  "reamh": {

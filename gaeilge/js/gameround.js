@@ -21,6 +21,8 @@ window.GameRound = (function () {
     return n;
   }
   function clear(n) { while (n && n.firstChild) n.removeChild(n.firstChild); }
+  // every screen starts at its top
+  function toTop() { try { if (window.scrollY) window.scrollTo(0, 0); } catch (e) {} }
 
   /* Answer windows in sudden-death: generous at the start, tightening as the
    * run gets long, so a run ends because it got hard rather than because it
@@ -62,7 +64,7 @@ window.GameRound = (function () {
     var ghostAt = cfg.ghostAt || function (ms) { return GS.ghostAt(cfg.key, ms); };
     var score = 0, shownScore = 0, combo = 0, bestCombo = 0, bestRung = rung;
     var comboBefore = 0, rungBefore = rung;
-    var seen = 0, right = 0, runLen = 0, bestRun = 0, misses = [], usedPrompts = {};
+    var seen = 0, right = 0, hardest = null, runLen = 0, bestRun = 0, misses = [], usedPrompts = {};
     var ended = false, paused = false, pausedAt = 0, recordHit = false;
     /* WHY THE CLOCK IS STOPPED. Two things can hold it: the correction screen
      * ('fb') and the app being hidden ('vis': the phone locked, another app in
@@ -90,7 +92,7 @@ window.GameRound = (function () {
     livesPill.hidden = !lives;
     var exit = el('button', 'g-exit', '✕');
     exit.type = 'button';
-    exit.setAttribute('aria-label', 'Scoir');
+    exit.setAttribute('aria-label', 'Leave the round');
     top.appendChild(name); top.appendChild(band); top.appendChild(comboPill);
     top.appendChild(livesPill);
     top.appendChild(el('span', 'g-spacer')); top.appendChild(exit);
@@ -129,7 +131,7 @@ window.GameRound = (function () {
     typeInput.autocapitalize = 'off';
     typeInput.spellcheck = false;
     typeInput.enterKeyHint = 'go';
-    typeInput.setAttribute('aria-label', 'Do fhreagra');
+    typeInput.setAttribute('aria-label', 'Your answer');
     typeHost.appendChild(typeInput);
     typeHost.appendChild(UI.accentBar(function () { return typeInput; }));
     typeHost.hidden = true;
@@ -445,6 +447,7 @@ window.GameRound = (function () {
         if (lives) { livesLeft--; drawLives(); }
       } else {
         right++;
+        if (item.cefr && (!hardest || GC.bandIndex(item.cefr) > GC.bandIndex(hardest))) hardest = item.cefr;   // the level the end screen reports
         runLen++;
         bestRun = Math.max(bestRun, runLen);
         score += a.points;
@@ -586,6 +589,8 @@ window.GameRound = (function () {
       go.addEventListener('click', done);
       row2.appendChild(go);
       fbHost.appendChild(row2);
+      // on a short phone the reason and Next are under the options: bring them up
+      try { if (row2.scrollIntoView) row2.scrollIntoView({ block: 'nearest' }); } catch (e) {}
       /* A near miss moves on by itself: you got the item, the correction is
        * one accent, and there is nothing to decide.
        *
@@ -614,6 +619,7 @@ window.GameRound = (function () {
 
     // ---- the four ways of answering ----------------------------------------
     function renderItem(item) {
+      toTop();
       clear(itemHost);
       pendingContinue = null;
       /* Only a typed question shows the box. The listening round types its
@@ -633,7 +639,7 @@ window.GameRound = (function () {
     function promptEl(item, cls) {
       var p = el('div', 'g-prompt' + (cls ? ' ' + cls : ''));
       var text = item.prompt || '';
-      var m = /^(.*?)\s*\(([^()]*)\)\s*([.!?]?)$/.exec(text);
+      var c = UI.cueOf(text), m = c.cue ? null : /^(.*?)\s*\(([^()]*)\)\s*([.!?]?)$/.exec(text);
       /* The blank is one unit: left to itself the browser breaks a run of
        * full-width underscores across two lines ("__ / ____"). */
       function addText(str) {
@@ -642,7 +648,10 @@ window.GameRound = (function () {
           if (part) p.appendChild(el('span', null, part));
         });
       }
-      if (m && m[1].length > 3) {
+      if (c.cue) {
+        addText(c.q);
+        p.appendChild(el('span', 'g-prompt-note g-cue', c.cue));
+      } else if (m && m[1].length > 3) {
         addText(m[1] + m[3]);
         p.appendChild(el('span', 'g-prompt-note', m[2]));
       } else {
@@ -740,7 +749,7 @@ window.GameRound = (function () {
      * phone the element has not been blurred, so the keyboard never went away
      * and there is nothing to re-raise. */
     function showTypeBox(label) {
-      typeInput.setAttribute('aria-label', label || 'Do fhreagra');
+      typeInput.setAttribute('aria-label', label || 'Your answer');
       typeInput.value = '';
       typeInput.classList.remove('right', 'wrong');
       typeInput.disabled = false;
@@ -832,12 +841,11 @@ window.GameRound = (function () {
     function finish() {
       if (ended) return;
       stop();
-      var band0 = GS.bandForRung(bestRung);
       /* Everything the round already knew and used to throw away: how many
        * items were dealt, how many were right, and how long it actually ran
        * (the clock, or the wall time for a sudden-death round with no clock). */
       var res = cfg.practice ? { isPb: false, pb: 0, prevPb: 0, gap: 0, todayBest: 0 } : GS.record(cfg.key, {
-        score: score, combo: bestCombo, band: band0, run: bestRun,
+        score: score, combo: bestCombo, band: hardest, run: bestRun,
         seen: seen, right: right,
         ms: cfg.duration || (startedAt ? Date.now() - startedAt : 0),
         curve: curve
@@ -916,8 +924,9 @@ window.GameRound = (function () {
       if (lives) stat(String(bestRun), 'best run');
       // A round with its own scoring has no multiplier, and one with its own
       // dealer has no ladder to have climbed (js/liga.js has both).
-      if (!cfg.award) stat('×' + (1 + Math.min(bestCombo, 10) * 0.1).toFixed(1), 'best combo');
-      if (!cfg.draw) stat(band0, 'reached');
+      if (!cfg.award) stat(String(bestCombo), 'best streak');
+      // the level of the hardest question answered right, and nothing when none was
+      if (!cfg.draw && hardest) stat(hardest, 'hardest level right');
       if (!cfg.practice) stat(String(res.todayBest ? GS.fmt(res.todayBest) : '0'), 'best today');
       over.appendChild(stats);
 
@@ -948,7 +957,8 @@ window.GameRound = (function () {
       over.appendChild(back);
 
       host.appendChild(over);
-      setTimeout(function () { again.focus(); }, 30);
+      toTop();
+      setTimeout(function () { try { again.focus({ preventScroll: true }); } catch (e) { again.focus(); } }, 30);
     }
 
     setBand(GS.bandForRung(rung));

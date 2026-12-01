@@ -317,12 +317,9 @@ function ginideach(it, why) {
   else pool = [nom, GA.lenite(gs), GA.lenite(nom), GA.eclipse(gs), GA.isVowel(gs.charAt(0)) ? GA.tPrefix(nom) : '', GA.isVowel(gs.charAt(0)) ? GA.hPrefix(gs) : ''];
   const o = uniq([a].concat(pool.filter(x => x && x !== a))).slice(0, 4);
   if (o.length < 3) return why('only ' + o.length + ' shapes');
-  const prep = GEN_PREP.find(p => (' ' + before.toLowerCase() + ' ').indexOf(' ' + p + ' ') !== -1);
-  const vn = /(^| )ag \S+( an| na)?$/.test(before.toLowerCase()) && !/ag (bun|barr|geata|deireadh)/.test(before);
-  const lead = prep ? prep.charAt(0).toUpperCase() + prep.slice(1) + ' takes the genitive' : vn ? 'The object of ag + verbal noun is genitive' : art === 'an' || art === 'na' ? 'Of the: genitive' : 'After a noun or a quantity: genitive';
-  const ch = a === nom ? nom + ' keeps its form' : nom + ' becomes ' + a;
-  const how = art === 'an' ? ', masculine' : art === 'na' ? ', feminine' : '';
-  return { k: 'seimhiu', q: it.q, a, o, e: it.e, w: it.w || lead + how + '. ' + ch.charAt(0).toUpperCase() + ch.slice(1) + '.', wg: 'An tuiseal ginideach: ' + a + '.', b: it.b, t: 'gin', base: it.base };
+  LIB = LIB || lib();
+  const why2 = LIB.genWhy({ before: before + ' ', art: art === 'an' || art === 'na' ? art : '', nom, gs, a });
+  return { k: 'seimhiu', q: it.q, a, o, e: it.e, w: it.w || why2, b: it.b, t: 'gin', base: it.base };
 }
 function seimhiu(it, why) {
   if (it.t === 'gin') return ginideach(it, why);
@@ -345,6 +342,25 @@ function seimhiu(it, why) {
   if (o.length < 2) return why('the word has only one shape');
   return { k: 'seimhiu', q: it.q, a, x: alt && alt !== it.base ? [alt] : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b, t: it.t, base: it.base, r: it.r };
 }
+/* Why lines say how the form is made, not only which tense it is. An authored line that does not name
+ * the answer (Aréir is last night: past.) gets the form and its mutation added; a bare "Past of faigh: fuair."
+ * says that the verb is irregular. */
+const IRREG = /^(abair|beir|bí|clois|déan|faigh|feic|ith|tabhair|tar|téigh)$/;
+function fuller(x) {
+  if (x.k !== 'briathra' || !x.w) return x;
+  const a = x.a.toLowerCase(), v = x.v, tt = x.tt || x.t, irr = IRREG.test(v);
+  let w = x.w.replace(/^(Past|Future|Present|Conditional) of (\S+?)( after \S+)?: (\S+)\.$/, (m, t, vv, af, f) => irr ? t + ' of ' + vv + (af || '') + ', an irregular verb: ' + f + '.' : m);
+  if (w.toLowerCase().indexOf(a) === -1 && x.t !== 'ag') {
+    const len = /^d'f/.test(a) ? "d' and séimhiú on f" : /^d'/.test(a) ? "d' before a vowel" : GA.isLenited(a) ? 'séimhiú' : GA.isEclipsed(a) ? 'urú' : '';
+    const last = a.replace(/^d'/, '');
+    const add = irr ? ' Irregular: ' + a + '.' : tt === 'caite' || tt === 'coinn' || tt === 'gnath' ? (len ? ' ' + len.charAt(0).toUpperCase() + len.slice(1) + ': ' + a + '.' : ' No change shows on ' + (GA.isVowel(last.charAt(0)) ? 'the vowel after ' + (x.pt || 'the particle') : 'the ' + last.charAt(0)) + ': ' + a + '.') : ' The form is ' + a + (len ? ', with ' + len : '') + '.';
+    if ((w + add).length <= 110) w += add;
+  }
+  x.w = w;
+  // the Irish line is kept only where it says something: the answer has to be in it, with more than a label
+  return x;
+}
+function wgWorth(x) { if (x.wg && (x.wg.toLowerCase().indexOf(x.a.toLowerCase()) === -1 || x.wg.split(/\s+/).length < 4)) delete x.wg; return x; }
 const CEIST = require('./ceist-lib.js')({ GA, byV, uniq, shuffleSeed, words, genderOf });
 const MAKERS = { briathra, forainm, freagair, tais: authored('tais'), seimhiu, ceist: CEIST.make };
 
@@ -378,7 +394,7 @@ function buildKind(kind, all) {
       }
       Object.keys(r).forEach(k => r[k] === undefined && delete r[k]);
       if (!all && (r.t === 'gin' || r.t === 'saor')) return;   // these are in their own games now
-      out.push(r);
+      out.push(wgWorth(fuller(r)));
     });
   });
   return { out, rejected };
@@ -391,13 +407,14 @@ function moved(kind) {
   if (kind === 'saor') return buildKind('briathra', true).out.filter(x => x.t === 'saor').map(x => Object.assign(x, { k: 'saor', t: x.tt, id: 'g:briathra:' + x.q }));
   return [];
 }
-let LIB = null, VERIFY = null;
+const lib = () => require('./games-lib.js')({ GA, byV, uniq, shuffleSeed, words, PREP, PREP_PERSONS });
+var LIB = null, VERIFY = null;
 function finished(x) {     // the whole sentence, as a reader would see it
   if (x.fin) return x.fin;
   return x.q.replace(/___( \([^)]*\))?/, () => x.a).replace(/' /, "'");
 }
 function buildGame(kind) {
-  LIB = LIB || require('./games-lib.js')({ GA, byV, uniq, shuffleSeed, words, PREP, PREP_PERSONS });
+  LIB = LIB || lib();
   VERIFY = VERIFY || require('./verify.js');
   const out = [], rejected = [], look = [], seen = new Set();
   const f = path.join(__dirname, 'src', 'games', kind + '.txt');
@@ -418,6 +435,7 @@ function buildGame(kind) {
     const er = vs.filter(r => r.lvl === 'error');
     if (er.length && !x.ok) return no('verify: ' + er.map(r => r.rule + ' ' + r.tok + ' -> ' + r.want).join('; '));
     vs.filter(r => r.lvl === 'look').forEach(r => look.push(fin + '   [' + r.rule + '] ' + r.tok + ' -> ' + r.want));
+    if (/aife$/.test(x.a)) x.x = (x.x || []).concat(x.a.replace(/aife$/, 'aifé'));   // caifé is written too
     seen.add(x.q);
     delete x.fin; if (x.x && !x.x.length) delete x.x;
     Object.keys(x).forEach(k => x[k] === undefined && delete x[k]);

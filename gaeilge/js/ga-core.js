@@ -46,8 +46,9 @@ window.Profile = (function () {
   function markPlaced() { load().placed = true; save(); }
   function all() { return BANDS.map(function (b) { return { name: b, label: LABEL[b], en: EN[b] }; }); }
   function params() { return { cefr: current() }; }
-  /* Headings and notes in English until B1, Irish after. */
-  function term(ga, en) { return window.GACore.bandIndex(current()) >= 2 ? ga : en; }
+  /* One rule for the app's own words, at every level: English first (the Irish stands beside it where it is
+   * a title). term() and UI.t() keep both so that a label always has its Irish in the source. */
+  function term(ga, en) { return en; }
   function _reset() { mem = null; }
 
   return { current: current, set: set, placed: placed, markPlaced: markPlaced, all: all,

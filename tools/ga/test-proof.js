@@ -1,0 +1,30 @@
+#!/usr/bin/env node
+/* node tools/ga/test-proof.js [-v] [-r]   runs desk/ga/proof.js over every right Irish text of the 68 units (alarms should be none)
+ * and over planted mistakes: a fixed list (must all be caught) and the `bad` lines of the fix exercises (-r lists the missed ones). */
+'use strict';
+const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..'), V = process.argv.includes('-v'), REC = process.argv.includes('-r');
+global.window = global.window || {};
+window.GA = require(R + '/gaeilge/js/ga-text.js');
+require(R + '/desk/ga/data-rooms.js'); require(R + '/gaeilge/data/verbs.js'); require(R + '/gaeilge/data/words.js');
+const nouns = window.GA_ROOMS.nouns.trim().split('\n').map(l => l.split('|'));
+const { make } = require(R + '/desk/ga/proof.js');
+const proof = make({ nouns, verbs: window.GA_VERBS, words: window.GA_WORDS });
+let lines = 0, alarms = 0; const byId = {}, bads = [];
+function run(where, s) { if (!s) return; lines++; const f = proof(s); f.forEach(x => { alarms++; byId[x.id] = (byId[x.id] || 0) + 1; if (V) console.log(where + ' [' + x.id + '] "' + s.slice(x.start, x.end) + '" ' + x.msg + '\n      ' + s.slice(Math.max(0, x.start - 40), x.end + 40)); }); }
+for (let i = 1; i <= 68; i++) {
+  const c = JSON.parse(fs.readFileSync(R + '/tools/desk/src/ga/ch' + String(i).padStart(2, '0') + '.json', 'utf8')), w = c.id;
+  ['story', 'texts', 'hear'].forEach(k => (c[k] || []).forEach(t => t.paras.forEach(p => { p.forEach(s => run(t.id, s.x)); run(t.id + ' para', p.map(s => s.x).join(' ')); })));
+  (c.dictation || []).forEach(d => d.lines.forEach(s => run(d.id, s.x)));
+  (c.back || []).forEach(d => d.sents.forEach(s => run(d.id, s.x)));
+  (c.translate || []).forEach(d => d.lines.forEach(s => { run(d.id, s.x); (s.alts || []).forEach(a => run(d.id + ' alt', a)); }));
+  (c.talk || []).forEach(d => d.prompts.forEach(p => { run(d.id, p.x); (p.model || []).concat(p.model2 || []).forEach(s => run(d.id, s.x)); }));
+  (c.scenes || []).forEach(d => d.turns.forEach(t => { run(d.id, t.npc); t.accept.forEach(a => run(d.id, a)); }));
+  (c.writing || []).forEach(d => run(d.id + ' model', d.model));
+  (c.lessons || []).forEach(l => { l.blocks.forEach(b => { if (b.t === 'ex') b.items.forEach(s => run(l.id, s.x)); }); l.sets.forEach(s => s.items.forEach(it => { if (s.kind === 'type' || s.kind === 'order') run(l.id, it.x); if (s.kind === 'personal') run(l.id, it.model); if (s.kind === 'fix') { run(l.id, it.x); bads.push([l.id, it.bad, it.x]); } })); });
+}
+console.log(lines + ' right lines, ' + alarms + ' alarms', byId);
+const PLANT = ['Tá mé múinteoir.', 'Ceapaim tá mé sásta.', 'Bheinn sásta má chuirfeá an fhoirm chugam.', 'Ba mhaith liom cur isteach leis an bpost.', 'Tá mé ag obair mar tuairisceoir.', 'Léigh mé é sa páipéar.', 'Bhí mé ann trí bliain.', 'Chuir mé isteach an foirm iarratas.', 'Tá mé ag foghlaim an Gaeilge.', 'Ceapaim go tá sé ann.', 'Scríobh mé faoi bean a bhí ann.', 'Beidh mé ann dé Sathairn.', 'Tá mo cara anseo.', 'Chuaigh mé le an fear.', 'Ní tá mé ann.', 'Níor bris mé é.', 'Nuair bhí mé óg bhí mé ann.', 'Tá mé ocras anois.', 'Bhí siad ina cónaí i Gaillimh.', 'Dé Aoine a bhí ann.', 'Tá trí leabhair agam.', 'Bhí an bean ag caint.'];
+let miss = 0; PLANT.forEach(p => { const f = proof(p); if (!f.length) { miss++; console.log('MISSED: ' + p); } else if (V) console.log('caught: ' + p + '  ' + f.map(x => '"' + p.slice(x.start, x.end) + '" ' + x.msg).join(' / ')); });
+let got = 0; bads.forEach(b => { if (proof(b[1]).length) got++; else if (REC) console.log('not caught: ' + b[1] + '  |  ' + b[2]); });
+console.log('planted list: ' + (PLANT.length - miss) + ' of ' + PLANT.length + '; fix lines caught: ' + got + ' of ' + bads.length);
+process.exit(miss || alarms > 5 ? 1 : 0);

@@ -791,9 +791,6 @@ b.arc-ct-c { color:var(--muted); font-weight:600; }
 /* ---- "do this now": the one thing to do next ------------------------------
    The spotlit card keeps its colour with a ring and a bobbing badge; the rest
    of the board greys back (still tappable: nothing is ever blocked). */
-.arc-guided > :not(.arc-top):not(.arc-spot):not(.arc-seg) { opacity:.38; filter:saturate(.25); transition:opacity .3s, filter .3s; }
-.arc-guided > :not(.arc-top):not(.arc-spot):not(.arc-seg):hover,
-.arc-guided > :not(.arc-top):not(.arc-spot):not(.arc-seg):focus-within { opacity:.8; filter:none; }
 .arc-spot { margin:4px 0 20px; }
 .arc-spot-k {
   display:inline-block; margin:0 0 9px 4px; padding:6px 13px; border-radius:999px;
@@ -866,7 +863,6 @@ h2, .arc-stats-top h2, .arc-top {
 .arc-jugar::after { content:''; position:absolute; left:0; right:0; top:6px; height:20px; background:var(--twist); background-size:40px 20px; background-repeat:repeat-x; }
 .arc-jugar-k { color:var(--text); }
 .arc-fig, .arc-prow, .arc-mode, .arc-ctable, .arc-check { border-color:var(--border); }
-.arc-guided > :not(.arc-top):not(.arc-spot):not(.arc-seg) { opacity:.5; }
 .arc-spot-k { color:var(--ink); }
 .arc-irish { font-style:normal; font-weight:600; color:var(--accent-2); }
 
@@ -926,3 +922,36 @@ h2, .arc-stats-top h2, .arc-top {
 .g-tok.found, .g-tok.right { border-color:var(--accent-2); background:color-mix(in srgb, var(--accent-2) 22%, var(--panel)); font-weight:700; text-decoration:underline; text-decoration-style:wavy; text-underline-offset:5px; text-decoration-thickness:1.5px; }
 .g-tok.wrong { border-color:var(--bad); background:var(--bad-bg); color:var(--bad); }
 .g-fb-fixed { font-weight:650; color:var(--text); }
+
+/* ---- English first, Irish beside (1 Dec 2026) ---- */
+.bi-ga { margin-left:.5em; font-size:.74em; font-weight:500; color:var(--muted); letter-spacing:0; text-transform:none; }
+.arc-group .bi-ga { font-size:.9em; }
+.arc-chip .bi-ga, .arc-tchip .bi-ga, .arc-wtbtn .bi-ga { font-size:.8em; }
+.arc-chip.on .bi-ga { color:inherit; opacity:.85; }
+.arc-jugar-k .bi-ga { font-size:.5em; margin-left:.6em; }
+.arc-mode b .bi-ga { font-size:.78em; }
+.arc-mode.on b .bi-ga { color:inherit; opacity:.85; }
+.arc-stats-top { flex-wrap:nowrap; }
+.arc-stats-top h2 { min-width:0; overflow-wrap:anywhere; line-height:1.2; }
+.arc-stats-top h2 .bi-ga { display:inline-block; margin-left:0; margin-right:.2em; font-size:.66em; }
+.arc-stats-top h2 .bi-en { margin-right:.4em; }
+.arc-prow-k .bi-ga, .arc-drow-k .bi-ga { font-size:.82em; }
+/* the cue of a gap: always on its own line under the sentence */
+.g-cue { display:inline-block; margin-top:10px; padding:3px 11px; border:1px solid var(--border); border-radius:999px; background:var(--panel); color:var(--text); font-size:.95rem; font-weight:600; }
+.g-cue::before, .g-cue::after { content:none; }
+.g-prompt > .g-cue { display:table; }
+/* first open */
+.arc-welcome { padding-top:22px; }
+.arc-welcome .arc-brand { font-size:2.2rem; margin-bottom:4px; }
+.arc-welcome h2 { margin-bottom:6px; }
+.arc-fine { margin-top:12px; }
+/* marking an earlier level as known */
+.arc-known-whole { display:flex; gap:10px; align-items:center; min-height:44px; margin:4px 0 10px; padding:8px 12px; border:1px solid var(--border); border-radius:12px; background:var(--panel); font-weight:650; }
+.arc-known-whole input { width:22px; height:22px; flex:none; }
+.arc-grp .bi-ga { margin-left:0; }
+.arc-chips + .arc-wtbtn, .arc-picks + .arc-wtbtn { margin-top:14px; }
+.arc-offer .arc-check-row .arc-btn { padding:8px 11px; min-height:40px; font-size:.84rem; }
+.arc-known-search { width:100%; min-height:44px; padding:8px 12px; border:1px solid var(--border); border-radius:12px; background:var(--panel); color:var(--text); font:inherit; }
+.arc-known-search::placeholder { color:var(--muted); opacity:1; }
+.g-over-note { padding:0 12px; }
+.g-fb-actions { scroll-margin-bottom:14px; }

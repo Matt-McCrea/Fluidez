@@ -144,6 +144,20 @@ window.SRS = (function () {
     var s = load();
     if (s[id]) { delete s[id]; save(s); }
   }
+  /* learnAll / unlearnAll: a whole list at once, written once (ticking an earlier level as known). */
+  function learnAll(ids) {
+    var s = load();
+    ids.forEach(function (id) {
+      if (id === META || (s[id] && s[id].learnt)) return;
+      var it = s[id] || fillDefaults(), td = today();
+      if (!it.reps) it.reps = 1;
+      it.passed = true; it.leech = false; it.consecMiss = 0; it.consecCorrect = Math.max(1, it.consecCorrect || 0);
+      it.last = td; it.learnt = true; it.learntAt = td; it.due = td + LEARNT_DUE; it.box = Math.max(it.box || 0, 9);
+      s[id] = it;
+    });
+    save(s);
+  }
+  function unlearnAll(ids) { var s = load(); ids.forEach(function (id) { if (id !== META) delete s[id]; }); save(s); }
   function boxOf(id) { var it = state(id); return it ? it.box : 0; }
   function isLeech(id) { var it = state(id); return !!it && it.leech; }
   function lapsesOf(id) { var it = state(id); return it ? it.lapses : 0; }
@@ -151,7 +165,7 @@ window.SRS = (function () {
   function enrolledCount() { return Object.keys(load()).filter(function (k) { return k !== META; }).length; }
 
   return {
-    enrol: enrol, grade: grade, isDue: isDue, isEnrolled: isEnrolled, isLearnt: isLearnt, learn: learn, unlearn: unlearn,
+    enrol: enrol, grade: grade, isDue: isDue, isEnrolled: isEnrolled, isLearnt: isLearnt, learn: learn, unlearn: unlearn, learnAll: learnAll, unlearnAll: unlearnAll,
     state: state, boxOf: boxOf, isLeech: isLeech, lapsesOf: lapsesOf, passed: passed,
     enrolledCount: enrolledCount, today: today, reviewLogKey: LOG_KEY, KEY: KEY,
     _reset: function () { _cache = null; }

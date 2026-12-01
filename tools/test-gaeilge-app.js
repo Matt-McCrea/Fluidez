@@ -7,7 +7,7 @@
  * Loads EXACTLY the scripts gaeilge/sw.js precaches (parsed from that file, not
  * listed again here) into a minimal DOM shim, with fixture banks, and checks:
  *   - the shell: sw.js mirrors index.html, no ../ paths, build marker matches
- *   - the board renders with EMPTY banks ("ag teacht" tiles, never a crash)
+ *   - the board renders with EMPTY banks ("coming soon" tiles, never a crash)
  *   - every kind deals an item that scores; the mix draws only live kinds
  *   - grading good / near / wrong; typed once answered right
  *   - the learnt rule (typed first sight, 180 days, a miss un-learns)
@@ -98,6 +98,7 @@ class El {
   all(pred, out) { out = out || []; this.children.forEach(c => { if (pred(c)) out.push(c); c.all(pred, out); }); return out; }
 }
 const text = n => n.textContent;
+const lab = n => { const e = n.all(c => c.cls().includes('bi-en'))[0]; return text(e || n); };      // a label's English
 const STAGE = new El('div');
 const byCls = c => STAGE.all(n => n.cls().includes(c));
 const btnWith = (c, t) => byCls(c).filter(n => text(n) === t)[0];
@@ -152,11 +153,17 @@ const GAMES13 = { rel: 'A nó ar', goi: 'Go, gur, nach, nár', ma: 'Má, dá, mu
 const TILES = 9 + Object.keys(GAMES13).length;      // the eight first games, Conversations, the thirteen grammar games
 W.GA_BANK = []; W.GA_WORDS = []; W.GA_PHRASES = []; W.GAItems.reset();
 W.GAArcade.board();
+{ // first open: the name, one line, the choice of level; no test without banks, no time estimate
+  ok(byCls('arc-welcome').length === 1 && /Líofa/.test(allText()) && byCls('arc-pick').length === 4 && !byCls('arc-tile').length, 'a first open shows the name and the choice of level');
+  ok(/A1 · beginner/.test(allText()) && /Explanations are in English/.test(allText()) && !/\bmin(ute)?s?\b/.test(allText()), 'the first screen: levels, English, no minutes');
+  byCls('arc-pick')[0].click();
+  ok(W.Profile.placed() && W.Profile.current() === 'A1' && byCls('arc-jugar').length === 1 && !byCls('arc-offer').length, 'choosing A1 goes to the board, with nothing earlier to mark');
+}
 {
   const tiles = byCls('arc-tile'), soon = byCls('arc-soon');
   ok(tiles.length === TILES && tiles.filter(t => t.cls().includes('arc-convo-tile')).length === 1, `empty banks: expected ${TILES - 1} game tiles and Conversations, got ${tiles.length}`);
   ok(tiles.filter(t => !t.cls().includes('arc-convo-tile')).every(t => t.disabled), 'empty banks: every game tile must be disabled');
-  ok(soon.length === TILES - 1 && soon.every(s => text(s) === 'ag teacht'), 'empty banks: tiles must say "ag teacht"');
+  ok(soon.length === TILES - 1 && soon.every(s => text(s) === 'coming soon'), 'empty banks: tiles must say "coming soon"');
   ok(allText().indexOf('Líofa') !== -1 && allText().indexOf('Imir') !== -1, 'empty banks: brand and Imir are missing');
   ok(byCls('arc-jugar').length === 1 && byCls('arc-jugar')[0].disabled, 'empty banks: Imir must be disabled');
   ok(allText().indexOf('Do dhul chun cinn') !== -1, 'empty banks: the progress panel did not render');
@@ -164,7 +171,7 @@ W.GAArcade.board();
   const labels = ['Briathra', 'Focail', 'Frásaí', 'Séimhiú agus urú', 'Forainmneacha', 'Tá nó Is', 'Freagair', 'Ceisteanna'].concat(Object.keys(GAMES13).map(k => GAMES13[k]));
   labels.forEach(l => ok(tiles.some(t => text(t).indexOf(l) !== -1), 'no tile for ' + l));
   ok(['Verbs', 'Words', 'Phrases', 'Lenition and eclipsis', 'Prepositional pronouns', 'Tá or Is', 'Answer', 'Questions, time and dates']
-    .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their small English line');
+    .every(e => tiles.some(t => text(t).indexOf(e) !== -1)), 'tiles lack their English name');
   ok(byCls('arc-grp').length === 6 && byCls('arc-grp').map(text).some(x => /^Joining sentences/.test(x)) && byCls('arc-grp').every(h => /^[A-Z][a-z]/.test(text(h))), 'the grammar games stand under English headings');
   ok(byCls('arc-bands').length === 0, 'an empty game has no band badge');
   ok(W.GAItems.next('imir', 1, Math.random, {}) === null, 'an empty mix must deal null, not throw');
@@ -173,7 +180,7 @@ W.GAArcade.board();
   W.GAArcade.cardScreen('nope'); ok(allText().indexOf('No card') !== -1, 'a missing card must say so');
   W.GAArcade.board();
   W.GAArcade.levelPicker(); ok(byCls('arc-pick').length === 4 && !byCls('arc-wtbtn').length, 'the level picker offers no placement test without banks');
-  W.GAArcade.checkRun(); ok(allText().length > 0 && !byCls('arc-fail').length, 'a check over empty banks must not crash');
+  W.GAArcade.board(); W.GAArcade.checkRun(); ok(allText().length > 0 && !byCls('arc-fail').length, 'a check over empty banks must not crash');
   W.GAArcade.wordTest(W.GAArcade.GAMES[2]); ok(allText().indexOf('end of the list') !== -1, 'the word test over no words says so');
   W.GAArcade.board();
 }
@@ -189,6 +196,8 @@ W.GAArcade.board();
 }
 
 // ---- fixtures (test data, not content) -------------------------------------------------------------
+// a prompt as the check and the placement test show it: the sentence, then its cue
+const shown = q => { const c = W.UI.cueOf(q); return c.q.replace(/___+/g, '＿＿＿') + c.cue; };
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TOPICS = { briathra: ['lait', 'caite', 'fhaist'], seimhiu: ['poss', 'art', 'prep'], forainm: ['ag', 'ar'],
   tais: ['is', 'ta'], freagair: ['bi', 'verb'], ceist: ['qw', 'clog'], rel: ['dir'], goi: ['lait'], ma: ['ma'], gin: ['m'], adh: ['e'], va: ['ta'], aid: ['nios'], cop: ['lait'], uimh: ['rud'], treo: ['suas'], reamh: ['bri'], ceart: ['foirm'], saor: ['caite'] };
@@ -252,7 +261,7 @@ W.Profile.set('B2');                                  // widest pool
   ok(it.prompt.indexOf('＿＿＿') !== -1 && it.options.length === 4, 'gap prompt shows the blank, 4 options');
   W.Profile.set('B1');
   const it2 = GI.next('briathra', 1, rng, { tenses: ['uniq'] });
-  ok(it2.note === 'Inné: an aimsir chaite.' && it2.noteAlt === 'Inné: the past.', 'B1 note: Irish first');
+  ok(it2.note === 'Inné: the past.' && it2.noteAlt === 'Inné: an aimsir chaite.', 'B1 note: English first at every level');
   W.Profile.set('B2');
 }
 { // the tense picker filters by t, topics filter the rest
@@ -669,11 +678,15 @@ async function playRound(cfg, plan) {
     W.Profile._reset(); store['liofa.profile'] = '{}'; W.Profile._reset();
     ok(!W.Profile.placed(), 'profile should start unplaced');
     W.GAArcade.board();
-    ok(allText().indexOf('Question 1 of') !== -1, 'a first open must show the placement test');
-    ok(byCls('arc-tile').length === 0, 'placement replaces the board');
+    ok(byCls('arc-welcome').length === 1, 'a first open asks for the level');
+    btnWith('arc-wtbtn', 'Not sure? Take a short test').click();
+    ok(allText().indexOf('Question 1 of') !== -1 && byCls('arc-tile').length === 0, 'the short test starts from the first screen');
+    ok(byCls('arc-skip').length === 1, 'the test can be left'); byCls('arc-skip')[0].click();
+    ok(byCls('arc-welcome').length === 1 && !W.Profile.placed(), 'leaving it returns to the choice of level');
+    btnWith('arc-wtbtn', 'Not sure? Take a short test').click();
     for (let i = 0; i < 14 && !byCls('arc-place-band').length; i++) {
       const prompt = text(byCls('arc-place-q')[0] || { textContent: '' });
-      const row = ROWS.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0], word = WORDS.filter(w => w.en === prompt)[0];
+      const row = ROWS.filter(r => shown(r.q) === prompt)[0], word = WORDS.filter(w => w.en === prompt)[0];
       const ans = row ? row.a : word ? word.ga : null;
       ok(!!ans, 'placement prompt not found in the fixtures: ' + prompt);
       const b = byCls('g-opt').filter(o => text(o) === ans)[0];
@@ -685,8 +698,18 @@ async function playRound(cfg, plan) {
     ok(text(byCls('arc-place-band')[0]) === 'B2' && W.Profile.current() === 'B2' && W.Profile.placed(), 'all right must place at B2, got ' + W.Profile.current());
     ok(JSON.parse(store['liofa.profile']).band === 'B2', 'the band is kept in liofa.profile');
     W.GAArcade.board();
+    ok(byCls('arc-offer').length === 1 && /I know the A1 words/.test(allText()) && /I know the B1 phrases/.test(allText()), 'placed at B2: the board offers once to mark the earlier levels');
+    btnWith('arc-btn', 'I know the A1 words').click();
+    ok(byCls('arc-known-whole').length === 1 && byCls('arc-known-row').length === WORDS.filter(w => w.b === 'A1').length, 'the list of the A1 words, with one tick for all');
+    { const cb = byCls('arc-known-whole')[0].children[0]; cb.checked = true; cb.dispatchEvent({ type: 'change' }); }
+    ok(WORDS.filter(w => w.b === 'A1').every(w => SRS.isLearnt('w:' + w.ga)), 'the one tick marks them all known');
+    byCls('arc-back')[0].click();
+    ok(byCls('arc-offer').length === 1 && !/I know the A1 words/.test(allText()), 'back on the board, and A1 words are no longer offered');
+    btnWith('arc-btn', 'Not now').click();
+    ok(byCls('arc-offer').length === 0, 'the offer goes away for good'); W.GAArcade.board(); ok(byCls('arc-offer').length === 0, 'and stays away');
+    SRS.unlearnAll(WORDS.map(w => 'w:' + w.ga));
     ok(byCls('arc-tile').length === TILES && byCls('arc-tile').every(t => !t.disabled), 'with banks, every tile and Conversations play');
-    ok(allText().indexOf('ag teacht') === -1, 'no tile should say "ag teacht" once the banks are there');
+    ok(allText().indexOf('coming soon') === -1, 'no tile should say "coming soon" once the banks are there');
   }
 
   // ---- the board with banks: the mode sheet, the tense picker --------------------------------------------------------------------------------
@@ -706,11 +729,21 @@ async function playRound(cfg, plan) {
     await sleep(40);
     ok(!!byCls('g-shell')[0] && LAST.topic === 'briathra:caite', 'the round honours the chosen tense');
     byCls('g-exit')[0].click();
-    ok(byCls('arc-tile').length === TILES, 'leaving a round returns to the board');
+    ok(byCls('arc-modes').length === 1 && byCls('arc-tile').length === 0 && /Tenses/.test(allText()), 'leaving a round returns to the sheet of its game');
+    // the phone's back: from a round to the sheet, from a card to the sheet, from the sheet to the board
+    byCls('arc-mode')[0].click(); await sleep(40); ok(byCls('g-shell').length === 1, 'a second round');
+    history.back(); ok(/Tenses/.test(allText()) && !byCls('g-shell').length, 'the back gesture in a round returns to the sheet');
+    byCls('arc-chipq')[0].click(); ok(byCls('arc-tcard').length === 1, 'the ? opens the card');
+    byCls('arc-back')[0].click(); ok(/Tenses/.test(allText()) && byCls('arc-modes').length === 1, '← on a card returns to the sheet it came from');
+    byCls('arc-chipq')[0].click(); history.back(); ok(/Tenses/.test(allText()) && byCls('arc-modes').length === 1, 'the back gesture on a card too');
+    byCls('arc-chipq')[0].click(); byCls('arc-modes')[0].children[0].click(); await sleep(40);
+    ok(byCls('g-shell').length === 1, 'practise from the card'); byCls('g-exit')[0].click();
+    ok(/Tenses/.test(allText()) && byCls('arc-modes').length === 1, 'and leaving that round returns to the sheet as well');
+    byCls('arc-back')[0].click(); ok(byCls('arc-tile').length === TILES, '← on the sheet returns to the board');
     // focail sheet: word test button and coverage
     byCls('arc-tile').filter(t => text(t).indexOf('Focail') !== -1)[0].click();
     ok(allText().indexOf('commonest words') !== -1 && allText().indexOf('Triail focal') !== -1, 'Focail sheet: coverage and the word test');
-    btnWith('arc-wtbtn', byCls('arc-wtbtn')[0] && text(byCls('arc-wtbtn')[0])).click();
+    byCls('arc-wtbtn').filter(b => /^Word test/.test(text(b)))[0].click();
     ok(allText().indexOf('Níl a fhios agam') !== -1 && byCls('arc-wt-prompt').length === 1, 'the word test screen');
     const prompt = text(byCls('arc-wt-prompt')[0]), w = WORDS.filter(x => x.en === prompt)[0];
     const input = byCls('arc-wt-input')[0];
@@ -756,7 +789,7 @@ async function playRound(cfg, plan) {
     let loops = 0;
     while (!byCls('arc-check-lvl').length && loops++ < 120) {
       const prompt = text(byCls('arc-check-q')[0]);
-      const row = ROWS.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0];
+      const row = ROWS.filter(r => shown(r.q) === prompt)[0];
       byCls('g-opt').filter(o => text(o) === row.a)[0].click();
       ok(!byCls('arc-check-next')[0].hidden, 'Next appears after an answer');
       byCls('arc-check-next')[0].click();
@@ -799,11 +832,11 @@ async function playRound(cfg, plan) {
     delete store['liofa.arcade'];
     W.GAArcade.board();
     ok(W.Profile.current() === 'A2', 'the board did not move the level up on its own');
-    ok(byCls('arc-guided').length === 1 && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])) && /Do this now/.test(text(byCls('arc-spot')[0])),
+    ok(byCls('arc-guided').length === 0 && byCls('arc-spot').length === 1 && /You move up to A2/.test(text(byCls('arc-spot')[0])) && /Do this now/.test(text(byCls('arc-spot')[0])),
        'the move up is not spotlit');
     ok(/100 right answers in/.test(text(byCls('arc-spot-why')[0])), 'the spotlight does not say why: ' + text(byCls('arc-spot-why')[0]));
     btnT(/^Stay at A1$/).click();
-    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-guided').length, 'Stay did not hold the level back');
+    ok(W.Profile.current() === 'A1' && C.moveUp() === null && !byCls('arc-spot').length, 'Stay did not hold the level back');
     ok(C.moveUp(Date.now() + 8 * DAYMS) === 'A2', 'the hold did not end after a week');
     // take it this time: the card for the new unit, with its practice button spotlit
     store['liofa.check'] = JSON.stringify({ at: Date.now() });
@@ -820,7 +853,7 @@ async function playRound(cfg, plan) {
     let lp = 0;
     while (!byCls('arc-check-lvl').length && lp++ < 120) {
       const prompt = text(byCls('arc-check-q')[0]);
-      const row = FX.filter(r => r.q.replace(/___+/g, '＿＿＿') === prompt)[0];
+      const row = FX.filter(r => shown(r.q) === prompt)[0];
       byCls('g-opt').filter(o => text(o) === row.a)[0].click();
       byCls('arc-check-next')[0].click();
     }
@@ -882,7 +915,7 @@ async function playRound(cfg, plan) {
     W.GA_PHRASES = REAL.p; GI.reset(); W.Profile.set('A2');
     const phraseTile = () => { W.GAArcade.board(); byCls('arc-tile').filter(t => text(t).indexOf('Frásaí') !== -1)[0].click(); };
     const fchips = () => byCls('arc-focus-chips')[0].all(n => n.tagName === 'BUTTON');
-    const chip = t => fchips().filter(c => text(c) === t)[0];
+    const chip = t => fchips().filter(c => lab(c) === t)[0];
     const themes = Object.keys(GI.phraseList().byTheme);
     const th = id => GI.phraseList().list.filter(e => e.id === id)[0].th;
     const FA = ['aimsir', 'am'];
@@ -896,9 +929,9 @@ async function playRound(cfg, plan) {
     ok(JSON.stringify(JSON.parse(store['liofa.arcade']).pfocus) === JSON.stringify(FA), 'the focus is kept in liofa.arcade, and the chips multi-select');
     { const own = GI.phraseList().list.filter(e => FA.indexOf(e.th) !== -1).length;
       ok(text(byCls('arc-progress-all')[0]) === 'You know 0 of ' + own + ' phrases in these topics', 'the coverage line counts only the chosen topics and says so: ' + text(byCls('arc-progress-all')[0])); }
-    ok(fchips().filter(c => c.cls().includes('on')).map(text).sort().join() === 'Time,Weather', 'the chosen chips are on');
+    ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === 'Time,Weather', 'the chosen chips are on');
     byCls('arc-back')[0].click(); phraseTile();
-    ok(fchips().filter(c => c.cls().includes('on')).map(text).sort().join() === 'Time,Weather', 'the focus persists across screens');
+    ok(fchips().filter(c => c.cls().includes('on')).map(lab).sort().join() === 'Time,Weather', 'the focus persists across screens');
     { // the grind deals only the chosen themes
       W.Profile.set('B2'); SRS._reset(); delete store['liofa.srs']; GI.reset();
       const seen = new Set(), st = { asked: 0, newN: 0, used: {} };
@@ -956,8 +989,7 @@ async function playRound(cfg, plan) {
       finally { W.ConvoAudio.play = keep; } }
     W.Profile.set('B2');
     CV.open(first.id);
-    ok(/Cleachtaigh do pháirt/.test(allText()) && /tú, ag caint le /.test(allText()) && /Roghnaigh an líne cheart/.test(allText()), 'from B1 the labels are in Irish');
-    ok(noDash(allText()), 'no dashes in the Irish labels');
+    ok(/Practise your part/.test(allText()) && /you, talking to /.test(allText()), 'the labels are in English at every level');
     W.Profile.set('A2');
     byCls('arc-back')[0].click();
     ok(byCls('cv-row').length === W.GA_CONVOS.length, 'back returns to the conversations list');
@@ -1129,6 +1161,32 @@ async function playRound(cfg, plan) {
       ok((src.match(/activeVF\(/g) || []).length === 2 && !/vf/.test(chk), 'only startShelf reads the filter'); }
     W.GA_IRREG = keepI; W.GA_BANK = keepB; GI.reset(); if (W.gamesKeep !== undefined) store['liofa.games'] = W.gamesKeep; W.Profile.set('A2'); W.GAArcade.board();
     console.log('  which verbs: filter by tense and verb, remembered, mix untouched, no record');
+  }
+
+  // ---- one's own level first, theme names, cues, the end screen (1 Dec 2026) ---------------------------------------------
+  {
+    const keepW = W.GA_WORDS, keepP = W.GA_PHRASES, keepB = W.GA_BANK;
+    W.GA_WORDS = REAL.w; W.GA_PHRASES = REAL.p; W.GA_BANK = REAL.b; GI.reset();
+    ['B1', 'B2', 'A2'].forEach(band => ['focail', 'frasai'].forEach(kind => {
+      delete store['liofa.srs']; SRS._reset(); W.Profile.set(band);
+      const st = { asked: 0, newN: 0, used: {} }, got = [];
+      for (let i = 0; i < 12; i++) { const it = GI.next(kind, 1, rng, { grind: st, gkind: kind, count: 0 }); if (it && it.grind === 'new') got.push(it.cefr); }
+      ok(got.slice(0, 3).every(b => b === band), `${kind} at ${band}: the first new ones are ${got.slice(0, 3)}`);
+      ok(got.filter(b => b === band).length >= got.length * 0.7 && got.every(b => BANDS.indexOf(b) <= BANDS.indexOf(band)), `${kind} at ${band}: earlier ones mixed in lightly: ${got}`);
+      if (kind === 'focail') { const ths = new Set(); for (let i = 0; i < 30; i++) { const it = GI.next('focail', 1, rng, { grind: { asked: 0, newN: 0, used: {} }, gkind: 'focail', count: 0 }); ths.add(GI.grindList().list.find(e => e.id === it.id).th); } ok(ths.size > 4, `${band}: new words come from several themes`); }
+    }));
+    W.Profile.set('B2');
+    { let at = 0; for (let i = 0; i < 200; i++) { delete store['liofa.recent']; const it = GI.next('forainm', 1, rng, {}); if (it.cefr === 'B2') at++; } ok(at > 60, 'sentences at B2 lead though there are few: ' + at + ' of 200'); }
+    const themed = GI.grindThemes();
+    ok(themed.every(t => t.label && t.ga && !/^(Dli|Eadai|Gniomh|Meain|Nadur|Polaitiocht|Sochai|Teicneolaiocht|Mothu)$/.test(t.label + '') && t.label !== t.id), 'every word theme has its English and its Irish');
+    ok(GI.themeName('dli').ga === 'Dlí' && GI.themeName('polaitiocht').ga === 'Polaitíocht' && GI.themeName('baile', true).en === 'At home', 'the Irish has its fadas');
+    Object.keys(GI.phraseList().byTheme).forEach(t => ok(!!GI.themeName(t, true).ga, 'phrase topic with no Irish: ' + t));
+    ok(JSON.stringify(W.UI.cueOf('Tá eochair an ___ (carr) agam.')) === JSON.stringify({ q: 'Tá eochair an ___ agam.', cue: 'carr' }) && W.UI.cueOf('___ (cuir, saor, past) an cluiche siar.').cue === 'cuir, autonomous (no one named), past', 'a cue stands apart from its sentence');
+    ok(W.GACheck.UNITS.every(u => u.label.en), 'units are named in English');
+    const es = ['ga-arcade', 'gameround', 'gamescore'].map(f => fs.readFileSync(path.join(GE, 'js', f + '.js'), 'utf8')).join('\n');
+    ok(!/\d min'/.test(es) && !/push\('(luath|beagnach)'/.test(es) && !/arc-guided/.test(es + css), 'no time estimate, no unexplained tag, no dimmed board');
+    W.GA_WORDS = keepW; W.GA_PHRASES = keepP; W.GA_BANK = keepB; GI.reset(); delete store['liofa.srs']; SRS._reset(); SRS.enrol('w:focal1');
+    W.Profile.set('A2');
   }
 
   // ---- nothing under fluidez. -----------------------------------------------------------------------------------------------------------------------------------

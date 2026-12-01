@@ -108,6 +108,30 @@ module.exports = function (D) {
   const ANL = (t, p) => p === 'muid' || p === 'siad' && (t === 'coinn' || t === 'gnath');
   const muidAlt = (mk, v, t, p) => ANL(t, p) ? [mk('se') + ' ' + PRON[p]] : [];
 
+  /* Why lines (all at most 110 characters) say the rule and how it works in THIS item. noShow: the letter
+   * that cannot take the mutation, so a learner knows why nothing changed. */
+  const noShow = (w, k) => { const m = k === 'urú' ? E : k === 'dt' ? Ldt : L; if (m(w) !== w) return ''; const c = w.charAt(0).toLowerCase(); return vow(w) ? 'a vowel shows none' : k === 'dt' && /^[dts]/i.test(w) ? (/^s/i.test(w) ? 's takes none here' : c + ' takes none here') : /^s/i.test(w) ? 's shows none here' : c + ' shows none'; };
+  const nb = t => t ? ' (' + t + ')' : '';
+  const fit = list => list.find(z => z.length <= 110) || list[list.length - 1];
+  const bare = w => GA.demutate(w);
+  /* what happens to the end of a noun in the genitive */
+  function ending(nom, gs) {
+    if (nom === gs) return 'its ending does not change';
+    const cons = w => (/[^aeiouáéíóú]+$/i.exec(w) || [''])[0], cn = cons(nom), cg = cons(gs);
+    if (/each$/.test(nom) && /igh$/.test(gs)) return '-each becomes -igh';
+    if (/ach$/.test(nom) && /aigh$/.test(gs)) return '-ach becomes -aigh';
+    if (/ach$/.test(nom) && /aí$/.test(gs)) return '-ach becomes -aí';
+    if (/each$/.test(nom) && /í$/.test(gs) && nom !== 'teach') return '-each becomes -í';
+    if (/adh$/.test(nom) && /aidh$/.test(gs)) return '-adh becomes -aidh';
+    if (cn && cn === cg && /[ií][^aeiouáéíóú]+$/i.test(gs) && !/[ií][^aeiouáéíóú]+$/i.test(nom)) return 'the ending turns slender';
+    if (cn && cn === cg) return 'the ending turns broad';
+    if (/(ach|each)$/.test(gs)) return 'it adds ' + (/each$/.test(gs) && !/each$/.test(nom) ? '-each' : '-ach');
+    if (/e$/.test(gs) && cn) return 'it adds -e';
+    if (/a$/.test(gs) && cn) return 'it ends broad, with -a';
+    if (/na(d)?$|nn$|n$/.test(gs) && !cn) return 'it has its own form';
+    return 'it has its own form';
+  }
+
   // ---- rel: a nó ar --------------------------------------------------------------
   function dirR(v, t, p) {
     if (v === 'bí' && t === 'lait') return p === 'muid' ? 'atáimid' : p === 'saor' ? 'atáthar' : 'atá';
@@ -119,17 +143,28 @@ module.exports = function (D) {
   function frR(pr, v, t, p) { const f = form('go', v, t, p); return f === null ? null : FR[pr] + (isReg(v, t) ? 'r ' : ' ') + f; }
   function rel(s, ctx) {
     const [k, v, t, p0] = s, p = p0 || 'se', ot = OTHERT[t] || [], auto = p === 'saor' && t === 'caite';
-    const PLACE = { 'áit': 'áit', 'fáth': 'fáth', chaoi: 'caoi', 'tslí': 'slí', bealach: 'bealach' }[ctx.prev];
+    const PLACE = { 'áit': 'áit', 'fáth': 'fáth', chaoi: 'caoi', 'tslí': 'slí', bealach: 'bealach' }[ctx.prev] || (/ (fáth amháin|chúis ann)\s*$/.test(ctx.before) ? (/fáth/.test(ctx.before) ? 'fáth' : 'cúis') : '');
     let a, pool, w;
     if (k === 'a') { a = dirR(v, t, p); pool = [indR(v, t, p), negR(v, t, p)].concat(ot.map(x => dirR(v, x, p)), ot.map(x => indR(v, x, p))); w = /^atá/.test(a) ? 'Direct relative of tá: atá, one word.' : v === 'abair' || (v === 'faigh' && t === 'caite') ? 'Direct relative: ' + a + ', with no séimhiú.' : /^(luaithe|mhéad)$/.test(ctx.prev) ? 'Direct a, then séimhiú.' : 'The subject or object of the verb is meant: direct a' + (p === 'saor' && t === 'caite' ? '; no séimhiú on the past autonomous.' : /^a d'f/.test(a) ? ", with d' and séimhiú before f." : /^a d'/.test(a) ? ", with d' before a vowel." : vow(a.slice(2)) ? ', and the vowel stays as it is.' : GA.isLenited(a.slice(2)) ? ', then séimhiú.' : ' (its séimhiú does not show here).'); }
-    else if (k === 'ai') { a = indR(v, t, p); pool = [dirR(v, t, p), negR(v, t, p)].concat(ot.map(x => indR(v, x, p)), ot.map(x => dirR(v, x, p))); w = (ctx.prev === 'gach' || ctx.prev === 'sin' ? 'A meaning all that' : PLACE ? 'After ' + PLACE + ', the indirect relative' : 'Indirect relative') + (isReg(v, t) ? ', past: ar' + (auto ? ', no séimhiú on the autonomous.' : ' and séimhiú.') : t === 'caite' || v === 'bí' && t === 'lait' ? ', with the dependent form: ' + a + '.' : ': a and urú.'); }
-    else if (k === 'a-') { a = negR(v, t, p); pool = [dirR(v, t, p), indR(v, t, p), negR(v, ot[0], p), negR(v, ot[1], p)]; w = isReg(v, t) ? 'Negative relative, past: nár' + (auto ? ', no séimhiú on the autonomous.' : ' and séimhiú.') : t === 'caite' || v === 'bí' && t === 'lait' ? 'Negative relative, with the dependent form: ' + a + '.' : 'Negative relative, direct or indirect: nach and urú.'; }
-    else if (FR[k]) { a = frR(k, v, t, p); pool = [dirR(v, t, p), frR(k === 'i' ? 'le' : 'i', v, t, p), frR(k === 'ó' ? 'do' : 'ó', v, t, p), indR(v, t, p)].filter(x => x !== indR(v, t, p)); w = k + ' + a is ' + FR[k] + (isReg(v, t) ? ', in the past ' + FR[k] + 'r + séimhiú.' : t === 'caite' ? ', with the dependent form: ' + a + '.' : ', then urú.'); }
+    else if (k === 'ai') {
+      a = indR(v, t, p);
+      // an chaoi, an áit, an tslí, an bealach, an fáth: people also use the direct a there, so it is never a wrong option
+      // (nor is Munster's go): the wrong ones there are another tense or the negative
+      pool = PLACE ? [negR(v, t, p)].concat(ot.map(x => indR(v, x, p)), ['lait', 'caite', 'fhaist', 'coinn'].map(x => indR(v, x, p)), ot.map(x => negR(v, x, p))) : [dirR(v, t, p), negR(v, t, p)].concat(ot.map(x => indR(v, x, p)), ot.map(x => dirR(v, x, p)));
+      const root = verb(v).f[TK(t)][p][0], back = (/(?:^|\s)(aige|aici|acu|air|uirthi|orthu|leis|léi|leo|dó|di|dóibh|uaidh|uaithi|uathu|ann|inti|iontu|chuige|chuici|chucu|as|aisti|astu|faoi|fúithi|fúthu|roimhe|roimpi|rompu|de|díobh)(?=[\s.,?!]|$)/i.exec(ctx.after) || [])[1];
+      const whose = (/\s(an?|a) ([a-záéíóú-]+)/i.exec(ctx.after.replace(/^(\s*(mé|tú|sé|sí|muid|sibh|siad))?/, '')) || []);
+      const lead = /^(gach|sin)$/.test(ctx.prev) ? 'A here means all that, and takes the indirect form' : PLACE ? 'After ' + PLACE + ' (' + (/^(fáth|cúis)$/.test(PLACE) ? 'for' : 'in') + ' which) the indirect relative' : back && back !== 'a' ? cap(back) + ' points back, so the relative is indirect' : 'Whose (' + 'a' + ' before the noun), so the relative is indirect';
+      const tail = isReg(v, t) ? ': ar' + (auto ? ' in the past, no séimhiú on the autonomous.' : ' in the past, and séimhiú' + nb(noShow(root, 'len')) + '.') : t === 'caite' || v === 'bí' && t === 'lait' ? ', with the dependent form: ' + a + '.' : ': a and urú' + nb(noShow(root, 'urú')) + '.';
+      w = fit([lead + tail, lead + tail.replace(/ \([^)]*\)\.$/, '.')]);
+    }
+    else if (k === 'a-') { a = negR(v, t, p); pool = [dirR(v, t, p), indR(v, t, p), negR(v, ot[0], p), negR(v, ot[1], p)]; const rt = verb(v).f[TK(t)][p][0]; w = isReg(v, t) ? 'Who or which not, in the past: nár' + (auto ? ', no séimhiú on the autonomous.' : ' and séimhiú' + nb(noShow(rt, 'len')) + '.') : t === 'caite' || v === 'bí' && t === 'lait' ? 'Who or which not: nach with the dependent form: ' + a + '.' : 'Who or which not, direct or indirect: nach and urú' + nb(noShow(rt, 'urú')) + '.'; }
+    else if (FR[k]) { a = frR(k, v, t, p); pool = [dirR(v, t, p), frR(k === 'i' ? 'le' : 'i', v, t, p), frR(k === 'ó' ? 'do' : 'ó', v, t, p), indR(v, t, p)].filter(x => x !== indR(v, t, p)); const rt = verb(v).f[TK(t)][p][0]; w = cap(k) + ' + the relative a is ' + FR[k] + (isReg(v, t) ? '; in the past ' + FR[k] + 'r and séimhiú' + nb(noShow(rt, 'len')) + '.' : t === 'caite' ? ', with the dependent form: ' + a + '.' : ', then urú' + nb(noShow(rt, 'urú')) + '.'); }
     else throw new Error('rel spec ' + k);
     const c = (FR[k] ? k + ' + a, ' : '') + cue(v, t, p, k === 'a-');
     const x = muidAlt(q => k === 'a' ? dirR(v, t, q) : k === 'ai' ? indR(v, t, q) : k === 'a-' ? negR(v, t, q) : frR(k, v, t, q), v, t, p);
     // an áit ina raibh mé, an chaoi ina gcanann sí: as good as a raibh, a gcanann
-    if (k === 'ai' && ctx.prev2 === 'an' && PLACE && PLACE !== 'fáth') x.push(frR('i', v, t, p));
+    if (k === 'ai' && ctx.prev2 === 'an' && PLACE && !/^(fáth|cúis)$/.test(PLACE)) x.push(frR('i', v, t, p));
+    if (k === 'ai' && PLACE && !/^(fáth|cúis)$/.test(PLACE)) x.push(dirR(v, t, p));   // the direct a, in common use: accepted typed
     return { a, pool, w, c, x, keep: 2 };
   }
 
@@ -142,8 +177,9 @@ module.exports = function (D) {
     const a = neg ? ng : pos;
     const pool = [neg ? pos : ng, ind, full(neg ? 'nach' : 'go', v, ot[0], p), full(neg ? 'nach' : 'go', v, ot[1], p)];
     const pw = a.split(' ')[0], auto = p === 'saor' && isReg(v, t);
-    const w = isReg(v, t) ? (neg ? 'That not, in the past: nár' : 'That, in the past: gur') + (auto ? ', no séimhiú on the autonomous.' : ' and séimhiú.')
-      : (neg ? 'That not: nach' : 'That: go') + ' and urú' + (GA.NI_PAST[v] && t === 'caite' || v === 'bí' && t === 'lait' ? ' on the dependent form: ' + a + '.' : '.');
+    const rt = verb(v).f[TK(t)][p][0], dep = GA.NI_PAST[v] && t === 'caite' || v === 'bí' && t === 'lait';
+    const w = isReg(v, t) ? (neg ? 'That not, in the past: nár' : 'That, in the past: gur') + (auto ? ', no séimhiú on the autonomous.' : ' and séimhiú' + nb(noShow(rt, 'len')) + (noShow(rt, 'len') ? '.' : '. Only bí, feic, déan, faigh, téigh, abair keep ' + (neg ? 'nach' : 'go') + '.'))
+      : (neg ? 'That not: nach' : 'That: go') + ' and urú' + (dep ? (t === 'caite' ? ', even in the past: ' + cap(v) + ' has a dependent form, ' : ' on the dependent form of tá: ') + a + '.' : nb(noShow(rt, 'urú')) + ', with the verb in the ' + ({ lait: 'present', gl: 'habitual', fhaist: 'future', coinn: 'conditional (said earlier about later)', gnath: 'past habitual', caite: 'past' }[t]) + '.');
     return { a, pool, w, c: cue(v, t, p, neg), x: muidAlt(q => full(neg ? 'nach' : 'go', v, t, q), v, t, p), keep: 2 };
   }
 
@@ -160,7 +196,7 @@ module.exports = function (D) {
       const [, v, t, p0] = s, p = p0 || 'se', ot = ['fhaist', 'coinn', 'lait', 'caite', 'gnath'].filter(x => x !== t);
       const a = form('', v, t, p), sy = syn(v, t, p);
       const pool = ot.map(x => form('', v, x, p)).filter(Boolean);
-      const w = t === 'coinn' ? 'An unreal condition: both halves are conditional.' : 'A real condition: the result is ' + (t === 'fhaist' ? 'future' : 'present') + '.';
+      const w = t === 'coinn' ? 'Dá or mura with would: an unreal condition, and both halves are conditional: ' + a + '.' : 'A real condition (má, mura): what follows from it is ' + (t === 'fhaist' ? 'in the future: ' : 'in the present: ') + a + '.';
       return { a, pool, w, c: sy ? v + ', ' + (p === 'saor' ? 'saor' : PRON[p]) : v, x: ANL(t, p) ? [form('', v, t, 'se') + ' ' + PRON[p]] : [], keep: 2 };
     }
     if (k === '?') {
@@ -189,7 +225,7 @@ module.exports = function (D) {
     if (k === 'má' && v === 'bí' && t === 'lait') x.push('bhíonn');
     if (k === 'má' && v === 'bí' && t === 'gl') x.push('tá');
     const lenNote = p === 'saor' ? '; no séimhiú on the past autonomous.' : ' and séimhiú.';
-    const w = { 'má': t === 'caite' ? 'Má and the past: séimhiú, the form a statement has.' : 'Má takes the present, even about the future, with séimhiú (not tá, deir or fuair).', 'dá': 'Dá: conditional and urú.', mura: t === 'caite' ? 'Mura in the past: ' + (isReg(v, t) ? 'murar' + lenNote : 'the dependent form.') : t === 'coinn' ? 'Mura with the conditional: urú.' : 'If not: mura and urú.', nuair: t === 'fhaist' ? 'Nuair a about the future takes the future (not the present).' : 'Nuair a takes the direct form' + (p === 'saor' && t === 'caite' ? '; no séimhiú on the past autonomous.' : ', with séimhiú.'), sula: t === 'caite' ? 'Before something happened: ' + (isReg(v, t) ? 'sular' + lenNote : 'sula and the dependent form.') : 'Before: sula and urú.' }[k];
+    const w = { 'má': t === 'caite' ? 'Má and the past: séimhiú, the form a statement has.' : 'Má takes the present, even about the future, with séimhiú (not tá, deir or fuair).', 'dá': 'Dá (if, unreal): the conditional, and urú' + nb(noShow(verb(v).f[TK(t)][p][0], 'urú')) + '.', mura: t === 'caite' ? 'If not, in the past: ' + (isReg(v, t) ? 'murar' + lenNote : 'mura and the dependent form: ' + a + '.') : t === 'coinn' ? 'If not, with would: mura, the conditional, and urú' + nb(noShow(verb(v).f[TK(t)][p][0], 'urú')) + '.' : 'If not: mura and urú' + nb(noShow(verb(v).f[TK(t)][p][0], 'urú')) + ', present even about the future.', nuair: t === 'fhaist' ? 'Nuair a about the future takes the future (not the present).' : 'Nuair a takes the direct form' + (p === 'saor' && t === 'caite' ? '; no séimhiú on the past autonomous.' : ', with séimhiú.'), sula: t === 'caite' ? 'Before something happened: ' + (isReg(v, t) ? 'sular' + lenNote : 'sula and the dependent form: ' + a + '.') : 'Before something to come: sula and urú' + nb(noShow(verb(v).f[TK(t)][p][0], 'urú')) + '.' }[k];
     const sy = syn(v, t, p);
     return { a, pool, w, c: sy ? v + ', ' + (p === 'saor' ? 'saor' : PRON[p]) : v, pre: conjWord(k, v, t), x: x.filter(z => z !== a), not: alsoGood, keep: 2 };
   }
@@ -197,6 +233,28 @@ module.exports = function (D) {
   // ---- gin: the genitive -------------------------------------------------------------
   const sm = w => /^s[aeiouáéíóúlnr]/i.test(w);
   const gsArt = n => n.g === 'm' ? (/^s/i.test(n.gs) ? GA.tsPrefix(n.gs) : Ldt(n.gs)) : GA.hPrefix(n.gs);
+  const GPREP = ['i rith', 'tar éis', 'ar feadh', 'os comhair', 'timpeall', 'in aghaidh', 'ar son', 'le linn', 'i ndiaidh', 'i lár', 'ar fud', 'i dtreo', 'in aice', 'trasna', 'le haghaidh', 'ar chúl', 'ar imeall', 'cois', 'de bharr', 'i gcoinne', 'i láthair', 'faoi bhráid', 'de réir', 'thar ceann', 'i mbun', 'i dtaobh', 'i gcaitheamh', 'i measc', 'go ceann', 'i gceann', 'chun', 'i gcomhair', 'i bhfochair'];
+  const GQTY = /(?:^| )(go leor|a lán|níos mó|mórán|an iomarca|dóthain|easpa|beagán|braon|neart|tuilleadh|líon mór|cuid|roinnt|píosa|buidéal|cupán|gloine|mála|punt|cileagram|chileagram|bosca|slisín|méid|líon)$/i;
+  /* the reason for the genitive, then what it does to this noun */
+  function governor(before) {
+    const b = before.trim().replace(/ (an|na)$/i, ''), low = ' ' + b.toLowerCase();
+    const pr = GPREP.find(p => low.slice(-p.length - 1) === ' ' + p);
+    if (pr) return { t: 'prep', w: pr };
+    const vn = /(?:^| )ag ([^ ]+)$/i.exec(b);
+    if (vn && !/^(bun|barr|geata|deireadh|tús|doras|teacht)$/i.test(vn[1])) return { t: 'vn', w: 'ag ' + vn[1] };
+    const q = GQTY.exec(b);
+    if (q) return { t: 'qty', w: q[1].toLowerCase() };
+    return { t: 'of', w: b.split(' ').pop().toLowerCase() };
+  }
+  function genWhy(o) {
+    const G = governor(o.before), art = o.art, e = ending(o.nom, o.gs);
+    const gen = art === 'an' ? 'masculine' : art === 'na' ? 'feminine' : '';
+    const lead = G.t === 'prep' ? cap(G.w) + ' takes the genitive' : G.t === 'vn' ? 'Object of ' + G.w + ': genitive' : o.len ? 'After a feminine noun (' + bare(G.w) + ') with no article: séimhiú' + nb(noShow(o.gs, 'len')) : G.t === 'qty' ? 'After ' + G.w + ', how much of it: genitive' : gen ? 'Of the' : 'The second noun says what kind of ' + bare(G.w) + ': genitive';
+    const mu = art === 'an' ? (/^s[aeiouáéíóúlnr]/i.test(o.gs) ? 'an puts t on the s' : noShow(o.gs, 'dt') ? 'an, but ' + noShow(o.gs, 'dt').replace('none', 'no séimhiú') : 'séimhiú after an') : art === 'na' ? (vow(o.gs) ? 'na, and h on the vowel' : 'na, no séimhiú') : '';
+    const tail = e === 'it has its own form' ? o.nom + ' has its own form' : e, end = ': ' + (gen ? art + ' ' : '') + o.a + '.';
+    const G1 = mu ? (G.t === 'of' ? ', ' + gen + ': ' : '. ' + cap(gen) + ': ') + mu : '';
+    return fit([lead + G1 + '; ' + tail + end, lead + (mu ? ', ' + gen + ': ' + mu.split(',')[0] : '') + '; ' + tail + '.', lead + '; ' + tail + end]);
+  }
   function gin(s, ctx) {
     const k = s[0], n = noun(s[1]), art = ctx.prev;
     if (k === 'g') {
@@ -204,27 +262,31 @@ module.exports = function (D) {
       if (art === 'an') { if (n.g !== 'm') throw new Error('an + feminine ' + n.w); a = gsArt(n); pool = [n.gs, n.w, L(n.w), /^s/i.test(n.w) ? GA.tsPrefix(n.w) : Ldt(n.w), L(n.gs), vow(n.w) ? GA.tPrefix(n.w) : '', E(n.gs), E(n.w), n.np]; }
       else if (art === 'na') { if (n.g !== 'f') throw new Error('na + masculine ' + n.w); a = gsArt(n); pool = [n.w, n.gs, L(n.gs), L(n.w), GA.hPrefix(n.w), E(n.gs), GA.tsPrefix(n.gs), E(n.w)].filter(x => x !== GA.hPrefix(n.np) && !(n.st === 'weak' && x === E(n.gp)) && x !== E(n.gp)); }
       else { a = n.gs; pool = [n.w, L(n.gs), L(n.w), E(n.gs), vow(n.gs) ? GA.tPrefix(n.w) : '', GA.hPrefix(n.gs), E(n.w), n.np === n.gp ? '' : '']; if (ctx.len) { a = L(n.gs); pool = [n.gs, n.w, L(n.w), E(n.gs)]; } }
-      const ch = n.gs === n.w ? n.w + ' keeps its form' : n.w + ' becomes ' + n.gs;
-      const w = (art === 'an' ? 'Of the, masculine: an + séimhiú (ts before s). ' : art === 'na' ? 'Of the, feminine: na (h before a vowel). ' : ctx.len ? 'After a feminine noun the genitive is lenited. ' : 'Genitive. ') + cap(ch) + '.';
+      const w = genWhy({ before: ctx.before, art, g: n.g, nom: n.w, gs: n.gs, a, len: ctx.len });
       return { a, pool, w, c: s[1].split('/')[0].replace(/_/g, ' '), keep: 1, min: 2 };
     }
     if (k === 'gp') {
       const g = n.gp;
       const a = art === 'na' ? E(g) : g;
       const pool = art === 'na' ? [GA.hPrefix(n.np), n.np, E(n.np), g, n.g === 'f' ? '' : n.gs, L(g), E(n.gs)].filter(x => x !== E(g)) : [n.np, n.gs, n.w, L(g), E(g)].filter(x => x !== g);
-      const w = art === 'na' ? 'Of the, plural: na + urú. ' + (n.st === 'weak' ? cap(n.np) + ' is a weak plural: genitive ' + g + '.' : 'A strong plural keeps its form: ' + g + '.') : 'Genitive plural: ' + g + '.';
+      const same = n.np === g;
+      const w = art === 'na' ? 'Of the, plural: na and urú' + nb(noShow(g, 'urú')) + '. ' + (n.st === 'weak' ? cap(n.np) + ' is a weak plural and goes back to ' + g + (noShow(g, 'urú') ? '.' : ': na ' + a + '.') : n.np.length > 11 ? cap(n.np) + ' is strong and keeps its form.' : 'The plural ' + n.np + ' is strong and keeps its form: na ' + a + '.')
+        : 'After ' + governor(ctx.before).w + ', several: genitive plural. ' + (same ? cap(n.np) + ' is strong and keeps its form.' : cap(n.np) + ' is weak and goes back to ' + g + '.');
       return { a, pool, w, c: s[1].split('/')[0].replace(/_/g, ' ') + ', plural', keep: 2, min: 2 };
     }
     if (k === 'n') {
-      const a = n.w; return { a, pool: [n.gs, L(n.gs), L(n.w), E(n.w)], w: ctx.why || 'Qualified indefinite noun: it stays in the nominative (Caighdeán 3.3).', c: s[1].split('/')[0].replace(/_/g, ' ') + (n.gs === n.np ? ', one' : ''), keep: 1, min: 2 };
+      const a = n.w, G = governor(ctx.before), next = (/^\s*((?:ar bith|den sórt sin)|[^\s.,?!]+)/.exec(ctx.after) || [])[1] || '';
+      const gv = G.t === 'prep' ? G.w : G.t === 'vn' ? G.w : G.t === 'qty' ? G.w : G.w;
+      const auto = fit(['No article, and ' + next + ' describes it: the noun stays as it is after ' + gv + ' (' + n.w + ', not ' + n.gs + ').', 'No article, and ' + next + ' describes it: the noun stays as it is after ' + gv + '.']);
+      return { a, pool: [n.gs, L(n.gs), L(n.w), E(n.w)], w: ctx.why || auto, c: s[1].split('/')[0].replace(/_/g, ' ') + (n.gs === n.np ? ', one' : ''), keep: 1, min: 2 };
     }
     if (k === 'N') {
       const nom = 'an ' + (n.g === 'm' ? (vow(n.w) ? GA.tPrefix(n.w) : n.w) : /^s/i.test(n.w) ? GA.tsPrefix(n.w) : Ldt(n.w));
-      return { a: nom, pool: [(n.g === 'm' ? 'an ' : 'na ') + gsArt(n), n.w, (n.g === 'm' ? 'an ' : 'na ') + n.w, n.gs], w: 'The noun goes with a + verbal noun after it, so it is not genitive (Caighdeán 3.3.2).', c: 'the ' + s[1].split('/')[0].replace(/_/g, ' '), keep: 2, min: 3 };
+      return { a: nom, pool: [(n.g === 'm' ? 'an ' : 'na ') + gsArt(n), n.w, (n.g === 'm' ? 'an ' : 'na ') + n.w, n.gs], w: fit(['The noun belongs to ' + ((/^\s*(a [^\s.,?!]+)/.exec(ctx.after) || [])[1] || 'a + verbal noun') + ', the verbal noun after it, so it is not genitive: ' + nom + '.']), c: 'the ' + s[1].split('/')[0].replace(/_/g, ' '), keep: 2, min: 3 };
     }
     if (k === 'l') {
       const a = L(n.w); if (a === n.w) throw new Error('cannot lenite ' + n.w);
-      return { a, pool: [n.w, L(n.gs), n.gs, E(n.w)], w: 'Only the last noun of a chain is genitive; a definite group keeps its first noun, with séimhiú.', c: s[1].split('/')[0].replace(/_/g, ' '), keep: 2, min: 3 };
+      return { a, pool: [n.w, L(n.gs), n.gs, E(n.w)], w: fit(['Of two nouns only the last is genitive. ' + cap(n.w) + ' keeps its form, with séimhiú as the group is definite: ' + a + '.', 'Only the last noun is genitive. ' + cap(n.w) + ' keeps its form, with séimhiú as the group is definite.', 'Only the last noun is genitive; the first keeps its form, with séimhiú as the group is definite.']), c: s[1].split('/')[0].replace(/_/g, ' '), keep: 2, min: 3 };
     }
     throw new Error('gin spec ' + k);
   }
@@ -248,7 +310,19 @@ module.exports = function (D) {
     const a = objVN(vn, p);
     const pool = [objVN(vn, 'se'), objVN(vn, 'si'), objVN(vn, 'siad'), 'ag ' + vn].concat(p === 'me' ? [objVN(vn, 'tu')] : p === 'tu' ? [objVN(vn, 'me')] : p === 'muid' ? [objVN(vn, 'sibh')] : p === 'sibh' ? [objVN(vn, 'muid')] : [objVN(vn, 'me'), objVN(vn, 'muid')]);
     const how = { me: 'do mo + séimhiú: me', tu: 'do do + séimhiú: you', se: 'á + séimhiú: him or it (masculine)', si: 'á, h before a vowel: her or it (feminine)', muid: 'dár + urú: us', sibh: 'do bhur + urú: you (plural)', siad: 'á + urú: them' }[p];
-    const w = k === 'p' ? 'Being done: á agrees with its noun. ' + cap(p === 'se' ? 'masculine, séimhiú.' : p === 'si' ? 'feminine, no séimhiú (h before a vowel).' : 'plural, urú.') : cap(how) + '. Never ag ' + vn + ' ' + OBJ[p] + '.';
+    const ns = noShow(vn, p === 'siad' || p === 'muid' || p === 'sibh' ? 'urú' : 'len');
+    const subj0 = (/(?:^|\s)(?:an t-|an|na|mo|a|gach)\s*([^\s,.?!]+)(?:\s+[^\s]+)?\s*$/i.exec(ctx.before) || [])[1];
+    // the thing that á stands for: the last noun before the gap of the right gender
+    let it = '';
+    if (k !== 'p' && (p === 'se' || p === 'si')) {
+      const tk = ctx.before.replace(/[.,;:!?]/g, ' ').replace(/\bt-/g, '').split(/\s+/).filter(Boolean);
+      for (let i = 0; i < tk.length && !it; i++) {
+        if (!/^(an|a|mo|do|seo|sin|is|tá|bhí|cá|sé|faoin)$/i.test(tk[i - 1] || '') || /^cruinniú$/.test(tk[i])) continue;
+        for (const w0 of [tk[i], bare(tk[i]), bare(tk[i].toLowerCase()), bare(bare(tk[i]).replace(/^sean(?=ch)/, ''))]) { try { const n = noun(w0); if (n.g === (p === 'se' ? 'm' : 'f') && !it && !/^(é|í|tú|mé|deas|maith|breá|ar|ag|le|sé|sí|siad|sibh|daid|mam|an|a|mór|fada)$/i.test(w0)) it = n.w; } catch (err) {} }
+      }
+    }
+    const w = k === 'p' ? (p === 'siad' ? 'Being done: á for several things, with urú' + nb(ns) + ': ' + a + '.' : 'Being done: á for a ' + (p === 'se' ? 'masculine noun, with séimhiú' + nb(ns) : 'feminine noun: no séimhiú' + (vow(vn) ? ', h on the vowel' : '')) + ': ' + a + '.')
+      : cap(p === 'si' ? (vow(vn) ? 'á and h on the vowel: ' : 'á and no change: ') + (who === 'h' ? 'her' : it ? it + ' is feminine' : 'her, or a feminine it') : p === 'se' ? 'á and séimhiú' + nb(ns) + ': ' + (who === 'h' ? 'him' : it ? it + ' is masculine' : 'him, or a masculine it') : how.replace(/:/, nb(ns) + ':')) + '. Never ag ' + vn + ' ' + OBJ[p] + '.';
     const rest = ['me', 'muid'].indexOf(p) === -1 ? 3 : 2;
     return { a, pool: p === 'me' || p === 'tu' || p === 'muid' || p === 'sibh' ? [pool[4], 'ag ' + vn, objVN(vn, p === 'me' || p === 'tu' ? 'se' : 'siad'), objVN(vn, 'si')] : pool, w, c: k === 'p' ? v : v + ', ' + (/^B/.test(ctx.b) && /^(se|si|siad)$/.test(p) ? (p === 'siad' ? 'them' : who === 'h' ? (p === 'se' ? 'him' : 'her') : 'it') : OBJ[p]), keep: rest };
   }
@@ -256,11 +330,11 @@ module.exports = function (D) {
   // ---- va: déanta agam -------------------------------------------------------------------
   function va(s) {
     const [k, v] = s;
-    if (k === 'ag') { const i = PP.indexOf(v), a = PREP.ag[i]; return { a, pool: [PREP.le[i], PREP.ar[i], PREP.do[i], PREP.ag[(i + 2) % 7]], w: 'Who has done it goes with ag: ' + a + '.', c: PRON[v] + ', who has done it', keep: 2 }; }
+    if (k === 'ag') { const i = PP.indexOf(v), a = PREP.ag[i]; return { a, pool: [PREP.le[i], PREP.ar[i], PREP.do[i], PREP.ag[(i + 2) % 7]], w: 'Who has done it goes with ag: ' + PRON[v] + ' becomes ' + a + ' (at ' + OEN[v] + ').', c: PRON[v] + ', who has done it', keep: 2 }; }
     const ve = verb(v);
-    if (k === 'va') return { a: ve.va, pool: [ve.vn, form('', v, 'caite', 'se'), form('', v, 'fhaist', 'se'), form('', v, 'lait', 'se'), L(ve.vn)], w: 'Verbal adjective of ' + v + ': ' + ve.va + '.', c: v, keep: 1 };
-    if (k === 'inf') return { a: 'a ' + L(ve.vn), pool: ['ag ' + ve.vn, ve.va, 'le ' + GA.hPrefix(ve.vn), 'á ' + L(ve.vn), form('', v, 'caite', 'se')], w: 'Tar éis: the object first, then a + verbal noun with séimhiú.', c: v, keep: 2 };
-    if (k === 'le') return { a: 'le ' + GA.hPrefix(ve.vn), pool: ['a ' + L(ve.vn), 'ag ' + ve.vn, ve.va, 'le ' + L(ve.vn), 'á ' + L(ve.vn)], w: 'Still to be done: le + verbal noun, no séimhiú, h before a vowel.', c: 'le, ' + v, keep: 2 };
+    if (k === 'va') return { a: ve.va, pool: [ve.vn, form('', v, 'caite', 'se'), form('', v, 'fhaist', 'se'), form('', v, 'lait', 'se'), L(ve.vn)], w: 'A state, the thing is done: the verbal adjective of ' + v + ' is ' + ve.va + (ve.vn !== ve.va ? ' (' + ve.vn + ' is the doing)' : '') + '.', c: v, keep: 1 };
+    if (k === 'inf') return { a: 'a ' + L(ve.vn), pool: ['ag ' + ve.vn, ve.va, 'le ' + GA.hPrefix(ve.vn), 'á ' + L(ve.vn), form('', v, 'caite', 'se')], w: 'Have just done, tar éis: the object first, then a and the verbal noun, with séimhiú' + nb(noShow(ve.vn, 'len')) + '.', c: v, keep: 2 };
+    if (k === 'le') return { a: 'le ' + GA.hPrefix(ve.vn), pool: ['a ' + L(ve.vn), 'ag ' + ve.vn, ve.va, 'le ' + L(ve.vn), 'á ' + L(ve.vn)], w: 'Still to be done: le and the verbal noun, ' + (vow(ve.vn) ? 'with h on the vowel: ' : 'with no séimhiú: ') + 'le ' + GA.hPrefix(ve.vn) + '.', c: 'le, ' + v, keep: 2 };
     throw new Error('va spec ' + k);
   }
 
@@ -270,22 +344,22 @@ module.exports = function (D) {
     if (k === 'aj') {
       const prev = ctx.prevRaw || '', slender = /[eiéí][^aeiouáéíóú]+$/i.test(prev);
       let a, w;
-      if (cs === 'ns') { a = g === 'f' ? L(A.w) : A.w; w = g === 'f' ? (a === A.w ? (vow(a) ? 'Feminine singular noun: séimhiú, but a first vowel never shows it.' : 'Feminine singular noun: séimhiú, but l, n and r never show it.') : 'Feminine singular noun: séimhiú on the adjective.') : 'Masculine singular noun: the adjective does not change.'; }
-      else if (cs === 'np') { a = slender ? L(A.pl) : A.pl; w = slender ? 'Plural ending in a slender consonant: plural adjective with séimhiú.' : 'Plural noun: plural adjective, no séimhiú here.'; }
-      else if (cs === 'gs') { a = g === 'f' ? A.gf : L(A.gm); w = g === 'f' ? (A.gf === A.w ? 'Feminine genitive: no séimhiú, and an adjective that ends in a vowel stays as it is.' : 'Feminine genitive: the adjective takes its feminine genitive form, no séimhiú.') : 'Masculine genitive: ' + (A.gm === A.w ? 'a final vowel stays' : 'slender form') + (a === A.gm ? (vow(a) ? ', and a first vowel shows no séimhiú.' : ', and l, n and r show no séimhiú.') : A.gm === A.w ? ', with séimhiú at the start.' : ' with séimhiú.'); }
-      else if (cs === 'gpw') { a = A.w; w = 'After a weak genitive plural the adjective keeps its base form.'; }
-      else if (cs === 'gps') { a = A.pl; w = 'After a strong genitive plural: the plural adjective.'; }
+      if (cs === 'ns') { a = g === 'f' ? L(A.w) : A.w; const N = cap(bare(prev)); w = g === 'f' ? N + ' is feminine: séimhiú on the adjective' + (a === A.w ? ', but ' + noShow(a, 'len') + '.' : ': ' + a + '.') : N + ' is masculine: the adjective after it does not change.'; }
+      else if (cs === 'np') { a = slender ? L(A.pl) : A.pl; const N = cap(prev); w = slender ? N + ' is plural and ends in a slender consonant: the plural adjective, with séimhiú' + nb(noShow(A.pl, 'len')) + '.' : N + ' is plural and ends in a ' + (/[aeiouáéíóú]$/i.test(prev) ? 'vowel' : 'broad consonant') + ': the plural adjective, no séimhiú.'; }
+      else if (cs === 'gs') { a = g === 'f' ? A.gf : L(A.gm); w = g === 'f' ? (A.gf === A.w ? cap((/^(an|na)$/.test(ctx.prev2) ? ctx.prev2 + ' ' : '') + prev) + ' is a feminine genitive: no séimhiú, and an adjective that ends in a vowel stays as it is.' : cap((/^(an|na)$/.test(ctx.prev2) ? ctx.prev2 + ' ' : '') + prev) + ' is a feminine genitive: ' + A.w + ' becomes ' + A.gf + ', no séimhiú.') : cap((/^(an|na)$/.test(ctx.prev2) ? ctx.prev2 + ' ' : '') + prev) + ' is a masculine genitive: ' + (A.gm === A.w ? 'a final vowel stays' : 'slender form') + (a === A.gm ? (vow(a) ? ', and a first vowel shows no séimhiú.' : ', and l, n and r show no séimhiú.') : A.gm === A.w ? ', with séimhiú at the start.' : ' with séimhiú.'); }
+      else if (cs === 'gpw') { a = A.w; w = cap((/^(an|na)$/.test(ctx.prev2) ? ctx.prev2 + ' ' : '') + prev) + ' is a weak genitive plural (like the singular), so the adjective keeps its base form.'; }
+      else if (cs === 'gps') { a = A.pl; w = cap((/^(an|na)$/.test(ctx.prev2) ? ctx.prev2 + ' ' : '') + prev) + ' is a strong genitive plural (the plural form), so the adjective is plural: ' + A.pl + '.'; }
       else if (cs === 'num') { a = L(A.pl); w = 'After two or more: plural adjective with séimhiú, though the noun is singular.'; }
       else throw new Error('case ' + cs);
       const pool = cs === 'num' ? [L(A.w), A.pl, A.w, L(A.gf)] : [L(A.w), A.w, A.pl, L(A.pl), A.gf, L(A.gm), L(A.gf)];
       return { a, pool, w, c: a0, keep: 0, min: 2, x: [] };
     }
-    if (k === 'gr') return { a: A.gr, pool: [A.gf, A.w, A.pl, L(A.gr), A.gm].concat(OTHERGR.filter(x => x !== A.gr)), w: (GRADED[a0] && a0 !== 'breá' ? 'Irregular: ' : A.gr === a0 ? 'An adjective that ends in a vowel keeps its form after níos and is: ' + a0 : 'After níos and is, the form like the feminine genitive: ') + (A.gr === a0 ? '' : a0 + ', ' + A.gr) + '.', c: a0, keep: 2 };
+    if (k === 'gr') return { a: A.gr, pool: [A.gf, A.w, A.pl, L(A.gr), A.gm].concat(OTHERGR.filter(x => x !== A.gr)), w: (GRADED[a0] && a0 !== 'breá' ? 'After níos and is ' + a0 + ' has a form of its own: ' : A.gr === a0 ? 'An adjective that ends in a vowel keeps its form after níos and is: ' + a0 : 'After níos and is, the form like the feminine genitive: ') + (A.gr === a0 ? '' : GRADED[a0] && a0 !== 'breá' ? A.gr : a0 + ', ' + A.gr) + '.', c: a0, keep: 2 };
     const bf = vow(A.gr) || /^f[aeiouáéíóú]/.test(A.gr), bl = bf ? (vow(A.gr) ? A.gr : L(A.gr)) : L(A.gr);
     const ab = bf ? 'ab ' + bl : 'ba ' + bl, ba = bf ? "b'" + bl : 'ba ' + bl, nib = bf ? "ní b'" + bl : 'ní ba ' + bl;
-    if (k === 'ab') return { a: ab, pool: ['is ' + A.gr, 'níos ' + A.gr, bf ? 'ba ' + bl : 'is ' + A.w, ba !== ab ? ba : 'ba ' + A.gr, 'is ' + A.gf], not: bf ? [ba] : [], w: 'The superlative in the past or conditional: ' + (bf ? 'ab before a vowel or fh.' : 'ba and séimhiú.'), c: a0 + ', past', keep: 2 };
-    if (k === 'ba') return { a: ba, pool: ['is ' + A.gr, bf ? 'ba ' + A.gr : 'ba ' + A.gr, 'níos ' + A.gr, 'ba ' + A.w, 'ab ' + bl], w: 'Past or conditional of is: ' + (bf ? "b' before a vowel or fh." : 'ba and séimhiú.'), c: 'is ' + A.gr + ', would', keep: 2 };
-    if (k === 'nib') return { a: nib, pool: ['is ' + A.gr, 'ní ' + bl, 'ba ' + A.gr, 'níos ' + A.w, 'is ' + A.w], w: 'More, about the past: ní ba (ní b’ before a vowel or fh). Níos is right too.'.replace('’', "'"), c: 'ní ba, ' + a0, x: ['níos ' + A.gr], not: ['níos ' + A.gr], keep: 2 };
+    if (k === 'ab') return { a: ab, pool: ['is ' + A.gr, 'níos ' + A.gr, bf ? 'ba ' + bl : 'is ' + A.w, ba !== ab ? ba : 'ba ' + A.gr, 'is ' + A.gf], not: bf ? [ba] : [], w: 'The most, in the past or with would: is becomes ' + (bf ? 'ab before a vowel or fh: ' : 'ba, with séimhiú' + nb(noShow(A.gr, 'len')) + ': ') + ab + '.', c: a0 + ', past', keep: 2 };
+    if (k === 'ba') return { a: ba, pool: ['is ' + A.gr, bf ? 'ba ' + A.gr : 'ba ' + A.gr, 'níos ' + A.gr, 'ba ' + A.w, 'ab ' + bl], w: 'Would, or the past of is: ' + (bf ? "ba becomes b' before a vowel or fh: " : 'ba, with séimhiú' + nb(noShow(A.gr, 'len')) + ': ') + ba + '.', c: 'is ' + A.gr + ', would', keep: 2 };
+    if (k === 'nib') return { a: nib, pool: ['is ' + A.gr, 'ní ' + bl, 'ba ' + A.gr, 'níos ' + A.w, 'is ' + A.w], w: 'More, about the past: níos can become ' + (bf ? "ní b' before a vowel or fh: " : 'ní ba, with séimhiú' + nb(noShow(A.gr, 'len')) + ': ') + nib + '. Níos is right too.', c: 'ní ba, ' + a0, x: ['níos ' + A.gr], not: ['níos ' + A.gr], keep: 2 };
     if (k === 'abs') A.abn = A.ab || A.gr;
     const an = A.abn;
     if (k === 'abs') return { a: L(an), pool: [an, A.gr, A.w, L(A.gr), L(A.w), A.gf], w: 'Dá + the noun of the adjective, with séimhiú: however ' + (ctx.en || '') + '.', c: a0, keep: 2 };
@@ -349,6 +423,21 @@ module.exports = function (D) {
     if (!T[2] && GA.isLenited(next) && !/^(thú|thusa)$/.test(next)) throw new Error('after ' + key + ' "' + next + '" should not be lenited');
     return v ? T[1] : T[0];
   }
+  function copWhy(key, T, a, next) {
+    const ONE = { is: 'Is, not tá: it says what or whose something is, or is a set phrase (' + next + ').',
+      ni: /^h[éíi]/i.test(next) ? 'Is not, of what or who: ní, with h before é, í, iad, ea and a few others (' + next + ').' : 'Is not, of what or who: ní, not níl, and no mutation after it.',
+      an: 'Is it, of what or who: an, not an bhfuil, and no mutation after it.', nachq: "Isn't it, of what or who: nach, not nach bhfuil, and no mutation after it.",
+      nach: 'That it is not, of what or who: nach, not nach bhfuil, and no mutation after it.', ris: 'That is, direct relative of the copula: is, not atá (' + next + ').',
+      mas: 'If it is, with the copula: más (má and is together), not má tá.', os: 'Since it is, with the copula: ós (ó and is together).',
+      ba0: 'Was, of who or what: ba, not bhí; ba stays whole before é, í, iad and a noun.', inach: 'Who or which is not, with the copula: nach, not ní inside a relative.' }[key];
+    if (ONE) return ONE;
+    if (key === 'gur' && a === 'gur' && vow(next)) return 'That it is: gurb is only before é, í, iad and adjectives in a vowel; here gur stays.';
+    if (T[0] === T[1]) return T[4];
+    const head = T[4].split(/[:;,]/)[0].replace(/^(Indirect relative|Direct relative|A question|Not|Past or conditional)$/, '$1'), v = vow(next), f = !v && /^fh[aeiouáéíóú]/i.test(next);
+    const lead = { nior: 'Not, past or would', ar: 'A question, past or would', narq: 'A negative question, past or would', gur: 'That it is', gurp: 'That it was or would be', nar: 'That it was not', ba: 'Past, or would', rba: 'Direct relative, past', iar: 'Indirect relative, present', iarp: 'Indirect relative, past', mura: 'If it is not', damba: 'If it were', murar: 'If it were not', cecop: 'Who was', car: 'Where was', carb: 'Where is, asking of a place', dar: 'De or do + the relative copula', darp: 'De or do + the past relative copula', lenar: 'Le + the relative copula', lenarp: 'Le + the past relative copula', inar: 'I + the relative copula', inarp: 'I + the past relative copula' }[key] || head;
+    const st = T[2] ? ' and séimhiú' : '', vf = key === 'gur' ? ' before é, í, iad and adjectives in a vowel' : key === 'cecop' ? ' before é, í, iad' : ' before a vowel' + (T[2] ? ' or fh' : ''), is = cap(next) + ' begins with a ' + (v ? 'vowel' : f && T[2] ? 'silent fh' : 'consonant') + ': ' + a + '.';
+    return fit([lead + ': ' + T[0].trim() + st + ', but ' + T[1] + vf + '. ' + is, lead + ': ' + T[0] + st + ', ' + T[1] + vf + '. ' + is, lead + ': ' + (a === T[1] && T[0] !== T[1] ? a + vf + ' (' + next + '), else ' + T[0] + '.' : a + st + ' before a consonant (' + next + ').'), lead.replace(', past or would', ', past') + ': ' + a + ' before ' + next + '.']);
+  }
   function cop(s, ctx) {
     const key = s[1], T = COP[key], a = copWord(key, ctx.next);
     let pool = (COPOPT[key] || []).slice();
@@ -362,7 +451,7 @@ module.exports = function (D) {
     if (key === 'dar' && a === 'darb') not.push('dar');
     // go mba, go mb' for gur, gurbh in the past (Caighdeán 7.3 (b)): typed
     const xGoMba = key !== 'gurp' ? [] : a === 'gur' || PROV.test(ctx.next) || /^(as|ar|ag|ó|i|in|ann|aici|aige|agam|air|uirthi|uaidh|orm|arú)$/i.test(ctx.next) ? ['go mba'] : ["go mb'"];
-    return { a, pool, w: key === 'ba' && a === 'ba' && vow(ctx.next) ? 'Past: ba stays whole before é, í, iad and before a preposition or anseo, ansin.' : T[4], c: T[3], x: xGoMba, keep: 0, not, glue: a.slice(-1) === "'" };
+    return { a, pool, w: key === 'ba' && a === 'ba' && vow(ctx.next) ? 'Past: ba stays whole before é, í, iad and before a preposition or anseo, ansin.' : copWhy(key, T, a, ctx.next), c: T[3], x: xGoMba, keep: 0, not, glue: a.slice(-1) === "'" };
   }
 
   // ---- uimh: numbers ---------------------------------------------------------------------------------
@@ -392,21 +481,22 @@ module.exports = function (D) {
       if (s[3]) {
         const A = adj(s[3]), base = a; a = base + ' ' + L(A.pl);
         pool = [base + ' ' + A.w, base + ' ' + A.pl, base + ' ' + L(A.w), CARD[bare] + ' ' + nn.np + ' ' + A.pl];
-        return { a, pool, w: 'The noun stays singular after a number, but the adjective is plural' + (L(A.pl) === A.pl ? ' (séimhiú does not show on ' + A.pl + ').' : ' and lenited.'), c: n + ', ' + w + ', ' + s[3], keep: 2, min: 3 };
+        return { a, pool, w: fit([cap(CARD[bare]) + (bare <= 6 ? ' puts séimhiú' : ' puts urú') + ' on the noun' + nb(noShow(w, bare <= 6 ? (bare === 1 ? 'dt' : 'len') : 'urú')) + ', singular; the adjective after it is plural' + (L(A.pl) === A.pl ? ': ' + A.pl + '.' : ', with séimhiú: ' + L(A.pl) + '.'), 'The noun stays singular after a number, but the adjective is plural' + (L(A.pl) === A.pl ? ' (séimhiú does not show on ' + A.pl + ').' : ', with séimhiú.')]), c: n + ', ' + w + ', ' + s[3], keep: 2, min: 3 };
       }
       const dg = n > 10 && n < 20 ? (/ dhéag$/.test(a) ? ' dhéag' : / déag$/.test(a) ? ' déag' : '') : '';
       const hd = TENS[n] || CARD[bare] || '';
       if (bare === 1 && n === 1) pool = ['aon ' + nn.np, 'ceann ' + w, w + ' aon'];
       else pool = [hd + ' ' + w + dg, hd + ' ' + L(w) + dg, hd + ' ' + E(w) + dg, hd + ' ' + nn.np + dg, dg ? a.replace(/ dh?éag$/, dg === ' déag' ? ' dhéag' : ' déag') : '', nearN ? hd + ' ' + nearN + dg : '', TENS[n] ? hd + ' ' + E(w) : ''];
       pool = pool.filter(z => !/ {2}| $/.test(z) && z.trim() !== hd + dg);
-      const sh = /^[lnr]/i.test(w) ? ' (l, n, r show none)' : vow(w) && bare < 7 ? ' (a vowel shows none)' : /^s/i.test(w) && bare > 6 ? ' (s takes none)' : bare === 1 && /^[dts]/i.test(w) ? ' (aon not d, t, s)' : '';
-      const why = CPL[w] && bare > 2 && !TENS[n] ? cap(w) + ' has its own form after 3 to 10: ' + (bare > 6 ? 'urú where it can.' : 'no séimhiú (h before a vowel).') : TENS[n] ? 'Twenty, thirty, a hundred, a thousand: the noun stays singular and unchanged.' : bare <= 6 ? 'One to six lenite the noun' + sh + ', which stays singular' + (dg ? '; déag is lenited after a vowel.' : '.') : 'Seven to ten eclipse the noun' + sh + ', which stays singular' + (dg ? '; déag is lenited after a vowel.' : '.');
+      const last = a.replace(/ dh?éag$/, '').split(' ').pop(), dw = !dg ? '' : CPL[w] && bare > 2 ? ', and déag stays plain' : dg === ' dhéag' ? '; ' + last + ' ends in a vowel, so dhéag' : '; after a consonant, plain déag';
+      const why2 = bare === 1 && n === 1 ? 'One of a thing: the noun, then amháin.' : CPL[w] && bare > 2 && !TENS[n] ? cap(w) + ' has its own form after 3 to 10, ' + CPL[w] + ': ' + (bare > 6 ? CARD[bare] + ' puts urú on it' + nb(noShow(CPL[w], 'urú')) : 'no séimhiú' + (vow(CPL[w]) ? ', but h on the vowel' : '')) + dw + '.' : TENS[n] ? cap(hd) + ' leaves the noun singular and unchanged.' : bare <= 6 ? cap(CARD[bare]) + ' puts séimhiú on the noun' + nb(noShow(w, bare === 1 ? 'dt' : 'len')) + ', which stays singular' + dw + '.' : cap(CARD[bare]) + ' puts urú on the noun' + nb(noShow(w, 'urú')) + ', which stays singular' + dw + '.';
+      const why = why2;
       return { a, pool, w: why, c: n + ', ' + w, keep: 2, min: 3 };
     }
     if (k === 'P') {
       const pw = PEOPLE[n], nn = s[2] ? noun(s[2]) : null;
       if (!pw) throw new Error('people ' + n);
-      if (!nn) return { a: pw, pool: [CARD[n], PEOPLE[n + 1] || PEOPLE[n - 1], ORD[n], (CARD[n] || '') + ' duine'], w: 'People have their own numbers: ' + pw + '.', c: n + ' people', keep: 3 };
+      if (!nn) return { a: pw, pool: [CARD[n], PEOPLE[n + 1] || PEOPLE[n - 1], ORD[n], (CARD[n] || '') + ' duine'], w: 'People have their own numbers: ' + pw + ' is ' + NEN(n) + ' people, with no noun needed; ' + CARD[n] + ' is for things.', c: n + ' people', keep: 3 };
       const gp = nn.gp, after = n === 2 ? (/^[dts]/i.test(gp) ? gp : L(gp)) : gp;
       const a = pw + ' ' + after;
       const pool = n === 12 ? ['dó dhéag ' + nn.np, 'dhá ' + nn.np + ' déag', pw + ' ' + nn.w] : [CARD[n] + ' ' + (n <= 6 ? L(nn.w) : E(nn.w)), CARD[n] + ' ' + nn.np, pw + ' ' + (n === 2 ? gp : L(gp)), pw + ' ' + nn.w, pw + ' ' + nn.gs].filter(z => z !== a);
@@ -416,7 +506,7 @@ module.exports = function (D) {
       const pw = PEOPLE[n], nn = noun(s[2]), A = adj(s[3]), gp = nn.gp;
       const np = n === 2 ? (/^[dts]/i.test(gp) ? gp : L(gp)) : gp, ad = n === 2 ? L(A.pl) : nn.st === 'weak' ? A.w : A.pl;
       const st = pw + ' ' + np + ' ';
-      return { a: st + ad, pool: [st + A.w, st + L(A.w), st + A.pl, st + L(A.pl), pw + ' ' + nn.w + ' ' + A.w], w: n === 2 ? 'After beirt the adjective is plural and lenited.' : nn.st === 'weak' ? 'After triúr and up the adjective is genitive plural: the base form after a weak plural.' : 'After triúr and up the adjective is genitive plural, like the noun: ' + A.pl + '.', c: n + ', ' + nn.w + ', ' + s[3], keep: 2, min: 3 };
+      return { a: st + ad, pool: [st + A.w, st + L(A.w), st + A.pl, st + L(A.pl), pw + ' ' + nn.w + ' ' + A.w], w: n === 2 ? 'After beirt the adjective is plural, with séimhiú.' : nn.st === 'weak' ? 'After triúr and up the adjective is genitive plural: the base form after a weak plural.' : 'After triúr and up the adjective is genitive plural, like the noun: ' + A.pl + '.', c: n + ', ' + nn.w + ', ' + s[3], keep: 2, min: 3 };
     }
     if (k === 'O') {
       const nn = noun(s[2]), w = nn.w;
@@ -431,13 +521,21 @@ module.exports = function (D) {
       const mk = (o, w2) => art(o) + ' ' + w2 + (teen ? ' déag' : '');
       const w2 = o0 === 'céad' ? (/^[dts]/i.test(w) ? w : L(w)) : vow(w) ? GA.hPrefix(w) : w;
       const a = mk(o0, w2);
+      // first what the article does to the ordinal, then what the ordinal does to the noun
+      const ordWhy = () => {
+        const A1 = prep2 ? (GA.isEclipsed(art(o0)) ? ctx.prev2 + ' an puts urú on the ordinal: ' + o0 + ', ' + art(o0) : 'After ' + ctx.prev2 + ' an ' + noShow2(o0)) : inS ? (art(o0) !== o0 ? 'Sa puts séimhiú on the ordinal: ' + art(o0) : vow(o0) ? 'San before a vowel: ' + o0 : 'After sa ' + (/^[dt]/.test(o0) ? 'd and t stay as they are' : o0.charAt(0) + ' shows no séimhiú')) : o0 === 'céad' ? 'After an, céad is chéad' : vow(o0) ? 'An puts t- on the vowel of an ordinal: ' + art(o0) : '';
+        const B1 = o0 === 'céad' ? (w2 !== w ? 'chéad puts séimhiú on the noun: ' + w2 : vow(w) ? 'chéad adds nothing to a vowel: ' + w : (/^[dts]/i.test(w) ? 'd, t and s stay plain after chéad: ' : w.charAt(0) + ' shows no séimhiú: ') + w) : vow(w) ? 'the ordinal puts h on a vowel: ' + w2 : 'the ordinal leaves the noun as it is: ' + w;
+        const C1 = teen ? ', and déag stays plain' : '';
+        return fit([cap(A1 ? A1 + '; ' + B1 : B1) + C1 + '.', cap(A1 ? A1 + '; ' : '') + (vow(w) && o0 !== 'céad' ? 'h on the vowel of ' + w : 'the noun does not change') + C1 + '.']);
+      };
+      const noShow2 = o => vow(o) ? 'a vowel takes no urú: ' + o : /^[dt]/.test(o) ? 'd and t take no urú: ' + o : o.charAt(0) + ' shows no urú: ' + o;
       const pool = [mk(o0, L(w)), mk(o0, w), mk(o0, E(w)), mk(o0, nn.np), prep2 && GA.isEclipsed(art(o0)) ? o0 + ' ' + w2 + (teen ? ' déag' : '') : '', o0 === 'céad' ? 'céad ' + w2 : (CARD[u] || o0) + ' ' + L(w) + (teen ? ' déag' : '')];
-      return { a, x: prep2 && GA.isEclipsed(art(o0)) ? [L(o0) + ' ' + w2 + (teen ? ' déag' : '')] : [], pool: pool.filter(z => z && z !== a), w: o0 === 'céad' ? 'An chéad lenites (not d, t, s).' : 'Second and up: no séimhiú; h before a vowel' + (teen ? ', and déag stays plain.' : '.'), c: ordEn(n) + ', ' + w, keep: 2, min: 3 };
+      return { a, x: prep2 && GA.isEclipsed(art(o0)) ? [L(o0) + ' ' + w2 + (teen ? ' déag' : '')] : [], pool: pool.filter(z => z && z !== a), w: ordWhy(), c: ordEn(n) + ', ' + w, keep: 2, min: 3 };
     }
     if (k === 'C') {
       const a = TENS[n] ? TENS[n] + ' ceann' : n === 1 ? 'ceann amháin' : numNoun(n, 'ceann');
       const dg = n > 10 && n < 20 ? ' déag' : '';
-      return { a, pool: ['a ' + (dg ? CARD[n - 10] + ' déag' : n === 2 ? 'dó' : n === 8 ? 'hocht' : n === 4 ? 'ceathair' : CARD[n]), (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' ceann' + dg, (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' cinn' + dg, PEOPLE[n], (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' gceann' + dg].filter(z => z !== a), w: 'With no noun said, use ceann (cinn after 3 to 10; gcinn after 7 to 10).', c: n + ', of them', keep: 2, min: 3 };
+      return { a, pool: ['a ' + (dg ? CARD[n - 10] + ' déag' : n === 2 ? 'dó' : n === 8 ? 'hocht' : n === 4 ? 'ceathair' : CARD[n]), (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' ceann' + dg, (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' cinn' + dg, PEOPLE[n], (CARD[n > 10 ? n - 10 : n] || TENS[n]) + ' gceann' + dg].filter(z => z !== a), w: TENS[n] || n === 1 ? 'Things counted with no noun said: ceann' + (n === 1 ? ' amháin.' : ', unchanged after ' + TENS[n] + '.') : 'Things counted with no noun said: ceann, with ' + ((n > 10 ? n - 10 : n) === 2 ? 'séimhiú after dhá: cheann' : (n > 10 ? n - 10 : n) === 1 ? 'séimhiú after aon: cheann' : (n > 10 ? n - 10 : n) <= 6 ? 'its own form after 3 to 6: cinn' : 'its own form and urú after 7 to 10: gcinn') + '.', c: n + ', of them', keep: 2, min: 3 };
     }
     throw new Error('uimh spec ' + k);
   }
@@ -467,10 +565,10 @@ module.exports = function (D) {
       // also right, typed: go dtí and a bare name; chuig an and chun + genitive for a place with the article
       const x = art ? ['chuig an ' + (vow(w) || /^[dt]/i.test(w) ? w : /^s/i.test(w) ? (g === 'f' ? GA.tsPrefix(w) : w) : E(w))] : ['go dtí ' + w];
       if (art) { if (!vow(w) && !/^[dts]/i.test(w)) x.push('chuig an ' + L(w)); try { const nn = noun(w); x.push('chun ' + (g === 'f' ? 'na ' + GA.hPrefix(nn.gs) : 'an ' + (/^s/i.test(nn.gs) ? GA.tsPrefix(nn.gs) : Ldt(nn.gs)))); } catch (err) { if (g === 'f') x.push('chun na ' + GA.hPrefix(w) + 'e'); } }
-      return { a, x, pool: art ? [goN(w), sa(w), 'go dtí ' + w, 'chuig ' + w, iN(w)] : ['go dtí an ' + nomA(w, g), iN(w), 'chuig an ' + w, sa(w)], w: art ? 'A place with the article: go dtí an (going), sa (being there).' : 'A place name without the article: go, h before a vowel (going); i, urú (being there).', c: 'to ' + P[2], keep: 2 };
+      return { a, x, pool: art ? [goN(w), sa(w), 'go dtí ' + w, 'chuig ' + w, iN(w)] : ['go dtí an ' + nomA(w, g), iN(w), 'chuig an ' + w, sa(w)], w: art ? (/^[A-ZÁÉÍÓÚ]/.test(w) ? 'An ' + nomA(w, g) + ' has the article: going there is go dtí an' : 'To the, a place: go dtí an') + '. ' + (g === 'f' ? (nomA(w, g) === w ? 'Feminine, but ' + noShow(w, 'dt') + '.' : /^s/i.test(w) ? 'Feminine: t on the s.' : 'Feminine: séimhiú.') : vow(w) ? 'Masculine with a vowel: t-.' : 'Masculine: no change.') : w + ' has no article: going there is go' + (vow(w) ? ', with h on the vowel' : '') + ' (being there: ' + iN(w) + ').', c: 'to ' + P[2], keep: 2 };
     }
     const a = art ? sa(w) : iN(w);
-    return { a, pool: art ? [iN(w), 'go dtí an ' + nomA(w, g), 'i ' + w, 'sa ' + w, 'ag ' + w] : [sa(w), goN(w), 'i ' + w, 'ar ' + L(w), 'ag ' + w], w: art ? 'In the: sa, san before a vowel or f, and séimhiú (not d, t, s).' : 'In, with no article: i and urú, in before a vowel.', c: 'in ' + P[2], keep: 2 };
+    return { a, pool: art ? [iN(w), 'go dtí an ' + nomA(w, g), 'i ' + w, 'sa ' + w, 'ag ' + w] : [sa(w), goN(w), 'i ' + w, 'ar ' + L(w), 'ag ' + w], w: art ? 'In the: ' + (vow(w) ? 'san before a vowel: ' : /^f[aeiouáéíóú]/i.test(w) ? 'san before f, with séimhiú: ' : /^s/i.test(w) && g === 'f' && GA.tsPrefix(w) !== w ? 'sa, and t on the s of a feminine noun: ' : 'sa' + (Ldt(w) === w ? ', and ' + noShow(w, 'dt') + ': ' : ', with séimhiú: ')) + a + '.' : w + ' has no article: ' + (vow(w) ? 'in before a vowel: ' : 'i, with urú' + nb(noShow(w, 'urú')) + ': ') + a + '.', c: 'in ' + P[2], keep: 2 };
   }
   function treo(s) {
     if (s[0] === 'go' || (s[0] === 'in' && !/^(to|at|from)$/.test(s[1]))) return place(s[0] === 'go' ? 'to' : 'in', s[1].replace(/_/g, ' '));
@@ -484,7 +582,7 @@ module.exports = function (D) {
       const O = TR[OPP[d]];
       pool = [R[0], R[1], d === 'in' || d === 'out' ? O[1] : R[2], d === 'up' || d === 'down' ? R[3] : O[i], O[0]];
       if (d === 'home') pool = ['abhaile', 'sa bhaile', 'istigh', 'go dtí an teach'].filter(z => z !== a), pool = a === 'abhaile' ? ['sa bhaile', 'istigh', 'anall'] : ['abhaile', 'isteach', 'anonn'];
-      w = m === 'to' ? 'Moving there: ' + a + '. Being there is ' + R[1] + '.' : m === 'at' ? 'Being there, no movement: ' + a + '. Going there is ' + R[0] + '.' : 'Coming from there: ' + a + '.';
+      w = m === 'to' ? 'Moving there: ' + a + '. Being there is ' + R[1] + '.' : m === 'at' ? 'Being there, no movement: ' + a + '. Going there is ' + R[0] + '.' : d === 'over' ? 'Coming over here: anall. Going over is anonn.' : /^(west|east|north|south)$/.test(d) ? 'Coming from the ' + c + ' (a wind is named by where it comes from): ' + a + '.' : 'Coming from there: ' + a + '.';
     }
     return { a, pool, w, c, keep: 2, min: 4 };
   }
@@ -596,7 +694,7 @@ module.exports = function (D) {
       return { k: kind, q: C(q), a: C(r.a), bad: C(r.bad), at: before.trim() ? words2(before).length : 0, x: x.length ? x.map(C) : undefined, o: oo, e, w: why, b, t, s: 1, fin: C(before + r.a + after) };
     }
     const len = /\^$/.test(m[1]), spec = m[1].replace(/\^$/, '').trim().split(/\s+/);
-    const r = MK[kind](spec, { b, prev, prev2, prevRaw, next, why, len, en: why, e });
+    const r = MK[kind](spec, { b, prev, prev2, prevRaw, next, why, len, en: why, e, before, after });
     if (!r || !r.a) throw new Error('no answer for ' + m[1]);
     const pre = r.pre ? (before.trim() ? r.pre : cap(r.pre)) + ' ' : '';
     const gap = pre + '___' + (r.c ? ' (' + r.c + ')' : '');
@@ -612,5 +710,5 @@ module.exports = function (D) {
     return { k: kind, q, a: C(r.a), x: uniq((r.x || []).concat(x)).map(C).filter(z => z !== C(r.a)), o: opts.map(C), e, w, b, t, s: kind === 'reamh' || (kind === 'treo' && t === 'gaoth') || (kind === 'va' && t === 'agam') ? 1 : undefined, fin: fin.charAt(0).toUpperCase() + fin.slice(1) };
   }
   function words2(s) { return s.trim().split(/\s+/).filter(Boolean); }
-  return { make, expand, KINDS: Object.keys(MK).concat(['ceart']), noun, adj, verb, COP, TR, numNoun };
+  return { genWhy, make, expand, KINDS: Object.keys(MK).concat(['ceart']), noun, adj, verb, COP, TR, numNoun };
 };

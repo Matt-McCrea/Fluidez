@@ -70,8 +70,8 @@ window.GameScore = (function () {
     var pts = baseValue(item) * speed * cf * (result === 'near' ? 0.5 : 1);
     var tags = [];
     if (cf > 1.05) tags.push('×' + cf.toFixed(1));
-    if (speed > 1.3) tags.push('luath');
-    if (result === 'near') tags.push('beagnach');
+    if (speed > 1.3) tags.push('fast bonus');
+    if (result === 'near') tags.push('almost');
     return { points: Math.round(pts), tags: tags, speed: speed, combo: cf };
   }
 

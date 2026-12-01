@@ -6,11 +6,14 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const cards = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'cards.json'), 'utf8'));
+const topics = require('./src/topic-cards.js');      // one card for each topic of a tile
 const bad = [];
+Object.keys(topics).forEach(k => { if (cards[k]) bad.push(k + ': in cards.json and topic-cards.js'); cards[k] = topics[k]; });
 Object.keys(cards).forEach(k => {
   const c = cards[k];
   ['name', 'when', 'how', 'table', 'ex'].forEach(f => { if (!c[f]) bad.push(k + ': no ' + f); });
   JSON.stringify(c).replace(/[–—]|\s-\s/g, m => { bad.push(k + ': dash'); return m; });
+  if (/\balt \d|section \d/.test(JSON.stringify(c))) bad.push(k + ': a section number is no help to a learner');
   (c.ex || []).forEach(e => { if (!e.ga || !e.en) bad.push(k + ': example needs ga and en'); });
 });
 /* A card's `irr` ({tense, verbs}) becomes tabs of full tables at its foot, one

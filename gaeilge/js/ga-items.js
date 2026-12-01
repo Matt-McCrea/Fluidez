@@ -80,9 +80,7 @@ window.GAItems = (function () {
 
   // ---- the gap items -------------------------------------------------------------
   function gapNote(g) {
-    var inGa = bandIx(playerBand()) >= 2, w = g.w || null, wg = g.wg || null;
-    if (inGa && wg) return { note: wg, noteAlt: w, noteAltLabel: 'in English' };
-    return { note: w, noteAlt: wg, noteAltLabel: 'as Gaeilge' };
+    return { note: g.w || null, noteAlt: g.wg || null, noteAltLabel: 'as Gaeilge' };       // English first, at every level
   }
   function gapItem(g, forceChoose) {
     var id = gapId(g), n = gapNote(g);
@@ -149,9 +147,12 @@ window.GAItems = (function () {
       fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(a.q) - rec.lastIndexOf(b.q); })[0]];
     }
     var td = today();
-    // the player's band first, one band up half as likely, below it a little less; a miss or a due card first of all
+    /* The player's own level leads whatever the size of the bank: 65% at the level, 20% below it, 15% one band
+     * up, shared among the sentences there. A miss or a due card counts more inside its share. */
+    var nOf = { at: 0, up: 0, below: 0 }, side = function (g) { var d = bandIx(g.b) - pb; return d === 0 ? 'at' : d > 0 ? 'up' : 'below'; };
+    fresh.forEach(function (g) { nOf[side(g)]++; });
     var wOf = function (g) {
-      var d = bandIx(g.b) - pb, w = d === 0 ? 4 : d > 0 ? 2 : 1;
+      var sd = side(g), w = { at: 65, up: 15, below: 20 }[sd] / nOf[sd];
       var st = stateOf(gapId(g));
       if (st && !st.learnt) { if (st.consecMiss > 0) w *= 4; else if (st.due <= td) w *= 3; }
       return w;
@@ -250,8 +251,13 @@ window.GAItems = (function () {
       if (knownCard(stateOf(st.lastNew)) && bandIx(playerBand()) >= 2) st.newN = Math.max(0, st.newN - 1);
       st.lastNew = null;
     }
+    /* NEW ONES come from the learner's own band first. Every fourth new one is from an earlier band (if there
+     * is one left unmet), and when the band runs out: the bands below, nearest first, then those above. Inside
+     * a band the order is the list's own (commonest first); above A1 the next one of a theme drawn at
+     * random, so that a B1 learner is not given twelve countries in a row. */
+    var pbx = bandIx(playerBand());
     for (var pass = 0; pass < 2; pass++) {
-      var due = [], missed = [], recentL = [], fresh = null, any = [];
+      var due = [], missed = [], recentL = [], fresh = null, any = [], freshBy = [[], [], [], []];
       for (var i = 0; i < L.length; i++) {
         var e = L[i];
         if (st.used[e.id]) continue;
@@ -259,7 +265,8 @@ window.GAItems = (function () {
         if (c && c.learnt) continue;                   // permanently learnt: never dealt
         if (!c || (!(c.reps > 0) && (c.due == null ? 0 : c.due) > td)) {
           if (bandIx(e.b) > capIx && !(strict && tset['id:' + e.id])) continue;
-          if (!fresh) fresh = e;
+          if (strict) { if (!fresh) fresh = e; }
+          else { var fb = freshBy[bandIx(e.b)]; if (fb.length < 60) fb.push(e); }
           continue;
         }
         any.push(e);
@@ -268,6 +275,7 @@ window.GAItems = (function () {
         else if (c.consecMiss > 0) missed.push({ e: e, l: c.last || 0 });
         else if (c.reps > 0) recentL.push({ e: e, l: c.last || 0 });
       }
+      if (!strict) fresh = pickFresh(freshBy, pbx, st, rng);
       var counted = opts && opts.count;
       var allowNew = counted && (opts.gkind === 'focail' || opts.gkind === 'frasai') ? st.newN < 4 : st.newN * 3 <= st.asked;
       var got = null, mode = null;
@@ -291,11 +299,30 @@ window.GAItems = (function () {
       }
       if (got) {
         st.used[got.id] = 1; st.asked++;
-        if (mode === 'new') { st.newN++; st.lastNew = got.id; }
+        if (mode === 'new') { st.newN++; st.lastNew = got.id; st.dealt = (st.dealt || 0) + 1; }
         return { e: got, mode: mode, G: G };
       }
       if (strict) return null;
       st.used = {};                                   // the whole list has been dealt this round: start over
+    }
+    return null;
+  }
+
+  function firstOfATheme(l, rng) {
+    var firsts = [], seen = {};
+    l.forEach(function (e) { if (!seen[e.th]) { seen[e.th] = 1; firsts.push(e); } });
+    return pick(firsts, rng);
+  }
+  function pickFresh(by, pb, st, rng) {
+    var order = [pb], i;
+    for (i = pb - 1; i >= 0; i--) order.push(i);
+    for (i = pb + 1; i < 4; i++) order.push(i);
+    if ((st.dealt || 0) % 4 === 3) {                     // the light mix: one new one in four from an earlier band
+      for (i = pb - 1; i >= 0; i--) if (by[i].length) { order.unshift(i); break; }
+    }
+    for (i = 0; i < order.length; i++) {
+      var l = by[order[i]];
+      if (l.length) return order[i] === 0 ? l[0] : firstOfATheme(l, rng);
     }
     return null;
   }
@@ -474,10 +501,30 @@ window.GAItems = (function () {
 
   // ---- coverage, for the progress panel ---------------------------------------------------------------
   var MILESTONES = [100, 250, 500, 1000, 2000, 5000];
-  function prettyTheme(id) {
+  /* Theme names: [English, Irish]. Word themes and phrase topics share ids where they share a subject. */
+  var THEME_NAMES = {
+    gniomh: ['Actions', 'Gníomhartha'], bunus: ['Basic words', 'Bunfhocail'], am: ['Time', 'Am'], daoine: ['People', 'Daoine'],
+    tuairisc: ['Describing things', 'Aidiachtaí'], corp: ['Body and health', 'Corp agus sláinte'], uimhreacha: ['Numbers', 'Uimhreacha'],
+    teanga: ['Language', 'Teanga'], baile: ['Town', 'An baile'], aiteanna: ['Places', 'Áiteanna'], obair: ['Work', 'Obair'], scoil: ['School', 'Scoil'],
+    teach: ['House', 'Teach'], spraoi: ['Fun and sport', 'Spraoi agus spórt'], aimsir: ['Weather', 'Aimsir'], creideamh: ['Religion', 'Creideamh'],
+    bia: ['Food and drink', 'Bia agus deoch'], taisteal: ['Travel', 'Taisteal'], mothu: ['Feelings', 'Mothúcháin'], nadur: ['Nature', 'Nádúr'],
+    eadai: ['Clothes', 'Éadaí'], teicneolaiocht: ['Technology', 'Teicneolaíocht'], dli: ['Law', 'Dlí'], smaointe: ['Ideas', 'Smaointe'],
+    meain: ['Media', 'Na meáin'], sochai: ['Society', 'Sochaí'], polaitiocht: ['Politics', 'Polaitíocht'],
+    beannachtai: ['Greetings', 'Beannachtaí'], cabhair: ['Asking for help', 'Cabhair'], ceiliuradh: ['Celebrations', 'Ceiliúradh'],
+    comhra: ['Conversation', 'Comhrá'], mise: ['About me', 'Mise'], rang: ['In class', 'Sa rang'], siopa: ['Shopping', 'Siopadóireacht'],
+    letters_and_phone: ['Letters and phone', 'Litreacha agus fón'], linking: ['Linking phrases', 'Frásaí ceangail'], news_and_society: ['News and society', 'Nuacht agus sochaí'],
+    opinions: ['Opinions', 'Tuairimí'], set_phrases: ['Set phrases', 'Nathanna'], wishes: ['Good wishes', 'Dea-mhéin'],
+    work_and_study: ['Work and study', 'Obair agus staidéar'], proverbs: ['Proverbs', 'Seanfhocail']
+  };
+  // a phrase topic whose English differs from the word theme of the same id
+  var PHRASE_NAMES = { baile: ['At home', 'Sa bhaile'] };
+  function themeName(id, phrases) {
+    var n = (phrases && PHRASE_NAMES[id]) || THEME_NAMES[id];
+    if (n) return { en: n[0], ga: n[1] };
     var s = String(id || '').replace(/[_-]+/g, ' ');
-    return s.charAt(0).toUpperCase() + s.slice(1);
+    return { en: s.charAt(0).toUpperCase() + s.slice(1), ga: '' };
   }
+  function prettyTheme(id, phrases) { return themeName(id, phrases).en; }
   function coverage(theme) {
     var G = wordList(), L = G.list;
     function known(e) { return knownCard(stateOf(e.id)); }
@@ -536,7 +583,7 @@ window.GAItems = (function () {
   }
   function grindThemes() {
     var G = wordList();
-    return Object.keys(G.byTheme).map(function (id) { return { id: id, label: prettyTheme(id), count: G.byTheme[id].length }; });
+    return Object.keys(G.byTheme).map(function (id) { return { id: id, label: prettyTheme(id), ga: themeName(id).ga, count: G.byTheme[id].length }; });
   }
   // tense keys (briathra) or topic keys (the rest) that have items, in first-seen order
   function topicsOf(kind) {
@@ -571,6 +618,20 @@ window.GAItems = (function () {
       return { e: e, pos: i, rank: i + 1, total: G.list.length };
     }
     return null;
+  }
+  // where the word test starts for a learner at a band: the first word of that band
+  function bandStart(b) {
+    var L = wordList().list;
+    for (var i = 0; i < L.length; i++) if (L[i].b === b) return i;
+    return 0;
+  }
+  /* The bands below the learner's own, with how many of their words (or phrases) are not marked known yet. */
+  function earlierOf(kind) {
+    var L = (kind === 'frasai' ? phraseList() : wordList()).list, pb = bandIx(playerBand());
+    return BANDS.slice(0, pb).map(function (b) {
+      var all = L.filter(function (e) { return e.b === b; });
+      return { band: b, of: all.length, left: all.filter(function (e) { return !knownCard(stateOf(e.id)); }).length };
+    }).filter(function (x) { return x.of; });
   }
   function wordTestAccept(e) {
     var G = wordList(), acc = [e.ga].concat(e.alt || []);
@@ -635,7 +696,7 @@ window.GAItems = (function () {
     vfRows: vfRows, irregVerbs: irregVerbs, isIrreg: isIrreg,
     bankCount: bankCount, bank: bank, topicsOf: topicsOf, lowestBand: lowestBand, gapId: gapId,
     coverage: coverage, phraseCoverage: phraseCoverage, mineReady: mineReady, verbsKnown: verbsKnown, gapCoverage: gapCoverage,
-    grindThemes: grindThemes, grindList: wordList, phraseList: phraseList, prettyTheme: prettyTheme, thousands: thousands,
+    grindThemes: grindThemes, grindList: wordList, phraseList: phraseList, prettyTheme: prettyTheme, themeName: themeName, bandStart: bandStart, earlierOf: earlierOf, thousands: thousands,
     wordTestNext: wordTestNext, wordTestGrade: wordTestGrade, wordTestRight: wordTestRight, wordTestMiss: wordTestMiss,
     placementItems: placementItems
   };

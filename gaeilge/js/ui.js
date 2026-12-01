@@ -50,11 +50,35 @@ window.UI = (function () {
   function sample(arr, n, rng) { return shuffle(arr, rng).slice(0, n); }
   function pick(arr, rng) { rng = rng || Math.random; return arr.length ? arr[Math.floor(rng() * arr.length)] : null; }
 
-  /* Irish first from B1, English below (Profile.term). */
+  /* The app speaks English at every level; the Irish goes beside a title with bi(). */
   function t(ga, en) {
     return (window.Profile && window.Profile.term) ? window.Profile.term(ga, en) : en;
   }
 
-  return { el: el, clear: clear, accentBar: accentBar, t: t,
+  /* A title with its Irish beside it: English first, then the Irish, small. */
+  function bi(node, en, ga) {
+    var a = document.createElement('span'); a.className = 'bi-en'; a.textContent = en; node.appendChild(a);
+    if (ga && ga !== en) { var b = document.createElement('span'); b.className = 'bi-ga'; b.lang = 'ga'; b.textContent = ga; node.appendChild(b); }
+    return node;
+  }
+  /* A gap prompt in two parts: the sentence, and the cue that stands in brackets after the gap. The cue always
+   * goes on its own line under the sentence, wherever the gap is. "saor" in a cue is the autonomous verb. */
+  function cueOf(q) {
+    var m = /(___+|＿＿＿)\s*\(([^()]*)\)/.exec(q);
+    if (!m) return { q: q, cue: '' };
+    return { q: q.slice(0, m.index) + m[1] + q.slice(m.index + m[0].length), cue: m[2].replace(/, saor(?=,|$)/, ', autonomous (no one named)') };
+  }
+
+  /* The same prompt on the check and the placement test. */
+  function promptNode(q, cls) {
+    var c = cueOf(q), p = document.createElement('div');
+    p.className = 'g-prompt ' + (cls || '');
+    var t = document.createElement('span'); t.textContent = c.q.replace(/___+/g, '＿＿＿'); p.appendChild(t);
+    if (c.cue) { var n = document.createElement('span'); n.className = 'g-prompt-note g-cue'; n.textContent = c.cue; p.appendChild(n); }
+    if (c.q.length > 60) p.className += ' long';
+    return p;
+  }
+
+  return { bi: bi, cueOf: cueOf, promptNode: promptNode, el: el, clear: clear, accentBar: accentBar, t: t,
     seededRandom: seededRandom, shuffle: shuffle, sample: sample, pick: pick };
 })();

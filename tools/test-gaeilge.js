@@ -162,6 +162,49 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
   }
 }
 
+// ---- one card a topic, why lines that explain, forms in use (1 Dec 2026, second) -------
+{
+  const CARDS = require(path.join(ROOT, 'gaeilge/data/cards.js')), V2 = require(path.join(__dirname, 'ga', 'verify.js'));
+  const w = { GACore: { BANDS: ['A1', 'A2', 'B1', 'B2'] }, GAItems: { GAME_KINDS: [] } };
+  (new Function('window', fs.readFileSync(path.join(ROOT, 'gaeilge/js/ga-check.js'), 'utf8')))(w);
+  const by = {};
+  w.GACheck.UNITS.forEach(u => { (by[u.card] = by[u.card] || []).push(u.id); eq(!!CARDS[u.card], true, u.id + ' has its card'); });
+  Object.keys(by).forEach(k => eq(by[k].length, 1, 'card ' + k + ' serves one topic only: ' + by[k].join(', ')));
+  Object.keys(CARDS).forEach(k => {
+    const c = CARDS[k];
+    eq(!!(c.name.en && c.name.ga && c.when.length && c.how.en && c.ex.length), true, 'card ' + k + ' is whole');
+    eq(/\balt \d|section \d|\(\d\.\d/.test(JSON.stringify(c)), false, 'card ' + k + ' gives the rule, not a section number');
+    c.ex.forEach(e => { const er = V2.checkSentence(e.ga).filter(r => r.lvl === 'error'); eq(er.length, 0, 'card ' + k + ': ' + e.ga + ' ' + JSON.stringify(er[0])); });
+  });
+  const KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu', 'ceist', 'rel', 'goi', 'ma', 'gin', 'aid', 'uimh', 'adh', 'va', 'saor', 'cop', 'reamh', 'treo', 'ceart'];
+  const bank = k => require(path.join(ROOT, 'gaeilge/data/gaps-' + k + '.js'));
+  KINDS.forEach(k => bank(k).forEach(x => {
+    eq(/^An tuiseal ginideach/.test(x.wg || ''), false, 'a why that only names the case: ' + x.q);
+    eq(/Caighdeán|\(\d\.\d/.test(x.w), false, 'a section number is not a reason: ' + x.q);
+    eq(x.w.length <= 110, true, 'why over 110 characters: ' + x.q);
+  }));
+  const why = (k, q) => (bank(k).find(x => x.q === q) || {}).w || '';
+  eq(/urú.*gcúigiú/.test(why('uimh', "Bíonn an fhéile ann ar an ___ (15th, lá) d'Iúil.")), true, 'ar an gcúigiú lá déag explains the g');
+  eq(/masculine: séimhiú after an.*slender/i.test(why('gin', 'Bhí captaen an ___ (bád) ar deic.')), true, 'an bháid: after an, masculine, séimhiú and slender');
+  // an chaoi, an áit, an tslí, an bealach with the direct a is in common use: never a wrong option
+  bank('rel').filter(x => /(chaoi|áit|tslí|bealach|fáth)( amháin)? ___/.test(x.q) && !/, not\)/.test(x.q)).forEach(x => {
+    const m = /\((?:[^,()]+)/.exec(x.q)[0].slice(1), v = by2(m);
+    x.o.slice(1).forEach(o => ['se', 'me', 'muid', 'saor'].forEach(pp => ['lait', 'caite', 'fhaist', 'coinn'].forEach(t => {
+      if (!v || !v.f[t] || !v.f[t][pp] || o.slice(0, 2) !== 'a ') return;
+      const d = GA.formAfter('a', v, t, pp), g = GA.formAfter('go', v, t, pp);
+      if (d !== g) eq(o === 'a ' + d, false, 'the direct a is offered as wrong: ' + x.q + ' ' + o);
+    })));
+  });
+  bank('ceart').forEach(x => eq(/ an (chaoi|áit|tslí|bealach|t-am|lá|uair) a (bhí|rinne|chuaigh)/.test(x.q), false, 'a form in use is planted as a mistake: ' + x.q));
+  bank('ceist').filter(x => /cén (fáth|chaoi|áit)/i.test(x.q) && x.v === 'bí').forEach(x => eq(x.o.indexOf('bhí'), -1, 'cén fáth a bhí is in use: ' + x.q));
+  function by2(v) { return V.find(z => z.v === v); }
+  // hours by the clock keep the plain form (Caighdeán 10.11.2 (b)); huaire accepted
+  { const h = bank('ceist').find(x => x.q === 'Thóg an turas ___ (5, uair) an chloig.'); eq(h && h.a, 'cúig uair', 'cúig uair an chloig'); eq((h.x || []).indexOf('cúig huaire'), 0, 'cúig huaire accepted'); }
+  // coffee: caifé and café are accepted
+  const cf = W.find(x => x.ga === 'caife'); eq((cf.alt || []).join(), 'caifé,café', 'caife accepts caifé, café');
+  require(path.join(ROOT, 'gaeilge/data/phrases.js')).filter(p => /caife/i.test(p.ga)).forEach(p => eq((p.alt || []).some(a => /aifé/.test(a)), true, p.ga + ' accepts caifé'));
+}
+
 // ---- the service worker version follows the content -------------------------
 const BC = require(path.join(__dirname, 'ga', 'bump-cache.js'));
 eq(BC.current(), BC.version(), 'gaeilge/sw.js CACHE_VERSION is stale: run node tools/ga/bump-cache.js');

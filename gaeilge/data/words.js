@@ -455,7 +455,7 @@ w.GA_WORDS = [
 {"ga":"siúcra","en":"sugar","th":"bia","b":"A1","pos":"n","g":"m","pl":"siúcraí","gs":"siúcra","r":446},
 {"ga":"conas","en":"how","th":"bunus","b":"A1","pos":"x","alt":["cén chaoi","cad é mar"],"r":447},
 {"ga":"gúna","en":"dress","th":"eadai","b":"A1","pos":"n","g":"m","pl":"gúnaí","gs":"gúna","r":448},
-{"ga":"caife","en":"coffee; café","th":"bia","b":"A1","pos":"n","g":"m","pl":"caifí","gs":"caife","r":449},
+{"ga":"caife","en":"coffee; café","th":"bia","b":"A1","pos":"n","g":"m","pl":"caifí","gs":"caife","alt":["caifé","café"],"r":449},
 {"ga":"aintín","en":"aunt","th":"daoine","b":"A1","pos":"n","g":"f","pl":"aintíní","gs":"aintín","r":450},
 {"ga":"ceapaire","en":"sandwich","th":"bia","b":"A1","pos":"n","g":"m","pl":"ceapairí","gs":"ceapaire","r":451},
 {"ga":"sicín","en":"chicken","th":"bia","b":"A1","pos":"n","g":"m","pl":"sicíní","gs":"sicín","r":452},
