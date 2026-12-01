@@ -2,7 +2,7 @@
  "id": "b1-08",
  "band": "B1",
  "n": 8,
- "title": "I would",
+ "title": "The conditional: I would",
  "goal": "Say what you would do, wish and like, and eat out.",
  "canDo": [
   "say what you and others would do",
@@ -17,84 +17,353 @@
    "canDo": "say what you and others would do, with regular verbs",
    "intro": "The conditional (an modh coinníollach) says would. Take the stem of the future, change the start of the verb as in the past, and add the endings below.",
    "words": [
-    {"x": "muiceoil (f)", "en": "pork"},
-    {"x": "portán (m)", "en": "crab"},
-    {"x": "anlann (m)", "en": "sauce"},
-    {"x": "muisiriún (m)", "en": "mushroom"},
-    {"x": "gairleog (f)", "en": "garlic"},
-    {"x": "piobar (m)", "en": "pepper"},
-    {"x": "uachtar reoite (m)", "en": "ice cream"},
-    {"x": "fuisce (m)", "en": "whiskey"},
-    {"x": "blais", "en": "taste (verb)"},
-    {"x": "réamhchúrsa (m)", "en": "starter"},
-    {"x": "stobhach (m)", "en": "stew"},
-    {"x": "gliomach (m)", "en": "lobster"},
-    {"x": "turcaí (m)", "en": "turkey"},
-    {"x": "friochta", "en": "fried"},
-    {"x": "rósta", "en": "roast"},
-    {"x": "uisce mianraí (m)", "en": "mineral water"},
-    {"x": "leitís (f)", "en": "lettuce"}
+    {
+     "x": "muiceoil (f)",
+     "en": "pork"
+    },
+    {
+     "x": "portán (m)",
+     "en": "crab"
+    },
+    {
+     "x": "anlann (m)",
+     "en": "sauce"
+    },
+    {
+     "x": "muisiriún (m)",
+     "en": "mushroom"
+    },
+    {
+     "x": "gairleog (f)",
+     "en": "garlic"
+    },
+    {
+     "x": "piobar (m)",
+     "en": "pepper"
+    },
+    {
+     "x": "uachtar reoite (m)",
+     "en": "ice cream"
+    },
+    {
+     "x": "fuisce (m)",
+     "en": "whiskey"
+    },
+    {
+     "x": "blais",
+     "en": "taste (verb)"
+    },
+    {
+     "x": "réamhchúrsa (m)",
+     "en": "starter"
+    },
+    {
+     "x": "stobhach (m)",
+     "en": "stew"
+    },
+    {
+     "x": "gliomach (m)",
+     "en": "lobster"
+    },
+    {
+     "x": "turcaí (m)",
+     "en": "turkey"
+    },
+    {
+     "x": "friochta",
+     "en": "fried"
+    },
+    {
+     "x": "rósta",
+     "en": "roast"
+    },
+    {
+     "x": "uisce mianraí (m)",
+     "en": "mineral water"
+    },
+    {
+     "x": "leitís (f)",
+     "en": "lettuce"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Verbs of one syllable"},
-    {"t": "table", "head": ["Person", "Broad: dún", "Slender: cuir", "English"], "rows": [
-     ["I", "dhúnfainn", "chuirfinn", "I would close, put"],
-     ["you", "dhúnfá", "chuirfeá", "you would close, put"],
-     ["he, she", "dhúnfadh sé", "chuirfeadh sí", "he would close, she would put"],
-     ["we", "dhúnfaimis", "chuirfimis", "we would close, put"],
-     ["you (plural)", "dhúnfadh sibh", "chuirfeadh sibh", "you would close, put"],
-     ["they", "dhúnfaidís", "chuirfidís", "they would close, put"]
-    ], "targetCols": [1, 2]},
-    {"t": "h", "text": "Longer verbs"},
-    {"t": "table", "head": ["Person", "Broad: ceannaigh", "Slender: éirigh", "English"], "rows": [
-     ["I", "cheannóinn", "d'éireoinn", "I would buy, get up"],
-     ["you", "cheannófá", "d'éireofá", "you would buy, get up"],
-     ["he, she", "cheannódh sé", "d'éireodh sí", "he would buy, she would get up"],
-     ["we", "cheannóimis", "d'éireoimis", "we would buy, get up"],
-     ["you (plural)", "cheannódh sibh", "d'éireodh sibh", "you would buy, get up"],
-     ["they", "cheannóidís", "d'éireoidís", "they would buy, get up"]
-    ], "targetCols": [1, 2]},
-    {"t": "p", "html": "Only sé, sí and sibh are written after the verb. People also say <i>cheannódh muid</i> (we would buy) and <i>cheannódh siad</i> (they would buy). The f of fainn, fadh, faimis and faidís is said like h."},
-    {"t": "h", "text": "The same stem as the future"},
-    {"t": "table", "head": ["Future", "Conditional", "English"], "rows": [
-     ["blaisfidh", "bhlaisfeadh", "will taste, would taste"],
-     ["sábhálfaidh", "shábhálfadh", "will save, would save"],
-     ["suífidh", "shuífeadh", "will sit, would sit"],
-     ["codlóidh", "chodlódh", "will sleep, would sleep"],
-     ["labhróidh", "labhródh", "will speak, would speak"],
-     ["imreoidh", "d'imreodh", "will play, would play"],
-     ["freagróidh", "d'fhreagródh", "will answer, would answer"],
-     ["osclóidh", "d'osclódh", "will open, would open"],
-     ["ordóidh", "d'ordódh", "will order, would order"],
-     ["inseoidh", "d'inseodh", "will tell, would tell"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "The start of the verb"},
-    {"t": "table", "head": ["", "Change", "Examples"], "rows": [
-     ["consonant", "séimhiú", "dhúnfainn, cheannóinn"],
-     ["vowel", "d'", "d'ólfainn, d'osclóinn"],
-     ["f", "d' and séimhiú", "d'fhanfainn, d'fhreagróinn"],
-     ["not", "ní + séimhiú, no d'", "ní dhúnfainn, ní ólfainn, ní fhanfainn"],
-     ["question", "an + urú (nothing on a vowel), no d'", "an ndúnfá? an ólfá? an bhfanfá?"],
-     ["wouldn't?", "nach + urú (n- on a vowel), no d'", "nach ndúnfá? nach n-ólfá? nach bhfanfá?"]
-    ], "targetCols": [2]},
-    {"t": "p", "html": "Answer with the verb: <i>An ólfá caife?</i> (Would you drink a coffee?) <i>D'ólfainn.</i> (Yes.) <i>Ní ólfainn.</i> (No.)"},
-    {"t": "h", "text": "At the table"},
-    {"t": "list", "items": [
-     "<i>An ólfá cupán tae?</i>: Would you like a cup of tea?",
-     "<i>bord do cheathrar</i>: a table for four people",
-     "<i>Cheapfainn go bhfuil sé daor.</i>: I'd think it's dear.",
-     "<i>Is cuma liom faoin bpraghas.</i>: I don't care about the price.",
-     "<i>i gcuideachta Nóra</i>: in Nóra's company",
-     "<i>gan salann, gan phiobar</i>: without salt, without pepper"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bhlaisfinn an stobhach, ach tá an iomarca piobair ann.", "en": "I'd taste the stew, but there is too much pepper in it."},
-     {"x": "An roinnfeá réamhchúrsa liom?", "en": "Would you share a starter with me?"},
-     {"x": "D'ordóimis gliomach, ach chosnódh sé caoga euro.", "en": "We'd order lobster, but it would cost fifty euro."},
-     {"x": "Ní cheannóidís muiceoil ná turcaí.", "en": "They wouldn't buy pork or turkey."},
-     {"x": "Cad a chuirfeá ar an iasc friochta?", "en": "What would you put on the fried fish?"}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Dhúnfainn mé</i> is wrong: <i>Dhúnfainn</i>.<br><i>Ní d'ólfainn</i> is wrong: <i>Ní ólfainn</i>.<br><i>Ba mhaith liom ceannaigh é</i> is wrong for I'd like to buy it: <i>Ba mhaith liom é a cheannach</i>."}
+    {
+     "t": "h",
+     "text": "Verbs of one syllable"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Person",
+      "Broad: dún",
+      "Slender: cuir",
+      "English"
+     ],
+     "rows": [
+      [
+       "I",
+       "dhúnfainn",
+       "chuirfinn",
+       "I would close, put"
+      ],
+      [
+       "you",
+       "dhúnfá",
+       "chuirfeá",
+       "you would close, put"
+      ],
+      [
+       "he, she",
+       "dhúnfadh sé",
+       "chuirfeadh sí",
+       "he would close, she would put"
+      ],
+      [
+       "we",
+       "dhúnfaimis",
+       "chuirfimis",
+       "we would close, put"
+      ],
+      [
+       "you (plural)",
+       "dhúnfadh sibh",
+       "chuirfeadh sibh",
+       "you would close, put"
+      ],
+      [
+       "they",
+       "dhúnfaidís",
+       "chuirfidís",
+       "they would close, put"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Longer verbs"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Person",
+      "Broad: ceannaigh",
+      "Slender: éirigh",
+      "English"
+     ],
+     "rows": [
+      [
+       "I",
+       "cheannóinn",
+       "d'éireoinn",
+       "I would buy, get up"
+      ],
+      [
+       "you",
+       "cheannófá",
+       "d'éireofá",
+       "you would buy, get up"
+      ],
+      [
+       "he, she",
+       "cheannódh sé",
+       "d'éireodh sí",
+       "he would buy, she would get up"
+      ],
+      [
+       "we",
+       "cheannóimis",
+       "d'éireoimis",
+       "we would buy, get up"
+      ],
+      [
+       "you (plural)",
+       "cheannódh sibh",
+       "d'éireodh sibh",
+       "you would buy, get up"
+      ],
+      [
+       "they",
+       "cheannóidís",
+       "d'éireoidís",
+       "they would buy, get up"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Only sé, sí and sibh are written after the verb. People also say <i>cheannódh muid</i> (we would buy) and <i>cheannódh siad</i> (they would buy). The f of fainn, fadh, faimis and faidís is said like h."
+    },
+    {
+     "t": "h",
+     "text": "The same stem as the future"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Future",
+      "Conditional",
+      "English"
+     ],
+     "rows": [
+      [
+       "blaisfidh",
+       "bhlaisfeadh",
+       "will taste, would taste"
+      ],
+      [
+       "sábhálfaidh",
+       "shábhálfadh",
+       "will save, would save"
+      ],
+      [
+       "suífidh",
+       "shuífeadh",
+       "will sit, would sit"
+      ],
+      [
+       "codlóidh",
+       "chodlódh",
+       "will sleep, would sleep"
+      ],
+      [
+       "labhróidh",
+       "labhródh",
+       "will speak, would speak"
+      ],
+      [
+       "imreoidh",
+       "d'imreodh",
+       "will play, would play"
+      ],
+      [
+       "freagróidh",
+       "d'fhreagródh",
+       "will answer, would answer"
+      ],
+      [
+       "osclóidh",
+       "d'osclódh",
+       "will open, would open"
+      ],
+      [
+       "ordóidh",
+       "d'ordódh",
+       "will order, would order"
+      ],
+      [
+       "inseoidh",
+       "d'inseodh",
+       "will tell, would tell"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The start of the verb"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Change",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "consonant",
+       "séimhiú",
+       "dhúnfainn, cheannóinn"
+      ],
+      [
+       "vowel",
+       "d'",
+       "d'ólfainn, d'osclóinn"
+      ],
+      [
+       "f",
+       "d' and séimhiú",
+       "d'fhanfainn, d'fhreagróinn"
+      ],
+      [
+       "not",
+       "ní + séimhiú, no d'",
+       "ní dhúnfainn, ní ólfainn, ní fhanfainn"
+      ],
+      [
+       "question",
+       "an + urú (nothing on a vowel), no d'",
+       "an ndúnfá? an ólfá? an bhfanfá?"
+      ],
+      [
+       "wouldn't?",
+       "nach + urú (n- on a vowel), no d'",
+       "nach ndúnfá? nach n-ólfá? nach bhfanfá?"
+      ]
+     ],
+     "targetCols": [
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Answer with the verb: <i>An ólfá caife?</i> (Would you drink a coffee?) <i>D'ólfainn.</i> (Yes.) <i>Ní ólfainn.</i> (No.)"
+    },
+    {
+     "t": "h",
+     "text": "At the table"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>An ólfá cupán tae?</i>: Would you like a cup of tea?",
+      "<i>bord do cheathrar</i>: a table for four people",
+      "<i>Cheapfainn go bhfuil sé daor.</i>: I'd think it's dear.",
+      "<i>Is cuma liom faoin bpraghas.</i>: I don't care about the price.",
+      "<i>i gcuideachta Nóra</i>: in Nóra's company",
+      "<i>gan salann, gan phiobar</i>: without salt, without pepper"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhlaisfinn an stobhach, ach tá an iomarca piobair ann.",
+       "en": "I'd taste the stew, but there is too much pepper in it."
+      },
+      {
+       "x": "An roinnfeá réamhchúrsa liom?",
+       "en": "Would you share a starter with me?"
+      },
+      {
+       "x": "D'ordóimis gliomach, ach chosnódh sé caoga euro.",
+       "en": "We'd order lobster, but it would cost fifty euro."
+      },
+      {
+       "x": "Ní cheannóidís muiceoil ná turcaí.",
+       "en": "They wouldn't buy pork or turkey."
+      },
+      {
+       "x": "Cad a chuirfeá ar an iasc friochta?",
+       "en": "What would you put on the fried fish?"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Dhúnfainn mé</i> is wrong: <i>Dhúnfainn</i>.<br><i>Ní d'ólfainn</i> is wrong: <i>Ní ólfainn</i>.<br><i>Ba mhaith liom ceannaigh é</i> is wrong for I'd like to buy it: <i>Ba mhaith liom é a cheannach</i>."
+    }
    ],
    "rules": [
     "dhúnfainn, dhúnfá, dhúnfadh sé, dhúnfaimis, dhúnfadh sibh, dhúnfaidís",
@@ -104,57 +373,316 @@
     "an ndúnfá? nach n-ólfá?"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I would close the door.", "options": ["Dhúnfainn mé an doras.", "Dúnfainn an doras.", "Dhúnfainn an doras."], "answer": 2, "why": "Séimhiú at the start, and fainn already says I."},
-     {"q": "She would buy pork.", "options": ["Cheannódh sí muiceoil.", "Ceannóidh sí muiceoil.", "Cheannófá muiceoil."], "answer": 0, "why": "Cheannódh sí is she would buy. Ceannóidh is the future."},
-     {"q": "I wouldn't drink whiskey.", "options": ["Ní d'ólfainn fuisce.", "Ní ólfainn fuisce.", "Níor ólfainn fuisce."], "answer": 1, "why": "No d' after ní."},
-     {"q": "Would you stay here?", "options": ["An d'fhanfá anseo?", "An fanfá anseo?", "An bhfanfá anseo?"], "answer": 2, "why": "An puts urú on f: an bhfanfá."},
-     {"q": "The waiter asks: An ólfá rud éigin? You would. What do you answer?", "options": ["D'ólfainn.", "D'ólfá.", "Is ea."], "answer": 0, "why": "Answer with the verb, in your own person."},
-     {"q": "We would leave early.", "options": ["D'imíomar go luath.", "D'imeofá go luath.", "D'imeoimis go luath."], "answer": 2, "why": "We would is eoimis. D'imíomar is we left."},
-     {"q": "They would taste the sauce.", "options": ["Bhlaisfidís an t-anlann.", "Blaisfidís an t-anlann.", "Bhlaisfidís siad an t-anlann."], "answer": 0, "why": "Séimhiú at the start, and no siad after fidís."},
-     {"q": "I'd like to buy ice cream.", "options": ["Ba mhaith liom ceannaigh uachtar reoite.", "Ba mhaith liom uachtar reoite a cheannach.", "Ba mhaith liom a cheannach uachtar reoite."], "answer": 1, "why": "The thing first, then a + verbal noun."}
-    ]},
-    {"kind": "gap", "title": "Would", "help": "Put the verb in brackets in the conditional.", "items": [
-     {"q": "___ an gliomach an iomarca. (cosain)", "x": "Chosnódh", "en": "The lobster would cost too much.", "why": "Cosnóidh, chosnódh."},
-     {"q": "___ leitís agus trátaí duit. (ceannaigh, mé)", "x": "Cheannóinn", "en": "I'd buy lettuce and tomatoes for you.", "why": "I would is óinn."},
-     {"q": "An ___ uisce mianraí? (ól, tú)", "x": "ólfá", "en": "Would you drink mineral water?", "why": "No d' after an."},
-     {"q": "___ sí tamall eile linn. (fan)", "x": "D'fhanfadh", "en": "She would stay a while longer with us.", "why": "F takes d' and séimhiú."},
-     {"q": "Ní ___ an doras roimh a deich. (oscail, siad)", "x": "osclóidís", "alts": ["osclódh siad"], "en": "They wouldn't open the door before ten.", "why": "They would is óidís, and there is no d' after ní."},
-     {"q": "An ___ an stobhach dom? (blais, tú)", "x": "mblaisfeá", "en": "Would you taste the stew for me?", "why": "An puts urú on b."},
-     {"q": "___ an bille leat. (roinn, muid)", "x": "Roinnfimis", "alts": ["Roinnfeadh muid"], "en": "We'd share the bill with you.", "why": "We would is fimis after a slender end."},
-     {"q": "Nach ___ sé sa seomra eile? (codail)", "x": "gcodlódh", "en": "Wouldn't he sleep in the other room?", "why": "Nach puts urú on c, and the stem is codló."},
-     {"q": "___ an sicín friochta. (mol, mé)", "x": "Mholfainn", "en": "I'd recommend the fried chicken.", "why": "Mol is broad and has one syllable: fainn."},
-     {"q": "___ an scéal ar fad duit. (inis, siad)", "x": "D'inseoidís", "alts": ["D'inseodh siad"], "en": "They'd tell you the whole story.", "why": "The stem is inseo, with d' before a vowel."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "I'd buy mushrooms and garlic.", "x": "Cheannóinn muisiriúin agus gairleog.", "why": "The verb comes first."},
-     {"en": "Would you close the window, please?", "x": "An ndúnfá an fhuinneog, le do thoil?", "why": "An puts urú on d."},
-     {"en": "He wouldn't drink tea without milk.", "x": "Ní ólfadh sé tae gan bhainne.", "why": "Gan puts séimhiú on b."},
-     {"en": "They would sleep until ten.", "x": "Chodlóidís go dtí a deich.", "why": "Óidís already says they."},
-     {"en": "I don't care about the price.", "x": "Is cuma liom faoin bpraghas.", "why": "Not to care about: is cuma le, faoi."},
-     {"en": "We would leave before the speech.", "x": "D'imeoimis roimh an óráid.", "why": "Eoimis already says we."}
-    ]},
-    {"kind": "match", "title": "Match the pairs", "items": [
-     {"x": "sicín rósta", "en": "roast chicken"},
-     {"x": "iasc friochta", "en": "fried fish"},
-     {"x": "anlann gairleoige", "en": "garlic sauce"},
-     {"x": "stobhach muiceola", "en": "pork stew"},
-     {"x": "uachtar reoite", "en": "ice cream"},
-     {"x": "uisce mianraí", "en": "mineral water"},
-     {"x": "gan salann", "en": "without salt"},
-     {"x": "bord do cheathrar", "en": "a table for four"}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "I'd like lobster, but it would cost too much.", "x": "Ba mhaith liom gliomach, ach chosnódh sé an iomarca.", "alts": ["Ba mhaith liom gliomach, ach chosnódh sé an iomarca airgid."], "why": "Cosnóidh, chosnódh."},
-     {"en": "Would you drink a glass of wine?", "x": "An ólfá gloine fíona?", "alts": ["An ólfadh sibh gloine fíona?"], "why": "No d' after an."},
-     {"en": "No. I'd drink mineral water.", "x": "Ní ólfainn. D'ólfainn uisce mianraí.", "why": "No is the verb with ní."},
-     {"en": "We wouldn't buy fried chicken.", "x": "Ní cheannóimis sicín friochta.", "alts": ["Ní cheannódh muid sicín friochta."], "why": "We would is óimis."},
-     {"en": "They would close the restaurant early.", "x": "Dhúnfaidís an bhialann go luath.", "alts": ["Dhúnfadh siad an bhialann go luath."], "why": "They would is faidís."},
-     {"en": "I wouldn't put pepper on the salmon.", "x": "Ní chuirfinn piobar ar an mbradán.", "alts": ["Ní chuirfinn piobar ar an bhradán."], "why": "Cuir is slender: finn."},
-     {"en": "She would stay with us, but she has an appointment.", "x": "D'fhanfadh sí linn, ach tá coinne aici.", "alts": ["D'fhanfadh sí in éineacht linn, ach tá coinne aici."], "why": "F takes d' and séimhiú."},
-     {"en": "Would he open the door for me?", "x": "An osclódh sé an doras dom?", "why": "The stem is oscló, and there is no d' after an."},
-     {"en": "They'd taste every sauce on the menu.", "x": "Bhlaisfidís gach anlann ar an mbiachlár.", "alts": ["Bhlaisfeadh siad gach anlann ar an mbiachlár.", "Bhlaisfidís gach anlann ar an bhiachlár.", "Bhlaisfeadh siad gach anlann ar an bhiachlár."], "why": "Blais is slender: fidís."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I would close the door.",
+       "options": [
+        "Dhúnfainn mé an doras.",
+        "Dúnfainn an doras.",
+        "Dhúnfainn an doras."
+       ],
+       "answer": 2,
+       "why": "Séimhiú at the start, and fainn already says I."
+      },
+      {
+       "q": "She would buy pork.",
+       "options": [
+        "Cheannódh sí muiceoil.",
+        "Ceannóidh sí muiceoil.",
+        "Cheannófá muiceoil."
+       ],
+       "answer": 0,
+       "why": "Cheannódh sí is she would buy. Ceannóidh is the future."
+      },
+      {
+       "q": "I wouldn't drink whiskey.",
+       "options": [
+        "Ní d'ólfainn fuisce.",
+        "Ní ólfainn fuisce.",
+        "Níor ólfainn fuisce."
+       ],
+       "answer": 1,
+       "why": "No d' after ní."
+      },
+      {
+       "q": "Would you stay here?",
+       "options": [
+        "An d'fhanfá anseo?",
+        "An fanfá anseo?",
+        "An bhfanfá anseo?"
+       ],
+       "answer": 2,
+       "why": "An puts urú on f: an bhfanfá."
+      },
+      {
+       "q": "The waiter asks: An ólfá rud éigin? You would. What do you answer?",
+       "options": [
+        "D'ólfainn.",
+        "D'ólfá.",
+        "Is ea."
+       ],
+       "answer": 0,
+       "why": "Answer with the verb, in your own person."
+      },
+      {
+       "q": "We would leave early.",
+       "options": [
+        "D'imíomar go luath.",
+        "D'imeofá go luath.",
+        "D'imeoimis go luath."
+       ],
+       "answer": 2,
+       "why": "We would is eoimis. D'imíomar is we left."
+      },
+      {
+       "q": "They would taste the sauce.",
+       "options": [
+        "Bhlaisfidís an t-anlann.",
+        "Blaisfidís an t-anlann.",
+        "Bhlaisfidís siad an t-anlann."
+       ],
+       "answer": 0,
+       "why": "Séimhiú at the start, and no siad after fidís."
+      },
+      {
+       "q": "I'd like to buy ice cream.",
+       "options": [
+        "Ba mhaith liom ceannaigh uachtar reoite.",
+        "Ba mhaith liom uachtar reoite a cheannach.",
+        "Ba mhaith liom a cheannach uachtar reoite."
+       ],
+       "answer": 1,
+       "why": "The thing first, then a + verbal noun."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Would",
+     "help": "Put the verb in brackets in the conditional.",
+     "items": [
+      {
+       "q": "___ an gliomach an iomarca. (cosain)",
+       "x": "Chosnódh",
+       "en": "The lobster would cost too much.",
+       "why": "Cosnóidh, chosnódh."
+      },
+      {
+       "q": "___ leitís agus trátaí duit. (ceannaigh, mé)",
+       "x": "Cheannóinn",
+       "en": "I'd buy lettuce and tomatoes for you.",
+       "why": "I would is óinn."
+      },
+      {
+       "q": "An ___ uisce mianraí? (ól, tú)",
+       "x": "ólfá",
+       "en": "Would you drink mineral water?",
+       "why": "No d' after an."
+      },
+      {
+       "q": "___ sí tamall eile linn. (fan)",
+       "x": "D'fhanfadh",
+       "en": "She would stay a while longer with us.",
+       "why": "F takes d' and séimhiú."
+      },
+      {
+       "q": "Ní ___ an doras roimh a deich. (oscail, siad)",
+       "x": "osclóidís",
+       "alts": [
+        "osclódh siad"
+       ],
+       "en": "They wouldn't open the door before ten.",
+       "why": "They would is óidís, and there is no d' after ní."
+      },
+      {
+       "q": "An ___ an stobhach dom? (blais, tú)",
+       "x": "mblaisfeá",
+       "en": "Would you taste the stew for me?",
+       "why": "An puts urú on b."
+      },
+      {
+       "q": "___ an bille leat. (roinn, muid)",
+       "x": "Roinnfimis",
+       "alts": [
+        "Roinnfeadh muid"
+       ],
+       "en": "We'd share the bill with you.",
+       "why": "We would is fimis after a slender end."
+      },
+      {
+       "q": "Nach ___ sé sa seomra eile? (codail)",
+       "x": "gcodlódh",
+       "en": "Wouldn't he sleep in the other room?",
+       "why": "Nach puts urú on c, and the stem is codló."
+      },
+      {
+       "q": "___ an sicín friochta. (mol, mé)",
+       "x": "Mholfainn",
+       "en": "I'd recommend the fried chicken.",
+       "why": "Mol is broad and has one syllable: fainn."
+      },
+      {
+       "q": "___ an scéal ar fad duit. (inis, siad)",
+       "x": "D'inseoidís",
+       "alts": [
+        "D'inseodh siad"
+       ],
+       "en": "They'd tell you the whole story.",
+       "why": "The stem is inseo, with d' before a vowel."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I'd buy mushrooms and garlic.",
+       "x": "Cheannóinn muisiriúin agus gairleog.",
+       "why": "The verb comes first."
+      },
+      {
+       "en": "Would you close the window, please?",
+       "x": "An ndúnfá an fhuinneog, le do thoil?",
+       "why": "An puts urú on d."
+      },
+      {
+       "en": "He wouldn't drink tea without milk.",
+       "x": "Ní ólfadh sé tae gan bhainne.",
+       "why": "Gan puts séimhiú on b."
+      },
+      {
+       "en": "They would sleep until ten.",
+       "x": "Chodlóidís go dtí a deich.",
+       "why": "Óidís already says they."
+      },
+      {
+       "en": "I don't care about the price.",
+       "x": "Is cuma liom faoin bpraghas.",
+       "why": "Not to care about: is cuma le, faoi."
+      },
+      {
+       "en": "We would leave before the speech.",
+       "x": "D'imeoimis roimh an óráid.",
+       "why": "Eoimis already says we."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "sicín rósta",
+       "en": "roast chicken"
+      },
+      {
+       "x": "iasc friochta",
+       "en": "fried fish"
+      },
+      {
+       "x": "anlann gairleoige",
+       "en": "garlic sauce"
+      },
+      {
+       "x": "stobhach muiceola",
+       "en": "pork stew"
+      },
+      {
+       "x": "uachtar reoite",
+       "en": "ice cream"
+      },
+      {
+       "x": "uisce mianraí",
+       "en": "mineral water"
+      },
+      {
+       "x": "gan salann",
+       "en": "without salt"
+      },
+      {
+       "x": "bord do cheathrar",
+       "en": "a table for four"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I'd like lobster, but it would cost too much.",
+       "x": "Ba mhaith liom gliomach, ach chosnódh sé an iomarca.",
+       "alts": [
+        "Ba mhaith liom gliomach, ach chosnódh sé an iomarca airgid."
+       ],
+       "why": "Cosnóidh, chosnódh."
+      },
+      {
+       "en": "Would you drink a glass of wine?",
+       "x": "An ólfá gloine fíona?",
+       "alts": [
+        "An ólfadh sibh gloine fíona?"
+       ],
+       "why": "No d' after an."
+      },
+      {
+       "en": "No. I'd drink mineral water.",
+       "x": "Ní ólfainn. D'ólfainn uisce mianraí.",
+       "why": "No is the verb with ní."
+      },
+      {
+       "en": "We wouldn't buy fried chicken.",
+       "x": "Ní cheannóimis sicín friochta.",
+       "alts": [
+        "Ní cheannódh muid sicín friochta."
+       ],
+       "why": "We would is óimis."
+      },
+      {
+       "en": "They would close the restaurant early.",
+       "x": "Dhúnfaidís an bhialann go luath.",
+       "alts": [
+        "Dhúnfadh siad an bhialann go luath."
+       ],
+       "why": "They would is faidís."
+      },
+      {
+       "en": "I wouldn't put pepper on the salmon.",
+       "x": "Ní chuirfinn piobar ar an mbradán.",
+       "alts": [
+        "Ní chuirfinn piobar ar an bhradán."
+       ],
+       "why": "Cuir is slender: finn."
+      },
+      {
+       "en": "She would stay with us, but she has an appointment.",
+       "x": "D'fhanfadh sí linn, ach tá coinne aici.",
+       "alts": [
+        "D'fhanfadh sí in éineacht linn, ach tá coinne aici."
+       ],
+       "why": "F takes d' and séimhiú."
+      },
+      {
+       "en": "Would he open the door for me?",
+       "x": "An osclódh sé an doras dom?",
+       "why": "The stem is oscló, and there is no d' after an."
+      },
+      {
+       "en": "They'd taste every sauce on the menu.",
+       "x": "Bhlaisfidís gach anlann ar an mbiachlár.",
+       "alts": [
+        "Bhlaisfeadh siad gach anlann ar an mbiachlár.",
+        "Bhlaisfidís gach anlann ar an bhiachlár.",
+        "Bhlaisfeadh siad gach anlann ar an bhiachlár."
+       ],
+       "why": "Blais is slender: fidís."
+      }
+     ]
+    }
    ]
   },
   {
@@ -163,81 +691,263 @@
    "canDo": "say how things would be, what would suit you and what you would need",
    "intro": "Bheadh is would be. Use it in any sentence with tá to say would. There are also a few common verbs for plans and wishes.",
    "words": [
-    {"x": "carbhán (m)", "en": "caravan"},
-    {"x": "tram (m)", "en": "tram"},
-    {"x": "dóchas (m)", "en": "hope"},
-    {"x": "foraois (f)", "en": "forest"},
-    {"x": "uaimh (f)", "en": "cave"},
-    {"x": "folcadán (m)", "en": "bath"},
-    {"x": "ardaitheoir (m)", "en": "lift"},
-    {"x": "turasóireacht (f)", "en": "tourism"},
-    {"x": "taistealaí (m)", "en": "traveller"},
-    {"x": "laethanta saoire (m pl)", "en": "holidays"},
-    {"x": "culaith shnámha (f)", "en": "swimsuit"},
-    {"x": "scíth (f)", "en": "rest"},
-    {"x": "fionnuar", "en": "cool"},
-    {"x": "iógart (m)", "en": "yoghurt"},
-    {"x": "turas lae (m)", "en": "day trip"},
-    {"x": "brú óige (m)", "en": "youth hostel"},
-    {"x": "dó gréine (m)", "en": "sunburn"},
-    {"x": "spéaclaí gréine (m pl)", "en": "sunglasses"}
+    {
+     "x": "carbhán (m)",
+     "en": "caravan"
+    },
+    {
+     "x": "tram (m)",
+     "en": "tram"
+    },
+    {
+     "x": "dóchas (m)",
+     "en": "hope"
+    },
+    {
+     "x": "foraois (f)",
+     "en": "forest"
+    },
+    {
+     "x": "uaimh (f)",
+     "en": "cave"
+    },
+    {
+     "x": "folcadán (m)",
+     "en": "bath"
+    },
+    {
+     "x": "ardaitheoir (m)",
+     "en": "lift"
+    },
+    {
+     "x": "turasóireacht (f)",
+     "en": "tourism"
+    },
+    {
+     "x": "taistealaí (m)",
+     "en": "traveller"
+    },
+    {
+     "x": "laethanta saoire (m pl)",
+     "en": "holidays"
+    },
+    {
+     "x": "culaith shnámha (f)",
+     "en": "swimsuit"
+    },
+    {
+     "x": "scíth (f)",
+     "en": "rest"
+    },
+    {
+     "x": "fionnuar",
+     "en": "cool"
+    },
+    {
+     "x": "iógart (m)",
+     "en": "yoghurt"
+    },
+    {
+     "x": "turas lae (m)",
+     "en": "day trip"
+    },
+    {
+     "x": "brú óige (m)",
+     "en": "youth hostel"
+    },
+    {
+     "x": "dó gréine (m)",
+     "en": "sunburn"
+    },
+    {
+     "x": "spéaclaí gréine (m pl)",
+     "en": "sunglasses"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "bí in the conditional"},
-    {"t": "table", "head": ["Yes", "No", "English"], "rows": [
-     ["bheinn", "ní bheinn", "I would be, I wouldn't be"],
-     ["bheifeá", "ní bheifeá", "you would be, you wouldn't be"],
-     ["bheadh sé", "ní bheadh sí", "he would be, she wouldn't be"],
-     ["bheimis", "ní bheimis", "we would be, we wouldn't be"],
-     ["bheadh sibh", "ní bheadh sibh", "you would be, you wouldn't be"],
-     ["bheidís", "ní bheidís", "they would be, they wouldn't be"]
-    ], "targetCols": [0, 1]},
-    {"t": "p", "html": "Question: <i>an mbeifeá? nach mbeadh sé?</i> Answer: <i>bheinn, ní bheinn</i>. After a verb of thinking: <i>Ceapaim go mbeadh sé fuar</i> (I think it would be cold)."},
-    {"t": "h", "text": "With everything that takes tá"},
-    {"t": "list", "items": [
-     "<i>Bheadh sé go deas.</i>: It would be nice.",
-     "<i>Ní bheadh am agam.</i>: I wouldn't have time.",
-     "<i>Bheadh ocras orainn.</i>: We'd be hungry.",
-     "<i>Bheinn i mo shuí.</i>: I'd be up.",
-     "<i>Bheidís ag súil linn.</i>: They'd be expecting us.",
-     "<i>Bheadh orm imeacht.</i>: I'd have to leave.",
-     "<i>Bheadh a fhios agam.</i>: I'd know."
-    ]},
-    {"t": "h", "text": "Verbs for plans and wishes"},
-    {"t": "table", "head": ["Verb", "Example", "English"], "rows": [
-     ["taitin le", "An dtaitneodh scaif le Máire? Thaitneodh.", "Would Máire like a scarf? Yes."],
-     ["oir do", "An oirfeadh an Aoine duit? D'oirfeadh.", "Would Friday suit you? Yes."],
-     ["teastaigh ó", "Theastódh níos mó ama uaim.", "I'd need more time."],
-     ["mol do", "Mholfainn duit an bradán.", "I'd recommend the salmon to you."],
-     ["cosain", "Cé mhéad a chosnódh sé?", "How much would it cost?"],
-     ["caith", "Ní chaithfinn léine mar sin.", "I wouldn't wear a shirt like that."],
-     ["caith", "Chaithfeadh sí fanacht.", "She would have to stay."],
-     ["féad", "D'fhéadfaimis dul ann.", "We could go there."]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "With is"},
-    {"t": "list", "items": [
-     "<i>Ba bhreá liom dul ann.</i>: I'd love to go there.",
-     "<i>B'fhearr liom fanacht.</i>: I'd rather stay.",
-     "<i>Ba mhaith liom go mór é.</i>: I'd like it very much.",
-     "<i>Ba bhreá an rud é.</i>: It would be a lovely thing."
-    ]},
-    {"t": "h", "text": "Holidays"},
-    {"t": "list", "items": [
-     "<i>Tá mé ag tnúth leis an tsaoire.</i>: I'm looking forward to the holiday.",
-     "<i>Ba mhaith liom mo scíth a ligean.</i>: I'd like to take a rest.",
-     "<i>Lig do scíth.</i>: Take a rest.",
-     "<i>D'fhanfaimis ann thar oíche.</i>: We'd stay there overnight.",
-     "<i>spéaclaí gréine i gcomhair na trá</i>: sunglasses for the beach",
-     "<i>Ní oirfeadh an lá sin dom, faraor.</i>: That day wouldn't suit me, unfortunately."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Ba bhreá liom óstán, ach bheadh sé ródhaor.", "en": "I'd love a hotel, but it would be too dear."},
-     {"x": "Ní bheadh ardaitheoir ná folcadán sa bhrú óige.", "en": "There wouldn't be a lift or a bath in the youth hostel."},
-     {"x": "Bheadh sé fionnuar san fhoraois.", "en": "It would be cool in the forest."},
-     {"x": "Thaitneodh turas lae leis na taistealaithe óga.", "en": "The young travellers would enjoy a day trip."},
-     {"x": "Bheadh dóchas ag muintir na háite as an turasóireacht.", "en": "The local people would put their hopes in tourism."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>An mbeadh tú?</i> is wrong for would you be: <i>An mbeifeá?</i><br><i>Thaitneodh mé an áit</i> is wrong. The place comes first: <i>Thaitneodh an áit liom</i>.<br><i>Is maith liom dul ann</i> is I like going there. I'd like to go there is <i>Ba mhaith liom dul ann</i>."}
+    {
+     "t": "h",
+     "text": "bí in the conditional"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Yes",
+      "No",
+      "English"
+     ],
+     "rows": [
+      [
+       "bheinn",
+       "ní bheinn",
+       "I would be, I wouldn't be"
+      ],
+      [
+       "bheifeá",
+       "ní bheifeá",
+       "you would be, you wouldn't be"
+      ],
+      [
+       "bheadh sé",
+       "ní bheadh sí",
+       "he would be, she wouldn't be"
+      ],
+      [
+       "bheimis",
+       "ní bheimis",
+       "we would be, we wouldn't be"
+      ],
+      [
+       "bheadh sibh",
+       "ní bheadh sibh",
+       "you would be, you wouldn't be"
+      ],
+      [
+       "bheidís",
+       "ní bheidís",
+       "they would be, they wouldn't be"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Question: <i>an mbeifeá? nach mbeadh sé?</i> Answer: <i>bheinn, ní bheinn</i>. After a verb of thinking: <i>Ceapaim go mbeadh sé fuar</i> (I think it would be cold)."
+    },
+    {
+     "t": "h",
+     "text": "With everything that takes tá"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Bheadh sé go deas.</i>: It would be nice.",
+      "<i>Ní bheadh am agam.</i>: I wouldn't have time.",
+      "<i>Bheadh ocras orainn.</i>: We'd be hungry.",
+      "<i>Bheinn i mo shuí.</i>: I'd be up.",
+      "<i>Bheidís ag súil linn.</i>: They'd be expecting us.",
+      "<i>Bheadh orm imeacht.</i>: I'd have to leave.",
+      "<i>Bheadh a fhios agam.</i>: I'd know."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Verbs for plans and wishes"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb",
+      "Example",
+      "English"
+     ],
+     "rows": [
+      [
+       "taitin le",
+       "An dtaitneodh scaif le Máire? Thaitneodh.",
+       "Would Máire like a scarf? Yes."
+      ],
+      [
+       "oir do",
+       "An oirfeadh an Aoine duit? D'oirfeadh.",
+       "Would Friday suit you? Yes."
+      ],
+      [
+       "teastaigh ó",
+       "Theastódh níos mó ama uaim.",
+       "I'd need more time."
+      ],
+      [
+       "mol do",
+       "Mholfainn duit an bradán.",
+       "I'd recommend the salmon to you."
+      ],
+      [
+       "cosain",
+       "Cé mhéad a chosnódh sé?",
+       "How much would it cost?"
+      ],
+      [
+       "caith",
+       "Ní chaithfinn léine mar sin.",
+       "I wouldn't wear a shirt like that."
+      ],
+      [
+       "caith",
+       "Chaithfeadh sí fanacht.",
+       "She would have to stay."
+      ],
+      [
+       "féad",
+       "D'fhéadfaimis dul ann.",
+       "We could go there."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With is"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ba bhreá liom dul ann.</i>: I'd love to go there.",
+      "<i>B'fhearr liom fanacht.</i>: I'd rather stay.",
+      "<i>Ba mhaith liom go mór é.</i>: I'd like it very much.",
+      "<i>Ba bhreá an rud é.</i>: It would be a lovely thing."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Holidays"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá mé ag tnúth leis an tsaoire.</i>: I'm looking forward to the holiday.",
+      "<i>Ba mhaith liom mo scíth a ligean.</i>: I'd like to take a rest.",
+      "<i>Lig do scíth.</i>: Take a rest.",
+      "<i>D'fhanfaimis ann thar oíche.</i>: We'd stay there overnight.",
+      "<i>spéaclaí gréine i gcomhair na trá</i>: sunglasses for the beach",
+      "<i>Ní oirfeadh an lá sin dom, faraor.</i>: That day wouldn't suit me, unfortunately."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ba bhreá liom óstán, ach bheadh sé ródhaor.",
+       "en": "I'd love a hotel, but it would be too dear."
+      },
+      {
+       "x": "Ní bheadh ardaitheoir ná folcadán sa bhrú óige.",
+       "en": "There wouldn't be a lift or a bath in the youth hostel."
+      },
+      {
+       "x": "Bheadh sé fionnuar san fhoraois.",
+       "en": "It would be cool in the forest."
+      },
+      {
+       "x": "Thaitneodh turas lae leis na taistealaithe óga.",
+       "en": "The young travellers would enjoy a day trip."
+      },
+      {
+       "x": "Bheadh dóchas ag muintir na háite as an turasóireacht.",
+       "en": "The local people would put their hopes in tourism."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>An mbeadh tú?</i> is wrong for would you be: <i>An mbeifeá?</i><br><i>Thaitneodh mé an áit</i> is wrong. The place comes first: <i>Thaitneodh an áit liom</i>.<br><i>Is maith liom dul ann</i> is I like going there. I'd like to go there is <i>Ba mhaith liom dul ann</i>."
+    }
    ],
    "rules": [
     "bheinn, bheifeá, bheadh sé, bheimis, bheadh sibh, bheidís",
@@ -247,50 +957,323 @@
     "chaithfinn: I would wear, spend or have to"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I would be late.", "options": ["Beadh mé déanach.", "Bheinn déanach.", "Bheinn mé déanach."], "answer": 1, "why": "I would be is bheinn, with no mé."},
-     {"q": "Would you be ready?", "options": ["An mbeifeá réidh?", "An beifeá réidh?", "An bheifeá réidh?"], "answer": 0, "why": "An puts urú on b."},
-     {"q": "Would Máire like a scarf?", "options": ["An dtaitneodh Máire scaif?", "An dtaitneodh scaif do Mháire?", "An dtaitneodh scaif le Máire?"], "answer": 2, "why": "The thing first, then le and the person."},
-     {"q": "I'd like to go there.", "options": ["Is maith liom dul ann.", "Ba mhaith liom dul ann.", "Thaitneodh mé dul ann."], "answer": 1, "why": "Would like is ba mhaith."},
-     {"q": "An oirfeadh an Aoine duit? It would. What do you answer?", "options": ["Oirfeadh.", "D'oirfinn.", "D'oirfeadh."], "answer": 2, "why": "It would suit: d'oirfeadh, with d' before a vowel."},
-     {"q": "We would have to leave.", "options": ["Bheadh orainn imeacht.", "Bheimis ar imeacht.", "Bheadh linn imeacht."], "answer": 0, "why": "To have to is tá ar, so bheadh orainn."},
-     {"q": "I'd recommend the yoghurt to you.", "options": ["Mholfainn tú an t-iógart.", "Mholfainn leat an t-iógart.", "Mholfainn duit an t-iógart."], "answer": 2, "why": "To recommend to someone: mol do."},
-     {"q": "They'd be hungry.", "options": ["Bheidís ocras.", "Bheadh ocras orthu.", "Bheadh ocras acu."], "answer": 1, "why": "Hunger is on you: ocras ar."},
-     {"q": "I think it would be too dear.", "options": ["Ceapaim go mbeadh sé ródhaor.", "Ceapaim bheadh sé ródhaor.", "Ceapaim gur bheadh sé ródhaor."], "answer": 0, "why": "Go puts urú on bheadh: go mbeadh."}
-    ]},
-    {"kind": "gap", "title": "Would be", "help": "Put bí in the conditional.", "items": [
-     {"q": "___ sé go deas dul ar saoire le chéile.", "x": "Bheadh", "en": "It would be nice to go on holiday together.", "why": "It would be: bheadh sé."},
-     {"q": "Ní ___ sásta i bpuball. (mé)", "x": "bheinn", "en": "I wouldn't be happy in a tent.", "why": "I would be: bheinn."},
-     {"q": "An ___ sásta fanacht thar oíche? (tú)", "x": "mbeifeá", "en": "Would you be happy to stay overnight?", "why": "You would be: bheifeá, with urú after an."},
-     {"q": "___ ag súil libh ag a hocht. (muid)", "x": "Bheimis", "alts": ["Bheadh muid"], "en": "We'd be expecting you at eight.", "why": "We would be: bheimis."},
-     {"q": "Nach ___ an t-ardaitheoir níos fusa?", "x": "mbeadh", "en": "Wouldn't the lift be easier?", "why": "Nach puts urú on b."},
-     {"q": "___ dó gréine orthu tar éis lá mar sin.", "x": "Bheadh", "en": "They'd have sunburn after a day like that.", "why": "Sunburn is on them: bheadh ... orthu."},
-     {"q": "___ ag snámh an lá ar fad. (siad)", "x": "Bheidís", "alts": ["Bheadh siad"], "en": "They'd be swimming the whole day.", "why": "They would be: bheidís."},
-     {"q": "Tá mé cinnte go ___ an uaimh fionnuar.", "x": "mbeadh", "en": "I'm sure that the cave would be cool.", "why": "Go puts urú on b."}
-    ]},
-    {"kind": "gap", "title": "Plans and wishes", "help": "One word in each gap.", "items": [
-     {"q": "An ___ an Domhnach duit? (oir)", "x": "oirfeadh", "en": "Would Sunday suit you?", "why": "No d' after an."},
-     {"q": "___ turas lae go mór léi. (taitin)", "x": "Thaitneodh", "en": "She'd really enjoy a day trip.", "why": "The stem of taitin is taitneo."},
-     {"q": "___ níos mó ama uainn. (teastaigh)", "x": "Theastódh", "en": "We'd need more time.", "why": "Teastóidh, theastódh."},
-     {"q": "Cé mhéad a ___ carbhán? (cosain)", "x": "chosnódh", "en": "How much would a caravan cost?", "why": "Cosnóidh, chosnódh."},
-     {"q": "___ dul ann ar an tram. (féad, muid)", "x": "D'fhéadfaimis", "alts": ["D'fhéadfadh muid"], "en": "We could go there on the tram.", "why": "We could: d'fhéadfaimis."},
-     {"q": "Mholfainn ___ culaith shnámha a thabhairt leat.", "x": "duit", "en": "I'd advise you to bring a swimsuit.", "why": "To advise someone: mol do."},
-     {"q": "Bheadh a fhios ___. (us)", "x": "againn", "en": "We'd know.", "why": "To know is a fhios ag."},
-     {"q": "Thaitneodh an fhoraois ___. (them)", "x": "leo", "en": "They'd enjoy the forest.", "why": "To enjoy is taitin le."},
-     {"q": "Táimid ag tnúth ___ na laethanta saoire.", "x": "leis", "en": "We're looking forward to the holidays.", "why": "To look forward to is tnúth le, and le becomes leis before na."},
-     {"q": "Ba bhreá liom mo scíth a ___. (lig)", "x": "ligean", "en": "I'd love to take a rest.", "why": "The verbal noun of lig is ligean."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "I'd love to go there, but it would be too dear.", "x": "Ba bhreá liom dul ann, ach bheadh sé ródhaor.", "why": "It would be: bheadh sé."},
-     {"en": "Would Saturday suit you?", "x": "An oirfeadh an Satharn duit?", "alts": ["An oirfeadh Dé Sathairn duit?", "An bhfeilfeadh an Satharn duit?", "An bhfeilfeadh an Satharn daoibh?", "An oirfeadh an Satharn daoibh?", "An oirfeadh Dé Sathairn daoibh?", "An mbeadh an Satharn oiriúnach duit?", "An mbeadh an Satharn oiriúnach daoibh?"], "why": "To suit someone: oir do."},
-     {"en": "The children would enjoy the cave.", "x": "Thaitneodh an uaimh leis na páistí.", "alts": ["Bhainfeadh na páistí taitneamh as an uaimh.", "Bhainfeadh na páistí sult as an uaimh."], "why": "The thing first, then le and the person."},
-     {"en": "I wouldn't wear a scarf like that.", "x": "Ní chaithfinn scaif mar sin.", "alts": ["Ní chaithfinn scaif den sórt sin.", "Ní chaithfinn scaif den chineál sin."], "why": "To wear is caith."},
-     {"en": "How much would the youth hostel cost?", "x": "Cé mhéad a chosnódh an brú óige?", "alts": ["Cá mhéad a chosnódh an brú óige?", "Cé mhéid a chosnódh an brú óige?"], "why": "Cosnóidh, chosnódh."},
-     {"en": "We could stay overnight.", "x": "D'fhéadfaimis fanacht thar oíche.", "alts": ["D'fhéadfadh muid fanacht thar oíche."], "why": "We could: d'fhéadfaimis."},
-     {"en": "Would you be happy in a caravan? (to one person)", "x": "An mbeifeá sásta i gcarbhán?", "alts": ["An mbeifeása sásta i gcarbhán?"], "why": "You would be: bheifeá."},
-     {"en": "I'd have to get up early.", "x": "Chaithfinn éirí go luath.", "alts": ["Bheadh orm éirí go luath."], "why": "I'd have to: chaithfinn or bheadh orm."},
-     {"en": "She'd need a rest.", "x": "Theastódh scíth uaithi.", "alts": ["Bheadh scíth uaithi.", "Bheadh scíth ag teastáil uaithi.", "Theastódh sos uaithi.", "Bheadh sos uaithi.", "Bheadh sos ag teastáil uaithi.", "Bheadh scíth de dhíth uirthi.", "Bheadh sos de dhíth uirthi."], "why": "What you need comes first, then ó and who needs it."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I would be late.",
+       "options": [
+        "Beadh mé déanach.",
+        "Bheinn déanach.",
+        "Bheinn mé déanach."
+       ],
+       "answer": 1,
+       "why": "I would be is bheinn, with no mé."
+      },
+      {
+       "q": "Would you be ready?",
+       "options": [
+        "An mbeifeá réidh?",
+        "An beifeá réidh?",
+        "An bheifeá réidh?"
+       ],
+       "answer": 0,
+       "why": "An puts urú on b."
+      },
+      {
+       "q": "Would Máire like a scarf?",
+       "options": [
+        "An dtaitneodh Máire scaif?",
+        "An dtaitneodh scaif do Mháire?",
+        "An dtaitneodh scaif le Máire?"
+       ],
+       "answer": 2,
+       "why": "The thing first, then le and the person."
+      },
+      {
+       "q": "I'd like to go there.",
+       "options": [
+        "Is maith liom dul ann.",
+        "Ba mhaith liom dul ann.",
+        "Thaitneodh mé dul ann."
+       ],
+       "answer": 1,
+       "why": "Would like is ba mhaith."
+      },
+      {
+       "q": "An oirfeadh an Aoine duit? It would. What do you answer?",
+       "options": [
+        "Oirfeadh.",
+        "D'oirfinn.",
+        "D'oirfeadh."
+       ],
+       "answer": 2,
+       "why": "It would suit: d'oirfeadh, with d' before a vowel."
+      },
+      {
+       "q": "We would have to leave.",
+       "options": [
+        "Bheadh orainn imeacht.",
+        "Bheimis ar imeacht.",
+        "Bheadh linn imeacht."
+       ],
+       "answer": 0,
+       "why": "To have to is tá ar, so bheadh orainn."
+      },
+      {
+       "q": "I'd recommend the yoghurt to you.",
+       "options": [
+        "Mholfainn tú an t-iógart.",
+        "Mholfainn leat an t-iógart.",
+        "Mholfainn duit an t-iógart."
+       ],
+       "answer": 2,
+       "why": "To recommend to someone: mol do."
+      },
+      {
+       "q": "They'd be hungry.",
+       "options": [
+        "Bheidís ocras.",
+        "Bheadh ocras orthu.",
+        "Bheadh ocras acu."
+       ],
+       "answer": 1,
+       "why": "Hunger is on you: ocras ar."
+      },
+      {
+       "q": "I think it would be too dear.",
+       "options": [
+        "Ceapaim go mbeadh sé ródhaor.",
+        "Ceapaim bheadh sé ródhaor.",
+        "Ceapaim gur bheadh sé ródhaor."
+       ],
+       "answer": 0,
+       "why": "Go puts urú on bheadh: go mbeadh."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Would be",
+     "help": "Put bí in the conditional.",
+     "items": [
+      {
+       "q": "___ sé go deas dul ar saoire le chéile.",
+       "x": "Bheadh",
+       "en": "It would be nice to go on holiday together.",
+       "why": "Bheadh sé means it would be."
+      },
+      {
+       "q": "Ní ___ sásta i bpuball. (mé)",
+       "x": "bheinn",
+       "en": "I wouldn't be happy in a tent.",
+       "why": "Bheinn means I would be."
+      },
+      {
+       "q": "An ___ sásta fanacht thar oíche? (tú)",
+       "x": "mbeifeá",
+       "en": "Would you be happy to stay overnight?",
+       "why": "You would be: bheifeá, with urú after an."
+      },
+      {
+       "q": "___ ag súil libh ag a hocht. (muid)",
+       "x": "Bheimis",
+       "alts": [
+        "Bheadh muid"
+       ],
+       "en": "We'd be expecting you at eight.",
+       "why": "Bheimis means we would be."
+      },
+      {
+       "q": "Nach ___ an t-ardaitheoir níos fusa?",
+       "x": "mbeadh",
+       "en": "Wouldn't the lift be easier?",
+       "why": "Nach puts urú on b."
+      },
+      {
+       "q": "___ dó gréine orthu tar éis lá mar sin.",
+       "x": "Bheadh",
+       "en": "They'd have sunburn after a day like that.",
+       "why": "Sunburn is on them: bheadh ... orthu."
+      },
+      {
+       "q": "___ ag snámh an lá ar fad. (siad)",
+       "x": "Bheidís",
+       "alts": [
+        "Bheadh siad"
+       ],
+       "en": "They'd be swimming the whole day.",
+       "why": "Bheidís means they would be."
+      },
+      {
+       "q": "Tá mé cinnte go ___ an uaimh fionnuar.",
+       "x": "mbeadh",
+       "en": "I'm sure that the cave would be cool.",
+       "why": "Go puts urú on b."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Plans and wishes",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "An ___ an Domhnach duit? (oir)",
+       "x": "oirfeadh",
+       "en": "Would Sunday suit you?",
+       "why": "No d' after an."
+      },
+      {
+       "q": "___ turas lae go mór léi. (taitin)",
+       "x": "Thaitneodh",
+       "en": "She'd really enjoy a day trip.",
+       "why": "The stem of taitin is taitneo."
+      },
+      {
+       "q": "___ níos mó ama uainn. (teastaigh)",
+       "x": "Theastódh",
+       "en": "We'd need more time.",
+       "why": "Teastóidh, theastódh."
+      },
+      {
+       "q": "Cé mhéad a ___ carbhán? (cosain)",
+       "x": "chosnódh",
+       "en": "How much would a caravan cost?",
+       "why": "Cosnóidh, chosnódh."
+      },
+      {
+       "q": "___ dul ann ar an tram. (féad, muid)",
+       "x": "D'fhéadfaimis",
+       "alts": [
+        "D'fhéadfadh muid"
+       ],
+       "en": "We could go there on the tram.",
+       "why": "D'fhéadfaimis means we could."
+      },
+      {
+       "q": "Mholfainn ___ culaith shnámha a thabhairt leat.",
+       "x": "duit",
+       "en": "I'd advise you to bring a swimsuit.",
+       "why": "Mol do means to advise someone."
+      },
+      {
+       "q": "Bheadh a fhios ___. (us)",
+       "x": "againn",
+       "en": "We'd know.",
+       "why": "To know is a fhios ag."
+      },
+      {
+       "q": "Thaitneodh an fhoraois ___. (them)",
+       "x": "leo",
+       "en": "They'd enjoy the forest.",
+       "why": "To enjoy is taitin le."
+      },
+      {
+       "q": "Táimid ag tnúth ___ na laethanta saoire.",
+       "x": "leis",
+       "en": "We're looking forward to the holidays.",
+       "why": "To look forward to is tnúth le, and le becomes leis before na."
+      },
+      {
+       "q": "Ba bhreá liom mo scíth a ___. (lig)",
+       "x": "ligean",
+       "en": "I'd love to take a rest.",
+       "why": "The verbal noun of lig is ligean."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I'd love to go there, but it would be too dear.",
+       "x": "Ba bhreá liom dul ann, ach bheadh sé ródhaor.",
+       "why": "Bheadh sé means it would be."
+      },
+      {
+       "en": "Would Saturday suit you?",
+       "x": "An oirfeadh an Satharn duit?",
+       "alts": [
+        "An oirfeadh Dé Sathairn duit?",
+        "An bhfeilfeadh an Satharn duit?",
+        "An bhfeilfeadh an Satharn daoibh?",
+        "An oirfeadh an Satharn daoibh?",
+        "An oirfeadh Dé Sathairn daoibh?",
+        "An mbeadh an Satharn oiriúnach duit?",
+        "An mbeadh an Satharn oiriúnach daoibh?"
+       ],
+       "why": "Oir do means to suit someone."
+      },
+      {
+       "en": "The children would enjoy the cave.",
+       "x": "Thaitneodh an uaimh leis na páistí.",
+       "alts": [
+        "Bhainfeadh na páistí taitneamh as an uaimh.",
+        "Bhainfeadh na páistí sult as an uaimh."
+       ],
+       "why": "The thing first, then le and the person."
+      },
+      {
+       "en": "I wouldn't wear a scarf like that.",
+       "x": "Ní chaithfinn scaif mar sin.",
+       "alts": [
+        "Ní chaithfinn scaif den sórt sin.",
+        "Ní chaithfinn scaif den chineál sin."
+       ],
+       "why": "To wear is caith."
+      },
+      {
+       "en": "How much would the youth hostel cost?",
+       "x": "Cé mhéad a chosnódh an brú óige?",
+       "alts": [
+        "Cá mhéad a chosnódh an brú óige?",
+        "Cé mhéid a chosnódh an brú óige?"
+       ],
+       "why": "Cosnóidh, chosnódh."
+      },
+      {
+       "en": "We could stay overnight.",
+       "x": "D'fhéadfaimis fanacht thar oíche.",
+       "alts": [
+        "D'fhéadfadh muid fanacht thar oíche."
+       ],
+       "why": "D'fhéadfaimis means we could."
+      },
+      {
+       "en": "Would you be happy in a caravan? (to one person)",
+       "x": "An mbeifeá sásta i gcarbhán?",
+       "alts": [
+        "An mbeifeása sásta i gcarbhán?"
+       ],
+       "why": "Bheifeá means you would be."
+      },
+      {
+       "en": "I'd have to get up early.",
+       "x": "Chaithfinn éirí go luath.",
+       "alts": [
+        "Bheadh orm éirí go luath."
+       ],
+       "why": "I'd have to: chaithfinn or bheadh orm."
+      },
+      {
+       "en": "She'd need a rest.",
+       "x": "Theastódh scíth uaithi.",
+       "alts": [
+        "Bheadh scíth uaithi.",
+        "Bheadh scíth ag teastáil uaithi.",
+        "Theastódh sos uaithi.",
+        "Bheadh sos uaithi.",
+        "Bheadh sos ag teastáil uaithi.",
+        "Bheadh scíth de dhíth uirthi.",
+        "Bheadh sos de dhíth uirthi."
+       ],
+       "why": "What you need comes first, then ó and who needs it."
+      }
+     ]
+    }
    ]
   },
   {
@@ -299,90 +1282,279 @@
    "canDo": "book, order, complain and pay, and say how the food tastes",
    "intro": "Book a table, ask for advice, order, say what is wrong and pay the bill.",
    "words": [
-    {"x": "anraith glasraí (m)", "en": "vegetable soup"},
-    {"x": "lofa", "en": "rotten"},
-    {"x": "bruite", "en": "boiled, cooked"},
-    {"x": "bia gasta (m)", "en": "fast food"},
-    {"x": "pónaire (f)", "en": "bean"},
-    {"x": "líomóid (f)", "en": "lemon"},
-    {"x": "sméar (f)", "en": "blackberry"},
-    {"x": "sútha talún (f pl)", "en": "strawberries"},
-    {"x": "cnó (m)", "en": "nut"},
-    {"x": "friochtán (m)", "en": "frying pan"},
-    {"x": "pióg (f)", "en": "pie"},
-    {"x": "fíonchaor (f)", "en": "grape"},
-    {"x": "péitseog (f)", "en": "peach"},
-    {"x": "silín (m)", "en": "cherry"},
-    {"x": "sútha craobh (f pl)", "en": "raspberries"},
-    {"x": "cóilis (f)", "en": "cauliflower"},
-    {"x": "criospaí (m pl)", "en": "crisps"},
-    {"x": "muga (m)", "en": "mug"}
+    {
+     "x": "anraith glasraí (m)",
+     "en": "vegetable soup"
+    },
+    {
+     "x": "lofa",
+     "en": "rotten"
+    },
+    {
+     "x": "bruite",
+     "en": "boiled, cooked"
+    },
+    {
+     "x": "bia gasta (m)",
+     "en": "fast food"
+    },
+    {
+     "x": "pónaire (f)",
+     "en": "bean"
+    },
+    {
+     "x": "líomóid (f)",
+     "en": "lemon"
+    },
+    {
+     "x": "sméar (f)",
+     "en": "blackberry"
+    },
+    {
+     "x": "sútha talún (f pl)",
+     "en": "strawberries"
+    },
+    {
+     "x": "cnó (m)",
+     "en": "nut"
+    },
+    {
+     "x": "friochtán (m)",
+     "en": "frying pan"
+    },
+    {
+     "x": "pióg (f)",
+     "en": "pie"
+    },
+    {
+     "x": "fíonchaor (f)",
+     "en": "grape"
+    },
+    {
+     "x": "péitseog (f)",
+     "en": "peach"
+    },
+    {
+     "x": "silín (m)",
+     "en": "cherry"
+    },
+    {
+     "x": "sútha craobh (f pl)",
+     "en": "raspberries"
+    },
+    {
+     "x": "cóilis (f)",
+     "en": "cauliflower"
+    },
+    {
+     "x": "criospaí (m pl)",
+     "en": "crisps"
+    },
+    {
+     "x": "muga (m)",
+     "en": "mug"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Booking"},
-    {"t": "list", "items": [
-     "<i>Ba mhaith linn bord do cheathrar, le do thoil.</i>: We'd like a table for four, please.",
-     "<i>An mbeadh bord agaibh don Satharn, ag a hocht?</i>: Would you have a table for Saturday, at eight?",
-     "<i>Táimid ag fanacht le cara.</i>: We're waiting for a friend.",
-     "<i>Ba mhaith liom an bord a chur ar ceal.</i>: I'd like to cancel the table."
-    ]},
-    {"t": "p", "html": "Do puts séimhiú on the next word, and is d' before a vowel or f + vowel: <i>do Mháire, d'Áine</i>. Do + an is don: <i>don mhilseog</i> (for dessert)."},
-    {"t": "h", "text": "Ordering"},
-    {"t": "list", "items": [
-     "<i>Cad a mholfá dúinn?</i>: What would you recommend to us?",
-     "<i>Mholfainn an t-iasc.</i>: I'd recommend the fish.",
-     "<i>Beidh an bradán agam.</i>: I'll have the salmon.",
-     "<i>Ba mhaith liom an t-anraith glasraí mar réamhchúrsa.</i>: I'd like the vegetable soup as a starter."
-    ]},
-    {"t": "p", "html": "In Conamara people say <i>céard</i> for cad: <i>Céard a mholfá?</i>"},
-    {"t": "h", "text": "Italian food, German beer"},
-    {"t": "table", "head": ["Masculine noun", "Feminine noun", "English"], "rows": [
-     ["bia Iodálach", "bialann Iodálach", "Italian food, an Italian restaurant"],
-     ["fíon Francach", "cáis Fhrancach", "French wine, French cheese"],
-     ["arán Gearmánach", "beoir Ghearmánach", "German bread, German beer"],
-     ["bradán Albanach", "uaineoil Albanach", "Scottish salmon, Scottish lamb"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "Very and too"},
-    {"t": "table", "head": ["First letter", "an", "very", "ró", "too"], "rows": [
-     ["b, c, f, g, m, p", "séimhiú", "an-bhlasta, an-mhilis", "séimhiú", "róbhog, rómhilis"],
-     ["d, t, s", "none", "an-trom, an-sásta", "séimhiú (not sc, sm, sp, st)", "róthrom, róshearbh"],
-     ["l, n, r", "none", "an-leadránach", "none", "róleadránach"],
-     ["vowel", "none", "an-óg, an-éasca", "hyphen", "ró-óg, ró-éasca"]
-    ], "targetCols": [2, 4]},
-    {"t": "h", "text": "How it tastes"},
-    {"t": "list", "items": [
-     "<i>Tá sé goirt, searbh, milis, blasta.</i>: It's salty, bitter, sweet, tasty.",
-     "<i>Tá blas na gairleoige air.</i>: It tastes of the garlic.",
-     "<i>Bhí an phióg ar fheabhas.</i>: The pie was excellent.",
-     "<i>Bhí an béile thar barr.</i>: The meal was superb.",
-     "<i>Tá an t-úll seo lofa.</i>: This apple is rotten."
-    ]},
-    {"t": "h", "text": "Something is wrong"},
-    {"t": "list", "items": [
-     "<i>Tá brón orm, ach tá an t-anraith fuar.</i>: I'm sorry, but the soup is cold.",
-     "<i>Níor ordaigh mé é seo.</i>: I didn't order this.",
-     "<i>Tá an fheoil dóite.</i>: The meat is burnt.",
-     "<i>Tá an iomarca salainn ann.</i>: There's too much salt in it.",
-     "<i>An bhféadfá é a athrú?</i>: Could you change it?"
-    ]},
-    {"t": "h", "text": "The bill and the next time"},
-    {"t": "list", "items": [
-     "<i>Íocfaidh mise as.</i>: I'll pay for it.",
-     "<i>Roinnfimid é.</i>: We'll split it.",
-     "<i>An mbeadh suim agat i gceolchoirm?</i>: Would you be interested in a concert?",
-     "<i>Thaitneodh sé go mór liom, ach níl mé saor.</i>: I'd really enjoy it, but I'm not free.",
-     "<i>B'fhéidir lá éigin eile.</i>: Maybe some other day."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bhí an chóilis bruite i gceart, ach bhí na pónairí dóite.", "en": "The cauliflower was properly cooked, but the beans were burnt."},
-     {"x": "Ba mhaith liom sútha talún agus uachtar, gan chnónna.", "en": "I'd like strawberries and cream, without nuts."},
-     {"x": "Tá blas na líomóide ar an anlann.", "en": "The sauce tastes of the lemon."},
-     {"x": "Cheannaigh sí péitseoga agus silíní don mhilseog.", "en": "She bought peaches and cherries for dessert."},
-     {"x": "Ní bia gasta é seo: tá an sicín fós sa fhriochtán.", "en": "This isn't fast food: the chicken is still in the frying pan."},
-     {"x": "Bhí sméara, fíonchaora agus sútha craobh ar an bpióg.", "en": "There were blackberries, grapes and raspberries on the pie."},
-     {"x": "Ordóidh mé muga tae agus mála criospaí.", "en": "I'll order a mug of tea and a bag of crisps."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an milis</i> is wrong for very sweet: <i>an-mhilis</i>.<br><i>ró-throm</i> is wrong: <i>róthrom</i>.<br><i>D'íoc mé don bhéile</i> is wrong: <i>D'íoc mé as an mbéile</i>."}
+    {
+     "t": "h",
+     "text": "Booking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ba mhaith linn bord do cheathrar, le do thoil.</i>: We'd like a table for four, please.",
+      "<i>An mbeadh bord agaibh don Satharn, ag a hocht?</i>: Would you have a table for Saturday, at eight?",
+      "<i>Táimid ag fanacht le cara.</i>: We're waiting for a friend.",
+      "<i>Ba mhaith liom an bord a chur ar ceal.</i>: I'd like to cancel the table."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Do puts séimhiú on the next word, and is d' before a vowel or f + vowel: <i>do Mháire, d'Áine</i>. Do + an is don: <i>don mhilseog</i> (for dessert)."
+    },
+    {
+     "t": "h",
+     "text": "Ordering"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Cad a mholfá dúinn?</i>: What would you recommend to us?",
+      "<i>Mholfainn an t-iasc.</i>: I'd recommend the fish.",
+      "<i>Beidh an bradán agam.</i>: I'll have the salmon.",
+      "<i>Ba mhaith liom an t-anraith glasraí mar réamhchúrsa.</i>: I'd like the vegetable soup as a starter."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In Conamara people say <i>céard</i> for cad: <i>Céard a mholfá?</i>"
+    },
+    {
+     "t": "h",
+     "text": "Italian food, German beer"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Masculine noun",
+      "Feminine noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "bia Iodálach",
+       "bialann Iodálach",
+       "Italian food, an Italian restaurant"
+      ],
+      [
+       "fíon Francach",
+       "cáis Fhrancach",
+       "French wine, French cheese"
+      ],
+      [
+       "arán Gearmánach",
+       "beoir Ghearmánach",
+       "German bread, German beer"
+      ],
+      [
+       "bradán Albanach",
+       "uaineoil Albanach",
+       "Scottish salmon, Scottish lamb"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Very and too"
+    },
+    {
+     "t": "table",
+     "head": [
+      "First letter",
+      "an",
+      "very",
+      "ró",
+      "too"
+     ],
+     "rows": [
+      [
+       "b, c, f, g, m, p",
+       "séimhiú",
+       "an-bhlasta, an-mhilis",
+       "séimhiú",
+       "róbhog, rómhilis"
+      ],
+      [
+       "d, t, s",
+       "none",
+       "an-trom, an-sásta",
+       "séimhiú (not sc, sm, sp, st)",
+       "róthrom, róshearbh"
+      ],
+      [
+       "l, n, r",
+       "none",
+       "an-leadránach",
+       "none",
+       "róleadránach"
+      ],
+      [
+       "vowel",
+       "none",
+       "an-óg, an-éasca",
+       "hyphen",
+       "ró-óg, ró-éasca"
+      ]
+     ],
+     "targetCols": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How it tastes"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá sé goirt, searbh, milis, blasta.</i>: It's salty, bitter, sweet, tasty.",
+      "<i>Tá blas na gairleoige air.</i>: It tastes of the garlic.",
+      "<i>Bhí an phióg ar fheabhas.</i>: The pie was excellent.",
+      "<i>Bhí an béile thar barr.</i>: The meal was superb.",
+      "<i>Tá an t-úll seo lofa.</i>: This apple is rotten."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Something is wrong"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá brón orm, ach tá an t-anraith fuar.</i>: I'm sorry, but the soup is cold.",
+      "<i>Níor ordaigh mé é seo.</i>: I didn't order this.",
+      "<i>Tá an fheoil dóite.</i>: The meat is burnt.",
+      "<i>Tá an iomarca salainn ann.</i>: There's too much salt in it.",
+      "<i>An bhféadfá é a athrú?</i>: Could you change it?"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The bill and the next time"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Íocfaidh mise as.</i>: I'll pay for it.",
+      "<i>Roinnfimid é.</i>: We'll split it.",
+      "<i>An mbeadh suim agat i gceolchoirm?</i>: Would you be interested in a concert?",
+      "<i>Thaitneodh sé go mór liom, ach níl mé saor.</i>: I'd really enjoy it, but I'm not free.",
+      "<i>B'fhéidir lá éigin eile.</i>: Maybe some other day."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí an chóilis bruite i gceart, ach bhí na pónairí dóite.",
+       "en": "The cauliflower was properly cooked, but the beans were burnt."
+      },
+      {
+       "x": "Ba mhaith liom sútha talún agus uachtar, gan chnónna.",
+       "en": "I'd like strawberries and cream, without nuts."
+      },
+      {
+       "x": "Tá blas na líomóide ar an anlann.",
+       "en": "The sauce tastes of the lemon."
+      },
+      {
+       "x": "Cheannaigh sí péitseoga agus silíní don mhilseog.",
+       "en": "She bought peaches and cherries for dessert."
+      },
+      {
+       "x": "Ní bia gasta é seo: tá an sicín fós sa fhriochtán.",
+       "en": "This isn't fast food: the chicken is still in the frying pan."
+      },
+      {
+       "x": "Bhí sméara, fíonchaora agus sútha craobh ar an bpióg.",
+       "en": "There were blackberries, grapes and raspberries on the pie."
+      },
+      {
+       "x": "Ordóidh mé muga tae agus mála criospaí.",
+       "en": "I'll order a mug of tea and a bag of crisps."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>an milis</i> is wrong for very sweet: <i>an-mhilis</i>.<br><i>ró-throm</i> is wrong: <i>róthrom</i>.<br><i>D'íoc mé don bhéile</i> is wrong: <i>D'íoc mé as an mbéile</i>."
+    }
    ],
    "rules": [
     "bord do cheathrar, don Satharn; Cad a mholfá?",
@@ -392,60 +1564,369 @@
     "íoc as, fanacht le, cur ar ceal, blas ar"
    ],
    "sets": [
-    {"kind": "choose", "title": "What do you say?", "items": [
-     {"q": "The soup is cold. What do you say to the waiter?", "options": ["Tá brón orm, ach tá an t-anraith fuar.", "Tá mé brón, ach tá an t-anraith fuar.", "Tá brón orm, ach tá an anraith fuar."], "answer": 0, "why": "Sorrow is on you, and the soup is an t-anraith."},
-     {"q": "very sweet", "options": ["an milis", "an-mhilis", "an-milis"], "answer": 1, "why": "An takes a hyphen and puts séimhiú on m."},
-     {"q": "too heavy", "options": ["ró-throm", "ró throm", "róthrom"], "answer": 2, "why": "Ró joins the word and puts séimhiú on t."},
-     {"q": "German beer", "options": ["beoir Gearmánach", "beoir Ghearmánach", "Gearmánach beoir"], "answer": 1, "why": "Beoir is feminine, so séimhiú on the adjective."},
-     {"q": "I paid for the meal.", "options": ["D'íoc mé don bhéile.", "D'íoc mé leis an mbéile.", "D'íoc mé as an mbéile."], "answer": 2, "why": "To pay for is íoc as."},
-     {"q": "a table for four", "options": ["bord do cheathrar", "bord ar cheathrar", "bord do ceathair"], "answer": 0, "why": "Do + the number for people, with séimhiú."},
-     {"q": "It tastes of the garlic.", "options": ["Tá blas na gairleoige air.", "Tá blas an ghairleog air.", "Tá blas den ghairleog aige."], "answer": 0, "why": "The taste is on it, and gairleog is in the genitive."},
-     {"q": "A friend invites you, but you aren't free. What do you say?", "options": ["Thaitneodh mé go mór é, ach níl mé saor.", "Thaitneodh sé go mór liom, ach níl mé saor.", "Taitníonn sé go mór mé, ach níl mé saor."], "answer": 1, "why": "I'd enjoy it: thaitneodh sé liom."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Ba mhaith linn bord ___ thriúr.", "x": "do", "en": "We'd like a table for three.", "why": "For people: do."},
-     {"q": "Tá an t-anraith ___. (ró + goirt)", "x": "róghoirt", "en": "The soup is too salty.", "why": "Ró puts séimhiú on g."},
-     {"q": "Bhí an phióg ___. (an + blasta)", "x": "an-bhlasta", "en": "The pie was very tasty.", "why": "Hyphen, and séimhiú on b."},
-     {"q": "Tá an phéitseog seo ___. (ró + searbh)", "x": "róshearbh", "en": "This peach is too sour.", "why": "Ró puts séimhiú on s."},
-     {"q": "Bhí cáis ___ ar an mbord. (Francach)", "x": "Fhrancach", "en": "There was French cheese on the table.", "why": "Cáis is feminine."},
-     {"q": "Tá an iomarca ___ ar na prátaí. (salann)", "x": "salainn", "en": "There is too much salt on the potatoes.", "why": "Genitive after an iomarca."},
-     {"q": "D'íoc mé ___ na deochanna.", "x": "as", "alts": ["ar"], "en": "I paid for the drinks.", "why": "To pay for is íoc as."},
-     {"q": "Tá blas na ___ air. (líomóid)", "x": "líomóide", "en": "It tastes of the lemon.", "why": "Feminine genitive in e."},
-     {"q": "Táimid ag fanacht ___ cara.", "x": "le", "en": "We're waiting for a friend.", "why": "To wait for is fan le."},
-     {"q": "Ba mhaith liom an bord a chur ar ___.", "x": "ceal", "en": "I'd like to cancel the table.", "why": "To cancel is cur ar ceal."}
-    ]},
-    {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "We'd like a table for two on Friday, please.", "x": "Ba mhaith linn bord do bheirt Dé hAoine, le do thoil.", "alts": ["Ba mhaith linn bord do bheirt don Aoine, le do thoil.", "Ba mhaith linn bord do bheirt ar an Aoine, le do thoil.", "Ba mhaith linn bord do bheirt Dé hAoine, más é do thoil é.", "Ba mhaith linn bord do bheirt don Aoine, más é do thoil é."], "why": "For two people: do bheirt."},
-     {"en": "What would you recommend to us?", "x": "Cad a mholfá dúinn?", "alts": ["Céard a mholfá dúinn?", "Cad é a mholfá dúinn?", "Cad a mholfadh sibh dúinn?", "Céard a mholfadh sibh dúinn?"], "why": "To recommend to: mol do."},
-     {"en": "I'm sorry, but I didn't order this.", "x": "Tá brón orm, ach níor ordaigh mé é seo.", "alts": ["Tá brón orm, ach níor ordaigh mé seo.", "Gabh mo leithscéal, ach níor ordaigh mé é seo."], "why": "Níor, with no d'."},
-     {"en": "The chicken was too salty, but the cauliflower was excellent.", "x": "Bhí an sicín róghoirt, ach bhí an chóilis ar fheabhas.", "alts": ["Bhí an sicín róghoirt, ach bhí an chóilis thar barr.", "Bhí an sicín róghoirt, ach bhí an chóilis den scoth."], "why": "Too salty: róghoirt, one word."},
-     {"en": "There is too much pepper in the soup.", "x": "Tá an iomarca piobair san anraith.", "alts": ["Tá barraíocht piobair san anraith."], "why": "Genitive after an iomarca."},
-     {"en": "Could you change it, please?", "x": "An bhféadfá é a athrú, le do thoil?", "alts": ["An bhféadfá í a athrú, le do thoil?", "An bhféadfadh sibh é a athrú, le bhur dtoil?", "An bhféadfá é a athrú, más é do thoil é?"], "why": "Could you: an bhféadfá."},
-     {"en": "I paid for the meal, and she bought strawberries for dessert.", "x": "D'íoc mé as an mbéile, agus cheannaigh sí sútha talún don mhilseog.", "alts": ["D'íoc mé as an bhéile, agus cheannaigh sí sútha talún don mhilseog.", "D'íoc mé as an mbéile, agus cheannaigh sí sútha talún mar mhilseog.", "D'íoc mise as an mbéile, agus cheannaigh sise sútha talún don mhilseog.", "D'íoc mise as an mbéile, agus cheannaigh sise sútha talún mar mhilseog."], "why": "To pay for is íoc as."},
-     {"en": "I'd really enjoy it, but I'm busy.", "x": "Thaitneodh sé go mór liom, ach tá mé gnóthach.", "alts": ["Thaitneodh sé go mór liom, ach táim gnóthach.", "Bhainfinn an-taitneamh as, ach tá mé gnóthach.", "Bhainfinn an-taitneamh as, ach táim gnóthach."], "why": "I'd enjoy it: thaitneodh sé liom."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Dhúnfainn mé an fhuinneog.", "x": "Dhúnfainn an fhuinneog.", "en": "I would close the window.", "why": "Fainn already says I."},
-     {"bad": "Ní d'fhanfadh sí anseo.", "x": "Ní fhanfadh sí anseo.", "en": "She wouldn't stay here.", "why": "No d' after ní."},
-     {"bad": "Beadh sé go deas imeacht.", "x": "Bheadh sé go deas imeacht.", "en": "It would be nice to leave.", "why": "Séimhiú on the conditional: bheadh."},
-     {"bad": "Thaitneodh mé an t-iógart.", "x": "Thaitneodh an t-iógart liom.", "alts": ["Thaitneodh an t-iógart liomsa."], "en": "I would enjoy the yoghurt.", "why": "The thing first, then liom."},
-     {"bad": "Tá an iomarca salann ann.", "x": "Tá an iomarca salainn ann.", "en": "There is too much salt in it.", "why": "Genitive after an iomarca."},
-     {"bad": "D'ól sí beoir Gearmánach.", "x": "D'ól sí beoir Ghearmánach.", "en": "She drank German beer.", "why": "Beoir is feminine."},
-     {"bad": "Tá an mhilseog ró-mhilis.", "x": "Tá an mhilseog rómhilis.", "en": "The dessert is too sweet.", "why": "Ró has a hyphen only before a vowel."},
-     {"bad": "Má bheidh sé tirim, rachaimid ag siúl.", "x": "Má bhíonn sé tirim, rachaimid ag siúl.", "alts": ["Má tá sé tirim, rachaimid ag siúl.", "Má bhíonn sé tirim, rachaidh muid ag siúl."], "en": "If it is dry, we'll go walking.", "why": "Never the future after má."},
-     {"bad": "Ba chóir mé glaoch uirthi.", "x": "Ba chóir dom glaoch uirthi.", "en": "I should phone her.", "why": "Should is ba chóir do."},
-     {"bad": "Ní gheobhaidh sí an post.", "x": "Ní bhfaighidh sí an post.", "en": "She won't get the job.", "why": "After ní the future of faigh is bhfaighidh."},
-     {"bad": "Tá go leor obair le déanamh.", "x": "Tá go leor oibre le déanamh.", "en": "There is plenty of work to be done.", "why": "Genitive after go leor."},
-     {"bad": "Cheannaigh mé fíon le haghaidh an dinnéar.", "x": "Cheannaigh mé fíon le haghaidh an dinnéir.", "alts": ["Cheannaigh mé fíon i gcomhair an dinnéir.", "Cheannaigh mé fíon don dinnéar."], "en": "I bought wine for the dinner.", "why": "Le haghaidh takes the genitive: dinnéir."}
-    ]},
-    {"kind": "personal", "title": "A birthday meal", "items": [
-     {"prompt": "Write four or five sentences about the meal you'd choose for your birthday: where it would be, who would be with you, what you'd order and who would pay.", "checks": [
-      {"label": "At least four sentences", "type": "minSentences", "n": 4},
-      {"label": "Who would be with you: bheadh", "type": "regex", "pattern": "bheadh|bheimis|bheidís|bheinn"},
-      {"label": "Another verb in the conditional", "type": "regex", "pattern": "fainn|finn|óinn|eoinn|fadh|feadh|ódh|eodh|faimis|fimis|óimis|eoimis|faidís|fidís|óidís"},
-      {"label": "Something to eat or drink", "type": "regex", "pattern": "iasc|éisc|bradán|feoil|fheoil|sicín|stéig|anraith|milseog|cáca|fíon|uisce|portán|gliomach|glasra|bia|bhia|pióg|phióg|stobhach|pizza|píotsa|beoir|bheoir|prátaí"}
-     ], "model": "Bheadh an béile i mbialann Iodálach cois farraige. Bheadh mo dheirfiúr agus beirt chairde in éineacht liom. D'ordóinn iasc le hanlann gairleoige, agus d'ólfaimis fíon Francach. Roinnfimis an bille, ach cheannóinn féin an mhilseog."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "What do you say?",
+     "items": [
+      {
+       "q": "The soup is cold. What do you say to the waiter?",
+       "options": [
+        "Tá brón orm, ach tá an t-anraith fuar.",
+        "Tá mé brón, ach tá an t-anraith fuar.",
+        "Tá brón orm, ach tá an anraith fuar."
+       ],
+       "answer": 0,
+       "why": "Sorrow is on you, and the soup is an t-anraith."
+      },
+      {
+       "q": "very sweet",
+       "options": [
+        "an milis",
+        "an-mhilis",
+        "an-milis"
+       ],
+       "answer": 1,
+       "why": "An takes a hyphen and puts séimhiú on m."
+      },
+      {
+       "q": "too heavy",
+       "options": [
+        "ró-throm",
+        "ró throm",
+        "róthrom"
+       ],
+       "answer": 2,
+       "why": "Ró joins the word and puts séimhiú on t."
+      },
+      {
+       "q": "German beer",
+       "options": [
+        "beoir Gearmánach",
+        "beoir Ghearmánach",
+        "Gearmánach beoir"
+       ],
+       "answer": 1,
+       "why": "Beoir is feminine, so séimhiú on the adjective."
+      },
+      {
+       "q": "I paid for the meal.",
+       "options": [
+        "D'íoc mé don bhéile.",
+        "D'íoc mé leis an mbéile.",
+        "D'íoc mé as an mbéile."
+       ],
+       "answer": 2,
+       "why": "To pay for is íoc as."
+      },
+      {
+       "q": "a table for four",
+       "options": [
+        "bord do cheathrar",
+        "bord ar cheathrar",
+        "bord do ceathair"
+       ],
+       "answer": 0,
+       "why": "Do + the number for people, with séimhiú."
+      },
+      {
+       "q": "It tastes of the garlic.",
+       "options": [
+        "Tá blas na gairleoige air.",
+        "Tá blas an ghairleog air.",
+        "Tá blas den ghairleog aige."
+       ],
+       "answer": 0,
+       "why": "The taste is on it, and gairleog is in the genitive."
+      },
+      {
+       "q": "A friend invites you, but you aren't free. What do you say?",
+       "options": [
+        "Thaitneodh mé go mór é, ach níl mé saor.",
+        "Thaitneodh sé go mór liom, ach níl mé saor.",
+        "Taitníonn sé go mór mé, ach níl mé saor."
+       ],
+       "answer": 1,
+       "why": "I'd enjoy it: thaitneodh sé liom."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Ba mhaith linn bord ___ thriúr.",
+       "x": "do",
+       "en": "We'd like a table for three.",
+       "why": "Do means for people."
+      },
+      {
+       "q": "Tá an t-anraith ___. (ró + goirt)",
+       "x": "róghoirt",
+       "en": "The soup is too salty.",
+       "why": "Ró puts séimhiú on g."
+      },
+      {
+       "q": "Bhí an phióg ___. (an + blasta)",
+       "x": "an-bhlasta",
+       "en": "The pie was very tasty.",
+       "why": "Hyphen, and séimhiú on b."
+      },
+      {
+       "q": "Tá an phéitseog seo ___. (ró + searbh)",
+       "x": "róshearbh",
+       "en": "This peach is too sour.",
+       "why": "Ró puts séimhiú on s."
+      },
+      {
+       "q": "Bhí cáis ___ ar an mbord. (Francach)",
+       "x": "Fhrancach",
+       "en": "There was French cheese on the table.",
+       "why": "Cáis is feminine."
+      },
+      {
+       "q": "Tá an iomarca ___ ar na prátaí. (salann)",
+       "x": "salainn",
+       "en": "There is too much salt on the potatoes.",
+       "why": "Genitive after an iomarca."
+      },
+      {
+       "q": "D'íoc mé ___ na deochanna.",
+       "x": "as",
+       "alts": [
+        "ar"
+       ],
+       "en": "I paid for the drinks.",
+       "why": "To pay for is íoc as."
+      },
+      {
+       "q": "Tá blas na ___ air. (líomóid)",
+       "x": "líomóide",
+       "en": "It tastes of the lemon.",
+       "why": "Feminine genitive in e."
+      },
+      {
+       "q": "Táimid ag fanacht ___ cara.",
+       "x": "le",
+       "en": "We're waiting for a friend.",
+       "why": "To wait for is fan le."
+      },
+      {
+       "q": "Ba mhaith liom an bord a chur ar ___.",
+       "x": "ceal",
+       "en": "I'd like to cancel the table.",
+       "why": "To cancel is cur ar ceal."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Sentences to translate",
+     "items": [
+      {
+       "en": "We'd like a table for two on Friday, please.",
+       "x": "Ba mhaith linn bord do bheirt Dé hAoine, le do thoil.",
+       "alts": [
+        "Ba mhaith linn bord do bheirt don Aoine, le do thoil.",
+        "Ba mhaith linn bord do bheirt ar an Aoine, le do thoil.",
+        "Ba mhaith linn bord do bheirt Dé hAoine, más é do thoil é.",
+        "Ba mhaith linn bord do bheirt don Aoine, más é do thoil é."
+       ],
+       "why": "Do bheirt means for two people."
+      },
+      {
+       "en": "What would you recommend to us?",
+       "x": "Cad a mholfá dúinn?",
+       "alts": [
+        "Céard a mholfá dúinn?",
+        "Cad é a mholfá dúinn?",
+        "Cad a mholfadh sibh dúinn?",
+        "Céard a mholfadh sibh dúinn?"
+       ],
+       "why": "Mol do means to recommend to."
+      },
+      {
+       "en": "I'm sorry, but I didn't order this.",
+       "x": "Tá brón orm, ach níor ordaigh mé é seo.",
+       "alts": [
+        "Tá brón orm, ach níor ordaigh mé seo.",
+        "Gabh mo leithscéal, ach níor ordaigh mé é seo."
+       ],
+       "why": "Níor, with no d'."
+      },
+      {
+       "en": "The chicken was too salty, but the cauliflower was excellent.",
+       "x": "Bhí an sicín róghoirt, ach bhí an chóilis ar fheabhas.",
+       "alts": [
+        "Bhí an sicín róghoirt, ach bhí an chóilis thar barr.",
+        "Bhí an sicín róghoirt, ach bhí an chóilis den scoth."
+       ],
+       "why": "Róghoirt means too salty (one word)."
+      },
+      {
+       "en": "There is too much pepper in the soup.",
+       "x": "Tá an iomarca piobair san anraith.",
+       "alts": [
+        "Tá barraíocht piobair san anraith."
+       ],
+       "why": "Genitive after an iomarca."
+      },
+      {
+       "en": "Could you change it, please?",
+       "x": "An bhféadfá é a athrú, le do thoil?",
+       "alts": [
+        "An bhféadfá í a athrú, le do thoil?",
+        "An bhféadfadh sibh é a athrú, le bhur dtoil?",
+        "An bhféadfá é a athrú, más é do thoil é?"
+       ],
+       "why": "An bhféadfá means could you."
+      },
+      {
+       "en": "I paid for the meal, and she bought strawberries for dessert.",
+       "x": "D'íoc mé as an mbéile, agus cheannaigh sí sútha talún don mhilseog.",
+       "alts": [
+        "D'íoc mé as an bhéile, agus cheannaigh sí sútha talún don mhilseog.",
+        "D'íoc mé as an mbéile, agus cheannaigh sí sútha talún mar mhilseog.",
+        "D'íoc mise as an mbéile, agus cheannaigh sise sútha talún don mhilseog.",
+        "D'íoc mise as an mbéile, agus cheannaigh sise sútha talún mar mhilseog."
+       ],
+       "why": "To pay for is íoc as."
+      },
+      {
+       "en": "I'd really enjoy it, but I'm busy.",
+       "x": "Thaitneodh sé go mór liom, ach tá mé gnóthach.",
+       "alts": [
+        "Thaitneodh sé go mór liom, ach táim gnóthach.",
+        "Bhainfinn an-taitneamh as, ach tá mé gnóthach.",
+        "Bhainfinn an-taitneamh as, ach táim gnóthach."
+       ],
+       "why": "I'd enjoy it: thaitneodh sé liom."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Dhúnfainn mé an fhuinneog.",
+       "x": "Dhúnfainn an fhuinneog.",
+       "en": "I would close the window.",
+       "why": "Fainn already says I."
+      },
+      {
+       "bad": "Ní d'fhanfadh sí anseo.",
+       "x": "Ní fhanfadh sí anseo.",
+       "en": "She wouldn't stay here.",
+       "why": "No d' after ní."
+      },
+      {
+       "bad": "Beadh sé go deas imeacht.",
+       "x": "Bheadh sé go deas imeacht.",
+       "en": "It would be nice to leave.",
+       "why": "Séimhiú on the conditional: bheadh."
+      },
+      {
+       "bad": "Thaitneodh mé an t-iógart.",
+       "x": "Thaitneodh an t-iógart liom.",
+       "alts": [
+        "Thaitneodh an t-iógart liomsa."
+       ],
+       "en": "I would enjoy the yoghurt.",
+       "why": "The thing first, then liom."
+      },
+      {
+       "bad": "Tá an iomarca salann ann.",
+       "x": "Tá an iomarca salainn ann.",
+       "en": "There is too much salt in it.",
+       "why": "Genitive after an iomarca."
+      },
+      {
+       "bad": "D'ól sí beoir Gearmánach.",
+       "x": "D'ól sí beoir Ghearmánach.",
+       "en": "She drank German beer.",
+       "why": "Beoir is feminine."
+      },
+      {
+       "bad": "Tá an mhilseog ró-mhilis.",
+       "x": "Tá an mhilseog rómhilis.",
+       "en": "The dessert is too sweet.",
+       "why": "Ró has a hyphen only before a vowel."
+      },
+      {
+       "bad": "Má bheidh sé tirim, rachaimid ag siúl.",
+       "x": "Má bhíonn sé tirim, rachaimid ag siúl.",
+       "alts": [
+        "Má tá sé tirim, rachaimid ag siúl.",
+        "Má bhíonn sé tirim, rachaidh muid ag siúl."
+       ],
+       "en": "If it is dry, we'll go walking.",
+       "why": "Never the future after má."
+      },
+      {
+       "bad": "Ba chóir mé glaoch uirthi.",
+       "x": "Ba chóir dom glaoch uirthi.",
+       "en": "I should phone her.",
+       "why": "Should is ba chóir do."
+      },
+      {
+       "bad": "Ní gheobhaidh sí an post.",
+       "x": "Ní bhfaighidh sí an post.",
+       "en": "She won't get the job.",
+       "why": "After ní the future of faigh is bhfaighidh."
+      },
+      {
+       "bad": "Tá go leor obair le déanamh.",
+       "x": "Tá go leor oibre le déanamh.",
+       "en": "There is plenty of work to be done.",
+       "why": "Genitive after go leor."
+      },
+      {
+       "bad": "Cheannaigh mé fíon le haghaidh an dinnéar.",
+       "x": "Cheannaigh mé fíon le haghaidh an dinnéir.",
+       "alts": [
+        "Cheannaigh mé fíon i gcomhair an dinnéir.",
+        "Cheannaigh mé fíon don dinnéar."
+       ],
+       "en": "I bought wine for the dinner.",
+       "why": "Le haghaidh takes the genitive: dinnéir."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "A birthday meal",
+     "items": [
+      {
+       "prompt": "Write four or five sentences about the meal you'd choose for your birthday: where it would be, who would be with you, what you'd order and who would pay.",
+       "checks": [
+        {
+         "label": "At least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "Who would be with you: bheadh",
+         "type": "regex",
+         "pattern": "bheadh|bheimis|bheidís|bheinn"
+        },
+        {
+         "label": "Another verb in the conditional",
+         "type": "regex",
+         "pattern": "fainn|finn|óinn|eoinn|fadh|feadh|ódh|eodh|faimis|fimis|óimis|eoimis|faidís|fidís|óidís"
+        },
+        {
+         "label": "Something to eat or drink",
+         "type": "regex",
+         "pattern": "iasc|éisc|bradán|feoil|fheoil|sicín|stéig|anraith|milseog|cáca|fíon|uisce|portán|gliomach|glasra|bia|bhia|pióg|phióg|stobhach|pizza|píotsa|beoir|bheoir|prátaí"
+        }
+       ],
+       "model": "Bheadh an béile i mbialann Iodálach cois farraige. Bheadh mo dheirfiúr agus beirt chairde in éineacht liom. D'ordóinn iasc le hanlann gairleoige, agus d'ólfaimis fíon Francach. Roinnfimis an bille, ach cheannóinn féin an mhilseog."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -456,86 +1937,346 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "Bhí an taifeadán caillte le trí lá.", "en": "The recorder had been missing for three days."},
-     {"x": "Chuardaigh Nina an leabharlann agus an teach, ó bhun an staighre go dtí an t-áiléar.", "en": "Nina searched the library and the house, from the foot of the stairs to the attic."},
-     {"x": "Bhí sí cinnte gur ghoid duine éigin é.", "en": "She was sure that somebody had stolen it."},
-     {"x": "Ansin, tráthnóna Dé Céadaoin, thóg Seán seanchóta ón gcathaoir ag cúl an chaife.", "en": "Then, on Wednesday evening, Seán lifted an old coat from the chair at the back of the café."},
-     {"x": "Cé leis an rud seo?", "en": "Whose is this thing?", "s": "Seán"},
-     {"x": "Is liomsa é.", "en": "It's mine.", "s": "Nina"},
-     {"x": "D'éirigh a haghaidh dearg.", "en": "Her face went red."},
-     {"x": "Is liomsa an cóta freisin.", "en": "The coat is mine too.", "s": "Nina"},
-     {"x": "D'fhág sí féin an dá rud ansin, oíche an mhargaidh, nuair a bhí sí ag argóint le Fiachra.", "en": "She had left both things there herself, the night of the market, when she was arguing with Fiachra."},
-     {"x": "Ní raibh gadaí ar bith i mBaile an Chuain.", "en": "There was no thief at all in Baile an Chuain."}
+     {
+      "x": "Bhí an taifeadán caillte le trí lá.",
+      "en": "The recorder had been missing for three days."
+     },
+     {
+      "x": "Chuardaigh Nina an leabharlann agus an teach, ó bhun an staighre go dtí an t-áiléar.",
+      "en": "Nina searched the library and the house, from the foot of the stairs to the attic."
+     },
+     {
+      "x": "Bhí sí cinnte gur ghoid duine éigin é.",
+      "en": "She was sure that somebody had stolen it."
+     },
+     {
+      "x": "Ansin, tráthnóna Dé Céadaoin, thóg Seán seanchóta ón gcathaoir ag cúl an chaife.",
+      "en": "Then, on Wednesday evening, Seán lifted an old coat from the chair at the back of the café."
+     },
+     {
+      "x": "Cé leis an rud seo?",
+      "en": "Whose is this thing?",
+      "s": "Seán"
+     },
+     {
+      "x": "Is liomsa é.",
+      "en": "It's mine.",
+      "s": "Nina"
+     },
+     {
+      "x": "D'éirigh a haghaidh dearg.",
+      "en": "Her face went red."
+     },
+     {
+      "x": "Is liomsa an cóta freisin.",
+      "en": "The coat is mine too.",
+      "s": "Nina"
+     },
+     {
+      "x": "D'fhág sí féin an dá rud ansin, oíche an mhargaidh, nuair a bhí sí ag argóint le Fiachra.",
+      "en": "She had left both things there herself, the night of the market, when she was arguing with Fiachra."
+     },
+     {
+      "x": "Ní raibh gadaí ar bith i mBaile an Chuain.",
+      "en": "There was no thief at all in Baile an Chuain."
+     }
     ],
     [
-     {"x": "An oíche sin ghlaoigh Fiachra uirthi.", "en": "That night Fiachra phoned her."},
-     {"x": "Tá brón orm faoin bhfón sin ar an mbord.", "en": "I'm sorry about that phone on the table.", "s": "Fiachra"},
-     {"x": "Ar mhaith leat dinnéar a ithe liom sa chathair Dé hAoine?", "en": "Would you like to have dinner with me in the city on Friday?", "s": "Fiachra"},
-     {"x": "Bheadh bus abhaile agat ag a deich.", "en": "You'd have a bus home at ten.", "s": "Fiachra"},
-     {"x": "Níor fhreagair Nina ar feadh tamaill.", "en": "Nina didn't answer for a while."},
-     {"x": "Tá go maith. Ach roinnfimid an bille.", "en": "All right. But we'll split the bill.", "s": "Nina"}
+     {
+      "x": "An oíche sin ghlaoigh Fiachra uirthi.",
+      "en": "That night Fiachra phoned her."
+     },
+     {
+      "x": "Tá brón orm faoin bhfón sin ar an mbord.",
+      "en": "I'm sorry about that phone on the table.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Ar mhaith leat dinnéar a ithe liom sa chathair Dé hAoine?",
+      "en": "Would you like to have dinner with me in the city on Friday?",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Bheadh bus abhaile agat ag a deich.",
+      "en": "You'd have a bus home at ten.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Níor fhreagair Nina ar feadh tamaill.",
+      "en": "Nina didn't answer for a while."
+     },
+     {
+      "x": "Tá go maith. Ach roinnfimid an bille.",
+      "en": "All right. But we'll split the bill.",
+      "s": "Nina"
+     }
     ],
     [
-     {"x": "Bhí an bhialann ar bhruach na habhann, agus bhí coinneal ar gach bord.", "en": "The restaurant was on the bank of the river, and there was a candle on every table."},
-     {"x": "D'ordaigh Fiachra bradán do bheirt, gan féachaint ar an mbiachlár.", "en": "Fiachra ordered salmon for two, without looking at the menu."},
-     {"x": "Inis dom anois. Cad atá uait i mBaile an Chuain?", "en": "Tell me now. What do you want in Baile an Chuain?", "s": "Nina"},
-     {"x": "Thaifeadfainn na seandaoine i gceart.", "en": "I'd record the old people properly.", "s": "Fiachra"},
-     {"x": "Le fón in aice leis an mbainne?", "en": "With a phone beside the milk?", "s": "Nina"},
-     {"x": "Ní bheadh fón ar bith ann.", "en": "There would be no phone at all.", "s": "Fiachra"},
-     {"x": "Bheadh trealamh maith againn, agus d'íocfainn gach duine acu.", "en": "We'd have good equipment, and I'd pay every one of them.", "s": "Fiachra"},
-     {"x": "D'éistfeadh an domhan ar fad leo, a Nina.", "en": "The whole world would listen to them, Nina.", "s": "Fiachra"},
-     {"x": "Ba mhaith le Nina é a chreidiúint.", "en": "Nina would have liked to believe him."},
-     {"x": "Bhí an bradán thar barr, bhí an fíon fionnuar, agus chreid sí leath an scéil.", "en": "The salmon was superb, the wine was cool, and she believed half of the story."}
+     {
+      "x": "Bhí an bhialann ar bhruach na habhann, agus bhí coinneal ar gach bord.",
+      "en": "The restaurant was on the bank of the river, and there was a candle on every table."
+     },
+     {
+      "x": "D'ordaigh Fiachra bradán do bheirt, gan féachaint ar an mbiachlár.",
+      "en": "Fiachra ordered salmon for two, without looking at the menu."
+     },
+     {
+      "x": "Inis dom anois. Cad atá uait i mBaile an Chuain?",
+      "en": "Tell me now. What do you want in Baile an Chuain?",
+      "s": "Nina"
+     },
+     {
+      "x": "Thaifeadfainn na seandaoine i gceart.",
+      "en": "I'd record the old people properly.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Le fón in aice leis an mbainne?",
+      "en": "With a phone beside the milk?",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní bheadh fón ar bith ann.",
+      "en": "There would be no phone at all.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Bheadh trealamh maith againn, agus d'íocfainn gach duine acu.",
+      "en": "We'd have good equipment, and I'd pay every one of them.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "D'éistfeadh an domhan ar fad leo, a Nina.",
+      "en": "The whole world would listen to them, Nina.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Ba mhaith le Nina é a chreidiúint.",
+      "en": "Nina would have liked to believe him."
+     },
+     {
+      "x": "Bhí an bradán thar barr, bhí an fíon fionnuar, agus chreid sí leath an scéil.",
+      "en": "The salmon was superb, the wine was cool, and she believed half of the story."
+     }
     ],
     [
-     {"x": "Theastódh am uaim.", "en": "I'd need time.", "s": "Nina"},
-     {"x": "Bheinn sásta fanacht.", "en": "I'd be happy to wait.", "s": "Fiachra"},
-     {"x": "Agus ní chanfadh Nóra do strainséirí. Tá mé cinnte de sin.", "en": "And Nóra wouldn't sing for strangers. I'm certain of that.", "s": "Nina"},
-     {"x": "Stop Fiachra, agus a ghloine ina lámh.", "en": "Fiachra stopped, with his glass in his hand."},
-     {"x": "Tuigim.", "en": "I understand.", "s": "Fiachra"},
-     {"x": "Las a fhón ar an mbord, ach chuir sé ina phóca é gan féachaint air.", "en": "His phone lit up on the table, but he put it in his pocket without looking at it."},
-     {"x": "Deir siad sa chaife go mbeidh tú ag dul go Corca Dhuibhne.", "en": "They say in the café that you'll be going to Corca Dhuibhne.", "s": "Fiachra"},
-     {"x": "Thiomáinfinn féin ann thú.", "en": "I'd drive you there myself.", "s": "Fiachra"},
-     {"x": "Tá tiománaí agam, go raibh maith agat.", "en": "I have a driver, thank you.", "s": "Nina"},
-     {"x": "Nuair a tháinig an bille, ní raibh sé le roinnt: d'íoc an comhlacht é.", "en": "When the bill came, it wasn't to be split: the company paid it."},
-     {"x": "Níor thaitin sé sin léi.", "en": "She didn't like that."}
+     {
+      "x": "Theastódh am uaim.",
+      "en": "I'd need time.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bheinn sásta fanacht.",
+      "en": "I'd be happy to wait.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Agus ní chanfadh Nóra do strainséirí. Tá mé cinnte de sin.",
+      "en": "And Nóra wouldn't sing for strangers. I'm certain of that.",
+      "s": "Nina"
+     },
+     {
+      "x": "Stop Fiachra, agus a ghloine ina lámh.",
+      "en": "Fiachra stopped, with his glass in his hand."
+     },
+     {
+      "x": "Tuigim.",
+      "en": "I understand.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Las a fhón ar an mbord, ach chuir sé ina phóca é gan féachaint air.",
+      "en": "His phone lit up on the table, but he put it in his pocket without looking at it."
+     },
+     {
+      "x": "Deir siad sa chaife go mbeidh tú ag dul go Corca Dhuibhne.",
+      "en": "They say in the café that you'll be going to Corca Dhuibhne.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Thiomáinfinn féin ann thú.",
+      "en": "I'd drive you there myself.",
+      "s": "Fiachra"
+     },
+     {
+      "x": "Tá tiománaí agam, go raibh maith agat.",
+      "en": "I have a driver, thank you.",
+      "s": "Nina"
+     },
+     {
+      "x": "Nuair a tháinig an bille, ní raibh sé le roinnt: d'íoc an comhlacht é.",
+      "en": "When the bill came, it wasn't to be split: the company paid it."
+     },
+     {
+      "x": "Níor thaitin sé sin léi.",
+      "en": "She didn't like that."
+     }
     ],
     [
-     {"x": "Bhí an bus abhaile beagnach folamh, agus bhí sé ag cur báistí.", "en": "The bus home was almost empty, and it was raining."},
-     {"x": "Bhí Nina fós ag smaoineamh ar an scéal.", "en": "Nina was still thinking about it all."},
-     {"x": "B'fhéidir go n-éistfeadh Nóra leis, lá éigin.", "en": "Maybe Nóra would listen to him, some day."},
-     {"x": "B'fhéidir go mbeadh sé go maith don amhrán.", "en": "Maybe it would be good for the song."},
-     {"x": "Ag droichead an chladaigh fuair sí teachtaireacht ó Róisín, agus ní raibh ach trí fhocal inti.", "en": "At the shore bridge she got a message from Róisín, and there were only three words in it."},
-     {"x": "Féach air seo.", "en": "Look at this.", "s": "Róisín"},
-     {"x": "Bhí físeán faoi na focail.", "en": "There was a video under the words."},
-     {"x": "Chonaic Nina bord an chaife, agus lámha Nóra ina luí air.", "en": "Nina saw the café table, and Nóra's hands lying on it."},
-     {"x": "Ansin chuala sí an guth íseal.", "en": "Then she heard the low voice."},
-     {"x": "A réalta na maidine, soilsigh ar an gcuan.", "en": "O morning star, shine on the harbour.", "s": "Nóra"},
-     {"x": "Bhí ainm amháin faoin bhfíseán, agus níorbh é ainm Nóra é.", "en": "There was one name under the video, and it wasn't Nóra's name."},
-     {"x": "Ba é ainm Fhiachra é.", "en": "It was Fiachra's name."},
-     {"x": "Bhí uimhir in aice leis: bhí sé mhíle duine tar éis éisteacht léi cheana féin.", "en": "There was a number beside it: six thousand people had already listened to her."}
+     {
+      "x": "Bhí an bus abhaile beagnach folamh, agus bhí sé ag cur báistí.",
+      "en": "The bus home was almost empty, and it was raining."
+     },
+     {
+      "x": "Bhí Nina fós ag smaoineamh ar an scéal.",
+      "en": "Nina was still thinking about it all."
+     },
+     {
+      "x": "B'fhéidir go n-éistfeadh Nóra leis, lá éigin.",
+      "en": "Maybe Nóra would listen to him, some day."
+     },
+     {
+      "x": "B'fhéidir go mbeadh sé go maith don amhrán.",
+      "en": "Maybe it would be good for the song."
+     },
+     {
+      "x": "Ag droichead an chladaigh fuair sí teachtaireacht ó Róisín, agus ní raibh ach trí fhocal inti.",
+      "en": "At the shore bridge she got a message from Róisín, and there were only three words in it."
+     },
+     {
+      "x": "Féach air seo.",
+      "en": "Look at this.",
+      "s": "Róisín"
+     },
+     {
+      "x": "Bhí físeán faoi na focail.",
+      "en": "There was a video under the words."
+     },
+     {
+      "x": "Chonaic Nina bord an chaife, agus lámha Nóra ina luí air.",
+      "en": "Nina saw the café table, and Nóra's hands lying on it."
+     },
+     {
+      "x": "Ansin chuala sí an guth íseal.",
+      "en": "Then she heard the low voice."
+     },
+     {
+      "x": "A réalta na maidine, soilsigh ar an gcuan.",
+      "en": "O morning star, shine on the harbour.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Bhí ainm amháin faoin bhfíseán, agus níorbh é ainm Nóra é.",
+      "en": "There was one name under the video, and it wasn't Nóra's name."
+     },
+     {
+      "x": "Ba é ainm Fhiachra é.",
+      "en": "It was Fiachra's name."
+     },
+     {
+      "x": "Bhí uimhir in aice leis: bhí sé mhíle duine tar éis éisteacht léi cheana féin.",
+      "en": "There was a number beside it: six thousand people had already listened to her."
+     }
     ]
    ],
    "gloss": [
-    {"x": "taifeadán", "en": "recorder"},
-    {"x": "argóint", "en": "argument; ag argóint, arguing"},
-    {"x": "thaifeadfainn", "en": "I would record"},
-    {"x": "chreid sí, a chreidiúint", "en": "she believed, to believe"},
-    {"x": "ní chanfadh sí", "en": "she would not sing"},
-    {"x": "las", "en": "lit up"},
-    {"x": "beagnach", "en": "almost"},
-    {"x": "guth", "en": "voice"},
-    {"x": "soilsigh", "en": "shine"},
-    {"x": "sé mhíle", "en": "six thousand"}
+    {
+     "x": "taifeadán",
+     "en": "recorder"
+    },
+    {
+     "x": "argóint",
+     "en": "argument; ag argóint, arguing"
+    },
+    {
+     "x": "thaifeadfainn",
+     "en": "I would record"
+    },
+    {
+     "x": "chreid sí, a chreidiúint",
+     "en": "she believed, to believe"
+    },
+    {
+     "x": "ní chanfadh sí",
+     "en": "she would not sing"
+    },
+    {
+     "x": "las",
+     "en": "lit up"
+    },
+    {
+     "x": "beagnach",
+     "en": "almost"
+    },
+    {
+     "x": "guth",
+     "en": "voice"
+    },
+    {
+     "x": "soilsigh",
+     "en": "shine"
+    },
+    {
+     "x": "sé mhíle",
+     "en": "six thousand"
+    }
    ],
    "questions": [
-    {"q": "Who left the recorder in the café?", "options": ["Seán", "Nina herself", "a thief"], "answer": 1},
-    {"q": "Why does Fiachra invite Nina to dinner?", "options": ["to say sorry about the phone", "to offer her five thousand euro", "to give back the recorder"], "answer": 0},
-    {"q": "What would Fiachra do for the old singers?", "options": ["take them to the city", "give each of them a phone", "pay every one of them"], "answer": 2},
-    {"q": "How much of it does Nina believe?", "options": ["none of it", "half of it", "all of it"], "answer": 1},
-    {"q": "What does Fiachra do when his phone lights up?", "options": ["he answers it", "he shows it to Nina", "he puts it away"], "answer": 2},
-    {"q": "Who pays for the meal?", "options": ["Fiachra's company", "Nina and Fiachra together", "Nina"], "answer": 0},
-    {"q": "In English: whose hands does Nina see in the video?", "accept": ["Nóra's", "Nora's", "Nóra's hands", "Nora's hands", "Nóra", "Nora"]}
+    {
+     "q": "Who left the recorder in the café?",
+     "options": [
+      "Seán",
+      "Nina herself",
+      "a thief"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Fiachra invite Nina to dinner?",
+     "options": [
+      "to say sorry about the phone",
+      "to offer her five thousand euro",
+      "to give back the recorder"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would Fiachra do for the old singers?",
+     "options": [
+      "take them to the city",
+      "give each of them a phone",
+      "pay every one of them"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How much of it does Nina believe?",
+     "options": [
+      "none of it",
+      "half of it",
+      "all of it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Fiachra do when his phone lights up?",
+     "options": [
+      "he answers it",
+      "he shows it to Nina",
+      "he puts it away"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who pays for the meal?",
+     "options": [
+      "Fiachra's company",
+      "Nina and Fiachra together",
+      "Nina"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: whose hands does Nina see in the video?",
+     "accept": [
+      "Nóra's",
+      "Nora's",
+      "Nóra's hands",
+      "Nora's hands",
+      "Nóra",
+      "Nora"
+     ]
+    }
    ]
   }
  ],
@@ -546,53 +2287,181 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "Tá bialann nua, An Gliomach Gorm, ar oscailt le coicís os comhair an chuain.", "en": "A new restaurant, An Gliomach Gorm (The Blue Lobster), has been open for a fortnight in front of the harbour."},
-     {"x": "Chuaigh mé ann Dé Sathairn in éineacht le mo dheirfiúr.", "en": "I went there on Saturday along with my sister."},
-     {"x": "Ní itheann sise feoil ná iasc, mar sin bhí obair le déanamh ag an gcócaire.", "en": "She doesn't eat meat or fish, so the cook had work to do."}
+     {
+      "x": "Tá bialann nua, An Gliomach Gorm, ar oscailt le coicís os comhair an chuain.",
+      "en": "A new restaurant, An Gliomach Gorm (The Blue Lobster), has been open for a fortnight in front of the harbour."
+     },
+     {
+      "x": "Chuaigh mé ann Dé Sathairn in éineacht le mo dheirfiúr.",
+      "en": "I went there on Saturday along with my sister."
+     },
+     {
+      "x": "Ní itheann sise feoil ná iasc, mar sin bhí obair le déanamh ag an gcócaire.",
+      "en": "She doesn't eat meat or fish, so the cook had work to do."
+     }
     ],
     [
-     {"x": "Tá an seomra beag agus teolaí, agus tá radharc breá ar na báid ón bhfuinneog.", "en": "The room is small and cosy, and there is a fine view of the boats from the window."},
-     {"x": "Ach tá an ceol ró-ard, agus níor chuala mé leath na cainte.", "en": "But the music is too loud, and I didn't hear half of the conversation."},
-     {"x": "Bhí an freastalaí óg, cairdiúil agus rud beag neirbhíseach.", "en": "The waiter was young, friendly and a little nervous."}
+     {
+      "x": "Tá an seomra beag agus teolaí, agus tá radharc breá ar na báid ón bhfuinneog.",
+      "en": "The room is small and cosy, and there is a fine view of the boats from the window."
+     },
+     {
+      "x": "Ach tá an ceol ró-ard, agus níor chuala mé leath na cainte.",
+      "en": "But the music is too loud, and I didn't hear half of the conversation."
+     },
+     {
+      "x": "Bhí an freastalaí óg, cairdiúil agus rud beag neirbhíseach.",
+      "en": "The waiter was young, friendly and a little nervous."
+     }
     ],
     [
-     {"x": "Mar réamhchúrsa d'ordaigh mé an t-anraith glasraí.", "en": "As a starter I ordered the vegetable soup."},
-     {"x": "Bhí sé te agus blasta, ach bhí an iomarca piobair ann.", "en": "It was hot and tasty, but there was too much pepper in it."},
-     {"x": "Roghnaigh mo dheirfiúr muisiriúin le hanlann gairleoige, agus bhí siad ar fheabhas.", "en": "My sister chose mushrooms with garlic sauce, and they were excellent."},
-     {"x": "Roinn sí cuid acu liom, agus ba mhaith an rud é.", "en": "She shared some of them with me, and it was a good thing too."}
+     {
+      "x": "Mar réamhchúrsa d'ordaigh mé an t-anraith glasraí.",
+      "en": "As a starter I ordered the vegetable soup."
+     },
+     {
+      "x": "Bhí sé te agus blasta, ach bhí an iomarca piobair ann.",
+      "en": "It was hot and tasty, but there was too much pepper in it."
+     },
+     {
+      "x": "Roghnaigh mo dheirfiúr muisiriúin le hanlann gairleoige, agus bhí siad ar fheabhas.",
+      "en": "My sister chose mushrooms with garlic sauce, and they were excellent."
+     },
+     {
+      "x": "Roinn sí cuid acu liom, agus ba mhaith an rud é.",
+      "en": "She shared some of them with me, and it was a good thing too."
+     }
     ],
     [
-     {"x": "Ansin bhí gliomach agamsa, agus bhí sé thar barr: milis, agus bruite i gceart.", "en": "Then I had lobster, and it was superb: sweet, and properly cooked."},
-     {"x": "Ach bhí na prátaí róghoirt, agus níor ith mé ach leath díobh.", "en": "But the potatoes were too salty, and I ate only half of them."},
-     {"x": "Ní raibh ach rogha amháin ag mo dheirfiúr: stobhach pónairí.", "en": "My sister had only one choice: bean stew."},
-     {"x": "Tháinig sé fuar ón gcistin, agus dúirt sí é sin leis an bhfreastalaí.", "en": "It came cold from the kitchen, and she told the waiter so."},
-     {"x": "Ghabh sé a leithscéal, agus de bharr na moille tháinig sé ar ais le pláta te agus gloine fíona saor in aisce.", "en": "He apologised, and because of the delay he came back with a hot plate and a glass of wine free of charge."}
+     {
+      "x": "Ansin bhí gliomach agamsa, agus bhí sé thar barr: milis, agus bruite i gceart.",
+      "en": "Then I had lobster, and it was superb: sweet, and properly cooked."
+     },
+     {
+      "x": "Ach bhí na prátaí róghoirt, agus níor ith mé ach leath díobh.",
+      "en": "But the potatoes were too salty, and I ate only half of them."
+     },
+     {
+      "x": "Ní raibh ach rogha amháin ag mo dheirfiúr: stobhach pónairí.",
+      "en": "My sister had only one choice: bean stew."
+     },
+     {
+      "x": "Tháinig sé fuar ón gcistin, agus dúirt sí é sin leis an bhfreastalaí.",
+      "en": "It came cold from the kitchen, and she told the waiter so."
+     },
+     {
+      "x": "Ghabh sé a leithscéal, agus de bharr na moille tháinig sé ar ais le pláta te agus gloine fíona saor in aisce.",
+      "en": "He apologised, and because of the delay he came back with a hot plate and a glass of wine free of charge."
+     }
     ],
     [
-     {"x": "Don mhilseog bhí sútha talún agus uachtar reoite againn.", "en": "For dessert we had strawberries and ice cream."},
-     {"x": "Bhí an t-uachtar reoite rómhilis domsa, ach bhí blas an tsamhraidh ar na sútha talún.", "en": "The ice cream was too sweet for me, but the strawberries tasted of the summer."}
+     {
+      "x": "Don mhilseog bhí sútha talún agus uachtar reoite againn.",
+      "en": "For dessert we had strawberries and ice cream."
+     },
+     {
+      "x": "Bhí an t-uachtar reoite rómhilis domsa, ach bhí blas an tsamhraidh ar na sútha talún.",
+      "en": "The ice cream was too sweet for me, but the strawberries tasted of the summer."
+     }
     ],
     [
-     {"x": "Chosain an béile ochtó euro do bheirt, gan an fíon.", "en": "The meal cost eighty euro for two, without the wine."},
-     {"x": "Níl sé sin saor, ach níl sé ródhaor d'áit mar sin.", "en": "That isn't cheap, but it isn't too dear for a place like that."},
-     {"x": "An bhfillfinn? D'fhillfinn, cinnte.", "en": "Would I go back? I would, certainly."},
-     {"x": "Ach d'fhanfainn go ceann míosa, agus d'fhágfainn na prátaí ar an mbiachlár.", "en": "But I'd wait for a month, and I'd leave the potatoes on the menu."},
-     {"x": "Agus mholfainn don úinéir an ceol a mhúchadh.", "en": "And I'd advise the owner to turn off the music."}
+     {
+      "x": "Chosain an béile ochtó euro do bheirt, gan an fíon.",
+      "en": "The meal cost eighty euro for two, without the wine."
+     },
+     {
+      "x": "Níl sé sin saor, ach níl sé ródhaor d'áit mar sin.",
+      "en": "That isn't cheap, but it isn't too dear for a place like that."
+     },
+     {
+      "x": "An bhfillfinn? D'fhillfinn, cinnte.",
+      "en": "Would I go back? I would, certainly."
+     },
+     {
+      "x": "Ach d'fhanfainn go ceann míosa, agus d'fhágfainn na prátaí ar an mbiachlár.",
+      "en": "But I'd wait for a month, and I'd leave the potatoes on the menu."
+     },
+     {
+      "x": "Agus mholfainn don úinéir an ceol a mhúchadh.",
+      "en": "And I'd advise the owner to turn off the music."
+     }
     ]
    ],
    "gloss": [
-    {"x": "roghnaigh sí", "en": "she chose"},
-    {"x": "ba mhaith an rud é", "en": "it was a good thing"},
-    {"x": "ghabh sé a leithscéal", "en": "he apologised"},
-    {"x": "a mhúchadh", "en": "to turn off"}
+    {
+     "x": "roghnaigh sí",
+     "en": "she chose"
+    },
+    {
+     "x": "ba mhaith an rud é",
+     "en": "it was a good thing"
+    },
+    {
+     "x": "ghabh sé a leithscéal",
+     "en": "he apologised"
+    },
+    {
+     "x": "a mhúchadh",
+     "en": "to turn off"
+    }
    ],
    "questions": [
-    {"q": "What was wrong with the room?", "options": ["it was too cold to sit in", "the music was too loud", "there was no view of the sea"], "answer": 1},
-    {"q": "What was wrong with the soup?", "options": ["too much pepper", "too much salt", "it was cold"], "answer": 0},
-    {"q": "Why did the sister order the stew?", "options": ["the waiter recommended it to her", "she loves beans and lamb", "it was the only dish for her"], "answer": 2},
-    {"q": "What did the waiter give her?", "options": ["a glass of wine", "a dessert for nothing", "half of her money back"], "answer": 0},
-    {"q": "What will the writer not order the next time?", "options": ["the lobster", "the strawberries", "the potatoes"], "answer": 2},
-    {"q": "In English: what would the writer do for a month before going back?", "accept": ["wait", "wait a month", "stay away", "wait for a month", "he would wait", "she would wait"]}
+    {
+     "q": "What was wrong with the room?",
+     "options": [
+      "it was too cold to sit in",
+      "the music was too loud",
+      "there was no view of the sea"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was wrong with the soup?",
+     "options": [
+      "too much pepper",
+      "too much salt",
+      "it was cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did the sister order the stew?",
+     "options": [
+      "the waiter recommended it to her",
+      "she loves beans and lamb",
+      "it was the only dish for her"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did the waiter give her?",
+     "options": [
+      "a glass of wine",
+      "a dessert for nothing",
+      "half of her money back"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will the writer not order the next time?",
+     "options": [
+      "the lobster",
+      "the strawberries",
+      "the potatoes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what would the writer do for a month before going back?",
+     "accept": [
+      "wait",
+      "wait a month",
+      "stay away",
+      "wait for a month",
+      "he would wait",
+      "she would wait"
+     ]
+    }
    ]
   },
   {
@@ -601,54 +2470,223 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "Ba mhaith liom deireadh seachtaine a shocrú do cheathrar. Cad a mholfadh sibh?", "en": "I'd like to arrange a weekend for four. What would you recommend?", "s": "Áine"},
-     {"x": "Thaitneodh puball cois locha liomsa.", "en": "I'd enjoy a tent beside a lake.", "s": "Áine"},
-     {"x": "Bheimis amuigh faoin aer, agus ní chosnódh sé ach fiche euro an duine.", "en": "We'd be out in the open air, and it would cost only twenty euro each.", "s": "Áine"},
-     {"x": "I mí an Mhárta? Ní chodlóinn i bpuball ar mhíle euro.", "en": "In March? I wouldn't sleep in a tent for a thousand euro.", "s": "Seán"},
-     {"x": "B'fhearr liom óstán, le folcadán agus bricfeasta mór.", "en": "I'd prefer a hotel, with a bath and a big breakfast.", "s": "Seán"},
-     {"x": "Chosnódh óstán an iomarca airgid. Bheadh carbhán níos saoire, agus bheadh cistin againn.", "en": "A hotel would cost too much money. A caravan would be cheaper, and we'd have a kitchen.", "s": "Eoin"},
-     {"x": "Agus cé a thiomáinfeadh carbhán ar na bóithre sin?", "en": "And who would drive a caravan on those roads?", "s": "Áine"},
-     {"x": "Mise, ar ndóigh. Tiomáinim bus gach lá.", "en": "Me, of course. I drive a bus every day.", "s": "Eoin"}
+     {
+      "x": "Ba mhaith liom deireadh seachtaine a shocrú do cheathrar. Cad a mholfadh sibh?",
+      "en": "I'd like to arrange a weekend for four. What would you recommend?",
+      "s": "Áine"
+     },
+     {
+      "x": "Thaitneodh puball cois locha liomsa.",
+      "en": "I'd enjoy a tent beside a lake.",
+      "s": "Áine"
+     },
+     {
+      "x": "Bheimis amuigh faoin aer, agus ní chosnódh sé ach fiche euro an duine.",
+      "en": "We'd be out in the open air, and it would cost only twenty euro each.",
+      "s": "Áine"
+     },
+     {
+      "x": "I mí an Mhárta? Ní chodlóinn i bpuball ar mhíle euro.",
+      "en": "In March? I wouldn't sleep in a tent for a thousand euro.",
+      "s": "Seán"
+     },
+     {
+      "x": "B'fhearr liom óstán, le folcadán agus bricfeasta mór.",
+      "en": "I'd prefer a hotel, with a bath and a big breakfast.",
+      "s": "Seán"
+     },
+     {
+      "x": "Chosnódh óstán an iomarca airgid. Bheadh carbhán níos saoire, agus bheadh cistin againn.",
+      "en": "A hotel would cost too much money. A caravan would be cheaper, and we'd have a kitchen.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Agus cé a thiomáinfeadh carbhán ar na bóithre sin?",
+      "en": "And who would drive a caravan on those roads?",
+      "s": "Áine"
+     },
+     {
+      "x": "Mise, ar ndóigh. Tiomáinim bus gach lá.",
+      "en": "Me, of course. I drive a bus every day.",
+      "s": "Eoin"
+     }
     ],
     [
-     {"x": "Cad faoi bhrú óige? Tá ceann in aice leis an bhforaois, gar do na huaimheanna.", "en": "What about a youth hostel? There's one beside the forest, near the caves.", "s": "Máire"},
-     {"x": "Ní bheadh ardaitheoir ná bialann ann.", "en": "There wouldn't be a lift or a restaurant.", "s": "Seán"},
-     {"x": "Ní bheadh, a Sheáin. Bheadh siúlóid ann.", "en": "No, Seán. There would be a walk.", "s": "Máire"},
-     {"x": "An oirfeadh an dara Satharn den mhí daoibh?", "en": "Would the second Saturday of the month suit you?", "s": "Áine"},
-     {"x": "D'oirfeadh. Ní bheidh mé ag obair.", "en": "Yes. I won't be working.", "s": "Eoin"},
-     {"x": "Ní oirfeadh. Tá ceolchoirm sa chaife.", "en": "No. There's a concert in the café.", "s": "Seán"},
-     {"x": "D'oirfeadh an tríú Satharn go breá dom.", "en": "The third Saturday would suit me very well.", "s": "Seán"},
-     {"x": "Ní oirfeadh sé domsa, faraor: beidh cruinniú agam an Satharn sin.", "en": "It wouldn't suit me, unfortunately: I'll have a meeting that Saturday.", "s": "Máire"},
-     {"x": "Agus is cuma libh fúmsa?", "en": "And you don't care about me?", "s": "Áine"}
+     {
+      "x": "Cad faoi bhrú óige? Tá ceann in aice leis an bhforaois, gar do na huaimheanna.",
+      "en": "What about a youth hostel? There's one beside the forest, near the caves.",
+      "s": "Máire"
+     },
+     {
+      "x": "Ní bheadh ardaitheoir ná bialann ann.",
+      "en": "There wouldn't be a lift or a restaurant.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ní bheadh, a Sheáin. Bheadh siúlóid ann.",
+      "en": "No, Seán. There would be a walk.",
+      "s": "Máire"
+     },
+     {
+      "x": "An oirfeadh an dara Satharn den mhí daoibh?",
+      "en": "Would the second Saturday of the month suit you?",
+      "s": "Áine"
+     },
+     {
+      "x": "D'oirfeadh. Ní bheidh mé ag obair.",
+      "en": "Yes. I won't be working.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Ní oirfeadh. Tá ceolchoirm sa chaife.",
+      "en": "No. There's a concert in the café.",
+      "s": "Seán"
+     },
+     {
+      "x": "D'oirfeadh an tríú Satharn go breá dom.",
+      "en": "The third Saturday would suit me very well.",
+      "s": "Seán"
+     },
+     {
+      "x": "Ní oirfeadh sé domsa, faraor: beidh cruinniú agam an Satharn sin.",
+      "en": "It wouldn't suit me, unfortunately: I'll have a meeting that Saturday.",
+      "s": "Máire"
+     },
+     {
+      "x": "Agus is cuma libh fúmsa?",
+      "en": "And you don't care about me?",
+      "s": "Áine"
+     }
     ],
     [
-     {"x": "Chuig: Eoin, Máire agus Seán. Ábhar: an plean.", "en": "To: Eoin, Máire and Seán. Subject: the plan."},
-     {"x": "A chairde,", "en": "Dear friends,"},
-     {"x": "Tá go leor cainte déanta againn, agus mar sin tá gach rud socraithe agam féin.", "en": "We've done enough talking, and so I've arranged everything myself."},
-     {"x": "Imeoimid ag a hocht ar maidin, ar an tríú Satharn de mhí an Mhárta.", "en": "We'll leave at eight in the morning, on the third Saturday of March."},
-     {"x": "Fanfaimid sa bhrú óige, agus tiomáinfidh Eoin an carr.", "en": "We'll stay in the youth hostel, and Eoin will drive the car."},
-     {"x": "Rachaimid trasna na foraoise ar maidin, agus timpeall an locha tráthnóna.", "en": "We'll go across the forest in the morning, and around the lake in the evening."},
-     {"x": "Ansin beidh dinnéar do cheathrar againn i mbialann Iodálach, mar sin beidh Seán sásta freisin.", "en": "Then we'll have dinner for four in an Italian restaurant, so Seán will be happy too."},
-     {"x": "Tugaigí libh bróga maithe agus culaith shnámha.", "en": "Bring good shoes and a swimsuit."},
-     {"x": "Má bhíonn an t-uisce rófhuar, beidh iógart agus caife againn ar an trá.", "en": "If the water is too cold, we'll have yoghurt and coffee on the beach."},
-     {"x": "A Mháire, d'fhéadfá an cruinniú a chur siar, mar is tusa an cathaoirleach.", "en": "Máire, you could postpone the meeting, since you are the chairperson."},
-     {"x": "Beidh mé ag tnúth leis. Áine", "en": "I'll be looking forward to it. Áine"}
+     {
+      "x": "Chuig: Eoin, Máire agus Seán. Ábhar: an plean.",
+      "en": "To: Eoin, Máire and Seán. Subject: the plan."
+     },
+     {
+      "x": "A chairde,",
+      "en": "Dear friends,"
+     },
+     {
+      "x": "Tá go leor cainte déanta againn, agus mar sin tá gach rud socraithe agam féin.",
+      "en": "We've done enough talking, and so I've arranged everything myself."
+     },
+     {
+      "x": "Imeoimid ag a hocht ar maidin, ar an tríú Satharn de mhí an Mhárta.",
+      "en": "We'll leave at eight in the morning, on the third Saturday of March."
+     },
+     {
+      "x": "Fanfaimid sa bhrú óige, agus tiomáinfidh Eoin an carr.",
+      "en": "We'll stay in the youth hostel, and Eoin will drive the car."
+     },
+     {
+      "x": "Rachaimid trasna na foraoise ar maidin, agus timpeall an locha tráthnóna.",
+      "en": "We'll go across the forest in the morning, and around the lake in the evening."
+     },
+     {
+      "x": "Ansin beidh dinnéar do cheathrar againn i mbialann Iodálach, mar sin beidh Seán sásta freisin.",
+      "en": "Then we'll have dinner for four in an Italian restaurant, so Seán will be happy too."
+     },
+     {
+      "x": "Tugaigí libh bróga maithe agus culaith shnámha.",
+      "en": "Bring good shoes and a swimsuit."
+     },
+     {
+      "x": "Má bhíonn an t-uisce rófhuar, beidh iógart agus caife againn ar an trá.",
+      "en": "If the water is too cold, we'll have yoghurt and coffee on the beach."
+     },
+     {
+      "x": "A Mháire, d'fhéadfá an cruinniú a chur siar, mar is tusa an cathaoirleach.",
+      "en": "Máire, you could postpone the meeting, since you are the chairperson."
+     },
+     {
+      "x": "Beidh mé ag tnúth leis. Áine",
+      "en": "I'll be looking forward to it. Áine"
+     }
     ]
    ],
    "gloss": [
-    {"x": "faoin aer", "en": "in the open air"},
-    {"x": "fiche euro an duine", "en": "twenty euro each"},
-    {"x": "ar mhíle euro", "en": "for a thousand euro"},
-    {"x": "ábhar", "en": "subject"},
-    {"x": "tugaigí libh", "en": "bring with you (to more than one)"}
+    {
+     "x": "faoin aer",
+     "en": "in the open air"
+    },
+    {
+     "x": "fiche euro an duine",
+     "en": "twenty euro each"
+    },
+    {
+     "x": "ar mhíle euro",
+     "en": "for a thousand euro"
+    },
+    {
+     "x": "ábhar",
+     "en": "subject"
+    },
+    {
+     "x": "tugaigí libh",
+     "en": "bring with you (to more than one)"
+    }
    ],
    "questions": [
-    {"q": "Who wants to sleep in a tent?", "options": ["Áine", "Eoin", "Máire"], "answer": 0},
-    {"q": "Why does Eoin not want the hotel?", "options": ["it is too far", "it is too dear", "it has no bath"], "answer": 1},
-    {"q": "Why is Seán against the second Saturday?", "options": ["he has a meeting with the council", "he would have to drive the car", "there is a concert in the café"], "answer": 2},
-    {"q": "Whose idea is the place where they will stay?", "options": ["Áine's", "Seán's", "Máire's"], "answer": 2},
-    {"q": "Who has to change her or his own plans?", "options": ["Máire", "Seán", "Eoin"], "answer": 0},
-    {"q": "In English: what is in the plan to please Seán?", "accept": ["dinner in an Italian restaurant", "a dinner", "dinner", "an Italian restaurant", "Italian restaurant", "a restaurant", "dinner in a restaurant", "the dinner", "the restaurant"]}
+    {
+     "q": "Who wants to sleep in a tent?",
+     "options": [
+      "Áine",
+      "Eoin",
+      "Máire"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does Eoin not want the hotel?",
+     "options": [
+      "it is too far",
+      "it is too dear",
+      "it has no bath"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is Seán against the second Saturday?",
+     "options": [
+      "he has a meeting with the council",
+      "he would have to drive the car",
+      "there is a concert in the café"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Whose idea is the place where they will stay?",
+     "options": [
+      "Áine's",
+      "Seán's",
+      "Máire's"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who has to change her or his own plans?",
+     "options": [
+      "Máire",
+      "Seán",
+      "Eoin"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: what is in the plan to please Seán?",
+     "accept": [
+      "dinner in an Italian restaurant",
+      "a dinner",
+      "dinner",
+      "an Italian restaurant",
+      "Italian restaurant",
+      "a restaurant",
+      "dinner in a restaurant",
+      "the dinner",
+      "the restaurant"
+     ]
+    }
    ]
   }
  ],
@@ -661,51 +2699,210 @@
    "speakersNote": "A man from a restaurant, leaving a message on a phone",
    "paras": [
     [
-     {"x": "Dia daoibh. Is mise Pól, ón nGliomach Gorm.", "en": "Hello. I'm Pól, from An Gliomach Gorm.", "s": "Fear"},
-     {"x": "Tá mé ag glaoch faoin mbord Dé hAoine.", "en": "I'm calling about the table on Friday.", "s": "Fear"},
-     {"x": "Go raibh maith agaibh as an ríomhphost fada.", "en": "Thank you for the long e-mail.", "s": "Fear"},
-     {"x": "D'iarr sibh bord amháin do dheichniúr, ag a hocht, os comhair na fuinneoige.", "en": "You asked for one table for ten, at eight, in front of the window.", "s": "Fear"},
-     {"x": "Ba bhreá liom é sin a thabhairt daoibh, ach beidh bainis sa seomra mór go dtí leathuair tar éis a naoi.", "en": "I'd love to give you that, but there will be a wedding party in the big room until half past nine.", "s": "Fear"},
-     {"x": "Mar sin, dhá bhord do chúigear ag a hocht, taobh le taobh, in aice leis an gcistin.", "en": "So, two tables for five at eight, side by side, next to the kitchen.", "s": "Fear"},
-     {"x": "Nó bheadh an bord mór ag an bhfuinneog agaibh ag a deich.", "en": "Or you'd have the big table at the window at ten.", "s": "Fear"},
-     {"x": "Beidh páistí libh, agus mar sin mholfainnse a hocht a chlog.", "en": "You'll have children with you, and so I'd recommend eight o'clock myself.", "s": "Fear"}
+     {
+      "x": "Dia daoibh. Is mise Pól, ón nGliomach Gorm.",
+      "en": "Hello. I'm Pól, from An Gliomach Gorm.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá mé ag glaoch faoin mbord Dé hAoine.",
+      "en": "I'm calling about the table on Friday.",
+      "s": "Fear"
+     },
+     {
+      "x": "Go raibh maith agaibh as an ríomhphost fada.",
+      "en": "Thank you for the long e-mail.",
+      "s": "Fear"
+     },
+     {
+      "x": "D'iarr sibh bord amháin do dheichniúr, ag a hocht, os comhair na fuinneoige.",
+      "en": "You asked for one table for ten, at eight, in front of the window.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ba bhreá liom é sin a thabhairt daoibh, ach beidh bainis sa seomra mór go dtí leathuair tar éis a naoi.",
+      "en": "I'd love to give you that, but there will be a wedding party in the big room until half past nine.",
+      "s": "Fear"
+     },
+     {
+      "x": "Mar sin, dhá bhord do chúigear ag a hocht, taobh le taobh, in aice leis an gcistin.",
+      "en": "So, two tables for five at eight, side by side, next to the kitchen.",
+      "s": "Fear"
+     },
+     {
+      "x": "Nó bheadh an bord mór ag an bhfuinneog agaibh ag a deich.",
+      "en": "Or you'd have the big table at the window at ten.",
+      "s": "Fear"
+     },
+     {
+      "x": "Beidh páistí libh, agus mar sin mholfainnse a hocht a chlog.",
+      "en": "You'll have children with you, and so I'd recommend eight o'clock myself.",
+      "s": "Fear"
+     }
     ],
     [
-     {"x": "Anois, an bia. D'iarr sibh gliomach do cheathrar.", "en": "Now, the food. You asked for lobster for four.", "s": "Fear"},
-     {"x": "Faraor, de bharr na stoirme ní raibh na báid amuigh, agus ní bheidh gliomach againn.", "en": "Unfortunately, because of the storm the boats weren't out, and we won't have lobster.", "s": "Fear"},
-     {"x": "Tá portán againn ó inné, ach mholfainn an bradán.", "en": "We have crab from yesterday, but I'd recommend the salmon.", "s": "Fear"},
-     {"x": "Tá beirt agaibh nach n-itheann feoil ná iasc.", "en": "There are two of you who don't eat meat or fish.", "s": "Fear"},
-     {"x": "Bheadh stobhach pónairí agam dóibh, nó anraith glasraí.", "en": "I'd have a bean stew for them, or vegetable soup.", "s": "Fear"},
-     {"x": "Ach tá uachtar san anraith, agus tá duine acu nach n-ólann bainne.", "en": "But there's cream in the soup, and there's one of them who doesn't drink milk.", "s": "Fear"}
+     {
+      "x": "Anois, an bia. D'iarr sibh gliomach do cheathrar.",
+      "en": "Now, the food. You asked for lobster for four.",
+      "s": "Fear"
+     },
+     {
+      "x": "Faraor, de bharr na stoirme ní raibh na báid amuigh, agus ní bheidh gliomach againn.",
+      "en": "Unfortunately, because of the storm the boats weren't out, and we won't have lobster.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá portán againn ó inné, ach mholfainn an bradán.",
+      "en": "We have crab from yesterday, but I'd recommend the salmon.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá beirt agaibh nach n-itheann feoil ná iasc.",
+      "en": "There are two of you who don't eat meat or fish.",
+      "s": "Fear"
+     },
+     {
+      "x": "Bheadh stobhach pónairí agam dóibh, nó anraith glasraí.",
+      "en": "I'd have a bean stew for them, or vegetable soup.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ach tá uachtar san anraith, agus tá duine acu nach n-ólann bainne.",
+      "en": "But there's cream in the soup, and there's one of them who doesn't drink milk.",
+      "s": "Fear"
+     }
     ],
     [
-     {"x": "Agus cáca lá breithe do bhur seanmháthair.", "en": "And a birthday cake for your grandmother.", "s": "Fear"},
-     {"x": "Scríobh sibh: cáca seacláide le cnónna.", "en": "You wrote: a chocolate cake with nuts.", "s": "Fear"},
-     {"x": "Ní bhíonn cnónna againn sa chistin, mar tá siad contúirteach do chuid de na custaiméirí.", "en": "We don't have nuts in the kitchen, because they're dangerous for some of the customers.", "s": "Fear"},
-     {"x": "Ach bhácálfainn féin cáca líomóide di, agus ní chosnódh sé pingin oraibh.", "en": "But I'd bake a lemon cake for her myself, and it wouldn't cost you a penny.", "s": "Fear"}
+     {
+      "x": "Agus cáca lá breithe do bhur seanmháthair.",
+      "en": "And a birthday cake for your grandmother.",
+      "s": "Fear"
+     },
+     {
+      "x": "Scríobh sibh: cáca seacláide le cnónna.",
+      "en": "You wrote: a chocolate cake with nuts.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ní bhíonn cnónna againn sa chistin, mar tá siad contúirteach do chuid de na custaiméirí.",
+      "en": "We don't have nuts in the kitchen, because they're dangerous for some of the customers.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ach bhácálfainn féin cáca líomóide di, agus ní chosnódh sé pingin oraibh.",
+      "en": "But I'd bake a lemon cake for her myself, and it wouldn't cost you a penny.",
+      "s": "Fear"
+     }
     ],
     [
-     {"x": "Ceist amháin eile. An deichniúr sibh, nó dháréag?", "en": "One more question. Are there ten of you, or twelve?", "s": "Fear"},
-     {"x": "Bhí an dá uimhir sa ríomhphost.", "en": "Both numbers were in the e-mail.", "s": "Fear"},
-     {"x": "Glaoigí ar ais orm roimh a sé tráthnóna amárach.", "en": "Call me back before six tomorrow evening.", "s": "Fear"},
-     {"x": "Mura gcloisim uaibh, cuirfidh mé an bord ar ceal. Slán.", "en": "If I don't hear from you, I'll cancel the table. Goodbye.", "s": "Fear"}
+     {
+      "x": "Ceist amháin eile. An deichniúr sibh, nó dháréag?",
+      "en": "One more question. Are there ten of you, or twelve?",
+      "s": "Fear"
+     },
+     {
+      "x": "Bhí an dá uimhir sa ríomhphost.",
+      "en": "Both numbers were in the e-mail.",
+      "s": "Fear"
+     },
+     {
+      "x": "Glaoigí ar ais orm roimh a sé tráthnóna amárach.",
+      "en": "Call me back before six tomorrow evening.",
+      "s": "Fear"
+     },
+     {
+      "x": "Mura gcloisim uaibh, cuirfidh mé an bord ar ceal. Slán.",
+      "en": "If I don't hear from you, I'll cancel the table. Goodbye.",
+      "s": "Fear"
+     }
     ]
    ],
    "gloss": [
-    {"x": "taobh le taobh", "en": "side by side"},
-    {"x": "cáca seacláide", "en": "a chocolate cake"},
-    {"x": "cáca líomóide", "en": "a lemon cake"},
-    {"x": "bhácálfainn", "en": "I would bake"},
-    {"x": "an dá uimhir", "en": "the two numbers"}
+    {
+     "x": "taobh le taobh",
+     "en": "side by side"
+    },
+    {
+     "x": "cáca seacláide",
+     "en": "a chocolate cake"
+    },
+    {
+     "x": "cáca líomóide",
+     "en": "a lemon cake"
+    },
+    {
+     "x": "bhácálfainn",
+     "en": "I would bake"
+    },
+    {
+     "x": "an dá uimhir",
+     "en": "the two numbers"
+    }
    ],
    "questions": [
-    {"q": "What did the guests ask for?", "options": ["two tables at eight", "one table at ten", "one table at eight"], "answer": 2},
-    {"q": "Why does Pól think that eight is better?", "options": ["there will be children", "the kitchen closes early", "the window table is cold"], "answer": 0},
-    {"q": "What would he recommend to the four who wanted lobster?", "options": ["the crab", "the salmon", "the bean stew"], "answer": 1},
-    {"q": "Which dish is wrong for one of the two who don't eat meat?", "options": ["the bean stew", "the birthday cake", "the vegetable soup"], "answer": 2},
-    {"q": "What kind of cake would he bake?", "options": ["lemon", "chocolate", "chocolate with nuts"], "answer": 0},
-    {"q": "What does he still not know?", "options": ["the name of the grandmother", "how many people will come", "what they want to drink"], "answer": 1},
-    {"q": "What will happen if nobody calls by six tomorrow?", "options": ["he will keep the table at ten", "he will call again", "they will have no table"], "answer": 2}
+    {
+     "q": "What did the guests ask for?",
+     "options": [
+      "two tables at eight",
+      "one table at ten",
+      "one table at eight"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why does Pól think that eight is better?",
+     "options": [
+      "there will be children",
+      "the kitchen closes early",
+      "the window table is cold"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What would he recommend to the four who wanted lobster?",
+     "options": [
+      "the crab",
+      "the salmon",
+      "the bean stew"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which dish is wrong for one of the two who don't eat meat?",
+     "options": [
+      "the bean stew",
+      "the birthday cake",
+      "the vegetable soup"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What kind of cake would he bake?",
+     "options": [
+      "lemon",
+      "chocolate",
+      "chocolate with nuts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does he still not know?",
+     "options": [
+      "the name of the grandmother",
+      "how many people will come",
+      "what they want to drink"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will happen if nobody calls by six tomorrow?",
+     "options": [
+      "he will keep the table at ten",
+      "he will call again",
+      "they will have no table"
+     ],
+     "answer": 2
+    }
    ]
   }
  ],
@@ -714,17 +2911,50 @@
    "id": "b1-08-d1",
    "title": "Polite and practical",
    "lines": [
-    {"x": "D'ólfainn cupán caife, le do thoil.", "en": "I'd drink a cup of coffee, please."},
-    {"x": "An ndúnfá an fhuinneog sin dúinn?", "en": "Would you close that window for us?"},
-    {"x": "Ní cheannóimis gliomach, mar chosnódh sé an iomarca.", "en": "We wouldn't buy lobster, because it would cost too much."},
-    {"x": "An oirfeadh an Satharn duit, nó arbh fhearr leat an Domhnach?", "en": "Would Saturday suit you, or would you prefer Sunday?"},
-    {"x": "Bheidís ag súil linn roimh a hocht.", "en": "They'd be expecting us before eight."},
-    {"x": "Mholfainn duit an t-iasc, ach tá an t-anlann róghoirt.", "en": "I'd recommend the fish to you, but the sauce is too salty."},
-    {"x": "Bheimis sásta i gcarbhán cois farraige.", "en": "We'd be happy in a caravan by the sea."},
-    {"x": "Thaitneodh an fhoraois go mór leis na páistí.", "en": "The children would really enjoy the forest."},
-    {"x": "D'fhanfadh sí thar oíche, ach tá uirthi imeacht.", "en": "She would stay overnight, but she has to leave."},
-    {"x": "Cé mhéad a chosnódh seomra le folcadán?", "en": "How much would a room with a bath cost?"},
-    {"x": "Theastódh culaith shnámha agus spéaclaí gréine uait.", "en": "You'd need a swimsuit and sunglasses."}
+    {
+     "x": "D'ólfainn cupán caife, le do thoil.",
+     "en": "I'd drink a cup of coffee, please."
+    },
+    {
+     "x": "An ndúnfá an fhuinneog sin dúinn?",
+     "en": "Would you close that window for us?"
+    },
+    {
+     "x": "Ní cheannóimis gliomach, mar chosnódh sé an iomarca.",
+     "en": "We wouldn't buy lobster, because it would cost too much."
+    },
+    {
+     "x": "An oirfeadh an Satharn duit, nó arbh fhearr leat an Domhnach?",
+     "en": "Would Saturday suit you, or would you prefer Sunday?"
+    },
+    {
+     "x": "Bheidís ag súil linn roimh a hocht.",
+     "en": "They'd be expecting us before eight."
+    },
+    {
+     "x": "Mholfainn duit an t-iasc, ach tá an t-anlann róghoirt.",
+     "en": "I'd recommend the fish to you, but the sauce is too salty."
+    },
+    {
+     "x": "Bheimis sásta i gcarbhán cois farraige.",
+     "en": "We'd be happy in a caravan by the sea."
+    },
+    {
+     "x": "Thaitneodh an fhoraois go mór leis na páistí.",
+     "en": "The children would really enjoy the forest."
+    },
+    {
+     "x": "D'fhanfadh sí thar oíche, ach tá uirthi imeacht.",
+     "en": "She would stay overnight, but she has to leave."
+    },
+    {
+     "x": "Cé mhéad a chosnódh seomra le folcadán?",
+     "en": "How much would a room with a bath cost?"
+    },
+    {
+     "x": "Theastódh culaith shnámha agus spéaclaí gréine uait.",
+     "en": "You'd need a swimsuit and sunglasses."
+    }
    ]
   }
  ],
@@ -734,13 +2964,65 @@
    "title": "After the dinner",
    "intro": "Nina tells Máire about the dinner. The verb to record is taifead, and to sing is can.",
    "lines": [
-    {"en": "On Friday I ate salmon in a restaurant beside the river.", "x": "Dé hAoine d'ith mé bradán i mbialann cois na habhann.", "alts": ["Dé hAoine d'ith mé bradán i mbialann in aice leis an abhainn.", "Dé hAoine d'ith mé bradán i mbialann ar bhruach na habhann.", "Dé hAoine d'ith mé bradán i mbialann le hais na habhann.", "D'ith mé bradán i mbialann cois na habhann Dé hAoine.", "D'ith mé bradán Dé hAoine i mbialann cois na habhann.", "D'ith mé bradán i mbialann in aice leis an abhainn Dé hAoine.", "Dé hAoine d'ith mé bradán i mbialann cois abhann."]},
-    {"en": "The meal was excellent, but the place would be too dear for me.", "x": "Bhí an béile ar fheabhas, ach bheadh an áit ródhaor dom.", "alts": ["Bhí an béile ar fheabhas, ach bheadh an áit ródhaor domsa.", "Bhí an béile thar barr, ach bheadh an áit ródhaor dom.", "Bhí an béile thar barr, ach bheadh an áit ródhaor domsa."]},
-    {"en": "Fiachra would record the old people, and he would pay them.", "x": "Thaifeadfadh Fiachra na seandaoine, agus d'íocfadh sé iad.", "alts": ["Thaifeadfadh Fiachra na seandaoine, agus d'íocfadh sé leo."]},
-    {"en": "Everyone would listen to them.", "x": "D'éistfeadh gach duine leo.", "alts": ["D'éistfeadh gach aon duine leo.", "Bheadh gach duine ag éisteacht leo."]},
-    {"en": "I'd like to believe him, but I'd need time.", "x": "Ba mhaith liom é a chreidiúint, ach theastódh am uaim.", "alts": ["Ba mhaith liom é a chreidiúint, ach bheadh am uaim.", "Ba mhaith liom é a chreidiúint, ach bheadh am ag teastáil uaim."]},
-    {"en": "He would be happy to wait.", "x": "Bheadh sé sásta fanacht.", "alts": ["Bheadh seisean sásta fanacht."]},
-    {"en": "But Nóra wouldn't sing for strangers.", "x": "Ach ní chanfadh Nóra do strainséirí.", "alts": ["Ach ní chanfadh Nóra os comhair strainséirí."]}
+    {
+     "en": "On Friday I ate salmon in a restaurant beside the river.",
+     "x": "Dé hAoine d'ith mé bradán i mbialann cois na habhann.",
+     "alts": [
+      "Dé hAoine d'ith mé bradán i mbialann in aice leis an abhainn.",
+      "Dé hAoine d'ith mé bradán i mbialann ar bhruach na habhann.",
+      "Dé hAoine d'ith mé bradán i mbialann le hais na habhann.",
+      "D'ith mé bradán i mbialann cois na habhann Dé hAoine.",
+      "D'ith mé bradán Dé hAoine i mbialann cois na habhann.",
+      "D'ith mé bradán i mbialann in aice leis an abhainn Dé hAoine.",
+      "Dé hAoine d'ith mé bradán i mbialann cois abhann."
+     ]
+    },
+    {
+     "en": "The meal was excellent, but the place would be too dear for me.",
+     "x": "Bhí an béile ar fheabhas, ach bheadh an áit ródhaor dom.",
+     "alts": [
+      "Bhí an béile ar fheabhas, ach bheadh an áit ródhaor domsa.",
+      "Bhí an béile thar barr, ach bheadh an áit ródhaor dom.",
+      "Bhí an béile thar barr, ach bheadh an áit ródhaor domsa."
+     ]
+    },
+    {
+     "en": "Fiachra would record the old people, and he would pay them.",
+     "x": "Thaifeadfadh Fiachra na seandaoine, agus d'íocfadh sé iad.",
+     "alts": [
+      "Thaifeadfadh Fiachra na seandaoine, agus d'íocfadh sé leo."
+     ]
+    },
+    {
+     "en": "Everyone would listen to them.",
+     "x": "D'éistfeadh gach duine leo.",
+     "alts": [
+      "D'éistfeadh gach aon duine leo.",
+      "Bheadh gach duine ag éisteacht leo."
+     ]
+    },
+    {
+     "en": "I'd like to believe him, but I'd need time.",
+     "x": "Ba mhaith liom é a chreidiúint, ach theastódh am uaim.",
+     "alts": [
+      "Ba mhaith liom é a chreidiúint, ach bheadh am uaim.",
+      "Ba mhaith liom é a chreidiúint, ach bheadh am ag teastáil uaim."
+     ]
+    },
+    {
+     "en": "He would be happy to wait.",
+     "x": "Bheadh sé sásta fanacht.",
+     "alts": [
+      "Bheadh seisean sásta fanacht."
+     ]
+    },
+    {
+     "en": "But Nóra wouldn't sing for strangers.",
+     "x": "Ach ní chanfadh Nóra do strainséirí.",
+     "alts": [
+      "Ach ní chanfadh Nóra os comhair strainséirí."
+     ]
+    }
    ]
   }
  ],
@@ -749,13 +3031,34 @@
    "id": "b1-08-b1",
    "title": "A week by the sea",
    "sents": [
-    {"x": "Chaithfinn an tseachtain i gcarbhán beag cois farraige.", "en": "I'd spend the week in a small caravan by the sea."},
-    {"x": "Bheadh an áit ciúin, agus ní bheadh fón ar bith agam.", "en": "The place would be quiet, and I'd have no phone at all."},
-    {"x": "D'éireoinn go déanach, agus d'ólfainn mo chaife ag doras an charbháin.", "en": "I'd get up late, and I'd drink my coffee at the door of the caravan."},
-    {"x": "Thaitneodh turas lae go dtí na huaimheanna leis na páistí.", "en": "The children would enjoy a day trip to the caves."},
-    {"x": "Cheannóimis iasc ar an gcé, agus d'ullmhóimis é le gairleog agus líomóid.", "en": "We'd buy fish on the quay, and we'd prepare it with garlic and lemon."},
-    {"x": "Ní oirfeadh óstán mór dom, mar chosnódh sé an iomarca, agus bheadh ceol ann go maidin.", "en": "A big hotel wouldn't suit me, because it would cost too much, and there would be music until morning."},
-    {"x": "Bheadh orm filleadh ar an obair, ach bheadh mo scíth ligthe agam.", "en": "I'd have to go back to work, but I'd have taken my rest."}
+    {
+     "x": "Chaithfinn an tseachtain i gcarbhán beag cois farraige.",
+     "en": "I'd spend the week in a small caravan by the sea."
+    },
+    {
+     "x": "Bheadh an áit ciúin, agus ní bheadh fón ar bith agam.",
+     "en": "The place would be quiet, and I'd have no phone at all."
+    },
+    {
+     "x": "D'éireoinn go déanach, agus d'ólfainn mo chaife ag doras an charbháin.",
+     "en": "I'd get up late, and I'd drink my coffee at the door of the caravan."
+    },
+    {
+     "x": "Thaitneodh turas lae go dtí na huaimheanna leis na páistí.",
+     "en": "The children would enjoy a day trip to the caves."
+    },
+    {
+     "x": "Cheannóimis iasc ar an gcé, agus d'ullmhóimis é le gairleog agus líomóid.",
+     "en": "We'd buy fish on the quay, and we'd prepare it with garlic and lemon."
+    },
+    {
+     "x": "Ní oirfeadh óstán mór dom, mar chosnódh sé an iomarca, agus bheadh ceol ann go maidin.",
+     "en": "A big hotel wouldn't suit me, because it would cost too much, and there would be music until morning."
+    },
+    {
+     "x": "Bheadh orm filleadh ar an obair, ach bheadh mo scíth ligthe agam.",
+     "en": "I'd have to go back to work, but I'd have taken my rest."
+    }
    ]
   }
  ],
@@ -765,14 +3068,189 @@
    "title": "A cold salmon",
    "brief": "You are in a restaurant with a friend. Be polite. Get a table, ask for advice, order, and do something about the food when it comes.",
    "turns": [
-    {"npc": "Fáilte romhaibh. An bhfuil bord in áirithe agaibh?", "npcEn": "Welcome. Have you booked a table?", "intent": "Say no, and ask for a table for two.", "accept": ["Níl, ach ba mhaith linn bord do bheirt, le do thoil.", "Níl. An mbeadh bord do bheirt agaibh?", "Níl, faraor. An bhféadfá bord do bheirt a thabhairt dúinn?"], "require": [{"label": "Say no: níl", "type": "contains", "any": ["níl"]}, {"label": "For two: do bheirt", "type": "regex", "pattern": "do bheirt|dúinn beirt|don bheirt"}]},
-    {"npc": "Cinnte. Tá bord ag an bhfuinneog. An bhfuil sibh réidh le hordú?", "npcEn": "Certainly. There's a table at the window. Are you ready to order?", "intent": "Say not yet, and ask what she would recommend.", "accept": ["Níl fós. Cad a mholfá dúinn?", "Nílimid réidh fós. Cad a mholfá?", "Níl go fóill. Céard a mholfá dúinn?"], "require": [{"label": "Say not yet", "type": "regex", "pattern": "níl|fós|go fóill"}, {"label": "Ask what she would recommend: mholfá", "type": "regex", "pattern": "mholf|bhféadfá"}]},
-    {"npc": "Mholfainn an bradán. Tá sé ar fheabhas inniu.", "npcEn": "I'd recommend the salmon. It's excellent today.", "intent": "Order the salmon without pepper, and something to drink.", "accept": ["Beidh an bradán agam, gan phiobar, agus gloine fíona, le do thoil.", "Ba mhaith liom an bradán, gan phiobar, agus uisce mianraí, le do thoil.", "Íosfaidh mé an bradán gan phiobar, agus ólfaidh mé uisce."], "require": [{"label": "Order the salmon", "type": "regex", "pattern": "bradán"}, {"label": "Without pepper: gan phiobar", "type": "regex", "pattern": "gan (aon )?ph?h?iobar"}, {"label": "Something to drink", "type": "regex", "pattern": "uisce|fíon|beoir|bheoir|tae|caife|sú|deoch"}]},
-    {"npc": "Go breá. Seo duit. An bhfuil gach rud ceart go leor?", "npcEn": "Great. Here you are. Is everything all right?", "intent": "Say you're sorry, but the salmon is cold.", "accept": ["Tá brón orm, ach tá an bradán fuar.", "Gabh mo leithscéal, ach tá an t-iasc fuar.", "Tá brón orm, ach níl an bradán te."], "require": [{"label": "Say sorry", "type": "regex", "pattern": "brón|leithscéal|oth liom"}, {"label": "Say it's cold", "type": "regex", "pattern": "fuar|níl[^.]*te\\b"}]},
-    {"npc": "Ó, tá brón orm. Bhí sé te sa chistin.", "npcEn": "Oh, I'm sorry. It was hot in the kitchen.", "intent": "Ask if she could change it.", "accept": ["An bhféadfá é a athrú, le do thoil?", "An athrófá é, le do thoil?", "An bhféadfá ceann te a thabhairt dom?"], "require": [{"label": "Ask: an bhféadfá or another conditional", "type": "regex", "pattern": "bhféadf|athróf|dtabharf|mbeadh|b'fhéidir|an féidir"}]},
-    {"npc": "D'fhéadfainn, cinnte. Seo bradán eile, agus ní íocfaidh tú as. Ar mhaith libh milseog?", "npcEn": "I could, certainly. Here's another salmon, and you won't pay for it. Would you like dessert?", "intent": "Thank her, and order strawberries and ice cream.", "accept": ["Go raibh míle maith agat. Beidh sútha talún agus uachtar reoite agam.", "Ba mhaith, go raibh maith agat. Ba mhaith liom sútha talún agus uachtar reoite.", "Tá tú an-chineálta. Sútha talún agus uachtar reoite, le do thoil."], "require": [{"label": "Thank her", "type": "regex", "pattern": "maith agat|buíochas|buíoch|chineálta"}, {"label": "Strawberries: sútha talún", "type": "regex", "pattern": "sútha talún"}, {"label": "Ice cream: uachtar reoite", "type": "regex", "pattern": "uachtar reoite"}]},
-    {"npc": "Seo daoibh. An mbeidh aon rud eile uaibh?", "npcEn": "Here you are. Will you want anything else?", "intent": "Say no, and ask for the bill.", "accept": ["Ní bheidh, go raibh maith agat. An bille, le do thoil.", "Ní bheidh. An bhféadfainn an bille a fháil?", "Ní bheidh aon rud eile uainn. Ba mhaith linn an bille anois."], "require": [{"label": "Say no: ní bheidh", "type": "regex", "pattern": "ní bheidh|níl|dada|sin é"}, {"label": "Ask for the bill", "type": "regex", "pattern": "bille"}]},
-    {"npc": "Cinnte. An roinnfidh sibh é?", "npcEn": "Certainly. Will you split it?", "intent": "Say no, that you'll pay for it, and that the meal was very tasty.", "accept": ["Ní roinnfimid. Íocfaidh mise as. Bhí an béile an-bhlasta.", "Ní roinnfimid é, íocfaidh mise. Bhí an bia ar fheabhas.", "Ní roinnfidh. Íocfaidh mé féin as an mbéile. Bhí sé an-bhlasta ar fad."], "require": [{"label": "Say you'll pay: íocfaidh", "type": "regex", "pattern": "íocfa|íocaim|íoc mise"}, {"label": "Say the meal was good", "type": "regex", "pattern": "bhlasta|blasta|fheabhas|thar barr|go hálainn|go deas|an-mhaith|iontach|taitin"}]}
+    {
+     "npc": "Fáilte romhaibh. An bhfuil bord in áirithe agaibh?",
+     "npcEn": "Welcome. Have you booked a table?",
+     "intent": "Say no, and ask for a table for two.",
+     "accept": [
+      "Níl, ach ba mhaith linn bord do bheirt, le do thoil.",
+      "Níl. An mbeadh bord do bheirt agaibh?",
+      "Níl, faraor. An bhféadfá bord do bheirt a thabhairt dúinn?"
+     ],
+     "require": [
+      {
+       "label": "Say no: níl",
+       "type": "contains",
+       "any": [
+        "níl"
+       ]
+      },
+      {
+       "label": "For two: do bheirt",
+       "type": "regex",
+       "pattern": "do bheirt|dúinn beirt|don bheirt"
+      }
+     ]
+    },
+    {
+     "npc": "Cinnte. Tá bord ag an bhfuinneog. An bhfuil sibh réidh le hordú?",
+     "npcEn": "Certainly. There's a table at the window. Are you ready to order?",
+     "intent": "Say not yet, and ask what she would recommend.",
+     "accept": [
+      "Níl fós. Cad a mholfá dúinn?",
+      "Nílimid réidh fós. Cad a mholfá?",
+      "Níl go fóill. Céard a mholfá dúinn?"
+     ],
+     "require": [
+      {
+       "label": "Say not yet",
+       "type": "regex",
+       "pattern": "níl|fós|go fóill"
+      },
+      {
+       "label": "Ask what she would recommend: mholfá",
+       "type": "regex",
+       "pattern": "mholf|bhféadfá"
+      }
+     ]
+    },
+    {
+     "npc": "Mholfainn an bradán. Tá sé ar fheabhas inniu.",
+     "npcEn": "I'd recommend the salmon. It's excellent today.",
+     "intent": "Order the salmon without pepper, and something to drink.",
+     "accept": [
+      "Beidh an bradán agam, gan phiobar, agus gloine fíona, le do thoil.",
+      "Ba mhaith liom an bradán, gan phiobar, agus uisce mianraí, le do thoil.",
+      "Íosfaidh mé an bradán gan phiobar, agus ólfaidh mé uisce."
+     ],
+     "require": [
+      {
+       "label": "Order the salmon",
+       "type": "regex",
+       "pattern": "bradán"
+      },
+      {
+       "label": "Without pepper: gan phiobar",
+       "type": "regex",
+       "pattern": "gan (aon )?ph?h?iobar"
+      },
+      {
+       "label": "Something to drink",
+       "type": "regex",
+       "pattern": "uisce|fíon|beoir|bheoir|tae|caife|sú|deoch"
+      }
+     ]
+    },
+    {
+     "npc": "Go breá. Seo duit. An bhfuil gach rud ceart go leor?",
+     "npcEn": "Great. Here you are. Is everything all right?",
+     "intent": "Say you're sorry, but the salmon is cold.",
+     "accept": [
+      "Tá brón orm, ach tá an bradán fuar.",
+      "Gabh mo leithscéal, ach tá an t-iasc fuar.",
+      "Tá brón orm, ach níl an bradán te."
+     ],
+     "require": [
+      {
+       "label": "Say sorry",
+       "type": "regex",
+       "pattern": "brón|leithscéal|oth liom"
+      },
+      {
+       "label": "Say it's cold",
+       "type": "regex",
+       "pattern": "fuar|níl[^.]*te\\b"
+      }
+     ]
+    },
+    {
+     "npc": "Ó, tá brón orm. Bhí sé te sa chistin.",
+     "npcEn": "Oh, I'm sorry. It was hot in the kitchen.",
+     "intent": "Ask if she could change it.",
+     "accept": [
+      "An bhféadfá é a athrú, le do thoil?",
+      "An athrófá é, le do thoil?",
+      "An bhféadfá ceann te a thabhairt dom?"
+     ],
+     "require": [
+      {
+       "label": "Ask: an bhféadfá or another conditional",
+       "type": "regex",
+       "pattern": "bhféadf|athróf|dtabharf|mbeadh|b'fhéidir|an féidir"
+      }
+     ]
+    },
+    {
+     "npc": "D'fhéadfainn, cinnte. Seo bradán eile, agus ní íocfaidh tú as. Ar mhaith libh milseog?",
+     "npcEn": "I could, certainly. Here's another salmon, and you won't pay for it. Would you like dessert?",
+     "intent": "Thank her, and order strawberries and ice cream.",
+     "accept": [
+      "Go raibh míle maith agat. Beidh sútha talún agus uachtar reoite agam.",
+      "Ba mhaith, go raibh maith agat. Ba mhaith liom sútha talún agus uachtar reoite.",
+      "Tá tú an-chineálta. Sútha talún agus uachtar reoite, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Thank her",
+       "type": "regex",
+       "pattern": "maith agat|buíochas|buíoch|chineálta"
+      },
+      {
+       "label": "Strawberries: sútha talún",
+       "type": "regex",
+       "pattern": "sútha talún"
+      },
+      {
+       "label": "Ice cream: uachtar reoite",
+       "type": "regex",
+       "pattern": "uachtar reoite"
+      }
+     ]
+    },
+    {
+     "npc": "Seo daoibh. An mbeidh aon rud eile uaibh?",
+     "npcEn": "Here you are. Will you want anything else?",
+     "intent": "Say no, and ask for the bill.",
+     "accept": [
+      "Ní bheidh, go raibh maith agat. An bille, le do thoil.",
+      "Ní bheidh. An bhféadfainn an bille a fháil?",
+      "Ní bheidh aon rud eile uainn. Ba mhaith linn an bille anois."
+     ],
+     "require": [
+      {
+       "label": "Say no: ní bheidh",
+       "type": "regex",
+       "pattern": "ní bheidh|níl|dada|sin é"
+      },
+      {
+       "label": "Ask for the bill",
+       "type": "regex",
+       "pattern": "bille"
+      }
+     ]
+    },
+    {
+     "npc": "Cinnte. An roinnfidh sibh é?",
+     "npcEn": "Certainly. Will you split it?",
+     "intent": "Say no, that you'll pay for it, and that the meal was very tasty.",
+     "accept": [
+      "Ní roinnfimid. Íocfaidh mise as. Bhí an béile an-bhlasta.",
+      "Ní roinnfimid é, íocfaidh mise. Bhí an bia ar fheabhas.",
+      "Ní roinnfidh. Íocfaidh mé féin as an mbéile. Bhí sé an-bhlasta ar fad."
+     ],
+     "require": [
+      {
+       "label": "Say you'll pay: íocfaidh",
+       "type": "regex",
+       "pattern": "íocfa|íocaim|íoc mise"
+      },
+      {
+       "label": "Say the meal was good",
+       "type": "regex",
+       "pattern": "bhlasta|blasta|fheabhas|thar barr|go hálainn|go deas|an-mhaith|iontach|taitin"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -782,12 +3260,138 @@
    "title": "Eating out and going away",
    "brief": "Talk about food and holidays, real and imagined. Say two to four sentences each time.",
    "prompts": [
-    {"x": "Cad a d'ordófá sa bhialann is fearr leat?", "en": "What would you order in your favourite restaurant?", "s": "Máire", "hints": ["d'ordóinn", "mar réamhchúrsa", "don mhilseog"], "model": [{"x": "D'ordóinn anraith glasraí mar réamhchúrsa, agus ansin stobhach uaineola.", "en": "I'd order vegetable soup as a starter, and then lamb stew."}, {"x": "Ní ólfainn fíon, mar bheadh orm tiomáint abhaile.", "en": "I wouldn't drink wine, because I'd have to drive home."}, {"x": "Don mhilseog bhlaisfinn an phióg úll.", "en": "For dessert I'd taste the apple pie."}]},
-    {"x": "Ar chuir tú bia ar ais riamh i mbialann?", "en": "Have you ever sent food back in a restaurant?", "s": "Seán", "hints": ["bhí an ... fuar", "níor ordaigh mé é", "an bhféadfá"], "model": [{"x": "Chuir, uair amháin, mar bhí an sicín fuar.", "en": "Yes, once, because the chicken was cold."}, {"x": "Bhí náire orm, ach bhí an freastalaí an-chineálta.", "en": "I was embarrassed, but the waiter was very kind."}, {"x": "Thug sé pláta eile dom, agus níor íoc mé as.", "en": "He gave me another plate, and I didn't pay for it."}]},
-    {"x": "Cá gcaithfeá mí shaor?", "en": "Where would you spend a free month?", "s": "Máire", "hints": ["chaithfinn", "d'fhanfainn", "bheadh"], "model": [{"x": "Chaithfinn an mhí i dteach beag in aice leis an bhforaois.", "en": "I'd spend the month in a little house beside the forest."}, {"x": "Shiúlfainn gach maidin, agus léifinn cois tine san oíche.", "en": "I'd walk every morning, and I'd read by the fire at night."}]},
-    {"x": "Arbh fhearr leat puball, carbhán nó óstán, agus cén fáth?", "en": "Would you prefer a tent, a caravan or a hotel, and why?", "s": "Seán", "hints": ["b'fhearr liom", "chosnódh", "ní oirfeadh"], "model": [{"x": "B'fhearr liom carbhán, mar bheadh cistin againn ann.", "en": "I'd prefer a caravan, because we'd have a kitchen in it."}, {"x": "Ní oirfeadh puball dom: ní chodlóinn néal.", "en": "A tent wouldn't suit me: I wouldn't sleep a wink."}, {"x": "Bheadh óstán go deas, ach chosnódh sé an iomarca.", "en": "A hotel would be nice, but it would cost too much."}]},
-    {"x": "Cad a d'ullmhófá d'aoi nach n-itheann feoil?", "en": "What would you prepare for a guest who doesn't eat meat?", "s": "Máire", "hints": ["d'ullmhóinn", "cheannóinn", "gan"], "model": [{"x": "D'ullmhóinn cóilis agus pónairí le hanlann gairleoige.", "en": "I'd prepare cauliflower and beans with garlic sauce."}, {"x": "Cheannóinn arán maith agus cáis Fhrancach freisin.", "en": "I'd buy good bread and French cheese too."}]},
-    {"x": "Cad a d'athrófá i do chuid laethanta saoire?", "en": "What would you change about your holidays?", "s": "Seán", "hints": ["d'athróinn", "bheadh", "mo scíth a ligean"], "model": [{"x": "Bheidís níos faide, ar ndóigh.", "en": "They'd be longer, of course."}, {"x": "Agus d'fhágfainn an fón sa bhaile, mar ní ligim mo scíth i gceart riamh.", "en": "And I'd leave the phone at home, because I never rest properly."}]}
+    {
+     "x": "Cad a d'ordófá sa bhialann is fearr leat?",
+     "en": "What would you order in your favourite restaurant?",
+     "s": "Máire",
+     "hints": [
+      "d'ordóinn",
+      "mar réamhchúrsa",
+      "don mhilseog"
+     ],
+     "model": [
+      {
+       "x": "D'ordóinn anraith glasraí mar réamhchúrsa, agus ansin stobhach uaineola.",
+       "en": "I'd order vegetable soup as a starter, and then lamb stew."
+      },
+      {
+       "x": "Ní ólfainn fíon, mar bheadh orm tiomáint abhaile.",
+       "en": "I wouldn't drink wine, because I'd have to drive home."
+      },
+      {
+       "x": "Don mhilseog bhlaisfinn an phióg úll.",
+       "en": "For dessert I'd taste the apple pie."
+      }
+     ]
+    },
+    {
+     "x": "Ar chuir tú bia ar ais riamh i mbialann?",
+     "en": "Have you ever sent food back in a restaurant?",
+     "s": "Seán",
+     "hints": [
+      "bhí an ... fuar",
+      "níor ordaigh mé é",
+      "an bhféadfá"
+     ],
+     "model": [
+      {
+       "x": "Chuir, uair amháin, mar bhí an sicín fuar.",
+       "en": "Yes, once, because the chicken was cold."
+      },
+      {
+       "x": "Bhí náire orm, ach bhí an freastalaí an-chineálta.",
+       "en": "I was embarrassed, but the waiter was very kind."
+      },
+      {
+       "x": "Thug sé pláta eile dom, agus níor íoc mé as.",
+       "en": "He gave me another plate, and I didn't pay for it."
+      }
+     ]
+    },
+    {
+     "x": "Cá gcaithfeá mí shaor?",
+     "en": "Where would you spend a free month?",
+     "s": "Máire",
+     "hints": [
+      "chaithfinn",
+      "d'fhanfainn",
+      "bheadh"
+     ],
+     "model": [
+      {
+       "x": "Chaithfinn an mhí i dteach beag in aice leis an bhforaois.",
+       "en": "I'd spend the month in a little house beside the forest."
+      },
+      {
+       "x": "Shiúlfainn gach maidin, agus léifinn cois tine san oíche.",
+       "en": "I'd walk every morning, and I'd read by the fire at night."
+      }
+     ]
+    },
+    {
+     "x": "Arbh fhearr leat puball, carbhán nó óstán, agus cén fáth?",
+     "en": "Would you prefer a tent, a caravan or a hotel, and why?",
+     "s": "Seán",
+     "hints": [
+      "b'fhearr liom",
+      "chosnódh",
+      "ní oirfeadh"
+     ],
+     "model": [
+      {
+       "x": "B'fhearr liom carbhán, mar bheadh cistin againn ann.",
+       "en": "I'd prefer a caravan, because we'd have a kitchen in it."
+      },
+      {
+       "x": "Ní oirfeadh puball dom: ní chodlóinn néal.",
+       "en": "A tent wouldn't suit me: I wouldn't sleep a wink."
+      },
+      {
+       "x": "Bheadh óstán go deas, ach chosnódh sé an iomarca.",
+       "en": "A hotel would be nice, but it would cost too much."
+      }
+     ]
+    },
+    {
+     "x": "Cad a d'ullmhófá d'aoi nach n-itheann feoil?",
+     "en": "What would you prepare for a guest who doesn't eat meat?",
+     "s": "Máire",
+     "hints": [
+      "d'ullmhóinn",
+      "cheannóinn",
+      "gan"
+     ],
+     "model": [
+      {
+       "x": "D'ullmhóinn cóilis agus pónairí le hanlann gairleoige.",
+       "en": "I'd prepare cauliflower and beans with garlic sauce."
+      },
+      {
+       "x": "Cheannóinn arán maith agus cáis Fhrancach freisin.",
+       "en": "I'd buy good bread and French cheese too."
+      }
+     ]
+    },
+    {
+     "x": "Cad a d'athrófá i do chuid laethanta saoire?",
+     "en": "What would you change about your holidays?",
+     "s": "Seán",
+     "hints": [
+      "d'athróinn",
+      "bheadh",
+      "mo scíth a ligean"
+     ],
+     "model": [
+      {
+       "x": "Bheidís níos faide, ar ndóigh.",
+       "en": "They'd be longer, of course."
+      },
+      {
+       "x": "Agus d'fhágfainn an fón sa bhaile, mar ní ligim mo scíth i gceart riamh.",
+       "en": "And I'd leave the phone at home, because I never rest properly."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -797,13 +3401,33 @@
    "title": "Thanks for the dinner",
    "prompt": "A friend made a birthday dinner for you. Write an e-mail: say thanks, say what you liked best, and invite your friend to something. 45 to 55 words.",
    "minWords": 45,
-   "maxWords": 60,
-   "plan": ["Thanks", "What you liked best", "An invitation with would"],
+   "maxWords": 55,
+   "plan": [
+    "Thanks",
+    "What you liked best",
+    "An invitation with would"
+   ],
    "checks": [
-    {"label": "At least 45 words", "type": "minWords", "n": 45},
-    {"label": "Say thanks", "type": "regex", "pattern": "maith agat|maith agaibh|buíoch"},
-    {"label": "Say what you liked", "type": "regex", "pattern": "thaitin|is breá|ba bhreá|is fearr|ar fheabhas|thar barr|blasta|álainn|bhain mé"},
-    {"label": "Invite with would: an dtaitneodh, an mbeadh, an oirfeadh, ar mhaith", "type": "regex", "pattern": "dtaitneodh|mbeadh|mbeifeá|oirfeadh|ar mhaith|arbh|ba bhreá liom|dtiocfá|bhféadf"}
+    {
+     "label": "At least 45 words",
+     "type": "minWords",
+     "n": 45
+    },
+    {
+     "label": "Say thanks",
+     "type": "regex",
+     "pattern": "maith agat|maith agaibh|buíoch"
+    },
+    {
+     "label": "Say what you liked",
+     "type": "regex",
+     "pattern": "thaitin|is breá|ba bhreá|is fearr|ar fheabhas|thar barr|blasta|álainn|bhain mé"
+    },
+    {
+     "label": "Invite with would: an dtaitneodh, an mbeadh, an oirfeadh, ar mhaith",
+     "type": "regex",
+     "pattern": "dtaitneodh|mbeadh|mbeifeá|oirfeadh|ar mhaith|arbh|ba bhreá liom|dtiocfá|bhféadf"
+    }
    ],
    "model": "A Áine, a chara, go raibh míle maith agat as an dinnéar lá mo bhreithe. Bhí an stobhach ar fheabhas, ach thaitin an phióg go mór liom! An mbeadh suim agat i gceolchoirm Dé Sathairn? Bheadh lón againn ar dtús, agus d'íocfainn féin as. An oirfeadh sé duit? Slán go fóill, Nina"
   },
@@ -813,40 +3437,272 @@
    "prompt": "Write a review of a meal in a restaurant: the place, the food, the service, the price, and whether you'd go back. About 120 words.",
    "minWords": 100,
    "maxWords": 170,
-   "plan": ["The place and who was with you", "The food, good and bad", "The service and the price", "Would you go back, and what you'd change"],
+   "plan": [
+    "The place and who was with you",
+    "The food, good and bad",
+    "The service and the price",
+    "Would you go back, and what you'd change"
+   ],
    "checks": [
-    {"label": "At least 100 words", "type": "minWords", "n": 100},
-    {"label": "The place", "type": "regex", "pattern": "bialann|bhialann|mbialann|chaife|caife|café|óstán|óstáin"},
-    {"label": "Something good", "type": "regex", "pattern": "fheabhas|thar barr|blasta|bhlasta|go deas|álainn|taitin|iontach|den scoth"},
-    {"label": "Something with ró or an iomarca", "type": "regex", "pattern": "\\bró|iomarca"},
-    {"label": "The service or the price", "type": "regex", "pattern": "freastalaí|fhreastalaí|bhfreastalaí|euro|chosain|praghas|bille|íoc"},
-    {"label": "Would you go back: a verb in the conditional", "type": "regex", "pattern": "fainn|finn|óinn|eoinn|bheinn|rachainn|mbeadh|bheadh|fhillf|oirfeadh|mholf|ba bhreá|ba mhaith|b'fhearr"}
+    {
+     "label": "At least 100 words",
+     "type": "minWords",
+     "n": 100
+    },
+    {
+     "label": "The place",
+     "type": "regex",
+     "pattern": "bialann|bhialann|mbialann|chaife|caife|café|óstán|óstáin"
+    },
+    {
+     "label": "Something good",
+     "type": "regex",
+     "pattern": "fheabhas|thar barr|blasta|bhlasta|go deas|álainn|taitin|iontach|den scoth"
+    },
+    {
+     "label": "Something with ró or an iomarca",
+     "type": "regex",
+     "pattern": "\\bró|iomarca"
+    },
+    {
+     "label": "The service or the price",
+     "type": "regex",
+     "pattern": "freastalaí|fhreastalaí|bhfreastalaí|euro|chosain|praghas|bille|íoc"
+    },
+    {
+     "label": "Would you go back: a verb in the conditional",
+     "type": "regex",
+     "pattern": "fainn|finn|óinn|eoinn|bheinn|rachainn|mbeadh|bheadh|fhillf|oirfeadh|mholf|ba bhreá|ba mhaith|b'fhearr"
+    }
    ],
    "model": "Chuaigh mé go dtí bialann Iodálach i lár na cathrach Dé hAoine, in éineacht le mo mhuintir. Bhí bord do chúigear againn ag an bhfuinneog. Tá an áit teolaí, ach tá na cathaoireacha róchrua. Mar réamhchúrsa bhí anraith glasraí agam, agus bhí sé ar fheabhas. Ansin d'ordaigh mé iasc le hanlann gairleoige. Bhí an t-iasc bruite i gceart, ach bhí an iomarca salainn san anlann. Bhí an freastalaí cairdiúil, agus d'athraigh sé pláta mo mháthar gan focal a rá. Bhí an t-uachtar reoite thar barr. Chosain an béile céad euro, agus níl sé sin ródhaor. An bhfillfinn? D'fhillfinn, cinnte, ach d'ordóinn an sicín, agus mholfainn don úinéir cathaoireacha nua a cheannach. Thaitneodh an áit le daoine óga."
   }
  ],
  "test": [
-  {"kind": "choose", "q": "I would leave the stew here.", "options": ["Fhágfainn an stobhach anseo.", "D'fhágfainn mé an stobhach anseo.", "D'fhágfainn an stobhach anseo."], "answer": 2, "why": "F takes d' and séimhiú, and fainn already says I.", "lesson": "b1-08-l1"},
-  {"kind": "choose", "q": "They wouldn't speak to us.", "options": ["Ní labhróidís linn.", "Ní labhróidh linn.", "Níor labhróidís linn."], "answer": 0, "why": "They would is óidís, with ní.", "lesson": "b1-08-l1"},
-  {"kind": "choose", "q": "Would you drink whiskey?", "options": ["An d'ólfá fuisce?", "An ólfá fuisce?", "An n-ólfá fuisce?"], "answer": 1, "why": "Nothing before a vowel after an.", "lesson": "b1-08-l1"},
-  {"kind": "choose", "q": "We'd be late.", "options": ["Bheinn muid déanach.", "Beimis déanach.", "Bheimis déanach."], "answer": 2, "why": "We would be: bheimis.", "lesson": "b1-08-l2"},
-  {"kind": "choose", "q": "A caravan would suit her.", "options": ["D'oirfeadh carbhán di.", "D'oirfeadh sí carbhán.", "D'oirfeadh carbhán léi."], "answer": 0, "why": "To suit someone: oir do.", "lesson": "b1-08-l2"},
-  {"kind": "choose", "q": "You want more time. What do you say?", "options": ["Theastóinn níos mó ama.", "Theastódh níos mó ama uaim.", "Theastódh níos mó ama orm."], "answer": 1, "why": "What you need comes first, then uaim.", "lesson": "b1-08-l2"},
-  {"kind": "choose", "q": "too salty", "options": ["ró goirt", "ró-ghoirt", "róghoirt"], "answer": 2, "why": "Ró joins the word and puts séimhiú on g.", "lesson": "b1-08-l3"},
-  {"kind": "choose", "q": "The waiter has brought you the wrong dish. What do you say?", "options": ["Níor ordaigh mé é seo.", "Níor d'ordaigh mé é seo.", "Ní ordaigh mé é seo."], "answer": 0, "why": "Níor, with no d'.", "lesson": "b1-08-l3"},
-  {"kind": "gap", "q": "___ an doras dúinn. (oscail, siad)", "x": "D'osclóidís", "alts": ["D'osclódh siad"], "en": "They would open the door for us.", "why": "The stem is oscló, with d' before a vowel.", "lesson": "b1-08-l1"},
-  {"kind": "gap", "q": "Ní ___ muiceoil. (ceannaigh, mé)", "x": "cheannóinn", "en": "I wouldn't buy pork.", "why": "Ní puts séimhiú on c.", "lesson": "b1-08-l1"},
-  {"kind": "gap", "q": "An ___ ag an bhfuinneog? (suigh, tú)", "x": "suífeá", "en": "Would you sit at the window?", "why": "The stem is suí, and s doesn't change after an.", "lesson": "b1-08-l1"},
-  {"kind": "gap", "q": "Nach ___ sé fionnuar san uaimh? (bí)", "x": "mbeadh", "en": "Wouldn't it be cool in the cave?", "why": "Nach puts urú on b.", "lesson": "b1-08-l2"},
-  {"kind": "gap", "q": "Mholfainn ___ dul ann ar an tram. (them)", "x": "dóibh", "en": "I'd advise them to go there on the tram.", "why": "To advise someone: mol do.", "lesson": "b1-08-l2"},
-  {"kind": "gap", "q": "Bhí an bheoir agus an cháis ___ go deas. (Francach)", "x": "Fhrancach", "en": "The beer and the French cheese were nice.", "why": "Cáis is feminine.", "lesson": "b1-08-l3"},
-  {"kind": "gap", "q": "Cé a d'íoc ___ na criospaí?", "x": "as", "alts": ["ar"], "en": "Who paid for the crisps?", "why": "To pay for is íoc as.", "lesson": "b1-08-l3"},
-  {"kind": "type", "en": "We would share the bill.", "x": "Roinnfimis an bille.", "alts": ["Roinnfeadh muid an bille."], "why": "We would is fimis after a slender end.", "lesson": "b1-08-l1"},
-  {"kind": "type", "en": "She would have to stay overnight.", "x": "Chaithfeadh sí fanacht thar oíche.", "alts": ["Bheadh uirthi fanacht thar oíche."], "why": "She would have to: chaithfeadh sí or bheadh uirthi.", "lesson": "b1-08-l2"},
-  {"kind": "type", "en": "How much would the holiday cost?", "x": "Cé mhéad a chosnódh an tsaoire?", "alts": ["Cá mhéad a chosnódh an tsaoire?", "Cé mhéid a chosnódh an tsaoire?"], "why": "Cosnóidh, chosnódh.", "lesson": "b1-08-l2"},
-  {"kind": "type", "en": "I'm sorry, but the meat is burnt.", "x": "Tá brón orm, ach tá an fheoil dóite.", "alts": ["Gabh mo leithscéal, ach tá an fheoil dóite."], "why": "Feoil is feminine: an fheoil.", "lesson": "b1-08-l3"},
-  {"kind": "order", "en": "The children would enjoy the ice cream.", "x": "Thaitneodh an t-uachtar reoite leis na páistí.", "why": "The thing first, then le and the person.", "lesson": "b1-08-l2"},
-  {"kind": "fix", "bad": "Ba mhaith liom blais an t-anlann.", "x": "Ba mhaith liom an t-anlann a bhlaiseadh.", "alts": ["Ba mhaith liom blaiseadh den anlann."], "en": "I'd like to taste the sauce.", "why": "The thing first, then a + verbal noun.", "lesson": "b1-08-l1"},
-  {"kind": "fix", "bad": "Tá an phióg an milis.", "x": "Tá an phióg an-mhilis.", "en": "The pie is very sweet.", "why": "Very is an with a hyphen, and séimhiú on m.", "lesson": "b1-08-l3"}
+  {
+   "kind": "choose",
+   "q": "I would leave the stew here.",
+   "options": [
+    "Fhágfainn an stobhach anseo.",
+    "D'fhágfainn mé an stobhach anseo.",
+    "D'fhágfainn an stobhach anseo."
+   ],
+   "answer": 2,
+   "why": "F takes d' and séimhiú, and fainn already says I.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "They wouldn't speak to us.",
+   "options": [
+    "Ní labhróidís linn.",
+    "Ní labhróidh linn.",
+    "Níor labhróidís linn."
+   ],
+   "answer": 0,
+   "why": "They would is óidís, with ní.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Would you drink whiskey?",
+   "options": [
+    "An d'ólfá fuisce?",
+    "An ólfá fuisce?",
+    "An n-ólfá fuisce?"
+   ],
+   "answer": 1,
+   "why": "Nothing before a vowel after an.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "We'd be late.",
+   "options": [
+    "Bheinn muid déanach.",
+    "Beimis déanach.",
+    "Bheimis déanach."
+   ],
+   "answer": 2,
+   "why": "Bheimis means we would be.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "A caravan would suit her.",
+   "options": [
+    "D'oirfeadh carbhán di.",
+    "D'oirfeadh sí carbhán.",
+    "D'oirfeadh carbhán léi."
+   ],
+   "answer": 0,
+   "why": "Oir do means to suit someone.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "You want more time. What do you say?",
+   "options": [
+    "Theastóinn níos mó ama.",
+    "Theastódh níos mó ama uaim.",
+    "Theastódh níos mó ama orm."
+   ],
+   "answer": 1,
+   "why": "What you need comes first, then uaim.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "too salty",
+   "options": [
+    "ró goirt",
+    "ró-ghoirt",
+    "róghoirt"
+   ],
+   "answer": 2,
+   "why": "Ró joins the word and puts séimhiú on g.",
+   "lesson": "b1-08-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "The waiter has brought you the wrong dish. What do you say?",
+   "options": [
+    "Níor ordaigh mé é seo.",
+    "Níor d'ordaigh mé é seo.",
+    "Ní ordaigh mé é seo."
+   ],
+   "answer": 0,
+   "why": "Níor, with no d'.",
+   "lesson": "b1-08-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "___ an doras dúinn. (oscail, siad)",
+   "x": "D'osclóidís",
+   "alts": [
+    "D'osclódh siad"
+   ],
+   "en": "They would open the door for us.",
+   "why": "The stem is oscló, with d' before a vowel.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Ní ___ muiceoil. (ceannaigh, mé)",
+   "x": "cheannóinn",
+   "en": "I wouldn't buy pork.",
+   "why": "Ní puts séimhiú on c.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "An ___ ag an bhfuinneog? (suigh, tú)",
+   "x": "suífeá",
+   "en": "Would you sit at the window?",
+   "why": "The stem is suí, and s doesn't change after an.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Nach ___ sé fionnuar san uaimh? (bí)",
+   "x": "mbeadh",
+   "en": "Wouldn't it be cool in the cave?",
+   "why": "Nach puts urú on b.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Mholfainn ___ dul ann ar an tram. (them)",
+   "x": "dóibh",
+   "en": "I'd advise them to go there on the tram.",
+   "why": "Mol do means to advise someone.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Bhí an bheoir agus an cháis ___ go deas. (Francach)",
+   "x": "Fhrancach",
+   "en": "The beer and the French cheese were nice.",
+   "why": "Cáis is feminine.",
+   "lesson": "b1-08-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Cé a d'íoc ___ na criospaí?",
+   "x": "as",
+   "alts": [
+    "ar"
+   ],
+   "en": "Who paid for the crisps?",
+   "why": "To pay for is íoc as.",
+   "lesson": "b1-08-l3"
+  },
+  {
+   "kind": "type",
+   "en": "We would share the bill.",
+   "x": "Roinnfimis an bille.",
+   "alts": [
+    "Roinnfeadh muid an bille."
+   ],
+   "why": "We would is fimis after a slender end.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "type",
+   "en": "She would have to stay overnight.",
+   "x": "Chaithfeadh sí fanacht thar oíche.",
+   "alts": [
+    "Bheadh uirthi fanacht thar oíche."
+   ],
+   "why": "She would have to: chaithfeadh sí or bheadh uirthi.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "type",
+   "en": "How much would the holiday cost?",
+   "x": "Cé mhéad a chosnódh an tsaoire?",
+   "alts": [
+    "Cá mhéad a chosnódh an tsaoire?",
+    "Cé mhéid a chosnódh an tsaoire?"
+   ],
+   "why": "Cosnóidh, chosnódh.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "type",
+   "en": "I'm sorry, but the meat is burnt.",
+   "x": "Tá brón orm, ach tá an fheoil dóite.",
+   "alts": [
+    "Gabh mo leithscéal, ach tá an fheoil dóite."
+   ],
+   "why": "Feoil is feminine: an fheoil.",
+   "lesson": "b1-08-l3"
+  },
+  {
+   "kind": "order",
+   "en": "The children would enjoy the ice cream.",
+   "x": "Thaitneodh an t-uachtar reoite leis na páistí.",
+   "why": "The thing first, then le and the person.",
+   "lesson": "b1-08-l2"
+  },
+  {
+   "kind": "fix",
+   "bad": "Ba mhaith liom blais an t-anlann.",
+   "x": "Ba mhaith liom an t-anlann a bhlaiseadh.",
+   "alts": [
+    "Ba mhaith liom blaiseadh den anlann."
+   ],
+   "en": "I'd like to taste the sauce.",
+   "why": "The thing first, then a + verbal noun.",
+   "lesson": "b1-08-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Tá an phióg an milis.",
+   "x": "Tá an phióg an-mhilis.",
+   "en": "The pie is very sweet.",
+   "why": "Very is an with a hyphen, and séimhiú on m.",
+   "lesson": "b1-08-l3"
+  }
  ]
 }

@@ -1797,7 +1797,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     ok(TCk.playedRounds() === 3 && TCk.due(T0) === true, 'not offered after never checking and 3 rounds');
     W.Shell.go();
     ok(has('arc-check').length === 1 && /Chequeo semanal/.test(STAGE.textContent), 'the board shows no check card when due');
-    ok(!!btn(/^Empezar · 3 min$/) && !!btn(/^Más tarde$/), 'the check card lacks its two buttons');
+    ok(!!btn(/^Empezar$/) && !!btn(/^Más tarde$/), 'the check card lacks its two buttons');
     const jIx = STAGE.all(n => true).indexOf(has('arc-jugar')[0]), cIx = STAGE.all(n => true).indexOf(has('arc-check')[0]),
       gIx = STAGE.all(n => true).indexOf(has('arc-grid')[0]);
     ok(cIx < jIx && jIx < gIx, 'the check card is not above Jugar');
@@ -1946,7 +1946,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
       }
     };
     W.Shell.go();
-    btn(/^Empezar · 3 min$/).click();
+    btn(/^Empezar$/).click();
     ok(has('arc-check-q').length === 1 && !has('g-secs').length, 'the check shows no question, or shows a clock');
     sweep(() => true);
     ok(/Tu chequeo/.test(STAGE.textContent) && has('arc-tchip').filter(c => c.getAttribute('data-s') === 'dominado').length === GI.tensesForBand('B1').length,
@@ -1966,7 +1966,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     reset();
     for (let i = 0; i < 3; i++) GS.record('verbos2:t', { score: 100, combo: 1, band: 'B1', run: 1, seen: 10, right: 7, ms: 60000 });
     W.Shell.go();
-    btn(/^Empezar · 3 min$/).click();
+    btn(/^Empezar$/).click();
     sweep(t => t === 'presente');
     ok(/Paramos en Pretérito/.test(STAGE.textContent), 'the stop is not explained');
     ok(!!btn(/^Mantener$/) && /encajas en A1/.test(STAGE.textContent), 'no Mantener / A1 suggestion');

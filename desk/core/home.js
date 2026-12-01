@@ -71,9 +71,17 @@
     var b0 = D.el('button', 'levelcard'); b0.type = 'button'; b0.appendChild(D.el('b', null, 'I am new to ' + D.lang.name)); b0.className += ' first'; b0.appendChild(D.el('span', 'muted', 'Start with the first lesson.')); b0.addEventListener('click', function () { startLevel(bands[0]); var n = D.nextStep(); if (n) D.go(D.stepHash(n.c.id, n.st)); else D.reroute(); }); g.appendChild(b0);
     if (bands.length > 1) {
       g.appendChild(D.el('p', 'muted', 'Or choose your level. You can change it later, and every lesson is open.'));
-      bands.slice(bands[0] === 'A1' ? 1 : 0).forEach(function (b) { var c = D.el('button', 'levelcard'); c.type = 'button'; c.appendChild(D.el('b', null, D.levelName(b))); c.appendChild(D.el('span', 'muted', (D.LEVELS[b] || ['', ''])[1])); c.addEventListener('click', function () { startLevel(b); D.reroute(); }); g.appendChild(c); });
+      bands.slice(bands[0] === 'A1' ? 1 : 0).forEach(function (b) { var c = D.el('button', 'levelcard'); c.type = 'button'; c.appendChild(D.el('b', null, D.levelName(b))); c.appendChild(D.el('span', 'muted', D.levelText(b))); c.addEventListener('click', function () { startLevel(b); D.reroute(); }); g.appendChild(c); });
+      g.appendChild(levelTests());
     } else { var l = D.el('a', 'btn', 'I know some already: let me choose a lesson'); l.href = '#/lessons'; l.addEventListener('click', function () { startLevel(bands[0]); }); g.appendChild(l); }
     host.appendChild(g);
+  }
+
+  /* not sure which level: the test of the last unit of each level */
+  function levelTests() {
+    var p = D.el('p', 'muted'), b = bandsOf(), n = 0; p.appendChild(document.createTextNode('Not sure? Try the test of the last unit of a level: '));
+    b.slice(0, -1).forEach(function (x) { var u = D.units(x).filter(function (c) { return !c.optional; }), c = u[u.length - 1], t = c && D.steps(c.id).filter(function (s) { return s.part === 'test'; })[0]; if (!t) return; if (n++) p.appendChild(document.createTextNode(', ')); var a = D.el('a', null, x); a.href = D.stepHash(c.id, t); p.appendChild(a); });
+    p.appendChild(document.createTextNode('. If you get most of it, start with the next level.')); if (!n) p.hidden = true; return p;
   }
 
   /* ---- lessons: the contents page ---- */
@@ -81,12 +89,12 @@
     var bands = bandsOf(), nx = D.nextStep(), b = bands.indexOf(args.id) >= 0 ? args.id : (nx ? nx.c.band : bands[0]), q = '';
     host.classList.add('wide'); host.appendChild(D.el('h1', null, 'Lessons'));
     host.appendChild(D.el('p', 'muted', 'Every unit and its lessons. Nothing is locked: open any one you like.'));
-    if (bands.length > 1) { var tabs = D.el('div', 'tabsbar'); tabs.setAttribute('role', 'tablist'); bands.forEach(function (x) { var t = D.el('button', null, D.levelName(x)); t.type = 'button'; t.setAttribute('role', 'tab'); t.setAttribute('aria-selected', x === b ? 'true' : 'false'); t.addEventListener('click', function () { D.go('#/lessons/' + x); }); tabs.appendChild(t); }); host.appendChild(tabs); }
-    var fi = D.el('input', 'field'); fi.type = 'search'; fi.placeholder = 'Filter these lessons, for example: past, por, directions'; fi.setAttribute('aria-label', 'Filter lessons'); fi.style.maxWidth = '460px'; host.appendChild(fi);
-    var body = D.el('div'); host.appendChild(body); fi.addEventListener('input', function () { q = fold(fi.value); draw(); });
+    if (bands.length > 1) { host.appendChild(levelTests()); var tabs = D.el('div', 'tabsbar'); tabs.setAttribute('role', 'tablist'); bands.forEach(function (x) { var t = D.el('button', null, D.levelName(x)); t.type = 'button'; t.setAttribute('role', 'tab'); t.setAttribute('aria-selected', x === b ? 'true' : 'false'); t.addEventListener('click', function () { D.go('#/lessons/' + x); }); tabs.appendChild(t); }); host.appendChild(tabs); }
+    var fi = D.el('input', 'field'); fi.type = 'search'; fi.placeholder = 'Filter these lessons, for example: ' + ({ es: 'past, por, directions', fr: 'past, gender, directions', nl: 'past, word order, directions', ru: 'genitive, aspect, directions', ar: 'past, plural, directions', ga: 'past, genitive, directions' }[D.lang.code] || 'past, directions'); fi.setAttribute('aria-label', 'Filter lessons'); fi.style.maxWidth = '460px'; host.appendChild(fi);
+    var body = D.el('div'); host.appendChild(body); var hits = null, turn = 0; fi.addEventListener('input', function () { q = fold(fi.value); var my = ++turn; D.search.lessonHits(fi.value).then(function (h) { if (my === turn) { hits = h; draw(); } }); });
     function fold(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); }
     function unit(c) {
-      var t = tally(c), ls = c.lessons.filter(function (l) { return !q || fold(l.title + ' ' + (l.te || '') + ' ' + c.title).indexOf(q) >= 0; }); if (q && !ls.length) return null;
+      var t = tally(c), ls = c.lessons.filter(function (l) { return !q || hits && hits[l.id] || fold(l.title + ' ' + (l.te || '') + ' ' + c.title).indexOf(q) >= 0; }); if (q && !ls.length) return null;
       var r = D.el('section', 'unitrow'), h = D.el('div', 'uhead'), a = D.el('a', 'utitle'); a.href = '#/ch/' + c.id; a.appendChild(D.el('span', 'tag', D.unitName(c))); a.appendChild(D.el('b', null, c.title)); h.appendChild(a);
       if (c.goal) h.appendChild(D.el('p', 'muted small', c.goal));
       var st = D.steps(c.id), ns = st.filter(function (s) { return s.part === 'story'; }).length, bits = [plural(c.lessons.length, 'lesson')]; if (ns) bits.push(plural(ns, 'story part')); var rest = st.length - c.lessons.length - ns; if (rest) bits.push(rest + ' more steps');
@@ -116,8 +124,14 @@
     D.PARTS.forEach(function (pt) {
       var its = st.filter(function (s) { return s.part === pt[0]; }); if (!its.length) return; var nd = its.filter(function (s) { return D.stepState(c.id, s) === 'done'; }).length;
       var sec = D.el('section', 'upart'), h = D.el('h2'); h.appendChild(document.createTextNode(D.partName(pt[0], c) + ' ')); h.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), nd + ' of ' + its.length)); sec.appendChild(h);
-      sec.appendChild(D.el('p', 'muted small', D.PARTWHAT[pt[0]].replace(/LANG/g, D.lang.name))); var ol = D.el('ol', 'steps'); its.forEach(function (s) { n++; ol.appendChild(stepRow(c, s, pt[0] === 'lesson' ? its.indexOf(s) + 1 : its.length > 1 ? its.indexOf(s) + 1 : '', next && s === next)); }); sec.appendChild(ol); host.appendChild(sec);
+      sec.appendChild(D.el('p', 'muted small', D.PARTWHAT[pt[0]].replace(/\ba LANG/g, (/^[AEIO]/.test(D.lang.name) ? 'an ' : 'a ') + D.lang.name).replace(/LANG/g, D.lang.name))); var ol = D.el('ol', 'steps'); its.forEach(function (s) { n++; ol.appendChild(stepRow(c, s, pt[0] === 'lesson' ? its.indexOf(s) + 1 : its.length > 1 ? its.indexOf(s) + 1 : '', next && s === next)); }); sec.appendChild(ol); host.appendChild(sec);
     });
+    var pap = args.ch.paper;
+    if (pap) {
+      var ps = D.el('section', 'upart'); ps.id = 'paper'; ps.appendChild(D.el('h2', null, pap.title)); ps.appendChild(D.el('p', null, pap.note));
+      var pl = D.el('ul', 'steps'); pap.parts.forEach(function (x) { var s = st.filter(function (z) { return z.part === x[2] && z.id === x[3]; })[0]; if (!s) return; var li = D.el('li', 'step ' + D.stepState(c.id, s)), a = D.el('a'); a.href = D.stepHash(c.id, s); a.appendChild(tick(D.stepState(c.id, s))); a.appendChild(D.el('span', 'no', '')); var t = D.el('span'); t.appendChild(D.el('b', null, x[0] + ': ')); t.appendChild(document.createTextNode(s.title)); t.appendChild(D.el('span', 'small muted', '  ' + x[1])); a.appendChild(t); li.appendChild(a); pl.appendChild(li); });
+      ps.appendChild(pl); host.appendChild(ps);
+    }
     var pending = c.lessons.filter(function (x) { return !D.isDone(c.id, 'lesson', x.id); }), know = D.el('div', 'row'); know.style.marginTop = '26px'; host.appendChild(know);
     function ask() {
       D.clear(know); if (!pending.length) return;

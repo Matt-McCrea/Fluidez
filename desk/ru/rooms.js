@@ -146,8 +146,8 @@
   }
 
   D.rooms = [
-    { id: 'cases', title: 'Cases', blurb: 'Any noun in all twelve forms, with the endings marked, or fill the table in yourself.', render: cases },
-    { id: 'aspect', title: 'Aspect pairs', blurb: 'Imperfective and perfective side by side, with the past and the future, and a fill-in mode for the perfective.', render: aspect },
-    { id: 'motion', title: 'Motion', blurb: 'Идти, ходить, ехать, ездить and their friends in one clickable table, with sentences from the practice app.', render: motion }
+    { id: 'cases', title: 'Cases', blurb: 'Any noun in all twelve forms, with the endings marked, or fill the table in yourself.', kw: ['cases', 'genitive', 'dative', 'accusative', 'instrumental', 'prepositional', 'declension', 'case practice'], render: cases },
+    { id: 'aspect', title: 'Aspect pairs', blurb: 'Imperfective and perfective side by side, with the past and the future, and a fill-in mode for the perfective.', kw: ['aspect', 'perfective', 'imperfective', 'verb pairs'], render: aspect },
+    { id: 'motion', title: 'Motion', blurb: 'Идти, ходить, ехать, ездить and their friends in one clickable table, with sentences from the practice app.', kw: ['verbs of motion', 'going', 'idti khodit', 'travel verbs'], render: motion }
   ];
 })();

@@ -101,6 +101,8 @@
     if (p.level) { h.appendChild(document.createTextNode(' ')); h.appendChild(D.el('span', 'tag', p.level)); }
     host.appendChild(h);
     if (p.short) { var box = D.el('div', 'panel gshortbox'); box.appendChild(D.el('p', null, p.short)); host.appendChild(box); }
+    var rooms = (D.rooms || []).filter(function (r) { return (r.pages || []).indexOf(p.id) >= 0; });
+    if (rooms.length) { var pr = D.el('p', 'small roomgram', 'Practise this: '); rooms.forEach(function (r, i) { if (i) pr.appendChild(document.createTextNode(' \u00B7 ')); var x = D.el('a', null, r.title); x.href = '#/practice/' + encodeURIComponent(r.id); pr.appendChild(x); }); host.appendChild(pr); }
     if (D.renderBlocks) { var body = blocksOf(p.blocks || []), heads = Array.prototype.filter.call(body.children, function (n) { return n.tagName === 'H2'; }); if (heads.length > 3) host.appendChild(jumps(heads)); host.appendChild(body); } else (p.blocks || []).forEach(function (b) { if (b.html) host.appendChild(D.html('p', null, b.html)); else if (b.text) host.appendChild(D.el('h2', null, b.text)); });
     if (p.tense || p.tenses || /tense/i.test(p._group || '')) miniBox(host, p);
     var ls = (p.lessons || []).map(chapterOf).filter(Boolean);

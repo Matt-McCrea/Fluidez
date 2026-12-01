@@ -65,5 +65,5 @@
     });
   }
 
-  D.rooms = [{ id: 'mixups', title: 'Mix-ups', blurb: 'Pairs Spanish learners confuse, like por and para, or es and está. Choose the word that fits the gap and see why.', render: mixups }];
+  D.rooms = [{ id: 'mixups', title: 'Mix-ups', blurb: 'Pairs Spanish learners confuse, like por and para, or es and está. Choose the word that fits the gap and see why.', kw: ['mix ups', 'confused words', 'por para', 'ser estar', 'mistakes', 'find the mistakes'], render: mixups }];
 })();

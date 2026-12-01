@@ -178,7 +178,7 @@
       var g = D.grade(u.inp.value, { x: u.it.x, alts: u.it.alts });
       set(u, g.ok ? 'good' : 'bad', g.ok ? (g.near ? g.note : 'Right. ' + (u.it.why || '')) : 'Not yet.');
     }
-    function show(u) { var g = u.inp.value.trim() && D.grade(u.inp.value, { x: u.it.x, alts: u.it.alts }); if (g && g.ok && !g.near) { chk(u); return; } set(u, '', ''); u.fb.innerHTML = tx('<b>' + esc(u.it.x) + '</b>') + (u.it.alts && u.it.alts.length ? ' ' + en('also ' + u.it.alts.map(function (a) { return tx(esc(a)); }).join(', ')) : '') + '. ' + esc(u.it.why || ''); }
+    function show(u) { var g = u.inp.value.trim() && D.grade(u.inp.value, { x: u.it.x, alts: u.it.alts }); if (g && g.ok && !g.near) { chk(u); return; } set(u, '', ''); u.fb.innerHTML = tx('<b>' + esc(u.it.x) + '</b>') + (u.it.alts && u.it.alts.length ? ' ' + en('also ' + u.it.alts.map(function (a) { return tx(esc(a)); }).join(', ')) : '') + (/[.?!]$/.test(u.it.x) ? ' ' : '. ') + esc(u.it.why || ''); }
     var row = D.el('div', 'row');
     row.appendChild(D.btn('Check', 'btn primary', function () { us.forEach(chk); })); row.appendChild(D.btn('Show answers', 'btn ghost', function () { us.forEach(show); })); if (again) row.appendChild(D.btn('New set', 'btn', again));
     host.appendChild(list); host.appendChild(row);
@@ -213,10 +213,15 @@
     var w = D.el('div', 'nounbox'), row = D.el('div', 'kit'), lab = D.el('label', 'sel'), inp = D.input({ label: label, value: start.ga }), sug = D.el('div', 'opts'); lab.appendChild(D.el('span', 'small muted', label)); lab.appendChild(inp); row.appendChild(lab);
     row.appendChild(D.btn('Another noun', 'btn', function () { var n = R.pick(pool); inp.value = n.ga; D.clear(sug); onPick(n); }));
     inp.addEventListener('input', function () {
-      D.clear(sug); var n = findNoun(inp.value); if (n && (!filter || filter(n))) onPick(n);
+      D.clear(sug); var n = findNoun(inp.value); if (n && filter && !filter(n)) n = null; onPick(n);
       var G = guess(inp.value).filter(function (g) { return g !== n && (!filter || filter(g)); });
       if (!n || G.some(function (g) { return GA().bare(g.ga) === GA().bare(inp.value); })) G.forEach(function (g) { var b = D.btn('', 'opt small', function () { inp.value = g.ga; D.clear(sug); onPick(g); }); b.innerHTML = tx(esc(g.ga)) + ' ' + en(esc(g.en)); sug.appendChild(b); });
       if (!n && !G.length && inp.value.trim()) sug.appendChild(D.el('p', 'small muted', 'That noun is not in the course’s list. Write the basic form, or its English.'));
+    });
+    /* Enter takes what is written, or else the first match (an English word too) */
+    inp.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return; e.preventDefault(); var n = findNoun(inp.value); if (n && filter && !filter(n)) n = null;
+      var g = n || guess(inp.value).filter(function (x) { return !filter || filter(x); })[0]; if (g) { inp.value = g.ga; D.clear(sug); onPick(g); }
     });
     w.appendChild(row); w.appendChild(sug); return w;
   }
@@ -279,7 +284,7 @@
       function draw() { D.clear(body); ({ see: see, fill: fill, of: of })[mode](); }
       function see() {
         var s = R.section(body, null, 'The genitive is the form for of: the colour of the house, dath an tí. Write a noun to see all its forms. What changes is marked.'), out = D.el('div');
-        s.appendChild(nounBox('Noun, in Irish or English', noun, pool, function (n) { noun = n; show(); })); s.appendChild(out);
+        s.appendChild(nounBox('Noun, in Irish or English', noun, pool, function (n) { if (!n) { D.clear(out); return; } noun = n; show(); })); s.appendChild(out);
         function show() {
           D.clear(out); var f = nForms(noun), rows = [], fm = FAMS.filter(function (x) { return x[4](noun); })[0];
           out.appendChild(D.html('p', 'big', tx('<b>' + esc(noun.ga) + '</b>') + ' <span class="muted">' + esc(noun.en) + ', ' + (noun.g === 'f' ? 'feminine' : 'masculine') + '</span>'));
@@ -310,7 +315,7 @@
         var s = R.section(body, 'Put two together', 'The first noun has no article: doras an tí, the door of the house. Only the second noun changes.'), out = D.el('div', 'rbox'), two = D.el('div', 'rows2');
         two.appendChild(nounBox('First noun', A1, pool, function (n) { A1 = n; show(); })); two.appendChild(nounBox('Of the', A2, pool, function (n) { A2 = n; show(); })); s.appendChild(two);
         s.appendChild(R.seg([['s', 'One'], ['p', 'Plural']], many, function (v) { many = v; show(); })); s.appendChild(out);
-        function show() { D.clear(out); if (many === 'p' && !A2.np) { out.appendChild(D.el('p', 'muted', A2.ga + ' has no plural in the list.')); return; } var r = ofPhrase([A1.ga, A2.ga, many, '']); out.appendChild(D.html('p', 'big', tx('<b>' + r.html + '</b>'))); out.appendChild(D.el('p', 'muted', A1.en + ' + of the ' + A2.en + (many === 'p' ? ' (plural)' : ''))); out.appendChild(D.el('p', null, r.why)); }
+        function show() { D.clear(out); if (!A1 || !A2) { out.appendChild(D.el('p', 'muted', 'Choose both nouns.')); return; } if (many === 'p' && !A2.np) { out.appendChild(D.el('p', 'muted', A2.ga + ' has no plural in the list.')); return; } var r = ofPhrase([A1.ga, A2.ga, many, '']); out.appendChild(D.html('p', 'big', tx('<b>' + r.html + '</b>'))); out.appendChild(D.el('p', 'muted', A1.en + ' + of the ' + A2.en + (many === 'p' ? ' (plural)' : ''))); out.appendChild(D.el('p', null, r.why)); }
         show();
         var t = R.section(body, 'Now you', 'Write the phrase in Irish.'), kind = 's', kit = D.el('div', 'kit'), box = D.el('div');
         kit.appendChild(R.seg([['s', 'Of the, one'], ['p', 'Of the, plural'], ['3', 'Three nouns'], ['mix', 'A mix']], kind, function (v) { kind = v; deal(); })); t.appendChild(kit); t.appendChild(box);
@@ -475,7 +480,7 @@
         ni.type = 'number'; ni.min = 1; ni.max = 1000; ni.value = num; ni.className = 'field'; lab.appendChild(D.el('span', 'small muted', 'Number')); lab.appendChild(ni); kit.appendChild(lab);
         kit.appendChild(D.btn('Another number', 'btn', function () { num = Math.random() < 0.5 ? 1 + Math.floor(Math.random() * 20) : 1 + Math.floor(Math.random() * 1000); ni.value = num; show(); }));
         s.appendChild(kit); ni.addEventListener('input', function () { var v = parseInt(ni.value, 10); if (v >= 1 && v <= 1000) { num = v; show(); } else { D.clear(out); out.appendChild(D.el('p', 'muted', 'Write a number from 1 to 1000.')); } });
-        s.appendChild(nounBox('Noun, in Irish or English', noun, things.concat(people), function (n) { noun = n; show(); }));
+        s.appendChild(nounBox('Noun, in Irish or English', noun, things.concat(people), function (n) { if (!n) { D.clear(out); return; } noun = n; show(); }));
         var q = D.el('div', 'opts'); q.appendChild(D.el('span', 'small muted', 'Often counted: ')); special.concat([BYN['lá'], BYN['duine'], BYN['bean'], BYN['cat']]).filter(Boolean).forEach(function (n) { var b = D.btn('', 'opt small', function () { noun = n; s.querySelector('.nounbox input').value = n.ga; show(); }); b.innerHTML = tx(esc(n.ga)) + ' ' + en(esc(n.en)); q.appendChild(b); }); s.appendChild(q);
         s.appendChild(out);
         function show() {
@@ -673,11 +678,25 @@
   }
   function strip(s) { return String(s).replace(/<[^>]+>/g, ''); }
   function parts(s) { return s.split(/\s*[,;]\s*|\?\s+/).map(function (x) { return x.replace(/[?.!]$/, '').toLowerCase(); }); }
+  /* what sort of thing a dialect form is, from its English: the wrong answers of a question are of the same sort */
+  function kind(r) {
+    var e = r.e;
+    if (r.h === 'In one passage' || /^the man/.test(e) || /\.$/.test(r.s)) return 'sentence';
+    if (/\?$/.test(e) || e === 'why') return 'question';
+    if (/^(I|you|he|she|we|they)\b/.test(e)) return 'person';
+    if (/^(that|who) |^not$|^didn/.test(e)) return 'clause';
+    if (/^(will|does|sees|gives|hear|return|begin|close|go|fail|look)\b/.test(e)) return 'verb';
+    if (/ing$/.test(e)) return 'verbal noun';
+    if (/^(to|at me|at them|at the|on|of|in the|under|about|through|between|like|except|home|us)\b/.test(e) || r.h === 'Prepositions') return 'preposition';
+    if (/^(difficult|fast|short|lazy|busy|suitable|able|very)/.test(e)) return 'adjective';
+    if (/^(also|at all|every|each|some|here)/.test(e)) return 'small word';
+    return 'noun';
+  }
   function dialects(host) {
     return D.script('data/grammar.js').then(function () {
       var A = dialectRows(), where = Object.create(null), mode = 'list', pr = 'Munster', bar = D.el('div', 'kit'), body = D.el('div');
       A.forEach(function (r) { parts(r.f).forEach(function (x) { (where[x] = where[x] || []).indexOf(r.pr) < 0 && where[x].push(r.pr); }); });
-      host.appendChild(D.html('p', 'note', 'These lists are for understanding. You will hear and read these forms; keep writing the standard. There is no sound in this room: our two voices speak the standard, and they can’t give you an accent. To hear people from the three provinces, use <a href="#/practice/real">Real Irish</a>.'));
+      host.appendChild(D.html('p', 'note', 'These forms are for recognising when you hear or read them; write the standard. The voices of the course speak the standard. To hear people from the three provinces, use <a href="#/practice/real">Real Irish</a>.'));
       host.appendChild(bar); host.appendChild(body);
       bar.appendChild(R.seg([['list', 'Read the lists'], ['match', 'What is it in the standard?'], ['where', 'Where is it from?']], mode, function (v) { mode = v; draw(); }));
       function prov(fn, all) { return R.seg((all ? [['all', 'All three']] : []).concat(DIA.map(function (d) { return [d[1], d[1] + ' (' + d[2] + ')']; })), pr, function (v) { pr = v; fn(); }); }
@@ -697,10 +716,11 @@
         var s = R.section(body, null, 'Choose the standard form that means the same.'); s.appendChild(prov(draw, true)); var box = D.el('div'); s.appendChild(box);
         function deal() {
           D.clear(box); var P = A.filter(function (r) { return (pr === 'all' || r.pr === pr) && !parts(r.f).some(function (x) { return parts(r.s).indexOf(x) >= 0; }); });
-          R.shuffle(P).slice(0, 8).forEach(function (r) {
-            var others = R.shuffle(A.filter(function (x) { return x.s !== r.s && x.e !== r.e && !parts(x.s).some(function (y) { return parts(r.s).indexOf(y) >= 0 || parts(r.f).indexOf(y) >= 0; }) && !parts(x.f).some(function (y) { return parts(r.f).indexOf(y) >= 0; }) && (x.h === r.h || Math.abs(x.s.length - r.s.length) < 5); })), opts = [r.s];
-            others.sort(function (a, b) { return (b.h === r.h) - (a.h === r.h); }).forEach(function (x) { if (opts.length < 4 && opts.indexOf(x.s) < 0) opts.push(x.s); });
-            var c = D.el('div', 'sortcard'); c.appendChild(D.html('p', 'big', tx(esc(r.f)) + (pr === 'all' ? ' ' + en(r.pr) : ''))); choose(c, R.shuffle(opts), function (o) { return o === r.s; }, r.s + ': ' + r.e + '.'); box.appendChild(c);
+          var dealt = 0; R.shuffle(P).forEach(function (r) {
+            if (dealt >= 8) return; var others = R.shuffle(A.filter(function (x) { return kind(x) === kind(r) && x.s !== r.s && x.e !== r.e && !parts(x.s).some(function (y) { return parts(r.s).indexOf(y) >= 0 || parts(r.f).indexOf(y) >= 0; }) && !parts(x.f).some(function (y) { return parts(r.f).indexOf(y) >= 0; }); })), opts = [r.s];
+            others.sort(function (a, b) { return Math.abs(a.s.length - r.s.length) - Math.abs(b.s.length - r.s.length); }).slice(0, 6).forEach(function (x) { if (opts.length < 4 && opts.indexOf(x.s) < 0) opts.push(x.s); });
+            if (opts.length < 3) return; dealt++;
+            var c = D.el('div', 'sortcard'); c.appendChild(D.html('p', 'big', tx(esc(r.f)) + (pr === 'all' ? ' ' + en(r.pr) : ''))); choose(c, R.shuffle(opts), function (o) { return o === r.s; }, D.dot(r.s + ': ' + r.e)); box.appendChild(c);
           });
           box.appendChild(D.btn('New set', 'btn', deal));
         }
@@ -712,7 +732,7 @@
           D.clear(box);
           R.shuffle(A.filter(function (r) { return r.h !== 'In one passage'; })).slice(0, 8).forEach(function (r) {
             var ok = []; parts(r.f).forEach(function (x) { where[x].forEach(function (y) { if (ok.indexOf(y) < 0) ok.push(y); }); });
-            var c = D.el('div', 'sortcard'); c.appendChild(D.html('p', 'big', tx(esc(r.f)) + ' ' + en(esc(r.e)))); choose(c, DIA.map(function (d) { return d[1]; }), function (o) { return ok.indexOf(o) >= 0; }, ok.join(' and ') + '. Standard: ' + r.s + '.'); box.appendChild(c);
+            var c = D.el('div', 'sortcard'); c.appendChild(D.html('p', 'big', tx(esc(r.f)) + ' ' + en(esc(r.e)))); choose(c, DIA.map(function (d) { return d[1]; }), function (o) { return ok.indexOf(o) >= 0; }, D.dot(ok.join(' and ') + '. Standard: ' + r.s)); box.appendChild(c);
           });
           box.appendChild(D.btn('New set', 'btn', deal));
         }
@@ -740,6 +760,10 @@
     ['In the middle (B1)', [
       ['https://snas.ie/snastv/', 'SnasTV', 'Lessons made from TG4 news and Ros na Rún, at B1, B2 and C1, from Maynooth University.', 'Do one worksheet. Watch before you read anything, then check yourself against it.'],
       ['https://www.rte.ie/gaeilge/', 'RTÉ Gaeilge', 'News and features to read, hear and watch.', 'Read the headlines. Choose one story and write who, where and how many.'],
+      ['https://www.rte.ie/radio/rnag/nuacht-a-haon/', 'Nuacht a hAon', 'The one o’clock news on Raidió na Gaeltachta: national, international and local.', 'Listen to the first two items. Write where each one happened and one number.'],
+      ['https://www.rte.ie/radio/rnag/beo-ar-eigean/', 'Beo ar Éigean', 'A podcast on Raidió na Gaeltachta: three friends talk about everyday life.', 'Listen to the start of one episode. Write the topic and what each friend thinks of it.'],
+      ['https://www.newstalk.com/podcasts/splanc', 'Splanc', 'Newstalk’s Irish language show: interviews and people’s stories.', 'Choose one interview. Write who the guest is and three things the guest says.'],
+      ['https://raidiofailte.com/', 'Raidió Fáilte', 'The Irish language station in Belfast: music and talk.', 'Listen to one talk item. Write down the topic and three words you know.'],
       ['https://www.raidionalife.ie/', 'Raidió na Life', 'A Dublin station, with many speakers who learned Irish.', 'Listen to one talk item. Write down the topic and three facts.'],
       ['https://letslearnirish.com/articles/best-irish-podcasts/', 'A list of podcasts in Irish', 'Let’s Learn Irish says what each one is about.', 'Choose one. Listen to the first part twice before you look anything up.'],
       ['https://www.ceimaraghaidh.ie/', 'Céim ar Aghaidh', 'Units of grammar and usage for higher learners, B2 to C1, in Irish.', 'Choose the point you got wrong this week and do that part.'],
@@ -785,8 +809,8 @@
   ];
   function real(host) {
     function link(u, t) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + '</a>'; }
-    host.appendChild(D.html('p', 'note', 'These are other people’s sites. The links open in a new tab, and need the internet. They were all opened on 1 December 2026; a site can change after that. Nothing from them is copied here.'));
-    var s = R.section(host, 'You need someone to talk to', 'A course on a screen can’t give you a conversation. You can learn to read, write and follow Irish here, but speaking needs another person. A class, a circle or one friend is enough.');
+    host.appendChild(D.html('p', 'note', 'These are other people’s sites. The links open in a new tab, and need the internet.'));
+    var s = R.section(host, 'People to talk to', 'Classes, conversation circles and courses where you can speak Irish with other people.');
     s.appendChild(table(['Where', 'What'], TALK.map(function (t) { return [link(t[0], t[1]), esc(t[2])]; })));
     REAL.forEach(function (g) { var q = R.section(host, g[0]); q.appendChild(table(['Where', 'What it is', 'What to do with it'], g[1].map(function (t) { return [link(t[0], t[1]), esc(t[2]), esc(t[3])]; }))); });
     return Promise.resolve();
@@ -795,15 +819,15 @@
   D.gaRooms = { readNouns: readNouns, nForms: nForms, FAMS: FAMS, ofPhrase: ofPhrase, COP: COP, COMP: COMP, copForm: copForm, count: count, alone: alone, XN: XN, PART: PART, vForm: vForm, judgeFix: judgeFix, fixedText: fixedText, dialectRows: dialectRows, find: function (w) { return BYN[w]; } };
 
   D.rooms = [
-    { id: 'mutations', title: 'Mutations', blurb: 'Type a noun, choose what goes before it, and see the first letter change and why. Or let it quiz you.', render: mutations },
-    { id: 'genitive', title: 'The genitive', blurb: 'Every form of a noun and why, families to fill in, and phrases such as the door of the house.', render: genitive },
-    { id: 'copula', title: 'Is and its forms', blurb: 'The whole table of is, to read or fill in. Choose a meaning and see the form in a sentence.', render: copula2 },
-    { id: 'tais', title: 'Copula or tá', blurb: 'Is or tá? Pick the word for the gap, then read why.', render: copula },
-    { id: 'counting', title: 'Counting', blurb: 'Any number from 1 to 1000 with any noun: things, people, years, weeks, euro.', render: counting },
-    { id: 'verbs', title: 'Verbs in sentences', blurb: 'Any verb after ní, an, go, nach, má, dá, a and the rest, in any tense. Read it, then write it.', render: verbsRoom },
-    { id: 'mistakes', title: 'Find the mistakes', blurb: 'Eight lines. Some are right. Find the ones that are not, and put them right.', render: mistakes },
-    { id: 'dialects', title: 'Three dialects', blurb: 'Munster, Connacht and Ulster beside the standard, to recognise what you hear and read.', render: dialects },
-    { id: 'real', title: 'Real Irish', blurb: 'Radio, video, reading and dictionaries by level, with one thing to do on each. And where to find people to talk to.', render: real },
-    { id: 'sounds', title: 'Sounds', blurb: 'Broad and slender consonants, with a word of each kind to say aloud.', render: sounds }
+    { id: 'mutations', title: 'Mutations', blurb: 'Type a noun, choose what goes before it, and see the first letter change and why. Or let it quiz you.', kw: ['mutations', 'séimhiú', 'urú', 'lenition', 'eclipsis', 'mutation practice', 'initial mutation', 'h prefix', 't prefix'], pages: ['mutations', 'the-article', 'preposition-article', 'possessives', 'vocative'], render: mutations },
+    { id: 'genitive', title: 'The genitive', blurb: 'Every form of a noun and why, families to fill in, and phrases such as the door of the house.', kw: ['genitive practice', 'genitive', 'tuiseal ginideach', 'of the', 'declension', 'díochlaonadh', 'noun forms', 'plurals', 'genitive plural'], pages: ['genitive', 'genitive-singular', 'genitive-plural', 'genitive-uses', 'genitive-blocked', 'genitive-chains', 'compound-prepositions', 'plurals'], render: genitive },
+    { id: 'copula', title: 'Is and its forms', blurb: 'The whole table of is, to read or fill in. Choose a meaning and see the form in a sentence.', kw: ['copula', 'copula practice', 'an chopail', 'is', 'ba', 'gur', 'forms of is'], pages: ['copula-forms', 'copula-present', 'copula-past', 'copula-that', 'copula-relative', 'is-ea'], render: copula2 },
+    { id: 'tais', title: 'Copula or tá', blurb: 'Is or tá? Pick the word for the gap, then read why.', kw: ['is or tá', 'copula or tá', 'is against tá', 'copula practice', 'tá'], pages: ['copula', 'ta-or-bionn'], render: copula },
+    { id: 'counting', title: 'Counting', blurb: 'Any number from 1 to 1000 with any noun: things, people, years, weeks, euro.', kw: ['counting', 'numbers', 'number practice', 'personal numbers', 'counting people', 'years', 'bliain', 'weeks', 'euro', 'uimhreacha'], pages: ['numbers', 'counting-people', 'years-and-ceann', 'big-numbers'], render: counting },
+    { id: 'verbs', title: 'Verbs in sentences', blurb: 'Any verb after ní, an, go, nach, má, dá, a and the rest, in any tense. Read it, then write it.', kw: ['verb practice', 'verb drill', 'particles', 'ní an go nach', 'conditional practice', 'past tense practice', 'present tense practice', 'future tense practice', 'dependent forms', 'irregular verbs'], pages: ['present', 'past', 'future', 'conditional', 'past-habitual', 'imperative', 'autonomous', 'subjunctive', 'verb-groups', 'irregular-verbs', 'answers', 'direct-relative', 'indirect-relative', 'if-clauses', 'reported-speech', 'negation'], render: verbsRoom },
+    { id: 'mistakes', title: 'Find the mistakes', blurb: 'Eight lines. Some are right. Find the ones that are not, and put them right.', kw: ['mistakes', 'find the mistakes', 'errors', 'béarlachas', 'English shaped', 'proofreading', 'correct the mistakes'], pages: ['english-shaped'], render: mistakes },
+    { id: 'dialects', title: 'Three dialects', blurb: 'Munster, Connacht and Ulster beside the standard, to recognise what you hear and read.', kw: ['dialects', 'canúintí', 'Munster', 'Connacht', 'Ulster', 'Connemara', 'Conamara', 'Kerry', 'Donegal', 'Kerry Irish', 'Donegal Irish'], pages: ['dialects', 'dialect-munster', 'dialect-connacht', 'dialect-ulster'], render: dialects },
+    { id: 'real', title: 'Real Irish', blurb: 'Radio, video, reading and dictionaries by level, with one thing to do on each. And where to find people to talk to.', kw: ['real Irish', 'radio', 'podcast', 'podcasts', 'video', 'television', 'tv', 'news', 'newspapers', 'Raidió na Gaeltachta', 'RnaG', 'TG4', 'Tuairisc', 'Nós', 'dictionary', 'dictionaries', 'conversation', 'talk to somebody', 'conversation circle', 'classes', 'Gaeltacht', 'native speakers', 'Connemara', 'listening to real Irish'], pages: ['reference-tools'], render: real },
+    { id: 'sounds', title: 'Sounds', blurb: 'Broad and slender consonants, with a word of each kind to say aloud.', kw: ['sounds', 'pronunciation', 'broad and slender', 'consonants', 'listening practice'], pages: ['broad-slender'], render: sounds }
   ];
 })();

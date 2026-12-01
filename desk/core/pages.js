@@ -139,14 +139,14 @@
         para.forEach(function (s) {
           if (!p || (s.s || '') !== (last || '')) {
             p = D.el('p'); blk.appendChild(p);
-            if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(D.el('span', 'spk', s.s)); p.appendChild(document.createTextNode(' ')); }
+            if (s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { p.appendChild(D.el('span', 'spk', speakerName(s.s))); p.appendChild(document.createTextNode(' ')); }
             last = s.s || null;
           }
           var sp = D.el('span', 'sent'); sp.appendChild(D.target(s.x)); p.appendChild(sp); p.appendChild(document.createTextNode(' '));
-          spans.push(sp); if (s.en) en.push((s.s ? s.s + ': ' : '') + s.en);
+          spans.push(sp); if (s.en) en.push(s);
         });
         if (en.length) {
-          var d = D.el('div', 'para-en', en.join(' ')); d.hidden = true;
+          var d = enBlock(en); d.hidden = true;
           var entry = { d: d, b: null };
           entry.b = D.btn('Show English', 'btn small ghost', function () { setEn(entry, d.hidden); });
           paras2.push(entry); blk.appendChild(entry.b); blk.appendChild(d);
@@ -232,7 +232,7 @@
             if (saved[i] || !f.value.trim()) return;
             var g = D.grade(f.value, { x: acc[0], alts: acc.slice(1) });
             D.clear(fb);
-            if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? (g.note || 'Right, but mind the accents.') : 'Right.'; keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
+            if (g.ok) { f.classList.add('good'); f.classList.remove('bad'); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; keep(i, { ok: true, given: f.value }); f.readOnly = true; go.disabled = true; if (shown) shown.remove(); }
             else {
               tries++; f.classList.add('bad'); fb.className = 'fb bad';
               if (tries === 1) fb.textContent = 'Not quite. ' + hint(f.value, acc[0]) + ' Look at the text again.';
@@ -256,7 +256,7 @@
         it.gloss.forEach(function (g) { var li = D.el('li'); li.appendChild(D.target(g.x)); li.appendChild(document.createTextNode(' ' + g.en)); ul.appendChild(li); });
         side.appendChild(ul);
       }
-      var nt = it.notes || (typeof it.recap === 'string' ? it.recap : '');
+      var nt = it.notes || '';
       if (nt && nt.length) {
         side.appendChild(D.el('h2', null, 'Notes'));
         (Array.isArray(nt) ? nt : [nt]).forEach(function (t) { side.appendChild(D.el('p', null, t)); });
@@ -266,6 +266,11 @@
       var left = D.el('div');
       left.appendChild(D.el('p', 'muted small', 'Click any word for its meaning.'));
       left.appendChild(reading); left.appendChild(note); left.appendChild(qbox);
+      if (typeof it.recap === 'string' && it.recap) {
+        var rc = D.el('details', 'panel recap'); rc.open = !D.isDone(c.id, part, it.id); rc.appendChild(D.el('summary', null, 'The story so far')); rc.appendChild(D.el('p', null, it.recap));
+        if ((it.cast || []).length) { rc.appendChild(D.el('h3', null, 'Who is who')); var cl = D.el('ul', 'castlist'); it.cast.forEach(function (x) { var li = D.el('li'); li.appendChild(D.el('b', null, x[0])); li.appendChild(document.createTextNode(': ' + x[1])); cl.appendChild(li); }); rc.appendChild(cl); }
+        host.appendChild(rc);
+      }
       host.appendChild(tools); host.appendChild(paceBox);
       var split = D.el('div', 'split'); split.appendChild(left); split.appendChild(side); host.appendChild(split);
       host.appendChild(foot(c, part, it.id, { check: function () { return { left: qs.filter(function (q, i) { return !saved[i]; }).length, what: 'questions' }; } }));
@@ -406,7 +411,9 @@
       var bAll = D.btn('Play it all', 'btn', function () { run(1); }), bSl = D.btn('Slow', 'btn', function () { run(0.8); });
       var bTxt = D.btn('Show the text', 'btn', function () { shownText = !shownText; textBox.hidden = !shownText; bTxt.textContent = shownText ? 'Hide the text' : 'Show the text'; });
       var textBox = D.el('div', 'reading'); textBox.hidden = true;
-      lines.forEach(function (l) { var p = D.el('p', 'sent'); p.appendChild(D.target(l.x)); if (l.en) p.appendChild(D.el('span', 'muted small', '  ' + l.en)); lineEls.push(p); textBox.appendChild(p); });
+      var bEnT = D.btn('Show English', 'btn small', function () { var on = textBox.classList.toggle('withen'); ens.forEach(function (e) { e.hidden = !on; }); bEnT.textContent = on ? 'Hide English' : 'Show English'; }), ens = [];
+      lines.forEach(function (l) { var p = D.el('p', 'sent'); p.appendChild(D.target(l.x)); if (l.en) { var e = D.el('span', 'muted small', l.en); e.className = 'muted small dicten'; e.hidden = true; ens.push(e); p.appendChild(e); } lineEls.push(p); textBox.appendChild(p); });
+      if (ens.length) textBox.appendChild(bEnT);
       function setLabels() { bAll.textContent = cur === 1 ? 'Stop' : 'Play it all'; bSl.textContent = cur === 0.8 ? 'Stop' : 'Slow'; if (!cur) { status.textContent = ''; lineEls.forEach(function (p) { p.classList.remove('on'); }); } }
       function stop() { var p = player; player = null; cur = 0; if (p) p.stop(); setLabels(); }
       stopFollow = stop;
@@ -471,7 +478,7 @@
         st.got[i] = rec; save();
         f.classList.toggle('good', g.ok); f.classList.toggle('bad', !g.ok); D.clear(fb);
         fb.className = 'fb ' + (g.ok ? 'good' : 'bad');
-        if (g.ok) { fb.textContent = g.near ? ('Right. ' + (g.note || 'Mind the accents.')) : 'Right.'; }
+        if (g.ok) { fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
         else if (tries <= 1) { fb.textContent = 'Not quite. ' + dictHint(f.value, line.x); }
         else {
           fb.appendChild(document.createTextNode('Not quite. In your line, green is missing and red is extra: '));
@@ -508,7 +515,7 @@
   });
 
   /* ================= listening: hear it, answer, then read what was said ================= */
-  var HEARKIND = { news: 'A news report', talk: 'A talk', interview: 'An interview', message: 'A message' };
+  var HEARKIND = { news: 'News', report: 'A report', talk: 'A talk', interview: 'An interview', conversation: 'A conversation', discussion: 'A discussion', message: 'A message', messages: 'Messages', paper: 'A listening paper' };
   D.screen('part:hear', function (host, args) {
     var c = args.ch, it = args.item;
     if (!it) { host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); return; }
@@ -518,11 +525,12 @@
     head(host, c, 'hear', it, it.title || 'Listening');
 
     var rows = [], chips = [], player = null, rate = 0, at = -1;
-    var about = [HEARKIND[it.kind] || '', it.speakersNote ? String(it.speakersNote).replace(/[.\s]+$/, '') : ''].filter(Boolean).join('. ');
-    if (about) host.appendChild(D.el('p', 'muted', about + '.'));
-    if (hasAudio) host.appendChild(D.el('p', 'lead', it.once ? 'Listen once, then answer. If you need to, listen again.' : 'Listen and answer the questions. Play it again whenever you like.'));
+    var about = [HEARKIND[it.kind] || '', it.speakersNote ? String(it.speakersNote).replace(/[.\s]+$/, '') : ''].filter(Boolean).map(function (x) { return x.charAt(0).toUpperCase() + x.slice(1); }).join('. ');
+    if (about) host.appendChild(D.el('p', 'muted', D.dot(about)));
+    if (hasAudio) host.appendChild(D.el('p', 'lead', it.once && !st.open && !st.checked ? 'Read the questions first. You hear this once, as in an exam. When you have checked your answers you can listen again, slowly or line by line.' : 'Listen and answer the questions. Play it again whenever you like.'));
 
-    /* the player: all of it, slowly, or from any line */
+    /* the player: all of it, slowly, or from any line. A piece marked once is heard once, whole; the rest opens when the answers have been checked. */
+    function once() { return !!it.once && hasAudio && qs.length > 0 && !st.checked && !st.open; }
     var box = D.el('div', 'set hearbox');
     if (hasAudio) {
       var status = D.el('span', 'muted small'), bPlay = D.btn('Play', 'btn primary', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); }), bGo = D.btn('', 'btn', function () { play(1, at); }), r1 = D.el('div', 'row');
@@ -533,11 +541,12 @@
         var strip = D.el('div', 'hearlines'); strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', 'Lines');
         sents.forEach(function (s, i) {
           var b = D.btn(String(i + 1), 'chip', function () { play(rate || 1, i, true); }), ok = heard.indexOf(s) >= 0;
-          b.setAttribute('aria-label', 'Play from line ' + (i + 1) + (s.s ? ', ' + s.s : '')); if (s.s) b.title = s.s; if (!ok) { b.disabled = true; b.title = 'No recording'; }
+          b.setAttribute('aria-label', 'Play from line ' + (i + 1) + (s.s ? ', ' + speakerName(s.s) : '')); if (s.s) b.title = speakerName(s.s); if (!ok) { b.disabled = true; b.title = 'No recording'; }
           chips.push(b); strip.appendChild(b);
         });
         box.appendChild(strip);
       }
+      var onceNote = D.el('p', 'muted hearhelp'), extras = [bSlow].concat([].slice.call(box.querySelectorAll('.hearhelp,.hearlines'))); onceNote.setAttribute('aria-live', 'polite'); box.appendChild(onceNote);
       if (heard.length < sents.length) box.appendChild(D.el('p', 'muted small hearhelp', (sents.length - heard.length) + (sents.length - heard.length === 1 ? ' line has' : ' lines have') + ' no recording yet. You can read ' + (sents.length - heard.length === 1 ? 'it' : 'them') + ' in what was said.'));
     } else {
       box.appendChild(D.el('h3', null, 'No recording yet'));
@@ -546,9 +555,12 @@
     }
     host.appendChild(box);
     function labels() {
-      bPlay.textContent = rate === 1 ? 'Stop' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
-      bGo.hidden = !!rate || at < 1; bGo.textContent = 'Go on from line ' + (at + 1);
-      status.textContent = rate ? 'Line ' + (at + 1) + ' of ' + sents.length + (sents[at] && sents[at].s ? ', ' + sents[at].s : '') : '';
+      var o = once(); extras.forEach(function (e) { e.hidden = o; });
+      bPlay.hidden = o && (!!st.heard || !rate && at >= 0); bPlay.textContent = rate === 1 ? (o ? 'Pause' : 'Stop') : o ? 'Play it' : it.once && st.heard ? 'Listen again' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
+      onceNote.textContent = o && st.heard ? 'You have heard it. Answer what you can, then press Check. After that you can listen again.' : '';
+      onceNote.hidden = !onceNote.textContent;
+      bGo.hidden = !!rate || at < (o ? 0 : 1) || o && !!st.heard; bGo.textContent = 'Go on from line ' + (at + 1);
+      status.textContent = rate ? 'Line ' + (at + 1) + ' of ' + sents.length + (sents[at] && sents[at].s ? ', ' + speakerName(sents[at].s) : '') : '';
       chips.forEach(function (b, i) { b.setAttribute('aria-pressed', rate && i === at ? 'true' : 'false'); });
       rows.forEach(function (r, i) { r.classList.toggle('on', !!rate && i === at); });
     }
@@ -559,7 +571,7 @@
       var mine = D.playAll(sents.slice(from || 0), function (s) {
         if (player && player !== mine) return;
         if (s) { at = sents.indexOf(s); labels(); }
-        else if (mine && player === mine) { player = null; rate = 0; if (at === sents.indexOf(heard[heard.length - 1])) at = -1; labels(); }
+        else if (mine && player === mine) { player = null; rate = 0; if (at === sents.indexOf(heard[heard.length - 1])) { at = -1; if (it.once && !st.heard) { st.heard = D.now(); save(); } } labels(); }
       }, r);
       player = mine; labels();
     }
@@ -576,12 +588,12 @@
       (it.paras || []).forEach(function (para) {
         var blk = D.el('div', 'para reading'), last = null, en = [];
         para.forEach(function (s) {
-          var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(D.el('span', 'spk', s.s)); last = s.s || null;
+          var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(D.el('span', 'spk', speakerName(s.s))); last = s.s || null;
           p.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (player) stop(); }, true); p.appendChild(document.createTextNode(' ')); p.appendChild(b); }
           if (s.tr) p.appendChild(D.el('div', 'tr', s.tr));
-          rows.push(p); blk.appendChild(p); if (s.en) en.push((s.s ? s.s + ': ' : '') + s.en);
+          rows.push(p); blk.appendChild(p); if (s.en) en.push(s);
         });
-        if (en.length) { var d = D.el('div', 'para-en', en.join(' ')), e = { d: d, b: null }; d.hidden = true; e.b = D.btn('Show English', 'btn small ghost', function () { setEn(e, d.hidden); }); e.b.setAttribute('aria-expanded', 'false'); ens.push(e); blk.appendChild(e.b); blk.appendChild(d); }
+        if (en.length) { var d = enBlock(en), e = { d: d, b: null }; d.hidden = true; e.b = D.btn('Show English', 'btn small ghost', function () { setEn(e, d.hidden); }); e.b.setAttribute('aria-expanded', 'false'); ens.push(e); blk.appendChild(e.b); blk.appendChild(d); }
         left.appendChild(blk);
       });
       if ((it.gloss || []).length) {
@@ -600,15 +612,15 @@
       var tbox = D.el('div');
       if (qs.length) {
         inst = D.setInst(c, { kind: 'hear', title: 'Questions', items: qs.map(function (q) { return Object.assign({ again: hasAudio ? 'Listen again.' : 'Look at the text again.' }, q); }) }, ref, hasAudio ? {
-          plainErr: true, shown: !!st.open, showLabel: 'Show what was said', words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
-          onShow: function () { st.open = true; save(); D.clear(tbox); tbox.appendChild(transcript()); tbox.querySelector('h2').focus({ preventScroll: true }); tbox.firstChild.scrollIntoView({ block: 'start' }); }
+          plainErr: true, shown: !!st.open, showLabel: 'Show what was said', onCheck: function () { if (it.once && !st.checked) { st.checked = D.now(); save(); labels(); } }, words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
+          onShow: function () { st.open = true; save(); labels(); D.clear(tbox); tbox.appendChild(transcript()); tbox.querySelector('h2').focus({ preventScroll: true }); tbox.firstChild.scrollIntoView({ block: 'start' }); }
         } : { plainErr: true });
         body.appendChild(inst.node);
       }
       body.appendChild(tbox);
       if (hasAudio && (st.open || !qs.length)) tbox.appendChild(transcript());
     }
-    draw();
+    draw(); if (hasAudio) labels();
     host.appendChild(foot(c, 'hear', it.id, { check: function () { return { left: !qs.length ? 0 : inst ? inst.tally().left : qs.length, one: 'question is', what: 'questions are' }; } }));
   });
 
@@ -850,7 +862,7 @@
         var f = fields[i], fb = fbs[i], v = f.value; if (settled(i)) return;
         if (!v.trim()) { fb.className = 'fb'; fb.textContent = ''; f.classList.remove('good', 'bad'); return; }
         any = true; var g = D.grade(v, { x: l.x, alts: l.alts, tr: l.tr });
-        if (g.ok) { st.ok[i] = true; enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? (g.note || 'Right, but mind the accents.') : 'Right.'; }
+        if (g.ok) { st.ok[i] = true; enEls[i].classList.remove('on'); f.classList.add('good'); f.classList.remove('bad'); D.clear(fb); fb.className = 'fb good'; fb.textContent = g.near ? D.nearText(g) : 'Right.'; }
         else {
           missLine(i, l, v); if (st.tries[i] <= 2) D.error({ ref: ref, q: l.en, x: bestAlt(v, l.x, l.alts).x, given: v, rule: l.why || '' });
         }
@@ -886,7 +898,7 @@
     function targetPane() {
       var p = D.el('div', 'reading'), last = null;
       sents.forEach(function (s) {
-        if (s.s && s.s !== last) { var sp = D.el('div', 'spk', s.s); sp.style.display = 'block'; sp.style.marginTop = '6px'; p.appendChild(sp); }
+        if (s.s && s.s !== last) { var sp = D.el('div', 'spk', speakerName(s.s)); sp.style.display = 'block'; sp.style.marginTop = '6px'; p.appendChild(sp); }
         last = s.s || last; var ln = D.el('div'); ln.style.margin = '0 0 4px'; ln.appendChild(D.target(s.x)); p.appendChild(ln);
       });
       return p;
@@ -946,7 +958,7 @@
         sents.forEach(function (s, i) {
           var g = D.grade(gs[i], { x: s.x }), m = D.html('div', null, D.diff(gs[i], s.x)); m.style.padding = '6px 0';
           if (!g.ok) { allOk = false; errs.push({ q: s.en || '', x: s.x, given: gs[i] }); }
-          else if (g.near) m.appendChild(D.el('div', 'fb', g.note || 'Right, mind the accents.'));
+          else if (g.near) m.appendChild(D.el('div', 'fb', D.nearText(g)));
           var o = D.el('div'); o.style.padding = '6px 0'; o.appendChild(D.target(s.x)); rowOf(o, m);
         });
       } else {
@@ -988,6 +1000,15 @@
     });
   }
 
+  /* a speaker with no name is Man or Woman on the page */
+  function speakerName(n) { var m = /^(Fear|Bean|Homme|Femme|Man|Vrouw|Hombre|Mujer|Мужчина|Женщина)( \d+)?$/.exec(String(n || '').trim()); return m ? ({ Fear: 'Man', Homme: 'Man', Hombre: 'Man', 'Мужчина': 'Man', Man: 'Man' }[m[1]] || 'Woman') + (m[2] || '') : n; }
+  /* English of a paragraph: running text, or one line per sentence when people are talking, the name only when the speaker changes */
+  function enBlock(list) {
+    var d = D.el('div', 'para-en'); if (!list.some(function (s) { return s.s && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s); })) { d.textContent = list.map(function (s) { return s.en; }).join(' '); return d; }
+    var last = null; list.forEach(function (s) { var l = D.el('div', 'enline'); if (s.s && s.s !== last && !/^(Narrator|Verteller|Narrateur|Narratrice|Narrador|Scéalaí|Рассказчик)/.test(s.s)) { l.appendChild(D.el('b', null, speakerName(s.s) + ': ')); } last = s.s || null; l.appendChild(document.createTextNode(s.en)); d.appendChild(l); }); return d;
+  }
+  /* what the proofreader looks at, said plainly: finding nothing is no verdict */
+  function proofLine() { return 'The check looks only at ' + (D.lang.proofNote || 'a few common mistakes') + '. It misses many mistakes, so read your text through yourself as well.'; }
   /* editor: text area, word count, autosave, proofreader, checklist.
      Checklist items are never ticked on an empty page. o: {value, checks, rows, save(text)} */
   function editor(o) {
@@ -995,9 +1016,10 @@
     var ta = D.input({ area: true, rows: o.rows || 14, cls: 'editor', label: 'Your writing', value: o.value || '' });
     var meta = D.el('div', 'row between'), cnt = D.el('span', 'muted small'), saved = D.el('span', 'muted small'); saved.setAttribute('aria-live', 'polite');
     meta.appendChild(cnt); meta.appendChild(saved);
-    var lim = ''; (o.checks || []).forEach(function (c) { if (c.type === 'minWords') lim = ' (at least ' + c.n + ')'; else if (c.type === 'maxWords' && !lim) lim = ' (at most ' + c.n + ')'; });
+    var lim = ''; (o.checks || []).forEach(function (c) { if (c.type === 'minWords') lim = ' (at least ' + c.n + ')'; else if (c.type === 'maxWords') lim = lim ? lim.replace(')', ', at most ' + c.n + ')') : ' (at most ' + c.n + ')'; });
     function wc() { var n = count(ta.value); return n + (n === 1 ? ' word' : ' words') + lim; }
     var flagsBox = D.el('div'), hidden = false, dismissed = {}, turn = 0, saveT = 0, proofT = 0, checks = o.checks || [], lis = [], pass = [];
+    if (D.lang.accents && D.lang.accents.length) { ta.accSlot = D.el('div', 'accslot'); main.appendChild(ta.accSlot); }
     main.appendChild(ta); main.appendChild(meta); main.appendChild(flagsBox);
     if (checks.length) {
       side.appendChild(D.el('h3', null, 'Checklist')); var ul = D.el('ul', 'checks');
@@ -1079,7 +1101,7 @@
     var allChecks = [];
     if (it.minWords) allChecks.push({ type: 'minWords', n: it.minWords, label: 'At least ' + it.minWords + ' words' });
     if (it.maxWords) allChecks.push({ type: 'maxWords', n: it.maxWords, label: 'No more than ' + it.maxWords + ' words' });
-    allChecks = allChecks.concat(it.checks || []);
+    allChecks = allChecks.concat((it.checks || []).filter(function (k) { return !(k.type === 'minWords' && it.minWords || k.type === 'maxWords' && it.maxWords); }));
     function draw() {
       D.clear(vw); var r = recFind(id);
       if (r && r.versions.length && r.draft == null) return finished(r);
@@ -1142,8 +1164,8 @@
             if (cur < l.t.length) p.appendChild(document.createTextNode(l.t.slice(cur)));
           });
           pf.appendChild(D.el('h3', null, 'Proofreading'));
-          if (!fl.length) { pf.appendChild(D.el('p', 'muted small', 'Nothing stands out.')); return; }
-          var ul = D.el('ul'); fl.forEach(function (f) { var li = D.el('li'); li.appendChild(D.el('b', null, '\u201C' + ltxt.slice(f.start, f.end) + '\u201D ')); li.appendChild(document.createTextNode(f.msg)); ul.appendChild(li); }); pf.appendChild(ul);
+          if (!fl.length) { pf.appendChild(D.el('p', 'muted small', 'Nothing was flagged. ' + proofLine())); return; }
+          var ul = D.el('ul'); fl.forEach(function (f) { var li = D.el('li'); li.appendChild(D.el('b', null, '\u201C' + ltxt.slice(f.start, f.end) + '\u201D ')); li.appendChild(document.createTextNode(f.msg)); ul.appendChild(li); }); pf.appendChild(ul); pf.appendChild(D.el('p', 'muted small', proofLine()));
         });
       })();
       var b = D.el('div'); b.appendChild(D.el('h2', null, 'A model to compare with')); b.firstChild.style.marginTop = '0';
@@ -1224,7 +1246,7 @@
     }
     function hintFor(t) {
       var acc = t.accept || [], req = t.require || [];
-      if (req.length && req[0].label) return 'Your reply needs: ' + req.map(function (q) { return q.label || q.type; }).join('; ') + '.';
+      if (req.length && req[0].label) return 'Your reply needs: ' + req.map(function (q) { return q.label || q.type; }).join('; ').replace(/[.]+$/, '') + '.';
       if (acc.length) { var cw = contentWords(acc[0]); if (cw.length) return 'Words to work with: ' + cw.slice(0, 3).join(', ') + '.'; }
       return 'Read what the other person said again, then do what the line above asks.';
     }
@@ -1386,7 +1408,7 @@
         soon.forEach(function (x) { var d = D.el('div', 'continue'); d.appendChild(D.el('div', 'muted', x.title + ': waiting until ' + fmt(x.dueAt))); if (x.href) { var a = D.el('a', 'btn small', 'Open'); a.href = x.href; d.appendChild(a); } top.appendChild(d); });
       }
       top.appendChild(D.el('h2', null, 'Write what you like'));
-      top.appendChild(D.el('p', 'muted small', 'A journal entry in ' + D.lang.name + ', on anything. The proofreader points at things to look at again, and your entry is kept.'));
+      top.appendChild(D.el('p', 'muted small', 'A journal entry in ' + D.lang.name + ', on anything.' + (D.lang.proof ? ' The proofreader points at some things to look at again.' : '') + ' Your entry is kept.'));
       var jd = D.get('ans', {}).journal || '';
       var ed = editor({ value: jd, rows: 9, save: function (t) { D.update('ans', {}, function (a) { a.journal = t; }); } });
       top.appendChild(ed.main);

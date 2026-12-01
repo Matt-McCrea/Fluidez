@@ -2,7 +2,7 @@
  "id": "a2-16",
  "band": "A2",
  "n": 16,
- "title": "A cup of tea",
+ "title": "First phrases with of, and A2 again",
  "goal": "Understand and use the first of-phrases, call people by name, order a full meal, plan a holiday and look back over A2.",
  "canDo": [
   "use set phrases with of: a cup of tea, the end of the day",
@@ -11,6 +11,54 @@
   "plan and book a holiday",
   "do the A2 checkpoint"
  ],
+ "paper": {
+  "title": "The A2 checkpoint",
+  "note": "These steps look back over A2. They are like the A2 exam of TEG, which has listening, reading, writing and speaking. TEG (Teastas Eorpach na Gaeilge) is the set of Irish exams for adults that Maynooth University runs, from A1 to C1.",
+  "parts": [
+   [
+    "Listening",
+    "a conversation, with questions",
+    "hear",
+    "a2-16-h1"
+   ],
+   [
+    "Reading",
+    "a menu and two reviews",
+    "texts",
+    "a2-16-t1"
+   ],
+   [
+    "Reading",
+    "a letter",
+    "texts",
+    "a2-16-t2"
+   ],
+   [
+    "Reading and grammar",
+    "a letter with gaps, notices and an interview: the last two exercises of the lesson",
+    "lesson",
+    "a2-16-l3"
+   ],
+   [
+    "Writing",
+    "an e-mail to a hotel",
+    "write",
+    "a2-16-w1"
+   ],
+   [
+    "Writing",
+    "a letter about the past year",
+    "write",
+    "a2-16-w2"
+   ],
+   [
+    "Speaking",
+    "a meal, a holiday and the past year",
+    "talk",
+    "a2-16-k1"
+   ]
+  ]
+ },
  "lessons": [
   {
    "id": "a2-16-l1",
@@ -18,88 +66,299 @@
    "canDo": "use common phrases with of for food, time, places and people",
    "intro": "Irish has no word for of here. The second noun changes its form: the genitive (an tuiseal ginideach). Learn these phrases whole.",
    "words": [
-    {"x": "tús (m)", "en": "beginning"},
-    {"x": "lár (m)", "en": "middle, centre"},
-    {"x": "barr (m)", "en": "top"},
-    {"x": "bun (m)", "en": "bottom, base"},
-    {"x": "domhan (m)", "en": "world"},
-    {"x": "pota (m)", "en": "pot"},
-    {"x": "pionta (m)", "en": "pint"},
-    {"x": "beoir (f)", "en": "beer"},
-    {"x": "lár na cathrach", "en": "the city centre"},
-    {"x": "tús an lae", "en": "the start of the day"},
-    {"x": "tar éis an dinnéir", "en": "after dinner"},
-    {"x": "i rith an lae", "en": "during the day"},
-    {"x": "muintir na háite", "en": "the local people"},
-    {"x": "cois farraige", "en": "by the sea"},
-    {"x": "ar fud an domhain", "en": "all over the world"},
-    {"x": "fear an tí", "en": "man of the house"}
+    {
+     "x": "tús (m)",
+     "en": "beginning"
+    },
+    {
+     "x": "lár (m)",
+     "en": "middle, centre"
+    },
+    {
+     "x": "barr (m)",
+     "en": "top"
+    },
+    {
+     "x": "bun (m)",
+     "en": "bottom, base"
+    },
+    {
+     "x": "domhan (m)",
+     "en": "world"
+    },
+    {
+     "x": "pota (m)",
+     "en": "pot"
+    },
+    {
+     "x": "pionta (m)",
+     "en": "pint"
+    },
+    {
+     "x": "beoir (f)",
+     "en": "beer"
+    },
+    {
+     "x": "lár na cathrach",
+     "en": "the city centre"
+    },
+    {
+     "x": "tús an lae",
+     "en": "the start of the day"
+    },
+    {
+     "x": "tar éis an dinnéir",
+     "en": "after dinner"
+    },
+    {
+     "x": "i rith an lae",
+     "en": "during the day"
+    },
+    {
+     "x": "muintir na háite",
+     "en": "the local people"
+    },
+    {
+     "x": "cois farraige",
+     "en": "by the sea"
+    },
+    {
+     "x": "ar fud an domhain",
+     "en": "all over the world"
+    },
+    {
+     "x": "fear an tí",
+     "en": "man of the house"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "What is in it"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["cupán tae, cupán caife", "a cup of tea, a cup of coffee"],
-     ["gloine uisce, gloine fíona", "a glass of water, a glass of wine"],
-     ["pionta beorach", "a pint of beer"],
-     ["babhla anraith", "a bowl of soup"],
-     ["píosa aráin", "a piece of bread"],
-     ["buidéal bainne", "a bottle of milk"],
-     ["pota tae", "a pot of tea"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "What it is for"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["seomra leapa, seomra folctha", "a bedroom, a bathroom"],
-     ["siopa leabhar", "a bookshop"],
-     ["oifig an phoist", "the post office"],
-     ["cárta poist", "a postcard"],
-     ["mála taistil", "a travel bag"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "Time"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["tús an lae, deireadh an lae", "the start of the day, the end of the day"],
-     ["i rith an lae, i rith na bliana", "during the day, during the year"],
-     ["i lár na hoíche", "in the middle of the night"],
-     ["i lár na seachtaine", "in the middle of the week"],
-     ["tús na bliana, deireadh na míosa", "the start of the year, the end of the month"],
-     ["tar éis an dinnéir, tar éis na scoile", "after dinner, after school"],
-     ["tar éis tamaill", "after a while"],
-     ["ar feadh seachtaine", "for a week"],
-     ["i gceann míosa", "in a month"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "Place"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["i lár na cathrach, i lár an bhaile", "in the city centre, in the middle of town"],
-     ["ag barr an chnoic, ag bun an chnoic", "at the top of the hill, at the foot of the hill"],
-     ["barr an staighre, doras an tí", "the top of the stairs, the door of the house"],
-     ["cois farraige, cois trá", "by the sea, by the beach"],
-     ["ar fud na tíre, ar fud an domhain", "all over the country, all over the world"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "People and names"},
-    {"t": "list", "items": [
-     "<i>bean an tí, fear an tí</i>: the woman of the house, the man of the house",
-     "<i>fear an phoist</i>: the postman",
-     "<i>muintir na háite</i>: the local people",
-     "<i>teach Sheáin, leabhar Mháire</i>: Seán's house, Máire's book",
-     "<i>teach Nóra, carr Eoin</i>: Nóra's house, Eoin's car",
-     "<i>Contae na Gaillimhe, Contae na Mí</i>: County Galway, County Meath",
-     "<i>Contae an Chláir, Contae Chorcaí</i>: County Clare, County Cork"
-    ]},
-    {"t": "h", "text": "What to notice"},
-    {"t": "list", "items": [
-     "of the, masculine: <b>an</b> + séimhiú: <i>an bhaile, an chnoic</i>",
-     "of the, feminine: <b>na</b>, with h before a vowel: <i>na cathrach, na háite</i>",
-     "only the second noun can have an or na: <i>bean an tí</i>",
-     "a preposition changes only the first noun: <i>barr an chnoic, ar bharr an chnoic</i>",
-     "a name takes séimhiú where it can, and many men's names get a slender ending: <i>teach Sheáin</i>"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Beidh cupán tae agam tar éis an dinnéir.", "en": "I'll have a cup of tea after dinner."},
-     {"x": "Bíonn muintir na háite sa siopa i rith an lae.", "en": "The local people are in the shop during the day."},
-     {"x": "Tá siopa leabhar nua i lár na cathrach.", "en": "There's a new bookshop in the city centre."},
-     {"x": "Cheannaigh sí pionta beorach dom.", "en": "She bought me a pint of beer."},
-     {"x": "Tá fear an tí ag barr an staighre.", "en": "The man of the house is at the top of the stairs."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an bhean an tí</i> is wrong: <i>bean an tí</i>.<br><i>cupán an tae</i> is wrong for a cup of tea: <i>cupán tae</i>.<br><i>tar éis an dinnéar</i> is wrong: <i>tar éis an dinnéir</i>."}
+    {
+     "t": "h",
+     "text": "What is in it"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "cupán tae, cupán caife",
+       "a cup of tea, a cup of coffee"
+      ],
+      [
+       "gloine uisce, gloine fíona",
+       "a glass of water, a glass of wine"
+      ],
+      [
+       "pionta beorach",
+       "a pint of beer"
+      ],
+      [
+       "babhla anraith",
+       "a bowl of soup"
+      ],
+      [
+       "píosa aráin",
+       "a piece of bread"
+      ],
+      [
+       "buidéal bainne",
+       "a bottle of milk"
+      ],
+      [
+       "pota tae",
+       "a pot of tea"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "What it is for"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "seomra leapa, seomra folctha",
+       "a bedroom, a bathroom"
+      ],
+      [
+       "siopa leabhar",
+       "a bookshop"
+      ],
+      [
+       "oifig an phoist",
+       "the post office"
+      ],
+      [
+       "cárta poist",
+       "a postcard"
+      ],
+      [
+       "mála taistil",
+       "a travel bag"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Time"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "tús an lae, deireadh an lae",
+       "the start of the day, the end of the day"
+      ],
+      [
+       "i rith an lae, i rith na bliana",
+       "during the day, during the year"
+      ],
+      [
+       "i lár na hoíche",
+       "in the middle of the night"
+      ],
+      [
+       "i lár na seachtaine",
+       "in the middle of the week"
+      ],
+      [
+       "tús na bliana, deireadh na míosa",
+       "the start of the year, the end of the month"
+      ],
+      [
+       "tar éis an dinnéir, tar éis na scoile",
+       "after dinner, after school"
+      ],
+      [
+       "tar éis tamaill",
+       "after a while"
+      ],
+      [
+       "ar feadh seachtaine",
+       "for a week"
+      ],
+      [
+       "i gceann míosa",
+       "in a month"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Place"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "i lár na cathrach, i lár an bhaile",
+       "in the city centre, in the middle of town"
+      ],
+      [
+       "ag barr an chnoic, ag bun an chnoic",
+       "at the top of the hill, at the foot of the hill"
+      ],
+      [
+       "barr an staighre, doras an tí",
+       "the top of the stairs, the door of the house"
+      ],
+      [
+       "cois farraige, cois trá",
+       "by the sea, by the beach"
+      ],
+      [
+       "ar fud na tíre, ar fud an domhain",
+       "all over the country, all over the world"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "People and names"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>bean an tí, fear an tí</i>: the woman of the house, the man of the house",
+      "<i>fear an phoist</i>: the postman",
+      "<i>muintir na háite</i>: the local people",
+      "<i>teach Sheáin, leabhar Mháire</i>: Seán's house, Máire's book",
+      "<i>teach Nóra, carr Eoin</i>: Nóra's house, Eoin's car",
+      "<i>Contae na Gaillimhe, Contae na Mí</i>: County Galway, County Meath",
+      "<i>Contae an Chláir, Contae Chorcaí</i>: County Clare, County Cork"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "What to notice"
+    },
+    {
+     "t": "list",
+     "items": [
+      "of the, masculine: <b>an</b> + séimhiú: <i>an bhaile, an chnoic</i>",
+      "of the, feminine: <b>na</b>, with h before a vowel: <i>na cathrach, na háite</i>",
+      "only the second noun can have an or na: <i>bean an tí</i>",
+      "a preposition changes only the first noun: <i>barr an chnoic, ar bharr an chnoic</i>",
+      "a name takes séimhiú where it can, and many men's names get a slender ending: <i>teach Sheáin</i>"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Beidh cupán tae agam tar éis an dinnéir.",
+       "en": "I'll have a cup of tea after dinner."
+      },
+      {
+       "x": "Bíonn muintir na háite sa siopa i rith an lae.",
+       "en": "The local people are in the shop during the day."
+      },
+      {
+       "x": "Tá siopa leabhar nua i lár na cathrach.",
+       "en": "There's a new bookshop in the city centre."
+      },
+      {
+       "x": "Cheannaigh sí pionta beorach dom.",
+       "en": "She bought me a pint of beer."
+      },
+      {
+       "x": "Tá fear an tí ag barr an staighre.",
+       "en": "The man of the house is at the top of the stairs."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>an bhean an tí</i> is wrong: <i>bean an tí</i>.<br><i>cupán an tae</i> is wrong for a cup of tea: <i>cupán tae</i>.<br><i>tar éis an dinnéar</i> is wrong: <i>tar éis an dinnéir</i>."
+    }
    ],
    "rules": [
     "No word for of: cupán tae, deireadh an lae",
@@ -109,62 +368,362 @@
     "Names: teach Sheáin, leabhar Mháire"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "a cup of tea", "options": ["cupán thae", "cupán tae", "cupán an tae"], "answer": 1, "why": "No an, and no séimhiú after cupán."},
-     {"q": "the end of the day", "options": ["deireadh an lae", "deireadh den lá", "an deireadh an lae"], "answer": 0, "why": "One an, and lá becomes lae."},
-     {"q": "in the city centre", "options": ["i lár an cathair", "i lár an chathrach", "i lár na cathrach"], "answer": 2, "why": "Cathair is feminine: na cathrach."},
-     {"q": "after dinner", "options": ["tar éis an dinnéar", "tar éis an dinnéir", "tar éis den dinnéar"], "answer": 1, "why": "Dinnéar becomes dinnéir."},
-     {"q": "the woman of the house", "options": ["an bhean an tí", "bean an teach", "bean an tí"], "answer": 2, "why": "One an, and teach becomes tí."},
-     {"q": "Seán's house", "options": ["teach Sheáin", "teach Seán", "teach de Sheán"], "answer": 0, "why": "Séimhiú and a slender ending."},
-     {"q": "the local people", "options": ["muintir an áit", "muintir na háite", "muintir na áite"], "answer": 1, "why": "Na puts h on a vowel."},
-     {"q": "Someone is waiting for you at the foot of the hill. What do they say on the phone?", "options": ["Tá mé ag an bun an chnoic.", "Tá mé ag bun den chnoc.", "Tá mé ag bun an chnoic."], "answer": 2, "why": "Bun has no an of its own."},
-     {"q": "all over the country", "options": ["ar fud na tíre", "ar fud an tír", "ar fud den tír"], "answer": 0, "why": "Tír is feminine: na tíre."}
-    ]},
-    {"kind": "gap", "title": "The second noun", "help": "Put the word in brackets in the form it has in the phrase.", "items": [
-     {"q": "Ba mhaith liom gloine ___. (fíon)", "x": "fíona", "en": "I would like a glass of wine.", "why": "Fíon becomes fíona."},
-     {"q": "Bíonn sé gnóthach i lár na ___. (seachtain)", "x": "seachtaine", "en": "He's busy in the middle of the week.", "why": "Seachtain becomes seachtaine."},
-     {"q": "Tá oifig an phoist i lár an ___. (baile)", "x": "bhaile", "en": "The post office is in the middle of town.", "why": "An + séimhiú."},
-     {"q": "Tá an t-óstán ag barr an ___. (cnoc)", "x": "chnoic", "en": "The hotel is at the top of the hill.", "why": "Cnoc becomes cnoic, with séimhiú."},
-     {"q": "Chuala mé madra i lár na ___. (oíche)", "x": "hoíche", "en": "I heard a dog in the middle of the night.", "why": "Na puts h on a vowel."},
-     {"q": "Beidh mé ar ais i gceann ___. (mí)", "x": "míosa", "en": "I'll be back in a month.", "why": "Mí becomes míosa."},
-     {"q": "Tá cairde aici ar fud an ___. (domhan)", "x": "domhain", "en": "She has friends all over the world.", "why": "Domhan becomes domhain. D doesn't change."},
-     {"q": "Tar éis ___ d'imigh sí. (tamall)", "x": "tamaill", "en": "After a while she left.", "why": "Tamall becomes tamaill."},
-     {"q": "Tá doras an ___ ar oscailt. (teach)", "x": "tí", "en": "The door of the house is open.", "why": "Teach becomes tí."},
-     {"q": "Is as Contae na ___ í. (Gaillimh)", "x": "Gaillimhe", "en": "She's from County Galway.", "why": "Gaillimh becomes Gaillimhe."}
-    ]},
-    {"kind": "match", "title": "Match the pairs", "items": [
-     {"x": "seomra folctha", "en": "a bathroom"},
-     {"x": "mála taistil", "en": "a travel bag"},
-     {"x": "cárta poist", "en": "a postcard"},
-     {"x": "siopa leabhar", "en": "a bookshop"},
-     {"x": "fear an phoist", "en": "the postman"},
-     {"x": "tús na bliana", "en": "the start of the year"},
-     {"x": "barr an staighre", "en": "the top of the stairs"},
-     {"x": "tar éis na scoile", "en": "after school"}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "I'd like a cup of coffee and a glass of water.", "x": "Ba mhaith liom cupán caife agus gloine uisce.", "why": "No word for of."},
-     {"en": "We live in the city centre.", "x": "Táimid inár gcónaí i lár na cathrach.", "alts": ["Tá muid inár gcónaí i lár na cathrach.", "Cónaímid i lár na cathrach.", "Cónaíonn muid i lár na cathrach.", "Tá cónaí orainn i lár na cathrach."], "why": "Lár has no an of its own."},
-     {"en": "I'll see you after dinner.", "x": "Feicfidh mé tar éis an dinnéir thú.", "alts": ["Feicfidh mé thú tar éis an dinnéir.", "Feicfidh mé tú tar éis an dinnéir.", "Feicfidh mé sibh tar éis an dinnéir.", "Feicfidh mé tar éis an dinnéir sibh."], "why": "Tar éis an dinnéir."},
-     {"en": "She works during the day.", "x": "Oibríonn sí i rith an lae.", "alts": ["Bíonn sí ag obair i rith an lae.", "Oibríonn sí sa lá.", "Oibríonn sí i gcaitheamh an lae."], "why": "During the day: i rith an lae."},
-     {"en": "Seán's house is at the foot of the hill.", "x": "Tá teach Sheáin ag bun an chnoic.", "why": "Teach Sheáin, and bun an chnoic."},
-     {"en": "After a while she opened the door.", "x": "Tar éis tamaill d'oscail sí an doras.", "alts": ["D'oscail sí an doras tar éis tamaill."], "why": "After a while: tar éis tamaill."},
-     {"en": "The local people are friendly.", "x": "Tá muintir na háite cairdiúil.", "alts": ["Is daoine cairdiúla iad muintir na háite."], "why": "Of the place: na háite."},
-     {"en": "He's from County Cork.", "x": "Is as Contae Chorcaí é.", "alts": ["Is as Co. Chorcaí é.", "Tá sé as Contae Chorcaí."], "why": "Contae Chorcaí."},
-     {"en": "There was snow all over the country.", "x": "Bhí sneachta ar fud na tíre.", "alts": ["Bhí sneachta ann ar fud na tíre."], "why": "All over the country: ar fud na tíre."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Dúirt sí go cheannaigh sí gúna nua.", "x": "Dúirt sí gur cheannaigh sí gúna nua.", "en": "She said that she bought a new dress.", "why": "That with a past verb is gur."},
-     {"bad": "Sin í an bhean cé a labhair linn.", "x": "Sin í an bhean a labhair linn.", "en": "That's the woman who spoke to us.", "why": "Who here is a."},
-     {"bad": "Má bheidh sé fliuch, fanfaimid sa bhaile.", "x": "Má bhíonn sé fliuch, fanfaimid sa bhaile.", "alts": ["Má tá sé fliuch, fanfaimid sa bhaile.", "Má bhíonn sé fliuch, fanfaidh muid sa bhaile."], "en": "If it's wet, we'll stay at home.", "why": "No future after má."},
-     {"bad": "Nuair a raibh mé óg, bhí cat agam.", "x": "Nuair a bhí mé óg, bhí cat agam.", "en": "When I was young, I had a cat.", "why": "Nuair a bhí."},
-     {"bad": "Tá an leabhar seo níos suimiúil ná an ceann sin.", "x": "Tá an leabhar seo níos suimiúla ná an ceann sin.", "en": "This book is more interesting than that one.", "why": "Úil becomes úla."},
-     {"bad": "Is í Róisín an duine is óg sa teach.", "x": "Is í Róisín an duine is óige sa teach.", "en": "Róisín is the youngest person in the house.", "why": "Óg becomes óige."},
-     {"bad": "Tá bróga dubh uirthi.", "x": "Tá bróga dubha uirthi.", "en": "She's wearing black shoes.", "why": "The adjective is plural: dubha."},
-     {"bad": "Tá trí leabhair ar an mbord.", "x": "Tá trí leabhar ar an mbord.", "alts": ["Tá trí leabhar ar an bhord."], "en": "There are three books on the table.", "why": "The noun stays singular after a number."},
-     {"bad": "Sheol mé ríomhphost do Mháire.", "x": "Sheol mé ríomhphost chuig Máire.", "en": "I sent an e-mail to Máire.", "why": "Send to: chuig."},
-     {"bad": "Deir sé ní tháinig an bus.", "x": "Deir sé nár tháinig an bus.", "en": "He says that the bus didn't come.", "why": "That not with a past verb is nár."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "a cup of tea",
+       "options": [
+        "cupán thae",
+        "cupán tae",
+        "cupán an tae"
+       ],
+       "answer": 1,
+       "why": "No an, and no séimhiú after cupán."
+      },
+      {
+       "q": "the end of the day",
+       "options": [
+        "deireadh an lae",
+        "deireadh den lá",
+        "an deireadh an lae"
+       ],
+       "answer": 0,
+       "why": "One an, and lá becomes lae."
+      },
+      {
+       "q": "in the city centre",
+       "options": [
+        "i lár an cathair",
+        "i lár an chathrach",
+        "i lár na cathrach"
+       ],
+       "answer": 2,
+       "why": "Cathair is feminine: na cathrach."
+      },
+      {
+       "q": "after dinner",
+       "options": [
+        "tar éis an dinnéar",
+        "tar éis an dinnéir",
+        "tar éis den dinnéar"
+       ],
+       "answer": 1,
+       "why": "Dinnéar becomes dinnéir."
+      },
+      {
+       "q": "the woman of the house",
+       "options": [
+        "an bhean an tí",
+        "bean an teach",
+        "bean an tí"
+       ],
+       "answer": 2,
+       "why": "One an, and teach becomes tí."
+      },
+      {
+       "q": "Seán's house",
+       "options": [
+        "teach Sheáin",
+        "teach Seán",
+        "teach de Sheán"
+       ],
+       "answer": 0,
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "the local people",
+       "options": [
+        "muintir an áit",
+        "muintir na háite",
+        "muintir na áite"
+       ],
+       "answer": 1,
+       "why": "Na puts h on a vowel."
+      },
+      {
+       "q": "Someone is waiting for you at the foot of the hill. What do they say on the phone?",
+       "options": [
+        "Tá mé ag an bun an chnoic.",
+        "Tá mé ag bun den chnoc.",
+        "Tá mé ag bun an chnoic."
+       ],
+       "answer": 2,
+       "why": "Bun has no an of its own."
+      },
+      {
+       "q": "all over the country",
+       "options": [
+        "ar fud na tíre",
+        "ar fud an tír",
+        "ar fud den tír"
+       ],
+       "answer": 0,
+       "why": "Tír is feminine: na tíre."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The second noun",
+     "help": "Put the word in brackets in the form it has in the phrase.",
+     "items": [
+      {
+       "q": "Ba mhaith liom gloine ___. (fíon)",
+       "x": "fíona",
+       "en": "I would like a glass of wine.",
+       "why": "Fíon becomes fíona."
+      },
+      {
+       "q": "Bíonn sé gnóthach i lár na ___. (seachtain)",
+       "x": "seachtaine",
+       "en": "He's busy in the middle of the week.",
+       "why": "Seachtain becomes seachtaine."
+      },
+      {
+       "q": "Tá oifig an phoist i lár an ___. (baile)",
+       "x": "bhaile",
+       "en": "The post office is in the middle of town.",
+       "why": "An + séimhiú."
+      },
+      {
+       "q": "Tá an t-óstán ag barr an ___. (cnoc)",
+       "x": "chnoic",
+       "en": "The hotel is at the top of the hill.",
+       "why": "Cnoc becomes cnoic, with séimhiú."
+      },
+      {
+       "q": "Chuala mé madra i lár na ___. (oíche)",
+       "x": "hoíche",
+       "en": "I heard a dog in the middle of the night.",
+       "why": "Na puts h on a vowel."
+      },
+      {
+       "q": "Beidh mé ar ais i gceann ___. (mí)",
+       "x": "míosa",
+       "en": "I'll be back in a month.",
+       "why": "Mí becomes míosa."
+      },
+      {
+       "q": "Tá cairde aici ar fud an ___. (domhan)",
+       "x": "domhain",
+       "en": "She has friends all over the world.",
+       "why": "Domhan becomes domhain. D doesn't change."
+      },
+      {
+       "q": "Tar éis ___ d'imigh sí. (tamall)",
+       "x": "tamaill",
+       "en": "After a while she left.",
+       "why": "Tamall becomes tamaill."
+      },
+      {
+       "q": "Tá doras an ___ ar oscailt. (teach)",
+       "x": "tí",
+       "en": "The door of the house is open.",
+       "why": "Teach becomes tí."
+      },
+      {
+       "q": "Is as Contae na ___ í. (Gaillimh)",
+       "x": "Gaillimhe",
+       "en": "She's from County Galway.",
+       "why": "Gaillimh becomes Gaillimhe."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "seomra folctha",
+       "en": "a bathroom"
+      },
+      {
+       "x": "mála taistil",
+       "en": "a travel bag"
+      },
+      {
+       "x": "cárta poist",
+       "en": "a postcard"
+      },
+      {
+       "x": "siopa leabhar",
+       "en": "a bookshop"
+      },
+      {
+       "x": "fear an phoist",
+       "en": "the postman"
+      },
+      {
+       "x": "tús na bliana",
+       "en": "the start of the year"
+      },
+      {
+       "x": "barr an staighre",
+       "en": "the top of the stairs"
+      },
+      {
+       "x": "tar éis na scoile",
+       "en": "after school"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I'd like a cup of coffee and a glass of water.",
+       "x": "Ba mhaith liom cupán caife agus gloine uisce.",
+       "why": "No word for of."
+      },
+      {
+       "en": "We live in the city centre.",
+       "x": "Táimid inár gcónaí i lár na cathrach.",
+       "alts": [
+        "Tá muid inár gcónaí i lár na cathrach.",
+        "Cónaímid i lár na cathrach.",
+        "Cónaíonn muid i lár na cathrach.",
+        "Tá cónaí orainn i lár na cathrach."
+       ],
+       "why": "Lár has no an of its own."
+      },
+      {
+       "en": "I'll see you after dinner.",
+       "x": "Feicfidh mé tar éis an dinnéir thú.",
+       "alts": [
+        "Feicfidh mé thú tar éis an dinnéir.",
+        "Feicfidh mé tú tar éis an dinnéir.",
+        "Feicfidh mé sibh tar éis an dinnéir.",
+        "Feicfidh mé tar éis an dinnéir sibh."
+       ],
+       "why": "Tar éis an dinnéir."
+      },
+      {
+       "en": "She works during the day.",
+       "x": "Oibríonn sí i rith an lae.",
+       "alts": [
+        "Bíonn sí ag obair i rith an lae.",
+        "Oibríonn sí sa lá.",
+        "Oibríonn sí i gcaitheamh an lae."
+       ],
+       "why": "During the day: i rith an lae."
+      },
+      {
+       "en": "Seán's house is at the foot of the hill.",
+       "x": "Tá teach Sheáin ag bun an chnoic.",
+       "why": "Teach Sheáin, and bun an chnoic."
+      },
+      {
+       "en": "After a while she opened the door.",
+       "x": "Tar éis tamaill d'oscail sí an doras.",
+       "alts": [
+        "D'oscail sí an doras tar éis tamaill."
+       ],
+       "why": "After a while: tar éis tamaill."
+      },
+      {
+       "en": "The local people are friendly.",
+       "x": "Tá muintir na háite cairdiúil.",
+       "alts": [
+        "Is daoine cairdiúla iad muintir na háite."
+       ],
+       "why": "Na háite means of the place."
+      },
+      {
+       "en": "He's from County Cork.",
+       "x": "Is as Contae Chorcaí é.",
+       "alts": [
+        "Is as Co. Chorcaí é.",
+        "Tá sé as Contae Chorcaí."
+       ],
+       "why": "Contae Chorcaí."
+      },
+      {
+       "en": "There was snow all over the country.",
+       "x": "Bhí sneachta ar fud na tíre.",
+       "alts": [
+        "Bhí sneachta ann ar fud na tíre."
+       ],
+       "why": "All over the country: ar fud na tíre."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Dúirt sí go cheannaigh sí gúna nua.",
+       "x": "Dúirt sí gur cheannaigh sí gúna nua.",
+       "en": "She said that she bought a new dress.",
+       "why": "That with a past verb is gur."
+      },
+      {
+       "bad": "Sin í an bhean cé a labhair linn.",
+       "x": "Sin í an bhean a labhair linn.",
+       "en": "That's the woman who spoke to us.",
+       "why": "Who here is a."
+      },
+      {
+       "bad": "Má bheidh sé fliuch, fanfaimid sa bhaile.",
+       "x": "Má bhíonn sé fliuch, fanfaimid sa bhaile.",
+       "alts": [
+        "Má tá sé fliuch, fanfaimid sa bhaile.",
+        "Má bhíonn sé fliuch, fanfaidh muid sa bhaile."
+       ],
+       "en": "If it's wet, we'll stay at home.",
+       "why": "No future after má."
+      },
+      {
+       "bad": "Nuair a raibh mé óg, bhí cat agam.",
+       "x": "Nuair a bhí mé óg, bhí cat agam.",
+       "en": "When I was young, I had a cat.",
+       "why": "Nuair a bhí."
+      },
+      {
+       "bad": "Tá an leabhar seo níos suimiúil ná an ceann sin.",
+       "x": "Tá an leabhar seo níos suimiúla ná an ceann sin.",
+       "en": "This book is more interesting than that one.",
+       "why": "Úil becomes úla."
+      },
+      {
+       "bad": "Is í Róisín an duine is óg sa teach.",
+       "x": "Is í Róisín an duine is óige sa teach.",
+       "en": "Róisín is the youngest person in the house.",
+       "why": "Óg becomes óige."
+      },
+      {
+       "bad": "Tá bróga dubh uirthi.",
+       "x": "Tá bróga dubha uirthi.",
+       "en": "She's wearing black shoes.",
+       "why": "The adjective is plural: dubha."
+      },
+      {
+       "bad": "Tá trí leabhair ar an mbord.",
+       "x": "Tá trí leabhar ar an mbord.",
+       "alts": [
+        "Tá trí leabhar ar an bhord."
+       ],
+       "en": "There are three books on the table.",
+       "why": "The noun stays singular after a number."
+      },
+      {
+       "bad": "Sheol mé ríomhphost do Mháire.",
+       "x": "Sheol mé ríomhphost chuig Máire.",
+       "en": "I sent an e-mail to Máire.",
+       "why": "Chuig means send to."
+      },
+      {
+       "bad": "Deir sé ní tháinig an bus.",
+       "x": "Deir sé nár tháinig an bus.",
+       "en": "He says that the bus didn't come.",
+       "why": "That not with a past verb is nár."
+      }
+     ]
+    }
    ]
   },
   {
@@ -173,70 +732,272 @@
    "canDo": "call people by name and begin and end a letter or an e-mail",
    "intro": "To call someone or write to someone, put a before the name, with séimhiú. This form is the vocative (an tuiseal gairmeach). Most men's names also end slender.",
    "words": [
-    {"x": "a dhaoine uaisle", "en": "ladies and gentlemen"},
-    {"x": "a chairde", "en": "friends (calling)"},
-    {"x": "a stór", "en": "darling"},
-    {"x": "a ghrá", "en": "love (calling)"},
-    {"x": "a thaisce", "en": "my dear"},
-    {"x": "a mhac", "en": "son (calling)"},
-    {"x": "a Mhamó", "en": "granny (calling)"},
-    {"x": "le meas", "en": "respectfully"},
-    {"x": "le gach dea-ghuí", "en": "with all good wishes"},
-    {"x": "slán go fóill", "en": "bye for now"},
-    {"x": "cara pinn (m)", "en": "pen friend"},
-    {"x": "gaol (m), gaolta", "en": "relative, relatives"},
-    {"x": "teachtaire (m)", "en": "messenger"},
-    {"x": "gearán (m)", "en": "complaint"},
-    {"x": "moladh (m)", "en": "praise, recommendation"},
-    {"x": "grá (m)", "en": "love"}
+    {
+     "x": "a dhaoine uaisle",
+     "en": "ladies and gentlemen"
+    },
+    {
+     "x": "a chairde",
+     "en": "friends (calling)"
+    },
+    {
+     "x": "a stór",
+     "en": "darling"
+    },
+    {
+     "x": "a ghrá",
+     "en": "love (calling)"
+    },
+    {
+     "x": "a thaisce",
+     "en": "my dear"
+    },
+    {
+     "x": "a mhac",
+     "en": "son (calling)"
+    },
+    {
+     "x": "a Mhamó",
+     "en": "granny (calling)"
+    },
+    {
+     "x": "le meas",
+     "en": "respectfully"
+    },
+    {
+     "x": "le gach dea-ghuí",
+     "en": "with all good wishes"
+    },
+    {
+     "x": "slán go fóill",
+     "en": "bye for now"
+    },
+    {
+     "x": "cara pinn (m)",
+     "en": "pen friend"
+    },
+    {
+     "x": "gaol (m), gaolta",
+     "en": "relative, relatives"
+    },
+    {
+     "x": "teachtaire (m)",
+     "en": "messenger"
+    },
+    {
+     "x": "gearán (m)",
+     "en": "complaint"
+    },
+    {
+     "x": "moladh (m)",
+     "en": "praise, recommendation"
+    },
+    {
+     "x": "grá (m)",
+     "en": "love"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Women's names: a + séimhiú"},
-    {"t": "table", "head": ["Name", "Calling", "Name", "Calling"], "rows": [
-     ["Máire", "a Mháire", "Bríd", "a Bhríd"],
-     ["Cáit", "a Cháit", "Síle", "a Shíle"],
-     ["Gráinne", "a Ghráinne", "Nóra", "a Nóra"],
-     ["Róisín", "a Róisín", "Áine", "a Áine"]
-    ], "targetCols": [0, 1, 2, 3]},
-    {"t": "h", "text": "Men's names: a + séimhiú + slender ending"},
-    {"t": "table", "head": ["Name", "Calling", "Name", "Calling"], "rows": [
-     ["Seán", "a Sheáin", "Tomás", "a Thomáis"],
-     ["Peadar", "a Pheadair", "Cathal", "a Chathail"],
-     ["Séamas", "a Shéamais", "Micheál", "a Mhichíl"],
-     ["Pól", "a Phóil", "Colm", "a Choilm"],
-     ["Pádraig", "a Phádraig", "Liam", "a Liam"],
-     ["Eoin", "a Eoin", "", ""]
-    ], "targetCols": [0, 1, 2, 3]},
-    {"t": "p", "html": "The letters l, n, r and vowels don't change. Pádraig and Eoin are already slender, and Liam stays as it is. A foreign name gets no ending: <i>a Emma</i>."},
-    {"t": "h", "text": "Other words"},
-    {"t": "list", "items": [
-     "<i>a chara, a chairde</i>: friend, friends",
-     "<i>a stór, a ghrá, a thaisce</i>: darling, love, my dear",
-     "<i>a mhac, a chailín</i>: son, girl",
-     "<i>a pháistí</i>: children",
-     "<i>a Mhamaí, a Dhaidí, a Mhamó</i>: Mammy, Daddy, Granny",
-     "<i>a dhochtúir, a mhúinteoir</i>: doctor, teacher",
-     "<i>a dhaoine uaisle</i>: ladies and gentlemen"
-    ]},
-    {"t": "p", "html": "Only for calling: <i>Tar anseo, a Sheáin</i> (come here, Seán), but <i>Is é Seán an cócaire</i> (Seán is the cook) and <i>Tá Seán anseo</i> (Seán is here)."},
-    {"t": "h", "text": "Beginning and ending a letter"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["A Mháire, a chara,", "Dear Máire, (to a friend)"],
-     ["A chara,", "Dear Sir or Madam, (formal)"],
-     ["Slán go fóill,", "Bye for now,"],
-     ["Grá mór,", "Lots of love,"],
-     ["Le gach dea-ghuí,", "With all good wishes,"],
-     ["Is mise, le meas,", "Yours faithfully, (formal)"]
-    ], "targetCols": [0]},
-    {"t": "model", "title": "A formal e-mail", "html": "<i>A chara,<br>Go raibh maith agat as do ríomhphost.<br>Tá mé ag scríobh chugat faoin seomra.<br>An bhféadfá na praghsanna a sheoladh chugam, le do thoil?<br>Is mise, le meas,<br>Nina</i>"},
-    {"t": "ex", "items": [
-     {"x": "Tá cara pinn agam sa Spáinn agus gaolta agam i Meiriceá.", "en": "I have a pen friend in Spain and relatives in America."},
-     {"x": "Tháinig teachtaire leis an litir.", "en": "A messenger came with the letter."},
-     {"x": "Fuair an cócaire moladh mór.", "en": "The cook got great praise."},
-     {"x": "A chara, tá gearán agam faoin óstán.", "en": "Dear Sir or Madam, I have a complaint about the hotel."},
-     {"x": "Tá siad i ngrá le chéile, a Mhamó.", "en": "They are in love with each other, Granny."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>a Seán, a Sheán</i> are wrong: <i>a Sheáin</i>.<br><i>Dia duit</i> is for speaking. A formal letter begins <i>A chara</i>.<br><i>Tá a Sheáin anseo</i> is wrong: <i>Tá Seán anseo</i>."}
+    {
+     "t": "h",
+     "text": "Women's names: a + séimhiú"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Name",
+      "Calling",
+      "Name",
+      "Calling"
+     ],
+     "rows": [
+      [
+       "Máire",
+       "a Mháire",
+       "Bríd",
+       "a Bhríd"
+      ],
+      [
+       "Cáit",
+       "a Cháit",
+       "Síle",
+       "a Shíle"
+      ],
+      [
+       "Gráinne",
+       "a Ghráinne",
+       "Nóra",
+       "a Nóra"
+      ],
+      [
+       "Róisín",
+       "a Róisín",
+       "Áine",
+       "a Áine"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Men's names: a + séimhiú + slender ending"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Name",
+      "Calling",
+      "Name",
+      "Calling"
+     ],
+     "rows": [
+      [
+       "Seán",
+       "a Sheáin",
+       "Tomás",
+       "a Thomáis"
+      ],
+      [
+       "Peadar",
+       "a Pheadair",
+       "Cathal",
+       "a Chathail"
+      ],
+      [
+       "Séamas",
+       "a Shéamais",
+       "Micheál",
+       "a Mhichíl"
+      ],
+      [
+       "Pól",
+       "a Phóil",
+       "Colm",
+       "a Choilm"
+      ],
+      [
+       "Pádraig",
+       "a Phádraig",
+       "Liam",
+       "a Liam"
+      ],
+      [
+       "Eoin",
+       "a Eoin",
+       "",
+       ""
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The letters l, n, r and vowels don't change. Pádraig and Eoin are already slender, and Liam stays as it is. A foreign name gets no ending: <i>a Emma</i>."
+    },
+    {
+     "t": "h",
+     "text": "Other words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>a chara, a chairde</i>: friend, friends",
+      "<i>a stór, a ghrá, a thaisce</i>: darling, love, my dear",
+      "<i>a mhac, a chailín</i>: son, girl",
+      "<i>a pháistí</i>: children",
+      "<i>a Mhamaí, a Dhaidí, a Mhamó</i>: Mammy, Daddy, Granny",
+      "<i>a dhochtúir, a mhúinteoir</i>: doctor, teacher",
+      "<i>a dhaoine uaisle</i>: ladies and gentlemen"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Only for calling: <i>Tar anseo, a Sheáin</i> (come here, Seán), but <i>Is é Seán an cócaire</i> (Seán is the cook) and <i>Tá Seán anseo</i> (Seán is here)."
+    },
+    {
+     "t": "h",
+     "text": "Beginning and ending a letter"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "A Mháire, a chara,",
+       "Dear Máire, (to a friend)"
+      ],
+      [
+       "A chara,",
+       "Dear Sir or Madam, (formal)"
+      ],
+      [
+       "Slán go fóill,",
+       "Bye for now,"
+      ],
+      [
+       "Grá mór,",
+       "Lots of love,"
+      ],
+      [
+       "Le gach dea-ghuí,",
+       "With all good wishes,"
+      ],
+      [
+       "Is mise, le meas,",
+       "Yours faithfully, (formal)"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "model",
+     "title": "A formal e-mail",
+     "html": "<i>A chara,<br>Go raibh maith agat as do ríomhphost.<br>Tá mé ag scríobh chugat faoin seomra.<br>An bhféadfá na praghsanna a sheoladh chugam, le do thoil?<br>Is mise, le meas,<br>Nina</i>"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Tá cara pinn agam sa Spáinn agus gaolta agam i Meiriceá.",
+       "en": "I have a pen friend in Spain and relatives in America."
+      },
+      {
+       "x": "Tháinig teachtaire leis an litir.",
+       "en": "A messenger came with the letter."
+      },
+      {
+       "x": "Fuair an cócaire moladh mór.",
+       "en": "The cook got great praise."
+      },
+      {
+       "x": "A chara, tá gearán agam faoin óstán.",
+       "en": "Dear Sir or Madam, I have a complaint about the hotel."
+      },
+      {
+       "x": "Tá siad i ngrá le chéile, a Mhamó.",
+       "en": "They are in love with each other, Granny."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>a Seán, a Sheán</i> are wrong: <i>a Sheáin</i>.<br><i>Dia duit</i> is for speaking. A formal letter begins <i>A chara</i>.<br><i>Tá a Sheáin anseo</i> is wrong: <i>Tá Seán anseo</i>."
+    }
    ],
    "rules": [
     "Women: a + séimhiú: a Mháire, a Cháit. No change: a Nóra, a Áine",
@@ -246,60 +1007,346 @@
     "Thank you for: go raibh maith agat as"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "You are calling Seán from the garden.", "options": ["Tar anseo, a Seán!", "Tar anseo, a Sheáin!", "Tar anseo, a Sheán!"], "answer": 1, "why": "Séimhiú and a slender ending."},
-     {"q": "You are calling Máire.", "options": ["a Mháire", "a Mháir", "a Máire"], "answer": 0, "why": "Séimhiú only."},
-     {"q": "You are calling Nóra.", "options": ["a Nhóra", "a hNóra", "a Nóra"], "answer": 2, "why": "N doesn't change."},
-     {"q": "You are thanking Cathal.", "options": ["Go raibh maith agat, a Chathail.", "Go raibh maith agat, a Chathal.", "Go raibh maith agat, a Cathail."], "answer": 0, "why": "Séimhiú and a slender ending."},
-     {"q": "You are writing to an office. How do you begin?", "options": ["Dia duit, a chara,", "A chara,", "A stór,"], "answer": 1, "why": "A formal letter begins A chara."},
-     {"q": "You are speaking to a hall full of people. How do you begin?", "options": ["A dhuine uasail,", "A mhac,", "A dhaoine uaisle,"], "answer": 2, "why": "A dhaoine uaisle: ladies and gentlemen."},
-     {"q": "Seán is the cook.", "options": ["Is é a Sheáin an cócaire.", "Is é Sheáin an cócaire.", "Is é Seán an cócaire."], "answer": 2, "why": "A Sheáin is only for calling him."},
-     {"q": "You are writing to a bank. How do you end?", "options": ["Grá mór,", "Is mise, le meas,", "Slán go fóill, a thaisce,"], "answer": 1, "why": "Is mise, le meas is the formal ending."},
-     {"q": "You are calling the children in.", "options": ["Tagaigí isteach, a pháistí!", "Tagaigí isteach, a páistí!", "Tagaigí isteach, na páistí!"], "answer": 0, "why": "A + séimhiú in the plural too."}
-    ]},
-    {"kind": "gap", "title": "Call them", "help": "Write a and the name or word in its calling form.", "items": [
-     {"q": "Cá raibh tú, ___? (Tomás)", "x": "a Thomáis", "en": "Where were you, Tomás?", "why": "Séimhiú and a slender ending."},
-     {"q": "Suigh síos, ___. (Cáit)", "x": "a Cháit", "en": "Sit down, Cáit.", "why": "Séimhiú only."},
-     {"q": "Lá breithe sona duit, ___! (Áine)", "x": "a Áine", "en": "Happy birthday, Áine!", "why": "A vowel doesn't change."},
-     {"q": "An bhfuil cabhair uait, ___? (Séamas)", "x": "a Shéamais", "en": "Do you want help, Séamas?", "why": "Séimhiú and a slender ending."},
-     {"q": "Comhghairdeas, ___! (Gráinne)", "x": "a Ghráinne", "en": "Congratulations, Gráinne!", "why": "Séimhiú only."},
-     {"q": "Tá an ceart agat, ___. (Micheál)", "x": "a Mhichíl", "en": "You're right, Micheál.", "why": "Micheál becomes Mhichíl."},
-     {"q": "Tabhair an fón dom, ___. (Pól)", "x": "a Phóil", "en": "Give me the phone, Pól.", "why": "Séimhiú and a slender ending."},
-     {"q": "Ar chodail tú go maith, ___? (Liam)", "x": "a Liam", "en": "Did you sleep well, Liam?", "why": "Liam stays as it is."},
-     {"q": "Tá fáilte romhaibh, ___. (cairde)", "x": "a chairde", "en": "You are welcome, friends.", "why": "A + séimhiú."},
-     {"q": "Tá mo scornach tinn, ___. (dochtúir)", "x": "a dhochtúir", "en": "I have a sore throat, doctor.", "why": "A + séimhiú."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "Thank you for your e-mail, Colm.", "x": "Go raibh maith agat as do ríomhphost, a Choilm.", "why": "Thank you for: as."},
-     {"en": "I'm writing to you about the room.", "x": "Tá mé ag scríobh chugat faoin seomra.", "why": "Write to: scríobh chuig."},
-     {"en": "Could you send me a list?", "x": "An bhféadfá liosta a sheoladh chugam?", "why": "Object + a + verbal noun."},
-     {"en": "There's an old woman at the door, Peadar.", "x": "Tá seanbhean ag an doras, a Pheadair.", "why": "The name in its calling form."},
-     {"en": "I have a pen friend in Boston.", "x": "Tá cara pinn agam i mBostún.", "why": "I puts urú on Bostún."},
-     {"en": "She fell in love with a musician.", "x": "Thit sí i ngrá le ceoltóir.", "why": "In love with: i ngrá le."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "Good morning, Cathal.", "x": "Maidin mhaith, a Chathail.", "alts": ["Dia duit ar maidin, a Chathail."], "why": "A Chathail."},
-     {"en": "Come in, Bríd.", "x": "Tar isteach, a Bhríd.", "why": "A + séimhiú."},
-     {"en": "Thank you for your letter, Seán.", "x": "Go raibh maith agat as do litir, a Sheáin.", "alts": ["Go raibh míle maith agat as do litir, a Sheáin.", "Go raibh maith agat as an litir, a Sheáin."], "why": "Thank you for: as."},
-     {"en": "I have a complaint about the menu.", "x": "Tá gearán agam faoin mbiachlár.", "alts": ["Tá gearán agam faoin bhiachlár.", "Tá gearán le déanamh agam faoin mbiachlár."], "why": "Faoin puts urú on b."},
-     {"en": "She's in love with Tomás.", "x": "Tá sí i ngrá le Tomás.", "why": "No calling form after le."},
-     {"en": "Good night, darling.", "x": "Oíche mhaith, a stór.", "alts": ["Oíche mhaith, a ghrá.", "Oíche mhaith, a thaisce."], "why": "St doesn't change."},
-     {"en": "Bye for now, friends.", "x": "Slán go fóill, a chairde.", "alts": ["Slán anois, a chairde."], "why": "A + séimhiú."},
-     {"en": "I have relatives in County Clare.", "x": "Tá gaolta agam i gContae an Chláir.", "alts": ["Tá daoine muinteartha agam i gContae an Chláir.", "Tá gaolta agam i gCo. an Chláir."], "why": "I changes only the first noun."}
-    ]},
-    {"kind": "gap", "title": "Back again", "help": "One word in each gap.", "items": [
-     {"q": "Tá sí ina cónaí anseo le trí ___. (bliain)", "x": "bliana", "en": "She has been living here for three years.", "why": "Bliana after three to six."},
-     {"q": "Bhí mé i Londain ar ___ míosa.", "x": "feadh", "en": "I was in London for a month.", "why": "Finished time: ar feadh."},
-     {"q": "Rith an páiste ___ an staighre.", "x": "suas", "en": "The child ran up the stairs.", "why": "Going up is suas."},
-     {"q": "Tá Áine ___ staighre.", "x": "thuas", "en": "Áine is upstairs.", "why": "Being up there is thuas."},
-     {"q": "Cé mhéad úll atá uait? Trí ___.", "x": "cinn", "en": "How many apples do you want? Three.", "why": "Not a trí on its own: trí cinn."},
-     {"q": "Tá an dinnéar ullmhaithe ___. (they)", "x": "acu", "en": "They have made the dinner.", "why": "Who has done it comes after ag: acu."},
-     {"q": "Bhíomar ag caint ___. (about you)", "x": "fút", "en": "We were talking about you.", "why": "Faoi + you is fút."},
-     {"q": "Tháinig beart ___ inné. (to her)", "x": "chuici", "en": "A parcel came to her yesterday.", "why": "Chuig + her is chuici."},
-     {"q": "Arbh ___ leat tae nó caife?", "x": "fhearr", "en": "Would you prefer tea or coffee?", "why": "Arbh fhearr leat?"},
-     {"q": "Tá siad ina ___ i gCorcaigh. (cónaí)", "x": "gcónaí", "en": "They live in Cork.", "why": "Ina (their) puts urú on cónaí."},
-     {"q": "An ___ an fhuinneog a oscailt? (could I)", "x": "bhféadfainn", "en": "Could I open the window?", "why": "Could I: an bhféadfainn."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "You are calling Seán from the garden.",
+       "options": [
+        "Tar anseo, a Seán!",
+        "Tar anseo, a Sheáin!",
+        "Tar anseo, a Sheán!"
+       ],
+       "answer": 1,
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "You are calling Máire.",
+       "options": [
+        "a Mháire",
+        "a Mháir",
+        "a Máire"
+       ],
+       "answer": 0,
+       "why": "Séimhiú only."
+      },
+      {
+       "q": "You are calling Nóra.",
+       "options": [
+        "a Nhóra",
+        "a hNóra",
+        "a Nóra"
+       ],
+       "answer": 2,
+       "why": "N doesn't change."
+      },
+      {
+       "q": "You are thanking Cathal.",
+       "options": [
+        "Go raibh maith agat, a Chathail.",
+        "Go raibh maith agat, a Chathal.",
+        "Go raibh maith agat, a Cathail."
+       ],
+       "answer": 0,
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "You are writing to an office. How do you begin?",
+       "options": [
+        "Dia duit, a chara,",
+        "A chara,",
+        "A stór,"
+       ],
+       "answer": 1,
+       "why": "A formal letter begins A chara."
+      },
+      {
+       "q": "You are speaking to a hall full of people. How do you begin?",
+       "options": [
+        "A dhuine uasail,",
+        "A mhac,",
+        "A dhaoine uaisle,"
+       ],
+       "answer": 2,
+       "why": "A dhaoine uaisle: ladies and gentlemen."
+      },
+      {
+       "q": "Seán is the cook.",
+       "options": [
+        "Is é a Sheáin an cócaire.",
+        "Is é Sheáin an cócaire.",
+        "Is é Seán an cócaire."
+       ],
+       "answer": 2,
+       "why": "A Sheáin is only for calling him."
+      },
+      {
+       "q": "You are writing to a bank. How do you end?",
+       "options": [
+        "Grá mór,",
+        "Is mise, le meas,",
+        "Slán go fóill, a thaisce,"
+       ],
+       "answer": 1,
+       "why": "Is mise, le meas is the formal ending."
+      },
+      {
+       "q": "You are calling the children in.",
+       "options": [
+        "Tagaigí isteach, a pháistí!",
+        "Tagaigí isteach, a páistí!",
+        "Tagaigí isteach, na páistí!"
+       ],
+       "answer": 0,
+       "why": "A + séimhiú in the plural too."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Call them",
+     "help": "Write a and the name or word in its calling form.",
+     "items": [
+      {
+       "q": "Cá raibh tú, ___? (Tomás)",
+       "x": "a Thomáis",
+       "en": "Where were you, Tomás?",
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "Suigh síos, ___. (Cáit)",
+       "x": "a Cháit",
+       "en": "Sit down, Cáit.",
+       "why": "Séimhiú only."
+      },
+      {
+       "q": "Lá breithe sona duit, ___! (Áine)",
+       "x": "a Áine",
+       "en": "Happy birthday, Áine!",
+       "why": "A vowel doesn't change."
+      },
+      {
+       "q": "An bhfuil cabhair uait, ___? (Séamas)",
+       "x": "a Shéamais",
+       "en": "Do you want help, Séamas?",
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "Comhghairdeas, ___! (Gráinne)",
+       "x": "a Ghráinne",
+       "en": "Congratulations, Gráinne!",
+       "why": "Séimhiú only."
+      },
+      {
+       "q": "Tá an ceart agat, ___. (Micheál)",
+       "x": "a Mhichíl",
+       "en": "You're right, Micheál.",
+       "why": "Micheál becomes Mhichíl."
+      },
+      {
+       "q": "Tabhair an fón dom, ___. (Pól)",
+       "x": "a Phóil",
+       "en": "Give me the phone, Pól.",
+       "why": "Séimhiú and a slender ending."
+      },
+      {
+       "q": "Ar chodail tú go maith, ___? (Liam)",
+       "x": "a Liam",
+       "en": "Did you sleep well, Liam?",
+       "why": "Liam stays as it is."
+      },
+      {
+       "q": "Tá fáilte romhaibh, ___. (cairde)",
+       "x": "a chairde",
+       "en": "You are welcome, friends.",
+       "why": "A + séimhiú."
+      },
+      {
+       "q": "Tá mo scornach tinn, ___. (dochtúir)",
+       "x": "a dhochtúir",
+       "en": "I have a sore throat, doctor.",
+       "why": "A + séimhiú."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "Thank you for your e-mail, Colm.",
+       "x": "Go raibh maith agat as do ríomhphost, a Choilm.",
+       "why": "As means thank you for."
+      },
+      {
+       "en": "I'm writing to you about the room.",
+       "x": "Tá mé ag scríobh chugat faoin seomra.",
+       "why": "Scríobh chuig means write to."
+      },
+      {
+       "en": "Could you send me a list?",
+       "x": "An bhféadfá liosta a sheoladh chugam?",
+       "why": "Object + a + verbal noun."
+      },
+      {
+       "en": "There's an old woman at the door, Peadar.",
+       "x": "Tá seanbhean ag an doras, a Pheadair.",
+       "why": "The name in its calling form."
+      },
+      {
+       "en": "I have a pen friend in Boston.",
+       "x": "Tá cara pinn agam i mBostún.",
+       "why": "I puts urú on Bostún."
+      },
+      {
+       "en": "She fell in love with a musician.",
+       "x": "Thit sí i ngrá le ceoltóir.",
+       "why": "In love with: i ngrá le."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "Good morning, Cathal.",
+       "x": "Maidin mhaith, a Chathail.",
+       "alts": [
+        "Dia duit ar maidin, a Chathail."
+       ],
+       "why": "A Chathail."
+      },
+      {
+       "en": "Come in, Bríd.",
+       "x": "Tar isteach, a Bhríd.",
+       "why": "A + séimhiú."
+      },
+      {
+       "en": "Thank you for your letter, Seán.",
+       "x": "Go raibh maith agat as do litir, a Sheáin.",
+       "alts": [
+        "Go raibh míle maith agat as do litir, a Sheáin.",
+        "Go raibh maith agat as an litir, a Sheáin."
+       ],
+       "why": "As means thank you for."
+      },
+      {
+       "en": "I have a complaint about the menu.",
+       "x": "Tá gearán agam faoin mbiachlár.",
+       "alts": [
+        "Tá gearán agam faoin bhiachlár.",
+        "Tá gearán le déanamh agam faoin mbiachlár."
+       ],
+       "why": "Faoin puts urú on b."
+      },
+      {
+       "en": "She's in love with Tomás.",
+       "x": "Tá sí i ngrá le Tomás.",
+       "why": "No calling form after le."
+      },
+      {
+       "en": "Good night, darling.",
+       "x": "Oíche mhaith, a stór.",
+       "alts": [
+        "Oíche mhaith, a ghrá.",
+        "Oíche mhaith, a thaisce."
+       ],
+       "why": "St doesn't change."
+      },
+      {
+       "en": "Bye for now, friends.",
+       "x": "Slán go fóill, a chairde.",
+       "alts": [
+        "Slán anois, a chairde."
+       ],
+       "why": "A + séimhiú."
+      },
+      {
+       "en": "I have relatives in County Clare.",
+       "x": "Tá gaolta agam i gContae an Chláir.",
+       "alts": [
+        "Tá daoine muinteartha agam i gContae an Chláir.",
+        "Tá gaolta agam i gCo. an Chláir."
+       ],
+       "why": "I changes only the first noun."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Back again",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Tá sí ina cónaí anseo le trí ___. (bliain)",
+       "x": "bliana",
+       "en": "She has been living here for three years.",
+       "why": "Bliana after three to six."
+      },
+      {
+       "q": "Bhí mé i Londain ar ___ míosa.",
+       "x": "feadh",
+       "en": "I was in London for a month.",
+       "why": "Ar feadh means finished time."
+      },
+      {
+       "q": "Rith an páiste ___ an staighre.",
+       "x": "suas",
+       "en": "The child ran up the stairs.",
+       "why": "Going up is suas."
+      },
+      {
+       "q": "Tá Áine ___ staighre.",
+       "x": "thuas",
+       "en": "Áine is upstairs.",
+       "why": "Being up there is thuas."
+      },
+      {
+       "q": "Cé mhéad úll atá uait? Trí ___.",
+       "x": "cinn",
+       "en": "How many apples do you want? Three.",
+       "why": "Not a trí on its own: trí cinn."
+      },
+      {
+       "q": "Tá an dinnéar ullmhaithe ___. (they)",
+       "x": "acu",
+       "en": "They have made the dinner.",
+       "why": "Who has done it comes after ag: acu."
+      },
+      {
+       "q": "Bhíomar ag caint ___. (about you)",
+       "x": "fút",
+       "en": "We were talking about you.",
+       "why": "Faoi + you is fút."
+      },
+      {
+       "q": "Tháinig beart ___ inné. (to her)",
+       "x": "chuici",
+       "en": "A parcel came to her yesterday.",
+       "why": "Chuig + her is chuici."
+      },
+      {
+       "q": "Arbh ___ leat tae nó caife?",
+       "x": "fhearr",
+       "en": "Would you prefer tea or coffee?",
+       "why": "Arbh fhearr leat?"
+      },
+      {
+       "q": "Tá siad ina ___ i gCorcaigh. (cónaí)",
+       "x": "gcónaí",
+       "en": "They live in Cork.",
+       "why": "Ina (their) puts urú on cónaí."
+      },
+      {
+       "q": "An ___ an fhuinneog a oscailt? (could I)",
+       "x": "bhféadfainn",
+       "en": "Could I open the window?",
+       "why": "An bhféadfainn means Could I."
+      }
+     ]
+    }
    ]
   },
   {
@@ -308,82 +1355,270 @@
    "canDo": "order a meal from booking to bill, and plan and book a holiday",
    "intro": "Phrases for a restaurant, from booking a table to paying the bill, and for planning and booking a holiday.",
    "words": [
-    {"x": "biachlár (m)", "en": "menu"},
-    {"x": "céad chúrsa (m)", "en": "starter"},
-    {"x": "príomhchúrsa (m)", "en": "main course"},
-    {"x": "milseog (f)", "en": "dessert"},
-    {"x": "uibheagán (m)", "en": "omelette"},
-    {"x": "bradán (m)", "en": "salmon"},
-    {"x": "mairteoil (f)", "en": "beef"},
-    {"x": "uaineoil (f)", "en": "lamb"},
-    {"x": "stéig (f)", "en": "steak"},
-    {"x": "saoire (f)", "en": "holiday"},
-    {"x": "lóistín (m)", "en": "lodging"},
-    {"x": "pas (m)", "en": "passport"},
-    {"x": "turasóir (m)", "en": "tourist"},
-    {"x": "eitilt (f)", "en": "flight"},
-    {"x": "radharc (m)", "en": "view"},
-    {"x": "campáil (f)", "en": "camping"}
+    {
+     "x": "biachlár (m)",
+     "en": "menu"
+    },
+    {
+     "x": "céad chúrsa (m)",
+     "en": "starter"
+    },
+    {
+     "x": "príomhchúrsa (m)",
+     "en": "main course"
+    },
+    {
+     "x": "milseog (f)",
+     "en": "dessert"
+    },
+    {
+     "x": "uibheagán (m)",
+     "en": "omelette"
+    },
+    {
+     "x": "bradán (m)",
+     "en": "salmon"
+    },
+    {
+     "x": "mairteoil (f)",
+     "en": "beef"
+    },
+    {
+     "x": "uaineoil (f)",
+     "en": "lamb"
+    },
+    {
+     "x": "stéig (f)",
+     "en": "steak"
+    },
+    {
+     "x": "saoire (f)",
+     "en": "holiday"
+    },
+    {
+     "x": "lóistín (m)",
+     "en": "lodging"
+    },
+    {
+     "x": "pas (m)",
+     "en": "passport"
+    },
+    {
+     "x": "turasóir (m)",
+     "en": "tourist"
+    },
+    {
+     "x": "eitilt (f)",
+     "en": "flight"
+    },
+    {
+     "x": "radharc (m)",
+     "en": "view"
+    },
+    {
+     "x": "campáil (f)",
+     "en": "camping"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "In a restaurant"},
-    {"t": "list", "items": [
-     "<i>Ba mhaith liom bord do bheirt a chur in áirithe.</i>: I'd like to book a table for two.",
-     "<i>An bhféadfainn an biachlár a fheiceáil?</i>: Could I see the menu?",
-     "<i>Beidh an bradán agam.</i>: I'll have the salmon.",
-     "<i>Cad é seo? An bhfuil feoil ann?</i>: What is this? Is there meat in it?",
-     "<i>Ní ithim feoil.</i>: I don't eat meat.",
-     "<i>An nglacann tú siúcra? Glacaim. Ní ghlacaim.</i>: Do you take sugar? Yes. No.",
-     "<i>An bille, le do thoil.</i>: The bill, please."
-    ]},
-    {"t": "h", "text": "Courses: mar + séimhiú"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["mar chéad chúrsa", "as a starter"],
-     ["mar phríomhchúrsa", "as a main course"],
-     ["mar mhilseog", "for dessert"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "The food, with an"},
-    {"t": "table", "head": ["Masculine", "English", "Feminine", "English"], "rows": [
-     ["an t-uibheagán", "the omelette", "an mhairteoil", "the beef"],
-     ["an t-anraith", "the soup", "an uaineoil", "the lamb"],
-     ["an t-iasc", "the fish", "an fheoil", "the meat"],
-     ["an bradán", "the salmon", "an mhilseog", "the dessert"],
-     ["an biachlár", "the menu", "an bheoir", "the beer"]
-    ], "targetCols": [0, 2]},
-    {"t": "h", "text": "Good and bad"},
-    {"t": "list", "items": [
-     "<i>Bhí gach rud go hiontach.</i>: Everything was wonderful.",
-     "<i>Tá an t-anraith an-bhlasta.</i>: The soup is very tasty.",
-     "<i>Tá an t-uibheagán fuar.</i>: The omelette is cold.",
-     "<i>Níl an stéig bruite.</i>: The steak isn't cooked.",
-     "<i>Gabh mo leithscéal. Tabharfaidh mé ceann eile duit.</i>: Excuse me. I'll give you another one."
-    ]},
-    {"t": "h", "text": "Planning a holiday"},
-    {"t": "table", "head": ["Question", "Irish", "English"], "rows": [
-     ["where", "go dtí an Spáinn, go hAlbain", "to Spain, to Scotland"],
-     ["who with", "in éineacht le cairde", "along with friends"],
-     ["when", "i mí Iúil, i gceann míosa", "in July, in a month"],
-     ["how long", "ar feadh coicíse", "for a fortnight"],
-     ["how", "ar eitleán, ar an mbád", "by plane, on the boat"],
-     ["staying", "in óstán, i lóistín, ag campáil", "in a hotel, in lodgings, camping"]
-    ], "targetCols": [1]},
-    {"t": "h", "text": "Booking"},
-    {"t": "list", "items": [
-     "<i>seomra singil, seomra dúbailte</i>: a single room, a double room",
-     "<i>do dhá oíche</i>: for two nights",
-     "<i>ón Aoine go dtí an Domhnach</i>: from Friday until Sunday",
-     "<i>seomra le radharc ar an bhfarraige</i>: a room with a view of the sea",
-     "<i>leaba agus bricfeasta</i>: bed and breakfast",
-     "<i>ticéad fillte</i>: a return ticket"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bhaineamar taitneamh as an tsaoire anuraidh.", "en": "We enjoyed the holiday last year."},
-     {"x": "Ba bhreá liom dul ar saoire go dtí an Iodáil.", "en": "I would love to go on holiday to Italy."},
-     {"x": "Má bhíonn sé te, beimid ag campáil cois trá.", "en": "If it's hot, we'll be camping by the beach."},
-     {"x": "Tá an eitilt ag a sé, agus tá mo phas caillte agam.", "en": "The flight is at six, and I have lost my passport."},
-     {"x": "Bíonn an baile lán de thurasóirí, mar tá go leor le feiceáil ann.", "en": "The town is full of tourists, because there is a lot to see there."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>bord do beirt</i> is wrong. Do puts séimhiú on beirt: <i>bord do bheirt</i>.<br><i>an uibheagán</i> is wrong: <i>an t-uibheagán</i>.<br><i>Tá an fheoil go blasta</i> is wrong. No go before blasta: <i>Tá an fheoil blasta</i>."}
+    {
+     "t": "h",
+     "text": "In a restaurant"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ba mhaith liom bord do bheirt a chur in áirithe.</i>: I'd like to book a table for two.",
+      "<i>An bhféadfainn an biachlár a fheiceáil?</i>: Could I see the menu?",
+      "<i>Beidh an bradán agam.</i>: I'll have the salmon.",
+      "<i>Cad é seo? An bhfuil feoil ann?</i>: What is this? Is there meat in it?",
+      "<i>Ní ithim feoil.</i>: I don't eat meat.",
+      "<i>An nglacann tú siúcra? Glacaim. Ní ghlacaim.</i>: Do you take sugar? Yes. No.",
+      "<i>An bille, le do thoil.</i>: The bill, please."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Courses: mar + séimhiú"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "mar chéad chúrsa",
+       "as a starter"
+      ],
+      [
+       "mar phríomhchúrsa",
+       "as a main course"
+      ],
+      [
+       "mar mhilseog",
+       "for dessert"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The food, with an"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Masculine",
+      "English",
+      "Feminine",
+      "English"
+     ],
+     "rows": [
+      [
+       "an t-uibheagán",
+       "the omelette",
+       "an mhairteoil",
+       "the beef"
+      ],
+      [
+       "an t-anraith",
+       "the soup",
+       "an uaineoil",
+       "the lamb"
+      ],
+      [
+       "an t-iasc",
+       "the fish",
+       "an fheoil",
+       "the meat"
+      ],
+      [
+       "an bradán",
+       "the salmon",
+       "an mhilseog",
+       "the dessert"
+      ],
+      [
+       "an biachlár",
+       "the menu",
+       "an bheoir",
+       "the beer"
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Good and bad"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Bhí gach rud go hiontach.</i>: Everything was wonderful.",
+      "<i>Tá an t-anraith an-bhlasta.</i>: The soup is very tasty.",
+      "<i>Tá an t-uibheagán fuar.</i>: The omelette is cold.",
+      "<i>Níl an stéig bruite.</i>: The steak isn't cooked.",
+      "<i>Gabh mo leithscéal. Tabharfaidh mé ceann eile duit.</i>: Excuse me. I'll give you another one."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Planning a holiday"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Question",
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "where",
+       "go dtí an Spáinn, go hAlbain",
+       "to Spain, to Scotland"
+      ],
+      [
+       "who with",
+       "in éineacht le cairde",
+       "along with friends"
+      ],
+      [
+       "when",
+       "i mí Iúil, i gceann míosa",
+       "in July, in a month"
+      ],
+      [
+       "how long",
+       "ar feadh coicíse",
+       "for a fortnight"
+      ],
+      [
+       "how",
+       "ar eitleán, ar an mbád",
+       "by plane, on the boat"
+      ],
+      [
+       "staying",
+       "in óstán, i lóistín, ag campáil",
+       "in a hotel, in lodgings, camping"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Booking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>seomra singil, seomra dúbailte</i>: a single room, a double room",
+      "<i>do dhá oíche</i>: for two nights",
+      "<i>ón Aoine go dtí an Domhnach</i>: from Friday until Sunday",
+      "<i>seomra le radharc ar an bhfarraige</i>: a room with a view of the sea",
+      "<i>leaba agus bricfeasta</i>: bed and breakfast",
+      "<i>ticéad fillte</i>: a return ticket"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhaineamar taitneamh as an tsaoire anuraidh.",
+       "en": "We enjoyed the holiday last year."
+      },
+      {
+       "x": "Ba bhreá liom dul ar saoire go dtí an Iodáil.",
+       "en": "I would love to go on holiday to Italy."
+      },
+      {
+       "x": "Má bhíonn sé te, beimid ag campáil cois trá.",
+       "en": "If it's hot, we'll be camping by the beach."
+      },
+      {
+       "x": "Tá an eitilt ag a sé, agus tá mo phas caillte agam.",
+       "en": "The flight is at six, and I have lost my passport."
+      },
+      {
+       "x": "Bíonn an baile lán de thurasóirí, mar tá go leor le feiceáil ann.",
+       "en": "The town is full of tourists, because there is a lot to see there."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>bord do beirt</i> is wrong. Do puts séimhiú on beirt: <i>bord do bheirt</i>.<br><i>an uibheagán</i> is wrong: <i>an t-uibheagán</i>.<br><i>Tá an fheoil go blasta</i> is wrong. No go before blasta: <i>Tá an fheoil blasta</i>."
+    }
    ],
    "rules": [
     "bord do bheirt, bord do thriúr",
@@ -393,62 +1628,411 @@
     "bain taitneamh as, radharc ar"
    ],
    "sets": [
-    {"kind": "choose", "title": "Meals and holidays", "items": [
-     {"q": "You want to book a table for two. What do you say?", "options": ["Ba mhaith liom bord do beirt a chur in áirithe.", "Ba mhaith liom bord do bheirt a chur in áirithe.", "Ba mhaith liom cur in áirithe bord do bheirt."], "answer": 1, "why": "Do puts séimhiú on beirt, and the object comes before a chur."},
-     {"q": "for dessert", "options": ["mar milseog", "mar an milseog", "mar mhilseog"], "answer": 2, "why": "Mar + séimhiú."},
-     {"q": "The omelette is cold.", "options": ["Tá an t-uibheagán fuar.", "Tá an uibheagán fuar.", "Tá an t-uibheagán go fuar."], "answer": 0, "why": "A masculine noun with a vowel takes t after an."},
-     {"q": "An nglacann tú siúcra? You don't. What do you say?", "options": ["Níl.", "Ní ghlacaim.", "Ní hea."], "answer": 1, "why": "Answer with the same verb."},
-     {"q": "The meat is tasty.", "options": ["Tá an fheoil go blasta.", "Tá an feoil blasta.", "Tá an fheoil blasta."], "answer": 2, "why": "Feoil is feminine, and blasta takes no go."},
-     {"q": "We'll go to Spain.", "options": ["Rachaimid go dtí an Spáinn.", "Rachaimid go dtí Spáinn.", "Rachaimid go Spáinn."], "answer": 0, "why": "An Spáinn has an, so go dtí an."},
-     {"q": "You're going to Galway and coming back. What do you ask for?", "options": ["ticéad singil", "ticéad dúbailte", "ticéad fillte"], "answer": 2, "why": "Ticéad fillte: a return ticket."},
-     {"q": "for a fortnight", "options": ["ar feadh coicís", "ar feadh coicíse", "ar feadh na coicís"], "answer": 1, "why": "Coicís becomes coicíse."},
-     {"q": "Bhí an lóistín saor agus bhí radharc ar an loch againn, ach bhí orainn imeacht roimh a naoi. What didn't they like?", "options": ["They had to leave early.", "They paid too much.", "There was nothing to see."], "answer": 0, "why": "Bhí orainn imeacht: we had to leave."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "items": [
-     {"q": "Ba mhaith liom seomra a chur in ___.", "x": "áirithe", "en": "I'd like to book a room.", "why": "To book: cuir in áirithe."},
-     {"q": "Beidh anraith agam ___ chéad chúrsa.", "x": "mar", "en": "I'll have soup as a starter.", "why": "As a starter: mar chéad chúrsa."},
-     {"q": "Tá siad ar ___ i mBostún. (on holiday)", "x": "saoire", "en": "They are on holiday in Boston.", "why": "On holiday: ar saoire."},
-     {"q": "Chuaigh sí go Meiriceá in ___ le Nóra.", "x": "éineacht", "en": "She went to America along with Nóra.", "why": "Along with: in éineacht le."},
-     {"q": "Ar bhain tú taitneamh ___ mbéile? (two words)", "x": "as an", "en": "Did you enjoy the meal?", "why": "To enjoy: bain taitneamh as."},
-     {"q": "Bord do ___, le do thoil. (three people)", "x": "thriúr", "en": "A table for three, please.", "why": "Three people are triúr, with séimhiú after do."},
-     {"q": "Tá ___ an-bhlasta. (an + iasc)", "x": "an t-iasc", "en": "The fish is very tasty.", "why": "A masculine noun with a vowel takes t after an."},
-     {"q": "Fanfaimid ann ar feadh ___. (seachtain)", "x": "seachtaine", "en": "We'll stay there for a week.", "why": "Ar feadh seachtaine."},
-     {"q": "Tá ___ álainn ar an gcuan ón óstán. (view)", "x": "radharc", "en": "There's a lovely view of the harbour from the hotel.", "why": "Radharc ar: a view of."},
-     {"q": "Tá an cupán seo salach. Tabharfaidh mé ___ eile duit. (one)", "x": "ceann", "en": "This cup is dirty. I'll give you another one.", "why": "One that isn't named: ceann."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "Could I see the menu?", "x": "An bhféadfainn an biachlár a fheiceáil?", "alts": ["An féidir liom an biachlár a fheiceáil?", "An bhféadfainn an biachlár a fheiceáil, le do thoil?"], "why": "Object + a + verbal noun."},
-     {"en": "I'll have the salmon.", "x": "Beidh an bradán agam.", "alts": ["Beidh an bradán agamsa.", "Íosfaidh mé an bradán."], "why": "I'll have: beidh ... agam."},
-     {"en": "We don't eat meat.", "x": "Ní ithimid feoil.", "alts": ["Ní itheann muid feoil.", "Ní ithimid aon fheoil."], "why": "Ní doesn't change a vowel."},
-     {"en": "The soup is cold.", "x": "Tá an t-anraith fuar.", "why": "T before a masculine vowel."},
-     {"en": "Everything was wonderful.", "x": "Bhí gach rud go hiontach.", "alts": ["Bhí gach rud iontach.", "Bhí gach aon rud go hiontach."], "why": "Everything: gach rud."},
-     {"en": "I'd like a double room for two nights.", "x": "Ba mhaith liom seomra dúbailte do dhá oíche.", "alts": ["Ba mhaith liom seomra dúbailte ar feadh dhá oíche.", "Teastaíonn seomra dúbailte uaim do dhá oíche.", "Ba mhaith liom seomra dúbailte a fháil do dhá oíche."], "why": "Dhá oíche: the noun stays singular."},
-     {"en": "We'll go to France in a month.", "x": "Rachaimid go dtí an Fhrainc i gceann míosa.", "alts": ["Rachaidh muid go dtí an Fhrainc i gceann míosa.", "I gceann míosa rachaimid go dtí an Fhrainc.", "Beimid ag dul go dtí an Fhrainc i gceann míosa.", "Táimid ag dul go dtí an Fhrainc i gceann míosa."], "why": "I gceann míosa."},
-     {"en": "Did you enjoy the holiday?", "x": "Ar bhain tú taitneamh as an tsaoire?", "alts": ["Ar thaitin an tsaoire leat?", "Ar bhain sibh taitneamh as an tsaoire?", "Ar thaitin an tsaoire libh?"], "why": "Saoire is feminine: an tsaoire."},
-     {"en": "I'm going on holiday along with my sister.", "x": "Tá mé ag dul ar saoire in éineacht le mo dheirfiúr.", "alts": ["Táim ag dul ar saoire in éineacht le mo dheirfiúr.", "Tá mé ag dul ar saoire le mo dheirfiúr.", "Táim ag dul ar saoire le mo dheirfiúr.", "Tá mé ag dul ar laethanta saoire in éineacht le mo dheirfiúr.", "Rachaidh mé ar saoire in éineacht le mo dheirfiúr."], "why": "Along with: in éineacht le."}
-    ]},
-    {"kind": "gap", "title": "Checkpoint: a letter", "help": "The lines make one letter, which begins A Cháit, a chara. One word in each gap.", "items": [
-     {"q": "Go raibh maith ___ as do litir. (you)", "x": "agat", "en": "Thank you for your letter.", "why": "Ag + you is agat."},
-     {"q": "Bhí áthas orm nuair a ___ sí inné. (tar)", "x": "tháinig", "en": "I was glad when it came yesterday.", "why": "The past of tar."},
-     {"q": "Táimid inár gcónaí anseo ___ dhá bhliain anois.", "x": "le", "en": "We have been living here for two years now.", "why": "Still going on: le."},
-     {"q": "Tá an teach seo níos ___ ná an seanteach. (mór)", "x": "mó", "en": "This house is bigger than the old one.", "why": "Mór becomes mó."},
-     {"q": "Tá dhá ___ déag againn anois. (cat)", "x": "chat", "en": "We have twelve cats now.", "why": "Singular, with séimhiú after dhá."},
-     {"q": "Dúirt Seán ___ cheannaigh tú rothar nua.", "x": "gur", "en": "Seán said that you bought a new bicycle.", "why": "That with a past verb is gur."},
-     {"q": "___ bhíonn sé te Dé Sathairn, beidh picnic againn.", "x": "Má", "en": "If it's hot on Saturday, we'll have a picnic.", "why": "If is má."},
-     {"q": "An bhféadfá cáca a ___? (déan)", "x": "dhéanamh", "en": "Could you make a cake?", "why": "Object + a + séimhiú."},
-     {"q": "D'iarr mé ar Nóra teacht, ach tá obair le ___ aici. (déan)", "x": "déanamh", "en": "I asked Nóra to come, but she has work to do.", "why": "No séimhiú after le."},
-     {"q": "Scríobh ___ go luath! (to me)", "x": "chugam", "en": "Write to me soon!", "why": "Chuig + me is chugam."}
-    ]},
-    {"kind": "choose", "title": "Checkpoint: notices and an interview", "items": [
-     {"q": "On a shop door: Dúnta go ceann coicíse. When will it open?", "options": ["in two weeks", "in two days", "in a month"], "answer": 0, "why": "Go ceann coicíse: for the next two weeks."},
-     {"q": "On a poster: Ní gá ticéad a cheannach roimh an gceolchoirm. What is true?", "options": ["There are no tickets left.", "You don't need to buy a ticket first.", "You must buy a ticket first."], "answer": 1, "why": "Ní gá: there's no need."},
-     {"q": "In a lodging: Tá an seomra folctha ag barr an staighre, ar chlé. Where is the bathroom?", "options": ["downstairs, on the left", "at the top, on the right", "upstairs, on the left"], "answer": 2, "why": "Barr an staighre: the top of the stairs."},
-     {"q": "The answer is: Le cúig bliana. What was the question?", "options": ["Cathain a tháinig tú anseo?", "Cé chomh fada atá tú anseo?", "Cé chomh fada a bhí tú ansin?"], "answer": 1, "why": "Le with time answers tá, still going on."},
-     {"q": "The answer is: B'fhearr liom caife. What was the question?", "options": ["An maith leat caife?", "Ar ól tú caife inniu?", "Arbh fhearr leat tae nó caife?"], "answer": 2, "why": "Arbh fhearr leat? B'fhearr liom."},
-     {"q": "The answer is: Ba mhúinteoir í. What was the question?", "options": ["Cén obair a rinne do mháthair?", "An bhfuil do mháthair ina múinteoir?", "Cá raibh do mháthair ina cónaí?"], "answer": 0, "why": "Ba mhúinteoir í: she was a teacher."},
-     {"q": "The answer is: Trí cinn. What was the question?", "options": ["Cé mhéad deartháir atá agat?", "Cé mhéad cárta poist a scríobh tú?", "Cén t-am a thosaíonn an dráma?"], "answer": 1, "why": "Things take trí cinn. People take triúr."},
-     {"q": "The answer is: Tá, ach níl sé léite agam fós. What was the question?", "options": ["An bhfuil an leabhar agat?", "Ar léigh tú an leabhar?", "An maith leat an leabhar?"], "answer": 0, "why": "Tá answers an bhfuil."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Meals and holidays",
+     "items": [
+      {
+       "q": "You want to book a table for two. What do you say?",
+       "options": [
+        "Ba mhaith liom bord do beirt a chur in áirithe.",
+        "Ba mhaith liom bord do bheirt a chur in áirithe.",
+        "Ba mhaith liom cur in áirithe bord do bheirt."
+       ],
+       "answer": 1,
+       "why": "Do puts séimhiú on beirt, and the object comes before a chur."
+      },
+      {
+       "q": "for dessert",
+       "options": [
+        "mar milseog",
+        "mar an milseog",
+        "mar mhilseog"
+       ],
+       "answer": 2,
+       "why": "Mar + séimhiú."
+      },
+      {
+       "q": "The omelette is cold.",
+       "options": [
+        "Tá an t-uibheagán fuar.",
+        "Tá an uibheagán fuar.",
+        "Tá an t-uibheagán go fuar."
+       ],
+       "answer": 0,
+       "why": "A masculine noun with a vowel takes t after an."
+      },
+      {
+       "q": "An nglacann tú siúcra? You don't. What do you say?",
+       "options": [
+        "Níl.",
+        "Ní ghlacaim.",
+        "Ní hea."
+       ],
+       "answer": 1,
+       "why": "Answer with the same verb."
+      },
+      {
+       "q": "The meat is tasty.",
+       "options": [
+        "Tá an fheoil go blasta.",
+        "Tá an feoil blasta.",
+        "Tá an fheoil blasta."
+       ],
+       "answer": 2,
+       "why": "Feoil is feminine, and blasta takes no go."
+      },
+      {
+       "q": "We'll go to Spain.",
+       "options": [
+        "Rachaimid go dtí an Spáinn.",
+        "Rachaimid go dtí Spáinn.",
+        "Rachaimid go Spáinn."
+       ],
+       "answer": 0,
+       "why": "An Spáinn has an, so go dtí an."
+      },
+      {
+       "q": "You're going to Galway and coming back. What do you ask for?",
+       "options": [
+        "ticéad singil",
+        "ticéad dúbailte",
+        "ticéad fillte"
+       ],
+       "answer": 2,
+       "why": "Ticéad fillte means a return ticket."
+      },
+      {
+       "q": "for a fortnight",
+       "options": [
+        "ar feadh coicís",
+        "ar feadh coicíse",
+        "ar feadh na coicís"
+       ],
+       "answer": 1,
+       "why": "Coicís becomes coicíse."
+      },
+      {
+       "q": "Bhí an lóistín saor agus bhí radharc ar an loch againn, ach bhí orainn imeacht roimh a naoi. What didn't they like?",
+       "options": [
+        "They had to leave early.",
+        "They paid too much.",
+        "There was nothing to see."
+       ],
+       "answer": 0,
+       "why": "Bhí orainn imeacht: we had to leave."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "items": [
+      {
+       "q": "Ba mhaith liom seomra a chur in ___.",
+       "x": "áirithe",
+       "en": "I'd like to book a room.",
+       "why": "Cuir in áirithe means to book."
+      },
+      {
+       "q": "Beidh anraith agam ___ chéad chúrsa.",
+       "x": "mar",
+       "en": "I'll have soup as a starter.",
+       "why": "As a starter: mar chéad chúrsa."
+      },
+      {
+       "q": "Tá siad ar ___ i mBostún. (on holiday)",
+       "x": "saoire",
+       "en": "They are on holiday in Boston.",
+       "why": "Ar saoire means on holiday."
+      },
+      {
+       "q": "Chuaigh sí go Meiriceá in ___ le Nóra.",
+       "x": "éineacht",
+       "en": "She went to America along with Nóra.",
+       "why": "In éineacht le means along with."
+      },
+      {
+       "q": "Ar bhain tú taitneamh ___ mbéile? (two words)",
+       "x": "as an",
+       "en": "Did you enjoy the meal?",
+       "why": "Bain taitneamh as means to enjoy."
+      },
+      {
+       "q": "Bord do ___, le do thoil. (three people)",
+       "x": "thriúr",
+       "en": "A table for three, please.",
+       "why": "Three people are triúr, with séimhiú after do."
+      },
+      {
+       "q": "Tá ___ an-bhlasta. (an + iasc)",
+       "x": "an t-iasc",
+       "en": "The fish is very tasty.",
+       "why": "A masculine noun with a vowel takes t after an."
+      },
+      {
+       "q": "Fanfaimid ann ar feadh ___. (seachtain)",
+       "x": "seachtaine",
+       "en": "We'll stay there for a week.",
+       "why": "Ar feadh seachtaine."
+      },
+      {
+       "q": "Tá ___ álainn ar an gcuan ón óstán. (view)",
+       "x": "radharc",
+       "en": "There's a lovely view of the harbour from the hotel.",
+       "why": "Radharc ar means a view of."
+      },
+      {
+       "q": "Tá an cupán seo salach. Tabharfaidh mé ___ eile duit. (one)",
+       "x": "ceann",
+       "en": "This cup is dirty. I'll give you another one.",
+       "why": "Ceann means one that isn't named."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "Could I see the menu?",
+       "x": "An bhféadfainn an biachlár a fheiceáil?",
+       "alts": [
+        "An féidir liom an biachlár a fheiceáil?",
+        "An bhféadfainn an biachlár a fheiceáil, le do thoil?"
+       ],
+       "why": "Object + a + verbal noun."
+      },
+      {
+       "en": "I'll have the salmon.",
+       "x": "Beidh an bradán agam.",
+       "alts": [
+        "Beidh an bradán agamsa.",
+        "Íosfaidh mé an bradán."
+       ],
+       "why": "Beidh ... agam means I'll have."
+      },
+      {
+       "en": "We don't eat meat.",
+       "x": "Ní ithimid feoil.",
+       "alts": [
+        "Ní itheann muid feoil.",
+        "Ní ithimid aon fheoil."
+       ],
+       "why": "Ní doesn't change a vowel."
+      },
+      {
+       "en": "The soup is cold.",
+       "x": "Tá an t-anraith fuar.",
+       "why": "T before a masculine vowel."
+      },
+      {
+       "en": "Everything was wonderful.",
+       "x": "Bhí gach rud go hiontach.",
+       "alts": [
+        "Bhí gach rud iontach.",
+        "Bhí gach aon rud go hiontach."
+       ],
+       "why": "Gach rud means everything."
+      },
+      {
+       "en": "I'd like a double room for two nights.",
+       "x": "Ba mhaith liom seomra dúbailte do dhá oíche.",
+       "alts": [
+        "Ba mhaith liom seomra dúbailte ar feadh dhá oíche.",
+        "Teastaíonn seomra dúbailte uaim do dhá oíche.",
+        "Ba mhaith liom seomra dúbailte a fháil do dhá oíche."
+       ],
+       "why": "Dhá oíche: the noun stays singular."
+      },
+      {
+       "en": "We'll go to France in a month.",
+       "x": "Rachaimid go dtí an Fhrainc i gceann míosa.",
+       "alts": [
+        "Rachaidh muid go dtí an Fhrainc i gceann míosa.",
+        "I gceann míosa rachaimid go dtí an Fhrainc.",
+        "Beimid ag dul go dtí an Fhrainc i gceann míosa.",
+        "Táimid ag dul go dtí an Fhrainc i gceann míosa."
+       ],
+       "why": "I gceann míosa."
+      },
+      {
+       "en": "Did you enjoy the holiday?",
+       "x": "Ar bhain tú taitneamh as an tsaoire?",
+       "alts": [
+        "Ar thaitin an tsaoire leat?",
+        "Ar bhain sibh taitneamh as an tsaoire?",
+        "Ar thaitin an tsaoire libh?"
+       ],
+       "why": "Saoire is feminine: an tsaoire."
+      },
+      {
+       "en": "I'm going on holiday along with my sister.",
+       "x": "Tá mé ag dul ar saoire in éineacht le mo dheirfiúr.",
+       "alts": [
+        "Táim ag dul ar saoire in éineacht le mo dheirfiúr.",
+        "Tá mé ag dul ar saoire le mo dheirfiúr.",
+        "Táim ag dul ar saoire le mo dheirfiúr.",
+        "Tá mé ag dul ar laethanta saoire in éineacht le mo dheirfiúr.",
+        "Rachaidh mé ar saoire in éineacht le mo dheirfiúr."
+       ],
+       "why": "In éineacht le means along with."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Checkpoint: a letter",
+     "help": "The lines make one letter, which begins A Cháit, a chara. One word in each gap.",
+     "items": [
+      {
+       "q": "Go raibh maith ___ as do litir. (you)",
+       "x": "agat",
+       "en": "Thank you for your letter.",
+       "why": "Ag + you is agat."
+      },
+      {
+       "q": "Bhí áthas orm nuair a ___ sí inné. (tar)",
+       "x": "tháinig",
+       "en": "I was glad when it came yesterday.",
+       "why": "The past of tar."
+      },
+      {
+       "q": "Táimid inár gcónaí anseo ___ dhá bhliain anois.",
+       "x": "le",
+       "en": "We have been living here for two years now.",
+       "why": "Le means still going on."
+      },
+      {
+       "q": "Tá an teach seo níos ___ ná an seanteach. (mór)",
+       "x": "mó",
+       "en": "This house is bigger than the old one.",
+       "why": "Mór becomes mó."
+      },
+      {
+       "q": "Tá dhá ___ déag againn anois. (cat)",
+       "x": "chat",
+       "en": "We have twelve cats now.",
+       "why": "Singular, with séimhiú after dhá."
+      },
+      {
+       "q": "Dúirt Seán ___ cheannaigh tú rothar nua.",
+       "x": "gur",
+       "en": "Seán said that you bought a new bicycle.",
+       "why": "That with a past verb is gur."
+      },
+      {
+       "q": "___ bhíonn sé te Dé Sathairn, beidh picnic againn.",
+       "x": "Má",
+       "en": "If it's hot on Saturday, we'll have a picnic.",
+       "why": "If is má."
+      },
+      {
+       "q": "An bhféadfá cáca a ___? (déan)",
+       "x": "dhéanamh",
+       "en": "Could you make a cake?",
+       "why": "Object + a + séimhiú."
+      },
+      {
+       "q": "D'iarr mé ar Nóra teacht, ach tá obair le ___ aici. (déan)",
+       "x": "déanamh",
+       "en": "I asked Nóra to come, but she has work to do.",
+       "why": "No séimhiú after le."
+      },
+      {
+       "q": "Scríobh ___ go luath! (to me)",
+       "x": "chugam",
+       "en": "Write to me soon!",
+       "why": "Chuig + me is chugam."
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Checkpoint: notices and an interview",
+     "items": [
+      {
+       "q": "On a shop door: Dúnta go ceann coicíse. When will it open?",
+       "options": [
+        "in two weeks",
+        "in two days",
+        "in a month"
+       ],
+       "answer": 0,
+       "why": "Go ceann coicíse: for the next two weeks."
+      },
+      {
+       "q": "On a poster: Ní gá ticéad a cheannach roimh an gceolchoirm. What is true?",
+       "options": [
+        "There are no tickets left.",
+        "You don't need to buy a ticket first.",
+        "You must buy a ticket first."
+       ],
+       "answer": 1,
+       "why": "Ní gá: there's no need."
+      },
+      {
+       "q": "In a lodging: Tá an seomra folctha ag barr an staighre, ar chlé. Where is the bathroom?",
+       "options": [
+        "downstairs, on the left",
+        "at the top, on the right",
+        "upstairs, on the left"
+       ],
+       "answer": 2,
+       "why": "Barr an staighre: the top of the stairs."
+      },
+      {
+       "q": "The answer is: Le cúig bliana. What was the question?",
+       "options": [
+        "Cathain a tháinig tú anseo?",
+        "Cé chomh fada atá tú anseo?",
+        "Cé chomh fada a bhí tú ansin?"
+       ],
+       "answer": 1,
+       "why": "Le with time answers tá, still going on."
+      },
+      {
+       "q": "The answer is: B'fhearr liom caife. What was the question?",
+       "options": [
+        "An maith leat caife?",
+        "Ar ól tú caife inniu?",
+        "Arbh fhearr leat tae nó caife?"
+       ],
+       "answer": 2,
+       "why": "Arbh fhearr leat? B'fhearr liom."
+      },
+      {
+       "q": "The answer is: Ba mhúinteoir í. What was the question?",
+       "options": [
+        "Cén obair a rinne do mháthair?",
+        "An bhfuil do mháthair ina múinteoir?",
+        "Cá raibh do mháthair ina cónaí?"
+       ],
+       "answer": 0,
+       "why": "Ba mhúinteoir í: she was a teacher."
+      },
+      {
+       "q": "The answer is: Trí cinn. What was the question?",
+       "options": [
+        "Cé mhéad deartháir atá agat?",
+        "Cé mhéad cárta poist a scríobh tú?",
+        "Cén t-am a thosaíonn an dráma?"
+       ],
+       "answer": 1,
+       "why": "Things take trí cinn. People take triúr."
+      },
+      {
+       "q": "The answer is: Tá, ach níl sé léite agam fós. What was the question?",
+       "options": [
+        "An bhfuil an leabhar agat?",
+        "Ar léigh tú an leabhar?",
+        "An maith leat an leabhar?"
+       ],
+       "answer": 0,
+       "why": "Tá answers an bhfuil."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -459,76 +2043,300 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Oíche Shamhna, ag deireadh an lae, sheas muintir an bhaile i líne fhada amháin.", "en": "At Halloween, at the end of the day, the people of the town stood in one long line."},
-     {"x": "Chuaigh an líne ón seanteach, síos an cnoc agus thar an droichead, go dtí an doras buí.", "en": "The line went from the old building, down the hill and over the bridge, to the yellow door."},
-     {"x": "Bhí na leabhair ag dul ó lámh go lámh, agus bhí cosc ar rith.", "en": "The books were going from hand to hand, and running was not allowed."},
-     {"x": "Tháinig na seilfeanna ón oileán an mhaidin sin, fliuch ach slán.", "en": "The shelves came from the island that morning, wet but safe."},
-     {"x": "Bhí siad ina seasamh anois i lár an tí, agus bhí réalta bheag ar gach ceann acu.", "en": "They were standing now in the middle of the house, and there was a little star on each of them."}
+     {
+      "x": "Oíche Shamhna, ag deireadh an lae, sheas muintir an bhaile i líne fhada amháin.",
+      "en": "At Halloween, at the end of the day, the people of the town stood in one long line."
+     },
+     {
+      "x": "Chuaigh an líne ón seanteach, síos an cnoc agus thar an droichead, go dtí an doras buí.",
+      "en": "The line went from the old building, down the hill and over the bridge, to the yellow door."
+     },
+     {
+      "x": "Bhí na leabhair ag dul ó lámh go lámh, agus bhí cosc ar rith.",
+      "en": "The books were going from hand to hand, and running was not allowed."
+     },
+     {
+      "x": "Tháinig na seilfeanna ón oileán an mhaidin sin, fliuch ach slán.",
+      "en": "The shelves came from the island that morning, wet but safe."
+     },
+     {
+      "x": "Bhí siad ina seasamh anois i lár an tí, agus bhí réalta bheag ar gach ceann acu.",
+      "en": "They were standing now in the middle of the house, and there was a little star on each of them."
+     }
     ],
     [
-     {"x": "Ar dtús tháinig leabhair Thomáis, leabhar is daichead.", "en": "First came Tomás's books, forty one of them."},
-     {"x": "Léigh Róisín gach teideal os ard.", "en": "Róisín read every title aloud."},
-     {"x": "Leabhar faoi réaltaí! Leabhar faoi bháid! An leabhar gorm!", "en": "A book about stars! A book about boats! The blue book!", "s": "Róisín"},
-     {"x": "D'fhan an leabhar gorm ar feadh nóiméid i lámha Chathail.", "en": "The blue book stayed for a minute in Cathal's hands."},
-     {"x": "Tá sé níos lú anois.", "en": "It's smaller now.", "s": "Cathal"},
-     {"x": "Bhí Eoin ag canadh, agus bhí Máire crosta le gach duine, ach bhí a súile fliuch.", "en": "Eoin was singing, and Máire was cross with everyone, but her eyes were wet."}
+     {
+      "x": "Ar dtús tháinig leabhair Thomáis, leabhar is daichead.",
+      "en": "First came Tomás's books, forty-one of them."
+     },
+     {
+      "x": "Léigh Róisín gach teideal os ard.",
+      "en": "Róisín read every title aloud."
+     },
+     {
+      "x": "Leabhar faoi réaltaí! Leabhar faoi bháid! An leabhar gorm!",
+      "en": "A book about stars! A book about boats! The blue book!",
+      "s": "Róisín"
+     },
+     {
+      "x": "D'fhan an leabhar gorm ar feadh nóiméid i lámha Chathail.",
+      "en": "The blue book stayed for a minute in Cathal's hands."
+     },
+     {
+      "x": "Tá sé níos lú anois.",
+      "en": "It's smaller now.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Bhí Eoin ag canadh, agus bhí Máire crosta le gach duine, ach bhí a súile fliuch.",
+      "en": "Eoin was singing, and Máire was cross with everyone, but her eyes were wet."
+     }
     ],
     [
-     {"x": "Tar éis tamaill stop tacsaí ar an droichead.", "en": "After a while a taxi stopped on the bridge."},
-     {"x": "Chabhraigh bean óg le seanfhear teacht amach as.", "en": "A young woman helped an old man to get out of it."},
-     {"x": "Stop an líne, agus stop an t-amhrán.", "en": "The line stopped, and the song stopped."},
-     {"x": "Bhí Cáit ina suí ar chathaoir ag doras an tí.", "en": "Cáit was sitting on a chair at the door of the house."},
-     {"x": "Tá tú déanach, a Thomáis.", "en": "You're late, Tomás.", "s": "Cáit"},
-     {"x": "Tá. Cúig bliana is seasca.", "en": "Yes. Sixty five years.", "s": "Tomás"},
-     {"x": "Tar isteach, mar sin. Tá na brioscaí ite agam, ach tá tae sa phota.", "en": "Come in, then. I have eaten the biscuits, but there's tea in the pot.", "s": "Cáit"},
-     {"x": "Thug Nóra an litir do Thomáis.", "en": "Nóra gave the letter to Tomás."},
-     {"x": "Is leatsa í. Tá brón orm go bhfuil sí déanach freisin.", "en": "It's yours. I'm sorry that it's late too.", "s": "Nóra"},
-     {"x": "Léigh sé na ceithre líne, agus chuir sé a lámh ar an réalta ar an tseilf.", "en": "He read the four lines, and he put his hand on the star on the shelf."},
-     {"x": "Maith thú, a Chaptaein.", "en": "Well done, Captain.", "s": "Tomás"}
+     {
+      "x": "Tar éis tamaill stop tacsaí ar an droichead.",
+      "en": "After a while a taxi stopped on the bridge."
+     },
+     {
+      "x": "Chabhraigh bean óg le seanfhear teacht amach as.",
+      "en": "A young woman helped an old man to get out of it."
+     },
+     {
+      "x": "Stop an líne, agus stop an t-amhrán.",
+      "en": "The line stopped, and the song stopped."
+     },
+     {
+      "x": "Bhí Cáit ina suí ar chathaoir ag doras an tí.",
+      "en": "Cáit was sitting on a chair at the door of the house."
+     },
+     {
+      "x": "Tá tú déanach, a Thomáis.",
+      "en": "You're late, Tomás.",
+      "s": "Cáit"
+     },
+     {
+      "x": "Tá. Cúig bliana is seasca.",
+      "en": "Yes. Sixty-five years.",
+      "s": "Tomás"
+     },
+     {
+      "x": "Tar isteach, mar sin. Tá na brioscaí ite agam, ach tá tae sa phota.",
+      "en": "Come in, then. I have eaten the biscuits, but there's tea in the pot.",
+      "s": "Cáit"
+     },
+     {
+      "x": "Thug Nóra an litir do Thomáis.",
+      "en": "Nóra gave the letter to Tomás."
+     },
+     {
+      "x": "Is leatsa í. Tá brón orm go bhfuil sí déanach freisin.",
+      "en": "It's yours. I'm sorry that it's late too.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Léigh sé na ceithre líne, agus chuir sé a lámh ar an réalta ar an tseilf.",
+      "en": "He read the four lines, and he put his hand on the star on the shelf."
+     },
+     {
+      "x": "Maith thú, a Chaptaein.",
+      "en": "Well done, Captain.",
+      "s": "Tomás"
+     }
     ],
     [
-     {"x": "Rinne Nina pota mór tae, agus chuir Máire trí chárta ar an mbord.", "en": "Nina made a big pot of tea, and Máire put three cards on the table."},
-     {"x": "An bhféadfainn a bheith i mo bhall anois? Níl aon rud le comhaireamh agam.", "en": "Could I be a member now? I have nothing to count.", "s": "Cathal"},
-     {"x": "D'fhéadfá, a Chathail. Tá do chárta anseo ó Mheán Fómhair.", "en": "You could, Cathal. Your card has been here since September.", "s": "Máire"},
-     {"x": "Chuir Cathal a ainm ar an gcéad chárta, agus chuir Emma a hainm ar an dara ceann.", "en": "Cathal put his name on the first card, and Emma put hers on the second one."},
-     {"x": "Nócha a hocht! Nócha a naoi!", "en": "Ninety eight! Ninety nine!", "s": "Róisín"},
-     {"x": "Ansin thug sí an peann do Thomás.", "en": "Then she gave the pen to Tomás."},
-     {"x": "Níor rith aon duine, ach tháinig gach duine níos gaire.", "en": "Nobody ran, but everyone came nearer."},
-     {"x": "Céad!", "en": "A hundred!", "s": "Róisín"}
+     {
+      "x": "Rinne Nina pota mór tae, agus chuir Máire trí chárta ar an mbord.",
+      "en": "Nina made a big pot of tea, and Máire put three cards on the table."
+     },
+     {
+      "x": "An bhféadfainn a bheith i mo bhall anois? Níl aon rud le comhaireamh agam.",
+      "en": "Could I be a member now? I have nothing to count.",
+      "s": "Cathal"
+     },
+     {
+      "x": "D'fhéadfá, a Chathail. Tá do chárta anseo ó Mheán Fómhair.",
+      "en": "You could, Cathal. Your card has been here since September.",
+      "s": "Máire"
+     },
+     {
+      "x": "Chuir Cathal a ainm ar an gcéad chárta, agus chuir Emma a hainm ar an dara ceann.",
+      "en": "Cathal put his name on the first card, and Emma put hers on the second one."
+     },
+     {
+      "x": "Nócha a hocht! Nócha a naoi!",
+      "en": "Ninety-eight! Ninety-nine!",
+      "s": "Róisín"
+     },
+     {
+      "x": "Ansin thug sí an peann do Thomás.",
+      "en": "Then she gave the pen to Tomás."
+     },
+     {
+      "x": "Níor rith aon duine, ach tháinig gach duine níos gaire.",
+      "en": "Nobody ran, but everyone came nearer."
+     },
+     {
+      "x": "Céad!",
+      "en": "A hundred!",
+      "s": "Róisín"
+     }
     ],
     [
-     {"x": "I lár na hoíche bhí Tomás fós ina shuí cois tine.", "en": "In the middle of the night Tomás was still sitting by the fire."},
-     {"x": "Bhí sé ag crónán go ciúin, agus shuigh Nina in aice leis.", "en": "He was humming quietly, and Nina sat beside him."},
-     {"x": "Cad é sin?", "en": "What's that?", "s": "Nina"},
-     {"x": "Amhrán. Chanadh an Captaen sa bhád é, gach oíche.", "en": "A song. The Captain used to sing it in the boat, every night.", "s": "Tomás"},
-     {"x": "Tá gach véarsa agam fós, ach ceann amháin.", "en": "I still have every verse, except one.", "s": "Tomás"},
-     {"x": "Thóg Nina amach a peann.", "en": "Nina took out her pen."}
+     {
+      "x": "I lár na hoíche bhí Tomás fós ina shuí cois tine.",
+      "en": "In the middle of the night Tomás was still sitting by the fire."
+     },
+     {
+      "x": "Bhí sé ag crónán go ciúin, agus shuigh Nina in aice leis.",
+      "en": "He was humming quietly, and Nina sat beside him."
+     },
+     {
+      "x": "Cad é sin?",
+      "en": "What's that?",
+      "s": "Nina"
+     },
+     {
+      "x": "Amhrán. Chanadh an Captaen sa bhád é, gach oíche.",
+      "en": "A song. The Captain used to sing it in the boat, every night.",
+      "s": "Tomás"
+     },
+     {
+      "x": "Tá gach véarsa agam fós, ach ceann amháin.",
+      "en": "I still have every verse, except one.",
+      "s": "Tomás"
+     },
+     {
+      "x": "Thóg Nina amach a peann.",
+      "en": "Nina took out her pen."
+     }
     ]
    ],
    "gloss": [
-    {"x": "muintir an bhaile", "en": "the people of the town"},
-    {"x": "seilf, seilfeanna", "en": "shelf, shelves"},
-    {"x": "slán", "en": "safe"},
-    {"x": "teideal", "en": "title"},
-    {"x": "os ard", "en": "aloud"},
-    {"x": "ag canadh, chanadh", "en": "singing, used to sing"},
-    {"x": "crosta", "en": "cross"},
-    {"x": "mar sin", "en": "then, so"},
-    {"x": "maith thú", "en": "well done"},
-    {"x": "comhaireamh", "en": "count, counting"},
-    {"x": "níos gaire", "en": "nearer"},
-    {"x": "cois tine", "en": "by the fire"},
-    {"x": "ag crónán", "en": "humming"},
-    {"x": "véarsa", "en": "verse"}
+    {
+     "x": "muintir an bhaile",
+     "en": "the people of the town"
+    },
+    {
+     "x": "seilf, seilfeanna",
+     "en": "shelf, shelves"
+    },
+    {
+     "x": "slán",
+     "en": "safe"
+    },
+    {
+     "x": "teideal",
+     "en": "title"
+    },
+    {
+     "x": "os ard",
+     "en": "aloud"
+    },
+    {
+     "x": "ag canadh, chanadh",
+     "en": "singing, used to sing"
+    },
+    {
+     "x": "crosta",
+     "en": "cross"
+    },
+    {
+     "x": "mar sin",
+     "en": "then, so"
+    },
+    {
+     "x": "maith thú",
+     "en": "well done"
+    },
+    {
+     "x": "comhaireamh",
+     "en": "count, counting"
+    },
+    {
+     "x": "níos gaire",
+     "en": "nearer"
+    },
+    {
+     "x": "cois tine",
+     "en": "by the fire"
+    },
+    {
+     "x": "ag crónán",
+     "en": "humming"
+    },
+    {
+     "x": "véarsa",
+     "en": "verse"
+    }
    ],
    "questions": [
-    {"q": "How did the books get to the yellow house?", "options": ["by taxi", "from person to person", "on the ferry"], "answer": 1},
-    {"q": "Why does the blue book seem smaller to Cathal?", "options": ["He was a child when he read it.", "Some pages are missing.", "It got wet on the ferry."], "answer": 0},
-    {"q": "What does Cáit say about the biscuits?", "options": ["There are none because Tomás is late.", "They are in the pot.", "She has eaten them."], "answer": 2},
-    {"q": "Who is the Captain that Tomás is speaking to?", "options": ["Peadar", "Liam", "Cathal"], "answer": 0},
-    {"q": "Why can Cathal be a member now?", "options": ["He lives in the town.", "He has finished counting.", "Máire lost the list."], "answer": 1},
-    {"q": "Who is member number ninety nine?", "options": ["Cathal", "Tomás", "Emma"], "answer": 2},
-    {"q": "In English: what has Tomás forgotten?", "accept": ["a verse", "one verse", "one verse of the song", "a verse of the song", "one verse of a song", "a verse of a song", "part of the song", "one of the verses"]}
+    {
+     "q": "How did the books get to the yellow house?",
+     "options": [
+      "by taxi",
+      "from person to person",
+      "on the ferry"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does the blue book seem smaller to Cathal?",
+     "options": [
+      "He was a child when he read it.",
+      "Some pages are missing.",
+      "It got wet on the ferry."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Cáit say about the biscuits?",
+     "options": [
+      "There are none because Tomás is late.",
+      "They are in the pot.",
+      "She has eaten them."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Who is the Captain that Tomás is speaking to?",
+     "options": [
+      "Peadar",
+      "Liam",
+      "Cathal"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why can Cathal be a member now?",
+     "options": [
+      "He lives in the town.",
+      "He has finished counting.",
+      "Máire lost the list."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who is member number ninety-nine?",
+     "options": [
+      "Cathal",
+      "Tomás",
+      "Emma"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what has Tomás forgotten?",
+     "accept": [
+      "a verse",
+      "one verse",
+      "one verse of the song",
+      "a verse of the song",
+      "one verse of a song",
+      "a verse of a song",
+      "part of the song",
+      "one of the verses"
+     ]
+    }
    ]
   }
  ],
@@ -539,42 +2347,153 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Fáilte romhat go dtí An Tonn, an bhialann cois farraige.", "en": "Welcome to An Tonn, the restaurant by the sea."},
-     {"x": "Mar chéad chúrsa: anraith glasraí, sé euro; sailéad le cáis, ocht euro.", "en": "As a starter: vegetable soup, six euro; salad with cheese, eight euro."},
-     {"x": "Mar phríomhchúrsa: bradán le prátaí, fiche a dó euro; uaineoil le cairéid, fiche a cúig euro; uibheagán le beacáin, sé euro déag.", "en": "As a main course: salmon with potatoes, twenty two euro; lamb with carrots, twenty five euro; omelette with mushrooms, sixteen euro."},
-     {"x": "Mar mhilseog: cáca seacláide nó úlla agus uachtar, cúig euro.", "en": "For dessert: chocolate cake or apples and cream, five euro."},
-     {"x": "Tá pota tae saor in aisce tar éis an dinnéir.", "en": "A pot of tea is free after dinner."},
-     {"x": "Bímid ar oscailt i rith na seachtaine, ach bímid dúnta Dé Luain.", "en": "We are open during the week, but we are closed on Mondays."}
+     {
+      "x": "Fáilte romhat go dtí An Tonn, an bhialann cois farraige.",
+      "en": "Welcome to An Tonn, the restaurant by the sea."
+     },
+     {
+      "x": "Mar chéad chúrsa: anraith glasraí, sé euro; sailéad le cáis, ocht euro.",
+      "en": "As a starter: vegetable soup, six euro; salad with cheese, eight euro."
+     },
+     {
+      "x": "Mar phríomhchúrsa: bradán le prátaí, fiche a dó euro; uaineoil le cairéid, fiche a cúig euro; uibheagán le beacáin, sé euro déag.",
+      "en": "As a main course: salmon with potatoes, twenty-two euro; lamb with carrots, twenty-five euro; omelette with mushrooms, sixteen euro."
+     },
+     {
+      "x": "Mar mhilseog: cáca seacláide nó úlla agus uachtar, cúig euro.",
+      "en": "For dessert: chocolate cake or apples and cream, five euro."
+     },
+     {
+      "x": "Tá pota tae saor in aisce tar éis an dinnéir.",
+      "en": "A pot of tea is free after dinner."
+     },
+     {
+      "x": "Bímid ar oscailt i rith na seachtaine, ach bímid dúnta Dé Luain.",
+      "en": "We are open during the week, but we are closed on Mondays."
+     }
     ],
     [
-     {"x": "Scríobh Caitríona:", "en": "Caitríona wrote:"},
-     {"x": "Chuir mé bord do cheathrar in áirithe, agus bhí radharc ar an gcuan againn.", "en": "I booked a table for four, and we had a view of the harbour."},
-     {"x": "Bhí an bradán níos blasta ná aon bhradán eile a d'ith mé i mbliana.", "en": "The salmon was tastier than any other salmon I ate this year."},
-     {"x": "Ní itheann mo mhac aon rud glas, ach d'ith sé dhá bhabhla anraith.", "en": "My son doesn't eat anything green, but he ate two bowls of soup."},
-     {"x": "Labhair fear an tí Gaeilge leis na páistí.", "en": "The man of the house spoke Irish to the children."},
-     {"x": "Rachaimid ar ais, gan dabht.", "en": "We'll go back, without doubt."}
+     {
+      "x": "Scríobh Caitríona:",
+      "en": "Caitríona wrote:"
+     },
+     {
+      "x": "Chuir mé bord do cheathrar in áirithe, agus bhí radharc ar an gcuan againn.",
+      "en": "I booked a table for four, and we had a view of the harbour."
+     },
+     {
+      "x": "Bhí an bradán níos blasta ná aon bhradán eile a d'ith mé i mbliana.",
+      "en": "The salmon was tastier than any other salmon I ate this year."
+     },
+     {
+      "x": "Ní itheann mo mhac aon rud glas, ach d'ith sé dhá bhabhla anraith.",
+      "en": "My son doesn't eat anything green, but he ate two bowls of soup."
+     },
+     {
+      "x": "Labhair fear an tí Gaeilge leis na páistí.",
+      "en": "The man of the house spoke Irish to the children."
+     },
+     {
+      "x": "Rachaimid ar ais, gan dabht.",
+      "en": "We'll go back, without doubt."
+     }
     ],
     [
-     {"x": "Scríobh Pól:", "en": "Pól wrote:"},
-     {"x": "Tá an radharc go hálainn, ach ní féidir radharc a ithe.", "en": "The view is lovely, but you can't eat a view."},
-     {"x": "Bhí an t-uibheagán fuar, agus rinne mé gearán.", "en": "The omelette was cold, and I made a complaint."},
-     {"x": "Bhí brón ar an bhfreastalaí, agus thug sé ceann eile dom i gceann fiche nóiméad.", "en": "The waiter was sorry, and he gave me another one in twenty minutes."},
-     {"x": "Bhí an dara ceann go breá, ach bhí a béile ite ag mo bhean chéile faoin am sin.", "en": "The second one was fine, but my wife had eaten her meal by that time."},
-     {"x": "Ní raibh orm íoc as an uibheagán, agus is fíor go raibh an cáca go hiontach.", "en": "I didn't have to pay for the omelette, and it's true that the cake was wonderful."},
-     {"x": "B'fhéidir go dtabharfaidh mé seans eile dóibh.", "en": "Maybe I'll give them another chance."}
+     {
+      "x": "Scríobh Pól:",
+      "en": "Pól wrote:"
+     },
+     {
+      "x": "Tá an radharc go hálainn, ach ní féidir radharc a ithe.",
+      "en": "The view is lovely, but you can't eat a view."
+     },
+     {
+      "x": "Bhí an t-uibheagán fuar, agus rinne mé gearán.",
+      "en": "The omelette was cold, and I made a complaint."
+     },
+     {
+      "x": "Bhí brón ar an bhfreastalaí, agus thug sé ceann eile dom i gceann fiche nóiméad.",
+      "en": "The waiter was sorry, and he gave me another one in twenty minutes."
+     },
+     {
+      "x": "Bhí an dara ceann go breá, ach bhí a béile ite ag mo bhean chéile faoin am sin.",
+      "en": "The second one was fine, but my wife had eaten her meal by that time."
+     },
+     {
+      "x": "Ní raibh orm íoc as an uibheagán, agus is fíor go raibh an cáca go hiontach.",
+      "en": "I didn't have to pay for the omelette, and it's true that the cake was wonderful."
+     },
+     {
+      "x": "B'fhéidir go dtabharfaidh mé seans eile dóibh.",
+      "en": "Maybe I'll give them another chance."
+     }
     ]
    ],
    "gloss": [
-    {"x": "anraith glasraí", "en": "vegetable soup"},
-    {"x": "cáca seacláide", "en": "chocolate cake"}
+    {
+     "x": "anraith glasraí",
+     "en": "vegetable soup"
+    },
+    {
+     "x": "cáca seacláide",
+     "en": "chocolate cake"
+    }
    ],
    "questions": [
-    {"q": "How much is lamb and a dessert?", "options": ["twenty seven euro", "thirty euro", "twenty one euro"], "answer": 1},
-    {"q": "When can you not eat there?", "options": ["on Mondays", "at the weekend", "during the week"], "answer": 0},
-    {"q": "What surprised Caitríona about her son?", "options": ["He spoke Irish.", "He ate salmon.", "He ate something green."], "answer": 2},
-    {"q": "What was wrong with Pól's first omelette?", "options": ["It wasn't cooked.", "It was cold.", "It had mushrooms in it."], "answer": 1},
-    {"q": "What was the trouble when the second omelette came?", "options": ["His wife had already eaten.", "His wife didn't like it.", "His wife had gone home."], "answer": 0},
-    {"q": "In English: what did Pól not have to pay for?", "accept": ["the omelette", "an omelette", "his omelette", "omelette"]}
+    {
+     "q": "How much is lamb and a dessert?",
+     "options": [
+      "twenty-seven euro",
+      "thirty euro",
+      "twenty-one euro"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When can you not eat there?",
+     "options": [
+      "on Mondays",
+      "at the weekend",
+      "during the week"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What surprised Caitríona about her son?",
+     "options": [
+      "He spoke Irish.",
+      "He ate salmon.",
+      "He ate something green."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was wrong with Pól's first omelette?",
+     "options": [
+      "It wasn't cooked.",
+      "It was cold.",
+      "It had mushrooms in it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the trouble when the second omelette came?",
+     "options": [
+      "His wife had already eaten.",
+      "His wife didn't like it.",
+      "His wife had gone home."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: what did Pól not have to pay for?",
+     "accept": [
+      "the omelette",
+      "an omelette",
+      "his omelette",
+      "omelette"
+     ]
+    }
    ]
   },
   {
@@ -583,47 +2502,166 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "A Nóra, a chara,", "en": "Dear Nóra,"},
-     {"x": "Go raibh míle maith agat as an mbronntanas bainise.", "en": "Thank you very much for the wedding present."},
-     {"x": "Táimid ar saoire cois farraige i gContae Chiarraí le ceithre lá, agus tá trí lá fágtha.", "en": "We have been on holiday by the sea in County Kerry for four days, and there are three days left."}
+     {
+      "x": "A Nóra, a chara,",
+      "en": "Dear Nóra,"
+     },
+     {
+      "x": "Go raibh míle maith agat as an mbronntanas bainise.",
+      "en": "Thank you very much for the wedding present."
+     },
+     {
+      "x": "Táimid ar saoire cois farraige i gContae Chiarraí le ceithre lá, agus tá trí lá fágtha.",
+      "en": "We have been on holiday by the sea in County Kerry for four days, and there are three days left."
+     }
     ],
     [
-     {"x": "Tá an lóistín ag barr an chnoic, agus tá radharc ar na hoileáin ón seomra leapa.", "en": "The lodging is at the top of the hill, and there's a view of the islands from the bedroom."},
-     {"x": "Nuair a théann tú amach doras an tí, casann tú ar chlé ag an séipéal, agus tá an trá thíos ag bun an chnoic.", "en": "When you go out the door of the house, you turn left at the church, and the beach is down at the foot of the hill."},
-     {"x": "Tá bean an tí an-chairdiúil, ach labhraíonn sí go han-tapa.", "en": "The woman of the house is very friendly, but she speaks very fast."},
-     {"x": "Ar maidin dúirt m'fhear céile léi gur mhaith leis ubh amháin, agus fuair sé ceithre cinn.", "en": "This morning my husband told her that he would like one egg, and he got four."}
+     {
+      "x": "Tá an lóistín ag barr an chnoic, agus tá radharc ar na hoileáin ón seomra leapa.",
+      "en": "The lodging is at the top of the hill, and there's a view of the islands from the bedroom."
+     },
+     {
+      "x": "Nuair a théann tú amach doras an tí, casann tú ar chlé ag an séipéal, agus tá an trá thíos ag bun an chnoic.",
+      "en": "When you go out the door of the house, you turn left at the church, and the beach is down at the foot of the hill."
+     },
+     {
+      "x": "Tá bean an tí an-chairdiúil, ach labhraíonn sí go han-tapa.",
+      "en": "The woman of the house is very friendly, but she speaks very fast."
+     },
+     {
+      "x": "Ar maidin dúirt m'fhear céile léi gur mhaith leis ubh amháin, agus fuair sé ceithre cinn.",
+      "en": "This morning my husband told her that he would like one egg, and he got four."
+     }
     ],
     [
-     {"x": "Inné bhí sé ag cur báistí i rith an lae, agus chaitheamar an tráthnóna san iarsmalann.", "en": "Yesterday it was raining during the day, and we spent the afternoon in the museum."},
-     {"x": "Amárach, má bhíonn sé tirim, rachaimid amach sa bhád le muintir na háite.", "en": "Tomorrow, if it's dry, we'll go out in the boat with the local people."}
+     {
+      "x": "Inné bhí sé ag cur báistí i rith an lae, agus chaitheamar an tráthnóna san iarsmalann.",
+      "en": "Yesterday it was raining during the day, and we spent the afternoon in the museum."
+     },
+     {
+      "x": "Amárach, má bhíonn sé tirim, rachaimid amach sa bhád le muintir na háite.",
+      "en": "Tomorrow, if it's dry, we'll go out in the boat with the local people."
+     }
     ],
     [
-     {"x": "Tá plean againn don bhliain seo chugainn freisin.", "en": "We have a plan for next year too."},
-     {"x": "Ba bhreá liomsa dul go dtí an Iodáil ar feadh coicíse, in óstán deas i lár na cathrach.", "en": "I would love to go to Italy for a fortnight, in a nice hotel in the city centre."},
-     {"x": "B'fhearr le m'fhear céile a bheith ag campáil faoin tuath.", "en": "My husband would rather be camping in the country."},
-     {"x": "Dúirt mé leis go bhfuil mé pósta le coicís, agus go bhfuil mé ag iarraidh fanacht pósta.", "en": "I told him that I have been married for a fortnight, and that I want to stay married."},
-     {"x": "Mar sin, beimid in óstán.", "en": "So we'll be in a hotel."}
+     {
+      "x": "Tá plean againn don bhliain seo chugainn freisin.",
+      "en": "We have a plan for next year too."
+     },
+     {
+      "x": "Ba bhreá liomsa dul go dtí an Iodáil ar feadh coicíse, in óstán deas i lár na cathrach.",
+      "en": "I would love to go to Italy for a fortnight, in a nice hotel in the city centre."
+     },
+     {
+      "x": "B'fhearr le m'fhear céile a bheith ag campáil faoin tuath.",
+      "en": "My husband would rather be camping in the country."
+     },
+     {
+      "x": "Dúirt mé leis go bhfuil mé pósta le coicís, agus go bhfuil mé ag iarraidh fanacht pósta.",
+      "en": "I told him that I have been married for a fortnight, and that I want to stay married."
+     },
+     {
+      "x": "Mar sin, beimid in óstán.",
+      "en": "So we'll be in a hotel."
+     }
     ],
     [
-     {"x": "Tabhair aire duit féin, agus abair le Liam dul amach ag siúl.", "en": "Take care of yourself, and tell Liam to go out walking."},
-     {"x": "Le gach dea-ghuí,", "en": "With all good wishes,"},
-     {"x": "Áine", "en": "Áine"}
+     {
+      "x": "Tabhair aire duit féin, agus abair le Liam dul amach ag siúl.",
+      "en": "Take care of yourself, and tell Liam to go out walking."
+     },
+     {
+      "x": "Le gach dea-ghuí,",
+      "en": "With all good wishes,"
+     },
+     {
+      "x": "Áine",
+      "en": "Áine"
+     }
     ]
    ],
    "gloss": [
-    {"x": "bronntanas bainise", "en": "wedding present"},
-    {"x": "Contae Chiarraí", "en": "County Kerry"},
-    {"x": "fágtha", "en": "left"},
-    {"x": "ubh", "en": "egg"},
-    {"x": "mar sin", "en": "so"}
+    {
+     "x": "bronntanas bainise",
+     "en": "wedding present"
+    },
+    {
+     "x": "Contae Chiarraí",
+     "en": "County Kerry"
+    },
+    {
+     "x": "fágtha",
+     "en": "left"
+    },
+    {
+     "x": "ubh",
+     "en": "egg"
+    },
+    {
+     "x": "mar sin",
+     "en": "so"
+    }
    ],
    "questions": [
-    {"q": "How long will the whole holiday be?", "options": ["four days", "a week", "a fortnight"], "answer": 1},
-    {"q": "Where is the beach?", "options": ["at the foot of the hill", "beside the church", "in front of the lodging"], "answer": 0},
-    {"q": "Why did her husband get four eggs?", "options": ["He was very hungry.", "There was no bread.", "The woman didn't understand him."], "answer": 2},
-    {"q": "What will they do tomorrow if it's dry?", "options": ["visit the museum", "go out in a boat", "walk up the hill"], "answer": 1},
-    {"q": "Where will they stay next year?", "options": ["in a hotel", "in the country", "in a tent"], "answer": 0},
-    {"q": "In English: what does Áine want Liam to do?", "accept": ["go out walking", "to go out walking", "go walking", "to go walking", "walk", "to walk", "go for a walk", "to go for a walk", "go out for a walk"]}
+    {
+     "q": "How long will the whole holiday be?",
+     "options": [
+      "four days",
+      "a week",
+      "a fortnight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the beach?",
+     "options": [
+      "at the foot of the hill",
+      "beside the church",
+      "in front of the lodging"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why did her husband get four eggs?",
+     "options": [
+      "He was very hungry.",
+      "There was no bread.",
+      "The woman didn't understand him."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will they do tomorrow if it's dry?",
+     "options": [
+      "visit the museum",
+      "go out in a boat",
+      "walk up the hill"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where will they stay next year?",
+     "options": [
+      "in a hotel",
+      "in the country",
+      "in a tent"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: what does Áine want Liam to do?",
+     "accept": [
+      "go out walking",
+      "to go out walking",
+      "go walking",
+      "to go walking",
+      "walk",
+      "to walk",
+      "go for a walk",
+      "to go for a walk",
+      "go out for a walk"
+     ]
+    }
    ]
   }
  ],
@@ -632,50 +2670,211 @@
    "id": "a2-16-h1",
    "title": "Cá rachaimid?",
    "band": "A2",
-   "kind": "talk",
+   "kind": "conversation",
    "speakersNote": "a woman and a man at a table in Seán's café, and Seán",
    "paras": [
     [
-     {"x": "Cá rachaimid ar saoire? Ba bhreá liom an Spáinn.", "en": "Where will we go on holiday? I would love Spain.", "s": "Bean"},
-     {"x": "Bíonn an Spáinn róthe i mí Iúil.", "en": "Spain is too hot in July.", "s": "Fear"},
-     {"x": "Cad faoin Iodáil? Is fearr liom an bia ann.", "en": "What about Italy? I prefer the food there.", "s": "Fear"},
-     {"x": "Agus cé mhéad atá ar an eitilt?", "en": "And how much is the flight?", "s": "Bean"},
-     {"x": "Fan nóiméad. Ó! Ceithre chéad euro an duine.", "en": "Wait a minute. Oh! Four hundred euro each.", "s": "Fear"},
-     {"x": "Níl an t-airgead sin againn.", "en": "We don't have that money.", "s": "Bean"},
-     {"x": "Bhuel, tá seomra le fáil in Albain, agus is féidir linn dul ar an mbád.", "en": "Well, there's a room to be had in Scotland, and we can go on the boat.", "s": "Fear"},
-     {"x": "Ar an mbád? Mise? An cuimhin leat anuraidh?", "en": "On the boat? Me? Do you remember last year?", "s": "Bean"},
-     {"x": "Is cuimhin. Tá an ceart agat.", "en": "I do. You're right.", "s": "Fear"},
-     {"x": "Féach, tá an Spáinn níos saoire i mí Mheán Fómhair, agus ní bhíonn sé chomh te.", "en": "Look, Spain is cheaper in September, and it isn't as hot.", "s": "Fear"},
-     {"x": "Go hiontach! Ar feadh coicíse?", "en": "Wonderful! For a fortnight?", "s": "Bean"},
-     {"x": "Níl ach deich lá saor agamsa. Deich lá, mar sin.", "en": "I have only ten days free. Ten days, then.", "s": "Fear"}
+     {
+      "x": "Cá rachaimid ar saoire? Ba bhreá liom an Spáinn.",
+      "en": "Where will we go on holiday? I would love Spain.",
+      "s": "Bean"
+     },
+     {
+      "x": "Bíonn an Spáinn róthe i mí Iúil.",
+      "en": "Spain is too hot in July.",
+      "s": "Fear"
+     },
+     {
+      "x": "Cad faoin Iodáil? Is fearr liom an bia ann.",
+      "en": "What about Italy? I prefer the food there.",
+      "s": "Fear"
+     },
+     {
+      "x": "Agus cé mhéad atá ar an eitilt?",
+      "en": "And how much is the flight?",
+      "s": "Bean"
+     },
+     {
+      "x": "Fan nóiméad. Ó! Ceithre chéad euro an duine.",
+      "en": "Wait a minute. Oh! Four hundred euro each.",
+      "s": "Fear"
+     },
+     {
+      "x": "Níl an t-airgead sin againn.",
+      "en": "We don't have that money.",
+      "s": "Bean"
+     },
+     {
+      "x": "Bhuel, tá seomra le fáil in Albain, agus is féidir linn dul ar an mbád.",
+      "en": "Well, there's a room to be had in Scotland, and we can go on the boat.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ar an mbád? Mise? An cuimhin leat anuraidh?",
+      "en": "On the boat? Me? Do you remember last year?",
+      "s": "Bean"
+     },
+     {
+      "x": "Is cuimhin. Tá an ceart agat.",
+      "en": "I do. You're right.",
+      "s": "Fear"
+     },
+     {
+      "x": "Féach, tá an Spáinn níos saoire i mí Mheán Fómhair, agus ní bhíonn sé chomh te.",
+      "en": "Look, Spain is cheaper in September, and it isn't as hot.",
+      "s": "Fear"
+     },
+     {
+      "x": "Go hiontach! Ar feadh coicíse?",
+      "en": "Wonderful! For a fortnight?",
+      "s": "Bean"
+     },
+     {
+      "x": "Níl ach deich lá saor agamsa. Deich lá, mar sin.",
+      "en": "I have only ten days free. Ten days, then.",
+      "s": "Fear"
+     }
     ],
     [
-     {"x": "Cad a bheidh agaibh?", "en": "What will you have?", "s": "Seán"},
-     {"x": "Beidh an bradán agamsa.", "en": "I'll have the salmon.", "s": "Bean"},
-     {"x": "Agus an uaineoil domsa.", "en": "And the lamb for me.", "s": "Fear"},
-     {"x": "Tá brón orm, tá an uaineoil imithe. Tá an mhairteoil go breá.", "en": "I'm sorry, the lamb is gone. The beef is fine.", "s": "Seán"},
-     {"x": "Mairteoil, mar sin.", "en": "Beef, then.", "s": "Fear"},
-     {"x": "Agus mar mhilseog?", "en": "And for dessert?", "s": "Seán"},
-     {"x": "Cáca seacláide. Píosa amháin agus dhá spúnóg.", "en": "Chocolate cake. One piece and two spoons.", "s": "Bean"},
-     {"x": "Bhí píosa amháin fágtha ar maidin, ach tháinig mo mháthair isteach.", "en": "There was one piece left this morning, but my mother came in.", "s": "Seán"},
-     {"x": "Tá úlla agus uachtar ann.", "en": "There are apples and cream.", "s": "Seán"},
-     {"x": "Beidh sin againn, mar sin, agus pota tae.", "en": "We'll have that, then, and a pot of tea.", "s": "Bean"}
+     {
+      "x": "Cad a bheidh agaibh?",
+      "en": "What will you have?",
+      "s": "Seán"
+     },
+     {
+      "x": "Beidh an bradán agamsa.",
+      "en": "I'll have the salmon.",
+      "s": "Bean"
+     },
+     {
+      "x": "Agus an uaineoil domsa.",
+      "en": "And the lamb for me.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá brón orm, tá an uaineoil imithe. Tá an mhairteoil go breá.",
+      "en": "I'm sorry, the lamb is gone. The beef is fine.",
+      "s": "Seán"
+     },
+     {
+      "x": "Mairteoil, mar sin.",
+      "en": "Beef, then.",
+      "s": "Fear"
+     },
+     {
+      "x": "Agus mar mhilseog?",
+      "en": "And for dessert?",
+      "s": "Seán"
+     },
+     {
+      "x": "Cáca seacláide. Píosa amháin agus dhá spúnóg.",
+      "en": "Chocolate cake. One piece and two spoons.",
+      "s": "Bean"
+     },
+     {
+      "x": "Bhí píosa amháin fágtha ar maidin, ach tháinig mo mháthair isteach.",
+      "en": "There was one piece left this morning, but my mother came in.",
+      "s": "Seán"
+     },
+     {
+      "x": "Tá úlla agus uachtar ann.",
+      "en": "There are apples and cream.",
+      "s": "Seán"
+     },
+     {
+      "x": "Beidh sin againn, mar sin, agus pota tae.",
+      "en": "We'll have that, then, and a pot of tea.",
+      "s": "Bean"
+     }
     ]
    ],
    "gloss": [
-    {"x": "mar sin", "en": "then, so"},
-    {"x": "fágtha", "en": "left"},
-    {"x": "cáca seacláide", "en": "chocolate cake"}
+    {
+     "x": "mar sin",
+     "en": "then, so"
+    },
+    {
+     "x": "fágtha",
+     "en": "left"
+    },
+    {
+     "x": "cáca seacláide",
+     "en": "chocolate cake"
+    }
    ],
    "questions": [
-    {"q": "Where will they go in the end?", "options": ["Italy", "Scotland", "Spain"], "answer": 2},
-    {"q": "When will they go?", "options": ["in July", "in September", "in ten days"], "answer": 1},
-    {"q": "What is wrong with Italy?", "options": ["the price of the flight", "the food", "the heat"], "answer": 0},
-    {"q": "What happened last year, most likely?", "options": ["They missed the boat.", "She was sick on a boat.", "It rained in Scotland."], "answer": 1},
-    {"q": "How long will the holiday be?", "options": ["ten days", "a fortnight", "a week"], "answer": 0},
-    {"q": "What will the man eat?", "options": ["salmon", "lamb", "beef"], "answer": 2},
-    {"q": "In English: what will they have for dessert?", "accept": ["apples and cream", "apple and cream", "apples with cream", "apples & cream"]},
-    {"q": "What happened to the last piece of cake?", "options": ["It fell.", "Seán's mother ate it.", "Seán kept it for the morning."], "answer": 1}
+    {
+     "q": "Where will they go in the end?",
+     "options": [
+      "Italy",
+      "Scotland",
+      "Spain"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When will they go?",
+     "options": [
+      "in July",
+      "in September",
+      "in ten days"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is wrong with Italy?",
+     "options": [
+      "the price of the flight",
+      "the food",
+      "the heat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened last year, most likely?",
+     "options": [
+      "They missed the boat.",
+      "She was sick on a boat.",
+      "It rained in Scotland."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long will the holiday be?",
+     "options": [
+      "ten days",
+      "a fortnight",
+      "a week"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What will the man eat?",
+     "options": [
+      "salmon",
+      "lamb",
+      "beef"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what will they have for dessert?",
+     "accept": [
+      "apples and cream",
+      "apple and cream",
+      "apples with cream",
+      "apples & cream"
+     ]
+    },
+    {
+     "q": "What happened to the last piece of cake?",
+     "options": [
+      "It fell.",
+      "Seán's mother ate it.",
+      "Seán kept it for the morning."
+     ],
+     "answer": 1
+    }
    ]
   }
  ],
@@ -684,17 +2883,50 @@
    "id": "a2-16-d1",
    "title": "Of and calling",
    "lines": [
-    {"x": "Ar mhaith leat cupán tae, a Cháit?", "en": "Would you like a cup of tea, Cáit?"},
-    {"x": "Tá an t-óstán i lár na cathrach.", "en": "The hotel is in the city centre."},
-    {"x": "Feicfidh mé tar éis an dinnéir thú, a Thomáis.", "en": "I'll see you after dinner, Tomás."},
-    {"x": "Tá bean an tí ag barr an staighre.", "en": "The woman of the house is at the top of the stairs."},
-    {"x": "Dúirt sé gur bhain sé taitneamh as an tsaoire.", "en": "He said that he enjoyed the holiday."},
-    {"x": "Tá cairde agam ar fud an domhain.", "en": "I have friends all over the world."},
-    {"x": "Bhí muintir na háite níos cairdiúla ná na turasóirí.", "en": "The local people were friendlier than the tourists."},
-    {"x": "Tá teach Sheáin ag bun an chnoic.", "en": "Seán's house is at the foot of the hill."},
-    {"x": "A dhaoine uaisle, tá fáilte romhaibh.", "en": "Ladies and gentlemen, you are welcome."},
-    {"x": "Má bhíonn an t-anraith fuar, abair le fear an tí.", "en": "If the soup is cold, tell the man of the house."},
-    {"x": "Bhí orm seomra eile a chur in áirithe, a Chathail.", "en": "I had to book another room, Cathal."}
+    {
+     "x": "Ar mhaith leat cupán tae, a Cháit?",
+     "en": "Would you like a cup of tea, Cáit?"
+    },
+    {
+     "x": "Tá an t-óstán i lár na cathrach.",
+     "en": "The hotel is in the city centre."
+    },
+    {
+     "x": "Feicfidh mé tar éis an dinnéir thú, a Thomáis.",
+     "en": "I'll see you after dinner, Tomás."
+    },
+    {
+     "x": "Tá bean an tí ag barr an staighre.",
+     "en": "The woman of the house is at the top of the stairs."
+    },
+    {
+     "x": "Dúirt sé gur bhain sé taitneamh as an tsaoire.",
+     "en": "He said that he enjoyed the holiday."
+    },
+    {
+     "x": "Tá cairde agam ar fud an domhain.",
+     "en": "I have friends all over the world."
+    },
+    {
+     "x": "Bhí muintir na háite níos cairdiúla ná na turasóirí.",
+     "en": "The local people were friendlier than the tourists."
+    },
+    {
+     "x": "Tá teach Sheáin ag bun an chnoic.",
+     "en": "Seán's house is at the foot of the hill."
+    },
+    {
+     "x": "A dhaoine uaisle, tá fáilte romhaibh.",
+     "en": "Ladies and gentlemen, you are welcome."
+    },
+    {
+     "x": "Má bhíonn an t-anraith fuar, abair le fear an tí.",
+     "en": "If the soup is cold, tell the man of the house."
+    },
+    {
+     "x": "Bhí orm seomra eile a chur in áirithe, a Chathail.",
+     "en": "I had to book another room, Cathal."
+    }
    ]
   }
  ],
@@ -704,13 +2936,64 @@
    "title": "Nina writes home",
    "intro": "Nina writes to her mother about the opening of the new library.",
    "lines": [
-    {"en": "Mammy, the new library is open!", "x": "A Mhamaí, tá an leabharlann nua ar oscailt!", "alts": ["A Mhamaí, tá an leabharlann nua oscailte!", "A Mham, tá an leabharlann nua ar oscailt!", "A Mham, tá an leabharlann nua oscailte!"]},
-    {"en": "The local people were wonderful.", "x": "Bhí muintir na háite go hiontach.", "alts": ["Bhí muintir na háite iontach.", "Bhí muintir na háite ar fheabhas."]},
-    {"en": "At the end of the day everyone was tired but happy.", "x": "Ag deireadh an lae bhí gach duine tuirseach ach sásta.", "alts": ["Bhí gach duine tuirseach ach sásta ag deireadh an lae.", "Ag deireadh an lae bhí gach duine tuirseach ach bhí siad sásta.", "I ndeireadh an lae bhí gach duine tuirseach ach sásta."]},
-    {"en": "After a while an old man came out of a taxi.", "x": "Tar éis tamaill tháinig seanfhear amach as tacsaí.", "alts": ["Tháinig seanfhear amach as tacsaí tar éis tamaill.", "Tar éis tamaill tháinig fear sean amach as tacsaí."]},
-    {"en": "Cáit told him that he was late.", "x": "Dúirt Cáit leis go raibh sé déanach.", "alts": ["Dúirt Cáit leis go raibh sé mall."]},
-    {"en": "Now we have a hundred members.", "x": "Anois tá céad ball againn.", "alts": ["Tá céad ball againn anois."]},
-    {"en": "I'll ring you tomorrow after dinner.", "x": "Glaofaidh mé ort amárach tar éis an dinnéir.", "alts": ["Glaofaidh mé ort tar éis an dinnéir amárach.", "Cuirfidh mé glaoch ort amárach tar éis an dinnéir.", "Cuirfidh mé glaoch ort tar éis an dinnéir amárach.", "Amárach glaofaidh mé ort tar éis an dinnéir."]}
+    {
+     "en": "Mammy, the new library is open!",
+     "x": "A Mhamaí, tá an leabharlann nua ar oscailt!",
+     "alts": [
+      "A Mhamaí, tá an leabharlann nua oscailte!",
+      "A Mham, tá an leabharlann nua ar oscailt!",
+      "A Mham, tá an leabharlann nua oscailte!"
+     ]
+    },
+    {
+     "en": "The local people were wonderful.",
+     "x": "Bhí muintir na háite go hiontach.",
+     "alts": [
+      "Bhí muintir na háite iontach.",
+      "Bhí muintir na háite ar fheabhas."
+     ]
+    },
+    {
+     "en": "At the end of the day everyone was tired but happy.",
+     "x": "Ag deireadh an lae bhí gach duine tuirseach ach sásta.",
+     "alts": [
+      "Bhí gach duine tuirseach ach sásta ag deireadh an lae.",
+      "Ag deireadh an lae bhí gach duine tuirseach ach bhí siad sásta.",
+      "I ndeireadh an lae bhí gach duine tuirseach ach sásta."
+     ]
+    },
+    {
+     "en": "After a while an old man came out of a taxi.",
+     "x": "Tar éis tamaill tháinig seanfhear amach as tacsaí.",
+     "alts": [
+      "Tháinig seanfhear amach as tacsaí tar éis tamaill.",
+      "Tar éis tamaill tháinig fear sean amach as tacsaí."
+     ]
+    },
+    {
+     "en": "Cáit told him that he was late.",
+     "x": "Dúirt Cáit leis go raibh sé déanach.",
+     "alts": [
+      "Dúirt Cáit leis go raibh sé mall."
+     ]
+    },
+    {
+     "en": "Now we have a hundred members.",
+     "x": "Anois tá céad ball againn.",
+     "alts": [
+      "Tá céad ball againn anois."
+     ]
+    },
+    {
+     "en": "I'll ring you tomorrow after dinner.",
+     "x": "Glaofaidh mé ort amárach tar éis an dinnéir.",
+     "alts": [
+      "Glaofaidh mé ort tar éis an dinnéir amárach.",
+      "Cuirfidh mé glaoch ort amárach tar éis an dinnéir.",
+      "Cuirfidh mé glaoch ort tar éis an dinnéir amárach.",
+      "Amárach glaofaidh mé ort tar éis an dinnéir."
+     ]
+    }
    ]
   }
  ],
@@ -719,14 +3002,38 @@
    "id": "a2-16-b1",
    "title": "A weekend by the sea",
    "sents": [
-    {"x": "Bhíomar ar saoire cois farraige ar feadh trí lá.", "en": "We were on holiday by the sea for three days."},
-    {"x": "D'fhanamar i lóistín ag barr an chnoic, agus bhí radharc ar an gcuan againn.", "en": "We stayed in lodgings at the top of the hill, and we had a view of the harbour."},
-    {"x": "Bhí bean an tí an-chineálta.", "en": "The woman of the house was very kind."},
-    {"x": "Oíche Shathairn chuireamar bord do cheathrar in áirithe i lár an bhaile.", "en": "On Saturday night we booked a table for four in the middle of town."},
-    {"x": "Bhí anraith agam mar chéad chúrsa agus bradán mar phríomhchúrsa.", "en": "I had soup as a starter and salmon as a main course."},
-    {"x": "Bhí an t-iasc an-bhlasta, ach bhí na prátaí fuar.", "en": "The fish was very tasty, but the potatoes were cold."},
-    {"x": "Thug an freastalaí pláta eile dom, agus ní raibh orm íoc as an milseog.", "en": "The waiter gave me another plate, and I didn't have to pay for the dessert."},
-    {"x": "Ba bhreá linn dul ar ais.", "en": "We would love to go back."}
+    {
+     "x": "Bhíomar ar saoire cois farraige ar feadh trí lá.",
+     "en": "We were on holiday by the sea for three days."
+    },
+    {
+     "x": "D'fhanamar i lóistín ag barr an chnoic, agus bhí radharc ar an gcuan againn.",
+     "en": "We stayed in lodgings at the top of the hill, and we had a view of the harbour."
+    },
+    {
+     "x": "Bhí bean an tí an-chineálta.",
+     "en": "The woman of the house was very kind."
+    },
+    {
+     "x": "Oíche Shathairn chuireamar bord do cheathrar in áirithe i lár an bhaile.",
+     "en": "On Saturday night we booked a table for four in the middle of town."
+    },
+    {
+     "x": "Bhí anraith agam mar chéad chúrsa agus bradán mar phríomhchúrsa.",
+     "en": "I had soup as a starter and salmon as a main course."
+    },
+    {
+     "x": "Bhí an t-iasc an-bhlasta, ach bhí na prátaí fuar.",
+     "en": "The fish was very tasty, but the potatoes were cold."
+    },
+    {
+     "x": "Thug an freastalaí pláta eile dom, agus ní raibh orm íoc as an milseog.",
+     "en": "The waiter gave me another plate, and I didn't have to pay for the dessert."
+    },
+    {
+     "x": "Ba bhreá linn dul ar ais.",
+     "en": "We would love to go back."
+    }
    ]
   }
  ],
@@ -736,13 +3043,161 @@
    "title": "A table for two",
    "brief": "You are in a restaurant with a friend. Be polite. Get a table, order a meal, say what is wrong, and ask for the bill.",
    "turns": [
-    {"npc": "Fáilte romhat. An féidir liom cabhrú leat?", "npcEn": "Welcome. Can I help you?", "intent": "Say hello and ask for a table for two.", "accept": ["Dia duit. Bord do bheirt, le do thoil.", "Dia duit. Ba mhaith liom bord do bheirt.", "Dia duit. An bhfuil bord do bheirt agaibh?"], "require": [{"label": "A table for two: bord do bheirt", "type": "regex", "pattern": "bord do bheirt|beirt againn"}]},
-    {"npc": "Ar ndóigh. Suigh anseo, in aice leis an bhfuinneog.", "npcEn": "Of course. Sit here, beside the window.", "intent": "Say thank you and ask to see the menu.", "accept": ["Go raibh maith agat. An bhféadfainn an biachlár a fheiceáil?", "Go raibh maith agat. An féidir liom an biachlár a fheiceáil, le do thoil?", "Go raibh míle maith agat. An biachlár, le do thoil."], "require": [{"label": "Say thank you", "type": "regex", "pattern": "go raibh (míle )?maith"}, {"label": "Ask for the menu", "type": "regex", "pattern": "m?b(h)?iachlár"}]},
-    {"npc": "Seo duit. Cad a bheidh agat?", "npcEn": "Here you are. What will you have?", "intent": "Order a starter and a main course.", "accept": ["Beidh an t-anraith agam mar chéad chúrsa, agus an bradán mar phríomhchúrsa.", "Ba mhaith liom sailéad mar chéad chúrsa agus an mhairteoil mar phríomhchúrsa.", "Beidh an sailéad agam, agus ansin an t-uibheagán, le do thoil."], "require": [{"label": "Beidh ... agam or ba mhaith liom", "type": "regex", "pattern": "beidh|ba mhaith liom|ba bhreá liom|le do thoil"}, {"label": "Two courses", "type": "regex", "pattern": "agus|ansin"}]},
-    {"npc": "Go maith. Seo duit an t-anraith, agus rud beag saor in aisce.", "npcEn": "Good. Here's the soup, and a little something for free.", "intent": "Ask what this is, and if there is meat in it.", "accept": ["Cad é seo? An bhfuil feoil ann?", "Gabh mo leithscéal, cad é seo? An bhfuil feoil ann?", "Céard é seo? An bhfuil aon fheoil ann?"], "require": [{"label": "Ask what it is", "type": "regex", "pattern": "cad é|céard é|cad atá"}, {"label": "Ask about meat", "type": "regex", "pattern": "fh?eoil"}]},
-    {"npc": "Níl. Tá arán agus cáis ann. An bhfuil gach rud ceart go leor?", "npcEn": "No. There's bread and cheese in it. Is everything all right?", "intent": "Say you're sorry, but the soup is cold.", "accept": ["Tá brón orm, ach tá an t-anraith fuar.", "Gabh mo leithscéal, ach tá an t-anraith fuar.", "Tá an t-arán go deas, ach tá brón orm, tá an t-anraith fuar."], "require": [{"label": "Say you're sorry or excuse me", "type": "regex", "pattern": "brón|leithscéal"}, {"label": "Say it's cold", "type": "contains", "any": ["fuar"]}]},
-    {"npc": "Tá brón orm. Tabharfaidh mé ceann eile duit. Agus mar mhilseog?", "npcEn": "I'm sorry. I'll give you another one. And for dessert?", "intent": "Order a dessert and a pot of tea.", "accept": ["Beidh an cáca agam, agus pota tae, le do thoil.", "Ba mhaith liom úlla agus uachtar, agus pota tae.", "Cáca seacláide mar mhilseog, agus pota tae, le do thoil."], "require": [{"label": "A pot of tea: pota tae", "type": "contains", "any": ["pota tae"]}, {"label": "A dessert too", "type": "regex", "pattern": "cáca|úll|uachtar|milseog|mhilseog|torthaí|briosca|seacláid"}]},
-    {"npc": "Seo duit. Aon rud eile?", "npcEn": "Here you are. Anything else?", "intent": "Say that's all, that everything was lovely now, and ask for the bill.", "accept": ["Sin é. Bhí gach rud go hálainn. An bille, le do thoil.", "Níl, go raibh maith agat. Bhí gach rud go hiontach. An bhféadfainn an bille a fháil?", "Sin é, go raibh maith agat. Bhí an béile an-bhlasta. An bille, le do thoil."], "require": [{"label": "Say it was good", "type": "regex", "pattern": "go hálainn|go hiontach|bhlasta|blasta|go breá|go maith|go deas"}, {"label": "Ask for the bill", "type": "contains", "any": ["bille"]}]}
+    {
+     "npc": "Fáilte romhat. An féidir liom cabhrú leat?",
+     "npcEn": "Welcome. Can I help you?",
+     "intent": "Say hello and ask for a table for two.",
+     "accept": [
+      "Dia duit. Bord do bheirt, le do thoil.",
+      "Dia duit. Ba mhaith liom bord do bheirt.",
+      "Dia duit. An bhfuil bord do bheirt agaibh?"
+     ],
+     "require": [
+      {
+       "label": "A table for two: bord do bheirt",
+       "type": "regex",
+       "pattern": "bord do bheirt|beirt againn"
+      }
+     ]
+    },
+    {
+     "npc": "Ar ndóigh. Suigh anseo, in aice leis an bhfuinneog.",
+     "npcEn": "Of course. Sit here, beside the window.",
+     "intent": "Say thank you and ask to see the menu.",
+     "accept": [
+      "Go raibh maith agat. An bhféadfainn an biachlár a fheiceáil?",
+      "Go raibh maith agat. An féidir liom an biachlár a fheiceáil, le do thoil?",
+      "Go raibh míle maith agat. An biachlár, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Say thank you",
+       "type": "regex",
+       "pattern": "go raibh (míle )?maith"
+      },
+      {
+       "label": "Ask for the menu",
+       "type": "regex",
+       "pattern": "m?b(h)?iachlár"
+      }
+     ]
+    },
+    {
+     "npc": "Seo duit. Cad a bheidh agat?",
+     "npcEn": "Here you are. What will you have?",
+     "intent": "Order a starter and a main course.",
+     "accept": [
+      "Beidh an t-anraith agam mar chéad chúrsa, agus an bradán mar phríomhchúrsa.",
+      "Ba mhaith liom sailéad mar chéad chúrsa agus an mhairteoil mar phríomhchúrsa.",
+      "Beidh an sailéad agam, agus ansin an t-uibheagán, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Beidh ... agam or ba mhaith liom",
+       "type": "regex",
+       "pattern": "beidh|ba mhaith liom|ba bhreá liom|le do thoil"
+      },
+      {
+       "label": "Two courses",
+       "type": "regex",
+       "pattern": "agus|ansin"
+      }
+     ]
+    },
+    {
+     "npc": "Go maith. Seo duit an t-anraith, agus rud beag saor in aisce.",
+     "npcEn": "Good. Here's the soup, and a little something for free.",
+     "intent": "Ask what this is, and if there is meat in it.",
+     "accept": [
+      "Cad é seo? An bhfuil feoil ann?",
+      "Gabh mo leithscéal, cad é seo? An bhfuil feoil ann?",
+      "Céard é seo? An bhfuil aon fheoil ann?"
+     ],
+     "require": [
+      {
+       "label": "Ask what it is",
+       "type": "regex",
+       "pattern": "cad é|céard é|cad atá"
+      },
+      {
+       "label": "Ask about meat",
+       "type": "regex",
+       "pattern": "fh?eoil"
+      }
+     ]
+    },
+    {
+     "npc": "Níl. Tá arán agus cáis ann. An bhfuil gach rud ceart go leor?",
+     "npcEn": "No. There's bread and cheese in it. Is everything all right?",
+     "intent": "Say you're sorry, but the soup is cold.",
+     "accept": [
+      "Tá brón orm, ach tá an t-anraith fuar.",
+      "Gabh mo leithscéal, ach tá an t-anraith fuar.",
+      "Tá an t-arán go deas, ach tá brón orm, tá an t-anraith fuar."
+     ],
+     "require": [
+      {
+       "label": "Say you're sorry or excuse me",
+       "type": "regex",
+       "pattern": "brón|leithscéal"
+      },
+      {
+       "label": "Say it's cold",
+       "type": "contains",
+       "any": [
+        "fuar"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Tá brón orm. Tabharfaidh mé ceann eile duit. Agus mar mhilseog?",
+     "npcEn": "I'm sorry. I'll give you another one. And for dessert?",
+     "intent": "Order a dessert and a pot of tea.",
+     "accept": [
+      "Beidh an cáca agam, agus pota tae, le do thoil.",
+      "Ba mhaith liom úlla agus uachtar, agus pota tae.",
+      "Cáca seacláide mar mhilseog, agus pota tae, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "A pot of tea: pota tae",
+       "type": "contains",
+       "any": [
+        "pota tae"
+       ]
+      },
+      {
+       "label": "A dessert too",
+       "type": "regex",
+       "pattern": "cáca|úll|uachtar|milseog|mhilseog|torthaí|briosca|seacláid"
+      }
+     ]
+    },
+    {
+     "npc": "Seo duit. Aon rud eile?",
+     "npcEn": "Here you are. Anything else?",
+     "intent": "Say that's all, that everything was lovely now, and ask for the bill.",
+     "accept": [
+      "Sin é. Bhí gach rud go hálainn. An bille, le do thoil.",
+      "Níl, go raibh maith agat. Bhí gach rud go hiontach. An bhféadfainn an bille a fháil?",
+      "Sin é, go raibh maith agat. Bhí an béile an-bhlasta. An bille, le do thoil."
+     ],
+     "require": [
+      {
+       "label": "Say it was good",
+       "type": "regex",
+       "pattern": "go hálainn|go hiontach|bhlasta|blasta|go breá|go maith|go deas"
+      },
+      {
+       "label": "Ask for the bill",
+       "type": "contains",
+       "any": [
+        "bille"
+       ]
+      }
+     ]
+    }
    ]
   }
  ],
@@ -752,12 +3207,138 @@
    "title": "Food, holidays and looking back",
    "brief": "Talk about a meal, a holiday and the past year. Say two to four sentences each time.",
    "prompts": [
-    {"x": "Inis dom faoi bhéile maith a bhí agat.", "en": "Tell me about a good meal you had.", "s": "Seán", "hints": ["mar chéad chúrsa", "mar mhilseog", "an-bhlasta"], "model": [{"x": "Bhí béile iontach agam ar mo lá breithe, i mbialann i lár na cathrach.", "en": "I had a wonderful meal on my birthday, in a restaurant in the city centre."}, {"x": "Bhí anraith agam mar chéad chúrsa, agus uaineoil mar phríomhchúrsa.", "en": "I had soup as a starter, and lamb as a main course."}, {"x": "Bhí an mhilseog an-bhlasta, ach bhí an bille an-mhór.", "en": "The dessert was very tasty, but the bill was very big."}]},
-    {"x": "Cá raibh tú ar saoire an samhradh seo caite?", "en": "Where were you on holiday last summer?", "s": "Máire", "hints": ["ar feadh seachtaine", "in éineacht le", "bhain mé taitneamh as"], "model": [{"x": "Bhí mé in Albain ar feadh seachtaine.", "en": "I was in Scotland for a week."}, {"x": "Chuaigh mé ann in éineacht le mo dheirfiúr, agus bhíomar ag campáil cois trá.", "en": "I went there along with my sister, and we were camping by the beach."}, {"x": "Bhí sé fliuch, ach bhaineamar taitneamh as.", "en": "It was wet, but we enjoyed it."}]},
-    {"x": "Cá rachaidh tú an bhliain seo chugainn?", "en": "Where will you go next year?", "s": "Máire", "hints": ["ba bhreá liom", "go dtí an", "tá sé ar intinn agam"], "model": [{"x": "Ba bhreá liom dul go dtí an Iodáil, mar is breá liom an bia.", "en": "I would love to go to Italy, because I love the food."}, {"x": "Tá sé ar intinn agam seomra a chur in áirithe i mí Eanáir.", "en": "I intend to book a room in January."}, {"x": "Má bhíonn an t-airgead agam, fanfaidh mé ann ar feadh coicíse.", "en": "If I have the money, I'll stay there for a fortnight."}]},
-    {"role": "ask", "en": "You're planning a holiday with your partner. Ask if they would prefer a hotel or camping.", "model": [{"x": "Arbh fhearr leat óstán nó campáil?", "en": "Would you prefer a hotel or camping?"}], "model2": [{"x": "Ar mhaith leat fanacht in óstán nó a bheith ag campáil?", "en": "Would you like to stay in a hotel or to be camping?"}]},
-    {"x": "Cad é an rud is fearr i do bhaile?", "en": "What is the best thing in your town?", "s": "Nina", "hints": ["is é", "i lár an bhaile", "muintir na háite"], "model": [{"x": "Is í an leabharlann an rud is fearr, sílim.", "en": "The library is the best thing, I think."}, {"x": "Tá sí i lár an bhaile, agus bíonn muintir na háite ann i rith an lae.", "en": "It's in the middle of town, and the local people are there during the day."}]},
-    {"x": "Cad is féidir leat a rá i nGaeilge anois?", "en": "What can you say in Irish now?", "s": "Nina", "hints": ["is féidir liom", "anuraidh ní raibh mé in ann", "ag dul i bhfeabhas"], "model": [{"x": "Is féidir liom béile a ordú agus seomra a chur in áirithe.", "en": "I can order a meal and book a room."}, {"x": "Anuraidh ní raibh mé in ann scéal a insint, ach tá mé in ann anois.", "en": "Last year I wasn't able to tell a story, but now I am."}, {"x": "Tá mo chuid Gaeilge ag dul i bhfeabhas, ach déanaim botúin fós.", "en": "My Irish is getting better, but I still make mistakes."}]}
+    {
+     "x": "Inis dom faoi bhéile maith a bhí agat.",
+     "en": "Tell me about a good meal you had.",
+     "s": "Seán",
+     "hints": [
+      "mar chéad chúrsa",
+      "mar mhilseog",
+      "an-bhlasta"
+     ],
+     "model": [
+      {
+       "x": "Bhí béile iontach agam ar mo lá breithe, i mbialann i lár na cathrach.",
+       "en": "I had a wonderful meal on my birthday, in a restaurant in the city centre."
+      },
+      {
+       "x": "Bhí anraith agam mar chéad chúrsa, agus uaineoil mar phríomhchúrsa.",
+       "en": "I had soup as a starter, and lamb as a main course."
+      },
+      {
+       "x": "Bhí an mhilseog an-bhlasta, ach bhí an bille an-mhór.",
+       "en": "The dessert was very tasty, but the bill was very big."
+      }
+     ]
+    },
+    {
+     "x": "Cá raibh tú ar saoire an samhradh seo caite?",
+     "en": "Where were you on holiday last summer?",
+     "s": "Máire",
+     "hints": [
+      "ar feadh seachtaine",
+      "in éineacht le",
+      "bhain mé taitneamh as"
+     ],
+     "model": [
+      {
+       "x": "Bhí mé in Albain ar feadh seachtaine.",
+       "en": "I was in Scotland for a week."
+      },
+      {
+       "x": "Chuaigh mé ann in éineacht le mo dheirfiúr, agus bhíomar ag campáil cois trá.",
+       "en": "I went there along with my sister, and we were camping by the beach."
+      },
+      {
+       "x": "Bhí sé fliuch, ach bhaineamar taitneamh as.",
+       "en": "It was wet, but we enjoyed it."
+      }
+     ]
+    },
+    {
+     "x": "Cá rachaidh tú an bhliain seo chugainn?",
+     "en": "Where will you go next year?",
+     "s": "Máire",
+     "hints": [
+      "ba bhreá liom",
+      "go dtí an",
+      "tá sé ar intinn agam"
+     ],
+     "model": [
+      {
+       "x": "Ba bhreá liom dul go dtí an Iodáil, mar is breá liom an bia.",
+       "en": "I would love to go to Italy, because I love the food."
+      },
+      {
+       "x": "Tá sé ar intinn agam seomra a chur in áirithe i mí Eanáir.",
+       "en": "I intend to book a room in January."
+      },
+      {
+       "x": "Má bhíonn an t-airgead agam, fanfaidh mé ann ar feadh coicíse.",
+       "en": "If I have the money, I'll stay there for a fortnight."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "You're planning a holiday with your partner. Ask if they would prefer a hotel or camping.",
+     "model": [
+      {
+       "x": "Arbh fhearr leat óstán nó campáil?",
+       "en": "Would you prefer a hotel or camping?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Ar mhaith leat fanacht in óstán nó a bheith ag campáil?",
+       "en": "Would you like to stay in a hotel or to be camping?"
+      }
+     ]
+    },
+    {
+     "x": "Cad é an rud is fearr i do bhaile?",
+     "en": "What is the best thing in your town?",
+     "s": "Nina",
+     "hints": [
+      "is é",
+      "i lár an bhaile",
+      "muintir na háite"
+     ],
+     "model": [
+      {
+       "x": "Is í an leabharlann an rud is fearr, sílim.",
+       "en": "The library is the best thing, I think."
+      },
+      {
+       "x": "Tá sí i lár an bhaile, agus bíonn muintir na háite ann i rith an lae.",
+       "en": "It's in the middle of town, and the local people are there during the day."
+      }
+     ]
+    },
+    {
+     "x": "Cad is féidir leat a rá i nGaeilge anois?",
+     "en": "What can you say in Irish now?",
+     "s": "Nina",
+     "hints": [
+      "is féidir liom",
+      "anuraidh ní raibh mé in ann",
+      "ag dul i bhfeabhas"
+     ],
+     "model": [
+      {
+       "x": "Is féidir liom béile a ordú agus seomra a chur in áirithe.",
+       "en": "I can order a meal and book a room."
+      },
+      {
+       "x": "Anuraidh ní raibh mé in ann scéal a insint, ach tá mé in ann anois.",
+       "en": "Last year I wasn't able to tell a story, but now I am."
+      },
+      {
+       "x": "Tá mo chuid Gaeilge ag dul i bhfeabhas, ach déanaim botúin fós.",
+       "en": "My Irish is getting better, but I still make mistakes."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -768,15 +3349,48 @@
    "prompt": "Write an e-mail to a hotel to book a room: the dates, how many people, two questions and thanks. About 60 words.",
    "minWords": 50,
    "maxWords": 90,
-   "plan": ["Book a room: seomra, in áirithe", "The dates", "How many people", "Two questions", "Thanks and a formal ending"],
+   "plan": [
+    "Book a room: seomra, in áirithe",
+    "The dates",
+    "How many people",
+    "Two questions",
+    "Thanks and a formal ending"
+   ],
    "checks": [
-    {"label": "At least 50 words", "type": "minWords", "n": 50},
-    {"label": "A formal greeting: A chara", "type": "regex", "pattern": "a chara"},
-    {"label": "Book a room: in áirithe", "type": "regex", "pattern": "in áirithe"},
-    {"label": "The dates or how long", "type": "regex", "pattern": "oíche|seachtain|coicís|\\blá\\b|aoine|satharn|sathairn|domhnach|domhnaigh|luan|luain"},
-    {"label": "How many people", "type": "regex", "pattern": "beirt|bheirt|triúr|thriúr|duine|ceathrar|cheathrar|dúbailte|singil"},
-    {"label": "A question", "type": "question"},
-    {"label": "A formal ending: le meas or go raibh maith agat", "type": "regex", "pattern": "le meas|go raibh (míle )?maith"}
+    {
+     "label": "At least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "A formal greeting: A chara",
+     "type": "regex",
+     "pattern": "a chara"
+    },
+    {
+     "label": "Book a room: in áirithe",
+     "type": "regex",
+     "pattern": "in áirithe"
+    },
+    {
+     "label": "The dates or how long",
+     "type": "regex",
+     "pattern": "oíche|seachtain|coicís|\\blá\\b|aoine|satharn|sathairn|domhnach|domhnaigh|luan|luain"
+    },
+    {
+     "label": "How many people",
+     "type": "regex",
+     "pattern": "beirt|bheirt|triúr|thriúr|duine|ceathrar|cheathrar|dúbailte|singil"
+    },
+    {
+     "label": "A question",
+     "type": "question"
+    },
+    {
+     "label": "A formal ending: le meas or go raibh maith agat",
+     "type": "regex",
+     "pattern": "le meas|go raibh (míle )?maith"
+    }
    ],
    "model": "A chara, ba mhaith liom seomra dúbailte a chur in áirithe ar feadh trí oíche, ón gcúigiú lá go dtí an t-ochtú lá de Lúnasa. Beidh beirt againn ann. An mbeidh radharc ar an bhfarraige ón seomra? Cé mhéad a chosnaíonn sé, agus an bhfuil an t-óstán i bhfad ón stáisiún? Go raibh míle maith agat. Is mise, le meas, Nina"
   },
@@ -786,40 +3400,255 @@
    "prompt": "Write a letter to a friend about the past year: what happened, what you learned and what you will do next year. About 90 words.",
    "minWords": 75,
    "maxWords": 130,
-   "plan": ["Greeting", "What happened", "What you learned", "What you will do", "Ending"],
+   "plan": [
+    "Greeting",
+    "What happened",
+    "What you learned",
+    "What you will do",
+    "Ending"
+   ],
    "checks": [
-    {"label": "At least 75 words", "type": "minWords", "n": 75},
-    {"label": "Begin with a greeting", "type": "regex", "pattern": "a chara|a chairde|^\\s*a [a-záéíóú]+"},
-    {"label": "What happened: past verbs", "type": "regex", "pattern": "bhí|chuaigh|fuair|rinne|tháinig|thosaigh|bhog|d'f|cheannaigh|chaith"},
-    {"label": "What you learned or can do", "type": "regex", "pattern": "fhoghlaim|foghlaim|in ann|is féidir liom|tá a fhios"},
-    {"label": "What you will do: future or intention", "type": "regex", "pattern": "(óidh|eoidh|faidh|fidh|rachaidh|beidh|bhfaighidh|tiocfaidh|rachaimid|beimid|ar intinn|ba bhreá liom)"},
-    {"label": "An ending", "type": "regex", "pattern": "slán|grá mór|dea-ghuí|le meas"}
+    {
+     "label": "At least 75 words",
+     "type": "minWords",
+     "n": 75
+    },
+    {
+     "label": "Begin with a greeting",
+     "type": "regex",
+     "pattern": "a chara|a chairde|^\\s*a [a-záéíóú]+"
+    },
+    {
+     "label": "What happened: past verbs",
+     "type": "regex",
+     "pattern": "bhí|chuaigh|fuair|rinne|tháinig|thosaigh|bhog|d'f|cheannaigh|chaith"
+    },
+    {
+     "label": "What you learned or can do",
+     "type": "regex",
+     "pattern": "fhoghlaim|foghlaim|in ann|is féidir liom|tá a fhios"
+    },
+    {
+     "label": "What you will do: future or intention",
+     "type": "regex",
+     "pattern": "(óidh|eoidh|faidh|fidh|rachaidh|beidh|bhfaighidh|tiocfaidh|rachaimid|beimid|ar intinn|ba bhreá liom)"
+    },
+    {
+     "label": "An ending",
+     "type": "regex",
+     "pattern": "slán|grá mór|dea-ghuí|le meas"
+    }
    ],
    "model": "A Shíle, a chara, conas atá tú? Bhí bliain mhaith agam. I mí Eanáir fuair mé post nua, agus bhog mé go lár na cathrach. Thosaigh mé ag foghlaim Gaeilge, agus bhí sé deacair ar dtús. Anois tá mé in ann labhairt le muintir na háite. Sa samhradh chuaigh mé ar saoire cois farraige in éineacht le mo dheirfiúr, agus bhí an aimsir níos fearr ná anuraidh. An bhliain seo chugainn rachaidh mé go dtí an Fhrainc ar feadh coicíse, má bhíonn an t-airgead agam. Cathain a thiocfaidh tú ar cuairt? Slán go fóill, Nina"
   }
  ],
  "test": [
-  {"kind": "choose", "q": "the top of the stairs", "options": ["barr den staighre", "barr an staighre", "an barr an staighre"], "answer": 1, "why": "One an, and no de.", "lesson": "a2-16-l1"},
-  {"kind": "choose", "q": "a glass of wine", "options": ["gloine de fhíon", "gloine an fhíona", "gloine fíona"], "answer": 2, "why": "No an, and fíon becomes fíona.", "lesson": "a2-16-l1"},
-  {"kind": "choose", "q": "in the middle of the night", "options": ["i lár na hoíche", "i lár an oíche", "i lár den oíche"], "answer": 0, "why": "Oíche is feminine: na hoíche.", "lesson": "a2-16-l1"},
-  {"kind": "choose", "q": "You are calling Peadar.", "options": ["a Peadair", "a Pheadair", "a Pheadar"], "answer": 1, "why": "Séimhiú and a slender ending.", "lesson": "a2-16-l2"},
-  {"kind": "choose", "q": "Tomás is my uncle.", "options": ["Is é Tomás m'uncail.", "Is é a Thomáis m'uncail.", "Is é Thomáis m'uncail."], "answer": 0, "why": "The calling form is only for calling.", "lesson": "a2-16-l2"},
-  {"kind": "choose", "q": "The waiter asks what you want to eat. You want the lamb. What do you say?", "options": ["Tá an uaineoil agam.", "Beidh an t-uaineoil agam.", "Beidh an uaineoil agam."], "answer": 2, "why": "Uaineoil is feminine, so no t.", "lesson": "a2-16-l3"},
-  {"kind": "choose", "q": "Tá an t-óstán lán, ach tá lóistín le fáil cois trá. What can you get?", "options": ["a hotel room on the beach", "lodgings by the beach", "nothing at all"], "answer": 1, "why": "Lóistín: lodging. Le fáil: to be had.", "lesson": "a2-16-l3"},
-  {"kind": "gap", "q": "Tá bialann nua i lár na ___. (cathair)", "x": "cathrach", "en": "There's a new restaurant in the city centre.", "why": "Cathair becomes cathrach.", "lesson": "a2-16-l1"},
-  {"kind": "gap", "q": "D'ith mé babhla anraith agus píosa ___. (arán)", "x": "aráin", "en": "I ate a bowl of soup and a piece of bread.", "why": "Arán becomes aráin.", "lesson": "a2-16-l1"},
-  {"kind": "gap", "q": "Beidh siad anseo tar éis na ___. (scoil)", "x": "scoile", "en": "They'll be here after school.", "why": "Scoil becomes scoile.", "lesson": "a2-16-l1"},
-  {"kind": "gap", "q": "Dún an doras, ___. (Cathal)", "x": "a Chathail", "en": "Close the door, Cathal.", "why": "Séimhiú and a slender ending.", "lesson": "a2-16-l2"},
-  {"kind": "gap", "q": "Go raibh maith agat ___ do chabhair.", "x": "as", "en": "Thank you for your help.", "why": "Thank you for: as.", "lesson": "a2-16-l2"},
-  {"kind": "gap", "q": "Beidh cáca agam mar ___. (milseog)", "x": "mhilseog", "en": "I'll have cake for dessert.", "why": "Mar + séimhiú.", "lesson": "a2-16-l3"},
-  {"kind": "type", "en": "I slept during the day.", "x": "Chodail mé i rith an lae.", "alts": ["Bhí mé i mo chodladh i rith an lae."], "why": "During the day: i rith an lae.", "lesson": "a2-16-l1"},
-  {"kind": "type", "en": "Where is Seán's car?", "x": "Cá bhfuil carr Sheáin?", "why": "Séimhiú and a slender ending.", "lesson": "a2-16-l1"},
-  {"kind": "type", "en": "Sit down, Máire.", "x": "Suigh síos, a Mháire.", "why": "A + séimhiú.", "lesson": "a2-16-l2"},
-  {"kind": "type", "en": "I'd like to book a table for three.", "x": "Ba mhaith liom bord do thriúr a chur in áirithe.", "why": "Three people are triúr, and the object comes before a chur.", "lesson": "a2-16-l3"},
-  {"kind": "type", "en": "They are on holiday in Scotland.", "x": "Tá siad ar saoire in Albain.", "alts": ["Tá siad ar laethanta saoire in Albain."], "why": "On holiday: ar saoire.", "lesson": "a2-16-l3"},
-  {"kind": "order", "en": "The local people speak Irish during the year.", "x": "Labhraíonn muintir na háite Gaeilge i rith na bliana.", "why": "Muintir has no an of its own.", "lesson": "a2-16-l1"},
-  {"kind": "fix", "bad": "Tá an bhean an tí sa chistin.", "x": "Tá bean an tí sa chistin.", "en": "The woman of the house is in the kitchen.", "why": "Only the second noun has an.", "lesson": "a2-16-l1"},
-  {"kind": "fix", "bad": "Maidin mhaith, a Tomáis.", "x": "Maidin mhaith, a Thomáis.", "en": "Good morning, Tomás.", "why": "A puts séimhiú on the name.", "lesson": "a2-16-l2"},
-  {"kind": "fix", "bad": "Is é an uibheagán an rud is fearr ar an mbiachlár.", "x": "Is é an t-uibheagán an rud is fearr ar an mbiachlár.", "alts": ["Is é an t-uibheagán an rud is fearr ar an bhiachlár."], "en": "The omelette is the best thing on the menu.", "why": "A masculine noun with a vowel takes t after an.", "lesson": "a2-16-l3"}
+  {
+   "kind": "choose",
+   "q": "the top of the stairs",
+   "options": [
+    "barr den staighre",
+    "barr an staighre",
+    "an barr an staighre"
+   ],
+   "answer": 1,
+   "why": "One an, and no de.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "a glass of wine",
+   "options": [
+    "gloine de fhíon",
+    "gloine an fhíona",
+    "gloine fíona"
+   ],
+   "answer": 2,
+   "why": "No an, and fíon becomes fíona.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "in the middle of the night",
+   "options": [
+    "i lár na hoíche",
+    "i lár an oíche",
+    "i lár den oíche"
+   ],
+   "answer": 0,
+   "why": "Oíche is feminine: na hoíche.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "You are calling Peadar.",
+   "options": [
+    "a Peadair",
+    "a Pheadair",
+    "a Pheadar"
+   ],
+   "answer": 1,
+   "why": "Séimhiú and a slender ending.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "Tomás is my uncle.",
+   "options": [
+    "Is é Tomás m'uncail.",
+    "Is é a Thomáis m'uncail.",
+    "Is é Thomáis m'uncail."
+   ],
+   "answer": 0,
+   "why": "The calling form is only for calling.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "The waiter asks what you want to eat. You want the lamb. What do you say?",
+   "options": [
+    "Tá an uaineoil agam.",
+    "Beidh an t-uaineoil agam.",
+    "Beidh an uaineoil agam."
+   ],
+   "answer": 2,
+   "why": "Uaineoil is feminine, so no t.",
+   "lesson": "a2-16-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Tá an t-óstán lán, ach tá lóistín le fáil cois trá. What can you get?",
+   "options": [
+    "a hotel room on the beach",
+    "lodgings by the beach",
+    "nothing at all"
+   ],
+   "answer": 1,
+   "why": "Lóistín: lodging. Le fáil: to be had.",
+   "lesson": "a2-16-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá bialann nua i lár na ___. (cathair)",
+   "x": "cathrach",
+   "en": "There's a new restaurant in the city centre.",
+   "why": "Cathair becomes cathrach.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "D'ith mé babhla anraith agus píosa ___. (arán)",
+   "x": "aráin",
+   "en": "I ate a bowl of soup and a piece of bread.",
+   "why": "Arán becomes aráin.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Beidh siad anseo tar éis na ___. (scoil)",
+   "x": "scoile",
+   "en": "They'll be here after school.",
+   "why": "Scoil becomes scoile.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Dún an doras, ___. (Cathal)",
+   "x": "a Chathail",
+   "en": "Close the door, Cathal.",
+   "why": "Séimhiú and a slender ending.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Go raibh maith agat ___ do chabhair.",
+   "x": "as",
+   "en": "Thank you for your help.",
+   "why": "As means thank you for.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Beidh cáca agam mar ___. (milseog)",
+   "x": "mhilseog",
+   "en": "I'll have cake for dessert.",
+   "why": "Mar + séimhiú.",
+   "lesson": "a2-16-l3"
+  },
+  {
+   "kind": "type",
+   "en": "I slept during the day.",
+   "x": "Chodail mé i rith an lae.",
+   "alts": [
+    "Bhí mé i mo chodladh i rith an lae."
+   ],
+   "why": "During the day: i rith an lae.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "type",
+   "en": "Where is Seán's car?",
+   "x": "Cá bhfuil carr Sheáin?",
+   "why": "Séimhiú and a slender ending.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "type",
+   "en": "Sit down, Máire.",
+   "x": "Suigh síos, a Mháire.",
+   "why": "A + séimhiú.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "type",
+   "en": "I'd like to book a table for three.",
+   "x": "Ba mhaith liom bord do thriúr a chur in áirithe.",
+   "why": "Three people are triúr, and the object comes before a chur.",
+   "lesson": "a2-16-l3"
+  },
+  {
+   "kind": "type",
+   "en": "They are on holiday in Scotland.",
+   "x": "Tá siad ar saoire in Albain.",
+   "alts": [
+    "Tá siad ar laethanta saoire in Albain."
+   ],
+   "why": "Ar saoire means on holiday.",
+   "lesson": "a2-16-l3"
+  },
+  {
+   "kind": "order",
+   "en": "The local people speak Irish during the year.",
+   "x": "Labhraíonn muintir na háite Gaeilge i rith na bliana.",
+   "why": "Muintir has no an of its own.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Tá an bhean an tí sa chistin.",
+   "x": "Tá bean an tí sa chistin.",
+   "en": "The woman of the house is in the kitchen.",
+   "why": "Only the second noun has an.",
+   "lesson": "a2-16-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Maidin mhaith, a Tomáis.",
+   "x": "Maidin mhaith, a Thomáis.",
+   "en": "Good morning, Tomás.",
+   "why": "A puts séimhiú on the name.",
+   "lesson": "a2-16-l2"
+  },
+  {
+   "kind": "fix",
+   "bad": "Is é an uibheagán an rud is fearr ar an mbiachlár.",
+   "x": "Is é an t-uibheagán an rud is fearr ar an mbiachlár.",
+   "alts": [
+    "Is é an t-uibheagán an rud is fearr ar an bhiachlár."
+   ],
+   "en": "The omelette is the best thing on the menu.",
+   "why": "A masculine noun with a vowel takes t after an.",
+   "lesson": "a2-16-l3"
+  }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "b1-06",
  "band": "B1",
  "n": 6,
- "title": "In front of and because of",
+ "title": "Prepositions of two words",
  "goal": "Use the prepositions made of two words and travel around with them.",
  "canDo": [
   "say in front of, behind, against, during, because of, for the sake of",
@@ -17,84 +17,314 @@
    "canDo": "use prepositions of two words with a noun",
    "intro": "Many prepositions are two words, a preposition and a noun, such as os comhair (in front of). The noun after them is in the genitive.",
    "words": [
-    {"x": "os comhair", "en": "in front of"},
-    {"x": "le linn", "en": "during"},
-    {"x": "le hais", "en": "beside"},
-    {"x": "de bharr", "en": "because of"},
-    {"x": "ar son", "en": "for the sake of"},
-    {"x": "i gcoinne", "en": "against"},
-    {"x": "in ainneoin", "en": "in spite of"},
-    {"x": "thar ceann", "en": "on behalf of"},
-    {"x": "i measc", "en": "among"},
-    {"x": "aistear (m)", "en": "journey, trek"},
-    {"x": "iompar poiblí (m)", "en": "public transport"},
-    {"x": "ardán (m)", "en": "platform"},
-    {"x": "paisinéir (m)", "en": "passenger"},
-    {"x": "ticéad fillte (m)", "en": "return ticket"},
-    {"x": "bagáiste (m)", "en": "luggage"},
-    {"x": "áirithint (f)", "en": "reservation"},
-    {"x": "ceann scríbe (m)", "en": "destination"},
-    {"x": "coisí (m)", "en": "pedestrian"}
+    {
+     "x": "os comhair",
+     "en": "in front of"
+    },
+    {
+     "x": "le linn",
+     "en": "during"
+    },
+    {
+     "x": "le hais",
+     "en": "beside"
+    },
+    {
+     "x": "de bharr",
+     "en": "because of"
+    },
+    {
+     "x": "ar son",
+     "en": "for the sake of"
+    },
+    {
+     "x": "i gcoinne",
+     "en": "against"
+    },
+    {
+     "x": "in ainneoin",
+     "en": "in spite of"
+    },
+    {
+     "x": "thar ceann",
+     "en": "on behalf of"
+    },
+    {
+     "x": "i measc",
+     "en": "among"
+    },
+    {
+     "x": "aistear (m)",
+     "en": "journey, trek"
+    },
+    {
+     "x": "iompar poiblí (m)",
+     "en": "public transport"
+    },
+    {
+     "x": "ardán (m)",
+     "en": "platform"
+    },
+    {
+     "x": "paisinéir (m)",
+     "en": "passenger"
+    },
+    {
+     "x": "ticéad fillte (m)",
+     "en": "return ticket"
+    },
+    {
+     "x": "bagáiste (m)",
+     "en": "luggage"
+    },
+    {
+     "x": "áirithint (f)",
+     "en": "reservation"
+    },
+    {
+     "x": "ceann scríbe (m)",
+     "en": "destination"
+    },
+    {
+     "x": "coisí (m)",
+     "en": "pedestrian"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Place"},
-    {"t": "table", "head": ["Preposition", "With a noun", "English"], "rows": [
-     ["os comhair", "os comhair an tí", "in front of the house"],
-     ["ar chúl", "ar chúl na scoile", "behind the school"],
-     ["os cionn", "os cionn an dorais", "above the door"],
-     ["faoi bhun", "faoi bhun an chnoic", "at the foot of the hill"],
-     ["le hais", "le hais na habhann", "beside the river"],
-     ["i lár", "i lár na cathrach", "in the middle of the city"],
-     ["i measc", "i measc na ndaoine", "among the people"],
-     ["ar fud", "ar fud na tíre", "all over the country"]
-    ], "targetCols": [0, 1]},
-    {"t": "p", "html": "A place name without an article takes séimhiú: <i>ar fud Chonamara</i> (all over Conamara), <i>i lár Chorcaí</i> (in the middle of Cork)."},
-    {"t": "h", "text": "Time"},
-    {"t": "table", "head": ["Preposition", "With a noun", "English"], "rows": [
-     ["i rith", "i rith na seachtaine", "during the week"],
-     ["le linn", "le linn an turais", "during the trip"],
-     ["ar feadh", "ar feadh míosa", "for a month"],
-     ["tar éis", "tar éis an cheoil", "after the music"],
-     ["i ndiaidh", "i ndiaidh an chluiche", "after the match"],
-     ["i gceann", "i gceann bliana", "in a year"],
-     ["go ceann", "go ceann míosa", "for the next month"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "Reasons, for and against"},
-    {"t": "table", "head": ["Preposition", "With a noun", "English"], "rows": [
-     ["de bharr", "de bharr na báistí", "because of the rain"],
-     ["in ainneoin", "in ainneoin na haimsire", "in spite of the weather"],
-     ["ar son", "ar son na síochána", "for the sake of peace"],
-     ["in aghaidh", "in aghaidh na gaoithe", "against the wind"],
-     ["i gcoinne", "i gcoinne an phlean", "against the plan"],
-     ["le haghaidh", "le haghaidh an dinnéir", "for dinner"],
-     ["thar ceann", "thar ceann na foirne", "on behalf of the team"],
-     ["i bhfeighil", "i bhfeighil an tí", "minding the house"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "No genitive"},
-    {"t": "p", "html": "Most of these end in another preposition, and the noun follows that one as usual."},
-    {"t": "list", "items": [
-     "<i>mar gheall ar an mbáisteach</i>: because of the rain",
-     "<i>in aice leis an teach</i>: beside the house",
-     "<i>taobh thiar den teach</i>: behind the house",
-     "<i>taobh amuigh den bhaile</i>: outside the town",
-     "<i>gar don siopa</i>: near the shop",
-     "<i>maidir leis an obair</i>: about the work",
-     "<i>go dtí an teach</i>: to the house"
-    ]},
-    {"t": "h", "text": "Phrases"},
-    {"t": "list", "items": [
-     "<i>in aghaidh na seachtaine</i>: per week",
-     "<i>i rith an ama</i>: all the time",
-     "<i>go háirithe</i>: especially"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bhí na paisinéirí ina seasamh ar an ardán, os comhair na hoifige.", "en": "The passengers were standing on the platform, in front of the office."},
-     {"x": "Chaill mé mo bhagáiste i rith an aistir.", "en": "I lost my luggage during the journey."},
-     {"x": "Tá iompar poiblí ann ar fud na tíre, ach níl sé go maith faoin tuath.", "en": "There is public transport all over the country, but it isn't good in the countryside."},
-     {"x": "Bhí an t-eitleán déanach de bharr an cheo.", "en": "The plane was late because of the fog."},
-     {"x": "Shroicheamar ár gceann scríbe in ainneoin an tráchta.", "en": "We reached our destination in spite of the traffic."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>os comhair an teach</i> is wrong: <i>os comhair an tí</i>.<br><i>i rith an tseachtain</i> is wrong: <i>i rith na seachtaine</i>.<br><i>mar gheall an drochaimsir</i> is wrong: <i>mar gheall ar an drochaimsir</i>."}
+    {
+     "t": "h",
+     "text": "Place"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Preposition",
+      "With a noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "os comhair",
+       "os comhair an tí",
+       "in front of the house"
+      ],
+      [
+       "ar chúl",
+       "ar chúl na scoile",
+       "behind the school"
+      ],
+      [
+       "os cionn",
+       "os cionn an dorais",
+       "above the door"
+      ],
+      [
+       "faoi bhun",
+       "faoi bhun an chnoic",
+       "at the foot of the hill"
+      ],
+      [
+       "le hais",
+       "le hais na habhann",
+       "beside the river"
+      ],
+      [
+       "i lár",
+       "i lár na cathrach",
+       "in the middle of the city"
+      ],
+      [
+       "i measc",
+       "i measc na ndaoine",
+       "among the people"
+      ],
+      [
+       "ar fud",
+       "ar fud na tíre",
+       "all over the country"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A place name without an article takes séimhiú: <i>ar fud Chonamara</i> (all over Conamara), <i>i lár Chorcaí</i> (in the middle of Cork)."
+    },
+    {
+     "t": "h",
+     "text": "Time"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Preposition",
+      "With a noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "i rith",
+       "i rith na seachtaine",
+       "during the week"
+      ],
+      [
+       "le linn",
+       "le linn an turais",
+       "during the trip"
+      ],
+      [
+       "ar feadh",
+       "ar feadh míosa",
+       "for a month"
+      ],
+      [
+       "tar éis",
+       "tar éis an cheoil",
+       "after the music"
+      ],
+      [
+       "i ndiaidh",
+       "i ndiaidh an chluiche",
+       "after the match"
+      ],
+      [
+       "i gceann",
+       "i gceann bliana",
+       "in a year"
+      ],
+      [
+       "go ceann",
+       "go ceann míosa",
+       "for the next month"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Reasons, for and against"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Preposition",
+      "With a noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "de bharr",
+       "de bharr na báistí",
+       "because of the rain"
+      ],
+      [
+       "in ainneoin",
+       "in ainneoin na haimsire",
+       "in spite of the weather"
+      ],
+      [
+       "ar son",
+       "ar son na síochána",
+       "for the sake of peace"
+      ],
+      [
+       "in aghaidh",
+       "in aghaidh na gaoithe",
+       "against the wind"
+      ],
+      [
+       "i gcoinne",
+       "i gcoinne an phlean",
+       "against the plan"
+      ],
+      [
+       "le haghaidh",
+       "le haghaidh an dinnéir",
+       "for dinner"
+      ],
+      [
+       "thar ceann",
+       "thar ceann na foirne",
+       "on behalf of the team"
+      ],
+      [
+       "i bhfeighil",
+       "i bhfeighil an tí",
+       "minding the house"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "No genitive"
+    },
+    {
+     "t": "p",
+     "html": "Most of these end in another preposition, and the noun follows that one as usual."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>mar gheall ar an mbáisteach</i>: because of the rain",
+      "<i>in aice leis an teach</i>: beside the house",
+      "<i>taobh thiar den teach</i>: behind the house",
+      "<i>taobh amuigh den bhaile</i>: outside the town",
+      "<i>gar don siopa</i>: near the shop",
+      "<i>maidir leis an obair</i>: about the work",
+      "<i>go dtí an teach</i>: to the house"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Phrases"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>in aghaidh na seachtaine</i>: per week",
+      "<i>i rith an ama</i>: all the time",
+      "<i>go háirithe</i>: especially"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí na paisinéirí ina seasamh ar an ardán, os comhair na hoifige.",
+       "en": "The passengers were standing on the platform, in front of the office."
+      },
+      {
+       "x": "Chaill mé mo bhagáiste i rith an aistir.",
+       "en": "I lost my luggage during the journey."
+      },
+      {
+       "x": "Tá iompar poiblí ann ar fud na tíre, ach níl sé go maith faoin tuath.",
+       "en": "There is public transport all over the country, but it isn't good in the countryside."
+      },
+      {
+       "x": "Bhí an t-eitleán déanach de bharr an cheo.",
+       "en": "The plane was late because of the fog."
+      },
+      {
+       "x": "Shroicheamar ár gceann scríbe in ainneoin an tráchta.",
+       "en": "We reached our destination in spite of the traffic."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>os comhair an teach</i> is wrong: <i>os comhair an tí</i>.<br><i>i rith an tseachtain</i> is wrong: <i>i rith na seachtaine</i>.<br><i>mar gheall an drochaimsir</i> is wrong: <i>mar gheall ar an drochaimsir</i>."
+    }
    ],
    "rules": [
     "os comhair, i rith, de bharr, in aghaidh + genitive: os comhair an tí",
@@ -103,60 +333,368 @@
     "in aghaidh na seachtaine: per week"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "in front of the house", "options": ["os comhair an teach", "os comhair an tí", "os comhair leis an teach"], "answer": 1, "why": "Os comhair takes the genitive, and teach becomes tí."},
-     {"q": "because of the rain", "options": ["de bharr na báistí", "de bharr na báisteach", "de bharr an bháisteach"], "answer": 0, "why": "Báisteach is feminine and becomes báistí."},
-     {"q": "during the week", "options": ["i rith an tseachtain", "i rith an seachtaine", "i rith na seachtaine"], "answer": 2, "why": "Seachtain is feminine: na seachtaine."},
-     {"q": "because of the bad weather", "options": ["mar gheall na drochaimsire", "mar gheall an drochaimsir", "mar gheall ar an drochaimsir"], "answer": 2, "why": "Mar gheall needs ar, and ar doesn't take the genitive."},
-     {"q": "beside the shop", "options": ["in aice an siopa", "in aice leis an siopa", "in aice ar an siopa"], "answer": 1, "why": "In aice goes with le, and s doesn't change after leis an."},
-     {"q": "They're walking against the wind.", "options": ["Tá siad ag siúl in aghaidh na gaoithe.", "Tá siad ag siúl in aghaidh an ghaoth.", "Tá siad ag siúl in aghaidh leis an ngaoth."], "answer": 0, "why": "In aghaidh takes the genitive: na gaoithe."},
-     {"q": "You're booking a bus for your team. What do you say?", "options": ["Tá mé ag glaoch thar ceann an fhoireann.", "Tá mé ag glaoch thar ceann na foirne.", "Tá mé ag glaoch thar ceann ar an bhfoireann."], "answer": 1, "why": "Foireann becomes na foirne."},
-     {"q": "all over Conamara", "options": ["ar fud Chonamara", "ar fud i gConamara", "ar fud Conamara"], "answer": 0, "why": "A place name takes séimhiú after ar fud."},
-     {"q": "about the work", "options": ["maidir na hoibre", "maidir leis na hoibre", "maidir leis an obair"], "answer": 2, "why": "Maidir goes with le, which doesn't take the genitive."}
-    ]},
-    {"kind": "gap", "title": "The noun", "help": "Put the noun in brackets in the genitive.", "items": [
-     {"q": "Tá an bus os comhair an ___. (stáisiún)", "x": "stáisiúin", "en": "The bus is in front of the station.", "why": "Stáisiún becomes stáisiúin. St doesn't change after an."},
-     {"q": "Tá carrchlós ar chúl na ___. (scoil)", "x": "scoile", "en": "There is a car park behind the school.", "why": "Scoil is feminine: na scoile."},
-     {"q": "Chonaic mé comhartha os cionn an ___. (doras)", "x": "dorais", "en": "I saw a sign above the door.", "why": "Doras becomes dorais."},
-     {"q": "Bhí na coisithe ag siúl in aghaidh na ___. (gaoth)", "x": "gaoithe", "en": "The pedestrians were walking against the wind.", "why": "Gaoth becomes gaoithe."},
-     {"q": "Níor imigh an bád de bharr na ___. (stoirm)", "x": "stoirme", "en": "The boat didn't leave because of the storm.", "why": "Stoirm becomes stoirme."},
-     {"q": "Tá muintir an bhaile i gcoinne an ___. (plean)", "x": "phlean", "en": "The people of the town are against the plan.", "why": "Plean has no new ending, but an puts séimhiú on p."},
-     {"q": "Bhí mé i mo chodladh i rith an ___. (turas)", "x": "turais", "en": "I was asleep during the trip.", "why": "Turas becomes turais. T doesn't change."},
-     {"q": "Labhair sí thar ceann na ___. (foireann)", "x": "foirne", "en": "She spoke on behalf of the team.", "why": "Foireann becomes foirne."},
-     {"q": "Cheannaigh mé iasc le haghaidh an ___. (dinnéar)", "x": "dinnéir", "en": "I bought fish for dinner.", "why": "Dinnéar becomes dinnéir. D doesn't change."},
-     {"q": "Tá an t-óstán le hais na ___. (abhainn)", "x": "habhann", "en": "The hotel is beside the river.", "why": "Abhainn becomes abhann, and na puts h before a vowel."}
-    ]},
-    {"kind": "gap", "title": "The preposition", "help": "One word in each gap.", "items": [
-     {"q": "Tá an t-ardán in aice ___ an oifig.", "x": "leis", "en": "The platform is beside the office.", "why": "In aice goes with le, and le + an is leis an."},
-     {"q": "Tá na leithris taobh thiar ___ oifig.", "x": "den", "en": "The toilets are behind the office.", "why": "Taobh thiar goes with de, and de + an is den."},
-     {"q": "Bhí moill orainn mar gheall ___ an sneachta.", "x": "ar", "en": "We were delayed because of the snow.", "why": "Mar gheall goes with ar."},
-     {"q": "Tá ár n-óstán gar ___ stáisiún.", "x": "don", "en": "Our hotel is near the station.", "why": "Gar goes with do, and do + an is don."},
-     {"q": "Maidir ___ an mbagáiste, fág anseo é.", "x": "leis", "en": "About the luggage, leave it here.", "why": "Maidir goes with le."},
-     {"q": "Bhí siad ag caint ___ rith an cheoil.", "x": "i", "en": "They were talking during the music.", "why": "During: i rith."},
-     {"q": "Téann traein go Corcaigh cúig huaire in ___ na seachtaine.", "x": "aghaidh", "en": "A train goes to Cork five times per week.", "why": "Per week: in aghaidh na seachtaine."},
-     {"q": "D'imir siad in ___ na haimsire.", "x": "ainneoin", "en": "They played in spite of the weather.", "why": "In spite of: in ainneoin."},
-     {"q": "Tá mo dheirfiúr i ___ an tí inniu.", "x": "bhfeighil", "alts": ["mbun"], "en": "My sister is minding the house today.", "why": "Minding: i bhfeighil."},
-     {"q": "Rinne sí é ar ___ na clainne.", "x": "son", "en": "She did it for the sake of her children.", "why": "For the sake of: ar son."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "The return ticket is in the bag behind the door.", "x": "Tá an ticéad fillte sa mhála ar chúl an dorais.", "why": "Ar chúl, then an and the genitive."},
-     {"en": "There was an old woman among the people.", "x": "Bhí seanbhean i measc na ndaoine.", "why": "Among: i measc."},
-     {"en": "The passengers waited on the platform in spite of the wind.", "x": "D'fhan na paisinéirí ar an ardán in ainneoin na gaoithe.", "why": "In ainneoin takes the genitive."},
-     {"en": "She wrote a letter on behalf of the club.", "x": "Scríobh sí litir thar ceann an chlub.", "why": "On behalf of: thar ceann."},
-     {"en": "Who was minding the house?", "x": "Cé a bhí i bhfeighil an tí?", "why": "Who was: cé a bhí."},
-     {"en": "Our destination is at the foot of the mountain.", "x": "Tá ár gceann scríbe faoi bhun an tsléibhe.", "why": "Sliabh becomes sléibhe, with t after an."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "The pedestrian was standing in the middle of the road.", "x": "Bhí an coisí ina sheasamh i lár an bhóthair.", "why": "I lár takes the genitive: an bhóthair."},
-     {"en": "The train was late because of the snow.", "x": "Bhí an traein déanach de bharr an tsneachta.", "alts": ["Bhí an traein mall de bharr an tsneachta.", "Bhí an traein déanach mar gheall ar an sneachta.", "Bhí an traein mall mar gheall ar an sneachta.", "Bhí moill ar an traein de bharr an tsneachta.", "Bhí moill ar an traein mar gheall ar an sneachta."], "why": "De bharr an tsneachta or mar gheall ar an sneachta."},
-     {"en": "There is a picture above the door.", "x": "Tá pictiúr os cionn an dorais.", "why": "Os cionn takes the genitive: an dorais."},
-     {"en": "I have a reservation for dinner.", "x": "Tá áirithint agam le haghaidh an dinnéir.", "alts": ["Tá áirithint agam le haghaidh dinnéir.", "Tá áirithint agam don dinnéar."], "why": "For dinner: le haghaidh an dinnéir."},
-     {"en": "Are you against the plan?", "x": "An bhfuil tú i gcoinne an phlean?", "alts": ["An bhfuil tú in aghaidh an phlean?", "An bhfuil sibh i gcoinne an phlean?", "An bhfuil sibh in aghaidh an phlean?"], "why": "I gcoinne takes the genitive: an phlean."},
-     {"en": "There are three buses per week.", "x": "Tá trí bhus ann in aghaidh na seachtaine.", "alts": ["Bíonn trí bhus ann in aghaidh na seachtaine.", "Tá trí bhus in aghaidh na seachtaine ann.", "Tá trí bhus ann sa tseachtain.", "Bíonn trí bhus ann sa tseachtain.", "Tá trí bhus ann gach seachtain.", "Bíonn trí bhus ann gach seachtain.", "Tá trí bhus sa tseachtain ann."], "why": "Per week: in aghaidh na seachtaine."},
-     {"en": "They slept during the journey.", "x": "Chodail siad i rith an aistir.", "alts": ["Chodail siad le linn an aistir.", "Chodail siad i rith an turais.", "Chodail siad le linn an turais.", "Bhí siad ina gcodladh i rith an aistir.", "Bhí siad ina gcodladh le linn an aistir."], "why": "Aistear becomes aistir."},
-     {"en": "I love the beach, especially after the rain.", "x": "Is breá liom an trá, go háirithe tar éis na báistí.", "alts": ["Is breá liom an trá, go háirithe i ndiaidh na báistí.", "Is aoibhinn liom an trá, go háirithe tar éis na báistí.", "Is aoibhinn liom an trá, go háirithe i ndiaidh na báistí."], "why": "Especially: go háirithe. Báisteach becomes báistí."},
-     {"en": "The office is beside the platform.", "x": "Tá an oifig le hais an ardáin.", "alts": ["Tá an oifig in aice leis an ardán.", "Tá an oifig taobh leis an ardán.", "Tá an oifig ar thaobh an ardáin."], "why": "Le hais an ardáin or in aice leis an ardán."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "in front of the house",
+       "options": [
+        "os comhair an teach",
+        "os comhair an tí",
+        "os comhair leis an teach"
+       ],
+       "answer": 1,
+       "why": "Os comhair takes the genitive, and teach becomes tí."
+      },
+      {
+       "q": "because of the rain",
+       "options": [
+        "de bharr na báistí",
+        "de bharr na báisteach",
+        "de bharr an bháisteach"
+       ],
+       "answer": 0,
+       "why": "Báisteach is feminine and becomes báistí."
+      },
+      {
+       "q": "during the week",
+       "options": [
+        "i rith an tseachtain",
+        "i rith an seachtaine",
+        "i rith na seachtaine"
+       ],
+       "answer": 2,
+       "why": "Seachtain is feminine: na seachtaine."
+      },
+      {
+       "q": "because of the bad weather",
+       "options": [
+        "mar gheall na drochaimsire",
+        "mar gheall an drochaimsir",
+        "mar gheall ar an drochaimsir"
+       ],
+       "answer": 2,
+       "why": "Mar gheall needs ar, and ar doesn't take the genitive."
+      },
+      {
+       "q": "beside the shop",
+       "options": [
+        "in aice an siopa",
+        "in aice leis an siopa",
+        "in aice ar an siopa"
+       ],
+       "answer": 1,
+       "why": "In aice goes with le, and s doesn't change after leis an."
+      },
+      {
+       "q": "They're walking against the wind.",
+       "options": [
+        "Tá siad ag siúl in aghaidh na gaoithe.",
+        "Tá siad ag siúl in aghaidh an ghaoth.",
+        "Tá siad ag siúl in aghaidh leis an ngaoth."
+       ],
+       "answer": 0,
+       "why": "In aghaidh takes the genitive: na gaoithe."
+      },
+      {
+       "q": "You're booking a bus for your team. What do you say?",
+       "options": [
+        "Tá mé ag glaoch thar ceann an fhoireann.",
+        "Tá mé ag glaoch thar ceann na foirne.",
+        "Tá mé ag glaoch thar ceann ar an bhfoireann."
+       ],
+       "answer": 1,
+       "why": "Foireann becomes na foirne."
+      },
+      {
+       "q": "all over Conamara",
+       "options": [
+        "ar fud Chonamara",
+        "ar fud i gConamara",
+        "ar fud Conamara"
+       ],
+       "answer": 0,
+       "why": "A place name takes séimhiú after ar fud."
+      },
+      {
+       "q": "about the work",
+       "options": [
+        "maidir na hoibre",
+        "maidir leis na hoibre",
+        "maidir leis an obair"
+       ],
+       "answer": 2,
+       "why": "Maidir goes with le, which doesn't take the genitive."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The noun",
+     "help": "Put the noun in brackets in the genitive.",
+     "items": [
+      {
+       "q": "Tá an bus os comhair an ___. (stáisiún)",
+       "x": "stáisiúin",
+       "en": "The bus is in front of the station.",
+       "why": "Stáisiún becomes stáisiúin. St doesn't change after an."
+      },
+      {
+       "q": "Tá carrchlós ar chúl na ___. (scoil)",
+       "x": "scoile",
+       "en": "There is a car park behind the school.",
+       "why": "Scoil is feminine: na scoile."
+      },
+      {
+       "q": "Chonaic mé comhartha os cionn an ___. (doras)",
+       "x": "dorais",
+       "en": "I saw a sign above the door.",
+       "why": "Doras becomes dorais."
+      },
+      {
+       "q": "Bhí na coisithe ag siúl in aghaidh na ___. (gaoth)",
+       "x": "gaoithe",
+       "en": "The pedestrians were walking against the wind.",
+       "why": "Gaoth becomes gaoithe."
+      },
+      {
+       "q": "Níor imigh an bád de bharr na ___. (stoirm)",
+       "x": "stoirme",
+       "en": "The boat didn't leave because of the storm.",
+       "why": "Stoirm becomes stoirme."
+      },
+      {
+       "q": "Tá muintir an bhaile i gcoinne an ___. (plean)",
+       "x": "phlean",
+       "en": "The people of the town are against the plan.",
+       "why": "Plean has no new ending, but an puts séimhiú on p."
+      },
+      {
+       "q": "Bhí mé i mo chodladh i rith an ___. (turas)",
+       "x": "turais",
+       "en": "I was asleep during the trip.",
+       "why": "Turas becomes turais. T doesn't change."
+      },
+      {
+       "q": "Labhair sí thar ceann na ___. (foireann)",
+       "x": "foirne",
+       "en": "She spoke on behalf of the team.",
+       "why": "Foireann becomes foirne."
+      },
+      {
+       "q": "Cheannaigh mé iasc le haghaidh an ___. (dinnéar)",
+       "x": "dinnéir",
+       "en": "I bought fish for dinner.",
+       "why": "Dinnéar becomes dinnéir. D doesn't change."
+      },
+      {
+       "q": "Tá an t-óstán le hais na ___. (abhainn)",
+       "x": "habhann",
+       "en": "The hotel is beside the river.",
+       "why": "Abhainn becomes abhann, and na puts h before a vowel."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The preposition",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Tá an t-ardán in aice ___ an oifig.",
+       "x": "leis",
+       "en": "The platform is beside the office.",
+       "why": "In aice goes with le, and le + an is leis an."
+      },
+      {
+       "q": "Tá na leithris taobh thiar ___ oifig.",
+       "x": "den",
+       "en": "The toilets are behind the office.",
+       "why": "Taobh thiar goes with de, and de + an is den."
+      },
+      {
+       "q": "Bhí moill orainn mar gheall ___ an sneachta.",
+       "x": "ar",
+       "en": "We were delayed because of the snow.",
+       "why": "Mar gheall goes with ar."
+      },
+      {
+       "q": "Tá ár n-óstán gar ___ stáisiún.",
+       "x": "don",
+       "en": "Our hotel is near the station.",
+       "why": "Gar goes with do, and do + an is don."
+      },
+      {
+       "q": "Maidir ___ an mbagáiste, fág anseo é.",
+       "x": "leis",
+       "en": "About the luggage, leave it here.",
+       "why": "Maidir goes with le."
+      },
+      {
+       "q": "Bhí siad ag caint ___ rith an cheoil.",
+       "x": "i",
+       "en": "They were talking during the music.",
+       "why": "I rith means during."
+      },
+      {
+       "q": "Téann traein go Corcaigh cúig huaire in ___ na seachtaine.",
+       "x": "aghaidh",
+       "en": "A train goes to Cork five times per week.",
+       "why": "Per week: in aghaidh na seachtaine."
+      },
+      {
+       "q": "D'imir siad in ___ na haimsire.",
+       "x": "ainneoin",
+       "en": "They played in spite of the weather.",
+       "why": "In ainneoin means in spite of."
+      },
+      {
+       "q": "Tá mo dheirfiúr i ___ an tí inniu.",
+       "x": "bhfeighil",
+       "alts": [
+        "mbun"
+       ],
+       "en": "My sister is minding the house today.",
+       "why": "I bhfeighil means minding."
+      },
+      {
+       "q": "Rinne sí é ar ___ na clainne.",
+       "x": "son",
+       "en": "She did it for the sake of her children.",
+       "why": "For the sake of: ar son."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "The return ticket is in the bag behind the door.",
+       "x": "Tá an ticéad fillte sa mhála ar chúl an dorais.",
+       "why": "Ar chúl, then an and the genitive."
+      },
+      {
+       "en": "There was an old woman among the people.",
+       "x": "Bhí seanbhean i measc na ndaoine.",
+       "why": "I measc means among."
+      },
+      {
+       "en": "The passengers waited on the platform in spite of the wind.",
+       "x": "D'fhan na paisinéirí ar an ardán in ainneoin na gaoithe.",
+       "why": "In ainneoin takes the genitive."
+      },
+      {
+       "en": "She wrote a letter on behalf of the club.",
+       "x": "Scríobh sí litir thar ceann an chlub.",
+       "why": "Thar ceann means on behalf of."
+      },
+      {
+       "en": "Who was minding the house?",
+       "x": "Cé a bhí i bhfeighil an tí?",
+       "why": "Cé a bhí means who was."
+      },
+      {
+       "en": "Our destination is at the foot of the mountain.",
+       "x": "Tá ár gceann scríbe faoi bhun an tsléibhe.",
+       "why": "Sliabh becomes sléibhe, with t after an."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "The pedestrian was standing in the middle of the road.",
+       "x": "Bhí an coisí ina sheasamh i lár an bhóthair.",
+       "why": "I lár takes the genitive: an bhóthair."
+      },
+      {
+       "en": "The train was late because of the snow.",
+       "x": "Bhí an traein déanach de bharr an tsneachta.",
+       "alts": [
+        "Bhí an traein mall de bharr an tsneachta.",
+        "Bhí an traein déanach mar gheall ar an sneachta.",
+        "Bhí an traein mall mar gheall ar an sneachta.",
+        "Bhí moill ar an traein de bharr an tsneachta.",
+        "Bhí moill ar an traein mar gheall ar an sneachta."
+       ],
+       "why": "De bharr an tsneachta or mar gheall ar an sneachta."
+      },
+      {
+       "en": "There is a picture above the door.",
+       "x": "Tá pictiúr os cionn an dorais.",
+       "why": "Os cionn takes the genitive: an dorais."
+      },
+      {
+       "en": "I have a reservation for dinner.",
+       "x": "Tá áirithint agam le haghaidh an dinnéir.",
+       "alts": [
+        "Tá áirithint agam le haghaidh dinnéir.",
+        "Tá áirithint agam don dinnéar."
+       ],
+       "why": "For dinner: le haghaidh an dinnéir."
+      },
+      {
+       "en": "Are you against the plan?",
+       "x": "An bhfuil tú i gcoinne an phlean?",
+       "alts": [
+        "An bhfuil tú in aghaidh an phlean?",
+        "An bhfuil sibh i gcoinne an phlean?",
+        "An bhfuil sibh in aghaidh an phlean?"
+       ],
+       "why": "I gcoinne takes the genitive: an phlean."
+      },
+      {
+       "en": "There are three buses per week.",
+       "x": "Tá trí bhus ann in aghaidh na seachtaine.",
+       "alts": [
+        "Bíonn trí bhus ann in aghaidh na seachtaine.",
+        "Tá trí bhus in aghaidh na seachtaine ann.",
+        "Tá trí bhus ann sa tseachtain.",
+        "Bíonn trí bhus ann sa tseachtain.",
+        "Tá trí bhus ann gach seachtain.",
+        "Bíonn trí bhus ann gach seachtain.",
+        "Tá trí bhus sa tseachtain ann."
+       ],
+       "why": "Per week: in aghaidh na seachtaine."
+      },
+      {
+       "en": "They slept during the journey.",
+       "x": "Chodail siad i rith an aistir.",
+       "alts": [
+        "Chodail siad le linn an aistir.",
+        "Chodail siad i rith an turais.",
+        "Chodail siad le linn an turais.",
+        "Bhí siad ina gcodladh i rith an aistir.",
+        "Bhí siad ina gcodladh le linn an aistir."
+       ],
+       "why": "Aistear becomes aistir."
+      },
+      {
+       "en": "I love the beach, especially after the rain.",
+       "x": "Is breá liom an trá, go háirithe tar éis na báistí.",
+       "alts": [
+        "Is breá liom an trá, go háirithe i ndiaidh na báistí.",
+        "Is aoibhinn liom an trá, go háirithe tar éis na báistí.",
+        "Is aoibhinn liom an trá, go háirithe i ndiaidh na báistí."
+       ],
+       "why": "Especially: go háirithe. Báisteach becomes báistí."
+      },
+      {
+       "en": "The office is beside the platform.",
+       "x": "Tá an oifig le hais an ardáin.",
+       "alts": [
+        "Tá an oifig in aice leis an ardán.",
+        "Tá an oifig taobh leis an ardán.",
+        "Tá an oifig ar thaobh an ardáin."
+       ],
+       "why": "Le hais an ardáin or in aice leis an ardán."
+      }
+     ]
+    }
    ]
   },
   {
@@ -165,88 +703,270 @@
    "canDo": "say across, around, towards and beside, book a journey and say what went wrong",
    "intro": "Chun (to, towards), trasna (across), timpeall (around) and cois (beside) are one word and take the genitive too. Chun also means in order to.",
    "words": [
-    {"x": "trasna", "en": "across"},
-    {"x": "timpeall", "en": "around"},
-    {"x": "cois", "en": "beside"},
-    {"x": "i lár", "en": "in the middle of"},
-    {"x": "roth (m)", "en": "wheel"},
-    {"x": "inneall (m)", "en": "engine"},
-    {"x": "leoraí (m)", "en": "lorry"},
-    {"x": "gluaisteán (m)", "en": "motor car"},
-    {"x": "veain (f)", "en": "van"},
-    {"x": "gluaisrothar (m)", "en": "motorbike"},
-    {"x": "peitreal (m)", "en": "petrol"},
-    {"x": "lána (m)", "en": "lane"},
-    {"x": "crios sábhála (m)", "en": "seat belt"},
-    {"x": "puball (m)", "en": "tent"},
-    {"x": "portach (m)", "en": "bog"},
-    {"x": "rothaí (m)", "en": "cyclist"},
-    {"x": "comhartha bóthair (m)", "en": "road sign"},
-    {"x": "páirceáil (f)", "en": "parking"}
+    {
+     "x": "trasna",
+     "en": "across"
+    },
+    {
+     "x": "timpeall",
+     "en": "around"
+    },
+    {
+     "x": "cois",
+     "en": "beside"
+    },
+    {
+     "x": "i lár",
+     "en": "in the middle of"
+    },
+    {
+     "x": "roth (m)",
+     "en": "wheel"
+    },
+    {
+     "x": "inneall (m)",
+     "en": "engine"
+    },
+    {
+     "x": "leoraí (m)",
+     "en": "lorry"
+    },
+    {
+     "x": "gluaisteán (m)",
+     "en": "motor car"
+    },
+    {
+     "x": "veain (f)",
+     "en": "van"
+    },
+    {
+     "x": "gluaisrothar (m)",
+     "en": "motorbike"
+    },
+    {
+     "x": "peitreal (m)",
+     "en": "petrol"
+    },
+    {
+     "x": "lána (m)",
+     "en": "lane"
+    },
+    {
+     "x": "crios sábhála (m)",
+     "en": "seat belt"
+    },
+    {
+     "x": "puball (m)",
+     "en": "tent"
+    },
+    {
+     "x": "portach (m)",
+     "en": "bog"
+    },
+    {
+     "x": "rothaí (m)",
+     "en": "cyclist"
+    },
+    {
+     "x": "comhartha bóthair (m)",
+     "en": "road sign"
+    },
+    {
+     "x": "páirceáil (f)",
+     "en": "parking"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "One word and the genitive"},
-    {"t": "table", "head": ["Preposition", "With a noun", "English"], "rows": [
-     ["chun", "chun na Fraince", "to France"],
-     ["chun", "chun na farraige", "to the sea"],
-     ["trasna", "trasna na habhann", "across the river"],
-     ["trasna", "trasna an bhóthair", "across the road"],
-     ["timpeall", "timpeall an bhaile", "around the town"],
-     ["timpeall", "timpeall na hEorpa", "around Europe"],
-     ["cois", "cois na habhann", "beside the river"],
-     ["cois", "cois na farraige", "beside the sea"]
-    ], "targetCols": [0, 1]},
-    {"t": "list", "items": [
-     "<i>chun Meiriceá</i>: to America (no séimhiú on a name)",
-     "<i>chun tosaigh</i>: forward, ahead",
-     "<i>cois farraige</i>: by the sea",
-     "<i>cois tine</i>: by the fire"
-    ]},
-    {"t": "h", "text": "go dtí and chun"},
-    {"t": "p", "html": "Both mean to. After <i>go dtí</i> the noun doesn't change."},
-    {"t": "table", "head": ["go dtí", "chun", "English"], "rows": [
-     ["go dtí an Fhrainc", "chun na Fraince", "to France"],
-     ["go dtí an chathair", "chun na cathrach", "to the city"],
-     ["go dtí an doras", "chun an dorais", "to the door"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "With a pronoun"},
-    {"t": "list", "items": [
-     "<i>timpeall orm, timpeall air, timpeall orainn</i>: around me, around him, around us",
-     "<i>Ná tar trasna orm.</i>: Don't interrupt me.",
-     "<i>chugam, chuige, chucu</i>: to me, to him, to them"
-    ]},
-    {"t": "h", "text": "In order to: chun + object + a + verbal noun"},
-    {"t": "p", "html": "The object comes first and isn't in the genitive."},
-    {"t": "list", "items": [
-     "<i>chun an obair a dhéanamh</i>: to do the work",
-     "<i>chun ticéad a cheannach</i>: to buy a ticket",
-     "<i>chun an véarsa a fháil</i>: to get the verse"
-    ]},
-    {"t": "h", "text": "Booking"},
-    {"t": "list", "items": [
-     "<i>Ba mhaith liom seomra a chur in áirithe.</i>: I'd like to book a room.",
-     "<i>ar feadh trí oíche</i>: for three nights",
-     "<i>ó Luan go hAoine</i>: from Monday to Friday",
-     "<i>ón dóú lá déag d'Fheabhra</i>: from the twelfth of February",
-     "<i>Cé mhéad atá ar thicéad fillte?</i>: How much is a return ticket?"
-    ]},
-    {"t": "h", "text": "When things go wrong"},
-    {"t": "list", "items": [
-     "<i>Theip ar an inneall.</i>: The engine failed.",
-     "<i>Bhí an bus déanach.</i>: The bus was late.",
-     "<i>Chailleamar an eitilt.</i>: We missed the flight.",
-     "<i>Chuaigh mé amú.</i>: I got lost.",
-     "<i>Bhí siad ar seachrán sna sléibhte.</i>: They were astray in the mountains.",
-     "<i>Tháinig mé ar an ticéad faoin leaba.</i>: I found the ticket under the bed."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Thiomáin sí an veain trasna an phortaigh.", "en": "She drove the van across the bog."},
-     {"x": "Tá rothaí i lár an lána.", "en": "There is a cyclist in the middle of the lane."},
-     {"x": "Stopamar chun peitreal a cheannach.", "en": "We stopped to buy petrol."},
-     {"x": "Chaitheamar seachtain i bpuball cois farraige.", "en": "We spent a week in a tent by the sea."},
-     {"x": "Níl aon pháirceáil os comhair an óstáin.", "en": "There is no parking in front of the hotel."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>timpeall an Eoraip</i> is wrong: <i>timpeall na hEorpa</i>.<br><i>chun déan an obair</i> is wrong: <i>chun an obair a dhéanamh</i>.<br><i>Chuaigh mé chun snámh</i> is wrong for I went swimming: <i>Chuaigh mé ag snámh</i>."}
+    {
+     "t": "h",
+     "text": "One word and the genitive"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Preposition",
+      "With a noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "chun",
+       "chun na Fraince",
+       "to France"
+      ],
+      [
+       "chun",
+       "chun na farraige",
+       "to the sea"
+      ],
+      [
+       "trasna",
+       "trasna na habhann",
+       "across the river"
+      ],
+      [
+       "trasna",
+       "trasna an bhóthair",
+       "across the road"
+      ],
+      [
+       "timpeall",
+       "timpeall an bhaile",
+       "around the town"
+      ],
+      [
+       "timpeall",
+       "timpeall na hEorpa",
+       "around Europe"
+      ],
+      [
+       "cois",
+       "cois na habhann",
+       "beside the river"
+      ],
+      [
+       "cois",
+       "cois na farraige",
+       "beside the sea"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>chun Meiriceá</i>: to America (no séimhiú on a name)",
+      "<i>chun tosaigh</i>: forward, ahead",
+      "<i>cois farraige</i>: by the sea",
+      "<i>cois tine</i>: by the fire"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "go dtí and chun"
+    },
+    {
+     "t": "p",
+     "html": "Both mean to. After <i>go dtí</i> the noun doesn't change."
+    },
+    {
+     "t": "table",
+     "head": [
+      "go dtí",
+      "chun",
+      "English"
+     ],
+     "rows": [
+      [
+       "go dtí an Fhrainc",
+       "chun na Fraince",
+       "to France"
+      ],
+      [
+       "go dtí an chathair",
+       "chun na cathrach",
+       "to the city"
+      ],
+      [
+       "go dtí an doras",
+       "chun an dorais",
+       "to the door"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With a pronoun"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>timpeall orm, timpeall air, timpeall orainn</i>: around me, around him, around us",
+      "<i>Ná tar trasna orm.</i>: Don't interrupt me.",
+      "<i>chugam, chuige, chucu</i>: to me, to him, to them"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In order to: chun + object + a + verbal noun"
+    },
+    {
+     "t": "p",
+     "html": "The object comes first and isn't in the genitive."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>chun an obair a dhéanamh</i>: to do the work",
+      "<i>chun ticéad a cheannach</i>: to buy a ticket",
+      "<i>chun an véarsa a fháil</i>: to get the verse"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Booking"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ba mhaith liom seomra a chur in áirithe.</i>: I'd like to book a room.",
+      "<i>ar feadh trí oíche</i>: for three nights",
+      "<i>ó Luan go hAoine</i>: from Monday to Friday",
+      "<i>ón dóú lá déag d'Fheabhra</i>: from the twelfth of February",
+      "<i>Cé mhéad atá ar thicéad fillte?</i>: How much is a return ticket?"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When things go wrong"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Theip ar an inneall.</i>: The engine failed.",
+      "<i>Bhí an bus déanach.</i>: The bus was late.",
+      "<i>Chailleamar an eitilt.</i>: We missed the flight.",
+      "<i>Chuaigh mé amú.</i>: I got lost.",
+      "<i>Bhí siad ar seachrán sna sléibhte.</i>: They were astray in the mountains.",
+      "<i>Tháinig mé ar an ticéad faoin leaba.</i>: I found the ticket under the bed."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Thiomáin sí an veain trasna an phortaigh.",
+       "en": "She drove the van across the bog."
+      },
+      {
+       "x": "Tá rothaí i lár an lána.",
+       "en": "There is a cyclist in the middle of the lane."
+      },
+      {
+       "x": "Stopamar chun peitreal a cheannach.",
+       "en": "We stopped to buy petrol."
+      },
+      {
+       "x": "Chaitheamar seachtain i bpuball cois farraige.",
+       "en": "We spent a week in a tent by the sea."
+      },
+      {
+       "x": "Níl aon pháirceáil os comhair an óstáin.",
+       "en": "There is no parking in front of the hotel."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>timpeall an Eoraip</i> is wrong: <i>timpeall na hEorpa</i>.<br><i>chun déan an obair</i> is wrong: <i>chun an obair a dhéanamh</i>.<br><i>Chuaigh mé chun snámh</i> is wrong for I went swimming: <i>Chuaigh mé ag snámh</i>."
+    }
    ],
    "rules": [
     "chun, trasna, timpeall, cois + genitive: trasna na habhann",
@@ -256,59 +976,369 @@
     "cur in áirithe, dul amú, teacht ar"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "across the river", "options": ["trasna an abhainn", "trasna na habhann", "trasna den abhainn"], "answer": 1, "why": "Trasna takes the genitive: na habhann."},
-     {"q": "around Europe", "options": ["timpeall na hEorpa", "timpeall na hEoraip", "timpeall an Eoraip"], "answer": 0, "why": "An Eoraip is feminine and becomes na hEorpa."},
-     {"q": "to France", "options": ["go dtí na Fraince", "chun an Fhrainc", "chun na Fraince"], "answer": 2, "why": "Chun takes the genitive, go dtí doesn't."},
-     {"q": "I went swimming.", "options": ["Chuaigh mé chun snámh.", "Chuaigh mé ag snámh.", "Chuaigh mé snámh."], "answer": 1, "why": "After a verb of going: ag snámh."},
-     {"q": "She came to buy a ticket.", "options": ["Tháinig sí chun ticéad cheannach.", "Tháinig sí chun ticéad a cheannach.", "Tháinig sí chun ceannach ticéad."], "answer": 1, "why": "In order to: chun + object + a + verbal noun, with no genitive."},
-     {"q": "You want a room for the night. What do you say?", "options": ["Ba mhaith liom seomra a chur in áirithe.", "Ba mhaith liom áirithe a chur i seomra.", "Ba mhaith liom seomra a chur ar áirithe."], "answer": 0, "why": "To book: cur in áirithe."},
-     {"q": "Someone keeps interrupting you. What do you say?", "options": ["Ná tar trasna mé.", "Ná tar trasna dom.", "Ná tar trasna orm."], "answer": 2, "why": "To interrupt somebody: teacht trasna ar."},
-     {"q": "to the sea", "options": ["chun na farraige", "go dtí na farraige", "chun an fharraige"], "answer": 0, "why": "Chun takes the genitive: na farraige."},
-     {"q": "There were children all around me.", "options": ["Bhí páistí timpeall mé.", "Bhí páistí timpeall liom.", "Bhí páistí timpeall orm."], "answer": 2, "why": "Around me: timpeall orm."}
-    ]},
-    {"kind": "gap", "title": "Across, around, to", "help": "Put the noun in brackets in its right form.", "items": [
-     {"q": "Rith madra trasna an ___. (bóthar)", "x": "bhóthair", "en": "A dog ran across the road.", "why": "Bóthar becomes bóthair, with séimhiú."},
-     {"q": "Thiomáin siad timpeall na ___. (tír)", "x": "tíre", "en": "They drove around the country.", "why": "Tír is feminine: na tíre."},
-     {"q": "Chuaigh sí chun na ___ sa samhradh. (Gearmáin)", "x": "Gearmáine", "en": "She went to Germany in the summer.", "why": "An Ghearmáin becomes na Gearmáine."},
-     {"q": "Shiúlamar timpeall an ___. (loch)", "x": "locha", "en": "We walked around the lake.", "why": "Loch becomes locha."},
-     {"q": "Tá an banc trasna na ___ ón séipéal. (sráid)", "x": "sráide", "en": "The bank is across the street from the church.", "why": "Sráid is feminine: na sráide."},
-     {"q": "Tá cosán beag trasna an ___. (portach)", "x": "phortaigh", "en": "There is a small path across the bog.", "why": "Portach becomes portaigh, with séimhiú."},
-     {"q": "Bhí caoirigh ag siúl timpeall an ___. (puball)", "x": "phubaill", "en": "Sheep were walking around the tent.", "why": "Puball becomes pubaill, with séimhiú."},
-     {"q": "Tá an bóthar chun na ___ dúnta. (cathair)", "x": "cathrach", "en": "The road to the city is closed.", "why": "Cathair becomes cathrach."},
-     {"q": "Thug sé an bagáiste go dtí an ___. (traein)", "x": "traein", "en": "He brought the luggage to the train.", "why": "Go dtí doesn't take the genitive."},
-     {"q": "Táimid ag fanacht i dteach cois na ___. (farraige)", "x": "farraige", "en": "We are staying in a house beside the sea.", "why": "Farraige ends in a vowel and has no new ending."}
-    ]},
-    {"kind": "gap", "title": "On the road", "help": "One word in each gap.", "items": [
-     {"q": "Cuir ort do ___ sábhála.", "x": "chrios", "en": "Put on your seat belt.", "why": "Do puts séimhiú on crios."},
-     {"q": "Chailleamar an ___ mar bhí an trácht go dona.", "x": "eitilt", "en": "We missed the flight because the traffic was bad.", "why": "Flight: eitilt."},
-     {"q": "Ba mhaith liom dhá shuíochán a chur in ___.", "x": "áirithe", "en": "I'd like to book two seats.", "why": "To book: cur in áirithe."},
-     {"q": "Chuaigh mé ___ sa chathair, mar ní raibh léarscáil agam.", "x": "amú", "en": "I got lost in the city because I had no map.", "why": "To get lost: dul amú."},
-     {"q": "Tháinig mé ___ d'eochair i gcúl na veain.", "x": "ar", "en": "I found your key in the back of the van.", "why": "To find: teacht ar."},
-     {"q": "Chodail na páistí i ___ ar chúl an tí.", "x": "bpuball", "en": "The children slept in a tent behind the house.", "why": "I puts urú on puball."},
-     {"q": "Beidh siad ar shiúl ó Luan ___ hAoine.", "x": "go", "en": "They will be away from Monday to Friday.", "why": "From ... to: ó ... go."},
-     {"q": "Tá an seomra uainn ar ___ ceithre oíche.", "x": "feadh", "en": "We want the room for four nights.", "why": "For a length of time: ar feadh."},
-     {"q": "Theip ___ an inneall i lár an phortaigh.", "x": "ar", "en": "The engine failed in the middle of the bog.", "why": "To fail: teip ar."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "He stopped to put petrol in the van.", "x": "Stop sé chun peitreal a chur sa veain.", "why": "Chun + object + a + verbal noun."},
-     {"en": "There was a lorry in the wrong lane.", "x": "Bhí leoraí sa lána mícheart.", "why": "Sa doesn't change l."},
-     {"en": "Is there parking beside the sea?", "x": "An bhfuil páirceáil ann cois na farraige?", "why": "Is there: an bhfuil ... ann."},
-     {"en": "We got lost on the way to the lake.", "x": "Chuamar amú ar an mbealach chun an locha.", "why": "To get lost: dul amú."},
-     {"en": "The wheel of the motor car was in the river.", "x": "Bhí roth an ghluaisteáin san abhainn.", "why": "Of the motor car: an ghluaisteáin."},
-     {"en": "The road sign is behind the hedge.", "x": "Tá an comhartha bóthair ar chúl an fháil.", "why": "Fál becomes fáil, with séimhiú."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "The lorry went across the bridge.", "x": "Chuaigh an leoraí trasna an droichid.", "alts": ["Chuaigh an leoraí thar an droichead."], "why": "Droichead becomes droichid."},
-     {"en": "We walked around the lake.", "x": "Shiúlamar timpeall an locha.", "alts": ["Shiúil muid timpeall an locha.", "Shiúlamar timpeall ar an loch.", "Shiúil muid timpeall ar an loch.", "Shiúlamar thart ar an loch.", "Shiúil muid thart ar an loch.", "Shiúlamar mórthimpeall an locha."], "why": "Loch becomes locha."},
-     {"en": "I bought a map to find the house.", "x": "Cheannaigh mé léarscáil chun an teach a fháil.", "alts": ["Cheannaigh mé léarscáil leis an teach a fháil.", "Cheannaigh mé léarscáil chun teacht ar an teach.", "Cheannaigh mé léarscáil chun an teach a aimsiú.", "Cheannaigh mé mapa chun an teach a fháil.", "Cheannaigh mé léarscáil le teacht ar an teach.", "Cheannaigh mé léarscáil chun an teach a chuardach."], "why": "In order to: chun an teach a fháil."},
-     {"en": "How much is a return ticket?", "x": "Cé mhéad atá ar thicéad fillte?", "alts": ["Cé mhéad a chosnaíonn ticéad fillte?", "Cén praghas atá ar thicéad fillte?", "Cad é an praghas atá ar thicéad fillte?", "Cé mhéid atá ar thicéad fillte?", "Cá mhéad atá ar thicéad fillte?"], "why": "Ar puts séimhiú on ticéad."},
-     {"en": "I'd like to book a room for two nights.", "x": "Ba mhaith liom seomra a chur in áirithe ar feadh dhá oíche.", "alts": ["Ba mhaith liom seomra a chur in áirithe go ceann dhá oíche.", "Ba mhaith liom seomra a chur in áirithe le haghaidh dhá oíche.", "Ba mhaith liom seomra a chur in áirithe do dhá oíche.", "Ba mhaith liom seomra a chur in áirithe don dá oíche."], "why": "To book: cur in áirithe. For two nights: ar feadh dhá oíche."},
-     {"en": "The van is by the sea.", "x": "Tá an veain cois farraige.", "alts": ["Tá an veain cois na farraige.", "Tá an veain le hais na farraige.", "Tá an veain in aice leis an bhfarraige.", "Tá an veain in aice na farraige.", "Tá an veain in aice leis an fharraige."], "why": "By the sea: cois farraige."},
-     {"en": "Don't interrupt me.", "x": "Ná tar trasna orm.", "alts": ["Ná tagaigí trasna orm.", "Ná bí ag teacht trasna orm.", "Ná cuir isteach orm.", "Ná bris isteach orm."], "why": "To interrupt somebody: teacht trasna ar."},
-     {"en": "The motorbike is in the middle of the road.", "x": "Tá an gluaisrothar i lár an bhóthair.", "why": "I lár takes the genitive."},
-     {"en": "They went to Spain to learn Spanish.", "x": "Chuaigh siad go dtí an Spáinn chun Spáinnis a fhoghlaim.", "alts": ["Chuaigh siad chun na Spáinne chun Spáinnis a fhoghlaim.", "Chuaigh siad go dtí an Spáinn chun an Spáinnis a fhoghlaim.", "Chuaigh siad chun na Spáinne chun an Spáinnis a fhoghlaim.", "Chuaigh siad go dtí an Spáinn le Spáinnis a fhoghlaim.", "Chuadar go dtí an Spáinn chun Spáinnis a fhoghlaim."], "why": "Go dtí an Spáinn or chun na Spáinne, then chun + object + a + verbal noun."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "across the river",
+       "options": [
+        "trasna an abhainn",
+        "trasna na habhann",
+        "trasna den abhainn"
+       ],
+       "answer": 1,
+       "why": "Trasna takes the genitive: na habhann."
+      },
+      {
+       "q": "around Europe",
+       "options": [
+        "timpeall na hEorpa",
+        "timpeall na hEoraip",
+        "timpeall an Eoraip"
+       ],
+       "answer": 0,
+       "why": "An Eoraip is feminine and becomes na hEorpa."
+      },
+      {
+       "q": "to France",
+       "options": [
+        "go dtí na Fraince",
+        "chun an Fhrainc",
+        "chun na Fraince"
+       ],
+       "answer": 2,
+       "why": "Chun takes the genitive, go dtí doesn't."
+      },
+      {
+       "q": "I went swimming.",
+       "options": [
+        "Chuaigh mé chun snámh.",
+        "Chuaigh mé ag snámh.",
+        "Chuaigh mé snámh."
+       ],
+       "answer": 1,
+       "why": "After a verb of going: ag snámh."
+      },
+      {
+       "q": "She came to buy a ticket.",
+       "options": [
+        "Tháinig sí chun ticéad cheannach.",
+        "Tháinig sí chun ticéad a cheannach.",
+        "Tháinig sí chun ceannach ticéad."
+       ],
+       "answer": 1,
+       "why": "In order to: chun + object + a + verbal noun, with no genitive."
+      },
+      {
+       "q": "You want a room for the night. What do you say?",
+       "options": [
+        "Ba mhaith liom seomra a chur in áirithe.",
+        "Ba mhaith liom áirithe a chur i seomra.",
+        "Ba mhaith liom seomra a chur ar áirithe."
+       ],
+       "answer": 0,
+       "why": "Cur in áirithe means to book."
+      },
+      {
+       "q": "Someone keeps interrupting you. What do you say?",
+       "options": [
+        "Ná tar trasna mé.",
+        "Ná tar trasna dom.",
+        "Ná tar trasna orm."
+       ],
+       "answer": 2,
+       "why": "To interrupt somebody: teacht trasna ar."
+      },
+      {
+       "q": "to the sea",
+       "options": [
+        "chun na farraige",
+        "go dtí na farraige",
+        "chun an fharraige"
+       ],
+       "answer": 0,
+       "why": "Chun takes the genitive: na farraige."
+      },
+      {
+       "q": "There were children all around me.",
+       "options": [
+        "Bhí páistí timpeall mé.",
+        "Bhí páistí timpeall liom.",
+        "Bhí páistí timpeall orm."
+       ],
+       "answer": 2,
+       "why": "Timpeall orm means around me."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Across, around, to",
+     "help": "Put the noun in brackets in its right form.",
+     "items": [
+      {
+       "q": "Rith madra trasna an ___. (bóthar)",
+       "x": "bhóthair",
+       "en": "A dog ran across the road.",
+       "why": "Bóthar becomes bóthair, with séimhiú."
+      },
+      {
+       "q": "Thiomáin siad timpeall na ___. (tír)",
+       "x": "tíre",
+       "en": "They drove around the country.",
+       "why": "Tír is feminine: na tíre."
+      },
+      {
+       "q": "Chuaigh sí chun na ___ sa samhradh. (Gearmáin)",
+       "x": "Gearmáine",
+       "en": "She went to Germany in the summer.",
+       "why": "An Ghearmáin becomes na Gearmáine."
+      },
+      {
+       "q": "Shiúlamar timpeall an ___. (loch)",
+       "x": "locha",
+       "en": "We walked around the lake.",
+       "why": "Loch becomes locha."
+      },
+      {
+       "q": "Tá an banc trasna na ___ ón séipéal. (sráid)",
+       "x": "sráide",
+       "en": "The bank is across the street from the church.",
+       "why": "Sráid is feminine: na sráide."
+      },
+      {
+       "q": "Tá cosán beag trasna an ___. (portach)",
+       "x": "phortaigh",
+       "en": "There is a small path across the bog.",
+       "why": "Portach becomes portaigh, with séimhiú."
+      },
+      {
+       "q": "Bhí caoirigh ag siúl timpeall an ___. (puball)",
+       "x": "phubaill",
+       "en": "Sheep were walking around the tent.",
+       "why": "Puball becomes pubaill, with séimhiú."
+      },
+      {
+       "q": "Tá an bóthar chun na ___ dúnta. (cathair)",
+       "x": "cathrach",
+       "en": "The road to the city is closed.",
+       "why": "Cathair becomes cathrach."
+      },
+      {
+       "q": "Thug sé an bagáiste go dtí an ___. (traein)",
+       "x": "traein",
+       "en": "He brought the luggage to the train.",
+       "why": "Go dtí doesn't take the genitive."
+      },
+      {
+       "q": "Táimid ag fanacht i dteach cois na ___. (farraige)",
+       "x": "farraige",
+       "en": "We are staying in a house beside the sea.",
+       "why": "Farraige ends in a vowel and has no new ending."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "On the road",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Cuir ort do ___ sábhála.",
+       "x": "chrios",
+       "en": "Put on your seat belt.",
+       "why": "Do puts séimhiú on crios."
+      },
+      {
+       "q": "Chailleamar an ___ mar bhí an trácht go dona.",
+       "x": "eitilt",
+       "en": "We missed the flight because the traffic was bad.",
+       "why": "Eitilt means flight."
+      },
+      {
+       "q": "Ba mhaith liom dhá shuíochán a chur in ___.",
+       "x": "áirithe",
+       "en": "I'd like to book two seats.",
+       "why": "Cur in áirithe means to book."
+      },
+      {
+       "q": "Chuaigh mé ___ sa chathair, mar ní raibh léarscáil agam.",
+       "x": "amú",
+       "en": "I got lost in the city because I had no map.",
+       "why": "Dul amú means to get lost."
+      },
+      {
+       "q": "Tháinig mé ___ d'eochair i gcúl na veain.",
+       "x": "ar",
+       "en": "I found your key in the back of the van.",
+       "why": "Teacht ar means to find."
+      },
+      {
+       "q": "Chodail na páistí i ___ ar chúl an tí.",
+       "x": "bpuball",
+       "en": "The children slept in a tent behind the house.",
+       "why": "I puts urú on puball."
+      },
+      {
+       "q": "Beidh siad ar shiúl ó Luan ___ hAoine.",
+       "x": "go",
+       "en": "They will be away from Monday to Friday.",
+       "why": "From ... to: ó ... go."
+      },
+      {
+       "q": "Tá an seomra uainn ar ___ ceithre oíche.",
+       "x": "feadh",
+       "en": "We want the room for four nights.",
+       "why": "For a length of time: ar feadh."
+      },
+      {
+       "q": "Theip ___ an inneall i lár an phortaigh.",
+       "x": "ar",
+       "en": "The engine failed in the middle of the bog.",
+       "why": "Teip ar means to fail."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "He stopped to put petrol in the van.",
+       "x": "Stop sé chun peitreal a chur sa veain.",
+       "why": "Chun + object + a + verbal noun."
+      },
+      {
+       "en": "There was a lorry in the wrong lane.",
+       "x": "Bhí leoraí sa lána mícheart.",
+       "why": "Sa doesn't change l."
+      },
+      {
+       "en": "Is there parking beside the sea?",
+       "x": "An bhfuil páirceáil ann cois na farraige?",
+       "why": "Is there: an bhfuil ... ann."
+      },
+      {
+       "en": "We got lost on the way to the lake.",
+       "x": "Chuamar amú ar an mbealach chun an locha.",
+       "why": "Dul amú means to get lost."
+      },
+      {
+       "en": "The wheel of the motor car was in the river.",
+       "x": "Bhí roth an ghluaisteáin san abhainn.",
+       "why": "Of the motor car: an ghluaisteáin."
+      },
+      {
+       "en": "The road sign is behind the hedge.",
+       "x": "Tá an comhartha bóthair ar chúl an fháil.",
+       "why": "Fál becomes fáil, with séimhiú."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "The lorry went across the bridge.",
+       "x": "Chuaigh an leoraí trasna an droichid.",
+       "alts": [
+        "Chuaigh an leoraí thar an droichead."
+       ],
+       "why": "Droichead becomes droichid."
+      },
+      {
+       "en": "We walked around the lake.",
+       "x": "Shiúlamar timpeall an locha.",
+       "alts": [
+        "Shiúil muid timpeall an locha.",
+        "Shiúlamar timpeall ar an loch.",
+        "Shiúil muid timpeall ar an loch.",
+        "Shiúlamar thart ar an loch.",
+        "Shiúil muid thart ar an loch.",
+        "Shiúlamar mórthimpeall an locha."
+       ],
+       "why": "Loch becomes locha."
+      },
+      {
+       "en": "I bought a map to find the house.",
+       "x": "Cheannaigh mé léarscáil chun an teach a fháil.",
+       "alts": [
+        "Cheannaigh mé léarscáil leis an teach a fháil.",
+        "Cheannaigh mé léarscáil chun teacht ar an teach.",
+        "Cheannaigh mé léarscáil chun an teach a aimsiú.",
+        "Cheannaigh mé mapa chun an teach a fháil.",
+        "Cheannaigh mé léarscáil le teacht ar an teach.",
+        "Cheannaigh mé léarscáil chun an teach a chuardach."
+       ],
+       "why": "In order to: chun an teach a fháil."
+      },
+      {
+       "en": "How much is a return ticket?",
+       "x": "Cé mhéad atá ar thicéad fillte?",
+       "alts": [
+        "Cé mhéad a chosnaíonn ticéad fillte?",
+        "Cén praghas atá ar thicéad fillte?",
+        "Cad é an praghas atá ar thicéad fillte?",
+        "Cé mhéid atá ar thicéad fillte?",
+        "Cá mhéad atá ar thicéad fillte?"
+       ],
+       "why": "Ar puts séimhiú on ticéad."
+      },
+      {
+       "en": "I'd like to book a room for two nights.",
+       "x": "Ba mhaith liom seomra a chur in áirithe ar feadh dhá oíche.",
+       "alts": [
+        "Ba mhaith liom seomra a chur in áirithe go ceann dhá oíche.",
+        "Ba mhaith liom seomra a chur in áirithe le haghaidh dhá oíche.",
+        "Ba mhaith liom seomra a chur in áirithe do dhá oíche.",
+        "Ba mhaith liom seomra a chur in áirithe don dá oíche."
+       ],
+       "why": "To book: cur in áirithe. For two nights: ar feadh dhá oíche."
+      },
+      {
+       "en": "The van is by the sea.",
+       "x": "Tá an veain cois farraige.",
+       "alts": [
+        "Tá an veain cois na farraige.",
+        "Tá an veain le hais na farraige.",
+        "Tá an veain in aice leis an bhfarraige.",
+        "Tá an veain in aice na farraige.",
+        "Tá an veain in aice leis an fharraige."
+       ],
+       "why": "Cois farraige means by the sea."
+      },
+      {
+       "en": "Don't interrupt me.",
+       "x": "Ná tar trasna orm.",
+       "alts": [
+        "Ná tagaigí trasna orm.",
+        "Ná bí ag teacht trasna orm.",
+        "Ná cuir isteach orm.",
+        "Ná bris isteach orm."
+       ],
+       "why": "To interrupt somebody: teacht trasna ar."
+      },
+      {
+       "en": "The motorbike is in the middle of the road.",
+       "x": "Tá an gluaisrothar i lár an bhóthair.",
+       "why": "I lár takes the genitive."
+      },
+      {
+       "en": "They went to Spain to learn Spanish.",
+       "x": "Chuaigh siad go dtí an Spáinn chun Spáinnis a fhoghlaim.",
+       "alts": [
+        "Chuaigh siad chun na Spáinne chun Spáinnis a fhoghlaim.",
+        "Chuaigh siad go dtí an Spáinn chun an Spáinnis a fhoghlaim.",
+        "Chuaigh siad chun na Spáinne chun an Spáinnis a fhoghlaim.",
+        "Chuaigh siad go dtí an Spáinn le Spáinnis a fhoghlaim.",
+        "Chuadar go dtí an Spáinn chun Spáinnis a fhoghlaim."
+       ],
+       "why": "Go dtí an Spáinn or chun na Spáinne, then chun + object + a + verbal noun."
+      }
+     ]
+    }
    ]
   },
   {
@@ -317,87 +1347,331 @@
    "canDo": "use prepositions of two words with a pronoun and understand some Conamara forms",
    "intro": "With a pronoun, put a possessive before the second word: os comhair (in front of), os mo chomhair (in front of me). Tar éis has no such form: after me is i mo dhiaidh.",
    "words": [
-    {"x": "i ndiaidh", "en": "after"},
-    {"x": "i mo dhiaidh", "en": "after me"},
-    {"x": "dá bharr sin", "en": "because of that"},
-    {"x": "seachain", "en": "avoid, watch out (verb)"},
-    {"x": "stán", "en": "stare (verb)"},
-    {"x": "tacaigh", "en": "support (verb)"},
-    {"x": "eitil", "en": "fly (verb)"},
-    {"x": "pacáil", "en": "pack (verb)"},
-    {"x": "brostaigh", "en": "hurry (verb)"},
-    {"x": "siúinéireacht (f)", "en": "carpentry"},
-    {"x": "báidín (m)", "en": "small boat"},
-    {"x": "aill (f)", "en": "cliff"},
-    {"x": "gaineamh (m)", "en": "sand"},
-    {"x": "rón (m)", "en": "seal"},
-    {"x": "faoileán (m)", "en": "seagull"},
-    {"x": "criú (m)", "en": "crew"},
-    {"x": "carraig (f)", "en": "rock"},
-    {"x": "eas (m)", "en": "waterfall"}
+    {
+     "x": "i ndiaidh",
+     "en": "after"
+    },
+    {
+     "x": "i mo dhiaidh",
+     "en": "after me"
+    },
+    {
+     "x": "dá bharr sin",
+     "en": "because of that"
+    },
+    {
+     "x": "seachain",
+     "en": "avoid, watch out (verb)"
+    },
+    {
+     "x": "stán",
+     "en": "stare (verb)"
+    },
+    {
+     "x": "tacaigh",
+     "en": "support (verb)"
+    },
+    {
+     "x": "eitil",
+     "en": "fly (verb)"
+    },
+    {
+     "x": "pacáil",
+     "en": "pack (verb)"
+    },
+    {
+     "x": "brostaigh",
+     "en": "hurry (verb)"
+    },
+    {
+     "x": "siúinéireacht (f)",
+     "en": "carpentry"
+    },
+    {
+     "x": "báidín (m)",
+     "en": "small boat"
+    },
+    {
+     "x": "aill (f)",
+     "en": "cliff"
+    },
+    {
+     "x": "gaineamh (m)",
+     "en": "sand"
+    },
+    {
+     "x": "rón (m)",
+     "en": "seal"
+    },
+    {
+     "x": "faoileán (m)",
+     "en": "seagull"
+    },
+    {
+     "x": "criú (m)",
+     "en": "crew"
+    },
+    {
+     "x": "carraig (f)",
+     "en": "rock"
+    },
+    {
+     "x": "eas (m)",
+     "en": "waterfall"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "After, in front of, for"},
-    {"t": "table", "head": ["Person", "i ndiaidh (after)", "os comhair (in front of)", "ar son (for, on behalf of)"], "rows": [
-     ["me", "i mo dhiaidh", "os mo chomhair", "ar mo shon"],
-     ["you", "i do dhiaidh", "os do chomhair", "ar do shon"],
-     ["him", "ina dhiaidh", "os a chomhair", "ar a shon"],
-     ["her", "ina diaidh", "os a comhair", "ar a son"],
-     ["us", "inár ndiaidh", "os ár gcomhair", "ar ár son"],
-     ["you (more than one)", "in bhur ndiaidh", "os bhur gcomhair", "ar bhur son"],
-     ["them", "ina ndiaidh", "os a gcomhair", "ar a son"]
-    ], "targetCols": [1, 2, 3]},
-    {"t": "h", "text": "Against, above, among, behind"},
-    {"t": "table", "head": ["Person", "in aghaidh (against)", "i gcoinne (against)", "os cionn (above)"], "rows": [
-     ["me", "i m'aghaidh", "i mo choinne", "os mo chionn"],
-     ["you", "i d'aghaidh", "i do choinne", "os do chionn"],
-     ["him", "ina aghaidh", "ina choinne", "os a chionn"],
-     ["her", "ina haghaidh", "ina coinne", "os a cionn"],
-     ["us", "inár n-aghaidh", "inár gcoinne", "os ár gcionn"],
-     ["you (more than one)", "in bhur n-aghaidh", "in bhur gcoinne", "os bhur gcionn"],
-     ["them", "ina n-aghaidh", "ina gcoinne", "os a gcionn"]
-    ], "targetCols": [1, 2, 3]},
-    {"t": "list", "items": [
-     "<i>inár measc, ina measc</i>: among us, among them",
-     "<i>ar mo chúl, ar a chúl</i>: behind me, behind him"
-    ]},
-    {"t": "h", "text": "With sin (that)"},
-    {"t": "list", "items": [
-     "<i>ina dhiaidh sin</i>: after that",
-     "<i>dá bharr sin</i>: because of that",
-     "<i>ina ainneoin sin</i>: in spite of that",
-     "<i>ar a shon sin</i>: even so"
-    ]},
-    {"t": "h", "text": "With verbs"},
-    {"t": "list", "items": [
-     "<i>Tháinig sí i mo dhiaidh.</i>: She came after me.",
-     "<i>Labhair sé ar ár son.</i>: He spoke on our behalf.",
-     "<i>Vótáil siad ina choinne.</i>: They voted against it.",
-     "<i>Tá an madra ag rith i ndiaidh an chait.</i>: The dog is running after the cat.",
-     "<i>Táim ag tabhairt aire don leanbh.</i>: I'm minding the baby.",
-     "<i>Tacaím leat.</i>: I support you.",
-     "<i>tar éis an tsaoil</i>: after all"
-    ]},
-    {"t": "h", "text": "Conamara Irish"},
-    {"t": "p", "html": "You only need to understand these forms. The recorded voices are standard."},
-    {"t": "table", "head": ["Conamara", "Standard", "English"], "rows": [
-     ["Cén chaoi a bhfuil tú?", "Conas atá tú?", "How are you?"],
-     ["céard", "cad", "what"],
-     ["in ann", "ábalta", "able"],
-     ["chuile lá", "gach lá", "every day"],
-     ["tá muid", "táimid", "we are"],
-     ["sa mbosca", "sa bhosca", "in the box"],
-     ["fata", "práta", "potato"],
-     ["breathnaigh", "féach", "look"]
-    ], "targetCols": [0, 1]},
-    {"t": "ex", "items": [
-     {"x": "Bhí rón ar an gcarraig, ag stánadh orainn.", "en": "There was a seal on the rock, staring at us."},
-     {"x": "Bhí na faoileáin ag eitilt os ár gcionn.", "en": "The gulls were flying above us."},
-     {"x": "Tháinig tonn mhór, agus dá bharr sin chaill an criú an báidín.", "en": "A big wave came, and because of that the crew lost the small boat."},
-     {"x": "Bhrostaigh sí síos chun na trá, agus rith an madra ina diaidh.", "en": "She hurried down to the beach, and the dog ran after her."},
-     {"x": "Seachain an t-eas: tá an sruth láidir faoina bhun.", "en": "Avoid the waterfall: the current is strong below it."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>tar éis mé</i> and <i>i ndiaidh mé</i> are wrong: <i>i mo dhiaidh</i>.<br><i>os comhair í</i> is wrong: <i>os a comhair</i>.<br><i>ar son sinn</i> is wrong: <i>ar ár son</i>."}
+    {
+     "t": "h",
+     "text": "After, in front of, for"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Person",
+      "i ndiaidh (after)",
+      "os comhair (in front of)",
+      "ar son (for, on behalf of)"
+     ],
+     "rows": [
+      [
+       "me",
+       "i mo dhiaidh",
+       "os mo chomhair",
+       "ar mo shon"
+      ],
+      [
+       "you",
+       "i do dhiaidh",
+       "os do chomhair",
+       "ar do shon"
+      ],
+      [
+       "him",
+       "ina dhiaidh",
+       "os a chomhair",
+       "ar a shon"
+      ],
+      [
+       "her",
+       "ina diaidh",
+       "os a comhair",
+       "ar a son"
+      ],
+      [
+       "us",
+       "inár ndiaidh",
+       "os ár gcomhair",
+       "ar ár son"
+      ],
+      [
+       "you (more than one)",
+       "in bhur ndiaidh",
+       "os bhur gcomhair",
+       "ar bhur son"
+      ],
+      [
+       "them",
+       "ina ndiaidh",
+       "os a gcomhair",
+       "ar a son"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Against, above, among, behind"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Person",
+      "in aghaidh (against)",
+      "i gcoinne (against)",
+      "os cionn (above)"
+     ],
+     "rows": [
+      [
+       "me",
+       "i m'aghaidh",
+       "i mo choinne",
+       "os mo chionn"
+      ],
+      [
+       "you",
+       "i d'aghaidh",
+       "i do choinne",
+       "os do chionn"
+      ],
+      [
+       "him",
+       "ina aghaidh",
+       "ina choinne",
+       "os a chionn"
+      ],
+      [
+       "her",
+       "ina haghaidh",
+       "ina coinne",
+       "os a cionn"
+      ],
+      [
+       "us",
+       "inár n-aghaidh",
+       "inár gcoinne",
+       "os ár gcionn"
+      ],
+      [
+       "you (more than one)",
+       "in bhur n-aghaidh",
+       "in bhur gcoinne",
+       "os bhur gcionn"
+      ],
+      [
+       "them",
+       "ina n-aghaidh",
+       "ina gcoinne",
+       "os a gcionn"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>inár measc, ina measc</i>: among us, among them",
+      "<i>ar mo chúl, ar a chúl</i>: behind me, behind him"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With sin (that)"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ina dhiaidh sin</i>: after that",
+      "<i>dá bharr sin</i>: because of that",
+      "<i>ina ainneoin sin</i>: in spite of that",
+      "<i>ar a shon sin</i>: even so"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With verbs"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tháinig sí i mo dhiaidh.</i>: She came after me.",
+      "<i>Labhair sé ar ár son.</i>: He spoke on our behalf.",
+      "<i>Vótáil siad ina choinne.</i>: They voted against it.",
+      "<i>Tá an madra ag rith i ndiaidh an chait.</i>: The dog is running after the cat.",
+      "<i>Táim ag tabhairt aire don leanbh.</i>: I'm minding the baby.",
+      "<i>Tacaím leat.</i>: I support you.",
+      "<i>tar éis an tsaoil</i>: after all"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Conamara Irish"
+    },
+    {
+     "t": "p",
+     "html": "You only need to understand these forms. The recorded voices are standard."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Conamara",
+      "Standard",
+      "English"
+     ],
+     "rows": [
+      [
+       "Cén chaoi a bhfuil tú?",
+       "Conas atá tú?",
+       "How are you?"
+      ],
+      [
+       "céard",
+       "cad",
+       "what"
+      ],
+      [
+       "in ann",
+       "ábalta",
+       "able"
+      ],
+      [
+       "chuile lá",
+       "gach lá",
+       "every day"
+      ],
+      [
+       "tá muid",
+       "táimid",
+       "we are"
+      ],
+      [
+       "sa mbosca",
+       "sa bhosca",
+       "in the box"
+      ],
+      [
+       "fata",
+       "práta",
+       "potato"
+      ],
+      [
+       "breathnaigh",
+       "féach",
+       "look"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí rón ar an gcarraig, ag stánadh orainn.",
+       "en": "There was a seal on the rock, staring at us."
+      },
+      {
+       "x": "Bhí na faoileáin ag eitilt os ár gcionn.",
+       "en": "The gulls were flying above us."
+      },
+      {
+       "x": "Tháinig tonn mhór, agus dá bharr sin chaill an criú an báidín.",
+       "en": "A big wave came, and because of that the crew lost the small boat."
+      },
+      {
+       "x": "Bhrostaigh sí síos chun na trá, agus rith an madra ina diaidh.",
+       "en": "She hurried down to the beach, and the dog ran after her."
+      },
+      {
+       "x": "Seachain an t-eas: tá an sruth láidir faoina bhun.",
+       "en": "Avoid the waterfall: the current is strong below it."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>tar éis mé</i> and <i>i ndiaidh mé</i> are wrong: <i>i mo dhiaidh</i>.<br><i>os comhair í</i> is wrong: <i>os a comhair</i>.<br><i>ar son sinn</i> is wrong: <i>ar ár son</i>."
+    }
    ],
    "rules": [
     "The possessive goes inside: os mo chomhair, ar ár son",
@@ -407,61 +1681,390 @@
     "tacú le, stánadh ar, ag tabhairt aire do"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "after me", "options": ["tar éis mé", "i mo dhiaidh", "i ndiaidh mé"], "answer": 1, "why": "The possessive goes inside: i mo dhiaidh."},
-     {"q": "in front of her", "options": ["os a chomhair", "os comhair í", "os a comhair"], "answer": 2, "why": "A for her doesn't change comhair."},
-     {"q": "against me", "options": ["i m'aghaidh", "in aghaidh mé", "in aghaidh orm"], "answer": 0, "why": "Mo becomes m' before a vowel."},
-     {"q": "She spoke on our behalf.", "options": ["Labhair sí ar son sinn.", "Labhair sí ar ár son.", "Labhair sí ar ár shon."], "answer": 1, "why": "Ár goes inside, and s takes no urú."},
-     {"q": "Sheas sé os a comhair. Where did he stand?", "options": ["in front of him", "in front of her", "in front of them"], "answer": 1, "why": "No change after a: her."},
-     {"q": "Chuaigh na páistí ina ndiaidh. Who did the children go after?", "options": ["him", "her", "them"], "answer": 2, "why": "Urú after a: them."},
-     {"q": "because of that", "options": ["dá bharr sin", "de bharr é sin", "dá sin bharr"], "answer": 0, "why": "De + a is dá, then bharr and sin."},
-     {"q": "above him", "options": ["os a cionn", "os cionn é", "os a chionn"], "answer": 2, "why": "A for him puts séimhiú on cionn."},
-     {"q": "Colm says: Breathnaigh! What does he want you to do?", "options": ["look", "listen", "wait"], "answer": 0, "why": "Breathnaigh is féach, look."}
-    ]},
-    {"kind": "gap", "title": "With a pronoun", "help": "Put the words in brackets in the right form.", "items": [
-     {"q": "Rith an madra ___. (i ndiaidh + me)", "x": "i mo dhiaidh", "en": "The dog ran after me.", "why": "Mo puts séimhiú on diaidh."},
-     {"q": "Shuigh sí ___. (os comhair + him)", "x": "os a chomhair", "en": "She sat in front of him.", "why": "A for him puts séimhiú on comhair."},
-     {"q": "Bhí faoileán mór ___. (os cionn + us)", "x": "os ár gcionn", "en": "There was a big gull above us.", "why": "Ár puts urú on cionn."},
-     {"q": "Labhair Máire ___. (ar son + them)", "x": "ar a son", "en": "Máire spoke on their behalf.", "why": "A for them puts urú, but s doesn't take it."},
-     {"q": "Vótáil siad ___. (i gcoinne + me)", "x": "i mo choinne", "en": "They voted against me.", "why": "Mo puts séimhiú on coinne."},
-     {"q": "D'fhág Nóra a mála, agus rith Seán ___. (i ndiaidh + her)", "x": "ina diaidh", "en": "Nóra left her bag, and Seán ran after her.", "why": "A for her doesn't change diaidh."},
-     {"q": "Bhí an ghaoth ___. (in aghaidh + us)", "x": "inár n-aghaidh", "en": "The wind was against us.", "why": "Ár puts n- before a vowel."},
-     {"q": "Tá strainséir ___. (i measc + us)", "x": "inár measc", "en": "There is a stranger among us.", "why": "I + ár is inár. M doesn't change."},
-     {"q": "Tá an aill ___. (os comhair + you, one person)", "x": "os do chomhair", "en": "The cliff is in front of you.", "why": "Do puts séimhiú on comhair."},
-     {"q": "Chuaigh Liam amach, agus chuaigh Nina ___. (i ndiaidh + him)", "x": "ina dhiaidh", "en": "Liam went out, and Nina went after him.", "why": "A for him puts séimhiú on diaidh."}
-    ]},
-    {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "The seal was staring at us from the rock in front of us.", "x": "Bhí an rón ag stánadh orainn ón gcarraig os ár gcomhair.", "alts": ["Bhí an rón ag stánadh orainn ón charraig os ár gcomhair.", "Bhí an rón ag stánadh orainn ón gcarraig a bhí os ár gcomhair.", "Bhí an rón ag stánadh orainn ón gcarraig os ár gcomhair amach."], "why": "To stare at: stán ar. In front of us: os ár gcomhair."},
-     {"en": "After that we had to hurry.", "x": "Ina dhiaidh sin bhí orainn brostú.", "alts": ["Bhí orainn brostú ina dhiaidh sin.", "Ina dhiaidh sin b'éigean dúinn brostú.", "Ina dhiaidh sin bhí orainn deifir a dhéanamh.", "Tar éis sin bhí orainn brostú.", "Bhí orainn brostú tar éis sin.", "Bhí orainn brostú i ndiaidh sin.", "I ndiaidh sin bhí orainn brostú."], "why": "After that: ina dhiaidh sin."},
-     {"en": "The council voted against us, but the school supported us.", "x": "Vótáil an chomhairle inár gcoinne, ach thacaigh an scoil linn.", "alts": ["Vótáil an chomhairle inár n-aghaidh, ach thacaigh an scoil linn.", "Vótáil an chomhairle inár gcoinne, ach bhí an scoil ag tacú linn.", "Vótáil an chomhairle inár n-aghaidh, ach bhí an scoil ag tacú linn.", "Vótáil an chomhairle inár gcoinne, ach thug an scoil tacaíocht dúinn."], "why": "Against us: inár gcoinne. To support: tacú le."},
-     {"en": "The gulls were flying above the small boat.", "x": "Bhí na faoileáin ag eitilt os cionn an bháidín.", "alts": ["Bhí na faoileáin ag eitilt os cionn an bháid bhig."], "why": "Os cionn takes the genitive: an bháidín."},
-     {"en": "Nobody was minding the children on the beach.", "x": "Ní raibh aon duine ag tabhairt aire do na páistí ar an trá.", "alts": ["Ní raibh duine ar bith ag tabhairt aire do na páistí ar an trá.", "Ní raibh aon duine i bhfeighil na bpáistí ar an trá.", "Ní raibh duine ar bith i bhfeighil na bpáistí ar an trá.", "Ní raibh éinne ag tabhairt aire do na páistí ar an trá."], "why": "Minding: ag tabhairt aire do."},
-     {"en": "Because of that, the crew stayed at home.", "x": "Dá bharr sin, d'fhan an criú sa bhaile.", "alts": ["D'fhan an criú sa bhaile dá bharr sin.", "Mar gheall air sin, d'fhan an criú sa bhaile.", "D'fhan an criú sa bhaile mar gheall air sin.", "Dá bhrí sin, d'fhan an criú sa bhaile."], "why": "Because of that: dá bharr sin."},
-     {"en": "Somebody ran after me across the sand.", "x": "Rith duine éigin i mo dhiaidh trasna an ghainimh.", "alts": ["Rith duine éigin trasna an ghainimh i mo dhiaidh.", "Rith duine i mo dhiaidh trasna an ghainimh."], "why": "After me: i mo dhiaidh. Gaineamh becomes gainimh."},
-     {"en": "Avoid that path, because the cliff isn't safe after the rain.", "x": "Seachain an cosán sin, mar níl an aill sábháilte tar éis na báistí.", "alts": ["Seachain an cosán sin, mar níl an aill sábháilte i ndiaidh na báistí.", "Seachain an cosán sin, mar ní bhíonn an aill sábháilte tar éis na báistí.", "Seachain an cosán sin, mar ní bhíonn an aill sábháilte i ndiaidh na báistí.", "Seachain an cosán sin, mar níl an aill slán tar éis na báistí.", "Seachnaígí an cosán sin, mar níl an aill sábháilte tar éis na báistí."], "why": "After the rain: tar éis na báistí."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Tá gluaisteán nua os comhair an teach.", "x": "Tá gluaisteán nua os comhair an tí.", "en": "There is a new car in front of the house.", "why": "Os comhair takes the genitive: an tí."},
-     {"bad": "D'fhanamar istigh mar gheall an aimsir.", "x": "D'fhanamar istigh mar gheall ar an aimsir.", "alts": ["D'fhanamar istigh de bharr na haimsire."], "en": "We stayed in because of the weather.", "why": "Mar gheall needs ar."},
-     {"bad": "Tháinig Eoin isteach tar éis mé.", "x": "Tháinig Eoin isteach i mo dhiaidh.", "en": "Eoin came in after me.", "why": "Tar éis has no form with mé."},
-     {"bad": "Bhí bean ard ina suí os comhair mé.", "x": "Bhí bean ard ina suí os mo chomhair.", "en": "A tall woman was sitting in front of me.", "why": "The possessive goes inside."},
-     {"bad": "Chuamar trasna an abhainn i mbáidín.", "x": "Chuamar trasna na habhann i mbáidín.", "en": "We crossed the river in a small boat.", "why": "Trasna takes the genitive: na habhann."},
-     {"bad": "Chuaigh sí go dtí na Fraince.", "x": "Chuaigh sí go dtí an Fhrainc.", "alts": ["Chuaigh sí chun na Fraince."], "en": "She went to France.", "why": "Go dtí doesn't take the genitive."},
-     {"bad": "Tá na faoileáin suas ar bharr na haille.", "x": "Tá na faoileáin thuas ar bharr na haille.", "en": "The gulls are up on top of the cliff.", "why": "Being up there is thuas."},
-     {"bad": "Tá an t-inneall briste, agus tá Eoin ag deisiú é.", "x": "Tá an t-inneall briste, agus tá Eoin á dheisiú.", "alts": ["Tá an t-inneall briste, agus tá sé á dheisiú ag Eoin."], "en": "The engine is broken, and Eoin is mending it.", "why": "Mending it: á dheisiú."},
-     {"bad": "Bhí mé ag fanacht an bus ar feadh uair an chloig.", "x": "Bhí mé ag fanacht leis an mbus ar feadh uair an chloig.", "alts": ["Bhí mé ag fanacht leis an bhus ar feadh uair an chloig."], "en": "I was waiting for the bus for an hour.", "why": "To wait for: fan le."},
-     {"bad": "Cuir ar do chrios sábhála.", "x": "Cuir ort do chrios sábhála.", "alts": ["Cuir do chrios sábhála ort."], "en": "Put on your seat belt.", "why": "Put on you: cuir ort."},
-     {"bad": "Tá deireadh an bóthar faoi uisce.", "x": "Tá deireadh an bhóthair faoi uisce.", "en": "The end of the road is under water.", "why": "Bóthar becomes bóthair, with séimhiú."},
-     {"bad": "Stop sé chun an ticéad ceannach.", "x": "Stop sé chun an ticéad a cheannach.", "alts": ["Stop sé chun an ticéid a cheannach."], "en": "He stopped to buy the ticket.", "why": "Chun + object + a + verbal noun."}
-    ]},
-    {"kind": "personal", "title": "A journey", "items": [
-     {"prompt": "Write four or five sentences about a journey that went wrong: where you were going, what happened, why, and what you did after that.", "checks": [
-      {"label": "At least four sentences", "type": "minSentences", "n": 4},
-      {"label": "A reason: de bharr, mar gheall ar, or mar", "type": "regex", "pattern": "de bharr|mar gheall|dá bharr|\\bmar\\b"},
-      {"label": "What happened after that", "type": "regex", "pattern": "ina dhiaidh|i ndiaidh|tar éis|ansin|sa deireadh|faoi dheireadh"},
-      {"label": "One more preposition of two words", "type": "regex", "pattern": "os c[io]|os (mo|a|ár) |i rith|le linn|in aghaidh|i gcoinne|in ainneoin|i lár|i measc|le hais|ar chúl|ar feadh|trasna|timpeall"}
-     ], "model": "Bhí mé ag dul go Corcaigh ar an traein le mo dheartháir. Stop an traein i lár portaigh mar gheall ar an sneachta. D'fhanamar ann ar feadh trí uair an chloig, agus ní raibh aon rud le hithe againn. Ina dhiaidh sin shiúil na paisinéirí go léir in aghaidh na gaoithe go dtí an sráidbhaile. Chaitheamar an oíche cois tine i halla na scoile."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "after me",
+       "options": [
+        "tar éis mé",
+        "i mo dhiaidh",
+        "i ndiaidh mé"
+       ],
+       "answer": 1,
+       "why": "The possessive goes inside: i mo dhiaidh."
+      },
+      {
+       "q": "in front of her",
+       "options": [
+        "os a chomhair",
+        "os comhair í",
+        "os a comhair"
+       ],
+       "answer": 2,
+       "why": "A for her doesn't change comhair."
+      },
+      {
+       "q": "against me",
+       "options": [
+        "i m'aghaidh",
+        "in aghaidh mé",
+        "in aghaidh orm"
+       ],
+       "answer": 0,
+       "why": "Mo becomes m' before a vowel."
+      },
+      {
+       "q": "She spoke on our behalf.",
+       "options": [
+        "Labhair sí ar son sinn.",
+        "Labhair sí ar ár son.",
+        "Labhair sí ar ár shon."
+       ],
+       "answer": 1,
+       "why": "Ár goes inside, and s takes no urú."
+      },
+      {
+       "q": "Sheas sé os a comhair. Where did he stand?",
+       "options": [
+        "in front of him",
+        "in front of her",
+        "in front of them"
+       ],
+       "answer": 1,
+       "why": "No change after a: her."
+      },
+      {
+       "q": "Chuaigh na páistí ina ndiaidh. Who did the children go after?",
+       "options": [
+        "him",
+        "her",
+        "them"
+       ],
+       "answer": 2,
+       "why": "Urú after a: them."
+      },
+      {
+       "q": "because of that",
+       "options": [
+        "dá bharr sin",
+        "de bharr é sin",
+        "dá sin bharr"
+       ],
+       "answer": 0,
+       "why": "De + a is dá, then bharr and sin."
+      },
+      {
+       "q": "above him",
+       "options": [
+        "os a cionn",
+        "os cionn é",
+        "os a chionn"
+       ],
+       "answer": 2,
+       "why": "A for him puts séimhiú on cionn."
+      },
+      {
+       "q": "Colm says: Breathnaigh! What does he want you to do?",
+       "options": [
+        "look",
+        "listen",
+        "wait"
+       ],
+       "answer": 0,
+       "why": "Breathnaigh is féach, look."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "With a pronoun",
+     "help": "Put the words in brackets in the right form.",
+     "items": [
+      {
+       "q": "Rith an madra ___. (i ndiaidh + me)",
+       "x": "i mo dhiaidh",
+       "en": "The dog ran after me.",
+       "why": "Mo puts séimhiú on diaidh."
+      },
+      {
+       "q": "Shuigh sí ___. (os comhair + him)",
+       "x": "os a chomhair",
+       "en": "She sat in front of him.",
+       "why": "A for him puts séimhiú on comhair."
+      },
+      {
+       "q": "Bhí faoileán mór ___. (os cionn + us)",
+       "x": "os ár gcionn",
+       "en": "There was a big gull above us.",
+       "why": "Ár puts urú on cionn."
+      },
+      {
+       "q": "Labhair Máire ___. (ar son + them)",
+       "x": "ar a son",
+       "en": "Máire spoke on their behalf.",
+       "why": "A for them puts urú, but s doesn't take it."
+      },
+      {
+       "q": "Vótáil siad ___. (i gcoinne + me)",
+       "x": "i mo choinne",
+       "en": "They voted against me.",
+       "why": "Mo puts séimhiú on coinne."
+      },
+      {
+       "q": "D'fhág Nóra a mála, agus rith Seán ___. (i ndiaidh + her)",
+       "x": "ina diaidh",
+       "en": "Nóra left her bag, and Seán ran after her.",
+       "why": "A for her doesn't change diaidh."
+      },
+      {
+       "q": "Bhí an ghaoth ___. (in aghaidh + us)",
+       "x": "inár n-aghaidh",
+       "en": "The wind was against us.",
+       "why": "Ár puts n- before a vowel."
+      },
+      {
+       "q": "Tá strainséir ___. (i measc + us)",
+       "x": "inár measc",
+       "en": "There is a stranger among us.",
+       "why": "I + ár is inár. M doesn't change."
+      },
+      {
+       "q": "Tá an aill ___. (os comhair + you, one person)",
+       "x": "os do chomhair",
+       "en": "The cliff is in front of you.",
+       "why": "Do puts séimhiú on comhair."
+      },
+      {
+       "q": "Chuaigh Liam amach, agus chuaigh Nina ___. (i ndiaidh + him)",
+       "x": "ina dhiaidh",
+       "en": "Liam went out, and Nina went after him.",
+       "why": "A for him puts séimhiú on diaidh."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Sentences to translate",
+     "items": [
+      {
+       "en": "The seal was staring at us from the rock in front of us.",
+       "x": "Bhí an rón ag stánadh orainn ón gcarraig os ár gcomhair.",
+       "alts": [
+        "Bhí an rón ag stánadh orainn ón charraig os ár gcomhair.",
+        "Bhí an rón ag stánadh orainn ón gcarraig a bhí os ár gcomhair.",
+        "Bhí an rón ag stánadh orainn ón gcarraig os ár gcomhair amach."
+       ],
+       "why": "To stare at: stán ar. In front of us: os ár gcomhair."
+      },
+      {
+       "en": "After that we had to hurry.",
+       "x": "Ina dhiaidh sin bhí orainn brostú.",
+       "alts": [
+        "Bhí orainn brostú ina dhiaidh sin.",
+        "Ina dhiaidh sin b'éigean dúinn brostú.",
+        "Ina dhiaidh sin bhí orainn deifir a dhéanamh.",
+        "Tar éis sin bhí orainn brostú.",
+        "Bhí orainn brostú tar éis sin.",
+        "Bhí orainn brostú i ndiaidh sin.",
+        "I ndiaidh sin bhí orainn brostú."
+       ],
+       "why": "Ina dhiaidh sin means after that."
+      },
+      {
+       "en": "The council voted against us, but the school supported us.",
+       "x": "Vótáil an chomhairle inár gcoinne, ach thacaigh an scoil linn.",
+       "alts": [
+        "Vótáil an chomhairle inár n-aghaidh, ach thacaigh an scoil linn.",
+        "Vótáil an chomhairle inár gcoinne, ach bhí an scoil ag tacú linn.",
+        "Vótáil an chomhairle inár n-aghaidh, ach bhí an scoil ag tacú linn.",
+        "Vótáil an chomhairle inár gcoinne, ach thug an scoil tacaíocht dúinn."
+       ],
+       "why": "Against us: inár gcoinne. To support: tacú le."
+      },
+      {
+       "en": "The gulls were flying above the small boat.",
+       "x": "Bhí na faoileáin ag eitilt os cionn an bháidín.",
+       "alts": [
+        "Bhí na faoileáin ag eitilt os cionn an bháid bhig."
+       ],
+       "why": "Os cionn takes the genitive: an bháidín."
+      },
+      {
+       "en": "Nobody was minding the children on the beach.",
+       "x": "Ní raibh aon duine ag tabhairt aire do na páistí ar an trá.",
+       "alts": [
+        "Ní raibh duine ar bith ag tabhairt aire do na páistí ar an trá.",
+        "Ní raibh aon duine i bhfeighil na bpáistí ar an trá.",
+        "Ní raibh duine ar bith i bhfeighil na bpáistí ar an trá.",
+        "Ní raibh éinne ag tabhairt aire do na páistí ar an trá."
+       ],
+       "why": "Ag tabhairt aire do means minding."
+      },
+      {
+       "en": "Because of that, the crew stayed at home.",
+       "x": "Dá bharr sin, d'fhan an criú sa bhaile.",
+       "alts": [
+        "D'fhan an criú sa bhaile dá bharr sin.",
+        "Mar gheall air sin, d'fhan an criú sa bhaile.",
+        "D'fhan an criú sa bhaile mar gheall air sin.",
+        "Dá bhrí sin, d'fhan an criú sa bhaile."
+       ],
+       "why": "Because of that: dá bharr sin."
+      },
+      {
+       "en": "Somebody ran after me across the sand.",
+       "x": "Rith duine éigin i mo dhiaidh trasna an ghainimh.",
+       "alts": [
+        "Rith duine éigin trasna an ghainimh i mo dhiaidh.",
+        "Rith duine i mo dhiaidh trasna an ghainimh."
+       ],
+       "why": "After me: i mo dhiaidh. Gaineamh becomes gainimh."
+      },
+      {
+       "en": "Avoid that path, because the cliff isn't safe after the rain.",
+       "x": "Seachain an cosán sin, mar níl an aill sábháilte tar éis na báistí.",
+       "alts": [
+        "Seachain an cosán sin, mar níl an aill sábháilte i ndiaidh na báistí.",
+        "Seachain an cosán sin, mar ní bhíonn an aill sábháilte tar éis na báistí.",
+        "Seachain an cosán sin, mar ní bhíonn an aill sábháilte i ndiaidh na báistí.",
+        "Seachain an cosán sin, mar níl an aill slán tar éis na báistí.",
+        "Seachnaígí an cosán sin, mar níl an aill sábháilte tar éis na báistí."
+       ],
+       "why": "After the rain: tar éis na báistí."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Tá gluaisteán nua os comhair an teach.",
+       "x": "Tá gluaisteán nua os comhair an tí.",
+       "en": "There is a new car in front of the house.",
+       "why": "Os comhair takes the genitive: an tí."
+      },
+      {
+       "bad": "D'fhanamar istigh mar gheall an aimsir.",
+       "x": "D'fhanamar istigh mar gheall ar an aimsir.",
+       "alts": [
+        "D'fhanamar istigh de bharr na haimsire."
+       ],
+       "en": "We stayed in because of the weather.",
+       "why": "Mar gheall needs ar."
+      },
+      {
+       "bad": "Tháinig Eoin isteach tar éis mé.",
+       "x": "Tháinig Eoin isteach i mo dhiaidh.",
+       "en": "Eoin came in after me.",
+       "why": "Tar éis has no form with mé."
+      },
+      {
+       "bad": "Bhí bean ard ina suí os comhair mé.",
+       "x": "Bhí bean ard ina suí os mo chomhair.",
+       "en": "A tall woman was sitting in front of me.",
+       "why": "The possessive goes inside."
+      },
+      {
+       "bad": "Chuamar trasna an abhainn i mbáidín.",
+       "x": "Chuamar trasna na habhann i mbáidín.",
+       "en": "We crossed the river in a small boat.",
+       "why": "Trasna takes the genitive: na habhann."
+      },
+      {
+       "bad": "Chuaigh sí go dtí na Fraince.",
+       "x": "Chuaigh sí go dtí an Fhrainc.",
+       "alts": [
+        "Chuaigh sí chun na Fraince."
+       ],
+       "en": "She went to France.",
+       "why": "Go dtí doesn't take the genitive."
+      },
+      {
+       "bad": "Tá na faoileáin suas ar bharr na haille.",
+       "x": "Tá na faoileáin thuas ar bharr na haille.",
+       "en": "The gulls are up on top of the cliff.",
+       "why": "Being up there is thuas."
+      },
+      {
+       "bad": "Tá an t-inneall briste, agus tá Eoin ag deisiú é.",
+       "x": "Tá an t-inneall briste, agus tá Eoin á dheisiú.",
+       "alts": [
+        "Tá an t-inneall briste, agus tá sé á dheisiú ag Eoin."
+       ],
+       "en": "The engine is broken, and Eoin is mending it.",
+       "why": "Á dheisiú means mending it."
+      },
+      {
+       "bad": "Bhí mé ag fanacht an bus ar feadh uair an chloig.",
+       "x": "Bhí mé ag fanacht leis an mbus ar feadh uair an chloig.",
+       "alts": [
+        "Bhí mé ag fanacht leis an bhus ar feadh uair an chloig."
+       ],
+       "en": "I was waiting for the bus for an hour.",
+       "why": "Fan le means to wait for."
+      },
+      {
+       "bad": "Cuir ar do chrios sábhála.",
+       "x": "Cuir ort do chrios sábhála.",
+       "alts": [
+        "Cuir do chrios sábhála ort."
+       ],
+       "en": "Put on your seat belt.",
+       "why": "Cuir ort means put on you."
+      },
+      {
+       "bad": "Tá deireadh an bóthar faoi uisce.",
+       "x": "Tá deireadh an bhóthair faoi uisce.",
+       "en": "The end of the road is under water.",
+       "why": "Bóthar becomes bóthair, with séimhiú."
+      },
+      {
+       "bad": "Stop sé chun an ticéad ceannach.",
+       "x": "Stop sé chun an ticéad a cheannach.",
+       "alts": [
+        "Stop sé chun an ticéid a cheannach."
+       ],
+       "en": "He stopped to buy the ticket.",
+       "why": "Chun + object + a + verbal noun."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "A journey",
+     "items": [
+      {
+       "prompt": "Write four or five sentences about a journey that went wrong: where you were going, what happened, why, and what you did after that.",
+       "checks": [
+        {
+         "label": "At least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "A reason: de bharr, mar gheall ar, or mar",
+         "type": "regex",
+         "pattern": "de bharr|mar gheall|dá bharr|\\bmar\\b"
+        },
+        {
+         "label": "What happened after that",
+         "type": "regex",
+         "pattern": "ina dhiaidh|i ndiaidh|tar éis|ansin|sa deireadh|faoi dheireadh"
+        },
+        {
+         "label": "One more preposition of two words",
+         "type": "regex",
+         "pattern": "os c[io]|os (mo|a|ár) |i rith|le linn|in aghaidh|i gcoinne|in ainneoin|i lár|i measc|le hais|ar chúl|ar feadh|trasna|timpeall"
+        }
+       ],
+       "model": "Bhí mé ag dul go Corcaigh ar an traein le mo dheartháir. Stop an traein i lár portaigh mar gheall ar an sneachta. D'fhanamar ann ar feadh trí uair an chloig, agus ní raibh aon rud le hithe againn. Ina dhiaidh sin shiúil na paisinéirí go léir in aghaidh na gaoithe go dtí an sráidbhaile. Chaitheamar an oíche cois tine i halla na scoile."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -472,95 +2075,394 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "Níl aon bhus go dtí an Cheathrú Rua i lár na seachtaine.", "en": "There is no bus to An Cheathrú Rua in the middle of the week."},
-     {"x": "Mar sin d'fhág Eoin Róisín le Nóra ar a lá saor, agus thiomáin sé féin agus Nina siar ina sheancharr.", "en": "So on his free day Eoin left Róisín with Nóra, and he and Nina drove west in his old car."},
-     {"x": "Bhí an taifeadán i mála Nina, agus bhí cárta poist Choilm ina lámh aici.", "en": "The recorder was in Nina's bag, and she had Colm's postcard in her hand."},
-     {"x": "Thart ar a deich a chlog, i lár an phortaigh, theip ar an inneall.", "en": "Around ten o'clock, in the middle of the bog, the engine failed."},
-     {"x": "An bhfuil peitreal ann?", "en": "Is there petrol in it?", "s": "Nina"},
-     {"x": "Tá, ach tá an t-inneall beagnach chomh sean liomsa.", "en": "There is, but the engine is almost as old as I am.", "s": "Eoin"},
-     {"x": "D'fhéach Nina ar gach taobh.", "en": "Nina looked on every side."},
-     {"x": "Ní raibh teach ná duine os a comhair, ach caora amháin i lár an bhóthair.", "en": "There was neither a house nor a person in front of her, only one sheep in the middle of the road."},
-     {"x": "Ar a laghad níl aon trácht ann.", "en": "At least there's no traffic.", "s": "Eoin"}
+     {
+      "x": "Níl aon bhus go dtí an Cheathrú Rua i lár na seachtaine.",
+      "en": "There is no bus to An Cheathrú Rua in the middle of the week."
+     },
+     {
+      "x": "Mar sin d'fhág Eoin Róisín le Nóra ar a lá saor, agus thiomáin sé féin agus Nina siar ina sheancharr.",
+      "en": "So on his free day Eoin left Róisín with Nóra, and he and Nina drove west in his old car."
+     },
+     {
+      "x": "Bhí an taifeadán i mála Nina, agus bhí cárta poist Choilm ina lámh aici.",
+      "en": "The recorder was in Nina's bag, and she had Colm's postcard in her hand."
+     },
+     {
+      "x": "Thart ar a deich a chlog, i lár an phortaigh, theip ar an inneall.",
+      "en": "Around ten o'clock, in the middle of the bog, the engine failed."
+     },
+     {
+      "x": "An bhfuil peitreal ann?",
+      "en": "Is there petrol in it?",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá, ach tá an t-inneall beagnach chomh sean liomsa.",
+      "en": "There is, but the engine is almost as old as I am.",
+      "s": "Eoin"
+     },
+     {
+      "x": "D'fhéach Nina ar gach taobh.",
+      "en": "Nina looked on every side."
+     },
+     {
+      "x": "Ní raibh teach ná duine os a comhair, ach caora amháin i lár an bhóthair.",
+      "en": "There was neither a house nor a person in front of her, only one sheep in the middle of the road."
+     },
+     {
+      "x": "Ar a laghad níl aon trácht ann.",
+      "en": "At least there's no traffic.",
+      "s": "Eoin"
+     }
     ],
     [
-     {"x": "Shiúil siad in aghaidh na gaoithe ar feadh uair an chloig.", "en": "They walked against the wind for an hour."},
-     {"x": "De bharr na gaoithe níor chuala siad an veain ag teacht ina ndiaidh.", "en": "Because of the wind they didn't hear the van coming after them."},
-     {"x": "D'oscail an tiománaí an fhuinneog, go mall.", "en": "The driver opened the window, slowly."},
-     {"x": "Breathnaigh, dhá rón ar an bportach.", "en": "Look, two seals on the bog.", "s": "Colm"},
-     {"x": "Dia duit. An bhfuil tú ag dul go dtí an Cheathrú Rua?", "en": "Hello. Are you going to An Cheathrú Rua?", "s": "Eoin"},
-     {"x": "Bím ag dul ann chuile lá. Níl ach bóthar amháin ann.", "en": "I go there every day. There's only one road.", "s": "Colm"},
-     {"x": "Shuigh siad isteach in aice leis, agus níor labhair aon duine ar feadh tamaill.", "en": "They sat in beside him, and nobody spoke for a while."},
-     {"x": "Táimid ag dul chuig Colm Mac Donncha.", "en": "We're going to see Colm Mac Donncha.", "s": "Nina"},
-     {"x": "An bhfuil aithne agat air?", "en": "Do you know him?", "s": "Nina"},
-     {"x": "Tá, le cúig bliana is seasca.", "en": "I do, for sixty five years.", "s": "Colm"}
+     {
+      "x": "Shiúil siad in aghaidh na gaoithe ar feadh uair an chloig.",
+      "en": "They walked against the wind for an hour."
+     },
+     {
+      "x": "De bharr na gaoithe níor chuala siad an veain ag teacht ina ndiaidh.",
+      "en": "Because of the wind they didn't hear the van coming after them."
+     },
+     {
+      "x": "D'oscail an tiománaí an fhuinneog, go mall.",
+      "en": "The driver opened the window, slowly."
+     },
+     {
+      "x": "Breathnaigh, dhá rón ar an bportach.",
+      "en": "Look, two seals on the bog.",
+      "s": "Colm"
+     },
+     {
+      "x": "Dia duit. An bhfuil tú ag dul go dtí an Cheathrú Rua?",
+      "en": "Hello. Are you going to An Cheathrú Rua?",
+      "s": "Eoin"
+     },
+     {
+      "x": "Bím ag dul ann chuile lá. Níl ach bóthar amháin ann.",
+      "en": "I go there every day. There's only one road.",
+      "s": "Colm"
+     },
+     {
+      "x": "Shuigh siad isteach in aice leis, agus níor labhair aon duine ar feadh tamaill.",
+      "en": "They sat in beside him, and nobody spoke for a while."
+     },
+     {
+      "x": "Táimid ag dul chuig Colm Mac Donncha.",
+      "en": "We're going to see Colm Mac Donncha.",
+      "s": "Nina"
+     },
+     {
+      "x": "An bhfuil aithne agat air?",
+      "en": "Do you know him?",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá, le cúig bliana is seasca.",
+      "en": "I do, for sixty-five years.",
+      "s": "Colm"
+     }
     ],
     [
-     {"x": "Bhí bád nua os comhair an tí, le hais na farraige, agus ní raibh ach taobh amháin péinteáilte.", "en": "There was a new boat in front of the house, beside the sea, and only one side was painted."},
-     {"x": "Sa chistin chuir Nina an taifeadán ar an mbord.", "en": "In the kitchen Nina put the recorder on the table."},
-     {"x": "Céard é sin?", "en": "What's that?", "s": "Colm"},
-     {"x": "Taifeadán. Ba mhaith liom do líne a thaifeadadh, más maith leat.", "en": "A recorder. I'd like to record your line, if you like.", "s": "Nina"},
-     {"x": "Ní chanaim do mheaisín.", "en": "I don't sing for a machine.", "s": "Colm"},
-     {"x": "Chan m'athair do mheaisín uair amháin, agus chuaigh an téip amú.", "en": "My father sang for a machine once, and the tape got lost.", "s": "Colm"},
-     {"x": "Chuir Nina an taifeadán ar ais sa mhála.", "en": "Nina put the recorder back in the bag."},
-     {"x": "An féidir libh péinteáil?", "en": "Can you paint?", "s": "Colm"},
-     {"x": "Chaith siad an lá ag péinteáil an bháid, Eoin ar chúl agus Nina chun tosaigh.", "en": "They spent the day painting the boat, Eoin at the back and Nina at the front."},
-     {"x": "Bhí faoileáin ag eitilt os a gcionn i rith an ama.", "en": "Gulls were flying above them all the time."},
-     {"x": "Tráthnóna tháinig rón aníos as an uisce os a gcomhair, agus stán sé ar Nina.", "en": "In the afternoon a seal came up out of the water in front of them, and it stared at Nina."},
-     {"x": "Ní chanann seisean do mheaisín ach an oiread.", "en": "He doesn't sing for a machine either.", "s": "Colm"}
+     {
+      "x": "Bhí bád nua os comhair an tí, le hais na farraige, agus ní raibh ach taobh amháin péinteáilte.",
+      "en": "There was a new boat in front of the house, beside the sea, and only one side was painted."
+     },
+     {
+      "x": "Sa chistin chuir Nina an taifeadán ar an mbord.",
+      "en": "In the kitchen Nina put the recorder on the table."
+     },
+     {
+      "x": "Céard é sin?",
+      "en": "What's that?",
+      "s": "Colm"
+     },
+     {
+      "x": "Taifeadán. Ba mhaith liom do líne a thaifeadadh, más maith leat.",
+      "en": "A recorder. I'd like to record your line, if you like.",
+      "s": "Nina"
+     },
+     {
+      "x": "Ní chanaim do mheaisín.",
+      "en": "I don't sing for a machine.",
+      "s": "Colm"
+     },
+     {
+      "x": "Chan m'athair do mheaisín uair amháin, agus chuaigh an téip amú.",
+      "en": "My father sang for a machine once, and the tape got lost.",
+      "s": "Colm"
+     },
+     {
+      "x": "Chuir Nina an taifeadán ar ais sa mhála.",
+      "en": "Nina put the recorder back in the bag."
+     },
+     {
+      "x": "An féidir libh péinteáil?",
+      "en": "Can you paint?",
+      "s": "Colm"
+     },
+     {
+      "x": "Chaith siad an lá ag péinteáil an bháid, Eoin ar chúl agus Nina chun tosaigh.",
+      "en": "They spent the day painting the boat, Eoin at the back and Nina at the front."
+     },
+     {
+      "x": "Bhí faoileáin ag eitilt os a gcionn i rith an ama.",
+      "en": "Gulls were flying above them all the time."
+     },
+     {
+      "x": "Tráthnóna tháinig rón aníos as an uisce os a gcomhair, agus stán sé ar Nina.",
+      "en": "In the afternoon a seal came up out of the water in front of them, and it stared at Nina."
+     },
+     {
+      "x": "Ní chanann seisean do mheaisín ach an oiread.",
+      "en": "He doesn't sing for a machine either.",
+      "s": "Colm"
+     }
     ],
     [
-     {"x": "I ndiaidh an tsuipéir shuigh siad cois tine.", "en": "After supper they sat by the fire."},
-     {"x": "Níor iarr Nina aon rud ar Cholm.", "en": "Nina didn't ask Colm for anything."},
-     {"x": "Sa deireadh dhún sé a shúile, chuir sé a dhá lámh ar an mbord, agus chan sé trasna an bhoird chucu.", "en": "In the end he closed his eyes, put his two hands on the table, and sang to them across the table."},
-     {"x": "Chan sé an chéad véarsa agus an dara véarsa, go mall agus gan aon rud a rá eatarthu.", "en": "He sang the first verse and the second verse, slowly and without saying anything between them."},
-     {"x": "Ansin ní raibh poll ar bith ann.", "en": "Then there was no hole at all."},
-     {"x": "Má imíonn sé uait le breacadh an lae.", "en": "If he goes from you at break of day.", "s": "Colm"},
-     {"x": "D'oscail Colm a shúile.", "en": "Colm opened his eyes."},
-     {"x": "Agus ina dhiaidh sin?", "en": "And after that?", "s": "Nina"},
-     {"x": "In ainneoin gach ruda, níl níos mó ná sin agam.", "en": "In spite of everything, I have no more than that.", "s": "Colm"},
-     {"x": "Fuair m'athair an líne i halla damhsa i Londain, ó altra óg as Corca Dhuibhne.", "en": "My father got the line in a dance hall in London, from a young nurse from Corca Dhuibhne.", "s": "Colm"},
-     {"x": "Rinne siad damhsa amháin, agus thug sí líne amháin dó.", "en": "They did one dance, and she gave him one line.", "s": "Colm"},
-     {"x": "Cén t-ainm a bhí uirthi?", "en": "What was her name?", "s": "Nina"},
-     {"x": "Eibhlín. Ní bhfuair sé a sloinne.", "en": "Eibhlín. He didn't get her surname.", "s": "Colm"}
+     {
+      "x": "I ndiaidh an tsuipéir shuigh siad cois tine.",
+      "en": "After supper they sat by the fire."
+     },
+     {
+      "x": "Níor iarr Nina aon rud ar Cholm.",
+      "en": "Nina didn't ask Colm for anything."
+     },
+     {
+      "x": "Sa deireadh dhún sé a shúile, chuir sé a dhá lámh ar an mbord, agus chan sé trasna an bhoird chucu.",
+      "en": "In the end he closed his eyes, put his two hands on the table, and sang to them across the table."
+     },
+     {
+      "x": "Chan sé an chéad véarsa agus an dara véarsa, go mall agus gan aon rud a rá eatarthu.",
+      "en": "He sang the first verse and the second verse, slowly and without saying anything between them."
+     },
+     {
+      "x": "Ansin ní raibh poll ar bith ann.",
+      "en": "Then there was no hole at all."
+     },
+     {
+      "x": "Má imíonn sé uait le breacadh an lae.",
+      "en": "If he goes from you at break of day.",
+      "s": "Colm"
+     },
+     {
+      "x": "D'oscail Colm a shúile.",
+      "en": "Colm opened his eyes."
+     },
+     {
+      "x": "Agus ina dhiaidh sin?",
+      "en": "And after that?",
+      "s": "Nina"
+     },
+     {
+      "x": "In ainneoin gach ruda, níl níos mó ná sin agam.",
+      "en": "In spite of everything, I have no more than that.",
+      "s": "Colm"
+     },
+     {
+      "x": "Fuair m'athair an líne i halla damhsa i Londain, ó altra óg as Corca Dhuibhne.",
+      "en": "My father got the line in a dance hall in London, from a young nurse from Corca Dhuibhne.",
+      "s": "Colm"
+     },
+     {
+      "x": "Rinne siad damhsa amháin, agus thug sí líne amháin dó.",
+      "en": "They did one dance, and she gave him one line.",
+      "s": "Colm"
+     },
+     {
+      "x": "Cén t-ainm a bhí uirthi?",
+      "en": "What was her name?",
+      "s": "Nina"
+     },
+     {
+      "x": "Eibhlín. Ní bhfuair sé a sloinne.",
+      "en": "Eibhlín. He didn't get her surname.",
+      "s": "Colm"
+     }
     ],
     [
-     {"x": "Thug Colm ar ais chuig an gcarr iad, agus dheisigh sé an t-inneall le píosa rópa.", "en": "Colm brought them back to the car, and he mended the engine with a piece of rope."},
-     {"x": "Beidh sé sin ceart go ceann míosa.", "en": "That will be all right for a month.", "s": "Colm"},
-     {"x": "Bhí an bóthar dorcha, agus bhí Eoin ina thost ar feadh i bhfad.", "en": "The road was dark, and Eoin was silent for a long time."},
-     {"x": "Cad atá ort?", "en": "What's wrong with you?", "s": "Nina"},
-     {"x": "Is as Corcaigh mé, ach is as Corca Dhuibhne muintir mo mháthar.", "en": "I'm from Cork, but my mother's people are from Corca Dhuibhne.", "s": "Eoin"},
-     {"x": "Tá aintín mo mháthar ina cónaí i nDún Chaoin fós, agus bhí sí ina haltra i Londain fadó.", "en": "My mother's aunt still lives in Dún Chaoin, and she was a nurse in London long ago.", "s": "Eoin"},
-     {"x": "Stad Nina den scríobh.", "en": "Nina stopped writing."},
-     {"x": "Agus cad is ainm di?", "en": "And what is her name?", "s": "Nina"},
-     {"x": "Eibhlín.", "en": "Eibhlín.", "s": "Eoin"}
+     {
+      "x": "Thug Colm ar ais chuig an gcarr iad, agus dheisigh sé an t-inneall le píosa rópa.",
+      "en": "Colm brought them back to the car, and he mended the engine with a piece of rope."
+     },
+     {
+      "x": "Beidh sé sin ceart go ceann míosa.",
+      "en": "That will be all right for a month.",
+      "s": "Colm"
+     },
+     {
+      "x": "Bhí an bóthar dorcha, agus bhí Eoin ina thost ar feadh i bhfad.",
+      "en": "The road was dark, and Eoin was silent for a long time."
+     },
+     {
+      "x": "Cad atá ort?",
+      "en": "What's wrong with you?",
+      "s": "Nina"
+     },
+     {
+      "x": "Is as Corcaigh mé, ach is as Corca Dhuibhne muintir mo mháthar.",
+      "en": "I'm from Cork, but my mother's people are from Corca Dhuibhne.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Tá aintín mo mháthar ina cónaí i nDún Chaoin fós, agus bhí sí ina haltra i Londain fadó.",
+      "en": "My mother's aunt still lives in Dún Chaoin, and she was a nurse in London long ago.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Stad Nina den scríobh.",
+      "en": "Nina stopped writing."
+     },
+     {
+      "x": "Agus cad is ainm di?",
+      "en": "And what is her name?",
+      "s": "Nina"
+     },
+     {
+      "x": "Eibhlín.",
+      "en": "Eibhlín.",
+      "s": "Eoin"
+     }
     ]
    ],
    "gloss": [
-    {"x": "siar", "en": "west, westwards"},
-    {"x": "beagnach", "en": "almost"},
-    {"x": "ná", "en": "nor"},
-    {"x": "caora", "en": "sheep"},
-    {"x": "breathnaigh (Conamara)", "en": "look (standard: féach)"},
-    {"x": "chuile lá (Conamara)", "en": "every day (standard: gach lá)"},
-    {"x": "céard (Conamara)", "en": "what (standard: cad)"},
-    {"x": "aithne a bheith agat ar", "en": "to know (a person)"},
-    {"x": "péinteáilte", "en": "painted"},
-    {"x": "canaim, chan", "en": "I sing, sang"},
-    {"x": "téip", "en": "tape"},
-    {"x": "ach an oiread", "en": "either"},
-    {"x": "ar a laghad", "en": "at least"},
-    {"x": "le breacadh an lae", "en": "at break of day"},
-    {"x": "stad den scríobh", "en": "stopped writing"}
+    {
+     "x": "siar",
+     "en": "west, westwards"
+    },
+    {
+     "x": "beagnach",
+     "en": "almost"
+    },
+    {
+     "x": "ná",
+     "en": "nor"
+    },
+    {
+     "x": "caora",
+     "en": "sheep"
+    },
+    {
+     "x": "breathnaigh (Conamara)",
+     "en": "look (standard: féach)"
+    },
+    {
+     "x": "chuile lá (Conamara)",
+     "en": "every day (standard: gach lá)"
+    },
+    {
+     "x": "céard (Conamara)",
+     "en": "what (standard: cad)"
+    },
+    {
+     "x": "aithne a bheith agat ar",
+     "en": "to know (a person)"
+    },
+    {
+     "x": "péinteáilte",
+     "en": "painted"
+    },
+    {
+     "x": "canaim, chan",
+     "en": "I sing, sang"
+    },
+    {
+     "x": "téip",
+     "en": "tape"
+    },
+    {
+     "x": "ach an oiread",
+     "en": "either"
+    },
+    {
+     "x": "ar a laghad",
+     "en": "at least"
+    },
+    {
+     "x": "le breacadh an lae",
+     "en": "at break of day"
+    },
+    {
+     "x": "stad den scríobh",
+     "en": "stopped writing"
+    }
    ],
    "questions": [
-    {"q": "Why did they go in Eoin's car?", "options": ["the bus was full", "there was no bus that day", "Róisín was going with them"], "answer": 1},
-    {"q": "Why didn't they hear the van?", "options": ["because of the wind", "because of the rain", "because they were talking"], "answer": 0},
-    {"q": "When does Nina meet Colm for the first time?", "options": ["at the door of his house", "in front of the boat", "on the road across the bog"], "answer": 2},
-    {"q": "Why won't Colm sing for a machine?", "options": ["he is ashamed of his voice", "his father's tape was lost", "he wants money for it"], "answer": 1},
-    {"q": "What did Nina and Eoin do all day?", "options": ["they painted a boat", "they fished with Colm", "they looked for the tape"], "answer": 0},
-    {"q": "How did Colm's father get the line?", "options": ["from a singer on the radio", "from his own mother", "from a woman at a dance"], "answer": 2},
-    {"q": "What does Eoin understand on the way home?", "options": ["Colm has more lines", "the nurse may be his own relation", "the car won't reach home"], "answer": 1},
-    {"q": "In English: how did Colm mend the engine?", "accept": ["with a piece of rope", "with rope", "with a rope", "a piece of rope", "rope", "he used a piece of rope", "he used rope"]}
+    {
+     "q": "Why did they go in Eoin's car?",
+     "options": [
+      "the bus was full",
+      "there was no bus that day",
+      "Róisín was going with them"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why didn't they hear the van?",
+     "options": [
+      "because of the wind",
+      "because of the rain",
+      "because they were talking"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When does Nina meet Colm for the first time?",
+     "options": [
+      "at the door of his house",
+      "in front of the boat",
+      "on the road across the bog"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why won't Colm sing for a machine?",
+     "options": [
+      "he is ashamed of his voice",
+      "his father's tape was lost",
+      "he wants money for it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Nina and Eoin do all day?",
+     "options": [
+      "they painted a boat",
+      "they fished with Colm",
+      "they looked for the tape"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How did Colm's father get the line?",
+     "options": [
+      "from a singer on the radio",
+      "from his own mother",
+      "from a woman at a dance"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What does Eoin understand on the way home?",
+     "options": [
+      "Colm has more lines",
+      "the nurse may be his own relation",
+      "the car won't reach home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In English: how did Colm mend the engine?",
+     "accept": [
+      "with a piece of rope",
+      "with rope",
+      "with a rope",
+      "a piece of rope",
+      "rope",
+      "he used a piece of rope",
+      "he used rope"
+     ]
+    }
    ]
   }
  ],
@@ -571,57 +2473,217 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "Tá Loch na Carraige i gConamara, i lár an phortaigh.", "en": "Loch na Carraige is in Conamara, in the middle of the bog."},
-     {"x": "Tá an tsiúlóid timpeall an locha ocht gciliméadar ar fad, agus tógann sí trí huaire an chloig.", "en": "The walk around the lake is eight kilometres long, and it takes three hours."},
-     {"x": "Is cosán éasca é, ach bíonn sé fliuch tar éis na báistí.", "en": "It is an easy path, but it is wet after the rain."}
+     {
+      "x": "Tá Loch na Carraige i gConamara, i lár an phortaigh.",
+      "en": "Loch na Carraige is in Conamara, in the middle of the bog."
+     },
+     {
+      "x": "Tá an tsiúlóid timpeall an locha ocht gciliméadar ar fad, agus tógann sí trí huaire an chloig.",
+      "en": "The walk around the lake is eight kilometres long, and it takes three hours."
+     },
+     {
+      "x": "Is cosán éasca é, ach bíonn sé fliuch tar éis na báistí.",
+      "en": "It is an easy path, but it is wet after the rain."
+     }
     ],
     [
-     {"x": "Ag dul ann", "en": "Getting there"},
-     {"x": "Tá páirceáil saor in aisce os comhair an tséipéil.", "en": "There is free parking in front of the church."},
-     {"x": "Stopann bus Gaillimhe taobh amuigh den siopa dhá uair sa lá, ó Luan go Satharn.", "en": "The Galway bus stops outside the shop twice a day, from Monday to Saturday."},
-     {"x": "Más fearr leat rothar, tá rothair le fáil ar cíos i ngaráiste Phádraig Uí Eidhin, trasna an bhóthair ón siopa.", "en": "If you prefer a bicycle, there are bicycles for rent in Pádraig Ó hEidhin's garage, across the road from the shop."}
+     {
+      "x": "Ag dul ann",
+      "en": "Getting there"
+     },
+     {
+      "x": "Tá páirceáil saor in aisce os comhair an tséipéil.",
+      "en": "There is free parking in front of the church."
+     },
+     {
+      "x": "Stopann bus Gaillimhe taobh amuigh den siopa dhá uair sa lá, ó Luan go Satharn.",
+      "en": "The Galway bus stops outside the shop twice a day, from Monday to Saturday."
+     },
+     {
+      "x": "Más fearr leat rothar, tá rothair le fáil ar cíos i ngaráiste Phádraig Uí Eidhin, trasna an bhóthair ón siopa.",
+      "en": "If you prefer a bicycle, there are bicycles for rent in Pádraig Ó hEidhin's garage, across the road from the shop."
+     }
     ],
     [
-     {"x": "An bealach", "en": "The way"},
-     {"x": "Tosaigh ag geata an tséipéil, agus téigh síos an bóithrín chun an locha.", "en": "Start at the gate of the church, and go down the lane to the lake."},
-     {"x": "Cas ar chlé agus lean an cosán le hais an uisce.", "en": "Turn left and follow the path beside the water."},
-     {"x": "I ndiaidh leathuaire feicfidh tú eas ag teacht anuas ó bharr na haille.", "en": "After half an hour you will see a waterfall coming down from the top of the cliff."},
-     {"x": "Os comhair an easa tá carraig mhór, áit bhreá le haghaidh lóin.", "en": "In front of the waterfall there is a big rock, a lovely place for lunch."},
-     {"x": "Ansin téigh trasna na habhann ar an seandroichead.", "en": "Then go across the river on the old bridge."},
-     {"x": "Tá an droichead á dheisiú go ceann míosa, ach tá cead ag coisithe dul trasna.", "en": "The bridge is being repaired for the next month, but pedestrians are allowed to cross it."},
-     {"x": "Ar an taobh eile tá seanchaisleán ar bhruach an locha.", "en": "On the other side there is an old castle on the bank of the lake."},
-     {"x": "Seachain na ballaí: níl siad sábháilte.", "en": "Avoid the walls: they are not safe."},
-     {"x": "Ar chúl an chaisleáin tá cosán trasna an phortaigh.", "en": "Behind the castle there is a path across the bog."},
-     {"x": "Ina dhiaidh sin tá cnoc os do chomhair, agus go minic bíonn an ghaoth i d'aghaidh.", "en": "After that there is a hill in front of you, and often the wind is against you."},
-     {"x": "Ach ó bharr an chnoic feicfidh tú na hoileáin, agus tá an séipéal faoi bhun an chnoic.", "en": "But from the top of the hill you will see the islands, and the church is at the foot of the hill."},
-     {"x": "Sin deireadh an aistir.", "en": "That is the end of the journey."}
+     {
+      "x": "An bealach",
+      "en": "The way"
+     },
+     {
+      "x": "Tosaigh ag geata an tséipéil, agus téigh síos an bóithrín chun an locha.",
+      "en": "Start at the gate of the church, and go down the lane to the lake."
+     },
+     {
+      "x": "Cas ar chlé agus lean an cosán le hais an uisce.",
+      "en": "Turn left and follow the path beside the water."
+     },
+     {
+      "x": "I ndiaidh leathuaire feicfidh tú eas ag teacht anuas ó bharr na haille.",
+      "en": "After half an hour you will see a waterfall coming down from the top of the cliff."
+     },
+     {
+      "x": "Os comhair an easa tá carraig mhór, áit bhreá le haghaidh lóin.",
+      "en": "In front of the waterfall there is a big rock, a lovely place for lunch."
+     },
+     {
+      "x": "Ansin téigh trasna na habhann ar an seandroichead.",
+      "en": "Then go across the river on the old bridge."
+     },
+     {
+      "x": "Tá an droichead á dheisiú go ceann míosa, ach tá cead ag coisithe dul trasna.",
+      "en": "The bridge is being repaired for the next month, but pedestrians are allowed to cross it."
+     },
+     {
+      "x": "Ar an taobh eile tá seanchaisleán ar bhruach an locha.",
+      "en": "On the other side there is an old castle on the bank of the lake."
+     },
+     {
+      "x": "Seachain na ballaí: níl siad sábháilte.",
+      "en": "Avoid the walls: they are not safe."
+     },
+     {
+      "x": "Ar chúl an chaisleáin tá cosán trasna an phortaigh.",
+      "en": "Behind the castle there is a path across the bog."
+     },
+     {
+      "x": "Ina dhiaidh sin tá cnoc os do chomhair, agus go minic bíonn an ghaoth i d'aghaidh.",
+      "en": "After that there is a hill in front of you, and often the wind is against you."
+     },
+     {
+      "x": "Ach ó bharr an chnoic feicfidh tú na hoileáin, agus tá an séipéal faoi bhun an chnoic.",
+      "en": "But from the top of the hill you will see the islands, and the church is at the foot of the hill."
+     },
+     {
+      "x": "Sin deireadh an aistir.",
+      "en": "That is the end of the journey."
+     }
     ],
     [
-     {"x": "Roimh an tsiúlóid", "en": "Before the walk"},
-     {"x": "Caith bróga láidre i rith na bliana, agus tabhair uisce leat.", "en": "Wear strong shoes all year, and bring water with you."},
-     {"x": "Má bhíonn ceo ann, ná téigh trasna an phortaigh: téann daoine amú ann gach bliain.", "en": "If there is fog, don't go across the bog: people get lost there every year."},
-     {"x": "Fill ar an séipéal ar an gcosán cois locha.", "en": "Return to the church on the path beside the lake."},
-     {"x": "Níl cead madra a thabhairt leat mar gheall ar na caoirigh.", "en": "You are not allowed to bring a dog because of the sheep."},
-     {"x": "Níl cead puball a chur suas le hais an uisce ach an oiread.", "en": "You are not allowed to put up a tent beside the water either."},
-     {"x": "Tá daoine áitiúla ag tabhairt aire don chosán seo le blianta, agus níl pá ar bith á fháil acu.", "en": "Local people have been looking after this path for years, and they are not getting any pay."},
-     {"x": "Tá bosca beag ag geata an tséipéil, más maith leat tacú leo.", "en": "There is a small box at the gate of the church, if you would like to support them."}
+     {
+      "x": "Roimh an tsiúlóid",
+      "en": "Before the walk"
+     },
+     {
+      "x": "Caith bróga láidre i rith na bliana, agus tabhair uisce leat.",
+      "en": "Wear strong shoes all year, and bring water with you."
+     },
+     {
+      "x": "Má bhíonn ceo ann, ná téigh trasna an phortaigh: téann daoine amú ann gach bliain.",
+      "en": "If there is fog, don't go across the bog: people get lost there every year."
+     },
+     {
+      "x": "Fill ar an séipéal ar an gcosán cois locha.",
+      "en": "Return to the church on the path beside the lake."
+     },
+     {
+      "x": "Níl cead madra a thabhairt leat mar gheall ar na caoirigh.",
+      "en": "You are not allowed to bring a dog because of the sheep."
+     },
+     {
+      "x": "Níl cead puball a chur suas le hais an uisce ach an oiread.",
+      "en": "You are not allowed to put up a tent beside the water either."
+     },
+     {
+      "x": "Tá daoine áitiúla ag tabhairt aire don chosán seo le blianta, agus níl pá ar bith á fháil acu.",
+      "en": "Local people have been looking after this path for years, and they are not getting any pay."
+     },
+     {
+      "x": "Tá bosca beag ag geata an tséipéil, más maith leat tacú leo.",
+      "en": "There is a small box at the gate of the church, if you would like to support them."
+     }
     ]
    ],
    "gloss": [
-    {"x": "ar fad", "en": "long, in length"},
-    {"x": "bus Gaillimhe", "en": "the Galway bus"},
-    {"x": "caoirigh", "en": "sheep (plural)"},
-    {"x": "ach an oiread", "en": "either"},
-    {"x": "le blianta", "en": "for years"}
+    {
+     "x": "ar fad",
+     "en": "long, in length"
+    },
+    {
+     "x": "bus Gaillimhe",
+     "en": "the Galway bus"
+    },
+    {
+     "x": "caoirigh",
+     "en": "sheep (plural)"
+    },
+    {
+     "x": "ach an oiread",
+     "en": "either"
+    },
+    {
+     "x": "le blianta",
+     "en": "for years"
+    }
    ],
    "questions": [
-    {"q": "Where can you leave a car?", "options": ["in front of the church", "outside the shop", "behind the castle"], "answer": 0},
-    {"q": "What is across the road from the shop?", "options": ["the bus stop", "a garage", "the church"], "answer": 1},
-    {"q": "Who may cross the bridge this month?", "options": ["nobody", "people on bicycles", "people on foot"], "answer": 2},
-    {"q": "Which part of the walk is uphill?", "options": ["the first part", "the last part", "the part beside the waterfall"], "answer": 1},
-    {"q": "There is fog, and you are at the castle. What should you do?", "options": ["go back beside the lake", "go on across the bog", "wait at the castle"], "answer": 0},
-    {"q": "Why are dogs not allowed?", "options": ["the cliff is dangerous", "people have lunch there", "there are sheep there"], "answer": 2},
-    {"q": "In English: what is the box at the gate for?", "accept": ["money", "supporting the local people", "to support the local people", "money for the local people", "money for the path", "donations", "to support them", "giving money", "money to support them"]}
+    {
+     "q": "Where can you leave a car?",
+     "options": [
+      "in front of the church",
+      "outside the shop",
+      "behind the castle"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What is across the road from the shop?",
+     "options": [
+      "the bus stop",
+      "a garage",
+      "the church"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who may cross the bridge this month?",
+     "options": [
+      "nobody",
+      "people on bicycles",
+      "people on foot"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which part of the walk is uphill?",
+     "options": [
+      "the first part",
+      "the last part",
+      "the part beside the waterfall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "There is fog, and you are at the castle. What should you do?",
+     "options": [
+      "go back beside the lake",
+      "go on across the bog",
+      "wait at the castle"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why are dogs not allowed?",
+     "options": [
+      "the cliff is dangerous",
+      "people have lunch there",
+      "there are sheep there"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what is the box at the gate for?",
+     "accept": [
+      "money",
+      "supporting the local people",
+      "to support the local people",
+      "money for the local people",
+      "money for the path",
+      "donations",
+      "to support them",
+      "giving money",
+      "money to support them"
+     ]
+    }
    ]
   },
   {
@@ -630,53 +2692,199 @@
    "band": "B1",
    "paras": [
     [
-     {"x": "A chara,", "en": "Dear Sir or Madam,"},
-     {"x": "Táim ag scríobh chugaibh mar gheall ar an mbus ó Ghaillimh go Corcaigh, Dé Luain, an naoú lá de Mhárta.", "en": "I am writing to you because of the bus from Galway to Cork on Monday, the ninth of March."},
-     {"x": "Bhí ticéad fillte agam, agus bhí suíochán curtha in áirithe agam.", "en": "I had a return ticket, and I had booked a seat."},
-     {"x": "Níor tháinig an bus de bharr na stoirme.", "en": "The bus did not come because of the storm."},
-     {"x": "Níl mé ag gearán faoin aimsir: tá a fhios agam go raibh an ghaoth an-láidir agus go raibh crann trasna an bhóthair.", "en": "I am not complaining about the weather: I know that the wind was very strong and that there was a tree across the road."}
+     {
+      "x": "A chara,",
+      "en": "Dear Sir or Madam,"
+     },
+     {
+      "x": "Táim ag scríobh chugaibh mar gheall ar an mbus ó Ghaillimh go Corcaigh, Dé Luain, an naoú lá de Mhárta.",
+      "en": "I am writing to you because of the bus from Galway to Cork on Monday, the ninth of March."
+     },
+     {
+      "x": "Bhí ticéad fillte agam, agus bhí suíochán curtha in áirithe agam.",
+      "en": "I had a return ticket, and I had booked a seat."
+     },
+     {
+      "x": "Níor tháinig an bus de bharr na stoirme.",
+      "en": "The bus did not come because of the storm."
+     },
+     {
+      "x": "Níl mé ag gearán faoin aimsir: tá a fhios agam go raibh an ghaoth an-láidir agus go raibh crann trasna an bhóthair.",
+      "en": "I am not complaining about the weather: I know that the wind was very strong and that there was a tree across the road."
+     }
     ],
     [
-     {"x": "Ach ní raibh aon duine i bhfeighil na hoifige, agus ní raibh aon fhógra ar an ardán.", "en": "But nobody was minding the office, and there was no notice on the platform."},
-     {"x": "D'fhan fiche duine sa dorchadas ar feadh trí uair an chloig, agus bhí páistí beaga ina measc.", "en": "Twenty people waited in the darkness for three hours, and there were small children among them."},
-     {"x": "Ghlaoigh mé ar an gcomhlacht sé huaire, ach níor fhreagair aon duine mé.", "en": "I rang the company six times, but nobody answered me."},
-     {"x": "Ag a naoi a chlog tháinig tiománaí, agus dúirt sé linn nach raibh aon bhus eile ann.", "en": "At nine o'clock a driver came, and he told us that there was no other bus."},
-     {"x": "Dá bharr sin chaith mé an oíche in óstán trasna na sráide, agus chaill mé lá oibre.", "en": "Because of that I spent the night in a hotel across the street, and I lost a day's work."},
-     {"x": "Ba mhaith liom costas an óstáin agus airgead an ticéid a fháil ar ais.", "en": "I would like to get back the cost of the hotel and the money for the ticket."},
-     {"x": "Tá an bille sa chlúdach seo.", "en": "The bill is in this envelope."},
-     {"x": "Is mise, le meas, Síle Ní Dhónaill", "en": "Yours faithfully, Síle Ní Dhónaill"}
+     {
+      "x": "Ach ní raibh aon duine i bhfeighil na hoifige, agus ní raibh aon fhógra ar an ardán.",
+      "en": "But nobody was minding the office, and there was no notice on the platform."
+     },
+     {
+      "x": "D'fhan fiche duine sa dorchadas ar feadh trí uair an chloig, agus bhí páistí beaga ina measc.",
+      "en": "Twenty people waited in the darkness for three hours, and there were small children among them."
+     },
+     {
+      "x": "Ghlaoigh mé ar an gcomhlacht sé huaire, ach níor fhreagair aon duine mé.",
+      "en": "I rang the company six times, but nobody answered me."
+     },
+     {
+      "x": "Ag a naoi a chlog tháinig tiománaí, agus dúirt sé linn nach raibh aon bhus eile ann.",
+      "en": "At nine o'clock a driver came, and he told us that there was no other bus."
+     },
+     {
+      "x": "Dá bharr sin chaith mé an oíche in óstán trasna na sráide, agus chaill mé lá oibre.",
+      "en": "Because of that I spent the night in a hotel across the street, and I lost a day's work."
+     },
+     {
+      "x": "Ba mhaith liom costas an óstáin agus airgead an ticéid a fháil ar ais.",
+      "en": "I would like to get back the cost of the hotel and the money for the ticket."
+     },
+     {
+      "x": "Tá an bille sa chlúdach seo.",
+      "en": "The bill is in this envelope."
+     },
+     {
+      "x": "Is mise, le meas, Síle Ní Dhónaill",
+      "en": "Yours faithfully, Síle Ní Dhónaill"
+     }
     ],
     [
-     {"x": "A Shíle, a chara,", "en": "Dear Síle,"},
-     {"x": "Go raibh maith agat as do litir.", "en": "Thank you for your letter."},
-     {"x": "Tá an ceart agat, agus tá brón orm.", "en": "You are right, and I am sorry."},
-     {"x": "Bhí dhá bhus á ndeisiú an lá sin, agus bhí an tríú bus ar an taobh eile den chrann.", "en": "Two buses were being repaired that day, and the third bus was on the other side of the tree."},
-     {"x": "Ach níl leithscéal ar bith agam maidir leis an ardán.", "en": "But I have no excuse about the platform."},
-     {"x": "Thit seanfhear ar an staighre, agus bhí fear na hoifige ag tabhairt aire dó san ospidéal.", "en": "An old man fell on the stairs, and the man from the office was looking after him in the hospital."},
-     {"x": "Rinne sé an rud ceart, ach níor chuir mise aon duine ina áit.", "en": "He did the right thing, but I put nobody in his place."}
+     {
+      "x": "A Shíle, a chara,",
+      "en": "Dear Síle,"
+     },
+     {
+      "x": "Go raibh maith agat as do litir.",
+      "en": "Thank you for your letter."
+     },
+     {
+      "x": "Tá an ceart agat, agus tá brón orm.",
+      "en": "You are right, and I am sorry."
+     },
+     {
+      "x": "Bhí dhá bhus á ndeisiú an lá sin, agus bhí an tríú bus ar an taobh eile den chrann.",
+      "en": "Two buses were being repaired that day, and the third bus was on the other side of the tree."
+     },
+     {
+      "x": "Ach níl leithscéal ar bith agam maidir leis an ardán.",
+      "en": "But I have no excuse about the platform."
+     },
+     {
+      "x": "Thit seanfhear ar an staighre, agus bhí fear na hoifige ag tabhairt aire dó san ospidéal.",
+      "en": "An old man fell on the stairs, and the man from the office was looking after him in the hospital."
+     },
+     {
+      "x": "Rinne sé an rud ceart, ach níor chuir mise aon duine ina áit.",
+      "en": "He did the right thing, but I put nobody in his place."
+     }
     ],
     [
-     {"x": "Tá costas an óstáin agus airgead an ticéid á gcur chugat inniu.", "en": "The cost of the hotel and the money for the ticket are being sent to you today."},
-     {"x": "Tá dhá thicéad fillte sa chlúdach freisin, le haghaidh turais eile.", "en": "There are two return tickets in the envelope too, for another trip."},
-     {"x": "Ó thús na míosa seo beidh duine ar an ardán i rith an lae, in ainneoin na haimsire.", "en": "From the beginning of this month there will be a person on the platform all day, in spite of the weather."},
-     {"x": "Agus má bhíonn crann trasna an bhóthair arís, beidh tae ann, ar a laghad.", "en": "And if there is a tree across the road again, there will be tea, at least."},
-     {"x": "Is mise, le meas, Pádraig Mac Cárthaigh, bainisteoir", "en": "Yours faithfully, Pádraig Mac Cárthaigh, manager"}
+     {
+      "x": "Tá costas an óstáin agus airgead an ticéid á gcur chugat inniu.",
+      "en": "The cost of the hotel and the money for the ticket are being sent to you today."
+     },
+     {
+      "x": "Tá dhá thicéad fillte sa chlúdach freisin, le haghaidh turais eile.",
+      "en": "There are two return tickets in the envelope too, for another trip."
+     },
+     {
+      "x": "Ó thús na míosa seo beidh duine ar an ardán i rith an lae, in ainneoin na haimsire.",
+      "en": "From the beginning of this month there will be a person on the platform all day, in spite of the weather."
+     },
+     {
+      "x": "Agus má bhíonn crann trasna an bhóthair arís, beidh tae ann, ar a laghad.",
+      "en": "And if there is a tree across the road again, there will be tea, at least."
+     },
+     {
+      "x": "Is mise, le meas, Pádraig Mac Cárthaigh, bainisteoir",
+      "en": "Yours faithfully, Pádraig Mac Cárthaigh, manager"
+     }
     ]
    ],
    "gloss": [
-    {"x": "suíochán", "en": "seat"},
-    {"x": "ag gearán faoi", "en": "complaining about"},
-    {"x": "ina áit", "en": "in his place"},
-    {"x": "ar a laghad", "en": "at least"}
+    {
+     "x": "suíochán",
+     "en": "seat"
+    },
+    {
+     "x": "ag gearán faoi",
+     "en": "complaining about"
+    },
+    {
+     "x": "ina áit",
+     "en": "in his place"
+    },
+    {
+     "x": "ar a laghad",
+     "en": "at least"
+    }
    ],
    "questions": [
-    {"q": "What is Síle complaining about most?", "options": ["nobody told them anything", "the storm was so bad", "the ticket was too dear"], "answer": 0},
-    {"q": "How many times did she ring the company?", "options": ["three times", "six times", "nine times"], "answer": 1},
-    {"q": "What did she lose because of the delay?", "options": ["her return ticket", "her luggage", "a day's work"], "answer": 2},
-    {"q": "Why was the third bus no use?", "options": ["it was being repaired", "it couldn't pass the tree", "it had no driver"], "answer": 1},
-    {"q": "Where was the man from the office?", "options": ["in the hospital", "at home", "in the hotel"], "answer": 0},
-    {"q": "Who does the manager say was at fault?", "options": ["the driver", "the man from the office", "the manager himself"], "answer": 2},
-    {"q": "In English: what is in the envelope from the manager?", "accept": ["two return tickets", "two tickets", "2 return tickets", "2 tickets", "return tickets", "tickets", "two free return tickets"]}
+    {
+     "q": "What is Síle complaining about most?",
+     "options": [
+      "nobody told them anything",
+      "the storm was so bad",
+      "the ticket was too dear"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many times did she ring the company?",
+     "options": [
+      "three times",
+      "six times",
+      "nine times"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did she lose because of the delay?",
+     "options": [
+      "her return ticket",
+      "her luggage",
+      "a day's work"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was the third bus no use?",
+     "options": [
+      "it was being repaired",
+      "it couldn't pass the tree",
+      "it had no driver"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where was the man from the office?",
+     "options": [
+      "in the hospital",
+      "at home",
+      "in the hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who does the manager say was at fault?",
+     "options": [
+      "the driver",
+      "the man from the office",
+      "the manager himself"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what is in the envelope from the manager?",
+     "accept": [
+      "two return tickets",
+      "two tickets",
+      "2 return tickets",
+      "2 tickets",
+      "return tickets",
+      "tickets",
+      "two free return tickets"
+     ]
+    }
    ]
   }
  ],
@@ -689,57 +2897,246 @@
    "speakersNote": "A woman on the radio, in the morning",
    "paras": [
     [
-     {"x": "Maidin mhaith. Tá sé leathuair tar éis a hocht, agus seo nuacht an taistil.", "en": "Good morning. It's half past eight, and this is the travel news.", "s": "Bean"},
-     {"x": "Tá trí scéal agam daoibh, agus níl aon cheann acu go maith.", "en": "I have three stories for you, and none of them is good.", "s": "Bean"}
+     {
+      "x": "Maidin mhaith. Tá sé leathuair tar éis a hocht, agus seo nuacht an taistil.",
+      "en": "Good morning. It's half past eight, and this is the travel news.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá trí scéal agam daoibh, agus níl aon cheann acu go maith.",
+      "en": "I have three stories for you, and none of them is good.",
+      "s": "Bean"
+     }
     ],
     [
-     {"x": "An traein ar dtús.", "en": "The train first.", "s": "Bean"},
-     {"x": "D'fhág traein a seacht Gaillimh in am, ach níor shroich sí Baile Átha Cliath fós.", "en": "The seven o'clock train left Galway on time, but it hasn't reached Dublin yet.", "s": "Bean"},
-     {"x": "Theip ar an inneall taobh amuigh de Bhaile Átha Luain.", "en": "The engine failed outside Athlone.", "s": "Bean"},
-     {"x": "Níl aon duine gortaithe, agus shiúil na paisinéirí ar ais chun an stáisiúin.", "en": "Nobody is hurt, and the passengers walked back to the station.", "s": "Bean"},
-     {"x": "Tá siad ansin anois, ar an ardán, agus iad fuar fliuch.", "en": "They are there now, on the platform, cold and wet.", "s": "Bean"},
-     {"x": "Ach tá traein eile ar an mbealach chucu, agus beidh siad i mBaile Átha Cliath uair an chloig déanach.", "en": "But another train is on the way to them, and they will be in Dublin an hour late.", "s": "Bean"},
-     {"x": "Níl aon mhoill ar na traenacha eile.", "en": "There is no delay on the other trains.", "s": "Bean"}
+     {
+      "x": "An traein ar dtús.",
+      "en": "The train first.",
+      "s": "Bean"
+     },
+     {
+      "x": "D'fhág traein a seacht Gaillimh in am, ach níor shroich sí Baile Átha Cliath fós.",
+      "en": "The seven o'clock train left Galway on time, but it hasn't reached Dublin yet.",
+      "s": "Bean"
+     },
+     {
+      "x": "Theip ar an inneall taobh amuigh de Bhaile Átha Luain.",
+      "en": "The engine failed outside Athlone.",
+      "s": "Bean"
+     },
+     {
+      "x": "Níl aon duine gortaithe, agus shiúil na paisinéirí ar ais chun an stáisiúin.",
+      "en": "Nobody is hurt, and the passengers walked back to the station.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá siad ansin anois, ar an ardán, agus iad fuar fliuch.",
+      "en": "They are there now, on the platform, cold and wet.",
+      "s": "Bean"
+     },
+     {
+      "x": "Ach tá traein eile ar an mbealach chucu, agus beidh siad i mBaile Átha Cliath uair an chloig déanach.",
+      "en": "But another train is on the way to them, and they will be in Dublin an hour late.",
+      "s": "Bean"
+     },
+     {
+      "x": "Níl aon mhoill ar na traenacha eile.",
+      "en": "There is no delay on the other trains.",
+      "s": "Bean"
+     }
     ],
     [
-     {"x": "Anois, na báid.", "en": "Now, the boats.", "s": "Bean"},
-     {"x": "Má tá tú ag dul go dtí na hoileáin, ól cupán tae eile.", "en": "If you are going to the islands, drink another cup of tea.", "s": "Bean"},
-     {"x": "Tá tonnta móra ag bualadh na carraige i Ros an Mhíl, agus tá an ghaoth ag éirí níos láidre i rith an ama.", "en": "Big waves are striking the rock at Ros an Mhíl, and the wind is getting stronger all the time.", "s": "Bean"},
-     {"x": "Dá bharr sin ní bheidh aon bhád ag fágáil Ros an Mhíl ar maidin.", "en": "Because of that no boat will be leaving Ros an Mhíl this morning.", "s": "Bean"},
-     {"x": "Má tá ticéad agat do bhád a deich, coinnigh é: beidh sé ceart lá ar bith i rith na seachtaine.", "en": "If you have a ticket for the ten o'clock boat, keep it: it will be valid any day during the week.", "s": "Bean"},
-     {"x": "Tá súil ag an gcaptaen go mbeidh bád ann ag a trí, ach glaoigh ar an oifig roimh ré.", "en": "The captain hopes that there will be a boat at three, but ring the office beforehand.", "s": "Bean"}
+     {
+      "x": "Anois, na báid.",
+      "en": "Now, the boats.",
+      "s": "Bean"
+     },
+     {
+      "x": "Má tá tú ag dul go dtí na hoileáin, ól cupán tae eile.",
+      "en": "If you are going to the islands, drink another cup of tea.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá tonnta móra ag bualadh na carraige i Ros an Mhíl, agus tá an ghaoth ag éirí níos láidre i rith an ama.",
+      "en": "Big waves are striking the rock at Ros an Mhíl, and the wind is getting stronger all the time.",
+      "s": "Bean"
+     },
+     {
+      "x": "Dá bharr sin ní bheidh aon bhád ag fágáil Ros an Mhíl ar maidin.",
+      "en": "Because of that no boat will be leaving Ros an Mhíl this morning.",
+      "s": "Bean"
+     },
+     {
+      "x": "Má tá ticéad agat do bhád a deich, coinnigh é: beidh sé ceart lá ar bith i rith na seachtaine.",
+      "en": "If you have a ticket for the ten o'clock boat, keep it: it will be valid any day during the week.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá súil ag an gcaptaen go mbeidh bád ann ag a trí, ach glaoigh ar an oifig roimh ré.",
+      "en": "The captain hopes that there will be a boat at three, but ring the office beforehand.",
+      "s": "Bean"
+     }
     ],
     [
-     {"x": "Agus anois an bóthar, agus seo scéal aisteach.", "en": "And now the road, and this is a strange story.", "s": "Bean"},
-     {"x": "Tá an bóthar trasna an phortaigh go Ros an Mhíl dúnta.", "en": "The road across the bog to Ros an Mhíl is closed.", "s": "Bean"},
-     {"x": "Ná bí ag smaoineamh ar an ngaoth.", "en": "Don't go thinking of the wind.", "s": "Bean"},
-     {"x": "Tháinig capall amach as gort, agus chas leoraí éisc go tobann chun é a sheachaint.", "en": "A horse came out of a field, and a fish lorry turned suddenly to avoid it.", "s": "Bean"},
-     {"x": "Tá an leoraí ina luí trasna an bhóthair, agus tá iasc ar fud an phortaigh.", "en": "The lorry is lying across the road, and there is fish all over the bog.", "s": "Bean"},
-     {"x": "Tá an tiománaí go breá, tá an capall go breá, agus tá na faoileáin an-sásta.", "en": "The driver is fine, the horse is fine, and the gulls are very happy.", "s": "Bean"},
-     {"x": "Beidh an bóthar ar oscailt arís tar éis am lóin.", "en": "The road will be open again after lunch time.", "s": "Bean"},
-     {"x": "Go dtí sin, téigh timpeall an chósta, agus fág an baile go luath.", "en": "Until then, go around the coast, and leave home early.", "s": "Bean"},
-     {"x": "Beidh mé ar ais i ndiaidh na nuachta ag a naoi.", "en": "I'll be back after the news at nine.", "s": "Bean"}
+     {
+      "x": "Agus anois an bóthar, agus seo scéal aisteach.",
+      "en": "And now the road, and this is a strange story.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá an bóthar trasna an phortaigh go Ros an Mhíl dúnta.",
+      "en": "The road across the bog to Ros an Mhíl is closed.",
+      "s": "Bean"
+     },
+     {
+      "x": "Ná bí ag smaoineamh ar an ngaoth.",
+      "en": "Don't go thinking of the wind.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tháinig capall amach as gort, agus chas leoraí éisc go tobann chun é a sheachaint.",
+      "en": "A horse came out of a field, and a fish lorry turned suddenly to avoid it.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá an leoraí ina luí trasna an bhóthair, agus tá iasc ar fud an phortaigh.",
+      "en": "The lorry is lying across the road, and there is fish all over the bog.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá an tiománaí go breá, tá an capall go breá, agus tá na faoileáin an-sásta.",
+      "en": "The driver is fine, the horse is fine, and the gulls are very happy.",
+      "s": "Bean"
+     },
+     {
+      "x": "Beidh an bóthar ar oscailt arís tar éis am lóin.",
+      "en": "The road will be open again after lunch time.",
+      "s": "Bean"
+     },
+     {
+      "x": "Go dtí sin, téigh timpeall an chósta, agus fág an baile go luath.",
+      "en": "Until then, go around the coast, and leave home early.",
+      "s": "Bean"
+     },
+     {
+      "x": "Beidh mé ar ais i ndiaidh na nuachta ag a naoi.",
+      "en": "I'll be back after the news at nine.",
+      "s": "Bean"
+     }
     ]
    ],
    "gloss": [
-    {"x": "Baile Átha Luain", "en": "Athlone"},
-    {"x": "coinnigh", "en": "keep"},
-    {"x": "roimh ré", "en": "beforehand"},
-    {"x": "Ná bí ag smaoineamh ar", "en": "don't go thinking of"},
-    {"x": "leoraí éisc", "en": "a fish lorry"},
-    {"x": "a sheachaint", "en": "to avoid"},
-    {"x": "go dtí sin", "en": "until then"}
+    {
+     "x": "Baile Átha Luain",
+     "en": "Athlone"
+    },
+    {
+     "x": "coinnigh",
+     "en": "keep"
+    },
+    {
+     "x": "roimh ré",
+     "en": "beforehand"
+    },
+    {
+     "x": "Ná bí ag smaoineamh ar",
+     "en": "don't go thinking of"
+    },
+    {
+     "x": "leoraí éisc",
+     "en": "a fish lorry"
+    },
+    {
+     "x": "a sheachaint",
+     "en": "to avoid"
+    },
+    {
+     "x": "go dtí sin",
+     "en": "until then"
+    }
    ],
    "questions": [
-    {"q": "Where are the train's passengers now?", "options": ["on the train", "in Dublin", "on a platform"], "answer": 2},
-    {"q": "How late will they be?", "options": ["half an hour", "an hour", "two hours"], "answer": 1},
-    {"q": "You have a ticket for the ten o'clock boat. What can you do?", "options": ["use it another day this week", "get your money back", "go by the nine o'clock boat"], "answer": 0},
-    {"q": "Will there be a boat at three?", "options": ["yes", "no", "perhaps"], "answer": 2},
-    {"q": "Why is the road closed?", "options": ["because of the wind", "because of an accident", "because it is being repaired"], "answer": 1},
-    {"q": "Who or what came off worst on the road?", "options": ["the horse", "the driver", "the load of fish"], "answer": 2},
-    {"q": "Which delay is because of the weather?", "options": ["only the boats", "the boats and the road", "the train and the boats"], "answer": 0},
-    {"q": "You live on that road and want the boat at three. When can you go straight across the bog?", "options": ["at nine o'clock", "at eleven o'clock", "at two o'clock"], "answer": 2},
-    {"q": "Which place is named in two of the stories?", "accept": ["Ros an Mhíl", "Ros an Mhil", "Rossaveal", "Rossaveel"]}
+    {
+     "q": "Where are the train's passengers now?",
+     "options": [
+      "on the train",
+      "in Dublin",
+      "on a platform"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How late will they be?",
+     "options": [
+      "half an hour",
+      "an hour",
+      "two hours"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "You have a ticket for the ten o'clock boat. What can you do?",
+     "options": [
+      "use it another day this week",
+      "get your money back",
+      "go by the nine o'clock boat"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Will there be a boat at three?",
+     "options": [
+      "yes",
+      "no",
+      "perhaps"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is the road closed?",
+     "options": [
+      "because of the wind",
+      "because of an accident",
+      "because it is being repaired"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who or what came off worst on the road?",
+     "options": [
+      "the horse",
+      "the driver",
+      "the load of fish"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which delay is because of the weather?",
+     "options": [
+      "only the boats",
+      "the boats and the road",
+      "the train and the boats"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You live on that road and want the boat at three. When can you go straight across the bog?",
+     "options": [
+      "at nine o'clock",
+      "at eleven o'clock",
+      "at two o'clock"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which place is named in two of the stories?",
+     "accept": [
+      "Ros an Mhíl",
+      "Ros an Mhil",
+      "Rossaveal",
+      "Rossaveel"
+     ]
+    }
    ]
   }
  ],
@@ -748,17 +3145,50 @@
    "id": "b1-06-d1",
    "title": "In front of the door, after me",
    "lines": [
-    {"x": "Tá veain bhán os comhair an dorais.", "en": "There is a white van in front of the door."},
-    {"x": "Shuigh sí os mo chomhair ar an traein.", "en": "She sat in front of me on the train."},
-    {"x": "Bhí an ghaoth inár n-aghaidh i rith an aistir.", "en": "The wind was against us during the journey."},
-    {"x": "Níor eitil an t-eitleán de bharr na stoirme.", "en": "The plane didn't fly because of the storm."},
-    {"x": "Chuaigh siad trasna an ghainimh chun na farraige.", "en": "They went across the sand to the sea."},
-    {"x": "Labhair Áine ar ár son ag an gcruinniú.", "en": "Áine spoke on our behalf at the meeting."},
-    {"x": "Bhí faoileáin os cionn an bháidín.", "en": "There were gulls above the small boat."},
-    {"x": "Tháinig an bainisteoir amach ina diaidh.", "en": "The manager came out after her."},
-    {"x": "Ina dhiaidh sin shiúlamar timpeall an locha.", "en": "After that we walked around the lake."},
-    {"x": "Tá muintir na sráide i gcoinne an phlean.", "en": "The people of the street are against the plan."},
-    {"x": "Cuirfidh mé seomra in áirithe thar ceann na foirne.", "en": "I'll book a room on behalf of the team."}
+    {
+     "x": "Tá veain bhán os comhair an dorais.",
+     "en": "There is a white van in front of the door."
+    },
+    {
+     "x": "Shuigh sí os mo chomhair ar an traein.",
+     "en": "She sat in front of me on the train."
+    },
+    {
+     "x": "Bhí an ghaoth inár n-aghaidh i rith an aistir.",
+     "en": "The wind was against us during the journey."
+    },
+    {
+     "x": "Níor eitil an t-eitleán de bharr na stoirme.",
+     "en": "The plane didn't fly because of the storm."
+    },
+    {
+     "x": "Chuaigh siad trasna an ghainimh chun na farraige.",
+     "en": "They went across the sand to the sea."
+    },
+    {
+     "x": "Labhair Áine ar ár son ag an gcruinniú.",
+     "en": "Áine spoke on our behalf at the meeting."
+    },
+    {
+     "x": "Bhí faoileáin os cionn an bháidín.",
+     "en": "There were gulls above the small boat."
+    },
+    {
+     "x": "Tháinig an bainisteoir amach ina diaidh.",
+     "en": "The manager came out after her."
+    },
+    {
+     "x": "Ina dhiaidh sin shiúlamar timpeall an locha.",
+     "en": "After that we walked around the lake."
+    },
+    {
+     "x": "Tá muintir na sráide i gcoinne an phlean.",
+     "en": "The people of the street are against the plan."
+    },
+    {
+     "x": "Cuirfidh mé seomra in áirithe thar ceann na foirne.",
+     "en": "I'll book a room on behalf of the team."
+    }
    ]
   }
  ],
@@ -768,13 +3198,78 @@
    "title": "Nina tells Máire",
    "intro": "Nina tells Máire about the journey.",
    "lines": [
-    {"en": "The engine failed in the middle of the bog.", "x": "Theip ar an inneall i lár an phortaigh.", "alts": ["Theip an t-inneall i lár an phortaigh.", "Stop an t-inneall i lár an phortaigh."]},
-    {"en": "We walked against the wind for an hour.", "x": "Shiúlamar in aghaidh na gaoithe ar feadh uair an chloig.", "alts": ["Shiúil muid in aghaidh na gaoithe ar feadh uair an chloig.", "Shiúlamar i gcoinne na gaoithe ar feadh uair an chloig.", "Shiúlamar ar feadh uair an chloig in aghaidh na gaoithe.", "Shiúil muid ar feadh uair an chloig in aghaidh na gaoithe.", "Shiúlamar in aghaidh na gaoithe ar feadh uaire."]},
-    {"en": "Then a van came after us across the bog.", "x": "Ansin tháinig veain inár ndiaidh trasna an phortaigh.", "alts": ["Ansin tháinig veain trasna an phortaigh inár ndiaidh.", "Tháinig veain inár ndiaidh trasna an phortaigh ansin."]},
-    {"en": "Colm's house is in front of the sea, at the foot of the hill.", "x": "Tá teach Choilm os comhair na farraige, faoi bhun an chnoic.", "alts": ["Tá teach Choilm os comhair na farraige, ag bun an chnoic."]},
-    {"en": "He doesn't sing for a machine, and because of that I have no recording.", "x": "Ní chanann sé do mheaisín, agus dá bharr sin níl aon taifeadadh agam.", "alts": ["Ní chanann sé do mheaisín, agus dá bharr sin níl taifeadadh agam.", "Ní chanann sé do mheaisín, agus dá bharr sin níl taifeadadh ar bith agam.", "Ní chanann sé do mheaisín, agus mar gheall air sin níl taifeadadh agam.", "Ní chanann sé do mheaisín agus, dá bharr sin, níl aon taifeadadh agam.", "Ní chanann sé do mheaisín, agus dá bhrí sin níl taifeadadh agam.", "Ní chanann sé do mheaisín, agus mar gheall air sin níl aon taifeadadh agam."]},
-    {"en": "But after supper he sang across the table to us.", "x": "Ach i ndiaidh an tsuipéir chan sé trasna an bhoird chugainn.", "alts": ["Ach tar éis an tsuipéir chan sé trasna an bhoird chugainn.", "Ach i ndiaidh an tsuipéir chan sé dúinn trasna an bhoird.", "Ach tar éis an tsuipéir chan sé dúinn trasna an bhoird.", "Ach i ndiaidh an tsuipéir chan sé chugainn trasna an bhoird.", "Ach tar éis an tsuipéir chan sé chugainn trasna an bhoird.", "Ach chan sé trasna an bhoird chugainn tar éis an tsuipéir.", "Ach chan sé trasna an bhoird chugainn i ndiaidh an tsuipéir.", "Ach tar éis suipéir chan sé trasna an bhoird chugainn."]},
-    {"en": "We have to go to Dún Chaoin to find the second line.", "x": "Caithfimid dul go Dún Chaoin chun an dara líne a fháil.", "alts": ["Caithfidh muid dul go Dún Chaoin chun an dara líne a fháil.", "Tá orainn dul go Dún Chaoin chun an dara líne a fháil.", "Caithfimid dul go Dún Chaoin leis an dara líne a fháil.", "Caithfimid dul go Dún Chaoin chun teacht ar an dara líne.", "Tá orainn dul go Dún Chaoin chun teacht ar an dara líne.", "Caithfimid dul go Dún Chaoin chun an dara líne a aimsiú."]}
+    {
+     "en": "The engine failed in the middle of the bog.",
+     "x": "Theip ar an inneall i lár an phortaigh.",
+     "alts": [
+      "Theip an t-inneall i lár an phortaigh.",
+      "Stop an t-inneall i lár an phortaigh."
+     ]
+    },
+    {
+     "en": "We walked against the wind for an hour.",
+     "x": "Shiúlamar in aghaidh na gaoithe ar feadh uair an chloig.",
+     "alts": [
+      "Shiúil muid in aghaidh na gaoithe ar feadh uair an chloig.",
+      "Shiúlamar i gcoinne na gaoithe ar feadh uair an chloig.",
+      "Shiúlamar ar feadh uair an chloig in aghaidh na gaoithe.",
+      "Shiúil muid ar feadh uair an chloig in aghaidh na gaoithe.",
+      "Shiúlamar in aghaidh na gaoithe ar feadh uaire."
+     ]
+    },
+    {
+     "en": "Then a van came after us across the bog.",
+     "x": "Ansin tháinig veain inár ndiaidh trasna an phortaigh.",
+     "alts": [
+      "Ansin tháinig veain trasna an phortaigh inár ndiaidh.",
+      "Tháinig veain inár ndiaidh trasna an phortaigh ansin."
+     ]
+    },
+    {
+     "en": "Colm's house is in front of the sea, at the foot of the hill.",
+     "x": "Tá teach Choilm os comhair na farraige, faoi bhun an chnoic.",
+     "alts": [
+      "Tá teach Choilm os comhair na farraige, ag bun an chnoic."
+     ]
+    },
+    {
+     "en": "He doesn't sing for a machine, and because of that I have no recording.",
+     "x": "Ní chanann sé do mheaisín, agus dá bharr sin níl aon taifeadadh agam.",
+     "alts": [
+      "Ní chanann sé do mheaisín, agus dá bharr sin níl taifeadadh agam.",
+      "Ní chanann sé do mheaisín, agus dá bharr sin níl taifeadadh ar bith agam.",
+      "Ní chanann sé do mheaisín, agus mar gheall air sin níl taifeadadh agam.",
+      "Ní chanann sé do mheaisín agus, dá bharr sin, níl aon taifeadadh agam.",
+      "Ní chanann sé do mheaisín, agus dá bhrí sin níl taifeadadh agam.",
+      "Ní chanann sé do mheaisín, agus mar gheall air sin níl aon taifeadadh agam."
+     ]
+    },
+    {
+     "en": "But after supper he sang across the table to us.",
+     "x": "Ach i ndiaidh an tsuipéir chan sé trasna an bhoird chugainn.",
+     "alts": [
+      "Ach tar éis an tsuipéir chan sé trasna an bhoird chugainn.",
+      "Ach i ndiaidh an tsuipéir chan sé dúinn trasna an bhoird.",
+      "Ach tar éis an tsuipéir chan sé dúinn trasna an bhoird.",
+      "Ach i ndiaidh an tsuipéir chan sé chugainn trasna an bhoird.",
+      "Ach tar éis an tsuipéir chan sé chugainn trasna an bhoird.",
+      "Ach chan sé trasna an bhoird chugainn tar éis an tsuipéir.",
+      "Ach chan sé trasna an bhoird chugainn i ndiaidh an tsuipéir.",
+      "Ach tar éis suipéir chan sé trasna an bhoird chugainn."
+     ]
+    },
+    {
+     "en": "We have to go to Dún Chaoin to find the second line.",
+     "x": "Caithfimid dul go Dún Chaoin chun an dara líne a fháil.",
+     "alts": [
+      "Caithfidh muid dul go Dún Chaoin chun an dara líne a fháil.",
+      "Tá orainn dul go Dún Chaoin chun an dara líne a fháil.",
+      "Caithfimid dul go Dún Chaoin leis an dara líne a fháil.",
+      "Caithfimid dul go Dún Chaoin chun teacht ar an dara líne.",
+      "Tá orainn dul go Dún Chaoin chun teacht ar an dara líne.",
+      "Caithfimid dul go Dún Chaoin chun an dara líne a aimsiú."
+     ]
+    }
    ]
   }
  ],
@@ -783,13 +3278,34 @@
    "id": "b1-06-b1",
    "title": "The way to the old school",
    "sents": [
-    {"x": "Tá an seanscoil faoi bhun an chnoic, trasna an bhóthair ón séipéal.", "en": "The old school is at the foot of the hill, across the road from the church."},
-    {"x": "Fág an carr os comhair an tséipéil, mar níl aon pháirceáil ar chúl na scoile.", "en": "Leave the car in front of the church, because there is no parking behind the school."},
-    {"x": "Siúil timpeall an halla, agus feicfidh tú geata beag os do chomhair.", "en": "Walk around the hall, and you will see a small gate in front of you."},
-    {"x": "Bhí páistí ar scoil ann i rith an chogaidh, agus mo mháthair ina measc.", "en": "There were children at school there during the war, my mother among them."},
-    {"x": "Dhún an chomhairle í mar gheall ar an díon: tháinig sé anuas i ndiaidh na stoirme.", "en": "The council closed it because of the roof: it came down after the storm."},
-    {"x": "Ina dhiaidh sin bhí na páistí ag siúl chun an bhaile gach maidin, in aghaidh na gaoithe.", "en": "After that the children were walking to the town every morning, against the wind."},
-    {"x": "Tá muintir na háite ag bailiú airgid anois chun an scoil a dheisiú.", "en": "The people of the place are collecting money now to repair the school."}
+    {
+     "x": "Tá an seanscoil faoi bhun an chnoic, trasna an bhóthair ón séipéal.",
+     "en": "The old school is at the foot of the hill, across the road from the church."
+    },
+    {
+     "x": "Fág an carr os comhair an tséipéil, mar níl aon pháirceáil ar chúl na scoile.",
+     "en": "Leave the car in front of the church, because there is no parking behind the school."
+    },
+    {
+     "x": "Siúil timpeall an halla, agus feicfidh tú geata beag os do chomhair.",
+     "en": "Walk around the hall, and you will see a small gate in front of you."
+    },
+    {
+     "x": "Bhí páistí ar scoil ann i rith an chogaidh, agus mo mháthair ina measc.",
+     "en": "There were children at school there during the war, my mother among them."
+    },
+    {
+     "x": "Dhún an chomhairle í mar gheall ar an díon: tháinig sé anuas i ndiaidh na stoirme.",
+     "en": "The council closed it because of the roof: it came down after the storm."
+    },
+    {
+     "x": "Ina dhiaidh sin bhí na páistí ag siúl chun an bhaile gach maidin, in aghaidh na gaoithe.",
+     "en": "After that the children were walking to the town every morning, against the wind."
+    },
+    {
+     "x": "Tá muintir na háite ag bailiú airgid anois chun an scoil a dheisiú.",
+     "en": "The people of the place are collecting money now to repair the school."
+    }
    ]
   }
  ],
@@ -799,13 +3315,161 @@
    "title": "At the bus station",
    "brief": "You are at a bus station, and your bus to Galway is late. Find out why, find another way, and ask about the ticket, your luggage and where to wait.",
    "turns": [
-    {"npc": "Dia duit. An féidir liom cabhrú leat?", "npcEn": "Hello. Can I help you?", "intent": "Say the Galway bus is late, and ask why.", "accept": ["Dia is Muire duit. Tá bus na Gaillimhe déanach. Cén fáth?", "Tá an bus go Gaillimh déanach. Cad a tharla?", "Dia is Muire duit. Tá moill ar an mbus go Gaillimh. Cén fáth?"], "require": [{"label": "Say the bus is late: déanach or moill", "type": "regex", "pattern": "déanach|moill|mall"}, {"label": "Ask why", "type": "regex", "pattern": "cén fáth|cad a tharla|cad chuige|cad ina thaobh|céard a tharla|tuige|cad é a tharla"}]},
-    {"npc": "De bharr na stoirme. Tá crann trasna an bhóthair, agus ní bheidh bus ann go dtí a sé.", "npcEn": "Because of the storm. There's a tree across the road, and there won't be a bus until six.", "intent": "Ask if there's another way to go to Galway.", "accept": ["An bhfuil bealach eile ann chun dul go Gaillimh?", "An bhfuil aon bhealach eile go Gaillimh?", "An bhfuil traein ann go Gaillimh?"], "require": [{"label": "Ask: an bhfuil", "type": "regex", "pattern": "an bhfuil|an féidir"}, {"label": "Another way, or a train", "type": "regex", "pattern": "bealach|bhealach|slí|traein|bus eile|bhus eile"}]},
-    {"npc": "Tá traein ann ag a trí. Tá an stáisiún os comhair na páirce.", "npcEn": "There's a train at three. The station is in front of the park.", "intent": "Ask if you can use your ticket on the train.", "accept": ["An féidir liom mo thicéad a úsáid ar an traein?", "An bhfuil mo thicéad ceart don traein?", "An bhfuil cead agam an ticéad seo a úsáid ar an traein?"], "require": [{"label": "Mention the ticket", "type": "regex", "pattern": "th?icéad"}, {"label": "Mention the train", "type": "regex", "pattern": "traein|traenach|air|uirthi"}]},
-    {"npc": "Ní féidir, faraor. Ach gheobhaidh tú airgead an ticéid ar ais.", "npcEn": "You can't, I'm afraid. But you'll get the money for the ticket back.", "intent": "Say that's all right, and ask how much a train ticket is.", "accept": ["Tá sin ceart go leor. Cé mhéad atá ar thicéad don traein?", "Ceart go leor. Cé mhéad a chosnaíonn ticéad traenach?", "Tá go maith. Cé mhéad atá ar an ticéad?"], "require": [{"label": "Say it's all right", "type": "regex", "pattern": "ceart go leor|go maith|go breá|maith go leor"}, {"label": "Ask the price", "type": "regex", "pattern": "mhéad|mhéid|praghas|chosnaíonn"}]},
-    {"npc": "Cúig euro déag.", "npcEn": "Fifteen euro.", "intent": "Ask where you can leave your luggage.", "accept": ["Cá bhféadfainn mo bhagáiste a fhágáil?", "Cár féidir liom mo bhagáiste a fhágáil?", "Cén áit ar féidir liom mo mhálaí a fhágáil?", "An féidir liom mo bhagáiste a fhágáil anseo?"], "require": [{"label": "Mention your luggage or bags", "type": "regex", "pattern": "bhagáiste|bagáiste|mh?ála"}, {"label": "Ask about leaving it", "type": "regex", "pattern": "fhágáil|fágfaidh|fhágfaidh"}]},
-    {"npc": "Fág anseo é, ar chúl an dorais.", "npcEn": "Leave it here, behind the door.", "intent": "Ask who will be minding it.", "accept": ["Cé a bheidh i bhfeighil an bhagáiste?", "Cé a bheidh ag tabhairt aire dó?", "Agus cé a thabharfaidh aire dó?"], "require": [{"label": "Ask who: cé", "type": "regex", "pattern": "cé (a|atá)|an mbeidh"}, {"label": "Say minding: i bhfeighil or aire", "type": "regex", "pattern": "bhfeighil|aire"}]},
-    {"npc": "Mise. Beidh mé anseo i rith an lae.", "npcEn": "I will. I'll be here all day.", "intent": "Say thanks, and ask where to wait for the train.", "accept": ["Go raibh maith agat. Cá bhfanfaidh mé leis an traein?", "Go raibh míle maith agat. Cén áit a bhfanfaidh mé leis an traein?", "Go raibh maith agat. Cén t-ardán?"], "require": [{"label": "Say thanks", "type": "regex", "pattern": "go raibh( míle)? maith ag"}, {"label": "Ask where to wait", "type": "regex", "pattern": "(cá|cén)[^?]*(fan|ardán|traein)"}]}
+    {
+     "npc": "Dia duit. An féidir liom cabhrú leat?",
+     "npcEn": "Hello. Can I help you?",
+     "intent": "Say the Galway bus is late, and ask why.",
+     "accept": [
+      "Dia is Muire duit. Tá bus na Gaillimhe déanach. Cén fáth?",
+      "Tá an bus go Gaillimh déanach. Cad a tharla?",
+      "Dia is Muire duit. Tá moill ar an mbus go Gaillimh. Cén fáth?"
+     ],
+     "require": [
+      {
+       "label": "Say the bus is late: déanach or moill",
+       "type": "regex",
+       "pattern": "déanach|moill|mall"
+      },
+      {
+       "label": "Ask why",
+       "type": "regex",
+       "pattern": "cén fáth|cad a tharla|cad chuige|cad ina thaobh|céard a tharla|tuige|cad é a tharla"
+      }
+     ]
+    },
+    {
+     "npc": "De bharr na stoirme. Tá crann trasna an bhóthair, agus ní bheidh bus ann go dtí a sé.",
+     "npcEn": "Because of the storm. There's a tree across the road, and there won't be a bus until six.",
+     "intent": "Ask if there's another way to go to Galway.",
+     "accept": [
+      "An bhfuil bealach eile ann chun dul go Gaillimh?",
+      "An bhfuil aon bhealach eile go Gaillimh?",
+      "An bhfuil traein ann go Gaillimh?"
+     ],
+     "require": [
+      {
+       "label": "Ask: an bhfuil",
+       "type": "regex",
+       "pattern": "an bhfuil|an féidir"
+      },
+      {
+       "label": "Another way, or a train",
+       "type": "regex",
+       "pattern": "bealach|bhealach|slí|traein|bus eile|bhus eile"
+      }
+     ]
+    },
+    {
+     "npc": "Tá traein ann ag a trí. Tá an stáisiún os comhair na páirce.",
+     "npcEn": "There's a train at three. The station is in front of the park.",
+     "intent": "Ask if you can use your ticket on the train.",
+     "accept": [
+      "An féidir liom mo thicéad a úsáid ar an traein?",
+      "An bhfuil mo thicéad ceart don traein?",
+      "An bhfuil cead agam an ticéad seo a úsáid ar an traein?"
+     ],
+     "require": [
+      {
+       "label": "Mention the ticket",
+       "type": "regex",
+       "pattern": "th?icéad"
+      },
+      {
+       "label": "Mention the train",
+       "type": "regex",
+       "pattern": "traein|traenach|air|uirthi"
+      }
+     ]
+    },
+    {
+     "npc": "Ní féidir, faraor. Ach gheobhaidh tú airgead an ticéid ar ais.",
+     "npcEn": "You can't, I'm afraid. But you'll get the money for the ticket back.",
+     "intent": "Say that's all right, and ask how much a train ticket is.",
+     "accept": [
+      "Tá sin ceart go leor. Cé mhéad atá ar thicéad don traein?",
+      "Ceart go leor. Cé mhéad a chosnaíonn ticéad traenach?",
+      "Tá go maith. Cé mhéad atá ar an ticéad?"
+     ],
+     "require": [
+      {
+       "label": "Say it's all right",
+       "type": "regex",
+       "pattern": "ceart go leor|go maith|go breá|maith go leor"
+      },
+      {
+       "label": "Ask the price",
+       "type": "regex",
+       "pattern": "mhéad|mhéid|praghas|chosnaíonn"
+      }
+     ]
+    },
+    {
+     "npc": "Cúig euro déag.",
+     "npcEn": "Fifteen euro.",
+     "intent": "Ask where you can leave your luggage.",
+     "accept": [
+      "Cá bhféadfainn mo bhagáiste a fhágáil?",
+      "Cár féidir liom mo bhagáiste a fhágáil?",
+      "Cén áit ar féidir liom mo mhálaí a fhágáil?",
+      "An féidir liom mo bhagáiste a fhágáil anseo?"
+     ],
+     "require": [
+      {
+       "label": "Mention your luggage or bags",
+       "type": "regex",
+       "pattern": "bhagáiste|bagáiste|mh?ála"
+      },
+      {
+       "label": "Ask about leaving it",
+       "type": "regex",
+       "pattern": "fhágáil|fágfaidh|fhágfaidh"
+      }
+     ]
+    },
+    {
+     "npc": "Fág anseo é, ar chúl an dorais.",
+     "npcEn": "Leave it here, behind the door.",
+     "intent": "Ask who will be minding it.",
+     "accept": [
+      "Cé a bheidh i bhfeighil an bhagáiste?",
+      "Cé a bheidh ag tabhairt aire dó?",
+      "Agus cé a thabharfaidh aire dó?"
+     ],
+     "require": [
+      {
+       "label": "Ask who: cé",
+       "type": "regex",
+       "pattern": "cé (a|atá)|an mbeidh"
+      },
+      {
+       "label": "Say minding: i bhfeighil or aire",
+       "type": "regex",
+       "pattern": "bhfeighil|aire"
+      }
+     ]
+    },
+    {
+     "npc": "Mise. Beidh mé anseo i rith an lae.",
+     "npcEn": "I will. I'll be here all day.",
+     "intent": "Say thanks, and ask where to wait for the train.",
+     "accept": [
+      "Go raibh maith agat. Cá bhfanfaidh mé leis an traein?",
+      "Go raibh míle maith agat. Cén áit a bhfanfaidh mé leis an traein?",
+      "Go raibh maith agat. Cén t-ardán?"
+     ],
+     "require": [
+      {
+       "label": "Say thanks",
+       "type": "regex",
+       "pattern": "go raibh( míle)? maith ag"
+      },
+      {
+       "label": "Ask where to wait",
+       "type": "regex",
+       "pattern": "(cá|cén)[^?]*(fan|ardán|traein)"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -815,12 +3479,134 @@
    "title": "Journeys",
    "brief": "Talk about how you travel and about journeys you remember. Say two or three sentences each time.",
    "prompts": [
-    {"x": "Conas a thaistealaíonn tú i rith na seachtaine, agus cén fáth?", "en": "How do you travel during the week, and why?", "s": "Máire", "hints": ["i rith na seachtaine", "de bharr", "ar an mbus"], "model": [{"x": "Téim ag obair ar rothar i rith na seachtaine, mar tá an oifig gar do mo theach.", "en": "I go to work by bicycle during the week, because the office is near my house."}, {"x": "Má bhíonn an ghaoth i m'aghaidh, téim ar an mbus.", "en": "If the wind is against me, I go by bus."}]},
-    {"x": "An raibh fadhb agat ar thuras riamh? Cad a tharla?", "en": "Did you ever have a problem on a trip? What happened?", "s": "Seán", "hints": ["mar gheall ar", "theip ar", "ina dhiaidh sin"], "model": [{"x": "Bhí mé ag tiomáint chun an aerfoirt, agus theip ar an inneall i lár an tráchta.", "en": "I was driving to the airport, and the engine failed in the middle of the traffic."}, {"x": "Chaill mé an eitilt dá bharr sin.", "en": "I missed the flight because of that."}, {"x": "Ina dhiaidh sin chaith mé oíche in óstán le hais an aerfoirt.", "en": "After that I spent a night in a hotel beside the airport."}]},
-    {"x": "Cad atá trasna an bhóthair ó do theach?", "en": "What is across the road from your house?", "s": "Máire", "hints": ["trasna an bhóthair", "os comhair", "ar chúl"], "model": [{"x": "Tá páirc bheag trasna an bhóthair ó mo theach, agus tá crainn arda timpeall uirthi.", "en": "There's a small park across the road from my house, and there are tall trees around it."}, {"x": "Tá siopa ar thaobh amháin di agus séipéal ar an taobh eile.", "en": "There's a shop on one side of it and a church on the other."}]},
-    {"x": "Ar shiúil tú timpeall locha nó oileáin riamh?", "en": "Have you ever walked around a lake or an island?", "s": "Seán", "hints": ["timpeall an locha", "ar feadh", "os mo chomhair"], "model": [{"x": "Shiúil. Shiúil mé timpeall an oileáin anuraidh le cara liom.", "en": "Yes. I walked around the island last year with a friend of mine."}, {"x": "Thóg sé cúig uair an chloig, agus bhí an ghaoth inár n-aghaidh i rith an ama.", "en": "It took five hours, and the wind was against us all the time."}, {"x": "Ach bhí rón os ár gcomhair ar an trá ag deireadh an lae.", "en": "But there was a seal in front of us on the beach at the end of the day."}]},
-    {"x": "Cad a phacálann tú le haghaidh seachtaine cois farraige?", "en": "What do you pack for a week by the sea?", "s": "Máire", "hints": ["le haghaidh", "in ainneoin", "chun"], "model": [{"x": "Pacálaim cóta báistí, go háirithe i rith an tsamhraidh.", "en": "I pack a raincoat, especially during the summer."}, {"x": "Tugaim puball liom freisin, agus cúpla leabhar chun an t-am a chaitheamh.", "en": "I bring a tent too, and a few books to pass the time."}]},
-    {"x": "An bhfuil tú ar son carranna i lár na cathrach nó ina gcoinne?", "en": "Are you for cars in the city centre or against them?", "s": "Seán", "hints": ["tá mé ina gcoinne", "ar son", "iompar poiblí"], "model": [{"x": "Tá mé ina gcoinne, mar níl spás ann do choisithe ná do rothaithe.", "en": "I'm against them, because there's no space for pedestrians or cyclists."}, {"x": "Is dóigh liom gur fearr an t-iompar poiblí, go háirithe i rith na seachtaine.", "en": "I think public transport is better, especially during the week."}]}
+    {
+     "x": "Conas a thaistealaíonn tú i rith na seachtaine, agus cén fáth?",
+     "en": "How do you travel during the week, and why?",
+     "s": "Máire",
+     "hints": [
+      "i rith na seachtaine",
+      "de bharr",
+      "ar an mbus"
+     ],
+     "model": [
+      {
+       "x": "Téim ag obair ar rothar i rith na seachtaine, mar tá an oifig gar do mo theach.",
+       "en": "I go to work by bicycle during the week, because the office is near my house."
+      },
+      {
+       "x": "Má bhíonn an ghaoth i m'aghaidh, téim ar an mbus.",
+       "en": "If the wind is against me, I go by bus."
+      }
+     ]
+    },
+    {
+     "x": "An raibh fadhb agat ar thuras riamh? Cad a tharla?",
+     "en": "Did you ever have a problem on a trip? What happened?",
+     "s": "Seán",
+     "hints": [
+      "mar gheall ar",
+      "theip ar",
+      "ina dhiaidh sin"
+     ],
+     "model": [
+      {
+       "x": "Bhí mé ag tiomáint chun an aerfoirt, agus theip ar an inneall i lár an tráchta.",
+       "en": "I was driving to the airport, and the engine failed in the middle of the traffic."
+      },
+      {
+       "x": "Chaill mé an eitilt dá bharr sin.",
+       "en": "I missed the flight because of that."
+      },
+      {
+       "x": "Ina dhiaidh sin chaith mé oíche in óstán le hais an aerfoirt.",
+       "en": "After that I spent a night in a hotel beside the airport."
+      }
+     ]
+    },
+    {
+     "x": "Cad atá trasna an bhóthair ó do theach?",
+     "en": "What is across the road from your house?",
+     "s": "Máire",
+     "hints": [
+      "trasna an bhóthair",
+      "os comhair",
+      "ar chúl"
+     ],
+     "model": [
+      {
+       "x": "Tá páirc bheag trasna an bhóthair ó mo theach, agus tá crainn arda timpeall uirthi.",
+       "en": "There's a small park across the road from my house, and there are tall trees around it."
+      },
+      {
+       "x": "Tá siopa ar thaobh amháin di agus séipéal ar an taobh eile.",
+       "en": "There's a shop on one side of it and a church on the other."
+      }
+     ]
+    },
+    {
+     "x": "Ar shiúil tú timpeall locha nó oileáin riamh?",
+     "en": "Have you ever walked around a lake or an island?",
+     "s": "Seán",
+     "hints": [
+      "timpeall an locha",
+      "ar feadh",
+      "os mo chomhair"
+     ],
+     "model": [
+      {
+       "x": "Shiúil. Shiúil mé timpeall an oileáin anuraidh le cara liom.",
+       "en": "Yes. I walked around the island last year with a friend of mine."
+      },
+      {
+       "x": "Thóg sé cúig uair an chloig, agus bhí an ghaoth inár n-aghaidh i rith an ama.",
+       "en": "It took five hours, and the wind was against us all the time."
+      },
+      {
+       "x": "Ach bhí rón os ár gcomhair ar an trá ag deireadh an lae.",
+       "en": "But there was a seal in front of us on the beach at the end of the day."
+      }
+     ]
+    },
+    {
+     "x": "Cad a phacálann tú le haghaidh seachtaine cois farraige?",
+     "en": "What do you pack for a week by the sea?",
+     "s": "Máire",
+     "hints": [
+      "le haghaidh",
+      "in ainneoin",
+      "chun"
+     ],
+     "model": [
+      {
+       "x": "Pacálaim cóta báistí, go háirithe i rith an tsamhraidh.",
+       "en": "I pack a raincoat, especially during the summer."
+      },
+      {
+       "x": "Tugaim puball liom freisin, agus cúpla leabhar chun an t-am a chaitheamh.",
+       "en": "I bring a tent too, and a few books to pass the time."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil tú ar son carranna i lár na cathrach nó ina gcoinne?",
+     "en": "Are you for cars in the city centre or against them?",
+     "s": "Seán",
+     "hints": [
+      "tá mé ina gcoinne",
+      "ar son",
+      "iompar poiblí"
+     ],
+     "model": [
+      {
+       "x": "Tá mé ina gcoinne, mar níl spás ann do choisithe ná do rothaithe.",
+       "en": "I'm against them, because there's no space for pedestrians or cyclists."
+      },
+      {
+       "x": "Is dóigh liom gur fearr an t-iompar poiblí, go háirithe i rith na seachtaine.",
+       "en": "I think public transport is better, especially during the week."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -830,14 +3616,37 @@
    "title": "An e-mail to a guest house",
    "prompt": "Write an e-mail to a guest house: book a room, ask how to get there, and say what you need. 45 to 55 words.",
    "minWords": 45,
-   "maxWords": 60,
-   "plan": ["Book a room: when and for how many nights", "Ask how to get there", "Say what you need"],
+   "maxWords": 55,
+   "plan": [
+    "Book a room: when and for how many nights",
+    "Ask how to get there",
+    "Say what you need"
+   ],
    "checks": [
-    {"label": "At least 45 words", "type": "minWords", "n": 45},
-    {"label": "Book the room: in áirithe", "type": "regex", "pattern": "in áirithe|áirithint"},
-    {"label": "Say when, or for how many nights", "type": "regex", "pattern": "oíche|oícheanta|seachtain|lá |ó Luan|ó Aoine|Dé |coicís"},
-    {"label": "Ask a question", "type": "question"},
-    {"label": "Say what you need", "type": "regex", "pattern": "uaim|uainn|teastaíonn|teastáil|ba mhaith l|gá "}
+    {
+     "label": "At least 45 words",
+     "type": "minWords",
+     "n": 45
+    },
+    {
+     "label": "Book the room: in áirithe",
+     "type": "regex",
+     "pattern": "in áirithe|áirithint"
+    },
+    {
+     "label": "Say when, or for how many nights",
+     "type": "regex",
+     "pattern": "oíche|oícheanta|seachtain|lá |ó Luan|ó Aoine|Dé |coicís"
+    },
+    {
+     "label": "Ask a question",
+     "type": "question"
+    },
+    {
+     "label": "Say what you need",
+     "type": "regex",
+     "pattern": "uaim|uainn|teastaíonn|teastáil|ba mhaith l|gá "
+    }
    ],
    "model": "A chara, ba mhaith liom seomra a chur in áirithe ar feadh trí oíche, ón dóú lá déag d'Fheabhra. Níl carr agam. Conas a rachaidh mé ón stáisiún go dtí an teach? An bhfuil bus ann? Teastaíonn seomra ciúin uaim ar chúl an tí, agus áit le haghaidh mo rothair. Is mise, le meas, Nina"
   },
@@ -847,39 +3656,274 @@
    "prompt": "Your train or bus was very late. Write a polite letter of complaint to the company: what happened, why, what it cost you, and what you would like. About 120 words.",
    "minWords": 100,
    "maxWords": 170,
-   "plan": ["When and where you were travelling", "What happened and why", "What you had to do because of that", "What you would like the company to do"],
+   "plan": [
+    "When and where you were travelling",
+    "What happened and why",
+    "What you had to do because of that",
+    "What you would like the company to do"
+   ],
    "checks": [
-    {"label": "At least 100 words", "type": "minWords", "n": 100},
-    {"label": "Begin and end like a letter", "type": "regex", "pattern": "(a chara|a dhuine uasail)[\\s\\S]*(le meas|is mise)"},
-    {"label": "Say why: de bharr or mar gheall ar", "type": "regex", "pattern": "de bharr|mar gheall|dá bharr|de dheasca"},
-    {"label": "Three prepositions of two words, or chun, trasna, timpeall, cois", "type": "regex", "pattern": "((os c[io]\\S+|os (mo|a|ár) c\\S+|ar chúl|i lár|i measc|ina measc|i rith|le linn|ar feadh|tar éis|i ndiaidh|ina dhiaidh|de bharr|dá bharr|in ainneoin|ar son|in aghaidh|i gcoinne|le haghaidh|thar ceann|i bhfeighil|le hais|chun|trasna|timpeall|cois) [\\s\\S]*){3}"},
-    {"label": "Say what you would like", "type": "regex", "pattern": "ba mhaith l|ar ais|an bhféadf|iarraim|ag iarraidh|ba chóir|ba cheart"}
+    {
+     "label": "At least 100 words",
+     "type": "minWords",
+     "n": 100
+    },
+    {
+     "label": "Begin and end like a letter",
+     "type": "regex",
+     "pattern": "(a chara|a dhuine uasail)[\\s\\S]*(le meas|is mise)"
+    },
+    {
+     "label": "Say why: de bharr or mar gheall ar",
+     "type": "regex",
+     "pattern": "de bharr|mar gheall|dá bharr|de dheasca"
+    },
+    {
+     "label": "Three prepositions of two words, or chun, trasna, timpeall, cois",
+     "type": "regex",
+     "pattern": "((os c[io]\\S+|os (mo|a|ár) c\\S+|ar chúl|i lár|i measc|ina measc|i rith|le linn|ar feadh|tar éis|i ndiaidh|ina dhiaidh|de bharr|dá bharr|in ainneoin|ar son|in aghaidh|i gcoinne|le haghaidh|thar ceann|i bhfeighil|le hais|chun|trasna|timpeall|cois) [\\s\\S]*){3}"
+    },
+    {
+     "label": "Say what you would like",
+     "type": "regex",
+     "pattern": "ba mhaith l|ar ais|an bhféadf|iarraim|ag iarraidh|ba chóir|ba cheart"
+    }
    ],
    "model": "A chara, bhí mé ag taisteal ó Chorcaigh go Baile Átha Cliath ar an traein Dé hAoine, an cúigiú lá de Mhárta. Bhí an traein le himeacht ag a cúig, ach níor tháinig sí go dtí a hocht. Theip ar an inneall, a dúirt fear an stáisiúin. D'fhanamar ar an ardán i rith an ama, in aghaidh na gaoithe, agus ní raibh tae ná caife ar díol. Bhí daoine tinne agus páistí inár measc. Mar gheall ar an moill chaill mé an bus deireanach abhaile, agus dá bharr sin bhí orm íoc as tacsaí. Ba mhaith liom airgead an ticéid agus costas an tacsaí a fháil ar ais. Tá an bille leis an litir seo. An bhféadfá freagra a chur chugam roimh dheireadh na míosa? Is mise, le meas, Áine de Búrca"
   }
  ],
  "test": [
-  {"kind": "choose", "q": "in front of the church", "options": ["os comhair an séipéal", "os comhair an tséipéil", "os comhair an séipéil"], "answer": 1, "why": "Os comhair takes the genitive, with t before s + vowel.", "lesson": "b1-06-l1"},
-  {"kind": "choose", "q": "because of the storm", "options": ["mar gheall ar an stoirm", "mar gheall na stoirme", "de bharr an stoirm"], "answer": 0, "why": "Mar gheall ar takes no genitive.", "lesson": "b1-06-l1"},
-  {"kind": "choose", "q": "among the people", "options": ["i measc ar na daoine", "i measc na daoine", "i measc na ndaoine"], "answer": 2, "why": "I measc na ndaoine is a set phrase.", "lesson": "b1-06-l1"},
-  {"kind": "choose", "q": "across the street", "options": ["trasna an tsráid", "trasna na sráide", "trasna den tsráid"], "answer": 1, "why": "Sráid is feminine: na sráide.", "lesson": "b1-06-l2"},
-  {"kind": "choose", "q": "He went out to mend the wheel.", "options": ["Chuaigh sé amach chun an roth dheisiú.", "Chuaigh sé amach chun deisiú an roth.", "Chuaigh sé amach chun an roth a dheisiú."], "answer": 2, "why": "Chun + object + a + verbal noun, with no genitive.", "lesson": "b1-06-l2"},
-  {"kind": "choose", "q": "You have no idea where you are. What do you say?", "options": ["Tá mé caillte amú.", "Chuaigh mé amú.", "Chuaigh mé i m'aghaidh."], "answer": 1, "why": "To get lost: dul amú.", "lesson": "b1-06-l2"},
-  {"kind": "choose", "q": "Bhí an bád os a gcionn. Who was the boat above?", "options": ["them", "him", "her"], "answer": 0, "why": "Urú after a: them.", "lesson": "b1-06-l3"},
-  {"kind": "choose", "q": "They came after us.", "options": ["Tháinig siad tar éis sinn.", "Tháinig siad i ndiaidh muid.", "Tháinig siad inár ndiaidh."], "answer": 2, "why": "I + ár is inár, with urú on diaidh.", "lesson": "b1-06-l3"},
-  {"kind": "choose", "q": "Colm says: Tá an tae sa mbosca. Where is the tea?", "options": ["in the box", "on the table", "in the van"], "answer": 0, "why": "Sa mbosca is sa bhosca.", "lesson": "b1-06-l3"},
-  {"kind": "gap", "q": "Bhí seanbhus ar chúl na ___. (monarcha)", "x": "monarchan", "en": "There was an old bus behind the factory.", "why": "Monarcha becomes monarchan.", "lesson": "b1-06-l1"},
-  {"kind": "gap", "q": "Chodail sé i rith an ___. (ceol)", "x": "cheoil", "en": "He slept during the music.", "why": "Ceol becomes ceoil, with séimhiú.", "lesson": "b1-06-l1"},
-  {"kind": "gap", "q": "Tá an reilig le hais na ___. (farraige)", "x": "farraige", "en": "The graveyard is beside the sea.", "why": "Farraige has no new ending.", "lesson": "b1-06-l1"},
-  {"kind": "gap", "q": "Tá an bóthar chun na ___ fada. (Gaillimh)", "x": "Gaillimhe", "en": "The road to Galway is long.", "why": "Gaillimh becomes na Gaillimhe.", "lesson": "b1-06-l2"},
-  {"kind": "gap", "q": "Tá balla ard timpeall an ___. (gairdín)", "x": "ghairdín", "en": "There is a high wall around the garden.", "why": "Gairdín has no new ending, only séimhiú.", "lesson": "b1-06-l2"},
-  {"kind": "gap", "q": "Stop an leoraí ___. (i ndiaidh + them)", "x": "ina ndiaidh", "en": "The lorry stopped after them.", "why": "A for them puts urú on diaidh.", "lesson": "b1-06-l3"},
-  {"kind": "type", "en": "The luggage is behind the door.", "x": "Tá an bagáiste ar chúl an dorais.", "alts": ["Tá an bagáiste taobh thiar den doras."], "why": "Ar chúl takes the genitive: an dorais.", "lesson": "b1-06-l1"},
-  {"kind": "type", "en": "We stayed at home because of the wind.", "x": "D'fhanamar sa bhaile de bharr na gaoithe.", "alts": ["D'fhan muid sa bhaile de bharr na gaoithe.", "D'fhanamar sa bhaile mar gheall ar an ngaoth.", "D'fhan muid sa bhaile mar gheall ar an ngaoth.", "D'fhanamar sa bhaile mar gheall ar an ghaoth.", "D'fhan muid sa bhaile mar gheall ar an ghaoth."], "why": "De bharr na gaoithe or mar gheall ar an ngaoth.", "lesson": "b1-06-l1"},
-  {"kind": "type", "en": "There are trees around the house.", "x": "Tá crainn timpeall an tí.", "alts": ["Tá crainn timpeall ar an teach.", "Tá crainn thart ar an teach.", "Tá crainn mórthimpeall an tí."], "why": "Timpeall takes the genitive: an tí.", "lesson": "b1-06-l2"},
-  {"kind": "type", "en": "He sat in front of her.", "x": "Shuigh sé os a comhair.", "alts": ["Shuigh sé síos os a comhair."], "why": "A for her doesn't change comhair.", "lesson": "b1-06-l3"},
-  {"kind": "order", "en": "After that the crew packed the small boat.", "x": "Ina dhiaidh sin phacáil an criú an báidín.", "why": "After that: ina dhiaidh sin.", "lesson": "b1-06-l3"},
-  {"kind": "fix", "bad": "Tá óstán nua in aice an stáisiún.", "x": "Tá óstán nua in aice leis an stáisiún.", "alts": ["Tá óstán nua le hais an stáisiúin.", "Tá óstán nua in aice an stáisiúin."], "en": "There is a new hotel beside the station.", "why": "In aice goes with le.", "lesson": "b1-06-l1"},
-  {"kind": "fix", "bad": "Bhí an chomhairle in aghaidh muid.", "x": "Bhí an chomhairle inár n-aghaidh.", "alts": ["Bhí an chomhairle inár gcoinne."], "en": "The council was against us.", "why": "The possessive goes inside: inár n-aghaidh.", "lesson": "b1-06-l3"}
+  {
+   "kind": "choose",
+   "q": "in front of the church",
+   "options": [
+    "os comhair an séipéal",
+    "os comhair an tséipéil",
+    "os comhair an séipéil"
+   ],
+   "answer": 1,
+   "why": "Os comhair takes the genitive, with t before s + vowel.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "because of the storm",
+   "options": [
+    "mar gheall ar an stoirm",
+    "mar gheall na stoirme",
+    "de bharr an stoirm"
+   ],
+   "answer": 0,
+   "why": "Mar gheall ar takes no genitive.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "among the people",
+   "options": [
+    "i measc ar na daoine",
+    "i measc na daoine",
+    "i measc na ndaoine"
+   ],
+   "answer": 2,
+   "why": "I measc na ndaoine is a set phrase.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "across the street",
+   "options": [
+    "trasna an tsráid",
+    "trasna na sráide",
+    "trasna den tsráid"
+   ],
+   "answer": 1,
+   "why": "Sráid is feminine: na sráide.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "He went out to mend the wheel.",
+   "options": [
+    "Chuaigh sé amach chun an roth dheisiú.",
+    "Chuaigh sé amach chun deisiú an roth.",
+    "Chuaigh sé amach chun an roth a dheisiú."
+   ],
+   "answer": 2,
+   "why": "Chun + object + a + verbal noun, with no genitive.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "You have no idea where you are. What do you say?",
+   "options": [
+    "Tá mé caillte amú.",
+    "Chuaigh mé amú.",
+    "Chuaigh mé i m'aghaidh."
+   ],
+   "answer": 1,
+   "why": "Dul amú means to get lost.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "Bhí an bád os a gcionn. Who was the boat above?",
+   "options": [
+    "them",
+    "him",
+    "her"
+   ],
+   "answer": 0,
+   "why": "Urú after a: them.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "They came after us.",
+   "options": [
+    "Tháinig siad tar éis sinn.",
+    "Tháinig siad i ndiaidh muid.",
+    "Tháinig siad inár ndiaidh."
+   ],
+   "answer": 2,
+   "why": "I + ár is inár, with urú on diaidh.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Colm says: Tá an tae sa mbosca. Where is the tea?",
+   "options": [
+    "in the box",
+    "on the table",
+    "in the van"
+   ],
+   "answer": 0,
+   "why": "Sa mbosca is sa bhosca.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Bhí seanbhus ar chúl na ___. (monarcha)",
+   "x": "monarchan",
+   "en": "There was an old bus behind the factory.",
+   "why": "Monarcha becomes monarchan.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Chodail sé i rith an ___. (ceol)",
+   "x": "cheoil",
+   "en": "He slept during the music.",
+   "why": "Ceol becomes ceoil, with séimhiú.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá an reilig le hais na ___. (farraige)",
+   "x": "farraige",
+   "en": "The graveyard is beside the sea.",
+   "why": "Farraige has no new ending.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá an bóthar chun na ___ fada. (Gaillimh)",
+   "x": "Gaillimhe",
+   "en": "The road to Galway is long.",
+   "why": "Gaillimh becomes na Gaillimhe.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá balla ard timpeall an ___. (gairdín)",
+   "x": "ghairdín",
+   "en": "There is a high wall around the garden.",
+   "why": "Gairdín has no new ending, only séimhiú.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Stop an leoraí ___. (i ndiaidh + them)",
+   "x": "ina ndiaidh",
+   "en": "The lorry stopped after them.",
+   "why": "A for them puts urú on diaidh.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "type",
+   "en": "The luggage is behind the door.",
+   "x": "Tá an bagáiste ar chúl an dorais.",
+   "alts": [
+    "Tá an bagáiste taobh thiar den doras."
+   ],
+   "why": "Ar chúl takes the genitive: an dorais.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "type",
+   "en": "We stayed at home because of the wind.",
+   "x": "D'fhanamar sa bhaile de bharr na gaoithe.",
+   "alts": [
+    "D'fhan muid sa bhaile de bharr na gaoithe.",
+    "D'fhanamar sa bhaile mar gheall ar an ngaoth.",
+    "D'fhan muid sa bhaile mar gheall ar an ngaoth.",
+    "D'fhanamar sa bhaile mar gheall ar an ghaoth.",
+    "D'fhan muid sa bhaile mar gheall ar an ghaoth."
+   ],
+   "why": "De bharr na gaoithe or mar gheall ar an ngaoth.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "type",
+   "en": "There are trees around the house.",
+   "x": "Tá crainn timpeall an tí.",
+   "alts": [
+    "Tá crainn timpeall ar an teach.",
+    "Tá crainn thart ar an teach.",
+    "Tá crainn mórthimpeall an tí."
+   ],
+   "why": "Timpeall takes the genitive: an tí.",
+   "lesson": "b1-06-l2"
+  },
+  {
+   "kind": "type",
+   "en": "He sat in front of her.",
+   "x": "Shuigh sé os a comhair.",
+   "alts": [
+    "Shuigh sé síos os a comhair."
+   ],
+   "why": "A for her doesn't change comhair.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "order",
+   "en": "After that the crew packed the small boat.",
+   "x": "Ina dhiaidh sin phacáil an criú an báidín.",
+   "why": "Ina dhiaidh sin means after that.",
+   "lesson": "b1-06-l3"
+  },
+  {
+   "kind": "fix",
+   "bad": "Tá óstán nua in aice an stáisiún.",
+   "x": "Tá óstán nua in aice leis an stáisiún.",
+   "alts": [
+    "Tá óstán nua le hais an stáisiúin.",
+    "Tá óstán nua in aice an stáisiúin."
+   ],
+   "en": "There is a new hotel beside the station.",
+   "why": "In aice goes with le.",
+   "lesson": "b1-06-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Bhí an chomhairle in aghaidh muid.",
+   "x": "Bhí an chomhairle inár n-aghaidh.",
+   "alts": [
+    "Bhí an chomhairle inár gcoinne."
+   ],
+   "en": "The council was against us.",
+   "why": "The possessive goes inside: inár n-aghaidh.",
+   "lesson": "b1-06-l3"
+  }
  ]
 }

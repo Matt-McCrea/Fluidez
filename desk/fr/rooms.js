@@ -96,7 +96,7 @@
   }
 
   D.rooms = [
-    { id: 'dictee', title: 'La dictée', blurb: 'Listen to a whole chapter dictation, write it out as one paragraph, and see every accent slip marked.', render: dictee },
-    { id: 'accord', title: 'Accord', blurb: 'Noun, adjective and article in one phrase: make the whole thing agree in masculine, feminine, singular and plural.', render: accord }
+    { id: 'dictee', title: 'La dictée', blurb: 'Listen to a whole chapter dictation, write it out as one paragraph, and see every accent slip marked.', kw: ['dictation', 'dictée', 'listening', 'accents', 'spelling'], render: dictee },
+    { id: 'accord', title: 'Accord', blurb: 'Noun, adjective and article in one phrase: make the whole thing agree in masculine, feminine, singular and plural.', kw: ['agreement', 'gender', 'adjectives', 'articles', 'plural'], render: accord }
   ];
 })();

@@ -17,78 +17,299 @@
    "canDo": "say when something happens, happened and will happen",
    "intro": "When, in a sentence that isn't a question, is nuair a, and the a puts séimhiú on the verb. For something to come, Irish has the future after nuair too: nuair a thiocfaidh tú, when you come.",
    "words": [
-    {"x": "earrach (m)", "en": "spring"},
-    {"x": "samhradh (m)", "en": "summer"},
-    {"x": "fómhar (m)", "en": "autumn"},
-    {"x": "geimhreadh (m)", "en": "winter"},
-    {"x": "séasúr (m)", "en": "season"},
-    {"x": "grian (f)", "en": "sun"},
-    {"x": "báisteach (f)", "en": "rain"},
-    {"x": "gaoth (f)", "en": "wind"},
-    {"x": "sneachta (m)", "en": "snow"},
-    {"x": "ceo (m)", "en": "fog"},
-    {"x": "scamall (m)", "en": "cloud"},
-    {"x": "stoirm (f)", "en": "storm"},
-    {"x": "go luath", "en": "early, soon"},
-    {"x": "go mall", "en": "slowly, late"},
-    {"x": "ina dhiaidh sin", "en": "after that"},
-    {"x": "glaofaidh mé ar", "en": "I will call (someone)"}
+    {
+     "x": "earrach (m)",
+     "en": "spring"
+    },
+    {
+     "x": "samhradh (m)",
+     "en": "summer"
+    },
+    {
+     "x": "fómhar (m)",
+     "en": "autumn"
+    },
+    {
+     "x": "geimhreadh (m)",
+     "en": "winter"
+    },
+    {
+     "x": "séasúr (m)",
+     "en": "season"
+    },
+    {
+     "x": "grian (f)",
+     "en": "sun"
+    },
+    {
+     "x": "báisteach (f)",
+     "en": "rain"
+    },
+    {
+     "x": "gaoth (f)",
+     "en": "wind"
+    },
+    {
+     "x": "sneachta (m)",
+     "en": "snow"
+    },
+    {
+     "x": "ceo (m)",
+     "en": "fog"
+    },
+    {
+     "x": "scamall (m)",
+     "en": "cloud"
+    },
+    {
+     "x": "stoirm (f)",
+     "en": "storm"
+    },
+    {
+     "x": "go luath",
+     "en": "early, soon"
+    },
+    {
+     "x": "go mall",
+     "en": "slowly, late"
+    },
+    {
+     "x": "ina dhiaidh sin",
+     "en": "after that"
+    },
+    {
+     "x": "glaofaidh mé ar",
+     "en": "I will call (someone)"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Three times"},
-    {"t": "table", "head": ["Time", "Irish", "English"], "rows": [
-     ["always", "Nuair a thagann sé abhaile, ólann sé tae.", "When he comes home, he drinks tea."],
-     ["always", "Nuair a bhíonn an aimsir go maith, siúlaim.", "When the weather is good, I walk."],
-     ["past", "Nuair a bhí mé óg, bhí cat agam.", "When I was young, I had a cat."],
-     ["past", "Nuair a d'oscail sé an doras, chonaic sé litir.", "When he opened the door, he saw a letter."],
-     ["to come", "Nuair a thiocfaidh tú, beidh tae againn.", "When you come, we'll have tea."],
-     ["to come", "Glaofaidh mé ort nuair a bheidh mé sa bhaile.", "I'll call you when I'm home."]
-    ], "targetCols": [1]},
-    {"t": "p", "html": "The when part can come first or second. <i>Nuair atá</i> is only for what is true now: <i>Suigh síos nuair atá tú anseo</i> (Sit down while you're here)."},
-    {"t": "h", "text": "When not"},
-    {"t": "list", "items": [
-     "present and future, <b>nuair nach</b> + urú: <i>nuair nach mbíonn sé anseo</i> (when he isn't here), <i>nuair nach n-ithim</i> (when I don't eat)",
-     "past, <b>nuair nár</b> + séimhiú: <i>nuair nár fhan sí</i> (when she didn't stay)",
-     "<i>nuair nach raibh, nuair nach ndeachaigh</i>: the six irregular verbs with nach"
-    ]},
-    {"t": "h", "text": "Cathain or nuair"},
-    {"t": "table", "head": ["Question", "Not a question"], "rows": [
-     ["Cathain a thiocfaidh tú?", "Nuair a thiocfaidh tú, beidh áthas orm."],
-     ["Cathain a tháinig an bus?", "Bhí mé anseo nuair a tháinig an bus."]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "The future after nuair a"},
-    {"t": "table", "head": ["Verb", "Future", "nuair a"], "rows": [
-     ["fan, cuir (short)", "fanfaidh, cuirfidh", "nuair a fhanfaidh, nuair a chuirfidh"],
-     ["tosaigh, éirigh (long)", "tosóidh, éireoidh", "nuair a thosóidh, nuair a éireoidh"],
-     ["tá", "beidh", "nuair a bheidh"],
-     ["téigh, tar", "rachaidh, tiocfaidh", "nuair a rachaidh, nuair a thiocfaidh"],
-     ["déan, feic", "déanfaidh, feicfidh", "nuair a dhéanfaidh, nuair a fheicfidh"],
-     ["faigh, tabhair", "gheobhaidh, tabharfaidh", "nuair a gheobhaidh, nuair a thabharfaidh"],
-     ["ith, clois", "íosfaidh, cloisfidh", "nuair a íosfaidh, nuair a chloisfidh"],
-     ["abair, inis", "déarfaidh, inseoidh", "nuair a déarfaidh, nuair a inseoidh"]
-    ], "targetCols": [0, 1, 2]},
-    {"t": "h", "text": "Seasons"},
-    {"t": "table", "head": ["The season", "In the season", "English"], "rows": [
-     ["an t-earrach", "san earrach", "in spring"],
-     ["an samhradh", "sa samhradh", "in summer"],
-     ["an fómhar", "san fhómhar", "in autumn"],
-     ["an geimhreadh", "sa gheimhreadh", "in winter"]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "Time words"},
-    {"t": "list", "items": [
-     "<i>Éirím go luath.</i>: I get up early.",
-     "<i>Téann an bus go mall.</i>: The bus goes slowly.",
-     "<i>ansin, ina dhiaidh sin</i>: then, after that",
-     "<i>ar ball</i>: in a while"
-    ]},
-    {"t": "p", "html": "To call someone is <b>glaoch ar</b>: <i>Glaofaidh mé ort anocht</i> (I'll call you tonight)."},
-    {"t": "ex", "items": [
-     {"x": "Nuair a chuaigh sí amach, thosaigh an bháisteach.", "en": "When she went out, the rain started."},
-     {"x": "Nuair a gheobhaidh mé an litir, inseoidh mé duit é.", "en": "When I get the letter, I'll tell you."},
-     {"x": "Ní théann na báid amach nuair a bhíonn ceo ann.", "en": "The boats don't go out when there is fog."},
-     {"x": "Bíonn brón orm nuair nach bhfeicim an ghrian.", "en": "I'm sad when I don't see the sun."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>nuair a thagann tú amárach</i> is wrong: <i>nuair a thiocfaidh tú amárach</i>.<br><i>cathain a bhí mé óg</i> and <i>nuair a raibh mé óg</i> are wrong: <i>nuair a bhí mé óg</i>."}
+    {
+     "t": "h",
+     "text": "Three times"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Time",
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "always",
+       "Nuair a thagann sé abhaile, ólann sé tae.",
+       "When he comes home, he drinks tea."
+      ],
+      [
+       "always",
+       "Nuair a bhíonn an aimsir go maith, siúlaim.",
+       "When the weather is good, I walk."
+      ],
+      [
+       "past",
+       "Nuair a bhí mé óg, bhí cat agam.",
+       "When I was young, I had a cat."
+      ],
+      [
+       "past",
+       "Nuair a d'oscail sé an doras, chonaic sé litir.",
+       "When he opened the door, he saw a letter."
+      ],
+      [
+       "to come",
+       "Nuair a thiocfaidh tú, beidh tae againn.",
+       "When you come, we'll have tea."
+      ],
+      [
+       "to come",
+       "Glaofaidh mé ort nuair a bheidh mé sa bhaile.",
+       "I'll call you when I'm home."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The when part can come first or second. <i>Nuair atá</i> is only for what is true now: <i>Suigh síos nuair atá tú anseo</i> (Sit down while you're here)."
+    },
+    {
+     "t": "h",
+     "text": "When not"
+    },
+    {
+     "t": "list",
+     "items": [
+      "present and future, <b>nuair nach</b> + urú: <i>nuair nach mbíonn sé anseo</i> (when he isn't here), <i>nuair nach n-ithim</i> (when I don't eat)",
+      "past, <b>nuair nár</b> + séimhiú: <i>nuair nár fhan sí</i> (when she didn't stay)",
+      "<i>nuair nach raibh, nuair nach ndeachaigh</i>: the six irregular verbs with nach"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Cathain or nuair"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Question",
+      "Not a question"
+     ],
+     "rows": [
+      [
+       "Cathain a thiocfaidh tú?",
+       "Nuair a thiocfaidh tú, beidh áthas orm."
+      ],
+      [
+       "Cathain a tháinig an bus?",
+       "Bhí mé anseo nuair a tháinig an bus."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The future after nuair a"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Verb",
+      "Future",
+      "nuair a"
+     ],
+     "rows": [
+      [
+       "fan, cuir (short)",
+       "fanfaidh, cuirfidh",
+       "nuair a fhanfaidh, nuair a chuirfidh"
+      ],
+      [
+       "tosaigh, éirigh (long)",
+       "tosóidh, éireoidh",
+       "nuair a thosóidh, nuair a éireoidh"
+      ],
+      [
+       "tá",
+       "beidh",
+       "nuair a bheidh"
+      ],
+      [
+       "téigh, tar",
+       "rachaidh, tiocfaidh",
+       "nuair a rachaidh, nuair a thiocfaidh"
+      ],
+      [
+       "déan, feic",
+       "déanfaidh, feicfidh",
+       "nuair a dhéanfaidh, nuair a fheicfidh"
+      ],
+      [
+       "faigh, tabhair",
+       "gheobhaidh, tabharfaidh",
+       "nuair a gheobhaidh, nuair a thabharfaidh"
+      ],
+      [
+       "ith, clois",
+       "íosfaidh, cloisfidh",
+       "nuair a íosfaidh, nuair a chloisfidh"
+      ],
+      [
+       "abair, inis",
+       "déarfaidh, inseoidh",
+       "nuair a déarfaidh, nuair a inseoidh"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Seasons"
+    },
+    {
+     "t": "table",
+     "head": [
+      "The season",
+      "In the season",
+      "English"
+     ],
+     "rows": [
+      [
+       "an t-earrach",
+       "san earrach",
+       "in spring"
+      ],
+      [
+       "an samhradh",
+       "sa samhradh",
+       "in summer"
+      ],
+      [
+       "an fómhar",
+       "san fhómhar",
+       "in autumn"
+      ],
+      [
+       "an geimhreadh",
+       "sa gheimhreadh",
+       "in winter"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Time words"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Éirím go luath.</i>: I get up early.",
+      "<i>Téann an bus go mall.</i>: The bus goes slowly.",
+      "<i>ansin, ina dhiaidh sin</i>: then, after that",
+      "<i>ar ball</i>: in a while"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "To call someone is <b>glaoch ar</b>: <i>Glaofaidh mé ort anocht</i> (I'll call you tonight)."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Nuair a chuaigh sí amach, thosaigh an bháisteach.",
+       "en": "When she went out, the rain started."
+      },
+      {
+       "x": "Nuair a gheobhaidh mé an litir, inseoidh mé duit é.",
+       "en": "When I get the letter, I'll tell you."
+      },
+      {
+       "x": "Ní théann na báid amach nuair a bhíonn ceo ann.",
+       "en": "The boats don't go out when there is fog."
+      },
+      {
+       "x": "Bíonn brón orm nuair nach bhfeicim an ghrian.",
+       "en": "I'm sad when I don't see the sun."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>nuair a thagann tú amárach</i> is wrong: <i>nuair a thiocfaidh tú amárach</i>.<br><i>cathain a bhí mé óg</i> and <i>nuair a raibh mé óg</i> are wrong: <i>nuair a bhí mé óg</i>."
+    }
    ],
    "rules": [
     "when: nuair a + séimhiú",
@@ -98,48 +319,316 @@
     "to call someone: glaoch ar, Glaofaidh mé ort."
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "When you come, I'll make tea.", "options": ["Nuair a thiocfaidh tú, déanfaidh mé tae.", "Nuair a thagann tú, déanfaidh mé tae.", "Cathain a thiocfaidh tú, déanfaidh mé tae."], "answer": 0, "why": "Something to come: the future in both parts."},
-     {"q": "when I was young", "options": ["cathain a bhí mé óg", "nuair a raibh mé óg", "nuair a bhí mé óg"], "answer": 2, "why": "Nuair a takes bhí."},
-     {"q": "When does the bus come?", "options": ["Nuair a thagann an bus?", "Cathain a thagann an bus?", "Cathain thagann an bus?"], "answer": 1, "why": "A question: cathain a."},
-     {"q": "When he's at home, he reads.", "options": ["Nuair bhíonn sé sa bhaile, léann sé.", "Nuair a bhíonn sé sa bhaile, léann sé.", "Nuair a mbíonn sé sa bhaile, léann sé."], "answer": 1, "why": "Nuair a puts séimhiú on bíonn."},
-     {"q": "when she didn't come", "options": ["nuair níor tháinig sí", "nuair nach tháinig sí", "nuair nár tháinig sí"], "answer": 2, "why": "Not in the past: nuair nár."},
-     {"q": "You'll be home at six. You'll call your friend then. What do you say?", "options": ["Glaofaidh mé ort nuair a bheidh mé sa bhaile.", "Glaofaidh mé ort nuair atá mé sa bhaile.", "Glaofaidh mé ort cathain a bheidh mé sa bhaile."], "answer": 0, "why": "Something to come: nuair a bheidh."},
-     {"q": "in winter", "options": ["sa geimhreadh", "san gheimhreadh", "sa gheimhreadh"], "answer": 2, "why": "Sa puts séimhiú on g."},
-     {"q": "when he isn't here", "options": ["nuair nach bíonn sé anseo", "nuair nach mbíonn sé anseo", "nuair ní bhíonn sé anseo"], "answer": 1, "why": "Nuair nach puts urú on bíonn."},
-     {"q": "I'll call Nóra after that.", "options": ["Glaofaidh mé ar Nóra ina dhiaidh sin.", "Glaofaidh mé de Nóra ina dhiaidh sin.", "Glaofaidh mé le Nóra ina dhiaidh sin."], "answer": 0, "why": "To call someone: glaoch ar."}
-    ]},
-    {"kind": "gap", "title": "Give the right form", "help": "Put the verb in brackets in the right form.", "items": [
-     {"q": "Nuair a ___ mé óg, bhí cat agam. (tá)", "x": "bhí", "en": "When I was young, I had a cat.", "why": "Past: nuair a bhí."},
-     {"q": "Nuair a ___ tú anocht, beidh an tae ar an mbord. (tar)", "x": "thiocfaidh", "en": "When you come tonight, the tea will be on the table.", "why": "Something to come: the future, with séimhiú."},
-     {"q": "Nuair a ___ Eoin abhaile, ólann sé tae. (tar)", "x": "thagann", "en": "When Eoin comes home, he drinks tea.", "why": "Every time: the present."},
-     {"q": "Glaofaidh mé ort nuair a ___ mé i nGaillimh. (tá)", "x": "bheidh", "en": "I'll call you when I'm in Galway.", "why": "Something to come: nuair a bheidh."},
-     {"q": "Nuair a ___ sé an doras, chonaic sé litir. (oscail)", "x": "d'oscail", "en": "When he opened the door, he saw a letter.", "why": "D' stays after a."},
-     {"q": "Nuair a ___ mé Nóra, inseoidh mé an scéal di. (feic)", "x": "fheicfidh", "en": "When I see Nóra, I'll tell her the story.", "why": "Something to come: the future, with séimhiú."},
-     {"q": "Bím tuirseach nuair nach ___ bricfeasta. (ith, I)", "x": "n-ithim", "alts": ["n-itheann mé"], "en": "I'm tired when I don't eat breakfast.", "why": "Nach puts n- on a vowel."},
-     {"q": "Bhí brón orm nuair nár ___ sí. (fan)", "x": "fhan", "en": "I was sad when she didn't stay.", "why": "Nár + séimhiú, with no d'."},
-     {"q": "Nuair a ___ an samhradh, dúnfaidh an caife. (críochnaigh)", "x": "chríochnóidh", "en": "When the summer ends, the café will close.", "why": "Something to come: the future, with séimhiú."},
-     {"q": "Nuair a ___ sí amach, thosaigh an stoirm. (téigh)", "x": "chuaigh", "en": "When she went out, the storm started.", "why": "The past of téigh is chuaigh."},
-     {"q": "Beidh áthas orm nuair a ___ mé an post. (faigh)", "x": "gheobhaidh", "en": "I'll be happy when I get the job.", "why": "The future of faigh is gheobhaidh."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "When I was small, we lived in the city.", "x": "Nuair a bhí mé beag, bhíomar inár gcónaí sa chathair.", "alts": ["Bhíomar inár gcónaí sa chathair nuair a bhí mé beag."], "why": "Nuair a, then the verb."},
-     {"en": "I will see you when I return.", "x": "Feicfidh mé thú nuair a fhillfidh mé.", "alts": ["Nuair a fhillfidh mé feicfidh mé thú."], "why": "Something to come: the future in both parts."},
-     {"en": "When the sun comes, everyone goes to the beach.", "x": "Nuair a thagann an ghrian, téann gach duine go dtí an trá.", "alts": ["Téann gach duine go dtí an trá nuair a thagann an ghrian."], "why": "Every time: the present in both parts."},
-     {"en": "She was reading when the storm started.", "x": "Bhí sí ag léamh nuair a thosaigh an stoirm.", "alts": ["Nuair a thosaigh an stoirm bhí sí ag léamh."], "why": "Nuair a can come second."},
-     {"en": "There is often snow here in winter.", "x": "Bíonn sneachta anseo go minic sa gheimhreadh.", "alts": ["Bíonn sneachta go minic anseo sa gheimhreadh.", "Sa gheimhreadh bíonn sneachta anseo go minic."], "why": "What usually is: bíonn."},
-     {"en": "When will you call Nóra?", "x": "Cathain a ghlaofaidh tú ar Nóra?", "why": "A question: cathain a."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "When I was young, I lived in Derry.", "x": "Nuair a bhí mé óg, bhí mé i mo chónaí i nDoire.", "alts": ["Bhí mé i mo chónaí i nDoire nuair a bhí mé óg.", "Nuair a bhí mé óg, bhí cónaí orm i nDoire.", "Nuair a bhí mé óg, chónaigh mé i nDoire.", "Chónaigh mé i nDoire nuair a bhí mé óg."], "why": "Past: nuair a bhí."},
-     {"en": "When he comes home, he drinks tea.", "x": "Nuair a thagann sé abhaile, ólann sé tae.", "alts": ["Ólann sé tae nuair a thagann sé abhaile."], "why": "Every time: the present."},
-     {"en": "I'll call you when I get the letter.", "x": "Glaofaidh mé ort nuair a gheobhaidh mé an litir.", "alts": ["Nuair a gheobhaidh mé an litir, glaofaidh mé ort.", "Cuirfidh mé glao ort nuair a gheobhaidh mé an litir.", "Glaofaidh mé oraibh nuair a gheobhaidh mé an litir."], "why": "Something to come: the future in both parts."},
-     {"en": "When will you come?", "x": "Cathain a thiocfaidh tú?", "alts": ["Cathain a thiocfaidh sibh?", "Cén uair a thiocfaidh tú?", "Cén uair a thiocfaidh sibh?", "Cá huair a thiocfaidh tú?", "Cá huair a thiocfaidh sibh?"], "why": "A question: cathain a."},
-     {"en": "When she opened the door, she saw snow.", "x": "Nuair a d'oscail sí an doras, chonaic sí sneachta.", "alts": ["Chonaic sí sneachta nuair a d'oscail sí an doras."], "why": "D' stays after a."},
-     {"en": "I'm happy when there is no wind.", "x": "Bím sásta nuair nach mbíonn gaoth ann.", "alts": ["Bím sásta nuair nach mbíonn aon ghaoth ann.", "Tá mé sásta nuair nach mbíonn gaoth ann.", "Bíonn áthas orm nuair nach mbíonn gaoth ann.", "Nuair nach mbíonn gaoth ann, bím sásta.", "Táim sásta nuair nach mbíonn gaoth ann."], "why": "Not: nuair nach. There is no wind needs ann."},
-     {"en": "When the rain starts, we will go home.", "x": "Nuair a thosóidh an bháisteach, rachaimid abhaile.", "alts": ["Nuair a thosóidh an bháisteach, rachaidh muid abhaile.", "Rachaimid abhaile nuair a thosóidh an bháisteach.", "Rachaidh muid abhaile nuair a thosóidh an bháisteach.", "Nuair a thosóidh an fhearthainn, rachaimid abhaile."], "why": "Something to come: thosóidh."},
-     {"en": "I like the sea in autumn.", "x": "Is maith liom an fharraige san fhómhar.", "alts": ["Taitníonn an fharraige liom san fhómhar."], "why": "Before f + vowel sa is san, with séimhiú."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "When you come, I'll make tea.",
+       "options": [
+        "Nuair a thiocfaidh tú, déanfaidh mé tae.",
+        "Nuair a thagann tú, déanfaidh mé tae.",
+        "Cathain a thiocfaidh tú, déanfaidh mé tae."
+       ],
+       "answer": 0,
+       "why": "Something to come: the future in both parts."
+      },
+      {
+       "q": "when I was young",
+       "options": [
+        "cathain a bhí mé óg",
+        "nuair a raibh mé óg",
+        "nuair a bhí mé óg"
+       ],
+       "answer": 2,
+       "why": "Nuair a takes bhí."
+      },
+      {
+       "q": "When does the bus come?",
+       "options": [
+        "Nuair a thagann an bus?",
+        "Cathain a thagann an bus?",
+        "Cathain thagann an bus?"
+       ],
+       "answer": 1,
+       "why": "In a question, use cathain a."
+      },
+      {
+       "q": "When he's at home, he reads.",
+       "options": [
+        "Nuair bhíonn sé sa bhaile, léann sé.",
+        "Nuair a bhíonn sé sa bhaile, léann sé.",
+        "Nuair a mbíonn sé sa bhaile, léann sé."
+       ],
+       "answer": 1,
+       "why": "Nuair a puts séimhiú on bíonn."
+      },
+      {
+       "q": "when she didn't come",
+       "options": [
+        "nuair níor tháinig sí",
+        "nuair nach tháinig sí",
+        "nuair nár tháinig sí"
+       ],
+       "answer": 2,
+       "why": "Not in the past: nuair nár."
+      },
+      {
+       "q": "You'll be home at six. You'll call your friend then. What do you say?",
+       "options": [
+        "Glaofaidh mé ort nuair a bheidh mé sa bhaile.",
+        "Glaofaidh mé ort nuair atá mé sa bhaile.",
+        "Glaofaidh mé ort cathain a bheidh mé sa bhaile."
+       ],
+       "answer": 0,
+       "why": "Something to come: nuair a bheidh."
+      },
+      {
+       "q": "in winter",
+       "options": [
+        "sa geimhreadh",
+        "san gheimhreadh",
+        "sa gheimhreadh"
+       ],
+       "answer": 2,
+       "why": "Sa puts séimhiú on g."
+      },
+      {
+       "q": "when he isn't here",
+       "options": [
+        "nuair nach bíonn sé anseo",
+        "nuair nach mbíonn sé anseo",
+        "nuair ní bhíonn sé anseo"
+       ],
+       "answer": 1,
+       "why": "Nuair nach puts urú on bíonn."
+      },
+      {
+       "q": "I'll call Nóra after that.",
+       "options": [
+        "Glaofaidh mé ar Nóra ina dhiaidh sin.",
+        "Glaofaidh mé de Nóra ina dhiaidh sin.",
+        "Glaofaidh mé le Nóra ina dhiaidh sin."
+       ],
+       "answer": 0,
+       "why": "Glaoch ar means to call someone."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Give the right form",
+     "help": "Put the verb in brackets in the right form.",
+     "items": [
+      {
+       "q": "Nuair a ___ mé óg, bhí cat agam. (tá)",
+       "x": "bhí",
+       "en": "When I was young, I had a cat.",
+       "why": "In the past, use nuair a bhí."
+      },
+      {
+       "q": "Nuair a ___ tú anocht, beidh an tae ar an mbord. (tar)",
+       "x": "thiocfaidh",
+       "en": "When you come tonight, the tea will be on the table.",
+       "why": "Something to come: the future, with séimhiú."
+      },
+      {
+       "q": "Nuair a ___ Eoin abhaile, ólann sé tae. (tar)",
+       "x": "thagann",
+       "en": "When Eoin comes home, he drinks tea.",
+       "why": "For every time, use the present."
+      },
+      {
+       "q": "Glaofaidh mé ort nuair a ___ mé i nGaillimh. (tá)",
+       "x": "bheidh",
+       "en": "I'll call you when I'm in Galway.",
+       "why": "Something to come: nuair a bheidh."
+      },
+      {
+       "q": "Nuair a ___ sé an doras, chonaic sé litir. (oscail)",
+       "x": "d'oscail",
+       "en": "When he opened the door, he saw a letter.",
+       "why": "D' stays after a."
+      },
+      {
+       "q": "Nuair a ___ mé Nóra, inseoidh mé an scéal di. (feic)",
+       "x": "fheicfidh",
+       "en": "When I see Nóra, I'll tell her the story.",
+       "why": "Something to come: the future, with séimhiú."
+      },
+      {
+       "q": "Bím tuirseach nuair nach ___ bricfeasta. (ith, I)",
+       "x": "n-ithim",
+       "alts": [
+        "n-itheann mé"
+       ],
+       "en": "I'm tired when I don't eat breakfast.",
+       "why": "Nach puts n- on a vowel."
+      },
+      {
+       "q": "Bhí brón orm nuair nár ___ sí. (fan)",
+       "x": "fhan",
+       "en": "I was sad when she didn't stay.",
+       "why": "Nár + séimhiú, with no d'."
+      },
+      {
+       "q": "Nuair a ___ an samhradh, dúnfaidh an caife. (críochnaigh)",
+       "x": "chríochnóidh",
+       "en": "When the summer ends, the café will close.",
+       "why": "Something to come: the future, with séimhiú."
+      },
+      {
+       "q": "Nuair a ___ sí amach, thosaigh an stoirm. (téigh)",
+       "x": "chuaigh",
+       "en": "When she went out, the storm started.",
+       "why": "The past of téigh is chuaigh."
+      },
+      {
+       "q": "Beidh áthas orm nuair a ___ mé an post. (faigh)",
+       "x": "gheobhaidh",
+       "en": "I'll be happy when I get the job.",
+       "why": "The future of faigh is gheobhaidh."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "When I was small, we lived in the city.",
+       "x": "Nuair a bhí mé beag, bhíomar inár gcónaí sa chathair.",
+       "alts": [
+        "Bhíomar inár gcónaí sa chathair nuair a bhí mé beag."
+       ],
+       "why": "Nuair a, then the verb."
+      },
+      {
+       "en": "I will see you when I return.",
+       "x": "Feicfidh mé thú nuair a fhillfidh mé.",
+       "alts": [
+        "Nuair a fhillfidh mé feicfidh mé thú."
+       ],
+       "why": "Something to come: the future in both parts."
+      },
+      {
+       "en": "When the sun comes, everyone goes to the beach.",
+       "x": "Nuair a thagann an ghrian, téann gach duine go dtí an trá.",
+       "alts": [
+        "Téann gach duine go dtí an trá nuair a thagann an ghrian."
+       ],
+       "why": "Every time: the present in both parts."
+      },
+      {
+       "en": "She was reading when the storm started.",
+       "x": "Bhí sí ag léamh nuair a thosaigh an stoirm.",
+       "alts": [
+        "Nuair a thosaigh an stoirm bhí sí ag léamh."
+       ],
+       "why": "Nuair a can come second."
+      },
+      {
+       "en": "There is often snow here in winter.",
+       "x": "Bíonn sneachta anseo go minic sa gheimhreadh.",
+       "alts": [
+        "Bíonn sneachta go minic anseo sa gheimhreadh.",
+        "Sa gheimhreadh bíonn sneachta anseo go minic."
+       ],
+       "why": "Bíonn means what usually is."
+      },
+      {
+       "en": "When will you call Nóra?",
+       "x": "Cathain a ghlaofaidh tú ar Nóra?",
+       "why": "In a question, use cathain a."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "When I was young, I lived in Derry.",
+       "x": "Nuair a bhí mé óg, bhí mé i mo chónaí i nDoire.",
+       "alts": [
+        "Bhí mé i mo chónaí i nDoire nuair a bhí mé óg.",
+        "Nuair a bhí mé óg, bhí cónaí orm i nDoire.",
+        "Nuair a bhí mé óg, chónaigh mé i nDoire.",
+        "Chónaigh mé i nDoire nuair a bhí mé óg."
+       ],
+       "why": "In the past, use nuair a bhí."
+      },
+      {
+       "en": "When he comes home, he drinks tea.",
+       "x": "Nuair a thagann sé abhaile, ólann sé tae.",
+       "alts": [
+        "Ólann sé tae nuair a thagann sé abhaile."
+       ],
+       "why": "For every time, use the present."
+      },
+      {
+       "en": "I'll call you when I get the letter.",
+       "x": "Glaofaidh mé ort nuair a gheobhaidh mé an litir.",
+       "alts": [
+        "Nuair a gheobhaidh mé an litir, glaofaidh mé ort.",
+        "Cuirfidh mé glao ort nuair a gheobhaidh mé an litir.",
+        "Glaofaidh mé oraibh nuair a gheobhaidh mé an litir."
+       ],
+       "why": "Something to come: the future in both parts."
+      },
+      {
+       "en": "When will you come?",
+       "x": "Cathain a thiocfaidh tú?",
+       "alts": [
+        "Cathain a thiocfaidh sibh?",
+        "Cén uair a thiocfaidh tú?",
+        "Cén uair a thiocfaidh sibh?",
+        "Cá huair a thiocfaidh tú?",
+        "Cá huair a thiocfaidh sibh?"
+       ],
+       "why": "In a question, use cathain a."
+      },
+      {
+       "en": "When she opened the door, she saw snow.",
+       "x": "Nuair a d'oscail sí an doras, chonaic sí sneachta.",
+       "alts": [
+        "Chonaic sí sneachta nuair a d'oscail sí an doras."
+       ],
+       "why": "D' stays after a."
+      },
+      {
+       "en": "I'm happy when there is no wind.",
+       "x": "Bím sásta nuair nach mbíonn gaoth ann.",
+       "alts": [
+        "Bím sásta nuair nach mbíonn aon ghaoth ann.",
+        "Tá mé sásta nuair nach mbíonn gaoth ann.",
+        "Bíonn áthas orm nuair nach mbíonn gaoth ann.",
+        "Nuair nach mbíonn gaoth ann, bím sásta.",
+        "Táim sásta nuair nach mbíonn gaoth ann."
+       ],
+       "why": "Not: nuair nach. There is no wind needs ann."
+      },
+      {
+       "en": "When the rain starts, we will go home.",
+       "x": "Nuair a thosóidh an bháisteach, rachaimid abhaile.",
+       "alts": [
+        "Nuair a thosóidh an bháisteach, rachaidh muid abhaile.",
+        "Rachaimid abhaile nuair a thosóidh an bháisteach.",
+        "Rachaidh muid abhaile nuair a thosóidh an bháisteach.",
+        "Nuair a thosóidh an fhearthainn, rachaimid abhaile."
+       ],
+       "why": "Something to come: thosóidh."
+      },
+      {
+       "en": "I like the sea in autumn.",
+       "x": "Is maith liom an fharraige san fhómhar.",
+       "alts": [
+        "Taitníonn an fharraige liom san fhómhar."
+       ],
+       "why": "Before f + vowel sa is san, with séimhiú."
+      }
+     ]
+    }
    ]
   },
   {
@@ -148,74 +637,243 @@
    "canDo": "say what you will do if something happens, and if it doesn't",
    "intro": "If is má + séimhiú. If not, or unless, is mura + urú. For something to come Irish uses the present after them, and for to be it uses bíonn: má bhíonn sé tirim amárach, if it's dry tomorrow.",
    "words": [
-    {"x": "tirim", "en": "dry"},
-    {"x": "grianmhar", "en": "sunny"},
-    {"x": "scamallach", "en": "cloudy"},
-    {"x": "gaofar", "en": "windy"},
-    {"x": "teas (m)", "en": "heat"},
-    {"x": "fuacht (m)", "en": "cold"},
-    {"x": "sioc (m)", "en": "frost"},
-    {"x": "tintreach (f)", "en": "lightning"},
-    {"x": "toirneach (f)", "en": "thunder"},
-    {"x": "scáth báistí (m)", "en": "umbrella"},
-    {"x": "tonn (f)", "en": "wave"},
-    {"x": "taoide (f)", "en": "tide"},
-    {"x": "rópa (m)", "en": "rope"},
-    {"x": "cé (f)", "en": "quay"},
-    {"x": "fliuchaim", "en": "I wet"},
-    {"x": "má", "en": "if"}
+    {
+     "x": "tirim",
+     "en": "dry"
+    },
+    {
+     "x": "grianmhar",
+     "en": "sunny"
+    },
+    {
+     "x": "scamallach",
+     "en": "cloudy"
+    },
+    {
+     "x": "gaofar",
+     "en": "windy"
+    },
+    {
+     "x": "teas (m)",
+     "en": "heat"
+    },
+    {
+     "x": "fuacht (m)",
+     "en": "cold"
+    },
+    {
+     "x": "sioc (m)",
+     "en": "frost"
+    },
+    {
+     "x": "tintreach (f)",
+     "en": "lightning"
+    },
+    {
+     "x": "toirneach (f)",
+     "en": "thunder"
+    },
+    {
+     "x": "scáth báistí (m)",
+     "en": "umbrella"
+    },
+    {
+     "x": "tonn (f)",
+     "en": "wave"
+    },
+    {
+     "x": "taoide (f)",
+     "en": "tide"
+    },
+    {
+     "x": "rópa (m)",
+     "en": "rope"
+    },
+    {
+     "x": "cé (f)",
+     "en": "quay"
+    },
+    {
+     "x": "fliuchaim",
+     "en": "I wet"
+    },
+    {
+     "x": "má",
+     "en": "if"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "If: má + séimhiú"},
-    {"t": "table", "head": ["Time", "Irish", "English"], "rows": [
-     ["now", "Má tá ocras ort, ith rud éigin.", "If you're hungry, eat something."],
-     ["to come", "Má bhíonn sé tirim amárach, rachaimid ag siúl.", "If it's dry tomorrow, we'll go walking."],
-     ["to come", "Má thagann Eoin, beidh áthas orm.", "If Eoin comes, I'll be happy."],
-     ["to come", "Má fhaighim an post, fanfaidh mé anseo.", "If I get the job, I'll stay here."],
-     ["past", "Má d'fhág sí inné, beidh sí anseo anois.", "If she left yesterday, she'll be here now."],
-     ["past", "Má chuaigh sé abhaile, níor inis sé dom.", "If he went home, he didn't tell me."]
-    ], "targetCols": [1]},
-    {"t": "p", "html": "<i>Tá</i> and <i>deir</i> don't change: <i>má tá, má deir</i>. A vowel doesn't change: <i>má itheann, má ólann</i>. In the past <i>fuair</i> and <i>dúirt</i> stay as they are: <i>má fuair sé an litir</i>."},
-    {"t": "h", "text": "If not, unless: mura + urú"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["Mura bhfuil tú tinn, tar linn.", "If you're not sick, come with us."],
-     ["Mura mbíonn an bus ann, siúlfaidh mé.", "If the bus isn't there, I'll walk."],
-     ["Mura dtagann siad, rachaidh mé abhaile.", "If they don't come, I'll go home."],
-     ["Mura n-itheann tú do dhinnéar, beidh ocras ort.", "If you don't eat your dinner, you'll be hungry."]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "With is: más and mura"},
-    {"t": "list", "items": [
-     "<i>más maith leat</i>: if you like",
-     "<i>más féidir</i>: if possible",
-     "<i>más fíor sin</i>: if that's true",
-     "<i>mura maith leat é</i>: if you don't like it"
-    ]},
-    {"t": "h", "text": "Telling someone what to do"},
-    {"t": "list", "items": [
-     "<i>Má fheiceann tú Nóra, abair léi é.</i>: If you see Nóra, tell her.",
-     "<i>Ná téigh amach má bhíonn sé gaofar.</i>: Don't go out if it's windy.",
-     "<i>Tar linn más maith leat.</i>: Come with us if you like."
-    ]},
-    {"t": "h", "text": "When or if"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["Nuair a thiocfaidh Eoin, íosfaimid.", "When Eoin comes, we'll eat. (He is coming.)"],
-     ["Má thagann Eoin, íosfaimid.", "If Eoin comes, we'll eat. (Maybe he isn't.)"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "Weather and sea"},
-    {"t": "list", "items": [
-     "<i>Tá sé ag cur báistí.</i>: It's raining.",
-     "<i>Tá sé ag cur sneachta.</i>: It's snowing.",
-     "<i>Tá toirneach agus tintreach ann.</i>: There's thunder and lightning.",
-     "<i>Fliuchann na tonnta an ché.</i>: The waves wet the quay.",
-     "<i>Is fuath liom an fuacht agus an sioc.</i>: I hate the cold and the frost."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Má bhriseann an rópa, caillfimid an bád.", "en": "If the rope breaks, we'll lose the boat."},
-     {"x": "Tabhair leat scáth báistí má tá sé ag cur báistí.", "en": "Take an umbrella with you if it's raining."},
-     {"x": "Má deir Máire é, tá sé fíor.", "en": "If Máire says it, it's true."},
-     {"x": "Mura bhfuil an taoide ard, fanfaimid ar an gcé.", "en": "If the tide isn't high, we'll wait on the quay."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Má bheidh sé tirim</i> is wrong: <i>Má bhíonn sé tirim</i>. Never the future after má.<br><i>má dtagann</i> is wrong: <i>má thagann</i>.<br><i>má níl</i> and <i>mura tá</i> are wrong: <i>mura bhfuil</i>.<br><i>más tá</i> is wrong: <i>má tá</i>."}
+    {
+     "t": "h",
+     "text": "If: má + séimhiú"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Time",
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "now",
+       "Má tá ocras ort, ith rud éigin.",
+       "If you're hungry, eat something."
+      ],
+      [
+       "to come",
+       "Má bhíonn sé tirim amárach, rachaimid ag siúl.",
+       "If it's dry tomorrow, we'll go walking."
+      ],
+      [
+       "to come",
+       "Má thagann Eoin, beidh áthas orm.",
+       "If Eoin comes, I'll be happy."
+      ],
+      [
+       "to come",
+       "Má fhaighim an post, fanfaidh mé anseo.",
+       "If I get the job, I'll stay here."
+      ],
+      [
+       "past",
+       "Má d'fhág sí inné, beidh sí anseo anois.",
+       "If she left yesterday, she'll be here now."
+      ],
+      [
+       "past",
+       "Má chuaigh sé abhaile, níor inis sé dom.",
+       "If he went home, he didn't tell me."
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Tá</i> and <i>deir</i> don't change: <i>má tá, má deir</i>. A vowel doesn't change: <i>má itheann, má ólann</i>. In the past <i>fuair</i> and <i>dúirt</i> stay as they are: <i>má fuair sé an litir</i>."
+    },
+    {
+     "t": "h",
+     "text": "If not, unless: mura + urú"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Mura bhfuil tú tinn, tar linn.",
+       "If you're not sick, come with us."
+      ],
+      [
+       "Mura mbíonn an bus ann, siúlfaidh mé.",
+       "If the bus isn't there, I'll walk."
+      ],
+      [
+       "Mura dtagann siad, rachaidh mé abhaile.",
+       "If they don't come, I'll go home."
+      ],
+      [
+       "Mura n-itheann tú do dhinnéar, beidh ocras ort.",
+       "If you don't eat your dinner, you'll be hungry."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "With is: más and mura"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>más maith leat</i>: if you like",
+      "<i>más féidir</i>: if possible",
+      "<i>más fíor sin</i>: if that's true",
+      "<i>mura maith leat é</i>: if you don't like it"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Telling someone what to do"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Má fheiceann tú Nóra, abair léi é.</i>: If you see Nóra, tell her.",
+      "<i>Ná téigh amach má bhíonn sé gaofar.</i>: Don't go out if it's windy.",
+      "<i>Tar linn más maith leat.</i>: Come with us if you like."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "When or if"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Nuair a thiocfaidh Eoin, íosfaimid.",
+       "When Eoin comes, we'll eat. (He is coming.)"
+      ],
+      [
+       "Má thagann Eoin, íosfaimid.",
+       "If Eoin comes, we'll eat. (Maybe he isn't.)"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Weather and sea"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá sé ag cur báistí.</i>: It's raining.",
+      "<i>Tá sé ag cur sneachta.</i>: It's snowing.",
+      "<i>Tá toirneach agus tintreach ann.</i>: There's thunder and lightning.",
+      "<i>Fliuchann na tonnta an ché.</i>: The waves wet the quay.",
+      "<i>Is fuath liom an fuacht agus an sioc.</i>: I hate the cold and the frost."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Má bhriseann an rópa, caillfimid an bád.",
+       "en": "If the rope breaks, we'll lose the boat."
+      },
+      {
+       "x": "Tabhair leat scáth báistí má tá sé ag cur báistí.",
+       "en": "Take an umbrella with you if it's raining."
+      },
+      {
+       "x": "Má deir Máire é, tá sé fíor.",
+       "en": "If Máire says it, it's true."
+      },
+      {
+       "x": "Mura bhfuil an taoide ard, fanfaimid ar an gcé.",
+       "en": "If the tide isn't high, we'll wait on the quay."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Má bheidh sé tirim</i> is wrong: <i>Má bhíonn sé tirim</i>. Never the future after má.<br><i>má dtagann</i> is wrong: <i>má thagann</i>.<br><i>má níl</i> and <i>mura tá</i> are wrong: <i>mura bhfuil</i>.<br><i>más tá</i> is wrong: <i>má tá</i>."
+    }
    ],
    "rules": [
     "if: má + séimhiú; má tá, má deir",
@@ -225,58 +883,366 @@
     "ag cur báistí, ag cur sneachta"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "If it's dry tomorrow, we'll go out.", "options": ["Má bheidh sé tirim amárach, rachaimid amach.", "Má bhíonn sé tirim amárach, rachaimid amach.", "Má mbíonn sé tirim amárach, rachaimid amach."], "answer": 1, "why": "To come: má bhíonn."},
-     {"q": "If you're hungry, eat something.", "options": ["Má tá ocras ort, ith rud éigin.", "Más tá ocras ort, ith rud éigin.", "Má thá ocras ort, ith rud éigin."], "answer": 0, "why": "Tá doesn't change after má."},
-     {"q": "if Eoin comes", "options": ["má dtagann Eoin", "má tagann Eoin", "má thagann Eoin"], "answer": 2, "why": "Má puts séimhiú on t."},
-     {"q": "if you aren't sick", "options": ["má níl tú tinn", "mura tá tú tinn", "mura bhfuil tú tinn"], "answer": 2, "why": "If not: mura, and tá becomes bhfuil."},
-     {"q": "You ask a friend to come with you, but only if she likes. What do you say?", "options": ["Tar liom má maith leat.", "Tar liom más maith leat.", "Tar liom má tá maith leat."], "answer": 1, "why": "With is: más."},
-     {"q": "if they don't come", "options": ["mura dtagann siad", "mura thagann siad", "má ní thagann siad"], "answer": 0, "why": "Mura puts urú on t."},
-     {"q": "if she left yesterday", "options": ["má fhágann sí inné", "má d'fhág sí inné", "más d'fhág sí inné"], "answer": 1, "why": "In the past: má and the past form."},
-     {"q": "You look out the window. It's raining. What do you say?", "options": ["Tá báisteach.", "Tá sé báisteach.", "Tá sé ag cur báistí."], "answer": 2, "why": "It's raining: ag cur báistí."},
-     {"q": "If you see Nóra, tell her.", "options": ["Má fheiceann tú Nóra, abair léi é.", "Má fheicfidh tú Nóra, abair léi é.", "Má bhfeiceann tú Nóra, abair léi é."], "answer": 0, "why": "Má puts séimhiú on f, and never takes the future."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "help": "Put the verb in brackets in the right form, or write the missing word.", "items": [
-     {"q": "Má ___ sé fuar amárach, fanfaidh mé sa bhaile. (tá)", "x": "bhíonn", "en": "If it's cold tomorrow, I'll stay at home.", "why": "To come: má bhíonn."},
-     {"q": "Má ___ tart ort anois, ól an t-uisce seo. (tá)", "x": "tá", "en": "If you're thirsty now, drink this water.", "why": "Now: má tá, with no change."},
-     {"q": "Má ___ tú Liam, abair leis é. (feic)", "x": "fheiceann", "en": "If you see Liam, tell him.", "why": "Má puts séimhiú on f."},
-     {"q": "Mura ___ an bus, siúlfaidh mé. (tar)", "x": "dtagann", "alts": ["dtiocfaidh"], "en": "If the bus doesn't come, I'll walk.", "why": "Mura puts urú on t."},
-     {"q": "Mura ___ tú tinn, tar linn. (tá)", "x": "bhfuil", "en": "If you're not sick, come with us.", "why": "Mura and tá: mura bhfuil."},
-     {"q": "Mura ___ tú anois, beidh ocras ort. (ith)", "x": "n-itheann", "alts": ["n-íosfaidh"], "en": "If you don't eat now, you'll be hungry.", "why": "Mura puts n- on a vowel."},
-     {"q": "Má ___ sé inné, tá sé sa bhaile anois. (fill)", "x": "d'fhill", "en": "If he returned yesterday, he's at home now.", "why": "In the past: má and the past form."},
-     {"q": "Déanfaidh mé tae, ___ maith leat.", "x": "más", "en": "I'll make tea, if you like.", "why": "With is: más."},
-     {"q": "Má ___ Máire é, tá sé fíor. (abair)", "x": "deir", "en": "If Máire says it, it's true.", "why": "Deir doesn't change."},
-     {"q": "Má ___ an post, fanfaidh mé anseo. (faigh, I)", "x": "fhaighim", "alts": ["fhaigheann mé"], "en": "If I get the job, I'll stay here.", "why": "Má puts séimhiú on f."},
-     {"q": "___ maith leat an fheoil, ith an t-iasc.", "x": "Mura", "en": "If you don't like the meat, eat the fish.", "why": "If not, with is: mura."}
-    ]},
-    {"kind": "match", "title": "Match the pairs", "items": [
-     {"x": "tintreach", "en": "lightning"},
-     {"x": "toirneach", "en": "thunder"},
-     {"x": "sioc", "en": "frost"},
-     {"x": "teas", "en": "heat"},
-     {"x": "tonn", "en": "wave"},
-     {"x": "taoide", "en": "tide"},
-     {"x": "scáth báistí", "en": "umbrella"},
-     {"x": "cé", "en": "quay"}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "If it's windy, don't go out on the sea.", "x": "Má bhíonn sé gaofar, ná téigh amach ar an bhfarraige.", "alts": ["Ná téigh amach ar an bhfarraige, má bhíonn sé gaofar."], "why": "If: má with bhíonn."},
-     {"en": "Come with us if you're not tired.", "x": "Tar linn mura bhfuil tú tuirseach.", "alts": ["Mura bhfuil tú tuirseach tar linn."], "why": "If not: mura bhfuil."},
-     {"en": "If the waves are big, stay at home.", "x": "Má bhíonn na tonnta mór, fan sa bhaile.", "alts": ["Fan sa bhaile, má bhíonn na tonnta mór."], "why": "If: má with bhíonn."},
-     {"en": "If you don't like it, don't eat it.", "x": "Mura maith leat é, ná hith é.", "alts": ["Ná hith é mura maith leat é."], "why": "If not, with is: mura."},
-     {"en": "Take an umbrella with you if it's raining.", "x": "Tabhair leat scáth báistí má tá sé ag cur báistí.", "alts": ["Tabhair scáth báistí leat má tá sé ag cur báistí.", "Má tá sé ag cur báistí tabhair leat scáth báistí.", "Má tá sé ag cur báistí tabhair scáth báistí leat."], "why": "Take with you: tabhair leat."},
-     {"en": "If he got the letter, he didn't open it.", "x": "Má fuair sé an litir, níor oscail sé í.", "why": "Fuair doesn't change after má."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "If it's dry tomorrow, we will go walking.", "x": "Má bhíonn sé tirim amárach, rachaimid ag siúl.", "alts": ["Má bhíonn sé tirim amárach, rachaidh muid ag siúl.", "Rachaimid ag siúl má bhíonn sé tirim amárach.", "Rachaidh muid ag siúl má bhíonn sé tirim amárach.", "Rachaimid ag siúl amárach má bhíonn sé tirim."], "why": "To come: má bhíonn."},
-     {"en": "If the bus doesn't come, I will walk.", "x": "Mura dtagann an bus, siúlfaidh mé.", "alts": ["Siúlfaidh mé mura dtagann an bus.", "Mura dtiocfaidh an bus, siúlfaidh mé.", "Siúlfaidh mé mura dtiocfaidh an bus."], "why": "If not: mura + urú."},
-     {"en": "If you see Liam, tell him.", "x": "Má fheiceann tú Liam, abair leis é.", "alts": ["Má fheiceann tú Liam, abair leis.", "Má fheiceann tú Liam, inis dó.", "Má fheiceann tú Liam, inis dó é.", "Má fheiceann sibh Liam, abraigí leis é.", "Abair leis é má fheiceann tú Liam."], "why": "Má puts séimhiú on f."},
-     {"en": "Stay at home if you're sick.", "x": "Fan sa bhaile má tá tú tinn.", "alts": ["Má tá tú tinn, fan sa bhaile.", "Fanaigí sa bhaile má tá sibh tinn.", "Fan sa bhaile má tá tú breoite."], "why": "Now: má tá."},
-     {"en": "If that's true, I'm happy.", "x": "Más fíor sin, tá áthas orm.", "alts": ["Más fíor é sin, tá áthas orm.", "Más fíor sin, tá mé sásta.", "Más fíor sin, táim sásta.", "Má tá sin fíor, tá áthas orm.", "Má tá sé sin fíor, tá áthas orm.", "Más fíor é sin, tá mé sásta."], "why": "With is: más."},
-     {"en": "If she gets the job, she will stay.", "x": "Má fhaigheann sí an post, fanfaidh sí.", "alts": ["Fanfaidh sí má fhaigheann sí an post."], "why": "Never the future after má."},
-     {"en": "It was raining last night.", "x": "Bhí sé ag cur báistí aréir.", "alts": ["Bhí sé ag cur fearthainne aréir.", "Bhí sé ag báisteach aréir.", "Bhí sé ag cur aréir."], "why": "Raining: ag cur báistí."},
-     {"en": "We will go to the beach if you like.", "x": "Rachaimid go dtí an trá más maith leat.", "alts": ["Rachaidh muid go dtí an trá más maith leat.", "Rachaimid chuig an trá más maith leat.", "Más maith leat, rachaimid go dtí an trá.", "Rachaimid go dtí an trá más maith libh."], "why": "If you like: más maith leat."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "If it's dry tomorrow, we'll go out.",
+       "options": [
+        "Má bheidh sé tirim amárach, rachaimid amach.",
+        "Má bhíonn sé tirim amárach, rachaimid amach.",
+        "Má mbíonn sé tirim amárach, rachaimid amach."
+       ],
+       "answer": 1,
+       "why": "For something to come, use má bhíonn."
+      },
+      {
+       "q": "If you're hungry, eat something.",
+       "options": [
+        "Má tá ocras ort, ith rud éigin.",
+        "Más tá ocras ort, ith rud éigin.",
+        "Má thá ocras ort, ith rud éigin."
+       ],
+       "answer": 0,
+       "why": "Tá doesn't change after má."
+      },
+      {
+       "q": "if Eoin comes",
+       "options": [
+        "má dtagann Eoin",
+        "má tagann Eoin",
+        "má thagann Eoin"
+       ],
+       "answer": 2,
+       "why": "Má puts séimhiú on t."
+      },
+      {
+       "q": "if you aren't sick",
+       "options": [
+        "má níl tú tinn",
+        "mura tá tú tinn",
+        "mura bhfuil tú tinn"
+       ],
+       "answer": 2,
+       "why": "If not: mura, and tá becomes bhfuil."
+      },
+      {
+       "q": "You ask a friend to come with you, but only if she likes. What do you say?",
+       "options": [
+        "Tar liom má maith leat.",
+        "Tar liom más maith leat.",
+        "Tar liom má tá maith leat."
+       ],
+       "answer": 1,
+       "why": "With is: más."
+      },
+      {
+       "q": "if they don't come",
+       "options": [
+        "mura dtagann siad",
+        "mura thagann siad",
+        "má ní thagann siad"
+       ],
+       "answer": 0,
+       "why": "Mura puts urú on t."
+      },
+      {
+       "q": "if she left yesterday",
+       "options": [
+        "má fhágann sí inné",
+        "má d'fhág sí inné",
+        "más d'fhág sí inné"
+       ],
+       "answer": 1,
+       "why": "In the past: má and the past form."
+      },
+      {
+       "q": "You look out the window. It's raining. What do you say?",
+       "options": [
+        "Tá báisteach.",
+        "Tá sé báisteach.",
+        "Tá sé ag cur báistí."
+       ],
+       "answer": 2,
+       "why": "Ag cur báistí means it's raining."
+      },
+      {
+       "q": "If you see Nóra, tell her.",
+       "options": [
+        "Má fheiceann tú Nóra, abair léi é.",
+        "Má fheicfidh tú Nóra, abair léi é.",
+        "Má bhfeiceann tú Nóra, abair léi é."
+       ],
+       "answer": 0,
+       "why": "Má puts séimhiú on f, and never takes the future."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "help": "Put the verb in brackets in the right form, or write the missing word.",
+     "items": [
+      {
+       "q": "Má ___ sé fuar amárach, fanfaidh mé sa bhaile. (tá)",
+       "x": "bhíonn",
+       "en": "If it's cold tomorrow, I'll stay at home.",
+       "why": "For something to come, use má bhíonn."
+      },
+      {
+       "q": "Má ___ tart ort anois, ól an t-uisce seo. (tá)",
+       "x": "tá",
+       "en": "If you're thirsty now, drink this water.",
+       "why": "Now: má tá, with no change."
+      },
+      {
+       "q": "Má ___ tú Liam, abair leis é. (feic)",
+       "x": "fheiceann",
+       "en": "If you see Liam, tell him.",
+       "why": "Má puts séimhiú on f."
+      },
+      {
+       "q": "Mura ___ an bus, siúlfaidh mé. (tar)",
+       "x": "dtagann",
+       "alts": [
+        "dtiocfaidh"
+       ],
+       "en": "If the bus doesn't come, I'll walk.",
+       "why": "Mura puts urú on t."
+      },
+      {
+       "q": "Mura ___ tú tinn, tar linn. (tá)",
+       "x": "bhfuil",
+       "en": "If you're not sick, come with us.",
+       "why": "Mura and tá: mura bhfuil."
+      },
+      {
+       "q": "Mura ___ tú anois, beidh ocras ort. (ith)",
+       "x": "n-itheann",
+       "alts": [
+        "n-íosfaidh"
+       ],
+       "en": "If you don't eat now, you'll be hungry.",
+       "why": "Mura puts n- on a vowel."
+      },
+      {
+       "q": "Má ___ sé inné, tá sé sa bhaile anois. (fill)",
+       "x": "d'fhill",
+       "en": "If he returned yesterday, he's at home now.",
+       "why": "In the past: má and the past form."
+      },
+      {
+       "q": "Déanfaidh mé tae, ___ maith leat.",
+       "x": "más",
+       "en": "I'll make tea, if you like.",
+       "why": "With is: más."
+      },
+      {
+       "q": "Má ___ Máire é, tá sé fíor. (abair)",
+       "x": "deir",
+       "en": "If Máire says it, it's true.",
+       "why": "Deir doesn't change."
+      },
+      {
+       "q": "Má ___ an post, fanfaidh mé anseo. (faigh, I)",
+       "x": "fhaighim",
+       "alts": [
+        "fhaigheann mé"
+       ],
+       "en": "If I get the job, I'll stay here.",
+       "why": "Má puts séimhiú on f."
+      },
+      {
+       "q": "___ maith leat an fheoil, ith an t-iasc.",
+       "x": "Mura",
+       "en": "If you don't like the meat, eat the fish.",
+       "why": "With is, if not is mura."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "tintreach",
+       "en": "lightning"
+      },
+      {
+       "x": "toirneach",
+       "en": "thunder"
+      },
+      {
+       "x": "sioc",
+       "en": "frost"
+      },
+      {
+       "x": "teas",
+       "en": "heat"
+      },
+      {
+       "x": "tonn",
+       "en": "wave"
+      },
+      {
+       "x": "taoide",
+       "en": "tide"
+      },
+      {
+       "x": "scáth báistí",
+       "en": "umbrella"
+      },
+      {
+       "x": "cé",
+       "en": "quay"
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "If it's windy, don't go out on the sea.",
+       "x": "Má bhíonn sé gaofar, ná téigh amach ar an bhfarraige.",
+       "alts": [
+        "Ná téigh amach ar an bhfarraige, má bhíonn sé gaofar."
+       ],
+       "why": "Má goes with bhíonn here."
+      },
+      {
+       "en": "Come with us if you're not tired.",
+       "x": "Tar linn mura bhfuil tú tuirseach.",
+       "alts": [
+        "Mura bhfuil tú tuirseach tar linn."
+       ],
+       "why": "Mura bhfuil means if not."
+      },
+      {
+       "en": "If the waves are big, stay at home.",
+       "x": "Má bhíonn na tonnta mór, fan sa bhaile.",
+       "alts": [
+        "Fan sa bhaile, má bhíonn na tonnta mór."
+       ],
+       "why": "Má goes with bhíonn here."
+      },
+      {
+       "en": "If you don't like it, don't eat it.",
+       "x": "Mura maith leat é, ná hith é.",
+       "alts": [
+        "Ná hith é mura maith leat é."
+       ],
+       "why": "With is, if not is mura."
+      },
+      {
+       "en": "Take an umbrella with you if it's raining.",
+       "x": "Tabhair leat scáth báistí má tá sé ag cur báistí.",
+       "alts": [
+        "Tabhair scáth báistí leat má tá sé ag cur báistí.",
+        "Má tá sé ag cur báistí tabhair leat scáth báistí.",
+        "Má tá sé ag cur báistí tabhair scáth báistí leat."
+       ],
+       "why": "Tabhair leat means take with you."
+      },
+      {
+       "en": "If he got the letter, he didn't open it.",
+       "x": "Má fuair sé an litir, níor oscail sé í.",
+       "why": "Fuair doesn't change after má."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "If it's dry tomorrow, we will go walking.",
+       "x": "Má bhíonn sé tirim amárach, rachaimid ag siúl.",
+       "alts": [
+        "Má bhíonn sé tirim amárach, rachaidh muid ag siúl.",
+        "Rachaimid ag siúl má bhíonn sé tirim amárach.",
+        "Rachaidh muid ag siúl má bhíonn sé tirim amárach.",
+        "Rachaimid ag siúl amárach má bhíonn sé tirim."
+       ],
+       "why": "For something to come, use má bhíonn."
+      },
+      {
+       "en": "If the bus doesn't come, I will walk.",
+       "x": "Mura dtagann an bus, siúlfaidh mé.",
+       "alts": [
+        "Siúlfaidh mé mura dtagann an bus.",
+        "Mura dtiocfaidh an bus, siúlfaidh mé.",
+        "Siúlfaidh mé mura dtiocfaidh an bus."
+       ],
+       "why": "Mura means if not, and it puts urú on the verb."
+      },
+      {
+       "en": "If you see Liam, tell him.",
+       "x": "Má fheiceann tú Liam, abair leis é.",
+       "alts": [
+        "Má fheiceann tú Liam, abair leis.",
+        "Má fheiceann tú Liam, inis dó.",
+        "Má fheiceann tú Liam, inis dó é.",
+        "Má fheiceann sibh Liam, abraigí leis é.",
+        "Abair leis é má fheiceann tú Liam."
+       ],
+       "why": "Má puts séimhiú on f."
+      },
+      {
+       "en": "Stay at home if you're sick.",
+       "x": "Fan sa bhaile má tá tú tinn.",
+       "alts": [
+        "Má tá tú tinn, fan sa bhaile.",
+        "Fanaigí sa bhaile má tá sibh tinn.",
+        "Fan sa bhaile má tá tú breoite."
+       ],
+       "why": "For now, use má tá."
+      },
+      {
+       "en": "If that's true, I'm happy.",
+       "x": "Más fíor sin, tá áthas orm.",
+       "alts": [
+        "Más fíor é sin, tá áthas orm.",
+        "Más fíor sin, tá mé sásta.",
+        "Más fíor sin, táim sásta.",
+        "Má tá sin fíor, tá áthas orm.",
+        "Má tá sé sin fíor, tá áthas orm.",
+        "Más fíor é sin, tá mé sásta."
+       ],
+       "why": "With is: más."
+      },
+      {
+       "en": "If she gets the job, she will stay.",
+       "x": "Má fhaigheann sí an post, fanfaidh sí.",
+       "alts": [
+        "Fanfaidh sí má fhaigheann sí an post."
+       ],
+       "why": "Never the future after má."
+      },
+      {
+       "en": "It was raining last night.",
+       "x": "Bhí sé ag cur báistí aréir.",
+       "alts": [
+        "Bhí sé ag cur fearthainne aréir.",
+        "Bhí sé ag báisteach aréir.",
+        "Bhí sé ag cur aréir."
+       ],
+       "why": "Ag cur báistí means raining."
+      },
+      {
+       "en": "We will go to the beach if you like.",
+       "x": "Rachaimid go dtí an trá más maith leat.",
+       "alts": [
+        "Rachaidh muid go dtí an trá más maith leat.",
+        "Rachaimid chuig an trá más maith leat.",
+        "Más maith leat, rachaimid go dtí an trá.",
+        "Rachaimid go dtí an trá más maith libh."
+       ],
+       "why": "If you like: más maith leat."
+      }
+     ]
+    }
    ]
   },
   {
@@ -285,76 +1251,207 @@
    "canDo": "talk about the weather, and make a plan and a second plan",
    "intro": "Weather is tá sé or tá ... ann: tá sé fuar, tá stoirm ann. For plans you need maybe (b'fhéidir go), I intend (tá sé ar intinn agam) and there's a chance (tá seans ann go).",
    "words": [
-    {"x": "réamhaisnéis (f)", "en": "forecast"},
-    {"x": "teocht (f)", "en": "temperature"},
-    {"x": "céim (f)", "en": "degree, step"},
-    {"x": "plean (m)", "en": "plan"},
-    {"x": "picnic (f)", "en": "picnic"},
-    {"x": "siúlóid (f)", "en": "walk"},
-    {"x": "cladach (m)", "en": "shore"},
-    {"x": "seans (m)", "en": "chance"},
-    {"x": "láidir", "en": "strong"},
-    {"x": "éadrom", "en": "light"},
-    {"x": "go breá", "en": "fine"},
-    {"x": "contúirteach", "en": "dangerous"},
-    {"x": "cúramach", "en": "careful"},
-    {"x": "sábháilte", "en": "safe"},
-    {"x": "fillfidh mé", "en": "I will return"},
-    {"x": "cuan (m)", "en": "harbour"}
+    {
+     "x": "réamhaisnéis (f)",
+     "en": "forecast"
+    },
+    {
+     "x": "teocht (f)",
+     "en": "temperature"
+    },
+    {
+     "x": "céim (f)",
+     "en": "degree, step"
+    },
+    {
+     "x": "plean (m)",
+     "en": "plan"
+    },
+    {
+     "x": "picnic (f)",
+     "en": "picnic"
+    },
+    {
+     "x": "siúlóid (f)",
+     "en": "walk"
+    },
+    {
+     "x": "cladach (m)",
+     "en": "shore"
+    },
+    {
+     "x": "seans (m)",
+     "en": "chance"
+    },
+    {
+     "x": "láidir",
+     "en": "strong"
+    },
+    {
+     "x": "éadrom",
+     "en": "light"
+    },
+    {
+     "x": "go breá",
+     "en": "fine"
+    },
+    {
+     "x": "contúirteach",
+     "en": "dangerous"
+    },
+    {
+     "x": "cúramach",
+     "en": "careful"
+    },
+    {
+     "x": "sábháilte",
+     "en": "safe"
+    },
+    {
+     "x": "fillfidh mé",
+     "en": "I will return"
+    },
+    {
+     "x": "cuan (m)",
+     "en": "harbour"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "What it's like"},
-    {"t": "list", "items": [
-     "<i>Conas atá an aimsir?</i>: How's the weather?",
-     "<i>Cén sórt aimsire atá ann?</i>: What kind of weather is it?",
-     "<i>Tá sé fuar inniu.</i>: It's cold today.",
-     "<i>Tá an aimsir go breá.</i>: The weather is fine.",
-     "<i>Tá an ghrian ag taitneamh.</i>: The sun is shining.",
-     "<i>Bhí sé gaofar aréir.</i>: It was windy last night.",
-     "<i>Beidh sé scamallach ar maidin agus tirim tráthnóna.</i>: It will be cloudy in the morning and dry in the afternoon."
-    ]},
-    {"t": "h", "text": "There is: tá ... ann"},
-    {"t": "list", "items": [
-     "<i>Tá drochaimsir ann.</i>: The weather is bad.",
-     "<i>Beidh stoirm ann.</i>: There'll be a storm.",
-     "<i>Bhí gaoth láidir ann.</i>: There was a strong wind."
-    ]},
-    {"t": "h", "text": "Degrees"},
-    {"t": "list", "items": [
-     "<i>Tá sé cúig chéim.</i>: It's five degrees.",
-     "<i>dhá chéim, seacht gcéim, deich gcéim</i>: two, seven, ten degrees",
-     "<i>Beidh an teocht thart ar fhiche céim.</i>: The temperature will be about twenty degrees."
-    ]},
-    {"t": "h", "text": "Starting a chat"},
-    {"t": "list", "items": [
-     "<i>Lá breá!</i>: Lovely day!",
-     "<i>Lá fuar!</i>: Cold day!",
-     "<i>Nach bhfuil sé fuar?</i>: Isn't it cold?"
-    ]},
-    {"t": "h", "text": "Maybe, chance, forecast"},
-    {"t": "table", "head": ["Start", "Irish", "English"], "rows": [
-     ["b'fhéidir go", "B'fhéidir go mbeidh stoirm ann.", "Maybe there'll be a storm."],
-     ["b'fhéidir nach", "B'fhéidir nach dtiocfaidh siad.", "Maybe they won't come."],
-     ["tá seans ann go", "Tá seans ann go mbeidh sneachta ann.", "There's a chance that there'll be snow."],
-     ["deir an réamhaisnéis go", "Deir an réamhaisnéis go mbeidh báisteach ann.", "The forecast says that there'll be rain."],
-     ["tá súil agam nach", "Tá súil agam nach mbeidh sé fliuch.", "I hope it won't be wet."]
-    ], "targetCols": [0, 1]},
-    {"t": "h", "text": "Plans: tá sé ar intinn agam + infinitive"},
-    {"t": "list", "items": [
-     "<i>Tá sé ar intinn agam dul go Gaillimh.</i>: I intend to go to Galway.",
-     "<i>Tá sé ar intinn againn dul ar shiúlóid.</i>: We intend to go for a walk.",
-     "<i>Má bhíonn sé tirim, beidh picnic againn ar an gcladach.</i>: If it's dry, we'll have a picnic on the shore.",
-     "<i>Mura mbíonn, fanfaimid sa bhaile.</i>: If it isn't, we'll stay at home.",
-     "<i>an deireadh seachtaine seo chugainn</i>: next weekend",
-     "<i>Dé Sathairn seo chugainn</i>: next Saturday"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bí cúramach, tá an ché fliuch agus contúirteach.", "en": "Be careful, the quay is wet and dangerous."},
-     {"x": "Beidh an ghaoth éadrom, agus beidh sé sábháilte sa chuan.", "en": "The wind will be light, and it will be safe in the harbour."},
-     {"x": "Cad é an plean atá agat don deireadh seachtaine seo chugainn?", "en": "What plan do you have for next weekend?"},
-     {"x": "Fillfidh mé ag a sé, nó glaofaidh mé ort.", "en": "I'll return at six, or I'll call you."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá drochaimsir</i> is wrong on its own: <i>Tá drochaimsir ann</i>.<br><i>Is fuar sé</i> is wrong: <i>Tá sé fuar</i>.<br><i>B'fhéidir beidh stoirm ann</i> is wrong: <i>B'fhéidir go mbeidh stoirm ann</i>."}
+    {
+     "t": "h",
+     "text": "What it's like"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Conas atá an aimsir?</i>: How's the weather?",
+      "<i>Cén sórt aimsire atá ann?</i>: What kind of weather is it?",
+      "<i>Tá sé fuar inniu.</i>: It's cold today.",
+      "<i>Tá an aimsir go breá.</i>: The weather is fine.",
+      "<i>Tá an ghrian ag taitneamh.</i>: The sun is shining.",
+      "<i>Bhí sé gaofar aréir.</i>: It was windy last night.",
+      "<i>Beidh sé scamallach ar maidin agus tirim tráthnóna.</i>: It will be cloudy in the morning and dry in the afternoon."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "There is: tá ... ann"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá drochaimsir ann.</i>: The weather is bad.",
+      "<i>Beidh stoirm ann.</i>: There'll be a storm.",
+      "<i>Bhí gaoth láidir ann.</i>: There was a strong wind."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Degrees"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá sé cúig chéim.</i>: It's five degrees.",
+      "<i>dhá chéim, seacht gcéim, deich gcéim</i>: two, seven, ten degrees",
+      "<i>Beidh an teocht thart ar fhiche céim.</i>: The temperature will be about twenty degrees."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Starting a chat"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Lá breá!</i>: Lovely day!",
+      "<i>Lá fuar!</i>: Cold day!",
+      "<i>Nach bhfuil sé fuar?</i>: Isn't it cold?"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Maybe, chance, forecast"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Start",
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "b'fhéidir go",
+       "B'fhéidir go mbeidh stoirm ann.",
+       "Maybe there'll be a storm."
+      ],
+      [
+       "b'fhéidir nach",
+       "B'fhéidir nach dtiocfaidh siad.",
+       "Maybe they won't come."
+      ],
+      [
+       "tá seans ann go",
+       "Tá seans ann go mbeidh sneachta ann.",
+       "There's a chance that there'll be snow."
+      ],
+      [
+       "deir an réamhaisnéis go",
+       "Deir an réamhaisnéis go mbeidh báisteach ann.",
+       "The forecast says that there'll be rain."
+      ],
+      [
+       "tá súil agam nach",
+       "Tá súil agam nach mbeidh sé fliuch.",
+       "I hope it won't be wet."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Plans: tá sé ar intinn agam + infinitive"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá sé ar intinn agam dul go Gaillimh.</i>: I intend to go to Galway.",
+      "<i>Tá sé ar intinn againn dul ar shiúlóid.</i>: We intend to go for a walk.",
+      "<i>Má bhíonn sé tirim, beidh picnic againn ar an gcladach.</i>: If it's dry, we'll have a picnic on the shore.",
+      "<i>Mura mbíonn, fanfaimid sa bhaile.</i>: If it isn't, we'll stay at home.",
+      "<i>an deireadh seachtaine seo chugainn</i>: next weekend",
+      "<i>Dé Sathairn seo chugainn</i>: next Saturday"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bí cúramach, tá an ché fliuch agus contúirteach.",
+       "en": "Be careful, the quay is wet and dangerous."
+      },
+      {
+       "x": "Beidh an ghaoth éadrom, agus beidh sé sábháilte sa chuan.",
+       "en": "The wind will be light, and it will be safe in the harbour."
+      },
+      {
+       "x": "Cad é an plean atá agat don deireadh seachtaine seo chugainn?",
+       "en": "What plan do you have for next weekend?"
+      },
+      {
+       "x": "Fillfidh mé ag a sé, nó glaofaidh mé ort.",
+       "en": "I'll return at six, or I'll call you."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Tá drochaimsir</i> is wrong on its own: <i>Tá drochaimsir ann</i>.<br><i>Is fuar sé</i> is wrong: <i>Tá sé fuar</i>.<br><i>B'fhéidir beidh stoirm ann</i> is wrong: <i>B'fhéidir go mbeidh stoirm ann</i>."
+    }
    ],
    "rules": [
     "Tá sé fuar. Tá stoirm ann.",
@@ -364,61 +1461,376 @@
     "Bí cúramach: be careful"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "Maybe there'll be a storm.", "options": ["B'fhéidir beidh stoirm ann.", "B'fhéidir go mbeidh stoirm ann.", "B'fhéidir go beidh stoirm ann."], "answer": 1, "why": "B'fhéidir go, and go puts urú on beidh."},
-     {"q": "The weather is bad.", "options": ["Tá drochaimsir.", "Is drochaimsir é.", "Tá drochaimsir ann."], "answer": 2, "why": "There is needs ann."},
-     {"q": "It's cold.", "options": ["Tá sé fuar.", "Is fuar sé.", "Tá fuar ann."], "answer": 0, "why": "Weather adjectives go with tá sé."},
-     {"q": "The forecast says that there'll be rain.", "options": ["Deir an réamhaisnéis gur beidh báisteach ann.", "Deir an réamhaisnéis beidh báisteach ann.", "Deir an réamhaisnéis go mbeidh báisteach ann."], "answer": 2, "why": "That is go, and go puts urú on beidh."},
-     {"q": "I intend to go to Galway.", "options": ["Tá sé ar intinn agam dul go Gaillimh.", "Tá mé ar intinn dul go Gaillimh.", "Tá sé ar intinn agam téim go Gaillimh."], "answer": 0, "why": "Tá sé ar intinn agam, then the infinitive."},
-     {"q": "There's a chance that they won't come.", "options": ["Tá seans ann ní thiocfaidh siad.", "Tá seans ann nach dtiocfaidh siad.", "Tá seans ann nach thiocfaidh siad."], "answer": 1, "why": "That not: nach + urú."},
-     {"q": "Your friend is walking on the wet quay in the wind. What do you say?", "options": ["Déan cúramach!", "Bí cúramach!", "Tá cúramach!"], "answer": 1, "why": "Be careful: bí cúramach."},
-     {"q": "seven degrees", "options": ["seacht céim", "seacht chéim", "seacht gcéim"], "answer": 2, "why": "Seacht puts urú on c."},
-     {"q": "You meet a neighbour on a lovely morning. What do you say?", "options": ["Lá breá!", "Is breá liom lá!", "Tá lá go breá!"], "answer": 0, "why": "Lovely day: lá breá."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Beidh stoirm ___ anocht.", "x": "ann", "en": "There'll be a storm tonight.", "why": "There will be: beidh ... ann."},
-     {"q": "Tá sé ___ cur sneachta.", "x": "ag", "en": "It's snowing.", "why": "Snowing: ag cur sneachta."},
-     {"q": "B'fhéidir ___ mbeidh sé tirim amárach.", "x": "go", "en": "Maybe it'll be dry tomorrow.", "why": "Maybe: b'fhéidir go."},
-     {"q": "B'fhéidir ___ dtiocfaidh Liam. (not)", "x": "nach", "en": "Maybe Liam won't come.", "why": "Maybe not: b'fhéidir nach."},
-     {"q": "Tá sé ar intinn ___ dul ag snámh. (we)", "x": "againn", "en": "We intend to go swimming.", "why": "We: againn."},
-     {"q": "Tá ___ ann go mbeidh ceo ann.", "x": "seans", "en": "There's a chance that there'll be fog.", "why": "There's a chance: tá seans ann."},
-     {"q": "Bhí sé ___ ar ocht gcéim inné. (about)", "x": "thart", "alts": ["timpeall"], "en": "It was about eight degrees yesterday.", "why": "About: thart ar."},
-     {"q": "Deir an réamhaisnéis go ___ an ghrian ag taitneamh. (beidh)", "x": "mbeidh", "en": "The forecast says that the sun will be shining.", "why": "Go puts urú on beidh."},
-     {"q": "Tá sé ar intinn agam ___ go Corcaigh. (téigh)", "x": "dul", "en": "I intend to go to Cork.", "why": "The infinitive of téigh is dul."},
-     {"q": "Beidh picnic againn Dé Sathairn seo ___ . (next)", "x": "chugainn", "en": "We'll have a picnic next Saturday.", "why": "Next: seo chugainn."},
-     {"q": "Mura ___ sé tirim, fanfaimid sa bhaile. (tá)", "x": "mbíonn", "alts": ["mbeidh"], "en": "If it isn't dry, we'll stay at home.", "why": "To come: mura mbíonn."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "The sun is shining today.", "x": "Tá an ghrian ag taitneamh inniu.", "alts": ["Tá an ghrian ag soilsiú inniu.", "Tá an ghrian ag lonrú inniu.", "Tá an ghrian ag spalpadh inniu."], "why": "Grian is feminine: an ghrian."},
-     {"en": "Maybe it will be dry on Saturday.", "x": "B'fhéidir go mbeidh sé tirim Dé Sathairn.", "alts": ["B'fhéidir go mbeidh sé tirim ar an Satharn."], "why": "Maybe: b'fhéidir go."},
-     {"en": "I intend to go for a walk.", "x": "Tá sé ar intinn agam dul ar shiúlóid.", "alts": ["Tá sé ar intinn agam dul ag siúl.", "Tá sé ar intinn agam dul ar siúlóid.", "Tá sé ar intinn agam dul ag siúlóid.", "Tá sé ar intinn agam siúlóid a dhéanamh.", "Tá sé i gceist agam dul ar shiúlóid.", "Tá sé i gceist agam dul ag siúl.", "Tá rún agam dul ar shiúlóid.", "Tá rún agam dul ag siúl.", "Tá sé ar intinn agam dul amach ag siúl."], "why": "Tá sé ar intinn agam, then the infinitive."},
-     {"en": "There will be a strong wind tomorrow.", "x": "Beidh gaoth láidir ann amárach.", "alts": ["Beidh an ghaoth láidir amárach.", "Amárach beidh gaoth láidir ann."], "why": "There will be: beidh ... ann."},
-     {"en": "The forecast says that it will be cold.", "x": "Deir an réamhaisnéis go mbeidh sé fuar.", "alts": ["Deir réamhaisnéis na haimsire go mbeidh sé fuar."], "why": "That is go, and go puts urú on beidh."},
-     {"en": "Be careful, the quay is wet.", "x": "Bí cúramach, tá an ché fliuch.", "alts": ["Bígí cúramach, tá an ché fliuch.", "Tabhair aire, tá an ché fliuch.", "Bí cúramach, mar tá an ché fliuch."], "why": "Cé is feminine: an ché."},
-     {"en": "If it isn't sunny, we will stay at home.", "x": "Mura mbíonn sé grianmhar, fanfaimid sa bhaile.", "alts": ["Mura mbíonn sé grianmhar, fanfaidh muid sa bhaile.", "Fanfaimid sa bhaile mura mbíonn sé grianmhar.", "Mura mbeidh sé grianmhar, fanfaimid sa bhaile.", "Fanfaidh muid sa bhaile mura mbíonn sé grianmhar.", "Mura mbíonn an ghrian ag taitneamh, fanfaimid sa bhaile."], "why": "If not: mura mbíonn."},
-     {"en": "There's a chance that it will be windy.", "x": "Tá seans ann go mbeidh sé gaofar.", "alts": ["Seans go mbeidh sé gaofar.", "Tá seans go mbeidh sé gaofar."], "why": "Tá seans ann go, and go puts urú on beidh."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Má bheidh sé fuar, fanfaidh mé sa bhaile.", "x": "Má bhíonn sé fuar, fanfaidh mé sa bhaile.", "alts": ["Má tá sé fuar, fanfaidh mé sa bhaile."], "en": "If it's cold, I'll stay at home.", "why": "Never the future after má."},
-     {"bad": "Nuair a thagann tú amárach, beidh mé anseo.", "x": "Nuair a thiocfaidh tú amárach, beidh mé anseo.", "en": "When you come tomorrow, I'll be here.", "why": "Something to come: nuair a and the future."},
-     {"bad": "Tá súil agam go beidh an ghrian ag taitneamh.", "x": "Tá súil agam go mbeidh an ghrian ag taitneamh.", "en": "I hope the sun will be shining.", "why": "Go puts urú on beidh."},
-     {"bad": "Sin é an fear cé atá sa bhád.", "x": "Sin é an fear atá sa bhád.", "en": "That's the man who is in the boat.", "why": "Who is: atá. Cé only asks."},
-     {"bad": "Níor d'fhill siad fós.", "x": "Níor fhill siad fós.", "en": "They haven't returned yet.", "why": "No d' after níor."},
-     {"bad": "Is fuar sé inniu.", "x": "Tá sé fuar inniu.", "en": "It's cold today.", "why": "Weather adjectives go with tá sé."},
-     {"bad": "Ba mhaith liom téim go dtí an trá.", "x": "Ba mhaith liom dul go dtí an trá.", "en": "I'd like to go to the beach.", "why": "Ba mhaith liom takes the infinitive: dul."},
-     {"bad": "Tá trí bád sa chuan.", "x": "Tá trí bhád sa chuan.", "en": "There are three boats in the harbour.", "why": "Trí puts séimhiú on b."},
-     {"bad": "An tiocfaidh tú linn?", "x": "An dtiocfaidh tú linn?", "en": "Will you come with us?", "why": "An puts urú on t."},
-     {"bad": "Deir siad nach beidh an leabharlann anseo.", "x": "Deir siad nach mbeidh an leabharlann anseo.", "en": "They say that the library won't be here.", "why": "Nach puts urú on beidh."}
-    ]},
-    {"kind": "personal", "title": "Your next weekend", "items": [
-     {"prompt": "Write four or five sentences about next weekend: the weather you expect, what you intend to do, what you will do if the weather is bad, and when you will call a friend.", "checks": [
-      {"label": "At least four sentences", "type": "minSentences", "n": 4},
-      {"label": "The weather", "type": "regex", "pattern": "aimsir|grian|ghrian|báist|gaoth|ghaoth|gaofar|tirim|fliuch|fuar|te|réamhaisnéis|sneachta|stoirm"},
-      {"label": "What you intend to do", "type": "regex", "pattern": "ar intinn|plean|ba mhaith|aidh|idh|imid"},
-      {"label": "If, or if not: má, más or mura", "type": "regex", "pattern": "(^|\\s)(má|más|mura)\\s"},
-      {"label": "When: nuair a", "type": "regex", "pattern": "nuair (a|nach|atá)"}
-     ], "model": "Deir an réamhaisnéis go mbeidh sé gaofar. Tá sé ar intinn agam dul go Gaillimh Dé Sathairn. Mura mbíonn an aimsir go maith, fanfaidh mé sa bhaile le leabhar. Glaofaidh mé ar mo chara nuair a fhillfidh mé."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "Maybe there'll be a storm.",
+       "options": [
+        "B'fhéidir beidh stoirm ann.",
+        "B'fhéidir go mbeidh stoirm ann.",
+        "B'fhéidir go beidh stoirm ann."
+       ],
+       "answer": 1,
+       "why": "B'fhéidir go, and go puts urú on beidh."
+      },
+      {
+       "q": "The weather is bad.",
+       "options": [
+        "Tá drochaimsir.",
+        "Is drochaimsir é.",
+        "Tá drochaimsir ann."
+       ],
+       "answer": 2,
+       "why": "There is needs ann."
+      },
+      {
+       "q": "It's cold.",
+       "options": [
+        "Tá sé fuar.",
+        "Is fuar sé.",
+        "Tá fuar ann."
+       ],
+       "answer": 0,
+       "why": "Weather adjectives go with tá sé."
+      },
+      {
+       "q": "The forecast says that there'll be rain.",
+       "options": [
+        "Deir an réamhaisnéis gur beidh báisteach ann.",
+        "Deir an réamhaisnéis beidh báisteach ann.",
+        "Deir an réamhaisnéis go mbeidh báisteach ann."
+       ],
+       "answer": 2,
+       "why": "That is go, and go puts urú on beidh."
+      },
+      {
+       "q": "I intend to go to Galway.",
+       "options": [
+        "Tá sé ar intinn agam dul go Gaillimh.",
+        "Tá mé ar intinn dul go Gaillimh.",
+        "Tá sé ar intinn agam téim go Gaillimh."
+       ],
+       "answer": 0,
+       "why": "Tá sé ar intinn agam, then the infinitive."
+      },
+      {
+       "q": "There's a chance that they won't come.",
+       "options": [
+        "Tá seans ann ní thiocfaidh siad.",
+        "Tá seans ann nach dtiocfaidh siad.",
+        "Tá seans ann nach thiocfaidh siad."
+       ],
+       "answer": 1,
+       "why": "Nach means that not, and it puts urú on the verb."
+      },
+      {
+       "q": "Your friend is walking on the wet quay in the wind. What do you say?",
+       "options": [
+        "Déan cúramach!",
+        "Bí cúramach!",
+        "Tá cúramach!"
+       ],
+       "answer": 1,
+       "why": "Bí cúramach means be careful."
+      },
+      {
+       "q": "seven degrees",
+       "options": [
+        "seacht céim",
+        "seacht chéim",
+        "seacht gcéim"
+       ],
+       "answer": 2,
+       "why": "Seacht puts urú on c."
+      },
+      {
+       "q": "You meet a neighbour on a lovely morning. What do you say?",
+       "options": [
+        "Lá breá!",
+        "Is breá liom lá!",
+        "Tá lá go breá!"
+       ],
+       "answer": 0,
+       "why": "Lá breá means lovely day."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Beidh stoirm ___ anocht.",
+       "x": "ann",
+       "en": "There'll be a storm tonight.",
+       "why": "There will be: beidh ... ann."
+      },
+      {
+       "q": "Tá sé ___ cur sneachta.",
+       "x": "ag",
+       "en": "It's snowing.",
+       "why": "Ag cur sneachta means snowing."
+      },
+      {
+       "q": "B'fhéidir ___ mbeidh sé tirim amárach.",
+       "x": "go",
+       "en": "Maybe it'll be dry tomorrow.",
+       "why": "B'fhéidir go means maybe."
+      },
+      {
+       "q": "B'fhéidir ___ dtiocfaidh Liam. (not)",
+       "x": "nach",
+       "en": "Maybe Liam won't come.",
+       "why": "B'fhéidir nach means maybe not."
+      },
+      {
+       "q": "Tá sé ar intinn ___ dul ag snámh. (we)",
+       "x": "againn",
+       "en": "We intend to go swimming.",
+       "why": "We is againn."
+      },
+      {
+       "q": "Tá ___ ann go mbeidh ceo ann.",
+       "x": "seans",
+       "en": "There's a chance that there'll be fog.",
+       "why": "There's a chance: tá seans ann."
+      },
+      {
+       "q": "Bhí sé ___ ar ocht gcéim inné. (about)",
+       "x": "thart",
+       "alts": [
+        "timpeall"
+       ],
+       "en": "It was about eight degrees yesterday.",
+       "why": "Thart ar means about."
+      },
+      {
+       "q": "Deir an réamhaisnéis go ___ an ghrian ag taitneamh. (beidh)",
+       "x": "mbeidh",
+       "en": "The forecast says that the sun will be shining.",
+       "why": "Go puts urú on beidh."
+      },
+      {
+       "q": "Tá sé ar intinn agam ___ go Corcaigh. (téigh)",
+       "x": "dul",
+       "en": "I intend to go to Cork.",
+       "why": "The infinitive of téigh is dul."
+      },
+      {
+       "q": "Beidh picnic againn Dé Sathairn seo ___ . (next)",
+       "x": "chugainn",
+       "en": "We'll have a picnic next Saturday.",
+       "why": "Seo chugainn means next."
+      },
+      {
+       "q": "Mura ___ sé tirim, fanfaimid sa bhaile. (tá)",
+       "x": "mbíonn",
+       "alts": [
+        "mbeidh"
+       ],
+       "en": "If it isn't dry, we'll stay at home.",
+       "why": "For something to come, use mura mbíonn."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "The sun is shining today.",
+       "x": "Tá an ghrian ag taitneamh inniu.",
+       "alts": [
+        "Tá an ghrian ag soilsiú inniu.",
+        "Tá an ghrian ag lonrú inniu.",
+        "Tá an ghrian ag spalpadh inniu."
+       ],
+       "why": "Grian is feminine: an ghrian."
+      },
+      {
+       "en": "Maybe it will be dry on Saturday.",
+       "x": "B'fhéidir go mbeidh sé tirim Dé Sathairn.",
+       "alts": [
+        "B'fhéidir go mbeidh sé tirim ar an Satharn."
+       ],
+       "why": "B'fhéidir go means maybe."
+      },
+      {
+       "en": "I intend to go for a walk.",
+       "x": "Tá sé ar intinn agam dul ar shiúlóid.",
+       "alts": [
+        "Tá sé ar intinn agam dul ag siúl.",
+        "Tá sé ar intinn agam dul ar siúlóid.",
+        "Tá sé ar intinn agam dul ag siúlóid.",
+        "Tá sé ar intinn agam siúlóid a dhéanamh.",
+        "Tá sé i gceist agam dul ar shiúlóid.",
+        "Tá sé i gceist agam dul ag siúl.",
+        "Tá rún agam dul ar shiúlóid.",
+        "Tá rún agam dul ag siúl.",
+        "Tá sé ar intinn agam dul amach ag siúl."
+       ],
+       "why": "Tá sé ar intinn agam, then the infinitive."
+      },
+      {
+       "en": "There will be a strong wind tomorrow.",
+       "x": "Beidh gaoth láidir ann amárach.",
+       "alts": [
+        "Beidh an ghaoth láidir amárach.",
+        "Amárach beidh gaoth láidir ann."
+       ],
+       "why": "There will be: beidh ... ann."
+      },
+      {
+       "en": "The forecast says that it will be cold.",
+       "x": "Deir an réamhaisnéis go mbeidh sé fuar.",
+       "alts": [
+        "Deir réamhaisnéis na haimsire go mbeidh sé fuar."
+       ],
+       "why": "That is go, and go puts urú on beidh."
+      },
+      {
+       "en": "Be careful, the quay is wet.",
+       "x": "Bí cúramach, tá an ché fliuch.",
+       "alts": [
+        "Bígí cúramach, tá an ché fliuch.",
+        "Tabhair aire, tá an ché fliuch.",
+        "Bí cúramach, mar tá an ché fliuch."
+       ],
+       "why": "Cé is feminine: an ché."
+      },
+      {
+       "en": "If it isn't sunny, we will stay at home.",
+       "x": "Mura mbíonn sé grianmhar, fanfaimid sa bhaile.",
+       "alts": [
+        "Mura mbíonn sé grianmhar, fanfaidh muid sa bhaile.",
+        "Fanfaimid sa bhaile mura mbíonn sé grianmhar.",
+        "Mura mbeidh sé grianmhar, fanfaimid sa bhaile.",
+        "Fanfaidh muid sa bhaile mura mbíonn sé grianmhar.",
+        "Mura mbíonn an ghrian ag taitneamh, fanfaimid sa bhaile."
+       ],
+       "why": "Mura mbíonn means if not."
+      },
+      {
+       "en": "There's a chance that it will be windy.",
+       "x": "Tá seans ann go mbeidh sé gaofar.",
+       "alts": [
+        "Seans go mbeidh sé gaofar.",
+        "Tá seans go mbeidh sé gaofar."
+       ],
+       "why": "Tá seans ann go, and go puts urú on beidh."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Má bheidh sé fuar, fanfaidh mé sa bhaile.",
+       "x": "Má bhíonn sé fuar, fanfaidh mé sa bhaile.",
+       "alts": [
+        "Má tá sé fuar, fanfaidh mé sa bhaile."
+       ],
+       "en": "If it's cold, I'll stay at home.",
+       "why": "Never the future after má."
+      },
+      {
+       "bad": "Nuair a thagann tú amárach, beidh mé anseo.",
+       "x": "Nuair a thiocfaidh tú amárach, beidh mé anseo.",
+       "en": "When you come tomorrow, I'll be here.",
+       "why": "Something to come: nuair a and the future."
+      },
+      {
+       "bad": "Tá súil agam go beidh an ghrian ag taitneamh.",
+       "x": "Tá súil agam go mbeidh an ghrian ag taitneamh.",
+       "en": "I hope the sun will be shining.",
+       "why": "Go puts urú on beidh."
+      },
+      {
+       "bad": "Sin é an fear cé atá sa bhád.",
+       "x": "Sin é an fear atá sa bhád.",
+       "en": "That's the man who is in the boat.",
+       "why": "Who is: atá. Cé only asks."
+      },
+      {
+       "bad": "Níor d'fhill siad fós.",
+       "x": "Níor fhill siad fós.",
+       "en": "They haven't returned yet.",
+       "why": "No d' after níor."
+      },
+      {
+       "bad": "Is fuar sé inniu.",
+       "x": "Tá sé fuar inniu.",
+       "en": "It's cold today.",
+       "why": "Weather adjectives go with tá sé."
+      },
+      {
+       "bad": "Ba mhaith liom téim go dtí an trá.",
+       "x": "Ba mhaith liom dul go dtí an trá.",
+       "en": "I'd like to go to the beach.",
+       "why": "Ba mhaith liom takes the infinitive: dul."
+      },
+      {
+       "bad": "Tá trí bád sa chuan.",
+       "x": "Tá trí bhád sa chuan.",
+       "en": "There are three boats in the harbour.",
+       "why": "Trí puts séimhiú on b."
+      },
+      {
+       "bad": "An tiocfaidh tú linn?",
+       "x": "An dtiocfaidh tú linn?",
+       "en": "Will you come with us?",
+       "why": "An puts urú on t."
+      },
+      {
+       "bad": "Deir siad nach beidh an leabharlann anseo.",
+       "x": "Deir siad nach mbeidh an leabharlann anseo.",
+       "en": "They say that the library won't be here.",
+       "why": "Nach puts urú on beidh."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "Your next weekend",
+     "items": [
+      {
+       "prompt": "Write four or five sentences about next weekend: the weather you expect, what you intend to do, what you will do if the weather is bad, and when you will call a friend.",
+       "checks": [
+        {
+         "label": "At least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "The weather",
+         "type": "regex",
+         "pattern": "aimsir|grian|ghrian|báist|gaoth|ghaoth|gaofar|tirim|fliuch|fuar|te|réamhaisnéis|sneachta|stoirm"
+        },
+        {
+         "label": "What you intend to do",
+         "type": "regex",
+         "pattern": "ar intinn|plean|ba mhaith|aidh|idh|imid"
+        },
+        {
+         "label": "If, or if not: má, más or mura",
+         "type": "regex",
+         "pattern": "(^|\\s)(má|más|mura)\\s"
+        },
+        {
+         "label": "When: nuair a",
+         "type": "regex",
+         "pattern": "nuair (a|nach|atá)"
+        }
+       ],
+       "model": "Deir an réamhaisnéis go mbeidh sé gaofar. Tá sé ar intinn agam dul go Gaillimh Dé Sathairn. Mura mbíonn an aimsir go maith, fanfaidh mé sa bhaile le leabhar. Glaofaidh mé ar mo chara nuair a fhillfidh mé."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -429,79 +1841,328 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Aoine amháin i mí Lúnasa, shuigh Cathal síos le Máire agus Nina.", "en": "One Friday in August, Cathal sat down with Máire and Nina."},
-     {"x": "Tá scéala agam ón gcomhairle.", "en": "I have news from the council.", "s": "Cathal"},
-     {"x": "Cé mhéad ball atá ag an leabharlann anois?", "en": "How many members does the library have now?", "s": "Cathal"},
-     {"x": "Seasca a haon.", "en": "Sixty one.", "s": "Máire"},
-     {"x": "Má bhíonn céad ball agaibh nuair a bheidh Meán Fómhair thart, féachfaidh an chomhairle ar an scéal arís.", "en": "If you have a hundred members when September is over, the council will look at the matter again.", "s": "Cathal"},
-     {"x": "Agus mura mbíonn?", "en": "And if we don't?", "s": "Nina"},
-     {"x": "Mura mbíonn, dúnfaidh an doras Oíche Shamhna.", "en": "If not, the door will close at Halloween.", "s": "Cathal"},
-     {"x": "Níl céad duine ar an mbaile seo a léann.", "en": "There aren't a hundred people in this town who read.", "s": "Máire"},
-     {"x": "Léifidh siad nuair a iarrfaidh duine éigin orthu é.", "en": "They will read when somebody asks them to.", "s": "Nina"},
-     {"x": "Tá súil agam go bhfuil an ceart agat.", "en": "I hope you're right.", "s": "Cathal"},
-     {"x": "Níor scríobh sé an abairt sin sa leabhar nótaí.", "en": "He didn't write that sentence in the notebook."}
+     {
+      "x": "Aoine amháin i mí Lúnasa, shuigh Cathal síos le Máire agus Nina.",
+      "en": "One Friday in August, Cathal sat down with Máire and Nina."
+     },
+     {
+      "x": "Tá scéala agam ón gcomhairle.",
+      "en": "I have news from the council.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Cé mhéad ball atá ag an leabharlann anois?",
+      "en": "How many members does the library have now?",
+      "s": "Cathal"
+     },
+     {
+      "x": "Seasca a haon.",
+      "en": "Sixty-one.",
+      "s": "Máire"
+     },
+     {
+      "x": "Má bhíonn céad ball agaibh nuair a bheidh Meán Fómhair thart, féachfaidh an chomhairle ar an scéal arís.",
+      "en": "If you have a hundred members when September is over, the council will look at the matter again.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Agus mura mbíonn?",
+      "en": "And if we don't?",
+      "s": "Nina"
+     },
+     {
+      "x": "Mura mbíonn, dúnfaidh an doras Oíche Shamhna.",
+      "en": "If not, the door will close at Halloween.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Níl céad duine ar an mbaile seo a léann.",
+      "en": "There aren't a hundred people in this town who read.",
+      "s": "Máire"
+     },
+     {
+      "x": "Léifidh siad nuair a iarrfaidh duine éigin orthu é.",
+      "en": "They will read when somebody asks them to.",
+      "s": "Nina"
+     },
+     {
+      "x": "Tá súil agam go bhfuil an ceart agat.",
+      "en": "I hope you're right.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Níor scríobh sé an abairt sin sa leabhar nótaí.",
+      "en": "He didn't write that sentence in the notebook."
+     }
     ],
     [
-     {"x": "Bhí plean ag Liam: picnic sa bhád Dé Domhnaigh.", "en": "Liam had a plan: a picnic in the boat on Sunday."},
-     {"x": "Deir an réamhaisnéis go mbeidh an ghrian ag taitneamh.", "en": "The forecast says that the sun will be shining.", "s": "Liam"},
-     {"x": "Is tusa an t-aon duine a chreideann an réamhaisnéis.", "en": "You're the only person who believes the forecast.", "s": "Nóra"},
-     {"x": "Má bhíonn sé tirim, íosfaimid an cáca ar an bhfarraige.", "en": "If it's dry, we'll eat the cake on the sea.", "s": "Róisín"},
-     {"x": "Mura mbíonn, íosfaimid sa chistin é.", "en": "If it isn't, we'll eat it in the kitchen.", "s": "Róisín"},
-     {"x": "Dé Domhnaigh bhí sé te ar maidin, agus bhí Liam an-sásta.", "en": "On Sunday it was hot in the morning, and Liam was very pleased."},
-     {"x": "Ag a dó a chlog tháinig scamall dubh, agus ina dhiaidh sin tháinig an ghaoth.", "en": "At two o'clock a black cloud came, and after that the wind came."}
+     {
+      "x": "Bhí plean ag Liam: picnic sa bhád Dé Domhnaigh.",
+      "en": "Liam had a plan: a picnic in the boat on Sunday."
+     },
+     {
+      "x": "Deir an réamhaisnéis go mbeidh an ghrian ag taitneamh.",
+      "en": "The forecast says that the sun will be shining.",
+      "s": "Liam"
+     },
+     {
+      "x": "Is tusa an t-aon duine a chreideann an réamhaisnéis.",
+      "en": "You're the only person who believes the forecast.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Má bhíonn sé tirim, íosfaimid an cáca ar an bhfarraige.",
+      "en": "If it's dry, we'll eat the cake on the sea.",
+      "s": "Róisín"
+     },
+     {
+      "x": "Mura mbíonn, íosfaimid sa chistin é.",
+      "en": "If it isn't, we'll eat it in the kitchen.",
+      "s": "Róisín"
+     },
+     {
+      "x": "Dé Domhnaigh bhí sé te ar maidin, agus bhí Liam an-sásta.",
+      "en": "On Sunday it was hot in the morning, and Liam was very pleased."
+     },
+     {
+      "x": "Ag a dó a chlog tháinig scamall dubh, agus ina dhiaidh sin tháinig an ghaoth.",
+      "en": "At two o'clock a black cloud came, and after that the wind came."
+     }
     ],
     [
-     {"x": "Nuair a thosaigh an toirneach, rith Eoin agus Liam síos go dtí an ché.", "en": "When the thunder started, Eoin and Liam ran down to the quay."},
-     {"x": "Bhí na tonnta ag teacht thar an mballa.", "en": "The waves were coming over the wall."},
-     {"x": "Bhris rópa amháin, agus thosaigh An Réalta ag dul amach.", "en": "One rope broke, and An Réalta started to go out."},
-     {"x": "Ach bhí duine ann cheana.", "en": "But someone was there already."},
-     {"x": "Bhí fear san uisce, agus an rópa ina dhá lámh.", "en": "There was a man in the water, with the rope in his two hands."},
-     {"x": "Bhí an fharraige suas go dtí a ghlúine, agus bhí a bhróga deasa air.", "en": "The sea was up to his knees, and he was wearing his nice shoes."},
-     {"x": "A Chathail! Má scaoileann tú do ghreim, caillfimid í!", "en": "Cathal! If you let go, we'll lose her!", "s": "Liam"},
-     {"x": "Tá a fhios agam! Tar isteach san uisce nó ná bí ag caint!", "en": "I know! Come into the water or don't be talking!", "s": "Cathal"},
-     {"x": "Chuaigh an bheirt eile isteach, agus le chéile shábháil siad í.", "en": "The other two went in, and together they saved her."}
+     {
+      "x": "Nuair a thosaigh an toirneach, rith Eoin agus Liam síos go dtí an ché.",
+      "en": "When the thunder started, Eoin and Liam ran down to the quay."
+     },
+     {
+      "x": "Bhí na tonnta ag teacht thar an mballa.",
+      "en": "The waves were coming over the wall."
+     },
+     {
+      "x": "Bhris rópa amháin, agus thosaigh An Réalta ag dul amach.",
+      "en": "One rope broke, and An Réalta started to go out."
+     },
+     {
+      "x": "Ach bhí duine ann cheana.",
+      "en": "But someone was there already."
+     },
+     {
+      "x": "Bhí fear san uisce, agus an rópa ina dhá lámh.",
+      "en": "There was a man in the water, with the rope in his two hands."
+     },
+     {
+      "x": "Bhí an fharraige suas go dtí a ghlúine, agus bhí a bhróga deasa air.",
+      "en": "The sea was up to his knees, and he was wearing his nice shoes."
+     },
+     {
+      "x": "A Chathail! Má scaoileann tú do ghreim, caillfimid í!",
+      "en": "Cathal! If you let go, we'll lose her!",
+      "s": "Liam"
+     },
+     {
+      "x": "Tá a fhios agam! Tar isteach san uisce nó ná bí ag caint!",
+      "en": "I know! Come into the water or don't be talking!",
+      "s": "Cathal"
+     },
+     {
+      "x": "Chuaigh an bheirt eile isteach, agus le chéile shábháil siad í.",
+      "en": "The other two went in, and together they saved her."
+     }
     ],
     [
-     {"x": "Ar ball bhí siad i dteach Nóra.", "en": "After a while they were in Nóra's house."},
-     {"x": "Bhí seangheansaí ar Chathal, geansaí a thug Liam dó.", "en": "Cathal was wearing an old jumper, a jumper that Liam gave him."},
-     {"x": "Tá brón orm faoi na bróga.", "en": "I'm sorry about the shoes.", "s": "Nóra"},
-     {"x": "Is cuma. Níor thaitin siad liom riamh.", "en": "It doesn't matter. I never liked them.", "s": "Cathal"},
-     {"x": "Cár rugadh thú, a Chathail?", "en": "Where were you born, Cathal?", "s": "Róisín"},
-     {"x": "I sráidbhaile beag, daichead míle ón áit seo. Ní raibh leabharlann ann.", "en": "In a small village, forty miles from this place. There was no library there.", "s": "Cathal"},
-     {"x": "Ach Aoine amháin, nuair a bhí mé cúig bliana d'aois, tháinig bus mór isteach sa sráidbhaile: bus na leabharlainne, ón mbaile seo.", "en": "But one Friday, when I was five years old, a big bus came into the village: the library bus, from this town.", "s": "Cathal"},
-     {"x": "Agus bhí leabhar gorm ar an mbus sin.", "en": "And there was a blue book on that bus.", "s": "Nina"},
-     {"x": "Bhí.", "en": "There was.", "s": "Cathal"},
-     {"x": "D'fhan gach duine, ach níor chríochnaigh sé an scéal.", "en": "Everyone waited, but he didn't finish the story."},
-     {"x": "Caithfidh mé dul abhaile agus an tuarascáil a scríobh.", "en": "I have to go home and write the report.", "s": "Cathal"},
-     {"x": "Chuaigh sé amach sa bháisteach, ach níor fhág sé an geansaí ina dhiaidh.", "en": "He went out in the rain, but he didn't leave the jumper behind him."}
+     {
+      "x": "Ar ball bhí siad i dteach Nóra.",
+      "en": "After a while they were in Nóra's house."
+     },
+     {
+      "x": "Bhí seangheansaí ar Chathal, geansaí a thug Liam dó.",
+      "en": "Cathal was wearing an old jumper, a jumper that Liam gave him."
+     },
+     {
+      "x": "Tá brón orm faoi na bróga.",
+      "en": "I'm sorry about the shoes.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Is cuma. Níor thaitin siad liom riamh.",
+      "en": "It doesn't matter. I never liked them.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Cár rugadh thú, a Chathail?",
+      "en": "Where were you born, Cathal?",
+      "s": "Róisín"
+     },
+     {
+      "x": "I sráidbhaile beag, daichead míle ón áit seo. Ní raibh leabharlann ann.",
+      "en": "In a small village, forty miles from this place. There was no library there.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Ach Aoine amháin, nuair a bhí mé cúig bliana d'aois, tháinig bus mór isteach sa sráidbhaile: bus na leabharlainne, ón mbaile seo.",
+      "en": "But one Friday, when I was five years old, a big bus came into the village: the library bus, from this town.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Agus bhí leabhar gorm ar an mbus sin.",
+      "en": "And there was a blue book on that bus.",
+      "s": "Nina"
+     },
+     {
+      "x": "Bhí.",
+      "en": "There was.",
+      "s": "Cathal"
+     },
+     {
+      "x": "D'fhan gach duine, ach níor chríochnaigh sé an scéal.",
+      "en": "Everyone waited, but he didn't finish the story."
+     },
+     {
+      "x": "Caithfidh mé dul abhaile agus an tuarascáil a scríobh.",
+      "en": "I have to go home and write the report.",
+      "s": "Cathal"
+     },
+     {
+      "x": "Chuaigh sé amach sa bháisteach, ach níor fhág sé an geansaí ina dhiaidh.",
+      "en": "He went out in the rain, but he didn't leave the jumper behind him."
+     }
     ]
    ],
    "gloss": [
-    {"x": "ball", "en": "member"},
-    {"x": "Oíche Shamhna", "en": "Halloween"},
-    {"x": "nuair a iarrfaidh duine éigin orthu é", "en": "when somebody asks them to"},
-    {"x": "abairt", "en": "sentence"},
-    {"x": "leabhar nótaí", "en": "notebook"},
-    {"x": "rith", "en": "ran"},
-    {"x": "agus an rópa ina dhá lámh", "en": "with the rope in his two hands"},
-    {"x": "suas go dtí a ghlúine", "en": "up to his knees"},
-    {"x": "má scaoileann tú do ghreim", "en": "if you let go"},
-    {"x": "ná bí ag caint", "en": "don't be talking"},
-    {"x": "shábháil", "en": "saved"},
-    {"x": "geansaí, seangheansaí", "en": "jumper, old jumper"},
-    {"x": "míle", "en": "mile"},
-    {"x": "bus na leabharlainne", "en": "the library bus"},
-    {"x": "tuarascáil", "en": "report"},
-    {"x": "ina dhiaidh", "en": "behind him"}
+    {
+     "x": "ball",
+     "en": "member"
+    },
+    {
+     "x": "Oíche Shamhna",
+     "en": "Halloween"
+    },
+    {
+     "x": "nuair a iarrfaidh duine éigin orthu é",
+     "en": "when somebody asks them to"
+    },
+    {
+     "x": "abairt",
+     "en": "sentence"
+    },
+    {
+     "x": "leabhar nótaí",
+     "en": "notebook"
+    },
+    {
+     "x": "rith",
+     "en": "ran"
+    },
+    {
+     "x": "agus an rópa ina dhá lámh",
+     "en": "with the rope in his two hands"
+    },
+    {
+     "x": "suas go dtí a ghlúine",
+     "en": "up to his knees"
+    },
+    {
+     "x": "má scaoileann tú do ghreim",
+     "en": "if you let go"
+    },
+    {
+     "x": "ná bí ag caint",
+     "en": "don't be talking"
+    },
+    {
+     "x": "shábháil",
+     "en": "saved"
+    },
+    {
+     "x": "geansaí, seangheansaí",
+     "en": "jumper, old jumper"
+    },
+    {
+     "x": "míle",
+     "en": "mile"
+    },
+    {
+     "x": "bus na leabharlainne",
+     "en": "the library bus"
+    },
+    {
+     "x": "tuarascáil",
+     "en": "report"
+    },
+    {
+     "x": "ina dhiaidh",
+     "en": "behind him"
+    }
    ],
    "questions": [
-    {"q": "How many members does the library need?", "options": ["sixty one", "a hundred", "forty"], "answer": 1},
-    {"q": "When will the library close if it hasn't enough members?", "options": ["at Halloween", "at the end of August", "at the end of September"], "answer": 0},
-    {"q": "Who believes the forecast?", "options": ["Nóra", "Róisín", "Liam"], "answer": 2},
-    {"q": "What was Cathal doing when Liam came?", "options": ["looking for his shoes", "holding the rope", "sitting on the wall"], "answer": 1},
-    {"q": "What is wrong with Cathal's shoes?", "options": ["he lost them", "they were too small", "they were in the sea"], "answer": 2},
-    {"q": "What came to Cathal's village when he was five?", "options": ["a bus with books", "a new teacher", "a small library"], "answer": 0},
-    {"q": "In English: what does Cathal take home with him?", "accept": ["the jumper", "Liam's jumper", "Liam's old jumper", "an old jumper", "a jumper", "the old jumper", "jumper", "the sweater", "Liam's sweater"]}
+    {
+     "q": "How many members does the library need?",
+     "options": [
+      "sixty-one",
+      "a hundred",
+      "forty"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When will the library close if it hasn't enough members?",
+     "options": [
+      "at Halloween",
+      "at the end of August",
+      "at the end of September"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who believes the forecast?",
+     "options": [
+      "Nóra",
+      "Róisín",
+      "Liam"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was Cathal doing when Liam came?",
+     "options": [
+      "looking for his shoes",
+      "holding the rope",
+      "sitting on the wall"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is wrong with Cathal's shoes?",
+     "options": [
+      "he lost them",
+      "they were too small",
+      "they were in the sea"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What came to Cathal's village when he was five?",
+     "options": [
+      "a bus with books",
+      "a new teacher",
+      "a small library"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: what does Cathal take home with him?",
+     "accept": [
+      "the jumper",
+      "Liam's jumper",
+      "Liam's old jumper",
+      "an old jumper",
+      "a jumper",
+      "the old jumper",
+      "jumper",
+      "the sweater",
+      "Liam's sweater"
+     ]
+    }
    ]
   }
  ],
@@ -512,46 +2173,169 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Seo í an réamhaisnéis do na trí lá seo chugainn san iarthar.", "en": "This is the forecast for the next three days in the west."}
+     {
+      "x": "Seo í an réamhaisnéis do na trí lá seo chugainn san iarthar.",
+      "en": "This is the forecast for the next three days in the west."
+     }
     ],
     [
-     {"x": "Dé hAoine", "en": "Friday"},
-     {"x": "Beidh an ghrian ag taitneamh ar maidin, ach beidh sé scamallach tráthnóna.", "en": "The sun will be shining in the morning, but it will be cloudy in the afternoon."},
-     {"x": "Beidh an teocht thart ar fhiche céim.", "en": "The temperature will be about twenty degrees."},
-     {"x": "Beidh an ghaoth éadrom, agus beidh sé sábháilte ar an bhfarraige.", "en": "The wind will be light, and it will be safe on the sea."},
-     {"x": "Má théann tú amach, bí sa chuan arís ag a sé.", "en": "If you go out, be in the harbour again at six."}
+     {
+      "x": "Dé hAoine",
+      "en": "Friday"
+     },
+     {
+      "x": "Beidh an ghrian ag taitneamh ar maidin, ach beidh sé scamallach tráthnóna.",
+      "en": "The sun will be shining in the morning, but it will be cloudy in the afternoon."
+     },
+     {
+      "x": "Beidh an teocht thart ar fhiche céim.",
+      "en": "The temperature will be about twenty degrees."
+     },
+     {
+      "x": "Beidh an ghaoth éadrom, agus beidh sé sábháilte ar an bhfarraige.",
+      "en": "The wind will be light, and it will be safe on the sea."
+     },
+     {
+      "x": "Má théann tú amach, bí sa chuan arís ag a sé.",
+      "en": "If you go out, be in the harbour again at six."
+     }
     ],
     [
-     {"x": "Dé Sathairn", "en": "Saturday"},
-     {"x": "Beidh drochaimsir ann.", "en": "The weather will be bad."},
-     {"x": "Beidh sé ag cur báistí ó mhaidin go hoíche, agus beidh gaoth an-láidir ann.", "en": "It will be raining from morning till night, and there will be a very strong wind."},
-     {"x": "Tá seans ann go mbeidh toirneach agus tintreach ann.", "en": "There is a chance that there'll be thunder and lightning."},
-     {"x": "Má tá bád agat, féach ar na rópaí inniu, nuair atá an aimsir go breá.", "en": "If you have a boat, look at the ropes today, while the weather is fine."},
-     {"x": "Ná siúil ar an gcé, mar beidh na tonnta contúirteach.", "en": "Don't walk on the quay, because the waves will be dangerous."}
+     {
+      "x": "Dé Sathairn",
+      "en": "Saturday"
+     },
+     {
+      "x": "Beidh drochaimsir ann.",
+      "en": "The weather will be bad."
+     },
+     {
+      "x": "Beidh sé ag cur báistí ó mhaidin go hoíche, agus beidh gaoth an-láidir ann.",
+      "en": "It will be raining from morning till night, and there will be a very strong wind."
+     },
+     {
+      "x": "Tá seans ann go mbeidh toirneach agus tintreach ann.",
+      "en": "There is a chance that there'll be thunder and lightning."
+     },
+     {
+      "x": "Má tá bád agat, féach ar na rópaí inniu, nuair atá an aimsir go breá.",
+      "en": "If you have a boat, look at the ropes today, while the weather is fine."
+     },
+     {
+      "x": "Ná siúil ar an gcé, mar beidh na tonnta contúirteach.",
+      "en": "Don't walk on the quay, because the waves will be dangerous."
+     }
     ],
     [
-     {"x": "Dé Domhnaigh", "en": "Sunday"},
-     {"x": "Beidh ceo ann ar maidin.", "en": "There will be fog in the morning."},
-     {"x": "Nuair a thiocfaidh an ghrian, beidh sé tirim, ach beidh sé fuar: naoi gcéim.", "en": "When the sun comes, it will be dry, but it will be cold: nine degrees."},
-     {"x": "San oíche, b'fhéidir go mbeidh sioc ann.", "en": "At night, maybe there'll be frost."},
-     {"x": "Ná téigh amach sa bhád nuair a bhíonn ceo ann.", "en": "Don't go out in the boat when there is fog."},
-     {"x": "Beidh an fharraige sábháilte arís tráthnóna, ach bí cúramach leis an taoide.", "en": "The sea will be safe again in the afternoon, but be careful with the tide."},
-     {"x": "Inis do dhuine éigin cathain a fhillfidh tú, agus glaoigh ar an duine sin nuair a bheidh tú sa bhaile.", "en": "Tell someone when you will return, and call that person when you're home."}
+     {
+      "x": "Dé Domhnaigh",
+      "en": "Sunday"
+     },
+     {
+      "x": "Beidh ceo ann ar maidin.",
+      "en": "There will be fog in the morning."
+     },
+     {
+      "x": "Nuair a thiocfaidh an ghrian, beidh sé tirim, ach beidh sé fuar: naoi gcéim.",
+      "en": "When the sun comes, it will be dry, but it will be cold: nine degrees."
+     },
+     {
+      "x": "San oíche, b'fhéidir go mbeidh sioc ann.",
+      "en": "At night, maybe there'll be frost."
+     },
+     {
+      "x": "Ná téigh amach sa bhád nuair a bhíonn ceo ann.",
+      "en": "Don't go out in the boat when there is fog."
+     },
+     {
+      "x": "Beidh an fharraige sábháilte arís tráthnóna, ach bí cúramach leis an taoide.",
+      "en": "The sea will be safe again in the afternoon, but be careful with the tide."
+     },
+     {
+      "x": "Inis do dhuine éigin cathain a fhillfidh tú, agus glaoigh ar an duine sin nuair a bheidh tú sa bhaile.",
+      "en": "Tell someone when you will return, and call that person when you're home."
+     }
     ]
    ],
    "gloss": [
-    {"x": "iarthar", "en": "west"},
-    {"x": "rópaí", "en": "ropes"},
-    {"x": "glaoigh ar", "en": "call"},
-    {"x": "inis do", "en": "tell"}
+    {
+     "x": "iarthar",
+     "en": "west"
+    },
+    {
+     "x": "rópaí",
+     "en": "ropes"
+    },
+    {
+     "x": "glaoigh ar",
+     "en": "call"
+    },
+    {
+     "x": "inis do",
+     "en": "tell"
+    }
    ],
    "questions": [
-    {"q": "Which day will be the warmest?", "options": ["Friday", "Saturday", "Sunday"], "answer": 0},
-    {"q": "When should you look at the ropes?", "options": ["on Saturday morning", "on Sunday", "today"], "answer": 2},
-    {"q": "Why shouldn't you walk on the quay on Saturday?", "options": ["there will be fog", "the waves will be dangerous", "there will be frost"], "answer": 1},
-    {"q": "What will Sunday morning be like?", "options": ["foggy", "windy", "sunny"], "answer": 0},
-    {"q": "You want to sail on Sunday. When is it safe?", "options": ["in the morning", "at night", "in the afternoon"], "answer": 2},
-    {"q": "In English: what must you tell someone before you go out?", "accept": ["when you will return", "when you'll return", "when you'll be back", "when you will be back", "when I will return", "when I'll be back", "when you're coming back", "the time you will return", "when you will come back", "when you'll come back"]}
+    {
+     "q": "Which day will be the warmest?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "When should you look at the ropes?",
+     "options": [
+      "on Saturday morning",
+      "on Sunday",
+      "today"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why shouldn't you walk on the quay on Saturday?",
+     "options": [
+      "there will be fog",
+      "the waves will be dangerous",
+      "there will be frost"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What will Sunday morning be like?",
+     "options": [
+      "foggy",
+      "windy",
+      "sunny"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "You want to sail on Sunday. When is it safe?",
+     "options": [
+      "in the morning",
+      "at night",
+      "in the afternoon"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what must you tell someone before you go out?",
+     "accept": [
+      "when you will return",
+      "when you'll return",
+      "when you'll be back",
+      "when you will be back",
+      "when I will return",
+      "when I'll be back",
+      "when you're coming back",
+      "the time you will return",
+      "when you will come back",
+      "when you'll come back"
+     ]
+    }
    ]
   },
   {
@@ -560,43 +2344,153 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Tá beirt pháistí againn, Aoife agus Cian, agus tá m'fhear céile ann freisin.", "en": "We have two children, Aoife and Cian, and then there is my husband."},
-     {"x": "An deireadh seachtaine seo chugainn beimid in óstán beag in aice leis an trá.", "en": "Next weekend we'll be in a small hotel beside the beach."},
-     {"x": "Tá plean A agamsa, agus tá plean B aigesean.", "en": "I have plan A, and he has plan B."}
+     {
+      "x": "Tá beirt pháistí againn, Aoife agus Cian, agus tá m'fhear céile ann freisin.",
+      "en": "We have two children, Aoife and Cian, and then there is my husband."
+     },
+     {
+      "x": "An deireadh seachtaine seo chugainn beimid in óstán beag in aice leis an trá.",
+      "en": "Next weekend we'll be in a small hotel beside the beach."
+     },
+     {
+      "x": "Tá plean A agamsa, agus tá plean B aigesean.",
+      "en": "I have plan A, and he has plan B."
+     }
     ],
     [
-     {"x": "Má bhíonn sé tirim Dé Sathairn, éireoimid go luath agus siúlfaimid ar an gcladach.", "en": "If it's dry on Saturday, we'll get up early and walk on the shore."},
-     {"x": "Beidh picnic againn ar an trá, agus nuair a bheidh na páistí tuirseach, fillfimid ar an mbus.", "en": "We'll have a picnic on the beach, and when the children are tired, we'll return on the bus."},
-     {"x": "Ba mhaith le Cian dul ag snámh.", "en": "Cian would like to go swimming."},
-     {"x": "Rachaidh sé isteach má bhíonn an t-uisce te, agus rachaidh sé isteach mura mbíonn.", "en": "He'll go in if the water is warm, and he'll go in if it isn't."},
-     {"x": "Is buachaill é a thagann abhaile fliuch gach lá.", "en": "He's a boy who comes home wet every day."},
-     {"x": "Ní maith le hAoife an ghaoth: má bhíonn sé gaofar, fanfaidh sí sa charr le leabhar.", "en": "Aoife doesn't like the wind: if it's windy, she'll stay in the car with a book."}
+     {
+      "x": "Má bhíonn sé tirim Dé Sathairn, éireoimid go luath agus siúlfaimid ar an gcladach.",
+      "en": "If it's dry on Saturday, we'll get up early and walk on the shore."
+     },
+     {
+      "x": "Beidh picnic againn ar an trá, agus nuair a bheidh na páistí tuirseach, fillfimid ar an mbus.",
+      "en": "We'll have a picnic on the beach, and when the children are tired, we'll return on the bus."
+     },
+     {
+      "x": "Ba mhaith le Cian dul ag snámh.",
+      "en": "Cian would like to go swimming."
+     },
+     {
+      "x": "Rachaidh sé isteach má bhíonn an t-uisce te, agus rachaidh sé isteach mura mbíonn.",
+      "en": "He'll go in if the water is warm, and he'll go in if it isn't."
+     },
+     {
+      "x": "Is buachaill é a thagann abhaile fliuch gach lá.",
+      "en": "He's a boy who comes home wet every day."
+     },
+     {
+      "x": "Ní maith le hAoife an ghaoth: má bhíonn sé gaofar, fanfaidh sí sa charr le leabhar.",
+      "en": "Aoife doesn't like the wind: if it's windy, she'll stay in the car with a book."
+     }
     ],
     [
-     {"x": "Mura mbíonn sé tirim, tosóidh plean B.", "en": "If it isn't dry, plan B will start."},
-     {"x": "Fanfaimid sa leaba go dtí a deich, rachaimid go dtí an phictiúrlann, agus ina dhiaidh sin íosfaimid dinnéar mór i mbialann.", "en": "We'll stay in bed till ten, we'll go to the cinema, and after that we'll eat a big dinner in a restaurant."}
+     {
+      "x": "Mura mbíonn sé tirim, tosóidh plean B.",
+      "en": "If it isn't dry, plan B will start."
+     },
+     {
+      "x": "Fanfaimid sa leaba go dtí a deich, rachaimid go dtí an phictiúrlann, agus ina dhiaidh sin íosfaimid dinnéar mór i mbialann.",
+      "en": "We'll stay in bed till ten, we'll go to the cinema, and after that we'll eat a big dinner in a restaurant."
+     }
     ],
     [
-     {"x": "Deir an réamhaisnéis go mbeidh an aimsir go breá.", "en": "The forecast says that the weather will be fine."},
-     {"x": "Ach dúirt sí é sin anuraidh freisin, agus bhí sé ag cur báistí ó mhaidin go hoíche.", "en": "But it said that last year too, and it was raining from morning till night."},
-     {"x": "Cheannaíomar ceithre scáth báistí, agus d'imríomar cártaí sa charr.", "en": "We bought four umbrellas, and we played cards in the car."},
-     {"x": "Nuair a d'fhilleamar, chuir mé ceist ar na páistí: cén lá a thaitin libh?", "en": "When we returned, I asked the children: which day did you enjoy?"},
-     {"x": "An lá sa charr, a dúirt an bheirt acu.", "en": "The day in the car, the two of them said."},
-     {"x": "B'fhéidir go bhfuil plean C ag teastáil.", "en": "Maybe a plan C is needed."}
+     {
+      "x": "Deir an réamhaisnéis go mbeidh an aimsir go breá.",
+      "en": "The forecast says that the weather will be fine."
+     },
+     {
+      "x": "Ach dúirt sí é sin anuraidh freisin, agus bhí sé ag cur báistí ó mhaidin go hoíche.",
+      "en": "But it said that last year too, and it was raining from morning till night."
+     },
+     {
+      "x": "Cheannaíomar ceithre scáth báistí, agus d'imríomar cártaí sa charr.",
+      "en": "We bought four umbrellas, and we played cards in the car."
+     },
+     {
+      "x": "Nuair a d'fhilleamar, chuir mé ceist ar na páistí: cén lá a thaitin libh?",
+      "en": "When we returned, I asked the children: which day did you enjoy?"
+     },
+     {
+      "x": "An lá sa charr, a dúirt an bheirt acu.",
+      "en": "The day in the car, the two of them said."
+     },
+     {
+      "x": "B'fhéidir go bhfuil plean C ag teastáil.",
+      "en": "Maybe a plan C is needed."
+     }
     ]
    ],
    "gloss": [
-    {"x": "óstán", "en": "hotel"},
-    {"x": "leaba", "en": "bed"},
-    {"x": "ag teastáil", "en": "needed"}
+    {
+     "x": "óstán",
+     "en": "hotel"
+    },
+    {
+     "x": "leaba",
+     "en": "bed"
+    },
+    {
+     "x": "ag teastáil",
+     "en": "needed"
+    }
    ],
    "questions": [
-    {"q": "Who made plan B?", "options": ["the children's mother", "the children's father", "the two children"], "answer": 1},
-    {"q": "When will Cian go into the water?", "options": ["only if the water is warm", "only if his sister goes in", "if it's warm or if it's cold"], "answer": 2},
-    {"q": "What will Aoife do if it's windy?", "options": ["read in the car", "go home on the bus", "walk on the shore"], "answer": 0},
-    {"q": "What happens first in plan B?", "options": ["they go to the cinema", "they stay in bed", "they eat dinner"], "answer": 1},
-    {"q": "What was the weather like last year?", "options": ["it was windy", "it was fine", "it rained all day"], "answer": 2},
-    {"q": "In English: what did the family do in the car?", "accept": ["played cards", "they played cards", "cards", "play cards", "playing cards", "they played cards in the car"]}
+    {
+     "q": "Who made plan B?",
+     "options": [
+      "the children's mother",
+      "the children's father",
+      "the two children"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When will Cian go into the water?",
+     "options": [
+      "only if the water is warm",
+      "only if his sister goes in",
+      "if it's warm or if it's cold"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will Aoife do if it's windy?",
+     "options": [
+      "read in the car",
+      "go home on the bus",
+      "walk on the shore"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happens first in plan B?",
+     "options": [
+      "they go to the cinema",
+      "they stay in bed",
+      "they eat dinner"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was the weather like last year?",
+     "options": [
+      "it was windy",
+      "it was fine",
+      "it rained all day"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: what did the family do in the car?",
+     "accept": [
+      "played cards",
+      "they played cards",
+      "cards",
+      "play cards",
+      "playing cards",
+      "they played cards in the car"
+     ]
+    }
    ]
   }
  ],
@@ -605,44 +2499,178 @@
    "id": "a2-04-h1",
    "title": "Aimsir agus farraige",
    "band": "A2",
-   "kind": "news",
+   "kind": "report",
    "speakersNote": "a newsreader, and a man who works at the harbour",
    "paras": [
     [
-     {"x": "Dia daoibh. Seo í an aimsir do na trí lá seo.", "en": "Hello. This is the weather for these three days.", "s": "Bean"},
-     {"x": "Inniu, Déardaoin, tá drochaimsir ann.", "en": "Today, Thursday, the weather is bad.", "s": "Bean"},
-     {"x": "Tá sé ag cur báistí anois, agus beidh sé ag cur báistí go dtí a deich anocht.", "en": "It's raining now, and it will be raining until ten tonight.", "s": "Bean"},
-     {"x": "Tá an ghaoth an-láidir, agus tá seans ann go mbeidh toirneach ann.", "en": "The wind is very strong, and there's a chance that there'll be thunder.", "s": "Bean"},
-     {"x": "Amárach, Dé hAoine, beidh sé tirim, ach beidh sé gaofar fós ar maidin.", "en": "Tomorrow, Friday, it will be dry, but it will still be windy in the morning.", "s": "Bean"},
-     {"x": "Tráthnóna beidh an ghaoth éadrom.", "en": "In the afternoon the wind will be light.", "s": "Bean"},
-     {"x": "Dé Sathairn beidh an ghrian ag taitneamh, agus beidh sé thart ar fhiche céim.", "en": "On Saturday the sun will be shining, and it will be about twenty degrees.", "s": "Bean"}
+     {
+      "x": "Dia daoibh. Seo í an aimsir do na trí lá seo.",
+      "en": "Hello. This is the weather for these three days.",
+      "s": "Bean"
+     },
+     {
+      "x": "Inniu, Déardaoin, tá drochaimsir ann.",
+      "en": "Today, Thursday, the weather is bad.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá sé ag cur báistí anois, agus beidh sé ag cur báistí go dtí a deich anocht.",
+      "en": "It's raining now, and it will be raining until ten tonight.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá an ghaoth an-láidir, agus tá seans ann go mbeidh toirneach ann.",
+      "en": "The wind is very strong, and there's a chance that there'll be thunder.",
+      "s": "Bean"
+     },
+     {
+      "x": "Amárach, Dé hAoine, beidh sé tirim, ach beidh sé gaofar fós ar maidin.",
+      "en": "Tomorrow, Friday, it will be dry, but it will still be windy in the morning.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tráthnóna beidh an ghaoth éadrom.",
+      "en": "In the afternoon the wind will be light.",
+      "s": "Bean"
+     },
+     {
+      "x": "Dé Sathairn beidh an ghrian ag taitneamh, agus beidh sé thart ar fhiche céim.",
+      "en": "On Saturday the sun will be shining, and it will be about twenty degrees.",
+      "s": "Bean"
+     }
     ],
     [
-     {"x": "Tá Donncha liom anois, an fear a oibríonn sa chuan.", "en": "Donncha is with me now, the man who works in the harbour.", "s": "Bean"},
-     {"x": "A Dhonncha, má tá bád agam, an féidir liom dul amach inniu?", "en": "Donncha, if I have a boat, can I go out today?", "s": "Bean"},
-     {"x": "Ní féidir! Bhris dhá rópa ag an gcé ar maidin.", "en": "You can't! Two ropes broke at the quay this morning.", "s": "Donncha"},
-     {"x": "Tá na tonnta ag teacht thar an mballa.", "en": "The waves are coming over the wall.", "s": "Donncha"},
-     {"x": "Agus maidin amárach?", "en": "And tomorrow morning?", "s": "Bean"},
-     {"x": "Beidh sé tirim, ach ní bheidh sé sábháilte.", "en": "It will be dry, but it won't be safe.", "s": "Donncha"},
-     {"x": "Fan go dtí a trí a chlog, nuair nach mbeidh gaoth ann.", "en": "Wait until three o'clock, when there won't be any wind.", "s": "Donncha"},
-     {"x": "Má théann tú amach ansin, inis do dhuine éigin é.", "en": "If you go out then, tell someone.", "s": "Donncha"},
-     {"x": "Mura bhfilleann tú, beidh a fhios ag an duine sin.", "en": "If you don't return, that person will know.", "s": "Donncha"},
-     {"x": "Agus cad a dhéanfaidh tusa Dé Sathairn?", "en": "And what will you do on Saturday?", "s": "Bean"},
-     {"x": "Beidh gach duine ar an bhfarraige. Mar sin, beidh mise sa bhaile le leabhar.", "en": "Everyone will be on the sea. So I'll be at home with a book.", "s": "Donncha"}
+     {
+      "x": "Tá Donncha liom anois, an fear a oibríonn sa chuan.",
+      "en": "Donncha is with me now, the man who works in the harbour.",
+      "s": "Bean"
+     },
+     {
+      "x": "A Dhonncha, má tá bád agam, an féidir liom dul amach inniu?",
+      "en": "Donncha, if I have a boat, can I go out today?",
+      "s": "Bean"
+     },
+     {
+      "x": "Ní féidir! Bhris dhá rópa ag an gcé ar maidin.",
+      "en": "You can't! Two ropes broke at the quay this morning.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Tá na tonnta ag teacht thar an mballa.",
+      "en": "The waves are coming over the wall.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Agus maidin amárach?",
+      "en": "And tomorrow morning?",
+      "s": "Bean"
+     },
+     {
+      "x": "Beidh sé tirim, ach ní bheidh sé sábháilte.",
+      "en": "It will be dry, but it won't be safe.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Fan go dtí a trí a chlog, nuair nach mbeidh gaoth ann.",
+      "en": "Wait until three o'clock, when there won't be any wind.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Má théann tú amach ansin, inis do dhuine éigin é.",
+      "en": "If you go out then, tell someone.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Mura bhfilleann tú, beidh a fhios ag an duine sin.",
+      "en": "If you don't return, that person will know.",
+      "s": "Donncha"
+     },
+     {
+      "x": "Agus cad a dhéanfaidh tusa Dé Sathairn?",
+      "en": "And what will you do on Saturday?",
+      "s": "Bean"
+     },
+     {
+      "x": "Beidh gach duine ar an bhfarraige. Mar sin, beidh mise sa bhaile le leabhar.",
+      "en": "Everyone will be on the sea. So I'll be at home with a book.",
+      "s": "Donncha"
+     }
     ]
    ],
    "gloss": [
-    {"x": "maidin amárach", "en": "tomorrow morning"},
-    {"x": "mar sin", "en": "so"}
+    {
+     "x": "maidin amárach",
+     "en": "tomorrow morning"
+    },
+    {
+     "x": "mar sin",
+     "en": "so"
+    }
    ],
    "questions": [
-    {"q": "When will the rain stop?", "options": ["at three", "tonight at ten", "tomorrow morning"], "answer": 1},
-    {"q": "Which day has the worst weather?", "options": ["Thursday", "Friday", "Saturday"], "answer": 0},
-    {"q": "What happened at the quay this morning?", "options": ["a boat was lost", "a man fell in", "ropes broke"], "answer": 2},
-    {"q": "Why is it not safe tomorrow morning?", "options": ["it will be raining", "it will be windy", "there will be fog"], "answer": 1},
-    {"q": "When is it first safe to sail?", "options": ["tonight", "on Saturday morning", "tomorrow afternoon"], "answer": 2},
-    {"q": "What must you do before you go out?", "options": ["tell someone", "ring the harbour", "buy a rope"], "answer": 0},
-    {"q": "Where will Donncha be on Saturday?", "options": ["at sea", "at home", "at the quay"], "answer": 1}
+    {
+     "q": "When will the rain stop?",
+     "options": [
+      "at three",
+      "tonight at ten",
+      "tomorrow morning"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which day has the worst weather?",
+     "options": [
+      "Thursday",
+      "Friday",
+      "Saturday"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened at the quay this morning?",
+     "options": [
+      "a boat was lost",
+      "a man fell in",
+      "ropes broke"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why is it not safe tomorrow morning?",
+     "options": [
+      "it will be raining",
+      "it will be windy",
+      "there will be fog"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When is it first safe to sail?",
+     "options": [
+      "tonight",
+      "on Saturday morning",
+      "tomorrow afternoon"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What must you do before you go out?",
+     "options": [
+      "tell someone",
+      "ring the harbour",
+      "buy a rope"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where will Donncha be on Saturday?",
+     "options": [
+      "at sea",
+      "at home",
+      "at the quay"
+     ],
+     "answer": 1
+    }
    ]
   }
  ],
@@ -651,17 +2679,50 @@
    "id": "a2-04-d1",
    "title": "When, if and if not",
    "lines": [
-    {"x": "Nuair a bhí mé óg, bhí bád againn.", "en": "When I was young, we had a boat."},
-    {"x": "Glaofaidh mé ort nuair a bheidh mé sa bhaile.", "en": "I'll call you when I'm home."},
-    {"x": "Nuair a thiocfaidh an samhradh, rachaimid go dtí an trá.", "en": "When summer comes, we'll go to the beach."},
-    {"x": "Bím sásta nuair nach mbíonn sé gaofar.", "en": "I'm happy when it isn't windy."},
-    {"x": "Má bhíonn sé tirim amárach, beidh picnic againn.", "en": "If it's dry tomorrow, we'll have a picnic."},
-    {"x": "Má tá sé ag cur báistí, tabhair leat scáth báistí.", "en": "If it's raining, take an umbrella with you."},
-    {"x": "Mura dtagann an bus, siúlfaidh mé.", "en": "If the bus doesn't come, I'll walk."},
-    {"x": "Mura bhfuil an ché sábháilte, fan sa bhaile.", "en": "If the quay isn't safe, stay at home."},
-    {"x": "Tar linn más maith leat.", "en": "Come with us if you like."},
-    {"x": "B'fhéidir go mbeidh stoirm ann anocht.", "en": "Maybe there'll be a storm tonight."},
-    {"x": "Deir an réamhaisnéis go mbeidh an ghaoth láidir.", "en": "The forecast says that the wind will be strong."}
+    {
+     "x": "Nuair a bhí mé óg, bhí bád againn.",
+     "en": "When I was young, we had a boat."
+    },
+    {
+     "x": "Glaofaidh mé ort nuair a bheidh mé sa bhaile.",
+     "en": "I'll call you when I'm home."
+    },
+    {
+     "x": "Nuair a thiocfaidh an samhradh, rachaimid go dtí an trá.",
+     "en": "When summer comes, we'll go to the beach."
+    },
+    {
+     "x": "Bím sásta nuair nach mbíonn sé gaofar.",
+     "en": "I'm happy when it isn't windy."
+    },
+    {
+     "x": "Má bhíonn sé tirim amárach, beidh picnic againn.",
+     "en": "If it's dry tomorrow, we'll have a picnic."
+    },
+    {
+     "x": "Má tá sé ag cur báistí, tabhair leat scáth báistí.",
+     "en": "If it's raining, take an umbrella with you."
+    },
+    {
+     "x": "Mura dtagann an bus, siúlfaidh mé.",
+     "en": "If the bus doesn't come, I'll walk."
+    },
+    {
+     "x": "Mura bhfuil an ché sábháilte, fan sa bhaile.",
+     "en": "If the quay isn't safe, stay at home."
+    },
+    {
+     "x": "Tar linn más maith leat.",
+     "en": "Come with us if you like."
+    },
+    {
+     "x": "B'fhéidir go mbeidh stoirm ann anocht.",
+     "en": "Maybe there'll be a storm tonight."
+    },
+    {
+     "x": "Deir an réamhaisnéis go mbeidh an ghaoth láidir.",
+     "en": "The forecast says that the wind will be strong."
+    }
    ]
   }
  ],
@@ -671,13 +2732,60 @@
    "title": "Nina's weekend",
    "intro": "Nina writes to a friend about the weekend.",
    "lines": [
-    {"en": "We have a plan for the weekend.", "x": "Tá plean againn don deireadh seachtaine."},
-    {"en": "If it's dry on Saturday, we will have a picnic in the boat.", "x": "Má bhíonn sé tirim Dé Sathairn, beidh picnic againn sa bhád.", "alts": ["Beidh picnic againn sa bhád má bhíonn sé tirim Dé Sathairn.", "Má bhíonn sé tirim ar an Satharn, beidh picnic againn sa bhád.", "Má bhíonn sé tirim Dé Sathairn, beidh picnic againn ar an mbád."]},
-    {"en": "If it isn't dry, we will go to the cinema.", "x": "Mura mbíonn sé tirim, rachaimid go dtí an phictiúrlann.", "alts": ["Mura mbíonn sé tirim, rachaidh muid go dtí an phictiúrlann.", "Mura mbíonn sé tirim, rachaimid chuig an bpictiúrlann.", "Rachaimid go dtí an phictiúrlann mura mbíonn sé tirim.", "Mura mbeidh sé tirim, rachaimid go dtí an phictiúrlann."]},
-    {"en": "The forecast says that the sun will be shining.", "x": "Deir an réamhaisnéis go mbeidh an ghrian ag taitneamh.", "alts": ["Deir an réamhaisnéis go mbeidh an ghrian ag soilsiú."]},
-    {"en": "But maybe there will be wind in the afternoon.", "x": "Ach b'fhéidir go mbeidh gaoth ann tráthnóna.", "alts": ["Ach b'fhéidir go mbeidh sé gaofar tráthnóna.", "Ach b'fhéidir go mbeidh gaoth ann san iarnóin."]},
-    {"en": "I will call you when I'm home.", "x": "Glaofaidh mé ort nuair a bheidh mé sa bhaile.", "alts": ["Nuair a bheidh mé sa bhaile, glaofaidh mé ort.", "Cuirfidh mé glao ort nuair a bheidh mé sa bhaile."]},
-    {"en": "Come with us if you like.", "x": "Tar linn más maith leat.", "alts": ["Más maith leat, tar linn.", "Tar in éineacht linn más maith leat."]}
+    {
+     "en": "We have a plan for the weekend.",
+     "x": "Tá plean againn don deireadh seachtaine."
+    },
+    {
+     "en": "If it's dry on Saturday, we will have a picnic in the boat.",
+     "x": "Má bhíonn sé tirim Dé Sathairn, beidh picnic againn sa bhád.",
+     "alts": [
+      "Beidh picnic againn sa bhád má bhíonn sé tirim Dé Sathairn.",
+      "Má bhíonn sé tirim ar an Satharn, beidh picnic againn sa bhád.",
+      "Má bhíonn sé tirim Dé Sathairn, beidh picnic againn ar an mbád."
+     ]
+    },
+    {
+     "en": "If it isn't dry, we will go to the cinema.",
+     "x": "Mura mbíonn sé tirim, rachaimid go dtí an phictiúrlann.",
+     "alts": [
+      "Mura mbíonn sé tirim, rachaidh muid go dtí an phictiúrlann.",
+      "Mura mbíonn sé tirim, rachaimid chuig an bpictiúrlann.",
+      "Rachaimid go dtí an phictiúrlann mura mbíonn sé tirim.",
+      "Mura mbeidh sé tirim, rachaimid go dtí an phictiúrlann."
+     ]
+    },
+    {
+     "en": "The forecast says that the sun will be shining.",
+     "x": "Deir an réamhaisnéis go mbeidh an ghrian ag taitneamh.",
+     "alts": [
+      "Deir an réamhaisnéis go mbeidh an ghrian ag soilsiú."
+     ]
+    },
+    {
+     "en": "But maybe there will be wind in the afternoon.",
+     "x": "Ach b'fhéidir go mbeidh gaoth ann tráthnóna.",
+     "alts": [
+      "Ach b'fhéidir go mbeidh sé gaofar tráthnóna.",
+      "Ach b'fhéidir go mbeidh gaoth ann san iarnóin."
+     ]
+    },
+    {
+     "en": "I will call you when I'm home.",
+     "x": "Glaofaidh mé ort nuair a bheidh mé sa bhaile.",
+     "alts": [
+      "Nuair a bheidh mé sa bhaile, glaofaidh mé ort.",
+      "Cuirfidh mé glao ort nuair a bheidh mé sa bhaile."
+     ]
+    },
+    {
+     "en": "Come with us if you like.",
+     "x": "Tar linn más maith leat.",
+     "alts": [
+      "Más maith leat, tar linn.",
+      "Tar in éineacht linn más maith leat."
+     ]
+    }
    ]
   }
  ],
@@ -686,14 +2794,38 @@
    "id": "a2-04-b1",
    "title": "Eoin's bus",
    "sents": [
-    {"x": "Nuair a bhíonn an aimsir go breá, bíonn gach duine ar an mbus sásta.", "en": "When the weather is fine, everyone on the bus is happy."},
-    {"x": "Sa samhradh stopaim ag an trá, agus bíonn na páistí fliuch nuair a thagann siad ar ais.", "en": "In summer I stop at the beach, and the children are wet when they come back."},
-    {"x": "Má bhíonn ceo ann, téim go mall.", "en": "If there is fog, I go slowly."},
-    {"x": "Má bhíonn stoirm ann, ní théann an bus thar an droichead.", "en": "If there is a storm, the bus doesn't go over the bridge."},
-    {"x": "Mura dtagann an bus, glaonn gach duine orm.", "en": "If the bus doesn't come, everyone calls me."},
-    {"x": "Geimhreadh amháin stop mé ar an droichead nuair a thosaigh an sneachta.", "en": "One winter I stopped on the bridge when the snow started."},
-    {"x": "D'fhan ochtar liom go dtí a deich a chlog, agus bhí cáca ag bean amháin.", "en": "Eight people stayed with me until ten o'clock, and one woman had a cake."},
-    {"x": "Deir siad gur thaitin an oíche sin leo.", "en": "They say that they enjoyed that night."}
+    {
+     "x": "Nuair a bhíonn an aimsir go breá, bíonn gach duine ar an mbus sásta.",
+     "en": "When the weather is fine, everyone on the bus is happy."
+    },
+    {
+     "x": "Sa samhradh stopaim ag an trá, agus bíonn na páistí fliuch nuair a thagann siad ar ais.",
+     "en": "In summer I stop at the beach, and the children are wet when they come back."
+    },
+    {
+     "x": "Má bhíonn ceo ann, téim go mall.",
+     "en": "If there is fog, I go slowly."
+    },
+    {
+     "x": "Má bhíonn stoirm ann, ní théann an bus thar an droichead.",
+     "en": "If there is a storm, the bus doesn't go over the bridge."
+    },
+    {
+     "x": "Mura dtagann an bus, glaonn gach duine orm.",
+     "en": "If the bus doesn't come, everyone calls me."
+    },
+    {
+     "x": "Geimhreadh amháin stop mé ar an droichead nuair a thosaigh an sneachta.",
+     "en": "One winter I stopped on the bridge when the snow started."
+    },
+    {
+     "x": "D'fhan ochtar liom go dtí a deich a chlog, agus bhí cáca ag bean amháin.",
+     "en": "Eight people stayed with me until ten o'clock, and one woman had a cake."
+    },
+    {
+     "x": "Deir siad gur thaitin an oíche sin leo.",
+     "en": "They say that they enjoyed that night."
+    }
    ]
   }
  ],
@@ -703,12 +2835,133 @@
    "title": "At the quay",
    "brief": "You meet Liam at the quay on a fine morning. Talk about the weather and make a plan for Saturday, and a second plan for rain. He's a friend.",
    "turns": [
-    {"npc": "Dia duit! Lá breá!", "npcEn": "Hello! Lovely day!", "intent": "Say hello and say something about the weather.", "accept": ["Dia is Muire duit, a Liam! Tá an ghrian ag taitneamh.", "Dia duit! Lá breá! Tá sé te inniu.", "Is lá breá é. Níl gaoth ar bith ann."], "require": [{"label": "Say something about the weather", "type": "regex", "pattern": "grian|ghrian|lá breá|lá deas|te|tirim|gaoth|ghaoth|aimsir|fuar|grianmhar|álainn"}]},
-    {"npc": "Tá, agus deir an réamhaisnéis go mbeidh sé go breá amárach.", "npcEn": "It is, and the forecast says it'll be fine tomorrow.", "intent": "Ask him what he will do at the weekend.", "accept": ["Cad a dhéanfaidh tú ag an deireadh seachtaine?", "Agus cad a dhéanfaidh tú an deireadh seachtaine seo chugainn?", "An bhfuil plean agat don deireadh seachtaine?"], "require": [{"label": "Ask about his plans", "type": "regex", "pattern": "cad (a|é)|céard|an bhfuil (plean|aon phlean)|an mbeidh"}, {"label": "The weekend", "type": "regex", "pattern": "deireadh seachtaine|sathairn|satharn|domhna"}]},
-    {"npc": "Níl plean agam fós. Agus agatsa?", "npcEn": "I have no plan yet. And you?", "intent": "Propose a picnic on Saturday.", "accept": ["Ar mhaith leat dul ar phicnic Dé Sathairn?", "Beidh picnic againn ar an trá Dé Sathairn. An dtiocfaidh tú?", "Ba mhaith liom picnic a bheith againn ar an gcladach Dé Sathairn."], "require": [{"label": "A picnic", "type": "regex", "pattern": "ph?icnic"}, {"label": "On Saturday", "type": "regex", "pattern": "sathairn|satharn"}]},
-    {"npc": "Tiocfaidh mé. Ach cad a dhéanfaimid mura mbíonn sé tirim?", "npcEn": "I'll come. But what will we do if it isn't dry?", "intent": "Say what you'll do if it rains.", "accept": ["Má bhíonn sé ag cur báistí, rachaimid go dtí an phictiúrlann.", "Mura mbíonn sé tirim, íosfaimid an lón sa chaife.", "Má bhíonn sé fliuch, fanfaimid sa bhaile agus imreoimid cártaí."], "require": [{"label": "If: má or mura", "type": "regex", "pattern": "(^|\\s)(má|mura|más)\\s"}, {"label": "What you'll do: the future", "type": "regex", "pattern": "imid|aidh|idh|beidh"}]},
-    {"npc": "Plean maith. Cathain a ghlaofaidh tú orm?", "npcEn": "Good plan. When will you call me?", "intent": "Say when you'll call him.", "accept": ["Glaofaidh mé ort nuair a bheidh mé sa bhaile.", "Glaofaidh mé ort anocht, nuair a chríochnóidh mé an obair.", "Nuair a bheidh an réamhaisnéis agam, glaofaidh mé ort."], "require": [{"label": "I'll call you: glaofaidh mé ort", "type": "regex", "pattern": "glaofaidh mé ort|glao ort|glaoch ort"}, {"label": "Say when", "type": "regex", "pattern": "nuair a|anocht|amárach|ag a |ar maidin|tráthnóna|dé "}]},
-    {"npc": "Go hiontach. Beidh an cáca agamsa agus beidh an tae agatsa!", "npcEn": "Great. I'll have the cake and you'll have the tea!", "intent": "Agree, and say goodbye.", "accept": ["Tá sin go breá. Slán!", "Ceart go leor, beidh an tae agam. Slán, a Liam!", "Go maith. Feicfidh mé thú Dé Sathairn!"], "require": [{"label": "Agree", "type": "regex", "pattern": "ceart go leor|go breá|go maith|go hiontach|beidh|cinnte|tá"}, {"label": "Say goodbye", "type": "regex", "pattern": "slán|feicfidh mé"}]}
+    {
+     "npc": "Dia duit! Lá breá!",
+     "npcEn": "Hello! Lovely day!",
+     "intent": "Say hello and say something about the weather.",
+     "accept": [
+      "Dia is Muire duit, a Liam! Tá an ghrian ag taitneamh.",
+      "Dia duit! Lá breá! Tá sé te inniu.",
+      "Is lá breá é. Níl gaoth ar bith ann."
+     ],
+     "require": [
+      {
+       "label": "Say something about the weather",
+       "type": "regex",
+       "pattern": "grian|ghrian|lá breá|lá deas|te|tirim|gaoth|ghaoth|aimsir|fuar|grianmhar|álainn"
+      }
+     ]
+    },
+    {
+     "npc": "Tá, agus deir an réamhaisnéis go mbeidh sé go breá amárach.",
+     "npcEn": "It is, and the forecast says it'll be fine tomorrow.",
+     "intent": "Ask him what he will do at the weekend.",
+     "accept": [
+      "Cad a dhéanfaidh tú ag an deireadh seachtaine?",
+      "Agus cad a dhéanfaidh tú an deireadh seachtaine seo chugainn?",
+      "An bhfuil plean agat don deireadh seachtaine?"
+     ],
+     "require": [
+      {
+       "label": "Ask about his plans",
+       "type": "regex",
+       "pattern": "cad (a|é)|céard|an bhfuil (plean|aon phlean)|an mbeidh"
+      },
+      {
+       "label": "The weekend",
+       "type": "regex",
+       "pattern": "deireadh seachtaine|sathairn|satharn|domhna"
+      }
+     ]
+    },
+    {
+     "npc": "Níl plean agam fós. Agus agatsa?",
+     "npcEn": "I have no plan yet. And you?",
+     "intent": "Propose a picnic on Saturday.",
+     "accept": [
+      "Ar mhaith leat dul ar phicnic Dé Sathairn?",
+      "Beidh picnic againn ar an trá Dé Sathairn. An dtiocfaidh tú?",
+      "Ba mhaith liom picnic a bheith againn ar an gcladach Dé Sathairn."
+     ],
+     "require": [
+      {
+       "label": "A picnic",
+       "type": "regex",
+       "pattern": "ph?icnic"
+      },
+      {
+       "label": "On Saturday",
+       "type": "regex",
+       "pattern": "sathairn|satharn"
+      }
+     ]
+    },
+    {
+     "npc": "Tiocfaidh mé. Ach cad a dhéanfaimid mura mbíonn sé tirim?",
+     "npcEn": "I'll come. But what will we do if it isn't dry?",
+     "intent": "Say what you'll do if it rains.",
+     "accept": [
+      "Má bhíonn sé ag cur báistí, rachaimid go dtí an phictiúrlann.",
+      "Mura mbíonn sé tirim, íosfaimid an lón sa chaife.",
+      "Má bhíonn sé fliuch, fanfaimid sa bhaile agus imreoimid cártaí."
+     ],
+     "require": [
+      {
+       "label": "If: má or mura",
+       "type": "regex",
+       "pattern": "(^|\\s)(má|mura|más)\\s"
+      },
+      {
+       "label": "What you'll do: the future",
+       "type": "regex",
+       "pattern": "imid|aidh|idh|beidh"
+      }
+     ]
+    },
+    {
+     "npc": "Plean maith. Cathain a ghlaofaidh tú orm?",
+     "npcEn": "Good plan. When will you call me?",
+     "intent": "Say when you'll call him.",
+     "accept": [
+      "Glaofaidh mé ort nuair a bheidh mé sa bhaile.",
+      "Glaofaidh mé ort anocht, nuair a chríochnóidh mé an obair.",
+      "Nuair a bheidh an réamhaisnéis agam, glaofaidh mé ort."
+     ],
+     "require": [
+      {
+       "label": "I'll call you: glaofaidh mé ort",
+       "type": "regex",
+       "pattern": "glaofaidh mé ort|glao ort|glaoch ort"
+      },
+      {
+       "label": "Say when",
+       "type": "regex",
+       "pattern": "nuair a|anocht|amárach|ag a |ar maidin|tráthnóna|dé "
+      }
+     ]
+    },
+    {
+     "npc": "Go hiontach. Beidh an cáca agamsa agus beidh an tae agatsa!",
+     "npcEn": "Great. I'll have the cake and you'll have the tea!",
+     "intent": "Agree, and say goodbye.",
+     "accept": [
+      "Tá sin go breá. Slán!",
+      "Ceart go leor, beidh an tae agam. Slán, a Liam!",
+      "Go maith. Feicfidh mé thú Dé Sathairn!"
+     ],
+     "require": [
+      {
+       "label": "Agree",
+       "type": "regex",
+       "pattern": "ceart go leor|go breá|go maith|go hiontach|beidh|cinnte|tá"
+      },
+      {
+       "label": "Say goodbye",
+       "type": "regex",
+       "pattern": "slán|feicfidh mé"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -718,12 +2971,121 @@
    "title": "Weather and plans",
    "brief": "Talk about the weather, the seasons and your plans. Say two or three sentences each time.",
    "prompts": [
-    {"x": "Cén sórt aimsire atá ann inniu?", "en": "What kind of weather is it today?", "s": "Seán", "hints": ["tá sé", "tá ... ann", "ag cur báistí"], "model": [{"x": "Tá sé scamallach agus fuar inniu, thart ar ocht gcéim.", "en": "It's cloudy and cold today, about eight degrees."}, {"x": "Bhí sé ag cur báistí ar maidin, ach tá sé tirim anois.", "en": "It was raining this morning, but it's dry now."}]},
-    {"x": "Cad a dhéanann tú nuair a bhíonn sé ag cur báistí?", "en": "What do you do when it rains?", "s": "Máire", "hints": ["nuair a bhíonn", "de ghnáth"], "model": [{"x": "Nuair a bhíonn sé ag cur báistí, fanaim sa bhaile agus léim.", "en": "When it rains, I stay at home and read."}, {"x": "Uaireanta téim amach ag siúl, mar is maith liom an bháisteach.", "en": "Sometimes I go out walking, because I like the rain."}]},
-    {"x": "Cad a dhéanfaidh tú an deireadh seachtaine seo chugainn?", "en": "What will you do next weekend?", "s": "Seán", "hints": ["tá sé ar intinn agam", "má bhíonn"], "model": [{"x": "Tá sé ar intinn agam dul go Corcaigh.", "en": "I intend to go to Cork."}, {"x": "Buailfidh mé le mo chol ceathrar, agus siúlfaimid ar an gcladach.", "en": "I'll meet my cousin, and we'll walk on the shore."}]},
-    {"x": "Agus cad a dhéanfaidh tú má bhíonn drochaimsir ann?", "en": "And what will you do if the weather is bad?", "s": "Máire", "hints": ["má bhíonn", "mura mbíonn"], "model": [{"x": "Má bhíonn drochaimsir ann, rachaimid go dtí an phictiúrlann.", "en": "If the weather is bad, we'll go to the cinema."}, {"x": "Mura mbíonn scannán maith ann, íosfaimid i mbialann.", "en": "If there isn't a good film, we'll eat in a restaurant."}]},
-    {"role": "ask", "en": "Ask Máire what plan she has for Saturday, and what she will do if it isn't dry.", "hints": ["Cad é an plean", "mura mbíonn"], "model": [{"x": "Cad é an plean atá agat don Satharn, a Mháire?", "en": "What plan do you have for Saturday, Máire?"}, {"x": "Cad a dhéanfaidh tú mura mbíonn sé tirim?", "en": "What will you do if it isn't dry?"}]},
-    {"x": "Cén séasúr a thaitníonn leat, agus cad a dhéanann tú sa séasúr sin?", "en": "Which season do you like, and what do you do in that season?", "s": "Seán", "hints": ["san earrach", "san fhómhar", "mar"], "model": [{"x": "Taitníonn an fómhar liom, mar ní bhíonn sé te ná fuar.", "en": "I like autumn, because it's neither hot nor cold."}, {"x": "Nuair a thagann an fómhar, siúlaim gach tráthnóna.", "en": "When autumn comes, I walk every evening."}]}
+    {
+     "x": "Cén sórt aimsire atá ann inniu?",
+     "en": "What kind of weather is it today?",
+     "s": "Seán",
+     "hints": [
+      "tá sé",
+      "tá ... ann",
+      "ag cur báistí"
+     ],
+     "model": [
+      {
+       "x": "Tá sé scamallach agus fuar inniu, thart ar ocht gcéim.",
+       "en": "It's cloudy and cold today, about eight degrees."
+      },
+      {
+       "x": "Bhí sé ag cur báistí ar maidin, ach tá sé tirim anois.",
+       "en": "It was raining this morning, but it's dry now."
+      }
+     ]
+    },
+    {
+     "x": "Cad a dhéanann tú nuair a bhíonn sé ag cur báistí?",
+     "en": "What do you do when it rains?",
+     "s": "Máire",
+     "hints": [
+      "nuair a bhíonn",
+      "de ghnáth"
+     ],
+     "model": [
+      {
+       "x": "Nuair a bhíonn sé ag cur báistí, fanaim sa bhaile agus léim.",
+       "en": "When it rains, I stay at home and read."
+      },
+      {
+       "x": "Uaireanta téim amach ag siúl, mar is maith liom an bháisteach.",
+       "en": "Sometimes I go out walking, because I like the rain."
+      }
+     ]
+    },
+    {
+     "x": "Cad a dhéanfaidh tú an deireadh seachtaine seo chugainn?",
+     "en": "What will you do next weekend?",
+     "s": "Seán",
+     "hints": [
+      "tá sé ar intinn agam",
+      "má bhíonn"
+     ],
+     "model": [
+      {
+       "x": "Tá sé ar intinn agam dul go Corcaigh.",
+       "en": "I intend to go to Cork."
+      },
+      {
+       "x": "Buailfidh mé le mo chol ceathrar, agus siúlfaimid ar an gcladach.",
+       "en": "I'll meet my cousin, and we'll walk on the shore."
+      }
+     ]
+    },
+    {
+     "x": "Agus cad a dhéanfaidh tú má bhíonn drochaimsir ann?",
+     "en": "And what will you do if the weather is bad?",
+     "s": "Máire",
+     "hints": [
+      "má bhíonn",
+      "mura mbíonn"
+     ],
+     "model": [
+      {
+       "x": "Má bhíonn drochaimsir ann, rachaimid go dtí an phictiúrlann.",
+       "en": "If the weather is bad, we'll go to the cinema."
+      },
+      {
+       "x": "Mura mbíonn scannán maith ann, íosfaimid i mbialann.",
+       "en": "If there isn't a good film, we'll eat in a restaurant."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask Máire what plan she has for Saturday, and what she will do if it isn't dry.",
+     "hints": [
+      "Cad é an plean",
+      "mura mbíonn"
+     ],
+     "model": [
+      {
+       "x": "Cad é an plean atá agat don Satharn, a Mháire?",
+       "en": "What plan do you have for Saturday, Máire?"
+      },
+      {
+       "x": "Cad a dhéanfaidh tú mura mbíonn sé tirim?",
+       "en": "What will you do if it isn't dry?"
+      }
+     ]
+    },
+    {
+     "x": "Cén séasúr a thaitníonn leat, agus cad a dhéanann tú sa séasúr sin?",
+     "en": "Which season do you like, and what do you do in that season?",
+     "s": "Seán",
+     "hints": [
+      "san earrach",
+      "san fhómhar",
+      "mar"
+     ],
+     "model": [
+      {
+       "x": "Taitníonn an fómhar liom, mar ní bhíonn sé te ná fuar.",
+       "en": "I like autumn, because it's neither hot nor cold."
+      },
+      {
+       "x": "Nuair a thagann an fómhar, siúlaim gach tráthnóna.",
+       "en": "When autumn comes, I walk every evening."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -734,14 +3096,43 @@
    "prompt": "Write a message to three friends with a plan for Saturday, and a second plan if it rains. Say when you'll call them. About 60 words.",
    "minWords": 50,
    "maxWords": 85,
-   "plan": ["Say hello", "The plan if it's dry", "The plan if it rains", "When you'll call"],
+   "plan": [
+    "Say hello",
+    "The plan if it's dry",
+    "The plan if it rains",
+    "When you'll call"
+   ],
    "checks": [
-    {"label": "At least 50 words", "type": "minWords", "n": 50},
-    {"label": "Say hello to your friends", "type": "regex", "pattern": "a chairde|a chara|dia daoibh|^\\s*a [a-záéíóú]+|haigh"},
-    {"label": "If: má", "type": "regex", "pattern": "(^|\\s)(má|más)\\s"},
-    {"label": "If not, or if it rains: mura or a second má", "type": "regex", "pattern": "mura |má [\\s\\S]*má |báist|fliuch"},
-    {"label": "What you will do: the future", "type": "regex", "pattern": "(fimid|óimid|eoimid|aimid|beidh|beimid|faidh|fidh|óidh|rachaidh|tiocfaidh)"},
-    {"label": "When you'll call: glaofaidh mé or nuair a", "type": "regex", "pattern": "glao|nuair a"}
+    {
+     "label": "At least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "Say hello to your friends",
+     "type": "regex",
+     "pattern": "a chairde|a chara|dia daoibh|^\\s*a [a-záéíóú]+|haigh"
+    },
+    {
+     "label": "If: má",
+     "type": "regex",
+     "pattern": "(^|\\s)(má|más)\\s"
+    },
+    {
+     "label": "If not, or if it rains: mura or a second má",
+     "type": "regex",
+     "pattern": "mura |má [\\s\\S]*má |báist|fliuch"
+    },
+    {
+     "label": "What you will do: the future",
+     "type": "regex",
+     "pattern": "(fimid|óimid|eoimid|aimid|beidh|beimid|faidh|fidh|óidh|rachaidh|tiocfaidh)"
+    },
+    {
+     "label": "When you'll call: glaofaidh mé or nuair a",
+     "type": "regex",
+     "pattern": "glao|nuair a"
+    }
    ],
    "model": "A chairde, tá plean agam don Satharn. Má bhíonn sé tirim, rachaimid ag siúl ar an gcladach, agus beidh picnic againn ar an trá. Mura mbíonn sé tirim, buailfimid le chéile sa chaife ag a haon, agus ina dhiaidh sin rachaimid go dtí an phictiúrlann. Glaofaidh mé oraibh nuair a bheidh an réamhaisnéis agam. Slán go fóill, Síle"
   },
@@ -751,40 +3142,267 @@
    "prompt": "Write a weather forecast for your own area for three days: what each day will be like, the temperature, and what people should do. About 50 words.",
    "minWords": 40,
    "maxWords": 80,
-   "plan": ["Today", "Tomorrow", "The day after", "What to do"],
+   "plan": [
+    "Today",
+    "Tomorrow",
+    "The day after",
+    "What to do"
+   ],
    "checks": [
-    {"label": "At least 40 words", "type": "minWords", "n": 40},
-    {"label": "Three days", "type": "regex", "pattern": "((dé [a-záéíóú]+|déardaoin|inniu|amárach|anocht|luan|máirt|céadaoin|aoine|satharn|domhnach)[\\s\\S]*){3}"},
-    {"label": "What it will be like: beidh", "type": "regex", "pattern": "beidh"},
-    {"label": "The temperature", "type": "regex", "pattern": "gcéim|chéim|céim|teocht|te|fuar"},
-    {"label": "Maybe or a chance", "type": "regex", "pattern": "b'fhéidir|seans|ceapaim|is dóigh"},
-    {"label": "Tell people what to do", "type": "regex", "pattern": "bí|bígí|ná |fan|tóg|tabhair|beir|féach|téigh|caith|siúil|má "}
+    {
+     "label": "At least 40 words",
+     "type": "minWords",
+     "n": 40
+    },
+    {
+     "label": "Three days",
+     "type": "regex",
+     "pattern": "((dé [a-záéíóú]+|déardaoin|inniu|amárach|anocht|luan|máirt|céadaoin|aoine|satharn|domhnach)[\\s\\S]*){3}"
+    },
+    {
+     "label": "What it will be like: beidh",
+     "type": "regex",
+     "pattern": "beidh"
+    },
+    {
+     "label": "The temperature",
+     "type": "regex",
+     "pattern": "gcéim|chéim|céim|teocht|te|fuar"
+    },
+    {
+     "label": "Maybe or a chance",
+     "type": "regex",
+     "pattern": "b'fhéidir|seans|ceapaim|is dóigh"
+    },
+    {
+     "label": "Tell people what to do",
+     "type": "regex",
+     "pattern": "bí|bígí|ná |fan|tóg|tabhair|beir|féach|téigh|caith|siúil|má "
+    }
    ],
    "model": "Inniu beidh an ghrian ag taitneamh, agus beidh an teocht thart ar fhiche céim. Amárach beidh sé scamallach agus gaofar. B'fhéidir go mbeidh toirneach ann san oíche. Dé Sathairn beidh sé ag cur báistí ar maidin, ach beidh sé tirim tráthnóna. Má théann tú amach ar maidin, tabhair leat scáth báistí."
   }
  ],
  "test": [
-  {"kind": "choose", "q": "when you come tomorrow", "options": ["nuair a thagann tú amárach", "nuair a thiocfaidh tú amárach", "cathain a thiocfaidh tú amárach"], "answer": 1, "why": "Something to come: nuair a and the future.", "lesson": "a2-04-l1"},
-  {"kind": "choose", "q": "When I was at school, I had a dog.", "options": ["Nuair a bhí mé ar scoil, bhí madra agam.", "Nuair a raibh mé ar scoil, bhí madra agam.", "Cathain a bhí mé ar scoil, bhí madra agam."], "answer": 0, "why": "Nuair a takes bhí.", "lesson": "a2-04-l1"},
-  {"kind": "choose", "q": "in autumn", "options": ["sa fhómhar", "san fómhar", "san fhómhar"], "answer": 2, "why": "Before f + vowel sa is san, with séimhiú.", "lesson": "a2-04-l1"},
-  {"kind": "choose", "q": "if it's windy tomorrow", "options": ["má bheidh sé gaofar amárach", "má bhíonn sé gaofar amárach", "nuair bhíonn sé gaofar amárach"], "answer": 1, "why": "To come: má bhíonn.", "lesson": "a2-04-l2"},
-  {"kind": "choose", "q": "if you don't understand", "options": ["mura dtuigeann tú", "má ní thuigeann tú", "mura thuigeann tú"], "answer": 0, "why": "If not: mura + urú.", "lesson": "a2-04-l2"},
-  {"kind": "choose", "q": "A friend wants you to come at seven, if possible. What does the friend say?", "options": ["Tar ag a seacht, má féidir.", "Tar ag a seacht, má tá féidir.", "Tar ag a seacht, más féidir."], "answer": 2, "why": "With is: más.", "lesson": "a2-04-l2"},
-  {"kind": "choose", "q": "There'll be snow tonight.", "options": ["Beidh sneachta ann anocht.", "Beidh sé sneachta anocht.", "Is sneachta é anocht."], "answer": 0, "why": "There will be: beidh ... ann.", "lesson": "a2-04-l3"},
-  {"kind": "choose", "q": "Maybe he won't come.", "options": ["B'fhéidir ní thiocfaidh sé.", "B'fhéidir go ní thiocfaidh sé.", "B'fhéidir nach dtiocfaidh sé."], "answer": 2, "why": "Maybe not: b'fhéidir nach.", "lesson": "a2-04-l3"},
-  {"kind": "gap", "q": "Nuair a ___ an bháisteach, chuaigh siad isteach. (tosaigh)", "x": "thosaigh", "en": "When the rain started, they went in.", "why": "In the past: nuair a thosaigh.", "lesson": "a2-04-l1"},
-  {"kind": "gap", "q": "Nuair a ___ mé Seán, inseoidh mé dó é. (feic)", "x": "fheicfidh", "en": "When I see Seán, I'll tell him.", "why": "Something to come: the future, with séimhiú.", "lesson": "a2-04-l1"},
-  {"kind": "gap", "q": "Má ___ tú an fhuinneog, beidh sé fuar. (oscail)", "x": "osclaíonn", "en": "If you open the window, it will be cold.", "why": "The present after má. A vowel doesn't change.", "lesson": "a2-04-l2"},
-  {"kind": "gap", "q": "Mura ___ ceist agat, rachaimid abhaile. (tá)", "x": "bhfuil", "en": "If you haven't a question, we'll go home.", "why": "Mura and tá: mura bhfuil.", "lesson": "a2-04-l2"},
-  {"kind": "gap", "q": "Tá sé ar ___ agam filleadh Dé Luain.", "x": "intinn", "en": "I intend to return on Monday.", "why": "I intend: tá sé ar intinn agam.", "lesson": "a2-04-l3"},
-  {"kind": "gap", "q": "Tá seans ann ___ mbeidh sioc ann.", "x": "go", "en": "There's a chance that there'll be frost.", "why": "There's a chance that: tá seans ann go.", "lesson": "a2-04-l3"},
-  {"kind": "type", "en": "I'll call you when I finish.", "x": "Glaofaidh mé ort nuair a chríochnóidh mé.", "alts": ["Nuair a chríochnóidh mé, glaofaidh mé ort.", "Cuirfidh mé glao ort nuair a chríochnóidh mé."], "why": "Something to come: the future in both parts.", "lesson": "a2-04-l1"},
-  {"kind": "type", "en": "If it's windy tomorrow, the boats won't go out.", "x": "Má bhíonn sé gaofar amárach, ní rachaidh na báid amach.", "alts": ["Ní rachaidh na báid amach má bhíonn sé gaofar amárach.", "Ní rachaidh na báid amach amárach má bhíonn sé gaofar.", "Má bhíonn gaoth ann amárach, ní rachaidh na báid amach."], "why": "Never the future after má.", "lesson": "a2-04-l2"},
-  {"kind": "type", "en": "If they don't come, we will eat the cake.", "x": "Mura dtagann siad, íosfaimid an cáca.", "alts": ["Mura dtagann siad, íosfaidh muid an cáca.", "Íosfaimid an cáca mura dtagann siad.", "Mura dtiocfaidh siad, íosfaimid an cáca.", "Íosfaidh muid an cáca mura dtagann siad."], "why": "If not: mura + urú.", "lesson": "a2-04-l2"},
-  {"kind": "type", "en": "It was snowing on Monday.", "x": "Bhí sé ag cur sneachta Dé Luain.", "alts": ["Bhí sé ag cur sneachta ar an Luan."], "why": "Snowing: ag cur sneachta.", "lesson": "a2-04-l2"},
-  {"kind": "type", "en": "The forecast says that there will be fog.", "x": "Deir an réamhaisnéis go mbeidh ceo ann.", "why": "That is go, and there will be needs ann.", "lesson": "a2-04-l3"},
-  {"kind": "order", "en": "We intend to have a picnic next Saturday.", "x": "Tá sé ar intinn againn picnic a bheith againn Dé Sathairn seo chugainn.", "why": "Tá sé ar intinn againn, then the infinitive.", "lesson": "a2-04-l3"},
-  {"kind": "fix", "bad": "Nuair a raibh sí tinn, d'fhan sí sa bhaile.", "x": "Nuair a bhí sí tinn, d'fhan sí sa bhaile.", "en": "When she was sick, she stayed at home.", "why": "Nuair a takes bhí, not raibh.", "lesson": "a2-04-l1"},
-  {"kind": "fix", "bad": "Má dtagann an stoirm, fan sa bhaile.", "x": "Má thagann an stoirm, fan sa bhaile.", "en": "If the storm comes, stay at home.", "why": "Má puts séimhiú on t.", "lesson": "a2-04-l2"}
+  {
+   "kind": "choose",
+   "q": "when you come tomorrow",
+   "options": [
+    "nuair a thagann tú amárach",
+    "nuair a thiocfaidh tú amárach",
+    "cathain a thiocfaidh tú amárach"
+   ],
+   "answer": 1,
+   "why": "Something to come: nuair a and the future.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "When I was at school, I had a dog.",
+   "options": [
+    "Nuair a bhí mé ar scoil, bhí madra agam.",
+    "Nuair a raibh mé ar scoil, bhí madra agam.",
+    "Cathain a bhí mé ar scoil, bhí madra agam."
+   ],
+   "answer": 0,
+   "why": "Nuair a takes bhí.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "in autumn",
+   "options": [
+    "sa fhómhar",
+    "san fómhar",
+    "san fhómhar"
+   ],
+   "answer": 2,
+   "why": "Before f + vowel sa is san, with séimhiú.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "if it's windy tomorrow",
+   "options": [
+    "má bheidh sé gaofar amárach",
+    "má bhíonn sé gaofar amárach",
+    "nuair bhíonn sé gaofar amárach"
+   ],
+   "answer": 1,
+   "why": "For something to come, use má bhíonn.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "if you don't understand",
+   "options": [
+    "mura dtuigeann tú",
+    "má ní thuigeann tú",
+    "mura thuigeann tú"
+   ],
+   "answer": 0,
+   "why": "Mura means if not, and it puts urú on the verb.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "A friend wants you to come at seven, if possible. What does the friend say?",
+   "options": [
+    "Tar ag a seacht, má féidir.",
+    "Tar ag a seacht, má tá féidir.",
+    "Tar ag a seacht, más féidir."
+   ],
+   "answer": 2,
+   "why": "With is: más.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "There'll be snow tonight.",
+   "options": [
+    "Beidh sneachta ann anocht.",
+    "Beidh sé sneachta anocht.",
+    "Is sneachta é anocht."
+   ],
+   "answer": 0,
+   "why": "There will be: beidh ... ann.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Maybe he won't come.",
+   "options": [
+    "B'fhéidir ní thiocfaidh sé.",
+    "B'fhéidir go ní thiocfaidh sé.",
+    "B'fhéidir nach dtiocfaidh sé."
+   ],
+   "answer": 2,
+   "why": "B'fhéidir nach means maybe not.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Nuair a ___ an bháisteach, chuaigh siad isteach. (tosaigh)",
+   "x": "thosaigh",
+   "en": "When the rain started, they went in.",
+   "why": "In the past: nuair a thosaigh.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Nuair a ___ mé Seán, inseoidh mé dó é. (feic)",
+   "x": "fheicfidh",
+   "en": "When I see Seán, I'll tell him.",
+   "why": "Something to come: the future, with séimhiú.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Má ___ tú an fhuinneog, beidh sé fuar. (oscail)",
+   "x": "osclaíonn",
+   "en": "If you open the window, it will be cold.",
+   "why": "The present after má. A vowel doesn't change.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Mura ___ ceist agat, rachaimid abhaile. (tá)",
+   "x": "bhfuil",
+   "en": "If you haven't a question, we'll go home.",
+   "why": "Mura and tá: mura bhfuil.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá sé ar ___ agam filleadh Dé Luain.",
+   "x": "intinn",
+   "en": "I intend to return on Monday.",
+   "why": "I intend: tá sé ar intinn agam.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá seans ann ___ mbeidh sioc ann.",
+   "x": "go",
+   "en": "There's a chance that there'll be frost.",
+   "why": "There's a chance that: tá seans ann go.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "type",
+   "en": "I'll call you when I finish.",
+   "x": "Glaofaidh mé ort nuair a chríochnóidh mé.",
+   "alts": [
+    "Nuair a chríochnóidh mé, glaofaidh mé ort.",
+    "Cuirfidh mé glao ort nuair a chríochnóidh mé."
+   ],
+   "why": "Something to come: the future in both parts.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "type",
+   "en": "If it's windy tomorrow, the boats won't go out.",
+   "x": "Má bhíonn sé gaofar amárach, ní rachaidh na báid amach.",
+   "alts": [
+    "Ní rachaidh na báid amach má bhíonn sé gaofar amárach.",
+    "Ní rachaidh na báid amach amárach má bhíonn sé gaofar.",
+    "Má bhíonn gaoth ann amárach, ní rachaidh na báid amach."
+   ],
+   "why": "Never the future after má.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "If they don't come, we will eat the cake.",
+   "x": "Mura dtagann siad, íosfaimid an cáca.",
+   "alts": [
+    "Mura dtagann siad, íosfaidh muid an cáca.",
+    "Íosfaimid an cáca mura dtagann siad.",
+    "Mura dtiocfaidh siad, íosfaimid an cáca.",
+    "Íosfaidh muid an cáca mura dtagann siad."
+   ],
+   "why": "Mura means if not, and it puts urú on the verb.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "It was snowing on Monday.",
+   "x": "Bhí sé ag cur sneachta Dé Luain.",
+   "alts": [
+    "Bhí sé ag cur sneachta ar an Luan."
+   ],
+   "why": "Ag cur sneachta means snowing.",
+   "lesson": "a2-04-l2"
+  },
+  {
+   "kind": "type",
+   "en": "The forecast says that there will be fog.",
+   "x": "Deir an réamhaisnéis go mbeidh ceo ann.",
+   "why": "That is go, and there will be needs ann.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "order",
+   "en": "We intend to have a picnic next Saturday.",
+   "x": "Tá sé ar intinn againn picnic a bheith againn Dé Sathairn seo chugainn.",
+   "why": "Tá sé ar intinn againn, then the infinitive.",
+   "lesson": "a2-04-l3"
+  },
+  {
+   "kind": "fix",
+   "bad": "Nuair a raibh sí tinn, d'fhan sí sa bhaile.",
+   "x": "Nuair a bhí sí tinn, d'fhan sí sa bhaile.",
+   "en": "When she was sick, she stayed at home.",
+   "why": "Nuair a takes bhí, not raibh.",
+   "lesson": "a2-04-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Má dtagann an stoirm, fan sa bhaile.",
+   "x": "Má thagann an stoirm, fan sa bhaile.",
+   "en": "If the storm comes, stay at home.",
+   "why": "Má puts séimhiú on t.",
+   "lesson": "a2-04-l2"
+  }
  ]
 }

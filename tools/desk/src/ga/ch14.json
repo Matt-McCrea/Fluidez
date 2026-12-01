@@ -2,7 +2,7 @@
  "id": "a2-02",
  "band": "A2",
  "n": 2,
- "title": "Have you heard?",
+ "title": "News: what people said",
  "goal": "Pass on news and tell what people said happened, in the family and in the town.",
  "canDo": [
   "say that someone did or did not do something",
@@ -17,79 +17,306 @@
    "canDo": "say that someone did or didn't do something",
    "intro": "Before a verb in the past, that is gur and that ... not is nár. Both put séimhiú on a consonant. The d' of the past is dropped.",
    "words": [
-    {"x": "phós siad", "en": "they married"},
-    {"x": "scar siad", "en": "they separated"},
-    {"x": "chaill mé", "en": "I lost"},
-    {"x": "bhris mé", "en": "I broke"},
-    {"x": "thit mé", "en": "I fell"},
-    {"x": "d'inis mé", "en": "I told"},
-    {"x": "shíl mé", "en": "I thought"},
-    {"x": "bhog mé", "en": "I moved"},
-    {"x": "bhuaigh mé", "en": "I won"},
-    {"x": "d'fhreagair mé", "en": "I answered"},
-    {"x": "nuacht (f)", "en": "news"},
-    {"x": "scéala (m)", "en": "news, word"},
-    {"x": "ráfla (m)", "en": "rumour"},
-    {"x": "fírinne (f)", "en": "truth"},
-    {"x": "bréag (f)", "en": "lie"},
-    {"x": "comharsa (f)", "en": "neighbour"}
+    {
+     "x": "phós siad",
+     "en": "they married"
+    },
+    {
+     "x": "scar siad",
+     "en": "they separated"
+    },
+    {
+     "x": "chaill mé",
+     "en": "I lost"
+    },
+    {
+     "x": "bhris mé",
+     "en": "I broke"
+    },
+    {
+     "x": "thit mé",
+     "en": "I fell"
+    },
+    {
+     "x": "d'inis mé",
+     "en": "I told"
+    },
+    {
+     "x": "shíl mé",
+     "en": "I thought"
+    },
+    {
+     "x": "bhog mé",
+     "en": "I moved"
+    },
+    {
+     "x": "bhuaigh mé",
+     "en": "I won"
+    },
+    {
+     "x": "d'fhreagair mé",
+     "en": "I answered"
+    },
+    {
+     "x": "nuacht (f)",
+     "en": "news"
+    },
+    {
+     "x": "scéala (m)",
+     "en": "news, word"
+    },
+    {
+     "x": "ráfla (m)",
+     "en": "rumour"
+    },
+    {
+     "x": "fírinne (f)",
+     "en": "truth"
+    },
+    {
+     "x": "bréag (f)",
+     "en": "lie"
+    },
+    {
+     "x": "comharsa (f)",
+     "en": "neighbour"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "gur and nár + séimhiú"},
-    {"t": "table", "head": ["Past", "that ...", "that ... not", "English"], "rows": [
-     ["cheannaigh sé", "gur cheannaigh sé", "nár cheannaigh sé", "he bought"],
-     ["phós siad", "gur phós siad", "nár phós siad", "they married"],
-     ["d'fhág sí", "gur fhág sí", "nár fhág sí", "she left"],
-     ["d'fhreagair sí", "gur fhreagair sí", "nár fhreagair sí", "she answered"],
-     ["d'ól sé", "gur ól sé", "nár ól sé", "he drank"],
-     ["d'inis sé", "gur inis sé", "nár inis sé", "he told"],
-     ["léigh mé", "gur léigh mé", "nár léigh mé", "I read"],
-     ["scríobh sí", "gur scríobh sí", "nár scríobh sí", "she wrote"],
-     ["stop sé", "gur stop sé", "nár stop sé", "he stopped"]
-    ], "targetCols": [0, 1, 2]},
-    {"t": "p", "html": "A vowel doesn't change, and neither do l, n, r, sc, sp, st and sm."},
-    {"t": "h", "text": "Four irregular verbs"},
-    {"t": "table", "head": ["Past", "that ...", "that ... not", "English"], "rows": [
-     ["tháinig sí", "gur tháinig sí", "nár tháinig sí", "she came"],
-     ["thug sí", "gur thug sí", "nár thug sí", "she gave"],
-     ["chuala sí", "gur chuala sí", "nár chuala sí", "she heard"],
-     ["d'ith sí", "gur ith sí", "nár ith sí", "she ate"]
-    ], "targetCols": [0, 1, 2]},
-    {"t": "h", "text": "ar, níor, gur, nár"},
-    {"t": "table", "head": ["did ...?", "didn't", "that ... did", "that ... didn't"], "rows": [
-     ["ar dhún sí?", "níor dhún sí", "gur dhún sí", "nár dhún sí"],
-     ["ar ól sí?", "níor ól sí", "gur ól sí", "nár ól sí"],
-     ["ar fhan sí?", "níor fhan sí", "gur fhan sí", "nár fhan sí"],
-     ["ar tháinig sí?", "níor tháinig sí", "gur tháinig sí", "nár tháinig sí"]
-    ], "targetCols": [0, 1, 2, 3]},
-    {"t": "h", "text": "Didn't you?"},
-    {"t": "list", "items": [
-     "<i>Nár cheannaigh tú an bainne? Cheannaigh.</i>: Didn't you buy the milk? Yes.",
-     "<i>Nár tháinig Seán? Níor tháinig.</i>: Didn't Seán come? No."
-    ]},
-    {"t": "h", "text": "Telling news"},
-    {"t": "list", "items": [
-     "<i>An bhfuil aon scéal agat?</i>: Any news?",
-     "<i>Ar chuala tú gur phós siad?</i>: Did you hear that they married?",
-     "<i>Dúirt sé liom gur fhág sé an teach.</i>: He told me that he left the house.",
-     "<i>D'inis sé dom gur chaill sé an litir.</i>: He told me that he lost the letter.",
-     "<i>Léigh mé gur bhuaigh an banna.</i>: I read that the band won.",
-     "<i>Shíl mé nár fhreagair tú.</i>: I thought you didn't answer.",
-     "<i>Cé a dúirt leat é?</i>: Who told you?",
-     "<i>Deirtear gur bhog siad.</i>: It is said that they moved.",
-     "<i>Chuala mé gur rugadh í i gCorcaigh.</i>: I heard that she was born in Cork.",
-     "<i>Ní chreidim é!</i>: I don't believe it!"
-    ]},
-    {"t": "p", "html": "<i>Rugadh</i> (was born) never takes séimhiú. Use <i>dúirt</i> and <i>chuala</i> for what happened. For what will happen, use <i>deir</i>: <i>Deir sé go dtiocfaidh sé</i> (he says that he will come)."},
-    {"t": "ex", "items": [
-     {"x": "Dúirt mo chomharsa liom gur scar siad anuraidh.", "en": "My neighbour told me that they separated last year."},
-     {"x": "Tá a fhios agam nár dhún Máire an doras.", "en": "I know that Máire didn't close the door."},
-     {"x": "Is dóigh liom nár oscail sé an litir.", "en": "I don't think he opened the letter."},
-     {"x": "Deirtear gur inis sé bréag, ach is ráfla é, dar liom.", "en": "It is said that he told a lie, but it's a rumour, in my opinion."},
-     {"x": "Fuair mé scéala ó Nina: thit sí ach níor bhris sí a lámh.", "en": "I got word from Nina: she fell but she didn't break her arm."},
-     {"x": "Creidim gur inis sí an fhírinne.", "en": "I believe that she told the truth."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>gur d'fhág</i> and <i>gur d'ól</i> are wrong: <i>gur fhág, gur ól</i>.<br><i>gur níor tháinig</i> is wrong: <i>nár tháinig</i>.<br><i>Dúirt sé mé</i> is wrong for he told me: <i>Dúirt sé liom</i> or <i>D'inis sé dom</i>."}
+    {
+     "t": "h",
+     "text": "gur and nár + séimhiú"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Past",
+      "that ...",
+      "that ... not",
+      "English"
+     ],
+     "rows": [
+      [
+       "cheannaigh sé",
+       "gur cheannaigh sé",
+       "nár cheannaigh sé",
+       "he bought"
+      ],
+      [
+       "phós siad",
+       "gur phós siad",
+       "nár phós siad",
+       "they married"
+      ],
+      [
+       "d'fhág sí",
+       "gur fhág sí",
+       "nár fhág sí",
+       "she left"
+      ],
+      [
+       "d'fhreagair sí",
+       "gur fhreagair sí",
+       "nár fhreagair sí",
+       "she answered"
+      ],
+      [
+       "d'ól sé",
+       "gur ól sé",
+       "nár ól sé",
+       "he drank"
+      ],
+      [
+       "d'inis sé",
+       "gur inis sé",
+       "nár inis sé",
+       "he told"
+      ],
+      [
+       "léigh mé",
+       "gur léigh mé",
+       "nár léigh mé",
+       "I read"
+      ],
+      [
+       "scríobh sí",
+       "gur scríobh sí",
+       "nár scríobh sí",
+       "she wrote"
+      ],
+      [
+       "stop sé",
+       "gur stop sé",
+       "nár stop sé",
+       "he stopped"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A vowel doesn't change, and neither do l, n, r, sc, sp, st and sm."
+    },
+    {
+     "t": "h",
+     "text": "Four irregular verbs"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Past",
+      "that ...",
+      "that ... not",
+      "English"
+     ],
+     "rows": [
+      [
+       "tháinig sí",
+       "gur tháinig sí",
+       "nár tháinig sí",
+       "she came"
+      ],
+      [
+       "thug sí",
+       "gur thug sí",
+       "nár thug sí",
+       "she gave"
+      ],
+      [
+       "chuala sí",
+       "gur chuala sí",
+       "nár chuala sí",
+       "she heard"
+      ],
+      [
+       "d'ith sí",
+       "gur ith sí",
+       "nár ith sí",
+       "she ate"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "h",
+     "text": "ar, níor, gur, nár"
+    },
+    {
+     "t": "table",
+     "head": [
+      "did ...?",
+      "didn't",
+      "that ... did",
+      "that ... didn't"
+     ],
+     "rows": [
+      [
+       "ar dhún sí?",
+       "níor dhún sí",
+       "gur dhún sí",
+       "nár dhún sí"
+      ],
+      [
+       "ar ól sí?",
+       "níor ól sí",
+       "gur ól sí",
+       "nár ól sí"
+      ],
+      [
+       "ar fhan sí?",
+       "níor fhan sí",
+       "gur fhan sí",
+       "nár fhan sí"
+      ],
+      [
+       "ar tháinig sí?",
+       "níor tháinig sí",
+       "gur tháinig sí",
+       "nár tháinig sí"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Didn't you?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Nár cheannaigh tú an bainne? Cheannaigh.</i>: Didn't you buy the milk? Yes.",
+      "<i>Nár tháinig Seán? Níor tháinig.</i>: Didn't Seán come? No."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Telling news"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>An bhfuil aon scéal agat?</i>: Any news?",
+      "<i>Ar chuala tú gur phós siad?</i>: Did you hear that they married?",
+      "<i>Dúirt sé liom gur fhág sé an teach.</i>: He told me that he left the house.",
+      "<i>D'inis sé dom gur chaill sé an litir.</i>: He told me that he lost the letter.",
+      "<i>Léigh mé gur bhuaigh an banna.</i>: I read that the band won.",
+      "<i>Shíl mé nár fhreagair tú.</i>: I thought you didn't answer.",
+      "<i>Cé a dúirt leat é?</i>: Who told you?",
+      "<i>Deirtear gur bhog siad.</i>: It is said that they moved.",
+      "<i>Chuala mé gur rugadh í i gCorcaigh.</i>: I heard that she was born in Cork.",
+      "<i>Ní chreidim é!</i>: I don't believe it!"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Rugadh</i> (was born) never takes séimhiú. Use <i>dúirt</i> and <i>chuala</i> for what happened. For what will happen, use <i>deir</i>: <i>Deir sé go dtiocfaidh sé</i> (he says that he will come)."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Dúirt mo chomharsa liom gur scar siad anuraidh.",
+       "en": "My neighbour told me that they separated last year."
+      },
+      {
+       "x": "Tá a fhios agam nár dhún Máire an doras.",
+       "en": "I know that Máire didn't close the door."
+      },
+      {
+       "x": "Is dóigh liom nár oscail sé an litir.",
+       "en": "I don't think he opened the letter."
+      },
+      {
+       "x": "Deirtear gur inis sé bréag, ach is ráfla é, dar liom.",
+       "en": "It is said that he told a lie, but it's a rumour, in my opinion."
+      },
+      {
+       "x": "Fuair mé scéala ó Nina: thit sí ach níor bhris sí a lámh.",
+       "en": "I got word from Nina: she fell but she didn't break her arm."
+      },
+      {
+       "x": "Creidim gur inis sí an fhírinne.",
+       "en": "I believe that she told the truth."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>gur d'fhág</i> and <i>gur d'ól</i> are wrong: <i>gur fhág, gur ól</i>.<br><i>gur níor tháinig</i> is wrong: <i>nár tháinig</i>.<br><i>Dúirt sé mé</i> is wrong for he told me: <i>Dúirt sé liom</i> or <i>D'inis sé dom</i>."
+    }
    ],
    "rules": [
     "Past: gur + séimhiú, nár + séimhiú",
@@ -99,133 +326,605 @@
     "Dúirt sé liom gur ... D'inis sé dom gur ..."
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I heard that they married.", "options": ["Chuala mé phós siad.", "Chuala mé go phós siad.", "Chuala mé gur phós siad."], "answer": 2, "why": "In the past, that is gur."},
-     {"q": "She says that he left the house.", "options": ["Deir sí gur fhág sé an teach.", "Deir sí gur d'fhág sé an teach.", "Deir sí go fhág sé an teach."], "answer": 0, "why": "The d' is dropped after gur."},
-     {"q": "I think she didn't come.", "options": ["Ceapaim gur níor tháinig sí.", "Ceapaim nár tháinig sí.", "Ceapaim nach tháinig sí."], "answer": 1, "why": "In the past, that ... not is nár."},
-     {"q": "He told me that he won.", "options": ["Dúirt sé mé gur bhuaigh sé.", "D'inis sé mé gur bhuaigh sé.", "Dúirt sé liom gur bhuaigh sé."], "answer": 2, "why": "To tell someone: dúirt ... le."},
-     {"q": "Someone asks you this, and you bought it. What do you answer?", "x": "Nár cheannaigh tú an bainne?", "options": ["Cheannaigh.", "Nár cheannaigh.", "Bhí."], "answer": 0, "why": "The answer repeats the verb."},
-     {"q": "It is said that they moved to Derry.", "options": ["Deirtear go bhog siad go Doire.", "Deirtear gur bhog siad go Doire.", "Deirtear bhog siad go Doire."], "answer": 1, "why": "In the past, that is gur."},
-     {"q": "Did she tell the truth?", "x": "Shíl mé gur inis sí an fhírinne, ach níor inis.", "options": ["Yes.", "No.", "It doesn't say."], "answer": 1, "why": "Níor inis: she didn't."},
-     {"q": "Your neighbour tells you a rumour, and you think it's a lie. What do you say?", "options": ["Ní chreidim é!", "Ní chuala mé é!", "Tá a fhios agam!"], "answer": 0, "why": "I don't believe it: ní chreidim é."}
-    ]},
-    {"kind": "gap", "title": "The verb after gur and nár", "help": "Put the verb in brackets in the past.", "items": [
-     {"q": "Chuala mé gur ___ siad anuraidh. (pós)", "x": "phós", "en": "I heard that they married last year.", "why": "Gur puts séimhiú on p."},
-     {"q": "Dúirt sí gur ___ sí Gaillimh. (fág)", "x": "fhág", "en": "She said that she left Galway.", "why": "Séimhiú on f, and no d'."},
-     {"q": "Tá a fhios agam nár ___ tú an tae. (ól)", "x": "ól", "en": "I know you didn't drink the tea.", "why": "A vowel doesn't change, and there is no d'."},
-     {"q": "Deir Nina gur ___ Liam scéal maith di. (inis)", "x": "inis", "en": "Nina says that Liam told her a good story.", "why": "A vowel doesn't change, and there is no d'."},
-     {"q": "Is dóigh liom gur ___ mé m'eochair. (caill)", "x": "chaill", "en": "I think I lost my key.", "why": "Gur puts séimhiú on c."},
-     {"q": "Shíl mé nár ___ sé an litir sin. (scríobh)", "x": "scríobh", "en": "I thought he didn't write that letter.", "why": "Sc doesn't change."},
-     {"q": "Ceapaim nár ___ sí an cheist. (freagair)", "x": "fhreagair", "en": "I think she didn't answer the question.", "why": "Séimhiú on f, and no d'."},
-     {"q": "Feicim gur ___ tú an cupán. (bris)", "x": "bhris", "en": "I see that you broke the cup.", "why": "Gur puts séimhiú on b."},
-     {"q": "Léigh mé gur ___ bád mór isteach inné. (tar)", "x": "tháinig", "en": "I read that a big boat came in yesterday.", "why": "The past of tar is tháinig."},
-     {"q": "Deir Eoin nár ___ sé aon scéala. (clois)", "x": "chuala", "en": "Eoin says that he didn't hear any news.", "why": "The past of clois is chuala."}
-    ]},
-    {"kind": "gap", "title": "ar, níor, gur or nár", "help": "Put in ar, níor, gur or nár.", "items": [
-     {"q": "___ chuala tú an nuacht?", "x": "Ar", "en": "Did you hear the news?", "why": "Did you: ar."},
-     {"q": "Dúirt sí ___ bhuaigh sí.", "x": "gur", "en": "She said that she won.", "why": "That she did: gur."},
-     {"q": "___ fhreagair sé mo cheist.", "x": "Níor", "en": "He didn't answer my question.", "why": "Didn't: níor."},
-     {"q": "Tá mé cinnte ___ inis sé an fhírinne.", "x": "nár", "en": "I'm sure he didn't tell the truth.", "why": "That he didn't: nár."},
-     {"q": "___ cheannaigh tú an t-arán?", "x": "Nár", "en": "Didn't you buy the bread?", "why": "Didn't you: nár."},
-     {"q": "Deirtear ___ scar siad.", "x": "gur", "en": "It is said that they separated.", "why": "That they did: gur."},
-     {"q": "Shíl mé ___ bhog do chomharsa go Londain.", "x": "gur", "en": "I thought your neighbour moved to London.", "why": "That he did: gur."},
-     {"q": "___ thit an leanbh aréir?", "x": "Ar", "en": "Did the baby fall last night?", "why": "Did: ar."},
-     {"q": "Tá brón orm ___ scríobh mé.", "x": "nár", "en": "I'm sorry that I didn't write.", "why": "That I didn't: nár."}
-    ]},
-    {"kind": "fix", "title": "Find the mistake", "help": "One mistake in each line.", "items": [
-     {"bad": "Chuala mé gur d'oscail sé an doras.", "x": "Chuala mé gur oscail sé an doras.", "en": "I heard that he opened the door.", "why": "No d' after gur."},
-     {"bad": "Deir Nina go cheannaigh sí úrscéal nua.", "x": "Deir Nina gur cheannaigh sí úrscéal nua.", "en": "Nina says that she bought a new novel.", "why": "In the past, that is gur."},
-     {"bad": "Tá mé cinnte gur níor chaill sé é.", "x": "Tá mé cinnte nár chaill sé é.", "en": "I'm sure he didn't lose it.", "why": "That ... not is nár."},
-     {"bad": "Dúirt sí mé gur thit sí.", "x": "Dúirt sí liom gur thit sí.", "alts": ["D'inis sí dom gur thit sí."], "en": "She told me that she fell.", "why": "To tell someone: dúirt ... le."},
-     {"bad": "Is dóigh liom bhris Eoin an fón.", "x": "Is dóigh liom gur bhris Eoin an fón.", "en": "I think Eoin broke the phone.", "why": "Gur can't be left out."},
-     {"bad": "Nach chuala tú an nuacht?", "x": "Nár chuala tú an nuacht?", "en": "Didn't you hear the news?", "why": "Chuala takes nár."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "Any news?", "x": "An bhfuil aon scéal agat?", "alts": ["Aon scéal?", "An bhfuil aon scéal agaibh?", "An bhfuil scéal ar bith agat?", "An bhfuil aon scéala agat?", "Aon scéala?", "An bhfuil aon nuacht agat?"], "why": "Do you have any story?"},
-     {"en": "I heard that they married.", "x": "Chuala mé gur phós siad.", "why": "In the past, that is gur."},
-     {"en": "He told me that he lost his key.", "x": "Dúirt sé liom gur chaill sé a eochair.", "alts": ["D'inis sé dom gur chaill sé a eochair.", "Dúirt sé liom gur chaill sé an eochair.", "D'inis sé dom gur chaill sé an eochair."], "why": "Gur puts séimhiú on caill."},
-     {"en": "I know that he didn't answer the letter.", "x": "Tá a fhios agam nár fhreagair sé an litir.", "why": "That he didn't: nár, and no d'."},
-     {"en": "Did you hear that she moved to Cork?", "x": "Ar chuala tú gur bhog sí go Corcaigh?", "alts": ["Ar chuala sibh gur bhog sí go Corcaigh?", "Ar chuala tú gur aistrigh sí go Corcaigh?"], "why": "Ar for the question, gur for that."},
-     {"en": "I thought you drank the tea.", "x": "Shíl mé gur ól tú an tae.", "alts": ["Cheap mé gur ól tú an tae.", "Shíl mé gur ól sibh an tae.", "Cheap mé gur ól sibh an tae."], "why": "No d' after gur."},
-     {"en": "Didn't Eoin come?", "x": "Nár tháinig Eoin?", "why": "Didn't: nár."},
-     {"en": "I don't believe it!", "x": "Ní chreidim é!", "alts": ["Ní chreidim é sin!"], "why": "Ní puts séimhiú on creidim."},
-     {"en": "It is said that they separated.", "x": "Deirtear gur scar siad.", "alts": ["Deirtear gur scar siad óna chéile."], "why": "Sc doesn't change after gur."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I heard that they married.",
+       "options": [
+        "Chuala mé phós siad.",
+        "Chuala mé go phós siad.",
+        "Chuala mé gur phós siad."
+       ],
+       "answer": 2,
+       "why": "In the past, that is gur."
+      },
+      {
+       "q": "She says that he left the house.",
+       "options": [
+        "Deir sí gur fhág sé an teach.",
+        "Deir sí gur d'fhág sé an teach.",
+        "Deir sí go fhág sé an teach."
+       ],
+       "answer": 0,
+       "why": "The d' is dropped after gur."
+      },
+      {
+       "q": "I think she didn't come.",
+       "options": [
+        "Ceapaim gur níor tháinig sí.",
+        "Ceapaim nár tháinig sí.",
+        "Ceapaim nach tháinig sí."
+       ],
+       "answer": 1,
+       "why": "In the past, that ... not is nár."
+      },
+      {
+       "q": "He told me that he won.",
+       "options": [
+        "Dúirt sé mé gur bhuaigh sé.",
+        "D'inis sé mé gur bhuaigh sé.",
+        "Dúirt sé liom gur bhuaigh sé."
+       ],
+       "answer": 2,
+       "why": "To tell someone: dúirt ... le."
+      },
+      {
+       "q": "Someone asks you this, and you bought it. What do you answer?",
+       "x": "Nár cheannaigh tú an bainne?",
+       "options": [
+        "Cheannaigh.",
+        "Nár cheannaigh.",
+        "Bhí."
+       ],
+       "answer": 0,
+       "why": "The answer repeats the verb."
+      },
+      {
+       "q": "It is said that they moved to Derry.",
+       "options": [
+        "Deirtear go bhog siad go Doire.",
+        "Deirtear gur bhog siad go Doire.",
+        "Deirtear bhog siad go Doire."
+       ],
+       "answer": 1,
+       "why": "In the past, that is gur."
+      },
+      {
+       "q": "Did she tell the truth?",
+       "x": "Shíl mé gur inis sí an fhírinne, ach níor inis.",
+       "options": [
+        "Yes.",
+        "No.",
+        "It doesn't say."
+       ],
+       "answer": 1,
+       "why": "Níor inis means she didn't."
+      },
+      {
+       "q": "Your neighbour tells you a rumour, and you think it's a lie. What do you say?",
+       "options": [
+        "Ní chreidim é!",
+        "Ní chuala mé é!",
+        "Tá a fhios agam!"
+       ],
+       "answer": 0,
+       "why": "I don't believe it: ní chreidim é."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The verb after gur and nár",
+     "help": "Put the verb in brackets in the past.",
+     "items": [
+      {
+       "q": "Chuala mé gur ___ siad anuraidh. (pós)",
+       "x": "phós",
+       "en": "I heard that they married last year.",
+       "why": "Gur puts séimhiú on p."
+      },
+      {
+       "q": "Dúirt sí gur ___ sí Gaillimh. (fág)",
+       "x": "fhág",
+       "en": "She said that she left Galway.",
+       "why": "Séimhiú on f, and no d'."
+      },
+      {
+       "q": "Tá a fhios agam nár ___ tú an tae. (ól)",
+       "x": "ól",
+       "en": "I know you didn't drink the tea.",
+       "why": "A vowel doesn't change, and there is no d'."
+      },
+      {
+       "q": "Deir Nina gur ___ Liam scéal maith di. (inis)",
+       "x": "inis",
+       "en": "Nina says that Liam told her a good story.",
+       "why": "A vowel doesn't change, and there is no d'."
+      },
+      {
+       "q": "Is dóigh liom gur ___ mé m'eochair. (caill)",
+       "x": "chaill",
+       "en": "I think I lost my key.",
+       "why": "Gur puts séimhiú on c."
+      },
+      {
+       "q": "Shíl mé nár ___ sé an litir sin. (scríobh)",
+       "x": "scríobh",
+       "en": "I thought he didn't write that letter.",
+       "why": "Sc doesn't change."
+      },
+      {
+       "q": "Ceapaim nár ___ sí an cheist. (freagair)",
+       "x": "fhreagair",
+       "en": "I think she didn't answer the question.",
+       "why": "Séimhiú on f, and no d'."
+      },
+      {
+       "q": "Feicim gur ___ tú an cupán. (bris)",
+       "x": "bhris",
+       "en": "I see that you broke the cup.",
+       "why": "Gur puts séimhiú on b."
+      },
+      {
+       "q": "Léigh mé gur ___ bád mór isteach inné. (tar)",
+       "x": "tháinig",
+       "en": "I read that a big boat came in yesterday.",
+       "why": "The past of tar is tháinig."
+      },
+      {
+       "q": "Deir Eoin nár ___ sé aon scéala. (clois)",
+       "x": "chuala",
+       "en": "Eoin says that he didn't hear any news.",
+       "why": "The past of clois is chuala."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "ar, níor, gur or nár",
+     "help": "Put in ar, níor, gur or nár.",
+     "items": [
+      {
+       "q": "___ chuala tú an nuacht?",
+       "x": "Ar",
+       "en": "Did you hear the news?",
+       "why": "Ar means did you."
+      },
+      {
+       "q": "Dúirt sí ___ bhuaigh sí.",
+       "x": "gur",
+       "en": "She said that she won.",
+       "why": "Gur means that she did."
+      },
+      {
+       "q": "___ fhreagair sé mo cheist.",
+       "x": "Níor",
+       "en": "He didn't answer my question.",
+       "why": "Níor means didn't."
+      },
+      {
+       "q": "Tá mé cinnte ___ inis sé an fhírinne.",
+       "x": "nár",
+       "en": "I'm sure he didn't tell the truth.",
+       "why": "Nár means that he didn't."
+      },
+      {
+       "q": "___ cheannaigh tú an t-arán?",
+       "x": "Nár",
+       "en": "Didn't you buy the bread?",
+       "why": "Nár means didn't you."
+      },
+      {
+       "q": "Deirtear ___ scar siad.",
+       "x": "gur",
+       "en": "It is said that they separated.",
+       "why": "Gur means that they did."
+      },
+      {
+       "q": "Shíl mé ___ bhog do chomharsa go Londain.",
+       "x": "gur",
+       "en": "I thought your neighbour moved to London.",
+       "why": "Gur means that he did."
+      },
+      {
+       "q": "___ thit an leanbh aréir?",
+       "x": "Ar",
+       "en": "Did the baby fall last night?",
+       "why": "Ar means did."
+      },
+      {
+       "q": "Tá brón orm ___ scríobh mé.",
+       "x": "nár",
+       "en": "I'm sorry that I didn't write.",
+       "why": "Nár means That I didn't."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Find the mistake",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Chuala mé gur d'oscail sé an doras.",
+       "x": "Chuala mé gur oscail sé an doras.",
+       "en": "I heard that he opened the door.",
+       "why": "No d' after gur."
+      },
+      {
+       "bad": "Deir Nina go cheannaigh sí úrscéal nua.",
+       "x": "Deir Nina gur cheannaigh sí úrscéal nua.",
+       "en": "Nina says that she bought a new novel.",
+       "why": "In the past, that is gur."
+      },
+      {
+       "bad": "Tá mé cinnte gur níor chaill sé é.",
+       "x": "Tá mé cinnte nár chaill sé é.",
+       "en": "I'm sure he didn't lose it.",
+       "why": "That ... not is nár."
+      },
+      {
+       "bad": "Dúirt sí mé gur thit sí.",
+       "x": "Dúirt sí liom gur thit sí.",
+       "alts": [
+        "D'inis sí dom gur thit sí."
+       ],
+       "en": "She told me that she fell.",
+       "why": "To tell someone: dúirt ... le."
+      },
+      {
+       "bad": "Is dóigh liom bhris Eoin an fón.",
+       "x": "Is dóigh liom gur bhris Eoin an fón.",
+       "en": "I think Eoin broke the phone.",
+       "why": "Gur can't be left out."
+      },
+      {
+       "bad": "Nach chuala tú an nuacht?",
+       "x": "Nár chuala tú an nuacht?",
+       "en": "Didn't you hear the news?",
+       "why": "Chuala takes nár."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "Any news?",
+       "x": "An bhfuil aon scéal agat?",
+       "alts": [
+        "Aon scéal?",
+        "An bhfuil aon scéal agaibh?",
+        "An bhfuil scéal ar bith agat?",
+        "An bhfuil aon scéala agat?",
+        "Aon scéala?",
+        "An bhfuil aon nuacht agat?"
+       ],
+       "why": "Do you have any story?"
+      },
+      {
+       "en": "I heard that they married.",
+       "x": "Chuala mé gur phós siad.",
+       "why": "In the past, that is gur."
+      },
+      {
+       "en": "He told me that he lost his key.",
+       "x": "Dúirt sé liom gur chaill sé a eochair.",
+       "alts": [
+        "D'inis sé dom gur chaill sé a eochair.",
+        "Dúirt sé liom gur chaill sé an eochair.",
+        "D'inis sé dom gur chaill sé an eochair."
+       ],
+       "why": "Gur puts séimhiú on caill."
+      },
+      {
+       "en": "I know that he didn't answer the letter.",
+       "x": "Tá a fhios agam nár fhreagair sé an litir.",
+       "why": "That he didn't: nár, and no d'."
+      },
+      {
+       "en": "Did you hear that she moved to Cork?",
+       "x": "Ar chuala tú gur bhog sí go Corcaigh?",
+       "alts": [
+        "Ar chuala sibh gur bhog sí go Corcaigh?",
+        "Ar chuala tú gur aistrigh sí go Corcaigh?"
+       ],
+       "why": "Ar for the question, gur for that."
+      },
+      {
+       "en": "I thought you drank the tea.",
+       "x": "Shíl mé gur ól tú an tae.",
+       "alts": [
+        "Cheap mé gur ól tú an tae.",
+        "Shíl mé gur ól sibh an tae.",
+        "Cheap mé gur ól sibh an tae."
+       ],
+       "why": "No d' after gur."
+      },
+      {
+       "en": "Didn't Eoin come?",
+       "x": "Nár tháinig Eoin?",
+       "why": "Nár means didn't."
+      },
+      {
+       "en": "I don't believe it!",
+       "x": "Ní chreidim é!",
+       "alts": [
+        "Ní chreidim é sin!"
+       ],
+       "why": "Ní puts séimhiú on creidim."
+      },
+      {
+       "en": "It is said that they separated.",
+       "x": "Deirtear gur scar siad.",
+       "alts": [
+        "Deirtear gur scar siad óna chéile."
+       ],
+       "why": "Sc doesn't change after gur."
+      }
+     ]
+    }
    ]
   },
   {
    "id": "a2-02-l2",
-   "title": "That he was, that she went: six verbs",
+   "title": "Reporting the past: six irregular verbs",
    "canDo": "say that someone was, went, saw, did, got or said, and that you enjoyed something",
    "intro": "Six irregular verbs take go and nach in the past, not gur and nár. After go and nach they have the same form as after an in a question.",
    "words": [
-    {"x": "deireadh seachtaine (m)", "en": "weekend"},
-    {"x": "cruinniú (m)", "en": "meeting"},
-    {"x": "comhairle (f)", "en": "council, advice"},
-    {"x": "oifigeach (m)", "en": "officer, official"},
-    {"x": "fógra (m)", "en": "notice"},
-    {"x": "nuachtán (m)", "en": "newspaper"},
-    {"x": "raidió (m)", "en": "radio"},
-    {"x": "teilifís (f)", "en": "television"},
-    {"x": "timpiste (f)", "en": "accident"},
-    {"x": "ospidéal (m)", "en": "hospital"},
-    {"x": "bás (m)", "en": "death"},
-    {"x": "fuair sé bás", "en": "he died"},
-    {"x": "fadó", "en": "long ago"},
-    {"x": "cheana", "en": "already"},
-    {"x": "go tobann", "en": "suddenly"},
-    {"x": "trua (f)", "en": "pity"}
+    {
+     "x": "deireadh seachtaine (m)",
+     "en": "weekend"
+    },
+    {
+     "x": "cruinniú (m)",
+     "en": "meeting"
+    },
+    {
+     "x": "comhairle (f)",
+     "en": "council, advice"
+    },
+    {
+     "x": "oifigeach (m)",
+     "en": "officer, official"
+    },
+    {
+     "x": "fógra (m)",
+     "en": "notice"
+    },
+    {
+     "x": "nuachtán (m)",
+     "en": "newspaper"
+    },
+    {
+     "x": "raidió (m)",
+     "en": "radio"
+    },
+    {
+     "x": "teilifís (f)",
+     "en": "television"
+    },
+    {
+     "x": "timpiste (f)",
+     "en": "accident"
+    },
+    {
+     "x": "ospidéal (m)",
+     "en": "hospital"
+    },
+    {
+     "x": "bás (m)",
+     "en": "death"
+    },
+    {
+     "x": "fuair sé bás",
+     "en": "he died"
+    },
+    {
+     "x": "fadó",
+     "en": "long ago"
+    },
+    {
+     "x": "cheana",
+     "en": "already"
+    },
+    {
+     "x": "go tobann",
+     "en": "suddenly"
+    },
+    {
+     "x": "trua (f)",
+     "en": "pity"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "The six verbs"},
-    {"t": "table", "head": ["Past", "not", "question", "that ...", "that ... not"], "rows": [
-     ["bhí (was)", "ní raibh", "an raibh?", "go raibh", "nach raibh"],
-     ["chuaigh (went)", "ní dheachaigh", "an ndeachaigh?", "go ndeachaigh", "nach ndeachaigh"],
-     ["chonaic (saw)", "ní fhaca", "an bhfaca?", "go bhfaca", "nach bhfaca"],
-     ["rinne (did, made)", "ní dhearna", "an ndearna?", "go ndearna", "nach ndearna"],
-     ["fuair (got)", "ní bhfuair", "an bhfuair?", "go bhfuair", "nach bhfuair"],
-     ["dúirt (said)", "ní dúirt", "an ndúirt?", "go ndúirt", "nach ndúirt"]
-    ], "targetCols": [0, 1, 2, 3, 4]},
-    {"t": "h", "text": "Wasn't she? Didn't you?"},
-    {"t": "list", "items": [
-     "<i>Nach raibh tú ann? Bhí.</i>: Weren't you there? Yes.",
-     "<i>Nach bhfaca tú an litir? Ní fhaca.</i>: Didn't you see the letter? No.",
-     "<i>Bhí Áine ann, nach raibh?</i>: Áine was there, wasn't she?",
-     "<i>Tháinig Seán, nár tháinig?</i>: Seán came, didn't he?"
-    ]},
-    {"t": "p", "html": "The question at the end repeats the verb of the sentence."},
-    {"t": "h", "text": "Enjoying: thaitin + thing + le"},
-    {"t": "p", "html": "The thing comes first, and the person is with <i>le</i>. Present: <i>taitníonn sé liom</i> (I enjoy it)."},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["Thaitin an scannán liom.", "I enjoyed the film."],
-     ["Níor thaitin an béile léi.", "She didn't enjoy the meal."],
-     ["Ar thaitin sé leat? Thaitin.", "Did you enjoy it? Yes."],
-     ["Ar thaitin sé leat? Níor thaitin.", "Did you enjoy it? No."],
-     ["Deir sí gur thaitin an dráma léi.", "She says that she enjoyed the play."]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "The weekend"},
-    {"t": "list", "items": [
-     "<i>ag an deireadh seachtaine</i>: at the weekend",
-     "<i>an deireadh seachtaine seo</i>: this weekend",
-     "<i>an deireadh seachtaine seo caite</i>: last weekend"
-    ]},
-    {"t": "h", "text": "Bad news"},
-    {"t": "list", "items": [
-     "<i>Is trua sin.</i>: That's a pity.",
-     "<i>Nach mór an trua é!</i>: What a pity!",
-     "<i>Fuair sé bás go tobann.</i>: He died suddenly.",
-     "<i>Bhí timpiste ann aréir.</i>: There was an accident last night."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Chuala mé ar an raidió go raibh timpiste ann.", "en": "I heard on the radio that there was an accident."},
-     {"x": "Deir Róisín go bhfaca sí an t-oifigeach ón gcomhairle.", "en": "Róisín says that she saw the official from the council."},
-     {"x": "Tá a fhios agam nach ndeachaigh siad go dtí an cruinniú.", "en": "I know that they didn't go to the meeting."},
-     {"x": "Ceapaim go ndearna sí an obair cheana.", "en": "I think she did the work already."},
-     {"x": "Dúirt sé go bhfuair a athair bás fadó.", "en": "He said that his father died long ago."},
-     {"x": "Bhí scéal faoin gcomhairle sa nuachtán.", "en": "There was a story about the council in the newspaper."},
-     {"x": "Is dóigh liom nach ndúirt sé an fhírinne.", "en": "I don't think he told the truth."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>gur bhí, gur chuaigh, gur rinne</i> are wrong: <i>go raibh, go ndeachaigh, go ndearna</i>.<br><i>nár chonaic</i> is wrong: <i>nach bhfaca</i>.<br><i>Thaitin mé an scannán</i> is wrong: <i>Thaitin an scannán liom</i>."}
+    {
+     "t": "h",
+     "text": "The six verbs"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Past",
+      "not",
+      "question",
+      "that ...",
+      "that ... not"
+     ],
+     "rows": [
+      [
+       "bhí (was)",
+       "ní raibh",
+       "an raibh?",
+       "go raibh",
+       "nach raibh"
+      ],
+      [
+       "chuaigh (went)",
+       "ní dheachaigh",
+       "an ndeachaigh?",
+       "go ndeachaigh",
+       "nach ndeachaigh"
+      ],
+      [
+       "chonaic (saw)",
+       "ní fhaca",
+       "an bhfaca?",
+       "go bhfaca",
+       "nach bhfaca"
+      ],
+      [
+       "rinne (did, made)",
+       "ní dhearna",
+       "an ndearna?",
+       "go ndearna",
+       "nach ndearna"
+      ],
+      [
+       "fuair (got)",
+       "ní bhfuair",
+       "an bhfuair?",
+       "go bhfuair",
+       "nach bhfuair"
+      ],
+      [
+       "dúirt (said)",
+       "ní dúirt",
+       "an ndúirt?",
+       "go ndúirt",
+       "nach ndúirt"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Wasn't she? Didn't you?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Nach raibh tú ann? Bhí.</i>: Weren't you there? Yes.",
+      "<i>Nach bhfaca tú an litir? Ní fhaca.</i>: Didn't you see the letter? No.",
+      "<i>Bhí Áine ann, nach raibh?</i>: Áine was there, wasn't she?",
+      "<i>Tháinig Seán, nár tháinig?</i>: Seán came, didn't he?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The question at the end repeats the verb of the sentence."
+    },
+    {
+     "t": "h",
+     "text": "Enjoying: thaitin + thing + le"
+    },
+    {
+     "t": "p",
+     "html": "The thing comes first, and the person is with <i>le</i>. Present: <i>taitníonn sé liom</i> (I enjoy it)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Thaitin an scannán liom.",
+       "I enjoyed the film."
+      ],
+      [
+       "Níor thaitin an béile léi.",
+       "She didn't enjoy the meal."
+      ],
+      [
+       "Ar thaitin sé leat? Thaitin.",
+       "Did you enjoy it? Yes."
+      ],
+      [
+       "Ar thaitin sé leat? Níor thaitin.",
+       "Did you enjoy it? No."
+      ],
+      [
+       "Deir sí gur thaitin an dráma léi.",
+       "She says that she enjoyed the play."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The weekend"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>ag an deireadh seachtaine</i>: at the weekend",
+      "<i>an deireadh seachtaine seo</i>: this weekend",
+      "<i>an deireadh seachtaine seo caite</i>: last weekend"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Bad news"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Is trua sin.</i>: That's a pity.",
+      "<i>Nach mór an trua é!</i>: What a pity!",
+      "<i>Fuair sé bás go tobann.</i>: He died suddenly.",
+      "<i>Bhí timpiste ann aréir.</i>: There was an accident last night."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Chuala mé ar an raidió go raibh timpiste ann.",
+       "en": "I heard on the radio that there was an accident."
+      },
+      {
+       "x": "Deir Róisín go bhfaca sí an t-oifigeach ón gcomhairle.",
+       "en": "Róisín says that she saw the official from the council."
+      },
+      {
+       "x": "Tá a fhios agam nach ndeachaigh siad go dtí an cruinniú.",
+       "en": "I know that they didn't go to the meeting."
+      },
+      {
+       "x": "Ceapaim go ndearna sí an obair cheana.",
+       "en": "I think she did the work already."
+      },
+      {
+       "x": "Dúirt sé go bhfuair a athair bás fadó.",
+       "en": "He said that his father died long ago."
+      },
+      {
+       "x": "Bhí scéal faoin gcomhairle sa nuachtán.",
+       "en": "There was a story about the council in the newspaper."
+      },
+      {
+       "x": "Is dóigh liom nach ndúirt sé an fhírinne.",
+       "en": "I don't think he told the truth."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>gur bhí, gur chuaigh, gur rinne</i> are wrong: <i>go raibh, go ndeachaigh, go ndearna</i>.<br><i>nár chonaic</i> is wrong: <i>nach bhfaca</i>.<br><i>Thaitin mé an scannán</i> is wrong: <i>Thaitin an scannán liom</i>."
+    }
    ],
    "rules": [
     "go raibh, go ndeachaigh, go bhfaca, go ndearna, go bhfuair, go ndúirt",
@@ -235,57 +934,337 @@
     "ag an deireadh seachtaine, an deireadh seachtaine seo caite"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I heard that you were sick.", "options": ["Chuala mé gur bhí tú tinn.", "Chuala mé go raibh tú tinn.", "Chuala mé go bhí tú tinn."], "answer": 1, "why": "Bhí becomes go raibh."},
-     {"q": "She says that she saw Liam.", "options": ["Deir sí gur chonaic sí Liam.", "Deir sí go fhaca sí Liam.", "Deir sí go bhfaca sí Liam."], "answer": 2, "why": "Chonaic becomes go bhfaca."},
-     {"q": "I know that they didn't go home.", "options": ["Tá a fhios agam nach ndeachaigh siad abhaile.", "Tá a fhios agam nár chuaigh siad abhaile.", "Tá a fhios agam nach dheachaigh siad abhaile."], "answer": 0, "why": "That they didn't go: nach ndeachaigh."},
-     {"q": "Someone asks you this, and you were there. What do you answer?", "x": "Nach raibh tú ag an gcruinniú?", "options": ["Raibh.", "Tá.", "Bhí."], "answer": 2, "why": "Yes to nach raibh is bhí."},
-     {"q": "I enjoyed the film.", "options": ["Thaitin an scannán liom.", "Thaitin mé an scannán.", "Thaitin mé leis an scannán."], "answer": 0, "why": "The film comes first, then liom."},
-     {"q": "They say that he died.", "options": ["Deir siad gur fuair sé bás.", "Deir siad go bhfuair sé bás.", "Deir siad gur bhfuair sé bás."], "answer": 1, "why": "Fuair becomes go bhfuair."},
-     {"q": "I think she made the cake.", "options": ["Ceapaim gur rinne sí an cáca.", "Ceapaim go rinne sí an cáca.", "Ceapaim go ndearna sí an cáca."], "answer": 2, "why": "Rinne becomes go ndearna."},
-     {"q": "Did Máire see the notice?", "x": "Shíl Seán go bhfaca Máire an fógra cheana, ach ní fhaca.", "options": ["Yes.", "No.", "It doesn't say."], "answer": 1, "why": "Ní fhaca: she didn't see it."},
-     {"q": "Your friend lost his phone on the bus. What do you say?", "options": ["Is trua sin.", "Thaitin an scéal liom.", "Is fearr liom mar sin é."], "answer": 0, "why": "That's a pity: is trua sin."}
-    ]},
-    {"kind": "gap", "title": "The six verbs", "help": "Put the verb in brackets in the right form.", "items": [
-     {"q": "Chuala mé go ___ timpiste ar an droichead. (bhí)", "x": "raibh", "en": "I heard that there was an accident on the bridge.", "why": "Bhí becomes raibh."},
-     {"q": "Deir Róisín go ___ sí an t-oifigeach. (chonaic)", "x": "bhfaca", "en": "Róisín says that she saw the official.", "why": "Chonaic becomes bhfaca."},
-     {"q": "Tá a fhios agam nach ___ siad abhaile. (chuaigh)", "x": "ndeachaigh", "en": "I know that they didn't go home.", "why": "Chuaigh becomes ndeachaigh."},
-     {"q": "Is dóigh liom go ___ sé comhairle mhaith. (fuair)", "x": "bhfuair", "en": "I think he got good advice.", "why": "Fuair becomes bhfuair."},
-     {"q": "Shíl mé go ___ tú an obair cheana. (rinne)", "x": "ndearna", "en": "I thought you did the work already.", "why": "Rinne becomes ndearna."},
-     {"q": "Tá mé cinnte nach ___ sí é sin. (dúirt)", "x": "ndúirt", "en": "I'm sure she didn't say that.", "why": "Dúirt becomes ndúirt."},
-     {"q": "Nach ___ tú an fógra? (chonaic)", "x": "bhfaca", "en": "Didn't you see the notice?", "why": "Chonaic becomes bhfaca."},
-     {"q": "Deir Seán nach ___ sé ag an gcruinniú. (bhí)", "x": "raibh", "en": "Seán says that he wasn't at the meeting.", "why": "Bhí becomes raibh."},
-     {"q": "Ní ___ sé aon nuachtán inniu. (fuair)", "x": "bhfuair", "en": "He didn't get any newspaper today.", "why": "Fuair becomes bhfuair after ní too."},
-     {"q": "An ___ sí go dtí an t-ospidéal? (chuaigh)", "x": "ndeachaigh", "en": "Did she go to the hospital?", "why": "Chuaigh becomes ndeachaigh after an."}
-    ]},
-    {"kind": "gap", "title": "gur, nár, go or nach", "help": "Put in gur, nár, go or nach.", "items": [
-     {"q": "Chuala mé ___ tháinig an t-oifigeach inné.", "x": "gur", "en": "I heard that the official came yesterday.", "why": "Tháinig takes gur."},
-     {"q": "Dúirt sí ___ raibh fógra ar an doras.", "x": "go", "en": "She said that there was a notice on the door.", "why": "Raibh takes go."},
-     {"q": "Tá mé cinnte ___ bhfuair sé freagra.", "x": "nach", "en": "I'm sure he didn't get an answer.", "why": "Bhfuair takes nach."},
-     {"q": "Deir sí ___ thaitin an dráma léi.", "x": "gur", "en": "She says that she enjoyed the play.", "why": "Thaitin takes gur."},
-     {"q": "Is dóigh liom ___ chuala siad an nuacht.", "x": "nár", "en": "I don't think they heard the news.", "why": "Chuala takes nár."},
-     {"q": "Shíl mé ___ ndeachaigh tú abhaile.", "x": "go", "en": "I thought you went home.", "why": "Ndeachaigh takes go."},
-     {"q": "Deirtear ___ bhris Eoin an fhuinneog.", "x": "gur", "en": "It is said that Eoin broke the window.", "why": "Bhris takes gur."},
-     {"q": "Tá a fhios agam ___ ndearna Nina é.", "x": "nach", "en": "I know that Nina didn't do it.", "why": "Ndearna takes nach."}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "Last weekend was lovely, wasn't it?", "x": "Bhí an deireadh seachtaine seo caite go hálainn, nach raibh?", "why": "The question at the end repeats bhí."},
-     {"en": "Didn't you see the notice?", "x": "Nach bhfaca tú an fógra?", "why": "Didn't you see: nach bhfaca."},
-     {"en": "I didn't enjoy the radio programme.", "x": "Níor thaitin an clár raidió liom.", "why": "The thing first, then liom."},
-     {"en": "She says that she went to the hospital.", "x": "Deir sí go ndeachaigh sí go dtí an t-ospidéal.", "why": "Chuaigh becomes go ndeachaigh."},
-     {"en": "The accident was in the newspaper.", "x": "Bhí an timpiste sa nuachtán.", "why": "The verb comes first."},
-     {"en": "What a pity!", "x": "Nach mór an trua é!", "why": "Nach mór an trua é, as a set phrase."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "help": "For I think, use ceapaim.", "items": [
-     {"en": "I heard that you were in hospital.", "x": "Chuala mé go raibh tú san ospidéal.", "alts": ["Chuala mé go raibh sibh san ospidéal.", "Chuala mé go raibh tusa san ospidéal."], "why": "Bhí becomes go raibh."},
-     {"en": "She says that she saw the notice.", "x": "Deir sí go bhfaca sí an fógra.", "why": "Chonaic becomes go bhfaca."},
-     {"en": "I think he got a letter from the council.", "x": "Ceapaim go bhfuair sé litir ón gcomhairle.", "alts": ["Ceapaim go bhfuair sé litir ón chomhairle."], "why": "Fuair becomes go bhfuair."},
-     {"en": "I know that they didn't go to the meeting.", "x": "Tá a fhios agam nach ndeachaigh siad go dtí an cruinniú.", "alts": ["Tá a fhios agam nach ndeachaigh siad chuig an gcruinniú.", "Tá a fhios agam nach ndeachaigh siad chuig an chruinniú."], "why": "That they didn't go: nach ndeachaigh."},
-     {"en": "Did you enjoy the meal? Yes.", "x": "Ar thaitin an béile leat? Thaitin.", "alts": ["Ar thaitin an béile libh? Thaitin."], "why": "The answer repeats the verb."},
-     {"en": "I was at home last weekend.", "x": "Bhí mé sa bhaile an deireadh seachtaine seo caite.", "alts": ["An deireadh seachtaine seo caite bhí mé sa bhaile."], "why": "Last weekend: an deireadh seachtaine seo caite."},
-     {"en": "Weren't you at the meeting?", "x": "Nach raibh tú ag an gcruinniú?", "alts": ["Nach raibh sibh ag an gcruinniú?", "Nach raibh tú ag an chruinniú?", "Nach raibh sibh ag an chruinniú?"], "why": "Weren't you: nach raibh tú."},
-     {"en": "That's a pity.", "x": "Is trua sin.", "alts": ["Is trua é sin.", "Is mór an trua é sin.", "Is mór an trua sin.", "Nach mór an trua é sin!"], "why": "A pity: trua."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I heard that you were sick.",
+       "options": [
+        "Chuala mé gur bhí tú tinn.",
+        "Chuala mé go raibh tú tinn.",
+        "Chuala mé go bhí tú tinn."
+       ],
+       "answer": 1,
+       "why": "Bhí becomes go raibh."
+      },
+      {
+       "q": "She says that she saw Liam.",
+       "options": [
+        "Deir sí gur chonaic sí Liam.",
+        "Deir sí go fhaca sí Liam.",
+        "Deir sí go bhfaca sí Liam."
+       ],
+       "answer": 2,
+       "why": "Chonaic becomes go bhfaca."
+      },
+      {
+       "q": "I know that they didn't go home.",
+       "options": [
+        "Tá a fhios agam nach ndeachaigh siad abhaile.",
+        "Tá a fhios agam nár chuaigh siad abhaile.",
+        "Tá a fhios agam nach dheachaigh siad abhaile."
+       ],
+       "answer": 0,
+       "why": "That they didn't go: nach ndeachaigh."
+      },
+      {
+       "q": "Someone asks you this, and you were there. What do you answer?",
+       "x": "Nach raibh tú ag an gcruinniú?",
+       "options": [
+        "Raibh.",
+        "Tá.",
+        "Bhí."
+       ],
+       "answer": 2,
+       "why": "Yes to nach raibh is bhí."
+      },
+      {
+       "q": "I enjoyed the film.",
+       "options": [
+        "Thaitin an scannán liom.",
+        "Thaitin mé an scannán.",
+        "Thaitin mé leis an scannán."
+       ],
+       "answer": 0,
+       "why": "The film comes first, then liom."
+      },
+      {
+       "q": "They say that he died.",
+       "options": [
+        "Deir siad gur fuair sé bás.",
+        "Deir siad go bhfuair sé bás.",
+        "Deir siad gur bhfuair sé bás."
+       ],
+       "answer": 1,
+       "why": "Fuair becomes go bhfuair."
+      },
+      {
+       "q": "I think she made the cake.",
+       "options": [
+        "Ceapaim gur rinne sí an cáca.",
+        "Ceapaim go rinne sí an cáca.",
+        "Ceapaim go ndearna sí an cáca."
+       ],
+       "answer": 2,
+       "why": "Rinne becomes go ndearna."
+      },
+      {
+       "q": "Did Máire see the notice?",
+       "x": "Shíl Seán go bhfaca Máire an fógra cheana, ach ní fhaca.",
+       "options": [
+        "Yes.",
+        "No.",
+        "It doesn't say."
+       ],
+       "answer": 1,
+       "why": "Ní fhaca: she didn't see it."
+      },
+      {
+       "q": "Your friend lost his phone on the bus. What do you say?",
+       "options": [
+        "Is trua sin.",
+        "Thaitin an scéal liom.",
+        "Is fearr liom mar sin é."
+       ],
+       "answer": 0,
+       "why": "That's a pity: is trua sin."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The six verbs",
+     "help": "Put the verb in brackets in the right form.",
+     "items": [
+      {
+       "q": "Chuala mé go ___ timpiste ar an droichead. (bhí)",
+       "x": "raibh",
+       "en": "I heard that there was an accident on the bridge.",
+       "why": "Bhí becomes raibh."
+      },
+      {
+       "q": "Deir Róisín go ___ sí an t-oifigeach. (chonaic)",
+       "x": "bhfaca",
+       "en": "Róisín says that she saw the official.",
+       "why": "Chonaic becomes bhfaca."
+      },
+      {
+       "q": "Tá a fhios agam nach ___ siad abhaile. (chuaigh)",
+       "x": "ndeachaigh",
+       "en": "I know that they didn't go home.",
+       "why": "Chuaigh becomes ndeachaigh."
+      },
+      {
+       "q": "Is dóigh liom go ___ sé comhairle mhaith. (fuair)",
+       "x": "bhfuair",
+       "en": "I think he got good advice.",
+       "why": "Fuair becomes bhfuair."
+      },
+      {
+       "q": "Shíl mé go ___ tú an obair cheana. (rinne)",
+       "x": "ndearna",
+       "en": "I thought you did the work already.",
+       "why": "Rinne becomes ndearna."
+      },
+      {
+       "q": "Tá mé cinnte nach ___ sí é sin. (dúirt)",
+       "x": "ndúirt",
+       "en": "I'm sure she didn't say that.",
+       "why": "Dúirt becomes ndúirt."
+      },
+      {
+       "q": "Nach ___ tú an fógra? (chonaic)",
+       "x": "bhfaca",
+       "en": "Didn't you see the notice?",
+       "why": "Chonaic becomes bhfaca."
+      },
+      {
+       "q": "Deir Seán nach ___ sé ag an gcruinniú. (bhí)",
+       "x": "raibh",
+       "en": "Seán says that he wasn't at the meeting.",
+       "why": "Bhí becomes raibh."
+      },
+      {
+       "q": "Ní ___ sé aon nuachtán inniu. (fuair)",
+       "x": "bhfuair",
+       "en": "He didn't get any newspaper today.",
+       "why": "Fuair becomes bhfuair after ní too."
+      },
+      {
+       "q": "An ___ sí go dtí an t-ospidéal? (chuaigh)",
+       "x": "ndeachaigh",
+       "en": "Did she go to the hospital?",
+       "why": "Chuaigh becomes ndeachaigh after an."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "gur, nár, go or nach",
+     "help": "Put in gur, nár, go or nach.",
+     "items": [
+      {
+       "q": "Chuala mé ___ tháinig an t-oifigeach inné.",
+       "x": "gur",
+       "en": "I heard that the official came yesterday.",
+       "why": "Tháinig takes gur."
+      },
+      {
+       "q": "Dúirt sí ___ raibh fógra ar an doras.",
+       "x": "go",
+       "en": "She said that there was a notice on the door.",
+       "why": "Raibh takes go."
+      },
+      {
+       "q": "Tá mé cinnte ___ bhfuair sé freagra.",
+       "x": "nach",
+       "en": "I'm sure he didn't get an answer.",
+       "why": "Bhfuair takes nach."
+      },
+      {
+       "q": "Deir sí ___ thaitin an dráma léi.",
+       "x": "gur",
+       "en": "She says that she enjoyed the play.",
+       "why": "Thaitin takes gur."
+      },
+      {
+       "q": "Is dóigh liom ___ chuala siad an nuacht.",
+       "x": "nár",
+       "en": "I don't think they heard the news.",
+       "why": "Chuala takes nár."
+      },
+      {
+       "q": "Shíl mé ___ ndeachaigh tú abhaile.",
+       "x": "go",
+       "en": "I thought you went home.",
+       "why": "Ndeachaigh takes go."
+      },
+      {
+       "q": "Deirtear ___ bhris Eoin an fhuinneog.",
+       "x": "gur",
+       "en": "It is said that Eoin broke the window.",
+       "why": "Bhris takes gur."
+      },
+      {
+       "q": "Tá a fhios agam ___ ndearna Nina é.",
+       "x": "nach",
+       "en": "I know that Nina didn't do it.",
+       "why": "Ndearna takes nach."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "Last weekend was lovely, wasn't it?",
+       "x": "Bhí an deireadh seachtaine seo caite go hálainn, nach raibh?",
+       "why": "The question at the end repeats bhí."
+      },
+      {
+       "en": "Didn't you see the notice?",
+       "x": "Nach bhfaca tú an fógra?",
+       "why": "Nach bhfaca means didn't you see."
+      },
+      {
+       "en": "I didn't enjoy the radio programme.",
+       "x": "Níor thaitin an clár raidió liom.",
+       "why": "The thing first, then liom."
+      },
+      {
+       "en": "She says that she went to the hospital.",
+       "x": "Deir sí go ndeachaigh sí go dtí an t-ospidéal.",
+       "why": "Chuaigh becomes go ndeachaigh."
+      },
+      {
+       "en": "The accident was in the newspaper.",
+       "x": "Bhí an timpiste sa nuachtán.",
+       "why": "The verb comes first."
+      },
+      {
+       "en": "What a pity!",
+       "x": "Nach mór an trua é!",
+       "why": "Nach mór an trua é, as a set phrase."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "help": "For I think, use ceapaim.",
+     "items": [
+      {
+       "en": "I heard that you were in hospital.",
+       "x": "Chuala mé go raibh tú san ospidéal.",
+       "alts": [
+        "Chuala mé go raibh sibh san ospidéal.",
+        "Chuala mé go raibh tusa san ospidéal."
+       ],
+       "why": "Bhí becomes go raibh."
+      },
+      {
+       "en": "She says that she saw the notice.",
+       "x": "Deir sí go bhfaca sí an fógra.",
+       "why": "Chonaic becomes go bhfaca."
+      },
+      {
+       "en": "I think he got a letter from the council.",
+       "x": "Ceapaim go bhfuair sé litir ón gcomhairle.",
+       "alts": [
+        "Ceapaim go bhfuair sé litir ón chomhairle."
+       ],
+       "why": "Fuair becomes go bhfuair."
+      },
+      {
+       "en": "I know that they didn't go to the meeting.",
+       "x": "Tá a fhios agam nach ndeachaigh siad go dtí an cruinniú.",
+       "alts": [
+        "Tá a fhios agam nach ndeachaigh siad chuig an gcruinniú.",
+        "Tá a fhios agam nach ndeachaigh siad chuig an chruinniú."
+       ],
+       "why": "That they didn't go: nach ndeachaigh."
+      },
+      {
+       "en": "Did you enjoy the meal? Yes.",
+       "x": "Ar thaitin an béile leat? Thaitin.",
+       "alts": [
+        "Ar thaitin an béile libh? Thaitin."
+       ],
+       "why": "The answer repeats the verb."
+      },
+      {
+       "en": "I was at home last weekend.",
+       "x": "Bhí mé sa bhaile an deireadh seachtaine seo caite.",
+       "alts": [
+        "An deireadh seachtaine seo caite bhí mé sa bhaile."
+       ],
+       "why": "Last weekend: an deireadh seachtaine seo caite."
+      },
+      {
+       "en": "Weren't you at the meeting?",
+       "x": "Nach raibh tú ag an gcruinniú?",
+       "alts": [
+        "Nach raibh sibh ag an gcruinniú?",
+        "Nach raibh tú ag an chruinniú?",
+        "Nach raibh sibh ag an chruinniú?"
+       ],
+       "why": "Nach raibh tú means weren't you."
+      },
+      {
+       "en": "That's a pity.",
+       "x": "Is trua sin.",
+       "alts": [
+        "Is trua é sin.",
+        "Is mór an trua é sin.",
+        "Is mór an trua sin.",
+        "Nach mór an trua é sin!"
+       ],
+       "why": "Trua means a pity."
+      }
+     ]
+    }
    ]
   },
   {
@@ -294,85 +1273,287 @@
    "canDo": "talk about the family, count people to ten and react to news",
    "intro": "People have their own numbers, from duine (one) to deichniúr (ten). Use them alone or before a noun. With a noun, one is amháin.",
    "words": [
-    {"x": "aintín (f)", "en": "aunt"},
-    {"x": "uncail (m)", "en": "uncle"},
-    {"x": "col ceathrar (m)", "en": "cousin"},
-    {"x": "seanathair (m)", "en": "grandfather"},
-    {"x": "seanmháthair (f)", "en": "grandmother"},
-    {"x": "garmhac (m)", "en": "grandson"},
-    {"x": "gariníon (f)", "en": "granddaughter"},
-    {"x": "nia (m)", "en": "nephew"},
-    {"x": "neacht (f)", "en": "niece"},
-    {"x": "fear céile (m)", "en": "husband"},
-    {"x": "bean chéile (f)", "en": "wife"},
-    {"x": "tuismitheoir (m)", "en": "parent"},
-    {"x": "leanbh (m)", "en": "baby, child"},
-    {"x": "clann (f)", "en": "children (of a family)"},
-    {"x": "muintir (f)", "en": "family, people"},
-    {"x": "seisear", "en": "six people"}
+    {
+     "x": "aintín (f)",
+     "en": "aunt"
+    },
+    {
+     "x": "uncail (m)",
+     "en": "uncle"
+    },
+    {
+     "x": "col ceathrar (m)",
+     "en": "cousin"
+    },
+    {
+     "x": "seanathair (m)",
+     "en": "grandfather"
+    },
+    {
+     "x": "seanmháthair (f)",
+     "en": "grandmother"
+    },
+    {
+     "x": "garmhac (m)",
+     "en": "grandson"
+    },
+    {
+     "x": "gariníon (f)",
+     "en": "granddaughter"
+    },
+    {
+     "x": "nia (m)",
+     "en": "nephew"
+    },
+    {
+     "x": "neacht (f)",
+     "en": "niece"
+    },
+    {
+     "x": "fear céile (m)",
+     "en": "husband"
+    },
+    {
+     "x": "bean chéile (f)",
+     "en": "wife"
+    },
+    {
+     "x": "tuismitheoir (m)",
+     "en": "parent"
+    },
+    {
+     "x": "leanbh (m)",
+     "en": "baby, child"
+    },
+    {
+     "x": "clann (f)",
+     "en": "children (of a family)"
+    },
+    {
+     "x": "muintir (f)",
+     "en": "family, people"
+    },
+    {
+     "x": "seisear",
+     "en": "six people"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Counting people"},
-    {"t": "table", "head": ["Number", "Alone", "With a noun", "English"], "rows": [
-     ["1", "duine", "mac amháin", "one son"],
-     ["2", "beirt", "beirt pháistí", "two children"],
-     ["3", "triúr", "triúr iníonacha", "three daughters"],
-     ["4", "ceathrar", "ceathrar deirfiúracha", "four sisters"],
-     ["5", "cúigear", "cúigear cairde", "five friends"],
-     ["6", "seisear", "seisear mac", "six sons"],
-     ["7", "seachtar", "seachtar páistí", "seven children"],
-     ["8", "ochtar", "ochtar cailíní", "eight girls"],
-     ["9", "naonúr", "naonúr mac", "nine sons"],
-     ["10", "deichniúr", "deichniúr páistí", "ten children"]
-    ], "targetCols": [1, 2]},
-    {"t": "p", "html": "The noun is plural, but <i>mac</i>, <i>garmhac</i> and <i>fear</i> stay the same and <i>bean</i> becomes <i>ban</i>: <i>triúr mac, triúr fear, triúr ban</i>. <i>Beirt</i> puts séimhiú on a noun, but not on d, t or s: <i>beirt chairde, beirt deirfiúracha</i>. The other numbers change nothing."},
-    {"t": "h", "text": "How many?"},
-    {"t": "list", "items": [
-     "<i>Cé mhéad páiste atá agat? Triúr.</i>: How many children do you have? Three.",
-     "<i>Cé mhéad duine atá sa teaghlach? Seisear.</i>: How many people are in the family? Six.",
-     "<i>Tá ochtar sa teach.</i>: There are eight people in the house.",
-     "<i>Tá seachtar againn ann.</i>: There are seven of us.",
-     "<i>Tá duine acu i Londain, agus tá beirt acu anseo.</i>: One of them is in London, and two of them are here."
-    ]},
-    {"t": "h", "text": "My, his, her, our"},
-    {"t": "table", "head": ["my", "his", "her", "our"], "rows": [
-     ["m'aintín", "a aintín", "a haintín", "ár n-aintín"],
-     ["m'uncail", "a uncail", "a huncail", "ár n-uncail"],
-     ["mo sheanathair", "a sheanathair", "a seanathair", "ár seanathair"],
-     ["mo gharmhac", "a gharmhac", "a garmhac", "ár ngarmhac"],
-     ["mo chol ceathrar", "a chol ceathrar", "a col ceathrar", "ár gcol ceathrar"]
-    ], "targetCols": [0, 1, 2, 3]},
-    {"t": "list", "items": [
-     "<i>m'fhear céile</i>: my husband",
-     "<i>mo bhean chéile</i>: my wife",
-     "<i>mo mhuintir</i>: my family (parents and relatives)",
-     "<i>mo chlann</i>: my children"
-    ]},
-    {"t": "h", "text": "News"},
-    {"t": "list", "items": [
-     "<i>Phós Síle agus Pól.</i>: Síle and Pól got married.",
-     "<i>Scar siad.</i>: They separated.",
-     "<i>Bhog siad go Corcaigh.</i>: They moved to Cork.",
-     "<i>Rugadh mac dóibh.</i>: They had a son.",
-     "<i>Rugadh cailín beag do Mháire.</i>: Máire had a little girl.",
-     "<i>Fuair a sheanmháthair bás.</i>: His grandmother died."
-    ]},
-    {"t": "h", "text": "Asking and reacting"},
-    {"t": "list", "items": [
-     "<i>Conas atá do mhuintir?</i>: How is your family?",
-     "<i>Comhghairdeas!</i>: Congratulations!",
-     "<i>Tá áthas orm é sin a chloisteáil.</i>: I'm glad to hear that.",
-     "<i>Tá brón orm é sin a chloisteáil.</i>: I'm sorry to hear that.",
-     "<i>An fíor sin?</i>: Is that true?"
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Tá beirt mhac agus iníon amháin ag m'aintín.", "en": "My aunt has two sons and one daughter."},
-     {"x": "Tá a tuismitheoirí i nDoire, ach tá a clann i Meiriceá.", "en": "Her parents are in Derry, but her children are in America."},
-     {"x": "Chuala mé gur phós a nia agus gur rugadh leanbh dóibh.", "en": "I heard that her nephew married and that they had a baby."},
-     {"x": "Is dochtúir í mo neacht, agus is cócaire é a fear céile.", "en": "My niece is a doctor, and her husband is a cook."},
-     {"x": "Tá gariníon amháin ag mo sheanmháthair: mise.", "en": "My grandmother has one granddaughter: me."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>sé páistí</i> and <i>dhá chairde</i> are wrong: <i>seisear páistí, beirt chairde</i>.<br><i>Rugadh sí</i> is wrong for she was born: <i>Rugadh í</i>.<br><i>Phósaigh siad</i> is wrong: <i>Phós siad</i>."}
+    {
+     "t": "h",
+     "text": "Counting people"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Number",
+      "Alone",
+      "With a noun",
+      "English"
+     ],
+     "rows": [
+      [
+       "1",
+       "duine",
+       "mac amháin",
+       "one son"
+      ],
+      [
+       "2",
+       "beirt",
+       "beirt pháistí",
+       "two children"
+      ],
+      [
+       "3",
+       "triúr",
+       "triúr iníonacha",
+       "three daughters"
+      ],
+      [
+       "4",
+       "ceathrar",
+       "ceathrar deirfiúracha",
+       "four sisters"
+      ],
+      [
+       "5",
+       "cúigear",
+       "cúigear cairde",
+       "five friends"
+      ],
+      [
+       "6",
+       "seisear",
+       "seisear mac",
+       "six sons"
+      ],
+      [
+       "7",
+       "seachtar",
+       "seachtar páistí",
+       "seven children"
+      ],
+      [
+       "8",
+       "ochtar",
+       "ochtar cailíní",
+       "eight girls"
+      ],
+      [
+       "9",
+       "naonúr",
+       "naonúr mac",
+       "nine sons"
+      ],
+      [
+       "10",
+       "deichniúr",
+       "deichniúr páistí",
+       "ten children"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The noun is plural, but <i>mac</i>, <i>garmhac</i> and <i>fear</i> stay the same and <i>bean</i> becomes <i>ban</i>: <i>triúr mac, triúr fear, triúr ban</i>. <i>Beirt</i> puts séimhiú on a noun, but not on d, t or s: <i>beirt chairde, beirt deirfiúracha</i>. The other numbers change nothing."
+    },
+    {
+     "t": "h",
+     "text": "How many?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Cé mhéad páiste atá agat? Triúr.</i>: How many children do you have? Three.",
+      "<i>Cé mhéad duine atá sa teaghlach? Seisear.</i>: How many people are in the family? Six.",
+      "<i>Tá ochtar sa teach.</i>: There are eight people in the house.",
+      "<i>Tá seachtar againn ann.</i>: There are seven of us.",
+      "<i>Tá duine acu i Londain, agus tá beirt acu anseo.</i>: One of them is in London, and two of them are here."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "My, his, her, our"
+    },
+    {
+     "t": "table",
+     "head": [
+      "my",
+      "his",
+      "her",
+      "our"
+     ],
+     "rows": [
+      [
+       "m'aintín",
+       "a aintín",
+       "a haintín",
+       "ár n-aintín"
+      ],
+      [
+       "m'uncail",
+       "a uncail",
+       "a huncail",
+       "ár n-uncail"
+      ],
+      [
+       "mo sheanathair",
+       "a sheanathair",
+       "a seanathair",
+       "ár seanathair"
+      ],
+      [
+       "mo gharmhac",
+       "a gharmhac",
+       "a garmhac",
+       "ár ngarmhac"
+      ],
+      [
+       "mo chol ceathrar",
+       "a chol ceathrar",
+       "a col ceathrar",
+       "ár gcol ceathrar"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>m'fhear céile</i>: my husband",
+      "<i>mo bhean chéile</i>: my wife",
+      "<i>mo mhuintir</i>: my family (parents and relatives)",
+      "<i>mo chlann</i>: my children"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "News"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Phós Síle agus Pól.</i>: Síle and Pól got married.",
+      "<i>Scar siad.</i>: They separated.",
+      "<i>Bhog siad go Corcaigh.</i>: They moved to Cork.",
+      "<i>Rugadh mac dóibh.</i>: They had a son.",
+      "<i>Rugadh cailín beag do Mháire.</i>: Máire had a little girl.",
+      "<i>Fuair a sheanmháthair bás.</i>: His grandmother died."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Asking and reacting"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Conas atá do mhuintir?</i>: How is your family?",
+      "<i>Comhghairdeas!</i>: Congratulations!",
+      "<i>Tá áthas orm é sin a chloisteáil.</i>: I'm glad to hear that.",
+      "<i>Tá brón orm é sin a chloisteáil.</i>: I'm sorry to hear that.",
+      "<i>An fíor sin?</i>: Is that true?"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Tá beirt mhac agus iníon amháin ag m'aintín.",
+       "en": "My aunt has two sons and one daughter."
+      },
+      {
+       "x": "Tá a tuismitheoirí i nDoire, ach tá a clann i Meiriceá.",
+       "en": "Her parents are in Derry, but her children are in America."
+      },
+      {
+       "x": "Chuala mé gur phós a nia agus gur rugadh leanbh dóibh.",
+       "en": "I heard that her nephew married and that they had a baby."
+      },
+      {
+       "x": "Is dochtúir í mo neacht, agus is cócaire é a fear céile.",
+       "en": "My niece is a doctor, and her husband is a cook."
+      },
+      {
+       "x": "Tá gariníon amháin ag mo sheanmháthair: mise.",
+       "en": "My grandmother has one granddaughter: me."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>sé páistí</i> and <i>dhá chairde</i> are wrong: <i>seisear páistí, beirt chairde</i>.<br><i>Rugadh sí</i> is wrong for she was born: <i>Rugadh í</i>.<br><i>Phósaigh siad</i> is wrong: <i>Phós siad</i>."
+    }
    ],
    "rules": [
     "beirt, triúr, ceathrar, cúigear, seisear, seachtar, ochtar, naonúr, deichniúr",
@@ -382,57 +1563,369 @@
     "Rugadh mac dóibh. Rugadh í. Phós siad."
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "six children", "options": ["sé páistí", "seisear páistí", "seisear páiste"], "answer": 1, "why": "People have their own numbers: seisear."},
-     {"q": "two friends", "options": ["dhá chairde", "beirt cairde", "beirt chairde"], "answer": 2, "why": "Beirt puts séimhiú on cairde."},
-     {"q": "How many children do you have?", "options": ["Cé mhéad páiste atá agat?", "Cé mhéad páistí atá agat?", "Cé mhéad páiste tá agat?"], "answer": 0, "why": "Cé mhéad takes the singular, then atá."},
-     {"q": "Where are this person's children?", "x": "Tá mo mhuintir i gCorcaigh, ach tá mo chlann i Londain.", "options": ["in Cork", "in London", "in Cork and in London"], "answer": 1, "why": "Mo chlann: my children."},
-     {"q": "She was born in Galway.", "options": ["Rugadh sí i nGaillimh.", "Bhí sí rugadh i nGaillimh.", "Rugadh i nGaillimh í."], "answer": 2, "why": "Rugadh goes with mé, thú, é, í, iad."},
-     {"q": "They got married last year.", "options": ["Phós siad anuraidh.", "Phósaigh siad anuraidh.", "Bhí siad phós anuraidh."], "answer": 0, "why": "They got married: phós siad."},
-     {"q": "Her uncle is sick.", "options": ["Tá a uncail tinn.", "Tá a huncail tinn.", "Tá a n-uncail tinn."], "answer": 1, "why": "Her puts h before a vowel."},
-     {"q": "A friend tells you that she had a son last night. What do you say?", "options": ["Is trua sin.", "Nach mór an trua é!", "Comhghairdeas!"], "answer": 2, "why": "Congratulations: comhghairdeas."}
-    ]},
-    {"kind": "gap", "title": "How many people?", "help": "Write the number in brackets the way people are counted.", "items": [
-     {"q": "Tá ___ mac ag Síle. (6)", "x": "seisear", "en": "Síle has six sons.", "why": "Six people: seisear."},
-     {"q": "Tá ___ sa teach anois. (8)", "x": "ochtar", "en": "There are eight people in the house now.", "why": "Eight people: ochtar."},
-     {"q": "Tá ___ iníonacha acu. (3)", "x": "triúr", "en": "They have three daughters.", "why": "Three people: triúr."},
-     {"q": "Tháinig ___ chairde liom. (2)", "x": "beirt", "en": "Two friends came with me.", "why": "Two people: beirt."},
-     {"q": "Bhí ___ ag an gcruinniú. (10)", "x": "deichniúr", "en": "There were ten people at the meeting.", "why": "Ten people: deichniúr."},
-     {"q": "Tá ___ againn sa teaghlach. (7)", "x": "seachtar", "en": "There are seven of us in the family.", "why": "Seven people: seachtar."},
-     {"q": "Chonaic mé ___ páistí ar an trá. (9)", "x": "naonúr", "en": "I saw nine children on the beach.", "why": "Nine people: naonúr."},
-     {"q": "Tá triúr mac aici, agus tá ___ acu i Meiriceá. (1)", "x": "duine", "en": "She has three sons, and one of them is in America.", "why": "One person: duine."}
-    ]},
-    {"kind": "gap", "title": "The family", "help": "Put the words in brackets into Irish.", "items": [
-     {"q": "Is múinteoir í ___. (my aunt)", "x": "m'aintín", "en": "My aunt is a teacher.", "why": "Mo is m' before a vowel."},
-     {"q": "Fuair ___ bás fadó. (her grandfather)", "x": "a seanathair", "en": "Her grandfather died long ago.", "why": "Her: no change."},
-     {"q": "Bhog ___ go Londain. (his uncle)", "x": "a uncail", "en": "His uncle moved to London.", "why": "His: no change before a vowel."},
-     {"q": "Tá ___ ag obair san ospidéal. (my wife)", "x": "mo bhean chéile", "alts": ["mo bhean"], "en": "My wife is working in the hospital.", "why": "Mo puts séimhiú on bean."},
-     {"q": "Is as Corcaigh ___. (our grandmother)", "x": "ár seanmháthair", "en": "Our grandmother is from Cork.", "why": "Ár doesn't change s."},
-     {"q": "Tá ___ trí bliana d'aois. (her grandson)", "x": "a garmhac", "en": "Her grandson is three years old.", "why": "Her: no change."},
-     {"q": "Conas atá ___? (your parents and relatives)", "x": "do mhuintir", "alts": ["bhur muintir"], "en": "How is your family?", "why": "Parents and relatives: muintir."},
-     {"q": "Tá ___ ag teacht abhaile. (my husband)", "x": "m'fhear céile", "alts": ["m'fhear"], "en": "My husband is coming home.", "why": "Mo is m' before fh."},
-     {"q": "Is garda é ___. (their cousin)", "x": "a gcol ceathrar", "en": "Their cousin is a guard.", "why": "Their puts urú on col."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "How many people are in the family?", "x": "Cé mhéad duine atá sa teaghlach?", "alts": ["Cé mhéad atá sa teaghlach?", "Cá mhéad duine atá sa teaghlach?", "Cé mhéid duine atá sa teaghlach?", "Cé mhéad duine atá sa chlann?"], "why": "Cé mhéad takes the singular: duine."},
-     {"en": "There are seven of us.", "x": "Tá seachtar againn ann.", "alts": ["Tá seachtar againn.", "Seachtar againn atá ann."], "why": "Seven people: seachtar."},
-     {"en": "She has three sons and two daughters.", "x": "Tá triúr mac agus beirt iníonacha aici.", "alts": ["Tá triúr mac aici agus beirt iníonacha.", "Tá triúr mac agus beirt iníon aici."], "why": "Triúr mac, beirt iníonacha."},
-     {"en": "My grandmother died long ago.", "x": "Fuair mo sheanmháthair bás fadó.", "alts": ["Fuair mo mhamó bás fadó.", "Fuair mo sheanmháthair bás i bhfad ó shin.", "Fadó fuair mo sheanmháthair bás."], "why": "To die: bás after the person."},
-     {"en": "My cousin married last year.", "x": "Phós mo chol ceathrar anuraidh.", "alts": ["Anuraidh phós mo chol ceathrar."], "why": "Mo puts séimhiú on col."},
-     {"en": "They had a son.", "x": "Rugadh mac dóibh.", "alts": ["Bhí mac acu."], "why": "A son was born to them."},
-     {"en": "Congratulations! I'm glad to hear that.", "x": "Comhghairdeas! Tá áthas orm é sin a chloisteáil.", "alts": ["Comhghairdeas! Tá áthas orm sin a chloisteáil.", "Comhghairdeachas! Tá áthas orm é sin a chloisteáil.", "Comhghairdeas leat! Tá áthas orm é sin a chloisteáil."], "why": "Joy is on you: tá áthas orm."},
-     {"en": "How is your family?", "x": "Conas atá do mhuintir?", "alts": ["Conas atá do theaghlach?", "Conas tá do mhuintir?", "Conas atá an teaghlach?", "Conas atá bhur muintir?", "Conas atá an mhuintir?", "Cén chaoi a bhfuil do mhuintir?", "Cad é mar atá do mhuintir?", "Conas atá an chlann?", "Conas atá do chlann?"], "why": "Family in this question: muintir."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Níor d'ól mé an fíon.", "x": "Níor ól mé an fíon.", "en": "I didn't drink the wine.", "why": "No d' after níor."},
-     {"bad": "An chonaic tú an scannán?", "x": "An bhfaca tú an scannán?", "en": "Did you see the film?", "why": "After an: bhfaca."},
-     {"bad": "Ceapaim tá an fheoil blasta.", "x": "Ceapaim go bhfuil an fheoil blasta.", "en": "I think the meat is tasty.", "why": "Go can't be left out."},
-     {"bad": "Sílim go bhfuil sí amhránaí maith.", "x": "Sílim gur amhránaí maith í.", "alts": ["Sílim go bhfuil sí ina hamhránaí maith."], "en": "I think she's a good singer.", "why": "A noun goes with is: gur."},
-     {"bad": "Is as Gaillimh mo athair.", "x": "Is as Gaillimh m'athair.", "alts": ["Is as Gaillimh do m'athair."], "en": "My father is from Galway.", "why": "Mo is m' before a vowel."},
-     {"bad": "Tá bhur teach go hálainn.", "x": "Tá bhur dteach go hálainn.", "en": "Your house is lovely.", "why": "Bhur puts urú on teach."},
-     {"bad": "Deir siad go tiocfaidh siad anocht.", "x": "Deir siad go dtiocfaidh siad anocht.", "en": "They say that they will come tonight.", "why": "Go puts urú on t."},
-     {"bad": "Is maith mise an clár, ach ní maith leatsa é.", "x": "Is maith liomsa an clár, ach ní maith leatsa é.", "alts": ["Is maith liom an clár, ach ní maith leatsa é."], "en": "I like the programme, but you don't.", "why": "Liking goes with le: liomsa."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "six children",
+       "options": [
+        "sé páistí",
+        "seisear páistí",
+        "seisear páiste"
+       ],
+       "answer": 1,
+       "why": "People have their own numbers: seisear."
+      },
+      {
+       "q": "two friends",
+       "options": [
+        "dhá chairde",
+        "beirt cairde",
+        "beirt chairde"
+       ],
+       "answer": 2,
+       "why": "Beirt puts séimhiú on cairde."
+      },
+      {
+       "q": "How many children do you have?",
+       "options": [
+        "Cé mhéad páiste atá agat?",
+        "Cé mhéad páistí atá agat?",
+        "Cé mhéad páiste tá agat?"
+       ],
+       "answer": 0,
+       "why": "Cé mhéad takes the singular, then atá."
+      },
+      {
+       "q": "Where are this person's children?",
+       "x": "Tá mo mhuintir i gCorcaigh, ach tá mo chlann i Londain.",
+       "options": [
+        "in Cork",
+        "in London",
+        "in Cork and in London"
+       ],
+       "answer": 1,
+       "why": "Mo chlann means my children."
+      },
+      {
+       "q": "She was born in Galway.",
+       "options": [
+        "Rugadh sí i nGaillimh.",
+        "Bhí sí rugadh i nGaillimh.",
+        "Rugadh i nGaillimh í."
+       ],
+       "answer": 2,
+       "why": "Rugadh goes with mé, thú, é, í, iad."
+      },
+      {
+       "q": "They got married last year.",
+       "options": [
+        "Phós siad anuraidh.",
+        "Phósaigh siad anuraidh.",
+        "Bhí siad phós anuraidh."
+       ],
+       "answer": 0,
+       "why": "Phós siad means they got married."
+      },
+      {
+       "q": "Her uncle is sick.",
+       "options": [
+        "Tá a uncail tinn.",
+        "Tá a huncail tinn.",
+        "Tá a n-uncail tinn."
+       ],
+       "answer": 1,
+       "why": "Her puts h before a vowel."
+      },
+      {
+       "q": "A friend tells you that she had a son last night. What do you say?",
+       "options": [
+        "Is trua sin.",
+        "Nach mór an trua é!",
+        "Comhghairdeas!"
+       ],
+       "answer": 2,
+       "why": "Comhghairdeas means congratulations."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "How many people?",
+     "help": "Write the number in brackets the way people are counted.",
+     "items": [
+      {
+       "q": "Tá ___ mac ag Síle. (6)",
+       "x": "seisear",
+       "en": "Síle has six sons.",
+       "why": "Seisear means six people."
+      },
+      {
+       "q": "Tá ___ sa teach anois. (8)",
+       "x": "ochtar",
+       "en": "There are eight people in the house now.",
+       "why": "Ochtar means eight people."
+      },
+      {
+       "q": "Tá ___ iníonacha acu. (3)",
+       "x": "triúr",
+       "en": "They have three daughters.",
+       "why": "Triúr means three people."
+      },
+      {
+       "q": "Tháinig ___ chairde liom. (2)",
+       "x": "beirt",
+       "en": "Two friends came with me.",
+       "why": "Beirt means two people."
+      },
+      {
+       "q": "Bhí ___ ag an gcruinniú. (10)",
+       "x": "deichniúr",
+       "en": "There were ten people at the meeting.",
+       "why": "Deichniúr means ten people."
+      },
+      {
+       "q": "Tá ___ againn sa teaghlach. (7)",
+       "x": "seachtar",
+       "en": "There are seven of us in the family.",
+       "why": "Seachtar means seven people."
+      },
+      {
+       "q": "Chonaic mé ___ páistí ar an trá. (9)",
+       "x": "naonúr",
+       "en": "I saw nine children on the beach.",
+       "why": "Naonúr means nine people."
+      },
+      {
+       "q": "Tá triúr mac aici, agus tá ___ acu i Meiriceá. (1)",
+       "x": "duine",
+       "en": "She has three sons, and one of them is in America.",
+       "why": "For one person, use duine."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The family",
+     "help": "Put the words in brackets into Irish.",
+     "items": [
+      {
+       "q": "Is múinteoir í ___. (my aunt)",
+       "x": "m'aintín",
+       "en": "My aunt is a teacher.",
+       "why": "Mo is m' before a vowel."
+      },
+      {
+       "q": "Fuair ___ bás fadó. (her grandfather)",
+       "x": "a seanathair",
+       "en": "Her grandfather died long ago.",
+       "why": "With her there is no change."
+      },
+      {
+       "q": "Bhog ___ go Londain. (his uncle)",
+       "x": "a uncail",
+       "en": "His uncle moved to London.",
+       "why": "His: no change before a vowel."
+      },
+      {
+       "q": "Tá ___ ag obair san ospidéal. (my wife)",
+       "x": "mo bhean chéile",
+       "alts": [
+        "mo bhean"
+       ],
+       "en": "My wife is working in the hospital.",
+       "why": "Mo puts séimhiú on bean."
+      },
+      {
+       "q": "Is as Corcaigh ___. (our grandmother)",
+       "x": "ár seanmháthair",
+       "en": "Our grandmother is from Cork.",
+       "why": "Ár doesn't change s."
+      },
+      {
+       "q": "Tá ___ trí bliana d'aois. (her grandson)",
+       "x": "a garmhac",
+       "en": "Her grandson is three years old.",
+       "why": "With her there is no change."
+      },
+      {
+       "q": "Conas atá ___? (your parents and relatives)",
+       "x": "do mhuintir",
+       "alts": [
+        "bhur muintir"
+       ],
+       "en": "How is your family?",
+       "why": "Muintir means parents and relatives."
+      },
+      {
+       "q": "Tá ___ ag teacht abhaile. (my husband)",
+       "x": "m'fhear céile",
+       "alts": [
+        "m'fhear"
+       ],
+       "en": "My husband is coming home.",
+       "why": "Mo is m' before fh."
+      },
+      {
+       "q": "Is garda é ___. (their cousin)",
+       "x": "a gcol ceathrar",
+       "en": "Their cousin is a guard.",
+       "why": "Their puts urú on col."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "How many people are in the family?",
+       "x": "Cé mhéad duine atá sa teaghlach?",
+       "alts": [
+        "Cé mhéad atá sa teaghlach?",
+        "Cá mhéad duine atá sa teaghlach?",
+        "Cé mhéid duine atá sa teaghlach?",
+        "Cé mhéad duine atá sa chlann?"
+       ],
+       "why": "Cé mhéad takes the singular: duine."
+      },
+      {
+       "en": "There are seven of us.",
+       "x": "Tá seachtar againn ann.",
+       "alts": [
+        "Tá seachtar againn.",
+        "Seachtar againn atá ann."
+       ],
+       "why": "Seachtar means seven people."
+      },
+      {
+       "en": "She has three sons and two daughters.",
+       "x": "Tá triúr mac agus beirt iníonacha aici.",
+       "alts": [
+        "Tá triúr mac aici agus beirt iníonacha.",
+        "Tá triúr mac agus beirt iníon aici."
+       ],
+       "why": "Triúr mac, beirt iníonacha."
+      },
+      {
+       "en": "My grandmother died long ago.",
+       "x": "Fuair mo sheanmháthair bás fadó.",
+       "alts": [
+        "Fuair mo mhamó bás fadó.",
+        "Fuair mo sheanmháthair bás i bhfad ó shin.",
+        "Fadó fuair mo sheanmháthair bás."
+       ],
+       "why": "To die: bás after the person."
+      },
+      {
+       "en": "My cousin married last year.",
+       "x": "Phós mo chol ceathrar anuraidh.",
+       "alts": [
+        "Anuraidh phós mo chol ceathrar."
+       ],
+       "why": "Mo puts séimhiú on col."
+      },
+      {
+       "en": "They had a son.",
+       "x": "Rugadh mac dóibh.",
+       "alts": [
+        "Bhí mac acu."
+       ],
+       "why": "A son was born to them."
+      },
+      {
+       "en": "Congratulations! I'm glad to hear that.",
+       "x": "Comhghairdeas! Tá áthas orm é sin a chloisteáil.",
+       "alts": [
+        "Comhghairdeas! Tá áthas orm sin a chloisteáil.",
+        "Comhghairdeachas! Tá áthas orm é sin a chloisteáil.",
+        "Comhghairdeas leat! Tá áthas orm é sin a chloisteáil."
+       ],
+       "why": "Joy is on you: tá áthas orm."
+      },
+      {
+       "en": "How is your family?",
+       "x": "Conas atá do mhuintir?",
+       "alts": [
+        "Conas atá do theaghlach?",
+        "Conas tá do mhuintir?",
+        "Conas atá an teaghlach?",
+        "Conas atá bhur muintir?",
+        "Conas atá an mhuintir?",
+        "Cén chaoi a bhfuil do mhuintir?",
+        "Cad é mar atá do mhuintir?",
+        "Conas atá an chlann?",
+        "Conas atá do chlann?"
+       ],
+       "why": "For family in this question, use muintir."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "Níor d'ól mé an fíon.",
+       "x": "Níor ól mé an fíon.",
+       "en": "I didn't drink the wine.",
+       "why": "No d' after níor."
+      },
+      {
+       "bad": "An chonaic tú an scannán?",
+       "x": "An bhfaca tú an scannán?",
+       "en": "Did you see the film?",
+       "why": "After an comes bhfaca."
+      },
+      {
+       "bad": "Ceapaim tá an fheoil blasta.",
+       "x": "Ceapaim go bhfuil an fheoil blasta.",
+       "en": "I think the meat is tasty.",
+       "why": "Go can't be left out."
+      },
+      {
+       "bad": "Sílim go bhfuil sí amhránaí maith.",
+       "x": "Sílim gur amhránaí maith í.",
+       "alts": [
+        "Sílim go bhfuil sí ina hamhránaí maith."
+       ],
+       "en": "I think she's a good singer.",
+       "why": "A noun goes with is: gur."
+      },
+      {
+       "bad": "Is as Gaillimh mo athair.",
+       "x": "Is as Gaillimh m'athair.",
+       "alts": [
+        "Is as Gaillimh do m'athair."
+       ],
+       "en": "My father is from Galway.",
+       "why": "Mo is m' before a vowel."
+      },
+      {
+       "bad": "Tá bhur teach go hálainn.",
+       "x": "Tá bhur dteach go hálainn.",
+       "en": "Your house is lovely.",
+       "why": "Bhur puts urú on teach."
+      },
+      {
+       "bad": "Deir siad go tiocfaidh siad anocht.",
+       "x": "Deir siad go dtiocfaidh siad anocht.",
+       "en": "They say that they will come tonight.",
+       "why": "Go puts urú on t."
+      },
+      {
+       "bad": "Is maith mise an clár, ach ní maith leatsa é.",
+       "x": "Is maith liomsa an clár, ach ní maith leatsa é.",
+       "alts": [
+        "Is maith liom an clár, ach ní maith leatsa é."
+       ],
+       "en": "I like the programme, but you don't.",
+       "why": "Liking goes with le: liomsa."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -443,77 +1936,330 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "An tseachtain sin bhí ráfla nua ar an mbus gach lá.", "en": "That week there was a new rumour on the bus every day."},
-     {"x": "Dé Luain bhí gach duine ag caint faoin mbanc.", "en": "On Monday everyone was talking about the bank.", "s": "Eoin"},
-     {"x": "Deir siad go bhfuil sé ag dúnadh.", "en": "They say that it's closing.", "s": "Eoin"},
-     {"x": "Dé Máirt bhí siad ag caint faoin scoil.", "en": "On Tuesday they were talking about the school.", "s": "Eoin"},
-     {"x": "Agus inniu?", "en": "And today?", "s": "Nina"},
-     {"x": "Inniu deirtear go bhfuil an leabharlann ag dúnadh.", "en": "Today it is said that the library is closing.", "s": "Eoin"},
-     {"x": "D'fhéach Nina air.", "en": "Nina looked at him."},
-     {"x": "Cé a dúirt leat é?", "en": "Who told you?", "s": "Nina"},
-     {"x": "Seán.", "en": "Seán.", "s": "Eoin"},
-     {"x": "Chuala mise é ó fhear sa chaife.", "en": "I heard it from a man in the café.", "s": "Seán"},
-     {"x": "Chuala seisean é óna chol ceathrar, agus bíonn scéal nua ag a chol ceathrar gach lá.", "en": "He heard it from his cousin, and his cousin has a new story every day.", "s": "Seán"},
-     {"x": "Chuir Nina ceist ar Mháire.", "en": "Nina asked Máire."},
-     {"x": "An bhfuil an leabharlann ag dúnadh?", "en": "Is the library closing?", "s": "Nina"},
-     {"x": "Bíonn an ghaoth ag caint i gcónaí sa bhaile seo, a Nina.", "en": "The wind is always talking in this town, Nina.", "s": "Máire"},
-     {"x": "Ach níor fhreagair sí an cheist.", "en": "But she did not answer the question."}
+     {
+      "x": "An tseachtain sin bhí ráfla nua ar an mbus gach lá.",
+      "en": "That week there was a new rumour on the bus every day."
+     },
+     {
+      "x": "Dé Luain bhí gach duine ag caint faoin mbanc.",
+      "en": "On Monday everyone was talking about the bank.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Deir siad go bhfuil sé ag dúnadh.",
+      "en": "They say that it's closing.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Dé Máirt bhí siad ag caint faoin scoil.",
+      "en": "On Tuesday they were talking about the school.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Agus inniu?",
+      "en": "And today?",
+      "s": "Nina"
+     },
+     {
+      "x": "Inniu deirtear go bhfuil an leabharlann ag dúnadh.",
+      "en": "Today it is said that the library is closing.",
+      "s": "Eoin"
+     },
+     {
+      "x": "D'fhéach Nina air.",
+      "en": "Nina looked at him."
+     },
+     {
+      "x": "Cé a dúirt leat é?",
+      "en": "Who told you?",
+      "s": "Nina"
+     },
+     {
+      "x": "Seán.",
+      "en": "Seán.",
+      "s": "Eoin"
+     },
+     {
+      "x": "Chuala mise é ó fhear sa chaife.",
+      "en": "I heard it from a man in the café.",
+      "s": "Seán"
+     },
+     {
+      "x": "Chuala seisean é óna chol ceathrar, agus bíonn scéal nua ag a chol ceathrar gach lá.",
+      "en": "He heard it from his cousin, and his cousin has a new story every day.",
+      "s": "Seán"
+     },
+     {
+      "x": "Chuir Nina ceist ar Mháire.",
+      "en": "Nina asked Máire."
+     },
+     {
+      "x": "An bhfuil an leabharlann ag dúnadh?",
+      "en": "Is the library closing?",
+      "s": "Nina"
+     },
+     {
+      "x": "Bíonn an ghaoth ag caint i gcónaí sa bhaile seo, a Nina.",
+      "en": "The wind is always talking in this town, Nina.",
+      "s": "Máire"
+     },
+     {
+      "x": "Ach níor fhreagair sí an cheist.",
+      "en": "But she did not answer the question."
+     }
     ],
     [
-     {"x": "An oíche sin bhí Nóra agus Liam sa chistin, agus bhí an litir ón mballa ar an mbord.", "en": "That night Nóra and Liam were in the kitchen, and the letter from the wall was on the table."},
-     {"x": "Is cuimhin liom rud amháin.", "en": "I remember one thing.", "s": "Nóra"},
-     {"x": "Bhí daoine ina gcónaí thuas staighre sa teach buí.", "en": "There were people living upstairs in the yellow house.", "s": "Nóra"},
-     {"x": "Cathain?", "en": "When?", "s": "Liam"},
-     {"x": "Fadó. Bhí mise beag, agus ní raibh tusa ann fós.", "en": "Long ago. I was small, and you weren't there yet.", "s": "Nóra"},
-     {"x": "Bhí m'athair ag obair sa cheardlann thíos staighre, agus bhí na seomraí thuas ar cíos.", "en": "My father worked in the workshop downstairs, and the rooms above were rented.", "s": "Nóra"},
-     {"x": "Cé hiad na daoine sin?", "en": "Who were those people?", "s": "Liam"},
-     {"x": "Bean óg, is dóigh liom. Agus garda, b'fhéidir.", "en": "A young woman, I think. And a guard, perhaps.", "s": "Nóra"},
-     {"x": "Níor inis sé an scéal sin domsa riamh.", "en": "He never told me that story.", "s": "Liam"},
-     {"x": "Níor labhair sé faoi riamh, agus níor chuir mise ceist air.", "en": "He never spoke about it, and I didn't ask him.", "s": "Nóra"},
-     {"x": "Fuair Peadar, a n-athair, bás fiche bliain ó shin.", "en": "Peadar, their father, died twenty years ago."},
-     {"x": "D'fhéach Liam ar an litir, agus ní dúirt sé focal.", "en": "Liam looked at the letter, and he did not say a word."}
+     {
+      "x": "An oíche sin bhí Nóra agus Liam sa chistin, agus bhí an litir ón mballa ar an mbord.",
+      "en": "That night Nóra and Liam were in the kitchen, and the letter from the wall was on the table."
+     },
+     {
+      "x": "Is cuimhin liom rud amháin.",
+      "en": "I remember one thing.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Bhí daoine ina gcónaí thuas staighre sa teach buí.",
+      "en": "There were people living upstairs in the yellow house.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Cathain?",
+      "en": "When?",
+      "s": "Liam"
+     },
+     {
+      "x": "Fadó. Bhí mise beag, agus ní raibh tusa ann fós.",
+      "en": "Long ago. I was small, and you weren't there yet.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Bhí m'athair ag obair sa cheardlann thíos staighre, agus bhí na seomraí thuas ar cíos.",
+      "en": "My father worked in the workshop downstairs, and the rooms above were rented.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Cé hiad na daoine sin?",
+      "en": "Who were those people?",
+      "s": "Liam"
+     },
+     {
+      "x": "Bean óg, is dóigh liom. Agus garda, b'fhéidir.",
+      "en": "A young woman, I think. And a guard, perhaps.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Níor inis sé an scéal sin domsa riamh.",
+      "en": "He never told me that story.",
+      "s": "Liam"
+     },
+     {
+      "x": "Níor labhair sé faoi riamh, agus níor chuir mise ceist air.",
+      "en": "He never spoke about it, and I didn't ask him.",
+      "s": "Nóra"
+     },
+     {
+      "x": "Fuair Peadar, a n-athair, bás fiche bliain ó shin.",
+      "en": "Peadar, their father, died twenty years ago."
+     },
+     {
+      "x": "D'fhéach Liam ar an litir, agus ní dúirt sé focal.",
+      "en": "Liam looked at the letter, and he did not say a word."
+     }
     ],
     [
-     {"x": "Dé hAoine bhí seachtar sa leabharlann, agus bhí gach duine ag caint faoin ráfla.", "en": "On Friday there were seven people in the library, and everyone was talking about the rumour."},
-     {"x": "Go tobann labhair Róisín os ard.", "en": "Suddenly Róisín spoke out loud."},
-     {"x": "A Mháire, cad a bhí sa litir ón gcomhairle?", "en": "Máire, what was in the letter from the council?", "s": "Róisín"},
-     {"x": "Cén litir?", "en": "What letter?", "s": "Nina"},
-     {"x": "Chonaic mé í. Shíl mé go bhfaca gach duine í.", "en": "I saw it. I thought that everyone saw it.", "s": "Róisín"},
-     {"x": "Bhí an leabharlann an-chiúin.", "en": "The library was very quiet."},
-     {"x": "Chuir Máire a lámh ina póca, agus bhí an litir ann fós.", "en": "Máire put her hand in her pocket, and the letter was still there."},
-     {"x": "Thóg sí amach í, d'oscail sí í, agus léigh sí:", "en": "She took it out, she opened it, and she read:"},
-     {"x": "A Mháire, a chara, bhí cruinniú ag an gcomhairle Dé Máirt.", "en": "Dear Máire, the council had a meeting on Tuesday.", "s": "Máire"},
-     {"x": "Dúnfaidh an leabharlann an lá deireanach de Dheireadh Fómhair.", "en": "The library will close on the last day of October.", "s": "Máire"},
-     {"x": "Níor labhair aon duine.", "en": "Nobody spoke."},
-     {"x": "Is bean chiúin í Nóra.", "en": "Nóra is a quiet woman."},
-     {"x": "Ach labhair sí anois, agus chuala gach duine í.", "en": "But she spoke now, and everyone heard her."},
-     {"x": "Ní dhúnfaidh.", "en": "No, it won't.", "s": "Nóra"}
+     {
+      "x": "Dé hAoine bhí seachtar sa leabharlann, agus bhí gach duine ag caint faoin ráfla.",
+      "en": "On Friday there were seven people in the library, and everyone was talking about the rumour."
+     },
+     {
+      "x": "Go tobann labhair Róisín os ard.",
+      "en": "Suddenly Róisín spoke out loud."
+     },
+     {
+      "x": "A Mháire, cad a bhí sa litir ón gcomhairle?",
+      "en": "Máire, what was in the letter from the council?",
+      "s": "Róisín"
+     },
+     {
+      "x": "Cén litir?",
+      "en": "What letter?",
+      "s": "Nina"
+     },
+     {
+      "x": "Chonaic mé í. Shíl mé go bhfaca gach duine í.",
+      "en": "I saw it. I thought that everyone saw it.",
+      "s": "Róisín"
+     },
+     {
+      "x": "Bhí an leabharlann an-chiúin.",
+      "en": "The library was very quiet."
+     },
+     {
+      "x": "Chuir Máire a lámh ina póca, agus bhí an litir ann fós.",
+      "en": "Máire put her hand in her pocket, and the letter was still there."
+     },
+     {
+      "x": "Thóg sí amach í, d'oscail sí í, agus léigh sí:",
+      "en": "She took it out, she opened it, and she read:"
+     },
+     {
+      "x": "A Mháire, a chara, bhí cruinniú ag an gcomhairle Dé Máirt.",
+      "en": "Dear Máire, the council had a meeting on Tuesday.",
+      "s": "Máire"
+     },
+     {
+      "x": "Dúnfaidh an leabharlann an lá deireanach de Dheireadh Fómhair.",
+      "en": "The library will close on the last day of October.",
+      "s": "Máire"
+     },
+     {
+      "x": "Níor labhair aon duine.",
+      "en": "Nobody spoke."
+     },
+     {
+      "x": "Is bean chiúin í Nóra.",
+      "en": "Nóra is a quiet woman."
+     },
+     {
+      "x": "Ach labhair sí anois, agus chuala gach duine í.",
+      "en": "But she spoke now, and everyone heard her."
+     },
+     {
+      "x": "Ní dhúnfaidh.",
+      "en": "No, it won't.",
+      "s": "Nóra"
+     }
     ]
    ],
    "gloss": [
-    {"x": "gaoth, an ghaoth", "en": "wind, the wind"},
-    {"x": "ag dúnadh", "en": "closing"},
-    {"x": "óna", "en": "from his"},
-    {"x": "chuir sí ceist ar", "en": "she asked"},
-    {"x": "is cuimhin liom", "en": "I remember"},
-    {"x": "thuas staighre, thíos staighre", "en": "upstairs, downstairs"},
-    {"x": "thuas", "en": "above"},
-    {"x": "ceardlann", "en": "workshop"},
-    {"x": "ar cíos", "en": "rented"},
-    {"x": "os ard", "en": "out loud"},
-    {"x": "ina póca", "en": "in her pocket"},
-    {"x": "garda", "en": "guard, policeman"},
-    {"x": "deireanach", "en": "last"},
-    {"x": "Deireadh Fómhair", "en": "October"}
+    {
+     "x": "gaoth, an ghaoth",
+     "en": "wind, the wind"
+    },
+    {
+     "x": "ag dúnadh",
+     "en": "closing"
+    },
+    {
+     "x": "óna",
+     "en": "from his"
+    },
+    {
+     "x": "chuir sí ceist ar",
+     "en": "she asked"
+    },
+    {
+     "x": "is cuimhin liom",
+     "en": "I remember"
+    },
+    {
+     "x": "thuas staighre, thíos staighre",
+     "en": "upstairs, downstairs"
+    },
+    {
+     "x": "thuas",
+     "en": "above"
+    },
+    {
+     "x": "ceardlann",
+     "en": "workshop"
+    },
+    {
+     "x": "ar cíos",
+     "en": "rented"
+    },
+    {
+     "x": "os ard",
+     "en": "out loud"
+    },
+    {
+     "x": "ina póca",
+     "en": "in her pocket"
+    },
+    {
+     "x": "garda",
+     "en": "guard, policeman"
+    },
+    {
+     "x": "deireanach",
+     "en": "last"
+    },
+    {
+     "x": "Deireadh Fómhair",
+     "en": "October"
+    }
    ],
    "questions": [
-    {"q": "Which rumour was on the bus on Tuesday?", "options": ["the one about the bank", "the one about the school", "the one about the library"], "answer": 1},
-    {"q": "Who told Seán about the library?", "options": ["a man in the café", "Eoin, on the bus", "his cousin in Galway"], "answer": 0},
-    {"q": "What did Máire answer when Nina asked her?", "options": ["that it was true", "that it was only a rumour", "neither yes nor no"], "answer": 2},
-    {"q": "What was upstairs in the yellow house long ago?", "options": ["Peadar's workshop", "rented rooms", "a school"], "answer": 1},
-    {"q": "Why does Liam not know about the people upstairs?", "options": ["his father never told him", "he was in America then", "he didn't listen to his father"], "answer": 0},
-    {"q": "What did Róisín think about the letter?", "options": ["that Máire lost it", "that it was for Nóra", "that everyone saw it"], "answer": 2},
-    {"q": "In English: when will the library close?", "accept": ["the last day of October", "on the last day of October", "31 October", "October 31", "the 31st of October", "at the end of October", "last day of October", "Halloween", "October 31st", "31st October"]}
+    {
+     "q": "Which rumour was on the bus on Tuesday?",
+     "options": [
+      "the one about the bank",
+      "the one about the school",
+      "the one about the library"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who told Seán about the library?",
+     "options": [
+      "a man in the café",
+      "Eoin, on the bus",
+      "his cousin in Galway"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Máire answer when Nina asked her?",
+     "options": [
+      "that it was true",
+      "that it was only a rumour",
+      "neither yes nor no"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was upstairs in the yellow house long ago?",
+     "options": [
+      "Peadar's workshop",
+      "rented rooms",
+      "a school"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why does Liam not know about the people upstairs?",
+     "options": [
+      "his father never told him",
+      "he was in America then",
+      "he didn't listen to his father"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did Róisín think about the letter?",
+     "options": [
+      "that Máire lost it",
+      "that it was for Nóra",
+      "that everyone saw it"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In English: when will the library close?",
+     "accept": [
+      "the last day of October",
+      "on the last day of October",
+      "31 October",
+      "October 31",
+      "the 31st of October",
+      "at the end of October",
+      "last day of October",
+      "Halloween",
+      "October 31st",
+      "31st October"
+     ]
+    }
    ]
   }
  ],
@@ -524,46 +2270,155 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "A Eoin, a chara,", "en": "Dear Eoin,"},
-     {"x": "Conas atá tú, agus conas atá Róisín?", "en": "How are you, and how is Róisín?"},
-     {"x": "Níor scríobh mé anuraidh, ach tá scéala agam duit anois!", "en": "I didn't write last year, but I have news for you now!"}
+     {
+      "x": "A Eoin, a chara,",
+      "en": "Dear Eoin,"
+     },
+     {
+      "x": "Conas atá tú, agus conas atá Róisín?",
+      "en": "How are you, and how is Róisín?"
+     },
+     {
+      "x": "Níor scríobh mé anuraidh, ach tá scéala agam duit anois!",
+      "en": "I didn't write last year, but I have news for you now!"
+     }
     ],
     [
-     {"x": "Phós mo dheartháir Colm an deireadh seachtaine seo caite.", "en": "My brother Colm got married last weekend."},
-     {"x": "Is dochtúir í a bhean chéile, agus is as Doire í.", "en": "His wife is a doctor, and she's from Derry."},
-     {"x": "Bhí an aimsir fliuch, ach thaitin an lá le gach duine.", "en": "The weather was wet, but everyone enjoyed the day."},
-     {"x": "Chaill Uncail Pádraig a hata, agus bhris a gharmhac fuinneog sa bhialann.", "en": "Uncle Pádraig lost his hat, and his grandson broke a window in the restaurant."}
+     {
+      "x": "Phós mo dheartháir Colm an deireadh seachtaine seo caite.",
+      "en": "My brother Colm got married last weekend."
+     },
+     {
+      "x": "Is dochtúir í a bhean chéile, agus is as Doire í.",
+      "en": "His wife is a doctor, and she's from Derry."
+     },
+     {
+      "x": "Bhí an aimsir fliuch, ach thaitin an lá le gach duine.",
+      "en": "The weather was wet, but everyone enjoyed the day."
+     },
+     {
+      "x": "Chaill Uncail Pádraig a hata, agus bhris a gharmhac fuinneog sa bhialann.",
+      "en": "Uncle Pádraig lost his hat, and his grandson broke a window in the restaurant."
+     }
     ],
     [
-     {"x": "Ar chuala tú go raibh mo dheirfiúr Síle san ospidéal?", "en": "Did you hear that my sister Síle was in hospital?"},
-     {"x": "Rugadh cailín beag di Dé Luain, an séú lá d'Iúil.", "en": "She had a little girl on Monday, the sixth of July."},
-     {"x": "Áine is ainm di.", "en": "She's called Áine."},
-     {"x": "Tá beirt mhac agus iníon amháin ag Síle anois, agus deir sí go bhfuil sí tuirseach ach sásta.", "en": "Síle has two sons and one daughter now, and she says that she's tired but happy."}
+     {
+      "x": "Ar chuala tú go raibh mo dheirfiúr Síle san ospidéal?",
+      "en": "Did you hear that my sister Síle was in hospital?"
+     },
+     {
+      "x": "Rugadh cailín beag di Dé Luain, an séú lá d'Iúil.",
+      "en": "She had a little girl on Monday, the sixth of July."
+     },
+     {
+      "x": "Áine is ainm di.",
+      "en": "She's called Áine."
+     },
+     {
+      "x": "Tá beirt mhac agus iníon amháin ag Síle anois, agus deir sí go bhfuil sí tuirseach ach sásta.",
+      "en": "Síle has two sons and one daughter now, and she says that she's tired but happy."
+     }
     ],
     [
-     {"x": "Bhog Aintín Nuala go Gaillimh i mí na Bealtaine.", "en": "Aunt Nuala moved to Galway in May."},
-     {"x": "Dúirt sí liom gur cheannaigh sí teach beag in aice leis an bhfarraige.", "en": "She told me that she bought a small house beside the sea."},
-     {"x": "Dúirt sí freisin go bhfaca sí thú ar an mbus, ach nach bhfaca tusa í!", "en": "She also said that she saw you on the bus, but that you didn't see her!"},
-     {"x": "An fíor sin?", "en": "Is that true?"}
+     {
+      "x": "Bhog Aintín Nuala go Gaillimh i mí na Bealtaine.",
+      "en": "Aunt Nuala moved to Galway in May."
+     },
+     {
+      "x": "Dúirt sí liom gur cheannaigh sí teach beag in aice leis an bhfarraige.",
+      "en": "She told me that she bought a small house beside the sea."
+     },
+     {
+      "x": "Dúirt sí freisin go bhfaca sí thú ar an mbus, ach nach bhfaca tusa í!",
+      "en": "She also said that she saw you on the bus, but that you didn't see her!"
+     },
+     {
+      "x": "An fíor sin?",
+      "en": "Is that true?"
+     }
     ],
     [
-     {"x": "Agus tusa? An bhfuil aon scéal agat?", "en": "And you? Any news?"},
-     {"x": "Léigh mé sa nuachtán gur tháinig an chomhairle go Baile an Chuain.", "en": "I read in the newspaper that the council came to Baile an Chuain."},
-     {"x": "Tá súil agam nach drochscéala é.", "en": "I hope it isn't bad news."},
-     {"x": "Slán, do chol ceathrar Aoife", "en": "Bye, your cousin Aoife"}
+     {
+      "x": "Agus tusa? An bhfuil aon scéal agat?",
+      "en": "And you? Any news?"
+     },
+     {
+      "x": "Léigh mé sa nuachtán gur tháinig an chomhairle go Baile an Chuain.",
+      "en": "I read in the newspaper that the council came to Baile an Chuain."
+     },
+     {
+      "x": "Tá súil agam nach drochscéala é.",
+      "en": "I hope it isn't bad news."
+     },
+     {
+      "x": "Slán, do chol ceathrar Aoife",
+      "en": "Bye, your cousin Aoife"
+     }
     ]
    ],
    "gloss": [
-    {"x": "i mí na Bealtaine", "en": "in May"},
-    {"x": "drochscéala", "en": "bad news"}
+    {
+     "x": "i mí na Bealtaine",
+     "en": "in May"
+    },
+    {
+     "x": "drochscéala",
+     "en": "bad news"
+    }
    ],
    "questions": [
-    {"q": "Who got married last weekend?", "options": ["Aoife's brother", "Aoife's sister Síle", "Uncle Pádraig"], "answer": 0},
-    {"q": "What happened in the restaurant?", "options": ["a hat was found", "a window was broken", "two children were lost"], "answer": 1},
-    {"q": "How many children does Síle have now?", "options": ["one", "two", "three"], "answer": 2},
-    {"q": "Where is Aunt Nuala's new house?", "options": ["near Cork city", "beside the sea", "beside her brother"], "answer": 1},
-    {"q": "What does Nuala say about Eoin?", "options": ["He didn't see her on the bus.", "He didn't answer the letter.", "He didn't come to her new house."], "answer": 0},
-    {"q": "In English: what is the baby's name?", "accept": ["Áine", "Aine"]}
+    {
+     "q": "Who got married last weekend?",
+     "options": [
+      "Aoife's brother",
+      "Aoife's sister Síle",
+      "Uncle Pádraig"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened in the restaurant?",
+     "options": [
+      "a hat was found",
+      "a window was broken",
+      "two children were lost"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many children does Síle have now?",
+     "options": [
+      "one",
+      "two",
+      "three"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where is Aunt Nuala's new house?",
+     "options": [
+      "near Cork city",
+      "beside the sea",
+      "beside her brother"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Nuala say about Eoin?",
+     "options": [
+      "He didn't see her on the bus.",
+      "He didn't answer the letter.",
+      "He didn't come to her new house."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: what is the baby's name?",
+     "accept": [
+      "Áine",
+      "Aine"
+     ]
+    }
    ]
   },
   {
@@ -572,40 +2427,156 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Dúnfaidh leabharlann Bhaile an Chuain an lá deireanach de Dheireadh Fómhair.", "en": "Baile an Chuain library will close on the last day of October."},
-     {"x": "Bhí cruinniú ag an gcomhairle Dé Máirt, agus labhair oifigeach linn ar an bhfón.", "en": "The council had a meeting on Tuesday, and an official spoke to us on the phone."},
-     {"x": "Dúirt sé go ndearna siad an rogha sin mar níl airgead acu.", "en": "He said that they made that choice because they don't have money."},
-     {"x": "Dúirt sé freisin nach raibh mórán daoine sa leabharlann anuraidh.", "en": "He also said that there weren't many people in the library last year."}
+     {
+      "x": "Dúnfaidh leabharlann Bhaile an Chuain an lá deireanach de Dheireadh Fómhair.",
+      "en": "Baile an Chuain library will close on the last day of October."
+     },
+     {
+      "x": "Bhí cruinniú ag an gcomhairle Dé Máirt, agus labhair oifigeach linn ar an bhfón.",
+      "en": "The council had a meeting on Tuesday, and an official spoke to us on the phone."
+     },
+     {
+      "x": "Dúirt sé go ndearna siad an rogha sin mar níl airgead acu.",
+      "en": "He said that they made that choice because they don't have money."
+     },
+     {
+      "x": "Dúirt sé freisin nach raibh mórán daoine sa leabharlann anuraidh.",
+      "en": "He also said that there weren't many people in the library last year."
+     }
     ],
     [
-     {"x": "Níl na comharsana sásta.", "en": "The neighbours aren't happy."},
-     {"x": "Ní chreidim é!", "en": "I don't believe it!", "s": "Bean"},
-     {"x": "Chuala mé ar an raidió é, agus shíl mé go ndúirt siad baile eile.", "en": "I heard it on the radio, and I thought that they said another town.", "s": "Bean"},
-     {"x": "Tá triúr iníonacha agam, agus faigheann siad leabhair gach seachtain.", "en": "I have three daughters, and they get books every week.", "s": "Bean"},
-     {"x": "Ceapaim nach bhfaca an t-oifigeach an leabharlann riamh.", "en": "I don't think the official ever saw the library.", "s": "Fear"},
-     {"x": "Bíonn deichniúr ann gach maidin, agus téann mo sheanathair ann gach lá.", "en": "There are ten people there every morning, and my grandfather goes there every day.", "s": "Fear"},
-     {"x": "Tá sé cinnte gur inis an chomhairle bréag.", "en": "He's sure that the council told a lie.", "s": "Fear"},
-     {"x": "Tá an leabharlann ciúin, mar is leabharlann í!", "en": "The library is quiet, because it's a library!", "s": "Róisín"}
+     {
+      "x": "Níl na comharsana sásta.",
+      "en": "The neighbours aren't happy."
+     },
+     {
+      "x": "Ní chreidim é!",
+      "en": "I don't believe it!",
+      "s": "Bean"
+     },
+     {
+      "x": "Chuala mé ar an raidió é, agus shíl mé go ndúirt siad baile eile.",
+      "en": "I heard it on the radio, and I thought that they said another town.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá triúr iníonacha agam, agus faigheann siad leabhair gach seachtain.",
+      "en": "I have three daughters, and they get books every week.",
+      "s": "Bean"
+     },
+     {
+      "x": "Ceapaim nach bhfaca an t-oifigeach an leabharlann riamh.",
+      "en": "I don't think the official ever saw the library.",
+      "s": "Fear"
+     },
+     {
+      "x": "Bíonn deichniúr ann gach maidin, agus téann mo sheanathair ann gach lá.",
+      "en": "There are ten people there every morning, and my grandfather goes there every day.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá sé cinnte gur inis an chomhairle bréag.",
+      "en": "He's sure that the council told a lie.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá an leabharlann ciúin, mar is leabharlann í!",
+      "en": "The library is quiet, because it's a library!",
+      "s": "Róisín"
+     }
     ],
     [
-     {"x": "Ní bhfuaireamar freagra ón leabharlannaí, Máire.", "en": "We didn't get an answer from the librarian, Máire."},
-     {"x": "Ach deir na comharsana go mbeidh cruinniú acu sa chaife an deireadh seachtaine seo.", "en": "But the neighbours say that they will have a meeting in the café this weekend."},
-     {"x": "Tá súil acu go dtiocfaidh gach duine.", "en": "They hope that everyone will come."}
+     {
+      "x": "Ní bhfuaireamar freagra ón leabharlannaí, Máire.",
+      "en": "We didn't get an answer from the librarian, Máire."
+     },
+     {
+      "x": "Ach deir na comharsana go mbeidh cruinniú acu sa chaife an deireadh seachtaine seo.",
+      "en": "But the neighbours say that they will have a meeting in the café this weekend."
+     },
+     {
+      "x": "Tá súil acu go dtiocfaidh gach duine.",
+      "en": "They hope that everyone will come."
+     }
     ]
    ],
    "gloss": [
-    {"x": "ag dúnadh", "en": "closing"},
-    {"x": "leabharlann Bhaile an Chuain", "en": "Baile an Chuain library"},
-    {"x": "deireanach", "en": "last"},
-    {"x": "Deireadh Fómhair", "en": "October"}
+    {
+     "x": "ag dúnadh",
+     "en": "closing"
+    },
+    {
+     "x": "leabharlann Bhaile an Chuain",
+     "en": "Baile an Chuain library"
+    },
+    {
+     "x": "deireanach",
+     "en": "last"
+    },
+    {
+     "x": "Deireadh Fómhair",
+     "en": "October"
+    }
    ],
    "questions": [
-    {"q": "Why did the council make this choice, according to the official?", "options": ["it has no money", "the house is old", "the librarian is leaving"], "answer": 0},
-    {"q": "What did the woman think when she heard the radio?", "options": ["that the council told a lie", "that it was about another town", "that her daughters were in the library"], "answer": 1},
-    {"q": "What does the man believe about the official?", "options": ["He was in the library once.", "He knows the man's grandfather.", "He has never seen the library."], "answer": 2},
-    {"q": "How many people are there every morning, according to the man?", "options": ["three", "ten", "seven"], "answer": 1},
-    {"q": "What did Máire say to the newspaper?", "options": ["nothing", "that she isn't happy", "that the library is quiet"], "answer": 0},
-    {"q": "In English: where will the neighbours meet?", "accept": ["in the café", "in the cafe", "the café", "the cafe", "at the café", "at the cafe", "café", "cafe"]}
+    {
+     "q": "Why did the council make this choice, according to the official?",
+     "options": [
+      "it has no money",
+      "the house is old",
+      "the librarian is leaving"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did the woman think when she heard the radio?",
+     "options": [
+      "that the council told a lie",
+      "that it was about another town",
+      "that her daughters were in the library"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the man believe about the official?",
+     "options": [
+      "He was in the library once.",
+      "He knows the man's grandfather.",
+      "He has never seen the library."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How many people are there every morning, according to the man?",
+     "options": [
+      "three",
+      "ten",
+      "seven"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What did Máire say to the newspaper?",
+     "options": [
+      "nothing",
+      "that she isn't happy",
+      "that the library is quiet"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In English: where will the neighbours meet?",
+     "accept": [
+      "in the café",
+      "in the cafe",
+      "the café",
+      "the cafe",
+      "at the café",
+      "at the cafe",
+      "café",
+      "cafe"
+     ]
+    }
    ]
   }
  ],
@@ -614,47 +2585,186 @@
    "id": "a2-02-h1",
    "title": "Trí theachtaireacht",
    "band": "A2",
-   "kind": "message",
+   "kind": "messages",
    "speakersNote": "Three voice messages for Seán",
    "paras": [
     [
-     {"x": "Dia duit, a Sheáin. Seo Siobhán, do chol ceathrar i gCorcaigh.", "en": "Hello, Seán. This is Siobhán, your cousin in Cork.", "s": "Bean"},
-     {"x": "Tá scéala agam: phós mo mhac Dé Sathairn.", "en": "I have news: my son got married on Saturday.", "s": "Bean"},
-     {"x": "Bhí an chóisir beag, mar ní raibh ach naonúr againn ann.", "en": "The party was small, because there were only nine of us.", "s": "Bean"},
-     {"x": "Chuala mé nach bhfuair tú an litir, agus tá brón orm.", "en": "I heard that you didn't get the letter, and I'm sorry.", "s": "Bean"},
-     {"x": "Chuir mé í sa phost i mí na Bealtaine, ach scríobh mé an baile mícheart uirthi!", "en": "I posted it in May, but I wrote the wrong town on it!", "s": "Bean"}
+     {
+      "x": "Dia duit, a Sheáin. Seo Siobhán, do chol ceathrar i gCorcaigh.",
+      "en": "Hello, Seán. This is Siobhán, your cousin in Cork.",
+      "s": "Bean"
+     },
+     {
+      "x": "Tá scéala agam: phós mo mhac Dé Sathairn.",
+      "en": "I have news: my son got married on Saturday.",
+      "s": "Bean"
+     },
+     {
+      "x": "Bhí an chóisir beag, mar ní raibh ach naonúr againn ann.",
+      "en": "The party was small, because there were only nine of us.",
+      "s": "Bean"
+     },
+     {
+      "x": "Chuala mé nach bhfuair tú an litir, agus tá brón orm.",
+      "en": "I heard that you didn't get the letter, and I'm sorry.",
+      "s": "Bean"
+     },
+     {
+      "x": "Chuir mé í sa phost i mí na Bealtaine, ach scríobh mé an baile mícheart uirthi!",
+      "en": "I posted it in May, but I wrote the wrong town on it!",
+      "s": "Bean"
+     }
     ],
     [
-     {"x": "A Sheáin, seo Pól.", "en": "Seán, this is Pól.", "s": "Fear"},
-     {"x": "Ar chuala tú an nuacht? Rugadh mac do mo dheirfiúr aréir, san ospidéal i nGaillimh.", "en": "Did you hear the news? My sister had a son last night, in the hospital in Galway.", "s": "Fear"},
-     {"x": "Fan nóiméad. Cad a dúirt mé?", "en": "Wait a minute. What did I say?", "s": "Fear"},
-     {"x": "Ní mac, ach iníon! Cailín beag!", "en": "Not a son, but a daughter! A little girl!", "s": "Fear"},
-     {"x": "Tá triúr mac aici cheana, agus bhí iníon uaithi.", "en": "She has three sons already, and she wanted a daughter.", "s": "Fear"},
-     {"x": "Tá siad go maith, ach níl ainm ar an leanbh fós.", "en": "They're well, but the baby has no name yet.", "s": "Fear"}
+     {
+      "x": "A Sheáin, seo Pól.",
+      "en": "Seán, this is Pól.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ar chuala tú an nuacht? Rugadh mac do mo dheirfiúr aréir, san ospidéal i nGaillimh.",
+      "en": "Did you hear the news? My sister had a son last night, in the hospital in Galway.",
+      "s": "Fear"
+     },
+     {
+      "x": "Fan nóiméad. Cad a dúirt mé?",
+      "en": "Wait a minute. What did I say?",
+      "s": "Fear"
+     },
+     {
+      "x": "Ní mac, ach iníon! Cailín beag!",
+      "en": "Not a son, but a daughter! A little girl!",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá triúr mac aici cheana, agus bhí iníon uaithi.",
+      "en": "She has three sons already, and she wanted a daughter.",
+      "s": "Fear"
+     },
+     {
+      "x": "Tá siad go maith, ach níl ainm ar an leanbh fós.",
+      "en": "They're well, but the baby has no name yet.",
+      "s": "Fear"
+     }
     ],
     [
-     {"x": "A Sheáin, seo do mháthair.", "en": "Seán, this is your mother.", "s": "Bríd"},
-     {"x": "Chuala mé ar an raidió go raibh timpiste ar an droichead.", "en": "I heard on the radio that there was an accident on the bridge.", "s": "Bríd"},
-     {"x": "Bhí eagla orm, mar níor fhreagair tú an fón.", "en": "I was afraid, because you didn't answer the phone.", "s": "Bríd"},
-     {"x": "Ansin d'inis Máire dom go bhfaca sí thú sa chaife, agus go raibh tú ag ithe cáca.", "en": "Then Máire told me that she saw you in the café, and that you were eating cake.", "s": "Bríd"},
-     {"x": "Beidh seisear againn anseo Dé Domhnaigh. Déanfaidh mé an dinnéar, agus déanfaidh tusa an cáca.", "en": "There will be six of us here on Sunday. I'll make the dinner, and you'll make the cake.", "s": "Bríd"}
+     {
+      "x": "A Sheáin, seo do mháthair.",
+      "en": "Seán, this is your mother.",
+      "s": "Bríd"
+     },
+     {
+      "x": "Chuala mé ar an raidió go raibh timpiste ar an droichead.",
+      "en": "I heard on the radio that there was an accident on the bridge.",
+      "s": "Bríd"
+     },
+     {
+      "x": "Bhí eagla orm, mar níor fhreagair tú an fón.",
+      "en": "I was afraid, because you didn't answer the phone.",
+      "s": "Bríd"
+     },
+     {
+      "x": "Ansin d'inis Máire dom go bhfaca sí thú sa chaife, agus go raibh tú ag ithe cáca.",
+      "en": "Then Máire told me that she saw you in the café, and that you were eating cake.",
+      "s": "Bríd"
+     },
+     {
+      "x": "Beidh seisear againn anseo Dé Domhnaigh. Déanfaidh mé an dinnéar, agus déanfaidh tusa an cáca.",
+      "en": "There will be six of us here on Sunday. I'll make the dinner, and you'll make the cake.",
+      "s": "Bríd"
+     }
     ]
    ],
    "gloss": [
-    {"x": "teachtaireacht", "en": "message"},
-    {"x": "ní raibh ach naonúr againn ann", "en": "there were only nine of us"},
-    {"x": "i mí na Bealtaine", "en": "in May"},
-    {"x": "fan nóiméad", "en": "wait a minute"}
+    {
+     "x": "teachtaireacht",
+     "en": "message"
+    },
+    {
+     "x": "ní raibh ach naonúr againn ann",
+     "en": "there were only nine of us"
+    },
+    {
+     "x": "i mí na Bealtaine",
+     "en": "in May"
+    },
+    {
+     "x": "fan nóiméad",
+     "en": "wait a minute"
+    }
    ],
    "questions": [
-    {"q": "How many people were at the party?", "options": ["seven", "nine", "eight"], "answer": 1},
-    {"q": "Why did Seán not get the letter?", "options": ["she forgot to post it in May", "it was on the wrong bus to Galway", "she wrote the wrong town on it"], "answer": 2},
-    {"q": "What did Pól's sister have last night?", "options": ["a daughter", "a fourth son", "two sons"], "answer": 0},
-    {"q": "How many children does Pól's sister have now?", "options": ["three", "four", "five"], "answer": 1},
-    {"q": "What is the baby called?", "options": ["Áine", "Siobhán", "she has no name yet"], "answer": 2},
-    {"q": "Why was Seán's mother afraid?", "options": ["he didn't answer the phone", "he was in hospital", "she saw the accident herself"], "answer": 0},
-    {"q": "Where was Seán really?", "options": ["on the bridge", "in the café", "at home"], "answer": 1},
-    {"q": "In English: what must Seán make for Sunday?", "accept": ["the cake", "a cake", "cake"]}
+    {
+     "q": "How many people were at the party?",
+     "options": [
+      "seven",
+      "nine",
+      "eight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Seán not get the letter?",
+     "options": [
+      "she forgot to post it in May",
+      "it was on the wrong bus to Galway",
+      "she wrote the wrong town on it"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What did Pól's sister have last night?",
+     "options": [
+      "a daughter",
+      "a fourth son",
+      "two sons"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many children does Pól's sister have now?",
+     "options": [
+      "three",
+      "four",
+      "five"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the baby called?",
+     "options": [
+      "Áine",
+      "Siobhán",
+      "she has no name yet"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why was Seán's mother afraid?",
+     "options": [
+      "he didn't answer the phone",
+      "he was in hospital",
+      "she saw the accident herself"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where was Seán really?",
+     "options": [
+      "on the bridge",
+      "in the café",
+      "at home"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In English: what must Seán make for Sunday?",
+     "accept": [
+      "the cake",
+      "a cake",
+      "cake"
+     ]
+    }
    ]
   }
  ],
@@ -663,17 +2773,50 @@
    "id": "a2-02-d1",
    "title": "gur and nár, go raibh and nach raibh",
    "lines": [
-    {"x": "Chuala mé gur phós siad anuraidh.", "en": "I heard that they married last year."},
-    {"x": "Deir sí nár fhág sé an teach.", "en": "She says that he didn't leave the house."},
-    {"x": "Shíl mé go raibh tú ag an gcruinniú.", "en": "I thought you were at the meeting."},
-    {"x": "Tá a fhios agam nach raibh sí tinn.", "en": "I know that she wasn't sick."},
-    {"x": "Ar chuala tú gur bhog m'aintín go Corcaigh?", "en": "Did you hear that my aunt moved to Cork?"},
-    {"x": "Dúirt sé liom nár ól sé an fíon.", "en": "He told me that he didn't drink the wine."},
-    {"x": "Is dóigh liom go bhfaca Róisín an fógra.", "en": "I think Róisín saw the notice."},
-    {"x": "Tá seisear mac agus triúr iníonacha acu.", "en": "They have six sons and three daughters."},
-    {"x": "Bhí naonúr ag an gcruinniú.", "en": "There were nine people at the meeting."},
-    {"x": "Rugadh cailín beag do mo dheirfiúr aréir.", "en": "My sister had a little girl last night."},
-    {"x": "Thaitin an deireadh seachtaine le beirt acu.", "en": "Two of them enjoyed the weekend."}
+    {
+     "x": "Chuala mé gur phós siad anuraidh.",
+     "en": "I heard that they married last year."
+    },
+    {
+     "x": "Deir sí nár fhág sé an teach.",
+     "en": "She says that he didn't leave the house."
+    },
+    {
+     "x": "Shíl mé go raibh tú ag an gcruinniú.",
+     "en": "I thought you were at the meeting."
+    },
+    {
+     "x": "Tá a fhios agam nach raibh sí tinn.",
+     "en": "I know that she wasn't sick."
+    },
+    {
+     "x": "Ar chuala tú gur bhog m'aintín go Corcaigh?",
+     "en": "Did you hear that my aunt moved to Cork?"
+    },
+    {
+     "x": "Dúirt sé liom nár ól sé an fíon.",
+     "en": "He told me that he didn't drink the wine."
+    },
+    {
+     "x": "Is dóigh liom go bhfaca Róisín an fógra.",
+     "en": "I think Róisín saw the notice."
+    },
+    {
+     "x": "Tá seisear mac agus triúr iníonacha acu.",
+     "en": "They have six sons and three daughters."
+    },
+    {
+     "x": "Bhí naonúr ag an gcruinniú.",
+     "en": "There were nine people at the meeting."
+    },
+    {
+     "x": "Rugadh cailín beag do mo dheirfiúr aréir.",
+     "en": "My sister had a little girl last night."
+    },
+    {
+     "x": "Thaitin an deireadh seachtaine le beirt acu.",
+     "en": "Two of them enjoyed the weekend."
+    }
    ]
   }
  ],
@@ -683,13 +2826,60 @@
    "title": "Three rumours on the bus",
    "intro": "Eoin tells what he heard on the bus.",
    "lines": [
-    {"en": "I heard three rumours on the bus.", "x": "Chuala mé trí ráfla ar an mbus.", "alts": ["Chuala mé trí ráfla ar an bhus.", "Chuala mé trí cinn de ráflaí ar an mbus."]},
-    {"en": "A woman told me that the bank closed yesterday.", "x": "Dúirt bean liom gur dhún an banc inné.", "alts": ["D'inis bean dom gur dhún an banc inné.", "Dúirt bean liom gur dúnadh an banc inné."]},
-    {"en": "I don't believe it.", "x": "Ní chreidim é.", "alts": ["Ní chreidim é sin.", "Ní chreidim sin."]},
-    {"en": "Then a man said that Seán and Máire got married.", "x": "Ansin dúirt fear gur phós Seán agus Máire.", "alts": ["Dúirt fear ansin gur phós Seán agus Máire."]},
-    {"en": "That isn't true.", "x": "Ní fíor sin.", "alts": ["Ní fíor é sin.", "Níl sé sin fíor.", "Níl sin fíor."]},
-    {"en": "But I believe that Máire got a letter from the council.", "x": "Ach creidim go bhfuair Máire litir ón gcomhairle.", "alts": ["Ach creidim go bhfuair Máire litir ón chomhairle."]},
-    {"en": "She didn't answer my question.", "x": "Níor fhreagair sí mo cheist.", "alts": ["Níor fhreagair sí mo cheistse."]}
+    {
+     "en": "I heard three rumours on the bus.",
+     "x": "Chuala mé trí ráfla ar an mbus.",
+     "alts": [
+      "Chuala mé trí ráfla ar an bhus.",
+      "Chuala mé trí cinn de ráflaí ar an mbus."
+     ]
+    },
+    {
+     "en": "A woman told me that the bank closed yesterday.",
+     "x": "Dúirt bean liom gur dhún an banc inné.",
+     "alts": [
+      "D'inis bean dom gur dhún an banc inné.",
+      "Dúirt bean liom gur dúnadh an banc inné."
+     ]
+    },
+    {
+     "en": "I don't believe it.",
+     "x": "Ní chreidim é.",
+     "alts": [
+      "Ní chreidim é sin.",
+      "Ní chreidim sin."
+     ]
+    },
+    {
+     "en": "Then a man said that Seán and Máire got married.",
+     "x": "Ansin dúirt fear gur phós Seán agus Máire.",
+     "alts": [
+      "Dúirt fear ansin gur phós Seán agus Máire."
+     ]
+    },
+    {
+     "en": "That isn't true.",
+     "x": "Ní fíor sin.",
+     "alts": [
+      "Ní fíor é sin.",
+      "Níl sé sin fíor.",
+      "Níl sin fíor."
+     ]
+    },
+    {
+     "en": "But I believe that Máire got a letter from the council.",
+     "x": "Ach creidim go bhfuair Máire litir ón gcomhairle.",
+     "alts": [
+      "Ach creidim go bhfuair Máire litir ón chomhairle."
+     ]
+    },
+    {
+     "en": "She didn't answer my question.",
+     "x": "Níor fhreagair sí mo cheist.",
+     "alts": [
+      "Níor fhreagair sí mo cheistse."
+     ]
+    }
    ]
   }
  ],
@@ -698,13 +2888,34 @@
    "id": "a2-02-b1",
    "title": "At the shop at the weekend",
    "sents": [
-    {"x": "Bhí mé sa siopa ag an deireadh seachtaine, agus bhuail mé le comharsa.", "en": "I was in the shop at the weekend, and I met a neighbour."},
-    {"x": "D'inis sí dom go raibh timpiste ar an droichead aréir.", "en": "She told me that there was an accident on the bridge last night."},
-    {"x": "Dúirt sí go bhfaca a fear céile é, agus gur thit fear óg san uisce.", "en": "She said that her husband saw it, and that a young man fell into the water."},
-    {"x": "Ansin tháinig a fear céile isteach.", "en": "Then her husband came in."},
-    {"x": "Dúirt seisean nach bhfaca sé aon rud, ach gur chuala sé ar an raidió é.", "en": "He said that he didn't see anything, but that he heard it on the radio."},
-    {"x": "D'éist mé leis an nuacht an oíche sin, agus ní raibh aon timpiste ann.", "en": "I listened to the news that night, and there was no accident."},
-    {"x": "Is ráfla é, is dóigh liom.", "en": "It's a rumour, I think."}
+    {
+     "x": "Bhí mé sa siopa ag an deireadh seachtaine, agus bhuail mé le comharsa.",
+     "en": "I was in the shop at the weekend, and I met a neighbour."
+    },
+    {
+     "x": "D'inis sí dom go raibh timpiste ar an droichead aréir.",
+     "en": "She told me that there was an accident on the bridge last night."
+    },
+    {
+     "x": "Dúirt sí go bhfaca a fear céile é, agus gur thit fear óg san uisce.",
+     "en": "She said that her husband saw it, and that a young man fell into the water."
+    },
+    {
+     "x": "Ansin tháinig a fear céile isteach.",
+     "en": "Then her husband came in."
+    },
+    {
+     "x": "Dúirt seisean nach bhfaca sé aon rud, ach gur chuala sé ar an raidió é.",
+     "en": "He said that he didn't see anything, but that he heard it on the radio."
+    },
+    {
+     "x": "D'éist mé leis an nuacht an oíche sin, agus ní raibh aon timpiste ann.",
+     "en": "I listened to the news that night, and there was no accident."
+    },
+    {
+     "x": "Is ráfla é, is dóigh liom.",
+     "en": "It's a rumour, I think."
+    }
    ]
   }
  ],
@@ -714,12 +2925,133 @@
    "title": "On the bus",
    "brief": "You meet a friend on the bus. Ask for news, pass some on, and react to what your friend tells you.",
    "turns": [
-    {"npc": "Dia duit! Suigh síos. Conas atá tú?", "npcEn": "Hello! Sit down. How are you?", "intent": "Say you're well, and ask if there's any news.", "accept": ["Tá mé go maith. An bhfuil aon scéal agat?", "Táim go maith, go raibh maith agat. Aon scéal?", "Tá mé go breá. An bhfuil aon scéala agat?"], "require": [{"label": "Say how you are", "type": "regex", "pattern": "tá mé|táim|go maith|go breá"}, {"label": "Ask for news: aon scéal", "type": "regex", "pattern": "scéal|nuacht"}]},
-    {"npc": "Tá! Rugadh mac do mo dheirfiúr aréir.", "npcEn": "Yes! My sister had a son last night.", "intent": "Congratulate your friend, and say you're glad to hear that.", "accept": ["Comhghairdeas! Tá áthas orm é sin a chloisteáil.", "Comhghairdeas! Tá áthas orm.", "Go hiontach! Comhghairdeas! Tá áthas an domhain orm é sin a chloisteáil."], "require": [{"label": "Congratulate: comhghairdeas", "type": "regex", "pattern": "comhghaird"}, {"label": "Say you're glad: tá áthas orm", "type": "regex", "pattern": "áthas"}]},
-    {"npc": "Go raibh maith agat. Agus agatsa, aon scéal?", "npcEn": "Thank you. And you, any news?", "intent": "Say you heard that Áine moved to Derry.", "accept": ["Chuala mé gur bhog Áine go Doire.", "Ar chuala tú gur bhog Áine go Doire?", "Dúirt Seán liom gur bhog Áine go Doire."], "require": [{"label": "Use gur bhog", "type": "regex", "pattern": "gur (bhog|aistrigh)"}, {"label": "Say who and where", "type": "containsAll", "all": ["Áine", "Doire"]}]},
-    {"npc": "Is trua sin. Cé mhéad páiste atá aici?", "npcEn": "That's a pity. How many children does she have?", "intent": "Say that she has three children.", "accept": ["Tá triúr páistí aici.", "Triúr.", "Tá triúr aici."], "require": [{"label": "Three people: triúr", "type": "contains", "any": ["triúr"]}]},
-    {"npc": "Ar chuala tú go bhfuair Seán carr nua, agus gur bhris sé é?", "npcEn": "Did you hear that Seán got a new car, and that he broke it?", "intent": "Say you don't believe it.", "accept": ["Ní chreidim é!", "Ní chreidim é sin!", "Ní chreidim é. Is ráfla é."], "require": [{"label": "Say you don't believe it: ní chreidim", "type": "regex", "pattern": "ní chreidim"}]},
-    {"npc": "Is fíor é! Seo mo stad anois.", "npcEn": "It's true! This is my stop now.", "intent": "Say goodbye, and say you'll see your friend at the weekend.", "accept": ["Slán! Feicfidh mé thú ag an deireadh seachtaine.", "Slán leat. Feicfidh mé tú ag an deireadh seachtaine!", "Slán go fóill! Buailfidh mé leat ag an deireadh seachtaine."], "require": [{"label": "Say goodbye: slán", "type": "regex", "pattern": "slán"}, {"label": "At the weekend", "type": "regex", "pattern": "deireadh seachtaine"}]}
+    {
+     "npc": "Dia duit! Suigh síos. Conas atá tú?",
+     "npcEn": "Hello! Sit down. How are you?",
+     "intent": "Say you're well, and ask if there's any news.",
+     "accept": [
+      "Tá mé go maith. An bhfuil aon scéal agat?",
+      "Táim go maith, go raibh maith agat. Aon scéal?",
+      "Tá mé go breá. An bhfuil aon scéala agat?"
+     ],
+     "require": [
+      {
+       "label": "Say how you are",
+       "type": "regex",
+       "pattern": "tá mé|táim|go maith|go breá"
+      },
+      {
+       "label": "Ask for news: aon scéal",
+       "type": "regex",
+       "pattern": "scéal|nuacht"
+      }
+     ]
+    },
+    {
+     "npc": "Tá! Rugadh mac do mo dheirfiúr aréir.",
+     "npcEn": "Yes! My sister had a son last night.",
+     "intent": "Congratulate your friend, and say you're glad to hear that.",
+     "accept": [
+      "Comhghairdeas! Tá áthas orm é sin a chloisteáil.",
+      "Comhghairdeas! Tá áthas orm.",
+      "Go hiontach! Comhghairdeas! Tá áthas an domhain orm é sin a chloisteáil."
+     ],
+     "require": [
+      {
+       "label": "Congratulate: comhghairdeas",
+       "type": "regex",
+       "pattern": "comhghaird"
+      },
+      {
+       "label": "Say you're glad: tá áthas orm",
+       "type": "regex",
+       "pattern": "áthas"
+      }
+     ]
+    },
+    {
+     "npc": "Go raibh maith agat. Agus agatsa, aon scéal?",
+     "npcEn": "Thank you. And you, any news?",
+     "intent": "Say you heard that Áine moved to Derry.",
+     "accept": [
+      "Chuala mé gur bhog Áine go Doire.",
+      "Ar chuala tú gur bhog Áine go Doire?",
+      "Dúirt Seán liom gur bhog Áine go Doire."
+     ],
+     "require": [
+      {
+       "label": "Use gur bhog",
+       "type": "regex",
+       "pattern": "gur (bhog|aistrigh)"
+      },
+      {
+       "label": "Say who and where",
+       "type": "containsAll",
+       "all": [
+        "Áine",
+        "Doire"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Is trua sin. Cé mhéad páiste atá aici?",
+     "npcEn": "That's a pity. How many children does she have?",
+     "intent": "Say that she has three children.",
+     "accept": [
+      "Tá triúr páistí aici.",
+      "Triúr.",
+      "Tá triúr aici."
+     ],
+     "require": [
+      {
+       "label": "Three people: triúr",
+       "type": "contains",
+       "any": [
+        "triúr"
+       ]
+      }
+     ]
+    },
+    {
+     "npc": "Ar chuala tú go bhfuair Seán carr nua, agus gur bhris sé é?",
+     "npcEn": "Did you hear that Seán got a new car, and that he broke it?",
+     "intent": "Say you don't believe it.",
+     "accept": [
+      "Ní chreidim é!",
+      "Ní chreidim é sin!",
+      "Ní chreidim é. Is ráfla é."
+     ],
+     "require": [
+      {
+       "label": "Say you don't believe it: ní chreidim",
+       "type": "regex",
+       "pattern": "ní chreidim"
+      }
+     ]
+    },
+    {
+     "npc": "Is fíor é! Seo mo stad anois.",
+     "npcEn": "It's true! This is my stop now.",
+     "intent": "Say goodbye, and say you'll see your friend at the weekend.",
+     "accept": [
+      "Slán! Feicfidh mé thú ag an deireadh seachtaine.",
+      "Slán leat. Feicfidh mé tú ag an deireadh seachtaine!",
+      "Slán go fóill! Buailfidh mé leat ag an deireadh seachtaine."
+     ],
+     "require": [
+      {
+       "label": "Say goodbye: slán",
+       "type": "regex",
+       "pattern": "slán"
+      },
+      {
+       "label": "At the weekend",
+       "type": "regex",
+       "pattern": "deireadh seachtaine"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -729,13 +3061,147 @@
    "title": "Family and news",
    "brief": "Talk about your family and pass on news. Say two or three sentences each time.",
    "prompts": [
-    {"x": "Cé mhéad duine atá i do theaghlach, agus cé hiad?", "en": "How many people are in your family, and who are they?", "s": "Áine", "hints": ["tá ... againn ann", "beirt, triúr, ceathrar", "mo thuismitheoirí"], "model": [{"x": "Tá cúigear againn ann: mo thuismitheoirí, beirt deartháireacha agus mise.", "en": "There are five of us: my parents, two brothers and me."}, {"x": "Tá mo sheanmháthair ina cónaí linn freisin.", "en": "My grandmother lives with us too."}]},
-    {"x": "Ar chuala tú aon scéal an tseachtain seo?", "en": "Did you hear any news this week?", "s": "Seán", "hints": ["chuala mé gur", "chuala mé go raibh"], "model": [{"x": "Chuala mé go raibh timpiste ar an droichead, ach níor bhris aon duine cos.", "en": "I heard that there was an accident on the bridge, but nobody broke a leg."}, {"x": "Chuala mé freisin gur bhuaigh ár mbanna i nGaillimh.", "en": "I also heard that our band won in Galway."}]},
-    {"x": "Cé a dúirt leat é?", "en": "Who told you?", "s": "Seán", "hints": ["dúirt ... liom", "léigh mé", "ar an raidió"], "model": [{"x": "Dúirt mo chomharsa liom go raibh sí ann.", "en": "My neighbour told me that she was there."}, {"x": "Ansin léigh mé sa nuachtán faoi.", "en": "Then I read about it in the newspaper."}]},
-    {"x": "Ar phós nó ar bhog aon duine de do mhuintir?", "en": "Did anyone in your family marry or move?", "s": "Áine", "hints": ["phós", "bhog ... go", "anuraidh"], "model": [{"x": "Phós mo chol ceathrar anuraidh.", "en": "My cousin got married last year."}, {"x": "Bhog siad go Corcaigh, agus rugadh iníon dóibh i mí Eanáir.", "en": "They moved to Cork, and they had a daughter in January."}]},
-    {"role": "ask", "en": "Ask your friend if he enjoyed last weekend.", "hints": ["ar thaitin", "an deireadh seachtaine seo caite"], "model": [{"x": "Ar thaitin an deireadh seachtaine seo caite leat?", "en": "Did you enjoy last weekend?"}], "model2": [{"x": "An raibh deireadh seachtaine maith agat?", "en": "Did you have a good weekend?"}]},
-    {"x": "Rugadh mac do mo dheirfiúr aréir!", "en": "My sister had a son last night!", "s": "Áine", "hints": ["comhghairdeas", "tá áthas orm"], "model": [{"x": "Comhghairdeas! Tá áthas orm é sin a chloisteáil.", "en": "Congratulations! I'm glad to hear that."}, {"x": "Conas atá do dheirfiúr?", "en": "How is your sister?"}]},
-    {"x": "Fuair mo sheanathair bás an tseachtain seo caite.", "en": "My grandfather died last week.", "s": "Seán", "hints": ["tá brón orm", "is trua sin"], "model": [{"x": "Tá brón orm é sin a chloisteáil.", "en": "I'm sorry to hear that."}, {"x": "Shíl mé go raibh sé go maith.", "en": "I thought he was well."}, {"x": "Conas atá do mháthair?", "en": "How is your mother?"}]}
+    {
+     "x": "Cé mhéad duine atá i do theaghlach, agus cé hiad?",
+     "en": "How many people are in your family, and who are they?",
+     "s": "Áine",
+     "hints": [
+      "tá ... againn ann",
+      "beirt, triúr, ceathrar",
+      "mo thuismitheoirí"
+     ],
+     "model": [
+      {
+       "x": "Tá cúigear againn ann: mo thuismitheoirí, beirt deartháireacha agus mise.",
+       "en": "There are five of us: my parents, two brothers and me."
+      },
+      {
+       "x": "Tá mo sheanmháthair ina cónaí linn freisin.",
+       "en": "My grandmother lives with us too."
+      }
+     ]
+    },
+    {
+     "x": "Ar chuala tú aon scéal an tseachtain seo?",
+     "en": "Did you hear any news this week?",
+     "s": "Seán",
+     "hints": [
+      "chuala mé gur",
+      "chuala mé go raibh"
+     ],
+     "model": [
+      {
+       "x": "Chuala mé go raibh timpiste ar an droichead, ach níor bhris aon duine cos.",
+       "en": "I heard that there was an accident on the bridge, but nobody broke a leg."
+      },
+      {
+       "x": "Chuala mé freisin gur bhuaigh ár mbanna i nGaillimh.",
+       "en": "I also heard that our band won in Galway."
+      }
+     ]
+    },
+    {
+     "x": "Cé a dúirt leat é?",
+     "en": "Who told you?",
+     "s": "Seán",
+     "hints": [
+      "dúirt ... liom",
+      "léigh mé",
+      "ar an raidió"
+     ],
+     "model": [
+      {
+       "x": "Dúirt mo chomharsa liom go raibh sí ann.",
+       "en": "My neighbour told me that she was there."
+      },
+      {
+       "x": "Ansin léigh mé sa nuachtán faoi.",
+       "en": "Then I read about it in the newspaper."
+      }
+     ]
+    },
+    {
+     "x": "Ar phós nó ar bhog aon duine de do mhuintir?",
+     "en": "Did anyone in your family marry or move?",
+     "s": "Áine",
+     "hints": [
+      "phós",
+      "bhog ... go",
+      "anuraidh"
+     ],
+     "model": [
+      {
+       "x": "Phós mo chol ceathrar anuraidh.",
+       "en": "My cousin got married last year."
+      },
+      {
+       "x": "Bhog siad go Corcaigh, agus rugadh iníon dóibh i mí Eanáir.",
+       "en": "They moved to Cork, and they had a daughter in January."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask your friend if he enjoyed last weekend.",
+     "hints": [
+      "ar thaitin",
+      "an deireadh seachtaine seo caite"
+     ],
+     "model": [
+      {
+       "x": "Ar thaitin an deireadh seachtaine seo caite leat?",
+       "en": "Did you enjoy last weekend?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "An raibh deireadh seachtaine maith agat?",
+       "en": "Did you have a good weekend?"
+      }
+     ]
+    },
+    {
+     "x": "Rugadh mac do mo dheirfiúr aréir!",
+     "en": "My sister had a son last night!",
+     "s": "Áine",
+     "hints": [
+      "comhghairdeas",
+      "tá áthas orm"
+     ],
+     "model": [
+      {
+       "x": "Comhghairdeas! Tá áthas orm é sin a chloisteáil.",
+       "en": "Congratulations! I'm glad to hear that."
+      },
+      {
+       "x": "Conas atá do dheirfiúr?",
+       "en": "How is your sister?"
+      }
+     ]
+    },
+    {
+     "x": "Fuair mo sheanathair bás an tseachtain seo caite.",
+     "en": "My grandfather died last week.",
+     "s": "Seán",
+     "hints": [
+      "tá brón orm",
+      "is trua sin"
+     ],
+     "model": [
+      {
+       "x": "Tá brón orm é sin a chloisteáil.",
+       "en": "I'm sorry to hear that."
+      },
+      {
+       "x": "Shíl mé go raibh sé go maith.",
+       "en": "I thought he was well."
+      },
+      {
+       "x": "Conas atá do mháthair?",
+       "en": "How is your mother?"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -746,13 +3212,38 @@
    "prompt": "Write an e-mail to a cousin with four pieces of family news: who married, who moved, who was born, what someone told you. About 60 words.",
    "minWords": 50,
    "maxWords": 90,
-   "plan": ["A ..., a chara", "Ask how the family is", "Four pieces of news", "Ask for news"],
+   "plan": [
+    "A ..., a chara",
+    "Ask how the family is",
+    "Four pieces of news",
+    "Ask for news"
+   ],
    "checks": [
-    {"label": "At least 50 words", "type": "minWords", "n": 50},
-    {"label": "Begin with a greeting", "type": "regex", "pattern": "a chara|dia duit|^\\s*a [A-ZÁÉÍÓÚ]"},
-    {"label": "Four things in the past", "type": "regex", "pattern": "((phós|bhog|rugadh|scar|chaill|bhris|thit|bhuaigh|fuair|bhí|chuaigh|tháinig|cheannaigh|chuala|dúirt|inis|thaitin|chonaic|rinne|thosaigh|d')[\\s\\S]*?){4}"},
-    {"label": "What someone said or what you heard: gur, nár, go or nach", "type": "regex", "pattern": "(chuala|dúirt|inis|deir|léigh|shíl)[^.!?]* (gur|nár|go (raibh|nd|bhf)|nach (raibh|nd|bhf))"},
-    {"label": "Two people of the family", "type": "regex", "pattern": "((aintín|uncail|ch?ol ceathrar|seanathair|sheanathair|seanmháthair|sheanmháthair|gh?armhac|ngarmhac|gh?ariníon|nia|neacht|céile|chéile|tuismitheoir|thuismitheoir|dh?eartháir|dh?eirfiúr|mh?áthair|athair|mh?ac|iníon|mh?amó|dh?aideo)[\\s\\S]*?){2}"}
+    {
+     "label": "At least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "Begin with a greeting",
+     "type": "regex",
+     "pattern": "a chara|dia duit|^\\s*a [A-ZÁÉÍÓÚ]"
+    },
+    {
+     "label": "Four things in the past",
+     "type": "regex",
+     "pattern": "((phós|bhog|rugadh|scar|chaill|bhris|thit|bhuaigh|fuair|bhí|chuaigh|tháinig|cheannaigh|chuala|dúirt|inis|thaitin|chonaic|rinne|thosaigh|d')[\\s\\S]*?){4}"
+    },
+    {
+     "label": "What someone said or what you heard: gur, nár, go or nach",
+     "type": "regex",
+     "pattern": "(chuala|dúirt|inis|deir|léigh|shíl)[^.!?]* (gur|nár|go (raibh|nd|bhf)|nach (raibh|nd|bhf))"
+    },
+    {
+     "label": "Two people of the family",
+     "type": "regex",
+     "pattern": "((aintín|uncail|ch?ol ceathrar|seanathair|sheanathair|seanmháthair|sheanmháthair|gh?armhac|ngarmhac|gh?ariníon|nia|neacht|céile|chéile|tuismitheoir|thuismitheoir|dh?eartháir|dh?eirfiúr|mh?áthair|athair|mh?ac|iníon|mh?amó|dh?aideo)[\\s\\S]*?){2}"
+    }
    ],
    "model": "A Aoife, a chara, conas atá do mhuintir? Tá scéala agam duit. Phós mo dheirfiúr an deireadh seachtaine seo caite, agus thaitin an lá le gach duine. Chuala mé gur bhog m'aintín go Doire. Rugadh mac do mo chol ceathrar Dé Luain, agus tá beirt mhac aici anois. Dúirt mo mháthair liom go raibh m'uncail san ospidéal, ach tá sé sa bhaile anois. Agus agatsa, aon scéal? Slán, Eoin"
   },
@@ -762,39 +3253,270 @@
    "prompt": "Write a short news item: what happened in your town, and what two people said about it. About 60 words.",
    "minWords": 50,
    "maxWords": 90,
-   "plan": ["What happened, where and when", "What one person said happened", "What another person said", "What people think now"],
+   "plan": [
+    "What happened, where and when",
+    "What one person said happened",
+    "What another person said",
+    "What people think now"
+   ],
    "checks": [
-    {"label": "At least 50 words", "type": "minWords", "n": 50},
-    {"label": "Say when", "type": "regex", "pattern": "inné|aréir|inniu|dé (luain|máirt|céadaoin|déardaoin|haoine|sathairn|domhnaigh)|déardaoin|seo caite|ó shin|ar maidin|tráthnóna"},
-    {"label": "Two people say something: dúirt or deir", "type": "regex", "pattern": "((dúirt|deir|deirtear|d'inis|inis)[\\s\\S]*?){2}"},
-    {"label": "Use gur or nár", "type": "regex", "pattern": "(^|[^a-záéíóú])(gur|nár) "},
-    {"label": "Use go or nach with raibh, bhfaca, ndeachaigh ...", "type": "regex", "pattern": "(go|nach) (raibh|bhfaca|ndeachaigh|ndearna|bhfuair|ndúirt)"}
+    {
+     "label": "At least 50 words",
+     "type": "minWords",
+     "n": 50
+    },
+    {
+     "label": "Say when",
+     "type": "regex",
+     "pattern": "inné|aréir|inniu|dé (luain|máirt|céadaoin|déardaoin|haoine|sathairn|domhnaigh)|déardaoin|seo caite|ó shin|ar maidin|tráthnóna"
+    },
+    {
+     "label": "Two people say something: dúirt or deir",
+     "type": "regex",
+     "pattern": "((dúirt|deir|deirtear|d'inis|inis)[\\s\\S]*?){2}"
+    },
+    {
+     "label": "Use gur or nár",
+     "type": "regex",
+     "pattern": "(^|[^a-záéíóú])(gur|nár) "
+    },
+    {
+     "label": "Use go or nach with raibh, bhfaca, ndeachaigh ...",
+     "type": "regex",
+     "pattern": "(go|nach) (raibh|bhfaca|ndeachaigh|ndearna|bhfuair|ndúirt)"
+    }
    ],
    "model": "Bhí timpiste ar an droichead aréir. Stop an bus go tobann, agus thit bean óg. Dúirt an tiománaí go bhfaca sé cat mór ar an mbóthar. Deir an bhean nár bhris sí a cos, ach go raibh sí san ospidéal. Dúirt garda linn nach bhfaca aon duine eile an cat. Tá an tiománaí cinnte gur inis sé an fhírinne, agus creideann na páistí é."
   }
  ],
  "test": [
-  {"kind": "choose", "q": "I heard that he fell.", "options": ["Chuala mé go thit sé.", "Chuala mé gur thit sé.", "Chuala mé thit sé."], "answer": 1, "why": "In the past, that is gur.", "lesson": "a2-02-l1"},
-  {"kind": "choose", "q": "She says that she didn't open the box.", "options": ["Deir sí nár d'oscail sí an bosca.", "Deir sí gur níor oscail sí an bosca.", "Deir sí nár oscail sí an bosca."], "answer": 2, "why": "That she didn't: nár, with no d'.", "lesson": "a2-02-l1"},
-  {"kind": "choose", "q": "Someone asks you this, and you didn't hear it. What do you answer?", "x": "Nár chuala tú an nuacht?", "options": ["Níor chuala.", "Ní raibh mé.", "Ní chuala mé."], "answer": 0, "why": "The answer repeats the verb, with níor.", "lesson": "a2-02-l1"},
-  {"kind": "choose", "q": "I know that there was a meeting.", "options": ["Tá a fhios agam gur bhí cruinniú ann.", "Tá a fhios agam go raibh cruinniú ann.", "Tá a fhios agam go bhí cruinniú ann."], "answer": 1, "why": "Bhí becomes go raibh.", "lesson": "a2-02-l2"},
-  {"kind": "choose", "q": "Didn't you see the newspaper?", "options": ["Nach bhfaca tú an nuachtán?", "Nár chonaic tú an nuachtán?", "Nach chonaic tú an nuachtán?"], "answer": 0, "why": "Didn't you see: nach bhfaca.", "lesson": "a2-02-l2"},
-  {"kind": "choose", "q": "He didn't enjoy the weekend.", "options": ["Níor thaitin sé an deireadh seachtaine.", "Ní thaitin an deireadh seachtaine leis.", "Níor thaitin an deireadh seachtaine leis."], "answer": 2, "why": "The thing first, then leis.", "lesson": "a2-02-l2"},
-  {"kind": "choose", "q": "five friends", "options": ["cúigear cairde", "cúig chairde", "cúig cairde"], "answer": 0, "why": "People have their own numbers: cúigear.", "lesson": "a2-02-l3"},
-  {"kind": "choose", "q": "Who does this person live with?", "x": "Tá mé i mo chónaí le mo mhuintir.", "options": ["her children", "her family", "her husband"], "answer": 1, "why": "Muintir: parents and relatives.", "lesson": "a2-02-l3"},
-  {"kind": "choose", "q": "They had a daughter last year.", "options": ["Rug siad iníon anuraidh.", "Rugadh siad iníon anuraidh.", "Rugadh iníon dóibh anuraidh."], "answer": 2, "why": "A daughter was born to them: dóibh.", "lesson": "a2-02-l3"},
-  {"kind": "gap", "q": "Deir Áine nár ___ sí an scéal domsa. (inis)", "x": "inis", "en": "Áine says that she didn't tell me the story.", "why": "A vowel doesn't change, and there is no d'.", "lesson": "a2-02-l1"},
-  {"kind": "gap", "q": "Deirtear gur ___ siad an baile. (fág)", "x": "fhág", "en": "It is said that they left the town.", "why": "Séimhiú on f, and no d'.", "lesson": "a2-02-l1"},
-  {"kind": "gap", "q": "Léigh mé go ___ an t-oifigeach an obair. (rinne)", "x": "ndearna", "en": "I read that the official did the work.", "why": "Rinne becomes go ndearna.", "lesson": "a2-02-l2"},
-  {"kind": "gap", "q": "Tá mé cinnte ___ ndúirt sí bréag.", "x": "nach", "en": "I'm sure she didn't tell a lie.", "why": "Ndúirt takes nach.", "lesson": "a2-02-l2"},
-  {"kind": "gap", "q": "Tháinig ___ go dtí an chóisir. (8 people)", "x": "ochtar", "en": "Eight people came to the party.", "why": "Eight people: ochtar.", "lesson": "a2-02-l3"},
-  {"kind": "gap", "q": "Tá ___ ag obair i siopa. (her husband)", "x": "a fear céile", "alts": ["a fear"], "en": "Her husband works in a shop.", "why": "Her: no change.", "lesson": "a2-02-l3"},
-  {"kind": "type", "en": "I thought she told the truth.", "x": "Shíl mé gur inis sí an fhírinne.", "alts": ["Cheap mé gur inis sí an fhírinne.", "Shíl mé go ndúirt sí an fhírinne.", "Cheap mé go ndúirt sí an fhírinne."], "why": "No d' after gur.", "lesson": "a2-02-l1"},
-  {"kind": "type", "en": "He told me that she won.", "x": "Dúirt sé liom gur bhuaigh sí.", "alts": ["D'inis sé dom gur bhuaigh sí."], "why": "He told me: dúirt sé liom.", "lesson": "a2-02-l1"},
-  {"kind": "type", "en": "Did you hear that he died?", "x": "Ar chuala tú go bhfuair sé bás?", "alts": ["Ar chuala sibh go bhfuair sé bás?", "Ar chuala tú gur cailleadh é?", "Ar chuala tú gur éag sé?"], "why": "Fuair becomes go bhfuair.", "lesson": "a2-02-l2"},
-  {"kind": "type", "en": "She says that they went home.", "x": "Deir sí go ndeachaigh siad abhaile.", "why": "Chuaigh becomes go ndeachaigh.", "lesson": "a2-02-l2"},
-  {"kind": "type", "en": "My uncle has seven children.", "x": "Tá seachtar páistí ag m'uncail.", "alts": ["Tá seachtar clainne ag m'uncail."], "why": "Seven people: seachtar.", "lesson": "a2-02-l3"},
-  {"kind": "fix", "bad": "Chuala mé gur bhí timpiste ann.", "x": "Chuala mé go raibh timpiste ann.", "en": "I heard that there was an accident.", "why": "Bhí becomes go raibh.", "lesson": "a2-02-l2"},
-  {"kind": "fix", "bad": "Phós mo neacht ar Dé Sathairn.", "x": "Phós mo neacht Dé Sathairn.", "en": "My niece got married on Saturday.", "why": "On Saturday is Dé Sathairn, with no ar.", "lesson": "a2-02-l3"}
+  {
+   "kind": "choose",
+   "q": "I heard that he fell.",
+   "options": [
+    "Chuala mé go thit sé.",
+    "Chuala mé gur thit sé.",
+    "Chuala mé thit sé."
+   ],
+   "answer": 1,
+   "why": "In the past, that is gur.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "She says that she didn't open the box.",
+   "options": [
+    "Deir sí nár d'oscail sí an bosca.",
+    "Deir sí gur níor oscail sí an bosca.",
+    "Deir sí nár oscail sí an bosca."
+   ],
+   "answer": 2,
+   "why": "That she didn't: nár, with no d'.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Someone asks you this, and you didn't hear it. What do you answer?",
+   "x": "Nár chuala tú an nuacht?",
+   "options": [
+    "Níor chuala.",
+    "Ní raibh mé.",
+    "Ní chuala mé."
+   ],
+   "answer": 0,
+   "why": "The answer repeats the verb, with níor.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "I know that there was a meeting.",
+   "options": [
+    "Tá a fhios agam gur bhí cruinniú ann.",
+    "Tá a fhios agam go raibh cruinniú ann.",
+    "Tá a fhios agam go bhí cruinniú ann."
+   ],
+   "answer": 1,
+   "why": "Bhí becomes go raibh.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "Didn't you see the newspaper?",
+   "options": [
+    "Nach bhfaca tú an nuachtán?",
+    "Nár chonaic tú an nuachtán?",
+    "Nach chonaic tú an nuachtán?"
+   ],
+   "answer": 0,
+   "why": "Nach bhfaca means didn't you see.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "He didn't enjoy the weekend.",
+   "options": [
+    "Níor thaitin sé an deireadh seachtaine.",
+    "Ní thaitin an deireadh seachtaine leis.",
+    "Níor thaitin an deireadh seachtaine leis."
+   ],
+   "answer": 2,
+   "why": "The thing first, then leis.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "five friends",
+   "options": [
+    "cúigear cairde",
+    "cúig chairde",
+    "cúig cairde"
+   ],
+   "answer": 0,
+   "why": "People have their own numbers: cúigear.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Who does this person live with?",
+   "x": "Tá mé i mo chónaí le mo mhuintir.",
+   "options": [
+    "her children",
+    "her family",
+    "her husband"
+   ],
+   "answer": 1,
+   "why": "Muintir means parents and relatives.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "They had a daughter last year.",
+   "options": [
+    "Rug siad iníon anuraidh.",
+    "Rugadh siad iníon anuraidh.",
+    "Rugadh iníon dóibh anuraidh."
+   ],
+   "answer": 2,
+   "why": "A daughter was born to them: dóibh.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Deir Áine nár ___ sí an scéal domsa. (inis)",
+   "x": "inis",
+   "en": "Áine says that she didn't tell me the story.",
+   "why": "A vowel doesn't change, and there is no d'.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Deirtear gur ___ siad an baile. (fág)",
+   "x": "fhág",
+   "en": "It is said that they left the town.",
+   "why": "Séimhiú on f, and no d'.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Léigh mé go ___ an t-oifigeach an obair. (rinne)",
+   "x": "ndearna",
+   "en": "I read that the official did the work.",
+   "why": "Rinne becomes go ndearna.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá mé cinnte ___ ndúirt sí bréag.",
+   "x": "nach",
+   "en": "I'm sure she didn't tell a lie.",
+   "why": "Ndúirt takes nach.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tháinig ___ go dtí an chóisir. (8 people)",
+   "x": "ochtar",
+   "en": "Eight people came to the party.",
+   "why": "Ochtar means eight people.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá ___ ag obair i siopa. (her husband)",
+   "x": "a fear céile",
+   "alts": [
+    "a fear"
+   ],
+   "en": "Her husband works in a shop.",
+   "why": "With her there is no change.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "type",
+   "en": "I thought she told the truth.",
+   "x": "Shíl mé gur inis sí an fhírinne.",
+   "alts": [
+    "Cheap mé gur inis sí an fhírinne.",
+    "Shíl mé go ndúirt sí an fhírinne.",
+    "Cheap mé go ndúirt sí an fhírinne."
+   ],
+   "why": "No d' after gur.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "type",
+   "en": "He told me that she won.",
+   "x": "Dúirt sé liom gur bhuaigh sí.",
+   "alts": [
+    "D'inis sé dom gur bhuaigh sí."
+   ],
+   "why": "He told me: dúirt sé liom.",
+   "lesson": "a2-02-l1"
+  },
+  {
+   "kind": "type",
+   "en": "Did you hear that he died?",
+   "x": "Ar chuala tú go bhfuair sé bás?",
+   "alts": [
+    "Ar chuala sibh go bhfuair sé bás?",
+    "Ar chuala tú gur cailleadh é?",
+    "Ar chuala tú gur éag sé?"
+   ],
+   "why": "Fuair becomes go bhfuair.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "type",
+   "en": "She says that they went home.",
+   "x": "Deir sí go ndeachaigh siad abhaile.",
+   "why": "Chuaigh becomes go ndeachaigh.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "type",
+   "en": "My uncle has seven children.",
+   "x": "Tá seachtar páistí ag m'uncail.",
+   "alts": [
+    "Tá seachtar clainne ag m'uncail."
+   ],
+   "why": "Seachtar means seven people.",
+   "lesson": "a2-02-l3"
+  },
+  {
+   "kind": "fix",
+   "bad": "Chuala mé gur bhí timpiste ann.",
+   "x": "Chuala mé go raibh timpiste ann.",
+   "en": "I heard that there was an accident.",
+   "why": "Bhí becomes go raibh.",
+   "lesson": "a2-02-l2"
+  },
+  {
+   "kind": "fix",
+   "bad": "Phós mo neacht ar Dé Sathairn.",
+   "x": "Phós mo neacht Dé Sathairn.",
+   "en": "My niece got married on Saturday.",
+   "why": "On Saturday is Dé Sathairn, with no ar.",
+   "lesson": "a2-02-l3"
+  }
  ]
 }

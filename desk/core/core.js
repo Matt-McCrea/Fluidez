@@ -53,6 +53,7 @@ window.Desk = (function () {
   D.partName = function (part, ch) { var c = ch && D.courseChapter(ch.id || ch), r = D.PARTS.filter(function (x) { return x[0] === part; })[0]; if (part === 'listen' && c && (c.counts || {}).hear) return 'Dictation'; return r ? r[1] : part; };
   D.PARTWHAT = { lesson: 'Explanation, words and exercises.', story: 'The next part of the story that runs through the course.', texts: 'Short texts on this theme.', hear: 'Listen, answer the questions, then read what was said.', listen: 'Hear it, then write down what you hear.', translate: 'Put a paragraph into LANG, or take a LANG text into English and back.', scene: 'A conversation where you write one side.', talk: 'Questions to answer out loud, with model answers to hear.', write: 'Your own writing, with a checklist and a model to compare.', test: 'Questions on the whole unit. Take it whenever you like.' };
   D.LEVELS = { A1: ['beginner', 'You know little or nothing. You will learn to introduce yourself, ask for things, say what you like and what happened.'], A2: ['elementary', 'You can manage simple exchanges. You will learn to tell a story about the past, compare, make plans and deal with everyday problems.'], B1: ['intermediate', 'You can hold a conversation on familiar things. You will learn to give opinions, argue, imagine and describe at length.'], B2: ['upper intermediate', 'You talk easily about most things. You will learn to build an argument, report, and write formally.'], C1: ['advanced', 'You are comfortable almost everywhere. You will learn irony, precision and an academic and critical voice.'] };
+  D.levelText = function (b) { var l = D.lang && D.lang.levels; return l && l[b] || (D.LEVELS[b] || ['', ''])[1]; };
   D.levelName = function (b) { return b + (D.LEVELS[b] ? ' ' + D.LEVELS[b][0] : ''); };
   D.unitName = function (c) { c = D.courseChapter(c.id) || c; if (c.library) return 'More reading'; if (!c.optional) return 'Unit ' + c.n; var k = 0; D.course().chapters.some(function (x) { if (x.optional && x.band === c.band) k++; return x.id === c.id; }); return 'Extra unit ' + k; };
   D.units = function (band) { return D.course().chapters.filter(function (c) { return !c.library && (!band || c.band === band); }); };
@@ -178,6 +179,10 @@ window.Desk = (function () {
     var w = e.target.closest && e.target.closest('.w'); if (w && !(window.getSelection && String(window.getSelection()).trim())) { D.dock.show(w.dataset.w || w.textContent, w); }
   });
 
+  /* one full stop at the end, never two */
+  D.dot = function (s) { s = String(s == null ? '' : s).trim(); return /[.!?\u2026]["\u201D)]?$/.test(s) ? s : s + '.'; };
+  /* what to say when an answer is right but for an accent: the note says "Right" itself, so it is not said twice */
+  D.nearText = function (g) { var n = g.note || 'Mind the accents.'; return D.dot(/^Right\b/.test(n) ? n : 'Right. ' + n); };
   D.input = function (opts) {
     opts = opts || {};
     var i = document.createElement(opts.area ? 'textarea' : 'input'); if (!opts.area) i.type = 'text'; else i.rows = opts.rows || 3;
@@ -187,22 +192,31 @@ window.Desk = (function () {
     return i;
   };
   var lastField = null, bar = null;
-  /* the letters bar sits just under the field being typed in (above it when there is no room), never over it */
+  /* the letters bar floats near the field being typed in, at the nearest place where it covers no control (and no text, if there is such a place) */
   function placeBar() {
     if (!bar || !lastField || !bar.classList.contains('on') || !lastField.isConnected) return;
-    var r = lastField.getBoundingClientRect(), h = bar.offsetHeight || 44, below = r.bottom + 6, top = below + h > window.innerHeight - 4 ? Math.max(4, r.top - h - 6) : below;
-    if (r.bottom < 0 || r.top > window.innerHeight) { top = Math.min(Math.max(4, top), window.innerHeight - h - 4); }
-    bar.style.top = top + 'px'; bar.style.left = Math.max(8, Math.min(r.left, window.innerWidth - bar.offsetWidth - 8)) + 'px';
+    var r = lastField.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight, w = bar.offsetWidth || 300, h = bar.offsetHeight || 44;
+    function rects(sel, t) { return [].slice.call(document.querySelectorAll(sel)).map(function (e) { return bar.contains(e) ? null : e.getBoundingClientRect(); }).filter(function (q) { return q && q.width > 0 && q.height > 0 && q.bottom > 0 && q.top < H; }); }
+    var hard = rects('button,a,input,textarea,select,summary,.fb,.topbar,#rail'), soft = rects('#page p,#page li,#page span.muted,#page div.muted,#page h1,#page h2,#page h3,#page label,#page td,#page .sent,#page .tx,#dock *');
+    function clear(x, y, list) { return !list.some(function (q) { return x < q.right + 2 && x + w > q.left - 2 && y < q.bottom + 2 && y + h > q.top - 2; }); }
+    if (lastField.accSlot && lastField.accSlot.isConnected) { var q0 = lastField.accSlot.getBoundingClientRect(); if (q0.top > 70 && q0.bottom < H) { bar.style.visibility = ''; bar.style.top = q0.top + 'px'; bar.style.left = q0.left + 'px'; return; } }
+    var xs = [r.left, r.right - w, r.right + 8, r.left - w - 8, r.left + (r.width - w) / 2].map(function (x) { return Math.max(8, Math.min(x, W - w - 8)); }), spots = [], mid = r.top + r.height / 2;
+    for (var y = 6; y <= H - h - 4; y += 6) xs.forEach(function (x, i) { spots.push({ x: x, y: y, d: Math.max(0, r.top - y - h, y - r.bottom) - (y > r.top ? 4 : 0) + i * 3 + (i > 1 ? 30 : 0) + (i > 1 && x + w > r.left && x < r.right ? 0 : Math.abs(y + h / 2 - mid) / 4) }); });
+    spots.sort(function (a, b) { return a.d - b.d; });
+    var got = null; [hard.concat(soft), hard].some(function (l, k) { for (var i = 0; i < spots.length; i++) { if (!k && spots[i].d > 170) break; if (clear(spots[i].x, spots[i].y, l)) { got = spots[i]; return true; } } return false; });
+    bar.style.visibility = got ? '' : 'hidden'; if (!got) return;
+    bar.style.top = got.y + 'px'; bar.style.left = got.x + 'px';
   }
+  var placing = 0; function placeSoon() { if (!placing) placing = requestAnimationFrame(function () { placing = 0; placeBar(); }); }
   function accentBar() {
     if (!D.lang.accents || !D.lang.accents.length) return;
     if (!bar) {
       bar = D.el('div', 'accentbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp;
       D.lang.accents.forEach(function (a) { var b = D.btn(a, 'acc'); b.tabIndex = -1; b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); }); bar.appendChild(b); });
       document.body.appendChild(bar);
-      window.addEventListener('scroll', placeBar, true); window.addEventListener('resize', placeBar); document.addEventListener('input', function (e) { if (e.target === lastField) placeBar(); });
+      window.addEventListener('scroll', placeSoon, true); window.addEventListener('resize', placeSoon); document.addEventListener('input', function (e) { if (e.target === lastField) placeSoon(); }); document.addEventListener('click', function () { setTimeout(placeSoon, 30); });
     }
-    bar.classList.add('on'); placeBar();
+    bar.classList.add('on'); placeBar(); setTimeout(placeSoon, 60); setTimeout(placeSoon, 180);
   }
   document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && !(a && a.classList && a.classList.contains('field'))) bar.classList.remove('on'); }, 50); });
   function insert(a) {

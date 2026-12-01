@@ -131,13 +131,41 @@
 
   /* ---- the screen: Extra practice. #/practice, #/practice/<room>; the old #/workbench still works ---- */
   D.screen('workbench', function (host, a) { location.replace('#/practice' + (a && a.id ? '/' + encodeURIComponent(a.id) : '')); });
+  /* pages every language has, built from the course itself: all the listening, all the speaking, unit by unit, with what is done */
+  function listRoom(parts) {
+    return function (host) {
+      var any = 0, bands = [];
+      D.units().forEach(function (c) { if (bands.indexOf(c.band) < 0) bands.push(c.band); });
+      bands.forEach(function (b) {
+        var rows = []; D.units(b).forEach(function (c) { var st = D.steps(c.id).filter(function (s) { return parts.indexOf(s.part) >= 0; }); if (st.length) rows.push([c, st]); });
+        if (!rows.length) return; any++;
+        var all = rows.reduce(function (n, r) { return n + r[1].length; }, 0), dn = rows.reduce(function (n, r) { return n + r[1].filter(function (s) { return D.stepState(r[0].id, s) === 'done'; }).length; }, 0);
+        var sec = D.el('section', 'room'), h = D.el('h2', null, D.levelName(b) + ' '); h.appendChild(D.el('span', 'cnt' + (dn === all ? ' all' : ''), dn + ' of ' + all)); sec.appendChild(h);
+        var ul = D.el('ul', 'steps');
+        rows.forEach(function (r) { r[1].forEach(function (s) {
+          var state = D.stepState(r[0].id, s), li = D.el('li', 'step ' + state), x = D.el('a'); x.href = D.stepHash(r[0].id, s);
+          var t = D.el('span', state === 'done' ? 'tick' : state === 'half' ? 'halftick' : 'notick', state === 'done' ? '\u2713' : state === 'half' ? '\u25D0' : ''); t.setAttribute('aria-label', state === 'done' ? 'done' : state === 'half' ? 'started, not finished' : 'not done');
+          x.appendChild(t); x.appendChild(D.el('span', 'no', String(r[0].n))); var n = D.el('span'); n.appendChild(D.el('span', 'kindtag', D.partName(s.part, r[0]))); n.appendChild(document.createTextNode(s.title)); n.appendChild(D.el('span', 'small muted', '  ' + r[0].title)); x.appendChild(n); li.appendChild(x); ul.appendChild(li);
+        }); });
+        sec.appendChild(ul); host.appendChild(sec);
+      });
+      if (!any) host.appendChild(D.el('p', 'muted', 'There is none in this course yet.'));
+    };
+  }
+  function hasPart(p) { return D.course().chapters.some(function (c) { return (c.steps || []).some(function (s) { return s[0] === p; }); }); }
+  D.courseRooms = function () {
+    var out = [];
+    if (hasPart('hear') || hasPart('listen')) out.push({ id: 'listening', title: 'All the listening', blurb: hasPart('hear') ? 'Every listening piece and every dictation of the course, unit by unit, with a tick where you have done it.' : 'Every dictation of the course, unit by unit, with a tick where you have done it.', kw: ['listening', 'listening practice', 'listening pieces', 'audio', 'dictation', 'hear', 'comprehension', 'interviews', 'messages', 'news'], render: listRoom(['hear', 'listen']) });
+    if (hasPart('talk')) out.push({ id: 'speaking', title: 'All the speaking', blurb: 'Every speaking page of the course, unit by unit, with a tick where you have done it.', kw: ['speaking', 'speaking practice', 'talk', 'say', 'oral', 'conversation'], render: listRoom(['talk']) });
+    return out;
+  };
   D.screen('practice', function (host, a) {
-    var rooms = D.rooms || [];
+    var rooms = (D.rooms || []).concat(D.courseRooms());
     if (!rooms.length) { host.appendChild(D.el('h1', null, 'Extra practice')); host.appendChild(D.el('p', 'muted', 'There is no extra practice for this language yet.')); return; }
     var room = a && a.id ? rooms.filter(function (r) { return r.id === a.id; })[0] : null;
     if (!room) {
       host.appendChild(D.el('h1', null, 'Extra practice'));
-      host.appendChild(D.el('p', 'lead', 'Places where you work a pattern out yourself, then check it. Nothing here is scored.'));
+      host.appendChild(D.el('p', 'lead', 'Places where you work a pattern out yourself, then check it. You can leave at any time and come back.'));
       var g = D.el('div', 'chgrid');
       rooms.forEach(function (r) { var c = D.el('a', 'chcard room-card'); c.href = '#/practice/' + encodeURIComponent(r.id); c.appendChild(D.el('b', null, r.title)); c.appendChild(D.el('span', 'muted small', r.blurb)); g.appendChild(c); });
       [['#/mywork/mistakes', 'Your mistakes', 'The answers you got wrong, with the right ones, to try again.'], ['#/verbs', 'Verb tables to fill in', 'Pick a verb and a tense, then write the forms yourself.'], ['#/lessons', 'Unit tests', 'Every unit ends with a test. Open a unit and take it whenever you like.']].forEach(function (x) { if (x[0] === '#/verbs' && !D.lang.conj) return; var c = D.el('a', 'chcard room-card'); c.href = x[0]; c.appendChild(D.el('b', null, x[1])); c.appendChild(D.el('span', 'muted small', x[2])); g.appendChild(c); });
@@ -146,6 +174,7 @@
     host.classList.add('wide');
     var back = D.el('a', 'small', 'All extra practice'); back.href = '#/practice'; host.appendChild(back);
     host.appendChild(D.el('h1', null, room.title)); host.appendChild(D.el('p', 'muted', room.blurb));
+    if ((room.pages || []).length && D.gram) { var gl = D.el('p', 'small roomgram'); host.appendChild(gl); D.gram.load().then(function () { var ix = D.gram.index(), n = 0; room.pages.forEach(function (id) { var pg = ix.byId[id]; if (!pg) return; gl.appendChild(document.createTextNode(n++ ? ' \u00B7 ' : 'In the grammar book: ')); var x = D.el('a', null, pg.title); x.href = '#/grammar/' + encodeURIComponent(pg.id); gl.appendChild(x); }); }); }
     var body = D.el('div', 'roombody'); host.appendChild(body);
     var p = null; try { p = room.render(body); } catch (e) { console.error(e); body.appendChild(D.el('p', 'muted', 'This did not open: ' + e.message)); }
     if (p && p.catch) p.catch(function (e) { console.error(e); D.clear(body); body.appendChild(D.el('p', 'muted', 'This could not load its data: ' + (e && e.message || e))); });

@@ -136,7 +136,7 @@
   }
 
   D.rooms = [
-    { id: 'zinsbouw', title: 'Zinsbouw', blurb: 'Rebuild chapter sentences in the Dutch slot frame, then start them with another element and watch the verb hold second place.', render: zinsbouw },
-    { id: 'scheidbaar', title: 'Scheidbare werkwoorden', blurb: 'Separable verbs in the main clause, the perfect, with te and in a subordinate clause, worked out person by person.', render: separable }
+    { id: 'zinsbouw', title: 'Zinsbouw', blurb: 'Rebuild chapter sentences in the Dutch slot frame, then start them with another element and watch the verb hold second place.', kw: ['word order', 'inversion', 'verb second', 'sentence building'], render: zinsbouw },
+    { id: 'scheidbaar', title: 'Scheidbare werkwoorden', blurb: 'Separable verbs in the main clause, the perfect, with te and in a subordinate clause, worked out person by person.', kw: ['separable verbs', 'prefix', 'perfect', 'te'], render: separable }
   ];
 })();

@@ -29,7 +29,7 @@ Langs: es fr nl ru ar ga. Practice apps: juegos francais nederlands russkiy arab
 { id, band, n, title, goal, canDo:[..],
   lessons:[ LESSON ],
   story:[ TEXT ], texts:[ TEXT ],
-  hear?:[ TEXT + {kind?:'news'|'talk'|'interview'|'message', once?:true, speakersNote?} ],   // listening; optional in any chapter
+  hear?:[ TEXT + {kind?, once?:true, speakersNote?} ],   // listening; optional in any chapter
   dictation:[ {id, title, lines:[SENT]} ],
   translate:[ {id, title, intro?, lines:[{en, x, alts?:[..], tr?}]} ],   // a coherent paragraph, 4 to 8 sentences
   back:[ {id, title, sents:[SENT]} ],                                      // there and back, 40 to 120 words of target text
@@ -40,8 +40,9 @@ Langs: es fr nl ru ar ga. Practice apps: juegos francais nederlands russkiy arab
 ```
 SENT = `{x:'target sentence', en?, s?:'speaker name', tr?:'transliteration'}`
 TEXT = `{id, title, band, paras:[[SENT,..],..], gloss:[{x,en}], questions:[{q, options:[..], answer:index} | {q, accept:[..]}], recap?}`
+A story TEXT may have `recap` (English, shown above it as The story so far) and `cast:[[name, who]]`. A chapter may have `paper:{title, note, parts:[[label, what, part, id]]}`, listed on its unit page.
 PROMPT = `{x, en, hints?:['target phrase',..], model:[SENT], model2?:[SENT], role?:'ask'|'answer', s?, tr?}`. An answer prompt (the usual one) is a question `x` in the target language, spoken by `s` (a speaker name, for the voice), with its English `en`. With `role:'ask'` there is no `x`: `en` is an English instruction ("Ask Nora where she is from.") and the model is the question to ask. A role card with both sides mixes the two.
-A hear piece is heard whole with no text on the page (play, slow, or from any line by its number), questions are `{q, options, answer}` (also for True / False / Not said, which keep their order) or `{q, accept:[..]}` typed, wrong ones are tried once more, then "Show what was said" opens the transcript with English on demand, and settles what is still open. `once` says the first listening is meant to be the only one before answering; nothing is blocked. `speakersNote` is one English phrase on who speaks. `gloss` appears with the transcript. Without any recording the page says so and the text can be read instead.
+A hear piece is heard whole with no text on the page (play, slow, or from any line by its number), questions are `{q, options, answer}` (also for True / False / Not said, which keep their order) or `{q, accept:[..]}` typed, wrong ones are tried once more, then "Show what was said" opens the transcript with English on demand, and settles what is still open. `kind` is news, report, talk, interview, conversation, discussion, message, messages or paper. `once`: the first listening plays whole, without slow, lines or replay; after the first Check (or Show what was said) everything opens. `speakersNote` is one English phrase on who speaks. `gloss` appears with the transcript. Without any recording the page says so and the text can be read instead.
 Authored chapters: A2, B1 and B2 have exactly 1 hear (words A2 80 to 240, B1 150 to 380, B2 220 to 560; 5 to 10 questions) and 1 talk (5 to 8 prompts); A1 may have one of each (hear 60 to 160 words). Recordings a learner makes on a talk page stay in memory on that page, are never stored or sent, and everything works without a microphone.
 Part names: hear is Listening, talk is Speaking. A unit that has hear shows its dictation as Dictation; without hear it stays Listening (`Desk.partName(part, ch)`).
 CHECK = `{label, type, ...}`. Language-neutral types every adapter must support through `Desk.check`: minWords {n}, maxWords {n}, minSentences {n}, contains {any:[..]} , containsAll {all:[..]}, question, regex {pattern, flags}. Spanish also passes its CHECKER constraint objects through untouched.
@@ -76,7 +77,7 @@ Test items are the same with `kind` on the item. `why` says the reason in one pl
   Keys in `ans`: hear answers `<ch>/hear/<id>` and `hr/<ch>/hear/<id>` {open}; talk `tk/<ch>/talk/<id>` {said, order}.
 
 ## Desk.lang (lang.js in each language)
-`{code, name, dir:'ltr'|'rtl', bcp:'fr-FR', practice:{url:'../../francais/', name:'Couramment'}, accents:['é',..], fold(s), grade(given,{x,alts}) , words(text)->[{w,start,end}], lookup(q)->[{x, en, info, table?:{head,rows}}] (max 12, may return a Promise), proof(text)->[{start,end,msg}], check?(check,text)->{pass,detail}, voices?:{name:'f'|'m'}, strip?(x)}`
+`{code, name, dir:'ltr'|'rtl', bcp:'fr-FR', practice:{url:'../../francais/', name:'Couramment'}, accents:['é',..], fold(s), grade(given,{x,alts}) , words(text)->[{w,start,end}], lookup(q)->[{x, en, info, table?:{head,rows}}] (max 12, may return a Promise), proof?(text)->[{start,end,msg}] or a Promise, proofNote? (what it looks at, said when nothing is flagged), levels? {A1:text}, base?(word) (a word without its mutation, for gap hints), check?(check,text)->{pass,detail}, voices?:{name:'f'|'m'}, strip?(x)}`
 `practice.url` opens the phone app. An adapter may lazily load that practice app's data (`../../francais/data/words.js`) for look-up.
 Near = right but for accents: shown as right with the accent pointed out, unless the language says the accent makes another form.
 
@@ -93,3 +94,6 @@ Each lesson: intro 40 to 90 words that explains to an English speaker with no kn
 
 ## Phone link
 `<app>/data/packs.js`: `window.PRACTICE_PACKS = {lang, chapters:[{id,band,n,title,lessons:[{id,title,items:[PITEM]}]}]}`; PITEM = `{k:'type'|'choose'|'gap', q, x?, a, alts?, o?:[..], w?, t?:[verb,tense]}`; 8 to 20 per lesson, type answers at most 6 words. Built by `tools/desk/build-packs.js` from chapter data. `shared/hoy.js` is self-contained: `Hoy.init({ns:'fluidez.', lang:'es', check(given,{x,alts}), host..})`. A lesson's pack comes back on day 0, 1, 3 and 8 and then never; an item typed right twice on different days is finished. Position: read from `localStorage['desk.<lang>.prog'].lastLesson` when present, else set by hand by band, chapter and lesson or by typing the code shown on the desk: `B1 4.3`.
+
+## Rooms and lists
+`Desk.rooms = [{id, title, blurb, kw:[search words], pages:[grammar page ids], render}]`: `kw` is for the top search, `pages` links the room and the grammar pages both ways. `Desk.courseRooms()` adds All the listening and All the speaking from the course steps. Irish proofreader: `desk/ga/proof.js`, test `node tools/ga/test-proof.js` (no alarms on the course's own Irish, every planted mistake caught).

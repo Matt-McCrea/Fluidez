@@ -2,7 +2,7 @@
  "id": "a2-14",
  "band": "A2",
  "n": 14,
- "title": "How you are",
+ "title": "States, health and feelings",
  "goal": "Say what state you are in and what you are becoming, talk about health and feelings, and about studying.",
  "canDo": [
   "say what someone is or was as a role with i",
@@ -18,71 +18,263 @@
    "canDo": "say you are sitting, asleep or alone, and what someone was or will be",
    "intro": "For a state (sitting, asleep, alone) or a role (a teacher), use tá + i + my, your, his and so on. I joins a and ár: ina, inár.",
    "words": [
-    {"x": "i mo shuí", "en": "sitting, up"},
-    {"x": "i mo luí", "en": "lying down"},
-    {"x": "i mo sheasamh", "en": "standing"},
-    {"x": "i mo chodladh", "en": "asleep"},
-    {"x": "i mo dhúiseacht", "en": "awake"},
-    {"x": "i mo thost", "en": "silent"},
-    {"x": "i m'aonar", "en": "alone"},
-    {"x": "codladh (m)", "en": "sleep"},
-    {"x": "brionglóid (f)", "en": "dream"},
-    {"x": "gualainn (f)", "en": "shoulder"},
-    {"x": "muineál (m)", "en": "neck"},
-    {"x": "glúin (f)", "en": "knee"},
-    {"x": "méar (f)", "en": "finger"},
-    {"x": "croí (m)", "en": "heart"},
-    {"x": "cnámh (f)", "en": "bone"},
-    {"x": "fuil (f)", "en": "blood"}
+    {
+     "x": "i mo shuí",
+     "en": "sitting, up"
+    },
+    {
+     "x": "i mo luí",
+     "en": "lying down"
+    },
+    {
+     "x": "i mo sheasamh",
+     "en": "standing"
+    },
+    {
+     "x": "i mo chodladh",
+     "en": "asleep"
+    },
+    {
+     "x": "i mo dhúiseacht",
+     "en": "awake"
+    },
+    {
+     "x": "i mo thost",
+     "en": "silent"
+    },
+    {
+     "x": "i m'aonar",
+     "en": "alone"
+    },
+    {
+     "x": "codladh (m)",
+     "en": "sleep"
+    },
+    {
+     "x": "brionglóid (f)",
+     "en": "dream"
+    },
+    {
+     "x": "gualainn (f)",
+     "en": "shoulder"
+    },
+    {
+     "x": "muineál (m)",
+     "en": "neck"
+    },
+    {
+     "x": "glúin (f)",
+     "en": "knee"
+    },
+    {
+     "x": "méar (f)",
+     "en": "finger"
+    },
+    {
+     "x": "croí (m)",
+     "en": "heart"
+    },
+    {
+     "x": "cnámh (f)",
+     "en": "bone"
+    },
+    {
+     "x": "fuil (f)",
+     "en": "blood"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "i + my, your, his"},
-    {"t": "table", "head": ["Person", "suí (sitting)", "codladh (asleep)", "aonar (alone)"], "rows": [
-     ["I", "i mo shuí", "i mo chodladh", "i m'aonar"],
-     ["you", "i do shuí", "i do chodladh", "i d'aonar"],
-     ["he", "ina shuí", "ina chodladh", "ina aonar"],
-     ["she", "ina suí", "ina codladh", "ina haonar"],
-     ["we", "inár suí", "inár gcodladh", "inár n-aonar"],
-     ["you (several)", "in bhur suí", "in bhur gcodladh", "in bhur n-aonar"],
-     ["they", "ina suí", "ina gcodladh", "ina n-aonar"]
-    ], "targetCols": [1, 2, 3]},
-    {"t": "p", "html": "The noun changes as it does after <i>mo, do, a, ár, bhur</i>: séimhiú, nothing (h before a vowel) after her, urú after our, your and their."},
-    {"t": "h", "text": "States"},
-    {"t": "list", "items": [
-     "<i>Tá mé i mo shuí.</i>: I am sitting. I am up.",
-     "<i>Bhí sé ina luí ar an urlár.</i>: He was lying on the floor.",
-     "<i>Bhí sí ina seasamh ag an doras.</i>: She was standing at the door.",
-     "<i>An bhfuil tú i do dhúiseacht?</i>: Are you awake?",
-     "<i>Bhíomar inár dtost.</i>: We were silent.",
-     "<i>Bí i do thost!</i>: Be quiet!",
-     "<i>Tá siad ina gcónaí i nGaillimh.</i>: They live in Galway."
-    ]},
-    {"t": "p", "html": "<i>Ag suí</i> is the movement: <i>Tá mé ag suí síos</i> (I am sitting down). <i>I mo shuí</i> is the state afterwards."},
-    {"t": "h", "text": "Roles"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["Tá sé ina mhúinteoir.", "He is a teacher."],
-     ["Tá sí ina múinteoir.", "She is a teacher."],
-     ["Bhí sí ina haltra.", "She was a nurse."],
-     ["Beidh mé i mo bhainisteoir.", "I will be a manager."],
-     ["Bhíomar inár múinteoirí.", "We were teachers."],
-     ["Bhí siad ina ndochtúirí.", "They were doctors."],
-     ["D'éirigh sé ina shagart.", "He became a priest."]
-    ], "targetCols": [0]},
-    {"t": "p", "html": "<i>Is múinteoir í</i> and <i>Tá sí ina múinteoir</i> mean the same. Use <i>i</i> for the past, the future and roles that begin or end: <i>Nuair a bhí Nóra ina cailín beag</i> (when Nóra was a little girl)."},
-    {"t": "h", "text": "Alone: i m'aonar or liom féin"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["liom féin, leat féin", "by myself, by yourself"],
-     ["leis féin, léi féin", "by himself, by herself"],
-     ["linn féin, libh féin, leo féin", "by ourselves, yourselves, themselves"]
-    ], "targetCols": [0]},
-    {"t": "ex", "items": [
-     {"x": "Bhí brionglóid agam, agus ansin bhí mé i mo dhúiseacht.", "en": "I had a dream, and then I was awake."},
-     {"x": "Tá an leanbh ina chodladh ar mo ghualainn.", "en": "The baby is asleep on my shoulder."},
-     {"x": "Bhí Bríd ina haltra ar feadh daichead bliain.", "en": "Bríd was a nurse for forty years."},
-     {"x": "Shiúil siad abhaile leo féin.", "en": "They walked home by themselves."},
-     {"x": "Bhí fuil ar a mhéar, ach níl aon chnámh briste.", "en": "There was blood on his finger, but no bone is broken."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé ina chónaí anseo</i> is wrong for I live: <i>Tá mé i mo chónaí anseo</i>.<br><i>Tá sí ina mhúinteoir</i> is wrong. After her there is no séimhiú: <i>ina múinteoir</i>.<br><i>Tá sé múinteoir</i> is wrong: <i>Is múinteoir é</i> or <i>Tá sé ina mhúinteoir</i>."}
+    {
+     "t": "h",
+     "text": "i + my, your, his"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Person",
+      "suí (sitting)",
+      "codladh (asleep)",
+      "aonar (alone)"
+     ],
+     "rows": [
+      [
+       "I",
+       "i mo shuí",
+       "i mo chodladh",
+       "i m'aonar"
+      ],
+      [
+       "you",
+       "i do shuí",
+       "i do chodladh",
+       "i d'aonar"
+      ],
+      [
+       "he",
+       "ina shuí",
+       "ina chodladh",
+       "ina aonar"
+      ],
+      [
+       "she",
+       "ina suí",
+       "ina codladh",
+       "ina haonar"
+      ],
+      [
+       "we",
+       "inár suí",
+       "inár gcodladh",
+       "inár n-aonar"
+      ],
+      [
+       "you (several)",
+       "in bhur suí",
+       "in bhur gcodladh",
+       "in bhur n-aonar"
+      ],
+      [
+       "they",
+       "ina suí",
+       "ina gcodladh",
+       "ina n-aonar"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The noun changes as it does after <i>mo, do, a, ár, bhur</i>: séimhiú, nothing (h before a vowel) after her, urú after our, your and their."
+    },
+    {
+     "t": "h",
+     "text": "States"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá mé i mo shuí.</i>: I am sitting. I am up.",
+      "<i>Bhí sé ina luí ar an urlár.</i>: He was lying on the floor.",
+      "<i>Bhí sí ina seasamh ag an doras.</i>: She was standing at the door.",
+      "<i>An bhfuil tú i do dhúiseacht?</i>: Are you awake?",
+      "<i>Bhíomar inár dtost.</i>: We were silent.",
+      "<i>Bí i do thost!</i>: Be quiet!",
+      "<i>Tá siad ina gcónaí i nGaillimh.</i>: They live in Galway."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Ag suí</i> is the movement: <i>Tá mé ag suí síos</i> (I am sitting down). <i>I mo shuí</i> is the state afterwards."
+    },
+    {
+     "t": "h",
+     "text": "Roles"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Tá sé ina mhúinteoir.",
+       "He is a teacher."
+      ],
+      [
+       "Tá sí ina múinteoir.",
+       "She is a teacher."
+      ],
+      [
+       "Bhí sí ina haltra.",
+       "She was a nurse."
+      ],
+      [
+       "Beidh mé i mo bhainisteoir.",
+       "I will be a manager."
+      ],
+      [
+       "Bhíomar inár múinteoirí.",
+       "We were teachers."
+      ],
+      [
+       "Bhí siad ina ndochtúirí.",
+       "They were doctors."
+      ],
+      [
+       "D'éirigh sé ina shagart.",
+       "He became a priest."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<i>Is múinteoir í</i> and <i>Tá sí ina múinteoir</i> mean the same. Use <i>i</i> for the past, the future and roles that begin or end: <i>Nuair a bhí Nóra ina cailín beag</i> (when Nóra was a little girl)."
+    },
+    {
+     "t": "h",
+     "text": "Alone: i m'aonar or liom féin"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "liom féin, leat féin",
+       "by myself, by yourself"
+      ],
+      [
+       "leis féin, léi féin",
+       "by himself, by herself"
+      ],
+      [
+       "linn féin, libh féin, leo féin",
+       "by ourselves, yourselves, themselves"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí brionglóid agam, agus ansin bhí mé i mo dhúiseacht.",
+       "en": "I had a dream, and then I was awake."
+      },
+      {
+       "x": "Tá an leanbh ina chodladh ar mo ghualainn.",
+       "en": "The baby is asleep on my shoulder."
+      },
+      {
+       "x": "Bhí Bríd ina haltra ar feadh daichead bliain.",
+       "en": "Bríd was a nurse for forty years."
+      },
+      {
+       "x": "Shiúil siad abhaile leo féin.",
+       "en": "They walked home by themselves."
+      },
+      {
+       "x": "Bhí fuil ar a mhéar, ach níl aon chnámh briste.",
+       "en": "There was blood on his finger, but no bone is broken."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Tá mé ina chónaí anseo</i> is wrong for I live: <i>Tá mé i mo chónaí anseo</i>.<br><i>Tá sí ina mhúinteoir</i> is wrong. After her there is no séimhiú: <i>ina múinteoir</i>.<br><i>Tá sé múinteoir</i> is wrong: <i>Is múinteoir é</i> or <i>Tá sé ina mhúinteoir</i>."
+    }
    ],
    "rules": [
     "i mo, i do, ina (his, her, their), inár, in bhur",
@@ -92,59 +284,326 @@
     "Alone: i m'aonar, liom féin"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I am sitting by the window.", "options": ["Tá mé ag suí ag an bhfuinneog.", "Tá mé i mo shuí ag an bhfuinneog.", "Tá mé ina shuí ag an bhfuinneog."], "answer": 1, "why": "The state is i mo shuí. Ag suí is sitting down."},
-     {"q": "She is a teacher.", "options": ["Tá sí ina mhúinteoir.", "Tá sí múinteoir.", "Tá sí ina múinteoir."], "answer": 2, "why": "After her there is no séimhiú."},
-     {"q": "We live here.", "options": ["Táimid inár gcónaí anseo.", "Táimid ina gcónaí anseo.", "Táimid inár chónaí anseo."], "answer": 0, "why": "In our is inár + urú."},
-     {"q": "He is asleep.", "options": ["Tá sé ina codladh.", "Tá sé ina chodladh.", "Tá sé ina gcodladh."], "answer": 1, "why": "After his there is séimhiú."},
-     {"q": "I was alone.", "options": ["Bhí mé i mo aonar.", "Bhí mé ina aonar.", "Bhí mé i m'aonar."], "answer": 2, "why": "Mo is m' before a vowel."},
-     {"q": "The children are very loud. What do you say?", "options": ["Bígí in bhur dtost!", "Bígí in bhur seasamh!", "Bígí in bhur ndúiseacht!"], "answer": 0, "why": "Silent is in bhur dtost."},
-     {"q": "You ring late at night. What do you ask?", "options": ["An bhfuil tú i do sheasamh?", "An bhfuil tú i do dhúiseacht?", "An bhfuil tú i do thost?"], "answer": 1, "why": "Awake is i do dhúiseacht."},
-     {"q": "Cáit lives by herself.", "options": ["Tá Cáit ina cónaí leis féin.", "Tá Cáit ina chónaí léi féin.", "Tá Cáit ina cónaí léi féin."], "answer": 2, "why": "She: ina cónaí and léi féin."},
-     {"q": "They were nurses.", "options": ["Bhí siad ina n-altraí.", "Bhí siad ina haltraí.", "Bhí siad ina altraí."], "answer": 0, "why": "In their is ina + urú: n- before a vowel."}
-    ]},
-    {"kind": "gap", "title": "The right form", "help": "Use i + my, your, his and so on, and the word in brackets.", "items": [
-     {"q": "Tá mé ___ ó mhaidin. (seasamh)", "x": "i mo sheasamh", "en": "I have been standing since morning.", "why": "I mo + séimhiú."},
-     {"q": "Tá Róisín ___ fós. (codladh)", "x": "ina codladh", "en": "Róisín is still asleep.", "why": "She: ina, with no change."},
-     {"q": "An bhfuil tú ___? (dúiseacht)", "x": "i do dhúiseacht", "en": "Are you awake?", "why": "I do + séimhiú."},
-     {"q": "Bhí Eoin ___ ar an mballa. (suí)", "x": "ina shuí", "en": "Eoin was sitting on the wall.", "why": "He: ina + séimhiú."},
-     {"q": "Bhí siad go léir ___. (tost)", "x": "ina dtost", "en": "They were all silent.", "why": "They: ina + urú."},
-     {"q": "Beidh mé ___ i gceann bliana. (bainisteoir)", "x": "i mo bhainisteoir", "en": "I will be a manager in a year.", "why": "I mo + séimhiú."},
-     {"q": "Bhí Cáit ___ ar feadh daichead bliain. (múinteoir)", "x": "ina múinteoir", "en": "Cáit was a teacher for forty years.", "why": "She: ina, with no change."},
-     {"q": "Táimid ___ anseo le fada. (cónaí)", "x": "inár gcónaí", "en": "We have been living here for a long time.", "why": "We: inár + urú."},
-     {"q": "Cá bhfuil sibh ___? (cónaí)", "x": "in bhur gcónaí", "alts": ["i bhur gcónaí"], "en": "Where do you live? (to several)", "why": "Several of you: in bhur + urú."},
-     {"q": "Bhí sí ___ sa teach. (aonar)", "x": "ina haonar", "en": "She was alone in the house.", "why": "She: ina, with h before a vowel."},
-     {"q": "Bhí an fear ___ ar an trá. (luí)", "x": "ina luí", "en": "The man was lying on the beach.", "why": "L doesn't change."}
-    ]},
-    {"kind": "match", "title": "Match the pairs", "items": [
-     {"x": "gualainn", "en": "shoulder"},
-     {"x": "muineál", "en": "neck"},
-     {"x": "glúin", "en": "knee"},
-     {"x": "méar", "en": "finger"},
-     {"x": "croí", "en": "heart"},
-     {"x": "cnámh", "en": "bone"},
-     {"x": "fuil", "en": "blood"},
-     {"x": "brionglóid", "en": "dream"}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "The children are asleep upstairs.", "x": "Tá na páistí ina gcodladh thuas staighre.", "why": "They: ina + urú."},
-     {"en": "I had a lovely dream last night.", "x": "Bhí brionglóid álainn agam aréir.", "why": "I had is bhí and agam."},
-     {"en": "Her son will be a doctor next year.", "x": "Beidh a mac ina dhochtúir an bhliain seo chugainn.", "why": "He: ina + séimhiú."},
-     {"en": "Peadar was silent at the table.", "x": "Bhí Peadar ina thost ag an mbord.", "why": "He: ina + séimhiú."},
-     {"en": "There is a broken bone in her neck.", "x": "Tá cnámh bhriste ina muineál.", "why": "In her is ina, with no change."},
-     {"en": "We went to the party by ourselves.", "x": "Chuamar go dtí an chóisir linn féin.", "why": "By ourselves: linn féin."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "She is asleep.", "x": "Tá sí ina codladh.", "why": "She: ina, with no change."},
-     {"en": "I was standing at the door.", "x": "Bhí mé i mo sheasamh ag an doras.", "why": "The state is i mo sheasamh."},
-     {"en": "Are you up yet? (to one person)", "x": "An bhfuil tú i do shuí fós?", "alts": ["An bhfuil tú i do shuí go fóill?", "An bhfuil tú éirithe fós?"], "why": "Up, out of bed, is i do shuí."},
-     {"en": "He was a nurse.", "x": "Bhí sé ina altra.", "alts": ["B'altra é.", "Altra a bhí ann.", "Altra ba ea é."], "why": "He: ina, and a vowel doesn't change."},
-     {"en": "We were silent.", "x": "Bhíomar inár dtost.", "alts": ["Bhí muid inár dtost."], "why": "We: inár + urú."},
-     {"en": "I live by myself.", "x": "Tá mé i mo chónaí liom féin.", "alts": ["Tá mé i mo chónaí i m'aonar.", "Táim i mo chónaí liom féin.", "Táim i mo chónaí i m'aonar.", "Cónaím liom féin.", "Cónaím i m'aonar.", "Tá cónaí orm liom féin."], "why": "By myself: liom féin."},
-     {"en": "They were lying on the floor.", "x": "Bhí siad ina luí ar an urlár.", "why": "L doesn't change."},
-     {"en": "There is blood on my shoulder.", "x": "Tá fuil ar mo ghualainn.", "why": "Mo + séimhiú."},
-     {"en": "Be quiet! (to one person)", "x": "Bí i do thost!", "alts": ["Bí ciúin!"], "why": "Silent is i do thost."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I am sitting by the window.",
+       "options": [
+        "Tá mé ag suí ag an bhfuinneog.",
+        "Tá mé i mo shuí ag an bhfuinneog.",
+        "Tá mé ina shuí ag an bhfuinneog."
+       ],
+       "answer": 1,
+       "why": "The state is i mo shuí. Ag suí is sitting down."
+      },
+      {
+       "q": "She is a teacher.",
+       "options": [
+        "Tá sí ina mhúinteoir.",
+        "Tá sí múinteoir.",
+        "Tá sí ina múinteoir."
+       ],
+       "answer": 2,
+       "why": "After her there is no séimhiú."
+      },
+      {
+       "q": "We live here.",
+       "options": [
+        "Táimid inár gcónaí anseo.",
+        "Táimid ina gcónaí anseo.",
+        "Táimid inár chónaí anseo."
+       ],
+       "answer": 0,
+       "why": "In our is inár + urú."
+      },
+      {
+       "q": "He is asleep.",
+       "options": [
+        "Tá sé ina codladh.",
+        "Tá sé ina chodladh.",
+        "Tá sé ina gcodladh."
+       ],
+       "answer": 1,
+       "why": "After his there is séimhiú."
+      },
+      {
+       "q": "I was alone.",
+       "options": [
+        "Bhí mé i mo aonar.",
+        "Bhí mé ina aonar.",
+        "Bhí mé i m'aonar."
+       ],
+       "answer": 2,
+       "why": "Mo is m' before a vowel."
+      },
+      {
+       "q": "The children are very loud. What do you say?",
+       "options": [
+        "Bígí in bhur dtost!",
+        "Bígí in bhur seasamh!",
+        "Bígí in bhur ndúiseacht!"
+       ],
+       "answer": 0,
+       "why": "Silent is in bhur dtost."
+      },
+      {
+       "q": "You ring late at night. What do you ask?",
+       "options": [
+        "An bhfuil tú i do sheasamh?",
+        "An bhfuil tú i do dhúiseacht?",
+        "An bhfuil tú i do thost?"
+       ],
+       "answer": 1,
+       "why": "Awake is i do dhúiseacht."
+      },
+      {
+       "q": "Cáit lives by herself.",
+       "options": [
+        "Tá Cáit ina cónaí leis féin.",
+        "Tá Cáit ina chónaí léi féin.",
+        "Tá Cáit ina cónaí léi féin."
+       ],
+       "answer": 2,
+       "why": "She: ina cónaí and léi féin."
+      },
+      {
+       "q": "They were nurses.",
+       "options": [
+        "Bhí siad ina n-altraí.",
+        "Bhí siad ina haltraí.",
+        "Bhí siad ina altraí."
+       ],
+       "answer": 0,
+       "why": "In their is ina + urú: n- before a vowel."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The right form",
+     "help": "Use i + my, your, his and so on, and the word in brackets.",
+     "items": [
+      {
+       "q": "Tá mé ___ ó mhaidin. (seasamh)",
+       "x": "i mo sheasamh",
+       "en": "I have been standing since morning.",
+       "why": "I mo + séimhiú."
+      },
+      {
+       "q": "Tá Róisín ___ fós. (codladh)",
+       "x": "ina codladh",
+       "en": "Róisín is still asleep.",
+       "why": "She is ina, with no change."
+      },
+      {
+       "q": "An bhfuil tú ___? (dúiseacht)",
+       "x": "i do dhúiseacht",
+       "en": "Are you awake?",
+       "why": "I do + séimhiú."
+      },
+      {
+       "q": "Bhí Eoin ___ ar an mballa. (suí)",
+       "x": "ina shuí",
+       "en": "Eoin was sitting on the wall.",
+       "why": "He is ina + séimhiú."
+      },
+      {
+       "q": "Bhí siad go léir ___. (tost)",
+       "x": "ina dtost",
+       "en": "They were all silent.",
+       "why": "They is ina + urú."
+      },
+      {
+       "q": "Beidh mé ___ i gceann bliana. (bainisteoir)",
+       "x": "i mo bhainisteoir",
+       "en": "I will be a manager in a year.",
+       "why": "I mo + séimhiú."
+      },
+      {
+       "q": "Bhí Cáit ___ ar feadh daichead bliain. (múinteoir)",
+       "x": "ina múinteoir",
+       "en": "Cáit was a teacher for forty years.",
+       "why": "She is ina, with no change."
+      },
+      {
+       "q": "Táimid ___ anseo le fada. (cónaí)",
+       "x": "inár gcónaí",
+       "en": "We have been living here for a long time.",
+       "why": "We is inár + urú."
+      },
+      {
+       "q": "Cá bhfuil sibh ___? (cónaí)",
+       "x": "in bhur gcónaí",
+       "alts": [
+        "i bhur gcónaí"
+       ],
+       "en": "Where do you live? (to several)",
+       "why": "Several of you: in bhur + urú."
+      },
+      {
+       "q": "Bhí sí ___ sa teach. (aonar)",
+       "x": "ina haonar",
+       "en": "She was alone in the house.",
+       "why": "She: ina, with h before a vowel."
+      },
+      {
+       "q": "Bhí an fear ___ ar an trá. (luí)",
+       "x": "ina luí",
+       "en": "The man was lying on the beach.",
+       "why": "L doesn't change."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "gualainn",
+       "en": "shoulder"
+      },
+      {
+       "x": "muineál",
+       "en": "neck"
+      },
+      {
+       "x": "glúin",
+       "en": "knee"
+      },
+      {
+       "x": "méar",
+       "en": "finger"
+      },
+      {
+       "x": "croí",
+       "en": "heart"
+      },
+      {
+       "x": "cnámh",
+       "en": "bone"
+      },
+      {
+       "x": "fuil",
+       "en": "blood"
+      },
+      {
+       "x": "brionglóid",
+       "en": "dream"
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "The children are asleep upstairs.",
+       "x": "Tá na páistí ina gcodladh thuas staighre.",
+       "why": "They is ina + urú."
+      },
+      {
+       "en": "I had a lovely dream last night.",
+       "x": "Bhí brionglóid álainn agam aréir.",
+       "why": "I had is bhí and agam."
+      },
+      {
+       "en": "Her son will be a doctor next year.",
+       "x": "Beidh a mac ina dhochtúir an bhliain seo chugainn.",
+       "why": "He is ina + séimhiú."
+      },
+      {
+       "en": "Peadar was silent at the table.",
+       "x": "Bhí Peadar ina thost ag an mbord.",
+       "why": "He is ina + séimhiú."
+      },
+      {
+       "en": "There is a broken bone in her neck.",
+       "x": "Tá cnámh bhriste ina muineál.",
+       "why": "In her is ina, with no change."
+      },
+      {
+       "en": "We went to the party by ourselves.",
+       "x": "Chuamar go dtí an chóisir linn féin.",
+       "why": "Linn féin means by ourselves."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "She is asleep.",
+       "x": "Tá sí ina codladh.",
+       "why": "She is ina, with no change."
+      },
+      {
+       "en": "I was standing at the door.",
+       "x": "Bhí mé i mo sheasamh ag an doras.",
+       "why": "The state is i mo sheasamh."
+      },
+      {
+       "en": "Are you up yet? (to one person)",
+       "x": "An bhfuil tú i do shuí fós?",
+       "alts": [
+        "An bhfuil tú i do shuí go fóill?",
+        "An bhfuil tú éirithe fós?"
+       ],
+       "why": "Up, out of bed, is i do shuí."
+      },
+      {
+       "en": "He was a nurse.",
+       "x": "Bhí sé ina altra.",
+       "alts": [
+        "B'altra é.",
+        "Altra a bhí ann.",
+        "Altra ba ea é."
+       ],
+       "why": "He: ina, and a vowel doesn't change."
+      },
+      {
+       "en": "We were silent.",
+       "x": "Bhíomar inár dtost.",
+       "alts": [
+        "Bhí muid inár dtost."
+       ],
+       "why": "We is inár + urú."
+      },
+      {
+       "en": "I live by myself.",
+       "x": "Tá mé i mo chónaí liom féin.",
+       "alts": [
+        "Tá mé i mo chónaí i m'aonar.",
+        "Táim i mo chónaí liom féin.",
+        "Táim i mo chónaí i m'aonar.",
+        "Cónaím liom féin.",
+        "Cónaím i m'aonar.",
+        "Tá cónaí orm liom féin."
+       ],
+       "why": "Liom féin means by myself."
+      },
+      {
+       "en": "They were lying on the floor.",
+       "x": "Bhí siad ina luí ar an urlár.",
+       "why": "L doesn't change."
+      },
+      {
+       "en": "There is blood on my shoulder.",
+       "x": "Tá fuil ar mo ghualainn.",
+       "why": "Mo + séimhiú."
+      },
+      {
+       "en": "Be quiet! (to one person)",
+       "x": "Bí i do thost!",
+       "alts": [
+        "Bí ciúin!"
+       ],
+       "why": "Silent is i do thost."
+      }
+     ]
+    }
    ]
   },
   {
@@ -153,75 +612,239 @@
    "canDo": "say what is changing, how you got on and how you feel",
    "intro": "Getting with an adjective is ag éirí. Getting better or worse is ag dul i bhfeabhas or ag dul in olcas. Féin is self, and also own.",
    "words": [
-    {"x": "féin", "en": "self, own"},
-    {"x": "bród (m)", "en": "pride"},
-    {"x": "náire (f)", "en": "shame"},
-    {"x": "díomá (f)", "en": "disappointment"},
-    {"x": "uaigneas (m)", "en": "loneliness"},
-    {"x": "éad (m)", "en": "jealousy"},
-    {"x": "ionadh (m)", "en": "surprise"},
-    {"x": "strus (m)", "en": "stress"},
-    {"x": "uaigneach", "en": "lonely"},
-    {"x": "neirbhíseach", "en": "nervous"},
-    {"x": "suaimhneach", "en": "calm"},
-    {"x": "dóchasach", "en": "hopeful"},
-    {"x": "bródúil", "en": "proud"},
-    {"x": "feabhas (m)", "en": "improvement"},
-    {"x": "gortaím", "en": "I hurt"},
-    {"x": "éirigh le", "en": "succeed"}
+    {
+     "x": "féin",
+     "en": "self, own"
+    },
+    {
+     "x": "bród (m)",
+     "en": "pride"
+    },
+    {
+     "x": "náire (f)",
+     "en": "shame"
+    },
+    {
+     "x": "díomá (f)",
+     "en": "disappointment"
+    },
+    {
+     "x": "uaigneas (m)",
+     "en": "loneliness"
+    },
+    {
+     "x": "éad (m)",
+     "en": "jealousy"
+    },
+    {
+     "x": "ionadh (m)",
+     "en": "surprise"
+    },
+    {
+     "x": "strus (m)",
+     "en": "stress"
+    },
+    {
+     "x": "uaigneach",
+     "en": "lonely"
+    },
+    {
+     "x": "neirbhíseach",
+     "en": "nervous"
+    },
+    {
+     "x": "suaimhneach",
+     "en": "calm"
+    },
+    {
+     "x": "dóchasach",
+     "en": "hopeful"
+    },
+    {
+     "x": "bródúil",
+     "en": "proud"
+    },
+    {
+     "x": "feabhas (m)",
+     "en": "improvement"
+    },
+    {
+     "x": "gortaím",
+     "en": "I hurt"
+    },
+    {
+     "x": "éirigh le",
+     "en": "succeed"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "Getting: éirigh + adjective"},
-    {"t": "list", "items": [
-     "<i>Tá sé ag éirí dorcha.</i>: It's getting dark.",
-     "<i>D'éirigh sé tinn.</i>: He got ill.",
-     "<i>Éireoidh sé fuar.</i>: It will get cold.",
-     "<i>Tá na laethanta ag éirí níos giorra.</i>: The days are getting shorter."
-    ]},
-    {"t": "h", "text": "Getting better, getting worse"},
-    {"t": "list", "items": [
-     "<i>Tá mo chuid Gaeilge ag dul i bhfeabhas.</i>: My Irish is getting better.",
-     "<i>Tá an aimsir ag dul in olcas.</i>: The weather is getting worse.",
-     "<i>Chuaigh sí i bhfeabhas.</i>: She improved."
-    ]},
-    {"t": "h", "text": "éirigh and a preposition"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["D'éirigh mé ag a seacht.", "I got up at seven."],
-     ["D'éirigh mé as an bpost.", "I gave up the job."],
-     ["D'éirigh liom.", "I succeeded."],
-     ["Ar éirigh léi? D'éirigh. Níor éirigh.", "Did she succeed? Yes. No."],
-     ["Ní éireoidh leis.", "He will not succeed."],
-     ["Conas atá ag éirí leat?", "How are you getting on?"],
-     ["Tá ag éirí go maith linn.", "We are getting on well."],
-     ["Go n-éirí leat!", "Good luck!"]
-    ], "targetCols": [0]},
-    {"t": "p", "html": "With le the person is <i>liom, leat, leis</i>, and the verb has no sé or sí. To pass or fail an exam: <i>D'éirigh liom sa scrúdú</i>, <i>Theip orm sa scrúdú</i>."},
-    {"t": "h", "text": "féin: self and own"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["mé féin, tú féin", "myself, yourself"],
-     ["é féin, í féin", "himself, herself"],
-     ["muid féin, sibh féin, iad féin", "ourselves, yourselves, themselves"],
-     ["Rinne mé féin é.", "I did it myself."],
-     ["Ghortaigh sé é féin.", "He hurt himself."],
-     ["mo theach féin, m'airgead féin", "my own house, my own money"],
-     ["Go maith. Conas atá tú féin?", "Well. How are you yourself?"]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "Feelings"},
-    {"t": "p", "html": "A noun is on you: <i>Tá náire, díomá, uaigneas, éad, ionadh, bród, áthas, brón, imní orm</i>."},
-    {"t": "list", "items": [
-     "<i>Tá eagla orm roimh mhadraí.</i>: I'm afraid of dogs.",
-     "<i>Tá fearg orm leis.</i>: I'm angry with him.",
-     "<i>Tá bród orm asat. Tá mé bródúil asat.</i>: I'm proud of you.",
-     "<i>Tá sí faoi strus.</i>: She is under stress."
-    ]},
-    {"t": "p", "html": "An adjective goes with tá alone: <i>Tá mé neirbhíseach, uaigneach, suaimhneach, dóchasach</i>."},
-    {"t": "ex", "items": [
-     {"x": "Tá mé ag éirí tuirseach, agus tá mo cheann tinn.", "en": "I'm getting tired, and my head is sore."},
-     {"x": "Thosaigh sé a ghnó féin, ach níor éirigh leis.", "en": "He started his own business, but he didn't succeed."},
-     {"x": "Bhí sí neirbhíseach ar dtús, ach d'éirigh sí níos suaimhní.", "en": "She was nervous at first, but she got calmer."},
-     {"x": "Bhí ionadh orm nach raibh éad air.", "en": "I was surprised that he wasn't jealous."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>D'éirigh mé sa scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú</i>.<br><i>Tá sé ag éirigh fuar</i> is wrong: <i>Tá sé ag éirí fuar</i>.<br><i>Tá mé náire</i> is wrong: <i>Tá náire orm</i>."}
+    {
+     "t": "h",
+     "text": "Getting: éirigh + adjective"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá sé ag éirí dorcha.</i>: It's getting dark.",
+      "<i>D'éirigh sé tinn.</i>: He got ill.",
+      "<i>Éireoidh sé fuar.</i>: It will get cold.",
+      "<i>Tá na laethanta ag éirí níos giorra.</i>: The days are getting shorter."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Getting better, getting worse"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá mo chuid Gaeilge ag dul i bhfeabhas.</i>: My Irish is getting better.",
+      "<i>Tá an aimsir ag dul in olcas.</i>: The weather is getting worse.",
+      "<i>Chuaigh sí i bhfeabhas.</i>: She improved."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "éirigh and a preposition"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "D'éirigh mé ag a seacht.",
+       "I got up at seven."
+      ],
+      [
+       "D'éirigh mé as an bpost.",
+       "I gave up the job."
+      ],
+      [
+       "D'éirigh liom.",
+       "I succeeded."
+      ],
+      [
+       "Ar éirigh léi? D'éirigh. Níor éirigh.",
+       "Did she succeed? Yes. No."
+      ],
+      [
+       "Ní éireoidh leis.",
+       "He will not succeed."
+      ],
+      [
+       "Conas atá ag éirí leat?",
+       "How are you getting on?"
+      ],
+      [
+       "Tá ag éirí go maith linn.",
+       "We are getting on well."
+      ],
+      [
+       "Go n-éirí leat!",
+       "Good luck!"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With le the person is <i>liom, leat, leis</i>, and the verb has no sé or sí. To pass or fail an exam: <i>D'éirigh liom sa scrúdú</i>, <i>Theip orm sa scrúdú</i>."
+    },
+    {
+     "t": "h",
+     "text": "féin: self and own"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "mé féin, tú féin",
+       "myself, yourself"
+      ],
+      [
+       "é féin, í féin",
+       "himself, herself"
+      ],
+      [
+       "muid féin, sibh féin, iad féin",
+       "ourselves, yourselves, themselves"
+      ],
+      [
+       "Rinne mé féin é.",
+       "I did it myself."
+      ],
+      [
+       "Ghortaigh sé é féin.",
+       "He hurt himself."
+      ],
+      [
+       "mo theach féin, m'airgead féin",
+       "my own house, my own money"
+      ],
+      [
+       "Go maith. Conas atá tú féin?",
+       "Well. How are you yourself?"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Feelings"
+    },
+    {
+     "t": "p",
+     "html": "A noun is on you: <i>Tá náire, díomá, uaigneas, éad, ionadh, bród, áthas, brón, imní orm</i>."
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá eagla orm roimh mhadraí.</i>: I'm afraid of dogs.",
+      "<i>Tá fearg orm leis.</i>: I'm angry with him.",
+      "<i>Tá bród orm asat. Tá mé bródúil asat.</i>: I'm proud of you.",
+      "<i>Tá sí faoi strus.</i>: She is under stress."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "An adjective goes with tá alone: <i>Tá mé neirbhíseach, uaigneach, suaimhneach, dóchasach</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Tá mé ag éirí tuirseach, agus tá mo cheann tinn.",
+       "en": "I'm getting tired, and my head is sore."
+      },
+      {
+       "x": "Thosaigh sé a ghnó féin, ach níor éirigh leis.",
+       "en": "He started his own business, but he didn't succeed."
+      },
+      {
+       "x": "Bhí sí neirbhíseach ar dtús, ach d'éirigh sí níos suaimhní.",
+       "en": "She was nervous at first, but she got calmer."
+      },
+      {
+       "x": "Bhí ionadh orm nach raibh éad air.",
+       "en": "I was surprised that he wasn't jealous."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>D'éirigh mé sa scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú</i>.<br><i>Tá sé ag éirigh fuar</i> is wrong: <i>Tá sé ag éirí fuar</i>.<br><i>Tá mé náire</i> is wrong: <i>Tá náire orm</i>."
+    }
    ],
    "rules": [
     "ag éirí + adjective: Tá sé ag éirí dorcha.",
@@ -231,59 +854,326 @@
     "Tá náire orm, but Tá mé neirbhíseach. bródúil as"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "It's getting dark.", "options": ["Tá sé ag éirigh dorcha.", "Tá sé ag éirí dorcha.", "Tá sé éirí dorcha."], "answer": 1, "why": "Getting with an adjective is ag éirí."},
-     {"q": "I passed the exam.", "options": ["D'éirigh mé sa scrúdú.", "D'éirigh orm sa scrúdú.", "D'éirigh liom sa scrúdú."], "answer": 2, "why": "Succeed is éirigh le: liom."},
-     {"q": "My Irish is getting better.", "options": ["Tá mo chuid Gaeilge ag dul i bhfeabhas.", "Tá mo chuid Gaeilge ag éirí níos maith.", "Tá mo chuid Gaeilge ag dul níos feabhas."], "answer": 0, "why": "Getting better is ag dul i bhfeabhas."},
-     {"q": "He is ashamed.", "options": ["Tá sé náire.", "Tá náire air.", "Tá náire aige."], "answer": 1, "why": "Shame is on you: náire air."},
-     {"q": "I did it myself.", "options": ["Rinne mé é mise.", "Rinne féin mé é.", "Rinne mé féin é."], "answer": 2, "why": "Féin comes right after mé."},
-     {"q": "Your friend is going to do an exam. What do you say?", "options": ["Go n-éirí leat!", "D'éirigh leat!", "Éirigh as!"], "answer": 0, "why": "Good luck is go n-éirí leat."},
-     {"q": "I failed the exam.", "options": ["Theip mé an scrúdú.", "Theip orm sa scrúdú.", "Theip liom an scrúdú."], "answer": 1, "why": "Fail is theip ar: orm sa scrúdú."},
-     {"q": "She gave up the job.", "options": ["D'éirigh sí leis an bpost.", "D'éirigh sí suas an post.", "D'éirigh sí as an bpost."], "answer": 2, "why": "Give up is éirigh as."},
-     {"q": "Someone asks how you are. What do you answer?", "options": ["Go maith. Conas atá tú féin?", "Go maith. Conas atá féin tú?", "Go maith. Conas atá mé féin?"], "answer": 0, "why": "How are you yourself: tú féin."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Tá na hoícheanta ag ___ níos faide.", "x": "éirí", "en": "The nights are getting longer.", "why": "Getting is ag éirí."},
-     {"q": "D'éirigh ___ sa scrúdú. (she)", "x": "léi", "en": "She passed the exam.", "why": "Succeed is éirigh le: léi."},
-     {"q": "Ar éirigh ___? (they)", "x": "leo", "en": "Did they succeed?", "why": "Éirigh le: leo."},
-     {"q": "Tá an scéal ag dul in ___.", "x": "olcas", "en": "The situation is getting worse.", "why": "Getting worse is ag dul in olcas."},
-     {"q": "Thit sé agus ghortaigh sé é ___.", "x": "féin", "en": "He fell and hurt himself.", "why": "Himself is é féin."},
-     {"q": "Tá a teach ___ aici anois.", "x": "féin", "en": "She has her own house now.", "why": "Own is féin, after the noun."},
-     {"q": "Tá Eoin bródúil ___ Róisín.", "x": "as", "en": "Eoin is proud of Róisín.", "why": "Proud of is bródúil as."},
-     {"q": "Bhí ___ orm, mar rinne mé botún mór.", "x": "náire", "en": "I was ashamed, because I made a big mistake.", "why": "Ashamed: náire is on you."},
-     {"q": "Bíonn sé ___ strus i gcónaí.", "x": "faoi", "en": "He is always under stress.", "why": "Under stress is faoi strus."},
-     {"q": "Ná bí neirbhíseach. ___ leat. (éirigh, will)", "x": "Éireoidh", "en": "Don't be nervous. You will succeed.", "why": "The future is éireoidh, with leat and no tú."},
-     {"q": "Bhí éad ___, mar bhuaigh a dheartháir. (he)", "x": "air", "en": "He was jealous, because his brother won.", "why": "Jealousy is on you: air."}
-    ]},
-    {"kind": "match", "title": "Match the pairs", "items": [
-     {"x": "bród", "en": "pride"},
-     {"x": "náire", "en": "shame"},
-     {"x": "díomá", "en": "disappointment"},
-     {"x": "uaigneas", "en": "loneliness"},
-     {"x": "éad", "en": "jealousy"},
-     {"x": "ionadh", "en": "surprise"},
-     {"x": "dóchasach", "en": "hopeful"},
-     {"x": "suaimhneach", "en": "calm"}
-    ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "It is getting colder every day.", "x": "Tá sé ag éirí níos fuaire gach lá.", "why": "Ag éirí, then níos and the adjective."},
-     {"en": "How are you getting on in the new job?", "x": "Conas atá ag éirí leat sa phost nua?", "why": "Getting on is éirigh le."},
-     {"en": "Liam himself built the wall.", "x": "Thóg Liam féin an balla.", "why": "Féin comes right after the person."},
-     {"en": "My parents are proud of me.", "x": "Tá mo thuismitheoirí bródúil asam.", "why": "Proud of is bródúil as: asam."},
-     {"en": "She fell and hurt herself.", "x": "Thit sí agus ghortaigh sí í féin.", "why": "Herself is í féin."},
-     {"en": "I was surprised that he was lonely.", "x": "Bhí ionadh orm go raibh sé uaigneach.", "why": "Surprise is on you: ionadh orm."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "I'm getting tired.", "x": "Tá mé ag éirí tuirseach.", "alts": ["Táim ag éirí tuirseach.", "Tá tuirse ag teacht orm."], "why": "Getting is ag éirí."},
-     {"en": "The weather is getting worse.", "x": "Tá an aimsir ag dul in olcas.", "alts": ["Tá an aimsir ag éirí níos measa."], "why": "Getting worse is ag dul in olcas."},
-     {"en": "We succeeded.", "x": "D'éirigh linn.", "why": "Succeed is éirigh le: linn."},
-     {"en": "I was disappointed.", "x": "Bhí díomá orm.", "why": "Disappointment is on you."},
-     {"en": "She has her own car.", "x": "Tá a carr féin aici.", "why": "Own is féin, after the noun."},
-     {"en": "Did you do it yourself?", "x": "An ndearna tú féin é?", "alts": ["An ndearna sibh féin é?", "An tú féin a rinne é?", "An tusa féin a rinne é?"], "why": "Féin comes right after tú."},
-     {"en": "I'm proud of you.", "x": "Tá mé bródúil asat.", "alts": ["Táim bródúil asat.", "Tá bród orm asat.", "Tá mé bródúil asaibh.", "Táim bródúil asaibh."], "why": "Proud of is bródúil as: asat."},
-     {"en": "He gave up sugar.", "x": "D'éirigh sé as siúcra.", "alts": ["D'éirigh sé as an siúcra."], "why": "Give up is éirigh as."},
-     {"en": "I was nervous, but I am calm now.", "x": "Bhí mé neirbhíseach, ach tá mé suaimhneach anois.", "alts": ["Bhí mé neirbhíseach, ach táim suaimhneach anois.", "Bhí mé neirbhíseach, ach anois tá mé suaimhneach.", "Bhí mé neirbhíseach, ach tá mé socair anois."], "why": "An adjective goes with tá and no ar."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "It's getting dark.",
+       "options": [
+        "Tá sé ag éirigh dorcha.",
+        "Tá sé ag éirí dorcha.",
+        "Tá sé éirí dorcha."
+       ],
+       "answer": 1,
+       "why": "Getting with an adjective is ag éirí."
+      },
+      {
+       "q": "I passed the exam.",
+       "options": [
+        "D'éirigh mé sa scrúdú.",
+        "D'éirigh orm sa scrúdú.",
+        "D'éirigh liom sa scrúdú."
+       ],
+       "answer": 2,
+       "why": "Succeed is éirigh le, so it is liom."
+      },
+      {
+       "q": "My Irish is getting better.",
+       "options": [
+        "Tá mo chuid Gaeilge ag dul i bhfeabhas.",
+        "Tá mo chuid Gaeilge ag éirí níos maith.",
+        "Tá mo chuid Gaeilge ag dul níos feabhas."
+       ],
+       "answer": 0,
+       "why": "Getting better is ag dul i bhfeabhas."
+      },
+      {
+       "q": "He is ashamed.",
+       "options": [
+        "Tá sé náire.",
+        "Tá náire air.",
+        "Tá náire aige."
+       ],
+       "answer": 1,
+       "why": "Shame is on you: náire air."
+      },
+      {
+       "q": "I did it myself.",
+       "options": [
+        "Rinne mé é mise.",
+        "Rinne féin mé é.",
+        "Rinne mé féin é."
+       ],
+       "answer": 2,
+       "why": "Féin comes right after mé."
+      },
+      {
+       "q": "Your friend is going to do an exam. What do you say?",
+       "options": [
+        "Go n-éirí leat!",
+        "D'éirigh leat!",
+        "Éirigh as!"
+       ],
+       "answer": 0,
+       "why": "Good luck is go n-éirí leat."
+      },
+      {
+       "q": "I failed the exam.",
+       "options": [
+        "Theip mé an scrúdú.",
+        "Theip orm sa scrúdú.",
+        "Theip liom an scrúdú."
+       ],
+       "answer": 1,
+       "why": "Fail is theip ar: orm sa scrúdú."
+      },
+      {
+       "q": "She gave up the job.",
+       "options": [
+        "D'éirigh sí leis an bpost.",
+        "D'éirigh sí suas an post.",
+        "D'éirigh sí as an bpost."
+       ],
+       "answer": 2,
+       "why": "Give up is éirigh as."
+      },
+      {
+       "q": "Someone asks how you are. What do you answer?",
+       "options": [
+        "Go maith. Conas atá tú féin?",
+        "Go maith. Conas atá féin tú?",
+        "Go maith. Conas atá mé féin?"
+       ],
+       "answer": 0,
+       "why": "How are you yourself: tú féin."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Tá na hoícheanta ag ___ níos faide.",
+       "x": "éirí",
+       "en": "The nights are getting longer.",
+       "why": "Getting is ag éirí."
+      },
+      {
+       "q": "D'éirigh ___ sa scrúdú. (she)",
+       "x": "léi",
+       "en": "She passed the exam.",
+       "why": "Succeed is éirigh le, so it is léi."
+      },
+      {
+       "q": "Ar éirigh ___? (they)",
+       "x": "leo",
+       "en": "Did they succeed?",
+       "why": "The phrase is éirigh le, so it is leo."
+      },
+      {
+       "q": "Tá an scéal ag dul in ___.",
+       "x": "olcas",
+       "en": "The situation is getting worse.",
+       "why": "Getting worse is ag dul in olcas."
+      },
+      {
+       "q": "Thit sé agus ghortaigh sé é ___.",
+       "x": "féin",
+       "en": "He fell and hurt himself.",
+       "why": "Himself is é féin."
+      },
+      {
+       "q": "Tá a teach ___ aici anois.",
+       "x": "féin",
+       "en": "She has her own house now.",
+       "why": "Own is féin, after the noun."
+      },
+      {
+       "q": "Tá Eoin bródúil ___ Róisín.",
+       "x": "as",
+       "en": "Eoin is proud of Róisín.",
+       "why": "Proud of is bródúil as."
+      },
+      {
+       "q": "Bhí ___ orm, mar rinne mé botún mór.",
+       "x": "náire",
+       "en": "I was ashamed, because I made a big mistake.",
+       "why": "Ashamed: náire is on you."
+      },
+      {
+       "q": "Bíonn sé ___ strus i gcónaí.",
+       "x": "faoi",
+       "en": "He is always under stress.",
+       "why": "Under stress is faoi strus."
+      },
+      {
+       "q": "Ná bí neirbhíseach. ___ leat. (éirigh, will)",
+       "x": "Éireoidh",
+       "en": "Don't be nervous. You will succeed.",
+       "why": "The future is éireoidh, with leat and no tú."
+      },
+      {
+       "q": "Bhí éad ___, mar bhuaigh a dheartháir. (he)",
+       "x": "air",
+       "en": "He was jealous, because his brother won.",
+       "why": "Jealousy is on you: air."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "bród",
+       "en": "pride"
+      },
+      {
+       "x": "náire",
+       "en": "shame"
+      },
+      {
+       "x": "díomá",
+       "en": "disappointment"
+      },
+      {
+       "x": "uaigneas",
+       "en": "loneliness"
+      },
+      {
+       "x": "éad",
+       "en": "jealousy"
+      },
+      {
+       "x": "ionadh",
+       "en": "surprise"
+      },
+      {
+       "x": "dóchasach",
+       "en": "hopeful"
+      },
+      {
+       "x": "suaimhneach",
+       "en": "calm"
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "It is getting colder every day.",
+       "x": "Tá sé ag éirí níos fuaire gach lá.",
+       "why": "Ag éirí, then níos and the adjective."
+      },
+      {
+       "en": "How are you getting on in the new job?",
+       "x": "Conas atá ag éirí leat sa phost nua?",
+       "why": "Getting on is éirigh le."
+      },
+      {
+       "en": "Liam himself built the wall.",
+       "x": "Thóg Liam féin an balla.",
+       "why": "Féin comes right after the person."
+      },
+      {
+       "en": "My parents are proud of me.",
+       "x": "Tá mo thuismitheoirí bródúil asam.",
+       "why": "Proud of is bródúil as: asam."
+      },
+      {
+       "en": "She fell and hurt herself.",
+       "x": "Thit sí agus ghortaigh sí í féin.",
+       "why": "Herself is í féin."
+      },
+      {
+       "en": "I was surprised that he was lonely.",
+       "x": "Bhí ionadh orm go raibh sé uaigneach.",
+       "why": "Surprise is on you: ionadh orm."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "I'm getting tired.",
+       "x": "Tá mé ag éirí tuirseach.",
+       "alts": [
+        "Táim ag éirí tuirseach.",
+        "Tá tuirse ag teacht orm."
+       ],
+       "why": "Getting is ag éirí."
+      },
+      {
+       "en": "The weather is getting worse.",
+       "x": "Tá an aimsir ag dul in olcas.",
+       "alts": [
+        "Tá an aimsir ag éirí níos measa."
+       ],
+       "why": "Getting worse is ag dul in olcas."
+      },
+      {
+       "en": "We succeeded.",
+       "x": "D'éirigh linn.",
+       "why": "Succeed is éirigh le, so it is linn."
+      },
+      {
+       "en": "I was disappointed.",
+       "x": "Bhí díomá orm.",
+       "why": "Disappointment is on you."
+      },
+      {
+       "en": "She has her own car.",
+       "x": "Tá a carr féin aici.",
+       "why": "Own is féin, after the noun."
+      },
+      {
+       "en": "Did you do it yourself?",
+       "x": "An ndearna tú féin é?",
+       "alts": [
+        "An ndearna sibh féin é?",
+        "An tú féin a rinne é?",
+        "An tusa féin a rinne é?"
+       ],
+       "why": "Féin comes right after tú."
+      },
+      {
+       "en": "I'm proud of you.",
+       "x": "Tá mé bródúil asat.",
+       "alts": [
+        "Táim bródúil asat.",
+        "Tá bród orm asat.",
+        "Tá mé bródúil asaibh.",
+        "Táim bródúil asaibh."
+       ],
+       "why": "Proud of is bródúil as: asat."
+      },
+      {
+       "en": "He gave up sugar.",
+       "x": "D'éirigh sé as siúcra.",
+       "alts": [
+        "D'éirigh sé as an siúcra."
+       ],
+       "why": "Give up is éirigh as."
+      },
+      {
+       "en": "I was nervous, but I am calm now.",
+       "x": "Bhí mé neirbhíseach, ach tá mé suaimhneach anois.",
+       "alts": [
+        "Bhí mé neirbhíseach, ach táim suaimhneach anois.",
+        "Bhí mé neirbhíseach, ach anois tá mé suaimhneach.",
+        "Bhí mé neirbhíseach, ach tá mé socair anois."
+       ],
+       "why": "An adjective goes with tá and no ar."
+      }
+     ]
+    }
    ]
   },
   {
@@ -292,78 +1182,234 @@
    "canDo": "say what is wrong with you, understand the doctor, and talk about keeping fit and studying",
    "intro": "Phrases for the doctor, for keeping well and for courses and exams.",
    "words": [
-    {"x": "sláinte (f)", "en": "health"},
-    {"x": "fiabhras (m)", "en": "fever"},
-    {"x": "scornach (f)", "en": "throat"},
-    {"x": "casacht (f)", "en": "cough"},
-    {"x": "cógas (m)", "en": "medicine"},
-    {"x": "cógaslann (f)", "en": "pharmacy"},
-    {"x": "oideas (m)", "en": "prescription, recipe"},
-    {"x": "fiaclóir (m)", "en": "dentist"},
-    {"x": "aclaíocht (f)", "en": "exercise"},
-    {"x": "aclaí", "en": "fit"},
-    {"x": "giomnáisiam (m)", "en": "gym"},
-    {"x": "toitín (m)", "en": "cigarette"},
-    {"x": "scrúdú (m)", "en": "exam"},
-    {"x": "cúrsa (m)", "en": "course"},
-    {"x": "teanga (f)", "en": "language, tongue"},
-    {"x": "botún (m)", "en": "mistake"}
+    {
+     "x": "sláinte (f)",
+     "en": "health"
+    },
+    {
+     "x": "fiabhras (m)",
+     "en": "fever"
+    },
+    {
+     "x": "scornach (f)",
+     "en": "throat"
+    },
+    {
+     "x": "casacht (f)",
+     "en": "cough"
+    },
+    {
+     "x": "cógas (m)",
+     "en": "medicine"
+    },
+    {
+     "x": "cógaslann (f)",
+     "en": "pharmacy"
+    },
+    {
+     "x": "oideas (m)",
+     "en": "prescription, recipe"
+    },
+    {
+     "x": "fiaclóir (m)",
+     "en": "dentist"
+    },
+    {
+     "x": "aclaíocht (f)",
+     "en": "exercise"
+    },
+    {
+     "x": "aclaí",
+     "en": "fit"
+    },
+    {
+     "x": "giomnáisiam (m)",
+     "en": "gym"
+    },
+    {
+     "x": "toitín (m)",
+     "en": "cigarette"
+    },
+    {
+     "x": "scrúdú (m)",
+     "en": "exam"
+    },
+    {
+     "x": "cúrsa (m)",
+     "en": "course"
+    },
+    {
+     "x": "teanga (f)",
+     "en": "language, tongue"
+    },
+    {
+     "x": "botún (m)",
+     "en": "mistake"
+    }
    ],
    "blocks": [
-    {"t": "h", "text": "What's wrong?"},
-    {"t": "table", "head": ["Irish", "English"], "rows": [
-     ["Cad atá ort?", "What's wrong with you?"],
-     ["Tá fiabhras orm.", "I have a fever."],
-     ["Tá mo theocht ard.", "My temperature is high."],
-     ["Tá casacht orm le cúpla lá.", "I've had a cough for a few days."],
-     ["Tá mo scornach tinn.", "My throat is sore."],
-     ["Tá pian i mo ghualainn.", "I have a pain in my shoulder."],
-     ["D'éirigh mé tinn Dé Máirt.", "I got ill on Tuesday."],
-     ["Ghortaigh mé mo ghlúin.", "I hurt my knee."],
-     ["Thit sí den rothar.", "She fell off the bicycle."]
-    ], "targetCols": [0]},
-    {"t": "h", "text": "My, his, her"},
-    {"t": "table", "head": ["", "back", "knee", "leg, foot"], "rows": [
-     ["my", "mo dhroim", "mo ghlúin", "mo chos"],
-     ["his", "a dhroim", "a ghlúin", "a chos"],
-     ["her", "a droim", "a glúin", "a cos"]
-    ], "targetCols": [1, 2, 3]},
-    {"t": "h", "text": "The doctor's advice"},
-    {"t": "list", "items": [
-     "<i>Lig do scíth.</i> <i>Ba chóir duit do scíth a ligean.</i>: Rest. You should rest.",
-     "<i>Ba chóir duit fanacht sa leaba.</i>: You should stay in bed.",
-     "<i>Ól go leor uisce.</i>: Drink plenty of water.",
-     "<i>Glac an cógas trí huaire sa lá.</i>: Take the medicine three times a day.",
-     "<i>Ná hith feoil go fóill.</i>: Don't eat meat yet.",
-     "<i>Tabharfaidh mé oideas duit.</i>: I'll give you a prescription.",
-     "<i>Téigh go dtí an chógaslann.</i>: Go to the pharmacy.",
-     "<i>Tabhair aire duit féin.</i>: Take care of yourself."
-    ]},
-    {"t": "h", "text": "Keeping well"},
-    {"t": "list", "items": [
-     "<i>An duine aclaí thú? Is ea. Ní hea.</i>: Are you a fit person? Yes. No.",
-     "<i>Déanaim aclaíocht dhá uair sa tseachtain.</i>: I exercise twice a week.",
-     "<i>Téim go dtí an giomnáisiam.</i>: I go to the gym.",
-     "<i>Ní chaithim toitíní. D'éirigh mé as.</i>: I don't smoke. I gave up.",
-     "<i>Tá orm meáchan a chailleadh.</i>: I have to lose weight."
-    ]},
-    {"t": "h", "text": "Study"},
-    {"t": "list", "items": [
-     "<i>Tá mé ag freastal ar chúrsa.</i>: I'm attending a course.",
-     "<i>Tá mé ag déanamh staidéir ar an stair.</i>: I'm studying history.",
-     "<i>Rinne mé scrúdú, agus d'éirigh liom.</i>: I did an exam, and I passed.",
-     "<i>an t-ábhar is fearr liom</i>: my favourite subject",
-     "<i>Tá mé go maith ag snámh.</i>: I'm good at swimming.",
-     "<i>Tá Fraincis agus Gearmáinis aici.</i>: She speaks French and German.",
-     "<i>Tá mé ag foghlaim Gaeilge le bliain.</i>: I've been learning Irish for a year."
-    ]},
-    {"t": "ex", "items": [
-     {"x": "Bhí fiabhras uirthi, agus d'fhan sí sa leaba ar feadh seachtaine.", "en": "She had a fever, and she stayed in bed for a week."},
-     {"x": "Is teanga dheacair í, agus déanaim botúin, ach tá mé ag dul i bhfeabhas.", "en": "It's a difficult language, and I make mistakes, but I'm getting better."},
-     {"x": "Tá coinne agam leis an bhfiaclóir, mar tá m'fhiacail tinn.", "en": "I have an appointment with the dentist, because my tooth is sore."},
-     {"x": "Tá an tsláinte níos tábhachtaí ná an t-airgead.", "en": "Health is more important than money."}
-    ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Tá mé pian i mo dhroim</i> is wrong: <i>Tá pian i mo dhroim</i>.<br><i>Dhearna mé scrúdú</i> is wrong for I did an exam: <i>Rinne mé scrúdú</i>.<br><i>ag freastal chúrsa</i> is wrong: <i>ag freastal ar chúrsa</i>."}
+    {
+     "t": "h",
+     "text": "What's wrong?"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Irish",
+      "English"
+     ],
+     "rows": [
+      [
+       "Cad atá ort?",
+       "What's wrong with you?"
+      ],
+      [
+       "Tá fiabhras orm.",
+       "I have a fever."
+      ],
+      [
+       "Tá mo theocht ard.",
+       "My temperature is high."
+      ],
+      [
+       "Tá casacht orm le cúpla lá.",
+       "I've had a cough for a few days."
+      ],
+      [
+       "Tá mo scornach tinn.",
+       "My throat is sore."
+      ],
+      [
+       "Tá pian i mo ghualainn.",
+       "I have a pain in my shoulder."
+      ],
+      [
+       "D'éirigh mé tinn Dé Máirt.",
+       "I got ill on Tuesday."
+      ],
+      [
+       "Ghortaigh mé mo ghlúin.",
+       "I hurt my knee."
+      ],
+      [
+       "Thit sí den rothar.",
+       "She fell off the bicycle."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "My, his, her"
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "back",
+      "knee",
+      "leg, foot"
+     ],
+     "rows": [
+      [
+       "my",
+       "mo dhroim",
+       "mo ghlúin",
+       "mo chos"
+      ],
+      [
+       "his",
+       "a dhroim",
+       "a ghlúin",
+       "a chos"
+      ],
+      [
+       "her",
+       "a droim",
+       "a glúin",
+       "a cos"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The doctor's advice"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Lig do scíth.</i> <i>Ba chóir duit do scíth a ligean.</i>: Rest. You should rest.",
+      "<i>Ba chóir duit fanacht sa leaba.</i>: You should stay in bed.",
+      "<i>Ól go leor uisce.</i>: Drink plenty of water.",
+      "<i>Glac an cógas trí huaire sa lá.</i>: Take the medicine three times a day.",
+      "<i>Ná hith feoil go fóill.</i>: Don't eat meat yet.",
+      "<i>Tabharfaidh mé oideas duit.</i>: I'll give you a prescription.",
+      "<i>Téigh go dtí an chógaslann.</i>: Go to the pharmacy.",
+      "<i>Tabhair aire duit féin.</i>: Take care of yourself."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Keeping well"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>An duine aclaí thú? Is ea. Ní hea.</i>: Are you a fit person? Yes. No.",
+      "<i>Déanaim aclaíocht dhá uair sa tseachtain.</i>: I exercise twice a week.",
+      "<i>Téim go dtí an giomnáisiam.</i>: I go to the gym.",
+      "<i>Ní chaithim toitíní. D'éirigh mé as.</i>: I don't smoke. I gave up.",
+      "<i>Tá orm meáchan a chailleadh.</i>: I have to lose weight."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Study"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Tá mé ag freastal ar chúrsa.</i>: I'm attending a course.",
+      "<i>Tá mé ag déanamh staidéir ar an stair.</i>: I'm studying history.",
+      "<i>Rinne mé scrúdú, agus d'éirigh liom.</i>: I did an exam, and I passed.",
+      "<i>an t-ábhar is fearr liom</i>: my favourite subject",
+      "<i>Tá mé go maith ag snámh.</i>: I'm good at swimming.",
+      "<i>Tá Fraincis agus Gearmáinis aici.</i>: She speaks French and German.",
+      "<i>Tá mé ag foghlaim Gaeilge le bliain.</i>: I've been learning Irish for a year."
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Bhí fiabhras uirthi, agus d'fhan sí sa leaba ar feadh seachtaine.",
+       "en": "She had a fever, and she stayed in bed for a week."
+      },
+      {
+       "x": "Is teanga dheacair í, agus déanaim botúin, ach tá mé ag dul i bhfeabhas.",
+       "en": "It's a difficult language, and I make mistakes, but I'm getting better."
+      },
+      {
+       "x": "Tá coinne agam leis an bhfiaclóir, mar tá m'fhiacail tinn.",
+       "en": "I have an appointment with the dentist, because my tooth is sore."
+      },
+      {
+       "x": "Tá an tsláinte níos tábhachtaí ná an t-airgead.",
+       "en": "Health is more important than money."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out.</b> <i>Tá mé pian i mo dhroim</i> is wrong: <i>Tá pian i mo dhroim</i>.<br><i>Dhearna mé scrúdú</i> is wrong for I did an exam: <i>Rinne mé scrúdú</i>.<br><i>ag freastal chúrsa</i> is wrong: <i>ag freastal ar chúrsa</i>."
+    }
    ],
    "rules": [
     "Tá fiabhras, casacht, slaghdán orm. Tá pian i mo dhroim.",
@@ -373,60 +1419,372 @@
     "Rinne mé scrúdú. go maith ag"
    ],
    "sets": [
-    {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "I have a fever.", "options": ["Tá fiabhras agam.", "Tá mé fiabhras.", "Tá fiabhras orm."], "answer": 2, "why": "An illness is on you."},
-     {"q": "She hurt her knee.", "options": ["Ghortaigh sí a glúin.", "Ghortaigh sí a ghlúin.", "Ghortaigh sí a nglúin."], "answer": 0, "why": "After her there is no séimhiú."},
-     {"q": "I have a pain in my back.", "options": ["Tá mé pian i mo dhroim.", "Tá pian i mo dhroim.", "Tá mo dhroim pian."], "answer": 1, "why": "Tá pian, then where it is: i mo dhroim."},
-     {"q": "I did an exam yesterday.", "options": ["Dhearna mé scrúdú inné.", "Déan mé scrúdú inné.", "Rinne mé scrúdú inné."], "answer": 2, "why": "You do an exam. The past of déan is rinne."},
-     {"q": "I'm attending a course.", "options": ["Tá mé ag freastal ar chúrsa.", "Tá mé ag freastal chúrsa.", "Tá mé ag freastal i gcúrsa."], "answer": 0, "why": "Attend is freastal ar."},
-     {"q": "A friend has a prescription in her hand. What do you say?", "options": ["Téigh go dtí an giomnáisiam.", "Téigh go dtí an chógaslann.", "Téigh chuig an bhfiaclóir."], "answer": 1, "why": "You bring a prescription to the pharmacy."},
-     {"q": "The doctor asks how long you have had the cough. What do you answer?", "x": "Cé chomh fada atá an chasacht sin ort?", "options": ["Trí lá ó shin.", "I gceann trí lá.", "Le trí lá anuas."], "answer": 2, "why": "It is still going on: le."},
-     {"q": "Take care of yourself.", "options": ["Tabhair aire duit féin.", "Tabhair aire ort féin.", "Tabhair aire tú féin."], "answer": 0, "why": "Take care of is tabhair aire do."},
-     {"q": "I'm good at swimming.", "options": ["Tá mé maith i snámh.", "Tá mé go maith ag snámh.", "Tá mé go maith snámh."], "answer": 1, "why": "Good at is go maith ag."}
-    ]},
-    {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
-     {"q": "Bhris sé a ___. (cos)", "x": "chos", "en": "He broke his leg.", "why": "His: séimhiú."},
-     {"q": "Thit sí agus ghortaigh sí a ___. (droim)", "x": "droim", "en": "She fell and hurt her back.", "why": "Her: no séimhiú."},
-     {"q": "Tá tuirse ort. Lig do ___.", "x": "scíth", "en": "You're tired. Rest.", "why": "Rest is lig do scíth."},
-     {"q": "Glac an cógas seo trí ___ sa lá.", "x": "huaire", "en": "Take this medicine three times a day.", "why": "Three times is trí huaire."},
-     {"q": "D'éirigh Seán ___ na toitíní.", "x": "as", "en": "Seán gave up cigarettes.", "why": "Give up is éirigh as."},
-     {"q": "Tá sí ag freastal ___ an ollscoil.", "x": "ar", "en": "She is attending the university.", "why": "Attend is freastal ar."},
-     {"q": "Tá mé ag déanamh staidéir ___ an stair.", "x": "ar", "en": "I'm studying history.", "why": "Study is staidéar a dhéanamh ar."},
-     {"q": "Tabhair ___ do do shláinte.", "x": "aire", "en": "Take care of your health.", "why": "Take care of is tabhair aire do."},
-     {"q": "Tá casacht air ___ Luan.", "x": "ón", "en": "He has had a cough since Monday.", "why": "Since is ó, and ó + an is ón."},
-     {"q": "Thit an páiste ___ rothar.", "x": "den", "en": "The child fell off the bicycle.", "why": "Off is de, and de + an is den."}
-    ]},
-    {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "What's wrong with you? (to one person)", "x": "Cad atá ort?", "alts": ["Cad tá ort?", "Céard atá ort?", "Cad é atá ort?"], "why": "What is on you: cad atá ort."},
-     {"en": "I have a cough and my throat is sore.", "x": "Tá casacht orm agus tá mo scornach tinn.", "alts": ["Tá casacht orm agus tá scornach thinn orm.", "Tá casacht agus scornach thinn orm."], "why": "A cough is on you: orm."},
-     {"en": "He hurt his knee.", "x": "Ghortaigh sé a ghlúin.", "why": "His: séimhiú."},
-     {"en": "You should rest. (to one person)", "x": "Ba chóir duit do scíth a ligean.", "alts": ["Ba cheart duit do scíth a ligean.", "Ba chóir duit sos a ghlacadh.", "Ba cheart duit sos a ghlacadh.", "Ba chóir duit scíth a ligean.", "Ba cheart duit scíth a ligean."], "why": "To rest: do scíth a ligean."},
-     {"en": "I exercise twice a week.", "x": "Déanaim aclaíocht dhá uair sa tseachtain.", "alts": ["Déanaim aclaíocht faoi dhó sa tseachtain.", "Dhá uair sa tseachtain déanaim aclaíocht."], "why": "Twice is dhá uair."},
-     {"en": "She gave up cigarettes.", "x": "D'éirigh sí as na toitíní.", "alts": ["D'éirigh sí as toitíní."], "why": "Give up is éirigh as."},
-     {"en": "They passed the exam.", "x": "D'éirigh leo sa scrúdú.", "why": "Succeed is éirigh le: leo."},
-     {"en": "I made a mistake.", "x": "Rinne mé botún.", "alts": ["Rinne mé dearmad."], "why": "Mistake is botún."},
-     {"en": "I have been attending this course for a month.", "x": "Tá mé ag freastal ar an gcúrsa seo le mí.", "alts": ["Táim ag freastal ar an gcúrsa seo le mí.", "Tá mé ag freastal ar an gcúrsa seo le mí anuas.", "Táim ag freastal ar an gcúrsa seo le mí anuas.", "Tá mé ag freastal ar an chúrsa seo le mí."], "why": "Still going on: tá and le."}
-    ]},
-    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "An mhaith leat teacht linn?", "x": "Ar mhaith leat teacht linn?", "en": "Would you like to come with us?", "why": "The question of ba is ar."},
-     {"bad": "Ba cheart tú labhairt leis.", "x": "Ba cheart duit labhairt leis.", "alts": ["Ba chóir duit labhairt leis."], "en": "You should speak to him.", "why": "Should goes with do: duit."},
-     {"bad": "An bhféadfá an doras dún?", "x": "An bhféadfá an doras a dhúnadh?", "en": "Could you close the door?", "why": "The thing, then a and the infinitive."},
-     {"bad": "Tá scríofa agam an litir.", "x": "Tá an litir scríofa agam.", "alts": ["Scríobh mé an litir."], "en": "I have written the letter.", "why": "The thing comes right after tá."},
-     {"bad": "Chaill sí a eochair.", "x": "Chaill sí a heochair.", "en": "She lost her key.", "why": "Her: h before a vowel."},
-     {"bad": "Tá ár athair ar scor.", "x": "Tá ár n-athair ar scor.", "en": "Our father is retired.", "why": "Our: n- before a vowel."},
-     {"bad": "Tá mo deirfiúr ag obair mar altra.", "x": "Tá mo dheirfiúr ag obair mar altra.", "en": "My sister is working as a nurse.", "why": "Mo + séimhiú."},
-     {"bad": "Thit an cupán den bord.", "x": "Thit an cupán den bhord.", "en": "The cup fell off the table.", "why": "Den puts séimhiú on b."},
-     {"bad": "D'íoc mé do na bróga.", "x": "D'íoc mé as na bróga.", "en": "I paid for the shoes.", "why": "Pay for is íoc as."},
-     {"bad": "Bain as do chóta.", "x": "Bain díot do chóta.", "alts": ["Bain do chóta díot."], "en": "Take off your coat.", "why": "Off you is díot."}
-    ]},
-    {"kind": "gap", "title": "Back again: how long", "help": "Use le, ar feadh or ó shin.", "items": [
-     {"q": "Tá mo scornach tinn ___ seachtain.", "x": "le", "en": "My throat has been sore for a week.", "why": "Still going on: le."},
-     {"q": "Bhí sí san ospidéal ___ coicíse.", "x": "ar feadh", "en": "She was in hospital for a fortnight.", "why": "Finished: ar feadh."},
-     {"q": "Bhris mé mo chos bliain ___.", "x": "ó shin", "en": "I broke my leg a year ago.", "why": "Ago is ó shin, after the time."},
-     {"q": "Tá Liam ina thost ___ dhá lá.", "x": "le", "en": "Liam has been silent for two days.", "why": "Still going on: le."},
-     {"q": "Chodail mé ___ deich n-uaire an chloig.", "x": "ar feadh", "en": "I slept for ten hours.", "why": "Finished: ar feadh."},
-     {"q": "D'éirigh mé as na toitíní ceithre bliana ___.", "x": "ó shin", "en": "I gave up cigarettes four years ago.", "why": "Ago is ó shin, after the time."}
-    ]}
+    {
+     "kind": "choose",
+     "title": "Which one is right?",
+     "items": [
+      {
+       "q": "I have a fever.",
+       "options": [
+        "Tá fiabhras agam.",
+        "Tá mé fiabhras.",
+        "Tá fiabhras orm."
+       ],
+       "answer": 2,
+       "why": "An illness is on you."
+      },
+      {
+       "q": "She hurt her knee.",
+       "options": [
+        "Ghortaigh sí a glúin.",
+        "Ghortaigh sí a ghlúin.",
+        "Ghortaigh sí a nglúin."
+       ],
+       "answer": 0,
+       "why": "After her there is no séimhiú."
+      },
+      {
+       "q": "I have a pain in my back.",
+       "options": [
+        "Tá mé pian i mo dhroim.",
+        "Tá pian i mo dhroim.",
+        "Tá mo dhroim pian."
+       ],
+       "answer": 1,
+       "why": "Tá pian, then where it is: i mo dhroim."
+      },
+      {
+       "q": "I did an exam yesterday.",
+       "options": [
+        "Dhearna mé scrúdú inné.",
+        "Déan mé scrúdú inné.",
+        "Rinne mé scrúdú inné."
+       ],
+       "answer": 2,
+       "why": "You do an exam. The past of déan is rinne."
+      },
+      {
+       "q": "I'm attending a course.",
+       "options": [
+        "Tá mé ag freastal ar chúrsa.",
+        "Tá mé ag freastal chúrsa.",
+        "Tá mé ag freastal i gcúrsa."
+       ],
+       "answer": 0,
+       "why": "Attend is freastal ar."
+      },
+      {
+       "q": "A friend has a prescription in her hand. What do you say?",
+       "options": [
+        "Téigh go dtí an giomnáisiam.",
+        "Téigh go dtí an chógaslann.",
+        "Téigh chuig an bhfiaclóir."
+       ],
+       "answer": 1,
+       "why": "You bring a prescription to the pharmacy."
+      },
+      {
+       "q": "The doctor asks how long you have had the cough. What do you answer?",
+       "x": "Cé chomh fada atá an chasacht sin ort?",
+       "options": [
+        "Trí lá ó shin.",
+        "I gceann trí lá.",
+        "Le trí lá anuas."
+       ],
+       "answer": 2,
+       "why": "It is still going on: le."
+      },
+      {
+       "q": "Take care of yourself.",
+       "options": [
+        "Tabhair aire duit féin.",
+        "Tabhair aire ort féin.",
+        "Tabhair aire tú féin."
+       ],
+       "answer": 0,
+       "why": "Take care of is tabhair aire do."
+      },
+      {
+       "q": "I'm good at swimming.",
+       "options": [
+        "Tá mé maith i snámh.",
+        "Tá mé go maith ag snámh.",
+        "Tá mé go maith snámh."
+       ],
+       "answer": 1,
+       "why": "Good at is go maith ag."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "The missing word",
+     "help": "One word in each gap.",
+     "items": [
+      {
+       "q": "Bhris sé a ___. (cos)",
+       "x": "chos",
+       "en": "He broke his leg.",
+       "why": "With his there is séimhiú."
+      },
+      {
+       "q": "Thit sí agus ghortaigh sí a ___. (droim)",
+       "x": "droim",
+       "en": "She fell and hurt her back.",
+       "why": "With her there is no séimhiú."
+      },
+      {
+       "q": "Tá tuirse ort. Lig do ___.",
+       "x": "scíth",
+       "en": "You're tired. Rest.",
+       "why": "Rest is lig do scíth."
+      },
+      {
+       "q": "Glac an cógas seo trí ___ sa lá.",
+       "x": "huaire",
+       "en": "Take this medicine three times a day.",
+       "why": "Three times is trí huaire."
+      },
+      {
+       "q": "D'éirigh Seán ___ na toitíní.",
+       "x": "as",
+       "en": "Seán gave up cigarettes.",
+       "why": "Give up is éirigh as."
+      },
+      {
+       "q": "Tá sí ag freastal ___ an ollscoil.",
+       "x": "ar",
+       "en": "She is attending the university.",
+       "why": "Attend is freastal ar."
+      },
+      {
+       "q": "Tá mé ag déanamh staidéir ___ an stair.",
+       "x": "ar",
+       "en": "I'm studying history.",
+       "why": "Study is staidéar a dhéanamh ar."
+      },
+      {
+       "q": "Tabhair ___ do do shláinte.",
+       "x": "aire",
+       "en": "Take care of your health.",
+       "why": "Take care of is tabhair aire do."
+      },
+      {
+       "q": "Tá casacht air ___ Luan.",
+       "x": "ón",
+       "en": "He has had a cough since Monday.",
+       "why": "Since is ó, and ó + an is ón."
+      },
+      {
+       "q": "Thit an páiste ___ rothar.",
+       "x": "den",
+       "en": "The child fell off the bicycle.",
+       "why": "Off is de, and de + an is den."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Irish",
+     "items": [
+      {
+       "en": "What's wrong with you? (to one person)",
+       "x": "Cad atá ort?",
+       "alts": [
+        "Cad tá ort?",
+        "Céard atá ort?",
+        "Cad é atá ort?"
+       ],
+       "why": "What is on you: cad atá ort."
+      },
+      {
+       "en": "I have a cough and my throat is sore.",
+       "x": "Tá casacht orm agus tá mo scornach tinn.",
+       "alts": [
+        "Tá casacht orm agus tá scornach thinn orm.",
+        "Tá casacht agus scornach thinn orm."
+       ],
+       "why": "A cough is on you: orm."
+      },
+      {
+       "en": "He hurt his knee.",
+       "x": "Ghortaigh sé a ghlúin.",
+       "why": "With his there is séimhiú."
+      },
+      {
+       "en": "You should rest. (to one person)",
+       "x": "Ba chóir duit do scíth a ligean.",
+       "alts": [
+        "Ba cheart duit do scíth a ligean.",
+        "Ba chóir duit sos a ghlacadh.",
+        "Ba cheart duit sos a ghlacadh.",
+        "Ba chóir duit scíth a ligean.",
+        "Ba cheart duit scíth a ligean."
+       ],
+       "why": "To rest: do scíth a ligean."
+      },
+      {
+       "en": "I exercise twice a week.",
+       "x": "Déanaim aclaíocht dhá uair sa tseachtain.",
+       "alts": [
+        "Déanaim aclaíocht faoi dhó sa tseachtain.",
+        "Dhá uair sa tseachtain déanaim aclaíocht."
+       ],
+       "why": "Twice is dhá uair."
+      },
+      {
+       "en": "She gave up cigarettes.",
+       "x": "D'éirigh sí as na toitíní.",
+       "alts": [
+        "D'éirigh sí as toitíní."
+       ],
+       "why": "Give up is éirigh as."
+      },
+      {
+       "en": "They passed the exam.",
+       "x": "D'éirigh leo sa scrúdú.",
+       "why": "Succeed is éirigh le, so it is leo."
+      },
+      {
+       "en": "I made a mistake.",
+       "x": "Rinne mé botún.",
+       "alts": [
+        "Rinne mé dearmad."
+       ],
+       "why": "Mistake is botún."
+      },
+      {
+       "en": "I have been attending this course for a month.",
+       "x": "Tá mé ag freastal ar an gcúrsa seo le mí.",
+       "alts": [
+        "Táim ag freastal ar an gcúrsa seo le mí.",
+        "Tá mé ag freastal ar an gcúrsa seo le mí anuas.",
+        "Táim ag freastal ar an gcúrsa seo le mí anuas.",
+        "Tá mé ag freastal ar an chúrsa seo le mí."
+       ],
+       "why": "Still going on: tá and le."
+      }
+     ]
+    },
+    {
+     "kind": "fix",
+     "title": "Back again",
+     "help": "One mistake in each line.",
+     "items": [
+      {
+       "bad": "An mhaith leat teacht linn?",
+       "x": "Ar mhaith leat teacht linn?",
+       "en": "Would you like to come with us?",
+       "why": "The question of ba is ar."
+      },
+      {
+       "bad": "Ba cheart tú labhairt leis.",
+       "x": "Ba cheart duit labhairt leis.",
+       "alts": [
+        "Ba chóir duit labhairt leis."
+       ],
+       "en": "You should speak to him.",
+       "why": "Should goes with do: duit."
+      },
+      {
+       "bad": "An bhféadfá an doras dún?",
+       "x": "An bhféadfá an doras a dhúnadh?",
+       "en": "Could you close the door?",
+       "why": "The thing, then a and the infinitive."
+      },
+      {
+       "bad": "Tá scríofa agam an litir.",
+       "x": "Tá an litir scríofa agam.",
+       "alts": [
+        "Scríobh mé an litir."
+       ],
+       "en": "I have written the letter.",
+       "why": "The thing comes right after tá."
+      },
+      {
+       "bad": "Chaill sí a eochair.",
+       "x": "Chaill sí a heochair.",
+       "en": "She lost her key.",
+       "why": "With her there is h before a vowel."
+      },
+      {
+       "bad": "Tá ár athair ar scor.",
+       "x": "Tá ár n-athair ar scor.",
+       "en": "Our father is retired.",
+       "why": "With our there is n- before a vowel."
+      },
+      {
+       "bad": "Tá mo deirfiúr ag obair mar altra.",
+       "x": "Tá mo dheirfiúr ag obair mar altra.",
+       "en": "My sister is working as a nurse.",
+       "why": "Mo + séimhiú."
+      },
+      {
+       "bad": "Thit an cupán den bord.",
+       "x": "Thit an cupán den bhord.",
+       "en": "The cup fell off the table.",
+       "why": "Den puts séimhiú on b."
+      },
+      {
+       "bad": "D'íoc mé do na bróga.",
+       "x": "D'íoc mé as na bróga.",
+       "en": "I paid for the shoes.",
+       "why": "Pay for is íoc as."
+      },
+      {
+       "bad": "Bain as do chóta.",
+       "x": "Bain díot do chóta.",
+       "alts": [
+        "Bain do chóta díot."
+       ],
+       "en": "Take off your coat.",
+       "why": "Off you is díot."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Back again: how long",
+     "help": "Use le, ar feadh or ó shin.",
+     "items": [
+      {
+       "q": "Tá mo scornach tinn ___ seachtain.",
+       "x": "le",
+       "en": "My throat has been sore for a week.",
+       "why": "Le means still going on."
+      },
+      {
+       "q": "Bhí sí san ospidéal ___ coicíse.",
+       "x": "ar feadh",
+       "en": "She was in hospital for a fortnight.",
+       "why": "Ar feadh means finished."
+      },
+      {
+       "q": "Bhris mé mo chos bliain ___.",
+       "x": "ó shin",
+       "en": "I broke my leg a year ago.",
+       "why": "Ago is ó shin, after the time."
+      },
+      {
+       "q": "Tá Liam ina thost ___ dhá lá.",
+       "x": "le",
+       "en": "Liam has been silent for two days.",
+       "why": "Le means still going on."
+      },
+      {
+       "q": "Chodail mé ___ deich n-uaire an chloig.",
+       "x": "ar feadh",
+       "en": "I slept for ten hours.",
+       "why": "Ar feadh means finished."
+      },
+      {
+       "q": "D'éirigh mé as na toitíní ceithre bliana ___.",
+       "x": "ó shin",
+       "en": "I gave up cigarettes four years ago.",
+       "why": "Ago is ó shin, after the time."
+      }
+     ]
+    }
    ]
   }
  ],
@@ -437,66 +1795,269 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Níor tháinig Liam amach as an teach buí ar feadh dhá lá.", "en": "Liam didn't come out of the yellow house for two days."},
-     {"x": "Tráthnóna Dé Máirt chuaigh Nóra isteach sa cheardlann.", "en": "On Tuesday evening Nóra went into the workshop."},
-     {"x": "Bhí sé ina shuí ar an urlár sa dorchadas, ina thost.", "en": "He was sitting on the floor in the dark, silent."},
-     {"x": "An bhfuil tú i do chodladh, a Liam?", "en": "Are you asleep, Liam?", "s": "Nóra"},
-     {"x": "Níl. Tá mé i mo dhúiseacht le dhá oíche.", "en": "No. I've been awake for two nights.", "s": "Liam"},
-     {"x": "Ghlaoigh Nóra ar Áine, agus tháinig sí lena mála mór.", "en": "Nóra rang Áine, and she came with her big bag."},
-     {"x": "Níl fiabhras air, agus tá a chroí láidir. Níl sé tinn, a Nóra. Tá brón air.", "en": "He has no fever, and his heart is strong. He isn't sick, Nóra. He is sad.", "s": "Áine"},
-     {"x": "An dtabharfaidh tú cógas dó?", "en": "Will you give him medicine?", "s": "Nóra"},
-     {"x": "Níl oideas agam dó sin. Ba cheart dó labhairt le duine éigin.", "en": "I have no prescription for that. He should talk to somebody.", "s": "Áine"}
+     {
+      "x": "Níor tháinig Liam amach as an teach buí ar feadh dhá lá.",
+      "en": "Liam didn't come out of the yellow house for two days."
+     },
+     {
+      "x": "Tráthnóna Dé Máirt chuaigh Nóra isteach sa cheardlann.",
+      "en": "On Tuesday evening Nóra went into the workshop."
+     },
+     {
+      "x": "Bhí sé ina shuí ar an urlár sa dorchadas, ina thost.",
+      "en": "He was sitting on the floor in the dark, silent."
+     },
+     {
+      "x": "An bhfuil tú i do chodladh, a Liam?",
+      "en": "Are you asleep, Liam?",
+      "s": "Nóra"
+     },
+     {
+      "x": "Níl. Tá mé i mo dhúiseacht le dhá oíche.",
+      "en": "No. I've been awake for two nights.",
+      "s": "Liam"
+     },
+     {
+      "x": "Ghlaoigh Nóra ar Áine, agus tháinig sí lena mála mór.",
+      "en": "Nóra rang Áine, and she came with her big bag."
+     },
+     {
+      "x": "Níl fiabhras air, agus tá a chroí láidir. Níl sé tinn, a Nóra. Tá brón air.",
+      "en": "He has no fever, and his heart is strong. He isn't sick, Nóra. He is sad.",
+      "s": "Áine"
+     },
+     {
+      "x": "An dtabharfaidh tú cógas dó?",
+      "en": "Will you give him medicine?",
+      "s": "Nóra"
+     },
+     {
+      "x": "Níl oideas agam dó sin. Ba cheart dó labhairt le duine éigin.",
+      "en": "I have no prescription for that. He should talk to somebody.",
+      "s": "Áine"
+     }
     ],
     [
-     {"x": "Nuair a d'imigh Áine, shuigh Nóra ar an urlár in aice leis.", "en": "When Áine left, Nóra sat on the floor beside him."},
-     {"x": "Bhí fearg orm le Daid ar feadh daichead bliain.", "en": "I was angry with Dad for forty years.", "s": "Liam"},
-     {"x": "Nuair a d'fhág mise an baile, bhí sé ina sheasamh ag an doras sin, agus ní dúirt sé focal.", "en": "When I left home, he was standing at that door, and he didn't say a word.", "s": "Liam"},
-     {"x": "Shíl mé gur chuma leis.", "en": "I thought that he didn't care.", "s": "Liam"},
-     {"x": "Agus anois?", "en": "And now?", "s": "Nóra"},
-     {"x": "Ní raibh sé in ann Imigh a rá, mar bhí éad air.", "en": "He wasn't able to say Go, because he was jealous.", "s": "Liam"},
-     {"x": "Ní raibh sé in ann Fan a rá, mar bhí náire air.", "en": "He wasn't able to say Stay, because he was ashamed.", "s": "Liam"}
+     {
+      "x": "Nuair a d'imigh Áine, shuigh Nóra ar an urlár in aice leis.",
+      "en": "When Áine left, Nóra sat on the floor beside him."
+     },
+     {
+      "x": "Bhí fearg orm le Daid ar feadh daichead bliain.",
+      "en": "I was angry with Dad for forty years.",
+      "s": "Liam"
+     },
+     {
+      "x": "Nuair a d'fhág mise an baile, bhí sé ina sheasamh ag an doras sin, agus ní dúirt sé focal.",
+      "en": "When I left home, he was standing at that door, and he didn't say a word.",
+      "s": "Liam"
+     },
+     {
+      "x": "Shíl mé gur chuma leis.",
+      "en": "I thought that he didn't care.",
+      "s": "Liam"
+     },
+     {
+      "x": "Agus anois?",
+      "en": "And now?",
+      "s": "Nóra"
+     },
+     {
+      "x": "Ní raibh sé in ann Imigh a rá, mar bhí éad air.",
+      "en": "He wasn't able to say Go, because he was jealous.",
+      "s": "Liam"
+     },
+     {
+      "x": "Ní raibh sé in ann Fan a rá, mar bhí náire air.",
+      "en": "He wasn't able to say Stay, because he was ashamed.",
+      "s": "Liam"
+     }
     ],
     [
-     {"x": "An oíche sin bhí Nóra ina luí ina leaba féin, ach níor chodail sí.", "en": "That night Nóra was lying in her own bed, but she didn't sleep."},
-     {"x": "Dé Céadaoin rinne sí rud nach ndéanann sí riamh: ghlaoigh sí féin ar Bhostún.", "en": "On Wednesday she did something that she never does: she rang Boston herself."},
-     {"x": "Heileo?", "en": "Hello?", "s": "Emma"},
-     {"x": "Seo Nóra, as Baile an Chuain. Ba é Peadar m'athair. An bhféadfainn labhairt le do sheanathair?", "en": "This is Nóra, from Baile an Chuain. Peadar was my father. Could I speak to your grandfather?", "s": "Nóra"},
-     {"x": "Tá sé ina shuí anseo in aice liom. Fan nóiméad.", "en": "He is sitting here beside me. Wait a minute.", "s": "Emma"},
-     {"x": "Léigh Nóra an litir dó go mall, na ceithre líne, dhá uair.", "en": "Nóra read the letter to him slowly, the four lines, twice."},
-     {"x": "A Thomáis, a chara. Ní thiocfaidh mé. Tá eagla orm. Tá na leabhair agam fós.", "en": "Dear Tomás. I will not come. I am afraid. I have the books still.", "s": "Nóra"}
+     {
+      "x": "An oíche sin bhí Nóra ina luí ina leaba féin, ach níor chodail sí.",
+      "en": "That night Nóra was lying in her own bed, but she didn't sleep."
+     },
+     {
+      "x": "Dé Céadaoin rinne sí rud nach ndéanann sí riamh: ghlaoigh sí féin ar Bhostún.",
+      "en": "On Wednesday she did something that she never does: she rang Boston herself."
+     },
+     {
+      "x": "Heileo?",
+      "en": "Hello?",
+      "s": "Emma"
+     },
+     {
+      "x": "Seo Nóra, as Baile an Chuain. Ba é Peadar m'athair. An bhféadfainn labhairt le do sheanathair?",
+      "en": "This is Nóra, from Baile an Chuain. Peadar was my father. Could I speak to your grandfather?",
+      "s": "Nóra"
+     },
+     {
+      "x": "Tá sé ina shuí anseo in aice liom. Fan nóiméad.",
+      "en": "He is sitting here beside me. Wait a minute.",
+      "s": "Emma"
+     },
+     {
+      "x": "Léigh Nóra an litir dó go mall, na ceithre líne, dhá uair.",
+      "en": "Nóra read the letter to him slowly, the four lines, twice."
+     },
+     {
+      "x": "A Thomáis, a chara. Ní thiocfaidh mé. Tá eagla orm. Tá na leabhair agam fós.",
+      "en": "Dear Tomás. I will not come. I am afraid. I have the books still.",
+      "s": "Nóra"
+     }
     ],
     [
-     {"x": "Bhí Tomás ina thost ar feadh i bhfad.", "en": "Tomás was silent for a long time."},
-     {"x": "Shíl Nóra go raibh an líne marbh.", "en": "Nóra thought that the line was dead."},
-     {"x": "Bhí fearg orm le fear maith ar feadh cúig bliana is seasca.", "en": "I was angry with a good man for sixty five years.", "s": "Tomás"},
-     {"x": "Agus bhí eagla air. Sin an méid.", "en": "And he was afraid. That is all.", "s": "Tomás"},
-     {"x": "An dtiocfaidh tú abhaile, a Thomáis?", "en": "Will you come home, Tomás?", "s": "Nóra"},
-     {"x": "Ba bhreá liom, ach níl cead agam dul ar eitleán. Deir an dochtúir go bhfuil mo chroí róthuirseach.", "en": "I would love to, but I'm not allowed to go on a plane. The doctor says my heart is too tired.", "s": "Tomás"},
-     {"x": "Ach tá sé ag dul i bhfeabhas! Níl, fan nóiméad. Níl sé ag dul i bhfeabhas, tá sé ag dul amach!", "en": "But he is getting better! No, wait a minute. He isn't getting better, he is going out!", "s": "Emma"},
-     {"x": "A Dhaideo, cá bhfuil tú ag dul leis an mála sin?", "en": "Grandad, where are you going with that bag?", "s": "Emma"}
+     {
+      "x": "Bhí Tomás ina thost ar feadh i bhfad.",
+      "en": "Tomás was silent for a long time."
+     },
+     {
+      "x": "Shíl Nóra go raibh an líne marbh.",
+      "en": "Nóra thought that the line was dead."
+     },
+     {
+      "x": "Bhí fearg orm le fear maith ar feadh cúig bliana is seasca.",
+      "en": "I was angry with a good man for sixty-five years.",
+      "s": "Tomás"
+     },
+     {
+      "x": "Agus bhí eagla air. Sin an méid.",
+      "en": "And he was afraid. That is all.",
+      "s": "Tomás"
+     },
+     {
+      "x": "An dtiocfaidh tú abhaile, a Thomáis?",
+      "en": "Will you come home, Tomás?",
+      "s": "Nóra"
+     },
+     {
+      "x": "Ba bhreá liom, ach níl cead agam dul ar eitleán. Deir an dochtúir go bhfuil mo chroí róthuirseach.",
+      "en": "I would love to, but I'm not allowed to go on a plane. The doctor says my heart is too tired.",
+      "s": "Tomás"
+     },
+     {
+      "x": "Ach tá sé ag dul i bhfeabhas! Níl, fan nóiméad. Níl sé ag dul i bhfeabhas, tá sé ag dul amach!",
+      "en": "But he is getting better! No, wait a minute. He isn't getting better, he is going out!",
+      "s": "Emma"
+     },
+     {
+      "x": "A Dhaideo, cá bhfuil tú ag dul leis an mála sin?",
+      "en": "Grandad, where are you going with that bag?",
+      "s": "Emma"
+     }
     ]
    ],
    "gloss": [
-    {"x": "ceardlann", "en": "workshop"},
-    {"x": "sa dorchadas", "en": "in the dark"},
-    {"x": "lena mála", "en": "with her bag"},
-    {"x": "Daid", "en": "Dad"},
-    {"x": "shíl mé gur chuma leis", "en": "I thought he didn't care"},
-    {"x": "Dé Céadaoin", "en": "on Wednesday"},
-    {"x": "Bostún", "en": "Boston"},
-    {"x": "marbh", "en": "dead"},
-    {"x": "sin an méid", "en": "that is all"},
-    {"x": "róthuirseach", "en": "too tired"},
-    {"x": "a Dhaideo", "en": "Grandad"}
+    {
+     "x": "ceardlann",
+     "en": "workshop"
+    },
+    {
+     "x": "sa dorchadas",
+     "en": "in the dark"
+    },
+    {
+     "x": "lena mála",
+     "en": "with her bag"
+    },
+    {
+     "x": "Daid",
+     "en": "Dad"
+    },
+    {
+     "x": "shíl mé gur chuma leis",
+     "en": "I thought he didn't care"
+    },
+    {
+     "x": "Dé Céadaoin",
+     "en": "on Wednesday"
+    },
+    {
+     "x": "Bostún",
+     "en": "Boston"
+    },
+    {
+     "x": "marbh",
+     "en": "dead"
+    },
+    {
+     "x": "sin an méid",
+     "en": "that is all"
+    },
+    {
+     "x": "róthuirseach",
+     "en": "too tired"
+    },
+    {
+     "x": "a Dhaideo",
+     "en": "Grandad"
+    }
    ],
    "questions": [
-    {"q": "Where did Nóra find Liam?", "options": ["in his bed upstairs", "on the workshop floor", "outside, at the yellow door"], "answer": 1},
-    {"q": "What does Áine say about Liam?", "options": ["He is sad, not sick.", "He has a fever.", "His heart is weak."], "answer": 0},
-    {"q": "What does Liam think now about his father's silence?", "options": ["His father didn't care.", "His father was angry with him.", "His father was jealous and ashamed."], "answer": 2},
-    {"q": "What is new for Nóra on Wednesday?", "options": ["She rings Boston herself.", "She writes to Emma in Boston.", "She goes to see Cáit."], "answer": 0},
-    {"q": "Why may Tomás not travel?", "options": ["Emma won't let him.", "He is afraid of planes.", "The doctor says no."], "answer": 2},
-    {"q": "What is Tomás doing at the end?", "options": ["going to sleep", "going out with a bag", "reading the letter himself"], "answer": 1},
-    {"q": "In English: how did Tomás feel about Peadar for sixty five years?", "accept": ["angry", "he was angry", "angry with him", "he was angry with him"]}
+    {
+     "q": "Where did Nóra find Liam?",
+     "options": [
+      "in his bed upstairs",
+      "on the workshop floor",
+      "outside, at the yellow door"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does Áine say about Liam?",
+     "options": [
+      "He is sad, not sick.",
+      "He has a fever.",
+      "His heart is weak."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does Liam think now about his father's silence?",
+     "options": [
+      "His father didn't care.",
+      "His father was angry with him.",
+      "His father was jealous and ashamed."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is new for Nóra on Wednesday?",
+     "options": [
+      "She rings Boston herself.",
+      "She writes to Emma in Boston.",
+      "She goes to see Cáit."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why may Tomás not travel?",
+     "options": [
+      "Emma won't let him.",
+      "He is afraid of planes.",
+      "The doctor says no."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is Tomás doing at the end?",
+     "options": [
+      "going to sleep",
+      "going out with a bag",
+      "reading the letter himself"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In English: how did Tomás feel about Peadar for sixty-five years?",
+     "accept": [
+      "angry",
+      "he was angry",
+      "angry with him",
+      "he was angry with him"
+     ]
+    }
    ]
   }
  ],
@@ -507,44 +2068,143 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "Tá na laethanta ag éirí níos giorra, agus tá na hoícheanta ag éirí níos fuaire.", "en": "The days are getting shorter, and the nights are getting colder."},
-     {"x": "Bíonn daoine tuirseach, agus uaireanta bíonn uaigneas orthu.", "en": "People are tired, and sometimes they are lonely."},
-     {"x": "Seo cúig chomhairle duit.", "en": "Here are five pieces of advice for you."}
+     {
+      "x": "Tá na laethanta ag éirí níos giorra, agus tá na hoícheanta ag éirí níos fuaire.",
+      "en": "The days are getting shorter, and the nights are getting colder."
+     },
+     {
+      "x": "Bíonn daoine tuirseach, agus uaireanta bíonn uaigneas orthu.",
+      "en": "People are tired, and sometimes they are lonely."
+     },
+     {
+      "x": "Seo cúig chomhairle duit.",
+      "en": "Here are five pieces of advice for you."
+     }
     ],
     [
-     {"x": "Codladh: téigh a chodladh ag an am céanna gach oíche.", "en": "Sleep: go to sleep at the same time every night."},
-     {"x": "Má bhíonn tú i do dhúiseacht ag a trí ar maidin, ná féach ar an bhfón. Léigh leabhar, nó éist le ceol ciúin.", "en": "If you are awake at three in the morning, don't look at the phone. Read a book, or listen to quiet music."}
+     {
+      "x": "Codladh: téigh a chodladh ag an am céanna gach oíche.",
+      "en": "Sleep: go to sleep at the same time every night."
+     },
+     {
+      "x": "Má bhíonn tú i do dhúiseacht ag a trí ar maidin, ná féach ar an bhfón. Léigh leabhar, nó éist le ceol ciúin.",
+      "en": "If you are awake at three in the morning, don't look at the phone. Read a book, or listen to quiet music."
+     }
     ],
     [
-     {"x": "Bia: ith bricfeasta gach maidin. Tá leite níos sláintiúla ná tósta agus subh.", "en": "Food: eat breakfast every morning. Porridge is healthier than toast and jam."},
-     {"x": "Ní gá duit éirí as cácaí, ach ná hith ceann gach lá.", "en": "You needn't give up cakes, but don't eat one every day."}
+     {
+      "x": "Bia: ith bricfeasta gach maidin. Tá leite níos sláintiúla ná tósta agus subh.",
+      "en": "Food: eat breakfast every morning. Porridge is healthier than toast and jam."
+     },
+     {
+      "x": "Ní gá duit éirí as cácaí, ach ná hith ceann gach lá.",
+      "en": "You needn't give up cakes, but don't eat one every day."
+     }
     ],
     [
-     {"x": "Aclaíocht: ní gá duit dul go dtí an giomnáisiam.", "en": "Exercise: you needn't go to the gym."},
-     {"x": "Siúil ar feadh fiche nóiméad gach lá, agus beidh tú níos aclaí i gceann míosa.", "en": "Walk for twenty minutes every day, and you will be fitter in a month."},
-     {"x": "Má tá pian i do ghlúin nó i do dhroim, d'fhéadfá snámh.", "en": "If you have a pain in your knee or in your back, you could swim."}
+     {
+      "x": "Aclaíocht: ní gá duit dul go dtí an giomnáisiam.",
+      "en": "Exercise: you needn't go to the gym."
+     },
+     {
+      "x": "Siúil ar feadh fiche nóiméad gach lá, agus beidh tú níos aclaí i gceann míosa.",
+      "en": "Walk for twenty minutes every day, and you will be fitter in a month."
+     },
+     {
+      "x": "Má tá pian i do ghlúin nó i do dhroim, d'fhéadfá snámh.",
+      "en": "If you have a pain in your knee or in your back, you could swim."
+     }
     ],
     [
-     {"x": "Daoine: má tá brón nó imní ort, ná bí i do thost. Labhair le cara.", "en": "People: if you are sad or worried, don't be silent. Talk to a friend."},
-     {"x": "Agus glaoigh ar dhuine atá ina chónaí leis féin. B'fhéidir go bhfuil uaigneas airsean freisin.", "en": "And ring someone who lives by himself. Maybe he is lonely too."}
+     {
+      "x": "Daoine: má tá brón nó imní ort, ná bí i do thost. Labhair le cara.",
+      "en": "People: if you are sad or worried, don't be silent. Talk to a friend."
+     },
+     {
+      "x": "Agus glaoigh ar dhuine atá ina chónaí leis féin. B'fhéidir go bhfuil uaigneas airsean freisin.",
+      "en": "And ring someone who lives by himself. Maybe he is lonely too."
+     }
     ],
     [
-     {"x": "An dochtúir: mura mbíonn tú ag dul i bhfeabhas i gceann coicíse, téigh chuig an dochtúir.", "en": "The doctor: if you aren't getting better in a fortnight, go to the doctor."},
-     {"x": "Níor cheart náire a bheith ort. Tabhair aire duit féin.", "en": "You shouldn't be ashamed. Take care of yourself."}
+     {
+      "x": "An dochtúir: mura mbíonn tú ag dul i bhfeabhas i gceann coicíse, téigh chuig an dochtúir.",
+      "en": "The doctor: if you aren't getting better in a fortnight, go to the doctor."
+     },
+     {
+      "x": "Níor cheart náire a bheith ort. Tabhair aire duit féin.",
+      "en": "You shouldn't be ashamed. Take care of yourself."
+     }
     ]
    ],
    "gloss": [
-    {"x": "téigh a chodladh", "en": "go to sleep"},
-    {"x": "ag an am céanna", "en": "at the same time"},
-    {"x": "Níor cheart náire a bheith ort", "en": "you shouldn't be ashamed"}
+    {
+     "x": "téigh a chodladh",
+     "en": "go to sleep"
+    },
+    {
+     "x": "ag an am céanna",
+     "en": "at the same time"
+    },
+    {
+     "x": "Níor cheart náire a bheith ort",
+     "en": "you shouldn't be ashamed"
+    }
    ],
    "questions": [
-    {"q": "You are awake at night. What should you do?", "options": ["read a book", "eat breakfast", "look at your phone"], "answer": 0},
-    {"q": "What does it say about cakes?", "options": ["You should give them up.", "Eat one every morning.", "Don't eat one every day."], "answer": 2},
-    {"q": "What will make you fitter?", "options": ["the gym twice a week", "a walk every day", "less sleep"], "answer": 1},
-    {"q": "Who could swim?", "options": ["a person with a sore knee", "a person who is lonely", "a person with a cough"], "answer": 0},
-    {"q": "Who should you ring?", "options": ["the doctor, every week", "a person who lives alone", "a person you know in the gym"], "answer": 1},
-    {"q": "When should you see the doctor?", "options": ["when the days are getting short", "a month after you get ill", "if you aren't better in two weeks"], "answer": 2}
+    {
+     "q": "You are awake at night. What should you do?",
+     "options": [
+      "read a book",
+      "eat breakfast",
+      "look at your phone"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What does it say about cakes?",
+     "options": [
+      "You should give them up.",
+      "Eat one every morning.",
+      "Don't eat one every day."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What will make you fitter?",
+     "options": [
+      "the gym twice a week",
+      "a walk every day",
+      "less sleep"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who could swim?",
+     "options": [
+      "a person with a sore knee",
+      "a person who is lonely",
+      "a person with a cough"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Who should you ring?",
+     "options": [
+      "the doctor, every week",
+      "a person who lives alone",
+      "a person you know in the gym"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "When should you see the doctor?",
+     "options": [
+      "when the days are getting short",
+      "a month after you get ill",
+      "if you aren't better in two weeks"
+     ],
+     "answer": 2
+    }
    ]
   },
   {
@@ -553,47 +2213,161 @@
    "band": "A2",
    "paras": [
     [
-     {"x": "A Shíle, a chara, go raibh maith agat as an mbeart.", "en": "Dear Síle, thank you for the parcel."},
-     {"x": "Tá an geansaí go hálainn, ach tá na brioscaí imithe cheana féin.", "en": "The jumper is lovely, but the biscuits are gone already."}
+     {
+      "x": "A Shíle, a chara, go raibh maith agat as an mbeart.",
+      "en": "Dear Síle, thank you for the parcel."
+     },
+     {
+      "x": "Tá an geansaí go hálainn, ach tá na brioscaí imithe cheana féin.",
+      "en": "The jumper is lovely, but the biscuits are gone already."
+     }
     ],
     [
-     {"x": "Tá mé ag freastal ar an gcúrsa le sé seachtaine anois.", "en": "I have been attending the course for six weeks now."},
-     {"x": "Tá mé ag déanamh staidéir ar an stair agus ar an bhFraincis.", "en": "I'm studying history and French."},
-     {"x": "Ar dtús bhí mé i mo chónaí liom féin i seomra beag dorcha, agus bhí uaigneas orm.", "en": "At first I was living by myself in a small dark room, and I was lonely."},
-     {"x": "Anois tá teach againn, mé féin agus beirt eile, agus tá ag éirí go maith linn.", "en": "Now we have a house, myself and two others, and we are getting on well."}
+     {
+      "x": "Tá mé ag freastal ar an gcúrsa le sé seachtaine anois.",
+      "en": "I have been attending the course for six weeks now."
+     },
+     {
+      "x": "Tá mé ag déanamh staidéir ar an stair agus ar an bhFraincis.",
+      "en": "I'm studying history and French."
+     },
+     {
+      "x": "Ar dtús bhí mé i mo chónaí liom féin i seomra beag dorcha, agus bhí uaigneas orm.",
+      "en": "At first I was living by myself in a small dark room, and I was lonely."
+     },
+     {
+      "x": "Anois tá teach againn, mé féin agus beirt eile, agus tá ag éirí go maith linn.",
+      "en": "Now we have a house, myself and two others, and we are getting on well."
+     }
     ],
     [
-     {"x": "Ach bhí mé tinn. Trí seachtaine ó shin d'éirigh mé ar maidin, agus bhí mo scornach an-tinn.", "en": "But I was ill. Three weeks ago I got up in the morning, and my throat was very sore."},
-     {"x": "Bhí fiabhras orm freisin, agus níorbh fhéidir liom ithe.", "en": "I had a fever too, and I couldn't eat."},
-     {"x": "Dúirt an dochtúir go raibh mo theocht ard, agus thug sí oideas dom.", "en": "The doctor said that my temperature was high, and she gave me a prescription."},
-     {"x": "D'fhan mé i mo luí ar feadh seachtaine. Ná hinis do Mhamaí é!", "en": "I stayed lying down for a week. Don't tell Mammy!"}
+     {
+      "x": "Ach bhí mé tinn. Trí seachtaine ó shin d'éirigh mé ar maidin, agus bhí mo scornach an-tinn.",
+      "en": "But I was ill. Three weeks ago I got up in the morning, and my throat was very sore."
+     },
+     {
+      "x": "Bhí fiabhras orm freisin, agus níorbh fhéidir liom ithe.",
+      "en": "I had a fever too, and I couldn't eat."
+     },
+     {
+      "x": "Dúirt an dochtúir go raibh mo theocht ard, agus thug sí oideas dom.",
+      "en": "The doctor said that my temperature was high, and she gave me a prescription."
+     },
+     {
+      "x": "D'fhan mé i mo luí ar feadh seachtaine. Ná hinis do Mhamaí é!",
+      "en": "I stayed lying down for a week. Don't tell Mammy!"
+     }
     ],
     [
-     {"x": "Dé hAoine rinne mé an chéad scrúdú.", "en": "On Friday I did the first exam."},
-     {"x": "Bhí mé chomh neirbhíseach sin gur scríobh mé m'ainm go mícheart.", "en": "I was so nervous that I wrote my name wrong."},
-     {"x": "Bhí ceist ann nár thuig mé, agus rinne mé cúpla botún.", "en": "There was a question that I didn't understand, and I made a few mistakes."},
-     {"x": "Shíl mé gur theip orm, ach d'éirigh liom!", "en": "I thought I failed, but I passed!"},
-     {"x": "Tá mé bródúil asam féin, agus rud beag dóchasach faoin gcéad scrúdú eile.", "en": "I'm proud of myself, and a little hopeful about the next exam."}
+     {
+      "x": "Dé hAoine rinne mé an chéad scrúdú.",
+      "en": "On Friday I did the first exam."
+     },
+     {
+      "x": "Bhí mé chomh neirbhíseach sin gur scríobh mé m'ainm go mícheart.",
+      "en": "I was so nervous that I wrote my name wrong."
+     },
+     {
+      "x": "Bhí ceist ann nár thuig mé, agus rinne mé cúpla botún.",
+      "en": "There was a question that I didn't understand, and I made a few mistakes."
+     },
+     {
+      "x": "Shíl mé gur theip orm, ach d'éirigh liom!",
+      "en": "I thought I failed, but I passed!"
+     },
+     {
+      "x": "Tá mé bródúil asam féin, agus rud beag dóchasach faoin gcéad scrúdú eile.",
+      "en": "I'm proud of myself, and a little hopeful about the next exam."
+     }
     ],
     [
-     {"x": "Conas atá tú féin? An bhfuil do ghlúin níos fearr?", "en": "How are you yourself? Is your knee better?"},
-     {"x": "Ba cheart duit do scíth a ligean, agus ná bí ag rith go fóill.", "en": "You should rest, and don't be running yet."},
-     {"x": "Tabhair aire duit féin. Do dheartháir, Ciarán", "en": "Take care of yourself. Your brother, Ciarán"}
+     {
+      "x": "Conas atá tú féin? An bhfuil do ghlúin níos fearr?",
+      "en": "How are you yourself? Is your knee better?"
+     },
+     {
+      "x": "Ba cheart duit do scíth a ligean, agus ná bí ag rith go fóill.",
+      "en": "You should rest, and don't be running yet."
+     },
+     {
+      "x": "Tabhair aire duit féin. Do dheartháir, Ciarán",
+      "en": "Take care of yourself. Your brother, Ciarán"
+     }
     ]
    ],
    "gloss": [
-    {"x": "Mamaí", "en": "Mammy"},
-    {"x": "chomh neirbhíseach sin gur", "en": "so nervous that"},
-    {"x": "rud beag", "en": "a little"},
-    {"x": "an chéad scrúdú eile", "en": "the next exam"}
+    {
+     "x": "Mamaí",
+     "en": "Mammy"
+    },
+    {
+     "x": "chomh neirbhíseach sin gur",
+     "en": "so nervous that"
+    },
+    {
+     "x": "rud beag",
+     "en": "a little"
+    },
+    {
+     "x": "an chéad scrúdú eile",
+     "en": "the next exam"
+    }
    ],
    "questions": [
-    {"q": "What is left of the parcel?", "options": ["the jumper", "the biscuits", "nothing"], "answer": 0},
-    {"q": "Where does Ciarán live now?", "options": ["by himself in a small room", "at home with his family", "in a house with two others"], "answer": 2},
-    {"q": "When was he ill?", "options": ["six weeks ago", "three weeks ago", "last week"], "answer": 1},
-    {"q": "Who should not know that he was ill?", "options": ["his mother", "his sister", "his teacher"], "answer": 0},
-    {"q": "What happened in the exam?", "options": ["He failed it.", "He passed it.", "He didn't finish it."], "answer": 1},
-    {"q": "In English: what did Síle hurt?", "accept": ["her knee", "knee", "a knee", "the knee"]}
+    {
+     "q": "What is left of the parcel?",
+     "options": [
+      "the jumper",
+      "the biscuits",
+      "nothing"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where does Ciarán live now?",
+     "options": [
+      "by himself in a small room",
+      "at home with his family",
+      "in a house with two others"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "When was he ill?",
+     "options": [
+      "six weeks ago",
+      "three weeks ago",
+      "last week"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who should not know that he was ill?",
+     "options": [
+      "his mother",
+      "his sister",
+      "his teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What happened in the exam?",
+     "options": [
+      "He failed it.",
+      "He passed it.",
+      "He didn't finish it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "In English: what did Síle hurt?",
+     "accept": [
+      "her knee",
+      "knee",
+      "a knee",
+      "the knee"
+     ]
+    }
    ]
   }
  ],
@@ -606,48 +2380,208 @@
    "speakersNote": "A nurse on local radio, and two callers",
    "paras": [
     [
-     {"x": "Tá fáilte romhaibh ar ais. Seo Sorcha, an t-altra. Cé atá ar an líne?", "en": "Welcome back. This is Sorcha, the nurse. Who is on the line?", "s": "Sorcha"}
+     {
+      "x": "Tá fáilte romhaibh ar ais. Seo Sorcha, an t-altra. Cé atá ar an líne?",
+      "en": "Welcome back. This is Sorcha, the nurse. Who is on the line?",
+      "s": "Sorcha"
+     }
     ],
     [
-     {"x": "Dia duit, a Shorcha. Tá pian i mo dhroim le trí seachtaine.", "en": "Hello, Sorcha. I've had a pain in my back for three weeks.", "s": "Fear"},
-     {"x": "Cén obair a dhéanann tú?", "en": "What work do you do?", "s": "Sorcha"},
-     {"x": "Is tiománaí mé. Bím i mo shuí ó mhaidin go hoíche.", "en": "I'm a driver. I'm sitting from morning till night.", "s": "Fear"},
-     {"x": "Agus an ndéanann tú aclaíocht?", "en": "And do you exercise?", "s": "Sorcha"},
-     {"x": "D'éirigh mé as, mar ghortaigh mé mo ghlúin bliain ó shin.", "en": "I gave up, because I hurt my knee a year ago.", "s": "Fear"},
-     {"x": "Ar mhaith leat snámh? Ní bheidh aon phian i do ghlúin san uisce.", "en": "Would you like to swim? There won't be any pain in your knee in the water.", "s": "Sorcha"},
-     {"x": "Níl mé in ann snámh.", "en": "I can't swim.", "s": "Fear"},
-     {"x": "Ceart go leor. Siúil, mar sin. Stop an carr gach uair an chloig, agus siúil ar feadh cúig nóiméad.", "en": "All right. Walk, then. Stop the car every hour, and walk for five minutes.", "s": "Sorcha"},
-     {"x": "Agus mura mbíonn sé níos fearr i gceann coicíse, téigh chuig do dhochtúir.", "en": "And if it isn't better in a fortnight, go to your doctor.", "s": "Sorcha"}
+     {
+      "x": "Dia duit, a Shorcha. Tá pian i mo dhroim le trí seachtaine.",
+      "en": "Hello, Sorcha. I've had a pain in my back for three weeks.",
+      "s": "Fear"
+     },
+     {
+      "x": "Cén obair a dhéanann tú?",
+      "en": "What work do you do?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Is tiománaí mé. Bím i mo shuí ó mhaidin go hoíche.",
+      "en": "I'm a driver. I'm sitting from morning till night.",
+      "s": "Fear"
+     },
+     {
+      "x": "Agus an ndéanann tú aclaíocht?",
+      "en": "And do you exercise?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "D'éirigh mé as, mar ghortaigh mé mo ghlúin bliain ó shin.",
+      "en": "I gave up, because I hurt my knee a year ago.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ar mhaith leat snámh? Ní bheidh aon phian i do ghlúin san uisce.",
+      "en": "Would you like to swim? There won't be any pain in your knee in the water.",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Níl mé in ann snámh.",
+      "en": "I can't swim.",
+      "s": "Fear"
+     },
+     {
+      "x": "Ceart go leor. Siúil, mar sin. Stop an carr gach uair an chloig, agus siúil ar feadh cúig nóiméad.",
+      "en": "All right. Walk, then. Stop the car every hour, and walk for five minutes.",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Agus mura mbíonn sé níos fearr i gceann coicíse, téigh chuig do dhochtúir.",
+      "en": "And if it isn't better in a fortnight, go to your doctor.",
+      "s": "Sorcha"
+     }
     ],
     [
-     {"x": "Anois, an dara duine. Cad atá ort?", "en": "Now, the second person. What's wrong with you?", "s": "Sorcha"},
-     {"x": "Ní chodlaím, a Shorcha. Tá mé i mo dhúiseacht gach oíche ón Aoine.", "en": "I don't sleep, Sorcha. I've been awake every night since Friday.", "s": "Bean"},
-     {"x": "An bhfuil tú faoi strus?", "en": "Are you under stress?", "s": "Sorcha"},
-     {"x": "Níl. Tá mise ceart go leor. Tá casacht ar mo mhac, agus tá a sheomra in aice le mo sheomra.", "en": "No. I'm all right. My son has a cough, and his room is beside my room.", "s": "Bean"},
-     {"x": "Cén aois é, agus an bhfuil fiabhras air?", "en": "What age is he, and has he a fever?", "s": "Sorcha"},
-     {"x": "Tá sé sé bliana d'aois. Níl fiabhras air anois, ach bhí a theocht ard Dé Domhnaigh.", "en": "He is six. He has no fever now, but his temperature was high on Sunday.", "s": "Bean"},
-     {"x": "Ar thug tú cógas dó?", "en": "Did you give him medicine?", "s": "Sorcha"},
-     {"x": "Thug mé mo chógas féin dó, ach níor chabhraigh sé.", "en": "I gave him my own medicine, but it didn't help.", "s": "Bean"},
-     {"x": "Níor chóir duit é sin a dhéanamh! Tá do chógas féin róláidir do pháiste. Glaoigh ar an dochtúir inniu.", "en": "You shouldn't have done that! Your own medicine is too strong for a child. Ring the doctor today.", "s": "Sorcha"},
-     {"x": "Glaofaidh. Tá sé ina chodladh anois, buíochas le Dia.", "en": "I will. He is asleep now, thank God.", "s": "Bean"},
-     {"x": "Téigh tusa a chodladh freisin.", "en": "Go to sleep yourself too.", "s": "Sorcha"}
+     {
+      "x": "Anois, an dara duine. Cad atá ort?",
+      "en": "Now, the second person. What's wrong with you?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Ní chodlaím, a Shorcha. Tá mé i mo dhúiseacht gach oíche ón Aoine.",
+      "en": "I don't sleep, Sorcha. I've been awake every night since Friday.",
+      "s": "Bean"
+     },
+     {
+      "x": "An bhfuil tú faoi strus?",
+      "en": "Are you under stress?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Níl. Tá mise ceart go leor. Tá casacht ar mo mhac, agus tá a sheomra in aice le mo sheomra.",
+      "en": "No. I'm all right. My son has a cough, and his room is beside my room.",
+      "s": "Bean"
+     },
+     {
+      "x": "Cén aois é, agus an bhfuil fiabhras air?",
+      "en": "What age is he, and has he a fever?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Tá sé sé bliana d'aois. Níl fiabhras air anois, ach bhí a theocht ard Dé Domhnaigh.",
+      "en": "He is six. He has no fever now, but his temperature was high on Sunday.",
+      "s": "Bean"
+     },
+     {
+      "x": "Ar thug tú cógas dó?",
+      "en": "Did you give him medicine?",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Thug mé mo chógas féin dó, ach níor chabhraigh sé.",
+      "en": "I gave him my own medicine, but it didn't help.",
+      "s": "Bean"
+     },
+     {
+      "x": "Níor chóir duit é sin a dhéanamh! Tá do chógas féin róláidir do pháiste. Glaoigh ar an dochtúir inniu.",
+      "en": "You shouldn't have done that! Your own medicine is too strong for a child. Ring the doctor today.",
+      "s": "Sorcha"
+     },
+     {
+      "x": "Glaofaidh. Tá sé ina chodladh anois, buíochas le Dia.",
+      "en": "I will. He is asleep now, thank God.",
+      "s": "Bean"
+     },
+     {
+      "x": "Téigh tusa a chodladh freisin.",
+      "en": "Go to sleep yourself too.",
+      "s": "Sorcha"
+     }
     ]
    ],
    "gloss": [
-    {"x": "mar sin", "en": "then, so"},
-    {"x": "róláidir", "en": "too strong"},
-    {"x": "buíochas le Dia", "en": "thank God"},
-    {"x": "téigh a chodladh", "en": "go to sleep"}
+    {
+     "x": "mar sin",
+     "en": "then, so"
+    },
+    {
+     "x": "róláidir",
+     "en": "too strong"
+    },
+    {
+     "x": "buíochas le Dia",
+     "en": "thank God"
+    },
+    {
+     "x": "téigh a chodladh",
+     "en": "go to sleep"
+    }
    ],
    "questions": [
-    {"q": "What is wrong with the man?", "options": ["his back", "his knee only", "his neck"], "answer": 0},
-    {"q": "Why does he not exercise?", "options": ["He has no time.", "He hurt his knee.", "He doesn't like it."], "answer": 1},
-    {"q": "Why doesn't he go swimming?", "options": ["The water is too cold.", "His knee hurts in water.", "He can't swim."], "answer": 2},
-    {"q": "What should he do every hour?", "options": ["stop and walk", "stop and rest", "ring the doctor"], "answer": 0},
-    {"q": "In the second call, who is ill?", "options": ["the woman", "her son", "both of them"], "answer": 1},
-    {"q": "Since when has the woman not slept?", "options": ["since Sunday", "since today", "since Friday"], "answer": 2},
-    {"q": "What was the woman's mistake?", "options": ["She gave her son no medicine.", "She gave her son her medicine.", "She rang the doctor too late."], "answer": 1},
-    {"q": "Where is the son now?", "options": ["He is asleep.", "He is at school.", "He is at the doctor's."], "answer": 0}
+    {
+     "q": "What is wrong with the man?",
+     "options": [
+      "his back",
+      "his knee only",
+      "his neck"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why does he not exercise?",
+     "options": [
+      "He has no time.",
+      "He hurt his knee.",
+      "He doesn't like it."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why doesn't he go swimming?",
+     "options": [
+      "The water is too cold.",
+      "His knee hurts in water.",
+      "He can't swim."
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What should he do every hour?",
+     "options": [
+      "stop and walk",
+      "stop and rest",
+      "ring the doctor"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In the second call, who is ill?",
+     "options": [
+      "the woman",
+      "her son",
+      "both of them"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Since when has the woman not slept?",
+     "options": [
+      "since Sunday",
+      "since today",
+      "since Friday"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What was the woman's mistake?",
+     "options": [
+      "She gave her son no medicine.",
+      "She gave her son her medicine.",
+      "She rang the doctor too late."
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Where is the son now?",
+     "options": [
+      "He is asleep.",
+      "He is at school.",
+      "He is at the doctor's."
+     ],
+     "answer": 0
+    }
    ]
   }
  ],
@@ -656,17 +2590,50 @@
    "id": "a2-14-d1",
    "title": "Ina, ag éirí, féin",
    "lines": [
-    {"x": "Bhí sé ina shuí ar an urlár, ina thost.", "en": "He was sitting on the floor, silent."},
-    {"x": "Tá na páistí ina gcodladh.", "en": "The children are asleep."},
-    {"x": "Bhí mo sheanmháthair ina haltra.", "en": "My grandmother was a nurse."},
-    {"x": "An bhfuil tú i do dhúiseacht, a Nóra?", "en": "Are you awake, Nóra?"},
-    {"x": "Táimid inár gcónaí anseo le bliain.", "en": "We have been living here for a year."},
-    {"x": "Tá na hoícheanta ag éirí níos fuaire.", "en": "The nights are getting colder."},
-    {"x": "D'éirigh liom sa scrúdú, agus bhí ionadh orm.", "en": "I passed the exam, and I was surprised."},
-    {"x": "Thit sí den rothar agus ghortaigh sí í féin.", "en": "She fell off the bicycle and hurt herself."},
-    {"x": "Tá mo chuid Gaeilge ag dul i bhfeabhas.", "en": "My Irish is getting better."},
-    {"x": "Rinne mé féin an bord seo.", "en": "I made this table myself."},
-    {"x": "Glac an cógas agus lig do scíth.", "en": "Take the medicine and rest."}
+    {
+     "x": "Bhí sé ina shuí ar an urlár, ina thost.",
+     "en": "He was sitting on the floor, silent."
+    },
+    {
+     "x": "Tá na páistí ina gcodladh.",
+     "en": "The children are asleep."
+    },
+    {
+     "x": "Bhí mo sheanmháthair ina haltra.",
+     "en": "My grandmother was a nurse."
+    },
+    {
+     "x": "An bhfuil tú i do dhúiseacht, a Nóra?",
+     "en": "Are you awake, Nóra?"
+    },
+    {
+     "x": "Táimid inár gcónaí anseo le bliain.",
+     "en": "We have been living here for a year."
+    },
+    {
+     "x": "Tá na hoícheanta ag éirí níos fuaire.",
+     "en": "The nights are getting colder."
+    },
+    {
+     "x": "D'éirigh liom sa scrúdú, agus bhí ionadh orm.",
+     "en": "I passed the exam, and I was surprised."
+    },
+    {
+     "x": "Thit sí den rothar agus ghortaigh sí í féin.",
+     "en": "She fell off the bicycle and hurt herself."
+    },
+    {
+     "x": "Tá mo chuid Gaeilge ag dul i bhfeabhas.",
+     "en": "My Irish is getting better."
+    },
+    {
+     "x": "Rinne mé féin an bord seo.",
+     "en": "I made this table myself."
+    },
+    {
+     "x": "Glac an cógas agus lig do scíth.",
+     "en": "Take the medicine and rest."
+    }
    ]
   }
  ],
@@ -676,13 +2643,55 @@
    "title": "A note from Áine",
    "intro": "Áine writes to Nóra about Liam.",
    "lines": [
-    {"en": "Liam has no fever, and his heart is strong.", "x": "Níl fiabhras ar Liam, agus tá a chroí láidir.", "alts": ["Níl aon fhiabhras ar Liam, agus tá a chroí láidir."]},
-    {"en": "He has been sitting in the workshop for two days.", "x": "Tá sé ina shuí sa cheardlann le dhá lá.", "alts": ["Tá sé ina shuí sa cheardlann le dhá lá anuas."]},
-    {"en": "He isn't asleep, but he is silent.", "x": "Níl sé ina chodladh, ach tá sé ina thost."},
-    {"en": "He is sad, and he is getting tired.", "x": "Tá brón air, agus tá sé ag éirí tuirseach.", "alts": ["Tá sé brónach, agus tá sé ag éirí tuirseach."]},
-    {"en": "He should eat and go out.", "x": "Ba cheart dó ithe agus dul amach.", "alts": ["Ba chóir dó ithe agus dul amach."]},
-    {"en": "He will get better if he talks to somebody.", "x": "Rachaidh sé i bhfeabhas má labhraíonn sé le duine éigin.", "alts": ["Rachaidh sé i bhfeabhas má bhíonn sé ag caint le duine éigin.", "Éireoidh sé níos fearr má labhraíonn sé le duine éigin.", "Beidh sé níos fearr má labhraíonn sé le duine éigin.", "Tiocfaidh feabhas air má labhraíonn sé le duine éigin."]},
-    {"en": "And you, Nóra, take care of yourself.", "x": "Agus tusa, a Nóra, tabhair aire duit féin.", "alts": ["Agus tabhair aire duit féin, a Nóra."]}
+    {
+     "en": "Liam has no fever, and his heart is strong.",
+     "x": "Níl fiabhras ar Liam, agus tá a chroí láidir.",
+     "alts": [
+      "Níl aon fhiabhras ar Liam, agus tá a chroí láidir."
+     ]
+    },
+    {
+     "en": "He has been sitting in the workshop for two days.",
+     "x": "Tá sé ina shuí sa cheardlann le dhá lá.",
+     "alts": [
+      "Tá sé ina shuí sa cheardlann le dhá lá anuas."
+     ]
+    },
+    {
+     "en": "He isn't asleep, but he is silent.",
+     "x": "Níl sé ina chodladh, ach tá sé ina thost."
+    },
+    {
+     "en": "He is sad, and he is getting tired.",
+     "x": "Tá brón air, agus tá sé ag éirí tuirseach.",
+     "alts": [
+      "Tá sé brónach, agus tá sé ag éirí tuirseach."
+     ]
+    },
+    {
+     "en": "He should eat and go out.",
+     "x": "Ba cheart dó ithe agus dul amach.",
+     "alts": [
+      "Ba chóir dó ithe agus dul amach."
+     ]
+    },
+    {
+     "en": "He will get better if he talks to somebody.",
+     "x": "Rachaidh sé i bhfeabhas má labhraíonn sé le duine éigin.",
+     "alts": [
+      "Rachaidh sé i bhfeabhas má bhíonn sé ag caint le duine éigin.",
+      "Éireoidh sé níos fearr má labhraíonn sé le duine éigin.",
+      "Beidh sé níos fearr má labhraíonn sé le duine éigin.",
+      "Tiocfaidh feabhas air má labhraíonn sé le duine éigin."
+     ]
+    },
+    {
+     "en": "And you, Nóra, take care of yourself.",
+     "x": "Agus tusa, a Nóra, tabhair aire duit féin.",
+     "alts": [
+      "Agus tabhair aire duit féin, a Nóra."
+     ]
+    }
    ]
   }
  ],
@@ -691,13 +2700,34 @@
    "id": "a2-14-b1",
    "title": "Getting fit",
    "sents": [
-    {"x": "Anuraidh bhí mé i mo bhainisteoir in óstán mór, agus bhí mé faoi strus.", "en": "Last year I was a manager in a big hotel, and I was under stress."},
-    {"x": "Bhí mé ag caitheamh fiche toitín sa lá, agus bhí casacht orm i gcónaí.", "en": "I was smoking twenty cigarettes a day, and I always had a cough."},
-    {"x": "Lá amháin níorbh fhéidir liom siúl suas an staighre, agus bhí náire orm.", "en": "One day I couldn't walk up the stairs, and I was ashamed."},
-    {"x": "D'éirigh mé as na toitíní an oíche sin.", "en": "I gave up cigarettes that night."},
-    {"x": "Bhí sé deacair ar dtús, ach d'éirigh liom.", "en": "It was difficult at first, but I succeeded."},
-    {"x": "Thosaigh mé ag siúl liom féin, agus mí ina dhiaidh sin bhí mé ag rith.", "en": "I started walking by myself, and a month later I was running."},
-    {"x": "Anois tá mé aclaí, agus tá mé bródúil asam féin.", "en": "Now I'm fit, and I'm proud of myself."}
+    {
+     "x": "Anuraidh bhí mé i mo bhainisteoir in óstán mór, agus bhí mé faoi strus.",
+     "en": "Last year I was a manager in a big hotel, and I was under stress."
+    },
+    {
+     "x": "Bhí mé ag caitheamh fiche toitín sa lá, agus bhí casacht orm i gcónaí.",
+     "en": "I was smoking twenty cigarettes a day, and I always had a cough."
+    },
+    {
+     "x": "Lá amháin níorbh fhéidir liom siúl suas an staighre, agus bhí náire orm.",
+     "en": "One day I couldn't walk up the stairs, and I was ashamed."
+    },
+    {
+     "x": "D'éirigh mé as na toitíní an oíche sin.",
+     "en": "I gave up cigarettes that night."
+    },
+    {
+     "x": "Bhí sé deacair ar dtús, ach d'éirigh liom.",
+     "en": "It was difficult at first, but I succeeded."
+    },
+    {
+     "x": "Thosaigh mé ag siúl liom féin, agus mí ina dhiaidh sin bhí mé ag rith.",
+     "en": "I started walking by myself, and a month later I was running."
+    },
+    {
+     "x": "Anois tá mé aclaí, agus tá mé bródúil asam féin.",
+     "en": "Now I'm fit, and I'm proud of myself."
+    }
    ]
   }
  ],
@@ -707,13 +2737,164 @@
    "title": "At the doctor",
    "brief": "You are at the doctor. You have had a cough for four days, your throat is sore, and you hurt your finger.",
    "turns": [
-    {"npc": "Dia duit. Suigh síos. Cad atá ort?", "npcEn": "Hello. Sit down. What's wrong with you?", "intent": "Say you have a cough and your throat is sore.", "accept": ["Dia duit, a dhochtúir. Tá casacht orm, agus tá mo scornach tinn.", "Tá casacht orm agus tá mo scornach tinn.", "Tá casacht agus scornach thinn orm."], "require": [{"label": "A cough: casacht orm", "type": "regex", "pattern": "casacht [^.]*orm"}, {"label": "Your throat: scornach", "type": "regex", "pattern": "scornach (an-)?th?inn|pian i mo scornach"}]},
-    {"npc": "Cé chomh fada atá tú tinn?", "npcEn": "How long have you been ill?", "intent": "Say you have been ill for four days.", "accept": ["Tá mé tinn le ceithre lá.", "Tá mé tinn le ceithre lá anuas.", "Le ceithre lá anuas."], "require": [{"label": "For four days: le", "type": "regex", "pattern": "le ceithre lá"}]},
-    {"npc": "An bhfuil tú ag ithe agus ag codladh?", "npcEn": "Are you eating and sleeping?", "intent": "Say you're eating, but you are awake every night.", "accept": ["Tá mé ag ithe, ach bím i mo dhúiseacht gach oíche.", "Tá mé ag ithe, ach tá mé i mo dhúiseacht gach oíche."], "require": [{"label": "Say you're eating", "type": "contains", "any": ["ag ithe", "ithim"]}, {"label": "Awake: i mo dhúiseacht", "type": "regex", "pattern": "i mo dhúiseacht|níl mé ag codladh|ní chodlaím|in ann codladh"}]},
-    {"npc": "Agus tá do lámh tinn freisin. Cad a rinne tú?", "npcEn": "And your hand is sore too. What did you do?", "intent": "Say you fell off your bicycle and hurt your finger.", "accept": ["Thit mé de mo rothar agus ghortaigh mé mo mhéar.", "Thit mé den rothar agus ghortaigh mé mo mhéar."], "require": [{"label": "Say you fell off the bicycle: de", "type": "regex", "pattern": "thit mé (den|de mo|ó mo) rothar"}, {"label": "Say you hurt your finger", "type": "regex", "pattern": "mo mhéar"}]},
-    {"npc": "Níl sí briste. Ba cheart duit do scíth a ligean go dtí an Luan.", "npcEn": "It isn't broken. You should rest until Monday.", "intent": "Ask if you may work.", "accept": ["An bhfuil cead agam oibriú?", "An bhféadfainn oibriú?", "An bhfuil cead agam dul ag obair?", "An féidir liom dul ag obair?"], "require": [{"label": "Ask if you may", "type": "regex", "pattern": "an bhfuil cead agam|an bhféadfainn|an féidir liom"}, {"label": "Work", "type": "regex", "pattern": "oibriú|obair"}]},
-    {"npc": "Níl, go fóill. Seo oideas duit.", "npcEn": "No, not yet. Here is a prescription for you.", "intent": "Ask if you should take the medicine every day.", "accept": ["Ar cheart dom an cógas a ghlacadh gach lá?", "Ar chóir dom an cógas a ghlacadh gach lá?"], "require": [{"label": "Should I: ar cheart dom or ar chóir dom", "type": "regex", "pattern": "(ar (cheart|chóir) dom|an gcaithfidh mé|an bhfuil orm)"}, {"label": "Take the medicine", "type": "regex", "pattern": "(cógas|é) a (ghlacadh|thógáil)"}]},
-    {"npc": "Ba cheart, trí huaire sa lá, agus ól go leor uisce.", "npcEn": "Yes, three times a day, and drink plenty of water.", "intent": "Repeat the advice and thank the doctor.", "accept": ["An cógas trí huaire sa lá, agus go leor uisce. Go raibh maith agat, a dhochtúir.", "Trí huaire sa lá, agus go leor uisce. Go raibh míle maith agat."], "require": [{"label": "Three times a day", "type": "contains", "any": ["trí huaire"]}, {"label": "Water", "type": "contains", "any": ["uisce"]}, {"label": "Thank the doctor", "type": "regex", "pattern": "go raibh (míle )?maith agat"}]}
+    {
+     "npc": "Dia duit. Suigh síos. Cad atá ort?",
+     "npcEn": "Hello. Sit down. What's wrong with you?",
+     "intent": "Say you have a cough and your throat is sore.",
+     "accept": [
+      "Dia duit, a dhochtúir. Tá casacht orm, agus tá mo scornach tinn.",
+      "Tá casacht orm agus tá mo scornach tinn.",
+      "Tá casacht agus scornach thinn orm."
+     ],
+     "require": [
+      {
+       "label": "A cough: casacht orm",
+       "type": "regex",
+       "pattern": "casacht [^.]*orm"
+      },
+      {
+       "label": "Your throat: scornach",
+       "type": "regex",
+       "pattern": "scornach (an-)?th?inn|pian i mo scornach"
+      }
+     ]
+    },
+    {
+     "npc": "Cé chomh fada atá tú tinn?",
+     "npcEn": "How long have you been ill?",
+     "intent": "Say you have been ill for four days.",
+     "accept": [
+      "Tá mé tinn le ceithre lá.",
+      "Tá mé tinn le ceithre lá anuas.",
+      "Le ceithre lá anuas."
+     ],
+     "require": [
+      {
+       "label": "For four days: le",
+       "type": "regex",
+       "pattern": "le ceithre lá"
+      }
+     ]
+    },
+    {
+     "npc": "An bhfuil tú ag ithe agus ag codladh?",
+     "npcEn": "Are you eating and sleeping?",
+     "intent": "Say you're eating, but you are awake every night.",
+     "accept": [
+      "Tá mé ag ithe, ach bím i mo dhúiseacht gach oíche.",
+      "Tá mé ag ithe, ach tá mé i mo dhúiseacht gach oíche."
+     ],
+     "require": [
+      {
+       "label": "Say you're eating",
+       "type": "contains",
+       "any": [
+        "ag ithe",
+        "ithim"
+       ]
+      },
+      {
+       "label": "Awake: i mo dhúiseacht",
+       "type": "regex",
+       "pattern": "i mo dhúiseacht|níl mé ag codladh|ní chodlaím|in ann codladh"
+      }
+     ]
+    },
+    {
+     "npc": "Agus tá do lámh tinn freisin. Cad a rinne tú?",
+     "npcEn": "And your hand is sore too. What did you do?",
+     "intent": "Say you fell off your bicycle and hurt your finger.",
+     "accept": [
+      "Thit mé de mo rothar agus ghortaigh mé mo mhéar.",
+      "Thit mé den rothar agus ghortaigh mé mo mhéar."
+     ],
+     "require": [
+      {
+       "label": "Say you fell off the bicycle: de",
+       "type": "regex",
+       "pattern": "thit mé (den|de mo|ó mo) rothar"
+      },
+      {
+       "label": "Say you hurt your finger",
+       "type": "regex",
+       "pattern": "mo mhéar"
+      }
+     ]
+    },
+    {
+     "npc": "Níl sí briste. Ba cheart duit do scíth a ligean go dtí an Luan.",
+     "npcEn": "It isn't broken. You should rest until Monday.",
+     "intent": "Ask if you may work.",
+     "accept": [
+      "An bhfuil cead agam oibriú?",
+      "An bhféadfainn oibriú?",
+      "An bhfuil cead agam dul ag obair?",
+      "An féidir liom dul ag obair?"
+     ],
+     "require": [
+      {
+       "label": "Ask if you may",
+       "type": "regex",
+       "pattern": "an bhfuil cead agam|an bhféadfainn|an féidir liom"
+      },
+      {
+       "label": "Work",
+       "type": "regex",
+       "pattern": "oibriú|obair"
+      }
+     ]
+    },
+    {
+     "npc": "Níl, go fóill. Seo oideas duit.",
+     "npcEn": "No, not yet. Here is a prescription for you.",
+     "intent": "Ask if you should take the medicine every day.",
+     "accept": [
+      "Ar cheart dom an cógas a ghlacadh gach lá?",
+      "Ar chóir dom an cógas a ghlacadh gach lá?"
+     ],
+     "require": [
+      {
+       "label": "Should I: ar cheart dom or ar chóir dom",
+       "type": "regex",
+       "pattern": "(ar (cheart|chóir) dom|an gcaithfidh mé|an bhfuil orm)"
+      },
+      {
+       "label": "Take the medicine",
+       "type": "regex",
+       "pattern": "(cógas|é) a (ghlacadh|thógáil)"
+      }
+     ]
+    },
+    {
+     "npc": "Ba cheart, trí huaire sa lá, agus ól go leor uisce.",
+     "npcEn": "Yes, three times a day, and drink plenty of water.",
+     "intent": "Repeat the advice and thank the doctor.",
+     "accept": [
+      "An cógas trí huaire sa lá, agus go leor uisce. Go raibh maith agat, a dhochtúir.",
+      "Trí huaire sa lá, agus go leor uisce. Go raibh míle maith agat."
+     ],
+     "require": [
+      {
+       "label": "Three times a day",
+       "type": "contains",
+       "any": [
+        "trí huaire"
+       ]
+      },
+      {
+       "label": "Water",
+       "type": "contains",
+       "any": [
+        "uisce"
+       ]
+      },
+      {
+       "label": "Thank the doctor",
+       "type": "regex",
+       "pattern": "go raibh (míle )?maith agat"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -723,12 +2904,140 @@
    "title": "How you are",
    "brief": "Talk about your health, your feelings and your studies. Say two or three sentences each time.",
    "prompts": [
-    {"x": "Conas atá tú féin?", "en": "How are you yourself?", "s": "Áine", "hints": ["ag éirí", "ag dul i bhfeabhas", "faoi strus"], "model": [{"x": "Tá mé ag dul i bhfeabhas, go raibh maith agat.", "en": "I'm getting better, thank you."}, {"x": "Bhí casacht orm an tseachtain seo caite, ach tá sí imithe anois.", "en": "I had a cough last week, but it's gone now."}, {"x": "Conas atá tú féin?", "en": "How are you yourself?"}]},
-    {"x": "Conas a thugann tú aire do do shláinte?", "en": "How do you take care of your health?", "s": "Seán", "hints": ["déanaim aclaíocht", "dhá uair sa tseachtain", "d'éirigh mé as"], "model": [{"x": "Téim go dtí an giomnáisiam dhá uair sa tseachtain.", "en": "I go to the gym twice a week."}, {"x": "D'éirigh mé as na toitíní, agus tá mé níos aclaí anois.", "en": "I gave up cigarettes, and I'm fitter now."}]},
-    {"x": "Cathain a bhí tú tinn, agus cad a bhí ort?", "en": "When were you ill, and what was wrong with you?", "s": "Áine", "hints": ["ó shin", "bhí ... orm", "d'fhan mé i mo luí"], "model": [{"x": "Bhí mé tinn mí ó shin.", "en": "I was ill a month ago."}, {"x": "Bhí fiabhras orm, agus d'fhan mé i mo luí ar feadh trí lá.", "en": "I had a fever, and I stayed lying down for three days."}, {"x": "Thug an dochtúir oideas dom.", "en": "The doctor gave me a prescription."}]},
-    {"x": "Cathain a bhíonn tú neirbhíseach, agus cathain a bhíonn tú bródúil?", "en": "When are you nervous, and when are you proud?", "s": "Máire", "hints": ["nuair a", "bródúil as", "d'éirigh le"], "model": [{"x": "Bím neirbhíseach nuair a labhraím le daoine nua.", "en": "I'm nervous when I speak to new people."}, {"x": "Bhí mé bródúil asam féin nuair a d'éirigh liom sa scrúdú tiomána.", "en": "I was proud of myself when I passed the driving test."}]},
-    {"x": "An bhfuil tú ag freastal ar chúrsa faoi láthair, nó ag foghlaim teanga?", "en": "Are you attending a course at present, or learning a language?", "s": "Máire", "hints": ["ag freastal ar", "ag déanamh staidéir ar", "le bliain"], "model": [{"x": "Tá mé ag foghlaim Gaeilge le bliain.", "en": "I've been learning Irish for a year."}, {"x": "Tá mé ag déanamh staidéir ar an stair freisin.", "en": "I'm studying history too."}, {"x": "Déanaim botúin, ach tá mé ag dul i bhfeabhas.", "en": "I make mistakes, but I'm getting better."}]},
-    {"role": "ask", "en": "Ask a friend how she sleeps and if she is under stress.", "hints": ["conas a", "faoi strus"], "model": [{"x": "Conas a chodlaíonn tú?", "en": "How do you sleep?"}, {"x": "An mbíonn tú i do dhúiseacht san oíche?", "en": "Are you awake at night?"}, {"x": "An bhfuil tú faoi strus?", "en": "Are you under stress?"}]}
+    {
+     "x": "Conas atá tú féin?",
+     "en": "How are you yourself?",
+     "s": "Áine",
+     "hints": [
+      "ag éirí",
+      "ag dul i bhfeabhas",
+      "faoi strus"
+     ],
+     "model": [
+      {
+       "x": "Tá mé ag dul i bhfeabhas, go raibh maith agat.",
+       "en": "I'm getting better, thank you."
+      },
+      {
+       "x": "Bhí casacht orm an tseachtain seo caite, ach tá sí imithe anois.",
+       "en": "I had a cough last week, but it's gone now."
+      },
+      {
+       "x": "Conas atá tú féin?",
+       "en": "How are you yourself?"
+      }
+     ]
+    },
+    {
+     "x": "Conas a thugann tú aire do do shláinte?",
+     "en": "How do you take care of your health?",
+     "s": "Seán",
+     "hints": [
+      "déanaim aclaíocht",
+      "dhá uair sa tseachtain",
+      "d'éirigh mé as"
+     ],
+     "model": [
+      {
+       "x": "Téim go dtí an giomnáisiam dhá uair sa tseachtain.",
+       "en": "I go to the gym twice a week."
+      },
+      {
+       "x": "D'éirigh mé as na toitíní, agus tá mé níos aclaí anois.",
+       "en": "I gave up cigarettes, and I'm fitter now."
+      }
+     ]
+    },
+    {
+     "x": "Cathain a bhí tú tinn, agus cad a bhí ort?",
+     "en": "When were you ill, and what was wrong with you?",
+     "s": "Áine",
+     "hints": [
+      "ó shin",
+      "bhí ... orm",
+      "d'fhan mé i mo luí"
+     ],
+     "model": [
+      {
+       "x": "Bhí mé tinn mí ó shin.",
+       "en": "I was ill a month ago."
+      },
+      {
+       "x": "Bhí fiabhras orm, agus d'fhan mé i mo luí ar feadh trí lá.",
+       "en": "I had a fever, and I stayed lying down for three days."
+      },
+      {
+       "x": "Thug an dochtúir oideas dom.",
+       "en": "The doctor gave me a prescription."
+      }
+     ]
+    },
+    {
+     "x": "Cathain a bhíonn tú neirbhíseach, agus cathain a bhíonn tú bródúil?",
+     "en": "When are you nervous, and when are you proud?",
+     "s": "Máire",
+     "hints": [
+      "nuair a",
+      "bródúil as",
+      "d'éirigh le"
+     ],
+     "model": [
+      {
+       "x": "Bím neirbhíseach nuair a labhraím le daoine nua.",
+       "en": "I'm nervous when I speak to new people."
+      },
+      {
+       "x": "Bhí mé bródúil asam féin nuair a d'éirigh liom sa scrúdú tiomána.",
+       "en": "I was proud of myself when I passed the driving test."
+      }
+     ]
+    },
+    {
+     "x": "An bhfuil tú ag freastal ar chúrsa faoi láthair, nó ag foghlaim teanga?",
+     "en": "Are you attending a course at present, or learning a language?",
+     "s": "Máire",
+     "hints": [
+      "ag freastal ar",
+      "ag déanamh staidéir ar",
+      "le bliain"
+     ],
+     "model": [
+      {
+       "x": "Tá mé ag foghlaim Gaeilge le bliain.",
+       "en": "I've been learning Irish for a year."
+      },
+      {
+       "x": "Tá mé ag déanamh staidéir ar an stair freisin.",
+       "en": "I'm studying history too."
+      },
+      {
+       "x": "Déanaim botúin, ach tá mé ag dul i bhfeabhas.",
+       "en": "I make mistakes, but I'm getting better."
+      }
+     ]
+    },
+    {
+     "role": "ask",
+     "en": "Ask a friend how she sleeps and if she is under stress.",
+     "hints": [
+      "conas a",
+      "faoi strus"
+     ],
+     "model": [
+      {
+       "x": "Conas a chodlaíonn tú?",
+       "en": "How do you sleep?"
+      },
+      {
+       "x": "An mbíonn tú i do dhúiseacht san oíche?",
+       "en": "Are you awake at night?"
+      },
+      {
+       "x": "An bhfuil tú faoi strus?",
+       "en": "Are you under stress?"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -739,13 +3048,38 @@
    "prompt": "You are ill. Write an e-mail to your teacher or your boss: what is wrong, since when, what the doctor said and when you will be back. About 60 words.",
    "minWords": 45,
    "maxWords": 85,
-   "plan": ["Sorry, you can't come", "What is wrong, and since when", "What the doctor said", "When you will be back"],
+   "plan": [
+    "Sorry, you can't come",
+    "What is wrong, and since when",
+    "What the doctor said",
+    "When you will be back"
+   ],
    "checks": [
-    {"label": "At least 45 words", "type": "minWords", "n": 45},
-    {"label": "What is wrong with you", "type": "regex", "pattern": "orm|tinn|pian|ghortaigh|bhris"},
-    {"label": "Since when: ó, ón or le", "type": "regex", "pattern": "(^|\\s)(ó|ón|le) |ó shin|d'éirigh mé tinn"},
-    {"label": "What the doctor said", "type": "regex", "pattern": "dochtúir|dhochtúir|oideas|cógas"},
-    {"label": "When you will be back", "type": "regex", "pattern": "ar ais|beidh mé|fillfidh"}
+    {
+     "label": "At least 45 words",
+     "type": "minWords",
+     "n": 45
+    },
+    {
+     "label": "What is wrong with you",
+     "type": "regex",
+     "pattern": "orm|tinn|pian|ghortaigh|bhris"
+    },
+    {
+     "label": "Since when: ó, ón or le",
+     "type": "regex",
+     "pattern": "(^|\\s)(ó|ón|le) |ó shin|d'éirigh mé tinn"
+    },
+    {
+     "label": "What the doctor said",
+     "type": "regex",
+     "pattern": "dochtúir|dhochtúir|oideas|cógas"
+    },
+    {
+     "label": "When you will be back",
+     "type": "regex",
+     "pattern": "ar ais|beidh mé|fillfidh"
+    }
    ],
    "model": "A Mháire, a chara, tá brón orm, ach ní bheidh mé ag obair inniu. Tá mé tinn ón Domhnach. Tá fiabhras orm, agus tá mo scornach tinn. Chuaigh mé chuig an dochtúir inné. Dúirt sí go raibh mo theocht ard, agus thug sí oideas dom. Ba cheart dom fanacht i mo luí go dtí an Aoine. Beidh mé ar ais Dé Luain. Go raibh maith agat, Eoin"
   },
@@ -755,39 +3089,249 @@
    "prompt": "Write about a time when you were nervous: when it was, what you did, how you felt and how it ended. About 80 words.",
    "minWords": 60,
    "maxWords": 120,
-   "plan": ["When and where", "How you felt", "What happened", "How it ended"],
+   "plan": [
+    "When and where",
+    "How you felt",
+    "What happened",
+    "How it ended"
+   ],
    "checks": [
-    {"label": "At least 60 words", "type": "minWords", "n": 60},
-    {"label": "Say you were nervous or afraid", "type": "regex", "pattern": "neirbhíseach|eagla|imní|faoi strus"},
-    {"label": "Another feeling", "type": "regex", "pattern": "(náire|díomá|ionadh|áthas|bród|brón|fearg|uaigneas) |bródúil|sásta|suaimhn"},
-    {"label": "When it was", "type": "regex", "pattern": "ó shin|anuraidh|nuair a|lá amháin|seo caite|sa bhliain|inné"},
-    {"label": "How it ended: d'éirigh liom, theip orm, sa deireadh", "type": "regex", "pattern": "éirigh|theip|sa deireadh|ag an deireadh|faoi dheireadh|anois"}
+    {
+     "label": "At least 60 words",
+     "type": "minWords",
+     "n": 60
+    },
+    {
+     "label": "Say you were nervous or afraid",
+     "type": "regex",
+     "pattern": "neirbhíseach|eagla|imní|faoi strus"
+    },
+    {
+     "label": "Another feeling",
+     "type": "regex",
+     "pattern": "(náire|díomá|ionadh|áthas|bród|brón|fearg|uaigneas) |bródúil|sásta|suaimhn"
+    },
+    {
+     "label": "When it was",
+     "type": "regex",
+     "pattern": "ó shin|anuraidh|nuair a|lá amháin|seo caite|sa bhliain|inné"
+    },
+    {
+     "label": "How it ended: d'éirigh liom, theip orm, sa deireadh",
+     "type": "regex",
+     "pattern": "éirigh|theip|sa deireadh|ag an deireadh|faoi dheireadh|anois"
+    }
    ],
    "model": "Anuraidh rinne mé an scrúdú tiomána. Bhí mé an-neirbhíseach, agus bhí mé i mo shuí ag a cúig ar maidin. Nuair a chuaigh mé isteach sa charr, bhí mo lámha fuar. Rinne mé botún ag an timpeallán, agus bhí náire orm. Ach bhí an fear in aice liom cineálta, agus d'éirigh mé níos suaimhní. Sa deireadh dúirt sé gur éirigh liom. Bhí ionadh orm! Tá mo charr féin agam anois, agus tá mé bródúil asam féin."
   }
  ],
  "test": [
-  {"kind": "choose", "q": "They were standing at the bridge.", "options": ["Bhí siad ag seasamh ag an droichead.", "Bhí siad ina sheasamh ag an droichead.", "Bhí siad ina seasamh ag an droichead."], "answer": 2, "why": "They: ina, and s doesn't take urú.", "lesson": "a2-14-l1"},
-  {"kind": "choose", "q": "Her brother was a priest.", "options": ["Bhí a deartháir ina shagart.", "Bhí a deartháir ina sagart.", "Bhí a deartháir sagart."], "answer": 0, "why": "He: ina + séimhiú.", "lesson": "a2-14-l1"},
-  {"kind": "choose", "q": "I'm not alone.", "options": ["Níl mé i mo aonar.", "Níl mé i m'aonar.", "Níl mé ina haonar."], "answer": 1, "why": "Mo is m' before a vowel.", "lesson": "a2-14-l1"},
-  {"kind": "choose", "q": "The water is getting cold.", "options": ["Tá an t-uisce ag éirigh fuar.", "Tá an t-uisce ag dul i bhfuar.", "Tá an t-uisce ag éirí fuar."], "answer": 2, "why": "Getting with an adjective is ag éirí.", "lesson": "a2-14-l2"},
-  {"kind": "choose", "q": "He didn't succeed.", "options": ["Níor éirigh leis.", "Níor éirigh sé.", "Níor éirigh air."], "answer": 0, "why": "Succeed is éirigh le: leis.", "lesson": "a2-14-l2"},
-  {"kind": "choose", "q": "You want to rest after a long day. What do you say?", "options": ["Tá orm mo scíth a thabhairt.", "Ba mhaith liom mo scíth a ligean.", "Ba mhaith liom aire a ligean."], "answer": 1, "why": "To rest: do scíth a ligean.", "lesson": "a2-14-l3"},
-  {"kind": "choose", "q": "He hurt his back.", "options": ["Ghortaigh sé a droim.", "Ghortaigh sé é droim.", "Ghortaigh sé a dhroim."], "answer": 2, "why": "His: séimhiú.", "lesson": "a2-14-l3"},
-  {"kind": "gap", "q": "Bhí Seán ___ i Londain an t-am sin. (cócaire)", "x": "ina chócaire", "en": "Seán was a cook in London at that time.", "why": "He: ina + séimhiú.", "lesson": "a2-14-l1"},
-  {"kind": "gap", "q": "Fan ___! Tá daoine ag éisteacht. (tost, to one person)", "x": "i do thost", "en": "Stay silent! People are listening.", "why": "I do + séimhiú.", "lesson": "a2-14-l1"},
-  {"kind": "gap", "q": "Tá an cógas go maith. Tá mé ag dul i ___.", "x": "bhfeabhas", "en": "The medicine is good. I'm getting better.", "why": "Getting better is ag dul i bhfeabhas.", "lesson": "a2-14-l2"},
-  {"kind": "gap", "q": "Tá siad bródúil ___. (you, one person)", "x": "asat", "en": "They are proud of you.", "why": "Proud of is bródúil as: asat.", "lesson": "a2-14-l2"},
-  {"kind": "gap", "q": "Bhí ___ uirthi, mar níor tháinig aon duine.", "x": "díomá", "en": "She was disappointed, because nobody came.", "why": "Disappointment is on you.", "lesson": "a2-14-l2"},
-  {"kind": "gap", "q": "Tá sé ag freastal ___ chúrsa i gCorcaigh.", "x": "ar", "en": "He is attending a course in Cork.", "why": "Attend is freastal ar.", "lesson": "a2-14-l3"},
-  {"kind": "gap", "q": "Bhí ___ ar Nóra inné, agus bhí a ceann te.", "x": "fiabhras", "en": "Nóra had a fever yesterday, and her head was hot.", "why": "Fever is fiabhras.", "lesson": "a2-14-l3"},
-  {"kind": "type", "en": "The baby is awake.", "x": "Tá an leanbh ina dhúiseacht.", "alts": ["Tá an leanbh dúisithe."], "why": "Leanbh is masculine: ina + séimhiú.", "lesson": "a2-14-l1"},
-  {"kind": "type", "en": "She was lying on the beach.", "x": "Bhí sí ina luí ar an trá.", "why": "The state is ina luí.", "lesson": "a2-14-l1"},
-  {"kind": "type", "en": "I bought it myself.", "x": "Cheannaigh mé féin é.", "alts": ["Cheannaigh mé féin í."], "why": "Féin comes right after mé.", "lesson": "a2-14-l2"},
-  {"kind": "type", "en": "Did you pass the exam? (to one person)", "x": "Ar éirigh leat sa scrúdú?", "why": "Succeed is éirigh le: leat.", "lesson": "a2-14-l2"},
-  {"kind": "type", "en": "Take care of yourself. (to one person)", "x": "Tabhair aire duit féin.", "why": "Take care of is tabhair aire do.", "lesson": "a2-14-l3"},
-  {"kind": "order", "en": "I have had a pain in my neck since Monday.", "x": "Tá pian i mo mhuineál ón Luan.", "why": "Still going on: tá, and since is ón.", "lesson": "a2-14-l3"},
-  {"kind": "fix", "bad": "Tá mé ina chónaí i nDoire.", "x": "Tá mé i mo chónaí i nDoire.", "en": "I live in Derry.", "why": "I: i mo + séimhiú.", "lesson": "a2-14-l1"},
-  {"kind": "fix", "bad": "Tá mé uaigneas anseo.", "x": "Tá uaigneas orm anseo.", "alts": ["Tá mé uaigneach anseo."], "en": "I'm lonely here.", "why": "Loneliness is on you. The adjective is uaigneach.", "lesson": "a2-14-l2"}
+  {
+   "kind": "choose",
+   "q": "They were standing at the bridge.",
+   "options": [
+    "Bhí siad ag seasamh ag an droichead.",
+    "Bhí siad ina sheasamh ag an droichead.",
+    "Bhí siad ina seasamh ag an droichead."
+   ],
+   "answer": 2,
+   "why": "They: ina, and s doesn't take urú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "Her brother was a priest.",
+   "options": [
+    "Bhí a deartháir ina shagart.",
+    "Bhí a deartháir ina sagart.",
+    "Bhí a deartháir sagart."
+   ],
+   "answer": 0,
+   "why": "He is ina + séimhiú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "I'm not alone.",
+   "options": [
+    "Níl mé i mo aonar.",
+    "Níl mé i m'aonar.",
+    "Níl mé ina haonar."
+   ],
+   "answer": 1,
+   "why": "Mo is m' before a vowel.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "choose",
+   "q": "The water is getting cold.",
+   "options": [
+    "Tá an t-uisce ag éirigh fuar.",
+    "Tá an t-uisce ag dul i bhfuar.",
+    "Tá an t-uisce ag éirí fuar."
+   ],
+   "answer": 2,
+   "why": "Getting with an adjective is ag éirí.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "He didn't succeed.",
+   "options": [
+    "Níor éirigh leis.",
+    "Níor éirigh sé.",
+    "Níor éirigh air."
+   ],
+   "answer": 0,
+   "why": "Succeed is éirigh le, so it is leis.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "You want to rest after a long day. What do you say?",
+   "options": [
+    "Tá orm mo scíth a thabhairt.",
+    "Ba mhaith liom mo scíth a ligean.",
+    "Ba mhaith liom aire a ligean."
+   ],
+   "answer": 1,
+   "why": "To rest: do scíth a ligean.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "He hurt his back.",
+   "options": [
+    "Ghortaigh sé a droim.",
+    "Ghortaigh sé é droim.",
+    "Ghortaigh sé a dhroim."
+   ],
+   "answer": 2,
+   "why": "With his there is séimhiú.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Bhí Seán ___ i Londain an t-am sin. (cócaire)",
+   "x": "ina chócaire",
+   "en": "Seán was a cook in London at that time.",
+   "why": "He is ina + séimhiú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Fan ___! Tá daoine ag éisteacht. (tost, to one person)",
+   "x": "i do thost",
+   "en": "Stay silent! People are listening.",
+   "why": "I do + séimhiú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá an cógas go maith. Tá mé ag dul i ___.",
+   "x": "bhfeabhas",
+   "en": "The medicine is good. I'm getting better.",
+   "why": "Getting better is ag dul i bhfeabhas.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá siad bródúil ___. (you, one person)",
+   "x": "asat",
+   "en": "They are proud of you.",
+   "why": "Proud of is bródúil as: asat.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Bhí ___ uirthi, mar níor tháinig aon duine.",
+   "x": "díomá",
+   "en": "She was disappointed, because nobody came.",
+   "why": "Disappointment is on you.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "gap",
+   "q": "Tá sé ag freastal ___ chúrsa i gCorcaigh.",
+   "x": "ar",
+   "en": "He is attending a course in Cork.",
+   "why": "Attend is freastal ar.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "gap",
+   "q": "Bhí ___ ar Nóra inné, agus bhí a ceann te.",
+   "x": "fiabhras",
+   "en": "Nóra had a fever yesterday, and her head was hot.",
+   "why": "Fever is fiabhras.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "type",
+   "en": "The baby is awake.",
+   "x": "Tá an leanbh ina dhúiseacht.",
+   "alts": [
+    "Tá an leanbh dúisithe."
+   ],
+   "why": "Leanbh is masculine: ina + séimhiú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "type",
+   "en": "She was lying on the beach.",
+   "x": "Bhí sí ina luí ar an trá.",
+   "why": "The state is ina luí.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "type",
+   "en": "I bought it myself.",
+   "x": "Cheannaigh mé féin é.",
+   "alts": [
+    "Cheannaigh mé féin í."
+   ],
+   "why": "Féin comes right after mé.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Did you pass the exam? (to one person)",
+   "x": "Ar éirigh leat sa scrúdú?",
+   "why": "Succeed is éirigh le, so it is leat.",
+   "lesson": "a2-14-l2"
+  },
+  {
+   "kind": "type",
+   "en": "Take care of yourself. (to one person)",
+   "x": "Tabhair aire duit féin.",
+   "why": "Take care of is tabhair aire do.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "order",
+   "en": "I have had a pain in my neck since Monday.",
+   "x": "Tá pian i mo mhuineál ón Luan.",
+   "why": "Still going on: tá, and since is ón.",
+   "lesson": "a2-14-l3"
+  },
+  {
+   "kind": "fix",
+   "bad": "Tá mé ina chónaí i nDoire.",
+   "x": "Tá mé i mo chónaí i nDoire.",
+   "en": "I live in Derry.",
+   "why": "I is i mo + séimhiú.",
+   "lesson": "a2-14-l1"
+  },
+  {
+   "kind": "fix",
+   "bad": "Tá mé uaigneas anseo.",
+   "x": "Tá uaigneas orm anseo.",
+   "alts": [
+    "Tá mé uaigneach anseo."
+   ],
+   "en": "I'm lonely here.",
+   "why": "Loneliness is on you. The adjective is uaigneach.",
+   "lesson": "a2-14-l2"
+  }
  ]
 }

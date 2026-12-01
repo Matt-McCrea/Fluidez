@@ -44,7 +44,7 @@
       var exactSame = list.some(function (a) { return String(a).trim().toLowerCase() === g; });
       if (!exactSame && isWordAsTyped(g)) return { ok: false, near: false, note: '"' + given.trim() + '" is a different form from the one asked for. The accent changes the word. Look again.' };
       var want = list.filter(function (a) { return E.deaccent(String(a).toLowerCase()) === E.deaccent(g); })[0] || list[0];
-      return { ok: true, near: true, note: 'Right, but mind the accent: ' + want + '.' };
+      return { ok: true, near: true, note: (Desk.dot || String)('Right, but mind the accent: ' + want) };
     }
     /* right verb, wrong form: say what the typed form is */
     var typed = readings(g), want0 = readings(String(list[0]).trim().toLowerCase());
@@ -98,7 +98,7 @@
     });
     if (!fixedWords.length) return r;
     var r2 = grade0(fixed, it); if (!r2.ok) return r;
-    return { ok: true, near: true, note: 'Right, but mind the \u00f1: ' + fixedWords.filter(function (w, i, a) { return a.indexOf(w) === i; }).join(', ') + '.' };
+    return { ok: true, near: true, note: 'Right, but mind the \u00f1: ' + fixedWords.filter(function (w, i, a) { return a.indexOf(w) === i; }).join(', ').replace(/[.]+$/, '') + '.' };
   }
 
   /* ---- hints for a wrong typed line (used by the lesson page) ---- */
@@ -263,6 +263,7 @@
     practice: { url: '../../juegos/', name: 'Juegos', audio: { js: '../../data/word-audio.js', glob: 'ES_WORD_AUDIO', base: '../../juegos/', suffix: '' } },
     accents: ['á', 'é', 'í', 'ó', 'ú', 'ü', 'ñ', '¿', '¡'],
     conj: conj, fold: fold, strip: strip, expand: expand, smallKind: smallKind, isVerb: isVerb, grade: grade, words: words, lookup: lookup, check: check, voices: voices,
+    proofNote: 'spelling, agreement and a set of common mistakes with verbs and prepositions',
     proof: function (text) { return window.EsProof ? window.EsProof.proof(text) : []; }
   };
 })();

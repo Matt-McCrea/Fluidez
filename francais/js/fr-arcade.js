@@ -796,7 +796,7 @@
     c.appendChild(el('b', null, 'Go over what your level covers'));
     c.appendChild(el('span', 'arc-check-s', 'Three sentences each, no clock. Two wrong and it stops there: that is the one to practise.'));
     var row = el('div', 'arc-check-row');
-    row.appendChild(button('arc-btn on', 'Start · 3 min', checkRun));
+    row.appendChild(button('arc-btn on', 'Start', checkRun));
     row.appendChild(button('arc-btn', T('Plus tard', 'Later'), function () { window.FRCheck.snooze(); board(); }));
     c.appendChild(row);
     return c;

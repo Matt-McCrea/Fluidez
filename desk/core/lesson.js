@@ -94,6 +94,24 @@
     if (dist(a, b) <= 2 && Math.max(a.length, b.length) >= 4) return lead + ': check the spelling.' + more;
     return lead + '. Another word fits better there.' + more;
   }
+  /* a hint for a gap speaks of what was written in the gap, never of the sentence */
+  function gapHint(given, forms) {
+    var g = toks(given), one = forms.map(toks);
+    if (!g.length) return '';
+    if (one.some(function (f) { return f.length > 1; })) {
+      if (one.every(function (f) { return f.length > 1; }) && g.length === 1) return one.some(function (f) { return f.map(fo).indexOf(fo(g[0])) >= 0; }) ? 'That word is right, but the gap needs more.' : 'The gap needs more than one word.';
+      return hintFor(given, forms).replace(/\b((?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth) word|word \d+)\b/, '$1 of your answer');
+    }
+    var fs = one.map(function (f) { return f[0] || ''; });
+    if (g.length > 1) return g.some(function (w) { return fs.map(fo).indexOf(fo(w)) >= 0; }) ? 'The gap takes one word only.' : 'The gap takes one word, and another one.';
+    var w = fo(g[0]), T = fs.map(fo), k = T.indexOf(w);
+    if (k >= 0) return 'Only an accent is off, and here it changes the word.';
+    if (D.lang.base && T.some(function (t) { return D.lang.base(t) === D.lang.base(w); })) return 'The right word. What happens to its start here?';
+    var best = fs.slice().sort(function (a, b) { return dist(w, fo(a)) - dist(w, fo(b)); })[0], t = fo(best), pf = prefix(w, t);
+    if (pf >= 3 && Math.min(w.length, t.length) - pf <= 3) return D.lang.isVerb && D.lang.isVerb(best) ? 'Check the form of the verb.' : 'Check how the word ends.';
+    if (dist(w, t) <= 2 && Math.max(w.length, t.length) >= 4) return 'Nearly. Check the spelling.';
+    return 'Another word fits here.';
+  }
   D.hintFor = hintFor;
   function esc2(s) { return D.esc(s); }
   function why(it) { return it && it.why ? ' <span class="muted why">' + esc2(it.why) + '</span>' : ''; }
@@ -119,17 +137,17 @@
   function allForms(it) { return D.lang.expand ? [it.x].concat(it.alts || []).reduce(function (a, x) { return a.concat(D.lang.expand(x)); }, []) : [it.x].concat(it.alts || []); }
   function nWords(x) { return String(show(x)).split(/\s+/).filter(Boolean).length; }
   /* typed answer result shared by type, gap and order. attempt: 1 first check, 2 or more second check (tests count as 2) */
-  function typedResult(it, given, q, attempt) {
+  function typedResult(it, given, q, attempt, gap) {
     var g = D.grade(given, { x: it.x, alts: it.alts, tr: it.tr });
     var r = { q: q, x: show(it.x), given: given, rule: it.why || g.note || '' };
     if (g.ok || g.near) {
       var form = closest(it, given);
       r.ok = true; r.say = form;
-      r.fb = g.near ? 'Right. ' + (g.note ? esc2(g.note) + ' ' : 'Mind the accents: ') + txh(show(form)) : 'Right.';
+      r.fb = g.near ? (g.note ? esc2(D.nearText(g)) + (g.note.indexOf(show(form).replace(/[.!?]+$/, '')) >= 0 ? '' : ' ' + txh(show(form))) : 'Right. Mind the accents: ' + txh(show(form))) : 'Right.';
     } else {
       r.ok = false;
       if (attempt != null && attempt < 2) {
-        var h = hintFor(given, allForms(it));
+        var h = (gap ? gapHint : hintFor)(given, allForms(it));
         r.fb = noUnderscore(esc2(said(['Not quite.', h, h && /^Look again at/.test(g.note || '') ? '' : g.note])));
       } else {
         var model = bestForm(it, given), long = nWords(it.x) >= 4;
@@ -175,7 +193,7 @@
     var u = {
       kind: 'gap', item: it, qkey: qk,
       get: function () { return inp.value; }, put: function (v) { inp.value = v || ''; }, empty: function () { return !inp.value.trim(); },
-      grade: function (at) { var r = typedResult(it, inp.value, qk, at); if (r.ok) r.say = filled; return r; }, lock: function (on) { lockFields(u, [inp], on); },
+      grade: function (at) { var r = typedResult(it, inp.value, qk, at, true); if (r.ok) r.say = filled; return r; }, lock: function (on) { lockFields(u, [inp], on); },
       mark: function (cls, html, say) { inp.classList.remove('good', 'bad'); if (cls) inp.classList.add(cls); fbSet(fb, cls, html, say); },
       reveal: function () { inp.classList.remove('good', 'bad'); fbSet(fb, '', 'Answer: ' + txh(filled) + why(it), filled); },
       answerHtml: function () { return ''; }
@@ -331,7 +349,7 @@
       grade: function () {
         var t = ta.value, miss = checks.filter(function (c) { return !D.check(c, t).pass; });
         if (!miss.length) return { ok: true, fb: 'Good. Compare with the model below.', q: it.prompt, x: '', given: t, rule: '', noerr: true };
-        return { ok: false, fb: 'Still to cover: ' + D.esc(miss.map(function (c) { return c.label || c.type; }).join('; ')) + '.', q: it.prompt, x: '', given: t, rule: '', noerr: true };
+        return { ok: false, fb: 'Still to cover: ' + D.esc(miss.map(function (c) { return c.label || c.type; }).join('; ').replace(/[.]+$/, '')) + '.', q: it.prompt, x: '', given: t, rule: '', noerr: true };
       },
       lock: function (on) { lockFields(u, [ta], on); },
       mark: function (cls, html, say) { ta.classList.remove('good', 'bad'); if (cls) ta.classList.add(cls); fbSet(fb, cls, html, say); if (cls === 'good') showModel(); },
@@ -479,7 +497,7 @@
         }
         s.t = opts.test ? 2 : s.t + 1; mark(u, i, u.grade(s.t));
       });
-      sync(); refresh();
+      sync(); refresh(); if (opts.onCheck) opts.onCheck();
     }
     function showAll() {
       units.forEach(function (u, i) { if (st[i].s === 'ok') return; u.reveal(); u.lock(true); st[i].s = 'shown'; addMine(u, i); });
@@ -524,7 +542,7 @@
     function tally() {
       var r = { right: 0, look: 0, open: 0, left: 0, total: st.length };
       st.forEach(function (s) {
-        if (!s.s) r.open++; else if (firstTime(s)) r.right++; else r.look++;
+        if (!s.s || (s.s === 'bad' || s.s === 'shown') && !s.t && !s.rd) r.open++; else if (firstTime(s)) r.right++; else r.look++;
         if (s.s !== 'ok' && s.s !== 'shown') r.left++;
       });
       return r;
@@ -532,7 +550,7 @@
     return { node: root, units: units, st: st, check: check, sync: sync, items: set.items || [], redo: redo, tally: tally };
   }
 
-  /* opts for pages that build on a set: words [done, fix, stuck], showLabel, onShow (the show button stays until pressed), shown, plainErr (no practising out of context), onState */
+  /* opts for pages that build on a set: words [done, fix, stuck], showLabel, onShow (the show button stays until pressed), shown, plainErr (no practising out of context), onState, onCheck (after every press of Check) */
   D.setInst = function (ch, set, setKey, opts) { return makeSet(ch, set, setKey, opts || {}, null); };
   D.setView = function (ch, set, setKey, onDone) { return makeSet(ch, set, setKey, {}, onDone).node; };
 
@@ -668,12 +686,13 @@
     var ps = D.el('section'); secs.p = ps; host.appendChild(ps);
     if (sets.length) { ps.appendChild(D.el('h2', null, 'Practice')); jump('Practice', 'p'); }
     function tally() { var t = { right: 0, look: 0, open: 0, left: 0, total: 0 }; insts.forEach(function (x) { var r = x.tally(); t.right += r.right; t.look += r.look; t.open += r.open; t.left += r.left; t.total += r.total; }); return t; }
+    function doneLine(t) { var d = t.total - t.open; return d + ' of ' + t.total + ' done' + (d ? ', ' + t.right + ' right first time.' : '.'); }
     /* the panel stays on the page whenever something has been answered, also when the lesson is reopened */
     function summary() {
       D.clear(sumNode); var t = tally();
       sumNode.hidden = !t.total || (t.open === t.total && !D.isDone(c.id, 'lesson', L.id));
       sumNode.appendChild(D.el('h3', null, 'How this lesson went'));
-      sumNode.appendChild(D.el('p', 'lead', t.right + ' of ' + t.total + ' right first time.'));
+      sumNode.appendChild(D.el('p', 'lead', doneLine(t)));
       if (t.look) {
         var r = D.el('p', null, t.look + ' to look at. '); r.appendChild(D.btn('Redo these', 'btn small', function () {
           var first = null; insts.forEach(function (x) { var o = x.redo(); if (o.n && !first) first = o.first; }); summary(); if (first) first.scrollIntoView({ block: 'center' });
@@ -681,7 +700,7 @@
       }
       if (t.open) sumNode.appendChild(D.el('p', 'muted', t.open + (t.open === 1 ? ' exercise is' : ' exercises are') + ' not answered yet.'));
     }
-    function miniSummary() { var t = tally(), n = D.el('div'); n.appendChild(D.el('p', 'lead', t.right + ' of ' + t.total + ' right first time.')); return n; }
+    function miniSummary() { var t = tally(), n = D.el('div'); n.appendChild(D.el('p', 'lead', doneLine(t))); return n; }
     sets.forEach(function (s, i) {
       var inst = makeSet(c, s, c.id + '/' + L.id + '/' + i, { onState: function () { if (ready) summary(); } }, null); insts.push(inst); ps.appendChild(inst.node);
     });

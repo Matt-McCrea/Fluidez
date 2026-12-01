@@ -13,7 +13,7 @@
       if (r !== 'good' && r !== 'near' && acc.some(function (a) { return fold(a) === g; })) r = 'good';
       if (r !== 'good' && o.latin && /[a-z]/i.test(given)) { var lg = latin(given); if (acc.concat(it.tr || []).some(function (a) { return /[a-z]/i.test(a) && latin(a) === lg; })) r = 'good'; }
       if (r === 'good') return { ok: true, near: false, note: '' };
-      if (r === 'near') return { ok: true, near: true, note: (o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0]) };
+      if (r === 'near') return { ok: true, near: true, note: (Desk.dot || String)((o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0])) };
       return { ok: false, near: false, note: '' };
     }
     /* a learner who does not have the script yet may type the sounds */
@@ -49,24 +49,36 @@
     function info(h) { return o.info ? o.info(h) : ''; }
     function lookup(q) {
       q = String(q || '').trim(); if (!q) return [];
-      return load().then(function () {
-        var out = [], seen = [], k = bareW(fold(q)), en = q.toLowerCase();
-        function push(e, path) { if (seen.indexOf(e) >= 0 || out.length >= 12) return; seen.push(e); out.push({ x: e.x, en: e.en, info: [info({ e: e, path: path }), path && o.path ? o.path(path, e) : ''].filter(Boolean).join('. '), table: o.table ? o.table(e, path) : null }); }
-        glossed(k).forEach(function (g) { out.push({ x: g.x, en: g.en, info: 'From this chapter' }); });
+      var more = Desk.search && Desk.search.load ? Desk.search.load().catch(function () {}) : Promise.resolve();
+      return Promise.all([load(), more]).then(function () {
+        var out = [], seen = [], texts = Object.create(null), k = bareW(fold(q)), en = q.toLowerCase(), en1 = en.length > 4 ? en.replace(/([^s])s$/, '$1') : en, ks = [k].concat(o.prefixes ? o.prefixes(k) : []);
+        function push(e, path) { if (seen.indexOf(e) >= 0 || out.length >= 12) return; seen.push(e); texts[bareW(fold(e.x))] = 1; out.push({ x: e.x, en: e.en, info: [info({ e: e, path: path }), path && o.path ? o.path(path, e) : ''].filter(Boolean).join('. '), table: o.table ? o.table(e, path) : null }); }
+        function add(g, note) { var t = bareW(fold(head(g.x))); if (texts[t] || out.length >= 12) return; texts[t] = 1; out.push({ x: g.x, en: g.en, info: note }); }
+        /* the unit's own words and the glosses of its texts come first, then its phrases with this word in them */
+        var C = chapterWords(), exact = C.filter(function (g) { return ks.indexOf(g.k) >= 0; }), inside = C.filter(function (g) { return exact.indexOf(g) < 0 && g.k.split(' ').some(function (w) { return ks.indexOf(w) >= 0 || o.prefixes && o.prefixes(w).indexOf(k) >= 0; }); });
+        exact.slice(0, 3).concat(inside.slice(0, 4)).forEach(function (g) { add(g, 'From this unit'); });
         (idx.form[k] || []).slice().sort(function (a, b) { return a.e.r - b.e.r; }).forEach(function (h) { push(h.e, h.path); });
-        if (!out.length && o.prefixes) o.prefixes(k).forEach(function (kk) { (idx.form[kk] || []).forEach(function (h) { push(h.e, h.path); }); });
-        idx.list.filter(function (e) { return (' ' + String(e.en).toLowerCase().replace(/[(),;]/g, ' ') + ' ').indexOf(' ' + en + ' ') >= 0; }).sort(function (a, b) { return a.en.length - b.en.length || a.r - b.r; }).forEach(function (e) { push(e); });
+        if (o.prefixes && !(idx.form[k] || []).length) ks.slice(1).forEach(function (kk) { (idx.form[kk] || []).forEach(function (h) { push(h.e, h.path); }); });
+        var W = courseWords();
+        if (k.length > 1) W.filter(function (g) { return ks.indexOf(g.k) >= 0 || k.length > 2 && g.k.split(' ').length < 5 && g.k.split(' ').indexOf(k) >= 0; }).sort(function (a, b) { return a.k.length - b.k.length; }).slice(0, 4).forEach(function (g) { add(g, 'From the course'); });
+        function has(t) { t = ' ' + String(t).toLowerCase().replace(/[(),;]/g, ' ') + ' '; return t.indexOf(' ' + en + ' ') >= 0 || t.indexOf(' ' + en1 + ' ') >= 0; }
+        idx.list.filter(function (e) { return has(e.en); }).sort(function (a, b) { return a.en.length - b.en.length || a.r - b.r; }).forEach(function (e) { push(e); });
+        if (out.length < 6) W.filter(function (g) { return has(g.en); }).sort(function (a, b) { return a.en.length - b.en.length; }).slice(0, 4).forEach(function (g) { add(g, 'From the course'); });
         if (!out.length && k.length > 2) Object.keys(idx.form).filter(function (f) { return f.indexOf(k) === 0; }).slice(0, 8).forEach(function (f) { push(idx.form[f][0].e, idx.form[f][0].path); });
         return out;
       });
     }
-    /* words the open chapter itself glosses */
-    function glossed(k) {
+    function head(x) { return String(x).replace(/\s*\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim(); }
+    function keyed(g) { return { x: g.x, en: g.en, k: bareW(fold(head(g.x))) }; }
+    /* words the open unit lists or glosses: lesson words first, then the glosses of the text on the page */
+    function chapterWords() {
       var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return [];
-      var hits = [], seen = Object.create(null); function t(g) { var key = bareW(fold(g.x)); if ((key === k || key.split(' ').pop() === k) && !seen[key] && hits.length < 3) { seen[key] = 1; hits.push(g); } }
-      (c.lessons || []).forEach(function (l) { (l.words || []).forEach(t); }); (c.story || []).concat(c.texts || [], c.hear || []).forEach(function (s) { (s.gloss || []).forEach(t); });
-      return hits;
+      if (c._lw) return c._lw;
+      var l = []; (c.story || []).concat(c.texts || [], c.hear || []).forEach(function (s) { l = l.concat(s.gloss || []); }); (c.lessons || []).forEach(function (x) { l = l.concat(x.words || []); });
+      return (c._lw = l.map(keyed));
     }
+    var CW = null;
+    function courseWords() { if (CW) return CW; var S = window.DESK_SEARCH; if (!S || !S.words) return []; return (CW = S.words.map(function (w) { return keyed({ x: w[0], en: w[1] }); })); }
 
     /* ---- verbs: the conjugation tables the Verbs screen shows. o.conj.tenses(verb) -> [{id,name,te,rows:[[person, form]]}] ---- */
     function verbEntries() { return idx ? idx.list.filter(function (e) { return e.verb; }) : []; }
@@ -90,6 +102,6 @@
       }
     } : null;
     return { code: o.code, conj: conj, name: o.name, dir: o.dir || 'ltr', bcp: o.bcp, practice: { url: '../../' + o.app + '/', name: o.appName, audio: { js: '../../' + o.app + '/data/' + (o.audioFile || 'word-audio.js'), glob: o.glob + (o.audioFile ? '_AUDIO' : '_WORD_AUDIO'), base: '../../' + o.app + '/', suffix: o.audioSuffix || '' } }, accents: o.accents || [], fold: fold, grade: grade, words: words, lookup: lookup, ready: load,
-      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : (load().catch(function () {}), []); } : function () { return []; } };
+      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : load().then(function () { return o.proof(t, idx, { fold: fold, bare: bareW, words: words }); }); } : null, proofNote: o.proofNote || '', levels: o.levels || null, base: o.base || null };
   };
 })();

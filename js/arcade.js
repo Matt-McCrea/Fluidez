@@ -1233,7 +1233,7 @@
     c.appendChild(el('b', null, 'Repasa los tiempos de tu nivel'));
     c.appendChild(el('span', 'arc-check-s', 'Tres frases por tiempo, sin reloj. Si fallas dos, paramos ahí: ese es el que toca practicar.'));
     var row = el('div', 'arc-check-row');
-    var go = el('button', 'arc-btn on', 'Empezar · 3 min');
+    var go = el('button', 'arc-btn on', 'Empezar');
     go.type = 'button';
     go.addEventListener('click', checkRun);
     var later = el('button', 'arc-btn', 'Más tarde');

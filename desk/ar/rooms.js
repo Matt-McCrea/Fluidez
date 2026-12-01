@@ -115,8 +115,8 @@
   }
 
   D.rooms = [
-    { id: 'root', title: 'Root and pattern', blurb: 'Pick a root and see the verbs and words built on it, forms I to X, then fill the cells in yourself.', render: rootRoom },
-    { id: 'vowels', title: 'Vowels off', blurb: 'Read chapter texts with every vowel, with only the doubling, or with none, one sentence at a time, and check yourself.', render: vowels },
-    { id: 'voices', title: 'Three voices', blurb: 'Modern Standard, Levantine and Egyptian phrases side by side, with search.', render: voices }
+    { id: 'root', title: 'Root and pattern', blurb: 'Pick a root and see the verbs and words built on it, forms I to X, then fill the cells in yourself.', kw: ['roots', 'root and pattern', 'verb forms', 'measures', 'form II'], render: rootRoom },
+    { id: 'vowels', title: 'Vowels off', blurb: 'Read chapter texts with every vowel, with only the doubling, or with none, one sentence at a time, and check yourself.', kw: ['vowels', 'unvowelled', 'tashkeel', 'harakat', 'reading without vowels'], render: vowels },
+    { id: 'voices', title: 'Three voices', blurb: 'Modern Standard, Levantine and Egyptian phrases side by side, with search.', kw: ['dialects', 'Levantine', 'Egyptian', 'shami', 'masri', 'spoken Arabic'], render: voices }
   ];
 })();

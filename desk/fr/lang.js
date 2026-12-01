@@ -12,6 +12,7 @@ Desk.lang = Desk.lite({ conj: { tenses: function (v) {
   path: function (p) { var t = { pres: 'present', imp: 'imperfect', fut: 'future', cond: 'conditional', subj: 'subjunctive', imper: 'command', pp: 'past participle' }; return (t[p[0]] || '') + (p[1] ? ', ' + p[1] : ''); },
   info: function (h) { var w = h.e.word; return w && w.g ? (w.g === 'm' ? 'masculine' : w.g === 'f' ? 'feminine' : '') : h.e.verb ? 'verb' : ''; },
   table: function (e, p) { var v = e.verb; if (!v || !v.f) return null; var t = p && v.f[p[0]] && typeof v.f[p[0]] === 'object' ? p[0] : 'pres', f = v.f[t]; if (!f) return null; return { head: [{ pres: 'Present', imp: 'Imperfect', fut: 'Future', cond: 'Conditional', subj: 'Subjunctive' }[t] || t, ''], rows: Object.keys(f).map(function (k) { return [k === 'il' ? 'il, elle, on' : k === 'ils' ? 'ils, elles' : k, String(f[k])]; }) }; },
+  proofNote: 'gender with the article, elision, du and des, and verb endings after a pronoun',
   proof: function (text, idx, h) {
     var out = [], ws = h.words(text), G = {};
     idx.list.forEach(function (e) { if (e.word && e.word.pos === 'n' && e.word.g) { var n = h.fold(e.x).replace(/^(le|la|un|une|l') ?/, ''); G[n] = G[n] && G[n] !== e.word.g ? 'x' : e.word.g; } });

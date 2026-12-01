@@ -69,7 +69,7 @@ function check(c, where) {
   if (!c || !str(c.label) || !str(c.type)) E(where + ': check needs label and type');
 }
 const KINDS = { choose: 1, type: 1, gap: 1, order: 1, match: 1, personal: 1, fix: 1 };
-const HEARKIND = { news: 1, talk: 1, interview: 1, message: 1 };
+const HEARKIND = { news: 1, report: 1, talk: 1, interview: 1, conversation: 1, discussion: 1, message: 1, messages: 1, paper: 1 };
 const line = s => String(s || '').normalize('NFC').replace(/\s+/g, ' ').trim();
 function item(kind, it, where, lessonIds) {
   switch (kind) {
@@ -134,7 +134,7 @@ const SZ = {
   A1: { lessons: [3, 3], words: [8, 14], block: [90, 480], sets: [3, 4], items: [6, 10], story: [120, 260], texts: [2, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 18], listen: [0, 1], hear: [60, 160], hearQ: [5, 10], speak: [0, 1], talkP: [5, 8] },
   A2: { lessons: [3, 3], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B1: { lessons: [3, 4], words: [8, 18], block: [120, 780], sets: [3, 5], items: [6, 12], story: [350, 650], texts: [2, 2], text: [200, 420], dict: [8, 12], dictLen: 14, back: [60, 140], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [150, 380], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
-  B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 600], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [220, 560], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] }
+  B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 600], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
 };
 const seenCh = {}, seenLesson = {}, seenGlobal = {};
 const minmax = (n, lo, hi, what, hard) => { if (n < lo || n > hi) (hard ? E : W)(what + ' is ' + n + ', want ' + lo + ' to ' + hi); };
@@ -188,7 +188,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
   const xw = {}; (ch.texts || []).forEach(t => { xw[t.id] = textObj(t, 'text', tids); });
   const hw = {}; (ch.hear || []).forEach(t => {
     const ww = 'hear ' + t.id; hw[t.id] = textObj(t, 'hear', tids);
-    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be news, talk, interview or message'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false');
+    if (t.kind != null && !HEARKIND[t.kind]) E(ww + ': kind must be news, report, talk, interview, conversation, discussion, message, messages or paper'); if (t.once != null && typeof t.once !== 'boolean') E(ww + ': once must be true or false');
     if (t.speakersNote != null && !str(t.speakersNote)) E(ww + ': empty speakersNote'); if (!(t.questions || []).length) E(ww + ': needs questions');
     (t.questions || []).forEach((q, i) => { if (Array.isArray(q.options) && new Set(q.options).size !== q.options.length) E(ww + ' q' + i + ': duplicate options'); if (Array.isArray(q.accept) && !q.accept.every(str)) E(ww + ' q' + i + ': empty accept'); });
   });
