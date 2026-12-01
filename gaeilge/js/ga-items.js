@@ -2,7 +2,8 @@
  * GA ITEMS: the item source for the round engine (js/gameround.js).
  *
  * Kinds: briathra, seimhiu, forainm, tais, freagair, ceist (the GAP banks, one array
- * window.GA_BANK filtered by k), focail (the word grind over window.GA_WORDS),
+ * window.GA_BANK filtered by k), the thirteen grammar games to B2 (GAME_KINDS, same bank),
+ * focail (the word grind over window.GA_WORDS),
  * frasai (window.GA_PHRASES), imir (the mix). The rule that runs through all of
  * them: TAP FIRST, TYPE ONCE KNOWN. An item answered right once (and not missed
  * since) comes back typed; the English is always the prompt or one tap away and
@@ -13,8 +14,9 @@
 window.GAItems = (function () {
   var GA = window.GA, GC = window.GACore;
   var BANDS = GC.BANDS;
-  var GAP_KINDS = ['briathra', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
-  var GRAMMAR_KINDS = ['seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
+  var GAME_KINDS = ['rel', 'goi', 'ma', 'gin', 'adh', 'va', 'aid', 'cop', 'uimh', 'treo', 'reamh', 'ceart', 'saor'];
+  var GAP_KINDS = ['briathra', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'].concat(GAME_KINDS);
+  var GRAMMAR_KINDS = ['seimhiu', 'forainm', 'tais', 'freagair', 'ceist'].concat(GAME_KINDS);
   var RECENT_KEY = 'liofa.recent', RECENT_KEEP = 80;
 
   function rnd(rng) { return (rng || Math.random)(); }
@@ -48,7 +50,8 @@ window.GAItems = (function () {
     BANK_N = all.length;
     return BANK;
   }
-  function gapId(g) { return 'g:' + g.k + ':' + g.q; }
+  // a row that moved to a game of its own (the genitive, the autonomous) keeps the id it was learnt under
+  function gapId(g) { return g.id || 'g:' + g.k + ':' + g.q; }
   function bank(kind) { return bankIndex().by[kind] || []; }
 
   function bankCount(kind) {
@@ -58,7 +61,7 @@ window.GAItems = (function () {
       wordList().list.length + phraseList().list.length;
     return bank(kind).length;
   }
-  function reset() { BANK = null; BANK_N = -1; WL = null; PL = null; recentMem = null; }
+  function reset() { BANK = null; BANK_N = -1; SPAN_N = -1; WL = null; PL = null; recentMem = null; }
 
   // ---- recent memory -----------------------------------------------------------
   var recentMem = null;
@@ -83,11 +86,20 @@ window.GAItems = (function () {
   }
   function gapItem(g, forceChoose) {
     var id = gapId(g), n = gapNote(g);
-    return { kind: g.k, play: (!forceChoose && answeredRight(id)) ? 'type' : 'choose', cefr: g.b || 'A1',
+    var it = { kind: g.k, play: (!forceChoose && answeredRight(id)) ? 'type' : 'choose', cefr: g.b || 'A1',
       topic: g.k + ':' + (g.t || ''), id: id, prompt: g.q.replace(/___+/g, '＿＿＿'), answer: g.a,
       accept: [g.a].concat(g.x || []), options: shuffle(g.o.slice()),
-      sub: null, peek: g.e || null, note: n.note, noteAlt: n.noteAlt, noteAltLabel: n.noteAltLabel,
-      bonus: 20 };
+      sub: g.s ? g.e : null, peek: g.e || null, note: n.note, noteAlt: n.noteAlt, noteAltLabel: n.noteAltLabel,
+      bonus: 20 };                                  // g.s: the meaning decides the answer, so the English shows at once
+    if (g.bad) { it.find = { bad: g.bad, at: g.at || 0 }; it.fixed = fixedText(g); }   // Ceartaigh: find the mistake first
+    return it;
+  }
+  // the corrected sentence of a Ceartaigh row: the wrong chunk is found by its place (words before it)
+  function fixedText(g) {
+    var w = g.q.split(/\s+/), n = g.bad.split(/\s+/).length, at = g.at || 0;
+    var tail = (/[.,!?;:]+$/.exec(w[at + n - 1]) || [''])[0];
+    if (/[.!?]$/.test(g.a) || /[.,!?;:]$/.test(g.bad)) tail = '';
+    return w.slice(0, at).concat([g.a + tail], w.slice(at + n)).join(' ');
   }
   /* WHICH VERBS (Briathra sheet). data/irregular.js lists, per tense, the verbs whose forms
    * are irregular in it (rule in tools/ga/build-irregular.js). vf = { mode: 'irr' | 'reg',
@@ -380,11 +392,27 @@ window.GAItems = (function () {
   }
 
   // ---- the mix --------------------------------------------------------------------------------
-  /* 35% briathra, 35% focail, 10% frasai, 20% the five grammar tiles (4% each).
+  /* A1: 35% briathra, 35% focail, 10% frasai, 20% grammar. Grammar grows as the learner does:
+   * 25% at A2, 35% at B1, 40% at B2, taken evenly from verbs and words. It is shared among the
+   * grammar games that have sentences at the learner's level or below it: one with sentences AT
+   * the level counts three times, so the newer games lead and the older ones still come back. A
+   * game that only starts above the level is not dealt here (its own tile plays at any level).
    * An empty bank is skipped: the draw falls to the next kind in a random order. */
+  var MIX_GRAMMAR = [20, 25, 35, 40];
+  function grammarShares(pb) {
+    var w = {}, total = 0;
+    GRAMMAR_KINDS.forEach(function (k) {
+      var at = false, below = false;
+      bank(k).forEach(function (g) { var i = bandIx(g.b); if (i === pb) at = true; else if (i < pb) below = true; });
+      w[k] = at ? 3 : below ? 1 : 0;
+      total += w[k];
+    });
+    return GRAMMAR_KINDS.filter(function (k) { return w[k]; }).map(function (k) { return [k, w[k] / total]; });
+  }
   function mixItem(rung, rng, opts) {
-    var table = [['briathra', 35], ['focail', 35], ['frasai', 10]];
-    GRAMMAR_KINDS.forEach(function (k) { table.push([k, 4]); });
+    var pb = bandIx(playerBand()), gram = MIX_GRAMMAR[pb] || 20, rest = (90 - gram) / 2;
+    var table = [['briathra', rest], ['focail', rest], ['frasai', 10]];
+    grammarShares(pb).forEach(function (r) { table.push([r[0], r[1] * gram]); });
     var live = table.filter(function (r) { return bankCount(r[0]) > 0; });
     var order = [];
     while (live.length) {
@@ -516,6 +544,16 @@ window.GAItems = (function () {
     bank(kind).forEach(function (g) { if (g.t && !seen[g.t]) { seen[g.t] = 1; out.push(g.t); } });
     return out;
   }
+  // the bands a game covers, for its badge: ['A2', 'B2'] (first and last)
+  var SPAN = {}, SPAN_N = -1;
+  function bandSpan(kind) {
+    var all = window.GA_BANK || [];
+    if (SPAN_N !== all.length) { SPAN = {}; SPAN_N = all.length; }
+    if (SPAN[kind] !== undefined) return SPAN[kind];
+    var lo = 9, hi = -1;
+    bank(kind).forEach(function (g) { var i = bandIx(g.b); if (i < lo) lo = i; if (i > hi) hi = i; });
+    return (SPAN[kind] = hi < 0 ? null : [BANDS[lo], BANDS[hi]]);
+  }
   function lowestBand(kind, t) {
     var best = null;
     bank(kind).forEach(function (g) { if (g.t === t && (best === null || bandIx(g.b) < best)) best = bandIx(g.b); });
@@ -552,6 +590,7 @@ window.GAItems = (function () {
     var out = [];
     BANDS.forEach(function (b) {
       var kinds = shuffle(GAP_KINDS.filter(function (k) {
+        if (k === 'ceart') return false;               // two steps: not a placement question
         return bank(k).some(function (g) { return g.b === b; });
       }), rng);
       var used = {};
@@ -578,7 +617,7 @@ window.GAItems = (function () {
       }
       // no word to ask: top the band up to three with more gaps, so the test stays about twelve
       for (var extra = 0; extra < 6 && out.filter(function (x) { return x.band === b; }).length < 3; extra++) {
-        var k2 = pick(GAP_KINDS.filter(function (k) { return bank(k).some(function (g) { return g.b === b && !used[g.q]; }); }), rng);
+        var k2 = pick(GAP_KINDS.filter(function (k) { return k !== 'ceart' && bank(k).some(function (g) { return g.b === b && !used[g.q]; }); }), rng);
         if (!k2) break;
         var g3 = pick(bank(k2).filter(function (x) { return x.b === b && !used[x.q]; }), rng);
         used[g3.q] = 1;
@@ -590,7 +629,7 @@ window.GAItems = (function () {
   }
 
   return {
-    GAP_KINDS: GAP_KINDS, GRAMMAR_KINDS: GRAMMAR_KINDS,
+    GAP_KINDS: GAP_KINDS, GRAMMAR_KINDS: GRAMMAR_KINDS, GAME_KINDS: GAME_KINDS, bandSpan: bandSpan, grammarShares: grammarShares, fixedText: fixedText, gapItem: gapItem,
     draw: draw, next: next, grade: grade, reset: reset, words: words,
     deckItem: deckItem, missDeck: missDeck, knownCard: knownCard, answeredRight: answeredRight,
     vfRows: vfRows, irregVerbs: irregVerbs, isIrreg: isIrreg,

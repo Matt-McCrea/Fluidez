@@ -86,7 +86,7 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
 // ---- Ceisteanna and Ginideach ---------------------------------------------------
 {
   const C = require(path.join(ROOT, 'gaeilge/data/gaps-ceist.js'));
-  const S = require(path.join(ROOT, 'gaeilge/data/gaps-seimhiu.js')).filter(x => x.t === 'gin');
+  const S = require(path.join(ROOT, 'gaeilge/data/gaps-gin.js')).filter(x => x.id);
   eq(C.length >= 250, true, 'Ceisteanna has 250 items (' + C.length + ')');
   eq(S.length >= 150, true, 'Ginideach has 150 items (' + S.length + ')');
   eq(new Set(C.map(x => x.t)).size, 7, 'Ceisteanna topics');
@@ -103,6 +103,63 @@ eq(six.r > he.r, true, 'a sé no longer outranks sé (he)');
    ["Tá mo mhac ___ (7, bliain) d'aois.", 'seacht mbliana'], ['Inniu an ___ (8th) lá de Mhárta.', 't-ochtú'], ['Inniu an chéad lá ___ (de + Aibreán).', "d'Aibreán"],
    ['Cá ___ (téigh) tú inné?', 'ndeachaigh'], ['Cén ___ (sráid) a bhfuil an banc uirthi?', 'tsráid'], ['Tá eochair an ___ (carr) agam.', 'chairr'],
    ['Tá eochair na ___ (oifig) caillte.', 'hoifige'], ['Chuala mé guth an ___ (sagart).', 'tsagairt']].forEach(([q, a]) => eq(ans(q), a, q));
+}
+
+// ---- the thirteen grammar games to B2 --------------------------------------------
+{
+  const G = require(path.join(__dirname, 'ga', 'build-gaps.js'));
+  const load = k => require(path.join(ROOT, 'gaeilge/data/gaps-' + k + '.js'));
+  const sw = fs.readFileSync(path.join(ROOT, 'gaeilge/sw.js'), 'utf8'), html = fs.readFileSync(path.join(ROOT, 'gaeilge/index.html'), 'utf8');
+  const ids = new Set(), all = [];
+  const CARDS = (() => { const w = {}; (new Function('window', fs.readFileSync(path.join(ROOT, 'gaeilge/data/cards.js'), 'utf8')))(w); return w.GA_CARDS; })();
+  const w = { GACore: { BANDS: ['A1', 'A2', 'B1', 'B2'] }, GAItems: { GAME_KINDS: G.GAME_KINDS } };
+  (new Function('window', fs.readFileSync(path.join(ROOT, 'gaeilge/js/ga-check.js'), 'utf8')))(w);
+  const U = w.GACheck.UNITS;
+  G.GAME_KINDS.forEach(k => {
+    const b = load(k); all.push(...b);
+    eq(b.length >= 150 && b.length <= 400, true, k + ' has 150 to 400 items (' + b.length + ')');
+    eq(['B1', 'B2'].concat(k === 'saor' ? [] : ['A2']).every(x => b.filter(g => g.b === x).length >= 20), true, k + ' is spread over the bands');
+    eq(sw.indexOf("'./data/gaps-" + k + ".js'") !== -1 && html.indexOf('data/gaps-' + k + '.js') !== -1, true, k + ' is in sw.js and index.html');
+    const ts = new Set(b.map(g => g.t)), us = new Set(U.filter(u => u.k === k && u.sub).map(u => u.t));
+    eq([...ts].filter(t => !us.has(t)).join() + '|' + [...us].filter(t => !ts.has(t)).join(), '|', k + ': topics and units agree');
+    U.filter(u => u.k === k).forEach(u => eq(!!CARDS[u.card], true, u.id + ' has its card ' + u.card));
+    eq(U.filter(u => u.k === k && !u.sub && u.t === null).length, 1, k + ' is one unit on the ladder');
+    b.forEach(x => {
+      const id = x.id || 'g:' + x.k + ':' + x.q;
+      eq(ids.has(id), false, 'duplicate id ' + id); ids.add(id);
+      eq((x.q.match(/___/g) || []).length, k === 'ceart' ? 0 : 1, 'gap: ' + x.q);
+      eq(x.o[0] !== undefined && x.o.indexOf(x.a) !== -1 && x.o.length >= 2 && x.o.length <= 4 && new Set(x.o).size === x.o.length, true, 'options: ' + x.q);
+      eq((x.x || []).some(z => x.o.indexOf(z) !== -1), false, 'an accepted answer is offered as wrong: ' + x.q);
+      eq(!!x.e && !!x.w && !/[–—]|\s-\s/.test(x.q + x.e + x.w), true, 'English, reason, no dash: ' + x.q);
+      if (k === 'ceart') {
+        const t = x.q.split(/\s+/), n = x.bad.split(/\s+/).length;
+        eq(t.slice(x.at, x.at + n).join(' ').replace(/[.,!?]+$/, ''), x.bad.replace(/[.,!?]+$/, ''), 'the wrong chunk stands where the row says: ' + x.q);
+        eq(x.o.indexOf(x.bad), -1, 'the mistake is offered as its own fix: ' + x.q);
+      }
+    });
+    eq(b.filter(x => x.o.length >= (k === 'ceart' ? 3 : 4)).length >= b.length * 0.5, true, k + ': most items have enough options');
+  });
+  // the known answers, by hand
+  const ans = (k, q) => (all.find(x => x.k === k && x.q === q) || {}).a;
+  [['rel', 'Sin é an fear ___ (bí, past) mé ag caint leis aréir.', 'a raibh'], ['rel', 'Sin an áit ___ (tit, past) sí.', 'ar thit'], ['rel', 'Cén uirlis ___ (le + a, bris, past) siad an doras?', 'lenar bhris'],
+   ['goi', 'Chuala mé ___ (faigh, past) tú post nua.', 'go bhfuair'], ['goi', 'Chuala mé ___ (díol, past) siad an teach.', 'gur dhíol'], ['goi', 'Cheap mé ___ (that it was, would be) fhearr leat fanacht.', 'gurbh'],
+   ['ma', 'Dá ___ (bí, mé) i d\'áit, ní rachainn ann.', 'mbeinn'], ['ma', 'Nuair a ___ (tar) Seán abhaile anocht, íosfaimid.', 'thiocfaidh'],
+   ['gin', 'Tá hataí na ___ (fear, plural) ar crochadh sa halla.', 'bhfear'], ['gin', 'Tá hata ___ (fear) an tí ar an mbord.', 'fhear'], ['gin', 'D\'ól mé gloine ___ (bainne).', 'bhainne'],
+   ['adh', 'Cé atá ___ (lorg, mé)?', 'do mo lorg'], ['adh', 'Tá na fuinneoga ___ (glan).', 'á nglanadh'], ['va', 'Tá an obair ___ (déan) agam.', 'déanta'],
+   ['aid', 'Ba é Pól an buachaill ___ (maith, past) sa rang.', 'ab fhearr'], ['aid', 'Tá doras an tí ___ (beag) briste.', 'bhig'], ['cop', '___ (was, would be) fhearr liom fanacht sa bhaile.', "B'"],
+   ['uimh', 'Tá ___ (7, cat, dubh) ag mo chomharsa.', 'seacht gcat dhubha'], ['uimh', 'Beidh an bhainis ar an ___ (4th, lá) de Lúnasa.', 'gceathrú lá'], ['treo', 'Tá an ghaoth ag séideadh ___ (west).', 'aniar'],
+   ['reamh', 'Theip ___ (me) sa scrúdú.', 'orm'], ['ceart', 'Tá slaghdán agam.', 'orm'], ['saor', '___ (bí, past) ag súil le slua mór.', 'Bhíothas']].forEach(([k, q, a]) => eq(ans(k, q), a, k + ': ' + q));
+  // every bank is what the sources build, and every finished sentence passes the verifier (needs tools/ga/vendor)
+  if (fs.existsSync(path.join(__dirname, 'ga', 'vendor', 'BuNaMo'))) {
+    G.GAME_KINDS.forEach(k => {
+      const r = G.buildKind(k);
+      eq(r.rejected.length, 0, k + ' rejects a source line: ' + r.rejected[0]);
+      eq(JSON.stringify(r.out) === JSON.stringify(load(k)), true, k + ' data is stale: run node tools/ga/build-gaps.js ' + k);
+    });
+    // the two faults fixed on 1 Dec 2026
+    const B = load('briathra').map(x => x.q).join('\n');
+    eq(/an siopadóireacht|seacláid te /.test(B), false, 'an tsiopadóireacht, seacláid the');
+  }
 }
 
 // ---- the service worker version follows the content -------------------------

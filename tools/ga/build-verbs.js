@@ -76,29 +76,35 @@ function find(forms, t, dep, p, v) {
   return x ? x.w : null;
 }
 
+/* one verb's entry, any verb in BuNaMo (games-lib.js uses this for verbs outside the app's list) */
+function entry(v, en, problems) {
+  const file = path.join(VENDOR, 'BuNaMo', 'verb', v + '_verb.xml');
+  if (!fs.existsSync(file)) { problems.push(v + ': no BuNaMo file'); return null; }
+  const { forms, vn, va } = parse(fs.readFileSync(file, 'utf8'));
+  const plan = Object.assign({}, PLAN, v === 'bí' ? BI_PLAN : {});
+  const f = {};
+  Object.keys(plan).forEach(t => {
+    const pl = plan[t]; f[t] = {};
+    pl.persons.forEach(([p, bp, syn]) => {
+      const ind = find(forms, pl.src, 'Indep', bp, v) || (pl.src === 'Imper' ? find(forms, 'Imper', 'Indep', bp) : null);
+      if (!ind) { if (!(p === 'saor' && v === 'bí' && t === 'gnathlait')) problems.push(`${v} ${t} ${p}: missing ${pl.src}/${bp}`); return; }
+      const dep = find(forms, pl.src, 'Dep', bp, v);
+      const slot = [ind];
+      if (dep && dep !== ind) slot[1] = dep;
+      if (syn) { if (slot.length === 1) slot[1] = 0; slot[2] = 1; }
+      f[t][p] = slot;
+    });
+  });
+  return { v, en, vn, va, r: 0, f };
+}
+
 function build() {
   const list = JSON.parse(fs.readFileSync(SRC, 'utf8'));
   const ranks = rankMap();
   const problems = [];
   const out = list.map(([v, en], i) => {
-    const file = path.join(VENDOR, 'BuNaMo', 'verb', v + '_verb.xml');
-    if (!fs.existsSync(file)) { problems.push(v + ': no BuNaMo file'); return null; }
-    const { forms, vn, va } = parse(fs.readFileSync(file, 'utf8'));
-    const plan = Object.assign({}, PLAN, v === 'bí' ? BI_PLAN : {});
-    const f = {};
-    Object.keys(plan).forEach(t => {
-      const pl = plan[t]; f[t] = {};
-      pl.persons.forEach(([p, bp, syn]) => {
-        const ind = find(forms, pl.src, 'Indep', bp, v) || (pl.src === 'Imper' ? find(forms, 'Imper', 'Indep', bp) : null);
-        if (!ind) { if (!(p === 'saor' && v === 'bí' && t === 'gnathlait')) problems.push(`${v} ${t} ${p}: missing ${pl.src}/${bp}`); return; }
-        const dep = find(forms, pl.src, 'Dep', bp, v);
-        const slot = [ind];
-        if (dep && dep !== ind) slot[1] = dep;
-        if (syn) { if (slot.length === 1) slot[1] = 0; slot[2] = 1; }
-        f[t][p] = slot;
-      });
-    });
-    return { v, en, vn, va, r: ranks[v] || 99999, f, _i: i };
+    const e = entry(v, en, problems);
+    return e && Object.assign(e, { r: ranks[v] || 99999, _i: i });
   }).filter(Boolean);
   out.sort((a, b) => a.r - b.r || a._i - b._i);
   // bands by position: the 25 commonest are A1, then A2 to 60, B1 to 110, B2 after
@@ -128,4 +134,4 @@ if (require.main === module) {
   fs.writeFileSync(OUT, head + body);
   console.log(`${out.length} verbs -> ${path.relative(ROOT, OUT)}${problems.length ? ' (' + problems.length + ' problems)' : ''}`);
 }
-module.exports = { build };
+module.exports = { build, entry, VENDOR };

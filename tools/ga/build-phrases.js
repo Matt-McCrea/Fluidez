@@ -2,12 +2,35 @@
 /* build-phrases.js: gaeilge/data/phrases.js (window.GA_PHRASES) for Frásaí,
  * from tools/ga/src/phrases/*.json: { ga, en, alt?, th, b, t, n? }, in the
  * order written within each tier (tier 1 first). Rejects dashes, duplicates,
- * phrases over 8 words, bad bands or tiers. */
+ * phrases over 8 words, bad bands or tiers, two phrases with the same English.
+ * Other right ways to type an answer are in alt; the ones that follow by rule
+ * (docs/irish/PLAN.md: táim, muid, céard, the séimhiú dative) are added here.
+ * Theme ids are Irish where ga-arcade.js has a label; the newer ones are their
+ * own English label (letters_and_phone shows as Letters and phone). */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const dir = path.join(__dirname, 'src', 'phrases');
-const out = [], bad = [], seen = {};
+const out = [], bad = [], seen = {}, seenEn = {};
+const THINK = ['Ceapaim', 'Sílim', 'Measaim', 'Is dóigh liom'];
+const RULES = [
+  x => x.replace(/(^|[^\p{L}])Tá mé(?= )/u, '$1Táim').replace(/(^|[^\p{L}])tá mé(?= )/u, '$1táim'),
+  x => x.replace(/(^|[^\p{L}])Níl mé(?= )/u, '$1Nílim').replace(/(^|[^\p{L}])níl mé(?= )/u, '$1nílim'),
+  x => x.replace(/^Táimid(?= )/, 'Tá muid'),
+  x => /^Cad (é mar|chuige|as|fúts)/.test(x) ? x : x.replace(/^Cad(?= (a|atá|is|é|iad|í|faoi|air|ba) )/, 'Céard'),
+  x => x.replace(/ (an|ón|faoin) (mb|gc|bp|bhf|ng)(?=\p{L})/u, (m, art, e) => ' ' + art + ' ' + { mb: 'bh', gc: 'ch', bp: 'ph', bhf: 'fh', ng: 'gh' }[e])
+];
+/* Every form the rules reach from the answer and its written alternatives. */
+function alternatives(p) {
+  const forms = [p.ga].concat(p.alt || []), done = new Set(forms);
+  for (let i = 0; i < forms.length; i++) {
+    const add = x => { if (!done.has(x)) { done.add(x); forms.push(x); } };
+    RULES.forEach(r => add(r(forms[i])));
+    const m = /^(Ceapaim|Sílim|Measaim|Is dóigh liom)(?= (go|gur|gurb|nach|nár) )/.exec(forms[i]);
+    if (m) THINK.forEach(t => add(t + forms[i].slice(m[1].length)));
+  }
+  return forms.slice(1);
+}
 fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().forEach(f => {
   JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).forEach((p, i) => {
     const at = `${f}#${i} ${p.ga}`;
@@ -17,8 +40,14 @@ fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().forEach(f => {
     if (/[–—]|\s-\s/.test(JSON.stringify(p))) return bad.push(at + ': dash');
     if (p.ga.replace(/[.,;:!?]/g, '').trim().split(/\s+/).length > 8) return bad.push(at + ': over 8 words');
     if (seen[p.ga]) return bad.push(at + ': duplicate');
-    seen[p.ga] = 1;
-    out.push(Object.assign({ _o: out.length }, p));
+    const en = p.en.toLowerCase();
+    if (seenEn[en]) return bad.push(at + ': same English as ' + seenEn[en]);
+    seen[p.ga] = 1; seenEn[en] = p.ga;
+    const alt = alternatives(p), q = { ga: p.ga, en: p.en };
+    if (alt.length) q.alt = alt;
+    q.th = p.th; q.b = p.b; q.t = p.t;
+    if (p.n) q.n = p.n;
+    out.push(Object.assign({ _o: out.length }, q));
   });
 });
 out.sort((a, b) => a.t - b.t || a._o - b._o);

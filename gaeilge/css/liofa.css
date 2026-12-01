@@ -894,3 +894,35 @@ h2, .arc-stats-top h2, .arc-top {
 .arc-vf-verbs { margin-top:10px; }
 .arc-vf-note { margin:10px 0 0; }
 .arc-mode:disabled { opacity:.45; cursor:not-allowed; }
+
+/* ============================================================================
+   The grammar games in their groups, and Ceartaigh (find and fix)
+   ========================================================================== */
+.arc-grp { margin:24px 0 10px; padding:0; text-transform:none; letter-spacing:0; background:none; font-size:.98rem; font-weight:700; line-height:1.25; color:var(--text); display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; }
+.arc-grp-ga { font-size:.74rem; font-weight:500; color:var(--muted); }
+.arc-grid.arc-grams { grid-template-columns:repeat(4,1fr); gap:8px; margin-top:0; }
+.arc-grams .arc-tile { min-height:84px; padding:10px 8px 9px 13px; gap:1px; }
+.arc-grams .arc-name { font-size:.94rem; line-height:1.18; padding-right:20px; }
+.arc-grams .arc-en { font-size:.74rem; line-height:1.25; min-height:0; }
+.arc-grams .arc-pb { font-size:1rem; margin-top:4px; }
+.arc-grams .arc-pb.none { display:none; }
+.arc-grams .arc-spark { display:none; }
+.arc-grams .arc-data { top:6px; right:5px; width:26px; height:26px; min-height:26px; }
+.arc-bands { align-self:flex-start; margin-top:auto; padding:2px 8px; border-radius:999px; border:1px solid color-mix(in srgb, var(--g) 60%, transparent);
+  font-size:.68rem; font-weight:700; letter-spacing:.02em; color:var(--text); background:color-mix(in srgb, var(--g) 18%, transparent); }
+.arc-bands.above { color:var(--muted); background:none; border-style:dashed; }
+.arc-above { color:var(--accent-2); }
+@media (max-width:560px) {
+  .arc-grid.arc-grams { grid-template-columns:1fr 1fr; gap:9px; }
+  .arc-grams.arc-odd .arc-tile:last-child { grid-column:1 / -1; min-height:74px; }
+}
+
+.g-fix-ask { font-size:.95rem; font-weight:700; color:var(--accent-2); margin:0 0 10px; }
+.g-fix { display:flex; flex-wrap:wrap; gap:7px; margin:0 0 14px; }
+.g-tok { font:inherit; font-size:1.15rem; line-height:1.2; min-height:44px; padding:8px 11px; border-radius:11px; cursor:pointer;
+  color:var(--text); background:var(--panel); border:1.5px solid rgba(201,162,78,.45); }
+.g-tok:focus-visible { outline:2px solid var(--game); outline-offset:2px; }
+.g-tok[disabled] { cursor:default; opacity:1; }
+.g-tok.found, .g-tok.right { border-color:var(--accent-2); background:color-mix(in srgb, var(--accent-2) 22%, var(--panel)); font-weight:700; text-decoration:underline; text-decoration-style:wavy; text-underline-offset:5px; text-decoration-thickness:1.5px; }
+.g-tok.wrong { border-color:var(--bad); background:var(--bad-bg); color:var(--bad); }
+.g-fb-fixed { font-weight:650; color:var(--text); }

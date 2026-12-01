@@ -11,9 +11,12 @@ Líofa is Juegos (juegos/, js/arcade.js) rebuilt for Irish: a self-contained app
 - Storage keys start `liofa.`, never `fluidez.` (same origin as the Spanish app).
 
 ## Board
-Big **Imir** (mix: 35% briathra, 35% focail, 10% frásaí, 20% the five grammar tiles; misses and due first). Row: **Briathra** (verbs in sentences), **Focail** (words), **Frásaí** (phrases). Grammar row: **Séimhiú agus urú**, **Forainmneacha**, **Tá nó Is**, **Freagair**, **Ceisteanna**. Each label in Irish with a small English line under it.
+Big **Imir** (mix: verbs, words, phrases 10%, grammar 20 to 40% by level; misses and due first). Row: **Briathra** (verbs in sentences), **Focail** (words), **Frásaí** (phrases). Grammar row: **Séimhiú agus urú**, **Forainmneacha**, **Tá nó Is**, **Freagair**, **Ceisteanna**. Each label in Irish with a small English line under it.
 
 Look since 14 Nov 2026: the light manuscript theme in docs/app-themes.md (the hues and palette first listed here are replaced).
+
+## The thirteen grammar games to B2 (1 Dec 2026)
+Under English headings on the board, each with its bands: rel (A nó ar), goi (Go, gur, nach, nár), ma, gin (An Ginideach), aid, uimh, adh (Á dhéanamh), va (Déanta agam), saor, cop, reamh, treo, ceart (find and fix). Sources `tools/ga/src/games/<kind>.txt`, one line an item, the form computed by `tools/ga/games-lib.js` (specs at its head) from BuNaMo or the hand tables there, vetted against An Caighdeán 2017; `build-gaps.js` refuses a line whose finished sentence `verify.js` faults (`--look` prints the doubtful). Extra fields: `id` (a row that moved from seimhiu or briathra keeps its old id), `s` (the meaning decides, so the English shows at once), and in ceart `bad` and `at` (the wrong chunk and the words before it; q is the wrong sentence, a the repair). Units: each game is one unit on the weekly check and the level ladder (`need: 40`), its topics (`sub`) are chips and cards. Mix: grammar 20% at A1, 25, 35, 40% at B2, among games with sentences at or below the level (those at the level count three times). Ceartaigh is played in two steps: tap the mistake, then choose or type the repair.
 
 ## Bands
 A1, A2, B1, B2. Placement on first open sets the band (Profile equivalent in `liofa.profile`).

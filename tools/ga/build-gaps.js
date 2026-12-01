@@ -20,6 +20,10 @@
  * seimhiu   { q, base, r, e, w, wg?, b, t }         q has "___ (base)"; r = len ecl t ts h none
  *           { q, base, e, b, t: 'gin' }             genitive, computed from words.js
  * ceist     see tools/ga/ceist-lib.js               question words, time, days, dates
+ * the thirteen games (GAME_KINDS): src/games/<kind>.txt, see tools/ga/games-lib.js. gin also
+ *           holds the items of seimhiu/gin-01.json and saor those of briathra/saor-01.json,
+ *           under the ids they had before (a learner keeps what is learnt).
+ *           --look prints the sentences tools/ga/verify.js finds doubtful.
  * ========================================================================== */
 'use strict';
 const fs = require('fs');
@@ -29,7 +33,10 @@ const GA = require(path.join(ROOT, 'gaeilge/js/ga-text.js'));
 const VERBS = require(path.join(ROOT, 'gaeilge/data/verbs.js'));
 const byV = {}; VERBS.forEach(v => { byV[v.v] = v; });
 
-const KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu', 'ceist'];
+const OLD_KINDS = ['briathra', 'forainm', 'freagair', 'tais', 'seimhiu', 'ceist'];
+// the grammar games to B2: text sources in src/games, forms computed by games-lib.js
+const GAME_KINDS = ['rel', 'goi', 'ma', 'gin', 'adh', 'va', 'aid', 'cop', 'uimh', 'treo', 'reamh', 'ceart', 'saor'];
+const KINDS = OLD_KINDS.concat(GAME_KINDS);
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 const TENSES = ['lait', 'gnathlait', 'caite', 'fhaist', 'coinn', 'gnath', 'ord'];
 const PERSONS = ['me', 'tu', 'se', 'si', 'muid', 'sibh', 'siad', 'saor'];
@@ -342,7 +349,8 @@ const DROP = (function () {
   const f = path.join(__dirname, 'src', 'drop.json');
   return fs.existsSync(f) ? new Set(JSON.parse(fs.readFileSync(f, 'utf8')).map(d => d.q)) : new Set();
 })();
-function buildKind(kind) {
+function buildKind(kind, all) {
+  if (GAME_KINDS.indexOf(kind) !== -1) return buildGame(kind);
   const dir = path.join(__dirname, 'src', kind);
   const out = [], rejected = [], seen = new Set();
   if (!fs.existsSync(dir)) return { out, rejected };
@@ -366,15 +374,65 @@ function buildKind(kind) {
         r.a = C(r.a); r.o = r.o.map(C); if (r.x) r.x = r.x.map(C);
       }
       Object.keys(r).forEach(k => r[k] === undefined && delete r[k]);
+      if (!all && (r.t === 'gin' || r.t === 'saor')) return;   // these are in their own games now
       out.push(r);
     });
   });
   return { out, rejected };
 }
 
+/* ---- the thirteen games ---------------------------------------------------------- */
+const GINT = { prep: x => GEN_PREP.some(p => (' ' + x.q.slice(0, x.q.indexOf('___')).toLowerCase()).indexOf(' ' + p + ' ') !== -1), vn: x => /(^| )ag \S+( an| na)? ___/i.test(x.q) && !/ag (bun|barr|geata|deireadh|teacht)\b/.test(x.q), m: x => /\ban ___/i.test(x.q), f: x => /\bna ___/i.test(x.q), qty: () => true };
+function moved(kind) {
+  if (kind === 'gin') return buildKind('seimhiu', true).out.filter(x => x.t === 'gin').map(x => Object.assign(x, { k: 'gin', t: Object.keys(GINT).find(t => GINT[t](x)), id: 'g:seimhiu:' + x.q }));
+  if (kind === 'saor') return buildKind('briathra', true).out.filter(x => x.t === 'saor').map(x => Object.assign(x, { k: 'saor', t: x.tt, id: 'g:briathra:' + x.q }));
+  return [];
+}
+let LIB = null, VERIFY = null;
+function finished(x) {     // the whole sentence, as a reader would see it
+  if (x.fin) return x.fin;
+  return x.q.replace(/___( \([^)]*\))?/, () => x.a).replace(/' /, "'");
+}
+function buildGame(kind) {
+  LIB = LIB || require('./games-lib.js')({ GA, byV, uniq, shuffleSeed, words, PREP, PREP_PERSONS });
+  VERIFY = VERIFY || require('./verify.js');
+  const out = [], rejected = [], look = [], seen = new Set();
+  const f = path.join(__dirname, 'src', 'games', kind + '.txt');
+  const add = (x, from) => {
+    const no = m => rejected.push(from + ' ' + x.q + ': ' + m);
+    if (DROP.has(x.q)) return;
+    if (seen.has(x.q)) return no('duplicate');
+    if (BANDS.indexOf(x.b) === -1 || !x.t) return no('band or topic');
+    if (!x.e || !x.w) return no('no English or why');
+    if (/[–—]|\s-\s/.test(x.q + x.e + x.w)) return no('dash');
+    if (x.w.length > 110) return no('why is ' + x.w.length + ' characters');
+    const n = words(x.q.replace(/\([^)]*\)/g, '')).length;
+    if (n < 3 || n > 14) return no('q is ' + n + ' words');
+    if (kind !== 'ceart' && (x.q.match(/___/g) || []).length !== 1) return no('one gap');
+    if (uniq(x.o).length !== x.o.length || x.o.indexOf(x.a) === -1) return no('options ' + x.o.join(' / '));
+    if ((x.x || []).some(z => x.o.indexOf(z) !== -1)) return no('an accepted answer is offered as wrong');
+    const fin = finished(x), vs = VERIFY.checkSentence(fin);
+    const er = vs.filter(r => r.lvl === 'error');
+    if (er.length && !x.ok) return no('verify: ' + er.map(r => r.rule + ' ' + r.tok + ' -> ' + r.want).join('; '));
+    vs.filter(r => r.lvl === 'look').forEach(r => look.push(fin + '   [' + r.rule + '] ' + r.tok + ' -> ' + r.want));
+    seen.add(x.q);
+    delete x.fin; if (x.x && !x.x.length) delete x.x;
+    Object.keys(x).forEach(k => x[k] === undefined && delete x[k]);
+    out.push(x);
+  };
+  moved(kind).forEach(x => { const id = x.id; add(x, 'moved'); x.id = id; });
+  if (fs.existsSync(f)) fs.readFileSync(f, 'utf8').split('\n').forEach((l, i) => {
+    if (!l.trim() || l.charAt(0) === '#') return;
+    LIB.expand(l).forEach(l2 => {
+      let x; try { x = LIB.make(kind, l2); } catch (e) { rejected.push(kind + '.txt:' + (i + 1) + ' ' + l2 + ': ' + e.message); return; }
+      add(x, kind + '.txt:' + (i + 1));
+    });
+  });
+  return { out, rejected, look };
+}
 function write(kind, out) {
   const file = path.join(ROOT, 'gaeilge', 'data', 'gaps-' + kind + '.js');
-  const head = `/* GENERATED by tools/ga/build-gaps.js from tools/ga/src/${kind}/. Do not edit.
+  const head = `/* GENERATED by tools/ga/build-gaps.js from tools/ga/src/${GAME_KINDS.indexOf(kind) !== -1 ? 'games/' + kind + '.txt' : kind + '/'}. Do not edit.
  * ${out.length} items. Shape: docs/liofa-spec.md (GAP banks). Verb forms derived from
  * BuNaMo (c) 2017 Foras na Gaeilge, ODbL 1.0. */\n`;
   const body = '(function (w) {\nvar B = w.GA_BANK = w.GA_BANK || [];\nvar items = [\n' +
@@ -389,13 +447,14 @@ if (require.main === module) {
   const kinds = args.filter(a => !a.startsWith('--'));
   let bad = 0;
   (kinds.length ? kinds : KINDS).forEach(kind => {
-    const { out, rejected } = buildKind(kind);
-    if (fs.existsSync(path.join(__dirname, 'src', kind))) write(kind, out);
+    const { out, rejected, look } = buildKind(kind);
+    if (GAME_KINDS.indexOf(kind) !== -1 || fs.existsSync(path.join(__dirname, 'src', kind))) write(kind, out);
     const byB = {}; out.forEach(x => { byB[x.b] = (byB[x.b] || 0) + 1; });
     const byT = {}; out.forEach(x => { byT[x.t] = (byT[x.t] || 0) + 1; });
     console.log(`${kind}: ${out.length} kept, ${rejected.length} rejected  ${JSON.stringify(byB)}  ${JSON.stringify(byT)}`);
     if (report || rejected.length < 40) rejected.forEach(r => console.log('  ✗ ' + r));
+    if (look && args.indexOf('--look') !== -1) look.forEach(l => console.log('  ? ' + l));
     bad += rejected.length;
   });
 }
-module.exports = { buildKind, PREP, PREP_PERSONS, MAKERS, CEIST };
+module.exports = { GAME_KINDS, finished, buildKind, PREP, PREP_PERSONS, MAKERS, CEIST };

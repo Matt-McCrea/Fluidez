@@ -14,3 +14,6 @@ Learner text: no em or en dashes, no spaced hyphens, no time estimates, English 
 
 Write each file with the Write tool in one go (about 60 to 110 KB), not with text generating scripts. Then: `nice -n 15 node tools/desk/gate.js ga` (errors in your chapters must be none; errors of chapters others are writing are not yours) and `nice -n 15 node tools/ga/verify.js --look tools/desk/src/ga/chNN.json`: every ERROR fixed or really a false alarm (planted errors in `bad` are not checked), every doubtful one looked at. Then reread the file once as a native reader and once as the learner. Edits by the Edit tool or small exact-replacement scripts.
 Own scratch folder only. No subagents, no commits, no stash, no push, no other files. Report in under 100 words: anything you were unsure of, exactly where, and new speakers.
+
+## Model unit
+tools/desk/src/ga/ch29.json (b1-01) is the approved model for shape, economy and tone: read it whole before writing. At A2 the same with the A2 sizes. Do not read other units that other writers have in progress.

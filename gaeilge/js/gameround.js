@@ -575,6 +575,7 @@ window.GameRound = (function () {
         });
         box.appendChild(alt);
       }
+      if (item.fixed) box.appendChild(el('span', 'g-fb-note g-fb-fixed', item.fixed));
       if (item.peek) box.appendChild(el('span', 'g-fb-note g-fb-en', item.peek));
       fbHost.appendChild(box);
 
@@ -618,6 +619,7 @@ window.GameRound = (function () {
       /* Only a typed question shows the box. The listening round types its
        * answer too, so it keeps it; choosing and building do not. */
       hideTypeBox();
+      if (item.find) return renderFix(item);
       if (item.play === 'choose') return renderChoose(item);
       if (item.play === 'build') return renderBuild(item);
       showTypeBox();
@@ -653,7 +655,7 @@ window.GameRound = (function () {
     /* The English under a Irish sentence (Verbos): small, and only when the
      * item carries one. */
     function subEl(item) {
-      if (item.sub) return el('div', 'g-sub', item.sub);
+      if (item.sub) return el('div', 'g-sub shown', item.sub);
       if (!item.peek) return null;
       /* The English is withheld (the Irish has to decide the answer) and
        * one tap away. */
@@ -669,6 +671,9 @@ window.GameRound = (function () {
       itemHost.appendChild(promptEl(item));
       var sub = subEl(item);
       if (sub) itemHost.appendChild(sub);
+      itemHost.appendChild(optionList(item));
+    }
+    function optionList(item) {
       var opts = el('div', 'g-options');
       item.options.forEach(function (o) {
         var b = el('button', 'g-opt', o);
@@ -684,7 +689,41 @@ window.GameRound = (function () {
         });
         opts.appendChild(b);
       });
-      itemHost.appendChild(opts);
+      return opts;
+    }
+
+    /* CEARTAIGH: find the mistake, then fix it. Every word of the sentence is a button. A tap on
+     * the wrong chunk opens the four replacements (or the typing box, once the item is known);
+     * a tap anywhere else is the miss. */
+    function renderFix(item) {
+      var words = item.prompt.split(/\s+/), at = item.find.at, n = item.find.bad.split(/\s+/).length, found = false;
+      var ask = el('div', 'g-fix-ask', UI.t('Cá bhfuil an botún? Tapáil é.', 'Where is the mistake? Tap it.'));
+      var line = el('div', 'g-fix');
+      var toks = words.map(function (w, i) {
+        var b = el('button', 'g-tok', w);
+        b.type = 'button';
+        b.addEventListener('click', function () {
+          if (resolved || found || holds.vis) return;
+          if (i >= at && i < at + n) { found = true; step2(); return; }
+          b.classList.add('wrong');
+          mark('right');
+          resolve('wrong');
+        });
+        line.appendChild(b);
+        return b;
+      });
+      function mark(cls) { toks.forEach(function (b, i) { if (i >= at && i < at + n) b.classList.add(cls); }); }
+      itemHost.appendChild(ask);
+      itemHost.appendChild(line);
+      var sub = subEl(item);
+      if (sub) itemHost.appendChild(sub);
+      function step2() {
+        mark('found');
+        toks.forEach(function (b) { b.disabled = true; });
+        ask.textContent = UI.t('Ceartaigh é.', 'Now put it right.');
+        if (item.play === 'type') { showTypeBox(); return; }
+        itemHost.appendChild(optionList(item));
+      }
     }
 
     /* Resolves the instant it is right — no Enter, no submit button. The

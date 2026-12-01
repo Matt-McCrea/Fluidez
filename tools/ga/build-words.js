@@ -4,15 +4,17 @@
  *
  *   node tools/ga/build-words.js [--report]
  *
- * Source: tools/ga/src/words/*.json, arrays of { ga, en, th, t, pos?, g?, pl? }
- * written by hand: the English gloss, the theme, and t, the everyday tier
- * (1 = a beginner needs it this month, 2 = common, 3 = formal or news). The
- * build adds what it can look up:
+ * Source: tools/ga/src/words/*.json, arrays of { ga, en, th, b, t, pos?, g?, pl?, alt? }
+ * written by hand: the English gloss, the theme, the band (TEG's topics first,
+ * then frequency), and t, the everyday tier (1 = a beginner needs it this month,
+ * 2 = common, 3 = formal or news). One entry per Irish word: the app keys
+ * progress by it, so two senses share a gloss ("short; cut"). The build adds
+ * what it can look up:
  *   g, pl, gs  gender, plural, genitive singular, from BuNaMo noun files
  *              (an authored g wins only when BuNaMo has none, and a clash
  *              between the two is reported)
- *   r          order: tier first, then the New Corpus for Ireland rank
- *   b          band by position: A1 first 400, A2 to 1000, B1 to 1800, B2 after
+ *              (a noun of several words takes the gender of its head)
+ *   r          order: band, then tier, then the New Corpus for Ireland rank
  * Licences: BuNaMo (c) 2017 Foras na Gaeilge, frequency list M. B. Měchura;
  * both ODbL 1.0, so this table is too.
  * ========================================================================== */
@@ -21,7 +23,9 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const VENDOR = path.join(__dirname, 'vendor');
 const THEMES = ['daoine', 'corp', 'bia', 'teach', 'baile', 'taisteal', 'aimsir', 'am', 'obair', 'scoil', 'spraoi',
-  'eadai', 'mothu', 'tuairisc', 'uimhreacha', 'gniomh', 'teanga', 'sochai', 'bunus'];
+  'eadai', 'mothu', 'tuairisc', 'uimhreacha', 'gniomh', 'teanga', 'sochai', 'bunus',
+  'aiteanna', 'nadur', 'dli', 'polaitiocht', 'creideamh', 'meain', 'teicneolaiocht', 'smaointe'];
+const BANDS = ['A1', 'A2', 'B1', 'B2'];
 
 function ranks() {
   const m = {};
@@ -54,6 +58,14 @@ function nounInfo(ga, wantG) {
   let pick = (wantG && all.find(n => n.g === wantG)) || all.find(n => n.pl) || all[0];
   return Object.assign({ homograph: all.length > 1 && new Set(all.map(n => n.g)).size > 1 }, pick);
 }
+/* The gender of a noun of several words is its head's (teach solais: masculine).
+ * Only a head that stands first, bare and singular, with one gender, tells. */
+function headInfo(ga) {
+  const files = NOUNS[ga.split(/\s+/)[0]];
+  if (!files) return null;
+  const gs = new Set(files.map(readNoun).map(n => n.g));
+  return gs.size === 1 ? [...gs][0] : null;
+}
 /* Order inside a tier: the rarest word of the item that the list knows,
  * under any mutation (ar dheis ranks as deis). */
 function rankOf(R, ga) {
@@ -64,18 +76,22 @@ function rankOf(R, ga) {
 
 function build() {
   const dir = path.join(__dirname, 'src', 'words');
-  const R = ranks(), seen = {}, out = [], problems = [];
+  const R = ranks(), seen = {}, seenEn = {}, out = [], problems = [];
   fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().forEach(f => {
     JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).forEach((w, i) => {
       const where = `${f}#${i} ${w.ga}`;
       if (!w.ga || !w.en) return problems.push(where + ': needs ga and en');
       if (THEMES.indexOf(w.th) === -1) return problems.push(where + ': theme ' + w.th);
       if ([1, 2, 3].indexOf(w.t) === -1) return problems.push(where + ': tier ' + w.t);
+      if (BANDS.indexOf(w.b) === -1) return problems.push(where + ': band ' + w.b);
       if (/[–—]|\s-\s/.test(w.en)) return problems.push(where + ': dash');
-      const key = w.ga + '|' + (w.pos || '');
+      const key = w.ga;
       if (seen[key]) return problems.push(where + ': duplicate of ' + seen[key]);
       seen[key] = where;
-      const e = { ga: w.ga, en: w.en, th: w.th, t: w.t, pos: w.pos || 'n' };
+      const e = { ga: w.ga, en: w.en, th: w.th, b: w.b, t: w.t, pos: w.pos || 'n' };
+      const en = w.en.toLowerCase();
+      if (seenEn[en]) return problems.push(where + ': same English as ' + seenEn[en]);
+      seenEn[en] = where;
       if (e.pos === 'n') {
         const n = nounInfo(w.ga, w.g);
         if (n) {
@@ -84,7 +100,8 @@ function build() {
           if ((w.pl || n.pl) && !w.nopl) e.pl = w.pl || n.pl;
           if (w.gs || n.gs) e.gs = w.gs || n.gs;
         } else if (w.g) { e.g = w.g; if (w.pl) e.pl = w.pl; }
-        else if (!/\s/.test(w.ga)) problems.push(where + ': noun with no gender (not in BuNaMo; add g)');
+        else if (/\s/.test(w.ga)) { const h = headInfo(w.ga); if (h) e.g = h; }
+        else problems.push(where + ': noun with no gender (not in BuNaMo; add g)');
       }
       e.fr = rankOf(R, w.ga);
       if (w.alt) e.alt = w.alt;
@@ -108,8 +125,8 @@ function build() {
   // function words (bunus) top any corpus list but make a dull first hundred:
   // within a tier they rank as if five times rarer, so content words lead
   const key = e => e.th === 'bunus' ? e.fr * 5 : e.fr;
-  out.sort((a, b) => a.t - b.t || key(a) - key(b));
-  out.forEach((e, i) => { e.r = i + 1; e.b = i < 400 ? 'A1' : i < 1000 ? 'A2' : i < 1800 ? 'B1' : 'B2'; delete e.fr; delete e.t; });
+  out.sort((a, b) => BANDS.indexOf(a.b) - BANDS.indexOf(b.b) || a.t - b.t || key(a) - key(b));
+  out.forEach((e, i) => { e.r = i + 1; delete e.fr; delete e.t; });
   return { out, problems };
 }
 

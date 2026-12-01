@@ -165,7 +165,8 @@ function checkSentence(text) {
           if (a.g === 'm') ok.push(/^s/i.test(c.b) ? tS(c.b) : Ldt(c.b)); return;
         }
         if (prepAn) { ok.push(/^s/i.test(c.b) ? (a.g === 'f' ? tS(c.b) : c.b) : eclNoDT(c.b)); if (/^[dt]/.test(c.b)) ok.push(c.b); if (c.mut === 'L' && !/^[dts]/i.test(c.b)) dia = 1; }
-        else if (lenAn) ok.push(c.b === 'sórt' ? 'tsórt' : /^s/i.test(c.b) ? (a.g === 'f' ? tS(c.b) : c.b) : Ldt(c.b));
+        else if (lenAn && c.b === 'sórt') ok.push('sórt', 'tsórt');
+        else if (lenAn) ok.push( /^s/i.test(c.b) ? (a.g === 'f' ? tS(c.b) : c.b) : Ldt(c.b));
         else if (a.g === 'm') ok.push(VOW.test(c.b) ? tV(c.b) : c.b);
         else if (a.g === 'f') ok.push(/^s/i.test(c.b) ? tS(c.b) : Ldt(c.b));
       }));
@@ -212,7 +213,7 @@ function checkSentence(text) {
           if (y.c === 'v') ok.push(L(c.b));
           if (y.c === 'd') ok.push(c.b, L(c.b));
         }
-        if (y.n !== 's' && a.c === 'plNom') { const sl = /[eiéí][bcdfghlmnprst]+$/.test(x.b); ok.push(sl ? L(c.b) : c.b); }
+        if (y.n !== 's' && a.c === 'plNom') { const sl = /[eiéí][bcdfghlmnprst]+$/.test(x.b); ok.push(sl || prev === 'beirt' || prev === 'bheirt' ? L(c.b) : c.b); }
         if (y.n === 'p' && y.c === 'g' && a.c === 'sgNom') ok.push(c.b);
         if (a.c === 'plNom' && y.n === 's' && T.slice(Math.max(0, i - 2), i).some(q => q.w && (NUM_L.has(q.w.toLowerCase()) || NUM_E.has(q.w.toLowerCase())))) ok.push(L(c.b));
         if (isPred && a.c === 'sgNom') ok.push(c.b);
@@ -228,7 +229,10 @@ function checkSentence(text) {
       const o = T[k] && T[k].w, oc = o ? cands(o) : [];
       const isNoun = oc.length && oc.every(c => c.an.every(a => isN(a) || isVN(a))) && !FUNC.has(o.toLowerCase());
       if (isNoun && !has(oc, a => isN(a) && a.c === 'g' && (!art || a.n === 's')) && !oc.some(c => c.an.every(isVN))) {
-        const aft = T[k + 1] && T[k + 1].w, ac = aft ? cands(aft) : [];
+        const aft = T[k + 1] && T[k + 1].w, ac = aft ? cands(aft) : [], aft2 = T[k + 2] && T[k + 2].w;
+        // Caighdeán 3.3.2: noun + a + verbal noun stays nominative (chun an obair a dhéanamh); 3.3.8: an indefinite noun with an adjective does too (thar ceann eagraíocht áitiúil)
+        if (aft && /^a$/i.test(aft) && aft2 && has(cands(aft2), isVN)) continue;
+        if (!art && aft && has(ac, isA) && !/^(an|na)$/i.test(aft)) continue;
         const blocked = !art && aft && (has(ac, isN) || /^(an|na|seo|sin|gach|mo|do|a|ár|bhur|de|den)$/.test(aft.toLowerCase()));
         const gen = []; oc.forEach(c => c.an.forEach(a => { if (isN(a)) ['s'].forEach(() => { /* suggestion */ for (const l of [a.l]) { const g = GENOF(l); if (g) gen.push(g); } }); }));
         if (gen.length && gen.some(g => oc.every(c => c.b !== g))) if (!art && has(oc, isVN)) continue; rep(art || (/\+ genitive/.test(why) && !blocked && !/^(chun|ar nós|le haghaidh)/.test(why)) ? 'error' : 'look', why, (art ? 'an ' : '') + o, gen.filter((x, q) => gen.indexOf(x) === q).slice(0, 2).join(' / '));

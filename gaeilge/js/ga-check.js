@@ -27,7 +27,6 @@ window.GACheck = (function () {
     { id: 'gnath',   k: 'briathra', t: 'gnath',     card: 'gnath',   label: { ga: 'Gnáthchaite', en: 'Past habitual' } },
     { id: 'gnathlait', k: 'briathra', t: 'gnathlait', card: 'gnathlait', label: { ga: 'Gnáthláithreach', en: 'Habitual present' } },
     { id: 'ord',     k: 'briathra', t: 'ord',       card: 'ord',     label: { ga: 'Ordaitheach', en: 'Imperative' } },
-    { id: 'saor',    k: 'briathra', t: 'saor',      card: 'saor',    label: { ga: 'An briathar saor', en: 'Autonomous' } },
     { id: 'ag',      k: 'briathra', t: 'ag',        card: 'ag',      label: { ga: 'Ag + ainm briathartha', en: 'ag + verbal noun' } },
     { id: 'tais:ta', k: 'tais', t: 'ta',  card: 'copail', label: { ga: 'An briathar bí', en: 'The verb bí' } },
     { id: 'tais:is', k: 'tais', t: 'is',  card: 'copail', label: { ga: 'An chopail', en: 'The copula' } },
@@ -42,7 +41,6 @@ window.GACheck = (function () {
     { id: 'seimhiu:num',  k: 'seimhiu', t: 'num',  card: 'uimhreacha', label: { ga: 'Uimhreacha', en: 'Numbers' } },
     { id: 'seimhiu:adj',  k: 'seimhiu', t: 'adj',  card: 'seimhiu', label: { ga: 'Aidiachtaí', en: 'Adjectives' } },
     { id: 'seimhiu:h',    k: 'seimhiu', t: 'h',    card: 'prefix',  label: { ga: 'Réimír h', en: 'h-prefix' } },
-    { id: 'seimhiu:gin',  k: 'seimhiu', t: 'gin',  card: 'ginideach', label: { ga: 'Ginideach', en: 'Genitive (of)' } },
     { id: 'freagair:bi',   k: 'freagair', t: 'bi',   card: 'freagair', label: { ga: 'Freagair: bí', en: 'Answering: bí' } },
     { id: 'freagair:verb', k: 'freagair', t: 'verb', card: 'freagair', label: { ga: 'Freagair: briathra', en: 'Answering: verbs' } },
     { id: 'freagair:cop',  k: 'freagair', t: 'cop',  card: 'freagair', label: { ga: 'Freagair: an chopail', en: 'Answering: the copula' } },
@@ -52,9 +50,103 @@ window.GACheck = (function () {
     { id: 'ceist:cen',  k: 'ceist', t: 'cen',  card: 'ceist',     label: { ga: 'Cén + ainmfhocal', en: 'cén + noun' } },
     { id: 'ceist:fad',  k: 'ceist', t: 'fad',  card: 'fad',       label: { ga: 'Cá fhad, cén aois', en: 'How long, how old' } },
     { id: 'ceist:data', k: 'ceist', t: 'data', card: 'laethanta', label: { ga: 'Dátaí', en: 'Dates' } },
-    { id: 'ceist:cbri', k: 'ceist', t: 'cbri', card: 'ceist',     label: { ga: 'Ceist + briathar', en: 'Question word + verb' } }
+    { id: 'ceist:cbri', k: 'ceist', t: 'cbri', card: 'ceist',     label: { ga: 'Ceist + briathar', en: 'Question word + verb' } },
+    // the thirteen games to B2: one unit each on the ladder; their topics (sub) are for the sheet's chips and the cards
+    { id: 'rel', k: 'rel', t: null, card: 'rel', need: 40, label: { ga: 'A nó ar', en: 'Who, which, where (relatives)' } },
+    { id: 'goi', k: 'goi', t: null, card: 'goi', need: 40, label: { ga: 'Go, gur, nach, nár', en: 'That (reported speech)' } },
+    { id: 'ma', k: 'ma', t: null, card: 'ma', need: 40, label: { ga: 'Má, dá, mura', en: 'If, if not, when' } },
+    { id: 'gin', k: 'gin', t: null, card: 'ginideach', need: 40, label: { ga: 'An Ginideach', en: 'Of (the genitive)' } },
+    { id: 'aid', k: 'aid', t: null, card: 'aid', need: 40, label: { ga: 'Aidiachtaí', en: 'Adjectives, more and most' } },
+    { id: 'uimh', k: 'uimh', t: null, card: 'uimhreacha', need: 40, label: { ga: 'Uimhreacha', en: 'Counting things and people' } },
+    { id: 'adh', k: 'adh', t: null, card: 'adh', need: 40, label: { ga: 'Á dhéanamh', en: 'Doing it' } },
+    { id: 'va', k: 'va', t: null, card: 'va', need: 40, label: { ga: 'Déanta agam', en: 'Done (verbal adjective)' } },
+    { id: 'saor', k: 'saor', t: null, card: 'saor', need: 40, label: { ga: 'Saorbhriathar', en: 'It is done (autonomous)' } },
+    { id: 'cop', k: 'cop', t: null, card: 'cop', need: 40, label: { ga: 'An Chopail', en: 'The copula: the whole table' } },
+    { id: 'reamh', k: 'reamh', t: null, card: 'reamh', need: 40, label: { ga: 'Réamhfhocail', en: 'Which preposition' } },
+    { id: 'treo', k: 'treo', t: null, card: 'treo', need: 40, label: { ga: 'Treonna', en: 'Directions' } },
+    { id: 'ceart', k: 'ceart', t: null, card: 'ceart', need: 40, label: { ga: 'Ceartaigh', en: 'Find the mistake and fix it' } },
+    { id: 'rel:dir', k: 'rel', t: 'dir', card: 'rel', sub: true, label: { ga: 'Díreach', en: 'who, which: a' } },
+    { id: 'rel:neg', k: 'rel', t: 'neg', card: 'rel', sub: true, label: { ga: 'Diúltach', en: 'who not: nach, nár' } },
+    { id: 'rel:ind', k: 'rel', t: 'ind', card: 'rel-ind', sub: true, label: { ga: 'Indíreach', en: 'with whom, whose: a, ar' } },
+    { id: 'rel:ait', k: 'rel', t: 'ait', card: 'rel-ind', sub: true, label: { ga: 'Áit, fáth, caoi', en: 'the place, reason, way' } },
+    { id: 'rel:fr', k: 'rel', t: 'fr', card: 'rel-fr', sub: true, label: { ga: 'Lena, ina, dá', en: 'with whom, in which' } },
+    { id: 'rel:uile', k: 'rel', t: 'uile', card: 'rel-fr', sub: true, label: { ga: 'An té, gach a', en: 'whoever, all that' } },
+    { id: 'goi:lait', k: 'goi', t: 'lait', card: 'goi', sub: true, label: { ga: 'Láithreach', en: 'present: go, nach' } },
+    { id: 'goi:caite', k: 'goi', t: 'caite', card: 'goi', sub: true, label: { ga: 'Caite', en: 'past: gur, nár' } },
+    { id: 'goi:fhaist', k: 'goi', t: 'fhaist', card: 'goi', sub: true, label: { ga: 'Fáistineach', en: 'future' } },
+    { id: 'goi:coinn', k: 'goi', t: 'coinn', card: 'goi', sub: true, label: { ga: 'Coinníollach', en: 'said that ... would' } },
+    { id: 'goi:cop', k: 'goi', t: 'cop', card: 'goi-cop', sub: true, label: { ga: 'An chopail', en: 'gur, gurb, gurbh' } },
+    { id: 'goi:saor', k: 'goi', t: 'saor', card: 'goi', sub: true, label: { ga: 'An saorbhriathar', en: 'it was said that ...' } },
+    { id: 'ma:ma', k: 'ma', t: 'ma', card: 'ma', sub: true, label: { ga: 'Má', en: 'if (real)' } },
+    { id: 'ma:da', k: 'ma', t: 'da', card: 'ma', sub: true, label: { ga: 'Dá', en: 'if (unreal)' } },
+    { id: 'ma:mura', k: 'ma', t: 'mura', card: 'ma', sub: true, label: { ga: 'Mura', en: 'if not, unless' } },
+    { id: 'ma:cuid', k: 'ma', t: 'cuid', card: 'ma', sub: true, label: { ga: 'An dara leath', en: 'the other half' } },
+    { id: 'ma:cen', k: 'ma', t: 'cen', card: 'ma', sub: true, label: { ga: 'Cé acu', en: 'which word' } },
+    { id: 'ma:am', k: 'ma', t: 'am', card: 'ma', sub: true, label: { ga: 'Nuair, sula', en: 'when, before' } },
+    { id: 'gin:m', k: 'gin', t: 'm', card: 'ginideach', sub: true, label: { ga: 'Firinscneach', en: 'of the (masculine)' } },
+    { id: 'gin:f', k: 'gin', t: 'f', card: 'ginideach', sub: true, label: { ga: 'Baininscneach', en: 'of the (feminine)' } },
+    { id: 'gin:vn', k: 'gin', t: 'vn', card: 'ginideach', sub: true, label: { ga: 'Ag + ainm briathartha', en: 'after ag + verbal noun' } },
+    { id: 'gin:prep', k: 'gin', t: 'prep', card: 'ginideach', sub: true, label: { ga: 'Réamhfhocail chomhshuite', en: 'after compound prepositions' } },
+    { id: 'gin:qty', k: 'gin', t: 'qty', card: 'ginideach', sub: true, label: { ga: 'Cainníocht', en: 'after a quantity' } },
+    { id: 'gin:pl', k: 'gin', t: 'pl', card: 'gin-iolra', sub: true, label: { ga: 'Iolra', en: 'of the (plural)' } },
+    { id: 'gin:slabhra', k: 'gin', t: 'slabhra', card: 'gin-gan', sub: true, label: { ga: 'An focal deireanach', en: 'chains: only the last' } },
+    { id: 'gin:gan', k: 'gin', t: 'gan', card: 'gin-gan', sub: true, label: { ga: 'Gan ghinideach', en: 'when it stays as it is' } },
+    { id: 'gin:len', k: 'gin', t: 'len', card: 'gin-gan', sub: true, label: { ga: 'An dara focal', en: 'gloine bhainne' } },
+    { id: 'aid:inscne', k: 'aid', t: 'inscne', card: 'aid', sub: true, label: { ga: 'Inscne', en: 'a big house, a big street' } },
+    { id: 'aid:iolra', k: 'aid', t: 'iolra', card: 'aid', sub: true, label: { ga: 'Iolra', en: 'plural' } },
+    { id: 'aid:gin', k: 'aid', t: 'gin', card: 'aid', sub: true, label: { ga: 'Ginideach', en: 'of the big man' } },
+    { id: 'aid:nios', k: 'aid', t: 'nios', card: 'aid-comp', sub: true, label: { ga: 'Níos', en: 'more' } },
+    { id: 'aid:is', k: 'aid', t: 'is', card: 'aid-comp', sub: true, label: { ga: 'Is', en: 'most' } },
+    { id: 'aid:ba', k: 'aid', t: 'ba', card: 'aid-comp', sub: true, label: { ga: 'Ab, ba, ní ba', en: 'most and more, in the past' } },
+    { id: 'aid:da', k: 'aid', t: 'da', card: 'aid-comp', sub: true, label: { ga: 'Dá fheabhas', en: 'however good' } },
+    { id: 'uimh:rud', k: 'uimh', t: 'rud', card: 'uimhreacha', sub: true, label: { ga: 'Rudaí', en: 'counting things' } },
+    { id: 'uimh:bliain', k: 'uimh', t: 'bliain', card: 'uimhreacha', sub: true, label: { ga: 'Bliain, uair, ceann', en: 'years, times, of them' } },
+    { id: 'uimh:daoine', k: 'uimh', t: 'daoine', card: 'uimh-daoine', sub: true, label: { ga: 'Daoine', en: 'counting people' } },
+    { id: 'uimh:aid', k: 'uimh', t: 'aid', card: 'uimh-daoine', sub: true, label: { ga: 'Le haidiacht', en: 'with an adjective' } },
+    { id: 'uimh:ord', k: 'uimh', t: 'ord', card: 'uimh-ord', sub: true, label: { ga: 'Orduimhreacha', en: 'first, second' } },
+    { id: 'uimh:data', k: 'uimh', t: 'data', card: 'uimh-ord', sub: true, label: { ga: 'Dátaí', en: 'dates' } },
+    { id: 'uimh:mor', k: 'uimh', t: 'mor', card: 'uimhreacha', sub: true, label: { ga: 'Móruimhreacha', en: 'tens and hundreds' } },
+    { id: 'adh:e', k: 'adh', t: 'e', card: 'adh', sub: true, label: { ga: 'á', en: 'doing it: him, her, them' } },
+    { id: 'adh:mise', k: 'adh', t: 'mise', card: 'adh', sub: true, label: { ga: 'do mo, dár', en: 'me, you, us' } },
+    { id: 'adh:deantar', k: 'adh', t: 'deantar', card: 'adh', sub: true, label: { ga: 'á dhéanamh', en: 'being done' } },
+    { id: 'va:ta', k: 'va', t: 'ta', card: 'va', sub: true, label: { ga: 'Tá ... déanta', en: 'have done' } },
+    { id: 'va:bhi', k: 'va', t: 'bhi', card: 'va', sub: true, label: { ga: 'Bhí, beidh, bheadh', en: 'had, will have, would have' } },
+    { id: 'va:agam', k: 'va', t: 'agam', card: 'va', sub: true, label: { ga: 'agam, aige', en: 'who has done it' } },
+    { id: 'va:eis', k: 'va', t: 'eis', card: 'va', sub: true, label: { ga: 'Tar éis', en: 'have just done' } },
+    { id: 'va:le', k: 'va', t: 'le', card: 'va', sub: true, label: { ga: 'Le déanamh', en: 'still to do' } },
+    { id: 'saor:caite', k: 'saor', t: 'caite', card: 'saor', sub: true, label: { ga: 'Caite', en: 'past' } },
+    { id: 'saor:lait', k: 'saor', t: 'lait', card: 'saor', sub: true, label: { ga: 'Láithreach', en: 'present' } },
+    { id: 'saor:fhaist', k: 'saor', t: 'fhaist', card: 'saor', sub: true, label: { ga: 'Fáistineach', en: 'future' } },
+    { id: 'saor:coinn', k: 'saor', t: 'coinn', card: 'saor', sub: true, label: { ga: 'Coinníollach', en: 'conditional' } },
+    { id: 'saor:gnath', k: 'saor', t: 'gnath', card: 'saor', sub: true, label: { ga: 'Gnáthchaite', en: 'past habitual' } },
+    { id: 'cop:lait', k: 'cop', t: 'lait', card: 'cop', sub: true, label: { ga: 'Is, ní, an, nach', en: 'present' } },
+    { id: 'cop:caite', k: 'cop', t: 'caite', card: 'cop', sub: true, label: { ga: 'Ba, níor, ar, nár', en: 'past and would' } },
+    { id: 'cop:gur', k: 'cop', t: 'gur', card: 'goi-cop', sub: true, label: { ga: 'Gur, gurb, gurbh', en: 'that it is, that it was' } },
+    { id: 'cop:coib', k: 'cop', t: 'coib', card: 'cop-coib', sub: true, label: { ga: 'Is, ba, ab, ar, arbh', en: 'in relatives' } },
+    { id: 'cop:reamh', k: 'cop', t: 'reamh', card: 'cop-coib', sub: true, label: { ga: 'Dar, lenar, inar', en: 'with prepositions' } },
+    { id: 'cop:cuinse', k: 'cop', t: 'cuinse', card: 'cop-coib', sub: true, label: { ga: 'Más, mura, dá mba', en: 'if' } },
+    { id: 'reamh:bri', k: 'reamh', t: 'bri', card: 'reamh', sub: true, label: { ga: 'Briathar + réamhfhocal', en: 'verb + preposition' } },
+    { id: 'reamh:nath', k: 'reamh', t: 'nath', card: 'reamh', sub: true, label: { ga: 'Ar, ag, le', en: 'feelings and states' } },
+    { id: 'reamh:eolas', k: 'reamh', t: 'eolas', card: 'reamh', sub: true, label: { ga: 'Suim i, eolas ar', en: 'nouns and adjectives' } },
+    { id: 'reamh:am', k: 'reamh', t: 'am', card: 'reamh-am', sub: true, label: { ga: 'Cén fad', en: 'time: for, ago, in' } },
+    { id: 'treo:suas', k: 'treo', t: 'suas', card: 'treo', sub: true, label: { ga: 'Suas, thuas, aníos', en: 'up and down' } },
+    { id: 'treo:isteach', k: 'treo', t: 'isteach', card: 'treo', sub: true, label: { ga: 'Isteach, istigh', en: 'in and out' } },
+    { id: 'treo:anonn', k: 'treo', t: 'anonn', card: 'treo', sub: true, label: { ga: 'Anonn, thall, anall', en: 'over, back and home' } },
+    { id: 'treo:gaoth', k: 'treo', t: 'gaoth', card: 'treo', sub: true, label: { ga: 'Soir, thoir, anoir', en: 'compass and wind' } },
+    { id: 'treo:go', k: 'treo', t: 'go', card: 'treo', sub: true, label: { ga: 'Go, go dtí an, sa', en: 'to and in a place' } },
+    { id: 'ceart:litir', k: 'ceart', t: 'litir', card: 'ceart', sub: true, label: { ga: 'An chéad litir', en: 'first letters' } },
+    { id: 'ceart:foirm', k: 'ceart', t: 'foirm', card: 'ceart', sub: true, label: { ga: 'Foirmeacha', en: 'forms' } },
+    { id: 'ceart:ista', k: 'ceart', t: 'ista', card: 'ceart', sub: true, label: { ga: 'Is agus tá', en: 'is and tá' } },
+    { id: 'ceart:clasal', k: 'ceart', t: 'clasal', card: 'ceart', sub: true, label: { ga: 'Clásail', en: 'clauses' } },
+    { id: 'ceart:vn', k: 'ceart', t: 'vn', card: 'ceart', sub: true, label: { ga: 'Briathra', en: 'verbs' } },
+    { id: 'ceart:reamh', k: 'ceart', t: 'reamh', card: 'ceart', sub: true, label: { ga: 'Réamhfhocail', en: 'prepositions' } },
+    { id: 'ceart:am', k: 'ceart', t: 'am', card: 'ceart', sub: true, label: { ga: 'Am', en: 'time' } },
+    { id: 'ceart:uimh', k: 'ceart', t: 'uimh', card: 'ceart', sub: true, label: { ga: 'Uimhreacha', en: 'numbers' } },
+    { id: 'ceart:gin', k: 'ceart', t: 'gin', card: 'ceart', sub: true, label: { ga: 'Ginideach agus alt', en: 'genitive and article' } },
+    { id: 'ceart:nath', k: 'ceart', t: 'nath', card: 'ceart', sub: true, label: { ga: 'Nathanna', en: 'whole phrases' } }
   ];
   function unitById(id) { return UNITS.filter(function (u) { return u.id === id; })[0] || null; }
+  function ladderUnits() { return UNITS.filter(function (u) { return !u.sub; }); }
   // a card key for any (kind, topic) pair, for the "read the card" link on a practice round
   function cardFor(kind, t) {
     for (var i = 0; i < UNITS.length; i++) if (UNITS[i].k === kind && (UNITS[i].t === t || t == null)) return UNITS[i].card;
@@ -82,7 +174,7 @@ window.GACheck = (function () {
    * opts.all keeps every band. */
   function ladder(opts) {
     var cap = playerIx();
-    var out = UNITS.filter(function (u) { return unitRows(u).length >= 3; })
+    var out = ladderUnits().filter(function (u) { return unitRows(u).length >= 3; })
       .map(function (u, i) { return { u: u, b: unitBand(u), i: i }; })
       .filter(function (x) { return (opts && opts.all) || x.b <= cap; });
     out.sort(function (a, b) { return a.b - b.b || a.i - b.i; });
@@ -100,7 +192,7 @@ window.GACheck = (function () {
     return { words: GI().coverage(null), phrases: GI().phraseCoverage(), verbs: GI().verbsKnown(), units: statuses() };
   }
 
-  var GAME_KEYS = ['imir', 'briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'];
+  var GAME_KEYS = ['imir', 'briathra', 'focail', 'frasai', 'seimhiu', 'forainm', 'tais', 'freagair', 'ceist'].concat(window.GAItems.GAME_KINDS);
   function playedRounds() {
     var GS = window.GameScore, n = 0;
     if (!GS || !GS.stats) return 0;
@@ -251,10 +343,11 @@ window.GACheck = (function () {
   /* The units a band is measured on: those with three or more rows at it. */
   function newUnitsOf(band) {
     var i = BANDS.indexOf(band);
-    return i < 0 ? [] : UNITS.filter(function (u) { return rowsAt(u, i).length >= 3; });
+    return i < 0 ? [] : ladderUnits().filter(function (u) { return rowsAt(u, i).length >= 3; });
   }
-  /* What a unit needs at a band: NEED, or three right per row when it has few. */
-  function needFor(u, bi) { return Math.min(NEED, 3 * rowsAt(u, bi).length); }
+  /* What a unit needs at a band: NEED (40 for a whole new game, so thirteen of them do not triple
+   * the road to the next level), or three right per row when it has few. */
+  function needFor(u, bi) { return Math.min(u.need || NEED, 3 * rowsAt(u, bi).length); }
   /* The band to move up to now, or null. `at` lets a test pass the clock. */
   function moveUp(at) {
     var t = at == null ? now() : at;
@@ -294,7 +387,7 @@ window.GACheck = (function () {
   }
 
   return {
-    KEY: KEY, UNITS: UNITS, BANDS: BANDS, STATUS_LABEL: STATUS_LABEL, GAME_KEYS: GAME_KEYS,
+    KEY: KEY, UNITS: UNITS, ladderUnits: ladderUnits, BANDS: BANDS, STATUS_LABEL: STATUS_LABEL, GAME_KEYS: GAME_KEYS,
     unitById: unitById, cardFor: cardFor, ladder: ladder, unitBand: unitBand,
     progress: progress, statuses: statuses, lastCheckAt: lastCheckAt, playedRounds: playedRounds,
     due: due, snooze: snooze, statusOf: statusOf, pickItems: pickItems, session: session,

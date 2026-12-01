@@ -1,10 +1,10 @@
 /* ============================================================================
  * GA ARCADE: Líofa's whole application layer (ported from Fluidez js/arcade.js).
  *
- *   1. THE BOARD. A big Imir (the mix), a row of three (Briathra, Focail, Frásaí)
- *      and a row of four grammar tiles (Séimhiú agus urú, Forainmneacha, Tá nó Is,
- *      Freagair). Irish labels with a small English line. A tile whose bank is
- *      empty says "ag teacht" and is not tappable: a missing bank never crashes.
+ *   1. THE BOARD. A big Imir (the mix), a row of three (Briathra, Focail, Frásaí) and
+ *      Conversations, then the grammar games under English headings by what they train
+ *      (GROUPS), each with the bands it covers. Every game plays at every level. A tile whose
+ *      bank is empty says "ag teacht" and is not tappable: a missing bank never crashes.
  *   2. THE SHEET: Go réidh (10 questions, no clock) or In aghaidh an chloig (60 s),
  *      and a tense / topic picker.
  *   3. DO DHUL CHUN CINN: progress panel, the word test (Triail focal), the weekly
@@ -112,7 +112,29 @@
     { key: 'forainm', kind: 'forainm', hue: '#ea7a60', ga: 'Forainmneacha', en: 'Prepositional pronouns', rule: 'agam, leis, uaim: a preposition and a pronoun in one' },
     { key: 'tais', kind: 'tais', hue: '#4cc2d0', ga: 'Tá nó Is', en: 'Tá or Is', rule: 'Which verb says "is": tá or is' },
     { key: 'freagair', kind: 'freagair', hue: '#e08fb0', ga: 'Freagair', en: 'Answer', rule: 'Answer the question the way Irish does: no yes or no' },
-    { key: 'ceist', kind: 'ceist', hue: '#8fb84e', ga: 'Ceisteanna', en: 'Questions, time and dates', rule: 'Question words, the clock, days, dates and how long' }
+    { key: 'ceist', kind: 'ceist', hue: '#8fb84e', ga: 'Ceisteanna', en: 'Questions, time and dates', rule: 'Question words, the clock, days, dates and how long' },
+    { key: 'rel', kind: 'rel', hue: '#5aa9e6', ga: 'A nó ar', en: 'Who, which, where', rule: 'Relatives: a with séimhiú, or a with urú and ar' },
+    { key: 'goi', kind: 'goi', hue: '#e0b04c', ga: 'Go, gur, nach, nár', en: 'That: reported speech', rule: 'I think that, he said that, in every tense' },
+    { key: 'ma', kind: 'ma', hue: '#d98a5b', ga: 'Má, dá, mura', en: 'If, if not, when', rule: 'Which word, which tense, and the other half' },
+    { key: 'gin', kind: 'gin', hue: '#6fc08a', ga: 'An Ginideach', en: 'Of: the genitive', rule: 'Singular, plural, chains, and when it stays as it is' },
+    { key: 'aid', kind: 'aid', hue: '#d67fa8', ga: 'Aidiachtaí', en: 'Adjectives', rule: 'Agreement, more and most, however good' },
+    { key: 'uimh', kind: 'uimh', hue: '#b7b34f', ga: 'Uimhreacha', en: 'Numbers', rule: 'Things, people, years, adjectives, first and second, dates' },
+    { key: 'adh', kind: 'adh', hue: '#8d9be8', ga: 'Á dhéanamh', en: 'Doing it', rule: 'do mo, do do, á, dár with the verbal noun' },
+    { key: 'va', kind: 'va', hue: '#5fb8ad', ga: 'Déanta agam', en: 'Done', rule: 'The verbal adjective: I have done, had done, still to do' },
+    { key: 'saor', kind: 'saor', hue: '#c98f5a', ga: 'Saorbhriathar', en: 'It is done', rule: 'The autonomous verb, nobody named, in every tense' },
+    { key: 'cop', kind: 'cop', hue: '#e2725b', ga: 'An Chopail', en: 'Is, the whole table', rule: 'is, ba, gur, gurb, arbh, darb, más, murab' },
+    { key: 'reamh', kind: 'reamh', hue: '#7fb0c9', ga: 'Réamhfhocail', en: 'Prepositions', rule: 'The right one after a verb, a noun or a feeling, and for time' },
+    { key: 'treo', kind: 'treo', hue: '#a3c14a', ga: 'Treonna', en: 'Directions', rule: 'Up, down, in, out, over, the compass, and to a place' },
+    { key: 'ceart', kind: 'ceart', hue: '#d4553a', ga: 'Ceartaigh', en: 'Find and fix', rule: 'One mistake in each sentence: tap it, then put it right' }
+  ];
+  /* The grammar games, by what they train. Inside a group the ones that start lowest come first. */
+  var GROUPS = [
+    { en: 'First letters and little words', ga: 'An chéad litir agus focail bheaga', games: ['seimhiu', 'forainm', 'reamh', 'treo'] },
+    { en: 'Is and tá, questions and answers', ga: 'Is agus tá, ceisteanna agus freagraí', games: ['tais', 'freagair', 'ceist', 'cop'] },
+    { en: 'Nouns, adjectives and numbers', ga: 'Ainmfhocail, aidiachtaí, uimhreacha', games: ['uimh', 'aid', 'gin'] },
+    { en: 'More from your verbs', ga: 'Tuilleadh ó na briathra', games: ['va', 'adh', 'saor'] },
+    { en: 'Joining sentences', ga: 'Abairtí a cheangal', games: ['goi', 'rel', 'ma'] },
+    { en: 'Put it all together', ga: 'Gach rud le chéile', games: ['ceart'] }
   ];
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function playable(g) { return GI.bankCount(g.kind) > 0; }
@@ -175,7 +197,13 @@
     var main = tileRow('arc-grid arc-row3' + (withConvos ? ' arc-main4' : ''), GAMES.slice(1, 4));
     if (withConvos) main.appendChild(convoTile());
     wrap.appendChild(main);
-    wrap.appendChild(tileRow('arc-grid arc-row4 arc-row5', GAMES.slice(4, 9)));
+    GROUPS.forEach(function (gr) {
+      var hd = el('h3', 'arc-grp');
+      hd.appendChild(el('span', null, gr.en));
+      hd.appendChild(el('span', 'arc-grp-ga', gr.ga));
+      wrap.appendChild(hd);
+      wrap.appendChild(tileRow('arc-grid arc-row4 arc-grams' + (gr.games.length % 2 ? ' arc-odd' : ''), gr.games.map(gameByKey)));
+    });
     wrap.appendChild(progressPanel());
 
     wrap.appendChild(el('div', 'arc-foot',
@@ -196,6 +224,8 @@
       if (!ok) tile.disabled = true;
       tile.appendChild(el('span', 'arc-name', g.ga));
       tile.appendChild(el('span', 'arc-en', g.en));
+      var span = cls.indexOf('arc-grams') !== -1 ? GI.bandSpan(g.kind) : null;
+      if (span) tile.appendChild(bandBadge(span));
       if (!ok) {
         tile.appendChild(el('span', 'arc-soon', 'ag teacht'));
         tile.appendChild(el('span', 'arc-pb-k', 'coming soon'));
@@ -212,6 +242,15 @@
       grid.appendChild(tile);
     });
     return grid;
+  }
+
+  /* The bands a game covers: "A2 to B2". Softer when the game starts above the learner's level
+   * (it still plays). */
+  function bandBadge(span) {
+    var b = el('span', 'arc-bands', span[0] === span[1] ? span[0] : span[0] + ' to ' + span[1]);
+    if (GC.bandIndex(span[0]) > bandIx()) b.className += ' above';
+    b.setAttribute('aria-label', 'Level ' + b.textContent);
+    return b;
   }
 
   /* ---- records per shape (one for each clock mode) ---------------------------------- */
@@ -291,7 +330,7 @@
     if (!window.GACheck) return [];
     return window.GACheck.UNITS.filter(function (u) {
       return u.k === g.kind && GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; });
-    });
+    }).filter(function (u, i, all) { return u.t != null || all.length === 1; });   // a whole-game unit is not a topic chip
   }
   function hasCard(k) { var c = window.GA_CARDS; return !!(c && k && c[k]); }
 
@@ -303,6 +342,8 @@
     wrap.style.setProperty('--g', g.hue);
     wrap.appendChild(topBar(g.ga));
     wrap.appendChild(el('p', 'arc-sub', g.en + '. ' + g.rule));
+    var gspan = GI.GAME_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
+    if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
     var units = unitsFor(g), vfPaint = null, modeBtns = [];
     if (units.length > 1) {
@@ -669,7 +710,7 @@
     rv.appendChild(el('span', 'arc-prow-k', 'Gramadach'));
     rv.appendChild(el('span', 'arc-prow-v', pr.verbs + (pr.verbs === 1 ? ' verb known' : ' verbs known') + ' · tenses and grammar'));
     var chips = el('div', 'arc-tchips');
-    C.UNITS.forEach(function (u) {
+    C.ladderUnits().forEach(function (u) {
       if (!GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; })) return;
       chips.appendChild(unitChip(u, pr.units[u.id], hasCard(u.card) ? function () { cardScreen(u.card, u); } : null));
     });
@@ -822,6 +863,7 @@
     wrap.appendChild(pos);
     wrap.appendChild(bar(s.step() + s.index() / Math.max(1, s.count()), s.steps(), 'var(--accent)'));
     wrap.appendChild(el('div', 'g-prompt arc-check-q', g.q.replace(/___+/g, '＿＿＿')));
+    if (g.bad) wrap.appendChild(el('p', 'arc-sub', 'There is one mistake: “' + g.bad + '”. What should it be?'));
     var sub = el('div', 'g-sub');
     if (g.e) {
       sub.appendChild(button('g-peek', 'English', function () { sub.textContent = g.e; sub.classList.add('shown'); }));
