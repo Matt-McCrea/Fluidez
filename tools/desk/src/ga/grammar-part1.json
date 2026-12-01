@@ -178,7 +178,7 @@
        "t": "list",
        "items": [
         "No pronoun after <i>-inn, -teá, -imis, -idís</i>: <i>d'ólainn</i> is already \"I used to drink\".",
-        "<i>Muid</i> and <i>siad</i> may stand apart: <i>d'óladh muid, d'óladh siad</i>.",
+        "<i>Muid</i> may stand apart: <i>d'óladh muid</i>. Many people say <i>d'óladh siad</i>; the standard is <i>d'ólaidís</i>.",
         "After t or th there is one t: <i>chaiteá</i> (caith).",
         "Verbs in <i>-igh</i> with one syllable: <i>nínn, níodh sé</i> (nigh), <i>shuínn, shuíodh sé</i> (suigh), <i>léinn, léiteá, léadh sé</i> (léigh)."
        ]
@@ -250,7 +250,7 @@
       },
       {
        "t": "p",
-       "html": "The <i>d'</i> goes after <i>ní, an, go, nach</i>: <i>d'ólainn, ní ólainn</i>."
+       "html": "There is no <i>d'</i> after <i>ní, an, go, nach</i>: <i>d'ólainn, ní ólainn</i>."
       },
       {
        "t": "h",
@@ -445,6 +445,15 @@
       },
       {
        "t": "h",
+       "text": "Irregular verbs"
+      },
+      {
+       "t": "card",
+       "id": "gnath",
+       "part": "irr"
+      },
+      {
+       "t": "h",
        "text": "Watch out"
       },
       {
@@ -563,10 +572,10 @@
          "I will wash, sit, read"
         ],
         [
-         "short in -aoigh, -óigh",
+         "short in -aoigh, -óigh, -uaigh, -áigh, -úigh",
          "-faidh",
-         "glaofaidh mé, dófaidh mé",
-         "I will call, burn"
+         "glaofaidh mé, dófaidh mé, buafaidh mé",
+         "I will call, burn, win"
         ],
         [
          "two syllables, treated as short",
@@ -1050,7 +1059,7 @@
        "t": "list",
        "items": [
         "No pronoun after <i>-fainn, -fá, -faimis, -faidís</i>: <i>d'ólfainn</i> is already \"I would drink\".",
-        "<i>Muid</i> and <i>siad</i> may stand apart: <i>d'ólfadh muid, d'ólfadh siad</i>.",
+        "<i>Muid</i> may stand apart: <i>d'ólfadh muid</i>. Many people say <i>d'ólfadh siad</i>; the standard is <i>d'ólfaidís</i>.",
         "Vowel dropped: <i>d'osclóinn, d'imreoinn, d'inseoinn, labhróinn, chodlóinn, d'fhreagróinn</i>. Short in <i>-igh</i>: <i>nífinn, shuífinn, léifinn, ghlaofainn</i>.",
         "<i>F</i> in the ending is said as h: <i>dhúnfainn</i>. In <i>-fá</i> and <i>-ófá</i> most people say the f."
        ]
@@ -1136,7 +1145,7 @@
       },
       {
        "t": "p",
-       "html": "The <i>d'</i> goes after <i>ní, an, go, nach, dá, mura</i>: <i>d'ólfainn, ní ólfainn</i>."
+       "html": "There is no <i>d'</i> after <i>ní, an, go, nach, dá, mura</i>: <i>d'ólfainn, ní ólfainn</i>."
       },
       {
        "t": "h",
@@ -1539,7 +1548,7 @@
         "<i>Ná</i> causes no séimhiú and no urú. It puts h before a vowel: <i>ná hith, ná habair</i>.",
         "The stem for several is that of the present: <i>osclaígí</i> (oscail), <i>imrígí</i> (imir), <i>labhraígí</i> (labhair), <i>insígí</i> (inis), <i>codlaígí</i> (codail).",
         "Short in <i>-igh</i>: <i>suígí, nígí, luígí, léigí, glaoigí</i>. <i>Taispeánaigí, tiomáinigí.</i>",
-        "\"Let's\" is also said with <i>déanaimis</i> or an offer: <i>Ar mhaith leat dul amach?</i> For \"let me\": <i>lig dom é a dhéanamh</i>."
+        "\"Let me do it\" is <i>lig dom é a dhéanamh</i>."
        ]
       },
       {
@@ -2092,6 +2101,21 @@
          "Go bhfóire Dia orainn.",
          "God help us.",
          ""
+        ],
+        [
+         "Go dtaga tú slán abhaile.",
+         "Safe home.",
+         ""
+        ],
+        [
+         "Go gcuire Dia an t-ádh ort.",
+         "Good luck to you.",
+         ""
+        ],
+        [
+         "Go maithe Dia dom é.",
+         "God forgive me.",
+         ""
         ]
        ]
       },
@@ -2121,7 +2145,15 @@
       },
       {
        "t": "p",
-       "html": "<i>Gura fada buan iad.</i> \"Long may they last.\" <i>Gurab amhlaidh duit.</i> \"The same to you.\" <i>Nára fada go mbeimid le chéile arís.</i> \"May it not be long until we are together again.\""
+       "html": "<i>Gura slán an scéalaí.</i> \"Health to the one who tells the story.\" <i>Gurab amhlaidh duit.</i> \"The same to you.\" <i>Nára fada go mbeimid le chéile arís.</i> \"May it not be long until we are together again.\""
+      },
+      {
+       "t": "h",
+       "text": "Wishes without a verb"
+      },
+      {
+       "t": "p",
+       "html": "<i>Slán abhaile</i> safe home, <i>Nollaig shona duit</i> happy Christmas, <i>ádh mór</i> good luck, <i>saol fada chugat</i> long life to you, <i>rath Dé ort</i> God's blessing on you, <i>lá breithe sona duit</i> happy birthday."
       },
       {
        "t": "h",
@@ -2162,7 +2194,7 @@
       },
       {
        "t": "p",
-       "html": "In older books the form of the past habitual stands after <i>dá, sula</i> and <i>go dtí go</i>: <i>dá dtagadh sé</i>, if he came. Today the conditional is used: <i>dá dtiocfadh sé</i>."
+       "html": "In older books the form of the past habitual stands after <i>dá, sula</i> and <i>go dtí go</i>: <i>dá dtagadh sé</i>, if he came. Today the conditional is used: <i>dá dtiocfadh sé</i>. <i>Bí</i> always has the conditional: <i>dá mbeadh</i>."
       },
       {
        "t": "h",
@@ -2255,7 +2287,7 @@
       "b1-16-l1",
       "b1-16-l2",
       "b2-18-l1",
-      "b2-20-l1"
+      "b2-20-l2"
      ],
      "blocks": [
       {
@@ -2623,7 +2655,7 @@
       },
       {
        "t": "p",
-       "html": "Irish does not name the doer with this form. Use the ordinary verb: <i>Thóg Liam an teach.</i> \"Liam built the house.\" <i>Leag carr é.</i> \"He was knocked down by a car.\""
+       "html": "Irish does not name the doer with this form. Use the ordinary verb: <i>Thóg Liam an teach.</i> \"Liam built the house.\" <i>Leag carr é.</i> \"He was knocked down by a car.\" The instrument may be named: <i>Maraíodh le piléar é.</i> \"He was killed by a bullet.\""
       },
       {
        "t": "h",
@@ -2680,7 +2712,7 @@
          "I was born"
         ],
         [
-         "cailleadh é, fuair sé bás",
+         "cailleadh é",
          "he died"
         ],
         [
@@ -2730,10 +2762,6 @@
         [
          "briseadh as a phost é",
          "he was dismissed from his job"
-        ],
-        [
-         "níorbh fhéidir é a dhéanamh",
-         "it could not be done"
         ]
        ]
       },
@@ -2879,9 +2907,9 @@
         ],
         [
          "1, two syllables",
-         "-áil, -áin, -óil, -áist, -úir and a few more",
-         "taispeáin, adhlaic",
-         "sábháil, tiomáin, tionóil, gearáin"
+         "in -áil, -áin, -óil, -úir and a few more",
+         "taispeáin, sábháil, tionóil, ceiliúir, adhlaic, gearán",
+         "tiomáin, toirmisc"
         ],
         [
          "2, long in -aigh, -igh",
@@ -2892,20 +2920,20 @@
         [
          "2, vowel drops",
          "in -ail, -ain, -air, -ais, -il, -in, -ir, -is",
-         "oscail, codail, labhair, freagair, bagair, ceangail, iompair, seachain",
-         "imir, inis, cogain, taitin, eitil"
+         "oscail, codail, labhair, freagair, bagair, ceangail, iompair, seachain, cogain",
+         "imir, inis, taitin, eitil"
         ],
         [
          "2, nothing drops",
          "a few",
-         "freastail, lorg",
-         "foghlaim, tarraing, tuirling, fulaing"
+         "freastail, taistil, lorg",
+         "foghlaim, tarraing, tuirling, fulaing, aithris"
         ]
        ]
       },
       {
        "t": "p",
-       "html": "The ending is broad after a broad stem and slender after a slender one. <i>Taispeáin</i> and <i>adhlaic</i> turn broad before the ending: <i>taispeánann</i>, <i>adhlacann</i>. <i>Sábháil</i> and its kind too: <i>sábhálann</i>. <i>Tiomáin</i>: <i>tiomáineann</i>."
+       "html": "The ending is broad after a broad stem and slender after a slender one. <i>Taispeáin, sábháil, tionóil, ceiliúir, adhlaic</i> turn broad before the ending: <i>taispeánann, sábhálann, adhlacann</i>. Those in <i>-áil</i> stay slender before t: <i>sábháiltear</i>."
       },
       {
        "t": "h",
@@ -3254,7 +3282,7 @@
       {
        "t": "list",
        "items": [
-        "With <i>muid</i> apart every tense is also right: <i>ólann muid, d'ól muid, ólfaidh muid, d'ólfadh muid</i>. So is <i>d'ólfadh siad, d'óladh siad</i>.",
+        "With <i>muid</i> apart every tense is also right: <i>ólann muid, d'ól muid, ólfaidh muid, d'ólfadh muid</i>. Many people say <i>d'ólfadh siad, d'óladh siad</i>; the standard is <i>d'ólfaidís, d'ólaidís</i>.",
         "After a name or noun there is no pronoun: <i>Ólann Seán tae. Tá na páistí ag súgradh.</i> And the verb stays singular: <i>tagann na páistí</i>, never a \"they\" form.",
         "Two subjects: <i>Tháinig Nóra agus Liam.</i> With I: <i>Chuaigh mé féin agus Liam ann.</i>",
         "A relative clause uses the form apart: <i>mise a ólann é, sinne a rinne é</i>."
@@ -3282,7 +3310,7 @@
       },
       {
        "t": "p",
-       "html": "More persons join there: <i>bhíos</i> (bhí mé), <i>chuas</i> (chuaigh mé), <i>bhís</i> (bhí tú), <i>bhíodar</i> (bhí siad), <i>táim</i> (tá mé), <i>déanfad</i> (déanfaidh mé)."
+       "html": "More persons join there: <i>bhíos</i> (bhí mé), <i>chuas</i> (chuaigh mé), <i>bhís</i> (bhí tú), <i>bhíodar</i> (bhí siad), <i>d'ólas</i> (d'ól mé), <i>déanfad</i> (déanfaidh mé)."
       },
       {
        "t": "h",
@@ -3325,8 +3353,7 @@
        "t": "list",
        "items": [
         "<i>Ólaim mé</i> and <i>ólaimid muid</i> are wrong. <i>Ólaim, ólaimid.</i>",
-        "<i>Oscailíonn, labhairíonn</i> are wrong. <i>Osclaíonn, labhraíonn.</i>",
-        "<i>Tagaid na páistí</i> is not standard today. <i>Tagann na páistí.</i>"
+        "<i>Oscailíonn, labhairíonn</i> are wrong. <i>Osclaíonn, labhraíonn.</i>"
        ]
       }
      ]
@@ -3335,7 +3362,7 @@
      "id": "irregular-verbs",
      "title": "The eleven irregular verbs",
      "te": "Na briathra neamhrialta",
-     "short": "Bí, abair, beir, clois, déan, faigh, feic, ith, tabhair, tar, téigh. Their stems change from tense to tense; the endings are the regular ones. Six have a second form after ní, an, go and nach in the past.",
+     "short": "Bí, abair, beir, clois, déan, faigh, feic, ith, tabhair, tar, téigh. Their stems change from tense to tense; the endings are the regular ones. Six take ní, an, go and nach in the past, most of them with a second form.",
      "level": "A1",
      "see": [
       "present",
@@ -3510,7 +3537,7 @@
       {
        "t": "list",
        "items": [
-        "The past habitual, the subjunctive and the plural command have the stem of the present: <i>thugadh, thagadh, théadh</i>; only <i>abair</i> has <i>abraigí</i>. The conditional has the stem of the future.",
+        "The past habitual, the subjunctive and the plural command have the stem of the present: <i>thugadh, thagadh, théadh</i>. Only <i>abair</i> has <i>abraigí</i> and <i>bí</i> has <i>go raibh</i>. The conditional has the stem of the future.",
         "<i>Clois</i> is regular except for <i>chuala</i>. <i>Cluin</i> is a second verb for hear, above all in Ulster: <i>cluineann, chuala, cluinfidh, cluinstin</i>.",
         "<i>Ith</i> is irregular only in the future and conditional. <i>Beir</i> only in the past, future and conditional.",
         "Not irregular, although they look it: <i>feic</i> in the present and future, <i>téann</i> (like <i>léann</i>)."
@@ -3547,7 +3574,7 @@
        "t": "list",
        "items": [
         "After <i>ní</i>: séimhiú, but <i>ní bhfuair</i> and <i>ní dúirt</i>.",
-        "The second form comes after every word that takes it: <i>ní, an, go, nach, cá, mura, sula</i>, the indirect <i>a</i> (<i>an áit a raibh</i>), <i>cén fáth a ndearna</i>.",
+        "The second form also comes after <i>cá, mura, sula</i> and the indirect <i>a</i>: <i>an áit a raibh, cén fáth a ndearna</i>.",
         "The first form comes after <i>a</i> (who, which), <i>má, nuair a, cé a, cad a</i>: <i>an fear a chonaic mé, má rinne sé é, cad a dúirt sí</i>.",
         "<i>Bí</i> has a second form in the present too: <i>tá; níl, an bhfuil, go bhfuil, nach bhfuil</i>. <i>Faigh</i> in the future and conditional: <i>gheobhaidh, ní bhfaighidh; gheobhadh, ní bhfaigheadh</i>.",
         "No séimhiú ever on <i>deir, dúirt, dúradh, déarfaidh, déarfadh, fuair, fuarthas</i>."
@@ -3636,7 +3663,7 @@
              "beifear",
              "bheifí",
              "bhítí",
-             "go rabhtar"
+             "go rabhthar"
             ],
             [
              "not",
@@ -5683,7 +5710,7 @@
       },
       {
        "t": "p",
-       "html": "Most are masculine, and those in <i>-t, -acht, -áil</i> mostly feminine: <i>an léamh</i> reading, <i>an t-ól</i> drinking, <i>an fhoghlaim</i> learning, <i>an imirt</i> play. Its genitive often describes a noun: <i>seomra suí</i> sitting room, <i>culaith shnámha</i> swimsuit, <i>ceadúnas tiomána</i> driving licence, <i>cead pleanála</i> planning permission."
+       "html": "Most are masculine, and those in <i>-t, -acht, -áil</i>, and <i>foghlaim</i>, mostly feminine: <i>an léamh</i> reading, <i>an t-ól</i> drinking, <i>an fhoghlaim</i> learning, <i>an imirt</i> play. Its genitive often describes a noun: <i>seomra suí</i> sitting room, <i>culaith shnámha</i> swimsuit, <i>ceadúnas tiomána</i> driving licence, <i>cead pleanála</i> planning permission."
       },
       {
        "t": "h",
@@ -5788,8 +5815,7 @@
       "b1-11-l3",
       "b1-18-l3",
       "b2-10-l1",
-      "b2-10-l2",
-      "b2-10-l3"
+      "b2-10-l2"
      ],
      "blocks": [
       {
@@ -5846,7 +5872,7 @@
       {
        "t": "list",
        "items": [
-        "<i>A</i> + vowel: no change: <i>uisce a ól, arán a ithe, an scéal a insint</i>.",
+        "<i>A</i> + vowel: no change: <i>uisce a ól, arán a ithe, an scéal a insint</i>. After <i>chun, le, gan, as</i> it is <i>bheith</i> without <i>a</i>: <i>gan bheith déanach</i>.",
         "The pronouns are <i>mé, thú, é, í, sinn</i> or <i>muid, sibh, iad</i>: <i>Ba mhaith liom thú a fheiceáil.</i>",
         "Time and place come after: <i>an obair a chríochnú inniu</i>.",
         "The object keeps its ordinary form, not the genitive: <i>an fhuinneog a dhúnadh</i>, also after <i>tar éis, chun, i ndiaidh</i>: <i>tar éis an fhuinneog a dhúnadh</i>.",
@@ -5946,13 +5972,13 @@
          "I managed to get it."
         ],
         [
-         "dare, be afraid",
+         "be afraid",
          "tá eagla ar",
          "Tá eagla orm dul ann.",
          "I'm afraid to go there."
         ],
         [
-         "ready, able, worth",
+         "ready, willing, worth",
          "réidh, sásta, is fiú",
          "Is fiú é a fheiceáil.",
          "It is worth seeing."
@@ -5998,6 +6024,48 @@
          "cuir iallach ar, tabhair ar",
          "Thug sí orm é a rá.",
          "She made me say it."
+        ],
+        [
+         "persuade",
+         "áitigh ar",
+         "D'áitigh sé orm fanacht.",
+         "He persuaded me to stay."
+        ],
+        [
+         "beg",
+         "impigh ar",
+         "D'impigh siad air gan dul.",
+         "They begged him not to go."
+        ],
+        [
+         "order",
+         "ordaigh do",
+         "D'ordaigh an chúirt dó íoc.",
+         "The court ordered him to pay."
+        ],
+        [
+         "forbid",
+         "cuir cosc ar",
+         "Cuireadh cosc orthu iascach ann.",
+         "They were forbidden to fish there."
+        ],
+        [
+         "refuse",
+         "diúltaigh",
+         "Dhiúltaigh sé labhairt.",
+         "He refused to speak."
+        ],
+        [
+         "agree",
+         "toiligh",
+         "Thoiligh sí é a dhéanamh.",
+         "She agreed to do it."
+        ],
+        [
+         "fail",
+         "theip ar",
+         "Theip orthu teacht ar réiteach.",
+         "They failed to reach a solution."
         ],
         [
          "begin",
@@ -6070,7 +6138,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Do</i> + person, then the infinitive."
+       "html": "<i>Do</i> + person, then the infinitive. After <i>ba mhaith le</i> and <i>b'fhearr le</i> there is no <i>do</i>."
       },
       {
        "t": "table",
@@ -6088,8 +6156,12 @@
          "before we left"
         ],
         [
-         "Ba mhaith léi Seán a theacht.",
-         "She would like Seán to come."
+         "Ba mhaith liom tú a theacht liom.",
+         "I would like you to come with me."
+        ],
+        [
+         "B'fhearr liom Seán a bheith anseo.",
+         "I would prefer Seán to be here."
         ],
         [
          "Ba mhaith liom go dtiocfadh Seán.",
@@ -6486,8 +6558,7 @@
       "a2-12-l1",
       "a2-12-l2",
       "a2-12-l3",
-      "b2-11-l1",
-      "b2-11-l2"
+      "b2-11-l1"
      ],
      "blocks": [
       {
@@ -6751,8 +6822,8 @@
         ],
         [
          "still going on",
-         "Tá mé anseo le bliain.",
-         "I have been here for a year."
+         "Tá mé anseo le bliain. Tá sé imithe le mí.",
+         "I have been here for a year. He has been gone for a month."
         ]
        ]
       },
@@ -6862,6 +6933,9 @@
         "<i>Tá mé ite mo dhinnéar</i> is wrong. <i>Tá mo dhinnéar ite agam.</i>"
        ]
       }
+     ],
+     "aliases": [
+      "verbal-adjective"
      ]
     },
     {
@@ -7059,7 +7133,7 @@
          "má tá",
          "má bhíonn",
          "má bhí",
-         "",
+         "má bhíodh",
          "má bhíonn",
          "dá mbeadh"
         ],
@@ -7068,8 +7142,8 @@
          "mura bhfuil",
          "mura mbíonn",
          "mura raibh",
-         "",
-         "mura mbíonn",
+         "mura mbíodh",
+         "mura mbíonn, mura mbeidh",
          "mura mbeadh"
         ]
        ]
@@ -7293,7 +7367,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Tá sé fliuch.</i> \"It is wet.\" <i>Tá sé ag cur báistí.</i> \"It is raining.\" <i>Tá sé a trí a chlog.</i> \"It is three o'clock.\" <i>Tá sé deich euro.</i> \"It is ten euro.\" <i>Tá sé in am bia.</i> \"It is time for food.\""
+       "html": "<i>Tá sé fliuch.</i> \"It is wet.\" <i>Tá sé ag cur báistí.</i> \"It is raining.\" <i>Tá sé a trí a chlog.</i> \"It is three o'clock.\" <i>Cúig euro atá air.</i> \"It costs five euro.\" <i>Tá sé in am bia.</i> \"It is time for food.\""
       },
       {
        "t": "h",
@@ -7385,9 +7459,7 @@
      "lessonsLater": [
       "a2-04-l3",
       "a2-14-l2",
-      "b2-11-l1",
-      "b2-11-l2",
-      "b2-11-l3"
+      "b2-11-l2"
      ],
      "blocks": [
       {
@@ -7451,6 +7523,16 @@
          "is beag nach",
          "Is beag nach bhfuil sé críochnaithe.",
          "It is nearly finished."
+        ],
+        [
+         "is gearr go",
+         "Is gearr go mbeidh sé anseo.",
+         "He will soon be here."
+        ],
+        [
+         "ní luaithe ... ná",
+         "Ní luaithe a tháinig sé ná bhí sé imithe arís.",
+         "No sooner had he come than he was gone again."
         ]
        ]
       },
@@ -7516,9 +7598,9 @@
        ],
        "rows": [
         [
-         "lean de, lean ar",
-         "Lean sé den chaint. Lean ort.",
-         "He kept talking. Go on."
+         "lean de",
+         "Lean sé den chaint.",
+         "He kept talking."
         ],
         [
          "lean ar aghaidh",
@@ -7551,9 +7633,9 @@
          "It is improving gradually."
         ],
         [
-         "coinnigh ort",
-         "Coinnigh ort ag scríobh.",
-         "Keep writing."
+         "coinnigh ar, lean ar",
+         "Coinnigh ort ag scríobh. Lean sé air ag caint.",
+         "Keep writing. He went on talking."
         ]
        ]
       },
@@ -7636,13 +7718,13 @@
          "She became ill. It is getting dark."
         ],
         [
-         "old, wise: named quality",
+         "better, worse",
          "dul i + abstract noun",
          "Tá sé ag dul in olcas. Chuaigh cúrsaí i bhfeabhas.",
          "It is getting worse. Things improved."
         ],
         [
-         "colder, bigger and the like",
+         "longer, bigger and the like",
          "dul i + abstract noun",
          "Tá na laethanta ag dul i bhfad.",
          "The days are getting longer."
@@ -7672,7 +7754,7 @@
          "The water turned to ice."
         ],
         [
-         "dress, habit, use",
+         "get used to",
          "téigh i dtaithí ar",
          "Chuaigh mé i dtaithí ar an obair.",
          "I got used to the work."
@@ -7802,7 +7884,8 @@
       "a2-13-l3",
       "a2-15-l3",
       "b1-09-l3",
-      "b1-16-l2"
+      "b1-16-l2",
+      "b2-15-l4"
      ],
      "blocks": [
       {
@@ -8558,7 +8641,7 @@
              "The match was cancelled."
             ],
             [
-             "cuir siar",
+             "cuir siar, cuir ar athlá",
              "postpone",
              "Cuireadh an cruinniú siar.",
              "The meeting was postponed."
@@ -8634,6 +8717,102 @@
              "tidy",
              "Chuir mé slacht ar an seomra.",
              "I tidied the room."
+            ],
+            [
+             "cuir aithne ar",
+             "get to know",
+             "Chuir mé aithne uirthi i nDoire.",
+             "I got to know her in Derry."
+            ],
+            [
+             "cuir fios ar",
+             "send for",
+             "Cuireadh fios ar an dochtúir.",
+             "The doctor was sent for."
+            ],
+            [
+             "cuir suim i",
+             "take an interest in",
+             "Cuireann sí suim sa stair.",
+             "She takes an interest in history."
+            ],
+            [
+             "cuir feabhas ar",
+             "improve",
+             "Cuir feabhas ar do chuid Gaeilge.",
+             "Improve your Irish."
+            ],
+            [
+             "cuir cosc ar",
+             "ban",
+             "Cuireadh cosc ar thobac.",
+             "Tobacco was banned."
+            ],
+            [
+             "cuir stop le",
+             "stop",
+             "Cuireadh stop leis an obair.",
+             "The work was stopped."
+            ],
+            [
+             "cuir i láthair",
+             "present",
+             "Cuirfidh sí an clár i láthair.",
+             "She will present the programme."
+            ],
+            [
+             "cuir i gcrích",
+             "complete",
+             "Cuireadh an plean i gcrích.",
+             "The plan was carried out."
+            ],
+            [
+             "cuir i bhfeidhm",
+             "put into effect, apply",
+             "Cuireadh an dlí i bhfeidhm.",
+             "The law was put into effect."
+            ],
+            [
+             "cuir ar bun",
+             "set up",
+             "Chuir siad cumann ar bun.",
+             "They set up a club."
+            ],
+            [
+             "cuir ar fáil",
+             "provide",
+             "Cuirtear bia ar fáil.",
+             "Food is provided."
+            ],
+            [
+             "cuir an dlí ar",
+             "take to court",
+             "Chuir sé an dlí orthu.",
+             "He took them to court."
+            ],
+            [
+             "cuir faoi",
+             "settle (live)",
+             "Chuir siad fúthu i nGaillimh.",
+             "They settled in Galway."
+            ],
+            [
+             "cuir amach",
+             "vomit; issue",
+             "Chuir an leanbh amach.",
+             "The baby vomited."
+            ],
+            [
+             "cuir i gcás",
+             "suppose, for example",
+             "Cuir i gcás go dtiocfaidh sí.",
+             "Suppose that she comes."
+            ],
+            [
+             "cuir allas",
+             "sweat",
+             "Bhí mé ag cur allais.",
+             "I was sweating."
             ]
            ]
           }
@@ -8712,10 +8891,40 @@
              "He is cutting the grass."
             ],
             [
-             "bain timpiste do",
-             "have an accident",
+             "bain do",
+             "happen to",
              "Bhain timpiste dó.",
              "He had an accident."
+            ],
+            [
+             "bain leas as, tairbhe as",
+             "benefit from",
+             "Bain leas as an deis.",
+             "Make good use of the chance."
+            ],
+            [
+             "bain an bua amach",
+             "win",
+             "Bhain siad an bua amach.",
+             "They won."
+            ],
+            [
+             "bain siar as",
+             "surprise strongly",
+             "Baineadh siar asam.",
+             "I was taken aback."
+            ],
+            [
+             "bain faoi",
+             "settle, stay",
+             "Bhain sé faoi i nDoire.",
+             "He settled in Derry."
+            ],
+            [
+             "bain ó",
+             "reduce, take from",
+             "Ná bain óna cháil.",
+             "Don't take from his reputation."
             ]
            ]
           }
@@ -8816,6 +9025,24 @@
              "give to understand",
              "Thug sé le fios go raibh sé sásta.",
              "He let it be known that he was satisfied."
+            ],
+            [
+             "tabhair le tuiscint",
+             "imply",
+             "Thug sé le tuiscint go raibh sé saibhir.",
+             "He implied that he was rich."
+            ],
+            [
+             "tabhair ar láimh",
+             "hand over, surrender",
+             "Thug sé é féin ar láimh.",
+             "He gave himself up."
+            ],
+            [
+             "tabhair dúshlán (+ genitive)",
+             "challenge",
+             "Thug siad dúshlán an choiste.",
+             "They challenged the committee."
             ],
             [
              "tabhair aghaidh ar",
@@ -8964,6 +9191,36 @@
              "cater for",
              "Déanann siad freastal ar dhaoine óga.",
              "They cater for young people."
+            ],
+            [
+             "déan deifir",
+             "hurry",
+             "Déan deifir.",
+             "Hurry up."
+            ],
+            [
+             "déan machnamh ar",
+             "reflect on",
+             "Déan machnamh air.",
+             "Think it over."
+            ],
+            [
+             "déan cinneadh",
+             "make a decision",
+             "Rinneadh cinneadh inné.",
+             "A decision was made yesterday."
+            ],
+            [
+             "déan trua do",
+             "pity",
+             "Ná déan trua dom.",
+             "Don't pity me."
+            ],
+            [
+             "déan de",
+             "make of",
+             "Rinneadh oifig den teach.",
+             "The house was turned into an office."
             ]
            ]
           }
@@ -9040,6 +9297,12 @@
              "rent out",
              "Ligeadh an teach ar cíos.",
              "The house was let."
+            ],
+            [
+             "lig osna",
+             "sigh",
+             "Lig sí osna.",
+             "She sighed."
             ]
            ]
           }
@@ -9140,6 +9403,12 @@
              "come to an agreement",
              "Thángthas ar chomhaontú.",
              "An agreement was reached."
+            ],
+            [
+             "tar roimh",
+             "interrupt",
+             "Ná tar romham.",
+             "Don't interrupt me."
             ]
            ]
           }
@@ -9246,6 +9515,24 @@
              "go under; set (sun)",
              "Chuaigh an ghrian faoi.",
              "The sun set."
+            ],
+            [
+             "téigh i gcion ar",
+             "impress, influence",
+             "Chuaigh an óráid i gcion orainn.",
+             "The speech impressed us."
+            ],
+            [
+             "téigh ó smacht",
+             "get out of control",
+             "Chuaigh an tine ó smacht.",
+             "The fire got out of control."
+            ],
+            [
+             "téigh i muinín (+ genitive)",
+             "have recourse to",
+             "Chuaigh siad i muinín an dlí.",
+             "They resorted to the law."
             ]
            ]
           }
@@ -9276,8 +9563,8 @@
              "He gave up drink."
             ],
             [
-             "éirigh + adjective",
-             "become",
+             "éirigh fuar, tinn",
+             "become cold, ill",
              "D'éirigh sé fuar.",
              "It became cold."
             ],
@@ -9310,7 +9597,7 @@
          ]
         },
         {
-         "label": "faigh, tóg, gabh",
+         "label": "faigh, tóg, gabh, glac",
          "blocks": [
           {
            "t": "table",
@@ -9410,6 +9697,42 @@
              "sing a song",
              "Ghabh sé amhrán.",
              "He sang a song."
+            ],
+            [
+             "gabh seilbh ar",
+             "take possession of",
+             "Ghabh siad seilbh ar an gcaisleán.",
+             "They took possession of the castle."
+            ],
+            [
+             "gabh",
+             "arrest",
+             "Gabhadh é.",
+             "He was arrested."
+            ],
+            [
+             "tóg sos",
+             "take a break",
+             "Tóg sos.",
+             "Take a break."
+            ],
+            [
+             "glac le",
+             "accept",
+             "Ghlac sí leis an bpost.",
+             "She accepted the job."
+            ],
+            [
+             "glac páirt i",
+             "take part in",
+             "Ghlac siad páirt sa chomórtas.",
+             "They took part in the competition."
+            ],
+            [
+             "glac misneach",
+             "take courage",
+             "Glac misneach.",
+             "Take courage."
             ]
            ]
           }
@@ -9676,7 +9999,8 @@
       "a1-07-l1"
      ],
      "lessonsLater": [
-      "a2-14-l1"
+      "a2-14-l1",
+      "b2-22-l1"
      ],
      "blocks": [
       {
@@ -9791,8 +10115,8 @@
         [
          "the time, the price",
          "tá",
-         "Tá sé a trí a chlog. Tá sé cúig euro.",
-         "It is three o'clock. It is five euro."
+         "Tá sé a trí a chlog. Cúig euro atá air.",
+         "It is three o'clock. It costs five euro."
         ],
         [
          "the weather",
@@ -10256,7 +10580,7 @@
       },
       {
        "t": "p",
-       "html": "The pronoun goes with the noun right after it: <i>Is í an bhean sin an múinteoir.</i> Only <i>ní</i> puts h on <i>é, í, iad</i>."
+       "html": "The pronoun goes with the noun right after it: <i>Is í an bhean sin an múinteoir.</i> <i>Ní</i> and <i>cé</i> put h on <i>é, í, iad</i>; <i>is, an, nach</i> do not."
       },
       {
        "t": "p",
@@ -10329,7 +10653,7 @@
          "Sin é Liam."
         ],
         [
-         "Cé thusa? Cé tú féin?",
+         "Cé thusa? Cé thú féin?",
          "Who are you?",
          "Is mise Nóra."
         ],
@@ -10560,7 +10884,8 @@
      "lessonsLater": [
       "a2-13-l1",
       "a2-13-l2",
-      "b1-10-l3"
+      "b1-10-l3",
+      "b2-05-l1"
      ],
      "blocks": [
       {
@@ -10647,7 +10972,7 @@
        "items": [
         "Séimhiú on every consonant that takes it, d, t and s too: <i>ba dheas, níor thrua, ar shagart é?</i>",
         "F + vowel has fh and so <i>b', níorbh</i>: <i>b'fhéidir, níorbh fhéidir</i>. F + l or r: <i>ba fhliuch</i>.",
-        "<i>Ba</i> stays whole before <i>é, í, iad, ea</i> and before a preposition: <i>ba é, ba í, ba iad, ba ea, ba as Ciarraí í</i>. The others have bh: <i>níorbh é, arbh í? gurbh iad, níorbh ea</i>.",
+        "<i>Ba</i> stays whole before <i>é, í, iad, ea, eisean, ise</i>, before a preposition (<i>ba as Ciarraí í, ba aici a bhí sé</i>) and before adverbs of time and place (<i>ba inné a tháinig sé</i>). The others have bh: <i>níorbh é, arbh í? gurbh iad, níorbh as</i>.",
         "<i>Ba</i> never has a fada and <i>b'</i> keeps its apostrophe.",
         "Before a noun with a vowel: <i>b'iascaire é, níorbh iascaire é</i>."
        ]
@@ -11010,7 +11335,7 @@
       "a2-13-l1",
       "b1-11-l2",
       "b2-05-l1",
-      "b2-05-l2"
+      "b2-05-l3"
      ],
      "blocks": [
       {
@@ -11032,12 +11357,12 @@
          "is",
          "is",
          "ba + séimhiú",
-         "b'"
+         "b'; ba é, í, iad, ea"
         ],
         [
          "not",
          "ní",
-         "ní, ní h (é, í, iad, ea)",
+         "ní; ní hé, hí, hiad, hea",
          "níor + séimhiú",
          "níorbh"
         ],
@@ -11058,7 +11383,7 @@
         [
          "that",
          "gur",
-         "gurb",
+         "gurb; gur before nouns",
          "gur + séimhiú",
          "gurbh"
         ],
@@ -11161,11 +11486,25 @@
          "trínarbh"
         ],
         [
+         "before",
+         "sular",
+         "sularb",
+         "sular + séimhiú",
+         "sularbh"
+        ],
+        [
          "where?",
          "cá",
          "cárb",
          "cár + séimhiú",
          "cárbh"
+        ],
+        [
+         "whose?",
+         "cé leis",
+         "cé leis",
+         "cér leis",
+         "cér leis"
         ],
         [
          "who? (before é, í, iad)",
@@ -11307,9 +11646,9 @@
        "t": "list",
        "items": [
         "No séimhiú after the present forms: <i>is maith, ní maith, an maith? gur maith, nach maith</i>. Séimhiú after the past forms, also on d, t, s.",
-        "<i>Gurb, arb, darb, murab, cárb</i> come before <i>é, í, iad, ea</i>, before an adjective or adverb with a vowel (<i>gurb álainn, gurb amhlaidh, gurb anseo</i>). Before a noun with a vowel <i>gur</i> is usual: <i>gur Éireannach é</i>; so too before <i>as</i>: <i>gur as Ciarraí é</i>; but <i>cárb as</i>.",
-        "<i>Is, an, nach</i> put nothing on a vowel. <i>Ní</i> puts h on <i>é, í, iad, ea</i>, on <i>aon</i>, and on adjectives and adverbs with a vowel: <i>ní hé, ní haon ionadh é, ní hionann iad, ní hálainn, ní hanseo, ní hamhlaidh</i>.",
-        "<i>Is</i> has no future. Use <i>beidh</i>: <i>Beidh sé ina mhúinteoir.</i>",
+        "<i>Gurb</i> comes before <i>é, í, iad, ea, in</i>, adjectives with a vowel and <i>amhlaidh, annamh</i>: <i>gurb álainn, gurb amhlaidh</i>. Before a noun, a preposition or an adverb of time and place it is <i>gur</i>: <i>gur Éireannach é, gur as Ciarraí é, gur anseo a bhí sé</i>. <i>Arb, darb, murab, cárb</i> come before any vowel: <i>bean arb iriseoir a deartháir, cárb as</i>.",
+        "<i>Is, an, nach</i> put nothing on a vowel. <i>Ní</i> puts h on <i>é, í, iad, ea, in</i>, on <i>aon, amháin, ionann, iondúil, amhlaidh, annamh</i>, and in set phrases such as <i>ní heol dom, ní hacmhainn dom, ní hionadh</i>: <i>ní hé, ní haon ionadh é, ní hionann iad</i>. On other words it puts nothing: <i>ní álainn an áit í, ní anseo a bhí sé, ní Éireannach í</i>.",
+        "<i>Is</i> has no future form: <i>Is amárach a bheidh sé ann.</i> \"He will be a teacher\" is <i>Beidh sé ina mhúinteoir.</i>",
         "<i>Is</i> may be left out: <i>(Is) maith an fear! (Is) é Seán a rinne é. Ceoltóir é.</i> Never <i>ní, an, nach, ba</i>.",
         "<i>Go mba</i> is found for <i>gur</i> and <i>gurbh</i> in the past: <i>dúirt sé go mba mhaith leis</i>."
        ]
@@ -11332,6 +11671,10 @@
         [
          "mar ba ghnách",
          "as usual"
+        ],
+        [
+         "murab ionann agus",
+         "unlike"
         ],
         [
          "nuair is gá, nuair is féidir",
@@ -11426,7 +11769,8 @@
       "a2-01-l2",
       "b1-11-l2",
       "b1-17-l1",
-      "b2-05-l1"
+      "b2-05-l1",
+      "b2-20-l1"
      ],
      "blocks": [
       {
@@ -11488,7 +11832,7 @@
         ],
         [
          "Is anseo a bhí sé.",
-         "Is dóigh liom gurb anseo a bhí sé.",
+         "Is dóigh liom gur anseo a bhí sé.",
          "I think that it was here he was."
         ],
         [
@@ -11664,9 +12008,7 @@
      "lessonsLater": [
       "a2-05-l2",
       "b1-13-l2",
-      "b2-05-l1",
       "b2-05-l2",
-      "b2-05-l3",
       "b2-06-l1"
      ],
      "blocks": [
@@ -11714,8 +12056,8 @@
         [
          "past, not",
          "nár, nárbh",
-         "rud nár mhaith liom, rud nárbh fhearr a dhéanamh",
-         "a thing I didn't like; a thing better not done"
+         "rud nár mhaith liom, rud nárbh fhiú a dhéanamh",
+         "a thing I didn't like; a thing not worth doing"
         ]
        ]
       },
@@ -11761,8 +12103,13 @@
         ],
         [
          "whose ... is",
-         "bean arb iriseoir a deartháir",
-         "a woman whose brother is a journalist"
+         "fear ar múinteoir a mhac, bean arb iriseoir a deartháir",
+         "a man whose son is a teacher, a woman whose brother is a journalist"
+        ],
+        [
+         "who is from",
+         "bean arb as Corcaigh di",
+         "a woman who is from Cork"
         ],
         [
          "whose ... was",
@@ -11837,8 +12184,8 @@
          "i",
          "inar, inarb",
          "inar, inarbh",
-         "áit inar breá liom a bheith",
-         "a place in which I love to be"
+         "áit inar féidir snámh, áit inarbh fhéidir snámh",
+         "a place where you can swim, could swim"
         ],
         [
          "as",
@@ -12031,10 +12378,9 @@
      "lessons": [],
      "lessonsLater": [
       "b1-17-l3",
-      "b2-05-l3",
+      "b2-05-l1",
       "b2-07-l1",
-      "b2-07-l2",
-      "b2-07-l3"
+      "b2-07-l2"
      ],
      "blocks": [
       {
@@ -12061,7 +12407,7 @@
         ],
         [
          "past",
-         "Múinteoir ba ea í.",
+         "Múinteoir ab ea í.",
          "She was a teacher."
         ],
         [
@@ -12095,7 +12441,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Is ea</i> or <i>sea</i> answers a question that has <i>an</i> + noun or a phrase: <i>An dochtúir thú? Is ea. An inné a tháinig sé? Is ea. Ní hea.</i> In the past <i>ba ea, níorbh ea</i>. As a tag: <i>Dochtúir is ea í, nach ea?</i> In conversation <i>sea</i> also means \"right, well\": <i>Sea, tosaímis.</i>"
+       "html": "<i>Is ea</i> or <i>sea</i> answers a question that has <i>an</i> + noun or a phrase: <i>An dochtúir thú? Is ea. An inné a tháinig sé? Is ea. Ní hea.</i> In the past <i>ba ea, níorbh ea</i>. Only for what kind of person or thing: <i>Is í Treasa an rúnaí</i>, not with <i>is ea</i>. As a tag: <i>Dochtúir is ea í, nach ea?</i> In conversation <i>sea</i> also means \"right, well\": <i>Sea, tosaímis.</i>"
       },
       {
        "t": "h",
@@ -12140,6 +12486,16 @@
          "The cause of it is a lack of money."
         ],
         [
+         "past",
+         "Ba é an rud ab fhearr ná an ceol.",
+         "The best thing was the music."
+        ],
+        [
+         "is ionann",
+         "Is ionann daonlathas agus cumhacht an phobail.",
+         "Democracy is the same as the power of the people."
+        ],
+        [
          "an rud a rinne sé",
          "Is é an rud a rinne sé ná imeacht.",
          "What he did was leave."
@@ -12153,7 +12509,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Ná</i> stands before what is being named. After <i>is é an rud</i> and <i>is éard</i> it can be a noun, an infinitive or <i>go</i> + clause. Without a frame, no <i>ná</i>: <i>Is é Seán an múinteoir.</i>"
+       "html": "<i>Ná</i> stands before what is being named: a noun, an infinitive or <i>go</i> + clause. Without it is also right: <i>Is é an rud is fearr dúinn fanacht.</i> The standard has <i>é</i> with feminine nouns such as <i>fadhb, tuairim, aidhm</i> too: <i>is é an fhadhb, is é mo thuairim</i>. <i>Is í an fhadhb</i> is also common. Several: <i>is iad na ceisteanna</i>. Without a frame, no <i>ná</i>: <i>Is é Seán an múinteoir.</i>"
       },
       {
        "t": "h",
@@ -12168,8 +12524,8 @@
        ],
        "rows": [
         [
-         "is í an fhadhb ná",
-         "Is í an fhadhb atá ann ná nach bhfuil airgead againn.",
+         "is é an fhadhb ná",
+         "Is é an fhadhb atá ann ná nach bhfuil airgead againn.",
          "The problem is that we have no money."
         ],
         [
@@ -12183,8 +12539,8 @@
          "The reason I came is that I was worried."
         ],
         [
-         "is í mo thuairim",
-         "Is í mo thuairim go bhfuil an ceart aici.",
+         "is é mo thuairim",
+         "Is é mo thuairim go bhfuil an ceart aici.",
          "My opinion is that she is right."
         ],
         [
@@ -12194,7 +12550,7 @@
         ],
         [
          "an fhírinne",
-         "Is í an fhírinne go bhfuil eagla orm.",
+         "Is é an fhírinne go bhfuil eagla orm.",
          "The truth is that I am afraid."
         ]
        ]
@@ -12280,7 +12636,7 @@
        "t": "ex",
        "items": [
         {
-         "x": "Iascaire ba ea m'athair.",
+         "x": "Iascaire ab ea m'athair.",
          "en": "My father was a fisherman."
         },
         {
@@ -13012,7 +13368,8 @@
       "a2-02-l2",
       "b1-11-l1",
       "b1-11-l2",
-      "b1-11-l3"
+      "b1-11-l3",
+      "b2-20-l1"
      ],
      "blocks": [
       {
@@ -13110,7 +13467,7 @@
       },
       {
        "t": "p",
-       "html": "The <i>d'</i> of the past goes: <i>d'fhág, gur fhág</i>. In the conditional and the past habitual too: <i>d'ólfadh, go n-ólfadh</i>."
+       "html": "There is no <i>d'</i> after <i>go, gur, nach, nár</i>: <i>d'fhág, gur fhág; d'ólfadh, go n-ólfadh</i>."
       },
       {
        "t": "h",
@@ -13307,14 +13664,32 @@
          "He promised that he would help me."
         ],
         [
-         "advise, wish",
+         "claim, deny",
+         "maígh, séan",
+         "Shéan sé go raibh sé ann.",
+         "He denied that he was there."
+        ],
+        [
+         "admit, declare",
+         "admhaigh, dearbhaigh",
+         "D'admhaigh sé gur ghoid sé é.",
+         "He admitted that he stole it."
+        ],
+        [
+         "threaten, announce",
+         "bagair, fógair",
+         "D'fhógair siad go ndúnfaí an scoil.",
+         "They announced that the school would be closed."
+        ],
+        [
+         "wish",
          "ba mhaith liom",
          "Ba mhaith liom go bhfanfá.",
          "I would like you to stay."
         ],
         [
          "news, fact",
-         "an scéal, an fhírinne, an fáth",
+         "an scéal, an fhírinne",
          "an scéal gur díoladh an teach",
          "the news that the house was sold"
         ]
@@ -13588,7 +13963,7 @@
        "t": "list",
        "items": [
         "<i>A</i> + séimhiú. A vowel does not change: <i>a ólann</i>.",
-        "No séimhiú on <i>atá, a deir, a dúirt, a déarfaidh, a fuair</i> and the impersonal past: <i>a deirtear, a rugadh, a tógadh</i>.",
+        "No séimhiú on <i>atá, a deir, a dúirt, a déarfaidh, a fuair</i> and the impersonal past: <i>a deirtear, a rugadh, a tógadh</i>. But <i>a bhíothas, a chonacthas, a chualathas, a chuathas, a thángthas</i>.",
         "The past keeps its <i>d'</i>: <i>an bhean a d'imigh</i>.",
         "The verb has no joined person: <i>mise a ólann, na daoine a tháinig, sinne a rinne é</i>. In the conditional too: <i>na daoine a thiocfadh</i>."
        ]
@@ -13868,7 +14243,8 @@
       "b1-12-l3",
       "b1-13-l1",
       "b1-13-l2",
-      "b1-13-l3"
+      "b1-13-l3",
+      "b2-05-l2"
      ],
      "blocks": [
       {
@@ -14017,8 +14393,8 @@
         ],
         [
          "ó",
-         "an siopa ar cheannaigh mé ó fhear ann é",
-         "the shop where I bought it from a man"
+         "an bhean a bhfuair mé an litir uaithi",
+         "the woman I got the letter from"
         ],
         [
          "as",
@@ -14034,6 +14410,11 @@
          "faoi",
          "an rud a raibh siad ag caint faoi",
          "the thing they were talking about"
+        ],
+        [
+         "two words: ar son, i gcoinne ...",
+         "an fear ar labhair sí ar a shon",
+         "the man on whose behalf she spoke"
         ],
         [
          "not",
@@ -14085,8 +14466,8 @@
          "de",
          "dá",
          "dár",
-         "an scéal dár thug mé cuntas",
-         "the story of which I gave an account"
+         "an club dá bhfuil sí ina ball",
+         "the club she is a member of"
         ],
         [
          "ó",
@@ -14141,7 +14522,7 @@
       },
       {
        "t": "p",
-       "html": "The six irregulars keep the plain form: <i>an teach ina raibh sí, an fear lena ndeachaigh mé</i>. With <i>is</i>: <i>lenar maith, darb ainm</i>."
+       "html": "The six irregular pasts take the form with no r: <i>an teach ina raibh sí, an fear lena ndeachaigh mé</i>. With a negative the preposition stays at the end: <i>an bhean nach bhfuil mé ag obair léi</i>. With <i>is</i>: <i>lenar maith, darb ainm</i>."
       },
       {
        "t": "h",
@@ -14179,8 +14560,8 @@
          "the writer whose book I read"
         ],
         [
-         "duine nach bhfuil a fhios aige",
-         "a person who doesn't know"
+         "an fear nach bhfuil a mhac anseo",
+         "the man whose son is not here"
         ]
        ]
       },
@@ -14232,7 +14613,7 @@
          "How are you?"
         ],
         [
-         "in áit, sa chaoi",
+         "sa chaoi",
          "sa chaoi a bhfuil sé anois",
          "the way it is now"
         ],
@@ -14416,11 +14797,6 @@
          "I asked if they were satisfied."
         ],
         [
-         "Nach bhfuil sé fuar?",
-         "Ní thuigim nach bhfuil sé fuar.",
-         "I don't understand that he isn't cold."
-        ],
-        [
          "An múinteoir í?",
          "Níl a fhios agam an múinteoir í.",
          "I don't know if she is a teacher."
@@ -14558,7 +14934,7 @@
       },
       {
        "t": "p",
-       "html": "<i>fiafraigh de</i> ask, <i>níl a fhios agam</i> I don't know, <i>ní cuimhin liom</i> I don't remember, <i>ní thuigim</i> I don't understand, <i>inis dom</i> tell me, <i>níl mé cinnte</i> I'm not sure, <i>is cuma</i> it doesn't matter, <i>féach</i> see, <i>braitheann sé ar</i> it depends on, <i>n'fheadar</i> (Munster) I wonder, I don't know, <i>meas tú</i> (Connacht) do you think, <i>meastú</i> the same."
+       "html": "<i>fiafraigh de</i> ask, <i>níl a fhios agam</i> I don't know, <i>ní cuimhin liom</i> I don't remember, <i>ní thuigim</i> I don't understand, <i>inis dom</i> tell me, <i>níl mé cinnte</i> I'm not sure, <i>is cuma</i> it doesn't matter, <i>féach</i> see, <i>braitheann sé ar</i> it depends on, <i>n'fheadar</i> (Munster) I wonder, I don't know, <i>meas tú</i> (Connacht) do you think."
       },
       {
        "t": "table",
@@ -14679,8 +15055,7 @@
      "lessonsLater": [
       "b1-12-l3",
       "b2-08-l1",
-      "b2-08-l2",
-      "b2-08-l3"
+      "b2-08-l2"
      ],
      "blocks": [
       {
@@ -14719,6 +15094,12 @@
          "is, ar",
          "an té is fearr, an té ar leis é",
          "the best one, the one who owns it"
+        ],
+        [
+         "an t-aon",
+         "direct",
+         "an t-aon duine a tháinig",
+         "the only person who came"
         ],
         [
          "an duine",
@@ -14818,8 +15199,8 @@
          "That is what I said. This is what I want."
         ],
         [
-         "a (how many)",
-         "indirect",
+         "a liacht (how many)",
+         "direct",
          "a liacht duine a bhí ann",
          "so many people were there"
         ],
@@ -14828,12 +15209,18 @@
          "indirect",
          "gach scéal dá bhfuil aici",
          "every story she has"
+        ],
+        [
+         "de + a (all the)",
+         "indirect",
+         "a bhfuil d'airgead agam, a raibh de dhaoine ann",
+         "all the money I have, all the people who were there"
         ]
        ]
       },
       {
        "t": "p",
-       "html": "<i>A</i> meaning \"all that\" takes urú, <i>ar</i> + séimhiú in the regular past: <i>Chaill sé a raibh aige. Sin ar cheannaigh mé.</i> With <i>de</i> after it: <i>a bhfuil de dhaoine ann</i> all the people that are there."
+       "html": "<i>A</i> meaning \"all that\" takes urú, <i>ar</i> + séimhiú in the regular past: <i>Chaill sé a raibh aige. Sin ar cheannaigh mé.</i>"
       },
       {
        "t": "h",
@@ -14896,13 +15283,6 @@
          "however you do it"
         ],
         [
-         "why ever",
-         "cibé fáth",
-         "indirect",
-         "cibé fáth a ndearna sé é",
-         "whyever he did it"
-        ],
-        [
          "however much",
          "dá mhéad, cibé méid",
          "",
@@ -14912,7 +15292,7 @@
         [
          "whether or not",
          "cibé acu ... nó nach",
-         "",
+         "direct",
          "cibé acu a thiocfaidh sé nó nach dtiocfaidh",
          "whether he comes or not"
         ],
@@ -14943,6 +15323,14 @@
       {
        "t": "p",
        "html": "<i>Cé acu a rachaidh ann?</i> \"Which of them will go?\" <i>Cé acu is sine?</i> \"Which is older?\" <i>Cén ceann is fearr leat?</i> \"Which one do you prefer?\" <i>Cé acu teach é?</i> \"Which house is it?\""
+      },
+      {
+       "t": "h",
+       "text": "No matter, such"
+      },
+      {
+       "t": "p",
+       "html": "<i>Is cuma</i> + question word: <i>Is cuma cé a rinne é</i> it doesn't matter who did it, <i>is cuma cad a deir siad</i> no matter what they say, <i>is cuma cá bhfuil sé</i> no matter where he is. <i>A leithéid</i> such a thing: <i>Ní fhaca mé a leithéid riamh.</i> \"I never saw the like.\" <i>a leithéid de scéal</i> such a story. <i>Ceachtar den dá phlean</i> either of the two plans."
       },
       {
        "t": "h",
@@ -15052,8 +15440,7 @@
      "lessonsLater": [
       "b1-17-l1",
       "b1-17-l2",
-      "b1-17-l3",
-      "b2-07-l1"
+      "b1-17-l3"
      ],
      "blocks": [
       {
@@ -15106,7 +15493,7 @@
         [
          "several, stressed",
          "Is iadsan atá ciontach.",
-         "They are the ones to blame."
+         "It is they who are guilty."
         ]
        ]
       },
@@ -15222,7 +15609,7 @@
         [
          "not",
          "Ní hé Seán a rinne é.",
-         "Ní hanseo a bhí sé."
+         "Ní anseo a bhí sé."
         ],
         [
          "question",
@@ -15237,7 +15624,7 @@
         [
          "that",
          "Deir sí gurb é Seán a rinne é.",
-         "Deir sí gurb anseo a bhí sé."
+         "Deir sí gur anseo a bhí sé."
         ],
         [
          "that not",
@@ -15252,7 +15639,7 @@
         [
          "past",
          "Ba é Seán a rinne é.",
-         "B'anseo a bhí sé."
+         "Ba anseo a bhí sé."
         ],
         [
          "reported past",
@@ -15319,7 +15706,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Is</i> is usual, whatever the tense of the clause: <i>Is inné a tháinig sé.</i> In a past story also <i>ba</i>: <i>Ba é Seán a rinne é. Ba mhinic a bhínn ann.</i> In a would clause: <i>B'ansin a bheinn sásta.</i>"
+       "html": "<i>Is</i> is usual, whatever the tense of the clause: <i>Is inné a tháinig sé.</i> In a past story also <i>ba</i>: <i>Ba é Seán a rinne é. Ba mhinic a bhínn ann.</i>"
       },
       {
        "t": "h",
@@ -15433,7 +15820,8 @@
       "a2-04-l2",
       "b1-09-l1",
       "b1-09-l2",
-      "b1-09-l3"
+      "b1-09-l3",
+      "b2-05-l3"
      ],
      "blocks": [
       {
@@ -15670,7 +16058,7 @@
        ],
        "rows": [
         [
-         "Murach thusa, bheinn caillte.",
+         "Murach tusa, bheinn caillte.",
          "But for you, I would be lost."
         ],
         [
@@ -15874,7 +16262,8 @@
       "a2-04-l1",
       "a2-12-l3",
       "b1-18-l2",
-      "b2-12-l3"
+      "b2-10-l1",
+      "b2-12-l1"
      ],
      "blocks": [
       {
@@ -15935,7 +16324,7 @@
         ],
         [
          "by the time",
-         "faoin am a",
+         "faoin am a (or ar, indirect)",
          "direct",
          "Faoin am a tháinig mé, bhí sé dorcha.",
          "By the time I came, it was dark."
@@ -15944,7 +16333,7 @@
          "before",
          "sula, sular",
          "urú; séimhiú in the regular past",
-         "Nigh do lámha sula n-ithfidh tú.",
+         "Nigh do lámha sula n-íosfaidh tú.",
          "Wash your hands before you eat."
         ],
         [
@@ -15997,7 +16386,7 @@
          "He came in while I was eating."
         ],
         [
-         "where English has \"than when\"",
+         "than when",
          "ná nuair a",
          "direct",
          "Tá sé níos fearr ná nuair a bhí mé óg.",
@@ -16046,11 +16435,6 @@
          "subjunctive",
          "sula n-ithe sé",
          "go dtí go n-ithe sé"
-        ],
-        [
-         "is",
-         "sularb é, sular mhaith",
-         "gur, gurbh"
         ]
        ]
       },
@@ -16135,7 +16519,7 @@
          "after that"
         ],
         [
-         "an lá tar éis ar imigh sí",
+         "an lá tar éis di imeacht",
          "the day after she left"
         ]
        ]
@@ -16302,7 +16686,6 @@
       "b1-12-l2",
       "b1-18-l1",
       "b1-18-l3",
-      "b2-09-l1",
       "b2-09-l2"
      ],
      "blocks": [
@@ -16344,8 +16727,8 @@
          "Since you are here, help me."
         ],
         [
-         "ó",
-         "séimhiú, dependent negative",
+         "ó (not: ó nach)",
+         "séimhiú",
          "Ó tá tú réidh, imímis.",
          "Since you are ready, let's go."
         ],
@@ -16405,7 +16788,7 @@
          "because of the traffic"
         ],
         [
-         "toisc, de thoradh",
+         "de thoradh",
          "genitive",
          "de thoradh na hoibre sin",
          "as a result of that work"
@@ -16413,7 +16796,7 @@
         [
          "as",
          "as after as",
-         "Chaill sé a phost as a bheith déanach.",
+         "Chaill sé a phost as bheith déanach.",
          "He lost his job for being late."
         ],
         [
@@ -16429,10 +16812,16 @@
          "for the sake of peace"
         ],
         [
-         "faoi",
-         "séimhiú",
-         "faoi sin, faoi é a dhéanamh",
-         "on account of that, for doing it"
+         "a bhuí le, buíochas le",
+         "as after le",
+         "a bhuí leis na comharsana",
+         "thanks to the neighbours"
+        ],
+        [
+         "is cúis le",
+         "as after le",
+         "Is é an costas is cúis leis an moill.",
+         "The cost is the cause of the delay."
         ],
         [
          "trí",
@@ -16673,10 +17062,8 @@
       "b1-18-l1",
       "b1-18-l3",
       "b2-06-l2",
-      "b2-06-l3",
       "b2-09-l1",
-      "b2-09-l2",
-      "b2-09-l3"
+      "b2-09-l2"
      ],
      "blocks": [
       {
@@ -16753,7 +17140,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Dá</i> + séimhiú + abstract noun: <i>dá fheabhas é</i> however good it is, <i>dá laghad é</i> however small, <i>dá mhéad é</i> however big, <i>dá dhéine é</i> however hard, <i>dá shaibhre iad</i> however rich they are, <i>dá airde é</i> however high. <i>Dá fheabhas é an leabhar, ní léifidh mé arís é.</i> \"However good the book is, I won't read it again.\""
+       "html": "<i>Dá</i> + séimhiú + abstract noun: <i>dá fheabhas é</i> however good it is, <i>dá laghad é</i> however small, <i>dá mhéad é</i> however big, <i>dá dhéine é</i> however hard, <i>dá shaibhre iad</i> however rich they are, <i>dá airde é</i> however high. <i>Dá fheabhas é an leabhar, ní léifidh mé arís é.</i> \"However good the book is, I won't read it again.\" <i>Níl amhras dá laghad orm.</i> \"I have not the least doubt.\""
       },
       {
        "t": "h",
@@ -16761,7 +17148,7 @@
       },
       {
        "t": "p",
-       "html": "<i>In ainneoin</i> + genitive: <i>in ainneoin na báistí</i> in spite of the rain, <i>in ainneoin na ndeacrachtaí</i> in spite of the difficulties; <i>d'ainneoin</i> the same. <i>Ina ainneoin sin</i> in spite of that. <i>In ainneoin go raibh sé tinn</i> is also found."
+       "html": "<i>In ainneoin</i> + genitive: <i>in ainneoin na báistí</i> in spite of the rain, <i>in ainneoin a haoise</i> in spite of her age; <i>d'ainneoin</i> the same. <i>Ina ainneoin sin</i> in spite of that. <i>In ainneoin go raibh sé tinn</i> is also found."
       },
       {
        "t": "h",
@@ -16783,7 +17170,7 @@
         [
          "áfach",
          "however",
-         "second, never first: <i>Ní raibh sé ann, áfach.</i>"
+         "after the first part or at the end, never first: <i>Ní raibh sé ann, áfach.</i>"
         ],
         [
          "mar sin féin",
@@ -16791,9 +17178,14 @@
          "first or second"
         ],
         [
-         "ina dhiaidh sin féin",
+         "ina dhiaidh sin féin, ina dhiaidh sin is uile",
          "nevertheless",
          "first"
+        ],
+        [
+         "ámh",
+         "however",
+         "like áfach, in writing"
         ],
         [
          "ar a shon sin",
@@ -16824,11 +17216,19 @@
       },
       {
        "t": "h",
+       "text": "Granting a point"
+      },
+      {
+       "t": "p",
+       "html": "<i>Tuigim do chás, ach</i> I understand your position, but; <i>Tá cuid den cheart agat</i> you are partly right; <i>Admhaím go</i> I admit that; <i>Is fíor duit, ach mar sin féin</i> you are right, but even so."
+      },
+      {
+       "t": "h",
        "text": "On the one hand"
       },
       {
        "t": "p",
-       "html": "<i>Ar thaobh amháin ... ar an taobh eile</i> on the one hand, on the other. <i>Ar láimh amháin ... ar an láimh eile</i> the same. <i>Os a choinne sin</i> on the contrary, as against that. <i>I gcomparáid le</i> compared with. <i>Murab ionann is</i> unlike: <i>Murab ionann is a deirfiúr, tá sí ciúin.</i> <i>Seachas</i> rather than, apart from: <i>seachas Nóra</i>. <i>In áit, in ionad</i> + infinitive, instead of: <i>in áit fanacht sa bhaile</i>. <i>De rogha ar</i> in preference to."
+       "html": "<i>Ar thaobh amháin ... ar an taobh eile</i> on the one hand, on the other. <i>Os a choinne sin</i> on the contrary, as against that. <i>I gcomparáid le</i> compared with. <i>Murab ionann is</i> unlike: <i>Murab ionann is a deirfiúr, tá sí ciúin.</i> <i>Seachas</i> rather than, apart from: <i>seachas Nóra</i>. <i>In áit, in ionad</i> + infinitive, instead of: <i>in áit fanacht sa bhaile</i>. <i>De rogha ar</i> in preference to."
       },
       {
        "t": "h",
@@ -16878,7 +17278,7 @@
          "He changed it so that you wouldn't recognise it."
         ],
         [
-         "ró-, róbheag le",
+         "ró-",
          "Tá sé róthe le hól.",
          "It is too hot to drink."
         ],
@@ -16931,6 +17331,10 @@
         [
          "Dá luaithe is ea is fearr.",
          "The sooner the better."
+        ],
+        [
+         "Dá airde an sliabh is amhlaidh is áille an radharc.",
+         "The higher the mountain, the more beautiful the view."
         ]
        ]
       },
@@ -16948,14 +17352,6 @@
       },
       {
        "t": "h",
-       "text": "Only, at least, especially"
-      },
-      {
-       "t": "p",
-       "html": "<i>Ar a laghad</i> at least, <i>go háirithe</i> especially, <i>thar aon rud eile</i> above all, <i>fiú amháin</i> even, <i>go fiú</i> even, <i>dá laghad</i> however little. <i>Níl amhras dá laghad orm.</i> \"I have not the least doubt.\""
-      },
-      {
-       "t": "h",
        "text": "Examples"
       },
       {
@@ -16970,8 +17366,8 @@
          "en": "The house is small. It is comfortable, however."
         },
         {
-         "x": "In ainneoin gach rud, tá súil agam.",
-         "en": "In spite of everything, I have hope."
+         "x": "In ainneoin na ndeacrachtaí, níor éirigh siad as.",
+         "en": "In spite of the difficulties, they didn't give up."
         },
         {
          "x": "Bhí an oiread sin torainn ann nár chuala mé thú.",
@@ -17309,7 +17705,7 @@
          "en": "I thought that she was in London."
         },
         {
-         "x": "Bhí a fhios agam go bhfaighfeadh duine éigin é.",
+         "x": "Bhí a fhios agam go bhfaigheadh duine éigin é.",
          "en": "I knew that somebody would find it."
         },
         {
@@ -17447,8 +17843,7 @@
        "items": [
         "A question or negative has the same order: only the particle comes in front. The verb never moves.",
         "<i>Tá</i>, subject, then how or where: <i>Tá an tae te. Tá Seán sa bhaile.</i>",
-        "<i>Tá ... ag</i>: the thing is the subject: <i>Tá carr nua ag mo dheirfiúr.</i>",
-        "The subject follows the verb at once: only <i>freisin, féin, sin</i> can come with it."
+        "<i>Tá ... ag</i>: the thing is the subject: <i>Tá carr nua ag mo dheirfiúr.</i>"
        ]
       },
       {
@@ -17506,7 +17901,7 @@
       },
       {
        "t": "p",
-       "html": "Straight after the verb is right too when nothing short follows: <i>Chonaic mé é. Chonaic mé é ag an gcluiche.</i> Before <i>ag</i> + verbal noun or an adjective that describes it, the pronoun comes first: <i>Chonaic mé í ag siúl. D'fhág sé oscailte é.</i>"
+       "html": "Straight after the verb is right too when nothing short follows: <i>Chonaic mé é. Chonaic mé é ag an gcluiche.</i> Before <i>ag</i> + verbal noun the pronoun comes first: <i>Chonaic mé í ag siúl.</i>"
       },
       {
        "t": "h",
@@ -17621,7 +18016,7 @@
       },
       {
        "t": "p",
-       "html": "Noun, adjective, <i>seo, sin, eile</i>: <i>an teach mór sin</i>, <i>an fear óg eile</i>. Numbers and possessives first: <i>trí theach mhóra, mo theach nua</i>. A few adjectives go in front and join: <i>seanfhear, drochlá, dea-scéal, nuachóirithe</i>."
+       "html": "Noun, adjective, <i>seo, sin, eile</i>: <i>an teach mór sin</i>, <i>an fear óg eile</i>. Numbers and possessives first: <i>trí theach mhóra, mo theach nua</i>. A few adjectives go in front and join: <i>seanfhear</i> old man, <i>drochlá</i> bad day, <i>dea-scéal</i> good news."
       },
       {
        "t": "h",
@@ -17645,7 +18040,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Tháinig Nóra agus Liam.</i> With a pronoun: <i>Chuaigh mé féin agus Nóra ann</i>; <i>Tá mise agus tusa ann.</i> Two verbs: <i>D'éirigh sé agus chuaigh sé amach.</i> The subject may be said once: <i>D'éirigh sé agus d'imigh.</i>"
+       "html": "<i>Tháinig Nóra agus Liam.</i> With a pronoun: <i>Chuaigh mé féin agus Nóra ann.</i> Two verbs: <i>D'éirigh sé agus chuaigh sé amach.</i> The subject may be said once: <i>D'éirigh sé agus d'imigh.</i>"
       },
       {
        "t": "h",
@@ -17692,8 +18087,6 @@
        "t": "list",
        "items": [
         "<i>Mé ólaim tae</i> is wrong. <i>Ólaim tae.</i>",
-        "<i>Chuir mé é sa mhála inné</i> is less usual than <i>Chuir mé sa mhála inné é.</i>",
-        "<i>I gcónaí mé ag obair</i> is wrong. <i>Bím ag obair i gcónaí.</i>",
         "<i>Níl agam é ach</i> is wrong. With <i>ach</i> the pronoun comes first: <i>Níl agam ach é.</i>"
        ]
       }
@@ -17771,7 +18164,7 @@
        ],
        "rows": [
         [
-         "present, future, conditional",
+         "present, future, conditional, past habitual",
          "ní + séimhiú",
          "nach + urú",
          "nach + urú",
@@ -17814,7 +18207,7 @@
         ],
         [
          "command",
-         "ná + h",
+         "ná, h before a vowel",
          "",
          "gan + infinitive",
          ""
@@ -17831,13 +18224,6 @@
          "mura + urú, murar",
          "",
          "",
-         ""
-        ],
-        [
-         "before",
-         "",
-         "",
-         "sula, sular",
          ""
         ]
        ]
@@ -18020,7 +18406,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Aon</i> takes séimhiú, except on d, t, s: <i>aon fhear, aon cheist; aon duine, aon teach, aon siopa</i>. It puts t- on a masculine noun only in <i>an t-aon</i>. After <i>ar bith</i> nothing changes."
+       "html": "<i>Aon</i> takes séimhiú, except on d, t, s: <i>aon fhear, aon cheist; aon duine, aon teach, aon siopa</i>. After <i>ar bith</i> nothing changes."
       },
       {
        "t": "h",
@@ -18085,7 +18471,7 @@
       },
       {
        "t": "p",
-       "html": "<i>Gan</i> + noun: without, with séimhiú except on d, t, s, f: <i>gan mhaith, gan chead, gan airgead, gan dabht, gan fáth</i>. <i>Gan</i> + infinitive: <i>gan dul, gan é a dhéanamh</i>. <i>Gan ach</i> with only: <i>gan ach euro aige</i>."
+       "html": "<i>Gan</i> + noun: without, with séimhiú except on d, t, s, f: <i>gan mhaith, gan chead, gan airgead, gan dabht, gan fáth</i> (but <i>gan fhios</i>). None when an adjective or the like follows the noun: <i>gan cúis mhaith</i>. <i>Gan</i> + infinitive: <i>gan dul, gan é a dhéanamh</i>. <i>Gan ach</i> with only: <i>gan ach euro aige</i>."
       },
       {
        "t": "h",
@@ -18117,7 +18503,7 @@
       },
       {
        "t": "p",
-       "html": "<i>neamh-</i> (<i>neamhspleách</i> independent), <i>mí-</i> (<i>mí-ionraic</i> dishonest, <i>míshásta</i> dissatisfied), <i>do-</i> (<i>dodhéanta</i> impossible), <i>éa-, an-</i> in a few words (<i>éagóir</i> injustice, <i>anfhocal</i> is not used for this). <i>Ní mór</i> and <i>ní foláir</i> look negative and mean \"must\"."
+       "html": "<i>Neamh-, mí-, do-, éa-</i> in front of a word: <i>neamhspleách</i> independent, <i>míshásta</i> dissatisfied, <i>dodhéanta</i> impossible, <i>éagóir</i> injustice. <i>Ní mór</i> and <i>ní foláir</i> look negative and mean \"must\"."
       },
       {
        "t": "h",
@@ -18155,7 +18541,7 @@
          "en": "He left without saying goodbye."
         },
         {
-         "x": "Ná habair é sin le héinne eile.",
+         "x": "Ná habair é sin le haon duine eile.",
          "en": "Don't say that to anyone else."
         }
        ]
@@ -18167,7 +18553,7 @@
       {
        "t": "list",
        "items": [
-        "<i>Níl mé ní ólaim</i> is wrong. <i>Ní ólaim.</i>",
+        "<i>Ní d'ól mé, níor d'ól mé</i> are wrong. <i>Níor ól mé.</i>",
         "<i>Tá rud ar bith agam</i> is not \"I have nothing\". <i>Níl rud ar bith agam.</i>",
         "<i>Ná caithfidh tú</i> is wrong for \"you must not\". <i>Níl cead agat.</i> For \"you need not\": <i>Ní gá duit.</i>",
         "<i>Amháin bhí Nóra ann</i> is wrong. <i>Ní raibh ann ach Nóra.</i>"

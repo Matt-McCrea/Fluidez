@@ -225,7 +225,7 @@ window.Desk = (function () {
     }).catch(function () { D.toast('That recording could not be loaded.'); return false; });
   };
   function playBuf(buf, rate) {
-    if (!player) player = new Audio(); var url = URL.createObjectURL(new Blob([buf], { type: 'audio/mpeg' }));
+    if (!player) player = new Audio(); var h = new Uint8Array(buf, 0, 2), url = URL.createObjectURL(new Blob([buf], { type: h[0] === 255 && (h[1] & 0xF6) === 0xF0 ? 'audio/aac' : 'audio/mpeg' }));
     return new Promise(function (ok) {
       player.onended = function () { URL.revokeObjectURL(url); ok(true); }; player.onerror = function () { URL.revokeObjectURL(url); ok(false); }; player.onpause = function () { if (!player.ended) ok(false); };
       player.src = url; player.playbackRate = rate || 1; var p = player.play(); if (p && p.catch) p.catch(function () { ok(false); });

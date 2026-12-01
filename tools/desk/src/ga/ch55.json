@@ -1,0 +1,861 @@
+{
+ "id": "b2-09",
+ "band": "B2",
+ "n": 9,
+ "title": "Even so: concession, cause and result",
+ "goal": "Argue a point: admit, object, give causes and draw conclusions.",
+ "canDo": [
+  "admit a point and still disagree",
+  "say so ... that and in such a way that",
+  "give causes and results in several ways",
+  "write a short essay with a clear line",
+  "answer an argument politely"
+ ],
+ "lessons": [
+  {
+   "id": "b2-09-l1",
+   "title": "Although, in spite of, even if",
+   "canDo": "admit a point and still disagree",
+   "intro": "Although is cé with go, nach, gur or nár and the dependent form of the verb. Even if is fiú má for a real condition and fiú dá for an unreal one.",
+   "words": [
+    {"x": "dearcadh (m)", "en": "outlook, view"},
+    {"x": "seasamh (m)", "en": "stance, standing"},
+    {"x": "conspóid (f)", "en": "controversy"},
+    {"x": "cointinn (f)", "en": "contention"},
+    {"x": "prionsabal (m)", "en": "principle"},
+    {"x": "réasún (m)", "en": "reason"},
+    {"x": "loighic (f, gen. loighce)", "en": "logic"},
+    {"x": "teoiric (f)", "en": "theory"},
+    {"x": "coincheap (m, gen. coincheapa)", "en": "concept"},
+    {"x": "smaointeoireacht (f)", "en": "thinking"},
+    {"x": "amhras (m)", "en": "doubt"},
+    {"x": "drogall (m)", "en": "reluctance"},
+    {"x": "géilleadh (m, gen. géillte)", "en": "concession, yielding"},
+    {"x": "freasúra (m)", "en": "opposition (in politics)"},
+    {"x": "conspóideach", "en": "controversial"},
+    {"x": "réasúnta", "en": "reasonable"},
+    {"x": "áiféiseach", "en": "ridiculous"},
+    {"x": "claonta", "en": "biased"},
+    {"x": "gan amhras", "en": "without doubt"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Although: cé go"},
+    {"t": "table", "head": ["Form", "Example", "English"], "rows": [
+     ["cé go", "cé go bhfuil sé daor", "although it is dear"],
+     ["cé nach", "cé nach bhfuil sé daor", "although it isn't dear"],
+     ["cé go + future", "cé go mbeidh sé ann", "although he will be there"],
+     ["cé gur", "cé gur tháinig sí", "although she came"],
+     ["cé nár", "cé nár tháinig sí", "although she didn't come"],
+     ["cé go, cé nach, six irregular verbs", "cé go ndeachaigh sí, cé nach ndúirt sé é", "although she went, although he didn't say it"],
+     ["copula: cé gur (gurb + vowel), cé nach", "cé gur bocht an áit í", "although it is a poor place"],
+     ["copula past and conditional: cé gur, cé nár + séimhiú", "cé gur mhaith liom fanacht", "although I would like to stay"],
+     ["cé gurbh, cé nárbh + vowel or f", "cé gurbh fhearr liom fanacht", "although I would rather stay"]
+    ], "targetCols": [1]},
+    {"t": "p", "html": "The tense is the one you would use without <i>cé go</i>. The other half of the sentence has no <i>ach</i>."},
+    {"t": "p", "html": "<b>Bíodh go</b>, <b>bíodh is go</b>, <b>in ainneoin go</b> and <b>ainneoin go</b> go with the same forms. <i>Bíodh is go</i> is mostly written: <i>bíodh is go raibh sé tinn</i> (although he was ill). <b>Tar éis go</b> also means although, never after: <i>Tháinig sé, tar éis go raibh sé tinn</i>."},
+    {"t": "h", "text": "In spite of + noun"},
+    {"t": "p", "html": "<b>In ainneoin</b> and <b>d'ainneoin</b> take the genitive."},
+    {"t": "list", "items": [
+     "<i>in ainneoin na stoirme</i>: in spite of the storm",
+     "<i>in ainneoin an bhrú</i>: in spite of the pressure",
+     "<i>d'ainneoin na fearthainne</i>: in spite of the rain",
+     "<i>ina ainneoin sin</i>: in spite of that"
+    ]},
+    {"t": "h", "text": "Even if, however good, without"},
+    {"t": "list", "items": [
+     "<i>Fiú má tá sé daor, ceannóidh siad é.</i>: Even if it's dear, they'll buy it.",
+     "<i>Fiú mura mbeidh sé anseo, tosóimid.</i>: Even if he isn't here, we'll start.",
+     "<i>Fiú dá mbeadh an t-airgead agam, ní cheannóinn é.</i>: Even if I had the money, I wouldn't buy it.",
+     "<i>Má tá sé daor féin, is fiú é.</i>: Even if it's dear, it's worth it.",
+     "<i>Más beag féin é, is linn é.</i>: Even if it's small, it's ours.",
+     "<i>Dá fheabhas an plean, níl sé foirfe.</i>: However good the plan is, it isn't perfect.",
+     "<i>Dá laghad é, tá sé úsáideach.</i>: However small it is, it's useful.",
+     "<i>Tháinig sé gan cuireadh a fháil.</i>: He came without getting an invitation."
+    ]},
+    {"t": "h", "text": "Joining two sentences"},
+    {"t": "table", "head": ["Irish", "English", "Place"], "rows": [
+     ["mar sin féin", "even so", "first"],
+     ["ina dhiaidh sin is uile", "nevertheless", "first"],
+     ["ar a shon sin", "for all that", "first"],
+     ["os a choinne sin", "on the other hand", "first"],
+     ["áfach, ámh", "however", "after the first phrase or at the end, with commas"],
+     ["ach an oiread", "either (after a negative)", "last"]
+    ], "targetCols": [0]},
+    {"t": "h", "text": "Admitting a point"},
+    {"t": "list", "items": [
+     "<i>Tuigim do chás, ach ...</i>: I understand your case, but ...",
+     "<i>Tá cuid den cheart agat.</i>: You're partly right.",
+     "<i>Admhaím go bhfuil sé daor.</i>: I admit that it's dear.",
+     "<i>Cinnte, tá sé daor, ach ...</i>: Certainly it's dear, but ...",
+     "<i>Is fíor duit, ach mar sin féin ...</i>: What you say is true, but even so ..."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Cé gur plean conspóideach é, vótáil siad ar a shon.", "en": "Although it's a controversial plan, they voted for it."},
+     {"x": "Bhí drogall orm labhairt, cé nach raibh amhras ar bith orm.", "en": "I was reluctant to speak, although I had no doubt at all."},
+     {"x": "Fiú dá mbeadh an tuairisc claonta, ba cheart dúinn í a léamh.", "en": "Even if the report were biased, we should read it."},
+     {"x": "Tá loighic sa mhéid a deir sé. Ní aontaím leis, áfach.", "en": "There is logic in what he says. I don't agree with him, however."},
+     {"x": "Is prionsabal bunúsach é, agus ní ghéillfidh siad, dá laghad an costas.", "en": "It's a basic principle, and they won't give way however small the cost."},
+     {"x": "Níor athraigh an freasúra a sheasamh ach an oiread.", "en": "The opposition didn't change its stance either."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Cé go bhfuil sé daor, ach ceannóidh mé é</i> is wrong. Leave out ach: <i>Cé go bhfuil sé daor, ceannóidh mé é.</i><br><i>Cé tá sé tinn</i> is wrong: <i>cé go bhfuil sé tinn</i>.<br><i>Áfach, níl sé fíor</i> is wrong: <i>Níl sé fíor, áfach.</i>"}
+   ],
+   "rules": [
+    "cé go, cé nach; regular past cé gur, cé nár; no ach after it",
+    "in ainneoin, d'ainneoin + genitive: in ainneoin na stoirme",
+    "fiú má + present or past; fiú dá + conditional",
+    "má ... féin: even if. Dá fheabhas é: however good it is.",
+    "áfach is never first: Níl sé fíor, áfach."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "Although it's dear, I'll buy it.", "options": ["Cé go bhfuil sé daor, ach ceannóidh mé é.", "Cé go bhfuil sé daor, ceannóidh mé é.", "Cé tá sé daor, ceannóidh mé é go fóill."], "answer": 1, "why": "Cé go with bhfuil, and no ach."},
+     {"q": "Although she didn't come, she rang.", "options": ["Cé nár tháinig sí, ghlaoigh sí.", "Cé nach tháinig sí, ghlaoigh sí.", "Cé gur níor tháinig sí, ghlaoigh sí."], "answer": 0, "why": "Although ... not in the regular past is cé nár."},
+     {"q": "in spite of the storm", "options": ["in ainneoin an stoirm", "in ainneoin den stoirm", "in ainneoin na stoirme"], "answer": 2, "why": "In ainneoin takes the genitive."},
+     {"q": "Even if I had the money, I wouldn't buy it.", "options": ["Fiú má tá an t-airgead agam, ní cheannóinn é.", "Fiú dá mbeadh an t-airgead agam, ní cheannóinn é.", "Fiú dá bhfuil an t-airgead agam, ní cheannóidh mé é."], "answer": 1, "why": "Not real: fiú dá with the conditional."},
+     {"q": "However, he hasn't got the money.", "options": ["Áfach, níl an t-airgead aige.", "Ach áfach, níl an t-airgead aige.", "Níl an t-airgead aige, áfach."], "answer": 2, "why": "Áfach is never first."},
+     {"q": "Although I would rather stay, I'll go home.", "options": ["Cé gurbh fhearr liom fanacht, rachaidh mé abhaile.", "Cé b'fhearr liom fanacht, rachaidh mé abhaile.", "Cé go b'fhearr liom fanacht, rachaidh mé abhaile."], "answer": 0, "why": "B'fhearr becomes gurbh fhearr after cé."},
+     {"q": "However good the plan is, it isn't perfect.", "options": ["Dá maith an plean, níl sé foirfe.", "Dá fheabhas an plean, níl sé foirfe.", "Dá fheabhas tá an plean, níl sé foirfe."], "answer": 1, "why": "Dá + the noun feabhas, and no verb."},
+     {"q": "Even if it's dear, it's worth it.", "options": ["Má daor féin tá sé, is fiú é.", "Féin má tá sé daor, is fiú é.", "Má tá sé daor féin, is fiú é."], "answer": 2, "why": "Féin comes at the end of the if half."},
+     {"q": "Your friend is partly right, but you don't agree with her. What do you say?", "options": ["Tá cuid den cheart agat, ach ní aontaím leat.", "Tá tú ceart i gcuid, ach ní aontaím leat.", "Tá cuid an cheart leat, ach ní aontaím leat."], "answer": 0, "why": "To be right is tá an ceart ag; partly: cuid den cheart."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "Use the word in brackets in the right form where there is one.", "items": [
+     {"q": "Cé ___ raibh sé tinn, tháinig sé.", "x": "go", "en": "Although he was ill, he came.", "why": "Raibh takes go."},
+     {"q": "Cé ___ fhoghlaim sí Gaeilge ar scoil, tá sí líofa.", "x": "nár", "en": "Although she didn't learn Irish at school, she is fluent.", "why": "A negative regular past: nár."},
+     {"q": "Cé ___ ndeachaigh mé ann, chuala mé an scéal ar fad.", "x": "nach", "en": "Although I didn't go there, I heard the whole story.", "why": "Ndeachaigh is irregular: nach, not nár."},
+     {"q": "Cé ___ maith an smaoineamh é, níl sé foirfe.", "x": "gur", "en": "Although it's a good idea, it isn't perfect.", "why": "The copula after cé is gur."},
+     {"q": "In ainneoin na ___, d'aontaigh siad. (conspóid)", "x": "conspóide", "en": "In spite of the controversy, they agreed.", "why": "The genitive after in ainneoin."},
+     {"q": "D'ainneoin an ___, d'fhan sí socair. (brú)", "x": "bhrú", "en": "In spite of the pressure, she stayed calm.", "why": "A masculine genitive after an: séimhiú."},
+     {"q": "Fiú ___ mbeadh am agam, ní rachainn ann.", "x": "dá", "en": "Even if I had time, I wouldn't go.", "why": "Dá goes with the conditional."},
+     {"q": "Fiú ___ tá an ceart aige, ba cheart dó éisteacht.", "x": "má", "en": "Even if he's right, he should listen.", "why": "Má goes with tá."},
+     {"q": "Dá ___ an teach, díolfar é. (daor)", "x": "dhaoire", "en": "However dear the house is, it will be sold.", "why": "Dá + séimhiú + daoire."},
+     {"q": "D'imigh sé ___ slán a fhágáil.", "x": "gan", "en": "He left without saying goodbye.", "why": "Without doing something is gan."}
+    ]},
+    {"kind": "order", "title": "Put the words in order", "items": [
+     {"en": "Although the house is old, it's warm.", "x": "Cé go bhfuil an teach sean, tá sé te.", "why": "Cé go bhfuil, then a main clause with no ach."},
+     {"en": "In spite of the rain, they played the match.", "x": "In ainneoin na fearthainne, d'imir siad an cluiche.", "why": "Na fearthainne is genitive."},
+     {"en": "Even if I had a car, I would walk to school.", "x": "Fiú dá mbeadh carr agam, shiúlfainn ar scoil.", "why": "Fiú dá and two conditionals."},
+     {"en": "Even so, we should listen to them.", "x": "Mar sin féin, ba cheart dúinn éisteacht leo.", "why": "Mar sin féin comes first."},
+     {"en": "I admit that this theory isn't reasonable.", "x": "Admhaím nach bhfuil an teoiric seo réasúnta.", "why": "Admhaím goes with go or nach."},
+     {"en": "He didn't change his outlook either.", "x": "Níor athraigh seisean a dhearcadh ach an oiread.", "why": "Either, after a negative, is ach an oiread."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "dearcadh", "en": "outlook"},
+     {"x": "seasamh", "en": "stance"},
+     {"x": "cointinn", "en": "contention"},
+     {"x": "loighic", "en": "logic"},
+     {"x": "coincheap", "en": "concept"},
+     {"x": "drogall", "en": "reluctance"},
+     {"x": "géilleadh", "en": "concession"},
+     {"x": "áiféiseach", "en": "ridiculous"}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "Although I have doubts, I'll support them.", "x": "Cé go bhfuil amhras orm, tacóidh mé leo.", "alts": ["Tacóidh mé leo, cé go bhfuil amhras orm.", "Bíodh is go bhfuil amhras orm, tacóidh mé leo.", "Cé go bhfuil amhras orm, tabharfaidh mé tacaíocht dóibh."], "why": "Doubt is on you: amhras orm."},
+     {"en": "Although he didn't say it, he was angry.", "x": "Cé nach ndúirt sé é, bhí fearg air.", "alts": ["Bhí fearg air, cé nach ndúirt sé é.", "Cé nach ndúirt sé é, bhí sé feargach.", "Bíodh is nach ndúirt sé é, bhí fearg air."], "why": "Cé nach with ndúirt."},
+     {"en": "In spite of the controversy, they agreed with the plan.", "x": "In ainneoin na conspóide, d'aontaigh siad leis an bplean.", "alts": ["D'ainneoin na conspóide, d'aontaigh siad leis an bplean.", "In ainneoin na conspóide, d'aontaigh siad leis an phlean.", "D'aontaigh siad leis an bplean in ainneoin na conspóide.", "D'aontaigh siad leis an bplean d'ainneoin na conspóide.", "In ainneoin na conspóide, d'aontaíodar leis an bplean."], "why": "Conspóid becomes conspóide."},
+     {"en": "Even if the factory closes, we'll stay here.", "x": "Fiú má dhúnann an mhonarcha, fanfaimid anseo.", "alts": ["Fiú má dhúnann an mhonarcha, fanfaidh muid anseo.", "Fiú má dhúntar an mhonarcha, fanfaimid anseo.", "Fiú má dhúntar an mhonarcha, fanfaidh muid anseo.", "Má dhúnann an mhonarcha féin, fanfaimid anseo.", "Fanfaimid anseo fiú má dhúnann an mhonarcha.", "Fanfaidh muid anseo fiú má dhúnann an mhonarcha."], "why": "Real: fiú má with the present."},
+     {"en": "Even if I were rich, I wouldn't leave this place.", "x": "Fiú dá mbeinn saibhir, ní fhágfainn an áit seo.", "alts": ["Ní fhágfainn an áit seo fiú dá mbeinn saibhir.", "Fiú dá mbeinn saibhir, ní fhágfainn an áit."], "why": "Not real: fiú dá with the conditional."},
+     {"en": "The other side isn't satisfied, however.", "x": "Níl an taobh eile sásta, áfach.", "alts": ["Níl an taobh eile, áfach, sásta.", "Níl an taobh eile sásta, ámh."], "why": "Áfach after the first phrase or at the end."},
+     {"en": "Even so, I understand your case.", "x": "Mar sin féin, tuigim do chás.", "alts": ["Tuigim do chás mar sin féin.", "Mar sin féin, tuigim bhur gcás.", "Ina dhiaidh sin is uile, tuigim do chás.", "Ar a shon sin, tuigim do chás."], "why": "Even so: mar sin féin."},
+     {"en": "I don't agree with them either.", "x": "Ní aontaím leo ach an oiread.", "alts": ["Ní aontaím leosan ach an oiread.", "Ní aontaímse leo ach an oiread.", "Ní thagaim leo ach an oiread.", "Níl mé ag aontú leo ach an oiread."], "why": "Either, after a negative, is ach an oiread."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-09-l2",
+   "title": "So that, so much that, because of",
+   "canDo": "give causes and results in several ways",
+   "intro": "Result and cause each have a form for a verb (chomh daor sin nach, toisc go) and a form for a noun (de bharr na stoirme).",
+   "words": [
+    {"x": "impleacht (f)", "en": "implication"},
+    {"x": "iarmhairt (f, gen. iarmharta)", "en": "consequence"},
+    {"x": "spreagadh (m, gen. spreagtha)", "en": "stimulus, encouragement"},
+    {"x": "bunchúis (f)", "en": "root cause"},
+    {"x": "cúinse (m)", "en": "circumstance"},
+    {"x": "fachtóir (m, gen. fachtóra)", "en": "factor"},
+    {"x": "géarchéim (f)", "en": "crisis"},
+    {"x": "géarchéim tithíochta (f)", "en": "housing crisis"},
+    {"x": "ganntanas (m)", "en": "shortage"},
+    {"x": "soláthar (m)", "en": "supply"},
+    {"x": "athrú aeráide (m)", "en": "climate change"},
+    {"x": "méadú (m, gen. méadaithe)", "en": "increase"},
+    {"x": "laghdú (m, gen. laghdaithe)", "en": "decrease"},
+    {"x": "srian (m)", "en": "restraint, curb"},
+    {"x": "maolú (m, gen. maolaithe)", "en": "easing, reduction"},
+    {"x": "teannas (m)", "en": "tension"},
+    {"x": "brú tráchta (m)", "en": "traffic congestion"},
+    {"x": "truailliú (m, gen. truaillithe)", "en": "pollution"},
+    {"x": "ar an ábhar sin", "en": "for that reason"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "So ... that"},
+    {"t": "table", "head": ["Form", "Example", "English"], "rows": [
+     ["chomh + adjective + sin + go, nach, gur, nár", "Bhí sé chomh tuirseach sin gur thit sé ina chodladh.", "He was so tired that he fell asleep."],
+     ["", "Tá an teach chomh daor sin nach gceannóidh aon duine é.", "The house is so dear that nobody will buy it."],
+     ["an oiread sin + genitive + go", "Bhí an oiread sin daoine ann go raibh orainn seasamh.", "There were so many people there that we had to stand."],
+     ["a leithéid de + noun + go", "Bhí a leithéid de ghaoth ann gur dúnadh an droichead.", "There was such a wind that the bridge was closed."]
+    ], "targetCols": [1]},
+    {"t": "h", "text": "So that: ionas go, sa chaoi go, i dtreo go"},
+    {"t": "p", "html": "All three mean so that. For a result use the tense you need. For a purpose use the future, or the conditional when the main verb is in the past. The negative is <b>ionas nach</b>."},
+    {"t": "list", "items": [
+     "<i>Labhair go hard ionas go gcloisfidh siad thú.</i>: Speak up so that they'll hear you.",
+     "<i>Labhair sé go hard ionas go gcloisfidís é.</i>: He spoke up so that they would hear him.",
+     "<i>Scríobh sí síos é ionas nach ndéanfadh sí dearmad air.</i>: She wrote it down so that she wouldn't forget it.",
+     "<i>Bhí an geata dúnta, sa chaoi nach raibh aon duine in ann dul isteach.</i>: The gate was closed, so that nobody could go in."
+    ]},
+    {"t": "p", "html": "<b>Ar eagla go</b> (in case, for fear that) goes with the conditional: <i>Tóg cóta leat ar eagla go mbeadh sé fuar</i> (Take a coat in case it's cold)."},
+    {"t": "h", "text": "Because + verb"},
+    {"t": "table", "head": ["Irish", "Place", "Example", "English"], "rows": [
+     ["mar", "second half only", "D'fhan mé mar bhí sé fliuch.", "I stayed because it was wet."],
+     ["toisc go, de bhrí go", "first or second", "Toisc go raibh sé fliuch, d'fhan mé.", "Because it was wet, I stayed."],
+     ["ós rud é go", "first or second", "Ós rud é go bhfuil tú anseo, suigh síos.", "Since you're here, sit down."],
+     ["ó + ordinary verb, ó nach", "first or second", "Ó bhí sé déanach, d'imigh mé.", "Since it was late, I left."]
+    ], "targetCols": [0, 2]},
+    {"t": "h", "text": "Because of + noun"},
+    {"t": "table", "head": ["Irish", "Case", "Example", "English"], "rows": [
+     ["de bharr", "genitive", "de bharr na stoirme", "as a result of the storm"],
+     ["toisc", "genitive", "toisc na moille", "because of the delay"],
+     ["de dheasca (bad effects)", "genitive", "de dheasca na tuile", "because of the flood"],
+     ["mar gheall ar, i ngeall ar", "dative", "mar gheall ar an gcostas", "because of the cost"],
+     ["a bhuí le", "dative", "a bhuí leis na comharsana", "thanks to the neighbours"]
+    ], "targetCols": [0, 2]},
+    {"t": "h", "text": "Cause and effect"},
+    {"t": "list", "items": [
+     "<i>Cad is cúis leis?</i>: What causes it?",
+     "<i>Is é an costas is cúis leis an moill.</i>: The cost is the cause of the delay.",
+     "<i>an fáth a bhfuil sé déanach</i>: the reason why he's late",
+     "<i>Bhí sé de thoradh air sin gur dúnadh an scoil.</i>: The result of that was that the school was closed.",
+     "<i>Tháinig as sin go raibh ganntanas uisce ann.</i>: It followed that there was a shortage of water.",
+     "<i>dá bhrí sin, mar sin</i>: therefore, so",
+     "<i>dá bharr sin</i>: as a result of that",
+     "<i>ar an ábhar sin</i>: for that reason"
+    ]},
+    {"t": "p", "html": "After <i>dá bhrí sin</i>, <i>dá bharr sin</i> and <i>ar an ábhar sin</i> there is an ordinary verb and no <i>go</i>: <i>Dá bhrí sin, dúnadh an scoil.</i>"},
+    {"t": "h", "text": "As things change"},
+    {"t": "list", "items": [
+     "<i>De réir mar a chuaigh na blianta thart, d'athraigh an baile.</i>: As the years went by, the town changed.",
+     "<i>De réir mar a éiríonn na tithe níos daoire, imíonn na daoine óga.</i>: As the houses get dearer, the young people leave.",
+     "<i>Fad is a bheidh scoil againn, fanfaidh na teaghlaigh.</i>: As long as we have a school, the families will stay."
+    ]},
+    {"t": "ex", "items": [
+     {"x": "Is é an brú tráchta an fachtóir is tábhachtaí.", "en": "The traffic congestion is the most important factor."},
+     {"x": "Tá an teannas chomh mór sin nach labhraíonn siad le chéile.", "en": "The tension is so great that they don't speak to one another."},
+     {"x": "De bharr an laghdaithe sa soláthar, tá méadú ar na praghsanna.", "en": "Because of the decrease in supply, prices have gone up."},
+     {"x": "Cuireadh srian le húsáid an uisce ionas nach mbeadh ganntanas ann.", "en": "The use of water was restricted so that there wouldn't be a shortage."},
+     {"x": "Is mór an spreagadh é, ach beidh iarmhairtí leis.", "en": "It's a great encouragement, but there will be consequences."}
+    ]},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Bhí sé so tuirseach</i> is wrong: <i>Bhí sé chomh tuirseach sin</i>.<br><i>chomh tuirseach sin go thit sé</i> is wrong. The regular past takes gur: <i>gur thit sé</i>.<br><i>an fáth tá sé déanach</i> is wrong: <i>an fáth a bhfuil sé déanach</i>."}
+   ],
+   "rules": [
+    "chomh + adjective + sin + go, nach, gur, nár",
+    "an oiread sin + genitive + go: an oiread sin daoine go",
+    "ionas go: future, or conditional after a past verb; ar eagla go + conditional",
+    "de bharr, toisc, de dheasca + genitive; a bhuí le, mar gheall ar + dative",
+    "X is cúis le Y: X causes Y. No go after dá bhrí sin."
+   ],
+   "sets": [
+    {"kind": "choose", "title": "Which one is right?", "items": [
+     {"q": "He was so tired that he fell asleep.", "options": ["Bhí sé chomh tuirseach sin go thit sé ina chodladh.", "Bhí sé chomh tuirseach sin a thit sé ina chodladh.", "Bhí sé chomh tuirseach sin gur thit sé ina chodladh."], "answer": 2, "why": "The regular past takes gur."},
+     {"q": "as a result of the storm", "options": ["de bharr na stoirme", "de bharr an stoirm", "de bharr leis an stoirm"], "answer": 0, "why": "De bharr takes the genitive."},
+     {"q": "the reason why he's late", "options": ["an fáth tá sé déanach", "an fáth a bhfuil sé déanach", "an fáth go bhfuil sé déanach"], "answer": 1, "why": "An fáth takes the indirect relative."},
+     {"q": "Speak up so that they'll hear you.", "options": ["Labhair go hard ionas a chloisfidh siad thú.", "Labhair go hard ionas go gcloisfidh siad thú.", "Labhair go hard ionas siad a chloisteáil thú."], "answer": 1, "why": "Ionas go with the future."},
+     {"q": "The bus was full. For that reason, we walked.", "options": ["Ar an ábhar sin go shiúlamar.", "Ar an ábhar sin gur shiúlamar.", "Ar an ábhar sin, shiúlamar."], "answer": 2, "why": "An ordinary verb, with no go."},
+     {"q": "There was so much noise that I didn't sleep.", "options": ["Bhí an oiread sin torainn ann nár chodail mé.", "Bhí chomh torann sin ann nár chodail mé.", "Bhí an oiread sin torann ann níor chodail mé."], "answer": 0, "why": "An oiread sin with the genitive torainn, then nár."},
+     {"q": "What causes the delay?", "options": ["Cad is cúis don mhoill?", "Cad é cúis den mhoill?", "Cad is cúis leis an moill?"], "answer": 2, "why": "To be the cause of is cúis le."},
+     {"q": "Take a coat in case it's cold.", "options": ["Tóg cóta leat ar eagla má tá sé fuar.", "Tóg cóta leat ar eagla go mbeadh sé fuar.", "Tóg cóta leat ar eagla a bheith sé fuar."], "answer": 1, "why": "Ar eagla go with the conditional."},
+     {"q": "Your neighbours helped you and your house is safe. What do you say?", "options": ["Tá an teach slán, a bhuí leis na comharsana.", "Tá an teach slán, de dheasca na gcomharsan.", "Tá an teach slán, a bhuí do na comharsana."], "answer": 0, "why": "Thanks to is a bhuí le. De dheasca is for bad effects."}
+    ]},
+    {"kind": "gap", "title": "The missing word", "help": "Use the word in brackets in the right form where there is one.", "items": [
+     {"q": "Bhí an fharraige chomh garbh sin ___ fhan na báid sa chuan.", "x": "gur", "en": "The sea was so rough that the boats stayed in the harbour.", "why": "The regular past: gur."},
+     {"q": "Tá an cíos chomh hard sin ___ bhfuil aon duine óg ag fanacht.", "x": "nach", "en": "The rent is so high that no young person is staying.", "why": "That ... not, before bhfuil: nach."},
+     {"q": "Bhí an oiread sin ___ ann go raibh orm imeacht. (torann)", "x": "torainn", "en": "There was so much noise that I had to leave.", "why": "An oiread sin takes the genitive."},
+     {"q": "De bharr an ___, tá praghsanna ag ardú. (ganntanas)", "x": "ghanntanais", "en": "Because of the shortage, prices are rising.", "why": "The genitive after an: séimhiú and -ais."},
+     {"q": "Dhún an siopa de dheasca na ___. (géarchéim)", "x": "géarchéime", "en": "The shop closed because of the crisis.", "why": "The genitive of a feminine noun."},
+     {"q": "Scríobh síos é ionas ___ ndéanfaidh tú dearmad air.", "x": "nach", "en": "Write it down so that you won't forget it.", "why": "So that ... not: ionas nach."},
+     {"q": "Tá an halla oscailte arís, a bhuí ___ na saorálaithe.", "x": "leis", "en": "The hall is open again, thanks to the volunteers.", "why": "A bhuí le; le becomes leis before na."},
+     {"q": "Is é an brú tráchta is ___ leis an truailliú.", "x": "cúis", "en": "The traffic congestion is the cause of the pollution.", "why": "X is cúis le Y."},
+     {"q": "De réir mar a ___ na blianta thart, d'athraigh a dhearcadh. (téigh)", "x": "chuaigh", "en": "As the years went by, his outlook changed.", "why": "De réir mar a takes the ordinary past."},
+     {"q": "Ní dúirt mé tada ar eagla go ___ fearg uirthi. (bí)", "x": "mbeadh", "en": "I said nothing in case she would be angry.", "why": "Ar eagla go with the conditional."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "de bharr", "en": "as a result of"},
+     {"x": "de dheasca", "en": "because of (something bad)"},
+     {"x": "a bhuí le", "en": "thanks to"},
+     {"x": "ionas nach", "en": "so that ... not"},
+     {"x": "ar eagla go", "en": "in case"},
+     {"x": "de réir mar a", "en": "as (more and more)"},
+     {"x": "fad is a", "en": "as long as"},
+     {"x": "dá bhrí sin", "en": "therefore"}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "impleacht", "en": "implication"},
+     {"x": "iarmhairt", "en": "consequence"},
+     {"x": "bunchúis", "en": "root cause"},
+     {"x": "cúinse", "en": "circumstance"},
+     {"x": "spreagadh", "en": "encouragement"},
+     {"x": "soláthar", "en": "supply"},
+     {"x": "maolú", "en": "easing"},
+     {"x": "teannas", "en": "tension"}
+    ]},
+    {"kind": "type", "title": "Say it in Irish", "items": [
+     {"en": "The house was so dear that nobody bought it.", "x": "Bhí an teach chomh daor sin nár cheannaigh aon duine é.", "alts": ["Bhí an teach chomh daor sin nár cheannaigh duine ar bith é."], "why": "Chomh daor sin, then nár."},
+     {"en": "Because of the housing crisis, young people are leaving.", "x": "De bharr na géarchéime tithíochta, tá daoine óga ag imeacht.", "alts": ["Tá daoine óga ag imeacht de bharr na géarchéime tithíochta.", "De dheasca na géarchéime tithíochta, tá daoine óga ag imeacht.", "Tá daoine óga ag imeacht de dheasca na géarchéime tithíochta.", "Mar gheall ar an ngéarchéim tithíochta, tá daoine óga ag imeacht.", "Tá daoine óga ag imeacht mar gheall ar an ngéarchéim tithíochta.", "I ngeall ar an ngéarchéim tithíochta, tá daoine óga ag imeacht.", "Toisc na géarchéime tithíochta, tá daoine óga ag imeacht.", "De bharr na géarchéime tithíochta, tá na daoine óga ag imeacht.", "Mar gheall ar an ghéarchéim tithíochta, tá daoine óga ag imeacht."], "why": "De bharr and the genitive."},
+     {"en": "The cost is the cause of the delay.", "x": "Is é an costas is cúis leis an moill.", "alts": ["Is é an costas is cúis leis an mhoill.", "An costas is cúis leis an moill.", "Is é an costas cúis na moille."], "why": "Is cúis le."},
+     {"en": "That's the reason why I came.", "x": "Sin é an fáth ar tháinig mé.", "alts": ["Sin an fáth ar tháinig mé.", "Is é sin an fáth ar tháinig mé.", "Sin é an chúis ar tháinig mé.", "Sin an chúis ar tháinig mé.", "Sin é an fáth a dtáinig mé."], "why": "An fáth and the indirect relative."},
+     {"en": "He spoke slowly so that we would understand him.", "x": "Labhair sé go mall ionas go dtuigfimis é.", "alts": ["Labhair sé go mall ionas go dtuigfeadh muid é.", "Labhair sé go mall sa chaoi go dtuigfimis é.", "Labhair sé go mall i dtreo go dtuigfimis é.", "Labhair sé go mall sa chaoi go dtuigfeadh muid é."], "why": "A past verb, so the conditional."},
+     {"en": "Since you're here, help me.", "x": "Ó tá tú anseo, cabhraigh liom.", "alts": ["Ós rud é go bhfuil tú anseo, cabhraigh liom.", "Ó tá tú anseo, cuidigh liom.", "Ós rud é go bhfuil tú anseo, cuidigh liom.", "Ó tá sibh anseo, cabhraígí liom.", "Ó tá tú anseo, tabhair cabhair dom.", "Ó tá tú anseo, tabhair lámh dom.", "Toisc go bhfuil tú anseo, cabhraigh liom.", "Ó tharla go bhfuil tú anseo, cabhraigh liom."], "why": "Ó with an ordinary verb, or ós rud é go."},
+     {"en": "Thanks to the volunteers, the library is still open.", "x": "A bhuí leis na saorálaithe, tá an leabharlann fós oscailte.", "alts": ["A bhuí leis na saorálaithe, tá an leabharlann oscailte fós.", "A bhuí leis na saorálaithe, tá an leabharlann fós ar oscailt.", "A bhuí leis na saorálaithe, tá an leabharlann ar oscailt fós.", "A bhuí leis na saorálaithe, tá an leabharlann oscailte go fóill.", "Tá an leabharlann fós oscailte, a bhuí leis na saorálaithe.", "Tá an leabharlann oscailte fós, a bhuí leis na saorálaithe.", "Tá an leabharlann fós ar oscailt, a bhuí leis na saorálaithe.", "A bhuí leis na hoibrithe deonacha, tá an leabharlann fós oscailte."], "why": "A bhuí le."},
+     {"en": "As the years went by, the town changed.", "x": "De réir mar a chuaigh na blianta thart, d'athraigh an baile.", "alts": ["D'athraigh an baile de réir mar a chuaigh na blianta thart.", "De réir mar a bhí na blianta ag dul thart, d'athraigh an baile.", "De réir mar a chuaigh na blianta thart, bhí an baile ag athrú.", "De réir mar a chuaigh na blianta thar bráid, d'athraigh an baile."], "why": "De réir mar a and the past."}
+    ]}
+   ]
+  },
+  {
+   "id": "b2-09-l3",
+   "title": "Writing an essay",
+   "canDo": "write a short essay with a clear line",
+   "intro": "An essay of four paragraphs: the question, one side with an example, the other side, and what you think yourself.",
+   "words": [
+    {"x": "machnamh (m)", "en": "reflection"},
+    {"x": "áiteamh (m)", "en": "argument, persuasion"},
+    {"x": "séanadh (m, gen. séanta)", "en": "denial"},
+    {"x": "léiriú (m, gen. léirithe)", "en": "illustration, production"},
+    {"x": "conclúid (f)", "en": "conclusion"},
+    {"x": "tátal (m)", "en": "inference"},
+    {"x": "polasaí (m)", "en": "policy"},
+    {"x": "teorainn luais (f)", "en": "speed limit"},
+    {"x": "teach saoire (m)", "en": "holiday home"},
+    {"x": "turasóireacht inbhuanaithe (f)", "en": "sustainable tourism"},
+    {"x": "dramhaíl (f, gen. dramhaíola)", "en": "waste"},
+    {"x": "athchúrsáil (f)", "en": "recycling"},
+    {"x": "astaíocht (f)", "en": "emission"},
+    {"x": "inbhuanaithe", "en": "sustainable"},
+    {"x": "dosheachanta", "en": "unavoidable"},
+    {"x": "suntasach", "en": "significant"},
+    {"x": "bunúsach", "en": "basic"},
+    {"x": "práinneach", "en": "urgent"},
+    {"x": "tríd is tríd", "en": "all in all"},
+    {"x": "cuir san áireamh", "en": "to take into account"}
+   ],
+   "blocks": [
+    {"t": "h", "text": "Opening"},
+    {"t": "list", "items": [
+     "<i>Is minic a deirtear go ...</i>: It is often said that ...",
+     "<i>Is ceist chasta í seo.</i>: This is a complicated question.",
+     "<i>Tá an cheist seo á plé le fada.</i>: This question has been discussed for a long time.",
+     "<i>San aiste seo, féachfaidh mé ar ...</i>: In this essay I will look at ..."
+    ]},
+    {"t": "h", "text": "For and against"},
+    {"t": "list", "items": [
+     "<i>Is é an buntáiste is mó a bhaineann le turasóireacht ná ...</i>: The greatest advantage of tourism is ...",
+     "<i>Is í an argóint is láidre ar son an phlean ná ...</i>: The strongest argument for the plan is ...",
+     "<i>Níl aon amhras ach go ...</i>: There is no doubt that ...",
+     "<i>Ach tá taobh eile ar an scéal.</i>: But there is another side to it.",
+     "<i>Deir lucht a cháinte go ...</i>: Its critics say that ...",
+     "<i>Ní féidir a shéanadh go ...</i>: It can't be denied that ..."
+    ]},
+    {"t": "h", "text": "Weighing and closing"},
+    {"t": "list", "items": [
+     "<i>Tá cuid mhór den fhírinne ansin.</i>: There is a lot of truth in that.",
+     "<i>Braitheann sé ar an áit.</i>: It depends on the place.",
+     "<i>Tá sé níos casta ná sin.</i>: It is more complicated than that.",
+     "<i>Tríd is tríd</i>: all in all",
+     "<i>Nuair a chuirtear gach rud san áireamh</i>: when everything is taken into account",
+     "<i>Is é mo bharúil féin go ...</i>: My own opinion is that ...",
+     "<i>Is léir, mar sin, go ...</i>: It is clear, then, that ..."
+    ]},
+    {"t": "h", "text": "Verbs of argument, all with go or nach"},
+    {"t": "table", "head": ["Verb", "English", "Autonomous", "English"], "rows": [
+     ["maíonn sé go", "he claims that", "deirtear go", "it is said that"],
+     ["áitíonn sé go", "he argues that", "ceaptar go", "it is thought that"],
+     ["séanann sé go", "he denies that", "meastar go", "it is estimated that"],
+     ["admhaíonn sé go", "he admits that", "moltar go", "it is recommended that"],
+     ["léiríonn sé go", "it shows that", "léirítear go", "it is shown that"],
+     ["cruthaíonn sé go", "it proves that", "cruthaíodh go", "it was proved that"],
+     ["tugann sé le tuiscint go", "he gives to understand that", "tugadh le tuiscint go", "it was implied that"]
+    ], "targetCols": [0, 2]},
+    {"t": "h", "text": "Housing, roads, solutions"},
+    {"t": "list", "items": [
+     "<i>réiteach na faidhbe</i>: the solution to the problem",
+     "<i>céim a ghlacadh</i>: to take a step",
+     "<i>deireadh a chur leis an truailliú</i>: to put an end to the pollution",
+     "<i>srian a chur le tithe saoire</i>: to limit holiday homes",
+     "<i>an teorainn luais a ísliú</i>: to lower the speed limit",
+     "<i>cead pleanála a fháil</i>: to get planning permission"
+    ]},
+    {"t": "h", "text": "Three kinds of sentence for every paragraph"},
+    {"t": "p", "html": "Use one sentence with something put first, one with <i>dá</i>, and one with a cause in the genitive."},
+    {"t": "ex", "items": [
+     {"x": "Is sa gheimhreadh a fheictear an fhadhb.", "en": "It is in winter that the problem is seen."},
+     {"x": "Dá mbeadh líon na dtithe saoire níos lú, bheadh níos mó páistí sa scoil.", "en": "If the number of holiday homes were smaller, there would be more children in the school."},
+     {"x": "De bharr na n-astaíochtaí, tá an t-athrú seo práinneach.", "en": "Because of the emissions, this change is urgent."},
+     {"x": "Moltar go n-ísleofaí an teorainn luais.", "en": "It is recommended that the speed limit be lowered."},
+     {"x": "Dá ndéanfaimis níos mó athchúrsála, bheadh níos lú dramhaíola ann.", "en": "If we did more recycling, there would be less waste."},
+     {"x": "Tar éis mórán machnaimh, is é an tátal a bhainim as an scéal ná go bhfuil an t-athrú dosheachanta.", "en": "After much reflection, the inference I draw from it is that the change is unavoidable."}
+    ]},
+    {"t": "p", "html": "Don't use <i>i mo thuairim</i> in every line, or a list of nouns with no verb."},
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ní féidir a shéanadh tá fadhb ann</i> is wrong: <i>Ní féidir a shéanadh go bhfuil fadhb ann.</i><br><i>Ag an deireadh den lá</i> is English. Say <i>tríd is tríd</i>.<br><i>réiteach don fhadhb</i> is wrong: <i>réiteach na faidhbe</i> or <i>réiteach ar an bhfadhb</i>."}
+   ],
+   "rules": [
+    "Is minic a deirtear go; Ní féidir a shéanadh go; Níl aon amhras ach go",
+    "Tríd is tríd; Nuair a chuirtear gach rud san áireamh",
+    "Verbs of argument take go or nach: Léiríonn an tuarascáil go ...",
+    "réiteach na faidhbe; deireadh a chur le; céim a ghlacadh"
+   ],
+   "sets": [
+    {"kind": "gap", "title": "Phrases for an essay", "help": "Use the word in brackets in the right form where there is one.", "items": [
+     {"q": "Is minic a ___ go bhfuil na bailte beaga ag fáil bháis. (abair)", "x": "deirtear", "en": "It is often said that the small towns are dying.", "why": "The autonomous present of abair."},
+     {"q": "Ní féidir a ___ go bhfuil fadhb ann. (séan)", "x": "shéanadh", "en": "It can't be denied that there is a problem.", "why": "A + verbal noun, with séimhiú."},
+     {"q": "Nuair a chuirtear gach rud san ___, tá an plean réasúnta.", "x": "áireamh", "en": "When everything is taken into account, the plan is reasonable.", "why": "To take into account: cuir san áireamh."},
+     {"q": "Braitheann sé ___ an áit.", "x": "ar", "en": "It depends on the place.", "why": "To depend on: braith ar."},
+     {"q": "Caithfimid teacht ar réiteach na ___. (fadhb)", "x": "faidhbe", "en": "We must find the solution to the problem.", "why": "The genitive of fadhb."},
+     {"q": "Ba cheart deireadh a chur ___ an truailliú.", "x": "leis", "en": "The pollution should be brought to an end.", "why": "To put an end to: deireadh a chur le."},
+     {"q": "Ach tá taobh eile ___ an scéal.", "x": "ar", "en": "But there is another side to it.", "why": "Another side to: taobh eile ar."},
+     {"q": "___ is tríd, is polasaí maith é.", "x": "Tríd", "en": "All in all, it's a good policy.", "why": "All in all: tríd is tríd."}
+    ]},
+    {"kind": "type", "title": "Sentences to translate", "items": [
+     {"en": "There is no doubt that the question is urgent.", "x": "Níl aon amhras ach go bhfuil an cheist práinneach.", "alts": ["Níl aon amhras go bhfuil an cheist práinneach.", "Níl amhras ar bith ach go bhfuil an cheist práinneach.", "Níl aon amhras ach gur ceist phráinneach í.", "Gan amhras, tá an cheist práinneach."], "why": "No doubt that: níl aon amhras ach go."},
+     {"en": "It can't be denied that the holiday homes create jobs.", "x": "Ní féidir a shéanadh go gcruthaíonn na tithe saoire postanna.", "alts": ["Ní féidir a shéanadh go gcruthaíonn tithe saoire postanna.", "Ní féidir a shéanadh go gcruthaíonn na tithe saoire poist.", "Ní féidir a shéanadh go gcruthaíonn na tithe saoire jabanna."], "why": "Denying takes go: go gcruthaíonn."},
+     {"en": "It is often said that young people don't read.", "x": "Is minic a deirtear nach léann daoine óga.", "alts": ["Is minic a deirtear nach léann na daoine óga.", "Deirtear go minic nach léann daoine óga.", "Is minic a deirtear nach mbíonn daoine óga ag léamh.", "Deirtear go minic nach léann na daoine óga.", "Is minic a deirtear nach léann an t-aos óg."], "why": "It is often said: is minic a deirtear."},
+     {"en": "The report shows that there is a shortage of houses.", "x": "Léiríonn an tuarascáil go bhfuil ganntanas tithe ann.", "alts": ["Taispeánann an tuarascáil go bhfuil ganntanas tithe ann.", "Léiríonn an tuairisc go bhfuil ganntanas tithe ann.", "Léirítear sa tuarascáil go bhfuil ganntanas tithe ann."], "why": "There is, with no place after it, needs ann."},
+     {"en": "It is thought that the changes are unavoidable.", "x": "Ceaptar go bhfuil na hathruithe dosheachanta.", "alts": ["Meastar go bhfuil na hathruithe dosheachanta.", "Síltear go bhfuil na hathruithe dosheachanta.", "Creidtear go bhfuil na hathruithe dosheachanta."], "why": "Ceaptar go."},
+     {"en": "The solution to the problem is simple.", "x": "Tá réiteach na faidhbe simplí.", "alts": ["Tá an réiteach ar an bhfadhb simplí.", "Tá an réiteach ar an fhadhb simplí.", "Is simplí é réiteach na faidhbe."], "why": "Réiteach has no an of its own."},
+     {"en": "The speed limit should be lowered.", "x": "Ba cheart an teorainn luais a ísliú.", "alts": ["Ba chóir an teorainn luais a ísliú.", "Ba cheart an teorainn luais a laghdú.", "Ba chóir an teorainn luais a laghdú."], "why": "Teorainn is feminine, but t never changes after an."},
+     {"en": "All in all, the policy is reasonable.", "x": "Tríd is tríd, tá an polasaí réasúnta.", "alts": ["Tríd is tríd, is polasaí réasúnta é.", "Tá an polasaí réasúnta tríd is tríd."], "why": "All in all: tríd is tríd."}
+    ]},
+    {"kind": "fix", "title": "An essay to correct", "help": "Cars in the middle of the town. One mistake in each line.", "items": [
+     {"bad": "Is minic a deirtear go tá an iomarca carranna i lár an bhaile.", "x": "Is minic a deirtear go bhfuil an iomarca carranna i lár an bhaile.", "en": "It is often said that there are too many cars in the middle of the town.", "why": "Tá becomes bhfuil after go."},
+     {"bad": "Tá an ceist seo á plé le fada.", "x": "Tá an cheist seo á plé le fada.", "en": "This question has been discussed for a long time.", "why": "Ceist is feminine: an cheist."},
+     {"bad": "Is í an buntáiste is mó a bhainfeadh le sráid gan charranna ná an ciúnas.", "x": "Is é an buntáiste is mó a bhainfeadh le sráid gan charranna ná an ciúnas.", "en": "The greatest advantage of a street without cars would be the quiet.", "why": "Buntáiste is masculine: is é."},
+     {"bad": "Shiúlfadh na páistí ar scoil má bheadh an tsráid sábháilte.", "x": "Shiúlfadh na páistí ar scoil dá mbeadh an tsráid sábháilte.", "en": "The children would walk to school if the street were safe.", "why": "The conditional takes dá, with urú."},
+     {"bad": "Lena chois sin, bheadh an aer níos glaine.", "x": "Lena chois sin, bheadh an t-aer níos glaine.", "en": "Besides, the air would be cleaner.", "why": "Aer is masculine and begins with a vowel: an t-aer."},
+     {"bad": "Ach tá taobh eile ar an scéil.", "x": "Ach tá taobh eile ar an scéal.", "en": "But there is another side to it.", "why": "No genitive after ar."},
+     {"bad": "Tá eagla ar úinéirí na siopa go gcaillfidís custaiméirí.", "x": "Tá eagla ar úinéirí na siopaí go gcaillfidís custaiméirí.", "en": "The owners of the shops are afraid that they would lose customers.", "why": "Of the shops: na siopaí, a strong plural."},
+     {"bad": "Tá daoine ann atá carr ag teastáil uathu gach lá.", "x": "Tá daoine ann a bhfuil carr ag teastáil uathu gach lá.", "alts": ["Tá daoine ann a mbíonn carr ag teastáil uathu gach lá."], "en": "There are people who need a car every day.", "why": "Uathu goes back to daoine, so the relative is indirect."},
+     {"bad": "Tagann trí céad duine isteach ina gcarranna gach maidin.", "x": "Tagann trí chéad duine isteach ina gcarranna gach maidin.", "en": "Three hundred people come in in their cars every morning.", "why": "Trí puts séimhiú on céad."},
+     {"bad": "Agus níl aon bhus ann ar Dé Domhnaigh.", "x": "Agus níl aon bhus ann Dé Domhnaigh.", "alts": ["Agus níl aon bhus ann ar an Domhnach."], "en": "And there is no bus on Sunday.", "why": "No ar before Dé."},
+     {"bad": "Áfach, d'fhéadfadh an chomhairle bus nua a chur ar fáil.", "x": "D'fhéadfadh an chomhairle bus nua a chur ar fáil, áfach.", "alts": ["D'fhéadfadh an chomhairle, áfach, bus nua a chur ar fáil.", "Mar sin féin, d'fhéadfadh an chomhairle bus nua a chur ar fáil."], "en": "However, the council could provide a new bus.", "why": "Áfach is never first."},
+     {"bad": "Tríd is tríd, is iad na daoine óige is mó a bhainfeadh taitneamh as an athrú.", "x": "Tríd is tríd, is iad na daoine óga is mó a bhainfeadh taitneamh as an athrú.", "en": "All in all, it is the young people who would most enjoy the change.", "why": "The plural of óg is óga."}
+    ]},
+    {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
+     {"bad": "Ceapaim is plean maith é.", "x": "Ceapaim gur plean maith é.", "en": "I think it's a good plan.", "why": "That it is, with a noun: gur."},
+     {"bad": "Is dóigh liom tá an ceart aici.", "x": "Is dóigh liom go bhfuil an ceart aici.", "en": "I think she's right.", "why": "Irish never leaves out go."},
+     {"bad": "Tá súil agam gur rinne siad an rud ceart.", "x": "Tá súil agam go ndearna siad an rud ceart.", "en": "I hope they did the right thing.", "why": "Rinne becomes go ndearna."},
+     {"bad": "Bhí slua mór os comhair an teach.", "x": "Bhí slua mór os comhair an tí.", "en": "There was a big crowd in front of the house.", "why": "Os comhair takes the genitive."},
+     {"bad": "Níor labhair sé i rith an cruinniú.", "x": "Níor labhair sé i rith an chruinnithe.", "en": "He didn't speak during the meeting.", "why": "The genitive of cruinniú after i rith."},
+     {"bad": "Dá bhfuil an t-airgead agam, cheannóinn bád.", "x": "Dá mbeadh an t-airgead agam, cheannóinn bád.", "en": "If I had the money, I would buy a boat.", "why": "Dá takes the conditional."},
+     {"bad": "Má bheidh am agam amárach, glaofaidh mé ort.", "x": "Má bhíonn am agam amárach, glaofaidh mé ort.", "alts": ["Má tá am agam amárach, glaofaidh mé ort."], "en": "If I have time tomorrow, I'll ring you.", "why": "No future after má."},
+     {"bad": "Tá siad ag obair ar son an pobal.", "x": "Tá siad ag obair ar son an phobail.", "en": "They are working for the community.", "why": "Ar son takes the genitive."},
+     {"bad": "Rachainn ann dá mbeinn cuireadh agam.", "x": "Rachainn ann dá mbeadh cuireadh agam.", "en": "I would go if I had an invitation.", "why": "The invitation is the subject: dá mbeadh cuireadh agam."},
+     {"bad": "Tá an t-aistear fada. Áfach, is fiú é.", "x": "Tá an t-aistear fada. Is fiú é, áfach.", "alts": ["Tá an t-aistear fada. Mar sin féin, is fiú é."], "en": "The journey is long. It's worth it, however.", "why": "Áfach is never first."}
+    ]},
+    {"kind": "personal", "title": "Both sides", "items": [
+     {"prompt": "Choose one question: cars in towns, holiday homes or cheap flights. Write five or six sentences: one side, the other side, a cause, and what you think yourself.", "checks": [
+      {"label": "At least five sentences", "type": "minSentences", "n": 5},
+      {"label": "Admit something or object: cé go, mar sin féin, áfach, fiú, admhaím", "type": "regex", "pattern": "cé (go|nach|gur|nár)|bíodh|mar sin féin|áfach|fiú|admhaím|tuigim|ainneoin|taobh eile"},
+      {"label": "A cause or a result", "type": "regex", "pattern": "de bharr|toisc|mar gheall|ngeall ar|dheasca|cúis|chomh [^.]* sin|an oiread sin|ionas|dá bhrí sin|ábhar sin|a bhuí"},
+      {"label": "What you think yourself", "type": "regex", "pattern": "is dóigh liom|ceapaim|sílim|creidim|dar liom|mo bharúil|thuairim|is fearr liom|aontaím|tríd is tríd"}
+     ], "model": "Tá an iomarca carranna i lár an bhaile seo. Deir lucht na siopaí nach mbeadh custaiméirí ann gan iad, agus tuigim a gcás. Mar sin féin, tá an trácht chomh dona sin nach siúlann aon duine ann. De bharr an truaillithe, dúntar na fuinneoga fiú sa samhradh. Tríd is tríd, is dóigh liom gur cheart sráid amháin a thabhairt ar ais do na daoine."}
+    ]}
+   ]
+  }
+ ],
+ "story": [
+  {
+   "id": "b2-09-s1",
+   "title": "Líne bheag trí gach seacht",
+   "band": "B2",
+   "paras": [
+    [
+     {"x": "Maidin Dé Sathairn rinne Nina arán donn, de réir an oidis a thug Treasa di an chéad gheimhreadh a chaith sí i mBaile an Chuain.", "en": "On Saturday morning Nina made brown bread, from the recipe that Treasa gave her the first winter she spent in Baile an Chuain."},
+     {"x": "Cé go raibh sé dóite ar thaobh amháin, bhí an boladh ceart as.", "en": "Although it was burnt on one side, it had the right smell."},
+     {"x": "Chuir sí an builín te i dtuáille, agus an chóip i gclúdach litreach, agus shiúil sí suas go teach Threasa.", "en": "She put the hot loaf in a towel, and the copy in an envelope, and she walked up to Treasa's house."},
+     {"x": "Bhí an doras oscailte sular bhuail sí air.", "en": "The door was open before she knocked on it."},
+     {"x": "Arán! Cé a mhúin duit é sin a dhéanamh?", "en": "Bread! Who taught you to make that?", "s": "Treasa"},
+     {"x": "Tusa.", "en": "You did.", "s": "Nina"}
+    ],
+    [
+     {"x": "Bhí an chistin chomh glan sin gur bhain Nina a bróga di.", "en": "The kitchen was so clean that Nina took her shoes off."},
+     {"x": "Bhí an tae ar an mbord sula raibh aon rud eile ráite ag ceachtar acu.", "en": "The tea was on the table before either of them had said anything else."},
+     {"x": "Ansin leag Nina an leathanach síos in aice leis an arán.", "en": "Then Nina laid the page down beside the bread."},
+     {"x": "Tháinig sé seo ar ais chugainn i leabhar.", "en": "This came back to us in a book.", "s": "Nina"},
+     {"x": "Léigh Treasa é ó bharr go bun, agus ansin léigh sí arís é.", "en": "Treasa read it from top to bottom, and then she read it again."},
+     {"x": "Bhí an clog le cloisteáil sa halla.", "en": "The clock could be heard in the hall."},
+     {"x": "Ní mise a scríobh é sin.", "en": "It wasn't I who wrote that.", "s": "Treasa"},
+     {"x": "Rug sí ar an scian agus tharraing sí an t-arán chuici.", "en": "She took hold of the knife and pulled the bread towards her."},
+     {"x": "Bhí an chéad slis chomh tiubh le leabhar, agus bhí an dara slis chomh tanaí sin gur thit sí as a chéile.", "en": "The first slice was as thick as a book, and the second slice was so thin that it fell apart."},
+     {"x": "Stop an scian, agus d'fhéach an bheirt acu ar lámha Threasa.", "en": "The knife stopped, and the two of them looked at Treasa's hands."},
+     {"x": "Bhí an t-oideas i bpóca Nina, agus líne bheag trí gach seacht ann, ach d'fhág sí ina póca é.", "en": "The recipe was in Nina's pocket, with a small line through every seven in it, but she left it in her pocket."},
+     {"x": "Mar sin féin, níor iarr Treasa uirthi imeacht.", "en": "Even so, Treasa did not ask her to leave."},
+     {"x": "Ól do chuid tae. Tá an t-arán go maith, cé gur beag salann atá ann.", "en": "Drink your tea. The bread is good, although there is little salt in it.", "s": "Treasa"},
+     {"x": "Ag an doras choinnigh sí greim ar lámh Nina ar feadh soicind.", "en": "At the door she held Nina's hand for a second."},
+     {"x": "Ní scríobhtar gach rud síos, a Nina.", "en": "Not everything is written down, Nina.", "s": "Treasa"}
+    ],
+    [
+     {"x": "An tráthnóna sin bhí Nina ina suí sa bhus folamh, agus Eoin ag scuabadh an urláir.", "en": "That evening Nina was sitting in the empty bus, while Eoin was sweeping the floor."},
+     {"x": "D'inis sí dó faoin arán, faoin scian agus faoi na lámha.", "en": "She told him about the bread, about the knife and about the hands."},
+     {"x": "Agus cad a dhéanfaidh tú anois?", "en": "And what will you do now?", "s": "Eoin"},
+     {"x": "Leanfaidh mé orm. Vótáil daoine ar son an choinníll sin, agus fágadh ar lár é. Vóta is ea vóta.", "en": "I'll keep going. People voted for that condition, and it was left out. A vote is a vote.", "s": "Nina"},
+     {"x": "Is minic a bhí siad ag argóint faoi cheol nó faoi pheil, ach níor throid siad dáiríre riamh roimhe sin.", "en": "They had often argued about music or about football, but they had never really fought before that."},
+     {"x": "An bhfuil a fhios agat cé mhéad duine a bhíonn ar an mbus seo sa gheimhreadh?", "en": "Do you know how many people are on this bus in the winter?", "s": "Eoin"},
+     {"x": "Naonúr, agus duine acu ina chodladh.", "en": "Nine, and one of them asleep.", "s": "Eoin"},
+     {"x": "Má thagann an mhuiríne, beidh bus ann ar fiú é a thiomáint.", "en": "If the marina comes, there will be a bus worth driving.", "s": "Eoin"},
+     {"x": "Mar sin, tá tú ar son na cuideachta.", "en": "So you are for the company.", "s": "Nina"},
+     {"x": "Níl mé ar son na cuideachta. Tá mé ar son áit ina bhféadfadh Róisín fanacht.", "en": "I'm not for the company. I'm for a place where Róisín could stay.", "s": "Eoin"},
+     {"x": "Insíodh bréag, a Eoin! Fiú dá mbeadh míle post ann, bheadh sé mícheart.", "en": "A lie was told, Eoin! Even if there were a thousand jobs, it would be wrong.", "s": "Nina"},
+     {"x": "B'fhéidir go bhfuil an ceart agat. Ach is furasta an ceart a bheith agat faoi bhaile is féidir leat a fhágáil.", "en": "Maybe you're right. But it's easy to be right about a town you can leave.", "s": "Eoin"},
+     {"x": "Ní raibh sé feargach, rud a ghoill níos mó uirthi.", "en": "He wasn't angry, and that hurt her more."},
+     {"x": "D'oscail Nina a béal, ach ní raibh freagra ar bith aici.", "en": "Nina opened her mouth, but she had no answer at all."},
+     {"x": "Shiúil sí abhaile, cé go raibh sé ag cur báistí agus go raibh bus folamh ag bun an chnoic.", "en": "She walked home, although it was raining and there was an empty bus at the bottom of the hill."}
+    ],
+    [
+     {"x": "Ní raibh Nina in ann codladh.", "en": "Nina couldn't sleep."},
+     {"x": "De réir mar a chuaigh an oíche thart, ní raibh sí cinnte de rud ar bith.", "en": "As the night went by, she wasn't certain of anything."},
+     {"x": "Smaoinigh sí ar Bhriostó, agus ar an ticéad a d'fhéadfadh sí a cheannach lá ar bith.", "en": "She thought of Bristol, and of the ticket she could buy any day."},
+     {"x": "Ag meán oíche las an fón sa dorchadas.", "en": "At midnight the phone lit up in the darkness."},
+     {"x": "Teachtaireacht a bhí ann, ó uimhir nár aithin sí.", "en": "It was a message, from a number she didn't recognise."},
+     {"x": "Fiafraigh cé a raibh air an fhoirm a sheoladh an mhaidin dár gcionn.", "en": "Ask who had to send the form away the next morning."},
+     {"x": "Léigh Nina trí huaire í, agus shuigh sí suas sa leaba.", "en": "Nina read it three times, and she sat up in the bed."},
+     {"x": "Cén fhoirm?", "en": "What form?", "s": "Nina"}
+    ]
+   ],
+   "gloss": [
+    {"x": "dóite", "en": "burnt"},
+    {"x": "builín", "en": "loaf"},
+    {"x": "oideas, gen. oidis", "en": "recipe"},
+    {"x": "tiubh", "en": "thick"},
+    {"x": "as a chéile", "en": "apart"},
+    {"x": "bhain sí a bróga di", "en": "she took her shoes off"},
+    {"x": "muiríne", "en": "marina"},
+    {"x": "goill ar", "en": "to hurt, to distress"},
+    {"x": "an mhaidin dár gcionn", "en": "the next morning"}
+   ],
+   "questions": [
+    {"q": "Where did Nina get the recipe?", "options": ["in a library book", "from Treasa", "from Seán's mother"], "answer": 1},
+    {"q": "What does Treasa say about the page?", "options": ["she has never seen it before", "somebody stole it from her", "somebody else wrote it"], "answer": 2},
+    {"q": "What makes it hard to believe her?", "options": ["how she cuts the bread", "what she says about salt", "how she opens the door"], "answer": 0},
+    {"q": "Why does Nina not show the recipe?", "options": ["she has left it at home", "she chooses not to", "Treasa takes it from her"], "answer": 1},
+    {"q": "Why would Eoin like the marina to come?", "options": ["he would earn more on the bus", "he likes the company's people", "his daughter could have a future there"], "answer": 2},
+    {"q": "What does Eoin say about Nina's opinion?", "options": ["it may be right, but it costs her little", "it is wrong, and she knows it", "it is right, and he will help her"], "answer": 0},
+    {"q": "How does Nina get home?", "options": ["Eoin drives her", "on foot in the rain", "on the last bus"], "answer": 1},
+    {"q": "In English: what must Nina ask about?", "accept": ["the form", "a form", "who had to send the form", "who sent the form", "who had to send the form away", "who sent the form away", "who had to send the form the next morning"]}
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "id": "b2-09-t1",
+   "title": "Tithe saoire: beannacht nó mallacht?",
+   "band": "B2",
+   "paras": [
+    [
+     {"x": "Is minic a deirtear go bhfuil tithe saoire ag milleadh na tuaithe.", "en": "It is often said that holiday homes are ruining the countryside."},
+     {"x": "Tá an cheist seo á plé i mo cheantar féin le fada, agus bíonn daoine an-chorraithe fúithi.", "en": "This question has been discussed in my own area for a long time, and people get very worked up about it."},
+     {"x": "Tá mé sa bhliain dheireanach ar scoil, agus baineann an scéal liomsa go díreach: ba mhaith liom cónaí anseo lá éigin.", "en": "I am in my last year at school, and it concerns me directly: I would like to live here some day."},
+     {"x": "San aiste seo, féachfaidh mé ar an dá thaobh, cé go bhfuil mo thuairim féin agam.", "en": "In this essay I will look at both sides, although I have my own opinion."}
+    ],
+    [
+     {"x": "Is é an buntáiste is mó a bhaineann leis na tithe seo ná an obair a chruthaíonn siad.", "en": "The greatest advantage of these houses is the work they create."},
+     {"x": "Tógálaí is ea m'athair, agus is ar thithe saoire atá sé ag obair le deich mbliana anuas.", "en": "My father is a builder, and it is on holiday homes that he has been working for the last ten years."},
+     {"x": "A bhuí leis na cuairteoirí, bíonn an siopa agus an bhialann oscailte sé mhí den bhliain.", "en": "Thanks to the visitors, the shop and the restaurant are open for six months of the year."},
+     {"x": "Dá n-imeodh na cuairteoirí, dhúnfadh an dá áit, agus bheadh orainn fiche ciliméadar a thiomáint chun lítear bainne a fháil.", "en": "If the visitors went, both places would close, and we would have to drive twenty kilometres to get a litre of milk."},
+     {"x": "Ní féidir a shéanadh, mar sin, go dtagann airgead isteach.", "en": "It can't be denied, then, that money comes in."}
+    ],
+    [
+     {"x": "Ach tá taobh eile ar an scéal.", "en": "But there is another side to it."},
+     {"x": "Tá daichead teach ar ár mbóthar, agus ní bhíonn solas ach i naoi gcinn acu sa gheimhreadh.", "en": "There are forty houses on our road, and in winter there is a light in only nine of them."},
+     {"x": "De bharr an éilimh, tá na praghsanna chomh hard sin nach féidir le lánúin óg teach a cheannach.", "en": "Because of the demand, the prices are so high that a young couple can't buy a house."},
+     {"x": "Cé go raibh post ag mo dheirfiúr anseo, bhí uirthi féin agus ar a fear céile bogadh go dtí an chathair.", "en": "Although my sister had a job here, she and her husband had to move to the city."},
+     {"x": "Bhí beirt pháistí acu, agus dá bhrí sin chaill an scoil beirt in aon lá amháin.", "en": "They had two children, and so the school lost two in one day."},
+     {"x": "In ainneoin na dtithe nua go léir, tá daonra an cheantair ag titim.", "en": "In spite of all the new houses, the population of the area is falling."}
+    ],
+    [
+     {"x": "Deir daoine nach bhfuil aon leigheas air, ach ní aontaím leo.", "en": "People say that there is no cure for it, but I don't agree with them."},
+     {"x": "D'fhéadfadh an chomhairle srian a chur le líon na dtithe saoire, ionas go mbeadh suíomhanna ann do mhuintir na háite.", "en": "The council could limit the number of holiday homes, so that there would be sites for the people of the area."},
+     {"x": "D'fhéadfaí cáin a ghearradh ar thithe folmha, agus an t-airgead a chaitheamh ar thithe nua.", "en": "Empty houses could be taxed, and the money spent on new houses."},
+     {"x": "Fiú dá mbeadh an cháin sin íseal, thabharfadh sí le tuiscint do gach duine gur baile é seo agus nach clós súgartha é.", "en": "Even if that tax were low, it would make it clear to everyone that this is a home and not a playground."}
+    ],
+    [
+     {"x": "Tríd is tríd, níl mé in aghaidh na dtithe saoire.", "en": "All in all, I am not against holiday homes."},
+     {"x": "Nuair a chuirtear gach rud san áireamh, áfach, tá an chothromaíocht caillte.", "en": "When everything is taken into account, however, the balance has been lost."},
+     {"x": "Is deas an rud é fuinneog a bhfuil radharc uaithi ar an bhfarraige, ach is fearr liomsa fuinneog a bhfuil solas inti i mí Eanáir.", "en": "A window with a view of the sea is a nice thing, but I prefer a window with a light in it in January."}
+    ]
+   ],
+   "gloss": [
+    {"x": "go díreach", "en": "directly"},
+    {"x": "leigheas", "en": "cure"},
+    {"x": "folamh, pl. folmha", "en": "empty"}
+   ],
+   "questions": [
+    {"q": "What is the writer doing this year?", "options": ["building houses", "finishing school", "working in the shop"], "answer": 1},
+    {"q": "What would happen if the visitors went?", "options": ["the school would close", "houses would be dearer", "the shop would close"], "answer": 2},
+    {"q": "On winter nights, how many of the forty houses have people in them?", "options": ["nine", "ten", "thirty one"], "answer": 0},
+    {"q": "Why did the writer's sister move?", "options": ["she lost her job", "a house was too dear", "there was no school"], "answer": 1},
+    {"q": "What should be done with the money from the tax?", "options": ["it should be spent on houses", "it should go to the school", "it should be given to the visitors"], "answer": 0},
+    {"q": "What is the writer's own view?", "options": ["holiday homes should be banned", "there are enough rules already", "there should be fewer of them"], "answer": 2},
+    {"q": "In English: what does the writer's father do?", "accept": ["he is a builder", "builder", "a builder", "he builds houses", "he's a builder", "he builds holiday homes"]}
+   ]
+  },
+  {
+   "id": "b2-09-t2",
+   "title": "Naonúr ar an mbus",
+   "band": "B2",
+   "paras": [
+    [
+     {"x": "Bíonn naonúr ar an mbus go Gaillimh maidin gheimhridh, agus cailleann an tseirbhís airgead gach lá.", "en": "There are nine people on the Galway bus on a winter morning, and the service loses money every day."},
+     {"x": "Labhair Fionnuala le hEoin, atá á thiomáint le hocht mbliana.", "en": "Fionnuala spoke to Eoin, who has been driving it for eight years."}
+    ],
+    [
+     {"x": "Cé mhéad a chailleann an bus seo in aghaidh na bliana?", "en": "How much does this bus lose a year?", "s": "Fionnuala"},
+     {"x": "Seasca míle euro, de réir na comhairle, agus ní shéanaim é.", "en": "Sixty thousand euro, according to the council, and I don't deny it.", "s": "Eoin"},
+     {"x": "Is mór an t-airgead é, ach ní hé an t-airgead an t-aon rud a chailltear nuair a imíonn bus.", "en": "It's a lot of money, but money isn't the only thing that is lost when a bus goes.", "s": "Eoin"},
+     {"x": "Cé a bhíonn air?", "en": "Who is on it?", "s": "Fionnuala"},
+     {"x": "Altra is ea bean amháin, agus bíonn uirthi a bheith san ospidéal ar a hocht.", "en": "One woman is a nurse, and she has to be in the hospital at eight.", "s": "Eoin"},
+     {"x": "Tá fear ann a théann chuig an dochtúir gach Máirt, agus beirt mhac léinn nach bhfuil carr acu.", "en": "There is a man who goes to the doctor every Tuesday, and two students who have no car.", "s": "Eoin"},
+     {"x": "Fiú dá mbeadh carr ag gach duine acu, tá triúr ann atá róshean le tiomáint.", "en": "Even if every one of them had a car, there are three who are too old to drive.", "s": "Eoin"}
+    ],
+    [
+     {"x": "Deirtear go mbeadh sé níos saoire tacsaí a chur ar fáil dóibh.", "en": "It is said that it would be cheaper to provide them with a taxi.", "s": "Fionnuala"},
+     {"x": "Bheadh, cinnte.", "en": "It would, certainly.", "s": "Eoin"},
+     {"x": "Ach suíonn duine ina aonar i dtacsaí, agus suíonn daoine le chéile ar bhus.", "en": "But a person sits alone in a taxi, and people sit together on a bus.", "s": "Eoin"},
+     {"x": "Tá lánúin phósta sa bhaile seo a chuir aithne ar a chéile sa suíochán cúil.", "en": "There is a married couple in this town who got to know one another in the back seat.", "s": "Eoin"},
+     {"x": "Cad is cúis leis an easpa paisinéirí, mar sin?", "en": "What is the cause of the lack of passengers, then?", "s": "Fionnuala"},
+     {"x": "An tráthchlár.", "en": "The timetable.", "s": "Eoin"},
+     {"x": "Imíonn an bus deireanach ó Ghaillimh ag a sé, agus dúnann na siopaí ar leathuair tar éis a sé.", "en": "The last bus leaves Galway at six, and the shops close at half past six.", "s": "Eoin"},
+     {"x": "Nuair a athraíodh an t-am, chailleamar cúigear in aon seachtain amháin, agus ansin dúradh linn nach raibh aon éileamh ar an mbus.", "en": "When the time was changed, we lost five people in one week, and then we were told that there was no demand for the bus.", "s": "Eoin"}
+    ],
+    [
+     {"x": "Cad a dhéanfá féin?", "en": "What would you do yourself?", "s": "Fionnuala"},
+     {"x": "Chuirfinn bus ar an mbóthar ag a seacht, ionas go bhféadfadh daoine post a ghlacadh sa chathair.", "en": "I would put a bus on the road at seven, so that people could take a job in the city.", "s": "Eoin"},
+     {"x": "Laghdóinn praghas an ticéid freisin, ó shé euro go ceithre euro.", "en": "I would lower the price of the ticket too, from six euro to four euro.", "s": "Eoin"},
+     {"x": "Agus mura dtiocfaidh níos mó daoine?", "en": "And if more people don't come?", "s": "Fionnuala"},
+     {"x": "Má theipeann orm, admhóidh mé é.", "en": "If I fail, I'll admit it.", "s": "Eoin"},
+     {"x": "Ach ní féidir a rá nach bhfuil bus ó dhaoine nuair nach bhfuil bus ann.", "en": "But you can't say that people don't want a bus when there is no bus.", "s": "Eoin"}
+    ],
+    [
+     {"x": "An athródh an mhuiríne an scéal?", "en": "Would the marina change things?", "s": "Fionnuala"},
+     {"x": "D'athródh, gan amhras.", "en": "It would, without doubt.", "s": "Eoin"},
+     {"x": "Thiocfadh cuairteoirí, agus bheadh an bus lán i mí Iúil.", "en": "Visitors would come, and the bus would be full in July.", "s": "Eoin"},
+     {"x": "Mar sin féin, is í an t-altra i mí Eanáir a choinníonn ag obair mé.", "en": "Even so, it's the nurse in January who keeps me working.", "s": "Eoin"},
+     {"x": "Is í a deir Slán abhaile liom gach oíche, cé gur mise atá á tabhairt abhaile.", "en": "She is the one who says Safe home to me every night, although it's I who am taking her home.", "s": "Eoin"}
+    ]
+   ],
+   "gloss": [
+    {"x": "seirbhís", "en": "service"},
+    {"x": "suíochán cúil", "en": "back seat"},
+    {"x": "ó dhaoine (bus)", "en": "people want (a bus)"},
+    {"x": "muiríne", "en": "marina"}
+   ],
+   "questions": [
+    {"q": "What does Eoin say about the council's figure?", "options": ["it is true", "it is too high", "it is out of date"], "answer": 0},
+    {"q": "What is true of three of the passengers?", "options": ["they are students", "they can no longer drive", "they work in the hospital"], "answer": 1},
+    {"q": "What does Eoin say about a taxi?", "options": ["it would cost more", "it would be late", "it would be cheaper, but lonely"], "answer": 2},
+    {"q": "Why did the bus lose five passengers?", "options": ["the last bus left too early", "the ticket became dearer", "the shops moved out of town"], "answer": 0},
+    {"q": "What would Eoin charge for a ticket?", "options": ["six euro", "four euro", "seven euro"], "answer": 1},
+    {"q": "Who matters most to Eoin?", "options": ["the summer visitors", "the married couple", "a passenger he has all year"], "answer": 2},
+    {"q": "In English: how long has Eoin been driving the bus?", "accept": ["eight years", "for eight years", "8 years", "for 8 years"]}
+   ]
+  }
+ ],
+ "hear": [
+  {
+   "id": "b2-09-h1",
+   "title": "An bóthar nua",
+   "band": "B2",
+   "kind": "interview",
+   "speakersNote": "Nina, and two neighbours who disagree about a new road",
+   "paras": [
+    [
+     {"x": "Ba mhaith leis an gcomhairle bóthar nua a thógáil timpeall an bhaile, agus tá beirt chomharsan liom sa stiúideo: Caitlín, atá ina cónaí ar an bpríomhshráid, agus Donncha, a bhfuil feirm aige taobh amuigh den bhaile.", "en": "The council would like to build a new road around the town, and I have two neighbours with me in the studio: Caitlín, who lives on the main street, and Donncha, who has a farm outside the town.", "s": "Nina"},
+     {"x": "A Chaitlín, tá tusa ar son an bhóthair.", "en": "Caitlín, you are for the road.", "s": "Nina"},
+     {"x": "Tá. Téann trí chéad leoraí thar m'fhuinneog gach lá, agus bíonn an torann chomh dona sin go gcodlaím i gcúl an tí.", "en": "I am. Three hundred lorries go past my window every day, and the noise is so bad that I sleep at the back of the house.", "s": "Caitlín"}
+    ],
+    [
+     {"x": "Cad a deir tusa, a Dhonncha?", "en": "What do you say, Donncha?", "s": "Nina"},
+     {"x": "Tuigim cás Chaitlín, agus níl aon amhras orm faoi na leoraithe.", "en": "I understand Caitlín's case, and I have no doubt about the lorries.", "s": "Donncha"},
+     {"x": "Ach is chuig an gcé atá siad ag dul, agus fiú dá mbeadh bóthar nua ann, bheadh orthu teacht isteach sa bhaile.", "en": "But it's to the pier that they are going, and even if there were a new road, they would have to come into the town.", "s": "Donncha"},
+     {"x": "Is fíor dó faoi chuid acu.", "en": "He's right about some of them.", "s": "Caitlín"},
+     {"x": "Mar sin féin, is go Gaillimh atá a bhformhór ag dul, agus ní stopann siad anseo ar chor ar bith.", "en": "Even so, most of them are going to Galway, and they don't stop here at all.", "s": "Caitlín"}
+    ],
+    [
+     {"x": "A Dhonncha, rachadh an bóthar trí do chuid talún.", "en": "Donncha, the road would go through your land.", "s": "Nina"},
+     {"x": "Rachadh, trí lár na páirce is fearr agam, agus deir daoine gurb é sin an fáth a bhfuil mé ina aghaidh.", "en": "It would, through the middle of my best field, and people say that that's the reason why I'm against it.", "s": "Donncha"},
+     {"x": "Admhaím nach mbeinn sásta, ach gheobhainn praghas maith ar an talamh, agus ní hí an pháirc atá ag déanamh imní dom.", "en": "I admit that I wouldn't be happy, but I would get a good price for the land, and it isn't the field that is worrying me.", "s": "Donncha"},
+     {"x": "Is í an choill atá, mar tá crainn inti atá trí chéad bliain d'aois.", "en": "It's the wood, because there are trees in it that are three hundred years old.", "s": "Donncha"},
+     {"x": "Is coill álainn í, gan amhras, agus is ann a shiúlaim féin.", "en": "It's a lovely wood, without doubt, and that's where I walk myself.", "s": "Caitlín"},
+     {"x": "Ach tá páistí ag siúl ar scoil ar chosán atá chomh cúng sin nach féidir le beirt siúl le chéile air.", "en": "But there are children walking to school on a path so narrow that two can't walk side by side on it.", "s": "Caitlín"}
+    ],
+    [
+     {"x": "An bhfuil aon rud ar a n-aontaíonn sibh?", "en": "Is there anything you agree on?", "s": "Nina"},
+     {"x": "Dá n-ísleofaí an teorainn luais, bheadh an baile níos ciúine amárach, agus ní chosnódh sé ach cúpla comhartha.", "en": "If the speed limit were lowered, the town would be quieter tomorrow, and it would cost only a few signs.", "s": "Donncha"},
+     {"x": "Ní bheinn ina aghaidh sin.", "en": "I wouldn't be against that.", "s": "Caitlín"},
+     {"x": "Bhí comhartha ann anuraidh, áfach, agus níor thug duine ar bith aird air.", "en": "There was a sign there last year, however, and nobody paid any attention to it.", "s": "Caitlín"}
+    ],
+    [
+     {"x": "Cad a tharlóidh sa deireadh?", "en": "What will happen in the end?", "s": "Nina"},
+     {"x": "Tógfar an bóthar, luath nó mall, agus beidh mise sásta.", "en": "The road will be built sooner or later, and I'll be happy.", "s": "Caitlín"},
+     {"x": "Os a choinne sin, b'fhearr liom fanacht bliain eile le bóthar timpeall na coille ná bóthar tríd an gcoill a fháil anois.", "en": "On the other hand, I would rather wait another year for a road around the wood than get a road through the wood now.", "s": "Caitlín"},
+     {"x": "Bhuel, dá bhfaighfí bealach timpeall na coille, dhíolfainn an pháirc leo amárach.", "en": "Well, if a way around the wood were found, I would sell them the field tomorrow.", "s": "Donncha"},
+     {"x": "Tá súil agam go bhfuil an chomhairle ag éisteacht.", "en": "I hope the council is listening.", "s": "Nina"}
+    ]
+   ],
+   "gloss": [
+    {"x": "imní a dhéanamh do", "en": "to worry (someone)"},
+    {"x": "cúng", "en": "narrow"},
+    {"x": "aird a thabhairt ar", "en": "to pay attention to"},
+    {"x": "dá bhfaighfí", "en": "if ... were found"}
+   ],
+   "questions": [
+    {"q": "Why does Caitlín sleep at the back of the house?", "options": ["there is a better view", "the lorries are too loud", "the front room is too cold"], "answer": 1},
+    {"q": "Why, for Donncha, would the new road not help?", "options": ["the lorries are going to the pier", "the lorries would go faster", "there are too few lorries"], "answer": 0},
+    {"q": "What does Caitlín say about that?", "options": ["it is not true of any of them", "it is true of most of them", "it is true of some of them"], "answer": 2},
+    {"q": "What worries Donncha most?", "options": ["the price of the land", "the wood", "his best field"], "answer": 1},
+    {"q": "What is wrong with the path to the school?", "options": ["it is narrow", "it is wet", "it goes through the wood"], "answer": 0},
+    {"q": "What does Caitlín think of a lower speed limit?", "options": ["she is against it", "it would cost too much", "it did not work before"], "answer": 2},
+    {"q": "Both would accept one thing. What?", "options": ["a new sign this year", "a road around the wood", "a wider path"], "answer": 1},
+    {"q": "In English: what would Donncha do tomorrow if that were agreed?", "accept": ["sell the field", "sell them the field", "he would sell the field", "he would sell them the field", "sell his field", "sell his best field", "sell the land", "sell them his field", "he would sell his field"]}
+   ]
+  }
+ ],
+ "dictation": [
+  {
+   "id": "b2-09-d1",
+   "title": "Although and because",
+   "lines": [
+    {"x": "Cé nach bhfuil sé foirfe, is plean réasúnta é.", "en": "Although it isn't perfect, it's a reasonable plan."},
+    {"x": "Chuaigh siad amach in ainneoin na stoirme.", "en": "They went out in spite of the storm."},
+    {"x": "Bhí an teach chomh daor sin nár cheannaigh aon duine é.", "en": "The house was so dear that nobody bought it."},
+    {"x": "De réir mar a d'fhás an baile, d'fhás an trácht.", "en": "As the town grew, the traffic grew."},
+    {"x": "Fiú dá mbeadh an ceart aige, ní ghéillfinn dó.", "en": "Even if he were right, I wouldn't give in to him."},
+    {"x": "Cé gurbh fhearr léi imeacht, d'fhan sí.", "en": "Although she would rather have left, she stayed."},
+    {"x": "Tá an oiread sin carranna ann nach féidir an tsráid a thrasnú.", "en": "There are so many cars that the street can't be crossed."},
+    {"x": "De bharr an ghanntanais, cuireadh srian leis an uisce.", "en": "Because of the shortage, water was restricted."},
+    {"x": "Níl amhras ar bith orm faoin bprionsabal, áfach.", "en": "I have no doubt about the principle, however."},
+    {"x": "Labhair sí go mall ionas go dtuigfidís í.", "en": "She spoke slowly so that they would understand her."}
+   ]
+  }
+ ],
+ "translate": [
+  {
+   "id": "b2-09-tr1",
+   "title": "The new hotel",
+   "intro": "A letter writer gives her opinion of a plan.",
+   "lines": [
+    {"en": "Although the town needs a hotel, I don't agree with this plan.", "x": "Cé go bhfuil óstán ag teastáil ón mbaile, ní aontaím leis an bplean seo.", "alts": ["Cé go dteastaíonn óstán ón mbaile, ní aontaím leis an bplean seo.", "Cé go bhfuil óstán de dhíth ar an mbaile, ní aontaím leis an bplean seo.", "Cé go bhfuil gá le hóstán sa bhaile, ní aontaím leis an bplean seo.", "Cé go bhfuil óstán ag teastáil ón mbaile, ní aontaím leis an phlean seo.", "Ní aontaím leis an bplean seo, cé go bhfuil óstán ag teastáil ón mbaile."]},
+    {"en": "The building is so high that nobody would see the harbour.", "x": "Tá an foirgneamh chomh hard sin nach bhfeicfeadh aon duine an cuan.", "alts": ["Tá an foirgneamh chomh hard sin nach bhfeicfeadh duine ar bith an cuan."]},
+    {"en": "Because of the cost, there would be no money for the school.", "x": "De bharr an chostais, ní bheadh aon airgead ann don scoil.", "alts": ["De bharr an chostais, ní bheadh airgead ar bith ann don scoil.", "Mar gheall ar an gcostas, ní bheadh aon airgead ann don scoil.", "I ngeall ar an gcostas, ní bheadh aon airgead ann don scoil.", "De dheasca an chostais, ní bheadh aon airgead ann don scoil.", "Toisc an chostais, ní bheadh aon airgead ann don scoil.", "De bharr an chostais, ní bheadh airgead ann don scoil."]},
+    {"en": "Even if there were fifty jobs, most of them would be gone in the winter.", "x": "Fiú dá mbeadh caoga post ann, bheadh a bhformhór imithe sa gheimhreadh.", "alts": ["Fiú dá mbeadh caoga post ann, bheadh an chuid is mó acu imithe sa gheimhreadh.", "Fiú dá mbeadh caoga post ann, bheadh formhór acu imithe sa gheimhreadh."]},
+    {"en": "It can't be denied, however, that young people are leaving.", "x": "Ní féidir a shéanadh, áfach, go bhfuil daoine óga ag imeacht.", "alts": ["Ní féidir a shéanadh go bhfuil daoine óga ag imeacht, áfach.", "Ní féidir a shéanadh, áfach, go bhfuil na daoine óga ag imeacht.", "Ní féidir a shéanadh go bhfuil na daoine óga ag imeacht, áfach."]},
+    {"en": "For that reason, a smaller hotel should be built behind the town.", "x": "Ar an ábhar sin, ba cheart óstán níos lú a thógáil taobh thiar den bhaile.", "alts": ["Ar an ábhar sin, ba chóir óstán níos lú a thógáil taobh thiar den bhaile.", "Dá bhrí sin, ba cheart óstán níos lú a thógáil taobh thiar den bhaile.", "Ar an ábhar sin, ba cheart óstán níos lú a thógáil ar chúl an bhaile.", "Dá bhrí sin, ba chóir óstán níos lú a thógáil taobh thiar den bhaile."]},
+    {"en": "In spite of everything, I'm sure that we will find a solution.", "x": "In ainneoin gach ruda, tá mé cinnte go bhfaighimid réiteach.", "alts": ["In ainneoin gach ruda, táim cinnte go bhfaighimid réiteach.", "In ainneoin gach ruda, tá mé cinnte go dtiocfaimid ar réiteach.", "In ainneoin gach ruda, táim cinnte go dtiocfaimid ar réiteach.", "In ainneoin gach ruda, tá mé cinnte go bhfaighidh muid réiteach.", "In ainneoin gach ruda, tá mé cinnte go dtiocfaidh muid ar réiteach.", "D'ainneoin gach ruda, tá mé cinnte go bhfaighimid réiteach.", "Tá mé cinnte go bhfaighimid réiteach in ainneoin gach ruda."]}
+   ]
+  }
+ ],
+ "back": [
+  {
+   "id": "b2-09-b1",
+   "title": "Why I changed my mind",
+   "sents": [
+    {"x": "Cúig bliana ó shin bhí mé go láidir in aghaidh an bhóthair nua.", "en": "Five years ago I was strongly against the new road."},
+    {"x": "Cheap mé go ndúnfadh na siopaí agus go mbeadh an baile chomh ciúin le reilig.", "en": "I thought that the shops would close and that the town would be as quiet as a graveyard."},
+    {"x": "Cé go raibh an trácht go huafásach, bhí faitíos orm roimh an gciúnas.", "en": "Although the traffic was awful, I was afraid of the quiet."},
+    {"x": "Tógadh an bóthar, in ainneoin mo chuid litreacha go léir.", "en": "The road was built, in spite of all my letters."},
+    {"x": "An chéad mhaidin shuigh mé ag an bhfuinneog, agus chuala mé éan ag canadh i lár na príomhshráide.", "en": "The first morning I sat at the window, and I heard a bird singing in the middle of the main street."},
+    {"x": "De réir mar a chuaigh na míonna thart, thosaigh daoine ag siúl sa bhaile arís.", "en": "As the months went by, people began to walk in the town again."},
+    {"x": "D'oscail beirt bhan caife beag san áit a mbíodh na leoraithe ag stopadh.", "en": "Two women opened a small café in the place where the lorries used to stop."},
+    {"x": "Admhaím anois nach raibh an ceart agam, cé nach ndéarfainn é sin os ard.", "en": "I admit now that I wasn't right, although I wouldn't say that out loud."},
+    {"x": "Mar sin féin, smaoiním uaireanta ar an tiománaí leoraí a chroitheadh a lámh liom gach maidin.", "en": "Even so, I sometimes think of the lorry driver who used to wave to me every morning."}
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b2-09-sc1",
+   "title": "The hotel on the shore",
+   "brief": "A good friend is in favour of a big hotel on the shore and you aren't. Admit two points, hold to one, refuse one, and finish as friends.",
+   "turns": [
+    {"npc": "An bhfaca tú pictiúr an óstáin nua? Nach bhfuil sé go hálainn?", "npcEn": "Did you see the picture of the new hotel? Isn't it lovely?", "intent": "Say that it's lovely, but that you aren't in favour of it.", "accept": ["Tá sé go hálainn, ach níl mé ar a shon.", "Is óstán álainn é, ach tá mé ina aghaidh.", "Cinnte, tá sé go hálainn. Mar sin féin, níl mé ar son an phlean."], "require": [{"label": "Say it's lovely", "type": "regex", "pattern": "hálainn|álainn|breá|deas|go maith|iontach"}, {"label": "Say you aren't in favour", "type": "regex", "pattern": "níl mé|nílim|ní aontaím|in aghaidh|ina aghaidh|i gcoinne|ina choinne|ní thaitníonn"}]},
+    {"npc": "Ach beidh daichead post ann! Cad a déarfá leis na daoine óga?", "npcEn": "But there will be forty jobs! What would you say to the young people?", "intent": "Admit that jobs are needed.", "accept": ["Admhaím go bhfuil postanna ag teastáil.", "Tuigim go bhfuil gá le postanna.", "Tá an ceart agat, tá gá le postanna anseo.", "Is fíor duit, teastaíonn postanna uainn."], "require": [{"label": "Admit it", "type": "regex", "pattern": "admhaím|tuigim|eart agat|is fíor|cinnte|aontaím"}, {"label": "Mention jobs", "type": "regex", "pattern": "post|obair|jab|fostaíocht"}]},
+    {"npc": "Bhuel, cad atá cearr leis, mar sin?", "npcEn": "Well, what's wrong with it, then?", "intent": "Say that although you understand that, the shore must stay open to everyone.", "accept": ["Cé go dtuigim é sin, caithfidh an cladach fanacht oscailte do gach duine.", "Cé go dtuigim do chás, ba cheart an cladach a fhágáil oscailte do chách.", "Tuigim é sin. Mar sin féin, caithfidh an cladach a bheith ar oscailt do gach duine."], "require": [{"label": "Although or even so", "type": "regex", "pattern": "cé go|bíodh|mar sin féin|áfach|ina dhiaidh sin"}, {"label": "Mention the shore: an cladach", "type": "regex", "pattern": "c(h)?ladach|gcladach|trá"}, {"label": "Open to everyone", "type": "regex", "pattern": "oscailt|oscailte|gach duine|chách|cách|pobal|phobal"}]},
+    {"npc": "Ní shiúlann aon duine ar an gcladach sin sa gheimhreadh.", "npcEn": "Nobody walks on that shore in the winter.", "intent": "Say that that isn't true: you walk there every day.", "accept": ["Ní fíor sin. Siúlaimse ann gach lá.", "Níl sé sin fíor. Bímse ag siúl ann gach lá.", "Ní fíor é sin, mar siúlaim féin ann gach lá."], "require": [{"label": "Say it isn't true", "type": "regex", "pattern": "ní fíor|níl sé sin fíor|níl sin fíor|níl sé fíor|níl an ceart|ní aontaím"}, {"label": "You walk there every day", "type": "regex", "pattern": "siúl[\\s\\S]*(gach lá|lá|maidin|laethúil)"}]},
+    {"npc": "Tá an baile chomh ciúin sin nach bhfuil siopa ar bith ag déanamh airgid.", "npcEn": "The town is so quiet that no shop is making money.", "intent": "Say that you understand the case, but that the hotel is too big.", "accept": ["Tuigim do chás, ach tá an t-óstán rómhór.", "Tá cuid den cheart agat, ach tá an t-óstán rómhór.", "Is fíor duit, ach tá an foirgneamh rómhór."], "require": [{"label": "Admit the point", "type": "regex", "pattern": "tuigim|eart agat|is fíor|admhaím|cinnte"}, {"label": "It's too big: rómhór", "type": "regex", "pattern": "rómhór|ró-mhór|ró mhór|níos lú|ró-ard"}]},
+    {"npc": "Cad a dhéanfá féin?", "npcEn": "What would you do yourself?", "intent": "Say that if the hotel were smaller, you would accept it.", "accept": ["Dá mbeadh an t-óstán níos lú, ghlacfainn leis.", "Dá mbeadh sé níos lú, bheinn sásta glacadh leis.", "Ghlacfainn leis dá mbeadh sé níos lú."], "require": [{"label": "If it were smaller: dá mbeadh", "type": "regex", "pattern": "dá mbeadh[\\s\\S]*(níos lú|níos ísle)"}, {"label": "You would accept it", "type": "regex", "pattern": "ghlacfainn|bheinn|d'aontóinn|thacóinn|vótálfainn"}]},
+    {"npc": "Bhuel, ní aontóimid anocht.", "npcEn": "Well, we won't agree tonight.", "intent": "Say that even so you're friends, and offer a cup of tea.", "accept": ["Mar sin féin, is cairde sinn. Ar mhaith leat cupán tae?", "Mar sin féin, is cairde muid fós. An ólfaidh tú cupán tae?", "Ní aontóimid, ach is cairde sinn mar sin féin. Cupán tae?"], "require": [{"label": "Even so, friends", "type": "regex", "pattern": "cairde|cara|chara"}, {"label": "Offer tea", "type": "regex", "pattern": "tae|caife|deoch|pionta"}]}
+   ]
+  }
+ ],
+ "talk": [
+  {
+   "id": "b2-09-k1",
+   "title": "Arguing a point",
+   "brief": "Give your opinion and say why. Speak for three to five sentences each time.",
+   "prompts": [
+    {"x": "An rud maith nó drochrud iad na tithe saoire in áit bheag?", "en": "Are holiday homes a good thing or a bad thing in a small place?", "s": "Fionnuala", "hints": ["is é an buntáiste is mó ná", "ach tá taobh eile ar an scéal", "tríd is tríd"], "model": [{"x": "Is é an buntáiste is mó a bhaineann leo ná an t-airgead a thagann isteach.", "en": "Their greatest advantage is the money that comes in."}, {"x": "Ach tá taobh eile ar an scéal.", "en": "But there is another side to it."}, {"x": "Tá na praghsanna chomh hard sin nach féidir le muintir na háite teach a cheannach.", "en": "The prices are so high that local people can't buy a house."}, {"x": "Tríd is tríd, is dóigh liom go bhfuil an iomarca acu ann.", "en": "All in all, I think there are too many of them."}]},
+    {"x": "Inis dom faoi am ar athraigh tú d'intinn.", "en": "Tell me about a time when you changed your mind.", "s": "Nina", "hints": ["bhí mé in aghaidh", "de réir mar a", "admhaím anois"], "model": [{"x": "Bhí mé in aghaidh na bhfón póca ar feadh blianta.", "en": "I was against mobile phones for years."}, {"x": "Ansin chuaigh mo mháthair go dtí an t-ospidéal, agus ní raibh mé in ann teagmháil a dhéanamh léi.", "en": "Then my mother went to the hospital, and I couldn't get in touch with her."}, {"x": "Cheannaigh mé fón an lá dár gcionn.", "en": "I bought a phone the next day."}, {"x": "Admhaím anois nach bhféadfainn maireachtáil gan é, cé nach maith liom é sin a rá.", "en": "I admit now that I couldn't live without it, although I don't like to say so."}]},
+    {"x": "Cad is cúis leis an nganntanas tithe i do cheantar?", "en": "What is the cause of the shortage of houses in your area?", "s": "Fionnuala", "hints": ["is é ... is cúis leis", "de bharr", "dá bhrí sin"], "model": [{"x": "Is iad na praghsanna is cúis leis.", "en": "The prices are the cause of it."}, {"x": "Tháinig monarcha mhór go dtí an ceantar, agus d'ardaigh an cíos de bharr an éilimh.", "en": "A big factory came to the area, and the rent went up because of the demand."}, {"x": "Os a choinne sin, níor tógadh ach scór teach le cúig bliana anuas.", "en": "On the other hand, only twenty houses have been built in the last five years."}, {"x": "Dá bhrí sin, tá daoine óga ag fanacht lena dtuismitheoirí.", "en": "So young people are staying with their parents."}]},
+    {"x": "Ar cheart an teorainn luais a ísliú sna bailte?", "en": "Should the speed limit be lowered in towns?", "s": "Nina", "hints": ["ní féidir a shéanadh go", "fiú dá", "ionas go"], "model": [{"x": "Ba cheart, dar liom.", "en": "It should, in my opinion."}, {"x": "Ní féidir a shéanadh go gcuirfeadh sé moill ar dhaoine.", "en": "It can't be denied that it would delay people."}, {"x": "Fiú dá mbeadh orm éirí níos luaithe, áfach, bheinn sásta é a dhéanamh ionas go mbeadh na páistí slán.", "en": "Even if I had to get up earlier, however, I would be happy to do it so that the children would be safe."}]},
+    {"x": "Is furasta an ceart a bheith agat faoi bhaile is féidir leat a fhágáil. An aontaíonn tú leis sin?", "en": "It's easy to be right about a town you can leave. Do you agree with that?", "s": "Nina", "hints": ["tá cuid den cheart", "mar sin féin", "braitheann sé ar"], "model": [{"x": "Tá cuid mhór den fhírinne ansin.", "en": "There is a lot of truth in that."}, {"x": "Ní bhíonn ar an duine a imíonn cur suas leis na hiarmhairtí.", "en": "The person who leaves doesn't have to put up with the consequences."}, {"x": "Mar sin féin, feiceann strainséir rudaí nach bhfeiceann muintir na háite.", "en": "Even so, a stranger sees things that the local people don't see."}, {"x": "Braitheann sé ar an duine, agus ar a fheabhas a éisteann sé.", "en": "It depends on the person, and on how well he listens."}]},
+    {"role": "ask", "en": "Your partner says that tourism is good for every small place. Disagree politely, and ask what would happen in the winter.", "hints": ["tuigim do chás, ach", "cad a tharlódh"], "model": [{"x": "Tuigim do chás, ach ní aontaím leat ar fad.", "en": "I understand your case, but I don't agree with you completely."}, {"x": "Cad a tharlódh sa gheimhreadh, nuair a bheadh na cuairteoirí imithe?", "en": "What would happen in the winter, when the visitors would be gone?"}]}
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "b2-09-w1",
+   "title": "An essay on tourism",
+   "prompt": "Tourism: good or bad for small communities? Write an essay of four paragraphs, 160 to 180 words.",
+   "minWords": 150,
+   "maxWords": 210,
+   "essay": true,
+   "plan": ["What the question is", "One side, with an example", "The other side", "What you think yourself"],
+   "checks": [
+    {"label": "At least 150 words", "type": "minWords", "n": 150},
+    {"label": "An opening: deirtear, ceist, féachfaidh mé", "type": "regex", "pattern": "deirtear|ceist|cheist|aiste|á plé"},
+    {"label": "Both sides: buntáiste, taobh eile, argóint", "type": "regex", "pattern": "(buntáist|mbuntáist|bhuntáist|taobh|thaobh|argóint|lucht)"},
+    {"label": "Admit or object: cé go, mar sin féin, áfach, fiú, ní féidir a shéanadh", "type": "regex", "pattern": "cé (go|nach|gur|nár)|bíodh|mar sin féin|áfach|fiú (má|dá|mura)|shéanadh|admhaím|ainneoin"},
+    {"label": "A cause or a result", "type": "regex", "pattern": "de bharr|toisc|mar gheall|ngeall ar|dheasca|is cúis|chomh [^.]* sin|an oiread sin|ionas|dá bhrí sin|ábhar sin|a bhuí"},
+    {"label": "If it were: dá + conditional", "type": "regex", "pattern": "\\sdá [a-záéíóú]+"},
+    {"label": "Your own conclusion", "type": "regex", "pattern": "tríd is tríd|san áireamh|mo bharúil|thuairim|is léir|is dóigh liom|ceapaim|creidim|dar liom"}
+   ],
+   "model": "Is minic a deirtear nach bhféadfadh na pobail bheaga maireachtáil gan turasóirí. Is ceist chasta í, agus tá sí á plé i mo cheantar féin le fada.\n\nIs é an buntáiste is mó a bhaineann leis an turasóireacht ná an fhostaíocht. A bhuí leis na cuairteoirí, tá ceithre bhialann agus dhá óstán sa bhaile seo, agus bíonn obair shamhraidh ag na mic léinn. Dá n-imeodh na cuairteoirí, bheadh na postanna sin imithe leo.\n\nAch tá taobh eile ar an scéal. Tá an oiread sin tithe saoire ann nach féidir le lánúin óg áit a fháil. Cé go mbíonn na sráideanna plódaithe i mí Iúil, bíonn siad dorcha i mí Eanáir.\n\nTríd is tríd, níl mé in aghaidh na turasóireachta. Nuair a chuirtear gach rud san áireamh, áfach, is léir gur gá srian a chur leis na tithe saoire. Dá ndéanfaí é sin, d'fhanfadh an t-airgead sa cheantar, agus d'fhanfadh na daoine óga ann freisin. Is é mo bharúil féin go bhfuil turasóireacht inbhuanaithe indéanta, ach ní tharlóidh sí gan phlean."
+  },
+  {
+   "id": "b2-09-w2",
+   "title": "After a quarrel",
+   "prompt": "Write an email to a friend after a quarrel: admit what is true, explain your own view and suggest a meeting. 120 to 140 words.",
+   "minWords": 105,
+   "maxWords": 160,
+   "plan": ["Say what you are writing about", "Admit what is true", "Explain your own view", "Suggest when and where to meet"],
+   "checks": [
+    {"label": "At least 105 words", "type": "minWords", "n": 105},
+    {"label": "Begin with a greeting", "type": "regex", "pattern": "a chara|^\\s*a [a-záéíóú]+|dia duit"},
+    {"label": "Admit something: admhaím, bhí an ceart agat, tá brón orm", "type": "regex", "pattern": "admhaím|eart agat|is fíor|brón orm|aiféala|leithscéal|tuigim"},
+    {"label": "Explain: cé go, mar sin féin, áfach, mar, toisc", "type": "regex", "pattern": "cé (go|nach|gur|nár)|mar sin féin|áfach|fiú|toisc|mar bhí|mar tá|chomh [^.]* sin|de bharr"},
+    {"label": "Suggest a meeting", "type": "regex", "pattern": "bualadh|buailimis|d'fhéadfaimis|saor|an mbeidh tú|an dtiocfaidh|cathain|caife|tae|siúlóid"}
+   ],
+   "model": "A Shinéad, a chara,\n\nTá mé ag smaoineamh fós ar oíche Dé hAoine. Bhí cuid den cheart agat. Admhaím nár éist mé leat mar ba chóir, agus gur labhair mé róghéar. Tá brón orm faoi sin.\n\nMar sin féin, ba mhaith liom mo thaobh féin a mhíniú. Cé go n-aontaím leat faoi na postanna, ní dóigh liom gur leor sin. Bhí mé chomh buartha sin faoin gcladach nár smaoinigh mé ar na daoine atá gan obair. Fiú mura n-athróidh ceachtar againn a thuairim, níor mhaith liom cara a chailleadh de bharr argóinte.\n\nAn mbeidh tú saor Dé Sathairn? D'fhéadfaimis siúl go dtí an cladach agus cupán caife a ól ina dhiaidh sin. Íocfaidh mise as.\n\nLe gach dea-ghuí,\nMuireann"
+  }
+ ],
+ "test": [
+  {"kind": "choose", "q": "Although I didn't see it, I believe it.", "options": ["Cé nár chonaic mé é, creidim é.", "Cé nach bhfaca mé é, creidim é.", "Cé gur ní fhaca mé é, creidim é."], "answer": 1, "why": "Cé nach with the dependent form bhfaca.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "in spite of the delay", "options": ["in ainneoin na moille", "in ainneoin an mhoill", "in ainneoin leis an moill"], "answer": 0, "why": "In ainneoin takes the genitive.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "Even if she's busy, she'll come.", "options": ["Fiú dá bhfuil sí gnóthach, tiocfaidh sí.", "Fiú go bhfuil sí gnóthach, tiocfaidh sí.", "Fiú má tá sí gnóthach, tiocfaidh sí."], "answer": 2, "why": "Real: fiú má.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "Your friend's idea is good but too dear, and you want to be polite. What do you say?", "options": ["Is fíor duit, ach mar sin féin tá sé daor.", "Is fíor leat, ach áfach tá sé daor.", "Tá tú fíor, ach mar sin féin tá sé daor."], "answer": 0, "why": "What you say is true: is fíor duit.", "lesson": "b2-09-l1"},
+  {"kind": "choose", "q": "The sea was so rough that we didn't go out.", "options": ["Bhí an fharraige chomh garbh sin go ní ndeachamar amach.", "Bhí an fharraige chomh garbh sin nach ndeachamar amach.", "Bhí an fharraige so garbh nach ndeachamar amach."], "answer": 1, "why": "Chomh garbh sin, then nach.", "lesson": "b2-09-l2"},
+  {"kind": "choose", "q": "Tobacco causes many diseases.", "options": ["Tá cúis ag tobac do ghalair go leor.", "Is tobac cúis den mhórán galar.", "Is é an tobac is cúis le mórán galar."], "answer": 2, "why": "X is cúis le Y.", "lesson": "b2-09-l2"},
+  {"kind": "choose", "q": "When everything is taken into account, I agree.", "options": ["Nuair a chuirtear gach rud san áireamh, aontaím.", "Nuair a thógtar gach rud isteach cuntas, aontaím.", "Nuair a cuirtear gach rud an áireamh, aontaím."], "answer": 0, "why": "To take into account: cuir san áireamh.", "lesson": "b2-09-l3"},
+  {"kind": "choose", "q": "the solution to the problem", "options": ["an réiteach na faidhbe", "réiteach na faidhbe", "réiteach don fhadhb"], "answer": 1, "why": "The genitive, with one article.", "lesson": "b2-09-l3"},
+  {"kind": "gap", "q": "Cé ___ bocht an áit í, is breá liom í.", "x": "gur", "en": "Although it's a poor place, I love it.", "why": "The copula after cé: gur.", "lesson": "b2-09-l1"},
+  {"kind": "gap", "q": "Fiú dá ___ sé saor in aisce, ní ghlacfainn leis. (bí)", "x": "mbeadh", "en": "Even if it were free, I wouldn't accept it.", "why": "Fiú dá with the conditional.", "lesson": "b2-09-l1"},
+  {"kind": "gap", "q": "Dá ___ an plean, tá locht air. (maith)", "x": "fheabhas", "en": "However good the plan is, it has a fault.", "why": "Dá + the noun feabhas, with séimhiú.", "lesson": "b2-09-l1"},
+  {"kind": "gap", "q": "Dúnadh an bóthar de bharr na ___. (stoirm)", "x": "stoirme", "en": "The road was closed because of the storm.", "why": "De bharr takes the genitive.", "lesson": "b2-09-l2"},
+  {"kind": "gap", "q": "Cheannaigh sí dhá chóip ar eagla go ___ sí ceann acu. (caill)", "x": "gcaillfeadh", "en": "She bought two copies in case she would lose one.", "why": "Ar eagla go with the conditional.", "lesson": "b2-09-l2"},
+  {"kind": "gap", "q": "Moltar ___ n-ísleofaí an teorainn luais.", "x": "go", "en": "It is recommended that the speed limit be lowered.", "why": "Moltar takes go.", "lesson": "b2-09-l3"},
+  {"kind": "type", "en": "Although she was tired, she stayed.", "x": "Cé go raibh sí tuirseach, d'fhan sí.", "alts": ["D'fhan sí, cé go raibh sí tuirseach.", "Cé go raibh tuirse uirthi, d'fhan sí.", "Bíodh is go raibh sí tuirseach, d'fhan sí.", "D'fhan sí, cé go raibh tuirse uirthi."], "why": "Cé go, and no ach.", "lesson": "b2-09-l1"},
+  {"kind": "type", "en": "The theory isn't reasonable, however.", "x": "Níl an teoiric réasúnta, áfach.", "alts": ["Níl an teoiric, áfach, réasúnta.", "Níl an teoiric réasúnta, ámh."], "why": "Áfach is never first.", "lesson": "b2-09-l1"},
+  {"kind": "type", "en": "There were so many people that we had to stand.", "x": "Bhí an oiread sin daoine ann go raibh orainn seasamh.", "alts": ["Bhí an oiread sin daoine ann go mb'éigean dúinn seasamh.", "Bhí an oiread sin daoine ann gurbh éigean dúinn seasamh."], "why": "An oiread sin, then go raibh.", "lesson": "b2-09-l2"},
+  {"kind": "type", "en": "What causes the pollution?", "x": "Cad is cúis leis an truailliú?", "alts": ["Cad é is cúis leis an truailliú?", "Céard is cúis leis an truailliú?"], "why": "Is cúis le.", "lesson": "b2-09-l2"},
+  {"kind": "type", "en": "It can't be denied that the report is biased.", "x": "Ní féidir a shéanadh go bhfuil an tuarascáil claonta.", "alts": ["Ní féidir a shéanadh go bhfuil an tuairisc claonta.", "Ní féidir a shéanadh gur tuarascáil chlaonta í."], "why": "Denying takes go: go bhfuil.", "lesson": "b2-09-l3"},
+  {"kind": "order", "en": "As the years went by, his outlook changed.", "x": "De réir mar a chuaigh na blianta thart, d'athraigh a dhearcadh.", "why": "De réir mar a and the past.", "lesson": "b2-09-l2"},
+  {"kind": "fix", "bad": "Bhí siad amuigh in ainneoin an stoirm.", "x": "Bhí siad amuigh in ainneoin na stoirme.", "alts": ["Bhí siad amuigh d'ainneoin na stoirme."], "en": "They were out in spite of the storm.", "why": "In ainneoin takes the genitive.", "lesson": "b2-09-l1"},
+  {"kind": "fix", "bad": "Sin é an fáth tá na daoine óga ag imeacht.", "x": "Sin é an fáth a bhfuil na daoine óga ag imeacht.", "en": "That's the reason why the young people are leaving.", "why": "An fáth takes the indirect relative.", "lesson": "b2-09-l2"}
+ ]
+}

@@ -3458,7 +3458,7 @@ w.GA_CARDS = {
    }
   ],
   "how": {
-   "en": "One form per tense, no person after it. Present *-tar* / *-tear*, past *-adh* / *-eadh* (no séimhiú), future *-far* / *-fear*, conditional *-faí* / *-fí*.",
+   "en": "One form per tense, no person after it. Present *-tar* / *-tear*, past *-adh* / *-eadh* (no séimhiú), future *-far* / *-fear*, conditional *-faí* / *-fí*, past habitual *-taí* / *-tí*.",
    "ga": "Láithreach *-tar*, caite *-adh* (gan séimhiú), fáistineach *-far*, coinníollach *-faí*."
   },
   "table": {
@@ -4324,7 +4324,7 @@ w.GA_CARDS = {
     "ga": "*A haon, a dó, a trí...*"
    },
    {
-    "en": "With a noun: *aon* to *sé* lenite, *seacht* to *deich* eclipse: *trí chat*, *ocht gcat*. The noun stays singular.",
+    "en": "With a noun: *aon* to *sé* lenite (*aon* not d, t, s), *seacht* to *deich* eclipse: *trí chat*, *ocht gcat*. The noun stays singular.",
     "ga": "*Trí chat*, *ocht gcat*."
    },
    {
@@ -4758,7 +4758,7 @@ w.GA_CARDS = {
    }
   ],
   "how": {
-   "en": "*A* and séimhiú: *a dhéanann*, *a tháinig*; *d'* before a vowel or f in the past: *a d'ól*, *a d'fhág*. Tá becomes *atá*. *Deir*, *dúirt* and *fuair* never take séimhiú. Not: *nach* and urú, regular past *nár* and séimhiú.",
+   "en": "*A* and séimhiú: *a dhéanann*, *a tháinig*; *d'* before a vowel or f in the past: *a d'ól*, *a d'fhág*. Tá becomes *atá*. *Deir*, *dúirt* and *fuair* never take séimhiú. Not: *nach* and urú; in the past *nár* and séimhiú, but *nach raibh*, *nach ndearna*, *nach bhfaca*, *nach bhfuair*, *nach ndeachaigh*, *nach ndúirt*.",
    "ga": "*A* agus séimhiú: *a dhéanann*, *a d'ól*. *Atá*. Diúltach: *nach* agus urú, *nár* san aimsir chaite."
   },
   "table": {
@@ -4846,7 +4846,7 @@ w.GA_CARDS = {
    }
   ],
   "how": {
-   "en": "*A* and urú with the dependent form: *a bhfuil*, *a raibh*, *a ndéanann*. Regular past: *ar* and séimhiú: *ar dhíol*. Not: *nach* and urú, *nár* and séimhiú, as in the direct.",
+   "en": "*A* and urú with the dependent form: *a bhfuil*, *a raibh*, *a ndéanann*. In the past *ar* and séimhiú: *ar dhíol*, *ar tháinig*, *ar thug*; but *a raibh*, *a ndearna*, *a bhfaca*, *a bhfuair*, *a ndeachaigh*, *a ndúirt*. Not: *nach* and *nár*, as in the direct.",
    "ga": "*A* agus urú: *a bhfuil*, *a ndéanann*. Aimsir chaite rialta: *ar* agus séimhiú."
   },
   "table": {
@@ -4930,7 +4930,7 @@ w.GA_CARDS = {
    }
   ],
   "how": {
-   "en": "The joined word and urú; regular past adds *r* and séimhiú: *lena mbuaileann*, *lenar bhuail*. *Gach a* (all that) is indirect. *An té a* and *cibé rud a* are direct; *cibé áit a* is indirect.",
+   "en": "The joined word and urú; the past adds *r* and séimhiú (the six verbs with *a raibh*, *a bhfuair* and so on keep urú: *lena raibh*): *lena mbuaileann*, *lenar bhuail*. *Gach a* (all that) is indirect. *An té a* and *cibé rud a* are direct; *cibé áit a* is indirect.",
    "ga": "An cumasc agus urú; *r* agus séimhiú san aimsir chaite rialta. *Gach a* + urú."
   },
   "table": {
@@ -5009,7 +5009,7 @@ w.GA_CARDS = {
    }
   ],
   "how": {
-   "en": "*Go* and urú, *nach* and urú, with the dependent form: *go bhfuil*, *nach bhfuil*. Regular past: *gur* and *nár* with séimhiú, and no *d'*: *gur ól*. Six verbs keep *go* and *nach* in the past: bí, feic, déan, faigh, téigh, abair.",
+   "en": "*Go* and urú, *nach* and urú, with the dependent form: *go bhfuil*, *nach bhfuil*. In the past *gur* and *nár* with séimhiú, and no *d'*: *gur ól*. Six verbs keep *go* and *nach* in the past: bí, feic, déan, faigh, téigh, abair.",
    "ga": "*Go* agus *nach* agus urú; *gur* agus *nár* agus séimhiú san aimsir chaite rialta."
   },
   "table": {
@@ -5124,8 +5124,8 @@ w.GA_CARDS = {
     ],
     [
      "ba, consonant",
-     "gur + h",
-     "nár + h"
+     "gur + séimhiú",
+     "nár + séimhiú"
     ],
     [
      "ba, vowel or fh",
@@ -5149,7 +5149,7 @@ w.GA_CARDS = {
    }
   ],
   "tip": {
-   "en": "*Go mba* is also right for *gur* or *gurbh* in the past.",
+   "en": "*Go mba* is also right for *gur* or *gurbh* in the past: *go mba mhaith leis*, *go mba é* (*go mb'* before a noun or adjective with a vowel).",
    "ga": "Tá *go mba* ceart freisin."
   }
  },
@@ -5170,7 +5170,7 @@ w.GA_CARDS = {
     "ga": "*Dá*: an coinníollach sa dá leath."
    },
    {
-    "en": "*Mura*: if not, unless: *mura bhfuil*, *mura dtagann*. Regular past *murar*.",
+    "en": "*Mura*: if not, unless: *mura bhfuil*, *mura dtagann*. In the past *murar* and séimhiú (*murar tháinig*; but *mura raibh*).",
     "ga": "*Mura*: *mura bhfuil*; *murar* san aimsir chaite rialta."
    },
    {
@@ -5735,7 +5735,7 @@ w.GA_CARDS = {
   },
   "when": [
    {
-    "en": "The object of *ag* + verbal noun can't be a pronoun. *Ag* and the pronoun become one word: *tá mé á dhéanamh* (I'm doing it).",
+    "en": "The object of *ag* + verbal noun can't be a pronoun. It becomes a possessive before the verbal noun: *tá mé á dhéanamh* (I'm doing it), *tá siad do mo mholadh* (they're praising me).",
     "ga": "Ní féidir *ag déanamh é*: *tá mé á dhéanamh*."
    },
    {
@@ -6192,7 +6192,7 @@ w.GA_CARDS = {
     "ga": "Thart: *bhí mé ann ar feadh bliana*."
    },
    {
-    "en": "From now on: *beidh mé ann go ceann bliana*. In a while from now: *i gceann bliana*. Ago: *bliain ó shin*. By: *faoin Aoine*.",
+    "en": "From now on: *beidh mé ann go ceann bliana* (*ar feadh* is heard too). In a while from now: *i gceann bliana*. Ago: *bliain ó shin*. By: *faoin Aoine*.",
     "ga": "*Go ceann bliana*, *i gceann bliana*, *bliain ó shin*, *faoin Aoine*."
    }
   ],

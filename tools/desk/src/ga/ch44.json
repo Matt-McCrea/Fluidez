@@ -101,7 +101,8 @@
      {"x": "Dá gcuirfí an riail i bhfeidhm, bheadh an pháirc glan.", "en": "If the rule were enforced, the park would be clean."},
      {"x": "Thugtaí bia do na páistí ar scoil fadó.", "en": "The children used to be given food at school long ago."},
      {"x": "Ní bhfaighfear réiteach gan agóid.", "en": "A solution won't be found without a protest."},
-     {"x": "Dúradh linn go dtionólfaí cruinniú poiblí.", "en": "We were told that a public meeting would be held."}
+     {"x": "Dúradh linn go dtionólfaí cruinniú poiblí.", "en": "We were told that a public meeting would be held."},
+     {"x": "Rinneadh fógairt oifigiúil: ní dhíolfar an halla.", "en": "An official announcement was made: the hall will not be sold."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>Dhúnadh sé an siopa</i> is he used to shut the shop. The shop was shut has no séimhiú: <i>Dúnadh an siopa</i>.<br><i>gheobhfar</i> is wrong: <i>gheofar</i>.<br><i>Beidh déanta é</i> is wrong for it will be done: <i>Déanfar é</i>."}
    ],
@@ -145,18 +146,20 @@
      {"q": "An ___ ceol sa teach fadó? (clois, past habitual)", "x": "gcloistí", "en": "Did people use to hear music in the house long ago?", "why": "An puts urú on c: gcloistí."},
      {"q": "Ní ___ fíon sa teach sin. (ól, past habitual)", "x": "óltaí", "en": "Wine used not to be drunk in that house.", "why": "After ní there is no d': óltaí."}
     ]},
-    {"kind": "order", "title": "Put the words in order", "items": [
-     {"en": "Could the timetable be changed?", "x": "An bhféadfaí an tráthchlár a athrú?", "why": "Could it be: an bhféadfaí, the noun, a + verbal noun."},
-     {"en": "It was said that the hall would be sold.", "x": "Dúradh go ndíolfaí an halla.", "why": "After dúradh, would be: go ndíolfaí."},
-     {"en": "The alarm will be heard all over the town.", "x": "Cloisfear an t-aláram ar fud an bhaile.", "why": "The verb comes first."},
-     {"en": "Nobody will be let in without a ticket.", "x": "Ní ligfear aon duine isteach gan ticéad.", "why": "Aon duine is the object, so it comes after the verb."},
-     {"en": "Dogs are forbidden on the beach in summer.", "x": "Tá cosc ar mhadraí ar an trá sa samhradh.", "why": "Forbidden: tá cosc ar."},
-     {"en": "The rule would be enforced if there were a guard.", "x": "Chuirfí an riail i bhfeidhm dá mbeadh garda ann.", "why": "To enforce: cur i bhfeidhm."}
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "fógairt", "en": "announcement"},
+     {"x": "éigeandáil", "en": "emergency"},
+     {"x": "garda slándála", "en": "security guard"},
+     {"x": "láthair", "en": "spot, venue"},
+     {"x": "bagair", "en": "threaten"},
+     {"x": "éiligh", "en": "demand"},
+     {"x": "oifigiúil", "en": "official"},
+     {"x": "príobháideach", "en": "private"}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "The hall will be closed until Monday.", "x": "Dúnfar an halla go dtí an Luan.", "alts": ["Beidh an halla dúnta go dtí an Luan."], "why": "Will be closed: dúnfar."},
      {"en": "Nothing will be done this year.", "x": "Ní dhéanfar aon rud i mbliana.", "alts": ["Ní dhéanfar rud ar bith i mbliana.", "Ní dhéanfar dada i mbliana.", "Ní dhéanfar faic i mbliana."], "why": "Ní puts séimhiú on déanfar."},
-     {"en": "The timetable will be changed next month.", "x": "Athrófar an tráthchlár an mhí seo chugainn.", "alts": ["Athrófar an tráthchlár an mhí seo.", "An mhí seo chugainn athrófar an tráthchlár.", "Beidh an tráthchlár athraithe an mhí seo chugainn."], "why": "Will be changed: athrófar."},
+     {"en": "The timetable will be changed next month.", "x": "Athrófar an tráthchlár an mhí seo chugainn.", "alts": ["An mhí seo chugainn athrófar an tráthchlár.", "Beidh an tráthchlár athraithe an mhí seo chugainn."], "why": "Will be changed: athrófar."},
      {"en": "All the work used to be done by hand.", "x": "Dhéantaí an obair go léir de láimh.", "alts": ["Dhéantaí an obair ar fad de láimh.", "Dhéantaí an obair uile de láimh.", "Dhéantaí an obair go léir le láimh.", "Dhéantaí an obair ar fad le láimh."], "why": "Used to be done: dhéantaí."},
      {"en": "They say that a meeting will be held.", "x": "Deir siad go dtionólfar cruinniú.", "alts": ["Deirtear go dtionólfar cruinniú.", "Deir siad go mbeidh cruinniú ann.", "Deir siad go mbeidh cruinniú ar siúl."], "why": "Go puts urú on tionólfar."},
      {"en": "We were told that the gate would be opened at ten.", "x": "Dúradh linn go n-osclófaí an geata ar a deich.", "alts": ["Dúradh linn go n-osclófaí an geata ag a deich.", "Dúradh linn go n-osclófaí an geata ar a deich a chlog.", "Dúradh linn go n-osclófaí an geata ag a deich a chlog."], "why": "We were told: dúradh linn, then would be."},
@@ -219,7 +222,7 @@
      ["Saor in aisce", "Free of charge"]
     ], "targetCols": [0]},
     {"t": "h", "text": "Only: ní and ach"},
-    {"t": "p", "html": "The verb is negative, and what comes after <b>ach</b> is the only thing. A pronoun like <i>agam</i> comes before <b>ach</b>."},
+    {"t": "p", "html": "The verb is negative, and what comes after <b>ach</b> is the only thing. A word like <i>agam</i> or <i>orm</i> comes before <b>ach</b>."},
     {"t": "list", "items": [
      "<i>Ní ligfear isteach ach daoine a bhfuil ticéad acu.</i>: Only people who have a ticket will be let in.",
      "<i>Ní osclaítear an oifig ach ar maidin.</i>: The office is opened only in the morning.",
@@ -283,6 +286,16 @@
      {"x": "Ar fáil anseo", "en": "Available here"},
      {"x": "Tá cosc ar mhadraí.", "en": "No dogs."}
     ]},
+    {"kind": "match", "title": "Words", "items": [
+     {"x": "príosún", "en": "prison"},
+     {"x": "pionós", "en": "punishment"},
+     {"x": "foláireamh", "en": "warning"},
+     {"x": "fíneáil", "en": "fine"},
+     {"x": "aisíoc", "en": "refund"},
+     {"x": "neamhghnách", "en": "unusual"},
+     {"x": "feabhsaigh", "en": "improve"},
+     {"x": "míshásta", "en": "dissatisfied"}
+    ]},
     {"kind": "gap", "title": "The missing word", "help": "One word in each gap.", "items": [
      {"q": "Ná ___ tobac anseo. (caith)", "x": "caitear", "en": "No smoking here.", "why": "Ná + the present form: caitear."},
      {"q": "Ná ___ an fhuinneog seo. (oscail)", "x": "hosclaítear", "en": "Do not open this window.", "why": "Ná puts h before a vowel."},
@@ -297,9 +310,9 @@
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
      {"en": "Smoking is not allowed in the playground.", "x": "Ní cheadaítear tobac sa chlós súgartha.", "alts": ["Tá cosc ar thobac sa chlós súgartha.", "Níl cead tobac a chaitheamh sa chlós súgartha.", "Tá cosc ar thobac a chaitheamh sa chlós súgartha.", "Tá cosc ar chaitheamh tobac sa chlós súgartha.", "Ná caitear tobac sa chlós súgartha.", "Ní cheadaítear caitheamh tobac sa chlós súgartha.", "Ní cheadaítear tobac a chaitheamh sa chlós súgartha.", "Tá cosc ar thoitíní sa chlós súgartha."], "why": "Is not allowed: ní cheadaítear."},
-     {"en": "Only members will be let in.", "x": "Ní ligfear isteach ach baill.", "alts": ["Ní ligfear ach baill isteach."], "why": "Only: ní and ach."},
-     {"en": "I wish to complain about the noise.", "x": "Is mian liom gearán a dhéanamh faoin torann.", "alts": ["Ba mhaith liom gearán a dhéanamh faoin torann.", "Ba mhian liom gearán a dhéanamh faoin torann.", "Teastaíonn uaim gearán a dhéanamh faoin torann.", "Tá mé ag iarraidh gearán a dhéanamh faoin torann.", "Táim ag iarraidh gearán a dhéanamh faoin torann."], "why": "To complain about: gearán a dhéanamh faoi."},
-     {"en": "The application form must be filled in before Friday.", "x": "Caithfear an fhoirm iarratais a líonadh roimh an Aoine.", "alts": ["Ní mór an fhoirm iarratais a líonadh roimh an Aoine.", "Is gá an fhoirm iarratais a líonadh roimh an Aoine.", "Tá an fhoirm iarratais le líonadh roimh an Aoine."], "why": "Must be: caithfear."},
+     {"en": "Only members will be let in.", "x": "Ní ligfear isteach ach baill.", "alts": ["Ní ligfear ach baill isteach.", "Ní ligfear isteach ach na baill."], "why": "Only: ní and ach."},
+     {"en": "I wish to complain about the noise.", "x": "Is mian liom gearán a dhéanamh faoin torann.", "alts": ["Ba mhaith liom gearán a dhéanamh faoin torann.", "Ba mhian liom gearán a dhéanamh faoin torann.", "Is mian liom gearán a dhéanamh mar gheall ar an torann.", "Ba mhaith liom gearán a dhéanamh mar gheall ar an torann.", "Teastaíonn uaim gearán a dhéanamh faoin torann.", "Tá mé ag iarraidh gearán a dhéanamh faoin torann.", "Táim ag iarraidh gearán a dhéanamh faoin torann."], "why": "To complain about: gearán a dhéanamh faoi."},
+     {"en": "The application form must be filled in before Friday.", "x": "Caithfear an fhoirm iarratais a líonadh roimh an Aoine.", "alts": ["Ní mór an fhoirm iarratais a líonadh roimh an Aoine.", "Caithfear an fhoirm iarratais a chomhlánú roimh an Aoine.", "Ní mór an fhoirm iarratais a chomhlánú roimh an Aoine.", "Is gá an fhoirm iarratais a líonadh roimh an Aoine.", "Tá an fhoirm iarratais le líonadh roimh an Aoine."], "why": "Must be: caithfear."},
      {"en": "My letter was not answered.", "x": "Níor freagraíodh mo litir.", "alts": ["Níor freagraíodh mo litirse.", "Níor tugadh freagra ar mo litir."], "why": "No séimhiú after níor."},
      {"en": "I was told that it would be repaired before the summer.", "x": "Dúradh liom go ndeiseofaí é roimh an samhradh.", "alts": ["Dúradh liom go ndeiseofaí roimh an samhradh é.", "Dúradh liom go ndeiseofaí í roimh an samhradh.", "Dúradh liom go ndeiseofaí roimh an samhradh í.", "Dúradh liom go mbeadh sé deisithe roimh an samhradh."], "why": "After dúradh, would be: go ndeiseofaí."},
      {"en": "I would be grateful if you answered this letter.", "x": "Bheinn buíoch díot dá bhfreagrófá an litir seo.", "alts": ["Bheinn buíoch dá bhfreagrófá an litir seo.", "Bheinn buíoch díot ach an litir seo a fhreagairt.", "Bheinn buíoch díot dá dtabharfá freagra ar an litir seo."], "why": "If you answered: dá bhfreagrófá."},
@@ -342,8 +355,7 @@
      "<i>Tá mé ag casacht.</i>: I'm coughing.",
      "<i>Tá a croí lag.</i>: Her heart is weak.",
      "<i>Bhris sí a cos.</i>: She broke her leg.",
-     "<i>Gortaíodh é.</i>: He was injured.",
-     "<i>Tá ailléirge orm le cnónna.</i>: I'm allergic to nuts."
+     "<i>Gortaíodh é.</i>: He was injured."
     ]},
     {"t": "h", "text": "The body in the genitive"},
     {"t": "table", "head": ["Irish", "English"], "rows": [
@@ -388,6 +400,9 @@
      {"x": "Bhí an t-allas ag rith liom, agus bhí pian i m'ucht.", "en": "The sweat was running off me, and I had a pain in my chest."},
      {"x": "Thug an poitigéir vitimíní agus piollairí dom.", "en": "The pharmacist gave me vitamins and pills."},
      {"x": "Tugadh instealladh di, mar bhí eagla uirthi roimh an bhfliú.", "en": "She was given an injection, because she was afraid of the flu."},
+     {"x": "Dúradh liom gur ailléirge a bhí ann.", "en": "I was told that it was an allergy."},
+     {"x": "Tá m'ordóg briste, agus tá pian i mo sháil freisin.", "en": "My thumb is broken, and I have a pain in my heel too."},
+     {"x": "Coinníodh san otharlann í, mar gortaíodh matán ina huillinn.", "en": "She was kept in the infirmary, because a muscle in her elbow was injured."},
      {"x": "Bhí ailse ar m'athair, ach tá biseach air anois.", "en": "My father had cancer, but he has recovered now."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>Tá slaghdán agam</i> is wrong: <i>Tá slaghdán orm</i>.<br><i>Fuair sí scaoilte</i> is wrong for she was let go: <i>Scaoileadh í</i>.<br><i>Thug sé suas na toitíní</i> is wrong: <i>D'éirigh sé as na toitíní</i>."}
@@ -419,6 +434,8 @@
      {"q": "Dúradh linn go ___ abhaile í. (scaoil)", "x": "scaoilfí", "en": "We were told that she would be let home.", "why": "After dúradh, would be: scaoilfí."},
      {"q": "Bhí pian ___ air i ndiaidh na hoibre. (droim)", "x": "droma", "en": "He had back pain after the work.", "why": "Droim becomes droma."},
      {"q": "Tóg piollaire amháin trí ___ sa lá. (uair)", "x": "huaire", "en": "Take one pill three times a day.", "why": "After three, uair becomes huaire."},
+     {"q": "Fuair sé bás de ___ croí. (taom)", "x": "thaom", "en": "He died of a heart attack.", "why": "De puts séimhiú on taom."},
+     {"q": "Bhris sí a ___ nuair a thit sí. (uillinn)", "x": "huillinn", "en": "She broke her elbow when she fell.", "why": "A (her) puts h before a vowel."},
      {"q": "Tá biseach ___ anois, buíochas le Dia. (her)", "x": "uirthi", "en": "She has recovered now, thank God.", "why": "Biseach is on her: uirthi."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
@@ -432,7 +449,7 @@
      {"en": "Take one pill three times a day.", "x": "Tóg piollaire amháin trí huaire sa lá.", "alts": ["Tóg piollaire trí huaire sa lá.", "Glac piollaire amháin trí huaire sa lá.", "Tóg piollaire amháin trí huaire in aghaidh an lae.", "Tóg piollaire amháin trí uair sa lá."], "why": "Three times: trí huaire."}
     ]},
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
-     {"bad": "Dhúnfar an halla amárach.", "x": "Dúnfar an halla amárach.", "alts": ["Dúntar an halla amárach.", "Beidh an halla dúnta amárach."], "en": "The hall will be closed tomorrow.", "why": "The future has no séimhiú."},
+     {"bad": "Dhúnfar an halla amárach.", "x": "Dúnfar an halla amárach.", "alts": ["Beidh an halla dúnta amárach."], "en": "The hall will be closed tomorrow.", "why": "The future has no séimhiú."},
      {"bad": "Dúirt sé go ndúnfar an scoil.", "x": "Dúirt sé go ndúnfaí an scoil.", "en": "He said that the school would be closed.", "why": "After dúirt, will be becomes would be."},
      {"bad": "Níl ach é agam.", "x": "Níl agam ach é.", "en": "It's all I have.", "why": "Agam comes before ach."},
      {"bad": "Rinne mé gearán ar an mboladh.", "x": "Rinne mé gearán faoin mboladh.", "alts": ["Rinne mé gearán faoin bholadh.", "Rinne mé gearán mar gheall ar an mboladh.", "Rinne mé gearán i dtaobh an bholaidh."], "en": "I complained about the smell.", "why": "To complain about: gearán a dhéanamh faoi."},
@@ -554,7 +571,7 @@
     [
      {"x": "1. Halla an bhaile", "en": "1. The town hall"},
      {"x": "Tá an halla seo dúnta.", "en": "This hall is closed."},
-     {"x": "Ní cheadaítear d'aon duine dul isteach ach oifigigh na comhairle.", "en": "Nobody is allowed to go in except council officers."},
+     {"x": "Ní cheadaítear d'aon duine ach d'oifigigh na comhairle dul isteach.", "en": "Nobody is allowed to go in except council officers."},
      {"x": "Tá an díon dainséarach, agus rachfar chun dlí má bhristear an riail seo.", "en": "The roof is dangerous, and legal action will be taken if this rule is broken."}
     ],
     [
@@ -684,7 +701,7 @@
    "paras": [
     [
      {"x": "Seo Raidió an Chuain, agus seo í an nuacht ar a hocht a chlog.", "en": "This is Raidió an Chuain, and this is the news at eight o'clock.", "s": "Fear"},
-     {"x": "Dúnadh halla Bhaile an Chuain ag tús na míosa, agus tá sé dúnta fós.", "en": "The hall in Baile an Chuain was closed at the beginning of the month, and it is still closed.", "s": "Fear"},
+     {"x": "Dúnadh halla Bhaile an Chuain i lár na míosa, agus tá sé dúnta fós.", "en": "The hall in Baile an Chuain was closed in the middle of the month, and it is still closed.", "s": "Fear"},
      {"x": "Dúirt an chomhairle aréir go n-iniúchfaí an díon Dé hAoine.", "en": "The council said last night that the roof would be inspected on Friday.", "s": "Fear"},
      {"x": "B'fhéidir go mbeadh daichead míle euro ag teastáil.", "en": "Forty thousand euro might be needed.", "s": "Fear"},
      {"x": "Má bhíonn costas níos mó ná sin air, b'fhéidir go leagfaí an halla ar fad.", "en": "If it costs more than that, the whole hall might be knocked down.", "s": "Fear"}
@@ -750,7 +767,7 @@
    "title": "A phone call from the hospital",
    "intro": "Nina tells Seán on the phone what they were told at the hospital.",
    "lines": [
-    {"en": "Nóra was brought to hospital last night, but she is out of danger.", "x": "Tugadh Nóra go dtí an t-ospidéal aréir, ach tá sí as baol.", "alts": ["Tugadh Nóra chuig an ospidéal aréir, ach tá sí as baol.", "Tugadh Nóra go dtí an t-ospidéal aréir, ach tá sí as contúirt.", "Tugadh Nóra chun an ospidéil aréir, ach tá sí as baol."]},
+    {"en": "Nóra was brought to hospital last night, but she is out of danger.", "x": "Tugadh Nóra go dtí an t-ospidéal aréir, ach tá sí as baol.", "alts": ["Tugadh Nóra chuig an ospidéal aréir, ach tá sí as baol.", "Tugadh Nóra go dtí an t-ospidéal aréir, ach tá sí as contúirt.", "Tugadh Nóra go dtí an t-ospidéal aréir, ach tá sí ó bhaol.", "Tugadh Nóra chun an ospidéil aréir, ach tá sí as baol."]},
     {"en": "We were told that a blood test would be done in the morning.", "x": "Dúradh linn go ndéanfaí scrúdú fola ar maidin.", "alts": ["Dúradh linn go ndéanfaí tástáil fola ar maidin."]},
     {"en": "Nothing else will be done until Monday.", "x": "Ní dhéanfar aon rud eile go dtí an Luan.", "alts": ["Ní dhéanfar rud ar bith eile go dtí an Luan.", "Ní dhéanfar aon rud eile go dtí Dé Luain."]},
     {"en": "Visitors are not allowed after eight o'clock.", "x": "Ní cheadaítear cuairteoirí tar éis a hocht a chlog.", "alts": ["Ní cheadaítear cuairteoirí i ndiaidh a hocht a chlog.", "Níl cead ag cuairteoirí teacht isteach tar éis a hocht a chlog.", "Ní ligtear cuairteoirí isteach tar éis a hocht a chlog.", "Ní cheadaítear cuairteoirí tar éis a hocht."]},
@@ -860,12 +877,12 @@
   {"kind": "gap", "q": "Ní ghlacfar ___ foirmeacha gan síniú.", "x": "le", "en": "Forms without a signature will not be accepted.", "why": "To accept: glac le.", "lesson": "b1-16-l2"},
   {"kind": "gap", "q": "Bhí tinneas ___ uirthi. (ceann)", "x": "cinn", "en": "She had a headache.", "why": "Ceann becomes cinn.", "lesson": "b1-16-l3"},
   {"kind": "gap", "q": "Scaoilfear abhaile amárach ___. (him)", "x": "é", "en": "He will be let home tomorrow.", "why": "The object of the autonomous is é.", "lesson": "b1-16-l3"},
-  {"kind": "type", "en": "Could the price be reduced?", "x": "An bhféadfaí an praghas a laghdú?", "why": "Could it be: an bhféadfaí.", "lesson": "b1-16-l1"},
+  {"kind": "type", "en": "Could the price be reduced?", "x": "An bhféadfaí an praghas a laghdú?", "alts": ["An bhféadfaí an praghas a ísliú?"], "why": "Could it be: an bhféadfaí.", "lesson": "b1-16-l1"},
   {"kind": "type", "en": "It was said that the school would not be sold.", "x": "Dúradh nach ndíolfaí an scoil.", "why": "After dúradh, would not be: nach ndíolfaí.", "lesson": "b1-16-l1"},
   {"kind": "type", "en": "Dogs are forbidden in the park.", "x": "Tá cosc ar mhadraí sa pháirc.", "alts": ["Ní cheadaítear madraí sa pháirc.", "Níl cead ag madraí dul isteach sa pháirc."], "why": "Forbidden: tá cosc ar.", "lesson": "b1-16-l2"},
   {"kind": "type", "en": "The door has not been repaired yet.", "x": "Níor deisíodh an doras fós.", "alts": ["Níor deisíodh an doras go fóill.", "Níl an doras deisithe fós.", "Níl an doras deisithe go fóill."], "why": "No séimhiú after níor: deisíodh.", "lesson": "b1-16-l2"},
   {"kind": "type", "en": "The pharmacist will be sent for.", "x": "Cuirfear fios ar an bpoitigéir.", "alts": ["Cuirfear fios ar an phoitigéir."], "why": "To send for: fios a chur ar.", "lesson": "b1-16-l3"},
-  {"kind": "fix", "bad": "Ceadófar cártaí amháin.", "x": "Ní cheadófar ach cártaí.", "en": "Only cards will be allowed.", "why": "Only: ní and ach.", "lesson": "b1-16-l2"},
+  {"kind": "fix", "bad": "Iarrtar do thaistealaithe clárú ag an deasc.", "x": "Iarrtar ar thaistealaithe clárú ag an deasc.", "en": "Travellers are asked to register at the desk.", "why": "To ask someone to do: iarr ar.", "lesson": "b1-16-l2"},
   {"kind": "fix", "bad": "Scaoileadh sé abhaile aréir.", "x": "Scaoileadh abhaile aréir é.", "alts": ["Scaoileadh é abhaile aréir.", "Scaoileadh abhaile é aréir."], "en": "He was let home last night.", "why": "The object of the autonomous is é.", "lesson": "b1-16-l3"}
  ]
 }

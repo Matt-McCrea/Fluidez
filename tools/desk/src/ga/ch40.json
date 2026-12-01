@@ -31,7 +31,7 @@
     {"x": "mín", "en": "smooth"},
     {"x": "gleoite", "en": "lovely, pretty"},
     {"x": "folláin", "en": "healthy"},
-    {"x": "laisteas (de)", "en": "to the south (of)"},
+    {"x": "laisteas de", "en": "to the south of"},
     {"x": "mullach (m)", "en": "summit"},
     {"x": "ionad pobail (m)", "en": "community centre"},
     {"x": "ionad sláinte (m)", "en": "health centre"}
@@ -58,7 +58,7 @@
      ["not", "an áit nach bhfuil solas", "the place where there's no light"],
      ["not, regular past", "an áit nár fhan siad", "the place where they didn't stay"]
     ], "targetCols": [1]},
-    {"t": "p", "html": "The d' of the past goes after ar: <i>d'fhan mé</i>, but <i>an áit ar fhan mé</i>."},
+    {"t": "p", "html": "There's no d' after ar: <i>d'fhan mé</i>, but <i>an áit ar fhan mé</i>."},
     {"t": "h", "text": "Irregular past"},
     {"t": "table", "head": ["Past", "The place where", "English"], "rows": [
      ["bhí", "an áit a raibh sí", "where she was"],
@@ -158,7 +158,7 @@
      {"en": "Where is the place where you bought the map?", "x": "Cá bhfuil an áit ar cheannaigh tú an léarscáil?", "alts": ["Cá bhfuil an áit ar cheannaigh sibh an léarscáil?", "Cá bhfuil an áit inar cheannaigh tú an léarscáil?", "Cá bhfuil an áit inar cheannaigh sibh an léarscáil?"], "why": "Cá asks. The place where is an áit ar."},
      {"en": "The path is narrow in the place where the well is.", "x": "Tá an cosán cúng san áit a bhfuil an tobar.", "alts": ["Tá an cosán cúng san áit ina bhfuil an tobar."], "why": "San áit a bhfuil."},
      {"en": "I'll be in the place where we were yesterday.", "x": "Beidh mé san áit a rabhamar inné.", "alts": ["Beidh mé san áit a raibh muid inné.", "Beidh mé san áit ina rabhamar inné.", "Beidh mé san áit ina raibh muid inné."], "why": "The indirect form of bhíomar is rabhamar."},
-     {"en": "The bus doesn't stop in the place where I work.", "x": "Ní stopann an bus san áit a n-oibrím.", "alts": ["Ní stadann an bus san áit a n-oibrím.", "Ní stopann an bus san áit ina n-oibrím.", "Ní stadann an bus san áit ina n-oibrím.", "Ní stopann an bus san áit a bhfuil mé ag obair.", "Ní stopann an bus san áit a mbím ag obair.", "Ní stopann an bus san áit ina bhfuil mé ag obair.", "Ní stadann an bus san áit a bhfuil mé ag obair."], "why": "A puts n- before a vowel."},
+     {"en": "The bus doesn't stop in the place where I work.", "x": "Ní stopann an bus san áit a n-oibrím.", "alts": ["Ní stadann an bus san áit a n-oibrím.", "Ní stopann an bus san áit ina n-oibrím.", "Ní stadann an bus san áit ina n-oibrím.", "Ní stopann an bus san áit a bhfuil mé ag obair.", "Ní stopann an bus san áit a mbím ag obair.", "Ní stopann an bus san áit ina bhfuil mé ag obair.", "Ní stadann an bus san áit a bhfuil mé ag obair.", "Ní stadann an bus san áit a mbím ag obair.", "Ní stadann an bus san áit ina bhfuil mé ag obair."], "why": "A puts n- before a vowel."},
      {"en": "When I was young there was a tower on the headland.", "x": "Nuair a bhí mé óg, bhí túr ar an gceann tíre.", "alts": ["Nuair a bhí mé óg bhí túr ar an cheann tíre.", "Bhí túr ar an gceann tíre nuair a bhí mé óg.", "Bhí túr ar an cheann tíre nuair a bhí mé óg."], "why": "Nuair a bhí: direct."},
      {"en": "The hotel where we stayed was lovely.", "x": "Bhí an t-óstán ar fhanamar ann go hálainn.", "alts": ["Bhí an t-óstán ar fhan muid ann go hálainn.", "Bhí an t-óstán inar fhanamar go hálainn.", "Bhí an t-óstán inar fhan muid go hálainn.", "Bhí an t-óstán ar fhanamar ann gleoite.", "Bhí an t-óstán ar fhan muid ann gleoite.", "Bhí an t-óstán inar fhanamar gleoite.", "Bhí an t-óstán ar fhanamar ann go deas.", "Bhí an t-óstán ar fhanamar ann álainn."], "why": "Ar + séimhiú, and ann after óstán."}
     ]}
@@ -253,7 +253,7 @@
      {"x": "Tá mo sheanathair bodhar, agus sin an fáth a labhraíonn sé chomh hard sin.", "en": "My grandfather is deaf, and that's why he speaks so loudly."},
      {"x": "Cad is cúis leis an gcasacht sin, an fliú nó toitíní?", "en": "What is the cause of that cough, flu or cigarettes?"}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>an fáth tá sé anseo</i> is wrong: <i>an fáth a bhfuil sé anseo</i>.<br><i>Cén fáth tá tú</i> and <i>Cén fáth atá tú</i> are wrong: <i>Cén fáth a bhfuil tú</i>.<br><i>Conas a bhfuil sé</i> and <i>Cathain go dtáinig sí</i> are wrong: <i>Conas atá sé, Cathain a tháinig sí</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>an fáth tá sé anseo</i> is wrong: <i>an fáth a bhfuil sé anseo</i>.<br><i>Cén fáth tá tú</i> and <i>Cén fáth atá tú</i> are wrong: <i>Cén fáth a bhfuil tú</i>.<br><i>Conas a bhfuil sé</i> and <i>Cathain ar tháinig sí</i> are wrong: <i>Conas atá sé, Cathain a tháinig sí</i>."}
    ],
    "rules": [
     "The reason why: an fáth a + urú, ar + séimhiú in the regular past",
@@ -307,7 +307,7 @@
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "Why is your hand sore?", "x": "Cén fáth a bhfuil do lámh nimhneach?", "alts": ["Cén fáth a bhfuil do lámh tinn?", "Cén fáth a bhfuil do lámh frithir?", "Cad chuige a bhfuil do lámh nimhneach?", "Cad ina thaobh go bhfuil do lámh nimhneach?", "Cad ina thaobh a bhfuil do lámh nimhneach?"], "why": "Cén fáth a bhfuil."},
      {"en": "Why didn't you go home?", "x": "Cén fáth nach ndeachaigh tú abhaile?", "alts": ["Cén fáth nach ndeachaigh sibh abhaile?", "Cad chuige nach ndeachaigh tú abhaile?", "Cad ina thaobh nach ndeachaigh tú abhaile?"], "why": "The negative of chuaigh after cén fáth is nach ndeachaigh."},
-     {"en": "That's why I came.", "x": "Sin an fáth ar tháinig mé.", "alts": ["Sin é an fáth ar tháinig mé.", "Sin an chúis ar tháinig mé.", "Sin í an chúis ar tháinig mé."], "why": "An fáth ar tháinig."},
+     {"en": "That's why I came.", "x": "Sin an fáth ar tháinig mé.", "alts": ["Sin é an fáth ar tháinig mé.", "Sin an chúis ar tháinig mé.", "Sin í an chúis ar tháinig mé.", "Is é sin an fáth ar tháinig mé."], "why": "An fáth ar tháinig."},
      {"en": "When did he get the medicine?", "x": "Cathain a fuair sé an cógas?", "alts": ["Cén uair a fuair sé an cógas?", "Cathain a fuair sé an leigheas?", "Cén uair a fuair sé an leigheas?", "Cá huair a fuair sé an cógas?"], "why": "Cathain is direct: a fuair."},
      {"en": "I love the way she tells a story.", "x": "Is breá liom an chaoi a n-insíonn sí scéal.", "alts": ["Is breá liom an tslí a n-insíonn sí scéal.", "Is breá liom an dóigh a n-insíonn sí scéal.", "Is aoibhinn liom an chaoi a n-insíonn sí scéal."], "why": "An chaoi a, and n- before a vowel."},
      {"en": "How did you do it?", "x": "Conas a rinne tú é?", "alts": ["Cén chaoi a ndearna tú é?", "Cén dóigh a ndearna tú é?", "Cén tslí a ndearna tú é?", "Conas a rinne sibh é?", "Cén chaoi a ndearna sibh é?", "Conas a rinne tú sin?", "Conas a rinne tú é sin?"], "why": "Conas is direct. Cén chaoi is indirect."},
@@ -385,7 +385,7 @@
      ["chonac", "chonaic mé", "I saw"],
      ["níor dheineas", "ní dhearna mé", "I didn't do"],
      ["cad ina thaobh?", "cén fáth?", "why?"],
-     ["ná", "nach", "that not, isn't it"]
+     ["ná", "nach", "not (in a question, or after that)"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "A place, from far to near"},
     {"t": "list", "items": [
@@ -561,7 +561,7 @@
     {"x": "beagnach", "en": "almost"}
    ],
    "questions": [
-    {"q": "Why isn't Eibhlín at home?", "options": ["she is ill in hospital", "they were expected on Tuesday", "she went to London"], "answer": 1},
+    {"q": "When did Eibhlín expect Nina and Eoin?", "options": ["on Sunday", "on Tuesday", "on Wednesday"], "answer": 1},
     {"q": "What did Eibhlín think of the priest's sermon?", "options": ["it was beautiful", "she couldn't hear it", "it was too long"], "answer": 2},
     {"q": "What makes Nina think of the hospital?", "options": ["Róisín's message", "what the priest says", "a photograph"], "answer": 0},
     {"q": "What is Eibhlín doing in the ward?", "options": ["waiting for a doctor", "visiting old people", "working at night"], "answer": 1},
@@ -760,7 +760,7 @@
     {"en": "She wasn't ill, but she was cross because we were late.", "x": "Ní raibh sí tinn, ach bhí sí crosta mar bhíomar déanach.", "alts": ["Ní raibh sí tinn, ach bhí sí crosta mar bhí muid déanach.", "Ní raibh sí tinn, ach bhí fearg uirthi mar bhíomar déanach.", "Ní raibh sí tinn, ach bhí sí crosta mar bhíomar mall.", "Ní raibh sí tinn, ach bhí sí feargach mar bhíomar déanach."]},
     {"en": "That's why she left London: her friend went home without saying goodbye.", "x": "Sin an fáth ar fhág sí Londain: chuaigh a cara abhaile gan slán a fhágáil.", "alts": ["Sin é an fáth ar fhág sí Londain: chuaigh a cara abhaile gan slán a fhágáil.", "Sin an fáth ar fhág sí Londain: chuaigh a cara abhaile gan slán a rá.", "Sin an fáth ar fhág sí Londain: d'imigh a cara abhaile gan slán a fhágáil.", "Sin é an fáth ar fhág sí Londain: d'imigh a cara abhaile gan slán a fhágáil.", "Sin an fáth ar fhág sí Londain: d'imigh a cara abhaile gan slán a rá."]},
     {"en": "I love the way she sings.", "x": "Is breá liom an chaoi a gcanann sí.", "alts": ["Is breá liom an tslí a gcanann sí.", "Is breá liom an dóigh a gcanann sí.", "Is aoibhinn liom an chaoi a gcanann sí."]},
-    {"en": "She gave us two lines, and that's all we have.", "x": "Thug sí dhá líne dúinn, agus sin a bhfuil againn.", "alts": ["Thug sí dúinn dhá líne, agus sin a bhfuil againn.", "Thug sí dhá líne dúinn agus sin gach a bhfuil againn.", "Thug sí dhá líne dúinn agus sin é a bhfuil againn."]},
+    {"en": "She gave us two lines, and that's all we have.", "x": "Thug sí dhá líne dúinn, agus sin a bhfuil againn.", "alts": ["Thug sí dúinn dhá líne, agus sin a bhfuil againn.", "Thug sí dhá líne dúinn agus sin gach a bhfuil againn.", "Thug sí dhá líne dúinn agus sin é a bhfuil againn.", "Thug sí dhá líne dúinn, agus sin an méid atá againn."]},
     {"en": "The house where she was born is in the west, above the ocean.", "x": "Tá an teach ar rugadh í ann thiar, os cionn an aigéin.", "alts": ["Tá an teach inar rugadh í thiar, os cionn an aigéin.", "Tá an teach ar rugadh í ann san iarthar, os cionn an aigéin.", "Tá an teach inar rugadh í san iarthar, os cionn an aigéin."]},
     {"en": "I'll tell you all that she said when I come home.", "x": "Inseoidh mé duit gach a ndúirt sí nuair a thiocfaidh mé abhaile.", "alts": ["Inseoidh mé duit gach rud a dúirt sí nuair a thiocfaidh mé abhaile.", "Nuair a thiocfaidh mé abhaile, inseoidh mé duit gach a ndúirt sí.", "Nuair a thiocfaidh mé abhaile, inseoidh mé duit gach rud a dúirt sí.", "Déarfaidh mé leat gach a ndúirt sí nuair a thiocfaidh mé abhaile.", "Inseoidh mé gach a ndúirt sí duit nuair a thiocfaidh mé abhaile."]}
    ]
@@ -789,7 +789,7 @@
    "title": "At the hospital desk",
    "brief": "You're at the desk in a hospital. Be polite. A friend of yours, Máire Ní Shé, is a patient. Find out where she is and when you can see her. You have flowers with you.",
    "turns": [
-    {"npc": "Dia duit. An féidir liom cabhrú leat?", "npcEn": "Hello. Can I help you?", "intent": "Return the greeting, and say you're looking for Máire Ní Shé.", "accept": ["Dia is Muire duit. Tá mé ag lorg Mháire Ní Shé.", "Dia is Muire duit. Ba mhaith liom Máire Ní Shé a fheiceáil, le do thoil.", "Dia is Muire duit. Tá mé anseo chun Máire Ní Shé a fheiceáil."], "require": [{"label": "Return the greeting", "type": "regex", "pattern": "dia |maidin mhaith|tráthnóna maith|haigh"}, {"label": "Say who you're looking for", "type": "regex", "pattern": "m(h)?áire"}]},
+    {"npc": "Dia duit. An féidir liom cabhrú leat?", "npcEn": "Hello. Can I help you?", "intent": "Return the greeting, and say you're looking for Máire Ní Shé.", "accept": ["Dia is Muire duit. Tá mé ag lorg Mháire Ní Shé.", "Dia is Muire duit. Ba mhaith liom Máire Ní Shé a fheiceáil, le do thoil.", "Dia is Muire duit. Tá mé anseo chun Máire Ní Shé a fheiceáil."], "require": [{"label": "Return the greeting", "type": "regex", "pattern": "dia\\b|maidin mhaith|tráthnóna maith|haigh"}, {"label": "Say who you're looking for", "type": "regex", "pattern": "m(h)?áire"}]},
     {"npc": "Cén fáth a bhfuil sí san ospidéal?", "npcEn": "Why is she in hospital?", "intent": "Say that she fell and hurt her hand.", "accept": ["Thit sí agus ghortaigh sí a lámh.", "Thit sí inné, agus ghortaigh sí a lámh.", "Mar thit sí, agus tá a lámh gortaithe."], "require": [{"label": "Say that she fell", "type": "contains", "any": ["thit"]}, {"label": "Mention her hand", "type": "regex", "pattern": "lámh"}]},
     {"npc": "Tá sí i mbarda a trí.", "npcEn": "She's in ward three.", "intent": "Ask how to get there.", "accept": ["Conas a rachaidh mé ann?", "Cén chaoi a rachaidh mé ann, le do thoil?", "Cá bhfuil an barda sin, le do thoil?"], "require": [{"label": "Ask the way", "type": "regex", "pattern": "conas a|cén (chaoi|tslí|dóigh|bealach)|cá bhfuil|cén áit"}]},
     {"npc": "Téigh suas an staighre agus cas ar chlé, san áit a bhfuil an doras gorm.", "npcEn": "Go up the stairs and turn left, where the blue door is.", "intent": "Thank them, and ask when you can see her.", "accept": ["Go raibh maith agat. Cathain is féidir liom í a fheiceáil?", "Go raibh maith agat. Cén uair a bheidh cead agam í a fheiceáil?", "Go raibh míle maith agat. Cathain a bheidh cead agam dul isteach?"], "require": [{"label": "Say thanks", "type": "contains", "any": ["maith agat", "buíochas"]}, {"label": "Ask when", "type": "regex", "pattern": "cathain|cén uair|cén t-am"}]},
@@ -809,7 +809,7 @@
     {"x": "Cén fáth ar fhág tú an áit sin, nó cén fáth ar fhan tú ann?", "en": "Why did you leave that place, or why did you stay there?", "s": "Seán", "hints": ["sin an fáth ar", "mar", "mar gheall ar"], "model": [{"x": "Fuair mé post sa chathair, agus sin an fáth ar imigh mé.", "en": "I got a job in the city, and that's why I left."}, {"x": "Ach téim ar ais gach mí, mar tá mo mháthair ina cónaí ann fós.", "en": "But I go back every month, because my mother still lives there."}]},
     {"x": "Inis dom faoi theach nó siopa nach bhfuil ann anois.", "en": "Tell me about a house or a shop that isn't there now.", "s": "Máire", "hints": ["san áit a raibh", "bhíodh", "gach a raibh"], "model": [{"x": "Bhí siopa leabhar ag barr na sráide, an áit a gcaithinn gach Satharn.", "en": "There was a bookshop at the top of the street, the place where I used to spend every Saturday."}, {"x": "Dhún sé cúig bliana ó shin, agus tá óstán san áit a raibh sé.", "en": "It closed five years ago, and there's a hotel in the place where it was."}]},
     {"x": "Cén fáth a bhfuil tú ag foghlaim na Gaeilge?", "en": "Why are you learning Irish?", "s": "Seán", "hints": ["tá mé ag foghlaim na Gaeilge mar", "sin an fáth a"], "model": [{"x": "Bhí Gaeilge ag mo sheanmháthair, ach níor thuig mé gach a ndúirt sí.", "en": "My grandmother had Irish, but I didn't understand all that she said."}, {"x": "Sin an fáth a bhfuil mé ag foghlaim na teanga anois.", "en": "That's why I'm learning the language now."}, {"x": "Agus is breá liom an chaoi a gcanann daoine as Gaeilge.", "en": "And I love the way people sing in Irish."}]},
-    {"x": "Cá dtabharfá cuairteoir, agus cén fáth?", "en": "Where would you bring a visitor, and why?", "s": "Máire", "hints": ["thabharfainn", "an áit a bhfuil", "ón áit a"], "model": [{"x": "Thabharfainn siar go dtí an ceann tíre é, mar tá an radharc go hiontach.", "en": "I'd bring him west to the headland, because the view is wonderful."}, {"x": "Ansin rachaimis go dtí an café a mbíonn ceol ann.", "en": "Then we'd go to the café where there's music."}]},
+    {"x": "Cá dtabharfá cuairteoir, agus cén fáth?", "en": "Where would you bring a visitor, and why?", "s": "Máire", "hints": ["thabharfainn", "an áit a bhfuil", "ón áit a"], "model": [{"x": "Thabharfainn siar go dtí an ceann tíre é, mar tá an radharc go hiontach.", "en": "I'd bring him west to the headland, because the view is wonderful."}, {"x": "Ansin rachaimis go dtí an caife a mbíonn ceol ann.", "en": "Then we'd go to the café where there's music."}]},
     {"x": "An bhfuil aon áit ann nach rachfá ar ais ann?", "en": "Is there any place where you wouldn't go back?", "s": "Seán", "hints": ["ní rachainn", "an t-óstán ar fhan mé ann", "bhí ... go huafásach"], "model": [{"x": "Tá. Ní rachainn ar ais go dtí an t-óstán ar fhan mé ann anuraidh.", "en": "Yes. I wouldn't go back to the hotel where I stayed last year."}, {"x": "Bhí an seomra fuar, agus bhí an bia go dona.", "en": "The room was cold, and the food was bad."}, {"x": "Níor thuig mé an fáth a raibh sé chomh daor.", "en": "I didn't understand why it was so dear."}]}
    ]
   }
@@ -846,7 +846,7 @@
     {"label": "A reason: an fáth a, mar, de bharr", "type": "regex", "pattern": "fáth|\\bmar\\b|chúis|de bharr|mar gheall"},
     {"label": "Advice to the visitor", "type": "regex", "pattern": "téigh|ná |tabhair|cuir|is fearr|ba cheart|mholfainn|caithfidh|feicfidh|b'fhearr|féach|tóg|siúil"}
    ],
-   "model": "Tá Carraig an Túir in oirthear na tíre, ar cheann tíre beag laisteas den bhaile mór. Ón mbóthar feicfidh tú an túr ar an mullach, an áit a mbíodh fear ag féachaint amach ar na longa fadó. Níos gaire duit tá trá bheag, agus carraigeacha ar gach taobh. Ag bun an chnoic tá café nua, san áit a raibh teach an iascaire. Is breá liom an áit ar maidin, nuair a bhíonn an ghaoth ag teacht anoir agus nach mbíonn aon duine eile ann. Téann na busanna go dtí an trá mhór, agus sin an fáth a bhfuil an trá seo ciúin. Ná tabhair carr leat, mar tá an cosán cúng. Siúil ann, agus tabhair do lón leat. Fan go dtí an tráthnóna, agus tuigfidh tú an fáth nár fhág muintir na háite riamh í."
+   "model": "Tá Carraig an Túir in oirthear na tíre, ar cheann tíre beag laisteas den bhaile mór. Ón mbóthar feicfidh tú an túr ar an mullach, an áit a mbíodh fear ag féachaint amach ar na longa fadó. Níos gaire duit tá trá bheag, agus carraigeacha ar gach taobh. Ag bun an chnoic tá caife nua, san áit a raibh teach an iascaire. Is breá liom an áit ar maidin, nuair a bhíonn an ghaoth ag teacht anoir agus nach mbíonn aon duine eile ann. Téann na busanna go dtí an trá mhór, agus sin an fáth a bhfuil an trá seo ciúin. Ná tabhair carr leat, mar tá an cosán cúng. Siúil ann, agus tabhair do lón leat. Fan go dtí an tráthnóna, agus tuigfidh tú an fáth nár fhág muintir na háite riamh í."
   }
  ],
  "test": [

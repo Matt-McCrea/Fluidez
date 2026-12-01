@@ -15,7 +15,7 @@
    "id": "b1-09-l1",
    "title": "Irregular verbs with would",
    "canDo": "use the irregular verbs in the conditional, and talk about feelings",
-   "intro": "The irregular verbs keep the stem of the future in the conditional, with the usual endings. Only faigh has another form after ní, an, go and nach.",
+   "intro": "The irregular verbs keep the stem of the future in the conditional, with the usual endings. Only faigh has another form after ní, an, go and nach (and after dá and mura in lesson 2).",
    "words": [
     {"x": "comhghairdeas (m)", "en": "congratulations"},
     {"x": "aiféala (m)", "en": "regret"},
@@ -27,12 +27,12 @@
     {"x": "mothúchán (m)", "en": "feeling"},
     {"x": "admhaigh", "en": "admit"},
     {"x": "fulaing", "en": "suffer"},
-    {"x": "mothú (m, gen. mothaithe)", "en": "feeling, sensation"},
+    {"x": "mothú (m)", "en": "feeling, sensation"},
     {"x": "faitíos (m)", "en": "fear"},
     {"x": "giúmar (m)", "en": "mood"},
     {"x": "sonas (m)", "en": "happiness"},
     {"x": "trína chéile", "en": "upset, confused"},
-    {"x": "locht (m, gen. lochta)", "en": "fault"}
+    {"x": "locht (m)", "en": "fault"}
    ],
    "blocks": [
     {"t": "h", "text": "The forms"},
@@ -98,7 +98,7 @@
      {"x": "Níor labhair sé faoi mhothúcháin riamh.", "en": "He never talked about feelings."},
      {"x": "D'fhulaing sí go mór, ach gheobhadh sí sonas anseo.", "en": "She suffered a lot, but she'd find happiness here."}
     ]},
-    {"t": "note", "html": "<b>Watch out.</b> <i>Ní gheobhainn</i> is wrong: <i>Ní bhfaighinn</i>.<br><i>Ní dhéarfainn</i> is wrong: <i>Ní déarfainn</i>.<br><i>Rachfainn</i> is wrong. Only you has f: <i>rachainn, rachfá</i>."}
+    {"t": "note", "html": "<b>Watch out.</b> <i>Ní gheobhainn</i> is wrong: <i>Ní bhfaighinn</i>.<br><i>Ní dhéarfainn</i> is wrong: <i>Ní déarfainn</i>.<br><i>Rachfainn</i> is wrong. Only the you form has f: <i>rachainn, rachfá</i>."}
    ],
    "rules": [
     "rachainn, rachfá, rachadh; thiocfainn, thiocfá, thiocfadh",
@@ -143,7 +143,7 @@
     ]},
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "I wouldn't get the courage.", "x": "Ní bhfaighinn an misneach.", "why": "The verb comes first."},
-     {"en": "Would you do it for me?", "x": "An ndéanfá dom é?", "why": "The pronoun é goes last."},
+     {"en": "Would you do it for me?", "x": "An ndéanfá dom é?", "alts": ["An ndéanfá é dom?"], "why": "The pronoun é usually goes last."},
      {"en": "I'd say that she's ashamed.", "x": "Déarfainn go bhfuil náire uirthi.", "why": "That is go, and tá becomes bhfuil."},
      {"en": "He wouldn't admit the truth to anyone.", "x": "Ní admhódh sé an fhírinne d'aon duine.", "why": "To anyone: d'aon duine."},
      {"en": "Would she eat the whole pie?", "x": "An íosfadh sí an phióg ar fad?", "why": "The whole pie: an phióg ar fad."},
@@ -170,13 +170,13 @@
    "words": [
     {"x": "dá", "en": "if (not so)"},
     {"x": "murach", "en": "but for"},
-    {"x": "smacht (m, gen. smachta)", "en": "control"},
+    {"x": "smacht (m)", "en": "control"},
     {"x": "sochraid (f)", "en": "funeral"},
     {"x": "drochscéal (m)", "en": "bad news"},
     {"x": "drochthimpiste (f)", "en": "bad accident"},
     {"x": "othar (m)", "en": "patient"},
     {"x": "otharcharr (m)", "en": "ambulance"},
-    {"x": "deoir (f), deora", "en": "tear, tears"},
+    {"x": "deoir (f)", "en": "tear (plural deora)"},
     {"x": "barróg (f)", "en": "hug"},
     {"x": "éalaigh", "en": "escape"},
     {"x": "pléasc", "en": "explode, burst"},
@@ -212,7 +212,7 @@
      ["now", "mura + urú + present", "Mura bhfuil tú sásta, abair é.", "If you aren't happy, say so."],
      ["future", "mura + urú + present", "Mura dtagann sé, glaofaidh mé air.", "Unless he comes, I'll phone him."],
      ["past, regular", "murar + séimhiú", "Murar thuig tú, cuir ceist.", "If you didn't understand, ask a question."],
-     ["past, bhí", "mura raibh", "Mura raibh tú ann, níor chuala tú é.", "If you weren't there, you didn't hear it."]
+     ["past, the six irregular verbs", "mura raibh, mura bhfaca, mura ndeachaigh, mura ndearna, mura bhfuair, mura ndúirt", "Mura raibh tú ann, níor chuala tú é.", "If you weren't there, you didn't hear it."]
     ], "targetCols": [2]},
     {"t": "h", "text": "má or dá"},
     {"t": "table", "head": ["", "Form", "Example", "English"], "rows": [
@@ -292,7 +292,7 @@
      {"en": "If it's dry tomorrow, we'll go out.", "x": "Má bhíonn sé tirim amárach, rachaimid amach.", "alts": ["Má tá sé tirim amárach, rachaimid amach.", "Má bhíonn sé tirim amárach, rachaidh muid amach.", "Má tá sé tirim amárach, rachaidh muid amach.", "Rachaimid amach má bhíonn sé tirim amárach.", "Rachaimid amach má tá sé tirim amárach.", "Rachaimid amach amárach má bhíonn sé tirim.", "Rachaidh muid amach má bhíonn sé tirim amárach."], "why": "Never the future after má."},
      {"en": "If I were you, I'd phone her.", "x": "Dá mbeinn i d'áit, ghlaofainn uirthi.", "alts": ["Dá mbeinn i d'áitse, ghlaofainn uirthi.", "Dá mba mise thú, ghlaofainn uirthi.", "Dá mba mise thusa, ghlaofainn uirthi.", "Dá mba mise tusa, ghlaofainn uirthi.", "Ghlaofainn uirthi dá mbeinn i d'áit.", "Dá mbeinn i d'áit, chuirfinn glaoch uirthi."], "why": "If I were you: dá mbeinn i d'áit."},
      {"en": "If you don't understand, ask a question.", "x": "Mura dtuigeann tú, cuir ceist.", "alts": ["Cuir ceist mura dtuigeann tú.", "Mura dtuigeann sibh, cuirigí ceist.", "Cuirigí ceist mura dtuigeann sibh."], "why": "Mura puts urú on t."},
-     {"en": "If the ambulance came, he wouldn't be in danger.", "x": "Dá dtiocfadh an t-otharcharr, ní bheadh sé i mbaol.", "alts": ["Ní bheadh sé i mbaol dá dtiocfadh an t-otharcharr."], "why": "Dá puts urú on t."},
+     {"en": "If the ambulance came, he wouldn't be in danger.", "x": "Dá dtiocfadh an t-otharcharr, ní bheadh sé i mbaol.", "alts": ["Ní bheadh sé i mbaol dá dtiocfadh an t-otharcharr.", "Dá dtiocfadh an t-otharcharr, ní bheadh sé i gcontúirt.", "Ní bheadh sé i gcontúirt dá dtiocfadh an t-otharcharr."], "why": "Dá puts urú on t."},
      {"en": "If she heard the bad news, she would be sad.", "x": "Dá gcloisfeadh sí an drochscéal, bheadh brón uirthi.", "alts": ["Dá gcloisfeadh sí an drochscéal, bheadh sí brónach.", "Bheadh brón uirthi dá gcloisfeadh sí an drochscéal.", "Bheadh sí brónach dá gcloisfeadh sí an drochscéal."], "why": "Dá puts urú on c."},
      {"en": "If he left, I didn't hear him.", "x": "Má d'imigh sé, níor chuala mé é.", "alts": ["Má d'fhág sé, níor chuala mé é.", "Níor chuala mé é má d'imigh sé."], "why": "It may be so: má + past."},
      {"en": "I'd be glad if you came.", "x": "Bheadh áthas orm dá dtiocfá.", "alts": ["Bheinn sásta dá dtiocfá.", "Bheadh áthas orm dá dtiocfadh sibh.", "Bheinn sásta dá dtiocfadh sibh.", "Dá dtiocfá, bheadh áthas orm.", "Dá dtiocfá, bheinn sásta."], "why": "Dá puts urú on t."},
@@ -327,7 +327,7 @@
    ],
    "blocks": [
     {"t": "h", "text": "But for: murach"},
-    {"t": "p", "html": "Murach takes a noun or a pronoun, unchanged. With a whole sentence it is <b>murach go</b>."},
+    {"t": "p", "html": "Murach takes a noun or a pronoun, unchanged. With a whole sentence it is <b>murach go</b>, with gur before a regular past, and nach or nár for not."},
     {"t": "list", "items": [
      "<i>Murach Eoin, bheinn caillte.</i>: But for Eoin, I'd be lost.",
      "<i>Murach thú, ní bheadh an t-airgead againn.</i>: But for you, we wouldn't have the money.",
@@ -369,7 +369,7 @@
     {"t": "table", "head": ["First letter", "Change", "Examples", "English"], "rows": [
      ["b, c, f, g, m, p", "séimhiú", "drochbhia, drochchaint", "bad food, bad language"],
      ["d, t, s", "séimhiú", "drochdhuine, drochthimpiste, drochshláinte", "a bad person, a bad accident, bad health"],
-     ["l, n, r, sc, vowel", "none", "drochlá, drochscéal, drochaimsir", "a bad day, bad news, bad weather"]
+     ["l, n, r, sc, sm, sp, st, vowel", "none", "drochlá, drochscéal, drochaimsir", "a bad day, bad news, bad weather"]
     ], "targetCols": [2]},
     {"t": "ex", "items": [
      {"x": "Is trua nár éist mé le do chomhairle chiallmhar.", "en": "It's a pity I didn't listen to your sensible advice."},
@@ -435,12 +435,12 @@
      {"bad": "Má bheidh sé fuar, fanfaidh mé istigh.", "x": "Má bhíonn sé fuar, fanfaidh mé istigh.", "alts": ["Má tá sé fuar, fanfaidh mé istigh."], "en": "If it's cold, I'll stay inside.", "why": "Never the future after má."},
      {"bad": "Ba cheart tú dul abhaile.", "x": "Ba cheart duit dul abhaile.", "en": "You should go home.", "why": "Should is ba cheart do."},
      {"bad": "Íocfaimid as an mbéile dá mbeadh airgead againn.", "x": "D'íocfaimis as an mbéile dá mbeadh airgead againn.", "alts": ["D'íocfadh muid as an mbéile dá mbeadh airgead againn."], "en": "We'd pay for the meal if we had money.", "why": "The conditional in both halves: d'íocfaimis."},
-     {"bad": "Tá mo Ghaeilge ag dul i bhfeabhas.", "x": "Tá mo chuid Gaeilge ag dul i bhfeabhas.", "en": "My Irish is improving.", "why": "My Irish is mo chuid Gaeilge."}
+     {"bad": "Chaill mé mo chuid airgead.", "x": "Chaill mé mo chuid airgid.", "en": "I lost my money.", "why": "Genitive after mo chuid: airgid."}
     ]},
     {"kind": "personal", "title": "A free year", "items": [
      {"prompt": "Write four or five sentences: what would you do if you had a year without work? Where would you go, who would be with you, and what is stopping you (murach)?", "checks": [
       {"label": "At least four sentences", "type": "minSentences", "n": 4},
-      {"label": "If: dá and a verb", "type": "regex", "pattern": "dá (m|bh|g|n|d)[a-záéíóú'-]+"},
+      {"label": "If: dá and a verb", "type": "regex", "pattern": "dá [mbgndslr][a-záéíóú'-]+"},
       {"label": "A verb with I would", "type": "regex", "pattern": "fainn|finn|óinn|eoinn|rachainn|gheobhainn|bheinn|ba bhreá liom|ba mhaith liom|b'fhearr liom"},
       {"label": "But for: murach", "type": "contains", "any": ["murach"]}
      ], "model": "Dá mbeadh bliain gan obair agam, rachainn go dtí an Spáinn. D'fhanfainn i mbaile beag cois farraige, agus bheadh mo dheirfiúr in éineacht liom. D'fhoghlaimeoinn an teanga, agus d'íosfaimis amuigh gach oíche. Ní thabharfainn an fón liom. Murach an cíos, d'imeoinn amárach."}
@@ -464,8 +464,8 @@
     [
      {"x": "Sa leabharlann bhí comhairle ag gach duine.", "en": "In the library everyone had advice."},
      {"x": "Rachainn chuig dlíodóir.", "en": "I'd go to a lawyer.", "s": "Seán"},
-     {"x": "Ní raibh cead aige é sin a dhéanamh, agus i mo chafé féin!", "en": "He had no right to do that, and in my own café!", "s": "Seán"},
-     {"x": "Scríobhfainn litir láidir chuig an gcomhlacht, dhá leathanach, gan beannacht ag an deireadh.", "en": "I'd write a strong letter to the company, two pages, with no greeting at the end.", "s": "Máire"},
+     {"x": "Ní raibh cead aige é sin a dhéanamh, agus i mo chaife féin!", "en": "He had no right to do that, and in my own café!", "s": "Seán"},
+     {"x": "Scríobhfainn litir láidir chuig an gcomhlacht, dhá leathanach, gan beannacht ar bith ag an deireadh.", "en": "I'd write a strong letter to the company, two pages, with no greeting at all at the end.", "s": "Máire"},
      {"x": "Chaithfinn an giotár isteach sa chuan.", "en": "I'd throw the guitar into the harbour.", "s": "Eoin"},
      {"x": "Ní raibh an chomhairle sin ciallmhar, ach rinne Nina gáire den chéad uair an lá sin.", "en": "That advice wasn't sensible, but Nina laughed for the first time that day."}
     ],
@@ -478,7 +478,7 @@
      {"x": "Agus mura gcloisfeadh aon duine an t-amhrán, gheobhadh sé bás.", "en": "And if nobody heard the song, it would die.", "s": "Fiachra"},
      {"x": "Ní leatsa an guth sin, a Fhiachra.", "en": "That voice isn't yours, Fiachra.", "s": "Nina"},
      {"x": "Tá a fhios agam. Níl amhrán nua scríofa agam le trí bliana anuas, a Nina, agus tá náire orm.", "en": "I know. I haven't written a new song for the past three years, Nina, and I'm ashamed.", "s": "Fiachra"},
-     {"x": "B'fhíor dó, ach níor chabhair é.", "en": "It was true for him, but it was no help."}
+     {"x": "B'fhíor dó, ach níor chabhair é.", "en": "What he said was true, but it was no help."}
     ],
     [
      {"x": "Bhí a fhios ag Nina go raibh an locht uirthi féin freisin.", "en": "Nina knew that she was to blame too."},
@@ -565,7 +565,7 @@
      {"x": "Ní scríobhfainn litir fhada, mar bheadh an teach inti arís.", "en": "I wouldn't write a long letter, because the house would be in it again."},
      {"x": "Rachainn trasna an bhóthair le cáca, nó le mála prátaí, ag brath ar an lá.", "en": "I'd go across the road with a cake, or with a bag of potatoes, depending on the day."},
      {"x": "Mura n-osclódh sé an doras, d'fhágfainn an cáca ar an mballa.", "en": "If he didn't open the door, I'd leave the cake on the wall."},
-     {"x": "Dá n-osclódh sé é, déarfainn dhá fhocal leis faoin troid sin: Bhí mé mícheart.", "en": "If he opened it, I'd say a few words to him about that fight: I was wrong."},
+     {"x": "Dá n-osclódh sé é, déarfainn trí fhocal leis faoin troid sin: Bhí mé mícheart.", "en": "If he opened it, I'd say three words to him about that fight: I was wrong."},
      {"x": "Ansin labhróinn faoin aimsir.", "en": "Then I'd talk about the weather."},
      {"x": "Murach an aimsir, ní bheadh comhrá ar bith sa tír seo.", "en": "But for the weather, there would be no conversation at all in this country."}
     ]
@@ -579,9 +579,9 @@
    ],
    "questions": [
     {"q": "What was the first reader's secret?", "options": ["wanting to leave a job", "a fight with a friend", "a new house"], "answer": 0},
-    {"q": "How did the reader find out that Úna had told it?", "options": ["Úna admitted it to her one day", "the manager was angry about it", "the shopkeeper asked about it"], "answer": 2},
+    {"q": "How did the reader find out that Úna had told it?", "options": ["Úna admitted it one day", "the manager was angry about it", "the shopkeeper asked about it"], "answer": 2},
     {"q": "Why should the reader speak to the manager today?", "options": ["the manager is a friend of Úna's", "the manager will hear it soon", "the job is very bad"], "answer": 1},
-    {"q": "What was the brothers' fight about?", "options": ["the house", "the garden wall", "the road"], "answer": 0},
+    {"q": "What was the fight with the brother about?", "options": ["the house", "the garden wall", "the road"], "answer": 0},
     {"q": "Why does Síle not want a long letter?", "options": ["he wouldn't read it to the end, she thinks", "it would be about the house again", "it would take too long"], "answer": 1},
     {"q": "In English: what should the reader bring across the road?", "accept": ["a cake", "cake", "a cake or a bag of potatoes", "a bag of potatoes", "potatoes", "a cake or potatoes", "cake or potatoes"]}
    ]
@@ -661,7 +661,7 @@
     [
      {"x": "Níl fós. Dá bhfaighinn ceann, d'imeoinn amárach.", "en": "Not yet. If I got one, I'd leave tomorrow.", "s": "Fear"},
      {"x": "Tá comhlacht i nGaillimh ag iarraidh tiománaí, ach bheadh céad euro níos lú sa tseachtain agam.", "en": "There's a company in Galway looking for a driver, but I'd have a hundred euro a week less.", "s": "Fear"},
-     {"x": "Agus tá teach le híoc agat, agus triúr páistí.", "en": "And you've a house to pay for, and three children.", "s": "Bean"},
+     {"x": "Agus tá iasacht an tí le híoc agat, agus triúr páistí.", "en": "And you've the house loan to pay, and three children.", "s": "Bean"},
      {"x": "Tá a fhios agam. Cad a dhéanfása i m'áit?", "en": "I know. What would you do in my place?", "s": "Fear"},
      {"x": "Mise? D'imeoinn inniu.", "en": "Me? I'd leave today.", "s": "Bean"},
      {"x": "D'fhágfainn an eochair ar an deasc, agus ní fhéachfainn siar.", "en": "I'd leave the key on the desk, and I wouldn't look back.", "s": "Bean"},
@@ -684,7 +684,7 @@
    "gloss": [
     {"x": "ag béiceadh, faoin mbéiceadh", "en": "shouting, about the shouting"},
     {"x": "ní fhéachfainn siar", "en": "I wouldn't look back"},
-    {"x": "faoi Nollaig", "en": "by Christmas, at Christmas"}
+    {"x": "faoi Nollaig", "en": "at Christmas"}
    ],
    "questions": [
     {"q": "What bothers Pádraig most about the manager?", "options": ["he is gloomy", "he shouts", "he doesn't pay enough"], "answer": 1},
@@ -707,7 +707,7 @@
     {"x": "Má bhíonn an t-am agat, tar ar cuairt chugainn.", "en": "If you have the time, come and visit us."},
     {"x": "Mura dtiocfadh an t-otharcharr, bheadh an t-othar i mbaol.", "en": "If the ambulance didn't come, the patient would be in danger."},
     {"x": "Murach thú, bheinn caillte sa chathair sin.", "en": "But for you, I'd be lost in that city."},
-    {"x": "Ní déarfadh sí focal dá mbeadh muinín aici asat.", "en": "She wouldn't say a word if she trusted you."},
+    {"x": "Ní déarfadh sí focal mura mbeadh muinín aici asat.", "en": "She wouldn't say a word if she didn't trust you."},
     {"x": "D'íosfaimis amuigh dá mbeadh an aimsir níos fearr.", "en": "We'd eat outside if the weather were better."},
     {"x": "Is trua nár tháinig siad chuig an tsochraid.", "en": "It's a pity they didn't come to the funeral."},
     {"x": "Ba cheart duit maithiúnas a iarraidh uirthi.", "en": "You should ask her forgiveness."},
@@ -754,12 +754,12 @@
    "brief": "A friend rings you with bad news. Be warm. Find out what happened, comfort her, give advice and offer help.",
    "turns": [
     {"npc": "Heileo. Tá drochscéal agam. Chaill mé mo phost inné.", "npcEn": "Hello. I have bad news. I lost my job yesterday.", "intent": "Say you're sorry to hear that.", "accept": ["Is oth liom é sin a chloisteáil.", "Tá brón orm é sin a chloisteáil.", "Ó, is mór an trua é sin. Tá brón orm."], "require": [{"label": "Say you're sorry", "type": "regex", "pattern": "oth liom|brón|trua|ní maith liom"}]},
-    {"npc": "Go raibh maith agat. Bhí mé ann le deich mbliana.", "npcEn": "Thank you. I was there for ten years.", "intent": "Ask what happened.", "accept": ["Cad a tharla?", "Cad a tharla duit?", "Céard a tharla san oifig?"], "require": [{"label": "Ask what happened: cad a tharla", "type": "regex", "pattern": "(cad|céard|cad é) a (tharla|bhí)|conas a"}]},
+    {"npc": "Go raibh maith agat. Bhí mé ann ar feadh deich mbliana.", "npcEn": "Thank you. I was there for ten years.", "intent": "Ask what happened.", "accept": ["Cad a tharla?", "Cad a tharla duit?", "Céard a tharla san oifig?"], "require": [{"label": "Ask what happened: cad a tharla", "type": "regex", "pattern": "(cad|céard|cad é) a (tharla|bhí)|conas a"}]},
     {"npc": "Dhún siad an oifig, gan choinne. Tá mé trína chéile ar fad.", "npcEn": "They closed the office, unexpectedly. I'm completely upset.", "intent": "Tell her not to worry, and advise her to take a rest.", "accept": ["Ná bíodh imní ort. Mholfainn duit do scíth a ligean.", "Ná bí buartha. Ba cheart duit do scíth a ligean.", "Ná bíodh imní ort. B'fhearr duit scíth a ligean ar dtús."], "require": [{"label": "Tell her not to worry", "type": "regex", "pattern": "imní|buartha|ná bí"}, {"label": "Advise: mholfainn duit, ba cheart duit, b'fhearr duit", "type": "regex", "pattern": "mholfainn duit|ba ch(eart|óir) duit|b'fhearr duit|dá mb|lig do scíth"}]},
     {"npc": "Bheadh sé sin go deas, ach tá an cíos le híoc agam Dé hAoine.", "npcEn": "That would be nice, but I have the rent to pay on Friday.", "intent": "Offer her help: say you would give her a loan.", "accept": ["Thabharfainn iasacht duit.", "Thabharfainn iasacht duit, agus fáilte.", "D'fhéadfainn cabhrú leat. Thabharfainn iasacht airgid duit."], "require": [{"label": "Offer help with a verb: thabharfainn, d'fhéadfainn", "type": "regex", "pattern": "thabharf|tabharf|fhéadf|chabhr|cabhr|d'íocfainn|bhéarf"}, {"label": "Say what: iasacht, airgead, cabhair", "type": "regex", "pattern": "iasacht|airg|cabhr|chabhr|cíos"}]},
     {"npc": "Tá tú an-fhial. Cad a dhéanfá féin i m'áit?", "npcEn": "You're very generous. What would you do yourself in my place?", "intent": "Say that if you were her, you'd write to other companies.", "accept": ["Dá mbeinn i d'áit, scríobhfainn chuig comhlachtaí eile.", "Dá mba mise thú, scríobhfainn chuig comhlachtaí eile.", "Scríobhfainn chuig cúpla comhlacht eile dá mbeinn i d'áit."], "require": [{"label": "If I were you: dá mbeinn i d'áit", "type": "regex", "pattern": "dá mbeinn i d'áit|dá mba mise"}, {"label": "Say what you'd do", "type": "regex", "pattern": "(fainn|finn|óinn|eoinn|rachainn)"}]},
     {"npc": "Tá an ceart agat. Murach thú, ní bheadh misneach ar bith agam.", "npcEn": "You're right. But for you, I'd have no courage at all.", "intent": "Say it's a pity that the office closed, but that she'll get a better job.", "accept": ["Is trua gur dhún an oifig, ach gheobhaidh tú post níos fearr.", "Is trua gur dhún siad an oifig, ach gheobhaidh tú post níos fearr.", "Is mór an trua gur dhún an oifig, ach tá mé cinnte go bhfaighidh tú post níos fearr."], "require": [{"label": "It's a pity that: is trua gur", "type": "regex", "pattern": "trua (gur|go|nach|nár)"}, {"label": "She'll get a better job", "type": "regex", "pattern": "gheobhaidh|bhfaighidh|níos fearr|post"}]},
-    {"npc": "Tá súil agam é. Ba mhaith liom tú a fheiceáil.", "npcEn": "I hope so. I'd like to see you.", "intent": "Ask if tomorrow would suit her, and say where you could meet.", "accept": ["An oirfeadh amárach duit? D'fhéadfaimis bualadh le chéile sa chafé.", "An oirfeadh an lá amárach duit? Bheinn sa chafé ag a trí.", "An mbeifeá saor amárach? D'fhéadfá teacht go dtí mo theach."], "require": [{"label": "Ask about tomorrow: an oirfeadh, an mbeifeá", "type": "regex", "pattern": "oirfeadh|oireann|mbeifeá|mbeidh|mbuailf"}, {"label": "Tomorrow: amárach", "type": "contains", "any": ["amárach"]}, {"label": "Say where", "type": "regex", "pattern": "chafé|café|teach|theach|tí|leabharlann|óstán|bhaile|anseo|bialann|bhialann"}]}
+    {"npc": "Tá súil agam é. Ba mhaith liom thú a fheiceáil.", "npcEn": "I hope so. I'd like to see you.", "intent": "Ask if tomorrow would suit her, and say where you could meet.", "accept": ["An oirfeadh amárach duit? D'fhéadfaimis bualadh le chéile sa chaife.", "An oirfeadh an lá amárach duit? Bheinn sa chaife ag a trí.", "An mbeifeá saor amárach? D'fhéadfá teacht go dtí mo theach."], "require": [{"label": "Ask about tomorrow: an oirfeadh, an mbeifeá", "type": "regex", "pattern": "oirfeadh|oireann|mbeifeá|mbeidh|mbuailf"}, {"label": "Tomorrow: amárach", "type": "contains", "any": ["amárach"]}, {"label": "Say where", "type": "regex", "pattern": "chaife|caife|café|teach|theach|tí|leabharlann|óstán|bhaile|anseo|bialann|bhialann"}]}
    ]
   }
  ],
@@ -772,7 +772,7 @@
     {"x": "Cad a dhéanfá dá mbeifeá gan phost amárach?", "en": "What would you do if you had no job tomorrow?", "s": "Seán", "hints": ["rachainn", "dhéanfainn", "ar dtús"], "model": [{"x": "Ar dtús chodlóinn go dtí a deich.", "en": "First I'd sleep until ten."}, {"x": "Ansin labhróinn le mo chairde, agus rachainn i gcomhairle le bainisteoir an bhainc.", "en": "Then I'd talk to my friends, and I'd consult the bank manager."}, {"x": "Dá mbeadh orm bogadh, ní bheadh sé sin go dona.", "en": "If I had to move, that wouldn't be bad."}]},
     {"x": "Dá mbeadh rogha agat, cá gcónófá?", "en": "If you had a choice, where would you live?", "s": "Máire", "hints": ["dá mb'fhéidir liom", "chónóinn", "murach"], "model": [{"x": "Dá mb'fhéidir liom, chónóinn ar oileán beag.", "en": "If I could, I'd live on a small island."}, {"x": "D'fheicfinn an fharraige gach maidin.", "en": "I'd see the sea every morning."}, {"x": "Rachainn ann amárach murach mo chuid oibre.", "en": "I'd go there tomorrow but for my work."}]},
     {"x": "Cén chomhairle mhaith a fuair tú riamh?", "en": "What good advice did you ever get?", "s": "Seán", "hints": ["dúirt ... liom", "ba cheart", "murach"], "model": [{"x": "Dúirt mo sheanmháthair liom gan litir a scríobh nuair a bhí fearg orm.", "en": "My grandmother told me not to write a letter when I was angry."}, {"x": "Murach an chomhairle sin, bheinn i dtrioblóid go minic.", "en": "But for that advice, I'd often be in trouble."}]},
-    {"x": "An bhfuil aiféala ort nár fhoghlaim tú rud éigin?", "en": "Are you sorry that you didn't learn something?", "s": "Máire", "hints": ["tá aiféala orm nár", "is trua nár", "dá mbeadh"], "model": [{"x": "Tá aiféala orm nár fhoghlaim mé an fhidil.", "en": "I'm sorry that I didn't learn the fiddle."}, {"x": "Bhí fidil ag m'uncail, ach bhí leisce orm ceist a chur air.", "en": "My uncle had a fiddle, but I was reluctant to ask him."}, {"x": "Dá mbeadh ceol agam, bheadh níos mó cairde agam freisin.", "en": "If I had music, I'd have more friends too."}]},
+    {"x": "An bhfuil aiféala ort nár fhoghlaim tú rud éigin?", "en": "Are you sorry that you didn't learn something?", "s": "Máire", "hints": ["tá aiféala orm nár", "is trua nár", "dá mbeadh"], "model": [{"x": "Tá aiféala orm nár fhoghlaim mé an fhidil.", "en": "I'm sorry that I didn't learn the fiddle."}, {"x": "Bhí fidil ag m'uncail, ach bhí leisce orm ceist a chur air.", "en": "My uncle had a fiddle, but I was reluctant to ask him."}, {"x": "Dá mbeadh ceol agam, bheadh níos mó cairde agam freisin.", "en": "If I could play music, I'd have more friends too."}]},
     {"x": "Cad a déarfá le duine atá fiche bliain d'aois?", "en": "What would you say to somebody of twenty?", "s": "Seán", "hints": ["déarfainn leis", "mholfainn", "ná bíodh"], "model": [{"x": "Déarfainn leis gan a bheith buartha.", "en": "I'd tell him not to be worried."}, {"x": "Mholfainn dó dul thar lear, agus airgead a shábháil má bhíonn seans aige.", "en": "I'd advise him to go abroad, and to save money if he has a chance."}]},
     {"x": "Cé a chabhraigh leat, agus cad a tharlódh murach an duine sin?", "en": "Who helped you, and what would have happened but for that person?", "s": "Máire", "hints": ["chabhraigh", "murach", "ní bheinn"], "model": [{"x": "Chabhraigh múinteoir liom nuair a bhí mé sa mheánscoil.", "en": "A teacher helped me when I was in secondary school."}, {"x": "Thug sí leabhair dom, agus bhí muinín aici asam.", "en": "She gave me books, and she trusted me."}, {"x": "Murach í, ní rachainn chuig an ollscoil.", "en": "But for her, I wouldn't have gone to university."}]}
    ]
@@ -804,7 +804,7 @@
    "checks": [
     {"label": "At least 100 words", "type": "minWords", "n": 100},
     {"label": "Sympathy", "type": "regex", "pattern": "oth liom|brón orm|trua|tuigim|ní maith liom"},
-    {"label": "If I were you, or another dá", "type": "regex", "pattern": "dá (m|bh|g|n|d)[a-záéíóú'-]+"},
+    {"label": "If I were you, or another dá", "type": "regex", "pattern": "dá [mbgndslr][a-záéíóú'-]+"},
     {"label": "Advice: mholfainn, ba cheart, ba chóir, b'fhearr", "type": "regex", "pattern": "mholfainn|ba ch(eart|óir) duit|níor ch(eart|óir) duit|b'fhearr duit"},
     {"label": "If or if not: má or mura", "type": "regex", "pattern": "(^|[\\s.,])(má|más|mura|murar) "},
     {"label": "The money", "type": "regex", "pattern": "airg|euro|iasacht"}

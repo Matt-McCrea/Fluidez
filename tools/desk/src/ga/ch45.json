@@ -127,6 +127,16 @@
      {"q": "Dúirt sí ___ é Eoin a bhí ag tiomáint.", "x": "gurb", "alts": ["gurbh"], "en": "She said that it was Eoin who was driving.", "why": "That it is, before é: gurb."},
      {"q": "Is sibhse a ___ an corn. (buaigh, past)", "x": "bhuaigh", "en": "It was you who won the cup.", "why": "No ending on the verb after a."}
     ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "cainéal", "en": "channel"},
+     {"x": "rúndiamhair", "en": "mystery"},
+     {"x": "banlaoch", "en": "heroine"},
+     {"x": "réalta scannán", "en": "film star"},
+     {"x": "eachtra", "en": "adventure"},
+     {"x": "dúnmharú", "en": "murder"},
+     {"x": "caibidil", "en": "chapter"},
+     {"x": "léirmheas", "en": "review"}
+    ]},
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "It was the editor who wrote the last chapter.", "x": "Is é an t-eagarthóir a scríobh an chaibidil dheireanach.", "why": "Is é, the person, a, the verb."},
      {"en": "It wasn't I who said that.", "x": "Ní mise a dúirt é sin.", "why": "Not I: ní mise."},
@@ -219,7 +229,7 @@
      ["Ní hanseo a bhí sé.", "Nach anseo a bhí sé?", "Ní hea, ansin."],
      ["Ní ar an mbus a chaill sí é.", "An ar an mbus a chaill sí é?", "Ní hea, ar an traein."]
     ], "targetCols": [0, 1, 2]},
-    {"t": "p", "html": "Reported: <i>Dúirt sí gur do Sheán a thug sí é</i>. Before a vowel <i>gurb</i>: <i>gurb anseo a fuair sí é</i>. <i>Gur anseo</i> is heard too."},
+    {"t": "p", "html": "Reported: <i>Dúirt sí gur do Sheán a thug sí é, gur ar an mbus a chaill sí é, gur inné a tháinig sí</i>. With <i>anseo</i>, <i>gurb</i>: <i>gurb anseo a fuair sí é</i>. <i>Gur anseo</i> is heard too."},
     {"t": "h", "text": "The place where, and it is here that"},
     {"t": "table", "head": ["Irish", "English"], "rows": [
      ["an áit a bhfuair mé é", "the place where I found it"],
@@ -247,7 +257,7 @@
     "Is anseo a fuair mé é. Is inné a tháinig sí. Is do Sheán a thug mé é.",
     "Always the direct clause: Is i nGaillimh a rugadh mé.",
     "Answer: Is ea. Ní hea, inniu.",
-    "gurb anseo, gur do Sheán; ní hanseo, ní do Sheán",
+    "gurb anseo, gur do Sheán, gur inné; ní hanseo, ní do Sheán",
     "Is minic a, is annamh a, is beag nár"
    ],
    "sets": [
@@ -265,13 +275,23 @@
      {"q": "Is i gCorcaigh ___ rugadh m'athair.", "x": "a", "en": "It was in Cork that my father was born.", "why": "The direct clause: a."},
      {"q": "Is anseo a ___ mé an lorg. (feic, past)", "x": "chonaic", "en": "It was here that I saw the track.", "why": "The direct form of the past: chonaic."},
      {"q": "Is de bharr na gaoithe a ___ mé sa bhaile. (fan, past)", "x": "d'fhan", "en": "It was because of the wind that I stayed at home.", "why": "The direct clause: a d'fhan."},
-     {"q": "Ní ___ a bhí an chloch, ach thall. (anseo)", "x": "hanseo", "en": "It wasn't here that the stone was, but over there.", "why": "Ní puts h before anseo."},
+     {"q": "Ní ___ Sheán a thug mé an chloch, ach do Liam.", "x": "do", "en": "It wasn't to Seán that I gave the stone, but to Liam.", "why": "After ní the phrase stays as it is: do Sheán."},
      {"q": "An aréir a tháinig siad? Is ___.", "x": "ea", "en": "Was it last night that they came? Yes.", "why": "A time comes first, so the answer is is ea."},
      {"q": "An ar an mbus a tháinig tú? Ní ___, ar mo rothar.", "x": "hea", "en": "Was it by bus that you came? No, on my bicycle.", "why": "Answer ní hea."},
      {"q": "Is ___ atá mé ag caint. (with you, emphatic)", "x": "leatsa", "en": "It's you I'm talking to.", "why": "Le + tusa: leatsa."},
      {"q": "Is minic a ___ sí an t-amhrán sin fadó. (can)", "x": "chanadh", "en": "She often used to sing that song long ago.", "why": "Used to: chanadh."},
      {"q": "Is beag ___ chrom sé síos chun é a phógadh.", "x": "nár", "en": "He almost bent down to kiss him.", "why": "Almost, in the past: is beag nár."},
-     {"q": "Dúirt sí ___ anseo a bhí an taisce.", "x": "gurb", "alts": ["gur"], "en": "She said that it was here that the treasure was.", "why": "That it is, before a vowel: gurb."}
+     {"q": "Dúirt sí ___ anseo a bhí an taisce.", "x": "gurb", "alts": ["gur"], "en": "She said that it was here that the treasure was.", "why": "That it is, before anseo: gurb."}
+    ]},
+    {"kind": "match", "title": "Match the pairs", "items": [
+     {"x": "toil", "en": "will"},
+     {"x": "cuimhneamh", "en": "recollection"},
+     {"x": "cathú", "en": "temptation, regret"},
+     {"x": "peaca", "en": "sin"},
+     {"x": "faoistin", "en": "confession"},
+     {"x": "maithiúnas", "en": "forgiveness"},
+     {"x": "mallaithe", "en": "cursed"},
+     {"x": "naofa", "en": "holy"}
     ]},
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "It was by train that he came.", "x": "Is leis an traein a tháinig sé.", "why": "Leis an traein first, then a and the verb."},
@@ -285,7 +305,7 @@
      {"en": "It was here that I found the clue.", "x": "Is anseo a fuair mé an leid.", "alts": ["Anseo a fuair mé an leid.", "Is anseo a tháinig mé ar an leid.", "B'anseo a fuair mé an leid."], "why": "Is anseo, then a + direct clause."},
      {"en": "It was on the bus that he lost the money.", "x": "Is ar an mbus a chaill sé an t-airgead.", "alts": ["Ar an mbus a chaill sé an t-airgead.", "Is ar an bhus a chaill sé an t-airgead."], "why": "Ar an mbus, then a + direct clause."},
      {"en": "It was to Liam that Nóra gave the page.", "x": "Is do Liam a thug Nóra an leathanach.", "alts": ["Do Liam a thug Nóra an leathanach."], "why": "Do Liam, then a + direct clause."},
-     {"en": "It was because of the rain that we stayed.", "x": "Is de bharr na báistí a d'fhanamar.", "alts": ["Is de bharr na báistí a d'fhan muid.", "De bharr na báistí a d'fhanamar.", "De bharr na báistí a d'fhan muid.", "Is mar gheall ar an mbáisteach a d'fhanamar.", "Is mar gheall ar an mbáisteach a d'fhan muid."], "why": "De bharr + genitive, then a + direct clause."},
+     {"en": "It was because of the rain that we stayed.", "x": "Is de bharr na báistí a d'fhanamar.", "alts": ["Is de bharr na báistí a d'fhan muid.", "De bharr na báistí a d'fhanamar.", "De bharr na báistí a d'fhan muid.", "Is mar gheall ar an mbáisteach a d'fhanamar.", "Is mar gheall ar an mbáisteach a d'fhan muid.", "Mar gheall ar an mbáisteach a d'fhanamar.", "Is mar gheall ar an bháisteach a d'fhanamar."], "why": "De bharr + genitive, then a + direct clause."},
      {"en": "I am seldom there.", "x": "Is annamh a bhím ann.", "alts": ["Is annamh mé ann.", "Is annamh a bhíonn mé ann."], "why": "Seldom: is annamh a."},
      {"en": "I almost fell.", "x": "Is beag nár thit mé.", "alts": ["Ba bheag nár thit mé.", "Dóbair gur thit mé.", "Dóbair dom titim."], "why": "Almost: is beag nár."},
      {"en": "You're joking.", "x": "Ag magadh atá tú.", "alts": ["Is ag magadh atá tú.", "Tá tú ag magadh."], "why": "What you are doing comes first, then atá."},
@@ -374,7 +394,10 @@
      {"x": "Meabhraíonn an phearsa sin m'uncail dom.", "en": "That character reminds me of my uncle."},
      {"x": "Ní nochtar an fhírinne go dtí an chaibidil dheireanach.", "en": "The truth is not revealed until the last chapter."},
      {"x": "Tá an chríoch corraitheach, ach níl an plota inchreidte.", "en": "The ending is moving, but the plot isn't credible."},
-     {"x": "Ná sceith an chríoch orm! Níl sí léite agam fós.", "en": "Don't give away the ending on me! I haven't read it yet."}
+     {"x": "Ná sceith an chríoch! Níl sí léite agam fós.", "en": "Don't give away the ending! I haven't read it yet."},
+     {"x": "Bhí íoróin sa chríoch: is é an bleachtaire a rinne an choir.", "en": "There was irony in the ending: it was the detective who committed the crime."},
+     {"x": "Is greannán rómánsach é, agus tá an príomhcharachtar mealltach.", "en": "It's a romantic comic, and the main character is enticing."},
+     {"x": "Samhlaigh saol gan leabhair, agus smaoinigh ar na páistí.", "en": "Imagine a life without books, and think of the children."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>Is é mo leabhar is fearr</i> is wrong for it's my favourite book: <i>Is é an leabhar is fearr liom é</i>.<br><i>Tá mé ag aontú le tú</i> is wrong: <i>Aontaím leat</i>.<br><i>Ní hé sin an cás</i> is wrong for that isn't the case: <i>Ní hamhlaidh atá</i>."}
    ],
@@ -411,7 +434,7 @@
     {"kind": "type", "title": "Sentences to translate", "items": [
      {"en": "The story is about two brothers, and it is set in Galway.", "x": "Baineann an scéal le beirt deartháireacha, agus tá sé suite i nGaillimh.", "alts": ["Is scéal é faoi bheirt deartháireacha, agus tá sé suite i nGaillimh.", "Tá an scéal faoi bheirt deartháireacha, agus tá sé suite i nGaillimh.", "Baineann an scéal le beirt dheartháireacha, agus tá sé suite i nGaillimh."], "why": "About: baineann le. Set in: suite i."},
      {"en": "I agree with you, the ending was boring.", "x": "Aontaím leat, bhí an chríoch leadránach.", "alts": ["Aontaím leat, bhí an chríoch tuirsiúil.", "Aontaím leat, bhí an deireadh leadránach.", "Tá mé ag aontú leat, bhí an chríoch leadránach.", "Táim ag aontú leat, bhí an chríoch leadránach."], "why": "To agree with: aontú le."},
-     {"en": "I'd advise you to read the first chapter. (one person)", "x": "Mholfainn duit an chéad chaibidil a léamh.", "why": "To advise someone: mol do."},
+     {"en": "I'd advise you to read the first chapter. (one person)", "x": "Mholfainn duit an chéad chaibidil a léamh.", "alts": ["Chomhairleoinn duit an chéad chaibidil a léamh."], "why": "To advise someone: mol do."},
      {"en": "It's worth seeing from start to finish.", "x": "Is fiú é a fheiceáil ó thús deireadh.", "alts": ["Is fiú é a fheiceáil ó thús go deireadh.", "Is fiú í a fheiceáil ó thús deireadh.", "Is fiú féachaint air ó thús deireadh."], "why": "It's worth: is fiú."},
      {"en": "The fact is that I fell asleep.", "x": "Is amhlaidh a thit mé i mo chodladh.", "alts": ["Is amhlaidh a thit mo chodladh orm.", "Is amhlaidh a thit codladh orm."], "why": "The fact is: is amhlaidh a."},
      {"en": "From that day on she didn't speak to him.", "x": "Ón lá sin amach níor labhair sí leis.", "alts": ["Níor labhair sí leis ón lá sin amach.", "Ón lá sin ar aghaidh níor labhair sí leis."], "why": "From that day on: ón lá sin amach."},
@@ -420,11 +443,11 @@
     ]},
     {"kind": "fix", "title": "Back again", "help": "One mistake in each line.", "items": [
      {"bad": "Is Seán a rinne é.", "x": "Is é Seán a rinne é.", "alts": ["Seán a rinne é.", "Ba é Seán a rinne é."], "en": "It was Seán who did it.", "why": "Is é before a name."},
-     {"bad": "An tusa a bhí ann? Bhí.", "x": "An tusa a bhí ann? Is mé.", "en": "Was it you who were there? Yes.", "why": "The answer to an tusa is is mé."},
+     {"bad": "An tusa a bhí ann? Bhí.", "x": "An tusa a bhí ann? Is mé.", "alts": ["An tusa a bhí ann? Is mise."], "en": "Was it you who were there? Yes.", "why": "The answer to an tusa is is mé."},
      {"bad": "Is i Luimneach ar rugadh mé.", "x": "Is i Luimneach a rugadh mé.", "alts": ["I Luimneach a rugadh mé."], "en": "It was in Limerick that I was born.", "why": "The direct clause: a."},
      {"bad": "Sin an áit a fuair mé an leid.", "x": "Sin an áit a bhfuair mé an leid.", "en": "That's the place where I found the clue.", "why": "The place where takes the indirect clause."},
      {"bad": "Dúirt sí gur é Eoin a ghlaoigh.", "x": "Dúirt sí gurb é Eoin a ghlaoigh.", "alts": ["Dúirt sí gurbh é Eoin a ghlaoigh."], "en": "She said that it was Eoin who rang.", "why": "Gurb before é."},
-     {"bad": "Tógadh an corn ag gadaí.", "x": "Thóg gadaí an corn.", "alts": ["Tógadh an corn.", "Ghoid gadaí an corn."], "en": "A thief took the cup.", "why": "The autonomous doesn't say by whom."},
+     {"bad": "Tógadh an corn ag gadaí.", "x": "Thóg gadaí an corn.", "alts": ["Is gadaí a thóg an corn.", "Gadaí a thóg an corn.", "Ghoid gadaí an corn."], "en": "A thief took the cup.", "why": "The autonomous doesn't say by whom."},
      {"bad": "Sin í an bhean cé a scríobh é.", "x": "Sin í an bhean a scríobh é.", "en": "That's the woman who wrote it.", "why": "Who in the middle of a sentence is a. Cé only asks."},
      {"bad": "Tá an doras dúnta le Nóra.", "x": "Tá an doras dúnta ag Nóra.", "en": "Nóra has closed the door.", "why": "The person who has done it comes after ag."},
      {"bad": "Tá Liam siúinéir.", "x": "Is siúinéir é Liam.", "alts": ["Tá Liam ina shiúinéir.", "Siúinéir is ea Liam."], "en": "Liam is a carpenter.", "why": "What someone is takes is."},
@@ -606,7 +629,7 @@
     [
      {"x": "Tá locht eile air, caithfidh mé a admháil.", "en": "It has another fault, I must admit."},
      {"x": "Tá an tríú clár tuirsiúil, mar is ag caint ar an bhfón a bhíonn gach duine.", "en": "The third programme is boring, because everyone is always talking on the phone."},
-     {"x": "Dúradh i léirmheas eile go bhfuil an sraithscéal ar fad ró-mhall.", "en": "It was said in another review that the whole serial is too slow."},
+     {"x": "Dúradh i léirmheas eile go bhfuil an sraithscéal ar fad rómhall.", "en": "It was said in another review that the whole serial is too slow."},
      {"x": "Ní aontaím leis sin: is go mall a thagann an taoide freisin.", "en": "I don't agree with that: the tide comes slowly too."}
     ],
     [
@@ -698,7 +721,7 @@
     {"x": "An inniu a tháinig an t-údar? Ní hea, inné.", "en": "Was it today that the author came? No, yesterday."},
     {"x": "Is óna máthair a fuair sí an t-amhrán.", "en": "It was from her mother that she got the song."},
     {"x": "Dúirt sé gurb é Seán a chuir an t-airgead sa bhosca.", "en": "He said that it was Seán who put the money in the box."},
-    {"x": "Is annamh a fheicim clár chomh corraitheach leis.", "en": "I seldom see such a moving programme."},
+    {"x": "Is annamh a fheicim clár chomh corraitheach leis.", "en": "I seldom see a programme as moving as it."},
     {"x": "Is beag nár sceith sé an rún.", "en": "He almost gave away the secret."},
     {"x": "Is amhlaidh a bhí náire uirthi.", "en": "The fact is that she was ashamed."}
    ]
@@ -716,7 +739,7 @@
     {"en": "It was Liam who wrote it when he was a boy.", "x": "Is é Liam a scríobh é nuair a bhí sé ina bhuachaill.", "alts": ["Liam a scríobh é nuair a bhí sé ina bhuachaill.", "Ba é Liam a scríobh é nuair a bhí sé ina bhuachaill."]},
     {"en": "It was behind the photograph that I hid it.", "x": "Is ar chúl an ghrianghraif a cheil mé é.", "alts": ["Ar chúl an ghrianghraif a cheil mé é.", "Is ar chúl an ghrianghraif a chuir mé i bhfolach é.", "Is taobh thiar den ghrianghraf a cheil mé é.", "Is taobh thiar den ghrianghraf a chuir mé i bhfolach é.", "Ar chúl an ghrianghraif a chuir mé i bhfolach é."]},
     {"en": "Was it because of the door that she stopped singing? Yes.", "x": "An de bharr an dorais a stop sí ag canadh? Is ea.", "alts": ["An mar gheall ar an doras a stop sí ag canadh? Is ea.", "An de bharr an dorais a stad sí ag canadh? Is ea.", "An mar gheall ar an doras a stad sí ag canadh? Is ea.", "An de bharr an dorais a d'éirigh sí as an amhránaíocht? Is ea."]},
-    {"en": "The fact is that I was ashamed.", "x": "Is amhlaidh a bhí náire orm.", "alts": ["Is amhlaidh go raibh náire orm."]}
+    {"en": "The fact is that I was ashamed.", "x": "Is amhlaidh a bhí náire orm."}
    ]
   }
  ],
@@ -746,7 +769,7 @@
     {"npc": "Ní raibh am agam féin. Cad leis a mbaineann sé?", "npcEn": "I hadn't time myself. What is it about?", "intent": "Say what it is about.", "accept": ["Baineann sé le dúnmharú.", "Is scéal é faoi dhúnmharú ar oileán.", "Baineann an scéal le dúnmharú a rinneadh ar oileán."], "require": [{"label": "Use baineann le, or scéal faoi", "type": "regex", "pattern": "baineann|faoi|scéal"}, {"label": "Say murder or crime", "type": "regex", "pattern": "dúnmharú|dhúnmharú|maraíodh|choir|coir"}]},
     {"npc": "Cá bhfuil sé suite?", "npcEn": "Where is it set?", "intent": "Say that it's set on a small island.", "accept": ["Tá sé suite ar oileán beag.", "Ar oileán beag atá sé suite.", "Is ar oileán beag atá sé suite."], "require": [{"label": "Say that it is an island", "type": "contains", "any": ["oileán"]}]},
     {"npc": "An é an sagart an príomhcharachtar?", "npcEn": "Is the priest the main character?", "intent": "Say no, it's the detective, and that you liked her.", "accept": ["Ní hé. Is í an bleachtaire an príomhcharachtar, agus thaitin sí liom.", "Ní hé, an bleachtaire. Thaitin sí go mór liom.", "Ní hé. Bleachtaire óg atá ann, agus is maith liom í."], "require": [{"label": "Answer with ní hé", "type": "regex", "pattern": "ní hé"}, {"label": "Say it is the detective", "type": "contains", "any": ["bleachtaire", "bhleachtaire"]}, {"label": "Say that you liked her", "type": "regex", "pattern": "thaitin|taitníonn|is maith|breá|fearr"}]},
-    {"npc": "Deir Seán go bhfuil an chríoch ar fheabhas.", "npcEn": "Seán says that the ending is excellent.", "intent": "Disagree, and say why.", "accept": ["Ní aontaím leis. Níl an chríoch inchreidte.", "Ní hé sin mo thuairimse. Bhí an chríoch tuirsiúil.", "Ní aontaím leis sin. Tá an chríoch ró-fhada."], "require": [{"label": "Disagree", "type": "regex", "pattern": "ní aontaím|ní hé sin|níl an ceart|ní dóigh|ní cheapaim|ní fíor"}, {"label": "Say what is wrong with it", "type": "regex", "pattern": "níl|nach|bhí|tá|ró"}]},
+    {"npc": "Deir Seán go bhfuil an chríoch ar fheabhas.", "npcEn": "Seán says that the ending is excellent.", "intent": "Disagree, and say why.", "accept": ["Ní aontaím leis. Níl an chríoch inchreidte.", "Ní hé sin mo thuairimse. Bhí an chríoch tuirsiúil.", "Ní aontaím leis sin. Tá an chríoch rófhada."], "require": [{"label": "Disagree", "type": "regex", "pattern": "ní aontaím|ní hé sin|níl an ceart|ní dóigh|ní cheapaim|ní fíor"}, {"label": "Say what is wrong with it", "type": "regex", "pattern": "níl|nach|bhí|tá|ró"}]},
     {"npc": "Agus cad é an rud is fearr faoi?", "npcEn": "And what is the best thing about it?", "intent": "Say what you like best about it.", "accept": ["Is é an plota an rud is fearr liom faoi.", "An rud is fearr liom faoi ná an fharraige.", "Is í samhlaíocht an údair is fearr liom."], "require": [{"label": "Use is fearr", "type": "contains", "any": ["is fearr"]}]},
     {"npc": "An molfá dom é a léamh?", "npcEn": "Would you advise me to read it?", "intent": "Say yes, and that it's worth reading.", "accept": ["Mholfainn. Is fiú é a léamh.", "Mholfainn, cinnte, is fiú é a léamh.", "Mholfainn duit é a léamh. Is fiú é."], "require": [{"label": "Answer with mholfainn", "type": "contains", "any": ["mholfainn", "molaim"]}, {"label": "Say it's worth it: is fiú", "type": "contains", "any": ["fiú"]}]},
     {"npc": "Go maith. Agus cad a léifimid an mhí seo chugainn?", "npcEn": "Good. And what will we read next month?", "intent": "Suggest a kind of book or a book that you'd like to read.", "accept": ["Ba mhaith liom gearrscéalta a léamh.", "Cad faoi úrscéal rómánsach?", "B'fhearr liomsa leabhar ar an stair."], "require": [{"label": "Suggest something", "type": "regex", "pattern": "ba mhaith|b'fhearr|cad faoi|céard faoi|mholfainn|is dóigh|léimis|léifimid|d'fhéadfaimis|ba bhreá"}]}
@@ -759,7 +782,7 @@
    "title": "Books, programmes and secrets",
    "brief": "Talk about what you read and watch, and about a secret. Say two to four sentences each time.",
    "prompts": [
-    {"x": "Cad atá á léamh nó á fheiceáil agat, agus cé a rinne é?", "en": "What are you reading or watching, and who is it by?", "s": "Máire", "hints": ["is é ... a scríobh é", "sraithscéal", "tá mé ag léamh"], "model": [{"x": "Tá mé ag léamh úrscéil faoi láthair.", "en": "I'm reading a novel at the moment."}, {"x": "Is bean as Dún na nGall a scríobh é, agus is é a céad leabhar é.", "en": "It was a woman from Donegal who wrote it, and it's her first book."}]},
+    {"x": "Cad atá á léamh agat, nó cén clár a bhfuil tú ag féachaint air, agus cé a rinne é?", "en": "What are you reading, or what programme are you watching, and who is it by?", "s": "Máire", "hints": ["is é ... a scríobh é", "sraithscéal", "tá mé ag léamh"], "model": [{"x": "Tá mé ag léamh úrscéil faoi láthair.", "en": "I'm reading a novel at the moment."}, {"x": "Is bean as Dún na nGall a scríobh é, agus is é a céad leabhar é.", "en": "It was a woman from Donegal who wrote it, and it's her first book."}]},
     {"x": "Cad leis a mbaineann an scéal, agus cá bhfuil sé suite?", "en": "What is the story about, and where is it set?", "s": "Seán", "hints": ["baineann sé le", "tá sé suite i", "an príomhcharachtar"], "model": [{"x": "Baineann an scéal le triúr deirfiúracha a bhfuil óstán acu.", "en": "The story is about three sisters who have a hotel."}, {"x": "Tá sé suite i mBéal Feirste, agus is í an deirfiúr is óige an príomhcharachtar.", "en": "It's set in Belfast, and the youngest sister is the main character."}]},
     {"x": "Cad é an rud is mó a thaitníonn leat faoi?", "en": "What is it that you like most about it?", "s": "Máire", "hints": ["is é ... is mó a thaitníonn liom", "inchreidte", "corraitheach"], "model": [{"x": "Is é an greann is mó a thaitníonn liom.", "en": "It's the humour that I like most."}, {"x": "Tá na pearsana inchreidte, agus is minic a bhím ag gáire os ard.", "en": "The characters are credible, and I often laugh out loud."}]},
     {"x": "Cé a mhúin léamh duit, agus cad is cuimhin leat?", "en": "Who was it that taught you to read, and what do you remember?", "s": "Seán", "hints": ["is é ... a mhúin dom", "is cuimhin liom", "gach oíche"], "model": [{"x": "Is í mo sheanmháthair a mhúin léamh dom.", "en": "It was my grandmother who taught me to read."}, {"x": "Shuímis cois tine, agus léadh sí greannáin dom.", "en": "We used to sit by the fire, and she used to read me comics."}, {"x": "Is ar a scéalta féin is mó a bhím ag smaoineamh anois.", "en": "It's her own stories that I think of most now."}]},
@@ -805,7 +828,7 @@
   {"kind": "choose", "q": "It was Róisín who sang.", "options": ["Is Róisín a chan.", "Is í Róisín a chan sí.", "Is í Róisín a chan."], "answer": 2, "why": "Is í before a woman's name, and no sí after the verb.", "lesson": "b1-17-l1"},
   {"kind": "choose", "q": "An é Colm a thóg an bád? Yes. What do you answer?", "options": ["Is é.", "Thóg.", "Is ea."], "answer": 0, "why": "The answer repeats é.", "lesson": "b1-17-l1"},
   {"kind": "choose", "q": "It wasn't the editors who were wrong.", "options": ["Ní na heagarthóirí a bhí mícheart.", "Ní hiad na heagarthóirí a bhí mícheart.", "Ní hé na heagarthóirí a bhí mícheart."], "answer": 1, "why": "Plural: ní hiad.", "lesson": "b1-17-l1"},
-  {"kind": "choose", "q": "It's from Cork that she comes.", "options": ["Is as Corcaigh ar tháinig sí.", "Is as Corcaigh a dtagann sí.", "Is as Corcaigh a thagann sí."], "answer": 2, "why": "The direct clause: a thagann.", "lesson": "b1-17-l2"},
+  {"kind": "choose", "q": "It's from Cork that the train comes.", "options": ["Is as Corcaigh ar tháinig an traein.", "Is as Corcaigh a dtagann an traein.", "Is as Corcaigh a thagann an traein."], "answer": 2, "why": "The direct clause: a thagann.", "lesson": "b1-17-l2"},
   {"kind": "choose", "q": "An ag an deireadh seachtaine a thagann siad? No. What do you answer?", "options": ["Ní hea, gach Luan.", "Ní hiad, gach Luan.", "Ní thagann, gach Luan."], "answer": 0, "why": "A time comes first, so the answer is ní hea.", "lesson": "b1-17-l2"},
   {"kind": "choose", "q": "What happened to the cup?", "x": "Is beag nár bhris mé an cupán.", "options": ["I broke it", "I nearly broke it", "I broke a little of it"], "answer": 1, "why": "Is beag nár: almost.", "lesson": "b1-17-l2"},
   {"kind": "choose", "q": "The film is set in France.", "options": ["Tá an scannán suite sa Fhrainc.", "Baineann an scannán suite sa Fhrainc.", "Is é an scannán suite sa Fhrainc."], "answer": 0, "why": "Set in: tá ... suite.", "lesson": "b1-17-l3"},
@@ -820,7 +843,7 @@
   {"kind": "type", "en": "It was Áine who found the key.", "x": "Is í Áine a fuair an eochair.", "alts": ["Áine a fuair an eochair.", "Ba í Áine a fuair an eochair."], "why": "Is í, Áine, a, the verb.", "lesson": "b1-17-l1"},
   {"kind": "type", "en": "She said that it was I who broke it.", "x": "Dúirt sí gur mise a bhris é.", "alts": ["Dúirt sí gur mise a bhris í.", "Dúirt sí gur mé a bhris é."], "why": "That it was I: gur mise.", "lesson": "b1-17-l1"},
   {"kind": "type", "en": "It was in London that they met. (bhuail siad le chéile)", "x": "Is i Londain a bhuail siad le chéile.", "alts": ["I Londain a bhuail siad le chéile.", "Is i Londain a bhuaileadar le chéile."], "why": "I Londain, then a + direct clause.", "lesson": "b1-17-l2"},
-  {"kind": "type", "en": "I'd advise you to read the review. (one person)", "x": "Mholfainn duit an léirmheas a léamh.", "why": "To advise someone: mol do.", "lesson": "b1-17-l3"},
+  {"kind": "type", "en": "I'd advise you to read the review. (one person)", "x": "Mholfainn duit an léirmheas a léamh.", "alts": ["Chomhairleoinn duit an léirmheas a léamh."], "why": "To advise someone: mol do.", "lesson": "b1-17-l3"},
   {"kind": "type", "en": "You're right, it's not worth buying.", "x": "Tá an ceart agat, ní fiú é a cheannach.", "alts": ["Is fíor duit, ní fiú é a cheannach.", "Tá an ceart agat, ní fiú í a cheannach.", "Tá an ceart agat, ní fiú duit é a cheannach."], "why": "Not worth: ní fiú.", "lesson": "b1-17-l3"},
   {"kind": "fix", "bad": "Is é Máire a dúirt liom é.", "x": "Is í Máire a dúirt liom é.", "alts": ["Máire a dúirt liom é."], "en": "It was Máire who told me.", "why": "Máire is a woman: is í.", "lesson": "b1-17-l1"},
   {"kind": "fix", "bad": "Is do Nóra ar thug mé an litir.", "x": "Is do Nóra a thug mé an litir.", "alts": ["Do Nóra a thug mé an litir."], "en": "It was to Nóra that I gave the letter.", "why": "The direct clause: a thug.", "lesson": "b1-17-l2"}

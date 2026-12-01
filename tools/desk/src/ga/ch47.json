@@ -47,7 +47,7 @@
     ], "targetCols": [2]},
     {"t": "p", "html": "When it isn't of the, na puts <b>h</b> on a vowel: <i>na húlla</i> (the apples), but <i>na n-úll</i> (of the apples)."},
     {"t": "h", "text": "Strong plurals (tréaniolraí)"},
-    {"t": "p", "html": "The plural has an added ending: í, anna, acha, ta, te, tha, the, nna. It is the same in the genitive."},
+    {"t": "p", "html": "The plural has an added ending: í, e, anna, acha, ta, te, tha, the, nna. It is the same in the genitive."},
     {"t": "table", "head": ["Plural", "Genitive plural", "English"], "rows": [
      ["siopaí", "doirse na siopaí", "the doors of the shops"],
      ["páistí", "cearta na bpáistí", "the rights of the children"],
@@ -152,7 +152,7 @@
     ]},
     {"kind": "order", "title": "Put the words in order", "items": [
      {"en": "The names of the volunteers are on the list.", "x": "Tá ainmneacha na n-oibrithe deonacha ar an liosta.", "why": "Ainmneacha has no article of its own."},
-     {"en": "There were only two women in the room.", "x": "Ní raibh ach beirt bhan sa seomra.", "why": "Beirt bhan. Only is ní ... ach."},
+     {"en": "I saw two women at the door.", "x": "Chonaic mé beirt bhan ag an doras.", "why": "Beirt + genitive plural, with séimhiú."},
      {"en": "He is a member of the neighbours' association.", "x": "Tá sé ina bhall de chumann na gcomharsan.", "why": "A member of: ina bhall de."},
      {"en": "The tenants are not allowed to stay.", "x": "Níl cead ag na tionóntaí fanacht.", "why": "Is allowed to: tá cead ag."},
      {"en": "The refugees have a right to work.", "x": "Tá ceart chun oibre ag na dídeanaithe.", "why": "A right to: ceart chun + genitive."},
@@ -221,6 +221,7 @@
      ["other slender consonant", "+ e", "ciúin, ciúine; saibhir, saibhre"],
      ["vowel", "no change", "crua, aosta, sóisialta"]
     ], "targetCols": [2]},
+    {"t": "p", "html": "Exceptions: <i>deacair, deacra</i>; <i>breá, breátha</i>; <i>te, teo</i>."},
     {"t": "p", "html": "<i>Seo, sin, siúd</i> never change: <i>cearta na ndaoine seo</i>, <i>ainmneacha na mban sin</i>."},
     {"t": "h", "text": "Numbers as nouns"},
     {"t": "list", "items": [
@@ -310,10 +311,10 @@
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "Nobody is listening to the young people's problems.", "x": "Níl aon duine ag éisteacht le fadhbanna na ndaoine óga.", "alts": ["Níl duine ar bith ag éisteacht le fadhbanna na ndaoine óga.", "Níl aon duine ag éisteacht le fadhbanna an aosa óig.", "Níl duine ar bith ag éisteacht le fadhbanna an aosa óig."], "why": "Strong: na ndaoine óga."},
      {"en": "There has been a big change in the life of the small towns.", "x": "Tá athrú mór tagtha ar shaol na mbailte beaga.", "why": "Tá athrú tagtha ar, then na mbailte beaga."},
-     {"en": "The young women's room is upstairs.", "x": "Tá seomra na mban óg thuas an staighre.", "alts": ["Tá seomra na mban óg thuas staighre."], "why": "Weak: na mban óg."},
+     {"en": "The young women's room is upstairs.", "x": "Tá seomra na mban óg thuas staighre.", "alts": ["Tá seomra na mban óg thuas an staighre."], "why": "Weak: na mban óg."},
      {"en": "The names of those women are in the book.", "x": "Tá ainmneacha na mban sin sa leabhar.", "why": "Those: sin, with no change."},
      {"en": "They put pressure on the elderly people.", "x": "Chuir siad brú ar na daoine aosta.", "alts": ["Chuir siad brú ar na seandaoine.", "Chuireadar brú ar na daoine aosta."], "why": "Brú a chur ar."},
-     {"en": "I do not know the names of the big cities.", "x": "Níl ainmneacha na gcathracha móra agam.", "alts": ["Níl a fhios agam ainmneacha na gcathracha móra.", "Níl ainmneacha na gcathracha móra ar eolas agam."], "why": "Strong: na gcathracha móra."},
+     {"en": "I do not know the names of the big cities.", "x": "Níl ainmneacha na gcathracha móra ar eolas agam.", "alts": ["Níl ainmneacha na gcathracha móra agam.", "Níl a fhios agam ainmneacha na gcathracha móra."], "why": "Strong: na gcathracha móra."},
      {"en": "She likes the variety of the place.", "x": "Is maith léi éagsúlacht na háite.", "alts": ["Taitníonn éagsúlacht na háite léi."], "why": "Áit is singular here: na háite."},
      {"en": "There are social problems in the rich towns too.", "x": "Tá fadhbanna sóisialta sna bailte saibhre freisin.", "alts": ["Tá fadhbanna sóisialta ann sna bailte saibhre freisin.", "Tá fadhbanna sóisialta sna bailte saibhre chomh maith.", "Tá fadhbanna sóisialta sna bailte saibhre fosta."], "why": "Plural adjectives: sóisialta, saibhre."}
     ]}
@@ -478,7 +479,7 @@
     [
      {"x": "Bhí bliain, nach mór, imithe ó canadh Réalta na Maidine ó thús deireadh.", "en": "Almost a year had gone by since The Morning Star was sung from start to finish."},
      {"x": "Bhí dhá phost ag Nina anois.", "en": "Nina had two jobs now."},
-     {"x": "Chaitheadh sí leath na seachtaine sa leabharlann agus an leath eile os cionn na cógaslainne, i Raidió an Chuain.", "en": "She used to spend half the week in the library and the other half above the chemist's, in Raidió an Chuain."},
+     {"x": "Chaitheadh sí leath na seachtaine sa leabharlann agus an leath eile os cionn na cógaslainne, i Raidió an Chuain.", "en": "She spent half the week in the library and the other half above the chemist's, in Raidió an Chuain."},
      {"x": "Stáisiún beag a bhí ann, agus thagadh an páipéar áitiúil, Nuacht an Chuain, amach as an oifig chéanna.", "en": "It was a small station, and the local paper, Nuacht an Chuain, came out of the same office."},
      {"x": "Bhí dhá riail ag an eagarthóir, Fionnuala.", "en": "The editor, Fionnuala, had two rules."},
      {"x": "Ná scríobh ach an rud a chonaic tú.", "en": "Write only what you saw.", "s": "Fionnuala"},
@@ -544,7 +545,7 @@
     [
      {"x": "Ar an mbealach abhaile sheas siad faoi sholas na cógaslainne, agus léigh Nina preasráiteas an chomhlachta arís.", "en": "On the way home they stood under the light of the chemist's, and Nina read the company's press release again."},
      {"x": "Ag bun an leathanaigh bhí líne nár léigh sí i gceart sa halla.", "en": "At the bottom of the page was a line she hadn't read properly in the hall."},
-     {"x": "Ar an gceathrú lá déag de Mhárta, vótáil muintir an bhaile ar son an phlean gan choinníoll ar bith.", "en": "On the fourteenth of March the people of the town voted for the plan without any condition."},
+     {"x": "Ar an gceathrú lá déag de Mhárta, vótáil muintir an bhaile ar son an phlean gan coinníoll ar bith.", "en": "On the fourteenth of March the people of the town voted for the plan without any condition."},
      {"x": "Bhí Nina ag an gcruinniú sin.", "en": "Nina was at that meeting."},
      {"x": "Bhí a cóta fliuch, bhí sí ina suí in aice le Nóra, agus chuala sí gach focal a léadh amach roimh an vóta.", "en": "Her coat was wet, she was sitting beside Nóra, and she heard every word that was read out before the vote."},
      {"x": "Cad atá ort?", "en": "What's wrong with you?", "s": "Róisín"},
@@ -576,10 +577,10 @@
    "questions": [
     {"q": "What must Nina never print?", "options": ["a memory", "a photograph", "a rumour"], "answer": 0},
     {"q": "Why does Fionnuala want Róisín to go along?", "options": ["she has the station's only recorder", "she asks good questions", "she knows everyone in the hall"], "answer": 1},
-    {"q": "What does Róisín notice about the model?", "options": ["the old pier is missing", "there are no children in it", "all the boats are the same colour"], "answer": 2},
+    {"q": "What does Róisín notice about the model?", "options": ["the old pier is missing", "there are no children in it", "the boats are all white"], "answer": 2},
     {"q": "Why is Seán pleased?", "options": ["he has sold his café", "he needs more customers", "his children are coming home"], "answer": 1},
     {"q": "What does Diarmaid want to know?", "options": ["where his boat is", "who will live in the apartments", "how much the plan costs"], "answer": 0},
-    {"q": "How does Ciarán answer Róisín?", "options": ["he says everyone may walk there", "he says it isn't decided", "he praises the question and stops"], "answer": 2},
+    {"q": "How does Ciarán answer Róisín?", "options": ["he says everyone may walk there", "he says it hasn't been decided", "he doesn't really answer"], "answer": 2},
     {"q": "What troubles Nina at the end?", "options": ["she remembers the vote differently", "she has lost the press release", "she never went to the meeting in March"], "answer": 0},
     {"q": "In English: what do they have on tape instead of an answer?", "accept": ["silence", "the silence", "quiet", "a silence"]}
    ]
@@ -599,7 +600,7 @@
      {"x": "Dúirt an tUasal Mac Aodha go mbeadh seasca post ann i gceann cúig bliana, agus gur ag muintir na háite a bheadh formhór na bpost sin.", "en": "Mr Mac Aodha said that there would be sixty jobs in five years' time, and that it was local people who would have most of those jobs."}
     ],
     [
-     {"x": "Ní raibh gach dream ar aon intinn faoi.", "en": "Not every group was of one mind about it."},
+     {"x": "Ní raibh gach duine ar aon intinn faoi.", "en": "Not everyone was of one mind about it."},
      {"x": "Tá lucht gnó ann a bhfuil áthas orthu.", "en": "There are business people who are delighted."},
      {"x": "Bíonn doirse na siopaí dúnta ó Shamhain go Cáisc.", "en": "The doors of the shops are closed from November to Easter.", "s": "Seán"},
      {"x": "Tá gach duine ag caint faoi dhath na mballaí agus faoi airde na n-árasán, ach cé atá ag caint faoi shaol na ndaoine atá ag iarraidh fanacht anseo?", "en": "Everyone is talking about the colour of the walls and the height of the apartments, but who is talking about the lives of the people who want to stay here?", "s": "Seán"}
@@ -644,7 +645,7 @@
     {"q": "What does Seán think is forgotten?", "options": ["the colour of the buildings", "the people who want to stay", "the visitors in summer"], "answer": 1},
     {"q": "What couldn't Micheál find?", "options": ["anyone from the company", "a seat in the hall", "the place for his boat"], "answer": 2},
     {"q": "What do the two women worry about?", "options": ["who could buy the apartments", "the noise of the building work", "the rent of the hall"], "answer": 0},
-    {"q": "Why did the teenagers laugh?", "options": ["they didn't believe in the jobs", "they thought they could never pay for an apartment", "they were making fun of Diarmaid"], "answer": 1},
+    {"q": "Why did the teenagers laugh?", "options": ["they didn't believe in the new jobs", "they could never pay so much", "they were making fun of Diarmaid"], "answer": 1},
     {"q": "Where was there nothing but children's names?", "options": ["on the model", "on the door of the hall", "on the first page of the book"], "answer": 2},
     {"q": "In English: until what day can the model be seen?", "accept": ["Friday", "until Friday", "till Friday"]}
    ]
@@ -705,12 +706,12 @@
     {"x": "dá bharr", "en": "because of it"}
    ],
    "questions": [
-    {"q": "Why did Larissa speak to so few people at first?", "options": ["she worked at night", "most of the people around her were from Brazil", "she was teaching all day"], "answer": 1},
-    {"q": "What was not true in what Larissa told the woman in the shop?", "options": ["that she could dance", "that she had time on Wednesdays", "that she knew how to teach dancing"], "answer": 2},
+    {"q": "Why did Larissa speak to so few people at first?", "options": ["she worked at night", "the others there were Brazilian too", "she was teaching dancing all day long"], "answer": 1},
+    {"q": "What was not true in what Larissa told the woman in the shop?", "options": ["that she came from Brazil", "that she was free on Wednesdays", "that she could teach dancing"], "answer": 2},
     {"q": "How did Oksana get work in the school?", "options": ["the principal heard her play", "her sons were pupils there", "she wrote to the school"], "answer": 0},
     {"q": "What don't the parents know about the songs?", "options": ["what language they're in", "what they're about", "who wrote them"], "answer": 1},
     {"q": "Why is Niall a little ashamed?", "options": ["he never speaks to the young people", "he paid too much for his house", "people like him make houses dearer"], "answer": 2},
-    {"q": "What brought the neighbours to Niall's house?", "options": ["an old boat that needed work", "an invitation to a party", "a year of asking them"], "answer": 0},
+    {"q": "What brought the neighbours to Niall's house?", "options": ["an old rotten boat", "an invitation to a party", "a year of asking them"], "answer": 0},
     {"q": "In English: what would Larissa like the town to have at night?", "accept": ["English classes", "English lessons", "classes in English", "evening English classes", "night classes in English"]}
    ]
   }
@@ -774,8 +775,8 @@
     {"q": "What has happened to the population in the last five years?", "options": ["it has grown", "it has fallen", "it is the same"], "answer": 0},
     {"q": "What worries the councillor?", "options": ["there are too many newcomers", "there may not be enough pupils later", "the classes in the school are too big"], "answer": 1},
     {"q": "On which day is the parents' club?", "options": ["Tuesday", "Wednesday", "Saturday"], "answer": 1},
-    {"q": "Why did the father talk to the seagulls?", "options": ["his son liked birds", "he was studying birds", "he had nobody else to talk to"], "answer": 2},
-    {"q": "Did the protest save the post office?", "options": ["No, the building has another use now", "Yes, it opens again on Monday", "It will be decided on Monday"], "answer": 0},
+    {"q": "Why did the father talk to the seagulls?", "options": ["his son liked to listen to them", "he was studying birds then", "he had no other company"], "answer": 2},
+    {"q": "Did the protest save the post office?", "options": ["No, it seems not", "Yes, it opens again on Monday", "It will be decided on Monday"], "answer": 0},
     {"q": "In English: what should everyone bring to the club?", "accept": ["a cup", "cup", "their own cup", "a mug"]}
    ]
   }
@@ -893,7 +894,7 @@
     {"label": "Ask for something", "type": "regex", "pattern": "iarr|ba mhaith l|teastaíonn|ceart|cead|an bhféadf|gá le"},
     {"label": "End politely", "type": "regex", "pattern": "is mise|le meas|le gach dea"}
    ],
-   "model": "A chara,\n\nIs mise rúnaí an chlub garraíodóireachta sa bhaile seo. Tá daichead ball againn, agus daoine aosta is mó atá ann. Tá seisear déagóirí sa chlub freisin, agus is as an Úcráin leath na mball nua.\n\nLe trí bliana anuas bhí cead againn an gort ar chúl an halla a úsáid. Mí ó shin cuireadh glas ar an ngeata, agus níor tugadh fáth ar bith dúinn. Tá obair na mblianta taobh thiar den gheata sin, agus tá na glasraí ag fáil bháis.\n\nIarraimid ar an gcomhairle an geata a oscailt arís agus uisce a chur ar fáil sa ghort. Táimid sásta an áit a ghlanadh saor in aisce ar son an phobail. Ba mhaith linn bualadh leat chun ceisteanna na mball a phlé.\n\nTá mé ag súil le freagra uait.\n\nIs mise, le meas,\nSíle Ní Bhriain"
+   "model": "A chara,\n\nIs mise rúnaí an chlub garraíodóireachta sa bhaile seo. Tá daichead ball againn, agus daoine aosta is mó atá ann. Tá seisear déagóirí sa chlub freisin, agus is as an Úcráin leath na mball nua.\n\nAr feadh trí bliana bhí cead againn an gort ar chúl an halla a úsáid. Mí ó shin cuireadh glas ar an ngeata, agus níor tugadh fáth ar bith dúinn. Tá obair na mblianta taobh thiar den gheata sin, agus tá na glasraí ag fáil bháis.\n\nIarraimid ar an gcomhairle an geata a oscailt arís agus uisce a chur ar fáil sa ghort. Táimid sásta an áit a ghlanadh saor in aisce ar son an phobail. Ba mhaith linn bualadh leat chun ceisteanna na mball a phlé.\n\nTá mé ag súil le freagra uait.\n\nIs mise, le meas,\nSíle Ní Bhriain"
   }
  ],
  "test": [

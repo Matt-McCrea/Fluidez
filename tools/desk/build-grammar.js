@@ -124,6 +124,7 @@ all.forEach(p => {
   (p.blocks || []).forEach((b, i) => checkBlock(p, b, 'block ' + i));
   if (p.see) p.see = [...new Set(p.see.map(s => alias[s] || s))].filter(s => s !== p.id);
   (p.see || []).forEach(s => { if (!ids.has(s)) errs.push(p.id + ': see link to missing page ' + s); });
+  if (p.lessonsLater) { p.lessons = [...new Set([].concat(p.lessons || [], p.lessonsLater.filter(l => lessonIds.has(l))))]; delete p.lessonsLater; }
   if (lessonIds.size) p.lessons = (p.lessons || []).filter(l => { if (lessonIds.has(l)) return true; errs.push(p.id + ': unknown lesson id ' + l); return false; });
   if (!Array.isArray(p.keywords)) p.keywords = [];
   if (DASH.test(JSON.stringify([p.title, p.short, p.blocks]).replace(/<[^>]*>/g, ''))) warns.push(p.id + ': has a dash in learner text');

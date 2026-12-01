@@ -45,17 +45,21 @@ async def main():
             g = 'f' if first.endswith('a') and first not in ('Garcia',) or first in ('Carmen', 'Luz', 'Isabel', 'Raquel', 'Beatriz', 'Doña', 'Mujer', 'Vale') else 'm'
         if g is None: g = 'f'
         return V if g == 'f' else (V[1], V[0])
-    sem, st = asyncio.Semaphore(8 if L == 'ru' else 4), {'n': 0, 'fail': []}
+    sem, st = asyncio.Semaphore(8 if L == 'ru' else 10 if L == 'ga' else 4), {'n': 0, 'fail': []}
     jobs = {}
     for c in d['chapters']:
         for l in c['lines']: jobs.setdefault(l['x'], voices(l['s']))
     print(L, len(jobs), 'lines', sum(len(j) for j in jobs), 'chars', flush=True)
     await asyncio.gather(*(one(x, v, sem, st) for x, v in jobs.items()))
-    # smaller files for the site: 32 kbit mono (the 48 kbit originals stay in vendor/)
+    # smaller files for the site: 32 kbit mono mp3 (Irish, the largest: 20 kbit AAC at 16 kHz, made with afconvert on a Mac); the 48 kbit originals stay in vendor/
+    AAC = L == 'ga'
     from concurrent.futures import ThreadPoolExecutor
-    S32 = CL + '-32'; os.makedirs(S32, exist_ok=True)
-    def small(f): return os.path.join(S32, os.path.basename(f))
+    S32 = CL + ('-aac' if AAC else '-32'); os.makedirs(S32, exist_ok=True)
+    def small(f): return os.path.join(S32, os.path.basename(f)[:-4] + '.aac') if AAC else os.path.join(S32, os.path.basename(f))
     def enc(f):
+        if AAC:
+            if os.path.exists(small(f)) and os.path.getsize(small(f)) > 300: return
+            w = small(f)[:-4] + '.wav'; subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-ac', '1', '-ar', '16000', w], check=False); subprocess.run(['afconvert', '-f', 'adts', '-d', 'aac', '-b', '20000', w, small(f)], check=False); os.path.exists(w) and os.remove(w); return
         if not os.path.exists(small(f)) or os.path.getsize(small(f)) < 500: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-ac', '1', '-ar', '24000', '-b:a', '32k', small(f)], check=False)
     todo = [clip(x, vs[0]) for x, vs in jobs.items() if good(clip(x, vs[0]))]
     with ThreadPoolExecutor(4) as ex: list(ex.map(enc, todo))
@@ -70,7 +74,7 @@ async def main():
             for l in c['lines']:
                 f = clip(l['x'], jobs[l['x']][0])
                 if fnv(l['x']) in m or not good(f): continue
-                f = small(f) if os.path.exists(small(f)) and os.path.getsize(small(f)) > 500 else f
+                f = small(f) if os.path.exists(small(f)) and os.path.getsize(small(f)) > (300 if AAC else 500) else f
                 b = open(f, 'rb').read(); m[fnv(l['x'])] = [len(names), len(blob), len(b)]; blob += b; added += 1
             if not blob: continue
             name = c['id'] + '-' + hashlib.sha1(bytes(blob)).hexdigest()[:8] + '.bin'; names.append(name); total += len(blob)
@@ -82,7 +86,7 @@ async def main():
         for l in c['lines']:
             f = clip(l['x'], jobs[l['x']][0])
             if not good(f): continue
-            f = small(f) if os.path.exists(small(f)) and os.path.getsize(small(f)) > 500 else f
+            f = small(f) if os.path.exists(small(f)) and os.path.getsize(small(f)) > (300 if AAC else 500) else f
             b = open(f, 'rb').read(); m[fnv(l['x'])] = [0, len(blob), len(b)]; blob += b
         if not m: continue
         name = c['id'] + '-' + hashlib.sha1(bytes(blob)).hexdigest()[:8] + '.bin'; keep.add(name); total += len(blob)

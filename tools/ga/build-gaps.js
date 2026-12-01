@@ -141,9 +141,12 @@ function briathra(it, why) {
   if (opts.length < 4) return why('fewer than 4 distinct options');
   const o = [a].concat(shuffleSeed(opts.slice(1), it.q).slice(0, 3));
   const x = [];
-  if (it.p === 'muid' && !it.pt && t === 'caite') x.push(GA.formAfter('', verb, t, 'se') + ' muid');
+  // the analytic form beside the synthetic one, both in the Caighdeán (2017): mhol muid, rachaidh muid, rachadh siad
+  if (syn && t !== 'ord' && (it.p === 'muid' || (it.p === 'siad' && (t === 'coinn' || t === 'gnath')))) {
+    const an = GA.formAfter(pt, verb, t, 'se'); if (an) x.push(an + ' ' + PRON[it.p]);
+  }
   return { k: 'briathra', q: it.q, a, x: x.length ? x : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b,
-           t: it.t, tt: it.t === 'saor' ? t : undefined, v: it.v, p: it.p, pt: pt || undefined };
+           t: it.t, tt: it.t === 'saor' ? t : undefined, v: it.v, p: it.p, pt: pt || undefined, s: it.s || undefined };
 }
 // ag + verbal noun: "Tá sí ag ___ (ól) tae." -> "ól"; "Bhí siad ag ___ (imir) peil." -> "imirt".
 // Options: the verbal noun and finite forms of the same verb, all real words.

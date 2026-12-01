@@ -31,7 +31,7 @@
     {"x": "taitneamhach", "en": "pleasant"},
     {"x": "tarraingteach", "en": "attractive"},
     {"x": "diabhalta", "en": "devilish, very clever"},
-    {"x": "cleachta (le)", "en": "used (to)"},
+    {"x": "cleachta le", "en": "used to, accustomed to"},
     {"x": "muiníneach", "en": "trusting"},
     {"x": "suarach", "en": "mean, petty"},
     {"x": "géarchúiseach", "en": "astute"}
@@ -154,7 +154,7 @@
      {"en": "He's a man I'm doubtful about.", "x": "Is fear é a bhfuil amhras orm faoi.", "alts": ["Is fear é faoina bhfuil amhras orm.", "Fear is ea é a bhfuil amhras orm faoi."], "why": "Amhras faoi: faoi for a man."},
      {"en": "There are children here who are hungry.", "x": "Tá páistí anseo a bhfuil ocras orthu.", "alts": ["Tá páistí anseo ar a bhfuil ocras."], "why": "Hunger is on them: orthu."},
      {"en": "That's the dog I'm afraid of.", "x": "Sin an madra a bhfuil eagla orm roimhe.", "alts": ["Sin é an madra a bhfuil eagla orm roimhe.", "Sin an madra a bhfuil faitíos orm roimhe.", "Sin an gadhar a bhfuil eagla orm roimhe."], "why": "Eagla roimh: roimhe."},
-     {"en": "I need a person who can swim.", "x": "Tá duine uaim ar féidir leis snámh.", "alts": ["Teastaíonn duine uaim ar féidir leis snámh.", "Tá duine ag teastáil uaim ar féidir leis snámh.", "Tá duine uaim ar féidir léi snámh.", "Teastaíonn duine uaim ar féidir léi snámh.", "Tá duine uaim atá in ann snámh.", "Teastaíonn duine uaim atá in ann snámh.", "Tá duine ag teastáil uaim atá in ann snámh.", "Tá duine uaim a bhfuil snámh aige."], "why": "Who can: ar féidir leis."},
+     {"en": "I need a person who can swim.", "x": "Tá duine uaim ar féidir leis snámh.", "alts": ["Teastaíonn duine uaim ar féidir leis snámh.", "Tá duine ag teastáil uaim ar féidir leis snámh.", "Tá duine uaim ar féidir léi snámh.", "Teastaíonn duine uaim ar féidir léi snámh.", "Tá duine uaim atá in ann snámh.", "Teastaíonn duine uaim atá in ann snámh.", "Tá duine ag teastáil uaim atá in ann snámh.", "Tá duine uaim a bhfuil snámh aige.", "Tá duine uaim atá ábalta snámh."], "why": "Who can: ar féidir leis."},
      {"en": "She's the only person I told the story to.", "x": "Is í an t-aon duine ar inis mé an scéal di.", "alts": ["Is í an t-aon duine ar inis mé an scéal dó.", "Is í an t-aon duine amháin ar inis mé an scéal di.", "Is í an t-aon duine dár inis mé an scéal."], "why": "Inis do, with ar in the past."}
     ]}
    ]
@@ -289,10 +289,10 @@
      {"en": "The tape that his voice is on is lost.", "x": "Tá an téip ar a bhfuil a ghuth caillte.", "why": "On which: ar a bhfuil."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
-     {"en": "The house in which she was born is for sale.", "x": "Tá an teach inar rugadh í ar díol.", "alts": ["Tá an teach ar rugadh í ann ar díol."], "why": "Inar rugadh."},
+     {"en": "The house in which she was born is for sale.", "x": "Tá an teach inar rugadh í ar díol.", "alts": ["Tá an teach ar rugadh í ann ar díol.", "Tá an teach inar rugadh í le díol.", "Tá an teach ar rugadh í ann le díol."], "why": "Inar rugadh."},
      {"en": "Who is the man with whom she is talking?", "x": "Cé hé an fear lena bhfuil sí ag caint?", "alts": ["Cé hé an fear a bhfuil sí ag caint leis?"], "why": "Lena bhfuil, or a bhfuil ... leis."},
      {"en": "The village from which he comes is in the south.", "x": "Tá an sráidbhaile as a dtagann sé sa deisceart.", "alts": ["Tá an sráidbhaile óna dtagann sé sa deisceart.", "Tá an sráidbhaile a dtagann sé as sa deisceart.", "Tá an sráidbhaile as a dtagann sé theas.", "Tá an sráidbhaile óna dtagann sé theas."], "why": "As a + urú."},
-     {"en": "That's the woman with whom I danced.", "x": "Sin an bhean lenar dhamhsaigh mé.", "alts": ["Sin í an bhean lenar dhamhsaigh mé.", "Sin an bhean ar dhamhsaigh mé léi.", "Sin í an bhean ar dhamhsaigh mé léi.", "Sin an bhean lena ndearna mé damhsa.", "Sin an bhean a raibh mé ag damhsa léi.", "Sin an bhean lena raibh mé ag damhsa."], "why": "Regular past: lenar."},
+     {"en": "That's the woman with whom I danced.", "x": "Sin an bhean lenar dhamhsaigh mé.", "alts": ["Sin í an bhean lenar dhamhsaigh mé.", "Sin an bhean ar dhamhsaigh mé léi.", "Sin í an bhean ar dhamhsaigh mé léi.", "Sin an bhean lena ndearna mé damhsa.", "Sin an bhean a raibh mé ag damhsa léi.", "Sin an bhean lena raibh mé ag damhsa.", "Sin an bhean lenar rinc mé.", "Sin í an bhean lenar rinc mé."], "why": "Regular past: lenar."},
      {"en": "We know the people to whom he gave the tape.", "x": "Tá aithne againn ar na daoine dár thug sé an téip.", "alts": ["Tá aithne againn ar na daoine ar thug sé an téip dóibh."], "why": "Do + ar is dár."},
      {"en": "He looks like his grandfather.", "x": "Tá dealramh aige lena sheanathair.", "alts": ["Tá sé cosúil lena sheanathair.", "Tá cosúlacht aige lena sheanathair.", "Tá cuma a sheanathar air."], "why": "Dealramh ag ... le, and le + a is lena."},
      {"en": "The song made an impression on me.", "x": "Chuaigh an t-amhrán i gcion orm.", "alts": ["Chuaigh an t-amhrán i gcion go mór orm.", "Chuaigh an t-amhrán go mór i gcion orm."], "why": "Dul i gcion ar."},
@@ -371,7 +371,7 @@
     {"t": "list", "items": [
      "<i>Ghoill sé orm.</i>: It upset me.",
      "<i>Tá gean aici air.</i>: She has affection for him.",
-     "<i>Thug sé fuath don teach.</i>: He took a hatred to the house.",
+     "<i>Thug sé fuath don teach.</i>: He came to hate the house.",
      "<i>ag déanamh aithrise ar a hathair</i>: imitating her father",
      "<i>cúrsaí grá, pósadh agus caidreamh</i>: matters of love, marriage and relationships"
     ]},
@@ -420,12 +420,12 @@
      {"q": "Is cailín í a ___ a muintir ina gcónaí in Albain. (tá)", "x": "bhfuil", "en": "She's a girl whose family live in Scotland.", "why": "Whose: a bhfuil a."},
      {"q": "Sin é an scríbhneoir ar ___ mé a leabhar. (cheannaigh)", "x": "cheannaigh", "en": "That's the writer whose book I bought.", "why": "Ar + séimhiú."},
      {"q": "Bhí bean ann fadó a ___ iníon aici. (bhí)", "x": "raibh", "en": "There was a woman long ago who had a daughter.", "why": "Who had: a raibh ... aici."},
-     {"q": "Ní eisean an fear a bhuail Seán. Is eisean an fear ar bhuail Seán ___. (him)", "x": "é", "en": "He isn't the man who hit Seán. He's the man Seán hit.", "why": "The man Seán hit: ar bhuail Seán é."},
+     {"q": "Níor bhuail Colm Seán. Is é Colm an fear ar bhuail Seán ___. (him)", "x": "é", "en": "Colm didn't hit Seán. Colm is the man Seán hit.", "why": "The man Seán hit: ar bhuail Seán é."},
      {"q": "Tá siad ___ ngaol liom, ach ní maith liom iad.", "x": "i", "en": "They are related to me, but I don't like them.", "why": "Related to: i ngaol le."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
      {"en": "The woman whose car is broken is waiting at the door.", "x": "Tá an bhean a bhfuil a carr briste ag fanacht ag an doras.", "why": "Whose car: a bhfuil a carr."},
-     {"en": "He's a man whose people I know well.", "x": "Is fear é a bhfuil aithne mhaith agam ar a mhuintir.", "alts": ["Is fear é a bhfuil aithne mhaith agam ar a theaghlach.", "Fear is ea é a bhfuil aithne mhaith agam ar a mhuintir.", "Is fear é ar a mhuintir a bhfuil aithne mhaith agam."], "why": "Aithne ar, and his people: a mhuintir."},
+     {"en": "He's a man whose people I know well.", "x": "Is fear é a bhfuil aithne mhaith agam ar a mhuintir.", "alts": ["Is fear é a bhfuil aithne mhaith agam ar a theaghlach.", "Fear is ea é a bhfuil aithne mhaith agam ar a mhuintir."], "why": "Aithne ar, and his people: a mhuintir."},
      {"en": "There was a woman long ago who had three sons.", "x": "Bhí bean ann fadó a raibh triúr mac aici.", "alts": ["Fadó, bhí bean ann a raibh triúr mac aici.", "Bhí bean ann i bhfad ó shin a raibh triúr mac aici.", "Bhí bean ann fadó ag a raibh triúr mac."], "why": "Who had: a raibh ... aici."},
      {"en": "I met a man whose mother is a hundred years old.", "x": "Bhuail mé le fear a bhfuil a mháthair céad bliain d'aois.", "alts": ["Chas mé ar fhear a bhfuil a mháthair céad bliain d'aois.", "Chas mé le fear a bhfuil a mháthair céad bliain d'aois.", "Bhuail mé le fear a bhfuil a mháthair céad bliain."], "why": "His mother: a mháthair."},
      {"en": "What he said upset me.", "x": "Ghoill an méid a dúirt sé orm.", "alts": ["Ghoill an rud a dúirt sé orm.", "Ghoill an méid a ndúirt sé orm.", "Chuir an méid a dúirt sé isteach orm.", "Chuir an rud a dúirt sé isteach orm."], "why": "To upset: goill ar."},
@@ -563,7 +563,7 @@
     [
      {"x": "B'fhear stuama é an t-athair, fear a mbíodh eagla ar na páistí roimhe.", "en": "The father was a level headed man, a man whom the children used to be afraid of."},
      {"x": "Bhí an mac gealgháireach agus saonta, agus bhí gean ag gach duine air.", "en": "The son was cheerful and naive, and everyone had affection for him."},
-     {"x": "Maidin amháin tháinig strainséir chun an dorais a raibh mála airgid aige.", "en": "One morning a stranger came to the door who had a bag of money."},
+     {"x": "Maidin amháin tháinig strainséir a raibh mála airgid aige chun an dorais.", "en": "One morning a stranger came to the door who had a bag of money."},
      {"x": "Chuala sé, a dúirt sé, go raibh bád ag Seosamh le díol.", "en": "He had heard, he said, that Seosamh had a boat to sell."},
      {"x": "Is mise Seosamh, a dúirt m'uncail, agus dhíol sé bád a athar leis.", "en": "I'm Seosamh, said my uncle, and he sold him his father's boat."}
     ],
@@ -575,7 +575,7 @@
     ],
     [
      {"x": "Anuraidh fuair mé litir ó fhear nach raibh aithne agam air.", "en": "Last year I got a letter from a man I didn't know."},
-     {"x": "Bhí a athair tar éis bás a fháil, a scríobh sé, agus bhí seanbhád sa gharáiste a raibh ainm mná air.", "en": "His father had just died, he wrote, and there was an old boat in the garage that had a woman's name on it."},
+     {"x": "Bhí a athair tar éis bás a fháil, a scríobh sé, agus bhí seanbhád a raibh ainm mná air sa gharáiste.", "en": "His father had just died, he wrote, and there was an old boat in the garage that had a woman's name on it."},
      {"x": "An raibh baint agam le Seosamh ar bith?", "en": "Was I connected with any Seosamh?"},
      {"x": "Cheannaigh mé Úna uaidh ar chéad euro.", "en": "I bought Úna from him for a hundred euro."}
     ],
@@ -588,7 +588,7 @@
     ]
    ],
    "gloss": [
-    {"x": "Thugadh ... Seosamh Mór air", "en": "they used to call him Big Seosamh"},
+    {"x": "Thugadh ... orthu", "en": "they used to call them"},
     {"x": "ar bith", "en": "any"},
     {"x": "ar chéad euro", "en": "for a hundred euro"}
    ],
@@ -615,7 +615,7 @@
      {"x": "Is cór sinn a bhfuil tríocha bean ann agus ceathrar fear.", "en": "We're a choir in which there are thirty women and four men."},
      {"x": "Teastaíonn fir uainn a bhfuil guth íseal acu.", "en": "We need men who have a low voice."},
      {"x": "Ní gá duit ceol a léamh.", "en": "You needn't read music."},
-     {"x": "Is é an halla ina mbímid ag cleachtadh an áit is teo sa bhaile, agus bíonn tae ann ina dhiaidh.", "en": "The hall in which we practise is the warmest place in the town, and there's tea after it."}
+     {"x": "Tá an halla ina mbímid ag cleachtadh níos teo ná aon áit eile sa bhaile, agus bíonn tae ann ina dhiaidh sin.", "en": "The hall in which we practise is warmer than any other place in the town, and there's tea afterwards."}
     ],
     [
      {"x": "Tá mé trí bliana is fiche d'aois, agus is breá liom seanamhráin, ach níl aon duine agam a mbeinn in ann canadh leis.", "en": "I'm twenty three, and I love old songs, but I have nobody I'd be able to sing with."},
@@ -774,8 +774,8 @@
     {"npc": "Tá sé thiar, ar thaobh an chnoic, ach níl díon air anois.", "npcEn": "It's in the west, on the side of the hill, but it has no roof now.", "intent": "Say that's a pity, and ask if he has a photograph of the family.", "accept": ["Is trua sin. An bhfuil grianghraf agat den teaghlach?", "Nach mór an trua é! An bhfuil grianghraf den mhuintir agat?", "Is mór an trua é. An bhfuil pictiúr agat den teaghlach?"], "require": [{"label": "Say it's a pity", "type": "regex", "pattern": "trua|brón|oth liom"}, {"label": "Ask about a photograph", "type": "regex", "pattern": "an bhfuil[^?]*(grianghraf|pictiúr)"}]},
     {"npc": "Tá ceann agam ina bhfuil gach duine acu. Bhí gruaig rua ar do sheanmháthair.", "npcEn": "I have one in which all of them are. Your grandmother had red hair.", "intent": "Say you have red hair too, and that you look like her.", "accept": ["Tá gruaig rua orm freisin. Tá dealramh agam léi.", "Tá gruaig rua ormsa freisin, agus tá dealramh agam léi.", "Tá gruaig rua orm freisin. Tá mé cosúil léi."], "require": [{"label": "Say you have red hair too", "type": "regex", "pattern": "gruaig[^.]*orm|rua freisin|ruadh"}, {"label": "Say you look like her", "type": "regex", "pattern": "dealramh|cosúil|cosúlacht"}]},
     {"npc": "Agus cén fáth ar fhág sí an áit?", "npcEn": "And why did she leave the place?", "intent": "Say she married a man whose people were in Boston.", "accept": ["Phós sí fear a raibh a mhuintir i mBostún.", "Mar phós sí fear a raibh a mhuintir i mBostún.", "Phós sí fear a raibh a theaghlach i mBostún."], "require": [{"label": "Say she married a man", "type": "contains", "any": ["phós sí", "pósta"]}, {"label": "Whose people: a raibh a mhuintir", "type": "regex", "pattern": "a raibh a (mhuintir|theaghlach|athair|mháthair|chlann)"}]},
-    {"npc": "Ba mhaith liom bualadh leat agus an grianghraf a thaispeáint duit.", "npcEn": "I'd like to meet you and show you the photograph.", "intent": "Say you'd love that, and suggest a day and a place.", "accept": ["Ba bhreá liom é sin. An oireann Dé Sathairn duit, sa chafé ag an stáisiún?", "Ba bhreá liom bualadh leat. An mbeidh tú saor Dé hAoine? Tá café maith i gCorcaigh.", "Thaitneodh sé sin go mór liom. An oirfeadh Dé Luain duit, san óstán i dTrá Lí?"], "require": [{"label": "Say you'd love to", "type": "regex", "pattern": "ba (bhreá|mhaith)|thaitneodh|áthas"}, {"label": "Suggest a day", "type": "regex", "pattern": "luain|máirt|céadaoin|déardaoin|aoine|sathairn|domhnaigh|luan|satharn|domhnach|amárach|seachtain"}]},
-    {"npc": "Oireann. Conas a aithneoidh mé thú?", "npcEn": "That suits. How will I recognise you?", "intent": "Say you'll be the person who has a red coat on, thank him and say goodbye.", "accept": ["Is mise an duine a mbeidh cóta dearg uirthi. Go raibh maith agat, a Thaidhg. Slán go fóill.", "Beidh cóta dearg orm. Go raibh míle maith agat, agus slán.", "Beidh mé ag an doras, an bhean a bhfuil cóta dearg uirthi. Go raibh maith agat. Slán."], "require": [{"label": "Mention the red coat", "type": "regex", "pattern": "cóta|chóta"}, {"label": "Thank him and say goodbye", "type": "regex", "pattern": "maith agat[\\s\\S]*slán|slán"}]}
+    {"npc": "Ba mhaith liom bualadh leat agus an grianghraf a thaispeáint duit.", "npcEn": "I'd like to meet you and show you the photograph.", "intent": "Say you'd love that, and suggest a day and a place.", "accept": ["Ba bhreá liom é sin. An oireann Dé Sathairn duit, sa chaife ag an stáisiún?", "Ba bhreá liom bualadh leat. An mbeidh tú saor Dé hAoine? Tá caife deas in aice leis an stáisiún.", "Thaitneodh sé sin go mór liom. An oirfeadh Dé Luain duit, san óstán i dTrá Lí?"], "require": [{"label": "Say you'd love to", "type": "regex", "pattern": "ba (bhreá|mhaith)|thaitneodh|áthas"}, {"label": "Suggest a day", "type": "regex", "pattern": "luain|máirt|céadaoin|déardaoin|aoine|sathairn|domhnaigh|luan|satharn|domhnach|amárach|seachtain"}]},
+    {"npc": "Oireann. Conas a aithneoidh mé thú?", "npcEn": "That suits. How will I recognise you?", "intent": "Say you'll be the person who has a red coat on, thank him and say goodbye.", "accept": ["Is mise an bhean a mbeidh cóta dearg uirthi. Go raibh maith agat, a Thaidhg. Slán go fóill.", "Beidh cóta dearg orm. Go raibh míle maith agat, agus slán.", "Beidh mé ag an doras, an bhean a bhfuil cóta dearg uirthi. Go raibh maith agat. Slán."], "require": [{"label": "Mention the red coat", "type": "regex", "pattern": "cóta|chóta"}, {"label": "Thank him and say goodbye", "type": "regex", "pattern": "maith agat[\\s\\S]*slán|slán"}]}
    ]
   }
  ],
@@ -785,7 +785,7 @@
    "title": "People",
    "brief": "Talk about people you know. Say two or three sentences each time.",
    "prompts": [
-    {"x": "Cé hé an duine a réitíonn tú go maith leis?", "en": "Who is the person you get on well with?", "s": "Nóra", "hints": ["réitím go maith le", "duine a bhfuil", "lenar"], "model": [{"x": "Réitím go maith le mo chol ceathrar Síle.", "en": "I get on well with my cousin Síle."}, {"x": "Is duine í a mbíonn foighne aici, agus a n-insím gach rud di.", "en": "She's a person who has patience, and to whom I tell everything."}]},
+    {"x": "Cé hé an duine a réitíonn tú go maith leis?", "en": "Who is the person you get on well with?", "s": "Nóra", "hints": ["réitím go maith le", "duine a bhfuil", "lenar"], "model": [{"x": "Réitím go maith le mo chol ceathrar Síle.", "en": "I get on well with my cousin Síle."}, {"x": "Is duine í a bhfuil foighne aici, agus a n-insím gach rud di.", "en": "She's a person who has patience, and to whom I tell everything."}]},
     {"x": "Inis dom faoi dhuine a raibh saol crua aige.", "en": "Tell me about a person who had a hard life.", "s": "Seán", "hints": ["bhí ... aige", "a raibh a", "ghoill sé"], "model": [{"x": "Bhí comharsa againn ar chaill a fear céile a bhád sa stoirm.", "en": "We had a neighbour whose husband lost his boat in the storm."}, {"x": "Bhí cúigear páistí aici, agus d'oibrigh sí lá agus oíche.", "en": "She had five children, and she worked day and night."}, {"x": "Ach bhí sí gealgháireach i gcónaí.", "en": "But she was always cheerful."}]},
     {"x": "Cé hé an duine is suimiúla i do mhuintir?", "en": "Who is the most interesting person in your family?", "s": "Nóra", "hints": ["is é ... an duine is suimiúla", "fear a raibh", "inar"], "model": [{"x": "Is é m'uncail Donncha an duine is suimiúla.", "en": "My uncle Donncha is the most interesting person."}, {"x": "Tá bosca aige ina bhfuil litir ó gach tír ar domhan.", "en": "He has a box in which there's a letter from every country in the world."}]},
     {"x": "Cé hé an duine a bhfuil dealramh agat leis?", "en": "Who is the person you look like?", "s": "Seán", "hints": ["tá dealramh agam le", "an smig chéanna"], "model": [{"x": "Tá dealramh agam le m'athair: an éadan céanna agus na malaí céanna.", "en": "I look like my father: the same forehead and the same eyebrows."}, {"x": "Ach tá mé chomh mífhoighneach le mo mháthair.", "en": "But I'm as impatient as my mother."}]},
@@ -825,7 +825,7 @@
     {"label": "Something they said or did", "type": "regex", "pattern": "dúirt|deireadh|mhúin|thug|rinne|d'inis|mhol|chabhraigh|thaispeáin|ndúirt"},
     {"label": "What you think now", "type": "regex", "pattern": "ceapaim|sílim|is dóigh|tuigim|anois|cuimhin|buíoch|i gcion|creidim"}
    ],
-   "model": "A Áine, a chara, d'fhiafraigh tú díom faoin duine a chuaigh i gcion orm nuair a bhí mé óg. Bhí comharsa againn a raibh a teach lán de leabhair, seanbhean a raibh eagla ar gach páiste roimpi. Bhí sí cantalach, agus ní bhíodh milseáin aici. Ach lá amháin, nuair a bhí mé deich mbliana d'aois, thug sí dom an eochair de chófra ina raibh na húrscéalta. Dúirt sí liom gan ceann ar bith a thabhairt ar ais nár léigh mé. Bhí mac aici i Meiriceá lena labhraíodh sí gach Domhnach, agus léadh sí píosa as an leabhar a bhí agam dó. Níor thuig mé an uair sin an fáth. Tuigim anois é: bhí sí ag iarraidh nasc a dhéanamh. Is mise an leabharlannaí anseo inniu, agus tá an eochair agam fós. Slán go fóill, Nina"
+   "model": "A Áine, a chara, d'fhiafraigh tú díom faoin duine a chuaigh i gcion orm nuair a bhí mé óg. Bhí comharsa againn a raibh a teach lán de leabhair, seanbhean a raibh eagla ar gach páiste roimpi. Bhí sí cantalach, agus ní bhíodh milseáin aici. Ach lá amháin, nuair a bhí mé deich mbliana d'aois, thug sí dom eochair an chófra ina raibh na húrscéalta. Dúirt sí liom gan aon leabhar nár léigh mé a thabhairt ar ais. Bhí mac aici i Meiriceá lena labhraíodh sí gach Domhnach, agus léadh sí píosa dó as an leabhar a bhí agam. Níor thuig mé an uair sin an fáth. Tuigim anois é: bhí sí ag iarraidh nasc a dhéanamh. Is mise an leabharlannaí anseo inniu, agus tá an eochair agam fós. Slán go fóill, Nina"
   }
  ],
  "test": [

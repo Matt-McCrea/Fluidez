@@ -21,13 +21,13 @@
     {"x": "asal (m)", "en": "donkey"},
     {"x": "gabhar (m)", "en": "goat"},
     {"x": "uan (m)", "en": "lamb"},
-    {"x": "gé (f, pl. géanna)", "en": "goose"},
+    {"x": "gé (f)", "en": "goose"},
     {"x": "coileach (m)", "en": "cock"},
-    {"x": "lao (m, pl. laonna)", "en": "calf"},
-    {"x": "nead (f, gen. neide)", "en": "nest"},
+    {"x": "lao (m)", "en": "calf"},
+    {"x": "nead (f)", "en": "nest"},
     {"x": "féileacán (m)", "en": "butterfly"},
     {"x": "tuí (f)", "en": "straw, thatch"},
-    {"x": "síol (m, gen. síl)", "en": "seed"},
+    {"x": "síol (m)", "en": "seed"},
     {"x": "arbhar (m)", "en": "corn"},
     {"x": "garraí (m)", "en": "garden, vegetable field"},
     {"x": "citeal (m)", "en": "kettle"},
@@ -51,7 +51,7 @@
     {"t": "table", "head": ["First letter", "Change", "Examples", "English"], "rows": [
      ["most consonants", "séimhiú", "thochlaínn, bhearradh sé, chíoradh sí", "I used to dig, he used to shave, she used to comb"],
      ["vowel", "d'", "d'ólainn, d'imrínn, d'osclaínn", "I used to drink, play, open"],
-     ["f + vowel", "d' and séimhiú", "d'fhanainn, d'fhágainn", "I used to stay, leave"],
+     ["f", "d' and séimhiú", "d'fhanainn, d'fhágainn, d'fhreagraínn", "I used to stay, leave, answer"],
      ["l, n, r, sc, sm, sp, st", "none", "léinn, rithinn, scríobhainn", "I used to read, run, write"]
     ], "targetCols": [2]},
     {"t": "h", "text": "Not, and questions"},
@@ -77,6 +77,13 @@
      ["catch", "bheirinn", "bheirteá", "bheireadh sé", "bheirimis", "bheiridís"]
     ], "targetCols": [1, 2, 3, 4, 5]},
     {"t": "p", "html": "<b>deir</b> never takes séimhiú: <i>ní deireadh sé, an ndeirteá?</i>"},
+    {"t": "h", "text": "Plurals"},
+    {"t": "list", "items": [
+     "<i>gé, géanna</i>: goose, geese",
+     "<i>lao, laonna</i>: calf, calves",
+     "<i>nead, neadacha</i>: nest, nests",
+     "<i>síol, síolta</i>: seed, seeds"
+    ]},
     {"t": "h", "text": "Time words"},
     {"t": "list", "items": [
      "<i>gach lá, gach samhradh</i>: every day, every summer",
@@ -150,7 +157,7 @@
      {"en": "Did you use to play chess? (to one person)", "x": "An imríteá ficheall?", "alts": ["Ar ghnách leat ficheall a imirt?", "An mbíteá ag imirt fichille?"], "why": "An, with no d': imríteá."},
      {"en": "The kettle was always on the fire.", "x": "Bhíodh an citeal ar an tine i gcónaí.", "alts": ["Bhí an citeal ar an tine i gcónaí.", "Bhíodh an citeal i gcónaí ar an tine.", "Bhí an citeal i gcónaí ar an tine."], "why": "Again and again: bhíodh."},
      {"en": "We used to buy eggs at the fair.", "x": "Cheannaímis uibheacha ag an aonach.", "alts": ["Cheannaíodh muid uibheacha ag an aonach.", "Cheannaímis uibheacha ar an aonach.", "Ba ghnách linn uibheacha a cheannach ag an aonach."], "why": "Two syllables: ímis."},
-     {"en": "They never used to get up early.", "x": "Ní éirídís go luath riamh.", "alts": ["Ní éiríodh siad go luath riamh.", "Ní éirídís riamh go luath.", "Ní éiríodh siad riamh go luath."], "why": "Never is ní with riamh, and the d' goes."},
+     {"en": "They never used to get up early.", "x": "Ní éirídís go luath riamh.", "alts": ["Ní éiríodh siad go luath riamh.", "Ní éirídís riamh go luath.", "Níor ghnách leo éirí go luath.", "Ní éiríodh siad riamh go luath."], "why": "Never is ní with riamh, and the d' goes."},
      {"en": "I used to see butterflies in the garden.", "x": "D'fheicinn féileacáin sa ghairdín.", "alts": ["D'fheicinn féileacáin sa gharraí.", "Ba ghnách liom féileacáin a fheiceáil sa ghairdín."], "why": "I used to see is d'fheicinn."},
      {"en": "He used to dig the garden with my father.", "x": "Thochlaíodh sé an garraí le m'athair.", "alts": ["Thochlaíodh sé an gairdín le m'athair.", "Thochlaíodh sé an garraí in éineacht le m'athair.", "Ba ghnách leis an garraí a thochailt le m'athair.", "Bhíodh sé ag tochailt an gharraí le m'athair."], "why": "Tochail becomes thochlaíodh."}
     ]}
@@ -178,7 +185,7 @@
     {"x": "leipreachán (m)", "en": "leprechaun"},
     {"x": "mac tíre (m)", "en": "wolf"},
     {"x": "giorria (m)", "en": "hare"},
-    {"x": "nathair (f, gen. nathrach)", "en": "snake"}
+    {"x": "nathair (f)", "en": "snake"}
    ],
    "blocks": [
     {"t": "h", "text": "Which tense"},
@@ -207,7 +214,7 @@
      "<i>D'insíodh sí scéal dúinn faoi chailleach.</i>: She would tell us a story about a witch.",
      "<i>Bhíodh sé ag rá go raibh taibhse ann.</i>: He was always saying that there was a ghost."
     ]},
-    {"t": "h", "text": "How things were: bhí. What came round again: bhíodh"},
+    {"t": "h", "text": "How things were: bhí. What happened again and again: bhíodh"},
     {"t": "list", "items": [
      "<i>Bhí teach againn cois farraige.</i>: We had a house by the sea.",
      "<i>Bhí Gaeilge acu.</i>: They had Irish.",
@@ -266,7 +273,7 @@
      {"q": "___ mo sheanathair faoi thaibhsí gach oíche. (labhair)", "x": "Labhraíodh", "en": "My grandfather used to talk about ghosts every night.", "why": "Every night: labhraíodh."},
      {"q": "Aréir ___ mé luch sa chófra. (feic)", "x": "chonaic", "en": "Last night I saw a mouse in the cupboard.", "why": "Once: chonaic."},
      {"q": "Nuair a ___ an sneachta, théimis amach ag súgradh. (tar)", "x": "thagadh", "en": "When the snow came, we used to go out playing.", "why": "It came every winter: thagadh."},
-     {"q": "Ní ___ sí bréag riamh. (inis)", "x": "insíodh", "en": "She would never tell a lie.", "why": "An old habit: insíodh, with no d' after ní."},
+     {"q": "Ní ___ sí bréag riamh. (inis)", "x": "insíodh", "en": "She never used to tell lies.", "why": "An old habit: insíodh, with no d' after ní."},
      {"q": "Dá n-ólfá an sú sin, ___ tinn. (bí, tú)", "x": "bheifeá", "en": "If you drank that juice, you would be sick.", "why": "With dá: the conditional."},
      {"q": "___ cóisir againn gach Nollaig. (bí)", "x": "Bhíodh", "en": "We used to have a party every Christmas.", "why": "Every year: bhíodh."},
      {"q": "___ mé i mo chónaí ansin ar feadh bliana. (bí)", "x": "Bhí", "en": "I lived there for a year.", "why": "A state for one finished time: bhí."}
@@ -304,7 +311,7 @@
     {"x": "máistir scoile (m)", "en": "schoolmaster"},
     {"x": "ceardaí (m)", "en": "craftsman"},
     {"x": "siamsa (m)", "en": "fun, entertainment"},
-    {"x": "greann (m, gen. grinn)", "en": "humour"},
+    {"x": "greann (m)", "en": "humour"},
     {"x": "scéalaíocht (f)", "en": "storytelling"},
     {"x": "seanfhocal (m)", "en": "proverb"},
     {"x": "ceiliúradh (m)", "en": "celebration"},
@@ -352,7 +359,7 @@
     {"t": "list", "items": [
      "<i>Ba mhór an spórt é.</i>: It was great fun.",
      "<i>Ba bhreá an saol é.</i>: It was a fine life.",
-     "<i>B'fhearr liom an seansaol.</i>: I preferred the old life.",
+     "<i>B'fhearr liom an seansaol.</i>: I preferred (or would prefer) the old life.",
      "<i>Tá an saol níos tapa anois.</i>: Life is faster now.",
      "<i>Níl aon duine ag baint móna anois.</i>: Nobody cuts turf now.",
      "<i>D'éirigh an baile mór.</i>: The town got big.",
@@ -413,7 +420,7 @@
      {"q": "Bhí m'athair ___ cheardaí.", "x": "ina", "en": "My father was a craftsman.", "why": "With bhí, a trade takes ina."}
     ]},
     {"kind": "type", "title": "Sentences to translate", "items": [
-     {"en": "My grandmother was a teacher, and she used to sing in the choir.", "x": "Ba mhúinteoir í mo sheanmháthair, agus chanadh sí sa chór.", "alts": ["Bhí mo sheanmháthair ina múinteoir, agus chanadh sí sa chór.", "Ba mhúinteoir í mo sheanmháthair, agus ba ghnách léi canadh sa chór.", "Bhí mo sheanmháthair ina múinteoir, agus ba ghnách léi canadh sa chór.", "Ba mhúinteoir í mo sheanmháthair, agus bhíodh sí ag canadh sa chór.", "Ba mhúinteoir í mo mhamó, agus chanadh sí sa chór.", "Ba mhúinteoir í mo mhamó, agus ba ghnách léi canadh sa chór."], "why": "Ba mhúinteoir í, then the person."},
+     {"en": "My grandmother was a teacher, and she used to sing in the choir.", "x": "Ba mhúinteoir í mo sheanmháthair, agus chanadh sí sa chór.", "alts": ["Bhí mo sheanmháthair ina múinteoir, agus chanadh sí sa chór.", "Ba mhúinteoir í mo sheanmháthair, agus ba ghnách léi canadh sa chór.", "Bhí mo sheanmháthair ina múinteoir, agus ba ghnách léi canadh sa chór.", "Bhí mo sheanmháthair ina múinteoir, agus bhíodh sí ag canadh sa chór.", "Ba mhúinteoir í mo sheanmháthair, agus bhíodh sí ag canadh sa chór.", "Ba mhúinteoir í mo mhamó, agus chanadh sí sa chór.", "Ba mhúinteoir í mo mhamó, agus ba ghnách léi canadh sa chór."], "why": "Ba mhúinteoir í, then the person."},
      {"en": "We used to go to the bog every summer with my granddad.", "x": "Théimis go dtí an portach gach samhradh le mo dhaideo.", "alts": ["Théadh muid go dtí an portach gach samhradh le mo dhaideo.", "Théimis chuig an bportach gach samhradh le mo dhaideo.", "Ba ghnách linn dul go dtí an portach gach samhradh le mo dhaideo.", "Théimis go dtí an portach le mo dhaideo gach samhradh.", "Gach samhradh théimis go dtí an portach le mo dhaideo.", "Théimis go dtí an portach gach samhradh le mo sheanathair.", "Théimis go dtí an portach gach samhradh in éineacht le mo dhaideo."], "why": "We used to go is théimis."},
      {"en": "My uncle spent a while working on the railway.", "x": "Chaith m'uncail seal ag obair ar an iarnród.", "alts": ["Chaith m'uncail tamall ag obair ar an iarnród.", "Bhí m'uncail seal ag obair ar an iarnród.", "Bhí m'uncail ag obair ar an iarnród ar feadh tamaill."], "why": "Once and finished: the simple past."},
      {"en": "Was he a fisherman? No, he was a craftsman.", "x": "Arbh iascaire é? Níorbh ea, ba cheardaí é.", "alts": ["Arbh iascaire é? Níorbh ea. Ba cheardaí é.", "An raibh sé ina iascaire? Ní raibh, bhí sé ina cheardaí.", "An raibh sé ina iascaire? Ní raibh, ba cheardaí é.", "An iascaire a bhí ann? Ní hea, ceardaí a bhí ann."], "why": "Arbh before a vowel, and the answer is níorbh ea."},
@@ -439,7 +446,7 @@
     {"kind": "personal", "title": "Your own childhood", "items": [
      {"prompt": "Write four or five sentences about your childhood: where you lived, what you used to play, what your family used to do, and what is different now.", "checks": [
       {"label": "At least four sentences", "type": "minSentences", "n": 4},
-      {"label": "Something you used to do: the past habitual or ba ghnách", "type": "regex", "pattern": "(^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d')\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós"},
+      {"label": "Something you used to do: the past habitual or ba ghnách", "type": "regex", "pattern": "(^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d'|lé|labh|rith|scrí|snámh|deir)\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós"},
       {"label": "How things are now", "type": "regex", "pattern": "anois|inniu|athra|difri|níos"}
      ], "model": "Nuair a bhí mé óg, bhí mé i mo chónaí faoin tuath. Théinn ar scoil ar rothar, agus tar éis na scoile d'imrínn peil le mo dheartháir. Ba ghnách le daideo scéalta a insint dúinn. Bhí an saol simplí an uair sin. Anois bíonn gach duine ag féachaint ar an bhfón."}
     ]}
@@ -462,8 +469,8 @@
      {"x": "Tá a fhios agam.", "en": "I know.", "s": "Nóra"},
      {"x": "Níor ghoid tusa aon rud uaim.", "en": "You stole nothing from me.", "s": "Nóra"},
      {"x": "Ach ba cheart dom a bheith níos cúramaí.", "en": "But I should have been more careful.", "s": "Nina"},
-     {"x": "Ba cheart.", "en": "You should.", "s": "Nóra"},
-     {"x": "Shuigh Nina síos, agus ar feadh tamaill níor labhair aon duine acu.", "en": "Nina sat down, and for a while neither of them spoke."}
+     {"x": "Ba cheart.", "en": "You should have.", "s": "Nóra"},
+     {"x": "Shuigh Nina síos, agus ar feadh tamaill níor labhair ceachtar acu.", "en": "Nina sat down, and for a while neither of them spoke."}
     ],
     [
      {"x": "Inseoidh mé rud duit anois, rud nár inis mé d'aon duine riamh.", "en": "I'll tell you something now, something I have never told anyone.", "s": "Nóra"},
@@ -498,7 +505,7 @@
      {"x": "Cuir línte na ndaoine eile i gceart ar dtús.", "en": "Get the other people's lines right first.", "s": "Nóra"},
      {"x": "An bhfuil fearg ort liom fós?", "en": "Are you still angry with me?", "s": "Nina"},
      {"x": "Bhí, go dtí an dara cupán tae.", "en": "I was, until the second cup of tea.", "s": "Nóra"},
-     {"x": "Thosaigh Nina ag gáire agus ag caoineadh le chéile.", "en": "Nina began to laugh and cry together."}
+     {"x": "Thosaigh Nina ag gáire agus ag caoineadh ag an am céanna.", "en": "Nina began to laugh and cry at the same time."}
     ],
     [
      {"x": "An tráthnóna sin stop bus Eoin taobh amuigh den leabharlann, agus léim sé amach.", "en": "That evening Eoin's bus stopped outside the library, and he jumped out."},
@@ -509,7 +516,7 @@
      {"x": "Tá mé go maith. An bhfuil Réalta na Maidine agat, a Eibhlín?", "en": "I'm well. Do you have The Morning Star, Eibhlín?", "s": "Nina"},
      {"x": "Labhair amach! Ná fuil a fhios agat go bhfuil mé bodhar?", "en": "Speak up! Don't you know that I'm deaf?", "s": "Eibhlín"},
      {"x": "Réalta na Maidine! An bhfuil an véarsa agat?", "en": "The Morning Star! Do you have the verse?", "s": "Nina"},
-     {"x": "Bhíodh sé agam go maith. Chanainn gach Domhnach é, nuair a bhíos óg i Londain.", "en": "I used to know it well. I used to sing it every Sunday, when I was young in London.", "s": "Eibhlín"},
+     {"x": "Bhí sé agam go maith. Chanainn gach Domhnach é, nuair a bhíos óg i Londain.", "en": "I used to know it well. I used to sing it every Sunday, when I was young in London.", "s": "Eibhlín"},
      {"x": "Agus an cuimhin leat anois é?", "en": "And do you remember it now?", "s": "Nina"},
      {"x": "Is cuimhin, ach ní chanfaidh mé isteach i bhfón é.", "en": "I do, but I won't sing it into a phone.", "s": "Eibhlín"},
      {"x": "Tar go luath, a chailín, roimh an gCéadaoin.", "en": "Come soon, girl, before Wednesday.", "s": "Eibhlín"},
@@ -527,6 +534,7 @@
     {"x": "ag gáire", "en": "laughing"},
     {"x": "argóint", "en": "argument"},
     {"x": "rinne ... aithris uirthi", "en": "copied her"},
+    {"x": "ceachtar acu", "en": "either of them"},
     {"x": "ag caoineadh", "en": "crying"},
     {"x": "léim", "en": "jumped"},
     {"x": "bodhar", "en": "deaf"},
@@ -561,9 +569,9 @@
     [
      {"x": "Théinn amach gach Máirt agus gach Aoine, sa ghrian agus sa stoirm.", "en": "I used to go out every Tuesday and every Friday, in sun and in storm."},
      {"x": "D'éirínn ag a cúig, d'ólainn cupán tae, agus chuirinn an mála faoi mo chóta.", "en": "I used to get up at five, drink a cup of tea, and put the bag under my coat."},
-     {"x": "Thógadh sé uair an chloig dul amach, agus dhá uair teacht ar ais in aghaidh na gaoithe.", "en": "It used to take an hour to go out, and two hours to come back against the wind."},
+     {"x": "Thógadh sé uair an chloig orm dul amach, agus dhá uair teacht ar ais in aghaidh na gaoithe.", "en": "It used to take me an hour to go out, and two hours to come back against the wind."},
      {"x": "Bhíodh na rónta ag snámh i mo dhiaidh.", "en": "The seals used to swim after me."},
-     {"x": "Ní bhíodh aon duine eile liom, mar sin chanainn os ard, agus shílinn gur thaitin mo ghuth leis na rónta.", "en": "There was nobody else with me, so I used to sing out loud, and I used to think that the seals liked my voice."}
+     {"x": "Ní bhíodh aon duine eile liom, mar sin chanainn os ard, agus shílinn go dtaitníodh mo ghuth leis na rónta.", "en": "There was nobody else with me, so I used to sing out loud, and I used to think that the seals liked my voice."}
     ],
     [
      {"x": "Bhí baintreach ar an oileán, Síle.", "en": "There was a widow on the island, Síle."},
@@ -574,7 +582,7 @@
      {"x": "Faoi dheireadh scríobh mé féin litir, agus léigh mé di í.", "en": "At last I wrote a letter myself, and I read it to her."},
      {"x": "D'éist sí go ciúin, agus thug sí ubh agus cáca dom, mar ba ghnách léi.", "en": "She listened quietly, and she gave me an egg and a cake, as she always did."},
      {"x": "Is litir bhreá í, a dúirt sí, ach tá do ghuth difriúil inniu.", "en": "It's a fine letter, she said, but your voice is different today."},
-     {"x": "Níor labhair aon duine againn faoi arís, agus i mí an Mhárta tháinig litir cheart.", "en": "Neither of us spoke about it again, and in March a proper letter came."}
+     {"x": "Níor labhair ceachtar againn faoi arís, agus i mí an Mhárta tháinig litir cheart.", "en": "Neither of us spoke about it again, and in March a proper letter came."}
     ],
     [
      {"x": "D'fhág na daoine deireanacha an t-oileán fiche bliain ó shin.", "en": "The last people left the island twenty years ago."},
@@ -585,6 +593,7 @@
    ],
    "gloss": [
     {"x": "bailte", "en": "townlands, small places"},
+    {"x": "ceachtar againn", "en": "either of us"},
     {"x": "os ard", "en": "out loud"},
     {"x": "guth", "en": "voice"},
     {"x": "in ann léamh", "en": "able to read"},
@@ -618,7 +627,7 @@
     ],
     [
      {"x": "Bhíodh an tsráid lán de pháistí nuair a bhí mise óg.", "en": "The street used to be full of children when I was young.", "s": "Seán"},
-     {"x": "D'imrímis peil os comhair an chafé gach tráthnóna, agus bhíodh dhá bhuicéad againn mar chúl.", "en": "We used to play football in front of the café every evening, and we used to have two buckets as a goal.", "s": "Seán"},
+     {"x": "D'imrímis peil os comhair an chaife gach tráthnóna, agus bhíodh dhá bhuicéad againn mar chúl.", "en": "We used to play football in front of the café every evening, and we used to have two buckets as a goal.", "s": "Seán"},
      {"x": "Bhriseadh duine éigin fuinneog uair sa mhí, agus ritheadh mo mháthair inár ndiaidh.", "en": "Somebody used to break a window once a month, and my mother used to run after us.", "s": "Seán"},
      {"x": "Théimis i bhfolach i mbád an Chaptaein, agus ní deireadh sé aon rud léi.", "en": "We used to hide in the Captain's boat, and he used to say nothing to her.", "s": "Seán"},
      {"x": "Ní raibh fón ag aon duine, ach nuair a ghlaodh máthair amháin, théadh gach páiste abhaile.", "en": "Nobody had a phone, but when one mother called, every child went home.", "s": "Seán"}
@@ -743,7 +752,7 @@
     {"en": "Every night we used to sit by the fire.", "x": "Gach oíche shuímis cois na tine.", "alts": ["Shuímis cois na tine gach oíche.", "Gach oíche shuíodh muid cois na tine.", "Shuíodh muid cois na tine gach oíche.", "Gach oíche bhímis inár suí cois na tine.", "Bhímis inár suí cois na tine gach oíche.", "Ba ghnách linn suí cois na tine gach oíche.", "Gach oíche ba ghnách linn suí cois na tine.", "Gach oíche shuímis in aice leis an tine.", "Shuímis in aice leis an tine gach oíche."]},
     {"en": "My mother used to comb my hair, and she used to sing.", "x": "Chíoradh mo mháthair mo chuid gruaige, agus chanadh sí.", "alts": ["Chíoradh mo mháthair mo chuid gruaige, agus bhíodh sí ag canadh.", "Chíoradh mo mháthair mo ghruaig, agus chanadh sí.", "Ba ghnách le mo mháthair mo chuid gruaige a chíoradh, agus chanadh sí.", "Chíoradh mo mháthair mo chuid gruaige, agus ba ghnách léi canadh."]},
     {"en": "She had every verse of the song.", "x": "Bhí gach véarsa den amhrán aici.", "alts": ["Bhí gach véarsa den amhrán ar eolas aici."]},
-    {"en": "One night my brother left, and I closed the door after him.", "x": "Oíche amháin d'imigh mo dheartháir, agus dhún mé an doras ina dhiaidh.", "alts": ["Oíche amháin d'fhág mo dheartháir, agus dhún mé an doras ina dhiaidh.", "D'imigh mo dheartháir oíche amháin, agus dhún mé an doras ina dhiaidh.", "Oíche amháin d'imigh mo dheartháir agus dhún mise an doras ina dhiaidh."]},
+    {"en": "One night my brother left, and I closed the door after him.", "x": "Oíche amháin d'imigh mo dheartháir, agus dhún mé an doras ina dhiaidh.", "alts": ["D'imigh mo dheartháir oíche amháin, agus dhún mé an doras ina dhiaidh.", "Oíche amháin d'imigh mo dheartháir agus dhún mise an doras ina dhiaidh."]},
     {"en": "At bedtime my mother began the song.", "x": "Ag am codlata thosaigh mo mháthair ar an amhrán.", "alts": ["Ag am codlata thosaigh mo mháthair an t-amhrán.", "Thosaigh mo mháthair ar an amhrán ag am codlata.", "Thosaigh mo mháthair an t-amhrán ag am codlata.", "Ag am luí thosaigh mo mháthair ar an amhrán."]},
     {"en": "Then she looked at the door, and she stopped.", "x": "Ansin d'fhéach sí ar an doras, agus stop sí.", "alts": ["Ansin bhreathnaigh sí ar an doras, agus stop sí.", "Ansin d'amharc sí ar an doras, agus stop sí.", "Ansin d'fhéach sí ar an doras, agus stad sí.", "Ansin bhreathnaigh sí ar an doras, agus stad sí.", "D'fhéach sí ar an doras ansin, agus stop sí."]},
     {"en": "She never sang that verse again.", "x": "Níor chan sí an véarsa sin riamh arís.", "alts": ["Níor chan sí an véarsa sin arís riamh.", "Níor chan sí riamh arís an véarsa sin.", "Níor chan sí an véarsa sin arís."]}
@@ -776,7 +785,7 @@
     {"npc": "Bhí mé i mo chónaí ar fheirm, ar imeall an bhaile. Bhí deichniúr againn ann.", "npcEn": "I lived on a farm, on the edge of the town. There were ten of us.", "intent": "Ask what work she used to do on the farm.", "accept": ["Cén obair a dhéantá ar an bhfeirm?", "Cén sórt oibre a dhéantá ar an bhfeirm?", "Cad a dhéantá ar an bhfeirm?"], "require": [{"label": "Ask about work with used to: a dhéantá, a bhíodh or ba ghnách", "type": "regex", "pattern": "dhéantá|dhéanadh|mbíteá|bhíodh|ghnách"}]},
     {"npc": "Thugainn bia do na géanna agus d'fhaighinn uisce ón tobar. Ach bhíodh am againn a bheith ag súgradh freisin.", "npcEn": "I used to give food to the geese and get water from the well. But we used to have time to play too.", "intent": "Ask what they used to play.", "accept": ["Cad a d'imríodh sibh?", "Cad iad na cluichí a d'imríodh sibh?", "Agus cad a bhíodh sibh ag imirt?"], "require": [{"label": "Ask what they used to play: a d'imríodh sibh", "type": "regex", "pattern": "imríodh|imríteá|imirt|súgradh|cluich"}]},
     {"npc": "D'imrímis peil sa ghort, agus théimis i bhfolach sa tuí.", "npcEn": "We used to play football in the field, and hide in the straw.", "intent": "Say that it was great fun, and ask what they used to eat on Sundays.", "accept": ["Ba mhór an spórt é. Cad a d'itheadh sibh ar an Domhnach?", "Ba bhreá an saol é. Cad a d'itheadh sibh Dé Domhnaigh?", "Bhí an-spórt agaibh. Cad a bhíodh agaibh le hithe ar an Domhnach?"], "require": [{"label": "Say that it was fun", "type": "regex", "pattern": "spórt|breá|bhreá|iontach|go deas|craic|chraic"}, {"label": "Ask what they used to eat", "type": "regex", "pattern": "itheadh|iteá|le hithe|dinnéar|bhéile|béile"}]},
-    {"npc": "Bhíodh bagún agus cabáiste againn, agus cáca nuair a thagadh cuairteoirí.", "npcEn": "We used to have bacon and cabbage, and cake when visitors came.", "intent": "Ask if her father was a farmer.", "accept": ["Arbh fheirmeoir é d'athair?", "An raibh d'athair ina fheirmeoir?", "Arbh fheirmeoir a bhí i d'athair?"], "require": [{"label": "Ask if he was a farmer: arbh or ina", "type": "regex", "pattern": "fheirmeoir|feirmeoir"}]},
+    {"npc": "Bhíodh bagún agus cabáiste againn, agus cáca nuair a thagadh cuairteoirí.", "npcEn": "We used to have bacon and cabbage, and cake when visitors came.", "intent": "Ask if her father was a farmer.", "accept": ["Arbh fheirmeoir é d'athair?", "An raibh d'athair ina fheirmeoir?", "An feirmeoir a bhí i d'athair?"], "require": [{"label": "Ask if he was a farmer: arbh or ina", "type": "regex", "pattern": "fheirmeoir|feirmeoir"}]},
     {"npc": "Níorbh ea. Ba cheardaí é, agus ba dhuine an-chiúin é.", "npcEn": "No. He was a craftsman, and he was a very quiet person.", "intent": "Ask what has changed since then.", "accept": ["Cad a d'athraigh ó shin i leith?", "Cad atá athraithe ó shin i leith?", "Conas a d'athraigh an saol ó shin?"], "require": [{"label": "Ask what has changed", "type": "regex", "pattern": "athra|difri"}]},
     {"npc": "D'athraigh gach rud. Tá an saol níos tapa anois, agus níl am ag aon duine.", "npcEn": "Everything changed. Life is faster now, and nobody has time.", "intent": "Thank her for the stories, and say that you enjoyed the talk.", "accept": ["Go raibh míle maith agat as na scéalta. Thaitin an chaint go mór liom.", "Go raibh maith agat as na scéalta. Bhain mé taitneamh as an gcaint.", "Go raibh míle maith agat as do chuid scéalta. Bhí sé go deas a bheith ag caint leat."], "require": [{"label": "Say thank you", "type": "regex", "pattern": "maith agat|buíoch"}, {"label": "Say that you enjoyed it", "type": "regex", "pattern": "taitn|thaitin|go deas|go hiontach|bhreá|breá|suimiúil|áthas"}]}
    ]
@@ -790,7 +799,7 @@
    "prompts": [
     {"x": "Cá raibh tú i do chónaí nuair a bhí tú óg, agus cad a d'imríteá?", "en": "Where did you live when you were young, and what did you use to play?", "s": "Máire", "hints": ["bhí mé i mo chónaí", "d'imrínn", "théinn"], "model": [{"x": "Bhí mé i mo chónaí i mbruachbhaile, cóngarach don fharraige.", "en": "I lived in a suburb, near the sea."}, {"x": "D'imrínn peil le mo dheartháir gach tráthnóna, agus théimis ag snámh sa samhradh.", "en": "I used to play football with my brother every evening, and we used to go swimming in summer."}]},
     {"x": "Cad a d'itheadh do mhuintir ar an Domhnach?", "en": "What did your family use to eat on Sundays?", "s": "Seán", "hints": ["d'ithimis", "bhíodh ... againn", "dhéanadh mo mháthair"], "model": [{"x": "D'ithimis mairteoil rósta agus prátaí, agus bhíodh milseog againn freisin.", "en": "We used to eat roast beef and potatoes, and we used to have dessert too."}, {"x": "Thagadh mo mhamó gach Domhnach, agus dhéanadh sí cáca úll.", "en": "My granny used to come every Sunday, and she used to make an apple cake."}]},
-    {"x": "Cén post a bhí ag do sheanthuismitheoirí?", "en": "What were your grandparents by trade?", "s": "Máire", "hints": ["B'fheirmeoir é", "Ba ... í", "bhí sí ag obair i"], "model": [{"x": "B'fheirmeoir é mo sheanathair, agus ba dhuine ciúin é.", "en": "My grandfather was a farmer, and he was a quiet person."}, {"x": "Bhí mo sheanmháthair ag obair i siopa, ach ní raibh sí sásta ann.", "en": "My grandmother worked in a shop, but she wasn't happy there."}]},
+    {"x": "Cén post a bhí ag do sheanthuismitheoirí?", "en": "What job did your grandparents have?", "s": "Máire", "hints": ["B'fheirmeoir é", "Ba ... í", "bhí sí ag obair i"], "model": [{"x": "B'fheirmeoir é mo sheanathair, agus ba dhuine ciúin é.", "en": "My grandfather was a farmer, and he was a quiet person."}, {"x": "Bhí mo sheanmháthair ag obair i siopa, ach ní raibh sí sásta ann.", "en": "My grandmother worked in a shop, but she wasn't happy there."}]},
     {"x": "Cad a chuireadh eagla ort nuair a bhí tú óg?", "en": "What used to frighten you when you were young?", "s": "Seán", "hints": ["bhíodh eagla orm roimh", "san oíche", "ní bhíodh"], "model": [{"x": "Bhíodh eagla orm roimh an dorchadas, agus roimh an madra a bhí ag na comharsana.", "en": "I used to be afraid of the dark, and of the neighbours' dog."}, {"x": "D'insíodh m'uncail scéalta faoi thaibhsí, agus ní bhínn in ann codladh.", "en": "My uncle used to tell stories about ghosts, and I couldn't sleep."}]},
     {"x": "Cad a bhí níos fearr an uair sin, agus cad atá níos fearr anois?", "en": "What was better then, and what is better now?", "s": "Máire", "hints": ["bhí an saol níos", "tá ... níos fearr anois", "ó shin i leith"], "model": [{"x": "Bhí an saol níos ciúine an uair sin, agus bhíodh níos mó ama ag daoine.", "en": "Life was quieter then, and people used to have more time."}, {"x": "Ach tá na tithe níos teolaí anois, agus tá sé níos fusa taisteal.", "en": "But the houses are cosier now, and it's easier to travel."}, {"x": "Níor mhaith liom dul ar ais.", "en": "I wouldn't like to go back."}]},
     {"x": "Inis dom faoi lá amháin is cuimhin leat go maith.", "en": "Tell me about one day that you remember well.", "s": "Seán", "hints": ["lá amháin", "bhíomar", "thit, tháinig, chonaic"], "model": [{"x": "Théimis go dtí an trá gach samhradh, agus bhíodh rothar ag gach duine.", "en": "We used to go to the beach every summer, and everyone used to have a bicycle."}, {"x": "Lá amháin chaill mo dheirfiúr a rothar, agus shiúlamar abhaile faoin mbáisteach.", "en": "One day my sister lost her bicycle, and we walked home in the rain."}, {"x": "Nuair a shroicheamar an teach, bhí an rothar os comhair an dorais.", "en": "When we reached the house, the bicycle was in front of the door."}]}
@@ -807,7 +816,7 @@
    "plan": ["What you used to do together", "A teacher or a friend", "Ask to meet"],
    "checks": [
     {"label": "At least 45 words", "type": "minWords", "n": 45},
-    {"label": "Something you used to do: the past habitual or ba ghnách", "type": "regex", "pattern": "(^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d')\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós"},
+    {"label": "Something you used to do: the past habitual or ba ghnách", "type": "regex", "pattern": "(^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d'|lé|labh|rith|scrí|snámh|deir)\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós"},
     {"label": "A person: a teacher or a friend", "type": "regex", "pattern": "m(h)?áistir|m(h)?úinteoir|príomhoide|p(h)?ríomhoide|c(h)?ara|deartháir|dheartháir|deirfiúr|dheirfiúr|[^.]\\s[A-ZÁÉÍÓÚ][a-záéíóú]+"},
     {"label": "Ask to meet", "type": "regex", "pattern": "bualadh|b[hu]*aileann|bhuailfimid|buailfimid|casadh|teacht|tiocfa|cuairt|am agat|saor"}
    ],
@@ -823,7 +832,7 @@
    "checks": [
     {"label": "At least 100 words", "type": "minWords", "n": 100},
     {"label": "Begin with a greeting", "type": "regex", "pattern": "a chara|a stór|a thaisce|a ghrá|^\\s*a [A-ZÁÉÍÓÚa-záéíóú]+|dia duit"},
-    {"label": "At least three things people used to do", "type": "regex", "pattern": "(((^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d')\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós)[\\s\\S]*){3}"},
+    {"label": "At least three things people used to do", "type": "regex", "pattern": "(((^|[\\s,.])(bh|ch|dh|gh|mh|ph|sh|th|d'|lé|labh|rith|scrí|snámh|deir)\\S*(inn|ínn|íodh|adh|eadh|imis|ímis|aidís|idís|ídís)(?=[\\s,.!?]|$)|ba ghnách|ba nós)[\\s\\S]*){3}"},
     {"label": "What somebody was: ba, b' or ina", "type": "regex", "pattern": "\\bba [a-záéíóú]+|\\bb'[a-záéíóú]+|\\bina "},
     {"label": "What has changed or how it is now", "type": "regex", "pattern": "anois|inniu|athra|difri|ó shin|níos"}
    ],
@@ -849,7 +858,7 @@
   {"kind": "type", "en": "She used to buy a new doll every Christmas.", "x": "Cheannaíodh sí bábóg nua gach Nollaig.", "alts": ["Gach Nollaig cheannaíodh sí bábóg nua.", "Ba ghnách léi bábóg nua a cheannach gach Nollaig."], "why": "Two syllables: íodh.", "lesson": "b1-10-l1"},
   {"kind": "type", "en": "Did he use to come every Friday?", "x": "An dtagadh sé gach Aoine?", "alts": ["An dtagadh sé gach aon Aoine?", "Ar ghnách leis teacht gach Aoine?"], "why": "Tagadh, with urú after an.", "lesson": "b1-10-l1"},
   {"kind": "type", "en": "We used to hide in the straw, but one day a fox came in.", "x": "Théimis i bhfolach sa tuí, ach lá amháin tháinig sionnach isteach.", "alts": ["Théadh muid i bhfolach sa tuí, ach lá amháin tháinig sionnach isteach.", "Théimis i bhfolach sa tuí, ach tháinig sionnach isteach lá amháin.", "Ba ghnách linn dul i bhfolach sa tuí, ach lá amháin tháinig sionnach isteach.", "Bhímis i bhfolach sa tuí, ach lá amháin tháinig sionnach isteach."], "why": "Used to is théimis, and once is tháinig.", "lesson": "b1-10-l2"},
-  {"kind": "type", "en": "It was a fine life, but I prefer life now.", "x": "Ba bhreá an saol é, ach is fearr liom an saol anois.", "alts": ["Ba bhreá an saol é, ach is fearr liom an saol atá anois ann.", "Ba bhreá an saol é ach b'fhearr liom an saol anois.", "Bhí an saol go breá, ach is fearr liom an saol anois."], "why": "Ba bhreá an saol é.", "lesson": "b1-10-l3"},
+  {"kind": "type", "en": "It was a fine life, but I prefer life now.", "x": "Ba bhreá an saol é, ach is fearr liom an saol anois.", "alts": ["Ba bhreá an saol é, ach is fearr liom an saol atá ann anois.", "Bhí an saol go breá, ach is fearr liom an saol anois."], "why": "Ba bhreá an saol é.", "lesson": "b1-10-l3"},
   {"kind": "order", "en": "My uncle used to clean the blackboard every day.", "x": "Ghlanadh m'uncail an clár dubh gach lá.", "why": "The verb comes first.", "lesson": "b1-10-l2"},
   {"kind": "fix", "bad": "Chuireadh siad na síolta sa gharraí dá mbeadh am acu.", "x": "Chuirfidís na síolta sa gharraí dá mbeadh am acu.", "alts": ["Chuirfeadh siad na síolta sa gharraí dá mbeadh am acu."], "en": "They would put the seeds in the garden if they had time.", "why": "With dá, would is the conditional.", "lesson": "b1-10-l2"},
   {"kind": "fix", "bad": "Níor iascaire é m'athair.", "x": "Níorbh iascaire é m'athair.", "alts": ["Ní raibh m'athair ina iascaire."], "en": "My father wasn't a fisherman.", "why": "Níor becomes níorbh before a vowel.", "lesson": "b1-10-l3"}

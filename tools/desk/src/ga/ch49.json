@@ -5,7 +5,7 @@
  "title": "The hat of the man of the house: chains of nouns",
  "goal": "Join several nouns correctly and talk about education and public bodies.",
  "canDo": [
-  "put only the last noun of a chain in the genitive",
+  "put only the last noun of a definite chain in the genitive",
   "add or leave out séimhiú on the second noun",
   "name offices, committees and documents",
   "talk about your own education and the school system",
@@ -16,7 +16,7 @@
    "id": "b2-03-l1",
    "title": "Only the last noun changes",
    "canDo": "say whose door, report or office it is when the owner is two or more nouns",
-   "intro": "When one noun group owns another, only the last noun is in the genitive. The noun before it keeps its ordinary form.",
+   "intro": "When the owner is a definite group like fear an tí (the man of the house), only its last noun is in the genitive. The noun before it keeps its ordinary form.",
    "words": [
     {"x": "institiúid (f)", "en": "institution"},
     {"x": "foras (m, gen. forais)", "en": "institute, foundation"},
@@ -39,7 +39,7 @@
    ],
    "blocks": [
     {"t": "h", "text": "Definite groups"},
-    {"t": "p", "html": "A group is definite when it ends in a name or in a noun with <b>an</b> or <b>na</b>. Its first noun keeps its ordinary form and takes séimhiú where it would otherwise be genitive."},
+    {"t": "p", "html": "A group is definite when it ends in a name, or in a noun with <b>an</b>, <b>na</b>, <b>gach</b> or a possessive (mo, do, a). Its first noun keeps its ordinary form and takes séimhiú where it would otherwise be genitive."},
     {"t": "table", "head": ["The group", "Of the group", "English"], "rows": [
      ["fear an tí", "hata fhear an tí", "the hat of the man of the house"],
      ["teach Sheáin", "doras theach Sheáin", "the door of Seán's house"],
@@ -69,8 +69,10 @@
      ["caomhnú an dúlra", "cumann caomhnaithe an dúlra", "the nature conservation society"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Indefinite groups"},
-    {"t": "p", "html": "With no name and no an or na, only the last noun changes and there is no séimhiú."},
+    {"t": "p", "html": "With no name, an, na, gach or possessive, every noun after the first is genitive. The exception is <b>tús</b>, <b>lár</b> and <b>deireadh</b> before an indefinite noun: they don't change."},
     {"t": "list", "items": [
+     "<i>leabhar múinteora scoile</i>: a school teacher's book",
+     "<i>cathaoirleach boird stáit</i>: the chairperson of a state board",
      "<i>scrúdú deireadh bliana</i>: an end of year exam",
      "<i>cúrsa deireadh seachtaine</i>: a weekend course"
     ]},
@@ -83,10 +85,10 @@
      ["deartháir Dhiarmada", "deartháir le Diarmaid", "Diarmaid's brother, a brother of Diarmaid's"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Long chains"},
-    {"t": "p", "html": "More than three nouns in a row is bad Irish. Use a clause or a preposition."},
+    {"t": "p", "html": "Four nouns in a row are hard to follow. Use a clause or a preposition."},
     {"t": "table", "head": ["Too long", "Better", "English"], "rows": [
-     ["oifig rúnaí choiste an chuain nua", "oifig an rúnaí atá ag coiste an chuain", "the office of the secretary of the harbour committee"],
-     ["tuarascáil rúnaí choiste an chuain", "an tuarascáil a scríobh rúnaí an choiste", "the report of the committee's secretary"]
+     ["oifig rúnaí choiste an chuain", "oifig an rúnaí atá ag coiste an chuain", "the office of the secretary of the harbour committee"],
+     ["tuarascáil rúnaí choiste an chuain", "an tuarascáil a scríobh rúnaí choiste an chuain", "the report of the secretary of the harbour committee"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Phrases"},
     {"t": "list", "items": [
@@ -106,7 +108,7 @@
     "Definite group: ordinary form + séimhiú, hata fhear an tí",
     "After a verbal noun or a preposition too: os comhair theach an phobail",
     "A verbal noun does change: costas tógála na cé",
-    "Indefinite group: no séimhiú, scrúdú deireadh bliana",
+    "Indefinite: cathaoirleach boird stáit, but deireadh stays: scrúdú deireadh bliana",
     "A member of the committee: ball den choiste"
    ],
    "sets": [
@@ -117,7 +119,7 @@
      {"q": "in front of the church", "options": ["os comhair theach an phobail", "os comhair tí an phobail", "os comhair an tí an phobail"], "answer": 0, "why": "Only phobail is genitive."},
      {"q": "a member of the committee", "options": ["ball an choiste", "ball den choiste", "ball ag an choiste"], "answer": 1, "why": "Ball an choiste is the member. A member needs de."},
      {"q": "the cost of building the pier", "options": ["costas an tógáil na cé", "costas tógáil na cé", "costas tógála na cé"], "answer": 2, "why": "A verbal noun at the front of the group does change."},
-     {"q": "an end of year exam", "options": ["scrúdú dheireadh bliana", "scrúdú deireadh bliana", "scrúdú deiridh bliana"], "answer": 1, "why": "Indefinite group: no séimhiú, and only bliana changes."},
+     {"q": "an end of year exam", "options": ["scrúdú dheireadh bliana", "scrúdú deireadh bliana", "scrúdú deiridh bliana"], "answer": 1, "why": "Deireadh before an indefinite noun doesn't change. Bliana is genitive."},
      {"q": "The secretary's office is closed. What do you say?", "options": ["Tá oifig an rúnaí dúnta.", "Tá an oifig an rúnaí dúnta.", "Tá oifig den rúnaí dúnta."], "answer": 0, "why": "One article, on the last noun."},
      {"q": "the people of County Galway", "options": ["muintir Contae na Gaillimhe", "muintir an Chontae na Gaillimhe", "muintir Chontae na Gaillimhe"], "answer": 2, "why": "Contae takes séimhiú, and only na Gaillimhe is genitive."}
     ]},
@@ -193,7 +195,7 @@
     {"t": "h", "text": "Feminine and masculine"},
     {"t": "table", "head": ["First noun", "Second noun", "Examples", "English"], "rows": [
      ["feminine singular", "séimhiú", "gloine bheorach, páirc pheile, bróg pheile", "a glass of beer, a football field, a football boot"],
-     ["feminine singular", "séimhiú", "obair bhaile, foireann pheile, lámh chúnta", "homework, a football team, a helping hand"],
+     ["feminine singular", "séimhiú", "obair bhaile, scoil phobail, lámh chúnta", "homework, a community school, a helping hand"],
      ["feminine singular", "séimhiú", "oíche gheimhridh, aimsir gheimhridh", "a winter night, winter weather"],
      ["masculine singular", "none", "cupán caife, teach tábhairne", "a cup of coffee, a pub"],
      ["masculine singular", "none", "cluiche peile, bord bainistíochta", "a football match, a board of management"],
@@ -205,21 +207,26 @@
      ["the second noun begins with f", "cúirt filíochta, oifig fáilte", "a poetry gathering, a tourist office"],
      ["the second noun is plural", "scoil cailíní, foireann fear", "a girls' school, a men's team"],
      ["after a word of quantity or lack", "easpa tobac, easpa cumarsáide", "a lack of tobacco, a lack of communication"],
-     ["after oifig, roinn, seirbhís, scéim", "oifig cánach, scéim pinsin", "a tax office, a pension scheme"],
+     ["after foireann, oifig, roinn, seirbhís, scéim, institiúid, comhairle and the like", "foireann peile, oifig cánach, scéim pinsin", "a football team, a tax office, a pension scheme"],
+     ["the second noun is bliain, seachtain, mí or coicís", "scoláireacht bliana, saoire míosa", "a year's scholarship, a month's leave"],
+     ["the second noun is a person, an animal, a plant or a part of one", "lámh cailín, feoil capaill, clib cluaise", "a girl's hand, horse meat, an ear tag"],
+     ["the first noun is a part of the second", "cos cathaoireach, cluas cupáin", "the leg of a chair, the handle of a cup"],
+     ["the first noun is a quality, or an action done to the second", "sábháilteacht bóthair, oiliúint múinteoirí", "road safety, the training of teachers"],
      ["the second noun has its own adjective", "gloine beorach fuaraithe", "a glass of chilled beer"]
     ], "targetCols": [1]},
     {"t": "h", "text": "With an, and without"},
     {"t": "table", "head": ["A kind of thing", "One thing", "English"], "rows": [
      ["obair bhaile", "obair an bhaile", "homework, the work of the town"],
-     ["scoil samhraidh", "scoil an tsamhraidh", "a summer school, the summer school"],
+     ["múinteoir scoile", "múinteoir na scoile", "a school teacher, the teacher of the school"],
      ["fear poist", "fear an phoist", "a postman, the postman"]
     ], "targetCols": [0, 1]},
     {"t": "h", "text": "Names"},
-    {"t": "p", "html": "The name of a person or a place takes séimhiú after any noun, masculine or feminine."},
+    {"t": "p", "html": "The name of a person or a place takes séimhiú after any noun, masculine or feminine, and d, t and s take it too. No séimhiú: <i>Lá Fhéile Pádraig</i>, names after <b>Naomh</b> and <b>San</b> (<i>Scoil Naomh Peadar</i>), and <i>Dé</i> (<i>lámh Dé</i>)."},
     {"t": "list", "items": [
      "<i>teach Mháire</i>: Máire's house",
      "<i>leabhar Phádraig</i>: Pádraig's book",
      "<i>muintir Chorcaí</i>: the people of Cork",
+     "<i>foireann Dhoire</i>: the Derry team",
      "<i>Contae Mhaigh Eo</i>: County Mayo",
      "<i>Ollscoil Mhá Nuad</i>: Maynooth University"
     ]},
@@ -240,7 +247,7 @@
     ]},
     {"t": "ex", "items": [
      {"x": "Bhí an tinreamh go maith i ngach rang peile.", "en": "The attendance was good in every football class."},
-     {"x": "Fuair an t-iarchéimí scoláireacht bhliana.", "en": "The postgraduate got a year's scholarship."},
+     {"x": "Fuair an t-iarchéimí scoláireacht bliana.", "en": "The postgraduate got a year's scholarship."},
      {"x": "Tá curaclam na bunscolaíochta le hathrú.", "en": "The primary school curriculum is to be changed."},
      {"x": "Scríobh sí tráchtas dochtúireachta faoi fhilíocht Mháirtín Uí Dhireáin.", "en": "She wrote a doctoral thesis on the poetry of Máirtín Ó Direáin."},
      {"x": "Thug teagascóir na scoile samhraidh lámh chúnta dúinn.", "en": "The summer school's instructor gave us a helping hand."}
@@ -248,15 +255,15 @@
     {"t": "note", "html": "<b>Watch out.</b> <i>scoil shamhraidh</i> is wrong: <i>scoil samhraidh</i> (s after l).<br><i>cluiche pheile</i> is wrong: <i>cluiche peile</i> (cluiche is masculine).<br><i>leabhar Sheán Ó Ceallaigh</i> is wrong: <i>leabhar Sheáin Uí Cheallaigh</i>."}
    ],
    "rules": [
-    "Feminine + séimhiú: foireann pheile. Masculine, none: cluiche peile",
+    "Feminine + séimhiú: páirc pheile. Masculine, none: cluiche peile",
     "No séimhiú: d, t, s after d, n, t, l, s (scoil samhraidh); f (oifig fáilte)",
-    "No séimhiú on a plural (scoil cailíní) or after easpa, oifig, roinn, scéim",
+    "No séimhiú on a plural (scoil cailíní) or after easpa, foireann, oifig, roinn, scéim",
     "Names take séimhiú after any noun: teach Mháire, Contae Mhaigh Eo",
     "Ó becomes Uí, Mac becomes Mhic; Ní and Nic don't change"
    ],
    "sets": [
     {"kind": "choose", "title": "Which one is right?", "items": [
-     {"q": "a football team", "options": ["foireann peile", "foireann pheile", "foireann na peile"], "answer": 1, "why": "Foireann is feminine: séimhiú."},
+     {"q": "a winter night", "options": ["oíche geimhridh", "oíche gheimhridh", "oíche an gheimhridh"], "answer": 1, "why": "Oíche is feminine: séimhiú."},
      {"q": "a football match", "options": ["cluiche peile", "cluiche pheile", "cluiche an pheil"], "answer": 0, "why": "Cluiche is masculine: no séimhiú."},
      {"q": "a summer school", "options": ["scoil shamhraidh", "scoil tsamhraidh", "scoil samhraidh"], "answer": 2, "why": "No séimhiú on s after l."},
      {"q": "a tourist office", "options": ["oifig fháilte", "oifig fáilte", "oifig bhfáilte"], "answer": 1, "why": "No séimhiú on f here."},
@@ -286,13 +293,13 @@
      {"bad": "Fuair mé an léarscáil in oifig fháilte.", "x": "Fuair mé an léarscáil in oifig fáilte.", "en": "I got the map in a tourist office.", "why": "No séimhiú on f here."},
      {"bad": "Is mise iníon Liam Mac Aodha.", "x": "Is mise iníon Liam Mhic Aodha.", "en": "I am Liam Mac Aodha's daughter.", "why": "Mac becomes Mhic."},
      {"bad": "Rinne sé dioplóma in Ollscoil Má Nuad.", "x": "Rinne sé dioplóma in Ollscoil Mhá Nuad.", "en": "He did a diploma in Maynooth University.", "why": "A place name takes séimhiú after any noun."},
-     {"bad": "Is scoil chailíní í.", "x": "Is scoil cailíní í.", "en": "It is a girls' school.", "why": "No séimhiú on a plural."},
+     {"bad": "Tá foireann pheile sa choláiste.", "x": "Tá foireann peile sa choláiste.", "en": "There is a football team in the college.", "why": "No séimhiú after foireann."},
      {"bad": "Tá tráchtas Máire ar an tseilf.", "x": "Tá tráchtas Mháire ar an tseilf.", "en": "Máire's thesis is on the shelf.", "why": "A person's name takes séimhiú after any noun."}
     ]},
     {"kind": "type", "title": "Say it in Irish", "items": [
      {"en": "I did a diploma in adult education.", "x": "Rinne mé dioplóma san aosoideachas.", "alts": ["Bhain mé dioplóma amach san aosoideachas."], "why": "In the before a vowel: san."},
      {"en": "She attended a community school.", "x": "D'fhreastail sí ar scoil phobail.", "alts": ["Rinne sí freastal ar scoil phobail."], "why": "To attend: freastal ar."},
-     {"en": "Our homework is too difficult.", "x": "Tá ár n-obair bhaile ródheacair.", "alts": ["Tá ár gcuid obair bhaile ródheacair.", "Tá ár gcuid oibre baile ródheacair."], "why": "Obair is feminine: obair bhaile."},
+     {"en": "Our homework is too difficult.", "x": "Tá ár n-obair bhaile ródheacair.", "alts": ["Tá ár gcuid oibre baile ródheacair."], "why": "Obair is feminine: obair bhaile."},
      {"en": "Seán Ó Ceallaigh's house is for sale.", "x": "Tá teach Sheáin Uí Cheallaigh ar díol.", "alts": ["Tá teach Sheáin Uí Cheallaigh le díol."], "why": "Both names are in the genitive."},
      {"en": "There will be a football match on Sunday.", "x": "Beidh cluiche peile ann Dé Domhnaigh.", "alts": ["Beidh cluiche peile ar siúl Dé Domhnaigh.", "Beidh cluiche peile ann ar an Domhnach.", "Beidh cluiche peile ar siúl ar an Domhnach."], "why": "Cluiche is masculine: no séimhiú."},
      {"en": "He got a qualification in a vocational school.", "x": "Bhain sé cáilíocht amach i ngairmscoil.", "alts": ["Fuair sé cáilíocht i ngairmscoil.", "Bhain sé amach cáilíocht i ngairmscoil."], "why": "To get a qualification: cáilíocht a bhaint amach."},
@@ -389,7 +396,7 @@
      {"x": "Moladh an togra i mír a cúig, ach ní luaitear ainm an mholtóra.", "en": "The proposal was made in item five, but the proposer's name isn't mentioned."},
      {"x": "Is dréacht é seo: níl aon séala air agus níl fonóta ar bith ann.", "en": "This is a draft: there is no seal on it and there are no footnotes."},
      {"x": "Léigh sí sliocht as an réamhrá os ard.", "en": "She read an extract from the introduction aloud."},
-     {"x": "Rinneadh iniúchadh ar thaifid na scoile anuraidh.", "en": "An audit of the school's records was made last year."}
+     {"x": "Rinneadh iniúchadh ar thaifid na scoile anuraidh.", "en": "An audit of the school's records was carried out last year."}
     ]},
     {"t": "note", "html": "<b>Watch out.</b> <i>Theip mé an scrúdú</i> is wrong: <i>Theip orm sa scrúdú</i>.<br><i>D'éirigh mé sa scrúdú</i> is wrong: <i>D'éirigh liom sa scrúdú</i>.<br><i>cúpla leathanaigh</i> is wrong: <i>cúpla leathanach</i>."}
    ],
@@ -720,7 +727,7 @@
      {"x": "Sin é an figiúr atá sa leabhrán, ach is féidir libh é a scriosadh, mar fuaireamar deontas.", "en": "That's the figure in the booklet, but you can cross it out, because we got a grant.", "s": "Bean"},
      {"x": "Ní bheidh oraibh ach céad tríocha a íoc.", "en": "You'll only have to pay a hundred and thirty.", "s": "Bean"},
      {"x": "Dhá chéad euro atá ar an gcuntasaíocht. Fan nóiméad.", "en": "Accounting is two hundred euro. Wait a minute.", "s": "Bean"},
-     {"x": "Tá an cisteoir ag croitheadh a chinn liom. Dhá chéad fiche atá air, agus tá na leabhair san áireamh.", "en": "The treasurer is shaking his head at me. It's two hundred and twenty, and the books are included.", "s": "Bean"},
+     {"x": "Tá an cisteoir ag croitheadh a chinn liom. Dhá chéad fiche atá uirthi, agus tá na leabhair san áireamh.", "en": "The treasurer is shaking his head at me. It's two hundred and twenty, and the books are included.", "s": "Bean"},
      {"x": "Níl pingin ar bith ar an obair adhmaid, ach ní ghlactar ach le daoine atá as obair.", "en": "Woodwork costs nothing at all, but only people who are out of work are accepted.", "s": "Bean"}
     ],
     [
@@ -769,7 +776,7 @@
     {"x": "Bhí slua mór os comhair theach an phobail.", "en": "There was a big crowd in front of the church."},
     {"x": "Fuair mé leabhar Sheáin Uí Cheallaigh sa chartlann.", "en": "I got Seán Ó Ceallaigh's book in the archive."},
     {"x": "Tháinig mac fhear an phoist isteach i rith chruinniú an choiste.", "en": "The postman's son came in during the committee meeting."},
-    {"x": "Tá foireann pheile na scoile ag imirt cluiche deireadh seachtaine.", "en": "The school's football team is playing a weekend match."},
+    {"x": "Tá foireann peile na scoile ag imirt cluiche deireadh seachtaine.", "en": "The school's football team is playing a weekend match."},
     {"x": "Chuala muintir Chontae na Gaillimhe an scéal ar an raidió.", "en": "The people of County Galway heard the story on the radio."},
     {"x": "Níor scríobh aon duine dáta foilsithe na tuarascála ar an gclúdach.", "en": "Nobody wrote the date the report was published on the cover."},
     {"x": "Cuireadh rún an chisteora chun vóta, agus diúltaíodh dó.", "en": "The treasurer's motion was put to the vote, and it was refused."},
@@ -784,7 +791,7 @@
    "title": "Nina's note on the records",
    "intro": "Nina makes a note for Fionnuala about what she found in Galway.",
    "lines": [
-    {"en": "I have a copy of the minutes of the meeting.", "x": "Tá cóip de mhiontuairiscí an chruinnithe agam.", "alts": ["Fuair mé cóip de mhiontuairiscí an chruinnithe."]},
+    {"en": "I have a copy of the minutes of the meeting.", "x": "Tá cóip de mhiontuairiscí an chruinnithe agam.", "alts": ["Tá cóip agam de mhiontuairiscí an chruinnithe."]},
     {"en": "The signature of the committee's secretary is at the bottom of the page.", "x": "Tá síniú rúnaí an choiste ag bun an leathanaigh."},
     {"en": "The report of the chairperson of the committee was not in the file.", "x": "Ní raibh tuarascáil chathaoirleach an choiste sa chomhad."},
     {"en": "According to the minutes, the motion was put to the vote and it was accepted.", "x": "De réir na miontuairiscí, cuireadh an rún chun vóta agus glacadh leis.", "alts": ["Cuireadh an rún chun vóta agus glacadh leis, de réir na miontuairiscí.", "Dar leis na miontuairiscí, cuireadh an rún chun vóta agus glacadh leis."]},
@@ -801,7 +808,7 @@
    "sents": [
     {"x": "D'fhág mé an scoil nuair a bhí mé sé bliana déag d'aois, agus ní raibh teastas ar bith agam.", "en": "I left school when I was sixteen, and I had no certificate at all."},
     {"x": "Theip orm sa mhata trí huaire, agus chreid mé nach raibh mé cliste.", "en": "I failed maths three times, and I believed that I wasn't clever."},
-    {"x": "Chaith mé fiche bliain ag obair i gcistin scoil phobail.", "en": "I spent twenty years working in the kitchen of a community school."},
+    {"x": "Chaith mé fiche bliain ag obair i gcistin scoile pobail.", "en": "I spent twenty years working in the kitchen of a community school."},
     {"x": "Lá amháin d'iarr bean chéile an phríomhoide orm foirm a líonadh di, mar bhí a lámh briste.", "en": "One day the principal's wife asked me to fill in a form for her, because her hand was broken."},
     {"x": "Dúirt sí go raibh mo chuid scríbhneoireachta níos fearr ná scríbhneoireacht rúnaí na scoile.", "en": "She said that my writing was better than the school secretary's writing."},
     {"x": "An fómhar sin thosaigh mé ag freastal ar rang aosoideachais.", "en": "That autumn I began attending an adult education class."},
@@ -875,7 +882,7 @@
     {"label": "Ask about the timetable", "type": "regex", "pattern": "tráthchlár|am |cathain|cén uair|lá |laethanta|tráthnóna|oíche"},
     {"label": "Close the letter", "type": "regex", "pattern": "le meas|is mise|dea-ghuí|dea-mhéin"}
    ],
-   "model": "A chara,\n\nTá mé ag scríobh chugat faoin dioplóma san aosoideachas a bheidh ar siúl i gColáiste na Trá an bhliain seo chugainn. Tá mé ag obair i gcistin scoil phobail le deich mbliana anuas, agus ba mhaith liom cáilíocht a bhaint amach.\n\nBa mhaith liom tuilleadh eolais a fháil faoi thrí rud. Ar an gcéad dul síos, cé mhéad atá ar tháille an chúrsa, agus an bhfuil deontas ar bith ar fáil? Sa dara háit, cad iad na cáilíochtaí atá ag teastáil? Níl céim agam, ach tá teastas meánscoile agam agus taithí mhaith oibre. Sa tríú háit, an bhféadfá tráthchlár na bliana a chur chugam? Bím ag obair go dtí a ceathair a chlog gach lá, agus mar sin bheadh ranganna tráthnóna an-oiriúnach dom.\n\nGo raibh maith agat roimh ré as do chabhair.\n\nIs mise, le meas,\nSíle Ní Bhriain"
+   "model": "A chara,\n\nTá mé ag scríobh chugat faoin dioplóma san aosoideachas a bheidh ar siúl i gColáiste na Trá an bhliain seo chugainn. Tá mé ag obair i gcistin scoile pobail le deich mbliana anuas, agus ba mhaith liom cáilíocht a bhaint amach.\n\nBa mhaith liom tuilleadh eolais a fháil faoi thrí rud. Ar an gcéad dul síos, cé mhéad atá ar an gcúrsa, agus an bhfuil deontas ar bith ar fáil? Sa dara háit, cad iad na cáilíochtaí atá ag teastáil? Níl céim agam, ach tá teastas meánscoile agam agus taithí mhaith oibre. Sa tríú háit, an bhféadfá tráthchlár na bliana a chur chugam? Bím ag obair go dtí a ceathair a chlog gach lá, agus mar sin bheadh ranganna tráthnóna an-oiriúnach dom.\n\nGo raibh maith agat roimh ré as do chabhair.\n\nIs mise, le meas,\nSíle Ní Bhriain"
   }
  ],
  "test": [
