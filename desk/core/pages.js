@@ -1,4 +1,4 @@
-/* DESK mywork: reading, story and texts, listening and dictation, translation, conversation, writing, and My work.
+/* DESK mywork: reading, story and texts, dictation, listening (part hear), speaking (part talk), translation, conversation, writing, and My work.
    Replaces reader.js, listen.js, translate.js, write.js and the notebook part of dock.js. Contract: docs/desktop/SPEC.md and REDESIGN.md */
 (function () {
   'use strict';
@@ -505,6 +505,268 @@
       foot2.appendChild(foot(c, 'listen', it.id, { check: function () { return { left: lines.filter(function (l, k) { var g = st.got[k]; return !(g && (g.ok || g.shown)); }).length, what: 'lines', one: 'line is' }; } }));
     }
     draw();
+  });
+
+  /* ================= listening: hear it, answer, then read what was said ================= */
+  var HEARKIND = { news: 'A news report', talk: 'A talk', interview: 'An interview', message: 'A message' };
+  D.screen('part:hear', function (host, args) {
+    var c = args.ch, it = args.item;
+    if (!it) { host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); return; }
+    var sents = flat(it), ref = c.id + '/hear/' + it.id, key = 'hr/' + ref, st = getAns(key) || {};
+    var heard = sents.filter(function (s) { return D.hasAudio(s.x); }), hasAudio = heard.length > 0, qs = it.questions || [];
+    function save() { setAns(key, st); }
+    head(host, c, 'hear', it, it.title || 'Listening');
+
+    var rows = [], chips = [], player = null, rate = 0, at = -1;
+    var about = [HEARKIND[it.kind] || '', it.speakersNote ? String(it.speakersNote).replace(/[.\s]+$/, '') : ''].filter(Boolean).join('. ');
+    if (about) host.appendChild(D.el('p', 'muted', about + '.'));
+    if (hasAudio) host.appendChild(D.el('p', 'lead', it.once ? 'Listen once, then answer. If you need to, listen again.' : 'Listen and answer the questions. Play it again whenever you like.'));
+
+    /* the player: all of it, slowly, or from any line */
+    var box = D.el('div', 'set hearbox');
+    if (hasAudio) {
+      var status = D.el('span', 'muted small'), bPlay = D.btn('Play', 'btn primary', function () { play(1); }), bSlow = D.btn('Slow', 'btn', function () { play(0.8); }), bGo = D.btn('', 'btn', function () { play(1, at); }), r1 = D.el('div', 'row');
+      status.setAttribute('aria-live', 'off'); bGo.hidden = true;
+      r1.appendChild(bPlay); r1.appendChild(bSlow); r1.appendChild(bGo); r1.appendChild(status); box.appendChild(r1);
+      if (heard.length > 1) {
+        box.appendChild(D.el('p', 'muted small hearhelp', 'Press a number to hear it from that line on.'));
+        var strip = D.el('div', 'hearlines'); strip.setAttribute('role', 'group'); strip.setAttribute('aria-label', 'Lines');
+        sents.forEach(function (s, i) {
+          var b = D.btn(String(i + 1), 'chip', function () { play(rate || 1, i, true); }), ok = heard.indexOf(s) >= 0;
+          b.setAttribute('aria-label', 'Play from line ' + (i + 1) + (s.s ? ', ' + s.s : '')); if (s.s) b.title = s.s; if (!ok) { b.disabled = true; b.title = 'No recording'; }
+          chips.push(b); strip.appendChild(b);
+        });
+        box.appendChild(strip);
+      }
+      if (heard.length < sents.length) box.appendChild(D.el('p', 'muted small hearhelp', (sents.length - heard.length) + (sents.length - heard.length === 1 ? ' line has' : ' lines have') + ' no recording yet. You can read ' + (sents.length - heard.length === 1 ? 'it' : 'them') + ' in what was said.'));
+    } else {
+      box.appendChild(D.el('h3', null, 'No recording yet'));
+      box.appendChild(D.el('p', null, 'There is no recording of this yet. You can read it instead and answer the same questions.'));
+      if (!st.open) { var bRead = D.btn('Read it', 'btn primary', function () { st.open = true; save(); bRead.remove(); draw(); }); box.appendChild(bRead); }
+    }
+    host.appendChild(box);
+    function labels() {
+      bPlay.textContent = rate === 1 ? 'Stop' : 'Play'; bSlow.textContent = rate === 0.8 ? 'Stop' : 'Slow';
+      bGo.hidden = !!rate || at < 1; bGo.textContent = 'Go on from line ' + (at + 1);
+      status.textContent = rate ? 'Line ' + (at + 1) + ' of ' + sents.length + (sents[at] && sents[at].s ? ', ' + sents[at].s : '') : '';
+      chips.forEach(function (b, i) { b.setAttribute('aria-pressed', rate && i === at ? 'true' : 'false'); });
+      rows.forEach(function (r, i) { r.classList.toggle('on', !!rate && i === at); });
+    }
+    function stop() { var p = player; player = null; rate = 0; if (p) p.stop(); labels(); }
+    function play(r, from, again) {
+      if (rate === r && !again) { stop(); return; }
+      stop(); rate = r; if (from == null) at = -1;
+      var mine = D.playAll(sents.slice(from || 0), function (s) {
+        if (player && player !== mine) return;
+        if (s) { at = sents.indexOf(s); labels(); }
+        else if (mine && player === mine) { player = null; rate = 0; if (at === sents.indexOf(heard[heard.length - 1])) at = -1; labels(); }
+      }, r);
+      player = mine; labels();
+    }
+
+    /* questions, worked as one set */
+    var inst = null, body = D.el('div'); host.appendChild(body);
+    function transcript() {
+      var sec = D.el('section', 'heartext'), h2; h2 = D.el('h2', null, hasAudio ? 'What was said' : 'The text'); h2.tabIndex = -1; sec.appendChild(h2);
+      var hasEn = sents.some(function (s) { return s.en; }), ens = [], allEn = null, left = D.el('div');
+      function setEn(e, on) { e.d.hidden = !on; e.b.textContent = on ? 'Hide English' : 'Show English'; e.b.setAttribute('aria-expanded', on ? 'true' : 'false'); if (allEn) allEn.textContent = ens.every(function (z) { return !z.d.hidden; }) ? 'Hide English' : 'Show English'; }
+      if (hasEn) { var t = D.el('div', 'tools'); allEn = D.btn('Show English', 'btn', function () { var on = !ens.every(function (e) { return !e.d.hidden; }); ens.forEach(function (e) { setEn(e, on); }); }); t.appendChild(allEn); left.appendChild(t); }
+      left.appendChild(D.el('p', 'muted small', 'Click any word for its meaning.'));
+      rows = [];
+      (it.paras || []).forEach(function (para) {
+        var blk = D.el('div', 'para reading'), last = null, en = [];
+        para.forEach(function (s) {
+          var p = D.el('p', 'sent hearline'); if (s.s && s.s !== last) p.appendChild(D.el('span', 'spk', s.s)); last = s.s || null;
+          p.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (player) stop(); }, true); p.appendChild(document.createTextNode(' ')); p.appendChild(b); }
+          if (s.tr) p.appendChild(D.el('div', 'tr', s.tr));
+          rows.push(p); blk.appendChild(p); if (s.en) en.push((s.s ? s.s + ': ' : '') + s.en);
+        });
+        if (en.length) { var d = D.el('div', 'para-en', en.join(' ')), e = { d: d, b: null }; d.hidden = true; e.b = D.btn('Show English', 'btn small ghost', function () { setEn(e, d.hidden); }); e.b.setAttribute('aria-expanded', 'false'); ens.push(e); blk.appendChild(e.b); blk.appendChild(d); }
+        left.appendChild(blk);
+      });
+      if ((it.gloss || []).length) {
+        var h = D.el('h3', null, 'Words in this text'), ul = D.el('ul', 'words2'); left.appendChild(h);
+        it.gloss.forEach(function (g) { var li = D.el('li'); li.appendChild(D.target(g.x)); li.appendChild(document.createTextNode(' ' + g.en)); ul.appendChild(li); });
+        left.appendChild(ul);
+      }
+      sec.appendChild(left);
+      return sec;
+    }
+    function draw() {
+      D.clear(body); rows = []; inst = null;
+      var reading = !hasAudio && st.open;
+      if (reading) body.appendChild(transcript());
+      if (!hasAudio && !reading) return;
+      var tbox = D.el('div');
+      if (qs.length) {
+        inst = D.setInst(c, { kind: 'hear', title: 'Questions', items: qs.map(function (q) { return Object.assign({ again: hasAudio ? 'Listen again.' : 'Look at the text again.' }, q); }) }, ref, hasAudio ? {
+          plainErr: true, shown: !!st.open, showLabel: 'Show what was said', words: ['All the questions are done.', 'Listen again, then put the marked answers right.', 'Show what was said to see the answers.'],
+          onShow: function () { st.open = true; save(); D.clear(tbox); tbox.appendChild(transcript()); tbox.querySelector('h2').focus({ preventScroll: true }); tbox.firstChild.scrollIntoView({ block: 'start' }); }
+        } : { plainErr: true });
+        body.appendChild(inst.node);
+      }
+      body.appendChild(tbox);
+      if (hasAudio && (st.open || !qs.length)) tbox.appendChild(transcript());
+    }
+    draw();
+    host.appendChild(foot(c, 'hear', it.id, { check: function () { return { left: !qs.length ? 0 : inst ? inst.tally().left : qs.length, one: 'question is', what: 'questions are' }; } }));
+  });
+
+  /* ================= speaking: one prompt at a time, out loud. Recordings live in this page only. ================= */
+  D.screen('part:talk', function (host, args) {
+    var c = args.ch, it = args.item;
+    if (!it) { host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); return; }
+    var ps = it.prompts || [], ref = c.id + '/talk/' + it.id, key = 'tk/' + ref, st = getAns(key) || {}, all = ps.map(function (p, i) { return i; });
+    st.said = st.said || {};
+    if (!Array.isArray(st.order) || st.order.slice().sort(function (a, b) { return a - b; }).join() !== all.join()) st.order = all.slice();
+    function save() { D.update('ans', {}, function (a) { a[key] = st; a['ts/' + key] = D.now(); }); }
+    function open() { return st.order.filter(function (i) { return !st.said[i]; }); }
+    var canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), micWord = '';
+    head(host, c, 'talk', it, it.title || 'Speaking');
+    if (it.brief) host.appendChild(D.el('p', 'lead', it.brief));
+    host.appendChild(D.el('p', 'muted', 'Answer out loud, then hear a model answer. Yours can be different.'));
+    if (canRec) host.appendChild(D.el('p', 'muted small', 'You can record yourself and listen back. Recordings stay on this page: they are not saved or sent anywhere.'));
+    else host.appendChild(D.el('p', 'muted small', 'This browser cannot record. Say your answers out loud and compare them with the model.'));
+    var card = D.el('section', 'set talkcard'), mine = {}, urls = [], run = null, me = null, turn = 0, stopModel = function () { };
+    card.setAttribute('aria-label', 'Speaking'); host.appendChild(card);
+
+    /* sound: one thing at a time */
+    function hush() { stopModel(); stopMine(); D.stopAudio(); }
+    function stopMine() { if (me) { var a = me; me = null; a.pause(); a.over(); } }
+    function dropStream(s) { if (s) s.getTracks().forEach(function (t) { t.stop(); }); }
+    function stopRec() { if (run && run.rec && run.rec.state !== 'inactive') run.rec.stop(); else if (run) { run.dead = true; run = null; } }
+    function leave() { window.removeEventListener('hashchange', leave); window.removeEventListener('pagehide', leave); if (run) { run.dead = true; if (run.rec && run.rec.state !== 'inactive') run.rec.stop(); dropStream(run.stream); run = null; } hush(); urls.forEach(function (u) { URL.revokeObjectURL(u); }); }
+    window.addEventListener('hashchange', leave); window.addEventListener('pagehide', leave);
+
+    function draw(focus) {
+      var my = ++turn; D.clear(card); hush(); if (run) stopRec();
+      var left = open(), n = ps.length;
+      if (!left.length) return finish(focus);
+      var i = left[0], p = ps[i], ask = p.role === 'ask', done = n - left.length;
+      card.appendChild(D.el('h3', null, (done ? done + ' of ' + n + ' said. ' : '') + left.length + (done ? ' to go' : left.length === 1 ? ' prompt' : ' prompts')));
+      var bar = D.el('div', 'bar'), bi = D.el('i'); bi.style.width = Math.round(done / n * 100) + '%'; bar.appendChild(bi); bar.style.marginBottom = '16px'; card.appendChild(bar);
+
+      /* the prompt */
+      var first = null;
+      if (ask) { card.appendChild(D.el('p', 'talkask', p.en)); }
+      else {
+        var heard = D.hasAudio(p.x), tools = D.el('div', 'row'), tx = D.el('div', 'reading talkq'), en = D.el('p', 'muted', p.en || '');
+        tx.appendChild(D.target(p.x)); if (p.tr) tx.appendChild(D.el('div', 'tr', p.tr)); en.hidden = true;
+        if (heard) {
+          first = D.btn('Hear the question', 'btn primary', function () { if (run) stopRec(); hush(); D.say(p); }); tools.appendChild(first);
+          tools.appendChild(D.btn('Slow', 'btn', function () { if (run) stopRec(); hush(); D.say(p, 0.8); }));
+          tx.hidden = true; var bT = D.btn('Show the question', 'btn', function () { tx.hidden = !tx.hidden; bT.textContent = tx.hidden ? 'Show the question' : 'Hide the question'; }); tools.appendChild(bT);
+        } else { var sb = D.sayBtn(p.x); if (sb) tx.insertBefore(sb, tx.children[1] || null); }
+        if (p.en) { var bE = D.btn('Show English', 'btn', function () { en.hidden = !en.hidden; bE.textContent = en.hidden ? 'Show English' : 'Hide English'; }); tools.appendChild(bE); }
+        if (heard) card.appendChild(tools);
+        card.appendChild(tx); if (!heard) card.appendChild(tools);
+        if (p.en) card.appendChild(en);
+      }
+
+      /* hints: short phrases */
+      if ((p.hints || []).length) {
+        var hb = D.el('div', 'talkhints'), ul = D.el('div', 'talkphrases'); ul.setAttribute('role', 'list'); hb.hidden = true; hb.appendChild(D.el('b', 'small', 'Phrases you can use'));
+        p.hints.forEach(function (h) { var li = D.el('div'); li.setAttribute('role', 'listitem'); li.appendChild(D.target(h)); ul.appendChild(li); }); hb.appendChild(ul);
+        var bH = D.btn('Show hints', 'btn small', function () { hb.hidden = !hb.hidden; bH.textContent = hb.hidden ? 'Show hints' : 'Hide hints'; });
+        var hr = D.el('div', 'row talkrow'); hr.appendChild(bH); card.appendChild(hr); card.appendChild(hb);
+      }
+
+      /* your voice */
+      card.appendChild(D.el('h4', null, ask ? 'Ask it out loud' : 'Your answer'));
+      var vr = D.el('div', 'row'), note = D.el('div', 'fb'); note.setAttribute('aria-live', 'polite');
+      if (canRec) {
+        var bRec = D.btn(mine[i] ? 'Record again' : 'Record', 'btn', function () { record(i, my); }), bMine = D.btn('Play mine', 'btn', function () { playMine(i); });
+        bMine.disabled = !mine[i]; vr.appendChild(bRec); vr.appendChild(bMine); if (!first) first = bRec; card.appendChild(vr);
+        ui = { rec: bRec, mine: bMine, note: note }; if (micWord) note.textContent = micWord;
+      } else { ui = null; card.appendChild(D.el('p', 'muted', 'Say it out loud.')); }
+      card.appendChild(note);
+
+      /* the model: heard first, then read */
+      var mb = D.el('div'); card.appendChild(mb); model(mb, p.model, ask ? 'Hear a model question' : 'Hear a model answer', ask ? 'See a model question' : 'See a model answer', function () {
+        if ((p.model2 || []).length) model(mb, p.model2, ask ? 'Hear another way to ask' : 'Hear another answer', ask ? 'See another way to ask' : 'See another answer');
+      });
+      function model(into, list, hearIt, seeIt, then) {
+        list = list || []; if (!list.length) return;
+        var wrap = D.el('div', 'talkmodel'), row = D.el('div', 'row'), text = D.el('div', 'model'), snd = list.some(function (s) { return D.hasAudio(s.x); }), pl = null, opened = false;
+        text.hidden = true;
+        list.forEach(function (s) {
+          var l = D.el('div', 'talkline'); l.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { b.addEventListener('click', function () { if (run) stopRec(); hush(); }, true); l.appendChild(document.createTextNode(' ')); l.appendChild(b); }
+          if (s.tr) l.appendChild(D.el('div', 'tr', s.tr)); if (s.en) l.appendChild(D.el('div', 'muted small', s.en)); text.appendChild(l);
+        });
+        var bText = D.btn('Show the text', 'btn', function () { text.hidden = !text.hidden; bText.textContent = text.hidden ? 'Show the text' : 'Hide the text'; });
+        function reveal() { if (opened) return; opened = true; row.appendChild(bText); if (then) then(); }
+        var bM = D.btn(snd ? hearIt : seeIt, 'btn', function () {
+          if (!snd) { bM.remove(); reveal(); bText.click(); return; }
+          if (pl) { stopIt(); return; }
+          if (run) stopRec(); hush(); bM.textContent = 'Stop'; stopModel = stopIt; reveal();
+          var now = D.playAll(list, function (s) { if (!s && pl === now && now) ended(); }); pl = now;
+        });
+        function ended() { pl = null; bM.textContent = hearIt; }
+        function stopIt() { if (!pl) return; var q = pl; ended(); q.stop(); }
+        row.appendChild(bM); wrap.appendChild(row); wrap.appendChild(text); into.appendChild(wrap);
+      }
+
+      /* then: said it, or again later */
+      var end = D.el('div', 'row talkend');
+      end.appendChild(D.btn('I said it', 'btn primary', function () { st.said[i] = D.now(); save(); draw(true); }));
+      end.appendChild(D.btn('Again later', 'btn', function () {
+        if (left.length < 2) { D.toast('This is the last one.'); return; }
+        st.order = st.order.filter(function (k) { return k !== i; }).concat(i); save(); draw(true);
+      }));
+      if (left.length > 1) end.appendChild(D.btn('Shuffle', 'btn ghost', function () {
+        var a = st.order.slice(), z, k, t; for (z = a.length - 1; z > 0; z--) { k = Math.floor(Math.random() * (z + 1)); t = a[z]; a[z] = a[k]; a[k] = t; }
+        var nx = a.filter(function (q) { return !st.said[q]; }); if (nx[0] === i) { a.splice(a.indexOf(i), 1); a.push(i); }
+        st.order = a; save(); draw(true);
+      }));
+      card.appendChild(end);
+      if (focus && first) first.focus();
+    }
+    var ui = null;
+    function say(text, bad) { if (ui) { ui.note.className = 'fb' + (bad ? ' bad' : ''); ui.note.textContent = text; } }
+    function record(i, my) {
+      if (run && run.rec) { stopRec(); return; }
+      if (run) return;
+      hush(); var r = run = { i: i, chunks: [], rec: null, stream: null, dead: false }; ui.rec.disabled = true; say('');
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+        if (r.dead || my !== turn || !card.isConnected) { dropStream(stream); if (run === r) run = null; return; }
+        micWord = ''; r.stream = stream; r.rec = new MediaRecorder(stream);
+        r.rec.ondataavailable = function (e) { if (e.data && e.data.size) r.chunks.push(e.data); };
+        r.rec.onstop = function () {
+          dropStream(stream); if (run === r) run = null;
+          if (r.dead) return;
+          if (r.chunks.length) { if (mine[i]) URL.revokeObjectURL(mine[i]); mine[i] = URL.createObjectURL(new Blob(r.chunks, { type: r.rec.mimeType || r.chunks[0].type })); urls.push(mine[i]); }
+          if (my !== turn || !ui) return;
+          ui.rec.textContent = mine[i] ? 'Record again' : 'Record'; ui.rec.classList.remove('rec'); ui.mine.disabled = !mine[i]; say(mine[i] ? 'Recorded.' : 'Nothing was recorded. Try again.');
+        };
+        r.rec.start(); ui.rec.disabled = false; ui.rec.textContent = 'Stop recording'; ui.rec.classList.add('rec'); ui.mine.disabled = true; ui.rec.focus(); say('Recording.');
+      }).catch(function (e) {
+        dropStream(r.stream); if (run === r) run = null; if (my !== turn || !ui) return;
+        ui.rec.disabled = false; ui.rec.textContent = mine[i] ? 'Record again' : 'Record'; ui.rec.classList.remove('rec');
+        micWord = /NotAllowed|Security|Permission/.test(e && e.name || '') ? 'The microphone is not allowed on this page, so nothing was recorded. Say your answer out loud and hear the model: the rest works without it.'
+          : /NotFound|Devices/.test(e && e.name || '') ? 'No microphone was found, so nothing was recorded. Say your answer out loud and hear the model: the rest works without it.'
+          : 'The recording did not start. Say your answer out loud and hear the model: the rest works without it.';
+        say(micWord);
+      });
+    }
+    function playMine(i) {
+      if (me) { stopMine(); return; } if (!mine[i]) return;
+      hush(); var a = new Audio(mine[i]), b = ui.mine; a.over = function () { b.textContent = 'Play mine'; };
+      a.onended = function () { if (me === a) me = null; a.over(); }; a.onerror = function () { if (me === a) me = null; a.over(); say('That recording did not play. Record it again.', true); };
+      me = a; b.textContent = 'Stop'; var pr = a.play(); if (pr && pr.catch) pr.catch(function () { if (me === a) { me = null; a.over(); } });
+    }
+    function finish(focus) {
+      ui = null; card.appendChild(D.el('h3', null, 'All said'));
+      card.appendChild(D.el('p', null, 'You have said every one. Go through them again whenever you like.'));
+      ps.forEach(function (p) {
+        var d = D.el('details', 'entry'), sm = D.el('summary'); if (p.role === 'ask') sm.textContent = p.en; else sm.appendChild(D.target(p.x, { plain: true })); d.appendChild(sm);
+        if (p.role !== 'ask' && p.en) d.appendChild(D.el('div', 'muted small', p.en));
+        [p.model, p.model2].forEach(function (m) { if (!(m || []).length) return; var t = D.el('div', 'model'); m.forEach(function (s) { var l = D.el('div', 'talkline'); l.appendChild(D.target(s.x)); var b = D.sayBtn(s.x); if (b) { l.appendChild(document.createTextNode(' ')); l.appendChild(b); } if (s.en) l.appendChild(D.el('div', 'muted small', s.en)); t.appendChild(l); }); d.appendChild(t); });
+        card.appendChild(d);
+      });
+      var row = D.el('div', 'row talkend'), b = D.btn('Go through them again', 'btn', function () { st.said = {}; st.order = all.slice(); save(); draw(true); }); row.appendChild(b); card.appendChild(row); if (focus) b.focus();
+    }
+    draw();
+    host.appendChild(foot(c, 'talk', it.id, { check: function () { return { left: open().length, one: 'prompt is', what: 'prompts are' }; } }));
   });
 
   /* ================= translation ================= */
@@ -1015,7 +1277,7 @@
     }
     var name = null, href = '#/ch/' + c.id, part = base[1], pn = (D.PARTS || []).filter(function (p) { return p[0] === part; })[0], l, id = base[2];
     if (pn) {
-      name = pn[1]; href += '/' + part + (id ? '/' + encodeURIComponent(id) : '');
+      name = D.partName(part, c); href += '/' + part + (id ? '/' + encodeURIComponent(id) : '');
       if (id) {
         if (part === 'lesson') { l = (c.lessons || []).filter(function (z) { return z.id === id; })[0]; if (l) name = l.title; }
         else {
@@ -1216,6 +1478,7 @@
       es.forEach(function (e) {
         if (n >= 12) return;
         if (e.kind && e.item && D.sets[e.kind]) { if (!sets[e.kind]) { sets[e.kind] = []; order.push(e.kind); } sets[e.kind].push(e.item); n++; return; }
+        if (/\/hear\//.test(e.ref || '')) return;
         if (e.x && typeof e.x === 'string' && e.q && !/^(Dictation|There and back)/.test(e.q) && isTargetText(e.x)) { typed.push({ en: e.q, x: e.x, why: e.rule || '' }); n++; }
       });
       if (typed.length) { if (!sets.type) { sets.type = []; order.push('type'); } sets.type = sets.type.concat(typed); }
@@ -1253,7 +1516,7 @@
         if (e.rule) r.appendChild(D.el('div', 'muted small', e.rule));
         var f = D.el('div', 'row'); f.style.marginTop = '8px';
         if (i && i.href) { var a = D.el('a', 'btn small ghost', 'Open'); a.href = i.href; f.appendChild(a); }
-        f.appendChild(D.btn('Practise this', 'btn small', function () { practise([e]); }));
+        if (!/\/hear\//.test(e.ref || '')) f.appendChild(D.btn('Practise this', 'btn small', function () { practise([e]); }));
         f.appendChild(D.btn('Delete', 'btn small ghost', function () { D.update('errs', [], function (a3) { for (var k = a3.length - 1; k >= 0; k--) { var z = a3[k]; if ((z.ref || '') === (e.ref || '') && (z.q || '') === (e.q || '') && (String(e.ref || '').indexOf('#') >= 0 || z.x === e.x)) a3.splice(k, 1); } }); draw(); }));
         r.appendChild(f); list.appendChild(r);
       });

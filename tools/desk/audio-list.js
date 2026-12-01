@@ -19,6 +19,8 @@ for (const c of course.chapters) {
     (ch.texts || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
     (ch.scenes || []).forEach(sc => sc.turns.forEach(t => add(t.npc, (sc.speaker) || null)));
   }
+  (ch.hear || []).forEach(t => t.paras.forEach(p => p.forEach(s => add(s.x, s.s))));
+  (ch.talk || []).forEach(t => t.prompts.forEach(p => { if (p.role !== 'ask') add(p.x, p.s); (p.model || []).concat(p.model2 || []).forEach(s => add(s.x, s.s)); }));
   (ch.dictation || []).forEach(d => d.lines.forEach(s => add(s.x, s.s)));
   if (lang !== 'es' || (['A1', 'A2'].includes(c.band) && !c.optional)) (ch.lessons || []).forEach(l => {
     if (lang !== 'es') (l.words || []).forEach(w => add(w.x));

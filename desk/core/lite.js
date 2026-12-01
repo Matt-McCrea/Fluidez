@@ -14,7 +14,7 @@
       if (r !== 'good' && o.latin && /[a-z]/i.test(given)) { var lg = latin(given); if (acc.concat(it.tr || []).some(function (a) { return /[a-z]/i.test(a) && latin(a) === lg; })) r = 'good'; }
       if (r === 'good') return { ok: true, near: false, note: '' };
       if (r === 'near') return { ok: true, near: true, note: (o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0]) };
-      return { ok: false, near: false, note: (T.slip && slip(given, acc)) || '' };
+      return { ok: false, near: false, note: '' };
     }
     /* a learner who does not have the script yet may type the sounds */
     function latin(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim(); }
@@ -64,7 +64,7 @@
     function glossed(k) {
       var c = Desk.currentChapter && Desk.currentChapter(); if (!c) return [];
       var hits = [], seen = Object.create(null); function t(g) { var key = bareW(fold(g.x)); if ((key === k || key.split(' ').pop() === k) && !seen[key] && hits.length < 3) { seen[key] = 1; hits.push(g); } }
-      (c.lessons || []).forEach(function (l) { (l.words || []).forEach(t); }); (c.story || []).concat(c.texts || []).forEach(function (s) { (s.gloss || []).forEach(t); });
+      (c.lessons || []).forEach(function (l) { (l.words || []).forEach(t); }); (c.story || []).concat(c.texts || [], c.hear || []).forEach(function (s) { (s.gloss || []).forEach(t); });
       return hits;
     }
 

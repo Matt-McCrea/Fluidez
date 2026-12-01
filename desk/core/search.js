@@ -35,10 +35,10 @@
       if (my !== turn) return;
       var all = q.split(' '), toks = all.filter(function (w) { return !STOP[w]; }); if (!toks.length) toks = all;
       var groups = [], G = window.DESK_GRAMMAR, S = window.DESK_SEARCH, g = [], l = [];
-      if (!run.docs) { run.gd = []; if (G) G.groups.forEach(function (gr) { gr.pages.forEach(function (p) { run.gd.push({ t: p.title, te: p.te, kw: p.keywords, k: p.short, p: p }); }); }); run.ld = (S && S.lessons || D.course().chapters.reduce(function (o, c) { return o.concat(c.lessons.map(function (x) { return { id: x.id, ch: c.id, t: x.title, te: x.te }; })); }, [])); run.docs = run.gd.concat(run.ld); weigh(run.docs); }
+      if (!run.docs) { run.gd = []; if (G) G.groups.forEach(function (gr) { gr.pages.forEach(function (p) { run.gd.push({ t: p.title, te: p.te, kw: p.keywords, k: p.short, p: p }); }); }); run.ld = (S && S.lessons || D.course().chapters.reduce(function (o, c) { return o.concat(c.lessons.map(function (x) { return { id: x.id, ch: c.id, t: x.title, te: x.te }; })); }, [])).concat(S && S.steps || []); run.docs = run.gd.concat(run.ld); weigh(run.docs); }
       function gather(loose) {
         if (!g.length) run.gd.forEach(function (d) { var p = d.p, s = score(d, q, toks, loose); if (s) g.push({ s: s, label: p.title, sub: [p.te, p.short].filter(Boolean).join('. '), tag: p.level, go: '#/grammar/' + p.id }); });
-        if (!l.length) run.ld.forEach(function (d) { var c = D.courseChapter(d.ch); if (!c) return; var s = score(d, q, toks, loose); if (s) l.push({ s: s - (ORDER[c.band] || 0) * 1.2, label: d.t, sub: d.te, tag: c.band + ' ' + D.unitName(c), go: '#/ch/' + d.ch + '/lesson/' + encodeURIComponent(d.id) }); });
+        if (!l.length) run.ld.forEach(function (d) { var c = D.courseChapter(d.ch); if (!c) return; var s = score(d, q, toks, loose); if (s) l.push({ s: s - (ORDER[c.band] || 0) * 1.2, label: d.t, sub: d.part ? D.partName(d.part, c) : d.te, tag: c.band + ' ' + D.unitName(c), go: '#/ch/' + d.ch + '/' + (d.part || 'lesson') + '/' + encodeURIComponent(d.id) }); });
       }
       gather(false); if (!g.length || !l.length) gather(true);
       function top(a, n) { return a.sort(function (x, y) { return y.s - x.s; }).slice(0, n); }

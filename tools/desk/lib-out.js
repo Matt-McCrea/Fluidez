@@ -4,14 +4,16 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const R = path.resolve(__dirname, '../..') + '/';
 
 function counts(ch) {
-  return { story: (ch.story || []).length, texts: (ch.texts || []).length, dictation: (ch.dictation || []).length, translate: (ch.translate || []).length,
+  const n = { story: (ch.story || []).length, texts: (ch.texts || []).length, dictation: (ch.dictation || []).length, translate: (ch.translate || []).length,
     back: (ch.back || []).length, scenes: (ch.scenes || []).length, writing: (ch.writing || []).length, test: (ch.test || []).length };
+  ['hear', 'talk'].forEach(k => { if ((ch[k] || []).length) n[k] = ch[k].length; });   // only where a unit has them
+  return n;
 }
 function wordsOf(t) { return (t.paras || []).reduce((n, p) => n + p.reduce((m, s) => m + String(s.x).split(/\s+/).filter(Boolean).length, 0), 0); }
 
 function stepsOf(ch) {
   const out = [], add = (part, list) => (list || []).forEach(i => out.push([part, i.id, i.title || 'Unit test', part === 'lesson' && i.te && i.te !== i.title ? i.te : '']));
-  add('lesson', ch.lessons); add('story', ch.story); add('texts', ch.texts); add('listen', ch.dictation); add('translate', (ch.translate || []).concat((ch.back || []).map(b => Object.assign({ back: true }, b)))); add('scene', ch.scenes); add('write', ch.writing);
+  add('lesson', ch.lessons); add('story', ch.story); add('texts', ch.texts); add('hear', ch.hear); add('listen', ch.dictation); add('translate', (ch.translate || []).concat((ch.back || []).map(b => Object.assign({ back: true }, b)))); add('scene', ch.scenes); add('talk', ch.talk); add('write', ch.writing);
   if ((ch.test || []).length) out.push(['test', 'test', 'Unit test', '']);
   return out;
 }

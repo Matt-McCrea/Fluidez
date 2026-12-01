@@ -25,7 +25,7 @@ window.Desk = (function () {
   D.now = function () { return Date.now(); };
   /* Desk.errorItem: one entry of the 'errs' store, enough to ask the question again as it was.
    *   { ref, q, x, given, rule, ts,
-   *     kind: 'choose' | 'gap' | 'type' | 'order'   (the exercise kind; absent for pages that only keep text),
+   *     kind: 'choose' | 'gap' | 'type' | 'order' | 'fix'   (the exercise kind; absent for pages that only keep text),
    *     item: the ORIGINAL item object of that kind, exactly as D.sets[kind] takes it (choose: {q,x?,en?,options,answer,why?}, gap: {q,x,en?,why?},
    *           type: {en,x,alts?,why?}, order: {en,x,chips?,why?}), plus _ref: the ref to clear when it is later answered right }
    * One entry per question: the same ref + q replaces the old one. Desk.errorClear(ref, q) removes it (answered right, shown or self-accepted). */
@@ -48,8 +48,10 @@ window.Desk = (function () {
     if (c && i >= 0) p.lastLesson = { ch: ch, lesson: id, band: c.band, n: c.n, i: i + 1, ts: D.now() };
   }
   D.isDone = function (ch, part, id) { var p = D.get('prog', {}); return !!(p.done && p.done[ch + '/' + part + '/' + id]); };
-  D.PARTS = [['lesson', 'Lessons'], ['story', 'Story'], ['texts', 'Reading'], ['listen', 'Listening'], ['translate', 'Translation'], ['scene', 'Conversation'], ['write', 'Writing'], ['test', 'Unit test']];
-  D.PARTWHAT = { lesson: 'Explanation, words and exercises.', story: 'The next part of the story that runs through the course.', texts: 'Short texts on this theme.', listen: 'Hear it, then write down what you hear.', translate: 'Put a paragraph into LANG, or take a LANG text into English and back.', scene: 'A conversation where you write one side.', write: 'Your own writing, with a checklist and a model to compare.', test: 'Questions on the whole unit. Take it whenever you like.' };
+  D.PARTS = [['lesson', 'Lessons'], ['story', 'Story'], ['texts', 'Reading'], ['hear', 'Listening'], ['listen', 'Listening'], ['translate', 'Translation'], ['scene', 'Conversation'], ['talk', 'Speaking'], ['write', 'Writing'], ['test', 'Unit test']];
+  /* the name of a part in a unit: where a unit has a listening step of its own, writing down what you hear is called Dictation */
+  D.partName = function (part, ch) { var c = ch && D.courseChapter(ch.id || ch), r = D.PARTS.filter(function (x) { return x[0] === part; })[0]; if (part === 'listen' && c && (c.counts || {}).hear) return 'Dictation'; return r ? r[1] : part; };
+  D.PARTWHAT = { lesson: 'Explanation, words and exercises.', story: 'The next part of the story that runs through the course.', texts: 'Short texts on this theme.', hear: 'Listen, answer the questions, then read what was said.', listen: 'Hear it, then write down what you hear.', translate: 'Put a paragraph into LANG, or take a LANG text into English and back.', scene: 'A conversation where you write one side.', talk: 'Questions to answer out loud, with model answers to hear.', write: 'Your own writing, with a checklist and a model to compare.', test: 'Questions on the whole unit. Take it whenever you like.' };
   D.LEVELS = { A1: ['beginner', 'You know little or nothing. You will learn to introduce yourself, ask for things, say what you like and what happened.'], A2: ['elementary', 'You can manage simple exchanges. You will learn to tell a story about the past, compare, make plans and deal with everyday problems.'], B1: ['intermediate', 'You can hold a conversation on familiar things. You will learn to give opinions, argue, imagine and describe at length.'], B2: ['upper intermediate', 'You talk easily about most things. You will learn to build an argument, report, and write formally.'], C1: ['advanced', 'You are comfortable almost everywhere. You will learn irony, precision and an academic and critical voice.'] };
   D.levelName = function (b) { return b + (D.LEVELS[b] ? ' ' + D.LEVELS[b][0] : ''); };
   D.unitName = function (c) { c = D.courseChapter(c.id) || c; if (c.library) return 'More reading'; if (!c.optional) return 'Unit ' + c.n; var k = 0; D.course().chapters.some(function (x) { if (x.optional && x.band === c.band) k++; return x.id === c.id; }); return 'Extra unit ' + k; };
@@ -76,9 +78,11 @@ window.Desk = (function () {
       case 'lesson': return c.lessons || [];
       case 'story': return c.story || [];
       case 'texts': return c.texts || [];
+      case 'hear': return c.hear || [];
       case 'listen': return c.dictation || [];
       case 'translate': return (c.translate || []).concat((c.back || []).map(function (b) { return Object.assign({ back: true }, b); }));
       case 'scene': return c.scenes || [];
+      case 'talk': return c.talk || [];
       case 'write': return c.writing || [];
       case 'test': return (c.test || []).length ? [{ id: 'test', title: 'Unit test', items: c.test }] : [];
     }
@@ -304,7 +308,7 @@ window.Desk = (function () {
     var seq = D.steps(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }); return at > 0 ? D.stepHash(c.id, seq[at - 1]) : '#/ch/' + c.id;
   };
   D.stepHeader = function (host, c, part, item) {
-    var its = D.items(c, part), at = its.map(function (i) { return i.id; }).indexOf(item.id) + 1, pn = D.PARTS.filter(function (p) { return p[0] === part; })[0][1];
+    var its = D.items(c, part), at = its.map(function (i) { return i.id; }).indexOf(item.id) + 1, pn = D.partName(part, c);
     var bar = D.el('div', 'stepbar'), left = D.el('div', 'kicker'), u = D.el('a', null, c.band + ' ' + D.unitName(c) + ', ' + c.title); u.href = '#/ch/' + c.id; left.appendChild(u);
     left.appendChild(document.createTextNode(' · ' + (part === 'lesson' ? 'Lesson' : pn) + (its.length > 1 ? ' ' + at + ' of ' + its.length : '')));
     var nav = D.el('div', 'row'), pv = D.el('a', 'btn small', 'Previous'), nx = D.el('a', 'btn small', 'Next'); pv.href = D.prevHash(c, part, item.id); nx.href = D.nextHash(c, part, item.id); nav.appendChild(pv); nav.appendChild(nx);
@@ -351,7 +355,7 @@ window.Desk = (function () {
         var steps = D.steps(c.id);
         D.PARTS.forEach(function (pt) {
           var its = steps.filter(function (x) { return x.part === pt[0]; }); if (!its.length) return; var open = p[2] === pt[0], nd = its.filter(function (x) { return D.stepState(c.id, x) === 'done'; }).length;
-          var a = D.el('a', 'pt' + (open ? ' on' : '')); a.appendChild(D.el('span', null, pt[1])); a.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), nd + ' of ' + its.length)); a.href = D.stepHash(c.id, its[0]); if (its.length > 1) { var nx = its.filter(function (x) { return D.stepState(c.id, x) !== 'done'; })[0]; if (nx) a.href = D.stepHash(c.id, nx); } box.appendChild(a);
+          var a = D.el('a', 'pt' + (open ? ' on' : '')); a.appendChild(D.el('span', null, D.partName(pt[0], c))); a.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), nd + ' of ' + its.length)); a.href = D.stepHash(c.id, its[0]); if (its.length > 1) { var nx = its.filter(function (x) { return D.stepState(c.id, x) !== 'done'; })[0]; if (nx) a.href = D.stepHash(c.id, nx); } box.appendChild(a);
           if (open && its.length > 1) its.forEach(function (it, i) { var s = D.el('a', 'it ' + D.stepState(c.id, it) + (decodeURIComponent(p[3] || its[0].id) === it.id ? ' on' : '')); s.appendChild(D.el('span', 'no', String(i + 1))); s.appendChild(D.el('span', null, it.title)); s.href = D.stepHash(c.id, it); box.appendChild(s); });
         });
         railNode.appendChild(box);

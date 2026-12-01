@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var D = window.Desk, uid = 0;
-  var KINDS = { choose: 'Choose the right one', type: 'Type the answer', gap: 'Fill the gap', order: 'Put the words in order', match: 'Match the pairs', personal: 'Say it your way' };
+  var KINDS = { choose: 'Choose the right one', type: 'Type the answer', gap: 'Fill the gap', order: 'Put the words in order', fix: 'Correct the mistakes', match: 'Match the pairs', personal: 'Say it your way' };
 
   /* ---- small helpers ---- */
   function plain(html) { var t = document.createElement('template'); t.innerHTML = String(html == null ? '' : html); return t.content.textContent; }
@@ -149,7 +149,7 @@
 
   function mkType(it, li) {
     li.appendChild(D.el('div', 'q', it.en));
-    var long = nWords(it.x) >= 6, inp = D.input(long ? { area: true, rows: 2, label: 'Your answer in ' + D.lang.name + ' for: ' + it.en } : { label: 'Your answer in ' + D.lang.name + ' for: ' + it.en }); li.appendChild(inp);
+    var long = nWords(it.x) >= 6, lab = it.label || 'Your answer in ' + D.lang.name + ' for: ' + it.en, inp = D.input(long ? { area: true, rows: 2, label: lab } : { label: lab }); li.appendChild(inp);
     if (long) inp.addEventListener('input', function () { inp.style.height = 'auto'; inp.style.height = Math.min(inp.scrollHeight + 2, 240) + 'px'; });
     var fb = fbNode(li), u = {
       kind: 'type', item: it, qkey: it.en,
@@ -343,10 +343,55 @@
     return u;
   }
 
+  /* fix: a line with one or more mistakes, already in the box; the learner puts it right. Sending it unchanged is not a try. */
+  function sameSpace(s) { return String(s == null ? '' : s).normalize('NFC').replace(/\u0301/g, '').replace(/[’‘`]/g, "'").replace(/\s+/g, ' ').trim(); }
+  function noPunct(s) { return sameSpace(s).toLowerCase().replace(/[.,;:!?¿¡…«»“”"()؟،؛]/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function mkFix(it, li) {
+    if (it.en) li.appendChild(D.el('div', 'q', it.en));
+    var forms = [it.x].concat(it.alts || []), long = nWords(it.bad) >= 6, inp = D.input(long ? { area: true, rows: Math.max(2, Math.ceil(it.bad.length / 62)), label: 'Correct this: ' + it.bad } : { label: 'Correct this: ' + it.bad });
+    if (long) inp.addEventListener('input', function () { inp.style.height = 'auto'; inp.style.height = Math.min(inp.scrollHeight + 2, 320) + 'px'; });
+    inp.dataset.line = '1'; inp.value = it.bad; li.appendChild(inp);
+    /* when the grader would forgive the mistake itself (an accent, a capital), the correction has to be exact */
+    var strict = D.grade(it.bad, { x: it.x, alts: it.alts, tr: it.tr }).ok, norm = forms.some(function (f) { return noPunct(f) === noPunct(it.bad); }) ? sameSpace : noPunct;
+    function unchanged() { return sameSpace(inp.value) === sameSpace(it.bad); }
+    var fb = fbNode(li), qk = 'Correct this: ' + it.bad, u = {
+      kind: 'fix', item: it, qkey: qk, x: show(it.x), fbEl: fb,
+      get: function () { return inp.value; }, put: function (v) { inp.value = v == null ? it.bad : v; },
+      empty: function () { return !inp.value.trim() || unchanged(); },
+      emptyText: function () { return unchanged() ? 'Nothing changed yet.' : 'You left this empty.'; },
+      grade: function (at) {
+        var r = typedResult(it, inp.value, qk, at);
+        if (r.ok && strict && !forms.some(function (f) { return norm(f) === norm(inp.value); })) { r.ok = false; r.fb = 'Not quite.'; if (at == null || at >= 2) r.fb += ' ' + D.diff(inp.value, bestForm(it, inp.value)) + answer(); }
+        return r;
+      },
+      lock: function (on) { lockFields(u, [inp], on); },
+      mark: function (cls, html, say) { inp.classList.remove('good', 'bad'); if (cls) inp.classList.add(cls); fbSet(fb, cls, html, say); if (cls === 'good') fb.insertAdjacentHTML('beforeend', why(it)); },
+      reveal: function () { inp.classList.remove('good', 'bad'); fbSet(fb, '', 'Answer: ' + txh(show(it.x)), show(it.x)); fb.insertAdjacentHTML('beforeend', '<div>' + D.diff(inp.value.trim() ? inp.value : it.bad, bestForm(it, inp.value || it.bad)) + '</div>' + why(it)); },
+      answerHtml: function () { return unchanged() || !inp.value.trim() ? D.diff(it.bad, show(it.x)) + why(it) : ''; }
+    };
+    /* differences that folding hides are said in full */
+    function answer() { return strict ? ' <span class="why">Answer: ' + txh(show(it.x)) + '</span>' : ''; }
+    inp.addEventListener('input', function () { if (u.changed) u.changed(); });
+    return u;
+  }
+  /* a question about something heard: options, or a typed answer. True and false stay in the order they were written. */
+  function mkHear(it, li) {
+    if (!it.options) {
+      var t = mkType({ en: it.q, x: (it.accept || [])[0] || '', alts: (it.accept || []).slice(1), why: it.why, label: 'Answer to: ' + it.q }, li), g0 = t.grade;
+      t.grade = function (at) { var r = g0(at); if (!r.ok && at != null && at < 2 && !/spelling|accent|how it ends|verb form/.test(r.fb)) r.fb = 'Not quite. ' + D.esc(it.again || 'Listen again.'); return r; };
+      return t;
+    }
+    var u = mkChoose(it, li);
+    if (it.options.every(function (o) { return /^(true|false|not said)$/i.test(String(o)); })) { var box = li.querySelector('.opts'), bs = [].slice.call(box.children); it.options.forEach(function (o) { box.appendChild(bs.filter(function (b) { return b.textContent === o; })[0]); }); }
+    return u;
+  }
+
   D.sets.choose = function (items) { return listOf(items, mkChoose); };
   D.sets.type = function (items) { return listOf(items, mkType); };
   D.sets.gap = function (items) { return listOf(items, mkGap); };
   D.sets.order = function (items) { return listOf(items, mkOrder); };
+  D.sets.fix = function (items) { return listOf(items, mkFix); };
+  D.sets.hear = function (items) { return listOf(items, mkHear); };
   D.sets.match = buildMatch;
   D.sets.personal = function (items) { return listOf(items, mkPersonal); };
 
@@ -368,7 +413,7 @@
       var t = e.target;
       if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); onCheck(); return; }
       if (e.key === 'Escape' && t && t.blur && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) { t.blur(); return; }
-      if (e.key === 'Enter' && t && t.tagName === 'INPUT' && t.classList.contains('field')) {
+      if (e.key === 'Enter' && t && (t.tagName === 'INPUT' || t.dataset.line) && t.classList.contains('field')) {
         e.preventDefault();
         var f = Array.prototype.filter.call(root.querySelectorAll('input.field, textarea.field'), function (x) { return !x.disabled; }), at = f.indexOf(t);
         if (f[at + 1]) f[at + 1].focus(); else if (finalBtn && finalBtn()) finalBtn().focus();
@@ -387,16 +432,16 @@
     var built = B(set.items || [], { ch: ch, setKey: setKey }), units = built.units, saved = loadAns(setKey), wasDone = false;
     root.appendChild(built.node);
     var st = units.map(function (u, i) { return { a: null, s: (saved[i] && saved[i].s) || '', t: (saved[i] && saved[i].t) || 0, m: (saved[i] && saved[i].m) || 0 }; });
-    var status = D.el('div', 'small muted'), checkBtn, showBtn;
+    var status = D.el('div', 'small muted'), checkBtn, showBtn, said3 = opts.words || ['Set done.', 'Fix the marked lines and check again.', 'These lines did not work out. Use Show answers to see them.'];
     status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
 
     function sync() { units.forEach(function (u, i) { st[i].a = u.get(); }); saveAns(setKey, st); }
     function isDone() { return st.every(function (s) { return s.s === 'ok' || s.s === 'shown'; }); }
     function refresh() {
       var bad = st.filter(function (s) { return s.s === 'bad'; }).length, d = isDone();
-      if (checkBtn) { checkBtn.disabled = d; showBtn.hidden = !bad; }
+      if (checkBtn) { checkBtn.disabled = d; showBtn.hidden = opts.onShow ? !!opts.shown || !st.some(function (s) { return s.s; }) : !bad; }
       var open = st.filter(function (s) { return s.s === 'bad' && s.t < 2; }).length;
-      if (!opts.test) status.textContent = d ? 'Set done.' : bad ? (open ? 'Fix the marked lines and check again.' : 'These lines did not work out. Use Show answers to see them.') : '';
+      if (!opts.test) status.textContent = d ? said3[0] : bad ? (open ? said3[1] : said3[2]) : '';
       if (d && !wasDone && onDone && !opts.quiet) onDone(set);
       wasDone = d;
       if (opts.onState) opts.onState();
@@ -417,7 +462,7 @@
         u.mark('bad', g.fb + extra, null);
         if (!g.noerr) {
           var e = { ref: errRef(u, i), q: g.q, x: g.x, given: g.given, rule: g.rule };
-          if (u.kind) { e.kind = u.kind; if (u.item) { e.item = JSON.parse(JSON.stringify(u.item)); e.item._ref = e.ref; } }
+          if (u.kind && !opts.plainErr) { e.kind = u.kind; if (u.item) { e.item = JSON.parse(JSON.stringify(u.item)); e.item._ref = e.ref; } }
           D.error(e);
         }
         if (s.t >= 2) u.lock(true);
@@ -430,7 +475,7 @@
         var s = st[i]; if (s.s === 'ok' || s.s === 'shown' || (s.s === 'bad' && s.t >= 2)) return;
         if (u.empty()) {
           s.s = 'bad'; if (opts.test) { s.t = 2; u.lock(true); }
-          u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : 'You left this empty.', null); return;
+          u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : u.emptyText ? u.emptyText() : 'You left this empty.', null); return;
         }
         s.t = opts.test ? 2 : s.t + 1; mark(u, i, u.grade(s.t));
       });
@@ -438,6 +483,7 @@
     }
     function showAll() {
       units.forEach(function (u, i) { if (st[i].s === 'ok') return; u.reveal(); u.lock(true); st[i].s = 'shown'; addMine(u, i); });
+      if (opts.onShow) { opts.shown = true; opts.onShow(); }
       sync(); refresh();
     }
     units.forEach(function (u, i) { u.changed = function () { sync(); refresh(); }; });
@@ -449,7 +495,7 @@
       if (s.s === 'ok') { var g = u.grade(); if (g.ok) { u.mark('good', g.fb, g.say); u.lock(true); } else { st[i].s = ''; } }
       else if (s.s === 'shown') { u.reveal(); u.lock(true); addMine(u, i); }
       else if (s.s === 'bad') {
-        if (u.empty()) { u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : 'You left this empty.', null); }
+        if (u.empty()) { u.mark('bad', opts.test ? 'No answer. ' + (u.answerHtml ? u.answerHtml() : '') : u.emptyText ? u.emptyText() : 'You left this empty.', null); }
         else { var g2 = u.grade(st[i].t); if (g2.ok) { st[i].s = ''; } else u.mark('bad', g2.fb + (opts.test && u.answerHtml ? ' ' + u.answerHtml() : ''), null); }
         if (st[i].t >= 2) u.lock(true);
         addMine(u, i);
@@ -460,7 +506,7 @@
     wasDone = isDone() && st.length > 0;
     if (!opts.test) {
       var act = D.el('div', 'row'); act.style.marginTop = '10px';
-      checkBtn = D.btn('Check', 'btn primary', check); showBtn = D.btn('Show answers', 'btn', showAll); showBtn.hidden = true;
+      checkBtn = D.btn('Check', 'btn primary', check); showBtn = D.btn(opts.showLabel || 'Show answers', 'btn', showAll); showBtn.hidden = true;
       act.appendChild(checkBtn); act.appendChild(showBtn); act.appendChild(status); root.appendChild(act);
       keyNav(root, check, function () { return checkBtn.disabled ? null : checkBtn; });
       refresh(); wasDone = isDone() && st.length > 0;
@@ -486,6 +532,8 @@
     return { node: root, units: units, st: st, check: check, sync: sync, items: set.items || [], redo: redo, tally: tally };
   }
 
+  /* opts for pages that build on a set: words [done, fix, stuck], showLabel, onShow (the show button stays until pressed), shown, plainErr (no practising out of context), onState */
+  D.setInst = function (ch, set, setKey, opts) { return makeSet(ch, set, setKey, opts || {}, null); };
   D.setView = function (ch, set, setKey, onDone) { return makeSet(ch, set, setKey, {}, onDone).node; };
 
   /* ---- blocks ---- */

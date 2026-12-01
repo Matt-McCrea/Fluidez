@@ -14,7 +14,7 @@ course.chapters.filter(c => !c.library).forEach(c => {
     const items = [], seen = new Set();
     const put = it => { const k = it.k + '|' + (it.x || it.a) + '|' + it.q; if (seen.has(k)) return; seen.add(k); items.push(it); };
     const by = { type: [], gap: [], choose: [], word: [] };
-    (l.sets || []).forEach(s => s.items.forEach(i => {
+    (l.sets || []).forEach(s => s.items.forEach(i => {   // kinds not named here (order, match, personal, fix) stay on the desk
       if (s.kind === 'type' && i.en && wc(i.x) <= 6 && !/___/.test(i.x)) { const all = [...new Set(expand(i.x).concat(...(i.alts || []).map(expand)))]; const o = { k: 'type', q: i.en, x: all[0] }; if (all.length > 1) o.alts = all.slice(1, 14); if (i.why) o.w = i.why; by.type.push(o); }
       if (s.kind === 'gap' && wc(i.x) <= 3 && wc(i.q) <= 14) { const o = { k: 'gap', q: i.q + (i.en ? '\n' + i.en : ''), x: i.x }; if (i.alts && i.alts.length) o.alts = [].concat(...i.alts.map(expand)); if (i.why) o.w = i.why; by.gap.push(o); }
       if (s.kind === 'choose' && i.options.length <= 4 && i.options.every(x => String(x).length <= 44) && wc(i.q + ' ' + (i.x || '')) <= 26) { const o = { k: 'choose', q: i.q + (i.x ? '\n' + i.x : ''), a: i.options[i.answer], o: i.options }; if (i.why) o.w = i.why; by.choose.push(o); }

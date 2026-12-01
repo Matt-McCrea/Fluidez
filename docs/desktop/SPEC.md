@@ -10,10 +10,7 @@ desk/core/core.js      window.Desk: util, store, router, loader, audio, sets reg
 desk/core/desk.css     all layout and components, themed by CSS variables               (main session owns)
 desk/core/home.js      course page, chapter page, settings
 desk/core/lesson.js    lesson page and exercise sets (Desk.sets renderers), chapter test
-desk/core/reader.js    story, texts, library
-desk/core/listen.js    dictation and listening
-desk/core/translate.js translation workshop, there and back
-desk/core/write.js     writing editor, rewriting, scenes
+desk/core/pages.js     story, texts, listening (hear), dictation (listen), translation, scenes, speaking (talk), writing, My work
 desk/core/dock.js      right pane: look-up, rules, notes; notebook screen; grammar index screen
 desk/<lang>/index.html loads core + lang.js + data/course.js; chapters load on demand
 desk/<lang>/lang.js    Desk.lang adapter for that language
@@ -25,22 +22,28 @@ shared/hoy.js          the phone "Today" round, used by all six practice apps
 Langs: es fr nl ru ar ga. Practice apps: juegos francais nederlands russkiy arabiya gaeilge.
 
 ## Course and chapter data
-`data/course.js`: `window.DESK_COURSE = {lang, name, chapters:[{id:'b1-04', band:'B1', n:4, title, goal, canDo:[..], lessons:[{id,title}], counts:{story,texts,dictation,translate,back,scenes,writing,test}}]}`. n restarts in each band.
+`data/course.js`: `window.DESK_COURSE = {lang, name, chapters:[{id:'b1-04', band:'B1', n:4, title, goal, canDo:[..], lessons:[{id,title}], counts:{story,texts,dictation,translate,back,scenes,writing,test, hear?, talk?}, steps:[[part,id,title,te]]}]}`. Steps run lesson, story, texts, hear, listen, translate, scene, talk, write, test. n restarts in each band.
 
 `data/ch/<id>.js`: one call `Desk.chapter({...})`:
 ```
 { id, band, n, title, goal, canDo:[..],
   lessons:[ LESSON ],
   story:[ TEXT ], texts:[ TEXT ],
+  hear?:[ TEXT + {kind?:'news'|'talk'|'interview'|'message', once?:true, speakersNote?} ],   // listening; optional in any chapter
   dictation:[ {id, title, lines:[SENT]} ],
   translate:[ {id, title, intro?, lines:[{en, x, alts?:[..], tr?}]} ],   // a coherent paragraph, 4 to 8 sentences
   back:[ {id, title, sents:[SENT]} ],                                      // there and back, 40 to 120 words of target text
   scenes:[ {id, title, brief, turns:[{npc, npcEn, intent, accept:[..], require?:[CHECK], tr?}]} ],
+  talk?:[ {id, title, brief, prompts:[PROMPT]} ],                              // speaking; optional in any chapter
   writing:[ {id, title?, prompt, minWords, maxWords?, plan?:[..], checks:[CHECK], model, essay?:true} ],
   test:[ ITEM with kind ] }                                                // 15 to 25 items
 ```
 SENT = `{x:'target sentence', en?, s?:'speaker name', tr?:'transliteration'}`
 TEXT = `{id, title, band, paras:[[SENT,..],..], gloss:[{x,en}], questions:[{q, options:[..], answer:index} | {q, accept:[..]}], recap?}`
+PROMPT = `{x, en, hints?:['target phrase',..], model:[SENT], model2?:[SENT], role?:'ask'|'answer', s?, tr?}`. An answer prompt (the usual one) is a question `x` in the target language, spoken by `s` (a speaker name, for the voice), with its English `en`. With `role:'ask'` there is no `x`: `en` is an English instruction ("Ask Nora where she is from.") and the model is the question to ask. A role card with both sides mixes the two.
+A hear piece is heard whole with no text on the page (play, slow, or from any line by its number), questions are `{q, options, answer}` (also for True / False / Not said, which keep their order) or `{q, accept:[..]}` typed, wrong ones are tried once more, then "Show what was said" opens the transcript with English on demand, and settles what is still open. `once` says the first listening is meant to be the only one before answering; nothing is blocked. `speakersNote` is one English phrase on who speaks. `gloss` appears with the transcript. Without any recording the page says so and the text can be read instead.
+Authored chapters: A2, B1 and B2 have exactly 1 hear (words A2 80 to 240, B1 150 to 380, B2 220 to 560; 5 to 10 questions) and 1 talk (5 to 8 prompts); A1 may have one of each (hear 60 to 160 words). Recordings a learner makes on a talk page stay in memory on that page, are never stored or sent, and everything works without a microphone.
+Part names: hear is Listening, talk is Speaking. A unit that has hear shows its dictation as Dictation; without hear it stays Listening (`Desk.partName(part, ch)`).
 CHECK = `{label, type, ...}`. Language-neutral types every adapter must support through `Desk.check`: minWords {n}, maxWords {n}, minSentences {n}, contains {any:[..]} , containsAll {all:[..]}, question, regex {pattern, flags}. Spanish also passes its CHECKER constraint objects through untouched.
 
 LESSON = `{id, title, canDo, intro, words:[{x,en,tr?}], blocks:[BLOCK], rules:['short rule for the side pane'], sets:[SET]}`
@@ -52,11 +55,12 @@ SET = `{kind, title, help?, items:[ITEM]}`. Kinds and items:
 - `order`  `{en, x, chips?}` put words in order (chips default to x split on spaces)
 - `match`  `{x,en}` pairs, 4 to 8 items, one board
 - `personal` `{prompt, checks, model}`
+- `fix`    `{bad, x, alts?, en?, why?}` a sentence (or short line) with one or more mistakes, already in the field, to be put right. Unchanged is not a try ("Nothing changed yet."). When the grader itself would accept `bad` (only an accent or a capital is wrong), the correction must be exact. Stays on the desk: the phone packs leave it out.
 Test items are the same with `kind` on the item. `why` says the reason in one plain English line.
 
 ## window.Desk (core.js)
 - `Desk.el(tag, cls, text)`, `Desk.html(tag, cls, html)`, `Desk.btn(label, cls, fn)`, `Desk.clear(node)`, `Desk.esc(s)`
-- `Desk.screen(name, fn)`: register a screen; `fn(host, args)` renders. Routes: `#/` home, `#/ch/<id>` chapter, `#/ch/<id>/<part>/<itemId?>` with part lesson|story|texts|listen|translate|scene|write|test rendered by screens `part:lesson`, `part:story` etc. with `args {ch, item, id}`; `#/library`, `#/write`, `#/grammar/<lessonId?>`, `#/notes`, `#/settings`.
+- `Desk.screen(name, fn)`: register a screen; `fn(host, args)` renders. Routes: `#/` home, `#/ch/<id>` chapter, `#/ch/<id>/<part>/<itemId?>` with part lesson|story|texts|hear|listen|translate|scene|talk|write|test rendered by screens `part:lesson`, `part:story` etc. with `args {ch, item, id}`; `#/library`, `#/write`, `#/grammar/<lessonId?>`, `#/notes`, `#/settings`.
 - `Desk.go(hash)`, `Desk.loadChapter(id)` -> Promise(chapter), `Desk.course()`
 - Store: `Desk.get(key, def)`, `Desk.set(key, val)`, keys live under `desk.<lang>.`; `Desk.update(key, def, fn)`.
   Keys: `prog` {done:{'<ch>/<part>/<id>':ts}, last:hash, lastLesson:{ch,lesson,band,n,i}}, `ans` {setKey:[..]}, `notes` [{id,ts,ref,text}], `words` [{x,en,ts,ref}], `errs` [{ts,ref,q,x,given,rule}], `writing` [{id,task,ch,versions:[{ts,text}],again:ts|null,done}], `back` [{id,ch,en,ts,due,tries:[..],done}], `set` settings.
@@ -68,7 +72,8 @@ Test items are the same with `kind` on the item. `why` says the reason in one pl
 - `Desk.input(opts)` returns a target-language text input or textarea (`opts.area`, `opts.rows`) with accent support built in.
 - `Desk.grade(given, {x, alts})` -> `{ok, near, note}`: calls Desk.lang.grade.
 - `Desk.diff(given, x)` -> html showing word by word differences, `<ins>` missing, `<del>` extra.
-- `Desk.setView(ch, set, setKey, onDone)` -> node (lesson.js): renders any SET, answers persisted under setKey.
+- `Desk.setView(ch, set, setKey, onDone)` -> node (lesson.js): renders any SET, answers persisted under setKey. `Desk.setInst(ch, set, setKey, opts)` -> {node, tally, ...} for pages that build on a set (part hear uses it).
+  Keys in `ans`: hear answers `<ch>/hear/<id>` and `hr/<ch>/hear/<id>` {open}; talk `tk/<ch>/talk/<id>` {said, order}.
 
 ## Desk.lang (lang.js in each language)
 `{code, name, dir:'ltr'|'rtl', bcp:'fr-FR', practice:{url:'../../francais/', name:'Couramment'}, accents:['é',..], fold(s), grade(given,{x,alts}) , words(text)->[{w,start,end}], lookup(q)->[{x, en, info, table?:{head,rows}}] (max 12, may return a Promise), proof(text)->[{start,end,msg}], check?(check,text)->{pass,detail}, voices?:{name:'f'|'m'}, strip?(x)}`

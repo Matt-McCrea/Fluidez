@@ -261,12 +261,13 @@ function collect(ch) {
     else if (kind === 'personal') push(p + '.model', it.model);
     else { push(p, it.x); (it.alts || []).forEach((a, i) => push(p + '.alts.' + i, a)); }
   }
-  ['story', 'texts'].forEach(k => (ch[k] || []).forEach(t => { push(k + ' ' + t.id + ' title', t.title); t.paras.forEach((pp, pi) => pp.forEach((s, i) => push(t.id + '.' + pi + '.' + i, s.x))); (t.gloss || []).forEach((g, i) => push(t.id + '.gloss.' + i, g.x)); (t.questions || []).forEach((q, i) => (q.accept || []).forEach(a => push(t.id + '.q' + i, a))); }));
+  ['story', 'texts', 'hear'].forEach(k => (ch[k] || []).forEach(t => { push(k + ' ' + t.id + ' title', t.title); t.paras.forEach((pp, pi) => pp.forEach((s, i) => push(t.id + '.' + pi + '.' + i, s.x))); (t.gloss || []).forEach((g, i) => push(t.id + '.gloss.' + i, g.x)); (t.questions || []).forEach((q, i) => (q.accept || []).forEach(a => push(t.id + '.q' + i, a))); }));
   (ch.dictation || []).forEach(d => d.lines.forEach((s, i) => push(d.id + '.' + i, s.x)));
   (ch.translate || []).forEach(d => d.lines.forEach((s, i) => { push(d.id + '.' + i, s.x); (s.alts || []).forEach(a => push(d.id + '.' + i + '.alt', a)); }));
   (ch.back || []).forEach(d => d.sents.forEach((s, i) => push(d.id + '.' + i, s.x)));
   (ch.scenes || []).forEach(s => s.turns.forEach((t, i) => { push(s.id + '.' + i + '.npc', t.npc); (t.accept || []).forEach(a => push(s.id + '.' + i + '.accept', a)); }));
   (ch.writing || []).forEach(w => push(w.id + '.model', w.model));
+  (ch.talk || []).forEach(k => k.prompts.forEach((q, i) => { push(k.id + '.' + i, q.x); (q.hints || []).forEach(h => push(k.id + '.' + i + '.hint', h)); ['model', 'model2'].forEach(m => (q[m] || []).forEach(x => push(k.id + '.' + i + '.' + m, x.x))); }));
   (ch.test || []).forEach((it, i) => items(it.kind, it, 'test.' + i));
   return out;
 }
