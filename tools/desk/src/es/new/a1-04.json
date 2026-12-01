@@ -1,6 +1,7 @@
 {
  "canDo": [
-  "say what you do for a living and ask someone else"
+  "say what you do for a living and ask someone else",
+  "name the rest of the family: husband and wife, aunts and uncles, cousins, grandchildren, in-laws"
  ],
  "lessons": [
   {
@@ -571,6 +572,559 @@
      "alts": [
       "Yo soy abogado.",
       "Trabajo como abogado."
+     ]
+    }
+   ]
+  },
+  {
+   "after": "nt-familia-a1",
+   "lesson": {
+    "id": "nw-parientes-a1",
+    "title": "More family: husband, aunt, in-laws",
+    "te": "Los parientes",
+    "canDo": "name your husband or wife, aunts, uncles, cousins, grandchildren and in-laws",
+    "intro": "How to talk about the rest of the family and say who is whose.",
+    "words": [
+     {
+      "x": "el esposo / la esposa",
+      "en": "the husband / the wife"
+     },
+     {
+      "x": "el marido",
+      "en": "the husband"
+     },
+     {
+      "x": "el tío / la tía",
+      "en": "the uncle / the aunt"
+     },
+     {
+      "x": "el primo / la prima",
+      "en": "the cousin"
+     },
+     {
+      "x": "el sobrino / la sobrina",
+      "en": "the nephew / the niece"
+     },
+     {
+      "x": "el abuelo / la abuela",
+      "en": "the grandfather / the grandmother"
+     },
+     {
+      "x": "el nieto / la nieta",
+      "en": "the grandson / the granddaughter"
+     },
+     {
+      "x": "los nietos",
+      "en": "the grandchildren"
+     },
+     {
+      "x": "el suegro / la suegra",
+      "en": "the father-in-law / the mother-in-law"
+     },
+     {
+      "x": "los suegros",
+      "en": "the parents-in-law"
+     },
+     {
+      "x": "el cuñado / la cuñada",
+      "en": "the brother-in-law / the sister-in-law"
+     },
+     {
+      "x": "el yerno / la nuera",
+      "en": "the son-in-law / the daughter-in-law"
+     },
+     {
+      "x": "el novio / la novia",
+      "en": "the boyfriend / the girlfriend"
+     },
+     {
+      "x": "el gemelo / la gemela",
+      "en": "the twin"
+     },
+     {
+      "x": "el bebé / la bebé",
+      "en": "the baby"
+     },
+     {
+      "x": "los parientes",
+      "en": "the relatives"
+     },
+     {
+      "x": "de parte de mamá",
+      "en": "on my mother's side"
+     },
+     {
+      "x": "casado con",
+      "en": "married to (said of a man)"
+     },
+     {
+      "x": "casada con",
+      "en": "married to (said of a woman)"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "The family"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>el papá, la mamá</i>: the dad, the mum",
+       "<i>el esposo, la esposa</i>: the husband, the wife",
+       "<i>el tío, la tía</i>: the uncle, the aunt",
+       "<i>el primo, la prima</i>: the cousin",
+       "<i>el sobrino, la sobrina</i>: the nephew, the niece",
+       "<i>el nieto, la nieta</i>: the grandson, the granddaughter",
+       "<i>el suegro, la suegra</i>: the father-in-law, the mother-in-law",
+       "<i>el cuñado, la cuñada</i>: the brother-in-law, the sister-in-law"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Plurals"
+     },
+     {
+      "t": "p",
+      "html": "The masculine plural is used for men only and for men and women together."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>los tíos</i>: the uncles, or the uncles and aunts",
+       "<i>los primos</i>: the cousins",
+       "<i>los nietos</i>: the grandchildren",
+       "<i>los suegros</i>: the parents-in-law"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Who is whose"
+     },
+     {
+      "t": "p",
+      "html": "Spanish has no 's. Use <b>de</b>: the thing or person first, then the owner."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>el hermano de mi papá</i>: my dad's brother",
+       "<i>la esposa de mi hermano</i>: my brother's wife",
+       "<i>Es la hija de mi tía</i>: She's my aunt's daughter"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Married to"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Mi tía está casada con un médico</i>: My aunt is married to a doctor",
+       "<i>Mi primo está casado con Laura</i>: My cousin is married to Laura"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Two people look at a photo"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Ana: ¿Quién es ella? ¿Es tu hermana?",
+        "en": "Ana: Who is she? Is she your sister?"
+       },
+       {
+        "x": "Carlos: No, es mi cuñada, la esposa de mi hermano.",
+        "en": "Carlos: No, she's my sister-in-law, my brother's wife."
+       },
+       {
+        "x": "Ana: ¿Y los niños?",
+        "en": "Ana: And the children?"
+       },
+       {
+        "x": "Carlos: Son mis sobrinos. Tienen cinco y ocho años.",
+        "en": "Carlos: They're my nephew and niece. They're five and eight."
+       },
+       {
+        "x": "Ana: ¿Y el señor del sombrero?",
+        "en": "Ana: And the man in the hat?"
+       },
+       {
+        "x": "Carlos: Es mi tío Pedro, el hermano de mi mamá. No está casado.",
+        "en": "Carlos: That's my uncle Pedro, my mum's brother. He isn't married."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Parientes</i> are relatives. Parents are <i>padres</i> or <i>papás</i>.",
+       "<i>Mi hermano's esposa</i> is wrong: <i>la esposa de mi hermano</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Mi esposo es ingeniero.",
+        "en": "My husband is an engineer."
+       },
+       {
+        "x": "Mi tía vive en Medellín con mis primos.",
+        "en": "My aunt lives in Medellín with my cousins."
+       },
+       {
+        "x": "Tengo tres sobrinos.",
+        "en": "I have three nephews and nieces."
+       },
+       {
+        "x": "Mis suegros tienen una casa grande.",
+        "en": "My parents-in-law have a big house."
+       },
+       {
+        "x": "Mi cuñada es muy simpática.",
+        "en": "My sister-in-law is very nice."
+       },
+       {
+        "x": "Mi abuela tiene diez nietos.",
+        "en": "My grandmother has ten grandchildren."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "husband, wife: esposo, esposa",
+     "my brother's wife: la esposa de mi hermano",
+     "cousins: primos; relatives: parientes",
+     "She's married to Carlos: Está casada con Carlos."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "Who is she?",
+        "options": [
+         "His sister",
+         "His sister-in-law",
+         "His mother-in-law"
+        ],
+        "answer": 1,
+        "x": "Es la esposa de mi hermano.",
+        "why": "La esposa de mi hermano = my brother's wife."
+       },
+       {
+        "q": "How many grandchildren does she have?",
+        "options": [
+         "Ten",
+         "Two",
+         "Twelve"
+        ],
+        "answer": 0,
+        "x": "Mi abuela tiene diez nietos.",
+        "why": "Nietos = grandchildren."
+       },
+       {
+        "q": "What is true of Pedro?",
+        "options": [
+         "He has a wife",
+         "He has a cousin",
+         "He is single"
+        ],
+        "answer": 2,
+        "x": "Mi tío Pedro no está casado.",
+        "why": "No está casado = he isn't married."
+       },
+       {
+        "q": "Who lives in Cali?",
+        "options": [
+         "His parents",
+         "His relatives",
+         "His neighbours"
+        ],
+        "answer": 1,
+        "x": "Mis parientes viven en Cali.",
+        "why": "Parientes = relatives."
+       },
+       {
+        "q": "Who is she?",
+        "options": [
+         "My cousin",
+         "My niece",
+         "My granddaughter"
+        ],
+        "answer": 0,
+        "x": "Es la hija de mi tía.",
+        "why": "Your aunt's daughter is your prima."
+       },
+       {
+        "q": "Who is coming on Sunday?",
+        "options": [
+         "My brothers and sisters",
+         "My aunt and uncle",
+         "My husband's parents"
+        ],
+        "answer": 2,
+        "x": "Mis suegros vienen el domingo.",
+        "why": "Suegros = parents-in-law."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "la tía",
+        "en": "the aunt"
+       },
+       {
+        "x": "el primo",
+        "en": "the cousin"
+       },
+       {
+        "x": "la nieta",
+        "en": "the granddaughter"
+       },
+       {
+        "x": "el suegro",
+        "en": "the father-in-law"
+       },
+       {
+        "x": "la cuñada",
+        "en": "the sister-in-law"
+       },
+       {
+        "x": "el sobrino",
+        "en": "the nephew"
+       },
+       {
+        "x": "el esposo",
+        "en": "the husband"
+       },
+       {
+        "x": "los parientes",
+        "en": "the relatives"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "My husband is an engineer.",
+        "x": "Mi esposo es ingeniero.",
+        "alts": [
+         "Mi marido es ingeniero."
+        ]
+       },
+       {
+        "en": "My aunt lives in Bogotá.",
+        "x": "Mi tía vive en Bogotá.",
+        "alts": [
+         "Mi tía está en Bogotá."
+        ]
+       },
+       {
+        "en": "I have two cousins.",
+        "x": "Tengo dos primos.",
+        "alts": [
+         "Tengo dos primas.",
+         "Yo tengo dos primos.",
+         "Yo tengo dos primas."
+        ]
+       },
+       {
+        "en": "She's my brother's wife.",
+        "x": "Es la esposa de mi hermano.",
+        "alts": [
+         "Ella es la esposa de mi hermano.",
+         "Es la mujer de mi hermano.",
+         "Ella es la mujer de mi hermano."
+        ]
+       },
+       {
+        "en": "My sister is married to a doctor.",
+        "x": "Mi hermana está casada con un médico.",
+        "alts": [
+         "Mi hermana está casada con un doctor.",
+         "Mi hermana está casada con una médica.",
+         "Mi hermana está casada con una doctora.",
+         "Mi hermana es casada con un médico."
+        ]
+       },
+       {
+        "en": "My grandfather has five grandchildren.",
+        "x": "Mi abuelo tiene cinco nietos."
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "My sister-in-law is very nice.",
+        "x": "Mi cuñada es muy simpática.",
+        "chips": [
+         "mi",
+         "cuñada",
+         "es",
+         "muy",
+         "simpática"
+        ]
+       },
+       {
+        "en": "He's my mum's brother.",
+        "x": "Es el hermano de mi mamá.",
+        "chips": [
+         "es",
+         "el",
+         "hermano",
+         "de",
+         "mi",
+         "mamá"
+        ]
+       },
+       {
+        "en": "My cousins live in Medellín.",
+        "x": "Mis primos viven en Medellín.",
+        "chips": [
+         "mis",
+         "primos",
+         "viven",
+         "en",
+         "Medellín"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "Tell someone about three relatives who are not your parents or your brothers and sisters: who they are, one thing about each, and who is married or single.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "tía",
+           "tío",
+           "prim",
+           "sobrin",
+           "suegr",
+           "cuñad",
+           "abuel",
+           "niet",
+           "espos"
+          ],
+          "label": "an aunt, uncle, cousin or in-law"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "es",
+           "tiene",
+           "vive",
+           "trabaja",
+           "son"
+          ],
+          "label": "one thing about each: es, tiene, vive"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "casad",
+           "solter",
+           "espos"
+          ],
+          "label": "married or single: casado, casada, soltero, soltera"
+         }
+        ],
+        "model": "Mi tía Rosa es enfermera y vive en Cali. Está casada con mi tío Juan, que es muy alto. Mi primo Felipe tiene veinte años y no está casado."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "Your father's sister is",
+        "options": [
+         "tu abuela",
+         "tu tía",
+         "tu prima"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"My brother's son\": which one?",
+        "options": [
+         "el hijo de mi hermano",
+         "mi hermano de hijo",
+         "el hijo mi hermano"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "\"She is married to Juan\": which one?",
+        "options": [
+         "Es casada a Juan.",
+         "Está casada de Juan.",
+         "Está casada con Juan."
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "Who has a baby?",
+     "options": [
+      "His cousin",
+      "His sister-in-law",
+      "His daughter-in-law"
+     ],
+     "answer": 2,
+     "x": "Mi nuera tiene un bebé."
+    },
+    {
+     "kind": "choose",
+     "q": "\"My sister's husband\": which one?",
+     "options": [
+      "mi hermana esposo",
+      "el esposo de mi hermana",
+      "el esposo mi hermana"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "type",
+     "en": "My nephew is eight.",
+     "x": "Mi sobrino tiene ocho años.",
+     "alts": [
+      "Mi sobrino tiene ocho."
      ]
     }
    ]

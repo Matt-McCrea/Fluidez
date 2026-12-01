@@ -229,7 +229,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the participle or the sentence",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Ik heb gisteren ___.",
@@ -243,15 +243,15 @@
        "why": "K before -en, so t."
       },
       {
-       "q": "Wij hebben in Deventer ___.",
+       "q": "Where does she live now?",
+       "x": "Clare heeft in Cork gewoond.",
        "options": [
-        "gewoont",
-        "gewoond",
-        "gewoonen",
-        "gewoon"
+        "in Cork",
+        "not said",
+        "in Zwolle"
        ],
        "answer": 1,
-       "why": "N before -en, so d."
+       "why": "heeft gewoond = has lived, or lived: it can be over."
       },
       {
        "q": "Zij heeft de rekening ___.",
@@ -265,26 +265,26 @@
        "why": "No ge with be-."
       },
       {
-       "q": "Hij heeft haar ___.",
+       "q": "Who phoned?",
+       "x": "Hij heeft haar gisteren opgebeld.",
        "options": [
-        "geopgebeld",
-        "opbelt",
-        "gebeld op",
-        "opgebeld"
+        "she did",
+        "nobody",
+        "he did"
        ],
-       "answer": 3,
-       "why": "Op + ge + beld."
+       "answer": 2,
+       "why": "hij heeft opgebeld = he phoned."
       },
       {
-       "q": "Which sentence is right?",
+       "q": "Did they wait?",
+       "x": "Wij hebben niet gewacht.",
        "options": [
-        "Gisteren ik heb gewerkt.",
-        "Ik heb gisteren gewerkt.",
-        "Ik gisteren gewerkt heb.",
-        "Heb ik gisteren gewerkt."
+        "Yes",
+        "No",
+        "Not said"
        ],
        "answer": 1,
-       "why": "Hebben second, participle last."
+       "why": "niet gewacht = did not wait."
       },
       {
        "q": "\"We have travelled a lot\": Wij hebben veel ___. (reizen)",
@@ -477,6 +477,36 @@
         "Cork",
         "gewoond"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What did you do yesterday and last week? Write two things, and one thing you did not do.",
+       "checks": [
+        {
+         "label": "The past",
+         "type": "regex",
+         "pattern": "\\b(heb|hebben)\\b[\\s\\S]*\\bge\\S+|ver\\S+d\\b",
+         "flags": "i"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "gisteren|vorige week|lang geleden",
+         "flags": "i"
+        },
+        {
+         "label": "Not",
+         "type": "regex",
+         "pattern": "\\b(niet|geen)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Gisteren heb ik gewerkt en gekookt. Vorige week heb ik veel geleerd. Ik heb niet geschilderd."
       }
      ]
     }
@@ -688,7 +718,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the participle or the sentence",
+     "title": "Read and pick",
      "items": [
       {
        "q": "\"She has written\": Zij heeft ___. (schrijven)",
@@ -713,15 +743,15 @@
        "why": "Vinden, gevonden."
       },
       {
-       "q": "\"He bought a bike\": Hij heeft een fiets ___. (kopen)",
+       "q": "What did he buy?",
+       "x": "Hij heeft een boek gelezen en een fiets gekocht.",
        "options": [
-        "gekoopt",
-        "gekoopd",
-        "gekocht",
-        "gekopen"
+        "a book",
+        "both",
+        "a bike"
        ],
        "answer": 2,
-       "why": "Kopen, gekocht."
+       "why": "gekocht = bought."
       },
       {
        "q": "Which sentence is right?",
@@ -735,26 +765,26 @@
        "why": "The object goes before the participle."
       },
       {
-       "q": "\"I have read the book\": Ik heb het boek ___.",
+       "q": "Did she see the photo?",
+       "x": "Zij heeft de foto nooit gezien.",
        "options": [
-        "gelees",
-        "geleest",
-        "gelezen",
-        "gelezend"
+        "No",
+        "Yes",
+        "Once before"
        ],
-       "answer": 2,
-       "why": "Lezen, gelezen."
+       "answer": 0,
+       "why": "nooit gezien = never seen."
       },
       {
-       "q": "Wij hebben gisteren veel ___.",
+       "q": "Who wrote?",
+       "x": "Ik heb haar een brief geschreven, maar zij heeft niet geschreven.",
        "options": [
-        "geeten",
-        "gegeten",
-        "gegeet",
-        "geëten"
+        "she did",
+        "I did",
+        "both of us"
        ],
        "answer": 1,
-       "why": "Eten, gegeten."
+       "why": "ik heb geschreven = I wrote."
       }
      ]
     },
@@ -896,6 +926,30 @@
       {
        "x": "gekocht",
        "en": "bought"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What have you read, seen, eaten or bought this week? Is there something you have never seen?",
+       "checks": [
+        {
+         "label": "What you did",
+         "type": "regex",
+         "pattern": "\\b(gezien|gedaan|geschreven|gevonden|gelezen|gegeven|gesproken|gekocht|gegeten|gedronken)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Never, or ever",
+         "type": "regex",
+         "pattern": "nooit|ooit|al eens",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heb een boek gelezen en een fiets gekocht. Ik heb Zutphen nooit gezien."
       }
      ]
     }
@@ -1144,18 +1198,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Hebben or zijn?",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "Ik ___ naar huis gegaan.",
+       "q": "Is he still there?",
+       "x": "Hij is naar huis gegaan.",
        "options": [
-        "ben",
-        "heb",
-        "zijn",
-        "hebben"
+        "No",
+        "Yes",
+        "Not said"
        ],
        "answer": 0,
-       "why": "Gaan takes zijn."
+       "why": "is gegaan = has gone."
       },
       {
        "q": "Wat is er ___?",
@@ -1181,15 +1235,15 @@
        "en": "Lida has moved to Terschelling."
       },
       {
-       "q": "Ik ___ veel gewerkt.",
+       "q": "How was the work?",
+       "x": "Ik heb veel gewerkt, maar het was leuk.",
        "options": [
-        "ben",
-        "was",
-        "is",
-        "heb"
+        "too much",
+        "quiet",
+        "fun"
        ],
-       "answer": 3,
-       "why": "Werken takes hebben."
+       "answer": 2,
+       "why": "leuk = nice, fun."
       },
       {
        "q": "Wij ___ jong.",
@@ -1204,16 +1258,15 @@
        "en": "We were young."
       },
       {
-       "q": "Wij ___ twee kastjes.",
+       "q": "What did they have?",
+       "x": "Wij waren jong en wij hadden geen kinderen.",
        "options": [
-        "waren",
-        "hadden",
-        "had",
-        "was"
+        "no children",
+        "two children",
+        "one child"
        ],
-       "answer": 1,
-       "why": "Wij hadden = we had.",
-       "en": "We had two cupboards."
+       "answer": 0,
+       "why": "geen kinderen = no children."
       }
      ]
     },
@@ -1390,6 +1443,30 @@
         "dan",
         "ik"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Where did you go last weekend or last year? Say how it was.",
+       "checks": [
+        {
+         "label": "Gone, come or stayed",
+         "type": "regex",
+         "pattern": "\\b(ben|zijn)\\b[\\s\\S]*\\b(gegaan|gekomen|gebleven|geweest|vertrokken|gelopen|verhuisd)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "How it was",
+         "type": "regex",
+         "pattern": "\\b(was|waren|had|hadden)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Vorig jaar ben ik naar Zutphen gegaan. Ik ben twee dagen gebleven. Het was mooi."
       }
      ]
     }
@@ -1674,7 +1751,7 @@
      {
       "x": "Meneer Dekker, hoe lang heeft u hier gewerkt?",
       "en": "Mr Dekker, how long did you work here?",
-      "s": "Verteller"
+      "s": "Interviewer"
      },
      {
       "x": "Zestig jaar. Mijn vader had een werkplaats, en ik ben daar begonnen.",
@@ -1686,7 +1763,7 @@
      {
       "x": "Wat heeft u gemaakt?",
       "en": "What did you make?",
-      "s": "Verteller"
+      "s": "Interviewer"
      },
      {
       "x": "Kasten, tafels en stoelen. Ook twee kastjes, een blauw en een groen.",
@@ -1696,7 +1773,7 @@
      {
       "x": "Waarom een zwaan?",
       "en": "Why a swan?",
-      "s": "Verteller"
+      "s": "Interviewer"
      },
      {
       "x": "Ik heb veel zwanen op de rivier gezien. Een zwaan is stil en mooi.",
@@ -1708,7 +1785,7 @@
      {
       "x": "Heeft u kinderen?",
       "en": "Do you have children?",
-      "s": "Verteller"
+      "s": "Interviewer"
      },
      {
       "x": "Nee. Mijn vrouw is jong gestorven. Ik heb altijd gewerkt.",
@@ -2227,20 +2304,17 @@
    "lesson": "a1-09-l1"
   },
   {
-   "en": "She told a story.",
-   "x": "Zij heeft een verhaal verteld.",
-   "alts": [
-    "Ze heeft een verhaal verteld."
-   ],
-   "why": "No ge with ver-.",
+   "en": "He cleaned the kitchen.",
+   "x": "Hij heeft de keuken schoongemaakt.",
+   "why": "Schoonmaken splits: schoongemaakt, at the end.",
    "kind": "order",
    "lesson": "a1-09-l1",
    "chips": [
-    "zij",
+    "hij",
     "heeft",
-    "een",
-    "verhaal",
-    "verteld"
+    "de",
+    "keuken",
+    "schoongemaakt"
    ]
   },
   {
@@ -2258,9 +2332,9 @@
   },
   {
    "kind": "gap",
-   "q": "Ik heb haar nooit een brief ___.",
+   "q": "Hij heeft gisteren een brief ___. (schrijven)",
    "x": "geschreven",
-   "en": "I never wrote her a letter.",
+   "en": "He wrote a letter yesterday.",
    "why": "Schrijven gives geschreven.",
    "lesson": "a1-09-l2"
   },
@@ -2280,11 +2354,14 @@
   },
   {
    "kind": "type",
-   "en": "Have you ever seen Zutphen? (to a friend)",
-   "x": "Heb je Zutphen ooit gezien?",
+   "en": "Have you ever seen the sea? (to a friend)",
+   "x": "Heb je de zee ooit gezien?",
    "alts": [
-    "Heb jij Zutphen ooit gezien?",
-    "Heb je ooit Zutphen gezien?"
+    "Heb jij de zee ooit gezien?",
+    "Heb je ooit de zee gezien?",
+    "Heb jij ooit de zee gezien?",
+    "Heb je weleens de zee gezien?",
+    "Heb je de zee weleens gezien?"
    ],
    "why": "Ooit is used in questions.",
    "lesson": "a1-09-l2"
@@ -2312,10 +2389,10 @@
   },
   {
    "kind": "gap",
-   "q": "Wat ___ er gebeurd?",
-   "x": "is",
-   "en": "What happened?",
-   "why": "Gebeuren takes zijn.",
+   "q": "Hoe laat ___ jij thuisgekomen?",
+   "x": "ben",
+   "en": "What time did you come home?",
+   "why": "Thuiskomen takes zijn: ben jij.",
    "lesson": "a1-09-l3"
   },
   {
@@ -2330,24 +2407,19 @@
   },
   {
    "kind": "order",
-   "en": "We were in Zutphen yesterday.",
-   "x": "Wij zijn gisteren in Zutphen geweest.",
+   "en": "Samir was in Zwolle last week.",
+   "x": "Samir is vorige week in Zwolle geweest.",
    "lesson": "a1-09-l3",
    "alts": [
-    "Gisteren zijn wij in Zutphen geweest.",
-    "We zijn gisteren in Zutphen geweest.",
-    "Gisteren zijn we in Zutphen geweest.",
-    "Wij waren gisteren in Zutphen.",
-    "We waren gisteren in Zutphen.",
-    "Gisteren waren wij in Zutphen.",
-    "Gisteren waren we in Zutphen."
+    "Vorige week is Samir in Zwolle geweest."
    ],
    "chips": [
-    "wij",
-    "zijn",
-    "gisteren",
+    "Samir",
+    "is",
+    "vorige",
+    "week",
     "in",
-    "Zutphen",
+    "Zwolle",
     "geweest"
    ]
   },
@@ -2366,9 +2438,9 @@
    "en": "I have walked a lot."
   },
   {
-   "q": "Het huis ___ groot.",
+   "q": "De keuken ___ heel oud.",
    "x": "was",
-   "en": "The house was big.",
+   "en": "The kitchen was very old.",
    "why": "Was = was.",
    "kind": "gap",
    "lesson": "a1-09-l3"

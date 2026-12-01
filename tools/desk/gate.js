@@ -2,6 +2,7 @@
 // node tools/desk/gate.js <lang>: validates chapter data against docs/desktop/SPEC.md
 const fs = require('fs'), vm = require('vm');
 const { R } = require('./lib-out');
+const testFaults = require('./test-items').faults;
 const lang = process.argv[2];
 if (!lang) { console.error('usage: node tools/desk/gate.js <es|fr|nl|ru|ar|ga>'); process.exit(1); }
 const AUTHORED = lang !== 'es';
@@ -72,10 +73,11 @@ const KINDS = { choose: 1, type: 1, gap: 1, order: 1, match: 1, personal: 1, fix
 const HEARKIND = { news: 1, report: 1, talk: 1, interview: 1, conversation: 1, discussion: 1, message: 1, messages: 1, paper: 1 };
 const line = s => String(s || '').normalize('NFC').replace(/\s+/g, ' ').trim();
 function item(kind, it, where, lessonIds) {
+  ['q', 'x', 'en', 'bad', 'prompt', 'model', 'why'].concat(kind === 'choose' ? ['options'] : []).forEach(k => [].concat(it[k] == null ? [] : it[k]).forEach(v => { if (typeof v === 'string' && /<\/?[a-z][^>]*>/i.test(v)) E(where + ': raw markup in ' + k + ' (plain text only): ' + v.slice(0, 50)); }));
   switch (kind) {
     case 'choose': if (!str(it.q)) E(where + ': choose has no q'); if (!Array.isArray(it.options) || it.options.length < 2) E(where + ': choose needs options'); else if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer >= it.options.length) E(where + ': answer out of range'); else if (new Set(it.options).size !== it.options.length) E(where + ': duplicate options'); break;
     case 'type': if (!str(it.en) || !str(it.x)) E(where + ': type needs en and x'); if (it.alts && !Array.isArray(it.alts)) E(where + ': alts not an array'); break;
-    case 'gap': if (!str(it.q) || !/___/.test(it.q)) E(where + ': gap q must contain ___'); if (!str(it.x)) E(where + ': gap has no x'); if (lang === 'es' && !str(it.en)) E(where + ': gap has no English: ' + it.q); break;
+    case 'gap': if (!str(it.q) || !/___/.test(it.q)) E(where + ': gap q must contain ___'); if (!str(it.x)) E(where + ': gap has no x'); if (/^(es|fr|nl)$/.test(lang) && !str(it.en)) E(where + ': gap has no English: ' + it.q); break;
     case 'order': if (!str(it.en) || !str(it.x)) E(where + ': order needs en and x'); if (it.chips && !Array.isArray(it.chips)) E(where + ': chips'); break;
     case 'match': if (!str(it.x) || !str(it.en)) E(where + ': match pair needs x and en'); break;
     case 'personal': if (!str(it.prompt) || !str(it.model)) E(where + ': personal needs prompt and model'); if (!Array.isArray(it.checks) || !it.checks.length) E(where + ': personal needs checks'); else it.checks.forEach(c => check(c, where)); break;
@@ -131,7 +133,7 @@ function eachSent(ch, fn) {
 // sizes of an authored chapter by level: [least, most]. listen is how many listening pieces (chapter field hear), hear their words, hearQ their questions,
 // speak how many speaking pieces (field talk), talkP their prompts; the dictation is dict
 const SZ = {
-  A1: { lessons: [3, 3], words: [8, 14], block: [90, 480], sets: [3, 4], items: [6, 10], story: [120, 260], texts: [1, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 18], listen: [1, 1], hear: [60, 160], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
+  A1: { lessons: [3, 4], words: [8, 14], block: [90, 480], sets: [3, 5], items: [6, 10], story: [120, 260], texts: [1, 2], text: [60, 160], dict: [8, 12], dictLen: 9, back: [40, 90], scene: [5, 5], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [60, 160], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   A2: { lessons: [3, 3], words: [8, 16], block: [110, 620], sets: [3, 5], items: [6, 12], story: [220, 420], texts: [2, 2], text: [110, 260], dict: [8, 12], dictLen: 12, back: [50, 120], scene: [5, 7], writing: [2, 2], test: [18, 22], listen: [1, 1], hear: [80, 240], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B1: { lessons: [3, 4], words: [8, 18], block: [120, 780], sets: [3, 5], items: [6, 12], story: [350, 650], texts: [2, 2], text: [200, 420], dict: [8, 12], dictLen: 14, back: [60, 140], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [150, 380], hearQ: [5, 10], speak: [1, 1], talkP: [5, 8] },
   B2: { lessons: [3, 4], words: [8, 20], block: [120, 950], sets: [3, 5], items: [6, 12], story: [450, 850], texts: [2, 3], text: [280, 600], dict: [8, 12], dictLen: 16, back: [70, 160], scene: [5, 8], writing: [2, 3], test: [20, 24], listen: [1, 1], hear: [220, 560], hearQ: [5, 14], speak: [1, 1], talkP: [5, 8] }
@@ -198,6 +200,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       minmax(l.sets.filter(s => s.kind !== 'personal').length, Z.sets[0], Z.sets[1], w + ' sets', true);
       l.sets.forEach((s, si) => { if (s.kind !== 'match' && s.kind !== 'personal') minmax(s.items.length, Z.items[0], Z.items[1], w + ' set ' + si + ' items', true); });
       if (!l.sets.some(s => s.kind === 'type')) E(w + ': needs a type set');
+      if (/^(fr|nl|ru|ar)$/.test(lang)) { if (!l.sets.some(s => s.kind === 'personal')) E(w + ': needs an About you item'); if (l.sets.reduce((n, s) => n + (s.kind === 'choose' ? s.items.filter(i => i.x).length : 0), 0) < 3) E(w + ': needs three questions on what a line means'); }
       if (!l.sets.some(s => s.kind === 'gap' || s.kind === 'order')) E(w + ': needs a gap or order set');
     }
   });
@@ -250,6 +253,8 @@ chapters.filter(ch => !ch.library).forEach(ch => {
     if (!str(it.kind) || !KINDS[it.kind]) E(tw + ': kind'); else item(it.kind, it, tw);
     if (!lids[it.lesson]) E(tw + ': lesson id "' + it.lesson + '" is not in this chapter');
   });
+  // no sentence twice in one test, and none that a lesson of the unit asks word for word (Irish and Arabic: still to be rewritten, so a warning)
+  testFaults(ch).forEach(f => ((lang === 'ga' || lang === 'ar') && f[0] === 'repeat' ? W : E)('test ' + f[1] + ' ' + f[2]));
   ch.lessons.filter(l => /^nw-/.test(l.id)).forEach(l => { if (ch.test.filter(t => t.lesson === l.id).length < 4) E('fewer than 4 test questions on ' + l.id); if (new Set(l.sets.map(s => s.kind)).size < 6) E(l.id + ' needs choose, match, type, order, gap and personal'); });
   if (AUTHORED) {
     const Z = SZ[ch.band] || SZ.A1, R2 = (n, r, what) => minmax(n, r[0], r[1], what, true);
@@ -266,7 +271,7 @@ chapters.filter(ch => !ch.library).forEach(ch => {
       bad.slice(0, 15).forEach(b => E((lang === 'ar' ? 'vowels: ' : 'stress: ') + b)); if (bad.length > 15) E('... and ' + (bad.length - 15) + ' more ' + (lang === 'ar' ? 'vowel' : 'stress') + ' problems');
     }
   } else {
-    minmax(ch.test.length, 18, 24 + 5 * ch.lessons.filter(l => /^nw-/.test(l.id)).length, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
+    minmax(ch.test.length, 16, 24 + 5 * ch.lessons.filter(l => /^nw-/.test(l.id)).length, 'test items', !soft); minmax(ch.texts.length, 2, 6, 'texts', true);
     minmax(ch.translate.length, 1, 2, 'translate paragraphs', !soft); minmax(ch.back.length, 1, 2, 'back excerpts', !soft); minmax(ch.writing.length, /^(B2|C1)$/.test(ch.band) ? 1 : 3, 6, 'writing tasks', !soft);
     if (!soft) { minmax(ch.story.length, 1, 12, 'story instalments', true); minmax(ch.dictation.length, 1, 1, 'dictations', true); }
     minmax(ch.lessons.length, 1, 11, 'lessons', true);

@@ -32,7 +32,7 @@
   var SMALL_ACC = 'él tú mí sí más qué quién quiénes cuál cuáles cuánto cuánta cuántos cuántas cuándo dónde adónde cómo también tampoco así aún sólo allá acá allí ahí aquí está están estás estáis será habrá más adiós'.split(' ');
 
   var NO_EL_FEM = 'agua águila alma arma área aula hacha hambre ala asma hada ancla arpa ave aya alba ansia águila haba'.split(' ');
-  var DUAL = 'jurado juez fiscal auxiliar extra fa tranvía gestión capital guía policía orden frente cura corte coma parte radio mar final margen moral editorial terminal cometa pendiente cólera vocal trompeta cámara mañana pavo clave cólera lente puente doctor cabo cuenta'.split(' ');
+  var DUAL = 'jurado juez fiscal auxiliar extra fa tranvía gestión capital guía policía orden frente cura corte coma parte radio mar final margen moral editorial terminal cometa pendiente cólera vocal trompeta cámara mañana pavo clave cólera lente puente bebé pijama cava gallina poeta culpable doctor cabo cuenta'.split(' ');
   var INVAR_NOUN = /(s|x)$/;
   var COLLECTIVE = 'gente familia policía mayoría mitad grupo gente multitud equipo pareja población clase'.split(' ');
   var PERSON_END = /(nte|ista)s?$/;
@@ -71,6 +71,15 @@
   var DET_PLUR = { los: 1, las: 1, unos: 1, unas: 1, mis: 1, tus: 1, sus: 1, nuestros: 1, nuestras: 1 };
   var DET_SING = { el: 1, la: 1, un: 1, una: 1, mi: 1, tu: 1, su: 1, nuestro: 1, nuestra: 1 };
   var DETS = { el: ['m', 's'], la: ['f', 's'], los: ['m', 'p'], las: ['f', 'p'], un: ['m', 's'], una: ['f', 's'], unos: ['m', 'p'], unas: ['f', 'p'] };
+  var DETS2 = {}; 'mucho poco otro este ese aquel algún ningún nuestro demasiado tanto cuánto'.split(' ').forEach(function (d) {
+    var b = /^(?:est|es)e$/.test(d) ? d.slice(0, -1) : d === 'aquel' ? 'aquell' : /ún$/.test(d) ? d.slice(0, -2) + 'un' : d.slice(0, -1);
+    DETS2[d] = ['m', 's']; DETS2[b + 'a'] = ['f', 's']; DETS2[b + 'os'] = ['m', 'p']; DETS2[b + 'as'] = ['f', 'p'];
+  });
+  DETS2.varios = ['m', 'p']; DETS2.varias = ['f', 'p'];
+  var HE_VERB = /^(?:trabaja|vive|quiere|tiene|habla|estudia|dice|sabe|puede|viene|va|lee|escribe|compra|hace|conoce|necesita|piensa|cree|juega|duerme|llega|sale|come|está|es|fue|era|estaba|tenía|quería|vivía|trabajaba|dijo|hizo|llegó|salió|compró|comió|trabajó|vivió|llamó|quiso|pudo|tuvo|murió|nació)$/;
+  var SHADE = /^(?:oscuro|claro|marino|perla|oliva|botella|hueso|cielo|pastel|fuerte|vivo|menta|limón|turquesa|eléctrico|brillante|pálido|intenso|encendido|apagado)$/;
+  var COLOUR = /^(?:blanco|azul|verde|rojo|gris|negro|amarillo|marrón|rosa|café)$/;
+  var NOUN_INVAR = /(?:is|us|as)$(?<!(?:c|t|r|n|s|m|l|d|j|g|v|b|p|ñ|z|i|u|e)as$)|(?:sis|tis|lunes|martes|miércoles|jueves|viernes|virus|paraguas|cumpleaños|país|mes|interés|inglés|francés|autobús|gafas|tesis|crisis|análisis|paréntesis|oasis|lavaplatos|abrelatas|sacacorchos|rascacielos|portaviones|salvavidas|guardaespaldas|parabrisas|paracaídas|tocadiscos|lavamanos|pasamanos|microondas|limpiaparabrisas)$/, WORDS_S = setOf('antes después más menos tres seis dos adiós entonces lejos apenas quizás además jamás atrás detrás través gris feliz compás estrés bus gas dios tos autobuses sus mis tus los las nos les tenis jeans'.split(' '));
   var ART_AMBIG_PRON = { la: 1, los: 1, las: 1 };
 
   function deacc(s) { return String(s).normalize('NFD').replace(/[̀-̂̄-ͯ]/g, '').normalize('NFC'); }   // keeps the tilde on n (U+0303)
@@ -106,6 +115,7 @@
   function build() {
     if (built) return; built = true;
     SMALL.forEach(addWord); SMALL_ACC.forEach(addWord);
+    'zetas lijar lijamos lijado halar potrero comparsa chicha botar botado botada botamos gravar cepas ladea distar caldos calar pardos morral canon expires'.split(' ').forEach(addWord);
     SMALL.concat(SMALL_ACC).forEach(function (w) { NONVERB[lc(w)] = 1; });
     /* verb forms */
     (window.VERBS || []).forEach(function (v) {
@@ -116,7 +126,7 @@
       if (g) addForm(g, 'gerundio', '', inf);
       if (p && !/\s/.test(p)) { addForm(p, 'participio', 'ms', inf); if (/o$/.test(p)) { var b = p.slice(0, -1); addForm(b + 'a', 'participio', 'fs', inf); addForm(b + 'os', 'participio', 'mp', inf); addForm(b + 'as', 'participio', 'fp', inf); } }
       E.TENSES.forEach(function (t) {
-        if (t.group === 'compound') return;
+        if (t.group === 'compound' || /^(?:perfecto|plusc|futperf|condperf|perfsubj|pluscsubj)$/.test(t.key)) return;
         var forms, persons;
         try { forms = E.conjugate(v, t.key); persons = E.personsFor(t.key); } catch (e) { return; }
         (forms || []).forEach(function (f, i) {
@@ -150,6 +160,8 @@
       else if (/^(el|la)\s+\p{L}+$/u.test(lc(es))) { /* handled above */ }
     });
     (window.VOCAB_ADJECTIVES || []).forEach(function (s) { var m = /^(?:el|la)\s+(\p{L}+)$/u.exec(lc(s)); if (m) addAdj(m[1]); });
+    MORE_M.forEach(function (x) { if (!NOUN[x]) { addWord(x); putNoun(x, 'm', 's', false); plurals(x).forEach(function (pl) { addWord(pl); putNoun(pl, 'm', 'p', false); }); } });
+    MORE_F.forEach(function (x) { if (!NOUN[x]) { addWord(x); putNoun(x, 'f', 's', false); plurals(x).forEach(function (pl) { addWord(pl); putNoun(pl, 'f', 'p', false); }); } });
     /* widen the trusted word list */
     function soft(w) { w = lc(w); if (!w || !/^[\p{L}]+$/u.test(w)) return; var o = FOLD[fold(w)]; if (o) { for (var k in o) if (k !== w) return; } addWord(w); }
     function eat(list) { (list || []).forEach(function (e) { String((e && (e.es || e)) || '').split(/[\s/,()¿?¡!.]+/).forEach(soft); }); }
@@ -159,6 +171,17 @@
     Object.keys(ADJ).forEach(function (k) { addWord(k); });
     Object.keys(NOUN).forEach(function (k) { addWord(k); });
   }
+  /* hací, podo, ponimos: an irregular verb with the regular endings; only spellings that are no Spanish word */
+  var REGULAR = null;
+  function regularised(w) {
+    if (!REGULAR) {
+      REGULAR = Object.create(null);
+      (window.VERBS || []).forEach(function (v) { if (/se$/.test(v.inf)) return; ['presente', 'preterito', 'futuro', 'condicional', 'presubj'].forEach(function (t) { var f, g; try { f = E.conjugate(v, t); g = E.conjugate({ inf: v.inf, en: v.en }, t); } catch (e) { return; } g.forEach(function (x, i) { if (x && f[i] && deacc(x) !== deacc(f[i]) && /^[\p{L}]+$/u.test(x) && !/[óé]n$/.test(x)) REGULAR[x] = v.inf; }); }); });
+    }
+    return !FORMS[w] && !WORDS[w] && !NOUN[w] && !ADJ[w] && !FREQ[w] && REGULAR[w] || '';
+  }
+  var MORE_M = 'error idioma mensaje correo problema consejo edificio barrio apartamento negocio proyecto informe documento contrato formulario servicio producto precio resultado motivo peligro miedo silencio ruido cuaderno lápiz bolígrafo libro periódico artículo capítulo ejercicio examen curso idioma viaje paseo regalo favor plan sueño recuerdo momento lugar sitio pueblo país mundo parque museo hotel restaurante mercado supermercado almacén banco aeropuerto vestido zapato pantalón abrigo sombrero cuchillo plato vaso tenedor mueble espejo balcón jardín árbol río mar lago bosque cerro cuerpo brazo pie ojo dedo pelo estómago corazón dolor jarabe médico hospital equipo partido juego deporte concierto baile teléfono celular computador programa archivo aparato carro bus avión barco camión tiquete pasaje'.split(' '),
+    MORE_F = 'persona cosa idea noticia palabra frase pregunta respuesta historia carta reunión fiesta cita clase escuela universidad oficina empresa tienda casa cocina sala habitación ventana puerta pared mesa silla cama lámpara nevera llave ropa camisa camiseta falda chaqueta bolsa maleta cartera comida sopa carne fruta verdura ensalada leche cerveza botella taza cuchara cabeza mano pierna espalda boca nariz cara enfermedad gripa medicina pastilla ciudad calle plaza playa montaña isla iglesia película canción música guitarra foto cámara televisión pantalla red computadora aplicación contraseña tarjeta cuenta deuda plata moneda decisión opinión razón situación información educación experiencia oportunidad solución relación conversación dirección distancia semana tarde noche vez hora edad vida muerte salud suerte verdad mentira libertad seguridad felicidad tristeza alegría lluvia nieve tormenta nube flor planta'.split(' ');
   var PERSON_CATS = { people: 1, professions: 1, career: 1, relationships: 1, relaciones: 1 };
   function putNoun(w, g, n, person) {
     if (SMALLSET[w] || ADJNOUN[w]) return;
@@ -166,7 +189,7 @@
     if (o) { if (o.g !== g) o.g = null; if (o.n !== n) o.n = null; if (person) o.person = true; return; }
     var sing = w.replace(/(ces)$/, 'z').replace(/(es)$/, '').replace(/s$/, '');
     var amb = P_NOUN_DUAL[w] || P_NOUN_DUAL[sing] || P_NOUN_DUAL[w.replace(/s$/, '')] || PERSON_END.test(w) || P_PERSON[w] || P_PERSON[sing] || (g === 'm' && /(ción|sión|xión|dad|tad|tud|umbre)(es)?$/.test(w));
-    NOUN[w] = { g: amb ? null : g, n: INVAR_NOUN.test(w) ? null : n, person: !!(person || PERSON_ISH.test(w)) };
+    NOUN[w] = { g: amb ? null : g, n: n === 'p' ? 'p' : INVAR_NOUN.test(w) ? null : n, person: !!(person || PERSON_ISH.test(w)) };
   }
   function putAdj(w, g, n) { var o = ADJ[w]; if (o) { if (o.g !== g) o.g = null; if (o.n !== n) o.n = null; } else ADJ[w] = { g: g, n: n }; }
   function addAdj(w) {
@@ -312,6 +335,11 @@
       var w = t.lw;
       var nextAdj = n1 && n1.adj && !isName(n1);
 
+      /* 1b. el trabaja: él */
+      if (w === 'el' && !t.allcap && n1 && n1.adj && !isName(n1) && (!p1 || !t.adj || /^(?:y|pero|que|porque|cuando|si|entonces)$/.test(p1.lw))) {
+        var ke = i + 1; while (T[ke] && T[ke].adj && ke < i + 3 && /^(?:no|me|te|se|le|les|nos|ya|siempre|nunca|también)$/.test(T[ke].lw)) ke++;
+        var ve = T[ke]; if (ve && ve.adj && HE_VERB.test(ve.lw)) add(t.s, t.e, 'If this means "he", does it need an accent? Look again.');
+      }
       /* 2. double article / contractions / muy mucho */
       if (nextAdj && /^(el|la|los|las|un|una|unos|unas)$/.test(w) && n1.lw === w) add(t.s, n1.e, 'Two articles in a row. Did you mean just one? Look again.');
       else if (nextAdj && (w === 'de' || w === 'a') && n1.w === 'el' && !(n2 && n2.cap && n2.adj)) add(t.s, n1.e, 'Here "' + w + ' el" joins into "' + (w === 'de' ? 'del' : 'al') + '". Look again.');
@@ -325,13 +353,21 @@
         if (nn && !(/^(lo|la|los|las)$/.test(w) && /ía$/.test(n1.lw) && d[1] !== nn.n) && !ADJ[n1.lw] && !(ART_AMBIG_PRON[w] && FORMS[n1.lw])) {
           var stressed = P_NOEL[n1.lw] && nn.n === 's';
           var wrongG = !stressed && !nn.person && nn.g && d[0] !== nn.g;
-          var wrongN = nn.n && d[1] !== nn.n;
+          var wrongN = nn.n && d[1] !== nn.n && !(/^un/.test(w) && p1 && t.adj && p1.lw === 'y');
           if (wrongG && wrongN) add(t.s, n1.e, '"' + t.w + ' ' + n1.w + '" does not match in gender and number. Which article does "' + n1.w + '" take? Look again.');
           else if (wrongG) add(t.s, n1.e, 'Does "' + t.w + '" match the gender of "' + n1.w + '"? Look again.');
           else if (wrongN) add(t.s, n1.e, 'Does "' + t.w + '" match the number of "' + n1.w + '" (one or many)? Look again.');
         }
       }
 
+      /* 3a. mucho, otro, este and the like with noun */
+      if (DETS2[w] && nextAdj && !DETS[w]) {
+        var nq = NOUN[n1.lw], dq = DETS2[w];
+        if (nq && n1.lw !== 'azúcar' && !(/^(?:poc|much|tant)/.test(w) && /ic[oa]s?$/.test(n1.lw)) && !(FORMS[n1.lw] && !(/^(?:algun|vari|much|otr|poc|ningun)[oa]s$/.test(w) && FORMS[n1.lw].every(function (x) { return x[0] === 'participio'; }))) && !ADJ[n1.lw] && !nq.person && !P_TIME[n1.lw] && !NONVERB[n1.lw]) {
+          if (nq.g && dq[0] !== nq.g) add(t.s, n1.e, 'Does "' + t.w + '" match the gender of "' + n1.w + '"? Look again.');
+          else if (nq.n && dq[1] !== nq.n) add(t.s, n1.e, 'Does "' + t.w + '" match the number of "' + n1.w + '" (one or many)? Look again.');
+        }
+      }
       /* 3b. article with a noun missing its accent: "una cafe" (café is masculine) */
       if (DETS[w] && nextAdj && !NOUN[n1.lw] && !known(n1.lw) && !ADJ[n1.lw]) {
         var ac = accentCandidates(n1.lw);
@@ -342,7 +378,7 @@
       }
 
       /* 4. noun + adjective agreement */
-      if (nextAdj && NOUN[w] && ADJ[n1.lw] && !NOUN[n1.lw] && !FORMS[n1.lw] && !P_TIME[w] && !P_SKIPN[w] && !P_ADVADJ[n1.lw] && !participial(w)) {
+      if (nextAdj && NOUN[w] && ADJ[n1.lw] && !NOUN[n1.lw] && !FORMS[n1.lw] && !P_TIME[w] && !P_SKIPN[w] && !P_ADVADJ[n1.lw] && !participial(w) && !(COLOUR.test(n1.lw) && n2 && n2.adj && SHADE.test(n2.lw))) {
         var nn2 = NOUN[w], aa = ADJ[n1.lw], bad = null;
         // not when the noun hangs off a preposition (the adjective may belong to an earlier noun) or is part of a list
         var prepNear = false, conj = false;
@@ -355,6 +391,13 @@
         // the noun must be the head of its phrase, not a predicate after "es" etc.
         if (bad) add(t.s, n1.e, 'Does "' + n1.w + '" match the ' + bad + ' of "' + t.w + '"? Look again.');
       }
+
+      /* 4b. una persona muy simpático, el libros */
+      if (NOUN[w] && nextAdj && /^(?:muy|más|tan|bastante)$/.test(n1.lw) && n2 && n2.adj && ADJ[n2.lw] && !NOUN[n2.lw] && !FORMS[n2.lw] && !P_TIME[w] && !P_ADVADJ[n2.lw] && p1 && t.adj && /^(?:un|una|unos|unas)$/.test(p1.lw)) {
+        var gd = /s$/.test(p1.lw) ? 'p' : 's', gg = /^una/.test(p1.lw) && !P_NOEL[w] ? 'f' : 'm', a4 = ADJ[n2.lw];
+        if ((a4.g && a4.g !== gg && !P_NOEL[w]) || (a4.n && a4.n !== gd)) add(n2.s, n2.e, 'Does "' + n2.w + '" match "' + p1.w + ' ' + t.w + '"? Look again.');
+      }
+      if (/^(?:el|un|una)$/.test(w) && nextAdj && !(p1 && t.adj && p1.lw === 'y') && !NOUN_INVAR.test(n1.lw) && pluralNoun(n1.lw) && !WORDS_S[n1.lw] && !(FORMS[n1.lw] && w === 'el' && FORMS[n1.lw].some(function (r) { return r[1] === 'tú'; }))) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
 
       /* 5. subject pronoun + verb person */
       var pg = pronounGroup(w, t.w);
@@ -411,13 +454,28 @@
         else if (w === 'ojalá') { vi = (n1 && n1.adj && n1.lw === 'que') ? i + 2 : i + 1; }
         else if (w === 'para' && n1 && n1.adj && n1.lw === 'que') { vi = i + 2; if (sentenceHas(text, t.s, /[¿?]/)) vi = -1; }
         else if (w === 'no' && n1 && n1.adj && NOCREO[n1.lw] && n2 && n2.adj && n2.lw === 'que') vi = sentenceHas(text, t.s, /[¿?]/) ? -1 : i + 3;
+        else if (/^(?:dudo|dudas|duda|dudamos|dudan)$/.test(w) && !(p1 && (DETS[p1.lw] || p1.lw === 'no' || p1.lw === 'sin')) && n1 && n1.adj && (n1.lw === 'que' || n1.lw === 'mucho' && n2 && n2.lw === 'que')) vi = n1.lw === 'que' ? i + 2 : i + 3;
+        else if (/^(?:alegro|alegra|alegramos|molesta|encanta|gusta|gustaría|encantaría|sorprende|enoja|entristece|preocupa|fastidia|duele|importa)$/.test(w) && p1 && t.adj && /^(?:me|te|le|nos|les)$/.test(p1.lw) && n1 && n1.adj) { var m7 = n1.lw === 'mucho' ? i + 2 : i + 1; if (T[m7] && T[m7].lw === 'de') m7++; if (T[m7] && T[m7].adj && T[m7].lw === 'que') vi = m7 + 1; }
+        else if (/^(?:pena|tristeza|rabia|miedo|lástima|risa|gusto)$/.test(w) && p1 && /^(?:da|dio|daba)$/.test(p1.lw) && n1 && n1.adj && n1.lw === 'que') vi = i + 2;
+        else if (w === 'antes' && n1 && n1.adj && n1.lw === 'que' && n2 && n2.adj && (FORMS[n2.lw] || DETS[n2.lw])) vi = i + 2;
+        else if (/^(?:busco|buscamos|buscan|necesito|necesitamos|quiero|queremos)$/.test(w) && n1 && n1.adj) { var k8 = n1.lw === 'a' ? i + 2 : i + 1; if (T[k8] && T[k8].lw === 'alguien' && T[k8 + 1] && T[k8 + 1].lw === 'que') vi = k8 + 2; }
+        else if (w === 'con' && p1 && /^(?:basta|bastaba)$/.test(p1.lw) && n1 && n1.lw === 'que') vi = i + 2;
+        else if (/^(?:pidió|pidieron|pedí|pedimos|recomiendo|recomienda|recomendó|aconsejo|aconsejó|prohibió)$/.test(w) && n1 && n1.adj && n1.lw === 'que') { vi = i + 2; }
+        else if (w === 'nadie' && n1 && n1.adj && n1.lw === 'que' && p1 && /^(?:hay|conozco|conoce|conocemos|encuentro|encontré|había|a)$/.test(p1.lw) && clauseHas(T, i, text, /^no$/) && !clauseHas(T, i, text, /^(?:digas|diga|cuentes|cuente|dije|dijo|dices|digo)$/)) vi = i + 2;
         else if ((w === 'antes' || w === 'sin') && ((n1 && n1.adj && n1.lw === 'que' && w === 'sin') || (w === 'antes' && n1 && n1.lw === 'de' && n2 && n2.lw === 'que'))) { vi = w === 'sin' ? i + 2 : i + 3; }
         if (vi < 0) return;
         // optional subject pronoun / negation / clitics before the verb
         var j = vi, skipped = 0;
         while (T[j] && T[j - 1] && T[j].adj && skipped < 3 && (CLITIC[T[j].lw] || ADVSKIP[T[j].lw] || pronounGroup(T[j].lw, T[j].w))) { j++; skipped++; }
+        // the subject before the verb: Ana, el presupuesto, los vecinos del barrio
+        if (T[j] && T[j].adj) {
+          if (isName(T[j])) { while (T[j] && T[j].adj && isName(T[j])) j++; }
+          else if (/^(?:el|la|los|las|mi|mis|tu|tus|su|sus|nuestro|nuestra|este|esta|ese|esa|un|una)$/.test(T[j].lw) && T[j + 1] && T[j + 1].adj && (NOUN[T[j + 1].lw] || P_COLL[T[j + 1].lw]) && !(ART_AMBIG_PRON[T[j].lw] && FORMS[T[j + 1].lw])) { j += 2; if (T[j] && T[j].adj && ADJ[T[j].lw] && !FORMS[T[j].lw]) j++; }
+          while (T[j] && T[j].adj && (CLITIC[T[j].lw] || ADVSKIP[T[j].lw])) j++;
+        }
         var v = T[j]; if (!v || !v.adj || isName(v)) return;
-        if (!FORMS[v.lw] || NONVERB[v.lw] || NOUN[v.lw] || ADJ[v.lw]) return;
+        if (/^(?:está|estás|están)$/.test(v.lw)) { add(v.s, v.e, 'After "' + triggerText(T, i, vi) + '" Spanish usually wants the subjunctive. Is "' + v.w + '" the right form? Look again.'); return; }
+        if (!FORMS[v.lw] || NONVERB[v.lw] || ((NOUN[v.lw] || ADJ[v.lw]) && !(T[j - 1] && T[j - 1].adj && j > vi && (/^(?:me|te|se|le|les|nos|no)$/.test(T[j - 1].lw) || pronounGroup(T[j - 1].lw, T[j - 1].w))))) return;
         if (!isIndOnly(v.lw)) return;
         var rd = FORMS[v.lw];
         if (rd.some(function (r) { return r[0] === 'participio' || r[0] === 'gerundio'; })) return;
@@ -432,8 +490,9 @@
       /* 7c. a regular participle where the verb has an irregular one: rompido, escribido */
       if (BAD_PART.test(w) && !FORMS[w]) add(t.s, t.e, 'The -ido form of this verb is irregular. Is "' + t.w + '" right? Look again.');
       else if (w === 'decido' && p1 && t.adj && (HABER_SURE[p1.lw] || HABER_ALSO[p1.lw])) add(p1.s, t.e, 'The participle of "decir" is irregular. Is "' + t.w + '" right? Look again.');
+      if (regularised(w) && !t.allcap) { add(t.s, t.e, 'This verb (' + regularised(w) + ') is irregular here. Is "' + t.w + '" right? Look again.'); continue; }
       /* 7d. mi amigos, mis amigo */
-      if (/^(?:mi|tu|su)$/.test(w) && nextAdj && pluralNoun(n1.lw) && (w !== 'tu' || !FORMS[n1.lw]) && !(w === 'mi' && p1 && t.adj && PREP[p1.lw])) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
+      if (/^(?:mi|tu|su)$/.test(w) && nextAdj && pluralNoun(n1.lw) && (w !== 'tu' || !FORMS[n1.lw]) && !(w === 'mi' && p1 && t.adj && PREP[p1.lw] && (NOUN[n1.lw].n === null || n2 && n2.adj && !/^(?:y|en|de|con|para|por|a|el|la)$/.test(n2.lw)))) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
       else if (/^(?:mis|tus|sus)$/.test(w) && nextAdj && NOUN[n1.lw] && NOUN[n1.lw].n === 's' && !ADJ[n1.lw] && !FORMS[n1.lw] && !(n2 && n2.adj && CONJ[n2.lw])) add(t.s, n1.e, 'Does "' + t.w + '" match "' + n1.w + '" (one or many)? Look again.');
       /* 7e. tu puedes */
       if (w === 'tu' && nextAdj && FORMS[n1.lw] && !NOUN[n1.lw] && !ADJ[n1.lw] && !NONVERB[n1.lw] && !WORDS[n1.lw] && prevOk(T, i) && FORMS[n1.lw].every(function (r) { return r[0] !== 'gerundio' && r[0] !== 'participio'; }) && FORMS[n1.lw].some(function (r) { return r[1] === 'tú'; })) add(t.s, t.e, 'Does "tu" need an accent here? Before "' + n1.w + '" it means "you" (tú). Look again.');
@@ -483,11 +542,188 @@
       }
     }
 
+    stock(text, T, add);
+
     out.sort(function (a, b) { return a.start - b.start || b.end - a.end; });
     var res = [], lastEnd = -1;
     out.forEach(function (o) { if (o.start >= lastEnd) { res.push(o); lastEnd = o.end; } });
     return res;
   }
+
+  /* ---------- the stock mistakes of English speakers ----------
+   * Each rule is a pattern that is wrong wherever it stands, or is checked by a function on the words it caught. */
+  var NUMW = 'un|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|sesenta|cien|\\d+';
+  function rx(src) { return new RegExp('(?<![\\p{L}])' + src + '(?![\\p{L}])', 'giu'); }
+  function inf(w) { w = lc(w); var cl = /^(.+[aeií]r)(?:me|te|se|nos|lo|la|le|los|las|les){1,2}$/.exec(deacc(w)); if (cl && isInf(cl[1])) w = cl[1]; return isInf(w) && !/^(?:poder|deber|ser|saber|placer|parecer|haber|mar|lugar|hogar|par|bar|mujer|ayer|taller|amanecer|atardecer|anochecer|cantar|andar|pesar|azar|bazar|altar|collar|militar|popular|similar|familiar|particular|regular|celular|titular|singular|nadar)$/.test(w) || /^(?:nadar|cantar|andar)$/.test(w); }
+  function ger(w) { var r = FORMS[lc(w)]; return !!r && r.every(function (x) { return x[0] === 'gerundio'; }); }
+  function only(w, tenses) { var r = FORMS[lc(w)]; return !!r && !NOUN[lc(w)] && !ADJ[lc(w)] && !NONVERB[lc(w)] && r.every(function (x) { return tenses.indexOf(x[0]) >= 0; }); }
+  function person(w, list) { var r = FORMS[lc(w)]; return !!r && !NOUN[lc(w)] && !ADJ[lc(w)] && !NONVERB[lc(w)] && r.every(function (x) { return x[0] !== 'gerundio' && x[0] !== 'participio' && list.indexOf(x[1]) >= 0; }); }
+  function clauseHas(T, i, text, re) { for (var k = i - 1; k >= 0; k--) { if (/[.!?\n;]/.test(text.slice(T[k].e, T[k + 1].s))) return false; if (re.test(T[k].lw)) return true; } return false; }
+  var COUNTRY = 'Canadá|Colombia|México|Inglaterra|Irlanda|Escocia|Australia|España|Francia|Alemania|Italia|Estados Unidos|Londres|Toronto|Bogotá|Nueva York|California|Texas|Brasil|Perú|Chile|Argentina';
+  var FAMILY = 'hermano|hermana|hermanos|hermanas|madre|mamá|padre|papá|padres|papás|abuelo|abuela|abuelos|amigo|amiga|amigos|amigas|hijo|hija|hijos|hijas|novio|novia|esposo|esposa|tío|tía|primo|prima|primos|jefe|jefa|profesor|profesora|vecino|vecina|compañero|compañera';
+  var NEEDS_A = 'Before a person Spanish puts "a" here (veo a mi hermana). Look again.';
+  var RULES = [
+    [rx('(?:la|una|esta|esa|las|unas|mucha) (?:problemas?|sistemas?|clima|idiomas?|mapas?|planetas?|poemas?|dilemas?|síntomas?|diplomas?|esquemas?|dramas?|fantasmas?)'), 'This noun ends in -a but is masculine. Look at the word before it.'],
+    [rx('(?:una|esta|esa) (?:programa|tema|día)'), 'This noun ends in -a but is masculine. Look at the word before it.'], [rx('(?:la|las) días?'), '"Día" is masculine. Look at the word before it.'],
+    [rx('(?:el|un|este|ese|los|unos) (?:manos?|fotos?|motos?)'), 'This noun ends in -o but is feminine. Look at the word before it.'],
+    [rx('(?:mucho|muchos|poco|tanto|todo el|otro|este|ese|muchas) gente'), '"Gente" is feminine and singular. Look again.'],
+    [rx('(?:cuyo|cuya|cuyos|cuyas) (?:el|la|los|las|su)'), '"Cuyo" stands in the place of the article. Look again.'],
+    [rx('(?:est(?:oy|ás|á|amos|án)) (?:totalmente |muy )?de acuerdo a'), '"Estar de acuerdo" goes with "con" a person and "en" a point. Look again.'],
+    [rx('esper(?:o|as|a|amos|an|ando|é|ar|aba) por (?:el|la|un|una|mi) (?:bus|autobús|tren|taxi|avión|metro|respuesta|amigo|amiga|hermano|hermana)'), 'For waiting for something Spanish uses "esperar" with no "por". Look again.'],
+    [rx('llam(?:o|é|ó|ar|a|aré|aste)(?: \\p{L}+){0,4} para atrás'), '"To call back" is "devolver la llamada". Look again.'],
+    [rx('desde (?:' + NUMW + '|muchos|varios) (?:años?|meses|mes|días?|semanas?|horas?)'), '"For" a length of time up to now is "desde hace". Look again.'],
+    [rx('(?:di|dio|dimos|dieron|doy|da|dado|daba) cuenta que'), '"Darse cuenta" goes with "de que". Look again.'],
+    [rx('(?:realicé|realizó|realizo|realizamos|realizaron) que'), '"To realise" is "darse cuenta de que". Look again.'],
+    [rx('se (?:me|te|le|nos|les) (?:olvidó|perdió|cayó|quedó|acabó|rompió|dañó) (?:mis|tus|sus|los|las|unos|unas|dos|tres)'), 'Several things: is the verb plural? Look again.'],
+    [/(?:^|[.!?] |yo )[Ss]ueño de (?=\p{L}+[aei]r)/gu, 'The verb "soñar" goes with "con". Look again.'],
+    [rx('(?:hacer|hago|hice|hizo|hacemos|hacen|hicimos|hicieron|haciendo|haré) (?:una|la|esta|esa|mi|muchas) decisi(?:ón|ones)'), 'You make a decision with "tomar" in Spanish. Look again.'],
+    [rx('visit(?:é|o|ó|amos|aron|ar|a|an|aba) (?:a|al) (?:la |una |el |un |esa |esta )?(?:ciudad|museo|país|pueblo|playa|castillo|parque|iglesia|centro|isla)'), '"Visitar" takes "a" only before a person. Look again.'],
+    [rx('(?:voy|vas|va|vamos|van|fui|fue|fuimos|fueron|ir|iba) a (?:trabajo|escuela|parque|banco|médico|mercado|playa|tienda|oficina|universidad|aeropuerto|gimnasio|centro|museo|hospital|restaurante)'), 'This place needs its article (al, a la). Look again.', function (m, text) { return !/^\s+(?:abierto|cerrado|y|en|por)/.test(text.slice(m.index + m[0].length)); }],
+    [rx('en el (?:sábado|domingo)(?! (?:santo|de))'), 'With days Spanish uses just "el" (el lunes), no "en". Look again.'],
+    [rx('más (\\p{L}+) de (?:el|la|los|las) (?:anterior|anteriores|otro|otra|otros|otras|tuyo|tuya|suyo|suya|mío|mía)'), '"More ... than" is "más ... que". Look again.'],
+    [rx('(?:él|ella|ellos|ellas|usted) (?:no )?(?:es|son) en (?:la|el|mi|su|tu|casa)'), 'For where someone is, Spanish uses "estar". Look again.'],
+    [rx('la (?:agua|águila|alma|hambre|aula|hacha|ave)'), 'Before a noun that starts with a stressed a, Spanish says "el" (el agua fría). Look again.'],
+    [rx('(?:est(?:oy|ás|á|amos|án)|estaba[ns]?|estuv[eo]) (?:totalmente |muy )?de acuerdo de'), '"Estar de acuerdo" goes with "con" a person and "en" a point. Look again.'],
+    [rx('(?:habían|hubieron|habrán) (?:muchos|muchas|unos|unas|dos|tres|cuatro|cinco|diez|varios|varias|pocos|pocas|algunos|algunas|demasiados|demasiadas|tantos|tantas|más|personas|problemas|cosas|niños)'), 'For "there was" and "there were" the verb stays singular: había. Look again.'],
+    [rx('(?:pienso|piensas|piensa|pensamos|piensan|pensando|planeo|planeamos|espero|esperamos|decidí|decidió|decidimos) de (\\p{L}+)'), 'This verb takes the infinitive with no "de". Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:sigo|sigues|sigue|seguimos|siguen|seguí|siguió|seguía) a (\\p{L}+)'), 'After "seguir" comes the -ando or -iendo form. Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:soy|eres|somos) en'), 'For where you are, Spanish uses "estar". Look again.', function (m, text) { return !/^\s+(?:mi|la|el|lo) (?:opinión|fondo|realidad)/.test(text.slice(m.index + m[0].length)); }],
+    [rx('(?:soy|eres|somos)(?: muy| tan| un poco| bastante)? (?:cansad|ocupad|content|preocupad|sentad|emocionad|interesad|perdid)[oa]s?(?! [pd]or)'), 'How you are now takes "estar". Look again.'],
+    [rx('(?:soy|eres|somos) (?:' + COUNTRY + ')'), 'Where you are from takes "ser de". Look again.'],
+    [rx('muy (?:gusto|hambre|sed|sueño|miedo|prisa|suerte|ganas|gente|dinero|plata|tiempo)'), '"Muy" goes before an adjective. Before a noun it is "mucho" or "mucha". Look again.'],
+    [rx('tengo (?:hambre|sed|sueño|frío|calor|miedo) mucho'), '"Mucho" or "mucha" goes before the noun. Look again.'],
+    [rx('qué es (?:tu|su|el) (?:nombre|apellido|número|dirección|correo|teléfono|fecha|cumpleaños|problema|precio|color favorito|comida favorita)'), 'To ask which one it is, Spanish uses "cuál". Look again.'],
+    [rx('(?:yo|tú|él|ella) (?:no )?(?:gusto|gustas|encanto)'), 'With "gustar" the thing liked is the subject: me gusta. Look again.', function (m) { return /^yo/i.test(m[0]) || !/encanto/i.test(m[0]); }],
+    [rx('(?:yo|mi) (?:me )?(?:gusta|gustan|encanta|encantan|duele|duelen|interesa)'), 'Say "a mí me gusta" or just "me gusta". Look again.', function (m, text) { return !/\ba $/i.test(text.slice(Math.max(0, m.index - 2), m.index)); }],
+    [/(?<![Dd]e )(?<!\p{L})[Dd]ónde (?:eres|son ustedes|es usted)\?/gu, 'Where someone is from is "de dónde". Look again.'],
+    [rx('mi llamo'), '"Me", not "mi", goes before a verb. Look again.'], [rx('me llamo es'), 'Say "me llamo" or "mi nombre es", not both. Look again.'],
+    [rx('(?:voy|vas|vamos|van) (\\p{L}+)'), 'Between "ir" and the infinitive goes "a". Look again.', function (m, text) { return inf(m[1]) && !/^(?:nos|me|te) /i.test(text.slice(Math.max(0, m.index - 4), m.index)); }],
+    [rx('(?:tengo|tienes|tiene|tenemos|tienen|tuve|tenía) (\\p{L}+)'), '"Have to" is "tener que". Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:quiero|quieres|quiere|queremos|quieren|puedo|puedes|puede|podemos|pueden|debo|debes|debemos|prefiero|necesito|necesitas|espero) a (\\p{L}+)'), 'This verb takes the infinitive with no "a". Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:necesito|necesitas|necesitamos|quiero|puedo|prefiero) de (\\p{L}+)'), 'This verb needs no "de". Look again.', function (m) { return inf(m[1]); }],
+    [rx('necesit(?:o|as|a|amos|an) de (?:dinero|plata|ayuda|tiempo|agua|un|una|más)'), 'This verb needs no "de". Look again.'],
+    [rx('(?:quiero|puedo|necesito|debo|prefiero|quieres|puedes|quiere|podemos|pueden|quieren) (\\p{L}+)'), 'After this verb comes the infinitive. Look again.', function (m, text) { return only(m[1], ['presente']) && !/^(?:es|son)$/i.test(m[1]) && !/(?:si|que|como|cuando) $/i.test(text.slice(Math.max(0, m.index - 7), m.index)) && !/^\s*,/.test(text.slice(m.index + m[0].length - m[1].length - 2, m.index + m[0].length - m[1].length)); }],
+    [rx('(?:un otro|una otra|unos otros|unas otras)'), '"Otro" takes no "un". Look again.'],
+    [rx('(?:ver|visitar|llamar|ayudar|invitar|conocer|visitando|buscar|vi|veo|vimos|conozco|conocí|visité|visitamos|visito|llamé|llamo|ayudé|ayudo|invité|invito|extraño|abracé|besé|esperé|hablé|hablo|odio|amo|quiero mucho) (?:mi|tu|su|mis|tus|sus|nuestro|nuestra|nuestros|nuestras) (?:' + FAMILY + ')'), NEEDS_A, function (m) { return !/^hablo|^hablé/i.test(m[0]) || true; }],
+    [rx('(?:interesad[oa]s?) (?:a|de)'), '"Interesado" goes with "en" or "por". Look again.', function (m, text) { return !/(?:más|uso|menos) $/.test(text.slice(Math.max(0, m.index - 5), m.index)); }],
+    [rx('depend(?:e|en|o|emos|ía|ió|erá|er) en(?! gran| buena)'), '"Depender" goes with "de". Look again.'],
+    [rx('consist(?:e|en|ía|ió) de'), '"Consistir" goes with "en". Look again.'], [rx('(?:cas(?:ado|ada|ados|adas|arme|arte|arse|arnos|ó|é|aron|amos)) a (?:un|una|mi|su|tu|\\p{Lu}\\p{Ll}+)'), '"Casarse" goes with "con". Look again.'], [rx('enamorad[oa]s? con'), '"Enamorado" goes with "de". Look again.'],
+    [rx('(?:empiezo|empieza|empiezas|empezamos|empiezan|empecé|empezó|empezaron|comienzo|comienza|comencé|comenzó|comenzaron|aprendo|aprendí|aprendió|aprendemos|aprendiendo|empezar|comenzar) (\\p{L}+)'), 'Between this verb and the infinitive goes "a". Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:acabo|acabas|acaba|acabamos|acaban|traté|trato|trata|tratamos|dejé de de|terminé|terminó|terminamos) (\\p{L}+)'), 'Between this verb and the infinitive goes "de". Look again.', function (m) { return inf(m[1]); }],
+    [rx('antes (\\p{L}+)'), 'Before an infinitive it is "antes de". Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:sin|para|antes de|después de|en vez de|además de|a pesar de|con|por) (\\p{L}+)'), 'After a preposition Spanish uses the infinitive, not -ando or -iendo. Look again.', function (m) { return ger(m[1]); }],
+    [rx('(?:gusta|encanta|odio|prefiero|quiero|puedo|necesito|decidí) (\\p{L}+)'), 'Here Spanish uses the infinitive, not -ando or -iendo. Look again.', function (m) { return ger(m[1]); }],
+    [rx('(?:soy|eres|somos|son) (\\p{L}+)'), 'The -ando and -iendo form goes with "estar". Look again.', function (m) { return ger(m[1]); }],
+    [rx('(?:estoy|estás|está|estamos|están) (\\p{L}+)'), 'After "estar" comes the -ando or -iendo form, not the infinitive. Look again.', function (m) { return inf(m[1]); }],
+    [rx('(?:estoy|estás|está) (?:un|una) (?:' + PROFESSIONS.join('|') + ')'), 'What someone does takes "ser". Look again.'],
+    [rx('(?:soy|eres|estoy|estás) (?:' + NUMW + '|veinti\\p{L}+|\\p{L}+ y \\p{L}+) años'), 'Age takes "tener". Look again.'],
+    [rx('cada (?:días|semanas|meses|años|horas|personas|noches|mañanas|veces)'), 'After "cada" the noun is singular. Look again.'],
+    [rx('(?:mucho gracias|muchos gracias|mucha gracias|buenas días|buenos noches|buenos tardes|buena días|buen noches|buen tardes|muy gracias)'), 'Look at the endings of this greeting again.'],
+    [rx('nadie no'), '"Nadie" before the verb takes no "no". Look again.'],
+    [/(?<=[\p{L},] )y (?=(?:i|hi)(?![eoaéóá])\p{L})/giu, 'Before a word that starts with the sound i, "y" becomes "e". Look again.', function (m, text) { return !/^\p{Lu}/u.test(text.slice(m.index + 2)) || /^In?gl/i.test(text.slice(m.index + 2)); }],
+    [/(?<=[\p{L},] )o (?=(?:o|ho)\p{L}{2})/giu, 'Before a word that starts with the sound o, "o" becomes "u". Look again.'],
+    [/¿(?:Donde|Cual|Cuales|Cuanto|Cuanta|Cuantos|Cuantas|Quien|Quienes)(?!\p{L})/gu, 'Does this question word need an accent? Look again.'],
+    [/¿(?:Que (?:hora|es|haces|hace|tal|quieres|quiere|pasa|pasó|te gusta)|Como (?:te llamas|se llama|estás|está|estas|esta|te va|se dice))(?!\p{L})/gu, 'Does this question word need an accent? Look again.'],
+    [rx('(?:dias|tambien|adios|despues|ademas|quizas|aqui|alli|todavia|estan|asi|jovenes|musica|telefono|rapido|facil|dificil|pais|tio|mio|dificiles|faciles|ultimo|ultima|unico|unica|numero|pagina|simpatico|simpatica|economico|politica|proximo|proxima)'), 'Does this word need an accent? Look again.'],
+    [rx('gracias para (?:la|el|los|las|tu|su|todo|\\p{L}+[aei]r)'), '"Gracias" goes with "por". Look again.'],
+    [rx('(?:tomó|toma|tomará|tomaron|tomaba) lugar'), '"To take place" is "tener lugar". Look again.'], [rx('(?:hace|hacía|hizo|hacen) sentido'), '"To make sense" is "tener sentido". Look again.'], [rx('(?:tuve|tuvimos|tuvieron|tuvo) un buen tiempo'), '"To have a good time" is "pasarla bien". Look again.'],
+    [rx('en (?:el )?(?:lunes|martes|miércoles|jueves|viernes)(?! (?:santo|de))'), 'With days Spanish uses just "el" (el lunes), no "en". Look again.', function (m, text) { return !/^en (?:domingo|sábado|viernes)$/i.test(m[0]) || true; }],
+    [rx('a yo (?:me|no me)'), 'After a preposition "yo" is "mí". Look again.'],
+    [rx('(?:para|sin|por|de|en|a|con|hacia|sobre) yo'), 'After a preposition "yo" is "mí" (con: conmigo). Look again.', function (m, text) { return !/^\s+(?:ya|no|lo|la|me|te|le|se)?\s*\p{L}+/u.test(text.slice(m.index + m[0].length)) ; }],
+    [rx('con (?:mí|ti|mi)(?=[\\s.,!?]|$)'), '"With me" and "with you" are one word: conmigo, contigo. Look again.', function (m, text) { return !/^con mi$/i.test(m[0]) || /^\s*(?:[.,!?]|$)/.test(text.slice(m.index + m[0].length)); }],
+    [rx('(?:para|sin|por|a) tú'), 'After a preposition "tú" is "ti". Look again.', function (m, text) { return !/^\s+(?:y|\p{L}+s)(?!\p{L})/u.test(text.slice(m.index + m[0].length)); }],
+    [rx('(?:mi \\p{L}+|él|ella) (?:acuesta|levanta|despierta|ducha) (?:a las|temprano|tarde)'), 'Getting up and going to bed take "se" here. Look again.'],
+    [rx('mir(?:o|a|ando|amos|aba) por (?:mi|mis|tus|sus)'), '"To look for" is "buscar". Look again.'],
+    [rx('(?:la|las) (?:lunes|martes|miércoles|jueves|viernes|sábados?|domingos?)'), 'The days of the week are masculine. Look again.'],
+    [/(?<!\p{L})(?:con|a|de|para|al lado de) (?:señor|señora|señorita|doctor|doctora|profesor|profesora) (?=\p{Lu})/gu, 'When you talk about someone, señor and señora take "el" or "la". Look again.'],
+    [rx('(?:un|una|mi|tu|su) grande (\\p{L}+)'), 'Before a noun "grande" is "gran". Look again.', function (m) { return !!NOUN[lc(m[1])]; }],
+    [rx('(?<!por )más (?:bueno|buena|buenos|buenas|malo|mala) que'), 'Is this "mejor" or "peor"? Look again.'],
+    [rx('(?:el|la|mi|su) (?:concierto|fiesta|reunión|clase|partido|boda|examen|cita|película) está (?:mañana|hoy|a las|el (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo))'), 'When something takes place, Spanish uses "ser". Look again.'],
+    [rx('no (?:tengo|tienes|tiene|hay|veo|conozco|encuentro|quiero) (?:algún|alguna|algunos|algunas|alguien|algo)'), 'After "no" comes ningún, ninguna, nadie or nada. Look again.'],
+    [rx('haber si'), 'Is this "a ver si"? Look again.'], [rx('(?:hechar|hechas de menos|hecho de menos|aser|haiga|haigan|nadien|\\p{L}+[ai]stes)'), 'Is this spelled right? Look again.', function (m) { return !/^(?:chistes|tristes|quistes|desgastes|contrastes|desastes)$/i.test(m[0]) && !NOUN[lc(m[0])] && !ADJ[lc(m[0])] && !FORMS[lc(m[0])] && !/(?:chiste|triste|despiste|quiste|resiste|existe|insiste|viste|asiste|consiste|desiste|persiste|embiste)s$/i.test(m[0]); }],
+    [rx('(?<!no )sé a (?:mi|tu|su|mis|tus|sus)|no sé a (?:mi|tu|su|mis|tus|sus)'), 'For knowing a person Spanish uses "conocer". Look again.'],
+    [rx('(?:amigo|amiga|hermano|hermana|libro|casa|carro|jefe|vecino) de mí'), '"Of mine" is "mío" or "mía", or use "mi". Look again.'],
+    [/(?<!\p{L})[Yy]o llamo (?=\p{Lu})/gu, 'Your name takes "me": me llamo. Look again.'],
+    [/(?:^|[.!?] )(\p{Lu}\p{Ll}+ndo) (?:es|no es|me gusta|puede ser)(?!\p{L})/gu, 'As the subject Spanish uses the infinitive, not -ando or -iendo. Look again.', function (m) { return ger(m[1]); }],
+    [rx('(?:después de|antes de|además de|en vez de) (\\p{L}+)'), 'After a preposition Spanish uses the infinitive. Look again.', function (m) { return only(m[1], ['preterito', 'presente', 'imperfecto']); }],
+    [rx('nunca no (?!me|te|se|le|les|nos|es)'), '"Nunca" before the verb takes no "no". Look again.'], [/(?:^|[.!?] )Nunca no (?=\p{L})/gu, '"Nunca" before the verb takes no "no". Look again.'],
+    [rx('a pesar que'), 'The phrase is "a pesar de que". Look again.'], [rx('debido que'), 'The phrase is "debido a que". Look again.'],
+    [rx('(?:es|era|está siendo) (?:muy |mucho |mucha )?(?:calor|viento)(?! de)'), 'For the weather Spanish uses "hacer". Look again.'],
+    [rx('(?:le|les) (?:lo|la|los|las) (?:di|dio|doy|da|damos|dan|dije|dijo|digo|dice|doy|mandé|mandó|presté|prestó|expliqué|explicó|compré|compró|traje|trajo|voy|va|envié|regalé|pedí|mostré|conté|contó)'), 'Before lo, la, los, las the pronouns "le" and "les" become "se". Look again.'],
+    [rx('son la una'), 'With "la una" the verb is singular. Look again.'],
+    [rx('(?:dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|veinte|treinta|cien) (\\p{L}+)'), 'Does this number go with one or many? Look again.', function (m, text) { var w = lc(m[1]), n = NOUN[w]; return !!n && n.n === 's' && !/s$/.test(w) && !ADJ[w] && !FORMS[w] && !P_TIME[w] && !/(?:las|la|capítulo|número|página|piso|canal|calle|carrera|de|por) $/i.test(text.slice(Math.max(0, m.index - 9), m.index)); }],
+    [rx('más que (?:' + NUMW.replace('un|una|', '').replace('|cien', '') + '|la mitad)'), 'Before a number "more than" is "más de". Look again.', function (m, text) { return !/(?:no|nada|nunca|ni) [^.!?]*$/i.test(text.slice(Math.max(0, m.index - 40), m.index)) && !/^\s*(?:año|vez)/.test(text.slice(m.index + m[0].length)) && /^\s+(?:\p{L}+s)(?!\p{L})/u.test(text.slice(m.index + m[0].length)); }],
+    [rx('(?:voy|vas|vamos|van) (?:la|el|las|los) (\\p{L}+)'), 'Where you are going takes "a". Look again.', function (m, text) { return !!NOUN[lc(m[1])] && !FORMS[lc(m[1])] && !P_TIME[lc(m[1])] && !/(?:nos|me|te) $/i.test(text.slice(Math.max(0, m.index - 4), m.index)) && !/^(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo|sábados|domingos|fin|fines)$/i.test(m[1]); }],
+    [rx('(?:yo|tú|él|ella|nosotros|ellos|usted) también no'), '"Not either" is "tampoco". Look again.'],
+    [rx('(?:dij|traj|conduj|traduj|produj)ieron'), 'This form has no i: dijeron, trajeron. Look again.'],
+    [rx('(?:pus|tuv|estuv|hic|pud|quis|vin|sup|dij|traj)(?:í|ió)'), 'This verb takes -e and -o with no accent here: puse, tuvo. Look again.'],
+    [rx('por la primera vez'), 'The set phrase is "por primera vez". Look again.'],
+    [rx('tan (\\p{L}+) que (?:yo|tú|él|ella|nosotros|mi|tu|su|el mío|la mía)'), '"As ... as" is "tan ... como". Look again.', function (m, text) { var rest = text.slice(m.index + m[0].length); return /^(?:yo|tú|él|ella|nosotros)$/i.test(m[0].split(' ')[3]) ? /^\s*(?:[.,!?]|$)/.test(rest) : new RegExp('^ (?:' + FAMILY + ')\\s*(?:[.,!?]|$)').test(rest) && !!ADJ[lc(m[1])]; }],
+    [rx('(?:más|menos) (\\p{L}+) como (?:yo|tú|él|ella|nosotros|mi|tu|su)'), '"More ... than" is "más ... que". Look again.', function (m) { return !!ADJ[lc(m[1])] && /s$/.test(m[1]) === false; }],
+    [rx('más (\\p{L}+) de (?:yo|mí|ti|tú|ella|mi (?:' + FAMILY + '))'), '"More ... than" a person is "más ... que". Look again.', function (m) { return !!ADJ[lc(m[1])] && !NOUN[lc(m[1])]; }],
+    [rx('conozco (\\p{L}+)'), 'For knowing how to do something Spanish uses "saber". Look again.', function (m) { return inf(m[1]); }], [/(?<!\p{L})[Ss]é a \p{Lu}\p{Ll}+/gu, 'For knowing a person Spanish uses "conocer". Look again.'],
+    [rx('jug(?:ar|o|as|amos|aba|ué) (?:la|el|al) (?:guitarra|piano|violín)'), 'To play an instrument is "tocar". Look again.'], [rx('escuch(?:o|as|a|amos|an|ar|é|aba|ando) a (?:la )?(?:música|radio|canciones)'), '"Escuchar" takes no "a" before a thing. Look again.'],
+    [rx('(?:la primera tiempo|el primer tiempo que)'), '"The first time" is "la primera vez". Look again.', function (m) { return /primera tiempo/i.test(m[0]); }],
+    [rx('(?:uno|primero|tercero|bueno|malo|alguno|ninguno) (\\p{L}+)'), 'Before a masculine noun this word drops its -o. Look again.', function (m, text) { var n = NOUN[lc(m[1])]; return !!n && n.g === 'm' && n.n === 's' && !FORMS[lc(m[1])] && !ADJ[lc(m[1])] && !NONVERB[lc(m[1])] && !/(?:cada|el|lo|que|es|está|muy|los|la|no) $/i.test(text.slice(Math.max(0, m.index - 6), m.index)) && !/^\p{Lu}/u.test(m[1]); }],
+    [rx('ciento (?:personas|pesos|años|días|kilómetros|metros|páginas|libros|dólares|estudiantes|veces)'), 'Before a noun "ciento" is "cien". Look again.'],
+    [/(?:^|[.!?] )(?:Yo )?(?:[Ll]evanto|[Aa]cuesto|[Dd]espierto|[Dd]ucho) (?=a las|temprano|tarde)/g, 'Getting up and going to bed take "me" in Spanish. Look again.'],
+    [rx('hay (?:los|las)(?! que)(?! de)'), 'After "hay" there is no "el" or "la". Look again.'],
+    [rx('(?:esper(?:o|as|a|amos|an|ando|é|ar)) para (?:ti|mí|él|ella|usted|ustedes|ellos)'), '"Esperar" takes "a" before a person, not "para". Look again.'],
+    [rx('(?:estudié|viví|trabajé|estuve|vivimos|estuvimos|trabajamos|vivió|trabajó|estudió|esperé|dormí) (?:\\p{L}+ ){0,3}?para (?:' + NUMW + '|muchos|muchas|varios) (?:años?|meses|mes|días?|semanas?|horas?)'), 'For how long something lasted, use "durante" or no preposition. Look again.'],
+    [rx('mas (?:que|o menos|de (?:' + NUMW + '|lo)|\\p{L}+[oae]s? que)'), 'Does "mas" need an accent? Look again.'],
+    [rx('(?:se|me|te|nos|lo|la|le|ya|no|nunca|siempre|él|ella|usted) a (\\p{L}+(?:ado|ido|ído|cho|sto|rto|eto))'), 'Is this "ha", from "haber"? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio'; }) && !NOUN[lc(m[1])]; }],
+    [rx('(?:han|habían|hayan|hubieran) sido (\\p{L}+)'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio' && /s$/.test(x[1]); }) && !NOUN[lc(m[1])] && !/s$/.test(m[1]); }],
+    [rx('fueron (\\p{L}+(?:ado|ido|ído|cho|rito|isto|erto|uelto))'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.some(function (x) { return x[0] === 'participio'; }) && !/^(?:lado|partido|marido|vestido|sentido|resultado|hecho|dicho|todo|puesto)$/.test(m[1]) && !/s$/.test(m[1]); }],
+    [rx('(?:fue|ha sido|había sido|será) (\\p{L}+(?:ados|adas|idos|idas|chos|chas|tos|tas))'), 'Does this form match what it describes (one or many)? Look again.', function (m) { var r = FORMS[lc(m[1])]; return !!r && r.every(function (x) { return x[0] === 'participio'; }) && !NOUN[lc(m[1])] && !ADJ[lc(m[1])]; }]
+  ];
+  function stock(text, T, add) {
+    RULES.forEach(function (r) {
+      var m; r[0].lastIndex = 0;
+      while ((m = r[0].exec(text))) { if (!m[0].length) { r[0].lastIndex++; continue; } if (!r[2] || r[2](m, text)) { var b = m.index + (/^\s*/.exec(m[0])[0].length); add(b, m.index + m[0].replace(/\s+$/, '').length, r[1]); } r[0].lastIndex = m.index + Math.max(1, m[0].indexOf(' ') > 0 ? m[0].indexOf(' ') : m[0].length); }
+    });
+    T.forEach(function (t, i) {
+      var w = t.lw, n1 = T[i + 1], p1 = T[i - 1], j, v;
+      var opens = !p1 || !t.adj || /^(?:y|pero|porque|entonces|o)$/.test(p1.lw);
+      function after(k, names) { var n = 0; while (T[k] && T[k].adj && n < 4 && (CLITIC[T[k].lw] || ADVSKIP[T[k].lw] || pronounGroup(T[k].lw, T[k].w) || names && isName(T[k]))) { k++; n++; } return T[k] && T[k].adj && !isName(T[k]) ? T[k] : null; }
+      /* si tendría, si tendré, si tenga */
+      if (w === 'si' && opens && n1) {
+        v = after(i + 1, true);
+        if (v && only(v.lw, ['condicional']) && !(p1 && !t.start && clauseHas(T, i, text, /^(?:dime|dígame|dudar|dudo|dudaba|preguntó|preguntaba|pregunté|pregunto|preguntar|saber|sé|sabe|sabía|sabíamos|ver|decir|decidir|pensar|pensé|pensaba|o)$/)) && !(p1 && (p1.lw === 'o' || p1.lw === 'y' && !p1.start))) add(t.s, v.e, 'After "si" (if) Spanish does not use the would form: si tuviera. Look again.');
+        else if (v && only(v.lw, ['futuro'])) add(t.s, v.e, 'After "si" (if) Spanish uses the present for the future. Look again.');
+        else if (v && only(v.lw, ['presubj', 'imperativo', 'impneg']) && FORMS[v.lw].some(function (x) { return x[0] === 'presubj'; }) && !(p1 && p1.lw === 'como')) add(t.s, v.e, 'After "si" (if) the present subjunctive is not used. Look again.');
+      }
+      if (w === 'si' && p1 && t.adj && p1.lw === 'como') { v = after(i + 1, true); if (v && only(v.lw, ['presente', 'futuro', 'preterito', 'imperativo']) && !/^(?:nada|dijéramos)$/.test(v.lw)) add(t.s, v.e, 'After "como si" comes the past subjunctive. Look again.'); }
+      /* cuando llegaré, hasta que vendrá */
+      j = w === 'cuando' && (!p1 || t.adj || !/,/.test(text.slice(p1.e, t.s))) ? i + 1 : (w === 'hasta' && n1 && n1.lw === 'que') || (w === 'cuanto' && p1 && p1.lw === 'en') ? (w === 'hasta' ? i + 2 : i + 1) : -1;
+      if (j > 0) { v = after(j, true); if (v && only(v.lw, ['futuro'])) add(v.s, v.e, 'After "' + t.w + '" a future event takes the subjunctive. Look again.'); }
+      /* la gente están */
+      if (w === 'gente' && n1 && n1.adj && p1 && /^(?:la|esta|esa|mucha|toda|poca|otra|tanta)$/.test(p1.lw)) { v = after(i + 1); if (v && !(T[i - 2] && T[i - 1].adj && /^(?:de|que)$/.test(T[i - 2].lw)) && (person(v.lw, ['ellos', 'ustedes']) && !FORMS[v.lw].some(function (x) { return SUBJ[x[0]]; }) || v.lw === 'están')) add(t.s, v.e, '"Gente" is one group: the verb is singular. Look again.'); else if (v && /^(?:está|es|estaba|era)$/.test(v.lw)) { var ad = T[v.i + 1]; if (ad && /^(?:muy|tan|bastante)$/.test(ad.lw)) ad = T[v.i + 2]; if (ad && ADJ[ad.lw] && ADJ[ad.lw].n === 'p' && !NOUN[ad.lw]) add(ad.s, ad.e, '"Gente" is feminine and singular. Does "' + ad.w + '" match it? Look again.'); } }
+      /* la casa es blanco */
+      if (NOUN[w] && p1 && t.adj && /^(?:el|la|los|las|mi|mis|tu|tus|su|sus|esta|este|estos|estas|nuestra|nuestro)$/.test(p1.lw) && n1 && n1.adj && /^(?:es|son|está|están|era|eran|estaba|estaban)$/.test(n1.lw) && !P_COLL[w] && !P_TIME[w] && !NOUN[w].person && opensNP(T, i - 1, text)) {
+        var a = T[i + 2]; if (a && a.adj && /^(?:muy|tan|bastante|demasiado)$/.test(a.lw)) a = T[i + 3];
+        var A = a && a.adj && (ADJ[a.lw] || partOf(a.lw)), N = NOUN[w]; if (A && !NOUN[a.lw] && (!FORMS[a.lw] || partOf(a.lw)) && !P_ADVADJ[a.lw] && !/^(?:blanco|azul|verde|rojo|gris|negro|amarillo)$/.test(a.lw + (T[a.i + 1] && T[a.i + 1].adj && SHADE.test(T[a.i + 1].lw) ? '' : '#')) && !isName(a) && a.lw !== 'pasado' && !(T[a.i + 1] && T[a.i + 1].adj && /^(?:que|de|para)$/.test(T[a.i + 1].lw) && !N.g) && ((N.g && A.g && N.g !== A.g) || (N.n && A.n && N.n !== A.n)) && !P_NOEL[w]) add(a.s, a.e, 'Does "' + a.w + '" match "' + t.w + '"? Look again.');
+      }
+      /* mis amigos vive */
+      if (NOUN[w] && p1 && t.adj && opensNP(T, i - 1, text) && n1 && n1.adj && !P_TIME[w] && !P_COLL[w]) {
+        v = after(i + 1);
+        if (v && /^(?:mis|tus|sus|los|las|nuestros|nuestras)$/.test(p1.lw) && pluralNoun(w) && person(v.lw, ['él/ella', 'usted']) && !/^(?:lo|la|los|las)$/.test(T[v.i - 1].lw) && FORMS[v.lw].every(function (x) { return /^(?:presente|preterito|imperfecto|imperativo)$/.test(x[0]); })) add(p1.s, v.e, 'More than one: does the verb "' + v.w + '" go with it? Look again.');
+        else if (v && /^(?:mi|tu|su)$/.test(p1.lw) && NOUN[w].n === 's' && person(v.lw, ['ellos', 'ustedes']) && FORMS[v.lw].every(function (x) { return /^(?:presente|preterito|imperfecto)$/.test(x[0]); })) add(p1.s, v.e, 'One person or thing: does the verb "' + v.w + '" go with it? Look again.');
+      }
+      /* Ana y Luis trabaja */
+      if ((w === 'y' || w === 'e') && p1 && n1 && t.adj && n1.adj && p1.cap && n1.cap && (p1.start || isName(p1)) && (!T[i - 2] || p1.start)) { v = after(i + 2); if (v && person(v.lw, ['él/ella', 'usted', 'yo', 'tú'])) add(v.s, v.e, 'Two people: is the verb plural? Look again.'); }
+      /* tengo nada: no is missing */
+      if (/^(?:nada|nadie|ningún|ninguno|ninguna)$/.test(w) && p1 && t.adj) {
+        var q = /^(?:a|en|con)$/.test(p1.lw) && w !== 'nada' ? T[i - 2] : p1;
+        if (q && FORMS[q.lw] && !NOUN[q.lw] && !ADJ[q.lw] && !NONVERB[q.lw] && FORMS[q.lw].every(function (x) { return /^(?:presente|preterito|imperfecto|futuro)$/.test(x[0]); }) && !sentenceNeg(T, i, text) && !(n1 && n1.adj && /^(?:menos|más)$/.test(n1.lw)) && !opensFrag(q)) add(q.s, t.e, 'With "' + t.w + '" after it, the verb takes "no". Look again.');
+      }
+      /* mucho interesante */
+      if (w === 'mucho' && n1 && n1.adj && ADJ[n1.lw] && !NOUN[n1.lw] && !FORMS[n1.lw] && !/^(?:mejor|peor|mayor|menor)$/.test(n1.lw) && ADJ[n1.lw].n === 's' && p1 && /^(?:es|está|son|soy|estoy|era|estaba|fue|eres|estás)$/.test(p1.lw)) add(t.s, n1.e, 'Before an adjective it is "muy". Look again.');
+    });
+  }
+  function opensNP(T, k, text) { var p = T[k - 1]; return !p || (!T[k].adj && /[.!?\n]/.test(text.slice(p.e, T[k].s))); }
+  function opensFrag(q) { return q.start && q.i === 0 && !q.cap; }
+  function partOf(w) { var r = FORMS[w]; if (!r || !r.every(function (x) { return x[0] === 'participio'; })) return null; return { g: r[0][1][0], n: r[0][1][1] }; }
+  function sentenceNeg(T, i, text) { for (var k = i - 1; k >= 0; k--) { if (/[.!?\n;]/.test(text.slice(T[k].e, T[k + 1].s))) return false; if (/^(?:no|nunca|nadie|nada|sin|tampoco|jamás|ni|apenas|ningún|ninguna|ninguno|casi|antes|prohibid[oa]|más|menos|como|que)$/.test(T[k].lw)) return true; } return false; }
 
   function triggerText(T, i, vi) { var a = []; for (var k = i; k < vi && k < i + 4; k++) a.push(T[k].w); return a.join(' ').replace(/\s+$/, ''); }
   function sentenceHas(text, pos, re) {
@@ -511,6 +747,7 @@
     var p = T[i - 1];
     if (!p || !T[i].adj) return true;
     var lw = p.lw;
+    if (lw === 'que' && T[i - 2] && T[i - 2].lw === 'yo') return false;      // yo que tú no lo haría
     if (PREP[lw] && lw !== 'que') return false;
     if (CONJ[lw] || lw === 'entre' || lw === 'como') return false;
     return true;

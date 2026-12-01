@@ -186,6 +186,8 @@
     var o = { brand: brand(), level: band(), onLevel: function () { levelPicker(); }, above: SK ? SK.modeToggle() : null,
       hoy: hoyCard(), novice: GI.novice() || !open, cards: [guideNode()], rows: [] };
     if (talk) talkHome(o); else if (open) scriptHome(o); else lettersHome(o);
+    // someone new: a pack by sound or the first letters come first, Today (lesson 1 on the desk) after them
+    o.playFirst = !!(window.Hoy && window.Hoy.isNew && window.Hoy.isNew());
     o.rows.push(SH.row('Settings', 'voice, tones, backup', function () { settings(); }));
     h.appendChild(SH.home(o));
   }
@@ -193,40 +195,52 @@
   function talkHome(o) {
     var SK = window.ARSpeak, all = SK.packs(), next = all.filter(function (k) { return !SK.packDone(k.n); })[0] || all[0];
     var passed = all.filter(function (k) { return SK.packDone(k.n); }).length, CV = window.ARConvo;
-    o.play = { en: 'Talk', foreign: native('تَكَلَّم'), hue: SK.HUE, soon: !next, on: function () { pushView('card', function () { SK.packCard(next.n); }); SK.packCard(next.n); },
+    o.play = { en: 'Talk', foreign: native('تَكَلَّم'), hue: SK.HUE, soon: !next, on: function () { lastIs('talk'); pushView('card', function () { SK.packCard(next.n); }); SK.packCard(next.n); },
       text: next ? 'Pack ' + next.n + ': ' + next.en : 'The packs are not here yet', note: next ? 'The phrases with their sound, then ten questions' : '' };
-    o.main = [{ en: 'Packs', hue: SK.HUE, note: all.length ? passed + ' of ' + all.length + ' passed' : null, soon: !all.length, on: function () { packsPage(); } }];
+    // who plays the letters sees the letters first
+    if (loadArc().last === 'letters' && window.ARAbc) {
+      var lt = lettersTile();
+      o.main = [{ en: 'Talk', hue: SK.HUE, note: next ? 'Pack ' + next.n + ': ' + next.en : null, soon: !next, on: o.play.on }];
+      o.play = { en: 'Letters', foreign: lt.foreign, hue: lt.hue, on: lt.on, text: 'A few letters at a time, in short games', note: lt.note || '' };
+    }
+    o.main = (o.main || []).concat([{ en: 'Packs', hue: SK.HUE, note: all.length ? passed + ' of ' + all.length + ' passed' : null, soon: !all.length, on: function () { packsPage(); } }]);
     if (CV && CV.all().length) o.main.push(convoTile());
     if ((window.AR_PHRASES || []).length) o.main.push({ en: 'Phrases', foreign: native(gameByKey('ibarat').ar), hue: gameByKey('ibarat').hue, note: 'led by the sound', on: function () { practisePhrases(); } });
-    if (window.ARAbc) o.main.push(lettersTile());
-    if (unlocked()) o.rows.push(SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }));
+    if (window.ARAbc && o.play.en !== 'Letters') o.main.push(lettersTile());
+    if (unlocked()) o.rows.push(SH.row('Progress', knownLine(), function () { progressPage(); }));
   }
   // the written side, once the letters are known: the games
   function scriptHome(o) {
-    var due = dueCount(), lvl = bandIx(), mine = [];
-    GAMES.slice(4).forEach(function (g) { var sp = g.kind === 'huruf' ? null : GI.bandSpan(g.kind); if (sp && GC.bandIndex(sp[0]) <= lvl) mine.push(g); });
+    var mine = GI.levelGames(5).map(gameOfKind);
     o.play = { en: 'Play', foreign: native(GAMES[0].ar), hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
-      text: GI.novice() ? 'Words, phrases and the present' : 'A bit of everything', note: due ? due + ' to go over' : GI.novice() ? '' : 'Verbs, words, phrases and grammar' };
+      text: GI.novice() ? startLine() : 'A bit of everything', note: GI.novice() ? '' : 'Verbs, words, phrases and grammar' };
     o.main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
     if (window.ARConvo && window.ARConvo.all().length) o.main.push(convoTile());
     o.games = mine.map(function (g) { return tileOf(g, true); }).concat([lettersTile()]);
     o.rows.push(SH.row('All games', GAMES.slice(4).filter(function (g) { return g.kind !== 'huruf'; }).length + ' grammar games', function () { allGames(); }));
-    o.rows.push(SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }));
+    o.rows.push(SH.row('Progress', knownLine(), function () { progressPage(); }));
   }
   // the written side before that: the letters, by games or by lessons, and a way past for those who read them
   function lettersHome(o) {
     var B = window.ARHuruf;
     o.play = { en: 'Letters', foreign: native('حُرُوف'), hue: gameByKey('huruf').hue, on: function () { if (window.ARAbc) window.ARAbc.open(); },
       text: 'A few letters at a time, in short games', note: window.ARAbc && window.ARAbc.line ? window.ARAbc.line() : '' };
-    o.main = [{ en: 'Lessons', hue: gameByKey('huruf').hue, note: 'the same letters on cards', on: function () { pushView('huruf', function () { B.path(); }); B.path(); } },
+    // every letter met: the way on
+    if (window.ARAbc && window.ARAbc.metAll && window.ARAbc.metAll()) {
+      o.play = { en: 'You have met every letter', foreign: null, hue: gameByKey('huruf').hue, on: function () { pushView('exam'); B.examIntro(); }, text: 'Take the letters test', note: 'Or open the word games at once: the last line below' };
+    }
+    o.main = [lettersTile(), { en: 'Lessons', hue: gameByKey('huruf').hue, note: 'the same letters on cards', on: function () { pushView('huruf', function () { B.path(); }); B.path(); } },
       { en: 'Letters test', hue: gameByKey('huruf').hue, note: 'ready for the word games?', on: function () { pushView('exam'); B.examIntro(); } }];
+    if (o.play.en === 'Letters') o.main.shift();               // it is the big one
     o.rows.push(SH.row('I can read Arabic: open the word games', '', function () { readsIt(); }));
   }
   function readsIt() { window.ARHuruf.openAll(); if (window.ARSpeak) window.ARSpeak.setMode('script'); board(); }
+  function lastIs(k) { var a = loadArc(); a.last = k; saveArc(a); }
+  function lettersKnown() { return unlocked(); }
   function lettersTile() {
     var g = gameByKey('huruf');
     return { en: 'Letters', foreign: native(g.ar), hue: g.hue, note: window.ARAbc && window.ARAbc.line ? window.ARAbc.line() : null,
-      on: function () { if (window.ARAbc) window.ARAbc.open(); else { pushView('huruf', function () { window.ARHuruf.path(); }); window.ARHuruf.path(); } } };
+      on: function () { lastIs('letters'); if (window.ARAbc) window.ARAbc.open(); else { pushView('huruf', function () { window.ARHuruf.path(); }); window.ARHuruf.path(); } } };
   }
   function packsPage(noPush) {
     if (noPush) VIEW = 'packs'; else pushView('packs', function () { packsPage(true); });
@@ -236,12 +250,36 @@
     window.ARSpeak.section(wrap, false, true);
     h.appendChild(wrap);
   }
-  // what is due today, words, phrases and sentences together
-  function dueCount() {
-    var n = 0, S = window.SRS, s = {}, td = S.today();
-    try { s = JSON.parse(localStorage.getItem(S.KEY)) || {}; } catch (e) {}
-    Object.keys(s).forEach(function (id) { var c = s[id]; if (c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
-    return n;
+  function gameOfKind(kind) { return GAMES.filter(function (g) { return g.kind === kind; })[0]; }
+  // what Play holds for a learner at the very start
+  function startLine() { return GI.startVerbs() ? 'Words, phrases and first verbs' : 'Words and phrases'; }
+  // the fullest of what is known: words, phrases or verbs
+  function knownLine() {
+    var l = GI.knownCounts('imir').sort(function (a, b) { return b.n - a.n; })[0];
+    return l && l.n ? num(l.n) + ' ' + (l.n === 1 ? l.one : l.what) + ' known' : '';
+  }
+  /* After a round of nine or ten right: one step further on. The next tense, the next game of the level, phrases after words. */
+  function nextAfter(cfg) {
+    var to = null, u = null, games = GI.levelGames(8), i = games.indexOf(cfg.kind);
+    if (cfg.theme || cfg.themes || cfg.vf || cfg.irr) return null;
+    if (cfg.kind === 'afal') {
+      var one = (cfg.tenses || cfg.topics || []), units = unitsFor(gameOfKind('afal')), at = -1;
+      units.forEach(function (x, n) { if (one.length === 1 && x.t === one[0]) at = n; });
+      u = at !== -1 ? units[at + 1] : null;
+      if (!u && one.length) return null;
+      to = u ? null : games[0] || 'kalimat';
+    } else if (cfg.kind === 'kalimat') to = 'ibarat';
+    else if (cfg.kind === 'ibarat') to = 'imir';
+    else if (cfg.kind === 'imir') to = 'kalimat';
+    else if (i !== -1) to = games[i + 1] || 'imir';
+    if (u) return { text: 'Next: ' + u.label.en, on: function () { practiceUnit(u); } };
+    var g = to && gameOfKind(to);
+    if (!g || !playable(g)) return null;
+    return { text: 'Next: ' + g.en, on: function () {
+      var entry = { v: 'sheet', draw: function () { sheet(g, true); } };
+      if (NAV.length && NAV[NAV.length - 1].v === 'sheet') NAV[NAV.length - 1] = entry; else pushView(entry.v, entry.draw);
+      startShelf(g, 't');
+    } };
   }
   function gameByKey(k) { return GAMES.filter(function (g) { return g.key === k; })[0]; }
   function tileOf(g, badge) {
@@ -283,7 +321,7 @@
     h.appendChild(SH.welcome({ name: 'Ṭalāqa', foreign: native('أَهْلًا'), lead: 'Practise Arabic with short games. Talk is for speaking, with the sound written in Latin letters. Script is for the letters, and then the word and grammar games. You can change between them at any time.',
       isNew: 'Start at the beginning: first phrases by sound, and the letters a few at a time', levels: STARTS,
       on: function (b, isNew) { chooseLevel(b); if (!isNew && GC.bandIndex(b) > 0 && window.ARSpeak) window.ARSpeak.setMode('script'); board(); if (isNew && window.Hoy) window.Hoy.startAtFirst(function () { if (VIEW === 'board') board(); }); },
-      test: n >= 6 ? { n: n, on: function () { placement(); } } : null }));
+      test: n >= 6 ? { n: n, note: 'It is in Arabic letters. If you cannot read them, choose I am new', on: function () { placement(); } } : null }));
   }
   /* Three questions a band, the easiest first, in Arabic letters (shared/shelf.js). */
   function placement() {
@@ -295,11 +333,11 @@
         x.node.setAttribute('dir', 'rtl');
         x.item.prompt.split('＿＿＿').forEach(function (part, i) {
           if (i) x.node.appendChild(el('span', 'g-gap', '＿＿＿'));
-          if (part) x.node.appendChild(UI.arText(part, x.item.level, null));
+          if (part) x.node.appendChild(UI.arText(part, 'full', null));
         });
         x.tense = x.item.cue || null;
       }
-      x.optNode = function (o) { return UI.arText(o, x.item ? x.item.level : 'full', null); };
+      x.optNode = function (o) { return UI.arText(o, 'full', null); };
       return x;
     });
     SH.placement({ screen: screen, items: items, bands: GC.BANDS, foreign: null,
@@ -430,7 +468,7 @@
     wrap.style.setProperty('--g', g.hue);
     wrap.appendChild(topBar(g.en, g.ar));
     wrap.appendChild(el('p', 'arc-sub', g.rule));
-    if (g.kind === 'imir' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'));
+    if (g.kind === 'imir' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: ' + startLine().toLowerCase() + '. The rest comes in when you are past Unit 2, or at a higher level.'));
     var gspan = GI.GRAMMAR_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
     if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
@@ -541,6 +579,8 @@
       };
       paintProgress();
       wrap.appendChild(prog);
+      wrap.appendChild(button('arc-wtbtn', 'Word test: type the words you know', function () { wordTest(g); }));
+      wrap.appendChild(el('p', 'arc-sub arc-wtsub', 'No clock. The ones you get right are never asked again.'));
       var themes = GI.grindThemes();
       if (themes.length) {
         wrap.appendChild(el('div', 'arc-group', 'Theme'));
@@ -605,6 +645,15 @@
     if (!g) return;
     var v = window.ARSpeak ? window.ARSpeak.variety() : 'lev';
     startShelf(g, 't', { talk: true, pv: v });
+  }
+  /* The word test (shared/shelf.js): right = learnt for good; nearly, wrong or "I don't know" = new for tomorrow. */
+  function wordTest(g) {
+    VIEW = 'wtest';
+    SH.wordTest({ screen: screen, hue: g.hue, foreign: null, dir: 'rtl', live: function () { return VIEW === 'wtest'; },
+      GI: GI, UI: UI, start: GI.bandStart(band()), fromStart: bandIx() > 0, text: function (e) { return e.ar; },
+      speaker: function (e) { return UI.speaker(e.ar, 'msa'); }, say: function (e) { if (window.AR.autoplay) window.AR.autoplay(e.ar, 'msa'); },
+      store: { load: function () { return loadArc().wordTest || {}; }, save: function (o) { var a = loadArc(); a.wordTest = o; saveArc(a); } },
+      sfx: function (k) { try { GS.sfx(k); } catch (e) {} }, done: redraw });
   }
   // ten untimed questions on one unit (from a card or a check result)
   function practiceUnit(u) {
@@ -672,6 +721,7 @@
       if (!GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; })) return;
       chips.appendChild(unitChip(u, pr.units[u.id], hasCard(u.card) ? function () { cardScreen(u.card, u); } : null));
     });
+    rv.appendChild(SH.key());
     rv.appendChild(chips);
     if (C.ladder().length) {
       var at = C.lastCheckAt();
@@ -839,7 +889,8 @@
     wrap.appendChild(topBar('Your check', null, goBack));
     wrap.appendChild(el('p', 'arc-sub', s.stopped
       ? 'You stopped here. This is what it shows so far.'
-      : s.allRun ? 'You have been through everything.' : 'Everything at your level, done well.'));
+      : s.allRun ? 'You have been through everything.' : 'You have been through your level.'));
+    wrap.appendChild(el('p', 'arc-check-sum', SH.checkVerdict(s.res)));
     if (!s.stopped && !s.allRun) wrap.appendChild(button('arc-btn', 'Try the ones above your level too', checkAll));
     var chips = el('div', 'arc-tchips');
     C.ladder().forEach(function (u) {
@@ -1242,6 +1293,7 @@
         sub: function () { if (ABC_HIST !== 2) { pushView('abc2'); ABC_HIST = 2; } VIEW = 'abc2'; },
         back: goBack, leave: goBack,
         round: function () { VIEW = 'round'; },
+        exam: function () { pushView('exam'); window.ARHuruf.examIntro(); },
         games: function () { if (window.ARSpeak) window.ARSpeak.setMode('script'); board(); },
         course: function () {
           if (!window.ARHuruf.unlocked()) { if (window.ARSpeak) window.ARSpeak.setMode('script'); board(); return; }
@@ -1249,7 +1301,7 @@
         }
       });
       if (window.ARSpeak && window.ARSpeak.init) window.ARSpeak.init({ board: board, push: pushView, back: goBack, round: function () { VIEW = 'round'; }, leave: function () { redraw(); } });
-      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic });
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic, next: nextAfter });
       if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1265,6 +1317,7 @@
       window.Hoy.init({
         ns: 'talaqa.', lang: 'ar', htmlLang: 'ar', foreign: 'اليوم', host: host,
         check: function (given, o) { return window.AR.check(given, [o.x].concat(o.alts || [])); },
+        level: band, tr: function (t) { return lettersKnown() ? null : window.AR.sentence(t); }, speaker: function (t) { return UI.speaker(t, 'msa'); },
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
       });

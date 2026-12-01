@@ -1,0 +1,251 @@
+// Conversations written for A1 units that had none (the lines have no recording yet). Format: see tools/desk/es-extra.js.
+## a1-03 xs-a1-03 | The list for Saturday
+brief: You're Tomás. You and Vale are counting what the café has before Saturday. She's a friend, so use tú.
+npc: Vale: Hola, Tomás. Hacemos la lista del café. ¿Cuántas mesas tenemos? | Hi, Tomás. We're making the café's list. How many tables do we have?
+intent: Say you have ten tables: eight small ones and two big ones.
+need say ten | diez / 10
+need say eight small ones: pequeñas | (ocho|8) .. pequeñas / pequeñas .. (ocho|8)
+need say two big ones: grandes | (dos|2) .. grandes / grandes .. (dos|2)
++ Tenemos diez mesas: ocho pequeñas y dos grandes.
++ Diez. Ocho son pequeñas y dos son grandes.
+y Tenemos diez: ocho mesas pequeñas y dos mesas grandes.
+y Diez mesas. Ocho pequeñas y dos grandes.
+y Tenemos 10 mesas, 8 pequeñas y 2 grandes.
+y Son diez mesas: ocho son pequeñas y dos son grandes.
+y Diez: dos grandes y ocho pequeñas.
+n Tenemos diez mesas: ocho pequeño y dos grande.
+n Tenemos dos mesas grandes.
+npc: Vale: Muy bien. ¿Y las sillas? ¿Son nuevas? | Very good. And the chairs? Are they new?
+intent: Say no, the chairs are old, and you have thirty.
+need say they are old: viejas | viejas / antiguas / no (son|están) nuevas
+need say thirty | treinta / 30
++ No, las sillas son viejas. Tenemos treinta.
++ No, son viejas. Son treinta sillas.
+y No, son viejas. Tenemos treinta sillas.
+y No. Tenemos treinta sillas viejas.
+y No, no son nuevas. Son treinta.
+y Las sillas son viejas, y son treinta.
+y No, tenemos 30 y son muy viejas.
+n No, las sillas son viejos. Son treinta.
+n Sí, son nuevas. Tenemos treinta.
+npc: Vale: Ay, no. ¿Y cuánto cuesta una silla nueva? | Oh no. And how much does a new chair cost?
+intent: Say a new chair costs eighty thousand pesos.
+need say it costs: cuesta | cuesta / vale / es / son
+need say eighty thousand | ochenta mil / 80 mil / 80.000 / 80000
++ Una silla nueva cuesta ochenta mil pesos.
++ Cuesta ochenta mil pesos.
+y Ochenta mil pesos cuesta una silla nueva.
+y Una silla cuesta ochenta mil.
+y Cuesta 80.000 pesos.
+y Una nueva vale ochenta mil pesos.
+y Son ochenta mil pesos, Vale.
+n Cuesta ochocientos pesos.
+n Cuesta ocho mil pesos.
+npc: Vale: ¿Ochenta mil? ¡No tengo ochenta mil pesos! | Eighty thousand? I don't have eighty thousand pesos!
+intent: Say neither do you.
+need say neither do you: yo tampoco | tampoco
++ Yo tampoco.
++ Yo tampoco tengo ochenta mil pesos.
+y No, yo tampoco.
+y Yo tampoco, Vale.
+y Yo tampoco tengo plata.
+y Tampoco tengo ochenta mil pesos.
+y Ay, yo tampoco.
+n Yo también.
+n Yo sí.
+npc: Vale: Bueno. Los vasos son cincuenta y dos: veinte verdes, treinta blancos y dos rojos. | All right. There are fifty-two glasses: twenty green ones, thirty white ones and two red ones.
+intent: She spoke very fast. Say you don't understand, and ask her to repeat that, please.
+need say you don't understand | no (te)? (entiendo|entendí|comprendo) / perdón / cómo
+need ask her to repeat | (me)? (repites|repetir|repite) / otra vez / más despacio
+need say please | por favor / porfa
+tu
++ No entiendo. ¿Me repites, por favor?
++ No entiendo. ¿Puedes repetir, por favor?
+y Perdón, no entiendo. ¿Puedes repetir, por favor?
+y No entiendo, Vale. Más despacio, por favor.
+y ¿Cómo? No entiendo. Otra vez, por favor.
+y No entiendo. ¿Puedes repetir los números, por favor?
+y No te entiendo. ¿Me repites más despacio, por favor?
+n Muy bien, gracias.
+n No entiendo.
+
+## a1-11 xs-a1-11 | A walk on Sunday
+brief: You're Tomás. Mariana calls on Friday about the weekend. She's a friend, so use tú.
+npc: Mariana: Hola, Tomás. ¿Qué te gustaría hacer el domingo? | Hi, Tomás. What would you like to do on Sunday?
+intent: Say you feel like walking in the mountains.
+need say you feel like it: tengo ganas de, me gustaría | tengo ganas / me (gustar*|provoca|encantar*) / quiero / quisiera
+need say walking | caminar / una caminata / pasear
+need say in the mountains | montañ* / monte / cerro / cerros
+tu
++ Tengo ganas de caminar en la montaña.
++ Me gustaría caminar por la montaña.
+y Tengo ganas de ir a caminar a la montaña.
+y Quiero caminar por las montañas.
+y Me provoca caminar en la montaña.
+y Me gustaría ir a la montaña a caminar.
+y Hola, Mariana. Tengo ganas de caminar por la montaña.
+n Tengo ganas de dormir.
+n Camino en la montaña los domingos.
+npc: Mariana: ¡Qué bien! Yo también. Pero allá hace mucho frío. ¿Tienes una chaqueta? | Great! Me too. But it's very cold there. Do you have a jacket?
+intent: Say no, and ask her if she can lend you one.
+need say no | no
+need ask her to lend you one | (me)? (prestas|prestar|prestarme|presta|prestarías)
+question
+tu
++ No, no tengo. ¿Me prestas una?
++ No. ¿Puedes prestarme una chaqueta?
+y No, no tengo chaqueta. ¿Me prestas una?
+y No. ¿Me puedes prestar una?
+y No tengo. ¿Podrías prestarme una chaqueta?
+y No, Mariana. ¿Me prestas tu chaqueta?
+y No tengo chaqueta. ¿Puedes prestarme una, por favor?
+n Sí, tengo una chaqueta negra.
+n No, no tengo chaqueta.
+npc: Mariana: Claro, tengo dos. ¿A qué hora nos vemos? | Of course, I have two. What time shall we meet?
+intent: Suggest meeting at seven at the café.
+need say at seven | siete / 7
+need say at the café | café
+tu
++ ¿Nos vemos a las siete en el café?
++ A las siete, en el café.
+y ¿Te parece a las siete en el café?
+y Nos vemos en el café a las siete.
+y A las siete de la mañana en el café.
+y ¿A las siete en el café?
+y ¿Qué tal a las 7 en el café?
+n Nos vemos a las ocho en el café.
+n A las siete.
+npc: Mariana: Perfecto. ¿Y qué necesitamos? | Perfect. And what do we need?
+intent: Say you need water, and money to buy lunch.
+need say you need it: necesitamos | necesit* / (tenemos|hay) que (llevar|traer|comprar) / hay que
+need say water | agua
+need say money to buy lunch: para comprar | (plata|dinero) .. para .. (comprar|pagar|almorzar|comer) / (plata|dinero) .. almuerzo
+tu
++ Necesitamos agua, y plata para comprar el almuerzo.
++ Necesitamos agua y dinero para comprar el almuerzo.
+y Necesitamos agua y plata para almorzar.
+y Necesitamos agua. También necesitamos plata para comprar almuerzo.
+y Tenemos que llevar agua, y dinero para comprar el almuerzo.
+y Necesitamos agua y un poco de plata para pagar el almuerzo.
+y Hay que llevar agua y plata para el almuerzo.
+n Necesitamos agua.
+n Necesitamos plata por comprar el almuerzo.
+npc: Mariana: Listo. Oye, ¿estás bien? ¿Te duele algo? | OK. Hey, are you all right? Does something hurt?
+intent: Say your head hurts a little, but you aren't ill.
+need say your head hurts: me duele la cabeza | (me duele|dolor) .. cabeza
+need say you aren't ill | no (estoy|me siento) (enfermo|mal) / no es nada / estoy bien / no .. enfermo
+tu
++ Me duele un poco la cabeza, pero no estoy enfermo.
++ Tengo un poco de dolor de cabeza, pero no estoy enfermo.
+y Me duele la cabeza un poco, pero no estoy enfermo.
+y Me duele un poco la cabeza, pero estoy bien.
+y Sí, me duele la cabeza, pero no es nada.
+y Un poco, me duele la cabeza. Pero no estoy enfermo.
+y Tengo dolor de cabeza, pero no estoy enfermo.
+n Mi cabeza es mal.
+n Estoy muy bien, gracias.
+npc: Mariana: Bueno, entonces tienes que dormir mucho. ¡Hasta el domingo! | Well, then you have to sleep a lot. See you on Sunday!
+intent: Thank her and say see you on Sunday.
+need thank her | gracias
+need say see you on Sunday | domingo / nos vemos / hasta / chao
+tu
++ Gracias, Mariana. Nos vemos el domingo.
++ Muchas gracias. ¡Hasta el domingo!
+y Gracias. Hasta el domingo, Mariana.
+y Muchas gracias, nos vemos el domingo.
+y Gracias, Mariana. ¡Chao, hasta el domingo!
+y Listo, gracias. Nos vemos el domingo a las siete.
+y Muchas gracias. ¡Chao!
+n Lo siento, no puedo.
+n Gracias.
+
+## a1-14 xs-a1-14 | Two nights at the hotel
+brief: You're Tomás. You arrive at a small hotel in Villa de Leyva. The receptionist is a stranger, so use usted.
+npc: Recepcionista: Buenas noches, señor. ¿Tiene una reserva? | Good evening, sir. Do you have a reservation?
+intent: Say good evening, and say you have a reservation for two nights.
+need say good evening or hello | buenas / buenos / hola
+need say you have a reservation | (tengo|hice|hay) .. reserva*
+need say two nights | (dos|2) noches
+usted
++ Buenas noches. Sí, tengo una reserva para dos noches.
++ Buenas noches. Sí, tengo una reserva de dos noches.
+y Hola, buenas noches. Tengo una reserva para dos noches.
+y Buenas noches, señora. Sí, hice una reserva para dos noches.
+y Buenas. Sí, tengo una reserva por dos noches.
+y Buenas noches. Tengo reserva para dos noches.
+y Buenas noches, tengo una reserva. Son dos noches.
+n Buenas noches. Quiero una habitación.
+n Sí, tengo una reserva para dos noches.
+npc: Recepcionista: Perfecto. ¿Cuál es su apellido, por favor? | Perfect. What's your last name, please?
+intent: Give your last name, Herrera, and say it's written with an h.
+need give your last name: Herrera | herrera
+need say with an h: con hache | hache / h
+usted
++ Herrera. Se escribe con hache.
++ Es Herrera, con hache.
+y Mi apellido es Herrera, con hache.
+y Herrera, con h.
+y Soy Tomás Herrera. Herrera se escribe con hache.
+y Mi apellido es Herrera y se escribe con hache.
+y Herrera, señora. Con hache.
+n Me llamo Tomás.
+n Es Herrera.
+npc: Recepcionista: Gracias, señor Herrera. Es una habitación sencilla en el tercer piso. | Thank you, Mr Herrera. It's a single room on the third floor.
+intent: Say very good, and ask if breakfast is included.
+need ask about breakfast | desayuno .. (incluid*|incluye) / (incluid*|incluye) .. desayuno / hay desayuno / con desayuno
+question
+usted
++ Muy bien. ¿El desayuno está incluido?
++ Muy bien. ¿Está incluido el desayuno?
+y Perfecto. ¿Y el desayuno está incluido?
+y Muy bien, gracias. ¿Incluye desayuno?
+y Bueno. ¿El desayuno está incluido en el precio?
+y Muy bien. ¿La habitación incluye el desayuno?
+y Gracias. ¿Es con desayuno?
+n Muy bien, gracias.
+n ¿A qué hora es la cena?
+npc: Recepcionista: Sí, señor, de siete a nueve. ¿Necesita algo más? | Yes, sir, from seven to nine. Do you need anything else?
+intent: Say yes: ask for another towel, and ask what the wifi password is.
+need ask for another towel: otra toalla | otra toalla / una toalla más / (más|dos) toallas
+need ask for the password | (clave|contraseña) .. wifi / wifi .. (clave|contraseña) / clave / contraseña
+question
+usted
++ Sí, otra toalla, por favor. ¿Y cuál es la clave del wifi?
++ Sí. ¿Me da otra toalla, por favor? ¿Y cuál es la clave del wifi?
+y Sí, necesito otra toalla. ¿Cuál es la clave del wifi?
+y Sí, por favor, otra toalla. ¿Y la clave del wifi?
+y ¿Me regala otra toalla? ¿Y cuál es la contraseña del wifi?
+y Sí. Necesito otra toalla y la clave del wifi, ¿por favor?
+y ¿Puede darme otra toalla? ¿Y la clave del wifi cuál es?
+n Sí, otro toalla, por favor. ¿Y la clave?
+n No, nada más, gracias.
+npc: Recepcionista: Claro que sí. La clave es hotelcito, todo junto y en minúscula. | Of course. The password is hotelcito, all one word and in small letters.
+intent: Thank her, and ask what time you have to check out: entregar la habitación.
+need thank her | gracias
+need ask what time | a qué hora / hasta qué hora / cuándo
+need check out: entregar la habitación | entreg* / dejar / salir / deja* / salgo / salida
+question
+usted
++ Gracias. ¿A qué hora hay que entregar la habitación?
++ Muchas gracias. ¿A qué hora tengo que entregar la habitación?
+y Gracias, señora. ¿A qué hora entrego la habitación?
+y Muchas gracias. ¿Hasta qué hora puedo dejar la habitación?
+y Gracias. ¿A qué hora tengo que salir?
+y Muchas gracias. ¿Cuándo hay que entregar el cuarto?
+y Gracias. ¿A qué hora es la salida?
+n Muchas gracias. Buenas noches.
+n ¿A qué hora es el desayuno? Gracias.
+npc: Recepcionista: A las once de la mañana. ¡Que descanse! | At eleven in the morning. Have a good rest!
+intent: Thank her and say good night.
+need thank her | gracias
+need say good night | (buenas|feliz) noche* / hasta mañana / igualmente
+usted
++ Muchas gracias. Buenas noches.
++ Gracias, hasta mañana.
+y Gracias. Buenas noches, señora.
+y Muchas gracias, feliz noche.
+y Gracias, igualmente. Buenas noches.
+y Mil gracias. ¡Hasta mañana!
+y Gracias, buenas noches.
+n Chao.
+n Buenas noches.

@@ -17,7 +17,7 @@
  *   of its topic. Slots for due and weak: GI.slotItem.
  *   IT EASES OFF. Round.cap says how hard the next question may be: it starts at the learner's level
  *   (or the game's lowest), never goes up after a miss, and after two misses in a row it goes down
- *   and gives something already seen in the round.
+ *   and gives something already seen in the round. Never more than one level under the learner's after one miss.
  *   A CORRECTION STOPS THE CLOCK, and so does a hidden page (3, 2, 1 on return).
  *
  * Round.make(A). A = { UI, GC (shuffle, bandIndex), GI, GS, SRS, lang, dir, field (the item's key for the
@@ -41,8 +41,8 @@ window.Round = (function () {
   function cap(flow, pb, lo) {
     var base = Math.max(pb, lo || 0);
     if (!flow) return lo > pb ? lo : base + 1;
-    if (flow.miss >= 2) return Math.max(lo || 0, Math.min(base - 1, flow.band == null ? base : flow.band - 1));
-    if (flow.miss === 1) return Math.max(lo || 0, Math.min(base, flow.band == null ? base : flow.band));
+    if (flow.miss >= 2) return Math.max(lo || 0, base - 2, Math.min(base - 1, flow.band == null ? base : flow.band - 1));
+    if (flow.miss === 1) return Math.max(lo || 0, base - 1, Math.min(base, flow.band == null ? base : flow.band));
     return flow.run >= 3 ? base + 1 : base;
   }
   /* A learner at the very start: level A1 and no place on the course past its second unit. Play holds words,
@@ -54,6 +54,73 @@ window.Round = (function () {
     return !(firmWords >= 100);
   }
 
+  /* Is this taught yet? from = 'A1 9.2' (unit, lesson) or 'A1 9'. The learner's place on the course decides inside its own band;
+   * without a place, or in another band, the level does. */
+  var ORDER = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  function past(from, band) {
+    var m = /^([A-C][12])(?: (\d+)(?:\.(\d+))?)?$/.exec(from || '');
+    if (!m) return true;
+    var H = window.Hoy, p = H && H.placeInfo ? H.placeInfo() : null;
+    var fb = ORDER.indexOf(m[1]), at = Math.max(ORDER.indexOf(band), 0);
+    if (p && ORDER.indexOf(p.band) >= at) {
+      var pb = ORDER.indexOf(p.band);
+      if (pb !== fb) return pb > fb;
+      return p.n > (+m[2] || 0) || (p.n === (+m[2] || 0) && p.i >= (+m[3] || 1));
+    }
+    return at >= fb;
+  }
+  /* How a round shares its sentences among the bands: d is the sentence's band less the learner's. */
+  function bandShare(d) { return d === 0 ? 65 : d === 1 ? 15 : d > 1 ? 4 : d === -1 ? 16 : d === -2 ? 3 : 1; }
+  /* Three of ten places are kept for words (or phrases) never asked, whatever is waiting: the 3rd, 6th and 9th of a round of
+   * their own, and in a mix the 2nd, 5th and 8th word (or phrase) of it. With more than twenty waiting two of ten, with more than forty one. st = the round's state of one list: asked, fresh. */
+  function doneKey(q, a) { return String(q || '').replace(/_{3,}/g, '＿＿＿') + '|' + a; }
+  function keepNew(st, mix, waiting) { return (st.fresh || 0) < (waiting > 40 ? Math.floor((st.asked + 5) / 10) : waiting > 20 ? Math.floor((st.asked + 2) / 5) : Math.floor((st.asked + (mix ? 2 : 1)) / 3)); }
+
+  /* PHRASES. What a card asks for: its English without capitals, stops and bracket, and the bracket (the tag) by itself. Hello and hi,
+   * goodbye and bye, thanks and thank you are one question. A question mark stays: "Hello?" is the telephone. */
+  var ONE = [['hello', 'hi', 'hey', 'hi there', 'hey there', 'hello there'], ['goodbye', 'bye', 'bye bye'], ['thanks', 'thank you'],
+    ['thank you very much', 'thanks very much', 'thanks so much', 'thanks a lot', 'many thanks', 'thank you so much'], ['pleased to meet you', 'nice to meet you'],
+    ['fine thanks', 'fine thank you', 'im fine thanks', 'im fine thank you', 'im well thank you', 'im well thanks', 'well thanks'], ['how are you?', 'hows it going?', 'how are things?'],
+    ['sorry', 'im sorry'], ['ok', 'okay']], ONEOF = {};
+  ONE.forEach(function (g) { g.forEach(function (w) { ONEOF[w] = g[0]; }); });
+  function ask(en) {
+    var tag = [], t = String(en || '').toLowerCase().replace(/\(([^)]*)\)/g, function (_, x) { tag.push(x.trim()); return ' '; });
+    t = t.replace(/[.,;:!…'’"“”¡¿]/g, '').replace(/\s+/g, ' ').replace(/ \?/g, '?').trim();
+    return { k: ONEOF[t] || t, exact: t, tag: tag.join(', ') };
+  }
+  // would an answer to card b also answer card a? (a and b: what ask gave)
+  function answers(a, b) {
+    if (a.k !== b.k || b.tag === 'in reply') return false;
+    return a.tag === b.tag || (!a.tag && a.exact === b.exact);
+  }
+  // two cards whose questions do not tell them apart: never one the wrong choice for the other
+  function clash(e, o) {
+    var a = e.ask || (e.ask = ask(e.en)), b = o.ask || (o.ask = ask(o.en));
+    return a.k === b.k && (!a.tag || !b.tag || a.tag === b.tag);
+  }
+  /* Every text that answers a phrase card: its own, its alternatives, and those of every card that asks the same.
+   * list = the cards (each with en), texts(card) -> its texts. */
+  function alsoRight(e, list, texts) {
+    var me = e.ask || (e.ask = ask(e.en)), out = texts(e).slice();
+    list.forEach(function (o) {
+      if (o === e || !answers(me, o.ask || (o.ask = ask(o.en)))) return;
+      texts(o).forEach(function (t) { if (t && out.indexOf(t) === -1) out.push(t); });
+    });
+    return out;
+  }
+
+  /* The speaker, drawn in the colour of the text round it (no emoji). */
+  function icon() {
+    var NS = 'http://www.w3.org/2000/svg';
+    if (!document.createElementNS) return document.createTextNode('');
+    var s = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path');
+    s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('class', 'spk-i'); s.setAttribute('aria-hidden', 'true');
+    p.setAttribute('d', 'M3 9v6h4l5 4V5L7 9H3zm12.5 3a4 4 0 0 0-2-3.5v7a4 4 0 0 0 2-3.5zm-2-8v2.1a6.2 6.2 0 0 1 0 11.8V20a8.2 8.2 0 0 0 0-16z');
+    p.setAttribute('fill', 'currentColor');
+    s.appendChild(p);
+    return s;
+  }
+
   /* The whole sentence, with the answer in its gap. [before, answer, after], or null when there is not one gap. */
   function whole(prompt, answer) {
     var parts = String(prompt || '').split('＿＿＿');
@@ -63,6 +130,7 @@ window.Round = (function () {
     var a = String(answer);
     if (/^[\s¿¡"“«]*$/.test(before)) a = a.charAt(0).toUpperCase() + a.slice(1);
     else if (/[a-zà-ÿа-я]['’]\s*$/i.test(before)) before = before.replace(/\s+$/, '');
+    if (/['’]$/.test(a)) after = after.replace(/^\s+/, '');          // l'eau, not l' eau
     return [before, a, after];
   }
 
@@ -111,6 +179,7 @@ window.Round = (function () {
       function show(item) {
         current = item;
         dealt++;
+        if (!item.retry) doneKeys[doneKey(item.prompt, item.answer)] = 1;
         resolved = false;
         itemStart = Date.now();
         itemWindow = perItemClock ? suddenWindow(runLen) : GS.limitFor(item) * 3;
@@ -125,7 +194,8 @@ window.Round = (function () {
       var curve = [], ghost = !!(cfg.duration && (cfg.ghostAt || (!noRec && GS.hasGhost(cfg.key))));
       var ghostAt = cfg.ghostAt || function (ms) { return GS.ghostAt(cfg.key, ms); };
       var score = 0, shownScore = 0, combo = 0, bestCombo = 0, comboBefore = 0, rungBefore = rung;
-      var seen = 0, asked = 0, right = 0, hardest = null, runLen = 0, bestRun = 0, misses = [], gotNew = [], usedPrompts = {};
+      var seen = 0, asked = 0, right = 0, hardest = null, runLen = 0, bestRun = 0, misses = [], gotNew = [], goods = [], touched = {}, doneKeys = {}, usedPrompts = {};
+      var before = A.known ? A.known(cfg) : [];                  // what was known when the round began: the end says what came
       var ended = false, paused = false, pausedAt = 0, recordHit = false;
       /* Why the clock is stopped: a correction, the app being hidden, the keyboard sheet. */
       var holds = { fb: false, vis: false, kbd: false };
@@ -365,6 +435,8 @@ window.Round = (function () {
 
       // ---- the memory and the error log ------------------------------------------------
       function writeBack(item, result, unsure) {
+        if (item.id) touched[item.id] = 1;
+        if (result === 'good' && !item.retry) goods.push(item);
         if (result === 'good' || result === 'near') {
           if (item.id && S) {
             /* Looked at before enrol: a typed right answer on an item never met is permanently learnt (srs.js, rule
@@ -396,7 +468,7 @@ window.Round = (function () {
       function keyOf(it) { return it.key || (it.prompt || '') + '|' + (it[F] || it.answer || '') + '|' + (it.variety || '') + (it.hear ? 'h' : ''); }
       function dealOpts() {
         var o = A.opts ? A.opts(cfg) : {};
-        o.grind = grindState; o.count = cfg.count || 0; o.gkind = cfg.kind; o.flow = flow;
+        o.done = calm ? doneKeys : null; o.grind = grindState; o.count = cfg.count || 0; o.gkind = cfg.kind; o.flow = flow;
         return o;
       }
       function nextItem() {
@@ -425,7 +497,8 @@ window.Round = (function () {
         }
         var grinds = cfg.kind === A.words || cfg.kind === A.phrases;
         var fixed = cfg.deck || cfg.topic;
-        if (!fixed && !cfg.draw && !grinds && !cfg.vf && !cfg.irr && !(cfg.vfilter) && revisitNow() && GI.missDeck) {
+        var picked = (cfg.tenses && cfg.tenses.length) || (cfg.topics && cfg.topics.length) || (cfg.tags && cfg.tags.length);       // a topic chosen is what comes
+        if (!picked && !fixed && !cfg.draw && !grinds && !cfg.vf && !cfg.irr && !(cfg.vfilter) && revisitNow() && GI.missDeck) {
           var deck = GI.missDeck(cfg.kind, 20, cfg.tile);
           for (var d = 0; d < 6 && deck.length; d++) {
             var cand = GI.deckItem(deck, rng, { tapFirst: cfg.tapFirst });
@@ -447,7 +520,7 @@ window.Round = (function () {
                   : cfg.topic && GI.weakItem ? GI.weakItem(cfg.topic, rung, rng)
                   : GI.next(cfg.kind, rung, rng, dealOpts());
           if (!got) continue;
-          fallback = got;
+          if (!calm || !doneKeys[doneKey(got.prompt, got.answer)]) fallback = got;       // a calm round never asks the same again outside the retry
           if (!usedPrompts[keyOf(got)]) { item = got; break; }
         }
         item = item || fallback;
@@ -569,7 +642,7 @@ window.Round = (function () {
       }
       /* The answer, in its sentence when it has one. Returns { node, said } (said: for a screen reader). */
       function answerNode(item) {
-        var isScript = X && !item.ansLatin;
+        var isScript = X && !item.ansLatin && !item.latin;
         var head = item.kind === 'listen' && item[F] ? item[F] : item.reveal && item.play === 'build' ? item.reveal : item.answer;
         var span = el('div', 'g-fb-answer');
         var w = item.fixed ? null : (X ? item[X.pFlag] : !isPair(item)) ? whole(item.prompt, item.answer) : null;
@@ -585,7 +658,7 @@ window.Round = (function () {
           span.appendChild(s);
           head = w.join('');
         } else if (isScript) span.appendChild(X.node(head, 'big'));
-        else if (item.ansLatin) span.appendChild(el('span', 'g-fb-sent', head));
+        else if (item.ansLatin || item.latin) span.appendChild(el('span', 'g-fb-sent', head));
         else span.appendChild(foreign('span', 'g-fb-sent', head));
         var sp = null;
         if (X) sp = item.say && UI.speaker(item.say.t, item.say.v);
@@ -638,7 +711,7 @@ window.Round = (function () {
         fbHost.appendChild(box);
 
         /* "That counts too": only where the learner wrote or built a line and the app said no. */
-        if (A.claim && (typedIt || builtIt) && result === 'wrong' && !timedOut && item.prompt) {
+        if (A.claim && (typedIt || builtIt) && result === 'wrong' && !timedOut && item.prompt && !(GI.otherWord && GI.otherWord(item, lastTyped))) {
           var mine = el('button', 'g-mine', 'Mine is right too');
           mine.type = 'button';
           mine.addEventListener('click', function () {
@@ -701,12 +774,13 @@ window.Round = (function () {
         itemHost.appendChild(p);
         var sub = subEl(item);
         if (sub) itemHost.appendChild(sub);
-        if (typeHost.hidden && dealt > 1) { try { p.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }
+        if (typeHost.hidden) { try { p.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }
         return p;
       }
       function listenButton(say) {
-        var b = el('button', 'spk big', '🔊');
+        var b = el('button', 'spk big');
         b.type = 'button';
+        b.appendChild(icon());
         b.setAttribute('aria-label', 'Hear it');
         b.addEventListener('click', function () { if (X.api() && X.api().play) X.api().play(say.t, say.v); });
         return b;
@@ -766,7 +840,8 @@ window.Round = (function () {
         var box = el('div', 'g-sub' + (item.sub ? ' shown' : ''));
         if (item.sub) box.appendChild(native(el('span', 'g-sub-t'), item.sub));
         if (item.cue) box.appendChild(native(el('div', 'g-cue'), item.cue));
-        if (item.peek && item.peek !== item.sub) {
+        if (item.peek && item.peek !== item.sub && item.easy) box.appendChild(native(el('div', 'g-sub-en'), item.peek));      // the very start: the English stands there
+        else if (item.peek && item.peek !== item.sub) {
           var b = el('button', 'g-peek', 'English');
           b.type = 'button';
           b.addEventListener('click', function () { clear(b); native(b, item.peek); b.classList.add('shown'); });
@@ -795,6 +870,7 @@ window.Round = (function () {
       }
       function optionList(item) {
         var opts = el('div', 'g-options');
+        if (item.kind) opts.classList.add('k-' + item.kind);
         if (item.optBig) opts.classList.add('big');
         item.options.forEach(function (o) {
           var b = optionButton(item, o);
@@ -879,8 +955,9 @@ window.Round = (function () {
 
       /* Listening (Juegos): the sentence is spoken, as often as you like. */
       function renderListen(item) {
-        var wrap = el('div', 'g-listen'), speaker = el('button', 'g-speaker', '🔊');
+        var wrap = el('div', 'g-listen'), speaker = el('button', 'g-speaker');
         speaker.type = 'button';
+        speaker.appendChild(icon());
         speaker.setAttribute('aria-label', 'Hear it again');
         function say() { if (window.Speak) window.Speak.speak(item[F], { rate: item.rate }); }
         speaker.addEventListener('click', function () { if (!resolved) say(); });
@@ -1067,7 +1144,7 @@ window.Round = (function () {
         var p = el('div', 'g-over-new' + (cls ? ' ' + cls : ''));
         p.appendChild(el('b', null, title));
         var s = foreign('span', null);
-        items.forEach(function (t, i) { if (i) s.appendChild(document.createTextNode(', ')); s.appendChild(X ? X.node(t) : document.createTextNode(t)); });
+        items.forEach(function (t, i) { t = String(t).replace(/\.$/, ''); if (i) s.appendChild(document.createTextNode(', ')); s.appendChild(X ? X.node(t) : document.createTextNode(t)); });
         p.appendChild(s);
         return p;
       }
@@ -1117,12 +1194,21 @@ window.Round = (function () {
           over.appendChild(stats);
         }
 
-        var nw = list('New today: ', gotNew.filter(function (t, i) { return gotNew.indexOf(t) === i; }));
+        var newOnes = gotNew.filter(function (t, i) { return gotNew.indexOf(t) === i; });
+        var nw = list('New today: ', newOnes);
         if (nw) over.appendChild(nw);
-        if (A.cover && !replay) A.cover(cfg).forEach(function (t) { over.appendChild(el('p', 'g-over-cover', t)); });
+        var did = [];
+        goods.forEach(function (g) { var t = g.kind === 'listen' && g[F] ? g[F] : g.reveal && g.play === 'build' ? g.reveal : g.answer; if (!g.ansLatin && !g.optEn && did.indexOf(t) === -1 && newOnes.indexOf(t) === -1) did.push(t); });
+        var okl = calm || replay ? list('Right: ', did, 'is-right') : null;
+        if (okl) over.appendChild(okl);
+        if (A.known && !replay) knownLines().forEach(function (t) { over.appendChild(el('p', 'g-over-cover', t)); });
+        else if (A.cover && !replay) A.cover(cfg).forEach(function (t) { over.appendChild(el('p', 'g-over-cover', t)); });
+        if (A.known && A.cover && !replay) A.cover(cfg, true).forEach(function (t) { over.appendChild(el('p', 'g-over-cover', t)); });
+        var back1 = calm || replay ? comesBack() : null;
+        if (back1) over.appendChild(el('p', 'g-over-cover g-over-back', back1));
 
         var acts = el('div', 'g-over-acts');
-        var again1 = el('button', 'g-again', cfg.againLabel || 'Play again');
+        var again1 = el('button', 'g-again', cfg.againLabel || (counted ? 'Ten more' : 'Play again'));
         again1.type = 'button';
         again1.addEventListener('click', function () { if (cfg.again) cfg.again(); else { var c2 = copy(cfg); delete c2.replay; if (cfg.replay) c2.count = cfg.baseCount || c2.count; run(host, c2); } });
         if (misses.length) {
@@ -1134,7 +1220,7 @@ window.Round = (function () {
             var eng = m.peek || (isPair(m) ? m.en || m.prompt : m.en || null);
             var ma = el('div', 'g-miss-a');
             var full = m.fixed || (w ? w.join('') : m.reveal || m.answer);
-            if (m.ansLatin) ma.textContent = m.answer;
+            if (m.ansLatin || m.latin) ma.textContent = m.reveal || m.answer;
             else if (X) ma.appendChild(X.node(full));
             else { ma.setAttribute('lang', A.lang); if (w) { ma.appendChild(document.createTextNode(w[0])); ma.appendChild(el('b', null, w[1])); ma.appendChild(document.createTextNode(w[2])); } else ma.textContent = full; }
             if (!w && !eng && m.prompt) eng = m.prompt;
@@ -1143,9 +1229,8 @@ window.Round = (function () {
             ml.appendChild(r);
           });
           over.appendChild(ml);
-          over.appendChild(el('p', 'g-over-note',
+          if (!back1) over.appendChild(el('p', 'g-over-note',
             cfg.draw ? 'You can play these again now.'
-            : calm ? 'These come back tomorrow.'
             : cfg.kind === A.words || cfg.kind === A.phrases ? 'These come first in your next round.'
             : 'These come back in your next rounds.'));
           var re = el('button', 'g-again g-replay', 'Play these again');
@@ -1156,6 +1241,16 @@ window.Round = (function () {
             run(host, c2);
           });
           acts.appendChild(re);
+          again1.className = 'g-again g-second';
+        }
+        /* Nine or ten right: one step further on (the app says which), and the same again stays second. */
+        var nx = !replay && counted && right >= 9 && right >= seen - 1 && hooks.next ? hooks.next(cfg) : null, nextB = null;
+        if (nx) {
+          nextB = el('button', 'g-again g-next', nx.text);
+          nextB.type = 'button';
+          nextB.addEventListener('click', nx.on);
+          acts.insertBefore(nextB, acts.firstChild);
+          if (misses.length) re.className += ' g-second';
           again1.className = 'g-again g-second';
         }
         acts.appendChild(again1);
@@ -1178,7 +1273,36 @@ window.Round = (function () {
 
         host.appendChild(over);
         toTop();
-        setTimeout(function () { try { var f = misses.length ? re : again1; f.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }, 30);
+        setTimeout(function () { try { var f = nextB || (misses.length ? re : again1); f.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ } }, 30);
+      }
+      /* What is known now, of the kinds this round was about: [{ what: 'words', n }] before and after. */
+      function knownLines() {
+        var now = A.known(cfg), was = {}, out = [];
+        before.forEach(function (k) { was[k.what] = k.n; });
+        now.forEach(function (k) { k.more = k.n - (was[k.what] || 0); });
+        var moved = now.filter(function (k) { return k.more > 0; });
+        if (!moved.length) moved = now.slice().sort(function (x, y) { return y.n - x.n; }).slice(0, 1);
+        moved.forEach(function (k) { if (k.n) out.push((k.n === 1 ? k.one || k.what : k.what) + ' known: ' + GS.fmt(k.n) + (k.more > 0 ? ', ' + k.more + ' more than before' : '')); });
+        return out.map(function (t) { return t.charAt(0).toUpperCase() + t.slice(1); });
+      }
+      /* When what was asked in this round is asked again, and what is done with. */
+      function comesBack() {
+        if (!S || !S.state) return null;
+        var td = S.today(), by = {}, done = 0, days = [];
+        Object.keys(touched).forEach(function (id) {
+          var c = S.state(id);
+          if (!c || typeof c !== 'object') return;
+          if (c.learnt) { done++; return; }
+          var d = Math.max(1, (c.due == null ? td : c.due) - td);
+          if (!by[d]) { by[d] = 0; days.push(d); }
+          by[d]++;
+        });
+        if (!days.length && !done) return null;
+        days.sort(function (x, y) { return x - y; });
+        var bits = days.slice(0, 3).map(function (d) { return by[d] + (d === 1 ? ' tomorrow' : ' in ' + d + ' days'); }), later = 0;
+        days.slice(3).forEach(function (d) { later += by[d]; });
+        if (later) bits.push(later + ' later');
+        return (bits.length ? 'They come back: ' + bits.join(', ') + '.' : '') + (done ? (bits.length ? ' ' : '') + 'Finished for good: ' + done + '.' : '');
       }
       /* A topic missed in this round that has been missed three times or more: offered as ten calm questions. */
       function weakSpot() {
@@ -1201,5 +1325,5 @@ window.Round = (function () {
     return { run: run, hooks: function (h) { Object.keys(h).forEach(function (k) { hooks[k] = h[k]; }); }, adapter: A };
   }
 
-  return { make: make, cap: cap, novice: novice, whole: whole };
+  return { make: make, cap: cap, novice: novice, whole: whole, past: past, bandShare: bandShare, keepNew: keepNew, doneKey: doneKey, ask: ask, answers: answers, clash: clash, alsoRight: alsoRight, icon: icon };
 })();

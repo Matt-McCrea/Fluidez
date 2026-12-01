@@ -398,7 +398,9 @@
        "x": "Is mac léinn mé.",
        "alts": [
         "Mac léinn is ea mé.",
-        "Is mac léinn mise."
+        "Is mac léinn mise.",
+        "Is scoláire mé.",
+        "Is dalta mé."
        ],
        "why": "Is, job, person."
       },
@@ -413,7 +415,10 @@
       {
        "en": "He is not a carpenter.",
        "x": "Ní siúinéir é.",
-       "why": "ní, job, person."
+       "why": "ní, job, person.",
+       "alts": [
+        "Ní saor adhmaid é."
+       ]
       },
       {
        "en": "Are you a doctor? (one person)",
@@ -437,7 +442,12 @@
        "x": "Cén obair a dhéanann tú?",
        "alts": [
         "Cén post atá agat?",
-        "Cad é an obair a dhéanann tú?"
+        "Cad é an obair a dhéanann tú?",
+        "Cad a dhéanann tú?",
+        "Cén tslí bheatha atá agat?",
+        "Cén sórt oibre a dhéanann tú?",
+        "Cén obair a bhíonn ar siúl agat?",
+        "Cad í an obair a dhéanann tú?"
        ],
        "why": "obair = work."
       },
@@ -470,13 +480,15 @@
         {
          "label": "What you do",
          "type": "regex",
-         "pattern": "(^|[\\s.])is \\S+"
+         "pattern": "(^|[\\s.])is \\S+|i mo \\S+"
         },
         {
          "label": "What you don't do",
          "type": "contains",
          "any": [
-          "ní"
+          "ní",
+          "níl mé",
+          "nílim"
          ]
         },
         {
@@ -484,7 +496,11 @@
          "type": "contains",
          "any": [
           "cén obair",
-          "cad a dhéanann tú"
+          "cad a dhéanann tú",
+          "céard a dhéanann tú",
+          "cén post",
+          "cén tslí bheatha",
+          "cén sórt oibre"
          ]
         }
        ],
@@ -887,7 +903,8 @@
        "en": "That is Nóra.",
        "x": "Sin í Nóra.",
        "alts": [
-        "Is í sin Nóra."
+        "Is í sin Nóra.",
+        "Siúd í Nóra."
        ],
        "why": "A woman is í."
       },
@@ -895,7 +912,9 @@
        "en": "Who is that? (a man)",
        "x": "Cé hé sin?",
        "alts": [
-        "Cé hé siúd?"
+        "Cé hé siúd?",
+        "Cé hé an fear sin?",
+        "Cé sin?"
        ],
        "why": "hé is for a man."
       },
@@ -934,7 +953,8 @@
        "x": "Seo é mo chara, Seán.",
        "alts": [
         "Is é seo mo chara, Seán.",
-        "Seo mo chara, Seán."
+        "Seo mo chara, Seán.",
+        "Seo é Seán, mo chara."
        ],
        "why": "After mo, cara becomes chara."
       }
@@ -1378,7 +1398,8 @@
        "en": "It is a picture. It is old.",
        "x": "Is pictiúr é. Tá sé sean.",
        "alts": [
-        "Pictiúr is ea é. Tá sé sean."
+        "Pictiúr is ea é. Tá sé sean.",
+        "Pictiúr atá ann. Tá sé sean."
        ],
        "why": "Noun with is and é; adjective with tá and sé."
       },
@@ -2454,9 +2475,9 @@
   {
    "kind": "gap",
    "lesson": "a1-03-l1",
-   "q": "___ dochtúir mé.",
+   "q": "___ cócaire mé.",
    "x": "Ní",
-   "en": "I am not a doctor.",
+   "en": "I am not a cook.",
    "why": "ní takes the place of is."
   },
   {
@@ -2470,9 +2491,9 @@
   {
    "kind": "gap",
    "lesson": "a1-03-l2",
-   "q": "Seo ___ mo chara, Áine.",
+   "q": "Sin ___ mo chara, Síle.",
    "x": "í",
-   "en": "This is my friend, Áine.",
+   "en": "That is my friend, Síle.",
    "why": "A woman is í."
   },
   {
@@ -2508,20 +2529,21 @@
   {
    "kind": "type",
    "lesson": "a1-03-l1",
-   "en": "Are you a student? (one person)",
-   "x": "An mac léinn thú?",
+   "en": "Are you a cook? (one person)",
+   "x": "An cócaire thú?",
    "alts": [
-    "An mac léinn tú?",
-    "An mac léinn tusa?"
+    "An cócaire tú?",
+    "An cócaire tusa?"
    ],
    "why": "an, job, person."
   },
   {
-   "en": "What work do you do?",
-   "x": "Cén obair a dhéanann tú?",
+   "en": "What work does Nóra do?",
+   "x": "Cén obair a dhéanann Nóra?",
    "alts": [
-    "Cén post atá agat?",
-    "Cad é an obair a dhéanann tú?"
+    "Cén post atá ag Nóra?",
+    "Cad é an obair a dhéanann Nóra?",
+    "Cad a dhéanann Nóra?"
    ],
    "why": "obair = work.",
    "kind": "type",

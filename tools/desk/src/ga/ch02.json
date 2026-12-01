@@ -478,7 +478,10 @@
       {
        "en": "Are there cats here?",
        "x": "An bhfuil cait anseo?",
-       "why": "cait is cats."
+       "why": "cait is cats.",
+       "alts": [
+        "An bhfuil aon chait anseo?"
+       ]
       },
       {
        "en": "Thank you, Seán.",
@@ -939,7 +942,8 @@
        "x": "Is as Baile Átha Cliath í.",
        "alts": [
         "Is as Baile Átha Cliath di.",
-        "Tá sí as Baile Átha Cliath."
+        "Tá sí as Baile Átha Cliath.",
+        "Is as Áth Cliath í."
        ],
        "why": "After is, she is í."
       },
@@ -998,12 +1002,12 @@
         {
          "label": "Where you are from",
          "type": "regex",
-         "pattern": "is as .*(mé|mise)"
+         "pattern": "((is|táim|tá mé) (as|ó) )"
         },
         {
          "label": "Where a friend is from",
          "type": "regex",
-         "pattern": "is as[\\s\\S]*is as"
+         "pattern": "((is( mise)?|táim|tá \\S+) (as|ó) [\\s\\S]*){2}"
         },
         {
          "label": "Ask",
@@ -1012,7 +1016,8 @@
           "cárb as",
           "cad as",
           "cé as",
-          "agus tusa"
+          "agus tusa",
+          "cá as"
          ]
         }
        ],
@@ -2588,17 +2593,17 @@
   {
    "kind": "gap",
    "lesson": "a1-02-l1",
-   "q": "Dia duit, a ___.",
+   "q": "Slán, a ___.",
    "x": "Sheáin",
-   "en": "Hello, Seán.",
+   "en": "Goodbye, Seán.",
    "why": "S becomes Sh and the end becomes slender."
   },
   {
    "kind": "gap",
    "lesson": "a1-02-l1",
-   "q": "Tá ___ anseo.",
+   "q": "Níl ___ anseo.",
    "x": "báid",
-   "en": "There are boats here.",
+   "en": "There are no boats here.",
    "why": "The i makes the d slender: boats."
   },
   {
@@ -2683,12 +2688,12 @@
   {
    "kind": "type",
    "lesson": "a1-02-l3",
-   "en": "I am learning Irish, but it is hard.",
-   "x": "Tá mé ag foghlaim Gaeilge, ach tá sé deacair.",
+   "en": "Nóra is learning Irish now, but it is hard.",
+   "x": "Tá Nóra ag foghlaim Gaeilge anois, ach tá sé deacair.",
    "alts": [
-    "Táim ag foghlaim Gaeilge, ach tá sé deacair.",
-    "Tá mé ag foghlaim na Gaeilge, ach tá sí deacair.",
-    "Táim ag foghlaim na Gaeilge, ach tá sí deacair."
+    "Tá Nóra ag foghlaim na Gaeilge anois, ach tá sí deacair.",
+    "Tá Nóra ag foghlaim Gaeilge anois, ach tá sí deacair.",
+    "Anois tá Nóra ag foghlaim Gaeilge, ach tá sé deacair."
    ],
    "why": "Verb first in both halves."
   }

@@ -746,7 +746,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     has('arc-back')[0].click(); ok(has('arc-jugar').length === 1, 'back from All games is not the home');
     has('arc-row')[1].click(); ok(has('arc-tchip').length === W.TenseCheck.LADDER.length, 'Progress has no tense chips');
     history.back(); ok(has('arc-jugar').length === 1, 'the phone\'s back did not go home');
-    has('arc-row')[2].click(); ok(/Game tones: on/.test(STAGE.textContent) && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
+    has('arc-row')[2].click(); ok(/Game tones/.test(STAGE.textContent) && has('arc-switch').every(b => b.getAttribute('role') === 'switch') && has('arc-switch').length >= 1 && /Backup/.test(STAGE.textContent), 'Settings lacks tones or backup');
     has('arc-back')[0].click();
 
     // the sheet: ten calm questions first, and a tense picker on Verbs only
@@ -1823,7 +1823,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ok(has('cv-row').length === 0 && !has('arc-convos').length && has('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, 'the Frases sheet keeps just its two modes');
   cvTile();
   ok(has('cv-row').length === W.ES_CONVOS.length && /Conversaciones/.test(STAGE.textContent), 'the tile lists every conversation');
-  ok(has('cv-row').every(r => /A1|A2|B1/.test(r.textContent) && r.textContent.indexOf('done') === -1 && /you/.test(r.textContent)), 'each row shows its title, band and role, no tick yet');
+  ok(has('cv-row').every(r => /A1|A2|B1/.test(r.textContent) && r.textContent.indexOf('done') === -1 && !/\byou\b(?! are)/.test(r.textContent)), 'each row shows its title and band, the role only when it is not you, no tick yet');
   ok(noDash(STAGE.textContent), 'no dashes on the conversations screen');
   W.Shell.go(); frasesTile();
   chip(FOOD).click(); chip(TRIP).click();
@@ -1836,7 +1836,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
   ok(has('cv-bubble').length === first.lines.length && has('cv-me').length === mine && has('cv-them').length === first.lines.length - mine, 'every line is a bubble, the learner on one side');
   ok(has('cv-en').length === first.lines.length && has('cv-bubble').every(b => b.all(n => n.cls().includes('cv-en')).length === 1), 'the English is under each line');
   ok(has('cv-me').every(b => b.all(n => n.cls().includes('cv-es')).length === 1) && STAGE.textContent.indexOf(first.lines[0].es) !== -1, 'the Spanish is in the bubble');
-  ok(/Practise your part/.test(STAGE.textContent) && /you, talking to /.test(STAGE.textContent) && /Pick the right line/.test(STAGE.textContent), 'title, roles and the practise button');
+  ok(/Practise your part/.test(STAGE.textContent) && /A\d · talking to /.test(STAGE.textContent) && /Pick the right line/.test(STAGE.textContent), 'title, roles and the practise button');
   ok(noDash(STAGE.textContent), 'no dashes on the conversation screen');
   { // the voices: a speaker on every recorded line, and Escuchar todo
     ok(has('cv-spk').length === first.lines.length && has('cv-playall').length === 1, 'a speaker on every line and one Escuchar todo: ' + has('cv-spk').length);
@@ -1860,7 +1860,7 @@ ok(!!t && W.GameItems.grade(t, t.answer) === 'good', 'a correct answer did not g
     const keep = W.ES_CONVOS;
     W.ES_CONVOS = keep.concat([Object.assign({}, first, { id: 'fx-man', roles: { a: 'You (a man)', b: 'Laura' } }), Object.assign({}, first, { id: 'fx-cust', roles: { a: 'Customer', b: 'Waiter' } })]);
     CV.open('fx-man');
-    ok(/you \(a man\), talking to Laura/.test(STAGE.textContent) && /Practise your part/.test(STAGE.textContent), 'a You role reads tú, the bracket kept');
+    ok(/you are a man, talking to Laura/.test(STAGE.textContent) && /Practise your part/.test(STAGE.textContent), 'a You role reads tú, the bracket kept');
     CV.open('fx-cust');
     ok(/your role: Customer, talking to Waiter/.test(STAGE.textContent) && /Practise: your role: Customer/.test(STAGE.textContent), 'another role is named');
     const flip = Object.assign({}, first, { id: 'fx-flip', you: 'b', roles: { a: 'Waiter', b: 'You' } });

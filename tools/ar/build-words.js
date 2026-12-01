@@ -54,6 +54,22 @@ out.forEach(w => { w._s = Math.log10(1 + count(w.ar)) + { 1: 20, 2: 10, 3: 0 }[w
 out.sort((a, b) => b._s - a._s);
 out.forEach((w, i) => { w.r = i + 1; w.b = i < 650 ? 'A1' : i < 1300 ? 'A2' : i < 2000 ? 'B1' : 'B2'; delete w._s; delete w.t; });
 
+// one card per word: what stood twice with one meaning is one, at its first rank (src/word-merge.json); real pairs keep their own glosses
+const MG = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'word-merge.json'), 'utf8'));
+{
+  const first = new Map(), nth = new Map();
+  for (let i = 0; i < out.length; i++) {
+    const w = out[i];
+    if (MG.two[w.ar]) { const k = nth.get(w.ar) || 0; nth.set(w.ar, k + 1); if (MG.two[w.ar][k]) w.en = MG.two[w.ar][k]; continue; }
+    if (!MG.one[w.ar]) continue;
+    const a = first.get(w.ar);
+    if (!a) { w.en = MG.one[w.ar]; first.set(w.ar, w); continue; }
+    if (!a.pl && w.pl) a.pl = w.pl;
+    out.splice(i--, 1);
+  }
+  Object.keys(MG.one).concat(Object.keys(MG.two)).forEach(k => { if (!first.has(k) && !nth.has(k)) { console.log('word-merge: no word ' + k); process.exitCode = 1; } });
+}
+
 // homographs: words that look the same without vowels keep their vowels at the help level
 const byBare = new Map();
 out.forEach(w => { const b = AR.strip(w.ar); byBare.set(b, (byBare.get(b) || []).concat(w)); });

@@ -539,7 +539,7 @@ async function playRound(cfg, plan) {
     const r = await playRound({ key: 'speel:t', title: 'Speel', kind: 'speel', hue: '#f0b840', count: 3, duration: null }, [true, false, true, true]);
     await waitFor(() => !!overEl(), 1500, 'the Rustig end screen');
     ok(!!overEl(), 'Rustig: no end screen');
-    ok(allText().indexOf('Opnieuw') !== -1 || allText().indexOf('Play again') !== -1, 'end screen: no play again');
+    ok(allText().indexOf('Opnieuw') !== -1 || allText().indexOf('Ten more') !== -1 && /They come back: /.test(allText()), 'end screen: no Ten more, or not when it comes back');
     const st = GS.stats('speel:t');
     ok(st.plays === 1 && st.seen === 3 && st.right === 2, `Rustig was filed as ${JSON.stringify([st.plays, st.seen, st.right])}`);
     ok(allText().indexOf('1 / 3') === -1, 'the counter should be gone on the end screen');
@@ -914,7 +914,7 @@ async function playRound(cfg, plan) {
     ok(byCls('cv-row').length === 0 && !byCls('arc-convos').length && byCls('arc-modes')[0].all(n => n.tagName === 'BUTTON').length === 2, 'the Zinnen sheet keeps just its two modes');
     cvTile();
     ok(byCls('cv-row').length === W.NL_CONVOS.length && /Conversations/.test(allText()), 'the tile lists every conversation');
-    ok(byCls('cv-row').every(r => /A1|A2|B1/.test(text(r)) && text(r).indexOf('done') === -1 && /you/.test(text(r))), 'each row shows its title, band and role, no tick yet');
+    ok(byCls('cv-row').every(r => /A1|A2|B1/.test(text(r)) && text(r).indexOf('done') === -1 && !/\byou\b(?! are)/.test(text(r))), 'each row shows its title and band, the role only when it is not you, no tick yet');
     ok(noDash(allText()), 'no dashes on the conversations screen');
     phraseTile(); chip('All topics').click(); chip('Greetings').click(); chip('About me').click();
 
@@ -931,7 +931,7 @@ async function playRound(cfg, plan) {
     ok(byCls('cv-bubble').length === first.lines.length && byCls('cv-me').length === mine && byCls('cv-them').length === first.lines.length - mine, 'every line is a bubble, the learner on one side');
     ok(byCls('cv-en').length === first.lines.length && byCls('cv-bubble').every(b => b.all(n => n.cls().includes('cv-en')).length === 1), 'the English is under each line');
     ok(byCls('cv-me').every(b => b.all(n => n.cls().includes('cv-nl')).length === 1) && allText().indexOf(first.lines[0].nl) !== -1, 'the Dutch is in the bubble');
-    ok(/Practise your part/.test(allText()) && /you, talking to /.test(allText()) && /Pick the right line/.test(allText()), 'title, roles and the practise button');
+    ok(/Practise your part/.test(allText()) && /A\d · talking to /.test(allText()) && !/you, talking/.test(allText()) && /Pick the right line/.test(allText()), 'title, roles and the practise button');
     ok(noDash(allText()), 'no dashes on the conversation screen');
     ok(byCls('cv-spk').length === first.lines.length && byCls('cv-playall').length === 1, 'a speaker on every line and one Play it all');
     if (Object.keys(W.NL_CONVO_AUDIO || {}).length) ok(W.NL_CONVOS.every(c => c.lines.every((l, i) => /^audio\/c-[0-9a-f]+\.bin#\d+,\d+$/.test(W.NL_CONVO_AUDIO[c.id + '#' + i] || ''))), 'every conversation line in Vlot has a voice');   // the voices may be absent: the app copes
@@ -941,7 +941,7 @@ async function playRound(cfg, plan) {
       finally { W.ConvoAudio.play = keep; } }
     W.Profile.set('B2');
     CV.open(first.id);
-    ok(/Oefen jouw deel/.test(allText()) && /jij, in gesprek met /.test(allText()) && /Kies de juiste regel/.test(allText()), 'from B1 the labels are in Dutch');
+    ok(/Practise your part/.test(allText()) && /talking to /.test(allText()) && /Pick the right line/.test(allText()) && !/Oefen/.test(allText()), 'the labels are in English at every level');
     ok(noDash(allText()), 'no dashes in the Dutch labels');
     W.Profile.set('A2');
     byCls('arc-back')[0].click();
@@ -950,7 +950,7 @@ async function playRound(cfg, plan) {
       const keep = W.NL_CONVOS;
       W.NL_CONVOS = keep.concat([Object.assign({}, first, { id: 'fx-man', roles: { a: 'You (a man)', b: 'Marije' } }), Object.assign({}, first, { id: 'fx-cust', roles: { a: 'Customer', b: 'Waiter' } })]);
       CV.open('fx-man');
-      ok(/you \(a man\), talking to Marije/.test(allText()) && /Practise your part/.test(allText()), 'a You role reads you, the bracket kept');
+      ok(/you are a man, talking to Marije/.test(allText()) && /Practise your part/.test(allText()), 'a You role reads you, the bracket kept');
       CV.open('fx-cust');
       ok(/your role: Customer, talking to Waiter/.test(allText()) && /Practise: your role: Customer/.test(allText()), 'another role is named');
       const flip = Object.assign({}, first, { id: 'fx-flip', you: 'b', roles: { a: 'Waiter', b: 'You' } });

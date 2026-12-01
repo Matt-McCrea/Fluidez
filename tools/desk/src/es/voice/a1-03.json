@@ -225,8 +225,11 @@
       "x": "un gato negro"
      },
      {
-      "en": "The new cars are expensive.",
-      "x": "Los carros nuevos son caros."
+      "en": "The green cars are new.",
+      "x": "Los carros verdes son nuevos.",
+      "alts": [
+       "Los carros verdes están nuevos."
+      ]
      },
      {
       "en": "The kitchen is very small.",
@@ -265,16 +268,22 @@
       "x": "¿Cuánto cuesta el café? ¿El café de Rosa?"
      },
      {
-      "en": "I don't understand the customers' names.",
-      "x": "No entiendo los nombres de los clientes."
+      "en": "I don't understand the book.",
+      "x": "No entiendo el libro.",
+      "alts": [
+       "No comprendo el libro."
+      ]
      },
      {
-      "en": "We have two computers in the office.",
-      "x": "Tenemos dos computadoras en la oficina."
+      "en": "We live in the green house.",
+      "x": "Vivimos en la casa verde."
      },
      {
-      "en": "We have a Japanese customer at the bank.",
-      "x": "Tenemos un cliente japonés en el banco."
+      "en": "The books are on the table.",
+      "x": "Los libros están en la mesa.",
+      "alts": [
+       "Los libros están sobre la mesa."
+      ]
      }
     ]
    }
@@ -1030,12 +1039,10 @@
     "help": "Write it in Spanish.",
     "items": [
      {
-      "en": "I go out with friends on Saturdays.",
-      "x": "Los sábados salgo con amigos.",
+      "en": "I go out with my sister every day.",
+      "x": "Salgo con mi hermana todos los días.",
       "alts": [
-       "Los sábados (yo) salgo con (mis) amigos.",
-       "(Yo) salgo con (mis) amigos los sábados.",
-       "Los sábados salgo con [unos amigos|mis amigos]."
+       "Todos los días salgo con mi hermana."
       ]
      },
      {
@@ -1048,12 +1055,10 @@
       ]
      },
      {
-      "en": "I put the keys on the table.",
-      "x": "Pongo las llaves en la mesa.",
+      "en": "I put the books on the table.",
+      "x": "Pongo los libros en la mesa.",
       "alts": [
-       "(Yo) pongo las llaves [en|sobre] la mesa.",
-       "Las llaves las pongo en la mesa.",
-       "Yo pongo las llaves en la mesa."
+       "Pongo los libros sobre la mesa."
       ]
      },
      {
@@ -1386,25 +1391,25 @@
       "why": "Lápices = pencils."
      },
      {
-      "q": "How long did Ana live in Cali?",
+      "q": "How long is Ana in Cali for?",
       "options": [
        "Six months",
        "Six years",
        "Six weeks"
       ],
       "answer": 0,
-      "x": "Viví seis meses en Cali.",
+      "x": "Estoy seis meses en Cali.",
       "why": "Meses = months."
      },
      {
-      "q": "How many times did Sam call?",
+      "q": "How many times a day does Sam call?",
       "options": [
        "Three times",
        "At three",
        "For three hours"
       ],
       "answer": 0,
-      "x": "Llamé tres veces.",
+      "x": "Llamo tres veces todos los días.",
       "why": "Tres veces = three times."
      }
     ]
@@ -1431,11 +1436,10 @@
       "x": "Hay tres hoteles nuevos."
      },
      {
-      "en": "I lived in Bogotá for three months.",
-      "x": "Viví tres meses en Bogotá.",
+      "en": "We have three universities in the city.",
+      "x": "Tenemos tres universidades en la ciudad.",
       "alts": [
-       "Viví en Bogotá tres meses.",
-       "Viví en Bogotá por tres meses."
+       "En la ciudad tenemos tres universidades."
       ]
      }
     ]
@@ -1532,30 +1536,30 @@
     }
    ],
    [
-    "How long did Ana live in Cali?|Six months|Six years|Six weeks",
+    "How long is Ana in Cali for?|Six months|Six years|Six weeks",
     {
-     "q": "How long did Ana live in Cali?",
+     "q": "How long is Ana in Cali for?",
      "options": [
       "Six months",
       "Six years",
       "Six weeks"
      ],
      "answer": 0,
-     "x": "Viví seis meses en Cali.",
+     "x": "Estoy seis meses en Cali.",
      "why": "Meses = months."
     }
    ],
    [
-    "How many times did Sam call?|Three times|At three|For three hours",
+    "How many times a day does Sam call?|Three times|At three|For three hours",
     {
-     "q": "How many times did Sam call?",
+     "q": "How many times a day does Sam call?",
      "options": [
       "Three times",
       "At three",
       "For three hours"
      ],
      "answer": 0,
-     "x": "Llamé tres veces.",
+     "x": "Llamo tres veces todos los días.",
      "why": "Tres veces = three times."
     }
    ],
@@ -2300,10 +2304,10 @@
       "x": "Vivo en el cuarto piso."
      },
      {
-      "en": "There are a lot of people in the street.",
-      "x": "Hay mucha gente en la calle.",
+      "en": "There are a lot of people in the city.",
+      "x": "Hay mucha gente en la ciudad.",
       "alts": [
-       "En la calle hay mucha gente."
+       "En la ciudad hay mucha gente."
       ]
      },
      {

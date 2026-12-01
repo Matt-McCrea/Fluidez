@@ -8,7 +8,8 @@
   "say where you are going now, on foot or by transport",
   "say where you go regularly and where you went",
   "ask for and follow directions",
-  "tell the difference between where, where to and where from"
+  "tell the difference between where, where to and where from",
+  "check in at a hotel, fill in a form, and find a bank or a post office"
  ],
  "lessons": [
   {
@@ -399,15 +400,16 @@
        "why": "By bus, so е́хать."
       },
       {
-       "q": "Я ___ пешко́м.",
-       "en": "I am walking.",
+       "q": "How does Vera go?",
        "options": [
-        "е́ду",
-        "идёшь",
-        "иду́"
+        "by bus",
+        "by tram",
+        "by car"
        ],
-       "answer": 2,
-       "why": "On foot, so идти́: я иду́."
+       "answer": 1,
+       "why": "на трамва́е = by tram.",
+       "x": "Ве́ра е́дет на рабо́ту на трамва́е.",
+       "tr": "Véra yédit na rabótu na tramváye."
       },
       {
        "q": "Ты идёшь ___?",
@@ -419,6 +421,30 @@
        ],
        "answer": 0,
        "why": "домо́й = home, when you go there."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Where are you going?",
+        "Where are you?",
+        "Where are you from?"
+       ],
+       "answer": 0,
+       "why": "куда́ = where to.",
+       "x": "Куда́ вы идёте?",
+       "tr": "Kudá vy idyóti?"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "We are at home.",
+        "We are coming from home.",
+        "We are going home."
+       ],
+       "answer": 2,
+       "why": "домо́й = home (going).",
+       "x": "Мы е́дем домо́й.",
+       "tr": "My yédim damóy."
       }
      ]
     },
@@ -583,6 +609,44 @@
        "tr": "damóy"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you are going today and how.",
+       "checks": [
+        {
+         "label": "going",
+         "type": "contains",
+         "any": [
+          "иду",
+          "еду",
+          "идём",
+          "едем",
+          "пойду",
+          "поеду"
+         ]
+        },
+        {
+         "label": "how",
+         "type": "contains",
+         "any": [
+          "пешком",
+          "трамвае",
+          "автобусе",
+          "поезде",
+          "машине",
+          "метро",
+          "велосипеде",
+          "такси"
+         ]
+        }
+       ],
+       "model": "Сего́дня я е́ду в центр на авто́бусе. Пото́м я иду́ домо́й пешко́м."
+      }
+     ]
     }
    ]
   },
@@ -600,7 +664,7 @@
     {
      "x": "е́здить, е́зжу, е́здишь, е́здят",
      "en": "to go by transport (often, there and back)",
-     "tr": "yézditʹ, yézzhu, yézdishʹ, yézdit"
+     "tr": "yézditʹ, yézhzhu, yézdishʹ, yézdit"
     },
     {
      "x": "ходи́л, ходи́ла",
@@ -930,15 +994,40 @@
        "why": "Once a week, so хожу́."
       },
       {
-       "q": "Иногда́ они́ ___ в бассе́йн.",
-       "en": "Sometimes they go to the pool.",
+       "q": "When do they go to the pool?",
        "options": [
-        "хо́дят",
-        "идёт",
-        "хо́дит"
+        "on Saturdays",
+        "this Saturday",
+        "on Sundays"
        ],
        "answer": 0,
-       "why": "Sometimes, so хо́дят."
+       "why": "по суббо́там = on Saturdays.",
+       "x": "По суббо́там мы хо́дим в бассе́йн.",
+       "tr": "Pa subbótam my khódim v basséyn."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Anton went to Omsk yesterday.",
+        "Anton goes to Omsk often.",
+        "Anton is going to Omsk."
+       ],
+       "answer": 0,
+       "why": "е́здил = went and came back.",
+       "x": "Вчера́ Анто́н е́здил в Омск.",
+       "tr": "Fchirá Antón yézdil v Omsk."
+      },
+      {
+       "q": "What was the weather like?",
+       "options": [
+        "It was snowing.",
+        "It was raining.",
+        "It was hot."
+       ],
+       "answer": 0,
+       "why": "шёл снег = it was snowing.",
+       "x": "Она́ шла домо́й, и шёл снег.",
+       "tr": "Aná shla damóy, i shol snek."
       }
      ]
     },
@@ -1101,6 +1190,40 @@
        "x": "иногда́",
        "en": "sometimes",
        "tr": "inagdá"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you often go, and where you went last week.",
+       "checks": [
+        {
+         "label": "often go",
+         "type": "contains",
+         "any": [
+          "хожу",
+          "езжу",
+          "ходим",
+          "ездим"
+         ]
+        },
+        {
+         "label": "went",
+         "type": "contains",
+         "any": [
+          "ходил",
+          "ходила",
+          "ездил",
+          "ездила",
+          "ходили",
+          "ездили"
+         ]
+        }
+       ],
+       "model": "Раз в неде́лю я хожу́ в бассе́йн. Вчера́ я ходи́ла в теа́тр."
       }
      ]
     }
@@ -1448,15 +1571,40 @@
        "why": "Nina Pavlovna is вы, so -те."
       },
       {
-       "q": "Э́то не далеко́, э́то ___.",
-       "en": "It is not far, it is close.",
+       "q": "After you go straight on, which way do you turn?",
        "options": [
-        "пря́мо",
-        "нале́во",
-        "бли́зко"
+        "left",
+        "back",
+        "right"
        ],
        "answer": 2,
-       "why": "бли́зко = close."
+       "why": "напра́во = to the right.",
+       "x": "Иди́те пря́мо, пото́м напра́во.",
+       "tr": "Idíti pryáma, patóm napráva."
+      },
+      {
+       "q": "Where is the museum?",
+       "options": [
+        "near the square",
+        "near the river",
+        "far from the river"
+       ],
+       "answer": 1,
+       "why": "о́коло реки́ = near the river.",
+       "x": "Музе́й на углу́, о́коло реки́.",
+       "tr": "Muzéy na uglú, ókala rikí."
+      },
+      {
+       "q": "What is far?",
+       "options": [
+        "the stop",
+        "the square",
+        "both"
+       ],
+       "answer": 1,
+       "why": "пло́щадь = square, далеко́ = far.",
+       "x": "Остано́вка бли́зко, а пло́щадь далеко́.",
+       "tr": "Astanófka blíska, a plóshchitʹ dalikó."
       }
      ]
     },
@@ -1620,6 +1768,645 @@
        "x": "пло́щадь",
        "en": "square",
        "tr": "plóshchitʹ"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell a visitor how to walk from your home to a shop or a stop.",
+       "checks": [
+        {
+         "label": "the way",
+         "type": "contains",
+         "any": [
+          "прямо",
+          "направо",
+          "налево",
+          "идите"
+         ]
+        },
+        {
+         "label": "where it is",
+         "type": "contains",
+         "any": [
+          "около",
+          "на углу",
+          "рядом",
+          "близко",
+          "далеко",
+          "справа",
+          "слева"
+         ]
+        }
+       ],
+       "model": "Иди́те пря́мо, пото́м нале́во. Остано́вка на углу́, о́коло реки́."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-l4",
+   "title": "At the hotel",
+   "canDo": "check in at a hotel, fill in a form, and find a bank or a post office",
+   "intro": "Here is what you need at a hotel desk: your booking, the room, how many nights, your passport and a form. A hotel room is но́мер, the same word as number.",
+   "words": [
+    {
+     "x": "гости́ница",
+     "en": "hotel",
+     "tr": "gastínitsa"
+    },
+    {
+     "x": "но́мер, но́мера",
+     "en": "hotel room, number",
+     "tr": "nómir, nómira"
+    },
+    {
+     "x": "бронь",
+     "en": "booking",
+     "tr": "bronʹ"
+    },
+    {
+     "x": "на одного́, на двои́х",
+     "en": "for one, for two",
+     "tr": "na adnavó, na dvaíkh"
+    },
+    {
+     "x": "ночь, но́чи, ноче́й",
+     "en": "night",
+     "tr": "nochʹ, nóchi, nachéy"
+    },
+    {
+     "x": "па́спорт",
+     "en": "passport",
+     "tr": "páspart"
+    },
+    {
+     "x": "анке́та",
+     "en": "form",
+     "tr": "ankéta"
+    },
+    {
+     "x": "запо́лните",
+     "en": "fill in (polite)",
+     "tr": "zapólniti"
+    },
+    {
+     "x": "по́дпись",
+     "en": "signature",
+     "tr": "pótpisʹ"
+    },
+    {
+     "x": "крова́ть",
+     "en": "bed",
+     "tr": "kravátʹ"
+    },
+    {
+     "x": "стул",
+     "en": "chair",
+     "tr": "stul"
+    },
+    {
+     "x": "спа́льня",
+     "en": "bedroom",
+     "tr": "spálʹnya"
+    },
+    {
+     "x": "банк, в ба́нке",
+     "en": "bank, at the bank",
+     "tr": "bank, v bánki"
+    },
+    {
+     "x": "по́чта, на по́чте",
+     "en": "post office, at the post office",
+     "tr": "póchta, na póchti"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Checking in"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "У меня́ бронь.",
+       "en": "I have a booking.",
+       "tr": "U minyá bronʹ."
+      },
+      {
+       "x": "У вас есть свобо́дные номера́?",
+       "en": "Do you have any free rooms?",
+       "tr": "U vas yestʹ svabódnyye namirá?"
+      },
+      {
+       "x": "Но́мер на двои́х на две но́чи, пожа́луйста.",
+       "en": "A room for two for two nights, please.",
+       "tr": "Nómir na dvaíkh na dve nóchi, pazhálsta."
+      },
+      {
+       "x": "Ско́лько сто́ит но́мер в су́тки?",
+       "en": "How much is a room per night?",
+       "tr": "Skólʹka stóit nómir f sútki?"
+      },
+      {
+       "x": "Вот мой па́спорт.",
+       "en": "Here is my passport.",
+       "tr": "Vot moy páspart."
+      },
+      {
+       "x": "Ключ от но́мера, пожа́луйста.",
+       "en": "The room key, please.",
+       "tr": "Klyuch at nómira, pazhálsta."
+      },
+      {
+       "x": "За́втрак с семи́ до десяти́.",
+       "en": "Breakfast is from seven to ten.",
+       "tr": "Záftrak s simí da disití."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For how many people and for how many nights are both <b>на</b>:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "People",
+      "Russian",
+      "Nights",
+      "Russian"
+     ],
+     "rows": [
+      [
+       "for one",
+       "на одного́",
+       "for one night",
+       "на одну́ ночь"
+      ],
+      [
+       "for two",
+       "на двои́х",
+       "for two nights",
+       "на две но́чи"
+      ],
+      [
+       "for three",
+       "на трои́х",
+       "for five nights",
+       "на пять ноче́й"
+      ]
+     ],
+     "targetCols": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In the room"
+    },
+    {
+     "t": "p",
+     "html": "<b>но́мер</b> is a hotel room, <b>ко́мната</b> a room at home, <b>спа́льня</b> a bedroom. Say what is missing with <b>нет</b> + genitive: <b>В но́мере нет сту́ла</b>, There is no chair in the room."
+    },
+    {
+     "t": "h",
+     "text": "The form"
+    },
+    {
+     "t": "p",
+     "html": "<b>Запо́лните анке́ту, пожа́луйста</b> is Fill in the form, please. These are the lines:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Russian",
+      "English"
+     ],
+     "rows": [
+      [
+       "фами́лия",
+       "surname"
+      ],
+      [
+       "и́мя",
+       "first name"
+      ],
+      [
+       "да́та рожде́ния",
+       "date of birth"
+      ],
+      [
+       "гражда́нство",
+       "citizenship"
+      ],
+      [
+       "а́дрес",
+       "address"
+      ],
+      [
+       "но́мер па́спорта",
+       "passport number"
+      ],
+      [
+       "по́дпись",
+       "signature"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Bank and post office"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>банк</b> takes <b>в</b>: <b>Я иду́ в банк</b>, I am going to the bank. <b>Он рабо́тает в ба́нке</b>, He works at a bank.",
+      "<b>по́чта</b> takes <b>на</b>: <b>Я иду́ на по́чту</b>, I am going to the post office. <b>Она́ на по́чте</b>, She is at the post office."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>в по́чте</b> is wrong. Say <b>на по́чте</b>.",
+      "<b>но́мер для два</b> is wrong for a room for two. Say <b>но́мер на двои́х</b>."
+     ]
+    }
+   ],
+   "rules": [
+    "I have a booking: У меня́ бронь",
+    "a room for two: но́мер на двои́х",
+    "for two nights: на две но́чи",
+    "to the bank, to the post office: в банк, на по́чту",
+    "Fill in the form: Запо́лните анке́ту"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "How many nights is the booking for?",
+       "options": [
+        "three",
+        "two",
+        "one",
+        "thirteen"
+       ],
+       "answer": 0,
+       "why": "на три но́чи = for three nights.",
+       "x": "У нас бронь на три но́чи.",
+       "tr": "U nas bronʹ na tri nóchi."
+      },
+      {
+       "q": "When does breakfast end?",
+       "options": [
+        "at seven",
+        "at eight",
+        "at twelve",
+        "at ten"
+       ],
+       "answer": 3,
+       "why": "до десяти́ = until ten.",
+       "x": "За́втрак с семи́ до десяти́.",
+       "tr": "Záftrak s simí da disití."
+      },
+      {
+       "q": "What is the problem?",
+       "options": [
+        "There is no water.",
+        "There is no shower.",
+        "There is no key.",
+        "The room is too small."
+       ],
+       "answer": 0,
+       "why": "нет воды́ = there is no water.",
+       "x": "В но́мере есть душ, но нет воды́.",
+       "tr": "V nómiri yestʹ dush, no net vadý."
+      },
+      {
+       "q": "What are you asked to do?",
+       "options": [
+        "fill in a form",
+        "show your passport",
+        "pay by card",
+        "wait a little"
+       ],
+       "answer": 0,
+       "why": "запо́лните = fill in, анке́та = form.",
+       "x": "Запо́лните, пожа́луйста, анке́ту.",
+       "tr": "Zapólniti, pazhálsta, ankétu."
+      },
+      {
+       "q": "a room for two",
+       "options": [
+        "но́мер на двои́х",
+        "но́мер на два",
+        "но́мер для два",
+        "но́мер у двои́х"
+       ],
+       "answer": 0,
+       "why": "for two people = на двои́х."
+      },
+      {
+       "q": "You have booked a room. What do you say at the desk?",
+       "options": [
+        "Я бронь.",
+        "У меня́ бронь.",
+        "Мне бронь есть."
+       ],
+       "answer": 1,
+       "why": "I have = у меня́."
+      },
+      {
+       "q": "I am going to the post office.",
+       "options": [
+        "Я иду́ на по́чту.",
+        "Я иду́ в по́чту.",
+        "Я иду́ на по́чте."
+       ],
+       "answer": 0,
+       "why": "по́чта takes на."
+      },
+      {
+       "q": "You see this on a form. What do you write?",
+       "options": [
+        "your surname",
+        "your first name",
+        "your address",
+        "your date of birth"
+       ],
+       "answer": 0,
+       "why": "фами́лия = surname.",
+       "x": "фами́лия",
+       "tr": "famíliya"
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word in brackets into the right form.",
+     "items": [
+      {
+       "q": "Но́мер на две ___, пожа́луйста. (ночь)",
+       "x": "но́чи",
+       "alts": [],
+       "en": "A room for two nights, please.",
+       "why": "After 2: но́чи."
+      },
+      {
+       "q": "Мы здесь на пять ___. (ночь)",
+       "x": "ноче́й",
+       "alts": [],
+       "en": "We are here for five nights.",
+       "why": "After 5: ноче́й."
+      },
+      {
+       "q": "Ключ от ___, пожа́луйста. (но́мер)",
+       "x": "но́мера",
+       "alts": [],
+       "en": "The room key, please.",
+       "why": "от + genitive."
+      },
+      {
+       "q": "Вот мой ___. (passport)",
+       "x": "па́спорт",
+       "alts": [],
+       "en": "Here is my passport.",
+       "why": "па́спорт = passport."
+      },
+      {
+       "q": "Вы запо́лнили ___? (анке́та)",
+       "x": "анке́ту",
+       "alts": [],
+       "en": "Have you filled in the form?",
+       "why": "Accusative."
+      },
+      {
+       "q": "В спа́льне нет ___. (стул)",
+       "x": "сту́ла",
+       "alts": [],
+       "en": "There is no chair in the bedroom.",
+       "why": "нет + genitive."
+      },
+      {
+       "q": "Ве́ра рабо́тает на ___. (по́чта)",
+       "x": "по́чте",
+       "alts": [],
+       "en": "Vera works at the post office.",
+       "why": "на + prepositional."
+      },
+      {
+       "q": "Я е́ду в ___. (bank)",
+       "x": "банк",
+       "alts": [],
+       "en": "I am going to the bank.",
+       "why": "в + accusative: банк does not change."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "I have a booking.",
+       "x": "У меня́ бронь.",
+       "alts": [
+        "У меня́ есть бронь.",
+        "У меня́ заброни́рован но́мер.",
+        "Я заброни́ровал но́мер.",
+        "Я заброни́ровала но́мер."
+       ],
+       "why": "I have = у меня́.",
+       "tr": "U minyá bronʹ."
+      },
+      {
+       "en": "A room for one, please.",
+       "x": "Но́мер на одного́, пожа́луйста.",
+       "alts": [
+        "Пожа́луйста, но́мер на одного́.",
+        "Мне, пожа́луйста, но́мер на одного́.",
+        "Мне но́мер на одного́, пожа́луйста.",
+        "Да́йте, пожа́луйста, но́мер на одного́.",
+        "Одноме́стный но́мер, пожа́луйста.",
+        "Но́мер на одного́ челове́ка, пожа́луйста."
+       ],
+       "why": "for one = на одного́.",
+       "tr": "Nómir na adnavó, pazhálsta."
+      },
+      {
+       "en": "for three nights",
+       "x": "на три но́чи",
+       "alts": [],
+       "why": "After 3: но́чи.",
+       "tr": "na tri nóchi"
+      },
+      {
+       "en": "Here are my passport and my key.",
+       "x": "Вот мой па́спорт и мой ключ.",
+       "alts": [
+        "Вот мой па́спорт и ключ.",
+        "Вот мой ключ и мой па́спорт.",
+        "Вот мои́ па́спорт и ключ."
+       ],
+       "why": "Both are он: мой.",
+       "tr": "Vot moy páspart i moy klyuch."
+      },
+      {
+       "en": "There is no bed in the room. (in a hotel)",
+       "x": "В но́мере нет крова́ти.",
+       "alts": [
+        "В но́мере крова́ти нет.",
+        "Крова́ти нет в но́мере.",
+        "Крова́ти в но́мере нет."
+       ],
+       "why": "нет + genitive.",
+       "tr": "V nómiri net kraváti."
+      },
+      {
+       "en": "How much is the room?",
+       "x": "Ско́лько сто́ит но́мер?",
+       "alts": [
+        "Ско́лько сто́ит э́тот но́мер?",
+        "Но́мер ско́лько сто́ит?"
+       ],
+       "why": "сто́ит = costs.",
+       "tr": "Skólʹka stóit nómir?"
+      },
+      {
+       "en": "Where is the post office?",
+       "x": "Где по́чта?",
+       "alts": [
+        "Где нахо́дится по́чта?",
+        "Где здесь по́чта?",
+        "А где по́чта?"
+       ],
+       "why": "где = where.",
+       "tr": "Gde póchta?"
+      },
+      {
+       "en": "I am walking to the bank.",
+       "x": "Я иду́ в банк.",
+       "alts": [
+        "Я иду́ в банк пешко́м.",
+        "Я иду́ пешко́м в банк.",
+        "Я пешко́м иду́ в банк."
+       ],
+       "why": "в + accusative.",
+       "tr": "Ya idú v bank."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "The form",
+     "help": "Match each line of the form to its meaning.",
+     "items": [
+      {
+       "x": "фами́лия",
+       "en": "surname",
+       "tr": "famíliya"
+      },
+      {
+       "x": "и́мя",
+       "en": "first name",
+       "tr": "ímya"
+      },
+      {
+       "x": "да́та рожде́ния",
+       "en": "date of birth",
+       "tr": "dáta razhdéniya"
+      },
+      {
+       "x": "гражда́нство",
+       "en": "citizenship",
+       "tr": "grazhdánstva"
+      },
+      {
+       "x": "а́дрес",
+       "en": "address",
+       "tr": "ádris"
+      },
+      {
+       "x": "но́мер па́спорта",
+       "en": "passport number",
+       "tr": "nómir pásparta"
+      },
+      {
+       "x": "по́дпись",
+       "en": "signature",
+       "tr": "pótpisʹ"
+      },
+      {
+       "x": "анке́та",
+       "en": "form",
+       "tr": "ankéta"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are at a hotel desk. Say hello, say that you have a booking and for how many nights, and ask one question.",
+       "checks": [
+        {
+         "label": "hello",
+         "type": "contains",
+         "any": [
+          "здравствуйте",
+          "добрый день",
+          "добрый вечер",
+          "доброе утро"
+         ]
+        },
+        {
+         "label": "your booking",
+         "type": "contains",
+         "any": [
+          "бронь",
+          "забронировал",
+          "забронировала",
+          "забронирован"
+         ]
+        },
+        {
+         "label": "nights",
+         "type": "contains",
+         "any": [
+          "ночь",
+          "ночи",
+          "ночей",
+          "дня",
+          "дней",
+          "день",
+          "неделю"
+         ]
+        },
+        {
+         "label": "a question",
+         "type": "question"
+        }
+       ],
+       "model": "Здра́вствуйте! У меня́ бронь на две но́чи. Когда́ за́втрак?"
       }
      ]
     }
@@ -1899,7 +2686,7 @@
      {
       "x": "На маши́не: в це́нтре поезжа́йте пря́мо, а у реки́ нале́во.",
       "en": "By car: in the centre drive straight on, and at the river go left.",
-      "tr": "Na mashýni: f tséntri payizzháyti pryáma, a u rikí naléva."
+      "tr": "Na mashýni: f tséntri payizhzháyti pryáma, a u rikí naléva."
      }
     ],
     [
@@ -1993,7 +2780,7 @@
       "x": "Я врач. Ка́ждый день я е́зжу на рабо́ту на трамва́е.",
       "en": "I am a doctor. Every day I go to work by tram.",
       "s": "Ве́ра",
-      "tr": "Ya vrach. Kázhdyy denʹ ya yézzhu na rabótu na tramváye."
+      "tr": "Ya vrach. Kázhdyy denʹ ya yézhzhu na rabótu na tramváye."
      },
      {
       "x": "По суббо́там Ти́ма хо́дит в бассе́йн.",
@@ -2005,9 +2792,9 @@
     [
      {
       "x": "Я мно́го е́зжу на маши́не: в сад, на ры́нок, в магази́н.",
-      "en": "I drive a lot by car: to the garden, to the market, to the shop.",
+      "en": "I drive a lot: to the garden, to the market, to the shop.",
       "s": "Анто́н",
-      "tr": "Ya mnóga yézzhu na mashýni: f sat, na rýnak, v magazín."
+      "tr": "Ya mnóga yézhzhu na mashýni: f sat, na rýnak, v magazín."
      },
      {
       "x": "Я не люблю́ трамва́и.",
@@ -2265,7 +3052,7 @@
     {
      "x": "Ка́ждый день я е́зжу на рабо́ту на трамва́е.",
      "en": "Every day I go to work by tram.",
-     "tr": "Kázhdyy denʹ ya yézzhu na rabótu na tramváye."
+     "tr": "Kázhdyy denʹ ya yézhzhu na rabótu na tramváye."
     },
     {
      "x": "Ти́ма хо́дит в шко́лу пешко́м.",
@@ -2510,16 +3297,27 @@
      "any": [
       "идите",
       "поезжайте",
-      "иди"
+      "иди",
+      "поезжай",
+      "садитесь",
+      "садись"
      ]
     },
     {
-     "label": "says how far (далеко, близко or минут)",
+     "label": "says how far (далеко, недалеко, близко or минут)",
      "type": "contains",
      "any": [
       "далеко",
       "близко",
-      "минут"
+      "минут",
+      "недалеко",
+      "минуты",
+      "минуту",
+      "рядом",
+      "метров",
+      "километр",
+      "километра",
+      "километров"
      ]
     }
    ],
@@ -2558,7 +3356,17 @@
       "шли",
       "ехали",
       "ехал",
-      "ехала"
+      "ехала",
+      "поехал",
+      "поехала",
+      "поехали",
+      "пошел",
+      "пошла",
+      "пошли",
+      "ездило",
+      "приехал",
+      "приехала",
+      "приехали"
      ]
     },
     {
@@ -2598,12 +3406,12 @@
    "why": "By train is transport: е́хать."
   },
   {
-   "q": "Я иду́ ___.",
-   "en": "I am going to school.",
+   "q": "Мы идём ___.",
+   "en": "We are going to the chemist's.",
    "options": [
-    "в шко́ле",
-    "в шко́лу",
-    "на шко́лу"
+    "в апте́ке",
+    "в апте́ку",
+    "на апте́ку"
    ],
    "answer": 1,
    "why": "Going to: а becomes у.",
@@ -2613,8 +3421,8 @@
   {
    "kind": "choose",
    "lesson": "a1-10-l1",
-   "q": "Ты идёшь ___?",
-   "en": "Are you going home?",
+   "q": "Когда́ ты идёшь ___?",
+   "en": "When are you going home?",
    "options": [
     "до́ма",
     "туда́",
@@ -2653,13 +3461,14 @@
   {
    "kind": "type",
    "lesson": "a1-10-l1",
-   "en": "Where are you going? (polite, on foot)",
-   "x": "Куда́ вы идёте?",
+   "en": "Where are you going? (to a friend, by car or bus)",
+   "x": "Куда́ ты е́дешь?",
    "alts": [
-    "Куда́ идёте?"
+    "Куда́ е́дешь?",
+    "Ты куда́ е́дешь?"
    ],
-   "why": "Куда́ for going; вы takes идёте.",
-   "tr": "Kudá vy idyóti?"
+   "why": "By car or bus: е́дешь.",
+   "tr": "Kudá ty yédishʹ?"
   },
   {
    "kind": "type",
@@ -2699,14 +3508,14 @@
    "tr": "Kak dayékhatʹ da muzéya?"
   },
   {
-   "en": "Go straight on, then to the left. (polite)",
-   "x": "Иди́те пря́мо, пото́м нале́во.",
+   "en": "Go to the left, then straight on. (polite)",
+   "x": "Иди́те нале́во, пото́м пря́мо.",
    "alts": [
-    "Иди́те пря́мо, а пото́м нале́во.",
-    "Пря́мо, пото́м нале́во."
+    "Иди́те нале́во, а пото́м пря́мо.",
+    "Нале́во, пото́м пря́мо."
    ],
    "why": "нале́во = to the left.",
-   "tr": "Idíti pryáma, patóm naléva.",
+   "tr": "Idíti naléva, patóm pryáma.",
    "kind": "order",
    "lesson": "a1-10-l3"
   },
@@ -2780,6 +3589,53 @@
    ],
    "answer": 0,
    "why": "One arranged trip by transport: е́дет."
+  },
+  {
+   "kind": "choose",
+   "q": "How many people is the room for?",
+   "options": [
+    "one",
+    "three",
+    "two",
+    "four"
+   ],
+   "answer": 1,
+   "why": "на трои́х = for three.",
+   "x": "Но́мер на трои́х на одну́ ночь, пожа́луйста.",
+   "tr": "Nómir na traíkh na adnú nochʹ, pazhálsta.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "У меня́ бронь на четы́ре ___. (ночь)",
+   "x": "но́чи",
+   "alts": [],
+   "en": "I have a booking for four nights.",
+   "why": "After 4: но́чи.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "type",
+   "en": "Fill in the form, please. (polite)",
+   "x": "Запо́лните, пожа́луйста, анке́ту.",
+   "alts": [
+    "Запо́лните анке́ту, пожа́луйста.",
+    "Пожа́луйста, запо́лните анке́ту.",
+    "Запо́лните э́ту анке́ту, пожа́луйста."
+   ],
+   "why": "анке́та becomes анке́ту.",
+   "tr": "Zapólniti, pazhálsta, ankétu.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "order",
+   "en": "Our hotel is near the station.",
+   "x": "На́ша гости́ница о́коло вокза́ла",
+   "alts": [
+    "О́коло вокза́ла на́ша гости́ница"
+   ],
+   "tr": "Násha gastínitsa ókala vagzála",
+   "lesson": "a1-10-l4"
   }
  ]
 }

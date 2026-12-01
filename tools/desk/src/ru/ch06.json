@@ -8,7 +8,8 @@
   "describe a thing with its colour, size and age",
   "ask what something is like and choose between two",
   "talk about the weather and the seasons",
-  "say how something is done"
+  "say how something is done",
+  "name clothes and ask to try them on in a shop"
  ],
  "lessons": [
   {
@@ -279,26 +280,30 @@
        "why": "окно́ is neuter."
       },
       {
-       "q": "Цветы́ ___. (beautiful)",
+       "q": "Which house is big?",
        "options": [
-        "краси́вый",
-        "краси́вая",
-        "краси́вое",
-        "краси́вые"
-       ],
-       "answer": 3,
-       "why": "цветы́ is plural."
-      },
-      {
-       "q": "Ку́хня ___. (small)",
-       "options": [
-        "ма́ленький",
-        "ма́ленькая",
-        "ма́ленькое",
-        "ма́ленькие"
+        "the one here",
+        "the one over there",
+        "both",
+        "neither"
        ],
        "answer": 1,
-       "why": "ку́хня is feminine."
+       "why": "большо́й = big, там = there.",
+       "x": "Э́тот дом ма́ленький, а там дом большо́й.",
+       "tr": "État dom málinʹkiy, a tam dom balʹshóy."
+      },
+      {
+       "q": "What does this person think of the book?",
+       "options": [
+        "It is old.",
+        "It is interesting.",
+        "It is bad.",
+        "It is beautiful."
+       ],
+       "answer": 1,
+       "why": "интере́сная = interesting.",
+       "x": "Кака́я интере́сная кни́га!",
+       "tr": "Kakáya intirésnaya kníga!"
       },
       {
        "q": "Я́блоко ___. (red)",
@@ -323,15 +328,17 @@
        "why": "чай is masculine."
       },
       {
-       "q": "Э́то ___ ключи́. (old)",
+       "q": "What is new?",
        "options": [
-        "ста́рый",
-        "ста́рая",
-        "ста́рое",
-        "ста́рые"
+        "the photo",
+        "both",
+        "the book",
+        "neither"
        ],
-       "answer": 3,
-       "why": "ключи́ is plural."
+       "answer": 2,
+       "why": "но́вую goes with кни́гу.",
+       "x": "Я ви́жу но́вую кни́гу и ста́рое фо́то.",
+       "tr": "Ya vízhu nóvuyu knígu i stáraye fóta."
       }
      ],
      "help": "Pick the form that agrees with the noun."
@@ -492,6 +499,206 @@
       }
      ],
      "help": "Match each adjective to its meaning."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe your home and one room in it.",
+       "checks": [
+        {
+         "label": "home or room",
+         "type": "contains",
+         "any": [
+          "дом",
+          "квартира",
+          "комната",
+          "кухня",
+          "комнаты",
+          "сад"
+         ]
+        },
+        {
+         "label": "what it is like",
+         "type": "contains",
+         "any": [
+          "новый",
+          "новая",
+          "новое",
+          "новые",
+          "новий",
+          "новие",
+          "новой",
+          "новую",
+          "новее",
+          "новяя",
+          "старый",
+          "старая",
+          "старое",
+          "старые",
+          "старий",
+          "старие",
+          "старой",
+          "старую",
+          "старее",
+          "старяя",
+          "большый",
+          "большая",
+          "большое",
+          "большые",
+          "больший",
+          "большие",
+          "большой",
+          "большую",
+          "большее",
+          "большяя",
+          "маленькый",
+          "маленькая",
+          "маленькое",
+          "маленькые",
+          "маленький",
+          "маленькие",
+          "маленькой",
+          "маленькую",
+          "маленькее",
+          "маленькяя",
+          "хорошый",
+          "хорошая",
+          "хорошое",
+          "хорошые",
+          "хороший",
+          "хорошие",
+          "хорошой",
+          "хорошую",
+          "хорошее",
+          "хорошяя",
+          "плохый",
+          "плохая",
+          "плохое",
+          "плохые",
+          "плохий",
+          "плохие",
+          "плохой",
+          "плохую",
+          "плохее",
+          "плохяя",
+          "красивый",
+          "красивая",
+          "красивое",
+          "красивые",
+          "красивий",
+          "красивие",
+          "красивой",
+          "красивую",
+          "красивее",
+          "красивяя",
+          "интересный",
+          "интересная",
+          "интересное",
+          "интересные",
+          "интересний",
+          "интересние",
+          "интересной",
+          "интересную",
+          "интереснее",
+          "интересняя",
+          "молодый",
+          "молодая",
+          "молодое",
+          "молодые",
+          "молодий",
+          "молодие",
+          "молодой",
+          "молодую",
+          "молодее",
+          "молодяя",
+          "синый",
+          "синая",
+          "синое",
+          "синые",
+          "синий",
+          "синие",
+          "синой",
+          "синую",
+          "синее",
+          "синяя",
+          "белый",
+          "белая",
+          "белое",
+          "белые",
+          "белий",
+          "белие",
+          "белой",
+          "белую",
+          "белее",
+          "беляя",
+          "чёрный",
+          "чёрная",
+          "чёрное",
+          "чёрные",
+          "чёрний",
+          "чёрние",
+          "чёрной",
+          "чёрную",
+          "чёрнее",
+          "чёрняя",
+          "красный",
+          "красная",
+          "красное",
+          "красные",
+          "красний",
+          "красние",
+          "красной",
+          "красную",
+          "краснее",
+          "красняя",
+          "зелёный",
+          "зелёная",
+          "зелёное",
+          "зелёные",
+          "зелёний",
+          "зелёние",
+          "зелёной",
+          "зелёную",
+          "зелёнее",
+          "зелёняя",
+          "жёлтый",
+          "жёлтая",
+          "жёлтое",
+          "жёлтые",
+          "жёлтий",
+          "жёлтие",
+          "жёлтой",
+          "жёлтую",
+          "жёлтее",
+          "жёлтяя",
+          "серый",
+          "серая",
+          "серое",
+          "серые",
+          "серий",
+          "серие",
+          "серой",
+          "серую",
+          "серее",
+          "серяя",
+          "голубый",
+          "голубая",
+          "голубое",
+          "голубые",
+          "голубий",
+          "голубие",
+          "голубой",
+          "голубую",
+          "голубее",
+          "голубяя"
+         ]
+        }
+       ],
+       "model": "Мой дом ста́рый, но краси́вый. Ку́хня ма́ленькая и бе́лая."
+      }
+     ]
     }
    ]
   },
@@ -775,15 +982,17 @@
        "why": "окно́ is neuter."
       },
       {
-       "q": "___ ключи́ ста́рые.",
+       "q": "What is wrong with the suitcase?",
        "options": [
-        "э́ти",
-        "э́то",
-        "э́тот",
-        "э́та"
+        "It is too small.",
+        "It is too old.",
+        "It is not mine.",
+        "It is too big."
        ],
-       "answer": 0,
-       "why": "ключи́ is plural."
+       "answer": 3,
+       "why": "сли́шком = too.",
+       "x": "Э́тот чемода́н сли́шком большо́й.",
+       "tr": "État chimadán slíshkam balʹshóy."
       },
       {
        "q": "___ чемода́н си́ний.",
@@ -797,15 +1006,17 @@
        "why": "чемода́н is masculine."
       },
       {
-       "q": "___ ку́хня ма́ленькая.",
+       "q": "What does this person want?",
        "options": [
-        "э́то",
-        "э́та",
-        "э́ти",
-        "э́тот"
+        "a different dress",
+        "a new dress",
+        "this dress",
+        "the white dress"
        ],
-       "answer": 1,
-       "why": "ку́хня is feminine."
+       "answer": 0,
+       "why": "друго́е = another, different.",
+       "x": "Я хочу́ друго́е пла́тье.",
+       "tr": "Ya khachú drugóye plátye."
       },
       {
        "q": "___ пла́тье бе́лое.",
@@ -819,15 +1030,17 @@
        "why": "пла́тье is neuter."
       },
       {
-       "q": "___ друзья́ в саду́.",
+       "q": "Which room is the speaker's?",
        "options": [
-        "э́ти",
-        "э́тот",
-        "э́та",
-        "э́то"
+        "this one",
+        "both",
+        "neither",
+        "that one"
        ],
-       "answer": 0,
-       "why": "друзья́ is plural."
+       "answer": 3,
+       "why": "та = that.",
+       "x": "Та ко́мната моя́, а э́та твоя́.",
+       "tr": "Ta kómnata mayá, a éta tvayá."
       }
      ],
      "help": "Pick the form of this that fits the noun."
@@ -993,6 +1206,214 @@
       }
      ],
      "help": "Match each word to its meaning."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about two things near you: this one and that one, with a colour.",
+       "checks": [
+        {
+         "label": "this",
+         "type": "contains",
+         "any": [
+          "этот",
+          "эта",
+          "это",
+          "эти"
+         ]
+        },
+        {
+         "label": "that",
+         "type": "contains",
+         "any": [
+          "тот",
+          "та",
+          "то",
+          "те"
+         ]
+        },
+        {
+         "label": "a colour",
+         "type": "contains",
+         "any": [
+          "новый",
+          "новая",
+          "новое",
+          "новые",
+          "новий",
+          "новие",
+          "новой",
+          "новую",
+          "новее",
+          "новяя",
+          "старый",
+          "старая",
+          "старое",
+          "старые",
+          "старий",
+          "старие",
+          "старой",
+          "старую",
+          "старее",
+          "старяя",
+          "большый",
+          "большая",
+          "большое",
+          "большые",
+          "больший",
+          "большие",
+          "большой",
+          "большую",
+          "большее",
+          "большяя",
+          "маленькый",
+          "маленькая",
+          "маленькое",
+          "маленькые",
+          "маленький",
+          "маленькие",
+          "маленькой",
+          "маленькую",
+          "маленькее",
+          "маленькяя",
+          "хорошый",
+          "хорошая",
+          "хорошое",
+          "хорошые",
+          "хороший",
+          "хорошие",
+          "хорошой",
+          "хорошую",
+          "хорошее",
+          "хорошяя",
+          "плохый",
+          "плохая",
+          "плохое",
+          "плохые",
+          "плохий",
+          "плохие",
+          "плохой",
+          "плохую",
+          "плохее",
+          "плохяя",
+          "красивый",
+          "красивая",
+          "красивое",
+          "красивые",
+          "красивий",
+          "красивие",
+          "красивой",
+          "красивую",
+          "красивее",
+          "красивяя",
+          "интересный",
+          "интересная",
+          "интересное",
+          "интересные",
+          "интересний",
+          "интересние",
+          "интересной",
+          "интересную",
+          "интереснее",
+          "интересняя",
+          "молодый",
+          "молодая",
+          "молодое",
+          "молодые",
+          "молодий",
+          "молодие",
+          "молодой",
+          "молодую",
+          "молодее",
+          "молодяя",
+          "синый",
+          "синая",
+          "синое",
+          "синые",
+          "синий",
+          "синие",
+          "синой",
+          "синую",
+          "синее",
+          "синяя",
+          "белый",
+          "белая",
+          "белое",
+          "белые",
+          "белий",
+          "белие",
+          "белой",
+          "белую",
+          "белее",
+          "беляя",
+          "чёрный",
+          "чёрная",
+          "чёрное",
+          "чёрные",
+          "чёрний",
+          "чёрние",
+          "чёрной",
+          "чёрную",
+          "чёрнее",
+          "чёрняя",
+          "красный",
+          "красная",
+          "красное",
+          "красные",
+          "красний",
+          "красние",
+          "красной",
+          "красную",
+          "краснее",
+          "красняя",
+          "зелёный",
+          "зелёная",
+          "зелёное",
+          "зелёные",
+          "зелёний",
+          "зелёние",
+          "зелёной",
+          "зелёную",
+          "зелёнее",
+          "зелёняя",
+          "жёлтый",
+          "жёлтая",
+          "жёлтое",
+          "жёлтые",
+          "жёлтий",
+          "жёлтие",
+          "жёлтой",
+          "жёлтую",
+          "жёлтее",
+          "жёлтяя",
+          "серый",
+          "серая",
+          "серое",
+          "серые",
+          "серий",
+          "серие",
+          "серой",
+          "серую",
+          "серее",
+          "серяя",
+          "голубый",
+          "голубая",
+          "голубое",
+          "голубые",
+          "голубий",
+          "голубие",
+          "голубой",
+          "голубую",
+          "голубее",
+          "голубяя"
+         ]
+        }
+       ],
+       "model": "Э́та кни́га кра́сная, а та кни́га си́няя."
+      }
+     ]
     }
    ]
   },
@@ -1323,15 +1744,17 @@
        "why": "хорошо́ = well."
       },
       {
-       "q": "Э́то ___ чай.",
+       "q": "When is it warm in Tomsk?",
        "options": [
-        "хорошо́",
-        "хоро́шая",
-        "хоро́ший",
-        "хоро́шее"
+        "in winter",
+        "in summer",
+        "in spring",
+        "in autumn"
        ],
-       "answer": 2,
-       "why": "хоро́ший = good, with чай."
+       "answer": 1,
+       "why": "ле́том = in summer.",
+       "x": "Ле́том в То́мске тепло́.",
+       "tr": "Létam f Tómski tipló."
       },
       {
        "q": "Ти́ма пи́шет ___.",
@@ -1345,15 +1768,17 @@
        "why": "бы́стро = fast, how he writes."
       },
       {
-       "q": "Ве́ра ___ говори́т.",
+       "q": "What is it like today?",
        "options": [
-        "плохо́й",
-        "пло́хо",
-        "плоха́я",
-        "плохо́е"
+        "cold and dark",
+        "cold but not dark",
+        "warm but dark",
+        "not cold and not dark"
        ],
        "answer": 1,
-       "why": "пло́хо = badly."
+       "why": "хо́лодно = cold, не темно́ = not dark.",
+       "x": "Сего́дня хо́лодно, но не темно́.",
+       "tr": "Sivódnya khóladna, no ni timnó."
       },
       {
        "q": "___ жа́рко. (In summer)",
@@ -1389,15 +1814,17 @@
        "why": "There is no word for it or is."
       },
       {
-       "q": "___ темно́. (At night)",
+       "q": "When is Emma at home?",
        "options": [
-        "Но́чью",
-        "Днём",
-        "У́тром",
-        "Ле́том"
+        "in the morning",
+        "in the evening",
+        "at night",
+        "in winter"
        ],
-       "answer": 0,
-       "why": "но́чью = at night."
+       "answer": 1,
+       "why": "ве́чером = in the evening.",
+       "x": "Ве́чером Э́мма до́ма.",
+       "tr": "Véchiram Émma dóma."
       }
      ],
      "help": "Pick the word that fits."
@@ -1539,6 +1966,676 @@
       }
      ],
      "help": "Write the missing word. The English in brackets tells you what is meant."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what the weather is like today and which season you like.",
+       "checks": [
+        {
+         "label": "today",
+         "type": "contains",
+         "any": [
+          "сегодня",
+          "сейчас"
+         ]
+        },
+        {
+         "label": "the weather",
+         "type": "contains",
+         "any": [
+          "холодно",
+          "тепло",
+          "жарко",
+          "темно",
+          "светло",
+          "снег",
+          "дождь",
+          "солнце"
+         ]
+        },
+        {
+         "label": "a season you like",
+         "type": "contains",
+         "any": [
+          "люблю"
+         ]
+        }
+       ],
+       "model": "Сего́дня хо́лодно, идёт дождь. Я люблю́ ле́то."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-06-l4",
+   "title": "Clothes",
+   "canDo": "name clothes, say what you wear and ask to try something on",
+   "intro": "Here are clothes, how to say what you wear (носи́ть + accusative), and what to say in a clothes shop.",
+   "words": [
+    {
+     "x": "оде́жда",
+     "en": "clothes",
+     "tr": "adézhda"
+    },
+    {
+     "x": "носи́ть, ношу́, но́сишь, но́сят",
+     "en": "to wear",
+     "tr": "nasítʹ, nashú, nósishʹ, nósit"
+    },
+    {
+     "x": "пальто́",
+     "en": "coat",
+     "tr": "palʹtó"
+    },
+    {
+     "x": "ку́ртка",
+     "en": "jacket",
+     "tr": "kúrtka"
+    },
+    {
+     "x": "руба́шка",
+     "en": "shirt",
+     "tr": "rubáshka"
+    },
+    {
+     "x": "сви́тер",
+     "en": "jumper",
+     "tr": "svíter"
+    },
+    {
+     "x": "ю́бка",
+     "en": "skirt",
+     "tr": "yúpka"
+    },
+    {
+     "x": "брю́ки",
+     "en": "trousers (plural only)",
+     "tr": "bryúki"
+    },
+    {
+     "x": "джи́нсы",
+     "en": "jeans (plural only)",
+     "tr": "dzhýnsy"
+    },
+    {
+     "x": "боти́нки",
+     "en": "boots, shoes",
+     "tr": "batínki"
+    },
+    {
+     "x": "шарф",
+     "en": "scarf",
+     "tr": "sharf"
+    },
+    {
+     "x": "разме́р",
+     "en": "size",
+     "tr": "razmér"
+    },
+    {
+     "x": "мо́жно приме́рить?",
+     "en": "may I try it on?",
+     "tr": "mózhna priméritʹ?"
+    },
+    {
+     "x": "покажи́те, пожа́луйста",
+     "en": "show me, please (polite)",
+     "tr": "pakazhýti, pazhálsta"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Clothes"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Russian",
+      "Meaning",
+      "Goes with"
+     ],
+     "rows": [
+      [
+       "ша́пка",
+       "woolly hat",
+       "она́"
+      ],
+      [
+       "ку́ртка",
+       "jacket",
+       "она́"
+      ],
+      [
+       "руба́шка",
+       "shirt",
+       "она́"
+      ],
+      [
+       "ю́бка",
+       "skirt",
+       "она́"
+      ],
+      [
+       "шарф",
+       "scarf",
+       "он"
+      ],
+      [
+       "сви́тер",
+       "jumper",
+       "он"
+      ],
+      [
+       "пальто́",
+       "coat",
+       "оно́"
+      ],
+      [
+       "пла́тье",
+       "dress",
+       "оно́"
+      ],
+      [
+       "брю́ки",
+       "trousers",
+       "они́"
+      ],
+      [
+       "джи́нсы",
+       "jeans",
+       "они́"
+      ],
+      [
+       "боти́нки",
+       "boots, shoes",
+       "они́"
+      ],
+      [
+       "перча́тки",
+       "gloves",
+       "они́"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>Брю́ки</b> and <b>джи́нсы</b> are always plural, as in English. <b>Пальто́</b> never changes: <b>в пальто́</b>, in a coat."
+    },
+    {
+     "t": "h",
+     "text": "What you wear"
+    },
+    {
+     "t": "p",
+     "html": "<b>носи́ть + accusative</b> is what you usually wear. For what someone has on now, use <b>в</b> + prepositional: <b>Ве́ра в пальто́</b>, Vera is wearing a coat."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "носи́ть",
+      "",
+      "носи́ть"
+     ],
+     "rows": [
+      [
+       "я",
+       "ношу́",
+       "мы",
+       "но́сим"
+      ],
+      [
+       "ты",
+       "но́сишь",
+       "вы",
+       "но́сите"
+      ],
+      [
+       "он, она́",
+       "но́сит",
+       "они́",
+       "но́сят"
+      ]
+     ],
+     "targetCols": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Зимо́й я ношу́ пальто́ и ша́пку.",
+       "en": "In winter I wear a coat and a woolly hat.",
+       "tr": "Zimóy ya nashú palʹtó i shápku."
+      },
+      {
+       "x": "Ти́ма всегда́ но́сит джи́нсы.",
+       "en": "Tima always wears jeans.",
+       "tr": "Tíma fsigdá nósit dzhýnsy."
+      },
+      {
+       "x": "Ве́ра в пальто́ и в ша́пке.",
+       "en": "Vera is wearing a coat and a woolly hat.",
+       "tr": "Véra f palʹtó i f shápki."
+      },
+      {
+       "x": "Чьи э́то перча́тки?",
+       "en": "Whose gloves are these?",
+       "tr": "Chyi éta pirchátki?"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In a clothes shop"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Покажи́те, пожа́луйста, э́ту ку́ртку.",
+       "en": "Show me this jacket, please.",
+       "tr": "Pakazhýti, pazhálsta, étu kúrtku."
+      },
+      {
+       "x": "Мо́жно приме́рить?",
+       "en": "May I try it on?",
+       "tr": "Mózhna priméritʹ?"
+      },
+      {
+       "x": "Како́й э́то разме́р?",
+       "en": "What size is this?",
+       "tr": "Kakóy éta razmér?"
+      },
+      {
+       "x": "У вас есть друго́й разме́р?",
+       "en": "Do you have another size?",
+       "tr": "U vas yestʹ drugóy razmér?"
+      },
+      {
+       "x": "Э́ти боти́нки сли́шком ма́ленькие.",
+       "en": "These boots are too small.",
+       "tr": "Éti batínki slíshkam málinʹkiye."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Э́та брю́ки</b> is wrong. Trousers are plural: <b>э́ти брю́ки</b>.",
+      "<b>Я ношу́ ку́ртка</b> is wrong. After <b>носи́ть</b> а becomes у: <b>Я ношу́ ку́ртку</b>."
+     ]
+    }
+   ],
+   "rules": [
+    "I usually wear: ношу́ + accusative, Я ношу́ ку́ртку",
+    "She has on: в + prepositional, Она́ в ку́ртке",
+    "These trousers: э́ти брю́ки (plural)",
+    "May I try it on?: Мо́жно приме́рить?"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "What is Vera wearing?",
+       "options": [
+        "a coat and a woolly hat",
+        "a jacket and a scarf",
+        "a dress and a scarf",
+        "a jacket and a woolly hat"
+       ],
+       "answer": 3,
+       "why": "ку́ртка = jacket, ша́пка = woolly hat.",
+       "x": "Ве́ра в ку́ртке и в ша́пке.",
+       "tr": "Véra f kúrtki i f shápki."
+      },
+      {
+       "q": "What does Anton wear in winter?",
+       "options": [
+        "a black coat and a scarf",
+        "a red jacket and a scarf",
+        "a black jacket and a hat",
+        "a black jacket and a scarf"
+       ],
+       "answer": 3,
+       "why": "чёрную ку́ртку = a black jacket.",
+       "x": "Зимо́й Анто́н но́сит чёрную ку́ртку и шарф.",
+       "tr": "Zimóy Antón nósit chórnuyu kúrtku i sharf."
+      },
+      {
+       "q": "What is wrong with the shirt?",
+       "options": [
+        "It is too big.",
+        "It is too old.",
+        "It is the wrong colour.",
+        "It is too small."
+       ],
+       "answer": 3,
+       "why": "сли́шком ма́ленькая = too small.",
+       "x": "Э́та руба́шка краси́вая, но сли́шком ма́ленькая.",
+       "tr": "Éta rubáshka krasívaya, no slíshkam málinʹkaya."
+      },
+      {
+       "q": "What colour are the speaker's trousers?",
+       "options": [
+        "black",
+        "white",
+        "blue",
+        "grey"
+       ],
+       "answer": 3,
+       "why": "мои́ = mine, се́рые = grey.",
+       "x": "Э́ти брю́ки не мои́. Мои́ се́рые.",
+       "tr": "Éti bryúki ni maí. Maí séryye."
+      },
+      {
+       "q": "You have found a nice coat and want to put it on. What do you say?",
+       "options": [
+        "Мо́жно приме́рить?",
+        "Како́й э́то разме́р?",
+        "Мо́жно меню́?",
+        "Чьё э́то пальто́?"
+       ],
+       "answer": 0,
+       "why": "приме́рить = to try on."
+      },
+      {
+       "q": "You want to see a jacket. What do you say?",
+       "options": [
+        "Покажи́те, пожа́луйста, э́та ку́ртка.",
+        "Покажи́те, пожа́луйста, э́тот ку́ртку.",
+        "Покажи́те, пожа́луйста, э́ту ку́ртку."
+       ],
+       "answer": 2,
+       "why": "After show me: э́ту ку́ртку."
+      },
+      {
+       "q": "I wear jeans.",
+       "options": [
+        "Я но́сит джи́нсы.",
+        "Я но́сишь джи́нсы.",
+        "Я ношу́ джи́нсы.",
+        "Я носи́ть джи́нсы."
+       ],
+       "answer": 2,
+       "why": "я ношу́."
+      },
+      {
+       "q": "___ брю́ки ста́рые. (these)",
+       "options": [
+        "э́ти",
+        "э́та",
+        "э́то",
+        "э́тот"
+       ],
+       "answer": 0,
+       "why": "Брю́ки is plural."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word in brackets into the right form.",
+     "items": [
+      {
+       "q": "Зимо́й я ___ чёрное пальто́. (носи́ть)",
+       "x": "ношу́",
+       "alts": [],
+       "en": "In winter I wear a black coat.",
+       "why": "я ношу́."
+      },
+      {
+       "q": "Ле́том мы не ___ перча́тки. (носи́ть)",
+       "x": "но́сим",
+       "alts": [],
+       "en": "In summer we don't wear gloves.",
+       "why": "мы но́сим."
+      },
+      {
+       "q": "Что вы ___ на рабо́те? (носи́ть)",
+       "x": "но́сите",
+       "alts": [],
+       "en": "What do you wear at work? (polite)",
+       "why": "вы но́сите."
+      },
+      {
+       "q": "Я хочу́ кра́сную ___. (ю́бка)",
+       "x": "ю́бку",
+       "alts": [],
+       "en": "I want a red skirt.",
+       "why": "After want, а becomes у."
+      },
+      {
+       "q": "Э́мма сего́дня в ___. (ша́пка)",
+       "x": "ша́пке",
+       "alts": [],
+       "en": "Emma is wearing a woolly hat today.",
+       "why": "в + prepositional."
+      },
+      {
+       "q": "Э́то не мой ___. (size)",
+       "x": "разме́р",
+       "alts": [],
+       "en": "This is not my size.",
+       "why": "разме́р = size."
+      },
+      {
+       "q": "Где ___ боти́нки? (my)",
+       "x": "мои́",
+       "alts": [],
+       "en": "Where are my boots?",
+       "why": "Боти́нки is plural: мои́."
+      },
+      {
+       "q": "Э́то пальто́ сли́шком ___. (большо́й)",
+       "x": "большо́е",
+       "alts": [],
+       "en": "This coat is too big.",
+       "why": "Пальто́ is оно́: большо́е."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "I wear trousers.",
+       "x": "Я ношу́ брю́ки.",
+       "alts": [],
+       "why": "носи́ть + accusative.",
+       "tr": "Ya nashú bryúki."
+      },
+      {
+       "en": "In winter I wear a coat and a scarf.",
+       "x": "Зимо́й я ношу́ пальто́ и шарф.",
+       "alts": [
+        "Я ношу́ зимо́й пальто́ и шарф.",
+        "Я зимо́й ношу́ пальто́ и шарф.",
+        "Зимо́й я ношу́ шарф и пальто́.",
+        "Я ношу́ пальто́ и шарф зимо́й."
+       ],
+       "why": "Пальто́ does not change.",
+       "tr": "Zimóy ya nashú palʹtó i sharf."
+      },
+      {
+       "en": "Do you wear jeans? (to a friend)",
+       "x": "Ты но́сишь джи́нсы?",
+       "alts": [
+        "Но́сишь джи́нсы?",
+        "Джи́нсы ты но́сишь?"
+       ],
+       "why": "ты но́сишь.",
+       "tr": "Ty nósishʹ dzhýnsy?"
+      },
+      {
+       "en": "May I try it on?",
+       "x": "Мо́жно приме́рить?",
+       "alts": [
+        "Мо́жно э́то приме́рить?",
+        "Мо́жно приме́рить э́то?",
+        "Мо́жно мне приме́рить?",
+        "Мо́жно мне э́то приме́рить?",
+        "Мо́жно я приме́рю?",
+        "Могу́ я приме́рить?",
+        "Я могу́ приме́рить?",
+        "Мо́жно его́ приме́рить?",
+        "Мо́жно её приме́рить?"
+       ],
+       "why": "мо́жно + infinitive.",
+       "tr": "Mózhna priméritʹ?"
+      },
+      {
+       "en": "Show me this shirt, please. (polite)",
+       "x": "Покажи́те, пожа́луйста, э́ту руба́шку.",
+       "alts": [
+        "Покажи́те э́ту руба́шку, пожа́луйста.",
+        "Пожа́луйста, покажи́те э́ту руба́шку.",
+        "Покажи́те мне, пожа́луйста, э́ту руба́шку.",
+        "Покажи́те мне э́ту руба́шку, пожа́луйста.",
+        "Покажи́те, пожа́луйста, мне э́ту руба́шку."
+       ],
+       "why": "э́та руба́шка becomes э́ту руба́шку.",
+       "tr": "Pakazhýti, pazhálsta, étu rubáshku."
+      },
+      {
+       "en": "This jumper is too small.",
+       "x": "Э́тот сви́тер сли́шком ма́ленький.",
+       "alts": [
+        "Э́тот сви́тер сли́шком мал.",
+        "Сви́тер сли́шком ма́ленький."
+       ],
+       "why": "Сви́тер is он: э́тот, ма́ленький.",
+       "tr": "État svíter slíshkam málinʹkiy."
+      },
+      {
+       "en": "My boots are black.",
+       "x": "Мои́ боти́нки чёрные.",
+       "alts": [
+        "У меня́ чёрные боти́нки."
+       ],
+       "why": "Plural: мои́, чёрные.",
+       "tr": "Maí batínki chórnyye."
+      },
+      {
+       "en": "What size is this?",
+       "x": "Како́й э́то разме́р?",
+       "alts": [
+        "Э́то како́й разме́р?",
+        "Како́й разме́р?"
+       ],
+       "why": "Разме́р is он: како́й.",
+       "tr": "Kakóy éta razmér?"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Clothes",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "пальто́",
+       "en": "coat",
+       "tr": "palʹtó"
+      },
+      {
+       "x": "ку́ртка",
+       "en": "jacket",
+       "tr": "kúrtka"
+      },
+      {
+       "x": "руба́шка",
+       "en": "shirt",
+       "tr": "rubáshka"
+      },
+      {
+       "x": "ю́бка",
+       "en": "skirt",
+       "tr": "yúpka"
+      },
+      {
+       "x": "брю́ки",
+       "en": "trousers",
+       "tr": "bryúki"
+      },
+      {
+       "x": "боти́нки",
+       "en": "boots",
+       "tr": "batínki"
+      },
+      {
+       "x": "шарф",
+       "en": "scarf",
+       "tr": "sharf"
+      },
+      {
+       "x": "перча́тки",
+       "en": "gloves",
+       "tr": "pirchátki"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you wear in winter and in summer, and what you are wearing now.",
+       "checks": [
+        {
+         "label": "winter",
+         "type": "contains",
+         "any": [
+          "зимой"
+         ]
+        },
+        {
+         "label": "summer",
+         "type": "contains",
+         "any": [
+          "летом"
+         ]
+        },
+        {
+         "label": "wear",
+         "type": "contains",
+         "any": [
+          "ношу"
+         ]
+        },
+        {
+         "label": "now, with в",
+         "type": "contains",
+         "any": [
+          "в",
+          "сейчас",
+          "сегодня"
+         ]
+        }
+       ],
+       "model": "Зимо́й я ношу́ пальто́ и шарф. Ле́том я ношу́ бе́лую руба́шку. Сейча́с я в сви́тере."
+      }
+     ]
     }
    ]
   }
@@ -1929,7 +3026,7 @@
    "title": "Weather in Tomsk",
    "band": "A1",
    "kind": "message",
-   "speakersNote": "A woman who lives in a cold city writes a friend about the year there.",
+   "speakersNote": "A woman who lives in a cold city writes to a friend about the year there.",
    "paras": [
     [
      {
@@ -2330,7 +3427,8 @@
      "model": [
       {
        "x": "Мне ла́мпу, пожа́луйста.",
-       "en": "A lamp for me, please."
+       "en": "A lamp for me, please.",
+       "tr": "Mne lámpu, pazhálsta."
       }
      ]
     },
@@ -2345,14 +3443,16 @@
      ],
      "model": [
       {
-       "x": "Я хочу́ си́ний цвет.",
-       "en": "I want the blue colour."
+       "x": "Бе́лый цвет, пожа́луйста.",
+       "en": "The white colour, please.",
+       "tr": "Bélyy tsvet, pazhálsta."
       }
      ],
      "model2": [
       {
-       "x": "Бе́лый цвет, пожа́луйста.",
-       "en": "The white colour, please."
+       "x": "Я хочу́ си́нюю.",
+       "en": "I want the dark blue one.",
+       "tr": "Ya khachú sínyuyu."
       }
      ]
     },
@@ -2486,7 +3586,15 @@
       "больши́е",
       "большие",
       "ма́ленькие",
-      "маленькие"
+      "маленькие",
+      "большу́ю",
+      "ма́ленькую",
+      "но́вую",
+      "ста́рую",
+      "большо́го",
+      "но́вого",
+      "ста́рого",
+      "ма́ленького"
      ]
     },
     {
@@ -2536,7 +3644,30 @@
       "зелёные",
       "жёлтые",
       "се́рые",
-      "серые"
+      "серые",
+      "бе́лую",
+      "си́нюю",
+      "чёрную",
+      "кра́сную",
+      "зелёную",
+      "жёлтую",
+      "се́рую",
+      "голубо́й",
+      "голуба́я",
+      "голубо́е",
+      "голубы́е",
+      "голубу́ю",
+      "кори́чневый",
+      "кори́чневая",
+      "кори́чневое",
+      "кори́чневые",
+      "кори́чневую",
+      "ро́зовый",
+      "ро́зовая",
+      "ро́зовое",
+      "ора́нжевый",
+      "ора́нжевая",
+      "ора́нжевое"
      ]
     }
    ],
@@ -2575,7 +3706,13 @@
       "светло́",
       "светло",
       "идёт снег",
-      "идёт дождь"
+      "идёт дождь",
+      "снег",
+      "дождь",
+      "со́лнце",
+      "со́лнечно",
+      "ве́тер",
+      "прохла́дно"
      ]
     },
     {
@@ -2615,9 +3752,9 @@
    "lesson": "a1-06-l1"
   },
   {
-   "q": "Кни́ги ___ (интере́сный).",
+   "q": "Ва́ши кни́ги о́чень ___ (интере́сный).",
    "x": "интере́сные",
-   "en": "The books are interesting.",
+   "en": "Your books are very interesting.",
    "why": "кни́ги is plural.",
    "tr": "intirésnyye",
    "kind": "gap",
@@ -2644,20 +3781,20 @@
    "lesson": "a1-06-l1"
   },
   {
-   "q": "Э́то ___ (хоро́ший) чай.",
+   "q": "Э́то ___ (хоро́ший) дом.",
    "x": "хоро́ший",
-   "en": "This is good tea.",
-   "why": "чай is masculine.",
+   "en": "This is a good house.",
+   "why": "дом is masculine.",
    "tr": "kharóshyy",
    "kind": "gap",
    "lesson": "a1-06-l1"
   },
   {
-   "en": "This is a new book.",
-   "x": "Э́то но́вая кни́га.",
+   "en": "This is a new cup.",
+   "x": "Э́то но́вая ча́шка.",
    "kind": "order",
    "lesson": "a1-06-l1",
-   "tr": "Éta nóvaya kníga."
+   "tr": "Éta nóvaya cháshka."
   },
   {
    "q": "Which fits? ___ дверь но́вая.",
@@ -2673,29 +3810,29 @@
    "lesson": "a1-06-l2"
   },
   {
-   "q": "Э́тот чай хоро́ший, а ___ плохо́й.",
+   "q": "Э́тот стол но́вый, а ___ ста́рый.",
    "x": "тот",
-   "en": "This tea is good, and that one is bad.",
-   "why": "чай is masculine.",
+   "en": "This table is new, and that one is old.",
+   "why": "стол is masculine.",
    "tr": "tot",
    "kind": "gap",
    "lesson": "a1-06-l2"
   },
   {
-   "en": "I want this book.",
-   "x": "Я хочу́ э́ту кни́гу.",
+   "en": "I want this cup.",
+   "x": "Я хочу́ э́ту ча́шку.",
    "alts": [
-    "Хочу́ э́ту кни́гу."
+    "Хочу́ э́ту ча́шку."
    ],
    "kind": "type",
    "lesson": "a1-06-l2",
-   "tr": "Ya khachú étu knígu."
+   "tr": "Ya khachú étu cháshku."
   },
   {
-   "q": "Э́ти ключи́ мои́, а ___ ва́ши.",
+   "q": "Э́ти кни́ги мои́, а ___ твои́.",
    "x": "те",
-   "en": "These keys are mine, and those are yours.",
-   "why": "ключи́ is plural.",
+   "en": "These books are mine, and those are yours. (to a friend)",
+   "why": "кни́ги is plural.",
    "tr": "te",
    "kind": "gap",
    "lesson": "a1-06-l2"
@@ -2743,19 +3880,20 @@
    "tr": "zhárka"
   },
   {
-   "en": "It is dark in the room.",
-   "x": "В ко́мнате темно́.",
+   "en": "It is cold in the kitchen.",
+   "x": "На ку́хне хо́лодно.",
    "alts": [
-    "Темно́ в ко́мнате."
+    "Хо́лодно на ку́хне.",
+    "В ку́хне хо́лодно."
    ],
    "kind": "type",
    "lesson": "a1-06-l3",
-   "tr": "F kómnati timnó."
+   "tr": "Na kúkhni khóladna."
   },
   {
-   "q": "Она́ ___ говори́т. (well)",
+   "q": "Ты ___ гото́вишь. (well)",
    "x": "хорошо́",
-   "en": "She speaks well.",
+   "en": "You cook well. (to a friend)",
    "why": "Say how with the adverb хорошо́.",
    "kind": "gap",
    "lesson": "a1-06-l3",
@@ -2780,6 +3918,53 @@
    "kind": "order",
    "lesson": "a1-06-l3",
    "tr": "Zimóy khóladna, i idyót snek."
+  },
+  {
+   "kind": "choose",
+   "q": "When does Vera wear the dress?",
+   "options": [
+    "in winter",
+    "in spring",
+    "every day",
+    "in summer"
+   ],
+   "answer": 3,
+   "why": "ле́том = in summer.",
+   "x": "Ле́том Ве́ра но́сит бе́лое пла́тье.",
+   "tr": "Létam Véra nósit bélaye plátye.",
+   "lesson": "a1-06-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Ты ___ шарф? (носи́ть)",
+   "x": "но́сишь",
+   "alts": [],
+   "en": "Do you wear a scarf? (to a friend)",
+   "why": "ты но́сишь.",
+   "lesson": "a1-06-l4"
+  },
+  {
+   "kind": "type",
+   "en": "This skirt is too big.",
+   "x": "Э́та ю́бка сли́шком больша́я.",
+   "alts": [
+    "Ю́бка сли́шком больша́я.",
+    "Э́та ю́бка сли́шком велика́."
+   ],
+   "why": "Ю́бка is она́: больша́я.",
+   "tr": "Éta yúpka slíshkam balʹsháya.",
+   "lesson": "a1-06-l4"
+  },
+  {
+   "kind": "order",
+   "en": "Show me those trousers, please. (polite)",
+   "x": "Покажи́те, пожа́луйста, те брю́ки.",
+   "alts": [
+    "Пожа́луйста, покажи́те те брю́ки.",
+    "Покажи́те те брю́ки, пожа́луйста."
+   ],
+   "tr": "Pakazhýti, pazhálsta, te bryúki.",
+   "lesson": "a1-06-l4"
   }
  ]
 }

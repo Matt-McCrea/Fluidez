@@ -1,3 +1,5 @@
 :root{--ctl:#7580a2;--bg:#f4f6fb;--paper:#fff;--side:#e8edf8;--line:#b9c6e6;--ink:#14245a;--muted:#4a5884;--accent:#1f45b5;--soft:#e3eafb;--head:"Avenir Next","PT Sans",system-ui,sans-serif;--read:"PT Serif",Georgia,serif;--rad:12px;--mark:#fde9b8}
 .continue{border-left-color:#c8202f}
 [data-theme=dark]{--ctl:#7782a8;--bg:#0f1631;--paper:#172043;--side:#131b39;--line:#35447a;--ink:#e8edfb;--muted:#aab6dc;--accent:#8aa6ff;--accent-ink:#0c1330;--soft:#22305f;--mark:#4b4426}
+/* the interface face has no stress mark that stands over its letter: Russian is always in the reading face */
+[lang=ru],.reading .spk[lang=ru],.who b,.castlist b,.vitem .tx,input[type=search].field:not(.searchbox)::placeholder{font-family:var(--read)}

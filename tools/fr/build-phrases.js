@@ -8,7 +8,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const dir = path.join(__dirname, 'src', 'phrases');
 const THEMES = ['saluer', 'moi', 'conversation', 'sentiments', 'temps', 'meteo', 'maison', 'magasin', 'aide', 'travail', 'fete'];
-const out = [], bad = [], seen = {};
+const out = [], bad = [], seen = {}, seenEn = {};
 (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter(f => f.endsWith('.json')).sort().forEach(f => {
   JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).forEach((p, i) => {
     const at = `${f}#${i} ${p.fr}`;
@@ -19,11 +19,15 @@ const out = [], bad = [], seen = {};
     if (/[–—]|\s-\s/.test(JSON.stringify(p))) return bad.push(at + ': dash');
     if (p.fr.replace(/[.,;:!?]/g, '').trim().split(/\s+/).filter(w => w !== '').length > 8) return bad.push(at + ': over 8 words');
     if (seen[p.fr]) return bad.push(at + ': duplicate');
-    seen[p.fr] = 1;
+    const en = p.en.toLowerCase().replace(/[.!,]/g, '');
+    if (seenEn[en]) return bad.push(at + ': same English as ' + seenEn[en] + ', say in brackets what tells them apart');
+    seen[p.fr] = 1; seenEn[en] = p.fr;
     out.push(Object.assign({ _o: out.length }, p));
   });
 });
-out.sort((a, b) => a.t - b.t || a._o - b._o);
+// the order of play: tier, then theme (greetings before emergencies), then as written
+const ORDER = ['saluer', 'moi', 'conversation', 'magasin', 'aide', 'temps', 'maison', 'sentiments', 'meteo', 'travail', 'fete'], place = th => (ORDER.indexOf(th) + 100) % 100;
+out.sort((a, b) => a.t - b.t || place(a.th) - place(b.th) || a._o - b._o);
 out.forEach(p => delete p._o);
 bad.forEach(b => console.log('  ✗ ' + b));
 if (out.length)

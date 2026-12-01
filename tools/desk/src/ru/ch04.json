@@ -269,6 +269,81 @@
    ],
    "sets": [
     {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "Where does Emma work?",
+       "options": [
+        "in the garden",
+        "in the house",
+        "in a cafe"
+       ],
+       "answer": 0,
+       "why": "в саду́ = in the garden.",
+       "x": "Э́мма рабо́тает в саду́.",
+       "tr": "Émma rabótayit f sadú."
+      },
+      {
+       "q": "What are they doing now?",
+       "options": [
+        "resting",
+        "working",
+        "reading"
+       ],
+       "answer": 0,
+       "why": "отдыха́ть = to rest.",
+       "x": "Сейча́с мы отдыха́ем.",
+       "tr": "Sichás my addykháyim."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Do you know who Tima is?",
+        "Do you know where Tima is?",
+        "Where do you know Tima from?"
+       ],
+       "answer": 1,
+       "why": "вы зна́ете = you know, где = where.",
+       "x": "Вы зна́ете, где Ти́ма?",
+       "tr": "Vy znáyiti, gde Tíma?"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "You read a lot.",
+        "He reads a lot.",
+        "You read a little."
+       ],
+       "answer": 0,
+       "why": "ты чита́ешь = you read.",
+       "x": "Ты мно́го чита́ешь.",
+       "tr": "Ty mnóga chitáyishʹ."
+      },
+      {
+       "q": "I don't understand.",
+       "options": [
+        "Я не понима́ешь.",
+        "Я не понима́ю.",
+        "Я не понима́ет."
+       ],
+       "answer": 1,
+       "why": "я понима́ю."
+      },
+      {
+       "q": "They live here.",
+       "options": [
+        "Они́ живу́т здесь.",
+        "Они́ живёт здесь.",
+        "Они́ живёте здесь."
+       ],
+       "answer": 0,
+       "why": "они́ живу́т."
+      }
+     ]
+    },
+    {
      "kind": "match",
      "title": "Verbs",
      "items": [
@@ -517,6 +592,44 @@
       }
      ],
      "help": "Tap the words in the right order."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you usually do in the day, and what you do to rest.",
+       "checks": [
+        {
+         "label": "what you do",
+         "type": "contains",
+         "any": [
+          "работаю",
+          "читаю",
+          "делаю",
+          "знаю",
+          "живу",
+          "учусь",
+          "пишу",
+          "смотрю",
+          "понимаю"
+         ]
+        },
+        {
+         "label": "to rest",
+         "type": "contains",
+         "any": [
+          "отдыхаю",
+          "гуляю",
+          "читаю",
+          "смотрю",
+          "сплю"
+         ]
+        }
+       ],
+       "model": "Обы́чно я мно́го рабо́таю. Пото́м я отдыха́ю: чита́ю и гуля́ю."
+      }
+     ]
     }
    ]
   },
@@ -832,40 +945,43 @@
        "why": "вы takes ите."
       },
       {
-       "q": "Я немно́го ___ по-ру́сски.",
+       "q": "How does this person speak?",
        "options": [
-        "говори́т",
-        "говори́м",
-        "говоря́т",
-        "говорю́"
+        "very slowly",
+        "very well",
+        "very fast",
+        "very badly"
        ],
-       "answer": 3,
-       "en": "I speak a little Russian.",
-       "why": "я takes ю: говорю́."
+       "answer": 2,
+       "why": "бы́стро = fast.",
+       "x": "Вы о́чень бы́стро говори́те.",
+       "tr": "Vy óchinʹ býstra gavaríti."
       },
       {
-       "q": "Мы ___ ме́дленно.",
+       "q": "What does this mean?",
        "options": [
-        "говори́те",
-        "говори́м",
-        "говоря́т",
-        "говори́шь"
+        "Why are you speaking English?",
+        "Why are you writing in English?",
+        "Why is he writing in English?",
+        "What are you writing in English?"
        ],
        "answer": 1,
-       "en": "We speak slowly.",
-       "why": "мы takes им."
+       "why": "ты пи́шешь = you are writing.",
+       "x": "Почему́ ты пи́шешь по-англи́йски?",
+       "tr": "Pachimú ty píshyshʹ pa-anglíyski?"
       },
       {
-       "q": "Э́мма ___ по-ру́сски.",
+       "q": "What are they thinking about?",
        "options": [
-        "говори́т",
-        "говорю́",
-        "говори́шь",
-        "говори́м"
+        "Emma",
+        "the book",
+        "the house",
+        "work"
        ],
-       "answer": 0,
-       "en": "Emma speaks Russian.",
-       "why": "Э́мма is she, so the он, она́ form говори́т."
+       "answer": 3,
+       "why": "о рабо́те = about work.",
+       "x": "Они́ ду́мают о рабо́те.",
+       "tr": "Aní dúmayut a rabóti."
       },
       {
        "q": "Ти́ма ___ бы́стро.",
@@ -1088,6 +1204,46 @@
       }
      ],
      "help": "Match each word to its meaning."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write which languages you speak, and how well.",
+       "checks": [
+        {
+         "label": "languages",
+         "type": "contains",
+         "any": [
+          "по-русски",
+          "по-английски",
+          "по-ирландски",
+          "по-французски",
+          "по-испански",
+          "по-немецки",
+          "по-итальянски",
+          "по-польски",
+          "по-арабски",
+          "по-китайски"
+         ]
+        },
+        {
+         "label": "how well",
+         "type": "contains",
+         "any": [
+          "немного",
+          "хорошо",
+          "плохо",
+          "медленно",
+          "быстро",
+          "очень хорошо"
+         ]
+        }
+       ],
+       "model": "Я хорошо́ говорю́ по-англи́йски и немно́го говорю́ по-ру́сски."
+      }
+     ]
     }
    ]
   },
@@ -1444,26 +1600,30 @@
        "why": "дом is irregular: дома́."
       },
       {
-       "q": "\"rooms\": which one?",
+       "q": "Who is at home?",
        "options": [
-        "ко́мнати",
-        "ко́мнаты",
-        "ко́мнате",
-        "ко́мнату"
+        "my friend",
+        "my friends",
+        "your friends",
+        "my children"
        ],
        "answer": 1,
-       "why": "а becomes ы."
+       "why": "друзья́ = friends.",
+       "x": "Мои́ друзья́ до́ма.",
+       "tr": "Maí druzyá dóma."
       },
       {
-       "q": "\"doors\": which one?",
+       "q": "What does this mean?",
        "options": [
-        "две́ря",
-        "две́ры",
-        "две́ри",
-        "две́ра"
+        "Where is your key?",
+        "Where are my keys?",
+        "Where are your keys?",
+        "Whose keys are these?"
        ],
        "answer": 2,
-       "why": "ь becomes и."
+       "why": "твои́ = your (more than one).",
+       "x": "Где твои́ ключи́?",
+       "tr": "Gde tvaí klyuchí?"
       },
       {
        "q": "\"friends\": which one?",
@@ -1477,15 +1637,17 @@
        "why": "друг is irregular: друзья́."
       },
       {
-       "q": "\"books\": which one?",
+       "q": "What are the children doing?",
        "options": [
-        "кни́гы",
-        "кни́гу",
-        "кни́ге",
-        "кни́ги"
+        "reading books",
+        "writing books",
+        "looking at the windows",
+        "looking for the keys"
        ],
-       "answer": 3,
-       "why": "After г write и, never ы."
+       "answer": 0,
+       "why": "чита́ют = they are reading.",
+       "x": "Де́ти чита́ют кни́ги.",
+       "tr": "Déti chitáyut knígi."
       }
      ],
      "help": "Pick the correct plural."
@@ -1599,6 +1761,48 @@
       }
      ],
      "help": "Match each plural to its meaning."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about three things you have more than one of. Use my once.",
+       "checks": [
+        {
+         "label": "my, for more than one",
+         "type": "contains",
+         "any": [
+          "мои"
+         ]
+        },
+        {
+         "label": "more than one",
+         "type": "contains",
+         "any": [
+          "книги",
+          "ключи",
+          "столы",
+          "комнаты",
+          "окна",
+          "цветы",
+          "часы",
+          "деньги",
+          "друзья",
+          "дети",
+          "сёстры",
+          "братья",
+          "двери",
+          "телефоны",
+          "фото",
+          "дома",
+          "коты"
+         ]
+        }
+       ],
+       "model": "Вот мои́ кни́ги и мои́ ключи́. Там цветы́."
+      }
+     ]
     }
    ]
   }
@@ -2287,7 +2491,8 @@
      "model2": [
       {
        "x": "Да, я говорю́ немно́го по-ру́сски.",
-       "en": "Yes, I speak a little Russian."
+       "en": "Yes, I speak a little Russian.",
+       "tr": "Da, ya gavaryú nimnóga pa-rússki."
       }
      ]
     },
@@ -2302,14 +2507,15 @@
      "model": [
       {
        "x": "Я рабо́таю в саду́.",
-       "en": "I work in the garden."
+       "en": "I work in the garden.",
+       "tr": "Ya rabótayu f sadú."
       }
      ],
      "model2": [
       {
        "x": "Я отдыха́ю до́ма.",
        "en": "I am resting at home.",
-       "tr": "Ya atdykháyu dóma."
+       "tr": "Ya addykháyu dóma."
       }
      ]
     },
@@ -2331,7 +2537,8 @@
      "model2": [
       {
        "x": "Да, я живу́ в То́мске.",
-       "en": "Yes, I live in Tomsk."
+       "en": "Yes, I live in Tomsk.",
+       "tr": "Da, ya zhyvú f Tómski."
       }
      ]
     },
@@ -2346,13 +2553,15 @@
      "model": [
       {
        "x": "Потому́ что я рабо́таю здесь.",
-       "en": "Because I work here."
+       "en": "Because I work here.",
+       "tr": "Patamú shto ya rabótayu zdesʹ."
       }
      ],
      "model2": [
       {
        "x": "Потому́ что я бота́ник.",
-       "en": "Because I am a botanist."
+       "en": "Because I am a botanist.",
+       "tr": "Patamú shto ya batánik."
       }
      ]
     },
@@ -2430,7 +2639,14 @@
       "чита́ю",
       "читаю",
       "пишу́",
-      "пишу"
+      "пишу",
+      "учу́сь",
+      "изуча́ю",
+      "преподаю́",
+      "гото́влю",
+      "слу́шаю",
+      "отдыха́ю",
+      "гуля́ю"
      ]
     },
     {
@@ -2442,7 +2658,15 @@
       "по-англи́йски",
       "по-английски",
       "по-ирла́ндски",
-      "по-ирландски"
+      "по-ирландски",
+      "по-францу́зски",
+      "по-испа́нски",
+      "по-неме́цки",
+      "по-италья́нски",
+      "по-кита́йски",
+      "по-по́льски",
+      "по-украи́нски",
+      "по-япо́нски"
      ]
     },
     {
@@ -2492,7 +2716,23 @@
       "ду́мает",
       "думает",
       "говори́т",
-      "говорит"
+      "говорит",
+      "живёт",
+      "понима́ет",
+      "зна́ет",
+      "слу́шает",
+      "смо́трит",
+      "гото́вит",
+      "пьёт",
+      "де́лает",
+      "рабо́тают",
+      "чита́ют",
+      "пи́шут",
+      "отдыха́ют",
+      "гуля́ют",
+      "ду́мают",
+      "говоря́т",
+      "живу́т"
      ]
     }
    ],
@@ -2627,12 +2867,12 @@
    ]
   },
   {
-   "q": "\"keys\": which one?",
+   "q": "\"doctors\": which one?",
    "options": [
-    "ключы́",
-    "ключи́",
-    "ключе́",
-    "ключа́"
+    "врачы́",
+    "врачи́",
+    "враче́",
+    "врача́"
    ],
    "answer": 1,
    "why": "After ч write и.",
@@ -2640,9 +2880,9 @@
    "lesson": "a1-04-l3"
   },
   {
-   "q": "Э́то мои́ ___ (кни́га).",
+   "q": "Где мои́ ___ (кни́га)?",
    "x": "кни́ги",
-   "en": "These are my books.",
+   "en": "Where are my books?",
    "why": "After г write и.",
    "kind": "gap",
    "lesson": "a1-04-l3",

@@ -8,7 +8,8 @@
   "Say what hurts and how you feel",
   "Talk about the weather",
   "Say not yet, no longer and already",
-  "Give a reason and report a thought with omdat and dat"
+  "Give a reason and report a thought with omdat and dat",
+  "Make a doctor's appointment and buy medicine"
  ],
  "lessons": [
   {
@@ -252,7 +253,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
@@ -267,15 +268,15 @@
        "why": "Ik heb, with no word for a."
       },
       {
-       "q": "Hij voelt ___ ziek.",
+       "q": "What is wrong with him?",
+       "x": "Hij heeft keelpijn en koorts.",
        "options": [
-        "me",
-        "je",
-        "zich",
-        "ons"
+        "a headache and a fever",
+        "a sore throat and a cold",
+        "a sore throat and a fever"
        ],
        "answer": 2,
-       "why": "Hij, zij and u use zich."
+       "why": "keelpijn = sore throat; koorts = fever."
       },
       {
        "q": "Wij voelen ___ goed.",
@@ -311,15 +312,15 @@
        "why": "The infinitive goes last, with no te."
       },
       {
-       "q": "Jij voelt ___ moe.",
+       "q": "How are we?",
+       "x": "Wij zijn moe, maar wij voelen ons goed.",
        "options": [
-        "me",
-        "jou",
-        "zich",
-        "je"
+        "tired but well",
+        "ill and tired",
+        "well and rested"
        ],
-       "answer": 3,
-       "why": "Jij goes with je."
+       "answer": 0,
+       "why": "moe = tired."
       },
       {
        "q": "A friend is ill. What do you say?",
@@ -333,15 +334,15 @@
        "why": "Beterschap = get well soon."
       },
       {
-       "q": "Je moet naar de huisarts ___.",
+       "q": "Where should she go?",
+       "x": "Je moet niet naar het werk gaan, maar naar de huisarts.",
        "options": [
-        "gaan",
-        "gaat",
-        "te gaan",
-        "ga"
+        "to work",
+        "to the doctor",
+        "to bed"
        ],
-       "answer": 0,
-       "why": "The infinitive goes last, with no te."
+       "answer": 1,
+       "why": "de huisarts = family doctor."
       }
      ]
     },
@@ -546,6 +547,30 @@
         "heb",
         "keelpijn"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write how you feel today, and about a time you were ill: what hurt, and what you did.",
+       "checks": [
+        {
+         "label": "How you feel",
+         "type": "regex",
+         "pattern": "voel|\\bik ben\\b",
+         "flags": "i"
+        },
+        {
+         "label": "What was wrong",
+         "type": "regex",
+         "pattern": "pijn|koorts|verkouden|ziek|moe",
+         "flags": "i"
+        }
+       ],
+       "model": "Vandaag voel ik me goed. Vorige week was ik ziek. Ik had hoofdpijn en ik ben thuis gebleven."
       }
      ]
     }
@@ -798,30 +823,30 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
-       "q": "\"Not yet\": which one?",
+       "q": "Is he at home?",
+       "x": "Is Samir al thuis? Nee, nog niet.",
        "options": [
-        "niet meer",
-        "nog niet",
-        "pas",
-        "al"
+        "Yes",
+        "Not yet",
+        "Not any more"
        ],
        "answer": 1,
-       "why": "Nog niet = not yet."
+       "why": "nog niet = not yet."
       },
       {
-       "q": "\"She no longer lives in Cork\": Zij woont ___ in Cork.",
+       "q": "Where does she live?",
+       "x": "Zij woont niet meer in Cork, maar in Deventer.",
        "options": [
-        "niet meer",
-        "nog niet",
-        "geen meer",
-        "meer niet"
+        "in Cork",
+        "not said",
+        "in Deventer"
        ],
-       "answer": 0,
-       "why": "Niet meer = no longer."
+       "answer": 2,
+       "why": "niet meer = no longer."
       },
       {
        "q": "\"There is no more milk\": Er is ___ melk meer.",
@@ -869,15 +894,15 @@
        "why": "The weather takes het."
       },
       {
-       "q": "\"I'm not getting up\": which one?",
+       "q": "What is the weather like?",
+       "x": "De zon schijnt, maar het waait.",
        "options": [
-        "Ik niet sta op.",
-        "Ik sta op niet.",
-        "Ik sta niet op.",
-        "Niet ik sta op."
+        "sunny and quiet",
+        "wet and windy",
+        "sunny and windy"
        ],
        "answer": 2,
-       "why": "Opstaan splits, and niet goes before op."
+       "why": "het waait = it is windy."
       },
       {
        "q": "Heb je al gegeten? Nee, ___.",
@@ -1017,6 +1042,9 @@
         "al",
         "drie",
         "dagen"
+       ],
+       "alts": [
+        "Al drie dagen regent het."
        ]
       },
       {
@@ -1083,6 +1111,36 @@
         "het",
         "koud"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What is the weather like today? Write one thing you have already done and one thing you have not done yet.",
+       "checks": [
+        {
+         "label": "The weather",
+         "type": "regex",
+         "pattern": "regen|waai|schijn|\\bzon|koud|warm|weer|sneeuw",
+         "flags": "i"
+        },
+        {
+         "label": "Already",
+         "type": "regex",
+         "pattern": "\\bal\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Not yet",
+         "type": "regex",
+         "pattern": "nog (niet|geen)",
+         "flags": "i"
+        }
+       ],
+       "model": "Het is koud en het regent. Ik heb al gegeten, maar ik heb nog niet gewerkt."
       }
      ]
     }
@@ -1286,19 +1344,19 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
-       "q": "\"I'm staying at home because I'm ill\": which one?",
+       "q": "Why is he at home?",
+       "x": "Hij blijft thuis omdat zijn dochter ziek is.",
        "options": [
-        "Ik blijf thuis omdat ik ben ziek.",
-        "Ik blijf thuis omdat ik ziek ben.",
-        "Ik blijf thuis omdat ziek ik ben.",
-        "Ik blijf thuis omdat ben ik ziek."
+        "His daughter is ill.",
+        "He is ill.",
+        "It is raining."
        ],
-       "answer": 1,
-       "why": "After omdat the verb goes last."
+       "answer": 0,
+       "why": "omdat zijn dochter ziek is = because his daughter is ill."
       },
       {
        "q": "I think that she is coming tomorrow.",
@@ -1323,15 +1381,15 @@
        "why": "Of works like dat."
       },
       {
-       "q": "\"I'm staying at home because I'm ill\" (with want): which one?",
+       "q": "Is she sure?",
+       "x": "Ik denk dat hij komt, maar ik weet het niet zeker.",
        "options": [
-        "Ik blijf thuis want ik ziek ben.",
-        "Ik blijf thuis want ben ik ziek.",
-        "Ik blijf thuis want ziek ik ben.",
-        "Ik blijf thuis want ik ben ziek."
+        "Yes",
+        "Not said",
+        "No"
        ],
-       "answer": 3,
-       "why": "After want the order stays the same."
+       "answer": 2,
+       "why": "niet zeker = not sure."
       },
       {
        "q": "Ik weet dat zij om acht uur ___.",
@@ -1345,15 +1403,15 @@
        "why": "Opbellen is one word at the end."
       },
       {
-       "q": "Ik denk ___ het morgen regent.",
+       "q": "What does she hope?",
+       "x": "Ik ben bang dat het regent, maar ik hoop dat de zon schijnt.",
        "options": [
-        "want",
-        "dat",
-        "omdat",
-        "maar"
+        "for rain",
+        "for sun",
+        "for wind"
        ],
        "answer": 1,
-       "why": "Ik denk dat = I think that."
+       "why": "ik hoop = I hope."
       },
       {
        "q": "\"I don't know where she lives\": Ik weet niet ___ ze woont.",
@@ -1520,6 +1578,9 @@
         "ik",
         "ziek",
         "ben"
+       ],
+       "alts": [
+        "Omdat ik ziek ben, blijf ik thuis."
        ]
       },
       {
@@ -1540,14 +1601,14 @@
       },
       {
        "en": "She is angry because nobody calls.",
-       "x": "Ze is boos omdat niemand opbelt.",
+       "x": "Ze is boos omdat niemand belt.",
        "chips": [
         "ze",
         "is",
         "boos",
         "omdat",
         "niemand",
-        "opbelt"
+        "belt"
        ]
       },
       {
@@ -1586,6 +1647,581 @@
         "niet",
         "regent"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "How are you today, and why? What do you think or hope about tomorrow?",
+       "checks": [
+        {
+         "label": "Why",
+         "type": "regex",
+         "pattern": "omdat|want",
+         "flags": "i"
+        },
+        {
+         "label": "Think or hope that",
+         "type": "regex",
+         "pattern": "(denk|hoop|geloof|weet)[\\s\\S]*\\b(dat|of)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben blij omdat mijn zus komt. Ik hoop dat de zon morgen schijnt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-l4",
+   "title": "The doctor and the chemist",
+   "canDo": "Make an appointment, say what you need and understand how to take a medicine.",
+   "intro": "Make an appointment with the doctor, buy something at the chemist's and understand how to take a medicine.",
+   "words": [
+    {
+     "x": "de apotheek",
+     "en": "pharmacy"
+    },
+    {
+     "x": "het medicijn",
+     "en": "medicine"
+    },
+    {
+     "x": "het recept",
+     "en": "prescription"
+    },
+    {
+     "x": "de tablet",
+     "en": "tablet"
+    },
+    {
+     "x": "de pleister",
+     "en": "plaster"
+    },
+    {
+     "x": "hoesten",
+     "en": "to cough"
+    },
+    {
+     "x": "de arm",
+     "en": "arm"
+    },
+    {
+     "x": "de hand",
+     "en": "hand"
+    },
+    {
+     "x": "de voet",
+     "en": "foot"
+    },
+    {
+     "x": "het oor, de oren",
+     "en": "ear, ears"
+    },
+    {
+     "x": "de tand",
+     "en": "tooth"
+    },
+    {
+     "x": "de tandarts",
+     "en": "dentist"
+    },
+    {
+     "x": "een afspraak maken",
+     "en": "to make an appointment"
+    },
+    {
+     "x": "per dag",
+     "en": "a day"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Where to go"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dutch",
+      "English"
+     ],
+     "rows": [
+      [
+       "de huisarts",
+       "the family doctor: you phone first"
+      ],
+      [
+       "de apotheek",
+       "the pharmacy: medicine on prescription"
+      ],
+      [
+       "de drogist",
+       "the chemist's: plasters, soap, paracetamol"
+      ],
+      [
+       "de tandarts",
+       "the dentist"
+      ],
+      [
+       "112",
+       "the number in an emergency"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "On the phone"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik wil graag een afspraak maken</i>: I'd like to make an appointment",
+      "<i>Kan ik vandaag komen?</i>: Can I come today?",
+      "<i>Wat is er aan de hand?</i>: What is the matter?",
+      "<i>Hoe lang heeft u al koorts?</i>: How long have you had a fever?",
+      "<i>U kunt om tien uur komen</i>: You can come at ten"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Mijn oor doet pijn en ik hoest.",
+       "en": "My ear hurts and I have a cough."
+      },
+      {
+       "x": "Ik hoest al een week.",
+       "en": "I have been coughing for a week."
+      },
+      {
+       "x": "Ik heb een afspraak bij de huisarts.",
+       "en": "I have an appointment at the doctor's."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "At the pharmacy and the chemist's"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Heeft u iets tegen hoofdpijn?</i>: Do you have something for a headache?",
+      "<i>Een doosje paracetamol, alstublieft</i>: A box of paracetamol, please",
+      "<i>Heeft u een recept?</i>: Do you have a prescription?",
+      "<i>twee keer per dag een tablet</i>: one tablet twice a day",
+      "<i>voor het eten, na het eten</i>: before eating, after eating"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Something for a pain or an illness is <b>iets tegen</b>, with <i>tegen</i> (against): <i>iets tegen hoofdpijn</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Neem drie keer per dag een tablet.",
+       "en": "Take one tablet three times a day."
+      },
+      {
+       "x": "De apotheek is naast de huisarts.",
+       "en": "The pharmacy is next to the doctor's."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> A doctor's <i>recept</i> is a prescription, and a <i>recept</i> for a cake is a recipe. <i>Ik ga naar huisarts</i> is wrong. Say <i>Ik ga naar de huisarts</i>."
+    }
+   ],
+   "rules": [
+    "I'd like to make an appointment: Ik wil graag een afspraak maken.",
+    "something for a headache: iets tegen hoofdpijn",
+    "twice a day: twee keer per dag",
+    "an appointment at the doctor's: een afspraak bij de huisarts"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "de apotheek",
+       "en": "pharmacy"
+      },
+      {
+       "x": "het medicijn",
+       "en": "medicine"
+      },
+      {
+       "x": "het recept",
+       "en": "prescription"
+      },
+      {
+       "x": "de pleister",
+       "en": "plaster"
+      },
+      {
+       "x": "de tandarts",
+       "en": "dentist"
+      },
+      {
+       "x": "de voet",
+       "en": "foot"
+      },
+      {
+       "x": "het oor",
+       "en": "ear"
+      },
+      {
+       "x": "hoesten",
+       "en": "to cough"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "How many tablets is that a day?",
+       "x": "Neem twee keer per dag een tablet.",
+       "options": [
+        "one",
+        "two",
+        "three"
+       ],
+       "answer": 1,
+       "why": "twee keer per dag = twice a day."
+      },
+      {
+       "q": "You want to see the doctor. What do you say on the phone?",
+       "options": [
+        "Ik wil graag de rekening.",
+        "Ik kijk alleen even rond.",
+        "Ik wil graag een afspraak maken."
+       ],
+       "answer": 2,
+       "why": "de afspraak = appointment."
+      },
+      {
+       "q": "What doesn't she have?",
+       "x": "Ik hoest en ik heb keelpijn, maar ik heb geen koorts.",
+       "options": [
+        "a cough",
+        "a sore throat",
+        "a fever"
+       ],
+       "answer": 2,
+       "why": "geen koorts = no fever."
+      },
+      {
+       "q": "What is missing?",
+       "x": "Geen recept? Dan kunt u dit medicijn niet kopen.",
+       "options": [
+        "money",
+        "an appointment",
+        "a prescription"
+       ],
+       "answer": 2,
+       "why": "het recept = prescription."
+      },
+      {
+       "q": "You have cut your hand. What do you ask for?",
+       "options": [
+        "Heeft u een recept?",
+        "Heeft u een tafel?",
+        "Heeft u pleisters?"
+       ],
+       "answer": 2,
+       "why": "de pleister = plaster."
+      },
+      {
+       "q": "When can he see the doctor?",
+       "x": "De huisarts is vandaag ziek. U kunt morgen om tien uur komen.",
+       "options": [
+        "today at ten",
+        "tomorrow at two",
+        "tomorrow at ten"
+       ],
+       "answer": 2,
+       "why": "morgen om tien uur = tomorrow at ten."
+      },
+      {
+       "q": "A friend has toothache. Where should he go?",
+       "options": [
+        "naar de drogist",
+        "naar de markt",
+        "naar de tandarts"
+       ],
+       "answer": 2,
+       "why": "de tand = tooth; de tandarts = dentist."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Ik wil graag een ___ maken.",
+       "x": "afspraak",
+       "en": "I'd like to make an appointment.",
+       "why": "een afspraak maken = to make an appointment."
+      },
+      {
+       "q": "Heeft u iets ___ hoofdpijn?",
+       "x": "tegen",
+       "en": "Do you have something for a headache?",
+       "why": "tegen = against.",
+       "alts": [
+        "voor"
+       ]
+      },
+      {
+       "q": "Drie keer ___ dag een tablet.",
+       "x": "per",
+       "en": "One tablet three times a day.",
+       "why": "per dag = a day."
+      },
+      {
+       "q": "Mijn ___ doet pijn.",
+       "x": "oor",
+       "en": "My ear hurts.",
+       "why": "het oor = ear."
+      },
+      {
+       "q": "Heeft u een ___?",
+       "x": "recept",
+       "en": "Do you have a prescription?",
+       "why": "het recept = prescription."
+      },
+      {
+       "q": "Ik ga met het recept naar de ___.",
+       "x": "apotheek",
+       "en": "I am going to the pharmacy with the prescription.",
+       "why": "de apotheek = pharmacy."
+      },
+      {
+       "q": "Zij ___ al een week. (hoesten)",
+       "x": "hoest",
+       "en": "She has been coughing for a week.",
+       "why": "The stem is hoest, so no second t."
+      },
+      {
+       "q": "Ik heb een afspraak ___ de tandarts.",
+       "x": "bij",
+       "en": "I have an appointment at the dentist's.",
+       "why": "bij = at, with a person.",
+       "alts": [
+        "met"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Type the Dutch",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'd like to make an appointment.",
+       "x": "Ik wil graag een afspraak maken.",
+       "why": "maken goes last.",
+       "alts": [
+        "Ik zou graag een afspraak maken.",
+        "Ik zou graag een afspraak willen maken.",
+        "Ik wil een afspraak maken."
+       ]
+      },
+      {
+       "en": "I have a cough and a fever.",
+       "x": "Ik hoest en ik heb koorts.",
+       "why": "hoesten = to cough.",
+       "alts": [
+        "Ik hoest en heb koorts.",
+        "Ik heb koorts en ik hoest.",
+        "Ik heb koorts en hoest."
+       ]
+      },
+      {
+       "en": "Do you have something for a headache? (polite)",
+       "x": "Heeft u iets tegen hoofdpijn?",
+       "why": "tegen = against.",
+       "alts": [
+        "Hebt u iets tegen hoofdpijn?",
+        "Heeft u iets voor hoofdpijn?",
+        "Hebt u iets voor hoofdpijn?",
+        "Heeft u iets tegen de hoofdpijn?",
+        "Heeft u iets voor de hoofdpijn?"
+       ]
+      },
+      {
+       "en": "My foot hurts.",
+       "x": "Mijn voet doet pijn.",
+       "why": "doet pijn = hurts.",
+       "alts": [
+        "Ik heb pijn in mijn voet.",
+        "Mijn voet doet zeer."
+       ]
+      },
+      {
+       "en": "Where is the pharmacy?",
+       "x": "Waar is de apotheek?",
+       "why": "de apotheek = pharmacy."
+      },
+      {
+       "en": "You have to take this medicine. (polite)",
+       "x": "U moet dit medicijn nemen.",
+       "why": "het medicijn: dit.",
+       "alts": [
+        "U moet dit medicijn innemen."
+       ]
+      },
+      {
+       "en": "He has an appointment at ten.",
+       "x": "Hij heeft om tien uur een afspraak.",
+       "why": "om tien uur = at ten.",
+       "alts": [
+        "Hij heeft een afspraak om tien uur.",
+        "Om tien uur heeft hij een afspraak."
+       ]
+      },
+      {
+       "en": "My arm no longer hurts.",
+       "x": "Mijn arm doet geen pijn meer.",
+       "why": "geen ... meer = no more.",
+       "alts": [
+        "Ik heb geen pijn meer in mijn arm.",
+        "Mijn arm doet niet meer pijn."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I have had a cough for two weeks.",
+       "x": "Ik hoest al twee weken.",
+       "chips": [
+        "ik",
+        "hoest",
+        "al",
+        "twee",
+        "weken"
+       ]
+      },
+      {
+       "en": "You can come tomorrow at ten.",
+       "x": "U kunt morgen om tien uur komen.",
+       "chips": [
+        "u",
+        "kunt",
+        "morgen",
+        "om",
+        "tien",
+        "uur",
+        "komen"
+       ],
+       "alts": [
+        "Morgen om tien uur kunt u komen.",
+        "Morgen kunt u om tien uur komen."
+       ]
+      },
+      {
+       "en": "The pharmacy is not open yet.",
+       "x": "De apotheek is nog niet open.",
+       "chips": [
+        "de",
+        "apotheek",
+        "is",
+        "nog",
+        "niet",
+        "open"
+       ]
+      },
+      {
+       "en": "I go to the doctor because I have a fever.",
+       "x": "Ik ga naar de huisarts want ik heb koorts.",
+       "chips": [
+        "ik",
+        "ga",
+        "naar",
+        "de",
+        "huisarts",
+        "want",
+        "ik",
+        "heb",
+        "koorts"
+       ]
+      },
+      {
+       "en": "One tablet twice a day.",
+       "x": "Twee keer per dag een tablet.",
+       "chips": [
+        "twee",
+        "keer",
+        "per",
+        "dag",
+        "een",
+        "tablet"
+       ],
+       "alts": [
+        "Een tablet twee keer per dag."
+       ]
+      },
+      {
+       "en": "Take the medicine after eating.",
+       "x": "Neem het medicijn na het eten.",
+       "chips": [
+        "neem",
+        "het",
+        "medicijn",
+        "na",
+        "het",
+        "eten"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You have a cold. Write to the doctor: what is wrong, for how long, and when you can come.",
+       "checks": [
+        {
+         "label": "What is wrong",
+         "type": "regex",
+         "pattern": "pijn|koorts|hoest|verkouden|ziek|voel",
+         "flags": "i"
+        },
+        {
+         "label": "For how long",
+         "type": "regex",
+         "pattern": "\\bal\\b|sinds|dagen|week|weken",
+         "flags": "i"
+        },
+        {
+         "label": "When you can come",
+         "type": "regex",
+         "pattern": "\\bkan\\b|\\bkom\\b|komen|afspraak",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben verkouden en ik hoest al een week. Ik heb ook keelpijn. Ik wil graag een afspraak maken. Kan ik morgen om tien uur komen?"
       }
      ]
     }
@@ -2569,12 +3205,13 @@
    "lesson": "a1-10-l3"
   },
   {
-   "en": "My stomach hurts.",
-   "x": "Mijn buik doet pijn.",
+   "en": "My hand hurts.",
+   "x": "Mijn hand doet pijn.",
    "why": "Doet pijn = hurts.",
    "alts": [
-    "Ik heb buikpijn.",
-    "Ik heb pijn in mijn buik."
+    "Ik heb pijn in mijn hand.",
+    "Ik heb last van mijn hand.",
+    "Ik heb pijn aan mijn hand."
    ],
    "kind": "type",
    "lesson": "a1-10-l1"
@@ -2629,17 +3266,17 @@
   },
   {
    "kind": "gap",
-   "q": "Wij voelen ___ ziek.",
+   "q": "Wij voelen ___ niet lekker.",
    "x": "ons",
-   "en": "We feel ill.",
+   "en": "We do not feel well.",
    "why": "Wij goes with ons.",
    "lesson": "a1-10-l1"
   },
   {
    "kind": "gap",
-   "q": "Er is ___ koffie meer.",
+   "q": "Ik heb ___ tijd meer.",
    "x": "geen",
-   "en": "There is no more coffee.",
+   "en": "I have no more time.",
    "why": "Geen ... meer.",
    "lesson": "a1-10-l2"
   },
@@ -2653,17 +3290,16 @@
   },
   {
    "kind": "order",
-   "en": "I think that he is not working today.",
-   "x": "Ik denk dat hij vandaag niet werkt.",
+   "en": "I think that she is coming home tomorrow.",
+   "x": "Ik denk dat zij morgen thuiskomt.",
    "lesson": "a1-10-l3",
    "chips": [
     "ik",
     "denk",
     "dat",
-    "hij",
-    "vandaag",
-    "niet",
-    "werkt"
+    "zij",
+    "morgen",
+    "thuiskomt"
    ]
   },
   {
@@ -2672,7 +3308,8 @@
    "x": "Het regent al de hele dag.",
    "lesson": "a1-10-l2",
    "alts": [
-    "Het heeft de hele dag geregend."
+    "Het heeft de hele dag geregend.",
+    "Al de hele dag regent het."
    ],
    "chips": [
     "het",
@@ -2694,7 +3331,8 @@
     "Ze blijft thuis, want ze heeft koorts.",
     "Zij blijft thuis, want zij heeft koorts.",
     "Ze blijft thuis, want zij heeft koorts.",
-    "Zij blijft thuis, want ze heeft koorts."
+    "Zij blijft thuis, want ze heeft koorts.",
+    "Omdat ze koorts heeft, blijft ze thuis."
    ],
    "chips": [
     "ze",
@@ -2705,6 +3343,52 @@
     "koorts",
     "heeft"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "You have a prescription. Where do you go?",
+   "options": [
+    "naar de apotheek",
+    "naar de tandarts",
+    "naar het station"
+   ],
+   "answer": 0,
+   "why": "de apotheek = pharmacy.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Neem twee ___ per dag een tablet.",
+   "en": "Take one tablet twice a day.",
+   "x": "keer",
+   "why": "twee keer = twice.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "type",
+   "en": "Do you have something for a sore throat? (polite)",
+   "x": "Heeft u iets tegen keelpijn?",
+   "alts": [
+    "Hebt u iets tegen keelpijn?",
+    "Heeft u iets voor keelpijn?",
+    "Hebt u iets voor keelpijn?",
+    "Heeft u iets tegen de keelpijn?"
+   ],
+   "why": "tegen = against.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "choose",
+   "q": "How long has she had a cough?",
+   "x": "Ik hoest al een week, maar ik heb geen koorts.",
+   "options": [
+    "a day",
+    "not said",
+    "a week"
+   ],
+   "answer": 2,
+   "why": "al een week = for a week now.",
+   "lesson": "a1-10-l4"
   }
  ]
 }

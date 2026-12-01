@@ -917,16 +917,16 @@
     "en": "Yes, well, but…"
    },
    {
-    "x": "Hombre, yo diría que…",
-    "en": "Well, I'd say that… (mostly Spain)"
+    "x": "Pues, yo diría que…",
+    "en": "Well, I'd say that…"
    },
    {
     "x": "No sé, ¿eh?",
     "en": "I don't know, though."
    },
    {
-    "x": "Ya, pero…",
-    "en": "Right, but… (mostly Spain)"
+    "x": "Claro, pero…",
+    "en": "Right, but…"
    },
    {
     "x": "Sin ánimo de ofender…",
@@ -1436,7 +1436,7 @@
     "items": [
      "refusing: <i>ni hablar, ni pensarlo, ni lo sueñes, ni loco, ni loca, ni de broma</i>: no way; <i>ni de riesgos</i>: no way (Colombia)",
      "<b>ni + noun</b>: <i>ni una palabra</i>, not a word; <i>ni ganas</i>, and I don't even want to; <i>ni falta que hace</i>, and there's no need",
-     "<i>ni siquiera</i>: not even. <i>¿Estás triste? Ni siquiera.</i>, Are you sad? Not even that.",
+     "<i>ni siquiera</i>: not even. <i>¿Estás triste? Ni eso.</i>, Are you sad? Not even that.",
      "<i>Ni me llamaron</i>: They didn't even call me"
     ]
    },
@@ -2908,13 +2908,13 @@
  },
  "fn-expresar-desacuerdo-c1": {
   "id": "fn-expresar-desacuerdo-c1",
-  "title": "Disagreeing (no me convence, ¡de eso nada!)",
-  "canDo": "disagree, from no me convence to ¡de eso nada!",
+  "title": "Disagreeing (no me convence, ni de riesgos)",
+  "canDo": "disagree, from no me convence to ¡ni de riesgos!",
   "intro": "Ways to disagree, from a small doubt to a flat no.",
   "words": [
    {
-    "x": "¡De eso nada!",
-    "en": "No way! (blunt, mostly Spain)"
+    "x": "¡Ni de riesgos!",
+    "en": "No way! (blunt, Colombia; ¡de eso nada! in Spain)"
    },
    {
     "x": "¡Para nada!",
@@ -2980,7 +2980,7 @@
      "<i>¡Eso sí que no!</i>: certainly not!",
      "<i>¡Pero qué dices!</i>: what are you talking about!",
      "<i>No digas tonterías</i>: don't talk nonsense, don't be silly",
-     "<i>De eso nada, pagaremos lo que sea justo y ni un peso más</i>: No way, we'll pay what's fair and not a peso more (mostly Spain)",
+     "<i>Ni de riesgos, pagaremos lo que sea justo y ni un peso más</i>: No way, we'll pay what's fair and not a peso more (in Spain <i>de eso nada</i>)",
      "<i>Eso no tiene ningún sentido</i>: that makes no sense",
      "<i>Eso no tiene ni pies ni cabeza</i>: that makes no sense at all (informal)"
     ]
@@ -3244,7 +3244,7 @@
     ]
    }
   ],
-  "te": "Expresar desacuerdo en C1: de \"no me convence\" a \"¡de eso nada!\"",
+  "te": "Expresar desacuerdo en C1: de \"no me convence\" a \"¡ni de riesgos!\"",
   "_test": [
    [
     "How strongly does she disagree?|She has doubts|She is outraged|She agrees in part",
@@ -3388,10 +3388,6 @@
   "intro": "Ways to check something you believe or have heard.",
   "words": [
    {
-    "x": "¿A que sí?",
-    "en": "…right?, …isn't it? (mostly Spain)"
-   },
-   {
     "x": "Tengo entendido que…",
     "en": "I understand that…"
    },
@@ -3514,7 +3510,7 @@
     "t": "ex",
     "items": [
      {
-      "x": "Llegaste tarde otra vez, ¿a que sí?",
+      "x": "Llegaste tarde otra vez, ¿cierto?",
       "en": "You were late again, weren't you?"
      },
      {
@@ -3530,11 +3526,11 @@
       "en": "You're not implying I had something to do with it, are you?"
      },
      {
-      "x": "He sabido por Marta que se mudan el mes que viene.",
+      "x": "Supe por Marta que se mudan el mes que viene.",
       "en": "I heard from Marta that you're moving next month. (to several people)"
      },
      {
-      "x": "No he entendido bien si vienes tú o viene tu hermano.",
+      "x": "No entendí bien si vienes tú o viene tu hermano.",
       "en": "I didn't quite understand whether you're coming or your brother is."
      },
      {
@@ -3753,7 +3749,7 @@
     ]
    }
   ],
-  "te": "Pedir confirmación en C1: de \"¿a que sí?\" a \"tengo entendido que...\"",
+  "te": "Pedir confirmación en C1: de \"¿cierto?\" a \"tengo entendido que...\"",
   "_test": [
    [
     "Is she really asking?|Yes, it invites a reply|No, it's just a statement|No, it's an accusation",

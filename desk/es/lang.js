@@ -97,6 +97,7 @@
   ];
   /* creo que, pienso que and me parece que are all "I think"; ¿podría? and ¿puede? are both "could you" (where the cue says polite, podría may stand for puede and not the other way round) */
   var THINK = { pienso: 'creo', piensas: 'crees', piensa: 'cree', pensamos: 'creemos', piensan: 'creen', pensaba: 'creía', pensabas: 'creías', pensábamos: 'creíamos', pensaban: 'creían', 'pensé': 'creí', pensaste: 'creíste', 'pensó': 'creyó', pensaron: 'creyeron' };
+  var SEEM_HEAD = /^(?:pero|y|e|o|ni|que|porque|pues|aunque|si|sí|no|cuando|como|entonces|también|tampoco|ya|hoy|ahora|siempre|todavía|bueno|claro|bien|verdad|opinión)$/i;
   var SEEM = { me: 'creo', te: 'crees', le: 'cree', nos: 'creemos', les: 'creen' };
   var COULD = { 'podría': 'puede', 'podrías': 'puedes', 'podrían': 'pueden', 'podríamos': 'podemos', pudiera: 'puede', pudieras: 'puedes', pudieran: 'pueden' };
   var DRIVE = null;
@@ -125,10 +126,18 @@
       return pr + ' casa';
     });
     if (!en || /\b(?:think|thinks|thought|believe|believes|believed|reckon|guess)\b/i.test(en)) {
-      s = s.replace(wrx('(me|te|le|nos|les) parece que'), function (m, c) { return SEEM[c.toLowerCase()] + ' que'; });
+      /* a mi hermana le parece que is mi hermana cree que; mi hermana le parece que is not Spanish and stays as it is */
+      s = s.replace(wrx('((?:\\p{L}+ ){0,6})(me|te|le|nos|les) parece que'), function (m, pre, c) {
+        var ws = pre.trim() ? pre.trim().split(' ') : [], k = ws.length; while (k > 0 && !SEEM_HEAD.test(ws[k - 1])) k--;
+        var head = ws.slice(0, k), np = ws.slice(k), v = SEEM[c.toLowerCase()] + ' que';
+        if (np.length && /^al?$/i.test(np[0])) np = /^(?:mí|ti|nosotros|nosotras)$/i.test(np[1] || '') ? [] : (/^al$/i.test(np[0]) ? ['el'] : []).concat(np.slice(1)); else if (np.length) return m;
+        return head.concat(np, v).join(' ');
+      });
       s = s.replace(wrx('(' + Object.keys(THINK).join('|') + ') que'), function (m, v) { return THINK[v.toLowerCase()] + ' que'; });
       s = s.replace(wrx('(?:yo creo|tú crees|nosotros creemos)'), function (m) { return m.split(' ')[1]; });
     }
+    /* to usted and ustedes, invitar, saludar, felicitar and the like take le(s) or lo(s): both are taught */
+    if (!en || /\byou\b/i.test(en)) s = s.replace(wrx('(l[eo]s?) ((?:invit|salud|felicit|atend|atiend|ayud|esper|contact|molest|llam)\\p{L}+)'), function (m, p, v) { return (/s$/i.test(p) ? 'los ' : 'lo ') + v; });
     if (s.indexOf('?') >= 0 && !(model && /\(formal\)/.test(en)) && (!en || /\b(?:can|could) (?:you|i|we|he|she|they)\b/i.test(en))) s = s.replace(wrx(Object.keys(COULD).join('|')), function (m) { return COULD[m.toLowerCase()]; });
     if (en && /\b(?:only|just)\b/i.test(en) && !/\balone\b|\bown\b|\bsel(?:f|ves)\b/i.test(en)) s = s.replace(wrx('solamente|únicamente'), 'solo');
     return s;
@@ -261,9 +270,45 @@
     return out.slice(0, 12);
   }
 
+  /* ---- conversations: is a verb of the models used in a right tense, mood and person? (tools/es-scenes/forms.js) ----
+   * c.inf in a form that is not in c.ok (or that is in c.bad) is wrong, unless the reply also has a right form of it. A word that is also a noun, or a form of another verb, says nothing. */
+  var V_DET = /^(?:el|un|una|mi|mis|tu|tus|su|sus|este|esta|ese|esa|estos|estas|otro|otra|mucho|mucha|poco|poca|buen|mal|más|cada|algún|ningún|todo|todos|tanto|demasiado|gran|primer|nuestro|nuestra|del|al|de|con|sin|por|en|para)$/;
+  var V_NOUN = /^(?:compra|cuenta|cuentas|venta|ventas|pregunta|preguntas|llamada|visita|cena|busca|marca|firma|duda|espera|queja|charla|ayuda|nota|prueba|carga|mesa|firmas|compras|dudas|notas|trabajos?|regalos?|almuerzos?|desayunos?|pagos?|cambios?|arreglos?|abrazos?|viajes?|bailes?|corte|cortes|pan|plan|planes|cocina|cierre|cerca|lado|salida|fin)$/;
+  var V_TRIG = /^(?:quiero|quieres|quiere|queremos|quieren|quería|quisiera|necesito|necesita|necesitamos|espero|esperamos|prefiero|pido|pide|pidió|pidieron|dudo|para|sin|alegra|molesta|gusta|gustaría|encanta|encantaría|pena|tristeza|importante|mejor|recomiendo|aconsejo|propongo|hasta)$/;
+  function inCtx(ws, i, list, text) {
+    for (var k = i - 1; k >= Math.max(0, i - 4); k--) {
+      var w = ws[k].w, p = k > 0 ? ws[k - 1].w : '', q = k > 1 ? ws[k - 2].w : ''; if (/[.?!¿¡;:]/.test(text.slice(ws[k].end, ws[k + 1].start))) return false;
+      if (/^(?:ojalá|quizás?)$/.test(w)) return list.indexOf(w) >= 0;
+      if (w === 'que') return list.indexOf('que') >= 0 && (V_TRIG.test(p) || (p === 'de' && /^(?:antes|alegro|alegra|miedo|ganas)$/.test(q)) || (p === 'creo' && q === 'no') || (p === 'bien' && q === 'parece'));
+      if (w === 'no' && ws.slice(k + 1, i).every(function (x) { return /^(?:me|te|lo|la|le|les|los|las|nos)$/.test(x.w); })) return list.indexOf('no') >= 0;
+    }
+    return false;
+  }
+  function verbOk(c, text) {
+    var ws = words(text), ok = {}, bad = c.bad ? {} : null, wrong = false, right = false, inf = c.inf, bare = function (i) { return String(i).replace(/se$/, ''); };
+    c.ok.forEach(function (f) { ok[f] = 1; }); (c.bad || []).forEach(function (f) { bad[f] = 1; });
+    ws.forEach(function (t, i) {
+      var r = E.analyzeToken(t.w), f = E.deaccent(t.w), pv = ws[i - 1] ? ws[i - 1].w : '', n1 = ws[i + 1] ? ws[i + 1].w : '', n2 = ws[i + 2] ? ws[i + 2].w : '';
+      if (/^(?:voy|vas|va|vamos|van)$/.test(t.w) && n1 === 'a' && /[aeií]r(?:me|te|se|lo|la|le|nos|los|las|les)*$/.test(n2)) {
+        var ni = E.deaccent(n2).replace(/(?:me|te|se|lo|la|le|nos|los|las|les)+$/, ''); if (ni === E.deaccent(inf)) { if (c.fut) right = true; else wrong = true; }
+        return;
+      }
+      if (/^(?:hace|hacía)$/.test(t.w) && /^(?:un|una|dos|tres|cuatro|cinco|diez|poco|mucho|rato|tiempo|años|más|menos|como|casi|muchos|muchas|unos|unas)$/.test(n1)) return;
+      r = r.filter(function (a) { return a.inf !== 'vendar'; }); if (!r.length) return; var mine = r.filter(function (a) { return bare(a.inf) === inf; }); if (!mine.length) return;
+      if (ok[f] && c.sub && c.sub.ok.indexOf(f) < 0 && inCtx(ws, i, c.sub.ctx, text)) { wrong = true; return; }   // quiero que limpias
+      if (ok[f]) { right = true; return; }
+      if (mine.length < r.length) { if (r.some(function (a) { return a.accentExact && bare(a.inf) !== inf; }) || !mine.some(function (a) { return a.accentExact; })) return; }
+      if (/^(?:es que|o sea|sea|vea|mira|mire|oye|oiga|perdona|perdone|disculpa|disculpe|espera|espere|vaya|digamos)$/.test(t.w) || (t.w === 'es' && n1 === 'que') || (V_DET.test(pv) && !/^(?:que|y|no)$/.test(pv)) || (/^(?:la|las|los)$/.test(pv) && V_NOUN.test(t.w))) return;
+      if (bad && !bad[f]) return;
+      wrong = true;
+    });
+    return right || !wrong;
+  }
+
   /* ---- writing checks ---- */
   function check(c, text) {
     if (c.type === 'question') return { pass: /[¿?]/.test(text), detail: '' };
+    if (c.type === 'verbOk') { try { return { pass: verbOk(c, text), detail: '' }; } catch (e) { return { pass: true, detail: '' }; } }
     try {
       var r = CH.evaluate(c, E.analyzeSentence(String(text || '')), String(text || ''));
       return { pass: !!r.pass, detail: String(r.detail || '').replace(/<[^>]+>/g, '') };
@@ -272,7 +317,7 @@
 
   /* ---- who speaks: the names that open a story line, to a voice ---- */
   var F = 'Vale Mariana Gloria Lucía Clemencia Eulalia Fabiola Camila Beatriz Nelly Señora Ana_Rita Mujer Leonor Vendedora Empleada Paola Jenny Luz_Dary Enfermera Pilar Doña_Marta Abuela Marta Mamá Chica Operadora Señorita Profesora Amiga Rosa Begoña Secretaria Presentadora Historiadora'.split(' ');
-  var M = 'Tomás Hernando Simón Yesid Jhon_Fredy Uribe Wilson Duarte Vendedor Tío Efraín Ramiro Salcedo Libardo Hombre Benavides Pinzón Empleado Lozano Osorio Inspector Aurelio Señor Técnico Arciniegas Álvaro Gildardo Mateo Mauricio Taxista Patrón Chepe Conductor Germán Muchacho Abogado Chucho Concejal Dueño Comisario Wílmer Doctor_Mejía Portero Escritor'.split(' ');
+  var M = 'Tomás Hernando Simón Néstor Yesid Jhon_Fredy Uribe Wilson Duarte Vendedor Tío Efraín Ramiro Salcedo Libardo Hombre Benavides Pinzón Empleado Lozano Osorio Inspector Aurelio Señor Técnico Arciniegas Álvaro Gildardo Mateo Mauricio Taxista Patrón Chepe Conductor Germán Muchacho Abogado Chucho Concejal Dueño Comisario Wílmer Doctor_Mejía Portero Escritor'.split(' ');
   var voices = {};
   F.forEach(function (n) { voices[n.replace(/_/g, ' ')] = 'f'; });
   M.forEach(function (n) { voices[n.replace(/_/g, ' ')] = 'm'; });

@@ -617,7 +617,7 @@ async function answer(right) {
     if (!right) { order = order.slice().reverse(); if (order.join('') === it.target) order[0] = '#'; }
     order.forEach(ch => {
       let t = tiles.filter(x => !used.has(x) && x._ch === ch)[0];
-      if (!t) t = tiles.filter(x => !used.has(x))[0];
+      if (!t) t = tiles.filter(x => !used.has(x) && x._ch !== it.target[0])[0] || tiles.filter(x => !used.has(x))[0];       // a word that reads the same backwards: a wrong first letter
       used.add(t); t.click();
     });
   } else throw new Error('stage 0 item with play ' + it.play);
@@ -653,7 +653,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
   ok(byCls('arc-btn').some(b => b.textContent === 'Open the word and grammar games →'), 'the exit test offers the games');
   ok(H.lessonDone(7) && H.lessonOpen(7), 'passing the test opens every lesson');
   await runExam(28, '28');
-  ok(H.unlocked() && W.Profile.current() === 'A2', '28 of 30 starts at A2');
+  ok(H.unlocked() && W.Profile.current() === 'A1', '28 of 30 says nothing of the level: it stays A1');
   await runExam(23, '23');
   ok(!H.unlocked() && !W.Profile.placed(), '23 of 30 keeps the board closed');
 
@@ -931,7 +931,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
     W.RU_AUDIO[FX[0].lines[0].ru + '|ru'] = 'audio/x.bin#0,4';
     byCls('cv-row')[0].click();
     ok(byCls('cv-bubble').length === 6 && byCls('cv-me').length === 3 && byCls('cv-them').length === 3, 'every line is a bubble, the learner on one side');
-    ok(allText().indexOf('A short note.') !== -1 && /Practise your part/.test(allText()) && /you, talking to Waiter/.test(allText()) && byCls('cv-playall').length === 1, 'title, roles, note, Play it all and the practise button');
+    ok(allText().indexOf('A short note.') !== -1 && /Practise your part/.test(allText()) && / · talking to Waiter/.test(allText()) && byCls('cv-playall').length === 1, 'title, roles, note, Play it all and the practise button');
     ok(byCls('spk').length === 1, 'a speaker only where there is a clip');
     ok(byCls('cv-ru').length === 0 && byCls('sp-ru').length >= 6 && byCls('sp-tr').length >= 6, 'Talk: the sound leads, the Cyrillic is smaller above it');
     ok(byCls('arc-chip').length === 0, 'no variety chooser in Russian');
@@ -1031,7 +1031,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^svobodno\.(b
       ok(CV.items('fx5', 'ru', 'pick', false, rng)[0].sub === 'Your line (a man)', 'the practise sub says Your line, with the bracket');
       setStage('script', true);
       CV.open('fx5');
-      ok(/you \(a man\), talking to Layla/.test(allText()) && /Practise your part/.test(allText()) && !/you are You/.test(allText()), 'a You role is worded as you, bracket kept');
+      ok(/you are a man, talking to Layla/.test(allText()) && /Practise your part/.test(allText()) && !/you are You/.test(allText()), 'a You role is worded as you, bracket kept');
       CV.open('fx3');
       ok(/you are the Customer, talking to Waiter/.test(allText()) && /Practise: you are the Customer/.test(allText()), 'another role is worded you are the Customer');
       const backBtn = () => byCls('arc-back')[0];

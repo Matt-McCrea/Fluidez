@@ -2562,8 +2562,8 @@ w.GA_CARDS = {
     "ga": "Rud a tharlaíodh arís is arís: *Shiúlainn ar scoil.*"
    },
    {
-    "en": "Look for *nuair a bhí mé óg*, *fadó*, *gach samhradh*, *i gcónaí* with a past setting.",
-    "ga": "Comharthaí: *nuair a bhí mé óg*, *fadó*, *gach samhradh*."
+    "en": "Words for again and again ask for it: *gach samhradh*, *i gcónaí*, *go minic*. *Fadó* and *nuair a bhí mé óg* only say when: *Bhí rí ann fadó* is the plain past.",
+    "ga": "Comharthaí: *gach samhradh*, *i gcónaí*, *go minic*. Ní leor *fadó*: *Bhí rí ann fadó*."
    }
   ],
   "how": {

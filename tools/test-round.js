@@ -18,9 +18,42 @@ const R = window.Round;
 const A1 = 0, A2 = 1, B2 = 3;
 ok(R.cap({ run: 0, miss: 0 }, A1, 0) === 0, 'a round starts at the level, not above it');
 ok(R.cap({ run: 3, miss: 0 }, A1, 0) === 1, 'three right in a row open the next level');
-[0, 1, 2, 3].forEach(pb => [1, 2, 3].forEach(miss => [0, 1, 2, 3].forEach(band =>
-  ok(R.cap({ run: 0, miss, band }, pb, 0) <= Math.max(0, Math.min(pb, band)), `never up after a miss: level ${pb}, missed at ${band}, ${miss} in a row`))));
-ok(R.cap({ run: 0, miss: 2, band: A2 }, B2, 0) === 0 && R.cap({ run: 0, miss: 2, band: B2 }, B2, 0) === 2, 'two misses in a row ease off');
+[0, 1, 2, 3].forEach(pb => [1, 2, 3].forEach(miss => [0, 1, 2, 3].forEach(band => {
+  const c = R.cap({ run: 0, miss, band }, pb, 0), floor = Math.max(0, pb - (miss === 1 ? 1 : 2));
+  ok(c <= Math.max(floor, Math.min(pb, band)), `never up after a miss: level ${pb}, missed at ${band}, ${miss} in a row`);
+  ok(c >= floor, `one slip on an easy sentence does not hold the round there: level ${pb}, missed at ${band}, ${miss} in a row`);
+})));
+ok(R.cap({ run: 0, miss: 2, band: A2 }, B2, 0) === 1 && R.cap({ run: 0, miss: 2, band: B2 }, B2, 0) === 2, 'two misses in a row ease off');
+
+// places kept for new words, whatever waits
+(() => {
+  const st = { asked: 0, fresh: 0 }, at = [];
+  for (let i = 1; i <= 10; i++) { if (R.keepNew(st, false)) { st.fresh++; at.push(i); } st.asked++; }
+  ok(at.join() === '3,6,9', 'three of ten places are for new words: ' + at.join());
+})();
+// a place on the course: what is taught by there
+global.window.Hoy = { placeInfo: () => ({ band: 'A1', n: 4, i: 2 }) };
+ok(R.past('A1 4.2', 'A1') && R.past('A1 3', 'A1') && !R.past('A1 4.3', 'A1') && !R.past('A1 9.1', 'A1') && !R.past('A2', 'A1'), 'the place decides inside its band');
+ok(R.past('A1 9.1', 'A2') && R.past('A2', 'A2') && !R.past('B1', 'A2'), 'above the place the level decides');
+global.window.Hoy = { placeInfo: () => ({ band: 'A1', n: 0, i: 0 }) };
+ok(!R.past('A1 1.1', 'A1'), 'before the first lesson nothing is taught');
+global.window.Hoy = null;
+// phrases: one question, one set of answers
+const card = (en, x, alt) => ({ en, x, alt: alt || [] }), texts = o => [o.x].concat(o.alt);
+const P = [card('Hello!', 'Hallo!'), card('Hi!', 'Hoi!'), card('How are you?', 'Hoe gaat het?'), card('How are you? (polite)', 'Hoe gaat het met u?'), card('Hello?', 'Met Jan.'), card('Goodbye.', 'Tot ziens.'), card('Bye!', 'Doei!'), card('Hello (in reply).', 'Dag.')];
+ok(R.alsoRight(P[0], P, texts).join() === 'Hallo!,Hoi!', 'hello takes hi, not the telephone and not the reply: ' + R.alsoRight(P[0], P, texts));
+ok(R.alsoRight(P[2], P, texts).length === 2 && R.alsoRight(P[3], P, texts).length === 1, 'a plain question takes the polite answer, a polite one only its own');
+ok(R.alsoRight(P[5], P, texts).indexOf('Doei!') !== -1, 'goodbye takes bye');
+ok(R.clash(P[0], P[1]) && R.clash(P[2], P[3]) && !R.clash(P[0], P[4]) && !R.clash(P[0], P[5]), 'cards with one question are never each other\'s wrong choice');
+ok(R.whole('Je voudrais ＿＿＿ eau.', "de l'").join('') === "Je voudrais de l'eau.", "no space after an apostrophe");
+// every bank: a question stands once, or a bracket tells two apart
+[['data/phrases.js', 'PHRASES'], ['francais/data/phrases.js', 'FR_PHRASES'], ['nederlands/data/phrases.js', 'NL_PHRASES'], ['gaeilge/data/phrases.js', 'GA_PHRASES']].forEach(([f, key]) => {
+  (0, eval)(read(f));
+  const seen = {}, two = [];
+  global.window[key].forEach(p => { const a = R.ask(p.en), k = a.exact + '|' + a.tag; if (seen[k]) two.push(p.en); seen[k] = 1; });
+  ok(!two.length, f + ': two cards ask the same: ' + two.join('; '));
+  ok(!global.window[key].some(p => /in the English/.test(p.n || '')), f + ': a note to the author');
+});
 ok(R.cap({ run: 0, miss: 0 }, A1, A2) === A2 && R.cap({ run: 0, miss: 3, band: A2 }, A1, A2) === A2, 'a game above the level starts at its lowest');
 
 // the very start

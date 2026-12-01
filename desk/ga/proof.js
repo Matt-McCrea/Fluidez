@@ -331,6 +331,17 @@
         if (l === 'fáil' && /^(pósta|phósta)$/.test(nl) || /^(fuair|gheobhaidh)$/.test(l) && /^(sé|sí|siad|mé|muid)$/.test(nl) && n2 && nn === 'pósta') rep(i, l === 'fáil' ? i + 1 : i + 2, 'To get married is one verb: pós.', 'english');
         if (l === 'níos' && nl === 'mó' && n2 && cands(n2.w).length && cands(n2.w).every(function (c) { return c.an.every(function (a) { return a.p === 'a'; }); })) rep(i, i + 2, 'More + adjective: níos and one form of the adjective. Look up ' + n2.w + '.', 'comparison');
         if (l === 'rinne' && n2 && nn === 'dearmad' && W[i + 3] && W[i + 3].adj && W[i + 3].l === 'chun') rep(i, i + 3, 'Dearmad has no chun after it: Rinne mé dearmad glaoch.', 'english');
+        /* panel r2 */
+        if (l === 'de' && /^(Márta|Bealtaine|Meitheamh|Feabhra|Samhain|Mí)$/.test(n)) ask(i, w, n);
+        if (l === 'tine' && nl === 'cnámh') ask(i, w, n);
+        if (l === 'an' && /^(ar|ag|as|chuig|leis|roimh|thar|tríd|um)$/.test(p) && /^[dt]h[aeiouáéíóúlrn]/.test(nl) && !/^th?é$/.test(nl) && noun) rep(i - 1, i + 1, 'After ' + p + ' an, d and t stay as they are. Look again at ' + n + '.', 'an-dt');
+        if (l === 'is' && t.start && /^(maith|breá|fearr|fuath|féidir|cuimhin|dóigh)$/.test(nl) && n2 && /^(leat|libh)$/.test(nn)) { var qe = src.slice(t.e).search(/[.!?\n]/); if (qe >= 0 && src.charAt(t.e + qe) === '?' && !/,|\bnach\b/.test(src.slice(t.e, t.e + qe))) rep(i, i + 2, 'A question with is begins another way. Which little word asks?', 'is-question'); }
+        if (l === 'dá' && nl === 'bhfuil' && (t.start || /,/.test(prevGap))) rep(i, i + 1, 'Dá goes with would: dá mbeadh. For a real if: má tá.', 'dá');
+        if (l === 'ar' && nl === 'barr' && n2 && /^(an|na)$/.test(nn)) ask(i, w, n);
+        if (/^(is|ba|ní|nach|gur)$/.test(l) && nl === 'fear' && n2 && /^(liom|leat|leis|léi|linn|libh|leo)$/.test(nn)) rep(i, i + 2, 'How is better spelt? Fear is man.', 'fearr');
+        if (/^(daoine|páistí|fir|mná|cailíní|buachaillí|múinteoirí|cairde|tithe|rudaí|leabhair|seandaoine)$/.test(l) && p === 'na' && /^(óg|[mb]h?(ór|eag)|dh?eas|bh?ocht|ch?iúin)$/.test(nl)) rep(i, i + 1, 'More than one: what does ' + n + ' add?', 'plural-adj');
+        if (l === 'an' && n === 'comhairle' && !/^(ar|ag|as|chuig|leis|roimh|thar|tríd|um)$/.test(p)) ask(i, w, n);
+        if (/^(bailiú|gearradh|ceannach|díol|baint|cruinniú)$/.test(l) && p === 'ag' && nl === 'adhmad') rep(i, i + 1, 'After ag and the verb, the noun is in the genitive. What becomes of ' + n + '?', 'vn-gen');
         if (/^a$/.test(l) && i > 0 && NAMES[n] && src.slice(W[i - 1].e, t.s).indexOf(',') >= 0 && /^[A-ZÁÉÍÓÚ]/.test(n) && mutable(n) && !GA.isLenited(n) && /^\s*([.,!?]|$)/.test(src.slice(W[i + 1].e)) && !/^S[cfmptv]/.test(n)) ask(i, 'a', n);
       }
       return out.sort(function (a, b) { return a.start - b.start; });

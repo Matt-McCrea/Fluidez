@@ -251,7 +251,34 @@
     return 'wrong';
   }
 
+  /* THE OTHER DATIVES OF THE CAIGHDEÁN (2017): urú after sa, den and don (1.4 N.B.: sa bpáirc, den gcrann, don bhfear), and the
+   * séimhiú system (1.7: ar an bhord, ag an tsiopa). This app writes the central system; these are never wrong and never an option.
+   * alsoDative(words before, word, gender) -> the other right forms of the noun right after them. */
+  var PREP_ART = /(^| )(ar an|ag an|as an|chuig an|fairis an|leis an|roimh an|thar an|tríd an|um an|faoin|ón)$/i, SA_DEN_DON = /(^| )(sa|den|don)$/i;
+  function alsoDative(before, word, g) {
+    var p = String(before || '').trim(), out = [], b;
+    if (SA_DEN_DON.test(p) && /^[bcfgp]h/i.test(word)) { b = eclipse(demutate(word)); if (b !== word) out.push(b); }
+    if (PREP_ART.test(p) && /^(mb|gc|ng|bp|bhf)/i.test(word)) { b = lenite(demutate(word)); if (b !== word) out.push(b); }
+    if ((PREP_ART.test(p) || SA_DEN_DON.test(p)) && g === 'm' && /^s[aeiouáéíóúlnr]/i.test(word) && !/^(séú|seachtú)$/i.test(word)) out.push(tsPrefix(word));
+    return out;
+  }
+  /* A typed line put into the central system: the readings to try, one way only (sa mbaile to sa bhaile, ar an bhord to ar an mbord). */
+  function central(s) {
+    var f = fold(s), a, b;
+    a = f.replace(/(^| )(sa|den|don) (mb|gc|ng|bp|bhf)([^ ]+)/g, function (m, x, p, e, r) { var d = lenite(demutate(e + r)); return x + (p === 'sa' && /^fh[aeiouáéíóú]/.test(d) ? 'san' : p) + ' ' + d; })
+      .replace(/(^| )((?:ar|ag|as|chuig|leis|roimh|thar|tríd|um) an|faoin|ón) ([bcfgp]h(?!f)[^ ]+)/g, function (m, x, p, w) { return x + p + ' ' + eclipse(demutate(w)); });
+    b = a.replace(/(^| )((?:ar|ag|as|chuig|leis|roimh|thar|tríd|um) an|faoin|ón|sa|den|don) ts(?!(?:éú|eachtú) )([aeiouáéíóúlnr])/g, '$1$2 s$3');
+    return [a, b].filter(function (x, i, l) { return x !== f && l.indexOf(x) === i; });
+  }
+  /* check, and the other datives are right too */
+  function checkTyped(input, accepted) {
+    var r = check(input, accepted);
+    if (r === 'wrong') central(input).some(function (x) { var y = check(x, accepted); if (y !== 'wrong') { r = y; return true; } return false; });
+    return r;
+  }
+
   var GA = {
+    alsoDative: alsoDative, central: central, checkTyped: checkTyped,
     lenite: lenite, eclipse: eclipse, tPrefix: tPrefix, tsPrefix: tsPrefix, hPrefix: hPrefix,
     isLenited: isLenited, isEclipsed: isEclipsed, demutate: demutate, shapes: shapes, isVowel: isVowel,
     formAfter: formAfter, particleWord: particleWord, slot: slot,

@@ -4,7 +4,8 @@
  *
  *   right          again after 1 day, then 4, then 12; typed right after the 12: finished for good
  *   wrong          once more at the end of the round, and due tomorrow (a step back)
- *   finished too   typed right at first sight, or right after six months; a choice on its second right day
+ *   finished too   typed right at first sight, or right after six months; a choice on its third right day (1 and 4 days apart)
+ *   late           while more than sixty are due, a right answer earns every step its wait was long enough for
  *   no change      a second right on the same day, or a right before its day
  *   a round        misses, then due questions (most overdue first), and questions never asked yet
  *                  (4 of 10, 6 when more than ten of them wait, 7 when more than twenty), from the oldest and the newest lesson in turn
@@ -14,7 +15,8 @@
  *   var card = Hoy.card();     // a button, hidden until a pack file is found
  *   Hoy.open(host);            // the Today screen (also what the card opens)
  *   Hoy.position(); Hoy.placeInfo(); Hoy.taughtTenses();
- *   Hoy.startAtFirst(done)     a learner who is new: the place is the first lesson
+ *   Hoy.startAtFirst(done)     a learner who is new: no lesson done yet. Today then names lesson 1 and where the desk is, shows its words,
+ *                              and asks nothing before the learner says that it is done (Hoy.isNew())
  *   Hoy.fromLink(on, none)     the page was opened with #A1-1.1 (the desk's link and QR code): sets that place, on(entry); false without one
  *
  *   ns        the app's localStorage prefix; progress lives in <ns>hoy
@@ -22,6 +24,10 @@
  *   check     function (given, { x, alts }) -> 'good' | 'near' | 'wrong' (or a boolean):
  *             the app's own typed-answer checker
  *   host      function returning the node the screens draw into
+ *   level     optional function returning the learner's level: the place picker opens there, and without a place the card
+ *             stays away from learners above the last level the course has
+ *   tr        optional function (text) -> how it sounds in Latin letters, or null (apps with another alphabet, until it can be read)
+ *   speaker   optional function (text) -> a speaker button, or null
  *   foreign   the card's title in the language being learnt, small beside "Today"
  *   packsUrl  default 'data/packs.js'; sets window.PRACTICE_PACKS when it loads
  *   top       optional function (title) -> node: the app's own back bar
@@ -46,20 +52,21 @@
 window.Hoy = (function () {
   var CFG = null, PACKS = null, loading = null, waiting = [], missing = false;
   var STEPS = [0, 1, 4, 12];         // days until a question comes back, by its step
-  var ROUND = 10, LEARNT_GAP = 180;
+  var ROUND = 10, LEARNT_GAP = 180, MANY = 30, LONG = 60;
   var RANGE = 40;                    // a new place further on than this is a change of place, not progress
   var FIRST_DAYS = 30;               // how far back the first look at the desk's ticks goes
 
   var STR = {
-      due1: '1 question to go over', dueN: ' questions to go over', fresh: 'Practise ', set: 'Say where you are on the course, and practise that lesson',
-      title: 'Today', where: 'You are at ', start: 'Start: ten questions', next10: 'Next ten', nextR: 'Next round', once: 'Once more', allDone: 'Nothing left to practise here. Do another lesson on the desk.', rest: 'Nothing is due today. A round now is extra practice.', again: 'Practise again', done: 'Done', change: 'Change place',
+      due1: '1 question to go over', dueN: ' questions to go over', many: 'Questions to go over', fresh: 'Practise ', newOn: 'New questions on ', nothing: 'Nothing to go over today', lesson1: 'Start here. Lesson 1: ', set: 'Say where you are on the course, and practise that lesson',
+      title: 'Today', where: 'You are at ', start: 'Start', startN: ' questions', next10: 'Next ten', nextR: 'Next round', once: 'Once more', allDone: 'Nothing left to practise here. Do another lesson on the desk.', rest: 'Nothing is due today. A round now is extra practice.', again: 'Practise again', done: 'Done', change: 'Change place',
       pickTitle: 'Where are you on the course?', band: 'Level', chapter: 'Unit', lesson: 'Lesson', setBtn: 'Use this place',
-      code: 'Or type the code from the desk, like B1 4.3', codeBtn: 'Use code', codeBad: 'No lesson has that code.',
+      code: 'Or type the code from the desk, like ', codeBtn: 'Use code', codeBad: 'No lesson has that code.', linkBad: 'The link named no lesson of this course. Say where you are.',
       desk: 'Follow the desk again', check: 'Check', idk: "I don't know", next: 'Next', finish: 'See results', done1: 'I have done the next lesson: ',
       tap: 'Tap the answer', typeIt: 'Type the answer', gapIt: 'Fill the gap', right: 'Right', near: 'Nearly. Check the spelling.', unsure: 'Here it is',
       wrong: 'Not this time', answer: 'Answer: ', q: 'Question ', of: ' of ', score: ' right', misses: 'Look again at these',
       none: 'Nothing to practise yet.', loading: 'Loading...', back: 'Back', nolesson: 'This lesson has no questions yet.',
-      hint: 'Hint: '
+      hint: 'Hint: ', order: 'Put the words in order', tapOrder: 'tap the words in order', enough: 'That is enough for now. More tomorrow, or go on as long as you like.', allDue: 'That was all for today.',
+      deskAt: 'Do this lesson on a computer first:', deskFirst: 'These questions practise lessons you have done on a computer:', newLead: 'Then come back here and practise it. Here are its first words.', did1: 'I have done lesson 1', ofLesson: 'This lesson: '
   };
   function T() { return STR; }
 
@@ -143,7 +150,7 @@ window.Hoy = (function () {
     return null;
   }
   function parseCode(s) {
-    var m = /^\s*([A-Ca-c][12])\s+(\d+)\s*[.\/-]\s*(\d+)\s*$/.exec(String(s || ''));
+    var m = /^\s*#?([A-Ca-c][12])[\s\-]*(\d+)\s*[.\/-]\s*(\d+)\s*$/.exec(String(s || ''));
     return m ? { band: m[1].toUpperCase(), n: Number(m[2]), i: Number(m[3]) } : null;
   }
   function load(cb) {
@@ -193,6 +200,7 @@ window.Hoy = (function () {
     var s = state();
     s.pos = { lesson: entry.id, at: Date.now() };
     s.pi = { band: entry.band, n: Number(entry.n), i: entry.i };
+    delete s.fresh;
     save();
   }
   /* The place as { band, n, i }: also before the packs have loaded, from the last time. Null without a place. */
@@ -200,26 +208,32 @@ window.Hoy = (function () {
     if (!CFG) return null;
     var at = position();
     if (at) return { band: at.band, n: Number(at.n), i: at.i };
+    if (state().fresh) return { band: 'A1', n: 0, i: 0 };          // new: before the first lesson
     return PACKS ? null : state().pi || null;
   }
   function startAtFirst(done) {
     load(function (ok) {
-      if (ok && !position() && flat().length) setPosition(flat()[0]);
+      if (ok && !position() && flat().length) { state().fresh = 1; _reached = null; save(); }
       if (done) done();
     });
   }
-  var linkOn = null;
+  function isNew() { return !!CFG && !!state().fresh && !position(); }
+  // where the desk of this language is, as it is typed into a computer
+  function deskUrl() {
+    try { return new URL('../desk/' + CFG.lang + '/', location.href.split('#')[0]).href.replace(/^https?:\/\//, ''); } catch (e) { return ''; }
+  }
+  var linkOn = null, badLink = false;                // a link that named no lesson: the card says so once
   function linkCode() {
     var m = /^#([A-Ca-c][12])-(\d+)\.(\d+)$/.exec((typeof location !== 'undefined' && location.hash) || '');
     return m ? { band: m[1].toUpperCase(), n: Number(m[2]), i: Number(m[3]) } : null;
   }
   function followLink() {
-    var c = linkCode();
-    if (!c || !linkOn) return false;
+    var c = linkCode(), odd = !c && /^#[A-Za-z]\d+-\d/.test((typeof location !== 'undefined' && location.hash) || '');
+    if ((!c && !odd) || !linkOn) return false;
     try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
     load(function (ok) {
-      var e = ok && findCode(c.band, c.n, c.i);
-      if (e) { setPosition(e); linkOn.on(e); } else linkOn.none();
+      var e = ok && c && findCode(c.band, c.n, c.i);
+      if (e) { setPosition(e); linkOn.on(e); } else { badLink = true; linkOn.none(); }
     });
     return true;
   }
@@ -319,7 +333,7 @@ window.Hoy = (function () {
    * The games deal these before other new words, the latest lesson first. Null without a place. */
   var _reached = null, _reachedAt = null;
   function reached() {
-    var at = position();
+    var at = position() || (isNew() ? flat()[0] : null);             // someone new: the words of lesson 1
     if (!at) return null;
     if (_reachedAt === at.id && _reached) return _reached;
     _reached = {}; _reachedAt = at.id;
@@ -387,32 +401,62 @@ window.Hoy = (function () {
     var v = it.k === 'choose' ? (it.a != null ? it.a : it.x) : (it.x != null ? it.x : it.a);
     return String(v == null ? '' : v);
   }
-  function normOpt(s) { return String(s).trim().toLowerCase().replace(/\.$/, ''); }      // "Dia duit" and "Dia duit." are one answer
+  function normOpt(s) { return String(s).trim().toLowerCase().replace(/[¡!¿?.؟]/g, '').replace(/\s+/g, ' ').trim(); }      // "Dia duit" and "Dia duit." are one answer
+  // two options are one answer; in a choice the author wrote, the marks may be the point
+  function sameOpt(it, a, b) { return it.k === 'choose' ? String(a).trim().toLowerCase().replace(/\.$/, '') === String(b).trim().toLowerCase().replace(/\.$/, '') : normOpt(a) === normOpt(b); }
+  /* The words of a lesson's own texts in the language: to find the other forms of an answer (noir: noire, noirs). */
+  function tokensOf(items) {
+    var out = [];
+    items.forEach(function (it) {
+      var line = it.k === 'gap' ? String(it.q || '').split('\n')[0] : (/^Make it [^:]*:(.*)$/.exec(String(it.q || '')) || [])[1] || '';
+      [answerOf(it), line].concat(it.alts || [], it.o || []).forEach(function (t) {
+        String(t || '').split(/[\s.,;:!?¿¡…؟،()"“”]+/).forEach(function (w) { if (w && w.indexOf('_') === -1 && out.indexOf(w) === -1) out.push(w); });
+      });
+    });
+    return out;
+  }
+  function sameStem(a, b) {
+    var x = a.toLowerCase(), y = b.toLowerCase(), n = 0;
+    while (n < x.length && n < y.length && x[n] === y[n]) n++;
+    return x !== y && n >= 3 && n >= Math.min(x.length, y.length) - 2 && Math.abs(x.length - y.length) <= 3;
+  }
   function optionsFor(row) {
-    var it = row.it, ans = answerOf(it), opts = [];
+    var it = row.it, ans = answerOf(it), opts = [], n0 = ans.split(/\s+/).length, banned = [ans].concat(it.alts || []).map(normOpt);
     function add(v) {
       v = String(v == null ? '' : v);
-      if (!v || opts.some(function (o) { return normOpt(o) === normOpt(v); })) return;
+      if (!v || opts.length >= 4 || opts.some(function (o) { return sameOpt(it, o, v); })) return;
+      if (opts.length && it.k !== 'choose' && judge(row, v) !== 'wrong') return;       // what the checker would take is never a wrong choice
       opts.push(v);
     }
     add(ans);
-    if (it.k === 'choose' && Array.isArray(it.o)) shuffle(it.o).forEach(function (o) { if (opts.length < 4) add(o); });
-    if (it.k !== 'choose' && opts.length < 4) {
-      var n0 = ans.split(/\s+/).length, banned = [ans].concat(it.alts || []).map(normOpt);
-      var pools = [row.e.lesson.items, [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }))];
-      pools.forEach(function (pool) {
-        /* the same kind of answer, the nearest in length: a word among words, a sentence among sentences */
-        function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6) + (/[?？؟]/.test(v) === /[?？؟]/.test(ans) ? 0 : 6); }
-        shuffle((pool || []).filter(function (o) { return o.k !== 'choose' && Math.abs(answerOf(o).split(/\s+/).length - n0) <= 2; })).sort(function (a, b) { return far(a) - far(b); }).forEach(function (o) {
-          if (opts.length >= 4 || o === it) return;
+    if (it.k === 'choose' && Array.isArray(it.o)) shuffle(it.o).forEach(add);
+    if (it.k !== 'choose') {
+      var mine = row.e.lesson.items || [], unit = [].concat.apply([], (row.e.chapter.lessons || []).map(function (l) { return l.items || []; }));
+      /* A gap for one word: other forms of that word first. Not where "you" in the English could be two persons. */
+      var vague = /^(es|ar|ru)$/.test(CFG.lang) && /\byou\b/i.test(String(it.q || ''));
+      if (it.k === 'gap' && n0 === 1 && !vague) shuffle(tokensOf(CFG.lang === 'es' ? mine : unit)).forEach(function (w) { if (sameStem(ans, w) && banned.indexOf(normOpt(w)) === -1) add(w); });
+      /* Then answers of the same kind, the nearest in length: a word among words, a phrase among phrases. */
+      function far(o) { var v = answerOf(o); return Math.abs(v.split(/\s+/).length - n0) * 8 + Math.abs(v.length - ans.length) + (o.k === it.k ? 0 : 6) + (/[?？؟]/.test(v) === /[?？؟]/.test(ans) ? 0 : 6); }
+      [[mine, 0], [unit, 0], [mine, 2], [unit, 2]].forEach(function (p) {
+        shuffle(p[0].filter(function (o) { return o !== it && o.k !== 'choose' && Math.abs(answerOf(o).split(/\s+/).length - n0) <= p[1]; })).sort(function (a, b) { return far(a) - far(b); }).forEach(function (o) {
           var v = answerOf(o);
-          if (!v || banned.indexOf(normOpt(v)) !== -1) return;
-          if (v.split(/\s+/).length > 6) return;
-          add(v);
+          if (v && banned.indexOf(normOpt(v)) === -1 && v.split(/\s+/).length <= 6) add(v);
         });
       });
     }
-    return opts.length >= (it.k === 'choose' ? 2 : 3) ? shuffle(opts) : null;
+    if (opts.length < (it.k === 'choose' ? 2 : 3)) return null;
+    /* no option stands out by its full stop */
+    if (it.k !== 'choose') {
+      var dots = opts.filter(function (o) { return /[.。]$/.test(o); }).length;
+      if (dots && dots < opts.length) opts = opts.map(function (o) { return o.replace(/\.$/, ''); });
+    }
+    return shuffle(opts);
+  }
+  /* A line of three words or more is not tapped among other lines: its own words are put in order. */
+  function chipsOf(it) {
+    if (it.k !== 'type') return null;
+    var w = answerOf(it).replace(/[.!?¿¡؟…]/g, ' ').split(/\s+/).filter(function (x) { return /[^,;:]/.test(x); });
+    return w.length >= 3 && w.length <= 9 ? w : null;
   }
   function judge(row, given) {
     var it = row.it, ans = answerOf(it);
@@ -433,8 +477,14 @@ window.Hoy = (function () {
     if (verdict === 'good') {
       if ((first && typed) || (gap != null && gap >= LEARNT_GAP)) r.fin = td;
       else if (!first && (gap === 0 || r.due > td)) r.due = Math.max(r.due, td + 1);      // not waited for
-      else if (how.choose ? r.st >= 1 : r.st >= 3 && typed) r.fin = td;
-      else { r.st = Math.min(3, r.st + 1); r.due = td + STEPS[r.st]; }
+      else if (how.choose ? r.st >= 2 : r.st >= 3 && typed) r.fin = td;
+      else {
+        if (gap != null && waitingRows().due.length > LONG) {                             // a long queue: the wait that happened counts
+          while (r.st < 3 && gap >= STEPS[r.st + 1]) r.st++;
+          if (r.st >= 3 && typed && gap >= STEPS[3]) r.fin = td;
+        }
+        r.st = Math.min(3, r.st + 1); r.due = td + STEPS[r.st];
+      }
       if (gap !== 0) delete r.m;
     } else {
       if (verdict !== 'near' && r.lm !== td) r.st = Math.max(0, r.st - 1);
@@ -458,6 +508,9 @@ window.Hoy = (function () {
     return { count: w.n, due: w.due.length, fresh: w.fresh.length, rest: w.rest.length };
   }
 
+  /* how many wait, in words: above thirty no number, so that a long list is not shown as a debt */
+  function dueLine(n) { return n === 1 ? T().due1 : n > MANY ? T().many : n + T().dueN; }
+
   /* ---- styles --------------------------------------------------------------- */
   function ensureStyle() {
     if (typeof document === 'undefined' || !document.head || document.getElementById('hoy-style')) return;
@@ -471,7 +524,7 @@ window.Hoy = (function () {
       '.hoy-card-s{display:block;margin-block-start:4px;font-size:.9rem;color:var(--muted,inherit)}' +
       '.hoy-screen{display:flex;flex-direction:column;box-sizing:border-box;max-inline-size:34rem;margin-inline:auto;padding-inline:16px;padding-block:12px 0;color:var(--text,#222);' +
       'min-block-size:calc(100vh - env(safe-area-inset-top,0px));min-block-size:calc(100dvh - env(safe-area-inset-top,0px) - var(--kb,0px))}' +
-      '.hoy-h{font-size:1.3rem;margin-block:8px}.hoy-p{line-height:1.45;margin-block:10px}.hoy-muted{color:var(--muted,inherit)}' +
+      '.hoy-h{font-size:1.3rem;margin-block:8px;text-transform:none;letter-spacing:0;color:var(--text,#222)}.hoy-p{line-height:1.45;margin-block:10px}.hoy-muted{color:var(--muted,inherit)}' +
       '.hoy-btn{display:block;inline-size:100%;box-sizing:border-box;min-block-size:56px;margin-block:8px 0;padding:13px 16px;font:inherit;font-weight:700;font-size:1.05rem;text-align:center;' +
       'color:var(--text,#222);background:var(--panel,#fff);border:2px solid var(--border,#ccc);border-radius:12px;cursor:pointer}' +
       '.hoy-btn.hoy-primary{border-color:var(--accent,#27a);background:var(--accent,#27a);color:var(--on-accent,var(--ink,#fff))}' +
@@ -500,6 +553,12 @@ window.Hoy = (function () {
       '.hoy-opts+.hoy-fb+.hoy-dock,.hoy-in+.hoy-fb+.hoy-dock{margin-block-start:0}.hoy-in+.hoy-fb{margin-block-end:auto}.hoy-fb{scroll-margin-block-end:96px}' +
       '.hoy-score{font-size:2.2rem;font-weight:700;margin-block:10px;text-align:center}' +
       '.hoy-miss{margin-block:8px;padding:10px 12px;border:1px solid var(--border,#ccc);border-radius:10px;background:var(--panel,#fff)}' +
+      '.hoy-tr{display:block;margin-block-start:2px;font-size:.92rem;font-weight:450;color:var(--muted,inherit);direction:ltr;text-align:start}' +
+      '.hoy-line{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-block-size:58px;margin-block:4px 14px;padding:6px 2px;border-block-end:2px solid var(--border,#ccc)}.hoy-bank{display:flex;flex-wrap:wrap;gap:8px;margin-block-start:auto;padding-block-start:10px}' +
+      '.hoy-chip{min-block-size:46px;padding:9px 14px;font:inherit;color:var(--text,#222);background:var(--panel,#fff);border:2px solid var(--border,#ccc);border-radius:12px;cursor:pointer}.hoy-chip.used{opacity:.3}.hoy-done .hoy-bank{display:none}' +
+      '.hoy-pair{display:flex;align-items:center;gap:10px;margin-block:6px;padding:8px 12px;border:1px solid var(--border,#ccc);border-radius:10px;background:var(--panel,#fff)}.hoy-pair>div{flex:1 1 auto}.hoy-pair b{display:block;font-size:1.1rem}' +
+      '.hoy-url{display:inline-block;padding:4px 8px;border-radius:8px;background:var(--panel,#fff);border:1px solid var(--border,#ccc);font-weight:650;overflow-wrap:anywhere}' +
+      'html[data-hoy=ar] .hoy-opt,html[data-hoy=ar] .hoy-said,html[data-hoy=ar] .hoy-pair b,html[data-hoy=ar] .hoy-chip{text-align:left}html[data-hoy=ar] .hoy-opt,html[data-hoy=ar] .hoy-chip{font-size:1.7rem;line-height:1.5}html[data-hoy=ar] .hoy-said,html[data-hoy=ar] .hoy-pair b{font-size:1.8rem;line-height:1.5}html[data-hoy=ar] .hoy-q[lang=ar]{font-size:1.9rem;line-height:1.6}' +
       '.hoy-sel{inline-size:100%;box-sizing:border-box;margin-block:6px 12px;min-block-size:50px;padding:12px;font:inherit;font-size:16px;color:var(--text,#222);background:var(--panel,#fff);' +
       'border:2px solid var(--border,#ccc);border-radius:10px}.hoy-err{color:var(--bad,#c0392b);min-block-size:1.3em;margin-block:6px}';
     document.head.appendChild(s);
@@ -537,11 +596,45 @@ window.Hoy = (function () {
     return n;
   }
 
+  /* how a text sounds, in Latin letters: a small line, or nothing */
+  function trNode(text) {
+    var t = null;
+    if (typeof CFG.tr === 'function' && !/[a-z]{2}/i.test(text)) { try { t = CFG.tr(text); } catch (e) { t = null; } }
+    return t ? el('span', 'hoy-tr', t) : null;
+  }
+  function spkNode(text) {
+    if (typeof CFG.speaker === 'function') return CFG.speaker(text);
+    return CFG.voice && window.Voice && window.Voice.has(text) ? window.Voice.button(text) : null;
+  }
+  /* Someone new: lesson 1 is on the desk. Its name, where it is, its words with their sound, and the button that begins. */
+  function firstLesson(h) {
+    var e = flat()[0], w = frame(h, T().title);
+    var t = el('h3', 'hoy-h', 'Lesson 1: ' + e.title);
+    w.appendChild(t);
+    var u = deskUrl();
+    if (u) { w.appendChild(el('p', 'hoy-p', T().deskAt)); w.appendChild(el('span', 'hoy-url', u)); }
+    w.appendChild(el('p', 'hoy-p hoy-muted', T().newLead));
+    (e.lesson.items || []).filter(function (it) { return it.k === 'type' && !/^Make it /.test(String(it.q)); }).slice(0, 10).forEach(function (it) {
+      var r = el('div', 'hoy-pair'), tx = el('div'), ans = answerOf(it), b = tgt('b', ans), tr = trNode(ans), sp = spkNode(ans);
+      tx.appendChild(el('span', 'hoy-muted', String(it.q).split('\n')[0]));
+      tx.appendChild(b);
+      if (tr) tx.appendChild(tr);
+      r.appendChild(tx);
+      if (sp) r.appendChild(sp);
+      w.appendChild(r);
+    });
+    var dock = el('div', 'hoy-dock');
+    dock.appendChild(btn(T().did1, 'hoy-primary', function () { setPosition(e); home(h); }));
+    dock.appendChild(btn(T().change, '', function () { picker(h); }));
+    w.appendChild(dock);
+  }
+
   function open(h) {
     h = hostNode(h);
     if (!h) return;
     HOST = h;
     ensureStyle();
+    try { document.documentElement.setAttribute('data-hoy', CFG.lang); } catch (e) { /* none */ }
     var w = frame(h, T().title);
     w.appendChild(el('p', 'hoy-p hoy-muted', T().loading));
     load(function (ok) {
@@ -552,7 +645,7 @@ window.Hoy = (function () {
 
   function home(h) {
     var at = position();
-    if (!at) { picker(h); return; }
+    if (!at) { if (isNew()) firstLesson(h); else picker(h); return; }
     takeIn(at);
     var w = frame(h, T().title);
     var p = el('p', 'hoy-p');
@@ -560,9 +653,12 @@ window.Hoy = (function () {
     p.appendChild(tgt('span', at.title));
     w.appendChild(p);
     var info = dueInfo();
-    if (info.count) w.appendChild(el('p', 'hoy-p hoy-muted', info.count === 1 ? T().due1 : info.count + T().dueN));
+    var never = info.due === 0 && info.rest === 0 && !Object.keys(state().items).length;
+    if (never && deskUrl()) { w.appendChild(el('p', 'hoy-p hoy-muted', T().deskFirst)); w.appendChild(el('span', 'hoy-url', deskUrl())); }
+    else if (info.count) w.appendChild(el('p', 'hoy-p hoy-muted', info.due ? dueLine(info.due) : T().newOn + at.title));
     else w.appendChild(el('p', 'hoy-p hoy-muted', info.rest ? T().rest : T().allDone));
-    if (info.count || info.rest) w.appendChild(btn(info.count ? T().start : T().again, 'hoy-primary', function () { round(h); }));
+    var n10 = Math.min(ROUND, info.count);
+    if (info.count || info.rest) w.appendChild(btn(info.count ? T().start + (n10 > 1 ? ': ' + (n10 === 10 ? 'ten' : n10) + T().startN : '') : T().again, 'hoy-primary', function () { round(h); }));
     var nx = flat()[at.pos + 1];
     if (nx) w.appendChild(btn(T().done1 + nx.title, '', function () { setPosition(nx); home(h); }));
     w.appendChild(btn(T().change, '', function () { picker(h); }));
@@ -596,16 +692,18 @@ window.Hoy = (function () {
     }
     selBand.addEventListener('change', fillCh);
     selCh.addEventListener('change', fillL);
+    var lvl = !cur && typeof CFG.level === 'function' ? CFG.level() : null;
     if (cur) selBand.value = cur.band;
+    else if (lvl) selBand.value = bands.indexOf(lvl) !== -1 ? lvl : bands[bands.length - 1];
     fillCh();
     if (cur) { selCh.value = cur.ch; fillL(); selL.value = cur.id; }
     w.appendChild(btn(T().setBtn, 'hoy-primary', function () {
       var e = byId(selL.value);
       if (e) { setPosition(e); home(h); }
     }));
-    var code = el('input', 'hoy-in'); code.type = 'text'; code.placeholder = 'B1 4.3'; code.setAttribute('aria-label', T().code);
+    var code = el('input', 'hoy-in'); code.type = 'text'; code.placeholder = bands[bands.length - 1] + ' 4.3'; code.setAttribute('aria-label', T().code + code.placeholder);
     code.setAttribute('autocapitalize', 'characters'); code.setAttribute('autocomplete', 'off'); code.setAttribute('spellcheck', 'false');
-    w.appendChild(el('p', 'hoy-p hoy-muted', T().code));
+    w.appendChild(el('p', 'hoy-p hoy-muted', T().code + code.placeholder));
     w.appendChild(code);
     var err = el('div', 'hoy-err'); w.appendChild(err);
     function useCode() {
@@ -622,7 +720,7 @@ window.Hoy = (function () {
   function round(h) {
     var rows = buildRound();
     if (!rows.length) { var w0 = frame(h, T().title); w0.appendChild(el('p', 'hoy-p', T().allDone)); w0.appendChild(btn(T().done, '', exit)); return; }
-    var idx = 0, right = 0, missed = [], first = rows.length;        // rows grows by each miss: once more at the end
+    var idx = 0, right = 0, missed = [], goods = [], first = rows.length;        // rows grows by each miss: once more at the end
     /* The answer as it stands in its sentence: for a gap the whole line, with the answer marked. */
     function saidNode(row) {
       var it = row.it, ans = answerOf(it), n = tgt('div', null);
@@ -633,17 +731,20 @@ window.Hoy = (function () {
         n.appendChild(el('u', null, ans));
         n.appendChild(document.createTextNode(parts[1]));
       } else n.textContent = ans;
+      var t = trNode(ans);
+      if (t) n.appendChild(t);
       return n;
     }
     function ask() {
       var row = rows[idx], it = row.it, typed = isTyped(row, true);
-      var opts = typed ? null : optionsFor(row);
-      var tapMode = !typed && !!opts;
+      var chips = typed ? null : chipsOf(it);
+      var opts = typed || chips ? null : optionsFor(row);
+      var tapMode = !typed && !!(opts || chips);
       var w = frame(h, T().title);
       var bar = el('div', 'hoy-bar'), fill = el('i'); fill.style.inlineSize = Math.round(idx / rows.length * 100) + '%'; bar.appendChild(fill);
       w.appendChild(bar);
       w.appendChild(el('div', 'hoy-kind', (row.retry ? T().once : T().q + (idx + 1) + T().of + first) + '  ·  ' +
-        (tapMode ? T().tap : it.k === 'gap' ? T().gapIt : T().typeIt)));
+        (chips ? T().order : tapMode ? T().tap : it.k === 'gap' ? T().gapIt : T().typeIt)));
       var q = el('div', 'hoy-q');
       q.setAttribute('dir', 'auto'); q.setAttribute('tabindex', '-1');
       q.setAttribute('lang', it.k === 'gap' ? (CFG.htmlLang || CFG.lang) : 'en');
@@ -655,6 +756,10 @@ window.Hoy = (function () {
         q.appendChild(document.createTextNode(parts.slice(1).join('___')));
       } else q.appendChild(document.createTextNode(lines[0]));
       if (lines.length > 1) { var q2 = el('div', 'hoy-q2', lines.slice(1).join(' ')); q2.setAttribute('lang', 'en'); q.appendChild(q2); }
+      if (it.k === 'gap' && lines[0].indexOf('___') !== -1 && !/\(.*___.*\)/.test(lines.slice(1).join(' '))) {
+        var gp = lines[0].split('___').map(function (x) { var y = x.trim() ? trNode(x.trim()) : null; return y ? y.textContent : ''; });
+        if (gp.join('')) q.appendChild(el('span', 'hoy-tr', gp.join(' ___ ').trim()));
+      }
       w.appendChild(q);
       if (it.t && it.t[0]) w.appendChild(el('div', 'hoy-hint', T().hint + it.t.join(', ')));
       var answered = false, ans = answerOf(it), fb = el('div', 'hoy-fb'), dock = el('div', 'hoy-dock');
@@ -665,17 +770,18 @@ window.Hoy = (function () {
         answered = true;
         takeAnswer(row, unsure ? 'near' : verdict, !tapMode, row.retry);      // not knowing is no step back, only due tomorrow
         if (!row.retry) {
-          if (verdict === 'good') right++;
+          if (verdict === 'good') { right++; goods.push(row); }
           else { missed.push(row); rows.push({ e: row.e, it: it, key: row.key, retry: true }); }
         }
         w.classList.add('hoy-done');
         fb.className = 'hoy-fb ' + (verdict === 'good' ? 'hoy-good' : 'hoy-bad');
         fb.appendChild(el('b', null, (verdict === 'good' ? '\u2713 ' : '') + (verdict === 'good' ? T().right : unsure ? T().unsure : verdict === 'near' ? T().near : T().wrong)));
-        var spoken = CFG.voice && window.Voice && window.Voice.has(ans), said = saidNode(row);
+        var spoken = CFG.voice && window.Voice && window.Voice.has(ans), said = saidNode(row), spk = spkNode(ans);
         fb.appendChild(said);
-        if (spoken) said.appendChild(window.Voice.button(ans));
+        if (spk) said.insertBefore(spk, said.querySelector ? said.querySelector('.hoy-tr') : null);
         if (spoken) window.Voice.auto(ans);        // once, after the answer is given, unless muted
         var eng = it.k === 'type' ? text : lines.slice(1).join(' ');
+        eng = eng.replace(/\s*\([^()]*___[^()]*\)/g, '');           // the sound line with the hole in it: the answer stands above
         if (eng) fb.appendChild(el('div', 'hoy-muted', eng));
         if (it.w) fb.appendChild(el('div', null, String(it.w)));
         var last = idx === rows.length - 1;
@@ -686,17 +792,53 @@ window.Hoy = (function () {
         try { if (fb.scrollIntoView) fb.scrollIntoView({ block: 'nearest' }); } catch (e) { /* none */ }
       }
 
-      if (tapMode) {
+      if (chips) {
+        var line = el('div', 'hoy-line'), bank = el('div', 'hoy-bank'), got = [];
+        [line, bank].forEach(function (x) { x.setAttribute('dir', 'auto'); x.setAttribute('lang', CFG.htmlLang || CFG.lang); });
+        var made = shuffle(chips.slice());
+        if (made.join(' ') === chips.join(' ')) made.reverse();
+        var cbs = made.map(function (c, i) {
+          var b = el('button', 'hoy-chip', c); b.type = 'button';
+          b.addEventListener('click', function () {
+            if (answered || got.indexOf(i) !== -1) return;
+            got.push(i); paintLine();
+            if (got.length === made.length) {
+              var said = got.map(function (k) { return made[k]; }).join(' ');
+              var v = said === chips.join(' ') || judge(row, said) === 'good' ? 'good' : 'wrong';
+              settle(v);
+            }
+          });
+          var t = trNode(c);
+          if (t) b.appendChild(t);
+          bank.appendChild(b);
+          return b;
+        });
+        var paintLine = function () {
+          clear(line);
+          got.forEach(function (k, pos) {
+            var b = el('button', 'hoy-chip', made[k]); b.type = 'button';
+            b.addEventListener('click', function () { if (answered) return; got.splice(pos, 1); paintLine(); });
+            line.appendChild(b);
+          });
+          if (!got.length) { var hn = el('span', 'hoy-muted', T().tapOrder); hn.setAttribute('lang', 'en'); line.appendChild(hn); }
+          cbs.forEach(function (b, k) { var u = got.indexOf(k) !== -1; b.disabled = u; b.classList.toggle('used', u); });
+        };
+        paintLine();
+        w.appendChild(line); w.appendChild(bank);
+        try { q.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ }
+      } else if (tapMode) {
         var list = el('div', 'hoy-opts'), buttons = [];
         opts.forEach(function (o) {
           var b = el('button', 'hoy-opt'); b.type = 'button';
-          b.setAttribute('dir', 'auto'); b.setAttribute('lang', CFG.htmlLang || CFG.lang); b.textContent = o;
+          b.setAttribute('dir', 'auto'); b.setAttribute('lang', CFG.htmlLang || CFG.lang); b.textContent = o; b._val = o;
+          var t = trNode(o);
+          if (t) b.appendChild(t);
           b.addEventListener('click', function () {
             if (answered) return;
-            var good = normOpt(o) === normOpt(ans) || (it.alts || []).some(function (a2) { return normOpt(a2) === normOpt(o); });
+            var good = sameOpt(it, o, ans) || (it.alts || []).some(function (a2) { return sameOpt(it, a2, o); });
             buttons.forEach(function (x) {
               x.disabled = true;
-              if (normOpt(x.textContent) === normOpt(ans)) x.classList.add('hoy-ok');
+              if (sameOpt(it, x._val, ans)) x.classList.add('hoy-ok');
             });
             b.classList.add(good ? 'hoy-ok' : 'hoy-no');
             settle(good ? 'good' : 'wrong');
@@ -705,7 +847,13 @@ window.Hoy = (function () {
         });
         w.appendChild(list);
         try { q.focus({ preventScroll: true }); } catch (e) { /* no focus in tests */ }
-      } else {
+      }
+      if (tapMode) dock.appendChild(btn(T().idk, '', function () {
+        if (answered) return;
+        w.querySelectorAll && Array.prototype.forEach.call(w.querySelectorAll('.hoy-opt, .hoy-chip'), function (x) { x.disabled = true; if (x._val != null && sameOpt(it, x._val, ans)) x.classList.add('hoy-ok'); });
+        settle('wrong', true);
+      }));
+      else {
         var inp = el('input', 'hoy-in'); inp.type = 'text';
         inp.setAttribute('dir', 'auto'); inp.setAttribute('lang', CFG.htmlLang || CFG.lang); inp.setAttribute('aria-label', T().typeIt);
         inp.setAttribute('autocapitalize', 'off'); inp.setAttribute('autocomplete', 'off');
@@ -733,17 +881,41 @@ window.Hoy = (function () {
         missed.forEach(function (row) {
           var box = el('div', 'hoy-miss'), lines = String(row.it.q || '').split('\n');
           box.appendChild(saidNode(row));
-          var en = row.it.k === 'gap' ? lines.slice(1).join(' ') : row.it.q;
+          var en = row.it.k === 'gap' ? lines.slice(1).join(' ').replace(/\s*\([^()]*___[^()]*\)/g, '') : row.it.q;
           if (en) box.appendChild(el('div', 'hoy-muted', String(en)));
           if (row.it.w) box.appendChild(el('div', null, String(row.it.w)));
           w.appendChild(box);
         });
       }
-      var left = dueInfo(), dock = el('div', 'hoy-dock');
-      if (left.count || left.rest) dock.appendChild(btn(left.count >= ROUND ? T().next10 : left.count ? T().nextR : T().again, 'hoy-primary', function () { round(h); }));
-      var at = position(), nl = at && !left.count ? flat()[at.pos + 1] : null;
-      if (nl) dock.appendChild(btn(T().done1 + nl.title, '', function () { setPosition(nl); home(h); }));
-      dock.appendChild(btn(T().done, '', exit));
+      var left = dueInfo(), at = position(), dock = el('div', 'hoy-dock'), td = today(), by = {}, days = [], fin = 0;
+      rows.slice(0, first).forEach(function (row) {
+        var r = rec(row.key);
+        if (!r) return;
+        if (r.fin != null) { if (r.fin === td) fin++; return; }
+        var d = Math.max(1, r.due - td);
+        if (!by[d]) { by[d] = 0; days.push(d); }
+        by[d]++;
+      });
+      if (goods.length) {
+        var gp = el('p', 'hoy-p');
+        gp.appendChild(el('b', null, 'Right: '));
+        goods.forEach(function (row, i) { if (i) gp.appendChild(document.createTextNode(', ')); gp.appendChild(tgt('span', answerOf(row.it).replace(/\.$/, ''))); });
+        w.appendChild(gp);
+      }
+      days.sort(function (x, y) { return x - y; });
+      var bits = days.map(function (d) { return by[d] + (d === 1 ? ' tomorrow' : ' in ' + d + ' days'); });
+      if (bits.length) w.appendChild(el('p', 'hoy-p hoy-muted', 'They come back: ' + bits.join(', ') + '.' + (fin ? ' Finished for good: ' + fin + '.' : '')));
+      else if (fin) w.appendChild(el('p', 'hoy-p hoy-muted', 'Finished for good: ' + fin + '.'));
+      if (at) {
+        var mine = (at.lesson.items || []).map(function (it) { return rec(itemKey(at, it)); }), askedN = mine.filter(Boolean).length, finN = mine.filter(function (r) { return r && r.fin != null; }).length;
+        if (askedN) w.appendChild(el('p', 'hoy-p hoy-muted', T().ofLesson + askedN + ' of ' + mine.length + ' asked' + (finN ? ', ' + finN + ' finished for good' : '') + '.'));
+      }
+      w.appendChild(el('p', 'hoy-p', left.count ? T().enough : T().allDue));
+      var nl = at && !left.count ? flat()[at.pos + 1] : null;
+      dock.appendChild(btn(T().done, 'hoy-primary', exit));
+      if (left.count) dock.appendChild(btn(left.count >= ROUND ? T().next10 : T().nextR, '', function () { round(h); }));
+      else if (nl) dock.appendChild(btn(T().done1 + nl.title, '', function () { setPosition(nl); home(h); }));
+      else if (left.rest) dock.appendChild(btn(T().again, '', function () { round(h); }));
       w.appendChild(dock);
     }
     ask();
@@ -765,10 +937,16 @@ window.Hoy = (function () {
       var at = position();
       if (at) {
         takeIn(at);
-        var n = dueInfo().count;
-        s.textContent = n ? (n === 1 ? T().due1 : n + T().dueN) : T().fresh + at.title;
-        if (!n) s.setAttribute('lang', CFG.htmlLang || CFG.lang);
-      } else s.textContent = T().set;
+        var i = dueInfo();
+        s.textContent = i.due ? dueLine(i.due) : i.fresh ? T().newOn + at.title : T().nothing;
+      } else if (isNew()) s.textContent = T().lesson1 + flat()[0].title;
+      else {
+        // above the course's last level there is nothing to follow (the place can still be set at that level)
+        var L = typeof CFG.level === 'function' ? CFG.level() : null, last = flat().length ? flat()[flat().length - 1].band : null;
+        if (L && last && L > last) return;
+        s.textContent = T().set;
+      }
+      if (badLink) { badLink = false; s.textContent = T().linkBad; }
       b.hidden = false;
     });
     return b;
@@ -784,10 +962,10 @@ window.Hoy = (function () {
 
   var api = {
     init: init, card: card, open: open, load: load, available: available,
-    position: position, placeInfo: placeInfo, startAtFirst: startAtFirst, fromLink: fromLink, taughtTenses: taughtTenses, reached: reached,
+    position: position, placeInfo: placeInfo, startAtFirst: startAtFirst, isNew: isNew, fromLink: fromLink, taughtTenses: taughtTenses, reached: reached,
     _t: { parseCode: parseCode, waiting: waitingRows, buildRound: buildRound, record: record, answered: takeAnswer, isTyped: isTyped, takeIn: takeIn, convert: convert, bare: bare,
-          state: state, optionsFor: optionsFor, judge: judge, answerOf: answerOf, STEPS: STEPS, setPosition: setPosition, register: register,
-          setPacks: function (p) { PACKS = p; _flat = null; _reached = null; }, finished: finished, itemKey: itemKey, byId: byId }
+          state: state, optionsFor: optionsFor, chipsOf: chipsOf, judge: judge, answerOf: answerOf, STEPS: STEPS, setPosition: setPosition, register: register,
+          setPacks: function (p) { PACKS = p; _flat = null; _reached = null; }, finished: finished, itemKey: itemKey, byId: byId, dueLine: dueLine }
   };
   return api;
 })();

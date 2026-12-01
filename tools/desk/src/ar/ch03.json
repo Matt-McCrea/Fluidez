@@ -305,24 +305,28 @@
        "why": "min = from, and it becomes mina before al-."
       },
       {
-       "q": "The key is underneath the table. Which is right?",
+       "q": "al-miftāḥu taḥta ṣ-ṣūra. Where is the key?",
        "options": [
-        "فَوْقَ الطَّاوِلَةِ fawqa ṭ-ṭāwila",
-        "خَلْفَ الطَّاوِلَةِ khalfa ṭ-ṭāwila",
-        "تَحْتَ الطَّاوِلَةِ taḥta ṭ-ṭāwila"
+        "behind the picture",
+        "under the picture",
+        "next to the picture"
        ],
-       "answer": 2,
-       "why": "taḥta = under."
+       "answer": 1,
+       "why": "taḥta = under.",
+       "x": "الْمِفْتَاحُ تَحْتَ الصُّورَةِ.",
+       "tr": "al-miftāḥu taḥta ṣ-ṣūra."
       },
       {
-       "q": "The shop is at the front of the house. Which is right?",
+       "q": "al-baytu bayna l-madrasati wa sh-shāriʿ. Where is the house?",
        "options": [
-        "أَمَامَ الْبَيْتِ amāma l-bayt",
-        "خَلْفَ الْبَيْتِ khalfa l-bayt",
-        "فَوْقَ الْبَيْتِ fawqa l-bayt"
+        "behind the school in the street",
+        "between the school and the street",
+        "in front of the school and the street"
        ],
-       "answer": 0,
-       "why": "amāma = in front of."
+       "answer": 1,
+       "why": "bayna = between.",
+       "x": "الْبَيْتُ بَيْنَ الْمَدْرَسَةِ وَالشَّارِعِ.",
+       "tr": "al-baytu bayna l-madrasati wa sh-shāriʿ."
       },
       {
        "q": "Sami is at the back of the school, outside. Which is right?",
@@ -343,6 +347,18 @@
        ],
        "answer": 1,
        "why": "bi-jānibi = next to."
+      },
+      {
+       "q": "anā ʿalā s-saṭḥ. Where is this person?",
+       "options": [
+        "in the room",
+        "in front of the door",
+        "on the roof"
+       ],
+       "answer": 2,
+       "why": "saṭḥ = roof.",
+       "x": "أَنَا عَلَى السَّطْحِ.",
+       "tr": "anā ʿalā s-saṭḥ."
       }
      ]
     },
@@ -592,6 +608,58 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where two things in your home are. Use two different place words.",
+       "checks": [
+        {
+         "label": "a place word",
+         "type": "contains",
+         "any": [
+          "في",
+          "وفي",
+          "على",
+          "وعلى",
+          "تحت",
+          "وتحت",
+          "فوق",
+          "وفوق",
+          "أمام",
+          "وأمام",
+          "خلف",
+          "وخلف",
+          "بجانب",
+          "وبجانب",
+          "بين",
+          "وبين",
+          "fi",
+          "ala",
+          "tahta",
+          "fawqa",
+          "amama",
+          "khalfa",
+          "bi-janibi",
+          "bayna",
+          "fī",
+          "ʿalā",
+          "taḥta",
+          "amāma",
+          "bi-jānibi"
+         ]
+        },
+        {
+         "label": "two sentences",
+         "type": "minSentences",
+         "n": 2
+        }
+       ],
+       "model": "الْمِفْتَاحُ عَلَى الطَّاوِلَةِ. الصُّورَةُ بِجَانِبِ الْبَابِ."
+      }
+     ]
     }
    ]
   },
@@ -708,6 +776,10 @@
      "targetCols": [
       0
      ]
+    },
+    {
+     "t": "p",
+     "html": "<b>كُرْسِيّ</b> kursī, chair, is <b>كُرْسِيٌّ</b> kursiyyun before another word: the ī becomes iyy before an ending."
     },
     {
      "t": "p",
@@ -867,14 +939,16 @@
        "why": "Dina is a woman, so laysat."
       },
       {
-       "q": "You say that Sami is not here. Which is right?",
+       "q": "laysa hunāka maqhā hunā. What does this mean?",
        "options": [
-        "سَامِي لَا هُنَا Sāmī lā hunā",
-        "سَامِي لَيْسَتْ هُنَا Sāmī laysat hunā",
-        "سَامِي لَيْسَ هُنَا Sāmī laysa hunā"
+        "There is no café here.",
+        "There is a café here.",
+        "The café is not there."
        ],
-       "answer": 2,
-       "why": "Sami is a man, so laysa."
+       "answer": 0,
+       "why": "laysa hunāka = there is no.",
+       "x": "لَيْسَ هُنَاكَ مَقْهَى هُنَا.",
+       "tr": "laysa hunāka maqhā hunā."
       },
       {
        "q": "You ask if there is a garden. Which is right?",
@@ -907,14 +981,28 @@
        "why": "lākin = but."
       },
       {
-       "q": "The school is not next to the house. Which is right?",
+       "q": "fī l-ghurfati sarīrun wa kursī. What is in the room?",
        "options": [
-        "الْمَدْرَسَةُ لَيْسَ بِجَانِبِ الْبَيْتِ al-madrasatu laysa bi-jānibi l-bayt",
-        "الْمَدْرَسَةُ لَيْسَتْ بِجَانِبِ الْبَيْتِ al-madrasatu laysat bi-jānibi l-bayt",
-        "الْمَدْرَسَةُ لَا بِجَانِبِ الْبَيْتِ al-madrasatu lā bi-jānibi l-bayt"
+        "a bed and a table",
+        "a chair and a table",
+        "a bed and a chair"
+       ],
+       "answer": 2,
+       "why": "sarīr = bed, kursī = chair.",
+       "x": "فِي الْغُرْفَةِ سَرِيرٌ وَكُرْسِيٌّ.",
+       "tr": "fī l-ghurfati sarīrun wa kursī."
+      },
+      {
+       "q": "Sāmī hunā, lākin Dīnā laysat hunā. Who is here?",
+       "options": [
+        "Dina",
+        "Sami",
+        "both of them"
        ],
        "answer": 1,
-       "why": "madrasa is feminine, so laysat."
+       "why": "laysat = is not (a woman).",
+       "x": "سَامِي هُنَا، لٰكِنْ دِينَا لَيْسَتْ هُنَا.",
+       "tr": "Sāmī hunā, lākin Dīnā laysat hunā."
       }
      ]
     },
@@ -1105,7 +1193,11 @@
         "la yujadu sarirun fi l-ghurfa",
         "la yujad sarir fi l-ghurfa",
         "la yujad sarir fi al-ghurfa",
-        "فِي الْغُرْفَةِ لَيْسَ هُنَاكَ سَرِيرٌ"
+        "فِي الْغُرْفَةِ لَيْسَ هُنَاكَ سَرِيرٌ",
+        "fī l-ghurfati laysa hunāka sarīr",
+        "fi l-ghurfati laysa hunaka sarir",
+        "fi l-ghurfati laysa hunaka sarirun",
+        "fi al-ghurfati laysa hunaka sarir"
        ]
       },
       {
@@ -1169,6 +1261,40 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write one thing there is in your street and one thing there is not.",
+       "checks": [
+        {
+         "label": "there is",
+         "type": "contains",
+         "any": [
+          "هناك",
+          "وهناك",
+          "hunaka",
+          "hunāka"
+         ]
+        },
+        {
+         "label": "there is not",
+         "type": "contains",
+         "any": [
+          "ليس",
+          "وليس",
+          "ليست",
+          "وليست",
+          "laysa",
+          "laysat"
+         ]
+        }
+       ],
+       "model": "هُنَاكَ مَقْهَى وَمَحَلٌّ. لَيْسَ هُنَاكَ مُسْتَشْفَى."
+      }
+     ]
     }
    ]
   },
@@ -1176,7 +1302,7 @@
    "id": "a1-03-3",
    "title": "Letters 3",
    "canDo": "Read any vowelled word slowly and put words in order in Arabic script.",
-   "intro": "Read the last six letters, the hamza and the special letters at the ends of words. That makes all twenty-eight letters. You also learn the order of the alphabet. From chapter 4 you answer in Arabic letters only, so practise typing them here.",
+   "intro": "Read the last six letters, the hamza and the special letters at the ends of words. That makes all twenty-eight letters. You also learn the order of the alphabet. From unit 4 you answer in Arabic letters only, so practise typing them here.",
    "words": [
     {
      "x": "قَلَم",
@@ -1486,6 +1612,10 @@
     {
      "t": "note",
      "html": "ق is not an English k: say it further back, by the throat. ى at the end is ā, with no y sound. In sullam, hold the l."
+    },
+    {
+     "t": "p",
+     "html": "Practise these letters with games on the phone: Script, Letters."
     }
    ],
    "rules": [
@@ -1573,16 +1703,16 @@
        "why": "One dot is f. ا makes ā."
       },
       {
-       "q": "How do you read this word?",
-       "x": "مُفِيد",
+       "q": "What does this mean?",
        "options": [
-        "mufīd",
-        "maqīd",
-        "mufid"
+        "a new book",
+        "a useful pen",
+        "a useful book"
        ],
-       "answer": 0,
-       "tr": "mufīd",
-       "why": "ـُ is u, one dot is f, ي is ī."
+       "answer": 2,
+       "why": "mufīd = useful.",
+       "x": "كِتَاب مُفِيد",
+       "tr": "kitāb mufīd"
       },
       {
        "q": "How do you read this word?",
@@ -1595,6 +1725,30 @@
        "answer": 1,
        "tr": "hātif",
        "why": "ه is an ordinary h. ا makes ā."
+      },
+      {
+       "q": "What does this word mean?",
+       "options": [
+        "desk, office",
+        "book",
+        "library"
+       ],
+       "answer": 0,
+       "why": "maktab = desk, office.",
+       "x": "مَكْتَب",
+       "tr": "maktab"
+      },
+      {
+       "q": "What does this word mean?",
+       "options": [
+        "water",
+        "coffee",
+        "night"
+       ],
+       "answer": 0,
+       "why": "māʾ = water.",
+       "x": "مَاء",
+       "tr": "māʾ"
       }
      ]
     },
@@ -1809,6 +1963,61 @@
         "tilīfūn",
         "tilifun"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three things you use every day, in Arabic letters.",
+       "checks": [
+        {
+         "label": "a thing",
+         "type": "contains",
+         "any": [
+          "قلم",
+          "وقلم",
+          "كتاب",
+          "وكتاب",
+          "فنجان",
+          "وفنجان",
+          "مكتب",
+          "ومكتب",
+          "هاتف",
+          "وهاتف",
+          "ماء",
+          "وماء",
+          "قهوة",
+          "وقهوة",
+          "شاي",
+          "وشاي",
+          "مفتاح",
+          "ومفتاح",
+          "باب",
+          "وباب",
+          "طاولة",
+          "وطاولة",
+          "كرسي",
+          "وكرسي",
+          "سرير",
+          "وسرير",
+          "القلم",
+          "والقلم",
+          "الكتاب",
+          "والكتاب",
+          "الهاتف",
+          "والهاتف"
+         ]
+        },
+        {
+         "label": "three words",
+         "type": "minWords",
+         "n": 3
+        }
+       ],
+       "model": "هَاتِف، قَهْوَة، كِتَاب"
       }
      ]
     }
@@ -2740,7 +2949,9 @@
         "ṣundūq",
         "sunduqin",
         "sunduq",
-        "ṣundūqin"
+        "ṣundūqin",
+        "صندوقا",
+        "وصندوقا"
        ]
       },
       {
@@ -2752,7 +2963,9 @@
         "ṣaghīr",
         "saghirin",
         "saghir",
-        "ṣaghīrin"
+        "ṣaghīrin",
+        "صغيرا",
+        "وصغيرا"
        ]
       }
      ]
@@ -2978,14 +3191,14 @@
       {
        "x": "لَا، لَيْسَ هُنَاكَ بَابٌ عَلَى السَّطْحِ.",
        "en": "No, there is no door on the roof.",
-       "tr": "lā, laysa hunāka bāb ʿalā s-saṭḥ."
+       "tr": "lā, laysa hunāka bābun ʿalā s-saṭḥ."
       }
      ],
      "model2": [
       {
        "x": "نَعَمْ، هُنَاكَ بَابٌ عَلَى السَّطْحِ.",
        "en": "Yes, there is a door on the roof.",
-       "tr": "naʿam, hunāka bāb ʿalā s-saṭḥ."
+       "tr": "naʿam, hunāka bābun ʿalā s-saṭḥ."
       }
      ]
     },

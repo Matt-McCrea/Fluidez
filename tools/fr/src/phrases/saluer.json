@@ -17,6 +17,9 @@
  {
   "fr": "Salut !",
   "en": "Hi!",
+  "alt": [
+   "Coucou !"
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1,
@@ -49,7 +52,8 @@
   "fr": "Bonjour à tous.",
   "en": "Hello everyone.",
   "alt": [
-   "Salut tout le monde."
+   "Salut tout le monde.",
+   "Bonjour tout le monde."
   ],
   "th": "saluer",
   "b": "A1",
@@ -57,7 +61,7 @@
  },
  {
   "fr": "Comment allez-vous ?",
-  "en": "How are you?",
+  "en": "How are you? (polite)",
   "alt": [
    "Vous allez bien ?"
   ],
@@ -70,7 +74,10 @@
   "fr": "Comment ça va ?",
   "en": "How's it going?",
   "alt": [
-   "Ça va ?"
+   "Ça va ?",
+   "Comment vas-tu ?",
+   "Tu vas bien ?",
+   "Ça va bien ?"
   ],
   "th": "saluer",
   "b": "A1",
@@ -90,6 +97,9 @@
  {
   "fr": "Très bien, merci.",
   "en": "Very well, thanks.",
+  "alt": [
+   "Ça va très bien, merci."
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1
@@ -97,13 +107,17 @@
  {
   "fr": "Je vais bien, merci.",
   "en": "I'm well, thank you.",
+  "alt": [
+   "Ça va bien, merci.",
+   "Ça va, merci."
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1
  },
  {
   "fr": "Et vous ?",
-  "en": "And you?",
+  "en": "And you? (polite)",
   "th": "saluer",
   "b": "A1",
   "t": 1,
@@ -138,7 +152,10 @@
   "fr": "Enchanté.",
   "en": "Pleased to meet you.",
   "alt": [
-   "Enchantée."
+   "Enchantée.",
+   "Ravi de vous rencontrer.",
+   "Ravi de te rencontrer.",
+   "Ravie de te rencontrer."
   ],
   "th": "saluer",
   "b": "A1",
@@ -158,6 +175,11 @@
  {
   "fr": "Au revoir.",
   "en": "Goodbye.",
+  "alt": [
+   "Salut !",
+   "Ciao !",
+   "Au revoir, à bientôt."
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1
@@ -165,6 +187,9 @@
  {
   "fr": "À bientôt !",
   "en": "See you soon!",
+  "alt": [
+   "À la prochaine !"
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1
@@ -216,6 +241,9 @@
  {
   "fr": "Bonne nuit.",
   "en": "Good night.",
+  "alt": [
+   "Bonne nuit, dors bien."
+  ],
   "th": "saluer",
   "b": "A1",
   "t": 1
@@ -277,7 +305,8 @@
   "fr": "Merci beaucoup.",
   "en": "Thank you very much.",
   "alt": [
-   "Merci bien."
+   "Merci bien.",
+   "Merci mille fois."
   ],
   "th": "saluer",
   "b": "A1",
@@ -323,7 +352,12 @@
   "fr": "De rien.",
   "en": "You're welcome.",
   "alt": [
-   "Bienvenue."
+   "Bienvenue.",
+   "Je vous en prie.",
+   "Je t'en prie.",
+   "Il n'y a pas de quoi.",
+   "Pas de quoi.",
+   "Avec plaisir."
   ],
   "th": "saluer",
   "b": "A1",
@@ -332,7 +366,7 @@
  },
  {
   "fr": "Je vous en prie.",
-  "en": "You're welcome.",
+  "en": "You're welcome (polite).",
   "alt": [
    "Je t'en prie."
   ],
@@ -576,7 +610,7 @@
  },
  {
   "fr": "Je vous remercie.",
-  "en": "Thank you.",
+  "en": "Thank you (formal).",
   "th": "saluer",
   "b": "A2",
   "t": 2,

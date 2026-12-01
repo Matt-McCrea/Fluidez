@@ -248,6 +248,7 @@ W.AR_CARDS = W.AR_CARDS || {};
 const BANDS = ['A1', 'A2', 'B1', 'B2'];
 W.AR_PHRASES.push({ id: 'long7', en: 'Where is the nearest big market in this city today?', msa: 'أَيْنَ أَقْرَبُ سُوقٍ كَبِيرٍ فِي هَذِهِ الْمَدِينَةِ الْيَوْمَ', lev: '', egy: '', th: 'travel', b: 'A1', alt: { msa: [], lev: [], egy: [] } });
 W.AR_PHRASES.push({ id: 'alt', en: 'Good morning', msa: 'صَبَاحُ الْخَيْرِ', lev: 'صَباحُ النُّورْ', egy: 'صَبَاحُ الْفُلّ', th: 'greetings', b: 'A1', alt: { msa: [], lev: [], egy: ['صباح الورد'] } });
+W.AR_PHRASES.forEach(p => { p.tr = p.tr || { msa: W.AR.sentence(p.msa), lev: p.lev ? 'lev ' + p.id : W.AR.sentence(p.msa), egy: p.egy ? 'egy ' + p.id : W.AR.sentence(p.msa) }; });   // build-phrases.js writes all three: a dialect line is never computed
 W.ARItems.reset();
 let seed = 20261109;
 const rng = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
@@ -570,7 +571,7 @@ async function answer(right) {
     if (!right) { order = order.slice().reverse(); if (order.join('') === it.target) order[0] = '#'; }
     order.forEach(ch => {
       let t = tiles.filter(x => !used.has(x) && x._ch === ch)[0];
-      if (!t) t = tiles.filter(x => !used.has(x))[0];
+      if (!t) t = tiles.filter(x => !used.has(x) && x._ch !== it.target[0])[0] || tiles.filter(x => !used.has(x))[0];       // a word that reads the same backwards: a wrong first letter
       used.add(t); t.click();
     });
   } else throw new Error('stage 0 item with play ' + it.play);
@@ -608,7 +609,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
   H.startExam();
   await waitFor(() => H.last(), 1000, 'the second exit test');
   for (let i = 0; i < 40; i++) await answer(i < 38);
-  ok(H.unlocked() && W.Profile.current() === 'A2', '38 of 40 starts at A2');
+  ok(H.unlocked() && W.Profile.current() === 'A1', '38 of 40 says nothing of the level: it stays A1');
   // 31 does not
   resetStage0(); store['talaqa.huruf'] = JSON.stringify({ started: true, passed: {}, exam: {} }); H._reset();
   H.startExam();
@@ -905,7 +906,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
     W.AR_AUDIO[FX[0].lines[0].lev + '|lev'] = 'audio/x.bin#0,4';
     byCls('cv-row')[0].click();
     ok(byCls('cv-bubble').length === 6 && byCls('cv-me').length === 3 && byCls('cv-them').length === 3, 'every line is a bubble, the learner on one side');
-    ok(allText().indexOf('A short note.') !== -1 && /Practise your part/.test(allText()) && /you, talking to Waiter/.test(allText()) && byCls('cv-playall').length === 1, 'title, roles, note, Play it all and the practise button');
+    ok(allText().indexOf('A short note.') !== -1 && /Practise your part/.test(allText()) && / · talking to Waiter/.test(allText()) && byCls('cv-playall').length === 1, 'title, roles, note, Play it all and the practise button');
     ok(byCls('cv-bubble').filter(b => b.cls().includes('cv-me')).every(b => b.all(n => n.cls().includes('sp-en')).length === 1) && byCls('spk').length === 1, 'a speaker only where there is a clip');
     ok(byCls('cv-ar').length === 0 && byCls('sp-ar').length >= 6 && byCls('sp-tr').length >= 6, 'Talk: the sound leads, the script is smaller above it');
     ok(byCls('arc-chip').map(b => b.textContent).join() === 'Fuṣḥā,Shāmī,Maṣrī', 'the variety chooser is on the conversation');
@@ -1015,7 +1016,7 @@ const resetStage0 = () => { Object.keys(store).forEach(k => { if (/^talaqa\.(hur
       ok(CV.items('fx5', 'lev', 'pick', false, rng)[0].sub === 'Your line (a man)', 'the practise sub says Your line, with the bracket');
       setStage('script', true);
       CV.open('fx5');
-      ok(/you \(a man\), talking to Layla/.test(allText()) && /Practise your part/.test(allText()) && !/you are You/.test(allText()), 'a You role is worded as you, bracket kept');
+      ok(/you are a man, talking to Layla/.test(allText()) && /Practise your part/.test(allText()) && !/you are You/.test(allText()), 'a You role is worded as you, bracket kept');
       CV.open('fx3');
       ok(/you are the Customer, talking to Waiter/.test(allText()) && /Practise: you are the Customer/.test(allText()), 'another role is worded you are the Customer');
       const backBtn = () => byCls('arc-back')[0];

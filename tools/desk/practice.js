@@ -1,5 +1,5 @@
 'use strict';
-// Spanish B2 and C1: the practice sets (src/es/practice/*.txt) and the unit writing tasks (src/es/writing.txt).
+// Spanish: the practice sets (src/es/practice/*.txt) and the unit writing tasks (src/es/writing.txt).
 // build-es.js calls place(chapter) after the gaps are in.
 const fs = require('fs'), path = require('path'), D = path.join(__dirname, 'src/es/');
 function checks(parts, at) {
@@ -25,7 +25,7 @@ function parse(text, file) {
   });
   return out;
 }
-const PRACTICE = {}; ['b2', 'c1'].forEach(b => Object.assign(PRACTICE, parse(fs.readFileSync(D + 'practice/' + b + '.txt', 'utf8'), 'practice/' + b + '.txt')));
+const PRACTICE = {}; ['a1', 'a2', 'b2', 'c1'].forEach(b => Object.assign(PRACTICE, parse(fs.readFileSync(D + 'practice/' + b + '.txt', 'utf8'), 'practice/' + b + '.txt')));
 const SET = { T: ['type', 'Your turn', 'Write it in Spanish.'], R: ['type', 'Rewrite', 'Write the sentence again, as asked.'], F: ['fix', 'Correct it', 'Put the Spanish right.'], P: ['personal', 'In your own words'] };
 function parseWriting(text) {
   const out = {}; let ch = null, cur = null;

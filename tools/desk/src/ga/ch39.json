@@ -656,7 +656,8 @@
         "Gheall sí dom go nglaofadh sí orm lá arna mhárach.",
         "Gheall sí dom go nglaofadh sí orm an lá ina dhiaidh sin.",
         "Gheall sí dom go gcuirfeadh sí glao orm lá arna mhárach.",
-        "Gheall sí dom go gcuirfeadh sí glao orm an lá ina dhiaidh sin."
+        "Gheall sí dom go gcuirfeadh sí glao orm an lá ina dhiaidh sin.",
+        "Thug sí gealltanas dom go nglaofadh sí an lá dár gcionn."
        ],
        "why": "Gealladh do, and would is go nglaofadh."
       },
@@ -1284,7 +1285,8 @@
        "en": "She says that Eoin is the most reliable person.",
        "x": "Deir sí gurb é Eoin an duine is iontaofa.",
        "alts": [
-        "Deir sí gurb é Eoin an duine is iontaofa ann."
+        "Deir sí gurb é Eoin an duine is iontaofa ann.",
+        "Deir sí gurb é Eoin an té is iontaofa."
        ],
        "why": "Gurb é means who it is."
       }
@@ -1305,7 +1307,7 @@
         {
          "label": "Your opinion with go, gur or gurb",
          "type": "regex",
-         "pattern": "(ceapaim|is dóigh liom|sílim|creidim|táim cinnte|tá mé cinnte|measaim)[^.]* (go|gur|gurb|nach|nár) "
+         "pattern": "(ceap|cheap|gceap|síl|shíl|meas|mheas|creid|chreid|dóigh l|cinnte|tuairim|bharúil|dar l|feictear)[^.]* (go|gur|gurb|gurbh|nach|nár|nárbh) "
         },
         {
          "label": "What a friend says or said",
@@ -1315,7 +1317,7 @@
         {
          "label": "What your friend would like: gur mhaith or gurbh fhearr",
          "type": "regex",
-         "pattern": "gur mhaith|gur bhreá|gurbh fhearr|nár mhaith|nárbh fhearr"
+         "pattern": "gur mhaith|gur bhreá|gurbh? (fh?earr|aoibhinn)|nár mhaith|nárbh fhearr"
         }
        ],
        "model": "Ceapaim gurb é an t-úrscéal sin an leabhar is fearr sa leabharlann. Deir mo chara Síle gur scéal maith é, ach go bhfuil sé rófhada. Dúirt sí gurbh fhearr léi scannán. Dúirt sí freisin gur mhaith léi bualadh leis an scríbhneoir."
@@ -1871,7 +1873,8 @@
        "x": "D'iarr mé air glaoch ar ais.",
        "alts": [
         "D'iarr mé air glaoch ar ais orm.",
-        "D'iarr mé air glao a chur ar ais orm."
+        "D'iarr mé air glao a chur ar ais orm.",
+        "D'iarr mé air glaoch orm ar ais."
        ],
        "why": "The phrase is iarr ar, so it is air."
       },

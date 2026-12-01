@@ -146,8 +146,18 @@ function briathra(it, why) {
     const an = GA.formAfter(pt, verb, t, 'se'); if (an) x.push(an + ' ' + PRON[it.p]);
   }
   return { k: 'briathra', q: it.q, a, x: x.length ? x : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b,
-           t: it.t, tt: it.t === 'saor' ? t : undefined, v: it.v, p: it.p, pt: pt || undefined, s: it.s || undefined };
+           t: it.t, tt: it.t === 'saor' ? t : undefined, v: it.v, p: it.p, pt: pt || undefined, s: it.s || tenseOpen(it.q, t) || undefined };
 }
+/* No word of the sentence settles the tense, so another option would be right too: the English shows at once (s).
+ * Fadó and nuair a bhí mé óg settle nothing: Bhí rí ann fadó. A word for again and again, or a tense in the cue, does. */
+const SETTLES = {
+  caite: /(^| )(inné|aréir|anuraidh|arú inné|ó shin|seo caite|seo a chuaigh thart)(?=[ ,.?!]|$)/i,
+  fhaist: /(^| )(amárach|arú amárach|seo chugainn|i gceann)(?=[ ,.?!]|$)/i,
+  lait: /(^| )(anois|faoi láthair|gach|i gcónaí|de ghnáth|go hiondúil|uaireanta|na laethanta seo)(?=[ ,.?!]|$)/i,
+  gnath: /(^| )(gach (?!rud)|i gcónaí|uair sa )/i,
+  coinn: /(^| )(dá|murach) |mura mbe/i
+};
+function tenseOpen(q, t) { const r = SETTLES[t === 'gnathlait' ? 'lait' : t]; return r && !r.test(q) ? 1 : 0; }
 // ag + verbal noun: "Tá sí ag ___ (ól) tae." -> "ól"; "Bhí siad ag ___ (imir) peil." -> "imirt".
 // Options: the verbal noun and finite forms of the same verb, all real words.
 function agItem(it, verb, why) {
@@ -335,12 +345,11 @@ function seimhiu(it, why) {
   let exp = it.idiom ? null : expected(toks[gi - 2], toks[gi - 1], it.base, m[1]);
   if (exp && exp !== 'none' && RULES[exp](it.base) === it.base) exp = 'none';   // urú cannot touch m, l: i Maigh Eo
   if (exp && exp !== it.r) return why(`after "${toks[gi - 1]}" the rule is ${exp}, not ${it.r}`);
-  // preposition + an: the Caighdeán (2012, 2017) allows séimhiú beside urú (ar an bhord),
-  // so the lenited form is accepted when typed and never offered as a wrong option
-  const alt = (it.r === 'ecl' && toks[gi - 1] === 'an' && ART_PREP.indexOf(toks[gi - 2]) !== -1) ? GA.lenite(it.base) : null;
-  const o = uniq([a].concat(shuffleSeed(GA.shapes(it.base).filter(x => x !== a && x !== alt), it.q))).slice(0, 4);
+  // the other datives of the Caighdeán (ar an bhord, sa bpáirc, ag an tsiopa) are accepted when typed and never offered as wrong
+  const alt = GA.alsoDative(it.q.slice(0, it.q.indexOf('___')), a, genderOf(it.base));
+  const o = uniq([a].concat(shuffleSeed(GA.shapes(it.base).filter(x => x !== a && alt.indexOf(x) === -1), it.q))).slice(0, 4);
   if (o.length < 2) return why('the word has only one shape');
-  return { k: 'seimhiu', q: it.q, a, x: alt && alt !== it.base ? [alt] : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b, t: it.t, base: it.base, r: it.r };
+  return { k: 'seimhiu', q: it.q, a, x: alt.length ? alt : undefined, o, e: it.e, w: it.w, wg: it.wg, b: it.b, t: it.t, base: it.base, r: it.r };
 }
 /* Why lines say how the form is made, not only which tense it is. An authored line that does not name
  * the answer (Aréir is last night: past.) gets the form and its mutation added; a bare "Past of faigh: fuair."
@@ -358,6 +367,19 @@ function fuller(x) {
   }
   x.w = w;
   // the Irish line is kept only where it says something: the answer has to be in it, with more than a label
+  return x;
+}
+/* every game: a noun right after the gap's words, or a whole phrase (sa bhaile), also in the other datives */
+function datives(x) {
+  if (!x || x.k === 'freagair') return x;
+  const before = x.k === 'ceart' ? x.q.split(/\s+/).slice(0, x.at || 0).join(' ') : x.q.slice(0, x.q.indexOf('___'));
+  const all = a => {
+    const m = /^((?:(?:ar|ag|as|chuig|leis|roimh|thar|tríd|um) an|faoin|ón|san?|den|don) )(\S+)(.*)$/i.exec(a);
+    if (m) return /^san /i.test(m[1]) ? (/^fh[aeiouáéíóú]/i.test(m[2]) ? [m[1].slice(0, 2) + ' ' + GA.eclipse(GA.demutate(m[2])) + m[3]] : []) : GA.alsoDative(m[1].trim(), m[2], genderOf(m[2])).map(z => m[1] + z + m[3]);
+    const n = /^(\S+)(.*)$/.exec(a); return n ? GA.alsoDative(before, n[1], genderOf(n[1])).map(z => z + n[2]) : [];
+  };
+  const add = uniq([].concat(...[x.a].concat(x.x || []).map(all))).filter(z => z !== x.a);
+  if (add.length) { x.x = uniq((x.x || []).concat(add)); x.o = x.o.filter(z => add.indexOf(z) === -1); if (x.bad && add.indexOf(x.bad) !== -1) throw new Error('allowed form planted: ' + x.q); }
   return x;
 }
 function wgWorth(x) { if (x.wg && (x.wg.toLowerCase().indexOf(x.a.toLowerCase()) === -1 || x.wg.split(/\s+/).length < 4)) delete x.wg; return x; }
@@ -394,7 +416,7 @@ function buildKind(kind, all) {
       }
       Object.keys(r).forEach(k => r[k] === undefined && delete r[k]);
       if (!all && (r.t === 'gin' || r.t === 'saor')) return;   // these are in their own games now
-      out.push(wgWorth(fuller(r)));
+      out.push(wgWorth(fuller(datives(r))));
     });
   });
   return { out, rejected };
@@ -419,6 +441,7 @@ function buildGame(kind) {
   const out = [], rejected = [], look = [], seen = new Set();
   const f = path.join(__dirname, 'src', 'games', kind + '.txt');
   const add = (x, from) => {
+    datives(x);
     const no = m => rejected.push(from + ' ' + x.q + ': ' + m);
     if (DROP.has(x.q)) return;
     if (seen.has(x.q)) return no('duplicate');

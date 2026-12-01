@@ -8,7 +8,8 @@
   "describe a day from getting up to going to bed",
   "say how often you do things",
   "say what you must and can do",
-  "use the most common irregular verbs"
+  "use the most common irregular verbs",
+  "say what hurts and ask for help at the chemist's"
  ],
  "lessons": [
   {
@@ -304,48 +305,56 @@
       {
        "q": "Je ___ lève à huit heures.",
        "x": "me",
-       "why": "je goes with me."
+       "why": "je goes with me.",
+       "en": "I get up at eight."
       },
       {
        "q": "Tu ___ couches tard ?",
        "x": "te",
-       "why": "tu goes with te."
+       "why": "tu goes with te.",
+       "en": "Do you go to bed late? (to a friend)"
       },
       {
        "q": "Samia ___ repose le dimanche.",
        "x": "se",
-       "why": "Samia is elle, so se."
+       "why": "Samia is elle, so se.",
+       "en": "Samia rests on Sundays."
       },
       {
        "q": "Nous ___ réveillons à six heures.",
        "x": "nous",
-       "why": "nous goes with nous."
+       "why": "nous goes with nous.",
+       "en": "We wake up at six."
       },
       {
        "q": "Vous ___ habillez dans la chambre ?",
        "x": "vous",
-       "why": "vous goes with vous."
+       "why": "vous goes with vous.",
+       "en": "Do you get dressed in the bedroom? (polite)"
       },
       {
        "q": "Les enfants ___ couchent à huit heures.",
        "x": "se",
-       "why": "les enfants is ils, so se."
+       "why": "les enfants is ils, so se.",
+       "en": "The children go to bed at eight."
       },
       {
        "q": "Je ne ___ lève pas tôt.",
        "x": "me",
-       "why": "ne + me + verb + pas."
+       "why": "ne + me + verb + pas.",
+       "en": "I don't get up early."
       },
       {
        "q": "On ___ promène le dimanche.",
        "x": "se",
-       "why": "on takes the il form, so se."
+       "why": "on takes the il form, so se.",
+       "en": "We go for a walk on Sundays."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Spot the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I get dressed.",
@@ -359,37 +368,37 @@
        "why": "me becomes m' before a silent h."
       },
       {
-       "q": "He wakes up.",
+       "q": "What is true?",
+       "x": "Ils ne se couchent pas tôt.",
        "options": [
-        "Il se réveille.",
-        "Il se réveilles.",
-        "Il me réveille.",
-        "Il s'réveille."
+        "They don't go to bed early.",
+        "They don't get up early.",
+        "They go to bed early."
        ],
        "answer": 0,
-       "why": "il goes with se, and the verb ends in -e."
+       "why": "se coucher = to go to bed."
       },
       {
-       "q": "You go for a walk. (to a friend)",
+       "q": "What comes second?",
+       "x": "D'abord je me lave, ensuite je m'habille.",
        "options": [
-        "Tu se promènes.",
-        "Tu me promènes.",
-        "Tu promènes te.",
-        "Tu te promènes."
+        "getting dressed",
+        "washing",
+        "getting up"
        ],
-       "answer": 3,
-       "why": "tu goes with te, before the verb."
+       "answer": 0,
+       "why": "ensuite = next; je m'habille = I get dressed."
       },
       {
-       "q": "We rest.",
+       "q": "What does she want to do?",
+       "x": "Elle veut se promener.",
        "options": [
-        "Nous reposons.",
-        "Nous nous reposons.",
-        "Nous se reposons.",
-        "Nous me reposons."
+        "have a rest",
+        "go for a walk",
+        "go to bed"
        ],
        "answer": 1,
-       "why": "nous nous reposons = we rest."
+       "why": "se promener = to go for a walk."
       },
       {
        "q": "She does not go to bed early.",
@@ -453,6 +462,9 @@
         "je",
         "me",
         "lave"
+       ],
+       "alts": [
+        "Je me lève d'abord, puis je me lave."
        ]
       },
       {
@@ -464,6 +476,9 @@
         "nous",
         "nous",
         "promenons"
+       ],
+       "alts": [
+        "Nous nous promenons le soir."
        ]
       },
       {
@@ -488,7 +503,39 @@
         "habillez",
         "le",
         "matin"
+       ],
+       "alts": [
+        "Le matin vous vous habillez ?"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe your morning and your evening.",
+       "checks": [
+        {
+         "label": "At least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "Two verbs with me",
+         "type": "regex",
+         "pattern": "\\bm(e |['’])[\\s\\S]*\\bm(e |['’])",
+         "flags": "i"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "heure|matin|soir|midi|minuit|\\d ?h",
+         "flags": "i"
+        }
+       ],
+       "model": "Je me lève à sept heures. D'abord je me lave, ensuite je m'habille. Le soir, je me promène et je me couche à onze heures."
       }
      ]
     }
@@ -744,42 +791,50 @@
       {
        "q": "Je ___ (finir) mon travail à cinq heures.",
        "x": "finis",
-       "why": "finir: je finis."
+       "why": "finir: je finis.",
+       "en": "I finish my work at five."
       },
       {
        "q": "Nous ___ (choisir) un gâteau.",
        "x": "choisissons",
-       "why": "The plural has -iss-: choisissons."
+       "why": "The plural has -iss-: choisissons.",
+       "en": "We are choosing a cake."
       },
       {
        "q": "Il ___ (partir) à huit heures.",
        "x": "part",
-       "why": "partir: il part."
+       "why": "partir: il part.",
+       "en": "He leaves at eight."
       },
       {
        "q": "Vous ___ (dormir) bien ?",
        "x": "dormez",
-       "why": "vous goes with -ez."
+       "why": "vous goes with -ez.",
+       "en": "Do you sleep well? (polite)"
       },
       {
        "q": "Les voisins ___ (sortir) le soir.",
        "x": "sortent",
-       "why": "ils and elles take -ent."
+       "why": "ils and elles take -ent.",
+       "en": "The neighbours go out in the evening."
       },
       {
        "q": "J'___ (attendre) le tram.",
        "x": "attends",
-       "why": "attendre: j'attends."
+       "why": "attendre: j'attends.",
+       "en": "I'm waiting for the tram."
       },
       {
        "q": "Ils ___ (répondre) à Nina.",
        "x": "répondent",
-       "why": "répondre: ils répondent."
+       "why": "répondre: ils répondent.",
+       "en": "They answer Nina."
       },
       {
        "q": "Elle ___ (entendre) la musique.",
        "x": "entend",
-       "why": "entendre: elle entend."
+       "why": "entendre: elle entend.",
+       "en": "She hears the music."
       }
      ]
     },
@@ -881,7 +936,7 @@
     },
     {
      "kind": "choose",
-     "title": "Which form?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "You do the cooking. (to several people)",
@@ -895,15 +950,15 @@
        "why": "vous faites is irregular."
       },
       {
-       "q": "He sleeps in the afternoon.",
+       "q": "When does she sleep?",
+       "x": "Elle travaille la nuit et elle dort l'après-midi.",
        "options": [
-        "Il dort l'après-midi.",
-        "Il dormit l'après-midi.",
-        "Il dors l'après-midi.",
-        "Il dorme l'après-midi."
+        "in the afternoon",
+        "at night",
+        "in the morning"
        ],
        "answer": 0,
-       "why": "dormir: il dort."
+       "why": "l'après-midi = in the afternoon."
       },
       {
        "q": "I wait for Samia.",
@@ -928,26 +983,50 @@
        "why": "répondre is followed by à."
       },
       {
-       "q": "You're going out tonight. (to a friend)",
+       "q": "Who leaves later?",
+       "x": "Samia part à huit heures, mais Théo part à midi.",
        "options": [
-        "Tu sorts ce soir.",
-        "Tu sort ce soir.",
-        "Tu sortes ce soir.",
-        "Tu sortis ce soir."
-       ],
-       "answer": 0,
-       "why": "sortir: tu sors."
-      },
-      {
-       "q": "We choose a table.",
-       "options": [
-        "Nous choisons une table.",
-        "Nous choisissons une table.",
-        "Nous choisisons une table.",
-        "Nous choisissent une table."
+        "Samia",
+        "Théo",
+        "They leave together."
        ],
        "answer": 1,
-       "why": "choisir: nous choisissons."
+       "why": "midi = noon."
+      },
+      {
+       "q": "What are they doing now?",
+       "x": "Nous choisissons une carte postale pour Claire.",
+       "options": [
+        "writing a postcard",
+        "reading a postcard",
+        "choosing a postcard"
+       ],
+       "answer": 2,
+       "why": "choisir = to choose."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What do you do in your free time? Use faire and one other verb from this lesson.",
+       "checks": [
+        {
+         "label": "faire",
+         "type": "regex",
+         "pattern": "\\b(fais|faisons|fait|faire)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "One other verb",
+         "type": "regex",
+         "pattern": "\\b(lis|lit|lisons|lire|sors|sort|sortons|sortir|vois|voyons|voir|dors|dormons|dormir|[ée]cris|[ée]crivons|[ée]crire|finis|pars|partons|choisis|attends|r[ée]ponds)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Le soir, je fais la cuisine. Le dimanche, je sors et je vois mes amis."
       }
      ]
     }
@@ -1225,42 +1304,50 @@
       {
        "q": "Je ___ finir mon travail. (devoir)",
        "x": "dois",
-       "why": "je dois."
+       "why": "je dois.",
+       "en": "I have to finish my work."
       },
       {
        "q": "Vous ___ répondre à la lettre. (devoir)",
        "x": "devez",
-       "why": "vous devez."
+       "why": "vous devez.",
+       "en": "You have to answer the letter. (polite)"
       },
       {
        "q": "Il ___ dormir la nuit. (general rule)",
        "x": "faut",
-       "why": "il faut + infinitive."
+       "why": "il faut + infinitive.",
+       "en": "You have to sleep at night. (a general rule)"
       },
       {
        "q": "Nous ___ partir avant midi. (devoir)",
        "x": "devons",
-       "why": "nous devons."
+       "why": "nous devons.",
+       "en": "We have to leave before noon."
       },
       {
-       "q": "Il ne mange ___ le matin. (never)",
+       "q": "Il ne mange ___ le matin.",
        "x": "jamais",
-       "why": "ne ... jamais = never."
+       "why": "ne ... jamais = never.",
+       "en": "He never eats in the morning."
       },
       {
-       "q": "Elle ne travaille ___ la nuit. (no longer)",
+       "q": "Elle ne travaille ___ la nuit.",
        "x": "plus",
-       "why": "ne ... plus = no longer."
+       "why": "ne ... plus = no longer.",
+       "en": "She no longer works at night."
       },
       {
        "q": "Nous mangeons ensemble tous les ___.",
        "x": "jours",
-       "why": "tous les jours = every day."
+       "why": "tous les jours = every day.",
+       "en": "We eat together every day."
       },
       {
-       "q": "Il est ___ en retard. (always)",
+       "q": "Il est ___ en retard.",
        "x": "toujours",
-       "why": "toujours = always."
+       "why": "toujours = always.",
+       "en": "He is always late."
       }
      ]
     },
@@ -1315,6 +1402,9 @@
         "plus",
         "la",
         "nuit"
+       ],
+       "alts": [
+        "La nuit il ne dort plus."
        ]
       },
       {
@@ -1347,7 +1437,7 @@
     },
     {
      "kind": "choose",
-     "title": "Place the word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I never get up early.",
@@ -1383,37 +1473,616 @@
        "why": "parfois goes after the verb."
       },
       {
-       "q": "We have to wait.",
+       "q": "What is true?",
+       "x": "Il ne travaille plus à l'hôpital.",
        "options": [
-        "Nous devez attendre.",
-        "Nous devons attendre.",
-        "Nous dois attendre.",
-        "Nous doivent attendre."
+        "He worked there before.",
+        "He works there now.",
+        "He never worked there."
        ],
-       "answer": 1,
-       "why": "nous devons."
+       "answer": 0,
+       "why": "ne ... plus = no longer."
       },
       {
-       "q": "He answers nothing.",
+       "q": "What does she see?",
+       "x": "Elle regarde par la fenêtre, mais elle ne voit rien.",
        "options": [
-        "Il ne répond pas rien.",
-        "Il répond ne rien.",
-        "Il rien répond.",
-        "Il ne répond rien."
+        "everything",
+        "a light",
+        "nothing"
        ],
-       "answer": 3,
-       "why": "ne + verb + rien, with no pas."
+       "answer": 2,
+       "why": "ne ... rien = nothing."
       },
       {
-       "q": "Every day at noon.",
+       "q": "What happens first?",
+       "x": "Je dois attendre le facteur avant de partir.",
        "options": [
-        "Tout les jours à midi.",
-        "Tous les jours à midi.",
-        "Toute les jours à midi.",
-        "Tous le jour à midi."
+        "I leave.",
+        "The postman comes.",
+        "I write a letter."
        ],
        "answer": 1,
-       "why": "tous les jours = every day."
+       "why": "avant de partir = before leaving."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write something you have to do every day, something you often do and something you never do.",
+       "checks": [
+        {
+         "label": "Have to",
+         "type": "regex",
+         "pattern": "\\bdois\\b|il faut",
+         "flags": "i"
+        },
+        {
+         "label": "How often",
+         "type": "regex",
+         "pattern": "souvent|toujours|parfois|tous les jours|chaque|d['’]habitude",
+         "flags": "i"
+        },
+        {
+         "label": "Never",
+         "type": "regex",
+         "pattern": "jamais",
+         "flags": "i"
+        }
+       ],
+       "model": "Je dois partir à huit heures tous les jours. Le soir, je lis souvent. Je ne travaille jamais le dimanche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-07-l4",
+   "title": "Ill, and at the chemist's",
+   "canDo": "say what hurts, and talk to a doctor or a chemist",
+   "intro": "Say what hurts, how you feel and what you need. The formula is avoir mal à + the part of the body.",
+   "words": [
+    {
+     "x": "avoir mal à",
+     "en": "to have a pain in"
+    },
+    {
+     "x": "la tête",
+     "en": "the head"
+    },
+    {
+     "x": "la gorge",
+     "en": "the throat"
+    },
+    {
+     "x": "le ventre",
+     "en": "the stomach"
+    },
+    {
+     "x": "le dos",
+     "en": "the back"
+    },
+    {
+     "x": "une jambe",
+     "en": "a leg"
+    },
+    {
+     "x": "malade",
+     "en": "ill"
+    },
+    {
+     "x": "la fièvre",
+     "en": "fever"
+    },
+    {
+     "x": "un rhume",
+     "en": "a cold"
+    },
+    {
+     "x": "tousser",
+     "en": "to cough"
+    },
+    {
+     "x": "une pharmacie",
+     "en": "a chemist's"
+    },
+    {
+     "x": "un médicament",
+     "en": "a medicine"
+    },
+    {
+     "x": "une ordonnance",
+     "en": "a prescription"
+    },
+    {
+     "x": "un rendez-vous",
+     "en": "an appointment"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "What hurts"
+    },
+    {
+     "t": "p",
+     "html": "<b>avoir mal à + le, la, l', les + part of the body</b>. <i>à + le</i> is <b>au</b>, and <i>à + les</i> is <b>aux</b>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "French",
+      "English"
+     ],
+     "rows": [
+      [
+       "J'ai mal à la tête.",
+       "I have a headache."
+      ],
+      [
+       "J'ai mal à la gorge.",
+       "I have a sore throat."
+      ],
+      [
+       "J'ai mal au ventre.",
+       "I have a stomach ache."
+      ],
+      [
+       "Il a mal au dos.",
+       "His back hurts."
+      ],
+      [
+       "Elle a mal aux jambes.",
+       "Her legs hurt."
+      ],
+      [
+       "Où est-ce que vous avez mal ?",
+       "Where does it hurt?"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "h",
+     "text": "How you feel"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ça ne va pas</i>: I don't feel well",
+      "<i>Je suis malade</i>: I'm ill",
+      "<i>J'ai de la fièvre</i>: I have a fever",
+      "<i>J'ai un rhume</i>: I have a cold",
+      "<i>Je tousse</i>: I have a cough",
+      "<i>Ça va mieux</i>: I feel better"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Samia a mal au dos, elle doit se reposer.",
+       "en": "Samia has a bad back, she has to rest."
+      },
+      {
+       "x": "Je tousse et j'ai de la fièvre.",
+       "en": "I have a cough and a fever."
+      },
+      {
+       "x": "Théo est malade, il reste à la maison.",
+       "en": "Théo is ill, he is staying at home."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "At the doctor's and at the chemist's"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Je voudrais un rendez-vous</i>: I'd like an appointment",
+      "<i>Vous avez quelque chose pour la gorge ?</i>: Do you have something for a sore throat?",
+      "<i>Il faut une ordonnance</i>: You need a prescription",
+      "<i>Prenez ce médicament trois fois par jour</i>: Take this medicine three times a day",
+      "<i>Vous devez vous reposer</i>: You have to rest",
+      "<i>Soigne-toi bien</i>: Get well soon (to a friend)"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In France a green cross shows a <i>pharmacie</i>. In an emergency, phone <b>15</b> for a doctor, or <b>112</b>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Il y a une pharmacie près d'ici ?",
+       "en": "Is there a chemist's near here?"
+      },
+      {
+       "x": "Prenez ce médicament avant de manger.",
+       "en": "Take this medicine before eating."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>Ma tête a mal</i> is wrong. Say <i>J'ai mal à la tête</i>. <i>J'ai une fièvre</i> is wrong. Say <i>J'ai de la fièvre</i>."
+    }
+   ],
+   "rules": [
+    "my head hurts: j'ai mal à la tête",
+    "au ventre, à la gorge, aux jambes",
+    "I have a fever, a cold: j'ai de la fièvre, j'ai un rhume",
+    "something for: quelque chose pour",
+    "I'd like an appointment: je voudrais un rendez-vous"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "la tête",
+       "en": "the head"
+      },
+      {
+       "x": "la gorge",
+       "en": "the throat"
+      },
+      {
+       "x": "le ventre",
+       "en": "the stomach"
+      },
+      {
+       "x": "le dos",
+       "en": "the back"
+      },
+      {
+       "x": "une jambe",
+       "en": "a leg"
+      },
+      {
+       "x": "un médicament",
+       "en": "a medicine"
+      },
+      {
+       "x": "une ordonnance",
+       "en": "a prescription"
+      },
+      {
+       "x": "tousser",
+       "en": "to cough"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What is wrong?",
+       "x": "J'ai mal à la gorge et je tousse.",
+       "options": [
+        "a headache and a cough",
+        "a sore throat and a cough",
+        "a sore throat and a fever"
+       ],
+       "answer": 1,
+       "why": "la gorge = the throat; je tousse = I cough."
+      },
+      {
+       "q": "You have a stomach ache. What do you say?",
+       "options": [
+        "J'ai mal à ventre.",
+        "Mon ventre a mal.",
+        "J'ai mal au ventre."
+       ],
+       "answer": 2,
+       "why": "à + le = au."
+      },
+      {
+       "q": "How many times a day?",
+       "x": "Prenez ce médicament le matin et le soir.",
+       "options": [
+        "once",
+        "three times",
+        "twice"
+       ],
+       "answer": 2,
+       "why": "le matin = in the morning; le soir = in the evening."
+      },
+      {
+       "q": "Can you buy this medicine without a doctor?",
+       "x": "Il faut une ordonnance pour ce médicament.",
+       "options": [
+        "Yes",
+        "No",
+        "Not said"
+       ],
+       "answer": 1,
+       "why": "une ordonnance = a prescription."
+      },
+      {
+       "q": "You want to see a doctor. What do you say?",
+       "options": [
+        "Je voudrais un rendez-vous.",
+        "Je voudrais un aller simple.",
+        "Je voudrais l'addition."
+       ],
+       "answer": 0,
+       "why": "un rendez-vous = an appointment."
+      },
+      {
+       "q": "How is Théo?",
+       "x": "Théo n'a plus de fièvre, il va au lycée.",
+       "options": [
+        "better",
+        "worse",
+        "the same"
+       ],
+       "answer": 0,
+       "why": "ne ... plus = no longer."
+      },
+      {
+       "q": "A friend is ill. What do you say?",
+       "options": [
+        "Enchanté.",
+        "C'est trop cher.",
+        "Soigne-toi bien."
+       ],
+       "answer": 2,
+       "why": "soigne-toi bien = get well soon."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "J'ai mal ___ tête.",
+       "x": "à la",
+       "en": "I have a headache.",
+       "why": "la tête: à la."
+      },
+      {
+       "q": "Il a mal ___ dos.",
+       "x": "au",
+       "en": "His back hurts.",
+       "why": "à + le = au."
+      },
+      {
+       "q": "Elle a mal ___ jambes.",
+       "x": "aux",
+       "en": "Her legs hurt.",
+       "why": "à + les = aux."
+      },
+      {
+       "q": "J'ai ___ fièvre.",
+       "x": "de la",
+       "en": "I have a fever.",
+       "why": "de la fièvre, with no un or une."
+      },
+      {
+       "q": "Vous avez quelque chose ___ la gorge ?",
+       "x": "pour",
+       "en": "Do you have something for a sore throat?",
+       "why": "pour = for."
+      },
+      {
+       "q": "Je suis ___, je reste à la maison.",
+       "x": "malade",
+       "en": "I am ill, I am staying at home.",
+       "why": "malade = ill."
+      },
+      {
+       "q": "Prenez ce ___ deux fois par jour.",
+       "x": "médicament",
+       "en": "Take this medicine twice a day.",
+       "why": "un médicament = a medicine."
+      },
+      {
+       "q": "Je voudrais un ___ avec le médecin.",
+       "x": "rendez-vous",
+       "en": "I'd like an appointment with the doctor.",
+       "why": "un rendez-vous = an appointment.",
+       "alts": [
+        "rendez vous"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I have a headache.",
+       "x": "J'ai mal à la tête.",
+       "why": "avoir mal à + la tête.",
+       "alts": [
+        "Ma tête me fait mal."
+       ]
+      },
+      {
+       "en": "My back hurts.",
+       "x": "J'ai mal au dos.",
+       "why": "à + le = au.",
+       "alts": [
+        "Mon dos me fait mal.",
+        "Le dos me fait mal."
+       ]
+      },
+      {
+       "en": "I have a fever.",
+       "x": "J'ai de la fièvre.",
+       "why": "de la fièvre, with no un or une."
+      },
+      {
+       "en": "She has a cold.",
+       "x": "Elle a un rhume.",
+       "why": "un rhume = a cold.",
+       "alts": [
+        "Elle est enrhumée."
+       ]
+      },
+      {
+       "en": "Where is the chemist's?",
+       "x": "Où est la pharmacie ?",
+       "why": "une pharmacie = a chemist's.",
+       "alts": [
+        "La pharmacie est où ?",
+        "Où se trouve la pharmacie ?"
+       ]
+      },
+      {
+       "en": "Do you have something for a sore throat? (polite)",
+       "x": "Vous avez quelque chose pour la gorge ?",
+       "why": "pour la gorge = for the throat.",
+       "alts": [
+        "Avez-vous quelque chose pour la gorge ?",
+        "Est-ce que vous avez quelque chose pour la gorge ?",
+        "Vous avez quelque chose pour le mal de gorge ?",
+        "Vous avez quelque chose contre le mal de gorge ?",
+        "Avez-vous quelque chose pour le mal de gorge ?",
+        "Avez-vous quelque chose contre le mal de gorge ?"
+       ]
+      },
+      {
+       "en": "I'd like an appointment for tomorrow.",
+       "x": "Je voudrais un rendez-vous pour demain.",
+       "why": "pour demain = for tomorrow.",
+       "alts": [
+        "Je voudrais un rendez-vous demain.",
+        "J'aimerais un rendez-vous pour demain.",
+        "Je voudrais prendre rendez-vous pour demain.",
+        "Je voudrais avoir un rendez-vous pour demain."
+       ]
+      },
+      {
+       "en": "You have to rest. (polite)",
+       "x": "Vous devez vous reposer.",
+       "why": "se reposer with vous: vous reposer.",
+       "alts": [
+        "Il faut vous reposer."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "I have a sore throat and a cough.",
+       "x": "J'ai mal à la gorge et je tousse.",
+       "chips": [
+        "j'ai",
+        "mal",
+        "à",
+        "la",
+        "gorge",
+        "et",
+        "je",
+        "tousse"
+       ],
+       "alts": [
+        "Je tousse et j'ai mal à la gorge."
+       ]
+      },
+      {
+       "en": "She can't work today.",
+       "x": "Elle ne peut pas travailler aujourd'hui.",
+       "chips": [
+        "elle",
+        "ne",
+        "peut",
+        "pas",
+        "travailler",
+        "aujourd'hui"
+       ],
+       "alts": [
+        "Aujourd'hui elle ne peut pas travailler."
+       ]
+      },
+      {
+       "en": "You have to take this medicine.",
+       "x": "Vous devez prendre ce médicament.",
+       "chips": [
+        "vous",
+        "devez",
+        "prendre",
+        "ce",
+        "médicament"
+       ]
+      },
+      {
+       "en": "He is no longer ill.",
+       "x": "Il n'est plus malade.",
+       "chips": [
+        "il",
+        "n'est",
+        "plus",
+        "malade"
+       ]
+      },
+      {
+       "en": "Is there a chemist's near the station?",
+       "x": "Il y a une pharmacie près de la gare ?",
+       "chips": [
+        "il",
+        "y",
+        "a",
+        "une",
+        "pharmacie",
+        "près",
+        "de",
+        "la",
+        "gare"
+       ]
+      },
+      {
+       "en": "They have a stomach ache.",
+       "x": "Ils ont mal au ventre.",
+       "chips": [
+        "ils",
+        "ont",
+        "mal",
+        "au",
+        "ventre"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "How are you today? Does anything hurt? Write what you do when you have a cold.",
+       "checks": [
+        {
+         "label": "How you are",
+         "type": "regex",
+         "pattern": "\\bmal\\b|malade|[çc]a (ne )?va|fi[èe]vre|rhume|je vais bien",
+         "flags": "i"
+        },
+        {
+         "label": "What you do",
+         "type": "regex",
+         "pattern": "je (dois|me |prends|reste|bois|dors|vais|lis|mange|travaille|ne )|il faut",
+         "flags": "i"
+        }
+       ],
+       "model": "Aujourd'hui, ça va bien, mais j'ai un peu mal au dos. Quand j'ai un rhume, je bois du thé et je me repose."
       }
      ]
     }
@@ -2215,10 +2884,11 @@
   },
   {
    "kind": "gap",
-   "q": "Elle ___ couche à minuit.",
+   "q": "Théo ___ couche à onze heures.",
    "x": "se",
-   "why": "elle takes se.",
-   "lesson": "a1-07-l1"
+   "why": "Théo is il, which takes se.",
+   "lesson": "a1-07-l1",
+   "en": "Théo goes to bed at eleven."
   },
   {
    "kind": "choose",
@@ -2235,18 +2905,17 @@
   },
   {
    "kind": "order",
-   "en": "First I get up, then I wash.",
-   "x": "D'abord je me lève, puis je me lave.",
+   "en": "First I wash, then I get dressed.",
+   "x": "D'abord je me lave, puis je m'habille.",
    "lesson": "a1-07-l1",
    "chips": [
     "d'abord",
     "je",
     "me",
-    "lève,",
+    "lave,",
     "puis",
     "je",
-    "me",
-    "lave"
+    "m'habille"
    ]
   },
   {
@@ -2254,16 +2923,17 @@
    "q": "Nous ___ (finir) à cinq heures.",
    "x": "finissons",
    "why": "finir takes -iss- in the plural.",
-   "lesson": "a1-07-l2"
+   "lesson": "a1-07-l2",
+   "en": "We finish at five."
   },
   {
    "kind": "type",
-   "en": "He leaves at eight.",
-   "x": "Il part à huit heures.",
+   "en": "She leaves at nine.",
+   "x": "Elle part à neuf heures.",
    "alts": [
-    "Il part à 8 heures."
+    "Elle part à 9 heures."
    ],
-   "why": "partir: il part.",
+   "why": "partir: elle part.",
    "lesson": "a1-07-l2"
   },
   {
@@ -2284,7 +2954,8 @@
    "q": "Ils ___ (répondre) à la lettre.",
    "x": "répondent",
    "why": "répondre: ils répondent, with à before the thing.",
-   "lesson": "a1-07-l2"
+   "lesson": "a1-07-l2",
+   "en": "They answer the letter."
   },
   {
    "kind": "type",
@@ -2308,10 +2979,11 @@
   },
   {
    "kind": "gap",
-   "q": "Il ___ partir avant huit heures. (general rule)",
+   "q": "Il ___ fermer la porte. (general rule)",
    "x": "faut",
    "why": "il faut + infinitive.",
-   "lesson": "a1-07-l3"
+   "lesson": "a1-07-l3",
+   "en": "You have to close the door. (a general rule)"
   },
   {
    "kind": "type",
@@ -2361,11 +3033,12 @@
    "lesson": "a1-07-l3"
   },
   {
-   "q": "Elle ne travaille ___ la nuit. (no longer)",
+   "q": "Nous n'habitons ___ ici.",
    "x": "plus",
    "why": "ne ... plus = no longer.",
    "kind": "gap",
-   "lesson": "a1-07-l3"
+   "lesson": "a1-07-l3",
+   "en": "We no longer live here."
   },
   {
    "kind": "choose",
@@ -2379,6 +3052,50 @@
    "answer": 2,
    "why": "tous les jours: both words in the plural; chaque is singular.",
    "lesson": "a1-07-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "Your legs hurt. What do you say?",
+   "options": [
+    "J'ai mal aux jambes.",
+    "J'ai mal à jambes.",
+    "J'ai mal au jambes."
+   ],
+   "answer": 0,
+   "why": "à + les = aux.",
+   "lesson": "a1-07-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Elle a ___ à la gorge.",
+   "en": "She has a sore throat.",
+   "x": "mal",
+   "why": "avoir mal à = to have a pain in.",
+   "lesson": "a1-07-l4"
+  },
+  {
+   "kind": "type",
+   "en": "I'd like an appointment, please.",
+   "x": "Je voudrais un rendez-vous, s'il vous plaît.",
+   "alts": [
+    "J'aimerais un rendez-vous, s'il vous plaît.",
+    "Je voudrais prendre rendez-vous, s'il vous plaît."
+   ],
+   "why": "un rendez-vous = an appointment.",
+   "lesson": "a1-07-l4"
+  },
+  {
+   "kind": "choose",
+   "q": "What does the doctor say?",
+   "x": "Vous avez de la fièvre, vous devez rester à la maison.",
+   "options": [
+    "You have to stay at home.",
+    "You have to see a doctor.",
+    "You can go to work."
+   ],
+   "answer": 0,
+   "why": "devez rester = have to stay.",
+   "lesson": "a1-07-l4"
   }
  ]
 }

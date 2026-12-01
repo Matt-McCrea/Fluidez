@@ -219,3 +219,94 @@ button.voice-btn { inline-size:44px; block-size:44px; min-height:44px; }
 }
 .abc-dots[hidden], .g-clock[hidden], .abc-fb[hidden], .abc-toast[hidden] { display:none; }
 .arc-place-band { font-size:4rem; font-weight:800; line-height:1.1; margin:6px 0 8px; color:var(--go); }
+
+/* ---- round 2 of the panel ---- */
+/* nothing smaller than 12, 13 for Arabic with its marks: the foreign word is the part worth learning */
+.arc-en, .arc-bands, .arc-tile .arc-bands, .arc-pb-k, .arc-soon, .cv-who, .cv-note, .arc-vchip-en, .arc-vchip small, .arc-tchip, .g-fb-label, .g-band, .g-badge, .tr, .sp-tr, .cv-tr, .arc-fig-k, .arc-fig-n, .arc-ct-h, .arc-ct-sub, .arc-jugar-s, .arc-prow-s, .arc-irr-en, .arc-spot-why { font-size:max(.8rem, 12.5px); }
+.bi-ga, .bi-x { font-size:max(.78em, 12.5px); }
+.bi-ga .ar, .arc-en .ar, .arc-tile .ar { font-size:max(1.1em, 15px); line-height:1.5; }
+.arc-jugar-k .bi-ga { font-size:max(.66em, 14px); }
+.arc-jugar-k .bi-ga .ar { font-size:max(1.1em, 17px); }
+.arc-group { font-size:max(.9rem, 14px); }
+.arc-chip { font-size:max(.9rem, 13.5px); }
+/* the drawn speaker */
+.spk-i { width:1.25em; height:1.25em; display:block; margin:auto; }
+.spk, .g-speaker, .abc-spk, .abc-hear, .speak-btn { color:var(--go); display:inline-flex; align-items:center; justify-content:center; }
+.spk[hidden], .speak-btn[hidden] { display:none; }
+.g-speaker .spk-i, .spk.big .spk-i, .abc-hear .spk-i { width:1.5em; height:1.5em; }
+/* conversation: the speaker stands on the name line, in a column of its own */
+.cv-bubble { padding:6px 10px 10px 14px; min-width:60%; }
+.cv-who { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:44px; margin:0; text-transform:none; letter-spacing:0; }
+.cv-bubble .cv-spk { position:static; min-width:44px; min-height:44px; margin:0; flex:none; }
+/* the English of a question at the very start */
+.g-sub-en { color:var(--muted); font-size:1rem; line-height:1.4; }
+/* right is green in every app */
+.g-correct.is-right { background:color-mix(in srgb, var(--good) 11%, var(--panel)); border-color:color-mix(in srgb, var(--good) 45%, var(--panel)); border-left-color:var(--good); }
+/* settings: a switch */
+.arc-switch small { margin-left:auto; }
+.arc-sw { flex:none; width:44px; height:26px; border-radius:13px; border:2px solid var(--muted); position:relative; background:transparent; }
+.arc-sw::after { content:''; position:absolute; top:3px; left:3px; width:16px; height:16px; border-radius:50%; background:var(--muted); transition:transform .15s; }
+[aria-checked="true"] > .arc-sw { background:var(--go); border-color:var(--go); }
+[aria-checked="true"] > .arc-sw::after { background:var(--go-ink); transform:translateX(18px); }
+/* the dots of the topic chips */
+.arc-key { display:flex; flex-wrap:wrap; gap:4px 14px; margin:8px 0 0; font-size:.85rem; color:var(--muted); }
+.arc-key-i { display:inline-flex; align-items:center; gap:6px; }
+.arc-key-i[data-s="dominado"] .arc-tdot { background:var(--good); }
+.arc-key-i[data-s="casi"] .arc-tdot { background:var(--warn, #c98a00); }
+.arc-key-i[data-s="aprender"] .arc-tdot { background:var(--bad); }
+.arc-key-i[data-s="sin"] .arc-tdot, .arc-tchip[data-s="sin"] .arc-tdot { background:transparent; border:1.5px solid var(--muted); }
+.arc-check-sum { margin:4px 0 12px; font-size:1.1rem; font-weight:700; }
+/* room between things */
+.arc-chips + .arc-wtbtn, .arc-picks + .arc-wtbtn { margin-top:14px; }
+.arc-wtbtn + .arc-wtbtn { margin-top:8px; }
+.arc-fine { margin-top:14px; }
+/* plain words never stand on the pattern */
+.arc-sub, .sp-help, .hoy-p, .arc-key, .hoy-kind { background-color:var(--bg); border-radius:8px; }
+.arc-tile .arc-sub, .arc-check .arc-sub, .arc-prow .arc-sub { background:none; }
+.g-over-back { font-weight:600; color:var(--text); }
+.g-over-new.is-right { text-align:center; }
+.g-over-new.is-right span { color:var(--muted); }
+/* reading the Latin letters (Talk) */
+.sp-how { margin:0 0 10px; padding:0 14px; border:1px solid var(--border); border-radius:var(--radius, 12px); background:var(--panel); }
+.sp-how summary { min-height:48px; display:flex; align-items:center; font-weight:650; cursor:pointer; }
+.sp-how-r { display:flex; gap:12px; padding:6px 0; border-top:1px solid var(--border); line-height:1.4; }
+.sp-how-r b { flex:0 0 6.5em; }
+.sp-how-r:last-child { padding-bottom:12px; }
+/* letters all met: what next */
+.abc-open .arc-btn { margin:6px 6px 0 0; }
+/* level test on a short screen: nothing under the dock */
+.arc-place .g-options { padding-bottom:8px; }
+@media (max-height:640px) {
+  .arc-place .arc-sub { margin:0; }
+  .arc-place .g-prompt { margin:8px 0; font-size:1.15rem; }
+  .arc-place .g-opt { min-height:44px; padding:8px 12px; }
+  .arc-place .g-options { gap:7px; }
+  .arc-place .arc-dock { flex-direction:row; align-items:center; min-height:58px; padding:6px 12px; }
+  .arc-place .arc-dock .arc-wtbtn { flex:1 1 40%; width:auto; min-height:44px; font-size:.95rem; }
+  .arc-place .arc-dock .arc-skip { flex:1 1 60%; margin:0; font-size:.85rem; min-height:44px; }
+  .arc-place .arc-stats-top h2 { font-size:1.05rem; margin:0; }
+  /* the word test with the keyboard up: accent keys and the answer stay above Check */
+  .arc-wt .arc-dock { flex-direction:row; min-height:58px; padding:6px 12px; }
+  .arc-wt .arc-dock .arc-btn, .arc-wt .arc-dock .arc-wtbtn { min-height:46px; }
+  .arc-wt .arc-wt-prompt { margin-top:4px; }
+  .arc-wt .accent-btn { min-height:40px; }
+  .arc-wt .arc-wt-rank { margin:0; }
+}
+h2:focus, h3:focus, .arc-brand:focus, .hoy-top b:focus, .g-over-eyebrow:focus, [tabindex="-1"]:focus { outline:none; }
+.arc .bi-ga, .arc-stats .bi-ga, .arc-tchip .bi-ga, .arc-chip .bi-ga, .arc-prow .bi-ga, .arc-group .bi-ga, .arc-grp .bi-ga { font-size:max(.8em, 12.5px); letter-spacing:0; text-transform:none; }
+.arc-jugar .arc-jugar-k .bi-ga { font-size:max(.66em, 14px); }
+.arc-prow-k { font-size:1rem; letter-spacing:0; text-transform:none; }
+.arc-prow-k .bi-en { font-size:inherit; letter-spacing:0; text-transform:none; }
+.arc-level, .arc-chipq, .g-name, .g-top .g-name { font-size:max(.82rem, 12.5px); }
+.arc-stats .arc-grp .bi-ga, .arc .arc-h .bi-ga { margin-left:.5em; }
+/* questions and answers start on one edge in every app, in the question's own letters */
+.g-shell .g-prompt.is-ru, .g-shell .g-prompt.is-ar { text-align:left; }
+.g-opt.has-ru, .g-opt.has-ar { align-items:flex-start; text-align:left; }
+.g-prompt.ru-big { text-align:center !important; }
+.g-opt.has-ru .ru, .g-opt.has-ru { font-family:inherit; font-weight:600; }
+/* where one small mark tells the answers apart */
+.g-options.k-harakat .g-opt .ar { font-size:32px; line-height:1.6; }
+.arc-place .arc-dock .arc-wt-idk { white-space:nowrap; }
+@media (max-height:600px) { .arc-place .g-options { display:grid; grid-template-columns:1fr 1fr; } }
+@media (max-height:480px) { .arc-wt > .arc-link { display:none; } }
+.g-shell .g-feedback .g-correct.is-right { background:color-mix(in srgb, var(--good) 11%, var(--panel)); border-color:color-mix(in srgb, var(--good) 45%, var(--panel)); border-left-color:var(--good); }

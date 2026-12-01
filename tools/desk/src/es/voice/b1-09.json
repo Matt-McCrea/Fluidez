@@ -1897,7 +1897,7 @@
    {
     "t": "model",
     "title": "Booking a room",
-    "html": "Hotel Miramar, buenos días.<br>Hola, buenos días. Llamaba para preguntar si tienen habitaciones libres para el fin de semana.<br>Sí, nos quedan dos tipos: una doble estándar y una doble con vistas al mar.<br>¿Y cuál me recomienda?<br>Yo diría que la de vistas al mar, porque el precio es casi el mismo y la diferencia vale la pena.<br>De acuerdo, entonces prefiero esa. ¿Qué precio tiene?<br>Ochenta euros la noche, desayuno incluido.<br>Perfecto, muchas gracias, me la quedo.<br>Estupendo. ¿Necesita algo más?<br>No, eso sería todo. Muchas gracias.<br>Con mucho gusto. Que tenga un buen día.<br>Igualmente, adiós."
+    "html": "Hotel Miramar, buenos días.<br>Hola, buenos días. Llamaba para preguntar si tienen habitaciones libres para el fin de semana.<br>Sí, nos quedan dos tipos: una doble estándar y una doble con vista al mar.<br>¿Y cuál me recomienda?<br>Yo diría que la de vista al mar, porque el precio es casi el mismo y la diferencia vale la pena.<br>De acuerdo, entonces prefiero esa. ¿Qué precio tiene?<br>Doscientos mil pesos la noche, desayuno incluido.<br>Perfecto, muchas gracias, me la quedo.<br>Listo. ¿Necesita algo más?<br>No, eso sería todo. Muchas gracias.<br>Con mucho gusto. Que tenga un buen día.<br>Igualmente, adiós."
    },
    {
     "t": "h",
@@ -3242,8 +3242,8 @@
     "en": "So anyway…"
    },
    {
-    "x": "¡Qué fuerte!",
-    "en": "Wow, that's something! (Spain)"
+    "x": "¡No te creo!",
+    "en": "No way! I don't believe you! (¡Qué fuerte! in Spain)"
    }
   ],
   "blocks": [
@@ -3262,7 +3262,7 @@
    {
     "t": "list",
     "items": [
-     "Listening: <i>¿Ah, sí?</i> (oh, really?), <i>no me digas</i> (you don't say), <i>¿en serio?</i> (seriously?), <i>ya, ya</i> (right, right), <i>claro</i> (of course), <i>tampoco me extraña</i> (I'm not surprised, either)",
+     "Listening: <i>¿Ah, sí?</i> (oh, really?), <i>no me digas</i> (you don't say), <i>¿en serio?</i> (seriously?), <i>claro, claro</i> (right, right), <i>tampoco me extraña</i> (I'm not surprised, either)",
      "Asking for more: <i>¿Y qué pasó?</i> (and what happened?), <i>¿y qué tal está?</i> (and how is he?), <i>¿y a qué se dedica ahora?</i> (and what does he do now?)",
      "Telling: <i>pues resulta que</i> (so it turns out that), <i>espera, que esto es lo mejor</i> (hang on, this is the best bit), <i>total, que</i> (so anyway)",
      "Interrupting: <i>perdón que te interrumpa</i> (sorry to interrupt you)"
@@ -3271,7 +3271,7 @@
    {
     "t": "model",
     "title": "a long conversation",
-    "html": "¿Sabes lo que me pasó ayer?<br>No, ¿qué?<br>Pues iba al trabajo y me encontré a Luis en el metro.<br>¿Luis? ¿El de la oficina de antes?<br>Ese. Hacía cuatro años que no lo veía.<br>No me digas. ¿Y qué tal está?<br>Pues resulta que lo dejó todo y se fue a Portugal.<br>¿Ah, sí? ¿Y a qué se dedica ahora?<br>Espera, que esto es lo mejor: monta bicicletas.<br>¿Bicicletas? No te creo.<br>Te lo juro. Y dice que gana menos pero que está muchísimo mejor.<br>Ya, ya. Bueno, tampoco me extraña, con el jefe que teníamos.<br>Eso mismo le dije yo."
+    "html": "¿Sabes lo que me pasó ayer?<br>No, ¿qué?<br>Pues iba al trabajo y me encontré a Luis en el metro.<br>¿Luis? ¿El de la oficina de antes?<br>Ese. Hacía cuatro años que no lo veía.<br>No me digas. ¿Y qué tal está?<br>Pues resulta que lo dejó todo y se fue a Portugal.<br>¿Ah, sí? ¿Y a qué se dedica ahora?<br>Espera, que esto es lo mejor: monta bicicletas.<br>¿Bicicletas? No te creo.<br>Te lo juro. Y dice que gana menos pero que está muchísimo mejor.<br>Claro, claro. Tampoco me extraña, con el jefe que teníamos.<br>Eso mismo le dije yo."
    },
    {
     "t": "h",
@@ -3302,7 +3302,7 @@
       "en": "Hang on, this is the best bit."
      },
      {
-      "x": "Ya, ya. Tampoco me extraña.",
+      "x": "Claro, claro. Tampoco me extraña.",
       "en": "Right, right. I'm not surprised, either."
      }
     ]
@@ -3372,7 +3372,7 @@
        "I don't know him, either"
       ],
       "answer": 0,
-      "x": "Ya, ya. Tampoco me extraña.",
+      "x": "Claro, claro. Tampoco me extraña.",
       "why": "Me extraña = it surprises me."
      }
     ]
@@ -3400,7 +3400,7 @@
      },
      {
       "en": "Right, right. I'm not surprised, either.",
-      "x": "Ya, ya. Tampoco me extraña."
+      "x": "Claro, claro. Tampoco me extraña."
      }
     ]
    },
@@ -3462,7 +3462,8 @@
          "¿en serio",
          "no me digas",
          "ya, ya",
-         "¿de verdad"
+         "¿de verdad",
+         "claro, claro"
         ],
         "label": "reactions: ¿Ah, sí? or No me digas"
        },
@@ -3483,7 +3484,7 @@
         "label": "one interruption: perdón que te interrumpa"
        }
       ],
-      "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Ya, ya. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
+      "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Claro, claro. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
      }
     ]
    },
@@ -3552,7 +3553,7 @@
       "I don't know him, either"
      ],
      "answer": 0,
-     "x": "Ya, ya. Tampoco me extraña.",
+     "x": "Claro, claro. Tampoco me extraña.",
      "why": "Me extraña = it surprises me."
     }
    ],
@@ -3600,7 +3601,8 @@
         "¿en serio",
         "no me digas",
         "ya, ya",
-        "¿de verdad"
+        "¿de verdad",
+        "claro, claro"
        ],
        "label": "reactions: ¿Ah, sí? or No me digas"
       },
@@ -3621,7 +3623,7 @@
        "label": "one interruption: perdón que te interrumpa"
       }
      ],
-     "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Ya, ya. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
+     "model": "¿Sabes lo que me pasó ayer? No, ¿qué? Iba para el trabajo y me encontré a Luis en el Transmilenio. ¿Luis? ¿El de la oficina de antes? Ese mismo. Hacía cuatro años que no lo veía. No me digas. ¿Y qué tal está? Pues resulta que lo dejó todo y se fue a Portugal. ¿Ah, sí? ¿Y a qué se dedica ahora? Espera, que esto es lo mejor: arregla bicicletas. ¿Bicicletas? ¿En serio? Te lo juro. Tiene un taller cerca del mar. Perdón que te interrumpa, pero ¿Luis no era contador? Sí, contador. Dice que gana menos, pero que está muchísimo mejor. Claro, claro. Tampoco me extraña, con el jefe que teníamos. Eso mismo le dije yo. ¿Y vino de vacaciones? No, vino a vender el apartamento. ¿Y entonces se va otra vez? El viernes. Total, que lo invité a almorzar el jueves. ¡Qué bien! ¿Puedo ir yo también? Claro, él preguntó por ti."
     }
    ],
    [

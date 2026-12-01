@@ -3,6 +3,29 @@
 (function () {
   'use strict';
   var PUNCT = /[.,;:!?¿¡"“”„«»()…؟،؛]/g;
+  /* the small words of each language, by kind. 'a verb': to be and to have */
+  var SMALL = {
+    fr: {
+      'a pronoun': 'je tu il elle on nous vous ils elles me te se moi toi lui leur eux y en',
+      'an article': 'le la les l un une des du au aux',
+      'a verb': 'suis es est sommes êtes sont étais était étions étiez étaient ai as a avons avez ont avais avait avions aviez avaient',
+      'a possessive': 'mon ma mes ton ta tes son sa ses notre nos votre vos leurs',
+      'a negative': 'ne pas jamais plus rien personne', 'this or that': 'ce cet cette ces ça cela', 'a question word': 'que quoi qui où quand comment combien pourquoi quel quelle quels quelles',
+      'a preposition': 'à de en dans sur sous chez pour par avec sans vers entre', 'a linking word': 'et ou mais car donc'
+    },
+    nl: {
+      'a pronoun': 'ik jij je hij zij ze wij we jullie u mij me jou hem haar het ons hen hun er',
+      'an article': 'de een', 'a verb': 'ben bent is zijn was waren heb hebt heeft hebben had hadden',
+      'a possessive': 'mijn jouw uw zijn onze', 'a negative': 'niet geen nooit niets niemand', 'this or that': 'dit dat deze die', 'a question word': 'wie wat waar wanneer hoe waarom welke welk',
+      'a preposition': 'in op aan bij uit van naar met zonder voor achter onder boven naast tussen tegen te om', 'a linking word': 'en of maar want dus'
+    },
+    ga: {
+      'a pronoun': 'mé tú sé sí muid sinn sibh siad é í iad thú mise tusa seisean sise muidne sibhse siadsan eisean ise iadsan',
+      'the article': 'an na', 'a verb': 'tá níl bhfuil nach bíonn bhí raibh beidh bheadh is ní ba',
+      'a possessive': 'mo do a ár bhur', 'this or that': 'seo sin siúd', 'a question word': 'cé cad céard cá cathain conas cén',
+      'a preposition': 'ag ar as chuig de do faoi i in idir le ó roimh thar trí um go', 'a linking word': 'agus nó ach mar má'
+    }
+  };
   Desk.lite = function (o) {
     var T = o.text, idx = null, base = '../../' + o.app + '/data/';
     function bareW(s) { return o.bare ? o.bare(s) : T.bare ? T.bare(s) : T.loose ? T.loose(s) : String(s).toLowerCase(); }
@@ -13,8 +36,16 @@
       if (r !== 'good' && r !== 'near' && acc.some(function (a) { return fold(a) === g; })) r = 'good';
       if (r !== 'good' && o.latin && /[a-z]/i.test(given)) { var lg = latin(given); if (acc.concat(it.tr || []).some(function (a) { return /[a-z]/i.test(a) && latin(a) === lg; })) r = 'good'; }
       if (r === 'good') return { ok: true, near: false, note: '' };
+      /* in a sentence too: a for à, ou for où, ferme for fermé is another word */
+      if (r === 'near' && o.code === 'fr') { var xw = otherWord(g, acc); if (xw) return { ok: false, near: false, note: 'Look at the accent: \u201C' + xw + '\u201D is another word.' }; }
       if (r === 'near') return { ok: true, near: true, note: (Desk.dot || String)((o.nearNote || 'Right, but look at the accents') + ': ' + String(acc.filter(function (a) { return looseAll(fold(a)) === looseAll(g); })[0] || acc[0])) };
       return { ok: false, near: false, note: '' };
+    }
+    function otherWord(g, acc) {
+      var a = g.split(/[\s']+/), hit = '';
+      var m = acc.map(function (x) { return fold(x).split(/[\s']+/); }).filter(function (b) { return b.length === a.length && b.every(function (w, i) { return bareW(w) === bareW(a[i]); }); });
+      if (!m.length || m.some(function (b) { return b.every(function (w, i) { return w === a[i] || T.check(a[i], [w]) !== 'wrong'; }); })) return '';
+      m[0].some(function (w, i) { if (w !== a[i] && T.check(a[i], [w]) === 'wrong') { hit = a[i]; return true; } return false; }); return hit;
     }
     /* a learner who does not have the script yet may type the sounds */
     function latin(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim(); }
@@ -42,7 +73,7 @@
           Object.keys(node).forEach(function (k) { walk(node[k], path.concat(k)); });
         })(v.f || { pres: v.pres, past: v.past, imp: v.imp, fut: v.fut }, []);
       });
-      (window[o.glob + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
+      (window[o.glob + '_WORDS'] || []).forEach(function (w) { var x = w[o.code], e = { x: x, en: w.en, word: w, r: w.r || 9999 }; idx.list.push(e); add(x, { e: e }); x.split(' ').length === 2 && add(x.split(' ')[1], { e: e }); ['pl', 'f', 'fem', 'mpl', 'fpl', 'gs', 'dim'].forEach(function (k) { if (typeof w[k] === 'string') add(w[k], { e: e, path: [k] }); }); });
       if (o.extra) o.extra(idx, add);
       return idx;
     }
@@ -101,7 +132,23 @@
         return (o.conj.tenses(e.verb, e) || []).map(function (t) { return { id: t.id, name: t.name, te: t.te, rows: t.rows.map(function (r) { return [r[0], clean(r[1])].concat(r.slice(2)); }).filter(function (r) { return r[1]; }) }; }).filter(function (t) { return t.rows.length; });
       }
     } : null;
-    return { code: o.code, conj: conj, name: o.name, dir: o.dir || 'ltr', bcp: o.bcp, practice: { url: '../../' + o.app + '/', name: o.appName, audio: { js: '../../' + o.app + '/data/' + (o.audioFile || 'word-audio.js'), glob: o.glob + (o.audioFile ? '_AUDIO' : '_WORD_AUDIO'), base: '../../' + o.app + '/', suffix: o.audioSuffix || '' } }, accents: o.accents || [], fold: fold, grade: grade, words: words, lookup: lookup, ready: load,
-      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : load().then(function () { return o.proof(t, idx, { fold: fold, bare: bareW, words: words }); }); } : null, proofNote: o.proofNote || '', levels: o.levels || null, base: o.base || null };
+    /* closed groups of small words: for hints, and for "Mine means the same" (another word of such a group never means the same) */
+    var KIND = Object.create(null); Object.keys(SMALL[o.code] || {}).forEach(function (k) { SMALL[o.code][k].split(' ').forEach(function (w) { w = fold(w); if (!KIND[w]) KIND[w] = k; }); });
+    function smallKind(w) { return KIND[fold(w)] || ''; }
+    function entries(w) { return idx ? (idx.form[bareW(fold(w))] || []).map(function (h) { return h.e; }) : []; }
+    var lex = {
+      known: function (w) { return !!idx && (!!smallKind(w) || entries(w).length > 0 || !!o.base && entries(o.base(w)).length > 0 || fold(w).split(/['-]/).every(function (z) { return z.length < 2 || smallKind(z) || entries(z).length > 0; })); },
+      isVerb: function (w) { var e = entries(w); return e.some(function (x) { return x.verb; }) && !e.some(function (x) { return x.word && x.word.pos !== 'v'; }); },
+      sameLemma: function (a, b) { var x = entries(a), y = entries(b); return x.some(function (e) { return y.indexOf(e) >= 0; }); }
+    };
+    if (SMALL[o.code]) { lex.smallKind = smallKind; lex.closed = function (w) { return !!smallKind(w); }; }
+    /* Irish: fear for féar is another word. The word given, where it is in the word list as it was typed. */
+    if (o.code === 'ga') lex.pairWord = function (given, forms) {
+      if (!idx) return ''; var ex = idx.exact || (idx.exact = idx.list.reduce(function (m, e) { if (e.word) m[fold(e.x)] = 1; return m; }, Object.create(null))), a = fold(given).split(' '), hit = '';
+      forms.some(function (x) { var b = fold(x).split(' '); if (b.length !== a.length || !b.every(function (w, i) { return bareW(w) === bareW(a[i]); })) return false; b.some(function (w, i) { if (w !== a[i] && ex[a[i]]) { hit = a[i]; return true; } return false; }); return true; });
+      return hit;
+    };
+    return Object.assign({ code: o.code, conj: conj, name: o.name, dir: o.dir || 'ltr', bcp: o.bcp, practice: { url: '../../' + o.app + '/', name: o.appName, audio: { js: '../../' + o.app + '/data/' + (o.audioFile || 'word-audio.js'), glob: o.glob + (o.audioFile ? '_AUDIO' : '_WORD_AUDIO'), base: '../../' + o.app + '/', suffix: o.audioSuffix || '' } }, accents: o.accents || [], fold: fold, grade: grade, words: words, lookup: lookup, ready: load,
+      proof: o.proof ? function (t) { return idx ? o.proof(t, idx, { fold: fold, bare: bareW, words: words }) : load().then(function () { return o.proof(t, idx, { fold: fold, bare: bareW, words: words }); }); } : null, proofNote: o.proofNote || '', levels: o.levels || null, base: o.base || null }, lex);
   };
 })();

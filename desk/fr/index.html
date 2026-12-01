@@ -8,6 +8,19 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="../../francais/icons/icon-192.png">
 <link rel="apple-touch-icon" href="../../francais/icons/apple-touch-icon.png">
+<script>
+/* a script that did not arrive: say so, rather than let a button do nothing */
+(function () {
+  var lost = 0;
+  addEventListener('error', function (e) { var t = e.target; if (t && t.tagName === 'SCRIPT' && t.hasAttribute('src') && !t.dataset.opt) { lost++; tell(); } }, true);
+  function tell() {
+    if (document.readyState === 'loading') { if (lost === 1) document.addEventListener('DOMContentLoaded', tell); return; }
+    if (!document.body || document.getElementById('lost')) return; var p = document.createElement('div'), b = document.createElement('button');
+    p.id = 'lost'; p.className = 'lost'; p.setAttribute('role', 'alert'); p.textContent = 'Part of the page did not load. Your work is kept. '; b.type = 'button'; b.className = 'btn small'; b.textContent = 'Reload it'; b.onclick = function () { location.reload(); };
+    p.appendChild(b); document.body.insertBefore(p, document.body.firstChild);
+  }
+})();
+</script>
 <link rel="stylesheet" href="../core/desk.css">
 <link rel="stylesheet" href="../core/rooms.css">
 <link rel="stylesheet" href="theme.css">

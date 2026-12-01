@@ -106,7 +106,8 @@ window.WRITING_TASKS = [
     constraints: [
       { type: 'containsWord', word: 'todos los días' },
       { type: 'anyVerbInTense', tense: 'presente' },
-      { type: 'person', person: 'yo' }
+      { type: 'person', person: 'yo' },
+      { type: 'minWords', n: 6 }
     ],
     models: ['Todos los días bebo café y leo el periódico.', 'Todos los días camino al trabajo.'] },
 
@@ -124,7 +125,8 @@ window.WRITING_TASKS = [
     hint: 'After “quiero que”, the next verb is subjunctive.',
     constraints: [
       { type: 'regex', pattern: 'quiero que', label: 'start with “quiero que”' },
-      { type: 'anyVerbInTense', tense: 'presubj' }
+      { type: 'anyVerbInTense', tense: 'presubj' },
+      { type: 'minWords', n: 5 }
     ],
     models: ['Quiero que tú vengas a mi casa.', 'Quiero que ellos digan la verdad.'] },
 
@@ -206,7 +208,8 @@ window.WRITING_TASKS = [
     constraints: [
       { type: 'containsWord', word: 'todas las mañanas' },
       { type: 'anyVerbInTense', tense: 'presente' },
-      { type: 'person', person: 'yo' }
+      { type: 'person', person: 'yo' },
+      { type: 'minWords', n: 5 }
     ],
     models: ['Todas las mañanas desayuno y camino al trabajo.', 'Todas las mañanas bebo café y leo las noticias.'] },
 
@@ -224,16 +227,18 @@ window.WRITING_TASKS = [
     hint: 'Form a question with “dónde” and “vivir”.',
     constraints: [
       { type: 'question' },
-      { type: 'verbFormAny', inf: 'vivir', tense: 'presente' }
+      { type: 'verbFormAny', inf: 'vivir', tense: 'presente' },
+      { type: 'minWords', n: 3 }
     ],
-    models: ['¿Dónde vives?', '¿Dónde vive tu familia?'] },
+    models: ['¿Dónde vives ahora?', '¿Dónde vive tu familia?'] },
 
   { id: 'w-negation', type: 'write', level: 1, theme: 'alimentacion',
     prompt: "Say something you don't like, using negation.",
     hint: 'Use “no” + gustar.',
     constraints: [
       { type: 'negation' },
-      { type: 'verbFormAny', inf: 'gustar', tense: 'presente' }
+      { type: 'verbFormAny', inf: 'gustar', tense: 'presente' },
+      { type: 'minWords', n: 4 }
     ],
     models: ['No me gusta el café frío.', 'No me gusta levantarme temprano.'] },
 
@@ -243,7 +248,8 @@ window.WRITING_TASKS = [
     constraints: [
       { type: 'containsWord', word: 'el año pasado' },
       { type: 'anyVerbInTense', tense: 'preterito' },
-      { type: 'person', person: 'yo' }
+      { type: 'person', person: 'yo' },
+      { type: 'minWords', n: 6 }
     ],
     models: ['El año pasado viajé a Portugal con mi familia.', 'El año pasado conocí una ciudad nueva.'] },
 
@@ -253,7 +259,8 @@ window.WRITING_TASKS = [
     constraints: [
       { type: 'containsWord', word: 'de niño' },
       { type: 'anyVerbInTense', tense: 'imperfecto' },
-      { type: 'person', person: 'yo' }
+      { type: 'person', person: 'yo' },
+      { type: 'minWords', n: 6 }
     ],
     models: ['De niño, jugaba en el parque todos los días.', 'De niño, leía muchos libros de aventuras.'] },
 
@@ -1588,7 +1595,7 @@ window.WRITING_TASKS = [
     models: ['Mi pareja y yo vivimos juntos desde hace un año.'] },
   { id: 'w-family-life-vocab-relationships', type: 'write', level: 2, theme: 'relaciones',
     prompt: 'Say something about raising children or starting a family.',
-    constraints: [{ type: 'containsWord', word: 'crianza' }],
+    constraints: [{ type: 'containsWord', word: 'crianza' }, { type: 'minWords', n: 6 } ],
     models: ['La crianza de mis hijos me hizo más paciente.'] },
 
   { id: 'w-environment-vocab-society', type: 'write', level: 1, theme: 'naturaleza',

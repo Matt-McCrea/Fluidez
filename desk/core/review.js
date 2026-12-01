@@ -33,7 +33,17 @@
     for (var i = 0; by.some(function (l) { return l[i]; }); i++) by.forEach(function (l) { if (l[i]) out.push(l[i]); });
     return out;
   }
-  function due(key, age) { var r = D.get('rev', {})[key]; if (!r) return true; if (r.n >= 2 || r.d === D.day()) return false; return r.c < AGES.filter(function (a) { return age >= a; }).length; }
+  function due(key, age) { var r = D.get('rev', {})[key]; if (!r) return true; if (r.n >= 2 || r.d === D.day()) return false; return r.c < step(age); }
+  function step(age) { return AGES.filter(function (a) { return age >= a; }).length; }
+  /* is there a lesson that may have questions? Told without its unit: 'rv/none' is the day nothing was found; after it, when a lesson
+   * has come to its next age or a question was asked that day */
+  function lessonsDue() {
+    var ls = lessons(), none = (D.get('ans', {})['rv/none'] || {}).d, t = D.day(), rev;
+    if (none == null || !ls.length) return ls.length > 0;
+    if (none >= t) return false;
+    rev = D.get('rev', {});
+    return ls.some(function (l) { return step(l.age) > step(l.age - (t - none)); }) || Object.keys(rev).some(function (k) { return rev[k].d === none && rev[k].n < 2; });
+  }
   /* up to n typed and gap questions from finished lessons */
   function fromLessons(n, skip) {
     var ls = lessons(), chs = [], out = []; if (n < 1 || !ls.length) return Promise.resolve([]);
@@ -71,7 +81,7 @@
     });
   }
 
-  D.review = { askable: askable, mistakes: mistakes, build: build, older: older, lessons: lessons };
+  D.review = { askable: askable, mistakes: mistakes, build: build, older: older, lessons: lessons, lessonsDue: lessonsDue };
 
   /* ---- the words of one lesson, ten, for someone back after some time ---- */
   function wordsPage(host, chId, lesson) {
@@ -97,12 +107,12 @@
       if (!fresh && set && set.d === D.day() && set.items && set.items.length && !set.over) return show(set.items);
       build().then(function (items) {
         if (location.hash !== at || !body.isConnected) return;
-        D.update('ans', {}, function (a) { delete a['rv/now']; a['rv/set'] = { d: D.day(), items: items }; }); show(items, fresh);
+        D.update('ans', {}, function (a) { delete a['rv/now']; a['rv/set'] = { d: D.day(), items: items }; if (items.length) delete a['rv/none']; else a['rv/none'] = { d: D.day() }; }); show(items, fresh);
       });
     }
     function show(items, focus) {
       D.clear(body);
-      if (!items.length) { body.appendChild(D.el('p', null, mistakes().length ? 'You have gone over everything for today.' : 'Nothing to go over now. Mistakes come back here on the next day.')); var h = D.el('a', 'btn', 'Home'); h.href = '#/'; body.appendChild(h); return; }
+      if (!items.length) { body.appendChild(D.el('p', null, mistakes().length ? 'You have gone over everything for today.' : 'Nothing to go over now. Mistakes come back here on the next day, and questions of a lesson after a day, a week and a month.')); var h = D.el('a', 'btn', 'Home'); h.href = '#/'; body.appendChild(h); return; }
       var end = D.el('div'), inst = D.setInst({ id: 'review' }, { kind: 'mixed', items: items }, 'rv/now', {
         onRight: function (u, i, first) { D.reviewed(items[i].rk, first); }, onWrong: function (u, i) { D.reviewed(items[i].rk, false); },
         onState: function () { if (inst) done(true); }

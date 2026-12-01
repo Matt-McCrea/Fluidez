@@ -319,14 +319,16 @@
        "why": "To a woman: تَ and ـِينَ."
       },
       {
-       "q": "She understands.",
+       "q": "Where does my sister study?",
        "options": [
-        "يَفْهَمُ",
-        "أَفْهَمُ",
-        "تَفْهَمُ"
+        "at the school",
+        "at the university",
+        "at home"
        ],
-       "answer": 2,
-       "why": "She = تَ."
+       "answer": 1,
+       "why": "الْجَامِعَة = the university.",
+       "x": "تَدْرُسُ أُخْتِي فِي الْجَامِعَةِ.",
+       "tr": "tadrusu ukhtī fī l-jāmiʿa."
       },
       {
        "q": "Sami goes to work.",
@@ -339,14 +341,16 @@
        "why": "Sami is he, so يَ."
       },
       {
-       "q": "I am coming back.",
+       "q": "What does this mean?",
        "options": [
-        "يَرْجِعُ",
-        "أَرْجِعُ",
-        "تَرْجِعُ"
+        "Does she know Sami?",
+        "Does Sami know you?",
+        "Do you know Sami?"
        ],
-       "answer": 1,
-       "why": "I = أَ. There is no word for am."
+       "answer": 2,
+       "why": "تَعْرِفِينَ = you know, to a woman.",
+       "x": "هَلْ تَعْرِفِينَ سَامِي؟",
+       "tr": "hal taʿrifīna Sāmī?"
       },
       {
        "q": "Do you know Huda? (to a man)",
@@ -369,14 +373,16 @@
        "why": "Dina is she, so تَ."
       },
       {
-       "q": "He is working, and I am studying.",
+       "q": "Where is he coming back from?",
        "options": [
-        "هُوَ أَعْمَلُ، وَأَنَا يَدْرُسُ",
-        "هُوَ تَعْمَلُ، وَأَنَا أَدْرُسُ",
-        "هُوَ يَعْمَلُ، وَأَنَا أَدْرُسُ"
+        "work",
+        "the house",
+        "the city"
        ],
-       "answer": 2,
-       "why": "He = يَ, I = أَ."
+       "answer": 0,
+       "why": "مِنْ = from, إِلَى = to.",
+       "x": "يَرْجِعُ مِنَ الْعَمَلِ إِلَى الْبَيْتِ.",
+       "tr": "yarjiʿu mina l-ʿamali ilā l-bayt."
       }
      ]
     },
@@ -515,9 +521,9 @@
         "aish fi amman",
         "aʿīshu fī ʿammāna",
         "أَنَا أَعِيشُ فِي عَمَّانَ.",
-        "anā aʿīshu fī ʿammāna",
-        "ana aishu fi ammana",
-        "ana aish fi amman"
+        "anā aʿīshu fī ʿAmmān",
+        "ana aishu fi amman",
+        "ana aishu fi ammana"
        ],
        "why": "I = أَ."
       },
@@ -612,13 +618,12 @@
         "yaudu mina l-amali",
         "yaud mina l-amal",
         "yaud mina al-amal",
-        "yaʿūdu mina al-ʿamali",
-        "yaudu mina al-amali",
         "yaud min al-amal",
         "هُوَ يَعُودُ مِنَ الْعَمَلِ.",
-        "huwa yaʿūdu mina al-ʿamali",
-        "huwa yaudu mina al-amali",
-        "huw yaud min al-amal"
+        "huwa yaʿūdu mina l-ʿamal",
+        "huwa yaudu mina l-amal",
+        "huwa yaudu mina l-amali",
+        "huwa yaudu min al-amal"
        ],
        "why": "He = يَ. There is no word for is."
       },
@@ -693,6 +698,42 @@
        "x": "يَدْرُسُ",
        "en": "he studies",
        "tr": "yadrus"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you live, and where you work or study.",
+       "checks": [
+        {
+         "label": "live",
+         "type": "contains",
+         "any": [
+          "أسكن",
+          "وأسكن",
+          "أنا أسكن",
+          "وأنا أسكن",
+          "أعيش",
+          "وأعيش"
+         ]
+        },
+        {
+         "label": "work or study",
+         "type": "contains",
+         "any": [
+          "أعمل",
+          "وأعمل",
+          "أدرس",
+          "وأدرس",
+          "أذهب",
+          "وأذهب"
+         ]
+        }
+       ],
+       "model": "أَسْكُنُ فِي عَمَّانَ. أَعْمَلُ فِي بَقَّالَةٍ."
       }
      ]
     }
@@ -1017,14 +1058,16 @@
        "why": "What before a verb is مَاذَا."
       },
       {
-       "q": "in the evening",
+       "q": "When does he work?",
        "options": [
-        "عَلَى الْمَسَاءِ",
-        "مِنَ الْمَسَاءِ",
-        "فِي الْمَسَاءِ"
+        "always in the evening",
+        "sometimes in the morning",
+        "sometimes in the evening"
        ],
        "answer": 2,
-       "why": "In the evening = فِي الْمَسَاءِ."
+       "why": "أَحْيَانًا = sometimes.",
+       "x": "أَحْيَانًا يَعْمَلُ فِي الْمَسَاءِ.",
+       "tr": "aḥyānan yaʿmalu fī l-masāʾ."
       },
       {
        "q": "She always sleeps after work.",
@@ -1047,14 +1090,16 @@
        "why": "No verb, so لَيْسَ."
       },
       {
-       "q": "When do you come back? (to a woman)",
+       "q": "What does this mean?",
        "options": [
-        "مَتَى تَرْجِعِينَ؟",
-        "مَتَى تَرْجِعُ؟",
-        "مَاذَا تَرْجِعِينَ؟"
+        "Where is your house?",
+        "Are you going home?",
+        "When are you going home?"
        ],
-       "answer": 0,
-       "why": "When = مَتَى. To a woman, ـِينَ."
+       "answer": 2,
+       "why": "مَتَى = when.",
+       "x": "مَتَى تَذْهَبُ إِلَى الْبَيْتِ؟",
+       "tr": "matā tadhhabu ilā l-bayt?"
       },
       {
        "q": "He studies, then he sleeps.",
@@ -1065,6 +1110,18 @@
        ],
        "answer": 1,
        "why": "ثُمَّ = then."
+      },
+      {
+       "q": "What does she do last?",
+       "options": [
+        "eat",
+        "sleep",
+        "study"
+       ],
+       "answer": 1,
+       "why": "ثُمَّ = then.",
+       "x": "تَأْكُلُ، ثُمَّ تَدْرُسُ، ثُمَّ تَنَامُ.",
+       "tr": "taʾkul, thumma tadrus, thumma tanām."
       }
      ]
     },
@@ -1299,21 +1356,19 @@
         "la yaishu huna l-ana",
         "la yaish huna l-an",
         "la yaish huna al-an",
-        "lā yaʿīshu hunā al-āna",
         "la yaishu huna al-ana",
-        "la yaish hun al-an",
         "هُوَ لَا يَعِيشُ هُنَا الْآنَ.",
-        "huwa lā yaʿīshu hunā al-āna",
-        "huwa la yaishu huna al-ana",
-        "huw la yaish hun al-an",
         "الْآنَ لَا يَعِيشُ هُنَا.",
         "al-āna lā yaʿīshu hunā",
         "al-ana la yaishu huna",
-        "al-an la yaish hun",
         "لَا يَعِيشُ الْآنَ هُنَا.",
-        "lā yaʿīshu al-āna hunā",
-        "la yaishu al-ana huna",
-        "la yaish al-an hun"
+        "huwa lā yaʿīshu hunā l-ān",
+        "huwa la yaishu huna l-an",
+        "huwa la yaishu huna l-ana",
+        "huwa la yaishu huna al-an",
+        "lā yaʿīshu l-āna hunā",
+        "la yaishu l-ana huna",
+        "la yaishu al-ana huna"
        ],
        "why": "لَا goes before the verb."
       },
@@ -1379,6 +1434,46 @@
         "hiya tatakallam maa hani ahyanan"
        ],
        "why": "She = تَ, sometimes = أَحْيَانًا."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write one thing you do every day, one thing you do sometimes, and one thing you do not do.",
+       "checks": [
+        {
+         "label": "every day or usually",
+         "type": "contains",
+         "any": [
+          "كل يوم",
+          "وكل يوم",
+          "دائما",
+          "ودائما",
+          "عادة",
+          "وعادة"
+         ]
+        },
+        {
+         "label": "sometimes",
+         "type": "contains",
+         "any": [
+          "أحيانا",
+          "وأحيانا"
+         ]
+        },
+        {
+         "label": "not",
+         "type": "contains",
+         "any": [
+          "لا",
+          "ولا"
+         ]
+        }
+       ],
+       "model": "أَعْمَلُ كُلَّ يَوْمٍ. أَحْيَانًا أَدْرُسُ فِي الْمَسَاءِ. لَا أَنَامُ بَعْدَ الْعَمَلِ."
       }
      ]
     }
@@ -1712,14 +1807,16 @@
        "why": "No alif after ة."
       },
       {
-       "q": "Here is the box. I open it.",
+       "q": "What does she drink?",
        "options": [
-        "أَفْتَحُهَا",
-        "أَفْتَحُهُ",
-        "أَفْتَحُكَ"
+        "coffee",
+        "tea",
+        "water"
        ],
        "answer": 1,
-       "why": "صُنْدُوق is masculine, so ـهُ."
+       "why": "تَشْرَبُ = she drinks.",
+       "x": "تَأْكُلُ الْخُبْزَ وَتَشْرَبُ الشَّايَ.",
+       "tr": "taʾkulu l-khubza wa tashrabu sh-shāy."
       },
       {
        "q": "I am reading the book.",
@@ -1732,24 +1829,28 @@
        "why": "With الْ the object ends in -a, with no alif."
       },
       {
-       "q": "The flat is not big.",
+       "q": "What does this mean?",
        "options": [
-        "الشَّقَّةُ لَيْسَ كَبِيرًا",
-        "الشَّقَّةُ لَا كَبِيرَةً",
-        "الشَّقَّةُ لَيْسَتْ كَبِيرَةً"
+        "I do not know him.",
+        "I do not know her.",
+        "She does not know me."
        ],
-       "answer": 2,
-       "why": "شَقَّة is feminine: لَيْسَتْ and كَبِيرَةً."
+       "answer": 1,
+       "why": "ـهَا = her.",
+       "x": "لَا أَعْرِفُهَا.",
+       "tr": "lā aʿrifuhā."
       },
       {
-       "q": "I ask her.",
+       "q": "Who asks?",
        "options": [
-        "أَسْأَلُهُ",
-        "تَسْأَلُهَا",
-        "أَسْأَلُهَا"
+        "he",
+        "I",
+        "you"
        ],
-       "answer": 2,
-       "why": "I = أَ, her = ـهَا."
+       "answer": 0,
+       "why": "يَسْأَلُنِي = he asks me.",
+       "x": "يَسْأَلُنِي كُلَّ يَوْمٍ.",
+       "tr": "yasʾalunī kulla yawm."
       },
       {
        "q": "What are you eating? (to a woman)",
@@ -2039,6 +2140,42 @@
        "x": "يَأْكُلُ خُبْزًا",
        "en": "he eats bread",
        "tr": "yaʾkulu khubzan"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you eat and drink in the morning, and what you are reading.",
+       "checks": [
+        {
+         "label": "eat",
+         "type": "contains",
+         "any": [
+          "آكل",
+          "وآكل"
+         ]
+        },
+        {
+         "label": "drink",
+         "type": "contains",
+         "any": [
+          "أشرب",
+          "وأشرب"
+         ]
+        },
+        {
+         "label": "read",
+         "type": "contains",
+         "any": [
+          "أقرأ",
+          "وأقرأ"
+         ]
+        }
+       ],
+       "model": "آكُلُ خُبْزًا وَأَشْرَبُ شَايًا. أَقْرَأُ كِتَابًا."
       }
      ]
     }
@@ -2668,17 +2805,17 @@
       "yaskunu sami fi ammana wa huwa yamalu fi madrasatin",
       "yaskun sami fi amman wa huwa yamal fi madrasa",
       "يَعِيشُ سَامِي فِي عَمَّانَ وَيَعْمَلُ فِي مَدْرَسَةٍ.",
-      "yaʿīshu sāmī fī ʿammāna wayaʿmalu fī madrasatin",
-      "yaishu sami fi ammana wayamalu fi madrasatin",
-      "yaish sam fi amman wayamal fi madrasat",
       "سَامِي يَعِيشُ فِي عَمَّانَ وَيَعْمَلُ فِي مَدْرَسَةٍ.",
-      "sāmī yaʿīshu fī ʿammāna wayaʿmalu fī madrasatin",
-      "sami yaishu fi ammana wayamalu fi madrasatin",
-      "sam yaish fi amman wayamal fi madrasat",
       "يَعِيشُ سَامِي فِي عَمَّانَ، وَهُوَ يَعْمَلُ فِي مَدْرَسَةٍ.",
-      "yaʿīshu sāmī fī ʿammāna wahuwa yaʿmalu fī madrasatin",
-      "yaishu sami fi ammana wahuwa yamalu fi madrasatin",
-      "yaish sam fi amman wahuw yamal fi madrasat"
+      "yaʿīshu Sāmī fī ʿAmmāna wa yaʿmalu fī madrasa",
+      "yaishu sami fi ammana wa yamalu fi madrasa",
+      "yaishu sami fi ammana wa yamalu fi madrasatin",
+      "Sāmī yaʿīshu fī ʿAmmāna wa yaʿmalu fī madrasa",
+      "sami yaishu fi ammana wa yamalu fi madrasa",
+      "sami yaishu fi ammana wa yamalu fi madrasatin",
+      "yaʿīshu Sāmī fī ʿAmmān wa huwa yaʿmalu fī madrasa",
+      "yaishu sami fi amman wa huwa yamalu fi madrasa",
+      "yaishu sami fi ammana wa huwa yamalu fi madrasatin"
      ]
     },
     {
@@ -2787,21 +2924,18 @@
       "yaʿūdu ilā l-bayti fī l-masāʾi wa yaqraʾu kitāban",
       "yaud ila l-bayt fi l-masa wa yaqra kitaban",
       "yaud ila al-bayt fi al-masa wa yaqra kitaban",
-      "yaʿūdu ilā al-bayti fī al-masāʾi wayaqraʾu kitāban",
-      "yaudu ila al-bayti fi al-masai wayaqrau kitaban",
-      "yaud ila al-bayt fi al-masa wayaqra kitab",
       "هُوَ يَعُودُ إِلَى الْبَيْتِ فِي الْمَسَاءِ وَيَقْرَأُ كِتَابًا.",
-      "huwa yaʿūdu ilā al-bayti fī al-masāʾi wayaqraʾu kitāban",
-      "huwa yaudu ila al-bayti fi al-masai wayaqrau kitaban",
-      "huw yaud ila al-bayt fi al-masa wayaqra kitab",
       "فِي الْمَسَاءِ يَعُودُ إِلَى الْبَيْتِ وَيَقْرَأُ كِتَابًا.",
-      "fī al-masāʾi yaʿūdu ilā al-bayti wayaqraʾu kitāban",
-      "fi al-masai yaudu ila al-bayti wayaqrau kitaban",
-      "fi al-masa yaud ila al-bayt wayaqra kitab",
       "يَعُودُ فِي الْمَسَاءِ إِلَى الْبَيْتِ وَيَقْرَأُ كِتَابًا.",
-      "yaʿūdu fī al-masāʾi ilā al-bayti wayaqraʾu kitāban",
-      "yaudu fi al-masai ila al-bayti wayaqrau kitaban",
-      "yaud fi al-masa ila al-bayt wayaqra kitab"
+      "huwa yaʿūdu ilā l-bayti fī l-masāʾi wa yaqraʾu kitāban",
+      "huwa yaudu ila l-bayti fi l-masai wa yaqrau kitaban",
+      "huwa yaudu ila al-bayti fi al-masai wa yaqrau kitaban",
+      "fī l-masāʾi yaʿūdu ilā l-bayti wa yaqraʾu kitāban",
+      "fi l-masai yaudu ila l-bayti wa yaqrau kitaban",
+      "fi al-masai yaudu ila al-bayti wa yaqrau kitaban",
+      "yaʿūdu fī l-masāʾi ilā l-bayti wa yaqraʾu kitāban",
+      "yaudu fi l-masai ila l-bayti wa yaqrau kitaban",
+      "yaudu fi al-masai ila al-bayti wa yaqrau kitaban"
      ]
     },
     {
@@ -2899,7 +3033,8 @@
         "ṣabāḥ",
         "sabah",
         "ṣabāḥu",
-        "sabahu"
+        "sabahu",
+        "وصباح"
        ]
       },
       {
@@ -2908,7 +3043,9 @@
        "any": [
         "بِخَيْرٍ",
         "bi-khayr",
-        "bi-khayrin"
+        "bi-khayrin",
+        "بخيرا",
+        "وبخير"
        ]
       }
      ]
@@ -2939,7 +3076,8 @@
        "any": [
         "أَشْرَبُ",
         "ashrab",
-        "ashrabu"
+        "ashrabu",
+        "وأشرب"
        ]
       },
       {
@@ -2949,7 +3087,8 @@
         "عَادَةً",
         "ʿādatan",
         "adatan",
-        "'adatan"
+        "'adatan",
+        "وعادة"
        ]
       }
      ]
@@ -3030,7 +3169,9 @@
         "a'ud",
         "aʿūdu",
         "audu",
-        "a'udu"
+        "a'udu",
+        "وأرجع",
+        "وأعود"
        ]
       },
       {
@@ -3051,7 +3192,9 @@
         "l-masāʾi",
         "l-masai",
         "l-masa'i",
-        "qabla"
+        "qabla",
+        "والمساء",
+        "وقبل"
        ]
       }
      ]
@@ -3083,7 +3226,8 @@
         "a'rif",
         "aʿrifu",
         "arifu",
-        "a'rifu"
+        "a'rifu",
+        "وأعرف"
        ]
       },
       {
@@ -3142,7 +3286,7 @@
       {
        "x": "آكُلُ خُبْزًا وَأَشْرَبُ شَايًا.",
        "en": "I eat bread and drink tea.",
-       "tr": "ākulu khubzan wa-ashrabu shāyan."
+       "tr": "ākulu khubzan wa ashrabu shāyan."
       }
      ]
     },
@@ -3269,7 +3413,67 @@
       "anām",
       "anam",
       "anāmu",
-      "anamu"
+      "anamu",
+      "أَسْكُنُ",
+      "وَأَسْكُنُ",
+      "askun",
+      "askunu",
+      "أَعِيشُ",
+      "وَأَعِيشُ",
+      "aʿīsh",
+      "aʿīshu",
+      "aish",
+      "aishu",
+      "أَعُودُ",
+      "وَأَعُودُ",
+      "aʿūd",
+      "aʿūdu",
+      "aud",
+      "audu",
+      "أَعْرِفُ",
+      "وَأَعْرِفُ",
+      "aʿrif",
+      "aʿrifu",
+      "arif",
+      "arifu",
+      "أَتَكَلَّمُ",
+      "وَأَتَكَلَّمُ",
+      "atakallam",
+      "atakallamu",
+      "أَلْعَبُ",
+      "وَأَلْعَبُ",
+      "alʿab",
+      "alʿabu",
+      "alab",
+      "alabu",
+      "أَجْلِسُ",
+      "وَأَجْلِسُ",
+      "ajlis",
+      "ajlisu",
+      "أَفْتَحُ",
+      "وَأَفْتَحُ",
+      "aftaḥ",
+      "aftaḥu",
+      "aftah",
+      "aftahu",
+      "أَدْخُلُ",
+      "وَأَدْخُلُ",
+      "adkhul",
+      "adkhulu",
+      "أَخْرُجُ",
+      "وَأَخْرُجُ",
+      "akhruj",
+      "akhruju",
+      "أَسْمَعُ",
+      "وَأَسْمَعُ",
+      "asmaʿ",
+      "asmaʿu",
+      "asma",
+      "asmau",
+      "أَفْهَمُ",
+      "وَأَفْهَمُ",
+      "afham",
+      "afhamu"
      ]
     },
     {
@@ -3378,7 +3582,19 @@
       "yadrus",
       "yadrusu",
       "tadrus",
-      "tadrusu"
+      "tadrusu",
+      "يَعِيشُ",
+      "وَيَعِيشُ",
+      "yaʿīsh",
+      "yaʿīshu",
+      "yaish",
+      "yaishu",
+      "تَعِيشُ",
+      "وَتَعِيشُ",
+      "taʿīsh",
+      "taʿīshu",
+      "taish",
+      "taishu"
      ]
     },
     {

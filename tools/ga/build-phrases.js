@@ -55,7 +55,9 @@ fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().forEach(f => {
     out.push(Object.assign({ _o: out.length }, q));
   });
 });
-out.sort((a, b) => a.t - b.t || a._o - b._o);
+// the order of play: tier, then theme (greetings before the weather), then as written
+const ORDER = ["beannachtai", "mise", "comhra", "siopa", "am", "baile", "rang", "mothu", "aimsir", "cabhair"], place = th => (ORDER.indexOf(th) + 100) % 100;
+out.sort((a, b) => a.t - b.t || place(a.th) - place(b.th) || a._o - b._o);
 out.forEach(p => delete p._o);
 bad.forEach(b => console.log('  ✗ ' + b));
 fs.writeFileSync(path.join(ROOT, 'gaeilge', 'data', 'phrases.js'),

@@ -172,7 +172,7 @@ function chisla() {
     if (forms.some(f => RU.unstressed(f).length)) { bad('chisla ' + x.f[0], 'no stress'); return; }
     if (new Set(forms.map(RU.strip)).size !== 3) { bad('chisla ' + x.f[0], 'the three forms must differ'); return; }
     const r = rng(hash(x.f[0]));
-    shuffle(NUMS.slice(), r).slice(0, 8).forEach(n => {
+    shuffle(x.kin ? NUMS.filter(n => n < 10) : NUMS.slice(), r).slice(0, 8).forEach(n => {
       const fi = numberForm(n), frame = FR[(k + n) % FR.length];
       const a = forms[fi], en = n + ' ' + (n === 1 ? x.en[0] : x.en[1]);
       const extra = x.x ? RU.fromApostrophe(x.x) : null;   // a fourth option (the nominative plural)
@@ -229,7 +229,7 @@ function adjForm(par, g, c, an) {
   return par[g][i];
 }
 const art = w => /^[aeiouAEIOU]/.test(w) ? 'an' : 'a';
-const PDROP = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'prilag-drop.json'), 'utf8')); } catch (e) { return []; } })());   // blind judge: odd meanings
+const PDROP = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(SRC, 'prilag-drop.json'), 'utf8')); } catch (e) { return []; } })().map(x => { const i = x.indexOf('|'); return i < 0 ? x : x.slice(0, i + 1) + RU.strip(x.slice(i + 1)); }));   // blind judge: odd meanings
 function prilag() {
   let J; try { J = JSON.parse(fs.readFileSync(path.join(SRC, 'prilag.json'), 'utf8')); } catch (e) { return []; }
   const out = [];

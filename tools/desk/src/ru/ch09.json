@@ -334,15 +334,43 @@
        "why": "не́ было + genitive."
       },
       {
-       "q": "You (polite, one person) worked.",
+       "q": "When were they in Moscow?",
        "options": [
-        "Вы рабо́тали.",
-        "Вы рабо́тал.",
-        "Вы рабо́тала.",
-        "Вы рабо́тало."
+        "a year ago",
+        "yesterday",
+        "a week ago",
+        "a day ago"
+       ],
+       "answer": 2,
+       "why": "неде́ля = week, наза́д = ago.",
+       "x": "Неде́лю наза́д мы бы́ли в Москве́.",
+       "tr": "Nidélyu nazát my býli v Maskvé."
+      },
+      {
+       "q": "What did Emma do first?",
+       "options": [
+        "read",
+        "went for a walk",
+        "worked",
+        "rested"
        ],
        "answer": 0,
-       "why": "Вы always takes ли."
+       "why": "снача́ла = first, пото́м = then.",
+       "x": "Снача́ла Э́мма чита́ла, пото́м гуля́ла.",
+       "tr": "Snachála Émma chitála, patóm gulyála."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "I was not in time yesterday.",
+        "I had time yesterday.",
+        "I had no time yesterday.",
+        "He had no time yesterday."
+       ],
+       "answer": 2,
+       "why": "не́ было = there was no.",
+       "x": "Вчера́ у меня́ не́ было вре́мени.",
+       "tr": "Fchirá u minyá né byla vrémini."
       }
      ]
     },
@@ -524,6 +552,70 @@
        "en": "Mum was at home.",
        "x": "Ма́ма была́ до́ма.",
        "tr": "Máma bylá dóma."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you were yesterday and two things you did.",
+       "checks": [
+        {
+         "label": "yesterday",
+         "type": "contains",
+         "any": [
+          "вчера"
+         ]
+        },
+        {
+         "label": "were",
+         "type": "contains",
+         "any": [
+          "был",
+          "была",
+          "были"
+         ]
+        },
+        {
+         "label": "what you did",
+         "type": "contains",
+         "any": [
+          "работал",
+          "работала",
+          "читал",
+          "читала",
+          "гулял",
+          "гуляла",
+          "отдыхал",
+          "отдыхала",
+          "смотрел",
+          "смотрела",
+          "видел",
+          "видела",
+          "делал",
+          "делала",
+          "говорил",
+          "говорила",
+          "слушал",
+          "слушала",
+          "писал",
+          "писала",
+          "готовил",
+          "готовила",
+          "ел",
+          "ела",
+          "пил",
+          "пила",
+          "покупал",
+          "покупала",
+          "спал",
+          "спала"
+         ]
+        }
+       ],
+       "model": "Вчера́ я была́ на рабо́те. Ве́чером я отдыха́ла и чита́ла."
       }
      ]
     }
@@ -805,15 +897,17 @@
        "why": "Де́лал is imperfective, so answer with the imperfective."
       },
       {
-       "q": "Он до́лго ___ фильм. (He watched a film for a long time.)",
+       "q": "What happened?",
        "options": [
-        "смотре́л",
-        "посмотре́л",
-        "купи́л",
-        "сказа́л"
+        "He was looking for the key.",
+        "He lost the key.",
+        "He found the key.",
+        "He took the key."
        ],
-       "answer": 0,
-       "why": "до́лго goes with the imperfective."
+       "answer": 2,
+       "why": "нашёл = found.",
+       "x": "Он наконе́ц нашёл ключ.",
+       "tr": "On nakanéts nashól klyuch."
       },
       {
        "q": "Вдруг он ___: да! (Suddenly he said: yes!)",
@@ -837,6 +931,19 @@
        "answer": 2,
        "why": "Прочита́ли is perfective, so it's finished.",
        "x": "Вы прочита́ли письмо́?"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "We read the whole book.",
+        "We will read all day.",
+        "They read all day.",
+        "We read all day."
+       ],
+       "answer": 3,
+       "why": "весь день = all day.",
+       "x": "Мы весь день чита́ли.",
+       "tr": "My vesʹ denʹ chitáli."
       }
      ]
     },
@@ -1020,6 +1127,57 @@
        "en": "I read the letter through. (a woman speaking)",
        "x": "Я прочита́ла письмо́.",
        "tr": "Ya prachitála pisʹmó."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you did for a long time, and what you got done.",
+       "checks": [
+        {
+         "label": "for a long time",
+         "type": "contains",
+         "any": [
+          "долго",
+          "весь день",
+          "часто",
+          "весь вечер",
+          "всё утро"
+         ]
+        },
+        {
+         "label": "got done",
+         "type": "contains",
+         "any": [
+          "прочитал",
+          "прочитала",
+          "написал",
+          "написала",
+          "сделал",
+          "сделала",
+          "посмотрел",
+          "посмотрела",
+          "купил",
+          "купила",
+          "сказал",
+          "сказала",
+          "открыл",
+          "открыла",
+          "нашёл",
+          "нашла",
+          "приготовил",
+          "приготовила",
+          "съел",
+          "съела",
+          "выпил",
+          "выпила"
+         ]
+        }
+       ],
+       "model": "Вчера́ я до́лго писа́л письмо́. Наконе́ц я написа́л его́."
       }
      ]
     }
@@ -1387,15 +1545,43 @@
        "why": "Лев, Льва."
       },
       {
-       "q": "I saw a table.",
+       "q": "What does this mean?",
        "options": [
-        "Я ви́дел стол.",
-        "Я ви́дел стола́.",
-        "Я ви́дел столу́.",
-        "Я ви́дел столе́."
+        "Do you know her?",
+        "Does he know you?",
+        "Do you know them?",
+        "Do you know him?"
        ],
-       "answer": 0,
-       "why": "Masculine things don't change."
+       "answer": 3,
+       "why": "его́ = him.",
+       "x": "Ты его́ зна́ешь?",
+       "tr": "Ty yivó znáyishʹ?"
+      },
+      {
+       "q": "Who was waiting?",
+       "options": [
+        "we",
+        "they",
+        "she",
+        "I"
+       ],
+       "answer": 2,
+       "why": "она́ = she, нас = us.",
+       "x": "Она́ нас ждала́.",
+       "tr": "Aná nas zhdalá."
+      },
+      {
+       "q": "Who saw whom?",
+       "options": [
+        "Lev saw Vera.",
+        "Lev and Vera saw someone.",
+        "Nobody saw Lev.",
+        "Vera saw Lev."
+       ],
+       "answer": 3,
+       "why": "Льва is the accusative: he was seen.",
+       "x": "Льва вчера́ ви́дела Ве́ра.",
+       "tr": "Lʹva fchirá vídila Véra."
       }
      ]
     },
@@ -1572,6 +1758,33 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who you saw last week and who you know well.",
+       "checks": [
+        {
+         "label": "saw",
+         "type": "contains",
+         "any": [
+          "видел",
+          "видела"
+         ]
+        },
+        {
+         "label": "know",
+         "type": "contains",
+         "any": [
+          "знаю"
+         ]
+        }
+       ],
+       "model": "В суббо́ту я ви́дела Анто́на и Ве́ру. Я хорошо́ их зна́ю."
+      }
+     ]
     }
    ]
   }
@@ -1683,27 +1896,33 @@
    "gloss": [
     {
      "x": "тепли́ца",
-     "en": "greenhouse"
+     "en": "greenhouse",
+     "tr": "tiplítsa"
     },
     {
      "x": "слы́шала",
-     "en": "heard"
+     "en": "heard",
+     "tr": "slýshala"
     },
     {
      "x": "все",
-     "en": "everybody"
+     "en": "everybody",
+     "tr": "fse"
     },
     {
      "x": "двена́дцать я́щиков",
-     "en": "twelve drawers"
+     "en": "twelve drawers",
+     "tr": "dvináttsatʹ yáshchikaf"
     },
     {
      "x": "ци́фра",
-     "en": "digit"
+     "en": "digit",
+     "tr": "tsýfra"
     },
     {
      "x": "до меня́",
-     "en": "before me, before my time"
+     "en": "before me, before my time",
+     "tr": "da minyá"
     }
    ],
    "questions": [
@@ -1860,9 +2079,9 @@
    "paras": [
     [
      {
-      "x": "Сего́дня суббо́та. Вчера́ я рабо́тала в саду́ весь день.",
-      "en": "Today is Saturday. Yesterday I worked in the garden all day.",
-      "tr": "Sivódnya subbóta. Fchirá ya rabótala f sadú vesʹ denʹ."
+      "x": "Вчера́ я была́ на рабо́те.",
+      "en": "Yesterday I was at work.",
+      "tr": "Fchirá ya bylá na rabóti."
      },
      {
       "x": "Снача́ла я чита́ла, пото́м писа́ла.",
@@ -1917,22 +2136,27 @@
       "x": "Ве́ра и Ти́ма жда́ли меня́.",
       "en": "Vera and Tima were waiting for me.",
       "tr": "Véra i Tíma zhdáli minyá."
+     },
+     {
+      "x": "Вчера́ ве́чером я до́лго чита́ла.",
+      "en": "Yesterday evening I read for a long time.",
+      "tr": "Fchirá véchiram ya dólga chitála."
      }
     ]
    ],
    "gloss": [],
    "questions": [
     {
-     "q": "What day is it as she speaks?",
+     "q": "Where does she say she was first?",
      "options": [
-      "Friday",
-      "Saturday",
-      "Thursday"
+      "At work",
+      "At home all day",
+      "At the library"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "q": "What did she do first in the garden?",
+     "q": "What did she do first at work?",
      "options": [
       "She read",
       "She wrote",
@@ -2330,7 +2554,7 @@
      "model": [
       {
        "x": "Я чита́л кни́гу.",
-       "en": "I was reading the book. (a man speaking)",
+       "en": "I read a book. (a man speaking)",
        "tr": "Ya chitál knígu."
       }
      ],
@@ -2353,13 +2577,15 @@
      "model": [
       {
        "x": "Я ви́дел Анто́на.",
-       "en": "I saw Anton. (a man speaking)"
+       "en": "I saw Anton. (a man speaking)",
+       "tr": "Ya vídil Antóna."
       }
      ],
      "model2": [
       {
        "x": "Я ви́дела Анто́на.",
-       "en": "I saw Anton. (a woman speaking)"
+       "en": "I saw Anton. (a woman speaking)",
+       "tr": "Ya vídila Antóna."
       }
      ]
     },
@@ -2440,7 +2666,58 @@
       "купи́л",
       "купи́ла",
       "нашёл",
-      "нашла́"
+      "нашла́",
+      "прочита́ли",
+      "написа́ли",
+      "сде́лали",
+      "купи́ли",
+      "нашли́",
+      "пригото́вил",
+      "пригото́вила",
+      "пригото́вили",
+      "позвони́л",
+      "позвони́ла",
+      "позвони́ли",
+      "пошёл",
+      "пошла́",
+      "пошли́",
+      "пришёл",
+      "пришла́",
+      "пришли́",
+      "сказа́л",
+      "сказа́ла",
+      "спроси́л",
+      "спроси́ла",
+      "уви́дел",
+      "уви́дела",
+      "встре́тил",
+      "встре́тила",
+      "взял",
+      "взяла́",
+      "съел",
+      "съе́ла",
+      "вы́пил",
+      "вы́пила",
+      "посмотре́л",
+      "посмотре́ла",
+      "поза́втракал",
+      "поза́втракала",
+      "пообе́дал",
+      "пообе́дала",
+      "поу́жинал",
+      "поу́жинала",
+      "забы́л",
+      "забы́ла",
+      "откры́л",
+      "откры́ла",
+      "нарисова́л",
+      "нарисова́ла",
+      "вы́учил",
+      "вы́учила",
+      "помо́г",
+      "помогла́",
+      "верну́лся",
+      "верну́лась"
      ]
     }
    ],
@@ -2464,11 +2741,17 @@
      "n": 30
     },
     {
-     "label": "says when (неда́вно or вчера́)",
+     "label": "says when (неда́вно, вчера́, ве́чером...)",
      "type": "contains",
      "any": [
       "неда́вно",
-      "вчера́"
+      "вчера́",
+      "позавчера́",
+      "наза́д",
+      "сего́дня",
+      "у́тром",
+      "ве́чером",
+      "днём"
      ]
     },
     {
@@ -2476,7 +2759,13 @@
      "type": "contains",
      "any": [
       "ви́дел",
-      "ви́дела"
+      "ви́дела",
+      "ви́дели",
+      "встре́тил",
+      "встре́тила",
+      "встре́тили",
+      "уви́дел",
+      "уви́дела"
      ]
     }
    ],
@@ -2538,24 +2827,24 @@
   },
   {
    "kind": "choose",
-   "q": "I saw Anton.",
+   "q": "I saw Ivan.",
    "options": [
-    "Я ви́дел Анто́н.",
-    "Я ви́дел Анто́ны.",
-    "Я ви́дел Анто́не.",
-    "Я ви́дел Анто́на."
+    "Я ви́дел Ива́н.",
+    "Я ви́дел Ива́ны.",
+    "Я ви́дел Ива́не.",
+    "Я ви́дел Ива́на."
    ],
    "answer": 3,
-   "why": "After ви́дел a man takes -а: Анто́на.",
+   "why": "After ви́дел a man takes -а: Ива́на.",
    "lesson": "a1-09-l3"
   },
   {
-   "q": "\"Who did you see?\": which one?",
+   "q": "\"Who do you know here?\": which one?",
    "options": [
-    "Кто вы ви́дели?",
-    "Что вы ви́дели?",
-    "Кого́ вы ви́дели?",
-    "Где вы ви́дели?"
+    "Кто вы здесь зна́ете?",
+    "Что вы здесь зна́ете?",
+    "Кого́ вы здесь зна́ете?",
+    "Где вы здесь зна́ете?"
    ],
    "answer": 2,
    "why": "Кого́ = who, after a verb like see.",
@@ -2564,11 +2853,11 @@
   },
   {
    "kind": "gap",
-   "q": "Вчера́ я ___ до́ма. (быть, a woman)",
+   "q": "Вчера́ Ве́ра ___ на рабо́те. (быть)",
    "x": "была́",
    "alts": [],
-   "en": "Yesterday I was at home.",
-   "why": "A woman says была́.",
+   "en": "Yesterday Vera was at work.",
+   "why": "Vera is a woman: была́.",
    "lesson": "a1-09-l1"
   },
   {
@@ -2618,25 +2907,26 @@
   },
   {
    "kind": "type",
-   "en": "Yesterday I was at home. (a man speaking)",
-   "x": "Вчера́ я был до́ма.",
+   "en": "Yesterday we were at the cafe.",
+   "x": "Вчера́ мы бы́ли в кафе́.",
    "alts": [
-    "Я вчера́ был до́ма.",
-    "Я был до́ма вчера́."
+    "Мы вчера́ бы́ли в кафе́.",
+    "Мы бы́ли вчера́ в кафе́.",
+    "Мы бы́ли в кафе́ вчера́."
    ],
-   "why": "A man says был.",
-   "tr": "Fchirá ya byl dóma.",
+   "why": "We: бы́ли.",
+   "tr": "Fchirá my býli f kafé.",
    "lesson": "a1-09-l1"
   },
   {
-   "en": "I had no time.",
-   "x": "У меня́ не́ было вре́мени.",
+   "en": "I had no phone.",
+   "x": "У меня́ не́ было телефо́на.",
    "alts": [
-    "У меня́ вре́мени не́ было.",
-    "Вре́мени у меня́ не́ было."
+    "У меня́ телефо́на не́ было.",
+    "Телефо́на у меня́ не́ было."
    ],
    "why": "не́ было + genitive.",
-   "tr": "U minyá né byla vrémini.",
+   "tr": "U minyá né byla tilifóna.",
    "kind": "type",
    "lesson": "a1-09-l1"
   },
@@ -2653,14 +2943,14 @@
   },
   {
    "kind": "type",
-   "en": "What did you do yesterday? (polite)",
-   "x": "Что вы де́лали вчера́?",
+   "en": "What did you do on Saturday? (polite)",
+   "x": "Что вы де́лали в суббо́ту?",
    "alts": [
-    "Вчера́ что вы де́лали?",
-    "Что вы вчера́ де́лали?"
+    "В суббо́ту что вы де́лали?",
+    "Что вы в суббо́ту де́лали?"
    ],
    "why": "The question asks for the action.",
-   "tr": "Shto vy délali fchirá?",
+   "tr": "Shto vy délali f subbótu?",
    "lesson": "a1-09-l2"
   },
   {

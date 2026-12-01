@@ -8,7 +8,8 @@
   "replace a noun by it, him, her or them",
   "compare two people or things",
   "say which is best",
-  "choose between spellings that sound alike"
+  "choose between spellings that sound alike",
+  "buy clothes and say what you are wearing"
  ],
  "lessons": [
   {
@@ -246,8 +247,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which pronoun?",
-     "help": "Pick the pronoun that fits.",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Tu connais Lucien ? Oui, je ___ connais.",
@@ -261,15 +261,15 @@
        "why": "Lucien is a man, so le."
       },
       {
-       "q": "Elle cherche la clé. Elle ___ cherche.",
+       "q": "What is true?",
+       "x": "Le garçon ? Je ne le connais pas.",
        "options": [
-        "le",
-        "la",
-        "les",
-        "l'"
+        "The boy doesn't know me.",
+        "I can't see the boy.",
+        "I don't know the boy."
        ],
-       "answer": 1,
-       "why": "La clé is feminine, so la."
+       "answer": 2,
+       "why": "connaître = to know (a person)."
       },
       {
        "q": "Les cartes sont belles. Nina ___ regarde.",
@@ -305,15 +305,15 @@
        "why": "Yes, I'm waiting for you: te, t' before a vowel."
       },
       {
-       "q": "Madame, je ___ aide ?",
+       "q": "Who helps?",
+       "x": "Lucien nous aide.",
        "options": [
-        "te",
-        "la",
-        "vous",
-        "me"
+        "Lucien",
+        "we do",
+        "nobody"
        ],
-       "answer": 2,
-       "why": "To a stranger, you is vous."
+       "answer": 0,
+       "why": "nous before the verb = us."
       },
       {
        "q": "Nina et Samia sont là. Je ___ vois.",
@@ -327,15 +327,15 @@
        "why": "Two people, so les."
       },
       {
-       "q": "Nous sommes ici. Lucien ___ attend.",
+       "q": "Has she read the letters?",
+       "x": "Les lettres ? Elle va les lire.",
        "options": [
-        "nous",
-        "vous",
-        "les",
-        "le"
+        "Not yet",
+        "Yes",
+        "Only one"
        ],
        "answer": 0,
-       "why": "Us = nous."
+       "why": "elle va les lire = she is going to read them."
       }
      ]
     },
@@ -518,6 +518,30 @@
         "ils",
         "sont"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about someone you know well: who it is, when you see them, whether you help them.",
+       "checks": [
+        {
+         "label": "Know",
+         "type": "regex",
+         "pattern": "connais",
+         "flags": "i"
+        },
+        {
+         "label": "him, her or them before the verb",
+         "type": "regex",
+         "pattern": "\\b(je|j['’]) ?(ne )?(le |la |les |l['’])",
+         "flags": "i"
+        }
+       ],
+       "model": "J'ai un ami, Tom. Je le connais bien. Je le vois le samedi et je l'aide souvent."
       }
      ]
     }
@@ -782,7 +806,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Nina fait un ___ gâteau que Théo.",
@@ -807,15 +831,15 @@
        "why": "It goes with the verb, so mieux."
       },
       {
-       "q": "Nina est ___ que Samia. (as tall)",
+       "q": "Which is faster?",
+       "x": "Le vélo est moins rapide que le tram.",
        "options": [
-        "aussi grand",
-        "autant grande",
-        "aussi grande",
-        "autant grand"
+        "the bike",
+        "the tram",
+        "both the same"
        ],
-       "answer": 2,
-       "why": "As + adjective = aussi, and Nina is a woman, so grande."
+       "answer": 1,
+       "why": "moins ... que = less ... than."
       },
       {
        "q": "Tu es plus rapide que ___.",
@@ -840,26 +864,26 @@
        "why": "After que, they or them = eux."
       },
       {
-       "q": "Samia est la ___ infirmière de la ville.",
+       "q": "Which is better?",
+       "x": "Cette tarte est meilleure que le gâteau.",
        "options": [
-        "meilleure",
-        "mieux",
-        "plus bonne",
-        "meilleur"
-       ],
-       "answer": 0,
-       "why": "Infirmière is feminine, so meilleure."
-      },
-      {
-       "q": "Il y a ___ de clés que de portes. (more keys)",
-       "options": [
-        "autant",
-        "moins",
-        "plus",
-        "mieux"
+        "the cake",
+        "both the same",
+        "the tart"
        ],
        "answer": 2,
-       "why": "More + noun = plus de."
+       "why": "meilleure = better."
+      },
+      {
+       "q": "Who works more?",
+       "x": "Samia travaille autant que Théo.",
+       "options": [
+        "Samia",
+        "Théo",
+        "both the same"
+       ],
+       "answer": 2,
+       "why": "autant que = as much as."
       },
       {
        "q": "Théo est le plus jeune ___ la maison.",
@@ -1059,6 +1083,30 @@
         "que",
         "vous"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Compare yourself with a friend or with someone in your family: two things.",
+       "checks": [
+        {
+         "label": "More, less, as or better",
+         "type": "regex",
+         "pattern": "\\b(plus|moins|aussi|autant|mieux|meilleure?s?)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Than",
+         "type": "regex",
+         "pattern": "\\bqu(e |['’])",
+         "flags": "i"
+        }
+       ],
+       "model": "Mon frère est plus grand que moi, mais je suis aussi forte que lui."
       }
      ]
     }
@@ -1274,7 +1322,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the spelling",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Lucien aime ___ lettres. (his)",
@@ -1288,15 +1336,15 @@
        "why": "ses = his or her, several things."
       },
       {
-       "q": "___ matin, il pleut.",
+       "q": "What do they ask?",
+       "x": "Que veut dire ce mot ?",
        "options": [
-        "Ce",
-        "Se",
-        "Ces",
-        "Ses"
+        "Who said this word?",
+        "Who wants this word?",
+        "What does this word mean?"
        ],
-       "answer": 0,
-       "why": "A noun follows, so ce."
+       "answer": 2,
+       "why": "vouloir dire = to mean."
       },
       {
        "q": "Nina est ___, devant la porte.",
@@ -1321,15 +1369,15 @@
        "why": "l'a = has it."
       },
       {
-       "q": "Je sais ___ elle est fatiguée.",
+       "q": "Who knows the story?",
+       "x": "Tout le monde connaît cette histoire.",
        "options": [
-        "qu'elle",
-        "quel",
-        "quelle",
-        "qu'il"
+        "nobody",
+        "one person",
+        "everyone"
        ],
-       "answer": 0,
-       "why": "qu'elle = that she."
+       "answer": 2,
+       "why": "tout le monde = everyone."
       },
       {
        "q": "Ils ont ___ clés dans la boîte. (their)",
@@ -1354,15 +1402,15 @@
        "why": "With pas, write n'a."
       },
       {
-       "q": "Théo est en retard, ___ il est content.",
+       "q": "Is it true this time?",
+       "x": "Cette fois, Lucien dit la vérité.",
        "options": [
-        "mes",
-        "ma",
-        "m'a",
-        "mais"
+        "No",
+        "Yes",
+        "Not said"
        ],
-       "answer": 3,
-       "why": "mais = but."
+       "answer": 1,
+       "why": "dire la vérité = to tell the truth."
       }
      ]
     },
@@ -1546,6 +1594,595 @@
         "de",
         "problème"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about a day you remember: who was there and what you did.",
+       "checks": [
+        {
+         "label": "Remember",
+         "type": "regex",
+         "pattern": "souviens",
+         "flags": "i"
+        },
+        {
+         "label": "The past",
+         "type": "regex",
+         "pattern": "\\b(ai|a|avons|ont|suis|est|sommes|sont)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Je me souviens d'une fête. Tout le monde est venu. Nous avons mangé et nous sommes rentrés tard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-l4",
+   "title": "Clothes and sizes",
+   "canDo": "say what you are wearing, and try on and buy clothes",
+   "intro": "Say what people are wearing, and try on and buy clothes. Porter is to wear; le, la and les go before the verb for it and them.",
+   "words": [
+    {
+     "x": "porter",
+     "en": "to wear"
+    },
+    {
+     "x": "un pantalon",
+     "en": "(a pair of) trousers"
+    },
+    {
+     "x": "une chemise",
+     "en": "a shirt"
+    },
+    {
+     "x": "un pull",
+     "en": "a jumper"
+    },
+    {
+     "x": "une robe",
+     "en": "a dress"
+    },
+    {
+     "x": "une jupe",
+     "en": "a skirt"
+    },
+    {
+     "x": "une veste",
+     "en": "a jacket"
+    },
+    {
+     "x": "une chaussette",
+     "en": "a sock"
+    },
+    {
+     "x": "un sac",
+     "en": "a bag"
+    },
+    {
+     "x": "essayer",
+     "en": "to try, to try on"
+    },
+    {
+     "x": "une taille",
+     "en": "a size (clothes)"
+    },
+    {
+     "x": "une pointure",
+     "en": "a size (shoes)"
+    },
+    {
+     "x": "une cabine",
+     "en": "a fitting room"
+    },
+    {
+     "x": "ça me va",
+     "en": "it fits me, it suits me"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "What people wear"
+    },
+    {
+     "t": "p",
+     "html": "<b>porter</b> is to wear and <b>mettre</b> is to put on. Colours come after the noun and agree with it."
+    },
+    {
+     "t": "table",
+     "head": [
+      "French",
+      "English"
+     ],
+     "rows": [
+      [
+       "un pantalon noir",
+       "black trousers"
+      ],
+      [
+       "un jean",
+       "jeans"
+      ],
+      [
+       "une chemise blanche",
+       "a white shirt"
+      ],
+      [
+       "un pull gris",
+       "a grey jumper"
+      ],
+      [
+       "une robe rouge",
+       "a red dress"
+      ],
+      [
+       "une jupe verte",
+       "a green skirt"
+      ],
+      [
+       "des chaussettes bleues",
+       "blue socks"
+      ],
+      [
+       "des chaussures noires",
+       "black shoes"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Elle porte une robe rouge et une veste noire.",
+       "en": "She is wearing a red dress and a black jacket."
+      },
+      {
+       "x": "Il fait froid, mets ton pull !",
+       "en": "It is cold, put on your jumper!"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In a shop"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Je peux essayer cette veste ?</i>: Can I try on this jacket?",
+      "<i>Où sont les cabines ?</i>: Where are the fitting rooms?",
+      "<i>Vous faites quelle taille ?</i>: What size are you? (clothes)",
+      "<i>Vous faites quelle pointure ?</i>: What size are you? (shoes)",
+      "<i>Je fais du 40</i>: I'm a 40",
+      "<i>Vous l'avez en bleu ?</i>: Do you have it in blue?",
+      "<i>Ça me va, ça ne me va pas</i>: It suits me, it doesn't suit me",
+      "<i>C'est trop grand, c'est trop petit</i>: It's too big, it's too small",
+      "<i>Je regarde, merci</i>: I'm just looking, thanks"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "I'll take it"
+    },
+    {
+     "t": "table",
+     "head": [
+      "The thing",
+      "I take it"
+     ],
+     "rows": [
+      [
+       "ce pull",
+       "Je le prends."
+      ],
+      [
+       "cette robe",
+       "Je la prends."
+      ],
+      [
+       "ces chaussures",
+       "Je les prends."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ce pantalon est trop long. Vous l'avez en 38 ?",
+       "en": "These trousers are too long. Do you have them in a 38?"
+      },
+      {
+       "x": "Cette veste te va bien.",
+       "en": "That jacket suits you."
+      },
+      {
+       "x": "J'ai acheté deux chemises hier.",
+       "en": "I bought two shirts yesterday."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>Je cherche des pantalons</i> for one pair is wrong. Say <i>Je cherche un pantalon</i>. A size is <i>une taille</i> for clothes and <i>une pointure</i> for shoes."
+    }
+   ],
+   "rules": [
+    "I'm wearing: je porte",
+    "one pair of trousers: un pantalon",
+    "clothes: la taille; shoes: la pointure",
+    "Do you have it in blue?: Vous l'avez en bleu ?",
+    "I'll take it, I'll take them: je le prends, je la prends, je les prends"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "un pantalon",
+       "en": "trousers"
+      },
+      {
+       "x": "une chemise",
+       "en": "a shirt"
+      },
+      {
+       "x": "une jupe",
+       "en": "a skirt"
+      },
+      {
+       "x": "une veste",
+       "en": "a jacket"
+      },
+      {
+       "x": "une chaussette",
+       "en": "a sock"
+      },
+      {
+       "x": "une pointure",
+       "en": "a shoe size"
+      },
+      {
+       "x": "une cabine",
+       "en": "a fitting room"
+      },
+      {
+       "x": "essayer",
+       "en": "to try on"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What is blue?",
+       "x": "Elle porte une jupe grise et un pull bleu.",
+       "options": [
+        "the jumper",
+        "the skirt",
+        "the jacket"
+       ],
+       "answer": 0,
+       "why": "un pull = a jumper."
+      },
+      {
+       "q": "You like a shirt, but is it your size? What do you ask?",
+       "options": [
+        "Je peux l'essayer ?",
+        "Je peux les garder ?",
+        "Je peux vous aider ?"
+       ],
+       "answer": 0,
+       "why": "essayer = to try on."
+      },
+      {
+       "q": "What is she talking about?",
+       "x": "Ces chaussures sont belles, mais je fais du 38.",
+       "options": [
+        "the price",
+        "the size",
+        "the colour"
+       ],
+       "answer": 1,
+       "why": "je fais du 38 = I'm a 38."
+      },
+      {
+       "q": "Is she buying the dress?",
+       "x": "La robe ? Oui, je la prends.",
+       "options": [
+        "Yes",
+        "No",
+        "Not said"
+       ],
+       "answer": 0,
+       "why": "je la prends = I'll take it."
+      },
+      {
+       "q": "The shop assistant asks your shoe size. What do you hear?",
+       "options": [
+        "Vous faites quelle pointure ?",
+        "Vous faites quel métier ?",
+        "Vous avez quel âge ?"
+       ],
+       "answer": 0,
+       "why": "une pointure = a shoe size."
+      },
+      {
+       "q": "What costs less?",
+       "x": "Le pull est moins cher que la veste.",
+       "options": [
+        "the jumper",
+        "the jacket",
+        "both the same"
+       ],
+       "answer": 0,
+       "why": "moins cher que = cheaper than."
+      },
+      {
+       "q": "What is wrong?",
+       "x": "Cette couleur ne me va pas.",
+       "options": [
+        "the size",
+        "the colour",
+        "the price"
+       ],
+       "answer": 1,
+       "why": "ne me va pas = doesn't suit me."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Elle ___ une robe rouge. (porter)",
+       "x": "porte",
+       "en": "She is wearing a red dress.",
+       "why": "porter: elle porte."
+      },
+      {
+       "q": "Je cherche ___ pantalon noir.",
+       "x": "un",
+       "en": "I am looking for black trousers.",
+       "why": "One pair is un pantalon."
+      },
+      {
+       "q": "Vous faites quelle ___ ?",
+       "x": "taille",
+       "en": "What size are you? (for a jumper)",
+       "why": "la taille is for clothes."
+      },
+      {
+       "q": "Ce pull ? Je ___ prends.",
+       "x": "le",
+       "en": "This jumper? I'll take it.",
+       "why": "un pull: le."
+      },
+      {
+       "q": "Ces chaussettes ? Je ___ prends.",
+       "x": "les",
+       "en": "These socks? I'll take them.",
+       "why": "Plural: les."
+      },
+      {
+       "q": "Voilà la veste. Vous voulez l'___ ?",
+       "x": "essayer",
+       "en": "Here is the jacket. Do you want to try it on?",
+       "why": "vouloir + infinitive."
+      },
+      {
+       "q": "Vous avez cette robe ___ bleu ?",
+       "x": "en",
+       "en": "Do you have this dress in blue?",
+       "why": "en + colour."
+      },
+      {
+       "q": "Cette chemise ne ___ va pas.",
+       "x": "me",
+       "en": "This shirt doesn't suit me.",
+       "why": "me va = suits me."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'm wearing a blue jacket.",
+       "x": "Je porte une veste bleue.",
+       "why": "bleue goes after veste."
+      },
+      {
+       "en": "Can I try on this shirt?",
+       "x": "Je peux essayer cette chemise ?",
+       "why": "pouvoir + infinitive.",
+       "alts": [
+        "Est-ce que je peux essayer cette chemise ?",
+        "Puis-je essayer cette chemise ?"
+       ]
+      },
+      {
+       "en": "Do you have it in black? (a jumper, polite)",
+       "x": "Vous l'avez en noir ?",
+       "why": "le becomes l' before avez.",
+       "alts": [
+        "L'avez-vous en noir ?",
+        "Est-ce que vous l'avez en noir ?"
+       ]
+      },
+      {
+       "en": "These trousers are too long.",
+       "x": "Ce pantalon est trop long.",
+       "why": "un pantalon is singular."
+      },
+      {
+       "en": "It doesn't suit me.",
+       "x": "Ça ne me va pas.",
+       "why": "ne + me + va + pas.",
+       "alts": [
+        "Ça ne me va pas bien.",
+        "Cela ne me va pas.",
+        "Il ne me va pas.",
+        "Elle ne me va pas."
+       ]
+      },
+      {
+       "en": "I'll take them. (the shoes)",
+       "x": "Je les prends.",
+       "why": "les goes before the verb.",
+       "alts": [
+        "Je vais les prendre."
+       ]
+      },
+      {
+       "en": "Where are the fitting rooms?",
+       "x": "Où sont les cabines ?",
+       "why": "une cabine = a fitting room.",
+       "alts": [
+        "Où sont les cabines d'essayage ?",
+        "Les cabines sont où ?",
+        "Où se trouvent les cabines ?"
+       ]
+      },
+      {
+       "en": "She bought a red dress yesterday.",
+       "x": "Elle a acheté une robe rouge hier.",
+       "why": "rouge goes after robe.",
+       "alts": [
+        "Hier, elle a acheté une robe rouge."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "This jumper is more expensive than the shirt.",
+       "x": "Ce pull est plus cher que la chemise.",
+       "chips": [
+        "ce",
+        "pull",
+        "est",
+        "plus",
+        "cher",
+        "que",
+        "la",
+        "chemise"
+       ]
+      },
+      {
+       "en": "I am looking for black shoes.",
+       "x": "Je cherche des chaussures noires.",
+       "chips": [
+        "je",
+        "cherche",
+        "des",
+        "chaussures",
+        "noires"
+       ]
+      },
+      {
+       "en": "I'm not taking it. (the jacket)",
+       "x": "Je ne la prends pas.",
+       "chips": [
+        "je",
+        "ne",
+        "la",
+        "prends",
+        "pas"
+       ]
+      },
+      {
+       "en": "Can I try on this skirt?",
+       "x": "Je peux essayer cette jupe ?",
+       "chips": [
+        "je",
+        "peux",
+        "essayer",
+        "cette",
+        "jupe"
+       ]
+      },
+      {
+       "en": "He puts on his coat and his shoes.",
+       "x": "Il met son manteau et ses chaussures.",
+       "chips": [
+        "il",
+        "met",
+        "son",
+        "manteau",
+        "et",
+        "ses",
+        "chaussures"
+       ],
+       "alts": [
+        "Il met ses chaussures et son manteau."
+       ]
+      },
+      {
+       "en": "My brother never wears a shirt.",
+       "x": "Mon frère ne porte jamais de chemise.",
+       "chips": [
+        "mon",
+        "frère",
+        "ne",
+        "porte",
+        "jamais",
+        "de",
+        "chemise"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What are you wearing today? Write about something you bought: what it is, its colour, and whether you like it.",
+       "checks": [
+        {
+         "label": "What you are wearing",
+         "type": "regex",
+         "pattern": "porte|j[\\'’]ai mis",
+         "flags": "i"
+        },
+        {
+         "label": "A colour",
+         "type": "regex",
+         "pattern": "noir|blanc|gris|rouge|bleu|vert|jaune|rose|marron",
+         "flags": "i"
+        },
+        {
+         "label": "What you bought",
+         "type": "regex",
+         "pattern": "achet[ée]",
+         "flags": "i"
+        }
+       ],
+       "model": "Aujourd'hui, je porte un pantalon noir et un pull gris. Samedi, j'ai acheté des chaussures rouges. Je les aime beaucoup."
       }
      ]
     }
@@ -1942,7 +2579,10 @@
     },
     {
      "x": "Elle a pris son vélo et ses cartes.",
-     "en": "She took her bicycle and her maps."
+     "en": "She took her bicycle and her maps.",
+     "alts": [
+      "Elle a pris son vélo et ces cartes."
+     ]
     },
     {
      "x": "Ces jours-là, Lucien reste seul.",
@@ -2546,6 +3186,51 @@
     "que",
     "moi"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "You want the red socks. What do you say?",
+   "options": [
+    "Je les prends.",
+    "Je le prends.",
+    "Je la prends."
+   ],
+   "answer": 0,
+   "why": "Plural: les.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Il ___ une veste noire. (porter)",
+   "en": "He is wearing a black jacket.",
+   "x": "porte",
+   "why": "porter: il porte.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "type",
+   "en": "Can I try on these trousers?",
+   "x": "Je peux essayer ce pantalon ?",
+   "alts": [
+    "Est-ce que je peux essayer ce pantalon ?",
+    "Puis-je essayer ce pantalon ?"
+   ],
+   "why": "One pair of trousers is un pantalon.",
+   "lesson": "a1-10-l4"
+  },
+  {
+   "kind": "order",
+   "en": "This skirt doesn't suit me.",
+   "x": "Cette jupe ne me va pas.",
+   "chips": [
+    "cette",
+    "jupe",
+    "ne",
+    "me",
+    "va",
+    "pas"
+   ],
+   "lesson": "a1-10-l4"
   }
  ]
 }

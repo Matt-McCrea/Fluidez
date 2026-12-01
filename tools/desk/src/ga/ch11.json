@@ -1567,7 +1567,10 @@
          "label": "Can",
          "type": "contains",
          "any": [
-          "is féidir liom"
+          "is féidir liom",
+          "tig liom",
+          "thig liom",
+          "in ann"
          ]
         },
         {
@@ -1583,7 +1586,10 @@
          "any": [
           "caithfidh mé",
           "tá orm",
-          "ní mór dom"
+          "ní mór dom",
+          "is gá dom",
+          "is éigean dom",
+          "tá agam le"
          ]
         }
        ],
@@ -2821,10 +2827,10 @@
   {
    "kind": "order",
    "lesson": "a1-11-l2",
-   "en": "Turn right at the corner. (to one)",
-   "x": "Cas ar dheis ag an gcoirnéal.",
+   "en": "Turn left at the corner. (to one)",
+   "x": "Cas ar chlé ag an gcoirnéal.",
    "alts": [
-    "Ag an gcoirnéal cas ar dheis."
+    "Ag an gcoirnéal cas ar chlé."
    ],
    "why": "The command first, then the side, then the place."
   },

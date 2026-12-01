@@ -1462,8 +1462,8 @@
     "help": "Write it in Spanish.",
     "items": [
      {
-      "en": "I speak English and a little Spanish.",
-      "x": "Hablo inglés y un poco de español."
+      "en": "I speak English and I live in Bogotá.",
+      "x": "Hablo inglés y vivo en Bogotá."
      },
      {
       "en": "Where do you live? (to a friend)",
@@ -1474,8 +1474,8 @@
       "x": "Comemos en casa."
      },
      {
-      "en": "Laura doesn't speak French.",
-      "x": "Laura no habla francés."
+      "en": "Laura doesn't speak Spanish.",
+      "x": "Laura no habla español."
      },
      {
       "en": "They live in Cali.",
@@ -2474,36 +2474,45 @@
     "title": "Into Spanish",
     "items": [
      {
-      "en": "Vale is very serious, but today she's cheerful.",
-      "x": "Vale es muy seria, pero hoy está alegre."
+      "en": "Laura is very famous, but she's bored.",
+      "x": "Laura es muy famosa, pero está aburrida."
      },
      {
-      "en": "Hernando is calm, but today he's angry.",
-      "x": "Hernando es tranquilo, pero hoy está bravo."
+      "en": "The teacher is from Ireland and he's tired. (a man)",
+      "x": "El profesor es de Irlanda y está cansado."
      },
      {
-      "en": "My sister is ill and has a fever.",
-      "x": "Mi hermana está enferma y tiene fiebre."
+      "en": "My sister is at the university.",
+      "x": "Mi hermana está en la universidad."
      },
      {
-      "en": "The milk has gone off today.",
-      "x": "La leche está mala hoy."
+      "en": "The coffee is cold.",
+      "x": "El café está frío.",
+      "alts": [
+       "Está frío el café."
+      ]
      },
      {
-      "en": "Simón is a very nervous bird.",
-      "x": "Simón es muy nervioso."
+      "en": "The conversation is very important.",
+      "x": "La conversación es muy importante."
      },
      {
-      "en": "Today Tomás is very tired, but Vale is calm.",
-      "x": "Hoy Tomás está muy cansado, pero Vale está tranquila."
+      "en": "I'm very tired, but I'm fine. (a man speaking)",
+      "x": "Estoy muy cansado, pero estoy bien.",
+      "alts": [
+       "Estoy muy cansado, pero bien."
+      ]
      },
      {
-      "en": "How is the coffee?\nIt's really delicious.",
-      "x": "¿Cómo está el café?\nEstá muy rico."
+      "en": "How is the soup?\nIt's delicious.",
+      "x": "¿Cómo está la sopa?\nEstá deliciosa.",
+      "alts": [
+       "¿[Cómo|Qué tal] está la sopa?\nEstá [deliciosa|muy rica|buenísima|riquísima|muy buena|realmente deliciosa]."
+      ]
      },
      {
-      "en": "My friends are very nice.",
-      "x": "Mis amigos son muy simpáticos."
+      "en": "The city is very popular.",
+      "x": "La ciudad es muy popular."
      }
     ]
    }
@@ -3382,8 +3391,11 @@
       "x": "Sí, soy yo."
      },
      {
-      "en": "What's this? (near you)",
-      "x": "¿Qué es esto?"
+      "en": "What's this? (you're holding it)",
+      "x": "¿Qué es esto?",
+      "alts": [
+       "¿Esto qué es?"
+      ]
      },
      {
       "en": "It's a dictionary.",
@@ -3545,7 +3557,7 @@
    [
     "Point at something near you and ask what it is.|¿Qué es esto?",
     {
-     "en": "What's this? (near you)",
+     "en": "What's this? (you're holding it)",
      "x": "¿Qué es esto?"
     }
    ],

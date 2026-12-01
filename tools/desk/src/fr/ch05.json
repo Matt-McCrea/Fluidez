@@ -8,7 +8,8 @@
   "say where you are going and where you come from",
   "ask and follow directions",
   "say where something is",
-  "tell the time and the days of the week"
+  "tell the time and the days of the week",
+  "buy a ticket and take a room in a hotel"
  ],
  "lessons": [
   {
@@ -236,7 +237,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Je vais ___ musée.",
@@ -269,14 +270,15 @@
        "why": "à + l' doesn't change."
       },
       {
-       "q": "Ils viennent ___ magasins.",
+       "q": "Where is she going?",
+       "x": "Elle vient du musée et elle va à la gare.",
        "options": [
-        "du",
-        "de l'",
-        "des"
+        "to the museum",
+        "to the post office",
+        "to the station"
        ],
        "answer": 2,
-       "why": "de + les = des."
+       "why": "elle va à = she is going to; elle vient de = she is coming from."
       },
       {
        "q": "Tu vas ___ Samia ?",
@@ -289,14 +291,15 @@
        "why": "chez = to someone's home."
       },
       {
-       "q": "On va au musée ___ pied.",
+       "q": "How does Théo go?",
+       "x": "Théo va chez Samia à pied.",
        "options": [
-        "en",
-        "à",
-        "sur"
+        "by bike",
+        "on foot",
+        "by tram"
        ],
        "answer": 1,
-       "why": "on foot = à pied."
+       "why": "à pied = on foot."
       },
       {
        "q": "Vous ___ le tram ?",
@@ -309,14 +312,15 @@
        "why": "vous prenez."
       },
       {
-       "q": "Théo ___ de la poste.",
+       "q": "Where are they coming from?",
+       "x": "Ils viennent de l'hôpital.",
        "options": [
-        "viens",
-        "vient",
-        "viennent"
+        "the school",
+        "the bridge",
+        "the hospital"
        ],
-       "answer": 1,
-       "why": "One person: vient."
+       "answer": 2,
+       "why": "de l'hôpital = from the hospital."
       }
      ]
     },
@@ -325,44 +329,52 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Nous ___ au musée. (go)",
+       "q": "Nous ___ au musée.",
        "x": "allons",
-       "why": "nous allons."
+       "why": "nous allons.",
+       "en": "We are going to the museum."
       },
       {
-       "q": "Ils ___ chez Claire. (go)",
+       "q": "Ils ___ chez Claire.",
        "x": "vont",
-       "why": "ils vont."
+       "why": "ils vont.",
+       "en": "They are going to Claire's."
       },
       {
-       "q": "Tu ___ de la gare ? (come)",
+       "q": "Tu ___ de la gare ?",
        "x": "viens",
-       "why": "tu viens."
+       "why": "tu viens.",
+       "en": "Are you coming from the station? (to a friend)"
       },
       {
-       "q": "Je ___ le tram. (take)",
+       "q": "Je ___ le tram.",
        "x": "prends",
-       "why": "je prends."
+       "why": "je prends.",
+       "en": "I take the tram."
       },
       {
-       "q": "Elle ___ à pied. (goes)",
+       "q": "Elle ___ à pied.",
        "x": "va",
-       "why": "elle va."
+       "why": "elle va.",
+       "en": "She goes on foot."
       },
       {
-       "q": "Vous ___ de la ville ? (come)",
+       "q": "Vous ___ de la ville ?",
        "x": "venez",
-       "why": "vous venez."
+       "why": "vous venez.",
+       "en": "Are you coming from town? (polite)"
       },
       {
-       "q": "Karim et Nina ___ au pont. (go)",
+       "q": "Karim et Nina ___ au pont.",
        "x": "vont",
-       "why": "Two people: vont."
+       "why": "Two people: vont.",
+       "en": "Karim and Nina are going to the bridge."
       },
       {
-       "q": "Samia ___ de l'hôpital. (comes)",
+       "q": "Samia ___ de l'hôpital.",
        "x": "vient",
-       "why": "One person: vient."
+       "why": "One person: vient.",
+       "en": "Samia is coming from the hospital."
       }
      ]
     },
@@ -493,6 +505,30 @@
         "la",
         "gare"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you go in a normal week, and how you go there.",
+       "checks": [
+        {
+         "label": "Where you go",
+         "type": "regex",
+         "pattern": "je (vais|prends)",
+         "flags": "i"
+        },
+        {
+         "label": "How",
+         "type": "regex",
+         "pattern": "à (pied|v[ée]lo)|a (pied|velo)|en (tram|train|bus|voiture|m[ée]tro)|le (tram|train|bus|m[ée]tro)",
+         "flags": "i"
+        }
+       ],
+       "model": "Je vais à l'école en tram. Je vais à la gare à pied."
       }
      ]
     }
@@ -721,7 +757,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right sentence",
+     "title": "Read and pick",
      "items": [
       {
        "q": "To a stranger: 'Turn left'",
@@ -754,24 +790,26 @@
        "why": "opposite = en face de."
       },
       {
-       "q": "near the bridge",
+       "q": "Where do you turn?",
+       "x": "Allez tout droit, puis tournez à gauche.",
        "options": [
-        "près du pont",
-        "près le pont",
-        "près de pont"
+        "right",
+        "left",
+        "nowhere"
        ],
-       "answer": 0,
-       "why": "near = près de, and de + le = du."
+       "answer": 1,
+       "why": "à gauche = to the left."
       },
       {
-       "q": "To a friend: 'Go straight on'",
+       "q": "What is in the middle?",
+       "x": "La poste est entre la gare et le musée.",
        "options": [
-        "Vas tout droit",
-        "Allez tout droit",
-        "Va tout droit"
+        "the station",
+        "the post office",
+        "the museum"
        ],
-       "answer": 2,
-       "why": "To a friend, aller is va, with no s."
+       "answer": 1,
+       "why": "entre = between."
       },
       {
        "q": "the second street",
@@ -784,14 +822,15 @@
        "why": "rue is feminine."
       },
       {
-       "q": "far from the post office",
+       "q": "Which street do you take?",
+       "x": "Ne prenez pas la première rue, prenez la deuxième.",
        "options": [
-        "loin la poste",
-        "loin de la poste",
-        "loin à la poste"
+        "the first",
+        "the second",
+        "the third"
        ],
        "answer": 1,
-       "why": "far from = loin de."
+       "why": "ne ... pas = not; la deuxième = the second."
       },
       {
        "q": "To a stranger: 'Don't turn right'",
@@ -810,47 +849,55 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Le musée est ___ du pont. (near)",
+       "q": "Le musée est ___ du pont.",
        "x": "près",
        "why": "near = près de.",
        "alts": [
         "proche"
-       ]
+       ],
+       "en": "The museum is near the bridge."
       },
       {
-       "q": "La poste est ___ la gare. (opposite)",
+       "q": "La poste est ___ la gare.",
        "x": "en face de",
-       "why": "opposite = en face de."
+       "why": "opposite = en face de.",
+       "en": "The post office is opposite the station."
       },
       {
-       "q": "Excusez-moi, je ___ la gare. (am looking for)",
+       "q": "Excusez-moi, je ___ la gare.",
        "x": "cherche",
-       "why": "je cherche."
+       "why": "je cherche.",
+       "en": "Excuse me, I'm looking for the station."
       },
       {
-       "q": "Va tout ___ ! (straight)",
+       "q": "Va tout ___ !",
        "x": "droit",
-       "why": "tout droit = straight on."
+       "why": "tout droit = straight on.",
+       "en": "Go straight on!"
       },
       {
-       "q": "Tournez à ___, puis à droite. (left)",
+       "q": "Tournez à ___, puis à droite.",
        "x": "gauche",
-       "why": "à gauche = to the left."
+       "why": "à gauche = to the left.",
+       "en": "Turn left, then right."
       },
       {
-       "q": "Le café est ___ la poste et la gare. (between)",
+       "q": "Le café est ___ la poste et la gare.",
        "x": "entre",
-       "why": "entre means between."
+       "why": "entre means between.",
+       "en": "The café is between the post office and the station."
       },
       {
-       "q": "Samia est ___ la porte. (in front of)",
+       "q": "Samia est ___ la porte.",
        "x": "devant",
-       "why": "devant means in front of."
+       "why": "devant means in front of.",
+       "en": "Samia is in front of the door."
       },
       {
-       "q": "La gare est ___ de la maison. (far)",
+       "q": "La gare est ___ de la maison.",
        "x": "loin",
-       "why": "loin de means far from."
+       "why": "loin de means far from.",
+       "en": "The station is far from the house."
       }
      ]
     },
@@ -979,7 +1026,34 @@
         "musée",
         "à",
         "pied"
+       ],
+       "alts": [
+        "Ne prends pas le tram, va à pied au musée."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Where is your home? Write what it is next to, opposite or near.",
+       "checks": [
+        {
+         "label": "Your home",
+         "type": "regex",
+         "pattern": "maison|immeuble|appartement|j['’]habite",
+         "flags": "i"
+        },
+        {
+         "label": "Near what",
+         "type": "regex",
+         "pattern": "pr[èe]s|loin|[àa] c[ôo]t[ée]|en face|devant|derri[èe]re|entre",
+         "flags": "i"
+        }
+       ],
+       "model": "J'habite rue du Pont. Ma maison est à côté de la poste, en face d'une école."
       }
      ]
     }
@@ -1218,17 +1292,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "3:15",
+       "q": "What time is it?",
+       "x": "Il est midi moins le quart.",
        "options": [
-        "trois heures moins le quart",
-        "trois heures et quart",
-        "trois heures et demie"
+        "12:15",
+        "11:45",
+        "12:45"
        ],
        "answer": 1,
-       "why": "Quarter past = et quart."
+       "why": "moins le quart = quarter to."
       },
       {
        "q": "3:45",
@@ -1271,14 +1346,15 @@
        "why": "60 plus 15."
       },
       {
-       "q": "80",
+       "q": "When does it close?",
+       "x": "Le magasin est ouvert de neuf heures à dix-neuf heures.",
        "options": [
-        "soixante-vingt",
-        "quatre-dix",
-        "quatre-vingts"
+        "at 9 pm",
+        "at 7 pm",
+        "at 5 pm"
        ],
-       "answer": 2,
-       "why": "80 = quatre-vingts."
+       "answer": 1,
+       "why": "dix-neuf heures = 19:00."
       },
       {
        "q": "Elle n'est pas à l'heure : elle est ___.",
@@ -1291,14 +1367,15 @@
        "why": "Late = en retard. À l'heure = on time."
       },
       {
-       "q": "16 h 10",
+       "q": "When do they work late?",
+       "x": "Le lundi, ils travaillent tard.",
        "options": [
-        "six heures dix",
-        "seize heures dix",
-        "seize heure dix"
+        "this Monday",
+        "every Monday",
+        "every day"
        ],
        "answer": 1,
-       "why": "Seize = 16, and heures has an s."
+       "why": "le lundi = on Mondays."
       }
      ]
     },
@@ -1307,44 +1384,52 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Il est deux heures ___ quart. (quarter past)",
+       "q": "Il est deux heures ___ quart.",
        "x": "et",
-       "why": "et quart."
+       "why": "et quart.",
+       "en": "It's quarter past two."
       },
       {
-       "q": "Il est trois heures ___ le quart. (2:45)",
+       "q": "Il est trois heures ___ le quart.",
        "x": "moins",
-       "why": "moins le quart."
+       "why": "moins le quart.",
+       "en": "It's quarter to three."
       },
       {
-       "q": "Il est quatre heures ___. (half past)",
+       "q": "Il est quatre heures ___.",
        "x": "et demie",
-       "why": "et demie."
+       "why": "et demie.",
+       "en": "It's half past four."
       },
       {
-       "q": "Je suis au lycée ___ huit heures. (at)",
+       "q": "Je suis au lycée ___ huit heures.",
        "x": "à",
-       "why": "At a time: à."
+       "why": "At a time: à.",
+       "en": "I'm at the lycée at eight."
       },
       {
        "q": "Aujourd'hui, c'est lundi. Demain, c'est ___.",
        "x": "mardi",
-       "why": "The day after lundi."
+       "why": "The day after lundi.",
+       "en": "Today is Monday. Tomorrow is Tuesday."
       },
       {
-       "q": "Le lycée est ouvert du lundi ___ vendredi. (to)",
+       "q": "Le lycée est ouvert du lundi ___ vendredi.",
        "x": "au",
-       "why": "du lundi au vendredi = from Monday to Friday."
+       "why": "du lundi au vendredi = from Monday to Friday.",
+       "en": "The lycée is open from Monday to Friday."
       },
       {
-       "q": "Je travaille ___ lundi. (every Monday)",
+       "q": "Je travaille ___ lundi.",
        "x": "le",
-       "why": "le lundi."
+       "why": "le lundi.",
+       "en": "I work every Monday."
       },
       {
-       "q": "Il est ___ heures. (4 o'clock)",
+       "q": "Il est ___ heures.",
        "x": "quatre",
-       "why": "quatre heures."
+       "why": "quatre heures.",
+       "en": "It's four o'clock."
       }
      ]
     },
@@ -1435,6 +1520,593 @@
       {
        "x": "aujourd'hui",
        "en": "today"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Which days do you work or study? From what time to what time?",
+       "checks": [
+        {
+         "label": "A day",
+         "type": "regex",
+         "pattern": "lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche",
+         "flags": "i"
+        },
+        {
+         "label": "The times",
+         "type": "regex",
+         "pattern": "heure|midi|minuit|\\d ?h",
+         "flags": "i"
+        }
+       ],
+       "model": "Je travaille le lundi et le mardi, de neuf heures à dix-sept heures."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-05-l4",
+   "title": "Tickets and a hotel",
+   "canDo": "buy a ticket, say how you travel, and take a room in a hotel",
+   "intro": "Buy a train or bus ticket and take a room in a hotel. Je voudrais means I'd like, and the thing you want comes right after it.",
+   "words": [
+    {
+     "x": "je voudrais",
+     "en": "I would like"
+    },
+    {
+     "x": "un billet",
+     "en": "a ticket"
+    },
+    {
+     "x": "un aller simple",
+     "en": "a single ticket"
+    },
+    {
+     "x": "un aller-retour",
+     "en": "a return ticket"
+    },
+    {
+     "x": "un quai",
+     "en": "a platform"
+    },
+    {
+     "x": "un bus",
+     "en": "a bus"
+    },
+    {
+     "x": "une voiture",
+     "en": "a car"
+    },
+    {
+     "x": "un avion",
+     "en": "a plane"
+    },
+    {
+     "x": "un hôtel",
+     "en": "a hotel"
+    },
+    {
+     "x": "réserver",
+     "en": "to book"
+    },
+    {
+     "x": "une nuit",
+     "en": "a night"
+    },
+    {
+     "x": "une salle de bains",
+     "en": "a bathroom"
+    },
+    {
+     "x": "le petit déjeuner",
+     "en": "breakfast"
+    },
+    {
+     "x": "un passeport",
+     "en": "a passport"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Tickets"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Je voudrais un billet pour Lyon</i>: I'd like a ticket to Lyon",
+      "<i>Un aller simple, s'il vous plaît</i>: A single, please",
+      "<i>Un aller-retour, s'il vous plaît</i>: A return, please",
+      "<i>C'est combien ?</i>: How much is it?",
+      "<i>C'est quel quai pour Lyon ?</i>: Which platform is it for Lyon?",
+      "<i>Le train est à quelle heure ?</i>: What time is the train?"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "With a ticket, to is <b>pour</b>: <i>un billet pour Lyon</i>. With <i>aller</i> (to go) and a town, to is <b>à</b>: <i>je vais à Lyon</i>."
+    },
+    {
+     "t": "h",
+     "text": "How you travel"
+    },
+    {
+     "t": "table",
+     "head": [
+      "French",
+      "English"
+     ],
+     "rows": [
+      [
+       "en train",
+       "by train"
+      ],
+      [
+       "en bus",
+       "by bus"
+      ],
+      [
+       "en tram",
+       "by tram"
+      ],
+      [
+       "en voiture",
+       "by car"
+      ],
+      [
+       "en avion",
+       "by plane"
+      ],
+      [
+       "à vélo",
+       "by bike"
+      ],
+      [
+       "à pied",
+       "on foot"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Nous allons à Dole en voiture.",
+       "en": "We are going to Dole by car."
+      },
+      {
+       "x": "Samia prend le bus de huit heures.",
+       "en": "Samia is taking the eight o'clock bus."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "At the hotel"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Je voudrais réserver une chambre</i>: I'd like to book a room",
+      "<i>Vous avez une chambre pour ce soir ?</i>: Do you have a room for tonight?",
+      "<i>une chambre pour deux personnes, pour trois nuits</i>: a room for two people, for three nights",
+      "<i>une chambre avec salle de bains</i>: a room with a bathroom",
+      "<i>J'ai une réservation au nom de Walsh</i>: I have a booking in the name of Walsh",
+      "<i>Le petit déjeuner est à quelle heure ?</i>: What time is breakfast?",
+      "<i>Votre passeport, s'il vous plaît</i>: Your passport, please"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "La chambre est au deuxième étage.",
+       "en": "The room is on the second floor."
+      },
+      {
+       "x": "Le petit déjeuner est de sept heures à dix heures.",
+       "en": "Breakfast is from seven to ten."
+      },
+      {
+       "x": "La salle de bains est en face de la chambre.",
+       "en": "The bathroom is opposite the bedroom."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>Je vais à Lyon sur le train</i> is wrong. Say <i>Je vais à Lyon en train</i>."
+    }
+   ],
+   "rules": [
+    "I'd like a ticket to Lyon: je voudrais un billet pour Lyon",
+    "single, return: un aller simple, un aller-retour",
+    "by train, by car: en train, en voiture",
+    "a room for two nights: une chambre pour deux nuits",
+    "What time is breakfast?: Le petit déjeuner est à quelle heure ?"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "un billet",
+       "en": "a ticket"
+      },
+      {
+       "x": "un aller simple",
+       "en": "a single ticket"
+      },
+      {
+       "x": "un aller-retour",
+       "en": "a return ticket"
+      },
+      {
+       "x": "un quai",
+       "en": "a platform"
+      },
+      {
+       "x": "une voiture",
+       "en": "a car"
+      },
+      {
+       "x": "le petit déjeuner",
+       "en": "breakfast"
+      },
+      {
+       "x": "une salle de bains",
+       "en": "a bathroom"
+      },
+      {
+       "x": "une nuit",
+       "en": "a night"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What kind of ticket is it?",
+       "x": "Un aller simple pour Dole, s'il vous plaît.",
+       "options": [
+        "there and back",
+        "one way",
+        "for two people"
+       ],
+       "answer": 1,
+       "why": "un aller simple = a single."
+      },
+      {
+       "q": "You come down at half past ten. Is there breakfast?",
+       "x": "Le petit déjeuner est de sept heures à dix heures.",
+       "options": [
+        "No",
+        "Yes",
+        "Not said"
+       ],
+       "answer": 0,
+       "why": "It ends at ten."
+      },
+      {
+       "q": "You want to go there and come back. What do you ask for?",
+       "options": [
+        "un aller simple",
+        "un passeport",
+        "un aller-retour"
+       ],
+       "answer": 2,
+       "why": "aller = going, retour = coming back."
+      },
+      {
+       "q": "What does the room have?",
+       "x": "Nous avons une chambre avec salle de bains.",
+       "options": [
+        "a kitchen",
+        "a bathroom",
+        "a balcony"
+       ],
+       "answer": 1,
+       "why": "une salle de bains = a bathroom."
+      },
+      {
+       "q": "You booked a room last week. What do you say at the hotel?",
+       "options": [
+        "Vous avez une chambre ?",
+        "Je voudrais un billet.",
+        "J'ai une réservation."
+       ],
+       "answer": 2,
+       "why": "une réservation = a booking."
+      },
+      {
+       "q": "What do they want to know?",
+       "x": "C'est quel quai pour Lyon ?",
+       "options": [
+        "the time",
+        "the platform",
+        "the price"
+       ],
+       "answer": 1,
+       "why": "un quai = a platform."
+      },
+      {
+       "q": "How is Samia coming?",
+       "x": "Théo vient en voiture, mais Samia prend le bus.",
+       "options": [
+        "by car",
+        "by bus",
+        "by plane"
+       ],
+       "answer": 1,
+       "why": "elle prend le bus = she takes the bus."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Je voudrais un billet ___ Lyon.",
+       "x": "pour",
+       "en": "I'd like a ticket to Lyon.",
+       "why": "a ticket to = un billet pour."
+      },
+      {
+       "q": "Nous allons à Lyon ___ voiture.",
+       "x": "en",
+       "en": "We are going to Lyon by car.",
+       "why": "en voiture = by car."
+      },
+      {
+       "q": "J'ai une réservation au ___ de Walsh.",
+       "x": "nom",
+       "en": "I have a booking in the name of Walsh.",
+       "why": "au nom de = in the name of."
+      },
+      {
+       "q": "Une chambre pour deux ___, s'il vous plaît.",
+       "x": "nuits",
+       "en": "A room for two nights, please.",
+       "why": "une nuit = a night."
+      },
+      {
+       "q": "C'est quel ___ pour Dole ?",
+       "x": "quai",
+       "en": "Which platform is it for Dole?",
+       "why": "un quai = a platform."
+      },
+      {
+       "q": "Le petit ___ est à quelle heure ?",
+       "x": "déjeuner",
+       "en": "What time is breakfast?",
+       "why": "le petit déjeuner = breakfast."
+      },
+      {
+       "q": "Votre ___, s'il vous plaît.",
+       "x": "passeport",
+       "en": "Your passport, please.",
+       "why": "un passeport = a passport."
+      },
+      {
+       "q": "Un aller-___ pour Lyon, s'il vous plaît.",
+       "x": "retour",
+       "en": "A return to Lyon, please.",
+       "why": "un aller-retour = a return."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'd like a ticket to Lyon, please.",
+       "x": "Je voudrais un billet pour Lyon, s'il vous plaît.",
+       "why": "a ticket to = un billet pour.",
+       "alts": [
+        "Un billet pour Lyon, s'il vous plaît.",
+        "J'aimerais un billet pour Lyon, s'il vous plaît.",
+        "Je voudrais un billet pour Lyon, s'il te plaît."
+       ]
+      },
+      {
+       "en": "A single to Dole, please.",
+       "x": "Un aller simple pour Dole, s'il vous plaît.",
+       "why": "un aller simple = a single.",
+       "alts": [
+        "Un aller pour Dole, s'il vous plaît.",
+        "Je voudrais un aller simple pour Dole, s'il vous plaît.",
+        "Un billet simple pour Dole, s'il vous plaît."
+       ]
+      },
+      {
+       "en": "I'm going to Lyon by train.",
+       "x": "Je vais à Lyon en train.",
+       "why": "en train = by train.",
+       "alts": [
+        "Je vais en train à Lyon.",
+        "Je prends le train pour Lyon.",
+        "Je prends le train pour aller à Lyon."
+       ]
+      },
+      {
+       "en": "I'd like to book a room.",
+       "x": "Je voudrais réserver une chambre.",
+       "why": "je voudrais + infinitive.",
+       "alts": [
+        "J'aimerais réserver une chambre."
+       ]
+      },
+      {
+       "en": "A room for two people, please.",
+       "x": "Une chambre pour deux personnes, s'il vous plaît.",
+       "why": "une personne = a person.",
+       "alts": [
+        "Une chambre pour deux, s'il vous plaît.",
+        "Une chambre double, s'il vous plaît."
+       ]
+      },
+      {
+       "en": "What time is breakfast?",
+       "x": "Le petit déjeuner est à quelle heure ?",
+       "why": "à quelle heure = at what time.",
+       "alts": [
+        "À quelle heure est le petit déjeuner ?",
+        "Le petit-déjeuner est à quelle heure ?",
+        "À quelle heure est le petit-déjeuner ?",
+        "C'est à quelle heure, le petit déjeuner ?",
+        "À quelle heure est-ce qu'on peut prendre le petit déjeuner ?"
+       ]
+      },
+      {
+       "en": "Where is the bathroom?",
+       "x": "Où est la salle de bains ?",
+       "why": "une salle de bains = a bathroom.",
+       "alts": [
+        "La salle de bains est où ?",
+        "Où est la salle de bain ?",
+        "Où se trouve la salle de bains ?"
+       ]
+      },
+      {
+       "en": "How much is it?",
+       "x": "C'est combien ?",
+       "why": "c'est combien ? = how much is it?",
+       "alts": [
+        "Combien ça coûte ?",
+        "Ça coûte combien ?",
+        "Ça fait combien ?",
+        "Combien est-ce que ça coûte ?",
+        "Combien ça fait ?",
+        "Combien est-ce ?"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "We are going to the hotel by bus.",
+       "x": "Nous allons à l'hôtel en bus.",
+       "chips": [
+        "nous",
+        "allons",
+        "à",
+        "l'hôtel",
+        "en",
+        "bus"
+       ]
+      },
+      {
+       "en": "I have a booking for two nights.",
+       "x": "J'ai une réservation pour deux nuits.",
+       "chips": [
+        "j'ai",
+        "une",
+        "réservation",
+        "pour",
+        "deux",
+        "nuits"
+       ]
+      },
+      {
+       "en": "The bathroom is next to the bedroom.",
+       "x": "La salle de bains est à côté de la chambre.",
+       "chips": [
+        "la",
+        "salle",
+        "de",
+        "bains",
+        "est",
+        "à",
+        "côté",
+        "de",
+        "la",
+        "chambre"
+       ]
+      },
+      {
+       "en": "The hotel is opposite the station.",
+       "x": "L'hôtel est en face de la gare.",
+       "chips": [
+        "l'hôtel",
+        "est",
+        "en",
+        "face",
+        "de",
+        "la",
+        "gare"
+       ]
+      },
+      {
+       "en": "Do you have a room for tomorrow?",
+       "x": "Vous avez une chambre pour demain ?",
+       "chips": [
+        "vous",
+        "avez",
+        "une",
+        "chambre",
+        "pour",
+        "demain"
+       ]
+      },
+      {
+       "en": "I would like a return to Lyon.",
+       "x": "Je voudrais un aller-retour pour Lyon.",
+       "chips": [
+        "je",
+        "voudrais",
+        "un",
+        "aller-retour",
+        "pour",
+        "Lyon"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Where would you like to go? Ask for a ticket there and then for a room.",
+       "checks": [
+        {
+         "label": "A ticket",
+         "type": "regex",
+         "pattern": "billet|\\baller\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A room",
+         "type": "regex",
+         "pattern": "chambre",
+         "flags": "i"
+        },
+        {
+         "label": "How many people or nights",
+         "type": "regex",
+         "pattern": "personne|nuit",
+         "flags": "i"
+        }
+       ],
+       "model": "Bonjour, je voudrais un aller-retour pour Dole, s'il vous plaît. C'est combien ? Bonsoir, vous avez une chambre pour deux personnes, pour trois nuits ?"
       }
      ]
     }
@@ -1859,7 +2531,10 @@
    "lines": [
     {
      "x": "Nina va au musée avec Karim.",
-     "en": "Nina goes to the museum with Karim."
+     "en": "Nina goes to the museum with Karim.",
+     "alts": [
+      "Nina va aux musées avec Karim."
+     ]
     },
     {
      "x": "Ils viennent de la gare.",
@@ -1871,7 +2546,10 @@
     },
     {
      "x": "Samia va aux musées à pied.",
-     "en": "Samia goes to the museums on foot."
+     "en": "Samia goes to the museums on foot.",
+     "alts": [
+      "Samia va au musée à pied."
+     ]
     },
     {
      "x": "Le tram vient du pont Battant.",
@@ -2118,12 +2796,6 @@
        "x": "Excusez-moi, je cherche la gare.",
        "en": "Excuse me, I am looking for the station."
       }
-     ],
-     "model2": [
-      {
-       "x": "Excusez-moi, je cherche le musée.",
-       "en": "Excuse me, I am looking for the museum."
-      }
      ]
     },
     {
@@ -2137,12 +2809,6 @@
       {
        "x": "Allez tout droit, puis tournez à droite.",
        "en": "Go straight on, then turn right."
-      }
-     ],
-     "model2": [
-      {
-       "x": "Tournez à gauche, puis allez tout droit.",
-       "en": "Turn left, then go straight on."
       }
      ]
     },
@@ -2369,38 +3035,43 @@
   },
   {
    "kind": "gap",
-   "q": "Théo et Nina ___ chez Samia. (come)",
+   "q": "Théo et Nina ___ chez Samia.",
    "x": "viennent",
    "why": "Two people: viennent.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l1",
+   "en": "Théo and Nina are coming to Samia's."
   },
   {
    "kind": "gap",
-   "q": "Je ___ au musée à pied. (go)",
+   "q": "Je ___ au musée à pied.",
    "x": "vais",
    "why": "je vais.",
-   "lesson": "a1-05-l1"
+   "lesson": "a1-05-l1",
+   "en": "I go to the museum on foot."
   },
   {
    "kind": "gap",
-   "q": "Excusez-moi, la gare est ___ ? (far)",
+   "q": "Excusez-moi, la gare est ___ ?",
    "x": "loin",
    "why": "loin means far.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l2",
+   "en": "Excuse me, is the station far?"
   },
   {
    "kind": "gap",
-   "q": "Prends la première rue à ___. (left)",
+   "q": "Prends la première rue à ___.",
    "x": "gauche",
    "why": "gauche is left.",
-   "lesson": "a1-05-l2"
+   "lesson": "a1-05-l2",
+   "en": "Take the first street on the left."
   },
   {
    "kind": "gap",
-   "q": "Il est deux heures ___ demie. (2:30)",
+   "q": "Il est deux heures ___ demie.",
    "x": "et",
    "why": "Half past is et demie.",
-   "lesson": "a1-05-l3"
+   "lesson": "a1-05-l3",
+   "en": "It's half past two."
   },
   {
    "kind": "order",
@@ -2436,6 +3107,53 @@
     "à",
     "pied"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "You need a bed for tonight. What do you say at the hotel?",
+   "options": [
+    "C'est quel quai ?",
+    "Un aller simple.",
+    "Vous avez une chambre ?"
+   ],
+   "answer": 2,
+   "why": "une chambre = a room.",
+   "lesson": "a1-05-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Elle va à Dole ___ bus.",
+   "en": "She is going to Dole by bus.",
+   "x": "en",
+   "why": "en bus = by bus.",
+   "lesson": "a1-05-l4"
+  },
+  {
+   "kind": "type",
+   "en": "A return to Dole, please.",
+   "x": "Un aller-retour pour Dole, s'il vous plaît.",
+   "alts": [
+    "Je voudrais un aller-retour pour Dole, s'il vous plaît.",
+    "Un aller-retour pour Dole, s'il te plaît.",
+    "Un aller et retour pour Dole, s'il vous plaît."
+   ],
+   "why": "un aller-retour = a return.",
+   "lesson": "a1-05-l4"
+  },
+  {
+   "kind": "order",
+   "en": "I have a room with a bathroom.",
+   "x": "J'ai une chambre avec salle de bains.",
+   "chips": [
+    "j'ai",
+    "une",
+    "chambre",
+    "avec",
+    "salle",
+    "de",
+    "bains"
+   ],
+   "lesson": "a1-05-l4"
   }
  ]
 }

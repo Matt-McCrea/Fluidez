@@ -59,7 +59,7 @@
       cells.forEach(function (c) {
         if (!c.input) return; var v = c.input.value;
         if (!v.trim()) { c.input.className = 'field cell'; c.fb.textContent = ''; return; }
-        var g = D.grade(v, { x: c.o.x, alts: c.o.alts });
+        var g = D.grade(v, { x: c.o.x, alts: c.o.alts }); if (g.near && !c.o.alts && D.addedAccent(v, c.o.x)) g = { ok: false };
         c.input.className = 'field cell ' + (g.ok ? 'good' : 'bad'); c.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad');
         c.fb.textContent = g.ok ? (g.near ? g.note : 'Right') : 'Not yet';
       });

@@ -1,63 +1,72 @@
 {
  "hear": {
-  "from": "p-no-responde-el-medico-habra-terminado",
-  "title": "Waiting for news",
-  "kind": "conversation",
-  "speakersNote": "Some of it is a clinic receptionist and a patient, then a narrator tells what happens next.",
+  "from": "p-para-que-el-paciente-mejore",
+  "title": "Back at home",
+  "kind": "report",
+  "speakersNote": "A speaker tells how a family helps someone after an operation.",
   "questions": [
    {
-    "q": "About what time does the story start?",
+    "q": "What has the doctor asked the family to do?",
     "options": [
-     "Ten past three",
-     "Ten to four",
-     "Ten past four"
+     "Find a better hospital",
+     "Keep the patient company at home",
+     "Stop the exercises for a few weeks"
     ],
     "answer": 1
    },
    {
-    "q": "Why does the patient keep looking at the clock?",
+    "q": "How did the operation go?",
     "options": [
-     "He has another appointment later",
-     "He is waiting for results and feels nervous",
-     "He thinks the receptionist forgot him"
+     "Well",
+     "Not as they had hoped",
+     "It is too soon to say"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do the exercises need other people?",
+    "options": [
+     "The patient forgets them",
+     "They take too long",
+     "They are hard to do alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What has the daughter arranged?",
+    "options": [
+     "Turns, so that somebody is always there",
+     "A nurse who stays at night",
+     "A room near the clinic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the physiotherapist want?",
+    "options": [
+     "To come more often",
+     "The family to know how to help too",
+     "The patient to walk to the clinic"
     ],
     "answer": 1
    },
    {
-    "q": "Why is the doctor usually a little late?",
+    "q": "How did the patient feel at first, and how is it now?",
     "options": [
-     "He explains everything calmly to each person",
-     "He arrives late every morning",
-     "He has too few receptionists to help him"
+     "Calm at first, worried now",
+     "Afraid at first, and still afraid",
+     "Frustrated at first, more confident now"
     ],
-    "answer": 0
+    "answer": 2
    },
    {
-    "q": "What does the doctor tell the patient?",
+    "q": "How much longer will it take?",
     "options": [
-     "The results are good and there is nothing to worry about",
-     "The tests must be repeated next week",
-     "He needs more tests before he can say anything"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "How does the patient feel when he leaves?",
-    "options": [
-     "Annoyed about the long wait",
-     "Relieved and glad he waited",
-     "Still worried about his health"
+     "A couple of weeks",
+     "A couple of months",
+     "About a year"
     ],
     "answer": 1
-   },
-   {
-    "q": "What does he do on the way home?",
-    "options": [
-     "He phones his family with the good news",
-     "He goes back to work",
-     "He buys something for the other patient"
-    ],
-    "answer": 0
    }
   ]
  },

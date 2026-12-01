@@ -28,7 +28,8 @@
   "count to a thousand",
   "ask for prices and quantities",
   "ask and say the time and the day",
-  "arrange when to meet"
+  "arrange when to meet",
+  "say the date, the months and when your birthday is"
  ],
  "lessons": [
   {
@@ -85,7 +86,7 @@
     {
      "x": "пятьдеся́т",
      "en": "fifty",
-     "tr": "pidʹdisyát"
+     "tr": "pidisyát"
     },
     {
      "x": "сто",
@@ -525,15 +526,17 @@
        "why": "Окно́ is neuter: одно́."
       },
       {
-       "q": "Forty.",
+       "q": "Which number is this?",
        "options": [
-        "пятьдеся́т",
-        "со́рок",
-        "четы́рнадцать",
-        "де́сять"
+        "54",
+        "45",
+        "15",
+        "405"
        ],
        "answer": 1,
-       "why": "со́рок = 40."
+       "why": "со́рок = 40, пять = 5.",
+       "x": "со́рок пять",
+       "tr": "sórak pyatʹ"
       },
       {
        "q": "How many keys?",
@@ -545,6 +548,32 @@
        ],
        "answer": 0,
        "why": "After ско́лько: genitive plural."
+      },
+      {
+       "q": "How many books do they have?",
+       "options": [
+        "two",
+        "five",
+        "seven",
+        "three"
+       ],
+       "answer": 0,
+       "why": "две кни́ги = two books.",
+       "x": "У нас две кни́ги и пять ключе́й.",
+       "tr": "U nas dve knígi i pyatʹ klyuchéy."
+      },
+      {
+       "q": "How many people are here?",
+       "options": [
+        "a few",
+        "five",
+        "a lot",
+        "none"
+       ],
+       "answer": 2,
+       "why": "мно́го = a lot.",
+       "x": "Здесь мно́го люде́й.",
+       "tr": "Zdesʹ mnóga lyudéy."
       }
      ]
     },
@@ -668,7 +697,7 @@
        "x": "Пятьдеся́т рубле́й.",
        "alts": [],
        "why": "After пятьдеся́т: рубле́й.",
-       "tr": "Pidʹdisyát rubléy."
+       "tr": "Pidisyát rubléy."
       }
      ]
     },
@@ -700,6 +729,31 @@
       {
        "x": "сто",
        "en": "100"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write how many keys, books and rooms you have.",
+       "checks": [
+        {
+         "label": "I have",
+         "type": "contains",
+         "any": [
+          "у меня"
+         ]
+        },
+        {
+         "label": "two numbers",
+         "type": "regex",
+         "pattern": "(один|одн|дв[аеу]|три|чет|пят|шест|сем|вос|дев|дес|дцат|сор|сто|много|оди́н|че́т|во́с|де́в|де́с|со́р|мно́го|\\d)[\\s\\S]+(один|одн|дв[аеу]|три|чет|пят|шест|сем|вос|дев|дес|дцат|сор|сто|много|оди́н|во́с|де́в|де́с|со́р|мно́го|\\d)",
+         "flags": "i"
+        }
+       ],
+       "model": "У меня́ два ключа́, пять книг и три ко́мнаты."
       }
      ]
     }
@@ -1052,15 +1106,43 @@
        "why": "After 3: часа́."
       },
       {
-       "q": "On Saturday.",
+       "q": "When do they meet?",
        "options": [
-        "в суббо́та",
-        "в суббо́те",
-        "в суббо́ту",
-        "в суббо́ты"
+        "Tuesday at six",
+        "Thursday at seven",
+        "Tuesday at seven",
+        "Thursday at six"
        ],
-       "answer": 2,
-       "why": "а becomes у."
+       "answer": 3,
+       "why": "четве́рг = Thursday, шесть = six.",
+       "x": "Дава́йте в четве́рг в шесть.",
+       "tr": "Daváyti f chitvérk f shestʹ."
+      },
+      {
+       "q": "When is dinner?",
+       "options": [
+        "at eight in the morning",
+        "at eight in the evening",
+        "at seven in the evening",
+        "at ten in the evening"
+       ],
+       "answer": 1,
+       "why": "во́семь = eight, ве́чера = in the evening.",
+       "x": "У́жин в во́семь часо́в ве́чера.",
+       "tr": "Úzhyn v vósimʹ chisóf véchira."
+      },
+      {
+       "q": "On which day is the speaker at home?",
+       "options": [
+        "Wednesday",
+        "Thursday",
+        "Tuesday",
+        "Friday"
+       ],
+       "answer": 1,
+       "why": "среда́ = Wednesday, за́втра = tomorrow.",
+       "x": "Сего́дня среда́. За́втра я до́ма.",
+       "tr": "Sivódnya sridá. Záftra ya dóma."
       }
      ]
     },
@@ -1240,6 +1322,53 @@
        "tr": "Katóryy chas?"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you do on one day and at what time, and suggest a time to a friend.",
+       "checks": [
+        {
+         "label": "a day",
+         "type": "contains",
+         "any": [
+          "понедельник",
+          "вторник",
+          "среду",
+          "среда",
+          "четверг",
+          "пятницу",
+          "пятница",
+          "субботу",
+          "суббота",
+          "воскресенье",
+          "завтра",
+          "сегодня"
+         ]
+        },
+        {
+         "label": "a time",
+         "type": "contains",
+         "any": [
+          "час",
+          "часа",
+          "часов"
+         ]
+        },
+        {
+         "label": "suggest",
+         "type": "contains",
+         "any": [
+          "давай",
+          "давайте"
+         ]
+        }
+       ],
+       "model": "В понеде́льник в де́вять часо́в я рабо́таю. Дава́й в суббо́ту в пять часо́в."
+      }
+     ]
     }
    ]
   },
@@ -1387,7 +1516,7 @@
       {
        "x": "Чай сто́ит пятьдеся́т рубле́й.",
        "en": "The tea costs fifty roubles.",
-       "tr": "Chay stóit pidʹdisyát rubléy."
+       "tr": "Chay stóit pidisyát rubléy."
       },
       {
        "x": "Ско́лько сто́ят я́блоки?",
@@ -1534,15 +1663,17 @@
        "why": "After пять: рубле́й."
       },
       {
-       "q": "Two roubles.",
+       "q": "What does this person think of the cheese?",
        "options": [
-        "два рубле́й",
-        "два рубль",
-        "два рубли́",
-        "два рубля́"
+        "It is expensive.",
+        "It is cheap.",
+        "It is good.",
+        "It is too big."
        ],
-       "answer": 3,
-       "why": "After два: рубля́."
+       "answer": 0,
+       "why": "до́рого = expensive.",
+       "x": "Сыр сто́ит сто рубле́й. Э́то до́рого.",
+       "tr": "Syr stóit sto rubléy. Éta dóraga."
       },
       {
        "q": "A bottle of water.",
@@ -1576,6 +1707,32 @@
        ],
        "answer": 0,
        "why": "ка́ртой = by card."
+      },
+      {
+       "q": "How much milk does this person want?",
+       "options": [
+        "a kilo",
+        "a piece",
+        "a bottle",
+        "a litre"
+       ],
+       "answer": 3,
+       "why": "литр = litre.",
+       "x": "Да́йте, пожа́луйста, кусо́к сы́ра и литр молока́.",
+       "tr": "Dáyti, pazhálsta, kusók sýra i litr malaká."
+      },
+      {
+       "q": "What does this person ask?",
+       "options": [
+        "how much it costs",
+        "where the market is",
+        "whether that is all",
+        "whether a card is all right"
+       ],
+       "answer": 3,
+       "why": "ка́ртой = by card.",
+       "x": "У вас мо́жно ка́ртой?",
+       "tr": "U vas mózhna kártay?"
       }
      ]
     },
@@ -1731,7 +1888,7 @@
       {
        "en": "It costs fifty roubles.",
        "x": "Э́то сто́ит пятьдеся́т рубле́й.",
-       "tr": "Éta stóit pidʹdisyát rubléy."
+       "tr": "Éta stóit pidisyát rubléy."
       },
       {
        "en": "I am buying potatoes.",
@@ -1751,6 +1908,693 @@
         "Ка́ртой мо́жно?",
         "Мо́жно плати́ть ка́ртой?"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you buy, with the amount or the price, and say if it is expensive.",
+       "checks": [
+        {
+         "label": "buy",
+         "type": "contains",
+         "any": [
+          "покупаю",
+          "купить",
+          "дайте"
+         ]
+        },
+        {
+         "label": "amount or price",
+         "type": "contains",
+         "any": [
+          "литр",
+          "килограмм",
+          "кило",
+          "кусок",
+          "бутылку",
+          "стоит",
+          "стоят",
+          "рублей",
+          "рубля",
+          "рубль"
+         ]
+        },
+        {
+         "label": "expensive or cheap",
+         "type": "contains",
+         "any": [
+          "дорого",
+          "дёшево"
+         ]
+        }
+       ],
+       "model": "Я покупа́ю хлеб и литр молока́. Хлеб сто́ит со́рок рубле́й. Э́то дёшево."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-08-l4",
+   "title": "Months and dates",
+   "canDo": "say the months, today's date and when your birthday is, and use thousands",
+   "intro": "Here are the months, the date and your birthday. The date is first, second, third and so on + the month in the genitive: пя́тое ма́я, the fifth of May.",
+   "words": [
+    {
+     "x": "ме́сяц",
+     "en": "month",
+     "tr": "mésits"
+    },
+    {
+     "x": "число́",
+     "en": "date, number",
+     "tr": "chisló"
+    },
+    {
+     "x": "янва́рь",
+     "en": "January",
+     "tr": "yinvárʹ"
+    },
+    {
+     "x": "февра́ль",
+     "en": "February",
+     "tr": "fivrálʹ"
+    },
+    {
+     "x": "март",
+     "en": "March",
+     "tr": "mart"
+    },
+    {
+     "x": "апре́ль",
+     "en": "April",
+     "tr": "aprélʹ"
+    },
+    {
+     "x": "май",
+     "en": "May",
+     "tr": "may"
+    },
+    {
+     "x": "ию́нь",
+     "en": "June",
+     "tr": "iyúnʹ"
+    },
+    {
+     "x": "ию́ль",
+     "en": "July",
+     "tr": "iyúlʹ"
+    },
+    {
+     "x": "а́вгуст",
+     "en": "August",
+     "tr": "ávgust"
+    },
+    {
+     "x": "сентя́брь",
+     "en": "September",
+     "tr": "sintyábrʹ"
+    },
+    {
+     "x": "октя́брь",
+     "en": "October",
+     "tr": "aktyábrʹ"
+    },
+    {
+     "x": "ноя́брь",
+     "en": "November",
+     "tr": "nayábrʹ"
+    },
+    {
+     "x": "дека́брь",
+     "en": "December",
+     "tr": "dikábrʹ"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Months"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Month",
+      "Russian",
+      "In that month",
+      "Of that month"
+     ],
+     "rows": [
+      [
+       "January",
+       "янва́рь",
+       "в январе́",
+       "января́"
+      ],
+      [
+       "February",
+       "февра́ль",
+       "в феврале́",
+       "февраля́"
+      ],
+      [
+       "March",
+       "март",
+       "в ма́рте",
+       "ма́рта"
+      ],
+      [
+       "April",
+       "апре́ль",
+       "в апре́ле",
+       "апре́ля"
+      ],
+      [
+       "May",
+       "май",
+       "в ма́е",
+       "ма́я"
+      ],
+      [
+       "June",
+       "ию́нь",
+       "в ию́не",
+       "ию́ня"
+      ],
+      [
+       "July",
+       "ию́ль",
+       "в ию́ле",
+       "ию́ля"
+      ],
+      [
+       "August",
+       "а́вгуст",
+       "в а́вгусте",
+       "а́вгуста"
+      ],
+      [
+       "September",
+       "сентя́брь",
+       "в сентябре́",
+       "сентября́"
+      ],
+      [
+       "October",
+       "октя́брь",
+       "в октябре́",
+       "октября́"
+      ],
+      [
+       "November",
+       "ноя́брь",
+       "в ноябре́",
+       "ноября́"
+      ],
+      [
+       "December",
+       "дека́брь",
+       "в декабре́",
+       "декабря́"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Months are masculine and have a small letter. From September to February the endings are stressed."
+    },
+    {
+     "t": "h",
+     "text": "The date"
+    },
+    {
+     "t": "p",
+     "html": "Today is the fifth of May: <b>Сего́дня пя́тое ма́я</b>. On the fifth of May: <b>пя́того ма́я</b>, with no word for on. The г in -ого is said v."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "the first...",
+      "on the first...",
+      "",
+      "the sixth...",
+      "on the sixth..."
+     ],
+     "rows": [
+      [
+       "1",
+       "пе́рвое",
+       "пе́рвого",
+       "6",
+       "шесто́е",
+       "шесто́го"
+      ],
+      [
+       "2",
+       "второ́е",
+       "второ́го",
+       "7",
+       "седьмо́е",
+       "седьмо́го"
+      ],
+      [
+       "3",
+       "тре́тье",
+       "тре́тьего",
+       "8",
+       "восьмо́е",
+       "восьмо́го"
+      ],
+      [
+       "4",
+       "четвёртое",
+       "четвёртого",
+       "9",
+       "девя́тое",
+       "девя́того"
+      ],
+      [
+       "5",
+       "пя́тое",
+       "пя́того",
+       "10",
+       "деся́тое",
+       "деся́того"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "11 to 19: drop the ь and add -ое: <b>оди́ннадцатое</b> (11th), <b>двена́дцатое</b> (12th)",
+      "20 and 30: <b>двадца́тое</b>, <b>тридца́тое</b>",
+      "21 to 31: only the last word changes: <b>два́дцать пе́рвое</b> (21st), <b>три́дцать пе́рвое</b> (31st)"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Како́е сего́дня число́?",
+       "en": "What's the date today?",
+       "tr": "Kakóye sivódnya chisló?"
+      },
+      {
+       "x": "Сего́дня пе́рвое ма́рта.",
+       "en": "Today is the first of March.",
+       "tr": "Sivódnya pérvaye márta."
+      },
+      {
+       "x": "Когда́ у вас день рожде́ния?",
+       "en": "When is your birthday? (polite)",
+       "tr": "Kagdá u vas denʹ razhdéniya?"
+      },
+      {
+       "x": "У меня́ день рожде́ния в ию́ле.",
+       "en": "My birthday is in July.",
+       "tr": "U minyá denʹ razhdéniya v iyúli."
+      },
+      {
+       "x": "Мой день рожде́ния два́дцать второ́го а́вгуста.",
+       "en": "My birthday is on the twenty-second of August.",
+       "tr": "Moy denʹ razhdéniya dváttsatʹ ftaróva ávgusta."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Thousands"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>ты́сяча рубле́й</b>: a thousand roubles",
+      "<b>две ты́сячи</b>: two thousand",
+      "<b>пять ты́сяч</b>: five thousand"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Сего́дня пять ма́я</b> is wrong. Say <b>пя́тое ма́я</b>.",
+      "<b>в пя́тое ма́я</b> is wrong for on the fifth. Say <b>пя́того ма́я</b>."
+     ]
+    }
+   ],
+   "rules": [
+    "In May: в ма́е",
+    "Today is the fifth of May: Сего́дня пя́тое ма́я",
+    "On the fifth of May: пя́того ма́я",
+    "What's the date?: Како́е сего́дня число́?",
+    "1000, 2000, 5000: ты́сяча, две ты́сячи, пять ты́сяч"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "What is the date today?",
+       "options": [
+        "13 April",
+        "3 August",
+        "30 April",
+        "3 April"
+       ],
+       "answer": 3,
+       "why": "тре́тье = third, апре́ля = of April.",
+       "x": "Сего́дня тре́тье апре́ля.",
+       "tr": "Sivódnya trétye aprélya."
+      },
+      {
+       "q": "When is the birthday?",
+       "options": [
+        "2 June",
+        "12 June",
+        "12 July",
+        "20 June"
+       ],
+       "answer": 1,
+       "why": "двена́дцатого = on the twelfth, ию́ня = of June.",
+       "x": "Мой день рожде́ния двена́дцатого ию́ня.",
+       "tr": "Moy denʹ razhdéniya dvináttsatava iyúnya."
+      },
+      {
+       "q": "When is the garden closed?",
+       "options": [
+        "in October",
+        "in September",
+        "in November",
+        "in December"
+       ],
+       "answer": 2,
+       "why": "в ноябре́ = in November.",
+       "x": "В ноябре́ сад не рабо́тает.",
+       "tr": "V nayibré sat ni rabótayit."
+      },
+      {
+       "q": "How much is the ticket?",
+       "options": [
+        "200 roubles",
+        "12,000 roubles",
+        "2,000 roubles",
+        "1,200 roubles"
+       ],
+       "answer": 2,
+       "why": "две ты́сячи = two thousand.",
+       "x": "Биле́т сто́ит две ты́сячи рубле́й.",
+       "tr": "Bilét stóit dve týsichi rubléy."
+      },
+      {
+       "q": "in May",
+       "options": [
+        "в май",
+        "в ма́е",
+        "в ма́я",
+        "на ма́е"
+       ],
+       "answer": 1,
+       "why": "в + prepositional."
+      },
+      {
+       "q": "Today is the fifth of May.",
+       "options": [
+        "Сего́дня пя́тое ма́я.",
+        "Сего́дня пять ма́я.",
+        "Сего́дня пя́того ма́я.",
+        "Сего́дня пя́тое май."
+       ],
+       "answer": 0,
+       "why": "пя́тое + the genitive."
+      },
+      {
+       "q": "on the tenth of August",
+       "options": [
+        "в деся́тое а́вгуста",
+        "на деся́тое а́вгуст",
+        "де́сять а́вгуста",
+        "деся́того а́вгуста"
+       ],
+       "answer": 3,
+       "why": "On: -ого and no в."
+      },
+      {
+       "q": "You want to know the date. What do you ask?",
+       "options": [
+        "Кото́рый час?",
+        "Во ско́лько?",
+        "Како́е сего́дня число́?",
+        "Ско́лько э́то сто́ит?"
+       ],
+       "answer": 2,
+       "why": "число́ = date."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word in brackets into the right form.",
+     "items": [
+      {
+       "q": "В ___ идёт снег. (дека́брь)",
+       "x": "декабре́",
+       "alts": [],
+       "en": "It snows in December.",
+       "why": "в + prepositional."
+      },
+      {
+       "q": "Сего́дня второ́е ___. (октя́брь)",
+       "x": "октября́",
+       "alts": [],
+       "en": "Today is the second of October.",
+       "why": "The month is in the genitive."
+      },
+      {
+       "q": "Сего́дня ___ ию́ня. (the eighth)",
+       "x": "восьмо́е",
+       "alts": [],
+       "en": "Today is the eighth of June.",
+       "why": "Today is: -ое."
+      },
+      {
+       "q": "У Ти́мы день рожде́ния ___ ма́рта. (on the seventh)",
+       "x": "седьмо́го",
+       "alts": [],
+       "en": "Tima's birthday is on the seventh of March.",
+       "why": "On the: -ого."
+      },
+      {
+       "q": "В ___ уже́ тепло́. (апре́ль)",
+       "x": "апре́ле",
+       "alts": [],
+       "en": "It is already warm in April.",
+       "why": "в + prepositional."
+      },
+      {
+       "q": "Э́то сто́ит три ___. (ты́сяча)",
+       "x": "ты́сячи",
+       "alts": [],
+       "en": "This costs three thousand.",
+       "why": "After 3: genitive."
+      },
+      {
+       "q": "Како́е сего́дня ___? (date)",
+       "x": "число́",
+       "alts": [],
+       "en": "What's the date today?",
+       "why": "число́ = date."
+      },
+      {
+       "q": "Сего́дня два́дцать ___ а́вгуста. (the first)",
+       "x": "пе́рвое",
+       "alts": [],
+       "en": "Today is the twenty-first of August.",
+       "why": "Only the last word changes."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian, with numbers in words.",
+     "items": [
+      {
+       "en": "Today is the first of May.",
+       "x": "Сего́дня пе́рвое ма́я.",
+       "alts": [],
+       "why": "пе́рвое + ма́я.",
+       "tr": "Sivódnya pérvaye máya."
+      },
+      {
+       "en": "What's the date today?",
+       "x": "Како́е сего́дня число́?",
+       "alts": [
+        "Како́е число́ сего́дня?",
+        "Сего́дня како́е число́?"
+       ],
+       "why": "число́ = date.",
+       "tr": "Kakóye sivódnya chisló?"
+      },
+      {
+       "en": "My birthday is in September.",
+       "x": "У меня́ день рожде́ния в сентябре́.",
+       "alts": [
+        "Мой день рожде́ния в сентябре́.",
+        "День рожде́ния у меня́ в сентябре́.",
+        "В сентябре́ у меня́ день рожде́ния.",
+        "У меня́ в сентябре́ день рожде́ния."
+       ],
+       "why": "в + prepositional.",
+       "tr": "U minyá denʹ razhdéniya f sintibré."
+      },
+      {
+       "en": "When is your birthday? (polite)",
+       "x": "Когда́ у вас день рожде́ния?",
+       "alts": [
+        "Когда́ ваш день рожде́ния?",
+        "Когда́ день рожде́ния у вас?",
+        "У вас когда́ день рожде́ния?"
+       ],
+       "why": "у вас goes with вы.",
+       "tr": "Kagdá u vas denʹ razhdéniya?"
+      },
+      {
+       "en": "on the fifteenth of June",
+       "x": "пятна́дцатого ию́ня",
+       "alts": [],
+       "why": "On the: -ого.",
+       "tr": "pitnáttsatava iyúnya"
+      },
+      {
+       "en": "It is hot in July.",
+       "x": "В ию́ле жа́рко.",
+       "alts": [
+        "Жа́рко в ию́ле."
+       ],
+       "why": "в + prepositional.",
+       "tr": "V iyúli zhárka."
+      },
+      {
+       "en": "five thousand roubles",
+       "x": "пять ты́сяч рубле́й",
+       "alts": [],
+       "why": "After 5: ты́сяч.",
+       "tr": "pyatʹ týsich rubléy"
+      },
+      {
+       "en": "In November it is cold and dark.",
+       "x": "В ноябре́ хо́лодно и темно́.",
+       "alts": [
+        "В ноябре́ темно́ и хо́лодно.",
+        "Хо́лодно и темно́ в ноябре́."
+       ],
+       "why": "в + prepositional.",
+       "tr": "V nayibré khóladna i timnó."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "help": "Build the sentence.",
+     "items": [
+      {
+       "en": "When is your birthday? (to a friend)",
+       "x": "Когда́ у тебя́ день рожде́ния",
+       "alts": [
+        "У тебя́ когда́ день рожде́ния"
+       ],
+       "tr": "Kagdá u tibyá denʹ razhdéniya"
+      },
+      {
+       "en": "Today is the thirtieth of December.",
+       "x": "Сего́дня тридца́тое декабря́",
+       "tr": "Sivódnya trittsátaye dikabryá"
+      },
+      {
+       "en": "It is still cold in April.",
+       "x": "В апре́ле ещё хо́лодно",
+       "alts": [
+        "Ещё хо́лодно в апре́ле"
+       ],
+       "tr": "V apréli yishchó khóladna"
+      },
+      {
+       "en": "On the first of January we are at home.",
+       "x": "Пе́рвого января́ мы до́ма",
+       "alts": [
+        "Мы до́ма пе́рвого января́"
+       ],
+       "tr": "Pérvava yinvaryá my dóma"
+      },
+      {
+       "en": "This costs two thousand roubles.",
+       "x": "Э́то сто́ит две ты́сячи рубле́й",
+       "tr": "Éta stóit dve týsichi rubléy"
+      },
+      {
+       "en": "In August the garden is very beautiful.",
+       "x": "В а́вгусте сад о́чень краси́вый",
+       "alts": [
+        "Сад в а́вгусте о́чень краси́вый"
+       ],
+       "tr": "V ávgusti sat óchinʹ krasívyy"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write today's date, when your birthday is, and a month you like.",
+       "checks": [
+        {
+         "label": "today's date",
+         "type": "contains",
+         "any": [
+          "сегодня"
+         ]
+        },
+        {
+         "label": "your birthday",
+         "type": "contains",
+         "any": [
+          "день рождения"
+         ]
+        },
+        {
+         "label": "a month you like",
+         "type": "contains",
+         "any": [
+          "люблю",
+          "нравится"
+         ]
+        }
+       ],
+       "model": "Сего́дня второ́е декабря́. Мой день рожде́ния два́дцать пя́того ма́я. Я люблю́ май: в ма́е тепло́."
       }
      ]
     }
@@ -1893,31 +2737,38 @@
    "gloss": [
     {
      "x": "ци́фра",
-     "en": "digit"
+     "en": "digit",
+     "tr": "tsýfra"
     },
     {
      "x": "трамва́й",
-     "en": "tram"
+     "en": "tram",
+     "tr": "tramváy"
     },
     {
      "x": "ка́мера хране́ния",
-     "en": "left-luggage locker"
+     "en": "left-luggage locker",
+     "tr": "kámira khranéniya"
     },
     {
      "x": "лы́жа",
-     "en": "ski"
+     "en": "ski",
+     "tr": "lýzha"
     },
     {
      "x": "тепли́ца",
-     "en": "greenhouse"
+     "en": "greenhouse",
+     "tr": "tiplítsa"
     },
     {
      "x": "свет",
-     "en": "light"
+     "en": "light",
+     "tr": "svet"
     },
     {
      "x": "ключ от са́да",
-     "en": "key to the garden"
+     "en": "key to the garden",
+     "tr": "klyuch at sáda"
     }
    ],
    "questions": [
@@ -2067,95 +2918,96 @@
    "paras": [
     [
      {
-      "x": "«Ни́на Па́вловна, вы до́ма?»",
-      "en": "\"Nina Pavlovna, are you at home?\"",
+      "x": "Ни́на Па́вловна, вы до́ма?",
+      "en": "Nina Pavlovna, are you at home?",
       "s": "Ве́ра",
-      "tr": "«Nína Pávlavna, vy dóma?»"
+      "tr": "Nína Pávlavna, vy dóma?"
      },
      {
-      "x": "«Да, я до́ма. А что?»",
-      "en": "\"Yes, I am at home. Why?\"",
+      "x": "Да, я до́ма. А что?",
+      "en": "Yes, I am at home. Why?",
       "s": "Ни́на Па́вловна",
-      "tr": "«Da, ya dóma. A shto?»"
+      "tr": "Da, ya dóma. A shto?"
      },
      {
-      "x": "«Ни́на Па́вловна, в суббо́ту в семь часо́в у нас у́жин. Вы мо́жете?»",
-      "en": "\"Nina Pavlovna, on Saturday at seven we are having dinner. Can you come?\"",
+      "x": "Ни́на Па́вловна, в суббо́ту в семь часо́в у нас у́жин. Вы мо́жете?",
+      "en": "Nina Pavlovna, on Saturday at seven we are having dinner. Can you come?",
       "s": "Ве́ра",
-      "tr": "«Nína Pávlavna, f subbótu f semʹ chisóf u nas úzhyn. Vy mózhyti?»"
+      "tr": "Nína Pávlavna, f subbótu f semʹ chisóf u nas úzhyn. Vy mózhyti?"
      },
      {
-      "x": "«Да, спаси́бо. Что купи́ть?»",
-      "en": "\"Yes, thank you. What shall I buy?\"",
+      "x": "Да, спаси́бо. Что купи́ть?",
+      "en": "Yes, thank you. What shall I buy?",
       "s": "Ни́на Па́вловна",
-      "tr": "«Da, spasíba. Shto kupítʹ?»"
+      "tr": "Da, spasíba. Shto kupítʹ?"
      }
     ],
     [
      {
-      "x": "«Хлеб и молоко́. Молока́ нет.»",
-      "en": "\"Bread and milk. We have no milk.\"",
+      "x": "Хлеб и молоко́. Молока́ нет.",
+      "en": "Bread and milk. We have no milk.",
       "s": "Ве́ра",
-      "tr": "«Khlep i malakó. Malaká net.»"
+      "tr": "Khlep i malakó. Malaká net."
      },
      {
-      "x": "«Ско́лько?»",
-      "en": "\"How much?\"",
+      "x": "Ско́лько?",
+      "en": "How much?",
       "s": "Ни́на Па́вловна",
-      "tr": "«Skólʹka?»"
+      "tr": "Skólʹka?"
      },
      {
-      "x": "«Два ли́тра. И ещё кусо́к сы́ра.»",
-      "en": "\"Two litres. And a piece of cheese too.\"",
+      "x": "Два ли́тра. И ещё кусо́к сы́ра.",
+      "en": "Two litres. And a piece of cheese too.",
       "s": "Ве́ра",
-      "tr": "«Dva lítra. I yishchó kusók sýra.»"
+      "tr": "Dva lítra. I yishchó kusók sýra."
      }
     ],
     [
      {
-      "x": "«Хорошо́. И три буты́лки воды́?»",
-      "en": "\"Good. And three bottles of water?\"",
+      "x": "Хорошо́. И три буты́лки воды́?",
+      "en": "Good. And three bottles of water?",
       "s": "Ни́на Па́вловна",
-      "tr": "«Kharashó. I tri butýlki vadý?»"
+      "tr": "Kharashó. I tri butýlki vadý?"
      },
      {
-      "x": "«Нет, вода́ есть. Спаси́бо!»",
-      "en": "\"No, we have water. Thank you!\"",
+      "x": "Нет, вода́ есть. Спаси́бо!",
+      "en": "No, we have water. Thank you!",
       "s": "Ве́ра",
-      "tr": "«Net, vadá yestʹ. Spasíba!»"
+      "tr": "Net, vadá yestʹ. Spasíba!"
      },
      {
-      "x": "«В два часа́ я обы́чно на ры́нке.»",
-      "en": "\"At two o'clock I am usually at the market.\"",
+      "x": "В два часа́ я обы́чно на ры́нке.",
+      "en": "At two o'clock I am usually at the market.",
       "s": "Ни́на Па́вловна",
-      "tr": "«V dva chisá ya abýchna na rýnki.»"
+      "tr": "V dva chisá ya abýchna na rýnki."
      },
      {
-      "x": "«Хорошо́!»",
-      "en": "\"Good!\"",
+      "x": "Хорошо́!",
+      "en": "Good!",
       "s": "Ве́ра",
-      "tr": "«Kharashó!»"
+      "tr": "Kharashó!"
      }
     ],
     [
      {
-      "x": "«До свида́ния, Ве́ра!»",
-      "en": "\"Goodbye, Vera!\"",
+      "x": "До свида́ния, Ве́ра!",
+      "en": "Goodbye, Vera!",
       "s": "Ни́на Па́вловна",
-      "tr": "«Da svidániya, Véra!»"
+      "tr": "Da svidániya, Véra!"
      },
      {
-      "x": "«До свида́ния, Ни́на Па́вловна!»",
-      "en": "\"Goodbye, Nina Pavlovna!\"",
+      "x": "До свида́ния, Ни́на Па́вловна!",
+      "en": "Goodbye, Nina Pavlovna!",
       "s": "Ве́ра",
-      "tr": "«Da svidániya, Nína Pávlavna!»"
+      "tr": "Da svidániya, Nína Pávlavna!"
      }
     ]
    ],
    "gloss": [
     {
      "x": "Что купи́ть?",
-     "en": "What shall I buy?"
+     "en": "What shall I buy?",
+     "tr": "Shto kupítʹ?"
     }
    ],
    "questions": [
@@ -2378,7 +3230,7 @@
     {
      "x": "Карто́шка сто́ит пятьдеся́т рубле́й.",
      "en": "The potatoes cost fifty roubles.",
-     "tr": "Kartóshka stóit pidʹdisyát rubléy."
+     "tr": "Kartóshka stóit pidisyát rubléy."
     },
     {
      "x": "Мо́жно ка́ртой?",
@@ -2418,7 +3270,8 @@
        "label": "asks for potatoes",
        "type": "contains",
        "any": [
-        "карто́шки"
+        "карто́шки",
+        "карто́шку"
        ]
       }
      ],
@@ -2438,7 +3291,9 @@
        "label": "asks the price",
        "type": "contains",
        "any": [
-        "сто́ит"
+        "сто́ит",
+        "сто́ят",
+        "ско́лько"
        ]
       }
      ],
@@ -2458,7 +3313,10 @@
        "label": "says it is expensive",
        "type": "contains",
        "any": [
-        "до́рого"
+        "до́рого",
+        "дорого́й",
+        "дорога́я",
+        "дорого́е"
        ]
       }
      ],
@@ -2489,7 +3347,10 @@
        "label": "asks about the card",
        "type": "contains",
        "any": [
-        "ка́ртой"
+        "ка́ртой",
+        "ка́рточкой",
+        "ка́рта",
+        "ка́рту"
        ]
       }
      ],
@@ -2538,7 +3399,8 @@
      "model2": [
       {
        "x": "Э́то всё, спаси́бо. Мо́жно ка́ртой?",
-       "en": "That is all, thank you. Can I pay by card?"
+       "en": "That is all, thank you. Can I pay by card?",
+       "tr": "Éta fsyo, spasíba. Mózhna kártay?"
       }
      ]
     },
@@ -2617,12 +3479,31 @@
      "n": 25
     },
     {
-     "label": "names an amount (литр, килогра́мм, кусо́к)",
+     "label": "names an amount (литр, килогра́мм, кусо́к, буты́лку)",
      "type": "contains",
      "any": [
       "литр",
       "килогра́мм",
-      "кусо́к"
+      "кусо́к",
+      "ли́тра",
+      "ли́тров",
+      "килогра́мма",
+      "килогра́ммов",
+      "кило́",
+      "полкило́",
+      "грамм",
+      "гра́ммов",
+      "куска́",
+      "куско́в",
+      "буты́лку",
+      "буты́лки",
+      "буты́лок",
+      "стака́н",
+      "стака́на",
+      "па́чку",
+      "па́чки",
+      "ба́нку",
+      "деся́ток"
      ]
     },
     {
@@ -2635,7 +3516,11 @@
       "четве́рг",
       "пя́тницу",
       "суббо́ту",
-      "воскресе́нье"
+      "воскресе́нье",
+      "среда́",
+      "пя́тница",
+      "суббо́та",
+      "воскресе́ния"
      ]
     }
    ],
@@ -2664,11 +3549,15 @@
      "n": 7
     },
     {
-     "label": "names a time (часо́в)",
+     "label": "names a time (час, часа́, часо́в)",
      "type": "contains",
      "any": [
       "часо́в",
-      "часа́"
+      "часа́",
+      "час",
+      "по́лдень",
+      "полови́на",
+      "полови́не"
      ]
     }
    ],
@@ -2678,12 +3567,12 @@
  "test": [
   {
    "kind": "choose",
-   "q": "Two keys.",
+   "q": "Two tables.",
    "options": [
-    "два ключ",
-    "два ключи́",
-    "два ключе́й",
-    "два ключа́"
+    "два стол",
+    "два столы́",
+    "два столо́в",
+    "два стола́"
    ],
    "answer": 3,
    "why": "After два the genitive singular.",
@@ -2691,38 +3580,38 @@
   },
   {
    "kind": "choose",
-   "q": "Five keys.",
+   "q": "Five tables.",
    "options": [
-    "пять ключа́",
-    "пять ключи́",
-    "пять ключе́й",
-    "пять ключ"
+    "пять стола́",
+    "пять столы́",
+    "пять столо́в",
+    "пять стол"
    ],
    "answer": 2,
-   "why": "After пять: ключе́й.",
+   "why": "After пять: столо́в.",
    "lesson": "a1-08-l1"
   },
   {
    "kind": "choose",
-   "q": "It is five o'clock.",
+   "q": "It is eight o'clock.",
    "options": [
-    "Сейча́с пять час.",
-    "Сейча́с пять часо́в.",
-    "Сейча́с пять часа́.",
-    "Сейча́с пять часы́."
+    "Сейча́с во́семь час.",
+    "Сейча́с во́семь часо́в.",
+    "Сейча́с во́семь часа́.",
+    "Сейча́с во́семь часы́."
    ],
    "answer": 1,
-   "why": "After пять: часо́в.",
+   "why": "After во́семь: часо́в.",
    "lesson": "a1-08-l2"
   },
   {
    "kind": "choose",
-   "q": "On Wednesday.",
+   "q": "On Friday.",
    "options": [
-    "в сре́ду",
-    "в среда́",
-    "в среде́",
-    "на сре́ду"
+    "в пя́тницу",
+    "в пя́тница",
+    "в пя́тнице",
+    "на пя́тницу"
    ],
    "answer": 0,
    "why": "А becomes у after в.",
@@ -2774,10 +3663,10 @@
   },
   {
    "kind": "gap",
-   "q": "Дава́йте в ___. (суббо́та)",
+   "q": "Я рабо́таю в ___. (суббо́та)",
    "x": "суббо́ту",
    "alts": [],
-   "en": "Let's say Saturday.",
+   "en": "I work on Saturday.",
    "why": "А becomes у.",
    "lesson": "a1-08-l2"
   },
@@ -2810,11 +3699,14 @@
   },
   {
    "kind": "type",
-   "en": "How much is the cheese?",
-   "x": "Ско́лько сто́ит сыр?",
-   "alts": [],
+   "en": "How much is the bread?",
+   "x": "Ско́лько сто́ит хлеб?",
+   "alts": [
+    "Хлеб ско́лько сто́ит?",
+    "Почём хлеб?"
+   ],
    "why": "Ско́лько сто́ит? asks the price.",
-   "tr": "Skólʹka stóit syr?",
+   "tr": "Skólʹka stóit khlep?",
    "lesson": "a1-08-l3"
   },
   {
@@ -2855,17 +3747,67 @@
   },
   {
    "kind": "order",
-   "en": "It is five o'clock now.",
-   "x": "Сейча́с пять часо́в.",
-   "tr": "Sichás pyatʹ chisóf.",
-   "lesson": "a1-08-l2"
+   "en": "It is four o'clock now.",
+   "x": "Сейча́с четы́ре часа́.",
+   "tr": "Sichás chitýri chisá.",
+   "lesson": "a1-08-l2",
+   "why": "After четы́ре: часа́."
   },
   {
    "kind": "order",
-   "en": "A bottle of water costs twenty roubles.",
-   "x": "Буты́лка воды́ сто́ит два́дцать рубле́й.",
-   "tr": "Butýlka vadý stóit dváttsatʹ rubléy.",
+   "en": "A litre of milk costs fifty roubles.",
+   "x": "Литр молока́ сто́ит пятьдеся́т рубле́й.",
+   "tr": "Litr malaká stóit piddisyát rubléy.",
    "lesson": "a1-08-l3"
+  },
+  {
+   "kind": "choose",
+   "q": "What is the date?",
+   "options": [
+    "10 February",
+    "9 December",
+    "9 February",
+    "19 February"
+   ],
+   "answer": 2,
+   "why": "девя́тое = ninth, февраля́ = of February.",
+   "x": "Сего́дня девя́тое февраля́.",
+   "tr": "Sivódnya divyátaye fivralyá.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Сего́дня четвёртое ___. (сентя́брь)",
+   "x": "сентября́",
+   "alts": [],
+   "en": "Today is the fourth of September.",
+   "why": "The month is in the genitive.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "type",
+   "en": "My birthday is on the second of April.",
+   "x": "Мой день рожде́ния второ́го апре́ля.",
+   "alts": [
+    "У меня́ день рожде́ния второ́го апре́ля.",
+    "День рожде́ния у меня́ второ́го апре́ля.",
+    "Второ́го апре́ля у меня́ день рожде́ния.",
+    "Второ́го апре́ля мой день рожде́ния."
+   ],
+   "why": "On the: -ого.",
+   "tr": "Moy denʹ razhdéniya ftaróva aprélya.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "order",
+   "en": "On the tenth of March Vera is at work.",
+   "x": "Деся́того ма́рта Ве́ра на рабо́те",
+   "alts": [
+    "Ве́ра на рабо́те деся́того ма́рта",
+    "Ве́ра деся́того ма́рта на рабо́те"
+   ],
+   "tr": "Disyátava márta Véra na rabóti",
+   "lesson": "a1-08-l4"
   }
  ]
 }

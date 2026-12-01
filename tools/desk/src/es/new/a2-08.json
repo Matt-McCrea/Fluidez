@@ -1,6 +1,7 @@
 {
  "canDo": [
-  "make a complaint in a shop, a hotel or a restaurant"
+  "make a complaint in a shop, a hotel or a restaurant",
+  "deal with a bank, a cash machine and a phone company"
  ],
  "lessons": [
   {
@@ -637,6 +638,631 @@
       "Perdone, pero la cuenta está mal.",
       "Perdone, pero la cuenta tiene un error.",
       "Perdone, pero hay un error en la cuenta."
+     ]
+    }
+   ]
+  },
+  {
+   "after": "fn-responder-telefono-a2",
+   "lesson": {
+    "id": "nw-banco-celular-a2",
+    "title": "At the bank and the phone shop",
+    "te": "En el banco y en la tienda de celulares",
+    "canDo": "withdraw, change and send money, open an account, buy a SIM card and sort out a problem with your phone",
+    "intro": "How to get, change and send money, and how to buy a phone plan and say what's wrong with your phone.",
+    "words": [
+     {
+      "x": "el banco",
+      "en": "the bank"
+     },
+     {
+      "x": "el cajero automático",
+      "en": "the cash machine"
+     },
+     {
+      "x": "retirar",
+      "en": "to withdraw"
+     },
+     {
+      "x": "consignar",
+      "en": "to pay in (Colombia)"
+     },
+     {
+      "x": "la cuenta de ahorros",
+      "en": "the savings account"
+     },
+     {
+      "x": "abrir una cuenta",
+      "en": "to open an account"
+     },
+     {
+      "x": "la clave",
+      "en": "the PIN, the password"
+     },
+     {
+      "x": "enviar plata",
+      "en": "to send money"
+     },
+     {
+      "x": "la transferencia",
+      "en": "the transfer"
+     },
+     {
+      "x": "cambiar dólares",
+      "en": "to change dollars"
+     },
+     {
+      "x": "la tasa de cambio",
+      "en": "the exchange rate"
+     },
+     {
+      "x": "la comisión",
+      "en": "the fee"
+     },
+     {
+      "x": "el turno",
+      "en": "the turn, the ticket with your number"
+     },
+     {
+      "x": "la fila",
+      "en": "the queue"
+     },
+     {
+      "x": "el saldo",
+      "en": "the balance"
+     },
+     {
+      "x": "la sim card",
+      "en": "the SIM card"
+     },
+     {
+      "x": "el plan",
+      "en": "the plan, the contract"
+     },
+     {
+      "x": "prepago",
+      "en": "pay as you go"
+     },
+     {
+      "x": "los datos",
+      "en": "the data"
+     },
+     {
+      "x": "la señal",
+      "en": "the signal"
+     },
+     {
+      "x": "recargar",
+      "en": "to top up"
+     },
+     {
+      "x": "descargar",
+      "en": "to download"
+     },
+     {
+      "x": "la aplicación",
+      "en": "the app"
+     },
+     {
+      "x": "la contraseña",
+      "en": "the password"
+     },
+     {
+      "x": "la batería",
+      "en": "the battery"
+     },
+     {
+      "x": "quedarse sin",
+      "en": "to run out of"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Money"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Dónde hay un cajero?</i>: Where is there a cash machine?",
+       "<i>Quiero retirar doscientos mil pesos</i>: I want to withdraw two hundred thousand pesos",
+       "<i>El cajero se tragó mi tarjeta</i>: The machine swallowed my card",
+       "<i>Se me olvidó la clave</i>: I've forgotten my PIN",
+       "<i>Quisiera abrir una cuenta de ahorros</i>: I'd like to open a savings account",
+       "<i>Quiero consignar esta plata</i>: I want to pay in this money",
+       "<i>Quisiera enviar plata a Chile</i>: I'd like to send money to Chile",
+       "<i>¿A cómo está el dólar?</i>: What's the rate for the dollar?",
+       "<i>¿Cobran comisión?</i>: Do you charge a fee?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In a Colombian bank"
+     },
+     {
+      "t": "p",
+      "html": "You take a number (<i>un turno</i>) at the door and wait until it's called."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Tome un turno, por favor</i>: Take a number, please",
+       "<i>¿Quién sigue?</i>: Who's next?",
+       "<i>Haga la fila</i>: Join the queue"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "The phone"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Quiero comprar una sim card</i>: I want to buy a SIM card",
+       "<i>¿Qué planes tienen?</i>: What plans do you have?",
+       "<i>¿Cuántos datos trae?</i>: How much data does it come with?",
+       "<i>Lo quiero prepago</i>: I want it pay as you go",
+       "<i>No tengo señal</i>: I have no signal",
+       "<i>Se me acabaron los datos</i>: I've run out of data",
+       "<i>Me quedé sin batería</i>: My battery has run out",
+       "<i>No puedo descargar la aplicación</i>: I can't download the app",
+       "<i>Se me olvidó la contraseña</i>: I've forgotten my password"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In the phone shop"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Empleado: Buenas tardes. ¿Quién sigue?",
+        "en": "Assistant: Good afternoon. Who's next?"
+       },
+       {
+        "x": "Mark: Yo. Quisiera comprar una sim card.",
+        "en": "Mark: Me. I'd like to buy a SIM card."
+       },
+       {
+        "x": "Empleado: ¿La quiere prepago o con un plan?",
+        "en": "Assistant: Do you want it pay as you go or with a plan?"
+       },
+       {
+        "x": "Mark: Prepago. ¿Cuánto cuesta y cuántos datos trae?",
+        "en": "Mark: Pay as you go. How much is it and how much data does it come with?"
+       },
+       {
+        "x": "Empleado: Cuesta veinte mil pesos y trae diez gigas para un mes.",
+        "en": "Assistant: It's twenty thousand pesos and comes with ten gigas for a month."
+       },
+       {
+        "x": "Mark: ¿Y cómo la recargo?",
+        "en": "Mark: And how do I top it up?"
+       },
+       {
+        "x": "Empleado: Con la aplicación, o en cualquier tienda. ¿Me presta su pasaporte?",
+        "en": "Assistant: With the app, or in any shop. May I have your passport?"
+       },
+       {
+        "x": "Mark: Claro. Una cosa más: ¿aquí cambian dólares?",
+        "en": "Mark: Of course. One more thing: do you change dollars here?"
+       },
+       {
+        "x": "Empleado: No, señor, pero hay una casa de cambio al lado del banco.",
+        "en": "Assistant: No, sir, but there's a bureau de change next to the bank."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>el cajero</i> is the cash machine and also the man at the till. The woman is <i>la cajera</i>.",
+       "<i>Olvidé de mi clave</i> is wrong: <i>Olvidé la clave</i> or <i>Se me olvidó la clave.</i>"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "El cajero no funciona y necesito plata.",
+        "en": "The cash machine isn't working and I need money."
+       },
+       {
+        "x": "Voy al banco a retirar trescientos mil pesos.",
+        "en": "I'm going to the bank to withdraw three hundred thousand pesos."
+       },
+       {
+        "x": "Le envié la plata por la aplicación.",
+        "en": "I sent him the money through the app."
+       },
+       {
+        "x": "¿Me dice la contraseña del wifi?",
+        "en": "Can you tell me the wifi password?"
+       },
+       {
+        "x": "Se me acabaron los datos y no puedo llamar.",
+        "en": "I've run out of data and I can't call."
+       },
+       {
+        "x": "Me quedé sin batería en la mitad de la llamada.",
+        "en": "My battery ran out in the middle of the call."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "to withdraw, to pay in, to send: retirar, consignar, enviar",
+     "Do you charge a fee?: ¿Cobran comisión?",
+     "I've forgotten my PIN: Se me olvidó la clave.",
+     "I've run out of data: Se me acabaron los datos."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What does she want to do?",
+        "options": [
+         "Pay money in",
+         "Take money out",
+         "Change money"
+        ],
+        "answer": 1,
+        "x": "Quiero retirar cien mil pesos.",
+        "why": "Retirar = to withdraw."
+       },
+       {
+        "q": "What has he forgotten?",
+        "options": [
+         "His card",
+         "His name",
+         "His PIN"
+        ],
+        "answer": 2,
+        "x": "Se me olvidó la clave de la tarjeta.",
+        "why": "La clave = the PIN."
+       },
+       {
+        "q": "What's wrong with her phone?",
+        "options": [
+         "The battery is flat",
+         "There's no signal",
+         "The screen is broken"
+        ],
+        "answer": 0,
+        "x": "Me quedé sin batería.",
+        "why": "Quedarse sin = to run out of."
+       },
+       {
+        "q": "What does the bank clerk want to know?",
+        "options": [
+         "Who has the number",
+         "Who speaks Spanish",
+         "Who is next"
+        ],
+        "answer": 2,
+        "x": "¿Quién sigue?",
+        "why": "¿Quién sigue? = Who's next?"
+       },
+       {
+        "q": "What comes with the plan?",
+        "options": [
+         "Twenty minutes",
+         "Twenty gigas of data",
+         "Twenty messages"
+        ],
+        "answer": 1,
+        "x": "El plan trae veinte gigas de datos.",
+        "why": "Los datos = the data."
+       },
+       {
+        "q": "What does he want to know?",
+        "options": [
+         "If there is a fee",
+         "If it is fast",
+         "If it is safe"
+        ],
+        "answer": 0,
+        "x": "¿Cobran comisión por enviar plata?",
+        "why": "La comisión = the fee."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "retirar",
+        "en": "to withdraw"
+       },
+       {
+        "x": "consignar",
+        "en": "to pay in"
+       },
+       {
+        "x": "el saldo",
+        "en": "the balance"
+       },
+       {
+        "x": "la clave",
+        "en": "the PIN"
+       },
+       {
+        "x": "la señal",
+        "en": "the signal"
+       },
+       {
+        "x": "la fila",
+        "en": "the queue"
+       },
+       {
+        "x": "descargar",
+        "en": "to download"
+       },
+       {
+        "x": "la contraseña",
+        "en": "the password"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "Where is there a cash machine?",
+        "x": "¿Dónde hay un cajero?",
+        "alts": [
+         "¿Dónde hay un cajero automático?",
+         "¿Dónde hay cajeros?",
+         "¿En dónde hay un cajero?",
+         "¿En dónde hay un cajero automático?"
+        ]
+       },
+       {
+        "en": "I'd like to change two hundred dollars.",
+        "x": "Quisiera cambiar doscientos dólares.",
+        "alts": [
+         "Quiero cambiar doscientos dólares.",
+         "Me gustaría cambiar doscientos dólares.",
+         "Quería cambiar doscientos dólares.",
+         "Necesito cambiar doscientos dólares.",
+         "Quisiera cambiar 200 dólares.",
+         "Quiero cambiar 200 dólares."
+        ]
+       },
+       {
+        "en": "I've forgotten my PIN.",
+        "x": "Se me olvidó la clave.",
+        "alts": [
+         "Olvidé la clave.",
+         "Olvidé mi clave.",
+         "Se me olvidó mi clave.",
+         "He olvidado la clave.",
+         "He olvidado mi clave.",
+         "Se me olvidó el pin.",
+         "Olvidé el pin.",
+         "Se me ha olvidado la clave.",
+         "No me acuerdo de la clave.",
+         "No recuerdo la clave."
+        ]
+       },
+       {
+        "en": "Do you charge a fee? (to the bank)",
+        "x": "¿Cobran comisión?",
+        "alts": [
+         "¿Cobran una comisión?",
+         "¿Ustedes cobran comisión?",
+         "¿Cobran alguna comisión?",
+         "¿Cobra comisión?",
+         "¿Hay comisión?"
+        ]
+       },
+       {
+        "en": "I want to buy a SIM card.",
+        "x": "Quiero comprar una sim card.",
+        "alts": [
+         "Quisiera comprar una sim card.",
+         "Quiero comprar una sim.",
+         "Quisiera comprar una sim.",
+         "Quiero comprar una tarjeta sim.",
+         "Quisiera comprar una tarjeta sim.",
+         "Me gustaría comprar una sim card."
+        ]
+       },
+       {
+        "en": "I've run out of data.",
+        "x": "Se me acabaron los datos.",
+        "alts": [
+         "Me quedé sin datos.",
+         "No tengo datos.",
+         "Ya no tengo datos.",
+         "Me he quedado sin datos.",
+         "Se acabaron los datos.",
+         "Se me han acabado los datos.",
+         "Se me terminaron los datos."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "I can't download the app.",
+        "x": "No puedo descargar la aplicación.",
+        "chips": [
+         "no",
+         "puedo",
+         "descargar",
+         "la",
+         "aplicación"
+        ]
+       },
+       {
+        "en": "I'd like to open a savings account.",
+        "x": "Quisiera abrir una cuenta de ahorros.",
+        "chips": [
+         "quisiera",
+         "abrir",
+         "una",
+         "cuenta",
+         "de",
+         "ahorros"
+        ]
+       },
+       {
+        "en": "I sent her the money yesterday.",
+        "x": "Le envié la plata ayer.",
+        "chips": [
+         "le",
+         "envié",
+         "la",
+         "plata",
+         "ayer"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You have just arrived in the country and you need money and a phone. Say what you want at the bank, ask two questions about it, say what you want at the phone shop, and say one thing that isn't working.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "retirar",
+           "cambiar",
+           "abrir",
+           "enviar",
+           "consignar",
+           "sacar"
+          ],
+          "label": "what you want at the bank"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "¿"
+          ],
+          "label": "two questions"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "sim",
+           "plan",
+           "datos",
+           "celular",
+           "recargar",
+           "prepago"
+          ],
+          "label": "what you want at the phone shop"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "no tengo",
+           "no puedo",
+           "no funciona",
+           "se me",
+           "sin",
+           "no sirve"
+          ],
+          "label": "one thing that isn't working"
+         }
+        ],
+        "model": "En el banco: Buenos días, quisiera cambiar cien dólares. ¿A cómo está el dólar? ¿Cobran comisión? En la tienda: Quiero una sim card prepago con muchos datos. Es que no tengo señal en el hotel y no puedo llamar."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "You need cash at night. What do you look for?",
+        "options": [
+         "una fila",
+         "un cajero",
+         "una sim card"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"I've run out of battery\": which one?",
+        "options": [
+         "Me quedé sin batería.",
+         "Me quedé de batería.",
+         "Se me quedó batería."
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You want to know the rate for the dollar. What do you ask?",
+        "options": [
+         "¿Cuántos dólares tiene?",
+         "¿Dónde está el dólar?",
+         "¿A cómo está el dólar?"
+        ],
+        "answer": 2
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "What happened?",
+     "options": [
+      "She forgot her PIN",
+      "She lost her card in the machine",
+      "She ran out of money"
+     ],
+     "answer": 1,
+     "x": "El cajero se tragó mi tarjeta."
+    },
+    {
+     "kind": "choose",
+     "q": "You want to put money into your account. What do you say?",
+     "options": [
+      "Quiero consignar esta plata.",
+      "Quiero retirar esta plata.",
+      "Quiero cambiar esta plata."
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "type",
+     "en": "I have no signal here.",
+     "x": "No tengo señal aquí.",
+     "alts": [
+      "Aquí no tengo señal.",
+      "No tengo señal acá.",
+      "Acá no tengo señal.",
+      "Aquí no hay señal.",
+      "No hay señal aquí.",
+      "No me llega la señal aquí."
      ]
     }
    ]

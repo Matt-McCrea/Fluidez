@@ -355,6 +355,30 @@
        "why": "зима́ = winter.",
        "x": "зима́",
        "tr": "zimá"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Here is mum.",
+        "Where is dad?",
+        "Here is dad."
+       ],
+       "answer": 2,
+       "why": "па́па = dad.",
+       "x": "Вот па́па.",
+       "tr": "Vot pápa."
+      },
+      {
+       "q": "What does this word mean?",
+       "options": [
+        "street",
+        "centre",
+        "shower"
+       ],
+       "answer": 1,
+       "why": "центр = centre.",
+       "x": "центр",
+       "tr": "tsentr"
       }
      ]
     },
@@ -365,43 +389,35 @@
      "items": [
       {
        "en": "friend",
-       "x": "друг",
-       "tr": "druk"
+       "x": "друг"
       },
       {
        "en": "book",
-       "x": "кни́га",
-       "tr": "kníga"
+       "x": "кни́га"
       },
       {
        "en": "bread",
-       "x": "хлеб",
-       "tr": "khlep"
+       "x": "хлеб"
       },
       {
        "en": "winter",
-       "x": "зима́",
-       "tr": "zimá"
+       "x": "зима́"
       },
       {
        "en": "dad",
-       "x": "па́па",
-       "tr": "pápa"
+       "x": "па́па"
       },
       {
        "en": "soup",
-       "x": "суп",
-       "tr": "sup"
+       "x": "суп"
       },
       {
        "en": "shower",
-       "x": "душ",
-       "tr": "dush"
+       "x": "душ"
       },
       {
        "en": "street",
-       "x": "у́лица",
-       "tr": "úlitsa"
+       "x": "у́лица"
       }
      ]
     },
@@ -455,49 +471,84 @@
     {
      "kind": "gap",
      "title": "The missing letter",
-     "help": "Type the one missing letter.",
+     "help": "Type the one missing letter, in Russian.",
      "items": [
       {
        "q": "у́ли___а (street)",
        "x": "ц",
-       "why": "у́лица has ц: ts.",
-       "tr": "ts"
+       "why": "у́лица has ц: ts."
       },
       {
        "q": "___ена́ (wife)",
        "x": "ж",
-       "why": "жена́ begins with ж: zh.",
-       "tr": "zh"
+       "why": "жена́ begins with ж: zh."
       },
       {
        "q": "хле___ (bread)",
        "x": "б",
-       "why": "хлеб ends in б, said p.",
-       "tr": "b"
+       "why": "хлеб ends in б, said p."
       },
       {
        "q": "кни́___а (book)",
        "x": "г",
-       "why": "кни́га has г in the middle.",
-       "tr": "g"
+       "why": "кни́га has г in the middle."
       },
       {
        "q": "ша́п___а (woolly hat)",
        "x": "к",
-       "why": "ша́пка: ш а п к а.",
-       "tr": "k"
+       "why": "ша́пка: ш а п к а."
       },
       {
        "q": "бо___щ (beetroot soup)",
        "x": "р",
-       "why": "борщ: б о р щ.",
-       "tr": "r"
+       "why": "борщ: б о р щ."
       },
       {
        "q": "___уп (soup)",
        "x": "с",
-       "why": "суп: с у п.",
-       "tr": "s"
+       "why": "суп: с у п."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write the words for two people you know, and one thing you eat or drink.",
+       "checks": [
+        {
+         "label": "a person",
+         "type": "contains",
+         "any": [
+          "мама",
+          "папа",
+          "друг",
+          "жена",
+          "сестра",
+          "брат",
+          "муж",
+          "сын",
+          "бабушка",
+          "подруга"
+         ]
+        },
+        {
+         "label": "something to eat or drink",
+         "type": "contains",
+         "any": [
+          "хлеб",
+          "суп",
+          "борщ",
+          "кофе",
+          "сок",
+          "сахар",
+          "чай",
+          "рыба"
+         ]
+        }
+       ],
+       "model": "Ма́ма, друг, ко́фе."
       }
      ]
     }
@@ -599,27 +650,27 @@
      ],
      "rows": [
       [
-       "я",
+       "я (ya)",
        "I",
-       "мы",
+       "мы (my)",
        "we"
       ],
       [
-       "ты",
+       "ты (ty)",
        "you (friend)",
-       "вы",
+       "вы (vy)",
        "you (polite, or several)"
       ],
       [
-       "он",
+       "он (on)",
        "he, it",
-       "они́",
+       "они́ (aní)",
        "they"
       ],
       [
-       "она́",
+       "она́ (aná)",
        "she, it",
-       "оно́",
+       "оно́ (anó)",
        "it"
       ]
      ]
@@ -676,38 +727,38 @@
      "rows": [
       [
        "student",
-       "студе́нт",
-       "студе́нтка"
+       "студе́нт (studént)",
+       "студе́нтка (studéntka)"
       ],
       [
        "Russian",
-       "ру́сский",
-       "ру́сская"
+       "ру́сский (rússkiy)",
+       "ру́сская (rússkaya)"
       ],
       [
        "Irish",
-       "ирла́ндец",
-       "ирла́ндка"
+       "ирла́ндец (irlándits)",
+       "ирла́ндка (irlántka)"
       ],
       [
        "English",
-       "англича́нин",
-       "англича́нка"
+       "англича́нин (anglichánin)",
+       "англича́нка (anglichánka)"
       ],
       [
        "neighbour",
-       "сосе́д",
-       "сосе́дка"
+       "сосе́д (sasét)",
+       "сосе́дка (sasétka)"
       ],
       [
        "doctor",
-       "врач",
-       "врач"
+       "врач (vrach)",
+       "врач (vrach)"
       ],
       [
        "teacher",
-       "учи́тель",
-       "учи́тель"
+       "учи́тель (uchítilʹ)",
+       "учи́тель (uchítilʹ)"
       ]
      ]
     },
@@ -737,17 +788,17 @@
       [
        "a consonant or й",
        "он",
-       "дом, чай, ключ"
+       "дом, чай, ключ (dom, chay, klyuch)"
       ],
       [
        "а or я",
        "она́",
-       "ко́мната, ку́хня"
+       "ко́мната, ку́хня (kómnata, kúkhnya)"
       ],
       [
        "о or е",
        "оно́",
-       "окно́, мо́ре"
+       "окно́, мо́ре (aknó, móri)"
       ],
       [
        "ь",
@@ -791,79 +842,89 @@
       {
        "q": "Вот ключ. Вот ___.",
        "options": [
-        "она́",
-        "оно́",
-        "он"
+        "она́ (aná)",
+        "оно́ (anó)",
+        "он (on)"
        ],
        "answer": 2,
-       "why": "Ключ ends in a consonant: он."
+       "why": "Ключ ends in a consonant: он.",
+       "en": "Here is the key. Here it is. (Vot klyuch. Vot ___.)"
       },
       {
        "q": "Вот ко́мната. Вот ___.",
        "options": [
-        "она́",
-        "он",
-        "оно́"
+        "она́ (aná)",
+        "он (on)",
+        "оно́ (anó)"
        ],
        "answer": 0,
-       "why": "Ко́мната ends in а: она́."
+       "why": "Ко́мната ends in а: она́.",
+       "en": "Here is the room. Here it is. (Vot kómnata. Vot ___.)"
       },
       {
        "q": "Вот окно́. Вот ___.",
        "options": [
-        "он",
-        "оно́",
-        "она́"
+        "он (on)",
+        "оно́ (anó)",
+        "она́ (aná)"
        ],
        "answer": 1,
-       "why": "Окно́ ends in о: оно́."
+       "why": "Окно́ ends in о: оно́.",
+       "en": "Here is the window. Here it is. (Vot aknó. Vot ___.)"
       },
       {
-       "q": "Вот чай. Вот ___.",
+       "q": "Vy uchítilʹ? What does this mean?",
        "options": [
-        "она́",
-        "оно́",
-        "он"
+        "Is he a teacher?",
+        "I am a teacher.",
+        "Are you a teacher?"
        ],
        "answer": 2,
-       "why": "Чай ends in й: он."
+       "why": "вы = you (polite).",
+       "x": "Вы учи́тель?",
+       "tr": "Vy uchítilʹ?"
       },
       {
-       "q": "Вот ку́хня. Вот ___.",
+       "q": "Aná studéntka. Who is this about?",
        "options": [
-        "она́",
-        "он",
-        "оно́"
+        "a woman",
+        "a man",
+        "several people"
        ],
        "answer": 0,
-       "why": "Ку́хня ends in я: она́."
+       "why": "она́ = she, студе́нтка = a woman student.",
+       "x": "Она́ студе́нтка.",
+       "tr": "Aná studéntka."
       },
       {
-       "q": "Вот па́па. Вот ___.",
+       "q": "On ni vrach. What does this mean?",
        "options": [
-        "она́",
-        "он",
-        "оно́"
+        "She is not a doctor.",
+        "Is he a doctor?",
+        "He is not a doctor."
        ],
-       "answer": 1,
-       "why": "Па́па is a man, so он."
+       "answer": 2,
+       "why": "он = he, не = not.",
+       "x": "Он не врач.",
+       "tr": "On ni vrach."
       },
       {
        "q": "Вот дверь. Вот ___.",
        "options": [
-        "он",
-        "оно́",
-        "она́"
+        "он (on)",
+        "оно́ (anó)",
+        "она́ (aná)"
        ],
        "answer": 2,
-       "why": "Дверь is она́: you learn it with the word."
+       "why": "Дверь is она́: you learn it with the word.",
+       "en": "Here is the door. Here it is. (Vot dverʹ. Vot ___.)"
       },
       {
        "q": "\"She is a doctor\": which one?",
        "options": [
-        "Она́ врач.",
-        "Она́ есть врач.",
-        "Она́ не врач."
+        "Она́ врач. (Aná vrach.)",
+        "Она́ есть врач. (Aná yestʹ vrach.)",
+        "Она́ не врач. (Aná ni vrach.)"
        ],
        "answer": 0,
        "why": "There is no word for is."
@@ -873,7 +934,7 @@
     {
      "kind": "type",
      "title": "Say it in Russian",
-     "help": "Leave out the stress marks if you like.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "en": "I am a botanist.",
@@ -920,49 +981,56 @@
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Type the missing word.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "q": "Э́то Ве́ра. ___ врач. (she)",
        "x": "Она́",
        "why": "Vera is a woman: она́.",
-       "tr": "Aná"
+       "tr": "Aná",
+       "en": "This is Vera. She is a doctor. (Éta Véra. ___ vrach.)"
       },
       {
        "q": "Э́то Лев. ___ ру́сский. (he)",
        "x": "Он",
        "why": "Lev is a man: он.",
-       "tr": "On"
+       "tr": "On",
+       "en": "This is Lev. He is Russian. (Éta Lef. ___ rússkiy.)"
       },
       {
        "q": "Вот ключ. Вот ___. (it)",
        "x": "он",
        "why": "Ключ ends in a consonant: он.",
-       "tr": "on"
+       "tr": "on",
+       "en": "Here is the key. Here it is. (Vot klyuch. Vot ___.)"
       },
       {
        "q": "Вот окно́. Вот ___. (it)",
        "x": "оно́",
        "why": "Окно́ ends in о: оно́.",
-       "tr": "anó"
+       "tr": "anó",
+       "en": "Here is the window. Here it is. (Vot aknó. Vot ___.)"
       },
       {
        "q": "Э́то Э́мма. ___ ирла́ндка. (she)",
        "x": "Она́",
        "why": "Emma is a woman: она́.",
-       "tr": "Aná"
+       "tr": "Aná",
+       "en": "This is Emma. She is Irish. (Éta Émma. ___ irlántka.)"
       },
       {
        "q": "Вот ко́мната. Вот ___. (it)",
        "x": "она́",
        "why": "Ко́мната ends in а: она́.",
-       "tr": "aná"
+       "tr": "aná",
+       "en": "Here is the room. Here it is. (Vot kómnata. Vot ___.)"
       },
       {
        "q": "Я ___ врач, я бота́ник. (not)",
        "x": "не",
        "why": "не = not.",
-       "tr": "ne"
+       "tr": "ne",
+       "en": "I am not a doctor, I am a botanist. (Ya ___ vrach, ya batánik.)"
       }
      ]
     },
@@ -972,44 +1040,74 @@
      "help": "Match each Russian word to its English meaning.",
      "items": [
       {
-       "x": "врач",
+       "x": "врач (vrach)",
        "en": "doctor",
        "tr": "vrach"
       },
       {
-       "x": "бота́ник",
+       "x": "бота́ник (batánik)",
        "en": "botanist",
        "tr": "batánik"
       },
       {
-       "x": "учи́тель",
+       "x": "учи́тель (uchítilʹ)",
        "en": "teacher",
        "tr": "uchítilʹ"
       },
       {
-       "x": "студе́нт",
+       "x": "студе́нт (studént)",
        "en": "student (man)",
        "tr": "studént"
       },
       {
-       "x": "студе́нтка",
+       "x": "студе́нтка (studéntka)",
        "en": "student (woman)",
        "tr": "studéntka"
       },
       {
-       "x": "ирла́ндка",
+       "x": "ирла́ндка (irlántka)",
        "en": "Irish woman",
        "tr": "irlántka"
       },
       {
-       "x": "ру́сский",
+       "x": "ру́сский (rússkiy)",
        "en": "Russian (man)",
        "tr": "rússkiy"
       },
       {
-       "x": "сосе́дка",
+       "x": "сосе́дка (sasétka)",
        "en": "neighbour (woman)",
        "tr": "sasétka"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who you are or what you do, and the same about a friend.",
+       "checks": [
+        {
+         "label": "about you",
+         "type": "contains",
+         "any": [
+          "я",
+          "ya"
+         ]
+        },
+        {
+         "label": "about your friend",
+         "type": "contains",
+         "any": [
+          "он",
+          "она",
+          "on",
+          "ana"
+         ]
+        }
+       ],
+       "model": "Я студе́нтка. Мой друг врач. Он ру́сский."
       }
      ]
     }
@@ -1114,38 +1212,38 @@
      ],
      "rows": [
       [
-       "мой",
-       "моя́",
-       "моё",
-       "мои́",
+       "мой (moy)",
+       "моя́ (mayá)",
+       "моё (mayó)",
+       "мои́ (maí)",
        "my"
       ],
       [
-       "твой",
-       "твоя́",
-       "твоё",
-       "твои́",
+       "твой (tvoy)",
+       "твоя́ (tvayá)",
+       "твоё (tvayó)",
+       "твои́ (tvaí)",
        "your (friend)"
       ],
       [
-       "наш",
-       "на́ша",
-       "на́ше",
-       "на́ши",
+       "наш (nash)",
+       "на́ша (násha)",
+       "на́ше (náshy)",
+       "на́ши (náshy)",
        "our"
       ],
       [
-       "ваш",
-       "ва́ша",
-       "ва́ше",
-       "ва́ши",
+       "ваш (vash)",
+       "ва́ша (vásha)",
+       "ва́ше (váshy)",
+       "ва́ши (váshy)",
        "your (polite, or several)"
       ],
       [
-       "чей",
-       "чья",
-       "чьё",
-       "чьи",
+       "чей (chey)",
+       "чья (chya)",
+       "чьё (chyo)",
+       "чьи (chyi)",
        "whose"
       ]
      ]
@@ -1222,33 +1320,33 @@
      ],
      "rows": [
       [
-       "брат",
+       "брат (brat)",
        "brother",
-       "сестра́",
+       "сестра́ (sistrá)",
        "sister"
       ],
       [
-       "сын",
+       "сын (syn)",
        "son",
-       "дочь",
+       "дочь (dochʹ)",
        "daughter"
       ],
       [
-       "па́па",
+       "па́па (pápa)",
        "dad",
-       "ма́ма",
+       "ма́ма (máma)",
        "mum"
       ],
       [
-       "муж",
+       "муж (mush)",
        "husband",
-       "жена́",
+       "жена́ (zhyná)",
        "wife"
       ],
       [
-       "де́душка",
+       "де́душка (dédushka)",
        "grandfather",
-       "ба́бушка",
+       "ба́бушка (bábushka)",
        "grandmother"
       ]
      ]
@@ -1274,79 +1372,89 @@
       {
        "q": "Э́то ___ ключ. (my)",
        "options": [
-        "моя́",
-        "мой",
-        "моё"
+        "моя́ (mayá)",
+        "мой (moy)",
+        "моё (mayó)"
        ],
        "answer": 1,
-       "why": "Ключ is он: мой."
+       "why": "Ключ is он: мой.",
+       "en": "This is my key. (Éta ___ klyuch.)"
       },
       {
-       "q": "Э́то ___ ко́мната. (my)",
+       "q": "Chey éta chay? What does this mean?",
        "options": [
-        "мой",
-        "моё",
-        "моя́"
+        "Is this my tea?",
+        "Whose tea is this?",
+        "What tea is this?"
        ],
-       "answer": 2,
-       "why": "Ко́мната is она́: моя́."
+       "answer": 1,
+       "why": "чей = whose.",
+       "x": "Чей э́то чай?",
+       "tr": "Chey éta chay?"
       },
       {
        "q": "Э́то ___ окно́. (my)",
        "options": [
-        "моё",
-        "мой",
-        "моя́"
+        "моё (mayó)",
+        "мой (moy)",
+        "моя́ (mayá)"
        ],
        "answer": 0,
-       "why": "Окно́ is оно́: моё."
+       "why": "Окно́ is оно́: моё.",
+       "en": "This is my window. (Éta ___ aknó.)"
       },
       {
-       "q": "Э́то ___ ча́йник. (your, friend)",
+       "q": "Éta yiyó mush. Who is this?",
        "options": [
-        "твоя́",
-        "твой",
-        "твоё"
+        "his wife",
+        "her husband",
+        "my husband"
        ],
        "answer": 1,
-       "why": "Ча́йник is он: твой."
+       "why": "её = her, муж = husband.",
+       "x": "Э́то её муж.",
+       "tr": "Éta yiyó mush."
       },
       {
-       "q": "Э́то ___ ку́хня. (our)",
+       "q": "Éta ni moy brat. What does this mean?",
        "options": [
-        "наш",
-        "на́ше",
-        "на́ша"
+        "This is not your brother.",
+        "This is my brother.",
+        "This is not my brother."
        ],
        "answer": 2,
-       "why": "Ку́хня is она́: на́ша."
+       "why": "мой = my.",
+       "x": "Э́то не мой брат.",
+       "tr": "Éta ni moy brat."
       },
       {
        "q": "___ э́то дом? (whose)",
        "options": [
-        "Чей",
-        "Чья",
-        "Чьё"
+        "Чей (Chey)",
+        "Чья (Chya)",
+        "Чьё (Chyo)"
        ],
        "answer": 0,
-       "why": "Дом is он: чей."
+       "why": "Дом is он: чей.",
+       "en": "Whose house is this? (___ éta dom?)"
       },
       {
        "q": "___ э́то сестра́? (whose)",
        "options": [
-        "Чей",
-        "Чья",
-        "Чьё"
+        "Чей (Chey)",
+        "Чья (Chya)",
+        "Чьё (Chyo)"
        ],
        "answer": 1,
-       "why": "Сестра́ is она́: чья."
+       "why": "Сестра́ is она́: чья.",
+       "en": "Whose sister is this? (___ éta sistrá?)"
       },
       {
        "q": "\"her room\": which one?",
        "options": [
-        "его́ ко́мната",
-        "их ко́мната",
-        "её ко́мната"
+        "его́ ко́мната (yivó kómnata)",
+        "их ко́мната (ikh kómnata)",
+        "её ко́мната (yiyó kómnata)"
        ],
        "answer": 2,
        "why": "Её = her, его́ = his, их = their."
@@ -1356,7 +1464,7 @@
     {
      "kind": "type",
      "title": "Say it in Russian",
-     "help": "Leave out the stress marks if you like.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "en": "Whose key is this?",
@@ -1411,49 +1519,56 @@
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Type the missing word.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "q": "Э́то ___ окно́. (my)",
        "x": "моё",
        "why": "Окно́ is оно́: моё.",
-       "tr": "mayó"
+       "tr": "mayó",
+       "en": "This is my window. (Éta ___ aknó.)"
       },
       {
        "q": "Э́то ___ сестра́. (my)",
        "x": "моя́",
        "why": "Сестра́ is она́: моя́.",
-       "tr": "mayá"
+       "tr": "mayá",
+       "en": "This is my sister. (Éta ___ sistrá.)"
       },
       {
        "q": "Э́то ___ ключ? (your, friend)",
        "x": "твой",
        "why": "Ключ is он: твой.",
-       "tr": "tvoy"
+       "tr": "tvoy",
+       "en": "Is this your key? (Éta ___ klyuch?)"
       },
       {
        "q": "Э́то ___ ко́мната. (our)",
        "x": "на́ша",
        "why": "Ко́мната is она́: на́ша.",
-       "tr": "násha"
+       "tr": "násha",
+       "en": "This is our room. (Éta ___ kómnata.)"
       },
       {
-       "q": "___ зову́т Ве́ра. (Her name is Vera.)",
+       "q": "___ зову́т Ве́ра.",
        "x": "Её",
        "why": "Её зову́т = her name is.",
-       "tr": "Yiyó"
+       "tr": "Yiyó",
+       "en": "Her name is Vera. (___ zavút Véra.)"
       },
       {
        "q": "___ э́то кни́га? (whose)",
        "x": "Чья",
        "why": "Кни́га is она́: чья.",
-       "tr": "Chya"
+       "tr": "Chya",
+       "en": "Whose book is this? (___ éta kníga?)"
       },
       {
        "q": "Э́то ___ дом. (their)",
        "x": "их",
        "why": "Их never changes.",
-       "tr": "ikh"
+       "tr": "ikh",
+       "en": "This is their house. (Éta ___ dom.)"
       }
      ]
     },
@@ -1463,44 +1578,80 @@
      "help": "Match each Russian word to its English meaning.",
      "items": [
       {
-       "x": "мой",
+       "x": "мой (moy)",
        "en": "my (он word)",
        "tr": "moy"
       },
       {
-       "x": "твой",
+       "x": "твой (tvoy)",
        "en": "your (friend)",
        "tr": "tvoy"
       },
       {
-       "x": "наш",
+       "x": "наш (nash)",
        "en": "our",
        "tr": "nash"
       },
       {
-       "x": "ваш",
+       "x": "ваш (vash)",
        "en": "your (polite)",
        "tr": "vash"
       },
       {
-       "x": "его́",
+       "x": "его́ (yivó)",
        "en": "his",
        "tr": "yivó"
       },
       {
-       "x": "её",
+       "x": "её (yiyó)",
        "en": "her",
        "tr": "yiyó"
       },
       {
-       "x": "их",
+       "x": "их (ikh)",
        "en": "their",
        "tr": "ikh"
       },
       {
-       "x": "чей",
+       "x": "чей (chey)",
        "en": "whose (он word)",
        "tr": "chey"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Name two people in your family with my, and ask whose something is.",
+       "checks": [
+        {
+         "label": "my",
+         "type": "contains",
+         "any": [
+          "мой",
+          "моя",
+          "моё",
+          "мои",
+          "moy",
+          "maya"
+         ]
+        },
+        {
+         "label": "ask whose",
+         "type": "contains",
+         "any": [
+          "чей",
+          "чья",
+          "чьё",
+          "чьи",
+          "chey",
+          "chya"
+         ]
+        }
+       ],
+       "model": "Э́то мой брат, а э́то моя́ ма́ма. Чей э́то ключ?"
       }
      ]
     }
@@ -2224,7 +2375,7 @@
   {
    "id": "a1-02-sc1",
    "title": "Lev's cafe",
-   "brief": "You are Emma in Lev's cafe on the ground floor. You have the key from the teapot. Use the polite вы.",
+   "brief": "You are Emma in Lev's cafe on the ground floor. You have the key from the teapot. Use the polite вы. Type Russian letters, or the sounds in Latin letters.",
    "turns": [
     {
      "npc": "Здра́вствуйте! Я Лев. Как вас зову́т?",
@@ -2309,7 +2460,8 @@
      "model2": [
       {
        "x": "Здра́вствуйте, я Э́мма.",
-       "en": "Hello, I am Emma."
+       "en": "Hello, I am Emma.",
+       "tr": "Zdrástvuyti, ya Émma."
       }
      ]
     },
@@ -2333,7 +2485,7 @@
       {
        "x": "Да, я ру́сская.",
        "en": "Yes, I am Russian.",
-       "tr": "Da, ya rúskaya."
+       "tr": "Da, ya rússkaya."
       }
      ]
     },
@@ -2349,13 +2501,15 @@
      "model": [
       {
        "x": "Нет, я не студе́нтка. Я бота́ник.",
-       "en": "No, I am not a student. I am a botanist."
+       "en": "No, I am not a student. I am a botanist.",
+       "tr": "Net, ya ni studéntka. Ya batánik."
       }
      ],
      "model2": [
       {
        "x": "Нет, я бота́ник.",
-       "en": "No, I am a botanist."
+       "en": "No, I am a botanist.",
+       "tr": "Net, ya batánik."
       }
      ]
     },
@@ -2396,7 +2550,7 @@
   {
    "id": "a1-02-w1",
    "title": "My family",
-   "prompt": "Introduce your family or your household in six lines. For each person give the relation and their name, or what they do.",
+   "prompt": "Introduce your family or your household in six lines. For each person give the relation and their name, or what they do. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 20,
    "plan": [
     "Say who you are.",
@@ -2435,7 +2589,35 @@
       "ирландец",
       "ирландка",
       "англичанин",
-      "англичанка"
+      "англичанка",
+      "инженер",
+      "программист",
+      "музыкант",
+      "художник",
+      "журналист",
+      "журналистка",
+      "повар",
+      "юрист",
+      "менеджер",
+      "медсестра",
+      "продавец",
+      "студенты",
+      "врачи",
+      "учителя",
+      "пенсионер",
+      "пенсионерка",
+      "школьник",
+      "школьница",
+      "американец",
+      "американка",
+      "канадец",
+      "канадка",
+      "австралиец",
+      "австралийка",
+      "шотландец",
+      "шотландка",
+      "русские",
+      "ирландцы"
      ]
     }
    ],
@@ -2444,7 +2626,7 @@
   {
    "id": "a1-02-w2",
    "title": "A note for the hall",
-   "prompt": "Write a note for the hall: you have a key and want to know whose it is. Say that it is not yours and give your name.",
+   "prompt": "Write a note for the hall: you have a key and want to know whose it is. Say that it is not yours and give your name. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 10,
    "plan": [
     "Ask whose key it is.",
@@ -2506,9 +2688,9 @@
   {
    "q": "Which word is она́?",
    "options": [
-    "окно́",
-    "стол",
-    "ко́мната"
+    "окно́ (aknó)",
+    "стол (stol)",
+    "ко́мната (kómnata)"
    ],
    "answer": 2,
    "why": "Ко́мната ends in а.",
@@ -2518,9 +2700,9 @@
   {
    "q": "Which sentence says she is a student?",
    "options": [
-    "Она́ студе́нтка.",
-    "Она́ студе́нт.",
-    "Он студе́нтка."
+    "Она́ студе́нтка. (Aná studéntka.)",
+    "Она́ студе́нт. (Aná studént.)",
+    "Он студе́нтка. (On studéntka.)"
    ],
    "answer": 0,
    "why": "A woman is студе́нтка and the pronoun is она́.",
@@ -2530,33 +2712,35 @@
   {
    "q": "Which form fits? Э́то ___ окно́. (my)",
    "options": [
-    "мой",
-    "моё",
-    "моя́"
+    "мой (moy)",
+    "моё (mayó)",
+    "моя́ (mayá)"
    ],
    "answer": 1,
    "why": "Окно́ is оно́: моё.",
    "kind": "choose",
-   "lesson": "a1-02-l3"
+   "lesson": "a1-02-l3",
+   "en": "This is my window. (Éta ___ aknó.)"
   },
   {
    "q": "Which form fits? ___ э́то ко́мната? (whose)",
    "options": [
-    "Чей",
-    "Чьё",
-    "Чья"
+    "Чей (Chey)",
+    "Чьё (Chyo)",
+    "Чья (Chya)"
    ],
    "answer": 2,
    "why": "Ко́мната is она́: чья.",
    "kind": "choose",
-   "lesson": "a1-02-l3"
+   "lesson": "a1-02-l3",
+   "en": "Whose room is this? (___ éta kómnata?)"
   },
   {
    "q": "Which word is never changed to match the thing?",
    "options": [
-    "её",
-    "твой",
-    "наш"
+    "её (yiyó)",
+    "твой (tvoy)",
+    "наш (nash)"
    ],
    "answer": 0,
    "why": "Его́, её, их never change.",
@@ -2565,54 +2749,59 @@
   },
   {
    "kind": "gap",
-   "q": "Э́то Ве́ра. ___ врач. (she)",
+   "q": "Э́то моя́ сестра́. ___ врач. (she)",
    "x": "Она́",
-   "why": "Vera is a woman: она́.",
+   "why": "A sister is она́.",
    "lesson": "a1-02-l2",
-   "tr": "Aná"
+   "tr": "Aná",
+   "en": "This is my sister. She is a doctor. (Éta mayá sistrá. ___ vrach.)"
   },
   {
    "kind": "gap",
-   "q": "Вот ключ. Вот ___. (it)",
+   "q": "Вот дом. Вот ___. (it)",
    "x": "он",
-   "why": "Ключ ends in a consonant: он.",
+   "why": "Дом ends in a consonant: он.",
    "lesson": "a1-02-l2",
-   "tr": "on"
+   "tr": "on",
+   "en": "Here is the house. Here it is. (Vot dom. Vot ___.)"
   },
   {
    "kind": "gap",
-   "q": "Э́то ___ сестра́. (my)",
+   "q": "Э́то ___ ма́ма. (my)",
    "x": "моя́",
-   "why": "Сестра́ is она́: моя́.",
+   "why": "Ма́ма is она́: моя́.",
    "lesson": "a1-02-l3",
-   "tr": "mayá"
+   "tr": "mayá",
+   "en": "This is my mum. (Éta ___ máma.)"
   },
   {
    "kind": "gap",
-   "q": "___ зову́т Ти́ма. (His name is Tima.)",
+   "q": "___ зову́т Ти́ма.",
    "x": "Его́",
    "why": "Его́ зову́т is his name is.",
    "lesson": "a1-02-l3",
-   "tr": "Yivó"
+   "tr": "Yivó",
+   "en": "His name is Tima. (___ zavút Tíma.)"
   },
   {
    "kind": "gap",
-   "q": "Я ___ врач. (not)",
+   "q": "Она́ ___ врач. (not)",
    "x": "не",
    "why": "Не goes before the word it denies.",
    "lesson": "a1-02-l2",
-   "tr": "ne"
+   "tr": "ne",
+   "en": "She is not a doctor. (Aná ___ vrach.)"
   },
   {
    "kind": "type",
-   "en": "Whose key is this?",
-   "x": "Чей э́то ключ?",
+   "en": "Whose house is this?",
+   "x": "Чей э́то дом?",
    "alts": [
-    "Чей ключ э́то?",
-    "Э́то чей ключ?"
+    "Чей дом э́то?",
+    "Э́то чей дом?"
    ],
    "lesson": "a1-02-l3",
-   "tr": "Chey éta klyuch?"
+   "tr": "Chey éta dom?"
   },
   {
    "kind": "type",
@@ -2626,31 +2815,32 @@
   },
   {
    "kind": "type",
-   "en": "This is not my key.",
-   "x": "Э́то не мой ключ.",
+   "en": "This is not my house.",
+   "x": "Э́то не мой дом.",
    "lesson": "a1-02-l3",
-   "tr": "Éta ni moy klyuch."
+   "tr": "Éta ni moy dom."
   },
   {
    "kind": "type",
-   "en": "This is our house.",
-   "x": "Э́то наш дом.",
+   "en": "This is our cat.",
+   "x": "Э́то наш кот.",
    "lesson": "a1-02-l3",
-   "tr": "Éta nash dom."
+   "tr": "Éta nash kot."
   },
   {
-   "kind": "order",
-   "en": "Is this your friend?",
-   "x": "Э́то ваш друг",
+   "kind": "type",
+   "en": "Is this your friend? (polite)",
+   "x": "Э́то ваш друг?",
    "lesson": "a1-02-l3",
-   "tr": "Éta vash druk"
+   "tr": "Éta vash druk?",
+   "alts": []
   },
   {
-   "kind": "order",
-   "en": "Her name is Vera.",
-   "x": "Её зову́т Ве́ра",
+   "kind": "type",
+   "en": "His name is Ivan.",
+   "x": "Его́ зову́т Ива́н.",
    "lesson": "a1-02-l3",
-   "tr": "Yiyó zavút Véra"
+   "tr": "Yivó zavút Iván."
   }
  ]
 }

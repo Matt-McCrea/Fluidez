@@ -1,0 +1,49 @@
+# learner-ru, round r2: Lee (30, English only, no Cyrillic) and Anna (two years of school Russian)
+
+Screen only. Phone russkiy: "I am new", whole letters path over 14 simulated days (about 55 rounds, 33 of 33 letters met on day 10), letters test twice (not finished), word games opened, Words, Verbs, Phrases, Cases, Numbers, Talk pack 1, a conversation. Anna: "Not sure" test four times, A1 and A2 starts, all eight games at A2. Desk ru: every page of units 1 to 3 read; the typed exercises, two translations, three conversations, dictation, writing, speaking, listening, unit test 1 driven with real answers; the first page of the level check.
+How Lee was played: a script that remembers shown letters and answers and gets 85% of what it knows, and guesses words it has not met. Its rounds averaged about 6 of 10, so it is a weak learner, not a bright one.
+NOT checked: audio by ear; the Trace question (the script could not draw, so I left those rounds); finishing the letters test and so what 24 or 28 really does; a strong run of Anna's test; the end of the desk level check; a story in unit 2 and 3 beyond reading it.
+
+## BLOCK
+1. russkiy, "I am new", home: the first and biggest button is **Today, 12 questions to go over**. Lee has been shown nothing. It opens "You are at A1 1.1: Letters 1", and asks "nose: кот нет вот нос", "there: нос вот там сок", "Moscow: мама Москва нос утро", in Cyrillic with no sound line and no sound. A miss shows "там there" with nothing to read it by. This is the first thing a new learner taps. It still says 12 questions on day 13 (Lee never said he had done a lesson). Choosing A1 instead does not do this ("Say where you are on the course").
+   Should: no Today questions until something has been shown or the learner has said which lesson is done. Smallest change: "I am new" sets no place (as A1 does), and the first button is Letters or Talk pack 1.
+
+## MAJOR
+2. desk unit 1 asks for letters that come in units 2 and 3 (r1 MAJOR 1, **not fixed**). Lesson 1 teaches 12 letters. Lesson 2 at once uses П Д Б З Ы Ь Й Я Ч Ш Ж Л И Ю. No sound line on: the ты and вы table, both short conversations, the How are things list, every choice and word-order chip in Practice, all of story 1 (25 lines) and Name badges. Clicking a story word gives meaning and sound but no letters-to-sound line. Then Lee must type Здравствуйте, До свидания, 15 words of his own about a room, and a dictation, from keys he cannot read. Listening, Speaking and Conversation do have the sound line, so it exists.
+   Smallest change: in units 1 to 3 show the sound line under every Russian line, table cell and choice (a button to hide it), in the click box too, and put the sound under each key of the on-screen keys.
+3. desk, hint for a wrong one-word answer: сак for сок, HOC for нос, юк for юг all get "Look at the first word: the model has another small word there." There is only one word, and it is not a small word. Lee looks for a second word. Reproduced in l1 and in unit 3 l1. For short single words say "check the spelling", as it already does for друк ("check how it ends").
+4. desk, Conversation: every correct reply is followed by "Mind the accents: Здравствуйте → Здра́вствуйте, Меня → Меня́, зовут → зову́т" and even "Спасибо → спаси́бо, хорошо → Хорошо́". Lesson 1 says Russians do not print the stress and "You can leave out the stress marks". No key for them exists. Seen in unit 1, 2 and 3 conversations. Do not compare stress marks or capitals in Russian replies.
+5. desk, "Type the word in Russian letters" takes Latin sometimes (r1 MAJOR 3, **half fixed**: keys were added). "kot" is Right, so Lee never learns to type; "ya irlandka" (I am Irish) gets "Not quite. The model uses other words. Read the English again", which is untrue: the words are right. Say one thing: "Right. In Russian letters: кот", or "Type it in Russian letters, the keys are below". Never "other words".
+6. russkiy, nothing happens when all letters are met. Days 10 to 13: 33 met, 11, 13, 16, 15 known. Known goes up and down (one miss in any game takes it away), so "know them all" does not come for an ordinary learner. Home still offers only Letters; the hub offers "Practise your weakest letter" for ever; the words that help are in the last grey lines of the hub ("or pass the letters test"). Lee has read 33 letters and a page of real words and is not told he can go on.
+   Smallest change: when 33 are met, the path button and home say "You have met every letter. Take the letters test, or open the word games", with both buttons.
+7. russkiy, letters test page: "28 or more starts you at A2." Someone who only knows the alphabet well would be sent to A2 games with no words. Reading letters is no measure of level. Passing should leave the level as it is.
+8. russkiy, letters test asks what the path never teaches: where the stress falls in пожалуйста and хорошо, written, with no sound (4 and 3 choices); spell "what, shto" from tiles о с т в ч, where the sound given leads to the wrong letter and что has not been shown. Give the stress items a sound, and drop что.
+9. desk unit 1 lesson 1 (r1 MAJOR 2, **not fixed**): 12 letters, stress, unstressed о, soft е, unstressed е, 14 words, then 31 exercises on one page, 8 of them typing words from memory. The phone does the same 12 letters in five small steps and is far better. Smallest change: put the second six letters and the vowel rules after the first two exercises, and turn "Say it in Russian" here into typing with the sound line shown.
+
+## MINOR
+10. Letter card т: "In italics it looks like m: т" prints an upright т, so nothing looks like m. Same on the п card ("looks like n: п"). Print the italic shape.
+11. Handwriting questions: a miss on the u-shaped written и says "It looks like a backwards N", the opposite of what was on screen. Give the line about the written form. A handwriting miss also takes "known" away from the printed letter ("в д т were known and are to practise again").
+12. Letters hub: "You left Practise after 9 of 10" stood above the path from day 1 to day 10, past more than 30 finished rounds. Drop it when another round is finished.
+13. Round end: "6 of 10 ... Learn the next letters: и й. These went well." Not at 6 of 10. And "6 of 10" over "7 of your last 10 right" reads as a contradiction. Say "Enough to go on".
+14. The sound line uses y for both й and ы: мой moy, мы my, ты ty, вы vy. Lee reads "my" and "tie". ы needs its own sign, or a line on the ы card and in unit 2 lesson 2.
+15. Letter р: "rolled, as in Spanish ... as in Spanish pero". Lee knows no Spanish. The desk's "on the tip of the tongue" helps more.
+16. Titles "Practise tvyordyy znak", "Practise yu", "Practise O", and the Trace prompt "kha": letter names in Latin. Show the letter.
+17. Trace has Undo, Clear, Watch, Done (off until you draw) and no way past it. Someone who cannot draw on a small screen must leave the round. Give it the "I can't" that the sound questions have.
+18. Conversation hints: "The reply should: she is looking at a photo in your hand: say no ..." is not a sentence. "A word that is missing: Здесь, в, То́мске" when the first reply that works is Я живу́ в То́мске. Take the words from the closest reply.
+19. Desk search: "privet" finds nothing. A learner without a Russian keyboard cannot look up what he heard. Match the sound line.
+20. Anna at A2: Today asks "Where are you on the course?" with one level, A1, set to Letters 1, and "the code from the desk, like B1 4.3", a level the course does not have. For A2 and up, hide it or let her say "past the course".
+21. Anna, Numbers at A2: ten of ten questions took the same rule (5 to 20, genitive plural). After three she need not look. At A1 the round was mixed, so it can be done. Mix the rules in a round.
+22. Lee at A1 sees Aspect and Going ("A1 to B1") beside Words on his first day with words. His first Verbs round is "Смотри, кошка ___ рыбу!", with the English hidden. Show the English for A1 from the start and put Words first.
+23. "Not sure" test: some sentences have stress marks and some none (Мы довольны ___ книгами; Ты всегда ___ быстро; Где вы ___ русский?). Anna needs them.
+24. "Where is number 7?": Где номер семь? is "Not quite ... Yours may be right too". Take the word as well as the figure.
+25. Adjectives: every answer explains "Agrees with the noun: feminine singular, nominative". It does not say why сумка is feminine. Add "сумка ends in а".
+
+## Earlier findings, checked on screen
+Letters pacing (r1 MAJOR 4): fixed. No step lasted more than three or four rounds, the rule card comes first, and the next letters arrive at 6 of 10 after three rounds. Card dots: fixed. "0 of 0 right so far": fixed. Skipping the script: fixed and clear (I know some, I can read them all, tick list with sound rules). Word endings in -го, word-final voicing in the sound line: right wherever I looked. Lesson 2 reading, lesson 1 size: not fixed. Latin typing: half fixed. Notes with Cyrillic in Talk pack 1: romanised, fixed.
+
+## What delighted, do not break
+- The letters path is now the best part of the app: one card per letter, a word made only of letters met, "Looks like H, says n", small rule cards (stress, unstressed о, lost voice, й) at the right moment, two shown letters compared after a miss, "Look again at з г б н" with the cards once more.
+- "What is it?" with words you can work out: томат, момент, ресторан, парк, матрас. On day 1 Lee reads атака.
+- The lesson words come first in Words at A1 (nose, hand, morning, mum). "Once more" after two misses.
+- Desk: ё without dots accepted, ден gets "Right, but look at the spelling", word order and -у hints are exact, Как тебя зовут and Я Эмма both right, "Mine means the same". Test results name the lessons. The teapot story makes you want unit 2.
+- Talk packs and conversations: sound line everywhere, honest say-it-aloud questions.

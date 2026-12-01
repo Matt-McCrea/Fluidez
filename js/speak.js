@@ -91,9 +91,9 @@ window.Speak = (function () {
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'speak-btn' + (cls ? ' ' + cls : '');
-    b.setAttribute('aria-label', 'Escuchar');
-    b.title = 'Escuchar (shift = despacio)';
-    b.textContent = '🔊';
+    b.setAttribute('aria-label', window.Round ? 'Listen' : 'Escuchar');
+    b.title = window.Round ? 'Listen' : 'Escuchar (shift = despacio)';
+    if (window.Round) b.appendChild(window.Round.icon()); else b.textContent = '🔊';
     b.addEventListener('click', function (e) {
       e.preventDefault(); e.stopPropagation();
       speak(typeof getText === 'function' ? getText() : getText, { slow: e.shiftKey });

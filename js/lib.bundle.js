@@ -7989,7 +7989,7 @@ var LIB = (() => {
     { stem: /^verde$|^verdes$/, estar: /\b(unripe|green)\b.*\bripe\b/, ser: /\bgreen\b/ }
   ];
   var PLACES = /^(en|dentro|fuera)$/;
-  var EVENT_NOUN = /^(fiesta|reunión|concierto|boda|evento|partido|clase|misa|cumpleaños|cena|almuerzo|cita|ceremonia|conferencia|entrevista|funeral|feria|desfile|obra)s?$/;
+  var EVENT_NOUN = /^(fiesta|reunión|concierto|boda|evento|partido|clase|misa|cumpleaños|cena|almuerzo|cita|ceremonia|conferencia|entrevista|funeral|feria|desfile|obra|matrimonio|charla|festival|entierro|velorio|bautizo|recital|ensayo|carnaval)s?$|^reuniones$/;
   var serEstar = (c) => {
     const e = subEdit(c);
     if (c.dg.kind !== "ser-estar" || !e) return null;
@@ -8006,6 +8006,15 @@ var LIB = (() => {
     if (learnerSer && modelEstar && c.a[e.i + 1] && gerundOf(c.a[e.i + 1])) return { rule: "ser-estar-locked", at: e.j, text: c.dg.hint };
     if (learnerSer && modelEstar && PLACES.test(next != null ? next : "") && !c.b.some((w) => EVENT_NOUN.test(w))) return { rule: "ser-estar-locked", at: e.j, text: "Where something is takes estar." };
     return null;
+  };
+  var eventEstar = (c) => {
+    var _a2, _b;
+    const e = subEdit(c);
+    if (c.dg.kind !== "ser-estar" || !e || !ESTAR.test(e.a) || !SER.test(e.b)) return null;
+    const before = c.b.slice(0, e.j);
+    if (!/^(en|a)$/.test((_a2 = c.b[e.j + 1]) != null ? _a2 : "") || !before.some((w) => EVENT_NOUN.test(w)) || before.some((w) => w === "lo" || w === "donde")) return null;
+    if (/^(serio|inglés|español|francés|línea)$/.test((_b = c.b[e.j + 2]) != null ? _b : "")) return null;
+    return { rule: "event-estar", at: e.j };
   };
   var NAMED_KIND = { "experiencer-agree": "exp-agree", experiencer: "exp-subject" };
   var coordinated = (b, a) => [b, a].some((ws) => ws.includes("y") || ws.includes("e"));
@@ -8255,7 +8264,7 @@ var LIB = (() => {
     { n: 34, id: "aspect-open", tier: "ask", ships: true, text: "We used the other past here: was it going on, or did it happen?" },
     { n: 35, id: "mood-open", tier: "ask", ships: true, text: "Here, is someone saying it's so, or is it only held up as an idea?" },
     { n: 36, id: "por-para-open", tier: "ask", ships: true, text: "We used the other one here: por or para?", ids: ["por-para-open", "ser-estar-open"] },
-    { n: 37, id: "event-estar", tier: "note", ships: true, text: "You'll hear est\xE1 en for an event as well. The course uses es en." },
+    { n: 37, id: "event-estar", tier: "assert", ships: true, text: "For an event the course uses es en: La fiesta es en mi casa." },
     { n: 38, id: "passive-calque", tier: "note", ships: true, text: "That is right, though people say it with se far more than with ser." },
     { n: 39, id: "se-me-optional", tier: "note", ships: true, text: "That is right. Se me olvid\xF3 is the way it happens to you; olvid\xE9 is the way you did it." },
     { n: 40, id: "pronoun-overuse", tier: "note", ...waits("needs the learner's level, which the checker does not have; from B1, and never a failure") },
@@ -8265,6 +8274,7 @@ var LIB = (() => {
     mood,
     aspect,
     serEstar,
+    eventEstar,
     nonfinite,
     siTense,
     gustoYo,
@@ -8412,16 +8422,12 @@ var LIB = (() => {
     return null;
   }
   function noteVariants(es) {
-    var _a2;
     const out = [];
     const ts = toToks(es);
     const w = ts.map(low);
-    const e = w.findIndex((x, k) => x === "es" && w[k + 1] === "en");
-    const about = e > 0 && w.slice(0, e).some((x) => EVENT_NOUN.test(x)) && !w.slice(0, e).some((x) => x === "lo" || x === "donde");
-    if (about && !/^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|verano|invierno|primavera|otoño|serio|\d+|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|un|una|unos|unas|inglés|español|francés|línea)$/.test((_a2 = w[e + 2]) != null ? _a2 : "")) out.push({ es: render(ts.map((t, k) => k === e ? { ...t, core: "est\xE1" } : t)), rule: "event-estar" });
     const s = w.findIndex((x, k) => {
-      var _a3, _b;
-      return x === "se" && /^(me|te|nos)$/.test((_a3 = w[k + 1]) != null ? _a3 : "") && verbReadings((_b = w[k + 2]) != null ? _b : "").some((r) => r.inf === "olvidar");
+      var _a2, _b;
+      return x === "se" && /^(me|te|nos)$/.test((_a2 = w[k + 1]) != null ? _a2 : "") && verbReadings((_b = w[k + 2]) != null ? _b : "").some((r) => r.inf === "olvidar");
     });
     const object = s >= 0 && !ts[s + 2].post && w[s + 3] !== void 0 && /^(el|la|los|las|un|una|unos|unas|mi|mis|tu|tus|su|sus|nuestro|nuestra|nuestros|nuestras|este|esta|ese|esa|lo|que|algo|todo|nada)$|(ar|er|ir)$/.test(w[s + 3]);
     if (s >= 0 && object && w[s - 1] !== "m\xED" && w[s - 1] !== "ti" && w[s - 1] !== "nosotros" && w[s - 1] !== "nosotras") {

@@ -14,6 +14,16 @@
   /* he dicho, estoy comiendo, se me olvidó: when the whole is no form of a verb, the last word is looked up */
   function find(C, q) { var h = C.find(q) || [], ws = q.split(/\s+/); if (h.length || ws.length < 2 || /^to /i.test(q)) return h; return (C.find(ws[ws.length - 1]) || []).filter(function (r) { return r.form || r.inf === ws[ws.length - 1]; }); }
   function tr(x) { return D.lang.code === 'ar' && window.AR && window.AR.translit ? window.AR.translit(x) : ''; }
+  /* what was typed is a form of the verb only as it was typed, accents and all; else the form it is close to is shown */
+  function nfc(x) { return String(x).normalize('NFC').toLowerCase().replace(/[.!?\u00a1\u00bf]/g, '').trim(); }
+  function bare(x) { return nfc(x).normalize('NFD').replace(/[\u0300-\u0302\u0308]/g, ''); }
+  function formNote(C, r) {
+    var is = ' ("' + r.form + '" is a form of this verb)'; if (/^(ru|ar)$/.test(D.lang.code)) return is;
+    var q = nfc(r.form), all = [r.inf]; try { C.tables(r.inf).forEach(function (t) { t.rows.forEach(function (w) { all = all.concat(String(w[1]).split(/\s*[,\/]\s*/)); }); }); } catch (e) { return is; }
+    if (all.some(function (x) { return (' ' + nfc(x) + ' ').indexOf(' ' + q + ' ') >= 0 || D.lang.verbForms && D.lang.verbForms(x).some(function (z) { return nfc(z) === q; }); })) return is;
+    var near = all.map(function (x) { return nfc(x).split(' ').filter(function (w) { return bare(w) === bare(q); })[0]; }).filter(Boolean)[0];
+    return near ? ' (closest form: ' + near + (D.addedAccent(q, near) ? ', no accent' : '') + ')' : q.indexOf(' ') > 0 ? is : '';
+  }
   /* ---- search and list ---- */
   function home(host, C) {
     host.appendChild(D.el('h1', null, 'Verbs'));
@@ -27,7 +37,7 @@
       var ul = D.el('ul', 'vlist');
       items.forEach(function (r) {
         var li = D.el('li'), a = D.el('a', 'vitem'); a.href = '#/verbs/' + encodeURIComponent(r.inf); a.appendChild(tgt(r.inf, 'tx big')); a.appendChild(document.createTextNode(' ')); a.appendChild(D.el('span', 'muted', r.en || ''));
-        if (r.form && note) a.appendChild(D.el('span', 'small muted vform', ' ("' + r.form + '" is a form of this verb)'));
+        if (r.form && note) a.appendChild(D.el('span', 'small muted vform', formNote(C, r)));
         li.appendChild(a); ul.appendChild(li);
       });
       return ul;
@@ -49,10 +59,10 @@
 
   /* ---- one tense ---- */
   function tense(t, verb) {
-    var sec = D.el('section', 'vtense'), head = D.el('div', 'vthead'), h = D.el('h3', null, t.name);
+    var sec = D.el('section', 'vtense'), head = D.el('div', 'vthead'), under = D.el('div', 'vtfoot'), h = D.el('h3', null, t.name);
     if (t.te) { h.appendChild(document.createTextNode(' ')); h.appendChild(tgt(t.te, 'tx te small muted')); }
     head.appendChild(h);
-    if (t.id !== 'nonfinite' && D.gram) { var gp = D.gram.forTense(t); if (gp) { var a = D.el('a', 'small', 'About this tense'); a.href = '#/grammar/' + encodeURIComponent(gp.id); head.appendChild(a); } }
+    if (t.id !== 'nonfinite' && D.gram) { var gp = D.gram.forTense(t); if (gp) { var a = D.el('a', 'small', 'About this tense'); a.href = '#/grammar/' + encodeURIComponent(gp.id); under.appendChild(a); } }
     sec.appendChild(head);
     var rows = t.rows.filter(function (r) { return vosOn() || !VOS.test(r[0]); }), hidden = rows.length < t.rows.length, mode = 'show', cells = [];
     var wrap = D.el('div', 'tablewrap'), tb = D.el('table', 't vtab'), tbody = D.el('tbody');
@@ -60,7 +70,7 @@
       var tr = D.el('tr'), th = D.el('th', null, r[0]); th.scope = 'row'; var td = D.el('td'); td.className = 'tx'; td.lang = D.lang.bcp; td.dir = D.lang.dir;
       tr.appendChild(th); tr.appendChild(td); tbody.appendChild(tr); cells.push({ td: td, r: r });
     });
-    tb.appendChild(tbody); wrap.appendChild(tb); sec.appendChild(wrap);
+    tb.appendChild(tbody); wrap.appendChild(tb); sec.appendChild(wrap); sec.appendChild(under);
     function draw() {
       cells.forEach(function (c) {
         D.clear(c.td);
@@ -76,11 +86,11 @@
     tools.appendChild(D.btn('Check', 'btn small primary', function () {
       cells.forEach(function (c) {
         if (!c.input) return; var v = c.input.value; if (!v.trim()) { c.input.className = 'field cell'; c.fb.textContent = ''; return; }
-        var g = D.grade(v, { x: c.r[1] }); c.input.className = 'field cell ' + (g.ok ? 'good' : 'bad'); c.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad'); c.fb.textContent = g.ok ? (g.near ? ' ' + g.note : ' Right') : ' Not yet';
+        var g = D.grade(v, { x: c.r[1] }); if (g.near && D.addedAccent(v, c.r[1])) g = { ok: false, extra: ' Not yet: no accent here' }; c.input.className = 'field cell ' + (g.ok ? 'good' : 'bad'); c.fb.className = 'fb small ' + (g.ok ? 'good' : 'bad'); c.fb.textContent = g.ok ? (g.near ? ' ' + g.note : ' Right') : g.extra || ' Not yet';
       });
     }));
     tools.appendChild(D.btn('Show answers', 'btn small ghost', function () { cells.forEach(function (c) { if (!c.input) return; c.input.value = c.r[1]; c.input.className = 'field cell'; c.fb.textContent = ''; }); }));
-    if (t.id !== 'nonfinite' && rows.length) { head.appendChild(fillBtn); head.appendChild(tools); }
+    if (t.id !== 'nonfinite' && rows.length) { under.insertBefore(fillBtn, under.firstChild); under.insertBefore(tools, fillBtn.nextSibling); }
     draw(); return sec;
   }
 

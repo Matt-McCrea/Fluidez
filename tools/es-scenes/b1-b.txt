@@ -1,0 +1,61 @@
+// A phone call that was not in the desk before (src/es/units, b1-09).
+# sc-u37-c
+@ t1
+need say you can't hear him well | no .. (oigo|escucho|oye|escucha|entiendo) / (oigo|escucho|oye|escucha|entiendo) (muy)? mal
+need ask if he can hear you | me (oye|escucha|entiende) / (puede|logra) (oírme|escucharme) / me puede (oír|escuchar)
+question
+usted
+y ¿Aló? No lo oigo bien. ¿Usted me escucha?
+y Casi no le oigo. ¿Me oye usted a mí?
+y Perdón, lo escucho muy mal. ¿Puede oírme?
+y No se oye bien. ¿Me escucha ahora?
+y Aló, no lo escucho bien. ¿Me puede oír?
+n ¿Aló? ¿Quién habla?
+n No lo oigo bien.
+@ t2
+need say he isn't in | no (está|se encuentra) / salió / no .. (está|encuentra)
+need ask if he wants to leave a message | (dejar*|dej*) .. (mensaje|recado|razón) / (mensaje|recado|razón)
+question
+usted
+y No, don Hernando salió. ¿Quiere dejarle un mensaje?
+y En este momento no se encuentra. ¿Desea dejar un recado?
+y Ahora no está. ¿Le gustaría dejar algún mensaje?
+y No está, señor. ¿Quiere que le deje un mensaje?
+y Lo siento, no está en este momento. ¿Desea dejarle alguna razón?
+n Un momento, ya se lo paso.
+n No está. ¿Quieres dejar un mensaje?
+@ t3
+need say you're Tomás | soy tom* / soy yo / habla tom* / con tom* / yo soy
+need ask what it's about | (de|sobre) qué / qué (quiere|necesita|pasa|asunto|le) / para qué
+question
+usted
+y Soy yo, yo soy Tomás. ¿De qué quiere hablar conmigo?
+y Habla con Tomás. ¿Sobre qué quiere hablar ella?
+y Yo soy Tomás. ¿Me puede decir de qué se trata?
+y Soy Tomás, el nieto de Rosa. ¿Sabe de qué quiere hablar Marisol?
+y Con él habla, soy Tomás. ¿De qué se trata?
+n Soy Tomás.
+n ¿Quién es Marisol?
+@ t4
+need ask if she wants you to go | (quiere|prefiere|necesita|pide) que (yo)? (vaya|viaje) / tengo que (ir|viajar) / debo ir / (entonces)? .. que (yo)? vaya / quiere verme
+need to Taganga | taganga / allá / allí
+question
+usted
+y Entonces, ¿quiere que vaya a Taganga?
+y A ver si entendí: ¿ella quiere que yo viaje a Taganga?
+y Perdón, ¿entonces tengo que ir hasta Taganga?
+y ¿Quiere decir que ella prefiere que vaya a Taganga?
+y O sea que debo ir a Taganga, ¿no?
+n ¿Taganga está lejos?
+n ¿Quiere que Hernando vaya al café?
+@ t5
+need thank him | gracias / agradezco
+need say goodbye | hasta / adi* / chao / hablamos / saludos / buen* / feliz / luego
+usted
+y Gracias por avisar. Hasta luego.
+y Muchas gracias, señor Jairo. Que esté muy bien, hasta luego.
+y Le agradezco mucho la llamada. ¡Hasta pronto!
+y Gracias, don Jairo. Saludos a Marisol.
+y Mil gracias. Adiós.
+n ¿Aló? ¿Aló?
+n Gracias.

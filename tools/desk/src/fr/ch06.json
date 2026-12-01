@@ -238,7 +238,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right sentence",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I eat some bread.",
@@ -271,24 +271,26 @@
        "why": "After pas: de."
       },
       {
-       "q": "a kilo of apples",
+       "q": "What doesn't she eat?",
+       "x": "Elle mange du fromage, mais elle ne mange pas de viande.",
        "options": [
-        "un kilo des pommes",
-        "un kilo de les pommes",
-        "un kilo de pommes"
-       ],
-       "answer": 2,
-       "why": "After an amount: de."
-      },
-      {
-       "q": "some water",
-       "options": [
-        "de l'eau",
-        "du eau",
-        "de la eau"
+        "meat",
+        "cheese",
+        "bread"
        ],
        "answer": 0,
-       "why": "Before a vowel: de l'."
+       "why": "pas de viande = no meat."
+      },
+      {
+       "q": "What is missing?",
+       "x": "Il y a assez de pain, mais il n'y a pas d'eau.",
+       "options": [
+        "water",
+        "bread",
+        "both"
+       ],
+       "answer": 0,
+       "why": "assez de = enough."
       },
       {
        "q": "We drink tea.",
@@ -301,14 +303,15 @@
        "why": "nous buvons."
       },
       {
-       "q": "some eggs",
+       "q": "What are they buying?",
+       "x": "Un kilo de pommes et une bouteille d'eau, s'il vous plaît.",
        "options": [
-        "des œufs",
-        "du œufs",
-        "de la œufs"
+        "eggs and water",
+        "apples and bread",
+        "apples and water"
        ],
-       "answer": 0,
-       "why": "Plural: des."
+       "answer": 2,
+       "why": "une bouteille d'eau = a bottle of water."
       },
       {
        "q": "a bottle of water",
@@ -327,44 +330,52 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Je mange ___ soupe. (some)",
+       "q": "Je mange ___ soupe.",
        "x": "de la",
-       "why": "soupe is feminine."
+       "why": "soupe is feminine.",
+       "en": "I'm eating some soup."
       },
       {
-       "q": "Nous mangeons ___ fromage. (some)",
+       "q": "Nous mangeons ___ fromage.",
        "x": "du",
-       "why": "fromage is masculine."
+       "why": "fromage is masculine.",
+       "en": "We are eating cheese."
       },
       {
-       "q": "Elle ne boit pas ___ café. (any)",
+       "q": "Elle ne boit pas ___ café.",
        "x": "de",
-       "why": "After pas: de."
+       "why": "After pas: de.",
+       "en": "She doesn't drink any coffee."
       },
       {
-       "q": "Tu bois ___ eau ? (some)",
+       "q": "Tu bois ___ eau ?",
        "x": "de l'",
-       "why": "Before a vowel: de l'."
+       "why": "Before a vowel: de l'.",
+       "en": "Do you drink water? (to a friend)"
       },
       {
-       "q": "Ils mangent beaucoup ___ légumes. (a lot of)",
+       "q": "Ils mangent beaucoup ___ légumes.",
        "x": "de",
-       "why": "After an amount: de."
+       "why": "After an amount: de.",
+       "en": "They eat a lot of vegetables."
       },
       {
-       "q": "Samia ___ du thé. (drinks)",
+       "q": "Samia ___ du thé.",
        "x": "boit",
-       "why": "elle boit."
+       "why": "elle boit.",
+       "en": "Samia is drinking tea."
       },
       {
-       "q": "Nous ___ du pain. (eat)",
+       "q": "Nous ___ du pain.",
        "x": "mangeons",
-       "why": "nous mangeons, with an e."
+       "why": "nous mangeons, with an e.",
+       "en": "We are eating bread."
       },
       {
-       "q": "J'aime ___ pain. (the, in general)",
+       "q": "J'aime ___ pain.",
        "x": "le",
-       "why": "Aimer + le, la, les."
+       "why": "Aimer + le, la, les.",
+       "en": "I like bread."
       }
      ]
     },
@@ -462,6 +473,9 @@
         "s'il",
         "vous",
         "plaît"
+       ],
+       "alts": [
+        "S'il vous plaît, une bouteille d'eau."
        ]
       },
       {
@@ -486,6 +500,30 @@
         "de",
         "fromage"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What do you eat and drink on a normal day? What don't you eat?",
+       "checks": [
+        {
+         "label": "What you eat or drink",
+         "type": "regex",
+         "pattern": "je (mange|prends|bois)",
+         "flags": "i"
+        },
+        {
+         "label": "What you don't",
+         "type": "regex",
+         "pattern": "pas (de |d['’])|n['’]aime pas",
+         "flags": "i"
+        }
+       ],
+       "model": "Je mange du pain et des œufs et je bois du thé. Je ne mange pas de viande."
       }
      ]
     }
@@ -713,7 +751,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "To a waiter: 'I would like a coffee'",
@@ -726,14 +764,15 @@
        "why": "Je voudrais = I would like."
       },
       {
-       "q": "They want",
+       "q": "What is the problem?",
+       "x": "Cette tarte est belle, mais je ne peux pas payer.",
        "options": [
-        "Ils veut",
-        "Ils veulent",
-        "Ils voulent"
+        "the money",
+        "the size",
+        "the time"
        ],
-       "answer": 1,
-       "why": "ils veulent."
+       "answer": 0,
+       "why": "payer = to pay."
       },
       {
        "q": "We can",
@@ -756,14 +795,15 @@
        "why": "gâteau is masculine and starts with a consonant."
       },
       {
-       "q": "this egg",
+       "q": "How much is it?",
+       "x": "Ça fait vingt-deux euros.",
        "options": [
-        "ce œuf",
-        "cette œuf",
-        "cet œuf"
+        "12 euros",
+        "32 euros",
+        "22 euros"
        ],
        "answer": 2,
-       "why": "Masculine before a vowel: cet."
+       "why": "ça fait = that comes to."
       },
       {
        "q": "these apples",
@@ -786,14 +826,15 @@
        "why": "Ça fait = that comes to."
       },
       {
-       "q": "200",
+       "q": "What do they want too?",
+       "x": "C'est tout ? Non, je voudrais aussi un gâteau.",
        "options": [
-        "deux cents",
-        "deux cent",
-        "deux centes"
+        "a tart",
+        "a cake",
+        "the bill"
        ],
-       "answer": 0,
-       "why": "Cents has an s in 200, with no number after it."
+       "answer": 1,
+       "why": "aussi = also."
       }
      ]
     },
@@ -802,88 +843,126 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Je ___ un thé, s'il vous plaît. (would like)",
+       "q": "Je ___ un thé, s'il vous plaît.",
        "x": "voudrais",
-       "why": "I would like = je voudrais."
+       "why": "I would like = je voudrais.",
+       "en": "I'd like a tea, please."
       },
       {
-       "q": "Tu ___ payer ? (can)",
+       "q": "Tu ___ payer ?",
        "x": "peux",
-       "why": "tu peux."
+       "why": "tu peux.",
+       "en": "Can you pay? (to a friend)"
       },
       {
-       "q": "Elle ___ un gâteau. (wants)",
+       "q": "Elle ___ un gâteau.",
        "x": "veut",
-       "why": "elle veut."
+       "why": "elle veut.",
+       "en": "She wants a cake."
       },
       {
-       "q": "Nous ___ manger ici. (want)",
+       "q": "Nous ___ manger ici.",
        "x": "voulons",
-       "why": "nous voulons."
+       "why": "nous voulons.",
+       "en": "We want to eat here."
       },
       {
-       "q": "___ tarte est très bonne. (this)",
+       "q": "___ tarte est très bonne.",
        "x": "Cette",
        "alts": [
         "cette"
        ],
-       "why": "tarte is feminine."
+       "why": "tarte is feminine.",
+       "en": "This tart is very good."
       },
       {
-       "q": "Je voudrais ___ œufs, s'il vous plaît. (these)",
+       "q": "Je voudrais ___ œufs, s'il vous plaît.",
        "x": "ces",
-       "why": "Plural: ces."
+       "why": "Plural: ces.",
+       "en": "I'd like these eggs, please."
       },
       {
-       "q": "Un kilo de pommes, et c'est ___. (that's all)",
+       "q": "Un kilo de pommes, et c'est ___.",
        "x": "tout",
-       "why": "c'est tout = that's all, in a shop."
+       "why": "c'est tout = that's all, in a shop.",
+       "en": "A kilo of apples, and that's all."
       },
       {
-       "q": "Vous ___ payer ici. (can)",
+       "q": "Vous ___ payer ici.",
        "x": "pouvez",
-       "why": "vous pouvez."
+       "why": "vous pouvez.",
+       "en": "You can pay here. (polite)"
       }
      ]
     },
     {
      "kind": "type",
-     "title": "Change the whole sentence",
+     "title": "Say it in French",
+     "help": "Type the whole sentence.",
      "items": [
       {
+       "en": "I'd like a cup of tea, please.",
+       "x": "Je voudrais une tasse de thé, s'il vous plaît.",
+       "why": "une tasse de + thé.",
+       "alts": [
+        "Je voudrais une tasse de thé, s'il te plaît.",
+        "J'aimerais une tasse de thé, s'il vous plaît.",
+        "Je prendrais une tasse de thé, s'il vous plaît."
+       ]
+      },
+      {
+       "en": "How much is it?",
+       "x": "C'est combien ?",
+       "why": "c'est combien ? = how much is it?",
+       "alts": [
+        "Combien ça coûte ?",
+        "Ça coûte combien ?",
+        "Ça fait combien ?",
+        "Combien est-ce que ça coûte ?",
+        "Combien ça fait ?",
+        "Combien est-ce ?"
+       ]
+      },
+      {
+       "en": "I want to eat this cake.",
+       "x": "Je veux manger ce gâteau.",
+       "why": "vouloir + infinitive."
+      },
+      {
+       "en": "Can we pay here?",
+       "x": "On peut payer ici ?",
+       "why": "pouvoir + infinitive.",
+       "alts": [
+        "Nous pouvons payer ici ?",
+        "Est-ce qu'on peut payer ici ?",
+        "Est-ce que nous pouvons payer ici ?",
+        "Pouvons-nous payer ici ?",
+        "Peut-on payer ici ?"
+       ]
+      },
+      {
+       "en": "These tarts are too expensive.",
+       "x": "Ces tartes sont trop chères.",
+       "why": "tartes is feminine plural: chères."
+      },
+      {
+       "en": "The children want these apples.",
+       "x": "Les enfants veulent ces pommes.",
+       "why": "ils veulent."
+      },
+      {
+       "en": "I can't pay, I have no money.",
+       "x": "Je ne peux pas payer, je n'ai pas d'argent.",
+       "why": "pas d' before a vowel.",
+       "alts": [
+        "Je ne peux pas payer, je n'ai pas de sous.",
+        "Je ne peux pas payer. Je n'ai pas d'argent."
+       ]
+      },
+      {
        "en": "Make it plural: Ce gâteau est cher.",
-       "x": "Ces gâteaux sont chers."
-      },
-      {
-       "en": "Make it plural: Cette tarte est chère.",
-       "x": "Ces tartes sont chères."
-      },
-      {
-       "en": "Make everything plural: Il veut cette pomme.",
-       "x": "Ils veulent ces pommes."
-      },
-      {
-       "en": "Make it 'we': Je peux payer l'addition.",
-       "x": "Nous pouvons payer l'addition.",
-       "alts": [
-        "On peut payer l'addition."
-       ]
-      },
-      {
-       "en": "Make it singular: Ces légumes sont très chers.",
-       "x": "Ce légume est très cher."
-      },
-      {
-       "en": "Make it plural: Cet œuf est beau.",
-       "x": "Ces œufs sont beaux."
-      },
-      {
-       "en": "I would like a coffee, please.",
-       "x": "Je voudrais un café, s'il vous plaît.",
-       "alts": [
-        "Je voudrais un café, s'il te plaît.",
-        "J'aimerais un café, s'il vous plaît."
-       ]
+       "x": "Ces gâteaux sont chers.",
+       "why": "Everything changes: ces, gâteaux, sont, chers."
       }
      ]
     },
@@ -914,6 +993,36 @@
       {
        "x": "une tasse de",
        "en": "a cup of"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Order what you like in a café: a drink and something to eat. Then ask for the bill.",
+       "checks": [
+        {
+         "label": "Order",
+         "type": "regex",
+         "pattern": "voudrais|prends",
+         "flags": "i"
+        },
+        {
+         "label": "Please",
+         "type": "regex",
+         "pattern": "s['’]il vous pla[iî]t",
+         "flags": "i"
+        },
+        {
+         "label": "The bill",
+         "type": "regex",
+         "pattern": "addition|payer",
+         "flags": "i"
+        }
+       ],
+       "model": "Bonjour, je voudrais une tasse de thé et une tarte, s'il vous plaît. L'addition, s'il vous plaît."
       }
      ]
     }
@@ -1153,17 +1262,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right spelling",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "nous (manger)",
+       "q": "What starts at two?",
+       "x": "La leçon commence à deux heures.",
        "options": [
-        "mangons",
-        "mangeons",
-        "manjons"
+        "the dessert",
+        "the music",
+        "the lesson"
        ],
-       "answer": 1,
-       "why": "Add e so that the g stays soft."
+       "answer": 2,
+       "why": "la leçon = the lesson."
       },
       {
        "q": "nous (commencer)",
@@ -1206,14 +1316,15 @@
        "why": "ss sounds like s. Un désert is a desert."
       },
       {
-       "q": "a lesson",
+       "q": "What is the boy doing?",
+       "x": "Le garçon cherche quelque chose.",
        "options": [
-        "une lecon",
-        "une leson",
-        "une leçon"
+        "eating something",
+        "winning something",
+        "looking for something"
        ],
        "answer": 2,
-       "why": "ç before o sounds like s."
+       "why": "quelque chose = something."
       },
       {
        "q": "long (feminine)",
@@ -1226,14 +1337,15 @@
        "why": "gu before e is a hard g."
       },
       {
-       "q": "a lemon",
+       "q": "What do we do at the station?",
+       "x": "Nous changeons de train à la gare.",
        "options": [
-        "un sitron",
-        "un citron",
-        "un kitron"
+        "wait for the train",
+        "change trains",
+        "eat on the train"
        ],
        "answer": 1,
-       "why": "c before i sounds like s."
+       "why": "changer de train = to change trains."
       }
      ]
     },
@@ -1244,42 +1356,50 @@
       {
        "q": "Nous ___ du fromage. (manger)",
        "x": "mangeons",
-       "why": "Add e after g."
+       "why": "Add e after g.",
+       "en": "We are eating cheese."
       },
       {
        "q": "Nous ___ à huit heures. (commencer)",
        "x": "commençons",
-       "why": "ç before o."
+       "why": "ç before o.",
+       "en": "We start at eight."
       },
       {
        "q": "Nous ___ de l'argent. (changer)",
        "x": "changeons",
-       "why": "Add e after g."
+       "why": "Add e after g.",
+       "en": "We are changing money."
       },
       {
-       "q": "Je mange du ___ avec du citron. (fish)",
+       "q": "Je mange du ___ avec du citron.",
        "x": "poisson",
-       "why": "fish is poisson."
+       "why": "fish is poisson.",
+       "en": "I'm eating fish with lemon."
       },
       {
-       "q": "Théo est un ___ gentil. (boy)",
+       "q": "Théo est un ___ gentil.",
        "x": "garçon",
-       "why": "ç before o."
+       "why": "ç before o.",
+       "en": "Théo is a nice boy."
       },
       {
-       "q": "Nina a une ___ de français. (lesson)",
+       "q": "Nina a une ___ de français.",
        "x": "leçon",
-       "why": "ç before o."
+       "why": "ç before o.",
+       "en": "Nina has a French lesson."
       },
       {
-       "q": "C'est la ___ de Claire. (house)",
+       "q": "C'est la ___ de Claire.",
        "x": "maison",
-       "why": "s between vowels is z."
+       "why": "s between vowels is z.",
+       "en": "It's Claire's house."
       },
       {
-       "q": "Il prend un ___ : une tarte. (dessert)",
+       "q": "Il prend un ___ : une tarte.",
        "x": "dessert",
-       "why": "ss between vowels gives s."
+       "why": "ss between vowels gives s.",
+       "en": "He is having a dessert: a tart."
       }
      ]
     },
@@ -1356,6 +1476,36 @@
       {
        "x": "quelque chose",
        "en": "something"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you eat at home, a dessert you like and one thing in your kitchen.",
+       "checks": [
+        {
+         "label": "What you eat",
+         "type": "regex",
+         "pattern": "mange",
+         "flags": "i"
+        },
+        {
+         "label": "A dessert",
+         "type": "regex",
+         "pattern": "g[âa]teau|tarte|galette|dessert|j['’](aime|adore)",
+         "flags": "i"
+        },
+        {
+         "label": "Your kitchen",
+         "type": "regex",
+         "pattern": "cuisine",
+         "flags": "i"
+        }
+       ],
+       "model": "À la maison, je mange du poisson et des légumes. J'aime le gâteau au citron. Dans ma cuisine, il y a une longue table."
       }
      ]
     }
@@ -1769,7 +1919,10 @@
     },
     {
      "x": "Elle ne mange pas de viande.",
-     "en": "She does not eat meat."
+     "en": "She does not eat meat.",
+     "alts": [
+      "Elles ne mangent pas de viande."
+     ]
     },
     {
      "x": "Ils boivent de l'eau et du thé.",
@@ -2195,11 +2348,11 @@
   },
   {
    "kind": "choose",
-   "q": "nous (commencer)",
+   "q": "nous (lancer)",
    "options": [
-    "commençons",
-    "commencons",
-    "commanchons"
+    "lançons",
+    "lancons",
+    "lanchons"
    ],
    "answer": 0,
    "why": "The cedilla keeps the c soft.",
@@ -2207,11 +2360,12 @@
   },
   {
    "kind": "type",
-   "en": "I would like a tea, please.",
-   "x": "Je voudrais un thé, s'il vous plaît.",
+   "en": "I would like a glass of water, please.",
+   "x": "Je voudrais un verre d'eau, s'il vous plaît.",
    "alts": [
-    "Je voudrais un thé, s'il te plaît.",
-    "J'aimerais un thé, s'il vous plaît."
+    "Je voudrais un verre d'eau, s'il te plaît.",
+    "J'aimerais un verre d'eau, s'il vous plaît.",
+    "J'aimerais un verre d'eau, s'il te plaît."
    ],
    "lesson": "a1-06-l2"
   },
@@ -2235,7 +2389,7 @@
   },
   {
    "kind": "type",
-   "en": "Make it plural: Cette pomme est chère.",
+   "en": "These apples are expensive.",
    "x": "Ces pommes sont chères.",
    "lesson": "a1-06-l2"
   },
@@ -2247,38 +2401,43 @@
   },
   {
    "kind": "gap",
-   "q": "Je bois ___ eau. (some)",
+   "q": "Je bois ___ eau.",
    "x": "de l'",
    "why": "Before a vowel: de l'.",
-   "lesson": "a1-06-l1"
+   "lesson": "a1-06-l1",
+   "en": "I'm drinking some water."
   },
   {
    "kind": "gap",
-   "q": "Ils ___ payer. (want)",
+   "q": "Ils ___ payer.",
    "x": "veulent",
    "why": "ils veulent.",
-   "lesson": "a1-06-l2"
+   "lesson": "a1-06-l2",
+   "en": "They want to pay."
   },
   {
    "kind": "gap",
-   "q": "Tu ___ prendre le tram. (can)",
+   "q": "Tu ___ prendre le tram.",
    "x": "peux",
    "why": "tu peux.",
-   "lesson": "a1-06-l2"
+   "lesson": "a1-06-l2",
+   "en": "You can take the tram. (to a friend)"
   },
   {
    "kind": "gap",
-   "q": "Un kilo ___ pommes, s'il vous plaît. (of)",
+   "q": "Un kilo ___ tomates, s'il vous plaît.",
    "x": "de",
    "why": "After an amount: de.",
-   "lesson": "a1-06-l1"
+   "lesson": "a1-06-l1",
+   "en": "A kilo of tomatoes, please."
   },
   {
    "kind": "gap",
-   "q": "Nous ___ du poisson. (eat)",
+   "q": "Nous ___ de la salade. (manger)",
    "x": "mangeons",
    "why": "The e keeps the g soft.",
-   "lesson": "a1-06-l3"
+   "lesson": "a1-06-l3",
+   "en": "We are eating salad."
   },
   {
    "kind": "order",
@@ -2286,7 +2445,8 @@
    "x": "Je voudrais un kilo de pommes, s'il vous plaît.",
    "lesson": "a1-06-l2",
    "alts": [
-    "Je voudrais un kilo de pommes, s'il te plaît."
+    "Je voudrais un kilo de pommes, s'il te plaît.",
+    "S'il vous plaît, je voudrais un kilo de pommes."
    ],
    "chips": [
     "je",

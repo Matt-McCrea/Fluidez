@@ -1916,7 +1916,7 @@
         {
          "label": "What you think yourself",
          "type": "regex",
-         "pattern": "is dóigh liom|ceapaim|sílim|creidim|dar liom|mo bharúil|thuairim|is fearr liom|aontaím|tríd is tríd"
+         "pattern": "(ceap|cheap|gceap|síl|shíl|meas|mheas|creid|chreid|dóigh l|cinnte|tuairim|bharúil|dar l|feictear)|is fearr liom|aontaím|tríd is tríd"
         }
        ],
        "model": "Tá an iomarca carranna i lár an bhaile seo. Deir lucht na siopaí nach mbeadh custaiméirí ann gan iad, agus tuigim a gcás. Mar sin féin, tá an trácht chomh dona sin nach siúlann aon duine ann. De bharr an truaillithe, dúntar na fuinneoga fiú sa samhradh. Tríd is tríd, is dóigh liom gur cheart sráid amháin a thabhairt ar ais do na daoine."
@@ -3711,8 +3711,8 @@
   },
   {
    "kind": "order",
-   "en": "As the years went by, his outlook changed.",
-   "x": "De réir mar a chuaigh na blianta thart, d'athraigh a dhearcadh.",
+   "en": "As time went by, the tension increased.",
+   "x": "De réir mar a chuaigh an t-am thart, mhéadaigh an teannas.",
    "why": "De réir mar a and the past.",
    "lesson": "b2-09-l2"
   },

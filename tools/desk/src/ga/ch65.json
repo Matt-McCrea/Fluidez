@@ -455,6 +455,9 @@
       {
        "q": "Tá an páirtí sin sa ___ anois. (freasúra)",
        "x": "fhreasúra",
+       "alts": [
+        "bhfreasúra"
+       ],
        "en": "That party is in opposition now.",
        "why": "Sa puts séimhiú on f."
       },
@@ -1950,7 +1953,7 @@
         {
          "label": "Say what you think",
          "type": "regex",
-         "pattern": "dar liom|ceapaim|sílim|is dóigh liom|creidim|i mo thuairim|ba cheart|ba chóir|is mithid|is fúinn|tá mé den tuairim"
+         "pattern": "(ceap|cheap|gceap|síl|shíl|meas|mheas|creid|chreid|dóigh l|cinnte|tuairim|bharúil|dar l|feictear)|ba cheart|ba chóir|is mithid|is fúinn"
         }
        ],
        "model": "Cuirimis ceist shimplí: cé leis an fhaiche sa bhaile seo? Anuraidh cuireadh fógra in airde, agus ó shin i leith níl cead ag aon pháiste peil a imirt uirthi. De réir na comhairle, bhí an féar á scriosadh. Dar liomsa, is fearr páistí folláine ná féar glas, agus is mithid dúinn an fógra sin a bhaint anuas."

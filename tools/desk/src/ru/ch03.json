@@ -356,6 +356,18 @@
        "why": "язы́к = language or tongue.",
        "x": "язы́к",
        "tr": "yizýk"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Here is the day.",
+        "Here is the entrance.",
+        "Here is the family."
+       ],
+       "answer": 2,
+       "why": "семья́ = family.",
+       "x": "Вот семья́.",
+       "tr": "Vot simyá."
       }
      ]
     },
@@ -366,43 +378,35 @@
      "items": [
       {
        "en": "you (friend)",
-       "x": "ты",
-       "tr": "ty"
+       "x": "ты"
       },
       {
        "en": "exit",
-       "x": "вы́ход",
-       "tr": "výkhat"
+       "x": "вы́ход"
       },
       {
        "en": "language",
-       "x": "язы́к",
-       "tr": "yizýk"
+       "x": "язы́к"
       },
       {
        "en": "floor, storey",
-       "x": "эта́ж",
-       "tr": "itásh"
+       "x": "эта́ж"
       },
       {
        "en": "south",
-       "x": "юг",
-       "tr": "yuk"
+       "x": "юг"
       },
       {
        "en": "aunt",
-       "x": "тётя",
-       "tr": "tyótya"
+       "x": "тётя"
       },
       {
        "en": "day",
-       "x": "день",
-       "tr": "denʹ"
+       "x": "день"
       },
       {
        "en": "station",
-       "x": "вокза́л",
-       "tr": "vagzál"
+       "x": "вокза́л"
       }
      ]
     },
@@ -456,49 +460,73 @@
     {
      "kind": "gap",
      "title": "The missing letter",
-     "help": "Type the one missing letter.",
+     "help": "Type the one missing letter, in Russian.",
      "items": [
       {
        "q": "эта́___ (floor)",
        "x": "ж",
-       "why": "эта́ж ends in ж, said sh.",
-       "tr": "zh"
+       "why": "эта́ж ends in ж, said sh."
       },
       {
        "q": "ёл___а (fir tree)",
        "x": "к",
-       "why": "ёлка: ё л к а.",
-       "tr": "k"
+       "why": "ёлка: ё л к а."
       },
       {
        "q": "ма___ь (mother)",
        "x": "т",
-       "why": "мать: м а т ь.",
-       "tr": "t"
+       "why": "мать: м а т ь."
       },
       {
        "q": "де___ь (day)",
        "x": "н",
-       "why": "день: д е н ь.",
-       "tr": "n"
+       "why": "день: д е н ь."
       },
       {
        "q": "со___ь (salt)",
        "x": "л",
-       "why": "соль: с о л ь.",
-       "tr": "l"
+       "why": "соль: с о л ь."
       },
       {
        "q": "язы́___ (language)",
        "x": "к",
-       "why": "язы́к ends in к.",
-       "tr": "k"
+       "why": "язы́к ends in к."
       },
       {
        "q": "ю___ (south)",
        "x": "г",
-       "why": "юг ends in г, said k.",
-       "tr": "g"
+       "why": "юг ends in г, said k."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write your first name in Russian letters, then the words for family and day.",
+       "checks": [
+        {
+         "label": "family",
+         "type": "contains",
+         "any": [
+          "семья"
+         ]
+        },
+        {
+         "label": "day",
+         "type": "contains",
+         "any": [
+          "день"
+         ]
+        },
+        {
+         "label": "three words",
+         "type": "minWords",
+         "n": 3
+        }
+       ],
+       "model": "Э́мма. Семья́, день."
       }
      ]
     }
@@ -786,24 +814,28 @@
        "tr": "Gde aknó?"
       },
       {
-       "q": "\"at home\": which one?",
+       "q": "Where is the key?",
        "options": [
-        "здесь",
-        "ря́дом",
-        "до́ма"
+        "on the left",
+        "nearby",
+        "on the right"
        ],
        "answer": 2,
-       "why": "до́ма = at home."
+       "why": "спра́ва = on the right.",
+       "x": "Ключ спра́ва.",
+       "tr": "Klyuch správa."
       },
       {
-       "q": "\"on the left\": which one?",
+       "q": "Where is the cupboard?",
        "options": [
-        "сле́ва",
-        "спра́ва",
-        "ря́дом"
+        "here",
+        "at home",
+        "over there"
        ],
-       "answer": 0,
-       "why": "сле́ва = on the left, спра́ва = on the right."
+       "answer": 2,
+       "why": "там = there.",
+       "x": "Стол здесь, а шкаф там.",
+       "tr": "Stol zdesʹ, a shkaf tam."
       },
       {
        "q": "Я здесь, ___ он там.",
@@ -826,14 +858,16 @@
        "why": "но = but."
       },
       {
-       "q": "Вот стол ___ шкаф.",
+       "q": "What does this mean?",
        "options": [
-        "и",
-        "но",
-        "то́же"
+        "Is this not your key?",
+        "Where is your key?",
+        "Is this your key too?"
        ],
-       "answer": 0,
-       "why": "и = and."
+       "answer": 2,
+       "why": "то́же = too.",
+       "x": "Э́то то́же твой ключ?",
+       "tr": "Éta tózhy tvoy klyuch?"
       }
      ]
     },
@@ -980,6 +1014,37 @@
        "x": "шкаф",
        "en": "cupboard",
        "tr": "shkaf"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where two things in your room are, and who is at home.",
+       "checks": [
+        {
+         "label": "where things are",
+         "type": "contains",
+         "any": [
+          "здесь",
+          "тут",
+          "там",
+          "справа",
+          "слева",
+          "рядом"
+         ]
+        },
+        {
+         "label": "who is at home",
+         "type": "contains",
+         "any": [
+          "дома"
+         ]
+        }
+       ],
+       "model": "Стол здесь, а шкаф спра́ва. Мой кот до́ма."
       }
      ]
     }
@@ -1249,14 +1314,16 @@
        "why": "На столе́ is on the table."
       },
       {
-       "q": "Она́ ___ (in the room).",
+       "q": "Where is the book?",
        "options": [
-        "на ко́мнате",
-        "в ко́мната",
-        "в ко́мнате"
+        "on the table",
+        "in the cupboard",
+        "in the garden"
        ],
-       "answer": 2,
-       "why": "В plus -е."
+       "answer": 1,
+       "why": "в шкафу́ = in the cupboard.",
+       "x": "Ключ на столе́, а кни́га в шкафу́.",
+       "tr": "Klyuch na stalé, a kníga f shkafú."
       },
       {
        "q": "Ключ ___ (in the garden).",
@@ -1279,14 +1346,16 @@
        "why": "В plus -е."
       },
       {
-       "q": "Па́па ___ (at work).",
+       "q": "Who is at work?",
        "options": [
-        "в рабо́те",
-        "на рабо́та",
-        "на рабо́те"
+        "Vera",
+        "Tima",
+        "both of them"
        ],
-       "answer": 2,
-       "why": "На рабо́те is at work."
+       "answer": 0,
+       "why": "на рабо́те = at work.",
+       "x": "Ве́ра на рабо́те, а Ти́ма до́ма.",
+       "tr": "Véra na rabóti, a Tíma dóma."
       },
       {
        "q": "Мы ___ (in the cafe).",
@@ -1299,14 +1368,16 @@
        "why": "Кафе́ never changes."
       },
       {
-       "q": "Ключ ___ (in the cupboard).",
+       "q": "What does this mean?",
        "options": [
-        "в шкафе́",
-        "в шкафу́",
-        "на шкафу́"
+        "Do you live in town?",
+        "Does he live in town?",
+        "Do you work in town?"
        ],
-       "answer": 1,
-       "why": "Шкаф takes -у: в шкафу́."
+       "answer": 0,
+       "why": "вы живёте = you live.",
+       "x": "Вы живёте в го́роде?",
+       "tr": "Vy zhyvyóti v góradi?"
       },
       {
        "q": "Я живу́ ___ (in Ireland).",
@@ -1462,6 +1533,33 @@
        "en": "Emma is in the kitchen.",
        "x": "Э́мма на ку́хне",
        "tr": "Émma na kúkhni"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you live and where one thing of yours is.",
+       "checks": [
+        {
+         "label": "where you live",
+         "type": "contains",
+         "any": [
+          "живу"
+         ]
+        },
+        {
+         "label": "where the thing is",
+         "type": "contains",
+         "any": [
+          "на",
+          "в"
+         ]
+        }
+       ],
+       "model": "Я живу́ в Ду́блине. Мой ключ на столе́."
       }
      ]
     }
@@ -2107,7 +2205,10 @@
     {
      "en": "Where is number 7?",
      "x": "Где но́мер 7?",
-     "tr": "Gde nómir 7?"
+     "tr": "Gde nómir 7?",
+     "alts": [
+      "Где но́мер семь?"
+     ]
     }
    ]
   }
@@ -2172,7 +2273,7 @@
   {
    "id": "a1-03-sc1",
    "title": "Reception at the garden",
-   "brief": "You are Emma, at the reception desk of the botanical garden. You want to find your office (о́фис, office) and Ivan Sergeyevich. Use the polite вы.",
+   "brief": "You are Emma, at the reception desk of the botanical garden. You want to find your office (о́фис, office) and Ivan Sergeyevich. Use the polite вы. Type Russian letters, or the sounds in Latin letters.",
    "turns": [
     {
      "npc": "Здра́вствуйте! Как вас зову́т?",
@@ -2256,7 +2357,8 @@
      "model2": [
       {
        "x": "Я живу́ в То́мске.",
-       "en": "I live in Tomsk."
+       "en": "I live in Tomsk.",
+       "tr": "Ya zhyvú f Tómski."
       }
      ]
     },
@@ -2273,7 +2375,7 @@
       {
        "x": "Я на ку́хне.",
        "en": "I am in the kitchen.",
-       "tr": "Ya na kúkhnye."
+       "tr": "Ya na kúkhni."
       }
      ],
      "model2": [
@@ -2296,13 +2398,15 @@
      "model": [
       {
        "x": "Хорошо́, спаси́бо. А у вас?",
-       "en": "Good, thank you. And you?"
+       "en": "Good, thank you. And you?",
+       "tr": "Kharashó, spasíba. A u vas?"
       }
      ],
      "model2": [
       {
        "x": "Норма́льно, спаси́бо. А у вас?",
-       "en": "Fine, thank you. And you?"
+       "en": "Fine, thank you. And you?",
+       "tr": "Narmálʹna, spasíba. A u vas?"
       }
      ]
     },
@@ -2343,7 +2447,7 @@
   {
    "id": "a1-03-w1",
    "title": "My room",
-   "prompt": "Describe your room or your kitchen in seven short lines: what is where. Use в and на, and words like спра́ва, сле́ва or ря́дом.",
+   "prompt": "Describe your room or your kitchen in seven short lines: what is where. Use в and на, and words like спра́ва, сле́ва or ря́дом. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 18,
    "plan": [
     "Say what the room is.",
@@ -2384,7 +2488,7 @@
   {
    "id": "a1-03-w2",
    "title": "A message to a friend",
-   "prompt": "Send a short message to a friend: where you are, where you live and what is nearby. Use ты.",
+   "prompt": "Send a short message to a friend: where you are, where you live and what is nearby. Use ты. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 12,
    "plan": [
     "Say hi.",
@@ -2467,11 +2571,11 @@
     "Вот она́."
    ],
    "answer": 0,
-   "why": "Окно́ is оно́.",
-   "x": "Где окно́?",
+   "why": "Кафе́ is оно́.",
+   "x": "Где кафе́?",
    "kind": "choose",
    "lesson": "a1-03-l2",
-   "tr": "Gde aknó?"
+   "tr": "Gde kafé?"
   },
   {
    "q": "Which phrase means in the cupboard?",
@@ -2510,61 +2614,66 @@
    "lesson": "a1-03-l2"
   },
   {
-   "q": "Где Э́мма? Она́ ___. (at home)",
+   "q": "Где Ти́ма? Он ___. (at home)",
    "x": "до́ма",
    "why": "до́ма = at home.",
    "tr": "dóma",
    "kind": "gap",
-   "lesson": "a1-03-l2"
+   "lesson": "a1-03-l2",
+   "en": "Where is Tima? He is at home."
   },
   {
-   "q": "Я здесь, ___ он там. (and, comparing)",
+   "q": "Ве́ра здесь, ___ Ти́ма там. (and, comparing)",
    "x": "а",
    "why": "а = and, when you compare.",
    "tr": "a",
    "kind": "gap",
-   "lesson": "a1-03-l2"
+   "lesson": "a1-03-l2",
+   "en": "Vera is here, and Tima is there."
   },
   {
    "kind": "gap",
-   "q": "___ ключ? Вот он. (where)",
+   "q": "___ ча́йник? Вот он. (where)",
    "x": "Где",
    "why": "Где is where.",
    "lesson": "a1-03-l2",
-   "tr": "Gde"
+   "tr": "Gde",
+   "en": "Where is the teapot? Here it is."
   },
   {
    "kind": "gap",
-   "q": "Фо́то ___ стене́. (on)",
+   "q": "Кот ___ столе́. (on)",
    "x": "на",
-   "why": "На is on: на стене́.",
+   "why": "На is on: на столе́.",
    "lesson": "a1-03-l3",
-   "tr": "na"
+   "tr": "na",
+   "en": "The cat is on the table."
   },
   {
    "kind": "gap",
-   "q": "Я живу́ в Росси́___. (the ending)",
+   "q": "Вы живёте в Росси́___? (the ending)",
    "x": "и",
    "why": "Росси́я ends in ия, so the ending is -и.",
    "lesson": "a1-03-l3",
-   "tr": "i"
+   "tr": "i",
+   "en": "Do you live in Russia? (polite)"
   },
   {
    "kind": "type",
-   "en": "The key is on the table.",
-   "x": "Ключ на столе́.",
+   "en": "Tima is in the garden.",
+   "x": "Ти́ма в саду́.",
    "lesson": "a1-03-l3",
-   "tr": "Klyuch na stalé."
+   "tr": "Tíma f sadú."
   },
   {
    "kind": "type",
-   "en": "I live in Tomsk.",
-   "x": "Я живу́ в То́мске.",
+   "en": "I live in London.",
+   "x": "Я живу́ в Ло́ндоне.",
    "alts": [
-    "Живу́ в То́мске."
+    "Живу́ в Ло́ндоне."
    ],
    "lesson": "a1-03-l3",
-   "tr": "Ya zhyvú f Tómski."
+   "tr": "Ya zhyvú v Lóndani."
   },
   {
    "kind": "type",
@@ -2582,17 +2691,17 @@
   },
   {
    "kind": "order",
-   "en": "The cat is in the cupboard.",
-   "x": "Кот в шкафу́",
+   "en": "The teapot is in the cupboard.",
+   "x": "Ча́йник в шкафу́",
    "lesson": "a1-03-l3",
-   "tr": "Kot f shkafú"
+   "tr": "Cháynik f shkafú"
   },
   {
    "kind": "order",
-   "en": "Where do you live? (polite)",
-   "x": "Где вы живёте",
+   "en": "You live in Tomsk. (polite)",
+   "x": "Вы живёте в То́мске",
    "lesson": "a1-03-l3",
-   "tr": "Gde vy zhyvyóti"
+   "tr": "Vy zhyvyóti f Tómski"
   }
  ]
 }

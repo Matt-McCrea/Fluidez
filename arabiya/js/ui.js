@@ -115,7 +115,7 @@ window.UI = (function () {
     var b = document.createElement('button');
     b.className = 'spk' + (cls ? ' ' + cls : '');
     b.type = 'button';
-    b.textContent = '🔊';
+    b.appendChild(window.Round ? window.Round.icon() : document.createTextNode('🔊'));
     b.setAttribute('aria-label', 'Hear it');
     b.addEventListener('click', function (e) {
       if (e && e.stopPropagation) e.stopPropagation();

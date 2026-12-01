@@ -164,8 +164,10 @@ function checkSentence(text) {
           if (prepAn || lenAn) return;
           if (a.g === 'm') ok.push(/^s/i.test(c.b) ? tS(c.b) : Ldt(c.b)); return;
         }
+        if ((prepAn || lenAn) && c.mut === 'ts' && a.g === 'm') dia = 1;   // sa tsiopa, ag an tsiopa: the séimhiú system (1.7.4)
         if (prepAn) { ok.push(/^s/i.test(c.b) ? (a.g === 'f' ? tS(c.b) : c.b) : eclNoDT(c.b)); if (/^[dt]/.test(c.b)) ok.push(c.b); if (c.mut === 'L' && !/^[dts]/i.test(c.b)) dia = 1; }
         else if (lenAn && c.b === 'sórt') ok.push('sórt', 'tsórt');
+        else if (lenAn && c.mut === 'E' && /^[bcfgp]/i.test(c.b)) { ok.push(c.b); ok.push(n); }   // sa bpáirc, den gcrann, don bhfear: allowed (1.4 N.B.)
         else if (lenAn) ok.push( /^s/i.test(c.b) ? (a.g === 'f' ? tS(c.b) : c.b) : Ldt(c.b));
         else if (a.g === 'm') ok.push(VOW.test(c.b) ? tV(c.b) : c.b);
         else if (a.g === 'f') ok.push(/^s/i.test(c.b) ? tS(c.b) : Ldt(c.b));

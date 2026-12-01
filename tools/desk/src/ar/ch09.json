@@ -8,7 +8,8 @@
   "Say more than one of most things",
   "Count three books and three cards correctly",
   "Compare two things",
-  "Buy something and choose between two"
+  "Buy something and choose between two",
+  "Name clothes, ask for a size and understand prices in hundreds and thousands"
  ],
  "lessons": [
   {
@@ -314,17 +315,17 @@
        "why": "People take a plural adjective, and neither word has الْ."
       },
       {
-       "q": "Which answer is right?",
+       "q": "What does this mean?",
        "options": [
-        "هُمْ فِي الْحَقِيبَةِ.",
-        "هُوَ فِي الْحَقِيبَةِ.",
-        "أَنْتُمْ فِي الْحَقِيبَةِ.",
-        "هِيَ فِي الْحَقِيبَةِ."
+        "This shop is old.",
+        "These old shops.",
+        "These shops are old.",
+        "Those shops are new."
        ],
-       "answer": 3,
-       "why": "Plural things are هِيَ.",
-       "x": "أَيْنَ الْأَقْلَامُ؟",
-       "tr": "ayna l-aqlām?"
+       "answer": 2,
+       "why": "مَحَلَّات = shops.",
+       "x": "هٰذِهِ الْمَحَلَّاتُ قَدِيمَةٌ.",
+       "tr": "hādhihi l-maḥallātu qadīma."
       },
       {
        "q": "What does this mean?",
@@ -647,6 +648,42 @@
        "x": "أَشْيَاء",
        "en": "things",
        "tr": "ashyāʾ"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you have many of and what you have few of.",
+       "checks": [
+        {
+         "label": "many",
+         "type": "contains",
+         "any": [
+          "كثيرة",
+          "وكثيرة",
+          "كثير",
+          "وكثير",
+          "كثيرون",
+          "وكثيرون"
+         ]
+        },
+        {
+         "label": "few",
+         "type": "contains",
+         "any": [
+          "قليلة",
+          "وقليلة",
+          "قليل",
+          "وقليل",
+          "بعض",
+          "وبعض"
+         ]
+        }
+       ],
+       "model": "عِنْدِي كُتُبٌ كَثِيرَةٌ وَصُوَرٌ قَلِيلَةٌ."
       }
      ]
     }
@@ -997,26 +1034,30 @@
        "tr": "marratayni kulla yawm"
       },
       {
-       "q": "ten minutes",
+       "q": "How much does this person want?",
        "options": [
-        "عَشَرَةُ دَقَائِقَ",
-        "عَشْرُ دَقَائِقَ",
-        "عَشَرَةُ دَقِيقَةٍ",
-        "عَشْرُ دَقِيقَةٍ"
+        "a kilo",
+        "two kilos",
+        "half a kilo",
+        "a kilo and a half"
        ],
-       "answer": 1,
-       "why": "A minute is feminine, so the number has no ة."
+       "answer": 2,
+       "why": "نِصْف = half.",
+       "x": "أُرِيدُ نِصْفَ كِيلُو طَمَاطِمَ.",
+       "tr": "urīdu niṣfa kīlū ṭamāṭim."
       },
       {
-       "q": "four days",
+       "q": "How often does this person visit him?",
        "options": [
-        "أَرْبَعَةُ أَيَّامٍ",
-        "أَرْبَعُ أَيَّامٍ",
-        "أَرْبَعَةُ يَوْمٍ",
-        "أَرْبَعُ يَوْمٍ"
+        "three times a day",
+        "three times a week",
+        "three times a month",
+        "twice a week"
        ],
-       "answer": 0,
-       "why": "A day is masculine, so the number has ة, and the noun is plural."
+       "answer": 1,
+       "why": "مَرَّات = times, أُسْبُوع = week.",
+       "x": "أَزُورُهُ ثَلَاثَ مَرَّاتٍ فِي الْأُسْبُوعِ.",
+       "tr": "azūruhu thalātha marrātin fī l-usbūʿ."
       }
      ]
     },
@@ -1302,6 +1343,56 @@
        "x": "سَتَصِلُ الْحَافِلَةُ بَعْدَ خَمْسِ دَقَائِقَ",
        "why": "Verb first, then the bus, then the time.",
        "tr": "sa-taṣilu l-ḥāfilatu baʿda khamsi daqāʾiq"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you want to buy at the shop, with numbers and amounts.",
+       "checks": [
+        {
+         "label": "want",
+         "type": "contains",
+         "any": [
+          "أريد",
+          "وأريد"
+         ]
+        },
+        {
+         "label": "a number or amount",
+         "type": "contains",
+         "any": [
+          "كيلو",
+          "وكيلو",
+          "نصف",
+          "ونصف",
+          "ثلاثة",
+          "وثلاثة",
+          "ثلاث",
+          "وثلاث",
+          "أربعة",
+          "وأربعة",
+          "أربع",
+          "وأربع",
+          "خمسة",
+          "وخمسة",
+          "خمس",
+          "وخمس",
+          "ستة",
+          "وستة",
+          "ست",
+          "وست",
+          "عشرة",
+          "وعشرة",
+          "عشر",
+          "وعشر"
+         ]
+        }
+       ],
+       "model": "أُرِيدُ كِيلُو تُفَّاحٍ وَنِصْفَ كِيلُو طَمَاطِمَ وَخَمْسَةَ أَقْلَامٍ."
       }
      ]
     }
@@ -1680,15 +1771,17 @@
        "why": "أَرْخَص is cheaper."
       },
       {
-       "q": "She is like her mother.",
+       "q": "Whose gift is more beautiful?",
        "options": [
-        "هِيَ مِثْلُ وَالِدَتِهَا.",
-        "هِيَ مِنْ وَالِدَتِهَا.",
-        "هِيَ أَكْثَرُ وَالِدَتِهَا.",
-        "هِيَ عِنْدَ وَالِدَتِهَا."
+        "yours",
+        "mine",
+        "hers",
+        "ours"
        ],
        "answer": 0,
-       "why": "Like = مثل."
+       "why": "هَدِيَّتُكَ = your gift.",
+       "x": "هَدِيَّتُكَ أَجْمَلُ مِنْ هَدِيَّتِي.",
+       "tr": "hadiyyatuka ajmalu min hadiyyatī."
       },
       {
        "q": "I want a smaller box.",
@@ -2006,6 +2099,904 @@
        "tr": "mithla"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Compare your city with another one, and say what the best gift is.",
+       "checks": [
+        {
+         "label": "compare",
+         "type": "contains",
+         "any": [
+          "أكبر",
+          "وأكبر",
+          "أصغر",
+          "وأصغر",
+          "أجمل",
+          "وأجمل",
+          "أقدم",
+          "وأقدم",
+          "أحسن",
+          "وأحسن",
+          "أرخص",
+          "وأرخص",
+          "أغلى",
+          "وأغلى",
+          "أكثر",
+          "وأكثر",
+          "أقل",
+          "وأقل"
+         ]
+        },
+        {
+         "label": "than",
+         "type": "contains",
+         "any": [
+          "من",
+          "ومن",
+          "منها",
+          "ومنها"
+         ]
+        },
+        {
+         "label": "the best",
+         "type": "contains",
+         "any": [
+          "أحسن",
+          "وأحسن",
+          "أجمل",
+          "وأجمل",
+          "أفضل",
+          "وأفضل"
+         ]
+        }
+       ],
+       "model": "مَدِينَتِي أَصْغَرُ مِنْ عَمَّانَ. أَحْسَنُ هَدِيَّةٍ كِتَابٌ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-09-4",
+   "title": "Clothes and bigger prices",
+   "canDo": "Name clothes, say what you wear, ask for a size, and use hundreds and thousands.",
+   "intro": "Here are clothes, what to say in a clothes shop, and prices in hundreds and thousands. I wear and I am wearing are both أَلْبَسُ (albasu) + object.",
+   "words": [
+    {
+     "x": "بَنْطَلُون",
+     "en": "trousers",
+     "tr": "banṭalūn"
+    },
+    {
+     "x": "حِذَاء",
+     "en": "shoes (a pair)",
+     "tr": "ḥidhāʾ"
+    },
+    {
+     "x": "مِعْطَف",
+     "en": "coat",
+     "tr": "miʿṭaf"
+    },
+    {
+     "x": "فُسْتَان",
+     "en": "dress",
+     "tr": "fustān"
+    },
+    {
+     "x": "تَنُّورَة",
+     "en": "skirt",
+     "tr": "tannūra"
+    },
+    {
+     "x": "قُبَّعَة",
+     "en": "hat",
+     "tr": "qubbaʿa"
+    },
+    {
+     "x": "وِشَاح",
+     "en": "scarf",
+     "tr": "wishāḥ"
+    },
+    {
+     "x": "مَقَاس",
+     "en": "size (of clothes)",
+     "tr": "maqās"
+    },
+    {
+     "x": "لَبِسَ، يَلْبَسُ",
+     "en": "to wear, to put on",
+     "tr": "labisa, yalbasu"
+    },
+    {
+     "x": "جَرَّبَ، يُجَرِّبُ",
+     "en": "to try, to try on",
+     "tr": "jarraba, yujarribu"
+    },
+    {
+     "x": "سُوق",
+     "en": "market (f)",
+     "tr": "sūq"
+    },
+    {
+     "x": "مِئَتَانِ",
+     "en": "two hundred",
+     "tr": "miʾatāni"
+    },
+    {
+     "x": "أَلْف",
+     "en": "thousand",
+     "tr": "alf"
+    },
+    {
+     "x": "جُنَيْه",
+     "en": "pound (Egypt)",
+     "tr": "junayh"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Clothes"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Meaning",
+      "One",
+      "More than one"
+     ],
+     "rows": [
+      [
+       "shirt",
+       "قَمِيص",
+       "قُمْصَان"
+      ],
+      [
+       "trousers",
+       "بَنْطَلُون",
+       "بَنْطَلُونَات"
+      ],
+      [
+       "shoes",
+       "حِذَاء",
+       "أَحْذِيَة"
+      ],
+      [
+       "coat",
+       "مِعْطَف",
+       "مَعَاطِف"
+      ],
+      [
+       "dress",
+       "فُسْتَان",
+       "فَسَاتِين"
+      ],
+      [
+       "skirt",
+       "تَنُّورَة",
+       "تَنَانِير"
+      ],
+      [
+       "hat",
+       "قُبَّعَة",
+       "قُبَّعَات"
+      ],
+      [
+       "scarf",
+       "وِشَاح",
+       "أَوْشِحَة"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Trousers and a pair of shoes are singular: <b>هٰذَا الْبَنْطَلُونُ طَوِيلٌ</b> (hādhā l-banṭalūnu ṭawīl), these trousers are long; <b>هٰذَا الْحِذَاءُ جَدِيدٌ</b> (hādhā l-ḥidhāʾu jadīd), these shoes are new."
+    },
+    {
+     "t": "h",
+     "text": "What you wear"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "Arabic"
+     ],
+     "rows": [
+      [
+       "I wear",
+       "أَلْبَسُ"
+      ],
+      [
+       "you wear (man)",
+       "تَلْبَسُ"
+      ],
+      [
+       "you wear (woman)",
+       "تَلْبَسِينَ"
+      ],
+      [
+       "he wears",
+       "يَلْبَسُ"
+      ],
+      [
+       "she wears",
+       "تَلْبَسُ"
+      ]
+     ],
+     "targetCols": [
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "أَلْبَسُ قَمِيصًا أَبْيَضَ.",
+       "en": "I am wearing a white shirt.",
+       "tr": "albasu qamīṣan abyaḍ."
+      },
+      {
+       "x": "تَلْبَسُ سَلْمَى حِذَاءً أَحْمَرَ.",
+       "en": "Salma is wearing red shoes.",
+       "tr": "talbasu Salmā ḥidhāʾan aḥmar."
+      },
+      {
+       "x": "فِي الشِّتَاءِ أَلْبَسُ مِعْطَفًا وَقُبَّعَةً.",
+       "en": "In winter I wear a coat and a hat.",
+       "tr": "fī sh-shitāʾi albasu miʿṭafan wa qubbaʿa."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In the shop"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
+       "en": "Do you have a bigger size? (to a man)",
+       "tr": "hal ʿindaka maqāsun akbar?"
+      },
+      {
+       "x": "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+       "en": "Can I try it on?",
+       "tr": "hal yumkinunī an ujarribahu?"
+      },
+      {
+       "x": "مَا مَقَاسُكَ؟",
+       "en": "What is your size? (to a man)",
+       "tr": "mā maqāsuka?"
+      },
+      {
+       "x": "أُرِيدُ هٰذَا الْمِعْطَفَ.",
+       "en": "I want this coat.",
+       "tr": "urīdu hādhā l-miʿṭaf."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Hundreds and thousands"
+    },
+    {
+     "t": "p",
+     "html": "The noun after them is singular and ends in -in. <b>مِئَتَانِ</b> and <b>أَلْفَانِ</b> lose their <b>نِ</b> before it."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Number",
+      "Arabic",
+      "With pounds"
+     ],
+     "rows": [
+      [
+       "100",
+       "مِئَة",
+       "مِئَةُ جُنَيْهٍ"
+      ],
+      [
+       "200",
+       "مِئَتَانِ",
+       "مِئَتَا جُنَيْهٍ"
+      ],
+      [
+       "300",
+       "ثَلَاثُ مِئَةٍ",
+       "ثَلَاثُ مِئَةِ جُنَيْهٍ"
+      ],
+      [
+       "500",
+       "خَمْسُ مِئَةٍ",
+       "خَمْسُ مِئَةِ جُنَيْهٍ"
+      ],
+      [
+       "1000",
+       "أَلْف",
+       "أَلْفُ جُنَيْهٍ"
+      ],
+      [
+       "2000",
+       "أَلْفَانِ",
+       "أَلْفَا جُنَيْهٍ"
+      ],
+      [
+       "3000",
+       "ثَلَاثَةُ آلَافٍ",
+       "ثَلَاثَةُ آلَافِ جُنَيْهٍ"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "You also see 300 and 500 as one word, <b>ثَلَاثُمِئَة</b>, and مِئَة spelled <b>مِائَة</b>. The sound is the same."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "Do you have a bigger size?",
+       "هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
+       "في قْياس أَكْبَر؟",
+       "فيه مَقاس أَكْبَر؟"
+      ],
+      [
+       "Can I try it on?",
+       "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+       "فيني جَرّبُه؟",
+       "مُمْكِن أَجَرَّبُه؟"
+      ],
+      [
+       "That's too expensive",
+       "هٰذَا غَالٍ جِدًّا",
+       "هاد غالي كْتير",
+       "دَه غالي أوي"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "I am wearing a coat: أَلْبَسُ مِعْطَفًا",
+    "these shoes: هٰذَا الْحِذَاءُ (singular)",
+    "a bigger size: مَقَاسٌ أَكْبَرُ",
+    "Can I try it on?: هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+    "a thousand pounds: أَلْفُ جُنَيْهٍ"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What is Salma wearing?",
+       "options": [
+        "a red skirt",
+        "a red dress",
+        "a blue dress",
+        "a red coat"
+       ],
+       "answer": 1,
+       "why": "فُسْتَان = dress.",
+       "x": "تَلْبَسُ سَلْمَى فُسْتَانًا أَحْمَرَ.",
+       "tr": "talbasu Salmā fustānan aḥmar."
+      },
+      {
+       "q": "What is wrong with the shoes?",
+       "options": [
+        "They are too big.",
+        "They are too old.",
+        "They are too small.",
+        "They are too expensive."
+       ],
+       "answer": 2,
+       "why": "أَصْغَرُ مِنْ مَقَاسِي = smaller than my size.",
+       "x": "هٰذَا الْحِذَاءُ أَصْغَرُ مِنْ مَقَاسِي.",
+       "tr": "hādhā l-ḥidhāʾu aṣgharu min maqāsī."
+      },
+      {
+       "q": "How much is the shirt?",
+       "options": [
+        "200 pounds",
+        "1,000 pounds",
+        "100 pounds",
+        "2,000 pounds"
+       ],
+       "answer": 0,
+       "why": "مِئَتَيْ جُنَيْهٍ = 200 pounds.",
+       "x": "الْمِعْطَفُ بِأَلْفِ جُنَيْهٍ، وَالْقَمِيصُ بِمِئَتَيْ جُنَيْهٍ.",
+       "tr": "al-miʿṭafu bi-alfi junayh, wa l-qamīṣu bi-miʾatay junayh."
+      },
+      {
+       "q": "What does Hani not wear in winter?",
+       "options": [
+        "a scarf",
+        "a coat",
+        "a hat",
+        "a shirt"
+       ],
+       "answer": 2,
+       "why": "قُبَّعَة = hat.",
+       "x": "لَا يَلْبَسُ هَانِي قُبَّعَةً فِي الشِّتَاءِ.",
+       "tr": "lā yalbasu Hānī qubbaʿatan fī sh-shitāʾ."
+      },
+      {
+       "q": "You want to try a shirt on. What do you ask?",
+       "options": [
+        "هَلْ يُمْكِنُكَ أَنْ تُجَرِّبَهُ؟",
+        "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+        "هَلْ يُمْكِنُنِي أُجَرِّبُهُ؟",
+        "هَلْ أَنْ أُجَرِّبَهُ؟"
+       ],
+       "answer": 1,
+       "why": "Can I = يُمْكِنُنِي أَنْ."
+      },
+      {
+       "q": "I am wearing a black coat.",
+       "options": [
+        "أَلْبَسُ مِعْطَفًا سَوْدَاءَ.",
+        "يَلْبَسُ مِعْطَفًا أَسْوَدَ.",
+        "أَلْبَسُ مِعْطَفًا أَسْوَدَ.",
+        "أَلْبَسُ أَسْوَدَ مِعْطَفًا."
+       ],
+       "answer": 2,
+       "why": "مِعْطَف is masculine: أَسْوَد."
+      },
+      {
+       "q": "a bigger size",
+       "options": [
+        "مَقَاسٌ أَكْبَرُ",
+        "أَكْبَرُ مَقَاسٍ",
+        "مَقَاسٌ كَبِيرٌ",
+        "مَقَاسٌ أَكْبَرَةٌ"
+       ],
+       "answer": 0,
+       "why": "Bigger comes after the noun: أَكْبَرُ."
+      },
+      {
+       "q": "a thousand pounds",
+       "options": [
+        "أَلْفُ جُنَيْهَاتٍ",
+        "أَلْفُ جُنَيْهٍ",
+        "أَلْفَا جُنَيْهٍ",
+        "مِئَةُ جُنَيْهٍ"
+       ],
+       "answer": 1,
+       "why": "أَلْف + a singular noun."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Type the missing word in Arabic letters. Vowel marks are optional.",
+     "items": [
+      {
+       "q": "أَلْبَسُ ___ طَوِيلًا. (coat)",
+       "x": "مِعْطَفًا",
+       "alts": [
+        "miʿṭafan",
+        "mitafan"
+       ],
+       "en": "I am wearing a long coat.",
+       "why": "An object ends in -an, with alif.",
+       "tr": "albasu miʿṭafan ṭawīlan."
+      },
+      {
+       "q": "مَاذَا ___ يَا نُورَا؟ (wear)",
+       "x": "تَلْبَسِينَ",
+       "alts": [
+        "talbasīna",
+        "talbasina"
+       ],
+       "en": "What are you wearing, Nora?",
+       "why": "you, to a woman: تَـ ـِينَ.",
+       "tr": "mādhā talbasīna yā Nūrā?"
+      },
+      {
+       "q": "هَلْ عِنْدَكَ ___ أَصْغَرُ؟ (size)",
+       "x": "مَقَاسٌ",
+       "alts": [
+        "maqās",
+        "maqas",
+        "maqasun"
+       ],
+       "en": "Do you have a smaller size?",
+       "why": "size = مَقَاس.",
+       "tr": "hal ʿindaka maqāsun aṣghar?"
+      },
+      {
+       "q": "هَلْ يُمْكِنُنِي أَنْ ___ هٰذَا الْبَنْطَلُونَ؟ (try on)",
+       "x": "أُجَرِّبَ",
+       "alts": [
+        "ujarrib",
+        "ujarriba"
+       ],
+       "en": "Can I try these trousers on?",
+       "why": "I try = أُجَرِّبُ, with -a after أَنْ.",
+       "tr": "hal yumkinunī an ujarriba hādhā l-banṭalūn?"
+      },
+      {
+       "q": "هٰذَا الْحِذَاءُ بِمِئَةِ ___. (pound)",
+       "x": "جُنَيْهٍ",
+       "alts": [
+        "junayh",
+        "junayhin"
+       ],
+       "en": "These shoes are a hundred pounds.",
+       "why": "After a hundred: singular in -in.",
+       "tr": "hādhā l-ḥidhāʾu bi-miʾati junayh."
+      },
+      {
+       "q": "الْفُسْتَانُ ___ مِنَ التَّنُّورَةِ. (cheaper)",
+       "x": "أَرْخَصُ",
+       "alts": [
+        "arkhaṣ",
+        "arkhas",
+        "arkhasu"
+       ],
+       "en": "The dress is cheaper than the skirt.",
+       "why": "cheaper = أَرْخَصُ.",
+       "tr": "al-fustānu arkhaṣu mina t-tannūra."
+      },
+      {
+       "q": "أَشْتَرِي مَلَابِسِي مِنَ ___. (market)",
+       "x": "السُّوقِ",
+       "alts": [
+        "as-sūq",
+        "as-suq",
+        "as-suqi",
+        "al-suq"
+       ],
+       "en": "I buy my clothes from the market.",
+       "why": "market = السُّوق.",
+       "tr": "ashtarī malābisī mina s-sūq."
+      },
+      {
+       "q": "هٰذِهِ ___ جَمِيلَةٌ. (hat)",
+       "x": "الْقُبَّعَةُ",
+       "alts": [
+        "al-qubbaʿa",
+        "al-qubbaa",
+        "al-qubbaatu"
+       ],
+       "en": "This hat is beautiful.",
+       "why": "hat = قُبَّعَة.",
+       "tr": "hādhihi l-qubbaʿatu jamīla."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type Arabic letters. Vowel marks are optional.",
+     "items": [
+      {
+       "en": "I want this shirt.",
+       "x": "أُرِيدُ هٰذَا الْقَمِيصَ.",
+       "alts": [
+        "أَنَا أُرِيدُ هٰذَا الْقَمِيصَ.",
+        "urīdu hādhā l-qamīṣ",
+        "uridu hadha l-qamis",
+        "urid hadha l-qamis",
+        "urid hadha al-qamis",
+        "anā urīdu hādhā l-qamīṣ",
+        "ana uridu hadha l-qamis",
+        "ana urid hadha l-qamis",
+        "ana urid hadha al-qamis"
+       ],
+       "why": "قَمِيص is masculine: هٰذَا.",
+       "tr": "urīdu hādhā l-qamīṣ."
+      },
+      {
+       "en": "She is wearing a white skirt.",
+       "x": "تَلْبَسُ تَنُّورَةً بَيْضَاءَ.",
+       "alts": [
+        "هِيَ تَلْبَسُ تَنُّورَةً بَيْضَاءَ.",
+        "تَرْتَدِي تَنُّورَةً بَيْضَاءَ.",
+        "هِيَ تَرْتَدِي تَنُّورَةً بَيْضَاءَ.",
+        "talbasu tannūratan bayḍāʾ",
+        "talbasu tannuratan bayda",
+        "talbas tannura bayda",
+        "hiya talbasu tannūratan bayḍāʾ",
+        "hiya talbasu tannuratan bayda",
+        "hiya talbas tannura bayda",
+        "tartadī tannūratan bayḍāʾ",
+        "tartadi tannuratan bayda",
+        "tartadi tannura bayda",
+        "hiya tartadī tannūratan bayḍāʾ",
+        "hiya tartadi tannuratan bayda",
+        "hiya tartadi tannura bayda"
+       ],
+       "why": "تَنُّورَة is feminine: بَيْضَاء.",
+       "tr": "talbasu tannūratan bayḍāʾ."
+      },
+      {
+       "en": "Do you have a bigger size? (to a man)",
+       "x": "هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
+       "alts": [
+        "عِنْدَكَ مَقَاسٌ أَكْبَرُ؟",
+        "هَلْ لَدَيْكَ مَقَاسٌ أَكْبَرُ؟",
+        "هَلْ عِنْدَكُمْ مَقَاسٌ أَكْبَرُ؟",
+        "هَلْ لَدَيْكُمْ مَقَاسٌ أَكْبَرُ؟",
+        "hal ʿindaka maqāsun akbar",
+        "hal indaka maqasun akbar",
+        "hal indak maqas akbar",
+        "ʿindaka maqāsun akbar",
+        "indaka maqasun akbar",
+        "indak maqas akbar",
+        "hal ladayka maqāsun akbar",
+        "hal ladayka maqasun akbar",
+        "hal ladayk maqas akbar",
+        "hal ʿindakum maqāsun akbar",
+        "hal indakum maqasun akbar",
+        "hal indakum maqas akbar",
+        "hal ladaykum maqāsun akbar",
+        "hal ladaykum maqasun akbar",
+        "hal ladaykum maqas akbar"
+       ],
+       "why": "bigger = أَكْبَرُ.",
+       "tr": "hal ʿindaka maqāsun akbar?"
+      },
+      {
+       "en": "Can I try it on? (a shirt)",
+       "x": "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+       "alts": [
+        "يُمْكِنُنِي أَنْ أُجَرِّبَهُ؟",
+        "هَلْ أَسْتَطِيعُ أَنْ أُجَرِّبَهُ؟",
+        "هَلْ يُمْكِنُ أَنْ أُجَرِّبَهُ؟",
+        "هَلْ مُمْكِنٌ أَنْ أُجَرِّبَهُ؟",
+        "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَ الْقَمِيصَ؟",
+        "هَلْ يُمْكِنُنِي أَنْ أُجَرِّبَ هٰذَا الْقَمِيصَ؟",
+        "hal yumkinunī an ujarribahu",
+        "hal yumkinuni an ujarribahu",
+        "yumkinunī an ujarribahu",
+        "yumkinuni an ujarribahu",
+        "hal astaṭīʿu an ujarribahu",
+        "hal astatiu an ujarribahu",
+        "hal astati an ujarribahu",
+        "hal yumkinu an ujarribahu",
+        "hal yumkin an ujarribahu",
+        "hal mumkinun an ujarribahu",
+        "hal mumkin an ujarribahu",
+        "hal yumkinunī an ujarriba l-qamīṣ",
+        "hal yumkinuni an ujarriba l-qamis",
+        "hal yumkinuni an ujarrib l-qamis",
+        "hal yumkinuni an ujarrib al-qamis",
+        "hal yumkinunī an ujarriba hādhā l-qamīṣ",
+        "hal yumkinuni an ujarriba hadha l-qamis",
+        "hal yumkinuni an ujarrib hadha l-qamis",
+        "hal yumkinuni an ujarrib hadha al-qamis"
+       ],
+       "why": "Can I = يُمْكِنُنِي أَنْ.",
+       "tr": "hal yumkinunī an ujarribahu?"
+      },
+      {
+       "en": "These trousers are long.",
+       "x": "هٰذَا الْبَنْطَلُونُ طَوِيلٌ.",
+       "alts": [
+        "الْبَنْطَلُونُ طَوِيلٌ.",
+        "hādhā l-banṭalūnu ṭawīl",
+        "hadha l-bantalunu tawil",
+        "hadha l-bantalun tawil",
+        "hadha al-bantalun tawil",
+        "al-banṭalūnu ṭawīl",
+        "al-bantalunu tawil",
+        "al-bantalun tawil"
+       ],
+       "why": "بَنْطَلُون is singular and masculine.",
+       "tr": "hādhā l-banṭalūnu ṭawīl."
+      },
+      {
+       "en": "The market is open today.",
+       "x": "السُّوقُ مَفْتُوحَةٌ الْيَوْمَ.",
+       "alts": [
+        "السُّوقُ مَفْتُوحٌ الْيَوْمَ.",
+        "الْيَوْمَ السُّوقُ مَفْتُوحَةٌ.",
+        "الْيَوْمَ السُّوقُ مَفْتُوحٌ.",
+        "as-sūqu maftūḥatun al-yawm",
+        "as-suqu maftuhatun al-yawm",
+        "as-suq maftuha al-yawm",
+        "al-suq maftuha al-yawm",
+        "as-sūqu maftūḥun al-yawm",
+        "as-suqu maftuhun al-yawm",
+        "as-suq maftuh al-yawm",
+        "al-suq maftuh al-yawm",
+        "al-yawma s-sūqu maftūḥa",
+        "al-yawma s-suqu maftuha",
+        "al-yawm s-suq maftuha",
+        "al-yawm al-suq maftuha",
+        "al-yawma s-sūqu maftūḥ",
+        "al-yawma s-suqu maftuh",
+        "al-yawm s-suq maftuh",
+        "al-yawm al-suq maftuh"
+       ],
+       "why": "سُوق is usually feminine.",
+       "tr": "as-sūqu maftūḥatun al-yawm."
+      },
+      {
+       "en": "five hundred pounds",
+       "x": "خَمْسُ مِئَةِ جُنَيْهٍ",
+       "alts": [
+        "خَمْسُمِئَةِ جُنَيْهٍ",
+        "خَمْسُمِائَةِ جُنَيْهٍ",
+        "خَمْسُ مِائَةِ جُنَيْهٍ",
+        "khamsu miʾati junayh",
+        "khamsu miati junayh",
+        "khams miat junayh",
+        "khamsumiʾati junayh",
+        "khamsumiati junayh",
+        "khamsumia junayh",
+        "khamsumiāʾati junayh",
+        "khamsumiaati junayh",
+        "khamsumiaa junayh",
+        "khamsu miāʾati junayh",
+        "khamsu miaati junayh",
+        "khams miaa junayh"
+       ],
+       "why": "After hundreds: singular in -in.",
+       "tr": "khamsu miʾati junayh"
+      },
+      {
+       "en": "The coat is cheaper than the dress.",
+       "x": "الْمِعْطَفُ أَرْخَصُ مِنَ الْفُسْتَانِ.",
+       "alts": [
+        "al-miʿṭafu arkhaṣu mina l-fustāni",
+        "al-mitafu arkhasu mina l-fustani",
+        "al-mitaf arkhas min l-fustani",
+        "al-mitaf arkhas min al-fustani"
+       ],
+       "why": "cheaper than = أَرْخَصُ مِنْ.",
+       "tr": "al-miʿṭafu arkhaṣu mina l-fustān."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Clothes and numbers",
+     "items": [
+      {
+       "x": "حِذَاء",
+       "en": "shoes",
+       "tr": "ḥidhāʾ"
+      },
+      {
+       "x": "مِعْطَف",
+       "en": "coat",
+       "tr": "miʿṭaf"
+      },
+      {
+       "x": "تَنُّورَة",
+       "en": "skirt",
+       "tr": "tannūra"
+      },
+      {
+       "x": "وِشَاح",
+       "en": "scarf",
+       "tr": "wishāḥ"
+      },
+      {
+       "x": "بَنْطَلُون",
+       "en": "trousers",
+       "tr": "banṭalūn"
+      },
+      {
+       "x": "مَقَاس",
+       "en": "size",
+       "tr": "maqās"
+      },
+      {
+       "x": "مِئَتَانِ",
+       "en": "two hundred",
+       "tr": "miʾatāni"
+      },
+      {
+       "x": "أَلْفَانِ",
+       "en": "two thousand",
+       "tr": "alfāni"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you are wearing today, with a colour, and what you would like to buy.",
+       "checks": [
+        {
+         "label": "wear",
+         "type": "contains",
+         "any": [
+          "ألبس",
+          "وألبس",
+          "albasu",
+          "albas"
+         ]
+        },
+        {
+         "label": "a colour",
+         "type": "contains",
+         "any": [
+          "أبيض",
+          "وأبيض",
+          "بيضاء",
+          "وبيضاء",
+          "أسود",
+          "وأسود",
+          "سوداء",
+          "وسوداء",
+          "أحمر",
+          "وأحمر",
+          "حمراء",
+          "وحمراء",
+          "أزرق",
+          "وأزرق",
+          "زرقاء",
+          "وزرقاء",
+          "أخضر",
+          "وأخضر",
+          "خضراء",
+          "وخضراء",
+          "أصفر",
+          "وأصفر",
+          "صفراء",
+          "وصفراء",
+          "abyada",
+          "abyad",
+          "aswad",
+          "ahmar",
+          "azraq",
+          "akhdar"
+         ]
+        },
+        {
+         "label": "what you want",
+         "type": "contains",
+         "any": [
+          "أريد",
+          "وأريد",
+          "أن أشتري",
+          "وأن أشتري",
+          "سأشتري",
+          "وسأشتري",
+          "uridu",
+          "urid"
+         ]
+        }
+       ],
+       "model": "أَلْبَسُ قَمِيصًا أَبْيَضَ وَبَنْطَلُونًا أَزْرَقَ. أُرِيدُ حِذَاءً جَدِيدًا."
+      }
+     ]
     }
    ]
   }
@@ -2146,43 +3137,53 @@
    "gloss": [
     {
      "x": "أَقْلَام",
-     "en": "pens, pencils"
+     "en": "pens, pencils",
+     "tr": "aqlām"
     },
     {
      "x": "خَرَائِط",
-     "en": "maps"
+     "en": "maps",
+     "tr": "kharāʾiṭ"
     },
     {
      "x": "ضَحِكَ، يَضْحَكُ",
-     "en": "to laugh"
+     "en": "to laugh",
+     "tr": "ḍaḥika, yaḍḥaku"
     },
     {
      "x": "زَبُون",
-     "en": "customer"
+     "en": "customer",
+     "tr": "zabūn"
     },
     {
      "x": "مُنْذُ",
-     "en": "for, since"
+     "en": "for, since",
+     "tr": "mundhu"
     },
     {
      "x": "يَأْتِي",
-     "en": "he comes"
+     "en": "he comes",
+     "tr": "yaʾtī"
     },
     {
      "x": "شَهْر",
-     "en": "month"
+     "en": "month",
+     "tr": "shahr"
     },
     {
      "x": "أَرْسَلَ، يُرْسِلُ",
-     "en": "to send"
+     "en": "to send",
+     "tr": "arsala, yursilu"
     },
     {
      "x": "طَرْد",
-     "en": "parcel"
+     "en": "parcel",
+     "tr": "ṭard"
     },
     {
      "x": "شَيْئًا",
-     "en": "anything (after لَا)"
+     "en": "anything (after لَا)",
+     "tr": "shayʾan"
     }
    ],
    "questions": [
@@ -2296,7 +3297,8 @@
    "gloss": [
     {
      "x": "أَسْمَاء",
-     "en": "names"
+     "en": "names",
+     "tr": "asmāʾ"
     }
    ],
    "questions": [
@@ -2409,11 +3411,13 @@
    "gloss": [
     {
      "x": "إِذَنْ",
-     "en": "then, in that case"
+     "en": "then, in that case",
+     "tr": "idhan"
     },
     {
      "x": "كُلُّ شَيْءٍ",
-     "en": "everything"
+     "en": "everything",
+     "tr": "kullu shayʾ"
     }
    ],
    "questions": [
@@ -2753,7 +3757,9 @@
         "qamisin",
         "qamīṣin",
         "qamīṣan",
-        "qamisan"
+        "qamisan",
+        "وقميص",
+        "وقميصا"
        ]
       },
       {
@@ -2763,7 +3769,8 @@
         "لأخي",
         "li-akhī",
         "li-akhi",
-        "liakhi"
+        "liakhi",
+        "ولأخي"
        ]
       }
      ]
@@ -2799,7 +3806,8 @@
         "al-azraq",
         "l-azraq",
         "al-azraqu",
-        "l-azraqu"
+        "l-azraqu",
+        "والأزرق"
        ]
       },
       {
@@ -2819,7 +3827,10 @@
         "afḍal",
         "afdal",
         "afdalu",
-        "afḍalu"
+        "afḍalu",
+        "وأجمل",
+        "وأحسن",
+        "وأفضل"
        ]
       },
       {
@@ -2829,7 +3840,8 @@
         "بكم",
         "bi-kam",
         "bikam",
-        "bikami"
+        "bikami",
+        "وبكم"
        ]
       }
      ]
@@ -2843,18 +3855,18 @@
       "هٰذَا غَالٍ جِدًّا. هَلْ عِنْدَكَ شَيْءٌ أَرْخَصُ؟",
       "هٰذَا غَالٍ جِدًّا. هَلْ عِنْدَكَ قَمِيصٌ أَرْخَصُ؟",
       "غَالٍ جِدًّا! هَلْ عِنْدَكُمْ شَيْءٌ أَرْخَصُ؟",
-      "hādhā ghālin jiddan hal ʿindaka shayʾun arkhaṣ",
-      "hadha ghalin jiddan hal indaka shayun arkhas",
-      "hadha ghalin jiddan hal indaka shayun arkhasu",
-      "hadha ghal jiddan hal indaka shay arkhas",
-      "hādhā ghālin jiddan hal ʿindaka qamīṣun arkhaṣ",
-      "hadha ghalin jiddan hal indaka qamisun arkhas",
-      "hadha ghalin jiddan hal indaka qamisun arkhasu",
-      "hadha ghal jiddan hal indaka qamis arkhas",
-      "ghālin jiddan hal ʿindakum shayʾun arkhaṣ",
-      "ghalin jiddan hal indakum shayun arkhas",
-      "ghalin jiddan hal indakum shayun arkhasu",
-      "ghal jiddan hal indakum shay arkhas"
+      "hādhā ghālin jiddan hal ʿindaka shayʾun arkhaṣ?",
+      "hadha ghalin jiddan hal indaka shayun arkhas?",
+      "hadha ghalin jiddan hal indaka shayun arkhasu?",
+      "hadha ghal jiddan hal indaka shay arkhas?",
+      "hādhā ghālin jiddan hal ʿindaka qamīṣun arkhaṣ?",
+      "hadha ghalin jiddan hal indaka qamisun arkhas?",
+      "hadha ghalin jiddan hal indaka qamisun arkhasu?",
+      "hadha ghal jiddan hal indaka qamis arkhas?",
+      "ghālin jiddan hal ʿindakum shayʾun arkhaṣ?",
+      "ghalin jiddan hal indakum shayun arkhas?",
+      "ghalin jiddan hal indakum shayun arkhasu?",
+      "ghal jiddan hal indakum shay arkhas?"
      ],
      "require": [
       {
@@ -2876,7 +3888,8 @@
         "arkhaṣ",
         "arkhas",
         "arkhasu",
-        "arkhaṣu"
+        "arkhaṣu",
+        "وأرخص"
        ]
       },
       {
@@ -2920,7 +3933,9 @@
         "urīdu",
         "sa-ashtarī",
         "sa-ashtari",
-        "saashtari"
+        "saashtari",
+        "وأريد",
+        "وسأشتري"
        ]
       },
       {
@@ -2930,7 +3945,8 @@
         "قميصين",
         "qamīṣayni",
         "qamisayni",
-        "qamisayn"
+        "qamisayn",
+        "وقميصين"
        ]
       }
      ]
@@ -2965,7 +3981,8 @@
        "any": [
         "تفضل",
         "tafaḍḍal",
-        "tafaddal"
+        "tafaddal",
+        "وتفضل"
        ]
       },
       {
@@ -3021,7 +4038,8 @@
      "model2": [
       {
        "x": "نَعَمْ، أَبْحَثُ عَنْ قَمِيصٍ لِأَخِي.",
-       "en": "Yes, I am looking for a shirt for my brother."
+       "en": "Yes, I am looking for a shirt for my brother.",
+       "tr": "naʿam, abḥathu ʿan qamīṣin li-akhī."
       }
      ]
     },
@@ -3163,7 +4181,55 @@
       "afḍal",
       "afdal",
       "afdalu",
-      "afḍalu"
+      "afḍalu",
+      "أَسْهَلُ",
+      "وَأَسْهَلُ",
+      "ashal",
+      "ashalu",
+      "أَصْعَبُ",
+      "وَأَصْعَبُ",
+      "aṣʿab",
+      "aṣʿabu",
+      "asab",
+      "asabu",
+      "أَقْرَبُ",
+      "وَأَقْرَبُ",
+      "aqrab",
+      "aqrabu",
+      "أَبْعَدُ",
+      "وَأَبْعَدُ",
+      "abʿad",
+      "abʿadu",
+      "abad",
+      "abadu",
+      "أَجَدُّ",
+      "وَأَجَدُّ",
+      "ajadd",
+      "ajaddu",
+      "أَهْدَأُ",
+      "وَأَهْدَأُ",
+      "ahdaʾ",
+      "ahdaʾu",
+      "ahda",
+      "ahdau",
+      "أَطْوَلُ",
+      "وَأَطْوَلُ",
+      "aṭwal",
+      "aṭwalu",
+      "atwal",
+      "atwalu",
+      "أَقْصَرُ",
+      "وَأَقْصَرُ",
+      "aqṣar",
+      "aqṣaru",
+      "aqsar",
+      "aqsaru",
+      "أَسْرَعُ",
+      "وَأَسْرَعُ",
+      "asraʿ",
+      "asraʿu",
+      "asra",
+      "asrau"
      ]
     },
     {
@@ -3172,7 +4238,8 @@
      "any": [
       "من",
       "min",
-      "mina"
+      "mina",
+      "ومن"
      ]
     },
     {
@@ -3374,7 +4441,46 @@
       "thalathuna",
       "thalāthīna",
       "thalathina",
-      "thalathin"
+      "thalathin",
+      "مِئَةُ",
+      "وَمِئَةُ",
+      "miʾa",
+      "miʾatu",
+      "mia",
+      "miatu",
+      "كَثِيرًا",
+      "وَكَثِيرًا",
+      "أَلْفُ",
+      "وَأَلْفُ",
+      "alf",
+      "alfu",
+      "مَرَّتَيْنِ",
+      "وَمَرَّتَيْنِ",
+      "marratayni",
+      "وثلاثة",
+      "وثلاث",
+      "وأربعة",
+      "وأربع",
+      "وخمسة",
+      "وخمس",
+      "وعشرون",
+      "وكثير",
+      "وقليل",
+      "وكثيرون",
+      "واثنان",
+      "وستة",
+      "وست",
+      "وسبعة",
+      "وسبع",
+      "وثمانية",
+      "وثماني",
+      "وتسعة",
+      "وتسع",
+      "وعشرة",
+      "وعشر",
+      "وعشرين",
+      "وثلاثون",
+      "وثلاثين"
      ]
     }
    ],
@@ -3622,7 +4728,33 @@
       "afḍal",
       "afdal",
       "afdalu",
-      "afḍalu"
+      "afḍalu",
+      "أَسْهَلُ",
+      "وَأَسْهَلُ",
+      "ashal",
+      "ashalu",
+      "أَقْرَبُ",
+      "وَأَقْرَبُ",
+      "aqrab",
+      "aqrabu",
+      "أَبْعَدُ",
+      "وَأَبْعَدُ",
+      "abʿad",
+      "abʿadu",
+      "abad",
+      "abadu",
+      "أَطْوَلُ",
+      "وَأَطْوَلُ",
+      "aṭwal",
+      "aṭwalu",
+      "atwal",
+      "atwalu",
+      "أَقْصَرُ",
+      "وَأَقْصَرُ",
+      "aqṣar",
+      "aqṣaru",
+      "aqsar",
+      "aqsaru"
      ]
     },
     {
@@ -3883,6 +5015,58 @@
    "why": "The comparative follows the noun.",
    "tr": "urīdu an ashtariya hadiyyatan ajmal",
    "lesson": "a1-09-3"
+  },
+  {
+   "kind": "choose",
+   "q": "How much are the shoes?",
+   "options": [
+    "30 pounds",
+    "300 pounds",
+    "3,000 pounds",
+    "200 pounds"
+   ],
+   "answer": 1,
+   "why": "ثَلَاثِ مِئَةٍ = 300.",
+   "x": "هٰذَا الْحِذَاءُ بِثَلَاثِ مِئَةِ جُنَيْهٍ.",
+   "tr": "hādhā l-ḥidhāʾu bi-thalāthi miʾati junayh.",
+   "lesson": "a1-09-4"
+  },
+  {
+   "kind": "gap",
+   "q": "يَلْبَسُ سَامِي ___ أَسْوَدَ. (scarf)",
+   "x": "وِشَاحًا",
+   "alts": [
+    "wishāḥan",
+    "wishahan"
+   ],
+   "en": "Sami is wearing a black scarf.",
+   "why": "An object ends in -an, with alif.",
+   "tr": "yalbasu Sāmī wishāḥan aswad.",
+   "lesson": "a1-09-4"
+  },
+  {
+   "kind": "type",
+   "en": "Dina's dress is blue.",
+   "x": "فُسْتَانُ دِينَا أَزْرَقُ.",
+   "alts": [
+    "فُسْتَانُ دِينَا لَوْنُهُ أَزْرَقُ.",
+    "fustānu dīnā azraq",
+    "fustanu dina azraq",
+    "fustan dina azraq",
+    "fustānu dīnā lawnuhu azraq",
+    "fustanu dina lawnuhu azraq",
+    "fustan dina lawnuh azraq"
+   ],
+   "why": "فُسْتَان is masculine: أَزْرَق.",
+   "tr": "fustānu Dīnā azraq.",
+   "lesson": "a1-09-4"
+  },
+  {
+   "kind": "order",
+   "en": "I want to try these trousers on",
+   "x": "أُرِيدُ أَنْ أُجَرِّبَ هٰذَا الْبَنْطَلُونَ",
+   "tr": "urīdu an ujarriba hādhā l-banṭalūn",
+   "lesson": "a1-09-4"
   }
  ]
 }

@@ -8,7 +8,8 @@
   "Buy tickets and follow a journey with changes",
   "Say what you do when or if something happens",
   "Say what you are doing something for",
-  "Use er for number and place"
+  "Use er for number and place",
+  "Take a room in a hotel and fill in a form"
  ],
  "lessons": [
   {
@@ -231,7 +232,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
@@ -257,26 +258,26 @@
        "why": "Aankomen is one word at the end."
       },
       {
-       "q": "\"I don't know when the boat leaves\": Ik weet niet ___ de boot vertrekt.",
+       "q": "What is the problem?",
+       "x": "De boot heeft vertraging.",
        "options": [
-        "omdat",
-        "wanneer",
-        "als",
-        "dat"
+        "It is full.",
+        "It has left.",
+        "It is late."
        ],
-       "answer": 1,
-       "why": "Wanneer = when, at what time."
+       "answer": 2,
+       "why": "de vertraging = delay."
       },
       {
-       "q": "\"A return ticket\": which one?",
+       "q": "What does she buy?",
+       "x": "Een retourtje naar Terschelling, alstublieft.",
        "options": [
-        "een veerboot",
-        "een vertraging",
-        "een enkele reis",
-        "een retourtje"
+        "a ticket one way",
+        "a ticket there and back",
+        "two tickets"
        ],
-       "answer": 3,
-       "why": "Een retourtje = a return ticket."
+       "answer": 1,
+       "why": "het retourtje = return ticket."
       },
       {
        "q": "If you like, I will come along.",
@@ -290,15 +291,15 @@
        "why": "Verb second after the comma, the split part at the end."
       },
       {
-       "q": "Omdat het regent, ___.",
+       "q": "What do they do if it rains?",
+       "x": "Als de zon schijnt, gaan we naar het strand. Als het regent, blijven we thuis.",
        "options": [
-        "we blijven thuis",
-        "blijven we thuis",
-        "we thuis blijven",
-        "thuis we blijven"
+        "go to the beach",
+        "take the bus",
+        "stay at home"
        ],
-       "answer": 1,
-       "why": "The main verb comes right after the comma."
+       "answer": 2,
+       "why": "als het regent = if it rains."
       },
       {
        "q": "Wij wachten in de haven ___ de boot vertraging heeft.",
@@ -451,10 +452,7 @@
        "en": "If you like, I will come along.",
        "why": "The main verb comes right after the comma.",
        "alts": [
-        "kom",
-        "Als je wil, ga ik mee.",
-        "Als je wilt, kom ik mee.",
-        "Als u wilt, ga ik mee."
+        "kom"
        ]
       },
       {
@@ -482,6 +480,9 @@
         "met",
         "de",
         "bus"
+       ],
+       "alts": [
+        "We gaan met de bus als het regent."
        ]
       },
       {
@@ -498,6 +499,9 @@
         "in",
         "de",
         "haven"
+       ],
+       "alts": [
+        "We wachten in de haven omdat de boot vertraging heeft."
        ]
       },
       {
@@ -506,7 +510,8 @@
        "alts": [
         "Als je wil, ga ik mee.",
         "Als je wilt, kom ik mee.",
-        "Als u wilt, ga ik mee."
+        "Als u wilt, ga ik mee.",
+        "Ik ga mee als je wilt."
        ],
        "chips": [
         "als",
@@ -551,6 +556,30 @@
         "boot",
         "aan"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What do you do at the weekend if it rains, and if the sun shines?",
+       "checks": [
+        {
+         "label": "If or when",
+         "type": "regex",
+         "pattern": "\\bals\\b[\\s\\S]*\\bals\\b",
+         "flags": "i"
+        },
+        {
+         "label": "The weather",
+         "type": "regex",
+         "pattern": "regen|zon|schijn|koud|warm|weer",
+         "flags": "i"
+        }
+       ],
+       "model": "Als het regent, blijf ik thuis en lees ik een boek. Als de zon schijnt, ga ik naar het strand."
       }
      ]
     }
@@ -763,7 +792,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
@@ -778,15 +807,15 @@
        "why": "Om ... te with the infinitive last."
       },
       {
-       "q": "Ik sta vroeg op om te ___.",
+       "q": "Why does she get up early?",
+       "x": "Zij staat vroeg op om te zwemmen.",
        "options": [
-        "zwemmen",
-        "zwem",
-        "zwemt",
-        "te zwemmen"
+        "to work",
+        "to swim",
+        "to visit someone"
        ],
-       "answer": 0,
-       "why": "Om te + infinitive."
+       "answer": 1,
+       "why": "om te zwemmen = in order to swim."
       },
       {
        "q": "\"To call her\": which one?",
@@ -811,27 +840,26 @@
        "why": "No te after kunnen."
       },
       {
-       "q": "Ik heb zin ___ te zwemmen.",
+       "q": "What does she feel like?",
+       "x": "Ik heb geen zin om te koken, maar ik heb zin om te lezen.",
        "options": [
-        "voor",
-        "om",
-        "van",
-        "met"
+        "cooking",
+        "reading",
+        "sleeping"
        ],
        "answer": 1,
-       "why": "Zin hebben om te = to feel like."
+       "why": "zin hebben om te = to feel like."
       },
       {
-       "q": "Hij vertrekt ___ te zeggen waarom.",
+       "q": "What did he forget?",
+       "x": "Hij is vergeten zijn moeder op te bellen.",
        "options": [
-        "voor",
-        "om",
-        "met",
-        "zonder"
+        "to write",
+        "to visit",
+        "to phone"
        ],
-       "answer": 3,
-       "why": "Zonder te = without.",
-       "en": "He leaves without saying why."
+       "answer": 2,
+       "why": "vergeten = to forget."
       },
       {
        "q": "I need money.",
@@ -954,12 +982,7 @@
        "q": "Ik pak de telefoon om haar op ___ bellen.",
        "x": "te",
        "en": "I take the phone to call her.",
-       "why": "Te goes between op and bellen.",
-       "alts": [
-        "Ik pak de telefoon om haar te bellen.",
-        "Ik neem de telefoon om haar op te bellen.",
-        "Ik neem de telefoon om haar te bellen."
-       ]
+       "why": "Te goes between op and bellen."
       },
       {
        "q": "Ik ben vergeten haar op te ___.",
@@ -1012,6 +1035,9 @@
         "om",
         "te",
         "schilderen"
+       ],
+       "alts": [
+        "Om te schilderen staat hij vroeg op."
        ]
       },
       {
@@ -1068,6 +1094,30 @@
         "te",
         "bellen"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What are you learning Dutch for? What do you feel like doing this week?",
+       "checks": [
+        {
+         "label": "In order to",
+         "type": "regex",
+         "pattern": "\\bom\\b[\\s\\S]*\\bte\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Feel like",
+         "type": "regex",
+         "pattern": "\\bzin\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik leer Nederlands om met mijn oma te praten. Ik heb zin om te zwemmen."
       }
      ]
     }
@@ -1287,30 +1337,30 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
-       "q": "Ben je op Terschelling geweest? Nee, ik ben ___ niet geweest.",
+       "q": "Has she been there?",
+       "x": "Ben je op Terschelling geweest? Ja, ik ben er twee keer geweest.",
        "options": [
-        "het",
-        "dat",
-        "er",
-        "wel"
+        "Yes, once",
+        "No",
+        "Yes, twice"
        ],
        "answer": 2,
-       "why": "Er = there."
+       "why": "twee keer = twice."
       },
       {
-       "q": "Hoeveel kinderen heb je? Ik heb ___ twee.",
+       "q": "How many children does he have?",
+       "x": "Heb je kinderen? Ik heb er drie.",
        "options": [
-        "er",
-        "ze",
-        "ons",
-        "het"
+        "one",
+        "none",
+        "three"
        ],
-       "answer": 0,
-       "why": "Er = of them."
+       "answer": 2,
+       "why": "ik heb er drie = I have three (of them)."
       },
       {
        "q": "Someone asks: Hoeveel sleutels heb je? What do you answer?",
@@ -1335,15 +1385,15 @@
        "why": "Er goes before geen."
       },
       {
-       "q": "\"My sister lives there\" (you're pointing): which one?",
+       "q": "Where is the key?",
+       "x": "De sleutel is nergens. Ik heb overal gezocht.",
        "options": [
-        "Mijn zus woont er.",
-        "Daar woont mijn zus.",
-        "Mijn zus woont het.",
-        "Er woont mijn zus."
+        "nobody knows",
+        "in the drawer",
+        "in every room"
        ],
-       "answer": 1,
-       "why": "Daar = there, with stress."
+       "answer": 0,
+       "why": "nergens = nowhere; overal = everywhere."
       },
       {
        "q": "\"I have lived here for three years now\": which one?",
@@ -1568,6 +1618,583 @@
         "heb",
         "je"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "How long have you lived where you live? Which place have you been to more than once? How many brothers and sisters do you have? Use er.",
+       "checks": [
+        {
+         "label": "er",
+         "type": "regex",
+         "pattern": "\\b(er|daar)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "How long or how often",
+         "type": "regex",
+         "pattern": "\\b(al|sinds|keer)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik woon hier al drie jaar. Ik ken Amsterdam: ik ben er vier keer geweest. Broers heb ik niet, maar ik heb een zus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l4",
+   "title": "A hotel and a form",
+   "canDo": "Book a room, ask about it, and fill in a form with your details.",
+   "intro": "Book a room in a hotel, ask what you need to know and write your details on a form.",
+   "words": [
+    {
+     "x": "het hotel",
+     "en": "hotel"
+    },
+    {
+     "x": "de receptie",
+     "en": "reception"
+    },
+    {
+     "x": "reserveren",
+     "en": "to book"
+    },
+    {
+     "x": "de nacht",
+     "en": "night"
+    },
+    {
+     "x": "de tweepersoonskamer",
+     "en": "double room"
+    },
+    {
+     "x": "de slaapkamer",
+     "en": "bedroom"
+    },
+    {
+     "x": "de badkamer",
+     "en": "bathroom"
+    },
+    {
+     "x": "het ontbijt",
+     "en": "breakfast"
+    },
+    {
+     "x": "de auto",
+     "en": "car"
+    },
+    {
+     "x": "het paspoort",
+     "en": "passport"
+    },
+    {
+     "x": "het formulier",
+     "en": "form"
+    },
+    {
+     "x": "invullen",
+     "en": "to fill in"
+    },
+    {
+     "x": "de geboortedatum",
+     "en": "date of birth"
+    },
+    {
+     "x": "de handtekening",
+     "en": "signature"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Booking a room"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Ik wil graag een kamer reserveren</i>: I'd like to book a room",
+      "<i>Heeft u nog een kamer vrij?</i>: Do you have a room free?",
+      "<i>een eenpersoonskamer, een tweepersoonskamer</i>: a single room, a double room",
+      "<i>voor twee nachten, met ontbijt</i>: for two nights, with breakfast",
+      "<i>Ik heb gereserveerd op naam van Doyle</i>: I have a booking in the name of Doyle",
+      "<i>Hoe laat is het ontbijt?</i>: What time is breakfast?",
+      "<i>Is er een lift?</i>: Is there a lift?",
+      "<i>Waar kan ik de auto neerzetten?</i>: Where can I leave the car?"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Een tweepersoonskamer voor drie nachten, graag.",
+       "en": "A double room for three nights, please."
+      },
+      {
+       "x": "Het ontbijt is van zeven tot tien.",
+       "en": "Breakfast is from seven to ten."
+      },
+      {
+       "x": "De kamer heeft een badkamer, maar geen televisie.",
+       "en": "The room has a bathroom, but no television."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "On a form"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dutch",
+      "English"
+     ],
+     "rows": [
+      [
+       "voornaam",
+       "first name"
+      ],
+      [
+       "achternaam",
+       "surname"
+      ],
+      [
+       "geboortedatum",
+       "date of birth"
+      ],
+      [
+       "geboorteplaats",
+       "place of birth"
+      ],
+      [
+       "nationaliteit",
+       "nationality"
+      ],
+      [
+       "straat en huisnummer",
+       "street and house number"
+      ],
+      [
+       "postcode en woonplaats",
+       "postcode and town"
+      ],
+      [
+       "telefoonnummer",
+       "phone number"
+      ],
+      [
+       "handtekening",
+       "signature"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>invullen</b> splits: <i>ik vul het formulier in</i>. The day comes first in a date: <b>03-05-1998</b> is 3 May 1998."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Vult u dit formulier in, alstublieft.",
+       "en": "Fill in this form, please."
+      },
+      {
+       "x": "Mag ik uw paspoort zien?",
+       "en": "May I see your passport?"
+      },
+      {
+       "x": "Zet hier uw handtekening.",
+       "en": "Sign here."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>Ik wil reserveren een kamer</i> is wrong. The infinitive goes last: <i>Ik wil een kamer reserveren</i>."
+    }
+   ],
+   "rules": [
+    "I'd like to book a room: Ik wil graag een kamer reserveren.",
+    "in the name of: op naam van",
+    "for two nights, with breakfast: voor twee nachten, met ontbijt",
+    "to fill in: invullen, ik vul het formulier in",
+    "sign here: zet hier uw handtekening"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "de tweepersoonskamer",
+       "en": "double room"
+      },
+      {
+       "x": "de badkamer",
+       "en": "bathroom"
+      },
+      {
+       "x": "de slaapkamer",
+       "en": "bedroom"
+      },
+      {
+       "x": "het ontbijt",
+       "en": "breakfast"
+      },
+      {
+       "x": "het formulier",
+       "en": "form"
+      },
+      {
+       "x": "de handtekening",
+       "en": "signature"
+      },
+      {
+       "x": "de geboortedatum",
+       "en": "date of birth"
+      },
+      {
+       "x": "het paspoort",
+       "en": "passport"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "You come down at ten. Is there breakfast?",
+       "x": "Het ontbijt is van zeven tot half tien.",
+       "options": [
+        "No",
+        "Yes",
+        "Not said"
+       ],
+       "answer": 0,
+       "why": "half tien = half past nine."
+      },
+      {
+       "q": "You booked last week. What do you say at reception?",
+       "options": [
+        "Ik heb een kamer gereserveerd.",
+        "Ik wil graag een kamer reserveren.",
+        "Ik ben vergeten te reserveren."
+       ],
+       "answer": 0,
+       "why": "ik heb gereserveerd = I have booked."
+      },
+      {
+       "q": "For how many people is the room?",
+       "x": "Wij hebben nog een eenpersoonskamer vrij.",
+       "options": [
+        "one",
+        "two",
+        "three"
+       ],
+       "answer": 0,
+       "why": "een persoon = one person."
+      },
+      {
+       "q": "What do you do here?",
+       "x": "Zet hier uw handtekening, alstublieft.",
+       "options": [
+        "pay",
+        "sign",
+        "wait"
+       ],
+       "answer": 1,
+       "why": "de handtekening = signature."
+      },
+      {
+       "q": "The form says geboortedatum. What do you write?",
+       "options": [
+        "3 mei 1998",
+        "Cork, Ierland",
+        "Appelstraat 12"
+       ],
+       "answer": 0,
+       "why": "de geboortedatum = date of birth."
+      },
+      {
+       "q": "What is nice?",
+       "x": "De slaapkamer is klein, maar de badkamer is mooi.",
+       "options": [
+        "the bedroom",
+        "the bathroom",
+        "both"
+       ],
+       "answer": 1,
+       "why": "de badkamer = bathroom."
+      },
+      {
+       "q": "What do they want to see?",
+       "x": "Mag ik uw paspoort zien?",
+       "options": [
+        "your ticket",
+        "your key",
+        "your passport"
+       ],
+       "answer": 2,
+       "why": "het paspoort = passport."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Ik wil graag een kamer ___.",
+       "x": "reserveren",
+       "en": "I'd like to book a room.",
+       "why": "reserveren = to book.",
+       "alts": [
+        "boeken"
+       ]
+      },
+      {
+       "q": "Een kamer voor twee ___, graag.",
+       "x": "nachten",
+       "en": "A room for two nights, please.",
+       "why": "de nacht, de nachten."
+      },
+      {
+       "q": "Hoe laat is het ___?",
+       "x": "ontbijt",
+       "en": "What time is breakfast?",
+       "why": "het ontbijt = breakfast."
+      },
+      {
+       "q": "Vul het formulier ___.",
+       "x": "in",
+       "en": "Fill in the form.",
+       "why": "invullen splits."
+      },
+      {
+       "q": "Mag ik uw ___ zien?",
+       "x": "paspoort",
+       "en": "May I see your passport?",
+       "why": "het paspoort = passport."
+      },
+      {
+       "q": "Ik heb een kamer op ___ van Doyle.",
+       "x": "naam",
+       "en": "I have a room in the name of Doyle.",
+       "why": "op naam van = in the name of."
+      },
+      {
+       "q": "Heeft de kamer een ___?",
+       "x": "badkamer",
+       "en": "Does the room have a bathroom?",
+       "why": "de badkamer = bathroom."
+      },
+      {
+       "q": "Zet hier uw ___.",
+       "x": "handtekening",
+       "en": "Sign here.",
+       "why": "de handtekening = signature."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Type the Dutch",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'd like to book a room.",
+       "x": "Ik wil graag een kamer reserveren.",
+       "why": "reserveren goes last.",
+       "alts": [
+        "Ik wil graag een kamer boeken.",
+        "Ik zou graag een kamer reserveren.",
+        "Ik zou graag een kamer willen reserveren.",
+        "Ik zou graag een kamer boeken.",
+        "Ik wil een kamer reserveren.",
+        "Ik wil een kamer boeken."
+       ]
+      },
+      {
+       "en": "A double room for two nights, please.",
+       "x": "Een tweepersoonskamer voor twee nachten, alstublieft.",
+       "why": "de nacht, de nachten.",
+       "alts": [
+        "Een tweepersoonskamer voor twee nachten, graag.",
+        "Een kamer voor twee personen voor twee nachten, alstublieft."
+       ]
+      },
+      {
+       "en": "I have booked a room.",
+       "x": "Ik heb een kamer gereserveerd.",
+       "why": "No second ge: gereserveerd.",
+       "alts": [
+        "Ik heb een kamer geboekt."
+       ]
+      },
+      {
+       "en": "What time is breakfast?",
+       "x": "Hoe laat is het ontbijt?",
+       "why": "hoe laat = what time.",
+       "alts": [
+        "Om hoe laat is het ontbijt?",
+        "Wanneer is het ontbijt?",
+        "Hoe laat is er ontbijt?"
+       ]
+      },
+      {
+       "en": "What is your date of birth? (polite)",
+       "x": "Wat is uw geboortedatum?",
+       "why": "uw, to u.",
+       "alts": [
+        "Wanneer bent u geboren?"
+       ]
+      },
+      {
+       "en": "I have forgotten my passport.",
+       "x": "Ik ben mijn paspoort vergeten.",
+       "why": "vergeten = forgotten; ben or heb.",
+       "alts": [
+        "Ik heb mijn paspoort vergeten."
+       ]
+      },
+      {
+       "en": "The bathroom is next to the bedroom.",
+       "x": "De badkamer is naast de slaapkamer.",
+       "why": "naast = next to.",
+       "alts": [
+        "De badkamer ligt naast de slaapkamer."
+       ]
+      },
+      {
+       "en": "I have to fill in a form.",
+       "x": "Ik moet een formulier invullen.",
+       "why": "At the end it stays in one piece: invullen."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "We would like a room with breakfast.",
+       "x": "Wij willen graag een kamer met ontbijt.",
+       "chips": [
+        "wij",
+        "willen",
+        "graag",
+        "een",
+        "kamer",
+        "met",
+        "ontbijt"
+       ]
+      },
+      {
+       "en": "Do you still have a room for tomorrow?",
+       "x": "Heeft u nog een kamer voor morgen?",
+       "chips": [
+        "heeft",
+        "u",
+        "nog",
+        "een",
+        "kamer",
+        "voor",
+        "morgen"
+       ]
+      },
+      {
+       "en": "I am phoning to book a room.",
+       "x": "Ik bel om een kamer te reserveren.",
+       "chips": [
+        "ik",
+        "bel",
+        "om",
+        "een",
+        "kamer",
+        "te",
+        "reserveren"
+       ]
+      },
+      {
+       "en": "If it rains, we will take the car.",
+       "x": "Als het regent, nemen we de auto.",
+       "chips": [
+        "als",
+        "het",
+        "regent,",
+        "nemen",
+        "we",
+        "de",
+        "auto"
+       ]
+      },
+      {
+       "en": "There is no lift in the hotel.",
+       "x": "Er is geen lift in het hotel.",
+       "chips": [
+        "er",
+        "is",
+        "geen",
+        "lift",
+        "in",
+        "het",
+        "hotel"
+       ],
+       "alts": [
+        "In het hotel is er geen lift."
+       ]
+      },
+      {
+       "en": "Can you fill in this form?",
+       "x": "Kunt u dit formulier invullen?",
+       "chips": [
+        "kunt",
+        "u",
+        "dit",
+        "formulier",
+        "invullen"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write to a hotel you would like to stay at: your name, what room, how many nights and one question.",
+       "checks": [
+        {
+         "label": "A room",
+         "type": "regex",
+         "pattern": "kamer",
+         "flags": "i"
+        },
+        {
+         "label": "How many nights",
+         "type": "regex",
+         "pattern": "nacht",
+         "flags": "i"
+        },
+        {
+         "label": "A question",
+         "type": "regex",
+         "pattern": "\\?",
+         "flags": "i"
+        }
+       ],
+       "model": "Beste mevrouw, beste meneer, ik wil graag een tweepersoonskamer reserveren voor drie nachten, op naam van Doyle. Hoe laat is het ontbijt? Met vriendelijke groet, Clare Doyle"
       }
      ]
     }
@@ -2075,10 +2702,7 @@
     },
     {
      "x": "Ik heb zin om te zwemmen.",
-     "en": "I feel like swimming.",
-     "alts": [
-      "Ik heb zin om te gaan zwemmen."
-     ]
+     "en": "I feel like swimming."
     }
    ]
   }
@@ -2334,7 +2958,7 @@
     },
     {
      "role": "ask",
-     "en": "Say that if it rains, you will take the bus.",
+     "en": "Say that if it rains, you and a friend will take the bus.",
      "hints": [
       "Als het ...",
       "... gaan we ..."
@@ -2528,35 +3152,34 @@
   },
   {
    "kind": "type",
-   "en": "When we arrive, I will call you.",
-   "x": "Als we aankomen, bel ik je op.",
+   "en": "If it snows, we will take the train.",
+   "x": "Als het sneeuwt, nemen we de trein.",
    "alts": [
-    "Als wij aankomen, bel ik je op.",
-    "Als we aankomen, bel ik je.",
-    "Als wij aankomen, bel ik je.",
-    "Als we aankomen, zal ik je opbellen.",
-    "Als we aankomen, zal ik je bellen.",
-    "Wanneer we aankomen, bel ik je op.",
-    "Wanneer we aankomen, bel ik je."
+    "Als het sneeuwt, nemen wij de trein.",
+    "Als het sneeuwt, gaan we met de trein.",
+    "Als het sneeuwt, gaan wij met de trein.",
+    "We nemen de trein als het sneeuwt.",
+    "Wij nemen de trein als het sneeuwt."
    ],
-   "why": "Aankomen is whole in the clause.",
+   "why": "After als the verb goes last; then the next verb comes first.",
    "lesson": "a1-11-l1"
   },
   {
-   "en": "I have two of them.",
-   "x": "Ik heb er twee.",
+   "en": "She has four of them.",
+   "x": "Zij heeft er vier.",
    "why": "Er = of them.",
    "kind": "type",
-   "lesson": "a1-11-l3"
+   "lesson": "a1-11-l3",
+   "alts": [
+    "Ze heeft er vier."
+   ]
   },
   {
    "kind": "type",
-   "en": "Have you been there yet?",
-   "x": "Ben je er al geweest?",
+   "en": "Has he been there yet?",
+   "x": "Is hij er al geweest?",
    "alts": [
-    "Ben jij er al geweest?",
-    "Ben je daar al geweest?",
-    "Bent u er al geweest?"
+    "Is hij daar al geweest?"
    ],
    "why": "Er stands for the place.",
    "lesson": "a1-11-l3"
@@ -2583,9 +3206,9 @@
   },
   {
    "kind": "gap",
-   "q": "Ik heb geen zin ___ te werken.",
+   "q": "Heb je zin ___ mee te gaan?",
    "x": "om",
-   "en": "I do not feel like working.",
+   "en": "Do you feel like coming along?",
    "why": "Zin hebben om te.",
    "lesson": "a1-11-l2"
   },
@@ -2607,43 +3230,35 @@
   },
   {
    "kind": "order",
-   "en": "If you like, I will come along.",
-   "x": "Als je wilt, ga ik mee.",
+   "en": "If you like, I will help him.",
+   "x": "Als je wilt, help ik hem.",
    "lesson": "a1-11-l1",
    "alts": [
-    "Als je wil, ga ik mee.",
-    "Als je wilt, kom ik mee.",
-    "Als u wilt, ga ik mee."
+    "Ik help hem als je wilt."
    ],
    "chips": [
     "als",
     "je",
     "wilt,",
-    "ga",
+    "help",
     "ik",
-    "mee"
+    "hem"
    ]
   },
   {
    "kind": "order",
-   "en": "I take the phone to call her.",
-   "x": "Ik pak de telefoon om haar op te bellen.",
+   "en": "I take the bus to visit her.",
+   "x": "Ik neem de bus om haar te bezoeken.",
    "lesson": "a1-11-l2",
-   "alts": [
-    "Ik pak de telefoon om haar te bellen.",
-    "Ik neem de telefoon om haar op te bellen.",
-    "Ik neem de telefoon om haar te bellen."
-   ],
    "chips": [
     "ik",
-    "pak",
+    "neem",
     "de",
-    "telefoon",
+    "bus",
     "om",
     "haar",
-    "op",
     "te",
-    "bellen"
+    "bezoeken"
    ]
   },
   {
@@ -2658,6 +3273,52 @@
     "nog",
     "drie"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "The form says woonplaats. What do you write?",
+   "options": [
+    "the town you were born in",
+    "your date of birth",
+    "the town you live in"
+   ],
+   "answer": 2,
+   "why": "wonen = to live.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Ik ___ het formulier in. (invullen)",
+   "en": "I am filling in the form.",
+   "x": "vul",
+   "why": "invullen splits: ik vul ... in.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "type",
+   "en": "A room with breakfast, please.",
+   "x": "Een kamer met ontbijt, alstublieft.",
+   "alts": [
+    "Een kamer met ontbijt, graag.",
+    "Een kamer met ontbijt, alsjeblieft."
+   ],
+   "why": "het ontbijt = breakfast.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "order",
+   "en": "I have a booking in the name of Doyle.",
+   "x": "Ik heb gereserveerd op naam van Doyle.",
+   "chips": [
+    "ik",
+    "heb",
+    "gereserveerd",
+    "op",
+    "naam",
+    "van",
+    "Doyle"
+   ],
+   "lesson": "a1-11-l4"
   }
  ]
 }

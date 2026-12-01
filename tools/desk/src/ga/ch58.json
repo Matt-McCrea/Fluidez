@@ -634,7 +634,9 @@
        "en": "The same to you! (to one person)",
        "x": "Gurab amhlaidh duit!",
        "alts": [
-        "Gurab amhlaidh duitse!"
+        "Gurab amhlaidh duitse!",
+        "Gurab é duit!",
+        "Gurab é duit féin!"
        ],
        "why": "Gurab amhlaidh duit."
       },
@@ -653,7 +655,9 @@
        "alts": [
         "Fan go dtaga mé ar ais.",
         "Fan go dtí go dtiocfaidh mé ar ais.",
-        "Fan go dtí go dtaga mé ar ais."
+        "Fan go dtí go dtaga mé ar ais.",
+        "Fan nó go dtiocfaidh mé ar ais.",
+        "Fan go bhfillfidh mé."
        ],
        "why": "Future or subjunctive after until."
       },
@@ -1261,14 +1265,20 @@
        "x": "Ní maith liom do thrioblóid.",
        "alts": [
         "Ní maith liom bhur dtrioblóid.",
-        "Is oth liom do chás."
+        "Is oth liom do chás.",
+        "Is oth liom do thrioblóid.",
+        "Ní maith liom do bhris."
        ],
        "why": "The set phrase."
       },
       {
        "en": "May his soul be at God's right hand.",
        "x": "Ar dheis Dé go raibh a anam.",
-       "why": "A anam means his soul."
+       "why": "A anam means his soul.",
+       "alts": [
+        "Ar dheis Dé go raibh a anam dílis.",
+        "Go raibh a anam ar dheis Dé."
+       ]
       },
       {
        "en": "I was sad to hear that your father had died. (to a friend)",
@@ -1297,7 +1307,11 @@
        "x": "Is cuimhin liom go maith é.",
        "alts": [
         "Is cuimhin liom é go maith.",
-        "Tá cuimhne mhaith agam air."
+        "Tá cuimhne mhaith agam air.",
+        "Is maith is cuimhin liom é.",
+        "Cuimhním air go maith.",
+        "Cuimhním go maith air.",
+        "Is cuimhneach liom go maith é."
        ],
        "why": "Is cuimhin liom é."
       },
@@ -1317,7 +1331,10 @@
        "alts": [
         "Ní bheidh a leithéid ann arís.",
         "Ní bheidh a leithéid arís ann go deo.",
-        "Ní bheidh a leithéid ann go deo arís."
+        "Ní bheidh a leithéid ann go deo arís.",
+        "Ní bheidh a leithéid ann go brách arís.",
+        "Ní bheidh a macasamhail arís ann.",
+        "Ní fheicfear a leithéid arís."
        ],
        "why": "The like of: a leithéid."
       },
@@ -1931,7 +1948,8 @@
        "x": "Deirtí go dtagadh na mairbh abhaile.",
        "alts": [
         "Deirtí go dtiocfadh na mairbh abhaile.",
-        "Deirtí gur tháinig na mairbh abhaile."
+        "Deirtí gur tháinig na mairbh abhaile.",
+        "Deirtí go mbíodh na mairbh ag teacht abhaile."
        ],
        "why": "Deirtí go, and the past habitual."
       },
@@ -1943,7 +1961,9 @@
         "Ba nós linn fanacht inár suí Oíche Chinn Bhliana.",
         "Ba ghnách linn fanacht inár suí Oíche Chinn Bhliana.",
         "Bhí sé de nós againn fanacht inár suí ar Oíche Chinn Bhliana.",
-        "Bhíodh sé de nós againn fanacht inár suí ar Oíche Chinn Bhliana."
+        "Bhíodh sé de nós againn fanacht inár suí ar Oíche Chinn Bhliana.",
+        "Bhí sé mar nós againn fanacht inár suí Oíche Chinn Bhliana.",
+        "Ba é an nós a bhí againn fanacht inár suí Oíche Chinn Bhliana."
        ],
        "why": "Bhí sé de nós againn + verbal noun."
       },
@@ -1951,7 +1971,8 @@
        "en": "I don't believe in pookas.",
        "x": "Ní chreidim i bpúcaí.",
        "alts": [
-        "Ní chreidim sna púcaí."
+        "Ní chreidim sna púcaí.",
+        "Ní ghéillim do phúcaí."
        ],
        "why": "Creid i, and i puts urú on p."
       },
@@ -1961,7 +1982,9 @@
        "alts": [
         "Leantar den nós sin fós anseo.",
         "Tá an nós sin beo fós anseo.",
-        "Tá an nós sin ann fós anseo."
+        "Tá an nós sin ann fós anseo.",
+        "Coinnítear an nós sin beo anseo fós.",
+        "Tá an nós sin beo anseo i gcónaí."
        ],
        "why": "Leantar de."
       },
@@ -2101,7 +2124,7 @@
          "pattern": "fós|imithe|a thuilleadh|anois|inniu|go fóill"
         }
        ],
-       "model": "Oíche Chinn Bhliana tagann muintir na sráide go léir le chéile. Tá sé de nós againn na doirse go léir a oscailt ag meán oíche, chun an tseanbhliain a ligean amach. Fadó bhuailtí pota leis an doras, agus chreidtí go n-imíodh an t-ocras as an teach. Ansin deir gach duine: “Go mbeirimid beo ar an am seo arís.” Leantar den nós fós, cé go bhfuil na potaí imithe."
+       "model": "Oíche Chinn Bhliana tagann muintir na sráide go léir le chéile. Tá sé de nós againn na doirse go léir a oscailt ag meán oíche, chun an tseanbhliain a ligean amach. Fadó bhuailtí pota leis an doras, agus chreidtí go n-imíodh an t-ocras as an teach. Ansin deir gach duine: “Go mbeirimid beo ar an am seo arís.” Leantar den nós fós, cé go bhfuil na potaí imithe. Tá an nós sin an-sean, agus is maith linn go léir é."
       }
      ]
     }
@@ -3199,7 +3222,11 @@
    "lines": [
     {
      "en": "I am sorry for your trouble.",
-     "x": "Ní maith liom do thrioblóid."
+     "x": "Ní maith liom do thrioblóid.",
+     "alts": [
+      "Is oth liom do thrioblóid.",
+      "Ní maith liom do bhris."
+     ]
     },
     {
      "en": "I was sad to hear that your grandmother had died.",
@@ -3244,7 +3271,10 @@
      "alts": [
       "Ní bheidh a leithéid ann arís.",
       "Ní bheidh a leithéid ann go deo arís.",
-      "Ní bheidh a leithéid arís ann go deo."
+      "Ní bheidh a leithéid arís ann go deo.",
+      "Ní bheidh a leithéid ann go brách arís.",
+      "Ní bheidh a macasamhail arís ann.",
+      "Ní fheicfear a leithéid arís."
      ]
     },
     {
@@ -3782,14 +3812,14 @@
   },
   {
    "kind": "choose",
-   "q": "May her soul be at God's right hand.",
+   "q": "May God have mercy on her.",
    "options": [
-    "Ar dheis Dé go mbeidh a hanam.",
-    "Ar dheis Dé go raibh a hanam.",
-    "Ar dheis Dé go raibh a anam."
+    "Go ndéanfaidh Dia trócaire uirthi.",
+    "Go ndéana Dia trócaire uirthi.",
+    "Go ndéana Dia trócaire air."
    ],
    "answer": 1,
-   "why": "Go raibh, and her soul is a hanam.",
+   "why": "The subjunctive is ndéana, and on her is uirthi.",
    "lesson": "b2-12-l2"
   },
   {
@@ -3818,14 +3848,14 @@
   },
   {
    "kind": "choose",
-   "q": "at Easter",
+   "q": "at Halloween",
    "options": [
-    "um Cáisc",
-    "um an gCáisc",
-    "um Cháisc"
+    "um Samhain",
+    "um tSamhain",
+    "um Shamhain"
    ],
    "answer": 2,
-   "why": "Um puts séimhiú on c.",
+   "why": "Um puts séimhiú on s.",
    "lesson": "b2-12-l3"
   },
   {
@@ -3858,9 +3888,9 @@
   },
   {
    "kind": "gap",
-   "q": "Go ___ sibh bhur saol nua! (mair)",
+   "q": "Go ___ tú do charr nua! (mair)",
    "x": "maire",
-   "en": "May you enjoy your new life!",
+   "en": "May you enjoy your new car!",
    "why": "Slender + e. M takes no urú.",
    "lesson": "b2-12-l1"
   },
@@ -3957,11 +3987,14 @@
   },
   {
    "kind": "fix",
-   "bad": "Go éirí an bóthar leat!",
-   "x": "Go n-éirí an bóthar leat!",
-   "en": "May the journey go well for you!",
+   "bad": "Go éirí leat sa scrúdú!",
+   "x": "Go n-éirí leat sa scrúdú!",
+   "en": "Good luck to you in the exam!",
    "why": "N- before a vowel.",
-   "lesson": "b2-12-l1"
+   "lesson": "b2-12-l1",
+   "alts": [
+    "Go n-éirí go geal leat sa scrúdú!"
+   ]
   },
   {
    "kind": "fix",

@@ -323,70 +323,78 @@
       {
        "q": "Demain, nous ___ visiter le musée. (aller)",
        "x": "allons",
-       "why": "nous allons."
+       "why": "nous allons.",
+       "en": "Tomorrow we are going to visit the museum."
       },
       {
        "q": "Je ___ d'arriver. (venir)",
        "x": "viens",
-       "why": "je viens."
+       "why": "je viens.",
+       "en": "I have just arrived."
       },
       {
        "q": "Il ne ___ pas sortir ce soir. (aller)",
        "x": "va",
-       "why": "il va."
+       "why": "il va.",
+       "en": "He isn't going to go out tonight."
       },
       {
        "q": "Elles ___ d'ouvrir la porte. (venir)",
        "x": "viennent",
-       "why": "ils and elles: viennent."
+       "why": "ils and elles: viennent.",
+       "en": "They have just opened the door. (two women)"
       },
       {
        "q": "Vous ___ inviter Claire ? (aller)",
        "x": "allez",
-       "why": "vous allez."
+       "why": "vous allez.",
+       "en": "Are you going to invite Claire? (polite)"
       },
       {
        "q": "Tu ___ de finir ton travail. (venir)",
        "x": "viens",
-       "why": "tu viens, with s."
+       "why": "tu viens, with s.",
+       "en": "You have just finished your work. (to a friend)"
       },
       {
        "q": "Ils ___ arriver dans deux jours. (aller)",
        "x": "vont",
-       "why": "ils vont."
+       "why": "ils vont.",
+       "en": "They are going to arrive in two days."
       },
       {
        "q": "Nous ___ de partir. (venir)",
        "x": "venons",
-       "why": "nous venons."
+       "why": "nous venons.",
+       "en": "We have just left."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "About to, or just?",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "He is going to arrive.",
+       "q": "When did he arrive?",
+       "x": "Il vient d'arriver.",
        "options": [
-        "Il vient d'arriver.",
-        "Il va arriver.",
-        "Il arrive d'.",
-        "Il vient arriver."
-       ],
-       "answer": 1,
-       "why": "going to = aller + infinitive."
-      },
-      {
-       "q": "She has just left.",
-       "options": [
-        "Elle va partir.",
-        "Elle vient partir.",
-        "Elle vient de partir.",
-        "Elle est de partir."
+        "two days ago",
+        "He is not here yet.",
+        "a moment ago"
        ],
        "answer": 2,
-       "why": "have just = venir de + infinitive."
+       "why": "venir d'arriver = to have just arrived."
+      },
+      {
+       "q": "Is the door open?",
+       "x": "Elle va ouvrir la porte.",
+       "options": [
+        "Yes, since this morning",
+        "Yes, always",
+        "Not yet"
+       ],
+       "answer": 2,
+       "why": "elle va ouvrir = she is going to open."
       },
       {
        "q": "In two days.",
@@ -411,15 +419,15 @@
        "why": "ne and pas go around vais."
       },
       {
-       "q": "I have just arrived.",
+       "q": "What is the answer?",
+       "x": "On va au cinéma ce soir ? Je ne peux pas, je dois travailler.",
        "options": [
-        "Je viens de Leeds.",
-        "Je vais d'arriver.",
-        "Je viens à arriver.",
-        "Je viens d'arriver."
+        "No",
+        "Yes",
+        "Maybe"
        ],
-       "answer": 3,
-       "why": "have just = venir de + infinitive."
+       "answer": 0,
+       "why": "je ne peux pas = I can't."
       },
       {
        "q": "He is going to rest.",
@@ -510,7 +518,40 @@
         "dit,",
         "une",
         "surprise"
+       ],
+       "alts": [
+        "Une surprise, ça te dit ?"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What are you going to do this evening or next week? What have you just done?",
+       "checks": [
+        {
+         "label": "Going to",
+         "type": "regex",
+         "pattern": "\\b(vais|va|allons)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Just done",
+         "type": "regex",
+         "pattern": "viens d(e |['’])",
+         "flags": "i"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "ce soir|semaine|demain|dans |bient[ôo]t",
+         "flags": "i"
+        }
+       ],
+       "model": "Ce soir, je vais faire la cuisine. La semaine prochaine, je vais visiter un musée. Je viens de finir mon travail."
       }
      ]
     }
@@ -840,7 +881,8 @@
        "alts": [
         "en"
        ],
-       "why": "en hiver."
+       "why": "en hiver.",
+       "en": "In winter it snows."
       },
       {
        "q": "___ printemps, il fait beau.",
@@ -848,22 +890,26 @@
        "alts": [
         "au"
        ],
-       "why": "au printemps."
+       "why": "au printemps.",
+       "en": "In spring the weather is fine."
       },
       {
        "q": "Il ___ froid ce matin. (the weather)",
        "x": "fait",
-       "why": "il fait froid."
+       "why": "il fait froid.",
+       "en": "It's cold this morning."
       },
       {
        "q": "Nous ___ nos manteaux. (mettre)",
        "x": "mettons",
-       "why": "nous mettons."
+       "why": "nous mettons.",
+       "en": "We are putting on our coats."
       },
       {
        "q": "Je ___ mon manteau. (mettre)",
        "x": "mets",
-       "why": "je mets, with s."
+       "why": "je mets, with s.",
+       "en": "I'm putting on my coat."
       },
       {
        "q": "Il ___ du vent.",
@@ -871,23 +917,26 @@
        "why": "il y a du vent. Il fait du vent is also said.",
        "alts": [
         "fait"
-       ]
+       ],
+       "en": "It's windy."
       },
       {
-       "q": "Le ___ mai, il fait beau. (first)",
+       "q": "Le ___ mai, il fait beau.",
        "x": "premier",
-       "why": "the first of the month is premier."
+       "why": "the first of the month is premier.",
+       "en": "On the first of May the weather is fine."
       },
       {
        "q": "En novembre, il ___ beaucoup. (rain)",
        "x": "pleut",
-       "why": "il pleut."
+       "why": "il pleut.",
+       "en": "In November it rains a lot."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Which one is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "It is cold. (the weather)",
@@ -923,37 +972,37 @@
        "why": "A date is le + number + month."
       },
       {
-       "q": "In summer.",
+       "q": "What is the weather like?",
+       "x": "Il neige, je mets mon manteau.",
        "options": [
-        "Au été",
-        "Dans été",
-        "En été",
-        "En l'été"
-       ],
-       "answer": 2,
-       "why": "in summer = en été."
-      },
-      {
-       "q": "The first of May.",
-       "options": [
-        "Le un mai",
-        "Le une mai",
-        "Un mai",
-        "Le premier mai"
-       ],
-       "answer": 3,
-       "why": "the first = le premier."
-      },
-      {
-       "q": "He puts on his shoes.",
-       "options": [
-        "Il met ses chaussures.",
-        "Il mets ses chaussures.",
-        "Il mette ses chaussures.",
-        "Il met son chaussures."
+        "It is snowing.",
+        "It is raining.",
+        "It is sunny."
        ],
        "answer": 0,
-       "why": "mettre: il met, and shoes are plural, so ses."
+       "why": "il neige = it is snowing."
+      },
+      {
+       "q": "What is winter like there?",
+       "x": "En hiver, il fait froid, mais il y a du soleil.",
+       "options": [
+        "cold and sunny",
+        "cold and windy",
+        "warm and sunny"
+       ],
+       "answer": 0,
+       "why": "du soleil = sun."
+      },
+      {
+       "q": "When is the party?",
+       "x": "La fête est le premier juillet.",
+       "options": [
+        "1 June",
+        "1 July",
+        "11 July"
+       ],
+       "answer": 1,
+       "why": "le premier juillet = the first of July."
       }
      ]
     },
@@ -984,6 +1033,36 @@
       {
        "x": "au printemps",
        "en": "in spring"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What is the weather like today? What is winter like where you live? What is the date?",
+       "checks": [
+        {
+         "label": "The weather",
+         "type": "regex",
+         "pattern": "il (pleut|neige|fait|y a)",
+         "flags": "i"
+        },
+        {
+         "label": "A season",
+         "type": "regex",
+         "pattern": "hiver|[ée]t[ée]|printemps|automne",
+         "flags": "i"
+        },
+        {
+         "label": "The date",
+         "type": "regex",
+         "pattern": "\\b(le|\\d+) ?\\S* (janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[ûu]t|septembre|octobre|novembre|d[ée]cembre)",
+         "flags": "i"
+        }
+       ],
+       "model": "Aujourd'hui, il fait beau. En hiver, il pleut beaucoup. C'est le deux mars."
       }
      ]
     }
@@ -1293,48 +1372,56 @@
       {
        "q": "Je veux parl___.",
        "x": "er",
-       "why": "After another verb: infinitive."
+       "why": "After another verb: infinitive.",
+       "en": "I want to speak."
       },
       {
        "q": "Vous parl___ français ?",
        "x": "ez",
-       "why": "vous: -ez."
+       "why": "vous: -ez.",
+       "en": "Do you speak French? (polite)"
       },
       {
        "q": "Le magasin est ferm___.",
        "x": "é",
-       "why": "fermé = closed."
+       "why": "fermé = closed.",
+       "en": "The shop is closed."
       },
       {
        "q": "Nous allons march___ ensemble.",
        "x": "er",
-       "why": "After aller: infinitive."
+       "why": "After aller: infinitive.",
+       "en": "We are going to walk together."
       },
       {
        "q": "Vous all___ au musée ?",
        "x": "ez",
-       "why": "vous: -ez."
+       "why": "vous: -ez.",
+       "en": "Are you going to the museum? (polite)"
       },
       {
        "q": "Elle est fatigu___.",
        "x": "ée",
-       "why": "fatiguée = tired, for a woman."
+       "why": "fatiguée = tired, for a woman.",
+       "en": "She is tired."
       },
       {
        "q": "Tu vas écout___ la musique.",
        "x": "er",
-       "why": "After aller: infinitive."
+       "why": "After aller: infinitive.",
+       "en": "You are going to listen to the music. (to a friend)"
       },
       {
        "q": "Je préf___ le thé.",
        "x": "ère",
-       "why": "préférer: je préfère."
+       "why": "préférer: je préfère.",
+       "en": "I prefer tea."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Which spelling?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I buy.",
@@ -1348,15 +1435,15 @@
        "why": "acheter: j'achète, with è."
       },
       {
-       "q": "We buy.",
+       "q": "What do we prefer?",
+       "x": "Le fleuve est beau, mais nous préférons la forêt.",
        "options": [
-        "Nous achètons",
-        "Nous achetons",
-        "Nous achétons",
-        "Nous achêtons"
+        "the river",
+        "the forest",
+        "the road"
        ],
        "answer": 1,
-       "why": "nous achetons: no accent."
+       "why": "préférer = to prefer."
       },
       {
        "q": "I call.",
@@ -1370,26 +1457,26 @@
        "why": "appeler: j'appelle, with ll."
       },
       {
-       "q": "He prefers.",
+       "q": "Does she have the map now?",
+       "x": "J'espère acheter une carte samedi, dit Nina.",
        "options": [
-        "Il préfére",
-        "Il prefère",
-        "Il préfèr",
-        "Il préfère"
-       ],
-       "answer": 3,
-       "why": "préférer: é, then è."
-      },
-      {
-       "q": "The forest.",
-       "options": [
-        "La forêt",
-        "La foret",
-        "La forét",
-        "La forèt"
+        "Not yet",
+        "Yes",
+        "She has two."
        ],
        "answer": 0,
-       "why": "forêt has ê."
+       "why": "j'espère = I hope; acheter = to buy."
+      },
+      {
+       "q": "What are the pupils going to do?",
+       "x": "Les élèves vont fermer les fenêtres.",
+       "options": [
+        "open the windows",
+        "clean the windows",
+        "close the windows"
+       ],
+       "answer": 2,
+       "why": "fermer = to close."
       },
       {
        "q": "The shop is closed.",
@@ -1467,6 +1554,36 @@
         "est",
         "fermée"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write something you prefer, something you buy every week and something you hope.",
+       "checks": [
+        {
+         "label": "Prefer",
+         "type": "regex",
+         "pattern": "pr[ée]f[èée]re",
+         "flags": "i"
+        },
+        {
+         "label": "Buy",
+         "type": "regex",
+         "pattern": "ach[èe]te",
+         "flags": "i"
+        },
+        {
+         "label": "Hope",
+         "type": "regex",
+         "pattern": "esp[èée]re",
+         "flags": "i"
+        }
+       ],
+       "model": "Je préfère le thé. J'achète du pain tous les samedis. J'espère visiter Lyon bientôt."
       }
      ]
     }
@@ -2268,10 +2385,11 @@
   },
   {
    "kind": "gap",
-   "q": "Elle ___ de partir. (she has just left)",
+   "q": "Elle ___ de partir.",
    "x": "vient",
    "why": "venir de: elle vient de.",
-   "lesson": "a1-08-l1"
+   "lesson": "a1-08-l1",
+   "en": "She has just left."
   },
   {
    "kind": "choose",
@@ -2311,40 +2429,42 @@
   },
   {
    "kind": "gap",
-   "q": "Il ___ froid en hiver. (the weather)",
+   "q": "Il ___ chaud en été. (the weather)",
    "x": "fait",
-   "why": "il fait froid.",
-   "lesson": "a1-08-l2"
+   "why": "il fait chaud.",
+   "lesson": "a1-08-l2",
+   "en": "It's hot in summer."
   },
   {
    "kind": "choose",
-   "q": "In spring.",
+   "q": "In winter.",
    "options": [
-    "En printemps",
-    "Dans printemps",
-    "À printemps",
-    "Au printemps"
+    "En hiver",
+    "Dans hiver",
+    "À hiver",
+    "Au hiver"
    ],
-   "answer": 3,
-   "why": "au printemps.",
+   "answer": 0,
+   "why": "En été, en automne, en hiver; but au printemps.",
    "lesson": "a1-08-l2"
   },
   {
    "kind": "type",
-   "en": "The second of March.",
-   "x": "Le deux mars.",
+   "en": "The fifth of June.",
+   "x": "Le cinq juin.",
    "alts": [
-    "Le 2 mars."
+    "Le 5 juin."
    ],
    "why": "le + number + month.",
    "lesson": "a1-08-l2"
   },
   {
    "kind": "gap",
-   "q": "Je ___ mon manteau. (mettre)",
+   "q": "Je ___ ma veste. (mettre)",
    "x": "mets",
    "why": "je mets.",
-   "lesson": "a1-08-l2"
+   "lesson": "a1-08-l2",
+   "en": "I'm putting on my jacket."
   },
   {
    "kind": "choose",
@@ -2361,29 +2481,30 @@
   },
   {
    "kind": "type",
-   "en": "We buy a map.",
-   "x": "Nous achetons une carte.",
+   "en": "We buy an umbrella.",
+   "x": "Nous achetons un parapluie.",
    "alts": [
-    "On achète une carte."
+    "On achète un parapluie."
    ],
    "why": "nous keeps the plain e.",
    "lesson": "a1-08-l3"
   },
   {
    "kind": "gap",
-   "q": "Vous all___ au musée ?",
+   "q": "Vous all___ à la gare ?",
    "x": "ez",
    "why": "vous: -ez.",
-   "lesson": "a1-08-l3"
+   "lesson": "a1-08-l3",
+   "en": "Are you going to the station? (polite)"
   },
   {
    "kind": "choose",
-   "q": "The shop is closed.",
+   "q": "The museum is closed.",
    "options": [
-    "Le magasin est fermer.",
-    "Le magasin est fermez.",
-    "Le magasin est fermée.",
-    "Le magasin est fermé."
+    "Le musée est fermer.",
+    "Le musée est fermez.",
+    "Le musée est fermée.",
+    "Le musée est fermé."
    ],
    "answer": 3,
    "why": "a description of a masculine noun takes -é.",
@@ -2401,6 +2522,9 @@
     "Samia",
     "ce",
     "soir"
+   ],
+   "alts": [
+    "Ce soir je vais appeler Samia."
    ]
   },
   {
@@ -2412,12 +2536,12 @@
   },
   {
    "kind": "choose",
-   "q": "In two days.",
+   "q": "In three weeks.",
    "options": [
-    "Pendant deux jours.",
-    "Dans deux jours.",
-    "Dans le deux jours.",
-    "À deux jours."
+    "Pendant trois semaines.",
+    "Dans trois semaines.",
+    "Dans les trois semaines.",
+    "À trois semaines."
    ],
    "answer": 1,
    "why": "dans + a length of time = in that much time.",
@@ -2425,10 +2549,11 @@
   },
   {
    "kind": "gap",
-   "q": "Le ___ mai, il va faire beau. (first)",
+   "q": "Le ___ mai, il va faire beau.",
    "x": "premier",
    "why": "the first of the month is premier.",
-   "lesson": "a1-08-l2"
+   "lesson": "a1-08-l2",
+   "en": "On the first of May the weather is going to be fine."
   }
  ]
 }

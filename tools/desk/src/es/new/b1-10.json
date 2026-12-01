@@ -1,0 +1,650 @@
+{
+ "canDo": [
+  "rent a flat: the advert, the conditions and what needs repairing"
+ ],
+ "lessons": [
+  {
+   "after": "gn-describir-lugar-b1",
+   "lesson": {
+    "id": "nw-arriendo-b1",
+    "title": "Renting a flat",
+    "te": "Arrendar un apartamento",
+    "canDo": "read an advert, ask about the conditions, report what is damaged and say what you need",
+    "intro": "How to ask about a flat, understand the conditions and say what needs repairing.",
+    "words": [
+     {
+      "x": "el anuncio",
+      "en": "the advert"
+     },
+     {
+      "x": "el dueño / la dueña",
+      "en": "the owner, the landlord, the landlady"
+     },
+     {
+      "x": "el inquilino / la inquilina",
+      "en": "the tenant"
+     },
+     {
+      "x": "la inmobiliaria",
+      "en": "the estate agency"
+     },
+     {
+      "x": "el contrato de arrendamiento",
+      "en": "the rental contract"
+     },
+     {
+      "x": "el fiador",
+      "en": "the guarantor"
+     },
+     {
+      "x": "el depósito",
+      "en": "the deposit"
+     },
+     {
+      "x": "la administración",
+      "en": "the service charge (in a block of flats)"
+     },
+     {
+      "x": "el estrato",
+      "en": "the official band, 1 to 6, that decides what you pay for utilities (Colombia)"
+     },
+     {
+      "x": "incluido",
+      "en": "included"
+     },
+     {
+      "x": "disponible",
+      "en": "available"
+     },
+     {
+      "x": "por adelantado",
+      "en": "in advance"
+     },
+     {
+      "x": "compartir",
+      "en": "to share"
+     },
+     {
+      "x": "el compañero de apartamento",
+      "en": "the flatmate"
+     },
+     {
+      "x": "mudarse",
+      "en": "to move (house)"
+     },
+     {
+      "x": "el trasteo",
+      "en": "the move, the removal (Colombia)"
+     },
+     {
+      "x": "el barrio",
+      "en": "the neighbourhood"
+     },
+     {
+      "x": "amplio",
+      "en": "spacious"
+     },
+     {
+      "x": "luminoso",
+      "en": "full of light"
+     },
+     {
+      "x": "ruidoso",
+      "en": "noisy"
+     },
+     {
+      "x": "la gotera",
+      "en": "the leak (in a ceiling)"
+     },
+     {
+      "x": "la humedad",
+      "en": "the damp"
+     },
+     {
+      "x": "el daño",
+      "en": "the damage"
+     },
+     {
+      "x": "dañarse",
+      "en": "to break, to stop working"
+     },
+     {
+      "x": "el plomero",
+      "en": "the plumber (Colombia)"
+     },
+     {
+      "x": "arreglar",
+      "en": "to repair"
+     },
+     {
+      "x": "entregar las llaves",
+      "en": "to hand over the keys"
+     },
+     {
+      "x": "las mascotas",
+      "en": "pets"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Reading an advert"
+     },
+     {
+      "t": "p",
+      "html": "Adverts leave words out. <i>Se arrienda apto, 2 hab., piso 3, sin fiador</i>: Flat to let, two bedrooms, third floor, no guarantor needed. Apto is <i>apartamento</i>, hab. is <i>habitaciones</i>."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Se arrienda</i>: To let",
+       "<i>Servicios incluidos</i>: Utilities included",
+       "<i>Disponible desde el primero de marzo</i>: Available from the first of March",
+       "<i>No se aceptan mascotas</i>: No pets"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Asking about it"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>¿Todavía está disponible?</i>: Is it still available?",
+       "<i>¿Los servicios están incluidos?</i>: Are the utilities included?",
+       "<i>¿Cuánto es la administración?</i>: How much is the service charge?",
+       "<i>¿Piden fiador?</i>: Do you ask for a guarantor?",
+       "<i>¿Cuánto hay que pagar por adelantado?</i>: How much has to be paid in advance?",
+       "<i>¿Se puede tener mascotas?</i>: Are pets allowed?",
+       "<i>¿Cuándo podría verlo?</i>: When could I see it?"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What you want and need"
+     },
+     {
+      "t": "p",
+      "html": "After <b>busco</b> and <b>necesito</b>, a flat you don't know yet takes the subjunctive: <i>que tenga, que sea, que quede</i>."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Busco un apartamento que tenga balcón</i>: I'm looking for a flat that has a balcony",
+       "<i>Necesito uno que quede cerca del metro</i>: I need one that is near the metro",
+       "<i>Quiero un barrio que no sea ruidoso</i>: I want a neighbourhood that isn't noisy"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Something is wrong"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Hay una gotera en el baño</i>: There's a leak in the bathroom",
+       "<i>Hay humedad en la pared</i>: There's damp on the wall",
+       "<i>Se dañó la nevera</i>: The fridge has broken down",
+       "<i>¿Cuándo pueden mandar al plomero?</i>: When can you send the plumber?",
+       "<i>Quisiera que lo arreglaran esta semana</i>: I'd like it repaired this week"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "On the phone with the owner"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Nadia: Buenas tardes. Llamo por el apartamento de Laureles. ¿Todavía está disponible?",
+        "en": "Nadia: Good afternoon. I'm calling about the flat in Laureles. Is it still available?"
+       },
+       {
+        "x": "Dueño: Sí, señora. Tiene dos habitaciones y es muy luminoso.",
+        "en": "Owner: Yes, madam. It has two bedrooms and it's full of light."
+       },
+       {
+        "x": "Nadia: ¿Los servicios están incluidos?",
+        "en": "Nadia: Are the utilities included?"
+       },
+       {
+        "x": "Dueño: La administración sí; la luz y el agua, no. Es estrato cuatro.",
+        "en": "Owner: The service charge is; electricity and water aren't. It's band four."
+       },
+       {
+        "x": "Nadia: ¿Y piden fiador? Es que llevo poco tiempo en el país.",
+        "en": "Nadia: And do you ask for a guarantor? I haven't been in the country long, you see."
+       },
+       {
+        "x": "Dueño: Sin fiador, son dos meses de depósito por adelantado.",
+        "en": "Owner: Without a guarantor, it's two months' deposit in advance."
+       },
+       {
+        "x": "Nadia: Entiendo. Tengo un gato. ¿Se aceptan mascotas?",
+        "en": "Nadia: I see. I have a cat. Are pets accepted?"
+       },
+       {
+        "x": "Dueño: Un gato, sí. ¿Quiere verlo el sábado a las diez?",
+        "en": "Owner: A cat, yes. Do you want to see it on Saturday at ten?"
+       },
+       {
+        "x": "Nadia: El sábado me queda perfecto. Muchas gracias.",
+        "en": "Nadia: Saturday is perfect for me. Thank you very much."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Busco un apartamento que tiene balcón</i> is wrong when you haven't found it yet: <i>que tenga balcón</i>.",
+       "<i>Mover</i> is to move a thing. To move house is <i>mudarse</i>: <i>Me mudo en mayo.</i>",
+       "<i>arrendar</i> is Colombian. Elsewhere it's <i>alquilar</i>, and the rent is <i>el alquiler</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Busco un apartamento que no sea muy caro.",
+        "en": "I'm looking for a flat that isn't very expensive."
+       },
+       {
+        "x": "El dueño pide dos meses por adelantado.",
+        "en": "The owner asks for two months in advance."
+       },
+       {
+        "x": "Comparto apartamento con dos estudiantes.",
+        "en": "I share a flat with two students."
+       },
+       {
+        "x": "Nos mudamos el sábado y todavía no hemos empacado.",
+        "en": "We're moving on Saturday and we haven't packed yet."
+       },
+       {
+        "x": "Se dañó la ducha y llamé al plomero.",
+        "en": "The shower broke and I called the plumber."
+       },
+       {
+        "x": "El apartamento es amplio, pero hay humedad en la cocina.",
+        "en": "The flat is spacious, but there's damp in the kitchen."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "I'm looking for a flat that has a balcony: Busco un apartamento que tenga balcón.",
+     "Is it still available?: ¿Todavía está disponible?",
+     "Are the utilities included?: ¿Los servicios están incluidos?",
+     "The shower has broken: Se dañó la ducha."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What does this mean?",
+        "options": [
+         "You pay for water and light apart",
+         "Water and light are in the price",
+         "There is no water or light yet"
+        ],
+        "answer": 1,
+        "x": "Servicios incluidos.",
+        "why": "Los servicios = the utilities."
+       },
+       {
+        "q": "What does the owner want?",
+        "options": [
+         "Two months' rent",
+         "A tenant without pets",
+         "Someone who answers for you"
+        ],
+        "answer": 2,
+        "x": "El dueño pide fiador.",
+        "why": "El fiador = the guarantor."
+       },
+       {
+        "q": "What are they doing at the end of the month?",
+        "options": [
+         "Moving house",
+         "Paying the rent",
+         "Having visitors"
+        ],
+        "answer": 0,
+        "x": "Nos mudamos a fin de mes.",
+        "why": "Mudarse = to move house."
+       },
+       {
+        "q": "What's wrong with the bedroom?",
+        "options": [
+         "It is noisy",
+         "Water comes in",
+         "The light is broken"
+        ],
+        "answer": 1,
+        "x": "Hay una gotera en el techo del cuarto.",
+        "why": "La gotera = the leak."
+       },
+       {
+        "q": "When can you move in?",
+        "options": [
+         "Until the first of May",
+         "Before the first of May",
+         "From the first of May on"
+        ],
+        "answer": 2,
+        "x": "Está disponible desde el primero de mayo.",
+        "why": "Disponible = available."
+       },
+       {
+        "q": "Who does he live with?",
+        "options": [
+         "Another tenant",
+         "The owner",
+         "His sister"
+        ],
+        "answer": 0,
+        "x": "Comparto apartamento con una inquilina muy ordenada.",
+        "why": "La inquilina = the tenant."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "el dueño",
+        "en": "the owner"
+       },
+       {
+        "x": "el inquilino",
+        "en": "the tenant"
+       },
+       {
+        "x": "el fiador",
+        "en": "the guarantor"
+       },
+       {
+        "x": "la gotera",
+        "en": "the leak"
+       },
+       {
+        "x": "el plomero",
+        "en": "the plumber"
+       },
+       {
+        "x": "la humedad",
+        "en": "the damp"
+       },
+       {
+        "x": "mudarse",
+        "en": "to move house"
+       },
+       {
+        "x": "disponible",
+        "en": "available"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "Is it still available?",
+        "x": "¿Todavía está disponible?",
+        "alts": [
+         "¿Está disponible todavía?",
+         "¿Aún está disponible?",
+         "¿Sigue disponible?",
+         "¿Todavía está libre?",
+         "¿Está disponible aún?",
+         "¿Todavía sigue disponible?"
+        ]
+       },
+       {
+        "en": "Are the utilities included?",
+        "x": "¿Los servicios están incluidos?",
+        "alts": [
+         "¿Están incluidos los servicios?",
+         "¿Incluye los servicios?",
+         "¿Incluye servicios?",
+         "¿Los servicios van incluidos?",
+         "¿Los servicios vienen incluidos?",
+         "¿El arriendo incluye los servicios?"
+        ]
+       },
+       {
+        "en": "I'm looking for a flat that has a balcony.",
+        "x": "Busco un apartamento que tenga balcón.",
+        "alts": [
+         "Estoy buscando un apartamento que tenga balcón.",
+         "Busco apartamento que tenga balcón.",
+         "Estoy buscando apartamento que tenga balcón.",
+         "Busco un apartamento que tenga un balcón."
+        ]
+       },
+       {
+        "en": "The fridge has broken down.",
+        "x": "Se dañó la nevera.",
+        "alts": [
+         "La nevera se dañó.",
+         "Se ha dañado la nevera.",
+         "La nevera se ha dañado.",
+         "Se me dañó la nevera.",
+         "La nevera no funciona.",
+         "La nevera está dañada.",
+         "Se averió la nevera."
+        ]
+       },
+       {
+        "en": "We're moving on Saturday.",
+        "x": "Nos mudamos el sábado.",
+        "alts": [
+         "El sábado nos mudamos.",
+         "Nos vamos a mudar el sábado.",
+         "El sábado nos vamos a mudar.",
+         "Nos trasteamos el sábado.",
+         "El sábado nos trasteamos.",
+         "Nos mudaremos el sábado.",
+         "Vamos a mudarnos el sábado."
+        ]
+       },
+       {
+        "en": "When could I see it? (the flat)",
+        "x": "¿Cuándo podría verlo?",
+        "alts": [
+         "¿Cuándo lo podría ver?",
+         "¿Cuándo puedo verlo?",
+         "¿Cuándo lo puedo ver?",
+         "¿Cuándo se puede ver?",
+         "¿Cuándo podría ver el apartamento?",
+         "¿Cuándo puedo ver el apartamento?"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "The owner asks for two months in advance.",
+        "x": "El dueño pide dos meses por adelantado.",
+        "chips": [
+         "el",
+         "dueño",
+         "pide",
+         "dos",
+         "meses",
+         "por",
+         "adelantado"
+        ]
+       },
+       {
+        "en": "I need one that is near the metro.",
+        "x": "Necesito uno que quede cerca del metro.",
+        "chips": [
+         "necesito",
+         "uno",
+         "que",
+         "quede",
+         "cerca",
+         "del",
+         "metro"
+        ]
+       },
+       {
+        "en": "When can you send the plumber?",
+        "x": "¿Cuándo pueden mandar al plomero?",
+        "chips": [
+         "cuándo",
+         "pueden",
+         "mandar",
+         "al",
+         "plomero"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You phone about a flat. Say what kind of flat you are looking for (two things, with que + subjunctive), ask three questions about the conditions, and say when you would like to see it.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "que tenga",
+           "que sea",
+           "que quede",
+           "que esté",
+           "que no",
+           "que haya",
+           "que acepte"
+          ],
+          "label": "what you're looking for: que tenga, que sea, que quede"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "¿"
+          ],
+          "label": "questions about the conditions"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "servicios",
+           "fiador",
+           "depósito",
+           "administración",
+           "arriendo",
+           "incluid",
+           "adelantado",
+           "cuánto"
+          ],
+          "label": "money, utilities or a guarantor"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "verlo",
+           "ver",
+           "visitar"
+          ],
+          "label": "when you'd like to see it"
+         }
+        ],
+        "model": "Buenos días. Busco un apartamento que tenga dos cuartos y que quede cerca del centro. ¿Los servicios están incluidos? ¿Piden fiador? ¿Cuánto hay que pagar por adelantado? Me gustaría verlo el jueves por la tarde."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "\"I'm looking for a flat that isn't noisy\": which one?",
+        "options": [
+         "Busco un apartamento que no es ruidoso.",
+         "Busco un apartamento que no sea ruidoso.",
+         "Busco un apartamento que no fue ruidoso."
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Water is coming through the ceiling. What do you say?",
+        "options": [
+         "Hay una mascota en el techo.",
+         "Hay un depósito en el techo.",
+         "Hay una gotera en el techo."
+        ],
+        "answer": 2
+       },
+       {
+        "q": "\"I'm moving in June\" (to a new home): which one?",
+        "options": [
+         "Me mudo en junio.",
+         "Me muevo en junio.",
+         "Muevo en junio."
+        ],
+        "answer": 0
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "Who can't live there?",
+     "options": [
+      "Students",
+      "Smokers",
+      "People with a dog"
+     ],
+     "answer": 2,
+     "x": "No se aceptan mascotas."
+    },
+    {
+     "kind": "choose",
+     "q": "You don't know if you pay the water on top of the rent. What do you ask?",
+     "options": [
+      "¿Los servicios están incluidos?",
+      "¿Se puede compartir?",
+      "¿Todavía está disponible?"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "type",
+     "en": "There's damp in the kitchen.",
+     "x": "Hay humedad en la cocina.",
+     "alts": [
+      "En la cocina hay humedad.",
+      "La cocina tiene humedad.",
+      "La cocina está húmeda."
+     ]
+    }
+   ]
+  }
+ ]
+}

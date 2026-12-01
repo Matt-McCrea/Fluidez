@@ -5,7 +5,7 @@
  * letters with their four shapes, the words) and then a Hadi round of its own
  * kinds, mixed with earlier letters one in four. Eight of ten right passes the
  * lesson. The exit test is forty items over every kind: 32 right opens the
- * board and sets the start band (38 or more starts at A2).
+ * board (it says nothing of the level).
  *
  * Round kinds: sound, hear, shape, vowel, read, build (letter tiles), and
  * article (lesson 10: is the l said?). Every letter, letter-and-position,
@@ -461,7 +461,7 @@ window.ARHuruf = (function () {
   function examIntro() {
     var w = wrapEl();
     w.appendChild(top('Letters test', function () { nav.back(); }));
-    w.appendChild(el('p', 'arc-sub', '40 questions over every kind: sounds, shapes, vowels, reading and spelling. Get 32 right and the word and grammar games open. 38 or more starts you at A2.'));
+    w.appendChild(el('p', 'arc-sub', '40 questions over every kind: sounds, shapes, vowels, reading and spelling. Get 32 right and the word and grammar games open.'));
     var row = el('div', 'arc-modes');
     var b = el('button', 'arc-mode on');
     b.type = 'button';
@@ -487,10 +487,10 @@ window.ARHuruf = (function () {
         if (r.right >= EXAM_PASS) {
           s.exam.passed = true; delete s.exam.by;
           lessons().forEach(function (l) { s.passed[l.n] = true; });
-          window.Profile.set(r.right >= EXAM_A2 ? 'A2' : 'A1');
+          if (!window.Profile.placed()) window.Profile.set('A1');          // reading the letters says nothing of the level
           window.Profile.markPlaced();
           save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open, starting at ' + window.Profile.current() + '.'));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open.'));
           box.appendChild(button('arc-btn on', 'Open the word and grammar games →', function () { nav.board(); }));
         } else {
           save();

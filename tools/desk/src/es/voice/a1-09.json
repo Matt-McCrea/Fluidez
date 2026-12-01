@@ -234,8 +234,12 @@
     "help": "Put the English into Spanish.",
     "items": [
      {
-      "en": "What's your address? (polite)",
-      "x": "¿Cuál es su dirección?"
+      "en": "What's your email? (polite)",
+      "x": "¿Cuál es su correo?",
+      "alts": [
+       "¿Cuál es su correo electrónico?",
+       "¿Cuál es su email?"
+      ]
      },
      {
       "en": "What is a cédula?",
@@ -869,7 +873,7 @@
      "<b>es de color</b>…: <i>Es de color café</i>, It's brown.",
      "<b>es de</b> + material: <i>Es de madera</i>, It's made of wood. <i>Es de vidrio, de plástico</i>, It's made of glass, plastic.",
      "<b>está</b>, how it is now: <i>El tomate está maduro</i>, The tomato is ripe.",
-     "<b>cuesta</b>: <i>Cuesta cien euros</i>, It costs a hundred euros.",
+     "<b>cuesta</b>: <i>Cuesta cien mil pesos</i>, It costs a hundred thousand pesos.",
      "<b>funciona</b>: <i>Es vieja, pero funciona</i>, It's old, but it works."
     ]
    },
@@ -906,7 +910,7 @@
    {
     "t": "model",
     "title": "El tomate",
-    "html": "El tomate es rojo. Es redondo y bastante grande. En mi supermercado 1 kg cuesta 2 euros. Es un ingrediente muy común en la cocina española."
+    "html": "El tomate es rojo. Es redondo y bastante grande. En mi supermercado un kilo cuesta cinco mil pesos. Es un ingrediente muy común en la cocina colombiana."
    },
    {
     "t": "h",
@@ -924,8 +928,8 @@
       "en": "There's a new book on the shelf."
      },
      {
-      "x": "Este teléfono es pequeño y cuesta cien euros.",
-      "en": "This phone is small and costs a hundred euros."
+      "x": "Este teléfono es pequeño y cuesta cien mil pesos.",
+      "en": "This phone is small and costs a hundred thousand pesos."
      }
     ]
    }

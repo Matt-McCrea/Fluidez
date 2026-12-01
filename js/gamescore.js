@@ -92,8 +92,8 @@ window.GameScore = (function () {
     var pts = baseValue(item) * speed * cf * (result === 'near' ? 0.5 : 1);
     var tags = [];
     if (cf > 1.05) tags.push('×' + cf.toFixed(1));
-    if (speed > 1.3) tags.push('rápido');
-    if (result === 'near') tags.push('casi');
+    if (speed > 1.3) tags.push(window.Round ? 'fast' : 'rápido');
+    if (result === 'near') tags.push(window.Round ? 'almost' : 'casi');
     return { points: Math.round(pts), tags: tags, speed: speed, combo: cf };
   }
 

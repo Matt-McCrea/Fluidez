@@ -90,7 +90,7 @@ window.ARConvo = (function () {
   /* How to name the learner's part: a role that starts with "You" (e.g. "You (a man)") is just "you". */
   function isYou(c) { return /^you\b/i.test(role(c, c.you)); }
   function bracket(c) { var m = /\([^)]*\)/.exec(role(c, c.you)); return m ? ' ' + m[0] : ''; }
-  function youPhrase(c) { return isYou(c) ? 'you' + bracket(c) : 'you are the ' + role(c, c.you); }
+  function youPhrase(c) { return isYou(c) ? (bracket(c) ? 'you are ' + bracket(c).replace(/[()]/g, '').trim() : '') : 'you are the ' + role(c, c.you); }
   function other(who) { return who === 'a' ? 'b' : 'a'; }
 
   // ---- the practise items ---------------------------------------------------------------------------
@@ -105,8 +105,8 @@ window.ARConvo = (function () {
   }
   /* Wrong lines: other lines of this conversation first, then others' lines, deduped on the sound, the
    * script and the English. Null when there are fewer than three. */
-  function wrongLines(c, line, v, rng) {
-    var own = c.lines.slice();
+  function wrongLines(c, line, v, rng, ctx) {
+    var own = c.lines.filter(function (l) { return (ctx || []).indexOf(l) === -1; });       // never the line just said to the learner
     var rest = [];                             // never from a harder dialogue
     all().forEach(function (o) { if (o.id !== c.id && (o.b || 'A1') <= (c.b || 'A1')) rest = rest.concat(o.lines); });
     var pools = [[own, 2], [rest, 3], [own, 3]];     // two from this conversation, the rest from others, then fill
@@ -144,7 +144,7 @@ window.ARConvo = (function () {
       say: clip(l, v), key: 'cv:' + c.id + ':' + ent.i + ':' + kind };
     if (cx && cx.say) { it.promptSay = cx.say; it.playPrompt = true; }
     if (kind === 'pick') {
-      var wrong = wrongLines(c, l, v, rng);
+      var wrong = wrongLines(c, l, v, rng, ent.ctx);
       if (!wrong) return null;
       var set = [l].concat(wrong);
       it.play = 'choose';
@@ -211,7 +211,7 @@ window.ARConvo = (function () {
       var b = el('button', 'arc-pick cv-row' + (done ? ' on' : ''));
       b.type = 'button';
       b.appendChild(el('b', null, c.en));
-      b.appendChild(el('span', null, (c.b || 'A1') + ' · ' + youPhrase(c) + (done ? ' · done ✓' : '')));
+      b.appendChild(el('span', null, [c.b || 'A1', youPhrase(c)].filter(Boolean).join(' · ') + (done ? ' · done ✓' : '')));
       b.addEventListener('click', function () { open(c.id, from); });
       box.appendChild(b);
     });
@@ -221,7 +221,9 @@ window.ARConvo = (function () {
   function lineNode(c, l, v, led) {
     var mine = l.who === c.you;
     var b = el('div', 'cv-bubble ' + (mine ? 'cv-me' : 'cv-them'));
-    b.appendChild(el('div', 'cv-who', role(c, l.who)));
+    var whoEl = el('div', 'cv-who');
+    whoEl.appendChild(el('span', null, role(c, l.who)));
+    b.appendChild(whoEl);
     var text = textOf(l, v);
     if (led) {
       b.appendChild(scriptNode(text, 'cv-ar'));
@@ -232,7 +234,7 @@ window.ARConvo = (function () {
     }
     b.appendChild(el('div', 'sp-en', l.en));
     var cl = clip(l, v), sp = cl && UI.speaker(cl.t, cl.v, 'cv-spk');
-    if (sp) b.appendChild(sp);
+    if (sp) whoEl.appendChild(sp);
     return b;
   }
 
@@ -258,7 +260,7 @@ window.ARConvo = (function () {
     var led = scriptLed();
     var w = wrapEl();
     w.appendChild(top(c.en, function () { playToken++; if (origin) origin(); else nav().board(); }));
-    w.appendChild(el('p', 'arc-sub', (c.b || 'A1') + ' · ' + youPhrase(c) + ', talking to ' + role(c, other(c.you)) +
+    w.appendChild(el('p', 'arc-sub', [c.b || 'A1', (youPhrase(c) ? youPhrase(c) + ', ' : '') + 'talking to '].join(' · ') + role(c, other(c.you)) +
       (passes(c.id) ? ' · done ✓' : '')));
     if (c.n) w.appendChild(UI.rich(el('p', 'sp-note'), c.n));
     var chips = el('div', 'sp-choose'), chat = el('div', 'cv-chat');

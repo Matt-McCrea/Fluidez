@@ -34,8 +34,8 @@
     "en": "the interview"
    },
    {
-    "x": "el currículum",
-    "en": "the CV"
+    "x": "la hoja de vida",
+    "en": "the CV (el currículum in many other countries)"
    }
   ],
   "blocks": [
@@ -109,7 +109,7 @@
    {
     "t": "model",
     "title": "Solicitud de un puesto de traductora",
-    "html": "Laura Gómez Ruiz Tel.: 612 345 678 · correo: laura.gomez@email.com<br><br>Editorial Marte, S. L. Departamento de Recursos Humanos<br><br>Barcelona, 10 de mayo<br><br>Asunto: solicitud de puesto de traductora Ref.: oferta n.º 2291<br><br>Estimados señores:<br><br>En respuesta a su anuncio publicado el pasado 3 de mayo, me gustaría presentar mi candidatura para el puesto de traductora de inglés-español que ofrecen.<br><br>Soy licenciada en Traducción e Interpretación y cuento con cuatro años de experiencia en traducción editorial, especialmente en literatura contemporánea. Actualmente colaboro con dos editoriales como traductora independiente.<br><br>Quedo a su disposición para una entrevista en el momento que consideren oportuno.<br><br>Atentamente, Laura Gómez Ruiz<br><br>Anexo: currículum vitae"
+    "html": "Laura Gómez Ruiz Tel.: 310 555 01 23 · correo: laura.gomez@email.com<br><br>Editorial Marte S. A. S. Departamento de Recursos Humanos<br><br>Bogotá, 10 de mayo<br><br>Asunto: solicitud de puesto de traductora Ref.: oferta n.º 2291<br><br>Estimados señores:<br><br>En respuesta a su anuncio publicado el pasado 3 de mayo, me gustaría presentar mi candidatura para el puesto de traductora de inglés-español que ofrecen.<br><br>Soy profesional en Lenguas Modernas y cuento con cuatro años de experiencia en traducción editorial, especialmente en literatura contemporánea. Actualmente colaboro con dos editoriales como traductora independiente.<br><br>Quedo a su disposición para una entrevista en el momento que consideren oportuno.<br><br>Atentamente, Laura Gómez Ruiz<br><br>Anexo: hoja de vida"
    }
   ],
   "rules": [
@@ -537,8 +537,8 @@
     "en": "the refund"
    },
    {
-    "x": "el importe",
-    "en": "the amount"
+    "x": "el valor",
+    "en": "the amount (el importe in Spain)"
    },
    {
     "x": "Por todo ello",
@@ -586,7 +586,7 @@
    {
     "t": "model",
     "title": "Reclamación por avería no reparada",
-    "html": "Estimados señores:<br><br>Asunto: reclamación por la avería n.º 48-2291, línea 600 123 456.<br><br>El pasado 3 de marzo se comunicó a su servicio técnico la interrupción total del servicio de internet en el domicilio arriba indicado. Desde esa fecha se han realizado cuatro llamadas y se han concertado dos visitas, ninguna de las cuales llegó a efectuarse.<br><br>La interrupción se prolonga ya durante veintitrés días, período en el que se ha continuado facturando el servicio íntegro. Dado que trabajo desde casa, la avería me ha obligado además a costear un acceso alternativo.<br><br>Por todo ello, solicito la reparación inmediata de la línea, la devolución del importe facturado desde el 3 de marzo ($186.400) y una compensación por los gastos acreditados.<br><br>En caso de no recibir respuesta en el plazo de diez días hábiles, me veré en la obligación de trasladar la presente reclamación a la Superintendencia de Industria y Comercio.<br><br>A la espera de su respuesta, les saluda atentamente<br><br>M. Serrano"
+    "html": "Asunto: reclamación por la avería n.º 48-2291, línea 601 555 01 23<br><br>Estimados señores:<br><br>El pasado 3 de marzo se comunicó a su servicio técnico la interrupción total del servicio de internet en el domicilio arriba indicado. Desde esa fecha se han realizado cuatro llamadas y se han programado dos visitas, ninguna de las cuales llegó a efectuarse.<br><br>La interrupción se prolonga ya durante veintitrés días, período en el que se ha continuado facturando el servicio íntegro. Dado que trabajo desde casa, la avería me ha obligado además a costear un acceso alternativo.<br><br>Por todo ello, solicito la reparación inmediata de la línea, la devolución del valor facturado desde el 3 de marzo ($186.400) y una compensación por los gastos acreditados.<br><br>En caso de no recibir respuesta en el plazo de diez días hábiles, me veré en la obligación de trasladar la presente reclamación a la Superintendencia de Industria y Comercio.<br><br>A la espera de su respuesta, les saluda atentamente<br><br>M. Serrano"
    },
    {
     "t": "h",
@@ -600,7 +600,7 @@
       "en": "On 3 March the fault was reported to your technical service."
      },
      {
-      "x": "Por todo ello, solicito la devolución del importe facturado.",
+      "x": "Por todo ello, solicito la devolución del valor facturado.",
       "en": "For all these reasons, I request a refund of the amount billed."
      },
      {
@@ -1169,7 +1169,7 @@
       "en": "I am writing regarding the article published last week.",
       "x": "Le escribo en relación con el artículo publicado la semana pasada.",
       "alts": [
-       "Le escribo [en relación con|con respecto a|respecto a] el artículo publicado la semana pasada."
+       "Le escribo [en relación con el|con respecto al|respecto al] artículo publicado la semana pasada."
       ]
      },
      {
@@ -1223,7 +1223,7 @@
       "en": "Dear Editor, I am writing regarding the new opening hours of the libraries. I propose that they open on Sundays.",
       "x": "Señor director: Le escribo en relación con el nuevo horario de las bibliotecas. Propongo que abran los domingos.",
       "alts": [
-       "Señor director: Le escribo [en relación con|con respecto a] el nuevo horario de las bibliotecas. Propongo que [abran|se abran] los domingos."
+       "Señor director: Le escribo [en relación con el|con respecto al] nuevo horario de las bibliotecas. Propongo que [abran|se abran] los domingos."
       ]
      },
      {
@@ -2637,11 +2637,11 @@
     "t": "list",
     "items": [
      "<i>No, para nada. No, en absoluto</i>: No, not at all (to <i>¿Te importa…?</i>)",
-     "<i>Por supuesto que sí, faltaría más</i>: Of course",
+     "<i>Por supuesto que sí, no faltaba más</i>: Of course (in Spain <i>faltaría más</i>)",
      "<i>Estás en tu casa</i>: Make yourself at home",
      "<i>Cuando quieras, como quieras, donde quieras</i>: Whenever, however, wherever you like",
      "<b>Siempre y cuando + subjunctive</b>: As long as",
-     "<b>Solo si + indicative</b>: Only if. <i>Solo si terminas los deberes</i>, Only if you finish your homework",
+     "<b>Solo si + indicative</b>: Only if. <i>Solo si terminas las tareas</i>, Only if you finish your homework",
      "<i>Bueno, pero que sea la última vez</i>: All right, but this is the last time"
     ]
    },
@@ -2742,7 +2742,7 @@
       "en": "No, I can't authorise that."
      },
      {
-      "x": "Papá, ¿me llevarás al zoo? Bueno, ya veremos.",
+      "x": "Papá, ¿me llevarás al zoológico? Bueno, ya veremos.",
       "en": "\"Dad, will you take me to the zoo?\" \"Well, we'll see.\""
      },
      {
@@ -2759,7 +2759,7 @@
      },
      {
       "x": "Está prohibido parquear en esta calle los lunes.",
-      "en": "Parking on this street is forbidden on Mondays. (aparcar: Spain; Colombia: parquear)"
+      "en": "Parking on this street is forbidden on Mondays."
      },
      {
       "x": "Te prohíbo terminantemente que vuelvas a hacer eso.",
@@ -3010,9 +3010,9 @@
      {
       "q": "Your son can go out, but you want him to finish his homework. What do you say?",
       "options": [
-       "Sí, siempre y cuando termines los deberes.",
-       "Sí, salvo que termines los deberes.",
-       "Sí, aunque termines los deberes."
+       "Sí, siempre y cuando termines las tareas.",
+       "Sí, salvo que termines las tareas.",
+       "Sí, aunque termines las tareas."
       ],
       "answer": 0
      },
@@ -3192,9 +3192,9 @@
     {
      "q": "Your son can go out, but you want him to finish his homework. What do you say?",
      "options": [
-      "Sí, siempre y cuando termines los deberes.",
-      "Sí, salvo que termines los deberes.",
-      "Sí, aunque termines los deberes."
+      "Sí, siempre y cuando termines las tareas.",
+      "Sí, salvo que termines las tareas.",
+      "Sí, aunque termines las tareas."
      ],
      "answer": 0
     }
@@ -3217,7 +3217,7 @@
      "q": "A customer wants to park in front of the emergency exit. What do you say?",
      "options": [
       "Lo siento, no va a ser posible.",
-      "Como quiera, faltaría más.",
+      "Como quiera, no faltaba más.",
       "No me da la gana."
      ],
      "answer": 0

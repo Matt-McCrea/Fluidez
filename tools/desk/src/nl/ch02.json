@@ -8,7 +8,8 @@
   "Spell a name aloud and write one down",
   "Use numbers to 100 for age, address and phone",
   "Say where you live and what work you do",
-  "Say what is not so with niet"
+  "Say what is not so with niet",
+  "Ask and say what work people do"
  ],
  "lessons": [
   {
@@ -224,7 +225,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Spelling",
+     "title": "Read and pick",
      "items": [
       {
        "q": "The letter e is said:",
@@ -257,24 +258,26 @@
        "why": "The e is short, so the g is doubled."
       },
       {
-       "q": "Which is the right spelling for I take?",
+       "q": "What is the question?",
+       "x": "Hoe spel je dat?",
        "options": [
-        "ik pakk",
-        "ik paak",
-        "ik pak"
-       ],
-       "answer": 2,
-       "why": "One k at the end."
-      },
-      {
-       "q": "Which is the right spelling for I live (in a place)?",
-       "options": [
-        "ik wonn",
-        "ik woon",
-        "ik won"
+        "How do you say that?",
+        "How do you spell that?",
+        "What is that?"
        ],
        "answer": 1,
-       "why": "Long o in a closed syllable: oo."
+       "why": "spellen = to spell."
+      },
+      {
+       "q": "What do they want?",
+       "x": "Nog een keer, langzaam.",
+       "options": [
+        "to write it down",
+        "to hear it again",
+        "to go away"
+       ],
+       "answer": 1,
+       "why": "nog een keer = once more."
       },
       {
        "q": "How do you write the name of this river?",
@@ -287,15 +290,15 @@
        "why": "IJ is one letter, so both are capitals."
       },
       {
-       "q": "What does this mean?",
+       "q": "What is Clare?",
+       "x": "Clare is de voornaam.",
        "options": [
-        "How do you spell that?",
-        "How do you say that?",
-        "How do you write that down?"
+        "the surname",
+        "the first name",
+        "the street"
        ],
-       "answer": 0,
-       "why": "Spellen is to spell.",
-       "x": "Hoe spel je dat?"
+       "answer": 1,
+       "why": "de voornaam = first name."
       },
       {
        "q": "Which letter name sounds like English ee?",
@@ -456,6 +459,36 @@
       {
        "x": "spellen",
        "en": "to spell"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write your first name and your surname, and spell your surname. Then ask how someone else's name is spelt.",
+       "checks": [
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "\\bnaam|\\bik (ben|heet)|voornaam|achternaam",
+         "flags": "i"
+        },
+        {
+         "label": "The letters, one by one",
+         "type": "regex",
+         "pattern": "(\\b[a-z]\\b[ ,.]+){3}",
+         "flags": "i"
+        },
+        {
+         "label": "Ask how it is spelt",
+         "type": "regex",
+         "pattern": "hoe spel",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heet Clare Doyle. D, o, y, l, e. Hoe spel je Bakkali?"
       }
      ]
     }
@@ -728,7 +761,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "\"She works in the workshop\": Zij ___ in de werkplaats.",
@@ -751,14 +784,15 @@
        "why": "Wij takes the infinitive."
       },
       {
-       "q": "\"You are learning Dutch\" (to several people): Jullie ___ Nederlands.",
+       "q": "What does she speak?",
+       "x": "Zij spreekt Engels en een beetje Nederlands.",
        "options": [
-        "leren",
-        "leert",
-        "leer"
+        "English, and some Dutch",
+        "Dutch, and some English",
+        "only English"
        ],
        "answer": 0,
-       "why": "Jullie takes the infinitive."
+       "why": "een beetje = a little."
       },
       {
        "q": "How do you say I am working?",
@@ -781,24 +815,26 @@
        "why": "Niet comes before the place."
       },
       {
-       "q": "Hij ___ een kaart.",
+       "q": "What is true?",
+       "x": "Samir werkt niet in Deventer.",
        "options": [
-        "heeft",
-        "hebt",
-        "heb"
+        "He doesn't live in Deventer.",
+        "He works in Deventer.",
+        "He doesn't work in Deventer."
        ],
-       "answer": 0,
-       "why": "Hij takes heeft."
+       "answer": 2,
+       "why": "werkt niet = doesn't work."
       },
       {
-       "q": "Jij ___ in de werkplaats.",
+       "q": "What is her job?",
+       "x": "Clare woont in Deventer. Zij is meubelmaker.",
        "options": [
-        "werk",
-        "werkt",
-        "werken"
+        "nurse",
+        "not said",
+        "furniture maker"
        ],
-       "answer": 1,
-       "why": "Jij: stem + t."
+       "answer": 2,
+       "why": "meubelmaker = furniture maker."
       },
       {
        "q": "Ik ___ een beetje Nederlands.",
@@ -988,6 +1024,36 @@
         "een",
         "kaart"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you live, what work you do or what you are learning, and one thing that is not so.",
+       "checks": [
+        {
+         "label": "Where you live",
+         "type": "regex",
+         "pattern": "\\bik woon|woon ik",
+         "flags": "i"
+        },
+        {
+         "label": "Work or learning",
+         "type": "regex",
+         "pattern": "werk|leer|\\bben\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Not",
+         "type": "regex",
+         "pattern": "\\bniet\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik woon in Cork. Ik werk in een school. Ik spreek niet goed Nederlands."
       }
      ]
     }
@@ -1260,17 +1326,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Numbers",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "Which number is eenendertig?",
+       "q": "How old is she?",
+       "x": "Zij is vijfenveertig.",
        "options": [
-        "31",
-        "13",
-        "301"
+        "54",
+        "45",
+        "40"
        ],
-       "answer": 0,
-       "why": "Eenendertig is one and thirty."
+       "answer": 1,
+       "why": "vijfenveertig: five and forty."
       },
       {
        "q": "Which is 45?",
@@ -1313,24 +1380,26 @@
        "why": "The street first, then the number."
       },
       {
-       "q": "Which number is veertig?",
+       "q": "How old is Samir?",
+       "x": "Hoe oud is Samir? Hij is vijfentwintig.",
        "options": [
-        "14",
-        "4",
-        "40"
+        "52",
+        "25",
+        "20"
        ],
-       "answer": 2,
-       "why": "Veertien is 14 and veertig is 40."
+       "answer": 1,
+       "why": "vijfentwintig: five and twenty."
       },
       {
-       "q": "Which is 52?",
+       "q": "What do they want to know?",
+       "x": "Wat is je postcode?",
        "options": [
-        "vijfentwintig",
-        "tweeëntwintig",
-        "tweeënvijftig"
+        "your phone number",
+        "your age",
+        "your postcode"
        ],
        "answer": 2,
-       "why": "Two and fifty."
+       "why": "de postcode = postcode."
       },
       {
        "q": "In an email address the @ is called:",
@@ -1486,6 +1555,556 @@
       {
        "x": "tweeëntwintig",
        "en": "22"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write your age, your street and house number, and your phone number in words or figures.",
+       "checks": [
+        {
+         "label": "Your age",
+         "type": "regex",
+         "pattern": "\\bik ben \\S+",
+         "flags": "i"
+        },
+        {
+         "label": "Your address",
+         "type": "regex",
+         "pattern": "adres|straat|weg|laan|plein|\\bik woon",
+         "flags": "i"
+        },
+        {
+         "label": "Your phone number",
+         "type": "regex",
+         "pattern": "nummer|\\d\\d",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben eenendertig. Mijn adres is Appelstraat 12. Mijn telefoonnummer is 06 12 34 56 78."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-02-l4",
+   "title": "Jobs",
+   "canDo": "Say what you do, where you work, and ask about work",
+   "intro": "Ask what work someone does and answer. After ik ben (I am), a job has no word for a.",
+   "words": [
+    {
+     "x": "het werk",
+     "en": "work"
+    },
+    {
+     "x": "de leraar",
+     "en": "teacher"
+    },
+    {
+     "x": "de kok",
+     "en": "cook"
+    },
+    {
+     "x": "de arts",
+     "en": "doctor"
+    },
+    {
+     "x": "de verkoper",
+     "en": "shop assistant"
+    },
+    {
+     "x": "de chauffeur",
+     "en": "driver"
+    },
+    {
+     "x": "de kapper",
+     "en": "hairdresser"
+    },
+    {
+     "x": "de student",
+     "en": "student"
+    },
+    {
+     "x": "het kantoor",
+     "en": "office"
+    },
+    {
+     "x": "de winkel",
+     "en": "shop"
+    },
+    {
+     "x": "het ziekenhuis",
+     "en": "hospital"
+    },
+    {
+     "x": "studeren",
+     "en": "to study (at university)"
+    },
+    {
+     "x": "werkloos",
+     "en": "unemployed"
+    },
+    {
+     "x": "met pensioen",
+     "en": "retired"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Your job"
+    },
+    {
+     "t": "p",
+     "html": "<b>ben, bent, is + job</b>, with no word for a."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dutch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Ik ben kok.",
+       "I'm a cook."
+      ],
+      [
+       "Jij bent student.",
+       "You are a student."
+      ],
+      [
+       "Zij is arts.",
+       "She is a doctor."
+      ],
+      [
+       "Hij is leraar.",
+       "He is a teacher."
+      ],
+      [
+       "Samir is verpleegkundige.",
+       "Samir is a nurse."
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "For a woman some jobs have a second word: <i>lerares</i> (teacher), <i>verkoopster</i> (shop assistant), <i>kapster</i> (hairdresser), <i>studente</i> (student). <i>Arts</i>, <i>kok</i> and <i>chauffeur</i> are for everyone."
+    },
+    {
+     "t": "h",
+     "text": "Asking and answering"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Wat voor werk doe je?</i>: What do you do? (to a friend)",
+      "<i>Wat voor werk doet u?</i>: What do you do? (polite)",
+      "<i>Waar werk je?</i>: Where do you work?",
+      "<i>Ik werk in een winkel</i>: I work in a shop",
+      "<i>Ik werk op kantoor</i>: I work in an office",
+      "<i>Ik werk in het ziekenhuis</i>: I work in the hospital",
+      "<i>Ik werk bij een bank</i>: I work for a bank",
+      "<i>Ik studeer Engels</i>: I study English",
+      "<i>Ik zoek werk</i>: I'm looking for work"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Zij is arts. Zij werkt in het ziekenhuis in Zwolle.",
+       "en": "She is a doctor. She works in the hospital in Zwolle."
+      },
+      {
+       "x": "Ik werk niet op kantoor. Ik werk in de werkplaats.",
+       "en": "I don't work in an office. I work in the workshop."
+      },
+      {
+       "x": "Wat voor werk doet u? Ik ben met pensioen.",
+       "en": "What do you do? I am retired."
+      },
+      {
+       "x": "Hij is kok en hij is werkloos.",
+       "en": "He is a cook and he is unemployed."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> I work in an office is <i>ik werk op kantoor</i>, not <i>in kantoor</i>."
+    }
+   ],
+   "rules": [
+    "I'm a cook: ik ben kok (no een)",
+    "What do you do?: Wat voor werk doe je? Wat voor werk doet u?",
+    "in an office, for a bank: op kantoor, bij een bank",
+    "retired, unemployed: met pensioen, werkloos"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "de leraar",
+       "en": "teacher"
+      },
+      {
+       "x": "de kok",
+       "en": "cook"
+      },
+      {
+       "x": "de arts",
+       "en": "doctor"
+      },
+      {
+       "x": "de verkoper",
+       "en": "shop assistant"
+      },
+      {
+       "x": "de kapper",
+       "en": "hairdresser"
+      },
+      {
+       "x": "het kantoor",
+       "en": "office"
+      },
+      {
+       "x": "de winkel",
+       "en": "shop"
+      },
+      {
+       "x": "het ziekenhuis",
+       "en": "hospital"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What does he do?",
+       "x": "Hij is leraar op een school in Zwolle.",
+       "options": [
+        "He is a teacher.",
+        "He is a student.",
+        "He is a driver."
+       ],
+       "answer": 0,
+       "why": "de leraar = teacher."
+      },
+      {
+       "q": "What is true?",
+       "x": "Zij is arts. Zij werkt niet in het ziekenhuis.",
+       "options": [
+        "She is a nurse.",
+        "She is a doctor.",
+        "She works in a hospital."
+       ],
+       "answer": 1,
+       "why": "de arts = doctor."
+      },
+      {
+       "q": "You ask an older man you have just met. What do you say?",
+       "options": [
+        "Wat voor werk doe je?",
+        "Wat voor werk doet u?",
+        "Wat voor werk doen u?"
+       ],
+       "answer": 1,
+       "why": "u goes with doet."
+      },
+      {
+       "q": "Where is he all day?",
+       "x": "Ik studeer niet. Ik werk in een winkel.",
+       "options": [
+        "at school",
+        "in an office",
+        "in a shop"
+       ],
+       "answer": 2,
+       "why": "de winkel = shop."
+      },
+      {
+       "q": "Why doesn't she work?",
+       "x": "Mevrouw Bos werkt niet. Zij is met pensioen.",
+       "options": [
+        "She is ill.",
+        "She is unemployed.",
+        "She is retired."
+       ],
+       "answer": 2,
+       "why": "met pensioen = retired."
+      },
+      {
+       "q": "Someone asks: Wat voor werk doe je? What do you answer?",
+       "options": [
+        "Ik ben dertig.",
+        "Ik ben kok.",
+        "Ik ben Anna."
+       ],
+       "answer": 1,
+       "why": "The question asks for your work."
+      },
+      {
+       "q": "Someone asks: Waar werk je? What do you answer?",
+       "options": [
+        "Met pensioen.",
+        "Op kantoor.",
+        "Een beetje."
+       ],
+       "answer": 1,
+       "why": "waar = where; op kantoor = in an office."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Wat ___ werk doe je?",
+       "x": "voor",
+       "en": "What do you do? (to a friend)",
+       "why": "wat voor werk = what kind of work."
+      },
+      {
+       "q": "Zij ___ in een winkel. (werken)",
+       "x": "werkt",
+       "en": "She works in a shop.",
+       "why": "zij: stem + t."
+      },
+      {
+       "q": "Ik werk ___ kantoor.",
+       "x": "op",
+       "en": "I work in an office.",
+       "why": "op kantoor = in an office."
+      },
+      {
+       "q": "Samir werkt in het ___.",
+       "x": "ziekenhuis",
+       "en": "Samir works in the hospital.",
+       "why": "het ziekenhuis = hospital."
+      },
+      {
+       "q": "Ik ben met ___.",
+       "x": "pensioen",
+       "en": "I am retired.",
+       "why": "met pensioen = retired."
+      },
+      {
+       "q": "Wat voor werk ___ u?",
+       "x": "doet",
+       "en": "What do you do? (polite)",
+       "why": "u goes with doet."
+      },
+      {
+       "q": "Wij ___ Engels in Utrecht.",
+       "x": "studeren",
+       "en": "We study English in Utrecht.",
+       "why": "wij: the infinitive."
+      },
+      {
+       "q": "Zij is ___.",
+       "x": "arts",
+       "en": "She is a doctor.",
+       "why": "de arts = doctor, with no word for a.",
+       "alts": [
+        "dokter"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Type the Dutch",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'm a cook.",
+       "x": "Ik ben kok.",
+       "why": "No een before a job."
+      },
+      {
+       "en": "What do you do? (to a friend)",
+       "x": "Wat voor werk doe je?",
+       "why": "doe je: no t before je.",
+       "alts": [
+        "Wat voor werk doe jij?",
+        "Wat doe je voor werk?",
+        "Wat doe je?",
+        "Wat doe jij?",
+        "Wat is je werk?",
+        "Wat is je beroep?",
+        "Wat doe jij voor werk?"
+       ]
+      },
+      {
+       "en": "She works in an office.",
+       "x": "Zij werkt op kantoor.",
+       "why": "op kantoor = in an office.",
+       "alts": [
+        "Ze werkt op kantoor.",
+        "Zij werkt op een kantoor.",
+        "Ze werkt op een kantoor.",
+        "Zij werkt in een kantoor.",
+        "Ze werkt in een kantoor."
+       ]
+      },
+      {
+       "en": "He is unemployed.",
+       "x": "Hij is werkloos.",
+       "why": "werkloos = unemployed.",
+       "alts": [
+        "Hij zit zonder werk.",
+        "Hij heeft geen werk."
+       ]
+      },
+      {
+       "en": "I work in a shop.",
+       "x": "Ik werk in een winkel.",
+       "why": "de winkel = shop."
+      },
+      {
+       "en": "We don't work in the hospital.",
+       "x": "Wij werken niet in het ziekenhuis.",
+       "why": "niet goes before the place.",
+       "alts": [
+        "We werken niet in het ziekenhuis."
+       ]
+      },
+      {
+       "en": "Where do you work? (polite)",
+       "x": "Waar werkt u?",
+       "why": "u goes with werkt."
+      },
+      {
+       "en": "I'm a teacher and I live in Deventer. (a man)",
+       "x": "Ik ben leraar en ik woon in Deventer.",
+       "why": "No een before a job.",
+       "alts": [
+        "Ik ben leraar en woon in Deventer.",
+        "Ik ben docent en ik woon in Deventer.",
+        "Ik ben docent en woon in Deventer.",
+        "Ik ben onderwijzer en ik woon in Deventer."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "He is a driver in Deventer.",
+       "x": "Hij is chauffeur in Deventer.",
+       "chips": [
+        "hij",
+        "is",
+        "chauffeur",
+        "in",
+        "Deventer"
+       ]
+      },
+      {
+       "en": "She does not work in an office.",
+       "x": "Zij werkt niet op kantoor.",
+       "chips": [
+        "zij",
+        "werkt",
+        "niet",
+        "op",
+        "kantoor"
+       ]
+      },
+      {
+       "en": "I am looking for work in Zwolle.",
+       "x": "Ik zoek werk in Zwolle.",
+       "chips": [
+        "ik",
+        "zoek",
+        "werk",
+        "in",
+        "Zwolle"
+       ],
+       "alts": [
+        "In Zwolle zoek ik werk."
+       ]
+      },
+      {
+       "en": "They study in Utrecht.",
+       "x": "Zij studeren in Utrecht.",
+       "chips": [
+        "zij",
+        "studeren",
+        "in",
+        "Utrecht"
+       ],
+       "alts": [
+        "In Utrecht studeren zij."
+       ]
+      },
+      {
+       "en": "Samir works in the hospital too.",
+       "x": "Samir werkt ook in het ziekenhuis.",
+       "chips": [
+        "Samir",
+        "werkt",
+        "ook",
+        "in",
+        "het",
+        "ziekenhuis"
+       ]
+      },
+      {
+       "en": "What do you do? (polite)",
+       "x": "Wat voor werk doet u?",
+       "chips": [
+        "wat",
+        "voor",
+        "werk",
+        "doet",
+        "u"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you do and where you work or study. Then the work of someone you know.",
+       "checks": [
+        {
+         "label": "What you do",
+         "type": "regex",
+         "pattern": "\\bik (ben|werk|studeer|zoek|leer)",
+         "flags": "i"
+        },
+        {
+         "label": "Where",
+         "type": "regex",
+         "pattern": "\\b(in|op|bij|aan)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Someone else",
+         "type": "regex",
+         "pattern": "\\b(is|werkt|studeert|heet)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben lerares. Ik werk op een school in Cork. Anna is kok en zij werkt in Dublin."
       }
      ]
     }
@@ -2366,14 +2985,14 @@
  ],
  "test": [
   {
-   "q": "How do you say I am working?",
+   "q": "How do you say he is working?",
    "options": [
-    "Ik ben werken.",
-    "Ik werk.",
-    "Ik werken."
+    "Hij is werken.",
+    "Hij werkt.",
+    "Hij werken."
    ],
    "answer": 1,
-   "why": "Ik werk = I work, I'm working.",
+   "why": "Dutch uses just the verb: hij werkt.",
    "kind": "choose",
    "lesson": "a1-02-l2"
   },
@@ -2455,11 +3074,14 @@
    "lesson": "a1-02-l3"
   },
   {
-   "en": "I do not work in the workshop.",
-   "x": "Ik werk niet in de werkplaats.",
+   "en": "She does not work in Deventer.",
+   "x": "Zij werkt niet in Deventer.",
    "why": "Niet comes before the place.",
    "kind": "type",
-   "lesson": "a1-02-l2"
+   "lesson": "a1-02-l2",
+   "alts": [
+    "Ze werkt niet in Deventer."
+   ]
   },
   {
    "en": "He is thirty-eight years old.",
@@ -2473,10 +3095,12 @@
    "lesson": "a1-02-l3"
   },
   {
-   "en": "How do you spell that? (to a friend)",
-   "x": "Hoe spel je dat?",
+   "en": "How do you spell your name? (to a friend)",
+   "x": "Hoe spel je je naam?",
    "alts": [
-    "Hoe spel jij dat?"
+    "Hoe spel jij je naam?",
+    "Hoe spel je jouw naam?",
+    "Hoe spel jij jouw naam?"
    ],
    "why": "Hoe = how.",
    "kind": "type",
@@ -2499,32 +3123,32 @@
    "lesson": "a1-02-l3"
   },
   {
-   "q": "Samir ___ verpleegkundige.",
+   "q": "Zij ___ verpleegkundige.",
    "x": "is",
-   "en": "Samir is a nurse.",
-   "why": "Hij takes is.",
+   "en": "She is a nurse.",
+   "why": "Zij takes is.",
    "kind": "gap",
    "lesson": "a1-02-l2"
   },
   {
-   "q": "Hij ___ een kaart.",
+   "q": "Mevrouw Bos ___ een kat.",
    "x": "heeft",
-   "en": "He has a card.",
-   "why": "Hij takes heeft.",
+   "en": "Mrs Bos has a cat.",
+   "why": "Mevrouw Bos = zij, so heeft.",
    "kind": "gap",
    "lesson": "a1-02-l2"
   },
   {
-   "en": "I do not live in Zwolle.",
-   "x": "Ik woon niet in Zwolle.",
+   "en": "We do not live in Ireland.",
+   "x": "Wij wonen niet in Ierland.",
    "kind": "order",
    "lesson": "a1-02-l2",
    "chips": [
-    "ik",
-    "woon",
+    "wij",
+    "wonen",
     "niet",
     "in",
-    "Zwolle"
+    "Ierland"
    ]
   },
   {
@@ -2541,20 +3165,65 @@
    ]
   },
   {
-   "en": "How old are you? (to a friend)",
-   "x": "Hoe oud ben je?",
-   "alts": [
-    "Hoe oud ben jij?"
-   ],
-   "why": "Hoe oud = how old.",
+   "en": "I am thirty years old.",
+   "x": "Ik ben dertig jaar.",
+   "why": "Dutch can leave out old: dertig jaar.",
    "kind": "order",
    "lesson": "a1-02-l3",
    "chips": [
-    "hoe",
-    "oud",
+    "ik",
     "ben",
-    "je"
+    "dertig",
+    "jaar"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "You want to know what work a friend does. What do you ask?",
+   "options": [
+    "Wat voor werk doe je?",
+    "Waar kom je vandaan?",
+    "Hoe heet je?"
+   ],
+   "answer": 0,
+   "why": "het werk = work.",
+   "lesson": "a1-02-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Hij werkt ___ een bank.",
+   "en": "He works for a bank.",
+   "x": "bij",
+   "alts": [
+    "voor"
+   ],
+   "why": "bij + the company.",
+   "lesson": "a1-02-l4"
+  },
+  {
+   "kind": "type",
+   "en": "She's a hairdresser. She works in Zwolle.",
+   "x": "Zij is kapper. Zij werkt in Zwolle.",
+   "alts": [
+    "Ze is kapper. Ze werkt in Zwolle.",
+    "Zij is kapster. Zij werkt in Zwolle.",
+    "Ze is kapster. Ze werkt in Zwolle."
+   ],
+   "why": "No een before a job.",
+   "lesson": "a1-02-l4"
+  },
+  {
+   "kind": "choose",
+   "q": "What is true?",
+   "x": "Anna is niet met pensioen. Zij zoekt werk.",
+   "options": [
+    "She is retired.",
+    "She works in a shop.",
+    "She is looking for work."
+   ],
+   "answer": 2,
+   "why": "werk zoeken = to look for work.",
+   "lesson": "a1-02-l4"
   }
  ]
 }

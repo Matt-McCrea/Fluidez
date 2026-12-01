@@ -1,0 +1,420 @@
+// One unit, one piece: B1. Format: see a1.txt. (b1-08 and b1-10 have one more conversation in src/es/scenes/extra.txt.)
+
+## b1-01
+main: (?:creo|pienso|opino|parece|opinión|seguro|de acuerdo|puede|quizás?|posible|probable|es \p{L}+ que|punto de vista|a favor|en contra)
+scenes: sc-u28-d sc-u28-f
+writing: w-u28-02 w-u28-04 w-u28-07 w-u28-09 w-u28-14
+page: Opinions
+I don't think you're right. (to a friend) | No creo que tengas razón. / No pienso que tengas razón.
+In my opinion, we should wait a bit longer. | En mi opinión, deberíamos esperar un poco más. / A mi parecer, deberíamos esperar un poco más.
+It's normal for you to be tired. (to a man, a friend) | Es normal que estés cansado.
+I'm sure that he'll come back. (a man speaking) | Estoy seguro de que va a volver. / Estoy seguro de que volverá. / Estoy seguro de que vuelve.
+She may be busy. (use puede que) | Puede que esté ocupada.
+I agree with you, except on one point. (to a friend) | Estoy de acuerdo contigo, excepto en un punto. / Estoy de acuerdo contigo, salvo en un punto. / Estoy de acuerdo contigo, menos en un punto.
+There's a mistake in the first paragraph. Can you correct it? (to a friend) | Hay un error en el primer párrafo. ¿Puedes corregirlo? / Hay un error en el primer párrafo. ¿Lo puedes corregir? / Hay un error en el primer párrafo. ¿Me lo corriges? / Hay un error en el primer párrafo. ¿Lo corriges?
+page: How sure you are
+What do you think of the plan? (formal) | ¿Qué le parece el plan? / ¿Qué opina del plan? / ¿Qué piensa del plan?
+It's possible that we'll have to change the date. | Es posible que tengamos que cambiar la fecha.
+It's clear that he made a mistake. | Está claro que se equivocó. / Es claro que se equivocó.
+It's a pity that you can't come. (to a friend) | Es una pena que no puedas venir. / Es una lástima que no puedas venir. / Qué pena que no puedas venir.
+Perhaps she doesn't know. (use quizás with the subjunctive) | Quizás no lo sepa. / Quizás no sepa. / Quizá no lo sepa. / Quizás ella no lo sepa.
+I don't agree with that decision. | No estoy de acuerdo con esa decisión.
+It's already night time: we should go back. | Ya es de noche: deberíamos volver. / Ya es de noche: deberíamos regresar. / Ya es de noche, deberíamos volver.
+
+## b1-02
+main: (?:a favor|en contra|me parece (?:muy )?(?:bien|mal|fatal)|está (?:muy )?(?:bien|mal)|tienes razón|tiene razón|es cierto|pero|aunque|dudo|depende|sino|por otr[oa] (?:lado|parte)|de acuerdo)
+scenes: sc-u29-a
+writing: w-u28-12 w-u29-08 w-u29-10 w-u29-12
+task n-b1-02-a | Phones in the classroom | 80 160
+prompt: Your town wants to forbid phones in schools. Write to a friend who is in favour. Say where you are for and where you are against, accept one of your friend's points (es cierto que, tienes razón) and answer it (pero), say what seems good and what seems wrong to you (me parece bien que, me parece mal que + subjunctive), doubt one thing (dudo que) and correct one thing with no ... sino.
+model: Hola, Marta: leí lo que escribiste. Tienes razón en una cosa: es cierto que los niños se distraen en clase. Estoy a favor de guardar los celulares durante las clases, pero estoy en contra de prohibirlos en el recreo. Me parece bien que los profesores pongan reglas claras; en cambio, me parece mal que nadie pregunte a los papás. Además, dudo que una prohibición cambie mucho: en la casa van a seguir igual. El problema no es el celular, sino el aburrimiento. ¿Tú qué harías con los tuyos?
+check: accept a point: es cierto que, tienes razón, es verdad :: (?:es cierto|tienes razón|es verdad|de acuerdo)
+check: for and against: a favor de, en contra de :: (?:a favor|en contra)
+check: me parece bien que or me parece mal que + subjunctive :: me parece (?:muy )?(?:bien|mal|fatal|perfecto|justo|injusto) que \S+
+check: dudo que + subjunctive :: dudo que \S+
+check: no ... sino :: no [^.]*,? sino
+check: at least 5 sentences :: @minSentences n=5
+page: For and against
+I'm in favour of the new park. | Estoy a favor del nuevo parque. / Estoy a favor del parque nuevo.
+It seems very good to me that they're asking the neighbours. | Me parece muy bien que les pregunten a los vecinos. / Me parece muy bien que pregunten a los vecinos. / Me parece muy bien que estén preguntando a los vecinos.
+You're right, but it's too expensive. (to a friend) | Tienes razón, pero es demasiado caro. / Tienes razón, pero es muy caro.
+He's not a teacher but a researcher. | No es profesor, sino investigador.
+I doubt that there is a simple solution. | Dudo que haya una solución (tan) [sencilla|simple|fácil].
+It's wrong of them not to let people know. (use está mal que) | Está mal que no avisen. / Está mal que no le avisen a la gente. / Está mal que no avisen a la gente.
+Well, it depends on the price. | Bueno, depende del precio. / Pues, depende del precio. / Bueno, eso depende del precio.
+page: Yes, but
+It's true, although, on the other hand, we need the money. | Es cierto, aunque, por otro lado, necesitamos el dinero. / Es verdad, aunque, por otra parte, necesitamos la plata. / Es cierto, aunque, por otra parte, necesitamos [el dinero|la plata].
+I'm against building there. (a man or a woman) | Estoy en contra de construir ahí. / Estoy en contra de construir [allá|allí]. / Estoy en contra de que construyan [ahí|allá|allí].
+Do you really think so? I don't believe it. (to a friend) | ¿De verdad lo crees? (Yo) no lo creo. / ¿Tú crees? (Yo) no lo creo. / ¿De verdad crees eso? No lo creo. / ¿De verdad crees? No lo creo.
+It wasn't on Monday, but on Tuesday. | No fue el lunes, sino el martes.
+I think it's terrible that they cancel flights. (use me parece fatal que) | Me parece fatal que cancelen (los) vuelos.
+Well done! You did it. (to a friend) | ¡Bien hecho! Lo lograste. / ¡Bien hecho! Lo conseguiste.
+They don't want to sell; they want to rent. (use sino que) | No quieren vender, sino arrendar. / No quieren vender, sino que quieren arrendar. / No quieren vender, sino alquilar.
+
+## b1-03
+main: (?:había|habías|habíamos|habían) (?:\p{L}+ )?\p{L}+(?:ado|ido|cho|sto|to)|\bllev[oa]\p{L}* |(?:empez|sigu|segu|dej|acab|termin)\p{L}+|(?:sin embargo|por eso|por último|al principio|al final|de repente|entonces|en cuanto|así que|además)
+scenes: sc-u31-a sc-u31-b sc-u31-c
+writing: w-u31-02 w-u31-05 w-u31-07 w-u31-10
+task n-b1-03-a | A trip that went wrong | 80 180
+prompt: Tell a friend about a trip that went wrong, from beginning to end. Set the scene, say what had already happened before you arrived (había + participle, twice), what happened then, how long something had been going on (llevar + gerund), and how it ended. Link the parts with sin embargo, por eso, de repente or al final.
+model: El año pasado fui a Santa Marta con mi hermana. Llevábamos meses planeando el viaje y habíamos reservado un hotel frente al mar. Sin embargo, cuando llegamos a la terminal, el bus ya había salido. Esperamos tres horas sentadas en las maletas. Por fin salimos, pero a las dos de la mañana el bus se dañó en la carretera. Seguía lloviendo y nadie sabía qué hacer. De repente apareció un señor en un camión de plátanos y nos llevó hasta el mar. El hotel ya no tenía nuestra habitación, por eso dormimos en la playa. Al final fue el mejor viaje de mi vida.
+check: what had happened before, twice: había + participle :: (?:(?:había|habías|habíamos|habían) (?:\S+ )?\S+(?:ado|ido|cho|sto|rto|eto)[\s\S]*){2}
+check: the scene, in the imperfect :: (?:era|estaba|había|hacía|\S+aba|\S+ía)(?=[\s,.])
+check: what happened, in the preterite :: (?:(?:\S+(?:é|ó|í|aron|ieron|imos|amos)|fui|fue|dijo|hizo)(?=[\s,.!?])[\s\S]*){4}
+check: llevar + gerund, or seguir + gerund :: (?:llev|segu|sigu)\S+ (?:\S+ )?\S*(?:\S+ndo)
+check: two linking words: sin embargo, por eso, de repente, al final... :: (?:(?:sin embargo|por eso|de repente|de pronto|al final|entonces|así que|además|por fin|al principio|en cuanto)[\s\S]*){2}
+check: at least 8 sentences :: @minSentences n=8
+page: What had happened before
+When we arrived, the film had already started. | Cuando llegamos, la película ya había empezado. / Cuando llegamos, ya había empezado la película. / Cuando llegamos, la película ya había comenzado.
+I had never seen so many people. | Nunca había visto tanta gente. / Nunca había visto a tantas personas. / Jamás había visto tanta gente. / Nunca había visto tantas personas.
+He has been working here for two years. (use llevar) | Lleva dos años trabajando aquí. / Lleva trabajando aquí dos años.
+At first it was hard for me; however, I got used to it. | Al principio me costó; sin embargo, me acostumbré. / Al principio me costó mucho; sin embargo, me acostumbré. / Al principio fue difícil para mí; sin embargo, me acostumbré. / Al principio me costó, pero me acostumbré.
+She told me that she had lost her passport. | Me dijo que había perdido el pasaporte. / Me dijo que había perdido su pasaporte. / Me contó que había perdido el pasaporte.
+It kept on raining all night. (use seguir) | Siguió lloviendo toda la noche.
+I was tired, so I stayed at home. (a woman) | Estaba cansada, así que me quedé en (la) casa. / Estaba cansada, por eso me quedé en (la) casa.
+page: From beginning to end
+I realised that I had left the keys inside. | Me di cuenta de que había dejado las llaves adentro. / Me di cuenta de que había dejado las llaves dentro.
+When I was a child, we used to spend the holidays on a farm. (a woman) | Cuando era niña, pasábamos las vacaciones en una finca. / De niña, pasábamos las vacaciones en una finca.
+I was reading when suddenly someone knocked at the door. | Estaba leyendo cuando de repente [tocaron|golpearon] (a) la puerta. / Estaba leyendo cuando de repente alguien [tocó|golpeó] (a) la puerta. / Estaba leyendo cuando de pronto alguien [tocó|golpeó] (a) la puerta.
+In the end it was all a misunderstanding. | Al final todo fue un malentendido. / Al final, todo fue un malentendido. / Al final resultó que todo era un malentendido.
+They stopped talking when the boss came in. | Dejaron de hablar cuando entró el jefe. / Dejaron de hablar cuando el jefe entró. / Dejaron de hablar cuando entró la jefa.
+She said that she would help us, and she did. | Dijo que nos ayudaría, y lo hizo. / Dijo que nos iba a ayudar, y lo hizo.
+First go up this street and then turn left. (to a friend) | Primero sube por esta calle y luego [gira|voltea] a la izquierda. / Primero sube por esta calle y después [gira|voltea] a la izquierda. / Primero sube esta calle y luego [gira|voltea] a la izquierda.
+
+## b1-04
+main: \bsi \p{L}+|(?:deberías?|podrías?|podríamos|yo que tú|te (?:recomiendo|aconsejo|propongo)|cuando|hasta que|en cuanto|para que|sin que|antes de que|y si)
+scenes: sc-u32-a sc-u32-b sc-u32-d sc-u32-e sc-u32-c sc-u32-f
+writing: w-u32-01 w-u32-05 w-u32-06 w-u32-08 w-u33-10
+task n-b1-04-a | Advice for a friend with two offers | 75 160
+prompt: A friend has two job offers: one near home with less money, one abroad with more. Write to your friend (tú). Give three pieces of advice in three ways (deberías, yo que tú, te recomiendo que), say what will happen in each case (si + present, future), say what to do before deciding (antes de que, para que or cuando + subjunctive) and make one suggestion (¿y si...?).
+model: Hola, Sofi: qué buena noticia. Yo que tú, no contestaría hoy. Deberías hablar primero con tu familia, y te recomiendo que hagas una lista con todo lo bueno y lo malo. Si te vas, ganarás más plata, pero estarás lejos de tu mamá. Si te quedas, tendrás más tiempo para ti. Pregunta por el contrato antes de que sea tarde, y llámame cuando tengas la respuesta. ¿Y si cenamos el viernes para que me cuentes todo con calma?
+check: deberías or podrías + infinitive :: (?:deberías|podrías) \S*[aei]r
+check: yo que tú + conditional :: yo que tú,? (?:\S+ ){0,3}\S+ría
+check: te recomiendo que or te aconsejo que + subjunctive :: te (?:recomiendo|aconsejo|sugiero|pido) que \S+
+check: si + present, then the future, twice :: (?:(?:^|[\s.,])si [^.]*[\s\S]*){2}
+check: cuando, antes de que or para que + subjunctive :: (?:cuando|antes de que|para que|hasta que|en cuanto) \S+
+check: at least 6 sentences :: @minSentences n=6
+page: Advice and conditions
+If it rains tomorrow, we'll cancel the trip. | Si llueve mañana, cancelaremos el viaje. / Si llueve mañana, vamos a cancelar el viaje. / Si mañana llueve, cancelaremos el viaje.
+You should sleep a bit more. (to a friend) | Deberías dormir un poco más. / Debes dormir un poco más.
+Let me know when you arrive. (to a friend) | Avísame cuando llegues.
+I'm leaving you the keys so that you can come in. (to a friend) | Te dejo las llaves para que puedas entrar. / Te dejo las llaves para que entres.
+We have to leave before it starts to rain. | Tenemos que salir antes de que empiece a llover. / Tenemos que irnos antes de que empiece a llover. / Tenemos que salir antes de que comience a llover.
+How about having dinner at my place on Friday? (to a friend) | ¿Qué te parece cenar en mi casa el viernes? / ¿Qué te parece si cenamos en mi casa el viernes? / ¿Y si cenamos en mi casa el viernes?
+The party takes place every year in July. (use se celebra) | La fiesta se celebra todos los años en julio. / La fiesta se celebra cada año en julio.
+page: When, until, without
+I'll wait here until you come back. (to a friend) | Esperaré aquí hasta que vuelvas. / Voy a esperar aquí hasta que vuelvas. / Espero aquí hasta que vuelvas. / Esperaré aquí hasta que regreses.
+If I were you, I'd talk to a lawyer. (to a friend) | Yo que tú, hablaría con un abogado. / Yo en tu lugar hablaría con un abogado.
+The train left late because of the fog. | El tren salió con retraso por la niebla. / El tren salió tarde por la neblina. / El tren salió tarde por la niebla.
+It's great that we're all together. | Es [genial|buenísimo|maravilloso] que estemos todos juntos. / ¡Qué bueno que estemos todos juntos! / Es [genial|buenísimo|maravilloso] que todos estemos juntos.
+He always leaves without us seeing him. | Siempre se va sin que lo veamos. / Siempre sale sin que lo veamos.
+I wanted to ask you a favour. (to a friend, politely) | Quería pedirte un favor. / Te quería pedir un favor.
+Ask me if you don't understand something. (to a friend) | Pregúntame si no entiendes algo. / Si no entiendes algo, pregúntame.
+
+## b1-05
+main: \p{L}+(?:ara|aras|áramos|aran|iera|ieras|iéramos|ieran|era|eras|eran|jera|jeran)(?!\p{L})|habría|hubiera|(?:haya|hayas|hayan|hayamos) \p{L}+|\p{L}+ría(?!\p{L})
+scenes: sc-u40-a sc-u40-b sc-u40-c sc-u40-d sc-u40-f sc-u34-b
+writing: w-u40-07 w-u40-02 w-u40-09 w-u34-06 w-u41-02
+task n-b1-05-a | Another life | 75 160
+prompt: Imagine that you had been born in another country or in another time. Say where you would live and what you would do if you lived there now (si + past subjunctive, conditional, three times), one thing you would have done that you haven't done (habría + participle), one wish with ojalá + past subjunctive, and one thing you are glad has happened in your real life (me alegro de que + haya).
+model: Si fuera de Islandia, viviría en una casa roja cerca de un volcán. Si hiciera tanto frío todo el año, me quedaría en la casa leyendo y nadaría en aguas calientes. Si tuviera que pescar para vivir, no comería nunca, porque odio el mar. En esa vida habría aprendido a tocar el piano, y habría escrito dos novelas largas. A veces pienso: ojalá pudiera probarla un mes. Pero me alegro de que mis papás hayan decidido quedarse en Colombia.
+check: si + past subjunctive, twice :: (?:(?:^|[\s.,])si (?:\S+ ){0,3}\S+(?:ra|ras|ran|ramos|se)(?=[\s,])[\s\S]*){2}
+check: the conditional, three times :: (?:\S+ría(?:s|mos|n)?(?=[\s,.!?])[\s\S]*){3}
+check: habría + participle :: habría(?:s|mos|n)? \S+(?:ado|ido|cho|sto|rto|eto)
+check: ojalá + past subjunctive :: ojalá (?:\S+ ){0,2}\S+(?:ra|ras|ran|ramos)(?=[\s,.!?])
+check: me alegro de que + haya :: me aleg(?:ro de|ra) que (?:\S+ ){0,3}hay(?:a|as|an|amos)
+check: at least 6 sentences :: @minSentences n=6
+page: If
+If I were rich, I wouldn't work. | Si fuera rico, no trabajaría. / Si fuera rica, no trabajaría.
+I wish I could go with you. (use ojalá, to a friend) | Ojalá pudiera ir contigo.
+He asked me to help him. | Me pidió que lo ayudara. / Me pidió que le ayudara.
+I'm glad you've come. (to a friend) | Me alegro de que hayas venido. / Me alegra que hayas venido.
+Without the traffic, we would have arrived on time. | Sin el tráfico, habríamos llegado a tiempo. / Sin el trancón, habríamos llegado a tiempo.
+She talks as if she knew everything. | Habla como si lo supiera todo. / Habla como si supiera todo.
+What would you do if you had a lot of time? (to a friend) | ¿Qué harías si tuvieras mucho tiempo? / Si tuvieras mucho tiempo, ¿qué harías?
+page: Would, would have, may have
+They may already have left. (use es posible que) | Es posible que ya hayan salido. / Es posible que ya se hayan ido. / Es posible que hayan salido ya.
+What would you have done? (to a friend) | ¿Qué habrías hecho (tú)?
+If we lived closer, we'd see each other more. | Si viviéramos más cerca, nos veríamos más.
+I don't think she has called. | No creo que haya llamado.
+It would be great if you came on Sunday. (to a friend) | Sería [genial|buenísimo|chévere] que vinieras el domingo. / Sería [genial|buenísimo|chévere] si vinieras el domingo.
+I wanted them to be quiet. (use que) | Quería que se callaran. / Quería que hicieran silencio. / Quería que estuvieran callados.
+I would have bought the other one, but there wasn't any money. (a car) | (Yo) habría comprado el otro, pero no había [dinero|plata].
+
+## b1-06
+main: (?:me (?:alegr|molest|preocup|pon|da|enoj|duel|aburr|emocion)\p{L}*|te (?:preocup|entiend|compren)\p{L}*|entiendo|comprendo|siento|lo siento|miedo|no soporto|furios[oa]|nervios[oa]|triste|se (?:fue|durmió|puso|quedó|volvió)|me (?:voy|fui|dormí|quedé|puse))
+scenes: sc-u30-a sc-u30-b sc-u30-c sc-u34-a sc-u34-c
+writing: w-u30-02 w-u30-04 w-u30-08 w-u30-10 w-u30-12 w-u34-12
+page: Feelings
+I'm really glad that you got the job. (to a friend, haya) | Me alegro mucho de que te hayan dado el trabajo. / Me alegra mucho que te hayan dado el trabajo. / Me alegro mucho de que hayas conseguido el trabajo. / Me alegra mucho que hayas conseguido el trabajo.
+I'm afraid of dogs. | Me dan miedo los perros. / Les tengo miedo a los perros. / Tengo miedo a los perros. / Le tengo miedo a los perros.
+It bothers me that he arrives late. | Me molesta que llegue tarde.
+I fell asleep at ten and I woke up at three. | Me dormí a las diez y me desperté a las tres.
+I understand that you need time. (to a friend) | Entiendo que necesites tiempo. / Comprendo que necesites tiempo. / Entiendo que necesitas tiempo.
+She got furious when she read the letter. | Se puso furiosa cuando leyó la carta. / Se enfureció cuando leyó la carta.
+I'm so sorry about your grandfather. (to a friend, use lo de) | Siento mucho lo de tu abuelo. / Lamento mucho lo de tu abuelo.
+page: Reacting
+I'm worried that she hasn't called. | Me preocupa que no haya llamado. / Estoy preocupado porque no ha llamado. / Estoy preocupada porque no ha llamado.
+It's late. I'm leaving. | Ya es tarde. Me voy. / Es tarde. Me voy.
+I can't stand people lying to me. (use no soporto que) | No soporto que me mientan. / No soporto que la gente me mienta.
+How awful! And how are you now? (to a friend) | ¡Qué horror! ¿Y cómo estás ahora? / ¡Qué horrible! ¿Y cómo estás ahora? / ¡Qué terrible! ¿Y ahora cómo estás? / ¡Qué horror! ¿Y ahora cómo estás?
+It makes me sad that you're going. (to a friend) | Me pone triste que te vayas. / Me da tristeza que te vayas. / Me entristece que te vayas.
+I was speechless. (use quedarse) | Me quedé sin palabras. / Me quedé mudo. / Me quedé muda.
+Calm down, everything will be fine. (to a woman, a friend) | Tranquila, todo va a [salir|estar] bien. / Cálmate, todo va a [salir|estar] bien. / Tranquila, todo [saldrá|estará] bien. / Cálmate, todo [saldrá|estará] bien.
+
+## b1-07
+main: (?:me|te|le|nos|les) (?:gust|encant|interes|import|parec|molest|da igual)\p{L}*|prefier\p{L}+|sirv\p{L}+|vale|\bpor\b|\bpara\b|logr\p{L}+|consegu\p{L}+|me encargo|trabaj\p{L}+
+scenes: sc-u27-b
+writing: w-u29-04 w-u34-08
+task n-b1-07-a | The people you work or study with | 80 160
+prompt: Write about the people you work or study with. Say two things you like them to do and one thing you don't like them to do (me gusta que, me encanta que, no me gusta que + subjunctive), which you prefer: working alone or in a group, and why (prefiero ... a ...), and what doesn't matter to you (no me importa, me da igual).
+model: Trabajo en una oficina con seis personas. Me encanta que mi jefa llegue de buen humor y nos pregunte cómo estamos. También me gusta que almorcemos juntos los viernes. Lo que no me gusta es que algunos hablen por teléfono muy duro. Prefiero trabajar en grupo a trabajar sola, porque aprendo más y el día pasa más rápido. Me da igual el tamaño de la oficina y no me importa quedarme tarde de vez en cuando. Para mí, lo más importante es que la gente sea amable.
+check: me gusta que or me encanta que + subjunctive, twice :: (?:(?:gust|encant|interes|molest)\S+ (?:es )?que [\s\S]*){2}
+check: what you don't like :: no (?:me|nos) gusta
+check: prefiero ... a ... :: prefiero [^.]* (?:a|que) 
+check: no me importa or me da igual :: (?:no me importa|me da igual|me da lo mismo|me es igual)
+check: at least 5 sentences :: @minSentences n=5
+task n-b1-07-b | A letter for a job | 80 160
+prompt: You saw a job you like on the internet. Write to the company (usted): what job it is, what you do now and since when, what you are in charge of (encargarse de), one success of yours (logré, conseguí), what you want the job for (para) and when you can do an interview.
+model: Buenos días: Me llamo Daniel Gil y les escribo por el puesto de recepcionista. Llevo dos años en un hotel del centro, donde me encargo de las reservas y atiendo a los grupos. El año pasado logré que todas las llamadas se contestaran en un minuto. Hablo bien inglés y aprendo rápido. Busco este trabajo para crecer y para usar los idiomas. Tengo contrato hasta el 30 de abril. Puedo ir a una entrevista cualquier día por la tarde. Muchas gracias por su tiempo. Atentamente, Daniel Gil
+check: what you do and since when: llevo, desde, desde hace :: (?:llevo|desde)
+check: me encargo de :: (?:me encargo|encargado|encargada|estoy a cargo)
+check: a success: logré, conseguí :: (?:logré|conseguí|he logrado|he conseguido)
+check: para + infinitive :: para \S*[aei]r
+check: por: por el puesto, por su tiempo :: (?:^|\s)por \S+
+check: at least 6 sentences :: @minSentences n=6
+page: Likes and value
+I love it when you visit me. (to a friend, use que) | Me encanta que me visites. / Me encanta que vengas a visitarme.
+I prefer staying at home to going out in this weather. | Prefiero quedarme en (la) casa a salir con este clima. / Prefiero quedarme en (la) casa que salir con este clima. / Prefiero quedarme en (la) casa a salir con este tiempo.
+I don't mind waiting. | No me importa esperar. / Me da igual esperar. / No me molesta esperar.
+These shoes are on sale. | Estos zapatos están en oferta. / Estos zapatos están de oferta. / Estos zapatos están en promoción. / Estos zapatos están rebajados.
+I need the report for Monday. | Necesito el informe para el lunes.
+He works in a hotel and he's in charge of the bookings. | Trabaja en un hotel y se encarga de las reservas. / Trabaja en un hotel y está encargado de las reservas.
+What is this button for? | ¿Para qué sirve este botón? / ¿Para qué es este botón?
+page: What matters
+What do you think of the idea? (to a friend) | ¿Qué te parece la idea? / ¿Qué opinas de la idea? / ¿Qué piensas de la idea?
+I'm interested in you taking part. (to a friend, use me interesa que) | Me interesa que participes. / Me interesa que tú participes.
+They tried to win, but they didn't manage it. | Intentaron ganar, pero no lo lograron. / Intentaron ganar, pero no lo consiguieron. / Trataron de ganar, pero no lo lograron.
+For a Sunday, there's a lot of traffic. | Para ser domingo, hay mucho tráfico. / Para (ser) un domingo, hay mucho tráfico.
+What I like least is getting up early. | Lo que menos me gusta es madrugar. / Lo que menos me gusta es levantarme temprano.
+How much did you pay for the jacket? (to a friend) | ¿Cuánto pagaste por la chaqueta?
+He doesn't like us to talk about work at lunch. | No le gusta que hablemos de(l) trabajo en el almuerzo. / No le gusta que hablemos de(l) trabajo a la hora del almuerzo. / No le gusta que hablemos de(l) trabajo al almuerzo. / No le gusta que hablemos de(l) trabajo durante el almuerzo.
+
+## b1-08
+main: (?:podr|pued)\p{L}+|se puede|prohibid[oa]|no \p{L}+(?:es|as|a|e|an|en)(?!\p{L})|hay que|(?:es )?(?:obligatorio|necesario)|depende|me encantaría, pero|\p{L}+me\b|se me da|soy (?:muy )?(?:buen|mal)|sé \p{L}+
+scenes: sc-u27-c
+writing: w-u35-02 w-u35-06 w-u35-08 w-u35-10 w-u35-12 w-u32-14
+page: Ask, refuse, forbid
+Could you give me a hand with the move? (to a friend) | ¿Podrías echarme una mano con [la mudanza|el trasteo]? / ¿Me podrías echar una mano con la mudanza? / ¿Me puedes dar una mano con la mudanza? / ¿Podrías darme una mano con la mudanza?
+I'd love to, but I have to look after my parents. | Me encantaría, pero tengo que cuidar a mis [padres|papás].
+Smoking is forbidden here. | Está prohibido fumar aquí. / Aquí está prohibido fumar. / Prohibido fumar aquí.
+Don't come back late. (to a friend) | No vuelvas tarde. / No regreses tarde. / No llegues tarde.
+Can I pay by card? (use se puede) | ¿Se puede pagar con tarjeta?
+Voting isn't compulsory in this country. | Votar no es obligatorio en este país. / En este país no es obligatorio votar. / No es obligatorio votar en este país. / En este país, votar no es obligatorio.
+I'm very good at languages. (use bueno para, a man) | Soy muy bueno para los idiomas.
+page: Yes, no, it depends
+I'll try, but I can't promise. (use voy a) | Lo voy a intentar, pero no (te) lo puedo prometer. / Voy a intentarlo, pero no puedo prometerlo. / Voy a intentarlo, pero no te lo puedo prometer. / Voy a tratar, pero no puedo prometerlo.
+You have to arrive on time. (in general) | Hay que llegar puntual. / Hay que llegar a tiempo. / Uno tiene que llegar a tiempo.
+It all depends on the weather. | Todo depende del clima. / Todo depende del tiempo.
+Add the salt and mix well. (a recipe, formal) | Añada la sal y mezcle bien. / Agregue la sal y mezcle bien. / Agregue sal y mezcle bien.
+Photographs may not be taken in the room. | No se pueden tomar fotos en la sala. / No se pueden tomar fotografías en la sala. / No se permite tomar fotos en la sala. / Está prohibido tomar fotos en la sala.
+Do you mind if I open the window? (formal) | ¿Le importa si abro la ventana? / ¿Le molesta si abro la ventana? / ¿Le importa que abra la ventana?
+I don't know how I'm going to finish this. | No sé cómo voy a terminar esto. / No sé cómo voy a acabar esto.
+
+## b1-09
+main: (?:sabes si|sabe si|podría (?:decirme|confirmarme|hablar)|me gustaría saber|quería (?:saber|preguntar|hablar)|no sé (?:si|qué|dónde|cuándo|cómo)|no sabía|me di cuenta|cuenta|perdón|disculp|llam[aoe]\p{L}*|de verdad|qué (?:bien|mal)|dice que|oí|he oído|que (?:te|le|lo|me) \p{L}+|supongo)
+scenes: sc-u37-c sc-u41-a sc-u41-b sc-u41-c sc-u40-e
+writing: w-u37-06 w-u37-08 w-u37-02 w-u37-04 w-u38-08 w-u33-06
+page: Talking and calling
+Do you know if the museum opens on Mondays? (to a friend) | ¿Sabes si el museo abre los lunes? / ¿Sabes si los lunes abre el museo?
+I'm calling to ask if you have a table for tonight. (to a restaurant) | Llamo para preguntar si tienen mesa para esta noche. / Llamo para preguntar si tienen una mesa para esta noche. / Llamaba para preguntar si tienen mesa para esta noche. / Llamo a preguntar si tienen mesa para esta noche.
+Sorry to interrupt you, but I have a question. (formal) | Perdón que lo interrumpa, pero tengo una pregunta. / Perdone que lo interrumpa, pero tengo una pregunta. / Disculpe que lo interrumpa, pero tengo una pregunta. / Perdón que la interrumpa, pero tengo una pregunta. / Disculpe que la interrumpa, pero tengo una pregunta. / Perdone que la interrumpa, pero tengo una pregunta.
+I didn't know that they had moved house. | No sabía que se habían mudado. / No sabía que se habían trasteado. / No sabía que se habían cambiado de casa.
+Really? I wasn't expecting it. | ¿De verdad? No me lo esperaba. / ¿En serio? No me lo esperaba. / ¿De verdad? No lo esperaba.
+I realised that it was late. | Me di cuenta de que era tarde.
+I suppose he'll arrive in an hour. | Supongo que llegará en una hora. / Supongo que llega en una hora. / Supongo que va a llegar en una hora.
+page: Messages and indirect questions
+Could you tell me what time the next bus leaves? (formal) | ¿Podría decirme a qué hora sale el próximo bus? / ¿Me podría decir a qué hora sale el próximo bus? / ¿Me puede decir a qué hora sale el próximo bus?
+We haven't heard anything from Marta. | No hemos sabido nada de Marta. / No hemos oído nada de Marta. / No hemos tenido noticias de Marta.
+Please tell her to call me. (formal, use dígale) | Por favor, dígale que me llame. / Dígale que me llame, por favor.
+One thing before you go on. (to a friend, subjunctive) | Una cosa antes de que sigas. / Solo una cosa antes de que sigas.
+And then what happened? Go on! (to a friend) | ¿Y qué pasó después? ¡Sigue! / ¿Y entonces qué pasó? ¡Sigue! / ¿Y luego qué pasó? ¡Sigue! / ¿Y entonces qué pasó? ¡Sigue contando!
+I'd like to know how much it costs. | Me gustaría saber cuánto cuesta. / Quería saber cuánto cuesta. / Quisiera saber cuánto cuesta. / Me gustaría saber cuánto vale.
+I've heard that the new manager is from Cali. | He oído que el nuevo gerente es de Cali. / Oí que el nuevo gerente es de Cali. / He oído que la nueva gerente es de Cali. / Me dijeron que el nuevo gerente es de Cali.
+
+## b1-10
+main: (?:con|de|en|por|para|a) (?:el|la|los|las) (?:que|cual)|donde|se parece|parece|\p{L}+ísim[oa]s?|(?:el|la|los|las) (?:\p{L}+ )?(?:más|mejor|peor)|al fondo|junto a|por todas partes|en ninguna parte|arriendo|se acerc|se alej|cumpl\p{L}+|tiene|lleva|aspecto
+scenes:
+writing: w-u33-04 w-u33-12 w-u30-06
+task n-b1-10-a | Someone who matters to you | 90 180
+prompt: Describe someone who matters to you, in a paragraph or two: what he or she looks like, who he or she takes after (parecerse a), what he or she is like and what you think of it, a thing or place with which you always connect this person (el ... con el que, la ... en la que), and one moment you remember.
+model: Mi tía Elvira es bajita y delgada, y tiene el pelo blanco y cortísimo. Se parece mucho a mi abuela, sobre todo en los ojos. Cumplió ochenta años en marzo, pero parece mucho más joven. Es la persona más terca de la familia, aunque para mí esa es su mejor cualidad: nunca se rinde. La cocina en la que pasa los domingos está llena de plantas por todas partes, y la radio con la que escucha tangos es más vieja que yo. Recuerdo el día que se fue la luz en todo el barrio. Ella prendió una vela, se sentó junto a la ventana y cantó hasta que volvió. Desde entonces, la oscuridad no me da miedo.
+check: what the person looks like: tiene, es, lleva :: (?:tiene|lleva|es (?:alt|baj|delgad|fuert|rubi|moren|bonit|guap))
+check: parecerse a, or parece :: (?:se parece a|se parece mucho a|se parecen|parece)
+check: a preposition + el que, la que: con la que, en el que :: (?:con|en|de|por|para|a) (?:el|la|los|las) (?:que|cual)
+check: an adjective in ísimo, or el más, la más :: (?:ísim[oa]s?|(?:el|la|los|las) (?:\S+ )?(?:más|mejor))
+check: one moment, in the preterite :: (?:\S+(?:ó|é|í|aron|ieron)|fue|hizo|dijo)(?=[\s,.!?])
+check: at least 7 sentences :: @minSentences n=7
+task n-b1-10-b | A flat to rent | 80 160
+prompt: You are letting your flat for six months. Write the advert, or a letter to someone who asked: where it is, how many rooms and what they are like, what is at the end of the corridor, beside the kitchen and all around, the rent and what is included, and who you think it is best for.
+model: Arriendo apartamento amoblado en Teusaquillo, a dos cuadras del parque. Tiene dos habitaciones, una sala luminosísima y un balcón en el que caben cuatro sillas. La cocina queda al fondo del pasillo, junto al patio de ropas. El barrio es uno de los más tranquilos del centro, con árboles por todas partes. El arriendo es de un millón ochocientos mil pesos; la administración está incluida, pero los servicios no. El edificio tiene ascensor, pero no parqueadero. Es ideal para una pareja a la que le guste caminar. Se reciben mascotas.
+check: the rent and what is included: arriendo, incluido :: (?:arriendo|incluid|administración|servicios)
+check: where things are: al fondo, junto a, al lado de :: (?:al fondo|junto a|al lado de|enfrente|alrededor|arriba|abajo|por todas partes)
+check: a preposition + el que, la que :: (?:con|en|de|por|para|a) (?:el|la|los|las) (?:que|cual)
+check: a superlative: de los más, ísimo, el mejor :: (?:ísim[oa]s?|(?:el|la|los|las) (?:\S+ )?(?:más|mejor))
+check: at least 6 sentences :: @minSentences n=6
+page: People and places
+The pen I write with was a present from my grandmother. | El [bolígrafo|esfero] con el que escribo fue un regalo de mi abuela. / El [bolígrafo|esfero] con el cual escribo fue un regalo de mi abuela.
+He looks a lot like his father. | Se parece mucho a su [papá|padre].
+I'm exhausted. (use ísimo, a man) | Estoy cansadísimo. / Estoy agotadísimo.
+It was the best concert of the year. | Fue el mejor concierto del año.
+Is the electricity included in the rent? | ¿La luz está incluida en el arriendo? / ¿Está incluida la luz en el arriendo?
+There were people everywhere. | Había gente por todas partes. / Había gente en todas partes. / Había gente por todos lados.
+How old will you be this year? (to a friend, use cumplir) | ¿Cuántos años cumples este año? / ¿Cuántos años vas a cumplir este año?
+page: In detail
+The people I told you about are arriving this afternoon. (to a friend) | Las personas de las que te hablé llegan esta tarde. / Las personas de quienes te hablé llegan esta tarde. / La gente de la que te hablé llega esta tarde.
+The boat was slowly getting closer to the port. | El barco se acercaba poco a poco al puerto. / El barco se acercaba lentamente al puerto. / El barco se iba acercando poco a poco al puerto. / El barco se acercaba al puerto poco a poco.
+He was a man with a quiet look, with green eyes and a white beard. | Era un hombre de aspecto tranquilo, con ojos verdes y barba blanca. / Era un hombre de aspecto tranquilo, de ojos verdes y barba blanca.
+My house is the last one on the left, next to the river. | Mi casa es la última a la izquierda, junto al río. / Mi casa es la última a la izquierda, al lado del río.
+I haven't seen him anywhere. | No lo he visto en ninguna parte. / No lo he visto por ninguna parte. / No lo he visto en ningún lado.
+Although she's sixty, she seems much younger. | Aunque tiene sesenta años, parece mucho más joven. / Aunque tiene sesenta, parece mucho más joven. / Aunque tiene sesenta años, se ve mucho más joven.
+What shape is the table? It's round. (two people) | ¿Qué forma tiene la mesa? Es redonda. / ¿De qué forma es la mesa? Es redonda.
+
+## b1-11
+main: \bcomo \p{L}+|\bpor \p{L}+r\b|porque|así que|o sea que|por (?:lo )?tanto|de modo que|igual de|más de|más que|tanto como|la mayoría|por ciento|el doble|la mitad|cada vez|un cuarto|tan \p{L}+ que|aument\p{L}+|debido a|a causa de|en total
+scenes: sc-u38-a sc-u38-c sc-u36-b
+writing: w-u36-07 w-u36-12 w-u36-09 w-u37-10 w-u37-12 w-u38-04
+page: Causes and results
+He missed the bus because he left late. (use por + infinitive) | Perdió el bus por salir tarde. / Lo dejó el bus por salir tarde.
+As I didn't have a key, I had to wait outside. | Como no tenía llave, tuve que esperar afuera. / Como no tenía llaves, tuve que esperar afuera. / Como no tenía llave, tuve que esperar fuera.
+I don't know the city, so I can't help you. (use o sea que, to a friend) | No conozco la ciudad, o sea que no puedo ayudarte. / No conozco la ciudad, o sea que no te puedo ayudar.
+This flat is just as expensive as the other one. (use igual de) | Este apartamento es igual de caro que el otro.
+Most of the students passed the exam. | La mayoría de los estudiantes [pasó|aprobó] el examen. / La mayoría de los estudiantes [pasaron|aprobaron] el examen.
+Prices went up ten per cent. | Los precios subieron (un) diez por ciento. / Los precios aumentaron (un) diez por ciento.
+There are more than a hundred people in the room. | Hay más de cien personas en la sala. / En la sala hay más de cien personas.
+page: More and more
+There are more and more tourists. | Hay cada vez más turistas. / Cada vez hay más turistas.
+She arrived so tired that she fell asleep on the sofa. | Llegó tan cansada que se durmió en el sofá. / Llegó tan cansada que se quedó dormida en el sofá.
+Half of my salary goes on rent. | La mitad de mi [sueldo|salario] se va en (el) arriendo. / La mitad de mi [sueldo|salario] se me va en (el) arriendo.
+In total, twelve people came. | En total vinieron doce personas. / En total, vinieron doce personas. / Vinieron doce personas en total.
+He runs more than anyone in the team. | Corre más que cualquiera del equipo. / Corre más que nadie en el equipo. / Corre más que cualquiera en el equipo.
+It's cold; therefore, the match is cancelled. | Hace frío; por lo tanto, el partido se cancela. / Hace frío; por lo tanto, el partido está cancelado. / Hace frío; por lo tanto, se cancela el partido. / Hace frío; por tanto, el partido se cancela.
+I don't know what to do with so much free time. | No sé qué hacer con tanto tiempo libre.
+
+## b1-12
+main: (?:felici|feliz|que (?:te|le|les|lo|la|se|todo|tengas|cumplas|descanses|disfrutes)|cuídate|perdón|perdon|discul|lo siento|es que|no pasa nada|no te preocupes|cuidado|no \p{L}+(?:es|as|a|e)\b|me parece (?:muy )?mal|está mal|no está bien|podrías haber|deberías haber|te lo dije)
+scenes: sc-u27-a
+writing: w-u39-02 w-u41-06 w-u41-08
+task n-b1-12-a | Five messages | 75 180
+prompt: Write five short messages: to a cousin who has finished university; to a friend who is travelling tomorrow; to your neighbour (usted), to apologise for the noise last night and explain (es que); to a friend who has said sorry to you; and to a friend who is going to buy a car without seeing it (warn him).
+model: Andrés, ¡felicitaciones por el grado! Estoy muy orgullosa de ti. Que celebres mucho.\nSara, ¡buen viaje! Que te vaya muy bien y que descanses. Cuídate mucho.\nDon Pedro, disculpe el ruido de anoche. Es que mi hermana cumplía años y no nos dimos cuenta de la hora. No volverá a pasar.\nClara, no te preocupes, no pasa nada. Ya se me olvidó.\nJulio, ten cuidado con ese carro. No lo compres sin verlo, que te pueden engañar.
+check: congratulate: felicitaciones, felicidades :: felici(?:taciones|dades)
+check: wish with que + subjunctive: que te vaya bien, que descanses :: (?:^|[\s¡.])que (?:te |le |lo |la )?\S+
+check: apologise and explain: disculpe, es que :: (?:disculp|perdon|lo siento)[\s\S]*es que
+check: accept an apology: no pasa nada, no te preocupes :: (?:no pasa nada|no te preocupes|tranquil[oa]|no importa|no fue nada|no hay problema)
+check: warn: ten cuidado, cuidado con, no + subjunctive :: (?:cuidado|no (?:lo |la |te )?\S+(?:es|as)\b|ojo)
+page: Courtesy
+Congratulations on your degree! | ¡Felicitaciones por tu grado! / ¡Felicitaciones por el grado! / ¡Felicidades por tu grado! / ¡Felicitaciones por su grado!
+Sleep well, tomorrow is a long day. (to a friend, use que) | Que descanses, mañana es un día largo. / Que duermas bien, mañana es un día largo.
+I'm sorry, I had my phone on silent. (to a friend, use es que) | Perdón, es que tenía el celular en silencio. / Lo siento, es que tenía el celular en silencio. / Disculpa, es que tenía el celular en silencio. / Perdona, es que tenía el celular en silencio.
+Never mind, it doesn't matter. | No pasa nada, no importa. / No te preocupes, no importa. / Tranquilo, no importa. / No importa, no pasa nada.
+Careful with the dog: it sometimes bites. | Cuidado con el perro: a veces muerde. / Ten cuidado con el perro: a veces muerde. / Cuidado con el perro, a veces muerde.
+It's not right that you haven't called all week. (to a friend) | No está bien que no hayas llamado en toda la semana. / Está mal que no hayas llamado en toda la semana.
+Good afternoon, Mr Ruiz. It's a pleasure to see you again. (formal) | Buenas tardes, señor Ruiz. Es un placer verlo de nuevo. / Buenas tardes, señor Ruiz. Es un placer volver a verlo. / Buenas tardes, señor Ruiz. Es un gusto verlo otra vez. / Buenas tardes, señor Ruiz. Es un placer verlo otra vez. / Buenas tardes, señor Ruiz. Es un gusto volver a verlo.
+page: Wishes and warnings
+Happy New Year to the whole family! | ¡Feliz Año Nuevo a toda la familia! / ¡Feliz año nuevo para toda la familia!
+Don't cross there: there's no traffic light. (to a friend) | No cruces ahí: no hay semáforo. / No cruces por ahí: no hay semáforo. / No cruces ahí, no hay semáforo.
+Excuse me for arriving late. (formal) | Disculpe por llegar tarde. / Perdone por llegar tarde. / Disculpe que llegue tarde. / Perdone que llegue tarde. / Perdón por llegar tarde.
+You could have told me. (to a friend) | Podrías habérmelo dicho. / Me lo podrías haber dicho. / Me podrías haber dicho. / Me lo habrías podido decir. / Podrías haberme dicho.
+Have a lot of fun at the party! (to a friend, use que) | ¡Que te diviertas mucho en la fiesta! / ¡Que disfrutes mucho la fiesta! / ¡Que disfrutes mucho de la fiesta!
+How are you? Much better, thank you. And you? (two friends) | ¿Cómo estás? Mucho mejor, gracias. ¿Y tú? / ¿Cómo estás? Mucho mejor, gracias, ¿y tú?
+Good luck with the interview! Everything will go well. (to a friend) | ¡(Mucha) suerte con la entrevista! Todo va a salir bien. / ¡(Mucha) suerte en la entrevista! Todo va a salir bien. / ¡Suerte con la entrevista! Todo saldrá bien. / ¡Suerte en la entrevista! Todo te va a salir bien. / ¡Suerte en la entrevista! Todo saldrá bien.
+
+## b1-13
+main: (?:en primer lugar|primero|segundo|además|por otro lado|en conclusión|en resumen|por ejemplo|es decir|sabían|les voy|voy a hablar|querid[oa]|te escribo|le escribo|les escribo|abrazos?|atentamente|noticias?|según|medio ambiente|sin embargo|finalmente|hoy)
+scenes: sc-u39-a sc-u39-b sc-u39-c
+writing: w-u39-04 w-u39-06 w-u39-10 w-u38-10
+task n-b1-13-a | A letter after a long time | 90 200
+prompt: Write a personal letter (tú) to a friend you haven't written to for a long time. Open it, ask how he or she is, explain why you haven't written, tell one piece of news about you and one about your town or the environment (según...), say what you hope, and sign off warmly.
+model: Querido Martín: ¿Cómo estás? Espero que muy bien. Perdóname por no haberte escrito antes: este año ha sido una locura. Te escribo porque tengo una noticia que contarte: por fin abrimos la librería. Al principio no venía nadie, pero ahora hacemos lecturas los viernes y se llena. Por aquí, sin embargo, no todo está bien. Según el periódico, el río está más sucio que nunca, así que los vecinos empezamos a recoger basura los domingos. Además, sembramos cien árboles. Me encantaría que vinieras a verlo. Espero que me escribas pronto y me cuentes todo. Un abrazo muy fuerte, Inés
+check: open it: querido, querida, hola :: (?:querid[oa]|hola)
+check: explain why: perdóname, porque, es que :: (?:perd[óo]n|porque|es que|como no)
+check: según :: según
+check: a linking word: sin embargo, además, por eso, en cambio :: (?:sin embargo|además|por eso|en cambio|por otro lado|así que)
+check: what you hope: espero que, ojalá :: (?:espero que|ojalá|me encantaría que)
+check: sign off: un abrazo, un beso, abrazos :: (?:abrazos?|besos?|cariño)
+check: at least 8 sentences :: @minSentences n=8
+page: Letters and talks
+I'm writing because I have some news to tell you. (to a friend) | Te escribo porque tengo una noticia que contarte. / Te escribo porque tengo una noticia para contarte. / Te escribo porque te tengo una noticia. / Te escribo porque tengo noticias para contarte.
+First, I'll talk about the problem, and then about the solutions. | Primero hablaré del problema y luego de las soluciones. / Primero voy a hablar del problema y después de las soluciones. / Primero hablaré del problema y después de las soluciones. / Primero voy a hablar del problema y luego de las soluciones.
+According to the mayor's office, nobody was injured. | Según la alcaldía, no hay heridos. / Según la alcaldía, no hubo heridos. / Según la alcaldía, nadie resultó herido.
+A big hug to the whole family. | Un abrazo fuerte a toda la familia. / Un abrazo grande a toda la familia. / Un fuerte abrazo para toda la familia. / Un abrazo muy fuerte a toda la familia.
+Did you know that a third of the food is thrown away? (to a group) | ¿Sabían que un tercio de la comida se bota? / ¿Sabían que se bota un tercio de la comida? / ¿Sabían que un tercio de la comida se tira? / ¿Sabían que la tercera parte de la comida se bota?
+In conclusion, recycling isn't difficult. | En conclusión, reciclar no es difícil.
+There are several kinds of museums: for example, the art ones. | Hay varios tipos de museos: por ejemplo, los de arte. / Hay varias clases de museos: por ejemplo, los de arte.
+page: News and compositions
+Last weekend we went hiking in the mountains. | El fin de semana pasado fuimos a caminar a la montaña. / El fin de semana pasado fuimos a caminar por la montaña. / El fin de semana pasado fuimos de caminata a la montaña. / El fin de semana pasado fuimos a caminar en las montañas.
+The road is closed because of a landslide. | La carretera está cerrada por un derrumbe. / La vía está cerrada por un derrumbe. / La carretera está cerrada debido a un derrumbe.
+We should protect the environment. | Deberíamos proteger el medio ambiente. / Debemos proteger el medio ambiente. / Deberíamos cuidar el medio ambiente.
+On the one hand it's cheap; on the other, it's far away. | Por un lado es barato; por (el) otro, [está|queda] lejos. / Por un lado, es barato; por otro, es lejos. / Por una parte es barato; por otra, [está|queda] lejos.
+Yours sincerely, Laura Gómez. (a formal letter) | Atentamente, Laura Gómez. / Cordialmente, Laura Gómez.
+In other words, nothing went as we had planned. | Es decir, nada salió como habíamos planeado. / O sea, nada salió como habíamos planeado. / En otras palabras, nada salió como habíamos planeado.
+Thank you for your attention. Are there any questions? (a talk) | Gracias por su atención. ¿Hay preguntas? / Gracias por su atención. ¿Hay alguna pregunta? / Muchas gracias por su atención. ¿Hay alguna pregunta? / Gracias por su atención. ¿Tienen preguntas? / Gracias por su atención. ¿Tienen alguna pregunta?
+
+## b1-14
+main: (?:mid\p{L}+|metros?|centímetros|pesa|kilos?|dur[oa]|bland[oa]|suave|húmed[oa]|sec[oa]|frágil|resistente|lis[oa]|áspero|huele|olía|sabe a|suena|se (?:ve|oye|oía|veía)|llen[oa]|vací[oa]|libre|ocupad[oa]|(?:está|están|quedó|quedaron|estaba|estaban) (?:bien |ya |muy )?\p{L}+(?:ad|id|t|ch)[oa]s?)
+scenes: sc-u33-c
+writing: w-u34-10 w-u38-12
+task n-b1-14-a | A shop to rent, exactly | 80 160
+prompt: You are looking for a shop to rent and you have visited one. Write to your partner in the business: its size in metres, what it smells and sounds like, the state of the floor, the walls and the windows (está or quedó + participle), what is damp, hard, soft or fragile, what is full, empty, free or taken, and whether you want it.
+model: Fui a ver el local. Mide sesenta metros cuadrados y tiene tres metros de alto. El piso es de madera dura y está recién pintado, pero una pared está húmeda y huele a encierro. Las ventanas quedaron bien arregladas: casi no se oye la calle. La estantería es frágil y está medio rota. La bodega está vacía, y el local de al lado, ocupado por una peluquería. La cocina está sucia, pero eso se lava. El mostrador es liso y resistente. A mí me gustó, y todavía está libre.
+check: its size: mide, metros :: (?:mide|metros)
+check: what it smells or sounds like: huele a, se oye, suena :: (?:huele|se oye|suena|se ve|se siente)
+check: está or quedó + participle: está pintado, quedó arreglada :: (?:está|están|quedó|quedaron) (?:\S+ )?\S+(?:ad|id|t|st|ch)[oa]s?(?=[\s,.])
+check: húmedo, duro, blando, frágil, liso... :: (?:húmed|dur|bland|frágil|lis|áspero|resistente|sec|suave)
+check: vacío, lleno, libre or ocupado :: (?:vací|llen|libre|ocupad|disponible)
+check: at least 6 sentences :: @minSentences n=6
+page: Size, feel and state
+How tall are you? I'm one metre eighty. (two friends) | ¿Cuánto mides? Mido un metro ochenta. / ¿Cuánto mides? Mido uno ochenta. / ¿Cuánto mides? Mido un metro con ochenta.
+The towel is still damp. | La toalla todavía está húmeda. / La toalla sigue húmeda. / La toalla está húmeda todavía. / La toalla aún está húmeda.
+This ice cream doesn't taste of anything. | Este helado no sabe a nada.
+The parcel is already wrapped. | El paquete ya está envuelto. / El paquete está envuelto ya.
+The room was full, but we found a free chair. | La sala estaba llena, pero encontramos una silla libre. / El salón estaba lleno, pero encontramos una silla libre.
+It smells of coffee in the whole house. | Huele a café en toda la casa. / En toda la casa huele a café. / Toda la casa huele a café.
+Be careful: the vase is fragile. (to a friend) | Ten cuidado: el jarrón es frágil. / Cuidado: el jarrón es frágil. / Ten cuidado: el florero es frágil.
+page: Exactly
+The flat has sixty square metres. | El apartamento tiene sesenta metros cuadrados. / El apartamento mide sesenta metros cuadrados. / El apartamento es de sesenta metros cuadrados.
+You couldn't see anything: everything was dark. (in general) | No se veía nada: todo estaba oscuro. / No se veía nada: estaba todo oscuro. / No se podía ver nada: todo estaba oscuro.
+I like soft pillows and hard beds. | Me gustan las almohadas blandas y las camas duras. / Me gustan las almohadas suaves y las camas duras.
+The bridge was finished in 2020. (use quedar) | El puente quedó terminado en 2020. / El puente quedó listo en 2020.
+Speak quietly: the baby is asleep. (to a friend) | Habla en voz baja: el bebé está dormido. / Habla bajito: el bebé está dormido. / Habla en voz baja: el bebé está durmiendo. / Habla pasito: el bebé está dormido. / Habla en voz baja: la bebé está dormida. / Habla bajito: el bebé está durmiendo.
+The walls are well painted, but the door is broken. | Las paredes están bien pintadas, pero la puerta está rota. / Las paredes están bien pintadas, pero la puerta está dañada.
+The seat next to me was empty. | El asiento de al lado estaba vacío. / El puesto de al lado estaba vacío. / El asiento (que estaba) a mi lado estaba vacío. / El puesto a mi lado estaba vacío.
+
+## b1-15
+main: (?:brind\p{L}+|salud|por (?:l[oa]s|nuestr\p{L}+|est[ea]|ti|ustedes|usted|el|la)|importante|sobre todo|en particular|recuerd\p{L}+|no olvid\p{L}+|destac\p{L}+)
+scenes:
+writing:
+task n-b1-15-a | A toast | 60 130
+prompt: Write the toast for a friend's wedding or for a colleague who is leaving: greet everyone, say why you are all there, tell one short story about the person, say what you wish (que + subjunctive, ojalá) and raise your glass (brindemos por).
+model: Buenas noches a todos. Estamos aquí para celebrar a Lucía, que se va después de doce años con nosotros. Cuando llegué a la empresa, no conocía a nadie, y ella me invitó a almorzar el primer día. Nunca se me va a olvidar. Lucía, que te vaya muy bien en Cali y que encuentres compañeros que se rían tanto como tú. Ojalá vuelvas a visitarnos. Brindemos por Lucía y por este nuevo comienzo. ¡Salud!
+check: raise your glass: brindemos, brindo, un brindis :: (?:brind|alcemos|levantemos)
+check: por + the person or thing :: (?:brind\S+|copas?|vasos?) por|^(?=[\s\S]*por )[\s\S]*
+check: a wish: que + subjunctive or ojalá :: (?:que (?:te|le|les|sean|seas|tengas|tengan|encuentres|todo)|ojalá)
+check: salud :: salud
+check: at least 5 sentences :: @minSentences n=5
+task n-b1-15-b | What you must not forget | 70 140
+prompt: You are going away and somebody is looking after your flat. Write the instructions and make the important points stand out: sobre todo, en particular, lo más importante, recuerda, no olvides. Cover the keys, the plants, the rubbish and one thing that is fragile.
+model: Hola, Nico. Gracias por cuidar el apartamento. Lo más importante: las llaves se quedan siempre en la cocina. Riega las plantas los martes, en particular la de la ventana, que se seca rápido. No olvides sacar la basura el jueves por la noche. Sobre todo, ten cuidado con la lámpara de la sala, porque es muy frágil. Recuerda cerrar bien la puerta: hay que darle dos vueltas a la llave. Cualquier cosa, llámame.
+check: lo más importante or es importante :: (?:lo más importante|es (?:muy )?importante|lo principal)
+check: sobre todo or en particular :: (?:sobre todo|en particular|especialmente)
+check: recuerda or no olvides :: (?:recuerda|no olvides|no te olvides|ten en cuenta|acuérdate)
+check: at least 5 sentences :: @minSentences n=5
+page: Toasts and important points
+To the bride and groom! Congratulations! | ¡Por los novios! ¡Felicidades! / ¡Por los novios! ¡Felicitaciones!
+Let's drink to this new beginning. (use brindemos) | Brindemos por este nuevo comienzo. / Brindemos por este comienzo.
+Above all, don't forget to confirm the booking. (to a friend) | Sobre todo, no olvides confirmar la reserva. / Sobre todo, no te olvides de confirmar la reserva.
+It's important to check the document before sending it. | Es importante revisar el documento antes de enviarlo. / Es importante revisar el documento antes de mandarlo.
+Remember that the meeting is at nine. (to a friend) | Recuerda que la reunión es a las nueve. / Acuérdate de que la reunión es a las nueve.
+I'd like to propose a toast to my parents. | Quiero proponer un brindis por mis [padres|papás]. / Me gustaría proponer un brindis por mis [padres|papás]. / Quisiera proponer un brindis por mis [padres|papás].
+The second paragraph, in particular, is wrong. | El segundo párrafo, en particular, está mal. / En particular, el segundo párrafo está mal.

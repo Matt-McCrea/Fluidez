@@ -322,24 +322,28 @@
        "why": "ة becomes ت, and my = ـِي."
       },
       {
-       "q": "our family",
+       "q": "Who is this?",
        "options": [
-        "عَائِلَتُهَا",
-        "الْعَائِلَتُنَا",
-        "عَائِلَتُنَا"
+        "her grandmother",
+        "his grandmother",
+        "my grandmother"
        ],
-       "answer": 2,
-       "why": "our = ـنَا, and no الْ with an ending."
+       "answer": 0,
+       "why": "ـهَا = her.",
+       "x": "هٰذِهِ جَدَّتُهَا.",
+       "tr": "hādhihi jaddatuhā."
       },
       {
-       "q": "his friend (the friend is a woman)",
+       "q": "Who is at home?",
        "options": [
-        "صَدِيقَتُهَا",
-        "صَدِيقَتُهُ",
-        "صَدِيقُهُ"
+        "my father",
+        "my mother",
+        "both of them"
        ],
-       "answer": 1,
-       "why": "صَدِيقَة because the friend is a woman, ـهُ because it's his."
+       "answer": 0,
+       "why": "وَالِدِي = my father.",
+       "x": "وَالِدِي فِي الْبَيْتِ، وَوَالِدَتِي لَيْسَتْ هُنَا.",
+       "tr": "wālidī fī l-bayt, wa wālidatī laysat hunā."
       },
       {
        "q": "my book",
@@ -362,14 +366,16 @@
        "why": "To a woman the ending is ـكِ."
       },
       {
-       "q": "in his room",
+       "q": "What does this mean?",
        "options": [
-        "فِي غُرْفَتِهَا",
-        "فِي غُرْفَتِي",
-        "فِي غُرْفَتِهِ"
+        "Is my sister an engineer?",
+        "Are you an engineer?",
+        "Is your sister an engineer?"
        ],
        "answer": 2,
-       "why": "After -i, his is ـهِ."
+       "why": "أُخْتُكِ = your sister.",
+       "x": "هَلْ أُخْتُكِ مُهَنْدِسَةٌ؟",
+       "tr": "hal ukhtuki muhandisa?"
       }
      ]
     },
@@ -589,6 +595,66 @@
        "x": "زَوْجَتُهُ",
        "en": "his wife",
        "tr": "zawjatuhu"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about two people in your family or two friends: who they are and their names.",
+       "checks": [
+        {
+         "label": "my ...",
+         "type": "contains",
+         "any": [
+          "والدي",
+          "والدتي",
+          "أخي",
+          "وأخي",
+          "أختي",
+          "وأختي",
+          "ابني",
+          "وابني",
+          "ابنتي",
+          "وابنتي",
+          "بنتي",
+          "وبنتي",
+          "زوجي",
+          "وزوجي",
+          "زوجتي",
+          "وزوجتي",
+          "جدي",
+          "وجدي",
+          "جدتي",
+          "وجدتي",
+          "صديقي",
+          "وصديقي",
+          "صديقتي",
+          "وصديقتي",
+          "حفيدتي",
+          "وحفيدتي",
+          "عائلتي",
+          "وعائلتي",
+          "أبي",
+          "وأبي",
+          "أمي",
+          "وأمي"
+         ]
+        },
+        {
+         "label": "a name",
+         "type": "contains",
+         "any": [
+          "اسمه",
+          "واسمه",
+          "اسمها",
+          "واسمها"
+         ]
+        }
+       ],
+       "model": "أُخْتِي اسْمُهَا سَارَةُ. صَدِيقِي اسْمُهُ سَامِي."
       }
      ]
     }
@@ -922,24 +988,40 @@
        "why": "لِي for family, and no الْ on the noun."
       },
       {
-       "q": "Nora is at Huda's.",
+       "q": "What does this mean?",
        "options": [
-        "نُورَا عِنْدَ هُدَى",
-        "هُدَى عِنْدَ نُورَا",
-        "عِنْدَ نُورَا هُدَى"
+        "I have money on me.",
+        "He has no money on him.",
+        "I have no money on me."
        ],
-       "answer": 0,
-       "why": "عِنْدَ + the person whose home it is."
+       "answer": 2,
+       "why": "مَعِي = with me.",
+       "x": "لَيْسَ مَعِي نُقُودٌ.",
+       "tr": "laysa maʿī nuqūd."
       },
       {
-       "q": "We have a big car.",
+       "q": "Whose bag is it?",
        "options": [
-        "عِنْدَنَا السَّيَّارَةُ الْكَبِيرَةُ",
-        "عِنْدَنَا سَيَّارَةٌ كَبِيرَةٌ",
-        "عِنْدَهَا سَيَّارَةٌ كَبِيرَةٌ"
+        "Dina's",
+        "ours",
+        "mine"
+       ],
+       "answer": 0,
+       "why": "لِدِينَا = Dina's, for Dina.",
+       "x": "هٰذِهِ الْحَقِيبَةُ لِدِينَا.",
+       "tr": "hādhihi l-ḥaqībatu li-dīnā."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Does she have an idea?",
+        "Do you have an idea?",
+        "I have an idea."
        ],
        "answer": 1,
-       "why": "We have = عِنْدَنَا, and a car has no الْ."
+       "why": "عِنْدَكِ = you have, to a woman.",
+       "x": "هَلْ عِنْدَكِ فِكْرَةٌ؟",
+       "tr": "hal ʿindaki fikra?"
       }
      ]
     },
@@ -1195,6 +1277,40 @@
        "why": "لَيْسَ + عِنْدَهُ."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you have and one thing you do not have.",
+       "checks": [
+        {
+         "label": "I have",
+         "type": "contains",
+         "any": [
+          "عندي",
+          "وعندي",
+          "معي",
+          "ومعي",
+          "لي",
+          "ولي",
+          "لدي",
+          "ولدي"
+         ]
+        },
+        {
+         "label": "I do not have",
+         "type": "contains",
+         "any": [
+          "ليس",
+          "وليس"
+         ]
+        }
+       ],
+       "model": "عِنْدِي قِطَّةٌ وَسَيَّارَةٌ. لَيْسَ عِنْدِي وَقْتٌ."
+      }
+     ]
     }
    ]
   },
@@ -1424,14 +1540,16 @@
        "why": "الْ only on the second noun."
       },
       {
-       "q": "Salma's room",
+       "q": "What is new?",
        "options": [
-        "الْغُرْفَةُ سَلْمَى",
-        "غُرْفَةُ سَلْمَى",
-        "سَلْمَى غُرْفَةٌ"
+        "the street of the city",
+        "the name of the street",
+        "the address of the house"
        ],
        "answer": 1,
-       "why": "Thing + owner, with no الْ on the thing."
+       "why": "اِسْمُ الشَّارِعِ = the name of the street.",
+       "x": "اِسْمُ الشَّارِعِ جَدِيدٌ.",
+       "tr": "ismu sh-shāriʿi jadīd."
       },
       {
        "q": "the address of the university",
@@ -1454,14 +1572,16 @@
        "why": "مَنْ is who, and the first noun has no الْ."
       },
       {
-       "q": "in Huda's house",
+       "q": "Who is here?",
        "options": [
-        "فِي بَيْتِ هُدَى",
-        "فِي الْبَيْتِ هُدَى",
-        "هُدَى فِي الْبَيْتِ"
+        "the owner of the building",
+        "a resident of the building",
+        "the owner of the shop"
        ],
        "answer": 0,
-       "why": "فِي + thing + owner."
+       "why": "صَاحِب = owner.",
+       "x": "صَاحِبُ الْبِنَايَةِ هُنَا.",
+       "tr": "ṣāḥibu l-bināyati hunā."
       },
       {
        "q": "a cup of coffee",
@@ -1474,14 +1594,16 @@
        "why": "No الْ on the second noun = a cup."
       },
       {
-       "q": "my sister's address",
+       "q": "What is in the box?",
        "options": [
-        "عُنْوَانِي أُخْتٌ",
-        "أُخْتُ عُنْوَانِي",
-        "عُنْوَانُ أُخْتِي"
+        "my sister's card",
+        "my brother's letter",
+        "my sister's letter"
        ],
        "answer": 2,
-       "why": "Address + my sister."
+       "why": "رِسَالَة = letter.",
+       "x": "رِسَالَةُ أُخْتِي فِي الصُّنْدُوقِ.",
+       "tr": "risālatu ukhtī fī ṣ-ṣundūq."
       },
       {
        "q": "How do you say the ة in غُرْفَةُ سَلْمَى?",
@@ -1689,6 +1811,45 @@
        "x": "فِنْجَانُ شَايٍ",
        "en": "a cup of tea",
        "tr": "finjānu shāy"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write the name of your street or city, and whose a thing near you is.",
+       "checks": [
+        {
+         "label": "the name of",
+         "type": "contains",
+         "any": [
+          "اسم",
+          "واسم",
+          "اسمه",
+          "واسمه",
+          "اسمها",
+          "واسمها"
+         ]
+        },
+        {
+         "label": "whose it is",
+         "type": "contains",
+         "any": [
+          "هذا",
+          "وهذا",
+          "هذه",
+          "وهذه"
+         ]
+        },
+        {
+         "label": "two sentences",
+         "type": "minSentences",
+         "n": 2
+        }
+       ],
+       "model": "اِسْمُ الشَّارِعِ شَارِعُ الْجَامِعَةِ. هٰذَا كِتَابُ أُخْتِي."
       }
      ]
     }
@@ -2496,7 +2657,9 @@
        "any": [
         "بِخَيْرٍ",
         "bi-khayr",
-        "bi-khayrin"
+        "bi-khayrin",
+        "بخيرا",
+        "وبخير"
        ]
       }
      ]
@@ -2525,7 +2688,8 @@
        "any": [
         "مَا",
         "mā",
-        "ma"
+        "ma",
+        "وما"
        ]
       },
       {
@@ -2538,7 +2702,9 @@
         "smuhu",
         "ism",
         "ismu",
-        "smu"
+        "smu",
+        "واسمه",
+        "واسم"
        ]
       }
      ]
@@ -2570,7 +2736,9 @@
         "li",
         "ʿindī",
         "indi",
-        "'indi"
+        "'indi",
+        "ولي",
+        "وعندي"
        ]
       },
       {
@@ -2582,7 +2750,10 @@
         "ukht",
         "ukhtun",
         "ukhtī",
-        "ukhti"
+        "ukhti",
+        "أختا",
+        "وأخت",
+        "وأختي"
        ]
       }
      ]
@@ -2612,7 +2783,9 @@
         "لَيْسَ",
         "لَيْسَتْ",
         "laysa",
-        "laysat"
+        "laysat",
+        "وليس",
+        "وليست"
        ]
       },
       {
@@ -2624,7 +2797,9 @@
         "ʿindī",
         "indi",
         "'indi",
-        "ladayya"
+        "ladayya",
+        "وعندي",
+        "ولدي"
        ]
       }
      ]
@@ -2654,7 +2829,9 @@
         "مَنْ",
         "لِمَنْ",
         "man",
-        "li-man"
+        "li-man",
+        "ومن",
+        "ولمن"
        ]
       }
      ]

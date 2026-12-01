@@ -8,7 +8,8 @@
   "Give dates and invite people",
   "Congratulate a person, and the family",
   "Tell a short story about how things were",
-  "Say the person who and the thing that"
+  "Say the person who and the thing that",
+  "Name the months and seasons and give dates and years"
  ],
  "lessons": [
   {
@@ -266,7 +267,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
@@ -281,15 +282,15 @@
        "why": "Third is derde."
       },
       {
-       "q": "\"The eighth\": which one?",
+       "q": "When is the party?",
+       "x": "Het feest is op acht juni.",
        "options": [
-        "de achtde",
-        "de achtte",
-        "de achtste",
-        "de achtende"
+        "8 July",
+        "18 June",
+        "8 June"
        ],
        "answer": 2,
-       "why": "Eighth is achtste."
+       "why": "acht juni = 8 June."
       },
       {
        "q": "It's a friend's birthday. What do you say?",
@@ -314,15 +315,15 @@
        "why": "People congratulate the family too."
       },
       {
-       "q": "Unfortunately I cannot come.",
+       "q": "Is he coming?",
+       "x": "Helaas kan ik niet komen.",
        "options": [
-        "Helaas kan ik niet komen.",
-        "Helaas ik kan niet komen.",
-        "Hopelijk kan ik niet komen.",
-        "Helaas kom ik niet kan."
+        "No",
+        "Yes",
+        "Perhaps"
        ],
        "answer": 0,
-       "why": "Verb second after helaas."
+       "why": "helaas = unfortunately."
       },
       {
        "q": "\"I invite you\": which one?",
@@ -347,15 +348,15 @@
        "why": "Beste = dear."
       },
       {
-       "q": "How do you end a letter to a friend?",
+       "q": "Whose birthday is it?",
+       "x": "Gefeliciteerd met je broer!",
        "options": [
-        "Beste",
-        "Groetjes",
-        "Helaas",
-        "Gefeliciteerd"
+        "your brother's",
+        "yours",
+        "my brother's"
        ],
-       "answer": 1,
-       "why": "Groetjes = best wishes."
+       "answer": 0,
+       "why": "In Dutch you congratulate the family too."
       }
      ]
     },
@@ -452,10 +453,7 @@
        "q": "Ik ben jarig op de ___ mei.",
        "x": "derde",
        "en": "My birthday is on the third of May.",
-       "why": "Third is derde.",
-       "alts": [
-        "Ik ben drie mei jarig."
-       ]
+       "why": "Third is derde."
       },
       {
        "q": "Ik nodig je ___.",
@@ -546,7 +544,9 @@
        "en": "Unfortunately I cannot come on Saturday.",
        "x": "Helaas kan ik zaterdag niet komen.",
        "alts": [
-        "Zaterdag kan ik helaas niet komen."
+        "Zaterdag kan ik helaas niet komen.",
+        "Ik kan zaterdag helaas niet komen.",
+        "Ik kan helaas zaterdag niet komen."
        ],
        "chips": [
         "helaas",
@@ -577,7 +577,40 @@
         "om",
         "acht",
         "uur"
+       ],
+       "alts": [
+        "Om acht uur begint het feest."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "When is your birthday? Invite a friend: the day, the time and what there is to eat.",
+       "checks": [
+        {
+         "label": "Your birthday",
+         "type": "regex",
+         "pattern": "jarig|verjaardag",
+         "flags": "i"
+        },
+        {
+         "label": "The date",
+         "type": "regex",
+         "pattern": "januari|februari|maart|april|\\bmei\\b|juni|juli|augustus|september|oktober|november|december",
+         "flags": "i"
+        },
+        {
+         "label": "Invite",
+         "type": "regex",
+         "pattern": "nodig|\\bkom je|feest|wil je",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben jarig op drie mei. Ik nodig je uit voor mijn feest, om acht uur. Er is taart. Kom je ook?"
       }
      ]
     }
@@ -822,7 +855,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
@@ -837,15 +870,15 @@
        "why": "Ik takes was."
       },
       {
-       "q": "\"She saw the sea\": which one?",
+       "q": "What did she see?",
+       "x": "Plotseling zag ze de zee.",
        "options": [
-        "Ze zag de zee.",
-        "Ze zeg de zee.",
-        "Ze zien de zee.",
-        "Ze gezien de zee."
+        "the cupboard",
+        "the sun",
+        "the sea"
        ],
-       "answer": 0,
-       "why": "Zien, zag."
+       "answer": 2,
+       "why": "zag = saw; de zee = the sea."
       },
       {
        "q": "\"We went home\": Wij ___ naar huis.",
@@ -859,26 +892,26 @@
        "why": "Ik ging, wij gingen."
       },
       {
-       "q": "\"I couldn't sleep\": Ik ___ niet slapen.",
+       "q": "Why did he get up?",
+       "x": "Hij stond op, want hij kon niet slapen.",
        "options": [
-        "kon",
-        "kan",
-        "kunnen",
-        "konden"
-       ],
-       "answer": 0,
-       "why": "Ik kon = I could."
-      },
-      {
-       "q": "\"Then she went away\": Toen ___ ze weg.",
-       "options": [
-        "gaat",
-        "gegaan",
-        "ging",
-        "gaan"
+        "He had to work.",
+        "He wanted to go.",
+        "He couldn't sleep."
        ],
        "answer": 2,
-       "why": "Gaan, ging."
+       "why": "kon niet slapen = couldn't sleep."
+      },
+      {
+       "q": "Did she stay?",
+       "x": "Ze wilde blijven, maar ze moest gaan.",
+       "options": [
+        "Yes",
+        "Not said",
+        "No"
+       ],
+       "answer": 2,
+       "why": "ze moest gaan = she had to go."
       },
       {
        "q": "\"When I was small\": which one?",
@@ -1048,6 +1081,9 @@
         "ik",
         "een",
         "kat"
+       ],
+       "alts": [
+        "Ik had een kat toen ik klein was."
        ]
       },
       {
@@ -1058,6 +1094,9 @@
         "kwam",
         "Lida",
         "binnen"
+       ],
+       "alts": [
+        "Lida kwam toen binnen."
        ]
       },
       {
@@ -1086,6 +1125,9 @@
         "ik",
         "de",
         "zee"
+       ],
+       "alts": [
+        "Ik zag plotseling de zee."
        ]
       },
       {
@@ -1108,7 +1150,34 @@
         "wist",
         "ze",
         "het"
+       ],
+       "alts": [
+        "Ze wist het eindelijk."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about when you were small: where you lived, what you had and what you wanted.",
+       "checks": [
+        {
+         "label": "When I was small",
+         "type": "regex",
+         "pattern": "\\b(toen|vroeger)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "was, had, wanted, could",
+         "type": "regex",
+         "pattern": "\\b(was|had|wilde|kon|moest|ging|woonde|waren|hadden)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Toen ik klein was, had ik een kat. Vroeger wilde ik altijd naar de zee."
       }
      ]
     }
@@ -1326,19 +1395,19 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right one",
+     "title": "Read and pick",
      "help": "",
      "items": [
       {
-       "q": "\"The sister who lives on Terschelling\": which one?",
+       "q": "Which sister is it?",
+       "x": "Dit is de zus die op Terschelling woont, niet de zus die in Zwolle woont.",
        "options": [
-        "de zus dat op Terschelling woont",
-        "de zus die op Terschelling woont",
-        "de zus die woont op Terschelling",
-        "de zus wie op Terschelling woont"
+        "the one in Zwolle",
+        "the one on Terschelling",
+        "both"
        ],
        "answer": 1,
-       "why": "De zus, so die, and the verb goes last."
+       "why": "die op Terschelling woont = who lives on Terschelling."
       },
       {
        "q": "\"The cupboard that Kees made\": which one?",
@@ -1385,15 +1454,15 @@
        "why": "De man, so die, and the verb goes last."
       },
       {
-       "q": "De lijst ___ ik zoek, is oud.",
+       "q": "Who is ill?",
+       "x": "De vrouw die naast mij woont, is ziek.",
        "options": [
-        "die",
-        "dat",
-        "wat",
-        "waar"
+        "my wife",
+        "I am",
+        "my neighbour"
        ],
-       "answer": 0,
-       "why": "De lijst, so die."
+       "answer": 2,
+       "why": "die naast mij woont = who lives next to me."
       },
       {
        "q": "Het cadeau ___ ik koop, is klein.",
@@ -1407,14 +1476,15 @@
        "why": "Het cadeau, so dat."
       },
       {
-       "q": "\"The guests who are at the party\": which one?",
+       "q": "Who has the list?",
+       "x": "Ik zoek de lijst die Clare gevonden heeft.",
        "options": [
-        "de gasten die zijn op het feest",
-        "de gasten dat op het feest zijn",
-        "de gasten die op het feest zijn"
+        "I do",
+        "Clare",
+        "not said"
        ],
-       "answer": 2,
-       "why": "A plural, so die, and the verb goes last."
+       "answer": 1,
+       "why": "die Clare gevonden heeft = that Clare found."
       }
      ]
     },
@@ -1569,6 +1639,9 @@
         "heeft,",
         "is",
         "blauw"
+       ],
+       "alts": [
+        "Het kastje dat Kees heeft gemaakt, is blauw."
        ]
       },
       {
@@ -1628,6 +1701,632 @@
         "er",
         "woont"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about a person who matters to you and about something you were given. Use die or dat.",
+       "checks": [
+        {
+         "label": "die or dat joining",
+         "type": "regex",
+         "pattern": "\\b(die|dat|waar|wat)\\b[\\s\\S]*\\b\\S+(t|en|eb)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A person",
+         "type": "regex",
+         "pattern": "\\b(vrouw|man|vriend|vriendin|zus|broer|oma|opa|tante|buurvrouw|collega|moeder|vader|mensen|iemand)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heb een vriendin die in Utrecht woont. Het boek dat zij mij gegeven heeft, is heel mooi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-12-l4",
+   "title": "Months, seasons and years",
+   "canDo": "Name the months and seasons, and say a date and a year.",
+   "intro": "Say in which month or season something happens, what the date is and in which year something happened.",
+   "words": [
+    {
+     "x": "januari",
+     "en": "January"
+    },
+    {
+     "x": "februari",
+     "en": "February"
+    },
+    {
+     "x": "maart",
+     "en": "March"
+    },
+    {
+     "x": "april",
+     "en": "April"
+    },
+    {
+     "x": "juni",
+     "en": "June"
+    },
+    {
+     "x": "juli",
+     "en": "July"
+    },
+    {
+     "x": "augustus",
+     "en": "August"
+    },
+    {
+     "x": "september",
+     "en": "September"
+    },
+    {
+     "x": "oktober",
+     "en": "October"
+    },
+    {
+     "x": "november",
+     "en": "November"
+    },
+    {
+     "x": "december",
+     "en": "December"
+    },
+    {
+     "x": "de lente",
+     "en": "spring"
+    },
+    {
+     "x": "de herfst",
+     "en": "autumn"
+    },
+    {
+     "x": "het seizoen",
+     "en": "season"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Months and seasons"
+    },
+    {
+     "t": "p",
+     "html": "<b>in + month</b>, with no word for the: <i>in maart</i>. <b>in de + season</b>: <i>in de herfst</i>. All have a small letter."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Season",
+      "English",
+      "Months"
+     ],
+     "rows": [
+      [
+       "de lente, het voorjaar",
+       "spring",
+       "maart, april, mei"
+      ],
+      [
+       "de zomer",
+       "summer",
+       "juni, juli, augustus"
+      ],
+      [
+       "de herfst, het najaar",
+       "autumn",
+       "september, oktober, november"
+      ],
+      [
+       "de winter",
+       "winter",
+       "december, januari, februari"
+      ]
+     ],
+     "targetCols": [
+      0,
+      2
+     ]
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>begin mei</i>: at the beginning of May",
+      "<i>half mei</i>: in the middle of May",
+      "<i>eind mei</i>: at the end of May",
+      "<i>vorige maand, volgende maand</i>: last month, next month"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "In de herfst waait het vaak.",
+       "en": "In autumn it is often windy."
+      },
+      {
+       "x": "Wij gaan in juli naar Terschelling.",
+       "en": "We are going to Terschelling in July."
+      },
+      {
+       "x": "Eind december is het vroeg donker.",
+       "en": "At the end of December it gets dark early."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "What is the date?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Welke datum is het vandaag?</i>: What is the date today?",
+      "<i>Het is vijf maart</i>: It's the fifth of March",
+      "<i>Ik ben geboren op acht oktober</i>: I was born on the eighth of October"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Years"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>negentienvijfentachtig</i>: 1985",
+      "<i>tweeduizend</i>: 2000",
+      "<i>tweeduizend twaalf</i>: 2012",
+      "<i>tweeduizend zesentwintig</i>: 2026"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In a year is <b>in</b>: <i>in 1985</i>. The word <i>honderd</i> is not needed."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Mijn zus is in 1985 geboren.",
+       "en": "My sister was born in 1985."
+      },
+      {
+       "x": "In 2012 woonde zij in Cork.",
+       "en": "In 2012 she lived in Cork."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Days off"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Koningsdag, 27 april</i>: King's Day, 27 April",
+      "<i>Sinterklaas, 5 december</i>: Saint Nicholas, 5 December",
+      "<i>Kerstmis, 25 en 26 december</i>: Christmas, 25 and 26 December",
+      "<i>Oud en nieuw</i>: New Year's Eve"
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>In de mei</i> and <i>in lente</i> are wrong. Say <i>in mei</i> and <i>in de lente</i>."
+    }
+   ],
+   "rules": [
+    "in March: in maart",
+    "in spring: in de lente",
+    "on the fifth of March: op vijf maart",
+    "I was born in 1985: ik ben in 1985 geboren",
+    "at the end of May: eind mei"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "de lente",
+       "en": "spring"
+      },
+      {
+       "x": "de herfst",
+       "en": "autumn"
+      },
+      {
+       "x": "de zomer",
+       "en": "summer"
+      },
+      {
+       "x": "de winter",
+       "en": "winter"
+      },
+      {
+       "x": "eind maart",
+       "en": "at the end of March"
+      },
+      {
+       "x": "begin maart",
+       "en": "at the beginning of March"
+      },
+      {
+       "x": "half maart",
+       "en": "in the middle of March"
+      },
+      {
+       "x": "het seizoen",
+       "en": "season"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "When are they going?",
+       "x": "Wij gaan eind augustus naar zee.",
+       "options": [
+        "at the beginning of August",
+        "in the middle of August",
+        "at the end of August"
+       ],
+       "answer": 2,
+       "why": "eind = at the end of."
+      },
+      {
+       "q": "Which season is it?",
+       "x": "Het is oktober. Het waait en het regent.",
+       "options": [
+        "spring",
+        "summer",
+        "autumn"
+       ],
+       "answer": 2,
+       "why": "oktober: de herfst."
+      },
+      {
+       "q": "When was she born?",
+       "x": "Ik ben op vier juli geboren.",
+       "options": [
+        "4 June",
+        "14 July",
+        "4 July"
+       ],
+       "answer": 2,
+       "why": "juli = July; juni = June."
+      },
+      {
+       "q": "Which year is it?",
+       "x": "negentienvijfentachtig",
+       "options": [
+        "1958",
+        "1895",
+        "1985"
+       ],
+       "answer": 2,
+       "why": "negentien, vijfentachtig: 19, 85."
+      },
+      {
+       "q": "Someone asks: Welke datum is het vandaag? What do you answer?",
+       "options": [
+        "Het is half drie.",
+        "Het is koud.",
+        "Het is twee maart."
+       ],
+       "answer": 2,
+       "why": "de datum = date."
+      },
+      {
+       "q": "It is snowing, and the year is nearly over. Which month is it?",
+       "options": [
+        "april",
+        "december",
+        "september"
+       ],
+       "answer": 1,
+       "why": "december = December."
+      },
+      {
+       "q": "You want to say: in spring. Which is right?",
+       "options": [
+        "in de lente",
+        "in lente",
+        "op de lente"
+       ],
+       "answer": 0,
+       "why": "in de + season."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "___ de zomer gaan we naar het eiland.",
+       "x": "In",
+       "en": "In summer we go to the island.",
+       "why": "in de zomer = in summer.",
+       "alts": [
+        "in"
+       ]
+      },
+      {
+       "q": "Na januari komt ___.",
+       "x": "februari",
+       "en": "After January comes February.",
+       "why": "februari = February."
+      },
+      {
+       "q": "Zij is ___ vijf maart geboren.",
+       "x": "op",
+       "en": "She was born on the fifth of March.",
+       "why": "op + date."
+      },
+      {
+       "q": "Mijn broer is ___ 1985 geboren.",
+       "x": "in",
+       "en": "My brother was born in 1985.",
+       "why": "in + year."
+      },
+      {
+       "q": "Welke ___ is het vandaag?",
+       "x": "datum",
+       "en": "What is the date today?",
+       "why": "de datum = date."
+      },
+      {
+       "q": "___ mei gaan we op reis.",
+       "x": "Eind",
+       "en": "At the end of May we are going on a trip. (one word)",
+       "why": "eind mei = at the end of May.",
+       "alts": [
+        "eind"
+       ]
+      },
+      {
+       "q": "In de ___ regent het vaak en waait het.",
+       "x": "herfst",
+       "en": "In autumn it often rains and it is windy.",
+       "why": "de herfst = autumn."
+      },
+      {
+       "q": "Mijn zus is in ___ jarig.",
+       "x": "juni",
+       "en": "My sister's birthday is in June.",
+       "why": "juni = June; juli = July."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Type the Dutch",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "What's the date today?",
+       "x": "Welke datum is het vandaag?",
+       "why": "de datum: welke.",
+       "alts": [
+        "Wat is de datum vandaag?",
+        "Wat is de datum van vandaag?",
+        "De hoeveelste is het vandaag?",
+        "Welke datum is het?"
+       ]
+      },
+      {
+       "en": "It's the fifth of March.",
+       "x": "Het is vijf maart.",
+       "why": "Number + month.",
+       "alts": [
+        "Het is 5 maart.",
+        "Het is de vijfde maart.",
+        "Vandaag is het vijf maart."
+       ]
+      },
+      {
+       "en": "In autumn it often rains.",
+       "x": "In de herfst regent het vaak.",
+       "why": "The verb comes second.",
+       "alts": [
+        "Het regent vaak in de herfst.",
+        "In het najaar regent het vaak.",
+        "Het regent in de herfst vaak."
+       ]
+      },
+      {
+       "en": "I was born in 1990. (write the year in figures)",
+       "x": "Ik ben in 1990 geboren.",
+       "why": "geboren goes last.",
+       "alts": [
+        "Ik ben geboren in 1990."
+       ]
+      },
+      {
+       "en": "We are going to the island in July.",
+       "x": "Wij gaan in juli naar het eiland.",
+       "why": "Time before place.",
+       "alts": [
+        "We gaan in juli naar het eiland.",
+        "In juli gaan we naar het eiland.",
+        "In juli gaan wij naar het eiland."
+       ]
+      },
+      {
+       "en": "My sister was born on the second of May.",
+       "x": "Mijn zus is op twee mei geboren.",
+       "why": "op + date.",
+       "alts": [
+        "Mijn zus is geboren op twee mei.",
+        "Mijn zus is op 2 mei geboren.",
+        "Mijn zus is geboren op 2 mei."
+       ]
+      },
+      {
+       "en": "The shop is closed at the end of December.",
+       "x": "De winkel is eind december dicht.",
+       "why": "eind december = at the end of December.",
+       "alts": [
+        "De winkel is dicht eind december.",
+        "Eind december is de winkel dicht.",
+        "De winkel is eind december gesloten.",
+        "Eind december is de winkel gesloten."
+       ]
+      },
+      {
+       "en": "I like spring better than winter.",
+       "x": "Ik vind de lente leuker dan de winter.",
+       "why": "leuker dan = nicer than.",
+       "alts": [
+        "Ik vind de lente mooier dan de winter.",
+        "Ik vind de lente fijner dan de winter.",
+        "Ik vind de lente beter dan de winter.",
+        "Ik hou meer van de lente dan van de winter.",
+        "Ik houd meer van de lente dan van de winter.",
+        "Ik vind het voorjaar leuker dan de winter."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "In winter it gets dark early.",
+       "x": "In de winter is het vroeg donker.",
+       "chips": [
+        "in",
+        "de",
+        "winter",
+        "is",
+        "het",
+        "vroeg",
+        "donker"
+       ],
+       "alts": [
+        "Het is vroeg donker in de winter.",
+        "Het is in de winter vroeg donker."
+       ]
+      },
+      {
+       "en": "My grandmother was born in 1940.",
+       "x": "Mijn oma is in 1940 geboren.",
+       "chips": [
+        "mijn",
+        "oma",
+        "is",
+        "in",
+        "1940",
+        "geboren"
+       ],
+       "alts": [
+        "Mijn oma is geboren in 1940."
+       ]
+      },
+      {
+       "en": "King's Day is at the end of April.",
+       "x": "Koningsdag is eind april.",
+       "chips": [
+        "Koningsdag",
+        "is",
+        "eind",
+        "april"
+       ],
+       "alts": [
+        "Eind april is Koningsdag."
+       ]
+      },
+      {
+       "en": "We are going to Zutphen next month.",
+       "x": "Wij gaan volgende maand naar Zutphen.",
+       "chips": [
+        "wij",
+        "gaan",
+        "volgende",
+        "maand",
+        "naar",
+        "Zutphen"
+       ],
+       "alts": [
+        "Volgende maand gaan wij naar Zutphen."
+       ]
+      },
+      {
+       "en": "It is the eighth of February today.",
+       "x": "Het is vandaag acht februari.",
+       "chips": [
+        "het",
+        "is",
+        "vandaag",
+        "acht",
+        "februari"
+       ],
+       "alts": [
+        "Vandaag is het acht februari."
+       ]
+      },
+      {
+       "en": "I find summer the nicest season.",
+       "x": "Ik vind de zomer het leukste seizoen.",
+       "chips": [
+        "ik",
+        "vind",
+        "de",
+        "zomer",
+        "het",
+        "leukste",
+        "seizoen"
+       ],
+       "alts": [
+        "De zomer vind ik het leukste seizoen."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What is the date today? When were you born? Which season do you like best, and why?",
+       "checks": [
+        {
+         "label": "The date",
+         "type": "regex",
+         "pattern": "het is|vandaag",
+         "flags": "i"
+        },
+        {
+         "label": "When you were born",
+         "type": "regex",
+         "pattern": "geboren|jarig",
+         "flags": "i"
+        },
+        {
+         "label": "A season",
+         "type": "regex",
+         "pattern": "lente|zomer|herfst|winter|voorjaar|najaar",
+         "flags": "i"
+        },
+        {
+         "label": "Why",
+         "type": "regex",
+         "pattern": "want|omdat",
+         "flags": "i"
+        }
+       ],
+       "model": "Het is vandaag vijf maart. Ik ben op acht oktober 1990 geboren. Ik vind de zomer het leukst omdat de zon vaak schijnt."
       }
      ]
     }
@@ -2058,11 +2757,11 @@
      "answer": 2
     },
     {
-     "q": "How many people from the workshop will come?",
+     "q": "Who is coming to the party?",
      "options": [
-      "One",
-      "Three",
-      "Two"
+      "Joost and Hanneke",
+      "Hanneke and Fenna",
+      "Joost and Fenna"
      ],
      "answer": 2
     },
@@ -2107,10 +2806,7 @@
     },
     {
      "x": "Ik ben jarig op drie mei.",
-     "en": "My birthday is on the third of May.",
-     "alts": [
-      "Ik ben drie mei jarig."
-     ]
+     "en": "My birthday is on the third of May."
     },
     {
      "x": "Gefeliciteerd met je zus!",
@@ -2126,20 +2822,11 @@
     },
     {
      "x": "Toen kwam Lida plotseling binnen.",
-     "en": "Then Lida suddenly came in.",
-     "alts": [
-      "Toen kwam Lida ineens binnen.",
-      "Toen kwam Lida opeens binnen.",
-      "Toen kwam plotseling Lida binnen."
-     ]
+     "en": "Then Lida suddenly came in."
     },
     {
      "x": "Ze wilde blijven, maar ze moest gaan.",
-     "en": "She wanted to stay, but she had to go.",
-     "alts": [
-      "Ze wou blijven, maar ze moest gaan.",
-      "Zij wou blijven, maar zij moest gaan."
-     ]
+     "en": "She wanted to stay, but she had to go."
     },
     {
      "x": "De zus die op Terschelling woont, heet Lida.",
@@ -2536,7 +3223,7 @@
   },
   {
    "kind": "choose",
-   "q": "Toen ik klein ___, had ik een kat.",
+   "q": "Toen ik acht jaar ___, had ik een hond.",
    "options": [
     "is",
     "waren",
@@ -2601,115 +3288,112 @@
   },
   {
    "kind": "type",
-   "en": "I invite you to my party.",
-   "x": "Ik nodig je uit voor mijn feest.",
+   "en": "She invites him to her party.",
+   "x": "Ze nodigt hem uit voor haar feest.",
    "why": "Uitnodigen splits.",
    "lesson": "a1-12-l1",
    "alts": [
-    "Ik nodig jou uit voor mijn feest.",
-    "Ik nodig u uit voor mijn feest.",
-    "Ik nodig je uit voor mijn feestje.",
-    "Ik nodig je uit op mijn feest."
+    "Zij nodigt hem uit voor haar feest.",
+    "Ze nodigt hem uit op haar feest.",
+    "Zij nodigt hem uit op haar feest.",
+    "Ze nodigt hem uit voor haar feestje.",
+    "Zij nodigt hem uit voor haar feestje."
    ]
   },
   {
-   "en": "Then she went away.",
-   "x": "Toen ging ze weg.",
-   "alts": [
-    "Toen ging zij weg."
-   ],
+   "en": "Then he went home.",
+   "x": "Toen ging hij naar huis.",
    "why": "After toen (then) the verb is second.",
    "kind": "type",
    "lesson": "a1-12-l2"
   },
   {
-   "en": "My birthday is on the third of May.",
-   "x": "Ik ben jarig op drie mei.",
+   "en": "My birthday is on the tenth of March.",
+   "x": "Ik ben jarig op tien maart.",
    "alts": [
-    "Ik ben op drie mei jarig.",
-    "Ik ben jarig op de derde mei.",
-    "Ik ben op de derde mei jarig.",
-    "Mijn verjaardag is op drie mei.",
-    "Mijn verjaardag is op de derde mei.",
-    "Ik ben drie mei jarig."
+    "Ik ben op tien maart jarig.",
+    "Ik ben jarig op de tiende maart.",
+    "Ik ben op de tiende maart jarig.",
+    "Mijn verjaardag is op tien maart.",
+    "Mijn verjaardag is op de tiende maart.",
+    "Ik ben tien maart jarig."
    ],
-   "why": "Op drie mei = on the third of May.",
+   "why": "Op tien maart = on the tenth of March.",
    "kind": "type",
    "lesson": "a1-12-l1"
   },
   {
-   "en": "I know the man who lives there.",
-   "x": "Ik ken de man die er woont.",
+   "en": "I know the woman who works there.",
+   "x": "Ik ken de vrouw die daar werkt.",
    "alts": [
-    "Ik ken de man die daar woont."
+    "Ik ken de vrouw die er werkt."
    ],
-   "why": "De man, so die, and the verb goes last.",
+   "why": "De vrouw, so die, and the verb goes last.",
    "kind": "type",
    "lesson": "a1-12-l3"
   },
   {
    "kind": "type",
-   "en": "She wanted to stay, but she had to go.",
-   "x": "Ze wilde blijven, maar ze moest gaan.",
+   "en": "He wanted to sleep, but he had to work.",
+   "x": "Hij wilde slapen, maar hij moest werken.",
    "alts": [
-    "Zij wilde blijven, maar zij moest gaan.",
-    "Ze wilde blijven maar ze moest gaan.",
-    "Ze wou blijven, maar ze moest gaan.",
-    "Zij wou blijven, maar zij moest gaan."
+    "Hij wilde slapen maar hij moest werken.",
+    "Hij wou slapen, maar hij moest werken.",
+    "Hij wilde slapen, maar moest werken."
    ],
    "why": "Wilde and moest.",
    "lesson": "a1-12-l2"
   },
   {
    "kind": "gap",
-   "q": "Ik zie alles ___ jij ziet.",
+   "q": "Zij weet alles ___ ik weet.",
    "x": "wat",
-   "en": "I see everything that you see.",
+   "en": "She knows everything that I know.",
    "why": "Wat after alles.",
    "lesson": "a1-12-l3"
   },
   {
    "kind": "gap",
-   "q": "Gefeliciteerd ___ je zus!",
+   "q": "Gefeliciteerd ___ je nieuwe huis!",
    "x": "met",
-   "en": "Congratulations on your sister!",
+   "en": "Congratulations on your new house!",
    "why": "Gefeliciteerd met ...",
    "lesson": "a1-12-l1"
   },
   {
-   "q": "Ze ___ de zee. (saw)",
-   "x": "zag",
-   "en": "She saw the sea.",
-   "why": "Zien, zag.",
+   "q": "Wij ___ de boot. (saw)",
+   "x": "zagen",
+   "en": "We saw the boat.",
+   "why": "Zien: ik zag, wij zagen.",
    "kind": "gap",
    "lesson": "a1-12-l2"
   },
   {
    "kind": "gap",
-   "q": "Helaas ___ ik niet komen.",
-   "x": "kan",
-   "en": "Unfortunately I cannot come.",
-   "why": "Kan.",
+   "q": "Helaas ___ wij geen tijd.",
+   "x": "hebben",
+   "en": "Unfortunately we have no time.",
+   "why": "After helaas the verb comes next.",
    "lesson": "a1-12-l1"
   },
   {
-   "en": "The cupboard that Kees made is blue.",
-   "x": "Het kastje dat Kees gemaakt heeft, is blauw.",
+   "en": "The house that she bought is old.",
+   "x": "Het huis dat zij gekocht heeft, is oud.",
    "alts": [
-    "Het kastje dat Kees heeft gemaakt, is blauw."
+    "Het huis dat zij heeft gekocht, is oud."
    ],
-   "why": "Het kastje, so dat.",
+   "why": "Het huis, so dat.",
    "kind": "order",
    "lesson": "a1-12-l3",
    "chips": [
     "het",
-    "kastje",
+    "huis",
     "dat",
-    "Kees",
-    "gemaakt",
+    "zij",
+    "gekocht",
     "heeft,",
     "is",
-    "blauw"
+    "oud"
    ]
   },
   {
@@ -2720,7 +3404,8 @@
    "alts": [
     "Toen kwam Lida ineens binnen.",
     "Toen kwam Lida opeens binnen.",
-    "Toen kwam plotseling Lida binnen."
+    "Toen kwam plotseling Lida binnen.",
+    "Lida kwam toen plotseling binnen."
    ],
    "chips": [
     "toen",
@@ -2732,25 +3417,75 @@
   },
   {
    "kind": "order",
-   "en": "Because Clare sees the list, she calls Samir.",
-   "x": "Omdat Clare de lijst ziet, belt ze Samir op.",
+   "en": "Because Clare is ill, she stays at home.",
+   "x": "Omdat Clare ziek is, blijft ze thuis.",
    "lesson": "a1-12-l3",
-   "alts": [
-    "Omdat Clare de lijst ziet, belt zij Samir op.",
-    "Omdat Clare de lijst ziet, belt ze Samir.",
-    "Omdat Clare de lijst ziet, belt zij Samir."
-   ],
    "chips": [
     "omdat",
     "Clare",
-    "de",
-    "lijst",
-    "ziet,",
-    "belt",
+    "ziek",
+    "is,",
+    "blijft",
     "ze",
-    "Samir",
-    "op"
+    "thuis"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "What is the next month?",
+   "x": "Het is nu juni.",
+   "options": [
+    "May",
+    "July",
+    "January"
+   ],
+   "answer": 1,
+   "why": "juni = June; juli = July.",
+   "lesson": "a1-12-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "In de ___ is het warm op het strand.",
+   "en": "In summer it is warm on the beach.",
+   "x": "zomer",
+   "why": "de zomer = summer.",
+   "lesson": "a1-12-l4"
+  },
+  {
+   "kind": "type",
+   "en": "She was born on the third of October.",
+   "x": "Zij is op drie oktober geboren.",
+   "alts": [
+    "Ze is op drie oktober geboren.",
+    "Zij is geboren op drie oktober.",
+    "Ze is geboren op drie oktober.",
+    "Zij is op 3 oktober geboren.",
+    "Ze is op 3 oktober geboren.",
+    "Zij is geboren op 3 oktober.",
+    "Ze is geboren op 3 oktober."
+   ],
+   "why": "op + date; geboren goes last.",
+   "lesson": "a1-12-l4"
+  },
+  {
+   "kind": "order",
+   "en": "In spring I often cycle to work.",
+   "x": "In de lente fiets ik vaak naar het werk.",
+   "chips": [
+    "in",
+    "de",
+    "lente",
+    "fiets",
+    "ik",
+    "vaak",
+    "naar",
+    "het",
+    "werk"
+   ],
+   "alts": [
+    "Ik fiets in de lente vaak naar het werk."
+   ],
+   "lesson": "a1-12-l4"
   }
  ]
 }

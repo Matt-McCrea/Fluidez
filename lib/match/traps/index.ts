@@ -19,7 +19,7 @@ import { form } from '../support/reinflect';
 import { low, nounGender, otherGender, pluralize, render, toToks, verbReadings, type Tok } from '../support/spanish';
 import { align, type Diagnosis, type HintKind } from '../hints';
 import { participleFor } from '../tense-swaps';
-import { englishAspect, DETECTORS, EVENT_NOUN, RULES, ideaForm, moodSlot, namedKind, ruleOf, triggered, type Ctx, type Tier } from './rules';
+import { englishAspect, DETECTORS, RULES, ideaForm, moodSlot, namedKind, ruleOf, triggered, type Ctx, type Tier } from './rules';
 import { pitfallFor } from './pitfalls';
 
 export { RULES, ruleOf, type Rule, type Tier } from './rules';
@@ -173,16 +173,11 @@ function passiveOf(ts: readonly Tok[]): string | null {
   return null;
 }
 
-/** The other right forms of a model sentence that carry a Note: está en for es en at an event, the passive with ser for the one with se, and olvidé for se me olvidó. */
+/** The other right forms of a model sentence that carry a Note: the passive with ser for the one with se, and olvidé for se me olvidó. */
 export function noteVariants(es: string): NoteVariant[] {
   const out: NoteVariant[] = [];
   const ts = toToks(es);
   const w = ts.map(low);
-  // 37. La fiesta es en mi casa: está en is what people say
-  const e = w.findIndex((x, k) => x === 'es' && w[k + 1] === 'en');
-  // a place, and the event is what the sentence is about: "la boda es en diciembre" and "donde falla la obra es en el final" take no está
-  const about = e > 0 && w.slice(0, e).some((x) => EVENT_NOUN.test(x)) && !w.slice(0, e).some((x) => x === 'lo' || x === 'donde');
-  if (about && !/^(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|verano|invierno|primavera|otoño|serio|\d+|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|un|una|unos|unas|inglés|español|francés|línea)$/.test(w[e + 2] ?? '')) out.push({ es: render(ts.map((t, k) => (k === e ? { ...t, core: 'está' } : t))), rule: 'event-estar' });
   // 39. Se me olvidaron las llaves: Olvidé las llaves
   const s = w.findIndex((x, k) => x === 'se' && /^(me|te|nos)$/.test(w[k + 1] ?? '') && verbReadings(w[k + 2] ?? '').some((r) => r.inf === 'olvidar'));
   // olvidar wants what was forgotten after it, and a mí belongs with the se me: "pero olvidé" and "a mí olvidé" are not said

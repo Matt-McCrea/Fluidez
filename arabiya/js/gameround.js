@@ -22,17 +22,14 @@ window.GameRound = window.Round.make({
       text: 'Settings → General → Keyboard → Keyboards → Add New Keyboard → Arabic, then tap 🌐 to switch.' }
   },
   opts: function (cfg) { return { topics: cfg.topics, irr: cfg.irr, theme: cfg.theme, themes: cfg.themes, talk: cfg.talk, pv: cfg.pv }; },
-  // what the end screen says about what is known by now
+  known: function (cfg) { return window.ARItems.knownCounts(cfg.kind); },
+  // what else the end screen says
   cover: function (cfg) {
-    var GI = window.ARItems, out = [];
-    if ((cfg.kind === 'kalimat' || cfg.kind === 'imir') && GI.bankCount('kalimat')) {
-      var c = GI.coverage(cfg.theme);
-      out.push(c.theme ? c.theme.text : c.text);
-    }
+    var GI = window.ARItems, out = [], c = cfg.kind === 'kalimat' && cfg.theme ? GI.coverage(cfg.theme).theme : null;
+    if (c) out.push(c.text);
     if (cfg.kind === 'ibarat') {
-      out.push(GI.phraseCoverage(cfg.themes).text);
-      var r = GI.mineReady ? GI.mineReady(cfg.themes) : null;
-      if (r && r.low) out.push('Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.');
+      var r = GI.mineReady(cfg.themes);
+      if (r.low) out.push('Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.');
     }
     return out;
   }

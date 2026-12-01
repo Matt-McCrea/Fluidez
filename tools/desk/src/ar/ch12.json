@@ -9,7 +9,8 @@
   "Give and follow simple directions",
   "Invite, accept and refuse",
   "Read a short known text without vowels",
-  "Write a short letter"
+  "Write a short letter",
+  "Buy a train ticket, check in at a hotel and fill in a form"
  ],
  "lessons": [
   {
@@ -400,6 +401,32 @@
        ],
        "answer": 1,
        "why": "لَا تَنْسَ = don't forget."
+      },
+      {
+       "q": "What are you asked to do?",
+       "options": [
+        "sit down here",
+        "come here",
+        "wait here",
+        "write here"
+       ],
+       "answer": 2,
+       "why": "اِنْتَظِرِي = wait.",
+       "x": "اِنْتَظِرِي هُنَا، مِنْ فَضْلِكِ.",
+       "tr": "intaẓirī hunā, min faḍliki."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "He told me who this is.",
+        "Look: who is this?",
+        "Do not tell me who this is.",
+        "Tell me: who is this?"
+       ],
+       "answer": 3,
+       "why": "قُلْ لِي = tell me.",
+       "x": "قُلْ لِي: مَنْ هٰذَا؟",
+       "tr": "qul lī: man hādhā?"
       }
      ]
     },
@@ -495,9 +522,11 @@
         "تَفَضَّلْ بِالْجُلُوسِ.",
         "ijlis min faḍlika",
         "min fadlika ijlis",
-        "ijlis law samahta",
         "tafaddal bi-l-julus",
-        "tafaddal bi-l-julusi"
+        "tafaddal bi-l-julusi",
+        "ijlis law samaḥt",
+        "ijlis law samaht",
+        "ijlis law samahta"
        ],
        "why": "تَجْلِسُ, اِجْلِسْ.",
        "tr": "ijlis, min faḍlika."
@@ -641,6 +670,52 @@
         "دِينَا"
        ],
        "tr": "taʿālay ilā baytinā yā Dīnā."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "A guest is at your door. Ask him or her to come in and sit down, and say what not to do.",
+       "checks": [
+        {
+         "label": "ask",
+         "type": "contains",
+         "any": [
+          "تفضل",
+          "وتفضل",
+          "تفضلي",
+          "وتفضلي",
+          "اجلس",
+          "واجلس",
+          "اجلسي",
+          "واجلسي",
+          "تعال",
+          "وتعال",
+          "تعالي",
+          "وتعالي",
+          "خذ",
+          "وخذ",
+          "خذي",
+          "وخذي",
+          "ادخل",
+          "وادخل",
+          "ادخلي",
+          "وادخلي"
+         ]
+        },
+        {
+         "label": "do not",
+         "type": "contains",
+         "any": [
+          "لا",
+          "ولا"
+         ]
+        }
+       ],
+       "model": "تَفَضَّلِي وَاجْلِسِي هُنَا. خُذِي حَلْوَى. لَا تَقْلَقِي!"
       }
      ]
     }
@@ -958,15 +1033,17 @@
        "why": "Second comes after the noun, and خُذْ is to a man."
       },
       {
-       "q": "The shop is on the left.",
+       "q": "Which street do you take?",
        "options": [
-        "الْمَحَلُّ فِي الْيَسَارِ",
-        "الْمَحَلُّ مِنَ الْيَسَارِ",
-        "الْمَحَلُّ عَلَى الْيَمِينِ",
-        "الْمَحَلُّ عَلَى الْيَسَارِ"
+        "the first on the left",
+        "the first on the right",
+        "the second on the left",
+        "the second on the right"
        ],
-       "answer": 3,
-       "why": "On the left = عَلَى الْيَسَارِ."
+       "answer": 0,
+       "why": "الْأَوَّل = first, الْيَسَار = left.",
+       "x": "خُذِي الشَّارِعَ الْأَوَّلَ عَلَى الْيَسَارِ.",
+       "tr": "khudhī sh-shāriʿa l-awwala ʿalā l-yasār."
       },
       {
        "q": "I came by plane.",
@@ -1011,6 +1088,32 @@
        ],
        "answer": 0,
        "why": "To a woman, ـِي. Right = يَمِينًا."
+      },
+      {
+       "q": "How did Ramzi arrive?",
+       "options": [
+        "by bus",
+        "by taxi",
+        "by car",
+        "by plane"
+       ],
+       "answer": 3,
+       "why": "طَائِرَة = plane.",
+       "x": "وَصَلَ رَمْزِي بِالطَّائِرَةِ.",
+       "tr": "waṣala Ramzī bi-ṭ-ṭāʾira."
+      },
+      {
+       "q": "What is the answer to the invitation?",
+       "options": [
+        "yes, today",
+        "yes, tomorrow",
+        "not today",
+        "perhaps"
+       ],
+       "answer": 2,
+       "why": "لَا أَسْتَطِيعُ = I can't.",
+       "x": "عُذْرًا، لَا أَسْتَطِيعُ أَنْ آتِيَ الْيَوْمَ.",
+       "tr": "ʿudhran, lā astaṭīʿu an ātiya l-yawm."
       }
      ]
     },
@@ -1278,6 +1381,54 @@
        "x": "بِكُلِّ سُرُورٍ",
        "en": "with pleasure",
        "tr": "bi-kulli surūr"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell a visitor how to get to your home from the station.",
+       "checks": [
+        {
+         "label": "which way",
+         "type": "contains",
+         "any": [
+          "سر",
+          "وسر",
+          "سيري",
+          "وسيري",
+          "انعطف",
+          "وانعطف",
+          "انعطفي",
+          "وانعطفي",
+          "خذ",
+          "وخذ",
+          "خذي",
+          "وخذي",
+          "ثم",
+          "وثم"
+         ]
+        },
+        {
+         "label": "left, right or straight on",
+         "type": "contains",
+         "any": [
+          "يمينا",
+          "ويمينا",
+          "يسارا",
+          "ويسارا",
+          "اليمين",
+          "واليمين",
+          "اليسار",
+          "واليسار",
+          "الأمام",
+          "والأمام"
+         ]
+        }
+       ],
+       "model": "سِرْ إِلَى الْأَمَامِ، ثُمَّ انْعَطِفْ يَمِينًا. الْبَيْتُ الثَّالِثُ عَلَى الْيَسَارِ."
       }
      ]
     }
@@ -1884,6 +2035,818 @@
        "tr": "daftar"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write a short letter to a friend: dear, how you are or what you did, and best wishes.",
+       "checks": [
+        {
+         "label": "dear",
+         "type": "contains",
+         "any": [
+          "عزيزي",
+          "وعزيزي",
+          "عزيزتي",
+          "وعزيزتي"
+         ]
+        },
+        {
+         "label": "best wishes",
+         "type": "contains",
+         "any": [
+          "مع أطيب التحيات",
+          "ومع أطيب التحيات",
+          "أطيب التحيات",
+          "وأطيب التحيات",
+          "تحياتي",
+          "وتحياتي",
+          "مع تحياتي",
+          "ومع تحياتي",
+          "إلى اللقاء",
+          "وإلى اللقاء"
+         ]
+        },
+        {
+         "label": "three lines",
+         "type": "minWords",
+         "n": 6
+        }
+       ],
+       "model": "عَزِيزَتِي لَيْلَى، أَنَا بِخَيْرٍ. أَمْسِ زُرْتُ الْمَدِينَةَ الْقَدِيمَةَ. مَعَ أَطْيَبِ التَّحِيَّاتِ، نُورَا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-12-4",
+   "title": "The train, the hotel, the form",
+   "canDo": "Buy a train ticket, check in at a hotel and fill in a form.",
+   "intro": "Here is what you need at a station, at a hotel desk and on a form. For two people, for one night and so on all start with لِ (li-): لِشَخْصَيْنِ (li-shakhṣayni), for two people.",
+   "words": [
+    {
+     "x": "قِطَار",
+     "en": "train",
+     "tr": "qiṭār"
+    },
+    {
+     "x": "رَصِيف",
+     "en": "platform, pavement",
+     "tr": "raṣīf"
+    },
+    {
+     "x": "ذَهَاب وَإِيَاب",
+     "en": "return, there and back",
+     "tr": "dhahāb wa iyāb"
+    },
+    {
+     "x": "فُنْدُق",
+     "en": "hotel",
+     "tr": "funduq"
+    },
+    {
+     "x": "حَجَزَ، يَحْجِزُ",
+     "en": "to book",
+     "tr": "ḥajaza, yaḥjizu"
+    },
+    {
+     "x": "شَخْص",
+     "en": "person",
+     "tr": "shakhṣ"
+    },
+    {
+     "x": "لَيْلَة",
+     "en": "night (plural لَيَالٍ)",
+     "tr": "layla"
+    },
+    {
+     "x": "جَوَاز سَفَر",
+     "en": "passport",
+     "tr": "jawāz safar"
+    },
+    {
+     "x": "اِسْتِمَارَة",
+     "en": "form",
+     "tr": "istimāra"
+    },
+    {
+     "x": "اِمْلَأْ / اِمْلَئِي",
+     "en": "fill in (to a man / a woman)",
+     "tr": "imlaʾ / imlaʾī"
+    },
+    {
+     "x": "تَوْقِيع",
+     "en": "signature",
+     "tr": "tawqīʿ"
+    },
+    {
+     "x": "جِنْسِيَّة",
+     "en": "nationality",
+     "tr": "jinsiyya"
+    },
+    {
+     "x": "مِهْنَة",
+     "en": "profession",
+     "tr": "mihna"
+    },
+    {
+     "x": "تَارِيخ الْمِيلَاد",
+     "en": "date of birth",
+     "tr": "tārīkh al-mīlād"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The train"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "تَذْكِرَةٌ وَاحِدَةٌ إِلَى الْإِسْكَنْدَرِيَّةِ، مِنْ فَضْلِكَ.",
+       "en": "One ticket to Alexandria, please. (to a man)",
+       "tr": "tadhkiratun wāḥidatun ilā l-Iskandariyya, min faḍlika."
+      },
+      {
+       "x": "أُرِيدُ تَذْكِرَةَ ذَهَابٍ وَإِيَابٍ.",
+       "en": "I want a return ticket.",
+       "tr": "urīdu tadhkirata dhahābin wa iyāb."
+      },
+      {
+       "x": "مَتَى يَصِلُ الْقِطَارُ؟",
+       "en": "When does the train arrive?",
+       "tr": "matā yaṣilu l-qiṭār?"
+      },
+      {
+       "x": "الْقِطَارُ عَلَى الرَّصِيفِ الثَّانِي.",
+       "en": "The train is at the second platform.",
+       "tr": "al-qiṭāru ʿalā r-raṣīfi th-thānī."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The hotel"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "هَلْ عِنْدَكُمْ غُرْفَةٌ فَارِغَةٌ؟",
+       "en": "Do you have a free room?",
+       "tr": "hal ʿindakum ghurfatun fārigha?"
+      },
+      {
+       "x": "حَجَزْتُ غُرْفَةً لِشَخْصَيْنِ.",
+       "en": "I booked a room for two people.",
+       "tr": "ḥajaztu ghurfatan li-shakhṣayni."
+      },
+      {
+       "x": "هَلِ الْفُطُورُ مَشْمُولٌ فِي السِّعْرِ؟",
+       "en": "Is breakfast included in the price?",
+       "tr": "hali l-fuṭūru mashmūlun fī s-siʿr?"
+      },
+      {
+       "x": "مِفْتَاحُ غُرْفَتِي، مِنْ فَضْلِكَ.",
+       "en": "My room key, please. (to a man)",
+       "tr": "miftāḥu ghurfatī, min faḍlika."
+      },
+      {
+       "x": "هٰذَا جَوَازُ سَفَرِي.",
+       "en": "Here is my passport.",
+       "tr": "hādhā jawāzu safarī."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "For",
+      "Arabic",
+      "For",
+      "Arabic"
+     ],
+     "rows": [
+      [
+       "one person",
+       "لِشَخْصٍ وَاحِدٍ",
+       "one night",
+       "لِلَيْلَةٍ وَاحِدَةٍ"
+      ],
+      [
+       "two people",
+       "لِشَخْصَيْنِ",
+       "two nights",
+       "لِلَيْلَتَيْنِ"
+      ],
+      [
+       "three people",
+       "لِثَلَاثَةِ أَشْخَاصٍ",
+       "three nights",
+       "لِثَلَاثِ لَيَالٍ"
+      ]
+     ],
+     "targetCols": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The form"
+    },
+    {
+     "t": "p",
+     "html": "Fill in this form is <b>اِمْلَأْ هٰذِهِ الِاسْتِمَارَةَ</b> (imlaʾ hādhihi l-istimāra) to a man and <b>اِمْلَئِي هٰذِهِ الِاسْتِمَارَةَ</b> (imlaʾī hādhihi l-istimāra) to a woman. Sign here is <b>وَقِّعْ هُنَا</b> (waqqiʿ hunā) and <b>وَقِّعِي هُنَا</b> (waqqiʿī hunā)."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Arabic",
+      "English"
+     ],
+     "rows": [
+      [
+       "الِاسْم",
+       "name"
+      ],
+      [
+       "اِسْم الْعَائِلَة",
+       "surname"
+      ],
+      [
+       "الْجِنْسِيَّة",
+       "nationality"
+      ],
+      [
+       "تَارِيخ الْمِيلَاد",
+       "date of birth"
+      ],
+      [
+       "مَكَان الْمِيلَاد",
+       "place of birth"
+      ],
+      [
+       "الْمِهْنَة",
+       "profession"
+      ],
+      [
+       "رَقْم الْجَوَاز",
+       "passport number"
+      ],
+      [
+       "الْعُنْوَان",
+       "address"
+      ],
+      [
+       "التَّوْقِيع",
+       "signature"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<i>لِلَيْلَتَانِ</i> is wrong. After لِ it is <b>لِلَيْلَتَيْنِ</b> (li-laylatayni), for two nights."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "A return ticket",
+       "تَذْكِرَةُ ذَهَابٍ وَإِيَابٍ",
+       "تَذْكَرة رايِح جايي",
+       "تَذْكَرَة رايِح جايّ"
+      ],
+      [
+       "Do you have a free room?",
+       "هَلْ عِنْدَكُمْ غُرْفَةٌ فَارِغَةٌ؟",
+       "في عِنْدْكُم غُرْفة فاضْية؟",
+       "عَنْدُكو أوضَة فاضْيَة؟"
+      ],
+      [
+       "Here is my passport",
+       "هٰذَا جَوَازُ سَفَرِي",
+       "هاد الباسْبور تَبَعي",
+       "دَه الباسْبور بِتاعي"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "a return ticket: تَذْكِرَةُ ذَهَابٍ وَإِيَابٍ",
+    "I booked a room: حَجَزْتُ غُرْفَةً",
+    "for two people: لِشَخْصَيْنِ, for two nights: لِلَيْلَتَيْنِ",
+    "Fill in this form: اِمْلَأْ هٰذِهِ الِاسْتِمَارَةَ"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the right answer.",
+     "items": [
+      {
+       "q": "How many nights is the booking for?",
+       "options": [
+        "two",
+        "one",
+        "three",
+        "ten"
+       ],
+       "answer": 2,
+       "why": "ثَلَاثِ لَيَالٍ = three nights.",
+       "x": "حَجَزْتُ غُرْفَةً لِشَخْصَيْنِ لِثَلَاثِ لَيَالٍ.",
+       "tr": "ḥajaztu ghurfatan li-shakhṣayni li-thalāthi layāl."
+      },
+      {
+       "q": "Where is the train?",
+       "options": [
+        "at platform one",
+        "at platform four",
+        "at platform three",
+        "at platform seven"
+       ],
+       "answer": 1,
+       "why": "الرَّابِع = fourth.",
+       "x": "الْقِطَارُ عَلَى الرَّصِيفِ الرَّابِعِ.",
+       "tr": "al-qiṭāru ʿalā r-raṣīfi r-rābiʿ."
+      },
+      {
+       "q": "When does breakfast end?",
+       "options": [
+        "at seven",
+        "at six",
+        "at ten",
+        "at eight"
+       ],
+       "answer": 2,
+       "why": "إِلَى الْعَاشِرَةِ = until ten.",
+       "x": "الْفُطُورُ مِنَ السَّاعَةِ السَّابِعَةِ إِلَى الْعَاشِرَةِ.",
+       "tr": "al-fuṭūru mina s-sāʿati s-sābiʿati ilā l-ʿāshira."
+      },
+      {
+       "q": "What do you do first?",
+       "options": [
+        "sign",
+        "show a passport",
+        "pay",
+        "fill in a form"
+       ],
+       "answer": 3,
+       "why": "اِمْلَأْ = fill in, ثُمَّ = then.",
+       "x": "اِمْلَأْ هٰذِهِ الِاسْتِمَارَةَ، ثُمَّ وَقِّعْ هُنَا.",
+       "tr": "imlaʾ hādhihi l-istimāra, thumma waqqiʿ hunā."
+      },
+      {
+       "q": "You want a ticket there and back. What do you say?",
+       "options": [
+        "أُرِيدُ تَذْكِرَةَ ذَهَابٍ.",
+        "أُرِيدُ تَذْكِرَةَ دُخُولٍ.",
+        "أُرِيدُ تَذْكِرَتَيْنِ.",
+        "أُرِيدُ تَذْكِرَةَ ذَهَابٍ وَإِيَابٍ."
+       ],
+       "answer": 3,
+       "why": "there and back = ذَهَاب وَإِيَاب."
+      },
+      {
+       "q": "for two nights",
+       "options": [
+        "لِلَيْلَتَانِ",
+        "لِلَيْلَتَيْنِ",
+        "لِلَيْلَةٍ",
+        "لِاثْنَيْنِ لَيْلَةٍ"
+       ],
+       "answer": 1,
+       "why": "Two after لِ: ـَيْنِ."
+      },
+      {
+       "q": "You ask a woman to fill in the form.",
+       "options": [
+        "اِمْلَأْ هٰذِهِ الِاسْتِمَارَةَ.",
+        "تَمْلَئِينَ هٰذِهِ الِاسْتِمَارَةَ.",
+        "لَا تَمْلَئِي هٰذِهِ الِاسْتِمَارَةَ.",
+        "اِمْلَئِي هٰذِهِ الِاسْتِمَارَةَ."
+       ],
+       "answer": 3,
+       "why": "To a woman: ـِي."
+      },
+      {
+       "q": "You see this on a form. What do you write?",
+       "options": [
+        "your nationality",
+        "your profession",
+        "your address",
+        "your date of birth"
+       ],
+       "answer": 0,
+       "why": "جِنْسِيَّة = nationality.",
+       "x": "الْجِنْسِيَّة",
+       "tr": "al-jinsiyya"
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "One word. Use the English.",
+     "items": [
+      {
+       "q": "مَتَى يَصِلُ ___؟ (the train)",
+       "x": "الْقِطَارُ",
+       "alts": [
+        "al-qiṭār",
+        "al-qitar",
+        "al-qitaru"
+       ],
+       "en": "When does the train arrive?",
+       "why": "train = قِطَار.",
+       "tr": "matā yaṣilu l-qiṭār?"
+      },
+      {
+       "q": "تَذْكِرَةٌ ___ إِلَى الْإِسْكَنْدَرِيَّةِ، مِنْ فَضْلِكَ. (one)",
+       "x": "وَاحِدَةٌ",
+       "alts": [
+        "wāḥida",
+        "wahida",
+        "wahidatun"
+       ],
+       "en": "One ticket to Alexandria, please.",
+       "why": "تَذْكِرَة is feminine.",
+       "tr": "tadhkiratun wāḥidatun ilā l-Iskandariyya, min faḍlika."
+      },
+      {
+       "q": "أُرِيدُ غُرْفَةً لِشَخْصٍ ___. (one)",
+       "x": "وَاحِدٍ",
+       "alts": [
+        "wāḥid",
+        "wahid",
+        "wahidin"
+       ],
+       "en": "I want a room for one person.",
+       "why": "شَخْص is masculine.",
+       "tr": "urīdu ghurfatan li-shakhṣin wāḥid."
+      },
+      {
+       "q": "هٰذَا ___ سَفَرِي.",
+       "x": "جَوَازُ",
+       "alts": [
+        "jawāz",
+        "jawaz",
+        "jawazu"
+       ],
+       "en": "Here is my passport.",
+       "why": "passport = جَوَاز سَفَر.",
+       "tr": "hādhā jawāzu safarī."
+      },
+      {
+       "q": "أُرِيدُ أَنْ ___ غُرْفَةً. (book)",
+       "x": "أَحْجِزَ",
+       "alts": [
+        "aḥjiz",
+        "ahjiz",
+        "ahjiza"
+       ],
+       "en": "I want to book a room.",
+       "why": "After أَنْ: -a.",
+       "tr": "urīdu an aḥjiza ghurfa."
+      },
+      {
+       "q": "___ هُنَا، مِنْ فَضْلِكَ. (sign)",
+       "x": "وَقِّعْ",
+       "alts": [
+        "waqqiʿ",
+        "waqqi"
+       ],
+       "en": "Sign here, please. (to a man)",
+       "why": "sign = وَقِّعْ.",
+       "tr": "waqqiʿ hunā, min faḍlika."
+      },
+      {
+       "q": "لَمْ ___ رَمْزِي غُرْفَةً. (book)",
+       "x": "يَحْجِزْ",
+       "alts": [
+        "yaḥjiz",
+        "yahjiz"
+       ],
+       "en": "Ramzi did not book a room.",
+       "why": "After لَمْ: no last vowel.",
+       "tr": "lam yaḥjiz Ramzī ghurfa."
+      },
+      {
+       "q": "سَنَنَامُ فِي ___ قَرِيبٍ مِنَ الْمَحَطَّةِ. (hotel)",
+       "x": "فُنْدُقٍ",
+       "alts": [
+        "funduq",
+        "funduqin"
+       ],
+       "en": "We will sleep in a hotel near the station.",
+       "why": "hotel = فُنْدُق.",
+       "tr": "sa-nanāmu fī funduqin qarībin mina l-maḥaṭṭa."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I want to book a room.",
+       "x": "أُرِيدُ أَنْ أَحْجِزَ غُرْفَةً.",
+       "alts": [
+        "أُرِيدُ حَجْزَ غُرْفَةٍ.",
+        "أَنَا أُرِيدُ أَنْ أَحْجِزَ غُرْفَةً.",
+        "urīdu an aḥjiza ghurfa",
+        "uridu an ahjiza ghurfa",
+        "urid an ahjiz ghurfa",
+        "urīdu ḥajza ghurfa",
+        "uridu hajza ghurfa",
+        "urid hajz ghurfa",
+        "anā urīdu an aḥjiza ghurfa",
+        "ana uridu an ahjiza ghurfa",
+        "ana urid an ahjiz ghurfa"
+       ],
+       "why": "I book = أَحْجِزُ, with -a after أَنْ.",
+       "tr": "urīdu an aḥjiza ghurfa."
+      },
+      {
+       "en": "a room for two people",
+       "x": "غُرْفَةٌ لِشَخْصَيْنِ",
+       "alts": [
+        "ghurfatun li-shakhṣayni",
+        "ghurfatun li-shakhsayni",
+        "ghurfa li-shakhsayni"
+       ],
+       "why": "two people = شَخْصَيْنِ after لِ.",
+       "tr": "ghurfatun li-shakhṣayni"
+      },
+      {
+       "en": "for one night",
+       "x": "لِلَيْلَةٍ وَاحِدَةٍ",
+       "alts": [
+        "لِلَيْلَةٍ",
+        "لَيْلَةً وَاحِدَةً",
+        "li-laylatin wāḥida",
+        "li-laylatin wahida",
+        "li-layla wahida",
+        "li-layla",
+        "li-laylatin",
+        "laylatan wāḥida",
+        "laylatan wahida",
+        "layla wahida"
+       ],
+       "why": "لَيْلَة is feminine: وَاحِدَة.",
+       "tr": "li-laylatin wāḥida"
+      },
+      {
+       "en": "My room key, please. (to a man)",
+       "x": "مِفْتَاحُ غُرْفَتِي، مِنْ فَضْلِكَ.",
+       "alts": [
+        "مِنْ فَضْلِكَ، مِفْتَاحُ غُرْفَتِي.",
+        "أُرِيدُ مِفْتَاحَ غُرْفَتِي، مِنْ فَضْلِكَ.",
+        "مِفْتَاحَ غُرْفَتِي، مِنْ فَضْلِكَ.",
+        "مِفْتَاحُ الْغُرْفَةِ، مِنْ فَضْلِكَ.",
+        "miftāḥu ghurfatī min faḍlika",
+        "miftahu ghurfati min fadlika",
+        "miftah ghurfati min fadlika",
+        "min faḍlika miftāḥu ghurfatī",
+        "min fadlika miftahu ghurfati",
+        "min fadlik miftah ghurfati",
+        "urīdu miftāḥa ghurfatī min faḍlika",
+        "uridu miftaha ghurfati min fadlika",
+        "urid miftah ghurfati min fadlika",
+        "miftāḥa ghurfatī min faḍlika",
+        "miftaha ghurfati min fadlika",
+        "miftāḥu l-ghurfa min faḍlika",
+        "miftahu l-ghurfa min fadlika",
+        "miftah l-ghurf min fadlika",
+        "miftah al-ghurf min fadlika"
+       ],
+       "why": "the key of my room = مِفْتَاحُ غُرْفَتِي.",
+       "tr": "miftāḥu ghurfatī, min faḍlika."
+      },
+      {
+       "en": "Here is my passport.",
+       "x": "هٰذَا جَوَازُ سَفَرِي.",
+       "alts": [
+        "هٰذَا هُوَ جَوَازُ سَفَرِي.",
+        "تَفَضَّلْ، هٰذَا جَوَازُ سَفَرِي.",
+        "تَفَضَّلِي، هٰذَا جَوَازُ سَفَرِي.",
+        "تَفَضَّلْ جَوَازَ سَفَرِي.",
+        "هَا هُوَ جَوَازُ سَفَرِي.",
+        "hādhā jawāzu safarī",
+        "hadha jawazu safari",
+        "hadha jawaz safari",
+        "hādhā huwa jawāzu safarī",
+        "hadha huwa jawazu safari",
+        "hadha huwa jawaz safari",
+        "tafaḍḍal hādhā jawāzu safarī",
+        "tafaddal hadha jawazu safari",
+        "tafaddal hadha jawaz safari",
+        "tafaḍḍalī hādhā jawāzu safarī",
+        "tafaddali hadha jawazu safari",
+        "tafaddali hadha jawaz safari",
+        "tafaḍḍal jawāza safarī",
+        "tafaddal jawaza safari",
+        "tafaddal jawaz safari",
+        "hā huwa jawāzu safarī",
+        "ha huwa jawazu safari",
+        "ha huwa jawaz safari"
+       ],
+       "why": "passport = جَوَاز سَفَر.",
+       "tr": "hādhā jawāzu safarī."
+      },
+      {
+       "en": "I came by train.",
+       "x": "جِئْتُ بِالْقِطَارِ.",
+       "alts": [
+        "وَصَلْتُ بِالْقِطَارِ.",
+        "أَتَيْتُ بِالْقِطَارِ.",
+        "jiʾtu bi-l-qiṭār",
+        "jitu bi-l-qitar",
+        "jit bi-l-qitar",
+        "waṣaltu bi-l-qiṭār",
+        "wasaltu bi-l-qitar",
+        "wasalt bi-l-qitar",
+        "ataytu bi-l-qiṭār",
+        "ataytu bi-l-qitar",
+        "atayt bi-l-qitar"
+       ],
+       "why": "By = بِ.",
+       "tr": "jiʾtu bi-l-qiṭār."
+      },
+      {
+       "en": "The hotel is near the station.",
+       "x": "الْفُنْدُقُ قَرِيبٌ مِنَ الْمَحَطَّةِ.",
+       "alts": [
+        "الْفُنْدُقُ قُرْبَ الْمَحَطَّةِ.",
+        "الْفُنْدُقُ بِالْقُرْبِ مِنَ الْمَحَطَّةِ.",
+        "al-funduqu qarībun mina l-maḥaṭṭa",
+        "al-funduqu qaribun mina l-mahatta",
+        "al-funduq qarib min l-mahatta",
+        "al-funduq qarib min al-mahatta",
+        "al-funduqu qurba l-maḥaṭṭa",
+        "al-funduqu qurba l-mahatta",
+        "al-funduq qurb l-mahatta",
+        "al-funduq qurb al-mahatta",
+        "al-funduqu bi-l-qurbi mina l-maḥaṭṭa",
+        "al-funduqu bi-l-qurbi mina l-mahatta",
+        "al-funduq bi-l-qurb min l-mahatta",
+        "al-funduq bi-l-qurb min al-mahatta"
+       ],
+       "why": "near = قَرِيبٌ مِنْ.",
+       "tr": "al-funduqu qarībun mina l-maḥaṭṭa."
+      },
+      {
+       "en": "Write your name here. (to a woman)",
+       "x": "اُكْتُبِي اسْمَكِ هُنَا.",
+       "alts": [
+        "اُكْتُبِي هُنَا اسْمَكِ.",
+        "uktubī smaki hunā",
+        "uktubi smaki huna",
+        "uktubi smak huna",
+        "uktubī hunā smaki",
+        "uktubi huna smaki"
+       ],
+       "why": "write, to a woman = اُكْتُبِي.",
+       "tr": "uktubī smaki hunā."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "The form",
+     "help": "Match the Arabic and the English.",
+     "items": [
+      {
+       "x": "الْجِنْسِيَّة",
+       "en": "nationality",
+       "tr": "al-jinsiyya"
+      },
+      {
+       "x": "الْمِهْنَة",
+       "en": "profession",
+       "tr": "al-mihna"
+      },
+      {
+       "x": "تَارِيخ الْمِيلَاد",
+       "en": "date of birth",
+       "tr": "tārīkh al-mīlād"
+      },
+      {
+       "x": "مَكَان الْمِيلَاد",
+       "en": "place of birth",
+       "tr": "makān al-mīlād"
+      },
+      {
+       "x": "رَقْم الْجَوَاز",
+       "en": "passport number",
+       "tr": "raqm al-jawāz"
+      },
+      {
+       "x": "الْعُنْوَان",
+       "en": "address",
+       "tr": "al-ʿunwān"
+      },
+      {
+       "x": "التَّوْقِيع",
+       "en": "signature",
+       "tr": "at-tawqīʿ"
+      },
+      {
+       "x": "اِسْم الْعَائِلَة",
+       "en": "surname",
+       "tr": "ism al-ʿāʾila"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you would put on a hotel form: your name, nationality, profession and address.",
+       "checks": [
+        {
+         "label": "name",
+         "type": "contains",
+         "any": [
+          "اسمي",
+          "واسمي",
+          "الاسم",
+          "والاسم",
+          "ismi",
+          "al-ism",
+          "ismī"
+         ]
+        },
+        {
+         "label": "nationality",
+         "type": "contains",
+         "any": [
+          "جنسيتي",
+          "وجنسيتي",
+          "الجنسية",
+          "والجنسية",
+          "أنا من",
+          "وأنا من",
+          "jinsiyyati",
+          "al-jinsiyya"
+         ]
+        },
+        {
+         "label": "profession",
+         "type": "contains",
+         "any": [
+          "مهنتي",
+          "ومهنتي",
+          "المهنة",
+          "والمهنة",
+          "أعمل",
+          "وأعمل",
+          "mihnati",
+          "al-mihna"
+         ]
+        },
+        {
+         "label": "address",
+         "type": "contains",
+         "any": [
+          "عنواني",
+          "وعنواني",
+          "العنوان",
+          "والعنوان",
+          "أسكن",
+          "وأسكن",
+          "unwani",
+          "al-unwan"
+         ]
+        }
+       ],
+       "model": "اِسْمِي نُورَا. جِنْسِيَّتِي بِرِيطَانِيَّةٌ، وَمِهْنَتِي مُهَنْدِسَةٌ. عُنْوَانِي: شَقَّةٌ رَقْمُ أَرْبَعَةٍ، عَمَّانُ."
+      }
+     ]
     }
    ]
   }
@@ -2074,51 +3037,63 @@
    "gloss": [
     {
      "x": "زُرْنِي",
-     "en": "visit me (to a man)"
+     "en": "visit me (to a man)",
+     "tr": "zurnī"
     },
     {
      "x": "سَآتِي",
-     "en": "I will come (from يَأْتِي)"
+     "en": "I will come (from يَأْتِي)",
+     "tr": "sa-ātī"
     },
     {
      "x": "لَا تَأْكُلُوا",
-     "en": "do not eat (to a group)"
+     "en": "do not eat (to a group)",
+     "tr": "lā taʾkulū"
     },
     {
      "x": "أَخَذَتْ",
-     "en": "she took"
+     "en": "she took",
+     "tr": "akhadhat"
     },
     {
      "x": "صَعِدَ، يَصْعَدُ",
-     "en": "to go up"
+     "en": "to go up",
+     "tr": "ṣaʿida, yaṣʿadu"
     },
     {
      "x": "وَلَا قِطْعَةً وَاحِدَةً",
-     "en": "not even one piece"
+     "en": "not even one piece",
+     "tr": "wa lā qiṭʿatan wāḥida"
     },
     {
      "x": "خُطْوَةً خُطْوَةً",
-     "en": "step by step"
+     "en": "step by step",
+     "tr": "khuṭwatan khuṭwa"
     },
     {
      "x": "نَقْلَة",
-     "en": "a move (in a game)"
+     "en": "a move (in a game)",
+     "tr": "naqla"
     },
     {
      "x": "قَمَر",
-     "en": "moon"
+     "en": "moon",
+     "tr": "qamar"
     },
     {
      "x": "كَالْعَادَةِ",
-     "en": "as usual, out of habit"
+     "en": "as usual, out of habit",
+     "tr": "ka-l-ʿāda"
     },
     {
      "x": "دَوْر",
-     "en": "turn (in a game)"
+     "en": "turn (in a game)",
+     "tr": "dawr"
     },
     {
      "x": "هَاءٌ أَرْبَعَةٌ",
-     "en": "هـ ٤, a square on the chessboard"
+     "en": "هـ ٤, a square on the chessboard",
+     "tr": "hāʾun arbaʿa"
     }
    ],
    "questions": [
@@ -2254,19 +3229,23 @@
    "gloss": [
     {
      "x": "لَكُمْ",
-     "en": "to you (a group)"
+     "en": "to you (a group)",
+     "tr": "lakum"
     },
     {
      "x": "الْبِدَايَة",
-     "en": "the beginning"
+     "en": "the beginning",
+     "tr": "al-bidāya"
     },
     {
      "x": "تَأْتُونَ",
-     "en": "you come (a group)"
+     "en": "you come (a group)",
+     "tr": "taʾtūna"
     },
     {
      "x": "لَا تَنْسَوْا",
-     "en": "do not forget (to a group)"
+     "en": "do not forget (to a group)",
+     "tr": "lā tansaw"
     }
    ],
    "questions": [
@@ -2383,15 +3362,18 @@
    "gloss": [
     {
      "x": "اِنْزِلِي",
-     "en": "get out, get down (to a woman)"
+     "en": "get out, get down (to a woman)",
+     "tr": "inzilī"
     },
     {
      "x": "جَبَل",
-     "en": "hill, mountain"
+     "en": "hill, mountain",
+     "tr": "jabal"
     },
     {
      "x": "صَعِدَ، يَصْعَدُ",
-     "en": "to go up"
+     "en": "to go up",
+     "tr": "ṣaʿida, yaṣʿadu"
     }
    ],
    "questions": [
@@ -3051,7 +4033,27 @@
       "وَعَزِيزَتِي",
       "ʿazīzatī",
       "azizati",
-      "'azizati"
+      "'azizati",
+      "صَدِيقِي",
+      "وَصَدِيقِي",
+      "ṣadīqī",
+      "sadiqi",
+      "صَدِيقَتِي",
+      "وَصَدِيقَتِي",
+      "ṣadīqatī",
+      "sadiqati",
+      "الْعَزِيزُ",
+      "وَالْعَزِيزُ",
+      "al-ʿazīz",
+      "al-ʿazīzu",
+      "al-aziz",
+      "al-azizu",
+      "الْعَزِيزَةُ",
+      "وَالْعَزِيزَةُ",
+      "al-ʿazīza",
+      "al-ʿazīzatu",
+      "al-aziza",
+      "al-azizatu"
      ]
     },
     {
@@ -3087,7 +4089,72 @@
       "khudh",
       "وَخُذِ",
       "khudhi",
-      "khudhī"
+      "khudhī",
+      "اِمْشِ",
+      "وَاِمْشِ",
+      "imsh",
+      "imshi",
+      "اِمْشِي",
+      "وَاِمْشِي",
+      "imshī",
+      "اِرْكَبْ",
+      "وَاِرْكَبْ",
+      "irkab",
+      "اِرْكَبِي",
+      "وَاِرْكَبِي",
+      "irkabī",
+      "irkabi",
+      "اِذْهَبْ",
+      "وَاِذْهَبْ",
+      "idhhab",
+      "اِذْهَبِي",
+      "وَاِذْهَبِي",
+      "idhhabī",
+      "idhhabi",
+      "اِنْزِلْ",
+      "وَاِنْزِلْ",
+      "inzil",
+      "اِنْزِلِي",
+      "وَاِنْزِلِي",
+      "inzilī",
+      "inzili",
+      "اُدْخُلْ",
+      "وَاُدْخُلْ",
+      "udkhul",
+      "اُدْخُلِي",
+      "وَاُدْخُلِي",
+      "udkhulī",
+      "udkhuli",
+      "تَعَالَ",
+      "وَتَعَالَ",
+      "taʿāl",
+      "taʿāla",
+      "taal",
+      "taala",
+      "تَعَالَيْ",
+      "وَتَعَالَيْ",
+      "taʿālay",
+      "taalay",
+      "وَامْشِ",
+      "wa msh",
+      "wa mshi",
+      "وَامْشِي",
+      "wa mshī",
+      "وَارْكَبْ",
+      "wa rkab",
+      "وَارْكَبِي",
+      "wa rkabī",
+      "wa rkabi",
+      "وَاذْهَبْ",
+      "wa dhhab",
+      "وَاذْهَبِي",
+      "wa dhhabī",
+      "wa dhhabi",
+      "وَانْزِلْ",
+      "wa nzil",
+      "وَانْزِلِي",
+      "wa nzilī",
+      "wa nzili"
      ]
     },
     {
@@ -3099,7 +4166,28 @@
       "taḥiyyāt",
       "tahiyyat",
       "taḥiyyāti",
-      "tahiyyati"
+      "tahiyyati",
+      "تَحِيَّاتِي",
+      "وَتَحِيَّاتِي",
+      "taḥiyyātī",
+      "السَّلَامَةِ",
+      "وَالسَّلَامَةِ",
+      "as-salāma",
+      "as-salāmati",
+      "as-salama",
+      "as-salamati",
+      "اللِّقَاءِ",
+      "وَاللِّقَاءِ",
+      "al-liqāʾ",
+      "al-liqāʾi",
+      "al-liqa",
+      "al-liqai",
+      "السَّلَامِ",
+      "وَالسَّلَامِ",
+      "as-salām",
+      "as-salāmi",
+      "as-salam",
+      "as-salami"
      ]
     }
    ],
@@ -3133,7 +4221,17 @@
       "وَعَزِيزِي",
       "ʿazīzī",
       "azizi",
-      "'azizi"
+      "'azizi",
+      "صَدِيقِي",
+      "وَصَدِيقِي",
+      "ṣadīqī",
+      "sadiqi",
+      "الْعَزِيزُ",
+      "وَالْعَزِيزُ",
+      "al-ʿazīz",
+      "al-ʿazīzu",
+      "al-aziz",
+      "al-azizu"
      ]
     },
     {
@@ -3148,7 +4246,7 @@
     {
      "label": "says what you will do",
      "type": "regex",
-     "pattern": "(^|\\s)(و[ً-ْ]*)?س[ً-ْ]*(أ(?![ً-ْ]*ل[ً-ْ]*(\\s|ت|ن))|آ|ن(?![ً-ْ]*ة)|و[ً-ْ]*ف)|(^|\\s)(sa-\\S|sawfa\\s|sa[ʾ']?(a(?!la)|ā|na)\\S)",
+     "pattern": "(^|\\s)(و[ً-ْ]*)?س[ً-ْ]*(أ(?![ً-ْ]*ل[ً-ْ]*(\\s|ت|ن))|ا(?!م|ع|ل[تع]|ف[رة]|ك[نت]|ر[ةه]|ئ|خن|ب)|آ|ن(?![ً-ْ]*ة)|و[ً-ْ]*ف)|(^|\\s)(sa-\\S|sawfa\\s|sa[ʾ']?(a(?!la)|ā|na)\\S)",
      "flags": ""
     },
     {
@@ -3204,7 +4302,28 @@
       "taḥiyyāt",
       "tahiyyat",
       "taḥiyyāti",
-      "tahiyyati"
+      "tahiyyati",
+      "تَحِيَّاتِي",
+      "وَتَحِيَّاتِي",
+      "taḥiyyātī",
+      "السَّلَامَةِ",
+      "وَالسَّلَامَةِ",
+      "as-salāma",
+      "as-salāmati",
+      "as-salama",
+      "as-salamati",
+      "اللِّقَاءِ",
+      "وَاللِّقَاءِ",
+      "al-liqāʾ",
+      "al-liqāʾi",
+      "al-liqa",
+      "al-liqai",
+      "السَّلَامِ",
+      "وَالسَّلَامِ",
+      "as-salām",
+      "as-salāmi",
+      "as-salam",
+      "as-salami"
      ]
     }
    ],
@@ -3469,6 +4588,55 @@
     "الرِّحْلَةِ"
    ],
    "tr": "katabat lī risālatan ʿani r-riḥla."
+  },
+  {
+   "kind": "choose",
+   "q": "How many people is the room for?",
+   "options": [
+    "three",
+    "one",
+    "two",
+    "four"
+   ],
+   "answer": 0,
+   "why": "ثَلَاثَةِ أَشْخَاصٍ = three people.",
+   "x": "أُرِيدُ غُرْفَةً لِثَلَاثَةِ أَشْخَاصٍ لِلَيْلَةٍ وَاحِدَةٍ.",
+   "tr": "urīdu ghurfatan li-thalāthati ashkhāṣin li-laylatin wāḥida.",
+   "lesson": "a1-12-4"
+  },
+  {
+   "kind": "gap",
+   "q": "وَصَلَ ___ فِي السَّاعَةِ التَّاسِعَةِ. (the train)",
+   "x": "الْقِطَارُ",
+   "alts": [
+    "al-qiṭār",
+    "al-qitar",
+    "al-qitaru"
+   ],
+   "en": "The train arrived at nine.",
+   "why": "train = قِطَار.",
+   "tr": "waṣala l-qiṭāru fī s-sāʿati t-tāsiʿa.",
+   "lesson": "a1-12-4"
+  },
+  {
+   "kind": "type",
+   "en": "I booked a room for three nights.",
+   "x": "حَجَزْتُ غُرْفَةً لِثَلَاثِ لَيَالٍ.",
+   "alts": [
+    "ḥajaztu ghurfatan li-thalāthi layāl",
+    "hajaztu ghurfatan li-thalathi layal",
+    "hajazt ghurfa li-thalath layal"
+   ],
+   "why": "three nights = ثَلَاثُ لَيَالٍ.",
+   "tr": "ḥajaztu ghurfatan li-thalāthi layāl.",
+   "lesson": "a1-12-4"
+  },
+  {
+   "kind": "order",
+   "en": "I want two tickets to Alexandria",
+   "x": "أُرِيدُ تَذْكِرَتَيْنِ إِلَى الْإِسْكَنْدَرِيَّةِ",
+   "tr": "urīdu tadhkiratayni ilā l-Iskandariyya",
+   "lesson": "a1-12-4"
   }
  ]
 }

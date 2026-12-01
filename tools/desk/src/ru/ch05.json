@@ -297,16 +297,17 @@
        "en": "I am reading a book."
       },
       {
-       "q": "Ты слу́шаешь ___.",
+       "q": "What is Tima doing?",
        "options": [
-        "му́зыка",
-        "му́зыкю",
-        "му́зыке",
-        "му́зыку"
+        "reading a note",
+        "watching a film",
+        "listening to music",
+        "looking for a fish"
        ],
-       "answer": 3,
-       "why": "а becomes у.",
-       "en": "You are listening to music."
+       "answer": 2,
+       "why": "слу́шать = to listen to.",
+       "x": "Ти́ма слу́шает му́зыку.",
+       "tr": "Tíma slúshayit múzyku."
       },
       {
        "q": "Мы ви́дим ___.",
@@ -333,16 +334,17 @@
        "en": "Emma is reading a note."
       },
       {
-       "q": "Ве́ра ви́дит ___.",
+       "q": "What is Emma reading?",
        "options": [
-        "газе́та",
-        "газе́те",
-        "газе́тю",
-        "газе́ту"
+        "a newspaper",
+        "a book",
+        "a letter",
+        "a note"
        ],
        "answer": 3,
-       "why": "а becomes у.",
-       "en": "Vera sees a newspaper."
+       "why": "запи́ска = note.",
+       "x": "Ве́ра чита́ет газе́ту, а Э́мма чита́ет запи́ску.",
+       "tr": "Véra chitáyit gazétu, a Émma chitáyit zapísku."
       },
       {
        "q": "Я ви́жу ___.",
@@ -369,16 +371,17 @@
        "en": "Do you see my book?"
       },
       {
-       "q": "Я ви́жу ___ ры́бу.",
+       "q": "What does this mean?",
        "options": [
-        "твою́",
-        "твоя́",
-        "твои́",
-        "твоё"
+        "Do you see my apple?",
+        "Do you want my apple?",
+        "Do I see your apple?",
+        "Is this my apple?"
        ],
        "answer": 0,
-       "why": "твоя́ becomes твою́.",
-       "en": "I see your fish."
+       "why": "ты ви́дишь = you see.",
+       "x": "Ты ви́дишь моё я́блоко?",
+       "tr": "Ty vídishʹ mayó yáblaka?"
       }
      ],
      "help": "Pick the form that follows the verb."
@@ -547,6 +550,40 @@
       }
      ],
      "help": "Tap the words in the right order."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you read, what you listen to and what you watch.",
+       "checks": [
+        {
+         "label": "read",
+         "type": "contains",
+         "any": [
+          "читаю"
+         ]
+        },
+        {
+         "label": "listen",
+         "type": "contains",
+         "any": [
+          "слушаю"
+         ]
+        },
+        {
+         "label": "watch or see",
+         "type": "contains",
+         "any": [
+          "смотрю",
+          "вижу"
+         ]
+        }
+       ],
+       "model": "Я чита́ю газе́ту, слу́шаю му́зыку и смотрю́ фи́льмы."
+      }
+     ]
     }
    ]
   },
@@ -831,15 +868,17 @@
        "why": "я takes хочу́, with the stress on the end."
       },
       {
-       "q": "Ты ___ ка́шу?",
+       "q": "What does this mean?",
        "options": [
-        "лю́бит",
-        "люблю́",
-        "лю́бишь",
-        "лю́бят"
+        "He doesn't want to cook.",
+        "He can't cook.",
+        "He doesn't like cooking.",
+        "She can't cook."
        ],
-       "answer": 2,
-       "why": "ты takes ишь, and the stress moves back: лю́бишь."
+       "answer": 1,
+       "why": "мочь = to be able.",
+       "x": "Он не мо́жет гото́вить.",
+       "tr": "On ni mózhyt gatóvitʹ."
       },
       {
        "q": "Мы ___ гуля́ть.",
@@ -864,15 +903,17 @@
        "why": "вы takes ете: мо́жете."
       },
       {
-       "q": "Они́ ___ чита́ть.",
+       "q": "How often do they go for walks together?",
        "options": [
-        "мо́жет",
-        "мо́жешь",
-        "мо́жем",
-        "мо́гут"
+        "never",
+        "always",
+        "every day",
+        "often"
        ],
-       "answer": 3,
-       "why": "они́ takes гут: мо́гут."
+       "answer": 0,
+       "why": "никогда́ не = never.",
+       "x": "Мы никогда́ не гуля́ем вме́сте.",
+       "tr": "My nikagdá ni gulyáyim vmésti."
       },
       {
        "q": "Ве́ра ___ ры́бу.",
@@ -886,15 +927,17 @@
        "why": "Ве́ра is she, so the он, она́ form лю́бит."
       },
       {
-       "q": "Я не ___ ка́шу.",
+       "q": "What does the speaker like?",
        "options": [
-        "лю́бит",
-        "лю́бишь",
-        "люблю́",
-        "лю́бим"
+        "fish",
+        "both",
+        "neither",
+        "meat"
        ],
-       "answer": 2,
-       "why": "я takes лю: люблю́, with the stress on the end."
+       "answer": 3,
+       "why": "я люблю́ = I like.",
+       "x": "Они́ лю́бят ры́бу, а я люблю́ мя́со.",
+       "tr": "Aní lyúbit rýbu, a ya lyublyú myása."
       },
       {
        "q": "Ти́ма ___ пиро́г.",
@@ -1100,6 +1143,44 @@
       }
      ],
      "help": "Tap the words in the right order."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you like doing, what you want today, and how often you do something.",
+       "checks": [
+        {
+         "label": "like",
+         "type": "contains",
+         "any": [
+          "люблю"
+         ]
+        },
+        {
+         "label": "want",
+         "type": "contains",
+         "any": [
+          "хочу"
+         ]
+        },
+        {
+         "label": "how often",
+         "type": "contains",
+         "any": [
+          "каждый день",
+          "всегда",
+          "никогда",
+          "часто",
+          "обычно",
+          "иногда"
+         ]
+        }
+       ],
+       "model": "Я люблю́ гото́вить. Сего́дня я хочу́ гуля́ть. Я ка́ждый день чита́ю."
+      }
+     ]
     }
    ]
   },
@@ -1430,15 +1511,17 @@
        "why": "Прия́тного аппети́та! = Enjoy your meal!"
       },
       {
-       "q": "Ты ___ чай?",
+       "q": "What does this person want?",
        "options": [
-        "пью",
-        "пьют",
-        "пьёшь",
-        "пьём"
+        "tea without sugar",
+        "tea without milk",
+        "tea with sugar",
+        "coffee without sugar"
        ],
-       "answer": 2,
-       "why": "ты takes ёшь: пьёшь."
+       "answer": 0,
+       "why": "без са́хара = without sugar.",
+       "x": "Мне, пожа́луйста, чай без са́хара.",
+       "tr": "Mne, pazhálsta, chay bis sákhara."
       },
       {
        "q": "Мы ___ суп.",
@@ -1463,26 +1546,30 @@
        "why": "Ещё ча́шку = another cup."
       },
       {
-       "q": "Они́ ___ ры́бу.",
+       "q": "What does this person want?",
        "options": [
-        "ест",
-        "ем",
-        "ешь",
-        "едя́т"
+        "the bill",
+        "the menu",
+        "more pie",
+        "another cup"
        ],
-       "answer": 3,
-       "why": "они́ едя́т."
+       "answer": 2,
+       "why": "ещё = more, пиро́г = pie.",
+       "x": "О́чень вку́сно! Ещё пиро́г, пожа́луйста.",
+       "tr": "Óchinʹ fkúsna! Yishchó pirók, pazhálsta."
       },
       {
-       "q": "Ве́ра ___ ко́фе.",
+       "q": "What is wrong?",
        "options": [
-        "пьют",
-        "пьёт",
-        "пью",
-        "пьём"
+        "It is someone else's salad.",
+        "The salad is bad.",
+        "There is no salad.",
+        "The salad is too big."
        ],
-       "answer": 1,
-       "why": "Ве́ра is she, so пьёт."
+       "answer": 0,
+       "why": "не мой = not mine.",
+       "x": "Извини́те, э́то не мой сала́т.",
+       "tr": "Izviníti, éta ni moy salát."
       }
      ],
      "help": "Pick the best answer."
@@ -1635,6 +1722,43 @@
       }
      ],
      "help": "Write the missing word or form."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are in a café. Order something to eat and drink, and ask for the bill.",
+       "checks": [
+        {
+         "label": "order",
+         "type": "contains",
+         "any": [
+          "мне",
+          "дайте",
+          "можно",
+          "я хочу",
+          "ещё"
+         ]
+        },
+        {
+         "label": "please",
+         "type": "contains",
+         "any": [
+          "пожалуйста"
+         ]
+        },
+        {
+         "label": "the bill",
+         "type": "contains",
+         "any": [
+          "счёт"
+         ]
+        }
+       ],
+       "model": "Мне, пожа́луйста, суп и чай с молоко́м. Счёт, пожа́луйста."
+      }
+     ]
     }
    ]
   }
@@ -2614,9 +2738,9 @@
    "en": "I see a book."
   },
   {
-   "q": "Ты слу́шаешь ___ (му́зыка).",
+   "q": "Ве́ра слу́шает ___ (му́зыка).",
    "x": "му́зыку",
-   "en": "You are listening to music.",
+   "en": "Vera is listening to music.",
    "why": "а becomes у.",
    "kind": "gap",
    "lesson": "a1-05-l1",
@@ -2633,11 +2757,11 @@
    "tr": "Ty vídishʹ Véru?"
   },
   {
-   "en": "Emma reads the newspaper.",
-   "x": "Э́мма чита́ет газе́ту.",
+   "en": "You are reading a book. (polite)",
+   "x": "Вы чита́ете кни́гу.",
    "kind": "order",
    "lesson": "a1-05-l1",
-   "tr": "Émma chitáyit gazétu."
+   "tr": "Vy chitáyiti knígu."
   },
   {
    "q": "Мы смо́трим ___ (фильм).",
@@ -2676,24 +2800,24 @@
    "lesson": "a1-05-l2"
   },
   {
-   "q": "Мы ___ (хоте́ть) чай.",
+   "q": "Мы ___ (хоте́ть) ко́фе.",
    "x": "хоти́м",
-   "en": "We want tea.",
+   "en": "We want coffee.",
    "why": "мы takes им.",
    "kind": "gap",
    "lesson": "a1-05-l2",
    "tr": "khatím"
   },
   {
-   "en": "I never cook.",
-   "x": "Я никогда́ не гото́влю.",
+   "en": "She never cooks.",
+   "x": "Она́ никогда́ не гото́вит.",
    "alts": [
-    "Никогда́ не гото́влю.",
-    "Я не гото́влю никогда́."
+    "Никогда́ не гото́вит.",
+    "Она́ не гото́вит никогда́."
    ],
    "kind": "type",
    "lesson": "a1-05-l2",
-   "tr": "Ya nikagdá ni gatóvlyu."
+   "tr": "Aná nikagdá ni gatóvit."
   },
   {
    "q": "Они́ ___ (мочь) говори́ть.",
@@ -2718,14 +2842,14 @@
    ]
   },
   {
-   "en": "Vera likes to read.",
-   "x": "Ве́ра лю́бит чита́ть.",
+   "en": "Emma likes to cook.",
+   "x": "Э́мма лю́бит гото́вить.",
    "kind": "order",
    "lesson": "a1-05-l2",
-   "tr": "Véra lyúbit chitátʹ."
+   "tr": "Émma lyúbit gatóvitʹ."
   },
   {
-   "q": "You want the bill. What do you say?",
+   "q": "You have eaten and want to pay. What do you say?",
    "options": [
     "Счёт, пожа́луйста.",
     "Мо́жно меню́?",
@@ -2747,22 +2871,22 @@
    "tr": "pyoshʹ"
   },
   {
-   "en": "Coffee without sugar, please.",
-   "x": "Ко́фе без са́хара, пожа́луйста.",
+   "en": "Tea without sugar, please.",
+   "x": "Чай без са́хара, пожа́луйста.",
    "alts": [
-    "Да́йте, пожа́луйста, ко́фе без са́хара.",
-    "Мне, пожа́луйста, ко́фе без са́хара.",
-    "Мне ко́фе без са́хара, пожа́луйста.",
-    "Да́йте ко́фе без са́хара, пожа́луйста."
+    "Да́йте, пожа́луйста, чай без са́хара.",
+    "Мне, пожа́луйста, чай без са́хара.",
+    "Мне чай без са́хара, пожа́луйста.",
+    "Да́йте чай без са́хара, пожа́луйста."
    ],
    "kind": "type",
    "lesson": "a1-05-l3",
-   "tr": "Kófi bis sákhara, pazhálsta."
+   "tr": "Chay bis sákhara, pazhálsta."
   },
   {
-   "q": "Я ___ (есть) сала́т.",
+   "q": "Я ___ (есть) суп.",
    "x": "ем",
-   "en": "I am eating a salad.",
+   "en": "I am eating soup.",
    "why": "я takes ем.",
    "kind": "gap",
    "lesson": "a1-05-l3",
@@ -2782,14 +2906,14 @@
    "lesson": "a1-05-l3"
   },
   {
-   "en": "I eat fish and drink tea.",
-   "x": "Я ем ры́бу и пью чай.",
+   "en": "I eat salad and drink water.",
+   "x": "Я ем сала́т и пью во́ду.",
    "alts": [
-    "Ем ры́бу и пью чай."
+    "Ем сала́т и пью во́ду."
    ],
    "kind": "type",
    "lesson": "a1-05-l3",
-   "tr": "Ya yem rýbu i pyu chay."
+   "tr": "Ya yem salát i pyu vódu."
   }
  ]
 }

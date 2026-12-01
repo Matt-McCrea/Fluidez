@@ -3,7 +3,7 @@
  * Nothing is ticked, no mistake is kept, and the place moves only when the learner presses the button. Load after review.js. */
 (function () {
   'use strict';
-  var D = window.Desk, WANT = { hear: 5, choose: 6, gap: 10, type: 9 }, ALL = 30, PASS = 0.75, WEAK = 2 / 3;
+  var D = window.Desk, WANT = { hear: 5, choose: 6, gap: 10, type: 9 }, ALL = 30, PASS = 0.75;
 
   function norm(s) { return String(D.lang.fold(String(s == null ? '' : s))).replace(/\([^()]*\)/g, ' ').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').replace(/\s+/g, ' ').trim(); }
   function filled(it) { return norm(String(it.q || '').replace(/_{2,}/, it.x || '')); }
@@ -30,18 +30,25 @@
   function draw(chs, old) {
     var ps = chs.map(pool), count = {}, all = function (k) { return ps.reduce(function (a, p) { return a.concat(p[k]); }, []); }, hp = [];
     chs.forEach(function (c) { (c.hear || []).forEach(function (h) { var qs = (h.questions || []).filter(function (q) { return q.options; }), s = flat(h); if (qs.length >= 3 && s.length && s.every(function (x) { return D.hasAudio(x.x); })) hp.push({ ch: c.id, id: h.id, k: 'h' + c.id + h.id, n: Math.min(WANT.hear, qs.length) }); }); });
-    var h = hp.length ? mix(hp).sort(function (a, b) { return (old[a.k] ? 1 : 0) - (old[b.k] ? 1 : 0); })[0] : null, choose = take(all('choose'), WANT.choose, count, old), gap = take(all('gap'), WANT.gap, count, old), type = take(all('type'), WANT.type, count, old);
+    /* questions that ask for more than a form (rewrite it, put it right, a gap in a text) come first, where a level has them */
+    function some(k, n) { var f = take(all(k).filter(function (q) { return q.item.from; }), n, count, old), have = {}; f.forEach(function (q) { have[q.k] = 1; }); return f.concat(take(all(k).filter(function (q) { return !have[q.k] && !(f.length && q.item.from); }), WANT[k] - f.length, count, old)); }
+    var h = hp.length ? mix(hp).sort(function (a, b) { return (old[a.k] ? 1 : 0) - (old[b.k] ? 1 : 0); })[0] : null, choose = take(all('choose'), WANT.choose, count, old), gap = some('gap', 3), type = some('type', 6);
     var need = ALL - (h ? h.n : 0), n = function () { return choose.length + gap.length + type.length; };
     if (type.length < WANT.type) type = type.concat(take(all('line'), WANT.type - type.length, count, old));
     function fill(list, from) { if (n() >= need) return list; var have = {}; list.forEach(function (x) { have[x.k] = 1; }); return list.concat(take(from.filter(function (x) { return !have[x.k]; }), need - n(), count, old)); }
     gap = fill(gap, all('gap')); type = fill(type, all('type').concat(all('line'))); choose = fill(choose, all('choose'));
     return { hear: h, items: choose.concat(gap, type) };
   }
-  /* the first unit, in order, where it and the next one together are under two thirds right */
+  /* where to start: for every possible first unit, how likely the answers are for someone who knows the units before it (right 85 times in 100)
+     and not those from it on (45 in 100 of what can be guessed, 15 of what is written). The likeliest one. Listening comes from one unit only, so it has no say. */
   function weakUnit(units, rows) {
-    function sum(ids) { var r = rows.filter(function (x) { return ids.indexOf(x.unit) >= 0; }); return { n: r.length, ok: r.filter(function (x) { return x.ok; }).length }; }
-    for (var i = 0; i < units.length; i++) { var a = sum([units[i].id]), s = sum([units[i].id, (units[i + 1] || {}).id]); if (a.n && a.ok < a.n && s.ok < s.n * WEAK) return units[i]; }
-    return units[0];
+    var ids = units.map(function (u) { return u.id; }), best = 0, top = -Infinity;
+    var rs = rows.filter(function (r) { return !r.hear && ids.indexOf(r.unit) >= 0; }).map(function (r) { return { u: ids.indexOf(r.unit), ok: r.ok, p: r.kind === 'choose' ? 0.45 : 0.15 }; });
+    units.forEach(function (u, i) {
+      var s = rs.reduce(function (t, r) { var p = r.u < i ? 0.85 : r.p; return t + Math.log(r.ok ? p : 1 - p); }, 0);
+      if (s > top + 1e-9) { top = s; best = i; }
+    });
+    return units[best];
   }
   D.levelCheck = { pool: pool, draw: draw, weakUnit: weakUnit, sense: sense };
 
@@ -68,8 +75,8 @@
         var o = { test: true, noErr: true };
         ['choose', 'gap', 'type'].forEach(function (g) {
           var list = items.filter(function (q) { return g === 'type' ? q.kind !== 'choose' && q.kind !== 'gap' : q.kind === g; }); if (!list.length) return;
-          var one = list.every(function (q) { return q.kind === g; }), inst = D.setInst({ id: 'check' }, one ? { kind: g, title: { choose: 'Choose the right one', gap: 'Fill the gap', type: 'Say it in ' + D.lang.name }[g], items: list.map(function (q) { return q.item; }) } : { kind: 'mixed', title: 'Write it', items: list }, key + '/q/' + g, o);
-          insts.push({ inst: inst, rows: function () { return inst.st.map(function (s, i) { return { ok: s.s === 'ok', unit: list[i].ch, c: D.courseChapter(list[i].ch), lesson: list[i].lesson, why: list[i].item.why || '', given: !inst.units[i].empty() }; }); } }); body.appendChild(inst.node);
+          var one = list.every(function (q) { return q.kind === g && !q.item.label; }), inst = D.setInst({ id: 'check' }, one ? { kind: g, title: { choose: 'Choose the right one', gap: 'Fill the gap', type: 'Say it in ' + D.lang.name }[g], items: list.map(function (q) { return q.item; }) } : { kind: 'mixed', title: 'Write it', items: list }, key + '/q/' + g, o);
+          insts.push({ inst: inst, rows: function () { return inst.st.map(function (s, i) { return { ok: s.s === 'ok', kind: list[i].kind, unit: list[i].ch, c: D.courseChapter(list[i].ch), lesson: list[i].lesson, why: list[i].item.why || '', given: !inst.units[i].empty() }; }); } }); body.appendChild(inst.node);
         });
         if (hp) {
           var sec = D.el('section', 'set'), run = null, s = flat(hp), st = D.el('span', 'muted small'), pb = D.btn('Play', 'btn primary', function () { if (run) { var r = run; run = null; r.stop(); pb.textContent = 'Play'; st.textContent = ''; return; } pb.textContent = 'Stop'; var mine = D.playAll(s, function (x) { if (run !== mine && run) return; if (x) st.textContent = 'Line ' + (s.indexOf(x) + 1) + ' of ' + s.length; else { run = null; pb.textContent = 'Play'; st.textContent = ''; } }); run = mine; }), rr = D.el('div', 'row');
@@ -81,18 +88,18 @@
         function finish() { insts.forEach(function (x) { x.inst.check(); }); D.update('ans', {}, function (o2) { o2[key + '/done'] = D.now(); }); result(true); }
         function result(now) {
           ck.remove(); D.clear(res); var rows = rowsAll(), ok = rows.filter(function (r) { return r.ok; }).length, given = rows.filter(function (r) { return r.given; }).length, nb = bs[bs.indexOf(b) + 1], pb2 = bs[bs.indexOf(b) - 1], h = D.el('h2', null, 'Where to start'), r = D.el('div', 'row'), u;
-          res.appendChild(h); res.appendChild(D.el('p', 'lead', ok + ' of ' + rows.length + ' right.'));
+          res.appendChild(h); res.appendChild(D.el('p', 'lead', ok + ' of ' + rows.length + ' right.')); var hr = rows.filter(function (x) { return x.hear; }); if (hr.length) res.appendChild(D.el('p', null, 'Listening: ' + hr.filter(function (x) { return x.ok; }).length + ' of ' + hr.length + '.'));
           function start(c, cls) { r.appendChild(D.btn('Start at ' + c.band + ' ' + D.unitName(c), cls || 'btn primary', function () { D.startAt(c.id); D.go('#/'); })); }
           if (ok >= rows.length * PASS) {
             u = nb && D.units(nb).filter(function (c) { return !c.optional; })[0];
             res.appendChild(D.el('p', null, u ? 'You know most of ' + b + '. Start with ' + D.levelName(nb) + ', or take its check first.' : 'You know most of this level, which is the last one here. Open any lesson you like.')); if (u) { start(u); var l1 = D.el('a', 'btn', 'Take the ' + nb + ' check'); l1.href = '#/check/' + nb; r.appendChild(l1); }
           } else {
             u = given && ok >= rows.length / 3 ? weakUnit(un, rows) : un[0];
-            res.appendChild(D.el('p', null, u === un[0] ? 'Start with the first unit of this level.' : 'The first questions you missed more often are from ' + D.unitName(u) + ', ' + u.title + '. Start there.'));
-            start(u); if (u !== un[0]) start(un[0], 'btn'); if (pb2 && ok < rows.length / 3) { var l2 = D.el('a', 'btn', 'Take the ' + pb2 + ' check'); l2.href = '#/check/' + pb2; r.appendChild(l2); }
+            res.appendChild(D.el('p', null, u === un[0] ? (pb2 && ok < rows.length / 3 ? 'This level is early for you. Take the check of the level below first.' : 'Start with the first unit of this level.') : 'From ' + D.unitName(u) + ', ' + u.title + ', on you missed more. Start there.'));
+            var low = pb2 && ok < rows.length / 3; if (low) { var l2 = D.el('a', 'btn primary', 'Take the ' + pb2 + ' check'); l2.href = '#/check/' + pb2; r.appendChild(l2); } start(u, low ? 'btn' : ''); if (u !== un[0]) start(un[0], 'btn');
           }
           res.appendChild(r);
-          var by = {}; rows.forEach(function (x) { var z = by[x.unit] = by[x.unit] || { n: 0, ok: 0 }; z.n++; if (x.ok) z.ok++; });
+          var by = {}; rows.forEach(function (x) { if (x.hear) return; var z = by[x.unit] = by[x.unit] || { n: 0, ok: 0 }; z.n++; if (x.ok) z.ok++; });
           res.appendChild(D.el('h3', null, 'Unit by unit')); var ul = D.el('ul', 'lookagain'); un.forEach(function (c) { var z = by[c.id]; if (!z) return; var li = D.el('li'), x = D.el('a', null, D.unitName(c) + ', ' + c.title); x.href = '#/ch/' + c.id; li.appendChild(x); li.appendChild(D.el('span', 'muted', ': ' + z.ok + ' of ' + z.n + ' right')); ul.appendChild(li); }); res.appendChild(ul);
           bar.appendChild(D.btn('Take another draw', 'btn', function () { fresh(true); window.scrollTo(0, 0); }));
           if (now) { h.tabIndex = -1; h.focus({ preventScroll: true }); h.scrollIntoView({ block: 'start' }); }

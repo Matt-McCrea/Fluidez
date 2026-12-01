@@ -3,7 +3,7 @@
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const R = path.join(__dirname, '..') + '/desk/', LANGS = process.argv.slice(2).length ? process.argv.slice(2) : ['es', 'ga', 'fr', 'nl', 'ru', 'ar'];
-let fails = 0, checks = 0; const ok = (c, m) => { checks++; if (!c) { fails++; if (fails < 40) console.error('  FAIL ' + m); } };
+const pend = []; let fails = 0, checks = 0; const ok = (c, m) => { checks++; if (!c) { fails++; if (fails < 40) console.error('  FAIL ' + m); } };
 const rd = f => fs.readFileSync(R + f, 'utf8');
 const store = {}; global.window = global; global.location = { hash: '#/' };
 global.localStorage = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } };
@@ -106,6 +106,24 @@ LANGS.forEach(l => {
   ok(/\.field,\.btn[^{]*\{border-color:var\(--ctl\)\}/.test(css), 'control borders');
   const h = rd(l + '/index.html'); ok(['tag', 'review', 'level', 'qr'].every(f => h.indexOf('core/' + f + '.js') > 0), l + '/index.html loads tag, review, level and qr'); ok(!/href="#page"/.test(h), l + ': the skip link goes to #page, which the router takes for a page');
 });
+/* ---- round 2: placing, hints, accents, look-ups ---- */
+{ const U = Array.from({ length: 12 }, (_, i) => ({ id: 'w' + i })), rw = (known, hear) => U.flatMap((u, i) => ['choose', 'gap', 'type'].map(kind => ({ unit: u.id, kind, ok: i < known }))).concat(hear ? Array.from({ length: 5 }, () => ({ unit: 'w2', hear: 1, ok: false })) : []);
+  [0, 3, 9, 11].forEach(k => ok(D.levelCheck.weakUnit(U, rw(k)).id === 'w' + k, 'the check places someone who knows ' + k + ' of 12 units at ' + D.levelCheck.weakUnit(U, rw(k)).id));
+  const slip = rw(9); slip[0].ok = slip[4].ok = false; ok(D.levelCheck.weakUnit(U, slip).id === 'w9', 'a slip in units 1 and 2 sends someone who knows nine back'); ok(D.levelCheck.weakUnit(U, rw(9, true)).id === 'w9', 'listening from one unit decides the place'); }
+ok(D.strictAcc({ x: '\u00e9' }) && D.strictAcc({ x: '\u00c7' }) && D.strictAcc({ x: 'caf\u00e9', strictAccents: 1 }) && !D.strictAcc({ x: 'caf\u00e9' }) && !D.strictAcc({ x: 'el' }), 'where the accent is the point it has to be right');
+ok(D.dot('A chairde,') === 'A chairde,' && D.dot('How long?') === 'How long?', 'a full stop after a comma or a question mark');
+(() => { /* French and Dutch with their real words: what is a plain mistake is never called possibly right */
+  ['fr', 'nl'].forEach(l => {
+    const app = { fr: 'francais', nl: 'nederlands', ga: 'gaeilge' }[l];
+    vm.runInThisContext(fs.readFileSync(R + '../' + app + '/js/' + l + '-text.js', 'utf8')); vm.runInThisContext(rd('core/lite.js')); ['verbs', 'words'].forEach(n => vm.runInThisContext(fs.readFileSync(R + '../' + app + '/data/' + n + '.js', 'utf8')));
+    D.script = () => Promise.resolve(); vm.runInThisContext(rd(l + '/lang.js')); D.loaded = () => []; D.currentChapter = () => null; const L = D.lang; pend.push(L.ready().then(() => {
+      const bad = { fr: [['Je suis faim', "J'ai faim."], ['Je suis vingt ans', "J'ai vingt ans."], ["Je n'aime pas caf\u00e9", "Je n'aime pas le caf\u00e9."], ["J'adore musique", "J'adore la musique."], ['Sa fille est petite', 'Leur fille est petite.'], ["Je n'aime le caf\u00e9 pas", "Je n'aime pas le caf\u00e9."], ['Je suis de', 'Je suis de Leeds.'], ['Mon zzkw est grand', 'Mon appartement est grand.']],
+        nl: [['Ik heb niet een sleutel', 'Ik heb geen sleutel.'], ['Ik wonen in Gent', 'Ik woon in Gent.'], ['De kat zit hinter de deur', 'De kat zit achter de deur.'], ['Ik niet woon in Zwolle', 'Ik woon niet in Zwolle.'], ['Ons ouders zijn aardig', 'Onze ouders zijn aardig.']] }[l], good = { fr: [], nl: [['De winkel is gesloten', 'De winkel is dicht.'], ['Mijn grootmoeder is oud', 'Mijn oma is oud.']] }[l];
+      D.lang = L; D.grade = (g, it) => L.grade(g, it); bad.forEach(([g, x]) => { ok(!D.mineOk(g, { x }), l + ': "Mine means the same" for ' + g); ok(!/may be right/.test(D.hintFor(g, [x])), l + ': may be right: ' + g); }); good.forEach(([g, x]) => ok(D.mineOk(g, { x }), l + ': not offered for ' + g));
+      if (l === 'fr') [['Th\u00e9o \u00e0 un chien', 'Th\u00e9o a un chien.'], ['Le magasin est ferme', 'Le magasin est ferm\u00e9.'], ['ou', 'o\u00f9']].forEach(([g, x]) => ok(!L.grade(g, { x }).ok, 'fr: an accent that makes another word is forgiven: ' + g)); if (l === 'fr') ok(L.grade('mon ecole', { x: 'mon \u00e9cole' }).ok, 'fr: a forgotten accent that makes no other word is refused');
+    }));
+  });
+})();
 /* ---- markup that must not come back ---- */
 const core = rd('core/core.js'), lesson = rd('core/lesson.js');
 ok(!/bar\.style\.visibility/.test(core), 'the letters bar is hidden when there is no free place');
@@ -113,4 +131,7 @@ ok(!/'fb'\);\s*f\.setAttribute\('aria-live'/.test(lesson), 'feedback of a questi
 ok(!/Counted as right/.test(lesson + rd('core/pages.js')), 'an answer the learner accepts is counted as theirs'); ok(/u\.free \|\| s\.s !== 'shown'/.test(lesson), 'Redo clears free writing or answers that are right'); ok(/noErr/.test(rd('core/level.js')) && !/D\.(done|half)\(/.test(rd('core/level.js')), 'a level check keeps mistakes or ticks a step');
 ok(!/Hear the question|Ask it out loud/.test(rd('core/pages.js')), 'labels of the speaking page');
 ok(/bank\.dir = out\.dir = D\.lang\.dir/.test(lesson) && /q\.dir = D\.lang\.dir/.test(lesson), 'direction of word order and gap sentences');
-console.log(checks, 'checks,', fails ? fails + ' FAILED' : 'all good'); process.exit(fails ? 1 : 0);
+ok(!/position:fixed/.test((css.match(/\.accentbar\{[^}]*\}/) || [''])[0]), 'the letters bar floats over the page'); ok(/glosslist/.test(rd('core/pages.js')), 'the words of a text stand open beside its questions'); ok(/font-style:normal/.test(rd('ar/theme.css')), 'slanted Arabic');
+ok(!/docktab/.test(css + rd('core/dock.js')), 'a button floats over the page at middle widths'); LANGS.forEach(l => ok(/did not arrive/.test(rd(l + '/index.html')), l + ': a script that does not load is not said'));
+const sizes = new Set([...css.matchAll(/font-size:([^;}]+)/g)].map(m => m[1])); ok(sizes.size <= 8, 'text sizes: ' + [...sizes].join(' '));
+Promise.all(pend).then(() => { console.log(checks, 'checks,', fails ? fails + ' FAILED' : 'all good'); process.exit(fails ? 1 : 0); });

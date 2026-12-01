@@ -39,7 +39,9 @@
     function mark(text, out) {
       D.clear(out);
       var given = D.lang.words(text).map(function (w) { return w.w; }), exp = [];
-      lines.forEach(function (l) { D.lang.words(l.x).forEach(function (w) { exp.push(w.w); }); });
+      /* a line that can be spelt two ways (Ses clés, Ces clés): compare with the one that was written */
+      var flat = function (t) { return ' ' + D.lang.words(t).map(function (w) { return w.w.toLowerCase(); }).join(' ') + ' '; }, all = flat(text);
+      lines.forEach(function (l) { var x = [l.x].concat(l.alts || []).filter(function (v) { return all.indexOf(flat(v)) >= 0; })[0] || l.x; D.lang.words(x).forEach(function (w) { exp.push(w.w); }); });
       if (!given.length) { out.appendChild(D.el('p', 'muted', 'Write something first, then check.')); return; }
       var tk = R.align(given, exp), bad = tk.filter(function (k) { return k.t !== 'ok'; }).length, acc = tk.filter(function (k) { return k.t === 'slip'; }).length;
       var box = D.el('div', 'rbox');

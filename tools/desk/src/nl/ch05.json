@@ -233,7 +233,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which word?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Ik ___ graag een koffie.",
@@ -246,34 +246,37 @@
        "why": "Ik takes the stem: wil."
       },
       {
-       "q": "Samir ___ een glas water.",
+       "q": "What does Samir want?",
+       "x": "Samir wil graag thee zonder melk.",
        "options": [
-        "wilt",
-        "wil",
-        "willen"
-       ],
-       "answer": 1,
-       "why": "No t: hij wil, Samir wil."
-      },
-      {
-       "q": "Wij ___ graag twee thee.",
-       "options": [
-        "wil",
-        "wilt",
-        "willen"
+        "tea with milk",
+        "milk",
+        "tea without milk"
        ],
        "answer": 2,
-       "why": "Wij takes the infinitive: willen."
+       "why": "zonder = without."
       },
       {
-       "q": "Mevrouw Bos, ___ u thee?",
+       "q": "What do they ask for?",
+       "x": "Wij willen graag de rekening.",
        "options": [
-        "neem",
-        "neemt",
-        "nemen"
+        "the bill",
+        "a glass",
+        "the menu"
        ],
-       "answer": 1,
-       "why": "U neemt, so neemt u."
+       "answer": 0,
+       "why": "de rekening = bill."
+      },
+      {
+       "q": "What does the waiter want to know?",
+       "x": "Neemt u koffie of thee?",
+       "options": [
+        "with or without milk",
+        "one or two",
+        "coffee or tea"
+       ],
+       "answer": 2,
+       "why": "koffie of thee = coffee or tea."
       },
       {
        "q": "\"May I have a glass of water?\": ___ ik een glas water?",
@@ -348,12 +351,7 @@
        "q": "Een thee ___ melk, graag.",
        "x": "met",
        "en": "A tea with milk, please.",
-       "why": "Met = with.",
-       "alts": [
-        "Thee met melk, graag.",
-        "Thee met melk, alstublieft.",
-        "Thee met melk, alsjeblieft."
-       ]
+       "why": "Met = with."
       },
       {
        "q": "De rekening, ___.",
@@ -519,6 +517,36 @@
         "zonder",
         "melk"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are in a café with a friend. Order what you really like for both of you, and ask for the bill.",
+       "checks": [
+        {
+         "label": "Order",
+         "type": "regex",
+         "pattern": "mag ik|ik wil graag|ik neem|graag|voor mij",
+         "flags": "i"
+        },
+        {
+         "label": "Please",
+         "type": "regex",
+         "pattern": "alstublieft|graag",
+         "flags": "i"
+        },
+        {
+         "label": "The bill",
+         "type": "regex",
+         "pattern": "rekening|betalen|afrekenen",
+         "flags": "i"
+        }
+       ],
+       "model": "Mag ik een koffie met melk en een thee, alstublieft? En een stukje appeltaart, graag. Wij willen graag de rekening."
       }
      ]
     }
@@ -716,7 +744,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which form?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Wat ___ het brood?",
@@ -737,31 +765,37 @@
        "why": "De eieren is plural: kosten."
       },
       {
-       "q": "Ik wil graag drie ___ appels.",
+       "q": "What is she buying?",
+       "x": "Ik wil graag een pond kaas en zes eieren.",
        "options": [
-        "kilo",
-        "kilo's"
+        "cheese and bread",
+        "fish and eggs",
+        "cheese and eggs"
        ],
-       "answer": 0,
-       "why": "Kilo stays singular after a number."
+       "answer": 2,
+       "why": "kaas = cheese; eieren = eggs."
       },
       {
-       "q": "Het broodje kost drie ___.",
+       "q": "What does the roll cost?",
+       "x": "Het brood kost drie euro en het broodje een euro.",
        "options": [
-        "euro",
-        "euro's"
+        "one euro",
+        "three euros",
+        "four euros"
        ],
        "answer": 0,
-       "why": "Euro stays singular after a number."
+       "why": "het broodje = the roll."
       },
       {
-       "q": "___ broodje is klein.",
+       "q": "Does she want anything else?",
+       "x": "Anders nog iets? Nee, dank u wel.",
        "options": [
-        "De",
-        "Het"
+        "Yes",
+        "Not said",
+        "No"
        ],
-       "answer": 1,
-       "why": "Words in -je are het-words."
+       "answer": 2,
+       "why": "anders nog iets? = anything else?"
       },
       {
        "q": "How do you say €2,50?",
@@ -792,7 +826,8 @@
       {
        "q": "Hoeveel ___ het brood?",
        "x": "kost",
-       "why": "One thing: kost."
+       "why": "One thing: kost.",
+       "en": "How much is the bread?"
       },
       {
        "q": "Wat ___ de eieren?",
@@ -830,12 +865,14 @@
       {
        "q": "€4,50 is vier euro ___.",
        "x": "vijftig",
-       "why": "Vijftig = fifty."
+       "why": "Vijftig = fifty.",
+       "en": "€4.50 is four euros fifty."
       },
       {
        "q": "Anders nog ___?",
        "x": "iets",
-       "why": "Anders nog iets? = Anything else?"
+       "why": "Anders nog iets? = Anything else?",
+       "en": "Anything else?"
       }
      ]
     },
@@ -932,6 +969,36 @@
       {
        "x": "twaalf euro veertig",
        "en": "€12,40"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you buy at the market: two things with the amount. Then ask what something costs.",
+       "checks": [
+        {
+         "label": "An amount",
+         "type": "regex",
+         "pattern": "kilo|pond|stukje|kopje|glas|gram|\\b(een|twee|drie|vier|vijf|zes)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Ask for it",
+         "type": "regex",
+         "pattern": "graag|mag ik|neem|koop",
+         "flags": "i"
+        },
+        {
+         "label": "Ask the price",
+         "type": "regex",
+         "pattern": "(hoeveel|wat) kost",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik wil graag een kilo appels en een stukje kaas, alstublieft. Wat kosten de eieren?"
       }
      ]
     }
@@ -1128,17 +1195,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "Today I buy cheese.",
+       "q": "What does he eat on Fridays?",
+       "x": "Op vrijdag eet hij vis, want hij vindt kaas niet lekker.",
        "options": [
-        "Vandaag koop ik kaas.",
-        "Vandaag ik koop kaas.",
-        "Ik vandaag koop kaas."
+        "cheese",
+        "fish",
+        "bread"
        ],
-       "answer": 0,
-       "why": "The verb is second."
+       "answer": 1,
+       "why": "vis = fish."
       },
       {
        "q": "On Fridays we eat fish.",
@@ -1161,24 +1229,26 @@
        "why": "The verb is second."
       },
       {
-       "q": "Then Samir drinks coffee.",
+       "q": "What is Samir drinking now?",
+       "x": "Morgen drinkt Samir thee, maar nu drinkt hij koffie.",
        "options": [
-        "Dan Samir drinkt koffie.",
-        "Samir dan drinkt koffie.",
-        "Dan drinkt Samir koffie."
+        "coffee",
+        "tea",
+        "water"
        ],
-       "answer": 2,
-       "why": "The verb is second."
+       "answer": 0,
+       "why": "nu = now; koffie = coffee."
       },
       {
-       "q": "Now I want a roll.",
+       "q": "What doesn't she like?",
+       "x": "Zij lust geen vis, maar kaas vindt ze lekker.",
        "options": [
-        "Nu ik wil een broodje.",
-        "Nu wil ik een broodje.",
-        "Ik nu wil een broodje."
+        "cheese",
+        "fish",
+        "both"
        ],
        "answer": 1,
-       "why": "The verb is second."
+       "why": "lusten = to like (food)."
       },
       {
        "q": "Tomorrow you buy bread.",
@@ -1431,6 +1501,36 @@
         "Samir",
         "vis"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What do you eat and drink today? What do you not like? Start one sentence with a time.",
+       "checks": [
+        {
+         "label": "Eat or drink",
+         "type": "regex",
+         "pattern": "\\b(eet|eten|drink|drinken|koop)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "What you do not like",
+         "type": "regex",
+         "pattern": "lust|niet lekker|geen ",
+         "flags": "i"
+        },
+        {
+         "label": "Start with a time",
+         "type": "regex",
+         "pattern": "(^|[.!?]\\s*)(vandaag|morgen|nu|dan|op (maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag))",
+         "flags": "i"
+        }
+       ],
+       "model": "Vandaag eet ik kaas en brood. Ik drink thee. Ik lust geen vis."
       }
      ]
     }
@@ -2324,7 +2424,7 @@
  "test": [
   {
    "kind": "choose",
-   "q": "Ik ___ graag een koffie.",
+   "q": "Ik ___ graag een thee.",
    "options": [
     "wil",
     "wilt",
@@ -2359,14 +2459,14 @@
   },
   {
    "kind": "type",
-   "en": "A tea with milk, please.",
-   "x": "Een thee met melk, graag.",
+   "en": "A coffee with sugar, please.",
+   "x": "Een koffie met suiker, graag.",
    "alts": [
-    "Een thee met melk, alstublieft.",
-    "Een thee met melk, alsjeblieft.",
-    "Thee met melk, graag.",
-    "Thee met melk, alstublieft.",
-    "Thee met melk, alsjeblieft."
+    "Een koffie met suiker, alstublieft.",
+    "Een koffie met suiker, alsjeblieft.",
+    "Koffie met suiker, graag.",
+    "Koffie met suiker, alstublieft.",
+    "Koffie met suiker, alsjeblieft."
    ],
    "why": "Met means with.",
    "lesson": "a1-05-l1"
@@ -2384,9 +2484,9 @@
    "lesson": "a1-05-l1"
   },
   {
-   "q": "Ik wil een koffie ___ melk.",
+   "q": "Voor mij een thee ___ suiker.",
    "x": "zonder",
-   "en": "I want a coffee without milk.",
+   "en": "A tea without sugar for me.",
    "why": "Zonder = without.",
    "kind": "gap",
    "lesson": "a1-05-l1"
@@ -2412,8 +2512,8 @@
   },
   {
    "kind": "type",
-   "en": "The bread costs two euros fifty.",
-   "x": "Het brood kost twee euro vijftig.",
+   "en": "The cheese costs four euros twenty.",
+   "x": "De kaas kost vier euro twintig.",
    "why": "After a number euro stays singular.",
    "lesson": "a1-05-l2"
   },
@@ -2430,9 +2530,9 @@
    "lesson": "a1-05-l2"
   },
   {
-   "q": "Ik wil graag een ___ met kaas.",
+   "q": "Een ___ met vis, alstublieft.",
    "x": "broodje",
-   "en": "I would like a roll with cheese.",
+   "en": "A roll with fish, please.",
    "why": "Het broodje = the roll.",
    "kind": "gap",
    "lesson": "a1-05-l2"
@@ -2451,11 +2551,11 @@
   },
   {
    "kind": "choose",
-   "q": "Today I buy cheese.",
+   "q": "Tomorrow we eat fish.",
    "options": [
-    "Vandaag ik koop kaas.",
-    "Vandaag koop ik kaas.",
-    "Ik vandaag koop kaas."
+    "Morgen wij eten vis.",
+    "Morgen eten wij vis.",
+    "Wij morgen eten vis."
    ],
    "answer": 1,
    "why": "The verb is second.",
@@ -2463,10 +2563,10 @@
   },
   {
    "kind": "gap",
-   "q": "Op vrijdag ___ wij vis.",
-   "x": "eten",
-   "en": "On Fridays we eat fish.",
-   "why": "Wij takes the infinitive.",
+   "q": "Op zaterdag ___ Samir vis.",
+   "x": "eet",
+   "en": "On Saturdays Samir eats fish.",
+   "why": "The verb comes second, and Samir takes eet.",
    "lesson": "a1-05-l3"
   },
   {
@@ -2486,46 +2586,47 @@
   },
   {
    "kind": "type",
-   "en": "I do not like fish, but I like cheese.",
-   "x": "Ik lust geen vis, maar ik vind kaas lekker.",
+   "en": "I do not like cheese, but I like apples.",
+   "x": "Ik lust geen kaas, maar ik vind appels lekker.",
    "alts": [
-    "Vis lust ik niet, maar ik vind kaas lekker.",
-    "Ik lust geen vis, maar kaas vind ik lekker.",
-    "Ik vind vis niet lekker, maar ik vind kaas lekker.",
-    "Ik vind vis niet lekker, maar kaas vind ik lekker.",
-    "Vis lust ik niet, maar kaas vind ik lekker.",
-    "Ik lust geen vis, maar ik lust wel kaas.",
-    "Ik lust geen vis, maar wel kaas.",
-    "Ik hou niet van vis, maar ik hou wel van kaas.",
-    "Ik hou niet van vis, maar wel van kaas."
+    "Kaas lust ik niet, maar ik vind appels lekker.",
+    "Ik lust geen kaas, maar appels vind ik lekker.",
+    "Ik vind kaas niet lekker, maar ik vind appels lekker.",
+    "Ik vind kaas niet lekker, maar appels vind ik lekker.",
+    "Kaas lust ik niet, maar appels vind ik lekker.",
+    "Ik lust geen kaas, maar ik lust wel appels.",
+    "Ik lust geen kaas, maar wel appels.",
+    "Ik vind kaas niet lekker, maar appels wel.",
+    "Ik hou niet van kaas, maar ik hou wel van appels.",
+    "Ik hou niet van kaas, maar wel van appels."
    ],
    "why": "Lusten for food, lekker vinden for liking.",
    "lesson": "a1-05-l3"
   },
   {
-   "q": "Ik eet kaas, ___ ik vind kaas lekker.",
+   "q": "Ik drink thee, ___ ik vind koffie niet lekker.",
    "x": "want",
-   "en": "I eat cheese, because I like cheese.",
+   "en": "I drink tea, because I do not like coffee.",
    "why": "Want = because.",
    "kind": "gap",
    "lesson": "a1-05-l3"
   },
   {
    "kind": "order",
-   "en": "At the market I buy fish.",
-   "x": "Op de markt koop ik vis",
+   "en": "At the market we buy apples.",
+   "x": "Op de markt kopen wij appels",
    "lesson": "a1-05-l3",
    "alts": [
-    "Ik koop vis op de markt",
-    "Ik koop op de markt vis"
+    "Wij kopen op de markt appels",
+    "Wij kopen appels op de markt"
    ],
    "chips": [
     "op",
     "de",
     "markt",
-    "koop",
-    "ik",
-    "vis"
+    "kopen",
+    "wij",
+    "appels"
    ]
   }
  ]

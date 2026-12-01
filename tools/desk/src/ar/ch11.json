@@ -370,15 +370,17 @@
        "why": "After لَمْ, ـُونَ becomes ـُوا."
       },
       {
-       "q": "The room is not big.",
+       "q": "What does this mean?",
        "options": [
-        "لَا الْغُرْفَةُ كَبِيرَةٌ",
-        "لَمِ الْغُرْفَةُ كَبِيرَةً",
-        "لَيْسَتِ الْغُرْفَةُ كَبِيرَةً",
-        "لَنْ تَكُونَ الْغُرْفَةُ كَبِيرَةً"
+        "I will not forget your name.",
+        "You did not forget my name.",
+        "I forgot your name.",
+        "I did not forget your name."
        ],
-       "answer": 2,
-       "why": "No verb, so لَيْسَتْ. غُرْفَة is feminine."
+       "answer": 3,
+       "why": "لَمْ أَنْسَ = I did not forget.",
+       "x": "لَمْ أَنْسَ اسْمَكَ.",
+       "tr": "lam ansa smaka."
       },
       {
        "q": "I was not tired. (a man)",
@@ -402,6 +404,19 @@
        ],
        "answer": 1,
        "why": "لَمْ ... بَعْدُ = not yet."
+      },
+      {
+       "q": "What did he not do?",
+       "options": [
+        "write the letter",
+        "send the letter",
+        "read the letter",
+        "forget the letter"
+       ],
+       "answer": 1,
+       "why": "أَرْسَلَ = to send.",
+       "x": "لَمْ يُرْسِلِ الرِّسَالَةَ.",
+       "tr": "lam yursili r-risāla."
       }
      ]
     },
@@ -662,6 +677,39 @@
         "الْيَوْمَ"
        ],
        "tr": "lan nansā hādhā l-yawm."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write one thing you have not done yet and one thing you did not do last week.",
+       "checks": [
+        {
+         "label": "not",
+         "type": "contains",
+         "any": [
+          "لم",
+          "ولم"
+         ]
+        },
+        {
+         "label": "yet",
+         "type": "contains",
+         "any": [
+          "بعد",
+          "وبعد"
+         ]
+        },
+        {
+         "label": "two sentences",
+         "type": "minSentences",
+         "n": 2
+        }
+       ],
+       "model": "لَمْ أَكْتُبِ الرِّسَالَةَ بَعْدُ. لَمْ أَذْهَبْ إِلَى الْعَمَلِ يَوْمَ الْخَمِيسِ."
       }
      ]
     }
@@ -1026,15 +1074,17 @@
        "why": "سَلَامَتُكِ = get well soon, to a woman."
       },
       {
-       "q": "Which of these words is feminine?",
+       "q": "What hurts?",
        "options": [
-        "ظَهْر",
-        "رِجْل",
-        "رَأْس",
-        "بَطْن"
+        "her hand",
+        "her head",
+        "her back",
+        "her eye"
        ],
-       "answer": 1,
-       "why": "Parts that come in pairs are usually feminine."
+       "answer": 3,
+       "why": "عَيْن = eye.",
+       "x": "تُؤْلِمُهَا عَيْنُهَا.",
+       "tr": "tuʾlimuhā ʿaynuhā."
       },
       {
        "q": "Nora is ill. What does she say?",
@@ -1046,6 +1096,32 @@
        ],
        "answer": 3,
        "why": "Ill, for a woman = مَرِيضَةٌ."
+      },
+      {
+       "q": "What must he do every day?",
+       "options": [
+        "drink water",
+        "sleep a lot",
+        "take medicine",
+        "go to the doctor"
+       ],
+       "answer": 2,
+       "why": "دَوَاء = medicine.",
+       "x": "يَجِبُ أَنْ يَشْرَبَ الدَّوَاءَ كُلَّ يَوْمٍ.",
+       "tr": "yajibu an yashraba d-dawāʾa kulla yawm."
+      },
+      {
+       "q": "Who is ill?",
+       "options": [
+        "Hani",
+        "Salma",
+        "both of them",
+        "neither of them"
+       ],
+       "answer": 1,
+       "why": "مَرِيضَة = ill (a woman).",
+       "x": "سَلْمَى مَرِيضَةٌ، لٰكِنَّ هَانِي بِخَيْرٍ.",
+       "tr": "Salmā marīḍa, lākinna Hānī bi-khayr."
       }
      ]
     },
@@ -1275,6 +1351,48 @@
        "x": "وَجْه",
        "en": "face",
        "tr": "wajh"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You don't feel well. Write what hurts and what you must do.",
+       "checks": [
+        {
+         "label": "what hurts",
+         "type": "contains",
+         "any": [
+          "يؤلمني",
+          "ويؤلمني",
+          "تؤلمني",
+          "وتؤلمني",
+          "عندي",
+          "وعندي",
+          "أشعر",
+          "وأشعر",
+          "ألم",
+          "وألم",
+          "صداع",
+          "وصداع",
+          "مريض",
+          "ومريض",
+          "مريضة",
+          "ومريضة"
+         ]
+        },
+        {
+         "label": "must",
+         "type": "contains",
+         "any": [
+          "يجب",
+          "ويجب"
+         ]
+        }
+       ],
+       "model": "يُؤْلِمُنِي رَأْسِي، وَعِنْدِي أَلَمٌ فِي ظَهْرِي. يَجِبُ أَنْ أَنَامَ."
       }
      ]
     }
@@ -1689,6 +1807,32 @@
        ],
        "answer": 2,
        "why": "شَكَرَتْ = she thanked, ـهُمْ = them."
+      },
+      {
+       "q": "Who has the key now?",
+       "options": [
+        "I",
+        "he",
+        "you",
+        "she"
+       ],
+       "answer": 3,
+       "why": "أَعْطَيْتُهَا = I gave her.",
+       "x": "أَعْطَيْتُهَا الْمِفْتَاحَ.",
+       "tr": "aʿṭaytuhā l-miftāḥ."
+      },
+      {
+       "q": "Who is the letter from?",
+       "options": [
+        "her",
+        "him",
+        "them",
+        "me"
+       ],
+       "answer": 1,
+       "why": "مِنْهُ = from him.",
+       "x": "هٰذِهِ الرِّسَالَةُ مِنْهُ.",
+       "tr": "hādhihi r-risālatu minhu."
       }
      ]
     },
@@ -1961,6 +2105,59 @@
        "tr": "baḥathtu ʿanhā fī kulli ghurfa."
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about a friend: what you gave or said to him or her, and what you did together.",
+       "checks": [
+        {
+         "label": "to him or her",
+         "type": "contains",
+         "any": [
+          "له",
+          "وله",
+          "لها",
+          "ولها",
+          "إليه",
+          "وإليه",
+          "إليها",
+          "وإليها",
+          "أعطيته",
+          "وأعطيته",
+          "أعطيتها",
+          "وأعطيتها",
+          "وقلت له",
+          "شكرته",
+          "وشكرته",
+          "شكرتها",
+          "وشكرتها"
+         ]
+        },
+        {
+         "label": "with him or her",
+         "type": "contains",
+         "any": [
+          "معه",
+          "ومعه",
+          "معها",
+          "ومعها",
+          "عنه",
+          "وعنه",
+          "عنها",
+          "وعنها",
+          "منه",
+          "ومنه",
+          "منها",
+          "ومنها"
+         ]
+        }
+       ],
+       "model": "قُلْتُ لَهَا شُكْرًا. شَرِبْتُ الْقَهْوَةَ مَعَهَا."
+      }
+     ]
     }
    ]
   }
@@ -2154,35 +2351,43 @@
    "gloss": [
     {
      "x": "أَوَّلَ مَرَّةٍ",
-     "en": "for the first time"
+     "en": "for the first time",
+     "tr": "awwala marra"
     },
     {
      "x": "نَقْلَة",
-     "en": "a move (in a game)"
+     "en": "a move (in a game)",
+     "tr": "naqla"
     },
     {
      "x": "شَهْرًا كَامِلًا",
-     "en": "for a whole month"
+     "en": "for a whole month",
+     "tr": "shahran kāmilan"
     },
     {
      "x": "أَحَد",
-     "en": "anyone; nobody after a not"
+     "en": "anyone; nobody after a not",
+     "tr": "aḥad"
     },
     {
      "x": "هَاء، وَاو، جِيم",
-     "en": "the names of the letters هـ, و, ج"
+     "en": "the names of the letters هـ, و, ج",
+     "tr": "hāʾ, wāw, jīm"
     },
     {
      "x": "الْبِدَايَة",
-     "en": "the beginning"
+     "en": "the beginning",
+     "tr": "al-bidāya"
     },
     {
      "x": "وَلَد",
-     "en": "boy"
+     "en": "boy",
+     "tr": "walad"
     },
     {
      "x": "دَوْر",
-     "en": "turn (in a game)"
+     "en": "turn (in a game)",
+     "tr": "dawr"
     }
    ],
    "questions": [
@@ -2321,19 +2526,23 @@
    "gloss": [
     {
      "x": "عَزِيزِي",
-     "en": "dear (to a man)"
+     "en": "dear (to a man)",
+     "tr": "ʿazīzī"
     },
     {
      "x": "لَا أَرَى",
-     "en": "I do not see (the present of رَأَى)"
+     "en": "I do not see (the present of رَأَى)",
+     "tr": "lā arā"
     },
     {
      "x": "نَقْلَة",
-     "en": "a move (in a game)"
+     "en": "a move (in a game)",
+     "tr": "naqla"
     },
     {
      "x": "بَاء",
-     "en": "the name of the letter ب"
+     "en": "the name of the letter ب",
+     "tr": "bāʾ"
     }
    ],
    "questions": [
@@ -2472,11 +2681,13 @@
    "gloss": [
     {
      "x": "دُكْتُورَة",
-     "en": "doctor (when speaking to a woman doctor)"
+     "en": "doctor (when speaking to a woman doctor)",
+     "tr": "duktūra"
     },
     {
      "x": "وَقَعَ، يَقَعُ",
-     "en": "to fall"
+     "en": "to fall",
+     "tr": "waqaʿa, yaqaʿu"
     }
    ],
    "questions": [
@@ -2698,25 +2909,25 @@
       "arsala ramzi bitaqatan ilayhi kulla usbuin",
       "arsala ramzi bitaqa ilayhi kull usbu",
       "كَانَ رَمْزِي يُرْسِلُ إِلَيْهِ بِطَاقَةً كُلَّ أُسْبُوعٍ.",
-      "kāna ramzī yursilu ilayhi biṭāqatan kulla usbūʿin",
-      "kana ramzi yursilu ilayhi bitaqatan kulla usbuin",
-      "kan ramz yursil ilayh bitaqat kull usbu",
       "كَانَ رَمْزِي يُرْسِلُ لَهُ بِطَاقَةً كُلَّ أُسْبُوعٍ.",
-      "kāna ramzī yursilu lahu biṭāqatan kulla usbūʿin",
-      "kana ramzi yursilu lahu bitaqatan kulla usbuin",
-      "kan ramz yursil lah bitaqat kull usbu",
       "كَانَ يُرْسِلُ إِلَيْهِ رَمْزِي بِطَاقَةً كُلَّ أُسْبُوعٍ.",
-      "kāna yursilu ilayhi ramzī biṭāqatan kulla usbūʿin",
-      "kana yursilu ilayhi ramzi bitaqatan kulla usbuin",
-      "kan yursil ilayh ramz bitaqat kull usbu",
       "كَانَ يُرْسِلُ لَهُ رَمْزِي بِطَاقَةً كُلَّ أُسْبُوعٍ.",
-      "kāna yursilu lahu ramzī biṭāqatan kulla usbūʿin",
-      "kana yursilu lahu ramzi bitaqatan kulla usbuin",
-      "kan yursil lah ramz bitaqat kull usbu",
       "كُلَّ أُسْبُوعٍ كَانَ رَمْزِي يُرْسِلُ إِلَيْهِ بِطَاقَةً.",
-      "kulla usbūʿin kāna ramzī yursilu ilayhi biṭāqatan",
-      "kulla usbuin kana ramzi yursilu ilayhi bitaqatan",
-      "kull usbu kan ramz yursil ilayh bitaqat"
+      "kāna Ramzī yursilu ilayhi biṭāqatan kulla usbūʿ",
+      "kana ramzi yursilu ilayhi bitaqatan kulla usbu",
+      "kana ramzi yursilu ilayhi bitaqatan kulla usbuin",
+      "kāna Ramzī yursilu lahu biṭāqatan kulla usbūʿ",
+      "kana ramzi yursilu lahu bitaqatan kulla usbu",
+      "kana ramzi yursilu lahu bitaqatan kulla usbuin",
+      "kāna yursilu ilayhi Ramzī biṭāqatan kulla usbūʿ",
+      "kana yursilu ilayhi ramzi bitaqatan kulla usbu",
+      "kana yursilu ilayhi ramzi bitaqatan kulla usbuin",
+      "kāna yursilu lahu Ramzī biṭāqatan kulla usbūʿ",
+      "kana yursilu lahu ramzi bitaqatan kulla usbu",
+      "kana yursilu lahu ramzi bitaqatan kulla usbuin",
+      "kulla usbūʿin kāna Ramzī yursilu ilayhi biṭāqa",
+      "kulla usbuin kana ramzi yursilu ilayhi bitaqa",
+      "kulla usbuin kana ramzi yursilu ilayhi bitaqatan"
      ],
      "tr": "arsala ilayhi Ramzī biṭāqatan kulla usbūʿ."
     },
@@ -3004,7 +3215,8 @@
      "model": [
       {
        "x": "تُؤْلِمُنِي يَدِي.",
-       "en": "My hand hurts."
+       "en": "My hand hurts.",
+       "tr": "tuʾlimunī yadī."
       }
      ],
      "model2": [
@@ -3026,13 +3238,15 @@
      "model": [
       {
        "x": "وَقَعْتُ عَلَى السُّلَّمِ.",
-       "en": "I fell on the stairs."
+       "en": "I fell on the stairs.",
+       "tr": "waqaʿtu ʿalā s-sullam."
       }
      ],
      "model2": [
       {
        "x": "وَقَعْتُ عَلَى السُّلَّمِ قَبْلَ يَوْمَيْنِ.",
-       "en": "I fell on the stairs two days ago."
+       "en": "I fell on the stairs two days ago.",
+       "tr": "waqaʿtu ʿalā s-sullami qabla yawmayni."
       }
      ]
     },
@@ -3047,13 +3261,15 @@
      "model": [
       {
        "x": "لَا، لَمْ أَذْهَبْ.",
-       "en": "No, I did not go."
+       "en": "No, I did not go.",
+       "tr": "lā, lam adhhab."
       }
      ],
      "model2": [
       {
        "x": "لَا، لَمْ أَذْهَبْ إِلَى الْمُسْتَشْفَى.",
-       "en": "No, I did not go to the hospital."
+       "en": "No, I did not go to the hospital.",
+       "tr": "lā, lam adhhab ilā l-mustashfā."
       }
      ]
     },
@@ -3125,7 +3341,33 @@
       "salamatuka",
       "وَسَلَامَتُكِ",
       "salāmatuki",
-      "salamatuki"
+      "salamatuki",
+      "بِالشِّفَاءِ",
+      "وَبِالشِّفَاءِ",
+      "bi-sh-shifāʾ",
+      "bi-sh-shifāʾi",
+      "bi-sh-shifa",
+      "bi-sh-shifai",
+      "شَفَاكَ",
+      "وَشَفَاكَ",
+      "shafāka",
+      "shafaka",
+      "شَفَاكِ",
+      "وَشَفَاكِ",
+      "shafāki",
+      "shafaki",
+      "سَلَامَتَكَ",
+      "وَسَلَامَتَكَ",
+      "salāmataka",
+      "salamataka",
+      "سَلَامَتَكِ",
+      "وَسَلَامَتَكِ",
+      "salāmataki",
+      "salamataki",
+      "أَلْفُ سَلَامَةٍ",
+      "وَأَلْفُ سَلَامَةٍ",
+      "alfu salāma",
+      "alfu salama"
      ]
     },
     {
@@ -3135,7 +3377,19 @@
       "يَجِبُ",
       "وَيَجِبُ",
       "yajib",
-      "yajibu"
+      "yajibu",
+      "لَا بُدَّ",
+      "وَلَا بُدَّ",
+      "lā budd",
+      "la budd",
+      "عَلَيْكَ",
+      "وَعَلَيْكَ",
+      "ʿalayka",
+      "alayka",
+      "عَلَيْكِ",
+      "وَعَلَيْكِ",
+      "ʿalayki",
+      "alayki"
      ]
     },
     {
@@ -3325,7 +3579,66 @@
       "fihi",
       "وَفِيهَا",
       "fīhā",
-      "fiha"
+      "fiha",
+      "مَعَكَ",
+      "وَمَعَكَ",
+      "maʿaka",
+      "maaka",
+      "مَعَكِ",
+      "وَمَعَكِ",
+      "maʿaki",
+      "maaki",
+      "لَكَ",
+      "وَلَكَ",
+      "laka",
+      "لَكِ",
+      "وَلَكِ",
+      "laki",
+      "لَنَا",
+      "وَلَنَا",
+      "lanā",
+      "lana",
+      "مِنْهُمْ",
+      "وَمِنْهُمْ",
+      "minhum",
+      "عَلَيْهِمْ",
+      "وَعَلَيْهِمْ",
+      "ʿalayhim",
+      "alayhim",
+      "إِلَيْكَ",
+      "وَإِلَيْكَ",
+      "ilayka",
+      "إِلَيْنَا",
+      "وَإِلَيْنَا",
+      "ilaynā",
+      "ilayna",
+      "عَنْهُمْ",
+      "وَعَنْهُمْ",
+      "ʿanhum",
+      "anhum",
+      "فِيهِمْ",
+      "وَفِيهِمْ",
+      "fīhim",
+      "fihim",
+      "عَلَيْنَا",
+      "وَعَلَيْنَا",
+      "ʿalaynā",
+      "alayna",
+      "بِهِ",
+      "وَبِهِ",
+      "bihi",
+      "بِهَا",
+      "وَبِهَا",
+      "bihā",
+      "biha",
+      "عِنْدَهُ",
+      "وَعِنْدَهُ",
+      "ʿindahu",
+      "indahu",
+      "عِنْدَهَا",
+      "وَعِنْدَهَا",
+      "ʿindahā",
+      "indaha"
      ]
     }
    ],

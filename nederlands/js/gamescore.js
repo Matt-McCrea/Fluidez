@@ -61,7 +61,7 @@ window.GameScore = (function () {
 
   /* Score one answer. `result` is 'good' | 'near' | 'wrong'; `combo` is the
    * run BEFORE this answer. Returns the points and the reasons, because the
-   * HUD shows the reasons ("+340 · ×1.6 · rápido") and a total that arrives
+   * HUD shows the reasons ("+340 · ×1.6 · fast") and a total that arrives
    * with no explanation is just a number going up. */
   function award(item, result, ms, combo) {
     if (result === 'wrong') return { points: 0, tags: [] };
@@ -70,8 +70,8 @@ window.GameScore = (function () {
     var pts = baseValue(item) * speed * cf * (result === 'near' ? 0.5 : 1);
     var tags = [];
     if (cf > 1.05) tags.push('×' + cf.toFixed(1));
-    if (speed > 1.3) tags.push('luath');
-    if (result === 'near') tags.push('bijna');
+    if (speed > 1.3) tags.push('fast');
+    if (result === 'near') tags.push('almost');
     return { points: Math.round(pts), tags: tags, speed: speed, combo: cf };
   }
 

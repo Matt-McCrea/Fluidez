@@ -17,6 +17,8 @@ function bad(m) { fails++; console.error('  FAIL ' + m); }
 
 /* ---- wrong Spanish: [model, what was typed, English] ---- */
 const WRONG = [
+  ['La fiesta es en mi casa.', 'La fiesta está en mi casa.', 'The party is at my place.'], ['El concierto fue en el parque.', 'El concierto estuvo en el parque.', 'The concert was in the park.'], ['La reunión es en la oficina.', 'La reunión está en la oficina.', 'The meeting is in the office.'], ['La boda es en Cali.', 'La boda está en Cali.', 'The wedding is in Cali.'],
+  ['A mi hermana le parece que apesta.', 'Mi hermana le parece que apesta.', 'My sister thinks it stinks.'], ['Mi hermana piensa que apesta.', 'Mi hermana le parece que apesta.', 'My sister thinks it stinks.'],
   ['Le dije la verdad.', 'Lo dije la verdad.', 'I told him the truth.'], ['¿Cuánto le debo?', '¿Cuánto lo debo?', 'How much do I owe you? (formal)'], ['Se lo di a Diego.', 'Se le di a Diego.', 'I gave it to Diego.'],
   ['Lo vi en el parque.', 'Le di en el parque.', 'I saw him in the park.'], ['¿Cuál es tu nombre?', '¿Cuál es su nombre?', "What's your name? (to a friend)"], ['Me gusta tu casa.', 'Me gusta su casa.', 'I like your house. (to a friend)'],
   ['Hace mal tiempo.', 'Hace malo tiempo.', 'The weather is bad.'], ['¿Alguna vez has estado en Cali?', '¿Alguna tiempo has estado en Cali?', 'Have you ever been to Cali? (to a friend)'], ['¿A qué hora llegas?', '¿A qué tiempo llegas?', 'What time do you arrive? (to a friend)'],
@@ -29,13 +31,15 @@ const WRONG = [
   ['¿Cómo te llamas?', '¿Cómo se llama?', "What's your name? (to a friend)"], ['Cierra la puerta, por favor.', 'Cierra la por favor puerta.', 'Close the door, please. (to a friend)'], ['Está muy bravo.', 'Está muy brava.', "He's very angry."], ['Voy más allá.', 'Voy más allí.', "I'm going further."]
 ];
 WRONG.forEach(([x, g, en]) => { nWrong++; [{ x, en }, { x }].forEach((it, k) => { if (k && /friend|she's/.test(en)) return; const r = L.grade(g, it); if (r.ok) bad('accepted: "' + g + '" for "' + x + '" ' + r.note); }); if (!L.grade(x, { x, en }).ok) bad('model refused: ' + x); });
-/* the same slips in every line of the course: none may pass (a few are right Spanish: lo, le aburren) */
+/* the same slips in every line of the course: none may pass (a few are right Spanish: lo, le aburren; to usted lo, le ayudo, los, les invitamos) */
 const items = []; units.forEach(c => { c.lessons.forEach(l => (l.sets || []).forEach(s => { if (s.kind === 'type') s.items.forEach(i => items.push([l.id, i])); })); c.translate.forEach(p => p.lines.forEach(i => items.push([c.id + '-t', i]))); });
-[['le', 'lo', 4], ['lo', 'le', 4], ['mal', 'malo', 0], ['vez', 'tiempo', 0], ['hora', 'tiempo', 0], ['primer', 'primero', 0], ['algún', 'alguno', 0], ['la', 'el', 4], ['una', 'un', 4], ['si', 'sí', 0]].forEach(([a, b, max]) => {
+[['le', 'lo', 8], ['lo', 'le', 8], ['mal', 'malo', 0], ['vez', 'tiempo', 0], ['hora', 'tiempo', 0], ['primer', 'primero', 0], ['algún', 'alguno', 0], ['la', 'el', 4], ['una', 'un', 4], ['si', 'sí', 0]].forEach(([a, b, max]) => {
   const re = new RegExp('(?<![\\p{L}])' + a + '(?![\\p{L}])', 'iu'); let n = 0, hit = 0, first = '';
   items.forEach(([, i]) => { if (!re.test(i.x) || /[[|]/.test(i.x)) return; n++; const g = i.x.replace(re, b); if (L.grade(g, i).ok) { hit++; first = first || g; } });
   if (hit > max) bad(a + ' > ' + b + ': ' + hit + ' of ' + n + ' accepted, as in "' + first + '"');
 });
+
+if (!L.grade('Les invitamos a solicitar una muestra gratuita.', { x: 'Los invitamos a solicitar una muestra gratuita.', en: 'We invite you to request a free sample.' }).ok) bad('les invitamos is taught as right too');
 
 /* ---- right Spanish for items of the course: [lesson, English, what was typed] ---- */
 const RIGHT = [
@@ -233,6 +237,7 @@ const find = (l, en) => (items.filter(r => r[0] === l && r[1].en === en)[0] || [
 RIGHT.forEach(([l, en, g]) => { const it = find(l, en); if (!it) { console.log('  gone: ' + l + ' | ' + en); return; } nRight++; const r = L.grade(g, it); if (!r.ok) bad('refused: "' + g + '" for "' + en + '" (' + it.x + ') ' + r.note); });
 /* ---- right Spanish by the closed list of equal words: [model, typed, English] ---- */
 const SAME = [
+  ['Mi hermana piensa que apesta.', 'A mi hermana le parece que apesta.', 'My sister thinks it stinks.'], ['Pienso que es tarde, pero mi jefe cree que no.', 'Me parece que es tarde, pero a mi jefe le parece que no.', "I think it's late, but my boss doesn't think so."],
   ['Ven aquí.', 'Ven acá.', 'Come here. (to a friend)'], ['Todavía no ha llegado.', 'Aún no ha llegado.', "He hasn't arrived yet."], ['De repente empezó a llover.', 'De pronto empezó a llover.', 'Suddenly it started to rain.'], ['Vivo en un apartamento.', 'Vivo en un departamento.', 'I live in a flat.'],
   ['Vamos en bus.', 'Vamos en autobús.', 'We go by bus.'], ['Perdí mi celular.', 'Perdí mi teléfono.', 'I lost my phone.'], ['Tengo un carro rojo.', 'Tengo un auto rojo.', 'I have a red car.'], ['No sé manejar.', 'No sé conducir.', "I can't drive."], ['Ella maneja muy bien.', 'Ella conduce muy bien.', 'She drives very well.'],
   ['Me da igual.', 'Me da lo mismo.', "I don't mind."], ['Está muy brava conmigo.', 'Está muy enojada conmigo.', "She's very angry with me."], ['Nos vemos después de la clase.', 'Nos vemos luego de la clase.', 'See you after the class.'], ['Comemos en casa.', 'Comemos en la casa.', 'We eat at home.'], ['Me voy a casa.', 'Me voy a la casa.', "I'm going home."],
@@ -257,6 +262,42 @@ PROOF.forEach(([w, r]) => { if (w && !window.EsProof.proof(w).length) bad('proof
 const CLOSED = /^After ".*" comes the -ado|form of this verb is irregular|participle of "decir"|\(one or many\)\? Look again\.$|the verb is in the past/, NUM = /^Does "\S+" match the/;
 const said = new Set(); (function walk(o, k) { if (o == null) return; if (Array.isArray(o)) { o.forEach(v => walk(v, k)); return; } if (typeof o === 'object') { Object.keys(o).forEach(j => walk(o[j], j)); return; } if (typeof o === 'string' && /^(x|model|npc|accept)$/.test(k)) L.expand(o).slice(0, 2).forEach(y => said.add(y)); })(units);
 let alarms = 0; said.forEach(t => window.EsProof.proof(t).forEach(f => { if (CLOSED.test(f.msg) && !NUM.test(f.msg)) { alarms++; if (alarms < 10) bad('false alarm: ' + t.slice(Math.max(0, f.start - 30), f.end + 20) + ' | ' + f.msg); } }));
+
+/* ---- gender: in every accepted form, in all its written-out alternatives, the article agrees with its noun (una [queja|reclamo] accepts "una reclamo") ---- */
+window.EsProof.build();
+const NOUN = window.EsProof._.NOUN, ART = { el: 'm', un: 'm', los: 'm', unos: 'm', del: 'm', al: 'm', este: 'm', ese: 'm', aquel: 'm', estos: 'm', esos: 'm', varios: 'm', la: 'f', una: 'f', las: 'f', unas: 'f', esta: 'f', esa: 'f', aquella: 'f', estas: 'f', esas: 'f', varias: 'f' };
+const EL_F = /^(?:agua|águila|ala|alba|alma|alza|ama|ancla|área|arma|arpa|asma|aula|ave|acta|habla|hacha|hada|hambre)$/, BOTH = /^(?:gerente|agente|concejal|cura|radio|fiera|bebé|paciente|testigo|culpable|principiante|juez|máquina|gallina|es|mil|grande|menor|doble|final|total|menos|cuales|no|sí|la|las|los|a|y|o|que|era|duda|abajo|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|veintitrés|treinta|\p{L}+[ie]nta)$/u;
+/* la envío, los perdí: the pronoun and its verb */
+const PRON = /^(?:la|los|las) (?:encuentro|envío|leo|paso|pago|saludo|lea|vi|perdí|espera|cuenta|cambia|llamo|llevo|recuerdo|cobro|uso|vea|llamé|he|ha|han)$/;
+/* [a|b(c)] written out in full, to 4000 forms (the grader stops at 64) */
+function full(p) {
+  let i = 0; const cap = a => a.length > 4000 ? a.slice(0, 4000) : a, prod = (a, b) => { const o = []; for (const x of a) for (const y of b) { o.push(x + y); if (o.length > 4000) return o; } return o; };
+  const seq = close => { const br = [['']]; while (i < p.length) { const c = p[i++]; if (c === close) return br; const k = br.length - 1; if (c === '(') br[k] = prod(br[k], [''].concat(...seq(')'))); else if (c === '[') br[k] = prod(br[k], [].concat(...seq(']'))); else if (c === '|' && close === ']') br.push(['']); else br[k] = br[k].map(x => x + c); } return br; };
+  return cap([].concat(...seq(''))).map(x => x.replace(/\s+/g, ' ').trim());
+}
+const forms = new Map(), models = []; (function walk(o, k, id) {
+  if (o == null) return; if (Array.isArray(o)) { o.forEach(v => walk(v, k, id)); return; } if (typeof o === 'object') {
+    const gap = [o.q, o.en].find(t => /_{2,}/.test(t || '')); if (gap && o.x) [o.x].concat(o.alts || []).forEach(y => forms.set(gap.replace(/_{2,}/, y), id));   // a gap with each of its answers in it
+    Object.keys(o).forEach(j => walk(o[j], j, o.id || id)); return;
+  }
+  if (typeof o !== 'string') return; if (k === 'alts' || k === 'accept') full(o).forEach(y => forms.set(y, id)); else if (k === 'x' || k === 'npc') models.push(o);
+})(units);
+const count = Object.create(null); models.forEach(t => t.toLowerCase().replace(/(?<!\p{L})(el|la|un|una|los|las|del|al) (\p{L}+)/gu, (m, d, n) => { const c = count[n] = count[n] || { m: 0, f: 0 }; c[ART[d]]++; return m; }));
+function genderOf(n) {
+  if (BOTH.test(n)) return null; const o = NOUN[n]; if (o && o.g && !o.person) return o.g;
+  if (n.length > 5 && /(?:ción|sión|dad|tad|tud|umbre)$/.test(n)) return 'f'; if (n.length > 5 && /(?:aje|ismo)$/.test(n)) return 'm';
+  const c = count[n]; if (!c || c.m + c.f < 2) return null; return c.m >= 0.85 * (c.m + c.f) ? 'm' : c.f >= 0.85 * (c.m + c.f) ? 'f' : null;
+}
+let gForms = 0; const gSeen = new Set(); forms.forEach((id, t) => {
+  gForms++; const s = t.toLowerCase();
+  for (const m of s.matchAll(/(?<!\p{L})(\p{L}+) (?=(\p{L}+))/gu)) { const d = m[1], n = m[2]; if (!ART[d]) continue; const g = genderOf(n); if (!g || g === ART[d] || (EL_F.test(n) && /^(?:el|un|del|al|ese|este|aquel)$/.test(d) && !/^(?:ese|este|aquel)$/.test(d)) || PRON.test(d + ' ' + n) || gSeen.has(id + d + n)) continue; gSeen.add(id + d + n); bad('gender: "' + d + ' ' + n + '" in an accepted form of ' + id + ': ' + t); }
+  const ael = /(?<!\p{L})(?:a|de) el (?=\p{Ll})/u.exec(t); if (ael && !gSeen.has(id + 'ael')) { gSeen.add(id + 'ael'); bad('a el or de el (al, del) in an accepted form of ' + id + ': ' + t); }
+});
+models.forEach(t => { if (/(?<!\p{L})(?:a|de) el (?=\p{Ll})/u.test(t)) bad('a el or de el (al, del): ' + t); });
+if (gForms < 60000) bad('only ' + gForms + ' accepted forms checked for gender');
+/* Colombian words are the ones to learn: a word list has no word that is only Spain's (a note in the English may name it) */
+const SPAIN = /^(?:faltaría más\.?|¿a que sí\?|ya, claro\.?|por los pelos|ganar por los pelos|en hora|caer en picado|un frío que pela(?:ba)?|estar como un flan|perder los nervios|ser un hacha|ser un manitas|ser un manazas|soy patoso para…|soy un hacha en…|el ordenador|los deberes|el euro|todo recto|el importe|el fallo|tumbado|el escaparate|erre que erre|¡enhorabuena!|vale\.)$/i;
+units.forEach(c => c.lessons.forEach(l => l.id === 'gr-vosotros-espana-b2' || (l.words || []).forEach(w => { if (SPAIN.test(w.x) || /\((?:[a-z]+, )?(?:mostly |mainly |more common in )?Spain\b/.test(w.en)) bad('a word of Spain as the word to learn: ' + l.id + ' | ' + w.x + ' | ' + w.en); })));
 
 console.log(nWrong + ' wrong sentences, ' + nRight + ' right alternatives, ' + items.length + ' typed items, ' + said.size + ' course lines proofread');
 console.log(fails ? fails + ' FAILED' : 'all good');

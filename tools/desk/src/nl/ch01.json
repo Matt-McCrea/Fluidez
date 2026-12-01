@@ -223,7 +223,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right line",
+     "title": "Read and pick",
      "items": [
       {
        "q": "It is nine in the morning. Clare meets mevrouw Bos. She says:",
@@ -266,34 +266,37 @@
        "why": "Komen uit = to come from."
       },
       {
-       "q": "Hij ___ uit Zwolle.",
+       "q": "Where does he come from?",
+       "x": "Hij heet Samir. Hij komt uit Zwolle.",
        "options": [
-        "komt",
-        "kom",
-        "ben"
-       ],
-       "answer": 0,
-       "why": "Hij takes the form with t: hij komt."
-      },
-      {
-       "q": "Zij ___ Willemien.",
-       "options": [
-        "ben",
-        "heet",
-        "komt"
+        "Deventer",
+        "Zwolle",
+        "Ireland"
        ],
        "answer": 1,
-       "why": "Zij heet = her name is."
+       "why": "hij komt uit = he comes from."
       },
       {
-       "q": "Jij ___ Clare.",
+       "q": "What is her name?",
+       "x": "Dit is mevrouw Bos. Zij heet Willemien.",
        "options": [
-        "bent",
-        "ben",
-        "is"
+        "Willemien",
+        "Clare",
+        "not said"
        ],
        "answer": 0,
-       "why": "Jij goes with bent."
+       "why": "zij heet = she is called."
+      },
+      {
+       "q": "Are they coming or going?",
+       "x": "Tot ziens, mevrouw.",
+       "options": [
+        "coming",
+        "not said",
+        "going"
+       ],
+       "answer": 2,
+       "why": "tot ziens = goodbye."
       },
       {
        "q": "You meet someone for the first time. What do you say?",
@@ -449,6 +452,36 @@
       {
        "x": "Nederland",
        "en": "the Netherlands"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Greet someone you meet this afternoon. Give your name and say where you come from.",
+       "checks": [
+        {
+         "label": "A greeting",
+         "type": "regex",
+         "pattern": "goede(morgen|middag|navond)|hallo|\\bhoi\\b|\\bdag\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "\\bik (ben|heet)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Where you come from",
+         "type": "regex",
+         "pattern": "kom uit",
+         "flags": "i"
+        }
+       ],
+       "model": "Goedemiddag, ik ben Clare. Ik kom uit Ierland."
       }
      ]
     }
@@ -680,7 +713,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Sounds and spelling",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Which word has a long vowel?",
@@ -733,34 +766,37 @@
        "why": "G sounds like ch in Scottish loch."
       },
       {
-       "q": "Which word has a short vowel?",
+       "q": "Where is he?",
+       "x": "Hij is in de stad.",
        "options": [
-        "man",
-        "maan",
-        "nee"
-       ],
-       "answer": 0,
-       "why": "Man has one a before the final n, so it's short."
-      },
-      {
-       "q": "Which syllable do you stress in Deventer?",
-       "options": [
-        "deVENter",
-        "DEventer",
-        "devenTER"
+        "at school",
+        "in town",
+        "on the train"
        ],
        "answer": 1,
-       "why": "Most words are stressed on the first syllable."
+       "why": "de stad = the town."
       },
       {
-       "q": "Which word means the moon?",
+       "q": "What is good?",
+       "x": "Het boek is goed.",
        "options": [
-        "de man",
-        "de deur",
-        "de maan"
+        "the book",
+        "the house",
+        "the school"
+       ],
+       "answer": 0,
+       "why": "het boek = the book."
+      },
+      {
+       "q": "What is this?",
+       "x": "Dit is de maan.",
+       "options": [
+        "the man",
+        "the door",
+        "the moon"
        ],
        "answer": 2,
-       "why": "De maan = the moon, de man = the man."
+       "why": "maan, with a long a, is the moon; man, with a short a, is the man."
       }
      ]
     },
@@ -883,6 +919,36 @@
       {
        "x": "de stad",
        "en": "the town"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write your name, where you come from, and two things you can see around you.",
+       "checks": [
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "\\bik (ben|heet)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Where you come from",
+         "type": "regex",
+         "pattern": "kom uit",
+         "flags": "i"
+        },
+        {
+         "label": "Two things",
+         "type": "regex",
+         "pattern": "\\b(de|het|een) \\S+[\\s\\S]*\\b(de|het|een) \\S+",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heet Clare. Ik kom uit Ierland. De deur, het boek."
       }
      ]
     }
@@ -1054,17 +1120,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Choose the right question",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "\"Do you come from Ireland?\" (to a friend): which one?",
+       "q": "What do they ask?",
+       "x": "Kom jij uit Ierland?",
        "options": [
-        "Kom jij uit Ierland?",
-        "Komt jij uit Ierland?",
-        "Doe jij komen uit Ierland?"
+        "Does she come from Ireland?",
+        "Do you come from Ireland?",
+        "Do you come from the Netherlands?"
        ],
-       "answer": 0,
-       "why": "No word for do, and no t before jij."
+       "answer": 1,
+       "why": "kom jij = do you come."
       },
       {
        "q": "You ask mevrouw Bos, an older woman you don't know, her name. What do you say?",
@@ -1087,14 +1154,15 @@
        "why": "No t before je: kom je."
       },
       {
-       "q": "\"Does he come from Zwolle?\": which one?",
+       "q": "Does he come from Zwolle?",
+       "x": "Komt Joost uit Zwolle? Nee, uit Deventer.",
        "options": [
-        "Komt hij uit Zwolle?",
-        "Doet hij komen uit Zwolle?",
-        "Hij uit Zwolle komt?"
+        "No",
+        "Yes",
+        "Not said"
        ],
        "answer": 0,
-       "why": "The verb goes first."
+       "why": "nee = no."
       },
       {
        "q": "Someone asks: Hoe heet je? What do you answer?",
@@ -1127,14 +1195,15 @@
        "why": "U is polite."
       },
       {
-       "q": "Samir asks: Ben jij Clare? What do you answer?",
+       "q": "Who comes from Cork?",
+       "x": "Ik kom uit Cork. En Anna ook.",
        "options": [
-        "Ja, ik ben Clare.",
-        "Ja, ik bent Clare.",
-        "Ja, ik is Clare."
+        "both of them",
+        "only Anna",
+        "nobody"
        ],
        "answer": 0,
-       "why": "Ik goes with ben."
+       "why": "ook = also."
       }
      ]
     },
@@ -1322,6 +1391,36 @@
         "uit",
         "Zwolle"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You meet someone your own age. Give your name, then ask their name and where they come from.",
+       "checks": [
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "\\bik (ben|heet)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Ask their name",
+         "type": "regex",
+         "pattern": "hoe heet (je|jij|u)|wie ben (je|jij)",
+         "flags": "i"
+        },
+        {
+         "label": "Ask where from",
+         "type": "regex",
+         "pattern": "waar kom(t)? (je|jij|u)|kom (je|jij) uit",
+         "flags": "i"
+        }
+       ],
+       "model": "Hallo, ik heet Clare. Hoe heet je? Waar kom je vandaan?"
       }
      ]
     }
@@ -2255,7 +2354,7 @@
    "lesson": "a1-01-l1"
   },
   {
-   "q": "What does the final d in stad sound like?",
+   "q": "What does the final d in hond sound like?",
    "options": [
     "like d",
     "like g",
@@ -2279,21 +2378,23 @@
    "lesson": "a1-01-l3"
   },
   {
-   "en": "I come from Ireland.",
-   "x": "Ik kom uit Ierland.",
+   "en": "We come from Zwolle.",
+   "x": "Wij komen uit Zwolle.",
    "why": "Uit = from.",
    "kind": "type",
-   "lesson": "a1-01-l1"
+   "lesson": "a1-01-l1",
+   "alts": [
+    "We komen uit Zwolle."
+   ]
   },
   {
-   "en": "What is your name? (to a friend)",
-   "x": "Hoe heet je?",
+   "en": "What is her name?",
+   "x": "Hoe heet zij?",
    "alts": [
-    "Hoe heet jij?",
-    "Wat is je naam?",
-    "Wat is jouw naam?"
+    "Hoe heet ze?",
+    "Wat is haar naam?"
    ],
-   "why": "Hoe heet je? = What's your name?",
+   "why": "Zij takes heet.",
    "kind": "type",
    "lesson": "a1-01-l3"
   },
@@ -2305,10 +2406,10 @@
    "lesson": "a1-01-l3"
   },
   {
-   "en": "Where do you come from, Mrs Bos?",
-   "x": "Waar komt u vandaan, mevrouw Bos?",
+   "en": "Do you come from Ireland, Mrs Bos?",
+   "x": "Komt u uit Ierland, mevrouw Bos?",
    "alts": [
-    "Waar komt u vandaan mevrouw Bos?"
+    "Komt u uit Ierland mevrouw Bos?"
    ],
    "why": "U keeps the t.",
    "kind": "type",
@@ -2325,10 +2426,10 @@
    "lesson": "a1-01-l1"
   },
   {
-   "q": "Zij ___ uit Zwolle.",
+   "q": "Clare ___ uit Ierland.",
    "x": "komt",
-   "en": "She comes from Zwolle.",
-   "why": "Zij takes komt.",
+   "en": "Clare comes from Ireland.",
+   "why": "Clare = zij, so komt.",
    "kind": "gap",
    "lesson": "a1-01-l1"
   },
@@ -2341,9 +2442,9 @@
    "lesson": "a1-01-l3"
   },
   {
-   "q": "Ben ___ Samir?",
+   "q": "Ben ___ Clare?",
    "x": "jij",
-   "en": "Are you Samir? (to a friend)",
+   "en": "Are you Clare? (to a friend)",
    "why": "Jij bent becomes ben jij.",
    "alts": [
     "je"
@@ -2360,45 +2461,42 @@
    "lesson": "a1-01-l1"
   },
   {
-   "en": "Where do you come from? (to a friend)",
-   "x": "Waar kom je vandaan?",
-   "alts": [
-    "Waar kom jij vandaan?"
-   ],
-   "why": "No t before je.",
+   "en": "Where does Samir come from?",
+   "x": "Waar komt Samir vandaan?",
+   "why": "Samir = hij, so komt.",
    "kind": "order",
    "lesson": "a1-01-l3",
    "chips": [
     "waar",
-    "kom",
-    "je",
+    "komt",
+    "Samir",
     "vandaan"
    ]
   },
   {
-   "en": "I come from Ireland.",
-   "x": "Ik kom uit Ierland.",
+   "en": "They come from Ireland.",
+   "x": "Zij komen uit Ierland.",
    "why": "Uit = from.",
    "kind": "order",
    "lesson": "a1-01-l1",
    "chips": [
-    "ik",
-    "kom",
+    "zij",
+    "komen",
     "uit",
     "Ierland"
    ]
   },
   {
-   "en": "Does he come from Zwolle?",
-   "x": "Komt hij uit Zwolle?",
+   "en": "Does she come from Ireland?",
+   "x": "Komt zij uit Ierland?",
    "why": "The verb goes first, with no word for do.",
    "kind": "order",
    "lesson": "a1-01-l3",
    "chips": [
     "komt",
-    "hij",
+    "zij",
     "uit",
-    "Zwolle"
+    "Ierland"
    ]
   }
  ]

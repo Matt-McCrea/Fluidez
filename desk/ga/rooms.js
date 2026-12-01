@@ -293,7 +293,7 @@
           out.appendChild(table(['', noun.ga, 'Why'], rows));
           if (!noun.np) out.appendChild(D.el('p', 'small muted', 'This noun has no plural in the list.'));
           if (fm) { var p = D.el('p', 'small'); p.appendChild(document.createTextNode('Family: ' + fm[1] + ' (' + fm[2] + '). ')); p.appendChild(D.btn('Practise this family', 'btn small', function () { fam = fm[0]; mode = 'fill'; bar.querySelectorAll('.opt')[1].click(); })); out.appendChild(p); }
-          out.appendChild(D.html('p', 'small muted', 'In the dative (ar an, don) this is the standard’s main system. <i lang="ga">Ar an bhfear</i> and <i lang="ga">ar an fhear</i> are both allowed.'));
+          out.appendChild(D.html('p', 'small muted', 'In the dative (ar an, don) this is the standard’s main system. <i lang="ga">Ar an fhear</i> and <i lang="ga">don bhfear</i> are allowed too.'));
         }
         show();
       }

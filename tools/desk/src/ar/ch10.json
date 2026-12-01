@@ -8,7 +8,8 @@
   "Say what you did and where you went",
   "Say how something was",
   "Put events in order",
-  "Give a reason"
+  "Give a reason",
+  "Talk about places in a city, a film or music, and how it was"
  ],
  "lessons": [
   {
@@ -369,6 +370,19 @@
        ],
        "answer": 1,
        "why": "رَأَى is he saw."
+      },
+      {
+       "q": "What did the girl do?",
+       "options": [
+        "She came back and laughed.",
+        "She came in and sat down.",
+        "She came in and laughed.",
+        "She heard and laughed."
+       ],
+       "answer": 2,
+       "why": "دَخَلَتْ = she came in.",
+       "x": "دَخَلَتِ الْبِنْتُ وَضَحِكَتْ.",
+       "tr": "dakhalati l-bintu wa ḍaḥikat."
       }
      ]
     },
@@ -534,13 +548,16 @@
         "huwa rajaa mina l-amali",
         "huwa rajaa min al-amal",
         "عَادَ مِنَ الْعَمَلِ.",
-        "ʿāda mina al-ʿamali",
-        "ada mina al-amali",
         "ada min al-amal",
         "هُوَ عَادَ مِنَ الْعَمَلِ.",
-        "huwa ʿāda mina al-ʿamali",
-        "huwa ada mina al-amali",
-        "huw ada min al-amal"
+        "ʿāda mina l-ʿamal",
+        "ada mina l-amal",
+        "ada mina l-amali",
+        "ada min al-amal",
+        "huwa ʿāda mina l-ʿamal",
+        "huwa ada mina l-amal",
+        "huwa ada mina l-amali",
+        "huwa ada min al-amal"
        ],
        "why": "The he form has no ending.",
        "tr": "rajaʿa mina l-ʿamal."
@@ -656,6 +673,66 @@
         "أُخْتِهَا"
        ],
        "tr": "jāʾat Dīnā maʿa ukhtihā."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three things you did yesterday.",
+       "checks": [
+        {
+         "label": "yesterday",
+         "type": "contains",
+         "any": [
+          "أمس",
+          "وأمس"
+         ]
+        },
+        {
+         "label": "I ...",
+         "type": "contains",
+         "any": [
+          "ذهبت",
+          "وذهبت",
+          "رجعت",
+          "ورجعت",
+          "ركبت",
+          "وركبت",
+          "دخلت",
+          "ودخلت",
+          "رأيت",
+          "ورأيت",
+          "جئت",
+          "وجئت",
+          "سمعت",
+          "وسمعت",
+          "ضحكت",
+          "وضحكت",
+          "بدأت",
+          "وبدأت",
+          "أكلت",
+          "وأكلت",
+          "شربت",
+          "وشربت",
+          "قرأت",
+          "وقرأت",
+          "كتبت",
+          "وكتبت",
+          "عملت",
+          "وعملت",
+          "درست",
+          "ودرست",
+          "جلست",
+          "وجلست",
+          "نمت",
+          "ونمت"
+         ]
+        }
+       ],
+       "model": "أَمْسِ ذَهَبْتُ إِلَى الْمَدِينَةِ. رَأَيْتُ صَدِيقِي. رَجَعْتُ مَسَاءً."
       }
      ]
     }
@@ -1044,6 +1121,19 @@
        ],
        "answer": 3,
        "why": "زَارُوا = they visited."
+      },
+      {
+       "q": "How was the trip?",
+       "options": [
+        "wonderful",
+        "long",
+        "tiring",
+        "hot"
+       ],
+       "answer": 0,
+       "why": "رَائِع = wonderful.",
+       "x": "كَانَتِ الرِّحْلَةُ رَائِعَةً.",
+       "tr": "kānati r-riḥlatu rāʾiʿa."
       }
      ]
     },
@@ -1291,6 +1381,46 @@
        "x": "كُنْتُمْ",
        "en": "you all were",
        "tr": "kuntum"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about a trip: where you were, how the place was, and how the weather was.",
+       "checks": [
+        {
+         "label": "where",
+         "type": "contains",
+         "any": [
+          "كنت",
+          "وكنت",
+          "كنا",
+          "وكنا",
+          "زرت",
+          "وزرت",
+          "زرنا",
+          "وزرنا",
+          "ذهبت",
+          "وذهبت",
+          "ذهبنا",
+          "وذهبنا"
+         ]
+        },
+        {
+         "label": "how it was",
+         "type": "contains",
+         "any": [
+          "كان",
+          "وكان",
+          "كانت",
+          "وكانت"
+         ]
+        }
+       ],
+       "model": "زُرْتُ عَمَّانَ. كَانَ الْمَكَانُ رَائِعًا، وَكَانَ الطَّقْسُ حَارًّا."
       }
      ]
     }
@@ -1655,15 +1785,43 @@
        "why": "فَجْأَةً is suddenly."
       },
       {
-       "q": "Which one means: two years ago?",
+       "q": "When did Sami come?",
        "options": [
-        "قَبْلَ سَنَتَيْنِ",
-        "مُنْذُ السَّنَةِ",
-        "بَعْدَ سَنَتَيْنِ",
-        "فِي سَنَتَيْنِ"
+        "in an hour",
+        "at one o'clock",
+        "for an hour",
+        "an hour ago"
        ],
-       "answer": 0,
-       "why": "قَبْلَ with a length of time is ago, and سَنَتَيْنِ is two years."
+       "answer": 3,
+       "why": "قَبْلَ سَاعَةٍ = an hour ago.",
+       "x": "جَاءَ سَامِي قَبْلَ سَاعَةٍ.",
+       "tr": "jāʾa Sāmī qabla sāʿa."
+      },
+      {
+       "q": "Why did this person come back?",
+       "options": [
+        "It was raining.",
+        "It was late.",
+        "It was hot.",
+        "It was cold."
+       ],
+       "answer": 3,
+       "why": "لِأَنَّ = because, بَارِد = cold.",
+       "x": "رَجَعْتُ لِأَنَّ الطَّقْسَ كَانَ بَارِدًا.",
+       "tr": "rajaʿtu li-anna ṭ-ṭaqsa kāna bāridan."
+      },
+      {
+       "q": "How long has she lived here?",
+       "options": [
+        "for five months",
+        "for fifty years",
+        "for five years",
+        "since one year ago"
+       ],
+       "answer": 2,
+       "why": "مُنْذُ = since, for.",
+       "x": "تَسْكُنُ هُنَا مُنْذُ خَمْسِ سَنَوَاتٍ.",
+       "tr": "taskunu hunā mundhu khamsi sanawāt."
       }
      ]
     },
@@ -1715,8 +1873,10 @@
         "حِينَ",
         "لَمَّا",
         "ʿindamā",
-        "hina",
-        "lamma"
+        "lamma",
+        "ḥīn",
+        "hin",
+        "hina"
        ],
        "en": "When I saw the place, I said: wonderful!",
        "why": "When, without a question = عِنْدَمَا.",
@@ -1815,17 +1975,16 @@
         "rajana bada dhalika ila amman",
         "rajana bada dhalika ila ammana",
         "بَعْدَ ذٰلِكَ عُدْنَا إِلَى عَمَّانَ.",
-        "baʿda dhlika ʿudnā ilā ʿammāna",
-        "bada dhlika udna ila ammana",
-        "bad dhlik udn ila amman",
         "عُدْنَا إِلَى عَمَّانَ بَعْدَ ذٰلِكَ.",
-        "ʿudnā ilā ʿammāna baʿda dhlika",
-        "udna ila ammana bada dhlika",
-        "udn ila amman bad dhlik",
         "عُدْنَا بَعْدَ ذٰلِكَ إِلَى عَمَّانَ.",
-        "ʿudnā baʿda dhlika ilā ʿammāna",
-        "udna bada dhlika ila ammana",
-        "udn bad dhlik ila amman"
+        "baʿda dhālika ʿudnā ilā ʿAmmān",
+        "bada dhalika udna ila amman",
+        "bada dhalika udna ila ammana",
+        "ʿudnā ilā ʿAmmāna baʿda dhālika",
+        "udna ila ammana bada dhalika",
+        "ʿudnā baʿda dhālika ilā ʿAmmān",
+        "udna bada dhalika ila amman",
+        "udna bada dhalika ila ammana"
        ],
        "why": "After that is بَعْدَ ذٰلِكَ.",
        "tr": "baʿda dhālika rajaʿnā ilā ʿAmmān."
@@ -1903,11 +2062,756 @@
         {
          "label": "because, with لِأَنَّ",
          "type": "regex",
-         "pattern": "ل[ً-ْ]*أ[ً-ْ]*ن|(^|\\s)li[-ʾ']?ann",
+         "pattern": "ل[ً-ْ]*[أا][ً-ْ]*ن|(^|\\s)li[-ʾ']?ann",
          "flags": ""
         }
        ],
        "model": "يَوْمَ السَّبْتِ ذَهَبْتُ إِلَى الْمَكْتَبَةِ. وَجَدْتُ كِتَابًا جَمِيلًا، ثُمَّ جَلَسْتُ فِي الْمَقْهَى. رَجَعْتُ مَسَاءً لِأَنَّنِي كُنْتُ مُتْعَبًا."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-10-4",
+   "title": "Out in the city",
+   "canDo": "Say which places in a city you went to, what you watched and heard, and how it was.",
+   "intro": "Here are places in a city, films and music, and words for open, closed and paying. How was the film? is كَيْفَ كَانَ الْفِيلْمُ؟ (kayfa kāna l-fīlm?).",
+   "words": [
+    {
+     "x": "مَسْجِد",
+     "en": "mosque",
+     "tr": "masjid"
+    },
+    {
+     "x": "كَنِيسَة",
+     "en": "church",
+     "tr": "kanīsa"
+    },
+    {
+     "x": "مَتْحَف",
+     "en": "museum",
+     "tr": "matḥaf"
+    },
+    {
+     "x": "بَنْك",
+     "en": "bank",
+     "tr": "bank"
+    },
+    {
+     "x": "سِينِمَا",
+     "en": "cinema (f)",
+     "tr": "sīnimā"
+    },
+    {
+     "x": "فِيلْم",
+     "en": "film",
+     "tr": "fīlm"
+    },
+    {
+     "x": "مُوسِيقَى",
+     "en": "music (f)",
+     "tr": "mūsīqā"
+    },
+    {
+     "x": "أُغْنِيَة",
+     "en": "song",
+     "tr": "ughniya"
+    },
+    {
+     "x": "حَفْلَة",
+     "en": "party, concert",
+     "tr": "ḥafla"
+    },
+    {
+     "x": "شَاهَدَ، يُشَاهِدُ",
+     "en": "to watch",
+     "tr": "shāhada, yushāhidu"
+    },
+    {
+     "x": "دَفَعَ، يَدْفَعُ",
+     "en": "to pay",
+     "tr": "dafaʿa, yadfaʿu"
+    },
+    {
+     "x": "دُخُول",
+     "en": "entrance",
+     "tr": "dukhūl"
+    },
+    {
+     "x": "مُغْلَق",
+     "en": "closed",
+     "tr": "mughlaq"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Places"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Meaning",
+      "One",
+      "More than one"
+     ],
+     "rows": [
+      [
+       "market (f)",
+       "سُوق",
+       "أَسْوَاق"
+      ],
+      [
+       "mosque",
+       "مَسْجِد",
+       "مَسَاجِد"
+      ],
+      [
+       "church",
+       "كَنِيسَة",
+       "كَنَائِس"
+      ],
+      [
+       "museum",
+       "مَتْحَف",
+       "مَتَاحِف"
+      ],
+      [
+       "bank",
+       "بَنْك",
+       "بُنُوك"
+      ],
+      [
+       "cinema (f)",
+       "سِينِمَا",
+       "سِينِمَات"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A big main mosque is also called <b>جَامِع</b> (jāmiʿ). Bank is <b>بَنْك</b> (bank) in daily life and <b>مَصْرِف</b> (maṣrif) on signs."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "ذَهَبْنَا إِلَى السُّوقِ أَمْسِ.",
+       "en": "We went to the market yesterday.",
+       "tr": "dhahabnā ilā s-sūqi amsi."
+      },
+      {
+       "x": "زُرْتُ مَسْجِدًا قَدِيمًا.",
+       "en": "I visited an old mosque.",
+       "tr": "zurtu masjidan qadīman."
+      },
+      {
+       "x": "كَانَ الْمَتْحَفُ مُغْلَقًا.",
+       "en": "The museum was closed.",
+       "tr": "kāna l-matḥafu mughlaqan."
+      },
+      {
+       "x": "بِكَمْ تَذْكِرَةُ الدُّخُولِ؟",
+       "en": "How much is the entrance ticket?",
+       "tr": "bi-kam tadhkiratu d-dukhūl?"
+      },
+      {
+       "x": "دَفَعْتُ ثَلَاثَةَ دَنَانِيرَ.",
+       "en": "I paid three dinars.",
+       "tr": "dafaʿtu thalāthata danānīr."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Films and music"
+    },
+    {
+     "t": "p",
+     "html": "<b>سِينِمَا</b> (sīnimā) and <b>مُوسِيقَى</b> (mūsīqā) are feminine and never change: <b>مُوسِيقَى جَمِيلَةٌ</b> (mūsīqā jamīla), beautiful music."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Who",
+      "watched",
+      "heard"
+     ],
+     "rows": [
+      [
+       "I",
+       "شَاهَدْتُ",
+       "سَمِعْتُ"
+      ],
+      [
+       "you (man)",
+       "شَاهَدْتَ",
+       "سَمِعْتَ"
+      ],
+      [
+       "you (woman)",
+       "شَاهَدْتِ",
+       "سَمِعْتِ"
+      ],
+      [
+       "he",
+       "شَاهَدَ",
+       "سَمِعَ"
+      ],
+      [
+       "she",
+       "شَاهَدَتْ",
+       "سَمِعَتْ"
+      ],
+      [
+       "we",
+       "شَاهَدْنَا",
+       "سَمِعْنَا"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "شَاهَدْتُ فِيلْمًا جَدِيدًا فِي السِّينِمَا.",
+       "en": "I watched a new film at the cinema.",
+       "tr": "shāhadtu fīlman jadīdan fī s-sīnimā."
+      },
+      {
+       "x": "سَمِعْنَا أُغْنِيَةً مِنْ مِصْرَ.",
+       "en": "We heard a song from Egypt.",
+       "tr": "samiʿnā ughniyatan min Miṣr."
+      },
+      {
+       "x": "كَيْفَ كَانَ الْفِيلْمُ؟",
+       "en": "How was the film?",
+       "tr": "kayfa kāna l-fīlm?"
+      },
+      {
+       "x": "كَانَتِ الْمُوسِيقَى رَائِعَةً.",
+       "en": "The music was wonderful.",
+       "tr": "kānati l-mūsīqā rāʾiʿa."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<i>كَانَ الْمُوسِيقَى رَائِعًا</i> is wrong. Music is feminine: <b>كَانَتِ الْمُوسِيقَى رَائِعَةً</b> (kānati l-mūsīqā rāʾiʿa).<br>After كَانَ the adjective ends in -an: <b>كَانَ الْبَنْكُ مُغْلَقًا</b> (kāna l-banku mughlaqan)."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "How was the film?",
+       "كَيْفَ كَانَ الْفِيلْمُ؟",
+       "كيف كان الفيلْم؟",
+       "الفيلْم كان إزّاي؟"
+      ],
+      [
+       "How much is the entrance ticket?",
+       "كَمْ ثَمَنُ تَذْكِرَةِ الدُّخُولِ؟",
+       "قَدّيش تَذْكَرْة الدّخول؟",
+       "تَذْكَرَة الدُّخول بِكام؟"
+      ],
+      [
+       "closed",
+       "مُغْلَق",
+       "مْسَكَّر",
+       "مَقْفول"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "I watched a film: شَاهَدْتُ فِيلْمًا",
+    "How was the film?: كَيْفَ كَانَ الْفِيلْمُ؟",
+    "music and cinema are feminine: مُوسِيقَى جَمِيلَةٌ",
+    "The bank was closed: كَانَ الْبَنْكُ مُغْلَقًا"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Pick the right answer.",
+     "items": [
+      {
+       "q": "What did they watch?",
+       "options": [
+        "a short film",
+        "a long film",
+        "a new film",
+        "an old film"
+       ],
+       "answer": 0,
+       "why": "قَصِير = short.",
+       "x": "أَمْسِ شَاهَدْنَا فِيلْمًا قَصِيرًا فِي السِّينِمَا.",
+       "tr": "amsi shāhadnā fīlman qaṣīran fī s-sīnimā."
+      },
+      {
+       "q": "Where did they go in the end?",
+       "options": [
+        "to the market",
+        "to the museum",
+        "to the bank",
+        "to the cinema"
+       ],
+       "answer": 0,
+       "why": "مُغْلَق = closed, السُّوق = the market.",
+       "x": "كَانَ الْمَتْحَفُ مُغْلَقًا، لِذٰلِكَ ذَهَبُوا إِلَى السُّوقِ.",
+       "tr": "kāna l-matḥafu mughlaqan, li-dhālika dhahabū ilā s-sūq."
+      },
+      {
+       "q": "How much did this person pay?",
+       "options": [
+        "twenty dinars",
+        "two dinars",
+        "one dinar",
+        "ten dinars"
+       ],
+       "answer": 1,
+       "why": "دِينَارَيْنِ = two dinars.",
+       "x": "دَفَعْتُ دِينَارَيْنِ لِلدُّخُولِ.",
+       "tr": "dafaʿtu dīnārayni li-d-dukhūl."
+      },
+      {
+       "q": "What did Dina hear?",
+       "options": [
+        "a new song",
+        "an old song",
+        "old music",
+        "an old story"
+       ],
+       "answer": 1,
+       "why": "أُغْنِيَة = song.",
+       "x": "سَمِعَتْ دِينَا أُغْنِيَةً قَدِيمَةً.",
+       "tr": "samiʿat Dīnā ughniyatan qadīma."
+      },
+      {
+       "q": "I watched a film.",
+       "options": [
+        "شَاهَدَتْ فِيلْمًا.",
+        "شَاهَدْتُ فِيلْمًا.",
+        "شَاهَدْتَ فِيلْمًا.",
+        "أُشَاهِدُ فِيلْمًا."
+       ],
+       "answer": 1,
+       "why": "I, in the past = ـْتُ."
+      },
+      {
+       "q": "beautiful music",
+       "options": [
+        "مُوسِيقَى جَمِيلٌ",
+        "الْمُوسِيقَى جَمِيلَةٌ",
+        "جَمِيلَةٌ مُوسِيقَى",
+        "مُوسِيقَى جَمِيلَةٌ"
+       ],
+       "answer": 3,
+       "why": "مُوسِيقَى is feminine."
+      },
+      {
+       "q": "How was the film?",
+       "options": [
+        "أَيْنَ كَانَ الْفِيلْمُ؟",
+        "كَيْفَ كَانَ الْفِيلْمُ؟",
+        "كَيْفَ كَانَتِ الْفِيلْمُ؟",
+        "مَتَى كَانَ الْفِيلْمُ؟"
+       ],
+       "answer": 1,
+       "why": "How = كَيْفَ, and فِيلْم is masculine."
+      },
+      {
+       "q": "The bank was closed.",
+       "options": [
+        "كَانَ الْبَنْكُ مُغْلَقًا.",
+        "كَانَ الْبَنْكُ مُغْلَقٌ.",
+        "كَانَتِ الْبَنْكُ مُغْلَقَةً.",
+        "كَانَ الْبَنْكُ مَفْتُوحًا."
+       ],
+       "answer": 0,
+       "why": "After كَانَ: -an."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "One word. Use the English.",
+     "items": [
+      {
+       "q": "ذَهَبْتُ أَمْسِ إِلَى ___. (the museum)",
+       "x": "الْمَتْحَفِ",
+       "alts": [
+        "al-matḥaf",
+        "al-mathaf",
+        "al-mathafi"
+       ],
+       "en": "Yesterday I went to the museum.",
+       "why": "museum = مَتْحَف.",
+       "tr": "dhahabtu amsi ilā l-matḥaf."
+      },
+      {
+       "q": "هٰذَا ___ قَدِيمٌ جِدًّا. (mosque)",
+       "x": "الْمَسْجِدُ",
+       "alts": [
+        "al-masjid",
+        "al-masjidu"
+       ],
+       "en": "This mosque is very old.",
+       "why": "mosque = مَسْجِد.",
+       "tr": "hādhā l-masjidu qadīmun jiddan."
+      },
+      {
+       "q": "___ فِيلْمًا مَعَ سَامِي. (I watched)",
+       "x": "شَاهَدْتُ",
+       "alts": [
+        "shāhadt",
+        "shahadt",
+        "shahadtu"
+       ],
+       "en": "I watched a film with Sami.",
+       "why": "I = ـْتُ.",
+       "tr": "shāhadtu fīlman maʿa Sāmī."
+      },
+      {
+       "q": "___ نُورَا عَشَرَةَ دَنَانِيرَ. (paid)",
+       "x": "دَفَعَتْ",
+       "alts": [
+        "dafaʿat",
+        "dafaat"
+       ],
+       "en": "Nora paid ten dinars.",
+       "why": "she = ـَتْ.",
+       "tr": "dafaʿat Nūrā ʿasharata danānīr."
+      },
+      {
+       "q": "كَانَتِ ___ جَمِيلَةً. (the music)",
+       "x": "الْمُوسِيقَى",
+       "alts": [
+        "al-mūsīqā",
+        "al-musiqa"
+       ],
+       "en": "The music was beautiful.",
+       "why": "music = مُوسِيقَى.",
+       "tr": "kānati l-mūsīqā jamīla."
+      },
+      {
+       "q": "كَانَ الْمَحَلُّ ___. (closed)",
+       "x": "مُغْلَقًا",
+       "alts": [
+        "mughlaqan"
+       ],
+       "en": "The shop was closed.",
+       "why": "After كَانَ: -an.",
+       "tr": "kāna l-maḥallu mughlaqan."
+      },
+      {
+       "q": "كَيْفَ ___ الْحَفْلَةُ؟ (was)",
+       "x": "كَانَتِ",
+       "alts": [
+        "kānat",
+        "kanat",
+        "kanati"
+       ],
+       "en": "How was the party?",
+       "why": "حَفْلَة is feminine.",
+       "tr": "kayfa kānati l-ḥafla?"
+      },
+      {
+       "q": "بِكَمْ تَذْكِرَةُ ___؟ (entrance)",
+       "x": "الدُّخُولِ",
+       "alts": [
+        "ad-dukhūl",
+        "ad-dukhul",
+        "ad-dukhuli",
+        "al-dukhul"
+       ],
+       "en": "How much is the entrance ticket?",
+       "why": "entrance = دُخُول.",
+       "tr": "bi-kam tadhkiratu d-dukhūl?"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I went to the market.",
+       "x": "ذَهَبْتُ إِلَى السُّوقِ.",
+       "alts": [
+        "أَنَا ذَهَبْتُ إِلَى السُّوقِ.",
+        "dhahabtu ilā s-sūq",
+        "dhahabtu ila s-suq",
+        "dhahabt ila s-suq",
+        "dhahabt ila al-suq",
+        "anā dhahabtu ilā s-sūq",
+        "ana dhahabtu ila s-suq",
+        "ana dhahabt ila s-suq",
+        "ana dhahabt ila al-suq"
+       ],
+       "why": "market = سُوق.",
+       "tr": "dhahabtu ilā s-sūq."
+      },
+      {
+       "en": "We visited the old mosque.",
+       "x": "زُرْنَا الْمَسْجِدَ الْقَدِيمَ.",
+       "alts": [
+        "زُرْنَا الْجَامِعَ الْقَدِيمَ.",
+        "zurnā l-masjida l-qadīm",
+        "zurna l-masjida l-qadim",
+        "zurna l-masjid l-qadim",
+        "zurna al-masjid al-qadim",
+        "zurnā l-jāmiʿa l-qadīm",
+        "zurna l-jamia l-qadim",
+        "zurna l-jami l-qadim",
+        "zurna al-jami al-qadim"
+       ],
+       "why": "we visited = زُرْنَا.",
+       "tr": "zurnā l-masjida l-qadīm."
+      },
+      {
+       "en": "Did you watch the film? (to a woman)",
+       "x": "هَلْ شَاهَدْتِ الْفِيلْمَ؟",
+       "alts": [
+        "شَاهَدْتِ الْفِيلْمَ؟",
+        "هَلْ رَأَيْتِ الْفِيلْمَ؟",
+        "hal shāhadti l-fīlm",
+        "hal shahadti l-film",
+        "hal shahadt l-film",
+        "hal shahadt al-film",
+        "shāhadti l-fīlm",
+        "shahadti l-film",
+        "shahadt l-film",
+        "shahadt al-film",
+        "hal raʾayti l-fīlm",
+        "hal raayti l-film",
+        "hal raayt l-film",
+        "hal raayt al-film"
+       ],
+       "why": "you, to a woman = ـْتِ.",
+       "tr": "hal shāhadti l-fīlm?"
+      },
+      {
+       "en": "The museum was closed.",
+       "x": "كَانَ الْمَتْحَفُ مُغْلَقًا.",
+       "alts": [
+        "الْمَتْحَفُ كَانَ مُغْلَقًا.",
+        "كَانَ الْمَتْحَفُ مُقْفَلًا.",
+        "kāna l-matḥafu mughlaqan",
+        "kana l-mathafu mughlaqan",
+        "kan l-mathaf mughlaqan",
+        "kan al-mathaf mughlaqan",
+        "al-matḥafu kāna mughlaqan",
+        "al-mathafu kana mughlaqan",
+        "al-mathaf kan mughlaqan",
+        "kāna l-matḥafu muqfalan",
+        "kana l-mathafu muqfalan",
+        "kan l-mathaf muqfalan",
+        "kan al-mathaf muqfalan"
+       ],
+       "why": "After كَانَ: -an.",
+       "tr": "kāna l-matḥafu mughlaqan."
+      },
+      {
+       "en": "He paid five dinars.",
+       "x": "دَفَعَ خَمْسَةَ دَنَانِيرَ.",
+       "alts": [
+        "هُوَ دَفَعَ خَمْسَةَ دَنَانِيرَ.",
+        "dafaʿa khamsata danānīr",
+        "dafaa khamsata dananir",
+        "dafa khamsa dananir",
+        "huwa dafaʿa khamsata danānīr",
+        "huwa dafaa khamsata dananir",
+        "huwa dafa khamsa dananir"
+       ],
+       "why": "he paid = دَفَعَ.",
+       "tr": "dafaʿa khamsata danānīr."
+      },
+      {
+       "en": "I like this song.",
+       "x": "أُحِبُّ هٰذِهِ الْأُغْنِيَةَ.",
+       "alts": [
+        "أَنَا أُحِبُّ هٰذِهِ الْأُغْنِيَةَ.",
+        "تُعْجِبُنِي هٰذِهِ الْأُغْنِيَةُ.",
+        "uḥibbu hādhihi l-ughniya",
+        "uhibbu hadhihi l-ughniya",
+        "uhibb hadhihi l-ughniya",
+        "uhibb hadhihi al-ughniya",
+        "anā uḥibbu hādhihi l-ughniya",
+        "ana uhibbu hadhihi l-ughniya",
+        "ana uhibb hadhihi l-ughniya",
+        "ana uhibb hadhihi al-ughniya",
+        "tuʿjibunī hādhihi l-ughniya",
+        "tujibuni hadhihi l-ughniya",
+        "tujibuni hadhihi al-ughniya"
+       ],
+       "why": "أُغْنِيَة is feminine: هٰذِهِ.",
+       "tr": "uḥibbu hādhihi l-ughniya."
+      },
+      {
+       "en": "Where is the bank?",
+       "x": "أَيْنَ الْبَنْكُ؟",
+       "alts": [
+        "أَيْنَ الْمَصْرِفُ؟",
+        "أَيْنَ يَقَعُ الْبَنْكُ؟",
+        "ayna l-bank",
+        "ayn l-bank",
+        "ayn al-bank",
+        "ayna l-maṣrif",
+        "ayna l-masrif",
+        "ayn l-masrif",
+        "ayn al-masrif",
+        "ayna yaqaʿu l-bank",
+        "ayna yaqau l-bank",
+        "ayn yaqa l-bank",
+        "ayn yaqa al-bank"
+       ],
+       "why": "bank = بَنْك.",
+       "tr": "ayna l-bank?"
+      },
+      {
+       "en": "The party was wonderful.",
+       "x": "كَانَتِ الْحَفْلَةُ رَائِعَةً.",
+       "alts": [
+        "الْحَفْلَةُ كَانَتْ رَائِعَةً.",
+        "kānati l-ḥaflatu rāʾiʿa",
+        "kanati l-haflatu raia",
+        "kana l-hafla raia",
+        "kana al-hafla raia",
+        "al-ḥaflatu kānat rāʾiʿa",
+        "al-haflatu kanat raia",
+        "al-hafla kanat raia"
+       ],
+       "why": "حَفْلَة is feminine: كَانَتْ, رَائِعَةً.",
+       "tr": "kānati l-ḥaflatu rāʾiʿa."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Build the sentence",
+     "help": "Put the words in order.",
+     "items": [
+      {
+       "en": "Yesterday I watched a film at the cinema. (start with yesterday)",
+       "x": "أَمْسِ شَاهَدْتُ فِيلْمًا فِي السِّينِمَا",
+       "alts": [
+        "أَمْسِ شَاهَدْتُ فِي السِّينِمَا فِيلْمًا"
+       ],
+       "tr": "amsi shāhadtu fīlman fī s-sīnimā"
+      },
+      {
+       "en": "We went to the museum after work.",
+       "x": "ذَهَبْنَا إِلَى الْمَتْحَفِ بَعْدَ الْعَمَلِ",
+       "alts": [
+        "بَعْدَ الْعَمَلِ ذَهَبْنَا إِلَى الْمَتْحَفِ",
+        "ذَهَبْنَا بَعْدَ الْعَمَلِ إِلَى الْمَتْحَفِ"
+       ],
+       "tr": "dhahabnā ilā l-matḥafi baʿda l-ʿamal"
+      },
+      {
+       "en": "The music was very beautiful.",
+       "x": "كَانَتِ الْمُوسِيقَى جَمِيلَةً جِدًّا",
+       "alts": [
+        "الْمُوسِيقَى كَانَتِ جَمِيلَةً جِدًّا"
+       ],
+       "tr": "kānati l-mūsīqā jamīlatan jiddan"
+      },
+      {
+       "en": "I paid three dinars for the entrance.",
+       "x": "دَفَعْتُ ثَلَاثَةَ دَنَانِيرَ لِلدُّخُولِ",
+       "alts": [
+        "دَفَعْتُ لِلدُّخُولِ ثَلَاثَةَ دَنَانِيرَ"
+       ],
+       "tr": "dafaʿtu thalāthata danānīra li-d-dukhūl"
+      },
+      {
+       "en": "The bank is next to the big mosque.",
+       "x": "الْبَنْكُ بِجَانِبِ الْمَسْجِدِ الْكَبِيرِ",
+       "tr": "al-banku bi-jānibi l-masjidi l-kabīr"
+      },
+      {
+       "en": "Did you hear this new song? (to a man)",
+       "x": "هَلْ سَمِعْتَ هٰذِهِ الْأُغْنِيَةَ الْجَدِيدَةَ",
+       "tr": "hal samiʿta hādhihi l-ughniyata l-jadīda"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about a place you visited or a film you watched: when, where, and how it was.",
+       "checks": [
+        {
+         "label": "what you did",
+         "type": "contains",
+         "any": [
+          "ذهبت",
+          "وذهبت",
+          "زرت",
+          "وزرت",
+          "شاهدت",
+          "وشاهدت",
+          "رأيت",
+          "ورأيت",
+          "سمعت",
+          "وسمعت",
+          "زرنا",
+          "وزرنا",
+          "ذهبنا",
+          "وذهبنا",
+          "شاهدنا",
+          "وشاهدنا",
+          "dhahabtu",
+          "zurtu",
+          "shahadtu",
+          "raaytu",
+          "samitu"
+         ]
+        },
+        {
+         "label": "how it was",
+         "type": "contains",
+         "any": [
+          "كان",
+          "وكان",
+          "كانت",
+          "وكانت",
+          "kana",
+          "kanat",
+          "kanati"
+         ]
+        }
+       ],
+       "model": "يَوْمَ الْخَمِيسِ شَاهَدْتُ فِيلْمًا فِي السِّينِمَا. كَانَ الْفِيلْمُ طَوِيلًا، لٰكِنْ كَانَتِ الْمُوسِيقَى جَمِيلَةً."
       }
      ]
     }
@@ -2093,39 +2997,48 @@
    "gloss": [
     {
      "x": "يَد",
-     "en": "hand"
+     "en": "hand",
+     "tr": "yad"
     },
     {
      "x": "سَيِّدَةٌ كَبِيرَةٌ",
-     "en": "an elderly lady (said of people, كَبِير can be old)"
+     "en": "an elderly lady (said of people, كَبِير can be old)",
+     "tr": "sayyidatun kabīra"
     },
     {
      "x": "لَمْ تَقُلْ شَيْئًا",
-     "en": "she said nothing (the form لَمْ comes in chapter 11)"
+     "en": "she said nothing (the form لَمْ comes in chapter 11)",
+     "tr": "lam taqul shayʾan"
     },
     {
      "x": "لَكَ",
-     "en": "for you (to a man)"
+     "en": "for you (to a man)",
+     "tr": "laka"
     },
     {
      "x": "صَعِدَ، يَصْعَدُ",
-     "en": "to go up"
+     "en": "to go up",
+     "tr": "ṣaʿida, yaṣʿadu"
     },
     {
      "x": "هـ ٤ (هَاءٌ أَرْبَعَةٌ)",
-     "en": "the letter h and the number 4, a square on the chessboard"
+     "en": "the letter h and the number 4, a square on the chessboard",
+     "tr": "hāʾun arbaʿa"
     },
     {
      "x": "خَمْسِينَ سَنَةً",
-     "en": "for fifty years (the tens are followed by one year, in the singular)"
+     "en": "for fifty years (the tens are followed by one year, in the singular)",
+     "tr": "khamsīna sana"
     },
     {
      "x": "وَقْتًا طَوِيلًا",
-     "en": "for a long time"
+     "en": "for a long time",
+     "tr": "waqtan ṭawīlan"
     },
     {
      "x": "الْبِدَايَة",
-     "en": "the beginning"
+     "en": "the beginning",
+     "tr": "al-bidāya"
     }
    ],
    "questions": [
@@ -2256,15 +3169,18 @@
    "gloss": [
     {
      "x": "أَسْمَاء",
-     "en": "names (plural of اِسْم)"
+     "en": "names (plural of اِسْم)",
+     "tr": "asmāʾ"
     },
     {
      "x": "خَرَائِط",
-     "en": "maps (plural of خَرِيطَة)"
+     "en": "maps (plural of خَرِيطَة)",
+     "tr": "kharāʾiṭ"
     },
     {
      "x": "مُدُن",
-     "en": "towns, cities (plural of مَدِينَة)"
+     "en": "towns, cities (plural of مَدِينَة)",
+     "tr": "mudun"
     }
    ],
    "questions": [
@@ -2386,11 +3302,13 @@
    "gloss": [
     {
      "x": "يَا جَدَّتِي",
-     "en": "Grandmother (speaking to her)"
+     "en": "Grandmother (speaking to her)",
+     "tr": "yā jaddatī"
     },
     {
      "x": "الْأُولَى",
-     "en": "the first (f)"
+     "en": "the first (f)",
+     "tr": "al-ūlā"
     }
    ],
    "questions": [
@@ -2685,25 +3603,28 @@
       "fi l-masa rajana akhiran ila amman",
       "fi al-masa rajana akhiran ila amman",
       "أَخِيرًا عُدْنَا إِلَى عَمَّانَ فِي الْمَسَاءِ.",
-      "akhīran ʿudnā ilā ʿammāna fī al-masāʾi",
-      "akhiran udna ila ammana fi al-masai",
-      "akhir udn ila amman fi al-masa",
       "أَخِيرًا عُدْنَا إِلَى عَمَّانَ مَسَاءً.",
       "akhīran ʿudnā ilā ʿammāna masāʾan",
       "akhiran udna ila ammana masaan",
-      "akhir udn ila amman masa",
       "عُدْنَا أَخِيرًا إِلَى عَمَّانَ فِي الْمَسَاءِ.",
-      "ʿudnā akhīran ilā ʿammāna fī al-masāʾi",
-      "udna akhiran ila ammana fi al-masai",
-      "udn akhir ila amman fi al-masa",
       "أَخِيرًا عُدْنَا فِي الْمَسَاءِ إِلَى عَمَّانَ.",
-      "akhīran ʿudnā fī al-masāʾi ilā ʿammāna",
-      "akhiran udna fi al-masai ila ammana",
-      "akhir udn fi al-masa ila amman",
       "فِي الْمَسَاءِ عُدْنَا أَخِيرًا إِلَى عَمَّانَ.",
-      "fī al-masāʾi ʿudnā akhīran ilā ʿammāna",
-      "fi al-masai udna akhiran ila ammana",
-      "fi al-masa udn akhir ila amman"
+      "akhīran ʿudnā ilā ʿAmmāna fī l-masāʾ",
+      "akhiran udna ila ammana fi l-masa",
+      "akhiran udna ila ammana fi l-masai",
+      "akhiran udna ila ammana fi al-masa",
+      "ʿudnā akhīran ilā ʿAmmāna fī l-masāʾ",
+      "udna akhiran ila ammana fi l-masa",
+      "udna akhiran ila ammana fi l-masai",
+      "udna akhiran ila ammana fi al-masa",
+      "akhīran ʿudnā fī l-masāʾi ilā ʿAmmān",
+      "akhiran udna fi l-masai ila amman",
+      "akhiran udna fi l-masai ila ammana",
+      "akhiran udna fi al-masai ila amman",
+      "fī l-masāʾi ʿudnā akhīran ilā ʿAmmān",
+      "fi l-masai udna akhiran ila amman",
+      "fi l-masai udna akhiran ila ammana",
+      "fi al-masai udna akhiran ila amman"
      ],
      "tr": "akhīran rajaʿnā ilā ʿAmmāna fī l-masāʾ."
     }
@@ -2975,13 +3896,15 @@
      "model": [
       {
        "x": "كَانَتِ الرِّحْلَةُ رَائِعَةً.",
-       "en": "The trip was wonderful."
+       "en": "The trip was wonderful.",
+       "tr": "kānati r-riḥlatu rāʾiʿa."
       }
      ],
      "model2": [
       {
        "x": "كَانَتْ رَائِعَةً وَجَمِيلَةً جِدًّا.",
-       "en": "It was wonderful and very beautiful."
+       "en": "It was wonderful and very beautiful.",
+       "tr": "kānat rāʾiʿatan wa jamīlatan jiddan."
       }
      ]
     },
@@ -3101,7 +4024,70 @@
       "māḍī",
       "madi",
       "māḍiya",
-      "madiya"
+      "madiya",
+      "الِاثْنَيْنِ",
+      "وَالِاثْنَيْنِ",
+      "al-ithnayni",
+      "الثُّلَاثَاءِ",
+      "وَالثُّلَاثَاءِ",
+      "ath-thulāthāʾ",
+      "ath-thulāthāʾi",
+      "ath-thulatha",
+      "ath-thulathai",
+      "الْأَرْبِعَاءِ",
+      "وَالْأَرْبِعَاءِ",
+      "al-arbiʿāʾ",
+      "al-arbiʿāʾi",
+      "al-arbia",
+      "al-arbiai",
+      "الْخَمِيسِ",
+      "وَالْخَمِيسِ",
+      "al-khamīs",
+      "al-khamīsi",
+      "al-khamis",
+      "al-khamisi",
+      "al-jumuʿa",
+      "al-jumuʿati",
+      "al-jumua",
+      "al-jumuati",
+      "as-sabt",
+      "as-sabti",
+      "al-aḥad",
+      "al-aḥadi",
+      "al-ahad",
+      "al-ahadi",
+      "الْمَاضِيَةِ",
+      "وَالْمَاضِيَةِ",
+      "al-māḍiya",
+      "al-māḍiyati",
+      "al-madiya",
+      "al-madiyati",
+      "الْمَاضِيَةَ",
+      "وَالْمَاضِيَةَ",
+      "al-māḍiyata",
+      "al-madiyata",
+      "الْمَاضِي",
+      "وَالْمَاضِي",
+      "al-māḍī",
+      "al-madi",
+      "قَبْلَ",
+      "وَقَبْلَ",
+      "qabla",
+      "مُنْذُ",
+      "وَمُنْذُ",
+      "mundhu",
+      "الْيَوْمَ",
+      "وَالْيَوْمَ",
+      "al-yawm",
+      "al-yawma",
+      "صَبَاحًا",
+      "وَصَبَاحًا",
+      "ṣabāḥan",
+      "sabahan",
+      "مَسَاءً",
+      "وَمَسَاءً",
+      "masāʾan",
+      "masaan"
      ]
     },
     {
@@ -3119,7 +4105,14 @@
       "ba'da dhalika",
       "وَأَخِيرًا",
       "akhīran",
-      "akhiran"
+      "akhiran",
+      "أَوَّلًا",
+      "وَأَوَّلًا",
+      "awwalan",
+      "بَعْدَهَا",
+      "وَبَعْدَهَا",
+      "baʿdahā",
+      "badaha"
      ]
     },
     {
@@ -3142,7 +4135,11 @@
       "kunnā",
       "kunna",
       "kānati",
-      "kanati"
+      "kanati",
+      "كَانُوا",
+      "وَكَانُوا",
+      "kānū",
+      "kanu"
      ]
     }
    ],
@@ -3195,7 +4192,43 @@
       "safartu",
       "وَسَافَرْنَا",
       "sāfarnā",
-      "safarna"
+      "safarna",
+      "رَكِبْتُ",
+      "وَرَكِبْتُ",
+      "rakibt",
+      "rakibtu",
+      "رَكِبْنَا",
+      "وَرَكِبْنَا",
+      "rakibnā",
+      "rakibna",
+      "وَصَلْتُ",
+      "waṣalt",
+      "waṣaltu",
+      "wasalt",
+      "wasaltu",
+      "وَصَلْنَا",
+      "waṣalnā",
+      "wasalna",
+      "رَجَعْتُ",
+      "وَرَجَعْتُ",
+      "rajaʿt",
+      "rajaʿtu",
+      "rajat",
+      "rajatu",
+      "عُدْتُ",
+      "وَعُدْتُ",
+      "ʿudt",
+      "ʿudtu",
+      "udt",
+      "udtu",
+      "رَجَعْنَا",
+      "وَرَجَعْنَا",
+      "rajaʿnā",
+      "rajana",
+      "عُدْنَا",
+      "وَعُدْنَا",
+      "ʿudnā",
+      "udna"
      ]
     },
     {
@@ -3211,7 +4244,19 @@
       "kānat",
       "kanat",
       "kānati",
-      "kanati"
+      "kanati",
+      "كَانُوا",
+      "وَكَانُوا",
+      "kānū",
+      "kanu",
+      "كُنْتُ",
+      "وَكُنْتُ",
+      "kunt",
+      "kuntu",
+      "كُنَّا",
+      "وَكُنَّا",
+      "kunnā",
+      "kunna"
      ]
     },
     {
@@ -3399,8 +4444,10 @@
     "حِينَ",
     "لَمَّا",
     "ʿindamā",
-    "hina",
-    "lamma"
+    "lamma",
+    "ḥīn",
+    "hin",
+    "hina"
    ],
    "en": "When I arrived, the shop was open.",
    "why": "When inside a story is عِنْدَمَا.",
@@ -3461,9 +4508,9 @@
    "alts": [
     "limādhā rajaʿta",
     "لِمَاذَا عُدْتَ؟",
-    "limādhā ʿudta",
-    "limadha udta",
-    "limadh udt"
+    "limādhā ʿudt",
+    "limadha udt",
+    "limadha udta"
    ],
    "why": "Why is لِمَاذَا, then the past verb.",
    "tr": "limādhā rajaʿta?"
@@ -3517,6 +4564,61 @@
     "الْغُرْفَةِ"
    ],
    "tr": "baʿda dhālika dakhalnā ilā l-ghurfa."
+  },
+  {
+   "kind": "choose",
+   "q": "What was closed?",
+   "options": [
+    "the mosque",
+    "the museum",
+    "the market",
+    "the bank"
+   ],
+   "answer": 2,
+   "why": "السُّوق is feminine: مُغْلَقَةً.",
+   "x": "وَجَدْنَا الْمَسْجِدَ، لٰكِنْ كَانَتِ السُّوقُ مُغْلَقَةً.",
+   "tr": "wajadnā l-masjid, lākin kānati s-sūqu mughlaqa.",
+   "lesson": "a1-10-4"
+  },
+  {
+   "kind": "gap",
+   "q": "هَلْ ___ الْمُوسِيقَى يَا نُورَا؟ (you heard)",
+   "x": "سَمِعْتِ",
+   "alts": [
+    "samiʿt",
+    "samit",
+    "samiti"
+   ],
+   "en": "Did you hear the music, Nora?",
+   "why": "you, to a woman = ـْتِ.",
+   "tr": "hal samiʿti l-mūsīqā yā Nūrā?",
+   "lesson": "a1-10-4"
+  },
+  {
+   "kind": "type",
+   "en": "I visited the church and the museum.",
+   "x": "زُرْتُ الْكَنِيسَةَ وَالْمَتْحَفَ.",
+   "alts": [
+    "زُرْتُ الْمَتْحَفَ وَالْكَنِيسَةَ.",
+    "zurtu l-kanīsata wa l-matḥaf",
+    "zurtu l-kanisata wa l-mathaf",
+    "zurt l-kanisa wa l-mathaf",
+    "zurt al-kanisa wa al-mathaf",
+    "zurtu l-matḥafa wa l-kanīsa",
+    "zurtu l-mathafa wa l-kanisa",
+    "zurt l-mathaf wa l-kanisa",
+    "zurt al-mathaf wa al-kanisa"
+   ],
+   "why": "I visited = زُرْتُ.",
+   "tr": "zurtu l-kanīsata wa l-matḥaf.",
+   "lesson": "a1-10-4"
+  },
+  {
+   "kind": "order",
+   "en": "After the film we went to the café. (start with after)",
+   "x": "بَعْدَ الْفِيلْمِ ذَهَبْنَا إِلَى الْمَقْهَى",
+   "tr": "baʿda l-fīlmi dhahabnā ilā l-maqhā",
+   "lesson": "a1-10-4"
   }
  ]
 }

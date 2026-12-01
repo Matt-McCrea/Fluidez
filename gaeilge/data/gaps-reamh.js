@@ -125,7 +125,7 @@ var items = [
 {"k":"reamh","q":"Tá tú ceart go leor, ach tá mé míshásta ___ (him).","a":"leis","o":["leis","air","dó","chuige"],"e":"You're all right, but I'm dissatisfied with him.","w":"Míshásta le: dissatisfied with.","b":"B1","t":"eolas","s":1},
 {"k":"reamh","q":"Is é an locht is mó ___ scannán go bhfuil sé rófhada.","a":"ar an","o":["ar an","leis an","don","faoin"],"e":"The film's biggest fault is that it's too long.","w":"Locht ar: fault in.","b":"B1","t":"eolas","s":1},
 {"k":"reamh","q":"Níl leigheas ___ (it).","a":"air","o":["air","leis","dó","faoi"],"e":"There's no cure for it.","w":"Leigheas ar: cure for.","b":"B1","t":"eolas","s":1},
-{"k":"reamh","q":"Cad é an Ghaeilge ___ bhfocal sin?","a":"ar an","o":["ar an","leis an","don","faoin"],"e":"What's the Irish for that word?","w":"Gaeilge ar: the Irish for.","b":"B1","t":"eolas","s":1},
+{"k":"reamh","q":"Cad é an Ghaeilge ___ bhfocal sin?","a":"ar an","o":["ar an","leis an","ag an","faoin"],"e":"What's the Irish for that word?","w":"Gaeilge ar: the Irish for.","b":"B1","t":"eolas","s":1},
 {"k":"reamh","q":"Tá cáil ___ gceantar mar gheall ar a cheol.","a":"ar an","o":["ar an","leis an","don","faoin"],"e":"The area is famous for its music.","w":"Cáil ar: fame of.","b":"B2","t":"eolas","s":1},
 {"k":"reamh","q":"Tá baint mhór ___ (him) leis an gcumann.","a":"aige","o":["aige","air","leis","dó"],"e":"He's closely connected with the society.","w":"Baint ag ... le: connection with.","b":"B2","t":"eolas","s":1},
 {"k":"reamh","q":"Tá gá ___ hathrú.","a":"le","o":["le","ar","do","chuig"],"e":"There's a need for change.","w":"Gá le: need for.","b":"B2","t":"eolas","s":1},

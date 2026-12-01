@@ -419,7 +419,8 @@
        "alts": [
         "Nina is ainm dom.",
         "Mise Nina.",
-        "Is mé Nina."
+        "Is mé Nina.",
+        "Nina atá orm."
        ],
        "why": "A name follows Is mise."
       },
@@ -431,7 +432,8 @@
         "Céard is ainm duit?",
         "Cén t-ainm atá ort?",
         "Céard is ainm dhuit?",
-        "Cad é an t-ainm atá ort?"
+        "Cad é an t-ainm atá ort?",
+        "Cá hainm atá ort?"
        ],
        "why": "duit is to you."
       },
@@ -440,7 +442,10 @@
        "x": "Nóra is ainm dom.",
        "alts": [
         "Is mise Nóra.",
-        "Nóra atá orm."
+        "Nóra atá orm.",
+        "Nóra an t-ainm atá orm.",
+        "Is é Nóra m'ainm.",
+        "Is é Nóra an t-ainm atá orm."
        ],
        "why": "dom is to me."
       },
@@ -448,7 +453,8 @@
        "en": "Thank you, Nina.",
        "x": "Go raibh maith agat, a Nina.",
        "alts": [
-        "Go raibh míle maith agat, a Nina."
+        "Go raibh míle maith agat, a Nina.",
+        "Míle buíochas, a Nina."
        ],
        "why": "Put a before the name of the person you speak to."
       },
@@ -1009,28 +1015,9 @@
        "prompt": "Write three short phrases with words from this lesson: about food, a day, music or a man.",
        "checks": [
         {
-         "label": "A thing or a person",
-         "type": "contains",
-         "any": [
-          "bia",
-          "lá",
-          "ceol",
-          "fear",
-          "saol",
-          "áit"
-         ]
-        },
-        {
-         "label": "What it is like",
-         "type": "contains",
-         "any": [
-          "fuar",
-          "maith",
-          "ait",
-          "sean",
-          "fhuar",
-          "mhaith"
-         ]
+         "label": "At least two: a thing or a person, and what it is like",
+         "type": "regex",
+         "pattern": "((bia|lá|ceol|fear|saol|áit|féar|bean|oíche|Nina|Seán) (fh?uar|mh?aith|ait|sean|deas|dh?eas)[\\s\\S]*){2}"
         }
        ],
        "model": "Bia maith. Lá fuar. Ceol maith."
@@ -1453,7 +1440,9 @@
        "x": "Tá mé go maith, go raibh maith agat.",
        "alts": [
         "Táim go maith, go raibh maith agat.",
-        "Go maith, go raibh maith agat."
+        "Go maith, go raibh maith agat.",
+        "Tá mé go maith, go raibh maith agaibh.",
+        "Tá mé go breá, go raibh maith agat."
        ],
        "why": "maith takes go."
       },
@@ -1476,7 +1465,10 @@
        "en": "We are happy.",
        "x": "Táimid sásta.",
        "alts": [
-        "Tá muid sásta."
+        "Tá muid sásta.",
+        "Táimid áthasach.",
+        "Táimid sona.",
+        "Tá áthas orainn."
        ],
        "why": "táimid is we are."
       },
@@ -2687,26 +2679,36 @@
   {
    "kind": "type",
    "lesson": "a1-01-l1",
-   "en": "Hello. (in reply)",
-   "x": "Dia is Muire duit.",
+   "en": "Hello, Nina. (in reply)",
+   "x": "Dia is Muire duit, a Nina.",
    "alts": [
-    "Dia's Muire duit.",
-    "Dia's Muire dhuit.",
-    "Dia is Muire dhuit."
+    "Dia's Muire duit, a Nina.",
+    "Dia's Muire dhuit, a Nina.",
+    "Dia is Muire dhuit, a Nina.",
+    "Dia agus Muire duit, a Nina."
    ],
    "why": "The reply adds is Muire."
   },
   {
    "kind": "type",
    "lesson": "a1-01-l1",
-   "en": "What is your name?",
-   "x": "Cad is ainm duit?",
+   "en": "My name is Nina. What is your name?",
+   "x": "Nina is ainm dom. Cad is ainm duit?",
    "alts": [
-    "Cad is ainm dhuit?",
-    "Céard is ainm duit?",
-    "Cén t-ainm atá ort?",
-    "Céard is ainm dhuit?",
-    "Cad é an t-ainm atá ort?"
+    "Nina is ainm dom. Cén t-ainm atá ort?",
+    "Nina is ainm dom. Cad é an t-ainm atá ort?",
+    "Is mise Nina. Cad is ainm duit?",
+    "Is mise Nina. Cén t-ainm atá ort?",
+    "Is mise Nina. Cad é an t-ainm atá ort?",
+    "Mise Nina. Cad is ainm duit?",
+    "Mise Nina. Cén t-ainm atá ort?",
+    "Mise Nina. Cad é an t-ainm atá ort?",
+    "Is mé Nina. Cad is ainm duit?",
+    "Is mé Nina. Cén t-ainm atá ort?",
+    "Is mé Nina. Cad é an t-ainm atá ort?",
+    "Nina atá orm. Cad is ainm duit?",
+    "Nina atá orm. Cén t-ainm atá ort?",
+    "Nina atá orm. Cad é an t-ainm atá ort?"
    ],
    "why": "duit is to you."
   },

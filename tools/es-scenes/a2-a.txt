@@ -370,6 +370,8 @@ y Mi papá cree exactamente lo mismo cuando le cuento de ti.
 n Jaja, qué risa.
 n Mi mamá cree lo mismo.
 @ t5
++ Sí, voy. Mañana te doy la plata.
+drop Sí, voy. Mañana te la doy.
 need say you're going | voy / vamos / iré / claro / sí / listo / dale / cuenta conmigo / ahí estaré / acepto / me apunto / vengo
 need say tomorrow | mañana
 need say you'll give her the money | doy / dar / daré / pag* / devuelv* / devolv* / entreg* / trae* / llev* / consign* / transf* / envi* / mand* / regres* / cuadr* / arregl* / paso / pasa
@@ -438,6 +440,8 @@ y Está bien, mejor. Yo también grito mucho.
 n No importa.
 n Yo también grito mucho.
 @ t5
++ ¿Por qué no les da las boletas a sus nietos?
+drop ¿Por qué no se las da a sus nietos?
 need mention his grandchildren | nieto* / nieta* / niet*
 need suggest giving them the tickets | da* / dé / regal* / llev* / ofrec* / pas* / entreg* / pued* / invit* / sorprend* / prest* / dej* / mand* / envi* / ir / vayan
 usted
@@ -1192,6 +1196,9 @@ y Uy, eres la mejor del mundo.
 n Gracias, Vale.
 n Pagaste demasiado.
 @ t5
+drop Mañana Hernando nos las lleva en su taxi.
++ Hernando puede llevar las sillas mañana en su taxi.
++ Mañana Hernando lleva las sillas en su taxi.
 need say Hernando can take them | llev* / trae* / traig* / transport* / mueve* / puede
 need say tomorrow | mañana
 need say in his taxi | taxi / carro / auto / coche / vehículo / camioneta

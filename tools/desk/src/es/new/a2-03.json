@@ -1,0 +1,641 @@
+{
+ "canDo": [
+  "say that something was lost or stolen, and report it"
+ ],
+ "lessons": [
+  {
+   "after": "gn-narrar-anecdota-a2",
+   "lesson": {
+    "id": "nw-perdida-a2",
+    "title": "Lost and stolen",
+    "te": "Pérdidas y robos",
+    "canDo": "say that you have lost something or that it was stolen, describe it, and report it",
+    "intro": "How to say that something is lost or stolen, what it was like and where you were, and what to ask for at the police station or the lost property office.",
+    "words": [
+     {
+      "x": "perder",
+      "en": "to lose"
+     },
+     {
+      "x": "Se me perdió…",
+      "en": "I've lost … (one thing)"
+     },
+     {
+      "x": "Se me perdieron…",
+      "en": "I've lost … (several things)"
+     },
+     {
+      "x": "dejar",
+      "en": "to leave (something somewhere)"
+     },
+     {
+      "x": "encontrar",
+      "en": "to find"
+     },
+     {
+      "x": "robar",
+      "en": "to steal, to rob"
+     },
+     {
+      "x": "Me robaron…",
+      "en": "They stole my …, my … was stolen"
+     },
+     {
+      "x": "el robo",
+      "en": "the theft, the robbery"
+     },
+     {
+      "x": "el ladrón",
+      "en": "the thief"
+     },
+     {
+      "x": "la billetera",
+      "en": "the wallet"
+     },
+     {
+      "x": "la cartera",
+      "en": "the handbag (Colombia)"
+     },
+     {
+      "x": "el pasaporte",
+      "en": "the passport"
+     },
+     {
+      "x": "la tarjeta",
+      "en": "the card"
+     },
+     {
+      "x": "bloquear la tarjeta",
+      "en": "to block the card"
+     },
+     {
+      "x": "la estación de policía",
+      "en": "the police station"
+     },
+     {
+      "x": "poner una denuncia",
+      "en": "to report a crime"
+     },
+     {
+      "x": "los objetos perdidos",
+      "en": "lost property"
+     },
+     {
+      "x": "la embajada",
+      "en": "the embassy"
+     },
+     {
+      "x": "el testigo",
+      "en": "the witness"
+     },
+     {
+      "x": "darse cuenta",
+      "en": "to realise, to notice"
+     },
+     {
+      "x": "de repente",
+      "en": "suddenly"
+     },
+     {
+      "x": "el bolsillo",
+      "en": "the pocket"
+     },
+     {
+      "x": "¡Auxilio!",
+      "en": "Help!"
+     }
+    ],
+    "blocks": [
+     {
+      "t": "h",
+      "text": "I've lost it"
+     },
+     {
+      "t": "p",
+      "html": "<b>Se me perdió</b> + one thing, <b>se me perdieron</b> + several. Word for word: it got lost to me. <i>Perdí</i> is also right."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Se me perdió el pasaporte</i>: I've lost my passport",
+       "<i>Se me perdieron las llaves</i>: I've lost my keys",
+       "<i>Perdí la billetera</i>: I lost my wallet",
+       "<i>Dejé la mochila en el taxi</i>: I left my backpack in the taxi"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "It was stolen"
+     },
+     {
+      "t": "p",
+      "html": "<b>Me robaron</b> + the thing. Spanish says they stole it from me; nobody says who."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Me robaron el celular</i>: My phone was stolen",
+       "<i>Nos robaron las maletas</i>: Our suitcases were stolen",
+       "<i>Fue un robo</i>: It was a robbery"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "What was happening"
+     },
+     {
+      "t": "p",
+      "html": "What was going on is in the imperfect. What happened is in the preterite."
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Estaba en el bus cuando me robaron</i>: I was on the bus when I was robbed",
+       "<i>Había mucha gente</i>: There were a lot of people",
+       "<i>Me di cuenta cuando llegué</i>: I noticed when I arrived",
+       "<i>Era un hombre alto y llevaba una gorra</i>: He was a tall man and he was wearing a cap"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "At the police station or the office"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Quiero poner una denuncia</i>: I want to report a crime",
+       "<i>¿Dónde es la oficina de objetos perdidos?</i>: Where is the lost property office?",
+       "<i>Es negra, de cuero</i>: It's black, made of leather",
+       "<i>Adentro tenía dos tarjetas</i>: There were two cards in it",
+       "<i>Necesito una copia de la denuncia</i>: I need a copy of the report",
+       "<i>Tengo que bloquear la tarjeta</i>: I have to block my card"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "At the police station"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Policía: Buenas tardes. ¿Qué le pasó?",
+        "en": "Policeman: Good afternoon. What happened to you?"
+       },
+       {
+        "x": "Sara: Me robaron la cartera en el centro.",
+        "en": "Sara: My handbag was stolen in the centre."
+       },
+       {
+        "x": "Policía: ¿A qué hora fue?",
+        "en": "Policeman: What time was it?"
+       },
+       {
+        "x": "Sara: A las tres, más o menos. Estaba en una cafetería y la tenía en la silla.",
+        "en": "Sara: At about three. I was in a café and I had it on the chair."
+       },
+       {
+        "x": "Policía: ¿Vio a alguien?",
+        "en": "Policeman: Did you see anyone?"
+       },
+       {
+        "x": "Sara: Había un hombre alto en la mesa de al lado. Cuando me levanté, ya no estaba.",
+        "en": "Sara: There was a tall man at the next table. When I got up, he wasn't there any more."
+       },
+       {
+        "x": "Policía: ¿Cómo es la cartera?",
+        "en": "Policeman: What is the handbag like?"
+       },
+       {
+        "x": "Sara: Es pequeña, roja, de cuero. Adentro tenía el pasaporte.",
+        "en": "Sara: It's small, red, made of leather. My passport was in it."
+       },
+       {
+        "x": "Policía: Bueno. Firme aquí, por favor. Con esta copia puede ir a la embajada.",
+        "en": "Policeman: All right. Sign here, please. With this copy you can go to the embassy."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Watch out"
+     },
+     {
+      "t": "list",
+      "items": [
+       "<i>Robé mi billetera</i> means I stole my own wallet. Say <i>Me robaron la billetera.</i>",
+       "<i>Se me perdió las llaves</i> is wrong. Several things: <i>Se me perdieron las llaves.</i>",
+       "<i>la cartera</i> is the handbag in Colombia and the wallet in Spain and Mexico. The wallet in Colombia is <i>la billetera</i>."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "In use"
+     },
+     {
+      "t": "ex",
+      "items": [
+       {
+        "x": "Se me perdió la tarjeta y tengo que bloquearla.",
+        "en": "I've lost my card and I have to block it."
+       },
+       {
+        "x": "Ayer me robaron el celular en el bus.",
+        "en": "My phone was stolen on the bus yesterday."
+       },
+       {
+        "x": "Dejé el computador en el taxi.",
+        "en": "I left my computer in the taxi."
+       },
+       {
+        "x": "Me di cuenta cuando iba a pagar.",
+        "en": "I noticed when I was going to pay."
+       },
+       {
+        "x": "No vi al ladrón porque estaba oscuro.",
+        "en": "I didn't see the thief because it was dark."
+       },
+       {
+        "x": "Por suerte, alguien encontró mi billetera.",
+        "en": "Luckily, somebody found my wallet."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "I've lost my passport: Se me perdió el pasaporte.",
+     "I've lost my keys: Se me perdieron las llaves.",
+     "My phone was stolen: Me robaron el celular.",
+     "I want to report it: Quiero poner una denuncia."
+    ],
+    "sets": [
+     {
+      "kind": "choose",
+      "title": "Read and pick",
+      "help": "Read the Spanish and choose the answer.",
+      "items": [
+       {
+        "q": "What has she lost?",
+        "options": [
+         "Her car",
+         "Her keys",
+         "Her card"
+        ],
+        "answer": 1,
+        "x": "Se me perdieron las llaves del carro.",
+        "why": "Se me perdieron = I've lost (several things)."
+       },
+       {
+        "q": "What happened on the bus?",
+        "options": [
+         "His wallet was stolen",
+         "He found a wallet",
+         "He forgot to pay"
+        ],
+        "answer": 0,
+        "x": "Me robaron la billetera en el bus.",
+        "why": "Me robaron = they stole my."
+       },
+       {
+        "q": "Where is the backpack?",
+        "options": [
+         "In the taxi",
+         "At home",
+         "In the café"
+        ],
+        "answer": 2,
+        "x": "Dejé la mochila en la cafetería.",
+        "why": "Dejar = to leave something somewhere."
+       },
+       {
+        "q": "When did he notice?",
+        "options": [
+         "On arriving at the hotel",
+         "On leaving the hotel",
+         "On the way to the hotel"
+        ],
+        "answer": 0,
+        "x": "Me di cuenta cuando llegué al hotel.",
+        "why": "Darse cuenta = to notice."
+       },
+       {
+        "q": "What does she need?",
+        "options": [
+         "A copy of her passport",
+         "A copy of the report",
+         "A copy of the key"
+        ],
+        "answer": 1,
+        "x": "Necesito una copia de la denuncia.",
+        "why": "La denuncia = the report to the police."
+       },
+       {
+        "q": "What happened to the passport?",
+        "options": [
+         "It was stolen",
+         "It was lost for good",
+         "Somebody found it"
+        ],
+        "answer": 2,
+        "x": "Por suerte, alguien encontró mi pasaporte.",
+        "why": "Encontrar = to find."
+       }
+      ]
+     },
+     {
+      "kind": "match",
+      "title": "Match",
+      "help": "Match the Spanish and the English.",
+      "items": [
+       {
+        "x": "perder",
+        "en": "to lose"
+       },
+       {
+        "x": "encontrar",
+        "en": "to find"
+       },
+       {
+        "x": "el ladrón",
+        "en": "the thief"
+       },
+       {
+        "x": "la billetera",
+        "en": "the wallet"
+       },
+       {
+        "x": "el bolsillo",
+        "en": "the pocket"
+       },
+       {
+        "x": "el testigo",
+        "en": "the witness"
+       },
+       {
+        "x": "la embajada",
+        "en": "the embassy"
+       },
+       {
+        "x": "el robo",
+        "en": "the theft"
+       }
+      ]
+     },
+     {
+      "kind": "type",
+      "title": "Your turn",
+      "help": "Write it in Spanish.",
+      "items": [
+       {
+        "en": "I've lost my passport.",
+        "x": "Se me perdió el pasaporte.",
+        "alts": [
+         "Perdí el pasaporte.",
+         "Perdí mi pasaporte.",
+         "Se me perdió mi pasaporte.",
+         "He perdido el pasaporte.",
+         "He perdido mi pasaporte.",
+         "Se me ha perdido el pasaporte."
+        ]
+       },
+       {
+        "en": "My phone was stolen on the bus.",
+        "x": "Me robaron el celular en el bus.",
+        "alts": [
+         "Me robaron el teléfono en el bus.",
+         "Me robaron mi celular en el bus.",
+         "En el bus me robaron el celular.",
+         "En el bus me robaron el teléfono.",
+         "Me quitaron el celular en el bus.",
+         "Se me robaron el celular en el bus."
+        ]
+       },
+       {
+        "en": "I left my backpack in the taxi.",
+        "x": "Dejé la mochila en el taxi.",
+        "alts": [
+         "Dejé mi mochila en el taxi.",
+         "Dejé el morral en el taxi.",
+         "Dejé mi morral en el taxi.",
+         "Se me quedó la mochila en el taxi.",
+         "Olvidé la mochila en el taxi.",
+         "Se me olvidó la mochila en el taxi."
+        ]
+       },
+       {
+        "en": "I was in a café when I was robbed.",
+        "x": "Estaba en una cafetería cuando me robaron.",
+        "alts": [
+         "Estaba en un café cuando me robaron.",
+         "Yo estaba en una cafetería cuando me robaron.",
+         "Yo estaba en un café cuando me robaron.",
+         "Cuando me robaron, estaba en una cafetería.",
+         "Cuando me robaron, estaba en un café."
+        ]
+       },
+       {
+        "en": "I want to report a theft.",
+        "x": "Quiero poner una denuncia por robo.",
+        "alts": [
+         "Quiero denunciar un robo.",
+         "Quisiera denunciar un robo.",
+         "Quiero poner una denuncia por un robo.",
+         "Quisiera poner una denuncia por robo.",
+         "Quiero reportar un robo.",
+         "Quisiera reportar un robo."
+        ]
+       },
+       {
+        "en": "He was tall and he was wearing a cap.",
+        "x": "Era alto y llevaba una gorra.",
+        "alts": [
+         "Era alto y tenía una gorra.",
+         "Era un hombre alto y llevaba una gorra.",
+         "Era alto y llevaba gorra.",
+         "Era alto y tenía puesta una gorra.",
+         "Él era alto y llevaba una gorra."
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "order",
+      "title": "Put the words in order",
+      "help": "Build the sentence.",
+      "items": [
+       {
+        "en": "I have to block my card.",
+        "x": "Tengo que bloquear la tarjeta.",
+        "chips": [
+         "tengo",
+         "que",
+         "bloquear",
+         "la",
+         "tarjeta"
+        ]
+       },
+       {
+        "en": "I noticed when I was going to pay.",
+        "x": "Me di cuenta cuando iba a pagar.",
+        "chips": [
+         "me",
+         "di",
+         "cuenta",
+         "cuando",
+         "iba",
+         "a",
+         "pagar"
+        ]
+       },
+       {
+        "en": "Our suitcases were stolen at the bus station.",
+        "x": "Nos robaron las maletas en la terminal.",
+        "chips": [
+         "nos",
+         "robaron",
+         "las",
+         "maletas",
+         "en",
+         "la",
+         "terminal"
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "personal",
+      "title": "In your own words",
+      "items": [
+       {
+        "prompt": "You are at the police station or the lost property office. Say what you lost or what was stolen, where you were and what was happening, what the thing is like, and what was in it.",
+        "checks": [
+         {
+          "type": "containsAny",
+          "words": [
+           "se me perd",
+           "me robaron",
+           "perdí",
+           "dejé",
+           "nos robaron"
+          ],
+          "label": "lost or stolen: se me perdió, me robaron, dejé"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "estaba",
+           "había",
+           "era",
+           "iba",
+           "tenía",
+           "llevaba"
+          ],
+          "label": "where you were and what was happening, in the imperfect"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "es",
+           "de cuero",
+           "de tela",
+           "color",
+           "negr",
+           "roj",
+           "azul",
+           "grande",
+           "pequeñ",
+           "nuev",
+           "viej"
+          ],
+          "label": "what it is like"
+         },
+         {
+          "type": "containsAny",
+          "words": [
+           "adentro",
+           "dentro",
+           "tenía",
+           "había",
+           "con"
+          ],
+          "label": "what was in it: adentro tenía"
+         }
+        ],
+        "model": "Buenas tardes. Me robaron la mochila en la terminal. Yo estaba comprando los tiquetes y había mucha gente. Es una mochila azul, de tela, no muy grande. Adentro tenía el pasaporte y un libro."
+       }
+      ]
+     },
+     {
+      "kind": "choose",
+      "title": "Check yourself",
+      "items": [
+       {
+        "q": "Your wallet was stolen. What do you say?",
+        "options": [
+         "Robé la billetera.",
+         "Me robaron la billetera.",
+         "Estoy robado la billetera."
+        ],
+        "answer": 1
+       },
+       {
+        "q": "\"I've lost my glasses\": which one?",
+        "options": [
+         "Se me perdió las gafas.",
+         "Me perdí las gafas.",
+         "Se me perdieron las gafas."
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You left your umbrella on the bus. Where do you ask?",
+        "options": [
+         "En objetos perdidos.",
+         "En la embajada.",
+         "En urgencias."
+        ],
+        "answer": 0
+       }
+      ]
+     }
+    ]
+   },
+   "test": [
+    {
+     "kind": "choose",
+     "q": "Why did she not see the thief?",
+     "options": [
+      "It was dark",
+      "There were a lot of people",
+      "She was asleep"
+     ],
+     "answer": 1,
+     "x": "No vi al ladrón porque había mucha gente."
+    },
+    {
+     "kind": "choose",
+     "q": "You want to tell the police about a theft. What do you say?",
+     "options": [
+      "Quiero poner un testigo.",
+      "Quiero perder una denuncia.",
+      "Quiero poner una denuncia."
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "type",
+     "en": "I've lost my keys.",
+     "x": "Se me perdieron las llaves.",
+     "alts": [
+      "Perdí las llaves.",
+      "Perdí mis llaves.",
+      "Se me perdieron mis llaves.",
+      "He perdido las llaves.",
+      "He perdido mis llaves.",
+      "Se me han perdido las llaves."
+     ]
+    }
+   ]
+  }
+ ]
+}

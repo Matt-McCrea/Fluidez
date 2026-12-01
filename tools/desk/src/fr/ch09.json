@@ -285,48 +285,56 @@
       {
        "q": "J'ai ___ (chercher) la clé.",
        "x": "cherché",
-       "why": "-er gives -é."
+       "why": "-er gives -é.",
+       "en": "I looked for the key."
       },
       {
        "q": "Il a ___ (finir) son café.",
        "x": "fini",
-       "why": "-ir gives -i."
+       "why": "-ir gives -i.",
+       "en": "He has finished his coffee."
       },
       {
        "q": "Nous avons ___ (attendre) le tram.",
        "x": "attendu",
-       "why": "-re gives -u."
+       "why": "-re gives -u.",
+       "en": "We waited for the tram."
       },
       {
        "q": "Tu as ___ (oublier) ton sac ?",
        "x": "oublié",
-       "why": "-er gives -é."
+       "why": "-er gives -é.",
+       "en": "Did you forget your bag? (to a friend)"
       },
       {
        "q": "Elle a ___ (perdre) son calendrier.",
        "x": "perdu",
-       "why": "-re gives -u."
+       "why": "-re gives -u.",
+       "en": "She has lost her calendar."
       },
       {
        "q": "Ils ont ___ (choisir) un gâteau.",
        "x": "choisi",
-       "why": "-ir gives -i."
+       "why": "-ir gives -i.",
+       "en": "They chose a cake."
       },
       {
        "q": "Vous avez ___ (trouver) l'étiquette ?",
        "x": "trouvé",
-       "why": "-er gives -é."
+       "why": "-er gives -é.",
+       "en": "Did you find the label? (polite)"
       },
       {
        "q": "Je n'ai pas ___ (toucher) la boîte.",
        "x": "touché",
-       "why": "-er gives -é."
+       "why": "-er gives -é.",
+       "en": "I didn't touch the box."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Spot the right one",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I have found the box.",
@@ -351,15 +359,15 @@
        "why": "ne and pas go around avoir."
       },
       {
-       "q": "Last week.",
+       "q": "What did he forget?",
+       "x": "Il a oublié le calendrier, mais il a trouvé les outils.",
        "options": [
-        "Le semaine dernier",
-        "La semaine dernier",
-        "Semaine la dernière",
-        "La semaine dernière"
+        "the tools",
+        "the calendar",
+        "both"
        ],
-       "answer": 3,
-       "why": "semaine is feminine, so dernière."
+       "answer": 1,
+       "why": "oublier = to forget."
       },
       {
        "q": "We lost the calendar.",
@@ -373,26 +381,26 @@
        "why": "perdre gives perdu, with avoir."
       },
       {
-       "q": "She forgot the key.",
+       "q": "When did they finish?",
+       "x": "Ils ont fini hier soir.",
        "options": [
-        "Elle a oublier la clé.",
-        "Elle a oublie la clé.",
-        "Elle a oubli la clé.",
-        "Elle a oublié la clé."
+        "this morning",
+        "last week",
+        "last night"
        ],
-       "answer": 3,
-       "why": "oublier gives oublié."
+       "answer": 2,
+       "why": "hier soir = last night."
       },
       {
-       "q": "They finished.",
+       "q": "What does she ask?",
+       "x": "Tu as déjà mangé ?",
        "options": [
-        "Ils ont finis.",
-        "Ils ont fini.",
-        "Ils ont finit.",
-        "Ils ont finir."
+        "Do you always eat?",
+        "Are you going to eat?",
+        "Have you eaten already?"
        ],
-       "answer": 1,
-       "why": "finir gives fini, the same for ils."
+       "answer": 2,
+       "why": "déjà = already."
       }
      ]
     },
@@ -481,6 +489,36 @@
         "les",
         "outils"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What did you do yesterday? Write two things you did and one thing you did not do.",
+       "checks": [
+        {
+         "label": "Two things",
+         "type": "regex",
+         "pattern": "\\b(j['’]ai|avons|on a)\\b[\\s\\S]*\\b(j['’]ai|avons|on a|et)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Not",
+         "type": "regex",
+         "pattern": "n['’](ai|avons|a) (pas|rien|jamais)",
+         "flags": "i"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "hier|matin|soir|semaine",
+         "flags": "i"
+        }
+       ],
+       "model": "Hier, j'ai travaillé et j'ai écouté de la musique. Je n'ai pas visité le musée."
       }
      ]
     }
@@ -835,48 +873,56 @@
       {
        "q": "J'ai ___ (voir) Samia hier.",
        "x": "vu",
-       "why": "voir gives vu."
+       "why": "voir gives vu.",
+       "en": "I saw Samia yesterday."
       },
       {
        "q": "Il a ___ (prendre) un café.",
        "x": "pris",
-       "why": "prendre gives pris."
+       "why": "prendre gives pris.",
+       "en": "He had a coffee."
       },
       {
        "q": "Nous avons ___ (faire) la cuisine.",
        "x": "fait",
-       "why": "faire gives fait."
+       "why": "faire gives fait.",
+       "en": "We did the cooking."
       },
       {
        "q": "Tu as ___ (lire) la carte ?",
        "x": "lu",
-       "why": "lire gives lu."
+       "why": "lire gives lu.",
+       "en": "Have you read the card? (to a friend)"
       },
       {
        "q": "Elle a ___ (écrire) une lettre.",
        "x": "écrit",
-       "why": "écrire gives écrit."
+       "why": "écrire gives écrit.",
+       "en": "She wrote a letter."
       },
       {
        "q": "Ils ont ___ (mettre) la boîte ici.",
        "x": "mis",
-       "why": "mettre gives mis."
+       "why": "mettre gives mis.",
+       "en": "They put the box here."
       },
       {
        "q": "J'ai ___ (avoir) froid.",
        "x": "eu",
-       "why": "avoir gives eu."
+       "why": "avoir gives eu.",
+       "en": "I was cold."
       },
       {
        "q": "Vous avez ___ (recevoir) une surprise.",
        "x": "reçu",
-       "why": "recevoir gives reçu."
+       "why": "recevoir gives reçu.",
+       "en": "You have received a surprise. (polite)"
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Time words",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Two years ago.",
@@ -912,37 +958,61 @@
        "why": "jamais goes between avoir and the participle, with no pas."
       },
       {
-       "q": "She said nothing.",
+       "q": "What did she say?",
+       "x": "Elle n'a rien dit.",
        "options": [
-        "Elle n'a dit rien.",
-        "Elle a rien dit.",
-        "Elle n'a pas rien dit.",
-        "Elle n'a rien dit."
-       ],
-       "answer": 3,
-       "why": "ne + avoir + rien + participle."
-      },
-      {
-       "q": "In 1994.",
-       "options": [
-        "En 1994",
-        "Dans 1994",
-        "À 1994",
-        "Pendant 1994"
+        "nothing",
+        "everything",
+        "yes"
        ],
        "answer": 0,
-       "why": "en + a year."
+       "why": "ne ... rien = nothing."
       },
       {
-       "q": "He has already read the letter.",
+       "q": "When did he see the house?",
+       "x": "Il a vu cette maison il y a deux ans.",
        "options": [
-        "Il a lu déjà la lettre.",
-        "Il déjà a lu la lettre.",
-        "Il a déjà lu la lettre.",
-        "Il a lire déjà la lettre."
+        "for two years",
+        "in two years",
+        "two years ago"
        ],
        "answer": 2,
-       "why": "déjà goes between avoir and the participle."
+       "why": "il y a deux ans = two years ago."
+      },
+      {
+       "q": "What happened for an hour?",
+       "x": "Nous avons attendu pendant une heure.",
+       "options": [
+        "We read.",
+        "We slept.",
+        "We waited."
+       ],
+       "answer": 2,
+       "why": "attendu = waited."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you saw, read or wrote last week, and something you did two years ago.",
+       "checks": [
+        {
+         "label": "Last week",
+         "type": "regex",
+         "pattern": "\\b(vu|lu|[ée]crit|fait|pris|re[çc]u|mis)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Ago",
+         "type": "regex",
+         "pattern": "il y a",
+         "flags": "i"
+        }
+       ],
+       "model": "La semaine dernière, j'ai lu un magazine et j'ai vu une amie. Il y a deux ans, j'ai fait du vélo à Nantes."
       }
      ]
     }
@@ -1159,42 +1229,50 @@
       {
        "q": "Nous ___ allés au musée.",
        "x": "sommes",
-       "why": "aller takes être: nous sommes."
+       "why": "aller takes être: nous sommes.",
+       "en": "We went to the museum."
       },
       {
        "q": "Elle ___ perdu la clé.",
        "x": "a",
-       "why": "perdre takes avoir."
+       "why": "perdre takes avoir.",
+       "en": "She has lost the key."
       },
       {
        "q": "Ils ___ arrivés à midi.",
        "x": "sont",
-       "why": "arriver takes être: ils sont."
+       "why": "arriver takes être: ils sont.",
+       "en": "They arrived at noon."
       },
       {
        "q": "Samia ___ descendue dans la cour.",
        "x": "est",
-       "why": "descendre takes être."
+       "why": "descendre takes être.",
+       "en": "Samia went down into the courtyard."
       },
       {
        "q": "J'___ trouvé une boîte.",
        "x": "ai",
-       "why": "trouver takes avoir."
+       "why": "trouver takes avoir.",
+       "en": "I found a box."
       },
       {
        "q": "Vous ___ partis hier soir ?",
        "x": "êtes",
-       "why": "partir takes être: vous êtes."
+       "why": "partir takes être: vous êtes.",
+       "en": "Did you leave last night? (to several people)"
       },
       {
        "q": "Théo ___ tombé dans l'escalier.",
        "x": "est",
-       "why": "tomber takes être."
+       "why": "tomber takes être.",
+       "en": "Théo fell on the stairs."
       },
       {
        "q": "Elles ___ attendu le tram.",
        "x": "ont",
-       "why": "attendre takes avoir."
+       "why": "attendre takes avoir.",
+       "en": "They waited for the tram. (two women)"
       }
      ]
     },
@@ -1206,42 +1284,50 @@
       {
        "q": "Elle est parti___ à huit heures.",
        "x": "e",
-       "why": "One woman: -e."
+       "why": "One woman: -e.",
+       "en": "She left at eight."
       },
       {
        "q": "Ils sont arrivé___ hier.",
        "x": "s",
-       "why": "Ils, several people: -s."
+       "why": "Ils, several people: -s.",
+       "en": "They arrived yesterday."
       },
       {
        "q": "Nina est rentré___ hier soir.",
        "x": "e",
-       "why": "Nina is a woman: -e."
+       "why": "Nina is a woman: -e.",
+       "en": "Nina got home last night."
       },
       {
        "q": "Samia et Nina sont resté___ à la maison.",
        "x": "es",
-       "why": "Two women: -es."
+       "why": "Two women: -es.",
+       "en": "Samia and Nina stayed at home."
       },
       {
        "q": "Théo et Samia sont parti___.",
        "x": "s",
-       "why": "A man and a woman: -s."
+       "why": "A man and a woman: -s.",
+       "en": "Théo and Samia have left."
       },
       {
        "q": "Claire est descendu___ dans la cour.",
        "x": "e",
-       "why": "Claire is a woman: -e."
+       "why": "Claire is a woman: -e.",
+       "en": "Claire went down into the courtyard."
       },
       {
        "q": "Les voisins sont sorti___.",
        "x": "s",
-       "why": "Plural: -s."
+       "why": "Plural: -s.",
+       "en": "The neighbours have gone out."
       },
       {
        "q": "Claire et sa mère sont entré___.",
        "x": "es",
-       "why": "two women: -es."
+       "why": "two women: -es.",
+       "en": "Claire and her mother went in."
       }
      ]
     },
@@ -1325,6 +1411,9 @@
         "arrivés",
         "à",
         "midi"
+       ],
+       "alts": [
+        "À midi ils sont arrivés."
        ]
       },
       {
@@ -1376,6 +1465,101 @@
         "la",
         "maison"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "When did she get home?",
+       "x": "Elle est rentrée à minuit.",
+       "options": [
+        "at midnight",
+        "at noon",
+        "at six"
+       ],
+       "answer": 0,
+       "why": "rentrer = to go home."
+      },
+      {
+       "q": "Is Samia there?",
+       "x": "Samia est partie hier.",
+       "options": [
+        "Yes",
+        "Not said",
+        "No"
+       ],
+       "answer": 2,
+       "why": "partir = to leave."
+      },
+      {
+       "q": "Where is Nina?",
+       "x": "Ils sont entrés, mais Nina est restée dans la cour.",
+       "options": [
+        "in the house",
+        "on the stairs",
+        "in the courtyard"
+       ],
+       "answer": 2,
+       "why": "rester = to stay."
+      },
+      {
+       "q": "Where was he born?",
+       "x": "Il est né à Dole et il est mort à Nantes.",
+       "options": [
+        "in Dole",
+        "in Nantes",
+        "not said"
+       ],
+       "answer": 0,
+       "why": "né = born; mort = died."
+      },
+      {
+       "q": "Who came down?",
+       "x": "Elles sont descendues seules.",
+       "options": [
+        "two women",
+        "two men",
+        "a man and a woman"
+       ],
+       "answer": 0,
+       "why": "elles, descendues, seules: women."
+      },
+      {
+       "q": "You are a woman and you went out last night. What do you say?",
+       "options": [
+        "Je suis sorti hier soir.",
+        "Je suis sortie hier soir.",
+        "J'ai sortie hier soir."
+       ],
+       "answer": 1,
+       "why": "sortir takes être; a woman writes sortie."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Where did you go last weekend? Say where you went and when you came home.",
+       "checks": [
+        {
+         "label": "Where you went",
+         "type": "regex",
+         "pattern": "\\b(suis|sommes) (all[ée]|parti|sorti|rest[ée]|mont[ée])",
+         "flags": "i"
+        },
+        {
+         "label": "When you came home",
+         "type": "regex",
+         "pattern": "rentr[ée]|reven|retourn[ée]",
+         "flags": "i"
+        }
+       ],
+       "model": "Samedi, je suis allée à la mer. Je suis rentrée à six heures."
       }
      ]
     }
@@ -1782,7 +1966,10 @@
     },
     {
      "x": "Nous sommes restés une heure dans le magasin.",
-     "en": "We stayed an hour in the shop."
+     "en": "We stayed an hour in the shop.",
+     "alts": [
+      "Nous sommes restées une heure dans le magasin."
+     ]
     }
    ]
   }
@@ -2142,10 +2329,10 @@
   },
   {
    "kind": "type",
-   "en": "We waited for the tram.",
-   "x": "Nous avons attendu le tram.",
+   "en": "We waited for the bus.",
+   "x": "Nous avons attendu le bus.",
    "alts": [
-    "On a attendu le tram."
+    "On a attendu le bus."
    ],
    "why": "attendre gives attendu.",
    "lesson": "a1-09-l1"
@@ -2155,7 +2342,8 @@
    "q": "Elle a ___ (finir) son travail.",
    "x": "fini",
    "why": "-ir gives -i.",
-   "lesson": "a1-09-l1"
+   "lesson": "a1-09-l1",
+   "en": "She has finished her work."
   },
   {
    "kind": "choose",
@@ -2172,21 +2360,15 @@
   },
   {
    "kind": "order",
-   "en": "Have you already finished?",
-   "x": "Tu as déjà fini ?",
+   "en": "Have you already eaten? (to a friend)",
+   "x": "Tu as déjà mangé ?",
    "lesson": "a1-09-l1",
-   "alts": [
-    "Vous avez déjà fini ?",
-    "As-tu déjà fini ?",
-    "Avez-vous déjà fini ?",
-    "Est-ce que tu as déjà fini ?",
-    "Est-ce que vous avez déjà fini ?"
-   ],
    "chips": [
     "tu",
     "as",
     "déjà",
-    "fini"
+    "mangé",
+    ""
    ]
   },
   {
@@ -2201,7 +2383,8 @@
    "q": "Nous avons ___ (voir) la mer.",
    "x": "vu",
    "why": "voir gives vu.",
-   "lesson": "a1-09-l2"
+   "lesson": "a1-09-l2",
+   "en": "We saw the sea."
   },
   {
    "kind": "choose",
@@ -2228,10 +2411,11 @@
   },
   {
    "kind": "gap",
-   "q": "Nous avons attendu ___ deux heures. (for)",
+   "q": "Nous avons attendu ___ deux heures.",
    "x": "pendant",
    "why": "pendant = for a length of time.",
-   "lesson": "a1-09-l2"
+   "lesson": "a1-09-l2",
+   "en": "We waited for two hours."
   },
   {
    "kind": "choose",
@@ -2262,22 +2446,20 @@
    "q": "Samia et Nina sont resté___.",
    "x": "es",
    "why": "two women: -es.",
-   "lesson": "a1-09-l3"
+   "lesson": "a1-09-l3",
+   "en": "Samia and Nina stayed."
   },
   {
    "kind": "order",
-   "en": "She left yesterday evening.",
-   "x": "Elle est partie hier soir.",
+   "en": "Samia arrived yesterday morning.",
+   "x": "Samia est arrivée hier matin.",
    "lesson": "a1-09-l3",
-   "alts": [
-    "Hier soir elle est partie."
-   ],
    "chips": [
-    "elle",
+    "Samia",
     "est",
-    "partie",
+    "arrivée",
     "hier",
-    "soir"
+    "matin"
    ]
   },
   {
@@ -2298,7 +2480,8 @@
    "q": "Elle ___ perdu sa clé.",
    "x": "a",
    "why": "perdre takes avoir.",
-   "lesson": "a1-09-l3"
+   "lesson": "a1-09-l3",
+   "en": "She has lost her key."
   },
   {
    "kind": "type",

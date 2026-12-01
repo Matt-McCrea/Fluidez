@@ -5,7 +5,7 @@
  * letters, the words) and then a Hadi round of its own kinds, mixed with earlier
  * letters one in four. Eight of ten right passes the lesson. The exit test is
  * thirty items over every kind: 24 right opens the board and sets the start band
- * (28 or more starts at A2).
+ * (it says nothing of the level).
  *
  * Round kinds: sound, hear, shape (capital and small), pair (hard and soft
  * vowel), read, build (letter tiles), stress (which vowel is stressed) and
@@ -271,7 +271,8 @@ window.RUBukvy = (function () {
   // ---- the exit test -------------------------------------------------------------------------
   function examItems(rng) {
     var all = letters(), pool = all;
-    var words = wordsUpTo(99);
+    // no word whose saying no rule gives (что, его): the path does not teach them
+    var words = wordsUpTo(99).filter(function (w) { return !RU.special || !RU.special(bare(w.ru)); });
     var wordPool = words.slice();
     wordPool.exam = true;
     var kinds = ['sound', 'hear', 'shape', 'pair', 'read', 'build', 'stress', 'italic'];
@@ -281,6 +282,10 @@ window.RUBukvy = (function () {
       var L = lo[li++ % lo.length], W = wo[wi++ % wo.length];
       var it = make(kind, L, W, pool, wordPool, rng);
       if (!it) continue;
+      if (it.drill === 'stress') {                          // heard, not guessed
+        if (!RU.has || !RU.has(W.ru)) continue;
+        it.promptSay = { t: W.ru, v: 'ru' }; it.playPrompt = true;
+      }
       var key = (it.prompt || '') + '|' + (it.ru || it.answer || '') + (it.hear ? 'h' : '');   // what the round engine calls a repeat
       if (used[key]) continue;
       used[key] = 1;
@@ -381,7 +386,7 @@ window.RUBukvy = (function () {
     var sp = UI.speaker(L.nm, 'ru');
     if (sp) head.appendChild(sp);
     c.appendChild(head);
-    c.appendChild(el('p', 'hr-say', L.say));
+    c.appendChild(UI.rich(el('p', 'hr-say'), L.say));
     return c;
   }
 
@@ -484,7 +489,7 @@ window.RUBukvy = (function () {
   function examIntro() {
     var w = wrapEl();
     w.appendChild(top('Letters test', function () { nav.back(); }));
-    w.appendChild(el('p', 'arc-sub', EXAM + ' questions over every kind: sounds, shapes, reading, spelling and stress. Get ' + EXAM_PASS + ' right and the word and grammar games open. ' + EXAM_A2 + ' or more starts you at A2.'));
+    w.appendChild(el('p', 'arc-sub', EXAM + ' questions over every kind: sounds, shapes, reading, spelling and stress. Get ' + EXAM_PASS + ' right and the word and grammar games open.'));
     var row = el('div', 'arc-modes');
     var b = el('button', 'arc-mode on');
     b.type = 'button';
@@ -510,10 +515,10 @@ window.RUBukvy = (function () {
         if (r.right >= EXAM_PASS) {
           s.exam.passed = true; delete s.exam.by;
           lessons().forEach(function (l) { s.passed[l.n] = true; });
-          window.Profile.set(r.right >= EXAM_A2 ? 'A2' : 'A1');
+          if (!window.Profile.placed()) window.Profile.set('A1');          // reading the letters says nothing of the level
           window.Profile.markPlaced();
           save();
-          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open, starting at ' + window.Profile.current() + '.'));
+          box.appendChild(el('div', 'g-over-verdict pb', 'Passed: ' + r.right + ' of ' + r.seen + '. The word and grammar games are open.'));
           box.appendChild(button('arc-btn on', 'Open the word and grammar games →', function () { nav.board(); }));
         } else {
           save();

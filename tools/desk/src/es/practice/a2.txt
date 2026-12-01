@@ -1,0 +1,76 @@
+// Practice sets of the A2 lessons that had only a few clicks (the form is the one of b2.txt).
+
+# gr-articulo-definido-valores-a2
+T Dogs are very loyal. => Los perros son muy leales. / Los perros son muy [leales|fieles].
+T My feet hurt. => Me duelen los pies. / Tengo dolor en los pies.
+T I work on Saturdays. => Trabajo los sábados. / Los sábados trabajo.
+T Sugar is bad for your teeth. => El azúcar es malo para los dientes. / El azúcar [es malo|es mala] para los dientes. / El azúcar [daña|perjudica] los dientes.
+T Mr Gómez broke his arm. => El señor Gómez se rompió el brazo. / El señor Gómez se [rompió|partió|quebró|fracturó] el brazo.
+F Me duele mi espalda. => Me duele la espalda. | Parts of the body take the article.
+F Gatos son independientes. => Los gatos son independientes. | Things in general take the article.
+P Write something you think about people or animals in general, what part of your body hurts sometimes, and what you do on a day of the week. || Los niños necesitan jugar. A veces me duele la cabeza. Los domingos visito a mis papás. || in general, with los or las :: (?:^|[.!?]\s*)(?:[Ll]os|[Ll]as) (?!lunes|martes|miércoles|jueves|viernes|sábados|domingos|niños\.)[a-záéíóúñ]+ [a-záéíóúñ]+ || what hurts, with me duele or me duelen :: \bme duelen? (?:el|la|los|las)\b || a day, with el or los :: \b(?:[Ll]os|[Ee]l) (?:lunes|martes|miércoles|jueves|viernes|sábados?|domingos?)
+
+# gr-articulo-indefinido-valores-a2
+T About fifty people live here. => Aquí viven unas cincuenta personas. / [Aquí viven|Acá viven] unas cincuenta personas. / Unas cincuenta personas viven aquí. / Aquí viven [como|más o menos|alrededor de] cincuenta personas.
+T I have two bags: one is red. => Tengo dos bolsos: uno es rojo. / Tengo dos [bolsos: uno es rojo|bolsas: una es roja|maletas: una es roja].
+T She's a lawyer. She's an excellent lawyer. => Es abogada. Es una abogada excelente. / (Ella) es abogada. Es una [abogada excelente|excelente abogada].
+T Do you have a car? (to a friend) => ¿Tienes carro? / ¿Tienes (un) carro?
+F Mi tío es un médico. => Mi tío es médico. | No article with a job on its own.
+F Esperamos unos veinte minuto. => Esperamos unos veinte minutos. | Unos veinte, plural noun.
+P Write how many people live in your street or building (roughly), and the job of someone you know with and without an adjective. || En mi edificio viven unas treinta personas. Mi tía es dentista. Es una dentista muy buena. || roughly, with unos or unas and a number :: \bun[oa]s (?:\d+|veint|trein|cuaren|cincuen|sesen|seten|ochen|noven|cien|dosc|tresc|quin|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|mil) || a job with no article :: \bes (?!(?:un|una|el|la|muy|de)\b)[a-záéíóúñ]{5,} || a job with un or una and an adjective :: \bes una? [a-záéíóúñ]+ (?:muy )?[a-záéíóúñ]+
+
+# gr-nombres-escuetos-a2
+T I don't eat meat. => No como carne. / Yo no como carne.
+T We need milk and coffee. => Necesitamos leche y café.
+T There are people in the street. => Hay gente en la calle. / En la calle hay gente. / Hay personas en la calle.
+T He's eating the bread that I bought. => Se está comiendo el pan que compré. / Se come el pan que compré. / (Él) está comiendo el pan que compré. / Está comiéndose el pan que compré.
+F No tengo la plata para el taxi. ¿Tienes la plata? => No tengo plata para el taxi. ¿Tienes plata? | Any amount of something: no article.
+F No hay el pan en la casa. => No hay pan en la casa. | Hay + noun, no article.
+P Write what you eat and drink for breakfast, what you never buy, and what there is in your fridge. || Al desayuno como pan y tomo café. Nunca compro carne. En la nevera hay huevos y queso. || what you eat or drink, with no article :: \b(?:como|tomo|bebo) (?!(?:el|la|los|las|un|una)\b)[a-záéíóúñ]+ || what you never buy :: \b[Nn]unca compro\b || what there is, with hay :: \bhay (?!(?:el|la|los|las)\b)[a-záéíóúñ]+
+
+# gr-restrictivos-nominales-a2
+T A friend (a man) of ours lives in Pereira. => Un amigo nuestro vive en Pereira. / Un amigo [nuestro|de nosotros] vive en Pereira.
+T My cousin Andrea has a red car. => Mi prima Andrea tiene un carro rojo.
+T The city of Cartagena is very hot. => La ciudad de Cartagena es muy caliente. / La ciudad de Cartagena es muy [caliente|calurosa]. / En la ciudad de Cartagena hace mucho calor.
+T They're moving stories. => Son historias conmovedoras. / Son [historias|relatos] [conmovedoras|muy conmovedoras]. / Son unas historias conmovedoras.
+F Es una película apasionando. => Es una película apasionante. | The adjective from apasionar is apasionante.
+F Vivo en la ciudad Medellín. => Vivo en la ciudad de Medellín. | City of: la ciudad de Medellín.
+P Write about a relative with the name, a friend of yours with mío or mía, and the street where you live. || Mi hermana Kate trabaja en un hospital. Un amigo mío es actor. Vivo en la calle Abbey. || a relative with the name :: \b[Mm]i (?:herman|prim|tí|abuel|mam|pap|hij|sobrin|espos)\w* [A-ZÁÉÍÓÚ] || a friend, with mío or mía :: \b[Uu]na? amig[oa] (?:mí[oa]|nuestr[oa])\b || the street :: \bcalle [A-ZÁÉÍÓÚ0-9]
+
+# gr-articulo-anaforico-escuetos-b1
+T We ate in a small restaurant. The food was delicious. => Comimos en un restaurante pequeño. La comida estaba deliciosa. / Comimos en un restaurante [pequeño|chiquito|pequeñito]. La comida [estaba|estuvo|era] [deliciosa|riquísima|muy rica].
+T I bought a bike, but the brakes don't work. => Compré una bicicleta, pero los frenos no funcionan. / Compré una [bicicleta|bici|cicla], pero los frenos no [funcionan|sirven].
+T We'll travel by train. The journey lasts six hours. => Viajaremos en tren. El viaje dura seis horas. / [Viajaremos|Vamos a viajar] en tren. El viaje [dura|demora|se demora] seis horas.
+T There was an accident. The driver is fine. => Hubo un accidente. El conductor está bien. / Hubo un accidente. [El conductor|La conductora|El chofer] está bien.
+F Encontré un hotel barato. Un cuarto tenía vista al mar, el único que quedaba. => Encontré un hotel barato. El cuarto tenía vista al mar, el único que quedaba. | The room of a hotel already named: el cuarto.
+F Compré una camisa y un pantalón. Una camisa es azul. => Compré una camisa y un pantalón. La camisa es azul. | The second time: la camisa.
+P Write about a place you went to (un, una), and then two things in it or about it (el, la). || El sábado fui a un café nuevo. El mesero era muy amable y la música era buena. || first time, with un or una :: \b(?:un|una) [a-záéíóúñ]+ || then with el or la :: \.\s*(?:[Ee]l|[Ll]a|[Ll]os|[Ll]as) [a-záéíóúñ]+ (?:era|eran|estaba|estaban|es|son|está|tenía|tiene)
+
+# gr-nucleo-verbal-tipos-a2
+T I've worked here for ten years. => He trabajado aquí diez años. / He trabajado aquí (por|durante) diez años. / Llevo diez años trabajando aquí. / Hace diez años que trabajo aquí. / Trabajo aquí desde hace diez años.
+T What are you cooking? (to a friend) => ¿Qué estás cocinando? / ¿Qué [estás cocinando|cocinas]?
+T We're going to buy a house. => Vamos a comprar una casa. / Vamos a comprar (una) casa.
+T The soup looks good, but it's cold. => La sopa parece buena, pero está fría. / La sopa [parece|se ve] [buena|rica], pero está fría.
+T Her parents seem happy. => Sus papás parecen contentos. / Sus [papás|padres] [parecen|se ven] [contentos|felices]. / Los papás de ella parecen [contentos|felices].
+F Soy trabajando en un informe. => Estoy trabajando en un informe. | In progress: estar + trabajando.
+F Mis hermanas son cansado. => Mis hermanas están cansadas. | A state: estar; and it matches hermanas.
+P Write what you have done today or this week, what you are doing now, and what you are going to do tomorrow. || Esta semana he estudiado mucho. Ahora estoy escribiendo en español. Mañana voy a descansar. || done, with he :: \b[Hh]e \w+(?:ado|ido|cho|to|so)\b || now, with estoy :: \bestoy \w+(?:ando|endo)\b || tomorrow, with voy a :: \bvoy a \w+r\b
+
+# gr-oraciones-simples-a2
+T Do you want to eat here or at home? (to a friend) => ¿Quieres comer aquí o en la casa? / ¿Quieres comer [aquí o en la casa|aquí o en casa|acá o en la casa]?
+T How difficult! => ¡Qué difícil! / ¡Qué [difícil|complicado]!
+T It's windy and it's very cold. => Hace viento y hace mucho frío. / [Hace|Está haciendo] viento y (hace) mucho frío. / Hay viento y hace mucho frío.
+T I've known Ana for a year. => Hace un año que conozco a Ana. / Conozco a Ana desde hace un año. / Conozco a Ana hace un año.
+T They got up at five. => Se levantaron a las cinco.
+F ¡Cómo bonita casa! => ¡Qué casa tan bonita! / ¡Qué casa más bonita! / ¡Qué bonita casa! / ¡Qué linda casa! | Exclaiming: qué.
+F Está mucho calor hoy. => Hace mucho calor hoy. / Hoy hace mucho calor. / Está haciendo mucho calor hoy. | Weather with hace.
+P Write what the weather is like, how long you have lived where you live, and an exclamation about today. || Hoy hace frío y hay mucho viento. Hace tres años que vivo en Cork. ¡Qué día tan largo! || the weather, with hace :: \bhace (?:mucho |un poco de )?(?:frío|calor|sol|viento|buen|mal|fresco) || how long, with hace and que, or desde hace :: \b(?:[Hh]ace [^.]+ que|desde hace)\b || an exclamation with qué :: ¡Qué\b
+
+# dc-tematizacion-a2
+T I like the beach, but my husband likes the mountains. => A mí me gusta la playa, pero a mi esposo le gusta la montaña. / A mí me gusta la playa, pero a mi [esposo|marido] le [gusta la montaña|gustan las montañas]. / Me gusta la playa, pero a mi [esposo|marido] le [gusta la montaña|gustan las montañas].
+T Where does your brother work? (to a friend) => ¿Dónde trabaja tu hermano? / ¿[Dónde|En dónde] trabaja tu hermano?
+T Who bought the bread? Laura bought it. => ¿Quién compró el pan? Lo compró Laura. / ¿Quién compró el pan? [Lo compró Laura|Laura lo compró|Laura].
+T How many are there? There are six. => ¿Cuántos hay? Hay seis. / ¿[Cuántos hay? Hay|Cuántas hay? Hay|Cuántos son? Son|Cuántas son? Son] seis.
+F Mi mamá le gusta bailar. => A mi mamá le gusta bailar. | The person who likes goes in with a.
+F ¿Cuándo el bus llega? => ¿Cuándo llega el bus? / ¿A qué hora llega el bus? | Question word, verb, subject.
+P Write what you like and what someone in your family likes, starting with the people. Then write a question with the subject after the verb. || A mí me gusta leer. A mi hermano le encanta el fútbol. ¿Dónde vive tu familia? || you, with a mí me :: \b[Aa] mí me\b || someone else, with a mi and le or les :: \b[Aa] mis? [a-záéíóúñ]+ les?\b || a question :: ¿(?:[Dd]ónde|[Cc]uándo|[Qq]ué|[Cc]ómo|[Pp]or qué|[Aa] qué hora) [a-záéíóúñ]+[^?]*\?

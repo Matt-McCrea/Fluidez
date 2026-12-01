@@ -279,7 +279,7 @@
     },
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I am looking for a key.",
@@ -312,14 +312,15 @@
        "why": "Écouter = to listen to, and nous goes with -ons."
       },
       {
-       "q": "The children speak English.",
+       "q": "Who is looking for a school?",
+       "x": "On cherche une école.",
        "options": [
-        "Les enfants parlent anglais.",
-        "Les enfants parle anglais.",
-        "Les enfants parlons anglais."
+        "you are",
+        "we are",
+        "she is"
        ],
-       "answer": 0,
-       "why": "The children = they, so -ent."
+       "answer": 1,
+       "why": "on = we, in everyday French."
       },
       {
        "q": "Do you work here? (to a friend)",
@@ -332,24 +333,26 @@
        "why": "Tu goes with -es."
       },
       {
-       "q": "I am looking at the clock.",
+       "q": "Where does she live?",
+       "x": "Amélie travaille à Lyon, mais elle habite à Dole.",
        "options": [
-        "Je regarde à l'horloge.",
-        "Je regardes l'horloge.",
-        "Je regarde l'horloge."
+        "in Lyon",
+        "in both towns",
+        "in Dole"
        ],
        "answer": 2,
-       "why": "Regarder = to look at."
+       "why": "elle habite = she lives."
       },
       {
-       "q": "We speak a little English (use on).",
+       "q": "How much French do they speak?",
+       "x": "Ils parlent un peu français.",
        "options": [
-        "On parle un peu anglais.",
-        "On parlons un peu anglais.",
-        "On parlez un peu anglais."
+        "none",
+        "a lot",
+        "a little"
        ],
-       "answer": 0,
-       "why": "On takes the il form: parle."
+       "answer": 2,
+       "why": "un peu = a little."
       }
      ]
     },
@@ -462,7 +465,40 @@
         "anglais",
         "et",
         "français"
+       ],
+       "alts": [
+        "Je parle français et anglais."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you live, where you work or study, and what languages you speak.",
+       "checks": [
+        {
+         "label": "Where you live",
+         "type": "regex",
+         "pattern": "habite",
+         "flags": "i"
+        },
+        {
+         "label": "Work or school",
+         "type": "regex",
+         "pattern": "travaille|[ée]cole|[ée]tudi|lyc[ée]e|travail",
+         "flags": "i"
+        },
+        {
+         "label": "What you speak",
+         "type": "regex",
+         "pattern": "parle",
+         "flags": "i"
+        }
+       ],
+       "model": "J'habite à Leeds. Je travaille dans une école. Je parle anglais et un peu français."
       }
      ]
     }
@@ -736,7 +772,7 @@
     },
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I do not have a brother.",
@@ -769,14 +805,15 @@
        "why": "The question has not in it, so yes = si."
       },
       {
-       "q": "Someone asks « Tu aimes le thé ? ». You do like it. What do you say?",
+       "q": "Does she like coffee?",
+       "x": "Tu n'aimes pas le café ? Si, j'adore le café !",
        "options": [
-        "Si, j'aime le thé.",
-        "Oui, j'aime le thé.",
-        "Non, j'aime le thé."
+        "A little",
+        "Yes, a lot",
+        "No"
        ],
        "answer": 1,
-       "why": "The question has no not in it, so yes = oui."
+       "why": "si = yes, against a no; j'adore = I love."
       },
       {
        "q": "I like coffee a lot.",
@@ -789,24 +826,26 @@
        "why": "Beaucoup goes straight after the verb, then le café."
       },
       {
-       "q": "She does not live here.",
+       "q": "What is true?",
+       "x": "Il n'habite pas ici, il travaille ici.",
        "options": [
-        "Elle n'habite pas ici.",
-        "Elle ne habite pas ici.",
-        "Elle habite n'pas ici."
+        "He works here.",
+        "He lives here.",
+        "He lives and works here."
        ],
        "answer": 0,
-       "why": "Ne becomes n' before a silent h."
+       "why": "n'habite pas = doesn't live."
       },
       {
-       "q": "I love walking.",
+       "q": "What does this mean?",
+       "x": "Nous n'avons pas de carte.",
        "options": [
-        "J'adore marche.",
-        "J'adore marcher.",
-        "J'adore le marcher."
+        "We have no card.",
+        "We have the card.",
+        "It is not a card."
        ],
-       "answer": 1,
-       "why": "Adorer + infinitive: marcher."
+       "answer": 0,
+       "why": "pas de = no, not any."
       }
      ]
     },
@@ -921,6 +960,30 @@
         "la",
         "musique"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you like and one thing you don't like.",
+       "checks": [
+        {
+         "label": "What you like",
+         "type": "regex",
+         "pattern": "j['’](aime|adore)",
+         "flags": "i"
+        },
+        {
+         "label": "What you don't like",
+         "type": "regex",
+         "pattern": "n['’]aime pas|d[ée]teste",
+         "flags": "i"
+        }
+       ],
+       "model": "J'aime le thé et j'adore la musique. Je n'aime pas marcher."
       }
      ]
     }
@@ -1186,7 +1249,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right question word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "You want to know where someone lives. What do you ask?",
@@ -1199,14 +1262,15 @@
        "why": "Où = where."
       },
       {
-       "q": "You want to know when someone arrives. What do you ask?",
+       "q": "What do they want to know about her?",
+       "x": "Quand est-ce qu'elle arrive ?",
        "options": [
-        "Quand est-ce que tu arrives ?",
-        "Où est-ce que tu arrives ?",
-        "Comment est-ce que tu arrives ?"
+        "where she arrives",
+        "how she arrives",
+        "when she arrives"
        ],
-       "answer": 0,
-       "why": "Quand = when."
+       "answer": 2,
+       "why": "quand = when."
       },
       {
        "q": "The answer is « Parce que j'aime la musique. » What was the question?",
@@ -1239,14 +1303,15 @@
        "why": "Qu'est-ce que = what."
       },
       {
-       "q": "\"What is the number?\": which one?",
+       "q": "What is the question?",
+       "x": "Où est-ce qu'ils travaillent ?",
        "options": [
-        "Quelle est le numéro ?",
-        "Quel est le numéro ?",
-        "Qui est le numéro ?"
+        "When do they work?",
+        "Why do they work?",
+        "Where do they work?"
        ],
-       "answer": 1,
-       "why": "Numéro is masculine, so quel."
+       "answer": 2,
+       "why": "où = where."
       },
       {
        "q": "\"What is the address?\": which one?",
@@ -1259,14 +1324,15 @@
        "why": "Adresse is feminine, so quelle."
       },
       {
-       "q": "You want to know who it is. What do you ask?",
+       "q": "How many keys are there?",
+       "x": "Vous avez combien de clés ? Nous avons deux clés.",
        "options": [
-        "Qui est-ce ?",
-        "Où est-ce ?",
-        "Qu'est-ce ?"
+        "ten",
+        "twelve",
+        "two"
        ],
-       "answer": 0,
-       "why": "Qui = who."
+       "answer": 2,
+       "why": "combien de = how many; deux = two."
       }
      ]
     },
@@ -1296,10 +1362,7 @@
        "q": "___ de frères est-ce que tu as ?",
        "x": "Combien",
        "alts": [
-        "combien",
-        "Vous avez combien de frères ?",
-        "Combien de frères avez-vous ?",
-        "Combien de frères est-ce que vous avez ?"
+        "combien"
        ],
        "en": "How many brothers do you have?",
        "why": "Combien de means how many."
@@ -1433,6 +1496,9 @@
         "tu",
         "arrives",
         "quand"
+       ],
+       "alts": [
+        "Quand tu arrives ?"
        ]
       },
       {
@@ -1474,7 +1540,34 @@
         "combien",
         "de",
         "clés"
+       ],
+       "alts": [
+        "Combien de clés il y a ?"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two questions for a new neighbour, with two question words. Then answer one of them about yourself.",
+       "checks": [
+        {
+         "label": "Two question words",
+         "type": "regex",
+         "pattern": "(o[ùu]|quand|comment|pourquoi|quel(le)?|combien|qui|qu['’]est)\\b[\\s\\S]*\\?[\\s\\S]*\\b(o[ùu]|quand|comment|pourquoi|quel(le)?|combien|qui|qu['’]est)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Your own answer",
+         "type": "regex",
+         "pattern": "\\b(je|j['’])",
+         "flags": "i"
+        }
+       ],
+       "model": "Où est-ce que tu travailles ? Pourquoi est-ce que tu es à Besançon ? Je travaille dans une école."
       }
      ]
     }
@@ -1875,7 +1968,7 @@
     {
      "q": "What is Théo probably going to write?",
      "options": [
-      "A letter to her mother",
+      "A letter to his mother",
       "A story about a dog",
       "An article about Nina"
      ],
@@ -1903,7 +1996,10 @@
     },
     {
      "x": "Elle travaille dans une école.",
-     "en": "She works in a school."
+     "en": "She works in a school.",
+     "alts": [
+      "Elles travaillent dans une école."
+     ]
     },
     {
      "x": "Nous habitons à Besançon.",
@@ -1915,7 +2011,10 @@
     },
     {
      "x": "Les enfants cherchent une clé.",
-     "en": "The children look for a key."
+     "en": "The children look for a key.",
+     "alts": [
+      "Les enfants cherchent une clef."
+     ]
     },
     {
      "x": "Je n'aime pas le café.",
@@ -1923,7 +2022,10 @@
     },
     {
      "x": "Il n'habite pas ici.",
-     "en": "He does not live here."
+     "en": "He does not live here.",
+     "alts": [
+      "Ils n'habitent pas ici."
+     ]
     },
     {
      "x": "Elles écoutent la musique.",
@@ -2328,7 +2430,9 @@
    "en": "I love coffee, but I do not like tea.",
    "x": "J'adore le café, mais je n'aime pas le thé.",
    "alts": [
-    "J'adore le café mais je n'aime pas le thé."
+    "J'adore le café mais je n'aime pas le thé.",
+    "J'aime le café, mais je n'aime pas le thé.",
+    "J'aime beaucoup le café, mais je n'aime pas le thé."
    ],
    "lesson": "a1-03-l2"
   },
@@ -2345,23 +2449,24 @@
   },
   {
    "kind": "type",
-   "en": "What is the address?",
-   "x": "Quelle est l'adresse ?",
-   "lesson": "a1-03-l3"
+   "en": "What is the problem?",
+   "x": "Quel est le problème ?",
+   "lesson": "a1-03-l3",
+   "why": "Problème is masculine: quel."
   },
   {
    "kind": "gap",
-   "q": "Je ___ parle pas français. (not)",
+   "q": "Nous ___ parlons pas anglais. (not)",
    "x": "ne",
-   "en": "I do not speak French.",
+   "en": "We do not speak English.",
    "why": "Ne goes before the verb.",
    "lesson": "a1-03-l2"
   },
   {
    "kind": "gap",
-   "q": "Il n'y a pas ___ clé. (a)",
+   "q": "Il n'y a pas ___ lampe. (a)",
    "x": "de",
-   "en": "There is no key.",
+   "en": "There is no lamp.",
    "why": "After pas, une becomes de.",
    "lesson": "a1-03-l2"
   },
@@ -2375,13 +2480,14 @@
   },
   {
    "kind": "gap",
-   "q": "Pourquoi ? ___ j'aime ça. (because)",
+   "q": "Pourquoi ? ___ j'aime ça.",
    "x": "Parce que",
    "alts": [
     "parce que"
    ],
    "why": "Parce que answers pourquoi.",
-   "lesson": "a1-03-l3"
+   "lesson": "a1-03-l3",
+   "en": "Why? Because I like that."
   },
   {
    "kind": "order",
@@ -2398,23 +2504,16 @@
   },
   {
    "kind": "order",
-   "en": "How many brothers do you have?",
-   "x": "Tu as combien de frères ?",
+   "en": "How many keys do you have? (to a friend)",
+   "x": "Tu as combien de clés ?",
    "lesson": "a1-03-l3",
-   "alts": [
-    "Combien de frères est-ce que tu as ?",
-    "Combien de frères as-tu ?",
-    "Combien de frères tu as ?",
-    "Vous avez combien de frères ?",
-    "Combien de frères avez-vous ?",
-    "Combien de frères est-ce que vous avez ?"
-   ],
    "chips": [
     "tu",
     "as",
     "combien",
     "de",
-    "frères"
+    "clés",
+    ""
    ]
   },
   {

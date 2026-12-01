@@ -1435,10 +1435,6 @@
   "intro": "Ways to say yes, yes if, I'm sorry but I can't, and no way.",
   "words": [
    {
-    "x": "Faltaría más.",
-    "en": "Of course, by all means. (Spain)"
-   },
-   {
     "x": "Ahora mismo.",
     "en": "Right away."
    },
@@ -1541,7 +1537,7 @@
     "t": "ex",
     "items": [
      {
-      "x": "¿Puedes ayudarme con esto? Faltaría más, claro que sí.",
+      "x": "¿Puedes ayudarme con esto? No faltaba más, claro que sí.",
       "en": "Can you help me with this? Of course, absolutely."
      },
      {
@@ -1808,7 +1804,7 @@
     ]
    }
   ],
-  "te": "Responder a una petición en C1: de \"faltaría más\" a \"¡ni lo sueñes!\"",
+  "te": "Responder a una petición en C1: de \"no faltaba más\" a \"¡ni lo sueñes!\"",
   "_test": [
    [
     "Will she drive her friend?|Maybe, if she can find the time|No, she has to work that day|Yes, gladly, right away",
@@ -2497,14 +2493,15 @@
      "<b>preterite</b>: it happened once and finished",
      "<b>imperfect</b>: the background, a habit, what was going on",
      "<b>pluperfect</b> (había decidido): it happened before something else in the past",
-     "<b>conditional perfect</b> (habría intentado): a guess about the past, or the result of something that didn't happen",
+     "<b>future perfect</b> (habrá intentado): a guess about something in the past",
+     "<b>conditional perfect</b> (habría cambiado): the result of something that didn't happen",
      "<b>subjunctive</b>: name the word that asks for it, such as <i>nadie me dijo que</i> or <i>si</i>"
     ]
    },
    {
     "t": "model",
     "title": "A short model",
-    "html": "<b>Texto:</b> Cuando llegué, ya habían decidido. Nadie me dijo que la reunión se hubiera adelantado, aunque supongo que alguien lo habría intentado. Si me lo hubieran dicho, habría cambiado el vuelo.<br><br><b>Reasons:</b><br><i>llegué</i> (preterite): I arrived once.<br><i>habían decidido</i> (pluperfect): they decided before I arrived.<br><i>dijo</i> (preterite): a single moment, finished.<br><i>supongo</i> (present): it's my guess now.<br><i>se hubiera adelantado</i> (past perfect subjunctive): after <i>nadie me dijo que</i>.<br><i>habría intentado</i> (conditional perfect): a guess about the past.<br><i>hubieran dicho</i>, <i>habría cambiado</i>: si + past perfect subjunctive, conditional perfect, for a past that didn't happen."
+    "html": "<b>Texto:</b> Cuando llegué, ya habían decidido. Nadie me dijo que la reunión se hubiera adelantado, aunque supongo que alguien lo habrá intentado. Si me lo hubieran dicho, habría cambiado el vuelo.<br><br><b>Reasons:</b><br><i>llegué</i> (preterite): I arrived once.<br><i>habían decidido</i> (pluperfect): they decided before I arrived.<br><i>dijo</i> (preterite): a single moment, finished.<br><i>supongo</i> (present): it's my guess now.<br><i>se hubiera adelantado</i> (past perfect subjunctive): after <i>nadie me dijo que</i>.<br><i>habrá intentado</i> (future perfect): a guess about the past.<br><i>hubieran dicho</i>, <i>habría cambiado</i>: si + past perfect subjunctive, conditional perfect, for a past that didn't happen."
    },
    {
     "t": "h",
@@ -2523,7 +2520,7 @@
   ],
   "rules": [
    "Before another past event: pluperfect, ya habían decidido",
-   "A guess about the past: conditional perfect, lo habría intentado",
+   "A guess about the past: future perfect, lo habrá intentado",
    "Nobody told me that: nadie me dijo que + subjunctive",
    "If they had told me, I would have…: si me lo hubieran dicho, habría…"
   ],
@@ -2611,7 +2608,7 @@
      },
      {
       "en": "I suppose someone must have tried.",
-      "x": "Supongo que alguien lo habría intentado."
+      "x": "Supongo que alguien lo habrá intentado."
      },
      {
       "en": "If they had told me, I would have changed the flight.",
@@ -2766,8 +2763,8 @@
       "No, she's guessing"
      ],
      "answer": 2,
-     "x": "Supongo que alguien lo habría intentado.",
-     "why": "Supongo que lo habría intentado = I suppose someone must have tried."
+     "x": "Supongo que alguien lo habrá intentado.",
+     "why": "Supongo que lo habrá intentado = I suppose someone must have tried."
     }
    ],
    [
@@ -2839,7 +2836,7 @@
      "q": "\"I suppose someone must have tried\": Supongo que alguien lo ___ intentado.",
      "options": [
       "hubo",
-      "habría",
+      "habrá",
       "hubiera"
      ],
      "answer": 1

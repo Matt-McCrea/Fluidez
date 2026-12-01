@@ -1298,7 +1298,9 @@
        "alts": [
         "Fáilte, a Choilm!",
         "Tá fáilte romhat, a Choilm!",
-        "Céad fáilte romhat, a Choilm!"
+        "Céad fáilte romhat, a Choilm!",
+        "Céad míle fáilte, a Choilm!",
+        "Céad míle fáilte romhat, a Choilm!"
        ],
        "why": "Colm becomes Choilm when you call him."
       },
@@ -1311,7 +1313,8 @@
        "en": "I was talking to Father Ó Sé at Mass.",
        "x": "Bhí mé ag caint leis an Athair Ó Sé ag an Aifreann.",
        "alts": [
-        "Labhair mé leis an Athair Ó Sé ag an Aifreann."
+        "Labhair mé leis an Athair Ó Sé ag an Aifreann.",
+        "Bhí mé ag labhairt leis an Athair Ó Sé ag an Aifreann."
        ],
        "why": "Le + an is leis an, and the vowel doesn't change."
       },
@@ -1573,7 +1576,7 @@
       "<i>Is as Corcaigh mé.</i>: I'm from Cork.",
       "<i>Is as an Danmhairg í.</i>: She's from Denmark.",
       "<i>Is as an bhFrainc é.</i>: He's from France.",
-      "<i>An as Meiriceá tú?</i>: Are you from America?",
+      "<i>An as Meiriceá thú?</i>: Are you from America?",
       "<i>Cárb as duit?</i>: Where are you from?",
       "<i>Is de bhunadh Chorcaí í.</i>: Her people are from Cork.",
       "<i>Is as Ciarraí ó dhúchas é.</i>: He's a native of Kerry.",
@@ -1973,7 +1976,11 @@
       {
        "en": "The refugees settled in County Clare.",
        "x": "Chuir na teifigh fúthu i gContae an Chláir.",
-       "why": "To settle: cur faoi. Clare is an Clár, so an Chláir."
+       "why": "To settle: cur faoi. Clare is an Clár, so an Chláir.",
+       "alts": [
+        "Lonnaigh na teifigh i gContae an Chláir.",
+        "Shocraigh na teifigh síos i gContae an Chláir."
+       ]
       }
      ]
     },
@@ -3778,9 +3785,9 @@
   {
    "kind": "type",
    "en": "Are you from County Kerry?",
-   "x": "An as Contae Chiarraí tú?",
+   "x": "An as Contae Chiarraí thú?",
    "alts": [
-    "An as Contae Chiarraí thú?",
+    "An as Contae Chiarraí tú?",
     "An as Contae Chiarraí duit?",
     "An as Contae Chiarraí sibh?",
     "An as Contae Chiarraí daoibh?"

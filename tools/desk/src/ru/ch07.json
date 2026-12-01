@@ -367,6 +367,19 @@
        ],
        "answer": 0,
        "why": "У них есть = they have."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "I have a headache.",
+        "Do you have a headache?",
+        "Does he have a headache?",
+        "Is your head big?"
+       ],
+       "answer": 1,
+       "why": "у тебя́ goes with ты.",
+       "x": "У тебя́ боли́т голова́?",
+       "tr": "U tibyá balít galavá?"
       }
      ]
     },
@@ -553,6 +566,35 @@
        "alts": [
         "У меня́ голова́ боли́т."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you have and one thing a friend or your family has.",
+       "checks": [
+        {
+         "label": "I have",
+         "type": "contains",
+         "any": [
+          "у меня"
+         ]
+        },
+        {
+         "label": "someone else has",
+         "type": "contains",
+         "any": [
+          "у него",
+          "у неё",
+          "у нас",
+          "у них"
+         ]
+        }
+       ],
+       "model": "У меня́ есть биле́т и телефо́н. У нас есть кот."
       }
      ]
     }
@@ -899,15 +941,17 @@
        "why": "а becomes ы."
       },
       {
-       "q": "У нас нет ___.",
+       "q": "What is there?",
        "options": [
-        "ма́рки",
-        "ма́рка",
-        "ма́рку",
-        "ма́рке"
+        "milk",
+        "water",
+        "both",
+        "neither"
        ],
-       "answer": 0,
-       "why": "After к write и: ма́рки."
+       "answer": 1,
+       "why": "есть вода́ = there is water.",
+       "x": "Молока́ нет, но есть вода́.",
+       "tr": "Malaká net, no yestʹ vadá."
       },
       {
        "q": "У вас нет ___.",
@@ -930,6 +974,32 @@
        ],
        "answer": 2,
        "why": "Её нет = she isn't there."
+      },
+      {
+       "q": "Where is he?",
+       "options": [
+        "at home",
+        "not home yet",
+        "at work",
+        "already out again"
+       ],
+       "answer": 1,
+       "why": "ещё нет = not yet.",
+       "x": "Его́ ещё нет до́ма.",
+       "tr": "Yivó yishchó net dóma."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "There is a problem.",
+        "Is there a problem?",
+        "There is no problem.",
+        "It is not my problem."
+       ],
+       "answer": 2,
+       "why": "нет + genitive = there is no.",
+       "x": "Пробле́мы нет.",
+       "tr": "Prablémy net."
       }
      ]
     },
@@ -1131,6 +1201,32 @@
         "Здесь ключа́ нет.",
         "Ключа́ здесь нет."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you do not have, and who is not at home now.",
+       "checks": [
+        {
+         "label": "I have no",
+         "type": "contains",
+         "any": [
+          "у меня нет"
+         ]
+        },
+        {
+         "label": "not at home",
+         "type": "contains",
+         "any": [
+          "нет дома"
+         ]
+        }
+       ],
+       "model": "У меня́ нет ключа́ и нет вре́мени. Ве́ры нет до́ма."
       }
      ]
     }
@@ -1452,15 +1548,43 @@
        "why": "The owner goes second, in the genitive."
       },
       {
-       "q": "\"from Moscow\": which one?",
+       "q": "What does this mean?",
        "options": [
-        "из Москвы́",
-        "из Москва́",
-        "из Москву́",
-        "из Москве́"
+        "Where is this letter from?",
+        "Who is this letter for?",
+        "Where is this letter?",
+        "Whose letter is this?"
        ],
        "answer": 0,
-       "why": "Genitive: Москва́, Москвы́."
+       "why": "отку́да = where from.",
+       "x": "Отку́да э́то письмо́?",
+       "tr": "Atkúda éta pisʹmó?"
+      },
+      {
+       "q": "Who is the postcard for?",
+       "options": [
+        "Tima",
+        "Vera",
+        "both",
+        "neither"
+       ],
+       "answer": 0,
+       "why": "для = for, от = from.",
+       "x": "Э́то откры́тка от Ве́ры для Ти́мы.",
+       "tr": "Éta atkrýtka at Véry dlya Tímy."
+      },
+      {
+       "q": "Whose birthday is it?",
+       "options": [
+        "mine",
+        "Vera's",
+        "yours",
+        "Anton's"
+       ],
+       "answer": 3,
+       "why": "день рожде́ния Анто́на = Anton's birthday.",
+       "x": "Сего́дня день рожде́ния Анто́на.",
+       "tr": "Sivódnya denʹ razhdéniya Antóna."
       }
      ]
     },
@@ -1636,6 +1760,33 @@
        "en": "the town centre"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write where you are from, and who a letter or a present near you is from or for.",
+       "checks": [
+        {
+         "label": "where you are from",
+         "type": "contains",
+         "any": [
+          "из"
+         ]
+        },
+        {
+         "label": "from or for someone",
+         "type": "contains",
+         "any": [
+          "от",
+          "для"
+         ]
+        }
+       ],
+       "model": "Я из Ду́блина. Э́то письмо́ от ма́мы."
+      }
+     ]
     }
    ]
   }
@@ -1791,15 +1942,18 @@
    "gloss": [
     {
      "x": "библиоте́ка",
-     "en": "library"
+     "en": "library",
+     "tr": "bibliatéka"
     },
     {
      "x": "ла́мпа",
-     "en": "lamp"
+     "en": "lamp",
+     "tr": "lámpa"
     },
     {
      "x": "то́лько",
-     "en": "only"
+     "en": "only",
+     "tr": "tólʹka"
     }
    ],
    "questions": [
@@ -1984,7 +2138,7 @@
      {
       "x": "В Ду́блине есть большо́й сад, но сего́дня там нет со́лнца.",
       "en": "There is a big garden in Dublin, but there is no sun there today.",
-      "tr": "V Dúblini yestʹ balʹshóy sat, no sivódnya tam net sólntsa."
+      "tr": "V Dúblini yestʹ balʹshóy sat, no sivódnya tam net sóntsa."
      }
     ],
     [
@@ -2596,10 +2750,10 @@
   },
   {
    "kind": "gap",
-   "q": "У ___ есть кот. (Vera)",
+   "q": "У ___ есть брат. (Vera)",
    "x": "Ве́ры",
    "alts": [],
-   "en": "Vera has a cat.",
+   "en": "Vera has a brother.",
    "why": "А becomes ы.",
    "lesson": "a1-07-l3"
   },
@@ -2640,14 +2794,14 @@
    "lesson": "a1-07-l2"
   },
   {
-   "en": "I do not have a phone.",
-   "x": "У меня́ нет телефо́на.",
+   "en": "I do not have a brother.",
+   "x": "У меня́ нет бра́та.",
    "alts": [
-    "У меня́ телефо́на нет.",
-    "Телефо́на у меня́ нет."
+    "У меня́ бра́та нет.",
+    "Бра́та у меня́ нет."
    ],
    "why": "у меня́ нет + genitive.",
-   "tr": "U minyá net tilifóna.",
+   "tr": "U minyá net bráta.",
    "kind": "type",
    "lesson": "a1-07-l2"
   },
@@ -2664,34 +2818,33 @@
   },
   {
    "kind": "type",
-   "en": "Tea without sugar.",
-   "x": "Чай без са́хара.",
-   "alts": [],
+   "en": "Coffee without milk.",
+   "x": "Ко́фе без молока́.",
    "why": "Без + new form.",
-   "tr": "Chay bis sákhara.",
+   "tr": "Kófi biz malaká.",
    "lesson": "a1-07-l3"
   },
   {
    "kind": "type",
-   "en": "She is not at home.",
-   "x": "Её нет до́ма.",
+   "en": "They are not at home.",
+   "x": "Их нет до́ма.",
    "alts": [
-    "Она́ не до́ма.",
-    "Её до́ма нет."
+    "Они́ не до́ма.",
+    "Их до́ма нет."
    ],
-   "why": "Нет after the pronoun form её.",
-   "tr": "Yiyó net dóma.",
+   "why": "Нет after the pronoun form их.",
+   "tr": "Ikh net dóma.",
    "lesson": "a1-07-l2"
   },
   {
    "kind": "type",
-   "en": "Lev has a cafe.",
-   "x": "У Льва есть кафе́.",
+   "en": "Lev has a car.",
+   "x": "У Льва есть маши́на.",
    "alts": [
-    "У Льва кафе́."
+    "У Льва маши́на."
    ],
    "why": "Лев becomes Льва.",
-   "tr": "U Lʹva yestʹ kafé.",
+   "tr": "U Lʹva yestʹ mashýna.",
    "lesson": "a1-07-l3"
   },
   {
@@ -2702,14 +2855,14 @@
    "lesson": "a1-07-l3"
   },
   {
-   "en": "We have no time.",
-   "x": "У нас нет вре́мени.",
+   "en": "They have no time.",
+   "x": "У них нет вре́мени.",
    "alts": [
-    "У нас вре́мени нет.",
-    "Вре́мени у нас нет."
+    "У них вре́мени нет.",
+    "Вре́мени у них нет."
    ],
    "why": "вре́мя, вре́мени.",
-   "tr": "U nas net vrémini.",
+   "tr": "U nikh net vrémini.",
    "kind": "order",
    "lesson": "a1-07-l2"
   }

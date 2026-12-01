@@ -378,7 +378,7 @@ window.ARAbc = (function () {
     passLesson: function (n) { var B = window.ARHuruf; if (B && B.passByGames) B.passByGames(n); },
     unlocked: function () { return !!window.ARHuruf && window.ARHuruf.unlocked(); },
     openMain: function () { if (window.ARHuruf) window.ARHuruf.openAll(); },
-    nav: { push: function () {}, at: function () {}, sub: function () {}, back: function () {}, leave: function () {}, round: function () {}, games: function () {}, course: function () {} },
+    nav: { push: function () {}, at: function () {}, sub: function () {}, back: function () {}, leave: function () {}, round: function () {}, games: function () {}, course: function () {}, exam: null },
     games: [
       { key: 'sounds', en: 'Sounds', native: 'أَصْوَات', hue: '#e2b04a', line: 'Which sound, which letter', art: [{ t: 'ش' }, { t: 'sh', nat: false }] },
       { key: 'listen', en: 'Listen', native: 'اِسْتَمِعْ', hue: '#35c2b4', line: 'Hear it, pick it', hear: true, art: [{ t: '🔊', nat: false, cls: 'emo' }, { t: 'د' }] },

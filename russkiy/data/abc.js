@@ -76,7 +76,7 @@
   'кгх'.split('').forEach(function (c) { 'аоуи'.split('').forEach(function (v) { SY.push({ t: c + v, c: c, v: v }); }); });
 
   /* Letters: a short English example for the sound, and the letters easily mixed up with it (ids of letters.js). */
-  var AS = { a: 'as in father', k: 'as in skin', m: 'as in mum', o: 'as in more', t: 'as in stop', e: 'as in yes', v: 'as in van', n: 'as in no', r: 'rolled, as in Spanish', s: 'as in sun', u: 'oo, as in food',
+  var AS = { a: 'as in father', k: 'as in skin', m: 'as in mum', o: 'as in more', t: 'as in stop', e: 'as in yes', v: 'as in van', n: 'as in no', r: 'rolled, with the tip of the tongue', s: 'as in sun', u: 'oo, as in food',
     kh: 'as in loch', b: 'as in bat', g: 'as in go', d: 'as in day', z: 'as in zoo', i: 'ee, as in see', y: 'as in boy, the short i', l: 'as in full', p: 'as in spin', f: 'as in fun', zh: 's in pleasure', ts: 'as in cats', ch: 'as in chair',
     sh: 'as in shop', shch: 'a long soft sh', yy: 'ee, tongue pulled back', ee: 'as in met', yu: 'as in you', ya: 'as in yard', yo: 'as in yonder', soft: 'softens the letter before it', hard: 'a little wall, no sound' };
   var LOOK = { a: ['ya', 'o'], k: ['zh', 'kh'], m: ['i', 't'], o: ['s', 'yu', 'f'], t: ['g', 'p', 'm'], e: ['yo', 's', 'ee'], v: ['b', 'z', 'soft'], n: ['i', 'p', 'y'], r: ['f', 'ya', 'v'], s: ['ee', 'o', 'e'], u: ['ch', 'kh'],

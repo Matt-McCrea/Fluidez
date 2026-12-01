@@ -3,9 +3,11 @@
  *   node tools/test-memory.js [es|ga|fr|nl|ru|ar ...]
  * 1  js/srs.js of each app: same-day rights, early rights, misses, timeouts, learnt, old records, every item ends.
  * 2  shared/hoy.js on the real packs for 60 days: never asked under 5% at a lesson and two rounds a day, misses back the
- *    next day, nothing finished asked again, and every question ends.
+ *    next day, nothing finished asked again, and every question ends; at a lesson and four rounds a day for 120 days most are
+ *    finished; late right answers get credit while the queue is long, a choice takes three days; the card shows no number above 30.
  * 3  the packs: at most 12 questions, no choice that asks for English, words in no list first.
- * 4  js/gameround.js and the items of each app for 60 days of real rounds: relearning, slots, nothing learnt dealt. */
+ * 4  js/gameround.js and the items of each app for 60 days of real rounds: relearning, slots, nothing learnt dealt.
+ * 5  desk/core: the review is offered whenever questions of lessons are due, and a full list of mistakes keeps what waits. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.join(__dirname, '..'), DAY = 864e5;
@@ -86,6 +88,11 @@ langs.forEach(lang => {
   const w3 = world(lang, { srsOnly: true, store: { [APPS[lang].ns + 'srs']: JSON.stringify({ o: old, l: Object.assign({}, old, { learnt: true, learntAt: 9 }), z: { box: 0, due: 1 }, lee: { box: 0, due: 5, reps: 9, lapses: 7, leech: true, last: 2 } }) } });
   ok(w3.S.isLearnt('l') && !w3.S.isDue('l'), n + 'old learnt record'); ok(w3.S.state('o').box === 7 && w3.S.state('o').due === old.due && w3.S.state('o').last === old.last, n + 'old record kept');
   w3.next(3); w3.S.grade('o', true); ok(w3.S.state('o').box === 8 && w3.S.state('o').r2 === 1, n + 'an old right record counts as known on its next right'); w3.S.grade('z', true); ok(w3.S.state('z').due === w3.S.today() + 1, n + 'a bare old record');
+  // late credit: a right answer after a wait longer than the next steps earns them; on time, and after a miss, nothing changes
+  const w5 = world(lang, { srsOnly: true }), S5 = w5.S; S5.enrol('f'); S5.grade('f', true, { fresh: false }); w5.next(1); S5.grade('f', true); w5.next(21); S5.grade('f', true);
+  ok(S5.state('f').box === 5 && S5.state('f').due === S5.today() + 16, n + 'right after 21 days on the 2 day step: ' + JSON.stringify(S5.state('f')));
+  w5.next(300); S5.grade('f', false); ok(S5.state('f').box === 2 && S5.state('f').due === S5.today() + 1, n + 'a late miss'); w5.next(1); S5.grade('f', true); ok(S5.state('f').box === 3, n + 'a right on time after a miss: box ' + S5.state('f').box);
+  S5.enrol('g'); w5.next(40); S5.grade('g', true, { fresh: false }); ok(S5.state('g').box === 1, n + 'a first answer long after it was enrolled earned the wait');
   if (lang === 'es') {   // without the bundle the migration runs once: a leech's day is not pushed at every load
     const d1 = JSON.parse(w3.store['fluidez.srs']).lee.due, w4 = world('es', { srsOnly: true, store: w3.store }); w4.clock.t = w3.clock.t + 60 * DAY;
     w4.S.state('lee'); ok(JSON.parse(w3.store['fluidez.srs']).lee.due === d1 && w4.S.isDue('lee'), 'es: a leech never comes due in Juegos'); ok(JSON.parse(w3.store['fluidez.srs']).o.r2 === 1, 'es: r2 survives a load');
@@ -97,7 +104,7 @@ langs.forEach(lang => {
 });
 
 /* ---- 2. Today, 60 days ------------------------------------------------------ */
-function today60(lang, perDay, rounds, p, seed) {
+function today60(lang, perDay, rounds, p, seed, len) {
   let now = new Date(2026, 11, 7, 10).getTime(); const store = {}, r = rngOf(seed);
   class D2 extends Date { constructor(...a) { if (a.length) super(...a); else super(now); } static now() { return now; } }
   const M = {}; Object.getOwnPropertyNames(Math).forEach(k => { M[k] = Math[k]; }); M.random = rngOf(seed + 1);
@@ -107,7 +114,7 @@ function today60(lang, perDay, rounds, p, seed) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'shared/hoy.js'), 'utf8'), c);
   const H = c.Hoy.init({ ns: 'x.', lang, check: () => 'good' }); H.load(() => {}); const T = H._t;
   const all = []; c.PRACTICE_PACKS.chapters.forEach(ch => ch.lessons.forEach(l => { if (l.items.length) all.push(l.id); }));
-  const asked = {}; let idx = 0, missNext = 0, missN = 0, finAsked = 0, moved = 0, due0 = {}, days = 0, left = 1;
+  const asked = {}; const firstOn = {}, second = []; let idx = 0, missNext = 0, missN = 0, finAsked = 0, moved = 0, due0 = {}, days = 0, left = 1;
   const day = () => Math.floor((now - new Date(now).getTimezoneOffset() * 60000) / DAY);
   const play = () => {
     const rows = T.buildRound(), t = day(), back = [];
@@ -117,6 +124,7 @@ function today60(lang, perDay, rounds, p, seed) {
       if (rec0 && rec0.last === t && good) { const d = rec0.due; T.answered(row, 'good', typed); if (T.state().items[row.key].due !== d) moved++; }
       else T.answered(row, good ? 'good' : 'wrong', typed);
       asked[row.key] = (asked[row.key] || 0) + 1;
+      if (firstOn[row.key] == null) firstOn[row.key] = t; else if (firstOn[row.key] >= 0 && t > firstOn[row.key]) { second.push(t - firstOn[row.key]); firstOn[row.key] = -1; }
       if (due0[row.key] === t) { missNext++; delete due0[row.key]; }
       if (!good) { if (T.state().items[row.key].due !== t + 1) moved++; back.push(row); due0[row.key] = t + 1; missN++; }
     });
@@ -124,12 +132,13 @@ function today60(lang, perDay, rounds, p, seed) {
     return rows.length;
   };
   const doDay = n => { for (let k = 0; k < n; k++) { const w = T.waiting(); if (k && !w.n) break; if (!play()) break; } };
-  for (; days < 60; days++) {
+  for (; days < (len || 60); days++) {
     for (let k = 0; k < perDay && idx < all.length; k++) { T.setPosition(T.byId(all[idx++])); if (perDay === 1 || k === perDay - 1) T.takeIn(H.position()); }
     doDay(rounds); now += DAY;
   }
   let tot = 0, never = 0; const items = () => { const o = []; Object.keys(T.state().lessons).forEach(id => { const e = T.byId(id); e && e.lesson.items.forEach(it => o.push(T.itemKey(e, it))); }); return [...new Set(o)]; };
   items().forEach(k => { tot++; if (!asked[k]) never++; });
+  if (len) { const l = items(); second.sort((a, b) => a - b); return { fin: l.filter(k => T.finished(k)).length / l.length, wait: T.waiting().n, second: second[second.length >> 1] }; }
   let extra = 0; while (left && extra < 1500) { doDay(rounds); now += DAY; extra++; left = items().filter(k => !T.finished(k)).length; }
   return { lessons: Object.keys(T.state().lessons).length, tot, never: never / tot, missOk: missNext / Math.max(1, missN), finAsked, moved, left, extra };
 }
@@ -141,6 +150,13 @@ langs.forEach(lang => {
     ok(o.never < 0.05, n + 'never asked ' + o.never); ok(o.missOk > 0.97, n + 'misses not asked the next day ' + o.missOk);
     ok(!o.finAsked, n + 'finished questions asked: ' + o.finAsked); ok(!o.moved, n + 'days that should not move moved: ' + o.moved); ok(o.left === 0, n + 'questions that never end: ' + o.left);
   });
+});
+
+langs.forEach(lang => {      // one lesson and four rounds a day for 120 days, 80%: the queue does not only grow
+  if (lang !== 'es' && lang !== 'ga') return;
+  const ds = [3, 4, 5].map(seed => today60(lang, 1, 4, 0.8, seed, 120)), m = f => ds.reduce((a, x) => a + f(x), 0) / 3, n = lang + ', one lesson and four rounds a day, 120 days: ';
+  console.log(n + `finished ${(100 * m(x => x.fin)).toFixed(0)}%, waiting ${m(x => x.wait).toFixed(0)}, second asking after ${m(x => x.second).toFixed(1)} days`);
+  ok(m(x => x.fin) > 0.6, n + 'finished ' + m(x => x.fin)); ok(m(x => x.second) <= 10, n + 'second asking after ' + m(x => x.second)); ok(m(x => x.wait) < 350, n + 'waiting ' + m(x => x.wait));
 });
 
 /* ---- 3. the packs ----------------------------------------------------------- */
@@ -212,6 +228,33 @@ langs.forEach(lang => {
   console.log(`${lang}: 60 days, ${stat.asked} questions, ${stat.retry} once more, ${stat.misses} misses, due ones served ${l.length}, median ${med} days late, sentences over 14 days late ${over}`);
   ok(med <= 3, n + 'due items served a median of ' + med + ' days late'); ok(l.length > stat.asked * 0.25, n + 'few due items served: ' + l.length);
 });
+
+/* ---- 5. the desk's review ------------------------------------------------------ */
+(async () => {
+  const store = {}, c = { console, setTimeout, Promise, Intl, TextEncoder, TextDecoder, location: { hash: '#/' }, addEventListener() {}, NodeFilter: { SHOW_TEXT: 4 }, localStorage: { getItem: k => k in store ? store[k] : null, setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } },
+    document: { addEventListener() {}, createElement: t => new El(t), createTextNode: x => { const n = new El('#'); n._t = String(x); return n; }, getElementById: () => null, documentElement: { style: {}, dataset: {} }, body: {} } };
+  c.window = c; vm.createContext(c); ['core', 'tag', 'lesson', 'review', 'home'].forEach(f => vm.runInContext(fs.readFileSync(path.join(ROOT, 'desk/core/' + f + '.js'), 'utf8'), c, { filename: f }));
+  const D = c.Desk; let T = Date.UTC(2026, 11, 1, 12); D.now = () => T;
+  D.lang = { code: 'ga', bcp: 'ga-IE', dir: 'ltr', name: 'Irish', fold: x => String(x).toLowerCase(), words: t => [...String(t).matchAll(/[\p{L}']+/gu)].map(m => ({ w: m[0] })) };
+  c.DESK_COURSE = { chapters: [{ id: 'u1', band: 'A1', n: 1, title: 'x', lessons: [{ id: 'l1', title: 'x' }, { id: 'l2', title: 'y' }], counts: {}, steps: [] }] };
+  const CH = { id: 'u1', lessons: ['l1', 'l2'].map(id => ({ id, sets: [{ kind: 'type', items: [1, 2, 3].map(i => ({ en: 'q' + i + id, x: 'a' + i })) }] })), test: [] };
+  D.loaded = () => [CH]; D.loadChapter = () => Promise.resolve(CH);
+  /* a page of the review, as far as the store sees it: nothing found is kept as 'rv/none' by the screen */
+  const page = async () => { const its = await D.review.build(); D.update('ans', {}, a => { if (its.length) { delete a['rv/none']; a['rv/asked'] = { d: D.day(), k: Object.assign({}, (a['rv/asked'] || {}).d === D.day() ? a['rv/asked'].k : {}) }; its.forEach(q => { a['rv/asked'].k[q.k] = 1; }); } else a['rv/none'] = { d: D.day() }; }); its.forEach(q => D.reviewed(q.rk, true)); return its.length; };
+  ok(!D.review.lessonsDue(), 'desk: a review before any lesson'); D.done('u1', 'lesson', 'l1'); ok(!D.review.lessonsDue(), 'desk: a lesson of today asked today');
+  T += DAY; ok(D.review.lessonsDue() && !D.review.mistakes().length, 'desk: no review the day after for a learner without mistakes');
+  ok(await page() === 3 && await page() === 0 && !D.review.lessonsDue(), 'desk: still offered when the day is done');
+  T += DAY; ok(await page() === 0 && !D.review.lessonsDue(), 'desk: offered with nothing to ask'); T += DAY; ok(!D.review.lessonsDue(), 'desk: offered between one day and seven');
+  T += 4 * DAY; ok(D.review.lessonsDue() && await page() === 3, 'desk: not offered at seven days'); ok(await page() === 0, 'desk: right at two reviews'); T += 40 * DAY; ok(await page() === 0 && !D.review.lessonsDue(), 'desk: asked for ever');
+  D.done('u1', 'lesson', 'l2'); T += DAY; ok(D.review.lessonsDue(), 'desk: a new lesson is not offered after a day');
+  const rv = fs.readFileSync(path.join(ROOT, 'desk/core/review.js'), 'utf8'), hm = fs.readFileSync(path.join(ROOT, 'desk/core/home.js'), 'utf8');
+  ok(/if \(items\.length\) delete a\['rv\/none'\]; else a\['rv\/none'\] = \{ d: D\.day\(\) \}/.test(rv), 'desk: the page does not keep that nothing was found'); ok(/review\.lessonsDue\(\)/.test(hm), 'desk: Home does not ask whether lessons are due');
+  /* a full list: what still waits stays, the newest put right goes first */
+  const E = (i, fixed) => Object.assign({ ref: 'u1/l/0#' + i, q: 'q' + i, x: 'a', kind: 'type', item: { en: 'q' + i, x: 'a' }, ts: 1e6 - i }, fixed ? { fixed: 1 } : {});
+  let a = D.capErrors(Array.from({ length: 450 }, (_, i) => E(i, i % 4 === 0))); ok(a.length === 400 && a.filter(e => !e.fixed).length === 337 && a.some(e => e.q === 'q448') && !a.some(e => e.q === 'q0'), 'desk: a full list drops what waits: ' + a.length);
+  a = D.capErrors(Array.from({ length: 700 }, (_, i) => E(i))); ok(a.length === 700, 'desk: mistakes that wait are dropped under 800'); ok(D.capErrors(Array.from({ length: 900 }, (_, i) => E(i))).length === 800, 'desk: no limit');
+  D.set('errs', Array.from({ length: 400 }, (_, i) => E(i, i === 0))); D.error({ ref: 'n', q: 'new', x: 'b', kind: 'type', item: { en: 'new', x: 'b' } }); a = D.get('errs', []); ok(a.length === 400 && a[0].q === 'new' && a.some(e => e.q === 'q399') && !a.some(e => e.q === 'q0'), 'desk: a new mistake on a full list');
 console.log('\nChecks run: ' + checks);
 if (fails) { console.error(fails + ' failure(s).'); process.exit(1); }
 console.log('Memory OK');
+})().catch(e => { console.error(e); process.exit(1); });

@@ -10,3 +10,4 @@ You fix findings of the expert panel (reports in docs/panel/<round>/, rulings in
 - Keep a short log of what you did at docs/panel/<round>/fix-<name>.md (at most 60 lines): fixed, skipped with reason, left over, new lines needing voices.
 - Never commit, stash, push, reset or restore. If a tool call is refused, do not seek another way round; report it. Scratch in your own folder under the panel scratch folder.
 Final message: eight lines at most.
+- Put browser and node scripts in a file with the Write tool in your scratch folder, then run the file. No heredocs, no rm, no storage clearing: for a fresh start use a new profile folder. If a call is refused, stop that step and report it; do not resend it in another form.

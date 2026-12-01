@@ -358,24 +358,28 @@
        "why": "She = تُ, without ـِينَ."
       },
       {
-       "q": "Here you are. (to a man)",
+       "q": "What does this person not like?",
        "options": [
-        "تَفَضَّلِي",
-        "تَفَضَّلْ",
-        "مِنْ فَضْلِكَ"
-       ],
-       "answer": 1,
-       "why": "تَفَضَّلْ is for a man. مِنْ فَضْلِكَ is please."
-      },
-      {
-       "q": "I want a juice. Which spelling is right?",
-       "options": [
-        "أُرِيدُ عَصِيرًا",
-        "أُرِيدُ عَصِيرٌ",
-        "أُرِيدُ الْعَصِيرًا"
+        "milk",
+        "cheese",
+        "both"
        ],
        "answer": 0,
-       "why": "No الْ, so -an with an alif."
+       "why": "لَا أُحِبُّ = I don't like.",
+       "x": "أُحِبُّ الْجُبْنَ، لٰكِنْ لَا أُحِبُّ الْحَلِيبَ.",
+       "tr": "uḥibbu l-jubn, lākin lā uḥibbu l-ḥalīb."
+      },
+      {
+       "q": "What is the woman asked?",
+       "options": [
+        "Do you want a cold juice?",
+        "Do you want another juice?",
+        "Do you want anything else?"
+       ],
+       "answer": 1,
+       "why": "آخَر = another.",
+       "x": "هَلْ تُرِيدِينَ عَصِيرًا آخَرَ؟",
+       "tr": "hal turīdīna ʿaṣīran ākhar?"
       },
       {
        "q": "The bill, please. (to a woman)",
@@ -388,14 +392,16 @@
        "why": "حِسَاب is the bill. To a woman, -ki."
       },
       {
-       "q": "Do you want anything else? (to a man)",
+       "q": "What does this person think of the salad?",
        "options": [
-        "هَلْ تُحِبُّ شَيْئًا آخَرَ؟",
-        "هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟",
-        "هَلْ تُرِيدُ شَيْئًا آخَرَ؟"
+        "It is very good.",
+        "It is very big.",
+        "It is very cold."
        ],
-       "answer": 2,
-       "why": "You want, to a man = تُرِيدُ."
+       "answer": 0,
+       "why": "لَذِيذ = delicious.",
+       "x": "السَّلَطَةُ لَذِيذَةٌ جِدًّا.",
+       "tr": "as-salaṭatu ladhīdhatun jiddan."
       }
      ]
     },
@@ -435,9 +441,13 @@
         "مِنْ دُونِ",
         "بِلَا",
         "bidūni",
-        "dūna",
-        "min dūni",
-        "bi-lā"
+        "bi-lā",
+        "dūn",
+        "dun",
+        "duna",
+        "min dūn",
+        "min dun",
+        "min duni"
        ]
       },
       {
@@ -566,10 +576,12 @@
         "al-ḥisāb min faḍlika",
         "al-hisabu min fadlika",
         "al-ḥisāb law samaḥta",
-        "al-hisabu law samahta",
         "urīdu l-ḥisāb min faḍlika",
         "uridu l-hisaba min fadlika",
-        "urid al-hisab min fadlika"
+        "urid al-hisab min fadlika",
+        "al-ḥisāb law samaḥt",
+        "al-hisab law samaht",
+        "al-hisabu law samahta"
        ],
        "why": "حِسَاب is the bill."
       },
@@ -681,6 +693,42 @@
        "x": "تَفَضَّلِي",
        "en": "here you are (to a woman)",
        "tr": "tafaḍḍalī"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You are in a café. Order a drink, say please, and say one thing you like.",
+       "checks": [
+        {
+         "label": "order",
+         "type": "contains",
+         "any": [
+          "أريد",
+          "وأريد"
+         ]
+        },
+        {
+         "label": "please",
+         "type": "contains",
+         "any": [
+          "من فضلك",
+          "ومن فضلك"
+         ]
+        },
+        {
+         "label": "like",
+         "type": "contains",
+         "any": [
+          "أحب",
+          "وأحب"
+         ]
+        }
+       ],
+       "model": "أُرِيدُ قَهْوَةً بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ. أُحِبُّ السَّلَطَةَ."
       }
      ]
     }
@@ -1003,14 +1051,16 @@
        "why": "You can = يُمْكِنُكَ, you help me = تُسَاعِدَنِي."
       },
       {
-       "q": "I cannot go.",
+       "q": "What does this mean?",
        "options": [
-        "لَا أَسْتَطِيعُ أَنْ أَذْهَبَ",
-        "لَيْسَ أَسْتَطِيعُ أَنْ أَذْهَبَ",
-        "لَا أَسْتَطِيعُ أَنْ تَذْهَبَ"
+        "She cannot help us.",
+        "She does not want to help us.",
+        "We cannot help her."
        ],
        "answer": 0,
-       "why": "لَا before the first verb, and I in both."
+       "why": "تَسْتَطِيعُ = she can.",
+       "x": "لَا تَسْتَطِيعُ أَنْ تُسَاعِدَنَا.",
+       "tr": "lā tastaṭīʿu an tusāʿidanā."
       },
       {
        "q": "He does not want to play.",
@@ -1023,14 +1073,16 @@
        "why": "He in both verbs: يُ, يَ."
       },
       {
-       "q": "a white square",
+       "q": "Where does this person want to sit?",
        "options": [
-        "مُرَبَّعٌ أَبْيَضُ",
-        "مُرَبَّعٌ بَيْضَاءُ",
-        "أَبْيَضُ مُرَبَّعٌ"
+        "at the window",
+        "at the table",
+        "at the door"
        ],
        "answer": 0,
-       "why": "مُرَبَّع is masculine, so أَبْيَضُ, after the noun."
+       "why": "النَّافِذَة = the window.",
+       "x": "أُرِيدُ أَنْ أَجْلِسَ عِنْدَ النَّافِذَةِ.",
+       "tr": "urīdu an ajlisa ʿinda n-nāfidha."
       },
       {
        "q": "I am looking at the board.",
@@ -1043,14 +1095,16 @@
        "why": "To look at = نَظَرَ إِلَى."
       },
       {
-       "q": "Do you like to read? (to a man)",
+       "q": "What does this mean?",
        "options": [
-        "هَلْ تُحِبُّ أَنْ تَقْرَأَ؟",
-        "هَلْ تُحِبِّينَ أَنْ تَقْرَئِي؟",
-        "هَلْ يُحِبُّ أَنْ يَقْرَأَ؟"
+        "Can you look at this?",
+        "Do you want to look at this?",
+        "Can I look at this?"
        ],
        "answer": 0,
-       "why": "To a man: تُ and تَ, with no ending."
+       "why": "يُمْكِنُكِ = you can, to a woman.",
+       "x": "هَلْ يُمْكِنُكِ أَنْ تَنْظُرِي إِلَى هٰذَا؟",
+       "tr": "hal yumkinuki an tanẓurī ilā hādhā?"
       }
      ]
     },
@@ -1337,6 +1391,48 @@
         "yumkinuni an asal sualan"
        ],
        "why": "May I = هَلْ يُمْكِنُنِي أَنْ."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write one thing you want to do, one thing you can do and one thing you cannot do.",
+       "checks": [
+        {
+         "label": "want to",
+         "type": "contains",
+         "any": [
+          "أريد أن",
+          "وأريد أن",
+          "أحب أن",
+          "وأحب أن"
+         ]
+        },
+        {
+         "label": "can",
+         "type": "contains",
+         "any": [
+          "أستطيع",
+          "وأستطيع",
+          "يمكنني",
+          "ويمكنني"
+         ]
+        },
+        {
+         "label": "cannot",
+         "type": "contains",
+         "any": [
+          "لا أستطيع",
+          "ولا أستطيع",
+          "لا يمكنني",
+          "ولا يمكنني"
+         ]
+        }
+       ],
+       "model": "أُرِيدُ أَنْ أَقْرَأَ. أَسْتَطِيعُ أَنْ أَكْتُبَ. لَا أَسْتَطِيعُ أَنْ أَلْعَبَ الشِّطْرَنْجَ."
       }
      ]
     }
@@ -1718,14 +1814,16 @@
        "why": "How much = بِكَمْ."
       },
       {
-       "q": "for twenty dinars",
+       "q": "How much is the tea?",
        "options": [
-        "بِعِشْرُونَ دِينَارًا",
-        "بِعِشْرِينَ دَنَانِيرَ",
-        "بِعِشْرِينَ دِينَارًا"
+        "a dinar and a half",
+        "two dinars",
+        "half a dinar"
        ],
-       "answer": 2,
-       "why": "After بِ the tens end in ـِينَ, and the dinar is singular."
+       "answer": 0,
+       "why": "نِصْف = half.",
+       "x": "الشَّايُ بِدِينَارٍ وَنِصْفٍ.",
+       "tr": "ash-shāyu bi-dīnārin wa niṣf."
       },
       {
        "q": "I am thirty.",
@@ -1740,22 +1838,26 @@
       {
        "q": "How old is she?",
        "options": [
-        "كَمْ عُمْرُهُ؟",
-        "كَمْ عُمْرُهَا؟",
-        "بِكَمْ عُمْرُهَا؟"
+        "54",
+        "15",
+        "45"
        ],
-       "answer": 1,
-       "why": "Her age = عُمْرُهَا. بِكَمْ is for prices."
+       "answer": 2,
+       "why": "خَمْسَةٌ وَأَرْبَعُونَ = 45.",
+       "x": "عُمْرُهَا خَمْسَةٌ وَأَرْبَعُونَ عَامًا.",
+       "tr": "ʿumruhā khamsatun wa arbaʿūna ʿāman."
       },
       {
-       "q": "Which number is خَمْسَةَ عَشَرَ?",
+       "q": "Which number is this?",
        "options": [
-        "15",
         "50",
-        "25"
+        "25",
+        "15"
        ],
-       "answer": 0,
-       "why": "خَمْسَةَ عَشَرَ is five and ten. Fifty is خَمْسُون."
+       "answer": 2,
+       "why": "خَمْسَةَ عَشَرَ = 15.",
+       "x": "خَمْسَةَ عَشَرَ",
+       "tr": "khamsata ʿashara"
       }
      ]
     },
@@ -2015,6 +2117,62 @@
        "x": "مِئَة",
        "en": "a hundred",
        "tr": "miʾa"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write how old you are, and what a coffee costs where you live.",
+       "checks": [
+        {
+         "label": "your age",
+         "type": "contains",
+         "any": [
+          "عمري",
+          "وعمري"
+         ]
+        },
+        {
+         "label": "the price",
+         "type": "contains",
+         "any": [
+          "دينار",
+          "ودينار",
+          "دنانير",
+          "ودنانير",
+          "دينارا",
+          "ودينارا",
+          "دينارين",
+          "ودينارين",
+          "بدينار",
+          "وبدينار",
+          "بدينارين",
+          "وبدينارين",
+          "جنيه",
+          "وجنيه",
+          "جنيها",
+          "وجنيها",
+          "جنيهات",
+          "وجنيهات",
+          "يورو",
+          "ويورو",
+          "دولار",
+          "ودولار",
+          "دولارات",
+          "ودولارات",
+          "بخمسة",
+          "وبخمسة",
+          "بثلاثة",
+          "وبثلاثة",
+          "بأربعة",
+          "وبأربعة"
+         ]
+        }
+       ],
+       "model": "عُمْرِي ثَلَاثُونَ عَامًا. الْقَهْوَةُ بِدِينَارَيْنِ."
       }
      ]
     }
@@ -2929,7 +3087,8 @@
         "s-salaṭata",
         "s-salatata",
         "salaṭatun",
-        "salatatun"
+        "salatatun",
+        "والسلطة"
        ]
       },
       {
@@ -2976,7 +3135,8 @@
        "any": [
         "لَا",
         "lā",
-        "la"
+        "la",
+        "ولا"
        ]
       },
       {
@@ -2996,7 +3156,8 @@
         "al-ḥisāba",
         "al-hisaba",
         "l-ḥisāba",
-        "l-hisaba"
+        "l-hisaba",
+        "والحساب"
        ]
       }
      ]
@@ -3023,7 +3184,8 @@
        "any": [
         "تَفَضَّلْ",
         "tafaḍḍal",
-        "tafaddal"
+        "tafaddal",
+        "وتفضل"
        ]
       },
       {
@@ -3031,7 +3193,8 @@
        "type": "contains",
        "any": [
         "شُكْرًا",
-        "shukran"
+        "shukran",
+        "وشكرا"
        ]
       }
      ]
@@ -3047,7 +3210,7 @@
    "prompts": [
     {
      "x": "تَفَضَّلِي. مَاذَا تُرِيدِينَ أَنْ تَشْرَبِي؟",
-     "en": "Here you are. What do you want to drink? (to a woman)",
+     "en": "Please, go ahead. What do you want to drink? (to a woman)",
      "tr": "tafaḍḍalī. mādhā turīdīna an tashrabī?",
      "hints": [
       "أُرِيدُ ...",
@@ -3192,7 +3355,17 @@
       "turīdīna",
       "turidina",
       "turīdīn",
-      "turidin"
+      "turidin",
+      "نُرِيدُ",
+      "وَنُرِيدُ",
+      "nurīd",
+      "nurīdu",
+      "nurid",
+      "nuridu",
+      "أَوَدُّ",
+      "وَأَوَدُّ",
+      "awadd",
+      "awaddu"
      ]
     },
     {
@@ -3204,7 +3377,13 @@
       "min faḍlika",
       "min fadlika",
       "min faḍliki",
-      "min fadliki"
+      "min fadliki",
+      "لَوْ سَمَحْتَ",
+      "وَلَوْ سَمَحْتَ",
+      "law samaḥt",
+      "law samaht",
+      "لَوْ سَمَحْتِ",
+      "وَلَوْ سَمَحْتِ"
      ]
     },
     {
@@ -3214,7 +3393,19 @@
       "بِدُونِ",
       "وَبِدُونِ",
       "bidūni",
-      "biduni"
+      "biduni",
+      "بِلَا",
+      "وَبِلَا",
+      "bi-lā",
+      "bi-la",
+      "دُونَ",
+      "وَدُونَ",
+      "dūn",
+      "dūna",
+      "dun",
+      "duna",
+      "bidūn",
+      "bidun"
      ]
     },
     {
@@ -3266,7 +3457,15 @@
       "bi-dīnārayni",
       "bi-dinarayni",
       "bi-dīnārayn",
-      "bi-dinarayn"
+      "bi-dinarayn",
+      "ودينار",
+      "ودينارا",
+      "ودنانير",
+      "وديناران",
+      "ودينارين",
+      "بدينارا",
+      "وبدينار",
+      "وبدينارين"
      ]
     }
    ],
@@ -3328,7 +3527,8 @@
      "type": "contains",
      "any": [
       "أَنْ",
-      "an"
+      "an",
+      "وأن"
      ]
     },
     {
@@ -3396,9 +3596,13 @@
     "مِنْ دُونِ",
     "بِلَا",
     "bidūni",
-    "dūna",
-    "min dūni",
-    "bi-lā"
+    "bi-lā",
+    "dūn",
+    "dun",
+    "duna",
+    "min dūn",
+    "min dun",
+    "min duni"
    ]
   },
   {

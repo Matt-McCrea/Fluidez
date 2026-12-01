@@ -8,7 +8,8 @@
   "Tell the time and name the days",
   "Say what we, you all and they do",
   "Say what you will and will not do",
-  "Make and change an appointment"
+  "Make and change an appointment",
+  "Say the months, the seasons and the date"
  ],
  "lessons": [
   {
@@ -770,6 +771,40 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you do on one day, and at what time.",
+       "checks": [
+        {
+         "label": "a day",
+         "type": "contains",
+         "any": [
+          "يوم",
+          "ويوم",
+          "yawma",
+          "yawm"
+         ]
+        },
+        {
+         "label": "a time",
+         "type": "contains",
+         "any": [
+          "الساعة",
+          "والساعة",
+          "صباحا",
+          "وصباحا",
+          "مساء",
+          "ومساء"
+         ]
+        }
+       ],
+       "model": "يَوْمَ السَّبْتِ أَذْهَبُ إِلَى الْمَقْهَى فِي السَّاعَةِ الْعَاشِرَةِ صَبَاحًا."
+      }
+     ]
     }
    ]
   },
@@ -1070,15 +1105,17 @@
        "why": "you, a group = تَـ + ـُونَ."
       },
       {
-       "q": "in their house",
+       "q": "Who do they know?",
        "options": [
-        "فِي الْبَيْتِهِمْ",
-        "فِي بَيْتٍ هُمْ",
-        "فِي بَيْتِكُمْ",
-        "فِي بَيْتِهِمْ"
+        "someone in the building",
+        "all our friends",
+        "everyone in the building",
+        "nobody in the building"
        ],
-       "answer": 3,
-       "why": "After -i, ـهُمْ becomes ـهِمْ, and there is no الْ."
+       "answer": 2,
+       "why": "كُلَّ النَّاسِ = all the people.",
+       "x": "يَعْرِفُونَ كُلَّ النَّاسِ فِي الْبِنَايَةِ.",
+       "tr": "yaʿrifūna kulla n-nāsi fī l-bināya."
       },
       {
        "q": "What does this mean?",
@@ -1393,6 +1430,68 @@
        "x": "أَصْدِقَاؤُنَا لَا يَعْرِفُونَ هٰذِهِ اللُّعْبَةَ",
        "why": "Subject first, so the verb is plural.",
        "tr": "aṣdiqāʾunā lā yaʿrifūna hādhihi l-luʿba"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you do together with your family or friends.",
+       "checks": [
+        {
+         "label": "we",
+         "type": "contains",
+         "any": [
+          "نحن",
+          "ونحن",
+          "نسكن",
+          "ونسكن",
+          "نعمل",
+          "ونعمل",
+          "نذهب",
+          "ونذهب",
+          "نأكل",
+          "ونأكل",
+          "نشرب",
+          "ونشرب",
+          "نلعب",
+          "ونلعب",
+          "نجلس",
+          "ونجلس",
+          "ندرس",
+          "وندرس",
+          "نخرج",
+          "ونخرج",
+          "نسافر",
+          "ونسافر",
+          "نزور",
+          "ونزور",
+          "نقرأ",
+          "ونقرأ",
+          "نتكلم",
+          "ونتكلم",
+          "نطبخ",
+          "ونطبخ"
+         ]
+        },
+        {
+         "label": "with whom",
+         "type": "contains",
+         "any": [
+          "معا",
+          "ومعا",
+          "مع",
+          "ومع",
+          "عائلتي",
+          "وعائلتي",
+          "أصدقائي",
+          "وأصدقائي"
+         ]
+        }
+       ],
+       "model": "نَأْكُلُ مَعًا كُلَّ مَسَاءٍ. يَوْمَ الْجُمُعَةِ نَخْرُجُ مَعَ الْأَصْدِقَاءِ."
       }
      ]
     }
@@ -1714,15 +1813,17 @@
        "why": "After لَنْ, ـُونَ becomes ـُوا."
       },
       {
-       "q": "You will not find the book. (to a woman)",
+       "q": "How will Dina travel?",
        "options": [
-        "لَنْ تَجِدِينَ الْكِتَابَ.",
-        "لَنْ تَجِدُوا الْكِتَابَ.",
-        "لَنْ تَجِدَ الْكِتَابَ.",
-        "لَنْ تَجِدِي الْكِتَابَ."
+        "by car",
+        "by taxi",
+        "on foot",
+        "by bus"
        ],
        "answer": 3,
-       "why": "To a woman, no ن after لَنْ."
+       "why": "حَافِلَة = bus.",
+       "x": "سَتُسَافِرُ دِينَا بِالْحَافِلَةِ.",
+       "tr": "sa-tusāfiru Dīnā bi-l-ḥāfila."
       },
       {
        "q": "What does this mean?",
@@ -1762,15 +1863,17 @@
        "tr": "hal yumkinuka an tazūranā ghadan?"
       },
       {
-       "q": "They want to go out.",
+       "q": "What does this mean?",
        "options": [
-        "يُرِيدُونَ أَنْ يَخْرُجُوا.",
-        "يُرِيدُونَ أَنْ يَخْرُجُونَ.",
-        "يُرِيدُونَ يَخْرُجُونَ.",
-        "يُرِيدُونَ لَنْ يَخْرُجُوا."
+        "I will be busy tomorrow.",
+        "I will not be busy tomorrow.",
+        "I am not busy today.",
+        "He will not be busy tomorrow."
        ],
-       "answer": 0,
-       "why": "After أَنْ, ـُونَ becomes ـُوا."
+       "answer": 1,
+       "why": "لَنْ = will not.",
+       "x": "لَنْ أَكُونَ مَشْغُولًا غَدًا.",
+       "tr": "lan akūna mashghūlan ghadan."
       }
      ]
     },
@@ -2091,6 +2194,875 @@
        "tr": "mumkin"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write one thing you will do tomorrow and one thing you will not do.",
+       "checks": [
+        {
+         "label": "will",
+         "type": "regex",
+         "pattern": "(^|[\\s.،])(و[َ]?)?س[َ]?[أا]|سوف|سَوْفَ|\\bsa-?[au]|\\bsawfa",
+         "flags": "i"
+        },
+        {
+         "label": "will not",
+         "type": "contains",
+         "any": [
+          "لن",
+          "ولن",
+          "lan"
+         ]
+        }
+       ],
+       "model": "غَدًا سَأَزُورُ صَدِيقَتِي. لَنْ أَذْهَبَ إِلَى الْعَمَلِ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-08-4",
+   "title": "Months and seasons",
+   "canDo": "Say the months, the seasons, the date and when your birthday is.",
+   "intro": "Here are the months, the seasons, the date and your birthday. There are two sets of month names in fuṣḥā: one for Egypt and many other countries, one for Jordan, Palestine, Syria, Lebanon and Iraq.",
+   "words": [
+    {
+     "x": "شَهْر",
+     "en": "month",
+     "tr": "shahr"
+    },
+    {
+     "x": "تَارِيخ",
+     "en": "date; history",
+     "tr": "tārīkh"
+    },
+    {
+     "x": "فَصْل",
+     "en": "season",
+     "tr": "faṣl"
+    },
+    {
+     "x": "الرَّبِيع",
+     "en": "spring",
+     "tr": "ar-rabīʿ"
+    },
+    {
+     "x": "الصَّيْف",
+     "en": "summer",
+     "tr": "aṣ-ṣayf"
+    },
+    {
+     "x": "الْخَرِيف",
+     "en": "autumn",
+     "tr": "al-kharīf"
+    },
+    {
+     "x": "الشِّتَاء",
+     "en": "winter",
+     "tr": "ash-shitāʾ"
+    },
+    {
+     "x": "يَنَايِر",
+     "en": "January",
+     "tr": "yanāyir"
+    },
+    {
+     "x": "مَارِس",
+     "en": "March",
+     "tr": "māris"
+    },
+    {
+     "x": "مَايُو",
+     "en": "May",
+     "tr": "māyū"
+    },
+    {
+     "x": "يُولْيُو",
+     "en": "July",
+     "tr": "yūlyū"
+    },
+    {
+     "x": "أُكْتُوبَر",
+     "en": "October",
+     "tr": "uktūbar"
+    },
+    {
+     "x": "دِيسَمْبِر",
+     "en": "December",
+     "tr": "dīsambir"
+    },
+    {
+     "x": "عِيد مِيلَاد",
+     "en": "birthday",
+     "tr": "ʿīd mīlād"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Months"
+    },
+    {
+     "t": "p",
+     "html": "Learn the names in the second column, and read the ones in the third, which you see in Amman and Beirut. Both are right everywhere."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Month",
+      "Arabic",
+      "In Jordan and Syria"
+     ],
+     "rows": [
+      [
+       "January",
+       "يَنَايِر",
+       "كَانُون الثَّانِي"
+      ],
+      [
+       "February",
+       "فِبْرَايِر",
+       "شُبَاط"
+      ],
+      [
+       "March",
+       "مَارِس",
+       "آذَار"
+      ],
+      [
+       "April",
+       "أَبْرِيل",
+       "نَيْسَان"
+      ],
+      [
+       "May",
+       "مَايُو",
+       "أَيَّار"
+      ],
+      [
+       "June",
+       "يُونْيُو",
+       "حَزِيرَان"
+      ],
+      [
+       "July",
+       "يُولْيُو",
+       "تَمُّوز"
+      ],
+      [
+       "August",
+       "أَغُسْطُس",
+       "آب"
+      ],
+      [
+       "September",
+       "سِبْتَمْبِر",
+       "أَيْلُول"
+      ],
+      [
+       "October",
+       "أُكْتُوبَر",
+       "تِشْرِين الْأَوَّل"
+      ],
+      [
+       "November",
+       "نُوفَمْبِر",
+       "تِشْرِين الثَّانِي"
+      ],
+      [
+       "December",
+       "دِيسَمْبِر",
+       "كَانُون الْأَوَّل"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "In May is <b>فِي مَايُو</b> (fī māyū) or <b>فِي شَهْرِ مَايُو</b> (fī shahri māyū), in the month of May. Month names never end in -n."
+    },
+    {
+     "t": "h",
+     "text": "Seasons"
+    },
+    {
+     "t": "p",
+     "html": "A season has الْ: <b>فِي الصَّيْفِ</b> (fī ṣ-ṣayf), in summer; <b>فِي الشِّتَاءِ</b> (fī sh-shitāʾ), in winter."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "سَأَزُورُ أُخْتِي فِي الصَّيْفِ.",
+       "en": "I will visit my sister in summer.",
+       "tr": "sa-azūru ukhtī fī ṣ-ṣayf."
+      },
+      {
+       "x": "الشِّتَاءُ بَارِدٌ فِي عَمَّانَ.",
+       "en": "Winter is cold in Amman.",
+       "tr": "ash-shitāʾu bāridun fī ʿAmmān."
+      },
+      {
+       "x": "أُحِبُّ الرَّبِيعَ.",
+       "en": "I like spring.",
+       "tr": "uḥibbu r-rabīʿ."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The date"
+    },
+    {
+     "t": "p",
+     "html": "Use the same words as for the hours, but without ة: <b>الْيَوْمُ هُوَ</b> + third + <b>مِنْ</b> + month. On the third is <b>فِي الثَّالِثِ</b>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "",
+      "Arabic",
+      "",
+      "Arabic"
+     ],
+     "rows": [
+      [
+       "1st",
+       "الْأَوَّل",
+       "6th",
+       "السَّادِس"
+      ],
+      [
+       "2nd",
+       "الثَّانِي",
+       "7th",
+       "السَّابِع"
+      ],
+      [
+       "3rd",
+       "الثَّالِث",
+       "8th",
+       "الثَّامِن"
+      ],
+      [
+       "4th",
+       "الرَّابِع",
+       "9th",
+       "التَّاسِع"
+      ],
+      [
+       "5th",
+       "الْخَامِس",
+       "10th",
+       "الْعَاشِر"
+      ],
+      [
+       "15th",
+       "الْخَامِسَ عَشَرَ",
+       "20th",
+       "الْعِشْرُونَ"
+      ]
+     ],
+     "targetCols": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "مَا تَارِيخُ الْيَوْمِ؟",
+       "en": "What is the date today?",
+       "tr": "mā tārīkhu l-yawm?"
+      },
+      {
+       "x": "الْيَوْمُ هُوَ الْخَامِسُ مِنْ مَايُو.",
+       "en": "Today is the fifth of May.",
+       "tr": "al-yawmu huwa l-khāmisu min māyū."
+      },
+      {
+       "x": "مَتَى عِيدُ مِيلَادِكِ؟",
+       "en": "When is your birthday? (to a woman)",
+       "tr": "matā ʿīdu mīlādiki?"
+      },
+      {
+       "x": "عِيدُ مِيلَادِي فِي الْعَاشِرِ مِنْ يُولْيُو.",
+       "en": "My birthday is on the tenth of July.",
+       "tr": "ʿīdu mīlādī fī l-ʿāshiri min yūlyū."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<i>الْخَامِسَةُ مِنْ مَايُو</i> is wrong. With ة it is an hour, five o'clock. The date is <b>الْخَامِسُ مِنْ مَايُو</b> (al-khāmisu min māyū)."
+    },
+    {
+     "t": "h",
+     "text": "Shāmī and maṣrī"
+    },
+    {
+     "t": "table",
+     "head": [
+      "English",
+      "fuṣḥā",
+      "shāmī",
+      "maṣrī"
+     ],
+     "rows": [
+      [
+       "What is the date today?",
+       "مَا تَارِيخُ الْيَوْمِ؟",
+       "شو التّاريخ اليَوْم؟",
+       "النَّهارْدَه كام في الشَّهْر؟"
+      ],
+      [
+       "In May",
+       "فِي مَايُو",
+       "بْأَيّار",
+       "في مايو"
+      ],
+      [
+       "In summer",
+       "فِي الصَّيْفِ",
+       "بِالصّيف",
+       "في الصّيف"
+      ]
+     ],
+     "targetCols": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "rules": [
+    "in May: فِي مَايُو or فِي شَهْرِ مَايُو",
+    "in summer: فِي الصَّيْفِ",
+    "What is the date?: مَا تَارِيخُ الْيَوْمِ؟",
+    "the fifth of May: الْخَامِسُ مِنْ مَايُو",
+    "my birthday: عِيدُ مِيلَادِي"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "When is the birthday?",
+       "options": [
+        "in May",
+        "in March",
+        "in January",
+        "in August"
+       ],
+       "answer": 1,
+       "why": "مَارِس = March.",
+       "x": "عِيدُ مِيلَادِي فِي شَهْرِ مَارِس.",
+       "tr": "ʿīdu mīlādī fī shahri māris."
+      },
+      {
+       "q": "When will Dina travel?",
+       "options": [
+        "in spring",
+        "in summer",
+        "in autumn",
+        "in winter"
+       ],
+       "answer": 2,
+       "why": "الْخَرِيف = autumn.",
+       "x": "سَتُسَافِرُ دِينَا فِي الْخَرِيفِ.",
+       "tr": "sa-tusāfiru Dīnā fī l-kharīf."
+      },
+      {
+       "q": "What is the date today?",
+       "options": [
+        "10 July",
+        "2 June",
+        "10 June",
+        "20 June"
+       ],
+       "answer": 2,
+       "why": "الْعَاشِر = tenth, يُونْيُو = June.",
+       "x": "الْيَوْمُ هُوَ الْعَاشِرُ مِنْ يُونْيُو.",
+       "tr": "al-yawmu huwa l-ʿāshiru min yūnyū."
+      },
+      {
+       "q": "What do they not do in winter?",
+       "options": [
+        "sit on the roof",
+        "work in the garden",
+        "go out together",
+        "sleep at home"
+       ],
+       "answer": 0,
+       "why": "يَجْلِسُونَ = they sit, السَّطْح = the roof.",
+       "x": "فِي الشِّتَاءِ لَا يَجْلِسُونَ عَلَى السَّطْحِ.",
+       "tr": "fī sh-shitāʾi lā yajlisūna ʿalā s-saṭḥ."
+      },
+      {
+       "q": "in summer",
+       "options": [
+        "فِي الصَّيْفِ",
+        "عَلَى الصَّيْفِ",
+        "مِنَ الصَّيْفِ",
+        "يَوْمَ الصَّيْفِ"
+       ],
+       "answer": 0,
+       "why": "In = فِي."
+      },
+      {
+       "q": "You want to know the date. What do you ask?",
+       "options": [
+        "كَمِ السَّاعَةُ؟",
+        "مَا تَارِيخُ الْيَوْمِ؟",
+        "بِكَمْ هٰذَا الْيَوْمُ؟",
+        "مَتَى عِيدُ مِيلَادِكَ؟"
+       ],
+       "answer": 1,
+       "why": "تَارِيخ = date."
+      },
+      {
+       "q": "the fifth of May",
+       "options": [
+        "الْخَامِسُ مِنْ مَايُو",
+        "الْخَامِسَةُ مِنْ مَايُو",
+        "خَمْسُونَ مَايُو",
+        "مَايُو الْخَامِسَةُ"
+       ],
+       "answer": 0,
+       "why": "The date has no ة."
+      },
+      {
+       "q": "In Amman, which month comes right after January?",
+       "options": [
+        "آذَار",
+        "أَيْلُول",
+        "شُبَاط",
+        "تَمُّوز"
+       ],
+       "answer": 2,
+       "why": "شُبَاط = February."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Type the missing word in Arabic letters. Vowel marks are optional.",
+     "items": [
+      {
+       "q": "فِي ___ نَذْهَبُ إِلَى الْبَحْرِ. (summer)",
+       "x": "الصَّيْفِ",
+       "alts": [
+        "aṣ-ṣayf",
+        "as-sayf",
+        "as-sayfi",
+        "al-sayf"
+       ],
+       "en": "In summer we go to the sea.",
+       "why": "summer = الصَّيْف.",
+       "tr": "fī ṣ-ṣayfi nadhhabu ilā l-baḥr."
+      },
+      {
+       "q": "___ بَارِدٌ هُنَا. (winter)",
+       "x": "الشِّتَاءُ",
+       "alts": [
+        "ash-shitāʾ",
+        "ash-shita",
+        "ash-shitau",
+        "al-shita"
+       ],
+       "en": "Winter is cold here.",
+       "why": "winter = الشِّتَاء.",
+       "tr": "ash-shitāʾu bāridun hunā."
+      },
+      {
+       "q": "مَا ___ الْيَوْمِ؟",
+       "x": "تَارِيخُ",
+       "alts": [
+        "tārīkh",
+        "tarikh",
+        "tarikhu"
+       ],
+       "en": "What is the date today?",
+       "why": "date = تَارِيخ.",
+       "tr": "mā tārīkhu l-yawm?"
+      },
+      {
+       "q": "الْيَوْمُ هُوَ ___ مِنْ أُكْتُوبَرَ. (third)",
+       "x": "الثَّالِثُ",
+       "alts": [
+        "ath-thālith",
+        "ath-thalith",
+        "ath-thalithu",
+        "al-thalith"
+       ],
+       "en": "Today is the third of October.",
+       "why": "The date has no ة.",
+       "tr": "al-yawmu huwa th-thālithu min uktūbar."
+      },
+      {
+       "q": "عِيدُ مِيلَادِهِ فِي ___ يَنَايِرَ. (month)",
+       "x": "شَهْرِ",
+       "alts": [
+        "shahr",
+        "shahri"
+       ],
+       "en": "His birthday is in the month of January.",
+       "why": "month = شَهْر.",
+       "tr": "ʿīdu mīlādihi fī shahri yanāyir."
+      },
+      {
+       "q": "___ جَمِيلٌ فِي هٰذِهِ الْمَدِينَةِ. (spring)",
+       "x": "الرَّبِيعُ",
+       "alts": [
+        "ar-rabīʿ",
+        "ar-rabi",
+        "ar-rabiu",
+        "al-rabi"
+       ],
+       "en": "Spring is beautiful in this city.",
+       "why": "spring = الرَّبِيع.",
+       "tr": "ar-rabīʿu jamīlun fī hādhihi l-madīna."
+      },
+      {
+       "q": "سَأُسَافِرُ فِي شَهْرِ ___. (July)",
+       "x": "يُولْيُو",
+       "alts": [
+        "تَمُّوز",
+        "تَمُّوزَ",
+        "yūlyū",
+        "yulyu",
+        "tammūz",
+        "tammuz",
+        "tammuza"
+       ],
+       "en": "I will travel in the month of July.",
+       "why": "يُولْيُو, or تَمُّوز in Jordan.",
+       "tr": "sa-usāfiru fī shahri yūlyū."
+      },
+      {
+       "q": "مَتَى عِيدُ ___؟ (her birthday)",
+       "x": "مِيلَادِهَا",
+       "alts": [
+        "mīlādihā",
+        "miladiha"
+       ],
+       "en": "When is her birthday?",
+       "why": "Her = ـهَا.",
+       "tr": "matā ʿīdu mīlādihā?"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Arabic",
+     "help": "Type Arabic letters. Vowel marks are optional.",
+     "items": [
+      {
+       "en": "in winter",
+       "x": "فِي الشِّتَاءِ",
+       "alts": [
+        "fī sh-shitāʾ",
+        "fi sh-shita",
+        "fi al-shita"
+       ],
+       "why": "In = فِي, and the season has الْ.",
+       "tr": "fī sh-shitāʾ"
+      },
+      {
+       "en": "I will travel in summer.",
+       "x": "سَأُسَافِرُ فِي الصَّيْفِ.",
+       "alts": [
+        "سَوْفَ أُسَافِرُ فِي الصَّيْفِ.",
+        "فِي الصَّيْفِ سَأُسَافِرُ.",
+        "فِي الصَّيْفِ سَوْفَ أُسَافِرُ.",
+        "sa-usāfiru fī ṣ-ṣayf",
+        "sa-usafiru fi s-sayf",
+        "sa-usafir fi s-sayf",
+        "sa-usafir fi al-sayf",
+        "sawfa usāfiru fī ṣ-ṣayf",
+        "sawfa usafiru fi s-sayf",
+        "sawf usafir fi s-sayf",
+        "sawf usafir fi al-sayf",
+        "fī ṣ-ṣayfi sa-usāfir",
+        "fi s-sayfi sa-usafir",
+        "fi s-sayf sa-usafir",
+        "fi al-sayf sa-usafir",
+        "fī ṣ-ṣayfi sawfa usāfir",
+        "fi s-sayfi sawfa usafir",
+        "fi s-sayf sawf usafir",
+        "fi al-sayf sawf usafir"
+       ],
+       "why": "I will travel = سَأُسَافِرُ.",
+       "tr": "sa-usāfiru fī ṣ-ṣayf."
+      },
+      {
+       "en": "What is the date today?",
+       "x": "مَا تَارِيخُ الْيَوْمِ؟",
+       "alts": [
+        "مَا هُوَ تَارِيخُ الْيَوْمِ؟",
+        "مَا التَّارِيخُ الْيَوْمَ؟",
+        "مَا هُوَ التَّارِيخُ الْيَوْمَ؟",
+        "كَمِ التَّارِيخُ الْيَوْمَ؟",
+        "mā tārīkhu l-yawm",
+        "ma tarikhu l-yawm",
+        "ma tarikh l-yawm",
+        "ma tarikh al-yawm",
+        "mā huwa tārīkhu l-yawm",
+        "ma huwa tarikhu l-yawm",
+        "ma huwa tarikh l-yawm",
+        "ma huwa tarikh al-yawm",
+        "mā t-tārīkhu l-yawm",
+        "ma t-tarikhu l-yawm",
+        "ma t-tarikh l-yawm",
+        "ma al-tarikh al-yawm",
+        "mā huwa t-tārīkhu l-yawm",
+        "ma huwa t-tarikhu l-yawm",
+        "ma huwa t-tarikh l-yawm",
+        "ma huwa al-tarikh al-yawm",
+        "kami t-tārīkhu l-yawm",
+        "kami t-tarikhu l-yawm",
+        "kam t-tarikh l-yawm",
+        "kam al-tarikh al-yawm"
+       ],
+       "why": "date = تَارِيخ.",
+       "tr": "mā tārīkhu l-yawm?"
+      },
+      {
+       "en": "My birthday is in April.",
+       "x": "عِيدُ مِيلَادِي فِي أَبْرِيلَ.",
+       "alts": [
+        "عِيدُ مِيلَادِي فِي شَهْرِ أَبْرِيلَ.",
+        "عِيدُ مِيلَادِي فِي نَيْسَانَ.",
+        "عِيدُ مِيلَادِي فِي شَهْرِ نَيْسَانَ.",
+        "ʿīdu mīlādī fī abrīl",
+        "idu miladi fi abril",
+        "ʿīdu mīlādī fī shahri abrīl",
+        "idu miladi fi shahri abril",
+        "idu miladi fi shahr abril",
+        "ʿīdu mīlādī fī naysān",
+        "idu miladi fi naysan",
+        "ʿīdu mīlādī fī shahri naysān",
+        "idu miladi fi shahri naysan",
+        "idu miladi fi shahr naysan"
+       ],
+       "why": "my birthday = عِيدُ مِيلَادِي.",
+       "tr": "ʿīdu mīlādī fī abrīl."
+      },
+      {
+       "en": "Today is the second of March.",
+       "x": "الْيَوْمُ هُوَ الثَّانِي مِنْ مَارِس.",
+       "alts": [
+        "الْيَوْمُ الثَّانِي مِنْ مَارِس.",
+        "الْيَوْمَ هُوَ الثَّانِي مِنْ مَارِس.",
+        "الْيَوْمُ هُوَ الثَّانِي مِنْ آذَارَ.",
+        "الْيَوْمُ الثَّانِي مِنْ آذَارَ.",
+        "الْيَوْمُ هُوَ الثَّانِي مِنْ شَهْرِ مَارِس.",
+        "الْيَوْمُ هُوَ الثَّانِي مِنْ شَهْرِ آذَارَ.",
+        "al-yawmu huwa th-thānī min māris",
+        "al-yawmu huwa th-thani min maris",
+        "al-yawm huwa th-thani min maris",
+        "al-yawm huwa al-thani min maris",
+        "al-yawmu th-thānī min māris",
+        "al-yawmu th-thani min maris",
+        "al-yawm th-thani min maris",
+        "al-yawm al-thani min maris",
+        "al-yawma huwa th-thānī min māris",
+        "al-yawma huwa th-thani min maris",
+        "al-yawmu huwa th-thānī min ādhār",
+        "al-yawmu huwa th-thani min adhar",
+        "al-yawm huwa th-thani min adhar",
+        "al-yawm huwa al-thani min adhar",
+        "al-yawmu th-thānī min ādhār",
+        "al-yawmu th-thani min adhar",
+        "al-yawm th-thani min adhar",
+        "al-yawm al-thani min adhar",
+        "al-yawmu huwa th-thānī min shahri māris",
+        "al-yawmu huwa th-thani min shahri maris",
+        "al-yawm huwa th-thani min shahr maris",
+        "al-yawm huwa al-thani min shahr maris",
+        "al-yawmu huwa th-thānī min shahri ādhār",
+        "al-yawmu huwa th-thani min shahri adhar",
+        "al-yawm huwa th-thani min shahr adhar",
+        "al-yawm huwa al-thani min shahr adhar"
+       ],
+       "why": "second = الثَّانِي, with no ة.",
+       "tr": "al-yawmu huwa th-thānī min māris."
+      },
+      {
+       "en": "I like autumn.",
+       "x": "أُحِبُّ الْخَرِيفَ.",
+       "alts": [
+        "أَنَا أُحِبُّ الْخَرِيفَ.",
+        "أُحِبُّ فَصْلَ الْخَرِيفِ.",
+        "uḥibbu l-kharīf",
+        "uhibbu l-kharif",
+        "uhibb l-kharif",
+        "uhibb al-kharif",
+        "anā uḥibbu l-kharīf",
+        "ana uhibbu l-kharif",
+        "ana uhibb l-kharif",
+        "ana uhibb al-kharif",
+        "uḥibbu faṣla l-kharīf",
+        "uhibbu fasla l-kharif",
+        "uhibb fasl l-kharif",
+        "uhibb fasl al-kharif"
+       ],
+       "why": "autumn = الْخَرِيف.",
+       "tr": "uḥibbu l-kharīf."
+      },
+      {
+       "en": "When is your birthday? (to a man)",
+       "x": "مَتَى عِيدُ مِيلَادِكَ؟",
+       "alts": [
+        "مَتَى يَكُونُ عِيدُ مِيلَادِكَ؟",
+        "مَتَى سَيَكُونُ عِيدُ مِيلَادِكَ؟",
+        "matā ʿīdu mīlādika",
+        "mata idu miladika",
+        "matā yakūnu ʿīdu mīlādika",
+        "mata yakunu idu miladika",
+        "mata yakun idu miladika",
+        "matā sa-yakūnu ʿīdu mīlādika",
+        "mata sa-yakunu idu miladika",
+        "mata sa-yakun idu miladika"
+       ],
+       "why": "your, to a man = ـكَ.",
+       "tr": "matā ʿīdu mīlādika?"
+      },
+      {
+       "en": "We will visit them in December.",
+       "x": "سَنَزُورُهُمْ فِي دِيسَمْبِر.",
+       "alts": [
+        "سَوْفَ نَزُورُهُمْ فِي دِيسَمْبِر.",
+        "فِي دِيسَمْبِر سَنَزُورُهُمْ.",
+        "سَنَزُورُهُمْ فِي شَهْرِ دِيسَمْبِر.",
+        "سَنَزُورُهُمْ فِي كَانُونِ الْأَوَّلِ.",
+        "سَنَزُورُهُمْ فِي شَهْرِ كَانُونِ الْأَوَّلِ.",
+        "sa-nazūruhum fī dīsambir",
+        "sa-nazuruhum fi disambir",
+        "sawfa nazūruhum fī dīsambir",
+        "sawfa nazuruhum fi disambir",
+        "sawf nazuruhum fi disambir",
+        "fī dīsambir sa-nazūruhum",
+        "fi disambir sa-nazuruhum",
+        "sa-nazūruhum fī shahri dīsambir",
+        "sa-nazuruhum fi shahri disambir",
+        "sa-nazuruhum fi shahr disambir",
+        "sa-nazūruhum fī kānūni l-awwal",
+        "sa-nazuruhum fi kanuni l-awwal",
+        "sa-nazuruhum fi kanun l-awwal",
+        "sa-nazuruhum fi kanun al-awwal",
+        "sa-nazūruhum fī shahri kānūni l-awwal",
+        "sa-nazuruhum fi shahri kanuni l-awwal",
+        "sa-nazuruhum fi shahr kanun l-awwal",
+        "sa-nazuruhum fi shahr kanun al-awwal"
+       ],
+       "why": "We will visit them = سَنَزُورُهُمْ.",
+       "tr": "sa-nazūruhum fī dīsambir."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "Months and seasons",
+     "items": [
+      {
+       "x": "فِبْرَايِر",
+       "en": "February",
+       "tr": "fibrāyir"
+      },
+      {
+       "x": "أَغُسْطُس",
+       "en": "August",
+       "tr": "aghusṭus"
+      },
+      {
+       "x": "نُوفَمْبِر",
+       "en": "November",
+       "tr": "nūfambir"
+      },
+      {
+       "x": "أَيَّار",
+       "en": "May (in Jordan)",
+       "tr": "ayyār"
+      },
+      {
+       "x": "أَيْلُول",
+       "en": "September (in Jordan)",
+       "tr": "aylūl"
+      },
+      {
+       "x": "الرَّبِيع",
+       "en": "spring",
+       "tr": "ar-rabīʿ"
+      },
+      {
+       "x": "الْخَرِيف",
+       "en": "autumn",
+       "tr": "al-kharīf"
+      },
+      {
+       "x": "فَصْل",
+       "en": "season",
+       "tr": "faṣl"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write when your birthday is, which season you like, and one thing you will do in it.",
+       "checks": [
+        {
+         "label": "your birthday",
+         "type": "contains",
+         "any": [
+          "عيد ميلادي",
+          "وعيد ميلادي",
+          "ʿīdu mīlādī",
+          "idu miladi",
+          "id miladi"
+         ]
+        },
+        {
+         "label": "the season",
+         "type": "contains",
+         "any": [
+          "الصيف",
+          "والصيف",
+          "الشتاء",
+          "والشتاء",
+          "الربيع",
+          "والربيع",
+          "الخريف",
+          "والخريف",
+          "as-sayf",
+          "ash-shita",
+          "ar-rabi",
+          "al-kharif"
+         ]
+        },
+        {
+         "label": "I will",
+         "type": "regex",
+         "pattern": "(^|[\\s.،])(و[َ]?)?س[َ]?[أا]|سوف|سَوْفَ|\\bsa-?[au]|\\bsawfa",
+         "flags": "i"
+        }
+       ],
+       "model": "عِيدُ مِيلَادِي فِي شَهْرِ مَايُو. أُحِبُّ الصَّيْفَ. سَأُسَافِرُ فِي الصَّيْفِ إِلَى الْبَحْرِ."
+      }
+     ]
     }
    ]
   }
@@ -2231,27 +3203,33 @@
    "gloss": [
     {
      "x": "خَرَائِط",
-     "en": "maps"
+     "en": "maps",
+     "tr": "kharāʾiṭ"
     },
     {
      "x": "أَقْلَام",
-     "en": "pens, pencils"
+     "en": "pens, pencils",
+     "tr": "aqlām"
     },
     {
      "x": "ظَهْر",
-     "en": "back"
+     "en": "back",
+     "tr": "ẓahr"
     },
     {
      "x": "إِنْ شَاءَ اللّٰهُ",
-     "en": "God willing, I hope"
+     "en": "God willing, I hope",
+     "tr": "in shāʾa llāh"
     },
     {
      "x": "دَال",
-     "en": "dāl, the letter د"
+     "en": "dāl, the letter د",
+     "tr": "dāl"
     },
     {
      "x": "أَخِير",
-     "en": "last, final"
+     "en": "last, final",
+     "tr": "akhīr"
     }
    ],
    "questions": [
@@ -2356,7 +3334,8 @@
    "gloss": [
     {
      "x": "إِلَى",
-     "en": "to; until"
+     "en": "to; until",
+     "tr": "ilā"
     }
    ],
    "questions": [
@@ -2457,7 +3436,8 @@
    "gloss": [
     {
      "x": "إِلَى",
-     "en": "to; until"
+     "en": "to; until",
+     "tr": "ilā"
     }
    ],
    "questions": [
@@ -2845,7 +3825,8 @@
        "any": [
         "بخير",
         "bi-khayr",
-        "bi-khayrin"
+        "bi-khayrin",
+        "وبخير"
        ]
       },
       {
@@ -2859,7 +3840,9 @@
         "mashghulun",
         "mashghūlun",
         "mashghūlan",
-        "mashghulan"
+        "mashghulan",
+        "ومشغول",
+        "ومشغولا"
        ]
       },
       {
@@ -2870,7 +3853,8 @@
         "as-sabt",
         "s-sabt",
         "as-sabti",
-        "s-sabti"
+        "s-sabti",
+        "والسبت"
        ]
       }
      ]
@@ -2919,7 +3903,8 @@
         "al-maktabati",
         "l-maktabati",
         "al-maktabatu",
-        "l-maktabatu"
+        "l-maktabatu",
+        "والمكتبة"
        ]
       },
       {
@@ -2936,7 +3921,9 @@
         "ma'aki",
         "maʿan",
         "maan",
-        "ma'an"
+        "ma'an",
+        "ومعك",
+        "ومعا"
        ]
       }
      ]
@@ -2975,7 +3962,8 @@
         "al-ithnayni",
         "l-ithnayni",
         "al-ithnayn",
-        "l-ithnayn"
+        "l-ithnayn",
+        "والاثنين"
        ]
       },
       {
@@ -2994,7 +3982,8 @@
         "al-khamisati",
         "l-khamisati",
         "al-khāmisati",
-        "l-khāmisati"
+        "l-khāmisati",
+        "والخامسة"
        ]
       }
      ]
@@ -3032,7 +4021,8 @@
         "طبعا",
         "ṭabʿan",
         "taban",
-        "tab'an"
+        "tab'an",
+        "وطبعا"
        ]
       },
       {
@@ -3045,7 +4035,8 @@
         "sa-akun",
         "sa-akunu",
         "saakun",
-        "saakunu"
+        "saakunu",
+        "وسأكون"
        ]
       },
       {
@@ -3077,7 +4068,8 @@
         "as-sadisati",
         "s-sadisati",
         "as-sādisati",
-        "s-sādisati"
+        "s-sādisati",
+        "والسادسة"
        ]
       }
      ]
@@ -3182,7 +4174,7 @@
     },
     {
      "role": "ask",
-     "en": "Ask a man whether he will visit you on Saturday.",
+     "en": "Ask a man whether he will visit you and your family on Saturday.",
      "hints": [
       "هَلْ ...",
       "سَتَزُورُنَا"
@@ -3318,7 +4310,14 @@
       "as-sabt",
       "s-sabt",
       "as-sabti",
-      "s-sabti"
+      "s-sabti",
+      "والأحد",
+      "والاثنين",
+      "والثلاثاء",
+      "والأربعاء",
+      "والخميس",
+      "والجمعة",
+      "والسبت"
      ]
     },
     {
@@ -3356,7 +4355,7 @@
     {
      "label": "A sentence with will (سَ or سَوْفَ)",
      "type": "regex",
-     "pattern": "(^|\\s)(وَ?)?س[َُِ]?(?!ي[َّ]*ار|ي[َِّ]*د[َ]?[ةت]|ن[َ]?(ة|وات)|ت[َّ]*ة)([أنتي]|وْ?ف)|(^|\\s)(wa[ -])?(sa-?[anty]|sawfa\\s)",
+     "pattern": "(^|\\s)(وَ?)?س[َُِ]?(?!ي[َّ]*ار|ي[َِّ]*د[َ]?[ةت]|ن[َ]?(ة|وات)|ت[َّ]*ة)(ا(?!م|ع|ل[تع]|ف[رة]|ك[نت]|ر[ةه]|ئ|خن|ب)|[أنتي]|وْ?ف)|(^|\\s)(wa[ -])?(sa-?[anty]|sawfa\\s)",
      "flags": ""
     },
     {
@@ -3412,7 +4411,17 @@
       "as-salamu",
       "s-salamu",
       "as-salāmu",
-      "s-salāmu"
+      "s-salāmu",
+      "عَلَيْكُمْ",
+      "وَعَلَيْكُمْ",
+      "ʿalaykum",
+      "alaykum",
+      "أَهْلًا",
+      "وَأَهْلًا",
+      "مَرْحَبًا",
+      "وَمَرْحَبًا",
+      "والخير",
+      "والسلام"
      ]
     },
     {
@@ -3532,7 +4541,15 @@
       "s-sabt",
       "as-sabti",
       "s-sabti",
-      "ghadan"
+      "ghadan",
+      "والأحد",
+      "والاثنين",
+      "والثلاثاء",
+      "والأربعاء",
+      "والخميس",
+      "والجمعة",
+      "والسبت",
+      "وغدا"
      ]
     }
    ],
@@ -3834,6 +4851,75 @@
    "why": "Maybe comes first.",
    "tr": "rubbamā sa-taṣilu bi-l-ḥāfila",
    "lesson": "a1-08-3"
+  },
+  {
+   "kind": "choose",
+   "q": "What is the date?",
+   "options": [
+    "7 January",
+    "9 January",
+    "7 June",
+    "17 January"
+   ],
+   "answer": 0,
+   "why": "السَّابِع = seventh, يَنَايِر = January.",
+   "x": "الْيَوْمُ هُوَ السَّابِعُ مِنْ يَنَايِر.",
+   "tr": "al-yawmu huwa s-sābiʿu min yanāyir.",
+   "lesson": "a1-08-4"
+  },
+  {
+   "kind": "gap",
+   "q": "الْيَوْمُ هُوَ ___ مِنْ دِيسَمْبِر. (fourth)",
+   "x": "الرَّابِعُ",
+   "alts": [
+    "ar-rābiʿ",
+    "ar-rabi",
+    "ar-rabiu",
+    "al-rabi"
+   ],
+   "en": "Today is the fourth of December.",
+   "why": "The date has no ة.",
+   "tr": "al-yawmu huwa r-rābiʿu min dīsambir.",
+   "lesson": "a1-08-4"
+  },
+  {
+   "kind": "type",
+   "en": "In autumn we sit in the garden.",
+   "x": "فِي الْخَرِيفِ نَجْلِسُ فِي الْحَدِيقَةِ.",
+   "alts": [
+    "نَجْلِسُ فِي الْحَدِيقَةِ فِي الْخَرِيفِ.",
+    "نَحْنُ نَجْلِسُ فِي الْحَدِيقَةِ فِي الْخَرِيفِ.",
+    "فِي الْخَرِيفِ نَحْنُ نَجْلِسُ فِي الْحَدِيقَةِ.",
+    "fī l-kharīfi najlisu fī l-ḥadīqa",
+    "fi l-kharifi najlisu fi l-hadiqa",
+    "fi l-kharif najlis fi l-hadiqa",
+    "fi al-kharif najlis fi al-hadiqa",
+    "najlisu fī l-ḥadīqati fī l-kharīf",
+    "najlisu fi l-hadiqati fi l-kharif",
+    "najlis fi l-hadiqa fi l-kharif",
+    "najlis fi al-hadiqa fi al-kharif",
+    "naḥnu najlisu fī l-ḥadīqati fī l-kharīf",
+    "nahnu najlisu fi l-hadiqati fi l-kharif",
+    "nahn najlis fi l-hadiqa fi l-kharif",
+    "nahn najlis fi al-hadiqa fi al-kharif",
+    "fī l-kharīfi naḥnu najlisu fī l-ḥadīqa",
+    "fi l-kharifi nahnu najlisu fi l-hadiqa",
+    "fi l-kharif nahn najlis fi l-hadiqa",
+    "fi al-kharif nahn najlis fi al-hadiqa"
+   ],
+   "why": "In autumn = فِي الْخَرِيفِ.",
+   "tr": "fī l-kharīfi najlisu fī l-ḥadīqa.",
+   "lesson": "a1-08-4"
+  },
+  {
+   "kind": "order",
+   "en": "I will visit you in the month of May (to a man)",
+   "x": "سَأَزُورُكَ فِي شَهْرِ مَايُو",
+   "alts": [
+    "فِي شَهْرِ مَايُو سَأَزُورُكَ"
+   ],
+   "tr": "sa-azūruka fī shahri māyū",
+   "lesson": "a1-08-4"
   }
  ]
 }

@@ -224,7 +224,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Le, la, les or lui, leur?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Je ___ connais. (her)",
@@ -271,37 +271,37 @@
        "why": "Aider has no à, so le, l' before a vowel."
       },
       {
-       "q": "Tu ___ réponds ? (to me)",
+       "q": "Who makes the call?",
+       "x": "Elle me téléphone tous les dimanches.",
        "options": [
-        "me",
-        "moi",
-        "m'",
-        "mes"
-       ],
-       "answer": 0,
-       "why": "To me = me, before the verb."
-      },
-      {
-       "q": "Il ___ dit merci. (to us)",
-       "options": [
-        "vous",
-        "leur",
-        "nous",
-        "lui"
+        "I do",
+        "both of us",
+        "she does"
        ],
        "answer": 2,
-       "why": "To us = nous."
+       "why": "elle me téléphone = she phones me."
       },
       {
-       "q": "Je ne ___ téléphone pas. (to him)",
+       "q": "Who has the packet now?",
+       "x": "Nina leur a donné un paquet.",
        "options": [
-        "le",
-        "lui",
-        "la",
-        "leur"
+        "they do",
+        "Nina does",
+        "I do"
+       ],
+       "answer": 0,
+       "why": "leur = to them."
+      },
+      {
+       "q": "What is true?",
+       "x": "Elle ne lui a pas répondu.",
+       "options": [
+        "He didn't answer her.",
+        "She didn't answer him.",
+        "She didn't phone him."
        ],
        "answer": 1,
-       "why": "Téléphoner à, so lui."
+       "why": "lui = to him, to her."
       },
       {
        "q": "Nina ___ regarde. (at them)",
@@ -460,6 +460,9 @@
         "me",
         "téléphoner",
         "demain"
+       ],
+       "alts": [
+        "Demain il va me téléphoner."
        ]
       },
       {
@@ -471,6 +474,9 @@
         "écrivons",
         "ce",
         "soir"
+       ],
+       "alts": [
+        "Ce soir nous vous écrivons."
        ]
       },
       {
@@ -495,6 +501,30 @@
         "ton",
         "adresse"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Who do you phone or write to? Say when, and what you tell or ask them.",
+       "checks": [
+        {
+         "label": "Phone, write or talk",
+         "type": "regex",
+         "pattern": "t[ée]l[ée]phone|[ée]cris|parle|demande|\\bdis\\b",
+         "flags": "i"
+        },
+        {
+         "label": "lui, leur or me",
+         "type": "regex",
+         "pattern": "\\b(lui|leur|me)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Je téléphone à ma mère le dimanche. Je lui parle de mon travail. Mes amis ? Je leur écris souvent."
       }
      ]
     }
@@ -706,7 +736,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "La carte ___ arrive est de Dole.",
@@ -753,26 +783,26 @@
        "why": "while = pendant que."
       },
       {
-       "q": "___ elle arrive, il sourit.",
+       "q": "Why do they stay at home?",
+       "x": "Il pleut, donc ils restent à la maison.",
        "options": [
-        "Quand",
-        "Qui",
-        "Donc",
-        "Pendant"
+        "They are tired.",
+        "It is late.",
+        "It is raining."
        ],
-       "answer": 0,
-       "why": "quand = when."
+       "answer": 2,
+       "why": "donc = so."
       },
       {
-       "q": "C'est Lucien ___ a répondu.",
+       "q": "What is he doing?",
+       "x": "Elle lit pendant qu'il dort.",
        "options": [
-        "quand",
-        "qui",
-        "parce que",
-        "donc"
+        "reading",
+        "talking",
+        "sleeping"
        ],
-       "answer": 1,
-       "why": "c'est ... qui = it's ... who."
+       "answer": 2,
+       "why": "pendant que = while; il dort = he is sleeping."
       },
       {
        "q": "C'est moi qui ___ en retard.",
@@ -786,15 +816,15 @@
        "why": "The verb agrees with moi: je suis."
       },
       {
-       "q": "Elle est partie, ___ il a fermé la porte. (then)",
+       "q": "Who is smiling?",
+       "x": "La dame qui sourit connaît mon père.",
        "options": [
-        "qui",
-        "parce que",
-        "donc",
-        "puis"
+        "my father",
+        "both",
+        "the lady"
        ],
-       "answer": 3,
-       "why": "puis = then."
+       "answer": 2,
+       "why": "qui sourit = who is smiling."
       }
      ]
     },
@@ -983,6 +1013,9 @@
         "je",
         "reste",
         "ici"
+       ],
+       "alts": [
+        "Je reste ici quand il pleut."
        ]
       },
       {
@@ -1007,7 +1040,39 @@
         "pendant",
         "qu'il",
         "écoute"
+       ],
+       "alts": [
+        "Pendant qu'il écoute, elle lit."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell something that happened to you. Put it in order and say why.",
+       "checks": [
+        {
+         "label": "At least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "In order",
+         "type": "regex",
+         "pattern": "d['’]abord|puis|ensuite|enfin|soudain|alors|tout [àa] coup",
+         "flags": "i"
+        },
+        {
+         "label": "Joined",
+         "type": "regex",
+         "pattern": "parce qu|donc|quand|pendant qu|\\bqui\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Samedi, j'ai oublié ma clé. D'abord, j'ai téléphoné à ma voisine, puis j'ai attendu devant la porte. Elle est rentrée tard parce que le tram est parti sans elle."
       }
      ]
     }
@@ -1216,7 +1281,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Sound and spelling",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Where do you make a liaison?",
@@ -1252,15 +1317,15 @@
        "why": "Le héros. The others take l'."
       },
       {
-       "q": "Where do you make a liaison?",
+       "q": "Where are the men?",
+       "x": "Les hommes sont au bord de l'eau.",
        "options": [
-        "très bon",
-        "et utile",
-        "un chat utile",
-        "très utile"
+        "by the water",
+        "in the water",
+        "on the bridge"
        ],
-       "answer": 3,
-       "why": "Utile begins with a vowel, so you hear the s of très."
+       "answer": 0,
+       "why": "au bord de = on the edge of."
       },
       {
        "q": "Théo et Nina sont ___ en retard.",
@@ -1285,26 +1350,26 @@
        "why": "Voix is feminine and plural."
       },
       {
-       "q": "Elle ___ dit la vérité. (to Lucien)",
+       "q": "What happens in the end?",
+       "x": "À la fin, le héros est mort.",
        "options": [
-        "le",
-        "lui",
-        "la",
-        "leur"
+        "The hero is dead.",
+        "The hero is angry.",
+        "The hero is alone."
        ],
-       "answer": 1,
-       "why": "Dire à, so lui."
+       "answer": 0,
+       "why": "mort = dead."
       },
       {
-       "q": "Théo ne ___ comprend pas. (Nina)",
+       "q": "What is the sentence like?",
+       "x": "Cette phrase n'est pas utile.",
        "options": [
-        "lui",
-        "leur",
-        "le",
-        "la"
+        "It isn't long.",
+        "It isn't true.",
+        "It isn't useful."
        ],
-       "answer": 3,
-       "why": "Comprendre has no à, so la."
+       "answer": 2,
+       "why": "utile = useful."
       }
      ]
     },
@@ -1481,6 +1546,9 @@
         "pendant",
         "une",
         "heure"
+       ],
+       "alts": [
+        "Pendant une heure ils se sont parlé."
        ]
       },
       {
@@ -1507,6 +1575,35 @@
         "très",
         "utiles"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write four sentences about a trip you made. Read them aloud and check every ending.",
+       "checks": [
+        {
+         "label": "At least four sentences",
+         "type": "minSentences",
+         "n": 4
+        },
+        {
+         "label": "A verb with être",
+         "type": "regex",
+         "pattern": "\\b(suis|est|sommes|sont|[êe]tes) \\S+",
+         "flags": "i"
+        },
+        {
+         "label": "A verb with avoir",
+         "type": "regex",
+         "pattern": "\\b(j['’]ai|avons|ont|a)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "L'été dernier, je suis allée au bord de la mer. Ma sœur est venue avec moi. Nous sommes restées une semaine. Nous avons vu des villes très belles."
       }
      ]
     }
@@ -1608,7 +1705,7 @@
      },
      {
       "x": "Alors, il y a trois horlogers dans cette maison !",
-      "en": "Then there are three clockmakers in this house!",
+      "en": "Then there are three watchmakers in this house!",
       "s": "Jeanne"
      },
      {
@@ -1628,7 +1725,7 @@
     },
     {
      "x": "l'horloger",
-     "en": "the clockmaker"
+     "en": "the watchmaker"
     },
     {
      "x": "elle la retourne",
@@ -1888,7 +1985,10 @@
    "lines": [
     {
      "x": "Les amis de Lucien sont arrivés ensemble.",
-     "en": "Lucien's friends arrived together."
+     "en": "Lucien's friends arrived together.",
+     "alts": [
+      "Les amies de Lucien sont arrivées ensemble."
+     ]
     },
     {
      "x": "Jeanne est descendue de son vélo.",
@@ -1904,7 +2004,12 @@
     },
     {
      "x": "Ses clés sont là, sur la table.",
-     "en": "Her keys are there, on the table."
+     "en": "Her keys are there, on the table.",
+     "alts": [
+      "Ces clés sont là, sur la table.",
+      "Ses clefs sont là, sur la table.",
+      "Ces clefs sont là, sur la table."
+     ]
     },
     {
      "x": "Lucien et Jeanne se sont parlé longtemps.",
@@ -1920,11 +2025,17 @@
     },
     {
      "x": "Quel bruit dans l'escalier !",
-     "en": "What a noise on the stairs!"
+     "en": "What a noise on the stairs!",
+     "alts": [
+      "Quels bruits dans l'escalier !"
+     ]
     },
     {
      "x": "On n'a pas de problème, c'est tout.",
-     "en": "We have no problem, that is all."
+     "en": "We have no problem, that is all.",
+     "alts": [
+      "On n'a pas de problèmes, c'est tout."
+     ]
     },
     {
      "x": "Jeanne ne dit rien et elle sourit.",
@@ -2144,7 +2255,7 @@
    "prompts": [
     {
      "x": "Tu es contente de ton travail ?",
-     "en": "Are you happy with your job?",
+     "en": "Are you happy with your job? (to a woman)",
      "hints": [
       "Oui, parce que ...",
       "Pas toujours, parce que ..."
@@ -2206,7 +2317,7 @@
     },
     {
      "role": "ask",
-     "en": "Say that it is raining, so you are taking the tram.",
+     "en": "Say that it is raining, so you and a friend are taking the tram.",
      "hints": [
       "Il pleut, donc ...",
       "Nous prenons ..."
@@ -2220,7 +2331,7 @@
     },
     {
      "role": "ask",
-     "en": "Say that first you eat, then you go out.",
+     "en": "Say that first you and a friend eat, then you go out.",
      "hints": [
       "D'abord ...",
       "Puis ..."
@@ -2326,7 +2437,7 @@
  ],
  "test": [
   {
-   "q": "Je ___ parle. (to Jeanne)",
+   "q": "Théo ___ téléphone. (to Nina)",
    "options": [
     "lui",
     "la",
@@ -2334,12 +2445,12 @@
     "leur"
    ],
    "answer": 0,
-   "why": "Parler à: lui.",
+   "why": "Téléphoner à: lui.",
    "kind": "choose",
    "lesson": "a1-12-l1"
   },
   {
-   "q": "Nina ___ écrit. (to Samia and Théo)",
+   "q": "Jeanne ___ écrit. (to Nina and Théo)",
    "options": [
     "lui",
     "les",
@@ -2365,7 +2476,7 @@
    "lesson": "a1-12-l1"
   },
   {
-   "q": "Nina lit ___ Lucien écoute. (while)",
+   "q": "Samia travaille ___ Théo dort. (while)",
    "options": [
     "pendant",
     "parce que",
@@ -2430,9 +2541,9 @@
    "lesson": "a1-12-l2"
   },
   {
-   "q": "Je ___ donne le paquet. (to him)",
+   "q": "Je ___ donne la lettre. (to him)",
    "x": "lui",
-   "en": "I give him the packet.",
+   "en": "I give him the letter.",
    "why": "Donner à: lui.",
    "kind": "gap",
    "lesson": "a1-12-l1"
@@ -2465,9 +2576,9 @@
    "lesson": "a1-12-l1"
   },
   {
-   "en": "I am speaking to him.",
-   "x": "Je lui parle.",
-   "why": "To him = lui.",
+   "en": "I am speaking to them.",
+   "x": "Je leur parle.",
+   "why": "To them: leur, before the verb.",
    "kind": "type",
    "lesson": "a1-12-l1"
   },

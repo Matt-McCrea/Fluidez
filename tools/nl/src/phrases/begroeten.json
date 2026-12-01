@@ -2,6 +2,11 @@
  {
   "nl": "Hallo!",
   "en": "Hello!",
+  "alt": [
+   "Hoi!",
+   "Dag!",
+   "Goedendag!"
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -11,7 +16,9 @@
   "en": "Hi!",
   "alt": [
    "Hai!",
-   "Hé!"
+   "Hé!",
+   "Hallo!",
+   "Dag!"
   ],
   "th": "begroeten",
   "b": "A1",
@@ -22,7 +29,9 @@
   "nl": "Goedemorgen.",
   "en": "Good morning.",
   "alt": [
-   "Morgen!"
+   "Morgen!",
+   "Goeiemorgen.",
+   "Goede morgen."
   ],
   "th": "begroeten",
   "b": "A1",
@@ -31,6 +40,10 @@
  {
   "nl": "Goedemiddag.",
   "en": "Good afternoon.",
+  "alt": [
+   "Goeiemiddag.",
+   "Goede middag."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -38,6 +51,11 @@
  {
   "nl": "Goedenavond.",
   "en": "Good evening.",
+  "alt": [
+   "Goede avond.",
+   "Goeienavond.",
+   "Goeieavond."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -45,6 +63,11 @@
  {
   "nl": "Goedenacht.",
   "en": "Good night.",
+  "alt": [
+   "Goede nacht.",
+   "Welterusten.",
+   "Slaap lekker."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 2
@@ -62,7 +85,12 @@
   "en": "How are you?",
   "alt": [
    "Hoe gaat het met je?",
-   "Hoe is het?"
+   "Hoe is het?",
+   "Hoe gaat het met jou?",
+   "Hoe gaat het ermee?",
+   "Hoe is het met je?",
+   "Hoe is het met jou?",
+   "Alles goed?"
   ],
   "th": "begroeten",
   "b": "A1",
@@ -71,18 +99,26 @@
  },
  {
   "nl": "Hoe gaat het met u?",
-  "en": "How are you?",
+  "en": "How are you? (polite)",
+  "alt": [
+   "Hoe is het met u?",
+   "Hoe maakt u het?"
+  ],
   "th": "begroeten",
   "b": "A1",
-  "t": 1,
-  "n": "Polite form with u."
+  "t": 1
  },
  {
   "nl": "Goed, dank je.",
   "en": "Fine, thanks.",
   "alt": [
    "Goed, dank je wel.",
-   "Prima, dank je."
+   "Prima, dank je.",
+   "Goed, bedankt.",
+   "Goed, dankjewel.",
+   "Prima, bedankt.",
+   "Het gaat goed, dank je.",
+   "Goed hoor, dank je."
   ],
   "th": "begroeten",
   "b": "A1",
@@ -90,20 +126,22 @@
  },
  {
   "nl": "Goed, dank u.",
-  "en": "Fine, thank you.",
+  "en": "Fine, thank you (polite).",
   "alt": [
-   "Prima, dank u."
+   "Prima, dank u.",
+   "Goed, dank u wel.",
+   "Prima, dank u wel."
   ],
   "th": "begroeten",
   "b": "A1",
-  "t": 2,
-  "n": "Polite form with u."
+  "t": 2
  },
  {
   "nl": "En met jou?",
   "en": "And you?",
   "alt": [
-   "En jij?"
+   "En jij?",
+   "En jij, hoe gaat het?"
   ],
   "th": "begroeten",
   "b": "A1",
@@ -111,11 +149,13 @@
  },
  {
   "nl": "En met u?",
-  "en": "And you?",
+  "en": "And you? (polite)",
+  "alt": [
+   "En u?"
+  ],
   "th": "begroeten",
   "b": "A1",
-  "t": 2,
-  "n": "Polite form with u."
+  "t": 2
  },
  {
   "nl": "Het gaat wel.",
@@ -173,6 +213,10 @@
  {
   "nl": "Aangenaam.",
   "en": "Pleased to meet you.",
+  "alt": [
+   "Aangenaam kennis te maken.",
+   "Leuk je te ontmoeten."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1,
@@ -182,7 +226,10 @@
   "nl": "Leuk kennis te maken.",
   "en": "Nice to meet you.",
   "alt": [
-   "Leuk je te leren kennen."
+   "Leuk je te leren kennen.",
+   "Leuk je te ontmoeten.",
+   "Leuk om kennis te maken.",
+   "Aangenaam kennis te maken."
   ],
   "th": "begroeten",
   "b": "A1",
@@ -200,7 +247,10 @@
   "en": "Bye!",
   "alt": [
    "Doeg!",
-   "Daag!"
+   "Daag!",
+   "Dag!",
+   "Tot ziens!",
+   "Doei doei!"
   ],
   "th": "begroeten",
   "b": "A1",
@@ -209,7 +259,7 @@
  },
  {
   "nl": "Dag!",
-  "en": "Hello! or Bye!",
+  "en": "Hello! or Bye! (one word for both)",
   "th": "begroeten",
   "b": "A1",
   "t": 1,
@@ -218,13 +268,24 @@
  {
   "nl": "Tot ziens.",
   "en": "Goodbye.",
+  "alt": [
+   "Dag!",
+   "Doei!",
+   "Daag!",
+   "Tot kijk."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
  },
  {
   "nl": "Tot straks.",
-  "en": "See you later.",
+  "en": "See you later (today).",
+  "alt": [
+   "Tot later.",
+   "Tot zo.",
+   "Tot dadelijk."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1,
@@ -233,6 +294,11 @@
  {
   "nl": "Tot zo.",
   "en": "See you in a bit.",
+  "alt": [
+   "Tot straks.",
+   "Tot zo meteen.",
+   "Tot zometeen."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -254,6 +320,10 @@
  {
   "nl": "Tot later.",
   "en": "See you later.",
+  "alt": [
+   "Tot dan.",
+   "Tot gauw."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 2
@@ -263,7 +333,9 @@
   "en": "Have a nice day!",
   "alt": [
    "Fijne dag nog!",
-   "Prettige dag!"
+   "Prettige dag!",
+   "Nog een fijne dag!",
+   "Prettige dag nog!"
   ],
   "th": "begroeten",
   "b": "A1",
@@ -295,7 +367,7 @@
  },
  {
   "nl": "U ook.",
-  "en": "You too.",
+  "en": "You too (polite).",
   "alt": [
    "Insgelijks."
   ],
@@ -334,6 +406,12 @@
  {
   "nl": "Dank je.",
   "en": "Thanks.",
+  "alt": [
+   "Dank je wel.",
+   "Dankjewel.",
+   "Dank u.",
+   "Dank u wel."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -341,24 +419,30 @@
  {
   "nl": "Dank je wel.",
   "en": "Thank you very much.",
+  "alt": [
+   "Dankjewel.",
+   "Heel erg bedankt.",
+   "Hartelijk bedankt.",
+   "Dank u wel."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
  },
  {
   "nl": "Dank u wel.",
-  "en": "Thank you.",
+  "en": "Thank you (polite).",
   "alt": [
-   "Dank u."
+   "Dank u.",
+   "Dank u zeer."
   ],
   "th": "begroeten",
   "b": "A1",
-  "t": 1,
-  "n": "Polite form with u."
+  "t": 1
  },
  {
   "nl": "Bedankt!",
-  "en": "Thanks!",
+  "en": "Thanks! (to anyone)",
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -390,6 +474,10 @@
  {
   "nl": "Graag gedaan.",
   "en": "You're welcome.",
+  "alt": [
+   "Geen dank.",
+   "Graag gedaan hoor."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1,
@@ -412,6 +500,9 @@
  {
   "nl": "Sorry!",
   "en": "Sorry!",
+  "alt": [
+   "Het spijt me."
+  ],
   "th": "begroeten",
   "b": "A1",
   "t": 1
@@ -464,7 +555,10 @@
   "nl": "Het geeft niet.",
   "en": "That's okay.",
   "alt": [
-   "Geeft niet."
+   "Geeft niet.",
+   "Dat geeft niet.",
+   "Maakt niet uit.",
+   "Het maakt niet uit."
   ],
   "th": "begroeten",
   "b": "A1",
@@ -509,7 +603,7 @@
  },
  {
   "nl": "Prettige feestdagen!",
-  "en": "Happy holidays!",
+  "en": "Enjoy the holidays!",
   "alt": [
    "Fijne feestdagen!"
   ],

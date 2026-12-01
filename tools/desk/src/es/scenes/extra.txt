@@ -1,0 +1,996 @@
+// Conversations for B2 and C1 units that had none. Format: see tools/desk/es-extra.js and tools/es-scenes/lib.js.
+
+## b2-05 xs-b2-05 | La noticia de la mañana
+brief: You're having breakfast with Gloria, a neighbour who hasn't read the paper. Tell her the news and what you think of it. Use tú.
+npc: Gloria: ¿Qué dice el periódico? Yo no lo he abierto. | What does the paper say? I haven't opened it.
+intent: Tell her that, according to the paper, the price of coffee has gone up a lot.
+need say where it comes from: according to the paper | según / el periódico dice / dice que / dicen que / parece que / leí que
+need say the price | precio* / valor / costo / cuesta* / caro
+need say it has gone up | ha subido / subió / subieron / han subido / aument* / ha crecido / creció / más caro / dispar* / encarec* / sube / suben / está subiendo / duplic* / alza
+tu
++ Según el periódico, el precio del café ha subido mucho.
++ Dice que el café está mucho más caro: el precio aumentó otra vez.
+y Según dice, el precio del café se ha disparado.
+y Leí que el precio del café ha aumentado muchísimo.
+y El periódico dice que el precio del café subió un montón.
+n Según el periódico, el precio del café ha bajado.
+n Me gusta mucho el café de esta mañana.
+npc: Gloria: ¿Otra vez? ¿Y por qué será? | Again? And why would that be?
+intent: Say that it's because of the rain, and that they are producing less and less.
+need give the cause: the rain | lluvia* / llov* / llueve / aguacero* / invierno
+need say there is less | menos / disminu* / ha bajado / bajó / cayó / caído / reduc* / escas*
++ Por las lluvias. Cada vez se produce menos.
++ Es que ha llovido tanto que la producción ha disminuido.
+y Por culpa de la lluvia, cada vez producen menos café.
+y Porque ha llovido mucho y la producción bajó.
+y Debido a las lluvias, cada vez hay menos producción.
+n Porque la gente toma más café que antes.
+n Por las lluvias producen cada vez más.
+npc: Gloria: Yo llevo un mes sin comprar. ¿Y eso va a seguir así? | I haven't bought any for a month. And is it going to go on like this?
+intent: Say that in the short term it will, but that in the long term the price will come down.
+need say in the short term | corto plazo / por ahora / de momento / por el momento / unos meses / los próximos meses
+need say in the long term | largo plazo / a la larga / con el tiempo / más adelante / después / luego
+need say it will come down | baj* / disminu* / caer* / reduc* / cae / caiga
++ A corto plazo sí, pero a largo plazo el precio va a bajar.
++ Por ahora sí. A la larga, bajará.
+y A corto plazo seguirá igual, pero a largo plazo los precios bajarán.
+y De momento sí, pero con el tiempo va a disminuir.
+y A corto plazo, sí; a largo plazo creo que bajará el precio.
+n No sé, Gloria, eso no lo dice.
+n A corto plazo sí, y a largo plazo también.
+npc: Gloria: Pues yo me paso al té. ¿Tú qué opinas? | Well, I'm switching to tea. What do you think?
+intent: Say that you don't agree, and give one reason.
+need disagree | no estoy de acuerdo / no comparto / no me parece / ni hablar / ni loc* / ni riesgos / ni de riesgos / en absoluto / yo no / para nada / de ninguna manera / jamás / nunca / no lo veo / imposible
+need give a reason | porque / es que / ya que / pues / sin café / no me gusta / sabe / prefiero / no es lo mismo / puesto que / no puedo
+tu
++ No estoy de acuerdo, porque sin café no me despierto.
++ Ni hablar. Es que el té no me gusta.
+y Yo no estoy de acuerdo, porque el té no sabe a nada.
+y No me parece, Gloria. Prefiero gastar más y tomar café.
+y Ni loca, porque no puedo vivir sin café.
+n Estoy de acuerdo, el té es mejor.
+n Me gusta el té con leche.
+
+## b2-13 xs-b2-13 | La maleta equivocada
+brief: You're at the lost luggage desk at the airport. You have someone else's suitcase. The employee is polite; use usted.
+npc: Empleado: Buenas noches. ¿Esta maleta no es la suya? | Good evening. Isn't this suitcase yours?
+intent: Say that it isn't yours, and that yours is the same but with a red ribbon.
+need say it isn't yours | no es (la )?(mía|mi maleta) / no es mía / no, señor, no / no .. mía
+need say yours is the same | la mía / mi maleta / igual / parecida / misma
+need say it has a red ribbon | roj*
+usted
++ No, no es mía. La mía es igual, pero con una cinta roja.
++ No es la mía. La mía es muy parecida, pero tiene una cinta roja.
+y No, señor, no es mía; la mía tiene una cinta roja.
+y Esta no es la mía. La mía es igual, pero lleva un lazo rojo.
+y No es mía, aunque es igual. La mía es la de la cinta roja.
+n Sí, es mía, gracias.
+n No es mía.
+npc: Empleado: Entiendo. ¿De qué es y qué lleva adentro? | I see. What is it made of, and what's in it?
+intent: Say what it's made of and two things that are in it.
+need say what it's made of | de (tela|cuero|plástico|lona|aluminio|metal|nailon|nylon|piel|lino|material|algo) / plástica / metálica / fabricada / hecha
+need name two things in it | (y|,) (un|una|unos|unas|dos|tres|mi|mis|el|la|los|las|mucha|muchos|ropa|zapatos|libros|regalos|algo|documentos|papeles|varios|varias) / ropa y / libros y / zapatos y / regalos y
+usted
++ Es de tela gris, y lleva ropa de invierno y unos regalos.
++ Es de cuero negro. Adentro hay dos libros y un par de zapatos.
+y Es de plástico. Tiene ropa y zapatos.
+y De lona azul, con ropa, un computador y unos libros.
+y Es de tela, y adentro llevo mi ropa y los regalos de mi mamá.
+n Es muy grande y muy bonita.
+n Lleva ropa y zapatos.
+npc: Empleado: ¿Tiene algo que la haga fácil de reconocer? | Does it have anything that makes it easy to recognise?
+intent: Say that it's impossible to confuse: it has a broken wheel and your name on it.
+need say a wheel is broken | rueda* / llanta*
+need say it has your name | nombre / apellido / marcada / etiqueta
+usted
++ Sí, es imposible de confundir: tiene una rueda rota y mi nombre por fuera.
++ Es fácil de reconocer, porque le falta una rueda y lleva mi nombre.
+y Tiene una rueda dañada y una etiqueta con mi nombre.
+y Es difícil de confundir: una rueda está rota y tiene mi nombre.
+y Sí, una de las ruedas se rompió y mi nombre está en la tapa.
+n No, es una maleta normal.
+n Tiene mi nombre escrito por fuera.
+npc: Empleado: Creo que se la llevó un grupo de turistas. ¿Está dispuesta a esperar hasta mañana? | I think a group of tourists took it. Are you willing to wait until tomorrow?
+intent: Say whether you are willing, and ask them to phone you as soon as it appears.
+need say if you're willing to wait | dispuest* / esper* / claro / no puedo / de acuerdo / está bien / bueno / sí / no
+need ask them to phone | llam* / avis* / telefon*
+need as soon as it appears | en cuanto / apenas / cuando / tan pronto / si aparece / si la encuentran / inmediatamente
+usted
++ Sí, estoy dispuesta a esperar, pero llámeme en cuanto aparezca.
++ Está bien, pero avíseme apenas la encuentren, por favor.
+y De acuerdo. ¿Podría llamarme en cuanto aparezca?
+y No estoy dispuesta a esperar mucho: llámenme apenas llegue, por favor.
+y Bueno, espero. Avíseme cuando la encuentren.
+n Sí, espero.
+n Sí, estoy dispuesta a esperar hasta mañana por la noche.
+
+## b2-14 xs-b2-14 | Una foto del colegio
+brief: You're looking at an old school photograph with Andrés, a friend. Tell him who the people are. Use tú.
+npc: Andrés: ¿Y quién es el que está al lado de la ventana? | And who's the one next to the window?
+intent: Say that he's the friend with whom you used to play chess.
+need say friend | amigo / compañero / muchacho / chico / tipo
+need say with whom you played | con (quien|el que|el cual) .. (jugaba|jugábamos|jugué) / con (quien|el que|el cual) (jugaba|jugábamos|jugué) / que jugaba .. conmigo / que jugaba conmigo
++ Es el amigo con quien yo jugaba ajedrez.
++ Ese es un compañero con el que jugaba ajedrez todos los días.
+y Es el amigo con el que jugaba ajedrez.
+y Es un amigo con quien siempre jugaba ajedrez.
+y Ese es el muchacho con el que yo jugaba al ajedrez.
+n Es mi amigo Pablo, jugaba ajedrez.
+n Es el profesor de ajedrez.
+npc: Andrés: ¿Y esa señora de gafas? Parece brava. | And that lady with the glasses? She looks fierce.
+intent: Say that she, who was the head teacher, was very kind.
+need say she was the head | directora / rectora
+need say she was kind | amable / buena / dulce / querida / cariñosa / adorable / gentil / tierna / simpática / encantadora / no era brava
++ Esa señora, que era la directora, era muy amable.
++ Es doña Inés, la rectora, quien era de lo más dulce.
+y Esa señora, quien era la rectora, era muy buena con nosotros.
+y Ella, que era la directora, era muy amable con todos.
+y Es la rectora, que era muy querida.
+n Era la profesora de música, que cantaba muy bien.
+n Esa señora era muy amable.
+npc: Andrés: ¿Dónde fue esto? ¿En Pasto? | Where was this? In Pasto?
+intent: Say that it's the school where your parents met.
+need say it's the school | colegio / escuela / instituto
+need say where your parents met | (donde|en el que|en la que|en que) .. (conocieron|conocido|enamoraron) / (donde|en el que|en la que|en que) (se )?(conocieron|enamoraron)
+need say your parents | papás / padres / mamá y mi papá / papá y mi mamá
++ Sí, es el colegio donde se conocieron mis papás.
++ Es la escuela en la que mis padres se conocieron.
+y Sí, en Pasto. Es el colegio donde mis papás se conocieron.
+y Es el colegio en el que se conocieron mis padres.
+y No, es en Ipiales, en la escuela donde mis papás se conocieron.
+n Sí, es mi colegio de Pasto.
+n Es el colegio de mis papás.
+npc: Andrés: Regálame una copia. ¿Cómo te la pago? | Let me have a copy. How shall I pay you for it?
+intent: Say he can pay you however and whenever he likes.
+need say however he likes | como (quieras|puedas|prefieras|te parezca|te guste|desees)
+need say whenever he likes | cuando (quieras|puedas|prefieras|te parezca|desees|tengas)
+tu
++ Págamela como quieras y cuando quieras.
++ Como prefieras y cuando puedas.
+y Me la puedes pagar como quieras, cuando puedas.
+y Como te parezca, y cuando quieras.
+y Cuando puedas y como quieras, no hay afán.
+n Cuesta cinco mil pesos.
+n Como quieres y cuando quieres.
+
+## b2-15 xs-b2-15 | De vuelta al gimnasio
+brief: You're signing up at a gym after a long time. The trainer asks about your habits. She says usted, and so do you.
+npc: Entrenadora: Cuénteme, ¿con qué frecuencia hace ejercicio? | Tell me, how often do you exercise?
+intent: Say that lately you rarely do, but that you walk from time to time.
+need say lately | últimamente / hace .. (meses|tiempo|años|semanas) / en los últimos / este año / ahora
+need say rarely | rara vez / casi nunca / muy poco / poco / nunca / pocas veces / no hago / raramente / de vez en cuando / no mucho
+need say you walk | camin* / a pie / camina*
++ Últimamente, rara vez, aunque camino de vez en cuando.
++ Últimamente casi nunca. De vez en cuando camino al trabajo.
+y Últimamente muy poco; eso sí, de vez en cuando camino.
+y Ahora casi nunca, pero camino un poco de vez en cuando.
+y En los últimos meses no hago nada, solo camino a veces.
+n Todos los días, y además camino.
+n Últimamente trabajo mucho.
+npc: Entrenadora: ¿Y cómo se siente después de subir una escalera? | And how do you feel after climbing a flight of stairs?
+intent: Say that you get very tired and go red, and that half the time you have to stop.
+need say you get tired | cans* / agot* / sin aire / ahog* / muert*
+need say you go red | roj*
+need say you have to stop half the time | parar / paro / descans* / detener* / me detengo / sentar* / me siento
++ Me canso mucho y me pongo rojo, y la mitad de las veces tengo que parar.
++ Quedo agotada, me pongo roja y la mitad de las veces tengo que descansar.
+y Me canso muchísimo, me pongo como un tomate, rojo, y a la mitad tengo que parar.
+y Me siento agotado, me pongo rojo y la mitad de las veces me detengo.
+y Me canso, me pongo roja y casi siempre tengo que parar.
+n Me siento muy bien, subo rápido.
+n Me canso mucho.
+npc: Entrenadora: Tranquilo, eso les pasa a casi todos. ¿Prefiere pesas o piscina? | Don't worry, that happens to nearly everyone. Do you prefer weights or the pool?
+intent: Say that either of the two is fine, but that personally you get bored by weights.
+need say either is fine | cualquier* / ambas / ambos / los dos / las dos / da igual / da lo mismo / lo que sea
+need say weights bore you | aburr* / fastidi* / cansan
++ Cualquiera de las dos, aunque, personalmente, las pesas me aburren.
++ Ambas me parecen bien. Personalmente, eso sí, me aburro con las pesas.
+y Me da igual, pero personalmente las pesas me aburren un poco.
+y Cualquiera está bien, aunque a mí las pesas me parecen aburridas.
+y Las dos, pero personalmente me aburren las pesas.
+n La piscina, por favor.
+n Las pesas me gustan mucho.
+npc: Entrenadora: Entonces, agua. Cada sesión dura el doble de lo normal. ¿Le parece mucho? | Water, then. Each session lasts twice as long as normal. Does that seem a lot to you?
+intent: Say honestly what you think, and ask how many people there are in each group.
+need say what you think | parece / creo / no / sí / está bien / perfecto / francamente / honestamente / sinceramente / mucho
+need ask how many people | cuánt* / qué tan grande*
+question
+usted
++ Sinceramente, me parece bien. ¿Cuántas personas hay en cada grupo?
++ Francamente, es mucho para mí. ¿Cuántos son en cada grupo?
+y No, está bien. ¿Cuánta gente hay en cada grupo?
+y Honestamente, sí, me parece mucho. ¿Cuántas personas van por grupo?
+y Está perfecto. ¿Y cada grupo de cuántas personas es?
+n Sí, me parece mucho.
+n ¿A qué hora empieza?
+
+## b2-16 xs-b2-16 | El primer turno
+brief: It's your first evening in the kitchen of a restaurant. Doña Pura, the cook, is showing you round. She says tú to you, and you say usted to her.
+npc: Doña Pura: Pasa, pasa, no te quedes ahí. ¿Has trabajado antes en una cocina? | Come in, come in, don't stay there. Have you worked in a kitchen before?
+intent: Say yes: you spent two years washing dishes.
+need say two years | dos años
+need say washing dishes | lavando / lavar / lavé / lavaba / fregando / lavaplatos
++ Sí, pasé dos años lavando platos.
++ Sí, señora, estuve dos años lavando platos en un hotel.
+y Sí, doña Pura, llevo dos años lavando platos.
+y Sí, me pasé dos años lavando ollas y platos.
+y Sí, trabajé dos años lavando platos.
+n Sí, en un hotel muy grande.
+n No, nunca, pero aprendo rápido.
+npc: Doña Pura: Bien. Mira esta cebolla: ¿cómo se pica sin llorar? | Good. Look at this onion: how do you chop it without crying?
+intent: Say: by putting it in cold water before cutting it.
+need say putting it in cold water | agua / nevera / hielo
+need say before cutting it | antes / primero
++ Metiéndola en agua fría antes de cortarla.
++ Poniéndola un rato en agua fría antes de picarla.
+y Dejándola en agua fría antes de picarla.
+y Hay que meterla en agua fría antes de cortarla.
+y Se pone primero en agua fría y luego se pica.
+n Con gafas de sol.
+n Picándola muy rápido.
+npc: Doña Pura: Vas bien. Al llegar los clientes, ¿qué haces tú? | You're doing well. When the customers arrive, what do you do?
+intent: Say that when you hear the bell you go out to greet them and, having taken the order, you come back.
+need say you greet them | salud* / recib* / atiend* / atender* / bienvenida / buenas noches
+need say you take the order | pedido* / orden* / anot*
++ Al oír el timbre salgo a saludarlos y, una vez tomado el pedido, vuelvo.
++ Salgo a recibirlos y, después de tomar el pedido, regreso a la cocina.
+y Al oír el timbre, salgo, los saludo, tomo el pedido y vuelvo.
+y Los recibo y, habiendo tomado la orden, vuelvo a la cocina.
+y Salgo a saludarlos, anoto el pedido y vuelvo.
+n Me quedo en la cocina picando cebolla.
+n Salgo a saludarlos.
+npc: Doña Pura: Dale, eso es todo. ¿Alguna pregunta? | Right, that's all. Any questions?
+intent: Tell her to excuse you, and ask politely where you can leave your bag.
+need excuse yourself | perdon* / disculp* / qué pena / me da pena / con permiso / una pregunta / excús*
+need ask where to leave your bag | dónde .. (dejar|dejo|poner|pongo|guardar|guardo) / dónde (dejo|pongo|guardo|puedo)
+need name the bag | maleta / mochila / bolso / bolsa / morral / cartera / cosas
+usted
+question
++ Perdone, ¿dónde puedo dejar mi bolso?
++ Disculpe, doña Pura, ¿dónde dejo la mochila?
+y Qué pena, ¿dónde puedo guardar mi mochila?
+y Disculpe, ¿me dice dónde puedo dejar el bolso?
+y Perdone la pregunta: ¿dónde pongo la maleta?
+n No, señora, muchas gracias.
+n ¿Dónde está el baño?
+
+## b2-17 xs-b2-17 | Las indirectas de la abuela
+brief: Your grandmother never asks for anything directly. Understand what she wants and answer. In her house everyone says usted to her.
+npc: Abuela: Ay, mijo, qué oscuro está aquí, ¿no? | Oh, my boy, how dark it is in here, isn't it?
+intent: You've understood. Ask whether she wants you to turn on the light.
+need offer to put the light on | prend* / encend* / luz / lámpara / abr* .. (cortina|ventana)
+question
+usted
++ ¿Quiere que prenda la luz?
++ ¿Le prendo la luz, abuela?
+y Abuela, ¿quiere que le prenda la lámpara?
+y ¿Quiere que encienda la luz?
+y ¿Le prendo la luz para que vea mejor?
+n Sí, está muy oscuro.
+n ¿Quieres que prenda la luz?
+npc: Abuela: Si no es molestia. Es que yo, sin gafas... y no sé dónde estarán. | If it's no trouble. You see, without my glasses... and I don't know where they can be.
+intent: Say that she must have left them in the kitchen, and that you'll bring them to her.
+need guess that she left them in the kitchen | cocina
+need say you'll bring them | traigo / traer* / busco / buscar* / alcanz* / voy por
+usted
++ Las habrá dejado en la cocina. Ya se las traigo.
++ Seguro que las dejó en la cocina; ahora se las traigo.
+y Estarán en la cocina. Ya se las traigo, abuela.
+y Creo que las dejó en la cocina. Voy por ellas.
+y Deben de estar en la cocina, yo se las busco.
+n No sé, abuela, ¿dónde las dejó?
+n Yo las llevo en la cocina.
+npc: Abuela: Es usted un sol. ¿Y su hermana? Ya ni se acuerda de una. | You're a treasure. And your sister? She doesn't even remember me any more.
+intent: Say that it isn't true: it's that she has a lot of work, and that she asks after her a lot.
+need say it isn't so | no es (cierto|verdad|así|eso) / claro que / sí se acuerda / cómo no / no diga / no crea / mentira / no es que
+need say she has a lot of work | trabaj* / ocupad* / oficina
+need say she asks after her | pregunt* / habla de usted / manda salud* / saludos / piensa en usted / quiere
+usted
++ No es cierto, abuela. Es que tiene mucho trabajo, pero siempre pregunta por usted.
++ No diga eso: está ocupadísima, y siempre me pregunta por usted.
+y Claro que se acuerda, lo que pasa es que trabaja mucho. Siempre pregunta por usted.
+y No es verdad. Tiene muchísimo trabajo, pero le manda saludos.
+y No crea, abuela, es que está muy ocupada. Pregunta mucho por usted.
+n Sí, ya no se acuerda de nadie.
+n Ella trabaja mucho.
+npc: Abuela: ¿A que hoy hay muchos buses para la plaza? | I bet there are a lot of buses to the market today, aren't there?
+intent: You've understood: she wants you to take her. Say that she could have asked you, and that you'll take her with pleasure.
+need say she could have asked | podía / podría / hubiera / haber* / dígame / pídame / pedir* / decirme / entendí / indirecta
+need say you'll take her | llev* / acompañ* / vamos
+usted
++ Abuela, podía habérmelo pedido. Yo la llevo con mucho gusto.
++ Ya entendí la indirecta: yo la llevo, con mucho gusto.
+y Me lo hubiera dicho, abuela. Claro que la llevo.
+y Podría haberlo pedido, ¿no? Con gusto la acompaño.
+y Dígame las cosas, abuela, que yo la llevo con mucho gusto.
+n Sí, hay muchos buses.
+n Yo te llevo, no te preocupes.
+
+## b2-18 xs-b2-18 | Apartamento con balcón
+brief: You're on the phone to a landlady about a flat. Use usted.
+npc: Doña Marlene: Buenas tardes. ¿Usted es quien busca apartamento? | Good afternoon. Are you the person who is looking for a flat?
+intent: Say yes: you're looking for a flat with a balcony and without furniture.
+need say you're looking for a flat | busc* / necesit* / quiero / quisiera / sí / interes*
+need with a balcony | balcón / terraza
+need without furniture | sin (muebles|amoblar) / no .. (muebles|amoblado)
+usted
++ Sí, señora, busco apartamento con balcón y sin muebles.
++ Sí, soy yo. Busco uno con balcón, sin muebles.
+y Buenas tardes. Sí, busco apartamento con balcón y sin amoblar.
+y Sí, quiero un apartamento con balcón, pero sin muebles.
+y Así es, necesito apartamento con balcón y sin muebles.
+n Sí, busco apartamento con muebles y balcón.
+n Sí, señora, buenas tardes.
+npc: Doña Marlene: Este tiene balcón y una luz preciosa. ¿Qué es lo más importante para usted? | This one has a balcony and beautiful light. What's the most important thing for you?
+intent: Say that the most important thing is the quiet, and that noise gives you headaches.
+need say what matters most | lo más importante / lo principal / lo que más / lo importante / lo primero / lo fundamental
+need say the quiet | silencio / tranquil* / ruido / calma / paz
+need say it gives you a headache | dolor / duele / jaqueca
+usted
++ Lo más importante es el silencio. El ruido me da dolor de cabeza.
++ Para mí, lo principal es la tranquilidad, porque el ruido me da dolor de cabeza.
+y Lo más importante es que haya silencio: con el ruido me duele la cabeza.
+y Lo que más me importa es la tranquilidad; el ruido me da dolor de cabeza.
+y Lo importante es el silencio, porque me da dolor de cabeza el ruido.
+n Lo más importante es el precio.
+n El silencio es muy bonito.
+npc: Doña Marlene: Es tranquilo. Lo único es que hay que madrugar, porque el agua se va a las nueve. | It's quiet. The only thing is that you have to get up early, because the water goes off at nine.
+intent: Say that the bad part isn't getting up early but living without water, and ask how many days a week.
+need say what the bad part is | lo (malo|peor|difícil|grave|complicado|feo)
+need say without water | agua
+need ask how many days | cuánt* / qué días / todos los días
+question
+usted
++ Lo malo no es madrugar, sino vivir sin agua. ¿Cuántos días a la semana pasa eso?
++ Madrugar no me importa; lo peor es estar sin agua. ¿Cuántos días a la semana?
+y Lo difícil no es madrugar, es estar sin agua. ¿Cuántos días por semana?
+y Lo grave es vivir sin agua, no madrugar. ¿Y eso es todos los días?
+y Lo malo es no tener agua. ¿Cuántas veces a la semana pasa?
+n No hay problema, yo madrugo.
+n ¿Cuánto vale el arriendo?
+npc: Doña Marlene: Los martes, nada más. ¿Tiene fiador? | Only on Tuesdays. Do you have a guarantor?
+intent: Say that you don't have a guarantor, but you have work and can pay two months in advance.
+need say you have no guarantor | no tengo / no cuento / sin fiador / no, señora / no
+need say you have work | trabaj* / empleo / sueldo / contrato
+need offer two months in advance | dos meses
+usted
++ No tengo fiador, pero tengo trabajo fijo y puedo pagar dos meses por adelantado.
++ Fiador no tengo, pero cuento con un buen empleo y le pago dos meses por adelantado.
+y No, señora, pero tengo trabajo y puedo pagarle dos meses por adelantado.
+y No cuento con fiador. Tengo contrato fijo y le adelanto dos meses.
+y Fiador no, pero trabajo en un banco y pago dos meses anticipados.
+n Sí, mi papá.
+n No tengo fiador ni trabajo.
+
+## b2-19 xs-b2-19 | La mancha
+brief: You're taking a coat to the dry cleaner's. The man at the counter wants details. Use usted.
+npc: Señor: A ver. ¿Qué le pasó a este abrigo? | Let's see. What happened to this coat?
+intent: Say that you spilled red wine on it, and that it got stained.
+need say it was spilled | derram* / regó / regué / cayó / caí / echaron / boté / botaron / vaci*
+need say wine | vino
+usted
++ Se me derramó vino tinto encima y se manchó.
++ Se me cayó una copa de vino tinto y quedó manchado.
+y Se me regó un vaso de vino y se manchó.
+y Me derramaron vino tinto en una fiesta y se manchó.
+y Se me cayó vino encima, y mire la mancha.
+n Está muy sucio y arrugado.
+n Se me perdió un botón.
+npc: Señor: ¿Y de qué material es? No veo la etiqueta. | And what's it made of? I can't see the label.
+intent: Say that it's wool, and that inside it's soft, made of silk.
+need say wool | lana
+need say silk inside | seda
+usted
++ Es de lana, y por dentro es suave, de seda.
++ Es de pura lana; el forro es de seda, muy suave.
+y De lana, pero por dentro es de seda.
+y Es de lana por fuera y de seda por dentro, muy suave.
+y Está hecho de lana y el interior es de seda.
+n Es de algodón.
+n Es de lana, muy suave.
+npc: Señor: Entonces no se puede mojar. ¿Ya le echó algo usted? | Then it can't get wet. Have you already put anything on it?
+intent: Admit that you put salt and water on it, and say that it went hard and rough.
+need say salt | sal
+need say water | agua
+need say what it's like now | áspero / áspera / duro / dura / tieso / tiesa / rígido
+usted
++ Le eché agua con sal, y quedó duro y áspero.
++ Sí, me da pena: le puse sal y agua, y se puso áspero.
+y Sí, le eché sal y agua, y ahora está duro.
+y Le puse agua y sal, y la tela quedó tiesa y áspera.
+y Le eché un poco de agua con sal, pero quedó áspero.
+n No, no le eché nada.
+n Le eché sal y quedó como nuevo.
+npc: Señor: Ay, la gente y la sal. Lo tengo el viernes. ¿Algo más? | Oh, people and salt. It'll be ready on Friday. Anything else?
+intent: Ask whether the stain will be noticed from a distance, and say the coat was your grandfather's.
+need ask if it will show | not* / ver* / ve / distingu* / quedar*
+need say it was your grandfather's | abuelo
+question
+usted
++ ¿Se notará de lejos? Es que el abrigo era de mi abuelo.
++ Era de mi abuelo. ¿Usted cree que la mancha se va a notar?
+y ¿Se va a ver la mancha de lejos? Ese abrigo era de mi abuelo.
+y ¿Y se notará mucho? Era el abrigo de mi abuelo.
+y Una pregunta: ¿quedará marca? ¿Se va a notar de lejos? Fue de mi abuelo.
+n No, nada más, gracias.
+n Era de mi abuelo, cuídelo mucho.
+
+## b2-20 xs-b2-20 | ¿Dónde están ustedes?
+brief: You and some friends have lost your way on a walk. You phone Gustavo, a ranger. Use usted.
+npc: Gustavo: Parque natural, buenas tardes. Dígame, ¿dónde se encuentran? | Nature park, good afternoon. Tell me, where are you?
+intent: Say that you're on the other side of the river, a short distance from a bridge.
+need say across the river | río / quebrada
+need say near a bridge | puente
+need say the position | al otro lado / cerca / a poca distancia / a pocos metros / distancia / junto / lado / frente
+usted
++ Estamos al otro lado del río, a poca distancia de un puente.
++ Nos encontramos al otro lado del río, cerca de un puente.
+y Al otro lado del río, a pocos metros de un puente de madera.
+y Estamos cerca de un puente, al otro lado de la quebrada.
+y Nos hallamos al otro lado del río, a poca distancia del puente.
+n No sé, estamos perdidos.
+n Estamos en el río.
+npc: Gustavo: Bien. ¿En qué dirección venían caminando? | Good. In what direction were you walking?
+intent: Say that you were heading for the waterfall, but that you had to turn round.
+need say you were heading for the waterfall | cascada / catarata / salto
+need say you had to turn back | devolv* / regres* / vuelta / volver* / dimos / atrás / media vuelta / retroced*
+usted
++ Nos dirigíamos a la cascada, pero tuvimos que devolvernos.
++ Íbamos hacia la cascada y nos tocó dar la vuelta.
+y Caminábamos hacia la cascada, pero nos tocó devolvernos.
+y En dirección a la cascada, pero tuvimos que regresar.
+y Íbamos para la cascada y dimos la vuelta.
+n Hacia la cascada.
+n Veníamos del parqueadero.
+npc: Gustavo: ¿Alguien está herido? | Is anyone hurt?
+intent: Say no, but that one of you is sitting down and can't move: her knee hurts.
+need say one is sitting or can't move | sentad* / acostad* / mover* / moverse / camin* / quiet* / se mueve
+need say it's the knee | rodilla*
+usted
++ No, pero una amiga está sentada y no puede moverse: le duele la rodilla.
++ Herido no, pero una compañera no se puede mover, porque le duele mucho la rodilla.
+y No, pero mi amiga está sentada, le duele la rodilla y no puede caminar.
+y Nadie, aunque una de nosotras no puede moverse por la rodilla.
+y No. Solo que Lucía está acostada y no camina, le duele una rodilla.
+n No, todos estamos bien.
+n Le duele la cabeza.
+npc: Gustavo: No se alejen de ahí. Llego en un rato con una camilla. ¿Ven algo en lo alto? | Don't go away from there. I'll be there soon with a stretcher. Can you see anything high up?
+intent: Say that at the top of the hill there's a red house, and that you'll stay still.
+need say there's a red house | casa
+need say it's at the top | lo alto / arriba / cima / encima / loma / colina / montaña / cerro
+need say you'll stay still | qued* / quiet* / no (nos )?(movemos|moveremos|vamos a mover) / esper* / permane*
+usted
++ En lo alto de la loma hay una casa roja. Nos quedamos quietos aquí.
++ Sí, una casa roja, arriba, en la montaña. No nos movemos de aquí.
+y En lo alto hay una casa roja, y nos vamos a quedar quietos.
+y Se ve una casa roja en lo alto del cerro. Aquí lo esperamos.
+y Sí, arriba hay una casa roja. Nos quedaremos aquí.
+n No vemos nada, hay niebla.
+n Hay una casa roja en lo alto.
+
+## b2-21 xs-b2-21 | ¿Es lo que buscaba?
+brief: You're giving your opinion to Beatriz, a colleague, about the first draft of her leaflet. Use tú.
+npc: Beatriz: Dime la verdad. ¿Qué te parece el folleto? | Tell me the truth. What do you think of the leaflet?
+intent: Say that in general it's clear, but that there's a mistake in the date.
+need say in general | general* / términos generales / por lo general / en conjunto / bien / bueno / bonito / gusta
+need say it's clear | clar*
+need say there's a mistake in the date | fecha
+need call it a mistake | error* / falla* / equivoca* / mal / incorrect* / no es exact* / corregir
+tu
++ En general está muy claro, pero hay un error en la fecha.
++ En términos generales me parece claro, aunque te equivocaste en la fecha.
+y En general, es muy claro. Eso sí, la fecha está mal.
+y Está claro en general, pero hay una falla en la fecha.
+y Me parece bien y muy claro, pero la fecha tiene un error.
+n Me encanta, no le cambies nada.
+n En general está claro.
+npc: Beatriz: ¡Qué vergüenza! La corrijo. ¿Y el tono es adecuado? | How embarrassing! I'll correct it. And is the tone suitable?
+intent: Say that for young people it isn't suitable: it's too formal.
+need say young people | jóvenes / muchachos / estudiantes / chicos / adolescentes / joven
+need say it isn't suitable | no es (muy |tan )?(adecuado|apropiado|conveniente) / inadecuado / no encaja / fuera de lugar / no es el (adecuado|apropiado) / no me parece (adecuado|apropiado|muy adecuado) / no se adapta
+need say it's too formal | formal / serio / frío / seco
+tu
++ Para los jóvenes no es adecuado: es demasiado formal.
++ No me parece adecuado para gente joven, es muy formal.
+y Para jóvenes no es apropiado, porque es muy formal.
+y Creo que no encaja con los jóvenes: resulta demasiado serio.
+y No es muy adecuado para los muchachos, es demasiado formal.
+n Sí, es perfecto.
+n Para los jóvenes es muy adecuado y formal.
+npc: Beatriz: Tienes razón. ¿Le quito la foto? A mí me da igual. | You're right. Shall I take out the photo? I don't mind either way.
+intent: Say no: the photo is fundamental, because it catches people's attention.
+need say no | no
+need say it's fundamental | fundamental / importante / imprescindible / esencial / lo mejor / clave
+need say it catches attention | atención / interés / interes* / gusta / llamativa / atrae
+tu
++ No, la foto es fundamental, porque llama la atención.
++ No se la quites: es lo más importante, despierta el interés.
+y No, no la quites, es fundamental: llama mucho la atención.
+y Ni hablar, no. La foto es clave porque despierta interés.
+y No, es fundamental; es lo que llama la atención.
+n Sí, quítala, es aburrida.
+n No, me gusta.
+npc: Beatriz: ¿Y hay algo que te aburra? | And is there anything that bores you?
+intent: Say that the second page is boring, and suggest giving a specific example.
+need say the second page | segunda / página dos / página 2
+need suggest an example | ejemplo* / caso concreto / caso
+tu
++ La segunda página es un poco aburrida. Podrías dar un ejemplo concreto.
++ Me aburre la segunda página; yo pondría un ejemplo.
+y La segunda página aburre un poco, pon un ejemplo concreto.
+y Sí, la segunda página. ¿Por qué no das un ejemplo?
+y La página dos me aburrió; convendría poner un caso concreto.
+n No, nada, todo es interesante.
+n La segunda página es larga.
+
+## b2-22 xs-b2-22 | El horno de doña Yaneth
+brief: A neighbour wants to open a bakery and asks for your advice. Use usted.
+npc: Doña Yaneth: Me ofrecen este horno de segunda. ¿Usted cree que vale la pena? | I'm being offered this second-hand oven. Do you think it's worth it?
+intent: Say that it's on offer, but ask whether it works well.
+need say it's cheap or on offer | oferta / barat* / precio / rebajad* / económic* / ganga
+need ask if it works | funciona* / sirve / dañad* / prende / fuera de servicio
+question
+usted
++ Está en oferta, pero ¿funciona bien?
++ El precio es bueno. ¿Y sí sirve?
+y Es verdad que está barato, pero ¿funciona bien?
+y Está en oferta, doña Yaneth, pero ¿sí prende?
+y Parece una ganga. ¿Está segura de que no está dañado?
+n Sí, cómprelo ya.
+n ¿De qué color es?
+npc: Doña Yaneth: Dicen que sí. Es todo lo que tengo ahorrado. | They say it does. It's all I have saved.
+intent: Advise her not to invest all her money, because it could turn out expensive.
+need advise her not to | no (invierta|gaste|ponga|meta|arriesgue|lo compre|compre) / yo (que usted )?no / no le (aconsejo|recomiendo|conviene) / mejor / le aconsejo que no / le recomiendo que no / no debería
+need say it could work out expensive | caro / cara / perder* / salir / riesg* / costar*
+usted
++ No invierta toda la plata, porque le puede salir caro.
++ Yo que usted no pondría todo: podría salirle carísimo, muy caro.
+y No le aconsejo que invierta todo, le puede salir caro.
+y No gaste todos sus ahorros, que podría perderlos.
+y Le recomiendo que no invierta todo, porque le podría salir muy caro.
+n Pues cómprelo, doña Yaneth.
+n Qué bueno que tiene ahorros.
+npc: Doña Yaneth: Es que me cuesta esperar. Y las cuentas se me hacen complejas. | The thing is, I find it hard to wait. And I find the accounts complicated.
+intent: Say that the accounts are easy to learn, and offer to help her with a simple list.
+need say it's easy to learn | fácil* / sencill* / se aprende* / aprend*
+need offer help | ayud* / hago / enseñ* / explic* / hacemos / le doy / colabor*
+usted
++ Las cuentas son fáciles de aprender. Yo le ayudo a hacer una lista sencilla.
++ Eso se aprende fácil; si quiere, le enseño con una lista sencilla.
+y No son tan complejas, se aprenden fácilmente. Yo la ayudo con una lista.
+y Es más sencillo de lo que parece. Con mucho gusto le ayudo.
+y Se aprende con facilidad, y yo le explico con una lista sencilla.
+n Sí, las cuentas son muy difíciles.
+n Busque un contador.
+npc: Doña Yaneth: ¿Y si fracaso? Se van a reír de mí. | And what if I fail? They'll laugh at me.
+intent: Encourage her: say that she has talent, and that the important thing is not to give up.
+need say something good about her | talento / capaz / puede / sabe / inteligente / buena / bien / logr* / va a / lo va a / tiene
+need say not to give up | rend* / rind* / seguir / siga / intent* / abandon* / fracas* / desanim*
+usted
++ Usted tiene mucho talento. Lo importante es no rendirse.
++ No va a fracasar, usted es capaz. Lo importante es que no se rinda.
+y Usted tiene talento, doña Yaneth, y lo importante es no rendirse.
+y Nadie se va a reír. Cocina muy bien, así que no se rinda.
+y Lo va a lograr; lo importante es seguir intentándolo.
+n Es posible que fracase.
+n Entonces no lo haga.
+
+## b2-23 xs-b2-23 | El concierto aplazado
+brief: You bought two tickets for a concert that has been put off. You phone the theatre. Use usted.
+npc: Taquilla: Teatro Colón, buenas tardes. ¿En qué le puedo servir? | Teatro Colón, good afternoon. How can I help you?
+intent: Ask whether it's true that the concert has been put off.
+need ask about the concert | concierto / función / evento / presentación
+need say put off | aplaz* / suspend* / pospon* / posp* / cancel* / cambi* / corr*
+question
+usted
++ ¿Es verdad que aplazaron el concierto?
++ Buenas tardes. Quería saber si es cierto que se aplazó el concierto. ¿Me lo confirma?
+y Buenas tardes, ¿es cierto que el concierto se aplazó?
+y ¿Es verdad que suspendieron el concierto del sábado?
+y ¿Me podría decir si aplazaron el concierto?
+n Quiero dos boletas para el concierto.
+n Aplazaron el concierto, ¿verdad, Juan? ¿Tú sabes?
+npc: Taquilla: Sí, por el paro. Tendrá lugar el día veinte. ¿Usted ya tiene boletas? | Yes, because of the strike. It will take place on the twentieth. Do you already have tickets?
+intent: Say that you paid for two in advance, but that on the twentieth you won't be able to attend.
+need say you paid for two in advance | adelantado / anticipado / pagué / compré / tengo / pagadas / anticipación
+need say two | dos / par
+need say you can't attend | no (puedo|podré|voy a poder|podría|voy a estar|estaré|estoy|asisto|asistiré|me queda|me sirve) / imposible / fuera
+usted
++ Pagué dos por adelantado, pero el veinte no podré asistir.
++ Sí, compré dos con tiempo, pero ese día no puedo ir.
+y Sí, tengo dos, las pagué por adelantado, pero el veinte no voy a estar.
+y Pagué dos por anticipado, pero no puedo asistir ese día.
+y Compré dos por adelantado y el veinte estoy fuera de la ciudad.
+n Sí, tengo dos boletas, gracias.
+n No, todavía no.
+npc: Taquilla: Qué lástima. No devolvemos dinero, pero puede cambiarlas por otra función. | What a pity. We don't give refunds, but you can exchange them for another performance.
+intent: Ask what is available in May, and whether there are seats left near the front.
+need ask what's available | disponible* / hay / tienen / queda* / funciones
+need say May | mayo
+need ask about seats near the front | adelante / cerca / delantera* / primera* / frente / buenos
+question
+usted
++ ¿Qué tienen disponible en mayo? ¿Y quedan puestos adelante?
++ ¿Qué funciones hay en mayo? ¿Quedan sillas cerca del escenario?
+y ¿Qué hay disponible en mayo, y quedan puestos adelante?
+y ¿Tienen algo en mayo? ¿Todavía quedan sillas en las primeras filas?
+y En mayo, ¿qué funciones hay? ¿Quedan asientos adelante?
+n Está bien, las cambio.
+n ¿Cuánto cuestan las boletas?
+npc: Taquilla: El nueve de mayo, y por casualidad sobran dos en la tercera fila. | The ninth of May, and by chance there are two left over in the third row.
+intent: Say that you'll take them, and ask them not to put it off again.
+need accept them | llevo / perfecto / quedo / listo / de acuerdo / tomo / acepto / quiero / sí / buenísimo / cámbi* / me sirven / encanta
+need ask not to put it off again | no .. (aplac*|aplaz*|suspend*|posp*|cancel*|cambi*|corr*|vuelv*) / otra vez / de nuevo / ojalá no
+usted
++ Perfecto, me quedo con esas. Pero, por favor, no lo vuelvan a aplazar.
++ Listo, las quiero. Ojalá no la aplacen otra vez.
+y Las tomo, pero por favor no la aplacen otra vez.
+y Me quedo con esas dos. Espero que no vuelvan a aplazarlo.
+y Sí, me sirven. Eso sí, no la vayan a cancelar de nuevo.
+n Perfecto, muchas gracias.
+n No, gracias.
+
+## c1-22 xs-c1-22 | Las cuentas de la fiesta
+brief: You and Marcos organised the street party. Now you're doing the accounts. Use tú.
+npc: Marcos: ¿Cuánta gente calculas que vino? | How many people do you reckon came?
+intent: Say that, at a low estimate, about three hundred came, half of them children.
+need say at a low estimate | por lo bajo / por lo menos / como mínimo / mínimo / al menos
+need say about three hundred | trescient* / 300
+need say half were children | mitad
+need say children | niñ*
+tu
++ Calculando por lo bajo, unas trescientas personas, la mitad niños.
++ Por lo bajo, trescientas, y la mitad eran niños.
+y Calculando por lo bajo, vinieron unos trescientos, la mitad de ellos niños.
+y Por lo menos trescientas personas; la mitad, niños.
+y Como mínimo, unas 300 personas, y la mitad eran niños.
+n Mucha gente, no sé cuánta.
+n Por lo alto, trescientas, todas adultas.
+npc: Marcos: ¡Una muchedumbre! ¿Y nos alcanzó la plata? | A crowd! And did we have enough money?
+intent: Say that up to a point: spending went through the roof, and in the food alone you spent twice what you had planned.
+need say up to a point | hasta cierto punto / más o menos / a medias / casi / en parte / apenas
+need say spending shot up | dispar* / subi* / aument* / gast*
+need say twice | doble / duplic* / dos veces
++ Hasta cierto punto. Los gastos se dispararon: en comida gastamos el doble de lo previsto.
++ Más o menos: el gasto se disparó, y solo la comida costó el doble.
+y Hasta cierto punto. Se dispararon los gastos, y solo en comida gastamos el doble de lo planeado.
+y Apenas, porque en comida se nos fue el doble de lo calculado: los gastos subieron mucho.
+y En parte. El gasto se disparó, en la comida se duplicó.
+n Sí, nos sobró mucha plata.
+n Hasta cierto punto.
+npc: Marcos: Entonces, ¿cómo repartimos lo que falta? ¿A partes iguales? | Then how do we share what's missing? Equally?
+intent: Say no: in proportion to what each one earns. Yours is a third.
+need say not equally | no
+need say in proportion | proporción / proporcional* / según / de acuerdo con
+need say a third | tercio / tercera parte
++ No, en proporción a lo que gana cada uno. A mí me toca un tercio.
++ No me parece. Que sea proporcional al sueldo; yo pongo la tercera parte.
+y No, mejor en proporción a lo que gana cada cual: yo pongo un tercio.
+y No, cada uno según lo que gana; la tercera parte la pongo yo.
+y Yo no lo haría así: que sea en proporción al sueldo, y yo pago un tercio.
+n Sí, a partes iguales.
+n No, tú pagas todo.
+npc: Marcos: Me parece justo. ¿La repetimos el año que viene? | Seems fair. Shall we do it again next year?
+intent: Say to what extent you would, and one condition.
+need say to what extent | medida / punto / encant* / claro / sí / en absoluto / por supuesto / no / me le mido / quizá* / tal vez
+need give a condition | siempre que / siempre y cuando / con tal de / =si / a condición / a no ser / menos que / pero
+tu
++ En la medida de mis posibilidades, sí, siempre y cuando nos ayude más gente.
++ Claro, siempre que empecemos con tiempo.
+y Sí, siempre que los gastos no se disparen otra vez.
+y Por supuesto, con tal de que busquemos más gente.
+y En absoluto, a no ser que alguien más haga las cuentas.
+n Sí, claro que sí.
+n Fue una fiesta muy linda.
+
+## c1-23 xs-c1-23 | El doctor Peña
+brief: Nora, a journalist, is interviewing you about a man who pretended to be a vet in your town. Use usted.
+npc: Nora: ¿Es cierto que nadie sospechaba de él? | Is it true that nobody suspected him?
+intent: Say that everyone took it for granted that he was a doctor, and that you yourself never doubted it.
+need say they took it for granted | por (sentado|hecho|supuesto) / nadie (sospech*|dud*) / todos (cre*|pens*)
+need say you never doubted | dud* / sospech* / en duda / tampoco / creí* / yo mism*
+usted
++ Todos dábamos por sentado que era médico, y yo mismo nunca lo puse en duda.
++ Se daba por hecho que era doctor. Yo jamás lo dudé.
+y Sí, todo el mundo daba por sentado que era doctor, y yo tampoco sospeché nada.
+y Todos lo dieron por sentado; yo misma nunca lo dudé.
+y Es cierto, se daba por sentado, y yo nunca dudé de él.
+n Yo siempre lo supe.
+n Era un hombre muy amable.
+npc: Nora: ¿Y qué fue lo que sembró la duda? | And what was it that sowed the doubt?
+intent: Say that there was a parrot that he couldn't cure, and the rumour began there.
+need say the parrot | loro / lora / ave / pájaro
+need say he couldn't cure it | cur* / san* / murió / mor*
+need say the rumour began | rumor* / empez* / comenz* / surg* / desencaden* / ahí / sospech* / dud*
+usted
++ Un loro que no pudo curar. Ahí surgió el rumor.
++ Hubo un loro que no logró sanar, y entonces empezaron los rumores.
+y Fue un loro que no pudo curar, y de ahí surgió el rumor.
+y Todo empezó con un loro que no consiguió curar.
+y No fue capaz de curar a un loro, y ahí comenzó el rumor.
+n No sé, la gente habla mucho.
+n Un día se fue del pueblo.
+npc: Nora: ¿Cree usted que fingía por dinero? | Do you think he was pretending for money?
+intent: Say that you don't rule it out, but that there's a possibility that he ended up believing it.
+need leave it open | descart* / puede* / posib* / quizá* / tal vez / no sé / cabe / no creo / a lo mejor / de pronto
+need say he ended up believing it | crey* / cre* / convenc*
+usted
++ No lo descarto, pero cabe la posibilidad de que terminara por creérselo.
++ Puede ser, aunque cabe la posibilidad de que él mismo se lo creyera.
+y No lo descarto. También cabe la posibilidad de que acabara creyéndoselo.
+y Es posible, pero para mí que terminó creyéndoselo.
+y Quizás, aunque cabe la posibilidad de que se lo hubiera creído.
+n Sí, sin lugar a dudas, por dinero.
+n No descarto que fuera por dinero.
+npc: Nora: ¿Y por qué no lo echaron del pueblo? | And why wasn't he thrown out of the town?
+intent: Say that given the circumstances there was no choice, because a vet was essential.
+need say given the circumstances or no choice | circunstancias / remedio / opción / alternativa / otra salida / tocó
+need say a vet was essential | imprescindible / necesari* / necesit* / falta / primera necesidad / indispensable / único
+usted
++ Dadas las circunstancias, no quedaba más remedio: un veterinario era imprescindible.
++ No había otra salida, porque necesitábamos un veterinario.
+y Porque, dadas las circunstancias, no nos quedó más remedio: era imprescindible.
+y No quedó más remedio que perdonarlo, porque hacía falta un veterinario.
+y Dadas las circunstancias, lo necesitábamos: era el único.
+n Porque era buena persona.
+n Sí lo echaron.
+
+## c1-24 xs-c1-24 | La estatua
+brief: You're on the jury that judges a statue for the town square. Discuss it with Álvaro, another member. Use usted.
+npc: Álvaro: Yo la encuentro superior, francamente. ¿Y usted? | I find it outstanding, frankly. And you?
+intent: Say that it doesn't convince you: it seems to you of doubtful quality.
+need say it doesn't convince you | no (me )?(convence|gusta|entusiasma|comparto|coincido|la veo|lo veo) / no estoy / discrep* / lamento / al contrario / no
+need say doubtful quality | dudosa / deficiente / mala / floja / vulgar / pobre / mediocre / deja mucho
+usted
++ A mí no me convence. Me parece de calidad dudosa.
++ Discrepo: la encuentro deficiente, de calidad más que dudosa.
+y No me convence, don Álvaro, me parece de calidad dudosa.
+y La verdad, no me gusta: la veo bastante vulgar.
+y No comparto su opinión. Es de una calidad muy dudosa.
+n A mí también me parece superior.
+n Es muy grande.
+npc: Álvaro: ¡Qué disparate! Es fuera de lo común. | What nonsense! It's out of the ordinary.
+intent: Admit that it's unusual, but say that it's out of place in that square.
+need admit it's unusual | común / inesperad* / original / rar* / distint* / diferente / inusual / cierto / verdad / razón / admit* / reconozc*
+need say it's out of place | fuera de lugar / no encaja / inapropiad* / inadecuad* / no es (el lugar|apropiad*|adecuad*) / desentona / no va con
+usted
++ Reconozco que es fuera de lo común, pero está fuera de lugar en esa plaza.
++ Es original, no lo niego, pero en esa plaza no encaja.
+y Sí, admito que es fuera de lo común, pero en esa plaza queda fuera de lugar.
+y Es cierto que es poco corriente. Aun así, no encaja en la plaza.
+y Le reconozco lo original, pero me parece fuera de lugar ahí.
+n Tiene razón, es una belleza.
+n No es para tanto.
+npc: Álvaro: ¿Y qué propone? No vamos a pedirle que empiece de cero. | And what do you suggest? We're not going to ask her to start from scratch.
+intent: Suggest that she correct one detail, and say that you would settle for that.
+need suggest a correction | corr* / cambi* / subsan* / arregl* / modific* / quit* / retoc* / mejor*
+need say one detail | detalle* / una cosa / aretes / rostro / cara / manos / sombrero / falla* / error* / brazo*
+need say you'd settle for that | conform* / basta* / acept* / con eso / suficiente / contento
+usted
++ Que corrija un detalle, el sombrero, y con eso me conformo.
++ Propongo que le cambie la cara. Yo me conformaría con eso.
+y Que subsane un solo detalle: los aretes. Con eso me conformo.
+y Podría corregir un detalle, las manos. A mí me bastaría.
+y Que quite los aretes, que son un error, y con eso me conformaría.
+n Que la tumben.
+n Que corrija un detalle.
+npc: Álvaro: Es razonable. ¿Lo decidimos por consenso? | That's reasonable. Shall we decide by consensus?
+intent: Say you agree, and ask him not to look the other way next time.
+need agree | conforme / acuerdo / claro / sí / perfecto / por supuesto / me parece / bien
+need ask him not to turn a blind eye | vista gorda / por alto / mire para / mirar para / otro lado / ojo
+usted
++ Estoy conforme. Pero la próxima vez no haga la vista gorda.
++ De acuerdo, por consenso, y que nadie haga la vista gorda la próxima vez.
+y Sí, por consenso. Eso sí, la próxima vez no haga la vista gorda.
+y Me parece bien, pero le pido que no haga la vista gorda otra vez.
+y Conforme. Y la próxima vez, por favor, no mire para otro lado.
+n Sí, por consenso.
+n No estoy de acuerdo.
+
+## c1-25 xs-c1-25 | El carro de don Efraín
+brief: Don Efraín is trying to sell you his car. Haggle politely. Use usted.
+npc: Don Efraín: Está regalado: veinte millones. Es una ganga. | It's a giveaway: twenty million. It's a bargain.
+intent: Say that for a car of that age it costs an arm and a leg.
+need say it's expensive | ojo de la cara / caro / carísimo / mucho / costoso / excesiv* / dinero / platal / no es (ninguna )?ganga
+need say its age | años / viejo / edad / antigü* / modelo
+usted
++ Para un carro de esa edad, cuesta un ojo de la cara.
++ ¿Veinte millones? Por un carro tan viejo me parece carísimo.
+y Don Efraín, un carro con tantos años no es ninguna ganga: cuesta un ojo de la cara.
+y Para ser un modelo tan viejo, me parece muy caro.
+y Para la edad que tiene, vale un ojo de la cara.
+n Me parece bien, me lo llevo.
+n Es un carro muy lindo.
+npc: Don Efraín: Por fuera está impecable. Mírelo por dentro. | On the outside it's impeccable. Look inside.
+intent: Say that the appearance is fine, but that you've been told the engine is no use at all.
+need say the appearance is fine | apariencia / aspecto / por fuera / pinta / se ve / bonito / luce
+need say the engine | motor
+need say it's no use | no sirve / trasto / dañad* / mal / inútil / deja mucho / deficiente / catastróf* / no funciona
+usted
++ La apariencia es buena, pero me dijeron que el motor no sirve para nada.
++ Por fuera está bien; el motor, según me contaron, es un trasto.
+y De aspecto está bien, pero me dijeron que el motor no sirve para nada.
+y Se ve muy bien, pero según dicen el motor deja mucho que desear.
+y Por fuera está perfecto, pero tengo entendido que el motor está muy mal.
+n El motor es excelente.
+n Me gusta mucho por dentro.
+npc: Don Efraín: ¡Calumnias! Además, usted tiene fama de ser un duro para la mecánica. | Slander! Besides, you have a reputation for being a whizz at mechanics.
+intent: Say that you're clumsy with engines; the one who's good at it is your sister.
+need say you're clumsy | torpe / mal* / negad* / no sé / no se me da / no soy / inútil / no entiendo
+need say your sister is good at it | hermana
+usted
++ Yo soy torpe para los motores. La dura es mi hermana.
++ No, a mí no se me da bien. La que es buena para eso es mi hermana.
+y Soy muy torpe con los motores; a la que se le dan bien es a mi hermana.
+y No, yo soy malo para eso. La que sabe de motores es mi hermana.
+y No se me da nada bien la mecánica; mi hermana sí es una dura.
+n Sí, soy un duro, no hay quien me gane.
+n Mi hermana también quiere un carro.
+npc: Don Efraín: Pues tráigala. ¿Y cuánto ofrece usted? | Well, bring her along. And how much are you offering?
+intent: Offer ten million, and say that that way both of you come out ahead.
+need offer ten million | diez / 10
+need say both come out ahead | los dos / ambos / ganamos / gana / salimos / usted y yo / a los dos
+usted
++ Le ofrezco diez millones, y así salimos ganando los dos.
++ Diez millones. Así ambos ganamos.
+y Le doy diez millones, y los dos salimos ganando.
+y Diez, don Efraín. Así ganamos los dos.
+y Ofrezco diez millones; así, usted y yo quedamos contentos.
+n Le doy los veinte.
+n Diez millones, ni un peso más.
+
+## c1-26 xs-c1-26 | La decisión
+brief: Your friend Pilar asks how you decided to sell the farm. Use tú.
+npc: Pilar: ¿De verdad la vendiste? ¿Cuándo lo decidiste? | Did you really sell it? When did you decide?
+intent: Say that you slept on it and that it dawned on you that you weren't happy there.
+need say you slept on it | almohada / lo pens* / vueltas / reflexion* / dándole vueltas / le di vueltas / lo consult*
+need say it dawned on you | cuenta
+need say you weren't happy there | feliz / content* / gust* / quería / bien / felic*
++ Lo consulté con la almohada y caí en la cuenta de que allá no era feliz.
++ Después de consultarlo con la almohada, me di cuenta de que no estaba contento.
+y Lo consulté con la almohada y me di cuenta de que no era feliz ahí.
+y Le di muchas vueltas, hasta que caí en la cuenta de que no estaba contenta.
+y Reflexioné mucho y caí en la cuenta de que yo allá no era feliz.
+n Sí, la vendí ayer.
+n No sé, se me ocurrió.
+npc: Pilar: ¿Y qué dijo tu hermana, que no tiene pelos en la lengua? | And what did your sister say, seeing as she doesn't mince her words?
+intent: Say that she hinted that you were a coward, and that then she blurted out that she was glad.
+need say she hinted | insinu* / dio a entender / dar a entender / sugir*
+need say a coward | cobarde / cobardía / gallina / miedos*
+need say she blurted out that she was glad | soltó / escap* / confes* / dijo / admit*
+need say she was glad | alegr* / content* / feliz
++ Me insinuó que yo era un cobarde, y después soltó que se alegraba.
++ Dio a entender que era una cobardía, pero luego me soltó que estaba feliz.
+y Primero insinuó que yo era cobarde y luego soltó que se alegraba.
+y Dio a entender que era un cobarde, pero al final soltó que se alegraba mucho.
+y Insinuó que era una gallina y después confesó que estaba contenta.
+n No dijo nada.
+n Dijo que se alegraba.
+npc: Pilar: ¡Típico! ¿Y tu papá? Se habrá quedado mudo. | Typical! And your father? He must have been speechless.
+intent: Say that he stammered something, and then pointed out that the cow was his.
+need say he stammered | balbuce* / murmur* / mascull* / tartamude*
+need say he pointed out | puntualiz* / aclar* / precis* / advirt* / dijo / recordó / señal*
+need say the cow was his | vaca
++ Balbuceó algo, y después puntualizó que la vaca era suya.
++ Murmuró algo y luego aclaró que la vaca era de él.
+y Balbuceó algo que no entendí y luego aclaró que la vaca era suya.
+y Balbuceó y después puntualizó que la vaca era de él.
+y Masculló algo y precisó que la vaca le pertenecía.
+n Se quedó mudo.
+n Dijo que la vaca era suya.
+npc: Pilar: ¿Y no te arrepientes? Yo me estaría rompiendo la cabeza. | And don't you regret it? I'd be racking my brains.
+intent: Say no: you're aware of what you lose, but you sleep better now.
+need say no | no / en absoluto / para nada / nunca / ni un poco
+need say you're aware | consciente / sé / cuenta / conozco
+need say you sleep better | duermo / dorm*
++ No. Soy consciente de lo que pierdo, pero ahora duermo mejor.
++ En absoluto: sé lo que pierdo, pero duermo mucho mejor.
+y No, aunque soy consciente de lo que pierdo. Duermo mejor.
+y Para nada. Me doy cuenta de lo que dejo, pero duermo tranquilo.
+y No me arrepiento; soy consciente de lo que perdí, pero duermo mejor.
+n Sí, me arrepiento todos los días.
+n No, para nada.
+
+## b1-08 xs-b1-08 | La sala de ensayo
+brief: You look after a room where bands rehearse. Iván, a musician you don't know, has come to see it. Use usted.
+npc: Iván: Buenas. ¿Se puede fumar aquí? | Hello. Can one smoke here?
+intent: Say that it's forbidden, but that he may smoke outside.
+need say it's forbidden | prohibid* / no se puede / no está permitid* / no se permite / prohíbe / no puede
+need say he may outside | afuera / fuera / patio / calle / terraza / balcón
+usted
++ No, está prohibido, pero puede fumar afuera.
++ Aquí no se puede fumar, pero en el patio sí.
+y No, señor, está prohibido fumar aquí. Afuera sí puede.
+y No está permitido, pero afuera sí se puede.
+y No se permite fumar adentro; puede hacerlo en la calle.
+n Sí, claro.
+n No, está prohibido.
+npc: Iván: Está bien. ¿Y hay que traer los instrumentos? | All right. And do we have to bring our instruments?
+intent: Say that it isn't necessary to bring the drums, but that they have to bring the guitars.
+need say the drums aren't necessary | no (es necesario|hace falta|hay que|tienen que|tiene que|necesita*|es obligatorio) / no
+need name the drums | batería / tambor*
+need say they must bring the guitars | guitarra*
+usted
++ No es necesario traer la batería, pero hay que traer las guitarras.
++ La batería no hace falta; las guitarras sí tienen que traerlas.
+y No hace falta que traigan la batería, pero sí las guitarras.
+y No tienen que traer batería, pero hay que traer las guitarras.
+y La batería no es necesaria, no. Las guitarras sí hay que traerlas.
+n Sí, hay que traer todo.
+n La batería es nueva.
+npc: Iván: ¿Y me podría guardar unas cosas hasta el lunes? | And could you keep some things for me until Monday?
+intent: Refuse politely and give a reason.
+need refuse politely | pena / siento / lamento / lástima / me encantaría / quisiera / perdone / disculpe / imposible / no puedo
+need give a reason | es que / porque / no hay / no tengo / no tenemos / está / cerrad* / prohib* / lunes
+usted
++ Me da pena, pero no puedo: es que el lunes está cerrado.
++ Lo siento mucho, no puedo, porque no hay espacio.
+y Qué pena con usted, pero no puedo. Es que no hay espacio.
+y Lo siento, pero no puedo porque no tenemos dónde guardarlas.
+y Me encantaría, pero no puedo, es que está prohibido.
+n Sí, con mucho gusto.
+n No.
+npc: Iván: No hay problema. Entonces nos quedamos hasta las doce. | No problem. Then we'll stay until twelve.
+intent: Ask him to leave the room clean and to hand in the key to you before he goes.
+need ask for the room to be clean | limpi* / orden* / aseo / barr* / recoj*
+need ask for the key | llave*
+usted
++ Le pido que deje la sala limpia y que me entregue la llave antes de irse.
++ Por favor, dejen todo limpio y entrégueme la llave antes de salir.
+y ¿Podría dejar la sala limpia y entregarme la llave antes de irse?
+y Bueno, pero deje todo limpio y tráigame la llave.
+y Quiero que dejen la sala limpia y que me devuelvan la llave.
+n Está bien, hasta las doce.
+n Deje la sala limpia.
+
+## b1-10 xs-b1-10 | Una señora perdida
+brief: Your elderly aunt has wandered off in a shopping centre. Describe her to the guard. Use usted.
+npc: Vigilante: Tranquila. ¿Cómo es su tía? | Don't worry. What is your aunt like?
+intent: Say that she's about eighty, short, and has white hair tied back.
+need say her age | ochenta / 80
+need say she's short | baj* / pequeñ* / bajit* / chiquit*
+need say her hair is white | blanco / blanca / canas / canos* / canoso
+usted
++ Tiene unos ochenta años, es bajita y tiene el pelo blanco, recogido.
++ Es una señora de unos ochenta años, baja, con el pelo blanco recogido.
+y Tiene más o menos ochenta años, es bajita y lleva el pelo blanco recogido.
+y Es bajita, de pelo blanco, y debe tener unos ochenta años.
+y Es una señora mayor, de ochenta años, muy bajita y con el pelo blanco.
+n Es muy amable.
+n Tiene ochenta años y es alta.
+npc: Vigilante: ¿Y qué ropa lleva? | And what is she wearing?
+intent: Say that she's wearing a green coat, and describe the bag she's carrying.
+need say a green coat | verde
+need describe the bag | bolso / bolsa / cartera / maleta / mochila
+usted
++ Lleva un abrigo verde y una cartera negra muy grande.
++ Tiene puesto un abrigo verde, y lleva un bolso de cuero viejo.
+y Lleva un abrigo verde y un bolso rojo en el que cabe de todo.
+y Un abrigo verde, y lleva una bolsa de tela.
+y Tiene un abrigo verde y una cartera café de cuero.
+n Lleva un abrigo.
+n Lleva un bolso grande.
+npc: Vigilante: ¿Dónde la vio por última vez? | Where did you last see her?
+intent: Say that it was in the café that is at the far end, to the right of the escalators.
+need say the café | café / cafetería
+need say where it is | fondo / derecha / escaleras / al lado
+usted
++ En la cafetería que está al fondo, a la derecha de las escaleras.
++ La vi en el café que queda al fondo, a la derecha de las escaleras eléctricas.
+y En la cafetería del fondo, la que está a la derecha de las escaleras.
+y Estábamos en el café que está al fondo, al lado de las escaleras.
+y Fue en la cafetería que queda a la derecha, al fondo.
+n No me acuerdo.
+n En la entrada.
+npc: Vigilante: Ya la buscamos. ¿Cómo la reconozco si habla? | We'll look for her. How will I recognise her if she speaks?
+intent: Say what her character is like, and what she likes talking about most.
+need say what she's like | es / tiene / parece / muy
+need say what she likes talking about | habl* / cont* / pregunt* / gusta* / conversa*
+usted
++ Es muy alegre, y lo que más le gusta es hablar de sus gatos.
++ Es terca y habladora: les cuenta a todos la historia de su pueblo.
+y Es muy habladora y lo que más le gusta es hablar de sus nietos.
+y Tiene un carácter fuerte y siempre habla de política.
+y Es muy amable, y le encanta contar historias de su juventud.
+n No sé.
+n Gracias, señor.

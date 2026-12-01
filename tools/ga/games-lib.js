@@ -633,7 +633,7 @@ module.exports = function (D) {
     if (P[0] === 'N') { const n = +P[1], nn = noun(P[2]); return { bad: CARD[n] + ' ' + nn.np, a: numNoun(n, nn.w), pool: [CARD[n] + ' ' + nn.w, CARD[n] + ' ' + L(nn.w), CARD[n] + ' ' + E(nn.w)] }; }
     const [k, w0] = P, w = (w0 || '').replace(/_/g, ' ');
     const sh = GA.shapes(w);
-    if (k === 'L') return { bad: w, a: L(w), pool: [E(w)].concat(sh), w: 'séimhiú' };
+    if (k === 'L') { const uru = /(^| )(sa|den|don)$/i.test(ctx.before); return { bad: w, a: L(w), pool: (uru ? sh.filter(z => z !== E(w)) : [E(w)].concat(sh)).concat(uru ? noun2(w) : []), w: 'séimhiú' }; }   // sa bpáirc is allowed
     const syst = /\b(ar|ag|as|leis|roimh|chuig|thar|tríd) an$|faoin$|ón$/i.test(ctx.before);   // the séimhiú system is allowed too: typed
     if (k === 'E') return { bad: w, a: E(w), x: syst ? [L(w)] : [], pool: syst ? sh.filter(z => z !== L(w)).concat(noun2(w)) : [L(w)].concat(sh), w: 'urú' };
     if (k === 'EL') return { bad: L(w), a: E(w), pool: [w].concat(sh), w: 'urú' };

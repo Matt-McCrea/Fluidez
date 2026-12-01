@@ -14,12 +14,12 @@ window.GameRound = window.Round.make({
   },
   // "Mine is right too" (js/accepted.js)
   claim: function (prompt, said) { if (window.Accepted) window.Accepted.add(prompt, said); },
-  // what the end screen says about what is known by now (the words are js/arcade.js's)
+  known: function (cfg) { return window.GameItems.knownCounts(cfg.kind, cfg.tile); },
+  // what else the end screen says (the words are js/arcade.js's)
   cover: function (cfg) {
     var H = window.GameRound.adapter.says || {}, out = [];
-    if ((cfg.kind === 'sword' || cfg.kind === 'smix') && H.words) out.push(H.words(cfg.theme));
-    if (cfg.kind === 'sphrase' && H.phrases) {
-      out.push(H.phrases(cfg.themes));
+    if (cfg.kind === 'sword' && cfg.theme && H.words) out.push(H.words(cfg.theme));
+    if (cfg.kind === 'sphrase') {
       var r = window.GameItems.mineReady(cfg.themes);
       if (r.low) out.push('Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.');
     }

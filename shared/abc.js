@@ -308,6 +308,8 @@ window.ABC = (function () {
     var LET = cfg.letters, BY = {}, IDS = [];
     LET.forEach(function (l) { BY[l.id] = l; IDS.push(l.id); });
     var ALPHA = cfg.alphabet;                        // ids in dictionary order
+    // a button with the drawn speaker on it (no emoji)
+    function iconed(cls, fn, label) { var b = button(cls, null, fn, label); b.appendChild(window.Round ? window.Round.icon() : document.createTextNode('🔊')); return b; }
     function host() { return document.getElementById('stage-host'); }
     function nat(text, cls) { return cfg.node(text, cls); }
     function sfx(kind, combo) { if (soundOn() && window.GameScore) window.GameScore.sfx(kind, combo); }
@@ -337,7 +339,7 @@ window.ABC = (function () {
     // ---- what is known -------------------------------------------------------------
     var KINDS_NEEDED = 3, RIGHTS_NEEDED = 4, DAYS_NEEDED = 2;
     function dayOf(ms) { return Math.floor((ms - new Date(ms).getTimezoneOffset() * 60000) / 864e5); }
-    /* Days with a right answer since the last miss. An entry from before days were kept: its last right day, if any. */
+    /* Days with a right answer. An entry from before days were kept: its last right day, if any. */
     function daysOf(e) { return e.d != null ? e.d : e.r > 0 ? 1 : 0; }
     function status(id) {
       var e = load().L[id];
@@ -357,6 +359,7 @@ window.ABC = (function () {
         if (ld !== td) d++;
         e.d = d; e.ld = td;
         e.r = (e.r || 0) + 1;
+        if (e.slip) { e.sn = (e.sn || 0) + 1; if (e.sn > 1) { delete e.slip; delete e.sn; } }
         e.t = Date.now();
         if (!e.kn && Object.keys(e.k).length >= KINDS_NEEDED && e.r >= RIGHTS_NEEDED && e.d >= DAYS_NEEDED) { e.kn = 1; now.push(id); }
       });
@@ -364,14 +367,16 @@ window.ABC = (function () {
       if (now.length) passLessons(now);
       return now;
     }
-    function miss(ids) {
+    function miss(ids, kind) {
       uniq(ids).forEach(function (id) {
         if (!BY[id]) return;
         var e = entry(id);
+        e.w = (e.w || 0) + 1; e.t = Date.now();
+        // one miss is a slip: a known letter stays known until it is missed in another game too, with fewer than two right answers between
+        if (e.kn && (!e.slip || e.slip === (kind || '?'))) { e.slip = kind || '?'; e.sn = 0; return; }
         if (e.kn && lost.indexOf(id) === -1) lost.push(id);      // said at the end of the round
-        e.r = 0; e.d = 0; e.w = (e.w || 0) + 1; e.t = Date.now();
-        delete e.ld;
-        delete e.kn;
+        e.r = Math.max(0, (e.kn ? RIGHTS_NEEDED : e.r || 0) - 2);            // a miss takes two right answers away, not all
+        delete e.kn; delete e.slip; delete e.sn;
       });
       save();
     }
@@ -421,7 +426,7 @@ window.ABC = (function () {
         ready: !st || (log.length >= NEED_OF && right >= needRight() && k >= NEED_KINDS && !left.length && !leftR.length) };
     }
     function badly() { var log = load().P.log.slice(-10), r = 0; log.forEach(function (x) { r += x[1]; }); return log.length >= 8 && r <= log.length / 2; }
-    /* From 0 (met) to 1 (known): four right since the last miss, in three kinds of game, on two days. */
+    /* From 0 (met) to 1 (known): four right (a miss takes two away), in three kinds of game, on two days. */
     function near01(id) {
       if (status(id) === 'known') return 1;
       var e = load().L[id];
@@ -436,12 +441,12 @@ window.ABC = (function () {
     }
     function nearText(id) {
       var e = load().L[id] || {}, r = Math.min(RIGHTS_NEEDED, e.r || 0), k = Math.min(KINDS_NEEDED, Object.keys(e.k || {}).length), st = status(id);
-      if (st === 'known') return 'Known. A miss makes it a letter to practise again.';
+      if (st === 'known') return 'Known. Missed in two kinds of game, it is a letter to practise again.';
       if (st === 'new') return 'Not met yet.';
-      return 'Right ' + r + ' of ' + RIGHTS_NEEDED + ' times since the last miss, in ' + k + ' of ' + KINDS_NEEDED + ' kinds of game' +
+      return 'Right ' + r + ' of ' + RIGHTS_NEEDED + ' times, in ' + k + ' of ' + KINDS_NEEDED + ' kinds of game' +
         (r === RIGHTS_NEEDED && k === KINDS_NEEDED ? '. One more right answer on another day.' : '.');
     }
-    var KNOWN_LINE = 'A letter is known when you have got it right 4 times since the last miss, in 3 different kinds of game, on 2 different days.';
+    var KNOWN_LINE = 'A letter is known when you have got it right 4 times, in 3 different kinds of game, on 2 different days. A miss takes two of the four away.';
     /* All the letters of a lesson of the course known: the lesson counts as passed. */
     function passLessons(now) {
       now.forEach(function (id) {
@@ -1073,7 +1078,7 @@ window.ABC = (function () {
     function say(text) { if (text && soundOn() && cfg.has(text)) cfg.play(text); }
     function speaker(text, cls) {
       if (!text || !cfg.has(text)) return null;
-      return button('abc-spk' + (cls ? ' ' + cls : ''), '🔊', function (e) { if (e && e.stopPropagation) e.stopPropagation(); cfg.play(text); }, 'Hear it');
+      return iconed('abc-spk' + (cls ? ' ' + cls : ''), function (e) { if (e && e.stopPropagation) e.stopPropagation(); cfg.play(text); }, 'Hear it');
     }
 
     /* ==========================================================================
@@ -1211,7 +1216,7 @@ window.ABC = (function () {
         sfx(res, combo);
       }
       function tally(res, rightIds, wrongIds, kind, noCredit) {
-        if (wrongIds && wrongIds.length) { miss(wrongIds); wrongIds.forEach(function (id) { if (missed.indexOf(id) === -1) missed.push(id); }); }
+        if (wrongIds && wrongIds.length) { miss(wrongIds, kind); wrongIds.forEach(function (id) { if (missed.indexOf(id) === -1) missed.push(id); }); }
         if (rightIds && rightIds.length && !noCredit) {
           rightIds.forEach(function (id) { touched[id] = 1; });
           celebrate(credit(rightIds, kind));
@@ -1244,7 +1249,7 @@ window.ABC = (function () {
         more = more || {};
         mark(res);
         if (cur.kind !== 'pairs' && !cur.noCredit && !(cur.kind === 'write' && res === 'near')) count(cur.gameKey, res === 'good');
-        if (cur.kind !== 'pairs') tally(res, res === 'wrong' ? [] : right, wrong, cur.game, cur.noCredit);
+        if (cur.kind !== 'pairs') tally(res, res === 'wrong' ? [] : right, cur.noMiss ? [] : wrong, cur.game, cur.noCredit);
         shell.dataset.state = res;
         if (cur.say && (res !== 'wrong' || !more.quiet) && cur.kind !== 'write') say(cur.say);
         if (res === 'good' && !more.hold) {
@@ -1322,7 +1327,7 @@ window.ABC = (function () {
         r.appendChild(nat(L.ch, 'abc-fb-ch'));
         var m = el('span', 'abc-fb-m');
         m.appendChild(el('b', null, L.snd ? L.snd + ', ' + L.name : L.name));
-        m.appendChild(lead ? el('span', null, hint(L)) : cfg.rich(el('span'), L.say));
+        m.appendChild(lead ? el('span', null, hint(L)) : cfg.rich(el('span'), cur && cur.noMiss && cfg.shapeNote && cfg.shapeNote(L) ? cfg.shapeNote(L) : L.say));
         r.appendChild(m);
         var sp = speaker(L.nm); if (sp) r.appendChild(sp);
         return r;
@@ -1374,9 +1379,9 @@ window.ABC = (function () {
         else if (s.k === 'mean') {
           box.appendChild(el('b', 'abc-mean', s.t));
           box.appendChild(el('span', 'abc-sub', s.sub));
-          if (s.say) { var b0 = button('abc-hear small', '🔊', function () { cfg.play(s.say); }, 'Hear it'); box.appendChild(b0); say(s.say); }
+          if (s.say) { var b0 = iconed('abc-hear small', function () { cfg.play(s.say); }, 'Hear it'); box.appendChild(b0); say(s.say); }
         } else if (s.k === 'hear') {
-          var b = button('abc-hear', '🔊', function () { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); cfg.play(s.say); }, 'Hear it again');
+          var b = iconed('abc-hear', function () { b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat'); cfg.play(s.say); }, 'Hear it again');
           box.appendChild(b);
           if (s.sub) box.appendChild(el('span', 'abc-sub', s.sub));
           // no sound in the room: the sound in letters instead, and nothing more to hear this round
@@ -1783,6 +1788,8 @@ window.ABC = (function () {
         tools.appendChild(bUndo); tools.appendChild(bClear);
         if (it.free) tools.appendChild(bShow); else if (order().length) tools.appendChild(bWatch);
         tools.appendChild(bDone);
+        // on a small screen, or without a finger to spare: past it, with nothing counted
+        tools.appendChild(button('abc-tool', "I can't", function () { if (!resolved) { it.noCredit = true; resolve('near', [], [], { note: 'Skipped. It does not count.', quiet: true }); } }));
         paintTools();
         keyFn = function (e) { if (e.key === 'Enter' && strokes.length) { e.preventDefault(); finishDraw(); } else if (e.key === 'Backspace' || e.key === 'z') { e.preventDefault(); bUndo.click(); } };
         var WHY = { empty: 'Draw the letter first.', part: 'Part of the letter is missing. The letter is shown over yours.', outside: 'Some of it strays outside the letter. The letter is shown over yours.',
@@ -1873,7 +1880,7 @@ window.ABC = (function () {
         stop();
         var bk = gkey + ':' + md, val = timed ? score : good, prev = load().best[bk] || 0, pb = !o.noBest && val > prev;
         if (pb) { load().best[bk] = val; save(); }
-        load().P.rounds = (load().P.rounds || 0) + 1; save();
+        load().P.rounds = (load().P.rounds || 0) + 1; delete load().half; save();      // a round left half way is dropped when another is finished
         var opened = maybeOpen();
         clear(h);
         var over = el('div', 'g-over abc-over');
@@ -1912,7 +1919,7 @@ window.ABC = (function () {
           over.appendChild(letterRow(missed.slice(0, 8), 'learning'));
         }
         var back1 = lost.filter(function (id) { return status(id) !== 'known'; });
-        if (back1.length) over.appendChild(el('p', 'abc-why', chs(back1) + (back1.length === 1 ? ' was known and is' : ' were known and are') + ' to practise again, because of a miss. Get ' + (back1.length === 1 ? 'it' : 'them') + ' right a few times and ' + (back1.length === 1 ? 'it is' : 'they are') + ' known again.'));
+        if (back1.length) over.appendChild(el('p', 'abc-why', chs(back1) + (back1.length === 1 ? ' was known and is' : ' were known and are') + ' to practise again: missed in two kinds of game. Get ' + (back1.length === 1 ? 'it' : 'them') + ' right a few times and ' + (back1.length === 1 ? 'it is' : 'they are') + ' known again.'));
         var coming = Object.keys(touched).filter(function (id) { return status(id) === 'learning' && missed.indexOf(id) === -1; }).sort(function (a, b) { return near01(b) - near01(a); }).slice(0, 8);
         if (coming.length) {
           over.appendChild(el('h3', 'g-over-h', 'On the way'));
@@ -2109,7 +2116,7 @@ window.ABC = (function () {
     /* At the end of a round: the next letters, the letters missed, the game that fits, or a weak letter. */
     function nextThing(r) {
       var pt = pathThing(), g = going();
-      if (pt && pt.ready && r.good >= r.seen * 0.6) return { label: pt.label + ': ' + pt.name, why: r.game === 'learn' || g.n ? 'These went well. New ones are shown before they are asked.' : '', go: learn };
+      if (pt && pt.ready && r.good >= r.seen * 0.6) return { label: pt.label + ': ' + pt.name, why: r.game === 'learn' || g.n ? (r.good >= r.seen * 0.8 ? 'These went well.' : 'That is enough to go on.') + ' New ones are shown before they are asked.' : '', go: learn };
       var miss0 = r.missed.filter(function (id) { return status(id) !== 'known'; }).slice(0, 4);
       if (r.good < r.seen * 0.6 && miss0.length) return { label: 'Look again at ' + chs(miss0), why: 'Their cards once more, then a short round.', go: function () { round({ game: 'learn', again: miss0, step: load().P.cur, title: 'Practise' }); } };
       if (pt && !pt.ready) {
@@ -2117,6 +2124,7 @@ window.ABC = (function () {
         if (r.game === 'learn' && f && g.right >= g.n * 0.6) return { label: 'Play ' + f.en + ' with your letters', why: goingText(g), go: function () { round({ game: f.key }); } };
         return { label: pt.label, why: pt.sub, go: learn };
       }
+      if (!pt && !cfg.unlocked()) return { label: 'What next: every letter is met', why: 'Take the letters test, or open the word and grammar games.', go: function () { load().tab = 'play'; save(); hub(); } };
       var w = weakList()[0];
       if (w) return { label: 'Practise ' + BY[w].ch, why: 'Your weakest letter now: ' + nearText(w), go: function () { practise(w); } };
       return { label: 'Play again', again: true, go: function () { round(r.o); } };
@@ -2289,7 +2297,7 @@ window.ABC = (function () {
     }
     function soundButton() {
       var b = button('abc-soundb', null, function () { load().sound = soundOn() ? false : true; save(); hub(null, true); });
-      b.textContent = soundOn() ? '🔊' : '🔇';
+      if (soundOn() && window.Round) b.appendChild(window.Round.icon()); else b.textContent = soundOn() ? '🔊' : '🔇';
       b.setAttribute('aria-label', soundOn() ? 'Sound is on' : 'Sound is off');
       b.title = soundOn() ? 'Sound is on' : 'Sound is off';
       return b;
@@ -2323,11 +2331,17 @@ window.ABC = (function () {
         w.appendChild(pb);
       } else {
         var wk = weakList()[0];
+        if (!cfg.unlocked()) w.appendChild(allMet());
         var dn = button('abc-path', null, weakest);
         dn.appendChild(el('b', null, wk ? 'Practise your weakest letter' : 'Every letter is known'));
         if (wk) dn.appendChild(nat(BY[wk].ch, 'abc-path-n'));
         dn.appendChild(el('span', null, wk ? nearText(wk) : 'Play any game you like.'));
         w.appendChild(dn);
+      }
+      if (!metIds().length) {                                // before the first letter: one way in, and one for those who read
+        w.appendChild(el('p', 'arc-sub', 'The games come with the first letters.'));
+        w.appendChild(button('arc-wtbtn', 'I can read some letters already', knowScreen));
+        return;
       }
       w.appendChild(el('div', 'arc-group abc-ghead', 'Games with ' + (selMode() === 'met' ? 'the letters you have met' : 'the letters you chose')));
       var sel = el('div', 'abc-sel');
@@ -2387,6 +2401,16 @@ window.ABC = (function () {
       links.appendChild(button('arc-wtbtn', 'I can read more letters already', knowScreen));
       w.appendChild(links);
     }
+    /* Every letter met and the word games still closed: what to do next. */
+    function allMet() {
+      var b = el('div', 'abc-open');
+      b.appendChild(el('b', null, 'You have met every letter'));
+      b.appendChild(el('p', null, 'Take the letters test, or go on to the word and grammar games now. You can practise the letters there too.'));
+      b.appendChild(button('arc-btn on', 'Open the word and grammar games', function () { cfg.openMain(); cfg.nav.games(); }));
+      if (cfg.nav.exam) b.appendChild(button('arc-btn', 'Take the letters test', function () { cfg.nav.exam(); }));
+      return b;
+    }
+    function metAll() { return pathDone() && metIds().length === IDS.length; }
     var openSel = false;
     function bestText(k) {
       var v = load().best[k + ':' + mode()];
@@ -2561,12 +2585,12 @@ window.ABC = (function () {
     function practise(id) {
       var L = BY[id], ids = uniq([id].concat((L.look || []).filter(isMet).slice(0, 3)));
       shuffle(metIds()).forEach(function (x) { if (ids.length < 4 && ids.indexOf(x) === -1) ids.push(x); });
-      round({ game: 'mix', ids: ids, focus: id, mode: 't', title: 'Practise ' + L.name, noBest: true, onExit: function () { letterPage(id); } });
+      round({ game: 'mix', ids: ids, focus: id, mode: 't', title: 'Practise ' + L.ch, noBest: true, onExit: function () { letterPage(id); } });
     }
 
     var api = { open: open, line: line, hub: hub, letterPage: letterPage, entryCard: entryCard, round: round, practise: practise,
       isMet: isMet, ruleMet: ruleMet, rulesOf: rulesOf, allowed: allowedWord, nextStep: nextStep, steps: STEPS, rules: RULES, going: going, introduce: introduce, logAnswer: logAnswer, newFor: newFor, learn: learn, pathThing: pathThing, nextThing: nextThing, near01: near01, playable: playable, knowScreen: knowScreen, strokePaths: strokePaths,
-      status: status, counts: counts, credit: credit, miss: miss, allKnown: allKnown, maybeOpen: maybeOpen, selIds: selIds, selMode: selMode,
+      status: status, counts: counts, credit: credit, miss: miss, allKnown: allKnown, metAll: metAll, maybeOpen: maybeOpen, selIds: selIds, selMode: selMode,
       state: load, save: save, _reset: _reset, _rewords: _rewords, words: words, makeCtx: makeCtx, deal: deal, make: MK, games: cfg.games, letters: LET, by: BY, cfg: cfg, cur: null, looksLike: looksLike };
     return api;
   }

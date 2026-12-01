@@ -21,11 +21,12 @@ describe('the table', () => {
     expect(RULES.map((r) => r.n)).toEqual(Array.from({ length: 41 }, (_, i) => i + 1));
     expect(new Set(RULES.map((r) => r.id)).size).toBe(41);
   });
-  test('rows 1 to 33 assert, 34 to 36 ask, 37 to 40 note and 41 is silent', () => {
+  test('rows 1 to 33 and 37 assert, 34 to 36 ask, 38 to 40 note and 41 is silent', () => {
     const tier = (a: number, b: number) => new Set(RULES.filter((r) => r.n >= a && r.n <= b).map((r) => r.tier));
     expect([...tier(1, 33)]).toEqual(['assert']);
     expect([...tier(34, 36)]).toEqual(['ask']);
-    expect([...tier(37, 40)]).toEqual(['note']);
+    expect([...tier(37, 37)]).toEqual(['assert']);
+    expect([...tier(38, 40)]).toEqual(['note']);
     expect([...tier(41, 41)]).toEqual(['silent']);
   });
   test('a rule that ships has its words, and one that does not says what it waits for', () => {
@@ -56,6 +57,7 @@ describe('an Assert names the cause, and says it only where it is certain', () =
     ['aspect-locked', ['Llovía cuando llegué.', 'It was raining when I arrived.', 'Llovió cuando llegué.'], ['Ayer estaba muy ocupada.', 'Yesterday I was very busy.', 'Ayer estuve muy ocupada.']],
     ['aspect-locked', ['Ayer fui al banco.', 'Yesterday I went to the bank.', 'Ayer iba al banco.']],
     ['ser-estar-locked', ['Estoy aburrido.', "I'm bored.", 'Soy aburrido.'], ['Estoy apurado.', "I'm in a hurry.", 'Soy apurado.']],
+    ['event-estar', ['La fiesta es en mi casa.', 'The party is at my place.', 'La fiesta está en mi casa.'], ['La clase es en inglés.', 'The class is in English.', 'La clase está en inglés.']],
     ['ser-estar-locked', ['El café está en La Candelaria.', 'The café is in La Candelaria.', 'El café es en La Candelaria.']],
     ['ser-estar-locked', ['Está lloviendo.', "It's raining.", 'Es lloviendo.'], ['Está lloviendo.', "It's raining.", 'Es lluvia.']],
     ['exp-subject', ['Me gusta el café.', 'I like coffee.', 'Yo me gusta el café.']],
@@ -153,7 +155,6 @@ describe('an Ask does not claim an error', () => {
 
 describe('a Note passes a right answer and says its point', () => {
   test.each<[Row, string]>([
-    [['La fiesta es en mi casa.', 'The party is at my place.', 'La fiesta está en mi casa.'], 'event-estar'],
     [['La casa se vendió.', 'The house was sold.', 'La casa fue vendida.'], 'passive-calque'],
     [['Se vendieron las casas.', 'The houses were sold.', 'Las casas fueron vendidas.'], 'passive-calque'],
     [['Se firmará el contrato.', 'The contract will be signed.', 'El contrato será firmado.'], 'passive-calque'],
@@ -190,7 +191,7 @@ describe('a Note passes a right answer and says its point', () => {
 describe('the gate: known errors must not mislead', () => {
   /** The rules that may name each tag of the contrastive review's battery. */
   const NAMES: Record<string, string[]> = {
-    'ser/estar': ['ser-estar-locked'], age: ['be-tener'], 'to be state': ['be-tener'], weather: ['weather', 'ser-estar-locked'], 'ser/estar loc': ['ser-estar-locked'],
+    'ser/estar': ['ser-estar-locked'], age: ['be-tener'], 'to be state': ['be-tener'], weather: ['weather', 'ser-estar-locked'], 'ser/estar loc': ['ser-estar-locked'], 'ser/estar event': ['event-estar'],
     'article job': ['article-job'], gustar: ['exp-subject', 'exp-agree', 'article-general'], 'verb+prep': ['no-prep', 'se-drop', 'inf-need', 'verb-prep'],
     'motion purpose': ['verb-prep'], just: ['verb-prep'], 'personal a': ['pers-a'], 'pedir/preguntar': ['lexical-pair:pedir-preguntar'], stranding: ['strand'],
     subj: ['mood-hard', 'cuando-future'], if: ['si-tense'], 'pret/imp': ['aspect-locked', 'ser-estar-locked'], 'lo le': ['se-lo'], 'do-support': ['finite-need'],

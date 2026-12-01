@@ -882,7 +882,7 @@ h2, .g-prompt, .g-over-score, .arc-stats-top h2, .arc-jugar-k, .arc-name, .arc-m
 }
 .arc-jugar-k { color:#fff; padding:12px 18px 0; font-size:2rem; line-height:1.15; }
 .arc-jugar-t { color:#fff; padding:0 18px; font-weight:700; }
-.arc-jugar-s { display:block; margin:0 !important; padding:22px 40% 12px 18px; color:#111; font-weight:600; }
+.arc-jugar-s { display:block; margin:0 !important; padding:14px 8px 12px 18px; color:#111; max-width:64%; font-weight:600; }
 .arc-mode { background:#fff; border:3px solid #111; }
 .arc-mode::before { width:12px; border-radius:0; background:var(--g, var(--accent)); }
 .arc-mode { padding-left:28px; }

@@ -665,7 +665,11 @@
        "en": "Who is in charge of the fund?",
        "x": "Cé atá i gceannas ar an gciste?",
        "alts": [
-        "Cé atá i gceannas ar an chiste?"
+        "Cé atá i gceannas ar an chiste?",
+        "Cé atá i mbun an chiste?",
+        "Cé atá i bhfeighil an chiste?",
+        "Cé atá i gceannas an chiste?",
+        "Cé atá freagrach as an gciste?"
        ],
        "why": "In charge of: i gceannas ar."
       }
@@ -1278,7 +1282,8 @@
        "en": "I did a diploma in adult education.",
        "x": "Rinne mé dioplóma san aosoideachas.",
        "alts": [
-        "Bhain mé dioplóma amach san aosoideachas."
+        "Bhain mé dioplóma amach san aosoideachas.",
+        "Rinne mé dioplóma san oideachas aosach."
        ],
        "why": "In the before a vowel: san."
       },
@@ -1294,7 +1299,9 @@
        "en": "Our homework is too difficult.",
        "x": "Tá ár n-obair bhaile ródheacair.",
        "alts": [
-        "Tá ár gcuid oibre baile ródheacair."
+        "Tá ár gcuid oibre baile ródheacair.",
+        "Tá an obair bhaile againn ródheacair.",
+        "Tá an obair bhaile s'againne ródheacair."
        ],
        "why": "Obair is feminine: obair bhaile."
       },
@@ -1312,7 +1319,8 @@
        "alts": [
         "Beidh cluiche peile ar siúl Dé Domhnaigh.",
         "Beidh cluiche peile ann ar an Domhnach.",
-        "Beidh cluiche peile ar siúl ar an Domhnach."
+        "Beidh cluiche peile ar siúl ar an Domhnach.",
+        "Beidh cluiche peile Dé Domhnaigh."
        ],
        "why": "Cluiche is masculine: no séimhiú."
       },
@@ -1331,7 +1339,8 @@
        "alts": [
         "Rinne na fochéimithe dul chun cinn mór.",
         "Tá an-dul chun cinn déanta ag na fochéimithe.",
-        "Rinne na fochéimithe an-dul chun cinn."
+        "Rinne na fochéimithe an-dul chun cinn.",
+        "Tá na fochéimithe tar éis dul chun cinn mór a dhéanamh."
        ],
        "why": "Dul chun cinn means progress."
       },
@@ -1888,7 +1897,12 @@
       {
        "en": "The proposer was not present.",
        "x": "Ní raibh an moltóir i láthair.",
-       "why": "Present, at a place, is i láthair."
+       "why": "Present, at a place, is i láthair.",
+       "alts": [
+        "Ní raibh an moltóir ann.",
+        "Bhí an moltóir as láthair.",
+        "Ní raibh an moltóir láithreach."
+       ]
       }
      ]
     },

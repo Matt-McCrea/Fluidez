@@ -20,7 +20,7 @@
     // lesson 4: the letters that never join forward, and long ū
     { id: 'dal', ch: 'د', nm: 'دَال', name: 'dāl', tr: 'd', lesson: 4, say: 'English d, tongue on the back of the teeth. Never joins the next letter.' },
     { id: 'dhal', ch: 'ذ', nm: 'ذَال', name: 'dhāl', tr: 'dh', lesson: 4, say: 'th as in this. Dāl with a dot.' },
-    { id: 'ra', ch: 'ر', nm: 'رَاء', name: 'rāʾ', tr: 'r', lesson: 4, say: 'A tapped or rolled r, as in Spanish pero. Sits low, never joins forward.' },
+    { id: 'ra', ch: 'ر', nm: 'رَاء', name: 'rāʾ', tr: 'r', lesson: 4, say: 'A rolled r: the tip of the tongue taps just behind the top teeth. Sits low, never joins forward.' },
     { id: 'zay', ch: 'ز', nm: 'زَاي', name: 'zāy', tr: 'z', lesson: 4, say: 'English z. Rāʾ with a dot.' },
     { id: 'waw', ch: 'و', nm: 'وَاو', name: 'wāw', tr: 'w / ū', lesson: 4, say: 'w as in well, or a long ū as in moon. Never joins forward.' },
     // lesson 5: the teeth family and the first heavy letters

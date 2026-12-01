@@ -78,7 +78,7 @@ function afal() {
         lam: [g('mudari'), g('madi'), SA(g('mudari')), ...oth.map(o => g('majzum', o))],
         lan: [g('mudari'), g('madi'), SA(g('mudari')), ...oth.map(o => g('mansub', o))],
         la: [g('madi'), SA(g('mudari')), ...oth.map(o => g('mudari', o))],
-        kana: [g('madi'), SA(g('mudari')), ...oth.map(o => g('mudari', o))],
+        kana: [g('madi'), ...oth.map(o => g('mudari', o))],
         majhul: [g('madi'), g('mudari_m'), g('mudari'), ...oth.map(o => g('madi_m', o))]
       };
       const all = Object.keys(F[tense] || {}).map(pp => fr.t === 'mustaqbal' ? SA(F[tense][pp]) : F[tense][pp]).concat(Object.values(F.madi || {}));
@@ -92,7 +92,7 @@ function afal() {
       if (!fr.e) return errs.push(`${where}: needs e`);
       // the cue names what the sentence cannot: the tense of a passive, and that an order is an order
       const who = fr.t === 'majhul' ? ({ huwa: 'it, he', hiya: 'it (f), she' }[p] || PERS_EN[p]) : PERS_EN[p];
-      const cue = fr.t === 'majhul' ? 'passive, ' + (tense === 'mudari_m' ? 'present, ' : 'past, ') + who : fr.t === 'amr' ? 'order, ' + who : who;
+      const cue = fr.t === 'majhul' ? 'passive, ' + (tense === 'mudari_m' ? 'present, ' : 'past, ') + who : fr.t === 'amr' ? 'order, ' + who : fr.t === 'kana' ? 'used to, was doing, ' + who : fr.t === 'mudari' ? 'present, ' + who : who;
       const q = dagger(fr.q);
       const row = { k: 'afal', q, c: v.en.replace(/^to /, '') + ' · ' + cue, a, o: shuffle(o, fr.q), e: fr.e,
         w: fr.w || WHY[fr.t], b: fr.b || v.b, t: fr.t, v: fr.v, p };
@@ -178,7 +178,8 @@ function attach(noun, i) {
   return i === 0 ? base + 'ِي' : base + suf;
 }
 // nouns that make no sense with a possessive, or no sense in this sentence
-const NO_POSS = new Set('نَاس مِصْر عَالَم شَمْس قَمَر رِيح اِمْرَأَة رَجُل بَيْض بَصَل تُفَّاح خُضَار'.split(' ').map(S));
+const NO_POSS = new Set('نَاس مِصْر عَالَم شَمْس قَمَر رِيح اِمْرَأَة رَجُل بَيْض بَصَل تُفَّاح خُضَار شَخْص نَار جَبَل أَسَد رِيَاضِيَّات بَحْر نَهْر سَمَاء أَرْض صَحْرَاء حَيَوَان فِيل بَقَرَة جَمَل ثَلْج مَطَر بَرْد حَرَارَة شِتَاء صَيْف رَبِيع خَرِيف طَقْس غَابَة جَزِيرَة رَمْل'.split(' ').map(S));
+const BODY_ONE = new Set(W.filter(w => w.th === 'body' && w.pos === 'n').map(w => S(w.ar)));              // a part of the body is not ours or theirs together
 const NO_POSS_I = { [S('زَوْجَة')]: [4, 5], [S('زَوْج')]: [1, 3, 5] };   // the forms that give nonsense: her wife, our husband
 const EN_PLURAL = new Set(['clothes', 'glasses']);
 const PREP = { // preposition: [my, your m, your f, his, her, our, your pl, their]
@@ -200,7 +201,7 @@ function damair() {
   nouns.filter(w => ['A1', 'A2'].indexOf(w.b) !== -1 && ['people', 'body', 'home', 'clothes', 'food', 'town', 'school', 'nature'].indexOf(w.th) !== -1 && !/,|\(/.test(w.en) && !/[اىو]$|ي$|ء$/.test(S(w.ar)) && !/^ال/.test(S(w.ar)) && !NO_POSS.has(S(w.ar)) && !/^noun/.test(w.en)).slice(0, 160).forEach((w, n) => {
     [0, 1, 3, 4, 5, 7].forEach(i => {
       if ((n + i) % 3) return;               // a third of the grid is plenty
-      if ((NO_POSS_I[S(w.ar)] || []).indexOf(i) !== -1) return;
+      if ((NO_POSS_I[S(w.ar)] || []).indexOf(i) !== -1 || i >= 5 && BODY_ONE.has(S(w.ar))) return;
       const joined = x => x.replace(/^اِ/, 'ا');   // after هٰذَا the alif of اِبْن joins and has no vowel
       const forms = POSS.map((_, j) => joined(attach(w.ar, j)));
       const pool = shuffle(forms.filter((_, j) => j !== i && !(i === 1 && j === 2) && !(i === 2 && j === 1)), w.ar + i);
@@ -261,8 +262,16 @@ function harakat() {
 // plausible wrong vowellings: swap the first vowel, or add or drop a shadda
 const ALSO_RIGHT = { 'دُوَار': ['دَوَار'] }, EXTRA_FAKE = { 'دُوَار': ['دُوَّار'] };   // دَوَار is said too, so it is not a wrong option
 function fakeVowels(ar) {
-  return rawFakeVowels(ar).filter(x => (ALSO_RIGHT[ar] || []).indexOf(x) === -1).concat(EXTRA_FAKE[ar] || []);
+  const ok = x => !BADSPELL.test(order(x)) && (ALSO_RIGHT[ar] || []).indexOf(x) === -1 && (ALSO_RIGHT[ar] || []).indexOf(order(x)) === -1;
+  const raw = rawFakeVowels(ar), out = raw.filter(ok).concat(EXTRA_FAKE[ar] || []);
+  if (out.length < raw.length) {                        // an impossible spelling went: the next vowel of the word is changed instead
+    const at = []; ar.replace(/[َ-ِ]/g, (m, i) => { at.push(i); return m; });
+    at.slice(1, 3).forEach(i => ['َ', 'ِ', 'ُ'].forEach(m => { const x = ar.slice(0, i) + m + ar.slice(i + 1); if (m !== ar[i] && ok(x) && out.indexOf(x) === -1) out.push(x); }));
+  }
+  return out;
 }
+/* what Arabic is never written with, so never an option: kasra on أ, fatḥa or ḍamma on إ, kasra or ḍamma before alif or ة */
+const BADSPELL = /أّ?ِ|إّ?[َُ]|[ُِ]ّ?[اة]|اِ?ا/;
 function rawFakeVowels(ar) {
   const out = [], V3 = ['َ', 'ِ', 'ُ'];
   const i = ar.search(/[َ-ِ]/);

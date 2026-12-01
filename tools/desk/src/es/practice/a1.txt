@@ -1,0 +1,91 @@
+// Practice sets of the A1 lessons that had only a few clicks (the form is the one of b2.txt).
+
+# gr-atributo-a1
+T My father is a taxi driver. => Mi papá es taxista. / Mi [papá|padre] es [taxista|conductor de taxi].
+T The students are Brazilian. => Los estudiantes son brasileños. / [Los estudiantes|Los alumnos] son (de) [brasileños|Brasil].
+T She's an excellent doctor. => Es una médica excelente. / (Ella) es una [médica|doctora] excelente. / (Ella) es una excelente [médica|doctora].
+T My grandparents aren't old. => Mis abuelos no son viejos. / Mis abuelos no son [viejos|ancianos].
+F Mi hermana es una enfermera. => Mi hermana es enfermera. | No article with a job on its own.
+F Las mesas son pequeño. => Las mesas son pequeñas. | The adjective matches: mesas, pequeñas.
+P Describe two people in your family: their job, where they're from and what they're like. || Mi mamá es profesora, es de Irlanda y es muy alegre. Mi hermano es cocinero; es alto y un poco tímido. || a job, with es and no article :: \bes (?!(?:un|una|el|la|de|muy)\b)[a-záéíóúñ]+(?:or|ora|er|era|ero|ista|ico|ica|ado|ada|ente|anta|ante)\b || where someone is from, with es de :: \bes de [A-ZÁÉÍÓÚ] || what someone is like, with es muy or an adjective :: \bes (?:muy|alt|baj|alegre|simp|amable|tímid|seri|divertid|inteligent|tranquil|generos|nervios)
+
+# gr-nucleo-verbal-a1
+T Who is it? It's us. => ¿Quién es? Somos nosotros. / ¿Quién es? Somos [nosotros|nosotras].
+T The class is on Monday, and the teacher (a man) is in his office. => La clase es el lunes y el profesor está en su oficina. / La clase es el lunes y el [profesor|profe|maestro] está en (su|la) oficina. / La clase es el lunes y el [profesor|profe] está en la oficina.
+T I'm a student, and I'm tired. (a woman) => Soy estudiante y estoy cansada.
+T They like these streets. => Les gustan estas calles. / (A ellos) les gustan estas calles. / A ellas les gustan estas calles.
+F El hospital es en el centro. => El hospital está en el centro. / El hospital queda en el centro. | Where a building is: estar.
+F Me gusta los perros. => Me gustan los perros. | Gustar agrees with what you like.
+P Write who you are, where you are now, what day it is, and one thing you like. || Soy Paul, soy estudiante y ahora estoy en la casa. Hoy es jueves. Me gustan los gatos. || who you are, with soy :: \bsoy\b || where you are, with estoy en :: \bestoy en\b || the day, with es :: \bes (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) || what you like, with me gusta or me gustan :: \bme gustan?\b
+
+# gr-nombres-propios-a1
+T Mr Ruiz works with Laura. => El señor Ruiz trabaja con Laura.
+T Good afternoon, Mr Ruiz. => Buenas tardes, señor Ruiz. / Buenas tardes, don Ruiz.
+T I want to travel to El Salvador and Peru. => Quiero viajar a El Salvador y a Perú. / Quiero viajar a El Salvador y (a) [Perú|al Perú].
+T Dr Díaz (a woman) isn't in her office. => La doctora Díaz no está en su oficina. / La doctora Díaz no está en [su oficina|la oficina|su consultorio].
+F Señora Gómez vive en el tercer piso. => La señora Gómez vive en el tercer piso. | Talking about someone: la señora Gómez.
+F El Juan es mi vecino. => Juan es mi vecino. | No article with a first name.
+P Write about two people you know, one with a title (señor, señora, doctor, profesora) and one with only the first name. Then greet the first one. || La señora Brown es mi vecina y vive con Peter. Peter trabaja en un colegio. Buenos días, señora Brown. || about someone, with el or la and a title :: \b(?:el|la) (?:señora?|doctora?|profesora?) [A-ZÁÉÍÓÚ] || the greeting, with the title and no article :: (?:días|tardes|noches|[Hh]ola),? (?:señora?|doctora?|profesora?) [A-ZÁÉÍÓÚ]
+
+# gr-masculino-a2
+T My favourite colour is red. => Mi color favorito es el rojo. / Mi color [favorito|preferido] es el rojo. / El rojo es mi color favorito.
+T We have a big problem. => Tenemos un problema grande. / Tenemos un [gran problema|problema grande|problema muy grande].
+T The map is on the table. => El mapa está en la mesa. / El mapa está [en|sobre|encima de] la mesa.
+T It's an easy topic. => Es un tema fácil.
+F La idioma es difícil. => El idioma es difícil. | El idioma: masculine, with -ma.
+F La verde es un color tranquilo. => El verde es un color tranquilo. | Colours are masculine: el verde.
+P Write about your favourite colour, and about a problem and a programme (on television or at work). || Mi color favorito es el verde. Tengo un problema con mi computador. Me gusta mucho el programa de las ocho. || a colour, with el :: \bel (?:rojo|azul|verde|amarillo|negro|blanco|gris|rosado|rosa|naranja|morado|café) || el or un with a word in -ma :: \b(?:el|un) (?:problema|programa|tema|sistema|idioma|clima)
+
+# gr-sustantivos-especiales-a2
+T My cousin (a woman) studies law in Bogotá. => Mi prima estudia Derecho en Bogotá. / Mi prima estudia [Derecho|derecho|leyes] en Bogotá.
+T There was a party on Friday. => Hubo una fiesta el viernes. / El viernes hubo una fiesta.
+T The meeting is in room four. => La reunión es en la sala cuatro. / La reunión es en [la sala|el salón] [cuatro|4].
+T I was born in Havana. => Nací en La Habana.
+F El concierto está en el parque. => El concierto es en el parque. | Events with ser: el concierto es.
+F Ayer hubieron dos accidentes. => Ayer hubo dos accidentes. | There was and there were: hubo, always singular.
+P Write what you study or studied, about an event last week with hubo, and when and where the next one is. || Estudié Historia en la universidad. La semana pasada hubo una fiesta en mi barrio. El próximo concierto es el sábado en el parque. || what you study :: \b(?:estudi|estudié|estudio)\w* || there was, with hubo :: \bhubo\b || the event, with es :: \bes (?:el|en|la|mañana|hoy)
+
+# gr-nombres-propios-b1
+T The Restrepos have a farm. => Los Restrepo tienen una finca. / La familia Restrepo tiene una finca.
+T The Cauca is a very long river. => El Cauca es un río muy largo. / El río Cauca es muy largo.
+T The Andes are in South America. => Los Andes están en América del Sur. / Los Andes [están|quedan] en [América del Sur|Suramérica|Sudamérica].
+T I'm reading One Hundred Years of Solitude. => Estoy leyendo Cien años de soledad. / [Estoy leyendo|Leo] Cien años de soledad.
+F Amazonas es un río enorme. => El Amazonas es un río enorme. / El río Amazonas es un río enorme. | Rivers take an article: el Amazonas.
+F Los Garcías son muy amables. => Los García son muy amables. | The surname stays as it is: los García.
+P Write about a family you know, a river or a mountain, and a book or a film. || Los Murphy son nuestros vecinos. El Shannon es el río más largo de Irlanda. Ayer vi Encanto. || a family, with los :: \b[Ll]os [A-ZÁÉÍÓÚ][a-zA-Záéíóúñ]+ || a river or a mountain, with el, la or los :: \b(?:[Ee]l|[Ll]a|[Ll]os) (?:río |monte |nevado )?[A-ZÁÉÍÓÚ][^.]*(?:río|montañ|alt|larg|agua|nieve|bonit|grande|cerro|pico|volcán)
+
+# gr-genero-especial-b1
+T My brother is a very good person. => Mi hermano es una persona muy buena. / Mi hermano es [una persona muy buena|muy buena persona|una muy buena persona].
+T The witness (a woman) didn't want to speak. => La testigo no quiso hablar. / La testigo no [quiso|quería] hablar.
+T There's an apple tree in the garden. => En el jardín hay un manzano. / [En el jardín|En el patio] hay un manzano. / Hay un manzano en el [jardín|patio].
+T The victim is a young man. => La víctima es un hombre joven. / La víctima es un [hombre joven|joven|muchacho].
+F Mi papá es un buen persona. => Mi papá es una buena persona. / Mi papá es buena persona. | Persona is always feminine.
+F El capital de Colombia es Bogotá. => La capital de Colombia es Bogotá. | La capital is the city; el capital is money.
+P Describe two people you know with persona, and say which fruit or fruit trees there are near your house. || Mi vecino Tom es una persona muy tranquila. Mi jefa es una buena persona. En mi calle hay un manzano y un naranjo. || una persona or buena persona :: \b(?:una|buena|buenas|mala) personas?\b || a tree or a fruit :: \b(?:manzan[oa]s?|naranj[oa]s?|limoner[oa]s?|limones|cerez[oa]s?|peral(?:es)?|peras?|ciruel[oa]s?|mangos?)\b
+
+# gr-numero-sustantivos-b1
+T I'm very hungry and very thirsty. => Tengo mucha hambre y mucha sed.
+T The kings of Spain live in Madrid. (the king and queen) => Los reyes de España viven en Madrid.
+T I don't feel like cooking. => No tengo ganas de cocinar. / No tengo ganas de [cocinar|hacer de comer].
+T Health is the most important thing. => La salud es lo más importante. / Lo más importante es la salud.
+F Tengo gana de un café. => Tengo ganas de un café. / Tengo ganas de tomar un café. / Tengo ganas de tomarme un café. | Tener ganas: always plural.
+F Los leys son nuevas. => Las leyes son nuevas. | La ley, las leyes.
+P Write what you feel like doing today, what you don't feel like doing, and where your glasses or scissors are. || Hoy tengo ganas de salir al parque. No tengo ganas de limpiar la casa. Mis gafas están en la cocina. || what you feel like, with tengo ganas de :: \btengo ganas de\b || what you don't feel like :: \b[Nn]o tengo ganas de\b || gafas or tijeras, in the plural :: \b(?:gafas|tijeras|lentes)\b
+
+# gr-oraciones-actitud-hablante-a1
+T Do you speak English? (formal) => ¿Habla usted inglés? / ¿(Usted) habla inglés?
+T When do you work? (to a friend) => ¿Cuándo trabajas? / ¿(Tú) cuándo trabajas? / ¿Cuándo trabajas tú?
+T I don't live in a house, I live in a flat. => No vivo en una casa, vivo en un apartamento. / No vivo en (una) casa, [vivo en un apartamento|sino en un apartamento].
+T Are you Colombian? No, I'm Canadian. (to a woman friend) => ¿Eres colombiana? No, soy canadiense. / ¿(Tú) eres [colombiana|de Colombia]? No, soy [canadiense|de Canadá].
+F ¿Haces tú trabajas aquí? => ¿Trabajas aquí? / ¿Tú trabajas aquí? / ¿Trabajas tú aquí? | No word for do: the verb asks the question.
+F ¿Qué vives, en Cali o en Bogotá? => ¿Dónde vives, en Cali o en Bogotá? / ¿En dónde vives, en Cali o en Bogotá? | Where: dónde.
+P Write three questions for someone you've just met (one yes or no question) and one sentence with no about yourself. || ¿De dónde eres? ¿Qué estudias? ¿Vives cerca? Yo no trabajo los lunes. || a question with a question word :: ¿[^?]*\b(?:[Dd]ónde|[Qq]ué|[Cc]uándo|[Cc]ómo|[Qq]uién|[Cc]uánt[oa]s?)\b[^?]*\? || a yes or no question :: ¿(?![^?]*(?:dónde|qué|cuándo|cómo|quién|cuánt|Dónde|Qué|Cuándo|Cómo|Quién|Cuánt))[^?]+\? || a sentence with no :: \b[Nn]o (?:me |te |se )?[a-záéíóúñ]+
+
+# fn-silencio-a1
+T Quiet, please, the film is starting. => Silencio, por favor, la película está empezando. / Silencio, por favor, [la película está empezando|está empezando la película|ya empieza la película|empieza la película|va a empezar la película|ya empezó la película].
+T Shhh, Dad is sleeping! => ¡Shhh, papá está durmiendo! / ¡Shhh, [papá está durmiendo|mi papá está durmiendo|papá duerme|está durmiendo papá]!
+T Quiet, please, I'm working. => Silencio, por favor, estoy trabajando. / Silencio, por favor, que estoy trabajando.
+T The sign says "Silence, please". => El letrero dice "Silencio, por favor". / El [letrero|aviso|cartel] dice "Silencio, por favor". / En el [letrero|aviso] dice "Silencio, por favor".
+F Silencioso, por favor. => Silencio, por favor. | The noun: silencio.
+F ¡Shhh! El bebé es durmiendo. => ¡Shhh! El bebé está durmiendo. / ¡Shhh! Está durmiendo el bebé. | Something happening now: estar.
+P You are in a library and two people you don't know are talking. Ask for quiet and say why. Then say it to a friend at home. || Silencio, por favor, estoy estudiando. ¡Shhh! El niño está durmiendo. || to people you don't know, with por favor :: [Ss]ilencio, por favor || why, with está or estoy :: \b(?:está|estoy|están|estamos) \w+(?:ando|endo) || to a friend :: \b[Ss]h+\b

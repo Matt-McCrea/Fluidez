@@ -52,6 +52,41 @@ window.NLItems = (function () {
     if (lo === 9) lo = 0;
     return window.Round ? window.Round.cap(opts && opts.flow, bandIx(playerBand()), lo) : Math.max(lo, bandIx(playerBand())) + 1;
   }
+  /* WHERE THE DESK TEACHES IT: a tense, or a whole game, is not dealt unasked (and the game does not stand on the home) before
+   * the learner's place has reached it (Round.past). Chosen by hand it always is. VERB_FROM: the verbs of the very start. */
+  var TENSE_FROM = { ott: 'A1 1.3', imp: 'A1 7.1', toek: 'A1 8.3', vtt: 'A1 9.1', hz: 'A1 9.3', ovt: 'A1 12.2', cond: 'A2' };
+  var GAME_FROM = { dehet: 'A1 3.1', geen: 'A1 3.1', mv: 'A1 3.2', volg: 'A1 5.3', verg: 'A1 8.2', er: 'A1 11.3' };
+  var VERB_FROM = { zijn: 'A1 1.1', heten: 'A1 1.1', hebben: 'A1 2.2', '': 'A1 2.2' };
+  function reached(from) { return !window.Round || window.Round.past(from, playerBand()); }
+  function taughtRow() {                         // one look at the place for each tense or game, not for each sentence
+    var m = {};
+    return function (g) { var f = (g.k === 'ww' ? TENSE_FROM[g.t] : GAME_FROM[g.k]) || ''; return f in m ? m[f] : (m[f] = reached(f)); };
+  }
+  function easyVerb(g) {
+    if (g.t !== 'ott' || g.b !== 'A1' || !presentForms(g)) return false;
+    if (VERB_FROM[g.v]) return reached(VERB_FROM[g.v]);
+    return reached(VERB_FROM['']) && !isIrreg(g);
+  }
+  /* At A1 the wrong forms of a verb in the present are the same verb's other forms of the present, not tenses never met. */
+  var FORMS = null, FORMS_N = -1;
+  function formsOf(v) {
+    var all = bank('ww');
+    if (!FORMS || FORMS_N !== all.length) {
+      FORMS = {}; FORMS_N = all.length;
+      all.forEach(function (r) { if (r.t === 'ott') (FORMS[r.v] = FORMS[r.v] || []).push(r); });
+    }
+    return FORMS[v] || [];
+  }
+  function presentForms(g) {
+    // a form that began its sentence has a capital there: here it has the case of this answer
+    var low = function (t) { return String(t).charAt(0).toLowerCase() + String(t).slice(1); }, up = g.a !== low(g.a), like = function (t) { t = low(t); return up ? t.charAt(0).toUpperCase() + t.slice(1) : t; };
+    var not = [g.a].concat(g.x || []).map(like), out = [];
+    formsOf(g.v).forEach(function (r) {
+      var f = like(r.a);
+      if (not.indexOf(f) === -1 && out.indexOf(f) === -1 && (r.x || []).map(like).indexOf(like(g.a)) === -1) out.push(f);
+    });
+    return out.length >= 2 ? [g.a].concat(shuffle(out).slice(0, 3)) : null;
+  }
   function answeredRight(id) { return id ? knownCard(stateOf(id)) : false; }
 
   // ---- the banks ---------------------------------------------------------------
@@ -102,14 +137,17 @@ window.NLItems = (function () {
 
   // ---- the gap items -------------------------------------------------------------
   function gapNote(g) {
-    return { note: g.w || null, noteAlt: g.wn || null, noteAltLabel: 'in het Nederlands' };       // English first, at every level
+    return { note: g.w ? g.w.replace(/^Hij: /, 'He, she or it: ') : null, noteAlt: g.wn || null, noteAltLabel: 'in het Nederlands' };       // English first, at every level
   }
+  function optionsOf(g) { return (g.k === 'ww' && g.t === 'ott' && playerBand() === 'A1' && presentForms(g)) || g.o; }
+  // a verb of a level the test vouches for is typed from the first time (its infinitive stands in the sentence)
+  function vouched(g) { return g.k === 'ww' && bandIx(g.b) < creditIx() && !((stateOf(gapId(g)) || {}).consecMiss > 0); }
   function gapItem(g, forceChoose) {
     var id = gapId(g), n = gapNote(g);
-    return { kind: g.k, play: (!forceChoose && answeredRight(id)) ? 'type' : 'choose', cefr: g.b || 'A1',
+    return { kind: g.k, play: (!forceChoose && (answeredRight(id) || vouched(g))) ? 'type' : 'choose', cefr: g.b || 'A1',
       topic: g.k + ':' + (g.t || ''), id: id, prompt: g.q.replace(/___+/g, '＿＿＿'), answer: g.a,
-      accept: [g.a].concat(g.x || []), options: shuffle(g.o.slice()),
-      sub: tenseName(g), peek: g.e || null, note: n.note, noteAlt: n.noteAlt, noteAltLabel: n.noteAltLabel,
+      accept: [g.a].concat(g.x || []), options: shuffle(optionsOf(g).slice()),
+      sub: tenseName(g), peek: g.e || null, easy: novice(), note: n.note, noteAlt: n.noteAlt, noteAltLabel: n.noteAltLabel,
       bonus: 20 };
   }
   /* WHICH VERBS (Werkwoorden sheet). data/irregular.js lists, per tense, the verbs whose forms
@@ -142,14 +180,25 @@ window.NLItems = (function () {
     if (only && only.length) {
       var f = pool.filter(function (g) { return only.indexOf(g.t) !== -1; });
       if (f.length) pool = f;
-    } else if (kind === 'ww' && novice()) {
-      var pr = pool.filter(function (g) { return g.t === 'ott' && g.b === 'A1'; });
-      if (pr.length) pool = pr;
+    } else {
+      var at = pool.filter(kind === 'ww' && novice() ? easyVerb : taughtRow());
+      if (at.length) pool = at;
+      else if (kind === 'ww' && novice()) {                   // the Verbs tile opened before the first verb lesson: the present
+        at = pool.filter(function (g) { return g.t === 'ott' && g.b === 'A1' && presentForms(g) && (VERB_FROM[g.v] || !isIrreg(g)); });
+        if (at.length) pool = at;
+      }
     }
     return pool;
   }
+  // in one round no sentence comes twice: what is left of a pool (a topic chosen goes up in level before it repeats, Round.cap)
+  function unasked(pool, opts) {
+    var d = opts && opts.done;
+    return d ? pool.filter(function (g) { return !d[window.Round.doneKey(g.q, g.a)]; }) : pool;
+  }
   function dealGap(kind, rng, opts) {
     var pool = gapPool(kind, opts);
+    if (!pool.length) return null;
+    pool = unasked(pool, opts);
     if (!pool.length) return null;
     var cap = capOf(opts, pool), pb = Math.min(cap, Math.max(bandIx(playerBand()), Math.min.apply(null, pool.map(function (g) { return bandIx(g.b); }))));
     var cands = pool.filter(function (g) { return bandIx(g.b) <= cap; });
@@ -163,19 +212,25 @@ window.NLItems = (function () {
       fresh = [cands.slice().sort(function (a, b) { return rec.lastIndexOf(a.q) - rec.lastIndexOf(b.q); })[0]];
     }
     var td = today();
-    /* The player's own level leads whatever the size of the bank (after misses it is lower, Round.cap): 65% at the
-     * level, 20% below it, 15% one band up, shared among the sentences there. A miss or a due card counts more inside its share. */
-    var nOf = { at: 0, up: 0, below: 0 }, side = function (g) { var d = bandIx(g.b) - pb; return d === 0 ? 'at' : d > 0 ? 'up' : 'below'; };
-    fresh.forEach(function (g) { nOf[side(g)]++; });
+    /* The player's own level leads whatever the size of the bank (after misses it is lower, Round.cap): 65% at the level, 15%
+     * one band up, 16% one band below and next to nothing further down, shared among the sentences there. */
+    var lead = -1;                                     // the highest level up to the learner's that there is something of
+    fresh.forEach(function (g) { var i = bandIx(g.b); if (i <= pb && i > lead) lead = i; });
+    if (lead === -1) lead = pb;
+    var nOf = {}, side = function (g) { return bandIx(g.b) - lead; };
+    fresh.forEach(function (g) { nOf[side(g)] = (nOf[side(g)] || 0) + 1; });
     var wOf = function (g) {
-      var sd = side(g), w = { at: 65, up: 15, below: 20 }[sd] / nOf[sd];
+      var sd = side(g), w = (window.Round ? window.Round.bandShare(sd) : 20) / nOf[sd];
+      if (tops && tops[g.t]) w /= 1 + tops[g.t];                     // the topics of a game take turns
       var st = stateOf(gapId(g));
       if (st && !st.learnt) { if (st.consecMiss > 0) w *= 4; else if (st.due <= td) w *= 3; }
       return w;
     };
+    var tops = opts && opts.grind && !(opts.topics && opts.topics.length) && !(opts.tenses && opts.tenses.length) ? (opts.grind.tops = opts.grind.tops || {}) : null;
     var total = fresh.reduce(function (s, g) { return s + wOf(g); }, 0), at = rnd(rng) * total, g0 = fresh[0];
     for (var i = 0; i < fresh.length; i++) { at -= wOf(fresh[i]); if (at < 0) { g0 = fresh[i]; break; } }
     remember(g0.q);
+    if (tops) tops[g0.t] = (tops[g0.t] || 0) + 1;
     return gapItem(g0);
   }
 
@@ -184,11 +239,16 @@ window.NLItems = (function () {
    * 3, 6 and 9: the most overdue sentence, typed if it is known; with more than twenty overdue, all but 4.
    * 4 and 8: a sentence never asked, from the topic missed most in the last two weeks. In the mix only 8, so that
    * words and phrases keep their share. Null when there is nothing of the kind: the round draws as always. */
+  function gameOn(k) { return k === 'ww' || reached(GAME_FROM[k]); }
+  // at the very start a mixed round has two verbs at the most, and none before the desk has had one
+  function startVerbs(opts) { return ((opts && opts.grind && opts.grind.verbs) || 0) < 2 && bank('ww').some(easyVerb); }
   function slotItem(n, kind, rng, opts) {
     var mix = kind === 'speel';
     if (!mix && GAP_KINDS.indexOf(kind) === -1) return null;
-    var kinds = mix ? (novice() ? ['ww'] : GAP_KINDS) : [kind], o = mix ? { flow: opts && opts.flow } : opts;
-    if (n === 4 || (n === 8 && mix)) return mix && n === 4 ? null : weakItem(kinds, rng, o);
+    var start = mix && novice();
+    if (start && !startVerbs(opts)) return null;
+    var kinds = mix ? (start ? ['ww'] : GAP_KINDS.filter(gameOn)) : [kind], o = mix ? { flow: opts && opts.flow, done: opts && opts.done } : opts;
+    if (n === 4 || (n === 8 && mix)) return start || (mix && n === 4) ? null : weakItem(kinds, rng, o);
     var always = n === 3 || n === 6 || n === 9;
     if (!always && mix) return null;
     var td = today(), due = [];
@@ -196,13 +256,14 @@ window.NLItems = (function () {
       var rows = gapPool(k, o), cap = capOf(o, rows);
       rows.forEach(function (g) {
         var c = stateOf(gapId(g));
-        if (bandIx(g.b) <= cap && c && !c.learnt && c.reps > 0 && c.due <= td) due.push({ g: g, d: c.due });
+        if (bandIx(g.b) <= cap && c && !c.learnt && c.reps > 0 && c.due <= td && unasked([g], opts).length) due.push({ g: g, d: c.due });
       });
     });
     if (!due.length || (!always && due.length <= 20)) return n === 8 ? weakItem(kinds, rng, o) : null;
     due.sort(function (a, b) { return a.d - b.d; });
     var g0 = pick(due.filter(function (x) { return x.d === due[0].d; }), rng).g;
     remember(recentKey(g0));
+    if (start && opts && opts.grind) opts.grind.verbs = (opts.grind.verbs || 0) + 1;
     return gapItem(g0);
   }
   function weakItem(kinds, rng, opts) {
@@ -227,6 +288,7 @@ window.NLItems = (function () {
   function topicRow(k, t, notId, freshOnly, rng, opts) {
     var pool = gapPool(k, opts), cap = capOf(opts, pool), rec = recent();
     var rows = pool.filter(function (g) {
+      if (!unasked([g], opts).length) return false;
       if (String(g.t || '') !== t || bandIx(g.b) > cap || gapId(g) === notId || rec.indexOf(recentKey(g)) !== -1) return false;
       var c = stateOf(gapId(g));
       return freshOnly ? !c || !(c.reps > 0) : !(c && c.learnt);
@@ -238,6 +300,7 @@ window.NLItems = (function () {
   /* After a missed sentence: another one of the same topic, which tests the rule and not the sentence. */
   function isSentence(item) { return !!(item && item.id && bankIndex().byId[item.id]); }
   function followUp(item, rng, opts) {
+    if (opts && opts.gkind === 'speel' && novice()) return null;
     var g = item && item.id && bankIndex().byId[item.id];
     var r = g && (topicRow(g.k, String(g.t || ''), item.id, true, rng, opts) || topicRow(g.k, String(g.t || ''), item.id, false, rng, opts));
     return r ? gapItem(r) : null;
@@ -292,8 +355,8 @@ window.NLItems = (function () {
     var stages = [
       function () { return th ? th.filter(function (o) { return o.b === e.b && o.pos === e.pos; }) : []; },
       function () { return th ? th.filter(function (o) { return o.b === e.b; }) : []; },
-      function () { return th || []; },
       function () { return G.list.filter(function (o) { return o.b === e.b && o.pos === e.pos; }); },
+      function () { return th || []; },
       function () { return G.list.filter(function (o) { return o.pos === e.pos; }); },
       function () { return G.list; }
     ];
@@ -325,7 +388,7 @@ window.NLItems = (function () {
      * due, then missed, then up to four new, each once, and the round ends when those run out.
      * Never a phrase that is not due yet, and their own picks are dealt whatever their band. */
     var strict = !!(tset && opts.themes.some(function (t) { return String(t).indexOf('id:') === 0; }));
-    var capIx = G.bandCap ? bandIx(playerBand()) + 1 : 9;
+    var capIx = G.bandCap && !tset ? bandIx(playerBand()) + 1 : 9;                // a topic chosen by hand is dealt whatever its level
     var td = today();
     /* A new item a B1+ player gets right at first sight was already theirs: it
      * does not use up the round's allowance of new ones. */
@@ -350,7 +413,7 @@ window.NLItems = (function () {
         if (c && c.learnt) continue;                   // permanently learnt: never dealt
         if (c && c.reps > 0 && !strict && !(opts && opts.theme) && credited(e, c)) continue;      // a level test vouches for it
         if (!c || (!(c.reps > 0) && (c.due == null ? 0 : c.due) > td)) {
-          if (bandIx(e.b) > capIx && !(strict && tset['id:' + e.id]) && !(taught && taught[e.id] != null)) continue;
+          if (bandIx(e.b) > capIx && !(strict && tset['id:' + e.id])) continue;
           if (taught && taught[e.id] != null) { if (!freshT || taught[e.id] > taught[freshT.id]) freshT = e; }
           if (strict) { if (!fresh) fresh = e; }
           else { var fb = freshBy[bandIx(e.b)]; if (fb.length < 60) fb.push(e); }
@@ -367,7 +430,11 @@ window.NLItems = (function () {
       var allowNew = counted && (opts.gkind === 'woorden' || opts.gkind === 'zinnen') ? st.newN < 4 : st.newN * 3 <= st.asked;
       if (opts && opts.flow && opts.flow.miss >= 2 && (due.length || recentL.length)) allowNew = false;     // two misses: something met before
       var got = null, mode = null;
-      if (due.length) {
+      var mixed = !(opts && (opts.gkind === 'woorden' || opts.gkind === 'zinnen'));
+      var keep = fresh && window.Round && window.Round.keepNew(st, mixed, due.length) && !(opts && opts.flow && opts.flow.miss >= 2);
+      if (keep) {                                     // three of ten places are for new ones, whatever waits
+        got = fresh; mode = 'new';
+      } else if (due.length) {
         due.sort(function (a, b) { return a.d - b.d || a.e.rank - b.e.rank; });
         got = pick(due.filter(function (x) { return x.d === due[0].d; }).slice(0, 5), rng).e; mode = 'due';
       } else if (missed.length) {
@@ -387,10 +454,10 @@ window.NLItems = (function () {
       }
       if (got) {
         st.used[got.id] = 1; st.asked++;
-        if (mode === 'new') { st.newN++; st.lastNew = got.id; }
+        if (mode === 'new') { st.newN++; st.fresh = (st.fresh || 0) + 1; st.lastNew = got.id; }
         return { e: got, mode: mode, G: G };
       }
-      if (strict) return null;
+      if (strict || (opts && opts.count && (tset || opts.theme))) return null;      // a small topic: the round ends, nothing comes twice
       st.used = {};                                   // the whole list has been dealt this round: start over
     }
     return null;
@@ -457,9 +524,16 @@ window.NLItems = (function () {
     PL_KEY = src;
     return PL;
   }
+  /* Every phrase that answers this card: its own, its alternatives, and those of any card with the same English (Round.ask). */
+  function phraseAccept(e) {
+    var own = [e.nl].concat(e.alt);
+    return window.Round ? window.Round.alsoRight(e, phraseList().list, function (o) { return [o.nl].concat(o.alt); }) : own;
+  }
   function phraseDistractors(e, G, rng) {
-    var chosen = [];
+    var chosen = [], mine = phraseAccept(e).map(NL.fold);
     function ok(o) {
+      if (window.Round && window.Round.clash(e, o)) return false;
+      if ([o.nl].concat(o.alt).some(function (t) { return mine.indexOf(NL.fold(t)) !== -1; })) return false;
       if (o.nl === e.nl || o.en.toLowerCase() === e.en.toLowerCase() || e.alt.indexOf(o.nl) !== -1) return false;
       // another entry that is this one's alternative (or shares one) would be a second right answer
       if ((o.alt || []).indexOf(e.nl) !== -1 || (o.alt || []).some(function (a) { return e.alt.indexOf(a) !== -1; })) return false;
@@ -468,9 +542,10 @@ window.NLItems = (function () {
     }
     var th = G.byTheme[e.th] || [];
     var stages = [
-      function () { return th.filter(function (o) { return o.tier === e.tier; }); },
+      function () { return th.filter(function (o) { return o.b === e.b && o.tier === e.tier; }); },
+      function () { return th.filter(function (o) { return o.b === e.b; }); },
+      function () { return G.list.filter(function (o) { return o.b === e.b && Math.abs(o.n - e.n) <= 2; }); },
       function () { return th; },
-      function () { return G.list.filter(function (o) { return o.tier === e.tier && Math.abs(o.n - e.n) <= 2; }); },
       function () { return G.list; }
     ];
     for (var s = 0; s < stages.length && chosen.length < 3; s++) {
@@ -490,7 +565,7 @@ window.NLItems = (function () {
     var item = { kind: 'zinnen', cefr: e.b, bonus: 0, id: e.id, topic: null, note: e.note, nl: e.nl, en: e.en,
       prompt: e.en, answer: e.nl, grind: p.mode, firstSight: p.mode === 'new', rank: e.rank + 1,
       noteOnRight: !!e.note };
-    if (known && e.n <= 6) { item.play = 'type'; item.accept = [e.nl].concat(e.alt); return item; }
+    if (known && e.n <= 6) { item.play = 'type'; item.accept = phraseAccept(e); return item; }
     if (known && e.n <= 8) {
       item.play = 'build'; item.words = phraseWords(e.nl); item.answer = item.words.join(' '); item.reveal = e.nl;
       return item;
@@ -512,7 +587,7 @@ window.NLItems = (function () {
     GRAMMAR_KINDS.forEach(function (k) {
       var at = false, below = false;
       bank(k).forEach(function (g) { var i = bandIx(g.b); if (i === pb) at = true; else if (i < pb) below = true; });
-      w[k] = at ? 3 : below ? 1 : 0;
+      w[k] = !gameOn(k) ? 0 : at ? 3 : below ? 1 : 0;
       total += w[k];
     });
     return GRAMMAR_KINDS.filter(function (k) { return w[k]; }).map(function (k) { return [k, w[k] / total]; });
@@ -520,7 +595,7 @@ window.NLItems = (function () {
   function mixItem(rung, rng, opts) {
     var pb = bandIx(playerBand()), gram = MIX_GRAMMAR[pb] || 20, rest = (90 - gram) / 2;
     var table = [['ww', rest], ['woorden', rest], ['zinnen', 10]];
-    if (novice()) table = [['ww', 25], ['woorden', 45], ['zinnen', 30]];      // the very start: words, phrases, the present
+    if (novice()) table = (startVerbs(opts) ? [['ww', 22]] : []).concat([['woorden', 46], ['zinnen', 32]]);      // the very start: words, phrases, two verbs
     else grammarShares(pb).forEach(function (r) { table.push([r[0], r[1] * gram]); });
     var live = table.filter(function (r) { return bankCount(r[0]) > 0; });
     var order = [];
@@ -532,6 +607,7 @@ window.NLItems = (function () {
     }
     for (var j = 0; j < order.length; j++) {
       var it = draw(order[j], rung, rng, opts);
+      if (it && order[j] === 'ww' && opts && opts.grind) opts.grind.verbs = (opts.grind.verbs || 0) + 1;
       if (it) return it;
     }
     return null;
@@ -733,6 +809,33 @@ window.NLItems = (function () {
   function wordTestRight(e) { if (window.SRS) window.SRS.learn(e.id); }
   function wordTestMiss(e) { if (window.SRS) window.SRS.enrol(e.id, 1); }
 
+  /* The games for the home: those with sentences at the learner's level whose grammar the desk has had, the ones missed lately first. */
+  function levelGames(max) {
+    var pb = bandIx(playerBand()), log = [], miss = {}, td = today(), rows = [];
+    try { log = JSON.parse(localStorage.getItem(window.SRS.reviewLogKey)) || []; } catch (e) { log = []; }
+    (Array.isArray(log) ? log : []).forEach(function (x) { if (x && !x.ok && x.day > td - 14) { var k = String(x.id).split(':')[1]; miss[k] = (miss[k] || 0) + 1; } });
+    function fill(d, min) {
+      GRAMMAR_KINDS.forEach(function (k) {
+        if (rows.some(function (r) { return r.k === k; }) || !gameOn(k)) return;
+        var n = bank(k).filter(function (g) { return bandIx(g.b) === pb - d; }).length;
+        if (n >= min) rows.push({ k: k, n: n, m: miss[k] || 0, d: d });
+      });
+    }
+    fill(0, 10);
+    if (rows.length < 3) fill(1, 10);
+    if (!rows.length) { fill(0, 1); fill(1, 1); }
+    return rows.sort(function (a, b) { return a.d - b.d || b.m - a.m; }).slice(0, novice() ? Math.min(3, max) : max).map(function (r) { return r.k; });
+  }
+  /* What is known, of the kinds a round is about: for the end of the round and the home. */
+  function knownCounts(kind) {
+    var out = [];
+    if (kind === 'woorden' || kind === 'speel') out.push({ what: 'words', one: 'word', n: coverage(null).total });
+    if (kind === 'zinnen' || kind === 'speel') out.push({ what: 'phrases', one: 'phrase', n: phraseCoverage(null).n });
+    if (kind === 'ww' || kind === 'speel') out.push({ what: 'verbs', one: 'verb', n: verbsKnown() });
+    if (GRAMMAR_KINDS.indexOf(kind) !== -1) out.push({ what: 'sentences of this game', one: 'sentence of this game', n: gapCoverage(kind).n });
+    return out;
+  }
+
   // ---- PLACEMENT: about twelve mixed questions, A1 to B2 -------------------------------------------------------
   /* Per band: two gap items from different kinds and one word, all tapped (four
    * real options). Returns [{ band, kind, prompt, peek, options, answer }]. */
@@ -778,6 +881,7 @@ window.NLItems = (function () {
   }
 
   return {
+    levelGames: levelGames, knownCounts: knownCounts, phraseAccept: phraseAccept, easyVerb: easyVerb, startVerbs: startVerbs,
     GAP_KINDS: GAP_KINDS, bandSpan: bandSpan, grammarShares: grammarShares, novice: novice, credited: credited, knownEntry: knownEntry, GRAMMAR_KINDS: GRAMMAR_KINDS,
     draw: draw, next: next, grade: grade, reset: reset, words: words,
     deckItem: deckItem, missDeck: missDeck, slotItem: slotItem, followUp: followUp, isSentence: isSentence, firmCard: firmCard, knownCard: knownCard, answeredRight: answeredRight,

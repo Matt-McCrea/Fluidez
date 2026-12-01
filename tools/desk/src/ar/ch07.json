@@ -328,15 +328,17 @@
        "why": "A car is feminine: زَرْقَاء, with no ة."
       },
       {
-       "q": "in a small room",
+       "q": "What is short?",
        "options": [
-        "فِي غُرْفَةٍ صَغِيرٍ",
-        "فِي غُرْفَةٍ الصَّغِيرَةِ",
-        "فِي صَغِيرَةٍ غُرْفَةٍ",
-        "فِي غُرْفَةٍ صَغِيرَةٍ"
+        "the blue shirt",
+        "the red car",
+        "the red shirt",
+        "the white shirt"
        ],
-       "answer": 3,
-       "why": "Same as the noun: ة and no الْ."
+       "answer": 2,
+       "why": "أَحْمَر = red.",
+       "x": "الْقَمِيصُ الْأَحْمَرُ قَصِيرٌ.",
+       "tr": "al-qamīṣu l-aḥmaru qaṣīr."
       },
       {
        "q": "I want a white shirt.",
@@ -385,15 +387,17 @@
        "why": "-a is the ending of an object: I like the new house."
       },
       {
-       "q": "the green door",
+       "q": "What is he like?",
        "options": [
-        "الْبَابُ الْأَخْضَرُ",
-        "الْبَابُ الْخَضْرَاءُ",
-        "بَابٌ الْأَخْضَرُ",
-        "الْبَابُ أَخْضَرُ"
+        "tall and nice",
+        "tall and sad",
+        "short and nice",
+        "old and quiet"
        ],
        "answer": 0,
-       "why": "A door is masculine, and both words have الْ."
+       "why": "طَوِيل = tall, لَطِيف = nice.",
+       "x": "هُوَ رَجُلٌ طَوِيلٌ وَلَطِيفٌ.",
+       "tr": "huwa rajulun ṭawīlun wa laṭīf."
       }
      ]
     },
@@ -626,13 +630,13 @@
         "huwa yaskunu fi baytin jamilin",
         "huwa yaskun fi bayt jamil",
         "يَعِيشُ فِي بَيْتٍ جَمِيلٍ.",
-        "yaʿīshu fī baytin jamīlin",
-        "yaishu fi baytin jamilin",
-        "yaish fi bayt jamil",
         "هُوَ يَعِيشُ فِي بَيْتٍ جَمِيلٍ",
-        "huwa yaʿīshu fī baytin jamīlin",
-        "huwa yaishu fi baytin jamilin",
-        "huw yaish fi bayt jamil"
+        "yaʿīshu fī baytin jamīl",
+        "yaishu fi baytin jamil",
+        "yaishu fi baytin jamilin",
+        "huwa yaʿīshu fī baytin jamīl",
+        "huwa yaishu fi baytin jamil",
+        "huwa yaishu fi baytin jamilin"
        ]
       },
       {
@@ -697,6 +701,62 @@
        "x": "وَجْه",
        "en": "face",
        "tr": "wajh"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe a friend, and the colour of one thing you have.",
+       "checks": [
+        {
+         "label": "your friend",
+         "type": "contains",
+         "any": [
+          "صديقي",
+          "وصديقي",
+          "صديقتي",
+          "وصديقتي",
+          "هو",
+          "وهو",
+          "هي",
+          "وهي"
+         ]
+        },
+        {
+         "label": "a colour",
+         "type": "contains",
+         "any": [
+          "أحمر",
+          "وأحمر",
+          "حمراء",
+          "وحمراء",
+          "أزرق",
+          "وأزرق",
+          "زرقاء",
+          "وزرقاء",
+          "أخضر",
+          "وأخضر",
+          "خضراء",
+          "وخضراء",
+          "أصفر",
+          "وأصفر",
+          "صفراء",
+          "وصفراء",
+          "أبيض",
+          "وأبيض",
+          "بيضاء",
+          "وبيضاء",
+          "أسود",
+          "وأسود",
+          "سوداء",
+          "وسوداء"
+         ]
+        }
+       ],
+       "model": "صَدِيقِي طَوِيلٌ وَلَطِيفٌ. عِنْدِي سَيَّارَةٌ زَرْقَاءُ."
       }
      ]
     }
@@ -1082,15 +1142,17 @@
        "tr": "baytu Salmā ṣ-ṣaghīru fī hādhā sh-shāriʿ."
       },
       {
-       "q": "Her clothes are new.",
+       "q": "Who is my neighbour?",
        "options": [
-        "مَلَابِسُهَا جَدِيدٌ.",
-        "مَلَابِسُهَا جَدِيدَةٌ.",
-        "مَلَابِسُهَا الْجَدِيدَةُ.",
-        "الْمَلَابِسُهَا جَدِيدَةٌ."
+        "this woman",
+        "that young man",
+        "that girl",
+        "that woman"
        ],
-       "answer": 1,
-       "why": "Clothes takes a feminine adjective, with no الْ in a sentence."
+       "answer": 3,
+       "why": "تِلْكَ = that (f).",
+       "x": "تِلْكَ الْمَرْأَةُ جَارَتِي.",
+       "tr": "tilka l-marʾatu jāratī."
       }
      ]
     },
@@ -1368,6 +1430,42 @@
        "x": "عَلَى هٰذَا الْكُرْسِيِّ الْقَدِيمِ غُبَارٌ",
        "why": "The place comes first here, then what is there.",
        "tr": "ʿalā hādhā l-kursiyyi l-qadīmi ghubār"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe yourself: your hair, and your clothes or glasses.",
+       "checks": [
+        {
+         "label": "hair",
+         "type": "contains",
+         "any": [
+          "شعري",
+          "وشعري"
+         ]
+        },
+        {
+         "label": "clothes or glasses",
+         "type": "contains",
+         "any": [
+          "ملابسي",
+          "وملابسي",
+          "نظارة",
+          "ونظارة",
+          "نظارتي",
+          "ونظارتي",
+          "قميصي",
+          "وقميصي",
+          "قميص",
+          "وقميص"
+         ]
+        }
+       ],
+       "model": "شَعْرِي قَصِيرٌ وَأَسْوَدُ. مَلَابِسِي جَدِيدَةٌ، وَنَظَّارَتِي حَمْرَاءُ."
       }
      ]
     }
@@ -1954,6 +2052,64 @@
        "tr": "jalsa"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you are (writer, student, worker, player) and where you read or play.",
+       "checks": [
+        {
+         "label": "what you are",
+         "type": "contains",
+         "any": [
+          "كاتب",
+          "وكاتب",
+          "كاتبة",
+          "وكاتبة",
+          "طالب",
+          "وطالب",
+          "طالبة",
+          "وطالبة",
+          "عامل",
+          "وعامل",
+          "عاملة",
+          "وعاملة",
+          "لاعب",
+          "ولاعب",
+          "لاعبة",
+          "ولاعبة"
+         ]
+        },
+        {
+         "label": "where",
+         "type": "contains",
+         "any": [
+          "المكتبة",
+          "والمكتبة",
+          "مكتبة",
+          "ومكتبة",
+          "الملعب",
+          "والملعب",
+          "ملعب",
+          "وملعب",
+          "البيت",
+          "والبيت",
+          "الجامعة",
+          "والجامعة",
+          "المدرسة",
+          "والمدرسة",
+          "غرفتي",
+          "وغرفتي",
+          "بيتي",
+          "وبيتي"
+         ]
+        }
+       ],
+       "model": "أَنَا طَالِبَةٌ. أَقْرَأُ فِي الْمَكْتَبَةِ."
+      }
+     ]
     }
    ]
   }
@@ -2090,47 +2246,58 @@
    "gloss": [
     {
      "x": "وَضَعَ، يَضَعُ",
-     "en": "to put"
+     "en": "to put",
+     "tr": "waḍaʿa, yaḍaʿu"
     },
     {
      "x": "نَقْلَة",
-     "en": "move (in a game)"
+     "en": "move (in a game)",
+     "tr": "naqla"
     },
     {
      "x": "جَوَاب",
-     "en": "answer"
+     "en": "answer",
+     "tr": "jawāb"
     },
     {
      "x": "أَعْطَانِي",
-     "en": "he gave me"
+     "en": "he gave me",
+     "tr": "aʿṭānī"
     },
     {
      "x": "كَثِير",
-     "en": "much, a lot of"
+     "en": "much, a lot of",
+     "tr": "kathīr"
     },
     {
      "x": "بِطَاقَات",
-     "en": "cards"
+     "en": "cards",
+     "tr": "biṭāqāt"
     },
     {
      "x": "كُلّ",
-     "en": "every"
+     "en": "every",
+     "tr": "kull"
     },
     {
      "x": "مَكَان",
-     "en": "place"
+     "en": "place",
+     "tr": "makān"
     },
     {
      "x": "حَائِط",
-     "en": "wall"
+     "en": "wall",
+     "tr": "ḥāʾiṭ"
     },
     {
      "x": "خَلْفَهُمَا",
-     "en": "behind the two of them"
+     "en": "behind the two of them",
+     "tr": "khalfahumā"
     },
     {
      "x": "اِسْمَانِ",
-     "en": "two names"
+     "en": "two names",
+     "tr": "ismāni"
     }
    ],
    "questions": [
@@ -2254,11 +2421,13 @@
    "gloss": [
     {
      "x": "جِيرَان",
-     "en": "neighbours"
+     "en": "neighbours",
+     "tr": "jīrān"
     },
     {
      "x": "كَثِير",
-     "en": "much, a lot of"
+     "en": "much, a lot of",
+     "tr": "kathīr"
     }
    ],
    "questions": [
@@ -2356,11 +2525,13 @@
    "gloss": [
     {
      "x": "شَابّ",
-     "en": "young; young man"
+     "en": "young; young man",
+     "tr": "shābb"
     },
     {
      "x": "خَلْفَهُ",
-     "en": "behind him"
+     "en": "behind him",
+     "tr": "khalfahu"
     }
    ],
    "questions": [
@@ -2786,7 +2957,8 @@
        "any": [
         "حقيبتي",
         "ḥaqībatī",
-        "haqibati"
+        "haqibati",
+        "وحقيبتي"
        ]
       },
       {
@@ -2795,7 +2967,8 @@
        "any": [
         "ليست",
         "laysat",
-        "laysati"
+        "laysati",
+        "وليست"
        ]
       }
      ]
@@ -2913,7 +3086,8 @@
         "akhḍar",
         "akhdar",
         "akhdaru",
-        "akhḍaru"
+        "akhḍaru",
+        "وأخضر"
        ]
       },
       {
@@ -2926,7 +3100,8 @@
         "abyadu",
         "abyaḍu",
         "abyada",
-        "abyaḍa"
+        "abyaḍa",
+        "وأبيض"
        ]
       }
      ]
@@ -2970,7 +3145,8 @@
         "az-zarqa'",
         "z-zarqa'",
         "az-zarqa'u",
-        "z-zarqa'u"
+        "z-zarqa'u",
+        "والزرقاء"
        ]
       },
       {
@@ -2982,7 +3158,9 @@
         "lī",
         "li",
         "ḥaqībatī",
-        "haqibati"
+        "haqibati",
+        "ولي",
+        "وحقيبتي"
        ]
       }
      ]
@@ -3016,7 +3194,8 @@
        "any": [
         "لا",
         "lā",
-        "la"
+        "la",
+        "ولا"
        ]
       },
       {
@@ -3072,7 +3251,8 @@
      "model2": [
       {
        "x": "حَقِيبَتِي صَغِيرَةٌ وَزَرْقَاءُ.",
-       "en": "My bag is small and blue."
+       "en": "My bag is small and blue.",
+       "tr": "ḥaqībatī ṣaghīratun wa zarqāʾ."
       }
      ]
     },
@@ -3411,7 +3591,45 @@
       "as-sawda'",
       "s-sawda'",
       "as-sawda'i",
-      "s-sawda'i"
+      "s-sawda'i",
+      "بُنِّيٌّ",
+      "وَبُنِّيٌّ",
+      "bunnī",
+      "bunniyyun",
+      "bunni",
+      "بُنِّيَّةٌ",
+      "وَبُنِّيَّةٌ",
+      "bunniyya",
+      "bunniyyatun",
+      "الْبُنِّيُّ",
+      "وَالْبُنِّيُّ",
+      "al-bunnī",
+      "al-bunniyyu",
+      "al-bunni",
+      "رَمَادِيٌّ",
+      "وَرَمَادِيٌّ",
+      "ramādī",
+      "ramādiyyun",
+      "ramadi",
+      "ramadiyyun",
+      "رَمَادِيَّةٌ",
+      "وَرَمَادِيَّةٌ",
+      "ramādiyya",
+      "ramādiyyatun",
+      "ramadiyya",
+      "ramadiyyatun",
+      "والأحمر",
+      "والحمراء",
+      "والأزرق",
+      "والزرقاء",
+      "والأخضر",
+      "والخضراء",
+      "والأصفر",
+      "والصفراء",
+      "والأبيض",
+      "والبيضاء",
+      "والأسود",
+      "والسوداء"
      ]
     },
     {
@@ -3454,7 +3672,21 @@
       "sha'ru",
       "wajh",
       "naẓẓāra",
-      "nazzara"
+      "nazzara",
+      "شَعْرُهُ",
+      "وَشَعْرُهُ",
+      "عَيْنَاهَا",
+      "وَعَيْنَاهَا",
+      "ʿaynāhā",
+      "aynaha",
+      "عَيْنَاهُ",
+      "وَعَيْنَاهُ",
+      "ʿaynāhu",
+      "aynahu",
+      "وَجْهُ",
+      "wajhu",
+      "وشعر",
+      "ونظارة"
      ]
     },
     {
@@ -3484,7 +3716,11 @@
       "ma'aha",
       "maʿahu",
       "maahu",
-      "ma'ahu"
+      "ma'ahu",
+      "ولها",
+      "وله",
+      "ومعها",
+      "ومعه"
      ]
     }
    ],
@@ -3753,7 +3989,45 @@
       "as-sawda'",
       "s-sawda'",
       "as-sawda'i",
-      "s-sawda'i"
+      "s-sawda'i",
+      "بُنِّيٌّ",
+      "وَبُنِّيٌّ",
+      "bunnī",
+      "bunniyyun",
+      "bunni",
+      "بُنِّيَّةٌ",
+      "وَبُنِّيَّةٌ",
+      "bunniyya",
+      "bunniyyatun",
+      "الْبُنِّيُّ",
+      "وَالْبُنِّيُّ",
+      "al-bunnī",
+      "al-bunniyyu",
+      "al-bunni",
+      "رَمَادِيٌّ",
+      "وَرَمَادِيٌّ",
+      "ramādī",
+      "ramādiyyun",
+      "ramadi",
+      "ramadiyyun",
+      "رَمَادِيَّةٌ",
+      "وَرَمَادِيَّةٌ",
+      "ramādiyya",
+      "ramādiyyatun",
+      "ramadiyya",
+      "ramadiyyatun",
+      "والأحمر",
+      "والحمراء",
+      "والأزرق",
+      "والزرقاء",
+      "والأخضر",
+      "والخضراء",
+      "والأصفر",
+      "والصفراء",
+      "والأبيض",
+      "والبيضاء",
+      "والأسود",
+      "والسوداء"
      ]
     },
     {
@@ -3782,7 +4056,21 @@
       "bi-jānibi",
       "bi-janibi",
       "fawqa",
-      "khalfa"
+      "khalfa",
+      "فِي",
+      "وَفِي",
+      "fī",
+      "fi",
+      "بَيْنَ",
+      "وَبَيْنَ",
+      "bayn",
+      "bayna",
+      "عِنْدَ",
+      "وَعِنْدَ",
+      "ʿind",
+      "ʿinda",
+      "ind",
+      "inda"
      ]
     },
     {
@@ -3940,9 +4228,10 @@
     "al-mudarrisu l-jadidu latifun",
     "al-mudarris al-jadid latif",
     "الْمُعَلِّمُ الْجَدِيدُ لَطِيفٌ.",
-    "al-muʿallimu al-jadīdu laṭīfun",
-    "al-muallimu al-jadidu latifun",
-    "al-muallim al-jadid latif"
+    "al-muʿallimu l-jadīdu laṭīf",
+    "al-muallimu l-jadidu latif",
+    "al-muallimu l-jadidu latifun",
+    "al-muallimu al-jadidu latif"
    ]
   },
   {

@@ -1,0 +1,252 @@
+// Conversations of the first units that were not in the desk before (src/es/units): first unit, unit 2 and unit 6.
+# sc-u01-a
+@ t1
+need say you're from Toronto | de toronto / de canad*
+usted
+y Hola, buenos días. No, soy de Canadá.
+y Buenos días, señora. Soy de Toronto.
+y Buenas. No, no soy de Bogotá, soy de Toronto.
+y Hola. No, yo soy de Toronto.
+y Buenos días. No, señora, soy de Toronto, Canadá.
+n Buenos días. Sí, soy de Bogotá.
+n No, soy de Medellín.
+@ t2
+need say it's nice to meet her | gusto / encantado / placer
+need give your name: Tomás | tomás / tomas
+y Mucho gusto, yo soy Tomás.
+y Encantado. Me llamo Tomás.
+y Hola, Vale, mucho gusto. Mi nombre es Tomás.
+y Tomás, mucho gusto.
+y Soy Tomás Herrera. Es un placer.
+n Mucho gusto, Vale.
+n Me llamo Tomás.
+@ t3
+need say yes | sí
+need say you're Rosa's grandson | (soy|es|era)? .. nieto / soy yo / mi abuela
+y Sí, señora, soy el nieto de Rosa.
+y Sí, soy su nieto.
+y Sí, soy yo. Soy el nieto de Rosa.
+y Sí, Rosa es mi abuela.
+y Sí, sí, el nieto de Rosa.
+n Sí, soy el hijo de Rosa.
+n No, soy Tomás.
+@ t4
+need say yes, or that you work in Toronto | trabaj* / sí
+need say you're an engineer | ingenier*
+y Sí, soy ingeniero en Toronto.
+y Sí. Trabajo en Toronto y soy ingeniero.
+y Sí, trabajo en Toronto como ingeniero.
+y Sí, yo trabajo en Toronto. Soy ingeniero.
+y Trabajo en Toronto, soy un ingeniero.
+n Sí, trabajo en Toronto.
+n No, soy profesor en Toronto.
+@ t5
+need say English and Spanish, or simply yes | sí / ingl*
+need ask her if she speaks English | (habla|sabe|entiende) .. ingl* / y usted / usted (también)? habla / usted sí
+question
+usted
+y Sí. ¿Y usted habla inglés?
+y Sí, hablo inglés y un poco de español. ¿Habla usted inglés?
+y Sí, inglés y español. ¿Y usted?
+y Sí, hablo los dos. ¿Usted también habla inglés?
+y Sí, señora, hablo inglés y español. ¿Habla inglés usted?
+n Sí, hablo inglés y español.
+n ¿Y tú hablas inglés?
+@ t6
+intent Accept the coffee, and thank her.
+need say yes | sí / claro / bueno / listo / con gusto / por favor / de una
+need thank her, or say please | gracias / por favor
+drop Sí, gracias. ¿Me puede ayudar con el café?
+drop Un tinto, por favor. Vale, ¿me puede ayudar con el café?
+drop Claro que sí. ¿Me puede ayudar con el café?
++ Sí, muchas gracias.
++ Sí, por favor. Un tinto.
++ Claro que sí. Muchas gracias, Vale.
+y Sí, gracias.
+y Un tinto, por favor.
+y Claro, muchas gracias.
+y Bueno, gracias, Vale.
+y Sí, un tinto, muchas gracias.
+n No, gracias.
+n Hola, soy Tomás.
+# sc-u02-d
+@ t1
+need say it isn't open | no está / cerrado / no, no / no abr* / (todavía|aún) no
+y No, no está abierto.
+y No, está cerrado.
+y Todavía no está abierto, perdón.
+y Hola. No, el café está cerrado.
+y Perdón, el café no está abierto.
+n Sí, está abierto.
+n Hola, buenos días.
+@ t2
+need say it's in the office | oficina
+tu
+y Sí, está en la oficina.
+y Tu libro está en mi oficina.
+y Ah, sí, el libro está en la oficina.
+y Sí, sí, en la oficina.
+y Sí, tu libro de inglés está en la oficina.
+n Sí, está en la mesa.
+n No, tu libro no está.
+@ t3
+need ask what she studies | qué .. (estudi*|aprend*) / (estudi*) .. qué
+need ask where | dónde / en qué universidad
+question
+tu
+y ¿Qué estudias, y dónde?
+y ¿Y tú qué estudias? ¿En dónde estudias?
+y ¿Qué y dónde estudias?
+y Tranquila. ¿Dónde estudias y qué estudias?
+y ¿En qué universidad estudias? ¿Y qué estudias?
+n ¿Qué estudias?
+n Yo estudio español en Bogotá.
+@ t4
+need say you're an engineer | ingenier*
+need say you live in La Candelaria | candelaria
+y Soy ingeniero. Vivo aquí, en La Candelaria.
+y Yo soy ingeniero y mi casa está en La Candelaria.
+y Yo vivo en La Candelaria y soy ingeniero.
+y Trabajo como ingeniero. Vivo en La Candelaria.
+y Soy ingeniero, y vivo en el barrio La Candelaria.
+n Soy profesor y vivo en La Candelaria.
+n Soy ingeniero.
+@ t5
+need say she's at the bank | banco
+need say she's busy | ocupad* / trabaj* mucho
+y No, Vale está muy ocupada. Está en el banco.
+y No, ella está en el banco y está ocupada.
+y No está. Está en el banco, muy ocupada.
+y Está en el banco. Hoy está muy ocupada.
+y No, está en el banco porque está muy ocupada.
+n Sí, está aquí.
+n No, está en el banco.
+@ t6
+need say it's a pleasure, or you're welcome | gusto / de nada / placer / orden / no hay de qué
+need say goodbye | chao / adi* / hasta / nos vemos / luego / buen* / mañana
+y De nada. ¡Adiós!
+y Con gusto, nos vemos.
+y De nada, hasta luego.
+y Un placer. ¡Chao, chao!
+y A la orden. ¡Hasta mañana!
+n De nada.
+n Gracias, muy amable.
+# sc-u03-b
+@ t1
+need say what you like doing: me gusta, me encanta | (gusta|gustan|encanta|encantan|prefiero|amo|fascina)
+need two things | y / o / también / e
+tu
+y Me gusta leer y ver películas.
+y A mí me gusta nadar, y también me gusta dormir.
+y Me encanta cocinar y salir a correr.
+y Los fines de semana me gusta caminar y comer en restaurantes.
+y Me gusta el fútbol y me gusta tocar la guitarra.
+n Trabajo mucho los fines de semana.
+n Me gusta nadar.
+@ t2
+need ask about the films she likes | (qué|cuáles) .. (te gust*|prefieres|te encant*)
+question
+tu
+y Sí, mucho. ¿Qué películas te gustan?
+y Sí, me encantan. ¿Y a ti qué tipo de películas te gustan?
+y Sí. ¿Cuáles películas te gustan?
+y Claro que sí. ¿Qué clase de películas prefieres?
+y Sí, me gustan las películas. ¿Qué películas te gustan a ti?
+n Sí, me gustan mucho.
+n ¿Qué te dijo?
+@ t3
+intent Say yes, you'd love to go, or simply say how great.
+need accept: sí, vamos, qué bien, de una | sí / vamos / de una / listo / claro / qué (bien|chévere|bueno|rico) / me encant* / me gust* / perfecto / dale
+tu
++ Sí, ¡qué chévere! Me gustaría ir.
++ ¡Qué bien! Vamos.
+y ¡Sí, vamos!
+y Me encantaría ir.
+y ¡Qué chévere! Sí.
+y Claro, vamos el sábado.
+y Listo, me gusta el plan.
+n No puedo el sábado.
+n ¿Dónde está el cine?
+@ t4
+need say yes, you can at eight | sí / puedo / claro / listo / perfecto / dale
+need say at eight, or that you can | ocho / puedo / 8
+tu
+y Claro, a las ocho puedo.
+y Sí, puedo ir a las ocho.
+y Perfecto, a las ocho.
+y Sí, a las 8 está bien.
+y Listo, sí puedo.
+n No, a las ocho no.
+n Yo trabajo hasta las siete.
+@ t5
+intent Say you're going from the park.
+need say from the park: del parque | (del|desde el) parque
+tu
+y Yo voy desde el parque.
+y Voy del parque, con mi hermano.
+y Yo voy al cine del parque.
+y Del parque. Nos vemos a las ocho.
+y Voy al cine desde el parque.
+n Voy al parque.
+n Voy de mi casa.
+# sc-u10-b
+@ t1
+need say you love it or like it | encant* / gust* / fascin* / deliciosa / delicioso / rico / rica / buen*
+y Sí, me gusta mucho. Está muy rico.
+y Me encanta, está delicioso.
+y ¡Qué rico! Me encanta el jugo de mango.
+y Sí, Vale, me encanta. Es muy bueno.
+y Me gusta muchísimo: está delicioso.
+n No, no es mango.
+n Es de mango.
+@ t2
+need say you don't like it either: a mí tampoco | tampoco
+y A mí tampoco.
+y A mí tampoco me gusta mucho.
+y No, a mí tampoco me gusta.
+y Tampoco me gusta, Vale.
+y A mí tampoco me gusta el jugo de fresa.
+n A mí también.
+n No me gusta.
+@ t3
+need say he likes: le gusta, le encanta | le (gust*|encant*|fascin*) / prefiere
+need orange juice | naranja
+y A él le gusta el de naranja.
+y Le encanta el jugo de naranja.
+y Don Hernando prefiere el jugo de naranja.
+y A Hernando le gusta mucho el jugo de naranja.
+y Le gusta el de naranja sin azúcar.
+n Me gusta el jugo de naranja.
+n Le gusta el tinto.
+@ t4
+need say three | tres / 3
+need name them: mango, orange and strawberry | mango .. naranja / naranja .. mango / fresa .. naranja
+y Tres: mango, naranja y fresa.
+y Son tres jugos: el de mango, el de naranja y el de fresa.
+y Servimos tres. Mango, fresa y naranja.
+y Los sábados servimos tres: naranja, mango y fresa.
+y Tres jugos: de mango, de fresa y de naranja.
+n Servimos tres jugos.
+n Dos: mango y naranja.
+@ t5
+intent Say you're going to buy sugar, and ask if she's coming with you.
+need say you're buying sugar | comprar* / compro / azúcar
+need ask her to come: ¿vienes conmigo? | vienes / vas / vamos / conmigo / venir
+question
++ Voy a comprar azúcar. ¿Vienes conmigo?
+y Voy a la tienda a comprar azúcar. ¿Quieres venir?
+y Yo compro el azúcar. ¿Vienes?
+y Tengo que comprar azúcar. ¿Vamos?
+y Voy a comprar azúcar ahora. ¿Quieres venir conmigo?
+y ¿Vienes conmigo a comprar azúcar?
+n Voy a comprar azúcar.
+n No hay azúcar, Vale.
+@ t6
+need say yes | sí / claro / listo / con (mucho)? gusto / bueno / de una / dale
+y Claro, te traigo un tinto.
+y Sí, Vale, con gusto.
+y Claro que sí, un tinto para ti.
+y Listo, te traigo el tinto.
+y Sí, sí, un tinto para Vale.
+n No, no puedo.
+n Gracias por el tinto.

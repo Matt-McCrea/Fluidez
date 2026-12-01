@@ -1,0 +1,450 @@
+// One unit, one piece: A2. Format: see a1.txt.
+
+## a2-01
+main: (?:tuv|estuv|pud|pus|quis|vin|hic|dij|traj|sup)(?:e|iste|o|imos|ieron|eron)(?!\p{L})|hizo|fui|fue|\p{L}+(?:é|ó|aron|ieron)(?!\p{L})|hace (?:un|una|dos|tres|cuatro|cinco|\p{L}+) \p{L}+
+scenes: sc-u04-c sc-u04-f sc-u06-a sc-u06-c sc-u06-d
+writing: w-u06-08 w-u06-17 w-u07-09 w-u11-14
+task n-a2-01-a | Your week, day by day | 50 130
+prompt: Write to a friend about your week, in order. Say one thing you had to do (tuve que), one thing you couldn't do (no pude), something somebody told you (me dijo), where you were on one day (estuve), and one thing you haven't done yet.
+model: El lunes tuve que trabajar hasta las nueve y no pude ir al gimnasio. El martes vino mi hermana y me dijo que tiene un trabajo nuevo. Al día siguiente estuve en casa todo el día e hice la comida para todos. Desde el jueves tengo gripa. Todavía no he llamado al médico, pero la semana que viene voy a ir.
+check: tuve que + infinitive :: tuv(?:e|imos) que \S*[aei]r
+check: no pude, no pudimos :: no pud(?:e|imos)
+check: me dijo, me dijeron :: (?:me|nos) dij(?:o|eron)
+check: where you were: estuve, estuvimos :: estuv(?:e|imos)
+check: the order: el lunes, luego, al día siguiente... :: (?:(?:el (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)|luego|después|al día siguiente|al otro día|primero)[\s\S]*){2}
+check: not yet: todavía no he :: (?:todavía|aún) no (?:\S+ )?he
+check: at least 5 sentences :: @minSentences n=5
+page: This week
+I had to work on Saturday. | Tuve que trabajar el sábado. / El sábado tuve que trabajar.
+What did the doctor tell you? (to a friend) | ¿Qué te dijo el médico? / ¿Qué te dijo la doctora? / ¿Qué te dijo el doctor?
+We couldn't sleep last night. | No pudimos dormir anoche. / Anoche no pudimos dormir.
+I've been living here for three years. | Vivo aquí desde hace tres años. / Hace tres años que vivo aquí. / Llevo tres años viviendo aquí.
+Have you ever been to the coast? (to a friend) | ¿Has estado alguna vez en la costa? / ¿Alguna vez has estado en la costa? / ¿Has ido alguna vez a la costa?
+The next day my parents came. | Al día siguiente vinieron mis papás. / Al otro día vinieron mis papás. / Al día siguiente mis papás vinieron.
+He put the keys on the table. | Puso las llaves en la mesa. / Puso las llaves sobre la mesa.
+page: When it happened
+I bought the car two months ago. | Compré el carro hace dos meses. / Hace dos meses compré el carro.
+They brought a cake. | Trajeron [una torta|un pastel|un ponqué].
+Today I've had breakfast twice. | Hoy he desayunado dos veces. / Hoy desayuné dos veces.
+The shop opens from ten until seven. | La tienda abre de diez a siete. / La tienda abre desde las diez hasta las siete.
+That day she didn't want to go out. | Ese día no quiso salir. / Ese día ella no quería salir.
+I haven't seen Marta since Monday. | No he visto a Marta desde el lunes. / No veo a Marta desde el lunes.
+Where were you during the party? (to a friend) | ¿Dónde estuviste durante la fiesta? / ¿Dónde estabas durante la fiesta?
+
+## a2-02
+main: \p{L}+(?:aba|abas|ábamos|aban|ía|ías|íamos|ían)(?!\p{L})|\b(?:era|eras|éramos|eran|iba|iban|íbamos)\b|suel[oe]\p{L}*|(?:volv|dej)\p{L}+ (?:a|de) \p{L}+r
+scenes: sc-u11-a sc-u11-c
+writing: w-u11-02 w-u11-11 w-u11-05 w-u09-08 o-w-childhood-town
+task n-a2-02-a | Ten years ago | 50 130
+prompt: How was your life ten years ago? Write about where you lived, what your place was like, what you used to do at weekends and who with. Say one thing you have stopped doing and one thing you do again now.
+model: Hace diez años vivía en un apartamento pequeño con dos amigos. Era viejo y hacía mucho frío, pero estábamos contentos. Los fines de semana solíamos jugar fútbol y por la noche íbamos a bailar. No teníamos plata. Dejé de jugar cuando empecé a trabajar, pero este año volví a correr.
+check: where you lived: vivía, vivíamos :: viv(?:ía|íamos)
+check: what it was like: era, había, tenía :: (?:era|había|tenía|tenían|estaba)
+check: three things you used to do, in the imperfect :: (?:\S+(?:aba|ábamos|ía|íamos|íbamos|iba)(?=[\s,.!?])[\s\S]*){3}
+check: dejé de + infinitive :: dej(?:é|amos) de \S*[aei]r
+check: volví a + infinitive, or vuelvo a :: (?:volv(?:í|imos)|vuelvo|volvemos) a \S*[aei]r
+check: at least 5 sentences :: @minSentences n=5
+page: How it used to be
+When I was a child, I lived with my grandparents. | Cuando era [niño|niña], vivía con mis abuelos. / De [niño|niña] vivía con mis abuelos.
+We always used to go to the beach in December. | Siempre íbamos a la playa en diciembre. / En diciembre siempre íbamos a la playa.
+I usually have dinner at eight. (use soler) | Suelo cenar a las ocho. / Suelo comer a las ocho.
+He stopped smoking last year. | Dejó de fumar el año pasado. / El año pasado dejó de fumar.
+My sister is bored today. | Mi hermana está aburrida hoy. / Hoy mi hermana está aburrida.
+While I was cooking, she was reading. | Mientras yo cocinaba, ella leía. / Mientras cocinaba, ella estaba leyendo.
+The house was big and had a garden. | La casa era grande y tenía (un) jardín.
+page: Then and now
+I read the email again. (use volver a) | Volví a leer el correo.
+Are you ready? We're leaving. (to a man, a friend) | ¿Estás listo? Nos vamos.
+They saw each other every day. (what used to happen) | Se veían todos los días. / Todos los días se veían.
+What were you like ten years ago? (to a friend) | ¿Cómo eras hace diez años?
+Juan is very quiet, but today he is nervous. | Juan es muy tranquilo, pero hoy está nervioso. / Juan es muy callado, pero hoy está nervioso.
+I used to play the guitar on Sundays. | Tocaba (la) guitarra los domingos. / Los domingos tocaba (la) guitarra.
+I couldn't find my passport yesterday. | Ayer no pude encontrar mi pasaporte. / Ayer no encontré mi pasaporte. / Ayer no encontraba mi pasaporte.
+
+## a2-03
+main: (?:\p{L}+(?:aba|aban|ía|ían|ábamos|íamos)|era|iba)(?!\p{L})[\s\S]*(?:\p{L}+(?:é|ó|í|aron|ieron)|fue|fui|vi|hizo|dijo)(?!\p{L})|(?:\p{L}+(?:é|ó|aron|ieron)|fue|fui)(?!\p{L})[\s\S]*(?:\p{L}+(?:aba|aban|ía|ían)|era)(?!\p{L})
+scenes: sc-u12-b sc-u12-f sc-u26-b sc-u26-a sc-u26-c
+writing: w-u12-08 w-u12-05 w-u12-16 w-u26-12 w-u26-06
+task n-a2-03-a | Lost or stolen | 50 130
+prompt: Tell the story of something you lost, or something that was stolen from you. Say where you were and what you were doing, what happened (de repente), who you talked to and what they said, and how it ended (al final).
+model: El año pasado perdí mi maleta en la terminal. Era de noche, llovía y había mucha gente. Yo estaba comprando un tiquete cuando de repente miré al piso y la maleta no estaba. Le pregunté a un señor, pero no vio nada. Estaba muy preocupada. Llamé a la policía y esperé una hora. Al final llegó una niña con la maleta: la tenía su abuelo, que pensaba que era la suya.
+check: the scene: era, estaba, había, hacía, llovía :: (?:era|estaba|había|hacía|llovía)
+check: what you were doing: estaba + -ando, -iendo, or the imperfect :: (?:estab\S+ \S+ndo|\S+(?:aba|ía)(?=[\s,.]))
+check: what happened, in the preterite, three times :: (?:(?:\S+(?:é|ó|í|aron|ieron)|fui|fue|vi|dijo|dije|hizo|hice|vino)(?=[\s,.!?])[\s\S]*){3}
+check: de repente, de pronto or entonces :: (?:de repente|de pronto|entonces)
+check: al final :: (?:al final|por fin)
+check: at least 6 sentences :: @minSentences n=6
+page: Two past tenses
+I was sleeping when the phone rang. | (Yo) estaba durmiendo cuando sonó el teléfono. / Dormía cuando sonó el teléfono.
+It was raining, so we took a taxi. | Llovía, así que [tomamos|cogimos] un taxi. / Estaba lloviendo, así que [tomamos|cogimos] un taxi.
+Suddenly a man came in and shouted. | De repente entró un [hombre|señor] y gritó. / De pronto entró un [hombre|señor] y gritó.
+My wallet was stolen on the bus. | Me robaron la [cartera|billetera] en el bus.
+I lost my passport and I called the police. | Perdí el pasaporte y llamé a la policía. / Perdí mi pasaporte y llamé a la policía.
+He was tall and he was wearing a cap. | Era alto y llevaba (una) gorra. / Era alto y tenía (una) gorra.
+In the end, nothing happened. | Al final no pasó nada.
+page: What happened and how it was
+When I arrived home, there was nobody there. | Cuando llegué a (la) casa, no había nadie. / Cuando llegué a (la) casa, no había nadie allí.
+She told me that she was tired. | Me dijo que estaba cansada.
+We were having dinner when the lights went out. | Estábamos cenando cuando se fue la luz. / Cenábamos cuando se fue la luz. / Estábamos comiendo cuando se fue la luz.
+What were you doing at ten o'clock? (to a friend) | ¿Qué estabas haciendo a las diez? / ¿Qué hacías a las diez?
+One day, when I was eight, I fell off a horse. | Un día, cuando tenía ocho años, me caí de un caballo.
+I wanted to leave, but the door was closed. | Quería salir, pero la puerta estaba cerrada. / Quería irme, pero la puerta estaba cerrada.
+Really? And what did you do then? (to a friend) | ¿De verdad? ¿Y qué hiciste entonces? / ¿En serio? ¿Y (entonces) qué hiciste? / ¿De verdad? ¿Y (entonces) qué hiciste?
+
+## a2-04
+main: (?:más|menos|tan|tant[oa]s?|mejor|peor|mayor|menor|igual)\b|(?:el|la|los|las) (?:mí[oa]s?|tuy[oa]s?|suy[oa]s?)|mí[oa]s?\b|\p{L}+mente
+scenes: sc-u16-b sc-u11-b sc-u12-d sc-u11-d sc-u19-d sc-u25-a
+writing: w-u16-11 w-u24-07 w-u25-11 w-u11-08 w-u12-19
+task n-a2-04-a | Two phones, two holidays or two cities | 50 130
+prompt: Compare two things you know well, for example two phones, two cities or two holidays. Say what one has more of, what is the same in both, which is better and which is the best of all for you. Compare yours with someone else's (el mío, el tuyo), and say which one you would choose and why.
+model: Conozco bien Bogotá y Medellín. Bogotá es más grande y tiene más museos que Medellín, pero en Medellín hace mejor clima. La comida es tan rica en una como en la otra. El metro de Medellín es más rápido que los buses de Bogotá. Mi hermano vive en Bogotá: su apartamento es más barato que el mío. Para mí, la mejor ciudad es Medellín, porque la gente es más tranquila.
+check: más ... que or menos ... que :: (?:más|menos) \S+[^.]* que
+check: tan ... como or tanto ... como :: tan(?:t[oa]s?)? [^.]*como
+check: mejor, peor, mayor or menor :: (?:mejor|peor|mayor|menor)(?:es)?
+check: el mío, la mía, el tuyo, el suyo :: (?:mí|tuy|suy)[oa]s?
+check: the best, the most: el mejor, la más... :: (?:el|la|los|las) (?:mejor|peor|más|menos)
+check: at least 5 sentences :: @minSentences n=5
+page: More, less, the same
+This exam is more difficult than the last one. | Este examen es más difícil que el [anterior|último|pasado].
+My flat isn't as big as yours. (to a friend) | Mi apartamento no es tan grande como el tuyo.
+She works as much as her brother. | (Ella) trabaja tanto como su hermano.
+Is this umbrella yours? No, mine is black. (two friends) | ¿Este paraguas es tuyo? No, el mío es negro. / ¿Es tuyo este paraguas? No, el mío es negro.
+The new one costs twice as much. | El nuevo cuesta el doble. / El nuevo vale el doble.
+He looks very much like his mother. | Se parece mucho a su [mamá|madre].
+The ring is silver, not gold. | El anillo es de plata, no de oro.
+page: The best and the worst
+It's the best restaurant in the city. | Es el mejor restaurante de la ciudad.
+My sister is older than me. | Mi hermana es mayor que yo. / Mi hermana es más grande que yo.
+There are fewer people today than yesterday. | Hoy hay menos gente que ayer. / Hay menos gente hoy que ayer.
+He explained everything clearly. | Explicó todo claramente. / Lo explicó todo claramente. / Explicó todo con claridad.
+A friend of mine lives there. (a woman) | Una amiga mía vive [allá|allí|ahí]. / [Allá|Allí|Ahí] vive una amiga mía.
+Can I exchange this for another one? (a shirt) | ¿Puedo cambiar esta por otra? / ¿Puedo cambiarla por otra? / ¿La puedo cambiar por otra? / ¿Puedo cambiar esto por otra?
+She has longer hair than before. | Tiene el pelo más largo que antes. / Tiene el cabello más largo que antes.
+
+## a2-05
+main: \bsi \p{L}+|porque|por eso|\bpor\b|\bpara\b|aunque|como (?:no )?\p{L}+(?:o|a|e|í|ía|aba)\b|(?:por qué no|tienes que|hay que|te invito)
+scenes: sc-u17-b sc-u17-c sc-u24-b sc-u24-c sc-u24-e sc-u24-d
+writing: w-u17-13 w-u17-10 w-u14-04 w-u24-04 w-u17-05
+task n-a2-05-a | Why I decided it | 50 130
+prompt: Write to a friend about a decision of yours, for example a move, a trip or a new job. Give two reasons (como, porque), one thing against it (aunque), one condition (si + present), and give your friend one piece of advice at the end.
+model: Al final decidí cambiar de apartamento. Como el mío era muy caro, no podía ahorrar, y además estaba lejos del trabajo porque la empresa se fue al norte. El nuevo es bonito, aunque es más pequeño. Pagué bastante por la mudanza. Si tienes tiempo el sábado, ven a verlo. ¿Y tú, por qué no buscas algo por aquí? Es importante mirar bien los contratos.
+check: start a reason with como :: (?:^|[.!?]\s+|\n)como [^.]+,
+check: porque or por + noun :: (?:porque|por (?:el|la|los|las|un|una|mi|su))
+check: aunque :: aunque
+check: si + present :: (?:^|[\s,])si (?:\S+ ){0,2}\S+
+check: advice: ¿por qué no...?, tienes que, es importante, puedes :: (?:por qué no|tienes que|hay que|es (?:importante|mejor|bueno)|puedes|debes)
+check: at least 5 sentences :: @minSentences n=5
+page: Reasons and conditions
+As I had no money, I didn't go to the concert. | Como no tenía dinero, no fui al concierto.
+If you have time, call me. (to a friend) | Si tienes tiempo, llámame.
+Although it's expensive, I'm going to buy it. (a car) | Aunque es caro, lo voy a comprar. / Aunque es caro, voy a comprarlo.
+This present is for my mother. | Este regalo es para mi [mamá|madre].
+Thanks for coming. (to a friend) | Gracias por venir.
+Why don't you go to the doctor? (to a friend) | ¿Por qué no vas al médico? / ¿Por qué no vas donde el médico?
+Shall we have something to drink afterwards? | ¿Tomamos algo después? / ¿Nos tomamos algo después?
+page: Advice and plans
+We arrived late because there was an accident. | Llegamos tarde porque hubo un accidente. / Llegamos tarde porque había un accidente.
+If it's sunny, we're going to the park. | Si hace sol, vamos al parque. / Si hace sol, vamos a ir al parque. / Vamos al parque si hace sol.
+I walked through the centre for two hours. | Caminé por el centro (durante) dos horas.
+It's important to sleep well. | Es importante dormir bien.
+Can I help you with the suitcases? (to a friend) | ¿Te ayudo con las maletas? / ¿Te puedo ayudar con las maletas? / ¿Puedo ayudarte con las maletas?
+I need it for Monday. (the book) | Lo necesito para el lunes.
+I studied a lot, but I didn't pass the exam. | Estudié mucho, pero no [pasé|aprobé] el examen. / Aunque estudié mucho, no [pasé|aprobé] el examen.
+
+## a2-06
+main: \b(?:le|les)\b|\b(?:me|te|se|nos) (?:lo|la|los|las)\b|\p{L}+(?:me|te|se|nos)(?:lo|la|los|las)\b|\b(?:mí|ti|conmigo|contigo)\b
+scenes: sc-u18-b sc-u16-f sc-u18-d
+writing: w-u25-01 w-u25-03 w-u15-14 w-u17-16 w-u18-07
+task n-a2-06-a | Whose things, who to? | 40 110
+prompt: You are moving out and you give your things away. Write to your flatmate (tú): what you are giving to whom and why, with le, les, lo, la and se lo. Keep one thing for yourself and give one thing to your flatmate.
+model: Hola, Nico. Los libros se los voy a dar a mi hermana porque a ella le encanta leer. La guitarra ya se la di a Pablo. A los vecinos les dejo las plantas. La lámpara es para ti: te la dejo en la mesa. El computador me lo llevo yo, porque no puedo vivir sin él. ¿Vienes conmigo el sábado a llevar todo?
+check: a person with a, and le or les :: (?:^|[\s.])[Aa](?:l| \S+)[^.]*(?:le|les) \S+|(?:le|les) [^.]* a(?:l| )
+check: se lo, se la, se los or se las :: se l[oa]s?
+check: te lo or te la, or para ti :: (?:te l[oa]s?|para ti)
+check: conmigo, contigo, mí or ti :: (?:conmigo|contigo|(?:para|a|de|sin|por) (?:mí|ti))
+check: at least 5 sentences :: @minSentences n=5
+page: Who to
+I gave the keys to my neighbour. (a woman) | Le di las llaves a mi vecina.
+Can you give me your number? (to a friend) | ¿Me puedes dar tu número? / ¿Puedes darme tu número? / ¿Me das tu número?
+The children love animals. | A los niños les encantan los animales. / A los niños les fascinan los animales.
+Is there a message for me? | ¿Hay algún mensaje para mí? / ¿Hay un mensaje para mí?
+The book? I lent it to Juan. | ¿El libro? Se lo presté a Juan.
+He broke his arm. | Se rompió el brazo. / Se partió el brazo.
+Do you want to come with me? (to a friend) | ¿Quieres venir conmigo?
+page: Without the noun
+Will you lend me your car? Yes, I'll lend it to you. (two friends, present tense) | ¿Me prestas tu carro? Sí, te lo presto.
+I explained it to my parents yesterday. | Se lo expliqué ayer a mis [papás|padres]. / Se lo expliqué a mis [papás|padres] ayer. / Ayer se lo expliqué a mis [papás|padres].
+I can't live without you. (to a friend) | No puedo vivir sin ti.
+My sister's head hurts. | A mi hermana le duele la cabeza.
+I've lost my keys. (use se me) | Se me perdieron las llaves.
+We wrote to them last week. (use les) | Les escribimos la semana pasada. / La semana pasada les escribimos.
+The photos are nice. Can you send them to us? (to a friend) | Las fotos son [bonitas|lindas]. ¿Nos las mandas? / Las fotos son [bonitas|lindas]. ¿Nos las puedes [mandar|enviar]? / Las fotos están [bonitas|lindas]. ¿Nos las mandas?
+
+## a2-07
+main: ¿(?:me |te |se )?(?:puede|puedes|podría|podrías|quiere|quieres|le|les|te)|por favor|\p{L}+(?:me|lo|la|los|las|nos)\b|(?:lo siento|con (?:mucho )?gusto|es que)
+scenes: sc-u18-a sc-u18-c
+writing: w-u21-04 w-u17-02 w-u18-15 w-u18-10 w-u14-08
+task n-a2-07-a | Ask, offer, refuse | 40 110
+prompt: Write a message to a colleague you call usted. Ask politely for two things, say no to something he or she asked you (es que), invite him or her to something, and explain in three steps how to do one thing at work (primero, luego, por último).
+model: Buenas tardes, don Luis. ¿Podría mandarme el contrato hoy? ¿Y me puede llamar a las cinco, por favor? Qué pena, pero no puedo ir a la reunión del viernes: es que tengo una cita médica. El sábado hacemos un almuerzo en mi casa, ¿le gustaría venir? Para abrir el programa, primero prenda el computador, luego escriba su nombre y por último haga clic en el botón verde.
+check: ask politely, twice: ¿podría...?, ¿me puede...? :: (?:¿[^?]*(?:podría|puede|me (?:manda|llama|ayuda|trae|da|presta|hace))[^?]*\?[\s\S]*){2}
+check: say no with a reason: es que :: es que
+check: invite: ¿le gustaría...?, ¿quiere...?, lo invito :: (?:le gustaría|quiere|(?:lo|la) invito|le provoca)
+check: steps: primero, luego, por último :: primero[\s\S]*(?:luego|después|por último)
+check: usted, not tú :: ^(?![\s\S]*(?:^|\s)(?:puedes|podrías|quieres|te gustaría|tienes)(?=\s))
+page: Politely
+Could you close the door, please? (formal) | ¿Podría cerrar la puerta, por favor? / ¿Puede cerrar la puerta, por favor?
+I'm looking for it. (my phone) | Lo estoy buscando. / Estoy buscándolo.
+I'm sorry, I can't. I have an appointment. | Lo siento, no puedo. Tengo una cita. / Lo siento, no puedo. Es que tengo una cita.
+Would you like something to drink? (to a friend) | ¿Quieres tomar algo? / ¿Te gustaría tomar algo? / ¿Quieres algo de tomar? / ¿Te provoca (tomar) algo? / ¿Quieres algo para tomar?
+First, open the app. (to a friend) | Primero, abre la aplicación.
+Of course. No problem. | Claro, sin problema. / Claro. Sin problema. / Claro que sí. Sin problema. / Por supuesto. No hay problema. / Claro. No hay problema.
+I have to call my mum. I'm going to call her tonight. | Tengo que llamar a mi mamá. La voy a llamar esta noche. / Tengo que llamar a mi mamá. Voy a llamarla esta noche.
+page: Yes, no and how
+No thanks, I prefer to stay at home. | No, gracias, prefiero quedarme en (la) casa. / No, gracias, me prefiero quedar en (la) casa.
+Tell me the truth. (to a friend) | Dime la verdad.
+Turn down the volume a little, please. (formal) | Baje un poco el volumen, por favor. / Bájele un poco (al volumen), por favor. / ¿Podría bajar un poco el volumen, por favor?
+Do you want me to help you? I can do it now. (to a friend, use te ayudo) | ¿Te ayudo? Puedo hacerlo ahora. / ¿Te ayudo? Lo puedo hacer ahora. / ¿Te ayudo? Puedo hacerlo ya.
+Thank you for the invitation, but I already have plans. | Gracias por la invitación, pero ya tengo planes. / Gracias por la invitación, pero ya tengo un plan.
+Then press the red button. (to a friend) | Luego [aprieta|oprime|presiona] el botón rojo. / Después [aprieta|oprime|presiona] el botón rojo.
+Can you lend me some money? Let me think about it. (two friends) | ¿Me prestas [plata|dinero]? Tengo que pensarlo. / ¿Me prestas un poco de [plata|dinero]? Déjame pensarlo. / ¿Me prestas [plata|dinero]? Déjame pensarlo. / ¿Me puedes prestar [plata|dinero]? Déjame pensarlo.
+
+## a2-08
+main: (?:me qued|prob[aá]|talla|devolv|cambi|llamo|llamaba|de parte|aló|mensaje|\bse (?:habla|vende|busca|necesita|puede|escrib|dice)|sab[eé]|sé\b|conoc|conozco|cuenta|reclamo|celular|plan|clave|funciona|sirve)
+scenes: sc-u16-a sc-u16-d sc-u16-g sc-u19-c sc-u23-a sc-u23-b sc-u23-c
+writing: w-u16-02 w-u16-18 w-u19-02 w-u23-03 w-u19-14 w-u08-11
+page: Shop, phone and bank
+Can I try it on? (a jacket) | ¿Puedo probármela? / ¿Me la puedo probar?
+These trousers are too big for me. | Este pantalón me queda grande. / Estos pantalones me quedan grandes. / Este pantalón me queda muy grande. / Estos pantalones me quedan muy grandes.
+Could I speak to Mrs Díaz, please? | ¿Puedo hablar con la señora Díaz, por favor? / ¿Podría hablar con la señora Díaz, por favor? / ¿Me comunica con la señora Díaz, por favor?
+I bought it on Saturday and it doesn't work. (a radio) | Lo compré el sábado y no [funciona|sirve].
+English is spoken here. | Aquí se habla inglés. / Se habla inglés aquí.
+Do you know Cartagena? (to a friend) | ¿Conoces Cartagena?
+I want to open an account. | Quiero abrir una cuenta. / Quisiera abrir una cuenta.
+page: Getting things done
+I don't know where the bank is. | No sé dónde está el banco. / No sé dónde queda el banco.
+What size do you take? (formal) | ¿Qué talla usa (usted)? / ¿Cuál es su talla? / ¿Qué talla tiene (usted)?
+Do you want to leave a message? (formal) | ¿Quiere dejar un mensaje? / ¿Desea dejar un mensaje?
+They write to each other every week. | Se escriben todas las semanas. / Se escriben cada semana.
+This phone doesn't work. I want to return it. | Este celular no [funciona|sirve]. Quiero devolverlo. / Este celular no [funciona|sirve]. Lo quiero devolver.
+I'll take the blue ones. (shoes) | Me llevo los azules. / Me voy a llevar los azules.
+I can't remember the password. | No me acuerdo de la [clave|contraseña]. / No recuerdo la [clave|contraseña].
+
+## a2-09
+main: (?:me duele|te sientes|me siento|estoy|estás|cómo (?:estás|está|te|se)|felici|que te|que le|ojalá|no te preocupes|qué (?:bien|mal|bueno|pena|alegría)|lo siento|quieres|te gustaría)
+scenes: sc-u15-a sc-u15-b sc-u22-a sc-u22-b sc-u22-c
+writing: w-u15-11 w-u22-02 w-u22-04 w-u22-10 w-u22-12
+edit: w-u22-02
+model: Camila, ¡mucha suerte con el trabajo nuevo! Estoy muy feliz por ti. Que te vaya muy bien el lunes y no te preocupes: todo va a salir bien. Un abrazo grande de tu primo, que te quiere mucho.
+check: wish her luck: suerte, que te vaya bien :: (?:suerte|que te vaya)
+check: say you are happy for her :: (?:feliz|contento|contenta|alegr)
+check: one wish with que or ojalá :: (?:que te vaya|que tengas|ojalá|que todo)
+task n-a2-09-a | Five pieces of news | 40 120
+prompt: Five friends have written to you. Answer each one in a sentence or two: Ana has a baby, Luis has a bad cold, Marta has an exam tomorrow, Pablo has lost his job, and Sara is going on a trip. Ask one of them how they feel.
+model: Ana, ¡felicitaciones por el bebé! ¡Qué alegría! Luis, qué pena: que te mejores pronto. ¿Cómo te sientes hoy? Marta, que te vaya muy bien en el examen. ¡Suerte! Pablo, lo siento mucho. No te preocupes. Sara, ¡buen viaje! Que descanses.
+check: congratulate: felicitaciones, felicidades :: felici(?:taciones|dades)
+check: get well: que te mejores :: que te mejores
+check: good luck: que te vaya bien, suerte :: (?:que te vaya|suerte)
+check: sorry: lo siento, qué pena, no te preocupes :: (?:lo siento|qué pena|no te preocupes|qué mal)
+check: ask how someone feels :: ¿(?:Cómo|Qué tal|Estás|Te sientes)[^?]*\?
+page: How are you feeling?
+How do you feel today? (to a friend) | ¿Cómo te sientes hoy? / ¿Cómo estás hoy?
+I've had a stomach ache since Sunday. | Me duele el estómago desde el domingo. / Tengo dolor de estómago desde el domingo.
+Congratulations on the new job! | ¡Felicitaciones por el nuevo trabajo! / ¡Felicitaciones por el trabajo nuevo! / ¡Felicidades por el nuevo trabajo!
+Get well soon! (to a friend) | ¡Que te mejores pronto! / ¡Mejórate pronto! / ¡Que te mejores!
+I'm sorry. What a shame! | Lo siento. ¡Qué pena! / Lo siento. ¡Qué lástima! / Lo siento. ¡Qué pesar!
+What would you like to do this summer? (to a friend) | ¿Qué te gustaría hacer este verano?
+I'm very sleepy and my eyes hurt. | Tengo mucho sueño y me duelen los ojos.
+page: Good news, bad news
+Don't worry, it isn't serious. (to a friend) | No te preocupes, no es grave. / No te preocupes, no es serio. / Tranquilo, no es grave. / Tranquila, no es grave.
+Happy birthday, grandma! | ¡Feliz cumpleaños, abuela! / ¡Feliz cumpleaños, abuelita!
+I passed the exam. How great! (two people) | Pasé el examen. ¡Qué bien! / Aprobé el examen. ¡Qué bien! / Pasé el examen. ¡Qué [bueno|chévere]!
+I hope it doesn't rain tomorrow. (use ojalá) | Ojalá (que) no llueva mañana. / Ojalá (que) mañana no llueva.
+You look pale. Are you all right? (to a friend) | Te veo pálido. ¿Estás bien? / Te veo pálida. ¿Estás bien? / Estás pálido. ¿Estás bien? / Estás pálida. ¿Estás bien?
+Have a good trip! | ¡Buen viaje! / ¡Que tengas buen viaje! / ¡Que tengas un buen viaje!
+Since when have you had a temperature? (formal) | ¿Desde cuándo tiene fiebre?
+
+## a2-10
+main: \b(?:que|quien|quienes|donde)\b|(?:dentro|fuera|afueras|alrededor|al fondo|en el centro|a \p{L}+ (?:kilómetros|minutos|cuadras))|te presento|le presento
+scenes: sc-u19-b sc-u24-a sc-u25-b sc-u19-a sc-u25-c
+writing: w-u19-05 w-u25-12 w-u24-15
+task n-a2-10-a | A walk round your neighbourhood | 60 140
+prompt: Take a visitor round your neighbourhood, in writing. Start at your door and describe three places in order, with donde or que. Say what is inside and around them, how far one thing is, and introduce one person who lives or works there.
+model: Mi edificio está en una calle donde hay muchos árboles. Enfrente queda la panadería que abre a las seis. Si sigues derecho dos cuadras, llegas a un parque que tiene un lago en el centro. Alrededor del lago hay cafés donde la gente juega ajedrez. Al fondo está el mercado, a diez minutos a pie. Ahí trabaja don Julio, el señor que vende las mejores frutas del barrio. Te lo presento el sábado.
+check: donde + verb, without an accent :: \S+ donde \S+
+check: a thing or person with que: el parque que, el señor que :: (?:el|la|los|las|un|una|unos|unas) \S+ que \S+
+check: where things are: al fondo, dentro de, alrededor de, enfrente :: (?:al fondo|dentro|alrededor|enfrente|en el centro|al lado|en las afueras|detrás)
+check: how far: a dos cuadras, a diez minutos :: a \S+ (?:cuadras?|minutos|metros|kilómetros)
+check: a person who works or lives there :: (?:trabaja|vive|vende|atiende|se llama|te (?:lo|la) presento|te presento)
+check: at least 5 sentences :: @minSentences n=5
+page: Places
+The books that you lent me are excellent. (to a friend) | Los libros que me prestaste son excelentes. / Los libros que me prestaste son buenísimos.
+The village where I was born is far away. | El pueblo donde nací [está|queda] lejos. / El pueblo en el que nací [está|queda] lejos. / El pueblo en donde nací [está|queda] lejos.
+My room is at the end of the corridor, on the left. | Mi cuarto está al fondo del pasillo, a la izquierda. / Mi habitación está al fondo del pasillo, a la izquierda.
+Let me introduce my sister. (to a friend) | Te presento a mi hermana.
+They live outside the city. (on the edge of it) | Viven en las afueras de la ciudad. / Viven a las afueras de la ciudad. / Viven fuera de la ciudad.
+Excuse me, do you know where the station is? (formal) | Disculpe, ¿sabe dónde [está|queda] la estación? / Perdón, ¿sabe dónde [está|queda] la estación?
+It's smaller than my old flat, but it has better views. | Es más pequeño que mi apartamento anterior, pero tiene mejor vista. / Es más pequeño que mi antiguo apartamento, pero tiene mejores vistas. / Es más pequeño que mi apartamento viejo, pero tiene mejor vista.
+page: People in places
+Ana, who lives in Chile, is coming in July. | Ana, que vive en Chile, viene en julio. / Ana, quien vive en Chile, viene en julio.
+The park is ten minutes from my house. | El parque está a diez minutos de mi casa. / El parque queda a diez minutos de mi casa.
+There's a fountain in the middle of the square. | Hay una fuente en el centro de la plaza. / En el centro de la plaza hay una fuente. / Hay una fuente en la mitad de la plaza. / Hay una fuente en medio de la plaza.
+Nice to meet you. I've heard a lot about you. (formal, to a man) | Mucho gusto. Me han hablado mucho de usted. / Mucho gusto. He oído mucho de usted. / Encantado. Me han hablado mucho de usted.
+That's the woman who works with me. | Esa es la señora que trabaja conmigo. / Esa es la mujer que trabaja conmigo. / Ella es la mujer que trabaja conmigo.
+You can see the sea from the window. (in general, use se ve) | Se ve el mar desde la ventana. / Desde la ventana se ve el mar.
+What I like most is the kitchen. | Lo que más me gusta es la cocina.
+
+## a2-11
+main: \p{L}+(?:ré|rás|rá|remos|rán|ría|rías|ríamos|rían)(?!\p{L})|pienso \p{L}+r|seguramente|probablemente|quizás?|a lo mejor
+scenes: sc-u20-a sc-u20-b sc-u20-e sc-u20-c sc-u20-f sc-u20-d sc-u20-g
+writing: w-u20-02 w-u20-05 w-u20-14 w-u20-08 o-p-plans
+task n-a2-11-a | Ten years from now | 45 130
+prompt: Where will you be in ten years? Write three predictions in the future tense, one plan with pienso + infinitive, one thing that will probably happen (seguramente, probablemente) and one thing you would do with more money or time (the conditional).
+model: En diez años viviré cerca del mar y tendré una casa pequeña. Mis hijos serán grandes y estudiarán en otra ciudad. Pienso trabajar menos y escribir un libro. Probablemente no seré rica, pero estaré tranquila. Con más dinero compraría un barco y viajaría por todo el Caribe.
+check: three verbs in the future :: (?:\S+(?:ré|rá|rás|remos|rán)(?=[\s,.!?])[\s\S]*){3}
+check: pienso, espero or mi plan es + infinitive :: (?:pienso|espero|quiero|tengo la intención de|mi (?:plan|intención) es) \S*[aei]r
+check: probablemente, seguramente or a lo mejor :: (?:probablemente|seguramente|posiblemente|a lo mejor|de pronto|quizás?|tal vez)
+check: the conditional: compraría, viajaría :: \S+ría(?:s|mos|n)?(?=[\s,.!?])
+check: at least 5 sentences :: @minSentences n=5
+page: Will and would
+We'll eat at two. | Comeremos a las dos. / Almorzaremos a las dos. / Vamos a comer a las dos.
+Will you come to the party? (to a friend) | ¿Vendrás a la fiesta? / ¿Vas a venir a la fiesta?
+I'd like to live by the sea. | Me gustaría vivir cerca del mar. / Me gustaría vivir junto al mar. / Me gustaría vivir al lado del mar.
+I plan to stay two more months. | Pienso quedarme dos meses más. / Planeo quedarme dos meses más. / Tengo pensado quedarme dos meses más.
+He's probably at home now. (use the future) | Estará en (la) casa ahora. / Ahora estará en (la) casa.
+You should rest. (to a friend) | Deberías descansar.
+Maybe it will rain on Sunday. (use a lo mejor) | A lo mejor llueve el domingo. / A lo mejor el domingo llueve.
+page: Plans and guesses
+Next year I'll have more time. | El año que viene tendré más tiempo. / El próximo año tendré más tiempo. / El año entrante tendré más tiempo.
+If I were you, I'd buy the red one. (a car, use yo que tú) | Yo que tú, compraría el rojo. / Yo que tú compraba el rojo. / Yo en tu lugar compraría el rojo.
+There won't be any problems. | No habrá problemas. / No habrá ningún problema. / No va a haber problemas.
+We were going to go out, but it started to rain. | Íbamos a salir, pero empezó a llover. / Íbamos a salir, pero comenzó a llover.
+Could you help me with this? (formal, use podría) | ¿Podría ayudarme con esto? / ¿Me podría ayudar con esto?
+They'll probably arrive late. | Probablemente llegarán tarde. / Seguramente llegarán tarde. / Probablemente lleguen tarde. / Seguro llegan tarde.
+He said that he would call me. | Dijo que me llamaría. / Dijo que me iba a llamar.
+
+## a2-12
+main: (?:quiero|quieres|quiere|queremos|espero|esperamos|necesito|prefiero|dudo|ojalá|creo|es \p{L}+)(?: \p{L}+)? (?:que )?|no (?:\p{L}{1,3} )?(?:\p{L}+(?:es|as|e|a|en|an))(?!\p{L})
+scenes: sc-u21-a sc-u21-b sc-u21-c
+writing: w-u21-01 w-u21-05 w-u21-07 w-u21-08
+task n-a2-12-a | What I want for this year | 50 130
+prompt: Write what you hope for this year: two things you want to do yourself (quiero + infinitive), two things you want other people to do (quiero que + subjunctive), one hope with ojalá or espero que, and one thing you ask a friend not to do.
+model: Este año quiero aprender a nadar y viajar más. Quiero que mi hermano venga a vivir conmigo y necesito que mi jefe me dé más vacaciones. Espero que mi mamá esté bien de salud y ojalá haga sol en julio. Y a ti, Laura, te pido una cosa: no te vayas a vivir lejos.
+check: quiero or espero + infinitive :: (?:quiero|espero|prefiero|necesito) \S*[aei]r
+check: quiero que or necesito que + subjunctive :: (?:quiero|necesito|prefiero|me gustaría) que \S+
+check: ojalá or espero que + subjunctive :: (?:ojalá|espero que) \S+
+check: ask someone not to: no + subjunctive :: (?:^|[\s:,;.¡])no (?:te |me |lo |la |le |se )?\S+(?:es|as|e|a)(?=[\s,.!])
+check: at least 4 sentences :: @minSentences n=4
+page: Wanting and hoping
+I want you to come with me. (to a friend) | Quiero que vengas conmigo.
+I hope to finish this week. | Espero terminar esta semana.
+Don't eat so much sugar. (to a friend) | No comas tanto azúcar. / No comas tanta azúcar.
+I doubt that he'll arrive on time. | Dudo que llegue a tiempo.
+I hope everything goes well. (use ojalá) | Ojalá (que) todo salga bien. / Ojalá (que) salga todo bien. / Ojalá (que) todo vaya bien.
+My mother prefers us to eat at home. | Mi [mamá|madre] prefiere que comamos en (la) casa.
+It's probable that it will snow tomorrow. | Es probable que nieve mañana. / Es probable que mañana nieve.
+page: Asking people to do things
+Don't worry. Don't say anything. (to a friend) | No te preocupes. No digas nada.
+They want to buy a house, but they don't want it to be expensive. | Quieren comprar una casa, pero no quieren que sea cara.
+It's normal for you to be nervous. (to a friend) | Es normal que estés nervioso. / Es normal que estés nerviosa.
+I need you to help me. (formal) | Necesito que me ayude. / Necesito que usted me ayude.
+Don't leave the door open. (to a group) | No dejen la puerta abierta.
+I hope you have a good day. (to a friend) | Espero que tengas un buen día.
+It will rain, won't it? I hope not. (two people) | Va a llover, ¿no? Espero que no. / Lloverá, ¿no? Espero que no. / Va a llover, ¿verdad? Espero que no. / Va a llover, ¿no? Ojalá que no.
+
+## a2-13
+main: (?:\btod[oa]s?\b|\botr[oa]s?\b|demasiad[oa]s?|\bel agua\b|\bal \p{L}+|querid[oa]|estimad[oa]|hoy (?:les|voy)|además|en resumen|por último|saludos|recomiendo)
+scenes: sc-u07-c
+writing: w-u25-05 w-u27-07 w-u27-11 w-u20-19
+task n-a2-13-a | A review of a place | 60 150
+prompt: Write a review of a restaurant, hotel or café for a website: when you went and with whom, what it was like, one thing there was too much of (demasiado), one thing you would order again (otra vez), and whether you recommend it. Give it a title.
+model: Todo muy rico, pero demasiado ruido. El sábado fui a este restaurante con toda mi familia. El lugar es bonito y todos los meseros fueron amables. La sopa estaba deliciosa y el agua era gratis. Sin embargo, había demasiada gente y la música estaba muy alta. Esperamos otra media hora para pagar. Además, los precios son altos. Lo recomiendo entre semana: yo volvería otra vez por la sopa.
+check: todo, toda, todos or todas :: (?:^|\s)tod[oa]s?
+check: demasiado, demasiada... :: demasiad[oa]s?
+check: otro, otra or otra vez :: otr[oa]s?
+check: what it was like: era, estaba, había :: (?:era|estaba|había|estuvo|fue|fueron)
+check: recommend it or not: recomiendo :: recomi(?:endo|enda)
+check: at least 6 sentences :: @minSentences n=6
+page: In an email or a review
+Dear Laura: How are you? Thanks for your email. (to a friend) | Querida Laura: ¿Cómo estás? Gracias por tu correo.
+All my friends live nearby. (women) | Todas mis amigas viven cerca.
+The water was too cold. | El agua estaba demasiado fría. / El agua estaba muy fría.
+Do you play chess? (to a friend) | ¿Juegas (al) ajedrez?
+Today I'm going to talk about my city. | Hoy voy a hablar de mi ciudad. / Hoy voy a hablar sobre mi ciudad. / Hoy les voy a hablar de mi ciudad.
+Can we have another bottle, please? | ¿Nos trae otra botella, por favor? / ¿Nos da otra botella, por favor? / ¿Podemos pedir otra botella, por favor?
+I recommend it: the food is very good. (a restaurant) | Lo recomiendo: la comida es muy buena. / Se lo recomiendo: la comida es muy buena.
+page: A short talk
+There are too many cars and too much noise. | Hay demasiados carros y demasiado ruido.
+I read the whole book in one day. | Leí todo el libro en un día. / Me leí todo el libro en un día. / Leí el libro entero en un día.
+Besides, it's a very quiet place. | Además, es un lugar muy tranquilo. / Además, es un sitio muy tranquilo.
+I'm writing to ask you for another chance. (to a friend) | Te escribo para pedirte otra oportunidad.
+In short, it was a good trip. | En resumen, fue un buen viaje. / En conclusión, fue un buen viaje.
+He works every Saturday and he isn't happy at all. | Trabaja todos los sábados y no está nada contento. / Trabaja todos los sábados y no es nada feliz. / Trabaja todos los sábados y no está nada feliz.
+Try it another time. (to a friend, the dish) | Pruébalo otra vez. / Prueba otra vez.
+
+## a2-14
+main: \b(?:el|la|los|las|un|una|unos|unas)\b
+scenes: sc-u24-f
+writing: w-u20-11 w-u20-18 w-u19-08
+page: With or without the article
+Chocolate is good for the heart. | El chocolate es bueno para el corazón.
+I don't have any money this week. | No tengo dinero esta semana. / No tengo plata esta semana. / Esta semana no tengo [dinero|plata].
+It costs about thirty thousand pesos. | Cuesta unos treinta mil pesos. / Vale unos treinta mil pesos. / Cuesta como treinta mil pesos.
+My brother Juan is a teacher. | Mi hermano Juan es profesor. / Mi hermano Juan es maestro.
+We went to a restaurant. The waiter was very nice. | Fuimos a un restaurante. El mesero fue muy amable. / Fuimos a un restaurante. El mesero era muy amable.
+Can you pass me the salt? (to a friend) | ¿Me pasas la sal? / ¿Me puedes pasar la sal?
+He broke his leg. | Se rompió la pierna. / Se partió la pierna. / Se fracturó la pierna.
+
+## a2-15
+main: (?:de (?:madera|metal|cuero|plástico|vidrio|tela)|tiene|sirve|mide|pesa|parte|es (?:tan|más|muy)?)
+scenes: sc-u16-c sc-u16-e
+writing: w-u16-08
+task n-a2-15-a | An old thing at home | 50 130
+prompt: Describe an old object you have at home: what it is made of, its parts, its size and colour, where it came from, something that happened with it, and what you compare it with (tan ... como, más ... que).
+model: Tengo una radio vieja de mi abuelo. Es de madera y metal, y pesa casi cinco kilos. Tiene dos botones grandes, una antena y una tapa de vidrio. Mi abuelo la compró en Cali en 1960. Una vez se cayó de la mesa y tuve que arreglarla. Suena tan bien como un celular nuevo, pero es más bonita que cualquier aparato de hoy.
+check: what it is made of: es de :: (?:es|son|de) (?:\S+ )?(?:madera|metal|cuero|plástico|vidrio|tela|oro|plata|papel|lana|algodón|hierro|barro|cerámica)
+check: its parts: tiene :: tiene
+check: something that happened, in the preterite :: (?:una vez|un día|cuando)[^.]*(?:\S+(?:ó|é|í|aron|ieron)|fue|tuve|hizo|se cayó)
+check: compare it: tan ... como, más ... que :: (?:tan \S+ como|tan bien como|(?:más|menos) \S+ que|tanto como)
+check: at least 5 sentences :: @minSentences n=5
+task n-a2-15-b | A riddle | 30 90
+prompt: Write a riddle about an object: size, shape, colour, parts, what it is for and where people keep it, but not its name. End with a question.
+model: Es pequeña y de metal. Tiene dientes, pero no come. La llevo en el bolsillo y siempre la pierdo. Sirve para entrar y salir. Es más útil que un sofá. ¿Qué es?
+check: what it is like: es :: (?:^|\s)es \S+
+check: its parts: tiene :: tiene
+check: what it is for: sirve para + infinitive :: sirve para \S*[aei]r
+check: a question at the end :: @question
+page: Describing objects
+The chair has four legs and a wooden back. | La silla tiene cuatro patas y un respaldo de madera. / La silla tiene cuatro patas y el respaldo de madera.
+It's as strong as metal. | Es tan resistente como el metal. / Es tan fuerte como el metal.
+What is it for? It's for opening bottles. (two people) | ¿Para qué sirve? Sirve para abrir botellas. / ¿Para qué es? Es para abrir botellas. / ¿Para qué sirve? Es para abrir botellas.
+It broke once and I had to repair it. (a lamp) | Una vez se rompió y tuve que arreglarla. / Se rompió una vez y la tuve que arreglar. / Una vez se (me) dañó y tuve que arreglarla.
+The box is made of glass and it's heavier than the other one. | La caja es de vidrio y es más pesada que la otra. / La caja es de vidrio y pesa más que la otra.
+We all have one at home, but nobody uses it. (a radio) | Todos tenemos uno en (la) casa, pero nadie lo usa. / Todos tenemos una en (la) casa, pero nadie la usa.
+It's small, round and cold. | Es pequeño, redondo y frío. / Es pequeña, redonda y fría.
+
+## a2-16
+main: (?:qué|hace|parece|o|lo|la|los|las|le|les)\b
+scenes:
+writing:
+task n-a2-16-a | The weather and me | 40 110
+prompt: Write about the weather where you live: what it is like today, how long it has been like that (hace), one exclamation with qué, and what you and somebody else like (start with A mí... and A mi...).
+model: ¡Qué frío hace hoy! Está lloviendo y hay neblina. Hace una semana que no sale el sol. A mí la lluvia me parece aburrida, pero a mi hermana le encanta. El paraguas lo dejé en el bus, así que me mojé. ¿Salgo o me quedo en casa?
+check: an exclamation with qué :: ¡Qué [^!]+!
+check: the weather: hace, está lloviendo, hay neblina :: (?:hace (?:mucho |un poco de )?(?:frío|calor|sol|viento)|llov|llueve|nev|nublado|neblina|tormenta)
+check: how long: hace + time + que :: hace (?:un|una|dos|tres|cuatro|cinco|\S+) \S+ que
+check: start with A mí or A mi hermana :: (?:^|[.!?,]\s+)a m[íi][^.]*(?:me|le) \S+
+check: either or: o in a question :: ¿[^?]* o [^?]*\?
+task n-a2-16-b | Things first | 25 80
+prompt: You tidied the flat. Tell your flatmate where you put four things. Start each sentence with the thing: Las llaves las dejé...
+model: Las llaves las dejé en la cocina. El libro te lo puse en la cama. La ropa la lavé ayer. Los platos los guardé arriba.
+check: las llaves las, el libro lo... three times :: (?:(?:(?:el|la|los|las) \S+ (?:ya |te |se )?(?:lo|la|los|las) \S+)[\s\S]*){3}
+check: at least 3 sentences :: @minSentences n=3
+page: Sentences and word order
+Are you coming by bus or by car? (to a friend) | ¿Vienes en bus o en carro?
+It's so hot today! | ¡Qué calor hace hoy! / ¡Qué calor (hace)!
+Her mother seems tired. | Su mamá parece cansada. / Su madre parece cansada.
+I left the keys at the office. (start with the keys) | Las llaves las dejé en la oficina.
+We think it's fine. (start with a nosotros) | A nosotros nos parece bien.
+It hasn't rained for a month. (use hace) | Hace un mes que no llueve. / No llueve desde hace un mes.
+Whose is this coat? It's Marta's. (two people) | ¿De quién es este abrigo? Es de Marta.

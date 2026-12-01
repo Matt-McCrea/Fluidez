@@ -185,7 +185,7 @@ const FLIP: ReadonlyArray<{ stem: RegExp; estar: RegExp; ser: RegExp; thing?: bo
   { stem: /^verde$|^verdes$/, estar: /\b(unripe|green)\b.*\bripe\b/, ser: /\bgreen\b/ },
 ];
 const PLACES = /^(en|dentro|fuera)$/;
-const EVENT_NOUN = /^(fiesta|reunión|concierto|boda|evento|partido|clase|misa|cumpleaños|cena|almuerzo|cita|ceremonia|conferencia|entrevista|funeral|feria|desfile|obra)s?$/;
+const EVENT_NOUN = /^(fiesta|reunión|concierto|boda|evento|partido|clase|misa|cumpleaños|cena|almuerzo|cita|ceremonia|conferencia|entrevista|funeral|feria|desfile|obra|matrimonio|charla|festival|entierro|velorio|bautizo|recital|ensayo|carnaval)s?$|^reuniones$/;
 
 const serEstar: Detector = (c) => {
   const e = subEdit(c);
@@ -207,6 +207,17 @@ const serEstar: Detector = (c) => {
   // where a thing is takes estar; an event's place does not (La fiesta es en mi casa)
   if (learnerSer && modelEstar && PLACES.test(next ?? '') && !c.b.some((w) => EVENT_NOUN.test(w))) return { rule: 'ser-estar-locked', at: e.j, text: 'Where something is takes estar.' };
   return null;
+};
+
+/** 37. An event's place and time take ser: La fiesta es en mi casa. The lessons teach it and say that está is wrong here. */
+const eventEstar: Detector = (c) => {
+  const e = subEdit(c);
+  if (c.dg.kind !== 'ser-estar' || !e || !ESTAR.test(e.a!) || !SER.test(e.b!)) return null;
+  const before = c.b.slice(0, e.j);
+  if (!/^(en|a)$/.test(c.b[e.j + 1] ?? '') || !before.some((w) => EVENT_NOUN.test(w)) || before.some((w) => w === 'lo' || w === 'donde')) return null;
+  // la clase es en inglés, la obra es en serio: not a place
+  if (/^(serio|inglés|español|francés|línea)$/.test(c.b[e.j + 2] ?? '')) return null;
+  return { rule: 'event-estar', at: e.j };
 };
 
 // ---- the rest of the Asserts ------------------------------------------------------------------------------
@@ -490,7 +501,7 @@ export const RULES: readonly Rule[] = [
   { n: 34, id: 'aspect-open', tier: 'ask', ships: true, text: 'We used the other past here: was it going on, or did it happen?' },
   { n: 35, id: 'mood-open', tier: 'ask', ships: true, text: "Here, is someone saying it's so, or is it only held up as an idea?" },
   { n: 36, id: 'por-para-open', tier: 'ask', ships: true, text: 'We used the other one here: por or para?', ids: ['por-para-open', 'ser-estar-open'] },
-  { n: 37, id: 'event-estar', tier: 'note', ships: true, text: "You'll hear está en for an event as well. The course uses es en." },
+  { n: 37, id: 'event-estar', tier: 'assert', ships: true, text: 'For an event the course uses es en: La fiesta es en mi casa.' },
   { n: 38, id: 'passive-calque', tier: 'note', ships: true, text: 'That is right, though people say it with se far more than with ser.' },
   { n: 39, id: 'se-me-optional', tier: 'note', ships: true, text: 'That is right. Se me olvidó is the way it happens to you; olvidé is the way you did it.' },
   { n: 40, id: 'pronoun-overuse', tier: 'note', ...waits('needs the learner\'s level, which the checker does not have; from B1, and never a failure') },
@@ -499,7 +510,7 @@ export const RULES: readonly Rule[] = [
 
 /** The detectors of the rules that ship as an Assert, in table order: the first to fire is the one reported. */
 export const DETECTORS: readonly Detector[] = [
-  mood, aspect, serEstar, nonfinite, siTense, gustoYo, seDrop, lexicalPair, verbPrep, persA, article, noPrep, beTener, weather, cuandoFuture, negConcord, falseFriend, couldWould, seLo, usedTo, strand, muyNoun, masNum,
+  mood, aspect, serEstar, eventEstar, nonfinite, siTense, gustoYo, seDrop, lexicalPair, verbPrep, persA, article, noPrep, beTener, weather, cuandoFuture, negConcord, falseFriend, couldWould, seLo, usedTo, strand, muyNoun, masNum,
 ];
 
 /** The rule a hint kind the plain diagnosis already proves belongs to, when it names one. */
@@ -519,6 +530,3 @@ export function englishAspect(en: string): 'imperfecto' | 'preterito' | null {
   const e = en.toLowerCase();
   return EN_IMPERFECT.test(e) ? 'imperfecto' : EN_PRETERITE.test(e) ? 'preterito' : null;
 }
-
-/** Event nouns, for the rule about es en and está en. */
-export { EVENT_NOUN };

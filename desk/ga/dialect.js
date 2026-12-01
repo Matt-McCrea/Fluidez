@@ -1,36 +1,62 @@
 /* LÍOFA desk: answers in another form of Irish. A learner from school, or from Connacht, Munster or Ulster, may type a right sentence in
  * a form the course does not write. GADialect.make({ verbs, GA }) -> match(given, accepted[]) -> null or { kind: 'same' | 'dialect', notes: [...], tags: [...] }.
- *   SAME: two forms that are both standard or both ordinary words for one thing (céard and cad, cluin and clois, fón and guthán): right, nothing said.
+ *   SAME: two forms that are both standard or both ordinary words for one thing (céard and cad, cluin and clois, tig liom and is féidir liom): right, nothing said.
  *   FORM: a form that is not the standard one (rabh, bhíos, daofa): right, with a note that names the standard form.
  * Forms checked in Ó Dónaill (Foclóir Gaeilge Béarla) and An Caighdeán Oifigiúil 2017. Tested by tools/ga/test-dialect.js. */
 (function (root) {
   'use strict';
   var U = 'Ulster', C = 'Connacht', M = 'Munster', CU = 'Connacht and Ulster', MU = 'Munster and Ulster', X = '';
   /* [form, standard, where]: whole words or phrases, one direction only */
-  var FORM = [['rabh', 'raibh', CU], ['caidé', 'cad é', U], ['goidé', 'cad é', U], ['tuige', 'cén fáth', C], ['an mó', 'cé mhéad', M],
+  var FORM = [['rabh', 'raibh', CU], ['caidé', 'cad é', U], ['goidé', 'cad é', U], ['tuige', 'cén fáth', C], ['an mó', 'cé mhéad', M], ['canathaobh', 'cad ina thaobh', M],
     ['inteacht', 'éigin', U], ['eicínt', 'éigin', C], ['eicint', 'éigin', C], ['ariamh', 'riamh', CU], ['aríst', 'arís', C], ['in éindí', 'in éineacht', C], ['thar n-ais', 'ar ais', M],
     ['anso', 'anseo', M], ['ansan', 'ansin', M], ['fríd', 'tríd', U], ['fá', 'faoi', U], ['fán', 'faoin', U], ['fé', 'faoi', M], ['fén', 'faoin', M], ['roim', 'roimh', M], ['tré', 'trí', MU], ['fhéin', 'féin', C],
     ['dhom', 'dom', X], ['domh', 'dom', U], ['dhuit', 'duit', X], ['dhó', 'dó', X], ['dhi', 'di', X], ['dhúinn', 'dúinn', X], ['dhaoibh', 'daoibh', X], ['dhóibh', 'dóibh', X], ['daofa', 'dóibh', U], ['dófa', 'dóibh', C], ['díofa', 'díobh', CU],
     ['dhíom', 'díom', X], ['dhíot', 'díot', X], ['leofa', 'leo', CU], ['acub', 'acu', C], ['orthub', 'orthu', C], ['bhuaim', 'uaim', C], ['bhuait', 'uait', C], ['bhuaidh', 'uaidh', C], ['bhuaithi', 'uaithi', C], ['bhuainn', 'uainn', C], ['bhuaibh', 'uaibh', C], ['bhuathu', 'uathu', C],
-    ['feiscint', 'feiceáil', M], ['cloisint', 'cloisteáil', M], ['fanúint', 'fanacht', M], ['ceannacht', 'ceannach', C], ['leanacht', 'leanúint', CU], ['tíocht', 'teacht', C], ['ag goil', 'ag dul', CU], ['tosnú', 'tosú', M], ['thosnaigh', 'thosaigh', M], ['tosnaíonn', 'tosaíonn', M], ['tosnóidh', 'tosóidh', M], ['tosnaím', 'tosaím', M], ['tosnaigh', 'tosaigh', M],
+    ['feiscint', 'feiceáil', M], ['cloisint', 'cloisteáil', M], ['fanúint', 'fanacht', M], ['ceannacht', 'ceannach', X], ['leanacht', 'leanúint', CU], ['tíocht', 'teacht', C], ['ag goil', 'ag dul', CU], ['tosnú', 'tosú', M], ['thosnaigh', 'thosaigh', M], ['tosnaíonn', 'tosaíonn', M], ['tosnóidh', 'tosóidh', M], ['tosnaím', 'tosaím', M], ['tosnaigh', 'tosaigh', M],
     ['toiseacht', 'tosú', U], ['thoisigh', 'thosaigh', U], ['toisíonn', 'tosaíonn', U], ['toiseoidh', 'tosóidh', U], ['toisím', 'tosaím', U], ['toisigh', 'tosaigh', U], ['foscail', 'oscail', U], ["d'fhoscail", "d'oscail", U], ['foscailte', 'oscailte', U], ['foscailt', 'oscailt', U], ['fosclaíonn', 'osclaíonn', U], ['fosclóidh', 'osclóidh', U],
     ['chím', 'feicim', M], ['chíonn', 'feiceann', M], ['chímid', 'feicimid', M], ['chífidh', 'feicfidh', M], ['chífimid', 'feicfimid', M], ['chífinn', "d'fheicfinn", M], ['chífeadh', "d'fheicfeadh", M], ['tchím', 'feicim', U], ['tchíonn', 'feiceann', U], ['tchí', 'feiceann', U], ['tchífidh', 'feicfidh', U], ['chonac', 'chonaic mé', M],
     ['raghaidh', 'rachaidh', M], ['raghad', 'rachaidh mé', M], ['raghainn', 'rachainn', M], ['raghadh', 'rachadh', M], ['raghaimid', 'rachaimid', M], ['raghaimis', 'rachaimis', M], ['gheibhim', 'faighim', MU], ['gheibheann', 'faigheann', MU], ['gheibhimid', 'faighimid', MU],
     ['chuaidh', 'chuaigh', X], ['deireann', 'deir', X], ['dúrt', 'dúirt mé', M], ['deinim', 'déanaim', M], ['deineann', 'déanann', M], ['deinimid', 'déanaimid', M], ['rinn', 'rinne', U],
     ['taoi', 'tá tú', M], ['tánn tú', 'tá tú', M], ['táid siad', 'tá siad', M], ['táid', 'tá siad', M], ['bead', 'beidh mé', M], ['ná fuil', 'nach bhfuil', M], ['ná raibh', 'nach raibh', M], ['chan fhuil', 'níl', U], ['char', 'níor', U],
     ['fataí', 'prátaí', C], ['bhfataí', 'bprátaí', C], ['fhataí', 'phrátaí', C], ['préataí', 'prátaí', U], ['phréataí', 'phrátaí', U], ['bpréataí', 'bprátaí', U], ['bomaite', 'nóiméad', U], ['bhomaite', 'nóiméad', U], ['mbomaite', 'nóiméad', U], ['bomaití', 'nóiméid', U],
-    ['madadh', 'madra', U], ['mhadadh', 'mhadra', U], ['tig liom', 'is féidir liom', U], ['tig leat', 'is féidir leat', U], ['an dtig leat', 'an féidir leat', U], ['an dtig liom', 'an féidir liom', U], ['ní thig liom', 'ní féidir liom', U], ['ní thig leat', 'ní féidir leat', U], ['ní thig linn', 'ní féidir linn', U], ['gaeilic', 'gaeilge', U], ['gaeilg', 'gaeilge', U], ['ngaeilic', 'ngaeilge', U], ['gaolainn', 'gaeilge', M], ['ngaolainn', 'ngaeilge', M], ['ag báisteach', 'ag cur báistí', C], ['caithte', 'caite', X], ['comh', 'chomh', X]];
+    ['madadh', 'madra', U], ['mhadadh', 'mhadra', U], ['gaeilic', 'gaeilge', U], ['gaeilg', 'gaeilge', U], ['ngaeilic', 'ngaeilge', U], ['gaolainn', 'gaeilge', M], ['ngaolainn', 'ngaeilge', M], ['ag báisteach', 'ag cur báistí', C], ['caithte', 'caite', X], ['comh', 'chomh', X],
+    ['dhen', 'den', C], ['dhon', 'don', C], ['dhe', 'de', C], ['dhíbh', 'daoibh', X], ['dhíbh', 'díbh', C], ['dhínn', 'dínn', C], ['dhíobh', 'díobh', C], ['léithi', 'léi', CU], ['goil', 'dul', CU], ['inseacht', 'insint', CU], ['amáireach', 'amárach', X], ['castáil', 'casadh', C], ['ins an', 'sa', X], ['ins an', 'san', X], ['ins na', 'sna', X], ['sul a', 'sula', X],
+    ['gabhfaidh', 'rachaidh', CU], ['ghabhfaidh', 'rachaidh', CU], ['ngabhfaidh', 'rachaidh', CU], ['gabhfaimid', 'rachaimid', CU], ['ngabhfaimid', 'rachaimid', CU], ['ghabhfainn', 'rachainn', CU], ['ngabhfainn', 'rachainn', CU], ['ghabhfadh', 'rachadh', CU], ['ngabhfadh', 'rachadh', CU], ['ghabhfaimis', 'rachaimis', CU], ['ngabhfaimis', 'rachaimis', CU], ['ghabhfaidís', 'rachaidís', CU], ['ngabhfaidís', 'rachaidís', CU],
+    ['im chónaí', 'i mo chónaí', M], ['id chónaí', 'i do chónaí', M], ['nílid', 'níl siad', M], ['bhfuilir', 'bhfuil tú', M], ['bhís', 'bhí tú', M], ['rabhais', 'raibh tú', M], ['ná feaca', 'nach bhfaca', M], ['dúras', 'dúirt mé', M], ['adúirt', 'dúirt', M], ['sa leagan so', 'sa leagan seo', M], ['gaoluinn', 'gaeilge', M], ['ngaoluinn', 'ngaeilge', M], ['dtige', 'dtaga', X], ['na céibhe', 'na cé', X],
+    ['scairt mé', 'ghlaoigh mé', U], ['scairt tú', 'ghlaoigh tú', U], ['scairt sé', 'ghlaoigh sé', U], ['scairt sí', 'ghlaoigh sí', U], ['scairt siad', 'ghlaoigh siad', U], ['scairtfidh', 'glaofaidh', U], ['scairtfeadh', 'ghlaofadh', U], ['scairtfeadh', 'nglaofadh', U]];
   /* either way round, nothing said */
   var SAME = [['céard', 'cad'], ['cad é a', 'cad a'], ['cad é atá', 'cad atá'], ['cén uair a', 'cathain a'], ['cá huair a', 'cathain a'], ['cén uair atá', 'cathain atá'], ['cá huair atá', 'cathain atá'], ['cén uair is', 'cathain is'], ['cén áit a', 'cá'], ['cén áit ar', 'cár'],
-    ['cad chuige a', 'cén fáth a'], ['cad chuige ar', 'cén fáth ar'], ['cad ina thaobh a', 'cén fáth a'], ['cad ina thaobh ar', 'cén fáth ar'], ['cad fáth a', 'cén fáth a'], ['cad fáth ar', 'cén fáth ar'], ['cén chaoi a bhfuil', 'conas atá'], ['cad é mar atá', 'conas atá'], ['conas tá', 'conas atá'], ['cén chaoi a raibh', 'conas a bhí'], ['cad é mar a bhí', 'conas a bhí'],
+    ['cad chuige a', 'cén fáth a'], ['cad chuige ar', 'cén fáth ar'], ['cad ina thaobh a', 'cén fáth a'], ['cad ina thaobh ar', 'cén fáth ar'], ['cad ina thaobh go', 'cén fáth a'], ['cad ina thaobh gur', 'cén fáth ar'], ['cad fáth a', 'cén fáth a'], ['cad fáth ar', 'cén fáth ar'], ['cén chaoi a bhfuil', 'conas atá'], ['cad é mar atá', 'conas atá'], ['conas tá', 'conas atá'], ['cén chaoi a raibh', 'conas a bhí'], ['cad é mar a bhí', 'conas a bhí'],
     ['cárb as', 'cad as'], ['cé as', 'cad as'], ['cá as', 'cad as'], ['fosta', 'freisin'], ['tada', 'dada'], ['faic', 'dada'], ['uilig', 'go léir'], ['ar fad', 'go léir'], ['go fóill', 'fós'], ['i dtólamh', 'i gcónaí'], ['an uair a', 'nuair a'], ['sílim', 'ceapaim'], ['seo thart', 'seo caite'],
     ['cionn is', 'toisc'], ['de bhrí', 'toisc'], ['as siocair', 'toisc'], ['siúd is', 'cé'], ['bíodh is', 'cé'], ['más é do thoil é', 'le do thoil'], ["má's é do thoil é", 'le do thoil'], ['ag cur fearthainne', 'ag cur báistí'], ['ag fearthainn', 'ag cur báistí'],
     ['ag amharc', 'ag féachaint'], ['ag breathnú', 'ag féachaint'], ["d'amharc", "d'fhéach"], ['bhreathnaigh', "d'fhéach"], ['níor amharc', 'níor fhéach'], ['níor bhreathnaigh', 'níor fhéach'], ['amharcann', 'féachann'], ['breathnaíonn', 'féachann'], ['amharcaim', 'féachaim'], ['breathnaím', 'féachaim'], ['amharcfaidh', 'féachfaidh'], ['breathnóidh', 'féachfaidh'], ['amharc ar', 'féach ar'], ['breathnaigh ar', 'féach ar'],
     ['druid', 'dún'], ['dhruid', 'dhún'], ['druidte', 'dúnta'], ['druideann', 'dúnann'], ['druidfidh', 'dúnfaidh'],
     ['níor dhein', 'ní dhearna'], ['ar dhein', 'an ndearna'], ['gur dhein', 'go ndearna'], ['nár dhein', 'nach ndearna'], ['níor dheineamar', 'ní dhearnamar'], ['níor deineadh', 'ní dhearnadh'], ['dhein', 'rinne'], ['dheineamar', 'rinneamar'], ['deineadh', 'rinneadh']];
+  SAME = SAME.concat([['dia agus muire', 'dia is muire'], ["dia's muire", 'dia is muire'], ['cad as thú', 'cad as duit'], ['cad as tú', 'cad as duit'], ['cá háit a', 'cá'], ['cad é mar a', 'conas a'],
+    ['tá seans maith ann go', 'seans maith go'], ['tá seans maith go', 'seans maith go'], ['lasmuigh', 'amuigh'], ['taobh amuigh', 'amuigh'], ['laistiar', 'taobh thiar'], ['ag baile', 'sa bhaile'], ['ar oscailt', 'oscailte'], ['barraíocht', 'an iomarca'], ['go holc', 'go dona'], ['druidim', 'dúnadh'], ['dhruidim', 'dhúnadh'],
+    ['de bharr go', 'toisc go'], ['de bharr gur', 'toisc gur'], ['de bharr nach', 'toisc nach'], ['de bharr nár', 'toisc nár'], ['mar go', 'toisc go'], ['mar gur', 'toisc gur'], ['mar nach', 'toisc nach'], ['mar nár', 'toisc nár'],
+    ['cuidiú', 'cabhrú'], ['chuidigh', 'chabhraigh'], ['cuidím', 'cabhraím'], ['cuidíonn', 'cabhraíonn'], ['chuidíonn', 'chabhraíonn'], ['gcuidíonn', 'gcabhraíonn'], ['cuideoidh', 'cabhróidh'], ['gcuideoidh', 'gcabhróidh'], ['chuideodh', 'chabhródh'], ['gcuideodh', 'gcabhródh'], ['cuidigh', 'cabhraigh'], ['gcuideofá', 'gcabhrófá'],
+    ['chlis air', 'theip air'], ['chlis orm', 'theip orm'], ['chlis ort', 'theip ort'], ['chlis uirthi', 'theip uirthi'], ['chlis orainn', 'theip orainn'], ['chlis orthu', 'theip orthu']]);
+  /* words for think, in a line of three words or more: in a gap the verb is often the question */
+  var LONG = [['bhí mé ag ceapadh', 'cheap mé'], ['bhí sé ag ceapadh', 'cheap sé'], ['bhí sí ag ceapadh', 'cheap sí'], ['tá mé ag ceapadh', 'ceapaim'], ['táim ag ceapadh', 'ceapaim'], ['tá sé ag ceapadh', 'ceapann sé'], ['tá sí ag ceapadh', 'ceapann sí'], ['an bhfuil tú ag ceapadh', 'an gceapann tú'],
+    ['mheas', 'cheap'], ['shíl', 'cheap'], ['measaim', 'ceapaim'], ['measann', 'ceapann'], ['síleann', 'ceapann'], ['is dóigh liom', 'ceapaim'], ['an síleann', 'an gceapann'], ['an measann', 'an gceapann']];
+  /* to fail in or at: níor éirigh le, theip ar */
+  [['liom', 'orm'], ['leat', 'ort'], ['leis', 'air'], ['léi', 'uirthi'], ['linn', 'orainn'], ['libh', 'oraibh'], ['leo', 'orthu']].forEach(function (x) { ['sa scrúdú', 'sna scrúduithe', 'sa scrúdú tiomána'].forEach(function (w) { SAME.push(['níor éirigh ' + x[0] + ' ' + w, 'theip ' + x[1] + ' ' + w]); }); });
+  /* can: tig le (Ó Dónaill, no region) with every form of le */
+  ['liom', 'leat', 'leis', 'léi', 'linn', 'libh', 'leo', 'le'].forEach(function (l) {
+    [['ní thig', 'ní féidir'], ['an dtig', 'an féidir'], ['nach dtig', 'nach féidir'], ['go dtig', 'gur féidir'], ['a thig', 'is féidir'], ['thig', 'is féidir'], ['tig', 'is féidir']].forEach(function (x) { SAME.push([x[0] + ' ' + l, x[1] + ' ' + l]); });
+    [['ní thiocfadh', 'níorbh fhéidir'], ['an dtiocfadh', 'arbh fhéidir'], ['nach dtiocfadh', 'nárbh fhéidir'], ['go dtiocfadh', 'gurbh fhéidir'], ['thiocfadh', "b'fhéidir"]].forEach(function (x) { SAME.push([x[0] + ' ' + l, x[1] + ' ' + l]); });
+  });
   /* words for one thing, with whatever the start has: first the one compared */
-  var WORDS = [['guthán', 'fón', 'teileafón'], ['gar', 'fabhar'], ['madra', 'gadhar'], ['carr', 'gluaisteán']];
+  var WORDS = [['guthán', 'fón', 'teileafón'], ['gar', 'fabhar'], ['madra', 'gadhar'], ['carr', 'gluaisteán'], ['déanach', 'deireanach'], ['cinnte', 'siúráilte'], ['gnóthach', 'cruógach'], ['cabhair', 'cúnamh'], ['beagán', 'beagáinín'], ['comhghairdeas', 'comhghairdeachas']];
+  /* what a learner may add for stress: mise for mé, creidimse for creidim */
+  var STRESS = { mise: 'mé', tusa: 'tú', thusa: 'thú', seisean: 'sé', sise: 'sí', eisean: 'é', ise: 'í', muidne: 'muid', sinne: 'sinn', sibhse: 'sibh', siadsan: 'siad', iadsan: 'iad',
+    agamsa: 'agam', agatsa: 'agat', aigesean: 'aige', aicise: 'aici', againne: 'againn', agaibhse: 'agaibh', acusan: 'acu', liomsa: 'liom', leatsa: 'leat', leissean: 'leis', léise: 'léi', linne: 'linn', libhse: 'libh', leosan: 'leo', domsa: 'dom', duitse: 'duit', dósan: 'dó', dise: 'di', dúinne: 'dúinn', daoibhse: 'daoibh', dóibhsean: 'dóibh', ormsa: 'orm', ortsa: 'ort', airsean: 'air', uirthise: 'uirthi', orainne: 'orainn', oraibhse: 'oraibh', orthusan: 'orthu', uaimse: 'uaim', uaitse: 'uait' };
+  function plain(s) { return s.replace(/[^ ]+/g, function (w) { return STRESS[w] || (/[^ ]{3,}[ií]mse$/.test(w) ? w.replace(/se$/, '') : w); }); }
 
+  var WHO = { orm: 'mé', ort: 'tú', air: 'sé', uirthi: 'sí', orainn: 'muid', oraibh: 'sibh', orthu: 'siad' }, LIVE = { orm: 'i mo chónaí', ort: 'i do chónaí', air: 'ina chónaí', uirthi: 'ina cónaí', orainn: 'inár gcónaí', oraibh: 'in bhur gcónaí', orthu: 'ina gcónaí' };
+
+  var LIVES = { 'tú': 'i do chónaí', 'sé': 'ina chónaí', 'sí': 'ina cónaí', muid: 'inár gcónaí', sibh: 'in bhur gcónaí', siad: 'ina gcónaí' };
   function make(o) {
     var G = o.GA, one = Object.create(null), we = Object.create(null), munster = Object.create(null), they = Object.create(null), clu = Object.create(null);
     function put(m, k, v) { if (k && v && k !== v) { (m[k] = m[k] || []).indexOf(v) < 0 && m[k].push(v); } }
@@ -58,6 +84,14 @@
     function startOf(w, base) { return w === base ? 'n' : w === G.lenite(base) ? 'l' : w === G.eclipse(base) ? 'e' : ''; }
     function same(s) {
       SAME.forEach(function (x) { s = rep(s, x[0], x[1]); });
+      if (s.trim().split(' ').length > 2) LONG.forEach(function (x) { s = rep(s, x[0], x[1]); });
+      s = s.replace(/ (tá|níl|bhfuil|bhí|raibh|beidh|bíonn) tuirse (orm|ort|air|uirthi|orainn|oraibh|orthu) /g, function (m, v, p) { return ' ' + v + ' ' + WHO[p] + ' tuirseach '; });
+      s = s.replace(/ (tá|níl|bhfuil|bhí|raibh|bíonn|mbíonn) cónaí (orm|ort|air|uirthi|orainn|oraibh|orthu) (?=i |in |sa |san |sna )/g, function (m, v, p) { return ' ' + v + ' ' + WHO[p] + ' ' + LIVE[p] + ' '; });
+      s = s.replace(/ cónaím (?=i |in |sa |san |sna |anseo |ansin )/g, ' tá mé i mo chónaí ').replace(/ cónaíonn (tú|sé|sí|muid|sibh|siad) (?=i |in |sa |san |sna |anseo |ansin )/g, function (m, p) { return ' tá ' + p + ' ' + LIVES[p] + ' '; }).replace(/ cá gcónaíonn (tú|sé|sí|sibh|siad) /g, function (m, p) { return ' cá bhfuil ' + p + ' ' + LIVES[p] + ' '; });
+      s = s.replace(/ táim i mo chónaí /g, ' tá mé i mo chónaí ').replace(/ táimid inár gcónaí /g, ' tá muid inár gcónaí ');
+      s = s.replace(/ cén chaoi a ([^ ]+) /g, function (m, w) { return /^(bhfuil|raibh)$/.test(w) || !G.isEclipsed(w) && /^[bcdfgpt]/.test(w) ? m : ' conas a ' + G.lenite(G.demutate(w)) + ' '; });
+      s = s.replace(/ gach uile ([^ ]+) /g, function (m, w) { return ' gach ' + G.demutate(w) + ' '; });
+      s = s.replace(/(?<! ag) casadh (.+?) (?:orm|liom|dom)(?= )/g, function (m, w) { return ' bhuail mé ' + (/^an /.test(w) ? 'leis ' + w.replace(/^an t-?([aeiouáéíóú])/, 'an $1').replace(/^an ([bcfgp])/, function (z, c) { return 'an ' + G.eclipse(c); }) : 'le ' + G.hPrefix(w)); });
       s = s.replace(/ chomh maith $/, ' freisin ');
       s = s.replace(/ iontach (?=[^ ])([^ ]+)/g, function (m, w) { return ' an-' + (/^[dts]/.test(w) ? w : G.lenite(w)); });
       if (/ [gd]?c?h?u(?:ir|r)[^ ]* /.test(s) || / (chuir|cur|fuair|faigh) /.test(s)) s = s.replace(/ (scairt|glao|scairt ghutháin) /g, ' glaoch ');
@@ -86,9 +120,15 @@
       }
       if ((m = / cha ([^ ]+) /.exec(s))) { var b = G.lenite(G.demutate(m[1])); out.push([s.replace(m[0], ' ní ' + (m[1] === 'raibh' || m[1] === 'rabh' ? 'raibh' : b) + ' '), 'form', 'cha', 'ní', U]); }
       if ((m = / ([^ ]+) muid /.exec(s))) weForms(s).slice(1).forEach(function (x) { out.push([x, 'muid', m[1] + ' muid', x.slice(m.index).trim().split(' ')[0], '']); });
+      if ((m = / t'([aeiouáéíóú][^ ]*|fh[^ ]*) /.exec(s))) out.push([rep(s, "t'" + m[1], "d'" + m[1]), 'form', "t'" + m[1], "d'" + m[1], CU]);
+      if ((m = / sul má ([^ ]+) /.exec(s))) out.push([s.replace(m[0], ' sula ' + G.eclipse(G.demutate(m[1])) + ' '), 'form', 'sul má ' + m[1], 'sula ' + G.eclipse(G.demutate(m[1])), X]);
+      if ((m = / (a|má|nuair a|mar a) ([^ ]+?)(fas|feas|eos|ós|bheas) /.exec(s)) || (m = / (a) ()(bheas) /.exec(s))) { var rl = m[2] + m[3], rs = rl.replace(/bheas$/, 'bheidh').replace(/fas$/, 'faidh').replace(/feas$/, 'fidh').replace(/eos$/, 'eoidh').replace(/ós$/, 'óidh'); out.push([rep(s, rl, rs), 'form', rl, rs, CU]); }
+      if ((m = /(^| (?:níor|gur|ar|nár|agus) | ) ?h([aeiouáéíóú][^ ]*odh|[aeiouáéíóú][^ ]*adh) /.exec(s)) && /(^ ?$| (níor|gur|ar|nár|agus) $)/.test(s.slice(0, m.index) + m[1])) out.push([rep(s, 'h' + m[2], m[2]), 'form', 'h' + m[2], m[2], X]);
+      if ((m = / san (mb|gc|nd|ng|bp|dt|[lnrsm])([^ ]+) /.exec(s))) out.push([s.replace(' san ' + m[1] + m[2], ' sa ' + m[1] + m[2]), 'form', 'san ' + m[1] + m[2], 'sa ' + m[1] + m[2], X]);
       if ((m = / ([^ ]+) siad /.exec(s))) (they[m[1]] || []).forEach(function (x) { out.push([s.replace(m[0], ' ' + x + ' '), 'siad', m[1] + ' siad', x, '']); });
       re = / ((?:ag|ar|as|chuig|faoi|le|leis|ó|roimh|thar|tríd|um) an|faoin|ón) ([bcfgp]h[^ ]+)/g; while ((m = re.exec(s))) { var e = G.eclipse(G.demutate(m[2])); out.push([s.replace(m[0], ' ' + m[1] + ' ' + e), 'uru', m[1] + ' ' + m[2], m[1] + ' ' + e, U]); }
-      re = / (sa|den|don) (mb|gc|nd|ng|bp|dt|bhf)([^ ]+)/g; while ((m = re.exec(s))) { var d = G.demutate(m[2] + m[3]), l = /^[dt]/.test(d) ? d : G.lenite(d), a = m[1] === 'sa' && /^f/.test(d) && !/^f[lr]/.test(d) ? 'san' : m[1]; out.push([s.replace(m[0], ' ' + a + ' ' + l), 'sa', m[1] + ' ' + m[2] + m[3], a + ' ' + l, m[1] === 'sa' ? C : M]); }
+      re = / ((?:ag|ar|as|chuig|leis|roimh|thar|tríd|um) an|faoin|ón|sa|den|don) t(s[aeiouáéíóúlnr][^ ]*)/g; while ((m = re.exec(s))) if (!/^(séú|seachtú)$/.test(m[2])) out.push([s.replace(m[0], ' ' + m[1] + ' ' + m[2]), 'uru', m[1] + ' t' + m[2], m[1] + ' ' + m[2], U]);
+      re = / (sa|den|don) (mb|gc|nd|ng|bp|dt|bhf)([^ ]+)/g; while ((m = re.exec(s))) { var d = G.demutate(m[2] + m[3]), l = /^[dt]/.test(d) ? d : G.lenite(d), a = m[1] === 'sa' && /^f/.test(d) && !/^f[lr]/.test(d) ? 'san' : m[1]; out.push([s.replace(m[0], ' ' + a + ' ' + l), 'sa', m[1] + ' ' + m[2] + m[3], a + ' ' + l, m[1] === 'sa' ? C : M]); if (/^[dt]/.test(d)) { var z = out[out.length - 1]; z[1] = 'form'; z[4] = M; } }
       return out;
     }
     function key(s) { return same(pad(s)).trim(); }
@@ -97,26 +137,41 @@
       var acc = []; (accepted || []).forEach(function (x) { weForms(pad(G.fold(x))).forEach(function (y) { acc.push(y.trim()); }); });
       var keys = acc.map(key), k0 = key(g), r0 = G.check(k0, keys);
       if (r0 !== 'wrong') return { kind: 'same', near: r0 === 'near', notes: [], tags: [] };
-      var seen = {}, level = [[pad(g), []]], i, depth; seen[pad(g)] = 1;
+      /* said with stress, or with a word of address the model does not have */
+      var acc0 = (accepted || []).map(G.fold).join(' / '), gp = plain(g); if (!/ a chara\b/.test(acc0)) gp = gp.replace(/ a (chara|chairde)$/, '');
+      [['slán go fóill', 'slán'], ['maidin mhaith duit', 'maidin mhaith'], ['oíche mhaith duit', 'oíche mhaith']].forEach(function (x) { if (acc0.indexOf(x[0]) < 0) gp = rep(pad(gp), x[0], x[1]).trim(); });
+      if (gp !== g) { var rp = G.check(key(gp), keys); if (rp !== 'wrong') return { kind: 'same', near: rp === 'near', notes: [], tags: [] }; }
+      var seen = {}, level = [[pad(g), []]], i, depth; seen[pad(g)] = 1; if (gp !== g) { level.push([pad(gp), []]); seen[pad(gp)] = 1; }
       for (depth = 0; depth < 4 && level.length; depth++) {
         var next = [];
         for (i = 0; i < level.length && next.length < 60; i++) steps(level[i][0]).forEach(function (st) { if (!seen[st[0]]) { seen[st[0]] = 1; next.push([st[0], level[i][1].concat([st])]); } });
-        for (i = 0; i < next.length; i++) { var r = G.check(key(next[i][0].trim()), keys); if (r !== 'wrong') return { kind: 'dialect', near: r === 'near', std: next[i][0].trim(), notes: next[i][1].map(note), tags: next[i][1].map(function (z) { return z[1]; }), steps: next[i][1] }; }
+        for (i = 0; i < next.length; i++) { var r = G.check(key(next[i][0].trim()), keys); if (r !== 'wrong') return { kind: 'dialect', near: r === 'near', std: next[i][0].trim(), notes: next[i][1].map(function (z) { return note(z, given, G); }), tags: next[i][1].map(function (z) { return z[1]; }), steps: next[i][1] }; }
         level = next;
       }
       return null;
     };
   }
-  function note(st) {
-    var a = st[2], b = st[3], w = st[4];
+  /* names keep their capitals: the word as the learner wrote it (not the first of a sentence), and the same start on the standard word */
+  function caps(s, given, G) {
+    var raw = String(given).replace(/[,;:"“”]/g, ' ').split(/\s+/);
+    return s.split(' ').map(function (w) {
+      if (/^n?g(aeilg|aeilic|aolainn|aeilge)$/.test(w)) return w.replace(/g(?=a)/, 'G');
+      for (var i = 1; i < raw.length; i++) { var t = raw[i].replace(/[.!?]+$/, ''); if (/[A-ZÁÉÍÓÚ]/.test(t) && !/[.!?]$/.test(raw[i - 1])) { if (G.fold(t) === w) return t; var d = G.demutate(t); if (d && G.fold(d) === G.demutate(w)) { d = d.charAt(0).toUpperCase() + d.slice(1); return G.isEclipsed(w) ? G.eclipse(d) : G.isLenited(w) ? G.lenite(d) : d; } } }
+      return w;
+    }).join(' ');
+  }
+  function note(st, given, G) {
+    var a = caps(st[2], given, G), b = caps(st[3], given, G), w = st[4];
     if (st[1] === 'muid') return a + ' and ' + b + ' are both standard.';
     if (st[1] === 'siad') return a + ' is what many people say. It is not the standard form: ' + b + '.';
     if (st[1] === 'uru') return a + ' is the Ulster way, and standard too. This course writes ' + b + '.';
-    if (st[1] === 'sa') return a + ' is allowed too (' + w + '). This course writes ' + b + '.';
-    return a + (w ? ' is a ' : ' is a common ') + (w ? w + ' form' : 'form') + ', not the standard one: ' + b + '.';
+    if (st[1] === 'sa') return a + ' is the ' + w + ' way, and standard too. This course writes ' + b + '.';
+    return a + (w === U ? ' is an Ulster form' : w ? ' is a ' + w + ' form' : ' is a common form') + ', not the standard one: ' + b + '.';
   }
-  /* units whose very point is to put dialect into the standard: there the answer is not taken, and the note says why */
+  /* units whose very point is to put dialect into the standard: there only what is standard too is taken (ar an bhord, sa mbaile, muid,
+   * céard); for the rest the note says why not */
   var POINT = { 'b2-21': 1 };
-  var A = { make: make, FORM: FORM, SAME: SAME, POINT: POINT };
+  function standardToo(m, given) { return !!m && !/(^| )(n?dh?ein|ch?luin)/i.test(given) && (m.tags || []).every(function (t) { return t === 'uru' || t === 'sa' || t === 'muid'; }); }
+  var A = { make: make, FORM: FORM, SAME: SAME, POINT: POINT, standardToo: standardToo };
   if (typeof module !== 'undefined' && module.exports) module.exports = A; else root.GADialect = A;
 })(typeof window !== 'undefined' ? window : this);

@@ -87,10 +87,16 @@ Date.now = realNow;
 const k3 = round[2].key; T.record(k3, 'good', true); ok(T.finished(k3), 'typed right at first sight is finished');
 const k4 = round[3].key; T.record(k4, 'good', false); at(200); T.record(k4, 'good', false); ok(T.finished(k4), 'right after six months is finished'); Date.now = realNow;
 const k5 = round[4].key; T.record(k5, 'good', false); at(1); T.record(k5, 'near', true); ok(T.state().items[k5].st === 1 && T.state().items[k5].due === d0 + 2, 'a near miss keeps its step and is due tomorrow'); Date.now = realNow;
-// a choice is never typed, and right on two days it is finished
+// a choice is never typed, and right on three days, 1 and 4 apart, it is finished
 const ch = { e: T.byId('l2'), it: { k: 'choose', q: 'c', a: 'x', o: ['x', 'y'] }, key: 'l2|choice' };
 T.answered(ch, 'good', false); ok(!T.isTyped(ch, true) && !T.finished(ch.key), 'a choice came back typed');
-at(1); T.answered(ch, 'good', false); ok(T.finished(ch.key), 'a choice right on two days is not finished'); Date.now = realNow;
+at(1); T.answered(ch, 'good', false); ok(!T.finished(ch.key) && T.state().items[ch.key].due === d0 + 5, 'a choice right on two days is finished');
+at(5); T.answered(ch, 'good', false); ok(T.finished(ch.key), 'a choice right on three days is not finished'); Date.now = realNow;
+// late: while more than sixty are due a right answer earns every step its wait was long enough for; with a short queue only the next
+const late = n => { const was = T.state().items; T.state().items = {}; window.PRACTICE_PACKS.chapters[1].lessons[0].items = Array.from({ length: n }, (_, i) => item('z' + i, 'y' + i)); T.setPacks(null); T.setPacks(window.PRACTICE_PACKS); T.register(T.byId('l3')); const ks = T.waiting().fresh.filter(r => r.e.id === 'l3').map(r => r.key); ks.forEach(k => T.record(k, 'good', false)); return [ks, () => { T.state().items = was; window.PRACTICE_PACKS.chapters[1].lessons[0].items = [item('q3', 'a3')]; T.setPacks(window.PRACTICE_PACKS); delete T.state().lessons.l3; Date.now = realNow; }]; };
+{ let [ks, end] = late(70); at(7); T.record(ks[0], 'good', true); ok(T.state().items[ks[0]].st === 3, 'late by 7 days, long queue: step ' + T.state().items[ks[0]].st); at(30); T.record(ks[1], 'good', true); ok(T.finished(ks[1]), 'typed right after 30 days, long queue'); T.record(ks[2], 'wrong', true); ok(T.state().items[ks[2]].st === 0 && T.state().items[ks[2]].due === d0 + 31, 'a late miss'); end();
+  [ks, end] = late(20); at(30); T.record(ks[0], 'good', true); ok(T.state().items[ks[0]].st === 2 && !T.finished(ks[0]), 'a late right with a short queue'); end(); }
+ok([1, 30, 31, 957].map(T.dueLine).join('|') === '1 question to go over|30 questions to go over|Questions to go over|Questions to go over', 'how many wait: ' + [1, 30, 31, 957].map(T.dueLine).join('|'));
 // a word answered here goes into the Words game
 const enrolled = []; window.SRS = { enrol: (id, d) => enrolled.push(id + '+' + d) };
 T.answered({ e: T.byId('l2'), it: { k: 'type', q: 'w', x: 'focal', i: 'w:focal' }, key: 'l2|w' }, 'wrong', false);
@@ -142,6 +148,35 @@ H.init({ ns: 'x.', lang: 'xx', check: (g, o) => (g === o.x ? 'good' : 'wrong') }
 const o = T.optionsFor({ e: T.byId('l2'), it: item('q', 'a2-1'), key: 'z' });
 ok(o && o.length === 4 && o.indexOf('a2-1') !== -1, 'tap options need four with the answer');
 ok(T.judge({ it: item('q', 'a2-1') }, 'a2-1') === 'good' && T.judge({ it: item('q', 'a2-1') }, 'no') === 'wrong', 'judge');
+
+// what the checker would take is never a wrong choice; a line of three words is put in order; a gap has the other forms of its word
+(() => {
+  const L = { id: 'lo', title: 'x', items: [item('to happen', 'pasar'), item('to occur', 'Pasar!'), item('to go', 'ir'), item('to come', 'venir'), item('to see', 'ver'),
+    { k: 'gap', q: 'Le chat est ___.\nThe cat is black.', x: 'noir' }, item('Make it plural: Le petit chat est noir.', 'Les petits chats sont noirs.'), item('a black door', 'une porte noire')] };
+  const C = { id: 'co', band: 'A1', n: 1, lessons: [L] }, E = { id: 'lo', ch: 'co', chapter: C, lesson: L };
+  for (let i = 0; i < 30; i++) {
+    const r = T.optionsFor({ e: E, it: L.items[0], key: 'k' });
+    ok(r && r.indexOf('Pasar!') === -1 && r.indexOf('pasar') !== -1, 'an option that is the answer with other marks: ' + r);
+    const g = T.optionsFor({ e: E, it: L.items[5], key: 'k' });
+    ok(g && g.indexOf('noire') !== -1 && g.indexOf('noirs') !== -1, 'a gap without the other forms of its word: ' + g);
+  }
+  ok(T.chipsOf(L.items[6]).join(' ') === 'Les petits chats sont noirs' && !T.chipsOf(L.items[0]) && !T.chipsOf(L.items[5]), 'a line of three words or more is put in order, a word is not');
+})();
+// codes as they are written anywhere
+['A1-1.2', '#A1-1.2', 'A11.2', 'a1 1.2', 'A1 1-2'].forEach(c => ok(JSON.stringify(T.parseCode(c)) === JSON.stringify({ band: 'A1', n: 1, i: 2 }), 'code ' + c));
+// someone new: before the first lesson, nothing to go over; the words of lesson 1 are the first
+(() => {
+  const keep = {}; Object.keys(store).forEach(k => { keep[k] = store[k]; });
+  Object.keys(store).filter(k => /^(x\.hoy|desk\.)/.test(k)).forEach(k => { delete store[k]; });
+  H.init({ ns: 'x.', lang: 'xx', check: (g, o2) => (g === o2.x ? 'good' : 'wrong') }); H.load(() => {});
+  H.startAtFirst(() => {});
+  ok(H.isNew() && H.position() === null && H.placeInfo().n === 0, 'a new learner has a place already');
+  ok(T.waiting().n === 0, 'a new learner has something to go over');
+  T.setPosition(T.byId('l1'));
+  ok(!H.isNew() && H.placeInfo().i === 1, 'after lesson 1 the learner is still new');
+  Object.keys(keep).forEach(k => { store[k] = keep[k]; });
+  H.init({ ns: 'x.', lang: 'xx', check: (g, o2) => (g === o2.x ? 'good' : 'wrong') }); H.load(() => {});
+})();
 
 // backup: per-card merge, learnt by date, unions
 const B = window.Backup;

@@ -129,5 +129,68 @@ const GATE = require(path.join(ROOT, 'tools/nl/gaps-lib.js')).gate;
     d.test.filter(t => t.kind === 'order').forEach(t => ok(t.chips && !/[.!?]$/.test(t.chips[t.chips.length - 1]) && t.chips.join(' ').split(' ').length === t.x.replace(/ [?!]$/, '').split(' ').length, 'order chips of ' + t.x)); }
 }
 
-console.log(`${passes} passed, ${fails} failed`);
-process.exit(fails ? 1 : 0);
+// ---- panel round 2 (fr-nl): the desk adapter as the browser runs it ------------------
+const deskLang = (code, app) => {
+  const vm = require('vm'), fsx = require('fs'), ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+  const run = f => vm.runInContext(fsx.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
+  ctx.Desk = { script: f => { run(f.replace('../../', '')); return Promise.resolve(); } };
+  run(app + '/js/' + code + '-text.js'); run('desk/core/lite.js'); run('desk/' + code + '/lang.js');
+  return ctx.Desk.lang;
+};
+// every sentence of the course, the phrases and the finished gaps: none may be flagged by the writing check
+const courseLines = (code, app, banks) => {
+  const out = new Set();
+  for (let n = 1; n <= 12; n++) (function w(o, k) {
+    if (typeof o === 'string') { if (/^(x|ans|model|accept|alts)$/.test(k) && !/___/.test(o)) out.add(o); }
+    else if (Array.isArray(o)) o.forEach(z => w(z, k)); else if (o) Object.keys(o).forEach(q => w(o[q], q));
+  })(JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/' + code + '/ch' + String(n).padStart(2, '0') + '.json'), 'utf8')), '');
+  require(path.join(ROOT, app + '/data/phrases.js')).forEach(p => out.add(p[code]));
+  banks.forEach(k => require(path.join(ROOT, app + '/data/gaps-' + k + '.js')).forEach(g => out.add(g.q.replace(/\s*\([^)]*\)/g, '').replace('___', g.a))));
+  return Array.from(out);
+};
+// word-order items: the same sentence takes the same orders everywhere, dictation alts are never another sentence, a one-word gap has no whole-sentence answer
+const courseShape = code => {
+  const key = s => s.toLowerCase().replace(/[.,?!]/g, '').split(/\s+/).filter(Boolean).sort().join(' '), by = {};
+  for (let n = 1; n <= 12; n++) {
+    const d = JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/' + code + '/ch' + String(n).padStart(2, '0') + '.json'), 'utf8'));
+    (function w(o) {
+      if (!o || typeof o !== 'object') return; if (Array.isArray(o)) return o.forEach(w);
+      if (o.chips) { const k = o.en.split(' (')[0] + '|' + o.x, al = (o.alts || []).filter(a => key(a) === key(o.x)).sort().join('|'); if (by[k] !== undefined) eq(al, by[k], code + ' orders of ' + o.x); by[k] = al; }
+      if (typeof o.q === 'string' && /___/.test(o.q)) (o.alts || []).forEach(a => ok(a.split(' ').length <= String(o.x || o.a).split(' ').length + 1, code + ' gap takes a whole sentence: ' + a));
+      Object.keys(o).forEach(k => w(o[k]));
+    })(d);
+    d.dictation[0].lines.forEach(l => (l.alts || []).forEach(a => ok(code === 'fr' && a.split(' ').length === l.x.split(' ').length, code + ' dictation alternative is another sentence: ' + a)));
+  }
+};
+
+(async () => {
+  const L = deskLang('nl', 'nederlands'); await L.ready();
+  const T = inf => { const o = {}; L.conj.tables(inf).forEach(t => { o[t.id] = t.rows; }); return o; };
+  const right = (x, g) => L.grade(g, { x }).ok;
+  const P = ['ik', 'jij', 'u', 'hij', 'wij', 'jullie', 'zij'], THING = /^(gebeuren|lukken|schelen|blijken|kosten|duren|klinken|betekenen)$/, RF = /^(gedragen|herinneren)$/;
+  const RP = { ik: 'me', jij: 'je', u: 'zich', hij: 'zich', wij: 'ons', jullie: 'je', zij: 'zich' };
+  V.forEach(v => {
+    const t = T(v.v), ps = THING.test(v.v) ? ['hij', 'zij'] : P, tail = p => (RF.test(v.v) ? ' ' + RP[p] : '') + (v.sep ? ' ' + v.sep : '');
+    ['ott', 'ovt'].forEach(ten => { eq((t[ten] || []).length, ps.length, v.v + ' ' + ten); ps.forEach((p, k) => { const g = NL.form(v, ten, p) + tail(p); ok(right(t[ten][k][1], g), `desk table ${v.v} ${ten} ${p}: ${g} is refused (${t[ten][k][1]})`); }); });
+    if (v.f.vd === '-') { ok(!t.vtt, v.v + ' has no perfect'); ok(!t.nonfinite.some(r => /participle/.test(r[0])), v.v + ' has no participle'); }
+    else ps.forEach((p, k) => (v.aux === 'hz' ? ['h', 'z'] : [v.aux]).forEach(au => { const g = NL.form(v, 'hz', p, { aux: au }) + (RF.test(v.v) ? ' ' + RP[p] : '') + ' ' + v.f.vd; ok(right(t.vtt[k][1], g), `desk perfect ${v.v} ${p}: ${g} is refused (${t.vtt[k][1]})`); }));
+    ok(!/ -|^-/.test(JSON.stringify(t).replace(/"(-ing|[^"]*\(-ing\))"/g, '')), v.v + ' shows a bare dash');
+  });
+  [['hebben', 'ott', 2, 'hebt'], ['kunnen', 'ott', 1, 'kan'], ['willen', 'ott', 1, 'wil'], ['zullen', 'ott', 1, 'zal'], ['willen', 'ovt', 0, 'wou'], ['rijden', 'ott', 0, 'rij'], ['houden', 'ott', 0, 'hou'], ['ophouden', 'ott', 0, 'hou op'], ['lopen', 'vtt', 0, 'ben gelopen'], ['lopen', 'vtt', 2, 'hebt gelopen']].forEach(a => ok(right(T(a[0])[a[1]][a[2]][1], a[3]), a.join(' ') + ' is a natural form'));
+  ok(!right(T('hebben').ott[3][1], 'hebt') && !right(T('lopen').vtt[0][1], 'bent gelopen') && !right(T('gedragen').ott[0][1], 'gedraag'), 'wrong forms stay wrong');
+  eq(T('gedragen').imp[0][1], 'gedraag je!', 'reflexive command'); eq(T('gedragen').nonfinite[0][1], 'zich gedragen', 'reflexive infinitive');
+  L.conj.list().forEach(e => ok(!/^to (can|must|may|shall)/.test(e.en), 'English head: ' + e.en));
+  ['gebeuren', 'kosten', 'heten', 'hoeven', 'lijken'].forEach(v => ok(!T(v).imp, v + ' has no command'));
+  for (const x of courseLines('nl', 'nederlands', ['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'])) { const r = await L.proof(x); ok(!r.length, 'false alarm: ' + x + ' => ' + r.map(z => z.msg).join(' ')); }
+  for (const x of ['De huis is groot.', 'Het man slaapt.', 'Dit is onze kind.', 'Ik lees deze boek.', 'Ik loopt.']) ok((await L.proof(x)).length, 'the writing check misses: ' + x);
+  courseShape('nl');
+  // phone notes: a regular past is never called irregular, every note is one line of text
+  const WWx = require(path.join(ROOT, 'nederlands/data/gaps-ww.js'));
+  WWx.filter(g => g.t === 'ovt').forEach(g => { const v = NL.verb(g.v), st = NL.splitSep(v, v.f.ott.ik); ok(!(/irregular/.test(g.w) && /^(te|ten|de|den)$/.test(NL.splitSep(v, g.a.toLowerCase()).replace(st, ''))), 'regular past called irregular: ' + g.q + ' ' + g.w); });
+  WWx.filter(g => g.t === 'ott').forEach(g => ok(!/takes the stem/.test(g.w) || !/^(zijn|kunnen|mogen|willen|zullen)$/.test(g.v), 'modal called the stem: ' + g.w));
+  ['ww', 'dehet', 'volg', 'geen', 'mv', 'er', 'verg'].forEach(k => require(path.join(ROOT, 'nederlands/data/gaps-' + k + '.js')).forEach(g => ok(typeof g.w === 'string' && (g.wn === undefined || typeof g.wn === 'string'), k + ' note is not one line: ' + g.q)));
+  W.forEach(w => ok(!/, (person|mammal|fish|omnibus)$|^act of|^set of|device$/.test(w.en) || /toestel|apparaat/.test(w.nl), 'raw dictionary gloss: ' + w.nl + ' = ' + w.en));
+  const lk = require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/nl/lookup.txt'), 'utf8'); ok(/\nbos = Bos \| a surname/.test(lk), 'Mevrouw Bos: the surname first');
+  console.log(`${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})();

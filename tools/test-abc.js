@@ -366,14 +366,18 @@ function run(name) {
   ok(api.credit([id], 'write').length === 0 && api.status(id) === 'learning' && /another day/.test(api.nearText ? api.nearText(id) : 'another day'), name + ': all on one day is not enough');
   A().L[id].ld--;
   ok(api.credit([id], 'write').length === 1 && api.status(id) === 'known', name + ': three kinds, four right and a second day is known');
-  api.miss([id]);
-  ok(api.status(id) === 'learning', name + ': a miss makes it learning');
-  api.credit([id], 'sounds'); api.credit([id], 'sounds'); api.credit([id], 'sounds');
-  ok(api.status(id) === 'learning', name + ': three since the miss are not enough');
+  api.miss([id], 'sounds');
+  ok(api.status(id) === 'known', name + ': one miss is a slip, it stays known');
+  api.miss([id], 'sounds');
+  ok(api.status(id) === 'known', name + ': missed twice in the same game, it stays known');
+  api.credit([id], 'look'); api.credit([id], 'look'); api.miss([id], 'look');
+  ok(api.status(id) === 'known', name + ': two right answers between, the slip is forgotten');
+  api.miss([id], 'sounds');
+  ok(api.status(id) === 'learning' && A().L[id].r === 2, name + ': missed in two kinds of game, it is to practise again, and half is kept');
   api.credit([id], 'sounds');
-  ok(api.status(id) === 'learning', name + ': nor four on one day');
-  A().L[id].ld--; api.credit([id], 'sounds');
-  ok(api.status(id) === 'known', name + ': four since the miss on two days are');
+  ok(api.status(id) === 'learning', name + ': one more is not enough');
+  api.credit([id], 'sounds');
+  ok(api.status(id) === 'known', name + ': two more are');
   // an entry from before days were kept: it loses nothing, and its last right day counts
   reset(); A().L[id] = { k: { a: 1, b: 1, c: 1 }, r: 3, w: 0, t: Date.now() - 3 * 864e5 };
   ok(api.credit([id], 'c').length === 1, name + ': an old entry right on an earlier day is known on the next right');

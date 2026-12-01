@@ -123,15 +123,32 @@ const MARK = {
   pc: ['hier', 'hier soir', 'ce matin', 'la semaine dernière', "l'année dernière", 'soudain', 'tout à coup'],
   cond: []
 };
+/* what calls for the subjunctive: a conjunction by itself (pour que), else the clause before que (je veux que) */
+const SUBJ_CONJ = ['pour', 'avant', 'bien', 'afin', 'à condition', "jusqu'à ce", 'sans', 'pourvu', 'de peur', 'quoi'];
 function subjTrigger(q) {
-  const b = beforeGapText(q).replace(/^[^A-Za-zÀ-ÿ]+/, '');
-  const m = /((?:[\wÀ-ÿ']+\s+){0,3}(?:qu'|que))\s*(?:[\wÀ-ÿ']+\s*){0,2}$/i.exec(b);
-  if (m) return m[1].replace(/\s+/g, ' ').replace(/^(.*?)(\bje|tu|il|elle|nous|vous|ils|elles)\s+(?=(?:[\wÀ-ÿ']+\s+){0,1}que$)/i, '$1$2 ') .trim();
-  const m2 = /(\b(?:pour que|avant que|bien que|afin que|à condition que|jusqu'à ce que|sans que|quoique)\b)/i.exec(b);
-  return m2 ? m2[1] : null;
+  const b = ' ' + beforeGapText(q).toLowerCase().replace(/[’]/g, "'");
+  const conj = new RegExp("(?:^|[\\s,'])((?:" + SUBJ_CONJ.join('|') + ")\\s?qu(?:e\\b|'))", 'i').exec(b);
+  if (conj) return conj[1].replace(/qu'$/, 'que');
+  const at = Math.max(b.lastIndexOf(' que '), b.lastIndexOf(" qu'"));
+  if (at === -1) return null;
+  const cl = b.slice(0, at).split(/[,.;:!?]/).pop().trim();
+  return cl ? cl + ' que' : null;
 }
+/* the helper of a compound tense: the verb decides; a verb with both (passer) shows it in the sentence */
+/* a regular -re verb (attendre, vendre ...): stem + s, s, nothing, ons, ez, ent */
+function reRegular(v) {
+  const inf = stripSe(v.v), st = inf.replace(/re$/, ''), E = { je: 's', tu: 's', il: '', nous: 'ons', vous: 'ez', ils: 'ent' };
+  return /[^t]dre$/.test(inf) && Object.keys(E).every(k => v.f.pres[k] === st + E[k]);
+}
+function helperOf(it, v) {
+  if (v.pron) return 'e';
+  if (v.aux !== 'ae') return v.aux;
+  if (it.aux) return it.aux;
+  return /(?:^|[\s'])(?:suis|es|est|sommes|êtes|sont|étais|était|étions|étiez|étaient)(?:\s|$)/.test(beforeGapText(it.q).toLowerCase()) ? 'e' : 'a';
+}
+const AGREE_EN = { f: 'feminine', mp: 'masculine plural', fp: 'feminine plural' };
 function vbTemplate(it, a, v) {
-  const p = FR.PERSON[it.p] || 'je', P = PNAME[p], V = cap(stripSe(v.v));
+  const p = FR.PERSON[it.p] || 'je', P = PNAME[p], V = cap(v.v);
   const q = it.q, inf = stripSe(v.v);
   const nousStem = v.f.pres.nous ? v.f.pres.nous.replace(/ons$/, '') : '';
   const er = /er$/.test(inf) && inf !== 'aller' && ['je', 'tu', 'il', 'nous', 'vous', 'ils'].every(k => v.f.pres[k].endsWith(ER[k]));
@@ -141,28 +158,33 @@ function vbTemplate(it, a, v) {
       let w, wf;
       if (p === 'nous' && er && /ger$/.test(inf)) { w = `Nous: ${inf} keeps the e before -ons, so ${a}.`; wf = `Nous : ${inf} garde le e devant -ons.`; }
       else if (p === 'nous' && er && /cer$/.test(inf)) { w = `Nous: c becomes ç before -ons, so ${a}.`; wf = `Nous : c devient ç devant -ons.`; }
+      else if (er && a !== inf.replace(/er$/, '') + ER[p]) { w = `${P}: the -er ending -${ER[p]}, and the stem changes, ${a}.`; wf = `${P} : terminaison -${ER[p]}, et le radical change, ${a}.`; }
       else if (er) { w = `${P}: -er verbs take -${ER[p]} in the present, so ${a}.`; wf = `${P} : les verbes en -er prennent -${ER[p]}.`; }
       else if (v.f.pres.je && /s$/.test(v.f.pres.je) && /ir$/.test(inf) && nousStem && a.indexOf(nousStem.replace(/iss$/, '')) === 0 && /iss/.test(nousStem)) { w = `${P}: ${inf} is an -ir verb (${nousStem}-), so ${a}.`; wf = `${P} : verbe en -ir, ${a}.`; }
-      else { w = `${P}: ${inf} is irregular in the present, ${a}.`; wf = `${P} : ${inf} est irrégulier au présent, ${a}.`; }
+      else if (reRegular(v)) { w = `${P}: -re verbs drop -re and add s, s, nothing, ons, ez, ent, so ${a}.`; wf = `${P} : verbe en -re, ${a}.`; }
+      else { w = `${P}: ${v.v} is irregular in the present, ${a}.`; wf = `${P} : ${v.v} est irrégulier au présent, ${a}.`; }
       return { w: fit(Mc ? `${Mc}: the present. ${w}` : w, w), wf: fit(wf) };
     }
     case 'imp': {
       const end = IMPE[p];
-      const reg = nousStem && a === nousStem + end;
-      const w = reg ? `Imperfect: nous stem ${nousStem}- + -${end}, so ${a}.` : `${V} is irregular in the imperfect: ${a}.`;
-      const wf = reg ? `Imparfait : radical de nous ${nousStem}- + -${end}.` : `${V} est irrégulier à l'imparfait : ${a}.`;
-      return { w: fit(Mc && reg ? `${Mc}: a habit or scene, imperfect. ${nousStem}- + -${end}.` : w, w), wf: fit(wf) };
+      // before -ions, -iez the spelling of manger and placer goes back: mangions, placions
+      const iEnd = /^i/.test(end) && (p === 'nous' || p === 'vous'), impStem = iEnd ? nousStem.replace(/ge$/, 'g').replace(/ç$/, 'c') : nousStem;
+      const reg = nousStem && a === impStem + end, back = reg && impStem !== nousStem ? (/g$/.test(impStem) ? `g needs no e before -${end}` : `c needs no cedilla before -${end}`) : '';
+      if (v.def) { const n = `${V} has only il: ${a}.`; return { w: fit(n), wf: fit(`${V} n'existe qu'avec il : ${a}.`) }; }
+      const w = back ? `Imperfect: ${impStem}- + -${end}, so ${a}. ${cap(back)}.` : reg ? `Imperfect: nous stem ${nousStem}- + -${end}, so ${a}.` : `${V} is irregular in the imperfect: ${a}.`;
+      const wf = reg ? `Imparfait : radical de nous ${impStem}- + -${end}.` : `${V} est irrégulier à l'imparfait : ${a}.`;
+      return { w: fit(Mc && reg ? `${Mc}: a habit or scene, imperfect. ${back ? cap(back) + ', so ' + a : impStem + '- + -' + end}.` : w, w), wf: fit(wf) };
     }
     case 'fut': {
       const end = FUTE[p], stem = a.slice(0, a.length - end.length);
       const reg = stem === inf.replace(/e$/, '');
-      const w = reg ? `Future: the infinitive ${inf.replace(/e$/, '')}- + -${end}, so ${a}.` : `Irregular future stem ${stem}- + -${end}, so ${a}.`;
+      const w = reg ? `Future: ${/e$/.test(inf) ? inf + ' without e' : 'the infinitive'}, ${stem}- + -${end}, so ${a}.` : `Irregular future stem ${stem}- + -${end}, so ${a}.`;
       const wf = reg ? `Futur : infinitif ${inf.replace(/e$/, '')}- + -${end}.` : `Futur : radical irrégulier ${stem}- + -${end}.`;
-      return { w: fit(Mc ? `${Mc}: the future. ${w}` : w, w), wf: fit(wf) };
+      return { w: fit(Mc ? `${Mc}: the future. ${cap(w.replace(/^Future: /, ''))}` : w, w), wf: fit(wf) };
     }
     case 'cond': {
       const end = CONDE[p], stem = a.slice(0, a.length - end.length);
-      const si = /\bsi\b/i.test(beforeGapText(q)) && !/\bsi\b.*___/i.test('') ;
+      const si = /(^|\s)(si\s|s'ils?\s(?!vous pla))/i.test(q);
       const w0 = `Conditional: future stem ${stem}- + -${end}, so ${a}.`;
       const w = si ? `Si + imperfect, result in the conditional: ${stem}- + -${end}.` : w0;
       const wf = si ? `Si + imparfait : le conditionnel, ${stem}- + -${end}.` : `Conditionnel : radical du futur ${stem}- + -${end}.`;
@@ -173,9 +195,11 @@ function vbTemplate(it, a, v) {
       const ils = v.f.pres.ils ? v.f.pres.ils.replace(/ent$/, '') : '';
       const reg = a === ils + SUBE[p] || (p === 'nous' && a === v.f.imp.nous.replace(/ais$/, '') + '') ;
       // nous and vous take the nous stem of the present (pren- + -ions), the others the ils stem; aller: all- + -ions
-      const nv = p === 'nous' || p === 'vous', nstem = nv ? String((v.f.pres || {}).nous || '').replace(/ons$/, '') : ils;
+      const nv = p === 'nous' || p === 'vous', nstem0 = nv ? String((v.f.pres || {}).nous || '').replace(/ons$/, '') : ils;
+      const nstem = nv ? nstem0.replace(/ge$/, 'g').replace(/ç$/, 'c') : nstem0; // mangeons, but mangions
       const stemTxt = nv ? `nous and vous use the nous stem: ${nstem}- + -${SUBE[p]}` : `ils stem ${ils}- + -${SUBE[p]}`;
       const regOk = nv ? a === nstem + SUBE[p] : reg;
+      if (v.def) return { w: fit(`${tr ? `After "${tr}": the` : 'The'} subjunctive. ${V} has only il: ${a}.`), wf: fit(`Subjonctif : ${a}.`) };
       const w1 = tr ? `After "${low(tr)}": the subjunctive. ${regOk ? stemTxt : V + ' is irregular'}, ${a}.` : null;
       const w2 = regOk ? `The subjunctive: ${stemTxt}, so ${a}.` : `${V} has an irregular subjunctive: ${a}.`;
       const wf = tr ? `Après « ${low(tr)} » : le subjonctif, ${a}.` : `Subjonctif : ${a}.`;
@@ -184,16 +208,13 @@ function vbTemplate(it, a, v) {
     case 'imper': {
       const pr = v.f.pres[p];
       let w, wf;
-      if (p === 'tu' && er) { w = `Tu command of an -er verb drops the s: ${a}.`; wf = `Impératif tu d'un verbe en -er : pas de s, ${a}.`; }
+      if (p === 'tu' && /es$/.test(pr) && a === pr.slice(0, -1)) { w = er ? `Tu command of an -er verb drops the s: ${a}.` : `${V} goes like an -er verb here: the tu command drops the s, ${a}.`; wf = `Impératif tu : pas de s, ${a}.`; }
       else if (a !== pr) { w = `${V} has an irregular imperative: ${a}.`; wf = `${V} a un impératif irrégulier : ${a}.`; }
       else { w = `${p === 'nous' ? 'Let\'s: ' : 'Command: '}the present form without the pronoun, ${a}.`; wf = `Impératif : le présent sans pronom, ${a}.`; }
       return { w: fit(w), wf: fit(wf) };
     }
     case 'pc': case 'pqp': {
-      const pc = it.t === 'pc';
-      const aux = v.pron ? 'e' : v.aux === 'ae' ? (it.aux === 'a' ? 'a' : 'e') : v.aux;
-      const beforeG = beforeGapText(q).toLowerCase();
-      const etreSeen = /\b(suis|es|est|sommes|êtes|sont|étais|était|étions|étiez|étaient)\s*(déjà\s*)?$/.test(beforeG) || /(s'est|se sont|m'est|t'es|nous sommes|vous êtes|s'était|s'étaient)\s*(déjà\s*)?$/.test(beforeG);
+      const pc = it.t === 'pc', aux = helperOf(it, v);
       const pp = v.f.pp, base = FR.agreeing(pp, null);
       let rule;
       if (/er$/.test(inf) && pp === inf.replace(/er$/, 'é')) rule = `-er verbs: participle in -é`;
@@ -201,17 +222,15 @@ function vbTemplate(it, a, v) {
       else if (/re$/.test(inf) && pp === inf.replace(/re$/, 'u')) rule = `-re verbs: participle in -u`;
       else rule = `${inf} has an irregular participle`;
       let w, wf;
-      if (it.agree && etreSeen) {
-        w = `With être the participle agrees with the subject: ${base}${a === base ? '' : ' + agreement'}, ${a}.`;
-        wf = `Avec être, le participe s'accorde avec le sujet : ${a}.`;
-        if (v.pron) { w = `Reflexive verb: être, and the participle agrees with the subject: ${a}.`; wf = `Verbe pronominal : être, accord avec le sujet : ${a}.`; }
-      } else if (etreSeen && aux === 'e') {
-        w = `${cap(v.v)} takes être, but ${a} stays masculine singular here.`; wf = `${cap(v.v)} se conjugue avec être : ${a}.`;
-      } else {
-        w = `${pc ? 'Perfect' : 'Pluperfect'}: ${rule}, so ${a}. No agreement with avoir.`; wf = `${pc ? 'Passé composé' : 'Plus-que-parfait'} : ${a}. Pas d'accord avec avoir.`;
-      }
       const w2 = `${rule}, so ${a}.`;
-      const pre = Mc && pc && !etreSeen ? `${Mc}: the perfect. ${w2}` : null;
+      if (aux === 'e') {
+        const who = v.pron ? 'Reflexive verb: être, and' : 'With être', ag = it.agree ? AGREE_EN[it.agree] + ', ' : '';
+        w = it.agree ? `${who} the participle agrees with the subject: ${ag}${a}.` : `${who} the participle agrees with the subject, here ${a}.`;
+        wf = v.pron ? `Verbe pronominal : être, accord avec le sujet : ${a}.` : `Avec être, le participe s'accorde avec le sujet : ${a}.`;
+        return { w: fit(w, w2), wf: fit(wf) };
+      }
+      w = `${pc ? 'Perfect' : 'Pluperfect'}: ${rule}, so ${a}. No agreement with avoir.`; wf = `${pc ? 'Passé composé' : 'Plus-que-parfait'} : ${a}. Pas d'accord avec avoir.`;
+      const pre = Mc && pc ? `${Mc}: the perfect. ${w2}` : null;
       return { w: fit(pre, w, w2), wf: fit(wf) };
     }
     case 'ae': {
@@ -223,7 +242,7 @@ function vbTemplate(it, a, v) {
         else { w = `${V} takes avoir in compound tenses: ${a}.`; wf = `${V} se conjugue avec avoir : ${a}.`; }
       } else {
         if (v.aux === 'ae') { w = `${V} without an object takes être: ${a}.`; wf = `${V} sans objet direct : être, ${a}.`; }
-        else { w = `${V} is a verb of movement or change: être, ${a}.`; wf = `${V} : verbe de mouvement, être, ${a}.`; }
+        else { w = `${V} takes être in compound tenses: ${a}.`; wf = `${V} se conjugue avec être : ${a}.`; }
       }
       if (im) { w = w.replace(/\.$/, '') + ' (pluperfect).'; }
       return { w: fit(w), wf: fit(wf) };
@@ -387,6 +406,12 @@ function elisionBad(it) {
   for (const o of all) { const m = JVOW.exec(o); if (m && !startsVowel(o.slice(2).trim())) return `option "${o}": j' before a consonant`; }
   return null;
 }
+/* the finished sentence may not keep a vowel that French drops: que elle, te écris */
+function elisionMissed(it) {
+  const t = it.q.replace(/\s*\([^)]*\)/g, '').replace('___', it.a), re = /(?:^|[\s'])(je|me|te|se|le|la|de|ne|que|jusque|lorsque|puisque)\s+([^\s.,;:!?]+)/gi; let m;
+  while ((m = re.exec(t))) { if (startsVowel(m[2]) && !/^(un|une)$/i.test(m[2]) || /^(que|de)$/i.test(m[1]) && /^une?$/i.test(m[2])) return `"${m[1]} ${m[2]}" needs an apostrophe`; re.lastIndex = m.index + m[0].length - m[2].length - 1; }
+  return null;
+}
 /* gate(item) -> null when the item passes, else the reason. */
 function gate(it) {
   if (!TOPICS[it.k]) return 'kind ' + it.k;
@@ -395,6 +420,8 @@ function gate(it) {
   if (typeof it.q !== 'string' || (it.q.match(/___/g) || []).length !== 1) return 'q needs exactly one ___';
   if (!it.e) return 'no English';
   if (!it.w) return 'no w';
+  for (const f of ['w', 'wn', 'wf']) if (it[f] !== undefined && typeof it[f] !== 'string') return f + ' is not one line of text';
+  { const ss = it.w.split(/(?<=\.)\s+/); if (uniq(ss).length !== ss.length || /: the (\w+)\. \1:/i.test(it.w)) return 'note says the same thing twice'; }
   if (it.w.length > 110) return 'w over 110 chars';
   for (const f of ['q', 'e', 'w', 'wf', 'a']) if (it[f] && dash(it[f])) return 'dash in ' + f;
   for (const f of ['o', 'x']) if (it[f] && it[f].some(dash)) return 'dash in ' + f;
@@ -405,7 +432,7 @@ function gate(it) {
   if (typeof it.a !== 'string' || !it.a) return 'no a';
   if (it.o.indexOf(it.a) === -1) return 'a not in o';
   if ((it.x || []).some(z => it.o.indexOf(z) !== -1 && z !== it.a)) return 'an accepted alternative is also a wrong option';
-  const eb = elisionBad(it); if (eb) return eb;
+  const eb = elisionBad(it) || elisionMissed(it); if (eb) return eb;
   const lc = s => (/^___/.test(it.q) ? low(s) : s);
   if (it.k === 'vb') {
     const v = byV[it.v];
@@ -429,4 +456,4 @@ function gate(it) {
 
 const FALLBACK = {};
 module.exports = { FR, VERBS, WORDS, byV, byW, noun, adjective, TOPICS, BANDS, dash, toks, uniq, cap, low, startsVowel, formsOf, realForms,
-  vbOpts, vbAnswer, vbAlt, vbTemplate, genreAnswers, genreOptions, genreTemplate, PN, FALLBACK, gate, isPl };
+  vbOpts, vbAnswer, vbAlt, vbTemplate, genreAnswers, genreOptions, genreTemplate, helperOf, reRegular, subjTrigger, PN, FALLBACK, gate, isPl };

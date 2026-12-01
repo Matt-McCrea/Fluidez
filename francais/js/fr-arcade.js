@@ -188,36 +188,52 @@
     if (window.Profile && !window.Profile.placed() && !loadArc().noPlace) { welcome(); return; }
     screen();
     autoMoveUp();
-    var lvl = bandIx(), nov = GI.novice(), withConvos = !!(window.FRConvo && window.FRConvo.all().length);
-    var mine = [];
-    GROUPS.forEach(function (gr) {
-      gr.games.forEach(function (k) {
-        var g = gameByKey(k), sp = GI.bandSpan(g.kind);
-        if (sp && GC.bandIndex(sp[0]) <= lvl) mine.push(g);
-      });
-    });
+    var nov = GI.novice(), withConvos = !!(window.FRConvo && window.FRConvo.all().length);
+    var mine = GI.levelGames(5).map(gameOfKind);
     var main = GAMES.slice(1, 4).map(function (g) { return tileOf(g); });
     if (withConvos) main.push(convoTile());
-    var due = playable(GAMES[0]) ? dueCount() : 0;
     h.appendChild(SH.home({
       brand: 'Couramment', level: band(), onLevel: function () { levelPicker(); },
       hoy: hoyCard(), novice: nov, cards: [guideNode()],
       play: { en: 'Play', foreign: 'Jouer', hue: GAMES[0].hue, soon: !playable(GAMES[0]), on: function () { sheet(GAMES[0]); },
-        text: nov ? 'Words, phrases and the present' : 'A bit of everything',
-        note: due ? due + ' to go over' : nov ? '' : 'Verbs, words, phrases and grammar' },
+        text: nov ? startLine() : 'A bit of everything', note: nov ? '' : 'Verbs, words, phrases and grammar' },
       main: main,
       games: mine.map(function (g) { return tileOf(g, true); }),
       rows: [SH.row('All games', String(GAMES.length - 4) + ' grammar games', function () { allGames(); }),
-        SH.row('Progress', GI.coverage(null).of ? num(GI.coverage(null).total) + ' words known' : '', function () { progressPage(); }),
+        SH.row('Progress', knownLine(), function () { progressPage(); }),
         SH.row('Settings', 'voice, tones, backup', function () { settings(); })]
     }));
   }
-  // what is due today, words, phrases and sentences together
-  function dueCount() {
-    var n = 0, S = window.SRS, s = {}, td = S.today();
-    try { s = JSON.parse(localStorage.getItem(S.KEY)) || {}; } catch (e) {}
-    Object.keys(s).forEach(function (id) { var c = s[id]; if (c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
-    return n;
+  function gameOfKind(kind) { return GAMES.filter(function (g) { return g.kind === kind; })[0]; }
+  // what Play holds for a learner at the very start
+  function startLine() { return GI.startVerbs() ? 'Words, phrases and first verbs' : 'Words and phrases'; }
+  // the fullest of what is known: words, phrases or verbs
+  function knownLine() {
+    var l = GI.knownCounts('jouer').sort(function (a, b) { return b.n - a.n; })[0];
+    return l && l.n ? num(l.n) + ' ' + (l.n === 1 ? l.one : l.what) + ' known' : '';
+  }
+  /* After a round of nine or ten right: one step further on. The next tense, the next game of the level, phrases after words. */
+  function nextAfter(cfg) {
+    var to = null, u = null, games = GI.levelGames(8), i = games.indexOf(cfg.kind);
+    if (cfg.theme || cfg.themes || cfg.vf || cfg.irr) return null;
+    if (cfg.kind === 'vb') {
+      var one = (cfg.tenses || cfg.topics || []), units = unitsFor(gameOfKind('vb')), at = -1;
+      units.forEach(function (x, n) { if (one.length === 1 && x.t === one[0]) at = n; });
+      u = at !== -1 ? units[at + 1] : null;
+      if (!u && one.length) return null;
+      to = u ? null : games[0] || 'mots';
+    } else if (cfg.kind === 'mots') to = 'phrases';
+    else if (cfg.kind === 'phrases') to = 'jouer';
+    else if (cfg.kind === 'jouer') to = 'mots';
+    else if (i !== -1) to = games[i + 1] || 'jouer';
+    if (u) return { text: 'Next: ' + u.label.en, on: function () { practiceUnit(u); } };
+    var g = to && gameOfKind(to);
+    if (!g || !playable(g)) return null;
+    return { text: 'Next: ' + g.en, on: function () {
+      var entry = { v: 'sheet', draw: function () { sheet(g, true); } };
+      if (NAV.length && NAV[NAV.length - 1].v === 'sheet') NAV[NAV.length - 1] = entry; else pushView(entry.v, entry.draw);
+      startShelf(g, 't');
+    } };
   }
   function tileOf(g, badge) {
     var sp = badge ? GI.bandSpan(g.kind) : null;
@@ -320,7 +336,7 @@
     wrap.appendChild(topBar(g.en, g.fr));
     wrap.appendChild(el('p', 'arc-sub', g.rule));
     var gspan = GI.GRAMMAR_KINDS.indexOf(g.kind) !== -1 ? GI.bandSpan(g.kind) : null;
-    if (g.kind === 'jouer' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'));
+    if (g.kind === 'jouer' && GI.novice()) wrap.appendChild(el('p', 'arc-sub', 'For now: ' + startLine().toLowerCase() + '. The rest comes in when you are past Unit 2, or at a higher level.'));
     if (gspan && GC.bandIndex(gspan[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gspan[0] + ', above your level. You can play it all the same; read the card first.'));
 
     var units = unitsFor(g), vfPaint = null, modeBtns = [];
@@ -605,6 +621,7 @@
     var rv = el('div', 'arc-prow');
     rv.appendChild(biEl('span', 'arc-prow-k', 'Grammar', 'Grammaire'));
     rv.appendChild(el('span', 'arc-prow-v', pr.verbs + (pr.verbs === 1 ? ' verb known' : ' verbs known') + ' · tenses and grammar'));
+    rv.appendChild(SH.key());
     var chips = el('div', 'arc-tchips');
     C.ladderUnits().forEach(function (u) {
       if (!GI.bank(u.k).some(function (r) { return u.t == null || r.t === u.t; })) return;
@@ -756,7 +773,8 @@
     wrap.appendChild(topBar('Your check', 'Ton bilan', goBack));
     wrap.appendChild(el('p', 'arc-sub', s.stopped
       ? 'You stopped here. This is what it shows so far.'
-      : s.allRun ? 'You have been through everything.' : 'Everything at your level, done well.'));
+      : s.allRun ? 'You have been through everything.' : 'You have been through your level.'));
+    wrap.appendChild(el('p', 'arc-check-sum', SH.checkVerdict(s.res)));
     if (!s.stopped && !s.allRun) wrap.appendChild(button('arc-btn', 'Try the ones above your level too', checkAll));
     var chips = el('div', 'arc-tchips');
     C.ladder().forEach(function (u) {
@@ -1193,7 +1211,7 @@
         return;
       }
       if (window.Voice) window.Voice.init({ map: 'data/word-audio.js', global: 'FR_WORD_AUDIO', ns: 'couramment.', kinds: ['mots', 'phrases'] });
-      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic });
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic, next: nextAfter });
       if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1209,6 +1227,7 @@
       window.Hoy.init({
         voice: true, ns: 'couramment.', lang: 'fr', htmlLang: 'fr', foreign: 'Aujourd\'hui', host: host,
         check: function (given, o) { return window.FR.check(given, [o.x].concat(o.alts || [])); },
+        level: band,
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
       });

@@ -61,7 +61,7 @@ window.GameScore = (function () {
 
   /* Score one answer. `result` is 'good' | 'near' | 'wrong'; `combo` is the
    * run BEFORE this answer. Returns the points and the reasons, because the
-   * HUD shows the reasons ("+340 · ×1.6 · rápido") and a total that arrives
+   * HUD shows the reasons ("+340 · ×1.6 · fast") and a total that arrives
    * with no explanation is just a number going up. */
   function award(item, result, ms, combo) {
     if (result === 'wrong') return { points: 0, tags: [] };

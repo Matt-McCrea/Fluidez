@@ -183,5 +183,84 @@ const LIB = require(path.join(ROOT, 'tools/fr/gaps-lib.js'));
     d.test.filter(t => t.kind === 'order').forEach(t => ok(t.chips && !/[.!?]$/.test(t.chips[t.chips.length - 1]) && t.chips[t.chips.length - 1] !== '?', 'order chips of ' + t.x)); }
 }
 
-console.log(`${passes} passed, ${fails} failed`);
-process.exit(fails ? 1 : 0);
+// ---- panel round 2 (fr-nl): the desk adapter as the browser runs it ------------------
+const deskLang = (code, app) => {
+  const vm = require('vm'), fsx = require('fs'), ctx = {}; ctx.window = ctx; vm.createContext(ctx);
+  const run = f => vm.runInContext(fsx.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
+  ctx.Desk = { script: f => { run(f.replace('../../', '')); return Promise.resolve(); } };
+  run(app + '/js/' + code + '-text.js'); run('desk/core/lite.js'); run('desk/' + code + '/lang.js');
+  return ctx.Desk.lang;
+};
+// every sentence of the course, the phrases and the finished gaps: none may be flagged by the writing check
+const courseLines = (code, app, banks) => {
+  const out = new Set();
+  for (let n = 1; n <= 12; n++) (function w(o, k) {
+    if (typeof o === 'string') { if (/^(x|ans|model|accept|alts)$/.test(k) && !/___/.test(o)) out.add(o); }
+    else if (Array.isArray(o)) o.forEach(z => w(z, k)); else if (o) Object.keys(o).forEach(q => w(o[q], q));
+  })(JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/' + code + '/ch' + String(n).padStart(2, '0') + '.json'), 'utf8')), '');
+  require(path.join(ROOT, app + '/data/phrases.js')).forEach(p => out.add(p[code]));
+  banks.forEach(k => require(path.join(ROOT, app + '/data/gaps-' + k + '.js')).forEach(g => out.add(g.q.replace(/\s*\([^)]*\)/g, '').replace('___', g.a))));
+  return Array.from(out);
+};
+// word-order items: the same sentence takes the same orders everywhere, dictation alts are never another sentence, a one-word gap has no whole-sentence answer
+const courseShape = code => {
+  const key = s => s.toLowerCase().replace(/[.,?!]/g, '').split(/\s+/).filter(Boolean).sort().join(' '), by = {};
+  for (let n = 1; n <= 12; n++) {
+    const d = JSON.parse(require('fs').readFileSync(path.join(ROOT, 'tools/desk/src/' + code + '/ch' + String(n).padStart(2, '0') + '.json'), 'utf8'));
+    (function w(o) {
+      if (!o || typeof o !== 'object') return; if (Array.isArray(o)) return o.forEach(w);
+      if (o.chips) { const k = o.en.split(' (')[0] + '|' + o.x, al = (o.alts || []).filter(a => key(a) === key(o.x)).sort().join('|'); if (by[k] !== undefined) eq(al, by[k], code + ' orders of ' + o.x); by[k] = al; }
+      if (typeof o.q === 'string' && /___/.test(o.q)) (o.alts || []).forEach(a => ok(a.split(' ').length <= String(o.x || o.a).split(' ').length + 1, code + ' gap takes a whole sentence: ' + a));
+      Object.keys(o).forEach(k => w(o[k]));
+    })(d);
+    d.dictation[0].lines.forEach(l => (l.alts || []).forEach(a => ok(code === 'fr' && a.split(' ').length === l.x.split(' ').length, code + ' dictation alternative is another sentence: ' + a)));
+  }
+};
+
+(async () => {
+  const L = deskLang('fr', 'francais'); await L.ready();
+  const T = inf => { const o = {}; L.conj.tables(inf).forEach(t => { o[t.id] = t.rows; }); return o; };
+  const right = (x, g) => L.grade(g, { x }).ok;
+  const PP = ['je', 'tu', 'il', 'nous', 'vous', 'ils'], RP = ['me', 'te', 'se', 'nous', 'vous', 'se'];
+  const pr = (v, i, w) => v.pron ? (i === 3 || i === 4 ? RP[i] + ' ' + w : /^[aeiouyéèêâîôûœh]/i.test(w) ? RP[i][0] + "'" + w : RP[i] + ' ' + w) : w;
+  V.forEach(v => {
+    const t = T(v.v), rows = v.def ? ['il'] : PP;
+    ['pres', 'imp', 'fut', 'cond', 'subj'].forEach(ten => {
+      eq((t[ten] || []).length, rows.length, v.v + ' ' + ten + ' rows');
+      rows.forEach((p, k) => { const w = pr(v, PP.indexOf(p), FR.form(v, ten, p)); ok(t[ten] && right(t[ten][k][1], w), `desk table ${v.v} ${ten} ${p}: ${w} is refused (${t[ten] && t[ten][k][1]})`); });
+    });
+    eq((t.pc || []).length, rows.length, v.v + ' perfect rows');
+    rows.forEach((p, k) => {
+      const i = PP.indexOf(p), cell = t.pc[k][1];
+      (v.aux === 'ae' ? ['e', 'a'] : [v.pron ? 'e' : v.aux]).forEach(au => {
+        const h = pr(v, i, FR.form(au === 'e' ? 'être' : 'avoir', 'pres', p));
+        (au === 'e' && v.v !== 'se rappeler' ? (i < 3 ? [null, 'f'] : i === 4 ? [null, 'f', 'mp', 'fp'] : ['mp', 'fp']) : [null]).forEach(a => { const g = h + ' ' + FR.agreeing(v.f.pp, a); ok(right(cell, g), `desk perfect ${v.v} ${p}: ${g} is refused (${cell})`); });
+      });
+    });
+    if (v.f.imper) ['tu', 'nous', 'vous'].forEach((p, k) => { const g = v.f.imper[p] + (v.pron ? '-' + ['toi', 'nous', 'vous'][k] : ''); ok(right(t.imper[k][1], g), `desk command ${v.v} ${g}`); });
+  });
+  ok(right(T('payer').pres[0][1], 'paye') && !right(T('payer').pres[0][1], 'payes') && T('payer').imp[5][1] === 'payaient', 'paie or paye');
+  ok(right(T("s'asseoir").pres[0][1], "m'assois") && right(T("s'asseoir").pc[4][1], 'vous êtes assises') && !right(T("s'asseoir").pc[0][1], 'me suis assiss'), 's’asseoir');
+  ok(!right(T('aller').pc[0][1], 'suis allés') && !right(T('aller').pc[3][1], 'sommes allée'), 'a wrong agreement stays wrong');
+  ok(!T('falloir').nonfinite.some(r => /participle \(-ing/.test(r[0])) && T('pleuvoir').pres[0][0] === 'il', 'impersonal verbs');
+  for (const x of courseLines('fr', 'francais', ['vb', 'genre', 'pron', 'neg', 'prep', 'ques', 'comp'])) { const r = await L.proof(x); ok(!r.length, 'false alarm: ' + x + ' => ' + r.map(z => z.msg).join(' ')); }
+  for (const x of ['Tu parle bien.', 'Tu ne parle pas.', 'Tu me donne le livre.', 'Je le veut.', 'Il a la problème.']) ok((await L.proof(x)).length, 'the writing check misses: ' + x);
+  courseShape('fr');
+  // phone notes: the reason is true
+  const VB = require(path.join(ROOT, 'francais/data/gaps-vb.js'));
+  VB.forEach(g => {
+    const v = FR.verb(g.v), w = g.w, inf = g.v.replace(/^(se |s')/, '');
+    if (g.t === 'pc' || g.t === 'pqp') { const e = LIB.helperOf(g, v) === 'e'; ok(e ? !/avoir/.test(w) && /être/.test(w) : !/être/.test(w), `helper named wrongly: ${g.q} ${w}`); }
+    if (/irregular in the present/.test(w)) ok(!LIB.reRegular(v) && !(/er$/.test(inf) && inf !== 'aller') && w.includes(g.v), `regular verb called irregular: ${g.q} ${w}`);
+    if (g.t === 'imp' && /irregular/.test(w)) ok(g.v === 'être', `imperfect called irregular: ${g.q} ${w}`);
+    if (g.t === 'subj' && /irregular/.test(w)) ok(['être', 'avoir', 'aller', 'faire', 'pouvoir', 'savoir', 'vouloir', 'valoir'].includes(g.v), `subjunctive called irregular: ${g.q} ${w}`);
+    if (g.t === 'subj' && /After "/.test(w)) ok(/^After "(pour|avant|bien|afin|sans) que"|^After "(il|elle|on|je|j'|tu|nous|vous|ils|elles|le|la|les|mon|ma|mes|ton|ta|tes) ?[^"]* que"/.test(w), `subjunctive trigger cut: ${w}`);
+    if (g.t === 'imper' && /irregular/.test(w)) ok(['être', 'avoir', 'savoir', 'vouloir', 'aller'].includes(g.v), `command called irregular: ${g.q} ${w}`);
+  });
+  // conversations: French spacing before ! ? : ;
+  require(path.join(ROOT, 'francais/data/conversations.js')).forEach(c => c.lines.forEach(l => ok(!/\S[!?;:]/.test(l.fr), 'no space before the mark: ' + l.fr)));
+  W.forEach(w => ok(!/\)$/.test(w.en) || /\(/.test(w.en), 'gloss with a stray bracket: ' + w.fr + ' ' + w.en));
+  W.forEach(w => ok(!/, *$| or maths|\b(ie|of some place)\b/.test(w.en), 'raw dictionary gloss: ' + w.fr + ' = ' + w.en));
+  console.log(`${passes} passed, ${fails} failed`);
+  process.exit(fails ? 1 : 0);
+})();

@@ -1102,6 +1102,9 @@ y ¿Esa lámpara de allá, doña Gloria?
 n Qué bonita lámpara.
 n ¿Cuánto cuesta el arriendo?
 @ t4
+intent Say about three weeks.
++ Unas tres semanas, señora.
++ Más o menos tres semanas.
 need say about three weeks | (tres|3) .. semana* / casi un mes / veintiún* / veinte días
 usted
 y Llegué hace como tres semanas.
@@ -1136,6 +1139,12 @@ n Sí, un tinto, por favor.
 n Gracias, señora, pero tengo que irme.
 # sc-u08-a
 @ t1
+drop No, nunca lo he probado.
+drop Nunca lo he probado.
+drop No, no lo he probado nunca.
++ No, nunca he probado el ajiaco.
++ No, nunca.
++ No, no he probado nunca el ajiaco.
 need say you never have | no / nunca / jamás / en mi vida
 y Jamás lo he probado.
 y No, nunca he comido ajiaco.
@@ -1155,6 +1164,12 @@ y Aún no he jugado, pero me provoca mucho.
 n Tengo ganas de jugar.
 n Todavía no.
 @ t3
+intent Say no, you've never been up, but you see Monserrate from the café.
+drop No, nunca he subido, pero lo veo desde el café.
+drop Nunca he subido. Pero lo veo desde la ventana del café.
+drop No, nunca he subido a Monserrate, pero lo veo desde el café.
++ No, nunca he subido, pero veo Monserrate desde el café.
++ Nunca he subido. Pero desde la ventana del café veo Monserrate.
 need say you've never been up | nunca / jamás / no / todavía / aún
 need say you can see it from the café | veo / ver / vista / se ve / desde / ventana / miro / divis*
 y No, nunca he subido, pero desde el café se ve perfecto.
@@ -1218,6 +1233,12 @@ y No señor, yo trabajaba en una oficina en Toronto, en Canadá.
 n No, nunca.
 n No, trabajé en un restaurante en Toronto.
 @ t3
+intent Say yes, but you haven't read the contract yet.
+drop Sí, pero todavía no lo he leído.
+drop Sí. Todavía no lo he leído.
+drop Sí, es el contrato, pero todavía no lo he leído.
++ Sí, pero todavía no he leído el contrato.
++ Sí, es el contrato del café, pero todavía no he leído nada.
 need say it is the contract | sí / es el / así es / claro / exacto / correcto / efectivamente / contrato
 need say you haven't read it yet | no .. (leíd*|leí|leo|leer*|revis*|abr*) / todavía no / aún no / sin leer / falta leer / pendiente
 usted
@@ -1282,6 +1303,12 @@ y Pues anda cocinando ajiaco, ya casi está listo.
 n Está en la cocina.
 n Está comiendo ajiaco en la sala.
 @ t3
+intent Say yes, you tried the ajiaco yesterday.
+drop Sí, lo probé ayer.
+drop Sí, ya lo probé ayer.
+drop Sí. Lo probé ayer, con Hernando.
++ Sí, probé el ajiaco ayer.
++ Sí, ya probé el ajiaco. Fue ayer, con Hernando.
 need say yesterday | ayer / anoche
 need say you tried it | prob* / com* / tom* / cen* / almorc* / sabore* / degust* / pedí
 y Sí, ayer lo comí con Vale.

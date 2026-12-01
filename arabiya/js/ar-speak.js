@@ -46,8 +46,8 @@ window.ARSpeak = (function () {
   function textOf(p, v) { return (p[v] && String(p[v]).trim()) || p.msa; }
   /* Its transliteration: the hand-written one, else the machine one. */
   function trOf(p, v) {
-    var t = p.tr && (p.tr[v] || (!(p[v] && String(p[v]).trim()) ? p.tr.msa : ''));
-    return t || AR.translit(textOf(p, v));
+    var own = p[v] && String(p[v]).trim(), t = p.tr && (p.tr[v] || (!own ? p.tr.msa : ''));
+    return t || (own && v !== 'msa' ? '' : AR.sentence(textOf(p, v)));
   }
   /* The clip to play: this text in this variety, else the fuṣḥā text, else none. */
   function clip(p, v) {
@@ -317,6 +317,14 @@ window.ARSpeak = (function () {
     return Array.isArray(f) ? f : [];
   }
 
+  /* The Latin letters of the sound lines, explained. */
+  var HOW = [['ā ī ū ē ō', 'long vowels'], ['ʿ', 'the letter ʿayn: the throat tightens, as if to say ah'], ['ʾ', 'a catch in the throat, as in uh-oh'], ['ḥ', 'a strong h, as when you breathe on glass'], ['kh', 'as in Scottish loch'], ['gh', 'a French r'], ['q', 'a k far back in the throat'], ['ṣ ḍ ṭ ẓ', 'heavy s, d, t, z: the tongue is low, the vowel dark'], ['sh, th, dh', 'as in she, think, this'], ['j', 'as in jam (Beirut: as in measure)']];
+  function howBox() {
+    var d = el('details', 'sp-how');
+    d.appendChild(el('summary', null, 'How to read the Latin letters'));
+    HOW.forEach(function (x) { var r = el('div', 'sp-how-r'); r.appendChild(el('b', null, x[0])); r.appendChild(el('span', null, x[1])); d.appendChild(r); });
+    return d;
+  }
   function packCard(n) {
     var pack = packN(n);
     if (!pack) { leave(); return; }
@@ -351,7 +359,9 @@ window.ARSpeak = (function () {
     chooser.appendChild(el('p', 'sp-help', VARIETY_HELP));
     w.appendChild(chooser);
     w.appendChild(el('div', 'arc-group', 'The phrases'));
+    w.appendChild(howBox());
     w.appendChild(cards);
+    if (!packDone(n)) w.appendChild(button('arc-wtbtn', 'I know these phrases: mark the pack as passed', function () { load().passed[n] = true; save(); nav.back(); }));
     var go = el('button', 'arc-mode on hr-start');
     go.type = 'button';
     go.appendChild(el('b', null, 'Start'));
@@ -404,7 +414,7 @@ window.ARSpeak = (function () {
 
   return {
     init: init, nav: function () { return nav; }, mode: mode, setMode: setMode, modeToggle: modeToggle, nextPack: nextPack, focus: focus, packs: packs, packOpen: packOpen, packDone: packDone, section: section, home: home, packCard: packCard,
-    startRound: startRound, packItems: packItems, variety: variety, setVariety: setVariety, trOf: trOf, textOf: textOf,
+    roman: roman, startRound: startRound, packItems: packItems, variety: variety, setVariety: setVariety, trOf: trOf, textOf: textOf,
     clip: clip, state: load, last: function () { return lastItem; }, ROUND: ROUND, PASS_FRAC: PASS_FRAC, NAME: NAME, HUE: HUE, _reset: _reset
   };
 })();

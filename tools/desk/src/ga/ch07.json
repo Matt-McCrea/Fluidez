@@ -489,7 +489,8 @@
          "type": "contains",
          "any": [
           "is maith liom",
-          "is breá liom"
+          "is breá liom",
+          "taitníonn"
          ]
         },
         {
@@ -497,7 +498,10 @@
          "type": "contains",
          "any": [
           "ní maith liom",
-          "is fuath liom"
+          "is fuath liom",
+          "ní thaitníonn",
+          "is gráin liom",
+          "ní breá liom"
          ]
         },
         {
@@ -1009,7 +1013,10 @@
          "label": "Order",
          "type": "contains",
          "any": [
-          "ba mhaith liom"
+          "ba mhaith liom",
+          "ba bhreá liom",
+          "tabhair dom",
+          "beidh"
          ]
         },
         {
@@ -2767,13 +2774,13 @@
   },
   {
    "kind": "gap",
-   "q": "Cé mhéad atá ar an ___? (ceapaire)",
-   "x": "gceapaire",
-   "en": "How much is the sandwich?",
+   "q": "Cé mhéad atá ar an ___? (cáca)",
+   "x": "gcáca",
+   "en": "How much is the cake?",
    "why": "After ar an, c becomes gc.",
    "lesson": "a1-07-l2",
    "alts": [
-    "cheapaire"
+    "cháca"
    ]
   },
   {

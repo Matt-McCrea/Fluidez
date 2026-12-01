@@ -209,32 +209,50 @@
     if (!placed()) { welcome(); return; }
     screen();
     autoMoveUp();
-    var lvl = bandIx(), nov = GI.novice(), mine = [], play = gameByKey('jugar');
-    GROUPS.forEach(function (gr) {
-      gr.games.forEach(function (k) { var g = gameByKey(k), sp = g && playable(g) ? spanOf(g) : null; if (sp && bandIx(sp[0]) <= lvl) mine.push(g); });
-    });
+    var nov = GI.novice(), play = gameByKey('jugar');
+    var mine = GI.levelGames(5).map(gameOfTile).filter(Boolean);
     var main = ['verbos2', 'palabras', 'frases'].map(function (k) { return tileOf(gameByKey(k)); });
     if (window.ESConvo && window.ESConvo.all().length) main.push(convoTile());
-    var due = dueCount();
     h.appendChild(SH.home({
       brand: 'Juegos', level: band(), onLevel: function () { levelPicker(); },
       hoy: hoyCard(), novice: nov, cards: [guideNode()],
       play: { en: 'Play', foreign: 'Jugar', hue: play.hue, on: function () { sheet(play); },
-        text: nov ? 'Words, phrases and the present' : 'A bit of everything',
-        note: due ? due + ' to go over' : nov ? '' : 'Verbs, words, phrases and grammar' },
+        text: nov ? startLine() : 'A bit of everything', note: nov ? '' : 'Verbs, words, phrases and grammar' },
       main: main,
       games: mine.map(function (g) { return tileOf(g, true); }),
       rows: [SH.row('All games', GAMES.filter(function (g) { return g.gram && playable(g); }).length + ' grammar games', function () { allGames(); }),
-        SH.row('Progress', num(GI.coverage(null).total) + ' words known', function () { progressPage(); }),
+        SH.row('Progress', knownLine(), function () { progressPage(); }),
         SH.row('Settings', 'voice, tones, backup', function () { settings(); })]
     }));
   }
-  // what is due today, words, phrases and sentences of the games together
-  function dueCount() {
-    var n = 0, s = {}, td = window.SRS && window.SRS.today ? window.SRS.today() : 0;
-    try { s = JSON.parse(localStorage.getItem('fluidez.srs')) || {}; } catch (e) {}
-    Object.keys(s).forEach(function (id) { var c = s[id]; if (/^(v|p|vt|gr):/.test(id) && c && c.reps > 0 && !c.learnt && c.due <= td) n++; });
-    return n;
+  function gameOfTile(t) { return GAMES.filter(function (g) { return g.gram && g.tile === t; })[0]; }
+  // what Play holds for a learner at the very start
+  function startLine() { return GI.startVerbs() ? 'Words, phrases and first verbs' : 'Words and phrases'; }
+  // the fullest of what is known: words, phrases or verbs
+  function knownLine() {
+    var l = GI.knownCounts('smix').sort(function (a, b) { return b.n - a.n; })[0];
+    return l && l.n ? num(l.n) + ' ' + (l.n === 1 ? l.one : l.what) + ' known' : '';
+  }
+  /* After a round of nine or ten right: one step further on. The next tense, the next game of the level, phrases after words. */
+  function nextAfter(cfg) {
+    var g = null, t = null, games = GI.levelGames(8), i = cfg.kind === 'sgram' ? games.indexOf(cfg.tile) : -1;
+    if (cfg.theme || cfg.themes || cfg.vfilter || cfg.tags) return null;
+    if (cfg.kind === 'sverb') {
+      var one = cfg.tenses || [], all = GI.verbosTenses ? GI.verbosTenses([]) : [];
+      if (one.length === 1) t = all[all.indexOf(one[0]) + 1] || null;
+      if (one.length && !t) return null;
+      g = t ? null : gameOfTile(games[0]) || gameByKey('palabras');
+    } else if (cfg.kind === 'sword') g = gameByKey('frases');
+    else if (cfg.kind === 'sphrase') g = gameByKey('jugar');
+    else if (cfg.kind === 'smix') g = gameByKey('palabras');
+    else if (i !== -1) g = gameOfTile(games[i + 1]) || gameByKey('jugar');
+    if (t) return { text: 'Next: ' + tenseEn(t), on: function () { practise(gameByKey('verbos2'), { tenses: [t] }); } };
+    if (!g || !playable(g)) return null;
+    return { text: 'Next: ' + g.en, on: function () {
+      var entry = { v: 'sheet', draw: function () { sheet(g, true); } };
+      if (NAV.length && NAV[NAV.length - 1].v === 'sheet') NAV[NAV.length - 1] = entry; else pushView(entry.v, entry.draw);
+      startShelf(g, 't');
+    } };
   }
   function tileOf(g, badge) {
     var sp = badge ? spanOf(g) : null;
@@ -309,7 +327,7 @@
     wrap.appendChild(topBar(g.en, g.es));
     wrap.appendChild(el('p', 'arc-sub', g.rule));
     if ((g.key === 'jugar' || g.key === 'verbos2') && GI.novice()) wrap.appendChild(el('p', 'arc-sub', g.key === 'jugar'
-      ? 'For now: words, phrases and the present. The rest comes in when you are past Unit 2, or at a higher level.'
+      ? 'For now: ' + startLine().toLowerCase() + '. The rest comes in when you are past Unit 2, or at a higher level.'
       : 'For now: the present. Choose a tense below to practise another one.'));
     var gsp = spanOf(g);
     if (gsp && bandIx(gsp[0]) > bandIx()) wrap.appendChild(el('p', 'arc-sub arc-above', 'Starts at ' + gsp[0] + ', above your level. You can play it all the same; read the card first.'));
@@ -620,6 +638,7 @@
     rv.appendChild(el('span', 'arc-prow-v', pr.verbs + (pr.verbs === 1 ? ' verb known' : ' verbs known')));
     var chips = el('div', 'arc-tchips');
     T.LADDER.forEach(function (k) { chips.appendChild(tenseChip(k, pr.tenses[k], hasCard(k) ? function () { tenseCard(k); } : null)); });
+    rv.appendChild(SH.key());
     rv.appendChild(chips);
     var at = T.lastCheckAt(), sub = el('span', 'arc-prow-s', at ? 'last check ' + ago(at) + ' · ' : 'no check yet · ');
     sub.appendChild(button('arc-link', 'take the check', checkRun));
@@ -761,6 +780,7 @@
     wrap.appendChild(el('p', 'arc-sub', s.stopped
       ? 'You stopped here. This is what it shows so far.'
       : s.allRun ? 'You have been through every tense.' : 'You have been through the tenses of your level.'));
+    wrap.appendChild(el('p', 'arc-check-sum', SH.checkVerdict(res)));
     if (!s.stopped && !s.allRun) {
       var up = el('button', 'arc-btn', 'Try the ones above your level too');
       up.type = 'button';
@@ -1389,7 +1409,7 @@
       if (GI.setFocus) GI.setFocus(null);
       if (G && G.setListRenderer) G.setListRenderer(board);
       if (window.Voice) window.Voice.init({ map: '../data/word-audio.js', global: 'ES_WORD_AUDIO', ns: 'fluidez' + '.', kinds: ['vocab', 'translate'] });
-      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic, words: wordsText, phrases: phrasesText });
+      window.GameRound.hooks({ topicLabel: topicLabel, practise: practiseTopic, next: nextAfter, words: wordsText, phrases: phrasesText });
       if (!fromLink()) board();
     } catch (e) {
       fail('Something went wrong opening the app', (e && e.message ? e.message : String(e)) + '. Press Clear and reload.');
@@ -1404,7 +1424,8 @@
       HOY_INIT = true;
       window.Hoy.init({
         voice: true, ns: 'fluidez' + '.', lang: 'es', htmlLang: 'es', foreign: 'Hoy', host: host, packsUrl: '../data/packs.js',
-        check: function (given, o) { return GI.grade({ answer: o.x, accept: [o.x].concat(o.alts || []) }, given); },
+        check: function (given, o) { return GI.grade({ answer: o.x, accept: [o.x].concat(o.alts || []), exact: true }, given); },
+        level: band,
         onOpen: function () { pushView('hoy', function () { window.Hoy.open(host()); }); }, onExit: goBack,
         top: function (t) { return topBar(t); }
       });

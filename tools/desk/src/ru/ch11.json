@@ -8,7 +8,8 @@
   "say what you like and how you feel",
   "say how old you and others are",
   "say what you need to do, may do and must not do",
-  "say to whom you give, write, ring or explain something"
+  "say to whom you give, write, ring or explain something",
+  "say what hurts and ask for help at the chemist's"
  ],
  "lessons": [
   {
@@ -386,15 +387,40 @@
        "why": "Feelings take the dative: вам."
       },
       {
-       "q": "Мне ___ чай.",
-       "en": "I like tea.",
+       "q": "Who likes music?",
        "options": [
-        "нра́вится",
-        "нра́влюсь",
-        "нра́вятся"
+        "she",
+        "he",
+        "they"
+       ],
+       "answer": 1,
+       "why": "ему́ = to him.",
+       "x": "Ему́ нра́вится му́зыка.",
+       "tr": "Yimú nrávitsa múzyka."
+      },
+      {
+       "q": "How old is Vera?",
+       "options": [
+        "13",
+        "30",
+        "20"
+       ],
+       "answer": 1,
+       "why": "три́дцать = 30.",
+       "x": "Ве́ре три́дцать лет.",
+       "tr": "Véri tríttsatʹ let."
+      },
+      {
+       "q": "How was it for them?",
+       "options": [
+        "fun",
+        "sad",
+        "boring"
        ],
        "answer": 0,
-       "why": "Чай is one thing: нра́вится."
+       "why": "ве́село = fun.",
+       "x": "Нам бы́ло ве́село.",
+       "tr": "Nam býla vésila."
       }
      ]
     },
@@ -546,6 +572,51 @@
        "x": "им",
        "en": "to them",
        "tr": "im"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write how old you are, what you like and how you feel today.",
+       "checks": [
+        {
+         "label": "your age",
+         "type": "contains",
+         "any": [
+          "год",
+          "года",
+          "лет"
+         ]
+        },
+        {
+         "label": "what you like",
+         "type": "contains",
+         "any": [
+          "нравится",
+          "нравятся"
+         ]
+        },
+        {
+         "label": "how you feel",
+         "type": "contains",
+         "any": [
+          "грустно",
+          "весело",
+          "интересно",
+          "скучно",
+          "хорошо",
+          "плохо",
+          "холодно",
+          "жарко",
+          "тепло",
+          "нормально"
+         ]
+        }
+       ],
+       "model": "Мне три́дцать четы́ре го́да. Мне нра́вится му́зыка. Сего́дня мне ве́село."
       }
      ]
     }
@@ -903,15 +974,16 @@
        "why": "от + genitive = from a person."
       },
       {
-       "q": "Ти́ма ___ ма́ме.",
-       "en": "Tima helps Mum.",
+       "q": "Who helped?",
        "options": [
-        "помога́ть",
-        "помога́ют",
-        "помога́ет"
+        "Emma",
+        "Nina Pavlovna",
+        "both"
        ],
-       "answer": 2,
-       "why": "Tima is one person: помога́ет."
+       "answer": 0,
+       "why": "Ни́не Па́вловне is the dative: she was helped.",
+       "x": "Э́мма помогла́ Ни́не Па́вловне.",
+       "tr": "Émma pamaglá Níni Pávlavni."
       },
       {
        "q": "Анто́н ___ ключ Ни́не Па́вловне.",
@@ -923,6 +995,30 @@
        ],
        "answer": 1,
        "why": "Anton is a man: показа́л."
+      },
+      {
+       "q": "Who has the flowers now?",
+       "options": [
+        "Vera",
+        "Tima",
+        "nobody"
+       ],
+       "answer": 0,
+       "why": "подари́ть = to give as a present.",
+       "x": "Ти́ма подари́л Ве́ре цветы́.",
+       "tr": "Tíma padaríl Véri tsvitý."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Who are you ringing?",
+        "Who is ringing you?",
+        "When do you ring?"
+       ],
+       "answer": 0,
+       "why": "кому́ = to whom.",
+       "x": "Кому́ ты звони́шь?",
+       "tr": "Kamú ty zvaníshʹ?"
       }
      ]
     },
@@ -1076,6 +1172,44 @@
        "x": "пода́рок",
        "en": "present",
        "tr": "padárak"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who you often ring, who you help, and what you gave someone.",
+       "checks": [
+        {
+         "label": "ring",
+         "type": "contains",
+         "any": [
+          "звоню"
+         ]
+        },
+        {
+         "label": "help",
+         "type": "contains",
+         "any": [
+          "помогаю",
+          "помогла",
+          "помог"
+         ]
+        },
+        {
+         "label": "gave",
+         "type": "contains",
+         "any": [
+          "подарил",
+          "подарила",
+          "дал",
+          "дала"
+         ]
+        }
+       ],
+       "model": "Я ча́сто звоню́ ма́ме. Я помога́ю бра́ту. Ве́ре я подари́ла кни́гу."
       }
      ]
     }
@@ -1354,15 +1488,16 @@
        "why": "Де́ньги is plural: нужны́."
       },
       {
-       "q": "Мне ___ ча́шка.",
-       "en": "I need a cup.",
+       "q": "What is not allowed here?",
        "options": [
-        "нужна́",
-        "ну́жно",
-        "ну́жен"
+        "smoking",
+        "taking photos",
+        "talking on the phone"
        ],
-       "answer": 0,
-       "why": "Ча́шка is feminine: нужна́."
+       "answer": 2,
+       "why": "нельзя́ = not allowed.",
+       "x": "Здесь нельзя́ говори́ть по телефо́ну.",
+       "tr": "Zdesʹ nilʹzyá gavarítʹ pa tilifónu."
       },
       {
        "q": "___ взять ключ?",
@@ -1385,6 +1520,30 @@
        ],
        "answer": 2,
        "why": "Before a verb it is ну́жно."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "We must not go.",
+        "It is time for us to go.",
+        "We may go."
+       ],
+       "answer": 1,
+       "why": "пора́ = it is time to.",
+       "x": "Нам пора́ идти́.",
+       "tr": "Nam pará ittí."
+      },
+      {
+       "q": "What does this person need?",
+       "options": [
+        "help",
+        "advice",
+        "a key"
+       ],
+       "answer": 1,
+       "why": "сове́т = advice.",
+       "x": "Мне ну́жен ваш сове́т.",
+       "tr": "Mne núzhyn vash savét."
       }
      ]
     },
@@ -1555,6 +1714,618 @@
        "alts": [
         "Ти́ме бы́ло ну́жно идти́ домо́й."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you need to do today, one thing you need, and what is not allowed at work or at home.",
+       "checks": [
+        {
+         "label": "need",
+         "type": "contains",
+         "any": [
+          "нужно",
+          "надо",
+          "нужен",
+          "нужна",
+          "нужны"
+         ]
+        },
+        {
+         "label": "not allowed",
+         "type": "contains",
+         "any": [
+          "нельзя"
+         ]
+        }
+       ],
+       "model": "Сего́дня мне ну́жно рабо́тать. Мне ну́жен сове́т. На рабо́те нельзя́ кури́ть."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-11-l4",
+   "title": "Ill, and at the chemist's",
+   "canDo": "say what hurts and how you feel, ask for medicine and understand how to take it",
+   "intro": "To say that something hurts, use у меня́ + боли́т + the part, or боля́т for more than one. Something for a cough is что́-нибудь от ка́шля.",
+   "words": [
+    {
+     "x": "боли́т, боля́т",
+     "en": "hurts, hurt",
+     "tr": "balít, balyát"
+    },
+    {
+     "x": "живо́т",
+     "en": "stomach",
+     "tr": "zhyvót"
+    },
+    {
+     "x": "го́рло",
+     "en": "throat",
+     "tr": "górla"
+    },
+    {
+     "x": "спина́",
+     "en": "back",
+     "tr": "spiná"
+    },
+    {
+     "x": "зуб, зу́бы",
+     "en": "tooth, teeth",
+     "tr": "zup, zúby"
+    },
+    {
+     "x": "нога́, но́ги",
+     "en": "leg or foot, legs or feet",
+     "tr": "nagá, nógi"
+    },
+    {
+     "x": "температу́ра",
+     "en": "temperature",
+     "tr": "timpiratúra"
+    },
+    {
+     "x": "ка́шель, от ка́шля",
+     "en": "cough, for a cough",
+     "tr": "káshylʹ, at káshlya"
+    },
+    {
+     "x": "на́сморк",
+     "en": "runny nose, cold",
+     "tr": "násmark"
+    },
+    {
+     "x": "апте́ка",
+     "en": "chemist's",
+     "tr": "aptéka"
+    },
+    {
+     "x": "лека́рство",
+     "en": "medicine",
+     "tr": "likárstva"
+    },
+    {
+     "x": "табле́тка, табле́тки",
+     "en": "tablet",
+     "tr": "tablétka, tablétki"
+    },
+    {
+     "x": "больни́ца",
+     "en": "hospital",
+     "tr": "balʹnítsa"
+    },
+    {
+     "x": "аллерги́я",
+     "en": "allergy",
+     "tr": "allirgíya"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "What hurts"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Part",
+      "Russian",
+      "It hurts"
+     ],
+     "rows": [
+      [
+       "head",
+       "голова́",
+       "У меня́ боли́т голова́."
+      ],
+      [
+       "throat",
+       "го́рло",
+       "У меня́ боли́т го́рло."
+      ],
+      [
+       "stomach",
+       "живо́т",
+       "У меня́ боли́т живо́т."
+      ],
+      [
+       "back",
+       "спина́",
+       "У меня́ боли́т спина́."
+      ],
+      [
+       "tooth",
+       "зуб",
+       "У меня́ боли́т зуб."
+      ],
+      [
+       "legs, feet",
+       "но́ги",
+       "У меня́ боля́т но́ги."
+      ],
+      [
+       "eyes",
+       "глаза́",
+       "У меня́ боля́т глаза́."
+      ]
+     ],
+     "targetCols": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Whose it is comes from <b>у меня́, у тебя́, у него́</b>. My is not used."
+    },
+    {
+     "t": "h",
+     "text": "How you feel"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Мне пло́хо.",
+       "en": "I feel ill.",
+       "tr": "Mne plókha."
+      },
+      {
+       "x": "У меня́ температу́ра.",
+       "en": "I have a temperature.",
+       "tr": "U minyá timpiratúra."
+      },
+      {
+       "x": "У неё ка́шель и на́сморк.",
+       "en": "She has a cough and a runny nose.",
+       "tr": "U niyó káshylʹ i násmark."
+      },
+      {
+       "x": "У меня́ аллерги́я на ры́бу.",
+       "en": "I am allergic to fish.",
+       "tr": "U minyá allirgíya na rýbu."
+      },
+      {
+       "x": "Мне ну́жен врач.",
+       "en": "I need a doctor.",
+       "tr": "Mne núzhyn vrach."
+      },
+      {
+       "x": "Вы́зовите врача́, пожа́луйста.",
+       "en": "Please call a doctor.",
+       "tr": "Výzaviti vrachá, pazhálsta."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A man says <b>Я бо́лен</b> (I'm ill), a woman <b>Я больна́</b>. The emergency number in Russia is 112."
+    },
+    {
+     "t": "h",
+     "text": "At the chemist's"
+    },
+    {
+     "t": "p",
+     "html": "Something for an illness is <b>что́-нибудь от + genitive</b>. Take is <b>принима́йте</b>, and a day is <b>в день</b>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "У вас есть что́-нибудь от ка́шля?",
+       "en": "Do you have something for a cough?",
+       "tr": "U vas yestʹ shtó-nibutʹ at káshlya?"
+      },
+      {
+       "x": "Да́йте, пожа́луйста, табле́тки от температу́ры.",
+       "en": "Tablets for a temperature, please.",
+       "tr": "Dáyti, pazhálsta, tablétki at timpiratúry."
+      },
+      {
+       "x": "Принима́йте одну́ табле́тку три ра́за в день.",
+       "en": "Take one tablet three times a day.",
+       "tr": "Prinimáyti adnú tablétku tri ráza v denʹ."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Watch out"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<b>Мой живо́т боли́т</b> is not what people say. Say <b>У меня́ боли́т живо́т</b>.",
+      "<b>лека́рство для ка́шля</b> is wrong. For an illness is <b>от</b>: <b>лека́рство от ка́шля</b>."
+     ]
+    }
+   ],
+   "rules": [
+    "My back hurts: У меня́ боли́т спина́",
+    "My legs hurt: У меня́ боля́т но́ги",
+    "I feel ill: Мне пло́хо",
+    "something for a cough: что́-нибудь от ка́шля",
+    "three times a day: три ра́за в день"
+   ],
+   "sets": [
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "help": "Choose the right answer.",
+     "items": [
+      {
+       "q": "What hurts?",
+       "options": [
+        "his back",
+        "his stomach",
+        "his tooth",
+        "his throat"
+       ],
+       "answer": 3,
+       "why": "го́рло = throat.",
+       "x": "У Ти́мы боли́т го́рло.",
+       "tr": "U Tímy balít górla."
+      },
+      {
+       "q": "How many tablets a day?",
+       "options": [
+        "two",
+        "one",
+        "three",
+        "four"
+       ],
+       "answer": 0,
+       "why": "два ра́за в день = twice a day.",
+       "x": "Принима́йте одну́ табле́тку два ра́за в день.",
+       "tr": "Prinimáyti adnú tablétku dva ráza v denʹ."
+      },
+      {
+       "q": "Why is Lev at home?",
+       "options": [
+        "He has a cough.",
+        "His back hurts.",
+        "He has a temperature.",
+        "It is cold outside."
+       ],
+       "answer": 2,
+       "why": "температу́ра = temperature.",
+       "x": "У Льва температу́ра. Сего́дня он до́ма.",
+       "tr": "U Lʹva timpiratúra. Sivódnya on dóma."
+      },
+      {
+       "q": "What does this person want?",
+       "options": [
+        "a doctor",
+        "some medicine",
+        "some water",
+        "to go home"
+       ],
+       "answer": 0,
+       "why": "вы́зовите врача́ = call a doctor.",
+       "x": "Мне пло́хо. Вы́зовите врача́, пожа́луйста.",
+       "tr": "Mne plókha. Výzaviti vrachá, pazhálsta."
+      },
+      {
+       "q": "My legs hurt.",
+       "options": [
+        "У меня́ боли́т но́ги.",
+        "У меня́ боля́т но́ги.",
+        "Я боля́т но́ги."
+       ],
+       "answer": 1,
+       "why": "More than one: боля́т."
+      },
+      {
+       "q": "You have a cough. What do you ask at the chemist's?",
+       "options": [
+        "У вас есть что́-нибудь от ка́шля?",
+        "У вас есть ка́шель?",
+        "У вас боли́т ка́шель?"
+       ],
+       "answer": 0,
+       "why": "for a cough = от ка́шля."
+      },
+      {
+       "q": "something for a temperature",
+       "options": [
+        "что́-нибудь для температу́ра",
+        "что́-нибудь от температу́ру",
+        "что́-нибудь от температу́ры"
+       ],
+       "answer": 2,
+       "why": "от + genitive."
+      },
+      {
+       "q": "I need a doctor.",
+       "options": [
+        "Мне ну́жен врач.",
+        "Мне ну́жно врач.",
+        "Я ну́жен врач."
+       ],
+       "answer": 0,
+       "why": "Врач is он: ну́жен."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Put the word in brackets into Russian, or into the right form.",
+     "items": [
+      {
+       "q": "У меня́ ___ живо́т. (hurts)",
+       "x": "боли́т",
+       "alts": [],
+       "en": "My stomach hurts.",
+       "why": "One part: боли́т."
+      },
+      {
+       "q": "У него́ ___ зу́бы. (hurt)",
+       "x": "боля́т",
+       "alts": [],
+       "en": "His teeth hurt.",
+       "why": "More than one: боля́т."
+      },
+      {
+       "q": "У ___ боли́т спина́? (you, polite)",
+       "x": "вас",
+       "alts": [],
+       "en": "Does your back hurt? (polite)",
+       "why": "у вас goes with вы."
+      },
+      {
+       "q": "У вас есть лека́рство от ___? (ка́шель)",
+       "x": "ка́шля",
+       "alts": [],
+       "en": "Do you have medicine for a cough?",
+       "why": "от + genitive."
+      },
+      {
+       "q": "Мне ___ лека́рство. (need)",
+       "x": "ну́жно",
+       "alts": [],
+       "en": "I need medicine.",
+       "why": "Лека́рство is оно́: ну́жно."
+      },
+      {
+       "q": "Принима́йте э́то два ра́за в ___. (day)",
+       "x": "день",
+       "alts": [],
+       "en": "Take this twice a day.",
+       "why": "в день = a day."
+      },
+      {
+       "q": "___ пло́хо. (she)",
+       "x": "Ей",
+       "alts": [],
+       "en": "She feels ill.",
+       "why": "Dative: ей."
+      },
+      {
+       "q": "У неё аллерги́я на ___. (ры́ба)",
+       "x": "ры́бу",
+       "alts": [],
+       "en": "She is allergic to fish.",
+       "why": "на + accusative."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in Russian",
+     "help": "English is shown. Type the Russian.",
+     "items": [
+      {
+       "en": "I have a temperature.",
+       "x": "У меня́ температу́ра.",
+       "alts": [
+        "У меня́ высо́кая температу́ра.",
+        "У меня́ жар.",
+        "У меня́ есть температу́ра."
+       ],
+       "why": "I have = у меня́.",
+       "tr": "U minyá timpiratúra."
+      },
+      {
+       "en": "My back hurts.",
+       "x": "У меня́ боли́т спина́.",
+       "alts": [
+        "У меня́ спина́ боли́т.",
+        "Спина́ боли́т.",
+        "Боли́т спина́.",
+        "Спина́ у меня́ боли́т."
+       ],
+       "why": "One part: боли́т.",
+       "tr": "U minyá balít spiná."
+      },
+      {
+       "en": "Where is the chemist's?",
+       "x": "Где апте́ка?",
+       "alts": [
+        "Где нахо́дится апте́ка?",
+        "Где здесь апте́ка?",
+        "А где апте́ка?"
+       ],
+       "why": "апте́ка = chemist's.",
+       "tr": "Gde aptéka?"
+      },
+      {
+       "en": "Do you have something for a cough? (polite)",
+       "x": "У вас есть что́-нибудь от ка́шля?",
+       "alts": [
+        "Есть что́-нибудь от ка́шля?",
+        "У вас есть что́-то от ка́шля?",
+        "У вас есть лека́рство от ка́шля?",
+        "Есть у вас что́-нибудь от ка́шля?",
+        "У вас что́-нибудь есть от ка́шля?",
+        "У вас что́-нибудь от ка́шля есть?"
+       ],
+       "why": "for a cough = от ка́шля.",
+       "tr": "U vas yestʹ shtó-nibutʹ at káshlya?"
+      },
+      {
+       "en": "I feel ill.",
+       "x": "Мне пло́хо.",
+       "alts": [
+        "Я пло́хо себя́ чу́вствую.",
+        "Я чу́вствую себя́ пло́хо.",
+        "Я себя́ пло́хо чу́вствую.",
+        "Я бо́лен.",
+        "Я больна́."
+       ],
+       "why": "Dative: мне.",
+       "tr": "Mne plókha."
+      },
+      {
+       "en": "I need this medicine.",
+       "x": "Мне ну́жно э́то лека́рство.",
+       "alts": [
+        "Э́то лека́рство мне ну́жно."
+       ],
+       "why": "Лека́рство is оно́.",
+       "tr": "Mne núzhna éta likárstva."
+      },
+      {
+       "en": "He has a cough and a runny nose.",
+       "x": "У него́ ка́шель и на́сморк.",
+       "alts": [
+        "У него́ на́сморк и ка́шель.",
+        "У него́ есть ка́шель и на́сморк."
+       ],
+       "why": "he has = у него́.",
+       "tr": "U nivó káshylʹ i násmark."
+      },
+      {
+       "en": "My eyes hurt.",
+       "x": "У меня́ боля́т глаза́.",
+       "alts": [
+        "У меня́ глаза́ боля́т.",
+        "Глаза́ боля́т.",
+        "Боля́т глаза́."
+       ],
+       "why": "More than one: боля́т.",
+       "tr": "U minyá balyát glazá."
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "title": "The body and the chemist's",
+     "help": "Match each word to its meaning.",
+     "items": [
+      {
+       "x": "живо́т",
+       "en": "stomach",
+       "tr": "zhyvót"
+      },
+      {
+       "x": "го́рло",
+       "en": "throat",
+       "tr": "górla"
+      },
+      {
+       "x": "спина́",
+       "en": "back",
+       "tr": "spiná"
+      },
+      {
+       "x": "зуб",
+       "en": "tooth",
+       "tr": "zup"
+      },
+      {
+       "x": "нога́",
+       "en": "leg, foot",
+       "tr": "nagá"
+      },
+      {
+       "x": "ка́шель",
+       "en": "cough",
+       "tr": "káshylʹ"
+      },
+      {
+       "x": "лека́рство",
+       "en": "medicine",
+       "tr": "likárstva"
+      },
+      {
+       "x": "больни́ца",
+       "en": "hospital",
+       "tr": "balʹnítsa"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You don't feel well. Write what hurts, what else you have, and what you need.",
+       "checks": [
+        {
+         "label": "what hurts",
+         "type": "contains",
+         "any": [
+          "болит",
+          "болят"
+         ]
+        },
+        {
+         "label": "what else",
+         "type": "contains",
+         "any": [
+          "температура",
+          "кашель",
+          "насморк",
+          "аллергия",
+          "плохо",
+          "болен",
+          "больна",
+          "холодно",
+          "жарко"
+         ]
+        },
+        {
+         "label": "what you need",
+         "type": "contains",
+         "any": [
+          "нужен",
+          "нужна",
+          "нужно",
+          "нужны",
+          "дайте",
+          "есть что-нибудь"
+         ]
+        }
+       ],
+       "model": "Мне пло́хо. У меня́ боли́т голова́, и у меня́ температу́ра. Мне нужны́ табле́тки."
       }
      ]
     }
@@ -2302,7 +3073,7 @@
       {
        "x": "Нет, мне тепло́.",
        "en": "No, I am warm.",
-       "tr": "Net, mnye tipló."
+       "tr": "Net, mne tipló."
       }
      ]
     },
@@ -2318,14 +3089,14 @@
       {
        "x": "Мне три́дцать лет.",
        "en": "I am thirty years old.",
-       "tr": "Mnye trídtsatʹ lyet."
+       "tr": "Mne tríttsatʹ let."
       }
      ],
      "model2": [
       {
        "x": "Мне два́дцать пять лет.",
        "en": "I am twenty-five years old.",
-       "tr": "Mnye dvátsatʹ pyatʹ lyet."
+       "tr": "Mne dváttsatʹ pyatʹ let."
       }
      ]
     },
@@ -2408,7 +3179,9 @@
      "type": "contains",
      "any": [
       "нравится",
-      "нравятся"
+      "нравятся",
+      "понравится",
+      "понравятся"
      ]
     },
     {
@@ -2416,7 +3189,8 @@
      "type": "contains",
      "any": [
       "лет",
-      "года"
+      "года",
+      "год"
      ]
     },
     {
@@ -2426,7 +3200,9 @@
       "ему",
       "ей",
       "им",
-      "нам"
+      "нам",
+      "вам",
+      "тебе"
      ]
     }
    ],
@@ -2473,7 +3249,13 @@
      "type": "contains",
      "any": [
       "помощь",
-      "помочь"
+      "помочь",
+      "помоги",
+      "помогите",
+      "поможешь",
+      "поможете",
+      "помогать",
+      "помощи"
      ]
     }
    ],
@@ -2530,10 +3312,10 @@
    "why": "To you: тебе́."
   },
   {
-   "q": "Я звоню́ ___. (Ве́ра)",
+   "q": "Ти́ма звони́т ___. (Ве́ра)",
    "x": "Ве́ре",
    "alts": [],
-   "en": "I am ringing Vera.",
+   "en": "Tima is ringing Vera.",
    "why": "а becomes е.",
    "kind": "gap",
    "lesson": "a1-11-l2"
@@ -2550,13 +3332,13 @@
   {
    "kind": "type",
    "lesson": "a1-11-l1",
-   "en": "How old are you? (friend)",
-   "x": "Ско́лько тебе́ лет?",
+   "en": "How old is she?",
+   "x": "Ско́лько ей лет?",
    "alts": [
-    "Тебе́ ско́лько лет?"
+    "Ей ско́лько лет?"
    ],
-   "why": "To you, friend: тебе́.",
-   "tr": "Skólʹka tibé let?"
+   "why": "To her: ей.",
+   "tr": "Skólʹka yey let?"
   },
   {
    "kind": "type",
@@ -2568,15 +3350,16 @@
    "tr": "Yimú núzhyn klyuch."
   },
   {
-   "en": "You must not smoke here.",
-   "x": "Здесь нельзя́ кури́ть.",
+   "en": "You must not sleep here.",
+   "x": "Здесь нельзя́ спать.",
    "alts": [
-    "Нельзя́ здесь кури́ть.",
-    "Кури́ть здесь нельзя́.",
-    "Здесь кури́ть нельзя́."
+    "Нельзя́ здесь спать.",
+    "Спать здесь нельзя́.",
+    "Здесь спать нельзя́.",
+    "Тут нельзя́ спать."
    ],
    "why": "нельзя́ + infinitive.",
-   "tr": "Zdesʹ nilʹzyá kurítʹ.",
+   "tr": "Zdesʹ nilʹzyá spatʹ.",
    "kind": "type",
    "lesson": "a1-11-l3"
   },
@@ -2638,22 +3421,22 @@
   {
    "kind": "gap",
    "lesson": "a1-11-l3",
-   "q": "Ти́ме ___ бы́ло идти́ домо́й.",
+   "q": "Э́мме ___ бы́ло рабо́тать.",
    "x": "ну́жно",
    "alts": [
     "на́до"
    ],
-   "en": "Tima needed to go home.",
+   "en": "Emma needed to work.",
    "why": "A task: ну́жно бы́ло."
   },
   {
    "kind": "gap",
    "lesson": "a1-11-l3",
-   "q": "Им ___ де́ньги.",
+   "q": "Нам ___ кни́ги.",
    "x": "нужны́",
    "alts": [],
-   "en": "They need money.",
-   "why": "Де́ньги is plural: нужны́."
+   "en": "We need books.",
+   "why": "Кни́ги is plural: нужны́."
   },
   {
    "kind": "choose",
@@ -2678,6 +3461,54 @@
    ],
    "why": "Фильм is one thing: нра́вится.",
    "tr": "Mne nrávitsa état filʹm."
+  },
+  {
+   "kind": "choose",
+   "q": "What hurts?",
+   "options": [
+    "her head",
+    "her stomach",
+    "her throat",
+    "her back"
+   ],
+   "answer": 1,
+   "why": "живо́т = stomach.",
+   "x": "Ве́ре пло́хо: у неё боли́т живо́т.",
+   "tr": "Véri plókha: u niyó balít zhyvót.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "У Анто́на ___ ру́ки. (hurt)",
+   "x": "боля́т",
+   "alts": [],
+   "en": "Anton's hands hurt.",
+   "why": "More than one: боля́т.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "type",
+   "en": "Her leg hurts.",
+   "x": "У неё боли́т нога́.",
+   "alts": [
+    "У неё нога́ боли́т.",
+    "Нога́ у неё боли́т."
+   ],
+   "why": "One part: боли́т.",
+   "tr": "U niyó balít nagá.",
+   "lesson": "a1-11-l4"
+  },
+  {
+   "kind": "order",
+   "en": "Take this medicine twice a day. (polite)",
+   "x": "Принима́йте э́то лека́рство два ра́за в день",
+   "alts": [
+    "Э́то лека́рство принима́йте два ра́за в день",
+    "Два ра́за в день принима́йте э́то лека́рство",
+    "Принима́йте два ра́за в день э́то лека́рство"
+   ],
+   "tr": "Prinimáyti éta likárstva dva ráza v denʹ",
+   "lesson": "a1-11-l4"
   }
  ]
 }

@@ -190,27 +190,29 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right line",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "the table",
+       "q": "What is open?",
+       "x": "De kast is dicht, maar de la is open.",
        "options": [
-        "het tafel",
-        "de tafel",
-        "een tafel"
+        "the cupboard",
+        "the drawer",
+        "both"
        ],
        "answer": 1,
-       "why": "Tafel is a de-word."
+       "why": "de la = drawer; open = open; dicht = closed."
       },
       {
-       "q": "the window",
+       "q": "What doesn't she have?",
+       "x": "Zij heeft een bed en een tafel, maar geen stoel.",
        "options": [
-        "het raam",
-        "de raam",
-        "een raam"
+        "a chair",
+        "a bed",
+        "a table"
        ],
        "answer": 0,
-       "why": "Raam is a het-word."
+       "why": "geen stoel = no chair."
       },
       {
        "q": "the little cupboard",
@@ -263,14 +265,15 @@
        "why": "Raam is a het-word, so het."
       },
       {
-       "q": "\"I don't have a bed\": which one?",
+       "q": "What does this mean?",
+       "x": "Dat is niet de sleutel.",
        "options": [
-        "Ik heb niet bed.",
-        "Ik heb geen bed.",
-        "Ik heb geen een bed."
+        "There is no key.",
+        "That is not the key.",
+        "I have no key."
        ],
        "answer": 1,
-       "why": "Geen replaces een."
+       "why": "niet de sleutel = not the key."
       }
      ]
     },
@@ -439,6 +442,36 @@
         "een",
         "lamp"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two things you have in your room, one thing you do not have, and one thing that is open or closed.",
+       "checks": [
+        {
+         "label": "What you have",
+         "type": "regex",
+         "pattern": "\\b(heb|heeft|hebben) een|\\b(is|staat) een",
+         "flags": "i"
+        },
+        {
+         "label": "What you do not have",
+         "type": "regex",
+         "pattern": "\\bgeen\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Open or closed",
+         "type": "regex",
+         "pattern": "\\b(open|dicht)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heb een bed en een tafel. Ik heb geen lamp. Het raam is open."
       }
      ]
     }
@@ -666,17 +699,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the plural",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "the chairs",
+       "q": "How many chairs are there?",
+       "x": "In de keuken staan een paar stoelen.",
        "options": [
-        "de stoels",
-        "de stoelens",
-        "de stoelen"
+        "one",
+        "none",
+        "a few"
        ],
        "answer": 2,
-       "why": "Stoel takes en, and oe stays."
+       "why": "een paar = a few."
       },
       {
        "q": "the windows",
@@ -689,14 +723,15 @@
        "why": "The double aa becomes one a."
       },
       {
-       "q": "the cats",
+       "q": "How many cats does she have?",
+       "x": "Zij heeft twee katten en geen planten.",
        "options": [
-        "de katten",
-        "de katen",
-        "de kats"
+        "one",
+        "two",
+        "none"
        ],
-       "answer": 0,
-       "why": "The short a keeps tt."
+       "answer": 1,
+       "why": "twee katten = two cats."
       },
       {
        "q": "the houses",
@@ -729,14 +764,15 @@
        "why": "F becomes v inside the word."
       },
       {
-       "q": "the little cupboards",
+       "q": "What is closed?",
+       "x": "Alle kastjes zijn dicht.",
        "options": [
-        "de kastjen",
-        "de kastjes",
-        "de kastje"
+        "all the cupboards",
+        "one cupboard",
+        "the whole house"
        ],
-       "answer": 1,
-       "why": "A word in -je takes s."
+       "answer": 0,
+       "why": "alle = all."
       },
       {
        "q": "the children",
@@ -879,6 +915,30 @@
       {
        "x": "de dingen",
        "en": "things"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what there is at your place: many of something, a few of something and two of something.",
+       "checks": [
+        {
+         "label": "Many or a few",
+         "type": "regex",
+         "pattern": "\\b(veel|een paar|alle)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A number",
+         "type": "regex",
+         "pattern": "\\b(twee|drie|vier|vijf|zes|zeven|acht|negen|tien)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik heb veel boeken en een paar planten. De kamer heeft twee ramen."
       }
      ]
     }
@@ -1123,7 +1183,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the verb",
+     "title": "Read and pick",
      "items": [
       {
        "q": "De kast ___ naast het bed.",
@@ -1146,14 +1206,15 @@
        "why": "A book lies flat."
       },
       {
-       "q": "De foto ___ aan de muur.",
+       "q": "Where is the photo?",
+       "x": "De foto hangt achter de deur.",
        "options": [
-        "staat",
-        "hangt",
-        "ligt"
+        "next to the door",
+        "behind the door",
+        "on the door"
        ],
        "answer": 1,
-       "why": "A photo hangs."
+       "why": "achter = behind."
       },
       {
        "q": "\"Mosterd (the cat) is sitting on the chair\": Mosterd ___ op de stoel.",
@@ -1166,14 +1227,15 @@
        "why": "A cat sits."
       },
       {
-       "q": "Er ___ twee stoelen in de kamer.",
+       "q": "What is in the room?",
+       "x": "Er staan twee stoelen en een tafel in de kamer.",
        "options": [
-        "staat",
-        "staan",
-        "ligt"
+        "one chair and a table",
+        "two chairs and a table",
+        "two tables and a chair"
        ],
        "answer": 1,
-       "why": "The verb is plural for two chairs."
+       "why": "twee stoelen = two chairs."
       },
       {
        "q": "There is a cupboard in the room.",
@@ -1196,14 +1258,15 @@
        "why": "Op = on top of."
       },
       {
-       "q": "De foto hangt ___ de muur.",
+       "q": "Where is the key?",
+       "x": "De sleutel ligt niet op de tafel, maar onder de kaart.",
        "options": [
-        "aan",
-        "op",
-        "in"
+        "under the card",
+        "on the table",
+        "next to the card"
        ],
        "answer": 0,
-       "why": "Aan de muur = on the wall."
+       "why": "onder = under."
       }
      ]
     },
@@ -1241,9 +1304,7 @@
        "en": "There are two chairs in the room.",
        "why": "Plural verb.",
        "alts": [
-        "zijn",
-        "Er zijn twee stoelen in de kamer.",
-        "In de kamer zijn twee stoelen."
+        "zijn"
        ]
       },
       {
@@ -1334,6 +1395,9 @@
         "naast",
         "het",
         "bed"
+       ],
+       "alts": [
+        "Naast het bed staat de kast."
        ]
       },
       {
@@ -1374,6 +1438,9 @@
         "op",
         "de",
         "vloer"
+       ],
+       "alts": [
+        "Op de vloer ligt het boek."
        ]
       },
       {
@@ -1386,6 +1453,9 @@
         "aan",
         "de",
         "muur"
+       ],
+       "alts": [
+        "Aan de muur hangt de foto."
        ]
       },
       {
@@ -1397,7 +1467,34 @@
         "tussen",
         "de",
         "stoelen"
+       ],
+       "alts": [
+        "Tussen de stoelen zit Mosterd."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe your room: write where three things are.",
+       "checks": [
+        {
+         "label": "stand, lie, hang or sit",
+         "type": "regex",
+         "pattern": "\\b(sta|staat|staan|ligt|liggen|hangt|hangen|zit|zitten)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Where",
+         "type": "regex",
+         "pattern": "\\b(op|in|aan|naast|achter|onder|tussen|bij)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Het bed staat naast het raam. De lamp hangt aan de muur. Mijn boeken liggen op de vloer."
       }
      ]
     }
@@ -2144,12 +2241,6 @@
        "x": "Ik heb geen sleutel.",
        "en": "I have no key."
       }
-     ],
-     "model2": [
-      {
-       "x": "Ik heb een sleutel.",
-       "en": "I have a key."
-      }
      ]
     }
    ]
@@ -2276,23 +2367,23 @@
    "lesson": "a1-03-l2"
   },
   {
-   "q": "\"The book is on the table\": Het boek ___ op de tafel.",
+   "q": "\"The key is on the chair\": De sleutel ___ op de stoel.",
    "options": [
     "staat",
     "zit",
     "ligt"
    ],
    "answer": 2,
-   "why": "A book lies flat.",
+   "why": "Something flat lies: ligt.",
    "kind": "choose",
    "lesson": "a1-03-l3"
   },
   {
-   "q": "I have no key.",
+   "q": "I have no table.",
    "options": [
-    "Ik heb geen sleutel.",
-    "Ik heb niet een sleutel.",
-    "Ik heb niet sleutel."
+    "Ik heb geen tafel.",
+    "Ik heb niet een tafel.",
+    "Ik heb niet tafel."
    ],
    "answer": 0,
    "why": "Geen replaces een.",
@@ -2300,14 +2391,14 @@
    "lesson": "a1-03-l1"
   },
   {
-   "q": "Is de kast open? Nee, ___ is dicht.",
+   "q": "Waar is de stoel? ___ staat in de kamer.",
    "options": [
-    "het",
-    "ze",
-    "hij"
+    "Het",
+    "Ze",
+    "Hij"
    ],
    "answer": 2,
-   "why": "Kast is a de-word, so hij.",
+   "why": "De stoel is a de word, so hij.",
    "kind": "choose",
    "lesson": "a1-03-l1"
   },
@@ -2324,8 +2415,8 @@
    "lesson": "a1-03-l3"
   },
   {
-   "en": "I have no lamp.",
-   "x": "Ik heb geen lamp.",
+   "en": "I have no cat.",
+   "x": "Ik heb geen kat.",
    "why": "Geen replaces een.",
    "kind": "type",
    "lesson": "a1-03-l1"
@@ -2338,43 +2429,44 @@
    "lesson": "a1-03-l3"
   },
   {
-   "en": "There is a cupboard in the room.",
-   "x": "Er staat een kast in de kamer.",
+   "en": "There is a lamp in the room.",
+   "x": "Er staat een lamp in de kamer.",
    "alts": [
-    "Er is een kast in de kamer.",
-    "In de kamer staat een kast."
+    "Er is een lamp in de kamer.",
+    "In de kamer staat een lamp.",
+    "In de kamer is een lamp."
    ],
    "why": "A new thing needs er.",
    "kind": "type",
    "lesson": "a1-03-l3"
   },
   {
-   "en": "The cat sits behind the door.",
-   "x": "De kat zit achter de deur.",
+   "en": "The cat sits under the table.",
+   "x": "De kat zit onder de tafel.",
    "why": "Zitten is for sitting.",
    "kind": "type",
    "lesson": "a1-03-l3"
   },
   {
-   "en": "Where does the table stand?",
-   "x": "Waar staat de tafel?",
-   "why": "A table stands.",
+   "en": "Where does the cat sit?",
+   "x": "Waar zit de kat?",
+   "why": "A cat sits: zit.",
    "kind": "type",
    "lesson": "a1-03-l3"
   },
   {
-   "q": "Het kastje is ___ open.",
+   "q": "De deur is ___ open.",
    "x": "niet",
-   "en": "The little cupboard is not open.",
+   "en": "The door is not open.",
    "why": "Niet goes before the adjective.",
    "kind": "gap",
    "lesson": "a1-03-l1"
   },
   {
-   "q": "Ik heb veel ___.",
+   "q": "Zij heeft twee ___.",
    "x": "boeken",
-   "en": "I have many books.",
-   "why": "Veel = many, so a plural.",
+   "en": "She has two books.",
+   "why": "Twee = two, so a plural.",
    "kind": "gap",
    "lesson": "a1-03-l2"
   },
@@ -2395,52 +2487,44 @@
    "lesson": "a1-03-l1"
   },
   {
-   "en": "The book lies on the table.",
-   "x": "Het boek ligt op de tafel.",
+   "en": "The photo lies on the chair.",
+   "x": "De foto ligt op de stoel.",
    "kind": "order",
    "lesson": "a1-03-l3",
-   "alts": [
-    "Het boek ligt op tafel."
-   ],
    "chips": [
-    "het",
-    "boek",
+    "de",
+    "foto",
     "ligt",
     "op",
     "de",
-    "tafel"
+    "stoel"
    ]
   },
   {
-   "en": "There are two chairs in the room.",
-   "x": "Er staan twee stoelen in de kamer.",
+   "en": "There are two tables in the room.",
+   "x": "Er staan twee tafels in de kamer.",
    "kind": "order",
    "lesson": "a1-03-l3",
-   "alts": [
-    "In de kamer staan twee stoelen.",
-    "Er zijn twee stoelen in de kamer.",
-    "In de kamer zijn twee stoelen."
-   ],
    "chips": [
     "er",
     "staan",
     "twee",
-    "stoelen",
+    "tafels",
     "in",
     "de",
     "kamer"
    ]
   },
   {
-   "en": "I have no key.",
-   "x": "Ik heb geen sleutel.",
+   "en": "He has no chair.",
+   "x": "Hij heeft geen stoel.",
    "kind": "order",
    "lesson": "a1-03-l1",
    "chips": [
-    "ik",
-    "heb",
+    "hij",
+    "heeft",
     "geen",
-    "sleutel"
+    "stoel"
    ]
   }
  ]

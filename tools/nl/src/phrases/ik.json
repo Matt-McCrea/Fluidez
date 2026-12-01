@@ -1,9 +1,11 @@
 [
  {
   "nl": "Hoe heet je?",
-  "en": "What's your name?",
+  "en": "What's your name? (informal)",
   "alt": [
-   "Wat is je naam?"
+   "Wat is je naam?",
+   "Hoe heet jij?",
+   "Wat is jouw naam?"
   ],
   "th": "ik",
   "b": "A1",
@@ -12,14 +14,13 @@
  },
  {
   "nl": "Hoe heet u?",
-  "en": "What's your name?",
+  "en": "What's your name? (polite)",
   "alt": [
    "Wat is uw naam?"
   ],
   "th": "ik",
   "b": "A1",
-  "t": 2,
-  "n": "Polite form with u."
+  "t": 2
  },
  {
   "nl": "Ik heet Sam.",
@@ -40,18 +41,20 @@
  },
  {
   "nl": "Waar kom je vandaan?",
-  "en": "Where are you from?",
+  "en": "Where are you from? (informal)",
+  "alt": [
+   "Waar kom jij vandaan?"
+  ],
   "th": "ik",
   "b": "A1",
   "t": 1
  },
  {
   "nl": "Waar komt u vandaan?",
-  "en": "Where are you from?",
+  "en": "Where are you from? (polite)",
   "th": "ik",
   "b": "A1",
-  "t": 2,
-  "n": "Polite form with u."
+  "t": 2
  },
  {
   "nl": "Ik kom uit Engeland.",
@@ -169,7 +172,8 @@
   "en": "What do you do for a living?",
   "alt": [
    "Wat voor werk doe je?",
-   "Wat doe je?"
+   "Wat doe je?",
+   "Wat is je werk?"
   ],
   "th": "ik",
   "b": "A1",
@@ -178,6 +182,10 @@
  {
   "nl": "Ik ben leraar.",
   "en": "I'm a teacher.",
+  "alt": [
+   "Ik ben lerares.",
+   "Ik ben docent."
+  ],
   "th": "ik",
   "b": "A1",
   "t": 1,
@@ -368,7 +376,11 @@
  },
  {
   "nl": "Spreek je Engels?",
-  "en": "Do you speak English?",
+  "en": "Do you speak English? (informal)",
+  "alt": [
+   "Spreek jij Engels?",
+   "Praat je Engels?"
+  ],
   "th": "ik",
   "b": "A1",
   "t": 1

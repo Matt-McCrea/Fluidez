@@ -263,7 +263,7 @@
     },
     {
      "kind": "choose",
-     "title": "Tu or vous, and which word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "You ask a stranger for help. How do you say please?",
@@ -286,24 +286,26 @@
        "why": "One friend is tu."
       },
       {
-       "q": "You ask a child her name. What do you say?",
+       "q": "What time of day is it?",
+       "x": "Bonsoir, monsieur.",
        "options": [
-        "Vous vous appelez comment ?",
-        "Je m'appelle comment ?",
-        "Tu t'appelles comment ?"
-       ],
-       "answer": 2,
-       "why": "A child is tu."
-      },
-      {
-       "q": "You say hello to a shopkeeper. What do you say?",
-       "options": [
-        "Bonjour, madame.",
-        "Salut, madame.",
-        "Au revoir, madame."
+        "evening",
+        "morning",
+        "midday"
        ],
        "answer": 0,
-       "why": "Bonjour to a shopkeeper, not salut."
+       "why": "bonsoir = good evening."
+      },
+      {
+       "q": "What does she want to know?",
+       "x": "Vous vous appelez comment ?",
+       "options": [
+        "your name",
+        "where you live",
+        "how you are"
+       ],
+       "answer": 0,
+       "why": "Vous vous appelez comment ? = What is your name?"
       },
       {
        "q": "You leave a teacher's office. What do you say?",
@@ -336,17 +338,17 @@
        "why": "To a friend, and you? = et toi ?"
       },
       {
-       "q": "You ask two strangers their names. What do you say?",
+       "q": "How is he?",
+       "x": "Ça va bien, merci, et toi ?",
        "options": [
-        "Tu t'appelles comment ?",
-        "Vous vous appelez comment ?",
-        "Et toi, comment ?"
+        "tired",
+        "fine",
+        "not well"
        ],
        "answer": 1,
-       "why": "Several people are always vous."
+       "why": "ça va bien = I'm fine."
       }
-     ],
-     "help": "Pick the best French for each situation."
+     ]
     },
     {
      "kind": "type",
@@ -441,7 +443,8 @@
       {
        "q": "Ça va bien, et ___ ? (to a friend)",
        "x": "toi",
-       "why": "To a friend, and you? = et toi ?"
+       "why": "To a friend, and you? = et toi ?",
+       "en": "I'm fine, and you? (to a friend)"
       },
       {
        "q": "Je m'appelle Lucien. ___, madame. (a man speaking)",
@@ -451,6 +454,36 @@
        ],
        "en": "My name is Lucien. Pleased to meet you, madam.",
        "why": "A man writes enchanté."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say hello to a new neighbour, give your name and ask theirs.",
+       "checks": [
+        {
+         "label": "Hello",
+         "type": "regex",
+         "pattern": "\\b(bonjour|bonsoir|salut)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "\\b(m['’ ]appelle|je suis|c['’]est)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Ask their name",
+         "type": "regex",
+         "pattern": "appelez|appelles|et (vous|toi)",
+         "flags": "i"
+        }
+       ],
+       "model": "Bonjour, madame. Je m'appelle Nina. Vous vous appelez comment ?"
       }
      ]
     }
@@ -667,7 +700,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Heard or silent?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "In « salut », the final t is...",
@@ -720,31 +753,32 @@
        "why": "Silent in français, but heard in française."
       },
       {
-       "q": "In « au revoir », the final r is...",
+       "q": "What do they want to know?",
+       "x": "Pardon, comment ça s'écrit ?",
        "options": [
-        "silent",
-        "heard",
-        "said like z"
+        "the spelling",
+        "your name",
+        "your age"
        ],
-       "answer": 1,
-       "why": "The r is heard in revoir."
+       "answer": 0,
+       "why": "comment ça s'écrit ? = how do you spell it?"
       },
       {
-       "q": "In « plaît », the final t is...",
+       "q": "What is the question?",
+       "x": "C'est pour Nina ?",
        "options": [
-        "heard",
-        "said like d",
-        "silent"
+        "Is it Nina?",
+        "Is it from Nina?",
+        "Is it for Nina?"
        ],
        "answer": 2,
-       "why": "A final t is usually silent."
+       "why": "pour = for."
       }
-     ],
-     "help": "Pick the right answer for the letter in the word."
+     ]
     },
     {
      "kind": "choose",
-     "title": "Spell it right",
+     "title": "Read and pick",
      "items": [
       {
        "q": "French (a man): which spelling?",
@@ -797,17 +831,17 @@
        "why": "Ç in ça and é in écrit."
       },
       {
-       "q": "English (a woman): which spelling?",
+       "q": "What is Samia?",
+       "x": "Samia ? C'est un prénom.",
        "options": [
-        "anglaisse",
-        "anglése",
-        "anglaise"
+        "a surname",
+        "a first name",
+        "a letter"
        ],
-       "answer": 2,
-       "why": "One s between two vowels sounds like z: anglaise."
+       "answer": 1,
+       "why": "un prénom = a first name."
       }
-     ],
-     "help": "Pick the correct spelling."
+     ]
     },
     {
      "kind": "gap",
@@ -828,7 +862,8 @@
       {
        "q": "Enchant___, madame. (a man)",
        "x": "é",
-       "why": "Enchanté ends in é."
+       "why": "Enchanté ends in é.",
+       "en": "Pleased to meet you, madam."
       },
       {
        "q": "Madame, s'il vous pla___t.",
@@ -901,6 +936,36 @@
       }
      ],
      "help": "Type the French word or sentence."
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Give your name, spell your surname letter by letter, and ask how somebody else's name is spelt.",
+       "checks": [
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "appelle|\\bnom\\b|je suis",
+         "flags": "i"
+        },
+        {
+         "label": "The letters, one by one",
+         "type": "regex",
+         "pattern": "(\\b[a-zé]\\b[ ,.]+){3}",
+         "flags": "i"
+        },
+        {
+         "label": "Ask how it is spelt",
+         "type": "regex",
+         "pattern": "(comment|[çc]a) .*s['’ ][ée]crit",
+         "flags": "i"
+        }
+       ],
+       "model": "Je m'appelle Nina Walsh. W, a, l, s, h. Et Haddad, comment ça s'écrit ?"
+      }
+     ]
     }
    ]
   },
@@ -1156,7 +1221,8 @@
       {
        "q": "Je ___ anglaise.",
        "x": "suis",
-       "why": "je suis = I am"
+       "why": "je suis = I am",
+       "en": "I am English."
       },
       {
        "q": "Tu ___ ici.",
@@ -1167,7 +1233,8 @@
       {
        "q": "Samia ___ infirmière.",
        "x": "est",
-       "why": "elle est = she is"
+       "why": "elle est = she is",
+       "en": "Samia is a nurse."
       },
       {
        "q": "Vous ___ française ?",
@@ -1178,7 +1245,8 @@
       {
        "q": "Lucien ___ horloger.",
        "x": "est",
-       "why": "il est = he is"
+       "why": "il est = he is",
+       "en": "Lucien is a watchmaker."
       },
       {
        "q": "Je ___ étudiante.",
@@ -1203,7 +1271,7 @@
     },
     {
      "kind": "choose",
-     "title": "Men, women and c'est",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Samia is a nurse. Which sentence?",
@@ -1216,14 +1284,15 @@
        "why": "A woman is infirmière, with no une after être."
       },
       {
-       "q": "Lucien is a watchmaker. Which sentence?",
+       "q": "What do we know about her?",
+       "x": "Elle est infirmière et elle est de Lyon.",
        "options": [
-        "Il est horlogère.",
-        "Il est horloger.",
-        "Il est un horloger."
+        "her name and her job",
+        "her name and her town",
+        "her job and her town"
        ],
-       "answer": 1,
-       "why": "A man is horloger, with no un after être."
+       "answer": 2,
+       "why": "infirmière is her job; de Lyon = from Lyon."
       },
       {
        "q": "You point at someone and say her name. What do you say?",
@@ -1236,14 +1305,15 @@
        "why": "With a name, use c'est."
       },
       {
-       "q": "Nina is from Leeds, England. Which sentence?",
+       "q": "Who is from Leeds?",
+       "x": "Tom est de Leeds, et Nina aussi.",
        "options": [
-        "Elle est anglaise.",
-        "Elle est anglais.",
-        "Elle est anglaisse."
+        "both of them",
+        "only Tom",
+        "only Nina"
        ],
        "answer": 0,
-       "why": "A woman is anglaise."
+       "why": "aussi = also."
       },
       {
        "q": "A man says he is French. Which?",
@@ -1276,17 +1346,17 @@
        "why": "From a town = de."
       },
       {
-       "q": "Karim says he is a teacher. Which?",
+       "q": "What do they ask her?",
+       "x": "Vous êtes française, madame ?",
        "options": [
-        "Je suis un professeur.",
-        "Je suis professeur.",
-        "Je suis le professeur."
+        "Are you in France?",
+        "Are you a teacher?",
+        "Are you French?"
        ],
-       "answer": 1,
-       "why": "No un or le before a job after être."
+       "answer": 2,
+       "why": "vous êtes = you are."
       }
-     ],
-     "help": "Pick the best answer."
+     ]
     },
     {
      "kind": "type",
@@ -1389,6 +1459,36 @@
         "est",
         "ici"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who you are: your name, where you are from and what you do. Then ask back.",
+       "checks": [
+        {
+         "label": "Your name",
+         "type": "regex",
+         "pattern": "appelle|je suis|c['’]est",
+         "flags": "i"
+        },
+        {
+         "label": "Where you are from",
+         "type": "regex",
+         "pattern": "je suis (de |d['’]|[a-zéèêç]+)",
+         "flags": "i"
+        },
+        {
+         "label": "Ask back",
+         "type": "regex",
+         "pattern": "et (vous|toi)|\\?",
+         "flags": "i"
+        }
+       ],
+       "model": "Je m'appelle Nina. Je suis de Leeds, je suis anglaise et je suis assistante. Et vous ?"
       }
      ]
     }
@@ -1849,7 +1949,10 @@
     },
     {
      "x": "Vous êtes française ?",
-     "en": "Are you French?"
+     "en": "Are you French?",
+     "alts": [
+      "Vous êtes françaises ?"
+     ]
     },
     {
      "x": "Je suis d'Angers.",
@@ -1857,7 +1960,10 @@
     },
     {
      "x": "Enchanté, madame Marchand.",
-     "en": "Pleased to meet you, Mrs Marchand."
+     "en": "Pleased to meet you, Mrs Marchand.",
+     "alts": [
+      "Enchantée, madame Marchand."
+     ]
     },
     {
      "x": "C'est une carte pour Lucien.",
@@ -2083,7 +2189,7 @@
     },
     {
      "x": "Vous êtes anglaise ?",
-     "en": "Are you English?",
+     "en": "Are you English? (to a woman)",
      "hints": [
       "Oui, ...",
       "Non, je suis ..."
@@ -2096,6 +2202,12 @@
       {
        "x": "Je suis de Leeds.",
        "en": "I am from Leeds."
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je suis anglais.",
+       "en": "I am English. (a man)"
       }
      ]
     },
@@ -2121,7 +2233,7 @@
     },
     {
      "x": "Vous êtes assistante ?",
-     "en": "Are you an assistant?",
+     "en": "Are you an assistant? (to a woman)",
      "hints": [
       "Je suis ...",
       "Non, ..."
@@ -2130,6 +2242,12 @@
       {
        "x": "Je suis professeure. Et vous ?",
        "en": "I am a teacher. And you?"
+      }
+     ],
+     "model2": [
+      {
+       "x": "Je suis professeur. Et vous ?",
+       "en": "I am a teacher. And you? (a man)"
       }
      ]
     },
@@ -2361,12 +2479,18 @@
   },
   {
    "kind": "type",
-   "en": "How do you spell it?",
-   "x": "Comment ça s'écrit ?",
+   "en": "How do you spell Angers?",
+   "x": "Comment ça s'écrit, Angers ?",
    "lesson": "a1-01-l2",
    "alts": [
-    "Ça s'écrit comment ?",
-    "Comment est-ce que ça s'écrit ?"
+    "Angers, comment ça s'écrit ?",
+    "Angers, ça s'écrit comment ?",
+    "Ça s'écrit comment, Angers ?",
+    "Comment est-ce que ça s'écrit, Angers ?",
+    "Comment s'écrit Angers ?",
+    "Angers s'écrit comment ?",
+    "Comment est-ce que s'écrit Angers ?",
+    "Comment on écrit Angers ?"
    ]
   },
   {
@@ -2380,9 +2504,9 @@
   },
   {
    "kind": "gap",
-   "q": "Je ___ de Leeds.",
+   "q": "Je ___ de Dublin.",
    "x": "suis",
-   "en": "I am from Leeds.",
+   "en": "I am from Dublin.",
    "why": "je goes with suis.",
    "lesson": "a1-01-l3"
   },
@@ -2397,13 +2521,13 @@
   },
   {
    "kind": "order",
-   "en": "She is a watchmaker.",
-   "x": "Elle est horlogère.",
+   "en": "She is a nurse.",
+   "x": "Elle est infirmière.",
    "lesson": "a1-01-l3",
    "chips": [
     "elle",
     "est",
-    "horlogère"
+    "infirmière"
    ]
   },
   {

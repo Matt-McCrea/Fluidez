@@ -308,24 +308,28 @@
        "why": "man is for people, hādhā for a man."
       },
       {
-       "q": "A friend thinks the card is a photo. What do you say?",
+       "q": "hal hādhā miftāḥ? What does this mean?",
        "options": [
-        "لَا، هٰذِهِ بِطَاقَةٌ lā, hādhihi biṭāqa",
-        "لَا، هٰذَا بِطَاقَةٌ lā, hādhā biṭāqa",
-        "نَعَمْ، هٰذِهِ بِطَاقَةٌ naʿam, hādhihi biṭāqa"
-       ],
-       "answer": 0,
-       "why": "lā = no, and biṭāqa is feminine."
-      },
-      {
-       "q": "You don't know the woman in the photo. What do you ask?",
-       "options": [
-        "مَا هٰذِهِ؟ mā hādhihi?",
-        "مَنْ هٰذَا؟ man hādhā?",
-        "مَنْ هٰذِهِ؟ man hādhihi?"
+        "This is a key.",
+        "What is this?",
+        "Is this a key?"
        ],
        "answer": 2,
-       "why": "man for a person, hādhihi for a woman."
+       "why": "hal starts a yes or no question.",
+       "x": "هَلْ هٰذَا مِفْتَاحٌ؟",
+       "tr": "hal hādhā miftāḥ?"
+      },
+      {
+       "q": "hādhihi shaqqatun aw ghurfa? What does this mean?",
+       "options": [
+        "This is a flat and a room.",
+        "Which room is this?",
+        "Is this a flat or a room?"
+       ],
+       "answer": 2,
+       "why": "aw = or.",
+       "x": "هٰذِهِ شَقَّةٌ أَوْ غُرْفَةٌ؟",
+       "tr": "hādhihi shaqqatun aw ghurfa?"
       },
       {
        "q": "\"A card or a picture?\" Which is right?",
@@ -336,6 +340,18 @@
        ],
        "answer": 1,
        "why": "aw = or, wa = and."
+      },
+      {
+       "q": "hādhihi ṣūra, wa hādhā ṣundūq. What two things are there?",
+       "options": [
+        "a card and a box",
+        "a picture and a box",
+        "a picture and a key"
+       ],
+       "answer": 1,
+       "why": "ṣūra = picture, ṣundūq = box.",
+       "x": "هٰذِهِ صُورَةٌ، وَهٰذَا صُنْدُوقٌ.",
+       "tr": "hādhihi ṣūra, wa hādhā ṣundūq."
       }
      ]
     },
@@ -527,6 +543,37 @@
         "hadhihi ghurfatun wa hadha babun",
         "hadhihi ghurfa wa hadha bab"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Name three things near you, each with this is. Type Arabic letters or the Latin spelling.",
+       "checks": [
+        {
+         "label": "this is",
+         "type": "contains",
+         "any": [
+          "هذا",
+          "وهذا",
+          "هذه",
+          "وهذه",
+          "hadha",
+          "hadhihi",
+          "hādhā",
+          "hādhihi"
+         ]
+        },
+        {
+         "label": "three things",
+         "type": "minWords",
+         "n": 6
+        }
+       ],
+       "model": "هٰذَا بَابٌ. هٰذِهِ صُورَةٌ. هٰذَا مِفْتَاحٌ."
       }
      ]
     }
@@ -1163,6 +1210,60 @@
        ]
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say whether your house or flat is big or small, and whether the sea or the city is near or far.",
+       "checks": [
+        {
+         "label": "your home",
+         "type": "contains",
+         "any": [
+          "البيت",
+          "والبيت",
+          "بيت",
+          "وبيت",
+          "الشقة",
+          "والشقة",
+          "شقة",
+          "وشقة",
+          "al-bayt",
+          "al-baytu",
+          "bayt",
+          "ash-shaqqa",
+          "ash-shaqqatu",
+          "shaqqa"
+         ]
+        },
+        {
+         "label": "near or far",
+         "type": "contains",
+         "any": [
+          "قريب",
+          "وقريب",
+          "قريبة",
+          "وقريبة",
+          "بعيد",
+          "وبعيد",
+          "بعيدة",
+          "وبعيدة",
+          "qarib",
+          "qariba",
+          "baid",
+          "baida",
+          "qarīb",
+          "qarība",
+          "baʿīd",
+          "baʿīda"
+         ]
+        }
+       ],
+       "model": "الشَّقَّةُ صَغِيرَةٌ. الْمَدِينَةُ قَرِيبَةٌ، الْبَحْرُ بَعِيدٌ جِدًّا."
+      }
+     ]
     }
    ]
   },
@@ -1170,7 +1271,7 @@
    "id": "a1-02-3",
    "title": "Letters 2 and numbers to ten",
    "canDo": "Read eight more letters, count to ten and read Arabic digits.",
-   "intro": "Read eight more letters, some with sounds English doesn't have, count from zero to ten, and read the digits used in Egypt, Jordan, Syria and the Gulf. Numbers run from left to right. Some number words have letters from the next chapter, so read those in Latin letters.",
+   "intro": "Read eight more letters, some with sounds English doesn't have, count from zero to ten, and read the digits used in Egypt, Jordan, Syria and the Gulf. Numbers run from left to right. Some number words have letters from the next unit, so read those in Latin letters.",
    "words": [
     {
      "x": "صِفْر",
@@ -1511,6 +1612,10 @@
     {
      "t": "note",
      "html": "٢ is two, with one wave; ٣ is three, with two waves. ٧ (seven) is open at the top, ٨ (eight) at the bottom. ٥ is five, a ring; ٠ is zero, a dot. Don't leave out ʿ in arbaʿa, sabʿa and tisʿa."
+    },
+    {
+     "t": "p",
+     "html": "Practise these letters with games on the phone: Script, Letters."
     }
    ],
    "rules": [
@@ -1608,6 +1713,42 @@
        "answer": 2,
        "tr": "shāy",
        "why": "ا makes the a long."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "a small house",
+        "a big house",
+        "a small room"
+       ],
+       "answer": 0,
+       "why": "ṣaghīr = small.",
+       "x": "بَيْت صَغِير",
+       "tr": "bayt ṣaghīr"
+      },
+      {
+       "q": "Which number is this?",
+       "options": [
+        "9",
+        "7",
+        "4"
+       ],
+       "answer": 1,
+       "why": "sabʿa = 7.",
+       "x": "سَبْعَة",
+       "tr": "sabʿa"
+      },
+      {
+       "q": "Which number is this?",
+       "options": [
+        "6",
+        "5",
+        "3"
+       ],
+       "answer": 1,
+       "why": "khamsa = 5.",
+       "x": "خَمْسَة",
+       "tr": "khamsa"
       }
      ]
     },
@@ -1841,6 +1982,65 @@
         "ashr",
         "'ashr"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write the number of your house or flat, or the last three numbers of your telephone, in words.",
+       "checks": [
+        {
+         "label": "a number",
+         "type": "contains",
+         "any": [
+          "صفر",
+          "وصفر",
+          "واحد",
+          "اثنان",
+          "واثنان",
+          "ثلاثة",
+          "وثلاثة",
+          "أربعة",
+          "وأربعة",
+          "خمسة",
+          "وخمسة",
+          "ستة",
+          "وستة",
+          "سبعة",
+          "وسبعة",
+          "ثمانية",
+          "وثمانية",
+          "تسعة",
+          "وتسعة",
+          "عشرة",
+          "وعشرة",
+          "sifr",
+          "wahid",
+          "ithnan",
+          "thalatha",
+          "arbaa",
+          "khamsa",
+          "sitta",
+          "saba",
+          "thamaniya",
+          "tisa",
+          "ashara",
+          "ṣifr",
+          "wāḥid",
+          "ithnān",
+          "thalātha",
+          "arbaʿa",
+          "sabʿa",
+          "thamāniya",
+          "tisʿa",
+          "ʿashara"
+         ]
+        }
+       ],
+       "model": "أَرْبَعَة، سَبْعَة، صِفْر"
       }
      ]
     }
@@ -2665,7 +2865,9 @@
         "بِخَيْرٍ",
         "وَبِخَيْرٍ",
         "bi-khayr",
-        "bi-khayrin"
+        "bi-khayrin",
+        "بخيرا",
+        "وبخيرا"
        ]
       },
       {
@@ -2723,7 +2925,9 @@
         "ṣaghīr",
         "saghirun",
         "saghir",
-        "ṣaghīrun"
+        "ṣaghīrun",
+        "صغيرا",
+        "وصغيرا"
        ]
       },
       {
@@ -3222,7 +3426,17 @@
       "jadīdun",
       "jadīdatun",
       "jamīlun",
-      "jamīlatun"
+      "jamīlatun",
+      "كبيرا",
+      "وكبيرا",
+      "صغيرا",
+      "وصغيرا",
+      "قديما",
+      "وقديما",
+      "جديدا",
+      "وجديدا",
+      "جميلا",
+      "وجميلا"
      ]
     }
    ],

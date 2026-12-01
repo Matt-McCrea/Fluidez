@@ -94,6 +94,8 @@ if (W) {
 {
   const bankOf = k => { const ctx = {}; ctx.window = ctx; require('vm').createContext(ctx); require('vm').runInContext(fs.readFileSync(path.join(ROOT, 'russkiy/data/gaps-' + k + '.js'), 'utf8'), ctx); return ctx.RU_BANK || []; };
   ['glagoly', 'vid'].forEach(k => bankOf(k).forEach(x => ok(/ · (present|past|future|order)$/.test(x.c), k + ' cue names the tense: ' + x.c)));
+  bankOf('prilag').forEach(x => ok(!/Где ___ (биле́т|чай)\?/.test(x.q) || !/^(чёрный|дешёвый)$/.test(x.a), 'a dropped pair is back: ' + x.q + ' ' + x.a));
+  bankOf('chisla').forEach(x => ok(!/брат|сестр|ребён/.test(x.v) || +x.p < 10, 'kin under ten: ' + x.q));
   bankOf('prilag').forEach(x => ok(!/favourite/.test(x.c) || x.t === 'poss', 'no bare favourite: ' + x.q));
 }
 ['ch12'].forEach(c => { const t = fs.readFileSync(path.join(ROOT, 'tools/desk/src/ru', c + '.json'), 'utf8'); ok(!/помогу́т|помогу́т/.test(t), 'помо́гут is stressed on the first syllable'); });
@@ -102,5 +104,6 @@ if (W) {
   ok(!/In italics it looks like g|in italics looks like g|and in italics the small one looks like an English g|д<\/b> like g\./.test(lt), 'д looks like g by hand, not in italics');
 }
 
+fs.readdirSync(path.join(__dirname, 'ru', 'checks')).filter(f => f.endsWith('.js')).sort().forEach(f => require(path.join(__dirname, 'ru', 'checks', f))({ RU, eq, ROOT }));
 console.log(pass + ' passed' + (fail ? ', ' + fail + ' FAILED' : ''));
 process.exit(fail ? 1 : 0);

@@ -76,7 +76,7 @@ window.ESConvo = (function () {
   /* How to name the learner's part: a role that starts with "You" (e.g. "You (a man)") is just "tú". */
   function isYou(c) { return /^you\b/i.test(role(c, c.you)); }
   function bracket(c) { var m = /\([^)]*\)/.exec(role(c, c.you)); return m ? ' ' + m[0] : ''; }
-  function youPhrase(c) { return isYou(c) ? TXT.you + bracket(c) : TXT.roleIs + role(c, c.you); }
+  function youPhrase(c) { return isYou(c) ? (bracket(c) ? 'you are ' + bracket(c).replace(/[()]/g, '').trim() : '') : TXT.roleIs + role(c, c.you); }
   function other(who) { return who === 'a' ? 'b' : 'a'; }
 
   // ---- the practise items ---------------------------------------------------------------------------
@@ -91,8 +91,8 @@ window.ESConvo = (function () {
   }
   /* Wrong lines: other lines of this conversation first, then others' lines, deduped on the text and the
    * English. Null when there are fewer than three. */
-  function wrongLines(c, line, rng) {
-    var own = c.lines.slice(), rest = [];
+  function wrongLines(c, line, rng, ctx) {
+    var own = c.lines.filter(function (l) { return (ctx || []).indexOf(l) === -1; }), rest = [];      // never the line just said to the learner
     all().forEach(function (o) { if (o.id !== c.id && (o.b || 'A1') <= (c.b || 'A1')) rest = rest.concat(o.lines); });
     var pools = [[own, 2], [rest, 3], [own, 3]];     // two from this conversation, the rest from others, then fill
     var out = [];
@@ -121,7 +121,7 @@ window.ESConvo = (function () {
       prompt: l.en, sub: cx || (TXT.yourLine + bracket(c)), en: l.en, es: text, answer: text,
       key: 'cv:' + c.id + ':' + ent.i + ':' + kind };
     if (kind === 'pick') {
-      var wrong = wrongLines(c, l, rng);
+      var wrong = wrongLines(c, l, rng, ent.ctx);
       if (!wrong) return null;
       it.play = 'choose';
       it.options = shuffle([l].concat(wrong).map(textOf), rng);
@@ -177,7 +177,7 @@ window.ESConvo = (function () {
       var b = el('button', 'arc-pick cv-row' + (done ? ' on' : ''));
       b.type = 'button';
       b.appendChild(el('b', null, c.en));
-      b.appendChild(el('span', null, (c.b || 'A1') + ' · ' + youPhrase(c) + (done ? ' · ' + TXT.done : '')));
+      b.appendChild(el('span', null, [c.b || 'A1', youPhrase(c)].filter(Boolean).join(' · ') + (done ? ' · ' + TXT.done : '')));
       b.addEventListener('click', function () { open(c.id, from); });
       box.appendChild(b);
     });
@@ -190,22 +190,24 @@ window.ESConvo = (function () {
   function lineNode(c, l, i) {
     var mine = l.who === c.you;
     var b = el('div', 'cv-bubble ' + (mine ? 'cv-me' : 'cv-them'));
-    var who = role(c, l.who);
-    b.appendChild(el('div', 'cv-who', who));
+    var whoEl = el('div', 'cv-who');
+    whoEl.appendChild(el('span', null, role(c, l.who)));
+    b.appendChild(whoEl);
     var tx = el('div', 'cv-es', textOf(l));
     tx.setAttribute('lang', 'es');
     b.appendChild(tx);
     b.appendChild(el('div', 'cv-en', l.en));
     if (i != null && hasClip(c, i)) {
-      var sp = el('button', 'spk cv-spk', '🔊');
+      var sp = el('button', 'spk cv-spk');
       sp.type = 'button';
+      sp.appendChild(window.Round ? window.Round.icon() : document.createTextNode('🔊'));
       sp.setAttribute('aria-label', 'Listen');
       sp.addEventListener('click', function (e) {
         if (e && e.stopPropagation) e.stopPropagation();
         playToken++; lit(null);
         window.ConvoAudio.play(clipKey(c, i));
       });
-      b.appendChild(sp);
+      whoEl.appendChild(sp);
     }
     return b;
   }
@@ -236,7 +238,7 @@ window.ESConvo = (function () {
     var w = wrapEl();
     stopPlay();
     w.appendChild(top(c.en, function () { stopPlay(); if (origin) origin(); }));
-    w.appendChild(el('p', 'arc-sub', (c.b || 'A1') + ' · ' + youPhrase(c) + TXT.talkingTo + role(c, other(c.you)) +
+    w.appendChild(el('p', 'arc-sub', [c.b || 'A1', youPhrase(c) ? youPhrase(c) + TXT.talkingTo : TXT.talkingTo.replace(/^, /, '')].join(' · ') + role(c, other(c.you)) +
       (passes(c.id) ? ' · ' + TXT.done : '')));
     if (c.n) w.appendChild(el('p', 'cv-note', c.n));
     var chat = el('div', 'cv-chat');

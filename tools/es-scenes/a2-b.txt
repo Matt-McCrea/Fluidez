@@ -347,14 +347,18 @@ y Ay, qué mal momento. Lo siento mucho por ti.
 n Lo siento mucho.
 n ¡Qué mal! Tengo que irme.
 @ t2
-need tell her not to cry | llor* / lágrim* / lagrim*
+intent Tell her to keep calm and not to worry.
+drop No llores, Vale. No te preocupes.
+drop No te preocupes. No llores.
++ Tranquila, Vale. No te preocupes.
++ No te preocupes. Todo va a salir bien.
 need tell her not to worry | preocup* / tranquil* / angusti* / apur* / afan* / pasa nada
 y Vale, tranquila, no llores. Ya vamos a arreglarlo.
 y Por favor no llores, y no te angusties.
 y No te pongas a llorar. No pasa nada, tranquila.
 y No llores, socia. Tampoco te preocupes tanto.
 y No llores más, Vale. No te afanes.
-n No te preocupes, Vale.
+n Sí, vamos a llorar.
 n No llores. Tengo hambre.
 @ t3
 need say you don't know | no sé / no sab* / ni idea / quién sabe / no tengo (ni )?idea / no estoy segur*

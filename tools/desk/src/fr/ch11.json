@@ -206,7 +206,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which word?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Lucien habite ici ___ quarante ans.",
@@ -253,26 +253,26 @@
        "why": "in two days = dans deux jours."
       },
       {
-       "q": "Tu travailles ici ___ quand ?",
+       "q": "Does she work here now?",
+       "x": "Elle travaille ici depuis deux ans.",
        "options": [
-        "pendant",
-        "depuis",
-        "dans",
-        "il y a"
+        "No",
+        "Yes",
+        "Not yet"
        ],
        "answer": 1,
-       "why": "depuis quand = since when."
+       "why": "depuis = since, for, and it still goes on."
       },
       {
-       "q": "J'ai dormi ___ dix heures. (for ten hours)",
+       "q": "What is wrong?",
+       "x": "L'horloge ne marche plus.",
        "options": [
-        "pendant",
-        "depuis",
-        "dans",
-        "il y a"
+        "The clock is slow.",
+        "The clock is dirty.",
+        "The clock has stopped."
        ],
-       "answer": 0,
-       "why": "It's finished: pendant."
+       "answer": 2,
+       "why": "marcher = to work (of a machine); ne ... plus = no longer."
       },
       {
        "q": "Samia est partie ___ une heure. (an hour ago)",
@@ -286,15 +286,15 @@
        "why": "an hour ago = il y a une heure."
       },
       {
-       "q": "Il habite à Besançon ___ 1994.",
+       "q": "Where does he live now?",
+       "x": "Il a habité à Nantes pendant dix ans.",
        "options": [
-        "pendant",
-        "dans",
-        "il y a",
-        "depuis"
+        "not said",
+        "in Nantes",
+        "in Besançon"
        ],
-       "answer": 3,
-       "why": "since 1994 = depuis 1994."
+       "answer": 0,
+       "why": "il a habité pendant dix ans: those ten years are over."
       }
      ]
     },
@@ -442,6 +442,9 @@
         "depuis",
         "dix",
         "ans"
+       ],
+       "alts": [
+        "Depuis dix ans il habite ici."
        ]
       },
       {
@@ -470,6 +473,9 @@
         "ici",
         "depuis",
         "octobre"
+       ],
+       "alts": [
+        "Depuis octobre je travaille ici."
        ]
       },
       {
@@ -481,13 +487,17 @@
         "dans",
         "une",
         "semaine"
+       ],
+       "alts": [
+        "Dans une semaine ils arrivent."
        ]
       },
       {
        "en": "Since when have you lived here?",
        "x": "Tu habites ici depuis quand ?",
        "alts": [
-        "Depuis quand habites-tu ici ?"
+        "Depuis quand habites-tu ici ?",
+        "Depuis quand tu habites ici ?"
        ],
        "chips": [
         "tu",
@@ -510,6 +520,30 @@
         "travaille",
         "ici"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "How long have you lived where you live? How long have you known your best friend? What did you do two years ago?",
+       "checks": [
+        {
+         "label": "Since or for",
+         "type": "regex",
+         "pattern": "depuis|[çc]a fait",
+         "flags": "i"
+        },
+        {
+         "label": "Ago",
+         "type": "regex",
+         "pattern": "il y a",
+         "flags": "i"
+        }
+       ],
+       "model": "J'habite à Leeds depuis cinq ans. Je connais Tom depuis longtemps. Il y a deux ans, j'ai visité Nantes."
       }
      ]
     }
@@ -735,7 +769,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Samia ___ levée à six heures. (got up)",
@@ -749,15 +783,15 @@
        "why": "se + est = s'est."
       },
       {
-       "q": "Je ___ suis dépêché.",
+       "q": "Are they talking again?",
+       "x": "Ils se sont disputés lundi, mais hier ils se sont parlé.",
        "options": [
-        "me",
-        "m'",
-        "te",
-        "se"
+        "No",
+        "Yes",
+        "Not said"
        ],
-       "answer": 0,
-       "why": "je goes with me."
+       "answer": 1,
+       "why": "se parler = to talk to each other."
       },
       {
        "q": "Nina et Samia se sont ___ à la gare.",
@@ -804,26 +838,26 @@
        "why": "without him = sans lui."
       },
       {
-       "q": "Nous habitons chez ___. (them)",
+       "q": "Who left?",
+       "x": "Elle est partie sans eux.",
        "options": [
-        "ils",
-        "les",
-        "eux",
-        "leur"
+        "only they",
+        "only she",
+        "all of them"
        ],
-       "answer": 2,
-       "why": "at their place = chez eux."
+       "answer": 1,
+       "why": "sans eux = without them."
       },
       {
-       "q": "Tu viens avec ___ ? (me)",
+       "q": "What went wrong?",
+       "x": "Je me suis trompée de rue.",
        "options": [
-        "je",
-        "me",
-        "mon",
-        "moi"
+        "I fell in the street.",
+        "I left too late.",
+        "I took the wrong street."
        ],
-       "answer": 3,
-       "why": "with me = avec moi."
+       "answer": 2,
+       "why": "se tromper de rue = to take the wrong street."
       }
      ]
     },
@@ -950,6 +984,9 @@
         "à",
         "six",
         "heures"
+       ],
+       "alts": [
+        "À six heures elle s'est levée."
        ]
       },
       {
@@ -1007,6 +1044,30 @@
         "chez",
         "moi"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell your morning today, and say who you did something with.",
+       "checks": [
+        {
+         "label": "Verbs with me suis",
+         "type": "regex",
+         "pattern": "me suis",
+         "flags": "i"
+        },
+        {
+         "label": "With, without or at",
+         "type": "regex",
+         "pattern": "\\b(avec|sans|chez)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Je me suis levée à sept heures et je me suis dépêchée. J'ai mangé avec ma sœur. À midi, je suis allée chez elle."
       }
      ]
     }
@@ -1211,8 +1272,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the polite form",
-     "help": "Choose the question with the verb first.",
+     "title": "Read and pick",
      "items": [
       {
        "q": "___ une chambre ?",
@@ -1248,15 +1308,15 @@
        "why": "a ends in a vowel, so add -t-."
       },
       {
-       "q": "___ français, madame ? (Does she speak ...)",
+       "q": "What do they want to find?",
+       "x": "Y a-t-il un musée près d'ici ?",
        "options": [
-        "Parle-elle",
-        "Parle-t-il",
-        "Elle parle-t-elle",
-        "Parle-t-elle"
+        "a museum",
+        "a post office",
+        "a bridge"
        ],
-       "answer": 3,
-       "why": "parle ends in a vowel, so add -t-."
+       "answer": 0,
+       "why": "un musée = a museum."
       },
       {
        "q": "___ est cette clé ? (Whose)",
@@ -1270,26 +1330,26 @@
        "why": "whose = à qui."
       },
       {
-       "q": "___ habitez-vous ? (With whom)",
+       "q": "What is the question?",
+       "x": "À qui est cette sacoche ?",
        "options": [
-        "Qui avec",
-        "Avec qui",
-        "Avec quoi",
-        "De qui"
+        "Whose bag is this?",
+        "Where is this bag?",
+        "How much is this bag?"
        ],
-       "answer": 1,
-       "why": "with whom = avec qui."
+       "answer": 0,
+       "why": "à qui ? = whose?"
       },
       {
-       "q": "Pouvez-vous ___ ? (repeat)",
+       "q": "What is she looking for?",
+       "x": "Pouvez-vous m'aider, monsieur ? Je cherche l'accueil.",
        "options": [
-        "répétez",
-        "répété",
-        "répéter",
-        "répète"
+        "the post office",
+        "a gentleman",
+        "the reception desk"
        ],
        "answer": 2,
-       "why": "pouvoir + infinitive."
+       "why": "l'accueil = the reception desk."
       },
       {
        "q": "Je vous remercie. ___ (ending an email to a stranger)",
@@ -1448,7 +1508,7 @@
        "en": "I would like some information, please.",
        "x": "Je voudrais un renseignement, s'il vous plaît.",
        "alts": [
-        "S'il vous plaît, Je voudrais un renseignement."
+        "S'il vous plaît, je voudrais un renseignement."
        ],
        "chips": [
         "je",
@@ -1467,6 +1527,9 @@
         "pouvez-vous",
         "répéter,",
         "madame"
+       ],
+       "alts": [
+        "Madame, pouvez-vous répéter ?"
        ]
       },
       {
@@ -1507,7 +1570,40 @@
         "vous",
         "remercie,",
         "madame"
+       ],
+       "alts": [
+        "Madame, je vous remercie."
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "You're going to a town you don't know. Write to someone there: two polite questions, then thank them.",
+       "checks": [
+        {
+         "label": "A polite question",
+         "type": "regex",
+         "pattern": "-vous|-t-il|-t-elle|-il |-ils ",
+         "flags": "i"
+        },
+        {
+         "label": "A question mark",
+         "type": "regex",
+         "pattern": "\\?",
+         "flags": "i"
+        },
+        {
+         "label": "Thank them",
+         "type": "regex",
+         "pattern": "merci|remercie",
+         "flags": "i"
+        }
+       ],
+       "model": "Bonjour, madame. Avez-vous une chambre pour demain ? Y a-t-il un musée près de la gare ? Je vous remercie. Cordialement, Nina Walsh"
       }
      ]
     }
@@ -1904,10 +2000,7 @@
     },
     {
      "x": "Ils ne se sont pas parlé pendant une heure.",
-     "en": "They did not speak to each other for an hour.",
-     "alts": [
-      "Elles ne se sont pas parlé."
-     ]
+     "en": "They did not speak to each other for an hour."
     },
     {
      "x": "Pouvez-vous répéter, madame ?",
@@ -1919,12 +2012,7 @@
     },
     {
      "x": "Y a-t-il une poste près du pont ?",
-     "en": "Is there a post office near the bridge?",
-     "alts": [
-      "Est-ce qu'il y a une poste près du pont ?",
-      "Il y a une poste près du pont ?",
-      "Y a-t-il un bureau de poste près du pont ?"
-     ]
+     "en": "Is there a post office near the bridge?"
     },
     {
      "x": "Avez-vous une chambre pour deux nuits ?",
@@ -1932,7 +2020,10 @@
     },
     {
      "x": "Parle-t-elle français ?",
-     "en": "Does she speak French?"
+     "en": "Does she speak French?",
+     "alts": [
+      "Parlent-elles français ?"
+     ]
     },
     {
      "x": "Je travaille ici depuis dix ans.",
@@ -2349,7 +2440,7 @@
    "lesson": "a1-11-l1"
   },
   {
-   "q": "Jeanne est partie ___ trente ans. (thirty years ago)",
+   "q": "Lucien est parti ___ dix ans. (ten years ago)",
    "options": [
     "depuis",
     "dans",
@@ -2477,13 +2568,13 @@
    "lesson": "a1-11-l1"
   },
   {
-   "en": "Where do you live? (polite)",
-   "x": "Où habitez-vous ?",
+   "en": "Where do you work? (polite)",
+   "x": "Où travaillez-vous ?",
    "alts": [
-    "Vous habitez où ?",
-    "Où est-ce que vous habitez ?"
+    "Vous travaillez où ?",
+    "Où est-ce que vous travaillez ?"
    ],
-   "why": "où + habitez-vous.",
+   "why": "où + travaillez-vous.",
    "kind": "type",
    "lesson": "a1-11-l3"
   },

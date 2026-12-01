@@ -1098,6 +1098,9 @@
       {
        "q": "Bain na cupáin den ___. (bord)",
        "x": "bhord",
+       "alts": [
+        "mbord"
+       ],
        "en": "Take the cups off the table.",
        "why": "Den puts séimhiú on b."
       },
@@ -1861,7 +1864,7 @@
         {
          "label": "What you think of it",
          "type": "regex",
-         "pattern": "maith|breá|fearr|fuath|ceapaim|sílim|dóigh liom|go dona|go deas|fada|gearr|daor|saor"
+         "pattern": "maith|breá|fearr|fuath|ceap|cheap|síl|meas|dóigh l|go dona|go deas|fada|gearr|daor|saor"
         }
        ],
        "model": "Téim ag obair ar an mbus. Fágaim an teach ag a hocht agus sroichim an oifig ag leathuair tar éis a hocht. Cosnaíonn an ticéad fiche euro sa tseachtain. Is maith liom an turas, mar bím ag léamh ar an mbus. Má bhíonn moill orm, glaoim ar an oifig."

@@ -3,10 +3,10 @@
   "id": "nt-temperatura-c1",
   "title": "Temperature: freezing cold to red hot",
   "canDo": "say how hot or cold it is, from lukewarm to freezing",
-  "intro": "Words for how hot or cold something is, from tibio (lukewarm) to al rojo vivo (red hot), and phrases like un frío que pela (bitter cold).",
+  "intro": "Words for how hot or cold something is, from tibio (lukewarm) to al rojo vivo (red hot), and phrases like un frío que cala los huesos (bitter cold).",
   "words": [
    {
-    "x": "un frío que pela",
+    "x": "un frío que cala los huesos",
     "en": "bitter cold (informal)"
    },
    {
@@ -88,7 +88,7 @@
    {
     "t": "list",
     "items": [
-     "<i>Hace un frío que pela</i>: It's freezing (informal)",
+     "<i>Hace un frío que pela</i>: It's freezing (informal, mainly Spain)",
      "<i>Hace un frío que cala los huesos</i>: It's bone-chillingly cold",
      "<i>Hace un calor que no se aguanta</i>: It's unbearably hot",
      "<i>al rojo vivo</i>: red hot (metal), or very tense. <i>La negociación está al rojo vivo</i>, The negotiation is at boiling point.",
@@ -120,7 +120,7 @@
   "rules": [
    "lukewarm: tibio",
    "to suddenly feel cold: Me entró frío.",
-   "freezing (informal): un frío que pela",
+   "bitterly cold: un frío que cala los huesos",
    "to give off heat: despedir, emitir, generar calor",
    "red hot, very tense: al rojo vivo"
   ],
@@ -325,7 +325,7 @@
     ]
    }
   ],
-  "te": "Temperatura en C1: de \"un frío que pela\" a \"al rojo vivo\"",
+  "te": "Temperatura en C1: de \"un frío que cala los huesos\" a \"al rojo vivo\"",
   "_test": [
    [
     "How hot was it?|Pleasantly warm|Unbearably hot|Hot indoors only",
@@ -1929,8 +1929,8 @@
     "en": "to keep quiet"
    },
    {
-    "x": "saltar",
-    "en": "to go off (an alarm, Spain)"
+    "x": "dispararse",
+    "en": "to go off (an alarm)"
    },
    {
     "x": "tener buen oído",

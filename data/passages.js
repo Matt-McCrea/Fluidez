@@ -1015,7 +1015,7 @@ window.PASSAGES = [
 {
   id: 'cita-con-amigas-verbos15', title: 'Una cita con amigas', level: 1, theme: 'relaciones',
   tenses: ['presente'],
-  text: 'Todos los viernes, me veo con mis amigas para tomar algo en el centro. Siempre espero un poco porque alguna llega tarde. Cuando entramos a el café, buscamos la mesa de siempre cerca de la ventana. A veces pasamos horas hablando de todo un poco. Necesito estos momentos porque me ayudan a desconectar de la semana. Al final, siempre acordamos vernos la semana siguiente antes de despedirnos.',
+  text: 'Todos los viernes, me veo con mis amigas para tomar algo en el centro. Siempre espero un poco porque alguna llega tarde. Cuando entramos al café, buscamos la mesa de siempre cerca de la ventana. A veces pasamos horas hablando de todo un poco. Necesito estos momentos porque me ayudan a desconectar de la semana. Al final, siempre acordamos vernos la semana siguiente antes de despedirnos.',
   gloss: [ { es: 'Todos los viernes', en: 'every Friday' },
            { es: 'me veo con', en: 'I meet' },
            { es: 'mis amigas', en: 'my friends' },

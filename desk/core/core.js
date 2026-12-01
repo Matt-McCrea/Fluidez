@@ -33,7 +33,9 @@ window.Desk = (function () {
    * on a later day it goes. An entry that cannot be asked again (no kind) goes at once. Desk.errorDrop(ref, q): the answer was right all along ("mine means the same"). */
   D.day = function (ts) { var d = new Date(ts == null ? D.now() : ts); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000); };
   function sameQ(a, b) { return a.ref === b.ref && a.q && a.q === b.q && !/: $/.test(a.q); }
-  D.error = function (e) { D.update('errs', [], function (a) { e.ts = D.now(); a = a.filter(function (z) { return !sameQ(z, e); }); a.unshift(e); return a.slice(0, 400); }); };
+  D.error = function (e) { D.update('errs', [], function (a) { e.ts = D.now(); a = a.filter(function (z) { return !sameQ(z, e); }); a.unshift(e); return D.capErrors(a); }); };
+  /* a full list: over 400 the newest that were put right go first, for the review asks the oldest first; nothing that still waits is dropped under 800 */
+  D.capErrors = function (a) { a = a.slice(); for (var i = 0; i < a.length && a.length > 400;) { if (a[i].fixed) a.splice(i, 1); else i++; } return a.slice(0, 800); };
   function errOut(ref, q, keep) { if (!ref || !q) return; D.update('errs', [], function (a) { var hit = 0, b = a.filter(function (z) { if (!(z.ref === ref && z.q === q)) return true; hit++; if (!keep || !z.kind || D.day(z.ts) < D.day()) return false; if (!z.fixed) z.fixed = D.now(); return true; }); return hit ? b : undefined; }); }
   D.errorClear = function (ref, q) { errOut(ref, q, true); };
   D.errorDrop = function (ref, q) { errOut(ref, q, false); };
@@ -75,6 +77,9 @@ window.Desk = (function () {
   /* what was answered in a lesson, or the score of a test: for the pages that do not load the unit. [answered, in all] */
   D.gotOf = function (ch, part, id) { var g = D.get('prog', {}).got; return g && g[ch + '/' + part + '/' + id] || null; };
   D.setGot = function (ch, part, id, a, t) { var o = D.gotOf(ch, part, id); if (o && o[0] === a && o[1] === t) return; D.update('prog', { done: {} }, function (p) { p.got = p.got || {}; p.got[ch + '/' + part + '/' + id] = [a, t]; }); };
+  /* the lessons a test says to look at again, at most three: for Home */
+  D.lookOf = function (ch) { var l = D.get('prog', {}).look; return l && l[ch] || []; };
+  D.setLook = function (ch, ids) { D.update('prog', { done: {} }, function (p) { p.look = p.look || {}; p.look[ch] = ids; }); };
   D.setting = function (k) { return D.get('set', {})[k]; };
   D.lessonTitle = function (l) { var n = D.el('span', 'ltitle'); n.appendChild(D.el('span', null, l.title)); if (l.te) { var t = D.el('span', 'te', l.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; n.appendChild(t); } return n; };
   /* the order in which the steps of a unit are offered (Next, Previous, Home): the lessons, then the rest.
@@ -118,6 +123,13 @@ window.Desk = (function () {
   };
   /* English of the titles of stories and texts (desk/<lang>/titles.js), by id */
   D.titleEn = function (id, title) { var t = window.DESK_TITLES && window.DESK_TITLES[id]; return t && t !== title ? t : ''; };
+  /* English names first: {main, te}. te is the title in the course language, where there are both */
+  D.names = function (id, title) { var en = D.titleEn(id, title); return en ? { main: en, te: title } : { main: title, te: '' }; };
+  D.nameNode = function (id, title, part, tag) {
+    var m = D.names(id, title), n = D.el(tag || 'span', null, m.main); if (!m.te) return D.tagTitle(n, part);
+    return n;
+  };
+  D.teNode = function (id, title, cls) { var m = D.names(id, title); if (!m.te) return null; var t = D.el('span', cls || 'te', m.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; return t; };
   /* ---- the story as a serial ---- */
   D.storyList = function () { var out = []; D.course().chapters.forEach(function (c) { (c.storyIndex || []).forEach(function (e) { out.push({ c: c, e: e, n: 0 }); }); }); var by = {}; out.forEach(function (x) { by[x.c.band] = (by[x.c.band] || 0) + 1; x.n = by[x.c.band]; }); return out; };
   D.storyNext = function (chId, id) { var l = D.storyList(), i = -1; l.forEach(function (x, k) { if (x.c.id === chId && x.e.id === id) i = k; }); return i >= 0 && l[i + 1] || null; };
@@ -134,7 +146,7 @@ window.Desk = (function () {
     if (b < 0 && !ns) return true; if (a > b) return false; if (a < b) return true;
     return lessonTally(x.c.id).d >= D.storyAfterLesson(x.c.id, x.e.id) || D.unitDone(x.c.id);
   };
-  D.storyTitle = function (x) { return 'part ' + x.n + ', ' + x.e.title; };
+  D.storyTitle = function (x) { return 'part ' + x.n + ', ' + D.names(x.e.id, x.e.title).main; };
   /* work that waits: a text to write again, an English version to take back. By the day, not by the hour. */
   D.dueWork = function () {
     var t = D.day(), out = [];
@@ -185,7 +197,7 @@ window.Desk = (function () {
   D.currentChapter = function () { var p = D.parts(); return p[0] === 'ch' ? chapters[p[1]] || null : null; };
   function script(src) {
     return new Promise(function (ok, no) {
-      var s = document.createElement('script'); s.src = src; s.onload = function () { ok(); };
+      var s = document.createElement('script'); s.src = src; s.dataset.opt = '1'; s.onload = function () { ok(); };
       s.onerror = function () { s.remove(); no(new Error('Could not load ' + src)); }; document.head.appendChild(s);
     });
   }
@@ -203,7 +215,15 @@ window.Desk = (function () {
   function ver() { return D.course().v ? '?v=' + D.course().v : ''; }
 
   /* ---- grading ---- */
+  /* the first check must grade as the second one does: it waits for the words of the language, but not for long */
+  D.whenReady = function (fn) {
+    if (D.isReady || !D.lang.ready) return fn(); var done = false;
+    function go() { if (done) return; done = true; D.isReady = true; fn(); }
+    setTimeout(go, 2500); try { D.lang.ready().then(go, go); } catch (e) { go(); }
+  };
   D.grade = function (given, it) { if (!String(given || '').trim()) return { ok: false, near: false, note: '' }; return D.lang.grade(given, it); };
+  /* an accent put where the form has none: tuv\u00e9, dij\u00e9 */
+  D.addedAccent = function (given, x) { function n(z) { return String(z).normalize('NFC').toLowerCase().trim(); } var a = n(given), b = n(x), da = a.normalize('NFD').replace(/[\u0300\u0301]/g, ''), db = b.normalize('NFD').replace(/[\u0300\u0301]/g, ''); return da === db && a !== b && /[\u0300\u0301]/.test(a.normalize('NFD')) && a.normalize('NFD').length > b.normalize('NFD').length; };
   D.diff = function (given, x) {
     var f = D.lang.fold, a = String(given || '').trim().split(/\s+/).filter(Boolean), b = String(x || '').trim().split(/\s+/).filter(Boolean), n = a.length, m = b.length, t = [], i, j;
     for (i = 0; i <= n; i++) { t[i] = []; for (j = 0; j <= m; j++) t[i][j] = 0; }
@@ -257,12 +277,21 @@ window.Desk = (function () {
     if (at < text.length) s.appendChild(document.createTextNode(text.slice(at)));
     return s;
   };
+  /* the speaker after a line stays on the line of its last word */
+  D.sayAfter = function (parent, x) {
+    var b = D.sayBtn(x), t = parent.lastChild; if (!b) return null;
+    if (!t || t.nodeType !== 1 || !t.classList.contains('tx') || !t.lastChild) { parent.appendChild(document.createTextNode(' ')); parent.appendChild(b); return b; }
+    var nb = D.el('span', 'nb'), n = t.lastChild, take = [];
+    while (n) { take.unshift(n); if (n.nodeType === 1) break; n = n.previousSibling; }
+    if (!take.length || take[0].nodeType !== 1 || take.some(function (z) { return z.textContent.length > 24; })) { parent.appendChild(document.createTextNode('\u00A0')); parent.appendChild(b); return b; }
+    take.forEach(function (z) { nb.appendChild(z); }); nb.appendChild(document.createTextNode('\u00A0')); nb.appendChild(b); t.appendChild(nb); return b;
+  };
   document.addEventListener('click', function (e) {
     var w = e.target.closest && e.target.closest('.w'); if (w && !(window.getSelection && String(window.getSelection()).trim())) { D.dock.show(w.dataset.w || w.textContent, w); }
   });
 
   /* one full stop at the end, never two */
-  D.dot = function (s) { s = String(s == null ? '' : s).trim(); return /[.!?\u2026\u061F]["\u201D)\u00BB]?$/.test(s) ? s : s + '.'; };
+  D.dot = function (s) { s = String(s == null ? '' : s).trim(); return /[.!?:,\u2026\u061F\u060C]["\u201D)\u00BB]?$/.test(s) ? s : s + '.'; };
   /* what to say when an answer is right but for an accent: the note says "Right" itself, so it is not said twice */
   D.nearText = function (g) { var n = g.note || 'Mind the accents.'; return D.dot(/^Right\b/.test(n) ? n : 'Right. ' + n); };
   D.input = function (opts) {
@@ -270,35 +299,18 @@ window.Desk = (function () {
     var i = document.createElement(opts.area ? 'textarea' : 'input'); if (!opts.area) i.type = 'text'; else i.rows = opts.rows || 3;
     i.className = 'field' + (opts.cls ? ' ' + opts.cls : ''); i.lang = D.lang.bcp; i.dir = D.lang.dir; i.spellcheck = false; i.autocapitalize = 'off'; i.autocomplete = 'off';
     i.setAttribute('autocorrect', 'off'); if (opts.label) i.setAttribute('aria-label', opts.label); if (opts.value) i.value = opts.value; if (opts.placeholder) i.placeholder = opts.placeholder;
+    if (D.lang.dir === 'rtl' && !opts.ltr) i.addEventListener('input', function () { i.dir = /^[^\u0600-\u06FF]*[A-Za-z]/.test(i.value) && !/^[^A-Za-z]*[\u0600-\u06FF]/.test(i.value) ? 'ltr' : 'rtl'; });
     i.addEventListener('focus', function () { lastField = i; accentBar(); });
     return i;
   };
-  var lastField = null, bar = null, inPage = false;
-  /* The letters bar. A short alphabet (accents) floats near the field being typed in, at the nearest place where it covers no control
-     (and no text, if there is such a place). A whole alphabet stands in the page, under the field. */
-  function longBar() { return D.lang.accents.length > 18; }
-  function anchorOf(f) { return f.closest('.tablewrap,.rtab') || f.closest('.q') || f.closest('label') || f; }
-  function placeBar() {
-    if (!bar || !lastField || !bar.classList.contains('on') || !lastField.isConnected) return;
-    if (inPage) return;
-    if (lastField.accSlot && lastField.accSlot.isConnected) { var q0 = lastField.accSlot.getBoundingClientRect(); if (q0.top > 70 && q0.bottom < window.innerHeight) { bar.style.top = q0.top + 'px'; bar.style.left = q0.left + 'px'; return; } }
-    var r = lastField.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight, w = bar.offsetWidth || 300, h = bar.offsetHeight || 44;
-    function rects(sel, t) { return [].slice.call(document.querySelectorAll(sel)).map(function (e) { return bar.contains(e) ? null : e.getBoundingClientRect(); }).filter(function (q) { return q && q.width > 0 && q.height > 0 && q.bottom > 0 && q.top < H; }); }
-    var hard = rects('button,a,input,textarea,select,summary,.fb,.topbar,#rail'), soft = rects('#page p,#page li,#page span.muted,#page div.muted,#page h1,#page h2,#page h3,#page label,#page td,#page .sent,#page .tx,#dock *');
-    function clear(x, y, list) { return !list.some(function (q) { return x < q.right + 2 && x + w > q.left - 2 && y < q.bottom + 2 && y + h > q.top - 2; }); }
-    var xs = [r.left, r.right - w, r.right + 8, r.left - w - 8, r.left + (r.width - w) / 2].map(function (x) { return Math.max(8, Math.min(x, W - w - 8)); }), spots = [], mid = r.top + r.height / 2;
-    for (var y = 6; y <= H - h - 4; y += 6) xs.forEach(function (x, i) { spots.push({ x: x, y: y, d: Math.max(0, r.top - y - h, y - r.bottom) - (y > r.top ? 4 : 0) + i * 3 + (i > 1 ? 30 : 0) + (i > 1 && x + w > r.left && x < r.right ? 0 : Math.abs(y + h / 2 - mid) / 4) }); });
-    spots.sort(function (a, b) { return a.d - b.d; });
-    var got = null; [hard.concat(soft), hard].some(function (l, k) { for (var i = 0; i < spots.length; i++) { if (!k && spots[i].d > 170) break; if (clear(spots[i].x, spots[i].y, l)) { got = spots[i]; return true; } } return false; });
-    /* no free place: straight under the field, or above it at the bottom of the window. It is never hidden. */
-    if (!got) got = { x: Math.max(8, Math.min(r.left, W - w - 8)), y: r.bottom + 4 + h < H ? r.bottom + 4 : Math.max(4, r.top - h - 4) };
-    bar.style.top = got.y + 'px'; bar.style.left = got.x + 'px';
-  }
-  var placing = 0; function placeSoon() { if (!placing) placing = requestAnimationFrame(function () { placing = 0; if (bar && lastField && (lastField.disabled || lastField.readOnly || !lastField.isConnected) && !bar.contains(document.activeElement)) bar.classList.remove('on'); placeBar(); }); }
+  /* The letters of the language stand in the page, under the box being typed in (after its sentence, where the box is a gap). They never lie on anything. */
+  var lastField = null, bar = null;
+  function anchorOf(f) { return f.closest('.tablewrap,.rtab') || f.closest('.q,.dq') || f.closest('label') || f; }
+  function gone() { if (bar && lastField && (lastField.disabled || lastField.readOnly || !lastField.isConnected) && !bar.contains(document.activeElement)) bar.classList.remove('on'); }
   function accentBar() {
     if (!D.lang.accents || !D.lang.accents.length || lastField.dataset.nobar) { if (bar) bar.classList.remove('on'); return; }
     if (!bar) {
-      bar = D.el('div', 'accentbar'); bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp; inPage = longBar(); if (inPage) { bar.classList.add('inpage'); bar.dir = D.lang.dir; }
+      bar = D.el('div', 'accentbar'); bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Letters'); bar.lang = D.lang.bcp; bar.dir = D.lang.dir;
       var keys = D.lang.accents.map(function (a, i) {
         var b = D.btn(a, 'acc'); b.tabIndex = i ? -1 : 0;
         b.addEventListener('mousedown', function (e) { e.preventDefault(); insert(a); });
@@ -309,17 +321,13 @@ window.Desk = (function () {
         if (e.key === 'ArrowRight') k = i + (rtl ? -1 : 1); else if (e.key === 'ArrowLeft') k = i + (rtl ? 1 : -1); else if (e.key === 'Home') k = 0; else if (e.key === 'End') k = n - 1; else if (e.key === 'Escape' && lastField) { e.preventDefault(); e.stopPropagation(); lastField.focus(); return; }
         if (k == null) return; e.preventDefault(); k = (k + n) % n; keys.forEach(function (b, j) { b.tabIndex = j === k ? 0 : -1; }); keys[k].focus();
       });
-      window.addEventListener('scroll', placeSoon, true); window.addEventListener('resize', placeSoon); document.addEventListener('input', function (e) { if (e.target === lastField) placeSoon(); }); document.addEventListener('click', function () { setTimeout(placeSoon, 30); });
+      document.addEventListener('click', function () { setTimeout(gone, 30); }); document.addEventListener('keyup', function () { setTimeout(gone, 30); });
     }
-    /* the bar stands in the page after its field, so that Tab goes from the field to it; moving it does not move the field */
-    var slot = lastField.accSlot && lastField.accSlot.isConnected ? lastField.accSlot : null, an = anchorOf(lastField), y0 = lastField.getBoundingClientRect().top;
-    if (slot && inPage) { if (bar.parentNode !== slot) slot.appendChild(bar); }
-    else if (an.nextSibling !== bar) an.parentNode.insertBefore(bar, an.nextSibling);
-    bar.classList.add('on'); if (inPage) { var dy = lastField.getBoundingClientRect().top - y0; if (Math.abs(dy) > 1) window.scrollBy(0, dy); }
-    placeBar(); setTimeout(placeSoon, 60); setTimeout(placeSoon, 180);
+    /* Tab goes from the field to the letters; moving them does not move the field, and they stay until another field is used: taking them away on a click would move the button being clicked */
+    var an = anchorOf(lastField), y0 = lastField.getBoundingClientRect().top;
+    if (an.nextSibling !== bar) an.parentNode.insertBefore(bar, an.nextSibling);
+    bar.classList.add('on'); var dy = lastField.getBoundingClientRect().top - y0; if (Math.abs(dy) > 1) window.scrollBy(0, dy);
   }
-  /* a bar in the page stays until another field is used: taking it away on a click would move the button being clicked */
-  document.addEventListener('focusout', function () { setTimeout(function () { var a = document.activeElement; if (bar && !inPage && !bar.contains(a) && !(a && a.classList && a.classList.contains('field'))) bar.classList.remove('on'); }, 50); });
   function insert(a, stay) {
     var f = lastField; if (!f || f.disabled || f.readOnly) return; if (!stay) f.focus(); var s = f.selectionStart, e = f.selectionEnd;
     f.value = f.value.slice(0, s) + a + f.value.slice(e); f.selectionStart = f.selectionEnd = s + a.length; f.dispatchEvent(new Event('input', { bubbles: true }));
@@ -357,8 +365,8 @@ window.Desk = (function () {
   /* sound: the desk's own clip, else the phone app's recording, else the browser's voice */
   var phone = null, phoneP = null, synth = window.speechSynthesis || null;
   function phoneMap() {
-    var a = D.lang.practice && D.lang.practice.audio; if (!a) return Promise.resolve(null);
-    if (!phoneP) phoneP = D.script(a.js).then(function () { phone = window[a.glob] || {}; return phone; }, function () { return null; });
+    var a = D.lang.practice && D.lang.practice.audio; if (!a) { phone = phone || {}; return Promise.resolve(null); }
+    if (!phoneP) phoneP = D.script(a.js).then(function () { phone = window[a.glob] || {}; return phone; }, function () { phone = {}; return null; });
     return phoneP;
   }
   function phoneRef(x) {
@@ -383,8 +391,17 @@ window.Desk = (function () {
     var v = browserVoice(); if (!v) { D.toast('There is no recording for this yet.'); return false; }
     return new Promise(function (ok) { var u = new SpeechSynthesisUtterance(String(x).replace(/\([^)]*\)/g, '').replace(/…/g, '').replace(/\u0301/g, '')); u.voice = v; u.lang = v.lang; u.rate = 0.92 * (rate || 1); u.onend = function () { ok(true); }; u.onerror = function () { ok(false); }; synth.speak(u); });
   }
-  D.canSay = function (x) { return !!(x && (clips[D.hash(x)] || (D.lang.practice && D.lang.practice.audio) || browserVoice())); };
-  D.sayBtn = function (x) { if (!x || /_{2,}/.test(x) || !D.canSay(x)) return null; var b = D.btn('', 'say', function (e) { e.stopPropagation(); D.say(x); }); b.setAttribute('aria-label', 'Listen: ' + x); b.title = 'Listen'; b.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'; return b; };
+  /* a button only where there is something to hear: a clip, a line of the phone's recordings, or a voice of the browser. What is not known yet stays hidden until it is. */
+  D.canSay = function (x) { return !!(x && (clips[D.hash(x)] || browserVoice() || phoneRef(x))); };
+  var waiting = [];
+  function revealed() { waiting = waiting.filter(function (w) { if (D.canSay(w.x)) { w.b.hidden = false; return false; } return true; }); if (waiting.length > 4000) waiting = waiting.slice(-2000); }
+  if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', function () { setTimeout(revealed, 0); });
+  D.sayBtn = function (x) {
+    if (!x || /_{2,}/.test(x)) return null; var can = D.canSay(x); if (!can && phone && !(synth && !synth.getVoices().length)) return null;
+    var b = D.btn('', 'say', function (e) { e.stopPropagation(); D.say(x); }); b.setAttribute('aria-label', 'Listen: ' + x); b.title = 'Listen'; b.innerHTML = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.5 6.5 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+    if (!can) { b.hidden = true; waiting.push({ x: x, b: b }); phoneMap().then(revealed); }
+    return b;
+  };
 
   /* ---- toast ---- */
   var toastNode; D.toast = function (msg) { if (!toastNode) { toastNode = D.el('div', 'toast'); toastNode.setAttribute('role', 'status'); document.body.appendChild(toastNode); } toastNode.textContent = msg; toastNode.classList.add('on'); clearTimeout(D._t); D._t = setTimeout(function () { toastNode.classList.remove('on'); }, 4200); };
@@ -408,12 +425,20 @@ window.Desk = (function () {
   }
   /* the side column opens by itself only where there is something in it: rules of the lesson (Desk.dock.rules) or a note on this page */
   D.noteRef = function (p) { return p[0] === 'ch' && p[2] === 'lesson' ? p[1] + '/lesson/' + p[3] : p.join('/') || 'home'; };
+  var KNOWN = ['lessons', 'grammar', 'verbs', 'reading', 'practice', 'mywork', 'settings', 'phone', 'end', 'check', 'review'];
   function route() {
     var p = D.parts(), turn = ++routeTurn; D.stopAudio(); D.clear(host); host.className = 'page'; window.scrollTo(0, 0); D.dock.rules([]); D.dock.ref(p.join('/'));
-    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !D.get('notes', []).some(function (n) { return n.ref === D.noteRef(p); })); renderRail();
+    document.body.dataset.screen = p[0] || 'home'; document.body.classList.toggle('nodock', !D.get('notes', []).some(function (n) { return n.ref === D.noteRef(p); })); if (D.dock.told) D.dock.told(); renderRail();
     setTimeout(function () { if (turn === routeTurn) land(turn); }, 0);
-    function run(name, args) { if (turn !== routeTurn) return; try { if (screens[name]) screens[name](host, args || {}); else host.appendChild(D.el('p', 'muted', 'Nothing here yet.')); } catch (e) { console.error(e); fail(e); } }
-    function fail(e) { if (turn !== routeTurn) return; D.clear(host); host.appendChild(D.el('h1', null, 'That page did not open')); host.appendChild(D.el('p', 'muted', String(e && e.message || e))); host.appendChild(D.btn('Try again', 'btn', route)); }
+    function run(name, args) {
+      if (turn !== routeTurn) return;
+      try {
+        if (screens[name]) screens[name](host, args || {});
+        else if (name === 'home' || name === 'chapter' || KNOWN.indexOf(name) >= 0 || !screens['part:lesson'] || !screens['part:story']) fail();
+        else location.replace(p[0] === 'ch' ? '#/ch/' + p[1] : '#/');
+      } catch (e) { fail(e); }
+    }
+    function fail(e) { if (turn !== routeTurn) return; if (e) console.error(e); D.clear(host); host.appendChild(D.el('h1', null, 'This page did not load')); host.appendChild(D.el('p', 'muted', 'Some of it did not arrive. Your work is kept.')); var fr = D.el('div', 'row'); fr.appendChild(D.btn('Try again', 'btn primary', function () { if (screens.home && screens['part:lesson']) route(); else location.reload(); })); host.appendChild(fr); }
     if (!p.length) return run('home');
     if (p[0] === 'ch') {
       if (!D.courseChapter(p[1])) { location.replace('#/'); return; }
@@ -431,6 +456,7 @@ window.Desk = (function () {
   }
   D.reroute = route;
 
+
   /* the next thing to do in this chapter after (part,id): used by every part's footer */
   D.nextHash = function (c, part, id) {
     var seq = D.order(c.id), at = seq.findIndex(function (s) { return s.part === part && s.id === id; }), n = seq[at + 1];
@@ -445,9 +471,9 @@ window.Desk = (function () {
     left.appendChild(document.createTextNode(' · ' + (part === 'lesson' ? 'Lesson' : pn) + (its.length > 1 ? ' ' + at + ' of ' + its.length : '')));
     var nav = D.el('div', 'row'), pv = D.el('a', 'btn small', 'Previous'), nx = D.el('a', 'btn small', 'Next'); pv.href = D.prevHash(c, part, item.id); nx.href = D.nextHash(c, part, item.id); nav.appendChild(pv); nav.appendChild(nx);
     bar.appendChild(left); bar.appendChild(nav); host.appendChild(bar);
-    var h = D.el('h1', null, item.title || pn); D.tagTitle(h, part); host.appendChild(h);
-    var ten = part === 'story' || part === 'texts' ? D.titleEn(item.id, item.title) : ''; if (ten) host.appendChild(D.el('div', 'te big', ten));
-    if (item.te && item.te !== item.title) { var t = D.el('div', 'te big', item.te); t.lang = D.lang.bcp; t.dir = D.lang.dir; host.appendChild(t); }
+    var two = part === 'story' || part === 'texts', h = two ? D.nameNode(item.id, item.title || pn, part, 'h1') : D.el('h1', null, item.title || pn); if (!two) D.tagTitle(h, part); host.appendChild(h);
+    var te = two ? D.names(item.id, item.title).te : item.te && item.te !== item.title ? item.te : '';
+    if (te) { var t = D.el('div', 'te big', te); t.lang = D.lang.bcp; t.dir = D.lang.dir; host.appendChild(t); }
     return h;
   };
   D.topicLinks = function (host, item) { var gl = D.el('p', 'topiclinks'); host.appendChild(gl); D.script('data/grammar.js' + ver()).then(function () { var ps = []; (window.DESK_GRAMMAR || { groups: [] }).groups.forEach(function (g) { g.pages.forEach(function (p) { if ((p.lessons || []).indexOf(item.id) >= 0) ps.push(p); }); }); if (!ps.length) return; gl.appendChild(document.createTextNode('In the grammar book: ')); ps.slice(0, 3).forEach(function (p, i) { if (i) gl.appendChild(document.createTextNode(', ')); var a = D.el('a', null, p.title); a.href = '#/grammar/' + p.id; gl.appendChild(a); }); }, function () {}); };
@@ -461,10 +487,12 @@ window.Desk = (function () {
       || host.querySelector('[aria-invalid=true] button:not(:disabled),.opts:not(:has([aria-pressed=true])) button:not(:disabled)');
     if (!f) return false; f.scrollIntoView({ block: 'center' }); f.focus({ preventScroll: true }); return true;
   };
+  function stepName(s) { return s.part === 'story' || s.part === 'texts' ? D.names(s.id, s.title).main : s.title; }
+  D.stepName = stepName;
   D.footer = function (c, part, id, opts) {
     opts = opts || {}; var f = D.el('div', 'pagefoot'), ask = D.el('div', 'askbox'), nh = D.nextHash(c, part, id), nst = D.steps(c.id).filter(function (s) { return D.stepHash(c.id, s) === nh; })[0];
     ask.setAttribute('aria-live', 'polite');
-    function label() { if (nst) return 'Next: ' + nst.title; return D.unitDone(c.id) ? 'See what you can do now' : 'Back to the unit'; }
+    function label() { if (nst) return 'Next: ' + stepName(nst); return D.unitDone(c.id) ? 'See what you can do now' : 'Back to the unit'; }
     function leave() { D.go(nh); }
     function unitLine() {
       var l = D.lessonTally(c.id), te = D.steps(c.id).filter(function (s) { return s.part === 'test'; })[0], n = l.t - l.d, ts = te && D.stepState(c.id, te) === 'done';
@@ -475,8 +503,8 @@ window.Desk = (function () {
     function storyBtn(row) {
       if (part !== 'story') return; var x = D.storyNext(c.id, id); if (!x) { ask2.appendChild(D.el('p', 'muted', 'This is the last part of the story.')); return; }
       if (D.storyOpen(x)) { row.appendChild(D.btn('Next part of the story', 'btn', function () { D.go('#/ch/' + x.c.id + '/story/' + encodeURIComponent(x.e.id)); })); return; }
-      var p = D.el('p', 'muted'), a = D.el('a', null, x.e.title); a.href = '#/ch/' + x.c.id + '/story/' + encodeURIComponent(x.e.id);
-      p.appendChild(document.createTextNode('The next part of the story, ')); p.appendChild(D.tagTitle(a, 'story')); p.appendChild(document.createTextNode(x.c.id === c.id ? ', comes later in this unit.' : ', is in ' + (x.c.band === c.band ? '' : x.c.band + ' ') + D.unitName(x.c) + ', ' + x.c.title + '.')); ask2.appendChild(p);
+      var p = D.el('p', 'muted'), a = D.nameNode(x.e.id, x.e.title, 'story', 'a'); a.href = '#/ch/' + x.c.id + '/story/' + encodeURIComponent(x.e.id);
+      p.appendChild(document.createTextNode('The next part of the story, ')); p.appendChild(a); p.appendChild(document.createTextNode(x.c.id === c.id ? ', comes later in this unit.' : ', is in ' + D.dot((x.c.band === c.band ? '' : x.c.band + ' ') + D.unitName(x.c) + ', ' + x.c.title))); ask2.appendChild(p);
     }
     var ask2 = D.el('div');
     function finished() {
@@ -484,7 +512,7 @@ window.Desk = (function () {
       ok.appendChild(D.el('p', 'muted', unitLine()));
       var r2 = D.el('div', 'row'), done = D.unitDone(c.id);
       if (done && nst) { r2.appendChild(D.btn('See what you can do now', 'btn primary', function () { D.go('#/ch/' + c.id); })); r2.appendChild(D.btn(label(), 'btn', leave)); }
-      else { r2.appendChild(D.btn(part === 'story' && nst ? 'Next step of the unit: ' + nst.title : label(), 'btn primary', leave)); storyBtn(r2); if (nst) r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); }
+      else { r2.appendChild(D.btn(part === 'story' && nst ? 'Next step of the unit: ' + stepName(nst) : label(), 'btn primary', leave)); storyBtn(r2); if (nst) r2.appendChild(D.btn('See the unit', 'btn ghost', function () { D.go('#/ch/' + c.id); })); }
       ok.appendChild(r2); ok.appendChild(ask2); var ex = opts.extra ? opts.extra() : null; if (ex) ok.appendChild(ex);
       ask.appendChild(ok); main.hidden = true; ok.scrollIntoView({ block: 'nearest' }); r2.firstChild.focus({ preventScroll: true });
     }
@@ -523,7 +551,7 @@ window.Desk = (function () {
         D.PARTS.forEach(function (pt) {
           var its = steps.filter(function (x) { return x.part === pt[0]; }); if (!its.length) return; var open = p[2] === pt[0], nd = its.filter(function (x) { return D.stepState(c.id, x) === 'done'; }).length;
           var a = D.el('a', 'pt' + (open ? ' on' : '')); a.appendChild(D.el('span', null, D.partName(pt[0], c))); var sc = pt[0] === 'test' && D.gotOf(c.id, 'test', its[0].id); a.appendChild(D.el('span', 'cnt' + (nd === its.length ? ' all' : ''), sc ? sc[0] + ' of ' + sc[1] + ' right' : nd + ' of ' + its.length)); a.href = D.stepHash(c.id, its[0]); if (its.length > 1) { var nx = its.filter(function (x) { return D.stepState(c.id, x) !== 'done'; })[0]; if (nx) a.href = D.stepHash(c.id, nx); } box.appendChild(a);
-          if (open && its.length > 1) its.forEach(function (it, i) { var s = D.el('a', 'it ' + D.stepState(c.id, it) + (decodeURIComponent(p[3] || its[0].id) === it.id ? ' on' : '')); s.appendChild(D.el('span', 'no', String(i + 1))); s.appendChild(D.tagTitle(D.el('span', null, it.title), it.part)); s.href = D.stepHash(c.id, it); box.appendChild(s); });
+          if (open && its.length > 1) its.forEach(function (it, i) { var s = D.el('a', 'it ' + D.stepState(c.id, it) + (decodeURIComponent(p[3] || its[0].id) === it.id ? ' on' : '')); s.appendChild(D.el('span', 'no', String(i + 1))); s.appendChild(it.part === 'story' || it.part === 'texts' ? D.nameNode(it.id, it.title, it.part) : D.tagTitle(D.el('span', null, it.title), it.part)); s.href = D.stepHash(c.id, it); box.appendChild(s); });
         });
         railNode.appendChild(box);
       }
@@ -535,10 +563,13 @@ window.Desk = (function () {
   D.start = function () {
     host = document.getElementById('page'); host.tabIndex = -1; var skip = D.btn('Skip to the page', 'skip', function () { (host.querySelector('h1') || host).tabIndex = -1; (host.querySelector('h1') || host).focus(); }); document.body.insertBefore(skip, document.body.firstChild); var mid = D.el('div', 'mid'), top = D.el('header', 'topbar'); host.parentNode.insertBefore(mid, host); mid.appendChild(top); mid.appendChild(host); D.topNode = top; railNode = document.getElementById('rail'); dockNode = document.getElementById('dock');
     document.documentElement.dataset.theme = (D.get('set', {}).theme) || 'light'; document.documentElement.lang = 'en';
-    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { document.body.classList.toggle('nodock'); }); nb.title = 'Show or hide the side column'; top.appendChild(nb); D.tagStart();
+    if (D.dock.mount) D.dock.mount(dockNode); if (D.search && D.search.mount) D.search.mount(top); var nb = D.btn('Notes', 'btn small notesbtn', function () { if (D.dock.toggle) D.dock.toggle(nb); }); nb.title = 'Show or hide the notes and rules of this page'; top.appendChild(nb); if (D.dock.btn) D.dock.btn(nb); D.tagStart();
     if (D.visited) D.visited(); window.addEventListener('hashchange', route);
     document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (D.search) D.search.focus(); else if (D.dock.focus) D.dock.focus(); } });
     route();
+    /* the words and verbs of the language come after the first page: the grader needs them to know that an accent makes another word (a, à), the hints to know what is a word */
+    setTimeout(function () { phoneMap().then(revealed); }, 300);
+    if (D.lang.ready) setTimeout(function () { try { D.lang.ready().then(function () { D.isReady = true; }, noop); } catch (e) { /* the look-up says so */ } }, 700);
   };
   return D;
 })();

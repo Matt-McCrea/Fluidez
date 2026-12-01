@@ -45,6 +45,8 @@
     return hit;
   }
 
+  /* the first sentence, whole: never cut in the middle */
+  function firstLine(x) { var m = /^[\s\S]{20,}?[.!?](?=\s|$)/.exec(x); return m ? m[0] : x; }
   /* ---- contents ---- */
   function contents(host, missing) {
     host.appendChild(D.el('h1', null, 'Grammar'));
@@ -65,7 +67,7 @@
           var top = D.el('span', 'gtop'); top.appendChild(D.el('b', null, p.title));
           if (p.te) { top.appendChild(document.createTextNode(' ')); top.appendChild(tgt(p.te, 'tx te small muted')); }
           if (p.level) { top.appendChild(document.createTextNode(' ')); top.appendChild(D.el('span', 'tag', p.level)); }
-          a.appendChild(top); if (p.short) a.appendChild(D.el('span', 'gshort muted', p.short)); li.appendChild(a); ul.appendChild(li);
+          a.appendChild(top); if (p.short) a.appendChild(D.el('span', 'gshort muted', firstLine(p.short))); li.appendChild(a); ul.appendChild(li);
         });
         sec.appendChild(ul); body.appendChild(sec);
       });
@@ -97,8 +99,8 @@
   function page(host, p) {
     var back = D.el('a', 'small', 'All grammar'); back.href = '#/grammar'; host.appendChild(back);
     var h = D.el('h1', null, p.title);
-    if (p.te) { h.appendChild(document.createTextNode(' ')); h.appendChild(tgt(p.te, 'tx te small muted')); }
     if (p.level) { h.appendChild(document.createTextNode(' ')); h.appendChild(D.el('span', 'tag', p.level)); }
+    if (p.te) { h.appendChild(document.createTextNode(' ')); h.appendChild(tgt(p.te, 'tx te small muted')); }
     host.appendChild(h);
     if (p.short) { var box = D.el('div', 'panel gshortbox'); box.appendChild(D.el('p', null, p.short)); host.appendChild(box); }
     var rooms = (D.rooms || []).filter(function (r) { return (r.pages || []).indexOf(p.id) >= 0; });

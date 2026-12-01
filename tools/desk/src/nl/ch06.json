@@ -225,7 +225,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which one?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Het is half vijf. What time is that?",
@@ -248,24 +248,26 @@
        "why": "Voor = to."
       },
       {
-       "q": "___ acht uur is Samir in de keuken.",
+       "q": "When does she come?",
+       "x": "Zij komt om kwart over zeven.",
        "options": [
-        "Op",
-        "In",
-        "Om"
+        "7:15",
+        "6:45",
+        "7:30"
        ],
-       "answer": 2,
-       "why": "Om + time."
+       "answer": 0,
+       "why": "kwart over zeven = quarter past seven."
       },
       {
-       "q": "___ maandag werkt Clare niet.",
+       "q": "When is the market?",
+       "x": "De markt is op vrijdag, van acht tot half twee.",
        "options": [
-        "Om",
-        "Op",
-        "In"
+        "8:00 to 2:30",
+        "8:00 to 1:30",
+        "8:30 to 2:00"
        ],
        "answer": 1,
-       "why": "Op + day."
+       "why": "half twee = half past one."
       },
       {
        "q": "Het is half negen. What time is that?",
@@ -288,14 +290,15 @@
        "why": "Kwart = quarter."
       },
       {
-       "q": "___ avond is Samir thuis. (every)",
+       "q": "When is Samir at work?",
+       "x": "Samir werkt 's avonds.",
        "options": [
-        "Elk",
-        "Elke",
-        "Alle"
+        "in the morning",
+        "all day",
+        "in the evening"
        ],
-       "answer": 1,
-       "why": "De avond, so elke."
+       "answer": 2,
+       "why": "'s avonds = in the evening."
       }
      ]
     },
@@ -434,6 +437,30 @@
       {
        "x": "tien over tien",
        "en": "10:10"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "On which days do you work or study, and from what time to what time? When do you get home?",
+       "checks": [
+        {
+         "label": "A day",
+         "type": "regex",
+         "pattern": "(maan|dins|woens|donder|vrij|zater|zon)dag|elke dag",
+         "flags": "i"
+        },
+        {
+         "label": "A time",
+         "type": "regex",
+         "pattern": "\\b(om|van|tot)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik werk op maandag en dinsdag van negen tot vijf. Om half zes ben ik in de keuken."
       }
      ]
     }
@@ -662,7 +689,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I get up at seven.",
@@ -695,34 +722,37 @@
        "why": "Aan goes to the end."
       },
       {
-       "q": "Hoe laat ___ je op?",
+       "q": "When does she get up?",
+       "x": "Zij staat om zeven uur op, want het werk begint om acht uur.",
        "options": [
-        "staat",
-        "sta",
-        "staan"
-       ],
-       "answer": 1,
-       "why": "No t before je."
-      },
-      {
-       "q": "Samir ___ om zeven uur thuis.",
-       "options": [
-        "kom",
-        "komen",
-        "komt"
-       ],
-       "answer": 2,
-       "why": "Samir is he, so komt."
-      },
-      {
-       "q": "Clare ___ niet vroeg op.",
-       "options": [
-        "staat",
-        "sta",
-        "staan"
+        "at seven",
+        "at eight",
+        "not said"
        ],
        "answer": 0,
-       "why": "Clare is she, so staat."
+       "why": "opstaan = to get up."
+      },
+      {
+       "q": "What does Clare take along?",
+       "x": "Clare neemt de kaart mee, maar niet de sleutel.",
+       "options": [
+        "the card",
+        "the key",
+        "both"
+       ],
+       "answer": 0,
+       "why": "meenemen = to take along."
+      },
+      {
+       "q": "What happens at eight?",
+       "x": "Om acht uur belt hij zijn moeder op.",
+       "options": [
+        "He visits his mother.",
+        "He phones his mother.",
+        "His mother goes away."
+       ],
+       "answer": 1,
+       "why": "opbellen = to phone."
       },
       {
        "q": "The work begins at eight o'clock.",
@@ -937,6 +967,36 @@
         "keuken",
         "op"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "When do you get up, when do you go away and when do you come home?",
+       "checks": [
+        {
+         "label": "Get up",
+         "type": "regex",
+         "pattern": "\\bsta\\b[\\s\\S]*\\bop\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Go away or come home",
+         "type": "regex",
+         "pattern": "\\b(ga|kom)\\b[\\s\\S]*\\b(weg|thuis|naar)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A time",
+         "type": "regex",
+         "pattern": "\\bom\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik sta om zeven uur op. Om acht uur ga ik weg. Om vijf uur kom ik thuis."
       }
      ]
     }
@@ -1181,7 +1241,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "I go home tomorrow.",
@@ -1194,24 +1254,26 @@
        "why": "Time before place, verb second."
       },
       {
-       "q": "I always have breakfast at seven.",
+       "q": "How often does she eat cheese?",
+       "x": "Zij eet soms kaas, maar nooit vis.",
        "options": [
-        "Ik altijd ontbijt om zeven uur.",
-        "Ik ontbijt altijd om zeven uur.",
-        "Ik ontbijt om zeven uur altijd."
-       ],
-       "answer": 1,
-       "why": "Altijd goes after the verb and the subject."
-      },
-      {
-       "q": "First I wash.",
-       "options": [
-        "Eerst ik was me.",
-        "Ik eerst was me.",
-        "Eerst was ik me."
+        "never",
+        "always",
+        "sometimes"
        ],
        "answer": 2,
-       "why": "The verb comes second."
+       "why": "soms = sometimes."
+      },
+      {
+       "q": "What comes first?",
+       "x": "Ik neem eerst een douche, daarna ontbijt ik.",
+       "options": [
+        "the shower",
+        "breakfast",
+        "work"
+       ],
+       "answer": 0,
+       "why": "eerst = first; daarna = after that."
       },
       {
        "q": "Samir never eats vegetables.",
@@ -1234,14 +1296,15 @@
        "why": "Thuis = at home."
       },
       {
-       "q": "I go home at five.",
+       "q": "Where is he going now?",
+       "x": "Het is laat. Hij gaat naar huis.",
        "options": [
-        "Ik ga om vijf uur thuis.",
-        "Ik ga om vijf uur huis.",
-        "Ik ga om vijf uur naar huis."
+        "home",
+        "to work",
+        "to the market"
        ],
-       "answer": 2,
-       "why": "Naar huis = home, when you're going there."
+       "answer": 0,
+       "why": "naar huis = home."
       },
       {
        "q": "Jij ___ je aan.",
@@ -1452,6 +1515,30 @@
         "ik",
         "slapen"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe your evening in order. Say what you always and what you never do.",
+       "checks": [
+        {
+         "label": "In order",
+         "type": "regex",
+         "pattern": "\\b(eerst|dan|daarna)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "How often",
+         "type": "regex",
+         "pattern": "\\b(altijd|meestal|vaak|soms|nooit)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Eerst eet ik met mijn zus. Daarna neem ik een douche. Ik drink altijd thee en ik drink nooit koffie. Om elf uur ga ik slapen."
       }
      ]
     }
@@ -2324,14 +2411,14 @@
  ],
  "test": [
   {
-   "q": "Het is half vijf. What time is that?",
+   "q": "Het is half tien. What time is that?",
    "options": [
-    "4:30",
-    "5:30",
-    "4:15"
+    "9:30",
+    "10:30",
+    "9:15"
    ],
    "answer": 0,
-   "why": "Half vijf = half an hour before five.",
+   "why": "Half tien is half an hour before ten.",
    "kind": "choose",
    "lesson": "a1-06-l1"
   },
@@ -2357,35 +2444,35 @@
   },
   {
    "kind": "type",
-   "en": "It is ten past four.",
-   "x": "Het is tien over vier.",
+   "en": "It is five past seven.",
+   "x": "Het is vijf over zeven.",
    "lesson": "a1-06-l1"
   },
   {
    "kind": "choose",
-   "q": "Het is tien voor vijf. What time is that?",
+   "q": "Het is vijf voor drie. What time is that?",
    "options": [
-    "5:10",
-    "4:10",
-    "4:50"
+    "3:05",
+    "2:05",
+    "2:55"
    ],
    "answer": 2,
-   "why": "Voor means to.",
+   "why": "Voor counts back from the hour.",
    "lesson": "a1-06-l1"
   },
   {
    "kind": "type",
-   "en": "What time is it?",
-   "x": "Hoe laat is het?",
+   "en": "What time is it now?",
+   "x": "Hoe laat is het nu?",
    "lesson": "a1-06-l1"
   },
   {
    "kind": "choose",
-   "q": "I get up at seven.",
+   "q": "Samir gets up at eight.",
    "options": [
-    "Ik opsta om zeven uur.",
-    "Ik sta om zeven uur op.",
-    "Ik om zeven uur sta op."
+    "Samir opstaat om acht uur.",
+    "Samir staat om acht uur op.",
+    "Samir om acht uur staat op."
    ],
    "answer": 1,
    "why": "The verb is second, op goes last.",
@@ -2393,36 +2480,30 @@
   },
   {
    "kind": "gap",
-   "q": "Ik sta om zeven uur ___.",
+   "q": "Wij staan om negen uur ___.",
    "x": "op",
    "why": "Op goes to the end.",
    "lesson": "a1-06-l2",
-   "en": "I get up at seven."
+   "en": "We get up at nine."
   },
   {
-   "q": "Hoe laat komt u ___?",
+   "q": "Hoe laat komt je moeder ___?",
    "x": "thuis",
    "why": "Thuiskomen = to come home.",
-   "en": "What time do you come home?",
+   "en": "What time does your mother come home?",
    "kind": "gap",
    "lesson": "a1-06-l2"
   },
   {
    "kind": "type",
-   "en": "At eight o'clock she phones her mother.",
-   "x": "Om acht uur belt zij haar moeder op.",
+   "en": "At six o'clock he phones his sister.",
+   "x": "Om zes uur belt hij zijn zus op.",
    "alts": [
-    "Om acht uur belt ze haar moeder op.",
-    "Zij belt om acht uur haar moeder op.",
-    "Ze belt om acht uur haar moeder op.",
-    "Zij belt haar moeder om acht uur op.",
-    "Ze belt haar moeder om acht uur op.",
-    "Om acht uur belt ze haar moeder.",
-    "Om acht uur belt zij haar moeder.",
-    "Zij belt om acht uur haar moeder.",
-    "Ze belt om acht uur haar moeder.",
-    "Zij belt haar moeder om acht uur.",
-    "Ze belt haar moeder om acht uur."
+    "Hij belt om zes uur zijn zus op.",
+    "Hij belt zijn zus om zes uur op.",
+    "Om zes uur belt hij zijn zus.",
+    "Hij belt om zes uur zijn zus.",
+    "Hij belt zijn zus om zes uur."
    ],
    "why": "Op goes to the end.",
    "lesson": "a1-06-l2"
@@ -2454,11 +2535,11 @@
   },
   {
    "kind": "choose",
-   "q": "I go home tomorrow.",
+   "q": "I go to the market tomorrow.",
    "options": [
-    "Ik ga naar huis morgen.",
-    "Ik morgen ga naar huis.",
-    "Ik ga morgen naar huis."
+    "Ik ga naar de markt morgen.",
+    "Ik morgen ga naar de markt.",
+    "Ik ga morgen naar de markt."
    ],
    "answer": 2,
    "why": "Time before place, verb second.",
@@ -2474,10 +2555,10 @@
   },
   {
    "kind": "type",
-   "en": "I always have breakfast at seven.",
-   "x": "Ik ontbijt altijd om zeven uur.",
+   "en": "Samir always has breakfast at six.",
+   "x": "Samir ontbijt altijd om zes uur.",
    "alts": [
-    "Om zeven uur ontbijt ik altijd."
+    "Om zes uur ontbijt Samir altijd."
    ],
    "why": "Altijd goes after the verb and the subject.",
    "lesson": "a1-06-l3"
@@ -2496,27 +2577,27 @@
   },
   {
    "kind": "gap",
-   "q": "Eerst was ik ___.",
+   "q": "Om zeven uur was ik ___.",
    "x": "me",
    "why": "I wash myself: ik was me.",
    "lesson": "a1-06-l3",
    "alts": [
     "mij"
    ],
-   "en": "First I wash."
+   "en": "I wash at seven."
   },
   {
    "kind": "order",
-   "en": "Then I go to sleep.",
-   "x": "Dan ga ik slapen",
+   "en": "Then we go to sleep.",
+   "x": "Dan gaan wij slapen",
    "lesson": "a1-06-l3",
    "alts": [
-    "Ik ga dan slapen"
+    "Wij gaan dan slapen"
    ],
    "chips": [
     "dan",
-    "ga",
-    "ik",
+    "gaan",
+    "wij",
     "slapen"
    ]
   }

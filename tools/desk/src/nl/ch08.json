@@ -7,7 +7,8 @@
   "Say what someone is busy doing",
   "Compare people and things",
   "Say what you like doing and like best",
-  "Make plans and suggestions"
+  "Make plans and suggestions",
+  "Buy clothes and say what you are wearing"
  ],
  "lessons": [
   {
@@ -183,7 +184,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which sentence is right?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "\"I'm making a chair right now\": which one?",
@@ -197,26 +198,26 @@
        "why": "The object goes before aan het."
       },
       {
-       "q": "Samir is cooking.",
+       "q": "What is she doing?",
+       "x": "Zij zit in de keuken een boek te lezen.",
        "options": [
-        "Samir is koken aan het.",
-        "Samir is aan het koken.",
-        "Samir aan het kookt.",
-        "Samir is aan koken."
+        "cooking",
+        "reading",
+        "writing"
        ],
        "answer": 1,
-       "why": "Zijn, aan het, then the infinitive."
+       "why": "zit te lezen = is sitting reading."
       },
       {
-       "q": "I am cleaning the kitchen.",
+       "q": "What are they busy with?",
+       "x": "Wij zijn de werkplaats aan het schoonmaken.",
        "options": [
-        "Ik ben de keuken aan het maken schoon.",
-        "Ik ben de keuken aan het schoonmaak.",
-        "Ik ben de keuken aan het schoon maken.",
-        "Ik ben de keuken aan het schoonmaken."
+        "cleaning",
+        "painting",
+        "mending"
        ],
-       "answer": 3,
-       "why": "Schoonmaken stays together at the end."
+       "answer": 0,
+       "why": "schoonmaken = to clean."
       },
       {
        "q": "He is sitting reading.",
@@ -242,14 +243,15 @@
        "x": "Wat ben je aan het doen?"
       },
       {
-       "q": "\"The leg of the cupboard\": ___ van het kastje",
+       "q": "What is Joost mending?",
+       "x": "Joost is bezig met de poot van de tafel.",
        "options": [
-        "de poot",
-        "het been",
-        "het hout"
+        "the drawer of the table",
+        "a leg of the table",
+        "the colour of the table"
        ],
-       "answer": 0,
-       "why": "Furniture and animals have a poot."
+       "answer": 1,
+       "why": "de poot = the leg of a piece of furniture."
       }
      ]
     },
@@ -361,6 +363,30 @@
        "x": "doen",
        "en": "What are you doing?",
        "why": "Doen = to do."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What are you doing now? What is someone else in your home or your family doing?",
+       "checks": [
+        {
+         "label": "aan het, zitten te or bezig",
+         "type": "regex",
+         "pattern": "aan het|\\bte \\S+en\\b|bezig",
+         "flags": "i"
+        },
+        {
+         "label": "Someone else",
+         "type": "regex",
+         "pattern": "\\b(hij|zij|ze|mijn|onze|wij|we)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ben Nederlands aan het leren. Mijn zus zit in de kamer te lezen."
       }
      ]
     }
@@ -608,7 +634,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Het blauwe kastje is ___ dan het groene.",
@@ -622,27 +648,26 @@
        "why": "Mooi + er."
       },
       {
-       "q": "Joost is ___ dan Clare.",
+       "q": "Who is the tallest?",
+       "x": "Joost is groter dan Clare, maar Samir is het grootst.",
        "options": [
-        "grotter",
-        "groot er",
-        "groter",
-        "grooter"
-       ],
-       "answer": 2,
-       "why": "Groot, groter: oo becomes o."
-      },
-      {
-       "q": "Dit huis is ___ dan dat huis.",
-       "options": [
-        "duurer",
-        "duurder",
-        "meer duur",
-        "duurst"
+        "Joost",
+        "Samir",
+        "Clare"
        ],
        "answer": 1,
-       "why": "After r the ending is -der.",
-       "en": "This house is more expensive than that house."
+       "why": "het grootst = tallest."
+      },
+      {
+       "q": "Which house is dearer?",
+       "x": "Dit huis is goedkoper dan dat huis.",
+       "options": [
+        "this one",
+        "both the same",
+        "that one"
+       ],
+       "answer": 2,
+       "why": "goedkoper = cheaper."
       },
       {
        "q": "Dit is het ___ kastje.",
@@ -657,16 +682,15 @@
        "en": "This is the prettiest cupboard."
       },
       {
-       "q": "Ik drink ___ thee dan koffie.",
+       "q": "What does she like best?",
+       "x": "Zij drinkt graag koffie, maar het liefst drinkt ze thee.",
        "options": [
-        "beter",
-        "lief",
-        "liever",
-        "graag"
+        "tea",
+        "coffee",
+        "water"
        ],
-       "answer": 2,
-       "why": "Liever = rather.",
-       "en": "I would rather drink tea than coffee."
+       "answer": 0,
+       "why": "het liefst = most of all."
       },
       {
        "q": "Dit huis is net zo oud ___ dat huis.",
@@ -810,6 +834,30 @@
       {
        "x": "goedkoper",
        "en": "cheaper"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Compare two people or two things you know, and say what you like best.",
+       "checks": [
+        {
+         "label": "Compare",
+         "type": "regex",
+         "pattern": "\\S+er dan\\b|net zo|niet zo|\\bmeer\\b|minder",
+         "flags": "i"
+        },
+        {
+         "label": "Like best",
+         "type": "regex",
+         "pattern": "liefst|liever|graag|houd|hou ",
+         "flags": "i"
+        }
+       ],
+       "model": "Mijn broer is groter dan ik, maar ik ben ouder. Ik drink graag thee, maar het liefst drink ik koffie."
       }
      ]
     }
@@ -1017,7 +1065,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the best Dutch",
+     "title": "Read and pick",
      "items": [
       {
        "q": "You want to have coffee together. What do you say?",
@@ -1031,26 +1079,26 @@
        "why": "Zullen we = shall we."
       },
       {
-       "q": "You want to open the door for someone. What do you say?",
+       "q": "What does he offer?",
+       "x": "Zal ik de deur opendoen?",
        "options": [
-        "Zullen ik de deur opendoen?",
-        "Zal de deur ik opendoen?",
-        "Zal ik de deur opendoen?",
-        "Zal ik opendoen de deur?"
+        "to open the door",
+        "to close the door",
+        "to paint the door"
        ],
-       "answer": 2,
-       "why": "Zal ik = shall I, and the infinitive goes last."
+       "answer": 0,
+       "why": "opendoen = to open."
       },
       {
-       "q": "\"In two weeks\": which one?",
+       "q": "When is it?",
+       "x": "De afspraak is over twee weken.",
        "options": [
-        "voor twee weken",
-        "van twee weken",
-        "tot twee weken",
-        "over twee weken"
+        "in two weeks",
+        "two weeks ago",
+        "for two weeks"
        ],
-       "answer": 3,
-       "why": "Over twee weken = in two weeks."
+       "answer": 0,
+       "why": "over twee weken = in two weeks."
       },
       {
        "q": "\"In May\": which one?",
@@ -1075,15 +1123,15 @@
        "why": "Afgesproken = agreed."
       },
       {
-       "q": "\"I'm going to paint tomorrow\": which one?",
+       "q": "What is the answer?",
+       "x": "Zullen we zaterdag gaan? Liever zondag.",
        "options": [
-        "Ik ga schilderen morgen.",
-        "Ik schilderen ga morgen.",
-        "Ik ga morgen schilderen.",
-        "Ik ga morgen te schilderen."
+        "Saturday is fine",
+        "not this weekend",
+        "Sunday is better"
        ],
        "answer": 2,
-       "why": "The infinitive goes last, with no te."
+       "why": "liever = rather."
       }
      ]
     },
@@ -1272,6 +1320,585 @@
         "tot",
         "zaterdag"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Suggest something to a friend for the weekend: what, when and where you meet.",
+       "checks": [
+        {
+         "label": "A suggestion",
+         "type": "regex",
+         "pattern": "zullen we|zal ik|ga je mee|wil je",
+         "flags": "i"
+        },
+        {
+         "label": "When",
+         "type": "regex",
+         "pattern": "(maan|dins|woens|donder|vrij|zater|zon)dag|weekend|morgen|om \\S+ uur|om half|week",
+         "flags": "i"
+        }
+       ],
+       "model": "Zullen we zaterdag samen koken? Om zes uur bij mij? Ik zal je vrijdag opbellen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-08-l4",
+   "title": "Clothes and sizes",
+   "canDo": "Say what someone is wearing, and try on and buy clothes.",
+   "intro": "Say what people are wearing, and try on and buy clothes. Dragen is to wear; passen is both to fit and to try on.",
+   "words": [
+    {
+     "x": "de kleren",
+     "en": "clothes"
+    },
+    {
+     "x": "de broek",
+     "en": "(a pair of) trousers"
+    },
+    {
+     "x": "de trui",
+     "en": "jumper"
+    },
+    {
+     "x": "het overhemd",
+     "en": "shirt"
+    },
+    {
+     "x": "de jurk",
+     "en": "dress"
+    },
+    {
+     "x": "de rok",
+     "en": "skirt"
+    },
+    {
+     "x": "de jas",
+     "en": "coat"
+    },
+    {
+     "x": "de schoen, de schoenen",
+     "en": "shoe, shoes"
+    },
+    {
+     "x": "de sok, de sokken",
+     "en": "sock, socks"
+    },
+    {
+     "x": "dragen",
+     "en": "to wear"
+    },
+    {
+     "x": "aantrekken",
+     "en": "to put on"
+    },
+    {
+     "x": "passen",
+     "en": "to fit, to try on"
+    },
+    {
+     "x": "de maat",
+     "en": "size"
+    },
+    {
+     "x": "de paskamer",
+     "en": "fitting room"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "What people wear"
+    },
+    {
+     "t": "table",
+     "head": [
+      "de",
+      "het",
+      "more than one"
+     ],
+     "rows": [
+      [
+       "een blauwe broek (trousers)",
+       "een blauw overhemd (shirt)",
+       "blauwe schoenen (shoes)"
+      ],
+      [
+       "een oude jas (coat)",
+       "een oud shirt (T-shirt)",
+       "oude kleren (clothes)"
+      ],
+      [
+       "deze trui (this jumper)",
+       "dit overhemd (this shirt)",
+       "deze sokken (these socks)"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<b>dragen</b> is to wear: <i>ze draagt een jurk</i>. People also say <b>aanhebben</b>: <i>ze heeft een jurk aan</i>. To put on is <b>aantrekken</b>, which splits: <i>ik trek mijn jas aan</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Clare draagt een oude broek en een blauwe trui.",
+       "en": "Clare is wearing old trousers and a blue jumper."
+      },
+      {
+       "x": "Samir trekt zijn jas aan.",
+       "en": "Samir puts on his coat."
+      },
+      {
+       "x": "Zij heeft een rode jurk aan.",
+       "en": "She has a red dress on."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "In a shop"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Mag ik deze broek passen?</i>: May I try on these trousers?",
+      "<i>Waar zijn de paskamers?</i>: Where are the fitting rooms?",
+      "<i>Welke maat heeft u?</i>: What size are you?",
+      "<i>Ik heb maat 38</i>: I'm a size 38",
+      "<i>Heeft u deze trui in een andere maat?</i>: Do you have this jumper in another size?",
+      "<i>Deze jas past me niet</i>: This coat doesn't fit me",
+      "<i>Die jurk staat je goed</i>: That dress suits you",
+      "<i>Het is te groot, het is te klein</i>: It is too big, it is too small",
+      "<i>Ik kijk alleen even rond</i>: I'm just looking"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "I'll take it"
+    },
+    {
+     "t": "table",
+     "head": [
+      "The thing",
+      "I take it"
+     ],
+     "rows": [
+      [
+       "de trui",
+       "Ik neem hem."
+      ],
+      [
+       "het overhemd",
+       "Ik neem het."
+      ],
+      [
+       "de schoenen",
+       "Ik neem ze."
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Deze schoenen zijn te klein.",
+       "en": "These shoes are too small."
+      },
+      {
+       "x": "Ik vind die rok mooier dan deze.",
+       "en": "I think that skirt is nicer than this one."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> One pair of trousers is <i>een broek</i>, with a singular verb: <i>De broek is te groot.</i> <i>De kleren</i> is always plural."
+    }
+   ],
+   "rules": [
+    "I'm wearing: ik draag, ik heb ... aan",
+    "to put on: aantrekken, ik trek mijn jas aan",
+    "May I try it on?: Mag ik het passen?",
+    "it fits me, it suits me: het past me, het staat me",
+    "I'll take it, them: ik neem hem, het, ze"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "de broek",
+       "en": "trousers"
+      },
+      {
+       "x": "de trui",
+       "en": "jumper"
+      },
+      {
+       "x": "het overhemd",
+       "en": "shirt"
+      },
+      {
+       "x": "de jurk",
+       "en": "dress"
+      },
+      {
+       "x": "de rok",
+       "en": "skirt"
+      },
+      {
+       "x": "de jas",
+       "en": "coat"
+      },
+      {
+       "x": "de maat",
+       "en": "size"
+      },
+      {
+       "x": "de paskamer",
+       "en": "fitting room"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "What is blue?",
+       "x": "Clare draagt een blauwe trui en een donkere broek.",
+       "options": [
+        "the jumper",
+        "the trousers",
+        "the coat"
+       ],
+       "answer": 0,
+       "why": "de trui = jumper."
+      },
+      {
+       "q": "What is wrong?",
+       "x": "Deze schoenen zijn mooi, maar te klein.",
+       "options": [
+        "the price",
+        "the size",
+        "the colour"
+       ],
+       "answer": 1,
+       "why": "te klein = too small."
+      },
+      {
+       "q": "You would like to try on a coat. What do you say?",
+       "options": [
+        "Mag ik hier zitten?",
+        "Zal ik de jas maken?",
+        "Mag ik deze jas passen?"
+       ],
+       "answer": 2,
+       "why": "passen = to try on."
+      },
+      {
+       "q": "Is he buying the shirt?",
+       "x": "Het overhemd is mooi, maar ik neem het niet.",
+       "options": [
+        "No",
+        "Yes",
+        "Not said"
+       ],
+       "answer": 0,
+       "why": "ik neem het niet = I won't take it."
+      },
+      {
+       "q": "What should you do?",
+       "x": "Het is koud. Trek je jas aan.",
+       "options": [
+        "buy a coat",
+        "clean your coat",
+        "put on your coat"
+       ],
+       "answer": 2,
+       "why": "aantrekken = to put on."
+      },
+      {
+       "q": "You want the shoes. What do you say?",
+       "options": [
+        "Ik neem hem.",
+        "Ik neem het.",
+        "Ik neem ze."
+       ],
+       "answer": 2,
+       "why": "More than one: ze."
+      },
+      {
+       "q": "What costs more?",
+       "x": "De rok is goedkoper dan de jurk.",
+       "options": [
+        "the skirt",
+        "the dress",
+        "both the same"
+       ],
+       "answer": 1,
+       "why": "goedkoper = cheaper."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Deze broek ___ te groot.",
+       "x": "is",
+       "en": "These trousers are too big.",
+       "why": "een broek is singular."
+      },
+      {
+       "q": "Mag ik deze trui ___?",
+       "x": "passen",
+       "en": "May I try on this jumper?",
+       "why": "passen = to try on.",
+       "alts": [
+        "aantrekken",
+        "proberen"
+       ]
+      },
+      {
+       "q": "Welke ___ heeft u?",
+       "x": "maat",
+       "en": "What size are you?",
+       "why": "de maat = size."
+      },
+      {
+       "q": "De jas? Ik neem ___.",
+       "x": "hem",
+       "en": "The coat? I'll take it.",
+       "why": "de jas: hem.",
+       "alts": [
+        "'m"
+       ]
+      },
+      {
+       "q": "De sokken? Ik neem ___.",
+       "x": "ze",
+       "en": "The socks? I'll take them.",
+       "why": "More than one: ze."
+      },
+      {
+       "q": "Zij ___ een rode jurk. (dragen)",
+       "x": "draagt",
+       "en": "She is wearing a red dress.",
+       "why": "One vowel sound, long: draagt with aa."
+      },
+      {
+       "q": "Trek je schoenen ___.",
+       "x": "aan",
+       "en": "Put on your shoes.",
+       "why": "aantrekken splits."
+      },
+      {
+       "q": "Die jas ___ je goed.",
+       "x": "staat",
+       "en": "That coat suits you.",
+       "why": "het staat je goed = it suits you."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Type the Dutch",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'm wearing a blue jumper.",
+       "x": "Ik draag een blauwe trui.",
+       "why": "de trui: blauwe.",
+       "alts": [
+        "Ik heb een blauwe trui aan."
+       ]
+      },
+      {
+       "en": "May I try on these shoes?",
+       "x": "Mag ik deze schoenen passen?",
+       "why": "passen goes last.",
+       "alts": [
+        "Mag ik deze schoenen even passen?",
+        "Kan ik deze schoenen passen?",
+        "Kan ik deze schoenen even passen?",
+        "Mag ik deze schoenen aantrekken?",
+        "Mag ik deze schoenen proberen?"
+       ]
+      },
+      {
+       "en": "The trousers are too small.",
+       "x": "De broek is te klein.",
+       "why": "een broek is singular.",
+       "alts": [
+        "Deze broek is te klein."
+       ]
+      },
+      {
+       "en": "Do you have this dress in another size? (polite)",
+       "x": "Heeft u deze jurk in een andere maat?",
+       "why": "de jurk: deze.",
+       "alts": [
+        "Hebt u deze jurk in een andere maat?",
+        "Heeft u deze jurk ook in een andere maat?",
+        "Hebt u deze jurk ook in een andere maat?"
+       ]
+      },
+      {
+       "en": "That coat suits you. (to a friend)",
+       "x": "Die jas staat je goed.",
+       "why": "de jas: die.",
+       "alts": [
+        "Die jas staat jou goed.",
+        "Die jas staat je.",
+        "Die jas staat je mooi."
+       ]
+      },
+      {
+       "en": "I'll take it. (the shirt)",
+       "x": "Ik neem het.",
+       "why": "het overhemd: het."
+      },
+      {
+       "en": "Where are the fitting rooms?",
+       "x": "Waar zijn de paskamers?",
+       "why": "Plural: paskamers."
+      },
+      {
+       "en": "This skirt is cheaper than that skirt.",
+       "x": "Deze rok is goedkoper dan die rok.",
+       "why": "de rok: deze, die.",
+       "alts": [
+        "Deze rok is goedkoper dan die."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "She puts on her coat.",
+       "x": "Zij trekt haar jas aan.",
+       "chips": [
+        "zij",
+        "trekt",
+        "haar",
+        "jas",
+        "aan"
+       ]
+      },
+      {
+       "en": "I think these shoes are nice.",
+       "x": "Ik vind deze schoenen mooi.",
+       "chips": [
+        "ik",
+        "vind",
+        "deze",
+        "schoenen",
+        "mooi"
+       ],
+       "alts": [
+        "Deze schoenen vind ik mooi."
+       ]
+      },
+      {
+       "en": "This jumper does not fit me.",
+       "x": "Deze trui past me niet.",
+       "chips": [
+        "deze",
+        "trui",
+        "past",
+        "me",
+        "niet"
+       ]
+      },
+      {
+       "en": "Do you have this in a bigger size?",
+       "x": "Heeft u dit in een grotere maat?",
+       "chips": [
+        "heeft",
+        "u",
+        "dit",
+        "in",
+        "een",
+        "grotere",
+        "maat"
+       ]
+      },
+      {
+       "en": "Shall we buy clothes on Saturday?",
+       "x": "Zullen we zaterdag kleren kopen?",
+       "chips": [
+        "zullen",
+        "we",
+        "zaterdag",
+        "kleren",
+        "kopen"
+       ]
+      },
+      {
+       "en": "He always wears a dark shirt.",
+       "x": "Hij draagt altijd een donker overhemd.",
+       "chips": [
+        "hij",
+        "draagt",
+        "altijd",
+        "een",
+        "donker",
+        "overhemd"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "What are you wearing today? What do you like wearing best?",
+       "checks": [
+        {
+         "label": "What you are wearing",
+         "type": "regex",
+         "pattern": "draag|\\baan\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A piece of clothing",
+         "type": "regex",
+         "pattern": "broek|trui|overhemd|shirt|jurk|\\brok|\\bjas|schoen|sok|kleren|blouse|vest",
+         "flags": "i"
+        },
+        {
+         "label": "What you like best",
+         "type": "regex",
+         "pattern": "liefst|graag|liever|mooist|lekkerst",
+         "flags": "i"
+        }
+       ],
+       "model": "Vandaag draag ik een donkere broek en een groene trui. Het liefst draag ik oude kleren."
       }
      ]
     }
@@ -2116,10 +2743,10 @@
   },
   {
    "kind": "gap",
-   "q": "Dit is het ___ kastje.",
+   "q": "Dit is de ___ foto.",
    "x": "mooiste",
-   "en": "This is the prettiest cupboard.",
-   "why": "After het the superlative takes e.",
+   "en": "This is the prettiest photo.",
+   "why": "Before a noun the superlative takes e.",
    "lesson": "a1-08-l2"
   },
   {
@@ -2166,38 +2793,37 @@
   },
   {
    "kind": "type",
-   "en": "Shall we have coffee?",
-   "x": "Zullen we koffie drinken?",
+   "en": "Shall we have tea?",
+   "x": "Zullen we thee drinken?",
    "alts": [
-    "Zullen wij koffie drinken?"
+    "Zullen wij thee drinken?"
    ],
    "why": "Zullen we starts a suggestion.",
    "lesson": "a1-08-l3"
   },
   {
-   "q": "___ ik de deur opendoen?",
+   "q": "___ ik het raam opendoen?",
    "x": "Zal",
-   "en": "Shall I open the door?",
+   "en": "Shall I open the window?",
    "why": "Zal ik = shall I.",
    "kind": "gap",
    "lesson": "a1-08-l3"
   },
   {
    "kind": "order",
-   "en": "We are going to cook next week.",
-   "x": "Wij gaan volgende week koken.",
+   "en": "They are going to paint the door tomorrow.",
+   "x": "Zij gaan morgen de deur schilderen.",
    "lesson": "a1-08-l3",
    "alts": [
-    "Volgende week gaan wij koken.",
-    "We gaan volgende week koken.",
-    "Volgende week gaan we koken."
+    "Morgen gaan zij de deur schilderen."
    ],
    "chips": [
-    "wij",
+    "zij",
     "gaan",
-    "volgende",
-    "week",
-    "koken"
+    "morgen",
+    "de",
+    "deur",
+    "schilderen"
    ]
   },
   {
@@ -2225,9 +2851,9 @@
    "lesson": "a1-08-l3"
   },
   {
-   "q": "Ik ben ___ met de poot.",
+   "q": "Zij is ___ met een brief.",
    "x": "bezig",
-   "en": "I am busy with the leg.",
+   "en": "She is busy with a letter.",
    "why": "Bezig = busy.",
    "alts": [
     "druk"
@@ -2259,6 +2885,53 @@
    ],
    "why": "Graag follows the verb.",
    "lesson": "a1-08-l2"
+  },
+  {
+   "kind": "choose",
+   "q": "You want the blue shirt. What do you say?",
+   "options": [
+    "Ik neem hem.",
+    "Ik neem het.",
+    "Ik neem ze."
+   ],
+   "answer": 1,
+   "why": "het overhemd: het.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Ik ___ mijn schoenen aan. (aantrekken)",
+   "en": "I put on my shoes.",
+   "x": "trek",
+   "why": "aantrekken splits: ik trek ... aan.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "type",
+   "en": "May I try on this coat?",
+   "x": "Mag ik deze jas passen?",
+   "alts": [
+    "Mag ik deze jas even passen?",
+    "Kan ik deze jas passen?",
+    "Kan ik deze jas even passen?",
+    "Mag ik deze jas aantrekken?",
+    "Mag ik deze jas proberen?"
+   ],
+   "why": "de jas: deze; passen goes last.",
+   "lesson": "a1-08-l4"
+  },
+  {
+   "kind": "choose",
+   "q": "What is too big?",
+   "x": "De trui past me goed, maar de broek is te groot.",
+   "options": [
+    "the trousers",
+    "the jumper",
+    "both"
+   ],
+   "answer": 0,
+   "why": "de broek = trousers.",
+   "lesson": "a1-08-l4"
   }
  ],
  "id": "a1-08"

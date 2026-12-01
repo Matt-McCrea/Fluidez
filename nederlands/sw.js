@@ -10,7 +10,7 @@
  *
  * ASSETS must mirror every <script>/<link> in index.html plus the data files.
  * ========================================================================== */
-var CACHE_VERSION = 'v6117213b';
+var CACHE_VERSION = 'v93781561';
 var CACHE_NAME = 'vlot-' + CACHE_VERSION;
 
 var ASSETS = [

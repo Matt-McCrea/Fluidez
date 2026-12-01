@@ -38,7 +38,8 @@
  *
  * ---- when a right answer counts (no FSRS: Juegos) ----
  * Only a right answer that has been waited for moves a card up: a second right on the
- * same day, or one before half the interval has passed, leaves box and due alone. A miss
+ * same day, or one before half the interval has passed, leaves box and due alone; a late
+ * one earns every box its wait was long enough for. A miss
  * costs three boxes (the memory is weak, not gone) and the card is due tomorrow; more
  * misses on the same day cost nothing more. A timeout or "I don't know" (unsure) is due
  * tomorrow too and is never counted as a lapse. With the bundle, FSRS decides all this.
@@ -319,6 +320,7 @@ window.SRS = (function () {
         it.due = Math.max(it.due, td + 1);
       } else {
         it.box = Math.min(it.box + 1, INTERVALS.length - 1);
+        if (it.reps > 1 && it.last != null) while (it.box < INTERVALS.length - 1 && INTERVALS[it.box + 1] <= td - it.last) it.box++;   // late: the wait that happened counts
         it.due = td + Math.max(1, INTERVALS[it.box]);
       }
     }

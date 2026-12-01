@@ -226,7 +226,7 @@ window.RUAbc = (function () {
     if (!L) return null;
     var wrong = ctx.others(L, 3);
     if (!wrong) return null;
-    return base({ rule: 'hand', rules: ['hand'], L: L, ids: [L.id], key: 'qh' + L.id, ask: 'Handwriting: which letter is it?', show: { k: 'letter', t: L.ch, cls: 'hand' }, options: window.ABC.shuffle([L].concat(wrong), ctx.rng).map(function (l) { return { v: l.id, t: l.ch, nat: true, big: true }; }), answer: L.id, say: L.nm, grid: true });
+    return base({ rule: 'hand', rules: ['hand'], L: L, ids: [L.id], key: 'qh' + L.id, noMiss: true, ask: 'Handwriting: which letter is it?', show: { k: 'letter', t: L.ch, cls: 'hand' }, options: window.ABC.shuffle([L].concat(wrong), ctx.rng).map(function (l) { return { v: l.id, t: l.ch, nat: true, big: true }; }), answer: L.id, say: L.nm, grid: true });
   }
   var RULEITEM = {
     evow: evow, stress: tapStress, weako: function (c) { return weak(c, 'о'); }, weake: function (c) { return weak(c, 'е'); }, ends: ending, short: shortI, hand: handItem, husk: husk, yvow: yvow,
@@ -331,7 +331,7 @@ window.RUAbc = (function () {
     passLesson: function (n) { var B = window.RUBukvy; if (B && B.passByGames) B.passByGames(n); },
     unlocked: function () { return !!window.RUBukvy && window.RUBukvy.unlocked(); },
     openMain: function () { if (window.RUBukvy) window.RUBukvy.openAll(); },
-    nav: { push: function () {}, at: function () {}, sub: function () {}, back: function () {}, leave: function () {}, round: function () {}, games: function () {}, course: function () {} },
+    nav: { push: function () {}, at: function () {}, sub: function () {}, back: function () {}, leave: function () {}, round: function () {}, games: function () {}, course: function () {}, exam: null },
     games: [
       { key: 'sounds', en: 'Sounds', native: 'Зву́ки', hue: '#1f45b5', line: 'Which sound, which letter', art: [{ t: 'ж' }, { t: 'zh', nat: false }] },
       { key: 'listen', en: 'Listen', native: 'Слу́шать', hue: '#0a6f78', line: 'Hear it, pick it', hear: true, art: [{ t: '🔊', nat: false, cls: 'emo' }, { t: 'д' }] },

@@ -262,7 +262,7 @@ h3 { margin:26px 0 8px; font-size:.95rem; color:var(--muted); text-transform:upp
   background: var(--bad-bg); border-left: 3px solid var(--bad);
 }
 .g-shell[data-state="near"] .g-correct { background: var(--panel-2); border-left-color: var(--warn); }
-.g-shell[data-state="good"] .g-correct.is-right { background: var(--panel-2); border-left-color: var(--good, #1f9d78); }
+
 .g-fb-label {
   font-size: .68rem; text-transform: uppercase; letter-spacing: .09em; font-weight: 750;
   color: var(--bad); flex: none;

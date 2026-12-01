@@ -190,18 +190,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which order is right?",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "\"Take the bridge\" (to a friend): which one?",
+       "q": "Which way do you go at the church?",
+       "x": "Ga rechtdoor tot de kerk en ga daar linksaf.",
        "options": [
-        "Neem de brug.",
-        "Neemt de brug.",
-        "Nemen de brug.",
-        "Neemt je de brug."
+        "right",
+        "left",
+        "straight on"
        ],
-       "answer": 0,
-       "why": "To a friend, the stem: neem."
+       "answer": 1,
+       "why": "linksaf = turn left."
       },
       {
        "q": "\"Go straight on\" (to a stranger): which one?",
@@ -237,26 +237,26 @@
        "why": "Oversteken splits, and over goes last."
       },
       {
-       "q": "\"The third street\": which one?",
+       "q": "Which street is it?",
+       "x": "Neem niet de eerste, maar de tweede straat rechts.",
        "options": [
-        "de drie straat",
-        "de derde straten",
-        "de derde straat",
-        "het derde straat"
-       ],
-       "answer": 2,
-       "why": "De straat, so de derde straat."
-      },
-      {
-       "q": "\"Just go straight on\": which one?",
-       "options": [
-        "Ga ook rechtdoor.",
-        "Ga maar rechtdoor.",
-        "Ga ja rechtdoor.",
-        "Ga erg rechtdoor."
+        "the first on the right",
+        "the second on the right",
+        "the second on the left"
        ],
        "answer": 1,
-       "why": "Maar makes it friendlier."
+       "why": "de tweede straat rechts = the second street on the right."
+      },
+      {
+       "q": "Is the station near?",
+       "x": "Het station is niet ver. Loop maar rechtdoor.",
+       "options": [
+        "No",
+        "Yes",
+        "Not said"
+       ],
+       "answer": 1,
+       "why": "niet ver = not far."
       }
      ]
     },
@@ -375,6 +375,36 @@
        "x": "ver",
        "en": "The station is not far.",
        "why": "Ver = far."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Tell a friend how to get from a station or a bus stop to your home.",
+       "checks": [
+        {
+         "label": "A direction",
+         "type": "regex",
+         "pattern": "rechtdoor|links|rechts|linksaf|rechtsaf|steek",
+         "flags": "i"
+        },
+        {
+         "label": "A command",
+         "type": "regex",
+         "pattern": "\\b(ga|neem|loop|steek|kijk)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A place on the way",
+         "type": "regex",
+         "pattern": "brug|hoek|plein|kerk|station|rivier|straat|huis|school",
+         "flags": "i"
+        }
+       ],
+       "model": "Ga rechtdoor tot de brug. Steek de brug over. Neem dan de tweede straat links. Mijn huis is bij de kerk."
       }
      ]
     }
@@ -620,19 +650,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "Ik kan niet ___.",
+       "q": "What is the problem?",
+       "x": "Ik moet vroeg opstaan, maar ik kan niet slapen.",
        "options": [
-        "slapen",
-        "te slapen",
-        "slaap",
-        "slaapt"
+        "He can't get up.",
+        "He doesn't have to work.",
+        "He can't sleep."
        ],
-       "answer": 0,
-       "why": "After kan the infinitive has no te.",
-       "en": "I cannot sleep."
+       "answer": 2,
+       "why": "ik kan niet slapen = I can't sleep."
       },
       {
        "q": "Which sentence is right?",
@@ -657,28 +686,26 @@
        "why": "Ik hoef niet + te + infinitive."
       },
       {
-       "q": "___ ik hier zitten?",
+       "q": "What does she ask?",
+       "x": "Mag ik hier zitten?",
        "options": [
-        "Mag",
-        "Mogen",
-        "Moet",
-        "Wil"
+        "May I sit here?",
+        "Must I sit here?",
+        "Do you want to sit here?"
        ],
        "answer": 0,
-       "why": "Mag ik = may I.",
-       "en": "May I sit here?"
+       "why": "mag ik = may I."
       },
       {
-       "q": "Waar moet ik ___?",
+       "q": "What is true?",
+       "x": "Je hoeft niet te wachten.",
        "options": [
-        "oversteken",
-        "uitstappen",
-        "overstappen",
-        "instappen"
+        "You mustn't wait.",
+        "You can't wait.",
+        "You don't need to wait."
        ],
        "answer": 2,
-       "why": "Overstappen = to change trains.",
-       "en": "Where do I have to change trains?"
+       "why": "niet hoeven te = not to need to."
       },
       {
        "q": "Which sentence is right?",
@@ -811,6 +838,9 @@
         "hier",
         "niet",
         "wachten"
+       ],
+       "alts": [
+        "Hier mag je niet wachten."
        ]
       },
       {
@@ -836,6 +866,36 @@
         "ik",
         "overstappen"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write something you have to do this week, something you want to do and something you cannot do.",
+       "checks": [
+        {
+         "label": "Have to",
+         "type": "regex",
+         "pattern": "\\bmoet(en)?\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Want to",
+         "type": "regex",
+         "pattern": "\\bwil(len)?\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Cannot or need not",
+         "type": "regex",
+         "pattern": "\\b(kan|kunnen|hoef|mag)\\b[\\s\\S]*\\b(niet|geen)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik moet morgen vroeg opstaan. Ik wil een kaartje kopen. Ik kan vandaag niet komen."
       }
      ]
     }
@@ -1082,7 +1142,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which word?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Waar is de sleutel? Ik zie ___ niet.",
@@ -1107,38 +1167,37 @@
        "why": "Het kastje, so het."
       },
       {
-       "q": "Waar zijn de kaartjes? Ik heb ___ niet.",
+       "q": "What does he have?",
+       "x": "Waar zijn de kaartjes? Ik heb ze niet, ik heb de sleutels.",
        "options": [
-        "hem",
-        "het",
-        "haar",
-        "ze"
-       ],
-       "answer": 3,
-       "why": "A plural, so ze."
-      },
-      {
-       "q": "Ik ___ Zutphen niet.",
-       "options": [
-        "weet",
-        "ken",
-        "kent",
-        "weten"
+        "the tickets",
+        "the keys",
+        "both"
        ],
        "answer": 1,
-       "why": "For a place, kennen.",
-       "en": "I do not know Zutphen."
+       "why": "ze = them, the tickets."
       },
       {
-       "q": "Hoe ga je naar het werk? ___ de bus.",
+       "q": "Does she know Zutphen?",
+       "x": "Ken je Zutphen? Nee, maar ik ken Zwolle goed.",
        "options": [
-        "Met",
-        "Op",
-        "In",
-        "Te"
+        "Yes",
+        "A little",
+        "No"
        ],
-       "answer": 0,
-       "why": "Met de bus = by bus."
+       "answer": 2,
+       "why": "kennen = to know (a place)."
+      },
+      {
+       "q": "How does she go to work?",
+       "x": "Zij gaat met de trein en daarna lopend naar het werk.",
+       "options": [
+        "by bike and train",
+        "by train and on foot",
+        "by bus and on foot"
+       ],
+       "answer": 1,
+       "why": "lopend = on foot."
       },
       {
        "q": "Dit is Hanneke, mijn zus. Ik ken ___ goed.",
@@ -1259,6 +1318,30 @@
        "alts": [
         "vanaf"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "How do you go to work, to school or to town? Write about someone you know there, with hem, haar or ze.",
+       "checks": [
+        {
+         "label": "How you go",
+         "type": "regex",
+         "pattern": "met de (trein|bus|fiets|auto|tram)|lopend|te voet|loop",
+         "flags": "i"
+        },
+        {
+         "label": "hem, haar, het or ze",
+         "type": "regex",
+         "pattern": "\\b(hem|haar|het|ze|hen)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ik ga met de bus naar het werk. Mijn collega heet Anna. Ik ken haar goed en ik zie haar elke dag."
       }
      ]
     }
@@ -2151,27 +2234,23 @@
   },
   {
    "kind": "order",
-   "en": "I have to get up early tomorrow.",
-   "x": "Ik moet morgen vroeg opstaan.",
+   "en": "We have to work late tomorrow.",
+   "x": "Wij moeten morgen laat werken.",
    "lesson": "a1-07-l2",
    "alts": [
-    "Morgen moet ik vroeg opstaan."
+    "Morgen moeten wij laat werken."
    ],
    "chips": [
-    "ik",
-    "moet",
+    "wij",
+    "moeten",
     "morgen",
-    "vroeg",
-    "opstaan"
+    "laat",
+    "werken"
    ]
   },
   {
-   "en": "You don't have to wait.",
-   "x": "Je hoeft niet te wachten.",
-   "alts": [
-    "Jij hoeft niet te wachten.",
-    "U hoeft niet te wachten."
-   ],
+   "en": "I don't have to cook.",
+   "x": "Ik hoef niet te koken.",
    "why": "Hoeven takes te.",
    "kind": "type",
    "lesson": "a1-07-l2"
@@ -2180,20 +2259,20 @@
    "kind": "choose",
    "q": "Which sentence is right?",
    "options": [
-    "Ik wil je opbellen.",
-    "Ik wil je op bellen.",
-    "Ik wil opje bellen.",
-    "Ik wil bellen je op."
+    "Ik moet hier overstappen.",
+    "Ik moet hier over stappen.",
+    "Ik moet overhier stappen.",
+    "Ik moet stappen hier over."
    ],
    "answer": 0,
-   "why": "A split verb stays whole after a modal.",
+   "why": "After moet the infinitive stays one word, at the end.",
    "lesson": "a1-07-l2"
   },
   {
    "kind": "gap",
-   "q": "Waar moet ik ___?",
+   "q": "Wij moeten hier ___.",
    "x": "uitstappen",
-   "en": "Where do I have to get off?",
+   "en": "We have to get off here.",
    "why": "Uitstappen is the infinitive at the end.",
    "lesson": "a1-07-l2"
   },

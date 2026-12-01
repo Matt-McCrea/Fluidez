@@ -296,6 +296,14 @@ window.RUSpeak = (function () {
     return Array.isArray(f) ? f : [];
   }
 
+  /* The Latin letters of the sound lines, explained. */
+  var HOW = [['á é í ó ú', 'the stressed vowel: say it longer'], ['y', 'after a consonant at the end of a word: ы, ee with the tongue pulled back. Before a vowel: as in yes'], ['ʹ', 'the consonant before it is soft'], ['kh', 'as in Scottish loch'], ['zh', 'as in measure'], ['ts, ch, sh', 'as in cats, cheese, she'], ['r', 'rolled with the tip of the tongue']];
+  function howBox() {
+    var d = el('details', 'sp-how');
+    d.appendChild(el('summary', null, 'How to read the Latin letters'));
+    HOW.forEach(function (x) { var r = el('div', 'sp-how-r'); r.appendChild(el('b', null, x[0])); r.appendChild(el('span', null, x[1])); d.appendChild(r); });
+    return d;
+  }
   function packCard(n) {
     var pack = packN(n);
     if (!pack) { leave(); return; }
@@ -317,7 +325,9 @@ window.RUSpeak = (function () {
       cards.appendChild(c);
     });
     w.appendChild(el('div', 'arc-group', 'The phrases'));
+    w.appendChild(howBox());
     w.appendChild(cards);
+    if (!packDone(n)) w.appendChild(button('arc-wtbtn', 'I know these phrases: mark the pack as passed', function () { load().passed[n] = true; save(); nav.back(); }));
     var go = el('button', 'arc-mode on hr-start');
     go.type = 'button';
     go.appendChild(el('b', null, 'Start'));
@@ -368,7 +378,7 @@ window.RUSpeak = (function () {
 
   return {
     init: init, nav: function () { return nav; }, mode: mode, setMode: setMode, modeToggle: modeToggle, nextPack: nextPack, focus: focus, packs: packs, packOpen: packOpen, packDone: packDone, section: section, home: home, packCard: packCard,
-    startRound: startRound, packItems: packItems, trOf: trOf, textOf: textOf,
+    roman: roman, startRound: startRound, packItems: packItems, trOf: trOf, textOf: textOf,
     clip: clip, state: load, last: function () { return lastItem; }, ROUND: ROUND, PASS_FRAC: PASS_FRAC, NAME: NAME, HUE: HUE, _reset: _reset
   };
 })();

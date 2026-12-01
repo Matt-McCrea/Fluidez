@@ -115,6 +115,22 @@ const RULES = {
   'g:causal-advanced': 'Por plus an infinitive gives the cause; para plus an infinitive gives the purpose.',
   'p:para-inf': 'Para gives the goal, the receiver or the deadline.'
 };
+/* ser, estar, hay, tener: the reason follows the verb of the ANSWER, not the side the contrast item was filed under */
+const formsOf = inf => { const v = E.verbByInf(inf), o = new Set(); E.TENSES.forEach(t => { try { (E.conjugate(v, t.key) || []).forEach(f => o.add(String(f).toLowerCase())); } catch (e) { /* none */ } }); return o; };
+const SER = formsOf('ser'), ESTAR = formsOf('estar');
+const BY_ANSWER = {
+  lugar: { ser: 'An event takes ser with its place; a person or a thing takes estar.', estar: 'A person or a thing is in a place: estar. An event takes ser.' },
+  adj: { ser: 'Ser says what someone or something is like in general.', estar: 'Estar says how someone or something is right now.' },
+  participio: { ser: 'Ser plus a participle tells the action that was done.', estar: 'Estar plus a participle tells the state that results.' },
+  hay: { hay: 'Hay says that something exists or is around.', estar: 'Está says where a thing you already know is.' }
+};
+function ruleOfAnswer(a, tag) {
+  const R = BY_ANSWER[tag], ws = String(a).toLowerCase().split(/\s+/);
+  if (!R) return '';
+  const k = ws.indexOf('hay') !== -1 ? 'hay' : ws.some(x => ESTAR.has(x)) ? 'estar' : ws.some(x => SER.has(x)) ? 'ser' : '';
+  if (k === 'ser' && tag === 'adj' && /^(soy|es|somos|son)$/.test(ws[0]) === false) return R.ser || '';
+  return R[k] || '';
+}
 const dash = s => /[–—]|\s-\s/.test(s);
 const words = s => String(s).replace(/___/g, 'x').trim().split(/\s+/).filter(Boolean).length;
 const norm = s => String(s).toLowerCase().replace(/[.,;:!?¿¡"“”()]/g, '').trim();
@@ -195,7 +211,7 @@ function fromContrasts(tile, rejected) {
     let w = String(it.why || '').trim();
     if (BOTH_RE.test(w)) { rejected.push(`${it.id}: both options right`); return; }
     w = w.replace(/^Almost\.\s*/i, '');
-    if (/^The English says/i.test(w)) w = RULES[it.side] || '';
+    if (/^The English says/i.test(w)) w = (tile === 'serestar' && ruleOfAnswer(a, xs[k])) || RULES[it.side] || '';
     if (!w) { rejected.push(`${it.id}: boilerplate why and no rule for side ${it.side}`); return; }
     let t = xs[k];
     if (t === null) t = pasadosTag(a);

@@ -278,7 +278,7 @@
     },
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "a window",
@@ -311,14 +311,15 @@
        "why": "They are, before a noun = ce sont."
       },
       {
-       "q": "a shop",
+       "q": "What is in the house?",
+       "x": "Il y a des clés dans la maison.",
        "options": [
-        "un magasin",
-        "une magasin",
-        "le magasin"
+        "one key",
+        "a clock",
+        "some keys"
        ],
-       "answer": 0,
-       "why": "Magasin is masculine, and a is un."
+       "answer": 2,
+       "why": "des = some, more than one."
       },
       {
        "q": "There is a door in the house.",
@@ -331,14 +332,15 @@
        "why": "Porte is feminine and il y a never changes."
       },
       {
-       "q": "the courtyard",
+       "q": "What does this mean?",
+       "x": "C'est l'horloge.",
        "options": [
-        "le cour",
-        "les cour",
-        "la cour"
+        "It is the clock.",
+        "It is a clock.",
+        "They are the clocks."
        ],
-       "answer": 2,
-       "why": "Cour is feminine, so la."
+       "answer": 0,
+       "why": "l' = the."
       },
       {
        "q": "What is it?",
@@ -351,17 +353,17 @@
        "why": "Qu'est-ce que c'est ? = What is it?"
       },
       {
-       "q": "the floors",
+       "q": "What is it?",
+       "x": "Qu'est-ce que c'est ? C'est une cour.",
        "options": [
-        "le étages",
-        "les étages",
-        "la étages"
+        "a bedroom",
+        "a street",
+        "a courtyard"
        ],
-       "answer": 1,
-       "why": "Plural the = les."
+       "answer": 2,
+       "why": "une cour = a courtyard."
       }
-     ],
-     "help": "Pick the correct form."
+     ]
     },
     {
      "kind": "type",
@@ -482,6 +484,36 @@
         "une",
         "porte"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three things there are in your home, and one thing there is in your street.",
+       "checks": [
+        {
+         "label": "There is",
+         "type": "regex",
+         "pattern": "il y a",
+         "flags": "i"
+        },
+        {
+         "label": "a or some",
+         "type": "regex",
+         "pattern": "\\b(un|une|des|deux|trois)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Say where",
+         "type": "regex",
+         "pattern": "\\bdans\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Dans la maison, il y a une table, des fenêtres et une horloge. Dans la rue, il y a un magasin."
       }
      ]
     }
@@ -689,7 +721,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Same nasal vowel",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Same nasal sound as « dans » (an, en):",
@@ -732,14 +764,15 @@
        "why": "Maison and bonjour both have the on sound."
       },
       {
-       "q": "Same nasal sound as « chambre » (an):",
+       "q": "Who is tall?",
+       "x": "Les enfants sont grands.",
        "options": [
-        "grand",
-        "bonne",
-        "trois"
+        "the children",
+        "the friends",
+        "the neighbours"
        ],
        "answer": 0,
-       "why": "Chambre and grand share the an sound."
+       "why": "les enfants = the children."
       },
       {
        "q": "In which word do you hear the n?",
@@ -761,15 +794,14 @@
        "answer": 2,
        "why": "In grande the n comes before d, so the vowel is nasal."
       }
-     ],
-     "help": "Pick the word with the same nasal vowel as the first word."
+     ]
     },
     {
      "kind": "choose",
-     "title": "Is there liaison?",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "les étages",
+       "q": "Do you link the words in « les étages »?",
        "options": [
         "no link",
         "yes, link them"
@@ -778,7 +810,7 @@
        "why": "Étages begins with a vowel: liaison."
       },
       {
-       "q": "et un ami (between et and un)",
+       "q": "Do you link the words in « et un ami »? (between et and un)",
        "options": [
         "no link",
         "yes, link them"
@@ -787,7 +819,7 @@
        "why": "No liaison after et."
       },
       {
-       "q": "vous êtes",
+       "q": "Do you link the words in « vous êtes »?",
        "options": [
         "no link",
         "yes, link them"
@@ -796,7 +828,7 @@
        "why": "Êtes begins with a vowel: liaison."
       },
       {
-       "q": "des amis",
+       "q": "Do you link the words in « des amis »?",
        "options": [
         "yes, link them",
         "no link"
@@ -805,16 +837,18 @@
        "why": "Amis begins with a vowel: liaison."
       },
       {
-       "q": "les portes",
+       "q": "Where is the neighbour?",
+       "x": "Un voisin est dans l'escalier.",
        "options": [
-        "yes, link them",
-        "no link"
+        "on the stairs",
+        "in the office",
+        "in the courtyard"
        ],
-       "answer": 1,
-       "why": "Portes begins with a consonant: no liaison."
+       "answer": 0,
+       "why": "l'escalier = the staircase."
       },
       {
-       "q": "un ami",
+       "q": "Do you link the words in « un ami »?",
        "options": [
         "yes, link them",
         "no link"
@@ -823,40 +857,45 @@
        "why": "Ami begins with a vowel: liaison."
       },
       {
-       "q": "un bureau",
+       "q": "How many friends are here?",
+       "x": "Des amis sont ici.",
        "options": [
-        "yes, link them",
-        "no link"
+        "one",
+        "more than one",
+        "none"
        ],
        "answer": 1,
-       "why": "Bureau begins with a consonant: no liaison."
+       "why": "des amis = some friends."
       }
-     ],
-     "help": "Choose yes if the last letter of the first word is said in this phrase."
+     ]
     },
     {
      "kind": "gap",
      "title": "Complete the word or the form",
      "items": [
       {
-       "q": "Un ois___ (a bird)",
+       "q": "Un ois___",
        "x": "eau",
-       "why": "The oh sound here is written eau."
+       "why": "The oh sound here is written eau.",
+       "en": "a bird"
       },
       {
-       "q": "Un bur___ (a desk)",
+       "q": "Un bur___",
        "x": "eau",
-       "why": "Bureau ends in eau."
+       "why": "Bureau ends in eau.",
+       "en": "a desk"
       },
       {
-       "q": "Un voisin, une ___ (neighbour)",
+       "q": "Un voisin, une ___",
        "x": "voisine",
-       "why": "Feminine: voisine, and you hear the n."
+       "why": "Feminine: voisine, and you hear the n.",
+       "en": "a neighbour (a man), a neighbour (a woman)"
       },
       {
        "q": "Un ami, une ___ (friend)",
        "x": "amie",
-       "why": "Feminine: amie."
+       "why": "Feminine: amie.",
+       "en": "a friend (a man), a friend (a woman)"
       },
       {
        "q": "Un ___ voisin (good)",
@@ -934,6 +973,30 @@
       {
        "en": "three",
        "x": "trois"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who is in your building or your street, and what there is there.",
+       "checks": [
+        {
+         "label": "A person",
+         "type": "regex",
+         "pattern": "voisin|ami|enfant|famille|[ée]tudiant|professeur",
+         "flags": "i"
+        },
+        {
+         "label": "There is",
+         "type": "regex",
+         "pattern": "il y a",
+         "flags": "i"
+        }
+       ],
+       "model": "Une voisine est professeure. Dans l'immeuble, il y a un bureau et un escalier."
       }
      ]
     }
@@ -1219,7 +1282,7 @@
     },
     {
      "kind": "choose",
-     "title": "Age, feelings and groups",
+     "title": "Read and pick",
      "items": [
       {
        "q": "You're twenty-five. What do you say?",
@@ -1232,14 +1295,15 @@
        "why": "Age = avoir + number + ans."
       },
       {
-       "q": "You're hungry. What do you say?",
+       "q": "How old is she?",
+       "x": "Elle a trente ans et elle a deux enfants.",
        "options": [
-        "Je suis faim.",
-        "Je faim.",
-        "J'ai faim."
+        "13",
+        "30",
+        "32"
        ],
-       "answer": 2,
-       "why": "Avoir faim = to be hungry."
+       "answer": 1,
+       "why": "trente ans = thirty years old; deux enfants = two children."
       },
       {
        "q": "Samia and Lucien: \"They are here.\"",
@@ -1252,14 +1316,15 @@
        "why": "A mixed group is ils, and they are = ils sont."
       },
       {
-       "q": "Samia and Claire: \"They are here.\"",
+       "q": "Who is cold?",
+       "x": "Nous avons faim et les enfants ont froid.",
        "options": [
-        "Ils sont ici.",
-        "Elles sont ici.",
-        "Elles ont ici."
+        "we are",
+        "the children",
+        "everyone"
        ],
        "answer": 1,
-       "why": "Women only is elles, and they are = elles sont."
+       "why": "avoir froid = to be cold; avoir faim = to be hungry."
       },
       {
        "q": "You ask a friend how old he is. What do you say?",
@@ -1282,14 +1347,15 @@
        "why": "On takes the il form: a."
       },
       {
-       "q": "Which number is 21?",
+       "q": "What does this mean?",
+       "x": "Ils ont un problème.",
        "options": [
-        "vingt-un-et",
-        "vingt et un",
-        "vingt un"
+        "They have a problem.",
+        "They are a problem.",
+        "We have a problem."
        ],
-       "answer": 1,
-       "why": "Twenty-one is vingt et un."
+       "answer": 0,
+       "why": "ils ont = they have."
       },
       {
        "q": "\"She is cold\": which one?",
@@ -1382,6 +1448,30 @@
       {
        "x": "trente",
        "en": "30"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Give your age, and write two things or people you have: a brother, a sister, a cat, a key.",
+       "checks": [
+        {
+         "label": "Your age",
+         "type": "regex",
+         "pattern": "j['’]ai .*\\bans\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Something or someone you have",
+         "type": "regex",
+         "pattern": "j['’]ai (un|une|des|deux|trois|quatre|cinq)\\b (?!ans)",
+         "flags": "i"
+        }
+       ],
+       "model": "J'ai vingt-cinq ans. J'ai un frère et j'ai un chat."
       }
      ]
     }
@@ -1769,11 +1859,17 @@
    "lines": [
     {
      "x": "La clé est ici.",
-     "en": "The key is here."
+     "en": "The key is here.",
+     "alts": [
+      "La clef est ici."
+     ]
     },
     {
      "x": "Les clés sont ici.",
-     "en": "The keys are here."
+     "en": "The keys are here.",
+     "alts": [
+      "Les clefs sont ici."
+     ]
     },
     {
      "x": "Il y a une fenêtre.",
@@ -1805,7 +1901,10 @@
     },
     {
      "x": "Les amis sont ici.",
-     "en": "The friends are here."
+     "en": "The friends are here.",
+     "alts": [
+      "Les amies sont ici."
+     ]
     }
    ]
   }
@@ -2002,21 +2101,15 @@
     },
     {
      "role": "ask",
-     "en": "Say there is a courtyard in your house.",
+     "en": "Say there is a courtyard.",
      "hints": [
       "Il y a ...",
-      "Dans la maison, il y a ..."
+      "Il y a une ..."
      ],
      "model": [
       {
-       "x": "Il y a une cour dans la maison.",
-       "en": "There is a courtyard in the house."
-      }
-     ],
-     "model2": [
-      {
-       "x": "Il y a une porte.",
-       "en": "There is a door."
+       "x": "Il y a une cour.",
+       "en": "There is a courtyard."
       }
      ]
     },
@@ -2150,7 +2243,7 @@
   },
   {
    "kind": "choose",
-   "q": "Same nasal sound as « maison »:",
+   "q": "Same nasal sound as « bon »:",
    "options": [
     "dans",
     "cinq",
@@ -2222,10 +2315,10 @@
   },
   {
    "kind": "type",
-   "en": "We have a cat.",
-   "x": "Nous avons un chat.",
+   "en": "We have a house.",
+   "x": "Nous avons une maison.",
    "alts": [
-    "On a un chat."
+    "On a une maison."
    ],
    "lesson": "a1-02-l3"
   },
@@ -2242,10 +2335,11 @@
   },
   {
    "kind": "gap",
-   "q": "Un voisin, une ___ (a woman)",
-   "x": "voisine",
-   "why": "The feminine adds e, and the n is heard.",
-   "lesson": "a1-02-l2"
+   "q": "Un étudiant, une ___ (a woman)",
+   "x": "étudiante",
+   "why": "Add e: étudiante.",
+   "lesson": "a1-02-l2",
+   "en": "a student (a man), a student (a woman)"
   },
   {
    "kind": "gap",
@@ -2257,9 +2351,9 @@
   },
   {
    "kind": "gap",
-   "q": "Vous ___ faim ?",
+   "q": "Vous ___ soif ?",
    "x": "avez",
-   "en": "Are you hungry?",
+   "en": "Are you thirsty?",
    "why": "Vous goes with avez.",
    "lesson": "a1-02-l3"
   },

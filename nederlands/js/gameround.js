@@ -7,15 +7,12 @@ window.GameRound = window.Round.make({
   pair: ['woorden', 'zinnen'], mix: 'speel', words: 'woorden', phrases: 'zinnen',
   near: 'Almost: check the spelling',
   opts: function (cfg) { return { tenses: cfg.tenses, topics: cfg.topics, vf: cfg.vf, theme: cfg.theme, themes: cfg.themes }; },
-  // what the end screen says about what is known by now
+  known: function (cfg) { return window.NLItems.knownCounts(cfg.kind); },
+  // what else the end screen says
   cover: function (cfg) {
-    var GI = window.NLItems, out = [];
-    if ((cfg.kind === 'woorden' || cfg.kind === 'speel') && GI.bankCount('woorden')) {
-      var c = GI.coverage(cfg.theme);
-      out.push(c.theme ? c.theme.text : c.text);
-    }
+    var GI = window.NLItems, out = [], c = cfg.kind === 'woorden' && cfg.theme ? GI.coverage(cfg.theme).theme : null;
+    if (c) out.push(c.text);
     if (cfg.kind === 'zinnen') {
-      out.push(GI.phraseCoverage(cfg.themes).text);
       var r = GI.mineReady(cfg.themes);
       if (r.low) out.push('Only ' + r.ready + ' of your phrases ' + (r.ready === 1 ? 'is' : 'are') + ' ready to practise today. Add more to keep your rounds full.');
     }

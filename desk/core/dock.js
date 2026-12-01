@@ -5,7 +5,24 @@
   var node, titleEl, results, rulesBox, notesBox, notesTa, notesStatus, tabBtn, closeBtn, curRef = '', seq = 0, saveTimer = 0, pending = null, back = null;
 
   function narrow() { return window.matchMedia && window.matchMedia('(max-width:1180px)').matches; }
-  function open(on) { if (!node) return; node.classList.toggle('open', on !== false); tabBtn.classList.toggle('away', on !== false); tabBtn.setAttribute('aria-expanded', on !== false ? 'true' : 'false'); if (on === false && back && back.isConnected && node.contains(document.activeElement)) back.focus({ preventScroll: true }); }
+  /* at middle widths the column is a sheet at the foot of the window. word: opened by a word, so only the word is in it. The page gets room under it for as long as it is open. */
+  function open(on, word) {
+    if (!node) return; on = on !== false; node.classList.toggle('open', on); node.classList.toggle('word', on && !!word); lift();
+    if (!on && back && back.isConnected && node.contains(document.activeElement)) back.focus({ preventScroll: true }); told();
+  }
+  function lift() { document.documentElement.style.setProperty('--sheet', narrow() && node.classList.contains('open') ? node.offsetHeight + 'px' : '0px'); }
+  function told() { if (tabBtn) tabBtn.setAttribute('aria-expanded', (narrow() ? node.classList.contains('open') : !document.body.classList.contains('nodock')) ? 'true' : 'false'); }
+  D.dock.btn = function (b) { tabBtn = b; told(); }; D.dock.told = told;
+  D.dock.toggle = function (b) {
+    tabBtn = b; back = b;
+    if (!narrow()) { document.body.classList.toggle('nodock'); told(); return; }
+    var on = !node.classList.contains('open') || node.classList.contains('word'); if (on) { seq++; D.clear(results); syncTitle(); } open(on); if (on && notesTa) notesTa.focus({ preventScroll: true });
+  };
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || e.defaultPrevented || !node || !narrow() || !node.classList.contains('open')) return;
+    if (document.querySelector('.sresults:not([hidden])') && /search/.test((document.activeElement || {}).type || '')) return;
+    var b = back; open(false); if (b && b.isConnected) b.focus({ preventScroll: true }); e.preventDefault();
+  });
   function clean(html) { return String(html == null ? '' : html).replace(/<(?!\/?(i|b|em|strong|br|u|span)\b)[^>]*>/gi, ''); }
   function fmt(ts) { try { return new Date(ts).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return ''; } }
   function uid() { return 'n' + D.now().toString(36) + Math.random().toString(36).slice(2, 6); }
@@ -15,8 +32,8 @@
   function drawResults(q, list) {
     D.clear(results);
     D.announce(!list || !list.length ? 'Nothing found for "' + q + '".' : list.slice(0, 3).map(function (r) { return [r.x + ':', r.en, r.info].filter(Boolean).join(' '); }).join('. '));
-    if (!list || !list.length) { results.appendChild(D.el('p', 'muted small', 'Nothing found for "' + q + '".')); syncTitle(); return; }
-    list.slice(0, 12).forEach(drawCard); closeAll(); syncTitle();
+    if (!list || !list.length) { results.appendChild(D.el('p', 'muted small', 'Nothing found for "' + q + '".')); syncTitle(); lift(); return; }
+    list.slice(0, 12).forEach(drawCard); closeAll(); syncTitle(); lift(); if (back && narrow()) inSight(back);
   }
   /* one Close for what was looked up, at the end of it; in the sheet the Close of the sheet does it */
   function closeAll() { if (narrow()) return; var r = D.el('div', 'row'); r.style.marginTop = '8px'; r.appendChild(D.btn('Close', 'btn small ghost', function () { seq++; D.clear(results); syncTitle(); })); results.appendChild(r); }
@@ -77,19 +94,16 @@
   D.dock.mount = function (n) {
     node = n; D.clear(node);
     var top = D.el('div', 'row between'); titleEl = D.el('b', null, 'Word, rules and notes'); titleEl.hidden = true; top.appendChild(titleEl);
-    closeBtn = D.btn('Close', 'btn small ghost', function () { if (!back || !back.isConnected) back = tabBtn; open(false); }); top.appendChild(closeBtn); node.appendChild(top);
+    closeBtn = D.btn('Close', 'btn small ghost', function () { if (!back || !back.isConnected) back = tabBtn; open(false); if (back) back.focus({ preventScroll: true }); }); top.appendChild(closeBtn); node.appendChild(top);
     closeBtn.style.marginInlineStart = 'auto'; results = D.el('div', 'found'); node.appendChild(results);
-    rulesBox = D.el('div'); node.appendChild(rulesBox);
-    notesBox = D.el('div'); node.appendChild(notesBox);
-    tabBtn = D.btn('Word and notes', 'btn primary docktab', function () { open(!node.classList.contains('open')); });
-    tabBtn.setAttribute('aria-expanded', 'false');
-    document.body.appendChild(tabBtn);
-    function fit() { closeBtn.style.display = narrow() ? '' : 'none'; if (!narrow()) { node.classList.remove('open'); tabBtn.classList.remove('away'); } }
+    rulesBox = D.el('div', 'dockrules'); node.appendChild(rulesBox);
+    notesBox = D.el('div', 'docknotes'); node.appendChild(notesBox);
+    function fit() { closeBtn.style.display = narrow() ? '' : 'none'; if (!narrow()) node.classList.remove('open', 'word'); lift(); told(); }
     window.addEventListener('resize', fit); fit(); drawNotes();
   };
   D.dock.focus = function () { if (window.Desk && Desk.search && Desk.search.focus) Desk.search.focus(); };
-  D.dock.card = function (entry) { if (!results || !entry) return; document.body.classList.remove('nodock'); if (narrow()) open(true); D.clear(results); drawCard(entry); closeAll(); syncTitle(); };
-  D.dock.show = function (q, from) { if (!results) return; back = from && from.focus ? from : null; document.body.classList.remove('nodock'); if (narrow()) { open(true); inSight(from); } lookup(q); };
+  D.dock.card = function (entry) { if (!results || !entry) return; document.body.classList.remove('nodock'); D.clear(results); drawCard(entry); closeAll(); syncTitle(); if (narrow()) open(true, true); told(); };
+  D.dock.show = function (q, from) { if (!results) return; back = from && from.focus ? from : null; if (back && !back.hasAttribute('tabindex')) back.tabIndex = -1; document.body.classList.remove('nodock'); if (narrow()) { open(true, true); inSight(from); } told(); lookup(q); };
   /* the sheet at the foot of the window must not cover the word that was clicked */
   function inSight(n) { if (!n || !n.getBoundingClientRect) return; var b = n.getBoundingClientRect().bottom, lim = window.innerHeight * 0.5; if (b > lim) window.scrollBy(0, b - lim + 20); }
   /* while an exercise has the focus the rules are folded away, so that the answer is not read off them; Show the rules opens them */

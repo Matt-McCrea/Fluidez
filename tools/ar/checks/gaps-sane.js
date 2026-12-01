@@ -18,6 +18,12 @@ module.exports = ({ AR, eq, ROOT }) => {
     eq(/^اِ/.test(x.a), false, 'poss: no vowel on a joining alif ' + x.a);
     eq(/أُ(نَا|هُ|هُمْ|هَا|كَ|كُمْ|كِ)$/.test(x.a) && /خَطَأ/.test(x.a), false, 'poss: hamza on wāw ' + x.a);
   });
+  // harakat: no option Arabic is never written with; kana: the future is no wrong option, and the cue names the tense (panel round 2)
+  all.filter(x => x.k === 'harakat').forEach(x => x.o.forEach(o => eq(o !== x.a && /أّ?ِ|إّ?[َُ]|[ُِ]ّ?[اة]/.test(order(o)), false, 'harakat: impossible spelling ' + o)));
+  all.filter(x => x.k === 'afal' && (x.t === 'kana' || x.t === 'mudari')).forEach(x => {
+    eq(/ · (used to, was doing|present), /.test(x.c), true, x.t + ' cue names the tense: ' + x.c);
+    if (x.t === 'kana') x.o.forEach(o => eq(/^سَ[أيتن]/.test(o) && x.o.some(z => 'سَ' + z === o), false, 'kana: a future that fits ' + x.q + ' ' + o));
+  });
   // jumu: no wrong option is a real plural; the ending is spelled one way; no impossible spellings
   const jumu = all.filter(x => x.k === 'jumu');
   const atOk = new Set(OK.at.map(S));

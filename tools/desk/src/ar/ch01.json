@@ -112,6 +112,11 @@
        "salām, nūr"
       ],
       [
+       "ay, aw",
+       "ay as in day, aw as in now",
+       "khayr, yawm (day)"
+      ],
+      [
        "ḥ",
        "a strong breath from the throat, like breathing on glass",
        "marḥaban"
@@ -125,6 +130,26 @@
        "kh",
        "the end of Scottish loch",
        "khayr"
+      ],
+      [
+       "gh",
+       "a soft gargle, like a French r",
+       "ghurfa (room)"
+      ],
+      [
+       "sh, j",
+       "as in ship, and as in jam",
+       "shukran, jadīd (new)"
+      ],
+      [
+       "ṣ, ḍ, ṭ, ẓ",
+       "s, d, t and dh with the back of the tongue pulled in: they sound heavier",
+       "ṣabāḥ, faḍlika"
+      ],
+      [
+       "q",
+       "a k said further back, by the throat",
+       "qadīm (old)"
       ],
       [
        "ʿ",
@@ -361,16 +386,16 @@
        "why": "ʿafwan = you're welcome."
       },
       {
-       "q": "ṣabāḥu l-khayr. Someone says this to you. What do you answer?",
-       "x": "صَبَاحُ الْخَيْرِ",
+       "q": "ahlan wa sahlan. What does this mean?",
        "options": [
-        "صَبَاحُ الْخَيْرِ ṣabāḥu l-khayr",
-        "مَسَاءُ النُّورِ masāʾu n-nūr",
-        "صَبَاحُ النُّورِ ṣabāḥu n-nūr"
+        "Goodbye.",
+        "Thank you.",
+        "Welcome."
        ],
        "answer": 2,
-       "tr": "ṣabāḥu l-khayr",
-       "why": "The reply to ṣabāḥu l-khayr is ṣabāḥu n-nūr."
+       "why": "ahlan wa sahlan = welcome.",
+       "x": "أَهْلًا وَسَهْلًا",
+       "tr": "ahlan wa sahlan"
       },
       {
        "q": "You want a favour from a woman. How do you say please?",
@@ -393,24 +418,28 @@
        "why": "maʿa s-salāma = goodbye."
       },
       {
-       "q": "A visitor is at your door. What do you say?",
+       "q": "ṣabāḥu n-nūr. When do you hear this reply?",
        "options": [
-        "عَفْوًا ʿafwan",
-        "مَعَ السَّلَامَةِ maʿa s-salāma",
-        "أَهْلًا وَسَهْلًا ahlan wa sahlan"
+        "in the morning",
+        "in the evening",
+        "when you leave"
        ],
-       "answer": 2,
-       "why": "ahlan wa sahlan = welcome."
+       "answer": 0,
+       "why": "ṣabāḥ = morning.",
+       "x": "صَبَاحُ النُّورِ",
+       "tr": "ṣabāḥu n-nūr"
       },
       {
-       "q": "You want a favour from a man. How do you say please?",
+       "q": "maʿa s-salāma. What does this mean?",
        "options": [
-        "عَفْوًا ʿafwan",
-        "مِنْ فَضْلِكَ min faḍlika",
-        "مِنْ فَضْلِكِ min faḍliki"
+        "Goodbye.",
+        "Good morning.",
+        "Please."
        ],
-       "answer": 1,
-       "why": "-ka is for a man."
+       "answer": 0,
+       "why": "maʿa s-salāma = goodbye.",
+       "x": "مَعَ السَّلَامَةِ",
+       "tr": "maʿa s-salāma"
       }
      ]
     },
@@ -608,9 +637,11 @@
         "al-khayr",
         "al-khayri",
         "l-khayr",
-        "l-khayri"
+        "l-khayri",
+        "khayr",
+        "khayri"
        ],
-       "en": "Good morning. (you speak first) (ṣabāḥu ___)",
+       "en": "Good morning. (you speak first) (ṣabāḥu l-___)",
        "tr": "ṣabāḥu l-khayr",
        "why": "ṣabāḥu l-khayr = good morning. Khayr is goodness."
       },
@@ -623,9 +654,12 @@
         "an-nur",
         "n-nūr",
         "n-nur",
-        "n-nuri"
+        "n-nuri",
+        "nūr",
+        "nur",
+        "nuri"
        ],
-       "en": "Good evening. (you answer) (masāʾu ___)",
+       "en": "Good evening. (you answer) (masāʾu n-___)",
        "tr": "masāʾu n-nūr",
        "why": "The reply is with n-nūr, light."
       },
@@ -648,9 +682,12 @@
         "as-salam",
         "s-salām",
         "s-salam",
-        "s-salamu"
+        "s-salamu",
+        "salām",
+        "salam",
+        "salamu"
        ],
-       "en": "And upon you peace. (the reply) (wa ʿalaykumu ___)",
+       "en": "And upon you peace. (the reply) (wa ʿalaykumu s-___)",
        "tr": "wa ʿalaykumu s-salām",
        "why": "As-salām = peace."
       },
@@ -687,6 +724,64 @@
        "en": "Peace be upon you. (as-salāmu ___)",
        "tr": "as-salāmu ʿalaykum",
        "why": "ʿalaykum = upon you."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three things you say in a day: a greeting in the morning, thank you, and goodbye. Type Arabic letters or the Latin spelling.",
+       "checks": [
+        {
+         "label": "morning greeting",
+         "type": "contains",
+         "any": [
+          "صباح الخير",
+          "وصباح الخير",
+          "صباح النور",
+          "وصباح النور",
+          "السلام عليكم",
+          "والسلام عليكم",
+          "مرحبا",
+          "ومرحبا",
+          "sabahu l-khayr",
+          "sabah al-khayr",
+          "ṣabāḥu l-khayr",
+          "marhaban",
+          "marḥaban",
+          "as-salamu alaykum",
+          "as-salāmu ʿalaykum"
+         ]
+        },
+        {
+         "label": "thank you",
+         "type": "contains",
+         "any": [
+          "شكرا",
+          "وشكرا",
+          "شكرا جزيلا",
+          "وشكرا جزيلا",
+          "shukran"
+         ]
+        },
+        {
+         "label": "goodbye",
+         "type": "contains",
+         "any": [
+          "مع السلامة",
+          "ومع السلامة",
+          "إلى اللقاء",
+          "وإلى اللقاء",
+          "maʿa s-salāma",
+          "maa s-salama",
+          "maa as-salama",
+          "ila l-liqa"
+         ]
+        }
+       ],
+       "model": "صَبَاحُ الْخَيْرِ. شُكْرًا. مَعَ السَّلَامَةِ."
       }
      ]
     }
@@ -1013,14 +1108,16 @@
        "why": "To a woman both words change: anti, jadīda."
       },
       {
-       "q": "Nora says what her job is. Which is right?",
+       "q": "hal anta min Birīṭāniyā? What are you asked?",
        "options": [
-        "أَنَا مُهَنْدِسَةٌ anā muhandisa",
-        "أَنَا مُهَنْدِسٌ anā muhandis",
-        "هِيَ مُهَنْدِسَةٌ hiya muhandisa"
+        "Are you new?",
+        "How are you?",
+        "Are you from Britain?"
        ],
-       "answer": 0,
-       "why": "anā = I, and a woman is muhandisa."
+       "answer": 2,
+       "why": "min = from.",
+       "x": "هَلْ أَنْتَ مِنْ بِرِيطَانِيَا؟",
+       "tr": "hal anta min Birīṭāniyā?"
       },
       {
        "q": "You ask a man his name. Which is right?",
@@ -1033,14 +1130,16 @@
        "why": "-ka is for a man. What is mā."
       },
       {
-       "q": "You say that Sami is new. Which is right?",
+       "q": "anā bi-khayr, shukran. How is this person?",
        "options": [
-        "هِيَ جَدِيدَةٌ hiya jadīda",
-        "أَنْتَ جَدِيدٌ anta jadīd",
-        "هُوَ جَدِيدٌ huwa jadīd"
+        "fine",
+        "new",
+        "from Britain"
        ],
-       "answer": 2,
-       "why": "huwa = he, and for a man there is no ة."
+       "answer": 0,
+       "why": "bi-khayr = fine.",
+       "x": "أَنَا بِخَيْرٍ، شُكْرًا.",
+       "tr": "anā bi-khayr, shukran."
       },
       {
        "q": "You ask a woman how she is. Which is right?",
@@ -1063,14 +1162,16 @@
        "why": "anta for a man, and no hal with min ayna."
       },
       {
-       "q": "You say Dina is a neighbour. Which is right?",
+       "q": "hiya jāratun jadīda. Who is she?",
        "options": [
-        "هِيَ جَارٌ hiya jār",
-        "هُوَ جَارَةٌ huwa jāra",
-        "هِيَ جَارَةٌ hiya jāra"
+        "a new neighbour",
+        "a new engineer",
+        "your neighbour"
        ],
-       "answer": 2,
-       "why": "hiya = she, and a woman is jāra."
+       "answer": 0,
+       "why": "jāra = neighbour (woman).",
+       "x": "هِيَ جَارَةٌ جَدِيدَةٌ.",
+       "tr": "hiya jāratun jadīda."
       },
       {
        "q": "Someone has just told you their name for the first time. What do you say?",
@@ -1650,6 +1751,10 @@
     {
      "t": "note",
      "html": "بَيْت is bayt, with a before ي. بِيت would be bīt. In everyday Arabic you see the words without marks: بيت (bayt), بنت (bint), نور (nūr)."
+    },
+    {
+     "t": "p",
+     "html": "Practise these letters with games on the phone: Script, Letters."
     }
    ],
    "rules": [
@@ -1749,16 +1854,40 @@
        "why": "ز, with a dot, is z. a + ي = ay."
       },
       {
-       "q": "How do you read this word?",
-       "x": "تِين",
+       "q": "What does this word mean?",
        "options": [
-        "tayn",
-        "thīn",
-        "tīn"
+        "bread",
+        "oil",
+        "figs"
        ],
        "answer": 2,
-       "tr": "tīn",
-       "why": "Two dots above is t, then long ī."
+       "why": "tīn = figs.",
+       "x": "تِين",
+       "tr": "tīn"
+      },
+      {
+       "q": "What does this word mean?",
+       "options": [
+        "oil",
+        "light",
+        "house"
+       ],
+       "answer": 0,
+       "why": "zayt = oil.",
+       "x": "زَيْت",
+       "tr": "zayt"
+      },
+      {
+       "q": "What does this word mean?",
+       "options": [
+        "post",
+        "cold",
+        "door"
+       ],
+       "answer": 0,
+       "why": "barīd = post.",
+       "x": "بَرِيد",
+       "tr": "barīd"
       }
      ]
     },
@@ -1986,6 +2115,49 @@
         "wāḥid",
         "wahid"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write two words in Arabic letters for things or people at your home.",
+       "checks": [
+        {
+         "label": "a word you know",
+         "type": "contains",
+         "any": [
+          "باب",
+          "وباب",
+          "بيت",
+          "وبيت",
+          "بنت",
+          "وبنت",
+          "أخ",
+          "وأخ",
+          "نور",
+          "ونور",
+          "خبز",
+          "وخبز",
+          "زيت",
+          "وزيت",
+          "تين",
+          "وتين",
+          "بريد",
+          "وبريد",
+          "جار",
+          "وجار"
+         ]
+        },
+        {
+         "label": "two words",
+         "type": "minWords",
+         "n": 2
+        }
+       ],
+       "model": "بَاب، خُبْز"
       }
      ]
     }
@@ -2956,7 +3128,9 @@
         "بِخَيْرٍ",
         "وَبِخَيْرٍ",
         "bi-khayr",
-        "bi-khayrin"
+        "bi-khayrin",
+        "بخيرا",
+        "وبخيرا"
        ]
       },
       {
@@ -3304,7 +3478,11 @@
       "وَأَهْلًا",
       "ahlan",
       "as-salāmu",
-      "s-salāmu"
+      "s-salāmu",
+      "عَلَيْكُمْ",
+      "وَعَلَيْكُمْ",
+      "ʿalaykum",
+      "alaykum"
      ]
     },
     {

@@ -247,8 +247,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Which word?",
-     "help": "Pick the word for his, her, our and so on.",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Joost heeft een dochter. ___ dochter heet Fenna.",
@@ -261,14 +260,15 @@
        "why": "Joost is a man: zijn = his."
       },
       {
-       "q": "Clare komt uit Ierland. ___ moeder woont in Cork.",
+       "q": "Who lives in Cork?",
+       "x": "Clare komt uit Ierland. Haar moeder woont in Cork.",
        "options": [
-        "Zijn",
-        "Haar",
-        "Hun"
+        "Clare's mother",
+        "Clare",
+        "Clare's sister"
        ],
-       "answer": 1,
-       "why": "Clare is a woman: haar = her."
+       "answer": 0,
+       "why": "haar moeder = her mother."
       },
       {
        "q": "Fenna en Joost hebben een kat. ___ kat zit op de stoel.",
@@ -291,14 +291,15 @@
        "why": "Het kind, so ons."
       },
       {
-       "q": "Wij hebben een kamer. ___ kamer is open.",
+       "q": "Whose room is it?",
+       "x": "Dit is onze kamer.",
        "options": [
-        "Ons",
-        "Hun",
-        "Onze"
+        "ours",
+        "hers",
+        "yours"
        ],
-       "answer": 2,
-       "why": "De kamer, so onze."
+       "answer": 0,
+       "why": "onze = our."
       },
       {
        "q": "Mevrouw Bos, is dit ___ sleutel?",
@@ -311,14 +312,15 @@
        "why": "You say u to mevrouw Bos, so uw."
       },
       {
-       "q": "Samir, is dit ___ boek?",
+       "q": "Whose book is it?",
+       "x": "Is het boek van jou? Nee, het is van mijn opa.",
        "options": [
-        "uw",
-        "je",
-        "haar"
+        "my grandfather's",
+        "mine",
+        "yours"
        ],
-       "answer": 1,
-       "why": "Samir is a friend, so je."
+       "answer": 0,
+       "why": "van mijn opa = my grandfather's."
       }
      ]
     },
@@ -330,12 +332,14 @@
       {
        "q": "Clare heeft een zus en ___ zus heet Maeve.",
        "x": "haar",
-       "why": "Clare is a woman: haar = her."
+       "why": "Clare is a woman: haar = her.",
+       "en": "Clare has a sister and her sister is called Maeve."
       },
       {
        "q": "Ik heb een dochter en ___ dochter heet Anna.",
        "x": "mijn",
-       "why": "Mijn = my."
+       "why": "Mijn = my.",
+       "en": "I have a daughter and my daughter is called Anna."
       },
       {
        "q": "Jij hebt een broer. Hoe heet ___ broer?",
@@ -343,22 +347,26 @@
        "alts": [
         "jouw"
        ],
-       "why": "Je = your. Jouw is the stressed form."
+       "why": "Je = your. Jouw is the stressed form.",
+       "en": "You have a brother. What is your brother called? (to a friend)"
       },
       {
        "q": "Mevrouw Bos, hoe heet ___ zoon?",
        "x": "uw",
-       "why": "You say u to mevrouw Bos, so uw."
+       "why": "You say u to mevrouw Bos, so uw.",
+       "en": "Mrs Bos, what is your son called?"
       },
       {
        "q": "Wij zijn getrouwd en ___ gezin woont in Zwolle.",
        "x": "ons",
-       "why": "Het gezin, so ons."
+       "why": "Het gezin, so ons.",
+       "en": "We are married and our family lives in Zwolle."
       },
       {
        "q": "Wij wonen in Deventer en ___ ouders wonen in Zwolle.",
        "x": "onze",
-       "why": "A plural, so onze."
+       "why": "A plural, so onze.",
+       "en": "We live in Deventer and our parents live in Zwolle."
       },
       {
        "q": "Anna en Tom zijn broer en zus. ___ moeder woont in Zwolle.",
@@ -366,12 +374,14 @@
        "alts": [
         "hun"
        ],
-       "why": "Anna and Tom, so hun = their."
+       "why": "Anna and Tom, so hun = their.",
+       "en": "Anna and Tom are brother and sister. Their mother lives in Zwolle."
       },
       {
        "q": "Jullie hebben een kat. Hoe heet ___ kat?",
        "x": "jullie",
-       "why": "Jullie = your, to several people."
+       "why": "Jullie = your, to several people.",
+       "en": "You have a cat. What is your cat called? (to several people)"
       }
      ]
     },
@@ -453,6 +463,36 @@
       {
        "x": "de tante",
        "en": "aunt"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write about two people in your family: who they are, their names, and where they live.",
+       "checks": [
+        {
+         "label": "My, his or her",
+         "type": "regex",
+         "pattern": "\\b(mijn|onze|ons|zijn|haar)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A name",
+         "type": "regex",
+         "pattern": "\\bheet\\b|\\bis\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Where they live",
+         "type": "regex",
+         "pattern": "woon|wonen|woont",
+         "flags": "i"
+        }
+       ],
+       "model": "Mijn broer heet Tom. Hij woont in Dublin. Mijn ouders wonen in Cork."
       }
      ]
     }
@@ -706,48 +746,56 @@
       {
        "q": "De kamer is ___ (groot).",
        "x": "groot",
-       "why": "After zijn: no ending."
+       "why": "After zijn: no ending.",
+       "en": "The room is big."
       },
       {
        "q": "Ik heb een ___ (groot) kamer.",
        "x": "grote",
-       "why": "De kamer, so e."
+       "why": "De kamer, so e.",
+       "en": "I have a big room."
       },
       {
        "q": "Ik heb een ___ (groot) huis.",
        "x": "groot",
-       "why": "Het huis, with een: no e."
+       "why": "Het huis, with een: no e.",
+       "en": "I have a big house."
       },
       {
        "q": "Het ___ (blauw) kastje staat naast het bed.",
        "x": "blauwe",
-       "why": "After het: e."
+       "why": "After het: e.",
+       "en": "The blue cupboard is next to the bed."
       },
       {
        "q": "Mevrouw Bos heeft ___ (oud) foto's.",
        "x": "oude",
-       "why": "A plural, so e."
+       "why": "A plural, so e.",
+       "en": "Mrs Bos has old photos."
       },
       {
        "q": "Joost heeft een ___ (nieuw) bed.",
        "x": "nieuw",
-       "why": "Het bed, with een: no e."
+       "why": "Het bed, with een: no e.",
+       "en": "Joost has a new bed."
       },
       {
        "q": "De ramen zijn ___ (klein).",
        "x": "klein",
-       "why": "After zijn: no ending."
+       "why": "After zijn: no ending.",
+       "en": "The windows are small."
       },
       {
        "q": "Op de tafel staat een ___ (rood) lamp.",
        "x": "rode",
-       "why": "De lamp, so e, and oo becomes o."
+       "why": "De lamp, so e, and oo becomes o.",
+       "en": "There is a red lamp on the table."
       }
      ]
     },
     {
      "kind": "choose",
-     "title": "Which form?",
+     "title": "Read and pick",
      "items": [
       {
        "q": "De kamers zijn ___.",
@@ -777,22 +825,26 @@
        "why": "De kamer, so e."
       },
       {
-       "q": "Waar is de ___ sleutel?",
+       "q": "Which key do they mean?",
+       "x": "Waar is de kleine oude sleutel?",
        "options": [
-        "klein",
-        "kleine"
+        "the small new one",
+        "the small old one",
+        "the big old one"
        ],
        "answer": 1,
-       "why": "After de: e."
+       "why": "klein = small; oud = old."
       },
       {
-       "q": "Ik heb ___ boeken.",
+       "q": "Which books are they?",
+       "x": "Ik heb oude groene boeken.",
        "options": [
-        "oud",
-        "oude"
+        "old and green",
+        "old and blue",
+        "new and green"
        ],
-       "answer": 1,
-       "why": "A plural, so e."
+       "answer": 0,
+       "why": "groen = green."
       },
       {
        "q": "Het ___ huis staat in de Appelstraat.",
@@ -805,13 +857,15 @@
        "why": "After het: e."
       },
       {
-       "q": "Mijn zus is ___.",
+       "q": "What is her sister like?",
+       "x": "Haar zus is jong, blond en heel vriendelijk.",
        "options": [
-        "blond",
-        "blonde"
+        "young and friendly",
+        "young and quiet",
+        "old and friendly"
        ],
        "answer": 0,
-       "why": "After zijn: no ending."
+       "why": "jong = young; vriendelijk = friendly."
       },
       {
        "q": "Het ___ boek ligt op de tafel.",
@@ -896,6 +950,30 @@
       {
        "x": "donker",
        "en": "dark, dark-haired"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe someone you like and one thing in your home. Use at least three describing words.",
+       "checks": [
+        {
+         "label": "A person",
+         "type": "regex",
+         "pattern": "\\b(mijn|de|een|hij|zij|ze)\\b.*\\b(is|heeft)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Describing words",
+         "type": "regex",
+         "pattern": "(groot|grote|klein|kleine|oude?|jonge?|nieuwe?|mooie?|lief|lieve|donkere?|blonde?|blauwe?|groene?|rood|rode|vriendelijke?)\\b[\\s\\S]*(groot|grote|klein|kleine|oude?|jonge?|nieuwe?|mooie?|lief|lieve|donkere?|blonde?|blauwe?|groene?|rood|rode|vriendelijke?)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Mijn zus is jong en heel vriendelijk. Ik heb een klein rood bed."
       }
      ]
     }
@@ -1086,17 +1164,18 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "This, that, which",
+     "title": "Read and pick",
      "items": [
       {
-       "q": "\"This house is big\": ___ huis is groot.",
+       "q": "Which house is old?",
+       "x": "Dit huis is nieuw, maar dat huis is oud.",
        "options": [
-        "Dit",
-        "Deze",
-        "Die"
+        "that one",
+        "this one",
+        "both"
        ],
        "answer": 0,
-       "why": "Het huis, so dit."
+       "why": "dat huis = that house."
       },
       {
        "q": "\"That woman is my aunt\": ___ vrouw is mijn tante.",
@@ -1139,14 +1218,15 @@
        "why": "Het meisje, so dat."
       },
       {
-       "q": "\"This book is mine\": ___ boek is van mij.",
+       "q": "Whose is the book?",
+       "x": "Dat boek is misschien van Anna.",
        "options": [
-        "Dit",
-        "Deze",
-        "Dat"
+        "certainly Anna's",
+        "perhaps Anna's",
+        "not Anna's"
        ],
-       "answer": 0,
-       "why": "Het boek, so dit. Dat = that."
+       "answer": 1,
+       "why": "misschien = perhaps."
       },
       {
        "q": "\"Which book is yours?\": ___ boek is van jou?",
@@ -1159,14 +1239,15 @@
        "why": "Het boek, so welk."
       },
       {
-       "q": "\"Which room is yours?\": ___ kamer is van jou?",
+       "q": "What colour are his eyes?",
+       "x": "Die jongen is blond, maar zijn ogen zijn donker.",
        "options": [
-        "Welk",
-        "Dit",
-        "Welke"
+        "dark",
+        "blue",
+        "green"
        ],
-       "answer": 2,
-       "why": "De kamer, so welke."
+       "answer": 0,
+       "why": "donker = dark."
       }
      ]
     },
@@ -1198,7 +1279,8 @@
       {
        "q": "Hij is niet ___ (oud).",
        "x": "oud",
-       "why": "After zijn: no ending."
+       "why": "After zijn: no ending.",
+       "en": "He is not old."
       },
       {
        "q": "Ze heeft donker haar, ___ haar broer is blond.",
@@ -1350,6 +1432,30 @@
         "blauwe",
         "ogen"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Look at a photo of your friends or family. Say who this is, who that is, and what someone is not like.",
+       "checks": [
+        {
+         "label": "This or that",
+         "type": "regex",
+         "pattern": "\\b(dit|dat|deze|die)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Not",
+         "type": "regex",
+         "pattern": "\\b(niet|geen|niemand)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Dit is mijn vriendin Anna en dat is haar broer. Hij is niet blond. Die jongen is heel lief."
       }
      ]
     }
@@ -2243,7 +2349,8 @@
    "q": "Mevrouw Bos, is dit ___ sleutel?",
    "x": "uw",
    "why": "You say u to mevrouw Bos, so uw.",
-   "lesson": "a1-04-l1"
+   "lesson": "a1-04-l1",
+   "en": "Mrs Bos, is this your key?"
   },
   {
    "kind": "type",
@@ -2272,7 +2379,8 @@
    "q": "Ik heb een ___ (klein) kamer.",
    "x": "kleine",
    "why": "Kamer is a de word, so e.",
-   "lesson": "a1-04-l2"
+   "lesson": "a1-04-l2",
+   "en": "I have a small room."
   },
   {
    "kind": "choose",
@@ -2330,23 +2438,24 @@
    "lesson": "a1-04-l3"
   },
   {
-   "q": "Dit ___ mijn ouders.",
+   "q": "Dit ___ mijn broers.",
    "x": "zijn",
    "why": "Dit zijn = these are.",
-   "en": "These are my parents.",
+   "en": "These are my brothers.",
    "kind": "gap",
    "lesson": "a1-04-l3"
   },
   {
    "kind": "type",
-   "en": "She is not young, but she is very friendly.",
-   "x": "Ze is niet jong, maar ze is heel vriendelijk.",
+   "en": "He is not tall, but he is very friendly.",
+   "x": "Hij is niet groot, maar hij is heel vriendelijk.",
    "alts": [
-    "Zij is niet jong, maar zij is heel vriendelijk.",
-    "Ze is niet jong, maar ze is erg vriendelijk.",
-    "Zij is niet jong, maar zij is erg vriendelijk.",
-    "Zij is niet jong, maar ze is heel vriendelijk.",
-    "Zij is niet jong, maar ze is erg vriendelijk."
+    "Hij is niet groot, maar hij is erg vriendelijk.",
+    "Hij is niet lang, maar hij is heel vriendelijk.",
+    "Hij is niet lang, maar hij is erg vriendelijk.",
+    "Hij is niet groot maar hij is heel vriendelijk.",
+    "Hij is niet groot, maar heel vriendelijk.",
+    "Hij is niet groot, maar wel heel vriendelijk."
    ],
    "lesson": "a1-04-l3"
   },
@@ -2363,22 +2472,24 @@
   },
   {
    "kind": "order",
-   "en": "These are my parents.",
-   "x": "Dit zijn mijn ouders",
+   "en": "Those are your photos. (to a friend)",
+   "x": "Dat zijn jouw foto's",
    "lesson": "a1-04-l3",
    "chips": [
-    "dit",
+    "dat",
     "zijn",
-    "mijn",
-    "ouders"
-   ]
+    "jouw",
+    "foto's"
+   ],
+   "why": "Dat zijn = those are."
   },
   {
    "kind": "gap",
-   "q": "Haar ___ is blond. (hair)",
+   "q": "Zijn ___ is blond.",
    "x": "haar",
    "why": "Haar means her and hair.",
-   "lesson": "a1-04-l3"
+   "lesson": "a1-04-l3",
+   "en": "His hair is blond."
   },
   {
    "kind": "choose",

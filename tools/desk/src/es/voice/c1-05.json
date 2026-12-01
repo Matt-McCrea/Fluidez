@@ -82,7 +82,7 @@
    {
     "t": "model",
     "title": "Carta comercial (fragmento)",
-    "html": "Asunto: Nueva línea de embalaje sostenible<br><br>Estimados señores:<br><br>Les escribimos para presentarles nuestra nueva línea de embalajes fabricados con material cien por cien reciclado, ya adoptada por varias empresas del sector.<br><br>Sabemos que la sostenibilidad se ha convertido en un criterio decisivo para sus clientes a la hora de elegir proveedor. Nuestra línea les permite reducir su huella ambiental sin renunciar a la resistencia que sus productos requieren.<br><br>Les invitamos a solicitar una muestra gratuita antes de fin de mes, sin ningún compromiso de compra.<br><br>Quedamos a su disposición para cualquier consulta.<br><br>Atentamente<br><br>María Ibáñez Departamento Comercial<br><br>Anexo: catálogo de productos"
+    "html": "Asunto: Nueva línea de embalaje sostenible<br><br>Estimados señores:<br><br>Les escribimos para presentarles nuestra nueva línea de embalajes fabricados con material cien por cien reciclado, ya adoptada por varias empresas del sector.<br><br>Sabemos que la sostenibilidad se ha convertido en un criterio decisivo para sus clientes a la hora de elegir proveedor. Nuestra línea les permite reducir su huella ambiental sin renunciar a la resistencia que sus productos requieren.<br><br>Los invitamos a solicitar una muestra gratuita antes de fin de mes, sin ningún compromiso de compra.<br><br>Quedamos a su disposición para cualquier consulta.<br><br>Atentamente<br><br>María Ibáñez Departamento Comercial<br><br>Anexo: catálogo de productos"
    },
    {
     "t": "h",
@@ -100,7 +100,7 @@
       "en": "We know sustainability has become a decisive criterion for your customers."
      },
      {
-      "x": "Les invitamos a solicitar una muestra gratuita antes de fin de mes.",
+      "x": "Los invitamos a solicitar una muestra gratuita antes de fin de mes.",
       "en": "We invite you to request a free sample before the end of the month."
      }
     ]
@@ -275,6 +275,7 @@
         "type": "containsAny",
         "words": [
          "los invitamos",
+        "les invitamos",
          "la invitamos",
          "lo invitamos",
          "las invitamos",
@@ -420,6 +421,7 @@
        "type": "containsAny",
        "words": [
         "los invitamos",
+        "les invitamos",
         "la invitamos",
         "lo invitamos",
         "las invitamos",
@@ -1886,11 +1888,11 @@
   "intro": "Phrases to congratulate someone and to say goodbye, spoken and written.",
   "words": [
    {
-    "x": "estar de enhorabuena",
-    "en": "to have something to celebrate (mostly Spain)"
+    "x": "estar de plácemes",
+    "en": "to have something to celebrate (estar de enhorabuena in Spain)"
    },
    {
-    "x": "¡Menuda noticia!",
+    "x": "¡Qué noticia!",
     "en": "What news!"
    },
    {
@@ -1920,7 +1922,7 @@
     "items": [
      "<i>¡Felicitaciones!</i>, <i>Mis felicitaciones por el ascenso</i>: Congratulations! My congratulations on the promotion. <i>Felicitaciones</i> is the usual word in Colombia and fits almost anywhere.",
      "<i>Te lo mereces.</i>: You deserve it.",
-     "<i>Creo que estás de enhorabuena.</i>: I think congratulations are in order. (mostly Spain)",
+     "<i>Creo que estás de plácemes.</i>: I think congratulations are in order. (in Spain <i>estás de enhorabuena</i>)",
      "<i>¡Choca esos cinco!</i>: High five! (informal)"
     ]
    },
@@ -2215,7 +2217,7 @@
     ]
    }
   ],
-  "te": "Felicitar y despedirse en C1: \"estás de enhorabuena\" y \"sin otro particular\"",
+  "te": "Felicitar y despedirse en C1: \"estás de plácemes\" y \"sin otro particular\"",
   "_test": [
    [
     "Where would you see this line?|At the end of a letter|At a farewell party at the office|On a birthday card",

@@ -598,10 +598,10 @@
      },
      {
       "en": "So we're meeting on Saturday, right?",
-      "x": "Entonces quedamos el sábado, ¿no?",
+      "x": "Entonces nos vemos el sábado, ¿no?",
       "alts": [
        "Entonces quedamos el sábado, ¿[no|cierto|verdad]?",
-       "Entonces nos vemos el sábado, ¿[no|cierto|verdad]?"
+       "Entonces quedamos para el sábado, ¿[no|cierto|verdad]?"
       ]
      },
      {
@@ -869,10 +869,10 @@
     "t": "list",
     "items": [
      "<b>más que</b> + person or thing: <i>Trabaja más que yo</i>, She works more than me.",
-     "<b>más de</b> + number: <i>Cuesta más de 20 euros</i>, It costs more than 20 euros.",
+     "<b>más de</b> + number: <i>Cuesta más de 20 mil pesos</i>, It costs more than 20 thousand pesos.",
      "<b>menos de</b> + number: <i>Vinieron menos de diez personas</i>, Fewer than ten people came.",
-     "<b>no… más de</b> + number, at most: <i>No cuesta más de 20 euros</i>, It doesn't cost more than 20 euros.",
-     "<b>no… más que</b>, only: <i>No tengo más que 20 euros</i>, I only have 20 euros."
+     "<b>no… más de</b> + number, at most: <i>No cuesta más de 20 mil pesos</i>, It doesn't cost more than 20 thousand pesos.",
+     "<b>no… más que</b>, only: <i>No tengo más que 20 mil pesos</i>, I only have 20 thousand pesos."
     ]
    },
    {
@@ -896,7 +896,7 @@
    {
     "t": "list",
     "items": [
-     "<i>Cuesta más que 20 euros</i> is wrong. Before a number: <i>Cuesta más de 20 euros.</i>",
+     "<i>Cuesta más que 20 mil pesos</i> is wrong. Before a number: <i>Cuesta más de 20 mil pesos.</i>",
      "<i>Trabaja más que mí</i> is wrong: <i>Trabaja más que yo.</i>"
     ]
    },
@@ -925,7 +925,7 @@
   "rules": [
    "More than me: más que yo",
    "More than 20: más de 20",
-   "Only: no tengo más que 20 euros",
+   "Only: no tengo más que 20 mil pesos",
    "Just as expensive as: igual de caro que, tan caro como",
    "As much as, as many as: tanto como, tantos… como"
   ],
@@ -1100,7 +1100,7 @@
     "title": "Check yourself",
     "items": [
      {
-      "q": "\"It costs more than 20 euros\": Cuesta más ___ 20 euros.",
+      "q": "\"It costs more than 20 thousand pesos\": Cuesta más ___ 20 mil pesos.",
       "options": [
        "que",
        "de",
@@ -1219,7 +1219,7 @@
    [
     "\"Cuesta más ___ 20 euros.\" (a number)|que|de|como",
     {
-     "q": "\"It costs more than 20 euros\": Cuesta más ___ 20 euros.",
+     "q": "\"It costs more than 20 thousand pesos\": Cuesta más ___ 20 mil pesos.",
      "options": [
       "que",
       "de",
@@ -1269,7 +1269,7 @@
    {
     "t": "list",
     "items": [
-     "On signs and in instructions: <i>No fumar</i>, No smoking. <i>Introducir 1 euro en la ranura</i>, Insert 1 euro in the slot.",
+     "On signs and in instructions: <i>No fumar</i>, No smoking. <i>Introducir una moneda en la ranura</i>, Insert a coin in the slot.",
      "After <i>no sé</i> + question word or <i>si</i>: <i>No sé qué hacer</i>, I don't know what to do. <i>No sé si ir</i>, I don't know whether to go.",
      "When the same person wants and does it: <i>Quiero ver una película</i>, I want to see a film."
     ]

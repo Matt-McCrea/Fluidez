@@ -129,7 +129,7 @@ var items = [
 {"k":"ceart","q":"Tá dhá cat agam.","a":"chat","bad":"cat","at":2,"o":["chat","gcat"],"e":"I have two cats.","w":"Dhá lenites: dhá chat.","b":"A2","t":"litir","s":1},
 {"k":"ceart","q":"Tá ocht capall sa pháirc.","a":"gcapall","bad":"capall","at":2,"o":["gcapall","chapall"],"e":"There are eight horses in the field.","w":"Ocht and urú: ocht gcapall.","b":"A2","t":"litir","s":1},
 {"k":"ceart","q":"Chuaigh mé go Albain anuraidh.","a":"hAlbain","bad":"Albain","at":3,"o":["hAlbain","tAlbain","nAlbain"],"e":"I went to Scotland last year.","w":"Go puts h before a vowel: go hAlbain.","b":"A2","t":"litir","s":1},
-{"k":"ceart","q":"Thug mé an t-airgead don fear.","a":"fhear","bad":"fear","at":5,"o":["fhear","bhfear"],"e":"I gave the money to the man.","w":"Don lenites: don fhear.","b":"B1","t":"litir","s":1},
+{"k":"ceart","q":"Thug mé an t-airgead don fear.","a":"fhear","bad":"fear","at":5,"x":["bhfear"],"o":["fhear","bhfir","fir"],"e":"I gave the money to the man.","w":"Don lenites: don fhear.","b":"B1","t":"litir","s":1},
 {"k":"ceart","q":"Tá an cat faoin bord.","a":"mbord","bad":"bord","at":4,"x":["bhord"],"o":["mbord","mboird","boird"],"e":"The cat is under the table.","w":"Faoin and urú: faoin mbord.","b":"B1","t":"litir","s":1},
 {"k":"ceart","q":"Bhí siad ag gáire faoi Peadar.","a":"Pheadar","bad":"Peadar","at":5,"o":["Pheadar","bPeadar"],"e":"They were laughing at Peadar.","w":"Faoi lenites: faoi Pheadar.","b":"B1","t":"litir","s":1},
 {"k":"ceart","q":"Fuair mé litir ón bainisteoir.","a":"mbainisteoir","bad":"bainisteoir","at":4,"x":["bhainisteoir"],"o":["mbainisteoir","bainisteoirí","bainisteora","mbainisteoirí"],"e":"I got a letter from the manager.","w":"Ón and urú: ón mbainisteoir.","b":"B1","t":"litir","s":1},

@@ -109,7 +109,7 @@
    {
     "t": "model",
     "title": "Comprando un recuerdo",
-    "html": "Hola, buenos días.<br>Buenos días. ¿Le puedo ayudar?<br>Sí, busco un recuerdo para mi hermana.<br>Tenemos estos imanes y estas tazas. ¿Qué prefiere?<br>Prefiero los imanes, son más pequeños para el viaje.<br>Muy bien. ¿Cuántos quiere?<br>Tres, por favor. ¿Cuánto es?<br>Son nueve euros.<br>Aquí tiene.<br>Gracias. Aquí tiene su cambio y el recibo.<br>Muchas gracias. Adiós.<br>Adiós, que tenga un buen día."
+    "html": "Hola, buenos días.<br>Buenos días. ¿Le puedo ayudar?<br>Sí, busco un recuerdo para mi hermana.<br>Tenemos estos imanes y estas tazas. ¿Qué prefiere?<br>Prefiero los imanes, son más pequeños para el viaje.<br>Muy bien. ¿Cuántos quiere?<br>Tres, por favor. ¿Cuánto es?<br>Son nueve mil pesos.<br>Aquí tiene.<br>Gracias. Aquí tiene su cambio y el recibo.<br>Muchas gracias. Adiós.<br>Adiós, que tenga un buen día."
    },
    {
     "t": "h",
@@ -499,8 +499,8 @@
     "en": "the price"
    },
    {
-    "x": "el euro",
-    "en": "the euro"
+    "x": "el peso",
+    "en": "the peso (the money of Colombia)"
    },
    {
     "x": "la entrada",
@@ -569,8 +569,8 @@
     "items": [
      "<i>¿Cuánto cuesta?</i>: How much does it cost?",
      "<i>¿Cuánto vale?</i>: the same, very common in Colombia",
-     "<i>Este libro cuesta quince euros</i>: This book costs fifteen euros.",
-     "<i>Estos libros cuestan quince euros</i>: These books cost fifteen euros.",
+     "<i>Este libro cuesta cincuenta mil pesos</i>: This book costs fifty thousand pesos.",
+     "<i>Estos libros cuestan cincuenta mil pesos</i>: These books cost fifty thousand pesos.",
      "<i>¿Cuánto es?</i>: How much is it all?"
     ]
    },
@@ -594,7 +594,7 @@
     "t": "list",
     "items": [
      "<i>Pago con tarjeta</i>: I'm paying by card.",
-     "<i>Pagué treinta euros por la entrada</i>: I paid thirty euros for the ticket."
+     "<i>Pagué sesenta mil pesos por la entrada</i>: I paid sixty thousand pesos for the ticket."
     ]
    },
    {
@@ -647,8 +647,8 @@
     "t": "ex",
     "items": [
      {
-      "x": "¿Cuánto cuestan estos zapatos? Cuestan cuarenta euros.",
-      "en": "How much are these shoes? They cost forty euros."
+      "x": "¿Cuánto cuestan estos zapatos? Cuestan ciento ochenta mil pesos.",
+      "en": "How much are these shoes? They cost a hundred and eighty thousand pesos."
      },
      {
       "x": "En este barrio todo es más caro.",
@@ -825,7 +825,7 @@
       "answer": 1
      },
      {
-      "q": "\"This book costs fifteen euros\": Este libro ___ quince euros.",
+      "q": "\"This book costs fifty thousand pesos\": Este libro ___ cincuenta mil pesos.",
       "options": [
        "paga",
        "cuesta",
@@ -970,7 +970,7 @@
    [
     "\"Este libro ___ quince euros.\" (costar: the book does the costing)|paga|cuesta|compra",
     {
-     "q": "\"This book costs fifteen euros\": Este libro ___ quince euros.",
+     "q": "\"This book costs fifty thousand pesos\": Este libro ___ cincuenta mil pesos.",
      "options": [
       "paga",
       "cuesta",
@@ -1318,10 +1318,11 @@
       "x": "Se lo expliqué dos veces."
      },
      {
-      "en": "The photos? She sent them to me yesterday.",
-      "x": "¿Las fotos? Me las mandó ayer.",
+      "en": "The photos? She gave them to me yesterday.",
+      "x": "¿Las fotos? Me las dio ayer.",
       "alts": [
-       "¿Las fotos? Me las [mandó|envió] ayer."
+       "¿Las fotos? Ella me las dio ayer.",
+       "¿Las fotos? Ayer me las dio."
       ]
      }
     ]
@@ -1738,8 +1739,13 @@
       ]
      },
      {
-      "en": "The rent is too expensive.",
-      "x": "El arriendo es demasiado caro."
+      "en": "The soup is too expensive.",
+      "x": "La sopa es demasiado cara.",
+      "alts": [
+       "La sopa está demasiado cara.",
+       "La sopa es muy cara.",
+       "La sopa está muy cara."
+      ]
      }
     ]
    },

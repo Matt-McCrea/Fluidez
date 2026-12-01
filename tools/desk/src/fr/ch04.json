@@ -8,7 +8,8 @@
   "name your family and say whose something is",
   "describe a person and a thing",
   "put common adjectives before or after the noun",
-  "hear which endings change the sound and which do not"
+  "hear which endings change the sound and which do not",
+  "say what you do and fill in a form"
  ],
  "lessons": [
   {
@@ -215,7 +216,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right word",
+     "title": "Read and pick",
      "items": [
       {
        "q": "my mother",
@@ -228,14 +229,15 @@
        "why": "mère is feminine, so ma."
       },
       {
-       "q": "your (tu) parents",
+       "q": "Who is the nurse?",
+       "x": "Sa mère est infirmière et son père est professeur.",
        "options": [
-        "ta parents",
-        "ton parents",
-        "tes parents"
+        "the mother",
+        "the father",
+        "the daughter"
        ],
-       "answer": 2,
-       "why": "parents is plural, so tes."
+       "answer": 0,
+       "why": "sa mère = her (or his) mother."
       },
       {
        "q": "her sister",
@@ -278,24 +280,26 @@
        "why": "Before a vowel a feminine noun takes mon."
       },
       {
-       "q": "your (vous) son",
+       "q": "Who is in Lyon?",
+       "x": "Leurs enfants sont à Lyon.",
        "options": [
-        "votre fils",
-        "vos fils",
-        "ton fils"
+        "their children",
+        "her children",
+        "their parents"
        ],
        "answer": 0,
-       "why": "One son, so votre."
+       "why": "leurs = their."
       },
       {
-       "q": "his grandmother",
+       "q": "Who is he?",
+       "x": "C'est le mari de ma sœur.",
        "options": [
-        "son grand-mère",
-        "sa grand-mère",
-        "ses grand-mère"
+        "my sister's husband",
+        "my husband's sister",
+        "my sister's son"
        ],
-       "answer": 1,
-       "why": "grand-mère is feminine, so sa."
+       "answer": 0,
+       "why": "le mari de ma sœur = my sister's husband."
       }
      ]
     },
@@ -304,44 +308,52 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Nina parle à ___ mère. (her)",
+       "q": "Nina parle à ___ mère.",
        "x": "sa",
-       "why": "mère is feminine."
+       "why": "mère is feminine.",
+       "en": "Nina is talking to her mother."
       },
       {
-       "q": "Samia est avec ___ frère. (her)",
+       "q": "Samia est avec ___ frère.",
        "x": "son",
-       "why": "frère is masculine."
+       "why": "frère is masculine.",
+       "en": "Samia is with her brother."
       },
       {
        "q": "Tu as ___ photos ? (your, tu)",
        "x": "tes",
-       "why": "photos is plural."
+       "why": "photos is plural.",
+       "en": "Do you have your photos? (to a friend)"
       },
       {
-       "q": "Nous aimons ___ maison. (our)",
+       "q": "Nous aimons ___ maison.",
        "x": "notre",
-       "why": "One house, so notre."
+       "why": "One house, so notre.",
+       "en": "We love our house."
       },
       {
-       "q": "Claire et Théo ont ___ clés. (their)",
+       "q": "Claire et Théo ont ___ clés.",
        "x": "leurs",
-       "why": "Several keys, so leurs."
+       "why": "Several keys, so leurs.",
+       "en": "Claire and Théo have their keys."
       },
       {
        "q": "Vous cherchez ___ clé ? (your, vous)",
        "x": "votre",
-       "why": "One key, vous, so votre."
+       "why": "One key, vous, so votre.",
+       "en": "Are you looking for your key? (polite)"
       },
       {
-       "q": "Léa est ___ amie. (my)",
+       "q": "Léa est ___ amie.",
        "x": "mon",
-       "why": "amie starts with a vowel, so mon."
+       "why": "amie starts with a vowel, so mon.",
+       "en": "Léa is my friend."
       },
       {
-       "q": "Ce sont ___ parents. (our)",
+       "q": "Ce sont ___ parents.",
        "x": "nos",
-       "why": "parents is plural, so nos."
+       "why": "parents is plural, so nos.",
+       "en": "They are our parents."
       }
      ]
     },
@@ -416,6 +428,35 @@
       {
        "x": "vos photos",
        "en": "your photos (vous)"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write three sentences about your family: names, ages or jobs.",
+       "checks": [
+        {
+         "label": "At least three sentences",
+         "type": "minSentences",
+         "n": 3
+        },
+        {
+         "label": "My",
+         "type": "regex",
+         "pattern": "\\b(mon|ma|mes)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "A name, an age or a job",
+         "type": "regex",
+         "pattern": "s['’]appelle|\\bans\\b|\\b(est|sont)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ma mère s'appelle Amy. Mon frère a vingt ans. Mes parents sont professeurs."
       }
      ]
     }
@@ -666,7 +707,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right form",
+     "title": "Read and pick",
      "items": [
       {
        "q": "une maison ___ (white)",
@@ -679,14 +720,15 @@
        "why": "One feminine house, so blanche."
       },
       {
-       "q": "des chats ___ (black)",
+       "q": "Which house is it?",
+       "x": "C'est une vieille maison grise.",
        "options": [
-        "noir",
-        "noirs",
-        "noires"
+        "an old grey one",
+        "a new grey one",
+        "an old white one"
        ],
-       "answer": 1,
-       "why": "Masculine plural: noirs."
+       "answer": 0,
+       "why": "vieille = old; grise = grey."
       },
       {
        "q": "Samia est ___. (happy)",
@@ -709,24 +751,26 @@
        "why": "Masculine before a vowel: vieil."
       },
       {
-       "q": "la ___ porte (new)",
+       "q": "What is wrong with the stairs?",
+       "x": "L'escalier est trop petit.",
        "options": [
-        "nouveau",
-        "nouvel",
-        "nouvelle"
-       ],
-       "answer": 2,
-       "why": "Feminine: nouvelle."
-      },
-      {
-       "q": "Mes amis sont ___. (kind)",
-       "options": [
-        "gentils",
-        "gentil",
-        "gentilles"
+        "They are too small.",
+        "They are very old.",
+        "They are too big."
        ],
        "answer": 0,
-       "why": "Masculine plural: gentils."
+       "why": "trop = too; petit = small."
+      },
+      {
+       "q": "What is she like?",
+       "x": "Ma voisine est gentille, mais un peu triste.",
+       "options": [
+        "kind and happy",
+        "kind but sad",
+        "old and sad"
+       ],
+       "answer": 1,
+       "why": "gentille = kind; triste = sad."
       },
       {
        "q": "un ___ immeuble (beautiful)",
@@ -755,47 +799,55 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "La porte est ___. (red)",
+       "q": "La porte est ___.",
        "x": "rouge",
-       "why": "rouge is the same for masculine and feminine."
+       "why": "rouge is the same for masculine and feminine.",
+       "en": "The door is red."
       },
       {
-       "q": "Samia a un chat ___. (black)",
+       "q": "Samia a un chat ___.",
        "x": "noir",
-       "why": "un chat is masculine."
+       "why": "un chat is masculine.",
+       "en": "Samia has a black cat."
       },
       {
-       "q": "Claire est très ___. (kind)",
+       "q": "Claire est très ___.",
        "x": "gentille",
-       "why": "Claire is a woman."
+       "why": "Claire is a woman.",
+       "en": "Claire is very kind."
       },
       {
-       "q": "Mes sœurs sont ___. (happy)",
+       "q": "Mes sœurs sont ___.",
        "x": "heureuses",
        "why": "Feminine plural.",
        "alts": [
         "contentes"
-       ]
+       ],
+       "en": "My sisters are happy."
       },
       {
-       "q": "Ce sont des clés ___. (grey)",
+       "q": "Ce sont des clés ___.",
        "x": "grises",
-       "why": "Feminine plural."
+       "why": "Feminine plural.",
+       "en": "They are grey keys."
       },
       {
-       "q": "C'est une ___ maison. (small)",
+       "q": "C'est une ___ maison.",
        "x": "petite",
-       "why": "maison is feminine, so petite."
+       "why": "maison is feminine, so petite.",
+       "en": "It's a small house."
       },
       {
-       "q": "Il y a un ___ escalier dans la cour. (old)",
+       "q": "Il y a un ___ escalier dans la cour.",
        "x": "vieil",
-       "why": "Masculine before a vowel."
+       "why": "Masculine before a vowel.",
+       "en": "There is an old staircase in the courtyard."
       },
       {
-       "q": "Le chat de Samia est ___. (grey)",
+       "q": "Le chat de Samia est ___.",
        "x": "gris",
-       "why": "Masculine singular."
+       "why": "Masculine singular.",
+       "en": "Samia's cat is grey."
       }
      ]
     },
@@ -919,6 +971,36 @@
         "très",
         "gentil"
        ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Describe someone you like: who it is, and two things about them.",
+       "checks": [
+        {
+         "label": "Who it is",
+         "type": "regex",
+         "pattern": "\\b(mon|ma|un|une|c['’]est|s['’]appelle)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "What they are like",
+         "type": "regex",
+         "pattern": "\\b(est|sont)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Two things, joined",
+         "type": "regex",
+         "pattern": "\\b(et|mais)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Ma sœur s'appelle Lucy. Elle est grande et très gentille."
       }
      ]
     }
@@ -1109,7 +1191,7 @@
    "sets": [
     {
      "kind": "choose",
-     "title": "Pick the right spelling",
+     "title": "Read and pick",
      "items": [
       {
        "q": "Samia ___ une sœur.",
@@ -1152,14 +1234,15 @@
        "why": "à = in, before a town."
       },
       {
-       "q": "Ce ___ mes parents.",
+       "q": "What is open?",
+       "x": "Le magasin est fermé, mais la porte est ouverte.",
        "options": [
-        "sont",
-        "son",
-        "ont"
+        "the door",
+        "the shop",
+        "both"
        ],
        "answer": 0,
-       "why": "Ce sont = they are."
+       "why": "fermé = closed; ouverte = open."
       },
       {
        "q": "___ est Samia ? Elle est ici.",
@@ -1172,24 +1255,26 @@
        "why": "où = where."
       },
       {
-       "q": "Tu parles français ___ anglais ? (or)",
+       "q": "How are the children?",
+       "x": "Les enfants sont là, mais ils sont fatigués.",
        "options": [
-        "ou",
-        "où",
-        "et"
-       ],
-       "answer": 0,
-       "why": "ou = or, with no accent."
-      },
-      {
-       "q": "Ce sont ___ amis. (my)",
-       "options": [
-        "mais",
-        "mes",
-        "met"
+        "pleased",
+        "tired",
+        "cold"
        ],
        "answer": 1,
-       "why": "mes = my."
+       "why": "fatigués = tired."
+      },
+      {
+       "q": "Who is here?",
+       "x": "Toute la famille est ici.",
+       "options": [
+        "the whole family",
+        "only the parents",
+        "nobody"
+       ],
+       "answer": 0,
+       "why": "toute la famille = the whole family."
       }
      ]
     },
@@ -1198,39 +1283,46 @@
      "title": "Fill the gap",
      "items": [
       {
-       "q": "Samia ___ une amie anglaise. (has)",
+       "q": "Samia ___ une amie anglaise.",
        "x": "a",
-       "why": "a = has."
+       "why": "a = has.",
+       "en": "Samia has an English friend."
       },
       {
        "q": "Nina habite ___ Besançon.",
        "x": "à",
-       "why": "à = in, before a town."
+       "why": "à = in, before a town.",
+       "en": "Nina lives in Besançon."
       },
       {
        "q": "Ils ___ une grande maison.",
        "x": "ont",
-       "why": "ont = have."
+       "why": "ont = have.",
+       "en": "They have a big house."
       },
       {
        "q": "Ils ___ gentils.",
        "x": "sont",
-       "why": "sont = are."
+       "why": "sont = are.",
+       "en": "They are kind."
       },
       {
        "q": "Mon père ___ ma mère sont jeunes.",
        "x": "et",
-       "why": "et = and."
+       "why": "et = and.",
+       "en": "My father and my mother are young."
       },
       {
        "q": "Il ___ petit.",
        "x": "est",
-       "why": "est = is."
+       "why": "est = is.",
+       "en": "He is small."
       },
       {
-       "q": "Vous êtes à Paris ___ à Lyon ? (or)",
+       "q": "Vous êtes à Paris ___ à Lyon ?",
        "x": "ou",
-       "why": "ou = or."
+       "why": "ou = or.",
+       "en": "Are you in Paris or in Lyon?"
       },
       {
        "q": "___ sont mes clés ?",
@@ -1238,7 +1330,8 @@
        "alts": [
         "où"
        ],
-       "why": "où = where."
+       "why": "où = where.",
+       "en": "Where are my keys?"
       }
      ]
     },
@@ -1306,6 +1399,625 @@
       {
        "x": "tout",
        "en": "all, whole"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write the colour of two things at home, and how you are today.",
+       "checks": [
+        {
+         "label": "A colour",
+         "type": "regex",
+         "pattern": "vert|bleu|blanc|noir|rouge|gris|jaune",
+         "flags": "i"
+        },
+        {
+         "label": "How you are",
+         "type": "regex",
+         "pattern": "je (ne )?suis|[çc]a va",
+         "flags": "i"
+        }
+       ],
+       "model": "La porte est verte et les fenêtres sont blanches. Je suis contente, mais un peu fatiguée."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-04-l4",
+   "title": "Jobs and forms",
+   "canDo": "say what you do, ask about work, and fill in a form",
+   "intro": "Say what you do and where you work, and write your details on a form. After être (to be), a job has no word for a.",
+   "words": [
+    {
+     "x": "un médecin",
+     "en": "a doctor"
+    },
+    {
+     "x": "un vendeur / une vendeuse",
+     "en": "a shop assistant"
+    },
+    {
+     "x": "un serveur / une serveuse",
+     "en": "a waiter, a waitress"
+    },
+    {
+     "x": "un coiffeur / une coiffeuse",
+     "en": "a hairdresser"
+    },
+    {
+     "x": "un cuisinier / une cuisinière",
+     "en": "a cook"
+    },
+    {
+     "x": "un restaurant",
+     "en": "a restaurant"
+    },
+    {
+     "x": "une entreprise",
+     "en": "a company"
+    },
+    {
+     "x": "au chômage",
+     "en": "unemployed"
+    },
+    {
+     "x": "retraité / retraitée",
+     "en": "retired"
+    },
+    {
+     "x": "un formulaire",
+     "en": "a form"
+    },
+    {
+     "x": "le nom de famille",
+     "en": "the surname"
+    },
+    {
+     "x": "la date de naissance",
+     "en": "the date of birth"
+    },
+    {
+     "x": "la nationalité",
+     "en": "the nationality"
+    },
+    {
+     "x": "signer",
+     "en": "to sign"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Jobs"
+    },
+    {
+     "t": "p",
+     "html": "<b>être + job</b>, with no word for a: <i>je suis médecin</i>, I'm a doctor. After <i>c'est</i> there is one: <i>c'est un médecin</i>."
+    },
+    {
+     "t": "table",
+     "head": [
+      "A man",
+      "A woman",
+      "English"
+     ],
+     "rows": [
+      [
+       "vendeur",
+       "vendeuse",
+       "shop assistant"
+      ],
+      [
+       "serveur",
+       "serveuse",
+       "waiter, waitress"
+      ],
+      [
+       "coiffeur",
+       "coiffeuse",
+       "hairdresser"
+      ],
+      [
+       "cuisinier",
+       "cuisinière",
+       "cook"
+      ],
+      [
+       "infirmier",
+       "infirmière",
+       "nurse"
+      ],
+      [
+       "professeur",
+       "professeure",
+       "teacher"
+      ],
+      [
+       "médecin",
+       "médecin",
+       "doctor"
+      ]
+     ],
+     "targetCols": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Many jobs in <b>-eur</b> have a feminine in <b>-euse</b>, and those in <b>-ier</b> have <b>-ière</b>."
+    },
+    {
+     "t": "h",
+     "text": "What do you do?"
+    },
+    {
+     "t": "list",
+     "items": [
+      "<i>Qu'est-ce que vous faites dans la vie ?</i>: What do you do? (polite)",
+      "<i>Tu fais quoi dans la vie ?</i>: What do you do? (to a friend)",
+      "<i>Je travaille dans un restaurant</i>: I work in a restaurant",
+      "<i>Je travaille pour une entreprise anglaise</i>: I work for an English company",
+      "<i>Je cherche du travail</i>: I'm looking for work",
+      "<i>Je suis au chômage</i>: I'm unemployed",
+      "<i>Je suis à la retraite, je suis retraité</i>: I'm retired (retraitée for a woman)"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ma mère est médecin à Lyon.",
+       "en": "My mother is a doctor in Lyon."
+      },
+      {
+       "x": "Mon frère est serveur dans un petit restaurant.",
+       "en": "My brother is a waiter in a small restaurant."
+      },
+      {
+       "x": "Sa femme est coiffeuse.",
+       "en": "His wife is a hairdresser."
+      },
+      {
+       "x": "Mon grand-père ne travaille pas, il est retraité.",
+       "en": "My grandfather doesn't work, he is retired."
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "On a form"
+    },
+    {
+     "t": "table",
+     "head": [
+      "French",
+      "English"
+     ],
+     "rows": [
+      [
+       "nom, nom de famille",
+       "surname"
+      ],
+      [
+       "prénom",
+       "first name"
+      ],
+      [
+       "date de naissance",
+       "date of birth"
+      ],
+      [
+       "lieu de naissance",
+       "place of birth"
+      ],
+      [
+       "nationalité",
+       "nationality"
+      ],
+      [
+       "adresse, code postal, ville",
+       "address, postcode, town"
+      ],
+      [
+       "numéro de téléphone",
+       "phone number"
+      ],
+      [
+       "profession",
+       "job"
+      ],
+      [
+       "signature",
+       "signature"
+      ]
+     ],
+     "targetCols": [
+      0
+     ]
+    },
+    {
+     "t": "p",
+     "html": "The day comes first: <b>03/05/1998</b> is 3 May 1998. Nationality is feminine on a form, like the word itself: <i>Nationalité : anglaise</i>."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Quelle est votre nationalité ?",
+       "en": "What is your nationality?"
+      },
+      {
+       "x": "Votre nom de famille, s'il vous plaît ?",
+       "en": "Your surname, please?"
+      },
+      {
+       "x": "Vous signez ici.",
+       "en": "You sign here."
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "html": "<b>Watch out:</b> <i>nom</i> on its own on a form is your surname, not your first name. <i>Je suis un serveur</i> is wrong. Say <i>Je suis serveur</i>."
+    }
+   ],
+   "rules": [
+    "I'm a doctor: je suis médecin (no un)",
+    "He's a waiter: il est serveur, c'est un serveur",
+    "-eur, -euse; -ier, -ière",
+    "What do you do?: Qu'est-ce que vous faites dans la vie ?",
+    "nom = surname, prénom = first name"
+   ],
+   "sets": [
+    {
+     "kind": "match",
+     "title": "Match the pairs",
+     "items": [
+      {
+       "x": "un serveur",
+       "en": "a waiter"
+      },
+      {
+       "x": "une cuisinière",
+       "en": "a cook (woman)"
+      },
+      {
+       "x": "un formulaire",
+       "en": "a form"
+      },
+      {
+       "x": "la date de naissance",
+       "en": "the date of birth"
+      },
+      {
+       "x": "retraité",
+       "en": "retired"
+      },
+      {
+       "x": "au chômage",
+       "en": "unemployed"
+      },
+      {
+       "x": "une entreprise",
+       "en": "a company"
+      }
+     ]
+    },
+    {
+     "kind": "choose",
+     "title": "Read and pick",
+     "items": [
+      {
+       "q": "Where does Tom work?",
+       "x": "Tom est cuisinier dans un restaurant.",
+       "options": [
+        "in a shop",
+        "in a school",
+        "in a restaurant"
+       ],
+       "answer": 2,
+       "why": "dans un restaurant = in a restaurant."
+      },
+      {
+       "q": "Is she working now?",
+       "x": "Elle est coiffeuse, mais elle est au chômage.",
+       "options": [
+        "Yes",
+        "No",
+        "Not said"
+       ],
+       "answer": 1,
+       "why": "au chômage = unemployed."
+      },
+      {
+       "q": "Someone asks « Qu'est-ce que vous faites dans la vie ? ». What do you answer?",
+       "options": [
+        "Je suis infirmière.",
+        "Je suis anglaise.",
+        "J'ai trente ans."
+       ],
+       "answer": 0,
+       "why": "The question asks what work you do."
+      },
+      {
+       "q": "The form says « Nom ». What do you write?",
+       "options": [
+        "your surname",
+        "your first name",
+        "your town"
+       ],
+       "answer": 0,
+       "why": "nom = surname, prénom = first name."
+      },
+      {
+       "q": "The form says « Date de naissance : 04/07/1990 ». When is the birthday?",
+       "options": [
+        "7 April",
+        "4 July",
+        "14 July"
+       ],
+       "answer": 1,
+       "why": "The day comes first."
+      },
+      {
+       "q": "Amélie's mother is a cook. Which sentence?",
+       "options": [
+        "Sa mère est cuisinier.",
+        "Sa mère est une cuisinier.",
+        "Sa mère est cuisinière."
+       ],
+       "answer": 2,
+       "why": "cuisinier has the feminine cuisinière; no word for a after est."
+      },
+      {
+       "q": "What does she want?",
+       "x": "Vous signez ici, s'il vous plaît.",
+       "options": [
+        "your address",
+        "your phone number",
+        "your signature"
+       ],
+       "answer": 2,
+       "why": "signer = to sign."
+      }
+     ]
+    },
+    {
+     "kind": "gap",
+     "title": "Fill the gap",
+     "items": [
+      {
+       "q": "Ma sœur est ___. (serveur)",
+       "x": "serveuse",
+       "en": "My sister is a waitress.",
+       "why": "serveur has the feminine serveuse."
+      },
+      {
+       "q": "Elle est ___. (coiffeur)",
+       "x": "coiffeuse",
+       "en": "She is a hairdresser.",
+       "why": "coiffeur has the feminine coiffeuse."
+      },
+      {
+       "q": "Quel est votre ___ de famille ?",
+       "x": "nom",
+       "en": "What is your surname?",
+       "why": "le nom de famille = the surname."
+      },
+      {
+       "q": "Quelle est votre date de ___ ?",
+       "x": "naissance",
+       "en": "What is your date of birth?",
+       "why": "la date de naissance = the date of birth."
+      },
+      {
+       "q": "Mon grand-père est ___.",
+       "x": "retraité",
+       "en": "My grandfather is retired. (one word)",
+       "why": "retraité, for a man."
+      },
+      {
+       "q": "Je travaille ___ une entreprise.",
+       "x": "pour",
+       "en": "I work for a company.",
+       "why": "pour = for."
+      },
+      {
+       "q": "Il cherche du ___.",
+       "x": "travail",
+       "en": "He is looking for work.",
+       "why": "du travail = work.",
+       "alts": [
+        "boulot"
+       ]
+      },
+      {
+       "q": "C'est ___ vendeur.",
+       "x": "un",
+       "en": "He is a shop assistant.",
+       "why": "c'est + un, une."
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "title": "Say it in French",
+     "help": "Type the whole sentence.",
+     "items": [
+      {
+       "en": "I'm a cook. (a woman)",
+       "x": "Je suis cuisinière.",
+       "why": "No word for a after je suis."
+      },
+      {
+       "en": "What do you do? (polite)",
+       "x": "Qu'est-ce que vous faites dans la vie ?",
+       "why": "faites goes with vous.",
+       "alts": [
+        "Vous faites quoi dans la vie ?",
+        "Que faites-vous dans la vie ?",
+        "Qu'est-ce que vous faites ?",
+        "Qu'est-ce que vous faites comme travail ?",
+        "Vous faites quoi comme travail ?",
+        "Quel est votre métier ?",
+        "Quel est votre travail ?",
+        "Quelle est votre profession ?",
+        "Vous faites quoi ?"
+       ]
+      },
+      {
+       "en": "My father is a doctor.",
+       "x": "Mon père est médecin.",
+       "why": "No word for a after est.",
+       "alts": [
+        "Mon père est docteur.",
+        "Mon papa est médecin."
+       ]
+      },
+      {
+       "en": "She works in a restaurant.",
+       "x": "Elle travaille dans un restaurant.",
+       "why": "dans = in."
+      },
+      {
+       "en": "I work for a small company.",
+       "x": "Je travaille pour une petite entreprise.",
+       "why": "petite goes before the noun.",
+       "alts": [
+        "Je travaille pour une petite société."
+       ]
+      },
+      {
+       "en": "My brother is unemployed.",
+       "x": "Mon frère est au chômage.",
+       "why": "au chômage = unemployed.",
+       "alts": [
+        "Mon frère est sans emploi.",
+        "Mon frère est sans travail."
+       ]
+      },
+      {
+       "en": "What is your date of birth? (polite)",
+       "x": "Quelle est votre date de naissance ?",
+       "why": "date is feminine: quelle.",
+       "alts": [
+        "C'est quoi, votre date de naissance ?",
+        "Votre date de naissance ?"
+       ]
+      },
+      {
+       "en": "My neighbour is a shop assistant. (a woman)",
+       "x": "Ma voisine est vendeuse.",
+       "why": "vendeur has the feminine vendeuse."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "title": "Put the words in order",
+     "items": [
+      {
+       "en": "He is a waiter in a small restaurant.",
+       "x": "Il est serveur dans un petit restaurant.",
+       "chips": [
+        "il",
+        "est",
+        "serveur",
+        "dans",
+        "un",
+        "petit",
+        "restaurant"
+       ]
+      },
+      {
+       "en": "My sister is not a doctor.",
+       "x": "Ma sœur n'est pas médecin.",
+       "chips": [
+        "ma",
+        "sœur",
+        "n'est",
+        "pas",
+        "médecin"
+       ]
+      },
+      {
+       "en": "They are looking for work.",
+       "x": "Ils cherchent du travail.",
+       "chips": [
+        "ils",
+        "cherchent",
+        "du",
+        "travail"
+       ]
+      },
+      {
+       "en": "My mother is retired.",
+       "x": "Ma mère est retraitée.",
+       "chips": [
+        "ma",
+        "mère",
+        "est",
+        "retraitée"
+       ]
+      },
+      {
+       "en": "What is your address?",
+       "x": "Quelle est votre adresse ?",
+       "chips": [
+        "quelle",
+        "est",
+        "votre",
+        "adresse"
+       ]
+      },
+      {
+       "en": "She works for an English company.",
+       "x": "Elle travaille pour une entreprise anglaise.",
+       "chips": [
+        "elle",
+        "travaille",
+        "pour",
+        "une",
+        "entreprise",
+        "anglaise"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you do and where you work or study. Then the job of someone in your family.",
+       "checks": [
+        {
+         "label": "What you do",
+         "type": "regex",
+         "pattern": "je (ne )?(suis|travaille|cherche)",
+         "flags": "i"
+        },
+        {
+         "label": "Where, or for whom",
+         "type": "regex",
+         "pattern": "\\b(dans|pour|[àa]|au)\\b",
+         "flags": "i"
+        },
+        {
+         "label": "Someone else",
+         "type": "regex",
+         "pattern": "\\b(mon|ma|mes)\\b.*\\b(est|sont|travaille|travaillent)\\b",
+         "flags": "i"
+        }
+       ],
+       "model": "Je suis professeure. Je travaille dans un lycée à Leeds. Mon frère est cuisinier et ma mère est retraitée."
       }
      ]
     }
@@ -1762,7 +2474,10 @@
     },
     {
      "x": "Ses parents sont à Leeds.",
-     "en": "Her parents are in Leeds."
+     "en": "Her parents are in Leeds.",
+     "alts": [
+      "Ces parents sont à Leeds."
+     ]
     },
     {
      "x": "Son frère est grand et gentil.",
@@ -1782,7 +2497,10 @@
     },
     {
      "x": "Où sont mes clés ?",
-     "en": "Where are my keys?"
+     "en": "Where are my keys?",
+     "alts": [
+      "Où sont mes clefs ?"
+     ]
     },
     {
      "x": "Elle a une jolie porte verte.",
@@ -2233,38 +2951,43 @@
   },
   {
    "kind": "gap",
-   "q": "Nina a ___ frère et une sœur. (a)",
+   "q": "Nina a ___ frère et une sœur.",
    "x": "un",
    "why": "frère is masculine: un.",
-   "lesson": "a1-04-l2"
+   "lesson": "a1-04-l2",
+   "en": "Nina has a brother and a sister."
   },
   {
    "kind": "gap",
-   "q": "Mes amis ___ gentils. (are)",
+   "q": "Mes amis ___ gentils.",
    "x": "sont",
    "why": "Nous sommes fits.",
-   "lesson": "a1-04-l3"
+   "lesson": "a1-04-l3",
+   "en": "My friends are kind."
   },
   {
    "kind": "gap",
-   "q": "Théo ___ un chien. (has)",
+   "q": "Théo ___ un chien.",
    "x": "a",
    "why": "Nous avons fits.",
-   "lesson": "a1-04-l3"
+   "lesson": "a1-04-l3",
+   "en": "Théo has a dog."
   },
   {
    "kind": "gap",
-   "q": "La porte est ___. (open)",
+   "q": "La fenêtre est ___.",
    "x": "ouverte",
-   "why": "A feminine door: ouverte.",
-   "lesson": "a1-04-l2"
+   "why": "A feminine window: ouverte.",
+   "lesson": "a1-04-l2",
+   "en": "The window is open."
   },
   {
    "kind": "gap",
-   "q": "Claire et Théo habitent ici avec ___ chat. (their)",
+   "q": "Claire et Théo habitent ici avec ___ chat.",
    "x": "leur",
    "why": "One cat, so leur without s.",
-   "lesson": "a1-04-l1"
+   "lesson": "a1-04-l1",
+   "en": "Claire and Théo live here with their cat."
   },
   {
    "kind": "order",
@@ -2293,6 +3016,45 @@
     "pas",
     "fatigués"
    ]
+  },
+  {
+   "kind": "choose",
+   "q": "A woman who sells shoes: which sentence?",
+   "options": [
+    "Elle est vendeuse.",
+    "Elle est vendeur.",
+    "Elle est la vendeur."
+   ],
+   "answer": 0,
+   "why": "vendeur has the feminine vendeuse.",
+   "lesson": "a1-04-l4"
+  },
+  {
+   "kind": "gap",
+   "q": "Mon père est ___, il travaille à Lyon.",
+   "en": "My father is a hairdresser, he works in Lyon.",
+   "x": "coiffeur",
+   "why": "coiffeur for a man; no word for a after est.",
+   "lesson": "a1-04-l4"
+  },
+  {
+   "kind": "type",
+   "en": "I work in a small restaurant.",
+   "x": "Je travaille dans un petit restaurant.",
+   "why": "petit goes before the noun.",
+   "lesson": "a1-04-l4"
+  },
+  {
+   "kind": "choose",
+   "q": "The form says « Prénom ». What do you write?",
+   "options": [
+    "your surname",
+    "your first name",
+    "your nationality"
+   ],
+   "answer": 1,
+   "why": "prénom = first name.",
+   "lesson": "a1-04-l4"
   }
  ]
 }

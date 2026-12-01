@@ -1,65 +1,75 @@
 {
  "hear": {
-  "from": "p-debate-electoral",
-  "title": "A television debate",
-  "kind": "news",
-  "speakersNote": "A radio newsreader talks about an election debate that took place the night before.",
+  "from": "long-a2-20",
+  "title": "A neighbour with white hair",
+  "kind": "talk",
+  "speakersNote": "A student gives a talk to her class about something that grows near her town.",
   "questions": [
    {
-    "q": "What was unusual about the debate?",
+    "q": "Why does Yuli begin by talking about a neighbour?",
     "options": [
-     "Two candidates who rarely clash argued openly",
-     "One of the candidates left in the middle of the evening",
-     "The candidates agreed with each other on almost everything"
+     "She wants people to guess who it is",
+     "She wants to thank an old woman",
+     "She has a problem with someone next door"
     ],
     "answer": 0
    },
    {
-    "q": "How did the viewers feel at the start?",
+    "q": "What is the weather like where this plant grows?",
     "options": [
-     "Bored by the long and careful speeches",
-     "Surprised at how tense it became",
-     "Pleased that the evening was so friendly"
+     "Dry for most of the year",
+     "Different several times in one day",
+     "Hot, with rain only at night"
     ],
     "answer": 1
    },
    {
-    "q": "What will probably be true by tomorrow?",
+    "q": "How does the plant get its water?",
     "options": [
-     "The candidates will hold a second debate",
-     "The whole debate will be shown again on television",
-     "Millions will have seen part of it online"
+     "Its roots look for it deep down",
+     "It waits for the rainy months",
+     "It catches it from the clouds"
     ],
     "answer": 2
    },
    {
-    "q": "What do the analysts think about the effect on the election?",
+    "q": "Why should people in the capital be grateful to it?",
     "options": [
-     "They doubt it will change the result much",
-     "They expect one candidate to win very easily",
-     "They think it will decide the whole election"
+     "It cleans the air they breathe",
+     "It helps to supply their water",
+     "It keeps the mountains warm"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is it so serious to cut one down?",
+    "options": [
+     "It takes a very long time to grow",
+     "It is the last one in the country",
+     "Its leaves keep the ground warm"
     ],
     "answer": 0
    },
    {
-    "q": "What does this tell you about the debate itself?",
+    "q": "What does Yuli ask the people who go up there to do?",
     "options": [
-     "Nobody wanted to talk about the candidates",
-     "The proposals did not get much space",
-     "The candidates talked mostly about transport"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does the speaker think about clashes like this one?",
-    "options": [
-     "They are worse than traditional speeches",
-     "They only really interest the journalists",
-     "They interest people more than speeches"
+     "To stay away from the mountain",
+     "To plant a new one each year",
+     "To keep to the path and make less noise"
     ],
     "answer": 2
+   },
+   {
+    "q": "How did Yuli and the plant compare last year?",
+    "options": [
+     "They were the same height",
+     "She was a little taller",
+     "The plant was much taller"
+    ],
+    "answer": 0
    }
-  ]
+  ],
+  "unit": "a2-13"
  },
  "talk": {
   "id": "b1-01-k1",
@@ -70,14 +80,14 @@
     "x": "Buenos días, joven. Mire esa basura en la calle, otra vez. ¿Qué le parece?",
     "en": "Good morning, young man. Look at that rubbish in the street, again. What do you think?",
     "hints": [
-     "Yo también",
+     "A mí también",
      "Es importante que",
      "Creo que"
     ],
     "model": [
      {
-      "x": "Buenos días. Yo también la veo muy mal. Es importante que la alcaldía la limpie.",
-      "en": "Good morning. I think it looks very bad too. It's important that the town hall cleans it up."
+      "x": "Buenos días. A mí también me parece muy mal. Es importante que la alcaldía la limpie.",
+      "en": "Good morning. I think it's very bad too. It's important that the town hall cleans it up."
      }
     ]
    },

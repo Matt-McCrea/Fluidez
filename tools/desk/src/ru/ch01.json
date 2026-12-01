@@ -324,53 +324,69 @@
        "why": "рука́ = hand.",
        "x": "рука́",
        "tr": "ruká"
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "Here is a bridge.",
+        "Here is the metro.",
+        "There is no bridge."
+       ],
+       "answer": 0,
+       "why": "вот = here is, мост = bridge.",
+       "x": "Вот мост.",
+       "tr": "Vot most."
+      },
+      {
+       "q": "Where is the metro?",
+       "options": [
+        "here",
+        "over there",
+        "nowhere"
+       ],
+       "answer": 1,
+       "why": "там = there.",
+       "x": "Метро́ там.",
+       "tr": "Mitró tam."
       }
      ]
     },
     {
      "kind": "type",
-     "title": "Say it in Russian",
-     "help": "Type the word in Russian letters. You can leave out the stress marks.",
+     "title": "Write it in Russian letters",
+     "help": "You see the meaning and the sound. Type the word in Russian letters. You can leave out the stress marks.",
      "items": [
       {
-       "en": "mum",
-       "x": "ма́ма",
-       "tr": "máma"
+       "en": "mum (máma)",
+       "x": "ма́ма"
       },
       {
-       "en": "cat",
-       "x": "кот",
-       "tr": "kot"
+       "en": "cat (kot)",
+       "x": "кот"
       },
       {
-       "en": "there",
-       "x": "там",
-       "tr": "tam"
+       "en": "there (tam)",
+       "x": "там"
       },
       {
-       "en": "no",
-       "x": "нет",
-       "tr": "net"
+       "en": "no (net)",
+       "x": "нет"
       },
       {
-       "en": "here is",
-       "x": "вот",
-       "tr": "vot"
+       "en": "here is (vot)",
+       "x": "вот"
       },
       {
-       "en": "nose",
-       "x": "нос",
-       "tr": "nos"
+       "en": "nose (nos)",
+       "x": "нос"
       },
       {
-       "en": "juice",
-       "x": "сок",
-       "tr": "sok"
+       "en": "juice (sok)",
+       "x": "сок"
       },
       {
-       "en": "sugar",
-       "x": "са́хар",
-       "tr": "sákhar"
+       "en": "sugar (sákhar)",
+       "x": "са́хар"
       }
      ]
     },
@@ -424,49 +440,79 @@
     {
      "kind": "gap",
      "title": "The missing letter",
-     "help": "Type the one missing letter.",
+     "help": "Type the one missing letter, in Russian.",
      "items": [
       {
        "q": "ко___ (cat)",
        "x": "т",
-       "why": "кот is cat.",
-       "tr": "t"
+       "why": "кот is cat."
       },
       {
        "q": "___ос (nose)",
        "x": "н",
-       "why": "нос is nose.",
-       "tr": "n"
+       "why": "нос is nose."
       },
       {
        "q": "са́___ар (sugar)",
        "x": "х",
-       "why": "са́хар has kh in the middle.",
-       "tr": "kh"
+       "why": "са́хар has kh in the middle."
       },
       {
        "q": "Мо___ква́ (Moscow)",
        "x": "с",
-       "why": "Москва́: М о с к в а.",
-       "tr": "s"
+       "why": "Москва́: М о с к в а."
       },
       {
        "q": "ру___а́ (hand)",
        "x": "к",
-       "why": "рука́: р у к а.",
-       "tr": "k"
+       "why": "рука́: р у к а."
       },
       {
        "q": "се___тра́ (sister)",
        "x": "с",
-       "why": "сестра́: с е с т р а.",
-       "tr": "s"
+       "why": "сестра́: с е с т р а."
       },
       {
        "q": "ме___ро́ (metro)",
        "x": "т",
-       "why": "метро́: м е т р о.",
-       "tr": "t"
+       "why": "метро́: м е т р о."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Who or what is near you? Write two short lines with Вот (here is).",
+       "checks": [
+        {
+         "label": "two lines with вот",
+         "type": "regex",
+         "pattern": "вот[\\s\\S]*вот",
+         "flags": "i"
+        },
+        {
+         "label": "a word you know",
+         "type": "contains",
+         "any": [
+          "мама",
+          "кот",
+          "нос",
+          "рука",
+          "сестра",
+          "сок",
+          "сахар",
+          "мост",
+          "метро",
+          "Москва",
+          "Кекс",
+          "окно",
+          "утро"
+         ]
+        }
+       ],
+       "model": "Вот ма́ма. Вот кот."
       }
      ]
     }
@@ -577,17 +623,21 @@
      "rows": [
       [
        "A friend, a child (ты)",
-       "Приве́т!",
-       "Пока́!",
-       "Как тебя́ зову́т?"
+       "Приве́т! (Privét!)",
+       "Пока́! (Paká!)",
+       "Как тебя́ зову́т? (Kak tibyá zavút?)"
       ],
       [
        "A stranger, someone older (вы)",
-       "Здра́вствуйте!",
-       "До свида́ния!",
-       "Как вас зову́т?"
+       "Здра́вствуйте! (Zdrástvuyti!)",
+       "До свида́ния! (Da svidániya!)",
+       "Как вас зову́т? (Kak vas zavút?)"
       ]
      ]
+    },
+    {
+     "t": "note",
+     "html": "In the Latin line, <b>y</b> after a consonant is a deep i, like the vowel in <i>bit</i> said far back: <b>ты</b> is <i>ty</i>. Beside a vowel it is the y of <i>yes</i>: <b>я</b> is <i>ya</i>. The small sign ʹ after a consonant makes it soft, as if a short y followed: <b>о́чень</b> is <i>óchinʹ</i>."
     },
     {
      "t": "p",
@@ -646,9 +696,53 @@
      ]
     },
     {
-     "t": "model",
-     "title": "Two short conversations",
-     "html": "<b>Э́мма:</b> Приве́т! Я Э́мма. Как тебя́ зову́т?<br><b>Ти́ма:</b> Меня́ зову́т Ти́ма. О́чень прия́тно. Как дела́?<br><b>Э́мма:</b> Хорошо́, спаси́бо. А у тебя́?<br><b>Ти́ма:</b> Норма́льно. Пока́!<br><br><b>Э́мма:</b> Здра́вствуйте! Как вас зову́т?<br><b>Ни́на Па́вловна:</b> Меня́ зову́т Ни́на Па́вловна. О́чень прия́тно.<br><b>Э́мма:</b> О́чень прия́тно. До свида́ния!"
+     "t": "h",
+     "text": "Two short conversations"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Э́мма: Приве́т! Я Э́мма. Как тебя́ зову́т?",
+       "en": "Hi! I'm Emma. What's your name?",
+       "tr": "Privét! Ya Émma. Kak tibyá zavút?"
+      },
+      {
+       "x": "Ти́ма: Меня́ зову́т Ти́ма. О́чень прия́тно. Как дела́?",
+       "en": "My name is Tima. Pleased to meet you. How are things?",
+       "tr": "Minyá zavút Tíma. Óchinʹ priyátna. Kak dilá?"
+      },
+      {
+       "x": "Э́мма: Хорошо́, спаси́бо. А у тебя́?",
+       "en": "Good, thanks. And you?",
+       "tr": "Kharashó, spasíba. A u tibyá?"
+      },
+      {
+       "x": "Ти́ма: Норма́льно. Пока́!",
+       "en": "Fine. Bye!",
+       "tr": "Narmálʹna. Paká!"
+      }
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Э́мма: Здра́вствуйте! Как вас зову́т?",
+       "en": "Hello! What is your name?",
+       "tr": "Zdrástvuyti! Kak vas zavút?"
+      },
+      {
+       "x": "Ни́на Па́вловна: Меня́ зову́т Ни́на Па́вловна. О́чень прия́тно.",
+       "en": "My name is Nina Pavlovna. Pleased to meet you.",
+       "tr": "Minyá zavút Nína Pávlavna. Óchinʹ priyátna."
+      },
+      {
+       "x": "Э́мма: О́чень прия́тно. До свида́ния!",
+       "en": "Pleased to meet you. Goodbye!",
+       "tr": "Óchinʹ priyátna. Da svidániya!"
+      }
+     ]
     },
     {
      "t": "note",
@@ -681,9 +775,9 @@
       {
        "q": "You meet a friend. What do you say?",
        "options": [
-        "Здра́вствуйте!",
-        "До свида́ния!",
-        "Приве́т!"
+        "Здра́вствуйте! (Zdrástvuyti!)",
+        "До свида́ния! (Da svidániya!)",
+        "Приве́т! (Privét!)"
        ],
        "answer": 2,
        "why": "Приве́т! = Hi!, to a friend or a child."
@@ -691,9 +785,9 @@
       {
        "q": "You meet an older neighbour. What do you say?",
        "options": [
-        "Здра́вствуйте!",
-        "Приве́т!",
-        "Пока́!"
+        "Здра́вствуйте! (Zdrástvuyti!)",
+        "Приве́т! (Privét!)",
+        "Пока́! (Paká!)"
        ],
        "answer": 0,
        "why": "Здра́вствуйте! = Hello!, with вы."
@@ -701,61 +795,77 @@
       {
        "q": "You want to know a child's name. What do you say?",
        "options": [
-        "Как вас зову́т?",
-        "Как тебя́ зову́т?",
-        "Меня́ зову́т…"
+        "Как вас зову́т? (Kak vas zavút?)",
+        "Как тебя́ зову́т? (Kak tibyá zavút?)",
+        "Меня́ зову́т… (Minyá zavút…)"
        ],
        "answer": 1,
        "why": "тебя́ goes with ты, вас goes with вы."
       },
       {
-       "q": "You want to know the name of a man you have just met at work. What do you say?",
+       "q": "Óchinʹ priyátna. What does this mean?",
        "options": [
-        "Как тебя́ зову́т?",
-        "Как дела́?",
-        "Как вас зову́т?"
+        "How are things?",
+        "Thank you.",
+        "Pleased to meet you."
        ],
        "answer": 2,
-       "why": "вас goes with вы."
+       "why": "You say it when you hear someone's name.",
+       "x": "О́чень прия́тно.",
+       "tr": "Óchinʹ priyátna."
       },
       {
-       "q": "You are leaving a shop. What do you say?",
+       "q": "A u vas? What does this mean?",
        "options": [
-        "До свида́ния!",
-        "Пока́!",
-        "Приве́т!"
+        "And you? (to a friend)",
+        "And you? (to a stranger)",
+        "What is your name?"
        ],
-       "answer": 0,
-       "why": "До свида́ния! = Goodbye!, with вы."
+       "answer": 1,
+       "why": "у вас goes with вы.",
+       "x": "А у вас?",
+       "tr": "A u vas?"
       },
       {
        "q": "You are leaving a friend's flat. What do you say?",
        "options": [
-        "Здра́вствуйте!",
-        "Пока́!",
-        "О́чень прия́тно."
+        "Здра́вствуйте! (Zdrástvuyti!)",
+        "Пока́! (Paká!)",
+        "О́чень прия́тно. (Óchinʹ priyátna.)"
        ],
        "answer": 1,
        "why": "Пока́! = Bye!, with ты."
       },
       {
-       "q": "Someone asks you this. Which answer fits?",
+       "q": "Kak dilá? Someone asks you this. Which answer fits?",
        "options": [
-        "Меня́ зову́т Э́мма.",
-        "До свида́ния.",
-        "Хорошо́, спаси́бо."
+        "Меня́ зову́т Э́мма. (Minyá zavút Émma.)",
+        "До свида́ния. (Da svidániya.)",
+        "Хорошо́, спаси́бо. (Kharashó, spasíba.)"
        ],
        "answer": 2,
        "why": "Как дела́? = How are things?",
        "x": "Как дела́?",
        "tr": "Kak dilá?"
+      },
+      {
+       "q": "Narmálʹna, spasíba. How is this person?",
+       "options": [
+        "not well",
+        "tired",
+        "fine"
+       ],
+       "answer": 2,
+       "why": "норма́льно = fine, all right.",
+       "x": "Норма́льно, спаси́бо.",
+       "tr": "Narmálʹna, spasíba."
       }
      ]
     },
     {
      "kind": "type",
      "title": "Say it in Russian",
-     "help": "You can leave out the stress marks.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "en": "Hi! (to a friend)",
@@ -815,81 +925,146 @@
      "help": "Match each phrase to its English meaning.",
      "items": [
       {
-       "x": "О́чень прия́тно.",
+       "x": "О́чень прия́тно. (Óchinʹ priyátna.)",
        "en": "Pleased to meet you.",
        "tr": "Óchinʹ priyátna."
       },
       {
-       "x": "Как дела́?",
+       "x": "Как дела́? (Kak dilá?)",
        "en": "How are things?",
        "tr": "Kak dilá?"
       },
       {
-       "x": "Пока́!",
+       "x": "Пока́! (Paká!)",
        "en": "Bye!",
        "tr": "Paká!"
       },
       {
-       "x": "Спаси́бо.",
+       "x": "Спаси́бо. (Spasíba.)",
        "en": "Thank you.",
        "tr": "Spasíba."
       },
       {
-       "x": "Норма́льно.",
+       "x": "Норма́льно. (Narmálʹna.)",
        "en": "Fine, all right.",
        "tr": "Narmálʹna."
       },
       {
-       "x": "Хорошо́.",
+       "x": "Хорошо́. (Kharashó.)",
        "en": "Good, well.",
        "tr": "Kharashó."
       },
       {
-       "x": "До́брый день!",
+       "x": "До́брый день! (Dóbryy denʹ!)",
        "en": "Good afternoon! (polite)",
        "tr": "Dóbryy denʹ!"
       },
       {
-       "x": "Пожа́луйста.",
+       "x": "Пожа́луйста. (Pazhálsta.)",
        "en": "Please. You are welcome.",
        "tr": "Pazhálsta."
       }
      ]
     },
     {
-     "kind": "order",
-     "title": "Put the words in order",
-     "help": "Build the phrase.",
+     "kind": "gap",
+     "title": "Fill the gap",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
-       "en": "What is your name? (polite)",
-       "x": "Как вас зову́т",
-       "tr": "Kak vas zavút"
+       "q": "Как ___ зову́т?",
+       "x": "вас",
+       "alts": [],
+       "en": "What is your name? (to a stranger) (Kak ___ zavút?)",
+       "why": "вас goes with вы.",
+       "tr": "vas"
       },
       {
-       "en": "My name is Vera.",
-       "x": "Меня́ зову́т Ве́ра",
-       "tr": "Minyá zavút Véra"
+       "q": "Как ___ зову́т?",
+       "x": "тебя́",
+       "alts": [],
+       "en": "What is your name? (to a friend) (Kak ___ zavút?)",
+       "why": "тебя́ goes with ты.",
+       "tr": "tibyá"
       },
       {
-       "en": "What is your name? (to a friend)",
-       "x": "Как тебя́ зову́т",
-       "tr": "Kak tibyá zavút"
+       "q": "Меня́ ___ Ве́ра.",
+       "x": "зову́т",
+       "alts": [],
+       "en": "My name is Vera. (Minyá ___ Véra.)",
+       "why": "They call me Vera.",
+       "tr": "zavút"
       },
       {
-       "en": "And you? (to a friend)",
-       "x": "А у тебя́",
-       "tr": "A u tibyá"
+       "q": "А у ___?",
+       "x": "тебя́",
+       "alts": [],
+       "en": "And you? (to a friend) (A u ___?)",
+       "why": "тебя́ goes with ты.",
+       "tr": "tibyá"
       },
       {
-       "en": "And you? (polite)",
-       "x": "А у вас",
-       "tr": "A u vas"
+       "q": "О́чень ___.",
+       "x": "прия́тно",
+       "alts": [],
+       "en": "Pleased to meet you. (Óchinʹ ___.)",
+       "why": "О́чень прия́тно = pleased to meet you.",
+       "tr": "priyátna"
       },
       {
-       "en": "Pleased to meet you.",
-       "x": "О́чень прия́тно",
-       "tr": "Óchinʹ priyátna"
+       "q": "До ___!",
+       "x": "свида́ния",
+       "alts": [],
+       "en": "Goodbye! (to a stranger) (Da ___!)",
+       "why": "До свида́ния goes with вы.",
+       "tr": "svidániya"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Say hello to a stranger, give your name and ask for theirs.",
+       "checks": [
+        {
+         "label": "hello",
+         "type": "contains",
+         "any": [
+          "здравствуйте",
+          "добрый день",
+          "доброе утро",
+          "добрый вечер",
+          "zdrastvuyti",
+          "zdravstvuyte",
+          "zdrástvuyti",
+          "dobryy den"
+         ]
+        },
+        {
+         "label": "your name",
+         "type": "contains",
+         "any": [
+          "меня зовут",
+          "я",
+          "minya zavut",
+          "menya zovut",
+          "ya"
+         ]
+        },
+        {
+         "label": "ask for theirs",
+         "type": "contains",
+         "any": [
+          "как вас зовут",
+          "а вас",
+          "kak vas zavut",
+          "kak vas zovut"
+         ]
+        }
+       ],
+       "model": "Здра́вствуйте! Меня́ зову́т Ве́ра. Как вас зову́т?"
       }
      ]
     }
@@ -989,19 +1164,19 @@
      "rows": [
       [
        "This is a house. / This is the house. / It is a house.",
-       "Э́то дом."
+       "Э́то дом. (Éta dom.)"
       ],
       [
        "This is a key.",
-       "Э́то ключ."
+       "Э́то ключ. (Éta klyuch.)"
       ],
       [
        "This is Emma.",
-       "Э́то Э́мма."
+       "Э́то Э́мма. (Éta Émma.)"
       ],
       [
        "Here is the teapot.",
-       "Вот ча́йник."
+       "Вот ча́йник. (Vot cháynik.)"
       ]
      ]
     },
@@ -1031,13 +1206,13 @@
      "rows": [
       [
        "a person or an animal",
-       "Кто э́то?",
-       "Э́то Ти́ма. Э́то кот."
+       "Кто э́то? (Kto éta?)",
+       "Э́то Ти́ма. Э́то кот. (Éta Tíma. Éta kot.)"
       ],
       [
        "a thing",
-       "Что э́то?",
-       "Э́то ча́йник. Э́то ключ."
+       "Что э́то? (Shto éta?)",
+       "Э́то ча́йник. Э́то ключ. (Éta cháynik. Éta klyuch.)"
       ]
      ]
     },
@@ -1096,9 +1271,33 @@
      "html": "<b>Э́то дом.</b> (This is a house.) and <b>Э́то дом?</b> (Is this a house?) have the same words. In the question the voice jumps up on the word you are asking about, here <b>дом</b>, and then falls."
     },
     {
-     "t": "model",
-     "title": "A short exchange",
-     "html": "<b>Ти́ма:</b> Что э́то?<br><b>Э́мма:</b> Э́то ча́йник.<br><b>Ти́ма:</b> Э́то чай?<br><b>Э́мма:</b> Нет, э́то не чай. Э́то ча́йник."
+     "t": "h",
+     "text": "A short conversation"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "x": "Ти́ма: Что э́то?",
+       "en": "What is this?",
+       "tr": "Shto éta?"
+      },
+      {
+       "x": "Э́мма: Э́то ча́йник.",
+       "en": "This is a teapot.",
+       "tr": "Éta cháynik."
+      },
+      {
+       "x": "Ти́ма: Э́то чай?",
+       "en": "Is this tea?",
+       "tr": "Éta chay?"
+      },
+      {
+       "x": "Э́мма: Нет, э́то не чай. Э́то ча́йник.",
+       "en": "No, this is not tea. This is a teapot.",
+       "tr": "Net, éta ni chay. Éta cháynik."
+      }
+     ]
     },
     {
      "t": "h",
@@ -1125,11 +1324,11 @@
      "help": "Choose the right question word or answer.",
      "items": [
       {
-       "q": "Which question fits this answer?",
+       "q": "Éta Tíma. Which question fits this answer?",
        "options": [
-        "Кто э́то?",
-        "Что э́то?",
-        "Как дела́?"
+        "Кто э́то? (Kto éta?)",
+        "Что э́то? (Shto éta?)",
+        "Как дела́? (Kak dilá?)"
        ],
        "answer": 0,
        "why": "Tima is a person.",
@@ -1137,23 +1336,23 @@
        "tr": "Éta Tíma."
       },
       {
-       "q": "Which question fits this answer?",
+       "q": "Éta ni chay. What does this mean?",
        "options": [
-        "Кто э́то?",
-        "Что э́то?",
-        "Как дела́?"
+        "This is not tea.",
+        "This is tea.",
+        "Is this tea?"
        ],
-       "answer": 1,
-       "why": "A window is a thing.",
-       "x": "Э́то окно́.",
-       "tr": "Éta aknó."
+       "answer": 0,
+       "why": "не = not.",
+       "x": "Э́то не чай.",
+       "tr": "Éta ni chay."
       },
       {
-       "q": "Which question fits this answer?",
+       "q": "Éta kot. Which question fits this answer?",
        "options": [
-        "Что э́то?",
-        "А у вас?",
-        "Кто э́то?"
+        "Что э́то? (Shto éta?)",
+        "А у вас? (A u vas?)",
+        "Кто э́то? (Kto éta?)"
        ],
        "answer": 2,
        "why": "Cats take кто, like people.",
@@ -1161,23 +1360,23 @@
        "tr": "Éta kot."
       },
       {
-       "q": "Which question fits this answer?",
+       "q": "Kto éta? What does this mean?",
        "options": [
-        "Что э́то?",
-        "Кто э́то?",
-        "Как вас зову́т?"
+        "What is this?",
+        "Who is this?",
+        "How is this?"
        ],
-       "answer": 0,
-       "why": "A teapot is a thing.",
-       "x": "Э́то ча́йник.",
-       "tr": "Éta cháynik."
+       "answer": 1,
+       "why": "кто = who.",
+       "x": "Кто э́то?",
+       "tr": "Kto éta?"
       },
       {
-       "q": "Which answer fits this question?",
+       "q": "Éta dom? Which answer fits this question?",
        "options": [
-        "Нет, э́то нет дом.",
-        "Нет, э́то не дом.",
-        "Не дом, э́то нет."
+        "Нет, э́то нет дом. (Net, éta net dom.)",
+        "Нет, э́то не дом. (Net, éta ni dom.)",
+        "Не дом, э́то нет. (Ni dom, éta net.)"
        ],
        "answer": 1,
        "why": "Нет = no. Не = not, right before the word.",
@@ -1185,7 +1384,7 @@
        "tr": "Éta dom?"
       },
       {
-       "q": "What does this mean?",
+       "q": "Éta aknó. What does this mean?",
        "options": [
         "This is the window and the door.",
         "Here is a window.",
@@ -1199,9 +1398,9 @@
       {
        "q": "\"This is not a key\": which one?",
        "options": [
-        "Э́то не ключ.",
-        "Э́то нет ключ.",
-        "Э́то ключ не."
+        "Э́то не ключ. (Éta ni klyuch.)",
+        "Э́то нет ключ. (Éta net klyuch.)",
+        "Э́то ключ не. (Éta klyuch ni.)"
        ],
        "answer": 0,
        "why": "Не goes right before the word: не ключ."
@@ -1209,9 +1408,9 @@
       {
        "q": "\"Is this a key?\": which one?",
        "options": [
-        "Э́то есть ключ?",
-        "Э́то ключ?",
-        "Что ключ?"
+        "Э́то есть ключ? (Éta yestʹ klyuch?)",
+        "Э́то ключ? (Éta klyuch?)",
+        "Что ключ? (Shto klyuch?)"
        ],
        "answer": 1,
        "why": "The same words as This is a key, with the voice up on ключ."
@@ -1221,7 +1420,7 @@
     {
      "kind": "type",
      "title": "Say it in Russian",
-     "help": "Leave out the stress marks if you like.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "en": "This is a house.",
@@ -1278,92 +1477,125 @@
     {
      "kind": "gap",
      "title": "Fill the gap",
-     "help": "Type the missing word.",
+     "help": "Type Russian letters, or the sounds in Latin letters. Stress marks are never needed.",
      "items": [
       {
        "q": "Э́то ___ дом, э́то кафе́. (not)",
        "x": "не",
        "why": "не = not.",
-       "tr": "ne"
+       "tr": "ne",
+       "en": "This is not a house, this is a cafe. (Éta ___ dom, éta kafé.)"
       },
       {
        "q": "___ э́то? Э́то Ти́ма. (who or what)",
        "x": "Кто",
        "why": "Tima is a person, so кто.",
-       "tr": "Kto"
+       "tr": "Kto",
+       "en": "Who is this? This is Tima. (___ éta? Éta Tíma.)"
       },
       {
        "q": "___ э́то? Э́то ча́йник. (who or what)",
        "x": "Что",
        "why": "A teapot is a thing, so что.",
-       "tr": "Shto"
+       "tr": "Shto",
+       "en": "What is this? This is a teapot. (___ éta? Éta cháynik.)"
       },
       {
        "q": "Э́то дом? ___, э́то не дом. (no)",
        "x": "Нет",
        "why": "нет = no.",
-       "tr": "Net"
+       "tr": "Net",
+       "en": "Is this a house? No, this is not a house. (Éta dom? ___, éta ni dom.)"
       },
       {
        "q": "Э́то дом? ___, э́то дом. (yes)",
        "x": "Да",
        "why": "да = yes.",
-       "tr": "Da"
+       "tr": "Da",
+       "en": "Is this a house? Yes, this is a house. (Éta dom? ___, éta dom.)"
       },
       {
        "q": "Вот дверь ___ окно́. (and)",
        "x": "и",
        "why": "и = and.",
-       "tr": "i"
+       "tr": "i",
+       "en": "Here are the door and the window. (Vot dverʹ ___ aknó.)"
       },
       {
        "q": "___ э́то? Э́то чай. (who or what)",
        "x": "Что",
        "why": "Tea is a thing, so что.",
-       "tr": "Shto"
+       "tr": "Shto",
+       "en": "What is this? This is tea. (___ éta? Éta chay.)"
       }
      ]
     },
     {
-     "kind": "order",
-     "title": "Put the words in order",
-     "help": "Build the sentence.",
+     "kind": "match",
+     "title": "Sentence and meaning",
+     "help": "Match each sentence to its meaning.",
      "items": [
       {
-       "en": "This is not a house, this is a cafe.",
-       "x": "Э́то не дом, э́то кафе́",
-       "tr": "Éta ni dom, éta kafé"
+       "x": "Э́то дом. (Éta dom.)",
+       "en": "This is a house.",
+       "tr": "Éta dom."
       },
       {
+       "x": "Э́то дом? (Éta dom?)",
+       "en": "Is this a house?",
+       "tr": "Éta dom?"
+      },
+      {
+       "x": "Э́то не дом. (Éta ni dom.)",
+       "en": "This is not a house.",
+       "tr": "Éta ni dom."
+      },
+      {
+       "x": "Вот дом. (Vot dom.)",
+       "en": "Here is the house.",
+       "tr": "Vot dom."
+      },
+      {
+       "x": "Кто э́то? (Kto éta?)",
        "en": "Who is this?",
-       "x": "Кто э́то",
-       "tr": "Kto éta",
-       "alts": [
-        "Э́то кто"
-       ]
+       "tr": "Kto éta?"
       },
       {
+       "x": "Что э́то? (Shto éta?)",
        "en": "What is this?",
-       "x": "Что э́то",
-       "tr": "Shto éta",
-       "alts": [
-        "Э́то что"
-       ]
+       "tr": "Shto éta?"
       },
       {
-       "en": "Here is the key.",
-       "x": "Вот ключ",
-       "tr": "Vot klyuch"
-      },
+       "x": "Вот ключ и дверь. (Vot klyuch i dverʹ.)",
+       "en": "Here are the key and the door.",
+       "tr": "Vot klyuch i dverʹ."
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
       {
-       "en": "No, this is not tea.",
-       "x": "Нет, э́то не чай",
-       "tr": "Net, éta ni chay"
-      },
-      {
-       "en": "Here are the teapot and the key.",
-       "x": "Вот ча́йник и ключ",
-       "tr": "Vot cháynik i klyuch"
+       "prompt": "Write what two things in your room are, and ask what something else is.",
+       "checks": [
+        {
+         "label": "two things with это",
+         "type": "regex",
+         "pattern": "(э\\u0301?то|[eé]ta)[\\s\\S]*(э\\u0301?то|[eé]ta)",
+         "flags": "i"
+        },
+        {
+         "label": "ask what it is",
+         "type": "contains",
+         "any": [
+          "что это",
+          "это что",
+          "shto eta"
+         ]
+        }
+       ],
+       "model": "Э́то окно́. Э́то дверь. Что э́то?"
       }
      ]
     }
@@ -2207,7 +2439,7 @@
   {
    "id": "a1-01-sc1",
    "title": "At the door",
-   "brief": "You are Emma, on the doorstep of 8 Garden Street. Nina Pavlovna, an older neighbour, opens the door. Use the polite вы.",
+   "brief": "You are Emma, on the doorstep of 8 Garden Street. Nina Pavlovna, an older neighbour, opens the door. Use the polite вы. Type Russian letters, or the sounds in Latin letters.",
    "turns": [
     {
      "npc": "Здра́вствуйте! Я Ни́на Па́вловна. Как вас зову́т?",
@@ -2234,7 +2466,7 @@
     {
      "npc": "Хорошо́, спаси́бо. А э́то кто? Э́то ма́ма?",
      "npcEn": "Good, thank you. And who is this? Is this your mum?",
-     "intent": "she is looking at a photo in your hand: say no, it is not your mum, it is your sister (сестра́)",
+     "intent": "she asks about the photo in your hand. Say no, it is not your mum, it is your sister (сестра́)",
      "accept": [
       "Нет, э́то не ма́ма. Э́то сестра́.",
       "Нет, э́то сестра́.",
@@ -2292,7 +2524,8 @@
      "model2": [
       {
        "x": "Здра́вствуйте, я Э́мма.",
-       "en": "Hello, I am Emma."
+       "en": "Hello, I am Emma.",
+       "tr": "Zdrástvuyti, ya Émma."
       }
      ]
     },
@@ -2370,7 +2603,7 @@
   {
    "id": "a1-01-w1",
    "title": "A first message",
-   "prompt": "Write a short first message to a neighbour: say hello, give your name and say you are pleased to meet them. Use вы.",
+   "prompt": "Write a short first message to a neighbour: say hello, give your name and say you are pleased to meet them. Use вы. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 6,
    "maxWords": 30,
    "plan": [
@@ -2389,7 +2622,9 @@
      "type": "contains",
      "any": [
       "здравствуйте",
-      "добрый день"
+      "добрый день",
+      "добрый вечер",
+      "доброе утро"
      ]
     },
     {
@@ -2401,7 +2636,10 @@
      "label": "pleased to meet you (О́чень прия́тно)",
      "type": "contains",
      "any": [
-      "очень приятно"
+      "очень приятно",
+      "приятно познакомиться",
+      "рада знакомству",
+      "рад знакомству"
      ]
     }
    ],
@@ -2410,7 +2648,7 @@
   {
    "id": "a1-01-w2",
    "title": "Five lines about a room",
-   "prompt": "Write five short lines about a photo or your room with Э́то and Вот. Two of the lines must say what something is not.",
+   "prompt": "Write five short lines about a photo or your room with Э́то and Вот. Two of the lines must say what something is not. Type Russian letters, or the sounds in Latin letters.",
    "minWords": 15,
    "plan": [
     "Name three things with Э́то or Вот.",
@@ -2502,9 +2740,9 @@
   {
    "q": "A stranger of your parents' age stops you. Which greeting do you use?",
    "options": [
-    "Здра́вствуйте!",
-    "Приве́т!",
-    "Пока́!"
+    "Здра́вствуйте! (Zdrástvuyti!)",
+    "Приве́т! (Privét!)",
+    "Пока́! (Paká!)"
    ],
    "answer": 0,
    "why": "Здра́вствуйте is for вы people.",
@@ -2512,11 +2750,11 @@
    "lesson": "a1-01-l2"
   },
   {
-   "q": "Which reply answers this question?",
+   "q": "Kak vas zavút? Which reply answers this question?",
    "options": [
-    "Хорошо́, спаси́бо.",
-    "Меня́ зову́т Э́мма.",
-    "До свида́ния!"
+    "Хорошо́, спаси́бо. (Kharashó, spasíba.)",
+    "Меня́ зову́т Э́мма. (Minyá zavút Émma.)",
+    "До свида́ния! (Da svidániya!)"
    ],
    "answer": 1,
    "why": "The question asks for your name.",
@@ -2528,9 +2766,9 @@
   {
    "q": "Which question asks about a person?",
    "options": [
-    "Что э́то?",
-    "Как дела́?",
-    "Кто э́то?"
+    "Что э́то? (Shto éta?)",
+    "Как дела́? (Kak dilá?)",
+    "Кто э́то? (Kto éta?)"
    ],
    "answer": 2,
    "why": "Кто is for people and animals.",
@@ -2538,44 +2776,49 @@
    "lesson": "a1-01-l3"
   },
   {
-   "q": "Э́то ___ дом, э́то кафе́. (not)",
+   "q": "Э́то ___ кафе́, э́то дом. (not)",
    "x": "не",
    "why": "не = not.",
-   "tr": "ne",
+   "tr": "ni",
    "kind": "gap",
-   "lesson": "a1-01-l3"
+   "lesson": "a1-01-l3",
+   "en": "This is not a cafe, this is a house. (Éta ___ kafé, éta dom.)"
   },
   {
    "kind": "gap",
-   "q": "___ э́то? Э́то Ти́ма. (who or what)",
+   "q": "___ э́то? Э́то Э́мма. (who or what)",
    "x": "Кто",
-   "why": "Tima is a person, so кто.",
+   "why": "Emma is a person, so кто.",
    "lesson": "a1-01-l3",
-   "tr": "Kto"
+   "tr": "Kto",
+   "en": "Who is this? This is Emma. (___ éta? Éta Émma.)"
   },
   {
    "kind": "gap",
-   "q": "___ э́то? Э́то ча́йник. (who or what)",
+   "q": "___ э́то? Э́то окно́. (who or what)",
    "x": "Что",
-   "why": "A teapot is a thing, so что.",
+   "why": "A window is a thing, so что.",
    "lesson": "a1-01-l3",
-   "tr": "Shto"
+   "tr": "Shto",
+   "en": "What is this? This is a window. (___ éta? Éta aknó.)"
   },
   {
    "kind": "gap",
-   "q": "Как ___ зову́т? (to a stranger: what is your name?)",
-   "x": "вас",
-   "why": "вас is the вы form.",
+   "q": "Приве́т! Как ___ зову́т?",
+   "x": "тебя́",
+   "why": "тебя́ is the ты form.",
    "lesson": "a1-01-l2",
-   "tr": "vas"
+   "tr": "tibyá",
+   "en": "Hi! What is your name? (to a friend) (Privét! Kak ___ zavút?)"
   },
   {
    "kind": "gap",
-   "q": "___ зову́т Э́мма. (My name is Emma.)",
+   "q": "___ зову́т Ти́ма.",
    "x": "Меня́",
    "why": "Меня́ зову́т is my name is.",
    "lesson": "a1-01-l2",
-   "tr": "Minyá"
+   "tr": "Minyá",
+   "en": "My name is Tima. (___ zavút Tíma.)"
   },
   {
    "kind": "type",
@@ -2593,10 +2836,10 @@
   },
   {
    "kind": "type",
-   "en": "No, this is not a window.",
-   "x": "Нет, э́то не окно́.",
+   "en": "No, this is not a house.",
+   "x": "Нет, э́то не дом.",
    "lesson": "a1-01-l3",
-   "tr": "Net, éta ni aknó."
+   "tr": "Net, éta ni dom."
   },
   {
    "kind": "type",
@@ -2606,18 +2849,21 @@
    "tr": "Vot cháynik."
   },
   {
-   "kind": "order",
-   "en": "What is your name? (to a friend)",
-   "x": "Как тебя́ зову́т",
+   "kind": "type",
+   "en": "Hello! How are you? (to a friend)",
+   "x": "Приве́т! Как дела́?",
    "lesson": "a1-01-l2",
-   "tr": "Kak tibyá zavút"
+   "tr": "Privét! Kak dilá?",
+   "alts": [
+    "Приве́т, как дела́?"
+   ]
   },
   {
-   "kind": "order",
-   "en": "This is not a house, this is a cafe.",
-   "x": "Э́то не дом, э́то кафе́",
+   "kind": "type",
+   "en": "This is not Tima, this is Emma.",
+   "x": "Э́то не Ти́ма, э́то Э́мма.",
    "lesson": "a1-01-l3",
-   "tr": "Éta ni dom, éta kafé"
+   "tr": "Éta ni Tíma, éta Émma."
   }
  ]
 }

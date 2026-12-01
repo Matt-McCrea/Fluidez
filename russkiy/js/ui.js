@@ -88,8 +88,9 @@ window.UI = (function () {
   }
   /* Card text: *word* marks Russian inside English; the rest is run through mixed(). */
   function rich(parent, text) {
-    String(text == null ? '' : text).split(/(\*[^*]+\*)/).forEach(function (part) {
+    String(text == null ? '' : text).split(/(\*[^*]+\*|_[^_\s]+_)/).forEach(function (part) {
       if (!part) return;
+      if (/^_[^_\s]+_$/.test(part)) { parent.appendChild(ru(part.slice(1, -1), 'ital')); return; }      // _т_: in italics
       if (/^\*[^*]+\*$/.test(part)) {
         var inner = part.slice(1, -1);
         if (hasRussian(inner)) parent.appendChild(ru(inner));
@@ -115,7 +116,7 @@ window.UI = (function () {
     var b = document.createElement('button');
     b.className = 'spk' + (cls ? ' ' + cls : '');
     b.type = 'button';
-    b.textContent = '🔊';
+    b.appendChild(window.Round ? window.Round.icon() : document.createTextNode('🔊'));
     b.setAttribute('aria-label', 'Hear it');
     b.addEventListener('click', function (e) {
       if (e && e.stopPropagation) e.stopPropagation();

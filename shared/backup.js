@@ -30,7 +30,7 @@ window.Backup = (function () {
     en: {
       title: 'Backup', lead: 'Keep your progress safe, or move it to another phone. Importing adds to what is here and never overwrites it.',
       export: 'Save a backup file', exported: 'Backup saved: ', exportNone: 'Nothing to back up yet.',
-      import: 'Load a backup file', importing: 'Reading the file...', bad: 'That file is not a backup from this app: ',
+      import: 'Load a backup file', importing: 'Reading the file...', bad: 'That file is not a backup from this app.',
       done: 'Merged ', keys: ' items. Reload to see them.', reload: 'Reload the app', back: 'Back',
       too: 'That file is too large.', empty: 'The file has nothing in it for this app.', share: 'Backup of '
     },
@@ -234,7 +234,7 @@ window.Backup = (function () {
       var rd = new FileReader();
       rd.onload = function () {
         var v = validate(String(rd.result || ''), ns);
-        if (!v.ok) { say(v.error === 'empty' ? T.empty : v.error === 'size' ? T.too : T.bad + (v.error.indexOf('ns:') === 0 ? v.error.slice(3) : '')); return; }
+        if (!v.ok) { say(v.error === 'empty' ? T.empty : v.error === 'size' ? T.too : T.bad); return; }
         var n = apply(v.data, ns);
         say(T.done + n + T.keys);
         var rl = el('button', 'bk-btn bk-go arc-wtbtn', T.reload); rl.type = 'button';

@@ -8,14 +8,19 @@ const run = (f, w) => { w.window = w; vm.createContext(w); vm.runInContext(fs.re
 const maps = {}; fs.readdirSync(D + 'audio').filter(f => /\.js$/.test(f)).sort().forEach(f => run(D + 'audio/' + f, { Desk: { audio: (m, n) => { maps[f.slice(0, -3)] = { m: m, n: n }; } } }));
 // the unit that has the line in a bundle of its own
 const find = (x, not) => Object.keys(maps).find(id => { const c = id !== not && maps[id].m[fnv(x)]; return c && maps[id].n[c[0]].indexOf(id + '-') === 0; });
+// a line whose spelling was corrected but which sounds the same: [new text, the text that was recorded]
+const SAME = { es: [['Cuando entramos al café, buscamos la mesa de siempre cerca de la ventana.', 'Cuando entramos a el café, buscamos la mesa de siempre cerca de la ventana.']] }[lang] || [];
 let made = 0;
 fs.readdirSync(D + 'ch').filter(f => /^[a-c]\d-\d\d\.js$/.test(f)).sort().forEach(f => {
   let ch; run(D + 'ch/' + f, { Desk: { chapter: c => { ch = c; } } });
   if (!maps[ch.id] && !(ch.hear || ch.talk)) return;
   const mine = maps[ch.id] = maps[ch.id] || { m: {}, n: [] }, lines = [], known = x => !!(mine.m[fnv(x)] || find(x, ch.id)), whole = a => { if (a.every(known)) a.forEach(x => lines.push(x)); };
   let n = 0, before = JSON.stringify([mine.m, mine.n]);
-  const own = mine.n.filter(x => x.indexOf(ch.id + '-') === 0).length; Object.keys(mine.m).forEach(k => { if (mine.m[k][0] >= own) delete mine.m[k]; }); mine.n.length = own;   // made fresh each time
+  const isOwn = x => x.indexOf(ch.id + '-') === 0, ownN = mine.n.filter(isOwn), at = mine.n.map(x => ownN.indexOf(x));   // own bundles may stand after linked ones
+  Object.keys(mine.m).forEach(k => { const i = at[mine.m[k][0]]; if (!(i >= 0)) delete mine.m[k]; else mine.m[k][0] = i; }); mine.n.length = 0; ownN.forEach(x => mine.n.push(x));   // made fresh each time
+  SAME.forEach(p => { if (mine.m[fnv(p[1])] && !mine.m[fnv(p[0])]) { mine.m[fnv(p[0])] = mine.m[fnv(p[1])]; n++; } });
   (ch.texts || []).concat(ch.hear || []).forEach(t => whole([].concat(...t.paras).map(s => s.x)));   // a text or a model answer is heard whole or not at all
+  (ch.scenes || []).forEach(c => c.turns.forEach(t => lines.push(t.npc)));   // a conversation that stands in another unit than it was recorded with
   (ch.talk || []).forEach(t => t.prompts.forEach(p => { if (p.x) lines.push(p.x); [p.model, p.model2].forEach(m => whole((m || []).map(s => s.x))); }));
   lines.forEach(x => {
     const k = fnv(x); if (mine.m[k]) return; const from = find(x, ch.id); if (!from) return;

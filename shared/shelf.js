@@ -19,7 +19,31 @@ window.Shelf = (function () {
   }
   function toTop() { try { if (typeof window.scrollTo === 'function') window.scrollTo(0, 0); } catch (e) {} }
   var LANG = 'en';
-  function init(o) { if (o.lang) LANG = o.lang; }
+  function init(o) { if (o.lang) LANG = o.lang; watchFocus(); }
+  /* A new screen: its title has the focus, so that it is read out, unless the screen has put it somewhere itself. */
+  var watching = false;
+  function watchFocus() {
+    if (watching || typeof MutationObserver === 'undefined' || !document.getElementById) return;
+    watching = true;
+    function start() {
+      var host = document.getElementById('stage-host'), first = true, t = null;
+      if (!host) return;
+      new MutationObserver(function () {
+        if (first) { first = false; return; }              // the app has just opened
+        clearTimeout(t);
+        t = setTimeout(function () {
+          var a = document.activeElement;
+          if (a && a !== document.body && host.contains(a)) return;
+          if (host.querySelector('.g-shell')) return;
+          var h = host.querySelector('h2, .arc-brand, .hoy-top b, .g-over-eyebrow');
+          if (!h) return;
+          h.setAttribute('tabindex', '-1');
+          try { h.focus({ preventScroll: true }); } catch (e) { /* none */ }
+        }, 60);
+      }).observe(host, { childList: true });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  }
   /* The foreign name, small: text, or a node the app has made. */
   function small(cls, f) {
     var s = el('span', cls);
@@ -76,9 +100,11 @@ window.Shelf = (function () {
     top.appendChild(lv);
     wrap.appendChild(top);
     if (o.above) wrap.appendChild(o.above);
-    if (o.hoy) { if (o.novice) o.hoy.className += ' big'; wrap.appendChild(o.hoy); }
+    var lead = o.playFirst && o.play;                        // the app's own way in comes before Today (a new learner of letters)
+    if (lead) wrap.appendChild(playCard(o.play));
+    if (o.hoy) { if (o.novice && !lead) o.hoy.className += ' big'; wrap.appendChild(o.hoy); }
     (o.cards || []).forEach(function (c) { if (c) wrap.appendChild(c); });
-    if (o.play) wrap.appendChild(playCard(o.play, o.novice && o.hoy));
+    if (o.play && !lead) wrap.appendChild(playCard(o.play, o.novice && o.hoy));
     if (o.main) wrap.appendChild(tiles('arc-main', o.main));
     if (o.games && o.games.length) {
       wrap.appendChild(el('h3', 'arc-h', 'Games at your level'));
@@ -116,7 +142,7 @@ window.Shelf = (function () {
     }
     pick('I am new', o.isNew, function () { o.on('A1', true); }, 'new');
     (o.levels || []).forEach(function (x) { pick(x[0], x[1], function () { o.on(x[0], false); }); });
-    if (o.test) pick('Not sure', 'Take a short test: up to ' + o.test.n + ' questions', o.test.on);
+    if (o.test) pick('Not sure', 'Take a short test: up to ' + o.test.n + ' questions' + (o.test.note ? '. ' + o.test.note : ''), o.test.on);
     wrap.appendChild(list);
     wrap.appendChild(el('p', 'arc-sub arc-fine', 'You can change it any time.'));
     return wrap;
@@ -137,22 +163,25 @@ window.Shelf = (function () {
     return bar;
   }
 
+  /* A switch: on or off, at the end of its row. */
+  function toggle(text, get, set) {
+    var b = button('arc-row plain arc-switch', null, function () { set(!get()); paint(); }), k = el('i', 'arc-sw');
+    b.setAttribute('role', 'switch');
+    b.appendChild(el('span', null, text));
+    var w = el('small', null, '');
+    b.appendChild(w); b.appendChild(k);
+    function paint() { var on = !!get(); b.setAttribute('aria-checked', on ? 'true' : 'false'); w.textContent = on ? 'on' : 'off'; }
+    paint();
+    return b;
+  }
   /* SETTINGS. o = { top, rows [nodes], tones { get, set }, foot } */
   function settings(o) {
     var wrap = el('div', 'arc-stats arc-settings');
     wrap.appendChild(o.top);
     var rows = el('div', 'arc-rows');
     (o.rows || []).forEach(function (r) { if (r) rows.appendChild(r); });
-    if (window.Voice && o.voice) {
-      var v = row('', '', function () { window.Voice.setMuted(!window.Voice.muted()); paintV(); }, 'plain');
-      var paintV = function () { v.firstChild.textContent = window.Voice.muted() ? 'Voice: off' : 'Voice: on'; };
-      paintV(); rows.appendChild(v);
-    }
-    if (o.tones) {
-      var t = row('', '', function () { o.tones.setSilent(!o.tones.silent()); paintT(); }, 'plain');
-      var paintT = function () { t.firstChild.textContent = o.tones.silent() ? 'Game tones: off' : 'Game tones: on'; };
-      paintT(); rows.appendChild(t);
-    }
+    if (window.Voice && o.voice) rows.appendChild(toggle('Voice', function () { return !window.Voice.muted(); }, function (on) { window.Voice.setMuted(!on); }));
+    if (o.tones) rows.appendChild(toggle('Game tones', function () { return !o.tones.silent(); }, function (on) { o.tones.setSilent(!on); }));
     wrap.appendChild(rows);
     if (o.foot) wrap.appendChild(el('div', 'arc-foot', o.foot));
     return wrap;
@@ -273,7 +302,7 @@ window.Shelf = (function () {
     wrap.appendChild(o.top);
     var pos = el('div', 'arc-check-pos');
     pos.appendChild(title(el('b'), o.unit, o.foreign));
-    pos.appendChild(el('span', null, ' · ' + (o.at + 1) + ' of ' + o.of));
+    pos.appendChild(el('span', null, ' · ' + (o.at + 1) + ' of ' + o.of + (o.steps ? ' · topic ' + Math.min(o.steps, o.step + 1) + ' of ' + o.steps : '')));
     wrap.appendChild(pos);
     wrap.appendChild(bar(o.step + o.at / Math.max(1, o.of), o.steps));
     var it = o.item;
@@ -307,6 +336,22 @@ window.Shelf = (function () {
     return wrap;
   }
 
+  /* What a check showed, in one line. res: { unit: 'dominado' | 'casi' | 'aprender' | 'sin' }, as far as it went. */
+  function checkVerdict(res) {
+    var got = 0, n = 0;
+    Object.keys(res).forEach(function (k) { if (res[k] && res[k] !== 'sin') { n++; if (res[k] === 'dominado') got++; } });
+    return !n ? 'Nothing was answered.' : got === n ? 'Got all of it: ' + n + (n === 1 ? ' topic.' : ' topics.') : 'Got ' + got + ' of ' + n + (n === 1 ? ' topic' : ' topics') + '. ' + (n - got) + ' to learn.';
+  }
+  /* The dots of the topic chips, explained. */
+  function key() {
+    var k = el('p', 'arc-key');
+    [['dominado', 'got it'], ['casi', 'nearly'], ['aprender', 'to learn'], ['sin', 'not tried']].forEach(function (x) {
+      var i = el('span', 'arc-key-i'); i.setAttribute('data-s', x[0]);
+      i.appendChild(el('i', 'arc-tdot')); i.appendChild(document.createTextNode(x[1]));
+      k.appendChild(i);
+    });
+    return k;
+  }
   /* THE WORD TEST: endless, no clock, no score: one word at a time down the list, the English shown, the foreign word typed.
    * o = { screen(), hue, foreign, live() (the screen is still ours), start, GI, text(e), store { load, save }, voice, UI, done, fromStart, sfx } */
   function wordTest(o) {
@@ -429,5 +474,5 @@ window.Shelf = (function () {
   }
 
   return { init: init, title: title, tile: tile, tiles: tiles, row: row, home: home, welcome: welcome, start: start, settings: settings,
-    promptNode: promptNode, placement: placement, checkQuestion: checkQuestion, wordTest: wordTest, el: el, clear: clear, button: button, toTop: toTop };
+    promptNode: promptNode, placement: placement, checkQuestion: checkQuestion, checkVerdict: checkVerdict, key: key, toggle: toggle, wordTest: wordTest, el: el, clear: clear, button: button, toTop: toTop };
 })();

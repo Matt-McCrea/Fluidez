@@ -313,12 +313,16 @@ const KOF = /[tkfspxc]$|ch$/;
 function wwTemplate(it, a, v) {
   const m = marker(it.t, it.q), pre = m ? m + ': ' : '';
   const stem = STEM(v), p = it.p === 'u' ? 'u' : it.p;
-  const ending = a.length > stem.length && a.indexOf(stem) === 0 ? a.slice(stem.length) : null;
+  const bareA = NL.splitSep(v, a); // a joined form (als hij opbelde) is judged on the verb part
+  const ending = bareA.length > stem.length && bareA.indexOf(stem) === 0 ? bareA.slice(stem.length) : null;
+  const oddPresent = /^(zijn|kunnen|mogen|willen|zullen)$/.test(v.v);
   let w, wn;
   switch (it.t) {
     case 'ott': {
       const pron = p === 'jij' && it.inv ? 'jij after the verb' : p;
-      if (p === 'ik' || (p === 'jij' && it.inv)) w = `${cap(pron)}: ${v.v} takes the stem, no ending${a === stem ? '' : ', here ' + a}.`;
+      if (oddPresent && ['wij', 'jullie', 'zij'].indexOf(p) === -1) w = `${cap(pron)}: the present of ${v.v} is irregular, ${a}.`;
+      else if (p === 'ik' || (p === 'jij' && it.inv)) w = `${cap(pron)}: ${v.v} takes the stem, no ending${bareA === stem ? '' : ', here ' + a}.`;
+      else if ((p === 'jij' || p === 'u' || p === 'hij') && bareA === stem && /t$/.test(stem)) w = `${cap(p)}: the stem ends in t already, so ${a}.`;
       else if (p === 'jij' || p === 'u' || p === 'hij') w = ending === 't' ? `${cap(p)}: stem plus t, ${a}.` : `${cap(p)}: the present of ${v.v} is ${a}.`;
       else w = `${cap(p)}: the plural present is the infinitive, ${a}.`;
       wn = (m ? m + ': ' : '') + 'de tegenwoordige tijd.'; if (!m) w = pre + w; else w = pre + 'present tense. ' + w;
@@ -353,7 +357,7 @@ function wwTemplate(it, a, v) {
     }
     case 'toek': w = it.v === 'gaan' ? `${pre}gaan + infinitive: the near future, here ${a}.` : `${pre}the future uses zullen: ${a}.`; wn = (m ? m + ': ' : '') + 'de toekomende tijd met zullen.'; break;
     case 'cond': w = `${pre}polite or unreal: zou or zouden, here ${a}.`; wn = 'Beleefd of onwerkelijk: zou, zouden.'; break;
-    default: w = `Imperative: the stem of ${v.v}, ${a}, no ending.`; wn = 'De gebiedende wijs: de stam.';
+    default: w = v.v === 'zijn' ? `The command form of zijn is ${a}.` : `Imperative: the stem of ${v.v}, ${a}, no ending.`; wn = 'De gebiedende wijs: de stam.';
   }
   return { w: w.length <= 110 ? w : w.slice(0, 107).replace(/[ ,.]+\S*$/, '') + '.', wn };
 }
@@ -418,6 +422,8 @@ function gate(it) {
   if (typeof it.q !== 'string' || (it.q.match(/___/g) || []).length !== 1) return 'q needs exactly one ___';
   if (!it.e) return 'no English';
   if (!it.w) return 'no w';
+  for (const f of ['w', 'wn', 'wf']) if (it[f] !== undefined && typeof it[f] !== 'string') return f + ' is not one line of text';
+  { const ss = it.w.split(/(?<=\.)\s+/); if (uniq(ss).length !== ss.length || /: the (\w+)\. \1:/i.test(it.w)) return 'note says the same thing twice'; }
   if (it.w.length > 110) return 'w over 110 chars';
   for (const f of ['q', 'e', 'w', 'wn']) if (it[f] && dash(it[f])) return 'dash in ' + f;
   const n = toks(it.q.replace(/\([^)]*\)/g, '')).length;

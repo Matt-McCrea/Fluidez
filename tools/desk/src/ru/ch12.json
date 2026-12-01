@@ -390,15 +390,40 @@
        "why": "Going on, so бу́ду + imperfective."
       },
       {
-       "q": "Ве́чером я вам ___.",
-       "en": "In the evening I will help you.",
+       "q": "When will the speaker be in Moscow?",
        "options": [
-        "помогу́",
-        "бу́ду помо́чь",
-        "помогла́"
+        "the day after tomorrow",
+        "tomorrow",
+        "in a week"
        ],
        "answer": 0,
-       "why": "Perfective, with no бу́ду: помогу́."
+       "why": "послеза́втра = the day after tomorrow.",
+       "x": "Послеза́втра я бу́ду в Москве́.",
+       "tr": "Paslizáftra ya búdu v Maskvé."
+      },
+      {
+       "q": "When will the speaker ring?",
+       "options": [
+        "in a week",
+        "in a year",
+        "tomorrow"
+       ],
+       "answer": 0,
+       "why": "че́рез неде́лю = in a week.",
+       "x": "Я тебе́ позвоню́ че́рез неде́лю.",
+       "tr": "Ya tibé pazvanyú chéris nidélyu."
+      },
+      {
+       "q": "When will they be at home?",
+       "options": [
+        "if it snows",
+        "if it rains",
+        "if it is cold"
+       ],
+       "answer": 1,
+       "why": "е́сли = if, дождь = rain.",
+       "x": "Е́сли бу́дет дождь, мы бу́дем до́ма.",
+       "tr": "Yésli búdit doshtʹ, my búdim dóma."
       }
      ]
     },
@@ -562,6 +587,47 @@
        "x": "план",
        "en": "plan",
        "tr": "plan"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write what you will do tomorrow and one thing you will get done in a week.",
+       "checks": [
+        {
+         "label": "when",
+         "type": "contains",
+         "any": [
+          "завтра",
+          "послезавтра",
+          "через"
+         ]
+        },
+        {
+         "label": "will",
+         "type": "contains",
+         "any": [
+          "буду",
+          "напишу",
+          "сделаю",
+          "куплю",
+          "позвоню",
+          "скажу",
+          "помогу",
+          "пойду",
+          "поеду",
+          "прочитаю",
+          "посмотрю",
+          "открою",
+          "найду",
+          "дам"
+         ]
+        }
+       ],
+       "model": "За́втра я бу́ду рабо́тать весь день. Че́рез неде́лю я напишу́ письмо́ ма́ме."
       }
      ]
     }
@@ -915,15 +981,16 @@
        "why": "с ним = with him."
       },
       {
-       "q": "Ты идёшь с ___?",
-       "en": "Are you coming with us?",
+       "q": "What does this mean?",
        "options": [
-        "нас",
-        "на́ми",
-        "мы"
+        "Where did you go for a walk?",
+        "Who went for a walk?",
+        "Who did you go for a walk with?"
        ],
-       "answer": 1,
-       "why": "с на́ми = with us."
+       "answer": 2,
+       "why": "с кем = with whom.",
+       "x": "С кем ты гуля́ла?",
+       "tr": "S kem ty gulyála?"
       },
       {
        "q": "Мы ___ идём в кафе́.",
@@ -935,6 +1002,30 @@
        ],
        "answer": 1,
        "why": "мы с Ве́рой = Vera and I."
+      },
+      {
+       "q": "What is his job?",
+       "options": [
+        "teacher",
+        "botanist",
+        "doctor"
+       ],
+       "answer": 2,
+       "why": "врачо́м = as a doctor.",
+       "x": "Он рабо́тает врачо́м.",
+       "tr": "On rabótayit vrachóm."
+      },
+      {
+       "q": "Who was Anton with?",
+       "options": [
+        "his mum",
+        "his dad",
+        "Vera"
+       ],
+       "answer": 0,
+       "why": "с ма́мой = with mum.",
+       "x": "Анто́н был в теа́тре с ма́мой.",
+       "tr": "Antón byl f tiátri s mámay."
       }
      ]
     },
@@ -1088,6 +1179,50 @@
        "tr": "my s Véray"
       }
      ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Write who you do things with at the weekend, and what your job is.",
+       "checks": [
+        {
+         "label": "with whom",
+         "type": "contains",
+         "any": [
+          "с",
+          "со"
+         ]
+        },
+        {
+         "label": "what you do",
+         "type": "contains",
+         "any": [
+          "иду",
+          "идём",
+          "хожу",
+          "ходим",
+          "гуляю",
+          "гуляем",
+          "работаю",
+          "живу",
+          "пью",
+          "ем",
+          "смотрю",
+          "говорю",
+          "читаю",
+          "езжу",
+          "ездим",
+          "смотрим",
+          "пьём",
+          "едим"
+         ]
+        }
+       ],
+       "model": "В суббо́ту мы с Анто́ном гуля́ем в саду́. Я рабо́таю врачо́м."
+      }
+     ]
     }
    ]
   },
@@ -1130,7 +1265,7 @@
     {
      "x": "приезжа́йте",
      "en": "come (from far)",
-     "tr": "priyizzháyti"
+     "tr": "priyizhzháyti"
     },
     {
      "x": "встре́тить, встре́чу, встре́тишь, встре́тят",
@@ -1428,15 +1563,16 @@
        "why": "на вокза́ле, so с вокза́ла."
       },
       {
-       "q": "Письмо́ ___ Ли́дии.",
-       "en": "A letter from Lidiya.",
+       "q": "What did the guests do?",
        "options": [
-        "из",
-        "с",
-        "от"
+        "They left.",
+        "They arrived.",
+        "They rang."
        ],
-       "answer": 2,
-       "why": "от = from a person."
+       "answer": 0,
+       "why": "ушли́ = left (on foot).",
+       "x": "Го́сти ушли́.",
+       "tr": "Gósti ushlí."
       },
       {
        "q": "Приходи́те ___ го́сти!",
@@ -1459,6 +1595,30 @@
        ],
        "answer": 2,
        "why": "Пойдём! = Let's go!, on foot."
+      },
+      {
+       "q": "Where will they meet?",
+       "options": [
+        "at the airport",
+        "at the station",
+        "at home"
+       ],
+       "answer": 1,
+       "why": "на вокза́ле = at the station.",
+       "x": "Я тебя́ встре́чу на вокза́ле.",
+       "tr": "Ya tibyá fstréchu na vagzáli."
+      },
+      {
+       "q": "What does this mean?",
+       "options": [
+        "When will you arrive?",
+        "When will you leave?",
+        "When did you arrive?"
+       ],
+       "answer": 0,
+       "why": "прие́хать = to arrive by transport.",
+       "x": "Когда́ ты прие́дешь?",
+       "tr": "Kagdá ty priyédishʹ?"
       }
      ]
     },
@@ -1622,6 +1782,58 @@
        "x": "жаль",
        "en": "it is a pity",
        "tr": "zhalʹ"
+      }
+     ]
+    },
+    {
+     "kind": "personal",
+     "title": "About you",
+     "items": [
+      {
+       "prompt": "Invite a friend: say what to do, when, and see you.",
+       "checks": [
+        {
+         "label": "invite",
+         "type": "contains",
+         "any": [
+          "приходи",
+          "приходите",
+          "приезжай",
+          "приезжайте",
+          "пойдём",
+          "поедем"
+         ]
+        },
+        {
+         "label": "when",
+         "type": "contains",
+         "any": [
+          "понедельник",
+          "вторник",
+          "среду",
+          "среда",
+          "четверг",
+          "пятницу",
+          "пятница",
+          "субботу",
+          "суббота",
+          "воскресенье",
+          "завтра",
+          "сегодня"
+         ]
+        },
+        {
+         "label": "see you",
+         "type": "contains",
+         "any": [
+          "до встречи",
+          "пока",
+          "до свидания",
+          "до завтра"
+         ]
+        }
+       ],
+       "model": "Приходи́те в го́сти в суббо́ту в семь часо́в! До встре́чи!"
       }
      ]
     }
@@ -2479,7 +2691,7 @@
       {
        "x": "Нет, я пью чай без молока́.",
        "en": "No, I drink tea without milk.",
-       "tr": "Net, ya pyu chay byez malaká."
+       "tr": "Net, ya pyu chay biz malaká."
       }
      ]
     },
@@ -2542,7 +2754,12 @@
       "приходите",
       "приходи",
       "приезжайте",
-      "приезжай"
+      "приезжай",
+      "приглашаю",
+      "придете",
+      "придешь",
+      "приедешь",
+      "приедете"
      ]
     },
     {
@@ -2555,7 +2772,27 @@
       "приедет",
       "придет",
       "придёт",
-      "уедет"
+      "уедет",
+      "буду",
+      "будешь",
+      "будете",
+      "приду",
+      "придут",
+      "придете",
+      "придешь",
+      "приеду",
+      "приедут",
+      "приедем",
+      "приедете",
+      "приедешь",
+      "уедут",
+      "уедем",
+      "пойдем",
+      "поедем",
+      "приготовлю",
+      "купим",
+      "сделаю",
+      "встречу"
      ]
     },
     {
@@ -2565,7 +2802,13 @@
       "в субботу",
       "в воскресенье",
       "субботу",
-      "воскресенье"
+      "воскресенье",
+      "суббота",
+      "субботы",
+      "воскресенья",
+      "выходные",
+      "в выходные",
+      "пятницу"
      ]
     }
    ],
@@ -2605,7 +2848,23 @@
       "будет",
       "позвоню",
       "напишу",
-      "приедете"
+      "приедете",
+      "будете",
+      "будут",
+      "придете",
+      "приду",
+      "пойдем",
+      "поедем",
+      "приедем",
+      "покажу",
+      "приготовлю",
+      "увидимся",
+      "встретимся",
+      "скажу",
+      "куплю",
+      "встречу",
+      "прочитаю",
+      "сделаем"
      ]
     },
     {
@@ -2714,10 +2973,10 @@
    "why": "Neuter words take -ом."
   },
   {
-   "q": "Она́ ушла́ ___ рабо́ты.",
+   "q": "Они́ ушли́ ___ рабо́ты.",
    "x": "с",
    "alts": [],
-   "en": "She left work.",
+   "en": "They left work.",
    "why": "на рабо́те, so с рабо́ты.",
    "kind": "gap",
    "lesson": "a1-12-l3"
@@ -2776,12 +3035,12 @@
   {
    "kind": "order",
    "lesson": "a1-12-l3",
-   "en": "The train arrives at seven.",
-   "x": "По́езд прихо́дит в семь часо́в.",
-   "tr": "Póyist prikhódit f semʹ chisóf.",
+   "en": "The bus arrives at nine o'clock.",
+   "x": "Авто́бус прихо́дит в де́вять часо́в.",
+   "tr": "Aftóbus prikhódit v dévitʹ chisóf.",
    "alts": [
-    "В семь часо́в прихо́дит по́езд.",
-    "По́езд в семь часо́в прихо́дит."
+    "В де́вять часо́в прихо́дит авто́бус.",
+    "Авто́бус в де́вять часо́в прихо́дит."
    ]
   },
   {
